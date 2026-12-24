@@ -82,7 +82,7 @@ def reported(f):
 
 def keep_2006(f):
     for v in f["history_vintages"]:
-        v["eps_normalized"] = dict(sorted({**v["eps_normalized"], "2006": 0.25}.items()))
+        v["eps_normalized"] = dict(sorted({**v["eps_normalized"], "2006": 0.12}.items()))
         v["eps_excluded"].pop("2006")
 
 
@@ -98,7 +98,7 @@ def from_2001(f):
 
 
 V["EPS as reported (2002 out as a loss)"] = (alter(reported), engine0, B)
-V["2006 kept at EPS* €0.25"] = (alter(keep_2006), engine0, B)
+V["2006 kept at its €0.12"] = (alter(keep_2006), engine0, B)
 V["2001 at the €1.16 first printed"] = (alter(first_print_2001), engine0, B)
 V["history without the pro forma year 2000"] = (alter(from_2001), engine0, B)
 now = '    q2, g_now = latest["quarter"][:2], latest["sales_pct"]\n'
@@ -127,10 +127,10 @@ def signals(vals=None, thr=None):
     return e[:i0] + blk + e[i1:]
 
 
-V["every data signal at its BEAR value"] = (facts0, signals(("-12.0", "-1470.0", "-21.0", "-18.0", "-780.0")), B)
+V["every data signal at its BEAR value"] = (facts0, signals(("-12.0", "-1470.0", "-21.0", "-18.0", "-840.0")), B)
 V["every data signal at its XBULL value"] = (facts0, signals(("27.0", "260.0", "39.0", "18.0", "520.0")), B)
-# rule T on 2001-2005: EBIT* margin -27.9, -73.1, 35.2, 257.4, 68.1; cash margin -88.2, 517.9, -143.8, 87.2
-V["margin and cash thresholds without 2006"] = (facts0, signals(thr={"-1470.0, -730.0, 0.0, 260.0": "-180.0, -70.0, 40.0, 260.0", "-780.0, -430.0, -90.0, 520.0": "-290.0, -140.0, 0.0, 520.0"}), B)
+# rule T to 2005: EBIT* margin -27.9, -73.1, 35.2, 257.4, 68.1; cash margin (from 2003) 517.9, -143.8, 87.2
+V["margin and cash thresholds without 2006"] = (facts0, signals(thr={"-1470.0, -730.0, 0.0, 260.0": "-180.0, -70.0, 40.0, 260.0", "-840.0, -430.0, -30.0, 520.0": "-370.0, -140.0, 90.0, 520.0"}), B)
 PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]      # PART=k/n runs every nth variant (independent parts)
 for name, (f, e, m) in list(V.items())[PART[0]::PART[1]]:
     r = classify_all(f, e, f"v{PART[0]}", m)

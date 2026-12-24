@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   EAD  ·  European Aeronautic Defence and Space Company EADS N.V.  ·  €29.81  ·  RETROSPECTIVE as of 2012-07-27
   Signal: ✕ AVOID   Ratio B: 2.06x   Adj gap: -0.09  [FAIRLY VALUED]
-  Point-in-time: 20 sources, latest published 2012-07-27; latest print Q2 2012 (2012-07-27, before the Paris close)
+  Point-in-time: 18 sources, latest published 2012-07-27; latest print Q2 2012 (2012-07-27, before the Paris close)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2012E revenues, EUR bn  →  FY2014E BEAR / BULL)
@@ -36,7 +36,7 @@
   FY2012E EPS check:  €53.9B × 2.3% net margin ÷ 0.810B average shares  =  €1.53  (FY2012E: the outlook's figure of about €1.95 before one-offs, first-half 2012 release)
   FY2014E BEAR check: €53.9B × 2.3% ÷ 0.811B  =  €1.53  (scenario €1.95)
   FY2014E BULL check: €60.5B × 2.7% ÷ 0.811B  =  €2.01  (scenario €2.36)
-  Every 1pp of EBIT* margin ≈ €0.47 EPS ≈ €6/share at the median P/E
+  Every 1pp of EBIT* margin ≈ €0.47 EPS ≈ €7/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
@@ -45,16 +45,16 @@
   EBIT* margin change (quarter)     -1470.0bp  ≥-730.0bp   ≥0.0bp  ≥260.0bp  +236.2bp  ▲ BULL  ███░
   Order book growth                  -21.0%   ≥-8.0%    ≥5.0%   ≥39.0%    +21.6%  ▲ BULL  ███░
   Airbus deliveries (quarter)        -18.0%   ≥-7.0%    ≥5.0%   ≥18.0%     +6.5%  ▲ BULL  ███░
-  Free cash flow margin (YTD)       -780.0bp  ≥-430.0bp  ≥-90.0bp  ≥520.0bp  -539.8bp  ⚠ BEAR  █░░░
+  Free cash flow margin (YTD)       -840.0bp  ≥-430.0bp  ≥-30.0bp  ≥520.0bp  -539.8bp  ⚠ BEAR  █░░░
   Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.55 / 4.00
-  Market composite:   2.64 / 4.00  (back-solved from €30 + 15% hurdle)
-  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.55  →  Gap -0.09  [FAIRLY VALUED]
+  Market composite:   2.65 / 4.00  (back-solved from €30 + 15% hurdle)
+  SCA adjustment:    +0.11  ·  EPP-distance adj -0.10  →  Adj composite 2.56  →  Gap -0.09  [FAIRLY VALUED]
 
   Structural factors:
     +  Franchise: FY11 revenues +7.4%, EBIT* €1,696M against €1,231M; Airbus Commercial 61% of revenues; order book €552B (+21.6%)  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 15.3x FY12E vs a 13.3x 10-yr ex-FY06 ex-FY07 ex-FY09 median (71st percentile of its own range)  (-0.35 × 25%  =  -0.087)
+    -  Multiple: 15.3x FY12E vs a 14.1x 10-yr ex-FY06 ex-FY07 ex-FY09 median (68th percentile of its own range)  (-0.30 × 25%  =  -0.075)
     +  Growth vs own history: FY12 revenue outlook of around 10% +10% vs a 6.8% 9-yr median  (+0.32 × 20%  =  +0.064)
     +  FY11 year-end net cash €11.68B, FY11 free cash flow before customer financing €0.82B, dividend €0.45 a year  (+0.30 × 15%  =  +0.045)
 
@@ -65,10 +65,10 @@
   EBIT* margin change (quarter)     +236.2bp  -1470.0bp  -1706.2bp  Programme charges and a weaker hedge …
   Order book growth                   +21.6%    -21.0%  -42.6%  Airlines cancel and stop ordering
   Airbus deliveries (quarter)          +6.5%    -18.0%  -24.5%  Airlines cannot finance new aircraft
-  Free cash flow margin (YTD)       -539.8bp  -780.0bp  -240.2bp  Advance payments dry up, stocks build
+  Free cash flow margin (YTD)       -539.8bp  -840.0bp  -300.2bp  Advance payments dry up, stocks build
   Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
 
-  Bear composite:  1.00  →  Bear scenario price: ~€20  (model)  /  €15 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~€21  (model)  /  €15 (defined)
   Bear probability (proxy model):  8.4%
 
   KEY TRIGGER: revenue growth went from +15.7% (Q1 2012) to +12.0% (Q2 2012);
@@ -79,7 +79,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          €1.95  (FY2012E: the outlook's figure of about €1.95 before one-offs, first-half 2012 release)
-  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2002 10.5x, 2003 6.8x, 2004 9.9x, 2005 9.4x, 2008 4.9x, 2010 15.8x, 2011 12.8x, 2012 12.6x]
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2002 10.5x, 2003 6.8x, 2004 11.0x, 2005 9.9x, 2008 4.9x, 2010 15.8x, 2011 12.8x, 2012 12.6x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     €20/share
   Current €30 vs Updated EPP €20:  +53%  ⚠ far above floor — large drawdown room
@@ -97,15 +97,15 @@
   Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
 
   Conservative 2yr EPS:   €1.95 × (1+7.9%)² = €2.27
-  At 13x P/E (conservative):  €30/share
+  At 14x P/E (conservative):  €32/share
   + Cumul. dividends (2yr):  +€0.93/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     €30  (▼0 from €30)
-  Conservative total return:  +2% over 2yr  = +1%/yr
+  Conservative 2yr price:     €32  (▲2 from €30)
+  Conservative total return:  +10% over 2yr  = +5%/yr
 
-  7.9% EPS growth is what is left once the premium multiple (15.3x)
-  mean-reverts to 13x. Breakeven at 13x needs FY2014E EPS of €2.22,
-  i.e. 6.7%/yr — the multiple, not the business, is the risk.
+  At 15.3x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2014E EPS of €2.06,
+  i.e. 2.9%/yr — the business, not the multiple, carries the risk.
 
   ⑤ VOLATILITY CONTEXT
   ──────────────────────────────────────────────────────────────────────
@@ -124,30 +124,30 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        1.95   7.9x  €     15     8.4%      6.9%    +1.5pp  EPS +0.0%/yr (worst year FY02-FY11 ex-FY06 ex-FY07 ex-FY09, capped at 0%); P/E to its 10th pct
-  BASE        2.36  13.3x  €     31    29.3%     24.0%    +5.2pp  EPS +9.9%/yr (FY12 revenue outlook + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 median
-  BULL        2.36  15.7x  €     37    52.4%     58.1%    -5.7pp  EPS +9.9%/yr (FY02-FY11 ex-FY06 ex-FY07 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       4.53  18.9x  €     86     9.9%     11.0%    -1.1pp  EPS +52.4%/yr (best 2-yr run FY02-FY11 ex-FY06 ex-FY07 ex-FY09, at least BULL); P/E at its 90th pct
+  BEAR        1.95   7.9x  €     15     8.4%      6.7%    +1.7pp  EPS +0.0%/yr (worst year FY02-FY11 ex-FY06 ex-FY07 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE        2.36  14.1x  €     33    29.3%     23.5%    +5.8pp  EPS +9.9%/yr (FY12 revenue outlook + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 median
+  BULL        2.36  15.7x  €     37    52.4%     58.7%    -6.3pp  EPS +9.9%/yr (FY02-FY11 ex-FY06 ex-FY07 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.29  18.9x  €     81     9.9%     11.1%    -1.2pp  EPS +48.3%/yr (best 2-yr run FY02-FY11 ex-FY06 ex-FY07 ex-FY09, at least BULL); P/E at its 90th pct
 
   Proxy EV (2yr): €38  /  Market EV: €39  /  Current: €30
-  Conservative EV (2yr, ④): €30 + €0.93 divs = €30 total value
+  Conservative EV (2yr, ④): €32 + €0.93 divs = €33 total value
   Downside (→ Bear €15): 49.7%   Upside (→ Bull €37): 24.1%   Ratio B 2.06x  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from €30 the market needs €39 in two years —
-  above the BULL case. That is a market composite of 2.64 against a model
-  read of 2.55: price and numbers roughly agree.
+  above the BULL case. That is a market composite of 2.65 against a model
+  read of 2.56: price and numbers roughly agree.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                       2.06x     +53%    -0.09  FAIRLY VALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     0.65x     +53%    +0.41  MODESTLY UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)    14.13x     +53%    -0.47  MODESTLY OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                          1.69x     +53%    -0.01  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.51x     +53%    +0.43  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     5.27x     +53%    -0.45  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.69x     +53%    +0.02  FAIRLY VALUED / WATCHLIST
   Scenario EPS -1.5pp/yr                          2.39x     +53%    -0.19  FAIRLY VALUED / AVOID
   Structural read +0.30 (bullish SCA)             2.06x     +53%    +0.21  MODESTLY UNDERVALUED / AVOID
   EPP P/E +3 turns (softer floor)                 2.06x     +18%    +0.01  FAIRLY VALUED / AVOID
-  Hurdle 10%/yr instead of 15%                    2.06x     +53%    +0.15  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.06x     +53%    +0.20  MODESTLY UNDERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -156,6 +156,6 @@
   (3) The FY12 outlook: 2012 revenues should keep growing by around 10%; EPS* before one-offs should be about €1.95 (2011: €1.39); EBIT* before one-offs should be around €2.7 billion (first-half 2012 release)
   (4) Airbus deliveries — 148 in Q2 2012 against 139 a year before (+6.5%): cash comes mostly on delivery
   (5) Capital return at 15x — dividend €0.45 a year: management's own read of the multiple
-  ✕ AVOID  |  EPP floor €20  |  ADD below ~€26  |  TRIM above €37
+  ✕ AVOID  |  EPP floor €20  |  ADD below ~€28  |  TRIM above €37
 ════════════════════════════════════════════════════════════════════════
 

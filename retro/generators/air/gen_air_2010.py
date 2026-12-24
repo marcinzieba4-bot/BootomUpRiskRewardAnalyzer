@@ -31,7 +31,7 @@ from fetch_air import CNMV, URLS  # noqa: E402
 D, CHECK = os.path.abspath(sys.argv[1]), "--check" in sys.argv
 OUT = os.path.join(RETRO, "facts", "AIR.json")
 FIRST, CUT = "2010-01-01", "2013-12-31"
-BASE_SHA = "bcbacd20195654a4b906def19af30a2076c4135210bb9adbdf6d56af91d80d31"
+BASE_SHA = "20f6878936eba57a158e83c646b461791475ef6b65db7376307fefcc540b452d"
 CHECKLIST, _TXT = {}, {}
 _c = retro_tool.chart("AIR.PA")
 _q = _c["indicators"]["quote"][0]
@@ -221,14 +221,14 @@ def year_facts(fy, tax_fy):
 
 
 BASIS = B["normalization"].split("; FY")[0]
-NOTE08 = "FY08 as reported, no figure before exceptionals reached"
+assert B["normalization"].split("; FY")[-1].startswith("07 is excluded")
 NOTE10, NOTE10B = "FY10 as reported, no figure before one-offs published yet", "FY10 before one-offs, first printed in the nine-month 2011 release"
 NOTE1 = {2011: "FY11 the company's EPS* before one-offs (€1.27 as reported)", 2012: "FY12 the company's EPS* before one-offs (€1.50 as reported)"}
 EPS = {"2009": {**B["eps_normalized"]}}
 EPS["2010"] = {**EPS["2009"], "2010": rep["2010"]}
 EPS["2011"] = {**EPS["2009"], "2010": eps10, "2011": eps11}
 EPS["2012"] = {**EPS["2011"], "2012": eps12}
-EPS_SOURCES = [("2001", "EA2"), ("2002", "EA2"), ("2003", "EA4"), ("2004", "EA5"), ("2005", "EA6"), ("2007", "EA8"), ("2008", "EA10"), ("2008", "ES10"), ("2009", "ES18"), ("2010", "ES23")]
+EPS_SOURCES = [("2001", "RA3"), ("2002", "RA4"), ("2003", "RA4"), ("2004", "RA6"), ("2005", "RA7"), ("2006", "RA7"), ("2007", "ES4"), ("2008", "ES10"), ("2009", "ES18"), ("2010", "ES23")]
 WHY = {2009: ("Tradicionalmente, el mercado de aviones comerciales se ha caracterizado por las tendencias cíclicas", "Registration Document 2009", "traditionally, the market for commercial aircraft has been marked by cyclical trends"),
        2010: ("Tradicionalmente, el mercado de aviones comerciales ha mostrado tendencias cíclicas", "documentation for the general meeting of 2011", "traditionally, the market for commercial aircraft has shown cyclical trends")}
 DIV = {2009: (0.0, "no dividend for 2009, a year of loss (2010-03-09)"), 2010: (0.22, "the dividend for 2010, proposed 2011-03-09"), 2011: (0.45, "the dividend for 2011, proposed 2012-03-08"),
@@ -240,8 +240,9 @@ quote(C412, "dividendo de 0,60 euros por acción")
 for fy, f in ((2009, V09), (2010, V10)):              # 2011 and 2012 stay extensions by their results releases
     ys = [str(y) for y in range(fy - 9, fy + 1)]           # the ten fiscal years to the latest one
     ex = {y: EXCLUDED[y] for y in ys if y in EXCLUDED}
-    basis = BASIS + "".join(f"; FY{y[2:]} is excluded: {t}" for y, t in ex.items()) + f"; {NOTE08}" + (f"; {NOTE10}" if fy == 2010 else "")
-    srcs = [SID[f], "EA1"] + list(dict.fromkeys(s for y, s in EPS_SOURCES if y in ys and int(y) <= fy))
+    # from the year in which the company prints an EPS before one-offs, the years' own notes say which figure stands
+    basis = (BASIS if fy == 2009 else BASIS.replace("2004 on is EPS as reported, because the releases print no other", "2004 on is EPS as reported unless a year's note below says otherwise")) + "".join(f"; FY{y[2:]} is excluded: {t}" for y, t in ex.items()) + (f"; {NOTE10}" if fy == 2010 else "")
+    srcs = [SID[f]] + (["RA2"] if fy == 2009 else []) + list(dict.fromkeys(s for y, s in EPS_SOURCES if y in ys and int(y) <= fy))
     # the document's own words, read in reading order (two columns)
     w = WHY[fy]
     quote(f + ".raw", w[0])
@@ -477,6 +478,7 @@ READS = [{"theme": "CLOUD", "published": PUB[AGM], "source": SID[AGM], "applies"
 quote(AGM + ".raw", "a 15,96 euros, el 5 de marzo de 2010")
 POINTS = [{"day": "2010-03-05", "field": "close", "value": 15.96, "published": PUB[AGM]}]
 
+assert "unless a year's note" in F["history_vintages"][-1]["normalization"]
 for k in LISTS:
     assert [x for x in F[k] if x["published"] < FIRST] == BASE[k], (k, "an earlier fact changed")
     assert all(x["published"] <= CUT for x in F[k]), k

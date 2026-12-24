@@ -89,7 +89,7 @@ CONS_EPS_CAGR = max(0.0, SCENARIO_CAGR["BASE"] - 0.02)
 CONS_EXIT_PE  = float(math.floor(PE_PCTL["median"]))
 
 # ── SIGNALS (thresholds frozen; values are the latest reported quarter) ───────
-# thresholds by rule T (retro/README.md, AIR; retro/facts/AIR.json, rule_t): BULL = the median of the annual changes of 2001-2006,
+# thresholds by rule T (retro/README.md, AIR; retro/facts/AIR.json, rule_t): BULL = the median of the annual changes of 2001-2006 (cash: 2003-2006),
 # XBULL = the best year, BASE = the worst year, BEAR = one median-to-worst step beyond the worst; retro/build_air.py re-derives
 # these numbers from the fact sheet's raw figures. Revenue, EBIT* margin and deliveries: the latest quarter; the order book: at the
 # quarter's end; free cash flow before customer financing: January to the quarter's end. Each against the year before
@@ -103,7 +103,7 @@ SIGNALS = [
      "Airlines cancel and stop ordering"),
     ("Airbus deliveries (quarter)", "% YoY", -18.0, -7.0, 5.0, 18.0, float(LATEST["deliv_pct"]), True,
      "Airlines cannot finance new aircraft"),
-    ("Free cash flow margin (YTD)", "bp YoY", -780.0, -430.0, -90.0, 520.0, float(LATEST["fcf_margin_bp"]), True,
+    ("Free cash flow margin (YTD)", "bp YoY", -840.0, -430.0, -30.0, 520.0, float(LATEST["fcf_margin_bp"]), True,
      "Advance payments dry up, stocks build"),
     (THEME_SIGNAL_NAME, "/4", 1.0, 2.0, 3.0, 4.0, 2.0, True,
      THEME_SIGNAL_TRIGGER),

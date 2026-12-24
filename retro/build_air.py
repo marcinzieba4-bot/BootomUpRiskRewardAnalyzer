@@ -9,9 +9,9 @@ price key AIR.PA). Paris trading days, retro method r2. For each as-of date the 
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The method r2 inputs map as follows (retro/README.md, "AIR"):
-  - EPS is the company's EPS* before goodwill and exceptionals, each year from the latest presentation that prints it; 2008 as reported;
+  - EPS is the company's EPS* before goodwill and exceptionals for 2001 to 2003, where a register document prints it, and as reported from 2004;
     from 2011 its EPS* before one-offs, each year from the day the company first prints it ('eps_restated' where that is a later quarter),
-  - a year that is a loss on that figure, or whose listed one-time effects exceed its profit, is excluded ('eps_excluded', the NKE FY2018,
+  - a year that is a loss, or whose listed one-time effects exceed its profit, is excluded ('eps_excluded', the NKE FY2018,
     XOM FY2020 and ENI encoding): it leaves the EPS history and its own days leave the P/E window; revenue and shares stay,
   - current-FY EPS: the latest EPS figure of the year's outlooks ("about €1.95"); EBIT, floors and words give no field, and with no figure the
     last full year in the history stands,
@@ -47,7 +47,7 @@ SYMBOL = "AIR.PA"                     # the price series' key (retro_tool reads 
 YAHOO_FACTORS = {}                    # Yahoo books no factor on the series: any other needs its encoding first
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"sales": (-12, -3, 7, 27), "ebit_margin": (-1470, -730, 0, 260), "book": (-21, -8, 5, 39), "deliveries": (-18, -7, 5, 18),
-                     "fcf_margin": (-780, -430, -90, 520)}
+                     "fcf_margin": (-840, -430, -30, 520)}
 RULE_T_UNITS = {"sales": 1, "ebit_margin": 10, "book": 1, "deliveries": 1, "fcf_margin": 10}      # every signal is higher-is-better
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "ebit_margin", "ebit_margin_bp", "book_b",
               "book_pct", "deliv_pct", "fcf_margin", "fcf_margin_bp", "ytd", "eps_q", "eps_q_prior", "next_print", "ebit_note", "fy_actual",
@@ -108,16 +108,12 @@ def check_print(p):
 
 
 def check_price_basis(facts, px, as_of):
-    """The prices must be the listed share's as traded: monthly highs and lows and single prices the company's reports print."""
+    """The prices must be the listed share's as traded: single prices the company's documents print."""
     pb = facts["price_basis"]
     near = lambda a, b: abs(a - b) < 0.0051
-    if pb["months_high_low"]["published"] <= as_of:
-        for m, (hi, lo) in pb["months_high_low"]["values"].items():
-            dd = [d for d in px if d[:7] == m]
-            assert near(max(px[d][0] for d in dd), hi) and near(min(px[d][1] for d in dd), lo), (m, "the prices are not as traded")
     for x in pb["points"] + facts["price_points_2010_2013"]:
         if x["published"] <= as_of:
-            have = (min(v[2] for d, v in px.items() if d[:4] == x["day"]) if x["field"] == "lowest close" else px[x["day"]][{"high": 0, "low": 1, "close": 2}[x["field"]]])
+            have = (max(v[0] for d, v in px.items() if d[:4] == x["day"]) if x["field"] == "highest price" else px[x["day"]][{"high": 0, "low": 1, "close": 2}[x["field"]]])
             assert near(have, x["value"]), (x, have, "the prices are not as traded")
 
 

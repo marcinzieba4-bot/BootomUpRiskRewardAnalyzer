@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
-  "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2008 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2006 says: 'Tradicionalmente, el mercado de aviones comerciales para el transporte de pasajeros ha mostrado tendencias cíclicas' (translation: traditionally, the market for commercial passenger aircraft has shown cyclical trends); no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,24 +21,24 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2008 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.04x; -37% to EPP floor; model-vs-market gap +2.03; conservative 2yr +173%.",
+  "quality_note": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2006 says: 'Tradicionalmente, el mercado de aviones comerciales para el transporte de pasajeros ha mostrado tendencias cíclicas' (translation: traditionally, the market for commercial passenger aircraft has shown cyclical trends); no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.03x; -37% to EPP floor; model-vs-market gap +2.25; conservative 2yr +198%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
  "legacy_signal": "◉ BUY",
  "metrics": {
-  "ratio_b": 0.04,
-  "ratio_b_fmt": "0.04x",
+  "ratio_b": 0.03,
+  "ratio_b_fmt": "0.03x",
   "epp": 17.55,
   "epp_gap_pct": -37.3,
   "epp_adj": 0.2,
   "proxy_composite": 2.7,
   "sca": 0.35,
   "adj_composite": 3.25,
-  "market_composite": 1.22,
-  "adj_gap": 2.03,
+  "market_composite": 1.0,
+  "adj_gap": 2.25,
   "valuation": "UNDERVALUED",
-  "cons_return_2yr": 173.0,
+  "cons_return_2yr": 198.3,
   "scenarios": {
    "BEAR": {
     "eps": 1.48,
@@ -47,175 +47,167 @@
     "desc": "EPS -13.0%/yr (worst year FY01-FY08 ex-FY06 ex-FY07, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 2.78,
-    "pe": 11.9,
-    "price": 33,
-    "desc": "EPS +19.5%/yr (Q4 reported revenue growth + margin + buyback); P/E at its 7.7-yr ex-FY06 ex-FY07 median"
+    "eps": 2.79,
+    "pe": 12.6,
+    "price": 35,
+    "desc": "EPS +19.7%/yr (Q4 reported revenue growth + margin + buyback); P/E at its 7.7-yr ex-FY06 ex-FY07 median"
    },
    "BULL": {
-    "eps": 2.78,
-    "pe": 13.9,
-    "price": 39,
-    "desc": "EPS +19.5%/yr (FY01-FY08 ex-FY06 ex-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+    "eps": 2.79,
+    "pe": 14.8,
+    "price": 41,
+    "desc": "EPS +19.7%/yr (FY01-FY08 ex-FY06 ex-FY07 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 4.53,
+    "eps": 4.29,
     "pe": 17.8,
-    "price": 81,
-    "desc": "EPS +52.4%/yr (best 2-yr run FY01-FY08 ex-FY06 ex-FY07, at least BULL); P/E at its 90th pct"
+    "price": 76,
+    "desc": "EPS +48.3%/yr (best 2-yr run FY01-FY08 ex-FY06 ex-FY07, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.04,
+   "ratio_b": 0.03,
    "epp_gap_pct": -37.3,
-   "adj_gap": 2.03,
+   "adj_gap": 2.25,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 173.0,
+   "cons_return_2yr": 198.3,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": -0.05,
    "epp_gap_pct": -37.3,
-   "adj_gap": 2.21,
+   "adj_gap": 2.25,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 173.0,
+   "cons_return_2yr": 198.3,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.09,
+   "ratio_b": 0.08,
    "epp_gap_pct": -37.3,
-   "adj_gap": 1.97,
+   "adj_gap": 1.99,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 173.0,
+   "cons_return_2yr": 198.3,
    "price_state": "CHEAP"
   },
   {
    "variant": "Scenario EPS +1.5pp/yr",
    "ratio_b": 0.03,
    "epp_gap_pct": -37.3,
-   "adj_gap": 2.25,
+   "adj_gap": 2.03,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 173.0,
+   "cons_return_2yr": 198.3,
    "price_state": "CHEAP"
   },
   {
    "variant": "Scenario EPS -1.5pp/yr",
-   "ratio_b": 0.08,
+   "ratio_b": 0.07,
    "epp_gap_pct": -37.3,
    "adj_gap": 2.25,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 173.0,
+   "cons_return_2yr": 198.3,
    "price_state": "CHEAP"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.04,
+   "ratio_b": 0.03,
    "epp_gap_pct": -37.3,
-   "adj_gap": 2.33,
+   "adj_gap": 2.55,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 173.0,
+   "cons_return_2yr": 198.3,
    "price_state": "CHEAP"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.04,
+   "ratio_b": 0.03,
    "epp_gap_pct": -53.0,
-   "adj_gap": 2.03,
+   "adj_gap": 2.25,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 173.0,
+   "cons_return_2yr": 198.3,
    "price_state": "CHEAP"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.04,
+   "ratio_b": 0.03,
    "epp_gap_pct": -37.3,
-   "adj_gap": 2.03,
+   "adj_gap": 2.25,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 173.0,
+   "cons_return_2yr": 198.3,
    "price_state": "CHEAP"
   }
  ],
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "EAD (retrospective, 2009-04-30) ◉ BUY — Ratio B 0.04x (9.1% downside to Bear €10 / +254.5% upside to Bull €39) | Adj composite 3.25 vs market 1.22: gap +2.03 [UNDERVALUED] | -37% above the EPP floor €18 (9x FY09E €1.95) | Conservative 2-yr case: +173.0% total (+86.5%/yr) | At 5.6x FY09E the 15% hurdle price €15 sits at or below the BASE case; revenues +19.5% in Q4 2008, forward revenues +19.5% (no FY09 revenue guide in numbers, Q4 2008 reported growth); no disruption theme has dated evidence.",
+ "summary": "EAD (retrospective, 2009-04-30) ◉ BUY — Ratio B 0.03x (9.1% downside to Bear €10 / +272.7% upside to Bull €41) | Adj composite 3.25 vs market 1.00: gap +2.25 [UNDERVALUED] | -37% above the EPP floor €18 (9x FY09E €1.95) | Conservative 2-yr case: +198.3% total (+99.2%/yr) | At 5.6x FY09E the 15% hurdle price €15 sits at or below the BASE case; revenues +19.5% in Q4 2008, forward revenues +19.5% (no FY09 revenue guide in numbers, Q4 2008 reported growth); no disruption theme has dated evidence.",
  "sources": [
   {
-   "id": "EA11",
-   "published": "2009-04-23",
-   "filed": "approved by the Dutch AFM on 2009-04-22, no hour given, so used from the next trading day",
-   "title": "EADS Registration Document 2008",
-   "url": "https://www.eads.com/",
-   "supports": "market cycle; FY2008 figures as released"
+   "id": "RA9",
+   "published": "2007-06-15",
+   "filed": "annual accounts in the CNMV's register (Spain) under no. 10177, dated 2007-06-14, no hour given, so used from the next trading day",
+   "title": "EADS Registration Document 2006 (Spanish edition)",
+   "url": "https://www.cnmv.es/",
+   "supports": "FY2006 and FY2005 income statement, average share counts, market cycle (scan, read by eye)"
   },
   {
-   "id": "EA1",
-   "published": "2002-04-22",
-   "filed": "file of 2002-04-19, no hour given, so used from the next trading day",
-   "title": "EADS Reference Document 2001",
-   "url": "https://www.eads.com/",
-   "supports": "FY2001 and FY2000 figures, share prices by month"
+   "id": "RA2",
+   "published": "2002-03-22",
+   "filed": "registered with the CNMV (Spain) as no. 12157 on 2002-03-21 at 17:54, after the Paris close, so used from the next trading day",
+   "title": "EADS full-year 2001 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "FY2001 and pro forma FY2000 figures (scan, read by eye)"
   },
   {
-   "id": "EA2",
+   "id": "RA3",
    "published": "2003-03-10",
-   "filed": "presentation of 2003-03-10, the day of the results release, which the company put out before the open",
-   "title": "EADS full-year 2002 results presentation",
-   "url": "https://www.eads.com/",
-   "supports": "EPS before goodwill and exceptionals 2002 and 2001"
+   "filed": "registered with the CNMV (Spain) as no. 13951 on 2003-03-10 at 08:18, before the Paris close",
+   "title": "EADS full-year 2002 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "EPS before goodwill and exceptionals 2002 and 2001 (scan, read by eye)"
   },
   {
-   "id": "EA4",
-   "published": "2005-03-09",
-   "filed": "presentation of 2005-03-09, the day of the results release, which the company put out before the open",
-   "title": "EADS full-year 2004 results presentation",
-   "url": "https://www.eads.com/",
-   "supports": "EPS before goodwill and exceptionals 2003"
+   "id": "RA4",
+   "published": "2004-03-08",
+   "filed": "registered with the CNMV (Spain) as no. 15979 on 2004-03-08 at 08:35, before the Paris close",
+   "title": "EADS full-year 2003 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "EPS before goodwill and exceptionals 2003 (scan, read by eye)"
   },
   {
-   "id": "EA5",
+   "id": "RA6",
    "published": "2006-03-08",
-   "filed": "presentation of 2006-03-08, the day of the results release, which the company put out before the open",
-   "title": "EADS full-year 2005 results presentation",
-   "url": "https://www.eads.com/",
-   "supports": "EPS before goodwill and exceptionals 2004, restated"
+   "filed": "registered with the CNMV (Spain) as no. 20169 on 2006-03-08 at 09:02, before the Paris close",
+   "title": "EADS full-year 2005 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "EPS 2005 and 2004 as reported (scan, read by eye)"
   },
   {
-   "id": "EA6",
+   "id": "RA7",
    "published": "2007-03-09",
-   "filed": "presentation of 2007-03-09, the day of the results release, which the company put out before the open",
-   "title": "EADS full-year 2006 results presentation",
-   "url": "https://www.eads.com/",
-   "supports": "EPS before goodwill and exceptionals 2005 and 2006, the one-time effects of 2006"
+   "filed": "registered with the CNMV (Spain) as no. 22914 on 2007-03-09 at 08:28, before the Paris close",
+   "title": "EADS full-year 2006 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "FY2006 figures, impact of the A380 and A350 on 2006 (scan, read by eye)"
   },
   {
-   "id": "EA8",
+   "id": "ES4",
    "published": "2008-03-11",
-   "filed": "presentation of 2008-03-11, the day of the results release, which the company put out before the open",
-   "title": "EADS full-year 2007 results presentation",
-   "url": "https://www.eads.com/",
-   "supports": "EPS before goodwill and exceptionals 2007"
-  },
-  {
-   "id": "EA10",
-   "published": "2009-03-10",
-   "filed": "report of 2009-03-10, the day of the results release, which the company put out before the open",
-   "title": "EADS unaudited condensed consolidated financial information, year 2008",
-   "url": "https://www.eads.com/",
-   "supports": "FY2008 income statement and share count"
+   "filed": "registered with the CNMV (Spain) as no. 25774 on 2008-03-11 at 08:57, before the Paris close",
+   "title": "EADS full-year 2007 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2007 figures by division, dividend, 2008 outlook"
   },
   {
    "id": "ES10",
@@ -224,6 +216,46 @@
    "title": "EADS full-year 2008 results release",
    "url": "https://www.cnmv.es/",
    "supports": "Q4 and FY2008 figures by division, dividend, 2009 outlook"
+  },
+  {
+   "id": "ES1",
+   "published": "2007-07-26",
+   "filed": "registered with the CNMV (Spain) as no. 24000 on 2007-07-26 at 08:45, before the Paris close; read in no. 24004, registered 2007-07-26 at 10:21",
+   "title": "EADS first-half 2007 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2007 and first-half figures, 2007 outlook"
+  },
+  {
+   "id": "ES3",
+   "published": "2007-11-08",
+   "filed": "registered with the CNMV (Spain) as no. 24610 on 2007-11-08 at 08:24, before the Paris close; read in no. 24614, registered 2007-11-08 at 10:37",
+   "title": "EADS nine-month 2007 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q3 2007 and nine-month figures, 2007 outlook"
+  },
+  {
+   "id": "ES6",
+   "published": "2008-05-14",
+   "filed": "registered with the CNMV (Spain) as no. 26273 on 2008-05-14 at 08:59, before the Paris close; read in no. 26276, registered 2008-05-14 at 11:26",
+   "title": "EADS first-quarter 2008 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q1 2008 figures, 2008 outlook"
+  },
+  {
+   "id": "ES7",
+   "published": "2008-07-30",
+   "filed": "registered with the CNMV (Spain) as no. 26926 on 2008-07-30 at 09:03, before the Paris close; read in no. 26936, registered 2008-07-30 at 14:05",
+   "title": "EADS first-half 2008 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2008 and first-half figures, 2008 outlook"
+  },
+  {
+   "id": "ES8",
+   "published": "2008-11-14",
+   "filed": "registered with the CNMV (Spain) as no. 27656 on 2008-11-14 at 09:01, before the Paris close; read in no. 27661, registered 2008-11-14 at 14:08",
+   "title": "EADS nine-month 2008 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q3 2008 and nine-month figures, 2008 outlook"
   },
   {
    "id": "W0",

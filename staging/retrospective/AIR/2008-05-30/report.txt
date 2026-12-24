@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   EAD  ·  European Aeronautic Defence and Space Company EADS N.V.  ·  €15.02  ·  RETROSPECTIVE as of 2008-05-30
-  Signal: ◉ BUY   Ratio B: 0.03x   Adj gap: +2.53  [UNDERVALUED]
+  Signal: ◉ BUY   Ratio B: 0.03x   Adj gap: +2.75  [UNDERVALUED]
   Point-in-time: 12 sources, latest published 2008-05-30; latest print Q1 2008 (2008-05-14, before the Paris close)
 ════════════════════════════════════════════════════════════════════════
 
@@ -31,9 +31,9 @@
   A400M: €1,370 million charged to EBIT* in Q3 2007 for the delay of the military transport (nine-month 2007 release).
   A380: 12 deliveries planned in 2008 (13 before) and 21 in 2009 (25 before); the cost isn't yet known (release of 2008-05-13).
 
-  FY2008E EPS check:  €43.2B × 5.2% net margin ÷ 0.803B average shares  =  €2.78  (FY2008E: no EPS guide, FY05's €2.23 stands (FY2006 to FY2007 are excluded))
-  FY2010E BEAR check: €43.2B × 5.2% ÷ 0.802B  =  €2.79  (scenario €1.69)
-  FY2010E BULL check: €49.5B × 5.6% ÷ 0.802B  =  €3.44  (scenario €3.33)
+  FY2008E EPS check:  €43.2B × 4.9% net margin ÷ 0.800B average shares  =  €2.65  (FY2008E: no EPS guide, FY05's €2.11 stands (FY2006 to FY2007 are excluded))
+  FY2010E BEAR check: €43.2B × 4.9% ÷ 0.797B  =  €2.65  (scenario €1.60)
+  FY2010E BULL check: €49.5B × 5.3% ÷ 0.797B  =  €3.29  (scenario €3.06)
   Every 1pp of EBIT* margin ≈ €0.36 EPS ≈ €5/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -43,16 +43,16 @@
   EBIT* margin change (quarter)     -1470.0bp  ≥-730.0bp   ≥0.0bp  ≥260.0bp  +682.0bp  ★ XBULL  ████
   Order book growth                  -21.0%   ≥-8.0%    ≥5.0%   ≥39.0%    +34.4%  ▲ BULL  ███░
   Airbus deliveries (quarter)        -18.0%   ≥-7.0%    ≥5.0%   ≥18.0%     +7.0%  ▲ BULL  ███░
-  Free cash flow margin (YTD)       -780.0bp  ≥-430.0bp  ≥-90.0bp  ≥520.0bp  +1953.5bp  ★ XBULL  ████
+  Free cash flow margin (YTD)       -840.0bp  ≥-430.0bp  ≥-30.0bp  ≥520.0bp  +1953.5bp  ★ XBULL  ████
   Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    3.20 / 4.00
-  Market composite:   1.22 / 4.00  (back-solved from €15 + 15% hurdle)
-  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.75  →  Gap +2.53  [UNDERVALUED]
+  Market composite:   1.00 / 4.00  (back-solved from €15 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.75  →  Gap +2.75  [UNDERVALUED]
 
   Structural factors:
     +  Franchise: FY07 revenues -0.8%, EBIT* €52M against €399M; Airbus 62% of revenues; order book €351B (+34.4%)  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 6.7x FY08E vs a 12.6x 6.7-yr ex-FY06 ex-FY07 median (2nd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Multiple: 7.1x FY08E vs a 13.3x 6.7-yr ex-FY06 ex-FY07 median (2nd percentile of its own range)  (+0.50 × 25%  =  +0.125)
     +  Growth vs own history: no FY08 revenue guide in numbers, Q1 2008 reported growth +10.3% vs a 5.4% 7-yr median  (+0.49 × 20%  =  +0.098)
     +  FY07 year-end net cash €7.02B, FY07 free cash flow before customer financing €3.43B, dividend €0.12 a year  (+0.30 × 15%  =  +0.045)
 
@@ -63,7 +63,7 @@
   EBIT* margin change (quarter)     +682.0bp  -1470.0bp  -2152.0bp  Programme charges and a weaker hedge …
   Order book growth                   +34.4%    -21.0%  -55.4%  Airlines cancel and stop ordering
   Airbus deliveries (quarter)          +7.0%    -18.0%  -25.0%  Airlines cannot finance new aircraft
-  Free cash flow margin (YTD)       +1953.5bp  -780.0bp  -2733.5bp  Advance payments dry up, stocks build
+  Free cash flow margin (YTD)       +1953.5bp  -840.0bp  -2793.5bp  Advance payments dry up, stocks build
   Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
 
   Bear composite:  1.00  →  Bear scenario price: ~€21  (model)  /  €14 (defined)
@@ -76,12 +76,12 @@
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          €2.23  (FY2008E: no EPS guide, FY05's €2.23 stands (FY2006 to FY2007 are excluded))
-  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2001 9.6x, 2002 10.5x, 2003 6.8x, 2004 9.9x, 2005 9.4x, 2008 6.0x]
+  Today's normalized EPS:          €2.11  (FY2008E: no EPS guide, FY05's €2.11 stands (FY2006 to FY2007 are excluded))
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2001 9.6x, 2002 10.5x, 2003 6.8x, 2004 11.0x, 2005 9.9x, 2008 6.4x]
   ────────────────────────────────────────────────────────────
-  UPDATED EPP:                     €20/share
-  Current €15 vs Updated EPP €20:  -25%  ✓ BELOW panic floor — deep-value zone
-  Bear €14 vs Updated EPP €20:  -30%  ← bear sits below the floor (multiple-driven)
+  UPDATED EPP:                     €19/share
+  Current €15 vs Updated EPP €19:  -21%  ✓ BELOW panic floor — deep-value zone
+  Bear €14 vs Updated EPP €19:  -26%  ← bear sits below the floor (multiple-driven)
   EPP-distance adjustment (v2):    +0.20 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -94,16 +94,16 @@
   Free cash flow margin (YTD)               -430.0    -2383.5   BASE floor (vs +1954 now)
   Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   €2.23 × (1+8.4%)² = €2.62
-  At 12x P/E (conservative):  €31/share
+  Conservative 2yr EPS:   €2.11 × (1+8.5%)² = €2.48
+  At 13x P/E (conservative):  €32/share
   + Cumul. dividends (2yr):  +€0.25/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     €31  (▲16 from €15)
-  Conservative total return:  +111% over 2yr  = +55%/yr
+  Conservative 2yr price:     €32  (▲17 from €15)
+  Conservative total return:  +117% over 2yr  = +58%/yr
 
-  At 6.7x the multiple is already near its 12x median, so the conservative
-  case is a growth question: breakeven at 12x needs FY2010E EPS of €1.23,
-  i.e. -25.7%/yr — the business, not the multiple, carries the risk.
+  At 7.1x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2010E EPS of €1.14,
+  i.e. -26.6%/yr — the business, not the multiple, carries the risk.
 
   ⑤ VOLATILITY CONTEXT
   ──────────────────────────────────────────────────────────────────────
@@ -122,30 +122,30 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        1.69   8.3x  €     14     3.7%     72.2%   -68.5pp  EPS -13.0%/yr (worst year FY01-FY05, capped at 0%); P/E to its 10th pct
-  BASE        2.72  12.6x  €     34    12.9%     20.7%    -7.8pp  EPS +10.4%/yr (Q1 reported revenue growth + margin + buyback); P/E at its 6.7-yr ex-FY06 ex-FY07 median
-  BULL        3.33  14.6x  €     49    45.1%      5.9%   +39.2pp  EPS +22.2%/yr (FY01-FY05 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       5.18  18.3x  €     95    38.2%      1.1%   +37.1pp  EPS +52.4%/yr (best 2-yr run FY01-FY05, at least BULL); P/E at its 90th pct
+  BEAR        1.60   8.5x  €     14     3.7%     72.2%   -68.5pp  EPS -13.0%/yr (worst year FY01-FY05, capped at 0%); P/E to its 10th pct
+  BASE        2.58  13.3x  €     34    12.9%     20.7%    -7.8pp  EPS +10.5%/yr (Q1 reported revenue growth + margin + buyback); P/E at its 6.7-yr ex-FY06 ex-FY07 median
+  BULL        3.06  15.2x  €     47    45.1%      5.9%   +39.2pp  EPS +20.5%/yr (FY01-FY05 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.64  18.3x  €     85    38.2%      1.1%   +37.1pp  EPS +48.3%/yr (best 2-yr run FY01-FY05, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): €63  /  Market EV: €21  /  Current: €15
-  Conservative EV (2yr, ④): €31 + €0.25 divs = €32 total value
-  Downside (→ Bear €14): 6.8%   Upside (→ Bull €49): 226.2%   Ratio B 0.03x  →  ◉ BUY
+  Proxy EV (2yr): €59  /  Market EV: €21  /  Current: €15
+  Conservative EV (2yr, ④): €32 + €0.25 divs = €33 total value
+  Downside (→ Bear €14): 6.8%   Upside (→ Bull €47): 212.9%   Ratio B 0.03x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from €15 the market needs €20 in two years —
-  at or below the BASE case. That is a market composite of 1.22 against a model
+  at or below the BASE case. That is a market composite of 1.00 against a model
   read of 3.75: the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.03x     -25%    +2.53  UNDERVALUED / BUY
-  Multiples one band richer (p25/p75/p90/max)    -0.06x     -25%    +2.75  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.07x     -25%    +2.42  UNDERVALUED / BUY
-  Scenario EPS +1.5pp/yr                          0.03x     -25%    +2.65  UNDERVALUED / BUY
-  Scenario EPS -1.5pp/yr                          0.03x     -25%    +2.53  UNDERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.03x     -25%    +2.83  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.03x     -44%    +2.53  UNDERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.03x     -25%    +2.53  UNDERVALUED / BUY
+  Main case                                       0.03x     -21%    +2.75  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.07x     -21%    +2.74  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.12x     -21%    +2.37  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.03x     -21%    +2.62  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.07x     -21%    +2.75  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.03x     -21%    +3.05  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.03x     -41%    +2.75  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.03x     -21%    +2.75  UNDERVALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -154,6 +154,6 @@
   (3) The FY08 outlook: 2008 revenues are expected above €40 billion on around 470 deliveries; 2008 EBIT* is expected at €1.8 billion (first-quarter 2008 release)
   (4) Airbus deliveries — 123 in Q1 2008 against 115 a year before (+7.0%): cash comes mostly on delivery
   (5) Capital return at 7x — dividend €0.12 a year: management's own read of the multiple
-  ◉ BUY  |  EPP floor €20  |  ADD below ~€29  |  TRIM above €49
+  ◉ BUY  |  EPP floor €19  |  ADD below ~€29  |  TRIM above €47
 ════════════════════════════════════════════════════════════════════════
 

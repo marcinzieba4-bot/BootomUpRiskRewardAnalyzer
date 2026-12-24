@@ -29,60 +29,44 @@ SOURCES = [
         "supports": "FY2010 income statement, share prices of 2010, market cycle"
     },
     {
-        "id": "EA1",
-        "published": "2002-04-22",
-        "filed": "file of 2002-04-19, no hour given, so used from the next trading day",
-        "title": "EADS Reference Document 2001",
-        "url": "https://www.eads.com/",
-        "supports": "FY2001 and FY2000 figures, share prices by month"
-    },
-    {
-        "id": "EA2",
+        "id": "RA3",
         "published": "2003-03-10",
-        "filed": "presentation of 2003-03-10, the day of the results release, which the company put out before the open",
-        "title": "EADS full-year 2002 results presentation",
-        "url": "https://www.eads.com/",
-        "supports": "EPS before goodwill and exceptionals 2002 and 2001"
+        "filed": "registered with the CNMV (Spain) as no. 13951 on 2003-03-10 at 08:18, before the Paris close",
+        "title": "EADS full-year 2002 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "EPS before goodwill and exceptionals 2002 and 2001 (scan, read by eye)"
     },
     {
-        "id": "EA4",
-        "published": "2005-03-09",
-        "filed": "presentation of 2005-03-09, the day of the results release, which the company put out before the open",
-        "title": "EADS full-year 2004 results presentation",
-        "url": "https://www.eads.com/",
-        "supports": "EPS before goodwill and exceptionals 2003"
+        "id": "RA4",
+        "published": "2004-03-08",
+        "filed": "registered with the CNMV (Spain) as no. 15979 on 2004-03-08 at 08:35, before the Paris close",
+        "title": "EADS full-year 2003 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "EPS before goodwill and exceptionals 2003 (scan, read by eye)"
     },
     {
-        "id": "EA5",
+        "id": "RA6",
         "published": "2006-03-08",
-        "filed": "presentation of 2006-03-08, the day of the results release, which the company put out before the open",
-        "title": "EADS full-year 2005 results presentation",
-        "url": "https://www.eads.com/",
-        "supports": "EPS before goodwill and exceptionals 2004, restated"
+        "filed": "registered with the CNMV (Spain) as no. 20169 on 2006-03-08 at 09:02, before the Paris close",
+        "title": "EADS full-year 2005 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "EPS 2005 and 2004 as reported (scan, read by eye)"
     },
     {
-        "id": "EA6",
+        "id": "RA7",
         "published": "2007-03-09",
-        "filed": "presentation of 2007-03-09, the day of the results release, which the company put out before the open",
-        "title": "EADS full-year 2006 results presentation",
-        "url": "https://www.eads.com/",
-        "supports": "EPS before goodwill and exceptionals 2005 and 2006, the one-time effects of 2006"
+        "filed": "registered with the CNMV (Spain) as no. 22914 on 2007-03-09 at 08:28, before the Paris close",
+        "title": "EADS full-year 2006 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "FY2006 figures, impact of the A380 and A350 on 2006 (scan, read by eye)"
     },
     {
-        "id": "EA8",
+        "id": "ES4",
         "published": "2008-03-11",
-        "filed": "presentation of 2008-03-11, the day of the results release, which the company put out before the open",
-        "title": "EADS full-year 2007 results presentation",
-        "url": "https://www.eads.com/",
-        "supports": "EPS before goodwill and exceptionals 2007"
-    },
-    {
-        "id": "EA10",
-        "published": "2009-03-10",
-        "filed": "report of 2009-03-10, the day of the results release, which the company put out before the open",
-        "title": "EADS unaudited condensed consolidated financial information, year 2008",
-        "url": "https://www.eads.com/",
-        "supports": "FY2008 income statement and share count"
+        "filed": "registered with the CNMV (Spain) as no. 25774 on 2008-03-11 at 08:57, before the Paris close",
+        "title": "EADS full-year 2007 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "Q4 and FY2007 figures by division, dividend, 2008 outlook"
     },
     {
         "id": "ES10",
@@ -162,10 +146,10 @@ PIT_PROFILE = {
 CURRENT_PRICE   = 22.42   # EUR, Euronext Paris close 2011-05-27, as traded
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
-PE_PCTL         = {'p5': 6.6, 'p10': 7.8, 'p25': 10.4, 'median': 13.1, 'p75': 18.9, 'p90': 26.4, 'max': 34.0}   # current-FY P/E over the window below
+PE_PCTL         = {'p5': 6.6, 'p10': 7.8, 'p25': 11.0, 'median': 14.0, 'p75': 18.9, 'p90': 26.4, 'max': 34.0}   # current-FY P/E over the window below
 PE_NOW_PCTL     = 100    # share of those daily P/Es at or below the AS_OF one
 WINDOW_LABEL    = '9.7-yr ex-FY06 ex-FY07 ex-FY09'   # P/E window: 2001-09-03 .. AS_OF, the price series' own start; the excluded years' days left out
-YEARLY_MIN_PE   = [('2001', 9.6, '2001-09-21'), ('2002', 10.5, '2002-10-07'), ('2003', 6.8, '2003-03-10'), ('2004', 9.9, '2004-03-22'), ('2005', 9.4, '2005-01-05'), ('2008', 4.9, '2008-10-16'), ('2010', 19.9, '2010-02-15'), ('2011', 26.2, '2011-01-03')]   # (calendar year, lowest P/E, date)
+YEARLY_MIN_PE   = [('2001', 9.6, '2001-09-21'), ('2002', 10.5, '2002-10-07'), ('2003', 6.8, '2003-03-10'), ('2004', 11.0, '2004-03-22'), ('2005', 9.9, '2005-01-05'), ('2008', 4.9, '2008-10-16'), ('2010', 19.9, '2010-02-15'), ('2011', 26.2, '2011-01-03')]   # (calendar year, lowest P/E, date)
 VOL_ANNUAL_PCT  = 0.302   # 1-yr realized, daily log returns
 VOL_BETA        = 0.70    # 1-yr beta vs S&P 500
 VOL_52W_LOW     = 15.73
@@ -173,10 +157,10 @@ VOL_52W_HIGH    = 23.10
 REF_LOW         = 15.80   # lowest close of the last 52 weeks, 2010-07-02
 REF_LOW_LABEL   = 'July'
 
-# ── FACTS: company history (ES27, EA1, EA2, EA4, EA5, EA6, EA8, EA10, ES10, ES18, ES23, vintage 2011-05-20) ──
-EPS_NORM      = {2001: 1.0, 2002: 0.87, 2003: 0.96, 2004: 1.68, 2005: 2.23, 2008: 1.95, 2010: 0.68}   # the company's EPS* before goodwill and exceptionals (amortisation and impairment of goodwill, fair-value adjustments from the EADS, Airbus and MBDA combinations, the dilution gain of 2001), each year from the latest presentation that prints it, on the average share count; FY06 is excluded: the company lists one-time effects on the A380, A400M and A350 of around €3.4 billion in EBIT* against €199 million of net income before goodwill and exceptionals (€0.25 a share), and publishes no figure without them; FY07 is excluded: a loss even on the company's own figure before goodwill and exceptionals, €-0.54 a share (€-0.56 as reported); FY09 is excluded: a loss as the company reports it, €-0.94 a share; its figure before one-offs is an EBIT* (€2.2 billion), not a figure per share; FY08 as reported, no figure before exceptionals reached; FY10 as reported, no figure before one-offs published yet
+# ── FACTS: company history (ES27, RA3, RA4, RA6, RA7, ES4, ES10, ES18, ES23, vintage 2011-05-20) ──
+EPS_NORM      = {2001: 1.0, 2002: 0.87, 2003: 0.96, 2004: 1.5, 2005: 2.11, 2008: 1.95, 2010: 0.68}   # two bases: 2001 to 2003 are the company's EPS before goodwill and exceptionals (amortisation of goodwill, fair-value adjustments from the EADS, Airbus and MBDA combinations, the dilution gain of 2001), 2004 on is EPS as reported unless a year's note below says otherwise; on the average share count; FY06 is excluded: the company's own full-year 2006 release puts the impact of the A380 issues at €2.5 billion and A350 charges at €0.5 billion, against €99 million of net income (€0.12 a share), and gives no figure per share without them; FY07 is excluded: a loss as the company reports it, €-0.56 a share; FY09 is excluded: a loss as the company reports it, €-0.94 a share; its figure before one-offs is an EBIT* (€2.2 billion), not a figure per share; FY10 as reported, no figure before one-offs published yet
 REVENUE_HIST  = {2001: 30.798, 2002: 29.901, 2003: 30.133, 2004: 31.761, 2005: 34.206, 2006: 39.434, 2007: 39.123, 2008: 43.265, 2009: 42.822, 2010: 45.752}   # revenues, EUR bn
-SHARES_HIST   = {2001: 807.296, 2002: 804.117, 2003: 800.957, 2004: 801.035, 2005: 794.734, 2006: 800.185, 2007: 803.128, 2008: 806.979, 2009: 809.699}   # average shares outstanding, millions
+SHARES_HIST   = {2001: 807.296, 2002: 804.117, 2003: 800.957, 2004: 801.035, 2005: 794.734, 2006: 800.185, 2008: 806.979, 2009: 809.699}   # average shares outstanding, millions
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2011E', 'FY11E', 'FY2013E', 'FY10'
 PREV_FY_MARGIN = 2.69   # EBIT* margin, FY10 EBIT* €1,231M / revenues €45,752M
 CHECK_NET_MARGIN = 1.21   # FY10 net income €553M / revenues, %, for the EPS check
@@ -304,7 +288,7 @@ CONS_EPS_CAGR = max(0.0, SCENARIO_CAGR["BASE"] - 0.02)
 CONS_EXIT_PE  = float(math.floor(PE_PCTL["median"]))
 
 # ── SIGNALS (thresholds frozen; values are the latest reported quarter) ───────
-# thresholds by rule T (retro/README.md, AIR; retro/facts/AIR.json, rule_t): BULL = the median of the annual changes of 2001-2006,
+# thresholds by rule T (retro/README.md, AIR; retro/facts/AIR.json, rule_t): BULL = the median of the annual changes of 2001-2006 (cash: 2003-2006),
 # XBULL = the best year, BASE = the worst year, BEAR = one median-to-worst step beyond the worst; retro/build_air.py re-derives
 # these numbers from the fact sheet's raw figures. Revenue, EBIT* margin and deliveries: the latest quarter; the order book: at the
 # quarter's end; free cash flow before customer financing: January to the quarter's end. Each against the year before
@@ -318,7 +302,7 @@ SIGNALS = [
      "Airlines cancel and stop ordering"),
     ("Airbus deliveries (quarter)", "% YoY", -18.0, -7.0, 5.0, 18.0, float(LATEST["deliv_pct"]), True,
      "Airlines cannot finance new aircraft"),
-    ("Free cash flow margin (YTD)", "bp YoY", -780.0, -430.0, -90.0, 520.0, float(LATEST["fcf_margin_bp"]), True,
+    ("Free cash flow margin (YTD)", "bp YoY", -840.0, -430.0, -30.0, 520.0, float(LATEST["fcf_margin_bp"]), True,
      "Advance payments dry up, stocks build"),
     (THEME_SIGNAL_NAME, "/4", 1.0, 2.0, 3.0, 4.0, 2.0, True,
      THEME_SIGNAL_TRIGGER),
