@@ -104438,6 +104438,9 @@ A is `https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports`,
   static page: read as "no robots.txt, no terms stated". It redirects each file to `ir-api.eqs.com`, whose robots.txt answers 404; neither host reserves its content (no
   `tdmrep.json`), and a `noindex` header concerns search engines. A strict reading of RFC 9309 would treat a 503 as closed. The coordinating session was told on 2026-12-24, before any set-up.
   rheinmetall.com's robots.txt closes none of the pages used.
+  **Legal pages, read on 2026-12-24.** Rheinmetall's imprint (https://www.rheinmetall.com/en/meta/navigations/footer/imprint) reserves nothing against text and data mining or AI. The reports used, 2002 to 2013, were searched for
+  such a notice and hold none, only "All rights reserved". EQS's legal notice (https://www.eqs.com/legal/legal-notice, read by the coordinating session, not opened here) forbids downloading "content from this website" for text and data
+  mining and AI. **A judgement:** that is read as EQS's own website and content, while the reports on `irpages2.eqs.com` are Rheinmetall's documents, linked by Rheinmetall and only stored by EQS. Nothing from `www.eqs.com` is used.
 - **Not used, on the sites' own terms:** `www.eqs-news.com` (its robots.txt closes it to ClaudeBot) and annualreports.com's PDFs. Not worked around.
 - **Read in scripted excerpts. Not read:** the German originals (which prevail), conference calls and slides, the parent company's accounts, voting-rights notices.
 
