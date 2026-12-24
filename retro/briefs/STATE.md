@@ -13,14 +13,15 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
-| LRCX | 2008-2009 | session_01XUZFMiQTmVrunop1kFD1kV | 12-24 10:06 | running |
-| ORCL | 2008-2009 | session_01XUZFMizHjvruhP5g16MSpb | 12-24 10:06 | running |
-| PANW | 2008-2026 | session_01XUZFMmUqWytSpDvCH2CZXr | 12-24 10:06 | running |
-| SAP | 2008-2009 | session_01XUZFMiycoezpBaq5d9PJjC | 12-24 10:06 | running |
+| LRCX | 2008-2009 | session_01XUZFMiQTmVrunop1kFD1kV | 12-24 10:06 | DONE 5f28496faa, to check |
+| ORCL | 2008-2009 | session_01XUZFMizHjvruhP5g16MSpb | 12-24 10:06 | merged |
+| PANW | 2008-2026 | session_01XUZFMmUqWytSpDvCH2CZXr | 12-24 10:06 | DONE deaf6ef43c, checking |
+| SAP | 2008-2009 | session_01XUZFMiycoezpBaq5d9PJjC | 12-24 10:06 | merged |
 | CSCO | 2008-2009 | session_01XUZFMi8ruJZHDKFUdKiEkK | 12-24 10:06 | merged 12-24: 105 dates, CHEAP 105 (every signal at BEAR would move 22, a five-year window 18) |
 | NOW | 2008-2021 | session_01XUZFMkyiZUnab7ScbkTahm | 12-24 10:06 | running; builds 2012-06-29 to 2017-12-29 |
 | INTU | 2008-2009 | session_01XUZFMmbsw2t18Qo54Dgthm | 12-24 10:06 | merged 12-24: 105 dates, CHEAP 105 (every signal at BEAR would move 25; FY2002 kept 0) |
 | CSCO | 2010-2013 | session_01XUZFMk9bMnWtpVAGWQmniB | 12-24 10:29 | running |
+| INTU | 2010-2013 | session_01XUZFMmpQVqWRohAy2KCgps | 12-24 10:31 | running |
 
 ## Decisions given to sessions
 
