@@ -26,8 +26,18 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 
 ## Decisions given to sessions
 
-- 2026-12-24, SU (and AIR): the French register is not used. Read first-hand on 2026-12-24: fr.ftp.opendatasoft.com/robots.txt closes the whole
+- 2026-12-24, SU (and AIR): the French register's site and file host are not used. Read first-hand on 2026-12-24: fr.ftp.opendatasoft.com/robots.txt closes the whole
   host to every robot, and www.info-financiere.gouv.fr/robots.txt closes `/api/`. My briefs had named the register, and I had queried its `/api/`
-  twice on 2026-12-23 before reading that line; both briefs are corrected. SU made one listing query and downloaded no file. Only the owner can
-  make an exception; asked in the chat. SU reports the count of refused dates if it passes about 30 of 105. The merged SGO and OR series used the
-  same file host: reported to the owner, not changed here.
+  twice on 2026-12-23 before reading that line; both briefs are corrected. SU made one listing query and downloaded no file. No
+  exception is needed: the publisher's own open-data server, echanges.dila.gouv.fr/OPENDATA/AMF/, holds the same files (found by SU; checked here: no
+  robots.txt, open index, Licence Ouverte 2.0 in the publisher's access sheet, attribution asked). SU and AIR use that. The merged SGO and OR series
+  link to the closed host: reported to the owner, not changed here; their links could be pointed at this server.
+
+- 2026-12-24, SIE, MBG (asked by both), SU and ETN: Yahoo's series corrected in `retro/retro_tool.py`, in the decoded chart only, in one commit on the
+  coordinating branch (the four sessions merge it; use it as BASE_REF in chk.sh). Factors without an event: SIE.DE 1.03196 before 2013-07-08 and
+  1.109312 before 2020-09-28, MBG.DE 1.202288 before 2021-12-10, SU.PA 1.012041 before 2007-03-08. Every close from 2002 (SIE), 1999 (MBG) and 2000
+  (SU) is on its tick with them. SIE.DE: EUR 0.534 of 2010-02-08 was never paid (6-K 0000950123-10-042522). ETN: $0.073 of 2020-05-13 is $0.73 (10-Q
+  0001551182-20-000167). Old and new tool give the same closes and dividends for 20 other symbols; EA not compared (its price host answered 403;
+  its code path returns before these functions).
+- Open for SU: Yahoo lists EUR 2.292 on 2014-05-14 and EUR 0.19 on 2018-05-02. Neither fits its neighbours. Scoring only; the SU session names the
+  declared amounts with their sources, then they are corrected in the shared tool before any outcome that crosses those days is computed.
