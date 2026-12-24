@@ -9020,6 +9020,11 @@ try:
         for y in (int(cutoff[:4]), int(cutoff[:4]) + 1):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "core_m": 99999,
                                 "core_base_m": 1.0, "core_note": "PLANTED"})
+        # (ETN 2014-2017) later outlooks for organic sales and currency, and a later end of an agreed deal
+        for y in (int(cutoff[:4]), int(cutoff[:4]) + 1):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "organic": [-50, -40],
+                                "fx": -40, "fx_note": "PLANTED"})
+        f["notes"].append({"published": later, "source": last["source"], "topic": "deal", "text": "PLANTED", "quote": "PLANTED", "ends": True})
     # </ETN firewall block>
     # <RTX firewall block>
     if TICKER == "RTX":    # absurd full-year actuals on the planted print for the year after the latest vintage or Q4 print, a later vintage whose

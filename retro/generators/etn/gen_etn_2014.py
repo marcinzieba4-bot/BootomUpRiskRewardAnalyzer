@@ -395,7 +395,7 @@ for sid, y in TEN_K.items():
          "theme_reads": {
              "CLOUD": f"is not applied: {fyl} does not mention the cloud, and data centers are one of the places that use its power equipment: '{use.rstrip('.')}'",
              "ECOMMERCE": f"is not applied: {fyl} mentions no online or retail trade, and the Electrical segments sell through distributors: '{dist.rstrip('.')}'",
-             "STREAMING": f"is not applied: {fyl} reports no television network or pay-TV service",
+             "STREAMING": f"is not applied: {fyl} reports no television network and no pay-television service",
              "ENERGY_TRANSITION": f"is not applied: {fyl} reports no oil, gas or coal reserves and no refining; oil and gas and renewable energy are both customers' markets: '{hyd}'"}}
     if y >= 2014:
         v["normalization"] += " and 2014's legal settlements and gain on the aerospace units sold (no figure without only these is published)"

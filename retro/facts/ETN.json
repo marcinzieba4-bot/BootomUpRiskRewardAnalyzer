@@ -2392,7 +2392,7 @@
    "theme_reads": {
     "CLOUD": "is not applied: the FY2013 10-K does not mention the cloud, and data centers are one of the places that use its power equipment: 'These products are used wherever there is a demand for electrical power in commercial buildings, data centers, residences, apartment and office buildings, hospitals, factories, and utilities'",
     "ECOMMERCE": "is not applied: the FY2013 10-K mentions no online or retail trade, and the Electrical segments sell through distributors: 'In 2013, 17% of these segment's sales were made to four large distributors of electrical products and electrical systems and services'",
-    "STREAMING": "is not applied: the FY2013 10-K reports no television network or pay-TV service",
+    "STREAMING": "is not applied: the FY2013 10-K reports no television network and no pay-television service",
     "ENERGY_TRANSITION": "is not applied: the FY2013 10-K reports no oil, gas or coal reserves and no refining; oil and gas and renewable energy are both customers' markets: 'The principal markets for the Hydraulics segment include oil and gas, renewable energy, marine, agriculture'"
    }
   },
@@ -2546,7 +2546,7 @@
    "theme_reads": {
     "CLOUD": "is not applied: the FY2014 10-K does not mention the cloud, and data centers are one of the places that use its power equipment: 'These products are used wherever there is a demand for electrical power in commercial buildings, data centers, residences, apartment and office buildings, hospitals, factories, and utilities'",
     "ECOMMERCE": "is not applied: the FY2014 10-K mentions no online or retail trade, and the Electrical segments sell through distributors: 'In 2014, 18% of these segments' sales were made to four large distributors of electrical products and electrical systems and services'",
-    "STREAMING": "is not applied: the FY2014 10-K reports no television network or pay-TV service",
+    "STREAMING": "is not applied: the FY2014 10-K reports no television network and no pay-television service",
     "ENERGY_TRANSITION": "is not applied: the FY2014 10-K reports no oil, gas or coal reserves and no refining; oil and gas and renewable energy are both customers' markets: 'The principal markets for the Hydraulics segment include oil and gas, renewable energy, marine, agriculture'"
    }
   },
@@ -2700,7 +2700,7 @@
    "theme_reads": {
     "CLOUD": "is not applied: the FY2015 10-K does not mention the cloud, and data centers are one of the places that use its power equipment: 'These products are used wherever there is a demand for electrical power in commercial buildings, data centers, residences, apartment and office buildings, hospitals, factories, utilities, and industrial and energy facilities'",
     "ECOMMERCE": "is not applied: the FY2015 10-K mentions no online or retail trade, and the Electrical segments sell through distributors: 'In 2015, 15% of these segments' sales were made to four large distributors of electrical products and electrical systems and services'",
-    "STREAMING": "is not applied: the FY2015 10-K reports no television network or pay-TV service",
+    "STREAMING": "is not applied: the FY2015 10-K reports no television network and no pay-television service",
     "ENERGY_TRANSITION": "is not applied: the FY2015 10-K reports no oil, gas or coal reserves and no refining; oil and gas and renewable energy are both customers' markets: 'The principal markets for the Hydraulics segment include oil and gas, renewable energy, marine, agriculture'"
    }
   },
@@ -2855,7 +2855,7 @@
    "theme_reads": {
     "CLOUD": "is not applied: the FY2016 10-K does not mention the cloud, and data centers are one of the places that use its power equipment: 'These products are used wherever there is a demand for electrical power in commercial buildings, data centers, residences, apartment and office buildings, hospitals, factories, utilities, and industrial and energy facilities'",
     "ECOMMERCE": "is not applied: the FY2016 10-K mentions no online or retail trade, and the Electrical segments sell through distributors: 'In 2016, 16% of these segments' sales were made to seven large distributors of electrical products and electrical systems and services'",
-    "STREAMING": "is not applied: the FY2016 10-K reports no television network or pay-TV service",
+    "STREAMING": "is not applied: the FY2016 10-K reports no television network and no pay-television service",
     "ENERGY_TRANSITION": "is not applied: the FY2016 10-K reports no oil, gas or coal reserves and no refining; oil and gas and renewable energy are both customers' markets: 'The principal markets for the Hydraulics segment include renewable energy, marine, agriculture, oil and gas'"
    }
   }

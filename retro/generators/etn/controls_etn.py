@@ -9,6 +9,7 @@ markets; full-year actuals raise EPS $0.10; each vintage's last-year EPS and net
 fields too; the dividend becomes $9.99; each note's text and each new name changes. Four processes, under a minute for two years.
 
     --start 2010-01-01 --end 2013-12-31 --from 2009-07-01 --to 2013-12-31      # ETN 2010-2013
+    --start 2014-01-01 --end 2017-12-31 --from 2013-07-01 --to 2017-12-31      # ETN 2014-2017
 """
 import argparse
 import contextlib
@@ -73,7 +74,7 @@ def bump_recast(x):
 
 def bump(k, by):
     def f(g):
-        if k in ("outgrow_m", "core_m"):
+        if k in ("outgrow_m", "core_m", "fx"):
             g[k] += by
             return
         t = g[k]["pct"] if k == "q_markets" else g[k]
@@ -81,7 +82,7 @@ def bump(k, by):
     return f
 
 
-G = {"core_m": 500, "eps_guide": 0.1, "op_eps_guide": 0.1, "markets": 5, "outgrow_m": 500, "reported": 5, "q_markets": 5}
+G = {"core_m": 500, "eps_guide": 0.1, "op_eps_guide": 0.1, "markets": 5, "outgrow_m": 500, "reported": 5, "q_markets": 5, "organic": 5, "fx": -5}
 KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, net sales +10%", bump_print),
          "text": ("prints", lambda x: f"{x['quarter']} print, sentence on markets", lambda x: x.update(outlook="CTRL")),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS and net sales up", bump_vintage),
