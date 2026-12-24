@@ -7,7 +7,7 @@ does (a fact that changes nothing is 'inert').
 
 Each print's EBT and each sector's EBIT are raised EUR 100M and its Defence backlog EUR 500M (margins and growth re-derived); each vintage's last-year
 EPS is raised 0.01 and its dividend set to 9.99; each outlook's words are replaced; the 2007 sales figure is raised EUR 5 billion; each event's text is
-replaced. PART=k/n runs every nth control.
+replaced. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31. PART=k/n runs every nth control.
 """
 import argparse
 import contextlib
@@ -71,6 +71,9 @@ def sales_figure(g):
     v = [h for h in facts0["history_vintages"] if h["published"] <= g["published"]][-1]["revenue_eur_b"]
     g["sales_b"] += 5.0
     g["sales_growth"] = round((g["sales_b"] / v[max(v)] - 1) * 100, 1)
+    if "sales_range_b" in g:
+        g["sales_range_b"] = [x + 5.0 for x in g["sales_range_b"]]
+        g["sales_growth_range"] = [round((x / v[max(v)] - 1) * 100, 1) for x in g["sales_range_b"]]
 
 
 inside = lambda x: a.frm <= x["published"] <= a.to
@@ -95,6 +98,9 @@ for i, g in enumerate(facts0["guides"]):
 for i, x in enumerate(facts0["capital_events"]):
     if inside(x):
         cs.append((f"capital event of {x['published']}, text replaced", x["published"], lambda f, i=i: f["capital_events"][i].update(text="CONTROL")))
+for i, x in enumerate(facts0.get("strategy_events", [])):
+    if inside(x):
+        cs.append((f"strategy event of {x['published']}, text replaced", x["published"], lambda f, i=i: f["strategy_events"][i].update(text="CONTROL")))
 PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
 cs = cs[PART[0]::PART[1]]
 try:
