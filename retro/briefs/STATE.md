@@ -45,13 +45,15 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ADS | 2018-2021 | session_01XUZFMiBSvXEcRmjDPzXhGj | 12-24 03:07 | merged 12-24: 209 dates, RICH 153, FAIR 47, CHEAP 9 (the frozen margin step of 2021 holds 34) |
 | RHM | 2014-2017 | session_01XUZFMmYZzr5P4fdDbAQhw7 | 12-24 03:17 | merged 12-24: 208 dates, RICH 116, CHEAP 70, FAIR 22 (2013 and 2014 out as distorted years holds 88) |
 | MBG | 2014-2017 | session_01XUZFMksK6KLuweaF1n3ga2 | 12-24 03:17 | merged 12-24: 206 dates, CHEAP 153, FAIR 43, RICH 10; 3 of Feb 2014 refused (2013 without its special items moves 128) |
-| SU | 2014-2017 | session_01XUZFMmvzden11o4rew3DRF | 12-24 03:24 | running |
+| SU | 2014-2017 | session_01XUZFMmvzden11o4rew3DRF | 12-24 03:24 | merged 12-24: 208 dates, RICH 208 (2009 sets BEAR; without it 7 move) |
 | RTX | 2018-2021 | session_01XUZFMj119m1NiYm688Ecdx | 12-24 03:27 | running |
 | ORLY | 2022-2026 | session_01XUZFMjXELbuj6aWQ6kTzCZ | 12-24 03:29 | merged 12-24: 259 dates, RICH 220, CHEAP 27, FAIR 12. Last range |
 | BA | 2022-2026 | session_01XUZFMmWMJof57fJcdGKQiB | 12-24 03:31 | merged 12-24: 259 dates, CHEAP 259, all on 2018 EPS (2025 kept would move 47; 2019 at a derived figure 231). Last range |
 | ETN | 2022-2026 | session_01XUZFMmqeQqSPbWc21CJbRL | 12-24 03:41 | running |
 | ADS | 2022-2026 | session_01XUZFMmjanemaizCLrkUumv | 12-24 03:41 | running |
 | RHM | 2018-2021 | session_01XUZFMnB9vGwfdpqrfBQJnU | 12-24 03:53 | running |
+| AIR | 2014-2017 | session_01XUZFMiazH3CdyCYHY96cHR | 12-24 04:02 | running |
+| MBG | 2018-2021 | session_01XUZFMjH62VAPmPtniLY9LU | 12-24 04:02 | running |
 
 ## Decisions given to sessions
 
