@@ -60,6 +60,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | RHM | 2022-2026 | session_01XUZFMmNZzxPwhLQtWzA2v8 | 12-24 04:41 | running |
 | MBG | 2022-2026 | session_01XUZFMjKe4yCNqAZ5EwSX6v | 12-24 04:41 | running |
 | SU | 2022-2026 | session_01XUZFMmEquHjj9ivJj1FKU4 | 12-24 04:53 | running |
+| AIR | 2022-2026 | session_01XUZFMha5gipqDqnK95uGU2 | 12-24 05:06 | running |
 
 ## Decisions given to sessions
 
