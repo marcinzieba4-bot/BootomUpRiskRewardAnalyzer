@@ -3,6 +3,7 @@
  "_doc_2010_2013": "2010-2013 appended by retro/generators/sap/gen_sap_2010.py from the 20-F and 6-K filings of those years; the 2008-2009 facts are unchanged (asserted by hash).",
  "_doc_2014_2017": "2014-2017 appended by retro/generators/sap/gen_sap_2014.py from the 20-F and 6-K filings of those years; the 2008-2013 facts are unchanged (asserted by hash).",
  "_doc_2018_2021": "2018-2021 appended by retro/generators/sap/gen_sap_2018.py from the 20-F and 6-K filings of those years; the 2008-2017 facts are unchanged (asserted by hash).",
+ "_doc_2022_2026": "2022-2026 appended by retro/generators/sap/gen_sap_2022.py from the 20-F and 6-K filings of those years; the 2008-2021 facts are unchanged (asserted by hash).",
  "ticker": "SAP",
  "listed_on": "1998-04-09 (first day of the price series)",
  "sources": {
@@ -753,6 +754,209 @@
    "filed": "released 2021-10-21, before the 6-K",
    "title": "SAP Q3 2021 quarterly statement",
    "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465921129675/tm2130746d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA108": {
+   "published": "2022-01-13",
+   "filed": "released 2022-01-13, before the 6-K",
+   "title": "SAP release on its preliminary 2021 results",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465922004251/tm223003d1_ex99-1.htm",
+   "supports": "preliminary figures for 2021, outlook for 2022"
+  },
+  "SA109": {
+   "published": "2022-01-27",
+   "filed": "released 2022-01-27, before the 6-K",
+   "title": "SAP Q4 2021 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465922008576/tm224644d1_ex99-1.htm",
+   "supports": "income statements of the quarter and the year (printed as page images), outlook"
+  },
+  "SA110": {
+   "published": "2022-02-24",
+   "filed": "released 2022-02-24, before the 6-K",
+   "title": "SAP release on the dividend for 2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465922026352/tm2133773d2_ex99-1.htm",
+   "supports": "the dividend recommended for 2021"
+  },
+  "SA111": {
+   "published": "2022-03-03",
+   "filed": "accepted 2022-03-03 13:02 German time, during the session",
+   "title": "SAP FY2021 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465922029675/sap-20211231x20f.htm",
+   "supports": "income statement, cash flow statement, share price at year-end"
+  },
+  "SA112": {
+   "published": "2022-04-22",
+   "filed": "released 2022-04-22, before the 6-K",
+   "title": "SAP Q1 2022 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465922049353/tm2213341d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA113": {
+   "published": "2022-07-21",
+   "filed": "released 2022-07-21, before the 6-K",
+   "title": "SAP Q2 2022 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465922082561/tm2221653d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA114": {
+   "published": "2022-10-25",
+   "filed": "released 2022-10-25, before the 6-K",
+   "title": "SAP Q3 2022 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465922111300/tm2228876d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA115": {
+   "published": "2023-01-26",
+   "filed": "released 2023-01-26, before the 6-K",
+   "title": "SAP Q4 2022 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465923007144/tm234497d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA116": {
+   "published": "2023-02-22",
+   "filed": "released 2023-02-22, before the 6-K",
+   "title": "SAP release on the dividend for 2022",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465923024514/tm237666d1_ex99-1.htm",
+   "supports": "the dividend recommended for 2022"
+  },
+  "SA117": {
+   "published": "2023-03-02",
+   "filed": "accepted 2023-03-02 13:02 German time, during the session",
+   "title": "SAP FY2022 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465923027626/sap-20221231x20f.htm",
+   "supports": "income statement, cash flow statement, share price at year-end"
+  },
+  "SA118": {
+   "published": "2023-04-21",
+   "filed": "released 2023-04-21, before the 6-K",
+   "title": "SAP Q1 2023 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465923048563/tm2313409d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook, 2022 recast for continuing operations"
+  },
+  "SA119": {
+   "published": "2023-07-20",
+   "filed": "released 2023-07-20, before the 6-K",
+   "title": "SAP Q2 2023 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465923083597/tm2321795d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA120": {
+   "published": "2023-10-18",
+   "filed": "released 2023-10-18, before the 6-K",
+   "title": "SAP Q3 2023 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465923110264/tm2328766d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA121": {
+   "published": "2024-01-23",
+   "filed": "released 2024-01-23, before the 6-K",
+   "title": "SAP Q4 2023 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465924006500/tm244006d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA122": {
+   "published": "2024-02-21",
+   "filed": "released 2024-02-21, before the 6-K",
+   "title": "SAP release on the dividend for 2023",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465924026342/tm246987d1_ex99-1.htm",
+   "supports": "the dividend recommended for 2023"
+  },
+  "SA123": {
+   "published": "2024-02-29",
+   "filed": "accepted 2024-02-29 13:01 German time, during the session",
+   "title": "SAP FY2023 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465924029038/sap-20231231x20f.htm",
+   "supports": "income statement, cash flow statement, share price at year-end"
+  },
+  "SA124": {
+   "published": "2024-04-22",
+   "filed": "released 2024-04-22, before the 6-K",
+   "title": "SAP Q1 2024 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465924050758/tm2412483d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA125": {
+   "published": "2024-07-22",
+   "filed": "released 2024-07-22, before the 6-K",
+   "title": "SAP Q2 2024 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465924082105/tm2419988d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA126": {
+   "published": "2024-10-21",
+   "filed": "released 2024-10-21, before the 6-K",
+   "title": "SAP Q3 2024 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465924110719/tm2426630d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA127": {
+   "published": "2025-01-28",
+   "filed": "released 2025-01-28, before the 6-K",
+   "title": "SAP Q4 2024 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465925006886/tm254685d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA128": {
+   "published": "2025-02-27",
+   "filed": "accepted 2025-02-27 14:00 German time, during the session",
+   "title": "SAP FY2024 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465925017815/sap-20241224x20f.htm",
+   "supports": "income statement, cash flow statement, share price at year-end"
+  },
+  "SA129": {
+   "published": "2025-04-22",
+   "filed": "released 2025-04-22, before the 6-K",
+   "title": "SAP Q1 2025 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465925038859/tm2512979d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA130": {
+   "published": "2025-07-22",
+   "filed": "released 2025-07-22, before the 6-K",
+   "title": "SAP Q2 2025 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465925070485/tm2521516d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA131": {
+   "published": "2025-10-22",
+   "filed": "released 2025-10-22, before the 6-K",
+   "title": "SAP Q3 2025 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465925102307/tm2529346d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA132": {
+   "published": "2026-01-29",
+   "filed": "released 2026-01-29, before the 6-K",
+   "title": "SAP Q4 2025 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926009465/tm264433d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA133": {
+   "published": "2026-02-26",
+   "filed": "accepted 2026-02-26 13:01 German time, during the session",
+   "title": "SAP FY2025 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926020058/sap-20251231x20f.htm",
+   "supports": "income statement, cash flow statement, share price at year-end"
+  },
+  "SA134": {
+   "published": "2026-04-23",
+   "filed": "released 2026-04-23, before the 6-K",
+   "title": "SAP Q1 2026 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926049650/tm2612672d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA135": {
+   "published": "2026-07-23",
+   "filed": "released 2026-07-23, before the 6-K",
+   "title": "SAP Q2 2026 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926087251/tm2621275d1_ex99-1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  "SA136": {
+   "published": "2026-10-21",
+   "filed": "released 2026-10-21, before the 6-K",
+   "title": "SAP Q3 2026 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
    "supports": "income statement of the quarter, outlook"
   }
  },
@@ -3022,6 +3226,1094 @@
    },
    "pe_window_start": null,
    "normalization": "diluted earnings per share, each year from the latest 20-F that prints it: IFRS",
+   "accounts": "IFRS"
+  },
+  {
+   "published": "2022-03-03",
+   "sources": [
+    "SA74",
+    "SA80",
+    "SA86",
+    "SA93",
+    "SA102",
+    "SA111"
+   ],
+   "company": "SAP SE",
+   "exchange": "Xetra",
+   "listed_symbol": "SAP",
+   "fy_label": "FY21",
+   "business_line": "business software, cloud subscriptions, support and services",
+   "eps_normalized": {
+    "2012": 2.35,
+    "2013": 2.78,
+    "2014": 2.74,
+    "2015": 2.56,
+    "2016": 3.04,
+    "2017": 3.35,
+    "2018": 3.42,
+    "2019": 2.78,
+    "2020": 4.35,
+    "2021": 4.46
+   },
+   "eps_sources": {
+    "2012": "SA74",
+    "2013": "SA80",
+    "2014": "SA86",
+    "2015": "SA93",
+    "2016": "SA102",
+    "2017": "SA102",
+    "2018": "SA102",
+    "2019": "SA111",
+    "2020": "SA111",
+    "2021": "SA111"
+   },
+   "eps_as_published": {
+    "2012": 2.35,
+    "2013": 2.78,
+    "2014": 2.74,
+    "2015": 2.56,
+    "2016": 3.04,
+    "2017": 3.35,
+    "2018": 3.42,
+    "2019": 2.78,
+    "2020": 4.35,
+    "2021": 4.46
+   },
+   "eps_basis": {
+    "2012": "IFRS",
+    "2013": "IFRS",
+    "2014": "IFRS",
+    "2015": "IFRS",
+    "2016": "IFRS",
+    "2017": "IFRS",
+    "2018": "IFRS",
+    "2019": "IFRS",
+    "2020": "IFRS",
+    "2021": "IFRS"
+   },
+   "excluded_years": {},
+   "revenue_eur_b": {
+    "2012": 16.223,
+    "2013": 16.815,
+    "2014": 17.56,
+    "2015": 20.793,
+    "2016": 22.062,
+    "2017": 23.461,
+    "2018": 24.708,
+    "2019": 27.553,
+    "2020": 27.338,
+    "2021": 27.842
+   },
+   "revenue_label": "total revenue as the latest 20-F prints it: IFRS",
+   "shares_m": {
+    "2012": 1193.0,
+    "2013": 1195.0,
+    "2014": 1197.0,
+    "2015": 1198.0,
+    "2016": 1199.0,
+    "2017": 1198.0,
+    "2018": 1194.0,
+    "2019": 1194.0,
+    "2020": 1182.0,
+    "2021": 1180.0
+   },
+   "shares_all_diluted": true,
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 16.72,
+   "prev_fy_op_margin_note": "FY21 IFRS operating profit €4,656M / total revenue €27,842M (SAP FY2021 20-F)",
+   "prev_fy_pretax_margin": 24.59,
+   "prev_fy_pretax_margin_note": "FY21 profit before tax €6,847M / total revenue €27,842M (SAP FY2021 20-F)",
+   "prev_fy_sales_growth": 1.8,
+   "prev_fy_software_pct": -10.8,
+   "prev_fy_support_pct": -0.8,
+   "tax_rate": 0.2148,
+   "tax_note": "FY21 income tax expense €1,471M / €6,847M (SAP FY2021 20-F)",
+   "fcf_label": "FY21",
+   "fcf_b": 5.42,
+   "fcf_note": "net cash flows from operating activities €6,223M less purchases of intangible assets and property, plant and equipment €800M",
+   "cash_b": 8.9,
+   "dividend_annual": 1.95,
+   "dividend_note": "the FY21 dividend the Executive Board intends to propose, without the extraordinary €0.50 for the 50th anniversary (SAP FY2021 20-F)",
+   "cash_return_text": "SAP bought back no shares in 2021",
+   "groups": [
+    [
+     "Software licences",
+     3.248,
+     -10.8
+    ],
+    [
+     "Cloud",
+     9.418,
+     16.6
+    ],
+    [
+     "Software support",
+     11.412,
+     -0.8
+    ],
+    [
+     "Services",
+     3.764,
+     -8.4
+    ]
+   ],
+   "groups_basis": "FY21 revenue by line (SAP FY2021 20-F)",
+   "kind": "DURABLE",
+   "why": "'We derive our revenue from fees charged to our customers for the use of our cloud offerings, for licenses to our on-premise software products, and for standardized and premium support services, consulting, customer-specific software developments, training, and other services.' (FY2021 20-F); the report does not call its business cyclical",
+   "services_share": 13.5,
+   "theme_reads": {
+    "CLOUD": {
+     "doc": "FY2021 20-F",
+     "risk": "Price pressure, cost increases, and loss of market share through traditional, new, and especially cooperating competitors and hyperscalers",
+     "effect": "Adverse, near-term revenue effects due to increasing cloud business and conversions from on-premise licenses to cloud subscriptions from existing SAP customers",
+     "offering": "the use of our cloud offerings",
+     "risk_short": "'price pressure, cost increases, and loss of market share' through competitors 'and hyperscalers'",
+     "offering_short": "'cloud offerings'"
+    },
+    "ECOMMERCE": {
+     "doc": "FY2021 20-F",
+     "scope": "physical retail",
+     "words": "SAP runs no stores, and the report names e-commerce only as something it sells software for ('developing and marketing integrated product and service solutions for e-commerce')"
+    },
+    "STREAMING": {
+     "doc": "FY2021 20-F",
+     "scope": "linear TV and pay-TV",
+     "words": "SAP owns no TV network or pay-TV bundle, and the report has no word on streaming or pay-TV"
+    },
+    "ENERGY_TRANSITION": {
+     "doc": "FY2021 20-F",
+     "scope": "oil, gas and coal",
+     "words": "SAP holds no reserves, and the report's words are about its own emissions ('SAP is committed to the goal set by the Paris Agreement of limiting global warming to 1.5 degrees Celsius')"
+    },
+    "EV": {
+     "doc": "FY2021 20-F",
+     "scope": "combustion-engine cars, their parts suppliers and fuel retail",
+     "words": "SAP makes no cars or parts, and the report names electric vehicles for its own company cars ('employees will no longer be able to order vehicles with internal combustion engines (ICEV) or plug-in hybrid electric vehicles (PHEV) as company cars')"
+    },
+    "CRYPTO": {
+     "doc": "FY2021 20-F",
+     "scope": "payment networks, banks, exchanges and remittance",
+     "words": "SAP runs none of these, and the report names blockchain only as a technology its software uses, with no word on cryptocurrencies"
+    },
+    "GENAI": {
+     "doc": "FY2021 20-F",
+     "listed": false,
+     "words": "names artificial intelligence as something SAP builds into its own software ('Intelligent enterprises use data with embedded artificial intelligence (AI)') and not as a rival to it"
+    }
+   },
+   "pe_window_start": null,
+   "normalization": "diluted earnings per share, each year from the latest 20-F that prints it: IFRS",
+   "accounts": "IFRS"
+  },
+  {
+   "published": "2023-03-02",
+   "sources": [
+    "SA80",
+    "SA86",
+    "SA93",
+    "SA102",
+    "SA111",
+    "SA117"
+   ],
+   "company": "SAP SE",
+   "exchange": "Xetra",
+   "listed_symbol": "SAP",
+   "fy_label": "FY22",
+   "business_line": "business software, cloud subscriptions, support and services",
+   "eps_normalized": {
+    "2013": 2.78,
+    "2014": 2.74,
+    "2015": 2.56,
+    "2016": 3.04,
+    "2017": 3.35,
+    "2018": 3.42,
+    "2019": 2.78,
+    "2020": 4.35,
+    "2021": 4.46,
+    "2022": 1.94
+   },
+   "eps_sources": {
+    "2013": "SA80",
+    "2014": "SA86",
+    "2015": "SA93",
+    "2016": "SA102",
+    "2017": "SA102",
+    "2018": "SA102",
+    "2019": "SA111",
+    "2020": "SA117",
+    "2021": "SA117",
+    "2022": "SA117"
+   },
+   "eps_as_published": {
+    "2013": 2.78,
+    "2014": 2.74,
+    "2015": 2.56,
+    "2016": 3.04,
+    "2017": 3.35,
+    "2018": 3.42,
+    "2019": 2.78,
+    "2020": 4.35,
+    "2021": 4.46,
+    "2022": 1.94
+   },
+   "eps_basis": {
+    "2013": "IFRS",
+    "2014": "IFRS",
+    "2015": "IFRS",
+    "2016": "IFRS",
+    "2017": "IFRS",
+    "2018": "IFRS",
+    "2019": "IFRS",
+    "2020": "IFRS",
+    "2021": "IFRS",
+    "2022": "IFRS"
+   },
+   "excluded_years": {},
+   "revenue_eur_b": {
+    "2013": 16.815,
+    "2014": 17.56,
+    "2015": 20.793,
+    "2016": 22.062,
+    "2017": 23.461,
+    "2018": 24.708,
+    "2019": 27.553,
+    "2020": 27.338,
+    "2021": 27.842,
+    "2022": 30.871
+   },
+   "revenue_label": "total revenue as the latest 20-F prints it: IFRS",
+   "shares_m": {
+    "2013": 1195.0,
+    "2014": 1197.0,
+    "2015": 1198.0,
+    "2016": 1199.0,
+    "2017": 1198.0,
+    "2018": 1194.0,
+    "2019": 1194.0,
+    "2020": 1182.0,
+    "2021": 1180.0,
+    "2022": 1175.0
+   },
+   "shares_all_diluted": true,
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 15.13,
+   "prev_fy_op_margin_note": "FY22 IFRS operating profit €4,670M / total revenue €30,871M (SAP FY2022 20-F)",
+   "prev_fy_pretax_margin": 10.01,
+   "prev_fy_pretax_margin_note": "FY22 profit before tax €3,090M / total revenue €30,871M (SAP FY2022 20-F)",
+   "prev_fy_sales_growth": 10.9,
+   "prev_fy_software_pct": -36.7,
+   "prev_fy_support_pct": 4.4,
+   "tax_rate": 0.4472,
+   "tax_note": "FY22 income tax expense €1,382M / €3,090M (SAP FY2022 20-F)",
+   "fcf_label": "FY22",
+   "fcf_b": 4.77,
+   "fcf_note": "net cash flows from operating activities €5,647M less purchases of intangible assets and property, plant and equipment €874M",
+   "cash_b": 9.01,
+   "dividend_annual": 2.05,
+   "dividend_note": "the FY22 dividend the Executive Board intends to propose (SAP FY2022 20-F)",
+   "cash_return_text": "SAP bought back €1.50B of its shares in 2022",
+   "groups": [
+    [
+     "Software licences",
+     2.056,
+     -36.7
+    ],
+    [
+     "Cloud",
+     12.555,
+     33.3
+    ],
+    [
+     "Software support",
+     11.909,
+     4.4
+    ],
+    [
+     "Services",
+     4.35,
+     15.6
+    ]
+   ],
+   "groups_basis": "FY22 revenue by line (SAP FY2022 20-F)",
+   "kind": "DURABLE",
+   "why": "'We derive our revenue from fees charged to our customers for the use of our cloud offerings, for licenses to our on-premise software products, and for standardized and premium support services, consulting, customer-specific software developments, training, and other services.' (FY2022 20-F); the report does not call its business cyclical",
+   "services_share": 14.1,
+   "theme_reads": {
+    "CLOUD": {
+     "doc": "FY2022 20-F",
+     "risk": "price pressure, cost increases, and loss of market share through traditional, new, and cooperating competitors and hyperscalers",
+     "effect": "adverse, near-term revenue effects due to increasing cloud business and conversions from on-premise licenses to cloud subscriptions from existing SAP customers",
+     "offering": "the use of our cloud offerings",
+     "risk_short": "'price pressure, cost increases, and loss of market share' through competitors 'and hyperscalers'",
+     "offering_short": "'cloud offerings'"
+    },
+    "ECOMMERCE": {
+     "doc": "FY2022 20-F",
+     "scope": "physical retail",
+     "words": "SAP runs no stores, and the report names e-commerce only as something it sells software for ('developing and marketing integrated product and service solutions for e-commerce')"
+    },
+    "STREAMING": {
+     "doc": "FY2022 20-F",
+     "scope": "linear TV and pay-TV",
+     "words": "SAP owns no TV network or pay-TV bundle, and the report has no word on streaming or pay-TV"
+    },
+    "ENERGY_TRANSITION": {
+     "doc": "FY2022 20-F",
+     "scope": "oil, gas and coal",
+     "words": "SAP holds no reserves, and the report's words are about its own emissions ('SAP is committed to the goal set by the Paris Agreement of limiting global warming to 1.5 degrees Celsius')"
+    },
+    "EV": {
+     "doc": "FY2022 20-F",
+     "scope": "combustion-engine cars, their parts suppliers and fuel retail",
+     "words": "SAP makes no cars or parts, and the report names electric vehicles for its own company cars ('leading to an outphasing of plug-in hybrid electric vehicles (PHEV) and vehicles with internal combustion engines (ICEV) as corporate cars')"
+    },
+    "CRYPTO": {
+     "doc": "FY2022 20-F",
+     "scope": "payment networks, banks, exchanges and remittance",
+     "words": "SAP runs none of these, and the report has no word on cryptocurrencies or blockchain"
+    },
+    "GENAI": {
+     "doc": "FY2022 20-F",
+     "listed": false,
+     "words": "names artificial intelligence as something SAP builds into its own software ('Intelligent enterprises use data with embedded artificial intelligence (AI)') and not as a rival to it"
+    },
+    "GLP1": {
+     "doc": "FY2022 20-F",
+     "scope": "snacks, drinks and medical devices",
+     "words": "SAP makes none of them, and the report has no word on obesity drugs"
+    }
+   },
+   "pe_window_start": null,
+   "normalization": "diluted earnings per share, each year from the latest 20-F that prints it: IFRS",
+   "accounts": "IFRS"
+  },
+  {
+   "published": "2023-04-21",
+   "sources": [
+    "SA80",
+    "SA86",
+    "SA93",
+    "SA102",
+    "SA111",
+    "SA118",
+    "SA117"
+   ],
+   "company": "SAP SE",
+   "exchange": "Xetra",
+   "listed_symbol": "SAP",
+   "fy_label": "FY22",
+   "business_line": "business software, cloud subscriptions, support and services",
+   "eps_normalized": {
+    "2013": 2.78,
+    "2014": 2.74,
+    "2015": 2.56,
+    "2016": 3.04,
+    "2017": 3.35,
+    "2018": 3.42,
+    "2019": 2.78,
+    "2020": 4.35,
+    "2021": 4.46,
+    "2022": 2.8
+   },
+   "eps_sources": {
+    "2013": "SA80",
+    "2014": "SA86",
+    "2015": "SA93",
+    "2016": "SA102",
+    "2017": "SA102",
+    "2018": "SA102",
+    "2019": "SA111",
+    "2020": "SA117",
+    "2021": "SA117",
+    "2022": "SA118"
+   },
+   "eps_as_published": {
+    "2013": 2.78,
+    "2014": 2.74,
+    "2015": 2.56,
+    "2016": 3.04,
+    "2017": 3.35,
+    "2018": 3.42,
+    "2019": 2.78,
+    "2020": 4.35,
+    "2021": 4.46,
+    "2022": 2.8
+   },
+   "eps_basis": {
+    "2013": "IFRS",
+    "2014": "IFRS",
+    "2015": "IFRS",
+    "2016": "IFRS",
+    "2017": "IFRS",
+    "2018": "IFRS",
+    "2019": "IFRS",
+    "2020": "IFRS",
+    "2021": "IFRS",
+    "2022": "IFRS, continuing operations, basic"
+   },
+   "excluded_years": {},
+   "revenue_eur_b": {
+    "2013": 16.815,
+    "2014": 17.56,
+    "2015": 20.793,
+    "2016": 22.062,
+    "2017": 23.461,
+    "2018": 24.708,
+    "2019": 27.553,
+    "2020": 27.338,
+    "2021": 27.842,
+    "2022": 29.52
+   },
+   "revenue_label": "total revenue as the latest 20-F prints it: IFRS; FY2022 without Qualtrics, as the Q1 2023 release recasts it",
+   "shares_m": {
+    "2013": 1195.0,
+    "2014": 1197.0,
+    "2015": 1198.0,
+    "2016": 1199.0,
+    "2017": 1198.0,
+    "2018": 1194.0,
+    "2019": 1194.0,
+    "2020": 1182.0,
+    "2021": 1180.0,
+    "2022": 1175.0
+   },
+   "shares_all_diluted": true,
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 20.63,
+   "prev_fy_op_margin_note": "FY22 IFRS operating profit €6,090M / total revenue €29,520M, without Qualtrics, as the Q1 2023 release recasts it",
+   "prev_fy_pretax_margin": 15.28,
+   "prev_fy_pretax_margin_note": "FY22 profit before tax €4,512M (profit after tax €3,068M at the printed tax rate of 32%) / total revenue €29,520M, without Qualtrics, as the Q1 2023 release recasts it",
+   "prev_fy_sales_growth": 10.0,
+   "prev_fy_software_pct": -36.7,
+   "prev_fy_support_pct": 4.4,
+   "tax_rate": 0.32,
+   "tax_note": "FY22 effective tax rate (IFRS), without Qualtrics, as the Q1 2023 release recasts it",
+   "fcf_label": "FY22",
+   "fcf_b": 4.77,
+   "fcf_note": "net cash flows from operating activities €5,647M less purchases of intangible assets and property, plant and equipment €874M",
+   "cash_b": 9.01,
+   "dividend_annual": 2.05,
+   "dividend_note": "the FY22 dividend the Executive Board intends to propose (SAP FY2022 20-F)",
+   "cash_return_text": "SAP bought back €1.50B of its shares in 2022",
+   "groups": [
+    [
+     "Software licences",
+     2.056,
+     -36.7
+    ],
+    [
+     "Cloud",
+     12.555,
+     33.3
+    ],
+    [
+     "Software support",
+     11.909,
+     4.4
+    ],
+    [
+     "Services",
+     4.35,
+     15.6
+    ]
+   ],
+   "groups_basis": "FY22 revenue by line (SAP FY2022 20-F, Qualtrics included: the release prints no services line for the year)",
+   "kind": "DURABLE",
+   "why": "'We derive our revenue from fees charged to our customers for the use of our cloud offerings, for licenses to our on-premise software products, and for standardized and premium support services, consulting, customer-specific software developments, training, and other services.' (FY2022 20-F); the report does not call its business cyclical",
+   "services_share": 14.1,
+   "theme_reads": {
+    "CLOUD": {
+     "doc": "FY2022 20-F",
+     "risk": "price pressure, cost increases, and loss of market share through traditional, new, and cooperating competitors and hyperscalers",
+     "effect": "adverse, near-term revenue effects due to increasing cloud business and conversions from on-premise licenses to cloud subscriptions from existing SAP customers",
+     "offering": "the use of our cloud offerings",
+     "risk_short": "'price pressure, cost increases, and loss of market share' through competitors 'and hyperscalers'",
+     "offering_short": "'cloud offerings'"
+    },
+    "ECOMMERCE": {
+     "doc": "FY2022 20-F",
+     "scope": "physical retail",
+     "words": "SAP runs no stores, and the report names e-commerce only as something it sells software for ('developing and marketing integrated product and service solutions for e-commerce')"
+    },
+    "STREAMING": {
+     "doc": "FY2022 20-F",
+     "scope": "linear TV and pay-TV",
+     "words": "SAP owns no TV network or pay-TV bundle, and the report has no word on streaming or pay-TV"
+    },
+    "ENERGY_TRANSITION": {
+     "doc": "FY2022 20-F",
+     "scope": "oil, gas and coal",
+     "words": "SAP holds no reserves, and the report's words are about its own emissions ('SAP is committed to the goal set by the Paris Agreement of limiting global warming to 1.5 degrees Celsius')"
+    },
+    "EV": {
+     "doc": "FY2022 20-F",
+     "scope": "combustion-engine cars, their parts suppliers and fuel retail",
+     "words": "SAP makes no cars or parts, and the report names electric vehicles for its own company cars ('leading to an outphasing of plug-in hybrid electric vehicles (PHEV) and vehicles with internal combustion engines (ICEV) as corporate cars')"
+    },
+    "CRYPTO": {
+     "doc": "FY2022 20-F",
+     "scope": "payment networks, banks, exchanges and remittance",
+     "words": "SAP runs none of these, and the report has no word on cryptocurrencies or blockchain"
+    },
+    "GENAI": {
+     "doc": "FY2022 20-F",
+     "listed": false,
+     "words": "names artificial intelligence as something SAP builds into its own software ('Intelligent enterprises use data with embedded artificial intelligence (AI)') and not as a rival to it"
+    },
+    "GLP1": {
+     "doc": "FY2022 20-F",
+     "scope": "snacks, drinks and medical devices",
+     "words": "SAP makes none of them, and the report has no word on obesity drugs"
+    }
+   },
+   "pe_window_start": null,
+   "normalization": "diluted earnings per share, each year from the latest 20-F that prints it: IFRS; FY22 €2.80 from continuing operations, basic (the only figure for the year), without Qualtrics, as the Q1 2023 release recasts it",
+   "accounts": "IFRS"
+  },
+  {
+   "published": "2024-02-29",
+   "sources": [
+    "SA86",
+    "SA93",
+    "SA102",
+    "SA111",
+    "SA117",
+    "SA123"
+   ],
+   "company": "SAP SE",
+   "exchange": "Xetra",
+   "listed_symbol": "SAP",
+   "fy_label": "FY23",
+   "business_line": "business software, cloud subscriptions, support and services",
+   "eps_normalized": {
+    "2014": 2.74,
+    "2015": 2.56,
+    "2016": 3.04,
+    "2017": 3.35,
+    "2018": 3.42,
+    "2019": 2.78,
+    "2020": 4.35,
+    "2021": 5.45,
+    "2022": 2.79,
+    "2023": 3.08
+   },
+   "eps_sources": {
+    "2014": "SA86",
+    "2015": "SA93",
+    "2016": "SA102",
+    "2017": "SA102",
+    "2018": "SA102",
+    "2019": "SA111",
+    "2020": "SA117",
+    "2021": "SA123",
+    "2022": "SA123",
+    "2023": "SA123"
+   },
+   "eps_as_published": {
+    "2014": 2.74,
+    "2015": 2.56,
+    "2016": 3.04,
+    "2017": 3.35,
+    "2018": 3.42,
+    "2019": 2.78,
+    "2020": 4.35,
+    "2021": 5.45,
+    "2022": 2.79,
+    "2023": 3.08
+   },
+   "eps_basis": {
+    "2014": "IFRS",
+    "2015": "IFRS",
+    "2016": "IFRS",
+    "2017": "IFRS",
+    "2018": "IFRS",
+    "2019": "IFRS",
+    "2020": "IFRS",
+    "2021": "IFRS, continuing operations",
+    "2022": "IFRS, continuing operations",
+    "2023": "IFRS, continuing operations"
+   },
+   "excluded_years": {},
+   "revenue_eur_b": {
+    "2014": 17.56,
+    "2015": 20.793,
+    "2016": 22.062,
+    "2017": 23.461,
+    "2018": 24.708,
+    "2019": 27.553,
+    "2020": 27.338,
+    "2021": 26.953,
+    "2022": 29.52,
+    "2023": 31.207
+   },
+   "revenue_label": "total revenue as the latest 20-F prints it: IFRS, continuing operations (Qualtrics left out) from FY2021",
+   "shares_m": {
+    "2014": 1197.0,
+    "2015": 1198.0,
+    "2016": 1199.0,
+    "2017": 1198.0,
+    "2018": 1194.0,
+    "2019": 1194.0,
+    "2020": 1182.0,
+    "2021": 1180.0,
+    "2022": 1175.0,
+    "2023": 1180.0
+   },
+   "shares_all_diluted": true,
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 18.54,
+   "prev_fy_op_margin_note": "FY23 IFRS operating profit €5,787M / total revenue €31,207M (SAP FY2023 20-F)",
+   "prev_fy_pretax_margin": 17.11,
+   "prev_fy_pretax_margin_note": "FY23 profit before tax €5,341M / total revenue €31,207M (SAP FY2023 20-F)",
+   "prev_fy_sales_growth": 5.7,
+   "prev_fy_software_pct": -14.2,
+   "prev_fy_support_pct": -3.5,
+   "tax_rate": 0.326,
+   "tax_note": "FY23 income tax expense €1,741M / €5,341M (SAP FY2023 20-F)",
+   "fcf_label": "FY23",
+   "fcf_b": 5.42,
+   "fcf_note": "net cash flows from operating activities of continuing operations €6,210M less purchases of intangible assets and property, plant and equipment €785M",
+   "cash_b": 8.12,
+   "dividend_annual": 2.2,
+   "dividend_note": "the FY23 dividend the Executive Board intends to propose (SAP FY2023 20-F)",
+   "cash_return_text": "SAP bought back €0.95B of its shares in 2023",
+   "groups": [
+    [
+     "Software licences",
+     1.764,
+     -14.2
+    ],
+    [
+     "Cloud",
+     13.664,
+     19.6
+    ],
+    [
+     "Software support",
+     11.496,
+     -3.5
+    ],
+    [
+     "Services",
+     4.283,
+     3.8
+    ]
+   ],
+   "groups_basis": "FY23 revenue by line (SAP FY2023 20-F)",
+   "kind": "DURABLE",
+   "why": "'We derive our revenue from fees charged to our customers for the use of our cloud offerings, for licenses to our on-premise software products, and for standardized and premium support services, consulting, customer-specific software developments, training, and other services.' (FY2023 20-F); the report does not call its business cyclical",
+   "services_share": 13.7,
+   "theme_reads": {
+    "CLOUD": {
+     "doc": "FY2023 20-F",
+     "risk": "price pressure, cost increases, and loss of market share through traditional, new, and cooperating competitors and hyperscalers",
+     "effect": "adverse, near-term revenue effects due to increasing cloud business and conversions from on-premise licenses to cloud subscriptions from existing SAP customers",
+     "offering": "the use of our cloud offerings",
+     "risk_short": "'price pressure, cost increases, and loss of market share' through competitors 'and hyperscalers'",
+     "offering_short": "'cloud offerings'"
+    },
+    "ECOMMERCE": {
+     "doc": "FY2023 20-F",
+     "scope": "physical retail",
+     "words": "SAP runs no stores, and the report names e-commerce only as something it sells software for ('developing and marketing integrated product and service solutions for e-commerce')"
+    },
+    "STREAMING": {
+     "doc": "FY2023 20-F",
+     "scope": "linear TV and pay-TV",
+     "words": "SAP owns no TV network or pay-TV bundle, and the report has no word on streaming or pay-TV"
+    },
+    "ENERGY_TRANSITION": {
+     "doc": "FY2023 20-F",
+     "scope": "oil, gas and coal",
+     "words": "SAP holds no reserves, and the report's words are about its own emissions ('SAP is committed to the goal set by the Paris Agreement of limiting global warming to 1.5 degrees Celsius')"
+    },
+    "EV": {
+     "doc": "FY2023 20-F",
+     "scope": "combustion-engine cars, their parts suppliers and fuel retail",
+     "words": "SAP makes no cars or parts, and the report names electric vehicles for its own company cars ('plug-in hybrid electric vehicles (PHEV) and vehicles with internal combustion engines (ICEV) as company cars')"
+    },
+    "CRYPTO": {
+     "doc": "FY2023 20-F",
+     "scope": "payment networks, banks, exchanges and remittance",
+     "words": "SAP runs none of these, and the report has no word on cryptocurrencies or blockchain"
+    },
+    "GENAI": {
+     "doc": "FY2023 20-F",
+     "listed": false,
+     "words": "names artificial intelligence as something SAP builds into its own software ('We are integrating AI into a number of our products') and not as a rival to it"
+    },
+    "GLP1": {
+     "doc": "FY2023 20-F",
+     "scope": "snacks, drinks and medical devices",
+     "words": "SAP makes none of them, and the report has no word on obesity drugs"
+    }
+   },
+   "pe_window_start": null,
+   "normalization": "diluted earnings per share, each year from the latest 20-F that prints it: IFRS, from continuing operations (Qualtrics left out) from FY2021",
+   "accounts": "IFRS"
+  },
+  {
+   "published": "2025-02-27",
+   "sources": [
+    "SA93",
+    "SA102",
+    "SA111",
+    "SA117",
+    "SA123",
+    "SA128"
+   ],
+   "company": "SAP SE",
+   "exchange": "Xetra",
+   "listed_symbol": "SAP",
+   "fy_label": "FY24",
+   "business_line": "business software, cloud subscriptions, support and services",
+   "eps_normalized": {
+    "2015": 2.56,
+    "2016": 3.04,
+    "2017": 3.35,
+    "2018": 3.42,
+    "2019": 2.78,
+    "2020": 4.35,
+    "2021": 5.45,
+    "2022": 2.79,
+    "2023": 3.08,
+    "2024": 2.65
+   },
+   "eps_sources": {
+    "2015": "SA93",
+    "2016": "SA102",
+    "2017": "SA102",
+    "2018": "SA102",
+    "2019": "SA111",
+    "2020": "SA117",
+    "2021": "SA123",
+    "2022": "SA128",
+    "2023": "SA128",
+    "2024": "SA128"
+   },
+   "eps_as_published": {
+    "2015": 2.56,
+    "2016": 3.04,
+    "2017": 3.35,
+    "2018": 3.42,
+    "2019": 2.78,
+    "2020": 4.35,
+    "2021": 5.45,
+    "2022": 2.79,
+    "2023": 3.08,
+    "2024": 2.65
+   },
+   "eps_basis": {
+    "2015": "IFRS",
+    "2016": "IFRS",
+    "2017": "IFRS",
+    "2018": "IFRS",
+    "2019": "IFRS",
+    "2020": "IFRS",
+    "2021": "IFRS, continuing operations",
+    "2022": "IFRS, continuing operations",
+    "2023": "IFRS, continuing operations",
+    "2024": "IFRS, continuing operations"
+   },
+   "excluded_years": {},
+   "revenue_eur_b": {
+    "2015": 20.793,
+    "2016": 22.062,
+    "2017": 23.461,
+    "2018": 24.708,
+    "2019": 27.553,
+    "2020": 27.338,
+    "2021": 26.953,
+    "2022": 29.52,
+    "2023": 31.207,
+    "2024": 34.176
+   },
+   "revenue_label": "total revenue as the latest 20-F prints it: IFRS, continuing operations (Qualtrics left out) from FY2021",
+   "shares_m": {
+    "2015": 1198.0,
+    "2016": 1199.0,
+    "2017": 1198.0,
+    "2018": 1194.0,
+    "2019": 1194.0,
+    "2020": 1182.0,
+    "2021": 1180.0,
+    "2022": 1175.0,
+    "2023": 1180.0,
+    "2024": 1180.0
+   },
+   "shares_all_diluted": true,
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 13.65,
+   "prev_fy_op_margin_note": "FY24 IFRS operating profit €4,665M / total revenue €34,176M (SAP FY2024 20-F)",
+   "prev_fy_pretax_margin": 13.94,
+   "prev_fy_pretax_margin_note": "FY24 profit before tax €4,764M / total revenue €34,176M (SAP FY2024 20-F)",
+   "prev_fy_sales_growth": 9.5,
+   "prev_fy_software_pct": -20.7,
+   "prev_fy_support_pct": -1.8,
+   "tax_rate": 0.3388,
+   "tax_note": "FY24 income tax expense €1,614M / €4,764M (SAP FY2024 20-F)",
+   "fcf_label": "FY24",
+   "fcf_b": 4.42,
+   "fcf_note": "net cash flows from operating activities of continuing operations €5,220M less purchases of intangible assets and property, plant and equipment €797M",
+   "cash_b": 9.61,
+   "dividend_annual": 2.35,
+   "dividend_note": "the FY24 dividend the Executive Board intends to propose (SAP FY2024 20-F)",
+   "cash_return_text": "SAP bought back €2.11B of its shares in 2024",
+   "groups": [
+    [
+     "Software licences",
+     1.399,
+     -20.7
+    ],
+    [
+     "Cloud",
+     17.141,
+     25.4
+    ],
+    [
+     "Software support",
+     11.29,
+     -1.8
+    ],
+    [
+     "Services",
+     4.346,
+     1.5
+    ]
+   ],
+   "groups_basis": "FY24 revenue by line (SAP FY2024 20-F)",
+   "kind": "DURABLE",
+   "why": "'We derive our revenue from fees charged to our customers for the use of our cloud offerings, for licenses to our on-premise software products, and for standardized and premium support services, consulting, customer-specific software developments, training, and other services.' (FY2024 20-F); the report does not call its business cyclical",
+   "services_share": 12.7,
+   "theme_reads": {
+    "CLOUD": {
+     "doc": "FY2024 20-F",
+     "risk": "price pressure, cost increases, and loss of market share through traditional, new, and cooperating competitors and hyperscalers",
+     "effect": "adverse, near-term revenue effects due to increasing cloud business and conversions from on-premise licenses to cloud subscriptions from existing SAP customers",
+     "offering": "the use of our cloud offerings",
+     "risk_short": "'price pressure, cost increases, and loss of market share' through competitors 'and hyperscalers'",
+     "offering_short": "'cloud offerings'"
+    },
+    "ECOMMERCE": {
+     "doc": "FY2024 20-F",
+     "scope": "physical retail",
+     "words": "SAP runs no stores, and the report names e-commerce only as something it sells software for ('developing and marketing integrated product and service solutions for e-commerce')"
+    },
+    "STREAMING": {
+     "doc": "FY2024 20-F",
+     "scope": "linear TV and pay-TV",
+     "words": "SAP owns no TV network or pay-TV bundle, and the report has no word on streaming or pay-TV"
+    },
+    "ENERGY_TRANSITION": {
+     "doc": "FY2024 20-F",
+     "scope": "oil, gas and coal",
+     "words": "SAP holds no reserves, and the report's words are about its own emissions ('SAP is committed to the goal set by the Paris Agreement of limiting global warming to 1.5 degrees Celsius')"
+    },
+    "EV": {
+     "doc": "FY2024 20-F",
+     "scope": "combustion-engine cars, their parts suppliers and fuel retail",
+     "words": "SAP makes no cars or parts, and the report names electric vehicles for its own company cars ('transitioning our car fleet to electric vehicles')"
+    },
+    "CRYPTO": {
+     "doc": "FY2024 20-F",
+     "scope": "payment networks, banks, exchanges and remittance",
+     "words": "SAP runs none of these, and the report has no word on cryptocurrencies or blockchain"
+    },
+    "GENAI": {
+     "doc": "FY2024 20-F",
+     "listed": false,
+     "words": "names artificial intelligence as something SAP builds into its own software ('We are integrating AI into several of our products') and not as a rival to it"
+    },
+    "GLP1": {
+     "doc": "FY2024 20-F",
+     "scope": "snacks, drinks and medical devices",
+     "words": "SAP makes none of them, and the report has no word on obesity drugs"
+    }
+   },
+   "pe_window_start": null,
+   "normalization": "diluted earnings per share, each year from the latest 20-F that prints it: IFRS, from continuing operations (Qualtrics left out) from FY2021",
+   "accounts": "IFRS"
+  },
+  {
+   "published": "2026-02-26",
+   "sources": [
+    "SA102",
+    "SA111",
+    "SA117",
+    "SA123",
+    "SA128",
+    "SA133"
+   ],
+   "company": "SAP SE",
+   "exchange": "Xetra",
+   "listed_symbol": "SAP",
+   "fy_label": "FY25",
+   "business_line": "business software, cloud subscriptions, support and services",
+   "eps_normalized": {
+    "2016": 3.04,
+    "2017": 3.35,
+    "2018": 3.42,
+    "2019": 2.78,
+    "2020": 4.35,
+    "2021": 5.45,
+    "2022": 2.79,
+    "2023": 3.08,
+    "2024": 2.65,
+    "2025": 6.1
+   },
+   "eps_sources": {
+    "2016": "SA102",
+    "2017": "SA102",
+    "2018": "SA102",
+    "2019": "SA111",
+    "2020": "SA117",
+    "2021": "SA123",
+    "2022": "SA128",
+    "2023": "SA133",
+    "2024": "SA133",
+    "2025": "SA133"
+   },
+   "eps_as_published": {
+    "2016": 3.04,
+    "2017": 3.35,
+    "2018": 3.42,
+    "2019": 2.78,
+    "2020": 4.35,
+    "2021": 5.45,
+    "2022": 2.79,
+    "2023": 3.08,
+    "2024": 2.65,
+    "2025": 6.1
+   },
+   "eps_basis": {
+    "2016": "IFRS",
+    "2017": "IFRS",
+    "2018": "IFRS",
+    "2019": "IFRS",
+    "2020": "IFRS",
+    "2021": "IFRS, continuing operations",
+    "2022": "IFRS, continuing operations",
+    "2023": "IFRS, continuing operations",
+    "2024": "IFRS, continuing operations",
+    "2025": "IFRS, continuing operations"
+   },
+   "excluded_years": {},
+   "revenue_eur_b": {
+    "2016": 22.062,
+    "2017": 23.461,
+    "2018": 24.708,
+    "2019": 27.553,
+    "2020": 27.338,
+    "2021": 26.953,
+    "2022": 29.52,
+    "2023": 31.207,
+    "2024": 34.176,
+    "2025": 36.8
+   },
+   "revenue_label": "total revenue as the latest 20-F prints it: IFRS, continuing operations (Qualtrics left out) from FY2021",
+   "shares_m": {
+    "2016": 1199.0,
+    "2017": 1198.0,
+    "2018": 1194.0,
+    "2019": 1194.0,
+    "2020": 1182.0,
+    "2021": 1180.0,
+    "2022": 1175.0,
+    "2023": 1180.0,
+    "2024": 1180.0,
+    "2025": 1175.0
+   },
+   "shares_all_diluted": true,
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 26.13,
+   "prev_fy_op_margin_note": "FY25 IFRS operating profit €9,617M / total revenue €36,800M (SAP FY2025 20-F)",
+   "prev_fy_pretax_margin": 27.91,
+   "prev_fy_pretax_margin_note": "FY25 profit before tax €10,270M / total revenue €36,800M (SAP FY2025 20-F)",
+   "prev_fy_sales_growth": 7.7,
+   "prev_fy_software_pct": -29.2,
+   "prev_fy_support_pct": -6.8,
+   "tax_rate": 0.2867,
+   "tax_note": "FY25 income tax expense €2,944M / €10,270M (SAP FY2025 20-F)",
+   "fcf_label": "FY25",
+   "fcf_b": 8.42,
+   "fcf_note": "net cash flows from operating activities of continuing operations €9,156M less purchases of intangible assets and property, plant and equipment €739M",
+   "cash_b": 8.22,
+   "dividend_annual": 2.5,
+   "dividend_note": "the FY25 dividend the Executive Board intends to propose (SAP FY2025 20-F)",
+   "cash_return_text": "SAP bought back €1.94B of its shares in 2025",
+   "groups": [
+    [
+     "Software licences",
+     0.99,
+     -29.2
+    ],
+    [
+     "Cloud",
+     21.023,
+     22.6
+    ],
+    [
+     "Software support",
+     10.525,
+     -6.8
+    ],
+    [
+     "Services",
+     4.262,
+     -1.9
+    ]
+   ],
+   "groups_basis": "FY25 revenue by line (SAP FY2025 20-F)",
+   "kind": "DURABLE",
+   "why": "'We derive our revenue from fees charged to our customers for the use of our cloud offerings, for licenses to our on-premise software products, and for standardized and premium support services, consulting, customer-specific software developments, training, and other services.' (FY2025 20-F); the report does not call its business cyclical",
+   "services_share": 11.6,
+   "theme_reads": {
+    "CLOUD": {
+     "doc": "FY2025 20-F",
+     "risk": "price pressure, cost increases, and loss of market share through traditional, new, and cooperating competitors and hyperscalers",
+     "effect": "adverse, near-term revenue effects due to increasing cloud business and conversions from on-premise licenses to cloud subscriptions from existing SAP customers",
+     "offering": "the use of our cloud offerings",
+     "risk_short": "'price pressure, cost increases, and loss of market share' through competitors 'and hyperscalers'",
+     "offering_short": "'cloud offerings'"
+    },
+    "ECOMMERCE": {
+     "doc": "FY2025 20-F",
+     "scope": "physical retail",
+     "words": "SAP runs no stores, and the report names e-commerce only as something it sells software for ('developing and marketing integrated product and service solutions for e-commerce')"
+    },
+    "STREAMING": {
+     "doc": "FY2025 20-F",
+     "scope": "linear TV and pay-TV",
+     "words": "SAP owns no TV network or pay-TV bundle, and the report has no word on streaming or pay-TV"
+    },
+    "ENERGY_TRANSITION": {
+     "doc": "FY2025 20-F",
+     "scope": "oil, gas and coal",
+     "words": "SAP holds no reserves, and the report's words are about its own emissions ('compatible with limiting global warming to 1.5°C, as advocated by the Paris Agreement')"
+    },
+    "EV": {
+     "doc": "FY2025 20-F",
+     "scope": "combustion-engine cars, their parts suppliers and fuel retail",
+     "words": "SAP makes no cars or parts, and the report has no word on electric vehicles"
+    },
+    "CRYPTO": {
+     "doc": "FY2025 20-F",
+     "scope": "payment networks, banks, exchanges and remittance",
+     "words": "SAP runs none of these, and the report has no word on cryptocurrencies or blockchain"
+    },
+    "GENAI": {
+     "doc": "FY2025 20-F",
+     "listed": true,
+     "risk": "they might consider other competing solutions in the market, or that they may leverage AI to produce their own solutions"
+    },
+    "GLP1": {
+     "doc": "FY2025 20-F",
+     "scope": "snacks, drinks and medical devices",
+     "words": "SAP makes none of them, and the report has no word on obesity drugs"
+    }
+   },
+   "pe_window_start": null,
+   "normalization": "diluted earnings per share, each year from the latest 20-F that prints it: IFRS, from continuing operations (Qualtrics left out) from FY2021",
    "accounts": "IFRS"
   }
  ],
@@ -6668,6 +7960,1276 @@
    "factors_note": "software licences €657M against €714M, cloud €2,386M against €1,984M, software support €2,867M against €2,845M, services €935M against €992M",
    "next_print": "Q4 FY21 print (the release gives no date)",
    "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q4 FY21",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-01-27",
+   "source": "SA109",
+   "release": "released 2022-01-27",
+   "release_time": "hour of the release not stated; press conference on Thursday, January 27th at 10:00 AM (CET)",
+   "raw": {
+    "software_m": [
+     1458.0,
+     1703.0
+    ],
+    "support_m": [
+     2920.0,
+     2835.0
+    ],
+    "ssrs_m": [
+     6990.0,
+     6579.0
+    ],
+    "services_m": [
+     991.0,
+     960.0
+    ],
+    "sales_m": [
+     7981.0,
+     7538.0
+    ],
+    "op_m": [
+     1466.0,
+     2657.0
+    ],
+    "pretax_m": [
+     1960.0,
+     2706.0
+    ]
+   },
+   "sales_b": 7.981,
+   "sales_pct": 5.9,
+   "software_pct": -14.4,
+   "support_pct": 3.0,
+   "services_pct": 3.2,
+   "ssrs_pct": 6.2,
+   "op_margin": 18.37,
+   "op_margin_bp": -1687.9,
+   "pretax_margin": 24.56,
+   "pretax_margin_bp": -1134.0,
+   "eps_q": 1.24,
+   "eps_q_prior": 1.62,
+   "eps_basis": "diluted, IFRS",
+   "shares_m": 1180.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q4 2021 quarterly statement)",
+   "ssrs_cc_pct": 3.0,
+   "ssrs_note": "cloud and software revenue +3% (non-IFRS, at constant currencies), as the release prints it (+6.2% as reported)",
+   "factors_note": "software licences €1,458M against €1,703M, cloud €2,611M against €2,041M, software support €2,920M against €2,835M, services €991M against €960M",
+   "next_print": "Q1 FY22 print (the release gives no date)",
+   "line": "cloud and software revenue",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 4.46,
+    "excluded": null,
+    "normalization_note": "FY21 €4.46 diluted, IFRS, as the release prints it",
+    "revenue_eur_b": 27.842,
+    "shares_m": 1180.0,
+    "op_margin": 16.73,
+    "op_margin_note": "FY21 IFRS operating profit €4,659M / total revenue €27,842M (SAP Q4 2021 quarterly statement)",
+    "pretax_margin": 24.6,
+    "pretax_margin_note": "FY21 profit before tax €6,850M / total revenue €27,842M (SAP Q4 2021 quarterly statement)",
+    "sales_growth": 1.8,
+    "software_pct": -10.8,
+    "support_pct": -0.8,
+    "tax_rate": 0.2142,
+    "tax_note": "FY21 income tax expense €1,467M / €6,850M"
+   }
+  },
+  {
+   "quarter": "Q1 FY22",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-22",
+   "source": "SA112",
+   "release": "released 2022-04-22",
+   "release_time": "hour of the release not stated; public by that day's Xetra close: financial analyst conference call on Friday, April 22nd at 2:00 PM (CET)",
+   "raw": {
+    "software_m": [
+     317.0,
+     483.0
+    ],
+    "support_m": [
+     2923.0,
+     2801.0
+    ],
+    "ssrs_m": [
+     6060.0,
+     5428.0
+    ],
+    "services_m": [
+     1017.0,
+     919.0
+    ],
+    "sales_m": [
+     7077.0,
+     6348.0
+    ],
+    "op_m": [
+     1053.0,
+     960.0
+    ],
+    "pretax_m": [
+     945.0,
+     1337.0
+    ]
+   },
+   "sales_b": 7.077,
+   "sales_pct": 11.5,
+   "software_pct": -34.4,
+   "support_pct": 4.4,
+   "services_pct": 10.7,
+   "ssrs_pct": 11.6,
+   "op_margin": 14.88,
+   "op_margin_bp": -24.4,
+   "pretax_margin": 13.35,
+   "pretax_margin_bp": -770.9,
+   "eps_q": 0.63,
+   "eps_q_prior": 0.88,
+   "eps_basis": "diluted, IFRS",
+   "shares_m": 1178.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q1 2022 quarterly statement)",
+   "ssrs_cc_pct": 7.0,
+   "ssrs_note": "cloud and software revenue +7% (non-IFRS, at constant currencies), as the release prints it (+11.6% as reported)",
+   "factors_note": "software licences €317M against €483M, cloud €2,820M against €2,145M, software support €2,923M against €2,801M, services €1,017M against €919M",
+   "next_print": "Q2 FY22 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q2 FY22",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-21",
+   "source": "SA113",
+   "release": "released 2022-07-21",
+   "release_time": "hour of the release not stated; financial analyst conference call on Thursday, July 21st at 2:00 PM (CET)",
+   "raw": {
+    "software_m": [
+     426.0,
+     650.0
+    ],
+    "support_m": [
+     2977.0,
+     2823.0
+    ],
+    "ssrs_m": [
+     6459.0,
+     5750.0
+    ],
+    "services_m": [
+     1057.0,
+     920.0
+    ],
+    "sales_m": [
+     7517.0,
+     6669.0
+    ],
+    "op_m": [
+     673.0,
+     984.0
+    ],
+    "pretax_m": [
+     538.0,
+     1804.0
+    ]
+   },
+   "sales_b": 7.517,
+   "sales_pct": 12.7,
+   "software_pct": -34.5,
+   "support_pct": 5.5,
+   "services_pct": 14.9,
+   "ssrs_pct": 12.3,
+   "op_margin": 8.95,
+   "op_margin_bp": -580.2,
+   "pretax_margin": 7.16,
+   "pretax_margin_bp": -1989.3,
+   "eps_q": 0.28,
+   "eps_q_prior": 1.15,
+   "eps_basis": "diluted, IFRS",
+   "shares_m": 1174.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q2 2022 quarterly statement)",
+   "ssrs_cc_pct": 5.0,
+   "ssrs_note": "cloud and software revenue +5% (non-IFRS, at constant currencies), as the release prints it (+12.3% as reported)",
+   "factors_note": "software licences €426M against €650M, cloud €3,056M against €2,276M, software support €2,977M against €2,823M, services €1,057M against €920M",
+   "next_print": "Q3 FY22 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q3 FY22",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-25",
+   "source": "SA114",
+   "release": "released 2022-10-25",
+   "release_time": "hour of the release not stated; financial analyst conference call on Tuesday, October 25th at 2:00 PM (CET)",
+   "raw": {
+    "software_m": [
+     406.0,
+     657.0
+    ],
+    "support_m": [
+     3016.0,
+     2867.0
+    ],
+    "ssrs_m": [
+     6710.0,
+     5910.0
+    ],
+    "services_m": [
+     1131.0,
+     935.0
+    ],
+    "sales_m": [
+     7841.0,
+     6845.0
+    ],
+    "op_m": [
+     1239.0,
+     1249.0
+    ],
+    "pretax_m": [
+     850.0,
+     1749.0
+    ]
+   },
+   "sales_b": 7.841,
+   "sales_pct": 14.6,
+   "software_pct": -38.2,
+   "support_pct": 5.2,
+   "services_pct": 21.0,
+   "ssrs_pct": 13.5,
+   "op_margin": 15.8,
+   "op_margin_bp": -244.5,
+   "pretax_margin": 10.84,
+   "pretax_margin_bp": -1471.1,
+   "eps_q": 0.57,
+   "eps_q_prior": 1.19,
+   "eps_basis": "diluted, IFRS",
+   "shares_m": 1173.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q3 2022 quarterly statement)",
+   "ssrs_cc_pct": 5.0,
+   "ssrs_note": "cloud and software revenue +5% (non-IFRS, at constant currencies), as the release prints it (+13.5% as reported)",
+   "factors_note": "software licences €406M against €657M, cloud €3,288M against €2,386M, software support €3,016M against €2,867M, services €1,131M against €935M",
+   "next_print": "Q4 FY22 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q4 FY22",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-01-26",
+   "source": "SA115",
+   "release": "released 2023-01-26",
+   "release_time": "hour of the release not stated; press conference on Thursday, January 26th at 10:00 AM (CET)",
+   "raw": {
+    "software_m": [
+     907.0,
+     1458.0
+    ],
+    "support_m": [
+     2993.0,
+     2920.0
+    ],
+    "ssrs_m": [
+     7292.0,
+     6990.0
+    ],
+    "services_m": [
+     1144.0,
+     991.0
+    ],
+    "sales_m": [
+     8436.0,
+     7981.0
+    ],
+    "op_m": [
+     1707.0,
+     1463.0
+    ],
+    "pretax_m": [
+     759.0,
+     1958.0
+    ]
+   },
+   "sales_b": 8.436,
+   "sales_pct": 5.7,
+   "software_pct": -37.8,
+   "support_pct": 2.5,
+   "services_pct": 15.4,
+   "ssrs_pct": 4.3,
+   "op_margin": 20.23,
+   "op_margin_bp": 190.4,
+   "pretax_margin": 9.0,
+   "pretax_margin_bp": -1553.6,
+   "eps_q": 0.47,
+   "eps_q_prior": 1.23,
+   "eps_basis": "diluted, IFRS",
+   "shares_m": 1172.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q4 2022 quarterly statement)",
+   "ssrs_cc_pct": 0.0,
+   "ssrs_note": "cloud and software revenue +0% (non-IFRS, at constant currencies), as the release prints it (+4.3% as reported)",
+   "factors_note": "software licences €907M against €1,458M, cloud €3,392M against €2,611M, software support €2,993M against €2,920M, services €1,144M against €991M",
+   "next_print": "Q1 FY23 print (the release gives no date)",
+   "line": "cloud and software revenue",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 1.95,
+    "excluded": null,
+    "normalization_note": "FY22 €1.95 diluted, IFRS, as the release prints it",
+    "revenue_eur_b": 30.871,
+    "shares_m": 1175.0,
+    "op_margin": 15.13,
+    "op_margin_note": "FY22 IFRS operating profit €4,672M / total revenue €30,871M (SAP Q4 2022 quarterly statement)",
+    "pretax_margin": 10.02,
+    "pretax_margin_note": "FY22 profit before tax €3,092M / total revenue €30,871M (SAP Q4 2022 quarterly statement)",
+    "sales_growth": 10.9,
+    "software_pct": -36.7,
+    "support_pct": 4.4,
+    "tax_rate": 0.4457,
+    "tax_note": "FY22 income tax expense €1,378M / €3,092M"
+   }
+  },
+  {
+   "quarter": "Q1 FY23",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-21",
+   "source": "SA118",
+   "release": "released 2023-04-21",
+   "release_time": "hour of the release not stated; public by that day's Xetra close: financial analyst conference call on Friday, April 21st at 2:00 PM (CEST)",
+   "raw": {
+    "software_m": [
+     276.0,
+     317.0
+    ],
+    "support_m": [
+     2905.0,
+     2923.0
+    ],
+    "ssrs_m": [
+     6358.0,
+     5806.0
+    ],
+    "services_m": [
+     1083.0,
+     967.0
+    ],
+    "sales_m": [
+     7441.0,
+     6773.0
+    ],
+    "op_m": [
+     803.0,
+     1471.0
+    ],
+    "pretax_m": [
+     677.0,
+     1365.0
+    ]
+   },
+   "sales_b": 7.441,
+   "sales_pct": 9.9,
+   "software_pct": -12.9,
+   "support_pct": -0.6,
+   "services_pct": 12.0,
+   "ssrs_pct": 9.5,
+   "op_margin": 10.79,
+   "op_margin_bp": -1092.7,
+   "pretax_margin": 9.1,
+   "pretax_margin_bp": -1105.5,
+   "eps_q": 0.35,
+   "eps_q_prior": 0.87,
+   "eps_basis": "diluted, IFRS, continuing operations",
+   "shares_m": 1174.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q1 2023 quarterly statement)",
+   "ssrs_cc_pct": 8.0,
+   "ssrs_note": "cloud and software revenue +8% (non-IFRS, at constant currencies), as the release prints it (+9.5% as reported)",
+   "factors_note": "software licences €276M against €317M, cloud €3,178M against €2,565M, software support €2,905M against €2,923M, services €1,083M against €967M",
+   "next_print": "Q2 FY23 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q2 FY23",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-20",
+   "source": "SA119",
+   "release": "released 2023-07-20",
+   "release_time": "hour of the release not stated; financial analyst conference call on Thursday, June 20th at 7:00 PM (CEST)",
+   "raw": {
+    "software_m": [
+     316.0,
+     426.0
+    ],
+    "support_m": [
+     2873.0,
+     2977.0
+    ],
+    "ssrs_m": [
+     6505.0,
+     6199.0
+    ],
+    "services_m": [
+     1050.0,
+     1007.0
+    ],
+    "sales_m": [
+     7554.0,
+     7207.0
+    ],
+    "op_m": [
+     1358.0,
+     1060.0
+    ],
+    "pretax_m": [
+     1093.0,
+     930.0
+    ]
+   },
+   "sales_b": 7.554,
+   "sales_pct": 4.8,
+   "software_pct": -25.8,
+   "support_pct": -3.5,
+   "services_pct": 4.3,
+   "ssrs_pct": 4.9,
+   "op_margin": 17.98,
+   "op_margin_bp": 326.9,
+   "pretax_margin": 14.47,
+   "pretax_margin_bp": 156.5,
+   "eps_q": 0.62,
+   "eps_q_prior": 0.54,
+   "eps_basis": "diluted, IFRS, continuing operations",
+   "shares_m": 1180.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q2 2023 quarterly statement)",
+   "ssrs_cc_pct": 8.0,
+   "ssrs_note": "cloud and software revenue +8% (non-IFRS, at constant currencies), as the release prints it (+4.9% as reported)",
+   "factors_note": "software licences €316M against €426M, cloud €3,316M against €2,796M, software support €2,873M against €2,977M, services €1,050M against €1,007M",
+   "next_print": "Q3 FY23 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q3 FY23",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-18",
+   "source": "SA120",
+   "release": "released 2023-10-18",
+   "release_time": "hour of the release not stated; financial analyst conference call on Wednesday, October 18th at 11:00 PM (CEST)",
+   "raw": {
+    "software_m": [
+     335.0,
+     406.0
+    ],
+    "support_m": [
+     2872.0,
+     3016.0
+    ],
+    "ssrs_m": [
+     6679.0,
+     6408.0
+    ],
+    "services_m": [
+     1065.0,
+     1069.0
+    ],
+    "sales_m": [
+     7744.0,
+     7476.0
+    ],
+    "op_m": [
+     1724.0,
+     1557.0
+    ],
+    "pretax_m": [
+     1761.0,
+     1170.0
+    ]
+   },
+   "sales_b": 7.744,
+   "sales_pct": 3.6,
+   "software_pct": -17.5,
+   "support_pct": -4.8,
+   "services_pct": -0.4,
+   "ssrs_pct": 4.2,
+   "op_margin": 22.26,
+   "op_margin_bp": 143.6,
+   "pretax_margin": 22.74,
+   "pretax_margin_bp": 709.0,
+   "eps_q": 1.08,
+   "eps_q_prior": 0.75,
+   "eps_basis": "diluted, IFRS, continuing operations",
+   "shares_m": 1180.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q3 2023 quarterly statement)",
+   "ssrs_cc_pct": 9.0,
+   "ssrs_note": "cloud and software revenue +9% (non-IFRS, at constant currencies), as the release prints it (+4.2% as reported)",
+   "factors_note": "software licences €335M against €406M, cloud €3,472M against €2,986M, software support €2,872M against €3,016M, services €1,065M against €1,069M",
+   "next_print": "Q4 FY23 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q4 FY23",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-01-23",
+   "source": "SA121",
+   "release": "released 2024-01-23",
+   "release_time": "hour of the release not stated; financial analyst conference call on Wednesday, January 24th at 07:00 AM (CET)",
+   "raw": {
+    "software_m": [
+     841.0,
+     907.0
+    ],
+    "support_m": [
+     2846.0,
+     2993.0
+    ],
+    "ssrs_m": [
+     7386.0,
+     6978.0
+    ],
+    "services_m": [
+     1081.0,
+     1085.0
+    ],
+    "sales_m": [
+     8468.0,
+     8064.0
+    ],
+    "op_m": [
+     1900.0,
+     2002.0
+    ],
+    "pretax_m": [
+     1761.0,
+     1048.0
+    ]
+   },
+   "sales_b": 8.468,
+   "sales_pct": 5.0,
+   "software_pct": -7.3,
+   "support_pct": -4.9,
+   "services_pct": -0.4,
+   "ssrs_pct": 5.8,
+   "op_margin": 22.44,
+   "op_margin_bp": -238.9,
+   "pretax_margin": 20.8,
+   "pretax_margin_bp": 780.0,
+   "eps_q": 1.01,
+   "eps_q_prior": 0.63,
+   "eps_basis": "diluted, IFRS, continuing operations",
+   "shares_m": 1178.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q4 2023 quarterly statement)",
+   "ssrs_cc_pct": 10.0,
+   "ssrs_note": "cloud and software revenue +10% (non-IFRS, at constant currencies), as the release prints it (+5.8% as reported)",
+   "factors_note": "software licences €841M against €907M, cloud €3,699M against €3,078M, software support €2,846M against €2,993M, services €1,081M against €1,085M",
+   "next_print": "Q1 FY24 print (the release gives no date)",
+   "line": "cloud and software revenue",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 3.05,
+    "excluded": null,
+    "normalization_note": "FY23 €3.05 diluted, IFRS, continuing operations, as the release prints it",
+    "revenue_eur_b": 31.207,
+    "shares_m": 1180.0,
+    "op_margin": 18.54,
+    "op_margin_note": "FY23 IFRS operating profit €5,785M / total revenue €31,207M (SAP Q4 2023 quarterly statement)",
+    "pretax_margin": 16.96,
+    "pretax_margin_note": "FY23 profit before tax €5,292M / total revenue €31,207M (SAP Q4 2023 quarterly statement)",
+    "sales_growth": 5.7,
+    "software_pct": -14.1,
+    "support_pct": -3.5,
+    "tax_rate": 0.3265,
+    "tax_note": "FY23 income tax expense €1,728M / €5,292M"
+   }
+  },
+  {
+   "quarter": "Q1 FY24",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-22",
+   "source": "SA124",
+   "release": "released 2024-04-22",
+   "release_time": "hour of the release not stated; financial analyst conference call on Monday, April 22nd at 11:00 PM (CEST)",
+   "raw": {
+    "software_m": [
+     203.0,
+     276.0
+    ],
+    "support_m": [
+     2829.0,
+     2905.0
+    ],
+    "ssrs_m": [
+     6960.0,
+     6358.0
+    ],
+    "services_m": [
+     1081.0,
+     1083.0
+    ],
+    "sales_m": [
+     8041.0,
+     7441.0
+    ],
+    "op_m": [
+     -787.0,
+     803.0
+    ],
+    "pretax_m": [
+     -980.0,
+     677.0
+    ]
+   },
+   "sales_b": 8.041,
+   "sales_pct": 8.1,
+   "software_pct": -26.4,
+   "support_pct": -2.6,
+   "services_pct": -0.2,
+   "ssrs_pct": 9.5,
+   "op_margin": -9.79,
+   "op_margin_bp": -2057.9,
+   "pretax_margin": -12.19,
+   "pretax_margin_bp": -2128.6,
+   "eps_q": -0.7,
+   "eps_q_prior": 0.35,
+   "eps_basis": "diluted, IFRS, continuing operations",
+   "shares_m": 1179.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q1 2024 quarterly statement)",
+   "ssrs_cc_pct": 11.0,
+   "ssrs_note": "cloud and software revenue +11% (non-IFRS, at constant currencies), as the release prints it (+9.5% as reported)",
+   "factors_note": "software licences €203M against €276M, cloud €3,928M against €3,178M, software support €2,829M against €2,905M, services €1,081M against €1,083M",
+   "next_print": "Q2 FY24 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q2 FY24",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-22",
+   "source": "SA125",
+   "release": "released 2024-07-22",
+   "release_time": "hour of the release not stated; financial analyst conference call on Monday, July 22nd at 11:00 PM (CEST)",
+   "raw": {
+    "software_m": [
+     229.0,
+     316.0
+    ],
+    "support_m": [
+     2792.0,
+     2873.0
+    ],
+    "ssrs_m": [
+     7175.0,
+     6505.0
+    ],
+    "services_m": [
+     1114.0,
+     1050.0
+    ],
+    "sales_m": [
+     8288.0,
+     7554.0
+    ],
+    "op_m": [
+     1222.0,
+     1371.0
+    ],
+    "pretax_m": [
+     1387.0,
+     1093.0
+    ]
+   },
+   "sales_b": 8.288,
+   "sales_pct": 9.7,
+   "software_pct": -27.5,
+   "support_pct": -2.8,
+   "services_pct": 6.1,
+   "ssrs_pct": 10.3,
+   "op_margin": 14.74,
+   "op_margin_bp": -340.5,
+   "pretax_margin": 16.74,
+   "pretax_margin_bp": 226.6,
+   "eps_q": 0.75,
+   "eps_q_prior": 0.62,
+   "eps_basis": "diluted, IFRS, continuing operations",
+   "shares_m": 1178.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q2 2024 quarterly statement)",
+   "ssrs_cc_pct": 10.0,
+   "ssrs_note": "cloud and software revenue +10% (non-IFRS, at constant currencies), as the release prints it (+10.3% as reported)",
+   "factors_note": "software licences €229M against €316M, cloud €4,153M against €3,316M, software support €2,792M against €2,873M, services €1,114M against €1,050M",
+   "next_print": "Q3 FY24 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q3 FY24",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-21",
+   "source": "SA126",
+   "release": "released 2024-10-21",
+   "release_time": "hour of the release not stated; financial analyst conference call on Monday, October 21st at 11:00 PM (CEST)",
+   "raw": {
+    "software_m": [
+     285.0,
+     335.0
+    ],
+    "support_m": [
+     2793.0,
+     2872.0
+    ],
+    "ssrs_m": [
+     7429.0,
+     6679.0
+    ],
+    "services_m": [
+     1041.0,
+     1065.0
+    ],
+    "sales_m": [
+     8470.0,
+     7744.0
+    ],
+    "op_m": [
+     2214.0,
+     1723.0
+    ],
+    "pretax_m": [
+     2151.0,
+     1761.0
+    ]
+   },
+   "sales_b": 8.47,
+   "sales_pct": 9.4,
+   "software_pct": -14.9,
+   "support_pct": -2.8,
+   "services_pct": -2.3,
+   "ssrs_pct": 11.2,
+   "op_margin": 26.14,
+   "op_margin_bp": 389.0,
+   "pretax_margin": 25.4,
+   "pretax_margin_bp": 265.5,
+   "eps_q": 1.24,
+   "eps_q_prior": 1.08,
+   "eps_basis": "diluted, IFRS, continuing operations",
+   "shares_m": 1178.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q3 2024 quarterly statement)",
+   "ssrs_cc_pct": 12.0,
+   "ssrs_note": "cloud and software revenue +12% (non-IFRS, at constant currencies), as the release prints it (+11.2% as reported)",
+   "factors_note": "software licences €285M against €335M, cloud €4,351M against €3,472M, software support €2,793M against €2,872M, services €1,041M against €1,065M",
+   "next_print": "Q4 FY24 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q4 FY24",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-01-28",
+   "source": "SA127",
+   "release": "released 2025-01-28",
+   "release_time": "hour of the release not stated; financial analyst conference call on Tuesday, January 28th at 07:00 AM (CET)",
+   "raw": {
+    "software_m": [
+     683.0,
+     838.0
+    ],
+    "support_m": [
+     2876.0,
+     2846.0
+    ],
+    "ssrs_m": [
+     8267.0,
+     7382.0
+    ],
+    "services_m": [
+     1110.0,
+     1086.0
+    ],
+    "sales_m": [
+     9377.0,
+     8468.0
+    ],
+    "op_m": [
+     2016.0,
+     1902.0
+    ],
+    "pretax_m": [
+     2207.0,
+     1810.0
+    ]
+   },
+   "sales_b": 9.377,
+   "sales_pct": 10.7,
+   "software_pct": -18.5,
+   "support_pct": 1.1,
+   "services_pct": 2.2,
+   "ssrs_pct": 12.0,
+   "op_margin": 21.5,
+   "op_margin_bp": -96.2,
+   "pretax_margin": 23.54,
+   "pretax_margin_bp": 216.2,
+   "eps_q": 1.36,
+   "eps_q_prior": 1.04,
+   "eps_basis": "diluted, IFRS, continuing operations",
+   "shares_m": 1176.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q4 2024 quarterly statement)",
+   "ssrs_cc_pct": 11.0,
+   "ssrs_note": "cloud and software revenue +11% (non-IFRS, at constant currencies), as the release prints it (+12.0% as reported)",
+   "factors_note": "software licences €683M against €838M, cloud €4,708M against €3,699M, software support €2,876M against €2,846M, services €1,110M against €1,086M",
+   "next_print": "Q1 FY25 print (the release gives no date)",
+   "line": "cloud and software revenue",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 2.65,
+    "excluded": null,
+    "normalization_note": "FY24 €2.65 diluted, IFRS, continuing operations, as the release prints it",
+    "revenue_eur_b": 34.176,
+    "shares_m": 1180.0,
+    "op_margin": 13.65,
+    "op_margin_note": "FY24 IFRS operating profit €4,665M / total revenue €34,176M (SAP Q4 2024 quarterly statement)",
+    "pretax_margin": 13.94,
+    "pretax_margin_note": "FY24 profit before tax €4,764M / total revenue €34,176M (SAP Q4 2024 quarterly statement)",
+    "sales_growth": 9.5,
+    "software_pct": -20.7,
+    "support_pct": -1.8,
+    "tax_rate": 0.3388,
+    "tax_note": "FY24 income tax expense €1,614M / €4,764M"
+   }
+  },
+  {
+   "quarter": "Q1 FY25",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-22",
+   "source": "SA129",
+   "release": "released 2025-04-22",
+   "release_time": "hour of the release not stated; financial analyst conference call on Tuesday, April 22nd at 11:00 PM (CEST)",
+   "raw": {
+    "software_m": [
+     183.0,
+     203.0
+    ],
+    "support_m": [
+     2761.0,
+     2829.0
+    ],
+    "ssrs_m": [
+     7938.0,
+     6960.0
+    ],
+    "services_m": [
+     1075.0,
+     1081.0
+    ],
+    "sales_m": [
+     9013.0,
+     8041.0
+    ],
+    "op_m": [
+     2333.0,
+     -787.0
+    ],
+    "pretax_m": [
+     2468.0,
+     -980.0
+    ]
+   },
+   "sales_b": 9.013,
+   "sales_pct": 12.1,
+   "software_pct": -9.9,
+   "support_pct": -2.4,
+   "services_pct": -0.6,
+   "ssrs_pct": 14.1,
+   "op_margin": 25.88,
+   "op_margin_bp": 3567.2,
+   "pretax_margin": 27.38,
+   "pretax_margin_bp": 3957.0,
+   "eps_q": 1.51,
+   "eps_q_prior": -0.71,
+   "eps_basis": "diluted, IFRS",
+   "shares_m": 1177.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q1 2025 quarterly statement)",
+   "ssrs_cc_pct": 13.0,
+   "ssrs_note": "cloud and software revenue +13% (non-IFRS, at constant currencies), as the release prints it (+14.1% as reported)",
+   "factors_note": "software licences €183M against €203M, cloud €4,993M against €3,928M, software support €2,761M against €2,829M, services €1,075M against €1,081M",
+   "next_print": "Q2 FY25 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q2 FY25",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-22",
+   "source": "SA130",
+   "release": "released 2025-07-22",
+   "release_time": "hour of the release not stated; financial analyst conference call on Tuesday, July 22nd at 11:00 PM (CEST)",
+   "raw": {
+    "software_m": [
+     194.0,
+     229.0
+    ],
+    "support_m": [
+     2642.0,
+     2792.0
+    ],
+    "ssrs_m": [
+     7966.0,
+     7175.0
+    ],
+    "services_m": [
+     1061.0,
+     1114.0
+    ],
+    "sales_m": [
+     9027.0,
+     8288.0
+    ],
+    "op_m": [
+     2456.0,
+     1222.0
+    ],
+    "pretax_m": [
+     2502.0,
+     1387.0
+    ]
+   },
+   "sales_b": 9.027,
+   "sales_pct": 8.9,
+   "software_pct": -15.3,
+   "support_pct": -5.4,
+   "services_pct": -4.8,
+   "ssrs_pct": 11.0,
+   "op_margin": 27.21,
+   "op_margin_bp": 1246.3,
+   "pretax_margin": 27.72,
+   "pretax_margin_bp": 1098.2,
+   "eps_q": 1.44,
+   "eps_q_prior": 0.75,
+   "eps_basis": "diluted, IFRS",
+   "shares_m": 1175.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q2 2025 quarterly statement)",
+   "ssrs_cc_pct": 14.0,
+   "ssrs_note": "cloud and software revenue +14% (non-IFRS, at constant currencies), as the release prints it (+11.0% as reported)",
+   "factors_note": "software licences €194M against €229M, cloud €5,130M against €4,153M, software support €2,642M against €2,792M, services €1,061M against €1,114M",
+   "next_print": "Q3 FY25 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q3 FY25",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-22",
+   "source": "SA131",
+   "release": "released 2025-10-22",
+   "release_time": "hour of the release not stated; financial analyst conference call on Wednesday, October 22nd at 11:00 PM (CEST)",
+   "raw": {
+    "software_m": [
+     161.0,
+     285.0
+    ],
+    "support_m": [
+     2565.0,
+     2793.0
+    ],
+    "ssrs_m": [
+     8016.0,
+     7429.0
+    ],
+    "services_m": [
+     1060.0,
+     1041.0
+    ],
+    "sales_m": [
+     9076.0,
+     8470.0
+    ],
+    "op_m": [
+     2487.0,
+     2214.0
+    ],
+    "pretax_m": [
+     2745.0,
+     2151.0
+    ]
+   },
+   "sales_b": 9.076,
+   "sales_pct": 7.2,
+   "software_pct": -43.5,
+   "support_pct": -8.2,
+   "services_pct": 1.8,
+   "ssrs_pct": 7.9,
+   "op_margin": 27.4,
+   "op_margin_bp": 126.3,
+   "pretax_margin": 30.24,
+   "pretax_margin_bp": 484.9,
+   "eps_q": 1.71,
+   "eps_q_prior": 1.24,
+   "eps_basis": "diluted, IFRS",
+   "shares_m": 1172.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q3 2025 quarterly statement)",
+   "ssrs_cc_pct": 12.0,
+   "ssrs_note": "cloud and software revenue +12% (non-IFRS, at constant currencies), as the release prints it (+7.9% as reported)",
+   "factors_note": "software licences €161M against €285M, cloud €5,290M against €4,351M, software support €2,565M against €2,793M, services €1,060M against €1,041M",
+   "next_print": "Q4 FY25 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q4 FY25",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-01-29",
+   "source": "SA132",
+   "release": "released 2026-01-29",
+   "release_time": "hour of the release not stated; financial analyst conference call on Thursday, January 29th at 07:00 AM (CET)",
+   "raw": {
+    "software_m": [
+     452.0,
+     683.0
+    ],
+    "support_m": [
+     2557.0,
+     2876.0
+    ],
+    "ssrs_m": [
+     8618.0,
+     8267.0
+    ],
+    "services_m": [
+     1066.0,
+     1110.0
+    ],
+    "sales_m": [
+     9684.0,
+     9377.0
+    ],
+    "op_m": [
+     2554.0,
+     2016.0
+    ],
+    "pretax_m": [
+     2767.0,
+     2207.0
+    ]
+   },
+   "sales_b": 9.684,
+   "sales_pct": 3.3,
+   "software_pct": -33.8,
+   "support_pct": -11.1,
+   "services_pct": -4.0,
+   "ssrs_pct": 4.2,
+   "op_margin": 26.37,
+   "op_margin_bp": 487.4,
+   "pretax_margin": 28.57,
+   "pretax_margin_bp": 503.7,
+   "eps_q": 1.57,
+   "eps_q_prior": 1.36,
+   "eps_basis": "diluted, IFRS",
+   "shares_m": 1172.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q4 2025 quarterly statement)",
+   "ssrs_cc_pct": 10.0,
+   "ssrs_note": "cloud and software revenue +10% (non-IFRS, at constant currencies), as the release prints it (+4.2% as reported)",
+   "factors_note": "software licences €452M against €683M, cloud €5,610M against €4,708M, software support €2,557M against €2,876M, services €1,066M against €1,110M",
+   "next_print": "Q1 FY26 print (the release gives no date)",
+   "line": "cloud and software revenue",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 6.24,
+    "excluded": null,
+    "normalization_note": "FY25 €6.24 diluted, IFRS, as the release prints it",
+    "revenue_eur_b": 36.8,
+    "shares_m": 1175.0,
+    "op_margin": 26.71,
+    "op_margin_note": "FY25 IFRS operating profit €9,830M / total revenue €36,800M (SAP Q4 2025 quarterly statement)",
+    "pretax_margin": 28.48,
+    "pretax_margin_note": "FY25 profit before tax €10,482M / total revenue €36,800M (SAP Q4 2025 quarterly statement)",
+    "sales_growth": 7.7,
+    "software_pct": -29.2,
+    "support_pct": -6.8,
+    "tax_rate": 0.2853,
+    "tax_note": "FY25 income tax expense €2,991M / €10,482M"
+   }
+  },
+  {
+   "quarter": "Q1 FY26",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-23",
+   "source": "SA134",
+   "release": "released 2026-04-23",
+   "release_time": "hour of the release not stated; financial analyst conference call on Thursday, April 23rd at 11:00 PM (CEST)",
+   "raw": {
+    "software_m": [
+     116.0,
+     183.0
+    ],
+    "support_m": [
+     2469.0,
+     2761.0
+    ],
+    "ssrs_m": [
+     8548.0,
+     7938.0
+    ],
+    "services_m": [
+     1007.0,
+     1075.0
+    ],
+    "sales_m": [
+     9555.0,
+     9013.0
+    ],
+    "op_m": [
+     2741.0,
+     2333.0
+    ],
+    "pretax_m": [
+     2746.0,
+     2468.0
+    ]
+   },
+   "sales_b": 9.555,
+   "sales_pct": 6.0,
+   "software_pct": -36.6,
+   "support_pct": -10.6,
+   "services_pct": -6.3,
+   "ssrs_pct": 7.7,
+   "op_margin": 28.69,
+   "op_margin_bp": 280.2,
+   "pretax_margin": 28.74,
+   "pretax_margin_bp": 135.6,
+   "eps_q": 1.65,
+   "eps_q_prior": 1.51,
+   "eps_basis": "diluted, IFRS",
+   "shares_m": 1168.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q1 2026 quarterly statement)",
+   "ssrs_cc_pct": 14.0,
+   "ssrs_note": "cloud and software revenue +14% (non-IFRS, at constant currencies), as the release prints it (+7.7% as reported)",
+   "factors_note": "software licences €116M against €183M, cloud €5,962M against €4,993M, software support €2,469M against €2,761M, services €1,007M against €1,075M",
+   "next_print": "Q2 FY26 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q2 FY26",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-23",
+   "source": "SA135",
+   "release": "released 2026-07-23",
+   "release_time": "hour of the release not stated; financial analyst conference call on Thursday, July 23rd at 11:00 PM (CEST)",
+   "raw": {
+    "software_m": [
+     131.0,
+     194.0
+    ],
+    "support_m": [
+     2439.0,
+     2642.0
+    ],
+    "ssrs_m": [
+     8851.0,
+     7966.0
+    ],
+    "services_m": [
+     1027.0,
+     1061.0
+    ],
+    "sales_m": [
+     9878.0,
+     9027.0
+    ],
+    "op_m": [
+     2643.0,
+     2456.0
+    ],
+    "pretax_m": [
+     3006.0,
+     2502.0
+    ]
+   },
+   "sales_b": 9.878,
+   "sales_pct": 9.4,
+   "software_pct": -32.5,
+   "support_pct": -7.7,
+   "services_pct": -3.2,
+   "ssrs_pct": 11.1,
+   "op_margin": 26.76,
+   "op_margin_bp": -45.1,
+   "pretax_margin": 30.43,
+   "pretax_margin_bp": 271.4,
+   "eps_q": 1.88,
+   "eps_q_prior": 1.44,
+   "eps_basis": "diluted, IFRS",
+   "shares_m": 1158.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q2 2026 quarterly statement)",
+   "ssrs_cc_pct": 13.0,
+   "ssrs_note": "cloud and software revenue +13% (non-IFRS, at constant currencies), as the release prints it (+11.1% as reported)",
+   "factors_note": "software licences €131M against €194M, cloud €6,281M against €5,130M, software support €2,439M against €2,642M, services €1,027M against €1,061M",
+   "next_print": "Q3 FY26 print (the release gives no date)",
+   "line": "cloud and software revenue"
+  },
+  {
+   "quarter": "Q3 FY26",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-21",
+   "source": "SA136",
+   "release": "released 2026-10-21",
+   "release_time": "hour of the release not stated; financial analyst conference call on Wednesday, October 21st at 11:00 PM (CEST)",
+   "raw": {
+    "software_m": [
+     147.0,
+     161.0
+    ],
+    "support_m": [
+     2434.0,
+     2565.0
+    ],
+    "ssrs_m": [
+     9249.0,
+     8016.0
+    ],
+    "services_m": [
+     1021.0,
+     1060.0
+    ],
+    "sales_m": [
+     10270.0,
+     9076.0
+    ],
+    "op_m": [
+     2930.0,
+     2487.0
+    ],
+    "pretax_m": [
+     3002.0,
+     2745.0
+    ]
+   },
+   "sales_b": 10.27,
+   "sales_pct": 13.2,
+   "software_pct": -8.7,
+   "support_pct": -5.1,
+   "services_pct": -3.7,
+   "ssrs_pct": 15.4,
+   "op_margin": 28.53,
+   "op_margin_bp": 112.8,
+   "pretax_margin": 29.23,
+   "pretax_margin_bp": -101.4,
+   "eps_q": 1.94,
+   "eps_q_prior": 1.71,
+   "eps_basis": "diluted, IFRS",
+   "shares_m": 1157.0,
+   "shares_basis": "weighted average of the quarter, diluted, treasury stock excluded (SAP Q3 2026 quarterly statement)",
+   "ssrs_cc_pct": 14.0,
+   "ssrs_note": "cloud and software revenue +14% (non-IFRS, at constant currencies), as the release prints it (+15.4% as reported)",
+   "factors_note": "software licences €147M against €161M, cloud €6,668M against €5,290M, software support €2,434M against €2,565M, services €1,021M against €1,060M",
+   "next_print": "Q4 FY26 print (the release gives no date)",
+   "line": "cloud and software revenue"
   }
  ],
  "guides": [
@@ -7960,6 +10522,324 @@
    "growth_quote": "€23.8 – 24.2 billion Non-IFRS cloud and software revenue at constant currencies (2020: €23.23 billion), up 2% to 4% at constant currencies",
    "reading": "non-IFRS cloud and software revenue +2% to +4% at constant currencies; no outlook for total revenue; the operating profit outlook is a level in euros, and no margin is given or derived",
    "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2021,
+   "published": "2022-01-13",
+   "source": "SA108",
+   "doc": "release of 2022-01-13",
+   "words": "Cloud and software revenue was up 4% year over year to €24.08 billion and up 5% to €24.41 billion at constant currencies",
+   "growth": [
+    5.0,
+    5.0
+   ],
+   "growth_quote": "to €24.08 billion and up 5% to €24.41 billion at constant currencies",
+   "reading": "preliminary figures for the year: cloud and software revenue +5% at constant currencies; the release also gives an outlook for 2022, which counts once 2021 joins the history",
+   "line": "cloud and software revenue",
+   "margin": [
+    29.8,
+    29.8
+   ],
+   "margin_quote": "non-IFRS operating margin 29.6% (2020: 30.3%), -0.5 points at constant currencies",
+   "margin_base": 30.3,
+   "margin_base_note": "the 2020 non-IFRS operating margin the release names",
+   "margin_item_pp": 0.0
+  },
+  {
+   "fy": 2022,
+   "published": "2022-01-13",
+   "source": "SA108",
+   "doc": "release of 2022-01-13",
+   "words": "€25.0 – 25.5 billion non-IFRS cloud and software revenue at constant currencies (2021: €24.08 billion), up 4% to 6% at constant currencies.",
+   "growth": [
+    4.0,
+    6.0
+   ],
+   "growth_quote": "€25.0 – 25.5 billion non-IFRS cloud and software revenue at constant currencies (2021: €24.08 billion), up 4% to 6% at constant currencies",
+   "reading": "cloud and software revenue +4% to +6% at constant currencies; Qualtrics included; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-01-27",
+   "source": "SA109",
+   "doc": "Q4 FY21 release",
+   "words": "€25.0 – 25.5 billion cloud and software revenue at constant currencies (2021: €24.08 billion), up 4% to 6% at constant currencies.",
+   "growth": [
+    4.0,
+    6.0
+   ],
+   "growth_quote": "€25.0 – 25.5 billion cloud and software revenue at constant currencies (2021: €24.08 billion), up 4% to 6% at constant currencies",
+   "reading": "cloud and software revenue +4% to +6% at constant currencies; Qualtrics included; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-22",
+   "source": "SA112",
+   "doc": "Q1 FY22 release",
+   "words": "€25.0 – 25.5 billion cloud and software revenue at constant currencies (2021: €24.08 billion), up 4% to 6% at constant currencies.",
+   "growth": [
+    4.0,
+    6.0
+   ],
+   "growth_quote": "€25.0 – 25.5 billion cloud and software revenue at constant currencies (2021: €24.08 billion), up 4% to 6% at constant currencies",
+   "reading": "cloud and software revenue +4% to +6% at constant currencies; Qualtrics included; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue",
+   "hour": "public by that day's Xetra close: SAP 'financial analyst conference call on Friday, April 22nd at 2:00 PM (CET)'"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-21",
+   "source": "SA113",
+   "doc": "Q2 FY22 release",
+   "words": "€25.0 – 25.5 billion cloud and software revenue at constant currencies (2021: €24.08 billion), up 4% to 6% at constant currencies.",
+   "growth": [
+    4.0,
+    6.0
+   ],
+   "growth_quote": "€25.0 – 25.5 billion cloud and software revenue at constant currencies (2021: €24.08 billion), up 4% to 6% at constant currencies",
+   "reading": "cloud and software revenue +4% to +6% at constant currencies; Qualtrics included; the end of business in Russia and Belarus taken in; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-25",
+   "source": "SA114",
+   "doc": "Q3 FY22 release",
+   "words": "€25.0 – 25.5 billion cloud and software revenue at constant currencies (2021: €24.08 billion), up 4% to 6% at constant currencies.",
+   "growth": [
+    4.0,
+    6.0
+   ],
+   "growth_quote": "€25.0 – 25.5 billion cloud and software revenue at constant currencies (2021: €24.08 billion), up 4% to 6% at constant currencies",
+   "reading": "cloud and software revenue +4% to +6% at constant currencies; Qualtrics included; the end of business in Russia and Belarus taken in; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-01-26",
+   "source": "SA115",
+   "doc": "Q4 FY22 release",
+   "words": "€28.2 – 28.7 billion cloud and software revenue at constant currencies (2022: €26.52 billion), up 6% to 8% at constant currencies.",
+   "growth": [
+    6.0,
+    8.0
+   ],
+   "growth_quote": "€28.2 – 28.7 billion cloud and software revenue at constant currencies (2022: €26.52 billion), up 6% to 8% at constant currencies",
+   "reading": "cloud and software revenue +6% to +8% at constant currencies; Qualtrics included; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-21",
+   "source": "SA118",
+   "doc": "Q1 FY23 release",
+   "words": "€26.9 – 27.4 billion cloud and software revenue at constant currencies (2022: €25.39 billion), up 6% to 8% at constant currencies.",
+   "growth": [
+    6.0,
+    8.0
+   ],
+   "growth_quote": "€26.9 – 27.4 billion cloud and software revenue at constant currencies (2022: €25.39 billion), up 6% to 8% at constant currencies",
+   "reading": "cloud and software revenue +6% to +8% at constant currencies; continuing operations, Qualtrics left out; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue",
+   "hour": "public by that day's Xetra close: SAP 'financial analyst conference call on Friday, April 21st at 2:00 PM (CEST)'"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-20",
+   "source": "SA119",
+   "doc": "Q2 FY23 release",
+   "words": "€27.0 – 27.4 billion cloud and software revenue at constant currencies (2022: €25.39 billion), up 6% to 8% at constant currencies",
+   "growth": [
+    6.0,
+    8.0
+   ],
+   "growth_quote": "€27.0 – 27.4 billion cloud and software revenue at constant currencies (2022: €25.39 billion), up 6% to 8% at constant currencies",
+   "reading": "cloud and software revenue +6% to +8% at constant currencies; continuing operations, Qualtrics left out; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-18",
+   "source": "SA120",
+   "doc": "Q3 FY23 release",
+   "words": "€27.0 – 27.4 billion cloud and software revenue at constant currencies (2022: €25.39 billion), up 6% to 8% at constant currencies.",
+   "growth": [
+    6.0,
+    8.0
+   ],
+   "growth_quote": "€27.0 – 27.4 billion cloud and software revenue at constant currencies (2022: €25.39 billion), up 6% to 8% at constant currencies",
+   "reading": "cloud and software revenue +6% to +8% at constant currencies; continuing operations, Qualtrics left out; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-01-23",
+   "source": "SA121",
+   "doc": "Q4 FY23 release",
+   "words": "€29.0 – 29.5 billion cloud and software revenue at constant currencies (2023: €26.93 billion), up 8% to 10% at constant currencies.",
+   "growth": [
+    8.0,
+    10.0
+   ],
+   "growth_quote": "€29.0 – 29.5 billion cloud and software revenue at constant currencies (2023: €26.93 billion), up 8% to 10% at constant currencies",
+   "reading": "cloud and software revenue +8% to +10% at constant currencies; the profit outlook is on SAP's new non-IFRS definition, which takes in share-based pay and leaves out equity gains and losses; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-22",
+   "source": "SA124",
+   "doc": "Q1 FY24 release",
+   "words": "€29.0 – 29.5 billion cloud and software revenue at constant currencies (2023: €26.92 billion), up 8% to 10% at constant currencies.",
+   "growth": [
+    8.0,
+    10.0
+   ],
+   "growth_quote": "€29.0 – 29.5 billion cloud and software revenue at constant currencies (2023: €26.92 billion), up 8% to 10% at constant currencies",
+   "reading": "cloud and software revenue +8% to +10% at constant currencies; the profit outlook is on SAP's new non-IFRS definition, which takes in share-based pay and leaves out equity gains and losses; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-22",
+   "source": "SA125",
+   "doc": "Q2 FY24 release",
+   "words": "€29.0 – 29.5 billion cloud and software revenue at constant currencies (2023: €26.92 billion), up 8% to 10% at constant currencies.",
+   "growth": [
+    8.0,
+    10.0
+   ],
+   "growth_quote": "€29.0 – 29.5 billion cloud and software revenue at constant currencies (2023: €26.92 billion), up 8% to 10% at constant currencies",
+   "reading": "cloud and software revenue +8% to +10% at constant currencies; the profit outlook is on SAP's new non-IFRS definition, which takes in share-based pay and leaves out equity gains and losses; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-21",
+   "source": "SA126",
+   "doc": "Q3 FY24 release",
+   "words": "€29.5 – 29.8 billion cloud and software revenue at constant currencies (2023: €26.92 billion), up 10% to 11% at constant currencies",
+   "growth": [
+    10.0,
+    11.0
+   ],
+   "growth_quote": "€29.5 – 29.8 billion cloud and software revenue at constant currencies (2023: €26.92 billion), up 10% to 11% at constant currencies",
+   "reading": "cloud and software revenue +10% to +11% at constant currencies; the profit outlook is on SAP's new non-IFRS definition, which takes in share-based pay and leaves out equity gains and losses; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-01-28",
+   "source": "SA127",
+   "doc": "Q4 FY24 release",
+   "words": "€33.1 – 33.6 billion cloud and software revenue at constant currencies (2024: €29.83 billion), up 11% to 13% at constant currencies.",
+   "growth": [
+    11.0,
+    13.0
+   ],
+   "growth_quote": "€33.1 – 33.6 billion cloud and software revenue at constant currencies (2024: €29.83 billion), up 11% to 13% at constant currencies",
+   "reading": "cloud and software revenue +11% to +13% at constant currencies; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-04-22",
+   "source": "SA129",
+   "doc": "Q1 FY25 release",
+   "words": "€33.1 – 33.6 billion cloud and software revenue at constant currencies (2024: €29.83 billion), up 11% to 13% at constant currencies.",
+   "growth": [
+    11.0,
+    13.0
+   ],
+   "growth_quote": "€33.1 – 33.6 billion cloud and software revenue at constant currencies (2024: €29.83 billion), up 11% to 13% at constant currencies",
+   "reading": "cloud and software revenue +11% to +13% at constant currencies; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-22",
+   "source": "SA130",
+   "doc": "Q2 FY25 release",
+   "words": "€33.1 – 33.6 billion cloud and software revenue at constant currencies (2024: €29.83 billion), up 11% to 13% at constant currencies.",
+   "growth": [
+    11.0,
+    13.0
+   ],
+   "growth_quote": "€33.1 – 33.6 billion cloud and software revenue at constant currencies (2024: €29.83 billion), up 11% to 13% at constant currencies",
+   "reading": "cloud and software revenue +11% to +13% at constant currencies; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-22",
+   "source": "SA131",
+   "doc": "Q3 FY25 release",
+   "words": "€33.1 – 33.6 billion cloud and software revenue at constant currencies (2024: €29.83 billion), up 11% to 13% at constant currencies.",
+   "growth": [
+    11.0,
+    13.0
+   ],
+   "growth_quote": "€33.1 – 33.6 billion cloud and software revenue at constant currencies (2024: €29.83 billion), up 11% to 13% at constant currencies",
+   "reading": "cloud and software revenue +11% to +13% at constant currencies; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-01-29",
+   "source": "SA132",
+   "doc": "Q4 FY25 release",
+   "words": "€36.3 – 36.8 billion cloud and software revenue at constant currencies (2025: €32.54 billion), up 12% to 13% at constant currencies.",
+   "growth": [
+    12.0,
+    13.0
+   ],
+   "growth_quote": "€36.3 – 36.8 billion cloud and software revenue at constant currencies (2025: €32.54 billion), up 12% to 13% at constant currencies",
+   "reading": "cloud and software revenue +12% to +13% at constant currencies; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-23",
+   "source": "SA134",
+   "doc": "Q1 FY26 release",
+   "words": "€36.3 – 36.8 billion cloud and software revenue at constant currencies (2025: €32.54 billion), up 12% to 13% at constant currencies.",
+   "growth": [
+    12.0,
+    13.0
+   ],
+   "growth_quote": "€36.3 – 36.8 billion cloud and software revenue at constant currencies (2025: €32.54 billion), up 12% to 13% at constant currencies",
+   "reading": "cloud and software revenue +12% to +13% at constant currencies; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-23",
+   "source": "SA135",
+   "doc": "Q2 FY26 release",
+   "words": "€36.3 – 36.8 billion cloud and software revenue at constant currencies (2025: €32.54 billion), up 12% to 13% at constant currencies.",
+   "growth": [
+    12.0,
+    13.0
+   ],
+   "growth_quote": "€36.3 – 36.8 billion cloud and software revenue at constant currencies (2025: €32.54 billion), up 12% to 13% at constant currencies",
+   "reading": "cloud and software revenue +12% to +13% at constant currencies; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-21",
+   "source": "SA136",
+   "doc": "Q3 FY26 release",
+   "words": "To generate cloud and software revenue towards the upper end of the outlook range of €36.3 – 36.8 billion at constant currencies (2025: €32.54 billion), up 12% to 13% at constant currencies.",
+   "growth": [
+    12.0,
+    13.0
+   ],
+   "growth_quote": "To generate cloud and software revenue towards the upper end of the outlook range of €36.3 – 36.8 billion at constant currencies (2025: €32.54 billion), up 12% to 13% at constant currencies",
+   "reading": "cloud and software revenue +12% to +13% at constant currencies; 'towards the upper end' is words, so the range stands; the operating profit outlook is a level in euros, and no margin is given or derived",
+   "line": "cloud and software revenue"
   }
  ],
  "dividends": [
@@ -8011,6 +10891,27 @@
    "fy": 2020,
    "annual": 1.85,
    "note": "the FY20 dividend the Supervisory Board recommends (release of 2021-02-25)"
+  },
+  {
+   "published": "2022-02-24",
+   "source": "SA110",
+   "fy": 2021,
+   "annual": 1.95,
+   "note": "the FY21 dividend the Supervisory Board and the Executive Board recommend, without the special €0.50 for the 50th anniversary (release of 2022-02-24)"
+  },
+  {
+   "published": "2023-02-22",
+   "source": "SA116",
+   "fy": 2022,
+   "annual": 2.05,
+   "note": "the FY22 dividend the Supervisory Board and the Executive Board recommend (release of 2023-02-22)"
+  },
+  {
+   "published": "2024-02-21",
+   "source": "SA122",
+   "fy": 2023,
+   "annual": 2.2,
+   "note": "the FY23 dividend the Supervisory Board and the Executive Board recommend (release of 2024-02-21)"
   }
  ],
  "events": [],
@@ -8056,7 +10957,12 @@
   "2017": "restructuring charges of €182M before tax against profit after tax of €4,056M, and one-time tax benefits (a transfer of intellectual property, the U.S. tax reform) without a figure of their own: the whole fall of the tax rate is worth €300M: kept",
   "2018": "restructuring charges of €19M before tax against profit after tax of €4,088M: kept",
   "2019": "restructuring charges of €1,130M before tax against profit after tax of €3,370M: kept (reported profit is 75% of the profit without them; the line is 50%). No report prints an EPS without only them: the non-IFRS EPS also leaves out acquired intangibles' yearly amortization and share-based pay",
-  "2020": "gains on equity investments, mainly of Sapphire Ventures, of €1,360M before tax against profit after tax of €5,283M: kept (reported profit is 1.35 times the profit without them; the line is twice). They stand in the non-IFRS EPS as well"
+  "2020": "gains on equity investments, mainly of Sapphire Ventures, of €1,360M before tax against profit after tax of €5,283M: kept (reported profit is 1.35 times the profit without them; the line is twice). They stand in the non-IFRS EPS as well",
+  "2021": "gains of €3,067M and losses of €654M on equity securities before tax (net €2,413M) against profit after tax of €5,376M: kept (reported profit is 1.81 times the profit without the net amount; the lines are half and twice). The gains alone, before tax and without the losses of the same kind, would give 2.33 times. Share-based pay and its rise with the Qualtrics IPO weigh the other way",
+  "2022": "gains of €608M and losses of €1,802M on equity securities before tax and restructuring charges of €138M against profit after tax of €1,708M: kept (reported profit is 56% of the profit without them, all before tax; the lines are half and twice)",
+  "2023": "gains of €380M and losses of €525M on equity securities before tax and restructuring charges of €215M against profit after tax from continuing operations of €3,600M: kept. The gain on the sale of Qualtrics stands in discontinued operations, outside this figure",
+  "2024": "restructuring charges of €3,144M before tax against profit after tax of €3,150M: kept, a near case (reported profit is 50.05% of the profit without them before tax and 60% after tax at the year's rate; the line is 50%). The non-IFRS EPS also leaves out yearly amortization",
+  "2025": "gains of €1,389M and losses of €625M on equity securities before tax and a provision of €387M for the Teradata litigation against profit after tax of €7,326M: kept (reported profit is 1.05 times the profit without them)"
  },
  "rule_t": {
   "software": {
@@ -8754,6 +11660,26 @@
    "2020-12-30": {
     "close": 107.22,
     "source": "SA102"
+   },
+   "2021-12-30": {
+    "close": 124.9,
+    "source": "SA111"
+   },
+   "2022-12-30": {
+    "close": 96.39,
+    "source": "SA117"
+   },
+   "2023-12-29": {
+    "close": 139.48,
+    "source": "SA123"
+   },
+   "2024-12-30": {
+    "close": 236.3,
+    "source": "SA128"
+   },
+   "2025-12-30": {
+    "close": 208.35,
+    "source": "SA133"
    }
   }
  }

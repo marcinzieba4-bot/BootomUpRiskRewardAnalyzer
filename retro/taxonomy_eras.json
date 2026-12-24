@@ -4750,6 +4750,48 @@
     "note": "a company SAP agreed to buy in January 2021: the earliest of SAP's filings read here that names it, 0001104659-21-009705 (a release of 2021-01-29); no other ticker's fact sheet, builder or template holds it (SAP 2018-2021)"
    },
    {
+    "term": "Taulia",
+    "first_seen": "2022-01-27",
+    "approx": true,
+    "note": "a company SAP agreed to buy that day, by its release of 2022-01-27, 0001104659-22-008576; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
+    "term": "GROW with SAP",
+    "first_seen": "2023-04-21",
+    "approx": true,
+    "note": "a later SAP offering: the earliest of SAP's filings read here that names it, 0001104659-23-048563 (a release of 2023-04-21), so an upper bound; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
+    "term": "LeanIX",
+    "first_seen": "2023-09-07",
+    "approx": true,
+    "note": "a company SAP agreed to buy that day, by its release of 2023-10-18, 0001104659-23-110264; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
+    "term": "WalkMe",
+    "first_seen": "2024-06-05",
+    "approx": true,
+    "note": "a company SAP agreed to buy that day, by its release of 2024-07-22, 0001104659-24-082105; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
+    "term": "SAP Knowledge Graph",
+    "first_seen": "2024-10-21",
+    "approx": true,
+    "note": "a later SAP product: the earliest of SAP's filings read here that names it, 0001104659-24-110719 (a release of 2024-10-21), so an upper bound; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
+    "term": "SAP Business Data Cloud",
+    "first_seen": "2025-03-07",
+    "approx": true,
+    "note": "a later SAP product: the earliest of SAP's filings found that names it, 0001104659-25-021471 (its annual report as a 6-K, searched for the name only), so an upper bound; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
+    "term": "SmartRecruiters",
+    "first_seen": "2025-08-01",
+    "approx": true,
+    "note": "a company SAP agreed to buy that day, by its release of 2025-10-22, 0001104659-25-102307; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
     "term": "Trace Midstream",
     "first_seen": "2022-05-02",
     "approx": true,

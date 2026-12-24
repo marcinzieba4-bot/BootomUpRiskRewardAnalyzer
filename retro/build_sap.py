@@ -22,13 +22,14 @@ The method r2 inputs map as follows (retro/README.md, "SAP"):
   - CLOUD, once live, goes on the watch list with the words of the 20-F in force (company-acknowledged, no market read): text only,
   - ECOMMERCE, STREAMING and ENERGY_TRANSITION, once live, are read on the 20-F in force as scoped to businesses SAP does not run: text only,
   - an outlook or a print whose line is no longer software and software-related service revenue names its own ("line": cloud and software revenue, 2015 on),
+  - a release that recasts the last full year for a discontinued operation is a history vintage of its own from its day (April 2023, Qualtrics),
   - a change of company name applies from the filing that announces it ("company_names"),
   - prices: the series' closes before 2000-01-03 carry the split of June 2000 twice and not the bonus shares; the fact sheet's factor puts them right.
 
 Output goes to staging/retrospective/SAP until the series is added to the archive (--out archive/retrospective/SAP).
 
 Usage
-  python3 retro/build_sap.py --weekly 2008-01-01 2021-12-31
+  python3 retro/build_sap.py --weekly 2008-01-01 2026-12-18      (one range at a time: retro/README.md, "SAP")
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SAP/20*/ --no-index
 """
 import argparse
@@ -295,6 +296,19 @@ def build(as_of, facts, raw, spx, engine, out):
         trigger = "Customers rent rival cloud software"
         theme_summary = "cloud is live and company-acknowledged; no dated evidence ties the multiple to it"
         why = h["why"] + f"; CLOUD is on the watch list, acknowledged in the report's own words; {offshore}{scoped}"
+        if "GENAI" in live:
+            # GENAI is live from 2022-11-30 and scoped to software seats, which SAP sells. It joins the watch list from the first 20-F that names it as a rival
+            # (the MSFT, CRM and NOW rule); the theme signal and the factor pair stay with CLOUD, so only text changes
+            a = reads["GENAI"]
+            if a["listed"]:
+                watch.append({"theme": "GENAI", "status": "live, company-acknowledged; no market read",
+                              "reason": (f"Live: SAP's own {a['doc']} warns that customers and partners might not adopt its products because '{a['risk']}'. SAP sells software seats, which "
+                                         "the theme is about, and builds AI into them itself. Re-file as DISRUPTION_EXPOSED (GENAI) only if dated evidence shows the market pricing AI "
+                                         "substitution of SAP's software specifically.")})
+                theme_summary = "cloud and generative AI are live and company-acknowledged; no dated evidence ties the multiple to either"
+                why += "; GENAI, scoped to software seats, is on the watch list too, acknowledged in the report's own words"
+            else:
+                why += f"; GENAI is scoped to software seats, which SAP sells, but the {a['doc']} {a['words']}, so it is live and not on the watch list"
     assert "CLOUD" in live or not scoped
     cat3 = f"(3) The {fy_now} outlook: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     cat4 = f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp); {margin_text}"
@@ -387,7 +401,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # {h["revenue_label"]}, EUR bn
-SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # weighted average, diluted (a year known from its Q4 release only: basic), millions
+SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # weighted average, diluted{'' if h.get("shares_all_diluted") else ' (a year known from its Q4 release only: basic)'}, millions
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {prev_margin}   # operating margin of the year before: {prev_margin_note}
 CHECK_PRETAX_MARGIN = {h["prev_fy_pretax_margin"]}   # for the EPS check: {h["prev_fy_pretax_margin_note"]}
