@@ -300,3 +300,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $172.25 | Q3 2017 results | 2.65 | +0.09 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +65.2% | +42.7pp | +44.0% | ✗ |
 | 2017-12-22 | $169.40 | Q3 2017 results | 2.65 | +0.15 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +75.6% | +51.7pp | +47.7% | ✗ |
 | 2017-12-29 | $167.15 | Q3 2017 results | 2.65 | +0.18 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +78.6% | +53.6pp | +50.2% | ✗ |
+| 2018-01-05 | $172.05 | Q3 2017 results | 2.65 | +0.10 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +73.1% | +51.3pp | +46.6% | ✗ |
+| 2018-01-12 | $168.55 | Q3 2017 results | 2.65 | +0.16 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +86.9% | +65.8pp | +51.0% | ✗ |
+| 2018-01-19 | $182.80 | Q3 2017 results | 2.65 | -0.06 | 2.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +73.7% | +51.5pp | +40.4% | ✗ |
+| 2018-01-26 | $184.50 | Q3 2017 results | 2.65 | -0.08 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +72.9% | +54.4pp | +40.3% | ✗ |
+| 2018-02-02 | $180.25 | Q3 2017 results | 2.65 | +0.00 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +61.9% | +41.2pp | +44.6% | ✗ |
+| 2018-02-09 | $176.85 | Q3 2017 results | 2.65 | +0.06 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +66.8% | +35.7pp | +48.4% | ✗ |
+| 2018-02-16 | $180.25 | Q3 2017 results | 2.65 | +0.02 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +63.3% | +35.8pp | +46.6% | ✗ |
+| 2018-02-23 | $181.80 | Q3 2017 results | 2.65 | +0.00 | 2.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +58.6% | +33.3pp | +46.3% | ✗ |
+| 2018-03-02 | $172.20 | Q3 2017 results | 2.65 | +0.15 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +46.7% | +27.8pp | +54.9% | ✗ |
+| 2018-03-09 | $173.70 | Q3 2017 results | 2.65 | +0.13 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +34.3% | +32.1pp | +53.9% | ✗ |
+| 2018-03-16 | $194.10 | Q4 2017 results | 2.80 | +0.11 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -6.4% | +2.6pp | +37.5% | ✗ |
+| 2018-03-23 | $195.60 | Q4 2017 results | 2.80 | +0.09 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.6% | +4.7pp | +36.2% | ✗ |
+| 2018-03-29 | $196.65 | Q4 2017 results | 2.80 | +0.08 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.3% | +8.8pp | +35.5% | ✗ |
+| 2018-04-06 | $203.70 | Q4 2017 results | 2.80 | -0.03 | 3.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.2% | -5.1pp | +30.4% | ✓ |
+| 2018-04-13 | $210.60 | Q4 2017 results | 2.80 | -0.13 | 3.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.3% | +1.2pp | +26.3% | ✗ |
+| 2018-04-20 | $212.20 | Q4 2017 results | 2.80 | -0.14 | 3.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.2% | -2.5pp | +25.1% | ✓ |
+| 2018-04-27 | $204.50 | Q4 2017 results | 2.80 | -0.03 | 3.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.0% | -7.8pp | +29.6% | ✓ |
+| 2018-05-04 | $192.70 | Q1 2018 results | 2.65 | +0.01 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +3.7% | -7.1pp | +37.2% | ✓ |
+| 2018-05-11 | $189.55 | Q1 2018 results | 2.65 | +0.06 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.2% | -1.1pp | +39.0% | ✓ |
+| 2018-05-18 | $195.05 | Q1 2018 results | 2.65 | -0.02 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.9% | -0.9pp | +34.6% | ✓ |
+| 2018-05-25 | $193.85 | Q1 2018 results | 2.65 | -0.01 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.2% | +3.6pp | +35.0% | ✗ |
+| 2018-06-01 | $193.15 | Q1 2018 results | 2.65 | +0.00 | 2.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.5% | +8.8pp | +35.3% | ✗ |
+| 2018-06-08 | $199.35 | Q1 2018 results | 2.65 | -0.08 | 2.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +30.8% | +10.7pp | +31.0% | ✗ |
+| 2018-06-15 | $199.85 | Q1 2018 results | 2.65 | -0.09 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.2% | +2.8pp | +30.5% | ✗ |
+| 2018-06-22 | $190.95 | Q1 2018 results | 2.65 | +0.05 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.2% | +8.1pp | +36.3% | ✗ |
+| 2018-06-29 | $186.95 | Q1 2018 results | 2.65 | +0.11 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.6% | +9.2pp | +38.9% | ✗ |
+| 2018-07-06 | $181.50 | Q1 2018 results | 2.65 | +0.19 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +38.4% | +19.3pp | +42.6% | ✗ |
+| 2018-07-13 | $187.75 | Q1 2018 results | 2.65 | +0.09 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +30.7% | +14.1pp | +37.5% | ✗ |
+| 2018-07-20 | $189.90 | Q1 2018 results | 2.65 | +0.07 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.3% | +9.4pp | +35.5% | ✗ |
+| 2018-07-27 | $189.20 | Q1 2018 results | 2.65 | +0.07 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.1% | +9.3pp | +35.5% | ✗ |
+| 2018-08-03 | $189.60 | Q1 2018 results | 2.65 | +0.07 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.6% | +7.7pp | +34.7% | ✗ |
+| 2018-08-10 | $205.70 | Q2 2018 results | 2.65 | -0.17 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.0% | +2.6pp | +24.0% | ✗ |
+| 2018-08-17 | $207.00 | Q2 2018 results | 2.65 | -0.19 | 3.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.4% | +8.9pp | +23.3% | ✗ |
+| 2018-08-24 | $213.70 | Q2 2018 results | 2.65 | -0.28 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.8% | -0.4pp | +19.4% | ✓ |
+| 2018-08-31 | $214.90 | Q2 2018 results | 2.65 | -0.29 | 3.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.3% | -5.3pp | +18.6% | ✓ |
+| 2018-09-07 | $207.20 | Q2 2018 results | 2.65 | -0.18 | 3.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.6% | +5.6pp | +22.9% | ✗ |
+| 2018-09-14 | $210.30 | Q2 2018 results | 2.65 | -0.23 | 3.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.7% | +12.5pp | +21.1% | ✗ |
+| 2018-09-21 | $210.90 | Q2 2018 results | 2.65 | -0.23 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.2% | +14.4pp | +20.8% | ✗ |
+| 2018-09-28 | $210.90 | Q2 2018 results | 2.65 | -0.23 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.1% | +17.3pp | +20.8% | ✗ |
+| 2018-10-05 | $207.80 | Q2 2018 results | 2.65 | -0.17 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.2% | +11.3pp | +22.7% | ✗ |
+| 2018-10-12 | $192.60 | Q2 2018 results | 2.65 | +0.08 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +50.4% | +18.6pp | +32.4% | ✗ |
+| 2018-10-19 | $202.80 | Q2 2018 results | 2.65 | -0.09 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.7% | +13.9pp | +25.8% | ✗ |
+| 2018-10-26 | $203.40 | Q2 2018 results | 2.65 | -0.09 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.4% | +4.2pp | +25.4% | ✗ |
+| 2018-11-02 | $206.50 | Q2 2018 results | 2.65 | -0.14 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.5% | +2.0pp | +23.4% | ✗ |
+| 2018-11-09 | $203.90 | Q3 2018 results | 2.50 | -0.13 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +48.2% | +16.5pp | +24.9% | ✗ |
+| 2018-11-16 | $204.70 | Q3 2018 results | 2.50 | -0.14 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.0% | -0.5pp | +24.5% | ✗ |
+| 2018-11-23 | $202.70 | Q3 2018 results | 2.50 | -0.11 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +39.8% | -0.2pp | +25.8% | ✗ |
+| 2018-11-30 | $194.80 | Q3 2018 results | 2.50 | +0.01 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +38.9% | +3.5pp | +30.9% | ✗ |
+| 2018-12-07 | $195.45 | Q3 2018 results | 2.50 | +0.00 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +44.9% | +0.6pp | +30.4% | ✗ |
+| 2018-12-14 | $195.50 | Q3 2018 results | 2.50 | +0.00 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +48.8% | +4.5pp | +30.5% | ✗ |
+| 2018-12-21 | $184.75 | Q3 2018 results | 2.50 | +0.16 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +57.4% | -0.1pp | +38.1% | ✓ |
+| 2018-12-28 | $182.40 | Q3 2018 results | 2.50 | +0.19 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +65.9% | +11.1pp | +40.0% | ✓ |
+| 2019-01-04 | $191.05 | Q3 2018 results | 2.50 | +0.06 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +56.4% | +5.8pp | +33.7% | ✗ |
+| 2019-01-11 | $197.00 | Q3 2018 results | 2.50 | -0.02 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +49.9% | -0.7pp | +29.5% | ✗ |
+| 2019-01-18 | $204.00 | Q3 2018 results | 2.50 | -0.12 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.3% | +1.1pp | +24.8% | ✗ |
+| 2019-01-25 | $204.00 | Q3 2018 results | 2.50 | -0.12 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.5% | -15.4pp | +24.5% | ✗ |
+| 2019-02-01 | $198.85 | Q3 2018 results | 2.50 | -0.05 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.9% | -5.6pp | +27.5% | ✗ |
+| 2019-02-08 | $198.35 | Q3 2018 results | 2.50 | -0.03 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.1% | -6.5pp | +27.7% | ✗ |
+| 2019-02-15 | $199.15 | Q3 2018 results | 2.50 | -0.05 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +51.2% | +5.5pp | +27.2% | ✗ |
+| 2019-02-22 | $204.10 | Q3 2018 results | 2.50 | -0.12 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.3% | +1.6pp | +24.2% | ✗ |
+| 2019-03-01 | $215.90 | Q3 2018 results | 2.50 | -0.29 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.8% | -5.1pp | +17.7% | ✗ |
+| 2019-03-08 | $210.60 | Q3 2018 results | 2.50 | -0.22 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.6% | -8.6pp | +20.9% | ✗ |
+| 2019-03-15 | $212.40 | Q4 2018 results | 2.50 | +0.13 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +39.4% | -5.1pp | +20.8% | ✓ |
+| 2019-03-22 | $209.90 | Q4 2018 results | 2.50 | +0.26 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +34.0% | -10.6pp | +23.2% | ✓ |
+| 2019-03-29 | $216.60 | Q4 2018 results | 2.50 | +0.08 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +23.5% | -20.7pp | +20.0% | ✗ |
+| 2019-04-05 | $227.55 | Q4 2018 results | 2.50 | -0.04 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +20.5% | -24.3pp | +14.8% | ✗ |
+| 2019-04-12 | $225.40 | Q4 2018 results | 2.50 | -0.02 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +26.4% | -19.4pp | +16.4% | ✗ |
+| 2019-04-18 | $232.15 | Q4 2018 results | 2.50 | -0.09 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +21.2% | -26.6pp | +13.4% | ✗ |
+| 2019-04-26 | $229.20 | Q4 2018 results | 2.50 | -0.06 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +17.2% | -29.0pp | +15.4% | ✗ |
+| 2019-05-03 | $249.80 | Q4 2018 results | 2.50 | -0.27 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +5.3% | -40.7pp | +6.2% | ✗ |
+| 2019-05-07 | $250.00 | Q1 2019 results | 2.40 | -0.37 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +13.6% | -37.0pp | +6.5% | ✗ |
+| 2019-05-17 | $255.50 | Q1 2019 results | 2.40 | -0.41 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +17.3% | -32.0pp | +5.0% | ✗ |
+| 2019-05-24 | $259.25 | Q1 2019 results | 2.40 | -0.45 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +17.6% | -34.6pp | +4.1% | ✓ |
+| 2019-05-31 | $256.20 | Q1 2019 results | 2.40 | -0.41 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +18.0% | -38.7pp | +5.8% | ✗ |
+| 2019-06-07 | $265.25 | Q1 2019 results | 2.40 | -0.51 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +13.1% | -37.6pp | +2.5% | ✓ |
+| 2019-06-14 | $260.60 | Q1 2019 results | 2.40 | -0.46 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +13.6% | -37.4pp | +4.7% | ✓ |
+| 2019-06-21 | $268.80 | Q1 2019 results | 2.40 | -0.55 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.9% | -38.1pp | +1.9% | ✓ |
+| 2019-06-28 | $271.50 | Q1 2019 results | 2.40 | -0.57 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.2% | -34.5pp | +1.4% | ✓ |
+| 2019-07-05 | $277.15 | Q1 2019 results | 2.40 | -0.63 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.8% | -34.3pp | -0.2% | ✓ |
+| 2019-07-12 | $276.50 | Q1 2019 results | 2.40 | -0.61 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.2% | -31.9pp | +0.6% | ✓ |
+| 2019-07-19 | $278.95 | Q1 2019 results | 2.40 | -0.64 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.6% | -36.2pp | +0.3% | ✓ |
+| 2019-07-26 | $289.80 | Q1 2019 results | 2.40 | -0.73 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.7% | -41.1pp | -3.0% | ✓ |
+| 2019-08-02 | $279.40 | Q1 2019 results | 2.40 | -0.64 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.8% | -38.6pp | +1.1% | ✓ |
+| 2019-08-09 | $259.65 | Q2 2019 results | 2.20 | -0.58 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +21.7% | -33.8pp | +9.4% | ✓ |
+| 2019-08-16 | $257.70 | Q2 2019 results | 2.20 | -0.56 | 1.52x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +22.9% | -35.7pp | +10.6% | ✓ |
+| 2019-08-23 | $259.80 | Q2 2019 results | 2.20 | -0.58 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +19.2% | -41.8pp | +10.0% | ✓ |
+| 2019-08-30 | $269.70 | Q2 2019 results | 2.20 | -0.68 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.1% | -45.4pp | +6.3% | ✓ |
+| 2019-09-06 | $278.90 | Q2 2019 results | 2.20 | -0.78 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.6% | -47.2pp | +3.1% | ✓ |
+| 2019-09-13 | $272.55 | Q2 2019 results | 2.20 | -0.71 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.2% | -41.8pp | +5.7% | ✓ |
+| 2019-09-20 | $274.75 | Q2 2019 results | 2.20 | -0.73 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +3.1% | -46.2pp | +4.9% | ✓ |
+| 2019-09-27 | $285.10 | Q2 2019 results | 2.20 | -0.84 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.2% | -54.9pp | +1.2% | ✓ |
+| 2019-10-04 | $271.60 | Q2 2019 results | 2.20 | -0.70 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -1.7% | -51.2pp | +6.1% | ✓ |
+| 2019-10-11 | $280.20 | Q2 2019 results | 2.20 | -0.79 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -5.7% | -56.2pp | +2.8% | ✓ |
+| 2019-10-18 | $281.35 | Q2 2019 results | 2.20 | -0.80 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -2.7% | -56.6pp | +2.2% | ✓ |
+| 2019-10-25 | $275.15 | Q2 2019 results | 2.20 | -0.73 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.9% | -52.9pp | +4.5% | ✓ |
+| 2019-11-01 | $280.00 | Q2 2019 results | 2.20 | -0.79 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.5% | -51.5pp | +2.8% | ✓ |
+| 2019-11-08 | $272.00 | Q3 2019 results | 2.35 | -0.55 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +9.2% | -46.3pp | +6.0% | ✓ |
+| 2019-11-15 | $267.45 | Q3 2019 results | 2.35 | -0.50 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +6.5% | -47.0pp | +7.8% | ✓ |
+| 2019-11-22 | $273.00 | Q3 2019 results | 2.35 | -0.56 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +3.3% | -50.7pp | +5.7% | ✓ |
+| 2019-11-29 | $282.75 | Q3 2019 results | 2.35 | -0.66 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -9.0% | -60.4pp | +1.9% | ✓ |
+| 2019-12-06 | $279.20 | Q3 2019 results | 2.35 | -0.63 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.5% | -56.8pp | +3.1% | ✓ |
+| 2019-12-13 | $278.60 | Q3 2019 results | 2.35 | -0.62 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.1% | -58.7pp | +3.2% | ✓ |
+| 2019-12-20 | $291.45 | Q3 2019 results | 2.35 | -0.74 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.9% | -60.3pp | -1.7% | ✓ |
+| 2019-12-27 | $292.50 | Q3 2019 results | 2.35 | -0.75 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.5% | -63.9pp | -2.2% | ✓ |
+| 2020-01-03 | $291.95 | Q3 2019 results | 2.35 | -0.75 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.2% | -61.9pp | -2.3% | ✓ |
+| 2020-01-10 | $309.05 | Q3 2019 results | 2.35 | -0.97 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.0% | -66.4pp | -7.9% | ✓ |
+| 2020-01-17 | $311.65 | Q3 2019 results | 2.35 | -0.99 | 3.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.0% | -61.4pp | -8.9% | ✓ |
+| 2020-01-24 | $313.00 | Q3 2019 results | 2.35 | -1.00 | 3.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.1% | -59.4pp | -9.5% | ✓ |
+| 2020-01-31 | $285.80 | Q3 2019 results | 2.35 | -0.68 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.3% | -57.2pp | -1.0% | ✓ |
+| 2020-02-07 | $289.10 | Q3 2019 results | 2.35 | -0.71 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.8% | -53.9pp | -2.4% | ✓ |
+| 2020-02-14 | $288.40 | Q3 2019 results | 2.35 | -0.71 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.8% | -52.2pp | -2.5% | ✓ |
+| 2020-02-21 | $282.45 | Q3 2019 results | 2.35 | -0.64 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -18.9% | -52.6pp | -0.9% | ✓ |
+| 2020-02-28 | $250.55 | Q3 2019 results | 2.35 | -0.33 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -14.2% | -65.4pp | +11.1% | ✗ |
+| 2020-03-06 | $241.05 | Q3 2019 results | 2.35 | -0.24 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -21.2% | -70.3pp | +14.9% | ✗ |
+| 2020-03-13 | $171.94 | Q4 2019 results | 2.15 | +0.68 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.4% | -39.8pp | +60.1% | ✗ |
+| 2020-03-20 | $191.50 | Q4 2019 results | 2.15 | +0.48 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.7% | -84.6pp | +42.9% | ✗ |
+| 2020-03-27 | $208.95 | Q4 2019 results | 2.15 | +0.23 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.1% | -80.0pp | +30.4% | ✗ |
+| 2020-04-03 | $188.55 | Q4 2019 results | 2.15 | +0.51 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.0% | -74.0pp | +44.0% | ✗ |
+| 2020-04-09 | $224.30 | Q4 2019 results | 2.15 | -0.01 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -6.1% | -71.1pp | +20.5% | ✗ |
+| 2020-04-17 | $218.70 | Q4 2019 results | 2.15 | -0.43 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -6.7% | -63.4pp | +23.0% | ✗ |
+| 2020-04-24 | $205.40 | Q4 2019 results | 2.15 | -0.15 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -1.4% | -56.0pp | +30.4% | ✗ |
+| 2020-04-29 | $212.50 | Q1 2020 results | 1.35 | -1.28 | 1.10x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.4% | -51.8pp | +25.4% | ✓ |
+| 2020-05-08 | $207.90 | Q1 2020 results | 1.35 | -1.22 | 1.02x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.3% | -55.9pp | +27.5% | ✓ |
+| 2020-05-15 | $200.30 | Q1 2020 results | 1.35 | -1.14 | 0.89x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.5% | -50.8pp | +31.3% | ✓ |
+| 2020-05-22 | $217.80 | Q1 2020 results | 1.35 | -1.44 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.8% | -53.5pp | +19.6% | ✓ |
+| 2020-05-29 | $237.20 | Q1 2020 results | 1.35 | -1.69 | 1.71x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.5% | -61.7pp | +8.9% | ✓ |
+| 2020-06-05 | $264.50 | Q1 2020 results | 1.35 | -1.95 | 2.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -26.9% | -59.0pp | -3.2% | ✓ |
+| 2020-06-12 | $230.10 | Q1 2020 results | 1.35 | -1.56 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.9% | -52.8pp | +10.4% | ✓ |
+| 2020-06-19 | $237.60 | Q1 2020 results | 1.35 | -1.67 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.5% | -49.8pp | +5.8% | ✓ |
+| 2020-06-26 | $233.00 | Q1 2020 results | 1.35 | -1.61 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.2% | -58.0pp | +6.9% | ✓ |
+| 2020-07-03 | $241.40 | Q1 2020 results | 1.35 | -1.72 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.9% | -53.8pp | +2.0% | ✓ |
+| 2020-07-10 | $235.60 | Q1 2020 results | 1.35 | -1.65 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.8% | -51.8pp | +3.3% | ✓ |
+| 2020-07-17 | $237.80 | Q1 2020 results | 1.35 | -1.67 | 1.70x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -29.7% | -53.0pp | +1.0% | ✓ |
+| 2020-07-24 | $239.10 | Q1 2020 results | 1.35 | -1.70 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.5% | -50.2pp | -0.7% | ✓ |
+| 2020-07-31 | $233.90 | Q1 2020 results | 1.35 | -1.62 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.6% | -55.3pp | +0.4% | ✓ |
+| 2020-08-07 | $249.40 | Q2 2020 results | 1.55 | -1.65 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -28.7% | -55.7pp | -7.0% | ✓ |
+| 2020-08-14 | $265.90 | Q2 2020 results | 1.55 | -1.77 | 3.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.5% | -62.7pp | -13.8% | ✓ |
+| 2020-08-21 | $258.50 | Q2 2020 results | 1.55 | -1.71 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -33.5% | -61.3pp | -12.4% | ✓ |
+| 2020-08-28 | $253.00 | Q2 2020 results | 1.55 | -1.67 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -37.6% | -56.5pp | -11.7% | ✓ |
+| 2020-09-04 | $262.70 | Q2 2020 results | 1.55 | -1.74 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -41.2% | -59.0pp | -16.1% | ✓ |
+| 2020-09-11 | $273.30 | Q2 2020 results | 1.55 | -1.81 | 3.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -44.5% | -69.7pp | -20.4% | ✓ |
+| 2020-09-18 | $279.60 | Q2 2020 results | 1.55 | -1.85 | 4.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -49.4% | -69.6pp | -23.2% | ✓ |
+| 2020-09-25 | $278.50 | Q2 2020 results | 1.55 | -1.84 | 3.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -50.7% | -66.2pp | -24.0% | ✓ |
+| 2020-10-02 | $276.90 | Q2 2020 results | 1.55 | -1.83 | 3.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -54.8% | -65.3pp | -24.6% | ✓ |
+| 2020-10-09 | $282.50 | Q2 2020 results | 1.55 | -1.87 | 4.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.9% | -64.9pp | -27.1% | ✓ |
+| 2020-10-16 | $284.00 | Q2 2020 results | 1.55 | -1.88 | 4.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -57.6% | -64.0pp | -28.5% | ✓ |
+| 2020-10-23 | $281.80 | Q2 2020 results | 1.55 | -1.86 | 4.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -60.9% | -72.6pp | -29.0% | ✓ |
+| 2020-10-30 | $255.00 | Q2 2020 results | 1.55 | -1.67 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -58.6% | -81.3pp | -22.9% | ✓ |
+| 2020-11-06 | $277.40 | Q2 2020 results | 1.55 | -1.83 | 3.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.6% | -67.5pp | -30.5% | ✓ |
+| 2020-11-12 | $274.00 | Q3 2020 results | 1.55 | -1.79 | 3.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -48.2% | -64.4pp | -30.8% | ✓ |
+| 2020-11-20 | $280.50 | Q3 2020 results | 1.55 | -1.83 | 3.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -51.7% | -66.5pp | -33.5% | ✓ |
+| 2020-11-27 | $271.20 | Q3 2020 results | 1.55 | -1.76 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.0% | -65.8pp | -32.2% | ✓ |
+| 2020-12-04 | $275.30 | Q3 2020 results | 1.55 | -1.79 | 3.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.6% | -65.8pp | -34.2% | ✓ |
+| 2020-12-11 | $283.30 | Q3 2020 results | 1.55 | -1.84 | 4.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -55.8% | -66.4pp | -37.0% | ✓ |
+| 2020-12-18 | $289.90 | Q3 2020 results | 1.55 | -1.88 | 4.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.1% | -63.1pp | -39.3% | ✓ |
+| 2020-12-23 | $293.60 | Q3 2020 results | 1.55 | -1.90 | 5.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -55.0% | -62.4pp | -40.8% | ✓ |
+| 2020-12-30 | $297.90 | Q3 2020 results | 1.55 | -1.93 | 6.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -55.1% | -61.1pp | -42.3% | ✓ |
+| 2021-01-08 | $295.10 | Q3 2020 results | 1.55 | -1.91 | 5.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -50.2% | -55.1pp | -42.6% | ✓ |
+| 2021-01-15 | $281.80 | Q3 2020 results | 1.55 | -1.82 | 3.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -45.8% | -55.0pp | -40.6% | ✓ |
+| 2021-01-22 | $278.00 | Q3 2020 results | 1.55 | -1.80 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -45.1% | -51.6pp | -40.5% | ✓ |
+| 2021-01-29 | $262.00 | Q3 2020 results | 1.55 | -1.68 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -41.0% | -53.9pp | -37.6% | ✓ |
+| 2021-02-05 | $278.60 | Q3 2020 results | 1.55 | -1.80 | 3.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -39.9% | -49.4pp | -41.9% | ✓ |
+| 2021-02-12 | $291.90 | Q3 2020 results | 1.55 | -1.88 | 5.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -50.1% | -57.1pp | -45.2% | ✓ |
+| 2021-02-19 | $295.60 | Q3 2020 results | 1.55 | -1.90 | 5.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -49.3% | -56.8pp | -46.5% | ✓ |
+| 2021-02-26 | $288.90 | Q3 2020 results | 1.55 | -1.86 | 4.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -50.6% | -58.0pp | -45.8% | ✓ |
+| 2021-03-05 | $271.50 | Q3 2020 results | 1.55 | -1.74 | 2.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -43.9% | -52.4pp | -42.7% | ✓ |
+| 2021-03-12 | $298.90 | Q4 2020 results | 2.00 | -0.78 | 3.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -47.8% | -48.8pp | -48.3% | ✓ |
+| 2021-03-19 | $281.00 | Q4 2020 results | 2.00 | -0.67 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -47.6% | -50.8pp | -45.4% | ✓ |
+| 2021-03-26 | $261.70 | Q4 2020 results | 2.00 | -0.54 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -43.7% | -46.7pp | -41.9% | ✓ |
+| 2021-04-01 | $270.75 | Q4 2020 results | 2.00 | -0.60 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -37.6% | -42.8pp | -44.3% | ✓ |
+| 2021-04-09 | $280.00 | Q4 2020 results | 2.00 | -0.65 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -39.2% | -41.7pp | -46.5% | ✓ |
+| 2021-04-16 | $277.90 | Q4 2020 results | 2.00 | -0.64 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -38.1% | -39.9pp | -46.3% | ✓ |
+| 2021-04-23 | $266.10 | Q4 2020 results | 2.00 | -0.56 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -36.2% | -38.0pp | -44.1% | ✓ |
+| 2021-04-30 | $256.85 | Q4 2020 results | 2.00 | -0.50 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -35.5% | -38.1pp | -42.4% | ✓ |
+| 2021-05-07 | $280.60 | Q4 2020 results | 2.00 | -0.65 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -37.0% | -37.7pp | -47.5% | ✓ |
+| 2021-05-11 | $284.25 | Q1 2021 results | 3.10 | +1.33 | 0.76x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -39.0% | -41.4pp | -48.1% | ✗ |
+| 2021-05-21 | $301.95 | Q1 2021 results | 3.10 | +1.28 | 0.85x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -46.0% | -49.9pp | -51.3% | ✗ |
+| 2021-05-28 | $299.35 | Q1 2021 results | 3.10 | +1.29 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -46.7% | -49.7pp | -51.0% | ✗ |
+| 2021-06-04 | $296.60 | Q1 2021 results | 3.10 | +1.30 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -44.9% | -49.0pp | -50.8% | ✗ |
+| 2021-06-11 | $294.90 | Q1 2021 results | 3.10 | +1.30 | 0.81x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -44.4% | -48.6pp | -50.7% | ✗ |
+| 2021-06-18 | $287.10 | Q1 2021 results | 3.10 | +1.33 | 0.77x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -37.7% | -46.6pp | -49.3% | ✗ |
+| 2021-06-25 | $311.35 | Q1 2021 results | 3.10 | +1.26 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -41.9% | -46.4pp | -53.2% | ✗ |
+| 2021-07-02 | $316.60 | Q1 2021 results | 3.10 | +1.25 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -42.6% | -47.7pp | -53.9% | ✗ |
+| 2021-07-09 | $318.45 | Q1 2021 results | 3.10 | +1.24 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -46.4% | -50.0pp | -54.2% | ✗ |
+| 2021-07-16 | $311.90 | Q1 2021 results | 3.10 | +1.26 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -43.2% | -50.2pp | -53.1% | ✗ |
+| 2021-07-23 | $317.80 | Q1 2021 results | 3.10 | +1.25 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -44.4% | -50.0pp | -54.0% | ✗ |
+| 2021-07-30 | $306.10 | Q1 2021 results | 3.10 | +1.28 | 0.85x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -38.2% | -45.3pp | -52.2% | ✗ |
+| 2021-08-06 | $310.55 | Q2 2021 results | 3.10 | +1.43 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -40.3% | -44.2pp | -52.8% | ✗ |
+| 2021-08-13 | $319.30 | Q2 2021 results | 3.10 | +1.42 | 0.62x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -43.0% | -45.8pp | -54.0% | ✗ |
+| 2021-08-20 | $302.00 | Q2 2021 results | 3.10 | +1.45 | 0.57x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -37.9% | -39.2pp | -51.3% | ✗ |
+| 2021-08-27 | $304.25 | Q2 2021 results | 3.10 | +1.45 | 0.57x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -40.7% | -41.2pp | -51.5% | ✗ |
+| 2021-09-03 | $299.05 | Q2 2021 results | 3.10 | +1.46 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -37.0% | -39.3pp | -50.5% | ✗ |
+| 2021-09-10 | $299.05 | Q2 2021 results | 3.10 | +1.46 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -39.8% | -42.6pp | -50.2% | ✗ |
+| 2021-09-17 | $282.35 | Q2 2021 results | 3.10 | +1.49 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -36.9% | -40.2pp | -47.1% | ✗ |
+| 2021-09-24 | $282.00 | Q2 2021 results | 3.10 | +1.50 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -40.5% | -40.3pp | -46.8% | ✗ |
+| 2021-10-01 | $270.25 | Q2 2021 results | 3.10 | +1.52 | 0.47x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -36.9% | -38.2pp | -44.2% | ✗ |
+| 2021-10-08 | $262.30 | Q2 2021 results | 3.10 | +1.54 | 0.45x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -37.8% | -38.8pp | -42.2% | ✗ |
+| 2021-10-15 | $274.40 | Q2 2021 results | 3.10 | +1.51 | 0.48x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -37.5% | -37.1pp | -44.4% | ✗ |
+| 2021-10-22 | $277.25 | Q2 2021 results | 3.10 | +1.51 | 0.49x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -37.2% | -33.0pp | -44.6% | ✗ |
+| 2021-10-29 | $283.30 | Q2 2021 results | 3.10 | +1.50 | 0.50x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -39.9% | -32.1pp | -45.3% | ✗ |
+| 2021-11-05 | $298.40 | Q2 2021 results | 3.10 | +1.47 | 0.54x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -41.5% | -37.0pp | -47.6% | ✗ |
+| 2021-11-12 | $280.60 | Q3 2021 results | 3.10 | +1.40 | 0.64x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -37.7% | -34.7pp | -43.9% | ✗ |
+| 2021-11-19 | $282.35 | Q3 2021 results | 3.10 | +1.40 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -35.0% | -33.8pp | -44.0% | ✗ |
+| 2021-11-26 | $253.35 | Q3 2021 results | 3.10 | +1.47 | 0.54x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -25.6% | -27.6pp | -37.1% | ✗ |
+| 2021-12-03 | $249.40 | Q3 2021 results | 3.10 | +1.58 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -20.5% | -24.6pp | -35.6% | ✗ |
+| 2021-12-10 | $254.80 | Q3 2021 results | 3.10 | +1.47 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -22.5% | -23.0pp | -36.3% | ✗ |
+| 2021-12-17 | $252.70 | Q3 2021 results | 3.10 | +1.58 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -22.2% | -27.1pp | -35.3% | ✗ |
+| 2021-12-23 | $251.90 | Q3 2021 results | 3.10 | +1.58 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -25.3% | -28.7pp | -34.5% | ✗ |
+| 2021-12-30 | $253.20 | Q3 2021 results | 3.10 | +1.58 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -25.7% | -28.2pp | -34.5% | ✗ |
