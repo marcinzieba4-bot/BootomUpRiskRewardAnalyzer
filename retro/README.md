@@ -113841,7 +113841,7 @@ metric, class or tier. Outcomes were known by then and played no part.
 - **The 43 tickers of pull requests 18 to 23** were scanned the same way on 2026-12-24, and none has the problem.
 - **LRCX, ORCL, PANW, SAP, CSCO, NOW and INTU** (5,881 dates) were scanned for annual reports named before their publication on 2026-12-24, and none has the problem.
 - **INTC, six models, 2011-01-14 to 2011-02-18:** the note on FY2010's EPS gave the FY2010 10-K's $2.01 and its reason, the chipset charge. The
-  10-K came out on 2011-02-22 and the charge was announced on 2011-01-31. The models use the release's $2.05, as before. A scan of all 173
+  10-K came out on 2011-02-22 and the charge was announced on 2011-01-31. The models use the release's $2.05, as before. A scan of all 172
   tickers for 10-Ks, 20-Fs and annual reports named by fiscal year before their publication found no other early figure; it reads set
   phrases, so a claim worded differently can still pass.
 - **When you write a builder or a sheet:** a sentence about a company's reports ends at the vintage's own year, and names the 10-K it quotes, not
