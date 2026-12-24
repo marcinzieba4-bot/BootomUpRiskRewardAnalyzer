@@ -615,12 +615,19 @@ def cmd_index():
                               "call_hit_2y": (o.get("call_check_2y") or {}).get("hit")}
         rows.append(row)
     os.makedirs(ARCHIVE, exist_ok=True)
-    with open(INDEX, "w", encoding="utf-8") as fh:
-        json.dump({"_doc": "Index of point-in-time retrospective analyses (retro/retro_tool.py). "
-                           "'outcome' is hindsight and is filled in separately.",
-                   "updated": dt.date.today().isoformat(), "count": len(rows), "entries": rows},
-                  fh, ensure_ascii=False, indent=1)
+    write_index(rows)
     return rows
+
+
+def write_index(rows):
+    """One entry per line: indented, the file nears GitHub's limit of 100 MiB at 140,000 entries."""
+    head = {"_doc": "Index of point-in-time retrospective analyses (retro/retro_tool.py). "
+                    "'outcome' is hindsight and is filled in separately.",
+            "updated": dt.date.today().isoformat(), "count": len(rows)}
+    with open(INDEX, "w", encoding="utf-8") as fh:
+        fh.write("{\n" + "".join(f" {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)},\n" for k, v in head.items()) + ' "entries": [')
+        fh.write(",".join("\n  " + json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in rows))
+        fh.write("\n ]\n}\n")
 
 
 def set_archive(path):
