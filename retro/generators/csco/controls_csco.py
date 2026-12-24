@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Controls for the CSCO series (in memory; nothing on disk changes): retro/tools/controls.py's controls (each print's quarter EPS
-+0.01, each Q4 print's full-year revenue, each vintage's latest EPS +0.01) plus one per words-only guide (its words planted). No model
++0.01, each Q4 print's full-year revenue, each vintage's latest EPS +0.01) plus one per next-quarter guide (its words planted) and one per fiscal-year guide (its GAAP EPS range +0.01). No model
 dated before a fact's publication may change.
 
     python3 retro/generators/csco/controls_csco.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
@@ -30,6 +30,10 @@ def guide_controls(facts, start, end):
             continue
         assert "words" in g, g["doc"]
         out.append((f"{g['quarter']} words of {g['published']}", g["published"], lambda f, i=i: f["guides"][i].update(words="CTRL")))
+    for i, g in enumerate(facts.get("fy_guides", [])):
+        if start <= g["published"] <= end:
+            up = dict(eps_range=[round(x + 0.01, 4) for x in g["eps_range"]], eps_center=round(g["eps_center"] + 0.01, 4))
+            out.append((f"FY{g['fy']} EPS guide of {g['published']}", g["published"], lambda f, i=i, up=up: f["fy_guides"][i].update(up)))
     return out
 
 

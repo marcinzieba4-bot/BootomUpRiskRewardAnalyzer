@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  CSCO  ·  Cisco Systems, Inc.  ·  $44.06  ·  RETROSPECTIVE as of 2018-03-02
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.53  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2018-03-02; latest print Q2 FY18 (Feb 14)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Americas                      $ 29.49  $29.49  $30.78    +0.00    +1.29
+    -3.5% revenue in FY17
+  EMEA                          $ 12.48  $12.48  $13.03    +0.00    +0.55
+    -2.4% revenue in FY17
+  APJC                          $  7.96  $ 7.96  $ 8.31    +0.00    +0.35
+    +1.3% revenue in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 49.93  $49.93  $52.12    +0.00    +2.19
+  FY2018E = FY17 $48.005B × (1 + 4.0%: the Q3 FY18 revenue guide (Q2 FY18 release), YoY, applied to the year (no FY18 revenue guide)); split pro rata to FY17 revenue by geography, the company's three segments (FY2017 10-K)
+  Q2 FY18 (Feb 14): revenue $11.887B +2.7% YoY (-2.1% QoQ); inventories +50.0%; R&D + SG&A +1.9%;
+  gross margin 63.08% (+24.5bp); operating margin 25.85% (+86.9bp); EPS $(1.78) vs $0.47
+  Revenue: total revenue $11,887M vs $11,580M a year earlier, $12,136M the quarter before; inventories $1,896M (2018-01-27) vs $1,264M a year earlier (the year-ago quarter's release); GAAP diluted EPS $(1.78) vs $0.47; diluted shares 4,924M; the charge stays in the quarter: 'GAAP results include an $11.1 billion charge related to the enactment of the Tax Cuts and Jobs Act comprised of $9.0 billion for the U.S. transition tax, $1.2 billion for foreign withholding tax and $0.9 billion for the re-measurement of net deferred tax assets.' (no EPS excluding only it is published); the diluted share count of a loss quarter is the basic one: 'GAAP net loss per share for the three and six months ended January 27, 2018 is calculated using basic shares of 4,924 million and 4,942 million respectively, due to the net loss resulting from the tax charge'
+  Q3 FY18: the Q2 FY18 release guides 'Revenue: 3% - 5% growth Y/Y' ('The impact of the BroadSoft acquisition is factored into our guidance.'); for the quarter also Non-GAAP gross margin rate 63% - 64%; Non-GAAP operating margin rate 29.5% - 30.5%; Non-GAAP EPS $0.64 - $0.66; 'Cisco estimates that GAAP EPS will be $0.50 to $0.55 in the third quarter of fiscal 2018' (display only); no fiscal-year revenue, EPS or margin guide
+
+  FY2018E EPS check:  $49.930B × 25.6% pre-tax × (1−21.8%) ÷ 4.924B  =  $2.03  (FY2018E: no fiscal-year EPS guide in any filing, FY17's $1.90 stands)
+  FY2020E BEAR check: $49.930B × 25.6% ÷ 4.706B  =  $2.12  (scenario $1.22)
+  FY2020E BULL check: $52.120B × 26.0% ÷ 4.706B  =  $2.25  (scenario $2.14)
+  Every 1pp of pre-tax margin ≈ $0.079 EPS ≈ $1.25/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -48.0%   ≥-15.0%    ≥17.0%    ≥55.0%     +2.7%  ◦ BASE  ██░░
+  Gross margin change                 -2840.0bp  ≥-1470.0bp  ≥-100.0bp  ≥1380.0bp   +24.5bp  ▲ BULL  ███░
+  Opex growth less revenue             +37.0pp   ≤19.0pp    ≤2.0pp   ≤-9.0pp    -0.7pp  ▲ BULL  ███░
+  Inventory growth less revenue        +69.0pp   ≤37.0pp    ≤5.0pp  ≤-33.0pp   +47.3pp  ⚠ BEAR  █░░░
+  Operating margin change             -5200.0bp  ≥-2610.0bp  ≥-10.0bp  ≥2440.0bp   +86.9bp  ▲ BULL  ███░
+  Cloud: in scope, not acknowledged     +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $44.06 + 15% hurdle)
+  SCA adjustment:    -0.01  ·  EPP-distance adj -0.10  →  Adj composite 2.24  →  Gap -1.53  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 net sales -2.5%, gross margin 63.0%; Q2 gross margin 63.08% (+24bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 23.2x FY18E vs a 15.8x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q3 FY18 revenue guide (Q2 FY18 release) +3-5% vs a 4.3% 9-yr median  (-0.03 × 20%  =  -0.006)
+    +  Cash, cash equivalents and investments $73.683B, debt $39.366B (Q2 FY18), FY17 free cash flow $12.912B (net cash provided by operating activities $13,876M less acquisition of property and equipment $964M), dividend $1.32 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +2.7%    -48.0%  -50.7%  Customers cut capital spending and de…
+  Gross margin change                  +24.5bp  -2840.0bp  -2864.5bp  Discounting, product mix and lower vo…
+  Opex growth less revenue              -0.7pp   +37.0pp  +37.7pp  R&D, sales and G&A do not come down w…
+  Inventory growth less revenue        +47.3pp   +69.0pp  +21.7pp  Inventory builds ahead of demand: wri…
+  Operating margin change              +86.9bp  -5200.0bp  -5286.9bp  Operating leverage works in reverse
+  Cloud: in scope, not acknowledged     +2.0/4    +1.0/4  -1.0/4  The 10-K names cloud as a substitute
+
+  Bear composite:  1.00  →  Bear scenario price: ~$19.74  (model)  /  $13.66 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: revenue went from -1.7% (Q1 FY18) to +2.7% YoY (Q2 FY18), -2.1% on the quarter before;
+  the bear case needs a downturn in gross margin (+24.5bp now)
+  and inventories (+47.3pp against revenue) giving way. A spending slowdown shows up in orders and net sales first; the bear
+  needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.90  (FY2018E: no fiscal-year EPS guide in any filing, FY17's $1.90 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2008 13.8x, 2009 13.0x, 2010 15.9x, 2011 9.2x, 2012 8.5x, 2013 10.9x, 2014 13.0x, 2015 11.7x, 2016 10.7x, 2017 15.8x, 2018 20.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $24.70/share
+  Current $44.06 vs Updated EPP $24.70:  +78%  ⚠ far above floor — large drawdown room
+  Bear $13.66 vs Updated EPP $24.70:  -45%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -15.0      -17.7   BASE floor (vs +3 now)
+  Gross margin change                        -1470.0    -1494.5   BASE floor (vs +24 now)
+  Opex growth less revenue                      19.0      +19.7   BASE floor (vs -1 now)
+  Inventory growth less revenue                 37.0      -10.3   BASE floor (vs +47 now)
+  Operating margin change                    -2610.0    -2696.9   BASE floor (vs +87 now)
+  Cloud: in scope, not acknowledged              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.90 × (1+4.2%)² = $2.06
+  At 15x P/E (conservative):  $30.97/share
+  + Cumul. dividends (2yr):  +$2.72/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $30.97  (▼13.09 from $44.06)
+  Conservative total return:  -24% over 2yr  = -12%/yr
+
+  4.2% EPS growth is what is left once the premium multiple (23.2x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2020E EPS of $2.76,
+  i.e. 20.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $30.36  –  $45.89  (at 88th pct of range)
+  Annual dividend:      $1.32/share  (yield 3.0%)
+  Realized vol:         19% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.31
+  1-sigma range (1yr):  $35.56  –  $52.56  ($44.06 ± 19%)
+  2-sigma range (1yr):  $27.05  –  $61.07
+  ────────────────────────────────────────────────────────────
+  Bear $13.66 requires:  ~3.6σ price move  (unusual — requires fundamental break)
+  A networking maker whose sales follow customers' capital spending: the stock is +45% off its August
+  low (52 weeks) while revenue went from -1.7% (Q1 FY18) to +2.7% YoY (Q2 FY18), -2.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.22   11.2x  $  13.66    12.0%      1.2%   +10.8pp  EPS -19.9%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct
+  BASE        2.14   15.8x  $  33.81    42.0%      4.3%   +37.7pp  EPS +6.2%/yr (Q3 revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL        2.14   17.5x  $  37.45    38.7%     15.0%   +23.6pp  EPS +6.2%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.02   19.2x  $  57.98     7.3%     79.5%   -72.2pp  EPS +26.1%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $34.56  /  Market EV: $53.31  /  Current: $44.06
+  Conservative EV (2yr, ④): $30.97 + $2.72 divs = $33.69 total value
+  Downside (→ Bear $13.66): 69.0%   Upside (→ Bull $37.45): -15.0%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $44.06 the market needs $58.27 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.24: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +78%    -1.53  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +78%    -1.20  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +78%    -1.53  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +78%    -1.66  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +78%    -1.53  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +78%    -1.23  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +45%    -1.53  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +78%    -1.51  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY18 print (May) — revenue against the Q3 FY18 revenue guide (Q2 FY18 release): +3-5% YoY
+  (2) Gross margin — +24.5bp in Q2 FY18: discounts, product mix and volume, what must hold if revenue does not
+  (3) The Q3 FY18 revenue guide — the Q2 FY18 release says 'Revenue: 3% - 5% growth Y/Y'
+  (4) Inventories — +50.0% against revenue +2.7% in Q2 FY18 (+47.3pp): write-downs follow if orders slow
+  (5) Capital structure at 23x — dividend $1.32 a year, $0.33 a quarter (Q2 FY18 release); 'For the second quarter of fiscal 2018, Cisco repurchased approximately 103 million shares of common stock under its stock repurchase program at an average price of $39.07 per share for an aggregate purchase price of $4.0 billion' (Q2 FY18 release)
+  ✕ AVOID  |  EPP floor $24.70  |  ADD below ~$28.74  |  TRIM above $37.45
+════════════════════════════════════════════════════════════════════════
+

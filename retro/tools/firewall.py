@@ -9597,12 +9597,17 @@ try:
     if TICKER == "CSCO":   # (CSCO 2008-2009) planted words for every quarter a model can look ahead to, in the builder's own form, so a leak
                            # would reach a model; absurd full-year actuals on the planted print for the year after the latest vintage (or
                            # Q4 print) before CUTOFF, and a later Q4 print; a later vintage of the other kind with planted texts and figures
-        for q in sorted({f"Q{n} FY{y:02d}" for y in range(8, 20) for n in (1, 2, 3, 4)}):
+        for q in sorted({f"Q{n} FY{y:02d}" for y in range(8, 25) for n in (1, 2, 3, 4)}):
             f["guides"].append({"fy": 2099, "published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "words": "PLANTED"})
             f["guides"].append({"fy": 2099, "published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "words": "PLANTED",
                                 "yoy_pct": [-99.0, -99.0]})      # (CSCO 2010-2013) words read as growth
             f["guides"].append({"fy": 2099, "published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "words": "PLANTED",
                                 "yoy_pct": [-99.0, -98.0], "row": "PLANTED", "display": "PLANTED", "basis": "PLANTED"})   # (CSCO 2014-2017) a range
+        # (CSCO 2018-2021) a fiscal-year guide for every year a model can price, in the builder's own form
+        for y in range(2008, 2025):
+            f.setdefault("fy_guides", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_range": [98.0, 100.0],
+                                                  "eps_center": 99.0, "eps_quote": "PLANTED", "revenue_row": "PLANTED",
+                                                  "revenue_yoy_pct": [-99.0, -98.0], "display": "PLANTED"})
         # (CSCO 2010-2013) a later dividend, in the builder's own form
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "doc": "PLANTED", "note": "PLANTED"})
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
@@ -9621,7 +9626,8 @@ try:
                  fcf_b=-99.0, dividend_annual=9.99, groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", kind="CYCLICAL",
                  eps_first_excluded={"1990": "PLANTED"},
                  cloud={"doc": "PLANTED", "change": "PLANTED", "offering": "PLANTED"},   # (CSCO 2010-2013) a later vintage's cloud words
-                 theme_words={"doc": "PLANTED", "absent": ["PLANTED"], "video": "PLANTED"})   # (CSCO 2014-2017) and its words on the 2015 themes
+                 theme_words={"doc": "PLANTED", "absent": ["PLANTED"], "video": "PLANTED", "video_lead": "PLANTED",
+                              "climate": "PLANTED"})   # (CSCO 2014-2017) and its words on the 2015 themes
     # </CSCO firewall block>
     # <NOW firewall block>
     if TICKER == "NOW":    # (retro/README.md, "NOW") the gate's test, in memory: a later vintage whose history holds only losses; every weekly date
