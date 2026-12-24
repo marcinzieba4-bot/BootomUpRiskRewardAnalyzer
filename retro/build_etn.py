@@ -28,6 +28,12 @@ From 2010 (ETN 2010-2013, the same rules):
   - a sales outlook with the acquisitions stated beside it, and no end-market outlook: BASE is what is left without them (the Q4 2012 release),
   - a guide of operating earnings with its charges in dollars is taken less those charges after tax per share (2013; the arithmetic is in the guide),
   - from its filing the name is Eaton Corporation plc; CLOUD, live from 2012-10-30, has a reading in each vintage.
+From 2014 (ETN 2014-2017, the same rules):
+  - the company guides its organic sales growth itself from 2015: BASE is that range. The currency effect it states joins it in the segment bridge only,
+  - the summary of a 10-K that prints five years is completed with the years of the last 10-K that reports them (the ACN rule),
+  - a quarter's one-off leaves its EPS and pre-tax margin where the release publishes net income per share without that item only (Q3 2017); elsewhere the
+    reported figures stand,
+  - STREAMING, ENERGY_TRANSITION and ECOMMERCE have a reading in each vintage from FY2013's on.
 The kind is DURABLE: no 10-K read calls the business cyclical (the MMM and CAT rule). OFFSHORE is scoped to IT services. Any other live theme, any
 event or any other factor in Yahoo's series is refused until its encoding is decided.
 
@@ -35,7 +41,8 @@ Weekly dates (--weekly START END): one per ISO week, the week's last trading day
 
 Usage
   python3 retro/build_etn.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
-  python3 retro/build_etn.py --weekly 2010-01-04 2013-12-31      # the later range
+  python3 retro/build_etn.py --weekly 2010-01-04 2013-12-31      # 209 dates
+  python3 retro/build_etn.py --weekly 2014-01-06 2017-12-31      # 208 dates
   python3 retro/build_etn.py 2008-01-23
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ETN/20*/ --no-index
 """
@@ -70,7 +77,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "revenue_usd_b", "diluted_shares_m", "sales_growth", "op_margin", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_note", "op_eps_guide", "markets", "outgrow_m", "outgrow_base_m", "q_markets", "reported",
-              "core_m", "core_base_m", "core_note", "outgrow_note", "extra_sources", "split_sources"}
+              "core_m", "core_base_m", "core_note", "outgrow_note", "extra_sources", "split_sources", "organic", "fx", "fx_note"}
 RECAST_KEYS = {"published", "source", "fy", "note", "eps_normalized", "revenue_usd_b", "diluted_shares_m", "split_sources"}
 NOTE_KEYS = {"published", "source", "topic", "text", "quote", "ends"}
 pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1) if a > 0 else round((b - a) / abs(a) * 100 + 0.0, 1)      # over a year-ago loss's absolute value (the CAT rule)
@@ -258,10 +265,11 @@ def build(as_of, facts, raw, spx, engine, out):
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     for g in guides:
         assert set(g) <= GUIDE_KEYS and ("outgrow_m" in g) == ("outgrow_base_m" in g), (g["source"], "a guide field with no encoding yet")
+    assert not any("organic" in g for g in guides) or not any(k in g for g in guides for k in ("markets", "outgrow_m", "q_markets", "core_m", "reported")), "an organic sales outlook beside another one has no encoding yet"
     assert all(("core_m" in g) == ("core_base_m" in g) == ("core_note" in g) and not ("core_m" in g and "markets" in g) for g in guides), "a core sales outlook with no encoding yet"
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
     ge, gu, go, gr, gp = (stated(k) for k in ("eps_guide", "markets", "outgrow_m", "reported", "op_eps_guide"))
-    gc = stated("core_m")
+    gc, gs, gx = stated("core_m"), stated("organic"), stated("fx")
     if gc and gu and guides.index(gu) > guides.index(gc):
         gc = None                                  # an end-market outlook stated since
     gq = next((g for g in reversed(guides) if g.get("q_markets", {}).get("quarter") == next_q), None)
@@ -281,6 +289,10 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd, fwd_period, fwd_short = [round(gc["core_m"] / gc["core_base_m"] * 100, 1)] * 2, fy_now, f"{fy_now} organic outlook"
         fwd_label = f"{fy_now} organic growth outlook"
         fwd_note = f"the {gc['doc']}'s sales outlook without acquisitions: {gc['core_note']}, ${gc['core_m']}M; no currency effect stated"
+    elif gs:
+        fwd, fwd_period, fwd_short = gs["organic"], fy_now, f"{fy_now} organic outlook"
+        fwd_label = f"{fy_now} organic growth outlook"
+        fwd_note = f"the {gs['doc']}'s outlook for its organic sales, without currency and deals"
     elif gu:
         fwd, fwd_period, fwd_short = [round(x + extra, 1) for x in gu["markets"]], fy_now, f"{fy_now} organic outlook"
         fwd_label = f"{fy_now} organic growth outlook"
@@ -292,11 +304,14 @@ def build(as_of, facts, raw, spx, engine, out):
     margin_base = prev_margin = h["prev_fy_op_margin"]
     margin_note = "no margin guide in numbers, so no guided step; the signal uses the latest quarter's change"
     prev_note = f"{h['fy_label']} net sales less cost of products sold, selling and administrative, and research and development expense, on net sales"
-    bridge = gr["reported"] if gr else gu["markets"] if gu else fwd
+    bridge = gr["reported"] if gr else gu["markets"] if gu else [round(x + (gx["fx"] if gx else 0), 1) for x in gs["organic"]] if gs else fwd
     bridge_label = f"{fy_now} net sales outlook {rng(bridge)} ({gr['doc']})" if gr else f"{fwd_label}, applied to the year"
+    if gs and gx:                                  # the local-currency guide and the currency effect the company states (method r2's segment bridge)
+        bridge_label = f"{fy_now} organic outlook {rng(gs['organic'])} ({gs['doc']}) and currency {gx['fx']:+g}% ({gx['doc']})"
     bits = ([f"net income per share {eps_fig} ({ge['doc']})"] if ge else ["no EPS guide in numbers"]) + \
         ([f"operating earnings per share ${money(gp['op_eps_guide'][0])}-{money(gp['op_eps_guide'][1])} before integration charges ({gp['doc']}), shown only"] if gp else []) + \
-        ([f"end markets {rng(gu['markets'])} ({gu['doc']})"] if gu else ["no end-market outlook"]) + \
+        ([f"end markets {rng(gu['markets'])} ({gu['doc']})"] if gu else [f"organic sales {rng(gs['organic'])} ({gs['doc']}), used for BASE"] if gs else ["no end-market outlook"]) + \
+        ([f"currency {gx['fx']:+g}% of net sales ({gx['doc']}{', ' + gx['fx_note'] if 'fx_note' in gx else ''}), the segment bridge only"] if gx else []) + \
         ([f"net sales without acquisitions {fwd[0]:+g}% ({gc['doc']}), used for BASE"] if gc and not gq else []) + \
         ([f"{next_q} end markets {rng(gq['q_markets']['pct'])} ({gq['doc']}), used for BASE"] if gq else []) + \
         ([f"outgrowing them by ${go['outgrow_m']}M ({go['doc']}{', derived' if 'outgrow_note' in go else ''})"] if go else []) + \

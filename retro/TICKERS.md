@@ -5712,6 +5712,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   across the 2-for-1 split of 2011-03-01 (the FY2010 10-K is already on the new basis, `split_basis`) and refuses any other factor in Yahoo's series that the sheet does not hold. 2013's guides are
   operating earnings less the integration charges in dollars, after tax per share. BASE leaves out acquisitions (Cooper Industries) and currency. 2009's EPS sets a BEAR case of -65% a year. Before
   extending, read "Extending to 2014 and later" in the README section.
+  2014-2017: 208 weekly dates, 2014-01-10 to 2017-12-29, none refused (522 in all). BASE is the company's organic sales outlook from 2015 (its currency effect sizes the segment bridge only). 2014 stays as reported
+  ($3.76, with $.70 of litigation settlements and a gain); Q3 2017 leaves out the gain on the joint venture with Cummins, because the release prints EPS without it alone. The FY2016 10-K has five years, so 2007-2011
+  come from the FY2015 one. RICH 194, FAIR 14: BEAR of -65% a year and the shares issued for Cooper weigh on every date. Before extending, read "Extending to 2018 and later" in the README section.
 <!-- ETN notes end -->
 <!-- RTX notes start -->
   RTX (United Technologies Corporation, NYSE: UTX in this range, CIK 101829; RTX is only the series key), the hundred-and-sixtieth ticker, sits in `staging/retrospective/RTX`
