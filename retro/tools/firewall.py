@@ -1417,6 +1417,10 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                               sp_m=-2, sp_prior_m=5, pti_m=-2, pti_prior_m=5, eps_q=0.01, eps_q_prior=9.99, dil_sh_m=1.0)),
          # </RTX plant>
          # <SIE plant>
+         "SIE": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.002, sales_pct=-99.0, orders_pct=-99.0,
+                     op_name="PLANTED", op_margin=-50.0, op_margin_bp=-9999.0, gross_margin=-50.0, gross_margin_bp=-9999.0, pretax_margin=-50.0,
+                     pretax_margin_bp=-9999.0, eps_q=0.01, eps_q_prior=99.0, shares_m=1.0, shares_basis="PLANTED", organic_pct=-99.0, organic_note="PLANTED",
+                     factors_note="PLANTED", next_print="PLANTED print"),
          # </SIE plant>
          # <SU plant>
          # </SU plant>
@@ -1818,6 +1822,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <RTX guide plant>
                # </RTX guide plant>
                # <SIE guide plant>
+               "SIE": dict(words="PLANTED", income_growth=-99.0, income_base_m=1.0, income_quote="PLANTED"),
                # </SIE guide plant>
                # <SU guide plant>
                # </SU guide plant>
@@ -9014,6 +9019,31 @@ try:
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </RTX firewall block>
     # <SIE firewall block>
+    if TICKER == "SIE":    # later Q4 prints with absurd full-year actuals for the year after the latest one public before the cutoff, in the history and
+                           # left out of it; a later vintage whose every text and figure the models quote is planted; a later outlook with a growth
+                           # figure for every year guided and for the cutoff's and the next; a later dividend, event, name, split and distribution
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in (*v0["eps_normalized"], *v0["excluded_years"])] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        for k, excl in enumerate((None, {"source": last["source"], "note": "PLANTED"})):
+            q4 = copy.deepcopy(last)
+            q4.update(quarter=f"Q4 {y0 + 1 + k}", fy=y0 + 1 + k, q=4, fy_actual={
+                "fy": y0 + 1 + k, "fy_label": "FY99", "eps_normalized": 0.01, "excluded": excl, "revenue_eur_b": 0.01, "shares_m": 1.0,
+                "normalization_note": "PLANTED", "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "op_margin": -50.0, "sales_growth": -60.0,
+                "orders_pct": -60.0, "income_m": 1.0, "tax_rate": 0.99, "tax_note": "PLANTED"})
+            f["prints"].append(q4)
+        w = {k: ("PLANTED" if isinstance(x, str) else x) for k, x in copy.deepcopy(v0).items()}
+        w.update(published=later, sources=[last["source"]], pe_window_start="2099-01-01", prev_fy_pretax_margin=-50.0, prev_fy_op_margin=-50.0,
+                 prev_fy_sales_growth=-60.0, prev_fy_orders_pct=-60.0, tax_rate=0.99, fcf_b=99.0, cash_b=99.0, dividend_annual=9.99,
+                 excluded_years={"2098": {"source": last["source"], "note": "PLANTED"}}, groups=[["PLANTED", 1, -99]],
+                 theme_reads=dict.fromkeys(("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"), "PLANTED"),
+                 **{k: {y: 0.01 for y in v0[k]} for k in ("eps_normalized", "revenue_eur_b", "shares_m")})
+        f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
+        f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]      # the generic plant's guides carry fields the builder refuses
+        for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
+        f["dividends"].append({"published": later, "source": last["source"], "annual": 9.99, "note": "PLANTED"})
+        for k in ("events", "splits", "distributions"):
+            f[k].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     # </SIE firewall block>
     # <SU firewall block>
     # </SU firewall block>
