@@ -110392,7 +110392,8 @@ How far each call moves the classes (`sens_orcl_2018.py`; no outcome consulted):
 release and 10-K agree. `retro_tool run` passes on all 209 with no warning. Controls: 65, none changes an earlier date, 4 inert (facts superseded before 2018). `leak_scan`: 14 hits, read: deferred revenues of $10.09B on 13 dates of 2019, which equal the rounded revenue
 of a later quarter, and a 52-week low of $38.45 on 2018-01-05, which equals a later operating margin; positive control 209 of 209. `forward_refs`: 0. `selftext`: 0 misses. Models of each vintage were read by eye.
 
-**Firewall** (after the models were committed, before any outcome): 0 files changed and 0 models hold planted text at all 28 cutoffs, 523 to 732 models. Positive control: a print, a vintage and a note planted on 2020-06-01 reach 2020-06-05 and not
+**Firewall** (after the models were committed, before any outcome): 0 files changed and 0 models hold planted text at all 28 cutoffs, 523 to 732 models. (The first run also counted a stray `2012-12-31/model.py`, left by a rebuild split at that day and since removed; the first and last
+cutoffs were run again without it, after the outcomes, with the same result.) Positive control: a print, a vintage and a note planted on 2020-06-01 reach 2020-06-05 and not
 2020-05-29, and a print whose source is dated after AS_OF is refused.
 
 **Regression.** Shared files gain only ORCL's entries (firewall plants for the new fields). No new anachronism term: the 12 of the first range already cover the names that come later. The display-only EPS check prints a negative tax rate as "(1−-5.8%)" from June 2021.
