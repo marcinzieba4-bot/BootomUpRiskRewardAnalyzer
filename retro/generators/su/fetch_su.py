@@ -12,7 +12,6 @@ Schneider Electric files nothing with the SEC. A generic client name, no contact
   - www.se.com (/assets/ is open): the company's own annual report 2006;
   - www.bnains.org (closes nothing): an archive of the company's own PDFs, for documents older than the register;
   - www.automation.com (closes nothing): the company's English releases of October 2007 and January 2008, with their datelines;
-  - www.tradingsat.com (open to this client): dated news items, for a release's day and hour only, never for a figure.
 URLS below is the whole list. Later ranges append to it.
 """
 import html
@@ -27,7 +26,6 @@ UA = {"User-Agent": "retro-research/1.0"}
 REG = "https://echanges.dila.gouv.fr/OPENDATA/AMF/"
 BNAINS = "https://www.bnains.org/archives/communiques/Schneider_Electric/"
 BALO = "https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/"
-TS = "https://www.tradingsat.com/schneider-electric-FR0000121972/actualites/schneider-electric-"
 URLS = {
     # annual documents
     "rd1999": BNAINS + "20000327_Document_de_reference_1999_Schneider_Electric.pdf",
@@ -71,14 +69,6 @@ URLS = {
 PAGES = {
     "am_20071023": "https://www.automation.com/article/schneider-electric-sales-up-in-third-quarter",
     "am_20080122": "https://www.automation.com/article/schneider-reports-record-growth-in-2007",
-    "ts_20080421": TS + "croissance-organique-des-ventes-de-11-364033.html",
-    "ts_20080801": TS + "releve-son-objectif-de-croissance-351222.html",
-    "ts_20090731": TS + "schneider-electric-confirme-son-objectif-de-marge-313315.html",
-    # 2010-2013: the hours of the four releases that came out on a Friday
-    "ts_20100730": TS + "schneider-electric-releve-son-objectif-de-marge-pour-2010-277363.html",
-    "ts_20110729": TS + "vise-une-marge-d-ebita-a-15-pour-2011-240101.html",
-    "ts_20120420": TS + "croissance-organique-legerement-positive-sur-le-trimestre-214141.html",
-    "ts_20131025": TS + "schneider-abaisse-ses-objectifs-2013-a-cause-d-effets-de-change-482103.html",
 }
 
 

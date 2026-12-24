@@ -158,8 +158,8 @@
    "document_url": "https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/2008/0512/200805120805796.pdf"
   },
   "SU18": {
-   "published": "2008-08-01",
-   "filed": "released 2008-08-01 before 09:39 Paris time, public by that day's Paris close",
+   "published": "2008-08-04",
+   "filed": "release of 2008-08-01, a Friday, no hour given, so dated the next trading day",
    "title": "Schneider Electric first-half 2008 results release",
    "url": "https://www.bnains.org/",
    "supports": "H1 2008 results, Q2 2008 sales, 2008 objectives",
@@ -248,7 +248,7 @@
   },
   "SU27": {
    "published": "2009-07-31",
-   "filed": "released 2009-07-31 before 08:14 Paris time, public by that day's Paris close",
+   "filed": "deposited with the register 2009-07-31, file stamped 07:40 on its publisher's server, public by that day's Paris close",
    "title": "Schneider Electric first-half 2009 results release",
    "url": "https://www.info-financiere.gouv.fr/",
    "supports": "H1 2009 results, Q2 2009 sales, 2009 objectives",
@@ -358,7 +358,7 @@
   },
   "SU38": {
    "published": "2010-07-30",
-   "filed": "released 2010-07-30 before 10:34 Paris time, public by that day's Paris close",
+   "filed": "deposited with the register 2010-07-30, file stamped 07:29 on its publisher's server, public by that day's Paris close",
    "title": "Schneider Electric first-half 2010 results release",
    "url": "https://www.info-financiere.gouv.fr/",
    "supports": "H1 2010 results, Q2 2010 sales, 2010 objectives",
@@ -437,8 +437,8 @@
    "attribution": "Info-financiere.gouv.fr/DILA, Licence Ouverte 2.0; file FCECO021165_20110601.pdf, deposited 2011-06-01"
   },
   "SU46": {
-   "published": "2011-07-29",
-   "filed": "released 2011-07-29 before 09:55 Paris time, public by that day's Paris close",
+   "published": "2011-08-01",
+   "filed": "release of 2011-07-29, a Friday, no hour given, so dated the next trading day",
    "title": "Schneider Electric first-half 2011 results release",
    "url": "https://www.info-financiere.gouv.fr/",
    "supports": "H1 2011 results, Q2 2011 sales, 2011 objectives",
@@ -447,8 +447,8 @@
    "attribution": "Info-financiere.gouv.fr/DILA, Licence Ouverte 2.0; file FCECO021892_20110729.pdf, deposited 2011-07-29"
   },
   "SU47": {
-   "published": "2011-07-29",
-   "filed": "published with the release of 2011-07-29, public by that day's Paris close",
+   "published": "2011-08-01",
+   "filed": "published with the release of 2011-07-29, no hour given, so dated the next trading day",
    "title": "Schneider Electric half-year financial report to 30 June 2011",
    "url": "https://www.info-financiere.gouv.fr/",
    "supports": "H1 2011 accounts, share split",
@@ -508,7 +508,7 @@
   },
   "SU53": {
    "published": "2012-04-20",
-   "filed": "released 2012-04-20 before 08:28 Paris time, public by that day's Paris close",
+   "filed": "deposited with the register 2012-04-20, file stamped 08:00 on its publisher's server, public by that day's Paris close",
    "title": "Schneider Electric first-quarter 2012 sales release",
    "url": "https://www.info-financiere.gouv.fr/",
    "supports": "Q1 2012 sales, 2012 objectives",
@@ -607,7 +607,7 @@
   },
   "SU63": {
    "published": "2013-10-25",
-   "filed": "released 2013-10-25 before 08:00 Paris time, public by that day's Paris close",
+   "filed": "deposited with the register 2013-10-25, file stamped 08:30 on its publisher's server, public by that day's Paris close",
    "title": "Schneider Electric third-quarter 2013 revenue release",
    "url": "https://www.info-financiere.gouv.fr/",
    "supports": "Q3 2013 revenue, 2013 objectives",
@@ -1813,11 +1813,11 @@
    "quarter": "Q2 2008",
    "fy": 2008,
    "q": 2,
-   "published": "2008-08-01",
+   "published": "2008-08-04",
    "source": "SU18",
    "also": [],
    "release": "Aug 1, first-half results",
-   "release_time": "released 2008-08-01 before 09:39 Paris time, public by that day's Paris close",
+   "release_time": "release of 2008-08-01, a Friday, no hour given, so dated the next trading day",
    "raw": {
     "rev_m": 4635.0,
     "rev_prior_m": 4361.0,
@@ -2053,7 +2053,7 @@
     "SU28"
    ],
    "release": "Jul 31, first-half results",
-   "release_time": "released 2009-07-31 before 08:14 Paris time, public by that day's Paris close",
+   "release_time": "deposited with the register 2009-07-31, file stamped 07:40 on its publisher's server, public by that day's Paris close",
    "raw": {
     "rev_m": 3933.0,
     "rev_prior_m": 4635.0,
@@ -2289,7 +2289,7 @@
     "SU39"
    ],
    "release": "Jul 30, first-half results",
-   "release_time": "released 2010-07-30 before 10:34 Paris time, public by that day's Paris close",
+   "release_time": "deposited with the register 2010-07-30, file stamped 07:29 on its publisher's server, public by that day's Paris close",
    "raw": {
     "rev_m": 4661.0,
     "rev_prior_m": 3933.0,
@@ -2519,13 +2519,13 @@
    "quarter": "Q2 2011",
    "fy": 2011,
    "q": 2,
-   "published": "2011-07-29",
+   "published": "2011-08-01",
    "source": "SU46",
    "also": [
     "SU47"
    ],
    "release": "Jul 29, first-half results",
-   "release_time": "released 2011-07-29 before 09:55 Paris time, public by that day's Paris close",
+   "release_time": "release of 2011-07-29, a Friday, no hour given, so dated the next trading day",
    "raw": {
     "rev_m": 5392.0,
     "rev_prior_m": 4661.0,
@@ -2712,7 +2712,7 @@
    "source": "SU53",
    "also": [],
    "release": "Apr 20, first-quarter sales",
-   "release_time": "released 2012-04-20 before 08:28 Paris time, public by that day's Paris close",
+   "release_time": "deposited with the register 2012-04-20, file stamped 08:00 on its publisher's server, public by that day's Paris close",
    "raw": {
     "rev_m": 5411.0,
     "rev_prior_m": 4944.0,
@@ -3042,7 +3042,7 @@
    "source": "SU63",
    "also": [],
    "release": "Oct 25, third-quarter revenue",
-   "release_time": "released 2013-10-25 before 08:00 Paris time, public by that day's Paris close",
+   "release_time": "deposited with the register 2013-10-25, file stamped 08:30 on its publisher's server, public by that day's Paris close",
    "raw": {
     "rev_m": 5901.0,
     "rev_prior_m": 6099.0,
@@ -3142,7 +3142,7 @@
   },
   {
    "fy": 2008,
-   "published": "2008-08-01",
+   "published": "2008-08-04",
    "source": "SU18",
    "doc": "first-half 2008 results release",
    "words": "révise en hausse ses objectifs pour l’année 2008 à un minimum de : - 8% de croissance organique du chiffre d’affaires (contre 6% à 8% auparavant), - 15,0% de marge EBITA",
@@ -3363,7 +3363,7 @@
   },
   {
    "fy": 2011,
-   "published": "2011-07-29",
+   "published": "2011-08-01",
    "source": "SU46",
    "doc": "first-half 2011 results release",
    "words": "Schneider Electric confirms its full year organic growth target of 6% to 9% […] Schneider Electric targets a solid EBITA progression and an EBITA margin of around 15%, before acquisition and integration costs and consolidation impact of acquisitions announced this year",
@@ -3660,7 +3660,7 @@
  "company_names": [],
  "splits": [
   {
-   "published": "2011-07-29",
+   "published": "2011-08-01",
    "source": "SU47",
    "effective": "2011-09-02",
    "ratio": 2,
@@ -4203,7 +4203,7 @@
  "record": {
   "published": "2008-05-12",
   "q1_2008_release": "2008-04-21",
-  "note": "the Q1 2008 sales release came out on 2008-04-21 (dated news items); its text was not reached, so the gazette of 2008-05-12 stands in for it. For the sensitivity run only, in no model"
+  "note": "the Q1 2008 sales release was not reached and no document used names its day; 2008-04-21 is the day of the shareholders' meeting, the earliest one assumed. The gazette of 2008-05-12 stands in for the release. For the sensitivity run only, in no model"
  },
  "theme_reads": [
   {

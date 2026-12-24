@@ -111,7 +111,7 @@ SOURCES = [
     {
         "id": "SU38",
         "published": "2010-07-30",
-        "filed": "released 2010-07-30 before 10:34 Paris time, public by that day's Paris close",
+        "filed": "deposited with the register 2010-07-30, file stamped 07:29 on its publisher's server, public by that day's Paris close",
         "title": "Schneider Electric first-half 2010 results release",
         "url": "https://www.info-financiere.gouv.fr/",
         "supports": "H1 2010 results, Q2 2010 sales, 2010 objectives"

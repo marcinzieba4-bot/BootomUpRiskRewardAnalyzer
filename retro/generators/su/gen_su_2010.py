@@ -5,7 +5,7 @@ Extend retro/facts/SU.json (Schneider Electric SA, Euronext Paris: SU) to 2010-2
     python3 retro/generators/su/fetch_su.py DIR
     python3 -I retro/generators/su/gen_su_2010.py DIR [--check]
 
-The base is the 2008-2009 sheet of gen_su.py at BASE_SHA; every fact of it stays as it is (asserted) and this file appends. The company's own
+The base is the 2008-2009 sheet, which gen_su.py regenerates into DIR; every fact of it stays as it is (asserted) and this file appends. The company's own
 English releases and accounts serve for the figures and the objectives (filed with the French ones the same day), the French documents de
 référence for the vintages, prices and risk factors. Every figure is read from its own labelled row, every rate is computed, every quoted
 sentence is asserted in its own document, and DIR/checklist_su_2010.json is written for verbatim.py. Per-share figures stay as published:
@@ -23,7 +23,6 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 OUT = os.path.join(ROOT, "retro", "facts", "SU.json")
-BASE_SHA = "cf0d8b8e5"
 sys.path[:0] = [os.path.join(ROOT, "retro"), HERE]
 import retro_tool  # noqa: E402
 from fetch_su import PAGES, URLS  # noqa: E402
@@ -31,7 +30,10 @@ from fetch_su import PAGES, URLS  # noqa: E402
 D = sys.argv[1]
 CHECK = "--check" in sys.argv
 CHECKLIST = {}
-BASE = json.loads(subprocess.run(["git", "-C", ROOT, "show", f"{BASE_SHA}:retro/facts/SU.json"], check=True, capture_output=True).stdout)
+_BASE = os.path.join(D, "SU_2008_2009.json")
+subprocess.run([sys.executable, "-I", os.path.join(HERE, "gen_su.py"), D, "--out", _BASE], check=True, stdout=subprocess.DEVNULL)
+with open(_BASE, encoding="utf-8") as _fh:
+    BASE = json.load(_fh)
 F = copy.deepcopy(BASE)
 
 norm = lambda s: re.sub(r"\s+", " ", s).strip()
@@ -107,7 +109,7 @@ def source(f, title, supports, published, filed, where="dila"):
 
 
 LATER = lambda d: f"release of {d}, no hour given, so used from the next trading day"
-SAME = lambda d, h: f"released {d} before {h} Paris time, public by that day's Paris close"
+SAME = lambda d, h: f"deposited with the register {d}, file stamped {h} on its publisher's server, public by that day's Paris close"
 ACC = lambda d: f"accounts published with the release of {d}, no hour given, so used from the next trading day"
 T = lambda what: f"Schneider Electric {what}"
 
@@ -119,7 +121,7 @@ R09 = source("FCMAN095858_20100427", T("rapport annuel 2009, document de référ
 S110 = source("FCECO015655_20100421", T("first-quarter 2010 sales release"), "Q1 2010 sales, 2010 objectives", "2010-04-21", LATER("2010-04-21"))
 SCRIP = source("FCECO016373_20100528", T("release on the dividend paid in shares"), "new shares, 1.7% of the capital", "2010-05-28", LATER("2010-05-28"))
 CLOSED = source("FCECO016490_20100607", T("and Alstom release on the closing of the purchase of Areva T&D"), "purchase closed", "2010-06-07", LATER("2010-06-07"))
-H110 = source("FCECO017154_20100730", T("first-half 2010 results release"), "H1 2010 results, Q2 2010 sales, 2010 objectives", "2010-07-30", SAME("2010-07-30", "10:34"))
+H110 = source("FCECO017154_20100730", T("first-half 2010 results release"), "H1 2010 results, Q2 2010 sales, 2010 objectives", "2010-07-30", SAME("2010-07-30", "07:29"))
 A110 = source("FCECO017156_20100730", T("half-year financial report to 30 June 2010"), "H1 2010 accounts, 2009 restated", "2010-07-30",
               "published with the release of 2010-07-30, public by that day's Paris close")
 S310 = source("FCECO018098_20101020", T("third-quarter 2010 sales release"), "Q3 2010 sales, 2010 objectives", "2010-10-20", LATER("2010-10-20"))
@@ -129,9 +131,9 @@ R10 = source("FCMAN145938_20110510", T("rapport annuel 2010, document de référ
              "filed with the AMF 2011-03-21, no hour given, so used from the next trading day")
 S111 = source("FCECO020375_20110420", T("first-quarter 2011 sales release"), "Q1 2011 sales, 2011 objectives", "2011-04-20", LATER("2011-04-20"))
 TELV = source("FCECO021165_20110601", T("release on its planned offer for Telvent"), "agreement to offer for Telvent", "2011-06-01", LATER("2011-06-01"))
-H111 = source("FCECO021892_20110729", T("first-half 2011 results release"), "H1 2011 results, Q2 2011 sales, 2011 objectives", "2011-07-29", SAME("2011-07-29", "09:55"))
-A111 = source("FCECO021890_20110729", T("half-year financial report to 30 June 2011"), "H1 2011 accounts, share split", "2011-07-29",
-              "published with the release of 2011-07-29, public by that day's Paris close")
+H111 = source("FCECO021892_20110729", T("first-half 2011 results release"), "H1 2011 results, Q2 2011 sales, 2011 objectives", nxt("2011-07-29"), "release of 2011-07-29, a Friday, no hour given, so dated the next trading day")
+A111 = source("FCECO021890_20110729", T("half-year financial report to 30 June 2011"), "H1 2011 accounts, share split", nxt("2011-07-29"),
+              "published with the release of 2011-07-29, no hour given, so dated the next trading day")
 TDONE = source("FCECO022210_20110831", T("release on its completed offer for Telvent"), "control of Telvent", "2011-08-31",
                "release dated 2011-08-30, after 17:00 New York time, so dated 2011-08-31")
 S311 = source("FCECO022802_20111020", T("third-quarter 2011 sales release"), "Q3 2011 sales, 2011 objectives", "2011-10-20", LATER("2011-10-20"))
@@ -139,7 +141,7 @@ E11 = source("FCECO024088_20120222", T("2011 annual results release"), "2011 res
 A11 = source("FCECO024090_20120222", T("consolidated accounts 2011"), "2011 income statement, cash flow, shares", "2012-02-22", ACC("2012-02-22"))
 R11 = source("FCMAN132403_20120518", T("rapport annuel 2011, document de référence"), "accounts of 2010-2011, dividend, share prices", nxt("2012-03-22"),
              "filed with the AMF 2012-03-22, no hour given, so used from the next trading day")
-S112 = source("FCECO024848_20120420", T("first-quarter 2012 sales release"), "Q1 2012 sales, 2012 objectives", "2012-04-20", SAME("2012-04-20", "08:28"))
+S112 = source("FCECO024848_20120420", T("first-quarter 2012 sales release"), "Q1 2012 sales, 2012 objectives", "2012-04-20", SAME("2012-04-20", "08:00"))
 H112 = source("FCECO026852_20120801", T("first-half 2012 results release"), "H1 2012 results, Q2 2012 sales, 2012 objectives", "2012-08-01", LATER("2012-08-01"))
 S312 = source("FCECO027670_20121025", T("third-quarter 2012 sales release"), "Q3 2012 sales, 2012 objectives", "2012-10-25", LATER("2012-10-25"))
 E12 = source("FCECO028851_20130221", T("2012 annual results release"), "2012 results, Q4 2012 sales, dividend, 2013 objectives", "2013-02-21", LATER("2013-02-21"))
@@ -150,7 +152,7 @@ S113 = source("FCECO029561_20130423", T("first-quarter 2013 revenue release"), "
 H113 = source("FCECO030799_20130731", T("first-half 2013 results release"), "H1 2013 results, Q2 2013 revenue, 2013 objectives", "2013-07-31", LATER("2013-07-31"))
 A113 = source("FCECO030801_20130731", T("half-year financial report to 30 June 2013"), "H1 2013 cash flow and EPS", "2013-07-31", ACC("2013-07-31"))
 OFFER = source("FCECO030806_20130731", T("release on its recommended offer for Invensys"), "offer for Invensys", "2013-07-31", LATER("2013-07-31"))
-S313 = source("FCECO031597_20131025", T("third-quarter 2013 revenue release"), "Q3 2013 revenue, 2013 objectives", "2013-10-25", SAME("2013-10-25", "08:00"))
+S313 = source("FCECO031597_20131025", T("third-quarter 2013 revenue release"), "Q3 2013 revenue, 2013 objectives", "2013-10-25", SAME("2013-10-25", "08:30"))
 SID = {s["file"][:-4]: k for k, s in SRC.items()}
 PUB = lambda f: SRC[SID[f]]["published"]
 # each document names its own day
@@ -159,10 +161,6 @@ for f, s in ((DEAL, "January 20, 2010"), (E09, "February 18, 2010"), (R09, "Marc
              (S111, "April 20, 2011"), (TELV, "June 1, 2011"), (TDONE, "August 30, 2011"), (H111, "July 29, 2011"), (S311, "October 20, 2011"), (E11, "February 22, 2012"), (R11, "Marchés Financiers, le 22 mars 2012"),
              (S112, "April 20, 2012"), (H112, "August 1, 2012"), (S312, "October 25, 2012"), (E12, "February 21, 2013"), (R12, "Marchés Financiers, le 21 mars 2013"),
              (S113, "April 23, 2013"), (H113, "July 31, 2013"), (OFFER, "July 31, 2013"), (S313, "October 25, 2013")):
-    quote(f, s)
-# dated news items: the hour only, never a figure
-for f, s in (("ts_20100730", "vendredi 30 juillet 2010 à 10h34"), ("ts_20110729", "vendredi 29 juillet 2011 à 09h55"), ("ts_20120420", "vendredi 20 avril 2012 à 08h28"),
-             ("ts_20120420", "Schneider a publié vendredi matin, avant l'ouverture du marché parisien"), ("ts_20131025", "vendredi 25 octobre 2013 à 08h00")):
     quote(f, s)
 
 # ══════════════════════════════════════════════════════════════════
@@ -375,6 +373,7 @@ for q, v in prior.items():
 grab(E12, r"Total \| (?=6,312)# \| #")
 EPSNOTE = {"FY 2012": " (without the goodwill write-downs, the company's figure)"}
 NEWP = []
+RELEASED = {H111: "2011-07-29"}      # the release's own day where the print counts from the next one
 for quarter, f, what, per, also, rep, org, s, says, nextp, nq in WHAT:
     for x in says + ((nq,) if nq else ()):
         quote(f, x)
@@ -384,7 +383,7 @@ for quarter, f, what, per, also, rep, org, s, says, nextp, nq in WHAT:
     r, day = R[per], PUB(f)
     m = [r["ebita"][i] / r["sales"][i] * 100 for i in (0, 1)]
     p = {"quarter": quarter, "fy": int(quarter[3:]), "q": int(quarter[1]), "published": day, "source": SID[f], "also": [SID[x] for x in also],
-         "release": f"{MON[int(day[5:7]) - 1]} {int(day[8:])}, {what}", "release_time": SRC[SID[f]]["filed"], "raw": {"rev_m": s, "rev_prior_m": s0, "results": r},
+         "release": f"{MON[int(RELEASED.get(f, day)[5:7]) - 1]} {int(RELEASED.get(f, day)[8:])}, {what}", "release_time": SRC[SID[f]]["filed"], "raw": {"rev_m": s, "rev_prior_m": s0, "results": r},
          "sales_b": round(s / 1000, 4), "sales_pct": rep, "org_pct": org,
          "fwd_note": f"organic sales {org:+.1f}% in the quarter as stated (comparable structure and exchange rates); {rep:+.1f}% as reported", "period": per,
          "results_new": "results" in what, "ebita_margin": round(m[0], 2), "ebita_margin_bp": round((m[0] - m[1]) * 100, 1), "eps": r["eps"][0], "eps_prior": r["eps"][1],
@@ -499,7 +498,7 @@ note("invensys", S313, "Pending: Invensys' shareholders approved the offer on 10
      "more than 99% of shareholders who voted approved the offer", "remains subject to regulatory approvals mentioned in the Scheme document")
 
 quote(A111, "the share par value split will take effect on 2 September 2011")
-SPLIT = {"published": "2011-07-29", "source": SID[A111], "effective": "2011-09-02", "ratio": 2, "label": "two-for-one",
+SPLIT = {"published": PUB(A111), "source": SID[A111], "effective": "2011-09-02", "ratio": 2, "label": "two-for-one",
          "note": "'Effective on 2 September 2011, instead of every EUR 8 nominal value share held on that date, shareholders will receive two shares of EUR 4 nominal value' (half-year "
                  "financial report to 30 June 2011); per-share figures published before that day are divided by 2, share counts multiplied by 2"}
 quote(A111, "instead of every EUR 8 nominal value share held on that date, shareholders will receive two shares of EUR 4 nominal value")

@@ -1,8 +1,8 @@
 
 ════════════════════════════════════════════════════════════════════════
   SU  ·  Schneider Electric SA  ·  €101.15  ·  RETROSPECTIVE as of 2011-07-29
-  Signal: ◐ WATCHLIST   Ratio B: 1.16x   Adj gap: +0.10  [FAIRLY VALUED]
-  Point-in-time: 15 sources, latest published 2011-07-29; latest print Q2 2011 (Jul 29, first-half results)
+  Signal: ◐ WATCHLIST   Ratio B: 1.16x   Adj gap: +1.09  [UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2011-07-29; latest print Q1 2011 (Apr 20, first-quarter sales)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2011E revenues, EUR bn  →  FY2013E BEAR / BULL)
@@ -20,10 +20,10 @@
   ──────────────────────────────────────────────────────────────────────
   TOTAL                     €    21.2  €  21.2  €  24.5      +0.0      +3.3
   FY2011E = FY10 €19.58B × (1 + 7.5%: midpoint of the FY11 organic sales objective); split pro rata to FY10 sales by region, organic growth (comparable structure and exchange rates)
-  Q2 2011 (Jul 29, first-half results): sales €5.39B +15.7%, organic +8.8%;
-  H1 2011 results: EBITA margin 13.27% (-101.8bp), basic EPS €3.00 vs €2.86 (+4.9%), operating cash flow €1,146M vs €1,167M (-1.8%)
-  Sales in Q2 2011: organic sales +8.8% in the quarter as stated (comparable structure and exchange rates); +15.7% as reported
-  FY11 objective (first-half 2011 results release): 'Schneider Electric confirms its full year organic growth target of 6% to 9% […] Schneider Electric targets a solid EBITA progression and an EBITA margin of around 15%, before acquisition and integration costs and consolidation impact of acquisitions announced this year'; the EBITA margin of 15% against 14.69% (FY10 pro forma EBITA €2,940M before acquisition and integration costs of €31M / sales €20,228M) is the guided margin step
+  Q1 2011 (Apr 20, first-quarter sales): sales €4.94B +26.5%, organic +11.8%;
+  FY 2010 results: EBITA margin 14.97% (+359.1bp), basic EPS €6.59 vs €3.32 (+98.5%), operating cash flow €2,468M vs €1,708M (+44.5%)
+  Sales in Q1 2011: organic sales +11.8% in the quarter as stated (comparable structure and exchange rates); +26.5% as reported
+  FY11 objective (first-quarter 2011 sales release): 'The Group confirms its full year organic growth target of 6% to 9% and its full year EBITA margin target of 15.0% to 15.5% of sales'; the EBITA margin of 15.25% against 14.53% (FY10 pro forma EBITA with twelve months of Areva Distribution, €2,940M / sales €20,228M) is the guided margin step
   2009 net income is after €313M of restructuring costs and €120M of write-downs of intangibles, and includes a one-off pension gain of €92M before tax; the company's adjusted net income of €1,060M comes without a per-share figure, so all of them stay in EPS
   Dividend for 2009 paid in cash or in shares: the new shares are 1.7% of the capital, from 1 June 2010; EPS and prices as published and as traded
   Areva's distribution business is consolidated from June 2010 (€1,230M of 2010 sales): organic growth leaves it out, reported growth holds it
@@ -37,39 +37,39 @@
   ① SIGNAL DASHBOARD
   Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
   ──────────────────────────────────────────────────────────────────────
-  Sales growth (quarter)             -25.0%   ≥-8.0%   ≥10.0%   ≥18.0%    +15.7%  ▲ BULL  ███░
-  Guided year EBITA margin step     -480.0bp  ≥-200.0bp  ≥80.0bp  ≥140.0bp   +31.0bp  ◦ BASE  ██░░
-  Organic sales growth (quarter)     -18.0%   ≥-5.0%    ≥7.0%   ≥11.0%     +8.8%  ▲ BULL  ███░
-  EPS growth (basic)                -112.0%  ≥-46.0%   ≥19.0%   ≥32.0%     +4.9%  ◦ BASE  ██░░
-  Operating cash flow growth         -17.0%   ≥-3.0%   ≥11.0%   ≥34.0%     -1.8%  ◦ BASE  ██░░
+  Sales growth (quarter)             -25.0%   ≥-8.0%   ≥10.0%   ≥18.0%    +26.5%  ★ XBULL  ████
+  Guided year EBITA margin step     -480.0bp  ≥-200.0bp  ≥80.0bp  ≥140.0bp   +72.0bp  ◦ BASE  ██░░
+  Organic sales growth (quarter)     -18.0%   ≥-5.0%    ≥7.0%   ≥11.0%    +11.8%  ★ XBULL  ████
+  EPS growth (basic)                -112.0%  ≥-46.0%   ≥19.0%   ≥32.0%    +98.5%  ★ XBULL  ████
+  Operating cash flow growth         -17.0%   ≥-3.0%   ≥11.0%   ≥34.0%    +44.5%  ★ XBULL  ████
   Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Proxy composite:    2.35 / 4.00
-  Market composite:   2.25 / 4.00  (back-solved from €101 + 15% hurdle)
-  SCA adjustment:    +0.00  ·  EPP-distance adj +0.00  →  Adj composite 2.35  →  Gap +0.10  [FAIRLY VALUED]
+  Proxy composite:    3.30 / 4.00
+  Market composite:   2.21 / 4.00  (back-solved from €101 + 15% hurdle)
+  SCA adjustment:    +0.00  ·  EPP-distance adj +0.00  →  Adj composite 3.30  →  Gap +1.09  [UNDERVALUED]
 
   Structural factors:
-    +  Franchise: FY10 sales +24.0%, EBITA +63.1%, EPS +97.9%; Western Europe 34% of sales; H1 2011 EBITA margin 13.27% (-101.8bp)  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY10 sales +24.0%, EBITA +63.1%, EPS +97.9%; Western Europe 34% of sales; FY 2010 EBITA margin 14.97% (+359.1bp)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 15.4x FY11E vs a 14.9x 10-yr median (56th percentile of its own range)  (-0.10 × 25%  =  -0.025)
-    -  Growth vs own history: FY11 organic sales objective (first-half 2011 results release) +6-9% vs a 12.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    -  Growth vs own history: FY11 organic sales objective (first-quarter 2011 sales release) +6-9% vs a 12.8% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  FY10 year-end net debt €2.74B, FY10 operating cash flow €2.47B, free cash flow €1.73B, dividend €3.20 a year  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
   Signal                             Current  Bear val  Move    Trigger
-  Sales growth (quarter)              +15.7%    -25.0%  -40.7%  Construction and industrial orders fall
-  Guided year EBITA margin step      +31.0bp  -480.0bp  -511.0bp  Volumes fall faster than costs
-  Organic sales growth (quarter)       +8.8%    -18.0%  -26.8%  Distributors destock, projects slip
-  EPS growth (basic)                   +4.9%   -112.0%  -116.9%  Lower margin, interest and write-downs
-  Operating cash flow growth           -1.8%    -17.0%  -15.2%  Lower cash earnings against the debt
+  Sales growth (quarter)              +26.5%    -25.0%  -51.5%  Construction and industrial orders fall
+  Guided year EBITA margin step      +72.0bp  -480.0bp  -552.0bp  Volumes fall faster than costs
+  Organic sales growth (quarter)      +11.8%    -18.0%  -29.8%  Distributors destock, projects slip
+  EPS growth (basic)                  +98.5%   -112.0%  -210.5%  Lower margin, interest and write-downs
+  Operating cash flow growth          +44.5%    -17.0%  -61.5%  Lower cash earnings against the debt
   Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
 
-  Bear composite:  1.00  →  Bear scenario price: ~€50  (model)  /  €17 (defined)
-  Bear probability (proxy model):  12.0%
+  Bear composite:  1.00  →  Bear scenario price: ~€51  (model)  /  €17 (defined)
+  Bear probability (proxy model):  3.2%
 
-  KEY TRIGGER: reported sales growth went from +26.5% (Q1 2011) to +15.7% (Q2 2011);
+  KEY TRIGGER: reported sales growth went from +36.1% (Q4 2010) to +26.5% (Q1 2011);
   the bear case needs sales to weaken faster than costs can follow (EBITA
-  margin 13.27% in H1 2011, -101.8bp). Construction, factories and distributors' stocks drive the decline;
+  margin 14.97% in FY 2010, +359.1bp). Construction, factories and distributors' stocks drive the decline;
   the bear needs emerging countries and services to stop covering it.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
@@ -85,21 +85,21 @@
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
   ──────────────────────────────────────────────────────────────────────
   Signal                              Conservative  vs Current  Rationale
-  Sales growth (quarter)                      -8.0      -23.7   BASE floor (vs +16 now)
-  Guided year EBITA margin step             -200.0     -231.0   BASE floor (vs +31 now)
-  Organic sales growth (quarter)              -5.0      -13.8   BASE floor (vs +9 now)
-  EPS growth (basic)                         -46.0      -50.9   BASE floor (vs +5 now)
-  Operating cash flow growth                  -3.0       -1.2   BASE floor (vs -2 now)
+  Sales growth (quarter)                      -8.0      -34.5   BASE floor (vs +26 now)
+  Guided year EBITA margin step             -200.0     -272.0   BASE floor (vs +72 now)
+  Organic sales growth (quarter)              -5.0      -16.8   BASE floor (vs +12 now)
+  EPS growth (basic)                         -46.0     -144.5   BASE floor (vs +98 now)
+  Operating cash flow growth                  -3.0      -47.5   BASE floor (vs +44 now)
   Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   €6.55 × (1+3.8%)² = €7.05
-  At 14x P/E (conservative):  €99/share
+  Conservative 2yr EPS:   €6.55 × (1+6.4%)² = €7.42
+  At 14x P/E (conservative):  €104/share
   + Cumul. dividends (2yr):  +€6.59/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     €99  (▼2 from €101)
-  Conservative total return:  +4% over 2yr  = +2%/yr
+  Conservative 2yr price:     €104  (▲3 from €101)
+  Conservative total return:  +9% over 2yr  = +5%/yr
 
-  3.8% EPS growth is what is left once the premium multiple (15.4x)
+  6.4% EPS growth is what is left once the premium multiple (15.4x)
   mean-reverts to 14x. Breakeven at 14x needs FY2013E EPS of €6.75,
   i.e. 1.5%/yr — the multiple, not the business, is the risk.
 
@@ -114,44 +114,44 @@
   ────────────────────────────────────────────────────────────
   Bear €17 requires:  ~2.9σ price move  (unusual — requires fundamental break)
   An electrical-equipment group with a 1.3 beta: the stock is +22% off its August
-  low while reported sales growth went from +26.5% (Q1 2011) to +15.7% (Q2 2011).
+  low while reported sales growth went from +36.1% (Q4 2010) to +26.5% (Q1 2011).
   The rally is in the multiple, not the numbers.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        1.46  11.7x  €     17    12.0%     13.8%    -1.8pp  EPS -52.7%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct
-  BASE        7.33  14.9x  €    109    42.0%     48.3%    -6.3pp  EPS +5.8%/yr (FY11 organic objective + margin + buyback); P/E at its 10-yr median
-  BULL        8.32  20.9x  €    174    38.7%     31.8%    +6.8pp  EPS +12.7%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL      15.33  25.7x  €    394     7.3%      6.0%    +1.3pp  EPS +53.0%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct
+  BEAR        1.46  11.7x  €     17     3.2%     14.5%   -11.3pp  EPS -52.7%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct
+  BASE        7.70  14.9x  €    115    11.2%     50.7%   -39.5pp  EPS +8.4%/yr (FY11 organic objective + margin + buyback); P/E at its 10-yr median
+  BULL        8.32  20.9x  €    174    39.2%     29.3%   +10.0pp  EPS +12.7%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      15.33  25.7x  €    394    46.3%      5.5%   +40.8pp  EPS +53.0%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): €144  /  Market EV: €134  /  Current: €101
-  Conservative EV (2yr, ④): €99 + €6.59 divs = €105 total value
+  Proxy EV (2yr): €264  /  Market EV: €133  /  Current: €101
+  Conservative EV (2yr, ④): €104 + €6.59 divs = €110 total value
   Downside (→ Bear €17): 83.2%   Upside (→ Bull €174): 72.0%   Ratio B 1.16x  →  ◐ WATCHLIST
 
   To earn the 15%/yr hurdle from €101 the market needs €134 in two years —
-  between the BASE and BULL cases. That is a market composite of 2.25 against a model
-  read of 2.35: price and numbers roughly agree.
+  between the BASE and BULL cases. That is a market composite of 2.21 against a model
+  read of 3.30: the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       1.16x     +29%    +0.10  FAIRLY VALUED / WATCHLIST
-  Multiples one band richer (p25/p75/p90/max)     0.72x     +29%    +0.54  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     3.77x     +29%    -0.32  MODESTLY OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                          1.07x     +29%    +0.15  FAIRLY VALUED / ACCUMULATE
-  Scenario EPS -1.5pp/yr                          1.24x     +29%    +0.06  FAIRLY VALUED / WATCHLIST
-  Structural read +0.30 (bullish SCA)             1.16x     +29%    +0.40  MODESTLY UNDERVALUED / WATCHLIST
-  EPP P/E +3 turns (softer floor)                 1.16x      +3%    +0.10  FAIRLY VALUED / WATCHLIST
-  Hurdle 10%/yr instead of 15%                    1.16x     +29%    +0.23  MODESTLY UNDERVALUED / WATCHLIST
+  Main case                                       1.16x     +29%    +1.09  UNDERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.72x     +29%    +1.53  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     3.77x     +29%    +0.65  UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.07x     +29%    +1.13  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.24x     +29%    +1.04  UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.16x     +29%    +1.39  UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.16x      +3%    +1.09  UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.16x     +29%    +1.23  UNDERVALUED / WATCHLIST
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Q3 2011 print (third-quarter sales, 20 October) — the next read on sales (+15.7% reported now) and the objectives
-  (2) EBITA margin — -101.8bp in H1 2011: selling prices and productivity against volumes, mix and materials
-  (3) The FY11 objective: Schneider Electric confirms its full year organic growth target of 6% to 9% […] Schneider Electric targets a solid EBITA progression and an EBITA margin of around 15%, before acquisition and integration costs and consolidation impact of acquisitions announced this year (first-half 2011 results release)
-  (4) EPS — €3.00 in H1 2011 (+4.9%): what margin, interest, tax and new shares leave
+  (1) Q2 2011 print (first-half results, 29 July) — the next read on sales (+26.5% reported now) and the objectives
+  (2) EBITA margin — +359.1bp in FY 2010: selling prices and productivity against volumes, mix and materials
+  (3) The FY11 objective: The Group confirms its full year organic growth target of 6% to 9% and its full year EBITA margin target of 15.0% to 15.5% of sales (first-quarter 2011 sales release)
+  (4) EPS — €6.59 in FY 2010 (+98.5%): what margin, interest, tax and new shares leave
   (5) Capital return at 15x — dividend €3.20 a year: management's own read of the multiple
-  ◐ WATCHLIST  |  EPP floor €79  |  ADD below ~€93  |  TRIM above €174
+  ◐ WATCHLIST  |  EPP floor €79  |  ADD below ~€98  |  TRIM above €174
 ════════════════════════════════════════════════════════════════════════
 

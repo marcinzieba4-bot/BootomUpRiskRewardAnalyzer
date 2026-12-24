@@ -94,16 +94,16 @@ SOURCES = [
     },
     {
         "id": "SU46",
-        "published": "2011-07-29",
-        "filed": "released 2011-07-29 before 09:55 Paris time, public by that day's Paris close",
+        "published": "2011-08-01",
+        "filed": "release of 2011-07-29, a Friday, no hour given, so dated the next trading day",
         "title": "Schneider Electric first-half 2011 results release",
         "url": "https://www.info-financiere.gouv.fr/",
         "supports": "H1 2011 results, Q2 2011 sales, 2011 objectives"
     },
     {
         "id": "SU47",
-        "published": "2011-07-29",
-        "filed": "published with the release of 2011-07-29, public by that day's Paris close",
+        "published": "2011-08-01",
+        "filed": "published with the release of 2011-07-29, no hour given, so dated the next trading day",
         "title": "Schneider Electric half-year financial report to 30 June 2011",
         "url": "https://www.info-financiere.gouv.fr/",
         "supports": "H1 2011 accounts, share split"
@@ -177,7 +177,7 @@ CONS_DIVIDEND = 1.60   # the dividend for 2010 proposed to the shareholders (doc
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Guided year EBITA margin step'
 
-# ── FACTS: latest print (SU46, published 2011-07-29) and FY11 guide ──
+# ── FACTS: latest print (SU46, published 2011-08-01) and FY11 guide ──
 LATEST          = {'quarter': 'Q2 2011', 'release': 'Jul 29, first-half results', 'sales_b': 5.392, 'sales_pct': 15.7, 'org_pct': 8.8, 'period': 'H1 2011', 'ebita_margin': 13.27, 'ebita_margin_bp': -101.8, 'eps': 1.5, 'eps_prior': 1.43, 'eps_pct': 4.9, 'cf_m': 1146.0, 'cf_prior_m': 1167.0, 'cf_pct': -1.8}
 PREV_SALES      = (26.5, 'Q1 2011')
 EPP_TODAY_EPS   = 3.275   # FY2011E: no EPS objective, FY10's €3.275 stands

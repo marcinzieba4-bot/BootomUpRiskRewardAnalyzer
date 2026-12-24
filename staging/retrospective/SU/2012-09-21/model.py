@@ -87,7 +87,7 @@ SOURCES = [
     {
         "id": "SU53",
         "published": "2012-04-20",
-        "filed": "released 2012-04-20 before 08:28 Paris time, public by that day's Paris close",
+        "filed": "deposited with the register 2012-04-20, file stamped 08:00 on its publisher's server, public by that day's Paris close",
         "title": "Schneider Electric first-quarter 2012 sales release",
         "url": "https://www.info-financiere.gouv.fr/",
         "supports": "Q1 2012 sales, 2012 objectives"
@@ -118,8 +118,8 @@ SOURCES = [
     },
     {
         "id": "SU47",
-        "published": "2011-07-29",
-        "filed": "published with the release of 2011-07-29, public by that day's Paris close",
+        "published": "2011-08-01",
+        "filed": "published with the release of 2011-07-29, no hour given, so dated the next trading day",
         "title": "Schneider Electric half-year financial report to 30 June 2011",
         "url": "https://www.info-financiere.gouv.fr/",
         "supports": "H1 2011 accounts, share split"

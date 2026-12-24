@@ -104677,7 +104677,7 @@ Electric in Paris, not Suncor Energy. The code is `claude/loving-bell-8m4dqh` at
 ```bash
 python3 retro/generators/su/fetch_su.py DIR                           # the documents below
 python3 -I retro/generators/su/gen_su.py DIR                          # -> retro/facts/SU.json (--check compares)
-python3 -I retro/tools/verbatim.py DIR/checklist_su.json              # 219/219
+python3 -I retro/tools/verbatim.py DIR/checklist_su.json              # 216/216
 python3 retro/build_su.py --weekly 2008-01-01 2009-12-31              # 105 dates, 2008-01-04 .. 2009-12-31, none refused
 python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SU/20*/ --no-index
 PART=0/3 python3 retro/generators/su/controls_su.py                   # 61 controls: 0 change an earlier date (PART=k/n: every nth)
@@ -104699,7 +104699,6 @@ themselves to robots are used:
 - **www.journal-officiel.gouv.fr** (BALO): `/telechargements/` is open, `/api/` is not.
 - **www.se.com** (COMP): `/assets/` is open. **www.bnains.org** (BN; closes nothing): an archive of the company's own PDFs. **www.automation.com** (AM; closes nothing):
   the company's English releases of October 2007 and January 2008 with their datelines; the gazette prints the same sales.
-- **www.tradingsat.com**: three dated news items, for a release's day and hour only, never for a figure.
 - **Not used:** the AMF's `bdif.amf-france.org` (503 on that day) and annualreports.com.
 
 | Id | Document | Counts from | URL |
@@ -104714,7 +104713,7 @@ themselves to robots are used:
 | SU15 | 2007 annual results | 2008-02-21 | BN `20080220_Communique_resultats_annuels_2007` |
 | SU16 | Rapport annuel 2007 | 2008-03-18 | DILA `MAN/2009/09/FCMAN141234_20090914.pdf` |
 | SU17 | Q1 2008 sales, the gazette's notice | 2008-05-13 | BALO `2008/0512/200805120805796.pdf` |
-| SU18 | H1 2008 results | 2008-08-01 | BN `20080801_Communique_resultats_semestriels_2008` |
+| SU18 | H1 2008 results | 2008-08-05 | BN `20080801_Communique_resultats_semestriels_2008` |
 | SU19 | Q3 2008 sales | 2008-10-23 | DILA `ECO/2008/10/FCECO009027_20081022.pdf` |
 | SU20 | 2008 objectives lowered | 2008-12-18 | DILA `ECO/2008/12/FCECO009742_20081217.pdf` |
 | SU21 | The 2009-2011 programme | 2009-01-29 | DILA `ECO/2009/01/FCECO010189_20090128.pdf` |
@@ -104730,13 +104729,14 @@ DILA is `https://echanges.dila.gouv.fr/OPENDATA/AMF/`, BALO `https://www.journal
 `https://www.bnains.org/archives/communiques/Schneider_Electric/` (names end in `_Schneider_Electric.pdf`), AM `https://www.automation.com/article/`. `fetch_su.py`
 holds the full URLs, with three files read only for checks. Several names carry a later deposit date, so the exact URLs stay in the sheet and a model prints the site only.
 
-**Not reached: the Q1 2008 sales release of 2008-04-21** (its day from a dated news item). News items quote it, but an article is no source for a figure. The gazette's
-notice of 12 May 2008 stands in for it at its own date (the SGO rule), without organic growth. So **three dates, 2008-04-25, 05-02 and 05-09, still show the sales of
-Q4 2007 as the latest**, though the market had the new ones. Dated from April, the figures would move no class. **Not read:** calls, slides, the acquisitions' own releases.
+**Not reached: the Q1 2008 sales release,** whose day no document used here names. A news article would be no source for a figure. The gazette's
+notice of 12 May 2008 stands in for it at its own date (the SGO rule), without organic growth. So **up to three dates, 2008-04-25, 05-02 and 05-09, still show the sales of
+Q4 2007 as the latest** when the market may have had the new ones. Dated from 2008-04-21, the day of the shareholders' meeting, the figures would move no class. **Not read:** calls, slides, the acquisitions' own releases.
 
 **Prints and dates.** Sales come every quarter and results every half; the 2007 results had a release of their own a month after the sales. Each print carries the
-latest results on hand, a half or a year (the OR reading). A document without an hour counts from the next trading day. The two half-year releases fell on Fridays and
-were out in the morning (news items of 09:39 and 08:14), so the models of 2008-08-01 and 2009-07-31 use them (the SGO rule for a release before the close).
+latest results on hand, a half or a year (the OR reading). A document without an hour counts from the next trading day. The two half-year releases fell on Fridays.
+That of 2009 carries a register stamp of 07:40, so the model of 2009-07-31 uses it (the SGO rule for a release before the close). No permitted source gives the hour of 2008's, so it is dated 2008-08-04: the
+model of 2008-08-01 still stands on the Q1 sales, and the week's next model is that of 2008-08-05 ("Hours of the Friday releases" in the 2010-2013 part).
 
 **Prices, and a factor Yahoo does not list.** Yahoo's `SU.PA` starts on 2000-01-03, so the P/E window is 8.0 years on 2008-01-04 and ten only at the end. Its one listed factor
 falls after the range and is undone by the existing rule. **A second is hidden:** every price before 2007-03-12 is the price traded divided by 1.012041, the share's rights issue of
@@ -104800,7 +104800,7 @@ How far each call moves the classes (offline, before any outcome):
 | no net share change in BASE; prices as Yahoo holds them before March 2007 | 0 each | 0 each |
 | the Q1 2008 sales known from 2008-04-21; no Q1 2008 print | 0; 0 | 0; 0 |
 
-**Checks.** Verbatim 219/219; point-in-time validation passes on all 105 dates with no warning; 61 controls, 53 change dates on or after their publication, 8 inert (the Q2 2007 print, never the
+**Checks.** Verbatim 216/216; point-in-time validation passes on all 105 dates with no warning; 61 controls, 53 change dates on or after their publication, 8 inert (the Q2 2007 print, never the
 latest one here, and objectives replaced before their year became current), 0 change an earlier date; leak scan 0 hits in 10,429 pairs (positive control 105 of 105); forward references 0; self-text scan 8
 misses, all read: "French GAAP", month names and "Pending". Models of each vintage and print season were read by eye.
 **Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 17 cutoffs: 2008-01-04 (no model before it), 01-22, 02-20, 03-17, 05-12, 08-01, 10-22
@@ -104831,15 +104831,14 @@ The next range starts on 2014-01-06: the week of 2013-12-31 is built on that day
 
 ```bash
 python3 retro/generators/su/fetch_su.py DIR                           # now with the documents below
-python3 -I retro/generators/su/gen_su_2010.py DIR                     # extends the 2008-2009 sheet at BASE_SHA (--check compares; gen_su.py --check now differs)
-python3 -I retro/tools/verbatim.py DIR/checklist_su_2010.json         # 227/227
+python3 -I retro/generators/su/gen_su_2010.py DIR                     # extends the 2008-2009 sheet, which gen_su.py regenerates (--check compares; gen_su.py --check alone now differs)
+python3 -I retro/tools/verbatim.py DIR/checklist_su_2010.json         # 222/222
 python3 retro/build_su.py --weekly 2010-01-04 2013-12-31              # 209 dates
 PART=0/4 python3 retro/generators/su/controls_su.py --from 2010-01-01 --to 2013-12-31 --start 2009-10-01 --end 2013-12-31
 PART=0/4 python3 retro/generators/su/sens_su_2010.py SCRATCH          # the calls below, offline
 ```
 
-**Sources.** All on hosts already read: DILA's open-data server (Licence Ouverte 2.0; source: Info-financiere.gouv.fr/DILA), bnains.org for the 2012 annual report, and four dated news items of
-tradingsat.com for hours only. The company files its releases there in French and English on the same day; the English ones serve here. Every file DILA holds under `ECO` for 2010 to 2013 (about 17,000) was searched for
+**Sources.** All on hosts already read: DILA's open-data server (Licence Ouverte 2.0; source: Info-financiere.gouv.fr/DILA), and bnains.org for the 2012 annual report. The company files its releases there in French and English on the same day; the English ones serve here. Every file DILA holds under `ECO` for 2010 to 2013 (about 17,000) was searched for
 the company's name, or its days were, so changes of objective between results were looked for: there is none.
 
 | Id | Document | Counts from | DILA file (`ECO/<year>/<month>/FCECO...pdf` unless named) |
@@ -104855,7 +104854,7 @@ the company's name, or its days were, so changes of objective between results we
 | SU43 | Rapport annuel 2010 | 2011-03-22 | `MAN/2011/05/FCMAN145938_20110510` |
 | SU44 | Q1 2011 sales | 2011-04-21 | `020375_20110420` |
 | SU45 | Offer for Telvent | 2011-06-02 | `021165_20110601` |
-| SU46, SU47 | H1 2011 results; half-year report (the split) | 2011-07-29 | `021892_20110729`, `021890_20110729` |
+| SU46, SU47 | H1 2011 results; half-year report (the split) | 2011-08-02 | `021892_20110729`, `021890_20110729` |
 | SU48 | Offer for Telvent completed | 2011-08-31 | `022210_20110831` |
 | SU49 | Q3 2011 sales | 2011-10-21 | `022802_20111020` |
 | SU50, SU51 | 2011 annual results; accounts | 2012-02-23 | `024088_20120222`, `024090_20120222` |
@@ -104872,12 +104871,17 @@ the company's name, or its days were, so changes of objective between results we
 
 **Not reached:** a company statement of July 2013 on its talks with Invensys (the offer release names 11 July as the last day before them), so the models of 2013-07-12 to 07-26 don't mention the talks. Text only.
 
-**Four Friday releases** (2010-07-30, 2011-07-29, 2012-04-20, 2013-10-25) were public in the morning: news items of 10:34, 09:55, 08:28 and 08:00 report them. Those days' models use them (the rule of 2008-08-01).
+**Hours of the Friday releases.** The weekly rule needs one only when a release falls on the last session of a week. Three days have a permitted source, the time stamp of the files in the index of DILA's server: 07:29 on 2010-07-30, 08:00 on
+2012-04-20 and 08:30 on 2013-10-25 (and 07:40 on 2009-07-31). Such a stamp proves that the file, once received from the company, lay with the register's publisher at that time. It does not prove the minute of the release, and the index names no
+time zone; but two hours either way still end before the 17:30 close in Paris. A stamp of a later day proves nothing: the files of 2011-07-29 carry 3 August (a later copy), and DILA holds no `ECO` file of August 2008. The releases' own text, their
+PDF dates (when a file was made, not when it was published), SEC filings on the Telvent offer and the web were searched for those two days without a result. So **the hour of 2008-08-01 and 2011-07-29 is unknown** and both releases count from the
+next trading day: they are dated the Monday after, and the first models with them are those of 2008-08-05 and 2011-08-02.
 
-**Terms of use, read on 2026-12-24.** DILA: Licence Ouverte 2.0, reuse allowed with attribution. se.com and bnains.org: no clause against data mining, automated extraction or use for AI (read by the coordinating
-session). tradingsat.com: its terms (bfmtv.com/info/cgu/) reserve the usual copyright and private use and have no such clause, but its robots.txt shuts out GPTBot, ChatGPT-User and CCBot by name, which can be read as a reservation against
-AI training. Only a day and an hour come from it, no figure and no text in a model. For three of the four Fridays the deposit times of DILA's index (07:29, 08:00 and 08:30) say the same. Only 2011-07-29 rests on it alone (its
-files carry a later stamp): without it that day's model would miss the results and the next one would fall on 2011-08-02 instead of 08-05.
+**Corrected on 2026-12-24, after the first outcomes.** The hours first came from dated news items of tradingsat.com. That site's terms have no clause against data mining, but its robots.txt shuts out GPTBot, ChatGPT-User and CCBot by name, which
+reserves it against AI use; the coordinating session closed it, and nothing from it remains (it also gave the day of the Q1 2008 release). Two weekly dates moved (2008-08-08 to 08-05, 2011-08-05 to 08-02) and two lost results that were in
+fact out that morning (2008-08-01, 2011-07-29). **One class changed: 2011-07-29, FAIR to CHEAP.** The other models change only in how a source states its hour or day. The source rule alone decided this, not the outcomes. All checks were run again.
+
+**Terms of use, read on 2026-12-24.** DILA: Licence Ouverte 2.0, reuse allowed with attribution. se.com and bnains.org: no clause against data mining, automated extraction or use for AI (read by the coordinating session).
 
 **Prices.** The annual reports' highs, lows and last prices of 2009 to 2012 match to the cent on the share basis of their day. Yahoo lacks the short sessions of 24 and 31 December 2010 and 2012, so
 those two years' last prices (€112.00, €54.83) are not compared and two weeks are built on 23 and 30 December 2010, one on 28 December 2012.
@@ -104909,20 +104913,20 @@ those two years' last prices (€112.00, €54.83) are not compared and two week
 - **Dated notes** (display only) now leave once two later annual reports are out. Areva, Telvent and Invensys are "pending" only until their own release says otherwise.
 - **Anachronisms:** "offer for Telvent" (2011-06-01) and "offer for Invensys" (2013-07-31).
 
-**Results.** RICH 124, FAIR 72, CHEAP 13; tiers AVOID 120, WATCHLIST 52, ACCUMULATE 24, BUY 13. RICH holds from the first date to 2011-02-11, FAIR and CHEAP alternate to early 2012, and RICH returns in the autumn of 2012 and stands almost throughout
-2013. In 2010 the price is measured against 2009's trough EPS (23.7x on 2010-02-19, median 15.5x) because the company gives no EPS objective: "RICH" there says that the recovery was priced, not that the year ahead was poor. The 13 CHEAP dates
+**Results.** RICH 124, FAIR 71, CHEAP 14; tiers AVOID 120, WATCHLIST 52, ACCUMULATE 24, BUY 13. RICH holds from the first date to 2011-02-11, FAIR and CHEAP alternate to early 2012, and RICH returns in the autumn of 2012 and stands almost throughout
+2013. In 2010 the price is measured against 2009's trough EPS (23.7x on 2010-02-19, median 15.5x) because the company gives no EPS objective: "RICH" there says that the recovery was priced, not that the year ahead was poor. The 14 CHEAP dates
 lie between 2011-07-15 and 2011-12-23 (11.5x on 2011-09-23, median 14.7x).
 
 **One year sets the bear case.** 2009's fall (-51%, -53% as restated) is BEAR's yearly rate on every date from 2010-02-19, for two years running, so the BEAR price is 8% to 25% of the market price. That is the frozen rule; without 2009 as the worst
-year 72 classes move, nearly all toward CHEAP.
+year 71 classes move, nearly all toward CHEAP.
 
 | Change | Classes | Tiers |
 |---|---:|---:|
 | IFRS years only: history and window from 2004 | 84 (74 to RICH, 10 to FAIR) | 83 |
-| every data signal at BEAR / at XBULL | 83 (82 to RICH) / 39 (32 to CHEAP) | 0 / 0 |
-| BEAR from the worst year other than 2009 | 72 (69 to CHEAP, 3 to FAIR) | 142 |
-| a five-year / a three-year P/E window | 50 (40 to RICH) / 36 (28 to RICH) | 69 / 50 |
-| 2009 at €4.26 (its adjusted net income per diluted share) | 20 (16 to FAIR, 2 each to RICH and CHEAP) | 20 |
+| every data signal at BEAR / at XBULL | 83 (82 to RICH) / 38 (31 to CHEAP) | 0 / 0 |
+| BEAR from the worst year other than 2009 | 71 (68 to CHEAP, 3 to FAIR) | 142 |
+| a five-year / a three-year P/E window | 51 (41 to RICH) / 36 (27 to RICH) | 69 / 50 |
+| 2009 at €4.26 (its adjusted net income per diluted share) | 21 (17 to FAIR, 2 each to RICH and CHEAP) | 21 |
 | 2009 at €3.43 throughout; no vintage for July 2010 | 4; 1 | 4; 0 |
 | 2012 and 2011 as reported (€3.36 and €3.30) | 1 | 1 |
 | margin objectives against the reported EBITA margin | 2 | 6 |
@@ -104932,19 +104936,19 @@ year 72 classes move, nearly all toward CHEAP.
 | sales objective ignored; the objectives in words read as figures | 0; 0 | 1; 0 |
 | the 2009-2010 rebound out of XBULL; EPS growth unscored | 0; 0 | 0; 0 |
 
-**Checks.** Verbatim 227/227; point-in-time validation passes on all 209 dates (its only warning is the year 2014 in the company's own words on Invensys); 93 controls all change dates from their publication on and
-none an earlier one. Leak scan: 81 hits in 104,418 pairs, all read and all coincidences: "0.2402" is 2010's tax rate and also 2008's share count in billions (52 models of 2009-2010), and "525.15" is 2010's doubled count, which the accounts for 2011 later print (29 models from the split on).
-Forward references 1 (that 2014). Self-text scan 10 misses, all "Pending", "Subject" or "French GAAP". Models of each vintage and print season were read by eye.
+**Checks.** Verbatim 222/222; point-in-time validation passes on all 209 dates (its only warning is the year 2014 in the company's own words on Invensys); 93 controls all change dates from their publication on and
+none an earlier one. Leak scan: 81 hits in 104,471 pairs, all read and all coincidences: "0.2402" is 2010's tax rate and also 2008's share count in billions (52 models of 2009-2010), and "525.15" is 2010's doubled count, which the accounts for 2011 later print (29 models from the split on).
+Forward references 1 (that 2014). Self-text scan 11 misses, all "Pending", "Subject", "Friday" or "French GAAP". Models of each vintage and print season were read by eye.
 **Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 29 cutoffs: 2010-01-01, every source date from 2010-01-20 to 2013-10-25, 2011-09-02 (the split), 2012-10-30
 (CLOUD) and 2014-01-01 (105 to 314 models). The price files are unchanged after the runs.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
-- 2009 kept as reported, with no per-share figure derived (20 classes), and as the worst year in BEAR (72);
+- 2009 kept as reported, with no per-share figure derived (21 classes), and as the worst year in BEAR (71);
 - 2012 at the company's adjusted EPS (1 class) and the restated 2009 from July 2010 (1);
-- the ten-year window with its French GAAP years (36 to 84 classes) and the choice of signals (39 to 83), both unchanged from 2008-2009;
+- the ten-year window with its French GAAP years (36 to 84 classes) and the choice of signals (38 to 83), both unchanged from 2008-2009;
 - the bases of the guided margins (2 classes); objectives in words as no figure (none); CLOUD as not applicable (text only).
 
-**Extending to 2014 and later.** Write the next generator the same way, with a new `BASE_SHA`. The 2013 results are `ECO/2014/02/FCECO032573_20140220.pdf` (English), the accounts `FCECO032577`. Check in the documents: whether 2012 or 2013 is restated (IAS 19 revised is applied from
+**Extending to 2014 and later.** Write the next generator the same way (its base can be regenerated, as `gen_su_2010.py` does with `gen_su.py --out`). The 2013 results are `ECO/2014/02/FCECO032573_20140220.pdf` (English), the accounts `FCECO032577`. Check in the documents: whether 2012 or 2013 is restated (IAS 19 revised is applied from
 January 2013, joint ventures may leave the consolidation) and what the adjusted EPS then leaves out; when Invensys enters the sales; whether the objectives name a constant-currency basis; the company's legal form and name; the themes
 that go live in 2015. Yahoo lists €2.292 for the dividend of May 2014: the company paid €1.87 (`ECO/2014/05/FCECO033504_20140507.pdf`), and in 2018 €2.20, not €0.19 (annual report 2018 on se.com). Both concern scoring only.
 

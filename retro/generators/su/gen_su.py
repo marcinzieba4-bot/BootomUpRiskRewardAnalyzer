@@ -27,6 +27,8 @@ from fetch_su import PAGES, URLS  # noqa: E402
 
 D = sys.argv[1]
 CHECK = "--check" in sys.argv
+if "--out" in sys.argv:                            # gen_su_2010.py regenerates this range as its base
+    OUT = sys.argv[sys.argv.index("--out") + 1]
 CHECKLIST, SOURCES = {}, {}
 RIGHTS_DAY, RIGHTS_FACTOR = "2007-03-12", 1.012041      # the March 2007 rights issue as the price series carries it, unlisted (section 7)
 _c = retro_tool.chart("SU.PA")
@@ -127,8 +129,8 @@ AR[2007] = source("SU16", "FCMAN141234_20090914", "Schneider Electric rapport an
                   nxt("2008-03-17"), "filed with the AMF 2008-03-17, no hour given, so used from the next trading day", "dila")
 S108 = source("SU17", "200805120805796", "Schneider Electric quarterly sales (BALO of 2008-05-12)", "Q1 2008 and Q1 2007 sales", "2008-05-12",
               "official gazette of 2008-05-12, no hour given, so used from the next trading day", "balo")
-H108 = source("SU18", "bn_20080801", "Schneider Electric first-half 2008 results release", "H1 2008 results, Q2 2008 sales, 2008 objectives", "2008-08-01",
-              "released 2008-08-01 before 09:39 Paris time, public by that day's Paris close", "bnains")
+H108 = source("SU18", "bn_20080801", "Schneider Electric first-half 2008 results release", "H1 2008 results, Q2 2008 sales, 2008 objectives", nxt("2008-08-01"),
+              "release of 2008-08-01, a Friday, no hour given, so dated the next trading day", "bnains")
 S308 = source("SU19", "FCECO009027_20081022", "Schneider Electric third-quarter 2008 sales release", "Q3 2008 sales, 2008 objectives", "2008-10-22",
               "release of 2008-10-22, no hour given, so used from the next trading day", "dila")
 G08 = source("SU20", "FCECO009742_20081217", "Schneider Electric update on 2008 objectives", "2008 objectives lowered", "2008-12-17",
@@ -146,7 +148,7 @@ S109 = source("SU25", "FCECO011256_20090423", "Schneider Electric first-quarter 
 SCRIP = source("SU26", "FCECO011880_20090528", "Schneider Electric release on the dividend paid in shares", "11,967,608 new shares", "2009-05-28",
                "release of 2009-05-28, no hour given, so used from the next trading day", "dila")
 H109 = source("SU27", "FCECO012685_20090731", "Schneider Electric first-half 2009 results release", "H1 2009 results, Q2 2009 sales, 2009 objectives", "2009-07-31",
-              "released 2009-07-31 before 08:14 Paris time, public by that day's Paris close", "dila")
+              "deposited with the register 2009-07-31, file stamped 07:40 on its publisher's server, public by that day's Paris close", "dila")
 A109 = source("SU28", "FCECO012684_20090731", "Schneider Electric half-year accounts to 30 June 2009", "H1 2009 cash flow and EPS", "2009-07-31",
               "accounts published with the release of 2009-07-31, public by that day's Paris close", "dila")
 S309 = source("SU29", "FCECO013534_20091022", "Schneider Electric third-quarter 2009 sales release", "Q3 2009 sales, 2009 objectives", "2009-10-22",
@@ -164,10 +166,7 @@ for f, s in ((AR[2006], "de l'Autorité des Marchés Financiers, le 26 mars 2007
              (S309, "le 22 octobre 2009"), (AREVA, "le 2 Décembre, 2009"), ("FCECO010823_20090319", "a été déposé à l’Autorité des marchés financiers (AMF) le 17 mars 2009")):
     quote(f, s)
 quote(H108, "Le Conseil de Surveillance, réuni le 31 juillet 2008")
-quote("ts_20080801", "vendredi 1 août 2008 à 09h39")      # dated news items: the hour only, never a figure
-quote("ts_20080801", "porté par la publication ce matin de ses résultats au titre du premier semestre 2008")
-quote("ts_20090731", "vendredi 31 juillet 2009 à 08h14")
-quote("ts_20080421", "lundi 21 avril 2008 à 08h58")      # the Q1 2008 sales release came out that morning; its text was not reached (README)
+quote(A08, "26 avril 2007 et 21 avril 2008")      # the shareholders' meetings: the day the sensitivity on the Q1 2008 sales uses (the release was not reached, README)
 
 # ══════════════════════════════════════════════════════════════════
 # 2. The annual accounts: each year from the latest document that prints it ('2004F': 2004 in French GAAP)
@@ -406,6 +405,7 @@ NEXT = {H107: "Q3 2007 print (third-quarter sales, 23 October)", S307: "Q4 2007 
         H108: "Q3 2008 print (third-quarter sales, 22 October)", S308: "Q4 2008 print (annual results, February)", E08: "Q1 2009 print (first-quarter sales, 23 April)",
         S109: "Q2 2009 print (first-half results, 31 July)", H109: "Q3 2009 print (third-quarter sales, autumn)", S309: "Q4 2009 print (annual results, 18 February)"}
 PRINTS = []
+RELEASED = {H108: "2008-08-01"}      # the release's own day where the print counts from the next one
 for quarter, f, what, per, also in WHAT:
     (s, s0), stated, org_q = Q[quarter]
     rep = pct(s, s0) if stated is None else stated
@@ -415,7 +415,7 @@ for quarter, f, what, per, also in WHAT:
     note = (f"organic sales {org_q:+.1f}% in the quarter as stated (comparable structure and exchange rates); {rep:+.1f}% as reported" if org_q is not None else
             f"sales {rep:+.1f}% as reported; the gazette gives no organic growth")
     p = {"quarter": quarter, "fy": int(quarter[3:]), "q": int(quarter[1]), "published": day, "source": SID[f], "also": [SID[x] for x in also],
-         "release": f"{MON[int(day[5:7]) - 1]} {int(day[8:])}, {what}", "release_time": SOURCES[SID[f]]["filed"],
+         "release": f"{MON[int(RELEASED.get(f, day)[5:7]) - 1]} {int(RELEASED.get(f, day)[8:])}, {what}", "release_time": SOURCES[SID[f]]["filed"],
          "raw": {"rev_m": s, "rev_prior_m": s0, "results": r}, "sales_b": round(s / 1000, 4), "sales_pct": rep, "org_pct": org_q, "fwd_note": note, "period": per,
          "results_new": f in (H107, E07, H108, E08, H109), "ebita_margin": round(m[0], 2), "ebita_margin_bp": round((m[0] - m[1]) * 100, 1), "eps": r["eps"][0], "eps_prior": r["eps"][1],
          "eps_pct": pct(*r["eps"]), "cf_m": r["cf"][0], "cf_prior_m": r["cf"][1], "cf_pct": pct(*r["cf"]), "next_print": NEXT[f]}
@@ -546,8 +546,8 @@ FACTS = {"_doc": ("Schneider Electric SA (Euronext Paris: SU) 2008-2009, generat
                   "in open archives (retro/README.md, 'SU'). Method r2. Do not edit by hand."),
          "ticker": "SU", "sources": SOURCES, "history_vintages": VINTAGES, "prints": PRINTS, "guides": GUIDES, "dividends": DIVS, "notes": NOTES,
          "events": [], "company_names": [], "splits": [], "distributions": [], "rule_t": RULE_T, "price_basis": PRICE,
-         "record": {"published": "2008-05-12", "q1_2008_release": "2008-04-21", "note": "the Q1 2008 sales release came out on 2008-04-21 (dated news items); its text was not "
-                    "reached, so the gazette of 2008-05-12 stands in for it. For the sensitivity run only, in no model"}}
+         "record": {"published": "2008-05-12", "q1_2008_release": "2008-04-21", "note": "the Q1 2008 sales release was not reached and no document used names its day; 2008-04-21 is the day of the shareholders' "
+                    "meeting, the earliest one assumed. The gazette of 2008-05-12 stands in for the release. For the sensitivity run only, in no model"}}
 out = json.dumps(FACTS, ensure_ascii=False, indent=1) + "\n"
 n = sum(len(v) for v in CHECKLIST.values())
 if CHECK:
