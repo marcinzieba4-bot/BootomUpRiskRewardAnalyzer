@@ -21,6 +21,11 @@ The method r2 inputs map as follows (retro/README.md, "RHM"):
     the latest year and stays a gap after (the NKE FY2018 rule); FY2012's EPS stands until the Annual Report 2015,
   - guided margin step: none while the outlooks give EBIT in euros; from the Annual Report 2014 they give the group's operating margin in percent,
     and the step runs from the operating margin of the last full year, the year whose EPS stands (the V and BMW rule),
+  - 2020 is a loss as reported; the company gives its EPS without the special items, which stands (a figure without one-offs published by the company),
+  - the press release of 2020-03-02 is a Q4 print before the annual report: its full-year EPS and sales join the history (`fy_actual`), and what it
+    leaves out stays None and scores BASE,
+  - an outlook the company gives up is void for the fields it names (`withdrawn`, the LOW, AAPL and SHW rule), and an outlook measured from a pro forma
+    year steps from that stated base (`sales_base_b`, `op_margin_base`, the ACN FY19 rule),
   - price rows without volume (days Xetra was closed) are dropped (the RHO reading).
 
 Output goes to staging/retrospective/RHM until the series is added to the archive (--out archive/retrospective/RHM).
@@ -29,6 +34,7 @@ Usage
   python3 retro/build_rhm.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_rhm.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_rhm.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_rhm.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RHM/20*/ --no-index
 """
 import argparse
@@ -56,9 +62,9 @@ ENGINE_THRESHOLDS = {"defence_ebit": (-23, -4, 14, 26), "auto_ebit": (-51, -23, 
 RULE_T_KEYS = {"defence_ebit": 1, "auto_ebit": 1, "sales": 1, "ebit_margin": 10, "defence_backlog": 1}      # rounding unit; higher is better
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "less_source", "release", "release_time", "raw", "sales_b", "sales_pct", "df_pct", "au_pct",
               "bl_pct", "ebit_margin", "ebit_margin_bp", "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior", "eps_how", "shares_m",
-              "shares_basis", "lc_pct", "lc_note", "factors_note", "next_print"}
+              "shares_basis", "lc_pct", "lc_note", "factors_note", "next_print", "fy_actual"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "sales_b", "sales_growth", "sales_quote", "sales_word", "sales_range_b", "sales_growth_range",
-              "sales_growth_stated", "op_margin", "op_margin_quote"}
+              "sales_growth_stated", "op_margin", "op_margin_quote", "op_margin_range", "op_margin_base", "sales_base_b", "base_note", "withdrawn", "withdrawn_quote"}
 FLOWS = ("sales_m", "ebit_m", "ebt_m", "net_m", "df_sales_m", "df_ebit_m", "au_sales_m", "au_ebit_m")
 
 
@@ -110,23 +116,26 @@ def check_print(p):
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
     r = p["raw"]
     for k in FLOWS:                                     # the quarter is the reported period less the one before it, this year and last
+        if r[k] is None:                                # a release before the annual report leaves this figure out
+            assert "fy_actual" in p and r["period"][k] is None and r["less"][k] is None, (p["quarter"], k)
+            continue
         assert r[k] == [r["period"][k][i] - (r["less"][k][i] if r["less"] else 0.0) for i in (0, 1)], (p["quarter"], k)
     # growth over a year-ago loss is measured on the loss's absolute value (the CAT rule)
-    g = lambda x: round(((x[0] / x[1] - 1) if x[1] > 0 else (x[0] - x[1]) / abs(x[1])) * 100 + 0.0, 1)
+    g = lambda x: None if x is None else round(((x[0] / x[1] - 1) if x[1] > 0 else (x[0] - x[1]) / abs(x[1])) * 100 + 0.0, 1)
     m = lambda k: (r[k][0] / r["sales_m"][0] * 100, r[k][1] / r["sales_m"][1] * 100)
-    (e, e0), (t, t0) = m("ebit_m"), m("ebt_m")
+    (e, e0), (t, t0) = m("ebit_m"), m("ebt_m") if r["ebt_m"] else (None, None)
     want = {"sales_b": round(r["sales_m"][0] / 1000, 3), "sales_pct": g(r["sales_m"]), "df_pct": g(r["df_ebit_m"]), "au_pct": g(r["au_ebit_m"]),
-            "bl_pct": g(r["backlog_m"]), "ebit_margin": round(e, 2), "ebit_margin_bp": round((e - e0) * 100, 1), "pretax_margin": round(t, 2),
-            "pretax_margin_bp": round((t - t0) * 100, 1), "lc_pct": g(r["sales_m"])}
+            "bl_pct": g(r["backlog_m"]), "ebit_margin": round(e, 2), "ebit_margin_bp": round((e - e0) * 100, 1), "pretax_margin": None if t is None else round(t, 2),
+            "pretax_margin_bp": None if t is None else round((t - t0) * 100, 1), "lc_pct": g(r["sales_m"])}
     for k, v in want.items():
-        assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert p[k] is v is None or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
 
 
 def check_price_basis(facts, px, as_of):
     """The closes must give the yearly high, low and last close that the reports public on AS_OF print for the ordinary share."""
     pb = facts["price_basis"]
     done = {"RM2": ["2003"], "RM9": ["2003", "2004", "2005", "2006", "2007"], "RM14": list(pb["yearly_close_high_low_last"])}
-    later = [facts[k] for k in ("price_basis_2010_2013", "price_basis_2014_2017") if k in facts]
+    later = [facts[k] for k in ("price_basis_2010_2013", "price_basis_2014_2017", "price_basis_2018_2021") if k in facts]
     for sid, ys, table in [(s, done[s], pb) for s in pb["sources"]] + [(s, ys, x) for x in later for s, ys in x["sources"].items()]:
         if facts["sources"][sid]["published"] > as_of:
             continue
@@ -168,8 +177,17 @@ def build(as_of, facts, raw, spx, engine, out):
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
-    # the annual report is the Q4 print and the vintage at once, so no print extends the history (a release before the report would need the
-    # `fy_actual` encoding of build_bas.py); the ten fiscal years to the latest one stay
+    # the annual report is the Q4 print and the vintage at once; a release before it that gives the year's EPS extends the history until the report
+    # (`fy_actual`, the BAS encoding), and what it leaves out keeps the vintage's figure under the vintage's label; the ten fiscal years to the latest one stay
+    h["extended"] = ""
+    for p in prints:
+        a = p.get("fy_actual")
+        if a and a["fy"] > max(reported(h)):
+            y = str(a["fy"])
+            h["eps_normalized"], h["revenue_eur_b"] = {**h["eps_normalized"], y: a["eps_normalized"]}, {**h["revenue_eur_b"], y: a["revenue_eur_b"]}
+            h.update(fy_label=a["fy_label"], normalization=f'{h["normalization"]}; {a["normalization_note"]}', prev_fy_ebit_margin=a["ebit_margin"], prev_fy_sales_growth=a["sales_growth"],
+                     prev_fy_df_pct=None, prev_fy_au_pct=None, groups=a["groups"], groups_basis=a["groups_basis"], extended=f', FY{y[2:]} from {p["source"]} ({p["published"]})')
+            h["operating_margin"]["by_year"][y] = a["op_margin"]
     y1 = max(reported(h))
     for k in ("eps_normalized", "revenue_eur_b", "shares_m"):
         h[k] = {y: v for y, v in h[k].items() if int(y) > y1 - 10}
@@ -177,7 +195,8 @@ def build(as_of, facts, raw, spx, engine, out):
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
-    prev = (public[i - 1]["au_pct"], public[i - 1]["quarter"])
+    before = [p for p in public[:i] if p["quarter"] != latest["quarter"]][-1]      # the quarter before (a release and the annual report give the same one)
+    prev = (before["au_pct"], before["quarter"])
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
     cur_fy = max(reported(h)) + 1
     last_fy = max(eps_hist)
@@ -202,15 +221,18 @@ def build(as_of, facts, raw, spx, engine, out):
             eps_label = (f"{fy_e}: no EPS outlook and {names} {'are' if len(gone) > 1 else 'is'} excluded (special items above net income), "
                          f"FY{last_fy % 100:02d}'s €{money(round(eps_now, 3))} stands")
     q2 = latest["quarter"][:2]
-    sg = [g for g in guides if g.get("sales_growth") is not None]
+    # an outlook that gives up a field voids it in every outlook before (`withdrawn`); a new figure of its own would stand
+    since = lambda field: guides[max((i for i, g in enumerate(guides) if field in g.get("withdrawn", [])), default=0):]
+    sg = [g for g in since("sales") if g.get("sales_growth") is not None]
     if sg:
         sg = sg[-1]
-        assert abs(sg["sales_growth"] - round((sg["sales_b"] / last_rev - 1) * 100, 1)) < 1e-9, (sg["doc"], "the sales figure's growth")
+        base_rev = sg.get("sales_base_b", last_rev)                   # an outlook on a pro forma year is measured from the base it states
+        assert abs(sg["sales_growth"] - round((sg["sales_b"] / base_rev - 1) * 100, 1)) < 1e-9, (sg["doc"], "the sales figure's growth")
         g_now, g_range = sg["sales_growth"], sg.get("sales_growth_range")
         if g_range:                                    # a range: its midpoint is BASE's input, its ends are printed
-            assert abs(sum(sg["sales_range_b"]) / 2 - sg["sales_b"]) < 1e-9 and g_range == [round((x / last_rev - 1) * 100, 1) for x in sg["sales_range_b"]], sg["doc"]
+            assert abs(sum(sg["sales_range_b"]) / 2 - sg["sales_b"]) < 1e-9 and g_range == [round((x / base_rev - 1) * 100, 1) for x in sg["sales_range_b"]], sg["doc"]
         fwd_label, fwd_short, fwd_period = f"{fy_now} sales outlook", f"{fy_now} sales outlook", fy_now
-        fwd_kind = f"the {sg['doc']}: '{sg['sales_quote']}' against FY{max(rev) % 100:02d}'s €{last_rev:.2f}B"
+        fwd_kind = f"the {sg['doc']}: '{sg['sales_quote']}' against " + (sg["base_note"] if "base_note" in sg else f"FY{max(rev) % 100:02d}'s €{last_rev:.2f}B")
         fy_rev_label = f"{fy_now} sales outlook of {sg['sales_word']} €{sg['sales_b']:g}B"
         if g_range:
             fy_rev_label = f"midpoint of the {fy_now} sales outlook of €{sg['sales_range_b'][0]:g}B to €{sg['sales_range_b'][1]:g}B"
@@ -218,23 +240,31 @@ def build(as_of, facts, raw, spx, engine, out):
             lo, hi = sg["sales_growth_stated"]
             assert (g_range or [g_now] * 2) == [lo, hi], (sg["doc"], "the stated growth")
             fy_rev_label = f"{fy_now} sales outlook of " + (f"{lo:g}% to {hi:g}% growth, its midpoint" if hi > lo else f"{sg['sales_word']} {lo:g}% growth")
+            if "sales_base_b" in sg:
+                fy_rev_label += f", on the pro forma €{sg['sales_base_b']:.2f}B the outlook states"
     else:
-        g_range = None
+        g_range, base_rev = None, last_rev
         g_now = latest["lc_pct"]
         how = "as reported"
         fwd_label, fwd_short, fwd_period = f"no {fy_now} group sales figure, {latest['quarter']} sales growth {how}", f"{q2} sales growth", latest["quarter"]
         fwd_kind = f"no group sales figure in the outlook: {latest['quarter']} {latest['lc_note']}"
         fy_rev_label = f"{latest['quarter']} sales growth {how}, applied to the year"
     fwd = g_range or [g_now] * 2
-    fy_rev_b = last_rev * (1 + g_now / 100) if not g_range else sg["sales_b"]
+    fy_rev_b = base_rev * (1 + g_now / 100) if not g_range else sg["sales_b"]
     if ga:
         guide_text = (f"{fy_now} outlook ({ga['doc']}): " + (f"'{sg['sales_quote']}', used for BASE; " if sg else "") + f"'{ga['words']}' — text, no field")
     else:
         guide_text = f"{fy_now}: no outlook yet"
+    void = [g for g in guides if g.get("withdrawn")]
+    if void:                                           # said while a field it names has no newer figure
+        fields = {"sales": ("sales_growth", "group sales"), "op_margin": ("op_margin", "the operating margin")}
+        left = [fields[x][1] for x in void[-1]["withdrawn"] if not [g for g in since(x) if fields[x][0] in g]]
+        if left:
+            guide_text += f". The {void[-1]['doc']}: '{void[-1]['withdrawn_quote']}', so no earlier figure for {' or '.join(left)} stands"
     plans = [e for e in facts.get("strategy_events", []) if h["published"] <= e["published"] <= as_of]      # since the annual report: text only
     if plans:
         guide_text += f". Rheinmetall {plans[-1]['text']}"
-    mg = [g for g in guides if "op_margin" in g]   # an operating margin in numbers: the guided step from the last full year's (the last numeric one stands)
+    mg = [g for g in since("op_margin") if "op_margin" in g]   # an operating margin in numbers: the guided step from the last full year's (the last numeric one stands)
     margin_guided = bool(mg)
     fy_margin_base, margin_from, margin_from_note = h["prev_fy_pretax_margin"], h["prev_fy_pretax_margin"], "pre-tax margin, " + h["prev_fy_pretax_margin_note"]
     margin_comment = "False: no margin guide in numbers, so no guided step"
@@ -243,7 +273,12 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_margin_base, margin_from = mg["op_margin"], h["operating_margin"]["by_year"][str(last_fy)]
         margin_from_note = f"FY{last_fy % 100:02d} {h['operating_margin']['note']}: the last full year, whose EPS stands"
         margin_comment = f"the {mg['doc']}: '{mg['op_margin_quote']}'"
-        guide_text += f". Operating margin ({mg['doc']}): '{mg['op_margin_quote']}', the guided step from FY{last_fy % 100:02d}'s {margin_from:g}%"
+        mid = f"its midpoint {fy_margin_base:g}% " if "op_margin_range" in mg else ""
+        if "op_margin_base" in mg:                     # the base the outlook states (the ACN FY19 rule)
+            margin_from = mg["op_margin_base"]
+            margin_from_note = f"FY{last_fy % 100:02d}: {mg['base_note']}"
+        guide_text += (f". Operating margin ({mg['doc']}): '{mg['op_margin_quote']}', {mid}the guided step from FY{last_fy % 100:02d}'s "
+                       + ("pro forma " if "op_margin_base" in mg else "") + f"{margin_from:g}%")
         # the margin signal takes the guided step, as in the frozen engine; the quarter's own change stays in the print's line
         old = '("EBIT margin change", "bp YoY", -580.0, -280.0, 20.0, 200.0, float(LATEST["ebit_margin_bp"]), True,'
         assert engine.count(old) == 1
@@ -296,9 +331,25 @@ def build(as_of, facts, raw, spx, engine, out):
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why = (h["why"] + "; no disruption theme in the registry is live for a defence and automotive company on this date (of the live themes, "
                f"{scopes}: " + "; ".join(f"{k} {reads[k]}" for _, k, _ in live if k in reads) + "), so the watch list is empty")
+    if h.get("ev_watch") and "EV" in [k for _, k, _ in live]:      # Rheinmetall names the change of drives among its own risks: on the watch list, text only (the BAS and LYB encoding)
+        ew = h["ev_watch"]
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        watch = [{"theme": "EV", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: the {ew['doc']} says '{ew['quote']}' It adds: '{ew['view']}' The stock trades at {close / eps_now:.1f}x {fy_e_s}: {val_word}. "
+                             "Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric-vehicle substitution of Rheinmetall's combustion-engine parts specifically.")}]
+        sig_name, trigger = "EV shift: combustion-engine parts", "Electric drives displace engine parts faster than new products grow"
+        theme_summary = "EV is live and company-acknowledged for the car parts business; no dated evidence ties the multiple to it"
+        for a, b in (("no disruption theme in the registry is live for a defence and automotive company on this date", "of the live disruption themes only EV has Rheinmetall's own evidence on this date"),
+                     (", so the watch list is empty", ", so EV is on the watch list: company-acknowledged, with no dated evidence that the market prices it for Rheinmetall")):
+            assert why.count(a) == 1, a
+            why = why.replace(a, b)
+    if latest["pretax_margin"] is None:                             # the release gives no pre-tax earnings: the report's line says so
+        old = "pre-tax margin {L['pretax_margin']:.2f}% ({L['pretax_margin_bp']:+.1f}bp)"
+        assert engine.count(old) == 1
+        engine = engine.replace(old, "pre-tax margin n/r")
     cat3 = f"(3) The {fy_now} outlook: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
-            "EBIT after interest")
+            "EBIT after interest") if latest["pretax_margin"] is not None else f"(4) Pre-tax margin — not in the {latest['quarter']} release: EBIT after interest"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
@@ -329,6 +380,7 @@ def build(as_of, facts, raw, spx, engine, out):
     lead = lead_v / sum(v for _, v, _ in groups) * 100
     cash_return = "; ".join([h["cash_return_text"]] + [f"Rheinmetall {e['text']}" for e in events[-1:]])
     R = repr
+    nr = lambda x: "n/r" if x is None else f"{x:+.1f}%"
     head = f'''#!/usr/bin/env python3
 """
 {listed} Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
@@ -376,7 +428,7 @@ VOL_52W_HIGH    = {high52:.2f}
 REF_LOW         = {px[ref][2]:.2f}   # lowest close of the last 52 weeks, {ref}
 REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 
-# ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}) ──
+# ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # {h["revenue_label"]}, EUR bn
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # weighted average, both classes to 2005, millions
@@ -403,7 +455,7 @@ SHARES_DIL_B    = {latest["shares_m"] / 1000:.4f}   # {latest["shares_basis"]}
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}% (EBIT: Defence {h['prev_fy_df_pct']:+.1f}%, Automotive {h['prev_fy_au_pct']:+.1f}%), {lead_name} {lead:.0f}% of {h['groups_basis'].split()[0]} sales; {q2} EBIT margin {latest['ebit_margin']:.2f}% ({latest['ebit_margin_bp']:+.1f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}% (EBIT: Defence {nr(h['prev_fy_df_pct'])}, Automotive {nr(h['prev_fy_au_pct'])}), {lead_name} {lead:.0f}% of {h['groups_basis'].split()[0]} sales; {q2} EBIT margin {latest['ebit_margin']:.2f}% ({latest['ebit_margin_bp']:+.1f}bp)")}
 BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end cash €{h['cash_m']:,.0f}M, {h['fcf_label']} free cash flow €{h['fcf_m']:,.0f}M, dividend €{dividend:.2f} a year, {cash_return}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(f"dividend €{dividend:.2f} a year; {cash_return}")}

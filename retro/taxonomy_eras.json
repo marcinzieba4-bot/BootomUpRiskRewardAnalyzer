@@ -4965,6 +4965,18 @@
     "note": "Rheinmetall's joint venture for cylinder heads and blocks (RHM 2014-2017): absent from the report on 3Q/2014 (2014-11-06), first in the Annual Report 2014 (2015-03-19), so approx; no RHM model contains it"
    },
    {
+    "term": "Rheinmetall BAE Systems Land",
+    "first_seen": "2019-01-21",
+    "approx": true,
+    "note": "Rheinmetall's British joint venture with BAE Systems (RHM 2018-2021): announced on 2019-01-21, the name first in the Annual Report 2018 (2019-03-13), so approx; no RHM model contains it"
+   },
+   {
+    "term": "Materials and Trade",
+    "first_seen": "2021-02-05",
+    "approx": true,
+    "note": "a Rheinmetall division (RHM 2018-2021): absent from the report on 3Q/2020 (2020-11-06), first in the press release of 2021-02-05 ('Materials & Trade'), so approx"
+   },
+   {
     "term": "GLOBALFOUNDRIES",
     "first_seen": "2009-03-05",
     "note": "AMD's manufacturing joint venture with ATIC (formed as The Foundry Company); first in an AMD filing in its 8-K of 2009-03-05 (Items 1.01, 2.01, 3.02, accepted 15:33 ET, during the session), EDGAR full-text search under CIK 2488 (later hits: the Q1 2009 release of 2009-04-21); no model of any other ticker contains the word"
