@@ -4545,6 +4545,36 @@
     "note": "a later Transco expansion project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0000107263-23-000025; not read beyond the search result; no model of any ticker contains it (WMB 2014-2017)"
    },
    {
+    "term": "SAP SE",
+    "first_seen": "2014-07-07",
+    "approx": true,
+    "note": "SAP AG's later legal form (SAP): the 6-K filed that day, 0001193125-14-262093, is under the new name; the FISV fact sheet uses the name from 2018 (SAP 2008-2009)"
+   },
+   {
+    "term": "SAP HANA",
+    "first_seen": "2010-10-28",
+    "approx": true,
+    "note": "a later SAP product: the earliest file date found by EDGAR full-text search under CIK 1000184 (from 2001): the 6-K 0000950123-10-097024; not read beyond the search result; no other ticker's fact sheet, builder or template holds it (SAP 2008-2009)"
+   },
+   {
+    "term": "S/4HANA",
+    "first_seen": "2015-03-20",
+    "approx": true,
+    "note": "a later SAP product: the earliest file date found by EDGAR full-text search under CIK 1000184 (from 2001): the 6-K 0001193125-15-099401; not read beyond the search result; no other ticker's fact sheet, builder or template holds it (SAP 2008-2009)"
+   },
+   {
+    "term": "RISE with SAP",
+    "first_seen": "2021-01-15",
+    "approx": true,
+    "note": "a later SAP offering: the earliest file date found by EDGAR full-text search under CIK 1000184 (from 2001): the 6-K 0001104659-21-004450; not read beyond the search result; no other ticker's fact sheet, builder or template holds it (SAP 2008-2009)"
+   },
+   {
+    "term": "SAP Business AI",
+    "first_seen": "2023-07-25",
+    "approx": true,
+    "note": "a later SAP product: the earliest file date found by EDGAR full-text search under CIK 1000184 (from 2001): the 6-K 0001104659-23-083597; not read beyond the search result; no other ticker's fact sheet, builder or template holds it (SAP 2008-2009)"
+   },
+   {
     "term": "Trace Midstream",
     "first_seen": "2022-05-02",
     "approx": true,
