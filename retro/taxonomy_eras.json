@@ -7964,6 +7964,26 @@
     "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-17-000040, accepted 2017-07-18 08:11 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
    },
    {
+    "term": "TWINSCAN NXT",
+    "first_seen": "2008-10-15",
+    "note": "an ASML product name; first in a filing under CIK 937966 in the 6-K 0001156973-08-000869 (the presentation of the Q3 2008 results); earliest hit of EDGAR full-text search (every page of results, from 2001); no fact sheet, builder or template of any ticker contains it (ASML 2008-2009)"
+   },
+   {
+    "term": "TWINSCAN NXE",
+    "first_seen": "2009-01-15",
+    "note": "an ASML product name; first in a filing under CIK 937966 in the 6-K 0001156973-09-000018 (the presentation of the Q4 2008 results); earliest hit of EDGAR full-text search (every page of results, from 2001); no fact sheet, builder or template of any ticker contains it (ASML 2008-2009)"
+   },
+   {
+    "term": "YieldStar",
+    "first_seen": "2010-01-29",
+    "note": "an ASML product name; first in a filing under CIK 937966 in the 20-F 0000950123-10-006383; earliest hit of EDGAR full-text search (every page of results, from 2001); no fact sheet, builder or template of any ticker contains it (ASML 2008-2009)"
+   },
+   {
+    "term": "TWINSCAN EXE",
+    "first_seen": "2022-01-19",
+    "note": "an ASML product name; first in a filing under CIK 937966 in the 6-K 0001193125-22-011881 and 0000937966-22-000004; earliest hit of EDGAR full-text search (every page of results, from 2001); no fact sheet, builder or template of any ticker contains it (ASML 2008-2009)"
+   },
+   {
     "term": "Erleada",
     "first_seen": "2018-04-17",
     "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-18-000015, accepted 2018-04-17 08:02 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
