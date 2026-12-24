@@ -19,7 +19,12 @@ The fiscal year is the calendar year. The method r2 inputs map as follows (retro
   - no dividend; the share count grows over the decade, so the buyback term is negative,
   - a share repurchase authorization between two reports replaces the text on the return of cash,
   - the themes of taxonomy_eras.json that go live from 2015 on are read on the 10-K in force (a vintage's 'theme_reads'); each is out of scope or
-    not named as a risk, so the watch list stays empty and the reading joins the durability text. A live theme without a reading: no model.
+    not named as a risk, so the watch list stays empty and the reading joins the durability text. A live theme without a reading: no model,
+  - a 10-K whose risk factors name a live theme puts it on the watch list until the next 10-K ('events', the LOW rule): online competitors from
+    the FY2017 10-K (a factor pair that nets to zero, the theme signal at 2/4), electric vehicles from the FY2020 10-K (an entry in the text, no
+    factor: the COST and PSX rule). Text only, never re-filed,
+  - a guide marked 'withdrawn' voids every earlier figure for its year (the LOW 2020 rule), and the rules for a year without a guide apply: the last
+    full year's EPS, the latest quarter's sales growth, no guided margin step.
 A Q4 release adds its year to the history, which keeps the ten years to the latest one ("Adding dates", step 4).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
@@ -32,6 +37,7 @@ Usage
   python3 retro/build_orly.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_orly.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_orly.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_orly.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_orly.py 2008-02-26
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ORLY/<AS_OF>
 """
@@ -66,16 +72,20 @@ GUIDED_WORDS = [
     ("{FWD_BASIS_SHORT} growth and the share count)", "{FWD_BASIS_SHORT}, guided margin step and the share count)"),
     ("# the EPS check runs on the last full year's operating margin less", "# the EPS check runs on the guided operating margin less last year's"),
 ]
+WITHDRAWN_WORDS = [("(the latest quarter: no filing guides sales)", "(the latest quarter: the year's sales guide is withdrawn)")]
 BUYBACK_WORDS = [("{CAPITAL_RETURN}: where the cash goes instead\")", "{CAPITAL_RETURN}\")")]
 
 
-# the themes read so far: those live by 2013 (none for this business), then those of 2015, each on the 10-K in force
+# the themes read so far: those live by 2013 (none for this business), then those of 2015 and of 2020, each on the 10-K in force
 THEMES_BEFORE = {"OFFSHORE", "CLOUD"}
-THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")
+THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")
+THEME_WORDS = {"ECOMMERCE": "e-commerce displacing physical retail", "EV": "battery-electric vehicles displacing combustion powertrains and their parts suppliers"}
+EVENT_KINDS = {"ECOMMERCE": "ecommerce_company_acknowledged", "EV": "ev_company_acknowledged"}
 
 
-def read_themes(as_of, h):
-    """the reading of the themes live on AS_OF from 2015 on, as words that replace 'no disruption theme is live for it'; '' before the first"""
+def read_themes(as_of, h, listed=()):
+    """the reading of the themes live on AS_OF from 2015 on, as words that replace 'no disruption theme is live for it'; '' before the first.
+    listed: the themes the 10-K in force puts on the watch list"""
     themes = retro_tool.load_taxonomy()["themes"]
     live = {k for k, t in themes.items() if t["live_from"] <= as_of}
     unread = live - THEMES_BEFORE - set(THEMES_READ)
@@ -84,10 +94,11 @@ def read_themes(as_of, h):
     now = [k for k in THEMES_READ if k in live]
     if not now:
         return ""
-    reads = h["theme_reads"]                     # a vintage without them has no model once a theme is live
-    first, rest = now[0], now[1:]
-    out = f"{first} (e-commerce displacing physical retail) is live but not on the watch list: {reads[first]}"
-    return out + "".join(f"; {k} is {reads[k]}, out of scope" for k in rest)
+    reads = h["theme_reads"]                     # a vintage without them, or without one that is live, has no model
+    assert not set(listed) - set(now), (as_of, listed)
+    named = [k for k in now if k in THEME_WORDS]  # ECOMMERCE, then EV: their scope covers a parts chain, so the 10-K's words decide
+    out = "; ".join(f"{k} ({THEME_WORDS[k]}) is live " + ("and on the watch list" if k in listed else "but not on the watch list") + f": {reads[k]}" for k in named)
+    return out + "".join(f"; {k} is {reads[k]}, out of scope" for k in now if k not in named)
 
 
 def swap(engine, words):
@@ -166,10 +177,11 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(int(k) for k in h["eps_normalized"]) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for an auto parts chain in 2008-2013 (CLOUD is scoped to enterprise IT), and those of 2015 are read on
-    # each 10-K (read_themes) and stay off the watch list: an event needs its encoding decided first
-    if any(e["published"] <= as_of for e in facts["events"]):
-        sys.exit(f"{as_of}: the ORLY builder has no encoding for events; decide one first")
+    # no disruption theme in taxonomy_eras.json is live for an auto parts chain in 2008-2013 (CLOUD is scoped to enterprise IT); those of 2015 and 2020 are read on
+    # each 10-K (read_themes). The one kind of event is a 10-K's own risk factor on a live theme; any other needs its encoding decided first
+    if any(e["published"] <= as_of and EVENT_KINDS.get(e["theme"]) != e["kind"] for e in facts["events"]):
+        sys.exit(f"{as_of}: the ORLY builder has no encoding for this kind of event; decide one first")
+    events = {e["theme"]: e for e in facts["events"] if e["published"] == h["published"]}      # a 10-K's words lapse with the next 10-K
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
@@ -205,7 +217,11 @@ def build(as_of, facts, raw, spx, engine, out):
     next_q = f"Q{nq % 4 + 1} FY{(latest['fy'] + (1 if nq == 4 else 0)) % 100:02d}"
 
     # ── guides for the current fiscal year, each field from the latest guide that states it ──
-    guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    all_guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    wd = next((g for g in reversed(all_guides) if g.get("withdrawn")), None)         # a withdrawal voids every earlier figure for its year (the LOW 2020 rule)
+    guides = [g for g in all_guides if not wd or g["published"] > wd["published"]]
+    if guides:
+        wd = None                            # a guide given after a withdrawal stands
     ge = next((g for g in reversed(guides) if "eps_guide" in g), None)
     gw = next((g for g in reversed(guides) if "fy_words" in g), None)
     if gw and ge and gw["published"] < ge["published"]:
@@ -216,7 +232,7 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = f"{fy_e} EPS, guide midpoint"
     else:                                    # no EPS range for the year in a filing: the last full year's EPS stands (rollover rule)
         eps_now = eps_hist[cur_fy - 1]
-        eps_label = f"{fy_e} EPS, {last_fy}'s figure standing (no guide in a filing)"
+        eps_label = f"{fy_e} EPS, {last_fy}'s figure standing ({'the guide is withdrawn' if wd else 'no guide in a filing'})"
     # the year's revenue and margin guides, each a level: growth on the last full year's sales, a step from its operating margin (the LOW rule)
     gr = next((g for g in reversed(guides) if "rev_guide_usd_b" in g), None)
     gm = next((g for g in reversed(guides) if "op_margin_guide_pct" in g), None)
@@ -232,7 +248,7 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd = [latest["sales_pct"]] * 2
         fwd_label = f"no {fy_now} sales guide, {latest['quarter']} sales"
         fwd_short, fwd_period = f"{latest['quarter'][:2]} sales", latest["quarter"]
-        fwd_kind = f"no sales guide in numbers: {latest['quarter']} sales growth as reported" + (f" ({latest['growth_note']})" if latest.get("growth_note") else "")
+        fwd_kind = f"{'the sales guide is withdrawn' if wd else 'no sales guide in numbers'}: {latest['quarter']} sales growth as reported" + (f" ({latest['growth_note']})" if latest.get("growth_note") else "")
         fy_rev_label = f"{latest['quarter']} sales growth applied to the year (no {fy_now} sales guide)"
         fy_rev = prev_rev * (1 + fwd[0] / 100)
     if guides:
@@ -244,6 +260,8 @@ def build(as_of, facts, raw, spx, engine, out):
         if gw:
             bits.append(f"{gw['fy_words']} ({gw['doc']})")
         guide_text = f"{fy_now} guide: " + "; ".join(bits)
+    elif wd:
+        guide_text = f"{fy_now} guide: {wd['fy_words']} ({wd['doc']})"
     else:
         guide_text = f"{fy_now}: no guide in a filing yet"
     prev_margin = h["prev_fy_op_margin"]
@@ -279,7 +297,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── text from facts only: the step of the CSK Auto purchase public on AS_OF, until the vintage that reports it ──
     steps = [x for x in facts["deal"] if h["published"] < x["published"] <= as_of]
-    cat3 = (f"(3) {fy_now} EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" if ge else f"(3) A {fy_now} EPS guide in a filing — none yet")
+    cat3 = (f"(3) {fy_now} EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" if ge else
+            f"(3) A {fy_now} EPS guide again — the year's guide is withdrawn" if wd else f"(3) A {fy_now} EPS guide in a filing — none yet")
     # the return of cash: a repurchase authorization announced after the vintage, or after the latest print, replaces its text
     caps = [c for c in facts.get("capital", []) if c["published"] <= as_of]
     cap_h = next((c for c in reversed(caps) if c["published"] > h["published"]), None)
@@ -299,7 +318,7 @@ def build(as_of, facts, raw, spx, engine, out):
         assert rt.endswith(f"counts from {as_of}") or "before the open" in rt or "during the session" in rt, (as_of, same_day[-1]["quarter"], rt)
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the close)"
 
-    themes_txt = read_themes(as_of, h)
+    themes_txt = read_themes(as_of, h, tuple(events))
     why, theme_name, theme_trigger, theme_sum = h["why"], "Disruption theme: none live", "No live disruption theme", "no disruption theme has dated evidence"
     if themes_txt:
         end = "no disruption theme is live for it"
@@ -307,11 +326,29 @@ def build(as_of, facts, raw, spx, engine, out):
         why = why[:-len(end)] + themes_txt
         theme_name, theme_trigger = "Disruption theme: none on the watch list", "A live theme reaches the watch list"
         theme_sum = "no live disruption theme is on the watch list"
+    # a theme named in the risk factors of the 10-K in force: company-acknowledged, with no dated evidence that the market prices it for O'Reilly (the LOW rule).
+    # The factor pair nets to zero and the theme signal stays at 2/4, so only text changes
+    watch, factors = [], []
+    if events:
+        e = events["ECOMMERCE"]
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        at = f"The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED"
+        watch.append({"theme": "ECOMMERCE", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: O'Reilly's own {e['doc']} says {e['risk_quote']}. At the same time {e['offering']}. {at} (ECOMMERCE) only if dated evidence shows the market pricing "
+                                 "online substitution of O'Reilly's store sales specifically.")})
+        factors = [(f"Omnichannel: {e['offering_short']} — O'Reilly sells online itself", 0.2, 0.10), (f"Online competition ({e['doc']}): {e['risk_short']}", -0.2, 0.10)]
+        theme_name, theme_trigger = "E-commerce: net effect on store sales", "Online rivals take share faster than O'Reilly's own online orders grow"
+        theme_sum = "e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it"
+        if "EV" in events:                   # a second entry, text only: no factor and no signal of its own (the COST and PSX rule)
+            v = events["EV"]
+            watch.append({"theme": "EV", "status": "live, company-acknowledged; no market read",
+                          "reason": f"Live: O'Reilly's own {v['doc']} says {v['risk_quote']} {at} (EV) only if dated evidence shows the market pricing electric vehicles into O'Reilly specifically."})
+            theme_sum = "e-commerce competition and electric vehicles are live and company-acknowledged; no dated evidence ties the multiple to either"
 
     renames = [n for n in facts.get("company_names", []) if h["published"] < n["published"] <= as_of]
     company = renames[-1]["name"] if renames else h["company"]
     exchange = h["exchange"]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [x["source"] for x in steps] + [c["source"] for c in (cap_h, cap_p) if c]
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in all_guides] + [x["source"] for x in steps] + [c["source"] for c in (cap_h, cap_p) if c]
            + [n["source"] for n in renames] + [public[i - 1]["source"]])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "OR0", "published": as_of, "title": "Yahoo Finance daily prices, ORLY and S&P 500, truncated at AS_OF",
@@ -359,7 +396,7 @@ PIT_PROFILE = {{
     "kind": "DURABLE",
     "risk": 2,
     "why": {R(why)},
-    "theme_watch": [],
+    "theme_watch": {json.dumps(watch, ensure_ascii=False) if watch else "[]"},
     "evidence": [],
 }}
 
@@ -410,7 +447,7 @@ SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth
 BALANCE_TEXT    = {R(f"Cash ${latest['cash_b'] * 1000:,.0f}M and debt ${latest['debt_b'] * 1000:,.0f}M at {latest['period_end']}, {h['fcf_label']} free cash flow {'-' if h['fcf_b'] < 0 else ''}${abs(h['fcf_b']) * 1000:,.0f}M, {cap_h_text}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(cap_p_text)}
-THEME_FACTORS   = []
+THEME_FACTORS   = {R(factors)}
 THEME_SIGNAL_NAME    = {R(theme_name)}
 THEME_SIGNAL_TRIGGER = {R(theme_trigger)}
 THEME_SUMMARY        = {R(theme_sum)}
@@ -421,6 +458,8 @@ CATALYST_4      = {R(cat4)}
     # the engine's words for a year guided in sales and margin, and for a company that buys back stock (words only: no number changes)
     if gr:
         engine = swap(engine, GUIDED_WORDS)
+    elif wd:
+        engine = swap(engine, WITHDRAWN_WORDS)
     if caps:
         engine = swap(engine, BUYBACK_WORDS)
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
