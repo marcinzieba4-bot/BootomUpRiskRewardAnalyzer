@@ -7,7 +7,8 @@ does (a fact that changes nothing is 'inert').
 
 Each print's operating income and software revenue are raised EUR 100M (growth and margins re-derived) and its constant-currency growth lowered 5 points; each
 Q4 print's full-year EPS is raised 0.01; each vintage's last-year EPS is raised 0.01 and its dividend set to 9.99; each outlook's words are replaced, its growth
-range raised 5 points and its margin range 1 point.
+range raised 5 points and its margin range 1 point; an outlook that ends a range gets the range +90% to +91% instead, and each announced dividend is set to 9.99.
+For 2010-2013: --from 2009-10-01 --to 2013-12-31 --start 2009-10-01 --end 2013-12-31 (the last quarter of 2009 shows that nothing moves before a publication).
 PART=k/n runs every nth control (independent parts, so they can run side by side).
 """
 import argparse
@@ -88,7 +89,14 @@ for i, g in enumerate(facts0["guides"]):
         cs.append((f"FY{g['fy']} outlook ({g['doc']}), words replaced", g["published"], lambda f, i=i: f["guides"][i].update(words="CONTROL", doc="CONTROL")))
         if "growth" in g:
             cs.append((f"FY{g['fy']} outlook ({g['doc']}), growth +5 points", g["published"], lambda f, i=i: up(f, i, "growth", 5)))
+        if "growth" in g and "margin" in g:
             cs.append((f"FY{g['fy']} outlook ({g['doc']}), margin +1 point", g["published"], lambda f, i=i: up(f, i, "margin", 1)))
+        if g.get("growth_ends"):
+            cs.append((f"FY{g['fy']} outlook ({g['doc']}), a range instead of its end", g["published"], lambda f, i=i: (f["guides"][i].pop("growth_ends"), f["guides"][i].update(
+                growth=[90.0, 91.0], growth_quote="CONTROL"))))
+for i, x in enumerate(facts0["dividends"]):
+    if inside(x):
+        cs.append((f"FY{x['fy']} dividend announced, 9.99", x["published"], lambda f, i=i: f["dividends"][i].update(annual=9.99)))
 PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
 cs = cs[PART[0]::PART[1]]
 try:
