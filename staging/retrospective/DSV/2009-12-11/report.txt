@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  DSV  ·  DSV A/S  ·  DKK 87.90  ·  RETROSPECTIVE as of 2009-12-11
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.17  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2009-12-11; latest print Q3 2009 (Oct 30, nine-month report)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, DKK bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Division                     FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Road                            18.6      18.6      25.7      +0.0      +7.1
+    -13.1% revenue in FY08
+  Air & Sea                       12.7      12.7      17.6      +0.0      +4.9
+    +49.9% revenue in FY08
+  Solutions                        4.9       4.9       6.8      +0.0      +1.9
+    +24.4% revenue in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                           36.2      36.2      50.1      +0.0     +13.9
+  FY2009E = FY08 DKK 37.44B × (1 − 3.2%: the FY09 revenue outlook); split pro rata to FY08 revenue by division, before internal sales
+  Q3 2009 (Oct 30, nine-month report): first nine months of 2009 revenue DKK 26.9B, +3.2%; gross margin 25.00% (+341.5bp);
+  margin before special items 4.71% (-78.0bp); profit before special items Road -35.2%, Air & Sea +16.6%
+  Growth read: FY09 revenue outlook DKK 36,000-36,500M against DKK 37,435M (DSV nine-month report 2009)
+  FY09 outlook (DSV nine-month report 2009): revenue DKK 36,000-36,500M, lowered; profit before special items DKK 1,750M maintained; net profit DKK 300M (minority interests in, their share not printed)
+  Special items: FY2008 EPS includes a gain of DKK 437M on Tollpost Globe less costs of DKK 359M, DKK 78M net before tax
+  ABX: in the figures from 1 October 2008, so 2009 compares a full year with one quarter; net debt rose to DKK 9.5B
+  Share issue: 19.0M new and 6.3M own shares sold for about DKK 1.4B net to repay debt; the net buyback in BASE is measured to 2008, before it
+
+  FY2009E EPS check:  DKK 36.2B × 3.3% net margin ÷ 0.200B diluted shares  =  DKK 5.93  (FY2009E: net profit outlook DKK 300M (minority interests in) / 212.2M diluted shares (DSV nine-month report 2009))
+  FY2011E BEAR check: DKK 36.2B × 3.3% ÷ 0.182B  =  DKK 6.51  (scenario DKK 1.41)
+  FY2011E BULL check: DKK 50.1B × 3.7% ÷ 0.182B  =  DKK 10.11  (scenario DKK 2.33)
+  Every 1pp of margin before special items ≈ DKK 1.39 EPS ≈ DKK 30/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                     -39.0%   ≥-8.0%   ≥24.0%   ≥90.0%     +3.2%  ◦ BASE  ██░░
+  Margin before special items       -720.0bp  ≥-360.0bp  ≥10.0bp  ≥50.0bp   -78.0bp  ◦ BASE  ██░░
+  Road profit growth                  +0.0%    ≥7.0%   ≥14.0%   ≥32.0%    -35.2%  ⚠ BEAR  █░░░
+  Air & Sea profit growth            +12.0%   ≥25.0%   ≥37.0%   ≥41.0%    +16.6%  ⚠ BEAR  █░░░
+  Gross margin change               -230.0bp  ≥-110.0bp  ≥10.0bp  ≥180.0bp  +341.5bp  ★ XBULL  ████
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from DKK 88 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.30  →  Adj composite 1.60  →  Gap -2.17  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 revenue +7.3%, profit before special items +2.9%, EPS +22.2%; Road 51% of revenue; 9M 2009 margin before special items 4.71% (-78.0bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 62.2x FY09E vs a 21.5x 4.9-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY09 revenue outlook -3.8% to -2.5% vs a 9.2% 3-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY08 year-end net debt DKK 9.54B, cash flow from operations DKK 0.90B, invested net DKK 3.12B, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth                       +3.2%    -39.0%  -42.2%  Freight volumes and rates fall
+  Margin before special items        -78.0bp  -720.0bp  -642.0bp  Costs fall more slowly than volumes
+  Road profit growth                  -35.2%     +0.0%  +35.2%  European road freight weakens
+  Air & Sea profit growth             +16.6%    +12.0%   -4.6%  World trade slows
+  Gross margin change               +341.5bp  -230.0bp  -571.5bp  Hauliers and carriers raise prices
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~DKK 26  (model)  /  DKK 20 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: revenue growth went from +4.6% (first half of 2009) to +3.2% (first nine months of 2009);
+  the bear case needs revenue to weaken faster than costs can follow (margin before
+  special items 4.71% in 9M 2009, -78.0bp). Falling volumes and freight rates drive the decline; the bear needs them to
+  outrun the vehicles and capacity DSV can hand back.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          DKK 1.41  (FY2009E: net profit outlook DKK 300M (minority interests in) / 212.2M diluted shares (DSV nine-month report 2009))
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2005 12.1x, 2006 22.6x, 2007 17.0x, 2008 7.9x, 2009 26.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     DKK 24/share
+  Current DKK 88 vs Updated EPP DKK 24:  +266%  ⚠ far above floor — large drawdown room
+  Bear DKK 20 vs Updated EPP DKK 24:  -17%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth                              -8.0      -11.2   BASE floor (vs +3 now)
+  Margin before special items               -360.0     -282.0   BASE floor (vs -78 now)
+  Road profit growth                           7.0      +42.2   BASE floor (vs -35 now)
+  Air & Sea profit growth                     25.0       +8.4   BASE floor (vs +17 now)
+  Gross margin change                       -110.0     -451.5   BASE floor (vs +342 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   DKK 1.41 × (1+0.0%)² = DKK 1.41
+  At 21x P/E (conservative):  DKK 30/share
+  + Cumul. dividends (2yr):  +DKK 0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     DKK 30  (▼58 from DKK 88)
+  Conservative total return:  -66% over 2yr  = -33%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (62.2x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2011E EPS of DKK 4.19,
+  i.e. 72.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        DKK 35.40  –  DKK 93.60  (at 90th pct of range)
+  Annual dividend:      DKK 0.00/share  (yield 0.0%)
+  Realized vol (1yr):   52% annualized
+  Beta vs broad market: 0.83
+  1-sigma range (1yr):  DKK 42  –  DKK 134  (DKK 88 ± 52%)
+  2-sigma range (1yr):  DKK -4  –  DKK 180
+  ────────────────────────────────────────────────────────────
+  Bear DKK 20 requires:  ~1.5σ price move  (within normal vol range)
+  A freight forwarder with a 0.8 beta: the stock is +138% off its March
+  low while revenue growth went from +4.6% (first half of 2009) to +3.2% (first nine months of 2009).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E       DKK   Proxy%   Market%     Gap  Description
+  BEAR        1.41  13.9x        20    17.6%      1.2%   +16.4pp  EPS +0.0%/yr (worst year FY05-FY08, capped at 0%); P/E to its 10th pct
+  BASE        1.45  21.5x        31    61.5%      4.3%   +57.2pp  EPS +1.4%/yr (FY09 revenue outlook + margin + buyback); P/E at its 4.9-yr median
+  BULL        2.33  29.2x        68    17.6%     15.0%    +2.6pp  EPS +28.4%/yr (FY05-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.74  47.4x       130     3.3%     79.5%   -76.1pp  EPS +39.3%/yr (best 2-yr run FY05-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): DKK 39  /  Market EV: DKK 115  /  Current: DKK 88
+  Conservative EV (2yr, ④): DKK 30 + DKK 0.00 divs = DKK 30 total value
+  Downside (→ Bear DKK 20): 77.2%   Upside (→ Bull DKK 68): -22.6%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from DKK 88 the market needs DKK 116 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.60: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +266%    -2.17  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.94x    +266%    -1.47  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +266%    -2.15  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +266%    -2.10  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +266%    -2.33  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +266%    -1.87  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +211%    -2.17  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +266%    -1.96  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2009 print (annual report, March) — the next read on revenue (+3.2% now) and the outlook
+  (2) Margin before special items — -78.0bp in 9M 2009: freight rates and capacity bought against staff and terminal costs
+  (3) The FY09 outlook: revenue DKK 36,000-36,500M, lowered; profit before special items DKK 1,750M maintained; net profit DKK 300M (minority interests in, their share not printed) (DSV nine-month report 2009)
+  (4) The divisions — profit before special items Road -35.2%, Air & Sea +16.6% in 9M 2009: Europe's road freight against world trade
+  (5) Capital return at 62x — no dividend: management's own read of the multiple
+  ✕ AVOID  |  EPP floor DKK 24  |  ADD below ~DKK 26  |  TRIM above DKK 68
+════════════════════════════════════════════════════════════════════════
+

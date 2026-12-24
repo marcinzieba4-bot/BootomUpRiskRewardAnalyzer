@@ -5564,7 +5564,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   CHEAP 46, BUY 46. Details: retro/README.md, "UBER". `FINDINGS.md` and the outcomes are hindsight only.
 <!-- UBER notes end -->
 <!-- DSV notes start -->
-  DSV (DSV A/S, Copenhagen: not in the collection; 2008-2009 is on branch claude/dsv-retro-2008-2009 and waits for the owner's decision on its source)
+  DSV (DSV A/S, Copenhagen, Yahoo DSV.CO, kroner), the hundred-and-fifty-first ticker, sits in `staging/retrospective/DSV` (2008-01-04 to 2009-12-30, 101 dates; 4 of October 2008
+  refused: the outlook of 1 October 2008 was not reached). No SEC filings: scanned Danish reports from the business register (`fetch_dsv.py`, OCR; `gen_dsv.py`; `build_dsv.py`). The owner
+  accepted this source on 2026-12-24; its search interface is not to be queried again (README "DSV", Sources). EPS is reported diluted EPS; current-year EPS takes DSV's net profit
+  outlook where one is in force (KMI and VST rule; corrected twice after the first outcomes, so no clean blind test); 2004 (a disposal gain above half its profit) is excluded with the years
+  before it, so history and P/E window start with 2005. The 2007 share change was 10:1; Yahoo lists 2:1 but its closes carry all of it. BASE takes DSV's published quarter
+  budgets, else its revenue outlook. Score with `retro/generators/dsv/outcome_dsv.py` (it drops a 2009 dividend Yahoo lists and DSV never paid).
 <!-- DSV notes end -->
 <!-- FER notes start -->
   FER (Ferrovial, S.A., Madrid; Yahoo FER.MC, euros; CNMV, nif A81939209; in staging, first model 2015-02-26): 2008-01-04 to 2013-12-31, 314 weekly dates, all
