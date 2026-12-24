@@ -6,6 +6,7 @@ range, and require that no model dated before the fact's publication changes; re
     python3 retro/generators/rtx/controls_rtx.py --start 2009-11-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31     # 2010-2013
     python3 retro/generators/rtx/controls_rtx.py --start 2013-11-01 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31 [--part 0/2]
     python3 retro/generators/rtx/controls_rtx.py --start 2017-11-01 --end 2021-12-31 --from 2018-01-01 --to 2021-12-31 --part 0/4
+    python3 retro/generators/rtx/controls_rtx.py --start 2021-11-01 --end 2026-12-18 --from 2022-01-01 --to 2026-12-18 --part 0/4
 
 A print's control raises its revenues by a tenth (the rates re-derived, as the builder checks them), and another replaces its sentence on
 orders; full-year actuals and each vintage's last year raise EPS $0.01; each guide's EPS moves $0.10 and its revenue $1B; the dividend

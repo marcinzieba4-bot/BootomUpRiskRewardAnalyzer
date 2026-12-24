@@ -2370,6 +2370,11 @@
     "note": "a segment of the company formed on that day; first in the 8-K on the completed merger, EDGAR full-text search under CIK 101829"
    },
    {
+    "term": "powder metal matter",
+    "first_seen": "2023-09-11",
+    "note": "the inspection programme for Pratt & Whitney's geared turbofan engines; first in the 8-K of that day (accession 0000898822-23-000025), read under CIK 101829; the release of 2023-07-25 has 'powdered metal'"
+   },
+   {
     "term": "Bucyrus",
     "first_seen": "2010-01-28",
     "note": "the mining-equipment maker Caterpillar agreed to acquire on 2010-11-15 (completed 2011-07-08); first in a filing under Caterpillar's CIK in the transcript 8-K of its Q4 2009 call (accepted 2010-01-28 13:42 ET, during the session), EDGAR full-text search"

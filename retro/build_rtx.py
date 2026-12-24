@@ -3,7 +3,7 @@
 Build RTX retrospective models from the dated fact sheet (retro/facts/RTX.json).
 
 RTX is only the series key (Yahoo's symbol for the listing). To 2020-04-02 the company is United Technologies Corporation, NYSE: UTX, then
-Raytheon Technologies Corporation, NYSE: RTX, CIK 101829, and every model prints the name and symbol its vintage and listing records give. The frozen rules (retro method r2), the weekly
+Raytheon Technologies Corporation, NYSE: RTX, and from 2023-07-17 RTX Corporation, CIK 101829, and every model prints the name and symbol its vintage and listing records give. The frozen rules (retro method r2), the weekly
 dates and the market statistics are those of every series; the signals are the company's own (retro/templates/rtx_engine.py.tmpl). For
 each as-of date the builder
   1. selects only the history vintage, prints, guides and dividends whose 'published' date is <= AS_OF,
@@ -20,8 +20,8 @@ The method r2 inputs (decided before any RTX model was built or scored; retro/RE
   - no margin guide in numbers, so no guided step; the margin signal uses the latest quarter's pre-tax margin change;
   - dividend: the latest quarterly rate from the first filing that states it in numbers, else the vintage's.
 The kind is CYCLICAL on each 10-K's own word for the aerospace markets (the class label only). The live themes (OFFSHORE, then CLOUD
-from 2012-10-30, ECOMMERCE from 2015-01-01, STREAMING from 2015-08-04, ENERGY_TRANSITION from 2015-12-12, EV from 2020-01-01 and CRYPTO
-from 2020-10-21) are scoped to other businesses. The builder refuses events, a factor in Yahoo's series that no split or distribution record
+from 2012-10-30, ECOMMERCE from 2015-01-01, STREAMING from 2015-08-04, ENERGY_TRANSITION from 2015-12-12, EV from 2020-01-01, CRYPTO
+from 2020-10-21, GENAI from 2022-11-30 and GLP1 from 2023-08-08) are scoped to other businesses. The builder refuses events, a factor in Yahoo's series that no split or distribution record
 explains, and any other live theme until an encoding is decided, and every date from STOP on until the filings after it are encoded.
 
 Added for 2010-2013 (retro/README.md, "RTX 2010-2013"), each a field an earlier fact does not carry, so 2008-2009 rebuild unchanged:
@@ -54,12 +54,17 @@ Added for 2018-2021 (retro/README.md, "RTX 2018-2021"):
     shares stay (the NKE FY2018 and XOM FY2020 encoding);
   - 'adj_only' on a guide: an adjusted EPS range that also leaves out recurring amortization is text, no EPS figure (the SYK and DHR rule).
 
+Added for 2022-2026 (retro/README.md, "RTX 2022-2026"); no earlier model changes:
+  - a second 'company_names' record: the name in force on the date, whichever name the vintage's own document carries;
+  - GENAI and GLP1 have a reading in each vintage in use while they are live;
+  - once the ten years hold no scaled year (from the Q4 2024 release for sales, the Q4 2025 release for EPS), the sentence on the scaling leaves.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. A Q4 print's twelve months extend the history from its release until the 10-K; a year that would make
 eleven drops the first.
 
 Usage
-  python3 retro/build_rtx.py --weekly 2008-01-01 2021-12-31
+  python3 retro/build_rtx.py --weekly 2008-01-01 2026-12-18
   python3 retro/build_rtx.py 2008-01-24
   python3 retro/build_rtx.py --gate-md            # writes GATE.md: the dates refused
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RTX/<AS_OF> --no-index
@@ -94,7 +99,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "more_quotes", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "note"}
 GUIDE_OPTIONAL = {"adj_only"}      # (RTX 2018-2021) an adjusted range on a definition that leaves out recurring amortization: text only
 YAHOO_FACTORS = {"1999-05-18": 2.0, "2005-06-13": 2.0, "2020-04-03": 1.6954}   # every factor from 1998 on, the last as retro_tool.py restates it; a new one is refused
-STOP = "2022-01-25"     # the Q4 2021 release, the first filing after the range that is not encoded: no date from it on is built
+STOP = "2026-12-21"     # the filings are read to the week of 2026-12-18: no date from the Monday after it on is built
 
 
 def fiscal_year(day):
@@ -215,7 +220,7 @@ def segment_engine(engine, name, reported, since=None, gone=False, short="United
     if since:              # (RTX 2018-2021) Carrier again the segment's name (since: the first print that uses it)
         own = "# The house engine with United Technologies' own signals (revenues of Carrier and of Pratt &\n# Whitney, its two largest segments, total revenues,"
         if gone:
-            sub(own, f"# The house engine with {short}' own signals (revenues of Carrier, not reported since its\n"
+            sub(own, f"# The house engine with {short}{chr(39) if short.endswith('s') else chr(39) + 's'} own signals (revenues of Carrier, not reported since its\n"
                      "# distribution on 2020-04-03, and of Pratt & Whitney, total revenues,")
             sub('"Housing and construction demand falls"', '"Distributed 2020-04-03: not reported"')
             sub('"Construction and aerospace turn together"', '"Airline and defense demand turn together"')
@@ -252,7 +257,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
     if as_of >= STOP:
-        sys.exit(f"{as_of}: a filing of {STOP} is not in the fact sheet; encode the later filings first")
+        sys.exit(f"{as_of}: the fact sheet holds the filings before {STOP}; encode the later ones first")
     chart = retro_tool.chart(SYMBOL)
     off = chart["meta"]["gmtoffset"]
     yahoo = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
@@ -297,7 +302,7 @@ def build(as_of, facts, raw, spx, engine, out):
     h = {**h, "extended": ""}
     kv, ratio, own = None, None, {}
     if dists:                                          # the years without the distributed businesses, earlier ones scaled (one basis)
-        assert h["basis"] == dists[0]["basis_after"] and h["company"] == names[-1]["company"], (as_of, "a vintage on the other basis")
+        assert h["basis"] == dists[0]["basis_after"] and h["company"] in [x["company"] for x in names], (as_of, "a vintage on the other basis")
         kv = [v for v in vintages if v.get("basis") != dists[0]["basis_after"]][-1]
         own = {int(y): e for y, e in h["eps_normalized"].items()}      # as published on the share's own basis
         h, ratio = without_spun(h, kv)
@@ -442,7 +447,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: every live theme is scoped to other businesses ──
     live = sorted((t["live_from"], k) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
     assert [k for _, k in live] == known[:len(live)], (as_of, "a live theme needs its scope reading for this company first", live)
     stage, watch, factors = "none", [], []
     field = "aerospace or defense" if names else "building systems or aerospace"      # (RTX 2018-2021) after the distributions and the merger
@@ -457,7 +462,8 @@ def build(as_of, facts, raw, spx, engine, out):
     scopes += "".join(f"; {k} to {t}; {h['theme_readings'][k]}" for k, t in (
         ("ECOMMERCE", "physical retail, malls, grocery and the distribution of consumer goods"), ("STREAMING", "television networks and pay-TV"),
         ("ENERGY_TRANSITION", "oil, gas and coal reserves and refining"),
-        ("EV", "combustion powertrains, auto parts and fuel retail"), ("CRYPTO", "payments networks, banks, exchanges and remittance")) if k in [x for _, x in live])
+        ("EV", "combustion powertrains, auto parts and fuel retail"), ("CRYPTO", "payments networks, banks, exchanges and remittance"),
+        ("GENAI", "software seats, IT services, professional information, search and education content"), ("GLP1", "snacks, beverages and sleep-apnea, diabetes and heart devices")) if k in [x for _, x in live])
     why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for {field} on this date ({scopes}), so the "
            "watch list is empty")
     kind = h["kind"]
@@ -473,7 +479,7 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = (f"(day of the {same_day[-1]['quarter']} print, public before the open)" if "before the open" in rt else
                f"(day after the {same_day[-1]['quarter']} print, released after the close)")
 
-    company = h["company"]
+    company = names[-1]["company"] if names else h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [public[i - 1]["source"]]
            + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]]
            + ([latest["shares_from"]["source"]] if latest.get("shares_from") else []) + [x["source"] for x in dists] + [x["source"] for x in names]
@@ -499,14 +505,14 @@ def build(as_of, facts, raw, spx, engine, out):
     LATEST = {k: latest.get(k) for k in latest_keys}
     shares_q = latest["quarter"] if not latest.get("shares_from") else f'{latest["shares_from"]["quarter"]}: the {latest["quarter"]} release prints no count'
     engine = segment_engine(engine, latest.get("carrier_name", "Carrier"), max(eps_hist), (latest["fy"], latest["q"]) >= (2018, 4), "carrier_gone" in latest,
-                            "Raytheon Technologies" if names else "United Technologies")
+                            {"RTX Corporation": "RTX"}.get(company, "Raytheon Technologies") if names else "United Technologies")
     basis_facts = ""
     if dists:
         (ye, ke), (yr0, kr) = ratio["eps_normalized"], ratio["revenue_usd_b"]
-        h["normalization"] += (f"; FY{ye % 100:02d} is the first year on this basis in the history, so earlier years are the {kv['doc']}'s with Carrier and Otis times {ke:.4f}, "
+        h["normalization"] += "" if min(eps_hist) >= ye else (f"; FY{ye % 100:02d} is the first year on this basis in the history, so earlier years are the {kv['doc']}'s with Carrier and Otis times {ke:.4f}, "
                                f"the two bases' ratio in FY{ye % 100:02d}: each year's change is one inside a single basis"
                                + "".join(f" (FY{y % 100:02d} among them, which passes the one-off test on the accounts with them)" for y in sorted(excluded) if y in eps_hist))
-        h["revenue_note"] += f"; years before FY{yr0 % 100:02d} are the {kv['doc']}'s with Carrier and Otis times {kr:.4f}"
+        h["revenue_note"] += "" if min(rev) >= yr0 else f"; years before FY{yr0 % 100:02d} are the {kv['doc']}'s with Carrier and Otis times {kr:.4f}"
         by = {"with Carrier and Otis": k_eps, "without them": {y: own[y] for y in sorted(own) if y != cur_fy}}
         basis_facts = (f"EPS_BY_BASIS  = {by!r}   # as published; the P/E window reads the first for days before {since} (FY{max(k_eps) % 100:02d}'s for 2020, which has no "
                        "full year with them) and the second, with the current year's EPS, from then\n")
