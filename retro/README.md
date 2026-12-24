@@ -109821,7 +109821,8 @@ How far each call moves the classes (`sens_orcl.py`; no outcome consulted):
 10-K. `retro_tool run` passes on all 105 with no warning. Controls: 33, none changes an earlier date, 1 inert (the sentence of the superseded Q1 FY08 print). `leak_scan`: 0 hits, positive control 105 of 105.
 `forward_refs`: 0. `selftext`: 11 misses, all the source prefix "OC" or $6,937M, which the FY2001 10-K prints in thousands. Models of each vintage were read by eye.
 
-**Firewall:** run after this section and the build were committed, before any outcome; the result is added below once every cutoff has finished.
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). 0 files changed and 0 models hold planted text at all 13 cutoffs above: 2, 12, 25, 26, 37, 50, 63, 68, 77, 78, 89, 102 and 105
+models. Positive control: a print and a vintage planted on 2008-06-03 reach 2008-06-06 and not 2008-05-30, and a print whose source is dated after AS_OF is refused.
 
 **Regression.** The shared files gain only ORCL's entries; no shared code changes.
 
