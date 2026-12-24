@@ -1,9 +1,9 @@
 # TXN retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the 522 TXN weekly dates from 2008-01-04 to 2017-12-29 (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
+Patterns seen in `outcome.json` for the 731 TXN weekly dates from 2008-01-04 to 2021-12-31 (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
 The dates of 2008-2009 were scored only after the point-in-time build (366a223721), its controls, sensitivities and firewall entries (ea3741c9e8) and the README section with the firewall result (1ca561a970) were committed and pushed; the outcomes were
-computed on 2026-12-24. Those of 2010-2013 were scored on the same day, after their build (a0d1ec8451), sensitivities and firewall entries (6ce93a096e) and README section with the firewall result (05e91dba0e) were pushed. Those of 2014-2017 followed, after their build (549b7f3497), sensitivities (b32eb2f3b4) and README section with the firewall result (b3a8a450c5) were pushed. Every date has its 6-month, 1-, 2- and 3-year horizons. Total returns include dividends. The 15%/yr hurdle is +32.2% over two years and +52.1% over three. "Call held" is `call_check_2y`: CHEAP should clear the hurdle
-or beat the benchmark (SPY). Medians of an even count take the upper middle value. The tables come from `python3 retro/generators/txn/findings_tables.py 2008,2009,2010,2011,2012,2013,2014,2015,2016,2017`.
+computed on 2026-12-24. Those of 2010-2013 were scored on the same day, after their build (a0d1ec8451), sensitivities and firewall entries (6ce93a096e) and README section with the firewall result (05e91dba0e) were pushed. Those of 2014-2017 followed, after their build (549b7f3497), sensitivities (b32eb2f3b4) and README section with the firewall result (b3a8a450c5) were pushed. Those of 2018-2021 followed on the same day, after their build (398be34e3d), sensitivities and controls (7be0ee935e) and README section with the firewall result (e4d38ac97e) were pushed. Every date has its 6-month, 1-, 2- and 3-year horizons. Total returns include dividends. The 15%/yr hurdle is +32.2% over two years and +52.1% over three. "Call held" is `call_check_2y`: CHEAP should clear the hurdle
+or beat the benchmark (SPY). Medians of an even count take the upper middle value. The tables come from `python3 retro/generators/txn/findings_tables.py 2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021`.
 
 ## 2008 (52 dates)
 
@@ -226,3 +226,93 @@ or beat the benchmark (SPY). Medians of an even count take the upper middle valu
 - Entries overlap, in a rising market: 208 dates hold a handful of independent observations.
 - Hypotheses to test on other tickers and periods, not to adopt: (1) when gross and operating margins rise for several quarters while revenue stands still, scenarios built on revenue growth understate EPS; (2) a class that never changes over years should be read by the order of its P/E or EPP gap;
   (3) for a cyclical company a weak outlook at a middling multiple is a better entry than a strong one at a high multiple.
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-12-28) | 52 | +23.8% | -9.4% to +87.5% | 20 | 40 | +12.4% | 11 |
+| FY17E $3.48 (2018-01-05 to 2018-01-19) | 3 | +20.5% | +17.7% to +22.5% | 0 | 1 | +3.5% | 2 |
+| FY18E $3.61 (2018-01-25 to 2018-12-28) | 49 | +24.3% | -9.4% to +87.5% | 20 | 39 | +13.7% | 9 |
+| latest print Q3 FY17 (2018-01-05 to 2018-01-19) | 3 | +20.5% | +17.7% to +22.5% | 0 | 1 | +3.5% | 2 |
+| latest print Q4 FY17 (2018-01-25 to 2018-04-20) | 13 | +15.7% | -9.4% to +34.2% | 2 | 9 | +14.2% | 4 |
+| latest print Q1 FY18 (2018-04-26 to 2018-07-20) | 13 | +16.9% | +7.4% to +24.3% | 0 | 7 | +7.3% | 5 |
+| latest print Q2 FY18 (2018-07-26 to 2018-10-19) | 13 | +33.6% | +20.1% to +60.2% | 8 | 13 | +12.4% | 0 |
+| latest print Q3 FY18 (2018-10-25 to 2018-12-28) | 10 | +72.8% | +60.5% to +87.5% | 10 | 10 | +36.7% | 0 |
+
+- **RICH held on 11 of 52 dates,** all bought from January to June at 30 to 34 times earnings. Of the 26 entries of that half-year two cleared the hurdle, both in February.
+- **The end of the year was the failure:** the 10 entries from 2018-10-25 to 12-28, at $90-100, returned +60% to +88%, after an outlook of -4% to +4% and a chief executive's word that demand slowed "across most markets".
+- Within the year the P/E's own percentile and BASE growth rank the return best (-0.71 and -0.72, the lower the better). Over three years all 52 cleared the hurdle.
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2019-01-04 to 2019-12-27) | 25 | +62.5% | +49.0% to +82.1% | 25 | 24 | +39.1% | 0 |
+| class RICH, legacy tier WATCHLIST (2019-01-25 to 2019-11-22) | 26 | +72.4% | +58.5% to +89.1% | 26 | 26 | +36.3% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2019-02-01 to 2019-02-01) | 1 | +76.1% | +76.1% to +76.1% | 1 | 1 | +32.8% | 0 |
+| FY18E $3.61 (2019-01-04 to 2019-01-18) | 3 | +80.8% | +77.1% to +82.1% | 3 | 3 | +35.0% | 0 |
+| FY19E $5.59 (2019-01-25 to 2019-12-27) | 49 | +67.3% | +49.0% to +89.1% | 49 | 48 | +38.6% | 0 |
+| latest print Q3 FY18 (2019-01-04 to 2019-01-18) | 3 | +80.8% | +77.1% to +82.1% | 3 | 3 | +35.0% | 0 |
+| latest print Q4 FY18 (2019-01-25 to 2019-04-18) | 13 | +72.4% | +61.4% to +82.3% | 13 | 13 | +29.1% | 0 |
+| latest print Q1 FY19 (2019-04-25 to 2019-07-19) | 13 | +72.5% | +58.5% to +89.1% | 13 | 13 | +41.5% | 0 |
+| latest print Q2 FY19 (2019-07-25 to 2019-10-18) | 13 | +58.1% | +52.2% to +64.3% | 13 | 12 | +38.1% | 0 |
+| latest print Q3 FY19 (2019-10-24 to 2019-12-27) | 10 | +66.8% | +49.0% to +74.6% | 10 | 10 | +51.8% | 0 |
+
+- **RICH failed on all 51 dates and FAIR on its one:** every entry cleared the hurdle, and 51 of 52 beat SPY.
+- **The class was a verdict on the outlooks,** whose middles lay 8% to 14% below the year before from 2019-01-25 on; the multiple was 18 to 24, against a median of 19. The two years that followed ended in the rebound of 2021.
+- WATCHLIST did better than AVOID by 10 points (+72% against +63%), and the one FAIR date returned +76%, no better than its neighbours.
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-12-31) | 53 | +33.5% | +2.5% to +92.9% | 28 | 44 | +40.8% | 7 |
+| FY19E $5.59 (2020-01-03 to 2020-01-17) | 3 | +48.0% | +46.8% to +55.3% | 3 | 3 | +43.4% | 0 |
+| FY20E $5.24 (2020-01-24 to 2020-12-31) | 50 | +33.2% | +2.5% to +92.9% | 25 | 41 | +40.1% | 7 |
+| latest print Q3 FY19 (2020-01-03 to 2020-01-17) | 3 | +48.0% | +46.8% to +55.3% | 3 | 3 | +43.4% | 0 |
+| latest print Q4 FY19 (2020-01-24 to 2020-04-17) | 13 | +57.4% | +29.1% to +92.9% | 12 | 11 | +63.8% | 1 |
+| latest print Q1 FY20 (2020-04-23 to 2020-07-17) | 13 | +37.5% | +24.8% to +64.6% | 9 | 10 | +48.2% | 2 |
+| latest print Q2 FY20 (2020-07-23 to 2020-10-16) | 13 | +25.4% | +2.5% to +47.1% | 4 | 12 | +27.8% | 1 |
+| latest print Q3 FY20 (2020-10-22 to 2020-12-31) | 11 | +13.6% | +6.1% to +20.3% | 0 | 8 | +7.9% | 3 |
+
+- **RICH held on 7 of 53 dates.** Price, P/E and EPP gap rank the return at -0.93 to -0.95, the clearest year of the range: +90% to +93% from $98-100 in March and early April, +6% to +20% from $145-167 from 2020-10-22 on.
+- The outlook of April 2020 (BASE at -18% a year) stood for 13 dates that returned +25% to +65%.
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-12-31) | 52 | -4.3% | -20.9% to +12.6% | 0 | 6 | -9.9% | 46 |
+| FY20E $5.24 (2021-01-08 to 2021-01-22) | 3 | +7.5% | +5.3% to +11.1% | 0 | 2 | -1.1% | 1 |
+| FY21E $5.97 (2021-01-28 to 2021-12-31) | 49 | -4.6% | -20.9% to +12.6% | 0 | 4 | -10.1% | 45 |
+| latest print Q3 FY20 (2021-01-08 to 2021-01-22) | 3 | +7.5% | +5.3% to +11.1% | 0 | 2 | -1.1% | 1 |
+| latest print Q4 FY20 (2021-01-28 to 2021-04-23) | 13 | +3.4% | -4.2% to +12.6% | 0 | 4 | -4.9% | 9 |
+| latest print Q1 FY21 (2021-04-29 to 2021-07-16) | 12 | -3.0% | -6.7% to +2.2% | 0 | 0 | -9.5% | 12 |
+| latest print Q2 FY21 (2021-07-23 to 2021-10-22) | 14 | -7.8% | -20.9% to +3.1% | 0 | 0 | -10.1% | 14 |
+| latest print Q3 FY21 (2021-10-28 to 2021-12-31) | 10 | -14.7% | -18.7% to -4.3% | 0 | 0 | -10.5% | 10 |
+
+- **RICH held on 46 of 52 dates,** and no entry cleared the hurdle in two years or in three. 44 of the 52 prices two years on landed nearest BASE.
+- From 2021-01-28 the multiple was 28 to 34 times $5.97; on the last four quarters' EPS ($6.60 to $7.79 from April) it was 24 to 29.
+- BASE at +21% to +35% a year, from outlooks measured against the pandemic quarters, did not hide the price: the EPP gap ranks the return at -0.73.
+
+## Across 2018-2021
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Call held |
+|---|---|---|---|---|---|---|
+| RICH | 208 | +29.1% | -20.9% to +92.9% | 99 | 140 | 64 |
+| FAIR | 1 | +76.1% | +76.1% to +76.1% | 1 | 1 | 0 |
+| P/E below 21 | 32 | +72.5% | +61.4% to +92.9% | 32 | 31 | 0 |
+| P/E 21 to 25 | 45 | +56.1% | +24.8% to +74.6% | 42 | 41 | 2 |
+| P/E 25 to 28 | 30 | +44.5% | +15.7% to +87.5% | 18 | 28 | 2 |
+| P/E 28 to 31 | 45 | +11.4% | -9.4% to +59.8% | 7 | 28 | 17 |
+| P/E 31 or more | 57 | -2.2% | -20.9% to +33.6% | 1 | 13 | 43 |
+
+- **One class on 208 of 209 dates: RICH was wrong on 144, right on 64,** and right almost only where the multiple was highest: 60 of the 64 stood at 28 times earnings or more, and 46 are from 2021.
+- **The order inside RICH was good again:** over the four years the P/E and the EPP gap rank the return at -0.87 (2014-2017: -0.68 and -0.59). Below 21 times earnings all 32 entries cleared the hurdle; at 31 times or more one of 57 did.
+- **BASE growth ranks it at -0.75, the wrong way round:** 77 of the 91 entries with a falling outlook cleared the hurdle, 23 of 79 with BASE from 0% to 15%, and none of 39 at 15% or more.
+- **The tax charge in 2017's EPS made no difference:** at $4.36 the class is the same on every date but one.
+- **A shorter window** would have moved up to 52 dates to FAIR or CHEAP; which of them would have paid was not scored.
+- Entries overlap, and one rise and one standstill explain most of the table: 209 dates hold a handful of independent observations.
+- Hypotheses to test on other tickers and periods, not to adopt: (1) for a cyclical company with high margins, a negative outlook at the median multiple of its own ten years is an entry, not a warning; (2) growth measured against a quarter hit by a shock should not raise BASE;
+  (3) where the class never changes, the P/E against its own history carries the information.
