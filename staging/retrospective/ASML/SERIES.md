@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $662.00 | ASML Holding N.V., Q3 2021 results | 2.55 | -1.45 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.8% | +1.9pp | -8.5% | ✗ |
 | 2021-12-24 | $702.90 | ASML Holding N.V., Q3 2021 results | 2.55 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.0% | -4.4pp | -13.4% | ✓ |
 | 2021-12-31 | $706.70 | ASML Holding N.V., Q3 2021 results | 2.55 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.8% | -4.6pp | -13.5% | ✓ |
+| 2022-01-07 | $664.90 | ASML Holding N.V., Q3 2021 results | 2.55 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.2% | -4.4pp | -7.7% | ✓ |
+| 2022-01-14 | $642.20 | ASML Holding N.V., Q3 2021 results | 2.55 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.0% | -2.3pp | -4.3% | ✓ |
+| 2022-01-20 | $640.00 | ASML Holding N.V., Q4 and full-year 2021 results | 2.35 | -1.17 | 35.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.2% | -1.7pp | -3.8% | ✓ |
+| 2022-01-28 | $566.10 | ASML Holding N.V., Q4 and full-year 2021 results | 2.35 | -0.89 | 3.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.0% | +29.8pp | +9.3% | ✗ |
+| 2022-02-04 | $564.20 | ASML Holding N.V., Q4 and full-year 2021 results | 2.35 | -0.88 | 3.63x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.3% | +34.3pp | +10.3% | ✗ |
+| 2022-02-11 | $569.50 | ASML Holding N.V., Q4 and full-year 2021 results | 2.35 | -0.89 | 3.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +56.3% | +39.5pp | +10.1% | ✗ |
+| 2022-02-18 | $570.40 | ASML Holding N.V., Q4 and full-year 2021 results | 2.35 | -0.89 | 3.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +55.8% | +37.7pp | +10.7% | ✗ |
+| 2022-02-25 | $589.10 | ASML Holding N.V., Q4 and full-year 2021 results | 2.35 | -0.94 | 5.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +49.2% | +30.2pp | +8.1% | ✗ |
+| 2022-03-04 | $533.60 | ASML Holding N.V., Q4 and full-year 2021 results | 2.35 | -0.79 | 2.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +73.7% | +52.2pp | +20.6% | ✗ |
+| 2022-03-11 | $542.80 | ASML Holding N.V., Q4 and full-year 2021 results | 2.35 | -0.81 | 2.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +65.5% | +40.7pp | +19.8% | ✗ |
+| 2022-03-18 | $609.90 | ASML Holding N.V., Q4 and full-year 2021 results | 2.35 | -1.08 | 7.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.0% | +26.7pp | +7.6% | ✗ |
+| 2022-03-25 | $620.20 | ASML Holding N.V., Q4 and full-year 2021 results | 2.35 | -1.10 | 9.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +49.4% | +31.7pp | +6.7% | ✗ |
+| 2022-04-01 | $606.70 | ASML Holding N.V., Q4 and full-year 2021 results | 2.35 | -1.07 | 6.63x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +49.3% | +31.1pp | +9.7% | ✗ |
+| 2022-04-08 | $569.30 | ASML Holding N.V., Q4 and full-year 2021 results | 2.35 | -0.88 | 3.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +62.9% | +44.1pp | +17.9% | ✗ |
+| 2022-04-14 | $558.70 | ASML Holding N.V., Q4 and full-year 2021 results | 2.35 | -0.85 | 3.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +64.9% | +45.2pp | +21.0% | ✗ |
+| 2022-04-21 | $584.00 | ASML Holding N.V., Q1 2022 results | 1.85 | -0.79 | 1.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.0% | +26.9pp | +16.7% | ✗ |
+| 2022-04-29 | $548.00 | ASML Holding N.V., Q1 2022 results | 1.85 | -0.58 | 1.38x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +57.5% | +30.5pp | +25.4% | ✗ |
+| 2022-05-06 | $524.40 | ASML Holding N.V., Q1 2022 results | 1.85 | -0.45 | 1.14x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +63.7% | +34.9pp | +31.8% | ✗ |
+| 2022-05-13 | $525.20 | ASML Holding N.V., Q1 2022 results | 1.85 | -0.45 | 1.14x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +64.7% | +31.7pp | +32.6% | ✗ |
+| 2022-05-20 | $500.70 | ASML Holding N.V., Q1 2022 results | 1.85 | -0.29 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +75.1% | +35.6pp | +40.0% | ✗ |
+| 2022-05-27 | $541.30 | ASML Holding N.V., Q1 2022 results | 1.85 | -0.53 | 1.27x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +65.3% | +34.6pp | +30.3% | ✗ |
+| 2022-06-03 | $525.50 | ASML Holding N.V., Q1 2022 results | 1.85 | -0.44 | 1.12x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +69.8% | +38.0pp | +35.0% | ✗ |
+| 2022-06-10 | $495.10 | ASML Holding N.V., Q1 2022 results | 1.85 | -0.24 | 0.87x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +97.0% | +56.2pp | +44.4% | ✗ |
+| 2022-06-17 | $449.15 | ASML Holding N.V., Q1 2022 results | 1.85 | +0.05 | 0.61x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +118.5% | +65.8pp | +60.4% | ✗ |
+| 2022-06-24 | $484.85 | ASML Holding N.V., Q1 2022 results | 1.85 | -0.15 | 0.80x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +98.1% | +55.5pp | +49.9% | ✗ |
+| 2022-07-01 | $431.25 | ASML Holding N.V., Q1 2022 results | 1.85 | +0.16 | 0.52x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +124.0% | +77.5pp | +69.9% | ✗ |
+| 2022-07-08 | $446.15 | ASML Holding N.V., Q1 2022 results | 1.85 | +0.07 | 0.59x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +126.3% | +80.0pp | +65.7% | ✗ |
+| 2022-07-15 | $465.40 | ASML Holding N.V., Q1 2022 results | 1.85 | -0.03 | 0.68x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +115.1% | +65.8pp | +60.2% | ✗ |
+| 2022-07-21 | $527.00 | ASML Holding N.V., Q2 2022 results | 2.20 | -0.80 | 1.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +59.7% | +18.6pp | +42.3% | ✗ |
+| 2022-07-29 | $555.40 | ASML Holding N.V., Q2 2022 results | 2.20 | -0.91 | 2.52x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.6% | +12.1pp | +35.7% | ✗ |
+| 2022-08-05 | $559.40 | ASML Holding N.V., Q2 2022 results | 2.20 | -0.92 | 2.58x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.5% | +7.1pp | +35.3% | ✗ |
+| 2022-08-12 | $553.20 | ASML Holding N.V., Q2 2022 results | 2.20 | -0.89 | 2.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.0% | +16.0pp | +37.5% | ✗ |
+| 2022-08-19 | $545.10 | ASML Holding N.V., Q2 2022 results | 2.20 | -0.86 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.4% | +18.6pp | +40.3% | ✗ |
+| 2022-08-26 | $521.40 | ASML Holding N.V., Q2 2022 results | 2.20 | -0.75 | 1.67x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +55.2% | +13.5pp | +47.5% | ✗ |
+| 2022-09-02 | $484.15 | ASML Holding N.V., Q2 2022 results | 2.20 | -0.55 | 1.15x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +71.6% | +24.5pp | +59.6% | ✗ |
+| 2022-09-09 | $497.90 | ASML Holding N.V., Q2 2022 results | 2.20 | -0.62 | 1.31x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.3% | +0.6pp | +55.7% | ✗ |
+| 2022-09-16 | $465.00 | ASML Holding N.V., Q2 2022 results | 2.20 | -0.46 | 0.95x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +57.4% | +8.4pp | +67.2% | ✓ |
+| 2022-09-23 | $442.15 | ASML Holding N.V., Q2 2022 results | 2.20 | -0.34 | 0.77x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +65.2% | +6.7pp | +76.6% | ✓ |
+| 2022-09-30 | $433.60 | ASML Holding N.V., Q2 2022 results | 2.20 | -0.30 | 0.71x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +74.7% | +10.3pp | +81.0% | ✓ |
+| 2022-10-07 | $447.25 | ASML Holding N.V., Q2 2022 results | 2.20 | -0.37 | 0.80x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +69.8% | +9.6pp | +76.3% | ✓ |
+| 2022-10-14 | $397.45 | ASML Holding N.V., Q2 2022 results | 2.20 | +0.01 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +102.3% | +35.1pp | +99.4% | ✓ |
+| 2022-10-20 | $452.30 | ASML Holding N.V., Q3 2022 results | 1.85 | +0.03 | 0.62x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +49.6% | -14.1pp | +75.7% | ✓ |
+| 2022-10-28 | $480.40 | ASML Holding N.V., Q3 2022 results | 1.85 | -0.13 | 0.77x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.0% | -13.8pp | +65.8% | ✓ |
+| 2022-11-04 | $464.40 | ASML Holding N.V., Q3 2022 results | 1.85 | -0.03 | 0.67x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +35.7% | -19.3pp | +71.7% | ✗ |
+| 2022-11-11 | $551.50 | ASML Holding N.V., Q3 2022 results | 1.85 | -0.58 | 1.30x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +16.0% | -37.7pp | +44.7% | ✓ |
+| 2022-11-18 | $571.40 | ASML Holding N.V., Q3 2022 results | 1.85 | -0.69 | 1.50x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +12.3% | -39.6pp | +39.7% | ✓ |
+| 2022-11-25 | $574.10 | ASML Holding N.V., Q3 2022 results | 1.85 | -0.69 | 1.52x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +15.7% | -36.2pp | +39.0% | ✓ |
+| 2022-12-02 | $574.70 | ASML Holding N.V., Q3 2022 results | 1.85 | -0.69 | 1.51x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +17.7% | -34.0pp | +39.0% | ✓ |
+| 2022-12-09 | $577.30 | ASML Holding N.V., Q3 2022 results | 1.85 | -0.70 | 1.52x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +19.0% | -38.2pp | +38.5% | ✓ |
+| 2022-12-16 | $540.50 | ASML Holding N.V., Q3 2022 results | 1.85 | -0.49 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +29.5% | -31.8pp | +47.9% | ✗ |
+| 2022-12-23 | $516.90 | ASML Holding N.V., Q3 2022 results | 1.85 | -0.35 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +34.6% | -24.2pp | +54.7% | ✗ |
+| 2022-12-30 | $503.80 | ASML Holding N.V., Q3 2022 results | 1.85 | -0.27 | 0.85x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +35.8% | -21.6pp | +58.7% | ✗ |
+| 2023-01-06 | $551.50 | ASML Holding N.V., Q3 2022 results | 1.85 | -0.53 | 1.18x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +37.8% | -19.1pp | +45.2% | ✗ |
+| 2023-01-13 | $604.70 | ASML Holding N.V., Q3 2022 results | 1.85 | -0.91 | 1.73x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +19.7% | -29.7pp | +32.6% | ✓ |
+| 2023-01-20 | $590.40 | ASML Holding N.V., Q3 2022 results | 1.85 | -0.72 | 1.52x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +28.8% | -25.7pp | +36.1% | ✓ |
+| 2023-01-26 | $619.10 | ASML Holding N.V., Q4 and full-year 2022 results | 1.85 | +0.25 | 0.31x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +15.2% | -38.4pp | +29.7% | ✗ |
+| 2023-02-03 | $639.50 | ASML Holding N.V., Q4 and full-year 2022 results | 1.85 | +0.23 | 0.33x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +12.9% | -35.4pp | +25.1% | ✗ |
+| 2023-02-10 | $611.70 | ASML Holding N.V., Q4 and full-year 2022 results | 1.85 | +0.27 | 0.29x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +19.2% | -32.4pp | +30.4% | ✗ |
+| 2023-02-17 | $610.30 | ASML Holding N.V., Q4 and full-year 2022 results | 1.85 | +0.27 | 0.29x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +21.3% | -31.8pp | +30.2% | ✗ |
+| 2023-02-24 | $579.00 | ASML Holding N.V., Q4 and full-year 2022 results | 1.85 | +0.42 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.4% | -28.8pp | +36.8% | ✗ |
+| 2023-03-03 | $589.40 | ASML Holding N.V., Q4 and full-year 2022 results | 1.85 | +0.41 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.2% | -28.6pp | +33.8% | ✗ |
+| 2023-03-10 | $577.60 | ASML Holding N.V., Q4 and full-year 2022 results | 1.85 | +0.43 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.8% | -36.0pp | +35.6% | ✗ |
+| 2023-03-17 | $596.10 | ASML Holding N.V., Q4 and full-year 2022 results | 1.85 | +0.30 | 0.26x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +13.0% | -35.5pp | +30.7% | ✗ |
+| 2023-03-24 | $598.70 | ASML Holding N.V., Q4 and full-year 2022 results | 1.85 | +0.30 | 0.26x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +14.7% | -33.8pp | +29.4% | ✗ |
+| 2023-03-31 | $625.20 | ASML Holding N.V., Q4 and full-year 2022 results | 1.85 | +0.26 | 0.30x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +2.0% | -37.1pp | +23.3% | ✗ |
+| 2023-04-06 | $607.00 | ASML Holding N.V., Q4 and full-year 2022 results | 1.85 | +0.29 | 0.27x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -5.0% | -31.9pp | +26.1% | ✗ |
+| 2023-04-14 | $606.50 | ASML Holding N.V., Q4 and full-year 2022 results | 1.85 | +0.29 | 0.27x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -0.7% | -34.8pp | +25.0% | ✗ |
+| 2023-04-20 | $573.40 | ASML Holding N.V., Q1 2023 results | 3.15 | +0.66 | 1.07x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +0.5% | -30.6pp | +31.4% | ✗ |
+| 2023-04-28 | $573.50 | ASML Holding N.V., Q1 2023 results | 3.15 | +0.66 | 1.06x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +4.1% | -31.7pp | +30.6% | ✗ |
+| 2023-05-05 | $585.60 | ASML Holding N.V., Q1 2023 results | 3.15 | +0.61 | 1.16x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +5.8% | -34.2pp | +27.2% | ✗ |
+| 2023-05-12 | $596.60 | ASML Holding N.V., Q1 2023 results | 3.15 | +0.55 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.9% | -31.1pp | +24.1% | ✗ |
+| 2023-05-19 | $643.40 | ASML Holding N.V., Q1 2023 results | 3.15 | +0.19 | 1.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +4.9% | -40.5pp | +14.6% | ✓ |
+| 2023-05-26 | $682.10 | ASML Holding N.V., Q1 2023 results | 3.15 | +0.05 | 2.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.3% | -43.5pp | +7.5% | ✓ |
+| 2023-06-02 | $674.60 | ASML Holding N.V., Q1 2023 results | 3.15 | +0.07 | 2.52x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.4% | -44.1pp | +8.0% | ✓ |
+| 2023-06-09 | $666.60 | ASML Holding N.V., Q1 2023 results | 3.15 | +0.11 | 2.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.9% | -38.8pp | +8.5% | ✓ |
+| 2023-06-16 | $659.80 | ASML Holding N.V., Q1 2023 results | 3.15 | +0.14 | 2.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.5% | -36.5pp | +8.8% | ✓ |
+| 2023-06-23 | $640.80 | ASML Holding N.V., Q1 2023 results | 3.15 | +0.23 | 1.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +6.3% | -35.5pp | +11.1% | ✓ |
+| 2023-06-30 | $663.00 | ASML Holding N.V., Q1 2023 results | 3.15 | +0.13 | 2.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.1% | -38.5pp | +6.6% | ✓ |
+| 2023-07-07 | $640.40 | ASML Holding N.V., Q1 2023 results | 3.15 | +0.23 | 1.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +6.8% | -37.9pp | +9.4% | ✓ |
+| 2023-07-14 | $684.90 | ASML Holding N.V., Q1 2023 results | 3.15 | +0.06 | 2.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.2% | -40.0pp | +1.4% | ✓ |
+| 2023-07-20 | $620.10 | ASML Holding N.V., Q2 2023 results | 2.20 | -0.68 | 1.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +4.2% | -37.7pp | +11.2% | ✓ |
+| 2023-07-28 | $653.00 | ASML Holding N.V., Q2 2023 results | 2.20 | -0.90 | 2.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.6% | -44.1pp | +4.9% | ✓ |
+| 2023-08-04 | $621.10 | ASML Holding N.V., Q2 2023 results | 2.20 | -0.68 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -1.0% | -45.4pp | +9.7% | ✓ |
+| 2023-08-11 | $605.70 | ASML Holding N.V., Q2 2023 results | 2.20 | -0.60 | 1.55x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +5.6% | -40.2pp | +11.9% | ✓ |
+| 2023-08-18 | $598.20 | ASML Holding N.V., Q2 2023 results | 2.20 | -0.56 | 1.45x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +8.9% | -41.7pp | +12.8% | ✓ |
+| 2023-08-25 | $594.20 | ASML Holding N.V., Q2 2023 results | 2.20 | -0.53 | 1.38x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +11.0% | -38.2pp | +12.9% | ✓ |
+| 2023-09-01 | $611.70 | ASML Holding N.V., Q2 2023 results | 2.20 | -0.62 | 1.60x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +6.1% | -40.0pp | +9.2% | ✓ |
+| 2023-09-08 | $586.70 | ASML Holding N.V., Q2 2023 results | 2.20 | -0.48 | 1.28x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +17.5% | -31.3pp | +13.5% | ✗ |
+| 2023-09-15 | $561.80 | ASML Holding N.V., Q2 2023 results | 2.20 | -0.36 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +32.1% | -19.8pp | +18.5% | ✗ |
+| 2023-09-22 | $555.20 | ASML Holding N.V., Q2 2023 results | 2.20 | -0.33 | 0.96x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +48.3% | -9.9pp | +20.1% | ✓ |
+| 2023-09-29 | $559.10 | ASML Holding N.V., Q2 2023 results | 2.20 | -0.34 | 0.99x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +49.9% | -8.7pp | +19.5% | ✓ |
+| 2023-10-06 | $561.20 | ASML Holding N.V., Q2 2023 results | 2.20 | -0.35 | 0.99x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +62.1% | +2.5pp | +19.4% | ✓ |
+| 2023-10-13 | $573.60 | ASML Holding N.V., Q2 2023 results | 2.20 | -0.40 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +49.3% | -7.6pp | +17.2% | ✓ |
+| 2023-10-19 | $562.50 | ASML Holding N.V., Q3 2023 results | 1.85 | -0.94 | 1.00x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +57.9% | -1.2pp | +20.0% | ✗ |
+| 2023-10-27 | $560.20 | ASML Holding N.V., Q3 2023 results | 1.85 | -0.93 | 0.97x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +64.4% | -6.0pp | +21.4% | ✗ |
+| 2023-11-03 | $597.70 | ASML Holding N.V., Q3 2023 results | 1.85 | -1.09 | 1.34x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +57.2% | -3.3pp | +14.7% | ✗ |
+| 2023-11-10 | $608.00 | ASML Holding N.V., Q3 2023 results | 1.85 | -1.13 | 1.45x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.9% | -10.0pp | +13.7% | ✗ |
+| 2023-11-17 | $628.70 | ASML Holding N.V., Q3 2023 results | 1.85 | -1.32 | 1.74x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.4% | -9.4pp | +10.7% | ✗ |
+| 2023-11-24 | $632.30 | ASML Holding N.V., Q3 2023 results | 1.85 | -1.33 | 1.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.8% | -12.2pp | +10.8% | ✗ |
+| 2023-12-01 | $637.50 | ASML Holding N.V., Q3 2023 results | 1.85 | -1.34 | 1.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.4% | -3.9pp | +10.7% | ✗ |
+| 2023-12-08 | $649.60 | ASML Holding N.V., Q3 2023 results | 1.85 | -1.38 | 2.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +50.2% | -1.4pp | +9.5% | ✗ |
+| 2023-12-15 | $694.70 | ASML Holding N.V., Q3 2023 results | 1.85 | -1.51 | 3.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.9% | -11.8pp | +3.1% | ✗ |
+| 2023-12-22 | $683.60 | ASML Holding N.V., Q3 2023 results | 1.85 | -1.48 | 2.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.9% | -14.7pp | +5.3% | ✗ |
+| 2023-12-29 | $681.70 | ASML Holding N.V., Q3 2023 results | 1.85 | -1.47 | 2.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.9% | -12.8pp | +6.0% | ✗ |
+| 2024-01-05 | $644.20 | ASML Holding N.V., Q3 2023 results | 1.85 | -1.35 | 1.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +65.5% | +15.4pp | +12.9% | ✗ |
+| 2024-01-12 | $649.30 | ASML Holding N.V., Q3 2023 results | 1.85 | -1.36 | 1.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +69.3% | +20.4pp | +13.0% | ✗ |
+| 2024-01-19 | $686.30 | ASML Holding N.V., Q3 2023 results | 1.85 | -1.48 | 2.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +65.1% | +18.8pp | +8.0% | ✗ |
+| 2024-01-25 | $811.80 | ASML Holding N.V., Q4 and full-year 2023 results | 1.85 | -1.26 | 1.38x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +46.7% | +2.5pp | -7.8% | ✗ |
+| 2024-02-02 | $818.80 | ASML Holding N.V., Q4 and full-year 2023 results | 1.85 | -1.28 | 1.43x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +51.1% | +7.6pp | -7.1% | ✗ |
+| 2024-02-09 | $876.10 | ASML Holding N.V., Q4 and full-year 2023 results | 1.85 | -1.50 | 2.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.0% | -2.3pp | -12.2% | ✗ |
+| 2024-02-16 | $874.60 | ASML Holding N.V., Q4 and full-year 2023 results | 1.85 | -1.39 | 2.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.1% | -1.2pp | -11.0% | ✗ |
+| 2024-02-23 | $865.00 | ASML Holding N.V., Q4 and full-year 2023 results | 1.85 | -1.37 | 1.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.9% | +8.7pp | -8.8% | ✗ |
+| 2024-03-01 | $894.00 | ASML Holding N.V., Q4 and full-year 2023 results | 1.85 | -1.52 | 2.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.4% | +2.9pp | -10.7% | ✗ |
+| 2024-03-08 | $923.40 | ASML Holding N.V., Q4 and full-year 2023 results | 1.85 | -1.57 | 2.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.6% | -8.6pp | -12.5% | ✓ |
+| 2024-03-15 | $857.70 | ASML Holding N.V., Q4 and full-year 2023 results | 1.85 | -1.33 | 1.64x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.0% | +6.6pp | -4.6% | ✗ |
+| 2024-03-22 | $906.10 | ASML Holding N.V., Q4 and full-year 2023 results | 1.85 | -1.53 | 2.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.9% | -1.3pp | -8.6% | ✓ |
+| 2024-03-28 | $892.20 | ASML Holding N.V., Q4 and full-year 2023 results | 1.85 | -1.49 | 2.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.9% | +5.9pp | -6.0% | ✗ |
+| 2024-04-05 | $905.70 | ASML Holding N.V., Q4 and full-year 2023 results | 1.85 | -1.52 | 2.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.6% | +0.3pp | -6.3% | ✗ |
+| 2024-04-12 | $907.50 | ASML Holding N.V., Q4 and full-year 2023 results | 1.85 | -1.52 | 2.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.4% | +5.5pp | -5.3% | ✗ |
+| 2024-04-18 | $840.30 | ASML Holding N.V., Q1 2024 results | 1.85 | -1.23 | 1.38x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +49.6% | +4.5pp | +3.8% | ✗ |
+| 2024-04-26 | $858.80 | ASML Holding N.V., Q1 2024 results | 1.85 | -1.28 | 1.53x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.1% | +3.8pp | +2.9% | ✗ |
+| 2024-05-03 | $835.90 | ASML Holding N.V., Q1 2024 results | 1.85 | -1.21 | 1.32x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.9% | +4.1pp | +6.9% | ✗ |
+| 2024-05-10 | $864.50 | ASML Holding N.V., Q1 2024 results | 1.85 | -1.28 | 1.54x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.2% | +9.8pp | +4.8% | ✗ |
+| 2024-05-17 | $853.00 | ASML Holding N.V., Q1 2024 results | 1.85 | -1.25 | 1.42x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.8% | +12.4pp | +7.7% | ✗ |
+| 2024-05-24 | $880.50 | ASML Holding N.V., Q1 2024 results | 1.85 | -1.41 | 1.69x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +61.6% | +18.0pp | +5.8% | ✗ |
+| 2024-05-31 | $870.80 | ASML Holding N.V., Q1 2024 results | 1.85 | -1.28 | 1.56x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +60.6% | +14.4pp | +8.7% | ✗ |
+| 2024-06-07 | $958.90 | ASML Holding N.V., Q1 2024 results | 1.85 | -1.56 | 2.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +53.9% | +13.1pp | +0.3% | ✗ |
+| 2024-06-14 | $953.00 | ASML Holding N.V., Q1 2024 results | 1.85 | -1.55 | 2.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +72.5% | +33.1pp | +2.7% | ✗ |
+| 2024-06-21 | $963.40 | ASML Holding N.V., Q1 2024 results | 1.85 | -1.56 | 2.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +73.5% | +33.7pp | +3.6% | ✗ |
+| 2024-06-28 | $964.20 | ASML Holding N.V., Q1 2024 results | 1.85 | -1.56 | 2.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +65.1% | +28.5pp | +5.4% | ✗ |
+| 2024-07-05 | $993.00 | ASML Holding N.V., Q1 2024 results | 1.85 | -1.61 | 3.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +66.0% | +29.1pp | +4.3% | ✗ |
+| 2024-07-12 | $1002.20 | ASML Holding N.V., Q1 2024 results | 1.85 | -1.62 | 3.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +57.9% | +20.5pp | +5.0% | ✗ |
+| 2024-07-18 | $838.50 | ASML Holding N.V., Q2 2024 results | 1.85 | -1.07 | 1.22x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +85.0% | +47.8pp | +27.7% | ✗ |
+| 2024-07-26 | $820.50 | ASML Holding N.V., Q2 2024 results | 1.85 | -1.01 | 1.09x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +92.2% | +53.8pp | +32.8% | ✗ |
+| 2024-08-02 | $737.10 | ASML Holding N.V., Q2 2024 results | 1.85 | -0.77 | 0.65x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +96.5% | +53.6pp | +49.9% | ✗ |
+| 2024-08-09 | $784.00 | ASML Holding N.V., Q2 2024 results | 1.85 | -0.90 | 0.86x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +93.0% | +45.2pp | +43.1% | ✗ |
+| 2024-08-16 | $832.50 | ASML Holding N.V., Q2 2024 results | 1.85 | -1.04 | 1.15x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +91.5% | +48.7pp | +37.0% | ✗ |
+| 2024-08-23 | $818.80 | ASML Holding N.V., Q2 2024 results | 1.85 | -0.99 | 1.05x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +85.7% | +46.8pp | +41.4% | ✗ |
+| 2024-08-30 | $812.00 | ASML Holding N.V., Q2 2024 results | 1.85 | -0.97 | 1.01x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +85.8% | +46.7pp | +44.6% | ✗ |
+| 2024-09-06 | $681.00 | ASML Holding N.V., Q2 2024 results | 1.85 | -0.59 | 0.44x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +117.6% | +72.3pp | +74.8% | ✗ |
+| 2024-09-13 | $734.00 | ASML Holding N.V., Q2 2024 results | 1.85 | -0.74 | 0.63x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +103.4% | +64.8pp | +64.3% | ✗ |
+| 2024-09-20 | $716.70 | ASML Holding N.V., Q2 2024 results | 1.85 | -0.68 | 0.56x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +103.7% | +67.1pp | +70.1% | ✗ |
+| 2024-09-27 | $757.30 | ASML Holding N.V., Q2 2024 results | 1.85 | -0.81 | 0.72x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +102.9% | +65.4pp | +62.8% | ✗ |
+| 2024-10-04 | $757.50 | ASML Holding N.V., Q2 2024 results | 1.85 | -0.81 | 0.72x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +120.1% | +83.2pp | +64.7% | ✗ |
+| 2024-10-11 | $770.70 | ASML Holding N.V., Q2 2024 results | 1.85 | -0.85 | 0.77x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +109.7% | +72.8pp | +63.8% | ✗ |
+| 2024-10-16 | $633.90 | ASML Holding N.V., Q3 2024 results | 1.85 | +0.23 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +135.3% | +101.7pp | +100.9% | ✓ |
+| 2024-10-25 | $664.10 | ASML Holding N.V., Q3 2024 results | 1.85 | +0.11 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +114.0% | +80.2pp | +93.7% | ✓ |
+| 2024-11-01 | $627.10 | ASML Holding N.V., Q3 2024 results | 1.85 | +0.27 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +127.6% | +92.7pp | +106.8% | ✓ |
+| 2024-11-08 | $621.50 | ASML Holding N.V., Q3 2024 results | 1.85 | +0.29 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +108.9% | +83.5pp | +110.1% | ✓ |
+| 2024-11-15 | $635.00 | ASML Holding N.V., Q3 2024 results | 1.85 | +0.23 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +113.1% | +81.8pp | +107.1% | ✓ |
+| 2024-11-22 | $642.10 | ASML Holding N.V., Q3 2024 results | 1.85 | +0.21 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +84.2% | +65.9pp | +106.0% | ✓ |
+| 2024-11-29 | $658.40 | ASML Holding N.V., Q3 2024 results | 1.85 | +0.15 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +84.2% | +60.8pp | +101.8% | ✓ |
+| 2024-12-06 | $677.60 | ASML Holding N.V., Q3 2024 results | 1.85 | +0.06 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +84.4% | +62.2pp | +96.9% | ✓ |
+| 2024-12-13 | $687.70 | ASML Holding N.V., Q3 2024 results | 1.85 | +0.03 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +78.8% | +59.6pp | +94.8% | ✓ |
+| 2024-12-20 | $686.10 | ASML Holding N.V., Q3 2024 results | 1.85 | +0.03 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +94.9% | +69.3pp | +96.2% | ✓ |
+| 2024-12-27 | $684.90 | ASML Holding N.V., Q3 2024 results | 1.85 | +0.04 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | +97.2% | - |
+| 2025-01-03 | $688.00 | ASML Holding N.V., Q3 2024 results | 1.85 | +0.03 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | +97.3% | - |
+| 2025-01-10 | $725.30 | ASML Holding N.V., Q3 2024 results | 1.85 | -0.16 | 0.56x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +88.0% | - |
+| 2025-01-17 | $739.10 | ASML Holding N.V., Q3 2024 results | 1.85 | -0.23 | 0.61x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +85.2% | - |
+| 2025-01-24 | $700.70 | ASML Holding N.V., Q3 2024 results | 1.85 | -0.02 | 0.48x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | +96.0% | - |
+| 2025-01-30 | $706.70 | ASML Holding N.V., Q4 and full-year 2024 results | 2.15 | +0.61 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +94.8% | - |
+| 2025-02-07 | $703.00 | ASML Holding N.V., Q4 and full-year 2024 results | 2.15 | +0.63 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +96.5% | - |
+| 2025-02-14 | $732.20 | ASML Holding N.V., Q4 and full-year 2024 results | 2.15 | +0.55 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +89.2% | - |
+| 2025-02-21 | $710.10 | ASML Holding N.V., Q4 and full-year 2024 results | 2.15 | +0.61 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +95.7% | - |
+| 2025-02-28 | $678.60 | ASML Holding N.V., Q4 and full-year 2024 results | 2.15 | +0.68 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +105.2% | - |
+| 2025-03-07 | $666.00 | ASML Holding N.V., Q4 and full-year 2024 results | 2.15 | +0.71 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +109.9% | - |
+| 2025-03-14 | $655.70 | ASML Holding N.V., Q4 and full-year 2024 results | 2.15 | +0.74 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +114.0% | - |
+| 2025-03-21 | $660.70 | ASML Holding N.V., Q4 and full-year 2024 results | 2.15 | +0.72 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +113.3% | - |
+| 2025-03-28 | $625.60 | ASML Holding N.V., Q4 and full-year 2024 results | 2.15 | +0.81 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +126.2% | - |
+| 2025-04-04 | $564.10 | ASML Holding N.V., Q4 and full-year 2024 results | 2.15 | +1.11 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +151.9% | - |
+| 2025-04-11 | $577.30 | ASML Holding N.V., Q4 and full-year 2024 results | 2.15 | +1.06 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +146.9% | - |
+| 2025-04-17 | $564.20 | ASML Holding N.V., Q1 2025 results | 2.85 | +1.39 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +153.5% | - |
+| 2025-04-25 | $588.90 | ASML Holding N.V., Q1 2025 results | 2.85 | +1.28 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +143.8% | - |
+| 2025-05-02 | $608.90 | ASML Holding N.V., Q1 2025 results | 2.85 | +1.08 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +136.8% | - |
+| 2025-05-09 | $626.80 | ASML Holding N.V., Q1 2025 results | 2.85 | +0.99 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +130.8% | - |
+| 2025-05-16 | $668.40 | ASML Holding N.V., Q1 2025 results | 2.85 | +0.76 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +117.1% | - |
+| 2025-05-23 | $642.60 | ASML Holding N.V., Q1 2025 results | 2.85 | +0.91 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +126.5% | - |
+| 2025-05-30 | $653.90 | ASML Holding N.V., Q1 2025 results | 2.85 | +0.85 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +122.9% | - |
+| 2025-06-06 | $667.60 | ASML Holding N.V., Q1 2025 results | 2.85 | +0.77 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +118.3% | - |
+| 2025-06-13 | $664.60 | ASML Holding N.V., Q1 2025 results | 2.85 | +0.78 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +118.8% | - |
+| 2025-06-20 | $650.40 | ASML Holding N.V., Q1 2025 results | 2.85 | +0.88 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +122.5% | - |
+| 2025-06-27 | $682.50 | ASML Holding N.V., Q1 2025 results | 2.85 | +0.71 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +111.2% | - |
+| 2025-07-04 | $659.40 | ASML Holding N.V., Q1 2025 results | 2.85 | +0.83 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +117.4% | - |
+| 2025-07-11 | $683.90 | ASML Holding N.V., Q1 2025 results | 2.85 | +0.71 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +108.8% | - |
+| 2025-07-17 | $650.20 | ASML Holding N.V., Q2 2025 results | 2.50 | +0.08 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | +118.7% | - |
+| 2025-07-25 | $604.90 | ASML Holding N.V., Q2 2025 results | 2.50 | +0.25 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +134.0% | - |
+| 2025-08-01 | $595.00 | ASML Holding N.V., Q2 2025 results | 2.50 | +0.30 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +137.9% | - |
+| 2025-08-08 | $616.90 | ASML Holding N.V., Q2 2025 results | 2.50 | +0.20 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +129.0% | - |
+| 2025-08-15 | $636.70 | ASML Holding N.V., Q2 2025 results | 2.50 | +0.13 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | +120.6% | - |
+| 2025-08-22 | $646.20 | ASML Holding N.V., Q2 2025 results | 2.50 | +0.09 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | +116.2% | - |
+| 2025-08-29 | $636.60 | ASML Holding N.V., Q2 2025 results | 2.50 | +0.13 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | +118.6% | - |
+| 2025-09-05 | $660.20 | ASML Holding N.V., Q2 2025 results | 2.50 | +0.05 | 0.53x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +110.2% | - |
+| 2025-09-12 | $689.80 | ASML Holding N.V., Q2 2025 results | 2.50 | -0.05 | 0.64x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | - | - | +100.2% | - |
+| 2025-09-19 | $793.70 | ASML Holding N.V., Q2 2025 results | 2.50 | -0.39 | 1.25x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +73.7% | - |
+| 2025-09-26 | $812.80 | ASML Holding N.V., Q2 2025 results | 2.50 | -0.45 | 1.39x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +68.4% | - |
+| 2025-10-03 | $880.10 | ASML Holding N.V., Q2 2025 results | 2.50 | -0.64 | 2.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +53.3% | - |
+| 2025-10-10 | $813.90 | ASML Holding N.V., Q2 2025 results | 2.50 | -0.44 | 1.38x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +62.5% | - |
+| 2025-10-16 | $877.40 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.13 | 2.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +48.5% | - |
+| 2025-10-24 | $894.40 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.16 | 2.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +43.8% | - |
+| 2025-10-31 | $918.10 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.21 | 2.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +37.5% | - |
+| 2025-11-07 | $870.80 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.10 | 1.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +43.8% | - |
+| 2025-11-14 | $874.10 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.11 | 2.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +40.9% | - |
+| 2025-11-21 | $834.00 | ASML Holding N.V., Q3 2025 results | 2.00 | -0.99 | 1.52x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +47.2% | - |
+| 2025-11-28 | $903.40 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.17 | 2.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +36.9% | - |
+| 2025-12-05 | $951.60 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.36 | 3.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +30.3% | - |
+| 2025-12-12 | $925.30 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.31 | 2.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +36.1% | - |
+| 2025-12-19 | $901.60 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.15 | 2.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +40.9% | - |
+| 2025-12-24 | $899.00 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.15 | 2.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $986.30 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.31 | 4.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $1081.60 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.56 | 30.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $1167.20 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.69 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $1178.20 | ASML Holding N.V., Q3 2025 results | 2.00 | -1.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-29 | $1192.00 | ASML Holding N.V., Q4 and full-year 2025 results | 2.00 | -1.29 | 2.63x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $1193.80 | ASML Holding N.V., Q4 and full-year 2025 results | 2.00 | -1.29 | 2.61x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $1190.40 | ASML Holding N.V., Q4 and full-year 2025 results | 2.00 | -1.28 | 2.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $1255.60 | ASML Holding N.V., Q4 and full-year 2025 results | 2.00 | -1.38 | 3.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $1233.40 | ASML Holding N.V., Q4 and full-year 2025 results | 2.00 | -1.35 | 3.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $1147.00 | ASML Holding N.V., Q4 and full-year 2025 results | 2.00 | -1.19 | 1.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $1179.60 | ASML Holding N.V., Q4 and full-year 2025 results | 2.00 | -1.25 | 2.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $1128.20 | ASML Holding N.V., Q4 and full-year 2025 results | 2.00 | -1.13 | 1.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $1146.40 | ASML Holding N.V., Q4 and full-year 2025 results | 2.00 | -1.17 | 1.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $1161.00 | ASML Holding N.V., Q4 and full-year 2025 results | 2.00 | -1.19 | 2.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $1270.00 | ASML Holding N.V., Q4 and full-year 2025 results | 2.00 | -1.38 | 3.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-16 | $1222.60 | ASML Holding N.V., Q1 2026 results | 2.00 | -1.29 | 2.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $1249.60 | ASML Holding N.V., Q1 2026 results | 2.00 | -1.33 | 3.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-30 | $1222.40 | ASML Holding N.V., Q1 2026 results | 2.00 | -1.29 | 2.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $1319.40 | ASML Holding N.V., Q1 2026 results | 2.00 | -1.43 | 5.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $1306.60 | ASML Holding N.V., Q1 2026 results | 2.00 | -1.41 | 4.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $1409.00 | ASML Holding N.V., Q1 2026 results | 2.00 | -1.54 | 15.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $1384.80 | ASML Holding N.V., Q1 2026 results | 2.00 | -1.50 | 9.74x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $1462.20 | ASML Holding N.V., Q1 2026 results | 2.00 | -1.59 | 168.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $1629.60 | ASML Holding N.V., Q1 2026 results | 2.00 | -1.79 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-19 | $1657.80 | ASML Holding N.V., Q1 2026 results | 2.00 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $1578.20 | ASML Holding N.V., Q1 2026 results | 2.00 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-03 | $1634.40 | ASML Holding N.V., Q1 2026 results | 2.00 | -1.79 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $1569.00 | ASML Holding N.V., Q1 2026 results | 2.00 | -1.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-16 | $1598.40 | ASML Holding N.V., Q2 2026 results | 2.00 | -0.71 | 1.43x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-24 | $1563.00 | ASML Holding N.V., Q2 2026 results | 2.00 | -0.62 | 1.30x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-31 | $1434.20 | ASML Holding N.V., Q2 2026 results | 2.00 | -0.35 | 0.96x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-08-07 | $1499.00 | ASML Holding N.V., Q2 2026 results | 2.00 | -0.48 | 1.11x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-14 | $1579.60 | ASML Holding N.V., Q2 2026 results | 2.00 | -0.64 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-21 | $1506.00 | ASML Holding N.V., Q2 2026 results | 2.00 | -0.49 | 1.12x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-28 | $1494.40 | ASML Holding N.V., Q2 2026 results | 2.00 | -0.46 | 1.09x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-09-04 | $1467.40 | ASML Holding N.V., Q2 2026 results | 2.00 | -0.40 | 1.02x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-09-11 | $1478.40 | ASML Holding N.V., Q2 2026 results | 2.00 | -0.41 | 1.04x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-09-18 | $1446.00 | ASML Holding N.V., Q2 2026 results | 2.00 | -0.34 | 0.96x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-09-25 | $1522.60 | ASML Holding N.V., Q2 2026 results | 2.00 | -0.49 | 1.13x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-02 | $1653.00 | ASML Holding N.V., Q2 2026 results | 2.00 | -0.76 | 1.53x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-09 | $1601.60 | ASML Holding N.V., Q2 2026 results | 2.00 | -0.65 | 1.36x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-15 | $1464.20 | ASML Holding N.V., Q3 2026 results | 3.00 | +0.57 | 1.05x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-10-23 | $1407.20 | ASML Holding N.V., Q3 2026 results | 3.00 | +0.70 | 0.91x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-10-30 | $1412.80 | ASML Holding N.V., Q3 2026 results | 3.00 | +0.69 | 0.92x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-06 | $1283.60 | ASML Holding N.V., Q3 2026 results | 3.00 | +0.98 | 0.68x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-13 | $1338.80 | ASML Holding N.V., Q3 2026 results | 3.00 | +0.88 | 0.77x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-20 | $1168.00 | ASML Holding N.V., Q3 2026 results | 3.00 | +1.25 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $1198.00 | ASML Holding N.V., Q3 2026 results | 3.00 | +1.21 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $1235.00 | ASML Holding N.V., Q3 2026 results | 3.00 | +1.17 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $1214.80 | ASML Holding N.V., Q3 2026 results | 3.00 | +1.19 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $1322.60 | ASML Holding N.V., Q3 2026 results | 3.00 | +0.93 | 0.73x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
