@@ -2707,6 +2707,21 @@
     "note": "NVIDIA's GPU interconnect; first in an NVIDIA filing in its Q1 FY15 earnings 8-K (accepted 2014-05-08 16:28 ET, after the close, so it counts from the next trading day), EDGAR full-text search"
    },
    {
+    "term": "OMAP 4",
+    "first_seen": "2011-12-12",
+    "note": "Texas Instruments' applications processor generation; earliest EDGAR full-text search hit under CIK 97476 (file date, approximate)"
+   },
+   {
+    "term": "Sitara",
+    "first_seen": "2013-05-03",
+    "note": "Texas Instruments' embedded processor line; earliest EDGAR full-text search hit under CIK 97476 (file date, approximate)"
+   },
+   {
+    "term": "LFAB",
+    "first_seen": "2023-02-03",
+    "note": "Texas Instruments' wafer factory in Lehi, Utah; earliest EDGAR full-text search hit under CIK 97476 (file date, approximate)"
+   },
+   {
     "term": "Jetson",
     "first_seen": "2014-05-09",
     "note": "NVIDIA's embedded computing modules; first in an NVIDIA filing in its Q1 FY15 earnings 8-K (accepted 2014-05-08 16:28 ET, after the close, so it counts from the next trading day), EDGAR full-text search"
