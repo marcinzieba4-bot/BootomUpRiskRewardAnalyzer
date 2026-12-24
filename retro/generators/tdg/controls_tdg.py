@@ -7,9 +7,10 @@ after it changes (a fact that changes nothing is 'inert').
     python3 retro/generators/tdg/controls_tdg.py --from 2010-01-01 --to 2013-12-31 --start 2009-01-01 --end 2013-12-31 --shard 1/4    # .. 4/4
     python3 retro/generators/tdg/controls_tdg.py --from 2014-01-01 --to 2017-12-31 --start 2013-06-01 --end 2017-12-31 --shard 1/4    # .. 4/4
     python3 retro/generators/tdg/controls_tdg.py --from 2018-01-01 --to 2021-12-31 --start 2017-06-01 --end 2021-12-31 --shard 1/4    # .. 4/4
+    python3 retro/generators/tdg/controls_tdg.py --from 2022-01-01 --to 2026-12-18 --start 2021-06-01 --end 2026-12-18 --shard 1/4    # .. 4/4
 
 Each print's net sales are raised 10% with every derived field re-derived, each Q4 print's full-year EPS by $0.01, each vintage's last-year EPS
-and net sales, each guide's EPS range by $0.10 and its net sales guide by $50M (each field alone), and each capital event's text, and a withdrawal's
+and net sales, each guide's EPS range by $0.10 its net sales guide by $50M and its margin guide by a point (each field alone), and each capital event's text, and a withdrawal's
 words, are changed.
 """
 import argparse
@@ -87,6 +88,8 @@ for i, g in enumerate(facts0["guides"]):
     if inside(g) and g["rev_guide_usd_b"]:
         cs.append((f"FY{g['fy']} sales guide of {g['published']} ({g['doc']}), +$50M", g["published"],
                    lambda f, i=i: f["guides"][i].update(rev_guide_usd_b=[x + 0.05 for x in f["guides"][i]["rev_guide_usd_b"]])))
+    if inside(g) and g.get("margin_guide"):
+        cs.append((f"FY{g['fy']} margin guide of {g['published']} ({g['doc']}), +1 point", g["published"], lambda f, i=i: f["guides"][i].update(margin_guide=f["guides"][i]["margin_guide"] + 1)))
     if inside(g) and g.get("withdrawn"):
         cs.append((f"FY{g['fy']} guide withdrawn {g['published']} ({g['doc']}), its words", g["published"], lambda f, i=i: f["guides"][i].update(display="ALTERED")))
     if inside(g) and g.get("eps_void"):

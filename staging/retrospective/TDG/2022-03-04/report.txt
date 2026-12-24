@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  TDG  ·  TransDigm Group Incorporated  ·  $633.06  ·  RETROSPECTIVE as of 2022-03-04
+  Signal: ✕ AVOID   Ratio B: 152.13x   Adj gap: -1.00  [OVERVALUED]
+  Point-in-time: 7 sources, latest published 2022-03-04; latest print Q1 FY22 (2022-02-08)
+════════════════════════════════════════════════════════════════════════
+
+  MARKET BRIDGE  (FY2022E net sales, USD m  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  End market                   FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial aerospace      $    2224  $  2224  $  2801        +0      +577
+    about 43% of net sales in FY21
+  Defense aerospace         $    2586  $  2586  $  3257        +0      +671
+    about 50% of net sales in FY21
+  Other industries          $     362  $   362  $   456        +0       +94
+    about 7% of net sales in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    5172  $  5172  $  6514        +0     +1342
+  FY2022E = FY21 $4798.0M × (1 + 7.8%: the Q1 FY22 sales growth (no FY22 guide), applied to the year); split by FY21 approximate shares of net sales (the FY2021 10-K)
+  Q1 FY22 (2022-02-08): net sales $1194.0M +7.8%, organic +8.7%;
+  EBITDA As Defined margin 47.32% (+454.0bp); gross margin 55.36% (+653.0bp);
+  net interest 22.11% of net sales (-199.0bp); EPS $1.96 vs $(0.42)
+  Activity: net sales $1,194M against $1,108M, organic: 'Organic sales growth was 8.7%.'; EBITDA As Defined $565M and gross profit $661M; cash $4,813M, long-term debt $19,388M; EPS $1.96 GAAP diluted from continuing operations after $0.77 a share of dividend equivalents to option holders; the company's adjusted $3.00 also leaves out stock-based compensation (display only); the release: 'The commercial aftermarket continues to lead the recovery of our commercial aerospace revenues'
+  FY22: no guide yet; the latest quarter's sales growth stands in (the UNP rule)
+
+  FY2022E EPS check:  $5172M × 14.9% pre-tax × (1−4.8%) ÷ 59.2M  =  $12.40  (FY2022E: no numeric EPS guide yet, FY21's $10.41 stands)
+  FY2024E BEAR check: $5172M × 14.9% ÷ 60.3M  =  $12.18  (scenario $4.12)
+  FY2024E BULL check: $6514M × 15.3% ÷ 60.3M  =  $15.75  (scenario $11.90)
+  Every 1pp of pre-tax margin ≈ $0.83 EPS ≈ $24.30/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic sales growth               -15.0%   ≥-2.0%   ≥11.0%   ≥14.0%     +8.7%  ◦ BASE  ██░░
+  EBITDA As Defined margin          -720.0bp  ≥-240.0bp  ≥240.0bp  ≥380.0bp  +454.0bp  ★ XBULL  ████
+  Net sales growth                   -16.0%    ≥3.0%   ≥21.0%   ≥36.0%     +7.8%  ◦ BASE  ██░░
+  Gross margin change               -760.0bp  ≥-280.0bp  ≥200.0bp  ≥490.0bp  +653.0bp  ★ XBULL  ████
+  Interest burden change            +2240.0bp  ≤1040.0bp  ≤-170.0bp  ≤-380.0bp  -199.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   3.55 / 4.00  (back-solved from $633.06 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.55  →  Gap -1.00  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net sales -6.0%, EBITDA As Defined margin 45.62%; Q1 EBITDA As Defined margin 47.32% (+454bp YoY), organic sales +8.7%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 60.8x FY22E vs a 29.2x 10-yr ex-FY13 ex-FY14 median (88th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q1 FY22 sales growth (no FY22 guide) +7.8% vs a 13.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY21 free cash flow $808M, no regular dividend, debt high by design: 'As of September 30, 2021, our total indebtedness, excluding approximately $31 million of letters of credit outstanding, was approximately $20 billion', '117.1% of our total book capitalization' (the FY2021 10-K); since then a new stock repurchase program of up to $2,200 million authorized (2022-02-09)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic sales growth                 +8.7%    -15.0%  -23.7%  Flight hours and OEM build rates fall
+  EBITDA As Defined margin          +454.0bp  -720.0bp  -1174.0bp  Aftermarket mix and pricing give way
+  Net sales growth                     +7.8%    -16.0%  -23.8%  Acquisitions stop as volumes fall
+  Gross margin change               +653.0bp  -760.0bp  -1413.0bp  Less aftermarket, unabsorbed costs
+  Interest burden change            -199.0bp  +2240.0bp  +2439.0bp  New debt or falling sales lift interest
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers aircraft components
+
+  Bear composite:  1.00  →  Bear scenario price: ~$183.53  (model)  /  $86.93 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: Net sales growth went from +9.0% (Q4 FY21) to +7.8% (Q1 FY22);
+  the bear case needs organic sales (+8.7% now) to shrink and the EBITDA As
+  Defined margin (+454bp now) to give way as well. The aftermarket, about 50% of net
+  sales, follows flight hours; new aircraft follow OEM build rates.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $10.41  (FY2022E: no numeric EPS guide yet, FY21's $10.41 stands)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2012 18.7x, 2014 21.9x, 2015 20.4x, 2016 18.0x, 2017 18.9x, 2018 19.8x, 2019 25.2x, 2020 30.2x, 2021 49.8x, 2022 57.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $218.61/share
+  Current $633.06 vs Updated EPP $218.61:  +190%  ⚠ far above floor — large drawdown room
+  Bear $86.93 vs Updated EPP $218.61:  -60%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic sales growth                        -2.0      -10.7   BASE floor (vs +9 now)
+  EBITDA As Defined margin                  -240.0     -694.0   BASE floor (vs +454 now)
+  Net sales growth                             3.0       -4.8   BASE floor (vs +8 now)
+  Gross margin change                       -280.0     -933.0   BASE floor (vs +653 now)
+  Interest burden change                    1040.0    +1239.0   BASE floor (vs -199 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $10.41 × (1+4.9%)² = $11.46
+  At 29x P/E (conservative):  $332.26/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $332.26  (▼300.80 from $633.06)
+  Conservative total return:  -48% over 2yr  = -24%/yr
+
+  4.9% EPS growth is what is left once the premium multiple (60.8x)
+  mean-reverts to 29x. Breakeven at 29x needs FY2024E EPS of $21.83,
+  i.e. 44.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $552.72  –  $688.03  (at 59th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 1.08
+  1-sigma range (1yr):  $457.07  –  $809.05  ($633.06 ± 28%)
+  2-sigma range (1yr):  $281.08  –  $985.04
+  ────────────────────────────────────────────────────────────
+  Bear $86.93 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  An indebted aircraft components maker with a 1.1 beta: the stock is +14% off its December
+  low while net sales growth went from +9.0% (Q4 FY21) to +7.8% (Q1 FY22).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.12  21.1x  $  86.93     5.0%      2.0%    +3.0pp  EPS -37.1%/yr (worst year FY12-FY21 ex-FY13 ex-FY14, capped at 0%); P/E to its 10th pct
+  BASE       11.90  29.2x  $ 347.48    17.6%      7.0%   +10.5pp  EPS +6.9%/yr (Q1 sales YoY + margin + buyback); P/E at its 10-yr ex-FY13 ex-FY14 median
+  BULL       11.90  53.5x  $ 636.65    61.3%     24.5%   +36.8pp  EPS +6.9%/yr (FY12-FY21 ex-FY13 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      15.94  61.8x  $ 985.09    16.1%     66.5%   -50.4pp  EPS +23.7%/yr (best 2-yr run FY12-FY21 ex-FY13 ex-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $614.52  /  Market EV: $837.09  /  Current: $633.06
+  Conservative EV (2yr, ④): $332.26 + $0.00 divs = $332.26 total value
+  Downside (→ Bear $86.93): 86.3%   Upside (→ Bull $636.65): 0.6%   Ratio B 152.13x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $633.06 the market needs $837.22 in two years —
+  above the BULL case. That is a market composite of 3.55 against a model
+  read of 2.55: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                     152.13x    +190%    -1.00  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     5.20x    +190%    -0.48  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +190%    -1.22  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         23.81x    +190%    -0.93  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +190%    -1.08  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)           152.13x    +190%    -0.70  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)               152.13x    +153%    -1.00  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                  152.13x    +190%    -0.80  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY22 print (May 2022) — the next read on organic sales (+8.7% now), OEM build rates and the aftermarket
+  (2) Margins — EBITDA As Defined +454.0bp and gross +653.0bp in Q1 FY22: mix, pricing and acquired businesses
+  (3) A numeric FY22 EPS guide — none yet
+  (4) Debt and purchases — net interest at 22.11% of net sales in Q1 FY22; every purchase and refinancing moves it
+  (5) Capital structure at 61x — debt high by design: 'As of September 30, 2021, our total indebtedness, excluding approximately $31 million of letters of credit outstanding, was approximately $20 billion', '117.1% of our total book capitalization' (the FY2021 10-K); since then a new stock repurchase program of up to $2,200 million authorized (2022-02-09)
+  ✕ AVOID  |  EPP floor $218.61  |  ADD below ~$295.36  |  TRIM above $636.65
+════════════════════════════════════════════════════════════════════════
+

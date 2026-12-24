@@ -45,6 +45,11 @@ decided.
     EPS stands and BASE takes the latest quarter's net sales growth;
   - EV and CRYPTO are read as out of scope on the 10-Ks' words.
 
+2022-2026 (retro/README.md, "TDG 2022-2026"), each by a rule that existed before:
+  - from the Q4 FY22 release the company itself prints an EBITDA As Defined margin guide beside the dollar range ('margin_guide'): method r2's
+    guided margin step from the last full year's margin, the same measure (the LOW rule for a level, the HON rule for a segment measure);
+  - GENAI and GLP1 are read as out of scope on the 10-Ks' words.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Every earnings 8-K was accepted before the open but Q1 FY08's (Thursday 2008-02-07 after the close, so
 dated Friday 2008-02-08, which leaves no later day in its week: public before that day's open).
@@ -54,6 +59,7 @@ Usage
   python3 retro/build_tdg.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_tdg.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_tdg.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_tdg.py --weekly 2022-01-03 2026-12-18
   python3 retro/build_tdg.py 2008-05-07
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TDG/<AS_OF> --no-index
 """
@@ -85,7 +91,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "display", "adj_eps_guide"}
 VOID_KEYS = {"eps_void", "eps_as_published"}     # a guide distorted by one-offs: the reason, and the range as published
 WITHDRAWN_KEYS = {"withdrawn"}                   # a guide withdrawn: no earlier field for its year stands
-STOP = "2022-01-01"     # the filings of 2022 are not in the fact sheet: a later date needs them first
+MARGIN_KEYS = {"margin_guide", "margin_quote"}   # the EBITDA As Defined margin guide the release itself prints, in percent
+STOP = "2026-12-19"     # the last complete week ends on 2026-12-18: a later date needs its filings first
 
 
 def fiscal_year(day):
@@ -168,7 +175,7 @@ def build(as_of, facts, raw, spx, engine, out):
         gaps = {str(p["fy"]) for p in facts["prints"] if p["published"] <= v["published"] and p.get("fy_actual") and p["fy_actual"]["eps_normalized"] is None}
         assert set(v.get("eps_excluded", {})) <= {max(v["fiscal_year_ends"])} | gaps, (v["fy_label"], "an excluded year that was never the latest one needs an encoding first")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
-        assert set(g) in (GUIDE_KEYS, GUIDE_KEYS | VOID_KEYS, GUIDE_KEYS | WITHDRAWN_KEYS), (g["doc"], "a guide field with no encoding yet; decide one first", set(g) ^ GUIDE_KEYS)
+        assert set(g) - MARGIN_KEYS in (GUIDE_KEYS, GUIDE_KEYS | VOID_KEYS, GUIDE_KEYS | WITHDRAWN_KEYS), (g["doc"], "a guide field with no encoding yet; decide one first", set(g) ^ GUIDE_KEYS)
         assert ("eps_void" in g) <= (g["eps_guide"] is None), (g["doc"], "a guide set aside gives no EPS")
         assert not g.get("withdrawn") or g["eps_guide"] is g["rev_guide_usd_b"] is None, (g["doc"], "a withdrawal gives no figure")
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -259,12 +266,17 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_label, fwd_short, fwd_period = f"{latest['quarter']} sales growth (no {fy_now} guide)", f"{latest['quarter'][:2]} sales YoY", latest["quarter"]
         fwd_kind = f"no sales guide in numbers: {latest['quarter']} net sales growth"
         fy_rev_b, fy_rev_label = last_rev * (1 + latest["sales_pct"] / 100), f"the {fwd_label}, applied to the year"
-    fy_margin_base = h["prev_fy_op_margin"]            # no margin guide: EBITDA As Defined is guided in dollars, and none is derived
+    gm = stated("margin_guide")                        # a margin the release prints itself; none is derived from the dollar guides
+    fy_margin_base = gm["margin_guide"] if gm else h["prev_fy_op_margin"]
+    margin_comment = (f"the {fy_now} EBITDA As Defined margin guide ({gm['doc']}: '{gm['margin_quote']}') against {h['fy_label']}'s "
+                      f"{h['prev_fy_op_margin']:.2f}%: method r2's guided step" if gm else
+                      "no margin guide: EBITDA As Defined is guided in dollars, and no margin is derived from two guided figures")
     if guides:
         bits = ([f"EPS ${eps_rng(*ge['eps_guide'])} ({ge['doc']}: {ge['eps_guide_note']})"] if ge else [void] if void else ["no EPS range in numbers"]) + \
                ([f"net sales {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev * 1000:.1f}M; {gr['doc']})"]
                 if gr else ["no sales guide in numbers"]) + \
-               ["no margin guide"] + [g["display"] for g in guides[-1:]]
+               ([f"EBITDA As Defined margin about {fy_margin_base:.1f}% ({gm['doc']}), a step of {(fy_margin_base - h['prev_fy_op_margin']) * 100:+.0f}bp on "
+                 f"{h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%"] if gm else ["no margin guide"]) + [g["display"] for g in guides[-1:]]
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
     else:
         guide_text = f"{fy_now}: no guide yet; the latest quarter's sales growth stands in (the UNP rule)"
@@ -322,7 +334,8 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted((t["live_from"], k) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
     live = [k for _, k in live]
     read = {r["theme"] for r in facts.get("theme_readings", []) if r["published"] <= as_of}
-    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+    reading = lambda t: [r["why"] for r in facts["theme_readings"] if r["published"] <= as_of and r["theme"] == t][-1]     # the latest 10-K's
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
     assert live and live == order[:len(live)] and set(live[1:]) <= read, (as_of, "a live theme needs its scope reading for TDG first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live theme covers aircraft components"
@@ -335,7 +348,9 @@ def build(as_of, facts, raw, spx, engine, out):
            + ("; STREAMING to television networks and pay-TV, which the 10-K does not name" if "STREAMING" in live else "")
            + ("; ENERGY_TRANSITION to oil, gas and coal reserves and refining, and the company holds none" if "ENERGY_TRANSITION" in live else "")
            + ("; EV to combustion-engine cars, their parts and fuel retail, and the 10-K names no electric vehicle" if "EV" in live else "")
-           + ("; CRYPTO to payments networks, banks and exchanges, and the 10-K names no cryptocurrency" if "CRYPTO" in live else "") + "), so the watch list is empty")
+           + ("; CRYPTO to payments networks, banks and exchanges, and the 10-K names no cryptocurrency" if "CRYPTO" in live else "")
+           + (f"; GENAI to software seats, service hours, information, search and education content, and {reading('GENAI')}" if "GENAI" in live else "")
+           + ("; GLP1 to snacks, beverages and sleep-apnea, diabetes and cardiac devices, and the 10-K names no weight-loss drug" if "GLP1" in live else "") + "), so the watch list is empty")
     kind = h["kind"]
     cat4 = (f"(4) Debt and purchases — net interest at {latest['int_share']:.2f}% of net sales in {latest['quarter']}; every purchase and "
             "refinancing moves it")
@@ -436,7 +451,7 @@ CHECK_PRETAX_MARGIN = {h["check_pretax_margin"]}   # {h["check_pretax_note"]}
 TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
-MARGIN_SIGNAL_NAME = {R(h["margin_signal_name"])}
+MARGIN_SIGNAL_NAME = {R("Guided EBITDA margin step" if gm else h["margin_signal_name"])}
 KIND_TEXT     = {R(h["kind_text"])}
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and the {fy_now} guide ──
@@ -447,7 +462,7 @@ EPS_LABEL       = {R(eps_label_short)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_kind}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = False   # no margin guide: EBITDA As Defined is guided in dollars, and no margin is derived from two guided figures
+MARGIN_GUIDED   = {gm is not None}   # {margin_comment}
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {fy_rev_b:.4f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
