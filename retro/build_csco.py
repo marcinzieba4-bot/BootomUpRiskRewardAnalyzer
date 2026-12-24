@@ -10,19 +10,24 @@ as-of date the builder
      2000-03-23, before the P/E window starts, so every close the window reads is the close as traded),
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
-Cisco's fiscal year ends on the last Saturday in July (FY2007: 2007-07-28; FY2008: 2008-07-26; FY2009: 2009-07-25), and the company's
-own label is kept. The method r2 inputs map as follows (retro/README.md, "CSCO"; decided before any CSCO model was built or scored):
+Cisco's fiscal year ends on the last Saturday in July (FY2007: 2007-07-28; FY2008: 2008-07-26; FY2009: 2009-07-25; FY2010, 53 weeks:
+2010-07-31), and the company's own label is kept. The method r2 inputs map as follows (retro/README.md, "CSCO"; decided before any CSCO model was built or scored):
   - EPS: GAAP diluted EPS before the cumulative effect of an accounting change, each year from the latest filing that reports it (the
     releases' non-GAAP EPS removes share-based compensation and amortization, which recur: the AVGO and PFE rule). FY2001 is a loss
     and takes the years before it (the PFE 2003 and MU FY2003 rule): the history starts with FY2002, the P/E window on 2001-07-29;
   - current-FY EPS: no filing gives an EPS guide, so the last full year in the history stands (the rollover rule);
   - forward revenue growth: no filing guides revenue in numbers (the releases leave the outlook to the conference call, which is not
     filed; three 10-Qs say in words that revenue will decline: display only), so the latest quarter's growth stands in (the UNP rule);
+    (2010-2013) the 10-Q of 2011-05-25 expects the next quarter's revenue 'relatively flat compared to the prior year period': 0%, the
+    "flat is 0" rule, the one guide with a figure ('yoy_pct'); the other 10-Qs' words stay display only;
   - guided margin step: none; the margin signal uses the latest quarter's operating-margin change;
-  - the dividend: none (each 10-K: never paid, no present plans).
+  - the dividend: none (each 10-K: never paid, no present plans) until the 8-K of 2011-03-18; from then the quarterly rate declared, from
+    the filing that first states it ('dividends', or the 10-K vintage), times four (the INTC rule).
 The kind is DURABLE: no Cisco 10-K read calls its own business cyclical (the MU rule). No disruption theme in taxonomy_eras.json is
-live for a networking equipment maker in 2008-2009, so the builder refuses events, and dates on which another theme is live, until a
-reading is decided. Numeric guides, dividends, splits, listings and restated prints are refused too: no filing of 2008-2009 has one.
+live for a networking equipment maker before CLOUD (2012-10-30), whose scope, on-premise hardware, covers Cisco's enterprise data center
+switches and servers: from then it is on the watch list with the vintage's own 10-K words, in scope and not company-acknowledged as a
+substitute (the IBM FY2011 reading). The builder refuses events, and dates on which another theme is live, until a reading is decided;
+splits, listings and restated prints are refused too: no filing of 2008-2013 has one.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Cisco released after the close on Tuesdays and Wednesdays, so a print is dated the next trading day.
@@ -31,6 +36,7 @@ Output goes to staging/retrospective/CSCO until the series is added to the archi
 
 Usage
   python3 retro/build_csco.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_csco.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_csco.py 2008-02-08
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CSCO/<AS_OF>
 """
@@ -60,10 +66,17 @@ ENGINE_THRESHOLDS = {"revenue": (-48, -15, 17, 55), "gross_margin": (-2840, -147
                      "inventory_gap": (69, 37, 5, -33), "op_margin": (-5200, -2610, -10, 2440)}
 RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (1, True), "inventory_gap": (1, True),
                "op_margin": (10, False)}           # (rounding unit, lower is better)
-# the guide fields this builder has an encoding for: words, display only; a numeric guide needs its encoding decided first
+# the guide fields this builder has an encoding for: words, display only, and (2010-2013) words read as growth on the year-ago quarter
+# ('yoy_pct', BASE); any other guide needs its encoding decided first
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "words"}
-# the live themes this builder has a reading for (OFFSHORE, scoped to IT services); any other needs its reading decided first
-THEME_READINGS = {"OFFSHORE"}
+# the live themes this builder has a reading for (OFFSHORE, scoped to IT services; CLOUD, in scope: 2010-2013); any other needs its
+# reading decided first
+THEME_READINGS = {"OFFSHORE", "CLOUD"}
+# the fact sheet's words on themes, replaced from CLOUD's live date (the dates before it name no later one)
+NO_THEME = ("no theme in taxonomy_eras.json is live for a networking equipment maker on these dates (OFFSHORE is scoped to IT services), so "
+            "the watch list is empty and the slowdown words stay here")
+# the engine's comment on the history, for the dates whose ten years no longer start at FY2002
+ENGINE_START = ("Cisco's history starts with FY2002,\n# after the FY2001 loss, and is long enough for every line, so each is r2's.")
 
 
 def fiscal_year_end(n):
@@ -150,11 +163,11 @@ def build(as_of, facts, raw, spx, engine, out):
     for v in facts["history_vintages"]:            # the fiscal calendar the filings state must match the rule above
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
-    for k in ("dividends", "splits", "listings", "company_names", "fy_guides"):   # fact kinds with no encoding here
+    for k in ("splits", "listings", "company_names", "fy_guides"):   # fact kinds with no encoding here
         for x in facts.get(k, []):
             assert x["published"] > as_of, (as_of, k, "a fact kind with no encoding yet; decide one first")
     for g in [g for g in facts.get("guides", []) if g["published"] <= as_of]:
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
+        assert set(g) - {"yoy_pct"} == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         assert "restated" not in p, (p["quarter"], "a restated print has no encoding yet; decide one first")
         check_print(p)
@@ -169,8 +182,8 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for a networking equipment maker in 2008-2009 (OFFSHORE is scoped to IT services):
-    # the builder refuses events until a theme encoding is decided
+    # no theme of the registry has dated evidence for a networking equipment maker (OFFSHORE is scoped to IT services; CLOUD, from
+    # 2012-10-30, reads the vintage's own words): the builder refuses events until an encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the CSCO builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
@@ -219,15 +232,31 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd = [latest["sales_pct"]] * 2
     fwd_label = f"{latest['quarter']} net sales growth (no {next_q} guide)"
     fwd_short, fwd_period = f"{latest['quarter'].split()[0]} net sales YoY", latest["quarter"]
-    guide_text = (f"{next_q}: no revenue guide in numbers in any filing (the {latest['quarter']} release leaves the outlook to the "
-                  "conference call, which is not filed)"
-                  + (f"; the {w['doc']} speaks in words: '{w['words']}' (display only: no figure)" if w else "")
-                  + "; the latest quarter's net sales growth stands in (the UNP rule); no fiscal-year revenue, EPS or margin guide")
-    cat3 = f"(3) A {next_q} revenue guide — none in any filing" + (f"; the {w['doc']} says '{w['words']}'" if w else "")
+    fwd_note = "no revenue guide in any filing: the latest quarter's net sales growth (the UNP rule)"
+    flat = w is not None and "yoy_pct" in w        # (2010-2013) words read as growth on the year-ago quarter: the next-quarter guide
+    if flat:
+        fwd = list(w["yoy_pct"])
+        fwd_label, fwd_period = f"{next_q} revenue guide ({w['doc']})", next_q
+        fwd_short = f"{next_q.split()[0]} revenue guide"
+        fwd_note = f"the {w['doc']}: '{w['words']}' (the 'flat is 0' rule)"
+        guide_text = (f"{next_q}: the {w['doc']} guides revenue in words: '{w['words']}', read as {fwd[0]:+g}% on the year-ago quarter (the "
+                      "'flat is 0' rule); no fiscal-year revenue, EPS or margin guide in numbers")
+    else:
+        guide_text = (f"{next_q}: no revenue guide in numbers in any filing (the {latest['quarter']} release leaves the outlook to the "
+                      "conference call, which is not filed)"
+                      + (f"; the {w['doc']} speaks in words: '{w['words']}' (display only: no figure)" if w else "")
+                      + "; the latest quarter's net sales growth stands in (the UNP rule); no fiscal-year revenue, EPS or margin guide")
+    cat3 = (f"(3) The {next_q} revenue guide — the {w['doc']} says '{w['words']}'" if flat else
+            f"(3) A {next_q} revenue guide — none in any filing" + (f"; the {w['doc']} says '{w['words']}'" if w else ""))
     guide_ids = [w["source"]] if w else []
 
-    # ── dividend: none; listing: one exchange on every date ──
-    dividend, dividend_note, exchange = h["dividend_annual"], h["dividend_note"], h["exchange"]
+    # ── dividend: none to 2011-03-18; from then the quarterly rate declared, from the filing that first states it (the INTC rule), else the
+    # vintage's; listing: one exchange on every date ──
+    divs = [(d["published"], round(d["quarterly"] * 4, 4), d["note"], d) for d in facts.get("dividends", []) if d["published"] <= as_of]
+    if h["dividend_annual"] is not None:
+        divs.append((h["published"], h["dividend_annual"], h["dividend_note"], None))
+    _, dividend, dividend_note, div_fact = max(divs, key=lambda x: x[0])
+    exchange = h["exchange"]
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -284,8 +313,22 @@ def build(as_of, facts, raw, spx, engine, out):
     taxo = json.load(open(TAXONOMY, encoding="utf-8"))["themes"]
     live = sorted((t["live_from"], k, t["scope"]) for k, t in taxo.items() if t["live_from"] <= as_of)
     assert {k for _, k, _ in live} <= THEME_READINGS, (as_of, "a live theme needs its reading for Cisco first", live)
+    if "CLOUD" in {k for _, k, _ in live}:   # (2010-2013) in scope, not company-acknowledged as a substitute (the IBM FY2011 reading)
+        cl, cscope, cfrom = h["cloud"], taxo["CLOUD"]["scope"], taxo["CLOUD"]["live_from"]
+        assert NO_THEME in why, as_of
+        why = why.replace(NO_THEME, f"the one theme in taxonomy_eras.json live besides OFFSHORE (scoped to IT services) is CLOUD (from {cfrom}, "
+                          f"scoped to '{cscope}'), on the watch list; the slowdown words stay here")
+        stage = "in scope"
+        watch = [{"theme": "CLOUD", "status": "live, in scope; not company-acknowledged; no market read",
+                  "reason": (f"Live from {cfrom} and scoped to '{cscope}', which covers the switches and servers Cisco sells into enterprise data "
+                             f"centers. Cisco's {cl['doc']} describes the change ('{cl['change']}') and names the cloud as a market it pursues "
+                             f"('{cl['offering']}'), not as a substitute for its products. No dated evidence shows the market pricing cloud "
+                             "substitution for Cisco.")}]
+        sig_name, trigger = "Cloud: in scope, not acknowledged", "The 10-K names cloud as a substitute"
+        theme_summary = ("cloud is live and in scope, but Cisco's 10-K names it only as a market it pursues; no dated evidence ties the "
+                         "multiple to it")
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + guide_ids)
+           + [public[i - 1]["source"]] + guide_ids + ([div_fact["source"]] if div_fact else []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, CSCO and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/CSCO/history",
@@ -299,9 +342,21 @@ def build(as_of, facts, raw, spx, engine, out):
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
+    if h["pe_window_start"] and minus_years(as_of, 10) >= h["pe_window_start"]:   # (2010-2013) from August 2011 the ten years start later
+        tail = "so the history and the P/E window start with FY2002 (FY2001 ended on July 28, 2001: the window starts 2001-07-29)"
+        assert first_excl.endswith(tail), as_of
+        first_excl = first_excl[:-len(tail)] + "so the history starts with FY2002; the ten-year P/E window starts later"
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['inventory_note']}; {latest['eps_note']}; {latest['shares_note']}"
                 + (f"; {latest['note']}" if latest.get("note") else ""))
     cash_return = latest["cash_return_text"] or h["cash_return_text"]
+    if dividend:                                       # (2010-2013) the declared dividend in front of the print's repurchases
+        lead = "no dividend; "
+        assert latest["cash_return_text"].startswith(lead), latest["quarter"]
+        cash_return = (f"dividend ${dividend:.2f} a year, ${dividend / 4:.2f} a quarter ({div_fact['doc'] if div_fact else vintages[-1]['fy_label'].replace('FY', 'FY20') + ' 10-K'}); "
+                       + latest["cash_return_text"][len(lead):])
+    if min(eps_hist) != 2002:                          # (2010-2013) the engine's comment names the history's first year
+        assert engine.count(ENGINE_START) == 1
+        engine = engine.replace(ENGINE_START, f"Cisco's history starts with\n# FY{min(eps_hist)}, ten fiscal years, and is long enough for every line, so each is r2's.")
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -369,7 +424,7 @@ LATEST          = {R({k: latest.get(k) for k in latest_keys})}
 PREV_SALES      = {R(prev)}
 EPP_TODAY_EPS   = {round(eps_now, 6)}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide in any filing: the latest quarter's net sales growth (the UNP rule)
+FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_note}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = False   # no margin guide, so no guided step; the signal uses the latest quarter's change

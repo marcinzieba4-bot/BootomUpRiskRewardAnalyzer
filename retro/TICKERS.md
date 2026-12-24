@@ -5988,8 +5988,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY06 on carries share-based compensation, FY02-FY05 do not (a seam as published). The outlook is given on the calls, which are not filed: the last full year's EPS stands ($1.17, $1.31,
   $1.05), BASE is the latest quarter's net sales growth plus the buyback, and three 10-Qs' words on falling revenue are display only. No dividend. Signals: the INTC set, rule T
   over FY1998-FY2007. DURABLE, no live theme. CHEAP and BUY on all 105 dates; a five-year P/E window moves 18 classes and the signals at BEAR 22, all from August 2009; the EPS
-  choices move none. The builder refuses a dividend, a numeric guide, a restated print and CLOUD's live date until encoded. Next: the Q2 FY10 release (February 2010). Any CSCO profile
+  choices move none. Any CSCO profile
   or report in the repository is a 2026 analysis, never an input (retro/README.md, "CSCO"). Outcomes and FINDINGS.md are hindsight only.
+  2010-2013 (209 dates to 2013-12-31, none refused; README "CSCO 2010-2013"): GAAP EPS $1.33, $1.17, $1.49, $1.86, every year kept. FY2010 has 53 weeks, as published.
+  The segment recast of 2011-03-09 is a vintage of its own (text only). Dividends from 2011-03-21 ($0.06, $0.08, $0.14, $0.17 a quarter, each from the first filing that states
+  it). The 10-Q of 2011-05-25's 'relatively flat' is a 0% guide (`yoy_pct`); other 10-Q words stay display only. FY2002 leaves the history with the FY2012 10-K. CLOUD from
+  2012-10-30: in scope, on the watch list, not company-acknowledged (text only). CHEAP 207, FAIR 2; BUY 200, ACCUMULATE 9; a five-year window moves 30 classes, the signals at
+  BEAR 31. The builder refuses the 2015 themes, splits, restated prints and fiscal-year guides until encoded. Next: the Q2 FY14 release (February 2014), source ids from CSC55.
 <!-- CSCO notes end -->
 <!-- NOW notes start -->
   NOW (ServiceNow, Inc., NYSE: NOW, CIK 1373715), the hundred-and-seventy-third ticker: 2008-2017, 288 dates built (2012-06-29 to 2017-12-29), 234

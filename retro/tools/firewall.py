@@ -9582,8 +9582,12 @@ try:
     if TICKER == "CSCO":   # (CSCO 2008-2009) planted words for every quarter a model can look ahead to, in the builder's own form, so a leak
                            # would reach a model; absurd full-year actuals on the planted print for the year after the latest vintage (or
                            # Q4 print) before CUTOFF, and a later Q4 print; a later vintage of the other kind with planted texts and figures
-        for q in sorted({f"Q{n} FY{y:02d}" for y in (8, 9, 10, 11) for n in (1, 2, 3, 4)}):
+        for q in sorted({f"Q{n} FY{y:02d}" for y in range(8, 16) for n in (1, 2, 3, 4)}):
             f["guides"].append({"fy": 2099, "published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "words": "PLANTED"})
+            f["guides"].append({"fy": 2099, "published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "words": "PLANTED",
+                                "yoy_pct": [-99.0, -99.0]})      # (CSCO 2010-2013) words read as growth, the builder's one guide with a figure
+        # (CSCO 2010-2013) a later dividend, in the builder's own form
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "doc": "PLANTED", "note": "PLANTED"})
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max(int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]) + 1
         fa = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
@@ -9598,7 +9602,8 @@ try:
         v.update({k: "PLANTED" for k, x in v.items() if isinstance(x, str) and k not in ("published", "pe_window_start", "kind")})
         v.update(prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0, tax_rate=0.99,
                  fcf_b=-99.0, dividend_annual=9.99, groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", kind="CYCLICAL",
-                 eps_first_excluded={"1990": "PLANTED"})
+                 eps_first_excluded={"1990": "PLANTED"},
+                 cloud={"doc": "PLANTED", "change": "PLANTED", "offering": "PLANTED"})   # (CSCO 2010-2013) a later vintage's cloud words
     # </CSCO firewall block>
     # <NOW firewall block>
     if TICKER == "NOW":    # (retro/README.md, "NOW") the gate's test, in memory: a later vintage whose history holds only losses; every weekly date

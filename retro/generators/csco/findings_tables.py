@@ -7,7 +7,7 @@ Reads outcome.json (labels) after every model was built and validated; nothing h
 import glob, json, os, statistics as st
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 rows = []
-for d in sorted(glob.glob(os.path.join(REPO, "staging/retrospective/CSCO/20*/"))):
+for d in sorted(glob.glob(os.path.join(REPO, "staging/retrospective/CSCO/200[89]-*/"))):
     a, o = json.load(open(d + "analysis.json")), json.load(open(d + "outcome.json"))
     h = o["horizons"]
     rows.append(dict(date=a["as_of"], cls=a["classification"]["price_state"], tier=a["legacy_signal_short"],
