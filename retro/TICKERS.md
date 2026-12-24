@@ -5705,7 +5705,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   SU (in progress)
 <!-- SU notes end -->
 <!-- AIR notes start -->
-  AIR (in progress)
+  AIR (European Aeronautic Defence and Space Company EADS N.V. in these years, later Airbus; Euronext Paris: EAD, Yahoo AIR.PA, euros), the hundred-and-sixty-third ticker, sits in
+  `staging/retrospective/AIR` (2008-2009, 105 dates, none refused). No SEC filings: releases come from the Spanish register (cnmv.es, every results release since 2001 with its minute; entity number
+  N0032826J), annual documents from the company's site, whose bot check refused 49 files (left alone). Models print EADS and EAD only; AIR is the series key. Prices from 2001-09-03, checked to the cent.
+  EPS is the company's EPS before goodwill and exceptionals (2001 €1.00 to 2005 €2.23), 2008 €1.95 as reported. Out: 2000 and 2007 (losses even on that figure) and 2006 (one-time programme effects of
+  €3.4B against €199M of profit), so 2005 stands until 2009-03-10. Outlooks (EBIT, a revenue floor, words) fill no field; BASE is the quarter's reported growth. Five quarterly signals: revenue, EBIT
+  margin, order book, Airbus deliveries, cash margin. CYCLICAL on the company's words; no live theme. CHEAP 105, BUY 105: one class throughout, and it leans on 2006 being out (kept at €0.25, 62 dates
+  turn RICH); a three-year window moves 25, every other call none. `ln -sfn AIR.PA.json retro/.cache/AIR.json` before the firewall. Next: the 2009 results of 2010-03-09 (a loss as reported; read the
+  company's own figure first), the 2009 document, CLOUD from 2012-10-30, the name change, the ten-year cut (not yet encoded).
 <!-- AIR notes end -->
 <!-- RHM notes start -->
   RHM (in progress)
