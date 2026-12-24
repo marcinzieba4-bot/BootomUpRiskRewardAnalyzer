@@ -39,3 +39,4 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 
 - 2026-12-24, MRVL (its own answer to the first question, accepted): two usable years, FY2005 $0.11 and FY2006 $0.32 as restated in the FY2007 10-K; FY2004 (restated), FY2007 and FY2008 are losses; the P/E window starts 2004-02-01; FY2009 joins from the 2009-03-06 print. All 105 dates of 2008-2009 can be built, resting on two small EPS figures: tell the owner.
 - TXN and PLTR: final check done on 3072337f62 (rebuild, run, all-years tables)
+- MRVL and ASML: final check done on b45c9ce3fc (rebuild, run, all-years tables, outcomes rescored on closes to 2026-12-23). All 54 new terms searched in every model: none before its date. Left: QCOM 2022-2026, then the final step
