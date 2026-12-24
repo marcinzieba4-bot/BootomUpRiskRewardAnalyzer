@@ -281,6 +281,9 @@ def build(as_of, facts, raw, spx, engine, out):
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
     key_tail = ("Daimler's own reports describe its truck markets as cyclical;\n"
                 "  the bear needs cars and trucks to turn down together.")
+    if spun:
+        key_tail = ("The truck business has left the share; the last reported quarter still\n"
+                    "  holds it. The bear needs car demand and margins to turn down together.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     readings = {r["theme"]: r for r in facts.get("theme_readings", []) if r["published"] <= as_of}     # the latest reading of each theme

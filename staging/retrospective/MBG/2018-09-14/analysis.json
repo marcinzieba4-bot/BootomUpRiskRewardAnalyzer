@@ -1,0 +1,326 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MBG",
+ "company": "Daimler AG",
+ "as_of": "2018-09-14",
+ "price_date": "2018-09-14",
+ "price": 55.54,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); vehicle-maker signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "the Annual Report 2017 expects 'a cyclical recovery of the truck market' in the NAFTA region; no disruption theme in the registry is live for a vehicle maker on this date (OFFSHORE is scoped to IT services, CLOUD to IT hardware, software and data centers, and the Annual Report 2017 names it only in a sentence on energy storage ('cloud-based solutions'); ECOMMERCE to physical retail, and the Annual Report 2017 speaks of it only as the company's own 'online sales channels'; STREAMING to linear television, and the Annual Report 2017 does not name it; ENERGY_TRANSITION to oil, gas and coal, and the Annual Report 2017 names neither a climate agreement nor stranded reserves), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "the Annual Report 2017 expects 'a cyclical recovery of the truck market' in the NAFTA region; no disruption theme in the registry is live for a vehicle maker on this date (OFFSHORE is scoped to IT services, CLOUD to IT hardware, software and data centers, and the Annual Report 2017 names it only in a sentence on energy storage ('cloud-based solutions'); ECOMMERCE to physical retail, and the Annual Report 2017 speaks of it only as the company's own 'online sales channels'; STREAMING to linear television, and the Annual Report 2017 does not name it; ENERGY_TRANSITION to oil, gas and coal, and the Annual Report 2017 names neither a climate agreement nor stranded reserves), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B -0.09x; -4% to EPP floor; model-vs-market gap +1.08; conservative 2yr +52%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.09,
+  "ratio_b_fmt": "-0.09x",
+  "epp": 57.66,
+  "epp_gap_pct": -3.7,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.2,
+  "sca": 0.15,
+  "adj_composite": 2.55,
+  "market_composite": 1.47,
+  "adj_gap": 1.08,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 52.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 9.61,
+    "pe": 6.3,
+    "price": 61,
+    "desc": "EPS +0.0%/yr (worst year FY10-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.76,
+    "pe": 8.0,
+    "price": 78,
+    "desc": "EPS +0.8%/yr (Q2 revenue growth + margin + buyback); P/E at its 8.7-yr ex-FY08 ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 12.11,
+    "pe": 9.7,
+    "price": 117,
+    "desc": "EPS +12.2%/yr (FY10-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 13.52,
+    "pe": 10.5,
+    "price": 142,
+    "desc": "EPS +18.6%/yr (best 2-yr run FY10-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -3.7,
+   "adj_gap": 1.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.15,
+   "epp_gap_pct": -3.7,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": -0.08,
+   "epp_gap_pct": -3.7,
+   "adj_gap": 0.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.1,
+   "epp_gap_pct": -3.7,
+   "adj_gap": 1.15,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.06,
+   "epp_gap_pct": -3.7,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -3.7,
+   "adj_gap": 1.38,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -35.8,
+   "adj_gap": 1.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -3.7,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "MBG (retrospective, 2018-09-14) ◉ BUY — Ratio B -0.09x (-9.8% downside to Bear €61 / +110.7% upside to Bull €117) | Adj composite 2.55 vs market 1.47: gap +1.08 [UNDERVALUED] | -4% above the EPP floor €58 (6x FY18E €9.61) | Conservative 2-yr case: +52.0% total (+26.0%/yr) | At 5.8x FY18E the 15% hurdle price €73 sits at or below the BASE case; Mercedes-Benz Cars unit sales -0.8% in Q2 2018, forward revenues +2% (no FY18 revenue figure, Q2 2018 revenue growth on the company's adjusted basis); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MB1",
+   "published": "1999-04-01",
+   "release_time": "filed 1999-03-31, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler AG, Form 20-F for 1998",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746999012557/0001047469-99-012557-index.htm",
+   "supports": "1997 and 1998 earnings per share excluding non-recurring items; 1998 and 1997 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB2",
+   "published": "2000-02-29",
+   "release_time": "filed 2000-02-28, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler AG, Form 20-F for 1999",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205700008581/0000912057-00-008581-index.htm",
+   "supports": "1999 and 1998 unit sales, revenues and operating profit (rule T); the 1999 share prices"
+  },
+  {
+   "id": "MB4",
+   "published": "2001-02-27",
+   "release_time": "filed 2001-02-26, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler AG, Form 20-F for 2000",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205701006601/0000912057-01-006601-index.htm",
+   "supports": "2000 and 1999 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB6",
+   "published": "2002-02-21",
+   "release_time": "filed 2002-02-20, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler AG, Form 20-F for 2001",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205702006905/0000912057-02-006905-index.htm",
+   "supports": "1997 revenues and shares; 2001 and 2000 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB8",
+   "published": "2003-02-20",
+   "release_time": "accepted by EDGAR 2003-02-20 15:08 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2002",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746903006136/0001047469-03-006136-index.htm",
+   "supports": "1998 revenues and shares; 2002 and 2001 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB9",
+   "published": "2004-02-19",
+   "release_time": "accepted by EDGAR 2004-02-19 14:52 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2003",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746904004930/0001047469-04-004930-index.htm",
+   "supports": "1999 revenues and shares; 2003 and 2002 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB10",
+   "published": "2005-02-28",
+   "release_time": "accepted by EDGAR 2005-02-28 17:13 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746905004930/0001047469-05-004930-index.htm",
+   "supports": "2000 revenues and shares; 2004 and 2003 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB11",
+   "published": "2006-03-06",
+   "release_time": "accepted by EDGAR 2006-03-06 12:30 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2005",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205706000280/0000912057-06-000280-index.htm",
+   "supports": "2001 revenues and shares; 2005 and 2004 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB13",
+   "published": "2007-02-27",
+   "release_time": "accepted by EDGAR 2007-02-27 14:31 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2006",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746907001419/0001047469-07-001419-index.htm",
+   "supports": "2002-2006 earnings per share, revenues and shares under U.S. GAAP; 2006 and 2005 unit sales, revenues and operating profit (rule T); share prices"
+  },
+  {
+   "id": "MB115",
+   "published": "2018-03-27",
+   "release_time": "released 2018-03-26, no hour printed: it counts from the next Xetra trading day",
+   "title": "Daimler Fact Sheet Q4 and full year 2017, reflecting IFRS 15 and 9",
+   "url": "the company's own document; its address is under MB115 in retro/README.md, 'MBG'",
+   "supports": "2017 and its fourth quarter restated for new accounting standards"
+  },
+  {
+   "id": "MB116",
+   "published": "2018-04-12",
+   "release_time": "no day of publication printed; the hosted file was last changed on 2018-04-11: it counts from the next Xetra trading day",
+   "title": "Daimler Annual Report 2017",
+   "url": "the company's own document; its address is under MB116 in retro/README.md, 'MBG'",
+   "supports": "the company's words on its markets; share prices"
+  },
+  {
+   "id": "MB23",
+   "published": "2009-02-17",
+   "release_time": "accepted by EDGAR 2009-02-17 14:00 Stuttgart time: public by that day's Xetra close",
+   "title": "Daimler release of the 2008 results (Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000110465909009829/0001104659-09-009829-index.htm",
+   "supports": "2008 special items, dividend and free cash flow; the 2009 outlook; its words on the commercial vehicle cycle"
+  },
+  {
+   "id": "MB31",
+   "published": "2010-02-19",
+   "release_time": "accepted by EDGAR 2010-02-18 18:22 Stuttgart time, after the Xetra close: it counts from the next trading day",
+   "title": "Daimler annual press conference of 2010-02-18 with fact sheet (Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000110465910007779/0001104659-10-007779-index.htm",
+   "supports": "Q4 2009 and the full year 2009: unit sales, revenue, EBIT, earnings per share, shares; EBIT without special items"
+  },
+  {
+   "id": "MB118",
+   "published": "2018-04-30",
+   "release_time": "released 2018-04-27, no hour printed: it counts from the next Xetra trading day",
+   "title": "Daimler Fact Sheet Q1 2018",
+   "url": "the company's own document; its address is under MB118 in retro/README.md, 'MBG'",
+   "supports": "Q1 2018 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter"
+  },
+  {
+   "id": "MB122",
+   "published": "2018-07-27",
+   "release_time": "released 2018-07-26, no hour printed: it counts from the next Xetra trading day",
+   "title": "Daimler Fact Sheet Q2 2018",
+   "url": "the company's own document; its address is under MB122 in retro/README.md, 'MBG'",
+   "supports": "Q2 2018 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter"
+  },
+  {
+   "id": "MB113",
+   "published": "2018-02-02",
+   "release_time": "released 2018-02-01, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Daimler release of the 2017 results",
+   "url": "the company's own document; its address is under MB113 in retro/README.md, 'MBG'",
+   "supports": "2017 earnings per share, dividend; the 2018 outlook"
+  },
+  {
+   "id": "MB117",
+   "published": "2018-04-30",
+   "release_time": "released 2018-04-27, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Daimler release of the Q1 2018 results",
+   "url": "the company's own document; its address is under MB117 in retro/README.md, 'MBG'",
+   "supports": "Q1 2018 results: the outlook in words"
+  },
+  {
+   "id": "MB120",
+   "published": "2018-05-17",
+   "release_time": "released 2018-05-16 21:15 Stuttgart time, after the Xetra close: it counts from the next trading day",
+   "title": "Daimler ad hoc release of 2018-05-16",
+   "url": "the company's own document; its address is under MB120 in retro/README.md, 'MBG'",
+   "supports": "a settlement of the Toll Collect litigation (text)"
+  },
+  {
+   "id": "MB121",
+   "published": "2018-06-21",
+   "release_time": "released 2018-06-20 22:05 Stuttgart time, after the Xetra close: it counts from the next trading day",
+   "title": "Daimler ad hoc release of 2018-06-20",
+   "url": "the company's own document; its address is under MB121 in retro/README.md, 'MBG'",
+   "supports": "the 2018 outlook lowered, in words"
+  },
+  {
+   "id": "MB123",
+   "published": "2018-07-27",
+   "release_time": "released 2018-07-26, no hour printed: it counts from the next Xetra trading day",
+   "title": "Daimler Interim Report Q2 2018",
+   "url": "the company's own document; its address is under MB123 in retro/README.md, 'MBG'",
+   "supports": "Q2 2018 revenue growth without exchange rates; the outlook in words; the dates of the next reports"
+  },
+  {
+   "id": "W0",
+   "published": "2018-09-14",
+   "title": "Yahoo Finance daily prices, MBG.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MBG.DE/history",
+   "supports": "close €55.54 as traded on AS_OF, 52-week range, realized vol, beta, the 8.7-yr ex-FY08 ex-FY09 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
