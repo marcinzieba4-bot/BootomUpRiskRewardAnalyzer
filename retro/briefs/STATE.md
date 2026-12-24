@@ -25,7 +25,7 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 | TXN | 2014-2017 | session_01XUZFMi61zfVYoTdV5PsCxw | 12-24 14:14 | merged: 208 dates, RICH 208, all AVOID (last four quarters plus two-year window 13, two-year window 4, three-year window 3, BULL at BASE 0); hindsight: every date beat SPY over two years |
 | QCOM | 2014-2017 | session_01XUZFMkxMCxTJzAiHqpsPZu | 12-24 14:15 | merged: 208 dates, CHEAP 105, FAIR 70, RICH 33 (three-year window 142, signals at BEAR 137, BULL at BASE 93, non-GAAP EPS 92, FY2009 out 50, last four quarters 47, NDRC charge out of the FY2015 ranges 35); FY2017 kept at $1.65, 52.5% of the year without its items |
 | MRVL | 2014-2017 | session_01XUZFMnK4BFzmZPFbBqcz9h | 12-24 14:15 | merged: 208 dates, CHEAP 160, FAIR 32, RICH 16 (BULL at BASE 153, history from FY2010 146, three-year window 114, signals at BEAR 110, non-GAAP EPS 75, last four quarters 68, FY2016 or FY2017 in at a derived figure 62); FY2016 a loss and FY2017 distorted, so FY2015 anchors from 2015-02-20 through 2017 |
-| ASML | 2014-2017 | session_01XUZFMmAPWctLZ7W72wmmsy | 12-24 14:23 | running |
+| ASML | 2014-2017 | session_01XUZFMmAPWctLZ7W72wmmsy | 12-24 14:23 | merged: 208 dates, RICH 189, FAIR 17, CHEAP 2 (two-year window 71, three-year 59, exchange of 2012 left in 31, FY2009 kept 25, signals at BEAR 19, FY2013 without Cymer 18, last four quarters 14); hindsight: RICH failed on 185 of 189 |
 | MRVL | 2018-2021 | session_01XUZFMjwz78i64ygUHM8hvN | 12-24 14:39 | running |
 | QCOM | 2018-2021 | session_01XUZFMiDGKeASdDUnF4dEJ8 | 12-24 14:40 | running |
 | TXN | 2018-2021 | session_01XUZFMkMJZUfYrgZJzGVziL | 12-24 14:42 | running |
