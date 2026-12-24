@@ -5544,6 +5544,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Wirtgen purchase stay inside the outlooks that include them; a gain the FY2016 10-K says is outside is a note. The fiscal year is 52/53 weeks (fiscal 2014 had 53), stated from the FY2015 10-K: 0 classes.
   CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K: none applies. CHEAP 34 (all in 2014), FAIR 12, RICH 162 (every date from 2014-11-28); ACCUMULATE 38, BUY 8,
   WATCHLIST 6, AVOID 156. Details: `retro/README.md`, "DE 2014-2017".
+  2018-2021 (209 dates, 2018-01-05 to 2021-12-31, none refused; `gen_de_2018.py`): 2018 ($9.39) and 2019 ($9.94) are the company's own figures without the tax-law adjustments, and the FY2018 outlooks are used without them too.
+  BASE takes the full year's sales outlook from the Q4 FY2018 release and the latest quarter's sales growth from the Q4 FY2019 one, when only outlooks by division are left (none is added up). The 8-K of 2020-03-23 withdraws the FY2020
+  outlook: FY2019's EPS stands for eight dates. From fiscal 2021 two segments replace agriculture and turf: the farm signal is n/r at BASE. The recast 8-K of 2021-03-24 is a vintage. EV and CRYPTO read: neither applies.
+  CHEAP 53, FAIR 52, RICH 104; AVOID 99, WATCHLIST 81, ACCUMULATE 26, BUY 3. Details: `retro/README.md`, "DE 2018-2021".
 <!-- DE notes end -->
 <!-- UBER notes start -->
   UBER (in progress)
