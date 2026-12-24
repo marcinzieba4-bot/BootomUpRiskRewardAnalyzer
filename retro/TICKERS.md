@@ -5942,7 +5942,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-24:* 988 weekly dates, 2008-01-04 to 2026-12-18, 3 refused (February 2014). CHEAP 716, FAIR 96, RICH 176.
 <!-- MBG notes end -->
 <!-- LRCX notes start -->
-  LRCX (Lam Research Corporation, CIK 707549, hundred-and-sixty-eighth ticker): 2008-2013, 314 weekly dates (2008-01-04 to 2013-12-31), none refused. `gen_lrcx.py`, `gen_lrcx_2010.py`, `build_lrcx.py`, own rule-T thresholds.
+  LRCX (Lam Research Corporation, CIK 707549, hundred-and-sixty-eighth ticker): 2008-2017, 522 weekly dates (2008-01-04 to 2017-12-29), none refused. `gen_lrcx.py`, `gen_lrcx_2010.py`, `gen_lrcx_2014.py`, `build_lrcx.py`, own rule-T thresholds.
   The fiscal year ends on the last Sunday of June. Closes as traded; the 10-Ks' 80 quarterly highs and lows of FY2000-FY2009 agree within 0.2%.
   The FY2007 10-K came late (2008-04-01) with FY2004-FY2006 restated: before it the FY2006 10-K's history and $2.34 stand, and the releases give no EPS or inventories (`n/r`, scored BASE). A 10-Q's figures replace a print's
   from its own day (`print_revisions`); the 8-K withdrawing the FY1997-FY2005 statements is text (`notes`).
@@ -5952,7 +5952,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013 (209 dates): GAAP $2.71, $5.79, $1.35, $0.66. FY2013 passes the one-off test narrowly (51% after tax; 0 classes). From the June 2012 quarter margins are GAAP for both quarters (`margin_basis`): the company's own then leave out
   amortization of acquired intangibles. Novellus (agreed 2011-12-16, closed 2012-06-05) is text, then in the reports; growth to June 2013 includes it. Revenue outlooks from the July 2013 release are guides (year-ago level); CLOUD does not apply.
   CHEAP 123, FAIR 10, RICH 76 (every date from 2012-07-27, when $1.35 replaced $5.79); last date RICH, AVOID. BASE is uncapped in 2010 (+266% a year). A cap of +20% moves 17 classes, the last four quarters' EPS 48, a three-year window 35.
-  Next: Q2 FY14 (January 2014), dividends if any, FY2004 leaving with FY2014, themes from 2015. Details: README, "LRCX" and "LRCX 2010-2013". FINDINGS.md and outcome.json are hindsight.
+  2014-2017 (208 dates from 2014-01-10): GAAP $3.62, $3.70, $5.22, $9.24, every year kept by the one-off test; the company's full-year $9.98 (Q4 FY17) leaves out amortization, so it is not used. FY2004 leaves the ten years with FY2014.
+  A revenue guide in every release sets BASE (-9% to +59% a year). First dividend 2014-04-30 ($0.18 a quarter; $0.30, $0.45, $0.50), each rate from the first filing that states it. The KLA-Tencor agreement (2015-10-21 to 2016-10-06) is text.
+  CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION do not apply. CHEAP 28, FAIR 24, RICH 156; last date CHEAP, ACCUMULATE. A five-year window moves 130 classes, a history from FY2010 79, a cap of +20% on BASE 43.
+  Next: Q2 FY18 (January 2018), large tax items against the one-off test, FY2009 leaving with FY2019. Details: README, "LRCX", "LRCX 2010-2013" and "LRCX 2014-2017". FINDINGS.md and outcome.json are hindsight.
 <!-- LRCX notes end -->
 <!-- ORCL notes start -->
   ORCL (Oracle Corporation, CIK 1341439; to January 2006 CIK 777676) 2008-2009: 105 dates (2008-01-04 to 2009-12-31), none refused. Fact sheet `retro/facts/ORCL.json` from `retro/generators/orcl/gen_orcl.py`

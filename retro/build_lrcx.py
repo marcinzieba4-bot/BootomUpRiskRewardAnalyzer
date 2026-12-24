@@ -12,7 +12,7 @@ semiconductor signals and Lam's own rule-T thresholds (retro/templates/lrcx_engi
 The method r2 inputs (decided before any LRCX model was built; retro/README.md, "LRCX"):
   - EPS: GAAP diluted EPS, each year from the latest 10-K public on the date. Lam publishes figures without one-off items ('ongoing') for single
     quarters only, never for a full year. FY2003, a loss, is excluded and takes the years before it, so the history starts with FY2004 and the P/E
-    window on 2003-06-30 (the PFE 2003 and MU FY2003 rule). FY2009, a loss, leaves only itself (the XOM FY2020 rule). FY2010-FY2013 are GAAP too: each passes the one-off test (FY2013 nearly fails it: 51%),
+    window on 2003-06-30 (the PFE 2003 and MU FY2003 rule). FY2009, a loss, leaves only itself (the XOM FY2020 rule). FY2010-FY2017 are GAAP too: each passes the one-off test (FY2013 nearly fails it: 51%),
   - the FY2007 10-K came out nine months late, on 2008-04-01 by the acceptance rule, with FY2003-FY2006 restated for past stock option grants. The
     releases before it give no net income, so no Q4 release extends the history: until that day the FY2006 10-K's figures stand, FY2007 stays the
     current year and FY2006's EPS its EPS (the rollover rule: no EPS exists for the new year). The 8-K that withdraws the FY1997-FY2005
@@ -23,16 +23,19 @@ The method r2 inputs (decided before any LRCX model was built; retro/README.md, 
   - guided margin step: none; the margin signals take the latest quarter's change, on the company's 'ongoing' basis where its releases give one,
     for both quarters compared (the ACN and HAL rule). From the June 2012 quarter the company's figures also leave out the amortization of acquired
     intangible assets, so both quarters are under U.S. GAAP ('margin_basis', the AVGO rule on figures without amortization). Research and selling costs and inventories are as reported,
+  - dividend: none until the 8-K of 2014-04-29 states the first rate; then the latest rate a filing states, a 10-K's or a later 8-K's (the MU and
+    NVDA rule). The first excluded year (FY2003) is named only while the history starts right after it,
   - a figure the release leaves out (inventories in the two selected-results releases) is None and scores BASE (the engine's 'n/r').
 The kind is CYCLICAL on the 10-Ks' own 'the cyclical nature of our business'. OFFSHORE is scoped to IT services; a later theme needs its reading on
-the 10-K then current ('theme_reads'; CLOUD from 2012-10-30). Any event, change of name, dividend or split in the window is refused until its encoding is decided.
+the 10-K then current ('theme_reads'; CLOUD from 2012-10-30, ECOMMERCE, STREAMING and ENERGY_TRANSITION from 2015). Any event, change of name or split in the window is refused until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a release in a release's week. Every
-release came after the close and is dated the next trading day; on a Friday (2008-01-25) it meets that day's close.
+release but that of 2015-10-21 (before the open) came after the close and is dated the next trading day; on a Friday (2008-01-25) it meets that day's close.
 
 Usage
   python3 retro/build_lrcx.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_lrcx.py --weekly 2010-01-01 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
+  python3 retro/build_lrcx.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_lrcx.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/LRCX/20*/ --no-index
 """
@@ -148,6 +151,12 @@ MARGIN_COMMENT = """# margins are the company's own without the items it lists, 
 """
 MARGIN_COMMENT_GAAP = """# margins are those under U.S. GAAP, against the same for the year-ago quarter: the company's own leave out amortization that recurs
 """
+HISTORY_COMMENT = """Lam's history starts with
+# FY2004 (FY2003, a loss, takes the years before it), long enough to measure every rule, so each line is r2's.
+"""
+HISTORY_COMMENT_TEN = """Lam's history holds
+# the ten fiscal years to the latest (FY2009, a loss, is a gap in it), long enough to measure every rule, so each line is r2's.
+"""
 
 
 def check_guide(g):
@@ -174,7 +183,7 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of} is not a trading day")
     fx = retro_tool.split_factor(retro_tool.chart(SYMBOL), as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}      # as traded: the vendor's series times the splits after AS_OF
-    for k in ("events", "company_names", "splits", "dividends"):
+    for k in ("events", "company_names", "splits"):
         assert not [x for x in facts[k] if x["published"] <= as_of], (as_of, k, "needs its encoding first")
     for v in facts["history_vintages"]:            # the fiscal calendar the filings state must match the rule above
         for y, end in v.get("fiscal_year_ends", {}).items():
@@ -262,12 +271,18 @@ def build(as_of, facts, raw, spx, engine, out):
         cat3 = f"(3) A {next_q} revenue guide — none in any filing" + (f"; the {w['doc']} on {w.get('words_short', 'shipments')}: '{w['words'].split(';')[0]}'" if w else "")
         guide_ids = [w["source"]] if w else []
 
-    dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
+    # the dividend: the latest rate a filing states, the 10-K's or a later 8-K's
+    divs = [d for d in facts["dividends"] if h["published"] < d["published"] <= as_of]
+    dividend, dividend_note, cash_text = h["dividend_annual"], h["dividend_note"], h["cash_return_text"]
+    if divs:
+        d = divs[-1]
+        dividend, dividend_note = round(d["quarterly"] * 4, 4), f"{d['note']} ({d['source']})"
+        cash_text = f"a dividend of {d['note']}; on share repurchases: " + cash_text.split("; on share repurchases: ", 1)[1]
     notes = [n for n in facts["notes"] if h["published"] < n["published"] <= as_of]      # a note stands until the next 10-K
     assert all(set(n) <= NOTE_KEYS and n["topic"] in ("history", "buyback", "action") for n in notes), (as_of, "a note with no encoding yet")
     history_note = "; ".join(n["text"] for n in notes if n["topic"] == "history")
     history_note = f"On the history: {history_note}" if history_note else ""
-    cash_return = (latest["cash_return_text"] or h["cash_return_text"]) + "".join(f"; {n['text']}" for n in notes if n["topic"] == "buyback")
+    cash_return = (latest["cash_return_text"] or cash_text) + "".join(f"; {n['text']}" for n in notes if n["topic"] == "buyback")
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -325,7 +340,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange, symbol = h["company"], h["exchange"], h["symbol"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p["extra_sources"]] + [public[i - 1]["source"]] + guide_ids
-           + [n["source"] for n in notes])
+           + [n["source"] for n in notes] + [d["source"] for d in divs[-1:]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {symbol} and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
@@ -338,7 +353,7 @@ def build(as_of, facts, raw, spx, engine, out):
                    "op_margin_bp", "opex_pct", "opex_gap_pp", "inventory_b", "inventory_pct", "inventory_gap_pp", "eps_q", "eps_q_prior")
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
-    first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h["eps_first_excluded"].items()))
+    first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h["eps_first_excluded"].items()) if int(y) + 1 == min(reported(h)))
     rev_text = "; ".join([f"Revenue: {latest['sales_note']}", latest["margin_note"], latest["inventory_note"], latest["eps_note"], latest["activity_note"]]
                          + [f"company action: {n['text']}" for n in notes if n["topic"] == "action"]
                          + [latest[k] if k == "note" else f"the release: '{latest[k]}'" for k in ("note", "outlook") if latest[k]])
@@ -436,6 +451,9 @@ CATALYST_4      = {R(cat4)}
     if latest.get("margin_basis") == "gaap":       # the engine's comment on the quarter's margins, on the print's own basis
         assert engine.count(MARGIN_COMMENT) == 1, "the engine's comment on the quarter's margins moved"
         engine = engine.replace(MARGIN_COMMENT, MARGIN_COMMENT_GAAP)
+    if min(reported(h)) > 2004:                    # the engine's comment on the history, once FY2004 has left the ten years
+        assert engine.count(HISTORY_COMMENT) == 1, "the engine's comment on the history moved"
+        engine = engine.replace(HISTORY_COMMENT, HISTORY_COMMENT_TEN)
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
