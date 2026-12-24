@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  TSLA  ·  Tesla, Inc.  ·  $661.75  ·  RETROSPECTIVE as of 2021-04-01
+  Signal: ◎ ACCUMULATE   Ratio B: 0.92x   Adj gap: -0.10  [FAIRLY VALUED]
+  Point-in-time: 5 sources, latest published 2021-04-01; latest print Q4 2020 (2021-01-28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Automotive                $  39.628  $39.628  $39.628    +0.000    +0.000
+    +30.8% revenues in FY2020
+  Energy generation and st  $   2.901  $ 2.901  $ 2.901    +0.000    +0.000
+    +30.2% revenues in FY2020
+  Services and other        $   3.355  $ 3.355  $ 3.355    +0.000    +0.000
+    +3.6% revenues in FY2020
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  45.884  $45.884  $45.884    +0.000    +0.000
+  FY2021E = FY2020 $31.536B × (1 + 45.5%: no FY21 revenue guide in numbers, Q4 2020 revenue as reported, applied to the year); split pro rata to FY2020 revenues (the 10-K's statement of operations)
+  Q4 2020 (2021-01-28): revenue $10.744B +45.5%; vehicle deliveries +61.2%;
+  automotive gross margin 24.1% (+157.4bp); operating margin 5.35% (+49.0bp); EPS $0.24 vs $0.11
+  Activity: 180,667 vehicles delivered vs 112,095, 179,757 produced; the vehicle average selling price 'declined by 11% YoY as our product mix continued to shift'; automotive revenue $9,314M vs $6,368M (regulatory credits $401M vs $133M), energy $752M vs $436M, services and other $678M vs $580M; operating income $575M vs $359M; EPS GAAP, diluted (the company's non-GAAP $0.80 adds back stock-based compensation, display only)
+  FY21: no revenue, EPS or margin guide in numbers (BASE takes Q4 2020 revenue growth as reported). Outlook: 'Over a multi-year horizon, we expect to achieve 50% average annual growth in vehicle deliveries. In some years we may grow faster, which we expect to be the case in 2021.' (TS68, 2021-01-28: an average over years not named, and 'faster' in 2021 is a one-sided bound, in vehicles and not in revenue: no field); 'We expect our operating margin will continue to grow over time, continuing to reach industry-leading levels with capacity expansion and localization plans underway.' (TS68: words only: no field); 'we currently expect our capital expenditures to be $4.50 to $6.00 billion in 2021 and in each of the next two fiscal years' (TS69: capital spending is a component: display only)
+
+  FY2021E EPS check:  $45.884B × 3.7% pre-tax × (1−25.3%) ÷ 1.124B  =  $1.12  (FY2021E: no EPS guide, FY20's GAAP $0.64 stands)
+  FY2023E BEAR check: $45.884B × 3.7% ÷ 1.124B  =  $1.12  (scenario $0.64)
+  FY2023E BULL check: $45.884B × 4.1% ÷ 1.124B  =  $1.24  (scenario $1.35)
+  Every 1pp of pre-tax margin ≈ $0.30 EPS ≈ $157/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Vehicle deliveries growth          +20.0%   ≥35.0%   ≥50.0%  ≥753.0%    +61.2%  ▲ BULL  ███░
+  Automotive gross margin change    -3790.0bp  ≥-1860.0bp  ≥60.0bp  ≥1910.0bp  +157.4bp  ▲ BULL  ███░
+  Revenue growth                     -41.0%   ≥15.0%   ≥71.0%  ≥387.0%    +45.5%  ◦ BASE  ██░░
+  Opex growth less revenue          +114.0pp  ≤48.0pp  ≤-19.0pp  ≤-365.0pp    -1.0pp  ◦ BASE  ██░░
+  Operating margin change           -2840.0bp  ≥-1190.0bp  ≥460.0bp  ≥9240.0bp   +49.0bp  ◦ BASE  ██░░
+  EV shift: adoption less new rivals   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.40 / 4.00
+  Market composite:   2.30 / 4.00  (back-solved from $662 + 15% hurdle)
+  SCA adjustment:    +0.00  ·  EPP-distance adj -0.20  →  Adj composite 2.20  →  Gap -0.10  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY2020 revenue +28.3%; Q4 deliveries +61.2%, automotive gross margin 24.1%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 1034.0x FY21E vs a 516.0x 1.2-yr median (82nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    ·  Growth vs own history: no FY21 revenue guide in numbers, Q4 2020 revenue as reported +45.5%; no revenue change in the history to compare (one year: the bounds rule, 0)  (+0.00 × 20%  =  +0.000)
+    +  Cash and cash equivalents $19.4B (Q4 2020 update); digital assets (FY2020 10-K): 'we invested an aggregate $1.50 billion in bitcoin under this policy and may acquire and hold digital assets from time to time or long-term', no dividend; share issues and awards reach BASE only through the diluted share count (one count in the history: no term)  (+0.30 × 15%  =  +0.045)
+    +  EV adoption: battery-electric vehicles are Tesla's own product  (+0.20 × 10%  =  +0.020)
+    -  EV rivals (FY2020 10-K): established and new manufacturers enter the same market  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Vehicle deliveries growth           +61.2%    +20.0%  -41.2%  Demand or capacity stops the growth
+  Automotive gross margin change    +157.4bp  -3790.0bp  -3947.4bp  Price cuts and new plants outrun costs
+  Revenue growth                      +45.5%    -41.0%  -86.5%  Lower prices offset the added vehicles
+  Opex growth less revenue            -1.0pp  +114.0pp  +115.0pp  R&D and SG&A grow ahead of revenue
+  Operating margin change            +49.0bp  -2840.0bp  -2889.0bp  Losses return as plants ramp
+  EV shift: adoption less new rivals    +2.0/4    +1.0/4  -1.0/4  Rivals' electric vehicles take the gr…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$316  (model)  /  $110 (defined)
+  Bear probability (proxy model):  11.1%
+
+  KEY TRIGGER: revenue growth went from +39.2% (Q3 2020) to +45.5% (Q4 2020);
+  the bear case needs vehicle deliveries (+61.2% now) and the automotive
+  gross margin (+157bp now) to give way as well. Deliveries move with plant ramps
+  and model changeovers: one quarter's count is not a trend.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.64  (FY2021E: no EPS guide, FY20's GAAP $0.64 stands)
+  Min viable P/E at panic:          496x  [median of calendar-year P/E lows: 2020 112.9x, 2021 879.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $317/share
+  Current $662 vs Updated EPP $317:  +108%  ⚠ far above floor — large drawdown room
+  Bear $110 vs Updated EPP $317:  -65%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Vehicle deliveries growth                   35.0      -26.2   BASE floor (vs +61 now)
+  Automotive gross margin change           -1860.0    -2017.4   BASE floor (vs +157 now)
+  Revenue growth                              15.0      -30.5   BASE floor (vs +46 now)
+  Opex growth less revenue                    48.0      +49.0   BASE floor (vs -1 now)
+  Operating margin change                  -1190.0    -1239.0   BASE floor (vs +49 now)
+  EV shift: adoption less new rivals             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.64 × (1+43.5%)² = $1.32
+  At 516x P/E (conservative):  $680/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $680  (▲18 from $662)
+  Conservative total return:  +3% over 2yr  = +1%/yr
+
+  43.5% EPS growth is what is left once the premium multiple (1034.0x)
+  mean-reverts to 516x. Breakeven at 516x needs FY2023E EPS of $1.28,
+  i.e. 41.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $89.28  –  $900.40  (at 71th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   76% annualized
+  Beta vs broad market: 1.72
+  1-sigma range (1yr):  $161  –  $1,163  ($662 ± 76%)
+  2-sigma range (1yr):  $-340  –  $1,664
+  ────────────────────────────────────────────────────────────
+  Bear $110 requires:  ~1.1σ price move  (within normal vol range)
+  An electric vehicle maker with a 1.7 beta: the stock is +628% off its April
+  low while revenue growth went from +39.2% (Q3 2020) to +45.5% (Q4 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.64  171.5x  $    110    11.1%     12.9%    -1.8pp  Flat EPS (no EPS change in FY20-FY20 to measure: the 0% cap); P/E to its 10th pct
+  BASE        1.35  516.0x  $    697    38.8%     45.2%    -6.4pp  EPS +45.5%/yr (Q4 revenue + margin + buyback); P/E at its 1.2-yr median
+  BULL        1.35  934.3x  $  1,261    42.1%     35.2%    +6.9pp  EPS +45.5%/yr (no FY20-FY20 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       1.35  1148.6x  $  1,551     8.0%      6.6%    +1.3pp  EPS +45.5%/yr (no 2-yr run in FY20-FY20: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $937  /  Market EV: $876  /  Current: $662
+  Conservative EV (2yr, ④): $680 + $0.00 divs = $680 total value
+  Downside (→ Bear $110): 83.4%   Upside (→ Bull $1261): 90.6%   Ratio B 0.92x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $662 the market needs $875 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.30 against a model
+  read of 2.20: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.92x    +108%    -0.10  FAIRLY VALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.56x    +108%    +0.54  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    15.99x    +108%    -1.06  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.86x    +108%    -0.06  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          0.99x    +108%    -0.14  FAIRLY VALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.92x    +108%    +0.20  MODESTLY UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.92x    +107%    -0.10  FAIRLY VALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.92x    +108%    +0.03  FAIRLY VALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q1 2021 update — the next read on deliveries (+61.2% now) and revenue (+45.5% now)
+  (2) Automotive gross margin — +157.4bp in Q4 2020: vehicle prices and regulatory credits against unit costs
+  (3) The FY21 outlook — 'Over a multi-year horizon, we expect to achieve 50% average annual growth in vehicle deliveries. In some years we may grow faster, which we expect to be the case in 2021.' (TS68)
+  (4) Regulatory credits — $401M of Q4 2020 automotive revenue ($133M a year earlier), inside the automotive gross margin as published
+  (5) Capital return at 1034x — no dividend and no buyback: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $317  |  ADD below ~$592  |  TRIM above $1,261
+════════════════════════════════════════════════════════════════════════
+

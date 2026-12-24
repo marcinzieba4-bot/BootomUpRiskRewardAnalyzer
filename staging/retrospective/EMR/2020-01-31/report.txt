@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  EMR  ·  Emerson Electric Co.  ·  $71.63  ·  RETROSPECTIVE as of 2020-01-31
+  Signal: ✕ AVOID   Ratio B: 2.69x   Adj gap: -0.65  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2020-01-31; latest print Q4 FY19 (2019-11-05)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E net sales, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Automation Solutions      $    12.1  $  12.1  $  11.7      +0.0      -0.4
+    +6.7% sales in FY19
+  Climate Technologies      $     4.3  $   4.3  $   4.1      +0.0      -0.2
+    -3.2% sales in FY19
+  Tools & Home Products     $     1.8  $   1.8  $   1.8      +0.0      +0.0
+    +21.5% sales in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    18.2  $  18.2  $  17.6      +0.0      -0.6
+  FY2020E = FY19 $18.37B × (1 − 1.0%: FY20 reported sales guide -3% to 1% (FY2019 10-K), midpoint); split pro rata to FY19 segment sales before eliminations, $M (EM93)
+  Q4 FY19 (2019-11-05): net sales $4.97B +1.7%, underlying +3.0%;
+  operating margin 20.50% (+253.7bp); pre-tax margin 16.62% (+151.8bp); EPS $1.07 vs $0.89 (+20.2%), continuing operations
+  Segment sales: Automation Solutions +4.3%, Climate Technologies -2.2%, Tools & Home Products -4.3%; restructuring costs $55M vs $27M; EPS as the company states it without $0.09 of discrete tax benefits ($1.16 reported; the year-ago $0.89 is without $0.08)
+  FY20 guide: EPS $3.48-3.72 (Q4 FY19 release); underlying sales -2% to 2% (FY2019 10-K); reported sales -3% to 1% (FY2019 10-K), the segment bridge only
+  Emerson's orders in the three months to December 2019, currency included, against a year earlier (percent): 0, after -5 to 0 the month before (EMO112, 2020-01-27, display only)
+
+  FY2020E EPS check:  $18.2B × 16.1% pre-tax × (1−18.6%) ÷ 0.618B  =  $3.86  (FY2020E: the Q4 FY19 release's $3.48-3.72 (the company's figure without restructuring costs and discrete tax items), midpoint $3.60)
+  FY2022E BEAR check: $18.2B × 16.1% ÷ 0.590B  =  $4.04  (scenario $2.74)
+  FY2022E BULL check: $17.6B × 16.5% ÷ 0.590B  =  $4.00  (scenario $3.89)
+  Every 1pp of pre-tax margin ≈ $0.24 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Underlying sales growth            -29.0%  ≥-11.0%    ≥7.0%   ≥12.0%     +3.0%  ◦ BASE  ██░░
+  EPS growth                         -40.0%  ≥-15.0%   ≥10.0%   ≥26.0%    +20.2%  ▲ BULL  ███░
+  Net sales growth                   -29.0%  ≥-10.0%    ≥8.0%   ≥16.0%     +1.7%  ◦ BASE  ██░░
+  Operating margin change           -340.0bp  ≥-160.0bp  ≥20.0bp  ≥60.0bp  +253.7bp  ★ XBULL  ████
+  Pre-tax margin change             -760.0bp  ≥-370.0bp  ≥10.0bp  ≥170.0bp  +151.8bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   3.33 / 4.00  (back-solved from $72 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj +0.00  →  Adj composite 2.68  →  Gap -0.65  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 net sales +5.5%, Automation Solutions +6.7%, Climate Technologies -3.2%, Tools & Home Products +21.5%; Q4 FY19 underlying sales +3%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 19.9x FY20E vs a 19.2x 10-yr median (56th percentile of its own range)  (-0.10 × 25%  =  -0.025)
+    -  Growth vs own history: FY20 underlying sales guide -2% to +2% vs a 3.4% 9-yr median  (-0.34 × 20%  =  -0.068)
+    +  Net debt $4.23B at September 30, 2019 (borrowings less cash and equivalents), dividend $2.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Underlying sales growth              +3.0%    -29.0%  -32.0%  Capital goods demand falls worldwide
+  EPS growth                          +20.2%    -40.0%  -60.2%  Lost volume outruns the cost actions
+  Net sales growth                     +1.7%    -29.0%  -30.7%  Volume and a stronger dollar both cut
+  Operating margin change           +253.7bp  -340.0bp  -593.7bp  Volume and materials squeeze the margin
+  Pre-tax margin change             +151.8bp  -760.0bp  -911.8bp  Rationalization costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers an industrial
+
+  Bear composite:  1.00  →  Bear scenario price: ~$51  (model)  /  $41 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: Underlying sales growth went from +2.0% (Q3 FY19) to +3.0% (Q4 FY19);
+  the bear case needs EPS growth (+20.2% now) and the pre-tax margin
+  (+151.8bp now) to give way as well. Three segments sell
+  to different end markets: the bear needs most of them to fall together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.60  (FY2020E: the Q4 FY19 release's $3.48-3.72 (the company's figure without restructuring costs and discrete tax items), midpoint $3.60)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2010 16.3x, 2011 12.0x, 2012 13.0x, 2013 15.1x, 2014 19.9x, 2015 15.3x, 2016 17.3x, 2017 17.5x, 2018 15.0x, 2019 15.3x, 2020 19.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $54/share
+  Current $72 vs Updated EPP $54:  +33%  moderate distance to floor
+  Bear $41 vs Updated EPP $54:  -24%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Underlying sales growth                    -11.0      -14.0   BASE floor (vs +3 now)
+  EPS growth                                 -15.0      -35.2   BASE floor (vs +20 now)
+  Net sales growth                           -10.0      -11.7   BASE floor (vs +2 now)
+  Operating margin change                   -160.0     -413.7   BASE floor (vs +254 now)
+  Pre-tax margin change                     -370.0     -521.8   BASE floor (vs +152 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.60 × (1+0.2%)² = $3.62
+  At 19x P/E (conservative):  $69/share
+  + Cumul. dividends (2yr):  +$4.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $69  (▼3 from $72)
+  Conservative total return:  +2% over 2yr  = +1%/yr
+
+  At 19.9x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2022E EPS of $3.55,
+  i.e. -0.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $55.98  –  $78.38  (at 70th pct of range)
+  Annual dividend:      $2.00/share  (yield 2.8%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 1.42
+  1-sigma range (1yr):  $56  –  $87  ($72 ± 22%)
+  2-sigma range (1yr):  $40  –  $103
+  ────────────────────────────────────────────────────────────
+  Bear $41 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  A diversified industrial with a 1.4 beta: the stock is +27% off its August
+  low while underlying sales growth went from +2.0% (Q3 FY19) to +3.0% (Q4 FY19).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.74  14.8x  $     41     6.7%      3.1%    +3.7pp  EPS -12.8%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        3.76  19.2x  $     72    23.5%     10.7%   +12.8pp  EPS +2.2%/yr (FY20 underlying guide + margin + buyback); P/E at its 10-yr median
+  BULL        3.89  21.3x  $     83    58.7%     37.4%   +21.3pp  EPS +4.0%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.03  22.3x  $    112    11.1%     48.8%   -37.7pp  EPS +18.2%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $81  /  Market EV: $95  /  Current: $72
+  Conservative EV (2yr, ④): $69 + $4.12 divs = $73 total value
+  Downside (→ Bear $41): 42.8%   Upside (→ Bull $83): 15.9%   Ratio B 2.69x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $72 the market needs $95 in two years —
+  above the BULL case. That is a market composite of 3.33 against a model
+  read of 2.68: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.69x     +33%    -0.65  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.67x     +33%    -0.41  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     9.98x     +33%    -0.87  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.22x     +33%    -0.55  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.90x     +33%    -0.75  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.69x     +33%    -0.35  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.69x     +11%    -0.65  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.69x     +33%    -0.34  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY20 results (the next quarterly release) — the next read on underlying sales (+3.0% now) against FY20 underlying sales guide -2% to +2%
+  (2) Operating margin — +253.7bp in Q4 FY19: volume and price against materials and rationalization costs
+  (3) The FY20 outlook — EPS $3.48-3.72 (Q4 FY19 release); the Q4 FY19 release: 'The U.S. presidential election, continued trade tensions, and an increasing wave of corporate restructuring announcements will pressure global economies, leaving the large capital project cycle – which really hasn’t yet begun in our end markets – stalled'
+  (4) Capital expenditures — $594M in the twelve months to September 30, 2019
+  (5) Capital return at 20x — a dividend of $2.00 a year; $1,250M of shares bought in the twelve months to September 30, 2019: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $54  |  ADD below ~$61  |  TRIM above $83
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  IR  ·  Ingersoll-Rand plc  ·  $62.65  ·  RETROSPECTIVE as of 2014-01-10
+  Signal: ✕ AVOID   Ratio B: 13.02x   Adj gap: -1.31  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2014-01-10; latest print Q3 2013 (2013-10-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenues, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Climate                   $     9.2  $   9.2  $  10.7      +0.0      +1.5
+    -8.7% revenues in FY12
+  Industrial                $     3.0  $   3.0  $   3.5      +0.0      +0.5
+    +3.3% revenues in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    12.2  $  12.2  $  14.2      +0.0      +2.0
+  FY2013E = FY12 $11.99B × (1 + 2.2%: FY13 revenue guide (slides of November 12, 2013, from the spin-off of Allegion)); split pro rata to FY12 net revenues without Allegion, $M: Industrial Technologies as reported, the rest as Climate (IR59, IR65)
+  Q3 2013 (2013-10-18): net revenues $3.75B +4.4%; Climate Control not reported, Industrial +2.9%, Security +0.4%;
+  operating margin 14.0% (+140bp); EPS from continuing operations $1.16 vs $1.08
+  Activity: Climate Solutions $2,026M vs $1,942M, Residential $610M vs $559M, Industrial $722M vs $702M, Security $392M vs $391M; items: restructuring, spin-off costs, impairment and early debt retirement, $0.59 a share, left out; EPS includes a $0.03 gain on a property sale; EPS from continuing operations as reported $0.57
+  FY13 guide: EPS $2.55-2.60 (slides of November 12, 2013, from the spin-off of Allegion: adjusted, pro forma for the company without Allegion ($3.55-3.60 with it)); net revenues +0.9-3.7% in Q4 2013 (Q3 2013 release, in dollars, $3.5-3.6B on the $3,470.2M of Q4 2012 as published); net revenues +2-3% for the year (slides of November 12, 2013, from the spin-off of Allegion, pro forma without Allegion); operating margin, the company without Allegion: an expansion of 50 to 60bp (slides of November 12, 2013, from the spin-off of Allegion)
+
+  FY2013E EPS check:  $12.2B × 7.1% pre-tax × (1−7.4%) ÷ 0.295B  =  $2.70  (FY2013E EPS, guide midpoint ($2.55-2.60, slides of November 12, 2013, from the spin-off of Allegion))
+  FY2015E BEAR check: $12.2B × 7.1% ÷ 0.289B  =  $2.77  (scenario $0.51)
+  FY2015E BULL check: $14.2B × 7.5% ÷ 0.289B  =  $3.40  (scenario $3.11)
+  Every 1pp of pre-tax margin ≈ $0.38 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Climate Control revenue growth      -4.0%    ≥1.0%    ≥6.0%   ≥67.0%       n/r  ◦ BASE  ██░░
+  Industrial Tech revenue growth     -21.0%   ≥-7.0%    ≥7.0%   ≥14.0%     +2.9%  ◦ BASE  ██░░
+  Security Tech revenue growth       -10.0%    ≥0.0%    ≥9.0%   ≥18.0%     +0.4%  ◦ BASE  ██░░
+  Net revenue growth                  -4.0%    ≥2.0%    ≥9.0%   ≥28.0%     +4.4%  ◦ BASE  ██░░
+  Guided operating margin step      -1330.0bp  ≥-600.0bp  ≥130.0bp  ≥240.0bp   +55.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.11 / 4.00  (back-solved from $63 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.80  →  Gap -1.31  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 net revenues -6.1%, operating margin 8.94%; Q3 operating margin 14.0% (+140bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 24.3x FY13E vs a 18.8x 10-yr ex-FY11 median (88th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q4 2013 revenue guide, in dollars, $3.5-3.6B on the $3,470.2M of Q4 2012 as published +0.9-3.7% vs a 7.4% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Total debt about $3.5B at September 30, 2013, dividend $0.84 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Climate Control revenue growth         n/r     -4.0%     n/r  Supermarkets and trailer fleets stop …
+  Industrial Tech revenue growth       +2.9%    -21.0%  -23.9%  Factories cut compressor and tool orders
+  Security Tech revenue growth         +0.4%    -10.0%  -10.4%  Non-residential construction turns down
+  Net revenue growth                   +4.4%     -4.0%   -8.4%  Every segment shrinks at once
+  Guided operating margin step       +55.0bp  -1330.0bp  -1385.0bp  Volume falls faster than costs
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers a diversified in…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$22  (model)  /  $6 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: Net revenue growth went from +2.9% (Q2 2013) to +4.4% (Q3 2013);
+  the bear case needs Security Technologies (+0.4% now) and Industrial Technologies
+  (+2.9% now) to give way as well. Recurring revenue
+  (parts, service, rentals) is the cushion the company points to.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.58  (FY2013E EPS, guide midpoint ($2.55-2.60, slides of November 12, 2013, from the spin-off of Allegion))
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2004 19.3x, 2005 16.5x, 2006 14.5x, 2007 15.1x, 2008 3.6x, 2009 8.0x, 2010 21.7x, 2012 13.0x, 2013 19.0x, 2014 23.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $39/share
+  Current $63 vs Updated EPP $39:  +62%  ⚠ far above floor — large drawdown room
+  Bear $6 vs Updated EPP $39:  -84%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Climate Control revenue growth               1.0        n/r   BASE floor (not reported now)
+  Industrial Tech revenue growth              -7.0       -9.9   BASE floor (vs +3 now)
+  Security Tech revenue growth                 0.0       -0.4   BASE floor (vs +0 now)
+  Net revenue growth                           2.0       -2.4   BASE floor (vs +4 now)
+  Guided operating margin step              -600.0     -655.0   BASE floor (vs +55 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.58 × (1+7.3%)² = $2.96
+  At 18x P/E (conservative):  $53/share
+  + Cumul. dividends (2yr):  +$1.73/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $53  (▼9 from $63)
+  Conservative total return:  -12% over 2yr  = -6%/yr
+
+  7.3% EPS growth is what is left once the premium multiple (24.3x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2015E EPS of $3.38,
+  i.e. 14.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $49.11  –  $71.75  (at 60th pct of range)
+  Annual dividend:      $0.84/share  (yield 1.3%)
+  Realized vol (1yr):   33% annualized
+  Beta vs broad market: 1.49
+  1-sigma range (1yr):  $42  –  $83  ($63 ± 33%)
+  2-sigma range (1yr):  $21  –  $104
+  ────────────────────────────────────────────────────────────
+  Bear $6 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A diversified industrial company with a 1.5 beta: the stock is +27% off its January
+  low while Net revenue growth went from +2.9% (Q2 2013) to +4.4% (Q3 2013).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.51  11.9x  $      6    17.6%      4.1%   +13.5pp  EPS -55.7%/yr (worst year FY03-FY12 ex-FY11, capped at 0%); P/E to its 10th pct
+  BASE        3.07  18.8x  $     58    61.5%     14.4%   +47.1pp  EPS +9.3%/yr (Q4 guide + margin + buyback); P/E at its 10-yr ex-FY11 median
+  BULL        3.11  21.7x  $     67    17.6%     50.1%   -32.5pp  EPS +9.9%/yr (FY03-FY12 ex-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.25  24.7x  $    130     3.3%     31.4%   -28.1pp  EPS +42.8%/yr (best 2-yr run FY03-FY12 ex-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $53  /  Market EV: $83  /  Current: $63
+  Conservative EV (2yr, ④): $53 + $1.73 divs = $55 total value
+  Downside (→ Bear $6): 90.4%   Upside (→ Bull $67): 6.9%   Ratio B 13.02x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $63 the market needs $83 in two years —
+  above the BULL case. That is a market composite of 3.11 against a model
+  read of 1.80: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      13.02x     +62%    -1.31  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.81x     +62%    -0.94  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +62%    -1.53  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          7.71x     +62%    -1.25  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         24.11x     +62%    -1.36  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            13.02x     +62%    -1.01  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                13.02x     +35%    -1.21  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   13.02x     +62%    -1.15  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2013 results (the next quarterly release) — the next read on Security Technologies (+0.4% now) and Industrial Technologies (+2.9% now)
+  (2) Operating margin — +140bp in Q3 2013: volume and mix against price and productivity
+  (3) The FY13 EPS guide — $2.55-2.60 (slides of November 12, 2013, from the spin-off of Allegion)
+  (4) End markets — the Q3 2013 release: 'Revenues of $3.7 billion in the third quarter, up 4 percent compared with 2012'
+  (5) Capital return at 24x — a dividend of $0.84 a year; 'the company repurchased approximately 5 million shares for approximately $320 million': management's own read of the multiple
+  ✕ AVOID  |  EPP floor $39  |  ADD below ~$49  |  TRIM above $67
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,217 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TSLA",
+ "company": "Tesla, Inc.",
+ "as_of": "2022-06-10",
+ "price_date": "2022-06-10",
+ "price": 696.69,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric vehicle signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2021 10-K: 'We design, develop, manufacture, sell and lease high-performance fully electric vehicles and energy generation and storage systems, and offer services related to our products.' It says 'an automotive industry that is generally competitive, cyclical and volatile': the industry's cycle; the 10-K does not call the company's own earnings cyclical, so the kind is DURABLE (label only); EV is live and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': Tesla sells the battery-electric vehicles, so it is on the side that displaces, and EV stays on the watch list, never the disrupted franchise; ENERGY_TRANSITION is scoped to reserves and refining, which Tesla does not own (it sells solar and storage); CRYPTO is scoped to payments networks, banks and exchanges: the FY2021 10-K holds bitcoin as a treasury asset ('we invested certain of such cash in bitcoin and also accepted bitcoin as a form of payment for sales of certain of our products in specified regions, subject to applicable laws, and suspended this practice in May 2021'), which is not a payments business at risk (text only); OFFSHORE, CLOUD, ECOMMERCE and STREAMING name no maker of vehicles",
+  "theme_watch": [
+   {
+    "theme": "EV",
+    "status": "live; Tesla on the displacing side",
+    "reason": "Live: battery-electric vehicles displace combustion powertrains, and they are Tesla's product. The FY2021 10-K names the condition ('Our future growth and success are dependent upon consumers’ demand for electric vehicles and specifically our vehicles') and the rivals ('many established and new automobile manufacturers have entered or have announced plans to enter the market for electric and other alternative fuel vehicles'). The stock trades at 142x FY22E, a discount to its own history within its own window. Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing rivals' electric vehicles as a substitute for Tesla's."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY2021 10-K: 'We design, develop, manufacture, sell and lease high-performance fully electric vehicles and energy generation and storage systems, and offer services related to our products.' It says 'an automotive industry that is generally competitive, cyclical and volatile': the industry's cycle; the 10-K does not call the company's own earnings cyclical, so the kind is DURABLE (label only); EV is live and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': Tesla sells the battery-electric vehicles, so it is on the side that displaces, and EV stays on the watch list, never the disrupted franchise; ENERGY_TRANSITION is scoped to reserves and refining, which Tesla does not own (it sells solar and storage); CRYPTO is scoped to payments networks, banks and exchanges: the FY2021 10-K holds bitcoin as a treasury asset ('we invested certain of such cash in bitcoin and also accepted bitcoin as a form of payment for sales of certain of our products in specified regions, subject to applicable laws, and suspended this practice in May 2021'), which is not a payments business at risk (text only); OFFSHORE, CLOUD, ECOMMERCE and STREAMING name no maker of vehicles. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.00x; +25% to EPP floor; model-vs-market gap +1.98; conservative 2yr +302%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.0,
+  "ratio_b_fmt": "0.00x",
+  "epp": 558.6,
+  "epp_gap_pct": 24.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.85,
+  "sca": 0.35,
+  "adj_composite": 3.2,
+  "market_composite": 1.22,
+  "adj_gap": 1.98,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 302.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.9,
+    "pe": 134.4,
+    "price": 659,
+    "desc": "EPS +0.0%/yr (worst year FY20-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 15.25,
+    "pe": 188.0,
+    "price": 2867,
+    "desc": "EPS +76.4%/yr (Q1 revenue + margin + buyback); P/E at its 2.4-yr median"
+   },
+   "BULL": {
+    "eps": 287.23,
+    "pe": 268.2,
+    "price": 77035,
+    "desc": "EPS +665.6%/yr (FY20-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 287.23,
+    "pe": 658.2,
+    "price": 189055,
+    "desc": "EPS +665.6%/yr (no 2-yr run in FY20-FY21: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 24.7,
+   "adj_gap": 1.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 302.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.0,
+   "epp_gap_pct": 24.7,
+   "adj_gap": 2.03,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 302.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 24.7,
+   "adj_gap": 1.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 302.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 24.7,
+   "adj_gap": 1.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 302.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 24.7,
+   "adj_gap": 1.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 302.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 24.7,
+   "adj_gap": 2.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 302.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 21.5,
+   "adj_gap": 1.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 302.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 24.7,
+   "adj_gap": 1.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 302.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "TSLA (retrospective, 2022-06-10) ◉ BUY — Ratio B 0.00x (5.4% downside to Bear $659 / +10957.3% upside to Bull $77035) | Adj composite 3.20 vs market 1.22: gap +1.98 [UNDERVALUED] | +25% above the EPP floor $559 (114x FY22E $4.90) | Conservative 2-yr case: +302.3% total (+151.1%/yr) | At 142.2x FY22E the 15% hurdle price $921 sits at or below the BASE case; revenue +80.5% and deliveries +67.7% in Q1 2022, forward revenues +80.5% (no FY22 revenue guide in numbers, Q1 2022 revenue as reported); EV is live with Tesla on the displacing side; no dated evidence prices it as a threat to Tesla.",
+ "sources": [
+  {
+   "id": "TS81",
+   "published": "2022-02-07",
+   "filed": "2022-02-04 20:11 ET (after the close)",
+   "accession": "0000950170-22-000796",
+   "title": "Tesla FY2021 10-K",
+   "supports": "the consolidated statements of operations: revenues by line, income from operations, taxes, net income per share and its weighted average shares for three years; Item 5: the dividend policy; Items 1, 1A and 7: the business, its industry, competition and digital assets, capital expenditures",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm"
+  },
+  {
+   "id": "TS80",
+   "published": "2022-01-27",
+   "filed": "2022-01-26 16:26 ET (after the close)",
+   "accession": "0001564590-22-002476",
+   "title": "Tesla Q4 2021 and FY2021 update (8-K, exhibit 99.1)",
+   "supports": "the financial summary, the operational summary and the statement of operations (printed as images: slides slide-d3xf3rmixic.jpg, slide-l2yjg5me1hh.jpg, slide-gglk22dtkeu.jpg, slide-pf1omgq0axi.jpg); the text on revenue and prices; the outlook",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022002476/tsla-ex991_209.htm"
+  },
+  {
+   "id": "TS83",
+   "published": "2022-04-21",
+   "filed": "2022-04-20 16:12 ET (after the close)",
+   "accession": "0001564590-22-014917",
+   "title": "Tesla Q1 2022 update (8-K, exhibit 99.1)",
+   "supports": "the financial summary, the operational summary and the statement of operations (printed as images: slides slide-uaw4imv3qiq.jpg, slide-tl5b4d2flpu.jpg, slide-xfubvxzwnbw.jpg); the text on revenue and prices; the outlook",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022014917/tsla-ex991_151.htm"
+  },
+  {
+   "id": "TS84",
+   "published": "2022-04-25",
+   "filed": "2022-04-22 21:36 ET (after the close)",
+   "accession": "0000950170-22-006034",
+   "title": "Tesla Q1 2022 10-Q",
+   "supports": "the consolidated statement of operations: total revenues and net income per share for the quarter and the year to date; the capital expenditures the company expects",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022006034/tsla-20220331.htm"
+  },
+  {
+   "id": "TS65",
+   "published": "2020-08-12",
+   "filed": "2020-08-11 17:07 ET (after the close)",
+   "accession": "0001564590-20-039353",
+   "title": "Tesla 8-K of 2020-08-11 (exhibit 99.1, the five-for-one split)",
+   "supports": "the five-for-one split in the form of a stock dividend: record, distribution and trading dates",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459020039353/tsla-ex991_6.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-06-10",
+   "title": "Yahoo Finance daily prices, Tesla, Inc. common stock (Nasdaq: TSLA) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TSLA/history",
+   "supports": "close $696.69 as traded on AS_OF, 52-week range, realized vol, beta, the 2.4-yr P/E distribution from the first year with income (2020-01-02); prices before 2020-08-31 on the five-for-one split's basis (TS65)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

@@ -1,0 +1,252 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HD",
+ "company": "The Home Depot, Inc.",
+ "as_of": "2024-01-05",
+ "price_date": "2024-01-05",
+ "price": 342.94,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); home-improvement-retail signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Home Depot: 'The Home Depot, Inc. is the world’s largest home improvement retailer based on net sales for fiscal 2022'; 'Our financial performance depends significantly on the stability of the housing and home improvement markets' (the FY2022 10-K's own words): a home improvement retailer whose demand follows housing and home improvement spending by its own account; ECOMMERCE is live (from 2015-01-01) and its risk factor on online retailers puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Home Depot",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Home Depot's own FY2022 10-K says 'The internet facilitates competitive entry, price transparency, and comparison shopping, increasing the level of competition we face.' At the same time it sells online itself: online sales were 14.2% of fiscal 2022 net sales, up 7.4%. The stock trades at 22.8x FY23E — a premium. The theme registry dates the market's pricing of e-commerce to 2017-06-16 (Amazon agrees to buy Whole Foods; grocers and food retailers sell off the same day), evidence that names no home improvement retailer. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of Home Depot's store sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Home Depot: 'The Home Depot, Inc. is the world’s largest home improvement retailer based on net sales for fiscal 2022'; 'Our financial performance depends significantly on the stability of the housing and home improvement markets' (the FY2022 10-K's own words): a home improvement retailer whose demand follows housing and home improvement spending by its own account; ECOMMERCE is live (from 2015-01-01) and its risk factor on online retailers puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Home Depot. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.77x; +34% to EPP floor; model-vs-market gap -1.72; conservative 2yr -7%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.77,
+  "ratio_b_fmt": "0.77x",
+  "epp": 255.34,
+  "epp_gap_pct": 34.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.65,
+  "sca": -0.1,
+  "adj_composite": 1.55,
+  "market_composite": 3.27,
+  "adj_gap": -1.72,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -7.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 15.02,
+    "pe": 17.4,
+    "price": 261,
+    "desc": "Flat EPS (worst year FY13-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 12.82,
+    "pe": 20.4,
+    "price": 262,
+    "desc": "EPS -7.6%/yr (FY23 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 20.92,
+    "pe": 21.5,
+    "price": 450,
+    "desc": "EPS +18.0%/yr (FY13-FY22 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 22.76,
+    "pe": 23.0,
+    "price": 523,
+    "desc": "EPS +23.1%/yr (best 2-yr run FY13-FY22); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 34.3,
+   "adj_gap": -1.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.42,
+   "epp_gap_pct": 34.3,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.06,
+   "epp_gap_pct": 34.3,
+   "adj_gap": -2.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.62,
+   "epp_gap_pct": 34.3,
+   "adj_gap": -1.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.96,
+   "epp_gap_pct": 34.3,
+   "adj_gap": -1.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 34.3,
+   "adj_gap": -1.42,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 14.2,
+   "adj_gap": -1.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 34.3,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -7.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "HD (retrospective, 2024-01-05) ◎ ACCUMULATE — Ratio B 0.77x (23.9% downside to Bear $261 / +31.2% upside to Bull $450) | Adj composite 1.55 vs market 3.27: gap -1.72 [OVERVALUED] | +34% above the EPP floor $255 (17x FY23E $15.02) | Conservative 2-yr case: -7.4% total (-3.7%/yr) | At 22.8x FY23E the 15% hurdle price $454 sits above the BULL case; comparable store sales -3.1% in Q3 FY23, forward sales -4% to -3% (FY23 sales growth guide); e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "HD90",
+   "published": "2023-03-16",
+   "filed": "accepted 2023-03-15 16:22 ET, after the close: counts from 2023-03-16",
+   "title": "The Home Depot, Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495023000059/0000354950-23-000059.txt",
+   "supports": "history vintage FY2022: 2020-2022; the 'why'; the dividend; online competition"
+  },
+  {
+   "id": "HD68",
+   "published": "2018-03-23",
+   "filed": "accepted 2018-03-22 16:56 ET, after the close: counts from 2018-03-23",
+   "title": "The Home Depot, Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495018000019/0000354950-18-000019.txt",
+   "supports": "history vintage FY2017: 2013-2017; the 'why'; the dividend; online competition"
+  },
+  {
+   "id": "HD69",
+   "published": "2019-03-29",
+   "filed": "accepted 2019-03-28 16:42 ET, after the close: counts from 2019-03-29",
+   "title": "The Home Depot, Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495019000010/0000354950-19-000010.txt",
+   "supports": "history vintage FY2018: 2014-2018; the 'why'; the dividend; online competition"
+  },
+  {
+   "id": "HD70",
+   "published": "2020-03-26",
+   "filed": "accepted 2020-03-25 16:41 ET, after the close: counts from 2020-03-26",
+   "title": "The Home Depot, Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495020000015/0000354950-20-000015.txt",
+   "supports": "history vintage FY2019: 2015-2019; the 'why'; the dividend; online competition"
+  },
+  {
+   "id": "HD71",
+   "published": "2021-03-25",
+   "filed": "accepted 2021-03-24 16:46 ET, after the close: counts from 2021-03-25",
+   "title": "The Home Depot, Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495021000089/0000354950-21-000089.txt",
+   "supports": "history vintage FY2020: 2016-2020; the 'why'; the dividend; online competition"
+  },
+  {
+   "id": "HD89",
+   "published": "2022-03-24",
+   "filed": "accepted 2022-03-23 16:25 ET, after the close: counts from 2022-03-24",
+   "title": "The Home Depot, Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495022000070/0000354950-22-000070.txt",
+   "supports": "history vintage FY2021: 2019-2021; the 'why'; the dividend; online competition"
+  },
+  {
+   "id": "HD100",
+   "published": "2023-02-21",
+   "filed": "accepted 2023-02-21 06:03 ET, before the open",
+   "title": "The Home Depot, Inc. Q4 FY22 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495023000025/0000354950-23-000025.txt",
+   "supports": "Q4 FY22: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2023 outlook, the full year"
+  },
+  {
+   "id": "HD101",
+   "published": "2023-05-16",
+   "filed": "accepted 2023-05-16 06:06 ET, before the open",
+   "title": "The Home Depot, Inc. Q1 FY23 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495023000110/0000354950-23-000110.txt",
+   "supports": "Q1 FY23: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2023 outlook"
+  },
+  {
+   "id": "HD102",
+   "published": "2023-08-15",
+   "filed": "accepted 2023-08-15 06:18 ET, before the open",
+   "title": "The Home Depot, Inc. Q2 FY23 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495023000180/0000354950-23-000180.txt",
+   "supports": "Q2 FY23: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2023 outlook"
+  },
+  {
+   "id": "HD103",
+   "published": "2023-11-14",
+   "filed": "accepted 2023-11-14 06:11 ET, before the open",
+   "title": "The Home Depot, Inc. Q3 FY23 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495023000228/0000354950-23-000228.txt",
+   "supports": "Q3 FY23: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2023 outlook"
+  },
+  {
+   "id": "HD0P",
+   "published": "2024-01-05",
+   "title": "Yahoo Finance daily prices, HD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HD/history",
+   "supports": "close $342.94 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

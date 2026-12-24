@@ -1,0 +1,264 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TDG",
+ "company": "TransDigm Group Incorporated",
+ "as_of": "2026-06-18",
+ "price_date": "2026-06-18",
+ "price": 1328.31,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aircraft components signals with TransDigm's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "the FY2025 10-K: 'is a leading global designer, producer and supplier of highly engineered aircraft components that are critical to the safe and effective operation of nearly all commercial and military aircraft worldwide.'; 'We estimate that approximately 55% of our net sales in fiscal year 2025 were generated from the aftermarket'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our commercial business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage, databases and data-center outsourcing, and the company's 10-K names no cloud computing; ECOMMERCE to shops, malls and their distribution, and the 10-K names no e-commerce; STREAMING to television networks and pay-TV, which the 10-K does not name; ENERGY_TRANSITION to oil, gas and coal reserves and refining, and the company holds none; EV to combustion-engine cars, their parts and fuel retail, and the 10-K names no electric vehicle; CRYPTO to payments networks, banks and exchanges, and the 10-K names no cryptocurrency; GENAI to software seats, service hours, information, search and education content, and the 10-K names artificial intelligence only as a risk to data protection and security ('The rapid evolution and increased adoption of artificial intelligence (“AI”) technologies may intensify these risks.'), not as a substitute for its products, which are physical aircraft components; GLP1 to snacks, beverages and sleep-apnea, diabetes and cardiac devices, and the 10-K names no weight-loss drug), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "the FY2025 10-K: 'is a leading global designer, producer and supplier of highly engineered aircraft components that are critical to the safe and effective operation of nearly all commercial and military aircraft worldwide.'; 'We estimate that approximately 55% of our net sales in fiscal year 2025 were generated from the aftermarket'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our commercial business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage, databases and data-center outsourcing, and the company's 10-K names no cloud computing; ECOMMERCE to shops, malls and their distribution, and the 10-K names no e-commerce; STREAMING to television networks and pay-TV, which the 10-K does not name; ENERGY_TRANSITION to oil, gas and coal reserves and refining, and the company holds none; EV to combustion-engine cars, their parts and fuel retail, and the 10-K names no electric vehicle; CRYPTO to payments networks, banks and exchanges, and the 10-K names no cryptocurrency; GENAI to software seats, service hours, information, search and education content, and the 10-K names artificial intelligence only as a risk to data protection and security ('The rapid evolution and increased adoption of artificial intelligence (“AI”) technologies may intensify these risks.'), not as a substitute for its products, which are physical aircraft components; GLP1 to snacks, beverages and sleep-apnea, diabetes and cardiac devices, and the 10-K names no weight-loss drug), so the watch list is empty. cyclical (obsolescence risk 2/5); price fair; Ratio B 1.18x; +37% to EPP floor; model-vs-market gap +0.30; conservative 2yr +27%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.18,
+  "ratio_b_fmt": "1.18x",
+  "epp": 968.8,
+  "epp_gap_pct": 37.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.2,
+  "sca": 0.243,
+  "adj_composite": 2.443,
+  "market_composite": 2.14,
+  "adj_gap": 0.3,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 27.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 13.69,
+    "pe": 25.7,
+    "price": 351.83,
+    "desc": "EPS -37.1%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 44.83,
+    "pe": 39.3,
+    "price": 1761.82,
+    "desc": "EPS +13.8%/yr (FY26 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 44.83,
+    "pe": 48.1,
+    "price": 2156.32,
+    "desc": "EPS +13.8%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 73.22,
+    "pe": 58.4,
+    "price": 4276.05,
+    "desc": "EPS +45.5%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.18,
+   "epp_gap_pct": 37.1,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 27.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.7,
+   "epp_gap_pct": 37.1,
+   "adj_gap": 0.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 27.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.35,
+   "epp_gap_pct": 37.1,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 27.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.08,
+   "epp_gap_pct": 37.1,
+   "adj_gap": 0.38,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 27.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.29,
+   "epp_gap_pct": 37.1,
+   "adj_gap": 0.23,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 27.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.18,
+   "epp_gap_pct": 37.1,
+   "adj_gap": 0.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 27.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.18,
+   "epp_gap_pct": 23.8,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 27.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.18,
+   "epp_gap_pct": 37.1,
+   "adj_gap": 0.51,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 27.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "TDG (retrospective, 2026-06-18) ◐ WATCHLIST — Ratio B 1.18x (73.5% downside to Bear $351.83 / +62.3% upside to Bull $2156.32) | Adj composite 2.44 vs market 2.14: gap +0.30 [MODESTLY UNDERVALUED] | +37% above the EPP floor $968.80 (28x FY26E $34.60) | Conservative 2-yr case: +27.1% total (+13.5%/yr) | At 38.4x FY26E the 15% hurdle price $1,756.69 sits at or below the BASE case; organic sales +11.0% and EBITDA As Defined margin -149bp in Q2 FY26, forward net sales +16.6-18% (FY26 sales guide); no theme in the registry is live for an aircraft components maker on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "TD202",
+   "published": "2025-11-13",
+   "filed": "accepted by EDGAR 2025-11-12 16:06 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, FY2025 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000081/0001260221-25-000081.txt",
+   "supports": "the FY2025 history vintage; the business and risk sentences"
+  },
+  {
+   "id": "TD122",
+   "published": "2018-11-06",
+   "filed": "accepted by EDGAR 2018-11-06 07:29 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY18 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000068/0001260221-18-000068.txt",
+   "supports": "the Q4 FY18 print, the FY2018 figures without the one-time tax benefit and the FY2019 guide"
+  },
+  {
+   "id": "TD201",
+   "published": "2025-11-12",
+   "filed": "accepted by EDGAR 2025-11-12 07:18 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY25 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000078/0001260221-25-000078.txt",
+   "supports": "the Q4 FY25 print, the FY2025 figures and the FY2026 guide"
+  },
+  {
+   "id": "TD205",
+   "published": "2026-02-03",
+   "filed": "accepted by EDGAR 2026-02-03 07:19 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY26 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000015/0001260221-26-000015.txt",
+   "supports": "the Q1 FY26 print and the FY2026 guide"
+  },
+  {
+   "id": "TD210",
+   "published": "2026-05-05",
+   "filed": "accepted by EDGAR 2026-05-05 07:17 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q2 FY26 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000039/0001260221-26-000039.txt",
+   "supports": "the Q2 FY26 print and the FY2026 guide"
+  },
+  {
+   "id": "TD203",
+   "published": "2025-12-31",
+   "filed": "accepted by EDGAR 2025-12-31 08:33 ET, before the open",
+   "title": "TransDigm Group Incorporated, Stellant agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000084/0001260221-25-000084.txt",
+   "supports": "the agreed purchase of Stellant Systems"
+  },
+  {
+   "id": "TD204",
+   "published": "2026-01-16",
+   "filed": "accepted by EDGAR 2026-01-16 08:33 ET, before the open",
+   "title": "TransDigm Group Incorporated, Jet Parts Engineering and Victor Sierra agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000002/0001260221-26-000002.txt",
+   "supports": "the agreed purchase of Jet Parts Engineering and Victor Sierra Aviation"
+  },
+  {
+   "id": "TD206",
+   "published": "2026-02-17",
+   "filed": "accepted by EDGAR 2026-02-13 16:15 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Debt for the purchases (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312526051416/0001193125-26-051416.txt",
+   "supports": "the subordinated notes and term loans of February 2026"
+  },
+  {
+   "id": "TD207",
+   "published": "2026-04-07",
+   "filed": "accepted by EDGAR 2026-04-07 09:19 ET, before the open",
+   "title": "TransDigm Group Incorporated, Jet Parts Engineering and Victor Sierra purchase completed (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000031/0001260221-26-000031.txt",
+   "supports": "the completed purchase of Jet Parts Engineering and Victor Sierra Aviation"
+  },
+  {
+   "id": "TD208",
+   "published": "2026-04-14",
+   "filed": "accepted by EDGAR 2026-04-14 08:22 ET, before the open",
+   "title": "TransDigm Group Incorporated, Preliminary Q2 FY26 figures (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000033/0001260221-26-000033.txt",
+   "supports": "preliminary sales and EBITDA As Defined of Q2 FY26"
+  },
+  {
+   "id": "TD209",
+   "published": "2026-04-20",
+   "filed": "accepted by EDGAR 2026-04-17 16:15 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Additional debt (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312526161564/0001193125-26-161564.txt",
+   "supports": "the additional notes and term loans of April 2026"
+  },
+  {
+   "id": "TD1",
+   "published": "2006-03-15",
+   "filed": "accepted by EDGAR 2006-03-15 12:45 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Prospectus of the initial public offering (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000104746906003436/0001047469-06-003436.txt",
+   "supports": "the listing; rule T's FY2002-FY2004 changes (FY2003 the prospectus's combined twelve months)"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-06-18",
+   "title": "Yahoo Finance daily prices, TransDigm Group Incorporated common stock (NYSE: TDG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TDG/history",
+   "supports": "close $1328.31 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2016-06-20 (cash dividends, the special ones of October 2009, October 2012, July 2013, June 2014, October 2016, August 2017, August 2019, December 2019, August 2022, November 2023, October 2024 and September 2025 included, are not adjusted for)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

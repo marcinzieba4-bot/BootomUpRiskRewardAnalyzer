@@ -1,0 +1,222 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DE",
+ "company": "Deere & Company",
+ "as_of": "2015-08-14",
+ "price_date": "2015-08-14",
+ "price": 94.34,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); farm and construction equipment signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: no 10-K read to date calls the business cyclical; the FY2014 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields and government policies, including the amount and timing of government payments' and 'All of the company’s businesses and its reported results are affected by general economic conditions in the global markets in which the company operates'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2014 10-K does not contain the word 'cloud', and Deere sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: Deere is a manufacturer, not a retailer or distributor; the FY2014 10-K does not contain the words 'e-commerce' or 'online' and says 'John Deere manufactures its agriculture and turf equipment for sale primarily through independent retail dealer networks'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2014 10-K contains neither 'streaming' nor 'television')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "DURABLE: no 10-K read to date calls the business cyclical; the FY2014 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields and government policies, including the amount and timing of government payments' and 'All of the company’s businesses and its reported results are affected by general economic conditions in the global markets in which the company operates'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2014 10-K does not contain the word 'cloud', and Deere sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: Deere is a manufacturer, not a retailer or distributor; the FY2014 10-K does not contain the words 'e-commerce' or 'online' and says 'John Deere manufactures its agriculture and turf equipment for sale primarily through independent retail dealer networks'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2014 10-K contains neither 'streaming' nor 'television'). durable franchise (obsolescence risk 2/5); price rich; Ratio B 6.38x; +87% to EPP floor; model-vs-market gap -1.39; conservative 2yr -24%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 6.38,
+  "ratio_b_fmt": "6.38x",
+  "epp": 50.34,
+  "epp_gap_pct": 87.4,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.85,
+  "sca": -0.1,
+  "adj_composite": 1.65,
+  "market_composite": 3.04,
+  "adj_gap": -1.39,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -23.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.04,
+    "pe": 9.6,
+    "price": 20,
+    "desc": "EPS -39.6%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.77,
+    "pe": 12.4,
+    "price": 59,
+    "desc": "EPS -7.6%/yr (Q3 sales outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.14,
+    "pe": 14.9,
+    "price": 106,
+    "desc": "EPS +13.0%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 13.06,
+    "pe": 16.6,
+    "price": 217,
+    "desc": "EPS +52.8%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 6.38,
+   "epp_gap_pct": 87.4,
+   "adj_gap": -1.39,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -23.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.97,
+   "epp_gap_pct": 87.4,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -23.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 87.4,
+   "adj_gap": -1.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -23.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 4.75,
+   "epp_gap_pct": 87.4,
+   "adj_gap": -1.34,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -23.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 8.7,
+   "epp_gap_pct": 87.4,
+   "adj_gap": -1.44,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -23.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 6.38,
+   "epp_gap_pct": 87.4,
+   "adj_gap": -1.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -23.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 6.38,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -1.39,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -23.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 6.38,
+   "epp_gap_pct": 87.4,
+   "adj_gap": -1.25,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -23.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "DE (retrospective, 2015-08-14) ✕ AVOID — Ratio B 6.38x (78.8% downside to Bear $20 / +12.4% upside to Bull $106) | Adj composite 1.65 vs market 3.04: gap -1.39 [OVERVALUED] | +87% above the EPP floor $50 (9x FY15E $5.59) | Conservative 2-yr case: -23.6% total (-11.8%/yr) | At 16.9x FY15E the 15% hurdle price $125 sits above the BULL case; agriculture and turf sales -24.6% and construction and forestry sales +2.1% in Q2 FY15, forward sales -11% (Q3 FY15 equipment sales outlook (about -17% as reported, currency -6 points)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "DR69",
+   "published": "2014-12-19",
+   "filed": "accepted 2014-12-19 10:46 ET, before the close",
+   "title": "Deere & Company, FY2014 Form 10-K (accession 0001104659-14-087794)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465914087794/a14-20671_110k.htm",
+   "supports": "the FY2014 history vintage: 2005-2014; the business, demand and theme sentences"
+  },
+  {
+   "id": "DR29",
+   "published": "2006-11-21",
+   "filed": "accepted 2006-11-21 09:40 ET, before the close",
+   "title": "Deere & Company, Q4 and full-year FY2006 results slides (8-K, Exhibit 99.3) (accession 0001104659-06-076798)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465906076798/a06-23993_2ex99d3.htm",
+   "supports": "2006 EPS without special items"
+  },
+  {
+   "id": "DR30",
+   "published": "2009-11-25",
+   "filed": "accepted 2009-11-25 09:06 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2009 results slides (8-K, Exhibit 99.3) (accession 0001104659-09-066992)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465909066992/a09-34111_1ex99d3.htm",
+   "supports": "2009 EPS without the goodwill impairment and voluntary separations"
+  },
+  {
+   "id": "DR68",
+   "published": "2014-11-26",
+   "filed": "accepted 2014-11-26 09:00 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2014 results (8-K, Exhibit 99.1) (accession 0001104659-14-083524)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465914083524/a14-25036_18k.htm",
+   "supports": "the Q4 FY2014 print, the FY2014 figures and the FY2015 outlook"
+  },
+  {
+   "id": "DR70",
+   "published": "2015-02-20",
+   "filed": "accepted 2015-02-20 09:00 ET, before the open",
+   "title": "Deere & Company, Q1 FY2015 results (8-K, Exhibit 99.1) (accession 0001104659-15-012398)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465915012398/a15-4639_18k.htm",
+   "supports": "the Q1 FY2015 print and the outlook"
+  },
+  {
+   "id": "DR71",
+   "published": "2015-05-22",
+   "filed": "accepted 2015-05-22 09:00 ET, before the open",
+   "title": "Deere & Company, Q2 FY2015 results (8-K, Exhibit 99.1) (accession 0001104659-15-040168)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465915040168/a15-11823_18k.htm",
+   "supports": "the Q2 FY2015 print and the outlook"
+  },
+  {
+   "id": "DR66",
+   "published": "2014-05-29",
+   "filed": "accepted 2014-05-29 14:22 ET, before the close",
+   "title": "Deere & Company, Q2 FY2014 Form 10-Q (accession 0001104659-14-042322)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465914042322/a14-7721_110q.htm",
+   "supports": "the quarterly dividend of 60 cents"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-08-14",
+   "title": "Yahoo Finance daily prices, Deere & Company common stock (NYSE: DE) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DE/history",
+   "supports": "close $94.34 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

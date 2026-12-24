@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  IR  ·  Ingersoll-Rand plc  ·  $133.81  ·  RETROSPECTIVE as of 2019-12-13
+  Signal: ◉ BUY   Ratio B: 0.56x   Adj gap: -0.26  [MODESTLY OVERVALUED]
+  Point-in-time: 22 sources, latest published 2019-12-13; latest print Q3 2019 (2019-10-29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Climate                   $    12.9  $  12.9  $  14.0      +0.0      +1.1
+    +10.5% revenues in FY18
+  Industrial                $     3.5  $   3.5  $   3.8      +0.0      +0.3
+    +9.7% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    16.4  $  16.4  $  17.8      +0.0      +1.4
+  FY2019E = FY18 $15.67B × (1 + 4.5%: FY19 revenue guide (Q4 2018 release)); split pro rata to FY18 net revenues by segment, $M (IR97)
+  Q3 2019 (2019-10-29): net revenues $4.34B +7.8%; Industrial +10.2%, Climate Control and Security not reported;
+  operating margin 15.8% (+70bp); EPS from continuing operations $1.99 vs $1.75
+  Activity: Climate $3,471M vs $3,239M, Industrial $873M vs $792M; items: restructuring costs of $24.5M, costs of the purchase of Precision Flow Systems of $7.7M and of the Industrial separation of $29.0M left out ($0.21 a share); tax benefits and restructuring left out of the year-ago quarter; EPS from continuing operations as reported $1.78
+  FY19 guide: EPS $6.40 (Q3 2019 release: continuing operations, adjusted: without restructuring and the costs of the purchase of Precision Flow Systems and of the Industrial separation); no growth stated for the whole company for Q4 2019; net revenues +5-6% for the year (Q4 2018 release, organic, without currency and purchases (+4 to +5% as reported)); no margin guide in numbers
+
+  FY2019E EPS check:  $16.4B × 11.3% pre-tax × (1−19.6%) ÷ 0.245B  =  $6.09  (FY2019E EPS, guide ($6.40, Q3 2019 release))
+  FY2021E BEAR check: $16.4B × 11.3% ÷ 0.230B  =  $6.49  (scenario $6.40)
+  FY2021E BULL check: $17.8B × 11.7% ÷ 0.230B  =  $7.29  (scenario $9.79)
+  Every 1pp of pre-tax margin ≈ $0.54 EPS ≈ $10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Climate Control revenue growth      -4.0%    ≥1.0%    ≥6.0%   ≥67.0%       n/r  ◦ BASE  ██░░
+  Industrial Tech revenue growth     -21.0%   ≥-7.0%    ≥7.0%   ≥14.0%    +10.2%  ▲ BULL  ███░
+  Security Tech revenue growth       -10.0%    ≥0.0%    ≥9.0%   ≥18.0%       n/r  ◦ BASE  ██░░
+  Net revenue growth                  -4.0%    ≥2.0%    ≥9.0%   ≥28.0%     +7.8%  ◦ BASE  ██░░
+  Operating margin change           -1330.0bp  ≥-600.0bp  ≥130.0bp  ≥240.0bp   +70.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   2.39 / 4.00  (back-solved from $134 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj -0.10  →  Adj composite 2.13  →  Gap -0.26  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 net revenues +10.4%, operating margin 12.83%; Q3 operating margin 15.8% (+70bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.9x FY19E vs a 18.2x 10-yr median (78th percentile of its own range)  (-0.47 × 25%  =  -0.117)
+    +  Growth vs own history: FY19 revenue guide, organic, without currency and purchases (+4 to +5% as reported) +5-6% vs a 4.4% 9-yr median  (+0.11 × 20%  =  +0.022)
+    +  Total debt about $5.6B at September 30, 2019, dividend $2.12 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Climate Control revenue growth         n/r     -4.0%     n/r  Supermarkets and trailer fleets stop …
+  Industrial Tech revenue growth      +10.2%    -21.0%  -31.2%  Factories cut compressor and tool orders
+  Security Tech revenue growth           n/r    -10.0%     n/r  Non-residential construction turns down
+  Net revenue growth                   +7.8%     -4.0%  -11.8%  Every segment shrinks at once
+  Operating margin change            +70.0bp  -1330.0bp  -1400.0bp  Volume falls faster than costs
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers a diversified in…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$114  (model)  /  $97 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: Net revenue growth went from +3.9% (Q2 2019) to +7.8% (Q3 2019);
+  the bear case needs net revenues (+7.8% now) and the Industrial segment
+  (+10.2% now) to give way as well. Recurring revenue
+  (parts, service, rentals) is the cushion the company points to.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.40  (FY2019E EPS, guide ($6.40, Q3 2019 release))
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2009 42.9x, 2010 21.0x, 2011 12.7x, 2012 12.4x, 2013 18.3x, 2014 16.1x, 2015 13.6x, 2016 11.8x, 2017 16.6x, 2018 14.3x, 2019 14.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $90/share
+  Current $134 vs Updated EPP $90:  +49%  ⚠ far above floor — large drawdown room
+  Bear $97 vs Updated EPP $90:  +8%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Climate Control revenue growth               1.0        n/r   BASE floor (not reported now)
+  Industrial Tech revenue growth              -7.0      -17.2   BASE floor (vs +10 now)
+  Security Tech revenue growth                 0.0        n/r   BASE floor (not reported now)
+  Net revenue growth                           2.0       -5.8   BASE floor (vs +8 now)
+  Operating margin change                   -600.0     -670.0   BASE floor (vs +70 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.40 × (1+6.6%)² = $7.27
+  At 18x P/E (conservative):  $131/share
+  + Cumul. dividends (2yr):  +$4.37/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $131  (▼3 from $134)
+  Conservative total return:  +1% over 2yr  = +1%/yr
+
+  6.6% EPS growth is what is left once the premium multiple (20.9x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2021E EPS of $7.19,
+  i.e. 6.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $85.15  –  $134.71  (at 98th pct of range)
+  Annual dividend:      $2.12/share  (yield 1.6%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 1.00
+  1-sigma range (1yr):  $107  –  $161  ($134 ± 20%)
+  2-sigma range (1yr):  $79  –  $188
+  ────────────────────────────────────────────────────────────
+  Bear $97 requires:  ~1.3σ price move  (within normal vol range)
+  A diversified industrial company with a 1.0 beta: the stock is +55% off its December
+  low while Net revenue growth went from +3.9% (Q2 2019) to +7.8% (Q3 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        6.40  15.1x  $     97    14.7%     11.3%    +3.4pp  EPS +0.0%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        7.55  18.2x  $    137    51.3%     39.4%   +11.9pp  EPS +8.6%/yr (FY19 guide + margin + buyback); P/E at its 10-yr median
+  BULL        9.79  20.3x  $    199    28.6%     41.4%   -12.8pp  EPS +23.7%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      16.04  23.7x  $    380     5.4%      7.8%    -2.4pp  EPS +58.3%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $162  /  Market EV: $177  /  Current: $134
+  Conservative EV (2yr, ④): $131 + $4.37 divs = $135 total value
+  Downside (→ Bear $97): 27.5%   Upside (→ Bull $199): 48.7%   Ratio B 0.56x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $134 the market needs $177 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.39 against a model
+  read of 2.13: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.56x     +49%    -0.26  MODESTLY OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.30x     +49%    +0.13  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.95x     +49%    -0.54  OVERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.47x     +49%    -0.19  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.67x     +49%    -0.32  MODESTLY OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.56x     +49%    +0.04  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.56x     +23%    -0.16  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.56x     +49%    -0.07  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2019 results (the next quarterly release) — the next read on net revenues (+7.8% now) and the Industrial segment (+10.2% now)
+  (2) Operating margin — +70bp in Q3 2019: volume and mix against price and productivity
+  (3) The FY19 EPS guide — $6.40 (Q3 2019 release)
+  (4) End markets — the Q3 2019 release: 'Reported revenues up 8 percent and organic revenues* up 6 percent led by the Climate segment'
+  (5) Capital return at 21x — a dividend of $2.12 a year; 'Year to date, the Company has returned approximately $883 million to shareholders through share repurchases ($500 million) and dividends ($383 million)': management's own read of the multiple
+  ◉ BUY  |  EPP floor $90  |  ADD below ~$116  |  TRIM above $199
+════════════════════════════════════════════════════════════════════════
+

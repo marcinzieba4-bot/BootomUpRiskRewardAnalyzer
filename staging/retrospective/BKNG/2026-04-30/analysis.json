@@ -1,0 +1,263 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BKNG",
+ "company": "Booking Holdings Inc.",
+ "as_of": "2026-04-30",
+ "price_date": "2026-04-30",
+ "price": 168.36,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); online travel signals with priceline.com's own rule-T thresholds; the P/E window after FY2005",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Booking.com is the world's leading brand for booking online accommodation reservations, based on room nights booked' 'We operate in highly competitive and rapidly evolving global markets for travel and restaurant reservation services.' 'sales of travel services often decline during periods of perceived or actual adverse economic conditions and times of political or economic uncertainty' (FY2025 10-K); the disruption themes live in taxonomy_eras.json on this date are out of scope for a seller of online travel reservations: OFFSHORE is scoped to IT services, CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': its FY2025 10-K names cloud computing only as infrastructure it uses ('we increasingly rely upon public cloud infrastructure'); ECOMMERCE (live from 2015-01-01) to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the company is itself an e-commerce seller of reservations: its FY2025 10-K says it has 'established widely used and recognized e-commerce brands'; STREAMING (live from 2015-08-04) to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': its FY2025 10-K does not name streaming; ENERGY_TRANSITION (live from 2015-12-12) to 'decarbonisation strands oil, gas and coal reserves and refining': its FY2025 10-K does not name carbon or decarbonisation; EV (live from 2020-01-01) to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': its FY2025 10-K does not name electric vehicles; CRYPTO (live from 2020-10-21) to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': its FY2025 10-K does not name crypto-currencies; GENAI (live from 2022-11-30) to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': its FY2025 10-K names generative AI assistants of large technology platforms as competitors for the booking itself ('These offerings may reduce consumers choosing to visit dedicated online travel platforms, reducing direct traffic, bookings, and customer relationships.'), and the scope does not name travel reservations; GLP1 (live from 2023-08-08) to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': its FY2025 10-K does not name obesity drugs; so the watch list is empty; the travel-demand and competition words are a cycle and a competitive field, not a theme",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Booking.com is the world's leading brand for booking online accommodation reservations, based on room nights booked' 'We operate in highly competitive and rapidly evolving global markets for travel and restaurant reservation services.' 'sales of travel services often decline during periods of perceived or actual adverse economic conditions and times of political or economic uncertainty' (FY2025 10-K); the disruption themes live in taxonomy_eras.json on this date are out of scope for a seller of online travel reservations: OFFSHORE is scoped to IT services, CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': its FY2025 10-K names cloud computing only as infrastructure it uses ('we increasingly rely upon public cloud infrastructure'); ECOMMERCE (live from 2015-01-01) to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the company is itself an e-commerce seller of reservations: its FY2025 10-K says it has 'established widely used and recognized e-commerce brands'; STREAMING (live from 2015-08-04) to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': its FY2025 10-K does not name streaming; ENERGY_TRANSITION (live from 2015-12-12) to 'decarbonisation strands oil, gas and coal reserves and refining': its FY2025 10-K does not name carbon or decarbonisation; EV (live from 2020-01-01) to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': its FY2025 10-K does not name electric vehicles; CRYPTO (live from 2020-10-21) to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': its FY2025 10-K does not name crypto-currencies; GENAI (live from 2022-11-30) to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': its FY2025 10-K names generative AI assistants of large technology platforms as competitors for the booking itself ('These offerings may reduce consumers choosing to visit dedicated online travel platforms, reducing direct traffic, bookings, and customer relationships.'), and the scope does not name travel reservations; GLP1 (live from 2023-08-08) to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': its FY2025 10-K does not name obesity drugs; so the watch list is empty; the travel-demand and competition words are a cycle and a competitive field, not a theme. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.42x; +16% to EPP floor; model-vs-market gap +0.38; conservative 2yr +17%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.42,
+  "ratio_b_fmt": "0.42x",
+  "epp": 145.7,
+  "epp_gap_pct": 15.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.95,
+  "sca": 0.058,
+  "adj_composite": 2.007,
+  "market_composite": 1.63,
+  "adj_gap": 0.38,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 16.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.09,
+    "pe": 18.1,
+    "price": 110.23,
+    "desc": "EPS -4.1%/yr (worst year FY16-FY25 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.71,
+    "pe": 26.9,
+    "price": 207.4,
+    "desc": "EPS +7.9%/yr (Q2 2026 guide YoY + margin + buyback); P/E at its 10-yr ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 8.95,
+    "pe": 34.2,
+    "price": 306.09,
+    "desc": "EPS +16.3%/yr (FY16-FY25 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 27.6,
+    "pe": 75.6,
+    "price": 2086.56,
+    "desc": "EPS +104.1%/yr (best 2-yr run FY16-FY25 ex-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.42,
+   "epp_gap_pct": 15.6,
+   "adj_gap": 0.38,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": 15.6,
+   "adj_gap": 0.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.92,
+   "epp_gap_pct": 15.6,
+   "adj_gap": -0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 16.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.37,
+   "epp_gap_pct": 15.6,
+   "adj_gap": 0.42,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.48,
+   "epp_gap_pct": 15.6,
+   "adj_gap": 0.33,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.42,
+   "epp_gap_pct": 15.6,
+   "adj_gap": 0.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.42,
+   "epp_gap_pct": 1.7,
+   "adj_gap": 0.38,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.42,
+   "epp_gap_pct": 15.6,
+   "adj_gap": 0.5,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "BKNG (retrospective, 2026-04-30) ◉ BUY — Ratio B 0.42x (34.5% downside to Bear $110.23 / +81.8% upside to Bull $306.09) | Adj composite 2.01 vs market 1.63: gap +0.38 [MODESTLY UNDERVALUED] | +16% above the EPP floor $145.70 (22x FY26E $6.62) | Conservative 2-yr case: +16.7% total (+8.3%/yr) | At 25.4x FY26E the 15% hurdle price $222.66 sits between the BASE and BULL cases; revenue +16.2% YoY in Q1 2026, forward revenues +2-4% (Q2 2026 revenue guide (Q1 2026 release, constant currency)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PC111",
+   "published": "2026-02-19",
+   "filed": "accepted 2026-02-18 17:13 ET, after the close: counts from 2026-02-19",
+   "title": "Booking Holdings FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/0001075531-26-000009.txt",
+   "supports": "history vintage FY2025; the 'why'"
+  },
+  {
+   "id": "PC106",
+   "published": "2025-02-21",
+   "filed": "accepted 2025-02-20 17:12 ET, after the close: counts from 2025-02-21",
+   "title": "Booking Holdings FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553125000010/0001075531-25-000010.txt",
+   "supports": "history vintage FY2024; the 'why'"
+  },
+  {
+   "id": "PC101",
+   "published": "2024-02-23",
+   "filed": "accepted 2024-02-22 17:21 ET, after the close: counts from 2024-02-23",
+   "title": "Booking Holdings FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553124000014/0001075531-24-000014.txt",
+   "supports": "history vintage FY2023; the 'why'"
+  },
+  {
+   "id": "PC96",
+   "published": "2023-02-24",
+   "filed": "accepted 2023-02-23 17:20 ET, after the close: counts from 2023-02-24",
+   "title": "Booking Holdings FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553123000016/0001075531-23-000016.txt",
+   "supports": "history vintage FY2022; the 'why'"
+  },
+  {
+   "id": "PC91",
+   "published": "2022-02-24",
+   "filed": "accepted 2022-02-23 17:19 ET, after the close: counts from 2022-02-24",
+   "title": "Booking Holdings FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553122000008/0001075531-22-000008.txt",
+   "supports": "history vintage FY2021; the 'why'"
+  },
+  {
+   "id": "PC86",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-24 17:20 ET, after the close: counts from 2021-02-25",
+   "title": "Booking Holdings FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553121000019/0001075531-21-000019.txt",
+   "supports": "history vintage FY2020; the 'why'"
+  },
+  {
+   "id": "PC79",
+   "published": "2020-02-27",
+   "filed": "accepted 2020-02-26 17:08 ET, after the close: counts from 2020-02-27",
+   "title": "Booking Holdings FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553120000011/0001075531-20-000011.txt",
+   "supports": "history vintage FY2019; the 'why'"
+  },
+  {
+   "id": "PC73",
+   "published": "2019-02-28",
+   "filed": "accepted 2019-02-27 17:10 ET, after the close: counts from 2019-02-28",
+   "title": "Booking Holdings FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553119000009/0001075531-19-000009.txt",
+   "supports": "history vintage FY2018; the 'why'"
+  },
+  {
+   "id": "PC3",
+   "published": "2004-03-15",
+   "filed": "accepted 2004-03-15 15:13 ET, during the session",
+   "title": "priceline.com FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465904007430/0001104659-04-007430.txt",
+   "supports": "rule T: 2000 against 1999 (Item 6), 2002 against 2001 (advertising); the listing; the one-for-six reverse split"
+  },
+  {
+   "id": "PC110",
+   "published": "2026-02-19",
+   "filed": "accepted 2026-02-18 16:02 ET, after the close: counts from 2026-02-19",
+   "title": "Booking Holdings Q4 2025 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000008/0001075531-26-000008.txt",
+   "supports": "Q4 2025 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance, the quarterly dividend"
+  },
+  {
+   "id": "PC113",
+   "published": "2026-04-29",
+   "filed": "accepted 2026-04-28 16:03 ET, after the close: counts from 2026-04-29",
+   "title": "Booking Holdings Q1 2026 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000024/0001075531-26-000024.txt",
+   "supports": "Q1 2026 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance, the quarterly dividend"
+  },
+  {
+   "id": "PC112",
+   "published": "2026-04-06",
+   "filed": "accepted 2026-04-02 16:34 ET, after the close: counts from 2026-04-06",
+   "title": "Booking Holdings 8-K on the twenty-five-for-one stock split",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000095015726000465/0000950157-26-000465.txt",
+   "supports": "the split and its first trading day"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-04-30",
+   "title": "Yahoo Finance daily prices, BKNG (series key BKNG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BKNG/history",
+   "supports": "close $168.36 as traded on AS_OF (the series on the AS_OF share basis), 52-week range, realized vol, beta, the 10-yr ex-FY20 P/E distribution from 2016-05-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

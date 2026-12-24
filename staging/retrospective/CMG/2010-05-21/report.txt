@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  CMG  ·  Chipotle Mexican Grill, Inc.  ·  $135.77  ·  RETROSPECTIVE as of 2010-05-21
+  Signal: ◉ BUY   Ratio B: 0.15x   Adj gap: +0.07  [FAIRLY VALUED]
+  The line: common stock, a single class: 'all trading in Chipotle common stock will be under the ticker symbol CMG'
+  Point-in-time: 8 sources, latest published 2010-05-21; latest print Q1 2010 (public 2010-04-22)
+════════════════════════════════════════════════════════════════════════
+
+  REVENUE BRIDGE  (FY2010E revenue, USD m  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Line                             FY2010E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Restaurant sales              $  1755.3  $1755.3  $2804.2      +0.0    +1048.9
+    +14.0% in FY09
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  1755.3  $1755.3  $2804.2      +0.0    +1048.9
+  FY2010E = FY09 $1,518.4M × (1 + 15.6%: Q1 2010 revenue growth applied to the year (no FY10 revenue guide in numbers)); split pro rata to FY09 revenue by line of the statement of income
+  Q1 2010 (public 2010-04-22): revenue $409.7M +15.6%; comparable restaurant sales +4.3%; 976 restaurants (+13.2%);
+  restaurant level margin 26.12% (+259.2bp); operating margin 14.96% (+334.1bp); diluted EPS $1.19 vs $0.78
+  'Comparable restaurant sales growth was driven by increased traffic in the quarter.'; average restaurant sales $1.736M over twelve months
+  No FY10 EPS, revenue or margin guide in numbers. Outlook (CG21), components, no field: 2010: '120-130 new restaurant openings', 'Mid single digit comparable restaurant sales growth', 'An effective tax rate of approximately 38.5%'
+
+  FY2010E EPS check:  $1,755.3M × 13.45% pre-tax × (1−37.9%) ÷ 31.81M  =  $4.61  (FY2010E: no EPS guide in numbers, FY09's $3.95 stands)
+  FY2012E BEAR check: $1,755.3M × 13.45% ÷ 34.73M  =  $4.22  (scenario $3.95)
+  FY2012E BULL check: $2,804.2M × 13.85% ÷ 34.73M  =  $6.95  (scenario $12.11)
+  Every 1pp of pre-tax margin ≈ $0.34 EPS ≈ $12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable restaurant sales         +7.0%   ≥10.0%   ≥14.0%   ≥24.0%     +4.3%  ⚠ BEAR  █░░░
+  Restaurant level margin change    -60.0bp  ≥90.0bp  ≥230.0bp  ≥540.0bp  +259.2bp  ▲ BULL  ███░
+  Revenue growth                     +11.0%   ≥31.0%   ≥52.0%   ≥94.0%    +15.6%  ⚠ BEAR  █░░░
+  Restaurants in operation           +13.0%   ≥19.0%   ≥26.0%   ≥35.0%    +13.2%  ⚠ BEAR  █░░░
+  Operating margin change           +20.0bp  ≥260.0bp  ≥500.0bp  ≥1160.0bp  +334.1bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.70 / 4.00
+  Market composite:   1.55 / 4.00  (back-solved from $136 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj -0.10  →  Adj composite 1.62  →  Gap +0.07  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY09 revenue +14.0% on comparable restaurant sales +2.2%, 956 company-operated restaurants at the year's end; Q1 restaurants +13.2%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 34.4x FY10E vs a 33.9x 4.3-yr median (51st percentile of its own range)  (-0.02 × 25%  =  -0.005)
+    -  Growth vs own history: no FY10 revenue guide in numbers, Q1 2010 revenue +15.6% vs a 31.1% 5-yr median  (-0.50 × 20%  =  -0.100)
+    +  Balance sheet (FY2009 10-K): cash and securities $269.6M, deemed landlord financing $3.9M, free cash flow $143.5M, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable restaurant sales          +4.3%     +7.0%   +2.7%  Customer visits fall faster than pric…
+  Restaurant level margin change    +259.2bp   -60.0bp  -319.2bp  Food and labor costs outrun menu prices
+  Revenue growth                      +15.6%    +11.0%   -4.6%  Openings slow and comparable sales stall
+  Restaurants in operation            +13.2%    +13.0%   -0.2%  Fewer openings from a larger base
+  Operating margin change           +334.1bp   +20.0bp  -314.1bp  Overheads stop falling as a share of …
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$133  (model)  /  $78 (defined)
+  Bear probability (proxy model):  36.7%
+
+  KEY TRIGGER: comparable restaurant sales went from +2.0% (Q4 2009) to +4.3% (Q1 2010);
+  the bear case needs fewer customer visits while the restaurant level margin (+259.2bp now)
+  and new restaurants no longer cover it. The release: 'Comparable restaurant sales growth was driven by increased traffic in the quarter.'
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.95  (FY2010E: no EPS guide in numbers, FY09's $3.95 stands)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2006 32.4x, 2007 25.8x, 2008 16.4x, 2009 12.0x, 2010 21.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $83/share
+  Current $136 vs Updated EPP $83:  +64%  ⚠ far above floor — large drawdown room
+  Bear $78 vs Updated EPP $83:  -6%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable restaurant sales                 10.0       +5.7   BASE floor (vs +4 now)
+  Restaurant level margin change              90.0     -169.2   BASE floor (vs +259 now)
+  Revenue growth                              31.0      +15.4   BASE floor (vs +16 now)
+  Restaurants in operation                    19.0       +5.8   BASE floor (vs +13 now)
+  Operating margin change                    260.0      -74.1   BASE floor (vs +334 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.95 × (1+9.1%)² = $4.70
+  At 33x P/E (conservative):  $155/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $155  (▲19 from $136)
+  Conservative total return:  +14% over 2yr  = +7%/yr
+
+  At 34.4x the multiple is not more than a tenth above its 33x median, so the
+  conservative case is a growth question: breakeven at 33x needs FY2012E EPS of $4.11,
+  i.e. 2.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $73.33  –  $148.87  (at 83th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%; none paid)
+  Realized vol (1yr):   35% annualized
+  Beta vs broad market: 0.98
+  1-sigma range (1yr):  $88  –  $183  ($136 ± 35%)
+  2-sigma range (1yr):  $41  –  $231
+  ────────────────────────────────────────────────────────────
+  Bear $78 requires:  ~1.2σ price move  (within normal vol range)
+  A fast-casual restaurant company with a 1.0 beta: the stock is +82% off its May
+  low while comparable restaurant sales went from +2.0% (Q4 2009) to +4.3% (Q1 2010).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.95  19.8x  $     78    36.7%     48.9%   -12.2pp  Flat EPS (worst year FY04-FY09, capped at 0%); P/E to its 10th pct
+  BASE        4.88  33.9x  $    165    47.2%     38.1%    +9.1pp  EPS +11.1%/yr (Q1 revenue less net share issuance); P/E at its 4.3-yr median
+  BULL       12.11  42.9x  $    520    13.5%     10.9%    +2.6pp  EPS +75.1%/yr (FY04-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      21.07  49.4x  $  1,041     2.6%      2.1%    +0.5pp  EPS +130.9%/yr (best 2-yr run FY04-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $203  /  Market EV: $179  /  Current: $136
+  Conservative EV (2yr, ④): $155 + $0.00 divs = $155 total value
+  Downside (→ Bear $78): 42.5%   Upside (→ Bull $520): 283.0%   Ratio B 0.15x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $136 the market needs $180 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.55 against a model
+  read of 1.62: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.15x     +64%    +0.07  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.09x     +64%    +0.27  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.26x     +64%    -0.33  MODESTLY OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.14x     +64%    +0.10  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.16x     +64%    +0.04  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.15x     +64%    +0.37  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.15x     +43%    +0.07  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.15x     +64%    +0.16  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2010 results — the next read on comparable restaurant sales (+4.3% now) and customer visits
+  (2) Restaurant level margin — +259.2bp in Q1 2010: menu prices against food, labor and occupancy costs
+  (3) FY10 EPS against FY09's $3.95 — the company gives no fiscal-year EPS guide in numbers
+  (4) Food costs — 30.2% of revenue in Q1 2010 against 31.0% a year before; labor 25.4% against 26.4%
+  (5) Capital return at 34x — a second program: 'The repurchases, if any, will be limited to a total aggregate purchase price of $100 million, exclusive of commissions.' (8-K, November 2009); no dividend
+  ◉ BUY  |  EPP floor $83  |  ADD below ~$140  |  TRIM above $520
+════════════════════════════════════════════════════════════════════════
+

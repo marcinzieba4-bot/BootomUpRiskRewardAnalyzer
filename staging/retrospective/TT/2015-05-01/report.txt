@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  IR  ·  Ingersoll-Rand plc  ·  $66.85  ·  RETROSPECTIVE as of 2015-05-01
+  Signal: ✕ AVOID   Ratio B: 2.35x   Adj gap: -0.38  [MODESTLY OVERVALUED]
+  Point-in-time: 15 sources, latest published 2015-05-01; latest print Q1 2015 (2015-04-23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenues, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Climate                   $    10.3  $  10.3  $  11.7      +0.0      +1.4
+    +4.9% revenues in FY14
+  Industrial                $     3.1  $   3.1  $   3.6      +0.0      +0.5
+    +2.6% revenues in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    13.4  $  13.4  $  15.3      +0.0      +1.9
+  FY2015E = FY14 $12.89B × (1 + 4.5%: FY15 revenue guide (Q1 2015 release)); split pro rata to FY14 net revenues by segment, $M (IR73)
+  Q1 2015 (2015-04-23): net revenues $2.89B +6.1%; Industrial +6.9%, Climate Control and Security not reported;
+  operating margin 6.4% (+40bp); EPS from continuing operations $0.38 vs $0.29
+  Activity: Climate $2,158M vs $2,041M, Industrial $729M vs $682M; items: restructuring, the inventory step-up of a purchase and a $42.6M currency loss in Venezuela left out ($0.16 a share); restructuring left out of the year-ago quarter; EPS from continuing operations as reported $0.22
+  FY15 guide: EPS $3.66-3.81 (Q1 2015 release: continuing operations, adjusted: without restructuring and other one-time costs); net revenues +5-6% in Q2 2015 (Q1 2015 release, organic, without currency and purchases (+4 to +5% as reported)); net revenues +4-5% for the year (Q1 2015 release, organic, without currency and purchases (+4 to +5% as reported)); no margin guide in numbers
+
+  FY2015E EPS check:  $13.4B × 9.6% pre-tax × (1−24.3%) ÷ 0.269B  =  $3.61  (FY2015E EPS, guide midpoint ($3.66-3.81, Q1 2015 release))
+  FY2017E BEAR check: $13.4B × 9.6% ÷ 0.255B  =  $3.79  (scenario $0.23)
+  FY2017E BULL check: $15.3B × 10.0% ÷ 0.255B  =  $4.51  (scenario $4.35)
+  Every 1pp of pre-tax margin ≈ $0.38 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Climate Control revenue growth      -4.0%    ≥1.0%    ≥6.0%   ≥67.0%       n/r  ◦ BASE  ██░░
+  Industrial Tech revenue growth     -21.0%   ≥-7.0%    ≥7.0%   ≥14.0%     +6.9%  ◦ BASE  ██░░
+  Security Tech revenue growth       -10.0%    ≥0.0%    ≥9.0%   ≥18.0%       n/r  ◦ BASE  ██░░
+  Net revenue growth                  -4.0%    ≥2.0%    ≥9.0%   ≥28.0%     +6.1%  ◦ BASE  ██░░
+  Operating margin change           -1330.0bp  ≥-600.0bp  ≥130.0bp  ≥240.0bp   +40.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   2.52 / 4.00  (back-solved from $67 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.15  →  Gap -0.38  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 net revenues +4.4%, operating margin 10.99%; Q1 operating margin 6.4% (+40bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 17.9x FY15E vs a 18.3x 10-yr ex-FY11 median (43rd percentile of its own range)  (+0.12 × 25%  =  +0.030)
+    -  Growth vs own history: Q2 2015 revenue guide, organic, without currency and purchases (+4 to +5% as reported) +5-6% vs a 6.0% 9-yr median  (-0.05 × 20%  =  -0.010)
+    +  Total debt about $4.5B at March 31, 2015, dividend $1.16 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Climate Control revenue growth         n/r     -4.0%     n/r  Supermarkets and trailer fleets stop …
+  Industrial Tech revenue growth       +6.9%    -21.0%  -27.9%  Factories cut compressor and tool orders
+  Security Tech revenue growth           n/r    -10.0%     n/r  Non-residential construction turns down
+  Net revenue growth                   +6.1%     -4.0%  -10.1%  Every segment shrinks at once
+  Operating margin change            +40.0bp  -1330.0bp  -1370.0bp  Volume falls faster than costs
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers a diversified in…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$26  (model)  /  $3 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: Net revenue growth went from +4.6% (Q4 2014) to +6.1% (Q1 2015);
+  the bear case needs net revenues (+6.1% now) and the Industrial segment
+  (+6.9% now) to give way as well. Recurring revenue
+  (parts, service, rentals) is the cushion the company points to.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.73  (FY2015E EPS, guide midpoint ($3.66-3.81, Q1 2015 release))
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2005 16.5x, 2006 14.5x, 2007 15.1x, 2008 3.6x, 2009 14.3x, 2010 21.0x, 2012 12.4x, 2013 18.3x, 2014 16.1x, 2015 16.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $56/share
+  Current $67 vs Updated EPP $56:  +19%  moderate distance to floor
+  Bear $3 vs Updated EPP $56:  -95%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Climate Control revenue growth               1.0        n/r   BASE floor (not reported now)
+  Industrial Tech revenue growth              -7.0      -13.9   BASE floor (vs +7 now)
+  Security Tech revenue growth                 0.0        n/r   BASE floor (not reported now)
+  Net revenue growth                           2.0       -4.1   BASE floor (vs +6 now)
+  Operating margin change                   -600.0     -640.0   BASE floor (vs +40 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.73 × (1+6.0%)² = $4.19
+  At 18x P/E (conservative):  $75/share
+  + Cumul. dividends (2yr):  +$2.39/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $75  (▲9 from $67)
+  Conservative total return:  +16% over 2yr  = +8%/yr
+
+  At 17.9x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2017E EPS of $3.58,
+  i.e. -2.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $52.47  –  $69.42  (at 85th pct of range)
+  Annual dividend:      $1.16/share  (yield 1.7%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 1.22
+  1-sigma range (1yr):  $54  –  $80  ($67 ± 19%)
+  2-sigma range (1yr):  $41  –  $93
+  ────────────────────────────────────────────────────────────
+  Bear $3 requires:  ~5.0σ price move  (unusual — requires fundamental break)
+  A diversified industrial company with a 1.2 beta: the stock is +25% off its October
+  low while Net revenue growth went from +4.6% (Q4 2014) to +6.1% (Q1 2015).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.23  13.1x  $      3    17.6%      8.9%    +8.7pp  EPS -75.1%/yr (worst year FY05-FY14 ex-FY11, capped at 0%); P/E to its 10th pct
+  BASE        4.35  18.3x  $     80    61.5%     31.1%   +30.3pp  EPS +8.0%/yr (Q2 guide + margin + buyback); P/E at its 10-yr ex-FY11 median
+  BULL        4.35  21.6x  $     94    17.6%     50.4%   -32.8pp  EPS +8.0%/yr (FY05-FY14 ex-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.44  25.7x  $    166     3.3%      9.5%    -6.2pp  EPS +31.3%/yr (best 2-yr run FY05-FY14 ex-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $72  /  Market EV: $88  /  Current: $67
+  Conservative EV (2yr, ④): $75 + $2.39 divs = $78 total value
+  Downside (→ Bear $3): 95.5%   Upside (→ Bull $94): 40.6%   Ratio B 2.35x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $67 the market needs $88 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.52 against a model
+  read of 2.15: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.35x     +19%    -0.38  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.39x     +19%    +0.12  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     4.86x     +19%    -0.83  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.12x     +19%    -0.31  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.64x     +19%    -0.46  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.35x     +19%    -0.08  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.35x      -1%    -0.17  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.35x     +19%    -0.17  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2015 results (the next quarterly release) — the next read on net revenues (+6.1% now) and the Industrial segment (+6.9% now)
+  (2) Operating margin — +40bp in Q1 2015: volume and mix against price and productivity
+  (3) The FY15 EPS guide — $3.66-3.81 (Q1 2015 release)
+  (4) End markets — the Q1 2015 release: 'Based on a forecast of slow-to-moderate growth in worldwide construction and industrial markets for the remainder of the year'
+  (5) Capital return at 18x — a dividend of $1.16 a year; no figure for share repurchases taken from the Q1 2015 release: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $56  |  ADD below ~$68  |  TRIM above $94
+════════════════════════════════════════════════════════════════════════
+

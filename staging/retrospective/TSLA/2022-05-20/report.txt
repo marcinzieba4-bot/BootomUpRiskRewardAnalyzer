@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  TSLA  ·  Tesla, Inc.  ·  $663.90  ·  RETROSPECTIVE as of 2022-05-20
+  Signal: ◉ BUY   Ratio B: 0.00x   Adj gap: +2.03  [UNDERVALUED]
+  Point-in-time: 6 sources, latest published 2022-05-20; latest print Q1 2022 (2022-04-21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Automotive                $  85.254  $85.254  $248.334    +0.000    +163.080
+    +73.4% revenues in FY2021
+  Energy generation and st  $   5.034  $ 5.034  $14.664    +0.000    +9.630
+    +39.9% revenues in FY2021
+  Services and other        $   6.863  $ 6.863  $19.990    +0.000    +13.127
+    +64.9% revenues in FY2021
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  97.151  $97.151  $282.988    +0.000    +185.837
+  FY2022E = FY2021 $53.823B × (1 + 80.5%: no FY22 revenue guide in numbers, Q1 2022 revenue as reported, applied to the year); split pro rata to FY2021 revenues (the 10-K's statement of operations)
+  Q1 2022 (2022-04-21): revenue $18.756B +80.5%; vehicle deliveries +67.7%;
+  automotive gross margin 32.9% (+635.7bp); operating margin 19.21% (+1349.2bp); EPS $2.86 vs $0.39
+  Activity: 310,048 vehicles delivered vs 184,877, 305,407 produced; on the average selling price the update lists 'increased average selling price (ASP)'; automotive revenue $16,861M vs $9,002M (regulatory credits $679M vs $518M), energy $616M vs $494M, services and other $1,279M vs $893M; operating income $3,603M vs $594M; EPS GAAP, diluted (the company's non-GAAP $3.22 adds back stock-based compensation, display only)
+  FY22: no revenue, EPS or margin guide in numbers (BASE takes Q1 2022 revenue growth as reported). Outlook: 'Over a multi-year horizon, we expect to achieve 50% average annual growth in vehicle deliveries.' (TS83, 2022-04-21: an average over years not named, in vehicles and not in revenue: no field); 'over time, we expect our hardware-related profits to be accompanied with an acceleration of software-related profits' (TS83: words only: no field); 'we currently expect our capital expenditures to be between $5.00 to $7.00 billion in 2022 and each of the next two fiscal years' (TS84: capital spending is a component: display only)
+
+  FY2022E EPS check:  $97.151B × 11.8% pre-tax × (1−11.0%) ÷ 1.157B  =  $8.80  (FY2022E: no EPS guide, FY21's GAAP $4.90 stands)
+  FY2024E BEAR check: $97.151B × 11.8% ÷ 1.253B  =  $8.13  (scenario $4.90)
+  FY2024E BULL check: $282.988B × 12.2% ÷ 1.253B  =  $24.47  (scenario $287.23)
+  Every 1pp of pre-tax margin ≈ $0.75 EPS ≈ $142/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Vehicle deliveries growth          +20.0%   ≥35.0%   ≥50.0%  ≥753.0%    +67.7%  ▲ BULL  ███░
+  Automotive gross margin change    -3790.0bp  ≥-1860.0bp  ≥60.0bp  ≥1910.0bp  +635.7bp  ▲ BULL  ███░
+  Revenue growth                     -41.0%   ≥15.0%   ≥71.0%  ≥387.0%    +80.5%  ▲ BULL  ███░
+  Opex growth less revenue          +114.0pp  ≤48.0pp  ≤-19.0pp  ≤-365.0pp   -66.0pp  ▲ BULL  ███░
+  Operating margin change           -2840.0bp  ≥-1190.0bp  ≥460.0bp  ≥9240.0bp  +1349.2bp  ▲ BULL  ███░
+  EV shift: adoption less new rivals   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   1.17 / 4.00  (back-solved from $664 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.00  →  Adj composite 3.20  →  Gap +2.03  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY2021 revenue +70.7%; Q1 deliveries +67.7%, automotive gross margin 32.9%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 135.5x FY22E vs a 190.0x 2.4-yr median (11th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no FY22 revenue guide in numbers, Q1 2022 revenue as reported +80.5% vs a 70.7% 1-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $17.5B (Q1 2022 update); digital assets (FY2021 10-K): 'we invested certain of such cash in bitcoin and also accepted bitcoin as a form of payment for sales of certain of our products in specified regions, subject to applicable laws, and suspended this practice in May 2021', no dividend; share issues and awards reach BASE only through the diluted share count (their net change over FY20-FY21)  (+0.30 × 15%  =  +0.045)
+    +  EV adoption: battery-electric vehicles are Tesla's own product  (+0.20 × 10%  =  +0.020)
+    -  EV rivals (FY2021 10-K): established and new manufacturers enter the same market  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Vehicle deliveries growth           +67.7%    +20.0%  -47.7%  Demand or capacity stops the growth
+  Automotive gross margin change    +635.7bp  -3790.0bp  -4425.7bp  Price cuts and new plants outrun costs
+  Revenue growth                      +80.5%    -41.0%  -121.5%  Lower prices offset the added vehicles
+  Opex growth less revenue           -66.0pp  +114.0pp  +180.0pp  R&D and SG&A grow ahead of revenue
+  Operating margin change           +1349.2bp  -2840.0bp  -4189.2bp  Losses return as plants ramp
+  EV shift: adoption less new rivals    +2.0/4    +1.0/4  -1.0/4  Rivals' electric vehicles take the gr…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$7,897  (model)  /  $659 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: revenue growth went from +64.9% (Q4 2021) to +80.5% (Q1 2022);
+  the bear case needs vehicle deliveries (+67.7% now) and the automotive
+  gross margin (+636bp now) to give way as well. Deliveries move with plant ramps
+  and model changeovers: one quarter's count is not a trend.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.90  (FY2022E: no EPS guide, FY21's GAAP $4.90 stands)
+  Min viable P/E at panic:          114x  [median of calendar-year P/E lows: 2020 112.9x, 2021 114.9x, 2022 135.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $559/share
+  Current $664 vs Updated EPP $559:  +19%  moderate distance to floor
+  Bear $659 vs Updated EPP $559:  +18%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Vehicle deliveries growth                   35.0      -32.7   BASE floor (vs +68 now)
+  Automotive gross margin change           -1860.0    -2495.7   BASE floor (vs +636 now)
+  Revenue growth                              15.0      -65.5   BASE floor (vs +80 now)
+  Opex growth less revenue                    48.0     +114.0   BASE floor (vs -66 now)
+  Operating margin change                  -1190.0    -2539.2   BASE floor (vs +1349 now)
+  EV shift: adoption less new rivals             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.90 × (1+74.4%)² = $14.91
+  At 190x P/E (conservative):  $2,833/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $2,833  (▲2,169 from $664)
+  Conservative total return:  +327% over 2yr  = +163%/yr
+
+  At 135.5x the multiple is already near its 190x median, so the conservative
+  case is a growth question: breakeven at 190x needs FY2024E EPS of $3.49,
+  i.e. -15.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $571.22  –  $1,243.49  (at 14th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   58% annualized
+  Beta vs broad market: 1.85
+  1-sigma range (1yr):  $281  –  $1,047  ($664 ± 58%)
+  2-sigma range (1yr):  $-102  –  $1,430
+  ────────────────────────────────────────────────────────────
+  Bear $659 requires:  ~0.0σ price move  (within normal vol range)
+  An electric vehicle maker with a 1.9 beta: the stock is +16% off its June
+  low while revenue growth went from +64.9% (Q4 2021) to +80.5% (Q1 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.90  134.5x  $    659     5.0%     72.2%   -67.2pp  EPS +0.0%/yr (worst year FY20-FY21, capped at 0%); P/E to its 10th pct
+  BASE       15.25  190.0x  $  2,898    17.6%     20.7%    -3.1pp  EPS +76.4%/yr (Q1 revenue + margin + buyback); P/E at its 2.4-yr median
+  BULL      287.23  275.9x  $ 79,247    61.3%      5.9%   +55.3pp  EPS +665.6%/yr (FY20-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     287.23  659.3x  $189,371    16.1%      1.1%   +15.0pp  EPS +665.6%/yr (no 2-yr run in FY20-FY21: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $79,678  /  Market EV: $7,897  /  Current: $664
+  Conservative EV (2yr, ④): $2,833 + $0.00 divs = $2,833 total value
+  Downside (→ Bear $659): 0.7%   Upside (→ Bull $79247): 11836.6%   Ratio B 0.00x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $664 the market needs $878 in two years —
+  at or below the BASE case. That is a market composite of 1.17 against a model
+  read of 3.20: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.00x     +19%    +2.03  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.00x     +19%    +2.03  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.00x     +19%    +1.98  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.00x     +19%    +2.03  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.00x     +19%    +1.98  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.00x     +19%    +2.33  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.00x     +16%    +2.03  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.00x     +19%    +2.03  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q2 2022 update — the next read on deliveries (+67.7% now) and revenue (+80.5% now)
+  (2) Automotive gross margin — +635.7bp in Q1 2022: vehicle prices and regulatory credits against unit costs
+  (3) The FY22 outlook — 'Over a multi-year horizon, we expect to achieve 50% average annual growth in vehicle deliveries.' (TS83)
+  (4) Regulatory credits — $679M of Q1 2022 automotive revenue ($518M a year earlier), inside the automotive gross margin as published
+  (5) Capital return at 135x — no dividend and no buyback: management's own read of the multiple
+  ◉ BUY  |  EPP floor $559  |  ADD below ~$2,463  |  TRIM above $79,247
+════════════════════════════════════════════════════════════════════════
+
