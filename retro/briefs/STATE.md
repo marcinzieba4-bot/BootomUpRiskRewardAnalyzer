@@ -73,3 +73,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 - 2026-12-24: 2008-2009 is complete: 980 models of the ten (945 with all 105 dates each for nine, 35 for ADS). SU's 2014 and 2018 dividends are still open.
 - 2026-12-24, ADS 2014-2017: every document has a permitted source (company.adidas.com press releases), 0 of about 209 dates refused. The same site holds the ad hoc
   release of 2013-09-19, so the seven refused dates 2013-09-20 to 11-01 are reopened in that session, as a commit of their own. Its sitemap begins in May 2013: the other gaps of 2008-2013 stay.
+- 2026-12-24, sources: Siemens's terms ban text and data mining and use for AI, also for files it stores elsewhere. assets.new.siemens.com had been cleared by the
+  coordinating session on robots.txt alone (its mistake); withdrawn the same hour, copies deleted. SIE has no permitted source after the SEC release of 2014-05-07 yet.
+  Airbus's terms forbid extracting content: airbus.com closed from now on; the AIR session looks for EA1 to EA11 (2008-2009) on the CNMV register.
+- 2026-12-24: SU.PA dividends of 2014-05-14 (1.87) and 2018-05-02 (2.20) corrected in retro_tool.py (57fad203990).
