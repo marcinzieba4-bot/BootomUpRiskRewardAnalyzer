@@ -109972,7 +109972,10 @@ Controls and checks (before any outcome):
 - **Read by eye:** the facts or report excerpts of 16 dates, at least one for each vintage, dividend and kind of guide.
 - **Regression:** the 105 earlier models and a regenerated fact sheet are byte-identical; shared code changed only in the CSCO entries of the
   firewall tool and the four terms.
-- **Firewall:** run after this section is committed; the result follows here.
+- **Firewall** (run after the models and this section were committed and pushed, before any outcome): it passes at all 29 cutoffs above (every
+  print, vintage, dividend and 10-Q date of the range, its first day, CLOUD's 2012-10-30 and 2014-01-01; 105 to 314 dates each), 0 files changed
+  and no planted text. The plants now also cover a later dividend, words read as growth for every quarter a model can look ahead to, and a later
+  vintage's cloud words. The controls are the positive check.
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP on 207 dates, FAIR on 2** (2010-01-08 and 2010-01-15); **legacy tier BUY on 200, ACCUMULATE on 9** (four in April 2010, five from
