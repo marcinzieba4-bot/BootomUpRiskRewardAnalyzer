@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $90.69 | Emerson Electric Co., Q4 and full-year FY2021 results | 2.55 | -0.67 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.0% | +5.2pp | -1.2% | ✗ |
 | 2021-12-23 | $91.28 | Emerson Electric Co., Q4 and full-year FY2021 results | 2.55 | -0.72 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.2% | +6.8pp | -1.8% | ✗ |
 | 2021-12-31 | $92.97 | Emerson Electric Co., Q4 and full-year FY2021 results | 2.55 | -0.85 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.2% | +6.4pp | -3.6% | ✗ |
+| 2022-01-07 | $95.69 | Emerson Electric Co., Q4 and full-year FY2021 results | 2.55 | -1.04 | 2.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.1% | +0.9pp | -6.4% | ✗ |
+| 2022-01-14 | $97.47 | Emerson Electric Co., Q4 and full-year FY2021 results | 2.55 | -1.13 | 3.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.6% | -3.8pp | -8.1% | ✓ |
+| 2022-01-21 | $93.20 | Emerson Electric Co., Q4 and full-year FY2021 results | 2.55 | -0.84 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.3% | -6.8pp | -3.8% | ✓ |
+| 2022-01-28 | $90.71 | Emerson Electric Co., Q4 and full-year FY2021 results | 2.55 | -0.64 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +9.4% | -3.8pp | -1.1% | ✓ |
+| 2022-02-03 | $96.59 | Emerson Electric Co., Q1 FY2022 results | 3.20 | +0.30 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +1.6% | -12.0pp | -7.0% | ✓ |
+| 2022-02-11 | $94.74 | Emerson Electric Co., Q1 FY2022 results | 3.20 | +0.43 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.8% | -4.0pp | -5.0% | ✓ |
+| 2022-02-18 | $92.77 | Emerson Electric Co., Q1 FY2022 results | 3.20 | +0.58 | 1.22x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +18.9% | +0.9pp | -2.5% | ✓ |
+| 2022-02-25 | $92.82 | Emerson Electric Co., Q1 FY2022 results | 3.20 | +0.58 | 1.22x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +18.6% | -0.4pp | -2.2% | ✗ |
+| 2022-03-04 | $91.58 | Emerson Electric Co., Q1 FY2022 results | 3.20 | +0.72 | 1.13x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +24.1% | +2.6pp | -0.3% | ✓ |
+| 2022-03-11 | $93.00 | Emerson Electric Co., Q1 FY2022 results | 3.20 | +0.56 | 1.23x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +22.4% | -2.4pp | -1.3% | ✗ |
+| 2022-03-18 | $97.00 | Emerson Electric Co., Q1 FY2022 results | 3.20 | +0.26 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.8% | +0.4pp | -4.7% | ✓ |
+| 2022-03-25 | $98.51 | Emerson Electric Co., Q1 FY2022 results | 3.20 | +0.17 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.6% | -0.1pp | -5.6% | ✓ |
+| 2022-04-01 | $98.42 | Emerson Electric Co., Q1 FY2022 results | 3.20 | +0.18 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.6% | +1.4pp | -5.0% | ✓ |
+| 2022-04-08 | $94.57 | Emerson Electric Co., Q1 FY2022 results | 3.20 | +0.45 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.7% | +6.8pp | -0.6% | ✓ |
+| 2022-04-14 | $92.86 | Emerson Electric Co., Q1 FY2022 results | 3.20 | +0.60 | 1.22x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +25.8% | +6.1pp | +1.8% | ✓ |
+| 2022-04-22 | $93.60 | Emerson Electric Co., Q1 FY2022 results | 3.20 | +0.53 | 1.24x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +20.5% | +0.1pp | +1.5% | ✓ |
+| 2022-04-29 | $90.18 | Emerson Electric Co., Q1 FY2022 results | 3.20 | +0.86 | 1.01x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +26.3% | -0.7pp | +6.0% | ✗ |
+| 2022-05-05 | $89.23 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.09 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.1% | -2.7pp | +7.6% | ✗ |
+| 2022-05-13 | $83.68 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.45 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.6% | +8.6pp | +15.5% | ✓ |
+| 2022-05-20 | $83.64 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.45 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.9% | +1.5pp | +16.3% | ✓ |
+| 2022-05-27 | $88.40 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.16 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.0% | +2.3pp | +10.7% | ✓ |
+| 2022-06-03 | $90.28 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.02 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.4% | -6.4pp | +9.0% | ✗ |
+| 2022-06-10 | $87.06 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.27 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.7% | -11.1pp | +13.6% | ✗ |
+| 2022-06-17 | $78.65 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.59 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.8% | -10.9pp | +26.3% | ✓ |
+| 2022-06-24 | $82.03 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.50 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.4% | -4.2pp | +21.5% | ✓ |
+| 2022-07-01 | $80.36 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.55 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.6% | -6.9pp | +24.5% | ✓ |
+| 2022-07-08 | $80.67 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.54 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.5% | -4.8pp | +24.4% | ✓ |
+| 2022-07-15 | $79.60 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.57 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.2% | +2.9pp | +26.6% | ✓ |
+| 2022-07-22 | $83.10 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.47 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.8% | +3.0pp | +21.9% | ✓ |
+| 2022-07-29 | $90.07 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.05 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.4% | -0.1pp | +13.0% | ✓ |
+| 2022-08-05 | $90.39 | Emerson Electric Co., Q2 FY2022 results | 3.00 | +1.02 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.3% | -6.0pp | +13.0% | ✗ |
+| 2022-08-10 | $87.54 | Emerson Electric Co., Q3 FY2022 results | 3.20 | +1.75 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.2% | -6.9pp | +16.8% | ✗ |
+| 2022-08-19 | $88.68 | Emerson Electric Co., Q3 FY2022 results | 3.20 | +1.72 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.8% | -13.9pp | +15.5% | ✗ |
+| 2022-08-26 | $84.66 | Emerson Electric Co., Q3 FY2022 results | 3.20 | +1.82 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.9% | -12.8pp | +21.2% | ✗ |
+| 2022-09-02 | $81.75 | Emerson Electric Co., Q3 FY2022 results | 3.20 | +1.89 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.0% | -13.1pp | +25.7% | ✓ |
+| 2022-09-09 | $84.71 | Emerson Electric Co., Q3 FY2022 results | 3.20 | +1.82 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.5% | -15.2pp | +21.3% | ✗ |
+| 2022-09-16 | $78.21 | Emerson Electric Co., Q3 FY2022 results | 3.20 | +2.17 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.3% | -12.8pp | +31.4% | ✓ |
+| 2022-09-23 | $73.84 | Emerson Electric Co., Q3 FY2022 results | 3.20 | +2.26 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.9% | -10.6pp | +39.4% | ✓ |
+| 2022-09-30 | $73.22 | Emerson Electric Co., Q3 FY2022 results | 3.20 | +2.28 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.1% | -9.3pp | +40.9% | ✓ |
+| 2022-10-07 | $77.83 | Emerson Electric Co., Q3 FY2022 results | 3.20 | +2.18 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.9% | -10.3pp | +32.9% | ✓ |
+| 2022-10-14 | $78.22 | Emerson Electric Co., Q3 FY2022 results | 3.20 | +2.17 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.3% | -17.8pp | +32.6% | ✓ |
+| 2022-10-21 | $83.16 | Emerson Electric Co., Q3 FY2022 results | 3.20 | +1.86 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.8% | -21.7pp | +25.1% | ✓ |
+| 2022-10-28 | $87.40 | Emerson Electric Co., Q3 FY2022 results | 3.20 | +1.75 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.1% | -23.7pp | +19.5% | ✗ |
+| 2022-11-01 | $85.85 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.36 | 5.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.2% | -20.8pp | +22.0% | ✓ |
+| 2022-11-11 | $95.44 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.2% | -14.4pp | +10.7% | ✗ |
+| 2022-11-18 | $93.70 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.57 | 45.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.3% | -9.6pp | +13.6% | ✗ |
+| 2022-11-25 | $96.12 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.5% | -9.4pp | +11.5% | ✗ |
+| 2022-12-02 | $96.87 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.4% | -9.3pp | +11.4% | ✗ |
+| 2022-12-09 | $94.19 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.57 | 32.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.9% | -14.3pp | +15.5% | ✗ |
+| 2022-12-16 | $94.96 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.57 | 57.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.5% | -19.9pp | +15.4% | ✗ |
+| 2022-12-23 | $95.54 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.57 | 131.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.1% | -24.8pp | +15.3% | ✗ |
+| 2022-12-30 | $96.06 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.7% | -23.7pp | +15.1% | ✗ |
+| 2023-01-06 | $97.95 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.9% | -28.0pp | +13.3% | ✓ |
+| 2023-01-13 | $97.92 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.3% | -24.1pp | +13.8% | ✓ |
+| 2023-01-20 | $87.35 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.28 | 6.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.4% | -7.1pp | +28.1% | ✗ |
+| 2023-01-27 | $89.43 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.37 | 8.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.9% | -2.2pp | +25.9% | ✗ |
+| 2023-02-03 | $91.39 | Emerson Electric Co., Q4 and full-year FY2022 results | 3.20 | -0.47 | 12.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.5% | -3.8pp | +24.0% | ✗ |
+| 2023-02-09 | $85.15 | Emerson Electric Co., Q1 FY2023 results | 1.65 | -1.55 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.0% | +0.0pp | +33.7% | ✗ |
+| 2023-02-17 | $85.44 | Emerson Electric Co., Q1 FY2023 results | 1.65 | -1.56 | 3.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.3% | -3.8pp | +33.7% | ✗ |
+| 2023-02-24 | $82.18 | Emerson Electric Co., Q1 FY2023 results | 1.65 | -1.41 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.0% | -2.2pp | +39.4% | ✗ |
+| 2023-03-03 | $85.54 | Emerson Electric Co., Q1 FY2023 results | 1.65 | -1.57 | 3.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.9% | -5.9pp | +34.2% | ✗ |
+| 2023-03-10 | $82.17 | Emerson Electric Co., Q1 FY2023 results | 1.65 | -1.40 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.2% | -7.6pp | +39.9% | ✗ |
+| 2023-03-17 | $80.84 | Emerson Electric Co., Q1 FY2023 results | 1.65 | -1.31 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.7% | -2.9pp | +42.2% | ✗ |
+| 2023-03-24 | $82.89 | Emerson Electric Co., Q1 FY2023 results | 1.65 | -1.45 | 2.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.2% | -4.3pp | +38.7% | ✗ |
+| 2023-03-31 | $87.14 | Emerson Electric Co., Q1 FY2023 results | 1.65 | -1.74 | 3.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.5% | -9.6pp | +31.9% | ✓ |
+| 2023-04-06 | $83.30 | Emerson Electric Co., Q1 FY2023 results | 1.65 | -1.47 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.6% | -8.3pp | +37.8% | ✓ |
+| 2023-04-14 | $86.36 | Emerson Electric Co., Q1 FY2023 results | 1.65 | -1.70 | 3.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.9% | -12.2pp | +32.5% | ✓ |
+| 2023-04-21 | $85.60 | Emerson Electric Co., Q1 FY2023 results | 1.65 | -1.57 | 3.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.5% | -10.5pp | +33.5% | ✓ |
+| 2023-04-28 | $83.26 | Emerson Electric Co., Q1 FY2023 results | 1.65 | -1.46 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.6% | -5.2pp | +37.1% | ✓ |
+| 2023-05-04 | $82.74 | Emerson Electric Co., Q2 FY2023 results | 3.40 | +0.42 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +36.0% | -7.3pp | +38.0% | ✗ |
+| 2023-05-12 | $82.52 | Emerson Electric Co., Q2 FY2023 results | 3.40 | +0.44 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +49.2% | +4.1pp | +38.3% | ✗ |
+| 2023-05-19 | $82.49 | Emerson Electric Co., Q2 FY2023 results | 3.40 | +0.44 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +50.1% | +4.6pp | +38.5% | ✗ |
+| 2023-05-26 | $79.51 | Emerson Electric Co., Q2 FY2023 results | 3.40 | +0.70 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +54.0% | +12.8pp | +43.8% | ✓ |
+| 2023-06-02 | $82.81 | Emerson Electric Co., Q2 FY2023 results | 3.40 | +0.42 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +48.6% | +6.9pp | +38.3% | ✗ |
+| 2023-06-09 | $84.20 | Emerson Electric Co., Q2 FY2023 results | 3.40 | +0.35 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +54.2% | +11.4pp | +36.3% | ✗ |
+| 2023-06-16 | $87.41 | Emerson Electric Co., Q2 FY2023 results | 3.40 | +0.08 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.0% | +12.1pp | +31.8% | ✗ |
+| 2023-06-23 | $86.68 | Emerson Electric Co., Q2 FY2023 results | 3.40 | +0.12 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +54.1% | +12.4pp | +33.3% | ✗ |
+| 2023-06-30 | $90.39 | Emerson Electric Co., Q2 FY2023 results | 3.40 | -0.07 | 3.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.2% | +9.6pp | +28.3% | ✗ |
+| 2023-07-07 | $88.94 | Emerson Electric Co., Q2 FY2023 results | 3.40 | +0.00 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +60.3% | +15.6pp | +30.9% | ✗ |
+| 2023-07-14 | $92.09 | Emerson Electric Co., Q2 FY2023 results | 3.40 | -0.17 | 3.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.5% | +14.3pp | +27.0% | ✗ |
+| 2023-07-21 | $91.23 | Emerson Electric Co., Q2 FY2023 results | 3.40 | -0.12 | 3.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +61.3% | +19.1pp | +28.8% | ✗ |
+| 2023-07-28 | $90.97 | Emerson Electric Co., Q2 FY2023 results | 3.40 | -0.10 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +68.9% | +26.5pp | +29.8% | ✗ |
+| 2023-08-03 | $95.89 | Emerson Electric Co., Q3 FY2023 results | 3.55 | -0.25 | 9.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.2% | +10.6pp | +23.7% | ✗ |
+| 2023-08-11 | $95.74 | Emerson Electric Co., Q3 FY2023 results | 3.55 | -0.25 | 9.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.7% | -4.2pp | +24.6% | ✗ |
+| 2023-08-18 | $95.79 | Emerson Electric Co., Q3 FY2023 results | 3.55 | -0.25 | 9.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.0% | -8.6pp | +25.2% | ✗ |
+| 2023-08-25 | $97.64 | Emerson Electric Co., Q3 FY2023 results | 3.55 | -0.22 | 11.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.9% | -9.3pp | +23.4% | ✗ |
+| 2023-09-01 | $98.92 | Emerson Electric Co., Q3 FY2023 results | 3.55 | -0.22 | 14.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.7% | -8.4pp | +22.3% | ✗ |
+| 2023-09-08 | $98.95 | Emerson Electric Co., Q3 FY2023 results | 3.55 | -0.22 | 15.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.4% | -10.4pp | +22.8% | ✗ |
+| 2023-09-15 | $98.86 | Emerson Electric Co., Q3 FY2023 results | 3.55 | -0.22 | 14.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.5% | -10.4pp | +23.6% | ✗ |
+| 2023-09-22 | $97.10 | Emerson Electric Co., Q3 FY2023 results | 3.55 | -0.22 | 10.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.1% | -17.1pp | +26.4% | ✗ |
+| 2023-09-29 | $96.57 | Emerson Electric Co., Q3 FY2023 results | 3.55 | -0.22 | 9.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.2% | -20.4pp | +27.6% | ✗ |
+| 2023-10-06 | $95.04 | Emerson Electric Co., Q3 FY2023 results | 3.55 | -0.44 | 7.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.2% | -13.4pp | +30.2% | ✗ |
+| 2023-10-13 | $94.76 | Emerson Electric Co., Q3 FY2023 results | 3.55 | -0.18 | 6.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.7% | -17.3pp | +31.0% | ✗ |
+| 2023-10-20 | $91.47 | Emerson Electric Co., Q3 FY2023 results | 3.55 | +0.01 | 4.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.1% | -15.7pp | +36.1% | ✗ |
+| 2023-10-27 | $88.03 | Emerson Electric Co., Q3 FY2023 results | 3.55 | +0.17 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +57.5% | -12.8pp | +41.9% | ✗ |
+| 2023-11-03 | $91.97 | Emerson Electric Co., Q3 FY2023 results | 3.55 | -0.02 | 4.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.8% | -3.6pp | +36.5% | ✗ |
+| 2023-11-08 | $84.75 | Emerson Electric Co., Q4 and full-year FY2023 results | 2.85 | +0.01 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +57.8% | +1.0pp | +48.3% | ✗ |
+| 2023-11-17 | $89.27 | Emerson Electric Co., Q4 and full-year FY2023 results | 2.85 | -0.29 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.9% | -3.9pp | +40.8% | ✗ |
+| 2023-11-24 | $88.51 | Emerson Electric Co., Q4 and full-year FY2023 results | 2.85 | -0.24 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +50.1% | +0.1pp | +42.0% | ✗ |
+| 2023-12-01 | $90.12 | Emerson Electric Co., Q4 and full-year FY2023 results | 2.85 | -0.34 | 2.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +51.1% | -0.2pp | +39.5% | ✗ |
+| 2023-12-08 | $89.55 | Emerson Electric Co., Q4 and full-year FY2023 results | 2.85 | -0.31 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.5% | +4.9pp | +40.4% | ✗ |
+| 2023-12-15 | $95.65 | Emerson Electric Co., Q4 and full-year FY2023 results | 2.85 | -0.68 | 4.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.9% | +0.3pp | +31.6% | ✗ |
+| 2023-12-22 | $96.44 | Emerson Electric Co., Q4 and full-year FY2023 results | 2.85 | -0.71 | 4.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.4% | -3.2pp | +30.7% | ✗ |
+| 2023-12-29 | $97.33 | Emerson Electric Co., Q4 and full-year FY2023 results | 2.85 | -0.75 | 5.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.3% | -4.4pp | +29.6% | ✗ |
+| 2024-01-05 | $95.47 | Emerson Electric Co., Q4 and full-year FY2023 results | 2.85 | -0.67 | 4.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.1% | +4.0pp | +32.4% | ✗ |
+| 2024-01-12 | $94.87 | Emerson Electric Co., Q4 and full-year FY2023 results | 2.85 | -0.64 | 4.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +57.7% | +8.8pp | +33.7% | ✗ |
+| 2024-01-19 | $94.91 | Emerson Electric Co., Q4 and full-year FY2023 results | 2.85 | -0.64 | 4.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +61.9% | +15.6pp | +34.1% | ✗ |
+| 2024-01-26 | $95.06 | Emerson Electric Co., Q4 and full-year FY2023 results | 2.85 | -0.65 | 4.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.3% | +16.3pp | +34.3% | ✗ |
+| 2024-02-02 | $93.98 | Emerson Electric Co., Q4 and full-year FY2023 results | 2.85 | -0.61 | 3.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +62.7% | +19.1pp | +36.2% | ✗ |
+| 2024-02-08 | $102.38 | Emerson Electric Co., Q1 FY2024 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.9% | +16.4pp | +25.5% | ✗ |
+| 2024-02-16 | $106.15 | Emerson Electric Co., Q1 FY2024 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.6% | +4.2pp | +21.6% | ✗ |
+| 2024-02-23 | $105.91 | Emerson Electric Co., Q1 FY2024 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.4% | +4.2pp | +22.3% | ✗ |
+| 2024-03-01 | $108.14 | Emerson Electric Co., Q1 FY2024 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.4% | +6.8pp | +20.3% | ✗ |
+| 2024-03-08 | $110.15 | Emerson Electric Co., Q1 FY2024 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.5% | -4.7pp | +18.6% | ✓ |
+| 2024-03-15 | $110.59 | Emerson Electric Co., Q1 FY2024 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.4% | -9.0pp | +18.6% | ✓ |
+| 2024-03-22 | $112.45 | Emerson Electric Co., Q1 FY2024 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.8% | -9.5pp | +17.0% | ✓ |
+| 2024-03-28 | $113.42 | Emerson Electric Co., Q1 FY2024 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.3% | -9.7pp | +16.2% | ✓ |
+| 2024-04-05 | $114.54 | Emerson Electric Co., Q1 FY2024 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.7% | -10.6pp | +15.5% | ✓ |
+| 2024-04-12 | $112.65 | Emerson Electric Co., Q1 FY2024 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.4% | -4.4pp | +18.2% | ✓ |
+| 2024-04-19 | $108.58 | Emerson Electric Co., Q1 FY2024 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.7% | -7.6pp | +23.3% | ✗ |
+| 2024-04-26 | $109.89 | Emerson Electric Co., Q1 FY2024 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.5% | -10.8pp | +22.6% | ✗ |
+| 2024-05-03 | $106.54 | Emerson Electric Co., Q1 FY2024 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.0% | -10.8pp | +27.1% | ✗ |
+| 2024-05-09 | $115.59 | Emerson Electric Co., Q2 FY2024 results | 2.80 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.9% | -18.7pp | +17.6% | ✓ |
+| 2024-05-17 | $112.88 | Emerson Electric Co., Q2 FY2024 results | 2.80 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.7% | -20.7pp | +20.8% | ✓ |
+| 2024-05-24 | $113.42 | Emerson Electric Co., Q2 FY2024 results | 2.80 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.1% | -19.5pp | +20.5% | ✓ |
+| 2024-05-31 | $112.16 | Emerson Electric Co., Q2 FY2024 results | 2.80 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.1% | -14.1pp | +22.1% | ✓ |
+| 2024-06-07 | $107.98 | Emerson Electric Co., Q2 FY2024 results | 2.80 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.9% | -8.9pp | +27.2% | ✓ |
+| 2024-06-14 | $106.46 | Emerson Electric Co., Q2 FY2024 results | 2.80 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.4% | -0.9pp | +29.3% | ✗ |
+| 2024-06-21 | $108.41 | Emerson Electric Co., Q2 FY2024 results | 2.80 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.9% | +3.1pp | +27.3% | ✗ |
+| 2024-06-28 | $110.16 | Emerson Electric Co., Q2 FY2024 results | 2.80 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.2% | -2.5pp | +25.5% | ✗ |
+| 2024-07-05 | $109.46 | Emerson Electric Co., Q2 FY2024 results | 2.80 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.0% | -6.0pp | +26.4% | ✓ |
+| 2024-07-12 | $114.59 | Emerson Electric Co., Q2 FY2024 results | 2.80 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.0% | -12.5pp | +20.7% | ✓ |
+| 2024-07-19 | $115.68 | Emerson Electric Co., Q2 FY2024 results | 2.80 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.3% | -13.7pp | +19.5% | ✓ |
+| 2024-07-26 | $116.84 | Emerson Electric Co., Q2 FY2024 results | 2.80 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.3% | -8.1pp | +18.2% | ✓ |
+| 2024-08-02 | $109.21 | Emerson Electric Co., Q2 FY2024 results | 2.80 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.1% | -1.8pp | +26.5% | ✗ |
+| 2024-08-08 | $104.61 | Emerson Electric Co., Q3 FY2024 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.4% | +6.9pp | +32.5% | ✗ |
+| 2024-08-16 | $103.09 | Emerson Electric Co., Q3 FY2024 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.5% | +19.8pp | +35.0% | ✗ |
+| 2024-08-23 | $104.64 | Emerson Electric Co., Q3 FY2024 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.4% | +15.6pp | +33.5% | ✗ |
+| 2024-08-30 | $105.39 | Emerson Electric Co., Q3 FY2024 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.4% | +12.3pp | +33.0% | ✗ |
+| 2024-09-06 | $98.19 | Emerson Electric Co., Q3 FY2024 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.0% | +14.8pp | +43.1% | ✗ |
+| 2024-09-13 | $102.03 | Emerson Electric Co., Q3 FY2024 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.4% | +14.8pp | +38.0% | ✗ |
+| 2024-09-20 | $105.16 | Emerson Electric Co., Q3 FY2024 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.7% | +10.0pp | +34.2% | ✗ |
+| 2024-09-27 | $109.22 | Emerson Electric Co., Q3 FY2024 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.8% | +11.3pp | +29.7% | ✗ |
+| 2024-10-04 | $111.44 | Emerson Electric Co., Q3 FY2024 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.9% | +12.0pp | +27.6% | ✗ |
+| 2024-10-11 | $112.06 | Emerson Electric Co., Q3 FY2024 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.3% | +11.4pp | +27.4% | ✗ |
+| 2024-10-18 | $110.44 | Emerson Electric Co., Q3 FY2024 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.1% | +17.0pp | +29.8% | ✗ |
+| 2024-10-25 | $108.13 | Emerson Electric Co., Q3 FY2024 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.4% | +19.6pp | +33.2% | ✗ |
+| 2024-11-01 | $108.46 | Emerson Electric Co., Q3 FY2024 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.1% | +21.1pp | +33.3% | ✗ |
+| 2024-11-06 | $126.86 | Emerson Electric Co., Q4 and full-year FY2024 results | 2.10 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.4% | +4.5pp | +14.4% | ✗ |
+| 2024-11-15 | $126.78 | Emerson Electric Co., Q4 and full-year FY2024 results | 2.10 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.7% | +3.4pp | +15.1% | ✗ |
+| 2024-11-22 | $130.07 | Emerson Electric Co., Q4 and full-year FY2024 results | 2.10 | -1.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.4% | +1.1pp | +12.7% | ✗ |
+| 2024-11-29 | $132.60 | Emerson Electric Co., Q4 and full-year FY2024 results | 2.10 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.7% | +2.4pp | +10.9% | ✗ |
+| 2024-12-06 | $130.98 | Emerson Electric Co., Q4 and full-year FY2024 results | 2.10 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.8% | +8.6pp | +12.8% | ✗ |
+| 2024-12-13 | $130.20 | Emerson Electric Co., Q4 and full-year FY2024 results | 2.10 | -1.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.0% | +2.8pp | +13.8% | ✗ |
+| 2024-12-20 | $124.09 | Emerson Electric Co., Q4 and full-year FY2024 results | 2.10 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.5% | +8.9pp | +19.8% | ✗ |
+| 2024-12-27 | $125.71 | Emerson Electric Co., Q4 and full-year FY2024 results | 2.10 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +18.5% | - |
+| 2025-01-03 | $123.44 | Emerson Electric Co., Q4 and full-year FY2024 results | 2.10 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +20.8% | - |
+| 2025-01-10 | $117.94 | Emerson Electric Co., Q4 and full-year FY2024 results | 2.10 | -1.42 | 37.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.6% | - |
+| 2025-01-17 | $124.53 | Emerson Electric Co., Q4 and full-year FY2024 results | 2.10 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.9% | - |
+| 2025-01-24 | $130.60 | Emerson Electric Co., Q4 and full-year FY2024 results | 2.10 | -1.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +14.3% | - |
+| 2025-01-31 | $129.95 | Emerson Electric Co., Q4 and full-year FY2024 results | 2.10 | -1.66 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +14.9% | - |
+| 2025-02-06 | $127.48 | Emerson Electric Co., Q1 FY2025 results | 3.00 | -0.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +17.1% | - |
+| 2025-02-14 | $123.34 | Emerson Electric Co., Q1 FY2025 results | 3.00 | -0.66 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +20.9% | - |
+| 2025-02-21 | $121.85 | Emerson Electric Co., Q1 FY2025 results | 3.00 | -0.63 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.4% | - |
+| 2025-02-28 | $121.61 | Emerson Electric Co., Q1 FY2025 results | 3.00 | -0.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.6% | - |
+| 2025-03-07 | $118.61 | Emerson Electric Co., Q1 FY2025 results | 3.00 | -0.56 | 199.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +25.8% | - |
+| 2025-03-14 | $111.93 | Emerson Electric Co., Q1 FY2025 results | 3.00 | -0.42 | 10.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +33.6% | - |
+| 2025-03-21 | $113.11 | Emerson Electric Co., Q1 FY2025 results | 3.00 | -0.44 | 12.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +32.7% | - |
+| 2025-03-28 | $108.64 | Emerson Electric Co., Q1 FY2025 results | 3.00 | -0.33 | 6.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +38.6% | - |
+| 2025-04-04 | $94.57 | Emerson Electric Co., Q1 FY2025 results | 3.00 | +0.25 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +59.8% | - |
+| 2025-04-11 | $100.49 | Emerson Electric Co., Q1 FY2025 results | 3.00 | +0.00 | 3.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +50.7% | - |
+| 2025-04-17 | $99.57 | Emerson Electric Co., Q1 FY2025 results | 3.00 | +0.04 | 3.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +52.3% | - |
+| 2025-04-25 | $105.28 | Emerson Electric Co., Q1 FY2025 results | 3.00 | -0.16 | 4.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +44.3% | - |
+| 2025-05-02 | $108.32 | Emerson Electric Co., Q1 FY2025 results | 3.00 | -0.33 | 6.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +40.6% | - |
+| 2025-05-08 | $112.38 | Emerson Electric Co., Q2 FY2025 results | 2.30 | -1.23 | 16.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +35.8% | - |
+| 2025-05-16 | $120.61 | Emerson Electric Co., Q2 FY2025 results | 2.30 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +27.0% | - |
+| 2025-05-23 | $118.24 | Emerson Electric Co., Q2 FY2025 results | 2.30 | -1.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +30.1% | - |
+| 2025-05-30 | $119.38 | Emerson Electric Co., Q2 FY2025 results | 2.30 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.1% | - |
+| 2025-06-06 | $123.51 | Emerson Electric Co., Q2 FY2025 results | 2.30 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +25.2% | - |
+| 2025-06-13 | $125.54 | Emerson Electric Co., Q2 FY2025 results | 2.30 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +23.6% | - |
+| 2025-06-20 | $128.33 | Emerson Electric Co., Q2 FY2025 results | 2.30 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.1% | - |
+| 2025-06-27 | $133.17 | Emerson Electric Co., Q2 FY2025 results | 2.30 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +17.0% | - |
+| 2025-07-03 | $139.76 | Emerson Electric Co., Q2 FY2025 results | 2.30 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +11.8% | - |
+| 2025-07-11 | $140.10 | Emerson Electric Co., Q2 FY2025 results | 2.30 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +12.1% | - |
+| 2025-07-18 | $144.23 | Emerson Electric Co., Q2 FY2025 results | 2.30 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.5% | - |
+| 2025-07-25 | $149.63 | Emerson Electric Co., Q2 FY2025 results | 2.30 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +6.1% | - |
+| 2025-08-01 | $141.78 | Emerson Electric Co., Q2 FY2025 results | 2.30 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +12.3% | - |
+| 2025-08-07 | $132.83 | Emerson Electric Co., Q3 FY2025 results | 2.85 | -1.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.9% | - |
+| 2025-08-15 | $131.75 | Emerson Electric Co., Q3 FY2025 results | 2.85 | -1.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +20.7% | - |
+| 2025-08-22 | $133.77 | Emerson Electric Co., Q3 FY2025 results | 2.85 | -1.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.0% | - |
+| 2025-08-29 | $132.00 | Emerson Electric Co., Q3 FY2025 results | 2.85 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +20.7% | - |
+| 2025-09-05 | $132.55 | Emerson Electric Co., Q3 FY2025 results | 2.85 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +20.6% | - |
+| 2025-09-12 | $135.10 | Emerson Electric Co., Q3 FY2025 results | 2.85 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +18.7% | - |
+| 2025-09-19 | $132.34 | Emerson Electric Co., Q3 FY2025 results | 2.85 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.9% | - |
+| 2025-09-26 | $128.60 | Emerson Electric Co., Q3 FY2025 results | 2.85 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +25.9% | - |
+| 2025-10-03 | $134.76 | Emerson Electric Co., Q3 FY2025 results | 2.85 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +20.4% | - |
+| 2025-10-10 | $126.01 | Emerson Electric Co., Q3 FY2025 results | 2.85 | -0.87 | 29.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +28.8% | - |
+| 2025-10-17 | $129.28 | Emerson Electric Co., Q3 FY2025 results | 2.85 | -0.97 | 128.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +25.6% | - |
+| 2025-10-24 | $132.68 | Emerson Electric Co., Q3 FY2025 results | 2.85 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.5% | - |
+| 2025-10-31 | $139.57 | Emerson Electric Co., Q3 FY2025 results | 2.85 | -1.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +16.1% | - |
+| 2025-11-06 | $131.49 | Emerson Electric Co., Q4 and full-year FY2025 results | 2.65 | -0.77 | 5.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.8% | - |
+| 2025-11-14 | $127.58 | Emerson Electric Co., Q4 and full-year FY2025 results | 2.65 | -0.68 | 3.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +25.6% | - |
+| 2025-11-21 | $128.22 | Emerson Electric Co., Q4 and full-year FY2025 results | 2.65 | -0.70 | 4.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +25.4% | - |
+| 2025-11-28 | $133.38 | Emerson Electric Co., Q4 and full-year FY2025 results | 2.65 | -0.80 | 5.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +20.9% | - |
+| 2025-12-05 | $137.39 | Emerson Electric Co., Q4 and full-year FY2025 results | 2.65 | -0.88 | 7.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +15.5% | - |
+| 2025-12-12 | $136.64 | Emerson Electric Co., Q4 and full-year FY2025 results | 2.65 | -0.86 | 6.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +16.1% | - |
+| 2025-12-19 | $132.98 | Emerson Electric Co., Q4 and full-year FY2025 results | 2.65 | -0.79 | 5.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +23.0% | - |
+| 2025-12-26 | $135.71 | Emerson Electric Co., Q4 and full-year FY2025 results | 2.65 | -0.84 | 6.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $135.82 | Emerson Electric Co., Q4 and full-year FY2025 results | 2.65 | -0.84 | 6.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $144.20 | Emerson Electric Co., Q4 and full-year FY2025 results | 2.65 | -1.02 | 14.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $149.46 | Emerson Electric Co., Q4 and full-year FY2025 results | 2.65 | -1.12 | 68.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $147.68 | Emerson Electric Co., Q4 and full-year FY2025 results | 2.65 | -1.09 | 31.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $146.96 | Emerson Electric Co., Q4 and full-year FY2025 results | 2.65 | -1.07 | 20.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-05 | $150.94 | Emerson Electric Co., Q1 FY2026 results | 2.15 | -1.65 | 51.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $148.13 | Emerson Electric Co., Q1 FY2026 results | 2.15 | -1.59 | 21.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $148.62 | Emerson Electric Co., Q1 FY2026 results | 2.15 | -1.60 | 23.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $150.75 | Emerson Electric Co., Q1 FY2026 results | 2.15 | -1.64 | 32.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $138.36 | Emerson Electric Co., Q1 FY2026 results | 2.15 | -1.37 | 6.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $132.24 | Emerson Electric Co., Q1 FY2026 results | 2.15 | -1.24 | 4.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $128.15 | Emerson Electric Co., Q1 FY2026 results | 2.15 | -1.05 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-03-27 | $125.40 | Emerson Electric Co., Q1 FY2026 results | 2.15 | -0.98 | 2.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-04-02 | $131.70 | Emerson Electric Co., Q1 FY2026 results | 2.15 | -1.23 | 3.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $143.77 | Emerson Electric Co., Q1 FY2026 results | 2.15 | -1.48 | 8.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $146.35 | Emerson Electric Co., Q1 FY2026 results | 2.15 | -1.54 | 11.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $141.35 | Emerson Electric Co., Q1 FY2026 results | 2.15 | -1.42 | 6.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $137.45 | Emerson Electric Co., Q1 FY2026 results | 2.15 | -1.34 | 5.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-07 | $141.09 | Emerson Electric Co., Q2 FY2026 results | 2.70 | -0.78 | 5.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $133.05 | Emerson Electric Co., Q2 FY2026 results | 2.70 | -0.60 | 3.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-05-22 | $136.42 | Emerson Electric Co., Q2 FY2026 results | 2.70 | -0.68 | 4.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $143.82 | Emerson Electric Co., Q2 FY2026 results | 2.70 | -0.85 | 7.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $138.12 | Emerson Electric Co., Q2 FY2026 results | 2.70 | -0.71 | 4.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $143.07 | Emerson Electric Co., Q2 FY2026 results | 2.70 | -0.82 | 6.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $150.66 | Emerson Electric Co., Q2 FY2026 results | 2.70 | -1.00 | 12.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $143.49 | Emerson Electric Co., Q2 FY2026 results | 2.70 | -0.83 | 6.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $139.05 | Emerson Electric Co., Q2 FY2026 results | 2.70 | -0.72 | 4.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $138.88 | Emerson Electric Co., Q2 FY2026 results | 2.70 | -0.72 | 4.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $139.54 | Emerson Electric Co., Q2 FY2026 results | 2.70 | -0.73 | 4.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $147.94 | Emerson Electric Co., Q2 FY2026 results | 2.70 | -0.93 | 8.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $149.82 | Emerson Electric Co., Q2 FY2026 results | 2.70 | -0.98 | 10.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-06 | $156.91 | Emerson Electric Co., Q3 FY2026 results | 2.80 | -1.03 | 27.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $163.17 | Emerson Electric Co., Q3 FY2026 results | 2.80 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $157.26 | Emerson Electric Co., Q3 FY2026 results | 2.80 | -1.02 | 30.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $155.18 | Emerson Electric Co., Q3 FY2026 results | 2.80 | -0.96 | 16.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $152.82 | Emerson Electric Co., Q3 FY2026 results | 2.80 | -0.90 | 11.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $152.19 | Emerson Electric Co., Q3 FY2026 results | 2.80 | -0.89 | 10.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $149.92 | Emerson Electric Co., Q3 FY2026 results | 2.80 | -0.83 | 8.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $158.23 | Emerson Electric Co., Q3 FY2026 results | 2.80 | -1.05 | 30.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $161.61 | Emerson Electric Co., Q3 FY2026 results | 2.80 | -1.08 | 83.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $161.83 | Emerson Electric Co., Q3 FY2026 results | 2.80 | -1.08 | 99.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $161.47 | Emerson Electric Co., Q3 FY2026 results | 2.80 | -1.08 | 76.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $161.59 | Emerson Electric Co., Q3 FY2026 results | 2.80 | -1.08 | 82.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $164.94 | Emerson Electric Co., Q3 FY2026 results | 2.80 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-05 | $162.61 | Emerson Electric Co., Q4 and full-year FY2026 results | 3.00 | -0.12 | 3.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-13 | $166.38 | Emerson Electric Co., Q4 and full-year FY2026 results | 3.00 | -0.18 | 4.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $150.93 | Emerson Electric Co., Q4 and full-year FY2026 results | 3.00 | +0.21 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-27 | $162.29 | Emerson Electric Co., Q4 and full-year FY2026 results | 3.00 | -0.10 | 3.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-04 | $166.98 | Emerson Electric Co., Q4 and full-year FY2026 results | 3.00 | -0.18 | 4.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $154.38 | Emerson Electric Co., Q4 and full-year FY2026 results | 3.00 | +0.04 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $162.52 | Emerson Electric Co., Q4 and full-year FY2026 results | 3.00 | -0.10 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

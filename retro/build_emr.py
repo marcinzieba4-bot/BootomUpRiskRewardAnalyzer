@@ -16,7 +16,8 @@ The method r2 inputs (decided before any EMR model was built; retro/README.md, "
     without the repositioning charge, 2005 without the tax on repatriated earnings, 2012 to 2014 without the goodwill impairments and 2013's
     tax on repatriated cash, 2015 without the divestiture gains, 2017 without the first-year acquisition accounting charges, 2018 without a
     discrete tax benefit, 2019 to 2021 without restructuring costs and discrete items; the pre-tax margin of those years and quarters is taken
-    before the items with a line of their own: raw 'impairment', or raw 'items' for the net of gains, separation and restructuring costs). The history and the P/E window run the full ten years,
+    before the items with a line of their own: raw 'impairment', or raw 'items' for the net of gains, separation and restructuring costs).
+    From fiscal 2022 EPS and the pre-tax margins are as reported, from continuing operations (the company's figure also leaves out amortization). The history and the P/E window run the full ten years,
   - each year from the latest filing public on the date that reports it. Between two 10-Ks a filing that prints an earlier year on a new basis
     ('recasts') replaces it from its own date (2007 without the European appliance motor and pump business, May 2008; 2009 without the motors
     businesses, November 2010; 2015's net sales without Network Power and the motors, drives and power generation businesses, November 2016; the
@@ -42,6 +43,7 @@ Usage
   python3 retro/build_emr.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_emr.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_emr.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
+  python3 retro/build_emr.py --weekly 2022-01-03 2026-12-18      # 259 dates, 2022-01-07 .. 2026-12-18
   python3 retro/build_emr.py 2008-02-06
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/EMR/20*/ --no-index
 """
@@ -72,7 +74,7 @@ RULE_T_UNITS = {"underlying": 1, "eps": 1, "sales": 1, "op_margin": 10, "pt_marg
 RAW_KEYS = {k + s for k in ("sales", "cogs", "sga", "pt", "eps") for s in ("", "_prior")} | {"underlying_pct"}
 RAW_OPT = {"impairment", "impairment_prior"}      # a goodwill impairment the release's own EPS leaves out: the pre-tax margin is taken before it
 RAW_ITEMS = {"items", "items_prior"}              # the same for the net charge of several items with lines of their own (a gain is negative)
-COUNT = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five"}
+COUNT = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "underlying_pct", "underlying_quote",
               "op_margin", "op_margin_bp", "pt_margin", "pt_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "segments_note", "items_note",
               "diluted_shares_m", "net_debt_m", "net_debt_date", "capex_note", "buyback_note", "outlook", "next_print", "fy_actual"}
@@ -402,7 +404,7 @@ SHARES_DIL_B    = {num_lit(f"{latest['diluted_shares_m'] / 1000:.4f}", as_of)}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}%, " + ", ".join(f"{n} {g:+.1f}%" for n, _, g in h["groups"]) + f"; {latest['quarter']} underlying sales {latest['underlying_pct']:+g}%")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}%, " + ", ".join(f"{n} {g:+.1f}%" if g is not None else f"{n} new" for n, _, g in h["groups"]) + f"; {latest['quarter']} underlying sales {latest['underlying_pct']:+g}%")}
 BALANCE_TEXT    = {R(f"Net {'debt' if latest['net_debt_m'] >= 0 else 'cash'} ${abs(latest['net_debt_m']) / 1000:.2f}B at {latest['net_debt_date']} ({'borrowings less cash and equivalents' if latest['net_debt_m'] >= 0 else 'cash and equivalents less borrowings'}), dividend ${dividend:.2f} a year")}
 ACTIVITY_TEXT   = {R(activity)}
 ORDERS_TEXT     = {R(orders_text)}
