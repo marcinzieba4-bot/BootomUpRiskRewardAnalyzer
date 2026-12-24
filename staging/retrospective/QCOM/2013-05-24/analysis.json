@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "QCOM",
+ "company": "QUALCOMM Incorporated",
+ "as_of": "2013-05-24",
+ "price_date": "2013-05-24",
+ "price": 64.26,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Qualcomm's rule-T thresholds; fiscal years ending on the last Sunday in September",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We design, manufacture, have manufactured on our behalf and market digital communications products and services based on CDMA, OFDMA and other technologies.' Chips: 'The market in which our QCT segment operates is intensely competitive.' 'Our QCT segment derives a significant portion of revenues from a small number of customers, and we may be unable to further diversify our customer base.' Licensing: 'our QTL segment derives a significant portion of licensing revenues from a limited number of licensees'; 'The enforcement and protection of our intellectual property rights may be expensive, could fail to prevent misappropriation or unauthorized use of our proprietary intellectual property rights' 'We shipped approximately 590 million Mobile Station Modem (MSM) integrated circuits for CDMA- and OFDMA-based wireless devices, an increase of 22%' 'Effective October 1, 2012, QUALCOMM Incorporated completed a corporate reorganization in which the assets of certain of its businesses and functions, as well as the stock of certain of its direct and indirect subsidiaries, were contributed to Qualcomm Technologies, Inc. (QTI), a wholly-owned subsidiary of QUALCOMM Incorporated' (FY2012 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); of the themes in taxonomy_eras.json live on this date, OFFSHORE is scoped to IT services and CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing') is read as out of scope for a designer and licensor of wireless chips: the FY2012 10-K's one sentence with the word is about Qualcomm's own location products ('By combining location data from satellite systems (GPS and GLONASS), cellular and Wi-Fi networks, sensors and cloud-based assistance servers, our location products deliver accurate, always-on location awareness that enhances the mobile experience.'), so the watch list is empty (the MU and INTC reading)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We design, manufacture, have manufactured on our behalf and market digital communications products and services based on CDMA, OFDMA and other technologies.' Chips: 'The market in which our QCT segment operates is intensely competitive.' 'Our QCT segment derives a significant portion of revenues from a small number of customers, and we may be unable to further diversify our customer base.' Licensing: 'our QTL segment derives a significant portion of licensing revenues from a limited number of licensees'; 'The enforcement and protection of our intellectual property rights may be expensive, could fail to prevent misappropriation or unauthorized use of our proprietary intellectual property rights' 'We shipped approximately 590 million Mobile Station Modem (MSM) integrated circuits for CDMA- and OFDMA-based wireless devices, an increase of 22%' 'Effective October 1, 2012, QUALCOMM Incorporated completed a corporate reorganization in which the assets of certain of its businesses and functions, as well as the stock of certain of its direct and indirect subsidiaries, were contributed to Qualcomm Technologies, Inc. (QTI), a wholly-owned subsidiary of QUALCOMM Incorporated' (FY2012 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); of the themes in taxonomy_eras.json live on this date, OFFSHORE is scoped to IT services and CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing') is read as out of scope for a designer and licensor of wireless chips: the FY2012 10-K's one sentence with the word is about Qualcomm's own location products ('By combining location data from satellite systems (GPS and GLONASS), cellular and Wi-Fi networks, sensors and cloud-based assistance servers, our location products deliver accurate, always-on location awareness that enhances the mobile experience.'), so the watch list is empty (the MU and INTC reading). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.33x; -2% to EPP floor; model-vs-market gap +1.21; conservative 2yr +111%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.33,
+  "ratio_b_fmt": "0.33x",
+  "epp": 65.53,
+  "epp_gap_pct": -1.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.15,
+  "sca": 0.35,
+  "adj_composite": 2.7,
+  "market_composite": 1.49,
+  "adj_gap": 1.21,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 111.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.09,
+    "pe": 17.3,
+    "price": 18.86,
+    "desc": "EPS -46.8%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.53,
+    "pe": 21.6,
+    "price": 141.05,
+    "desc": "EPS +30.1%/yr (Q3 FY13 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.53,
+    "pe": 31.1,
+    "price": 203.08,
+    "desc": "EPS +30.1%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.73,
+    "pe": 34.5,
+    "price": 335.69,
+    "desc": "EPS +58.9%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -1.9,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.27,
+   "epp_gap_pct": -1.9,
+   "adj_gap": 1.38,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.6,
+   "epp_gap_pct": -1.9,
+   "adj_gap": 1.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.31,
+   "epp_gap_pct": -1.9,
+   "adj_gap": 1.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.35,
+   "epp_gap_pct": -1.9,
+   "adj_gap": 1.19,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -1.9,
+   "adj_gap": 1.51,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -16.7,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -1.9,
+   "adj_gap": 1.27,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "QCOM (retrospective, 2013-05-24) ◉ BUY — Ratio B 0.33x (70.7% downside to Bear $18.86 / +216.0% upside to Bull $203.08) | Adj composite 2.70 vs market 1.49: gap +1.21 [UNDERVALUED] | -2% above the EPP floor $65.53 (17x FY13E $3.85) | Conservative 2-yr case: +111.3% total (+55.6%/yr) | At 16.7x FY13E the 15% hurdle price $84.98 sits at or below the BASE case; revenue +23.9% YoY in Q2 FY13, forward revenues +25.4-36.2% (Q3 FY13 revenue guide (Q2 FY13 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "QC45",
+   "published": "2012-11-08",
+   "filed": "accepted 2012-11-07 16:15 ET (after the close); public before the open of 2012-11-08",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445212000371/0001234452-12-000371.txt",
+   "supports": "the fiscal 2012 history vintage (five-year data 2008-2012, statements 2010-2012), segments"
+  },
+  {
+   "id": "QC9",
+   "published": "2006-11-03",
+   "filed": "accepted 2006-11-02 16:24 ET (after the close); public before the open of 2006-11-03",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2006",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000093639206000996/0000936392-06-000996.txt",
+   "supports": "the five-year data for fiscal 2002-2006 (EPS and shares of 2002-2004; rule T), the statements for fiscal 2004-2006"
+  },
+  {
+   "id": "QC10",
+   "published": "2007-11-09",
+   "filed": "accepted 2007-11-08 16:03 ET (after the close); public before the open of 2007-11-09",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2007",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000093639207000836/0000936392-07-000836.txt",
+   "supports": "the fiscal 2007 history vintage (five-year data 2003-2007, statements 2005-2007), segments"
+  },
+  {
+   "id": "QC11",
+   "published": "2008-11-07",
+   "filed": "accepted 2008-11-06 16:23 ET (after the close); public before the open of 2008-11-07",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000093639208000707/0000936392-08-000707.txt",
+   "supports": "the fiscal 2008 history vintage (five-year data 2004-2008, statements 2006-2008), segments"
+  },
+  {
+   "id": "QC12",
+   "published": "2009-11-05",
+   "filed": "accepted 2009-11-04 20:21 ET (after the close); public before the open of 2009-11-05",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000095012309057827/0000950123-09-057827.txt",
+   "supports": "the fiscal 2009 history vintage (five-year data 2005-2009, statements 2007-2009), segments"
+  },
+  {
+   "id": "QC33",
+   "published": "2010-11-04",
+   "filed": "accepted 2010-11-03 17:18 ET (after the close); public before the open of 2010-11-04",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000095012310100207/0000950123-10-100207.txt",
+   "supports": "the fiscal 2010 history vintage (five-year data 2006-2010, statements 2008-2010), segments"
+  },
+  {
+   "id": "QC40",
+   "published": "2011-11-03",
+   "filed": "accepted 2011-11-02 16:08 ET (after the close); public before the open of 2011-11-03",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445211000360/0001234452-11-000360.txt",
+   "supports": "the fiscal 2011 history vintage (five-year data 2007-2011, statements 2009-2011), segments"
+  },
+  {
+   "id": "QC44",
+   "published": "2012-11-08",
+   "filed": "accepted 2012-11-07 16:06 ET (after the close); public before the open of 2012-11-08",
+   "title": "Qualcomm Q4 FY12 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000119312512457398/0001193125-12-457398.txt",
+   "supports": "the Q4 FY12 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC43",
+   "published": "2012-07-19",
+   "filed": "accepted 2012-07-18 16:07 ET (after the close); public before the open of 2012-07-19",
+   "title": "Qualcomm Q3 FY12 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000119312512306120/0001193125-12-306120.txt",
+   "supports": "the Q3 FY12 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC46",
+   "published": "2013-01-31",
+   "filed": "accepted 2013-01-30 16:07 ET (after the close); public before the open of 2013-01-31",
+   "title": "Qualcomm Q1 FY13 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000119312513029954/0001193125-13-029954.txt",
+   "supports": "the Q1 FY13 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC41",
+   "published": "2012-02-02",
+   "filed": "accepted 2012-02-01 16:04 ET (after the close); public before the open of 2012-02-02",
+   "title": "Qualcomm Q1 FY12 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000119312512034313/0001193125-12-034313.txt",
+   "supports": "the Q1 FY12 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC47",
+   "published": "2013-04-25",
+   "filed": "accepted 2013-04-24 16:10 ET (after the close); public before the open of 2013-04-25",
+   "title": "Qualcomm Q2 FY13 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000119312513170370/0001193125-13-170370.txt",
+   "supports": "the Q2 FY13 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC42",
+   "published": "2012-04-19",
+   "filed": "accepted 2012-04-18 16:03 ET (after the close); public before the open of 2012-04-19",
+   "title": "Qualcomm Q2 FY12 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000119312512168316/0001193125-12-168316.txt",
+   "supports": "the Q2 FY12 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-05-24",
+   "title": "Yahoo Finance daily prices, QCOM and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/QCOM/history",
+   "supports": "close $64.26 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

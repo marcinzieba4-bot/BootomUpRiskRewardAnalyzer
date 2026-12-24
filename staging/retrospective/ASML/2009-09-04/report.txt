@@ -1,0 +1,159 @@
+
+════════════════════════════════════════════════════════════════════════
+  ASML  ·  ASML Holding N.V.  ·  €19.29  ·  RETROSPECTIVE as of 2009-09-04
+  Signal: ✕ AVOID   Ratio B: 11.38x   Adj gap: -1.88  [OVERVALUED]
+  Point-in-time: 6 sources, latest published 2009-09-04; latest print Q2 FY09 (released 2009-07-15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E net sales, EUR bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Region                         FY2009E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Korea                         €  0.59  € 0.59  € 0.64    +0.00    +0.05
+    -10.8% revenue in FY08
+  United States                 €  0.41  € 0.41  € 0.45    +0.00    +0.04
+    -25.0% revenue in FY08
+  Japan                         €  0.28  € 0.28  € 0.31    +0.00    +0.03
+    +61.9% revenue in FY08
+  Taiwan                        €  0.23  € 0.23  € 0.26    +0.00    +0.03
+    -54.4% revenue in FY08
+  Europe                        €  0.18  € 0.18  € 0.20    +0.00    +0.02
+    -18.6% revenue in FY08
+  Rest of Asia                  €  0.16  € 0.16  € 0.18    +0.00    +0.02
+    -10.7% revenue in FY08
+  Singapore                     €  0.05  € 0.05  € 0.05    +0.00    +0.00
+    -64.7% revenue in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         €  1.90  € 1.90  € 2.09    +0.00    +0.19
+  FY2009E = FY08 €2.954B × (1 − 35.4%: the Q3 FY09 net sales outlook (release of 2009-07-15), YoY, applied to the year (no FY09 net sales outlook)); split pro rata to FY08 net sales by customer location
+  Q2 FY09 (released 2009-07-15): net sales €0.277B -67.2% YoY (+50.7% QoQ); inventories -18.1%; R&D + SG&A -14.9%;
+  gross margin 12.45% (-2752.6bp); operating margin -44.99% (-6285.7bp); EPS €(0.24) vs €0.44
+  Net sales €276.6M against €844.2M; reported gross margin 12.5% against 40.0% a year before, operating margin -45.0% against 17.9%; inventories €926.1M against €1,130.2M a year before; net loss €104.0M, basic EPS €(0.24); net bookings €394M for 15 systems (33 a year before); backlog €1,064M for 43 systems (€1,106M for 59 a year before); 10 systems sold (39 a year before), average selling price for all ASML systems sold was EUR 18.3 million; the Q2 FY09 release: 'We booked a net of 15 systems worth EUR 394 million in the second quarter, signaling a return to a more typical rate of technology transition investments'
+  Q3 FY09 outlook (release of 2009-07-15): 'ASML expects Q3 2009 net sales of around EUR 450 million and gross margin in Q3 2009 of about 30 percent.' Against Q3 FY08's €696.5M: -35.4% YoY; display only: 'We expect this pattern of technology transitions to result in minimum quarterly net sales of between EUR 400 million and EUR 500 million on average for the next quarters'; no fiscal-year EPS or margin outlook
+
+  FY2009E EPS check:  €1.900B × 10.5% pre-tax × (1−-4.1%) ÷ 0.432B  =  €0.48  (FY2009E: no EPS guide in numbers, FY08's €0.74 stands)
+  FY2011E BEAR check: €1.900B × 10.5% ÷ 0.409B  =  €0.51  (scenario €0.20)
+  FY2011E BULL check: €2.090B × 10.9% ÷ 0.409B  =  €0.58  (scenario €0.91)
+  Every 1pp of pre-tax margin ≈ €0.046 EPS ≈ €0.90/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                       -111.0%   ≥-41.0%    ≥30.0%    ≥76.0%    -67.2%  ⚠ BEAR  █░░░
+  Gross margin change                 -8040.0bp  ≥-3920.0bp  ≥200.0bp  ≥2190.0bp  -2752.6bp  ◦ BASE  ██░░
+  Opex growth less revenue            +104.0pp   ≤44.0pp  ≤-16.0pp  ≤-53.0pp   +52.4pp  ⚠ BEAR  █░░░
+  Inventory growth less revenue        +41.0pp    ≤6.0pp  ≤-29.0pp  ≤-39.0pp   +49.2pp  ⚠ BEAR  █░░░
+  Operating margin change             -11930.0bp  ≥-5750.0bp  ≥440.0bp  ≥3240.0bp  -6285.7bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.35 / 4.00
+  Market composite:   3.03 / 4.00  (back-solved from €19.29 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.15  →  Gap -1.88  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 net sales -21.6%, gross margin 34.4%; Q2 gross margin 12.45% (-2753bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 26.1x FY09E vs a 19.6x 5.7-yr median (89th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q3 FY09 net sales outlook (release of 2009-07-15) -35.4% vs a 3.9% 4-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and cash equivalents of €1,092.7M, long-term debt €651.9M (Q2 FY09), FY08 free cash flow €0.021B (operating cash flow €280.7M less property, plant and equipment €259.8M), dividend €0.20 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        -67.2%   -111.0%  -43.8%  Chipmakers cut or delay equipment orders
+  Gross margin change                 -2752.6bp  -8040.0bp  -5287.4bp  Factory and field work run below capa…
+  Opex growth less revenue             +52.4pp  +104.0pp  +51.6pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        +49.2pp   +41.0pp  -8.2pp  Inventory builds ahead of demand: wri…
+  Operating margin change             -6285.7bp  -11930.0bp  -5644.3bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€5.11  (model)  /  €2.68 (defined)
+  Bear probability (proxy model):  65.1%
+
+  KEY TRIGGER: revenue went from -80.0% (Q1 FY09) to -67.2% YoY (Q2 FY09), +50.7% on the quarter before;
+  the bear case needs a downturn in gross margin (-2752.6bp now)
+  and inventories (+49.2pp against revenue) giving way. A downturn shows up in orders first,
+  then in the backlog and in net sales; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €0.74  (FY2009E: no EPS guide in numbers, FY08's €0.74 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2004 20.9x, 2005 17.4x, 2006 11.5x, 2007 12.2x, 2008 14.4x, 2009 15.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €10.36/share
+  Current €19.29 vs Updated EPP €10.36:  +86%  ⚠ far above floor — large drawdown room
+  Bear €2.68 vs Updated EPP €10.36:  -74%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -41.0      +26.2   BASE floor (vs -67 now)
+  Gross margin change                        -3920.0    -1167.4   BASE floor (vs -2753 now)
+  Opex growth less revenue                      44.0       -8.4   BASE floor (vs +52 now)
+  Inventory growth less revenue                  6.0      -43.2   BASE floor (vs +49 now)
+  Operating margin change                    -5750.0     +535.7   BASE floor (vs -6286 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €0.74 × (1+0.0%)² = €0.74
+  At 19x P/E (conservative):  €14.06/share
+  + Cumul. dividends (2yr):  +€0.41/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €14.06  (▼5.23 from €19.29)
+  Conservative total return:  -25% over 2yr  = -12%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (26.1x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2011E EPS of €0.99,
+  i.e. 15.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €9.90  –  €20.05  (at 93th pct of range)
+  Annual dividend:      €0.20/share  (yield 1.0%)
+  Realized vol:         50% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.52
+  1-sigma range (1yr):  €9.70  –  €28.88  (€19.29 ± 50%)
+  2-sigma range (1yr):  €0.12  –  €38.46
+  ────────────────────────────────────────────────────────────
+  Bear €2.68 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  A supplier of lithography systems to chipmakers, in a cyclical industry: the stock is +81% off its November
+  low (52 weeks) while revenue went from -80.0% (Q1 FY09) to -67.2% YoY (Q2 FY09), +50.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.20   13.4x  €   2.68    65.1%      4.4%   +60.7pp  EPS -47.5%/yr (worst year FY04-FY08, capped at 0%); P/E to its 10th pct
+  BASE        0.34   19.6x  €   6.66    26.0%     15.5%   +10.5pp  EPS -32.6%/yr (Q3 FY09 outlook YoY + margin + buyback); P/E at its 5.7-yr median
+  BULL        0.91   22.8x  €  20.75     7.5%     54.1%   -46.6pp  EPS +10.9%/yr (FY04-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.90   26.4x  €  50.16     1.4%     26.0%   -24.6pp  EPS +60.4%/yr (best 2-yr run FY04-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €5.73  /  Market EV: €25.40  /  Current: €19.29
+  Conservative EV (2yr, ④): €14.06 + €0.41 divs = €14.47 total value
+  Downside (→ Bear €2.68): 86.1%   Upside (→ Bull €20.75): 7.6%   Ratio B 11.38x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €19.29 the market needs €25.51 in two years —
+  above the BULL case. That is a market composite of 3.03 against a model
+  read of 1.15: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      11.38x     +86%    -1.88  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.45x     +86%    -1.62  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +86%    -2.06  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          7.91x     +86%    -1.85  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         19.87x     +86%    -1.92  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            11.38x     +86%    -1.58  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                11.38x     +53%    -1.88  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   11.38x     +86%    -1.77  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY09 print (the quarter ends around the end of September) — revenue against the Q3 FY09 net sales outlook (release of 2009-07-15): -35.4% YoY
+  (2) Gross margin — -2752.6bp in Q2 FY09: volume, mix and factory use, what must hold if revenue does not
+  (3) The Q3 FY09 outlook — net sales of about €450M (-35.4% YoY), one quarter only
+  (4) Inventories — -18.1% against net sales -67.2% in Q2 FY09 (+49.2pp): write-downs follow if orders stay slow
+  (5) Capital structure at 26x — dividend €0.20 a year; the FY08 20-F: 'A proposal will be submitted to the Annual General Meeting of Shareholders on March 26, 2009 to declare a dividend for 2008 of EUR 0.20 per ordinary share of EUR 0.09.'
+  ✕ AVOID  |  EPP floor €10.36  |  ADD below ~€5.66  |  TRIM above €20.75
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,161 @@
+
+════════════════════════════════════════════════════════════════════════
+  ASML  ·  ASML Holding N.V.  ·  €1,178.20  ·  RETROSPECTIVE as of 2026-01-23
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.70  [OVERVALUED]
+  Point-in-time: 24 sources, latest published 2026-01-23; latest print Q3 FY25 (released 2025-10-15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E net sales, EUR bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Region                         FY2025E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  China                         € 10.46  €10.46  €14.60    +0.00    +4.14
+    +40.6% revenue in FY24
+  South Korea                   €  6.57  € 6.57  € 9.18    +0.00    +2.61
+    -7.8% revenue in FY24
+  United States                 €  4.64  € 4.64  € 6.48    +0.00    +1.84
+    +43.5% revenue in FY24
+  Taiwan                        €  4.47  € 4.47  € 6.24    +0.00    +1.77
+    -46.1% revenue in FY24
+  EMEA                          €  1.37  € 1.37  € 1.92    +0.00    +0.55
+    +8.7% revenue in FY24
+  Japan                         €  1.19  € 1.19  € 1.66    +0.00    +0.47
+    +88.4% revenue in FY24
+  Singapore                     €  0.29  € 0.29  € 0.41    +0.00    +0.12
+    +1.0% revenue in FY24
+  Rest of Asia                  €  0.00  € 0.00  € 0.01    +0.00    +0.01
+    -10.3% revenue in FY24
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         € 28.99  €28.99  €40.50    +0.00   +11.51
+  FY2025E = FY24 €28.263B × (1 + 2.5%: the Q4 FY25 net sales outlook (release of 2025-10-15), YoY, applied to the year (the FY25 outlook beside it is words)); split pro rata to FY24 net sales by customer location
+  Q3 FY25 (released 2025-10-15): net sales €7.516B +0.7% YoY (-2.3% QoQ); inventories +3.1%; R&D + SG&A +4.4%;
+  gross margin 51.63% (+82.7bp); operating margin 32.84% (+15.0bp); EPS €5.48 vs €5.28
+  Net sales €7,516.0M against €7,467.3M; reported gross margin 51.6% against 50.8% a year before, operating margin 32.8% against 32.7%; inventories €11,762.8M against €11,414.5M a year before; net income €2,124.5M, basic EPS €5.49; net bookings €5,399M (€2,633M a year before); the value holds all system orders and inflation-related adjustments; 72 lithography systems sold (116 a year before); company action: 'our partnership with Mistral AI allows us to embed AI across our entire holistic portfolio'; the Q3 FY25 release: 'we expect China customer demand, and therefore our China total net sales in 2026 to decline significantly compared to our very strong business there in 2024 and 2025.'; the Q3 FY25 release: 'We do not expect 2026 total net sales to be below 2025.'
+  Q4 FY25 outlook (release of 2025-10-15): 'We expect fourth-quarter total net sales between €9.2 billion and €9.8 billion, with a gross margin between 51% and 53%.' Against Q4 FY24's €9,262.8M: -0.7% to +5.8% YoY; display only: 'For the full year 2025, we expect an increase of around 15% in total net sales'; no fiscal-year EPS or margin outlook
+
+  FY2025E EPS check:  €28.990B × 32.0% pre-tax × (1−18.6%) ÷ 0.388B  =  €19.48  (FY2025E: no EPS guide in numbers, FY24's €19.24 stands)
+  FY2027E BEAR check: €28.990B × 32.0% ÷ 0.379B  =  €19.90  (scenario €18.00)
+  FY2027E BULL check: €40.500B × 32.4% ÷ 0.379B  =  €28.14  (scenario €28.64)
+  Every 1pp of pre-tax margin ≈ €0.609 EPS ≈ €19.67/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                       -111.0%   ≥-41.0%    ≥30.0%    ≥76.0%     +0.7%  ◦ BASE  ██░░
+  Gross margin change                 -8040.0bp  ≥-3920.0bp  ≥200.0bp  ≥2190.0bp   +82.7bp  ◦ BASE  ██░░
+  Opex growth less revenue            +104.0pp   ≤44.0pp  ≤-16.0pp  ≤-53.0pp    +3.8pp  ◦ BASE  ██░░
+  Inventory growth less revenue        +41.0pp    ≤6.0pp  ≤-29.0pp  ≤-39.0pp    +2.4pp  ◦ BASE  ██░░
+  Operating margin change             -11930.0bp  ≥-5750.0bp  ≥440.0bp  ≥3240.0bp   +15.0bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.40 / 4.00  (back-solved from €1,178.20 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.70  →  Gap -1.70  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 net sales +2.6%, gross margin 51.3%; Q3 gross margin 51.63% (+83bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 61.2x FY25E vs a 32.3x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q4 FY25 net sales outlook (release of 2025-10-15) -0.7% to +5.8% vs a 18.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and cash equivalents of €5,126.5M and short-term investments of €1.7M, long-term debt €2,704.7M (Q3 FY25), FY24 free cash flow €9.099B (operating cash flow €11,166.2M less property, plant and equipment €2,067.2M), dividend €6.40 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +0.7%   -111.0%  -111.7%  Chipmakers cut or delay equipment orders
+  Gross margin change                  +82.7bp  -8040.0bp  -8122.7bp  Factory and field work run below capa…
+  Opex growth less revenue              +3.8pp  +104.0pp  +100.2pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue         +2.4pp   +41.0pp  +38.6pp  Inventory builds ahead of demand: wri…
+  Operating margin change              +15.0bp  -11930.0bp  -11945.0bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€548.96  (model)  /  €446.40 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: revenue went from +23.2% (Q2 FY25) to +0.7% YoY (Q3 FY25), -2.3% on the quarter before;
+  the bear case needs a downturn in gross margin (+82.7bp now)
+  and inventories (+2.4pp against revenue) giving way. A downturn shows up in orders first,
+  then in the backlog and in net sales; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €19.24  (FY2025E: no EPS guide in numbers, FY24's €19.24 stands)
+  Min viable P/E at panic:          26x  [median of calendar-year P/E lows: 2016 19.8x, 2017 22.0x, 2018 21.5x, 2019 21.4x, 2020 21.9x, 2021 28.1x, 2022 28.1x, 2023 26.0x, 2024 31.7x, 2025 28.6x, 2026 51.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €500.24/share
+  Current €1,178.20 vs Updated EPP €500.24:  +136%  ⚠ far above floor — large drawdown room
+  Bear €446.40 vs Updated EPP €500.24:  -11%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -41.0      -41.7   BASE floor (vs +1 now)
+  Gross margin change                        -3920.0    -4002.7   BASE floor (vs +83 now)
+  Opex growth less revenue                      44.0      +40.2   BASE floor (vs +4 now)
+  Inventory growth less revenue                  6.0       +3.6   BASE floor (vs +2 now)
+  Operating margin change                    -5750.0    -5765.0   BASE floor (vs +15 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €19.24 × (1+1.6%)² = €19.86
+  At 32x P/E (conservative):  €635.62/share
+  + Cumul. dividends (2yr):  +€13.18/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €635.62  (▼542.58 from €1,178.20)
+  Conservative total return:  -45% over 2yr  = -22%/yr
+
+  1.6% EPS growth is what is left once the premium multiple (61.2x)
+  mean-reverts to 32x. Breakeven at 32x needs FY2027E EPS of €36.41,
+  i.e. 37.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €508.40  –  €1,196.60  (at 97th pct of range)
+  Annual dividend:      €6.40/share  (yield 0.5%)
+  Realized vol:         38% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.61
+  1-sigma range (1yr):  €728.13  –  €1,628.27  (€1,178.20 ± 38%)
+  2-sigma range (1yr):  €278.06  –  €2,078.34
+  ────────────────────────────────────────────────────────────
+  Bear €446.40 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  A supplier of lithography systems to chipmakers, in a cyclical industry: the stock is +114% off its April
+  low (52 weeks) while revenue went from +23.2% (Q2 FY25) to +0.7% YoY (Q3 FY25), -2.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       18.00   24.8x  € 446.40    17.6%      2.7%   +14.9pp  EPS -3.3%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct
+  BASE       20.65   32.3x  € 666.99    61.5%      9.5%   +52.0pp  EPS +3.6%/yr (Q4 FY25 outlook YoY + margin + buyback); P/E at its 10-yr median
+  BULL       28.64   38.6x  €1,105.50    17.6%     33.1%   -15.5pp  EPS +22.0%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      44.86   45.4x  €2,036.64     3.3%     54.6%   -51.3pp  EPS +52.7%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €750.91  /  Market EV: €1,554.73  /  Current: €1,178.20
+  Conservative EV (2yr, ④): €635.62 + €13.18 divs = €648.80 total value
+  Downside (→ Bear €446.40): 62.1%   Upside (→ Bull €1105.50): -6.2%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €1,178.20 the market needs €1,558.17 in two years —
+  above the BULL case. That is a market composite of 3.40 against a model
+  read of 1.70: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +136%    -1.70  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     5.60x    +136%    -1.33  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +136%    -2.07  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +136%    -1.65  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +136%    -1.76  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +136%    -1.40  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +111%    -1.70  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +136%    -1.55  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY25 print (the quarter ends in December) — revenue against the Q4 FY25 net sales outlook (release of 2025-10-15): -0.7% to +5.8% YoY
+  (2) Gross margin — +82.7bp in Q3 FY25: volume, mix and factory use, what must hold if revenue does not
+  (3) The Q4 FY25 outlook — net sales of €9,200M-€9,800M (-0.7% to +5.8% YoY), one quarter only
+  (4) Inventories — +3.1% against net sales +0.7% in Q3 FY25 (+2.4pp): write-downs follow if orders stay slow
+  (5) Capital structure at 61x — dividend €6.40 a year; the Q3 FY25 release: 'An interim dividend of €1.60 per ordinary share will be made payable on November 6, 2025.'
+  ✕ AVOID  |  EPP floor €500.24  |  ADD below ~€566.94  |  TRIM above €1,105.50
+════════════════════════════════════════════════════════════════════════
+

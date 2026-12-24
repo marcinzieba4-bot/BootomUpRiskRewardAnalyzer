@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PLTR  ·  Palantir Technologies Inc.  ·  $93.78  ·  RETROSPECTIVE as of 2025-04-17
+  Signal: ◎ ACCUMULATE   Ratio B: 0.83x   Adj gap: -0.17  [FAIRLY VALUED]
+  Point-in-time: 12 sources, latest published 2025-04-17; latest print Q4 2024 (2025-02-04)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenue, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Customer segment             FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Government                $   2.054  $ 2.054  $ 3.406    +0.000    +1.352
+    +28.4% revenue in FY2024
+  Commercial                $   1.695  $ 1.695  $ 2.812    +0.000    +1.117
+    +29.2% revenue in FY2024
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   3.749  $ 3.749  $ 6.218    +0.000    +2.469
+  FY2025E = FY24 $2.865B × (1 + 30.8%: the midpoint of the FY2025 guide, $3,741-3,757 million, Q4 2024 release); split pro rata to FY2024 revenue by customer segment (FY2024 10-K)
+  Q4 2024 (2025-02-04): revenue $0.828B +36.0%; deferred revenue $0.299B +8.9%; operating expenses +47.9%;
+  gross margin 78.91% (-323.3bp); operating margin 1.33% (-948.1bp); EPS $0.03 vs $0.04 (GAAP)
+  The quarter is GAAP as the release prints it; deferred revenue is current and noncurrent, at the quarter's end, without customer deposits ($266.9 million, $211.3 million a year before); the quarter's costs hold $131.3 million that the release calls one-time: accelerated expense and payroll taxes of stock appreciation rights that vested on market conditions (operating income without them $142.3 million, shown only)
+  Q1 2025 outlook (Q4 2024 release): revenue $858-862 million, +35.3% to +35.9% on the year-ago quarter; FY2025: $3,741-3,757 million, +30.6% to +31.1%; GAAP profit guided in words only
+
+  FY2025E EPS check:  $3.749B × 17.1% pre-tax × (1−4.3%) ÷ 2.528B  =  $0.24  (FY2025E: no GAAP EPS or net income guide in numbers (Q4 2024 release), so FY24's GAAP $0.19 stands (the rollover rule))
+  FY2027E BEAR check: $3.749B × 17.1% ÷ 2.854B  =  $0.21  (scenario $0.19)
+  FY2027E BULL check: $6.218B × 17.5% ÷ 2.854B  =  $0.36  (scenario $0.85)
+  Every 1pp of pre-tax margin ≈ $0.01 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                      +9.0%   ≥17.0%   ≥25.0%   ≥47.0%    +36.0%  ▲ BULL  ███░
+  Deferred revenue growth            -63.0%  ≥-36.0%   ≥-9.0%   ≥42.0%     +8.9%  ▲ BULL  ███░
+  Gross margin change               -1030.0bp  ≥-490.0bp  ≥60.0bp  ≥1030.0bp  -323.3bp  ◦ BASE  ██░░
+  Opex growth less revenue          +82.0pp  ≤31.0pp  ≤-21.0pp  ≤-57.0pp   +11.9pp  ◦ BASE  ██░░
+  Operating margin change           -7780.0bp  ≥-2980.0bp  ≥1820.0bp  ≥8080.0bp  -948.1bp  ◦ BASE  ██░░
+  Disruption theme: none on watch    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.40 / 4.00
+  Market composite:   2.37 / 4.00  (back-solved from $94 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.20  →  Gap -0.17  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY24 revenue +28.8%; Q4 revenue +36.0%, deferred revenue +8.9%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 493.6x FY25E vs a 163.8x 2.3-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q1 2025 revenue guide +35.3-35.9% vs a 28.8% 1-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and marketable securities $5.23B at the end of Q4 2024; no dividend; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth                      +36.0%     +9.0%  -27.0%  New contracts and expansions slow
+  Deferred revenue growth              +8.9%    -63.0%  -71.9%  Customers prepay less or renew late
+  Gross margin change               -323.3bp  -1030.0bp  -706.7bp  Hosting and field staff costs rise
+  Opex growth less revenue           +11.9pp   +82.0pp  +70.1pp  Sales, R&D and G&A outgrow revenue
+  Operating margin change           -948.1bp  -7780.0bp  -6831.9bp  Operating leverage works in reverse
+  Disruption theme: none on watch     +2.0/4    +1.0/4  -1.0/4  No live theme is read as a substitute
+
+  Bear composite:  1.00  →  Bear scenario price: ~$38  (model)  /  $17 (defined)
+  Bear probability (proxy model):  11.1%
+
+  KEY TRIGGER: revenue growth went from +30.0% (Q3 2024) to +36.0% (Q4 2024);
+  the bear case needs deferred revenue (+8.9% now) and the operating
+  margin (-948.1bp now) to give way as well. Prepayments move with the
+  dates of a few large contracts; one quarter does not decide it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.19  (FY2025E: no GAAP EPS or net income guide in numbers (Q4 2024 release), so FY24's GAAP $0.19 stands (the rollover rule))
+  Min viable P/E at panic:          84x  [median of calendar-year P/E lows: 2023 70.2x, 2024 84.1x, 2025 342.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $16/share
+  Current $94 vs Updated EPP $16:  +488%  ⚠ far above floor — large drawdown room
+  Bear $17 vs Updated EPP $16:  +7%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth                              17.0      -19.0   BASE floor (vs +36 now)
+  Deferred revenue growth                    -36.0      -44.9   BASE floor (vs +9 now)
+  Gross margin change                       -490.0     -166.7   BASE floor (vs -323 now)
+  Opex growth less revenue                    31.0      +19.1   BASE floor (vs +12 now)
+  Operating margin change                  -2980.0    -2031.9   BASE floor (vs -948 now)
+  Disruption theme: none on watch              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.19 × (1+27.4%)² = $0.31
+  At 163x P/E (conservative):  $50/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $50  (▼44 from $94)
+  Conservative total return:  -46% over 2yr  = -23%/yr
+
+  27.4% EPS growth is what is left once the premium multiple (493.6x)
+  mean-reverts to 163x. Breakeven at 163x needs FY2027E EPS of $0.58,
+  i.e. 74.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $20.33  –  $125.41  (at 70th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         70% annualized (52-week, 250 daily returns)
+  Beta vs broad market: 2.17
+  1-sigma range (1yr):  $28  –  $159  ($94 ± 70%)
+  2-sigma range (1yr):  $-38  –  $225
+  ────────────────────────────────────────────────────────────
+  Bear $17 requires:  ~1.2σ price move  (within normal vol range)
+  A data software company with a 2.2 beta: the stock is +358% off its April
+  low while revenue growth went from +30.0% (Q3 2024) to +36.0% (Q4 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.19  88.2x  $     17    11.1%     11.7%    -0.6pp  EPS +0.0%/yr (worst year FY23-FY24, capped at 0%); P/E to its 10th pct
+  BASE        0.32  163.8x  $     52    38.8%     40.7%    -1.9pp  EPS +29.4%/yr (Q1 revenue guide + margin + buyback); P/E at its 2.3-yr median
+  BULL        0.85  218.6x  $    186    42.1%     40.0%    +2.1pp  EPS +111.1%/yr (FY23-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.85  415.7x  $    353     8.0%      7.6%    +0.4pp  EPS +111.1%/yr (no 2-yr run in FY23-FY24: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $129  /  Market EV: $124  /  Current: $94
+  Conservative EV (2yr, ④): $50 + $0.00 divs = $50 total value
+  Downside (→ Bear $17): 81.9%   Upside (→ Bull $186): 98.3%   Ratio B 0.83x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $94 the market needs $124 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.37 against a model
+  read of 2.20: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.83x    +488%    -0.17  FAIRLY VALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.28x    +488%    +0.25  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.72x    +488%    -0.69  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.79x    +488%    -0.14  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          0.90x    +488%    -0.19  FAIRLY VALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.83x    +488%    +0.13  FAIRLY VALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.83x    +467%    -0.17  FAIRLY VALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.83x    +488%    -0.09  FAIRLY VALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2025 results (the release date was not yet public) — revenue against the Q1 2025 revenue guide: +35.3-35.9%
+  (2) Deferred revenue — +8.9% in Q4 2024: it slows before revenue does
+  (3) The FY2025 outlook — 'Revenue of between $3.741 - $3.757 billion'; adjusted, shown only: 'Adjusted income from operations of between $1.551 - $1.567 billion'
+  (4) US commercial revenue — 'U.S. commercial revenue in excess of $1.079 billion, representing a growth rate of at least 54%' (Q4 2024 release)
+  (5) Capital return at 494x — no dividend, a repurchase program of up to $1.0 billion (PL9, 2023-08-08): management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $16  |  ADD below ~$44  |  TRIM above $186
+════════════════════════════════════════════════════════════════════════
+

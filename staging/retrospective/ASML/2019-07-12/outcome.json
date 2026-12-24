@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "ASML",
+ "as_of": "2019-07-12",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (ASML, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2020-01-10",
+   "price": 268.6,
+   "dividends": 1.05,
+   "total_return_pct": 46.1,
+   "benchmark_total_return_pct": 9.3,
+   "excess_pct": 36.8,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2020-07-10",
+   "price": 348.7,
+   "dividends": 2.4,
+   "total_return_pct": 90.2,
+   "benchmark_total_return_pct": 7.5,
+   "excess_pct": 82.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2021-07-12",
+   "price": 591.7,
+   "dividends": 5.15,
+   "total_return_pct": 223.3,
+   "benchmark_total_return_pct": 49.1,
+   "excess_pct": 174.2,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2022-07-12",
+   "price": 434.7,
+   "dividends": 10.65,
+   "total_return_pct": 141.3,
+   "benchmark_total_return_pct": 32.4,
+   "excess_pct": 108.8,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2021-07-12",
+   "price": 591.7
+  },
+  "low": {
+   "date": "2019-07-15",
+   "price": 183.86
+  },
+  "max_drawdown_pct": -36.5,
+  "return_to_avg_price_m12_m24_pct": 130.4
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 1,
+   "why": "ASML: EUV monopoly; earnings ride the semi-capex cycle and China policy",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

@@ -1,0 +1,297 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRVL",
+ "company": "Marvell Technology Group Ltd.",
+ "as_of": "2013-12-06",
+ "price_date": "2013-12-06",
+ "price": 13.6,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Marvell's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Marvell is 'a leading global semiconductor provider of high-performance application-specific standard products'. 'The markets for our products are intensely competitive, characterized by rapid technological change'; 'We operate in the semiconductor industry, which is cyclical and subject to rapid change and evolving industry standards'; 'A significant portion of our business is dependent on the HDD industry, which is highly cyclical, experiences rapid technological change, is subject to industry consolidation and is facing increased competition from alternative technologies' (FY2013 10-K): the cycle named is the industry's. No disruption theme in the registry covers a designer of integrated circuits on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is Marvell's own market in the FY2013 10-K: 'We are focusing on cloud infrastructure and service provider infrastructure', with chips for 'home, private and public cloud networks'; it names no loss of business to the cloud, so out of scope (the MU, AMD and NVDA reading))",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Marvell is 'a leading global semiconductor provider of high-performance application-specific standard products'. 'The markets for our products are intensely competitive, characterized by rapid technological change'; 'We operate in the semiconductor industry, which is cyclical and subject to rapid change and evolving industry standards'; 'A significant portion of our business is dependent on the HDD industry, which is highly cyclical, experiences rapid technological change, is subject to industry consolidation and is facing increased competition from alternative technologies' (FY2013 10-K): the cycle named is the industry's. No disruption theme in the registry covers a designer of integrated circuits on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is Marvell's own market in the FY2013 10-K: 'We are focusing on cloud infrastructure and service provider infrastructure', with chips for 'home, private and public cloud networks'; it names no loss of business to the cloud, so out of scope (the MU, AMD and NVDA reading)). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.32x; +94% to EPP floor; model-vs-market gap +0.34; conservative 2yr +29%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.32,
+  "ratio_b_fmt": "0.32x",
+  "epp": 7.02,
+  "epp_gap_pct": 93.7,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.8,
+  "sca": 0.134,
+  "adj_composite": 1.833,
+  "market_composite": 1.49,
+  "adj_gap": 0.34,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 29.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.16,
+    "pe": 14.0,
+    "price": 2.24,
+    "desc": "EPS -45.5%/yr (worst year FY05-FY13 ex-FY07 ex-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.74,
+    "pe": 24.2,
+    "price": 17.91,
+    "desc": "EPS +16.8%/yr (Q4 FY14 guide YoY + margin + buyback); P/E at its 9.8-yr ex-FY07 ex-FY08 median"
+   },
+   "BULL": {
+    "eps": 0.8,
+    "pe": 61.2,
+    "price": 48.96,
+    "desc": "EPS +22.0%/yr (FY05-FY13 ex-FY07 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.15,
+    "pe": 99.9,
+    "price": 314.69,
+    "desc": "EPS +141.4%/yr (best 2-yr run FY05-FY13 ex-FY07 ex-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.32,
+   "epp_gap_pct": 93.7,
+   "adj_gap": 0.34,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.17,
+   "epp_gap_pct": 93.7,
+   "adj_gap": 0.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.0,
+   "epp_gap_pct": 93.7,
+   "adj_gap": -0.2,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.31,
+   "epp_gap_pct": 93.7,
+   "adj_gap": 0.36,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.34,
+   "epp_gap_pct": 93.7,
+   "adj_gap": 0.32,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.32,
+   "epp_gap_pct": 93.7,
+   "adj_gap": 0.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.32,
+   "epp_gap_pct": 57.4,
+   "adj_gap": 0.34,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.32,
+   "epp_gap_pct": 93.7,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "MRVL (retrospective, 2013-12-06) ◉ BUY — Ratio B 0.32x (83.5% downside to Bear $2.24 / +260.0% upside to Bull $48.96) | Adj composite 1.83 vs market 1.49: gap +0.34 [MODESTLY UNDERVALUED] | +94% above the EPP floor $7.02 (13x FY14E $0.54) | Conservative 2-yr case: +29.3% total (+14.7%/yr) | At 25.2x FY14E the 15% hurdle price $17.99 sits between the BASE and BULL cases; revenue +19.3% YoY in Q3 FY14, forward revenues +13.5-18.7% (Q4 FY14 revenue guide (release of November 21, 2013)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MV65",
+   "published": "2013-04-01",
+   "filed": "accepted 2013-03-29 17:02 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2013 Form 10-K (accession 0001193125-13-134707)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312513134707/d469362d10k.htm",
+   "supports": "the FY2013 history vintage; the business, industry, cloud, dividend and litigation sentences"
+  },
+  {
+   "id": "MV23",
+   "published": "2009-04-02",
+   "filed": "accepted 2009-04-01 16:00 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2009 Form 10-K (accession 0001193125-09-070629)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312509070629/d10k.htm",
+   "supports": "the FY2009 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "MV34",
+   "published": "2010-03-31",
+   "filed": "accepted 2010-03-31 15:22 ET, before the close",
+   "title": "Marvell Technology Group Ltd., FY2010 Form 10-K (accession 0001193125-10-073247)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312510073247/d10k.htm",
+   "supports": "the FY2010 history vintage; the business, industry and dividend sentences; words on fiscal 2011"
+  },
+  {
+   "id": "MV42",
+   "published": "2011-03-28",
+   "filed": "accepted 2011-03-25 19:56 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2011 Form 10-K (accession 0001193125-11-078410)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312511078410/d10k.htm",
+   "supports": "the FY2011 history vintage; the business, industry and dividend sentences; the revenue expected for the first quarter of fiscal 2012"
+  },
+  {
+   "id": "MV53",
+   "published": "2012-03-28",
+   "filed": "accepted 2012-03-27 16:40 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2012 Form 10-K (accession 0001193125-12-134488)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312512134488/d281265d10k.htm",
+   "supports": "the FY2012 history vintage; the business, industry, cloud and dividend sentences; the revenue expected for the first quarter of fiscal 2013"
+  },
+  {
+   "id": "MV64",
+   "published": "2013-02-22",
+   "filed": "accepted 2013-02-21 16:12 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q4 and full-year FY13 results (8-K) (accession 0001193125-13-069315)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312513069315/d490289d8k.htm",
+   "supports": "the Q4 FY13 print, the FY2013 figures and the outlook for the first quarter of fiscal 2014"
+  },
+  {
+   "id": "MV52",
+   "published": "2012-02-24",
+   "filed": "accepted 2012-02-23 16:09 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q4 and full-year FY12 results (8-K) (accession 0001193125-12-075278)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312512075278/d305916d8k.htm",
+   "supports": "the Q4 FY12 print and the FY2012 figures"
+  },
+  {
+   "id": "MV60",
+   "published": "2012-11-16",
+   "filed": "accepted 2012-11-15 16:12 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q3 FY13 results (8-K) (accession 0001193125-12-472572)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312512472572/d439949d8k.htm",
+   "supports": "the Q3 FY13 print"
+  },
+  {
+   "id": "MV66",
+   "published": "2013-05-24",
+   "filed": "accepted 2013-05-23 16:16 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q1 FY14 results (8-K) (accession 0001193125-13-233487)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312513233487/d543617d8k.htm",
+   "supports": "the Q1 FY14 print and the outlook for the second quarter"
+  },
+  {
+   "id": "MV54",
+   "published": "2012-05-18",
+   "filed": "accepted 2012-05-17 16:16 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q1 FY13 results (8-K) (accession 0001193125-12-238302)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312512238302/d355477d8k.htm",
+   "supports": "the Q1 FY13 print"
+  },
+  {
+   "id": "MV67",
+   "published": "2013-08-23",
+   "filed": "accepted 2013-08-22 16:12 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q2 FY14 results (8-K) (accession 0001193125-13-343834)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312513343834/d585696d8k.htm",
+   "supports": "the Q2 FY14 print and the outlook for the third quarter"
+  },
+  {
+   "id": "MV57",
+   "published": "2012-08-17",
+   "filed": "accepted 2012-08-16 16:15 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q2 FY13 results (8-K) (accession 0001193125-12-359094)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312512359094/d395224d8k.htm",
+   "supports": "the Q2 FY13 print"
+  },
+  {
+   "id": "MV69",
+   "published": "2013-11-22",
+   "filed": "accepted 2013-11-21 16:15 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q3 FY14 results (8-K) (accession 0001193125-13-449855)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312513449855/d632119d8k.htm",
+   "supports": "the Q3 FY14 print and the outlook for the fourth quarter"
+  },
+  {
+   "id": "MV68",
+   "published": "2013-09-27",
+   "filed": "accepted 2013-09-26 20:17 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Form 8-K of September 26, 2013 (accession 0001193125-13-380503)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312513380503/d606160d8k.htm",
+   "supports": "the court's opinion of September 23, 2013 in the Carnegie Mellon University lawsuit"
+  },
+  {
+   "id": "MV6",
+   "published": "2005-04-15",
+   "filed": "accepted 2005-04-14 16:36 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2005 Form 10-K (accession 0001047469-05-010205)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000104746905010205/a2155622z10-k.htm",
+   "supports": "rule T: FY2002; FY2005 inventories; the 2-for-1 split of June 2004"
+  },
+  {
+   "id": "MV8",
+   "published": "2007-07-03",
+   "filed": "accepted 2007-07-02 16:50 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2007 Form 10-K (accession 0001104659-07-051778)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000110465907051778/a07-17355_110k.htm",
+   "supports": "the FY2007 history vintage, with FY2003-FY2006 as restated; rule T: FY2004-FY2007; the business, industry and dividend sentences; the 2-for-1 split of July 2006"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-12-06",
+   "title": "Yahoo Finance daily prices, MRVL and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MRVL/history",
+   "supports": "close $13.60 as traded on AS_OF, earlier days ÷2 for the split effective 2004-06-29, earlier days ÷2 for the split effective 2006-07-25, 52-week range, realized vol, beta, the 9.8-yr ex-FY07 ex-FY08 P/E distribution from 2004-02-02"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2014 after 2013 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}

@@ -1082,6 +1082,94 @@
     "note": "NIKE's strategy announced with its Q4 FY17 results"
    },
    {
+    "term": "FLO TV",
+    "first_seen": "2008-04-24",
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 52 hits, all returned; searched 2026-12-24): the Q2 FY08 release, 0000936392-08-000287, accepted after the close on 2008-04-23; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Brew Mobile Platform",
+    "first_seen": "2008-11-07",
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 4 hits, all returned; searched 2026-12-24): the FY2008 10-K, 0000936392-08-000707, accepted after the close on 2008-11-06; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "mirasol",
+    "first_seen": "2009-01-13",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 15 hits, all returned; searched 2026-12-24): the proxy statement 0000936392-09-000011, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Plaza Mobile",
+    "first_seen": "2009-11-05",
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 2 hits, all returned; searched 2026-12-24): the FY2009 10-K, 0000950123-09-057827, accepted after the close on 2009-11-04; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Hy-Fi",
+    "first_seen": "2011-11-02",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 2 hits, all returned; searched 2026-12-24): the FY2011 10-K, 0001234452-11-000360, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "RF360",
+    "first_seen": "2016-01-13",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 72 hits, all returned; searched 2026-12-24): the 8-K 0001193125-16-428370, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Snapdragon Ride",
+    "first_seen": "2021-10-04",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 5 hits, all returned; searched 2026-12-24): the 8-K 0001104659-21-122578, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Snapdragon Digital Chassis",
+    "first_seen": "2023-01-19",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 16 hits, all returned; searched 2026-12-24): the proxy statement 0001104659-23-005003, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Oryon",
+    "first_seen": "2024-01-08",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 16 hits, all returned; searched 2026-12-24): the preliminary proxy statement 0001104659-24-002246, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Snapdragon X Elite",
+    "first_seen": "2024-01-08",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 2 hits, all returned; searched 2026-12-24): the preliminary proxy statement 0001104659-24-002246, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Dragonwing",
+    "first_seen": "2025-04-30",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit for \"Qualcomm Dragonwing\" of EDGAR full-text search for filings under CIK 804328 (from 2001; 14 hits, all returned; searched 2026-12-24): the 8-K 0000804328-25-000029, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "NuVia",
+    "first_seen": "2021-01-13",
+    "note": "the chip designer Qualcomm agreed to buy (QCOM 2018-2021): its first Qualcomm filing is the 8-K 0001728949-21-000009, accepted 2021-01-13 09:09 ET; the spelling of the 8-K"
+   },
+   {
+    "term": "NUVIA",
+    "first_seen": "2021-01-13",
+    "note": "the chip designer Qualcomm agreed to buy (QCOM 2018-2021): its first Qualcomm filing is the 8-K 0001728949-21-000009, accepted 2021-01-13 09:09 ET; the spelling of Qualcomm's later reports"
+   },
+   {
+    "term": "Arriver",
+    "first_seen": "2021-10-04",
+    "note": "the driver-assistance software business of Veoneer that Qualcomm agreed to take over (QCOM 2022-2026): its first Qualcomm filing is the 8-K 0001104659-21-122578, accepted 2021-10-04 17:21 ET (EDGAR full-text search under CIK 804328, 49 hits, searched 2026-12-24)"
+   },
+   {
+    "term": "Alphawave",
+    "first_seen": "2025-06-09",
+    "note": "the chip designer Qualcomm agreed to buy (QCOM 2022-2026): its first Qualcomm filing read is the 8-K 0001104659-25-057814, accepted 2025-06-09 16:05 ET"
+   },
+   {
+    "term": "Modular Inc",
+    "first_seen": "2026-06-24",
+    "note": "the AI software company Qualcomm agreed to buy (QCOM 2022-2026): its first Qualcomm filing read is the 8-K 0001104659-26-077071, accepted 2026-06-24 08:10 ET; the two words together, because the first is an ordinary word"
+   },
+   {
     "term": "Consumer Direct Acceleration",
     "first_seen": "2020-06-25",
     "approx": true,
@@ -2705,6 +2793,53 @@
     "term": "NVLink",
     "first_seen": "2014-05-09",
     "note": "NVIDIA's GPU interconnect; first in an NVIDIA filing in its Q1 FY15 earnings 8-K (accepted 2014-05-08 16:28 ET, after the close, so it counts from the next trading day), EDGAR full-text search"
+   },
+   {
+    "term": "OMAP 4",
+    "first_seen": "2011-12-12",
+    "note": "Texas Instruments' applications processor generation; earliest EDGAR full-text search hit under CIK 97476 (file date, approximate)"
+   },
+   {
+    "term": "Sitara",
+    "first_seen": "2013-05-03",
+    "note": "Texas Instruments' embedded processor line; earliest EDGAR full-text search hit under CIK 97476 (file date, approximate)"
+   },
+   {
+    "term": "LFAB",
+    "first_seen": "2023-02-03",
+    "note": "Texas Instruments' wafer factory in Lehi, Utah; earliest EDGAR full-text search hit under CIK 97476 (file date, approximate)"
+   },
+   {
+    "term": "Silicon Valley Analog",
+    "first_seen": "2011-10-24",
+    "note": "Texas Instruments' name for the former National Semiconductor; first used in its results release of 2011-10-24"
+   },
+   {
+    "term": "RFAB2",
+    "first_seen": "2022-02-04",
+    "note": "Texas Instruments' second wafer factory in Richardson, Texas; earliest EDGAR full-text search hit under CIK 97476 (file date, approximate)"
+   },
+   {
+    "term": "LFAB1",
+    "first_seen": "2024-02-02",
+    "note": "Texas Instruments' first wafer factory in Lehi, Utah, numbered; earliest EDGAR full-text search hit under CIK 97476 (file date, approximate)"
+   },
+   {
+    "term": "LFAB2",
+    "first_seen": "2024-02-02",
+    "note": "Texas Instruments' second wafer factory in Lehi, Utah; earliest EDGAR full-text search hit under CIK 97476 (file date, approximate)"
+   },
+   {
+    "term": "CHIPS and Science Act",
+    "first_seen": "2022-08-02",
+    "approx": true,
+    "note": "the U.S. law of August 2022 on semiconductor factories (TXN 2022-2026); earliest EDGAR full-text search hit among all filers, none before it (file date, an upper bound); no filing of Texas Instruments names it before its 10-Q of 2022-10-26"
+   },
+   {
+    "term": "One Big Beautiful Bill",
+    "first_seen": "2025-05-29",
+    "approx": true,
+    "note": "the U.S. tax law of July 2025 (TXN 2022-2026); earliest EDGAR full-text search hit among all filers, none before it (file date, an upper bound); no filing of Texas Instruments names it before its 10-Q of 2025-07-29"
    },
    {
     "term": "Jetson",
@@ -4339,6 +4474,16 @@
     "first_seen": "2017-03-01",
     "approx": true,
     "note": "the name after the general meeting of April 2017; notice of the meeting in the CNMV index on 2017-03-01 (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "Artificial Intelligence Platform",
+    "first_seen": "2023-05-09",
+    "note": "Palantir's product (AIP), first in the Q1 2023 release, public 2023-05-09 (PLTR); no earlier Palantir filing downloaded has it"
+   },
+   {
+    "term": "Market-Vesting SAR",
+    "first_seen": "2024-11-05",
+    "note": "Palantir's stock appreciation rights with a market condition, first named so in the Q3 2024 10-Q, public 2024-11-05 (PLTR)"
    },
    {
     "term": "Cassidian",
@@ -6240,6 +6385,31 @@
     "note": "a PMI heated tobacco device generation (PM 2018-2021); the earliest of the PMI filings of 2018-2021 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-18-000050; filings before 2018 not searched for it; no model of any ticker dated before it contains it"
    },
    {
+    "term": "Avastar",
+    "first_seen": "2010-03-31",
+    "note": "a Marvell product name (MRVL 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 1058057, 19 hits): the FY2010 10-K, 0001193125-10-073247 accepted 2010-03-31 15:22 ET; no fact sheet, builder or template of any ticker holds it"
+   },
+   {
+    "term": "Kinoma",
+    "first_seen": "2011-03-28",
+    "note": "a Marvell software name (MRVL 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 1058057, 36 hits): the FY2011 10-K, 0001193125-11-078410 accepted 2011-03-25 19:56 ET; no fact sheet, builder or template of any ticker holds it"
+   },
+   {
+    "term": "Final-Level Cache",
+    "first_seen": "2015-06-05",
+    "note": "a Marvell memory architecture (MRVL 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 1058057, 19 hits): the 10-Q of June 2015, 0001193125-15-213442 accepted 2015-06-04 16:50 ET; no fact sheet, builder or template of any ticker holds it"
+   },
+   {
+    "term": "Avera Semiconductor",
+    "first_seen": "2019-05-21",
+    "note": "a chip business Marvell bought in 2019 (MRVL 2018-2021); earliest hit of EDGAR full-text search over all filers (33 hits to 2021): the 8-K 0001193125-19-151755 accepted 2019-05-20 16:11 ET; no fact sheet, generator, builder or template of another ticker holds it"
+   },
+   {
+    "term": "XConn Technologies",
+    "first_seen": "2026-02-10",
+    "note": "a chip business Marvell bought in 2026 (MRVL 2022-2026); earliest hit of EDGAR full-text search over all filers (0 hits to 2024, 7 hits from 2025 to February 2026): the S-8 0001193125-26-044970 of 2026-02-10; no fact sheet, generator, builder or template of another ticker holds it"
+   },
+   {
     "term": "HEETS Creations",
     "first_seen": "2020-04-21",
     "approx": true,
@@ -7962,6 +8132,131 @@
     "term": "Tremfya",
     "first_seen": "2017-07-18",
     "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-17-000040, accepted 2017-07-18 08:11 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "TWINSCAN NXT",
+    "first_seen": "2008-10-15",
+    "note": "an ASML product name; first in a filing under CIK 937966 in the 6-K 0001156973-08-000869 (the presentation of the Q3 2008 results); earliest hit of EDGAR full-text search (every page of results, from 2001); no fact sheet, builder or template of any ticker contains it (ASML 2008-2009)"
+   },
+   {
+    "term": "TWINSCAN NXE",
+    "first_seen": "2009-01-15",
+    "note": "an ASML product name; first in a filing under CIK 937966 in the 6-K 0001156973-09-000018 (the presentation of the Q4 2008 results); earliest hit of EDGAR full-text search (every page of results, from 2001); no fact sheet, builder or template of any ticker contains it (ASML 2008-2009)"
+   },
+   {
+    "term": "YieldStar",
+    "first_seen": "2010-01-29",
+    "note": "an ASML product name; first in a filing under CIK 937966 in the 20-F 0000950123-10-006383; earliest hit of EDGAR full-text search (every page of results, from 2001); no fact sheet, builder or template of any ticker contains it (ASML 2008-2009)"
+   },
+   {
+    "term": "TWINSCAN EXE",
+    "first_seen": "2022-01-19",
+    "note": "an ASML product name; first in a filing under CIK 937966 in the 6-K 0001193125-22-011881 and 0000937966-22-000004; earliest hit of EDGAR full-text search (every page of results, from 2001); no fact sheet, builder or template of any ticker contains it (ASML 2008-2009)"
+   },
+   {
+    "term": "Co-Investment Program",
+    "first_seen": "2012-07-09",
+    "note": "ASML's Customer Co-Investment Program, the shares sold to three customers; first in the release of 2012-07-09 (6-K 0001193125-12-298069); no fact sheet, builder or template of another ticker contains it (ASML 2010-2013)"
+   },
+   {
+    "term": "NXT:1970Ci",
+    "first_seen": "2013-03-12",
+    "note": "an ASML product name; first in the 6-K 0001193125-13-102119 of 2013-03-12 among ASML's 6-Ks and 20-Fs of 2010-2013; no fact sheet, builder or template of any ticker contains it (ASML 2010-2013)"
+   },
+   {
+    "term": "NXE:3350B",
+    "first_seen": "2014-01-22",
+    "note": "an ASML product name; first in the release of 2014-01-22 (6-K 0001193125-14-016872); earliest hit of EDGAR full-text search under CIK 937966 (every page of results, from 2001); no fact sheet, builder or template of another ticker contains it (ASML 2014-2017)"
+   },
+   {
+    "term": "NXT:1980",
+    "first_seen": "2014-11-24",
+    "note": "an ASML product name; first in the 6-K 0001193125-14-423554 (the Investor Day presentations) among ASML's 6-Ks and 20-Fs of 2014-2017; EDGAR full-text search, which takes NXT:1980Ci and NXT:1980Di for other words, has it from 2015-10-14; no fact sheet, builder or template of another ticker contains it (ASML 2014-2017)"
+   },
+   {
+    "term": "NXE:3400",
+    "first_seen": "2014-11-24",
+    "note": "an ASML product name; first in the 6-K 0001193125-14-423554 (the Investor Day presentations) among ASML's 6-Ks and 20-Fs of 2014-2017; EDGAR full-text search has it from 2015-02-11; no fact sheet, builder or template of another ticker contains it (ASML 2014-2017)"
+   },
+   {
+    "term": "NXT:2000i",
+    "first_seen": "2017-02-08",
+    "note": "an ASML product name; first in the 6-K 0000937966-17-000005 (the statutory report for 2016) and the 20-F of that day; earliest hit of EDGAR full-text search under CIK 937966 (every page of results, from 2001); no fact sheet, builder or template of another ticker contains it (ASML 2014-2017)"
+   },
+   {
+    "term": "NXE:3400C",
+    "first_seen": "2018-10-17",
+    "note": "an ASML product name; first in the release of 2018-10-17 (6-K 0000937966-18-000019), among ASML's 6-Ks and 20-Fs of 2018-2021; no fact sheet, builder or template of another ticker contains it (ASML 2018-2021)"
+   },
+   {
+    "term": "EXE:5000",
+    "first_seen": "2018-11-08",
+    "note": "an ASML product name; first in the 6-K 0001193125-18-323057 (the Investor Day presentations of 2018-11-08), among ASML's 6-Ks and 20-Fs of 2018-2021; no fact sheet, builder or template of another ticker contains it (ASML 2018-2021)"
+   },
+   {
+    "term": "NXT:1470",
+    "first_seen": "2019-04-17",
+    "note": "an ASML product name; first in the release of 2019-04-17 (6-K 0000937966-19-000012), among ASML's 6-Ks and 20-Fs of 2018-2021; no fact sheet, builder or template of another ticker contains it (ASML 2018-2021)"
+   },
+   {
+    "term": "NXE:3600D",
+    "first_seen": "2020-07-15",
+    "note": "an ASML product name; first in the 6-K 0000937966-20-000017 (the statutory interim report of 2020-07-15), among ASML's 6-Ks and 20-Fs of 2018-2021; no fact sheet, builder or template of another ticker contains it (ASML 2018-2021)"
+   },
+   {
+    "term": "NXT:2050i",
+    "first_seen": "2020-07-15",
+    "note": "an ASML product name; first in the 6-K 0000937966-20-000017 (the statutory interim report of 2020-07-15), among ASML's 6-Ks and 20-Fs of 2018-2021; no fact sheet, builder or template of another ticker contains it (ASML 2018-2021)"
+   },
+   {
+    "term": "eScan 1000",
+    "first_seen": "2020-07-15",
+    "note": "an ASML product name; first in the release of 2020-07-15 (6-K 0000937966-20-000017), among ASML's 6-Ks and 20-Fs of 2018-2021; no fact sheet, builder or template of another ticker contains it (ASML 2018-2021)"
+   },
+   {
+    "term": "Berliner Glas",
+    "first_seen": "2020-07-15",
+    "note": "a supplier ASML agreed to buy in the release of 2020-07-15 (6-K 0000937966-20-000017), the first ASML filing to name it, among ASML's 6-Ks and 20-Fs of 2018-2021; no fact sheet, builder or template of another ticker contains it (ASML 2018-2021)"
+   },
+   {
+    "term": "NXE:3800",
+    "first_seen": "2021-09-29",
+    "note": "an ASML product name; first in the 6-K 0001193125-21-287742 (the Investor Day presentations of 2021-09-29), among ASML's 6-Ks and 20-Fs of 2018-2021; no fact sheet, builder or template of another ticker contains it (ASML 2018-2021)"
+   },
+   {
+    "term": "NXT:870",
+    "first_seen": "2021-07-21",
+    "note": "an ASML product name; first in the statutory interim report filed on 2021-07-21 (6-K 0000937966-21-000016), the earliest hit of EDGAR full-text search under CIK 937966; no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
+   },
+   {
+    "term": "NXT:2100i",
+    "first_seen": "2021-07-21",
+    "note": "an ASML product name; first in the statutory interim report filed on 2021-07-21 (6-K 0000937966-21-000016), the earliest hit of EDGAR full-text search under CIK 937966; no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
+   },
+   {
+    "term": "EXE:5200",
+    "first_seen": "2021-09-29",
+    "note": "an ASML product name; first in the 6-K 0001193125-21-287742 (the Investor Day presentations of 2021-09-29), the earliest hit of EDGAR full-text search under CIK 937966; no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
+   },
+   {
+    "term": "eScan1100",
+    "first_seen": "2021-09-29",
+    "note": "an ASML product name; first in the 6-K 0001193125-21-287742 (the Investor Day presentations of 2021-09-29), the earliest hit of EDGAR full-text search under CIK 937966; no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
+   },
+   {
+    "term": "eScan460",
+    "first_seen": "2022-04-20",
+    "note": "an ASML product name; first in the release of 2022-04-20 (6-K 0000937966-22-000016), the earliest hit of EDGAR full-text search under CIK 937966; no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
+   },
+   {
+    "term": "XT:260",
+    "first_seen": "2024-07-17",
+    "note": "an ASML product name; first in the statutory interim report filed on 2024-07-17 (6-K 0000937966-24-000019), the earliest hit of EDGAR full-text search under CIK 937966; no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
+   },
+   {
+    "term": "Mistral AI",
+    "first_seen": "2023-06-13",
+    "note": "a French AI company founded in 2023; the date is that of its first financing round, before its earliest hit in EDGAR full-text search (2023-10-30, all filers); ASML first names it in the release of 2025-10-15 (6-K 0001628280-25-045043); no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
    },
    {
     "term": "Erleada",

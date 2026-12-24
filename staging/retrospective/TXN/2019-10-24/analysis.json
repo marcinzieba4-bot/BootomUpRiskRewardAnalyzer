@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TXN",
+ "company": "Texas Instruments Incorporated",
+ "as_of": "2019-10-24",
+ "price_date": "2019-10-24",
+ "price": 118.41,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Texas Instruments' rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Our Analog segment’s revenue in 2018 was about 18 percent of this fragmented market, the leading position'. CYCLICAL on its own words: 'The cyclical nature of the semiconductor market may lead to significant and rapid increases and decreases in product demand'. 'we face significant global competition from dozens of large and small companies, including both broad-based suppliers and niche suppliers' (FY2018 10-K). No disruption theme in the registry covers analog chips or digital signal processors on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2018 10-K uses the word 'cloud' only in the title of an accounting rule, and TI sells the chips inside such equipment, none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2018 10-K uses the word only of 'website and e-commerce enhancements' for selling its own chips; TI sells chips to the makers of electronic equipment and runs no shops; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2018 10-K does not contain the word 'streaming'; TI sells chips to the makers of electronic equipment and owns no networks; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: the FY2018 10-K names no oil, gas or coal business, and it names 'Grid infrastructure' and 'Hybrid, electric & powertrain systems' among the uses of its chips)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Our Analog segment’s revenue in 2018 was about 18 percent of this fragmented market, the leading position'. CYCLICAL on its own words: 'The cyclical nature of the semiconductor market may lead to significant and rapid increases and decreases in product demand'. 'we face significant global competition from dozens of large and small companies, including both broad-based suppliers and niche suppliers' (FY2018 10-K). No disruption theme in the registry covers analog chips or digital signal processors on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2018 10-K uses the word 'cloud' only in the title of an accounting rule, and TI sells the chips inside such equipment, none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2018 10-K uses the word only of 'website and e-commerce enhancements' for selling its own chips; TI sells chips to the makers of electronic equipment and runs no shops; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2018 10-K does not contain the word 'streaming'; TI sells chips to the makers of electronic equipment and owns no networks; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: the FY2018 10-K names no oil, gas or coal business, and it names 'Grid infrastructure' and 'Hybrid, electric & powertrain systems' among the uses of its chips). cyclical (obsolescence risk 2/5); price rich; Ratio B 1.77x; +41% to EPP floor; model-vs-market gap -1.18; conservative 2yr -5%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.77,
+  "ratio_b_fmt": "1.77x",
+  "epp": 83.85,
+  "epp_gap_pct": 41.2,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.0,
+  "sca": -0.1,
+  "adj_composite": 1.8,
+  "market_composite": 2.98,
+  "adj_gap": -1.18,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -4.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.88,
+    "pe": 12.9,
+    "price": 37.15,
+    "desc": "EPS -28.2%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.42,
+    "pe": 19.0,
+    "price": 83.98,
+    "desc": "EPS -11.1%/yr (Q4 FY19 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.94,
+    "pe": 20.7,
+    "price": 164.36,
+    "desc": "EPS +19.2%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.51,
+    "pe": 22.3,
+    "price": 212.07,
+    "desc": "EPS +30.5%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.77,
+   "epp_gap_pct": 41.2,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.16,
+   "epp_gap_pct": 41.2,
+   "adj_gap": -0.81,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.8,
+   "epp_gap_pct": 41.2,
+   "adj_gap": -1.44,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.57,
+   "epp_gap_pct": 41.2,
+   "adj_gap": -1.06,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.01,
+   "epp_gap_pct": 41.2,
+   "adj_gap": -1.29,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.77,
+   "epp_gap_pct": 41.2,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.77,
+   "epp_gap_pct": 17.7,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.77,
+   "epp_gap_pct": 41.2,
+   "adj_gap": -0.87,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TXN (retrospective, 2019-10-24) ✕ AVOID — Ratio B 1.77x (68.6% downside to Bear $37.15 / +38.8% upside to Bull $164.36) | Adj composite 1.80 vs market 2.98: gap -1.18 [OVERVALUED] | +41% above the EPP floor $83.85 (15x FY19E $5.59) | Conservative 2-yr case: -4.9% total (-2.5%/yr) | At 21.2x FY19E the 15% hurdle price $156.60 sits between the BASE and BULL cases; revenue -11.5% YoY in Q3 FY19, forward revenues -17.4% to -10.4% (Q4 FY19 revenue guide (Q3 FY19 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "TI128",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-22 12:16 ET, before the close",
+   "title": "Texas Instruments Incorporated, 2018 Form 10-K (accession 0001564590-19-003839)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000156459019003839/txn-10k_20181231.htm",
+   "supports": "the 2018 history vintage; the business and industry sentences; the repurchase authorization; the exchange"
+  },
+  {
+   "id": "TI127",
+   "published": "2019-01-24",
+   "filed": "accepted 2019-01-23 16:12 ET, after the close: counted from the next trading day",
+   "title": "Texas Instruments Incorporated, Q4 and full-year 2018 results (8-K) (accession 0001564590-19-000975)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000156459019000975/txn-8k_20190123.htm",
+   "supports": "the Q4 2018 print, the 2018 figures and the Q1 2019 outlook; the quarterly dividend of $0.77 declared"
+  },
+  {
+   "id": "TI97",
+   "published": "2014-02-24",
+   "filed": "accepted 2014-02-24 11:05 ET, before the close",
+   "title": "Texas Instruments Incorporated, 2013 Form 10-K, annual report exhibit (accession 0000097476-14-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747614000007/txn-12312013x10xk.htm",
+   "supports": "the 2013 history vintage"
+  },
+  {
+   "id": "TI104",
+   "published": "2015-02-25",
+   "filed": "accepted 2015-02-24 16:24 ET, after the close: counted from the next trading day",
+   "title": "Texas Instruments Incorporated, 2014 Form 10-K (accession 0000097476-15-000003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747615000003/txn-12312014x10xk.htm",
+   "supports": "the 2014 history vintage; the business and industry sentences; the repurchase authorization; the exchange"
+  },
+  {
+   "id": "TI110",
+   "published": "2016-02-24",
+   "filed": "accepted 2016-02-24 10:31 ET, before the close",
+   "title": "Texas Instruments Incorporated, 2015 Form 10-K (accession 0001564590-16-013126)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000156459016013126/txn-10k_20151231.htm",
+   "supports": "the 2015 history vintage; the business and industry sentences; the repurchase authorization; the exchange"
+  },
+  {
+   "id": "TI115",
+   "published": "2017-02-23",
+   "filed": "accepted 2017-02-23 13:00 ET, before the close",
+   "title": "Texas Instruments Incorporated, 2016 Form 10-K (accession 0001564590-17-002142)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000156459017002142/txn-10k_20161231.htm",
+   "supports": "the 2016 history vintage; the business and industry sentences; the repurchase authorization; the exchange"
+  },
+  {
+   "id": "TI121",
+   "published": "2018-02-22",
+   "filed": "accepted 2018-02-22 13:58 ET, before the close",
+   "title": "Texas Instruments Incorporated, 2017 Form 10-K (accession 0001564590-18-002832)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000156459018002832/txn-10k_20171231.htm",
+   "supports": "the 2017 history vintage; the business and industry sentences; the repurchase authorization; the exchange"
+  },
+  {
+   "id": "TI129",
+   "published": "2019-04-24",
+   "filed": "accepted 2019-04-23 16:18 ET, after the close: counted from the next trading day",
+   "title": "Texas Instruments Incorporated, Q1 2019 results (8-K) (accession 0001564590-19-012514)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000156459019012514/txn-8k_20190423.htm",
+   "supports": "the Q1 2019 print and the Q2 2019 outlook"
+  },
+  {
+   "id": "TI130",
+   "published": "2019-07-24",
+   "filed": "accepted 2019-07-23 16:13 ET, after the close: counted from the next trading day",
+   "title": "Texas Instruments Incorporated, Q2 2019 results (8-K) (accession 0001564590-19-025627)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000156459019025627/txn-8k_20190723.htm",
+   "supports": "the Q2 2019 print and the Q3 2019 outlook"
+  },
+  {
+   "id": "TI132",
+   "published": "2019-10-23",
+   "filed": "accepted 2019-10-22 16:05 ET, after the close: counted from the next trading day",
+   "title": "Texas Instruments Incorporated, Q3 2019 results (8-K) (accession 0000097476-19-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747619000006/txn-20191022.htm",
+   "supports": "the Q3 2019 print and the Q4 2019 outlook"
+  },
+  {
+   "id": "TI131",
+   "published": "2019-09-20",
+   "filed": "accepted 2019-09-19 17:06 ET, after the close: counted from the next trading day",
+   "title": "Texas Instruments Incorporated, Form 8-K of September 19, 2019 (accession 0001628280-19-011844)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000162828019011844/txn-20190919.htm",
+   "supports": "a dividend of $0.90 planned"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-10-24",
+   "title": "Yahoo Finance daily prices, TXN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TXN/history",
+   "supports": "close $118.41 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2009-10-26"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

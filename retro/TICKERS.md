@@ -6099,3 +6099,121 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Details: README, "INTU 2022-2026".
   *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 375, FAIR 51, RICH 564.
 <!-- INTU notes end -->
+<!-- QCOM notes start -->
+  QCOM (Qualcomm, Nasdaq; fiscal year to the last Sunday in September) **2008-2009** (105 dates, none refused; `gen_qcom.py`): EPS is GAAP diluted from continuing operations (the pro forma
+  figures also leave out share-based compensation: display only). FY2001 is a loss and takes the years before it, so the history and the P/E window start with FY2002 (2001-10-01); FY2009's $0.95 is
+  kept (the Broadcom settlement and the Korean fine are below the one-off test). Current-FY EPS is the GAAP range's midpoint; from 2009-01-29 to the Q4 FY09 release the company gives no EPS guidance,
+  so FY2008's $1.90 stands. BASE is the next quarter's GAAP revenue range against the year-ago quarter; the July 2008 release gives none, so its own growth stands in. No margin is derived from the
+  operating income ranges. Signals: the MU, NVDA and LRCX set; MSM shipments, device sales and segments are text. DURABLE, no theme live. Dividend from the first filing that states each rate.
+  CHEAP on 96 dates, FAIR on the last 9 (from 2009-11-06, when FY2009's halved EPS becomes the worst year). Largest calls: FY2009 (9 classes), FY2002 kept (15), no derived margin (9).
+  Every Q4 print has its 10-K the same evening. The 10-K/A of 2009-12-22 changes no figure. Details: README, "QCOM".
+  **2010-2013** (209 dates to 2013-12-31, none refused; `gen_qcom_2010.py`): the FY2011 10-K moves FLO TV to discontinued operations and recasts FY2007-FY2010 ($2.04, $2.01, $1.07, $2.12) from 2011-11-03 only.
+  FY2011 is $2.70, FY2012 $3.06 (53 weeks, as published), FY2013 $3.91. GAAP ranges stand as published with discontinued operations in (the PFE rule): the FY2012 ones hold $0.44 of spectrum gain (0 classes without it).
+  Ten full years from the FY2012 10-K; FY2002 leaves then. CLOUD is read on each 10-K's words (`cloud_quote`): out of scope. Atheros, the holding structure and the 8-K/A of 2013-07-24 change no figure.
+  CHEAP on 206 dates, FAIR 1, RICH 2 (January 2010). Largest calls: FY2002 left out (28 classes), BULL at BASE's rate (26), a three-year window (34); this range's own calls move 0-3.
+  **2014-2017** (208 dates to 2017-12-29, none refused; `gen_qcom_2014.py`): FY2014 $4.40, FY2015 $3.22, FY2016 $3.81, FY2017 $1.65 (kept: 52.5% of the EPS without the two fines and the BlackBerry award; 1 class).
+  GAAP ranges as published to 2015-10-30: the 8-K of 2015-02-09 puts the $0.58 NDRC charge in fiscal 2015's (35 classes without it). The Q4 FY15 release ends the yearly ranges (`no_year_guide`), so the last full
+  year's EPS stands from 2015-11-06 (47 classes on the last four quarters). The April 2017 update is in no filing: not used. Themes read per 10-K (`theme_readings`), all out of scope; QWI is gone from fiscal 2014.
+  CHEAP on 105 dates, FAIR 70, RICH 33 (the last 9 from 2017-11-03, at 37-42x FY2017's EPS). Largest calls: a three-year window (142 classes), BULL at BASE's rate (93), non-GAAP EPS (92), FY2009 out (50).
+  **2018-2021** (209 dates to 2021-12-31, none refused; `gen_qcom_2018.py`): FY2018 is left out from 2018-11-08 as a distorted latest year ($(3.32); no figure without only the one-offs), its days out of the P/E window ("ex-FY18").
+  A royalty error, not ASC 606, revises FY2017 to $1.64 and FY2018 to $(3.39): a vintage from the 10-Q, 2019-01-31. FY2019 $3.59 is kept on the net measure (183%), FY2020 $4.52, FY2021 $7.87. No yearly ranges; the
+  8-K of 2018-02-20 estimates fiscal 2019 with NXP in it: void, not used (48 classes). The Apple and Huawei settlements stay in ranges and prints as filed (3 classes). EV and CRYPTO read as out of scope; the 10-Ks from
+  FY2019 call the industry cyclical (DURABLE, the AVGO reading). The dividends of 2020 and 2021 are in the 10-Qs only.
+  RICH on 199 dates, FAIR 10 (2020-03-20 and from 2021-11-05). Largest calls: FY2017 out too (93 classes), $3.13 for it (53), the 2018 estimate (48), non-GAAP EPS (47), a three-year window (46).
+  **2022-2026** (259 dates to 2026-12-18, none refused; `gen_qcom_2022.py`; the last range, 990 dates in all): FY2025 is left out from 2025-11-06 (a $5.7 billion valuation allowance above its net income: $5.01 is 48.6% of the EPS without it),
+  FY2024's $8.94 stands; FY2026's $12.70 holds the release of the same allowance and is kept (172%, under the mirror test's 200%): the last seven dates are CHEAP on it and RICH at $7.38. EPS from continuing operations: Veoneer's
+  Non-Arriver parts are discontinued in FY2022-FY2024 ($11.41, $6.52, $8.94). No yearly range. Dividend raises are in the April 10-Qs. GENAI and GLP1 read as out of scope; the industry is cyclical, the business is not said to be (DURABLE).
+  RICH on 108 dates, CHEAP 102, FAIR 49; the last date is CHEAP and BUY at $168.85, 13.3x. Largest calls: FY2019 at $1.96 (80 classes), non-GAAP EPS (54), BULL at BASE's rate (54), the last four quarters' EPS (53), FY2025 at $12.03 (45).
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 509, FAIR 139, RICH 342.
+<!-- QCOM notes end -->
+<!-- TXN notes start -->
+  TXN (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN, CIK 97476, hundred-and-seventy-sixth ticker): 2008-2026, 990 weekly dates (2008-01-04 to 2026-12-18), none refused. `gen_txn.py`, `build_txn.py`, own rule-T thresholds.
+  Closes as traded; the annual reports' 176 quarterly highs and lows of 1996-2008 agree within 0.05%. All splits precede the P/E window (from 2003).
+  EPS is GAAP diluted from continuing operations (Sensors & Controls, sold in 2006, is out). 2001 and 2002, losses, take the years before them, so the history starts with 2003 ($0.60, $0.96, $1.30, $1.69, $1.83, $1.45).
+  Quarters use the company's figures without restructuring charges where a release prints them; no full year's EPS without them is published, so 2008 stays at $1.45, the anchor through 2009.
+  Every release guides the next quarter's revenue, and a mid-quarter 8-K narrows it: each is a guide from its own day (year-ago level). Quarter EPS ranges and yearly items are text.
+  Dividends count when a filing states them as declared ($0.08, $0.10, $0.11, $0.12); the September plans are notes. Signals: the MU and NVDA set; orders and book-to-bill are display only. CYCLICAL on its own words.
+  CHEAP and BUY on all 105: BULL is the CAGR from 2003's low (19-41% a year). At BASE's rate instead 38 classes move, the last four quarters' EPS moves 34, a two-year window 26.
+  Any TXN profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "TXN").
+  2010-2013 (`gen_txn_2010.py`, 209 dates): CHEAP 129, FAIR 20, RICH 60. GAAP EPS $1.15, $2.62, $1.88, $1.51 (2007 and 2008 are $1.82 and $1.44 from the FY2009 10-K); no full year's EPS without the charges is published.
+  The 8-K of 2010-01-25 attached the wrong release; that of 2010-01-26 is the source. Quarters are as reported; the adjusted $0.36 of Q4 2012 leaves out amortization too, so it is a note.
+  National Semiconductor (closed 2011-09-23) is text and charges. The 8-K of 2013-05-03 recasts segments without Wireless: a vintage for the segment lines, and `notes_since` keeps the notes made after the 10-K.
+  Dividends $0.13, $0.17, $0.21, $0.28 as declared; the $0.30 planned in September 2013 is still a note. CLOUD does not apply. The class turns on each Q4 release, when the anchor EPS moves; every 2013 date from 01-24 is RICH.
+  The next range starts with the Q4 2013 results (8-K of 2014-01-21); the FY2013 figures drop 2003 from the ten years.
+  2014-2017 (`gen_txn_2014.py`, 208 dates): RICH and AVOID on all. GAAP EPS $1.91, $2.57, $2.82, $3.48; no full year's EPS without one-off items is published. The ten years start with 2004 from 2014-01-22.
+  One revenue outlook a quarter, in the release: no 8-K narrows it any more. No orders are printed. The 2017 releases restate the year-ago quarters for ASU 2016-09 and 2017-07: compare a release's own two columns.
+  Dividends $0.30, $0.34, $0.38 (rows of the Q4 releases) and $0.50 (declared in the Q3 2016 release); the $0.62 planned in September 2017 is still a note. No theme applies (ECOMMERCE, STREAMING and ENERGY_TRANSITION read on the 10-Ks).
+  2018-2021 (`gen_txn_2018.py`, 209 dates): RICH 208, FAIR 1 (2019-02-01). GAAP EPS $3.61, $5.59, $5.24, $5.97; 2017 keeps its $0.75 tax charge (a fifth of net income; no full year's EPS without it is published).
+  The 8-K of 2018-07-18 gives Q2 2018 revenue and EPS before the statements: a guide of one figure, not a print (one date). The April 2020 outlook is only wider. EV and CRYPTO do not apply.
+  Dividends $0.62, $0.77, $0.90, $1.02 from the Q4 releases (the 10-Ks give yearly totals only); the $1.15 planned in September 2021 is still a note. The Lehi factory is text, from the 10-Qs.
+  Largest calls: a two-year window 52 classes, three-year 27, the last four quarters' EPS 12, both changed 69. The next range starts with the Q4 2021 results (8-K of 2022-01-25).
+  Largest call: the last four quarters' EPS with a two-year window, 13 classes; each alone 3 or 4. The class rests on BASE and BULL growth against the 15% hurdle, also at 17.7 times earnings.
+  The next range starts with the Q4 2017 results (8-K of 2018-01-23), which hold the first figures for the tax law of December 2017.
+  2022-2026 (`gen_txn_2022.py`, 259 dates): RICH 182, CHEAP 66, FAIR 11; the last date, 2026-12-18, is RICH and AVOID at $299.90, 55.0 times $5.45. GAAP EPS $8.26, $9.41, $7.07, $5.20, $5.45; no EPS without one-off items is published.
+  From the FY2021 10-K there is no five-year table: three years a 10-K, earlier years from the latest 10-K that reported them. Costs of the Lehi factory before production are in "restructuring charges/other"; credits for factories lower depreciation (text).
+  The agreement to buy Silicon Labs (8-K of 2026-02-04, not closed) outlasts the 10-K of two days later through `notes_since`. Dividends $1.15, $1.24, $1.30, $1.36, $1.42 from the Q4 releases; the $1.52 planned in September 2026 is a note. GENAI and GLP1 do not apply.
+  The class turns on the Q4 releases of January 2022 (to CHEAP) and January 2024 (to RICH). Largest calls: the last four quarters' EPS with a two-year window 85 classes, a two-, three- or five-year window 64, 46 or 24, BULL at BASE's rate 61, the last four quarters' EPS 25.
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 300, FAIR 32, RICH 658.
+<!-- TXN notes end -->
+<!-- PLTR notes start -->
+  PLTR (Palantir Technologies Inc., CIK 0001321655, New York Stock Exchange, Nasdaq from 2024-11-26; in staging, 2024-02-07 to 2026-12-18, 150 dates): the stock lists on
+  2020-09-30. 665 dates before it have no close and 175 after it no full year of positive EPS (FY2018 to FY2022 are losses), so all are refused (`GATE.md`). Calendar years.
+  GAAP diluted EPS: FY2023 $0.09, FY2024 $0.19, FY2025 $0.63, all kept. FY2024 holds $131.3M of one-time stock appreciation rights costs; no full-year EPS without them is
+  published, so they stay in (13 classes on the derived $0.22). The adjusted EPS removes stock-based compensation, so neither it nor the adjusted guides are used.
+  BASE is the release's next-quarter revenue range on the year-ago quarter. Signals: revenue, deferred revenue (without customer deposits), gross margin, expense gap, operating
+  margin; rule T over FY2019-FY2023. DURABLE; GENAI is the company's own product and off the watch list. Multiples of 179x to 1,055x rest on last year's small EPS.
+  RICH 92, FAIR 57, CHEAP 1: RICH to 2025-11-05, then FAIR as growth guides and the $0.63 anchor lift the model. Tiers use a +111% to +165% slope: read the class.
+  Details: retro/README.md, "PLTR". `FINDINGS.md` and the outcomes are hindsight only.
+  *Status 2026-12-24:* 150 weekly dates, 2024-02-07 to 2026-12-18, 840 refused (every date before 2024-02-07). CHEAP 1, FAIR 57, RICH 92.
+<!-- PLTR notes end -->
+<!-- MRVL notes start -->
+  MRVL (Marvell Technology Group Ltd., CIK 1058057, hundred-and-seventy-eighth ticker): 2008-2009, 105 weekly dates (2008-01-04 to 2009-12-31), none refused. `gen_mrvl.py`, `build_mrvl.py`, own rule-T thresholds.
+  The fiscal year ends on a Saturday near January 31 (fiscal 2008 ended 2008-02-02). Closes as traded; 64 quarterly highs and lows in the 10-Ks of FY2002-FY2009 agree within 0.05%. Both splits (2004, 2006) precede every per-share figure used.
+  EPS is GAAP (the company's non-GAAP figures also leave out stock compensation and amortization). The FY2007 10-K, late after the option review, restates the past: FY2004 is a loss and takes the years before it, FY2005 $0.11 and FY2006 $0.32 stand,
+  FY2007 and FY2008 are losses and gaps. $0.32 anchors all dates to February 2009, FY2009's $0.23 those from 2009-03-06.
+  Four 8-Ks guide the next quarter's revenue (2008-11-03 in stated growth, 2009-01-22, 2009-06-22 and 2009-10-26 in dollars); outlooks given on calls are not guides, sentences in 10-Qs and 10-Ks are display only.
+  The 8-K of 2009-06-09 puts a $72M settlement into Q1 FY10 from its own day (`print_revisions`). Signals: the AMD and NVDA set, GAAP margins, start-up years in rule T. DURABLE: the 10-Ks call the industry cyclical. No dividend.
+  CHEAP 94, FAIR 6, RICH 5 (December 2009); BUY 100. BULL grows EPS 190.9% a year to February 2009 (FY2005 to FY2006, the only change). A history from FY2006 moves 44 classes, a three-year window 39, BULL at BASE's rate 39, FY2007 at a derived $0.09 27.
+  2010-2013 (`gen_mrvl_2010.py`): 209 more dates to 2013-12-31, none refused; 314 in all. FY2010 $0.54, FY2011 $1.34, FY2012 $0.99, FY2013 $0.54 (53 weeks). Restructuring recast into the year-ago cost lines in 2010: each release's own column.
+  Numeric revenue guides sit in 10-Ks and 10-Qs too (one as a change on the quarter before, `seq_stated`); from February 2013 every release prints an outlook. First dividend from 2012-05-18 ($0.06 a quarter), repurchase program from August 2010.
+  The Carnegie Mellon verdict of December 2012 ($1.17 billion) was never accrued in the range: text only. CLOUD is Marvell's own market. CHEAP 198, RICH 7 (to February 2010), FAIR 4; BUY 202.
+  XBULL grows EPS 141.4% a year from March 2011 (FY2009 to FY2011, no cap). A three-year window moves 56 classes, signals at BEAR 43, a history from FY2006 22, trailing EPS 15, BULL at BASE's rate 14, non-GAAP EPS 11.
+  2014-2017 (`gen_mrvl_2014.py`): 208 more dates to 2017-12-29, none refused; 522 in all. FY2014 $0.63 ($0.64 in the release), FY2015 $0.84, then $0.93 from continuing operations with the FY2017 10-K. FY2016 is a loss (Carnegie Mellon settlement) and
+  FY2017 distorted (listed items of $173.2M against $44.0M of income): both out, so FY2015 anchors every date from 2015-02-20. FY2005 leaves the history with FY2015, FY2006 with FY2016.
+  Late reports: Q3 FY16 (preliminary) is the latest print to 2016-07-15, the FY2016 10-K counts from 2016-07-22. The preliminary release of 2015-09-11 has no balance sheet: the inventory signal is not reported (BASE). Year-ago columns are each release's own.
+  CHEAP 160, FAIR 32, RICH 16 (13 of them from 2017-10-06 on); BUY 152. BULL at BASE's rate moves 153 classes, a history from FY2010 146, a three-year window 114, signals at BEAR 110, non-GAAP EPS 75, trailing EPS 68, FY2016 at a derived $0.06 62.
+  2018-2021 (`gen_mrvl_2018.py`): 209 more dates to 2021-12-31, none refused; 731 in all. The filer is Marvell Technology, Inc. (CIK 1835632) from 2021-04-20: fetch both CIKs; the models print the new name from 2021-04-23.
+  FY2018 $0.85 (continuing operations) anchors every date from 2018-03-09: FY2019 and FY2021 are losses, FY2020 ($2.34) is distorted by a $1.12 billion gain and $763.0M of tax benefits. Usable years per vintage: 8, 7, 6, 5.
+  The FY2018 10-K recasts FY2014 and FY2015 ($0.82, $1.00). Acquired revenue (Cavium, Inphi) stays in growth and guides. The FY2021 10-K has no five-year table. EV and CRYPTO have no word in the 10-Ks.
+  RICH 185, FAIR 19, CHEAP 5 (December 2018); AVOID 182. A three-year window moves 74 classes, trailing EPS 36, FY2016 and FY2017 at derived figures 21, signals at BEAR 19, FY2020 at $2.34 18, FY2018 at $1.02 net 14, no guides 10, non-GAAP EPS 6.
+  2022-2026 (`gen_mrvl_2022.py`): 259 more dates to 2026-12-18, none refused; 990 in all, the last range. FY2022 to FY2025 are losses, and FY2026 ($3.07) is distorted by a $1.83 billion gain on the automotive ethernet business: FY2018's $0.85 anchors every date.
+  Usable years per vintage: 4, 3, 2, 1, 1, so the bounds rule gives XBULL, then BEAR, then BULL. FY2023 is out although it would be about $0.20 without its three listed items: no company figure says so. Releases print millions from Q1 FY23.
+  GENAI is Marvell's own market; the FY2026 10-K also names it as a risk (quoted, out of scope). Lumentum, agreed 2026-11-01, is pending; its S-4's projections are no guides. From 2025 the P/E window holds only FY2018 and the current year's own days.
+  RICH 259; AVOID 232, ACCUMULATE 12, WATCHLIST 8, BUY 7 (from 2026-11-06). Last date 2026-12-18: RICH, tier BUY, $175.20, 206x. A three-year window moves 130 classes, FY2020 at $2.34 83, non-GAAP EPS 60, FY2016 and FY2017 at derived figures 53,
+  FY2023 at $0.20 16, trailing EPS 11, signals at XBULL 10, FY2026 at $3.07 4.
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 457, FAIR 61, RICH 472.
+<!-- MRVL notes end -->
+<!-- ASML notes start -->
+  ASML (ASML Holding N.V., Euronext Amsterdam: ASML, Yahoo ASML.AS, euros; CIK 937966), the hundred-and-seventy-ninth ticker, sits in `staging/retrospective/ASML` (2008-2026, 990 weekly dates, none refused).
+  Facts only from its 20-Fs and results 6-Ks (a release counts from its dateline). U.S. GAAP diluted EPS throughout. FY2003, a loss, takes the years before it: history from FY2004, P/E window from 2004-01-01.
+  Yahoo's 8:9 factor of 2007-10-01 (nine shares for eight and EUR 2.04 repaid) is undone in `build_asml.py` only (`price_series_fix`): ASML restated no EPS or price for it, and the closes of 2004-2008 then equal the 20-Fs' tables to the cent.
+  No outlook gives EPS, so the last full year's stands (EUR 0.74 through 2009). BASE takes the next quarter's net sales as a level, else the year's as a growth rate, else the latest quarter's growth; a one-sided "above" gives no figure
+  and ends the old outlook; shipments and gross margins are words. Signals: the MU and LRCX set; net bookings and backlog are shown, not scored. CYCLICAL (label only).
+  2008-2009: CHEAP and BUY on 54 dates, RICH on 51 from 2009-01-16, when FY2008's EUR 0.74 replaces EUR 1.44: the class follows the anchor, not the price. Leaving FY2008 out would move 40 classes.
+  Before the firewall: ln -sfn ASML.AS.json retro/.cache/ASML.json. Method, sources and checks: retro/README.md, "ASML". Outcomes and FINDINGS.md are hindsight only.
+  2010-2013 (209 dates): FY2009, a loss, leaves only itself, so €0.74 stands through 2010, then €2.33, 3.42 and 2.68. The 77-for-100 exchange of 2012-11-26 (€9.18 repaid) is undone like that of 2007
+  (`later_price_series_fixes`): the 20-F restates no EPS or price. Outlooks of up to +281% on the year-ago quarter enter BASE uncapped. A year's sales figure beside a one-sided bound is used (Q4 2011).
+  CHEAP 113, FAIR 55, RICH 41; BUY 168. A cap at +30% would move 64 classes, a two-year P/E window 110, the exchange left in 23. CLOUD: no 20-F has the word.
+  2014-2017 (208 dates): €2.34, 2.72, 3.21 and 3.44, U.S. GAAP as printed (no EPS without Cymer's or HMI's accounting is given). Every release gives the next quarter's sales as a level. The ten-year cut drops FY2004 from 2015-01-21.
+  Aims for 2020 (EUR 10 billion, more than EUR 8 a share), bookings and backlog are words. The purchase of HMI closes for the models on 2017-01-18, the first release to say so. The 20-F for 2016 prints early 2016's prices less the dividend: the closes stay as traded.
+  RICH 189, FAIR 17, CHEAP 2; AVOID on every date from 2014-06-06: the multiple (22 to 46 times the last full year's EPS) sets the class. A two-year P/E window would move 71 classes, the exchange of 2012 left in 31.
+  No 20-F has the words of ECOMMERCE, STREAMING or ENERGY_TRANSITION. gen_asml_2014.py, sens_asml_2014.py.
+  2018-2021 (209 dates): €4.91, 6.08, 6.15 and 8.48. ASC 606 restates FY2016 to €3.64 and FY2017 to €4.79 from 2019-01-23, when the release's presentation first prints them (`restates`); no quarter of 2017 is restated, so 2018 is compared with it as printed.
+  The update of 2020-03-30 replaces January's outlook; the one withheld on 2020-04-15 gives no figure (`withheld`), so the last quarter's growth stands. Interim dividends from October 2019 state no rate for the year. The backlog leaves the tables in 2018, the price table the 20-F after FY2017.
+  RICH 198, FAIR 11; AVOID 195: 25 to 90 times the last full year's EPS. A two-year P/E window would move 61 classes, FY2009 kept 30, the outlooks as words 25. EV and CRYPTO: not in the 20-Fs. gen_asml_2018.py, sens_asml_2018.py.
+  2022-2026 (259 dates, the last range, to 2026-12-18): €14.34, 14.13, 19.89, 19.24 and 24.71; still 20-F and 6-K, U.S. GAAP first. Every release gives the next quarter's sales as a level; the year's beside it is words (`year_words`; 55 classes if it came first).
+  The results of October 2024 count from their dateline, 2024-10-15 (the close fell 16% that day). Net bookings end with the release of 2026-01-28; they were never a signal. From July 2025 the statements are page images with a text line a page (`flat()`).
+  RICH 157, CHEAP 54, FAIR 48; the last date is FAIR, BUY at €1,322.60, 53.5 times €24.71. A P/E window of two to five years would move 87-117 classes, every one toward CHEAP, the outlooks as words 83, the last four quarters' EPS 70.
+  GENAI is a demand driver in the 20-Fs, GLP1 is not in them. Mistral AI enters with the release of 2025-10-15. gen_asml_2022.py, sens_asml_2022.py.
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 223, FAIR 131, RICH 636.
+<!-- ASML notes end -->

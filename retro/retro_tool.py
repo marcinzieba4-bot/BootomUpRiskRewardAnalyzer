@@ -291,27 +291,35 @@ def drop_unpaid_dividend(symbol, data):
     return data
 
 
-def add_unlisted_dividend(symbol, data):
-    """Add the one dividend Shell paid that Yahoo's SHEL list lacks, in the decoded chart only (the cache stays intact).
+# Payments to holders that Yahoo's dividend lists lack: symbol -> (ex-date, amount on the basis of the closes, first and last day searched for a listing)
+UNLISTED_DIVIDENDS = {
+    "SHEL": (("2022-02-17", 0.48, "2022-02-01", "2022-03-31"),),
+    "ASML.AS": (("2012-11-26", 9.18 * 100 / 77, "2012-11-01", "2012-12-31"),),
+}
 
-    Shell's interim dividend for the fourth quarter of 2021 was US$ 0.24 per ordinary share, $0.48 an ADS, with an ex-date of 2022-02-17 for the ADSs
-    (6-K 0001171843-22-000724 of 2022-02-03). Yahoo goes from 2021-11-10 to 2022-05-19 without it. Its other 27 dividends with ex-dates in 2018-2024 have the
-    amounts and dates that Shell's announcements give. Scoring only: no model reads dividends from Yahoo, and the source is dated after the models of
-    2018-2021, so it is in no fact sheet (retro/README.md, "SHEL 2018-2021").
+
+def add_unlisted_dividend(symbol, data):
+    """Add the payments of UNLISTED_DIVIDENDS that Yahoo's list lacks, in the decoded chart only (the cache stays intact). Scoring only: no model reads
+    dividends from Yahoo, and the sources are dated after models they would touch, so they are in no fact sheet for those dates.
+
+    SHEL: Shell's interim dividend for the fourth quarter of 2021 was US$ 0.24 per ordinary share, $0.48 an ADS, with an ex-date of 2022-02-17 for the
+    ADSs (6-K 0001171843-22-000724 of 2022-02-03). Yahoo goes from 2021-11-10 to 2022-05-19 without it. Its other 27 dividends with ex-dates in 2018-2024
+    have the amounts and dates that Shell's announcements give (retro/README.md, "SHEL 2018-2021").
+    ASML.AS: on 2012-11-24 ASML repaid EUR 9.18 of capital on each ordinary share and exchanged each 100 for 77 (20-F 0001193125-13-053249 of 2013-02-13).
+    Yahoo books the exchange as a 77:100 factor on 2012-11-26, the first trading day after it, and not the payment: EUR 9.18 on each old share is
+    EUR 9.18 / 0.77 on the basis of the closes. The closes agree: (44.60 - 9.18) / 0.77 = 46.00 against 45.88 on 2012-11-26.
     """
-    if symbol != "SHEL":
-        return data
-    ex, amount = "2022-02-17", 0.48
     offset = data["meta"]["gmtoffset"]
     day = lambda t: dt.datetime.fromtimestamp(t + offset, dt.timezone.utc).date().isoformat()
-    divs = data.setdefault("events", {}).setdefault("dividends", {})
-    listed = [(day(v["date"]), v["amount"]) for v in divs.values() if "2022-02-01" <= day(v["date"]) <= "2022-03-31"]
-    if listed:
-        raise ValueError(f"Yahoo now lists a SHEL dividend for the fourth quarter of 2021 itself ({listed}): review this correction")
-    stamp = [t for t in data["timestamp"] if day(t) == ex]
-    if len(stamp) != 1:
-        raise ValueError(f"No SHEL trading day on {ex}: review this correction")
-    divs[str(stamp[0])] = {"amount": amount, "date": stamp[0]}
+    for ex, amount, first, last in UNLISTED_DIVIDENDS.get(symbol, ()):
+        divs = data.setdefault("events", {}).setdefault("dividends", {})
+        listed = [(day(v["date"]), v["amount"]) for v in divs.values() if first <= day(v["date"]) <= last]
+        if listed:
+            raise ValueError(f"Yahoo now lists a {symbol} dividend around {ex} itself ({listed}): review this correction")
+        stamp = [t for t in data["timestamp"] if day(t) == ex]
+        if len(stamp) != 1:
+            raise ValueError(f"No {symbol} trading day on {ex}: review this correction")
+        divs[str(stamp[0])] = {"amount": amount, "date": stamp[0]}
     return data
 
 
@@ -320,6 +328,7 @@ MISSTATED_DIVIDENDS = {
     "FER.MC": (("2023-07-05", 0.244, 0.2871),),
     "ETN": (("2020-05-13", 0.073, 0.73),),
     "SU.PA": (("2014-05-14", 2.292, 1.87), ("2018-05-02", 0.19, 2.20)),
+    "ASML.AS": (("2008-04-07", 0.275974, 0.25 * 100 / 77), ("2010-03-26", 0.220779, 0.20 * 100 / 77), ("2011-04-26", 0.441558, 0.40 * 100 / 77)),
 }
 
 
@@ -334,6 +343,9 @@ def gross_dividend(symbol, data):
     SU.PA: Schneider Electric's release of 2014-05-07 on its shareholders' meeting (FCECO033504_20140507.pdf on echanges.dila.gouv.fr) states a dividend
     of EUR 1.87 a share, payable on 2014-05-19; Yahoo lists EUR 2.292. The Annual Report 2018 (se.com) states EUR 2.20 a share paid in 2018 for 2017;
     Yahoo lists EUR 0.19. Scoring only.
+    ASML.AS: ASML's 20-F for 2011 (0001193125-12-058548) prints dividends of EUR 0.25, 0.20 and 0.40 a share for 2007, 2009 and 2010; they were paid in
+    May 2008 (20-F 0001156973-09-000036), April 2010 (0000950123-11-013996) and 2011 (EUR 172.6 million). Yahoo lists 85% of each, net of the 15% Dutch
+    withholding tax, on the basis of its closes, which the 77-for-100 exchange of November 2012 divides by 0.77. The other amounts are gross. Scoring only.
     """
     offset = data["meta"]["gmtoffset"]
     divs = data.get("events", {}).get("dividends", {})
