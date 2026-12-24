@@ -1,6 +1,6 @@
 # DE retrospective findings (hindsight)
 
-Three parts: 2008-2009 (105 dates, below), 2010-2013 (209 dates, after it) and 2014-2017 (208 dates, at the end). On 2026-12-23 the company's own EPS for 2006 and 2009 replaced GAAP in the 2008-2009 models (887d14a0c, a fact correction): no class,
+Four parts: 2008-2009 (105 dates, below), 2010-2013 (209 dates, after it), 2014-2017 (208 dates) and 2018-2021 (209 dates, at the end). On 2026-12-23 the company's own EPS for 2006 and 2009 replaced GAAP in the 2008-2009 models (887d14a0c, a fact correction): no class,
 tier or outcome moved, so the 2008-2009 part stands as first written.
 
 Patterns seen in `outcome.json` for the 105 weekly dates from 2008-01-04 to 2009-12-31, all Deere & Company (NYSE: DE). They are **labels and hypotheses**: never feed them back
@@ -268,3 +268,114 @@ Deepest fall inside the two years: -23.9% to -23.9%.
 
 **What could be used from this, once tested elsewhere:** the hypothesis of the first two parts gains a third range: for a company with cyclical earnings, read a RICH on cut earnings and a CHEAP on record ones against a mid-cycle EPS (for example the ten-year average) before
 acting on either. It is still one stock, and the 208 dates are about three or four independent observations. It is not evidence for a rule, and nothing here goes back into the method.
+
+# 2018-2021 (209 weekly dates, 2018-01-05 to 2021-12-31)
+
+Scored on 2026-12-24, only after the range's point-in-time build, validation outputs, README part and firewall result were committed and pushed (807f67b3d, 60d4525fc, bf9005cd3). Every date has its 6-month, 1-, 2- and 3-year
+horizons. The tables come from `retro/generators/de/findings_tables.py 2018,2019,2020,2021`. Same warning: labels and hypotheses, never inputs.
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2018-01-05 to 2018-03-16) | 7 | +2.6% | -23.2% to +13.1% | 0 | 0 | -1.1% | 7 |
+| class RICH, legacy tier AVOID (2018-01-12 to 2018-01-26) | 3 | +5.9% | +2.6% to +6.8% | 0 | 0 | -4.4% | 3 |
+| class CHEAP, legacy tier WATCHLIST (2018-03-02 to 2018-12-28) | 15 | +51.8% | -9.7% to +87.8% | 12 | 12 | +13.1% | 12 |
+| class CHEAP, legacy tier ACCUMULATE (2018-03-23 to 2018-12-21) | 21 | +11.2% | -21.0% to +91.5% | 5 | 7 | +11.2% | 7 |
+| class CHEAP, legacy tier BUY (2018-07-13 to 2018-08-10) | 3 | +31.1% | +23.4% to +43.0% | 1 | 3 | +15.8% | 3 |
+| class FAIR, legacy tier WATCHLIST (2018-09-21 to 2018-11-30) | 3 | +49.0% | +44.1% to +72.8% | 3 | 3 | +8.5% | 0 |
+| FY18E $7.98 (2018-01-05 to 2018-02-09) | 6 | +6.8% | -0.4% to +13.1% | 0 | 0 | -1.1% | 6 |
+| FY18E $8.83 (2018-02-16 to 2018-05-11) | 13 | -2.5% | -23.2% to +10.7% | 0 | 0 | +7.3% | 4 |
+| FY18E $9.42 (2018-05-18 to 2018-08-10) | 13 | +14.2% | -7.8% to +43.0% | 1 | 5 | +11.2% | 5 |
+| FY18E $9.45 (2018-08-17 to 2018-11-16) | 14 | +51.8% | +41.5% to +80.7% | 14 | 14 | +14.0% | 12 |
+| FY19E $11.1 (2018-11-23 to 2018-12-28) | 6 | +87.1% | +72.8% to +91.5% | 6 | 6 | +24.2% | 5 |
+| latest print Q4 FY17 (2018-01-05 to 2018-02-09) | 6 | +6.8% | -0.4% to +13.1% | 0 | 0 | -1.1% | 6 |
+| latest print Q1 FY18 (2018-02-16 to 2018-05-11) | 13 | -2.5% | -23.2% to +10.7% | 0 | 0 | +7.3% | 4 |
+| latest print Q2 FY18 (2018-05-18 to 2018-08-10) | 13 | +14.2% | -7.8% to +43.0% | 1 | 5 | +11.2% | 5 |
+| latest print Q3 FY18 (2018-08-17 to 2018-11-16) | 14 | +51.8% | +41.5% to +80.7% | 14 | 14 | +14.0% | 12 |
+| latest print Q4 FY18 (2018-11-23 to 2018-12-28) | 6 | +87.1% | +72.8% to +91.5% | 6 | 6 | +24.2% | 5 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +76.6% to +184.6%
+1-year total returns: -11.3% to 32.4%. 2-year return less SPY: -24.9 to 48.6 points.
+Deepest fall inside the two years: -38.2% to -22.3%.
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2019-01-04 to 2019-08-23) | 21 | +133.5% | +80.5% to +189.1% | 21 | 21 | +41.4% | 0 |
+| class FAIR, legacy tier AVOID (2019-01-18 to 2019-05-03) | 4 | +127.7% | +83.1% to +130.3% | 4 | 4 | +41.1% | 0 |
+| class RICH, legacy tier AVOID (2019-06-21 to 2019-12-27) | 27 | +110.9% | +94.6% to +160.9% | 27 | 27 | +94.3% | 0 |
+| FY19E $11.1 (2019-01-04 to 2019-02-08) | 6 | +88.4% | +80.5% to +98.5% | 6 | 6 | +20.0% | 0 |
+| FY19E $11.2 (2019-02-15 to 2019-05-10) | 13 | +130.9% | +100.7% to +154.8% | 13 | 13 | +41.1% | 0 |
+| FY19E $10.2 (2019-05-17 to 2019-08-09) | 13 | +125.6% | +106.1% to +189.1% | 13 | 13 | +80.8% | 0 |
+| FY19E $10 (2019-08-16 to 2019-11-22) | 15 | +110.8% | +94.6% to +160.9% | 15 | 15 | +94.4% | 0 |
+| FY20E $9.12 (2019-11-29 to 2019-12-27) | 5 | +107.6% | +97.7% to +118.6% | 5 | 5 | +100.8% | 0 |
+| latest print Q4 FY18 (2019-01-04 to 2019-02-08) | 6 | +88.4% | +80.5% to +98.5% | 6 | 6 | +20.0% | 0 |
+| latest print Q1 FY19 (2019-02-15 to 2019-05-10) | 13 | +130.9% | +100.7% to +154.8% | 13 | 13 | +41.1% | 0 |
+| latest print Q2 FY19 (2019-05-17 to 2019-08-09) | 13 | +125.6% | +106.1% to +189.1% | 13 | 13 | +80.8% | 0 |
+| latest print Q3 FY19 (2019-08-16 to 2019-11-22) | 15 | +110.8% | +94.6% to +160.9% | 15 | 15 | +94.4% | 0 |
+| latest print Q4 FY19 (2019-11-29 to 2019-12-27) | 5 | +107.6% | +97.7% to +118.6% | 5 | 5 | +100.8% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +85.3% to +192.6%
+1-year total returns: -26.5% to 57.7%. 2-year return less SPY: 29.9 to 139.8 points.
+Deepest fall inside the two years: -38.2% to -37.4%.
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-12-31) | 45 | +91.2% | +52.1% to +192.0% | 45 | 45 | +99.7% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2020-03-20 to 2020-03-20) | 1 | +276.3% | +276.3% to +276.3% | 1 | 1 | +224.2% | 0 |
+| class FAIR, legacy tier WATCHLIST (2020-03-27 to 2020-05-15) | 4 | +212.9% | +180.8% to +228.2% | 4 | 4 | +168.8% | 0 |
+| class RICH, legacy tier WATCHLIST (2020-04-17 to 2020-05-01) | 3 | +196.3% | +178.4% to +220.7% | 3 | 3 | +164.5% | 0 |
+| FY20E $9.12 (2020-01-03 to 2020-02-14) | 7 | +123.0% | +103.4% to +140.1% | 7 | 7 | +108.7% | 0 |
+| FY20E $9.14 (2020-02-21 to 2020-03-20) | 5 | +142.0% | +111.9% to +276.3% | 5 | 5 | +130.5% | 0 |
+| FY20E $9.94 (2020-03-27 to 2020-05-15) | 8 | +196.7% | +178.4% to +228.2% | 8 | 8 | +167.7% | 0 |
+| FY20E $5.69 (2020-05-22 to 2020-08-14) | 13 | +99.0% | +73.0% to +141.9% | 13 | 13 | +128.6% | 0 |
+| FY20E $7.12 (2020-08-21 to 2020-11-20) | 14 | +63.3% | +52.1% to +89.1% | 14 | 14 | +60.6% | 0 |
+| FY21E $12 (2020-11-27 to 2020-12-31) | 6 | +71.6% | +62.2% to +79.0% | 6 | 6 | +40.0% | 0 |
+| latest print Q4 FY19 (2020-01-03 to 2020-02-14) | 7 | +123.0% | +103.4% to +140.1% | 7 | 7 | +108.7% | 0 |
+| latest print Q1 FY20 (2020-02-21 to 2020-05-15) | 13 | +192.0% | +111.9% to +276.3% | 13 | 13 | +164.5% | 0 |
+| latest print Q2 FY20 (2020-05-22 to 2020-08-14) | 13 | +99.0% | +73.0% to +141.9% | 13 | 13 | +128.6% | 0 |
+| latest print Q3 FY20 (2020-08-21 to 2020-11-20) | 14 | +63.3% | +52.1% to +89.1% | 14 | 14 | +60.6% | 0 |
+| latest print Q4 FY20 (2020-11-27 to 2020-12-31) | 6 | +71.6% | +62.2% to +79.0% | 6 | 6 | +40.0% | 0 |
+3y (53 dates with one): 48 of 53 cleared, 53 beat SPY; range +43.2% to +263.7%
+1-year total returns: 28.6% to 236.4%. 2-year return less SPY: 40.4 to 177.1 points.
+Deepest fall inside the two years: -37.4% to -16.7%.
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-05-14) | 19 | +13.3% | -1.1% to +51.7% | 7 | 16 | +3.8% | 3 |
+| class FAIR, legacy tier WATCHLIST (2021-05-21 to 2021-12-23) | 18 | +13.5% | +1.3% to +25.8% | 0 | 16 | +10.5% | 16 |
+| class CHEAP, legacy tier WATCHLIST (2021-06-18 to 2021-12-31) | 10 | +14.0% | +6.8% to +26.6% | 0 | 10 | +15.4% | 10 |
+| class FAIR, legacy tier AVOID (2021-08-13 to 2021-08-13) | 1 | +15.7% | +15.7% to +15.7% | 0 | 1 | +3.7% | 1 |
+| class CHEAP, legacy tier ACCUMULATE (2021-10-01 to 2021-10-29) | 4 | +13.0% | +8.3% to +17.2% | 0 | 4 | +18.9% | 4 |
+| FY21E $12 (2021-01-08 to 2021-02-12) | 6 | +47.7% | +34.0% to +51.7% | 6 | 6 | +27.6% | 0 |
+| FY21E $15.2 (2021-02-19 to 2021-05-14) | 13 | +5.8% | -1.1% to +33.9% | 1 | 10 | +2.8% | 3 |
+| FY21E $17.4 (2021-05-21 to 2021-08-13) | 13 | +18.1% | +1.3% to +26.6% | 0 | 11 | +9.6% | 11 |
+| FY21E $18.5 (2021-08-20 to 2021-11-19) | 14 | +12.9% | +5.2% to +20.7% | 0 | 14 | +15.4% | 14 |
+| FY22E $21.7 (2021-11-26 to 2021-12-31) | 6 | +14.0% | +4.1% to +19.5% | 0 | 6 | +14.6% | 6 |
+| latest print Q4 FY20 (2021-01-08 to 2021-02-12) | 6 | +47.7% | +34.0% to +51.7% | 6 | 6 | +27.6% | 0 |
+| latest print Q1 FY21 (2021-02-19 to 2021-05-14) | 13 | +5.8% | -1.1% to +33.9% | 1 | 10 | +2.8% | 3 |
+| latest print Q2 FY21 (2021-05-21 to 2021-08-13) | 13 | +18.1% | +1.3% to +26.6% | 0 | 11 | +9.6% | 11 |
+| latest print Q3 FY21 (2021-08-20 to 2021-11-19) | 14 | +12.9% | +5.2% to +20.7% | 0 | 14 | +15.4% | 14 |
+| latest print Q4 FY21 (2021-11-26 to 2021-12-31) | 6 | +14.0% | +4.1% to +19.5% | 0 | 6 | +14.6% | 6 |
+3y (52 dates with one): 0 of 52 cleared, 3 beat SPY; range -4.8% to +42.5%
+1-year total returns: -13.2% to 30.8%. 2-year return less SPY: -2.1 to 43.0 points.
+Deepest fall inside the two years: -34.1% to -34.1%.
+
+## What the 2018-2021 labels suggest (hypotheses only)
+
+- **The class held on 66 of 209 dates:** CHEAP on 36 of 53, FAIR on 17 of 52, RICH on 13 of 104. CHEAP did better than in the two ranges before, but its median return (+17.2%) is far below those of FAIR (+89.3%) and RICH (+92.9%): the order is upside down again.
+- **When the stock was bought decided the result, not what the class said.** The first 32 dates (to 2018-08-10) returned -23% to +43% and one cleared the hurdle. All 132 dates from 2018-08-17 to 2021-02-19 cleared it and beat SPY (+34% to +276%),
+  whatever their class: 82 RICH, 33 FAIR, 17 CHEAP. None of the 45 dates after that cleared it (-1% to +27%), though 40 beat SPY.
+- **Dear on a cut outlook was wrong for a third time.** The 27 RICH dates of May to November 2020 stood at 25-36 times an outlook of $1.6-2.25B and returned 52% to 142%. The eight dates after the withdrawn outlook, read on last year's EPS, returned 178% to 228%.
+- **CHEAP on a strong quarter carried forward was right only in part.** On the 22 CHEAP dates to August 2018 BASE stood at +34% to +37% a year; 5 held. The later ones held because the price had fallen (late 2018) or because SPY did worse (late 2021).
+- **The measures ranked the returns backwards or barely.** Rank correlations with the two-year return: proxy composite -0.72, model-against-market gap -0.47, conservative return -0.44, Ratio B +0.33 (a higher ratio is meant to be worse), price -0.43.
+  The gap to the panic floor reads -0.53, the right way, as in 2008-2009, after +0.14 and +0.59: still nothing reliable. The five dates within 20% of the floor returned 88% to 276%, and four of them are two sell-offs.
+- **The hindsight in the judgement calls did not flatter the series.** Last year's EPS as the base would have made 95 FAIR and CHEAP dates RICH: right for the first ones of 2018,
+  wrong for most of the others, which beat SPY. It was not chosen, and this is no reason to choose it either way.
+
+**What could be used from this, once tested elsewhere:** the hypothesis of the earlier parts, a mid-cycle EPS beside the guided one, fits 2020 (RICH on cut earnings was wrong) but not 2021, when record guided earnings kept rising and the stock still beat SPY by a little. A second one: when BASE
+rests on a single quarter's growth above about 20% a year, a CHEAP deserves a second reading at a normal growth rate. It is one stock, with overlapping windows and about three or four independent observations. It is not evidence for a rule, and nothing here goes back into the method.
