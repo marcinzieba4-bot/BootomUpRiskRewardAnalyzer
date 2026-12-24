@@ -110560,7 +110560,7 @@ from 2022-06-21 (accepted 08:04 ET, so that day), 2023-06-21, 2024-06-21, 2025-0
 - **EPS stays GAAP diluted:** $2.41, $3.07, $3.71, $4.34 and $5.83 for fiscal 2022-2026; no 10-K restates a year. Non-GAAP EPS ($4.90, $5.12, $5.56, $6.03, $7.63) also removes stock-based compensation and amortization: display only.
 - **Fiscal 2022 stays in,** although it holds $4.7 billion of litigation charges. Net income is $6,717M, 0.59 times what it is with the whole charge added back before tax; the r2 test excludes a year under half. No filing prints an EPS without that charge alone. The models name the
   charge beside the $2.41. **It has a long shadow:** the fall from fiscal 2021's $4.55 (a year raised by a tax benefit) to $2.41 is -47%, and that is BEAR on every date from 2022-06-15.
-- **Fiscal 2026 stays in** with a $2.7 billion pre-tax gain on the sale of Ampere (1.19 times; the mirror test asks for more than double). The releases take the gain out of non-GAAP EPS only. The other years' listed items are at most 9% of pretax income.
+- **Fiscal 2026 stays in** with a $2.7 billion pre-tax gain on the sale of Ampere (1.19 times; the mirror test asks for more than double). The releases take the gain out of non-GAAP EPS only. The listed items of fiscal 2023-2025 are at most 7.5% of pretax income.
 - **Fiscal 2018 stays out** of the EPS history, and its days out of the P/E window ("10-yr ex-FY18"), on every date.
 - **The lines are regrouped again.** From the Q1 FY26 release the statement reports cloud, software, hardware and services. The release's own table splits software into license and support, and its fiscal 2025 columns prove it to the dollar: software license is the old license line; cloud and software support are the old
   cloud services and license support ($5,623M and $4,896M make $10,519M). So signal 1 stays the license line and signal 2 becomes the sum of its successors (the HON rule), on the same thresholds (`lic_scope` "software license", `sup_parts`). The segment bridge takes the statement's lines from the Q4 FY26 print.
@@ -110605,7 +110605,7 @@ from 2022-06-21 (accepted 08:04 ET, so that day), 2023-06-21, 2024-06-21, 2025-0
 | 2026-09-11 to 12-11 (14) | Q1 FY27 | $5.83 | $97-150 | 16.7-25.8x (18-49) | 26x | -2% to +52% | +36.2% | 14 / 0 / 0 |
 | 2026-12-16 (1) | Q2 FY27 | $5.83 | $112 | 19.3x (37) | 26x | +13% | +44.2% | 1 / 0 / 0 |
 
-- **Why RICH for four years.** The shares rose from $61 to $309 while GAAP EPS went from $2.41 to $4.34, so the P/E sat above its own 84th percentile on almost every date from June 2022 to December 2025. Ratio B is infinite on 164 dates (the price is above the BULL price).
+- **Why RICH for four years.** The shares rose from $61 to $309 while GAAP EPS went from $2.41 to $4.34, so the P/E sat at or above the 84th percentile of its own range on every date from June 2022 to December 2025. Ratio B is infinite on 164 dates (the price is above the BULL price).
 - **Why CHEAP from June 2026.** Three things moved together: the price fell from $226 to about $100-150, fiscal 2026's $5.83 replaced $4.34, and the guides put BASE at +32% to +44% a year. BASE is then above the EPS history's own rates, so BASE, BULL and XBULL share one growth rate and differ only in the multiple. That is what the frozen rules give when a
   company guides revenue growth of 40%; they carry it into EPS one for one. The net buyback in it (4.2% a year) is the decade's, although Oracle now sells shares. Nothing was capped.
 - BEAR is fiscal 2015 (-7.1%/yr) to 2022-06-10, then fiscal 2022 (-47.0%/yr). XBULL is fiscal 2019-2021 (+23.8%/yr), fiscal 2022-2024 (+24.1%/yr) from the Q4 FY24 print, or BASE where that is higher.
@@ -110648,7 +110648,8 @@ How far each call moves the classes (`sens_orcl_2022.py`; no outcome consulted):
 - GENAI listed from the FY2024 10-K and not before, CLOUD left on the watch list, neither re-filed (label only).
 - The rule-T thresholds of fiscal 1998-2007 (24 classes at one end, 16 at the other).
 
-**Firewall** (after this section and the models were committed, before any outcome): PENDING.
+**Firewall** (after this section and the models were committed, before any outcome): 0 files changed and 0 models hold planted text at all 37 cutoffs, 732 to 991 models. They ran in five
+checkouts, one cutoff at a time in each. Positive control: a print, a vintage and two notes planted on 2024-06-03 and 06-04 reach 2024-06-07 and not 2024-05-31, and a print whose source is dated after AS_OF is refused.
 
 The hindsight results are in `staging/retrospective/ORCL/FINDINGS.md`: hypotheses, never inputs.
 
