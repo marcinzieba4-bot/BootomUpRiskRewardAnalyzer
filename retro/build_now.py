@@ -2,7 +2,7 @@
 """
 NOW (ServiceNow, Inc.) retrospective builder: the buildability gate, then the models of the dates that pass it (retro/README.md, "NOW").
 
-    python3 retro/build_now.py --weekly 2008-01-01 2021-12-31     # 234 refused, 497 built (2012-06-29 .. 2021-12-31)
+    python3 retro/build_now.py --weekly 2008-01-01 2026-12-18     # 234 refused, 756 built (2012-06-29 .. 2026-12-18)
     python3 retro/build_now.py --gate-md                          # staging/retrospective/NOW/GATE.md
     python3 retro/build_now.py --check START END --json           # the dates that pass the gate, as JSON (firewall.py)
     python3 retro/build_now.py --asu-one-off --check START END    # the other reading of fiscal 2011: no date before the FY2020 release
@@ -18,7 +18,9 @@ until the Q4 2020 release prints the next usable year.
 The model:
   - EPS: GAAP diluted. 2012-2018 are losses and 2019 fails the mirror test (a one-off tax benefit), each excluded as the latest year and
     then a gap; no filing guides a fiscal year's EPS, so fiscal 2011's $0.08 stands until the Q4 2020 release (the rollover rule), then
-    2020's $0.59, which passes both one-off tests (one_off_check re-derives them);
+    2020's $0.59, which passes both one-off tests (one_off_check re-derives them), 2021's, 2022's, 2024's and 2025's; 2023 fails the mirror
+    test (a one-off tax benefit), so 2022's stands through 2024;
+  - the history holds the ten fiscal years to the latest, so fiscal 2011 leaves when 2021 enters;
   - the P/E window: from the listing, up to ten years; an excluded year's own days leave it, so it restarts each January;
   - revenue: fiscal 2011 until the Q4 2012 release, then the calendar year 2011 that the filings set beside 2012; 2017, then 2016, on
     Topic 606 from the first filing that restates the year;
@@ -29,11 +31,16 @@ The model:
     guided: the same reading on that line (the GILD product sales rule). A release with no outlook in figures (Q4 2020, Q1 2021): the latest
     quarter's total revenue growth in constant currency;
   - the guided margin step only where the guided fiscal-year GAAP operating margin and the last full year's are both above zero (from the Q4
-    2019 release): at zero the step divides by zero (the BMW 2026 rule), and growth from a loss has no rate.
+    2019 release): at zero the step divides by zero (the BMW 2026 rule), and growth from a loss has no rate;
+  - the 5-for-1 split effective 2025-12-18 ('splits', on_basis: the ORLY and NFLX encoding): figures published before that day are divided by
+    five (share counts multiplied) on dates from it on;
+  - GENAI (scoped to software seats, which ServiceNow sells) joins the watch list from the first 10-K that names AI rivals, FY2024's (the MSFT,
+    CRM and ADBE rule): text and a factor pair that nets to zero.
 Weekly dates: one per ISO week, the last trading day, except in a release week, where it is the first trading day after the release's date.
 Yahoo's series is put back on the price as traded by retro_tool.split_factor.
 """
 import argparse
+import copy
 import datetime as dt
 import json
 import math
@@ -51,7 +58,7 @@ FACTS = os.path.join(HERE, "facts", "NOW.json")
 ENGINE = os.path.join(HERE, "templates", "now_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "NOW")
 SYMBOL = "NOW"
-LAST_BUILT = "2021-12-31"
+LAST_BUILT = "2026-12-18"
 GATE_RANGES = [("2008-01-01", LAST_BUILT)]
 ASU_ONE_OFF = False
 ENGINE_THRESHOLDS = {"subscription": (80, 98, 116, 371), "deferred": (31, 70, 109, 143), "gross_margin": (-3720, -1700, 330, 1120),
@@ -61,12 +68,16 @@ RULE_T_KEYS = {"subscription": (1, False), "deferred": (1, False), "gross_margin
 THEMES_READ = (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"], ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
                ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
                ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
-               ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"])
+               ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"],
+               ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI"],
+               ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"])
 THEME_SUBJECT = {"OFFSHORE": "IT services", "CLOUD": "on-premise IT", "ECOMMERCE": "physical retail", "STREAMING": "linear TV and pay-TV",
-                 "ENERGY_TRANSITION": "fossil reserves and refining", "EV": "combustion vehicles and fuel retail", "CRYPTO": "payments, banks and exchanges"}
+                 "ENERGY_TRANSITION": "fossil reserves and refining", "EV": "combustion vehicles and fuel retail", "CRYPTO": "payments, banks and exchanges",
+                 "GLP1": "food, beverages and medical devices"}
+EPS_YEARS = ([2011], [2011, 2020], [2020, 2021], [2020, 2021, 2022], [2020, 2021, 2022, 2024], [2020, 2021, 2022, 2024, 2025])      # the usable years, as each filing adds one
 # sentences of the engine's comments that hold only while fiscal 2011 is the one year of EPS, and their wording from the second year on
 ENGINE_TWO_YEARS = [("The EPS history holds one year, fiscal 2011 (to June 30, 2011).",
-                     "The EPS history holds two years, fiscal 2011 (to June 30, 2011) and 2020."),
+                     "The EPS history holds {years}."),
                     ("(display only): with a loss year the check is negative while fiscal 2011's EPS stands", "(display only)")]
 
 
@@ -149,6 +160,49 @@ def _m(k):
     return f"${k / 1000:,.10g}M"
 
 
+def on_basis(facts, as_of):
+    """The fact sheet on the AS_OF share basis (the on_basis of build_orly.py): a split effective by AS_OF divides each per-share figure published
+    before its effective day by its ratio and multiplies the share counts, a history year by the date of the filing it comes from. Words keep the basis they
+    were published on and say so. No split in effect: the sheet itself, untouched."""
+    splits = [s for s in facts.get("splits", []) if s["effective"] <= as_of]
+    if not splits:
+        return facts, []
+    f = copy.deepcopy(facts)
+    k = lambda pub: math.prod(s["ratio"] for s in splits if pub < s["effective"])
+    words = lambda pub: "".join(f" (before the {s['label']} split effective {s['effective']})" for s in splits if pub < s["effective"])
+    date = lambda v, key, y: f["sources"][v[key][y]]["published"]
+    for v in f["history_vintages"]:
+        if v["published"] > as_of or "shares_sources" not in v:
+            continue
+        v["eps_normalized"] = {y: round(e / k(date(v, "eps_sources", y)), 4) for y, e in v["eps_normalized"].items()}
+        v["diluted_shares_m"] = {y: round(x * k(date(v, "shares_sources", y)), 3) for y, x in v["diluted_shares_m"].items()}
+        v["eps_excluded"] = {y: t + words(date(v, "excluded_sources", y)) for y, t in v["eps_excluded"].items()}
+        for key, src, how in (("normalization", "eps_sources", "per-share figures ÷"), ("shares_note", "shares_sources", "×")):
+            old = [y for y in v[src] if k(date(v, src, y)) != 1]
+            if old:
+                v[key] += "; " + "; ".join(f"{how}{s['ratio']} for the {s['label']} split effective {s['effective']} ({s['source']}) on {old[0]}-{old[-1]}" for s in splits)
+    for p in f["prints"]:
+        if p["published"] <= as_of and k(p["published"]) != 1:
+            r, w = k(p["published"]), words(p["published"])
+            if p["eps_q"] is None or p["diluted_shares_m"] is None:          # the prospectus's quarters print none; no date after the split reads them
+                continue
+            of = lambda x: round(x / r, 4)
+            p.update(eps_q=of(p["eps_q"]), eps_q_prior=of(p["eps_q_prior"]), diluted_shares_m=round(p["diluted_shares_m"] * r, 3),
+                     eps_note=p["eps_note"] + w, shares_note=p["shares_note"] + w)
+            if p.get("fy_actual"):
+                p["fy_actual"].update(eps_gaap=round(p["fy_actual"]["eps_gaap"] / r, 4), diluted_shares_m=round(p["fy_actual"]["diluted_shares_m"] * r, 3))
+    for b in f.get("buybacks", []):
+        if b["published"] <= as_of:
+            b["text"] += words(b["published"])
+    return f, [s["source"] for s in splits]
+
+
+def _years_(ys):
+    n = {2: "two", 3: "three", 4: "four", 5: "five"}[len(ys)]
+    t = ["fiscal 2011 (to June 30, 2011)" if y == 2011 else str(y) for y in ys]
+    return f"{n} years, " + ", ".join(t[:-1]) + " and " + t[-1]
+
+
 # ── the gate ──
 def weeks(start, end, days):
     """The gate's weekly dates before the listing: the last weekday of each ISO week on which the S&P 500 traded."""
@@ -208,13 +262,17 @@ def build(as_of, facts, raw, spx, engine, out):
     chart = retro_tool.chart(SYMBOL)
     assert not chart.get("events", {}).get("dividends"), "a dividend needs its encoding first"
     fx = retro_tool.split_factor(chart, as_of)
-    assert fx == retro_tool.split_factor(chart, listing["date"]), "a split inside the range needs its encoding first"
-    px = {d: tuple(round(x * fx, 4) for x in v) for d, v in raw.items()}      # the price as traded
-    for kind in ("splits", "events", "dividends", "company_names", "listings"):
+    booked = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat() for v in chart.get("events", {}).get("splits", {}).values()}
+    assert {d for d in booked if d <= as_of} == {s["effective"] for s in facts["splits"] if s["effective"] <= as_of}, "a split inside the range needs its encoding first"
+    px = {d: tuple(round(x * fx, 4) for x in v) for d, v in raw.items()}      # the price as traded; from a split on, earlier days on the new basis
+    for kind in ("dividends", "company_names", "listings"):
         if [x for x in facts.get(kind, []) if x["published"] <= as_of]:
             sys.exit(f"{as_of}: no encoding for {kind} yet; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:
         check_print(p)
+    if any(e["kind"] != "genai_company_acknowledged" for e in facts["events"] if e["published"] <= as_of):
+        sys.exit(f"{as_of}: no encoding for this kind of event yet; decide one first")
+    facts, split_ids = on_basis(facts, as_of)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     h = {**vintages[-1], "extended": ""}
@@ -247,6 +305,12 @@ def build(as_of, facts, raw, spx, engine, out):
                      revenue_usd_b={**rev, y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], **({y: a["diluted_shares_m"]} if a["shares_comparable"] else {})},
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+    ten = lambda d: {y: v for y, v in d.items() if int(y) > max(reported(h)) - 10}          # the ten fiscal years to the latest
+    if len(reported(h)) > 10:
+        h.update({k: ten(h[k]) for k in ("eps_normalized", "eps_excluded", "revenue_usd_b", "diluted_shares_m")}, eps_first_excluded={})
+        h["shares_note"] = "; ".join("2012's 73.9M are a weighted average that holds the pre-offering common stock for half the year, and are left out as not comparable"
+                                     if x.startswith("2012's 73.9M") else x for x in h["shares_note"].split("; ") if not x.startswith("fiscal 2011's"))
+        h["revenue_note"] = "; ".join(x for x in h["revenue_note"].split("; ") if not x.startswith("2011 is"))
     latest = prints[-1]
     assert latest.get("role") != "previous quarter only", (as_of, latest["quarter"])
     i = public.index(latest)
@@ -255,7 +319,7 @@ def build(as_of, facts, raw, spx, engine, out):
     excluded = {int(k): v for k, v in h["eps_excluded"].items()}
     cur_fy = max(reported(h)) + 1
     last_fy = max(eps_hist)
-    assert sorted(eps_hist) in ([2011], [2011, 2020]) or ASU_ONE_OFF, (as_of, sorted(eps_hist))
+    assert sorted(eps_hist) in EPS_YEARS or ASU_ONE_OFF, (as_of, sorted(eps_hist))
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     next_q = f"Q{latest['q'] % 4 + 1} {latest['fy'] + (1 if latest['q'] == 4 else 0)}"
     doc = vintages[-1]["doc"]
@@ -268,9 +332,12 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = f"{fy_e}: no fiscal-year EPS guide, so the ${money(eps_now)} of fiscal 2011 (the year to June 30, 2011) stands" + (
             f"; {gone_txt} {'are losses' if ',' in gone_txt else 'is a loss'}" if gone_txt else "") + "".join(
             f"; FY{y % 100:02d} is distorted by a one-off tax benefit and left out" for y in range(last_fy + 1, cur_fy) if y not in losses)
-    else:
-        assert last_fy == cur_fy - 1
+    elif last_fy == cur_fy - 1:
         eps_label = f"{fy_e}: no fiscal-year EPS guide, so the ${money(eps_now)} of FY{last_fy}, the last full year, stands"
+    else:                                             # the last full year is distorted: the one before stands (the rollover rule)
+        assert not losses and all(excluded[y].startswith("distorted by a one-off benefit") for y in range(last_fy + 1, cur_fy)), (as_of, last_fy, cur_fy)
+        eps_label = f"{fy_e}: no fiscal-year EPS guide, so the ${money(eps_now)} of FY{last_fy} stands" + "".join(
+            f"; FY{y % 100:02d} is distorted by a one-off tax benefit and left out" for y in range(last_fy + 1, cur_fy))
     # ── forward revenue growth ──
     gs = [g for g in facts["guides"] if g["published"] <= as_of and g["published"] >= latest["published"]]
     g = next((g for g in reversed(gs) if g["quarter"] == next_q), None)
@@ -381,7 +448,7 @@ def build(as_of, facts, raw, spx, engine, out):
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers this business"
     theme_summary = ("no theme in the registry is live for a cloud software company on this date (" +
-                     ", ".join(f"{k} is scoped to {THEME_SUBJECT[k]}" for k in keys) + ")")
+                     ", ".join(f"{k} is scoped to {THEME_SUBJECT[k]}" for k in keys if k != "GENAI") + ")")
     key_tail = ("New contracts slow first; the bear needs customers\n"
                 "  to stop renewing and adding users at the same time.")
     scopes = ", ".join(f"{k} {'is scoped to' if n == 0 else 'to'} '{sc}'" for n, (_, k, sc) in enumerate(live))
@@ -390,6 +457,33 @@ def build(as_of, facts, raw, spx, engine, out):
         why += f": the {doc} names the cloud as ServiceNow's own delivery, the side that displaces on-premise software"
     why += ", so the watch list is empty"
     kind = h["kind"]
+    genai = next((sc for _, k, sc in live if k == "GENAI"), None)
+    rival = [e for e in facts["events"] if e["theme"] == "GENAI" and e["published"] == h["published"]]      # a 10-K's words lapse with the next 10-K
+    if genai:
+        others = ", ".join(f"{k} is scoped to {THEME_SUBJECT[k]}" for k in keys if k != "GENAI")
+        assert why.count("; no disruption theme in the registry covers this business on this date (") == 1 and why.endswith(", so the watch list is empty")
+        why = why.replace("; no disruption theme in the registry covers this business on this date (", "; the themes live on this date: (")
+    if genai and not rival:                           # live, but the 10-K in force names no AI rival: text only
+        why = why[:-len(", so the watch list is empty")] + (f". GENAI's scope names software seats, which ServiceNow sells, but a theme joins the watch list only from a company filing "
+               f"that names it as a competitive risk, and the {doc} {h['ai_read']} ('{h['ai_words']}'), so the watch list is empty")
+        sig_name, trigger = "Disruption theme: none on the watch list", "No live disruption theme is on the watch list"
+        theme_summary = f"no theme is on the watch list for a cloud software company on this date ({others}; GENAI names software seats, but the {doc} names no AI rival)"
+    elif genai:                                       # company-acknowledged, no market read, a factor pair that nets to zero
+        e, stage = rival[-1], "genai"
+        why = why[:-len(", so the watch list is empty")] + (f". GENAI's scope names software seats, which ServiceNow sells, and the {doc} names AI rivals, so GENAI is on the watch list, "
+               "company-acknowledged with no market read; no other theme covers this business")
+    watch_pe = None
+    if stage == "genai":
+        watch_pe = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        watch = [{"theme": "GENAI", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: ServiceNow's own {e['doc']}, under '{e['heading']}', says '{e['risk_quote']}' It sells AI of its own: '{e['offering']}' The stock trades at "
+                             f"{close / eps_now:.1f}x {fy_e_s} — {watch_pe}. Re-file as DISRUPTION_EXPOSED (GENAI) only if dated evidence shows the market pricing AI substitution "
+                             "of ServiceNow's software seats specifically.")}]
+        factors = [("Generative AI: ServiceNow sells its own AI features on the same platform", 0.2, 0.10),
+                   (f"AI competition ({e['doc']}): vendors build AI-powered automation that competes with its products", -0.2, 0.10)]
+        sig_name = "Generative AI: net effect on software seats"
+        trigger = "Customers move workflows to AI tools faster than ServiceNow's own AI keeps them"
+        theme_summary = "generative AI is live and company-acknowledged; no dated evidence ties the multiple to it"
     cat4 = (f"(4) Deferred revenue, {latest['deferred_pct']:+.1f}% YoY in {latest['quarter']}: billings run ahead of revenue, so slower signings "
             "would show here first")
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -401,11 +495,13 @@ def build(as_of, facts, raw, spx, engine, out):
         assert "before the open" in same_day[-1]["release_time"], (as_of, same_day[-1]["quarter"])
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + ([g["source"]] if g else [])
+    buy = [b for b in facts.get("buybacks", []) if b["published"] <= as_of]      # the repurchase programme's latest statement
+    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + ([g["source"]] if g else []) + split_ids + [b["source"] for b in buy[-1:]]
+    split_words = "".join(f", earlier days ÷{s['ratio']} for the split effective {s['effective']}" for s in facts["splits"] if s["effective"] <= as_of)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {symbol}) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/NOW/history",
-                    "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E distribution from {window[0]}"})
+                    "supports": f"close ${close:.2f} as traded on AS_OF{split_words}, 52-week range, realized vol, beta, the {window_label} P/E distribution from {window[0]}"})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
@@ -416,7 +512,7 @@ def build(as_of, facts, raw, spx, engine, out):
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h["eps_first_excluded"].items()))
     rev_text = f"Revenue: {latest['sales_note']}; {latest['deferred_note']}; {latest['eps_note']}; {latest['shares_note']}" + (
         f"; {latest['note']}" if latest.get("note") else "")
-    cash_return = latest["cash_return_text"] or h["cash_return_text"]
+    cash_return = buy[-1]["text"] if buy else latest["cash_return_text"] or h["cash_return_text"]
     q_ = latest["quarter"].split()[0]
     R = repr
     head = f'''#!/usr/bin/env python3
@@ -450,7 +546,7 @@ PIT_PROFILE = {{
     "evidence": [],
 }}
 
-# ── FACTS: market (prices truncated at AS_OF, as traded) ─────────────────────
+# ── FACTS: market (prices truncated at AS_OF, as traded{split_words}) ─────────────────────
 EXCHANGE        = {R(exchange)}   # display only
 LISTING_DATE    = {R(listing["date"])}   # the first trading day ({listing["source"]})
 CURRENT_PRICE   = {close:.2f}   # USD, {exchange} close {as_of}, as traded
@@ -458,7 +554,7 @@ REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
 PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below
 PE_NOW_PCTL     = {pe_now_pctl}    # share of those daily P/Es at or below the AS_OF one
-WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF ({n_days} trading days; from the listing, {'loss' if all(t.startswith('a GAAP loss') for t in excluded.values()) else 'excluded'} years' own days out)
+WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF ({n_days} trading days; {'from the listing' if minus_years(as_of, 10) <= listing['date'] else 'ten years'}, {'loss' if all(t.startswith('a GAAP loss') for t in excluded.values()) else 'excluded'} years' own days out)
 YEARLY_MIN_PE   = {R(yearly)}   # (calendar year, lowest P/E, date)
 VOL_RETURNS     = {len(ra)}   # daily returns in the last year (since the listing)
 VOL_ANNUAL_PCT  = {f"{vol:.3f}" if vol is not None else None}   # realized, daily log returns (None: fewer than two returns)
@@ -513,7 +609,7 @@ CATALYST_4      = {R(cat4)}
     if last_fy != 2011:
         for a_, b_ in ENGINE_TWO_YEARS:
             assert engine.count(a_) == 1, a_
-            engine = engine.replace(a_, b_)
+            engine = engine.replace(a_, b_.replace("{years}", _years_(sorted(eps_hist))))
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
