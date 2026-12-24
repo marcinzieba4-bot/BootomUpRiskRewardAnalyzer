@@ -27,6 +27,7 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 | MRVL | 2014-2017 | session_01XUZFMnK4BFzmZPFbBqcz9h | 12-24 14:15 | merged: 208 dates, CHEAP 160, FAIR 32, RICH 16 (BULL at BASE 153, history from FY2010 146, three-year window 114, signals at BEAR 110, non-GAAP EPS 75, last four quarters 68, FY2016 or FY2017 in at a derived figure 62); FY2016 a loss and FY2017 distorted, so FY2015 anchors from 2015-02-20 through 2017 |
 | ASML | 2014-2017 | session_01XUZFMmAPWctLZ7W72wmmsy | 12-24 14:23 | running |
 | MRVL | 2018-2021 | session_01XUZFMjwz78i64ygUHM8hvN | 12-24 14:39 | running |
+| QCOM | 2018-2021 | session_01XUZFMiDGKeASdDUnF4dEJ8 | 12-24 14:40 | running |
 
 ## Decisions given to sessions
 
