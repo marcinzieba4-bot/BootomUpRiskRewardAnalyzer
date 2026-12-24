@@ -162,6 +162,7 @@ V = [
     ("no net buyback in BASE", facts0, sub(engine0, [("BUYBACK           = _cagr(SHARES_HIST[max(SHARES_HIST)], SHARES_HIST[min(SHARES_HIST)], max(SHARES_HIST) - min(SHARES_HIST))", "BUYBACK           = 0.0")]), [], None),
     ("the 2009 recession year outside the BEAR and XBULL growth rules", facts0, sub(engine0, [("for y in _FY[1:] if y - 1 in EPS_NORM]", "for y in _FY[1:] if y - 1 in EPS_NORM and y != 2009]"),
         ("for y in _FY[2:] if y - 2 in EPS_NORM)", "for y in _FY[2:] if y - 2 in EPS_NORM and y - 2 != 2009)")]), [], None),
+    ("BULL measured from 2010 where 2009 is the first year", facts0, sub(engine0, [('"BULL":  _cagr(EPS_NORM[_FY[0]], EPS_NORM[_FY[-1]], _FY[-1] - _FY[0]),', '"BULL":  _cagr(EPS_NORM[max(_FY[0], 2010)], EPS_NORM[_FY[-1]], _FY[-1] - max(_FY[0], 2010)) if _FY[0] == 2009 else _cagr(EPS_NORM[_FY[0]], EPS_NORM[_FY[-1]], _FY[-1] - _FY[0]),')]), [], None),
     ("every data signal at BEAR", facts0, sub(engine0, sig("-99999.0")), [], None),
     ("every data signal at XBULL", facts0, sub(engine0, sig("99999.0")), [], None),
 ]
