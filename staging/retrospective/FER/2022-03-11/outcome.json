@@ -26,19 +26,19 @@
   "2y": {
    "date": "2024-03-11",
    "price": 36.04,
-   "dividends": 1.36,
-   "total_return_pct": 53.3,
+   "dividends": 1.41,
+   "total_return_pct": 53.5,
    "benchmark_total_return_pct": 24.8,
-   "excess_pct": 28.5,
+   "excess_pct": 28.7,
    "hurdle_pct": 32.2
   },
   "3y": {
    "date": "2025-03-11",
    "price": 39.12,
-   "dividends": 2.16,
-   "total_return_pct": 69.2,
+   "dividends": 2.2,
+   "total_return_pct": 69.4,
    "benchmark_total_return_pct": 37.1,
-   "excess_pct": 32.1,
+   "excess_pct": 32.3,
    "hurdle_pct": 52.1
   }
  },

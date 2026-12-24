@@ -99960,6 +99960,7 @@ The texts of the notices (deals, provisions) are in `retro/generators/fer/notes_
   of 2018 and 2019 state none either, until the accounts (one weekly date each).
 - **EBITDA of 2019** is before IFRS 16, the pair that each report sets against 2018. Birmingham's provision (Q1 2018) and that of three US contracts (Q1 2019, EUR 345M) stay in the margins.
 - **Flexible dividend:** 0.314, 0.407, 0.311, 0.408, 0.312, 0.200, 0.197, 0.305. Yahoo's eight amounts and dates equal the company's guaranteed prices and ex-dates.
+  Scoring only: the outcomes from 2020-07-10 on also hold the dividend of 2023-07-05, corrected on 2026-12-24 from Yahoo's net EUR 0.244 to the gross EUR 0.2871 (see "FER 2022-2026"); 78 changed here, no label.
 - **Guides:** none for group sales, EPS or margin in numbers. The 2020-2024 plan (2020-01-29) gives multi-year ambitions and is not used.
 - **Themes:** EV (from 2020-01-01) and CRYPTO (from 2020-10-21) read on the accounts, out of scope like the rest: electric vehicles are named as a source of business, crypto-assets not at all.
 - **Text only:** the provisions, the sales of Services' parts and of toll roads, the purchase in IRB, and the four buyback programmes.
@@ -100055,7 +100056,8 @@ files under CIK 0001468522 were read as a check, and for one document (below). T
 - **Order book:** against the level that the report of a year before printed, as before. The FY2024 report restates 2023's level without Energy (15,179 instead of 15,632); no class or tier moves.
 - **Dividends.** From June 2023 the flexible dividend is a gross amount per share, in cash or shares. The rate of a date is the last two of them, plus a cash dividend declared since the older one (EUR 0.0346 in December 2024, EUR 0.077 in December
   2025). It runs from 0.583 to 1.393. **Yahoo is wrong once:** it lists EUR 0.244 on 2023-07-05, 85% of the EUR 0.2871 announced (net of the Dutch withholding tax). The other eleven amounts and all
-  twelve dates are the company's. The model uses the announced amount; the scoring reads Yahoo's and is EUR 0.043 a share short.
+  twelve dates are the company's. The model uses the announced amount, and so does the scoring since 2026-12-24 (`gross_dividend` in
+  retro/retro_tool.py): 156 outcomes, 2020-07-10 to 2023-06-30, moved by at most 0.3 points, and one label changed (one year against SPY, 2023-03-10). No model reads it.
 - **Stakes in the text:** Heathrow 25% to 2024-12-12, then 5.25%, none from 2025-07-04; the 407 ETR 43.23%, then 48.29% from 2025-06-06.
 - **Themes:** GENAI (from 2022-11-30) and GLP1 (from 2023-08-08) read on the accounts, out of scope like the rest. The accounts name artificial intelligence as a tool of the group's own, and self-driving cars as users of its roads.
 - **CYCLICAL** stays. The FY2021, FY2022 and FY2025 accounts do not say the word, so those models quote the year before that does, and name it.

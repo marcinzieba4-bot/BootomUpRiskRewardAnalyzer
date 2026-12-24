@@ -6,7 +6,7 @@
 
 --gate: every document is dated by its registration (after the 17:30 end of the session: the next FER.MC trading day); each full year made
 ordinary, or removed, changes the gate from its own publication on and never before; Cintra's closes change nothing; Yahoo's dividends of
-the range are the company's own amounts on its own ex-dates, but for one that Yahoo lists net of the Dutch withholding tax.
+the range are the company's own amounts on its own ex-dates, one of them after retro_tool.py's correction of Yahoo's net amount.
 Models: one value of each dated fact altered; no model dated before the fact's publication may change, and the first weekly date on or after
 it must. A later fact can stand in front of a changed one, or a fact can fall where no weekly date reads it (reported as inert).
 """
@@ -97,8 +97,7 @@ if a.gate:
     y = {d: v for d, v in y.items() if B.GATE_RANGES[3][0] <= d <= B.GATE_RANGES[3][1]}
     own = {d["ex_date"]: d["amount"] for d in F["dividends"] if d["ex_date"] >= B.GATE_RANGES[3][0]}
     off_by = {d: (v, own.get(d)) for d, v in y.items() if v != own.get(d)}
-    check(f"Yahoo's {len(y)} dividends of 2022-2026 are the company's own amounts on its own ex-dates, but for {off_by}: 85% of the gross amount",
-          set(y) == set(own) and set(off_by) == {"2023-07-05"} and abs(0.85 * own["2023-07-05"] - y["2023-07-05"]) < 0.0005)
+    check(f"Yahoo's {len(y)} dividends of 2022-2026 are the company's own amounts on its own ex-dates, 2023-07-05 as corrected in retro_tool.py {off_by or ''}", not off_by and set(y) == set(own))
     print(f"{ok}/{n} gate controls")
     sys.exit(0 if ok == n else 1)
 

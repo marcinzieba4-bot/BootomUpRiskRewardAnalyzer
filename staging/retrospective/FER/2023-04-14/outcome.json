@@ -8,37 +8,37 @@
   "6m": {
    "date": "2023-10-13",
    "price": 29.45,
-   "dividends": 0.24,
-   "total_return_pct": 7.6,
+   "dividends": 0.29,
+   "total_return_pct": 7.8,
    "benchmark_total_return_pct": 5.4,
-   "excess_pct": 2.2,
+   "excess_pct": 2.4,
    "hurdle_pct": 7.2
   },
   "1y": {
    "date": "2024-04-12",
    "price": 34.36,
-   "dividends": 0.67,
-   "total_return_pct": 27.0,
+   "dividends": 0.71,
+   "total_return_pct": 27.1,
    "benchmark_total_return_pct": 25.5,
-   "excess_pct": 1.5,
+   "excess_pct": 1.6,
    "hurdle_pct": 15.0
   },
   "2y": {
    "date": "2025-04-14",
    "price": 39.09,
-   "dividends": 1.47,
-   "total_return_pct": 47.0,
+   "dividends": 1.51,
+   "total_return_pct": 47.2,
    "benchmark_total_return_pct": 34.1,
-   "excess_pct": 12.9,
+   "excess_pct": 13.1,
    "hurdle_pct": 32.2
   },
   "3y": {
    "date": "2026-04-14",
    "price": 61.22,
-   "dividends": 2.34,
-   "total_return_pct": 130.4,
+   "dividends": 2.38,
+   "total_return_pct": 130.5,
    "benchmark_total_return_pct": 73.5,
-   "excess_pct": 56.9,
+   "excess_pct": 57.0,
    "hurdle_pct": 52.1
   }
  },
