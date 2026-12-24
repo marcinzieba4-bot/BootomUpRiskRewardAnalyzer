@@ -1927,7 +1927,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                             display="PLANTED", note="PLANTED", rev_guide_m=[1.0, 2.0], rev_quote="PLANTED",
                             op_margin_guide_pct=[-99.0, -98.0], margin_row="PLANTED", op_income_guide_m=[-2.0, -1.0],
                             op_income_quote="PLANTED", eps_quote="PLANTED", eps_guide_note="PLANTED", eps_non_gaap="PLANTED",
-                            eps_adjustments="PLANTED"),
+                            eps_adjustments="PLANTED",
+                            prior_basis="PLANTED"),   # (INTU 2010-2013) the year-ago quarter's basis
                # </INTU guide plant>
                "DVN": dict(display="PLANTED", unused="PLANTED"),
                "COP": dict(display="PLANTED", unused="PLANTED", q=None),
@@ -9419,17 +9420,21 @@ try:
     if TICKER == "INTU":   # (the ADBE block) a later guide for every quarter and fiscal year guided before CUTOFF with absurd values, then a
                            # still later loss range for every guided year; absurd full-year actuals on the planted print for the year after the
                            # latest vintage before CUTOFF; a later vintage with every text and figure the models quote planted
+        # (INTU 2010-2013) also a later restatement of every guided quarter's year-ago figure, a later dividend and the later vintage's cloud words
         for g in [g for g in f["guides"] if g["published"] < cutoff]:
+            g["prior_updates"] = [*g.get("prior_updates", []), {"published": later, "source": last["source"], "prior_sales_m": 1.0,
+                                                                "prior_row": "PLANTED", "prior_basis": "PLANTED"}]
             x = {**copy.deepcopy(g), "published": later, "doc": "PLANTED", "note": "PLANTED", "level_m": [0.5, 0.6], "yoy_pct": [-99, -98],
                  "quote": "PLANTED", "growth_quote": "PLANTED", "display": "PLANTED", "prior_label": "PLANTED", "eps_guide": [0.01, 0.02],
                  "eps_quote": "PLANTED", "eps_guide_note": "PLANTED", "eps_non_gaap": "PLANTED", "eps_adjustments": "PLANTED",
                  "rev_guide_m": [1.0, 2.0], "rev_quote": "PLANTED", "op_income_guide_m": [-2.0, -1.0], "op_income_quote": "PLANTED",
-                 "op_margin_guide_pct": [-99.0, -98.0], "margin_row": "PLANTED"}
+                 "op_margin_guide_pct": [-99.0, -98.0], "margin_row": "PLANTED", "prior_basis": "PLANTED"}
             f["guides"].append(x)
         for y in sorted({g["fy"] for g in f["guides"]} | {2099}):
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "eps_guide": [-2.0, -1.0], "eps_quote": "PLANTED",
                                 "eps_guide_note": "PLANTED", "note": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max(int(y) for y in v0["eps_normalized"]) + 1
         last["fy_actual"] = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "eps_total": 0.01, "revenue_usd_b": 0.01,
@@ -9441,7 +9446,7 @@ try:
                  tax_rate=0.99, tax_note="PLANTED", fcf_b=-99.0, fcf_note="PLANTED", fcf_label="PLANTED", dividend_note="PLANTED",
                  cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED", kind="CYCLICAL",
                  margin_signal_name="PLANTED", fy_label="PLANTED", offshore_quote="PLANTED", published_note="PLANTED",
-                 pe_window_start="2099-01-01", eps_published={**v["eps_published"], "2099": later})
+                 cloud_quote="PLANTED", cloud_doc="PLANTED", cloud_rival_quote="PLANTED", dividend_annual=9.99, pe_window_start="2099-01-01", eps_published={**v["eps_published"], "2099": later})
         v["eps_normalized"] = {y: 0.01 for y in v["eps_normalized"]}
         v["revenue_usd_b"] = {**{y: 0.01 for y in v["revenue_usd_b"]}, "2099": 0.01}
         v["diluted_shares_m"] = {**{y: 1.0 for y in v["diluted_shares_m"]}, "2099": 1.0}
