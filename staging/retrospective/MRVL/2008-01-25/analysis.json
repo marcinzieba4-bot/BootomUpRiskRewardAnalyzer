@@ -1,0 +1,222 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRVL",
+ "company": "Marvell Technology Group Ltd.",
+ "as_of": "2008-01-25",
+ "price_date": "2008-01-25",
+ "price": 11.53,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Marvell's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Marvell is 'a leading global semiconductor provider of high-performance analog, mixed-signal, digital signal processing and embedded microprocessor integrated circuits'. 'The markets for our products are intensely competitive and characterized by rapid technological change'; 'The semiconductor industry is characterized by rapid technological change, competitive pricing pressures, and cyclical market patterns'; 'A significant portion of our business is dependent on the hard disk drive industry, which is highly cyclical, experiences rapid technological change, and is facing increased competition from' other technologies (FY2007 10-K): the cycle named is the industry's. No disruption theme in the registry covers a designer of integrated circuits on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Marvell is 'a leading global semiconductor provider of high-performance analog, mixed-signal, digital signal processing and embedded microprocessor integrated circuits'. 'The markets for our products are intensely competitive and characterized by rapid technological change'; 'The semiconductor industry is characterized by rapid technological change, competitive pricing pressures, and cyclical market patterns'; 'A significant portion of our business is dependent on the hard disk drive industry, which is highly cyclical, experiences rapid technological change, and is facing increased competition from' other technologies (FY2007 10-K): the cycle named is the industry's. No disruption theme in the registry covers a designer of integrated circuits on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.02x; -28% to EPP floor; model-vs-market gap +1.55; conservative 2yr +289%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.02,
+  "ratio_b_fmt": "-0.02x",
+  "epp": 16.0,
+  "epp_gap_pct": -27.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.0,
+  "sca": 0.35,
+  "adj_composite": 2.55,
+  "market_composite": 1.0,
+  "adj_gap": 1.55,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 289.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.32,
+    "pe": 51.2,
+    "price": 16.38,
+    "desc": "EPS +0.0%/yr (worst year FY05-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.69,
+    "pe": 67.3,
+    "price": 46.44,
+    "desc": "EPS +46.7%/yr (Q3 revenue YoY + margin + buyback); P/E at its 4.0-yr ex-FY07 median"
+   },
+   "BULL": {
+    "eps": 2.71,
+    "pe": 101.0,
+    "price": 273.71,
+    "desc": "EPS +190.9%/yr (FY05-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.71,
+    "pe": 127.1,
+    "price": 344.44,
+    "desc": "EPS +190.9%/yr (no 2-yr run in FY05-FY06: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -27.9,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 289.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -27.9,
+   "adj_gap": 1.33,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 289.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -27.9,
+   "adj_gap": 1.33,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 289.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -27.9,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 289.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -27.9,
+   "adj_gap": 1.33,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 289.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -27.9,
+   "adj_gap": 1.85,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 289.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -32.0,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 289.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -27.9,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 289.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "MRVL (retrospective, 2008-01-25) ◉ BUY — Ratio B -0.02x (-42.1% downside to Bear $16.38 / +2273.9% upside to Bull $273.71) | Adj composite 2.55 vs market 1.00: gap +1.55 [UNDERVALUED] | -28% above the EPP floor $16.00 (50x FY08E $0.32) | Conservative 2-yr case: +289.2% total (+144.6%/yr) | At 36.0x FY08E the 15% hurdle price $15.25 sits at or below the BASE case; revenue +45.7% YoY in Q3 FY08, forward revenues +45.7% (Q3 FY08 revenue growth (no Q4 FY08 revenue guide in numbers)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MV8",
+   "published": "2007-07-03",
+   "filed": "accepted 2007-07-02 16:50 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2007 Form 10-K (accession 0001104659-07-051778)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000110465907051778/a07-17355_110k.htm",
+   "supports": "the FY2007 history vintage, with FY2003-FY2006 as restated; rule T: FY2004-FY2007; the business, industry and dividend sentences; the 2-for-1 split of July 2006"
+  },
+  {
+   "id": "MV12",
+   "published": "2007-08-24",
+   "filed": "accepted 2007-08-23 16:16 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q2 FY08 results (8-K) (accession 0001104659-07-064583)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000110465907064583/a07-22566_18k.htm",
+   "supports": "the Q2 FY08 print"
+  },
+  {
+   "id": "MV9",
+   "published": "2007-07-03",
+   "filed": "accepted 2007-07-02 16:44 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q2 FY07 Form 10-Q (accession 0001104659-07-051771)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000110465907051771/a07-17376_210q.htm",
+   "supports": "Q2 FY07 revenue, costs and inventories"
+  },
+  {
+   "id": "MV11",
+   "published": "2007-07-10",
+   "filed": "accepted 2007-07-09 16:49 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q1 FY08 Form 10-Q (accession 0001104659-07-053002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000110465907053002/a07-16236_210q.htm",
+   "supports": "Q1 FY08 revenue, costs and inventories"
+  },
+  {
+   "id": "MV13",
+   "published": "2007-11-28",
+   "filed": "accepted 2007-11-27 16:31 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q3 FY08 results (8-K) (accession 0001104659-07-085329)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000110465907085329/a07-30182_18k.htm",
+   "supports": "the Q3 FY08 print"
+  },
+  {
+   "id": "MV10",
+   "published": "2007-07-03",
+   "filed": "accepted 2007-07-02 16:47 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q3 FY07 Form 10-Q (accession 0001104659-07-051772)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000110465907051772/a07-17376_310q.htm",
+   "supports": "Q3 FY07 revenue, costs and inventories"
+  },
+  {
+   "id": "MV6",
+   "published": "2005-04-15",
+   "filed": "accepted 2005-04-14 16:36 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2005 Form 10-K (accession 0001047469-05-010205)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000104746905010205/a2155622z10-k.htm",
+   "supports": "rule T: FY2002; FY2005 inventories; the 2-for-1 split of June 2004"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-01-25",
+   "title": "Yahoo Finance daily prices, MRVL and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MRVL/history",
+   "supports": "close $11.53 as traded on AS_OF, earlier days ÷2 for the split effective 2004-06-29, earlier days ÷2 for the split effective 2006-07-25, 52-week range, realized vol, beta, the 4.0-yr ex-FY07 P/E distribution from 2004-02-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

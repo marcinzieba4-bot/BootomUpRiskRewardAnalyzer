@@ -1344,7 +1344,7 @@
      9.1
     ]
    ],
-   "groups_basis": "FY09 revenue by group of similar products (FY2009 10-K; one reportable segment)",
+   "groups_basis": "FY09 revenue by group of similar products (FY2009 10-K; one reportable segment; its FY08 column, the base of the growth rates shown, prints the two groups the other way round from the FY2008 10-K)",
    "company": "Marvell Technology Group Ltd.",
    "exchange": "Nasdaq",
    "symbol": "MRVL",
@@ -1685,7 +1685,7 @@
    "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
    "sales_note": "$791.0M against $758.2M a year earlier and $842.6M the quarter before",
    "diluted_shares_m": 630.81,
-   "cash_text": "cash, cash equivalents and short-term investments $1,044.5M",
+   "cash_text": "cash, cash equivalents, restricted cash and short-term investments $1,044.5M",
    "debt_note": "long-term portion of the term loan $187.8M, capital lease obligations beyond a year $2.9M",
    "activity_note": "amortization and write-off of acquired intangible assets $34.8M in operating expenses",
    "next_print": "Q4 FY09 print (the fiscal year ends on the Saturday closest to January 31)",

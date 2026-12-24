@@ -312,8 +312,8 @@ def add_print(q, s, n, ago, quote, note=None):
     Q[q] = me
     t = dt.datetime.fromisoformat(ACC[SRC[s][0]][1].replace("Z", "+00:00")).astimezone(ET)
     assert t.hour >= 16, (s, "not after the close")
-    cash = k(s, r"Cash, cash equivalents,?(?: restricted cash)?(?: and|,) short-term investments|Cash, cash equivalents and short-term investments|Cash, cash equivalents, and short-term investments|"
-                r"Cash, cash equivalents, restricted cash and short-term investments", 2)[0]
+    CASH_R = r"Cash, cash equivalents, restricted cash and short-term investments \|"
+    cash = k(s, r"Cash, cash equivalents(?:, restricted cash)?,? and short-term investments", 2)[0]
     loan = k(s, r"Term loan obligations(?:, long-term portion)?", 2)[0] if re.search(r"Term loan obligations(?:, long-term portion)? \| [\d—]", load(s)) else 0
     lease = k(s, r"Capital lease obligations(?:, net of current portion)?", 2)[0]
     items = f"amortization and write-off of acquired intangible assets {mil(me['amort'])}" + (f" and restructuring {mil(me['restr'])}" if me["restr"] else "") + " in operating expenses"
@@ -321,7 +321,7 @@ def add_print(q, s, n, ago, quote, note=None):
          "release_time": f"after the close on {t:%b} {t.day}: 8-K accepted {t:%Y-%m-%d %H:%M} ET; public before the open of the next trading day", "period_end": END[q],
          "raw": raw, "extra_sources": list(dict.fromkeys(x for x in (old["source"], prev["source"]) if x != s))}
     fill(p, me, old)
-    p.update(diluted_shares_m=round(me["shares"] / 1000, 3), cash_text=f"cash, cash equivalents{' , restricted cash' if 0 else ''} and short-term investments {mil(cash)}",
+    p.update(diluted_shares_m=round(me["shares"] / 1000, 3), cash_text=f"cash, cash equivalents{', restricted cash' if re.search(CASH_R, load(s)) else ''} and short-term investments {mil(cash)}",
              debt_note=(f"long-term portion of the term loan {mil(loan)}" if loan else "no long-term portion of a term loan") + f", capital lease obligations beyond a year {mil(lease)}",
              activity_note=items, next_print=NEXT[qn].format(f"{(y + (qn == 4)) % 100:02d}"), note=note, outlook=need(s, quote))
     PR.append(p)
@@ -421,6 +421,9 @@ for s, x in (("MV8", "one-time payment of $13.5 million which was charged to exp
 NAME = {"MV8": "FY2007 10-K", "MV15": "FY2008 10-K", "MV23": "FY2009 10-K"}
 YE = {2004: "2004-01-31", 2007: "2007-01-27", 2008: "2008-02-02", 2009: "2009-01-31"}
 VINT = []
+# the FY2009 10-K prints FY2008's two product groups the other way round from the FY2008 10-K; each year's own column is used (display only)
+SWAP = {"MV23": "; its FY08 column, the base of the growth rates shown, prints the two groups the other way round from the FY2008 10-K"}
+assert k("MV15", "Storage products", 3)[0] == k("MV23", "Communications products", 3)[1] == 1554584 and k("MV15", "Communications products", 3)[0] == k("MV23", "Storage products", 3)[1] == 1340109
 for i, s in enumerate(ORDER):
     y, doc, known = FYS[s], NAME[s], ORDER[:i + 1]
     src5 = {yy: next(x for x in reversed(known) if yy in SEL5[x]) for yy in range(2005, y + 1)}
@@ -456,10 +459,9 @@ for i, s in enumerate(ORDER):
         "cash_return_text": f"no dividend ('{DIV[s]}', {doc}); the {doc} names no share repurchase program",
         "business_line": "integrated circuits for storage and communications",
         "groups": [[n, round(v[0] / 1e6, 6), r1(pct(v[1], v[0]))] for n, v in sorted(g.items(), key=lambda t: -t[1][0])],
-        "groups_basis": f"{tag} revenue by group of similar products ({doc}; one reportable segment)", "company": "Marvell Technology Group Ltd.", "exchange": "Nasdaq", "symbol": "MRVL",
+        "groups_basis": f"{tag} revenue by group of similar products ({doc}; one reportable segment{SWAP.get(s, '')})", "company": "Marvell Technology Group Ltd.", "exchange": "Nasdaq", "symbol": "MRVL",
         "pe_window_start": "2004-02-01"})
     assert not re.search(r"(?:share|stock) (?:repurchase|buyback) (?:program|plan)|repurchase program", load(s)), (s, "a repurchase program is named")
-assert k("MV8", EPS5.replace(r" \(loss\)|\(loss\) income", r" \(loss\)|\(loss\) income"), 5)[3] == 0 or SEL5["MV8"][2004][0] == -0.04
 need("MV8", "Diluted net (loss) income per share before change in accounting principle | (0.04)")
 
 # ── the guides in filings: next-quarter revenue in four 8-Ks, words in the 10-Qs and 10-Ks ──
