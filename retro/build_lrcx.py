@@ -12,7 +12,7 @@ semiconductor signals and Lam's own rule-T thresholds (retro/templates/lrcx_engi
 The method r2 inputs (decided before any LRCX model was built; retro/README.md, "LRCX"):
   - EPS: GAAP diluted EPS, each year from the latest 10-K public on the date. Lam publishes figures without one-off items ('ongoing') for single
     quarters only, never for a full year. FY2003, a loss, is excluded and takes the years before it, so the history starts with FY2004 and the P/E
-    window on 2003-06-30 (the PFE 2003 and MU FY2003 rule). FY2009, a loss, leaves only itself (the XOM FY2020 rule). FY2010-FY2021 are GAAP too: each passes the one-off test (FY2013 nearly fails it: 51%),
+    window on 2003-06-30 (the PFE 2003 and MU FY2003 rule). FY2009, a loss, leaves only itself (the XOM FY2020 rule). FY2010-FY2026 are GAAP too: each passes the one-off test (FY2013 nearly fails it: 51%),
   - the FY2007 10-K came out nine months late, on 2008-04-01 by the acceptance rule, with FY2003-FY2006 restated for past stock option grants. The
     releases before it give no net income, so no Q4 release extends the history: until that day the FY2006 10-K's figures stand, FY2007 stays the
     current year and FY2006's EPS its EPS (the rollover rule: no EPS exists for the new year). The 8-K that withdraws the FY1997-FY2005
@@ -26,9 +26,13 @@ The method r2 inputs (decided before any LRCX model was built; retro/README.md, 
     intangible assets, so both quarters are under U.S. GAAP ('margin_basis', the AVGO rule on figures without amortization). Research and selling costs and inventories are as reported,
   - dividend: none until the 8-K of 2014-04-29 states the first rate; then the latest rate a filing states, a 10-K's or a later 8-K's (the MU and
     NVDA rule). The first excluded year (FY2003) is named only while the history starts right after it, and FY2009 leaves the excluded years when it is older than the ten,
+  - the 10-for-1 split, trading from 2024-10-03 ('splits', on_basis: the ORLY and NOW encoding): from that day every per-share figure published before it
+    is divided by 10 and every share count multiplied by 10, a history year by the date of the 10-K it comes from; words keep the basis they were published
+    on and say so. From its announcement to that day the split is text,
   - a figure the release leaves out (inventories in the two selected-results releases) is None and scores BASE (the engine's 'n/r').
 The kind is CYCLICAL on the 10-Ks' own 'the cyclical nature of our business'. OFFSHORE is scoped to IT services; a later theme needs its reading on
-the 10-K then current ('theme_reads'; CLOUD from 2012-10-30, ECOMMERCE, STREAMING and ENERGY_TRANSITION from 2015, EV and CRYPTO from 2020). Any event, change of name or split in the window is refused until its encoding is decided.
+the 10-K then current ('theme_reads'; CLOUD from 2012-10-30, ECOMMERCE, STREAMING and ENERGY_TRANSITION from 2015, EV and CRYPTO from 2020, GENAI from
+2022-11-30, GLP1 from 2023-08-08). Any event, change of name or split of the price data without a 'splits' record is refused until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a release in a release's week. Every
 release but that of 2015-10-21 (before the open) came after the close and is dated the next trading day; on a Friday (2008-01-25) it meets that day's close.
@@ -38,10 +42,12 @@ Usage
   python3 retro/build_lrcx.py --weekly 2010-01-01 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_lrcx.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_lrcx.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
+  python3 retro/build_lrcx.py --weekly 2022-01-03 2026-12-18      # 259 dates, 2022-01-07 .. 2026-12-18
   python3 retro/build_lrcx.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/LRCX/20*/ --no-index
 """
 import argparse
+import copy
 import datetime as dt
 import json
 import math
@@ -72,6 +78,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "diluted_shares_m", "shares_note", "cash_text", "debt_note", "activity_note", "next_print", "cash_return_text", "note", "outlook",
               "selected_only", "fy_actual", "margin_basis", "shipments"}
 NOTE_KEYS = {"published", "source", "topic", "text"}
+SPLIT_KEYS = {"published", "source", "effective", "ratio", "label", "quote", "in_effect"}      # in_effect: the filing that says so, a dated fact of its own
 
 
 def fiscal_year_end(n):
@@ -189,13 +196,62 @@ def _usd_b(x):
     return f"${x:.3f}B" if x >= 0 else f"$({-x:.3f})B"
 
 
+def on_basis(facts, as_of):
+    """The fact sheet on the AS_OF share basis (the on_basis of build_orly.py and build_now.py): a split effective by AS_OF divides each per-share
+    figure published before its effective day by its ratio and multiplies the share counts, a history year by the date of the filing it comes from.
+    Words keep the basis they were published on and say so. No split in effect: the sheet itself, untouched."""
+    splits = [s for s in facts["splits"] if s["published"] <= as_of and s["effective"] <= as_of]
+    if not splits:
+        return facts, []
+    f = copy.deepcopy(facts)
+    k = lambda pub: math.prod(s["ratio"] for s in splits if pub < s["effective"])
+    words = lambda pub: "".join(f" (before the {s['label']} split effective {s['effective']})" for s in splits if pub < s["effective"])
+    date = lambda v, key, y: f["sources"][v[key][y]]["published"]
+    of = lambda x, pub: round(x / k(pub), 4)
+    for v in [v for v in f["history_vintages"] if v["published"] <= as_of]:
+        old = [y for y in v["eps_normalized"] if k(date(v, "eps_sources", y)) != 1]
+        v["eps_normalized"] = {y: of(e, date(v, "eps_sources", y)) for y, e in v["eps_normalized"].items()}
+        v["diluted_shares_m"] = {y: round(x * k(date(v, "shares_sources", y)), 3) for y, x in v["diluted_shares_m"].items()}
+        if old:
+            how = "; ".join(f"{s['ratio']} for the {s['label']} split effective {s['effective']} ({s['in_effect']['source']}) on FY{old[0][2:]}-FY{old[-1][2:]}" for s in splits)
+            v["normalization"] += f"; per share ÷{how}, the figures named before it as published"
+            v["shares_note"] = f", ×{how}"
+        if k(v["published"]) != 1:
+            pay, rest = v["cash_return_text"].split("; on share repurchases: ", 1)
+            v.update(dividend_annual=of(v["dividend_annual"], v["published"]), dividend_note=v["dividend_note"] + words(v["published"]),
+                     cash_return_text=f"{pay}{words(v['published'])}; on share repurchases: {rest}")
+    for p in [p for p in f["prints"] if p["published"] <= as_of and k(p["published"]) != 1]:
+        pub = p["published"]
+        p.update({x: of(p[x], pub) for x in ("eps_q", "eps_gaap", "eps_q_prior", "eps_gaap_prior") if p.get(x) is not None})
+        if p.get("diluted_shares_m") is not None:
+            p["diluted_shares_m"] = round(p["diluted_shares_m"] * k(pub), 3)
+        if p.get("eps_note"):
+            p["eps_note"] += words(pub)
+        a = p.get("fy_actual")
+        if a:
+            a.update(eps_normalized=None if a["eps_normalized"] is None else of(a["eps_normalized"], pub), diluted_shares_m=round(a["diluted_shares_m"] * k(pub), 3),
+                     normalization_note=a["normalization_note"] + words(pub))
+    for g in [g for g in f["guides"] if g["published"] <= as_of and g.get("display")]:
+        g["display"] += words(g["published"])
+    for d in [d for d in f["dividends"] if d["published"] <= as_of]:
+        d.update(quarterly=of(d["quarterly"], d["published"]), note=d["note"] + words(d["published"]))
+    return f, [x for s in splits for x in (s["source"], s["in_effect"]["source"])]
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
-    fx = retro_tool.split_factor(retro_tool.chart(SYMBOL), as_of)
-    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}      # as traded: the vendor's series times the splits after AS_OF
-    for k in ("events", "company_names", "splits"):
+    chart = retro_tool.chart(SYMBOL)
+    fx = retro_tool.split_factor(chart, as_of)
+    booked = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat() for v in chart.get("events", {}).get("splits", {}).values()}
+    in_effect = [s for s in facts["splits"] if s["published"] <= as_of and s["effective"] <= as_of]
+    assert {d for d in booked if "2003-06-30" < d <= as_of} == {s["effective"] for s in in_effect}, (as_of, "a split of the price data without a 'splits' record")
+    pending = [s for s in facts["splits"] if s["published"] <= as_of < s["effective"]]
+    assert all(set(s) == SPLIT_KEYS for s in in_effect + pending), (as_of, "a split field with no encoding yet")
+    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}      # as traded: the vendor's series times the splits after AS_OF; from a split on, earlier days on the new basis
+    for k in ("events", "company_names"):
         assert not [x for x in facts[k] if x["published"] <= as_of], (as_of, k, "needs its encoding first")
+    facts, split_ids = on_basis(facts, as_of)
     for v in facts["history_vintages"]:            # the fiscal calendar the filings state must match the rule above
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
@@ -359,11 +415,12 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange, symbol = h["company"], h["exchange"], h["symbol"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p["extra_sources"]] + [public[i - 1]["source"]] + guide_ids
-           + [n["source"] for n in notes] + [d["source"] for d in divs[-1:]])
+           + [n["source"] for n in notes] + [d["source"] for d in divs[-1:]] + split_ids + [s["source"] for s in pending])
+    split_words = "".join(f", earlier days ÷{s['ratio']} for the split effective {s['effective']}" for s in in_effect)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {symbol} and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
-                    "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
+                    "supports": f"close ${close:.2f} as traded on AS_OF{split_words}, 52-week range, realized vol, beta, the {window_label} P/E "
                                 f"distribution from {window[0]}"})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
@@ -375,6 +432,8 @@ def build(as_of, facts, raw, spx, engine, out):
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h["eps_first_excluded"].items()) if int(y) + 1 == min(reported(h)))
     rev_text = "; ".join([f"Revenue: {latest['sales_note']}", latest["margin_note"], latest["inventory_note"], latest["eps_note"], latest["activity_note"]]
                          + [f"company action: {n['text']}" for n in notes if n["topic"] == "action"]
+                         + [f"company action: a {s['label']} split is announced: '{s['quote']}'" for s in pending]
+                         + [f"company action: a {s['label']} split: '{s['in_effect']['quote']}'" for s in in_effect if h["published"] < s["effective"]]
                          + [latest[k] if k == "note" else f"the release: '{latest[k]}'" for k in ("note", "outlook") if latest[k]])
     R = repr
     head = f'''#!/usr/bin/env python3
@@ -408,7 +467,7 @@ PIT_PROFILE = {{
     "evidence": [],
 }}
 
-# ── FACTS: market (prices truncated at AS_OF, as traded) ─────────────────────
+# ── FACTS: market (prices truncated at AS_OF, as traded{split_words}) ─────────────────────
 EXCHANGE        = {R(exchange)}   # display only
 CURRENT_PRICE   = {close:.2f}   # USD, {exchange} close {as_of}, as traded
 REQUIRED_RETURN = 0.15
@@ -429,7 +488,7 @@ EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["norma
 EPS_FIRST_EXCLUDED = {R(first_excl)}
 EPS_EXCLUDED  = {R({y: t for y, t in sorted(excluded.items())})}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # revenue, USD bn
-SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # average diluted shares, millions
+SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # average diluted shares, millions{h.get("shares_note", "")}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {h["prev_fy_op_margin"]}   # operating margin, {h["prev_fy_op_margin_note"]}
 CHECK_PRETAX_MARGIN = {h["prev_fy_pretax_margin"]}   # pre-tax margin for the EPS check (display), {h["prev_fy_pretax_margin_note"]}

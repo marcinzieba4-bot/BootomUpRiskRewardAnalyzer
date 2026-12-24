@@ -5942,7 +5942,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-24:* 988 weekly dates, 2008-01-04 to 2026-12-18, 3 refused (February 2014). CHEAP 716, FAIR 96, RICH 176.
 <!-- MBG notes end -->
 <!-- LRCX notes start -->
-  LRCX (Lam Research Corporation, CIK 707549, hundred-and-sixty-eighth ticker): 2008-2021, 731 weekly dates (2008-01-04 to 2021-12-31), none refused. `gen_lrcx.py`, `gen_lrcx_2010.py`, `gen_lrcx_2014.py`, `gen_lrcx_2018.py`, `build_lrcx.py`, own rule-T thresholds.
+  LRCX (Lam Research Corporation, CIK 707549, hundred-and-sixty-eighth ticker): 2008-2026, 990 weekly dates (2008-01-04 to 2026-12-18), none refused. `gen_lrcx.py`, `gen_lrcx_2010.py`, `gen_lrcx_2014.py`, `gen_lrcx_2018.py`, `gen_lrcx_2022.py`, `build_lrcx.py`, own rule-T thresholds.
   The fiscal year ends on the last Sunday of June. Closes as traded; the 10-Ks' 80 quarterly highs and lows of FY2000-FY2009 agree within 0.2%.
   The FY2007 10-K came late (2008-04-01) with FY2004-FY2006 restated: before it the FY2006 10-K's history and $2.34 stand, and the releases give no EPS or inventories (`n/r`, scored BASE). A 10-Q's figures replace a print's
   from its own day (`print_revisions`); the 8-K withdrawing the FY1997-FY2005 statements is text (`notes`).
@@ -5958,6 +5958,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-2021 (209 dates from 2018-01-05): GAAP $13.17, $13.70, $15.10, $26.90, every year kept by the one-off test (FY2018 at 78%, with $641M of tax on the US tax reform). FY2009 leaves the ten years on 2019-08-01.
   ASC 606 from FY2019 without restated years; shipments leave the releases with it. The 8-K of 2020-03-17 withdraws the guide (`withdrawn`): the latest quarter's growth sets BASE to July 2020. Dividend $1.10, $1.15, $1.30, $1.50.
   No theme applies (EV and CRYPTO read in 2020). CHEAP 63, FAIR 41, RICH 105; last date RICH, WATCHLIST. A three-year window moves 91 classes, BULL at BASE's rate 77, FY2013 left out 68, a cap of +20% on BASE 31.
+  2022-2026 (259 dates from 2022-01-07 to 2026-12-18; 990 in all, complete): GAAP $32.75, $33.21, $29.00, $4.15, $5.76, every year kept by the one-off test. The 10-for-1 split of 2024-10-03 is a `splits` record (`on_basis`, the ORLY form).
+  FY2012 and FY2013 leave the ten years in July 2022 and July 2023. The export rules (Q1 FY23 10-Q) and the workforce cut of January 2023 are text. GENAI and GLP1 do not apply; the FY2026 10-K's sentence on AI and obsolescence is quoted.
+  Dividend $1.725, $2.00, $0.23 (after the split), $0.26, $0.33. CHEAP 39, FAIR 24, RICH 196; last date RICH, ACCUMULATE. A three-year window moves 93 classes, a five-year one 50, the last four quarters' EPS 38, BULL at BASE's rate 34.
   Next: Q2 FY22 (January 2022), FY2012 and FY2013 leaving with FY2022 and FY2023, GENAI and GLP1 readings. Details: README, "LRCX" and its parts by range. FINDINGS.md and outcome.json are hindsight.
 <!-- LRCX notes end -->
 <!-- ORCL notes start -->

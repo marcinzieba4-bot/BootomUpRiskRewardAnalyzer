@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "LRCX",
+ "as_of": "2022-12-02",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (LRCX, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2023-06-02",
+   "price": 613.67,
+   "dividends": 3.45,
+   "total_return_pct": 34.8,
+   "benchmark_total_return_pct": 6.0,
+   "excess_pct": 28.9,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2023-12-01",
+   "price": 722.08,
+   "dividends": 7.17,
+   "total_return_pct": 59.3,
+   "benchmark_total_return_pct": 14.4,
+   "excess_pct": 44.9,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2024-12-02",
+   "price": 785.1,
+   "dividends": 15.47,
+   "total_return_pct": 74.9,
+   "benchmark_total_return_pct": 51.7,
+   "excess_pct": 23.3,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2025-12-02",
+   "price": 1581.9,
+   "dividends": 24.98,
+   "total_return_pct": 251.1,
+   "benchmark_total_return_pct": 72.6,
+   "excess_pct": 178.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-07-10",
+   "price": 1127.3
+  },
+  "low": {
+   "date": "2022-12-28",
+   "price": 402.8
+  },
+  "max_drawdown_pct": -37.9,
+  "return_to_avg_price_m12_m24_pct": 89.3
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 1,
+   "why": "Lam Research: etch/deposition leader; WFE cycle",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
