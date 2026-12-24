@@ -1321,6 +1321,66 @@
     "note": "Microsoft's cloud services platform; first in a Microsoft filing in its Q2 FY09 10-Q (accepted 2009-01-22 09:02 ET, before the open)"
    },
    {
+    "term": "Exadata",
+    "first_seen": "2009-04-22",
+    "note": "Oracle's database machine; first in an Oracle filing in the exhibits of its 8-K accepted 2009-04-21 16:52 ET, dated the next trading day"
+   },
+   {
+    "term": "Exalogic",
+    "first_seen": "2010-11-02",
+    "note": "Oracle's middleware machine; first in an Oracle filing in a Schedule 13D accepted 2010-11-01 16:53 ET, dated the next trading day"
+   },
+   {
+    "term": "SPARC SuperCluster",
+    "first_seen": "2010-12-17",
+    "note": "first in an Oracle filing in its Q2 FY11 release (8-K accepted 2010-12-16 16:07 ET, dated the next trading day)"
+   },
+   {
+    "term": "Oracle Public Cloud",
+    "first_seen": "2011-10-25",
+    "note": "first in an Oracle filing in soliciting material of 2011-10-25 (accepted before the open)"
+   },
+   {
+    "term": "Exalytics",
+    "first_seen": "2011-12-21",
+    "note": "first in an Oracle filing in its Q2 FY12 release (8-K accepted 2011-12-20 16:10 ET, dated the next trading day)"
+   },
+   {
+    "term": "Oracle Cloud Infrastructure",
+    "first_seen": "2013-12-23",
+    "note": "first in an Oracle filing in an exhibit of its SC TO-C accepted 2013-12-20 17:22 ET, dated the next trading day"
+   },
+   {
+    "term": "Oracle Autonomous Database",
+    "first_seen": "2017-12-15",
+    "note": "first in an Oracle filing in its Q2 FY18 release (8-K accepted 2017-12-14 16:15 ET, dated the next trading day)"
+   },
+   {
+    "term": "Gen2 Cloud",
+    "first_seen": "2019-03-15",
+    "note": "first in an Oracle filing in its Q3 FY19 release (8-K accepted 2019-03-14 16:08 ET, dated the next trading day)"
+   },
+   {
+    "term": "Oracle Fusion Cloud",
+    "first_seen": "2020-12-11",
+    "note": "first in an Oracle filing in its Q2 FY21 release (8-K accepted 2020-12-10 16:11 ET, dated the next trading day)"
+   },
+   {
+    "term": "MySQL HeatWave",
+    "first_seen": "2021-09-14",
+    "note": "first in an Oracle filing in its Q1 FY22 release (8-K accepted 2021-09-13 16:15 ET, dated the next trading day)"
+   },
+   {
+    "term": "Oracle Alloy",
+    "first_seen": "2023-06-21",
+    "note": "first in an Oracle filing in its FY2023 10-K (accepted 2023-06-20 16:06 ET, dated the next trading day)"
+   },
+   {
+    "term": "Oracle AI Database",
+    "first_seen": "2025-09-10",
+    "note": "first in an Oracle filing in its Q1 FY26 release (8-K accepted 2025-09-09 16:13 ET, dated the next trading day)"
+   },
+   {
     "term": "Bing",
     "first_seen": "2009-07-24",
     "note": "Microsoft's search engine; first in a Microsoft filing in its Q4 FY09 release (8-K accepted 2009-07-23 16:13 ET, dated the next trading day)"
