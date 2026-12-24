@@ -589,11 +589,12 @@ facts["repurchase_prices"] = AVG
 for k, s in (("NXP2", "GAAP diluted EPS | $4.47 - $5.22"), ("NXP2", "Fiscal 2019 estimated EPS and EPS accretion assume close of the pending NXP acquisition."), ("ORDER", "BROADCOM LIMITED"),
              ("NXPEND", "announced the termination of the acquisition of NXP Semiconductors N.V."), ("APPLE", "a six-year license agreement, effective as of April 1, 2019"), ("NUVIA", "NuVia"), ("VNE", "Veoneer")):
     quote(P18[k], s)
-ADD18 = {"NXP2": "the raised offer for NXP; its estimate of fiscal 2019 GAAP EPS ($4.47-5.22, non-GAAP $6.75-7.50) assumes that the acquisition closes, and the acquisition is terminated on 2018-07-26, before fiscal 2019 becomes the "
-                 "current year on any date: no guide in force, and no later filing repeats it",
+ADD18 = {"NXP2": "the raised offer for NXP; its estimate of fiscal 2019 GAAP EPS ($4.47-5.22, non-GAAP $6.75-7.50) assumes that the acquisition closes: a condition, and a year "
+                 "after the current one, so no guide in force",
          "ORDER": "the President's order that prohibits Broadcom's takeover gives no guided number and changes no name, symbol or share count; nor do the 8-Ks of March 5 and 6 and the morning of March 12, 2018 on the review",
-         "NXPEND": "the termination of the NXP acquisition ($2 billion fee) and the $30 billion repurchase program give no guided number; the models quote both from the Q4 FY18 release and 10-K on",
-         "APPLE": "the agreements with Apple give no range: a slide in the filing expects incremental EPS of about $2.00 'as product shipments ramp', with no year; the Q2 FY19 release's outlook takes them in",
+         "NXPEND": "the termination of the NXP acquisition ($2 billion fee) and the $30 billion repurchase program give no guided number; the condition of the February estimate for fiscal "
+                   "2019 is gone with the acquisition, before that year is the current one; the models quote both from the Q4 FY18 release and 10-K on",
+         "APPLE": "the agreements with Apple give no range: a slide in the filing expects incremental EPS of about $2.00 'as product shipments ramp', with no year",
          "NUVIA": "the agreement to acquire NuVia ($1.4 billion) gives no guided number", "VNE": "the agreement on Veoneer gives no guided number"}
 facts["adds_nothing"] += [dict(source=SID[k], published=SRC[SID[k]]["published"], note=v) for k, v in ADD18.items()]
 facts["sources"] = dict(sorted(SRC.items(), key=lambda kv: SNO(kv[0])))

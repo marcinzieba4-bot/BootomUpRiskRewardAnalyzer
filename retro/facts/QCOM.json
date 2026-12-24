@@ -12381,7 +12381,7 @@
   {
    "source": "QC80",
    "published": "2018-02-20",
-   "note": "the raised offer for NXP; its estimate of fiscal 2019 GAAP EPS ($4.47-5.22, non-GAAP $6.75-7.50) assumes that the acquisition closes, and the acquisition is terminated on 2018-07-26, before fiscal 2019 becomes the current year on any date: no guide in force, and no later filing repeats it"
+   "note": "the raised offer for NXP; its estimate of fiscal 2019 GAAP EPS ($4.47-5.22, non-GAAP $6.75-7.50) assumes that the acquisition closes: a condition, and a year after the current one, so no guide in force"
   },
   {
    "source": "QC81",
@@ -12391,12 +12391,12 @@
   {
    "source": "QC84",
    "published": "2018-07-26",
-   "note": "the termination of the NXP acquisition ($2 billion fee) and the $30 billion repurchase program give no guided number; the models quote both from the Q4 FY18 release and 10-K on"
+   "note": "the termination of the NXP acquisition ($2 billion fee) and the $30 billion repurchase program give no guided number; the condition of the February estimate for fiscal 2019 is gone with the acquisition, before that year is the current one; the models quote both from the Q4 FY18 release and 10-K on"
   },
   {
    "source": "QC89",
    "published": "2019-04-16",
-   "note": "the agreements with Apple give no range: a slide in the filing expects incremental EPS of about $2.00 'as product shipments ramp', with no year; the Q2 FY19 release's outlook takes them in"
+   "note": "the agreements with Apple give no range: a slide in the filing expects incremental EPS of about $2.00 'as product shipments ramp', with no year"
   },
   {
    "source": "QC100",
