@@ -6150,6 +6150,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Numeric revenue guides sit in 10-Ks and 10-Qs too (one as a change on the quarter before, `seq_stated`); from February 2013 every release prints an outlook. First dividend from 2012-05-18 ($0.06 a quarter), repurchase program from August 2010.
   The Carnegie Mellon verdict of December 2012 ($1.17 billion) was never accrued in the range: text only. CLOUD is Marvell's own market. CHEAP 198, RICH 7 (to February 2010), FAIR 4; BUY 202.
   XBULL grows EPS 141.4% a year from March 2011 (FY2009 to FY2011, no cap). A three-year window moves 56 classes, signals at BEAR 43, a history from FY2006 22, trailing EPS 15, BULL at BASE's rate 14, non-GAAP EPS 11.
+  2014-2017 (`gen_mrvl_2014.py`): 208 more dates to 2017-12-29, none refused; 522 in all. FY2014 $0.63 ($0.64 in the release), FY2015 $0.84, then $0.93 from continuing operations with the FY2017 10-K. FY2016 is a loss (Carnegie Mellon settlement) and
+  FY2017 distorted (listed items of $173.2M against $44.0M of income): both out, so FY2015 anchors every date from 2015-02-20. FY2005 leaves the history with FY2015, FY2006 with FY2016.
+  Late reports: Q3 FY16 (preliminary) is the latest print to 2016-07-15, the FY2016 10-K counts from 2016-07-22. The preliminary release of 2015-09-11 has no balance sheet: the inventory signal is not reported (BASE). Year-ago columns are each release's own.
+  CHEAP 160, FAIR 32, RICH 16 (13 of them from 2017-10-06 on); BUY 152. BULL at BASE's rate moves 153 classes, a history from FY2010 146, a three-year window 114, signals at BEAR 110, non-GAAP EPS 75, trailing EPS 68, FY2016 at a derived $0.06 62.
 <!-- MRVL notes end -->
 <!-- ASML notes start -->
   ASML (ASML Holding N.V., Euronext Amsterdam: ASML, Yahoo ASML.AS, euros; CIK 937966), the hundred-and-seventy-ninth ticker, sits in `staging/retrospective/ASML` (2008-2009, 105 weekly dates, none refused).
