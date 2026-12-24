@@ -114,6 +114,7 @@ S326 = source("FCECO083462_20261016", T("third-quarter 2026 revenue release"), "
 CAP = rel("FCECO083485_20261020", "release on its capital increase of October 2026", "new shares, price", "2026-10-20", "dila")
 BEUR = rel("co_bondeur", "release on its euro bonds for the purchase of PTC", "bonds placed", "2026-10-28")
 BUSD = rel("co_bondusd", "release on its dollar bonds for the purchase of PTC", "bonds priced", "2026-11-18")
+SHE2 = rel("co_shelly2", "release on the opening of its offer for Shelly Group", "offer open", "2026-12-08")
 PUB = P.PUB
 # each document names its own day
 for f, s in ((E21, "February 17, 2022 - Schneider Electric announced today"), (S122, "April 27, 2022 - Schneider Electric announced today"), (RUS, "(July 4th, 2022)"), (OBJ, "July 5, 2022"),
@@ -124,7 +125,7 @@ for f, s in ((E21, "February 17, 2022 - Schneider Electric announced today"), (S
              (MOT1, "October 17, 2024"), (S324, "October 30, 2024"), (CEO, "November 4th, 2024"), (E24, "February 20, 2025"), (MOT2, "February 28, 2025"), (S125, "April 28, 2025"),
              (IND1, "July 30, 2025"), (H125, "July 31, 2025"), (S325, "October 30, 2025"), (CMD25, "December 11, 2025"), (IND2, "December 18 , 2025"), (E25, "February 26, 2026"),
              (S126, "April 30, 2026"), (OC26, "4 June 2026"), (COG, "June 30th, 2026"), (H126, "July 30, 2026"), (SHE, "September 24, 2026"), (S326, "October 16th, 2026"), (CAP, "20 October 2026"),
-             (BEUR, "October 28th 2026"), (BUSD, "November 18th 2026")):
+             (BEUR, "October 28th 2026"), (BUSD, "November 18th 2026"), (SHE2, "8 December 2026")):
     quote(f, s)
 
 # ══════════════════════════════════════════════════════════════════
@@ -420,6 +421,8 @@ note("ptc", BEUR, "Pending: the purchase of PTC (engineering software, about €
      "launched on October 26, 2026, a €6.0 billion", "€6.0 billion capital increase through an Accelerated Bookbuild Offering")
 note("ptc", BUSD, "Pending: the purchase of PTC (engineering software, about €22bn in cash). 25 million new shares (€6.0bn, about 4.3% of the capital), €6.0bn of euro bonds and $10bn of dollar bonds are placed to pay for it; "
      "in no figure here", "priced on November 17, 2026 a US$ 10 billion")
+note("shelly", SHE2, "Pending: the cash offer of €70 a share for Shelly Group (smart-building devices), about €1.2bn, is open from 8 December 2026 until 8 February 2027; in no figure here",
+     "The acceptance period opens today and ends on 8 February 2027")
 NEWN = list(P.NEWN)
 
 del Q.READS[:]
@@ -428,7 +431,7 @@ THEMES = ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"
 SAYS = {
     2021: dict(cloud=("names cloud and service providers as customers whose data centres the company equips, and the cloud in its risk factors as a driver of digitalization, not as a substitute for its electrical equipment",
                       ("Cloud et prestataires de services : nous fournissons des", "de mobilité, aux côtés du cloud, de la détection omniprésente,")),
-               shop=("names electronic commerce only as something its supply chain prepares for", ("Préparation pour le commerce électronique : une chaîne",)),
+               shop=("names electronic commerce as something its supply chain prepares for, and in no risk factor", ("Préparation pour le commerce électronique : une chaîne",)),
                et=("says that the energy transition needs power networks, with oil and gas as one customer group", ("La transition énergétique ne peut avoir lieu sans réseaux électriques",)),
                ev=("names the charging of electric vehicles among the uses of its power networks", ("recharge des véhicules électriques, d’énergies renouvelables, de",)),
                ai=("does not name generative AI; artificial intelligence is a tool in its own offers", ("à l’apprentissage automatique et à l’intelligence artificielle",))),
@@ -439,17 +442,17 @@ SAYS = {
                ev=("names the charging of electric vehicles among the uses of its power networks", ("recharge des véhicules électriques, d’énergies renouvelables, de",)),
                ai=("names generative AI only as the business of a proposed director's firm, in no risk factor", ("fondateur et Directeur général de Typeface AI, une société d’IA générative",))),
     2023: dict(cloud=("names cloud and service providers as customers whose data centres the company equips", ("Cloud et prestataires de services : Les centres de",)),
-               shop=("names electronic commerce only in its training on competition law", ("distribution, au commerce électronique et aux fusions et acquisitions.",)),
+               shop=("names electronic commerce in its training on competition law, and in no risk factor as a threat", ("distribution, au commerce électronique et aux fusions et acquisitions.",)),
                et=("speaks of speeding up the energy transition, with oil and gas as one customer group", ("tous contribuant ainsi à l’accélération de la transition énergétique",)),
                ev=("names the charging of electric vehicles among the needs its projects serve", ("infrastructures de recharge de véhicules électriques.",)),
                ai=None),
     2024: dict(cloud=("names cloud and service providers as customers whose data centres the company equips", ("Cloud et prestataires de services : Les data centers",)),
-               shop=("names electronic commerce only among data uses and in its training on competition law", ("distribution, au commerce électronique, et aux fusions et",)),
+               shop=("names electronic commerce among data uses and in its training on competition law, and in no risk factor as a threat", ("distribution, au commerce électronique, et aux fusions et",)),
                et=("says that it plays a key part in the energy transition, with oil and gas as one customer group", ("crucial dans la transition énergétique mondiale en fournissant",)),
                ev=("names a planned joint venture with StarCharge, a maker of charging stations", ("StarCharge) ;",)),
                ai=None),
     2025: dict(cloud=("names cloud and service providers as customers whose data centres the company equips", ("Cloud et prestataires de services. Les centres de données continueront d’être",)),
-               shop=("names electronic commerce as one sales channel for homes and in its training on competition law", ("(B2C, bricolage, e-commerce)", "distribution, au commerce électronique, et aux fusions et")),
+               shop=("names electronic commerce as one sales channel for homes and in its training on competition law, and in no risk factor as a threat", ("(B2C, bricolage, e-commerce)", "distribution, au commerce électronique, et aux fusions et")),
                et=("says that it leads the energy transition, with oil and gas as one customer group", ("révolutionnaires, nous menons la transition énergétique",)),
                ev=("counts charging of electric vehicles among its offers for homes", ("recharge des véhicules électriques, le stockage et les panneaux",)),
                ai=None)}

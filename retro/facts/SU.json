@@ -2070,6 +2070,15 @@
    "supports": "bonds priced",
    "file": "co_bondusd.txt",
    "document_url": "https://www.se.com/ww/en/assets/pdf/20261118-Successful-issue-of-a-USD-10-billion-bond"
+  },
+  "SU219": {
+   "published": "2026-12-08",
+   "filed": "release of 2026-12-08, no hour given, so used from the next trading day",
+   "title": "Schneider Electric release on the opening of its offer for Shelly Group",
+   "url": "https://www.se.com/",
+   "supports": "offer open",
+   "file": "co_shelly2.txt",
+   "document_url": "https://www.se.com/ww/en/assets/pdf/Schneider-Electric-announces-opening-of-acceptance-period-for-70.00-per-share-cash-offer-for-Shelly-Group"
   }
  },
  "history_vintages": [
@@ -11665,6 +11674,12 @@
    "published": "2026-11-18",
    "source": "SU218",
    "text": "Pending: the purchase of PTC (engineering software, about €22bn in cash). 25 million new shares (€6.0bn, about 4.3% of the capital), €6.0bn of euro bonds and $10bn of dollar bonds are placed to pay for it; in no figure here"
+  },
+  {
+   "kind": "shelly",
+   "published": "2026-12-08",
+   "source": "SU219",
+   "text": "Pending: the cash offer of €70 a share for Shelly Group (smart-building devices), about €1.2bn, is open from 8 December 2026 until 8 February 2027; in no figure here"
   }
  ],
  "events": [],
@@ -12637,7 +12652,7 @@
    "published": "2022-03-30",
    "source": "SU155",
    "applies": false,
-   "text": "ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2021 names electronic commerce only as something its supply chain prepares for",
+   "text": "ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2021 names electronic commerce as something its supply chain prepares for, and in no risk factor",
    "searched": "e-commerce, commerce électronique, commerce en ligne, Amazon"
   },
   {
@@ -12765,7 +12780,7 @@
    "published": "2024-04-02",
    "source": "SU182",
    "applies": false,
-   "text": "ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2023 names electronic commerce only in its training on competition law",
+   "text": "ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2023 names electronic commerce in its training on competition law, and in no risk factor as a threat",
    "searched": "e-commerce, commerce électronique, commerce en ligne, Amazon"
   },
   {
@@ -12829,7 +12844,7 @@
    "published": "2025-03-27",
    "source": "SU195",
    "applies": false,
-   "text": "ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2024 names electronic commerce only among data uses and in its training on competition law",
+   "text": "ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2024 names electronic commerce among data uses and in its training on competition law, and in no risk factor as a threat",
    "searched": "e-commerce, commerce électronique, commerce en ligne, Amazon"
   },
   {
@@ -12893,7 +12908,7 @@
    "published": "2026-03-30",
    "source": "SU207",
    "applies": false,
-   "text": "ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2025 names electronic commerce as one sales channel for homes and in its training on competition law",
+   "text": "ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2025 names electronic commerce as one sales channel for homes and in its training on competition law, and in no risk factor as a threat",
    "searched": "e-commerce, commerce électronique, commerce en ligne, Amazon"
   },
   {
