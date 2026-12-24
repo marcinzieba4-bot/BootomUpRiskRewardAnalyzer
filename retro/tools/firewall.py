@@ -1412,6 +1412,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <ADS plant>
          # </ADS plant>
          # <MBG plant>
+         "MBG": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", revenue_b=0.002, revenue_pct=-99.0, cars_pct=-99.0,
+                     trucks_pct=-99.0, cars_ros=50.0, cars_ros_bp=-4949.5, ebit_margin=-4950.0, ebit_margin_bp=-500000.0, eps_q=0.01,
+                     eps_q_prior=9.99, shares_m=1.0, shares_basis="PLANTED", lc_pct=-99.0, lc_note="PLANTED", divisions_note="PLANTED",
+                     next_print="PLANTED",
+                     raw=dict(revenue_m=[2, 198], ebit_m=[-99, 99], cars_revenue_m=[2, 198], cars_ebit_m=[1, 197], trucks_revenue_m=[1, 99],
+                              trucks_ebit_m=[1, 99], cars_units=[1, 99], trucks_units=[1, 99], adjusted_growth=-99)),   # (MBG 2008-2009)
          # </MBG plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
@@ -1800,6 +1806,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <ADS guide plant>
                # </ADS guide plant>
                # <MBG guide plant>
+               "MBG": dict(words="PLANTED", doc="PLANTED", revenue_b=0.01, revenue_growth=-99.0, revenue_quote="PLANTED"),   # (MBG 2008-2009)
                # </MBG guide plant>
                "DVN": dict(display="PLANTED", unused="PLANTED"),
                "COP": dict(display="PLANTED", unused="PLANTED", q=None),
@@ -8925,6 +8932,19 @@ try:
     # <ADS firewall block>
     # </ADS firewall block>
     # <MBG firewall block>
+    if TICKER == "MBG":    # a later vintage, for the year after the latest one before CUTOFF, whose every figure and text is planted; a later
+                           # outlook with a revenue figure and later preliminary figures for every year guided before CUTOFF, the cutoff's year
+                           # and the next; a later event, company name and distribution
+        y0 = max(int(y) for y in (*v["eps_normalized"], *v["excluded_years"]) if y != "2099") + 1
+        v.update({k: "PLANTED" for k, x in v.items() if isinstance(x, str)})
+        v.update(published=later, sources=[last["source"]], pe_window_start="2098-01-01", groups=[["PLANTED", 1, -99]], prev_fy_ebit_margin=-50.0,
+                 prev_fy_revenue_growth=-60.0, prev_fy_cars_pct=-60.0, prev_fy_trucks_pct=-60.0, tax_rate=0.99, fcf_b=999.0, cash_b=999.0,
+                 dividend_annual=9.99, excluded_years={}, **{k: {str(y0): 0.01} for k in ("eps_normalized", "eps_as_reported", "revenue_eur_b", "shares_m")})
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], **GUIDE_PLANT})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "preliminary": "PLANTED"})
+        for k in ("events", "company_names", "distributions"):
+            f[k].append({"published": later, "effective": later, "source": last["source"], "name": "PLANTED", "note": "PLANTED"})
     # </MBG firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:

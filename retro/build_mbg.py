@@ -121,7 +121,7 @@ def build(as_of, facts, raw, spx, engine, out):
     off = chart["meta"]["gmtoffset"]
     listed = sorted(dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat()
                     for v in chart.get("events", {}).get("splits", {}).values())
-    if facts["splits"] or [d for d in listed if d <= as_of]:
+    if [x for x in facts["splits"] if x["published"] <= as_of] or [d for d in listed if d <= as_of]:
         sys.exit(f"{as_of}: a split or another factor of the price series needs its encoding first")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # the price as traded on the day
