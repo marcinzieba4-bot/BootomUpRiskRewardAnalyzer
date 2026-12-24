@@ -223,9 +223,11 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for v in facts["history_vintages"]:
         assert v["fiscal_year"] == "ends on July 31" and "eps_excluded" not in v, "an excluded year inside the history needs its encoding first"
+        if v["published"] > as_of:      # a vintage not yet public is not looked at
+            continue
         first = min(int(y) for y in v["eps_normalized"])      # the year after the excluded ones, or the first of ten full years
         assert first == max(int(y) for y in v["eps_first_excluded"]) + 1 or len(v["eps_normalized"]) == HISTORY_YEARS, "a gap in the history"
-        assert v["published"] > as_of or len(v["eps_normalized"]) == max(int(y) for y in v["eps_normalized"]) - first + 1, "a gap in the history"
+        assert len(v["eps_normalized"]) == max(int(y) for y in v["eps_normalized"]) - first + 1, "a gap in the history"
     facts, split_ids = on_basis(facts, as_of)
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
