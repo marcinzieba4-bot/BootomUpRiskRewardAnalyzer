@@ -7,7 +7,9 @@ range, and require that no model dated before the fact's publication changes; re
 A print's control raises total and new license revenue by a tenth of the total and the constant-currency growth by ten points (the rates re-derived, as the
 builder checks them), its text control changes the quoted sentence; full-year actuals raise EPS $0.10; each vintage's last-year EPS and revenue are raised;
 a dividend becomes $9.99 a quarter; a note's quotation, a 10-K's words on cloud software and a listing's exchange change. Four processes, under a minute.
+A split license line's first part moves with the total; from 2014 the vintages' readings of the later themes change too.
     2010-2013: --start 2010-01-01 --end 2013-12-31 --from 2009-06-01 --to 2013-12-31
+    2014-2017: --start 2014-01-01 --end 2017-12-31 --from 2013-06-01 --to 2017-12-31
 """
 import argparse
 import contextlib
@@ -52,6 +54,8 @@ def bump_print(p):
     add = round(r["rev_m"] * 0.1, 1)
     r["lic_m"] += add
     r["rev_m"] += add
+    if "lic_parts" in p:
+        p["lic_parts"][0][1] += add
     m = lambda x, y: x / y * 100
     p.update(sales_b=round(r["rev_m"] / 1000, 4), sales_pct=B.pct(r["rev_prior_m"], r["rev_m"]), lic_pct=B.pct(r["lic_prior_m"], r["lic_m"]), sales_cc_pct=p["sales_cc_pct"] + 10,
              op_margin=round(m(r["op_m"], r["rev_m"]), 2), op_margin_bp=round((m(r["op_m"], r["rev_m"]) - m(r["op_prior_m"], r["rev_prior_m"])) * 100 + 0.0, 1))
@@ -74,8 +78,9 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenue +10%", bu
          "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", bump_fy),
          "note": ("notes", lambda x: f"note of {x['published']} ({x['topic']})", lambda x: x.update(quote="CTRL")),
          "cloud": ("history_vintages", lambda x: f"{x['fy_label']} vintage, its words on cloud software", lambda v: v["cloud"].update(risk_quote="CTRL")),
+         "theme": ("history_vintages", lambda x: f"{x['fy_label']} vintage, its readings of the later themes", lambda v: v.update(theme_reads={k: "CTRL" for k in v["theme_reads"]})),
          "listing": ("listings", lambda x: f"listing on the {x['exchange']} from {x['effective']}", lambda x: x.update(exchange="CTRL"))}
-CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "cloud" or "cloud" in x)]
+CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "cloud" or "cloud" in x) and (k != "theme" or "theme_reads" in x)]
 
 
 def control(c):

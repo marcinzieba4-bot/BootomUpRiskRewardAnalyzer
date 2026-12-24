@@ -1,6 +1,6 @@
 # ORCL retrospective findings (hindsight)
 
-The range 2010-2013 has its own part below. Patterns seen in `outcome.json` for the 105 ORCL weekly dates from 2008-01-04 to 2009-12-31 (Oracle Corporation, NASDAQ: ORCL). They are **labels and hypotheses**: never feed them back into the method or
+The ranges 2010-2013 and 2014-2017 have their own parts below. Patterns seen in `outcome.json` for the 105 ORCL weekly dates from 2008-01-04 to 2009-12-31 (Oracle Corporation, NASDAQ: ORCL). They are **labels and hypotheses**: never feed them back into the method or
 the fact sheet, and never into another ticker's. The batch was scored only after its point-in-time build, validation outputs, README section and firewall result were committed and pushed
 (403dec9b97, 2362462ed6, 14b433828a, 3cf4b9123b), on 2026-12-24. The one-line 2026 profile that `retro_tool outcome` copies into each `outcome.json` (`profile_drift`: today DURABLE, risk 3) was first seen there. Every date has its 6-month,
 1-, 2- and 3-year horizons, with the dividends paid in each. The 15%/yr hurdle is +32.2% over two years. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the benchmark (SPY). The
@@ -143,4 +143,98 @@ Deepest fall inside the two years: -23.3% to -12.3%.
 - **The earnings base was too low every year, and it did not help.** EPS went from $1.21 to $2.26 while the multiple fell: two-year prices landed at BASE on 129 dates and at BEAR on 80, never at BULL.
 
 **What could be used from this, once tested elsewhere:** growth that comes from a large purchase should probably not be compounded in BASE, and the gap to the floor again said more about the absolute return than the class did. Both are
+observations on one stock with overlapping two-year windows (about four or five independent ones). They are not evidence for a rule, and neither was used in these models.
+
+
+# 2014-2017 (hindsight)
+
+The 209 weekly dates from 2014-01-03 to 2017-12-29 (NYSE), scored on 2026-12-24 after the facts, models, README part and firewall result were committed and pushed (0f97931786, 6c6d253463, eb68432c40, bc2e563991). Every date
+has its 6-month, 1-, 2- and 3-year horizons with dividends. Same columns and rules as above; the tables come from `retro/generators/orcl/findings_tables.py 2014,2015,2016,2017`.
+
+## 2014 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2014-01-03 to 2014-10-31) | 21 | +3.1% | -7.9% to +10.9% | 0 | 0 | +2.5% | 0 |
+| class RICH, legacy tier BUY (2014-02-28 to 2014-12-26) | 24 | -0.9% | -13.3% to +5.6% | 0 | 0 | -6.0% | 24 |
+| class FAIR, legacy tier BUY (2014-05-02 to 2014-09-19) | 7 | +4.5% | -1.4% to +6.9% | 0 | 0 | -3.9% | 6 |
+| FY14E $2.26 (2014-01-03 to 2014-06-13) | 24 | -0.6% | -7.9% to +10.9% | 0 | 0 | +1.2% | 8 |
+| FY15E $2.38 (2014-06-20 to 2014-12-26) | 28 | +2.2% | -13.3% to +6.9% | 0 | 0 | -4.3% | 22 |
+| latest print Q2 FY14 (2014-01-03 to 2014-03-14) | 11 | -1.1% | -7.9% to +5.8% | 0 | 0 | +5.9% | 2 |
+| latest print Q3 FY14 (2014-03-20 to 2014-06-13) | 13 | +1.5% | -5.7% to +10.9% | 0 | 0 | -4.4% | 6 |
+| latest print Q4 FY14 (2014-06-20 to 2014-09-12) | 13 | +3.3% | -2.3% to +6.9% | 0 | 0 | -4.6% | 13 |
+| latest print Q1 FY15 (2014-09-19 to 2014-12-12) | 13 | +1.4% | -4.3% to +4.4% | 0 | 0 | -2.1% | 7 |
+| latest print Q2 FY15 (2014-12-19 to 2014-12-26) | 2 | -12.9% | -13.3% to -12.9% | 0 | 0 | -14.9% | 2 |
+3y (52 dates with one): 0 of 52 cleared, 2 beat SPY; range +5.9% to +34.9%
+1-year total returns: -19.7% to 20.4%. 2-year return less SPY: -26.3 to -2.8 points.
+Deepest fall inside the two years: -26.6% to -23.3%.
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2015-01-02 to 2015-12-31) | 39 | +6.9% | -10.6% to +43.1% | 8 | 10 | -5.6% | 27 |
+| class RICH, legacy tier ACCUMULATE (2015-06-19 to 2015-11-06) | 6 | +27.3% | +12.9% to +28.0% | 0 | 4 | +3.9% | 2 |
+| class CHEAP, legacy tier BUY (2015-09-18 to 2015-12-11) | 6 | +36.4% | +34.3% to +39.2% | 6 | 6 | +21.6% | 6 |
+| class FAIR, legacy tier BUY (2015-10-09 to 2015-10-23) | 2 | +33.0% | +29.9% to +33.0% | 1 | 1 | +17.3% | 2 |
+| FY15E $2.38 (2015-01-02 to 2015-06-12) | 24 | +4.0% | -10.6% to +8.0% | 0 | 0 | -7.1% | 24 |
+| FY16E $2.21 (2015-06-19 to 2015-12-31) | 29 | +33.0% | +12.9% to +43.1% | 15 | 21 | +15.8% | 13 |
+| latest print Q2 FY15 (2015-01-02 to 2015-03-13) | 11 | -3.7% | -10.6% to +3.3% | 0 | 0 | -9.0% | 11 |
+| latest print Q3 FY15 (2015-03-19 to 2015-06-12) | 13 | +6.1% | +3.9% to +8.0% | 0 | 0 | -6.7% | 13 |
+| latest print Q4 FY15 (2015-06-19 to 2015-09-11) | 13 | +28.7% | +12.9% to +43.1% | 5 | 12 | +7.9% | 1 |
+| latest print Q1 FY16 (2015-09-18 to 2015-12-11) | 13 | +33.9% | +27.0% to +39.2% | 8 | 9 | +17.3% | 11 |
+| latest print Q2 FY16 (2015-12-18 to 2015-12-31) | 3 | +33.0% | +31.5% to +34.9% | 2 | 0 | +27.1% | 1 |
+3y (53 dates with one): 0 of 53 cleared, 0 beat SPY; range +8.1% to +49.1%
+1-year total returns: -20.2% to 15.4%. 2-year return less SPY: -24.0 to 10.6 points.
+Deepest fall inside the two years: -24.4% to -9.6%.
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2016-01-08 to 2016-01-15) | 2 | +49.1% | +44.7% to +49.1% | 2 | 0 | +37.4% | 2 |
+| class FAIR, legacy tier BUY (2016-01-22 to 2016-01-22) | 1 | +49.6% | +49.6% to +49.6% | 1 | 0 | +35.2% | 1 |
+| class RICH, legacy tier BUY (2016-01-29 to 2016-06-10) | 9 | +39.3% | +24.7% to +46.8% | 7 | 0 | +29.7% | 2 |
+| class RICH, legacy tier ACCUMULATE (2016-03-17 to 2016-10-21) | 12 | +19.5% | +12.6% to +32.1% | 0 | 0 | +21.6% | 12 |
+| class RICH, legacy tier WATCHLIST (2016-06-17 to 2016-12-30) | 20 | +26.7% | +10.9% to +34.9% | 2 | 6 | +23.1% | 12 |
+| class RICH, legacy tier AVOID (2016-07-15 to 2016-09-02) | 8 | +21.3% | +19.4% to +22.9% | 0 | 0 | +17.6% | 8 |
+| FY16E $2.21 (2016-01-08 to 2016-06-10) | 23 | +28.0% | +12.6% to +49.6% | 10 | 0 | +23.9% | 16 |
+| FY17E $2.07 (2016-06-17 to 2016-12-30) | 29 | +22.9% | +10.9% to +34.9% | 2 | 6 | +22.3% | 21 |
+| latest print Q2 FY16 (2016-01-08 to 2016-03-11) | 10 | +42.1% | +36.4% to +49.6% | 10 | 0 | +33.0% | 3 |
+| latest print Q3 FY16 (2016-03-17 to 2016-06-10) | 13 | +19.5% | +12.6% to +32.1% | 0 | 0 | +21.6% | 13 |
+| latest print Q4 FY16 (2016-06-17 to 2016-09-09) | 13 | +21.1% | +10.9% to +23.0% | 0 | 0 | +18.0% | 13 |
+| latest print Q1 FY17 (2016-09-16 to 2016-12-09) | 13 | +30.5% | +17.2% to +34.9% | 2 | 3 | +23.9% | 8 |
+| latest print Q2 FY17 (2016-12-16 to 2016-12-30) | 3 | +20.4% | +17.3% to +23.0% | 0 | 3 | +24.1% | 0 |
+3y (52 dates with one): 1 of 52 cleared, 13 beat SPY; range +31.8% to +53.2%
+1-year total returns: 8.8% to 35.2%. 2-year return less SPY: -23.9 to 6.2 points.
+Deepest fall inside the two years: -19.4% to -11.7%.
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2017-01-06 to 2017-01-27) | 4 | +27.4% | +24.9% to +27.6% | 0 | 4 | +22.3% | 0 |
+| class RICH, legacy tier AVOID (2017-02-03 to 2017-12-29) | 48 | +18.7% | +6.0% to +29.4% | 0 | 8 | +8.0% | 40 |
+| FY17E $2.07 (2017-01-06 to 2017-06-16) | 24 | +26.2% | +14.3% to +29.4% | 0 | 11 | +10.7% | 13 |
+| FY18E $2.21 (2017-06-23 to 2017-12-29) | 28 | +16.3% | +6.0% to +23.3% | 0 | 1 | +6.6% | 27 |
+| latest print Q2 FY17 (2017-01-06 to 2017-03-10) | 10 | +27.2% | +24.9% to +29.4% | 0 | 10 | +18.5% | 0 |
+| latest print Q3 FY17 (2017-03-17 to 2017-06-16) | 14 | +23.8% | +14.3% to +27.4% | 0 | 1 | +9.6% | 13 |
+| latest print Q4 FY17 (2017-06-23 to 2017-09-08) | 12 | +15.1% | +6.0% to +23.3% | 0 | 0 | +2.3% | 12 |
+| latest print Q1 FY18 (2017-09-15 to 2017-12-08) | 13 | +15.2% | +9.7% to +20.5% | 0 | 1 | +7.6% | 12 |
+| latest print Q2 FY18 (2017-12-15 to 2017-12-29) | 3 | +16.6% | +16.3% to +16.7% | 0 | 0 | +13.4% | 3 |
+3y (52 dates with one): 0 of 52 cleared, 4 beat SPY; range +8.1% to +46.4%
+1-year total returns: -12.0% to 33.0%. 2-year return less SPY: -18.9 to 9.5 points.
+Deepest fall inside the two years: -19.4% to -19.4%.
+
+## What the labels of 2014-2017 suggest (hypotheses only)
+
+- **RICH held on 127 of 170 dates, but so would most calls against the shares.** Only 27 of the 209 dates cleared the hurdle and 39 beat SPY; the median two-year return was +16.8%, 8.6 points behind SPY. CHEAP held on 8 of 29 dates and returned less
+  (median +5.1%) than RICH (+19.3%). Against SPY the three classes are the same (-9.4, -8.8 and -8.4 points). The class did not tell good entry points from poor ones, for the third range in a row.
+- **One stretch holds most of the good entries.** 25 of the 27 dates that cleared the hurdle lie between 2015-06-19 and 2016-03-11, when the shares were at $34-42; the class was RICH on 28 of those 39 dates. On the other 170 dates 2 cleared it.
+- **The distance to the panic floor ordered the dates inside a year, not across the range.** Its rank correlation with the two-year return is -0.35, -0.76, -0.52 and -0.78 in 2014 to 2017, but +0.05 over all four; the price alone shows -0.37. At 15% or less above the floor 4 of 6 dates
+  cleared the hurdle, 15-25% above it 17 of 55, 25-40% above it 6 of 90 and beyond that none of 58.
+- **The signals said nothing about the return.** The proxy composite has a rank correlation of +0.12 with the two-year return and -0.01 with the return over SPY, the adjusted gap -0.24 and -0.15.
+- **RICH and AVOID did not mean a fall.** From June 2016 EPS of $2.07 and $2.21 stood under multiples of 18-23x, and two-year prices landed at BULL on all 56 AVOID dates (median return +20.1%, none cleared the hurdle). RICH landed at BEAR on 19 of 170 dates, CHEAP on 14 of 29.
+
+**What could be used from this, once tested elsewhere:** the floor distance is worth reading against the last year of the same stock rather than against a fixed line, and a tier of AVOID here meant "below the hurdle", not "will fall". Both are
 observations on one stock with overlapping two-year windows (about four or five independent ones). They are not evidence for a rule, and neither was used in these models.
