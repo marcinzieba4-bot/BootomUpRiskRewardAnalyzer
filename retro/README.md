@@ -104095,7 +104095,7 @@ session and count that day. An 8-K accepted after the close counts from the next
   name climate change and emissions rules as a cost and as standards for Boeing's own aircraft, which is not what ENERGY_TRANSITION covers (stranded fuel reserves). The other theme words are absent (asserted, with the exact counts of the rest). The watch list stays empty.
 - **Anachronisms:** "Digital Aviation Solutions" (2025-03-07) joins, from its earliest EDGAR full-text hit under CIK 12927.
 
-**Results.** CHEAP with tier BUY on all 259 dates. All eight robustness variants agree on every one.
+**Results.** CHEAP with tier BUY on all 259 dates. All eight robustness variants agree on every one. **Every class of this range rests on one old profit, 2018's: three years old in January 2022, eight years old in 2026.**
 
 | Dates | Print | Years | Price | P/E (percentile) | Gap to the EPP floor | BASE | BULL |
 |---|---|---|---|---|---|---|---|
@@ -104134,6 +104134,7 @@ How far each call moves the classes (`sens_ba_2022.py`; no outcome consulted):
 | Call | Classes moved | Tiers moved |
 |---|---|---|
 | 2025 kept as reported, $2.48 / on core EPS, $1.19, the gain in both | 47 (42 to RICH, 5 to FAIR: every date from 2026-01-28) / 47 (44, 3) | 45 / 46 |
+| no anchor more than five years before the current fiscal year | 151 dates refused (2024-02-01 to 2026-12-18); the other 108 stay CHEAP | 0 on the 108 |
 | 2019 kept before its $8.74 charge, $7.62, derived | 231 (199 to RICH, 32 to FAIR) | 247 |
 | the mean of the usable years as current-year EPS | 46 (23 to RICH, 23 to FAIR; to 2025-04-17) | 26 |
 | 2018 and earlier on core EPS ($16.01 in 2018); 2017 without the tax law's $1.74, derived | 0; 0 | 0; 0 |

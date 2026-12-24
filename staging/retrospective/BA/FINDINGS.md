@@ -461,6 +461,8 @@ All 103 are CHEAP with tier BUY. None is a result for the two-year call.
 |---|---|---|---|---|---|---|---|
 | CHEAP (every date) | 259 | 155 | +8.2% | -35.4% to +54.6% | 11 | 6 | 13 |
 
+- **Every class of this range rests on one old profit:** 2018's $17.85, three years old in January 2022 and eight years old in 2026.
+- **An age limit would not have rescued the label.** With no anchor more than five years before the current fiscal year, the 151 dates from 2024-02-01 are refused. CHEAP held on 8 of the 108 dates that stay, and on 5 of the 47 scored dates that go.
 - **CHEAP was wrong on 142 of 155 dates.** The stock was no disaster, 97 of the 155 dates made money, but 144 missed the hurdle and 149 lagged SPY.
 - **A label that never changes carries no information.** All 259 dates read CHEAP and BUY from $121 to $264, and all eight robustness variants agreed on each. The variants share the anchor, so their agreement says nothing about it.
 - **The anchor decided it, not the signals.** On the derived $7.62 for 2019, 145 of the 155 dates turn RICH and 10 FAIR, and 132 of those RICH calls would have held. That is hindsight on one stock and no reason to change the rule.
