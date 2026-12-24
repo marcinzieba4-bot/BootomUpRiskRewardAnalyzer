@@ -1,0 +1,288 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SU",
+ "company": "Schneider Electric SA",
+ "as_of": "2012-01-13",
+ "price_date": "2012-01-13",
+ "price": 45.58,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electrical-equipment signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company says it sells in 'marchés mondiaux, concurrentiels et cycliques' (translation: worldwide, competitive and cyclical markets; document de référence 2010, risk factors); no disruption theme in the registry is live for an electrical-equipment company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company says it sells in 'marchés mondiaux, concurrentiels et cycliques' (translation: worldwide, competitive and cyclical markets; document de référence 2010, risk factors); no disruption theme in the registry is live for an electrical-equipment company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price fair; Ratio B 1.24x; +16% to EPP floor; model-vs-market gap -0.04; conservative 2yr +8%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.24,
+  "ratio_b_fmt": "1.24x",
+  "epp": 39.3,
+  "epp_gap_pct": 16.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.15,
+  "sca": 0.088,
+  "adj_composite": 2.237,
+  "market_composite": 2.28,
+  "adj_gap": -0.04,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 7.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.73,
+    "pe": 11.7,
+    "price": 9,
+    "desc": "EPS -52.7%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.2,
+    "pe": 14.5,
+    "price": 46,
+    "desc": "EPS -1.2%/yr (FY11 organic objective + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.16,
+    "pe": 18.1,
+    "price": 75,
+    "desc": "EPS +12.7%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.66,
+    "pe": 25.2,
+    "price": 193,
+    "desc": "EPS +53.0%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 16.0,
+   "adj_gap": -0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 7.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.6,
+   "epp_gap_pct": 16.0,
+   "adj_gap": 0.35,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 7.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.68,
+   "epp_gap_pct": 16.0,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.13,
+   "epp_gap_pct": 16.0,
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 7.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.37,
+   "epp_gap_pct": 16.0,
+   "adj_gap": -0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 7.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 16.0,
+   "adj_gap": 0.26,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 7.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.24,
+   "epp_gap_pct": -7.2,
+   "adj_gap": 0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 7.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 16.0,
+   "adj_gap": 0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 7.8,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "SU (retrospective, 2012-01-13) ◐ WATCHLIST — Ratio B 1.24x (80.3% downside to Bear €9 / +64.5% upside to Bull €75) | Adj composite 2.24 vs market 2.28: gap -0.04 [FAIRLY VALUED] | +16% above the EPP floor €39 (12x FY11E €3.27) | Conservative 2-yr case: +7.8% total (+3.9%/yr) | At 13.9x FY11E the 15% hurdle price €60 sits between the BASE and BULL cases; sales +4.6% in Q3 2011, forward revenues +6-9% (FY11 organic sales objective (third-quarter 2011 sales release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SU43",
+   "published": "2011-03-22",
+   "filed": "filed with the AMF 2011-03-21, no hour given, so used from the next trading day",
+   "title": "Schneider Electric rapport annuel 2010, document de référence",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "accounts of 2009-2010, dividend, share prices"
+  },
+  {
+   "id": "SU42",
+   "published": "2011-02-17",
+   "filed": "accounts published with the release of 2011-02-17, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2010",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2010 income statement, cash flow, shares"
+  },
+  {
+   "id": "SU24",
+   "published": "2009-03-18",
+   "filed": "filed with the AMF 2009-03-17, announced 2009-03-18, no hour given, so used from the next trading day",
+   "title": "Schneider Electric rapport annuel 2008, document de référence",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "accounts of 2007-2008, dividend, share prices"
+  },
+  {
+   "id": "SU16",
+   "published": "2008-03-18",
+   "filed": "filed with the AMF 2008-03-17, no hour given, so used from the next trading day",
+   "title": "Schneider Electric rapport annuel 2007, document de référence",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "accounts of 2006-2007, dividend, share prices"
+  },
+  {
+   "id": "SU8",
+   "published": "2007-03-27",
+   "filed": "filed with the AMF 2007-03-26, no hour given, so used from the next trading day",
+   "title": "Schneider Electric rapport annuel 2006, document de référence (AMF D.07-223)",
+   "url": "https://www.se.com/",
+   "supports": "accounts of 2004-2006, dividend, share prices"
+  },
+  {
+   "id": "SU5",
+   "published": "2004-03-25",
+   "filed": "document of 2004-03-24, no hour given, so used from the next trading day",
+   "title": "Schneider Electric document de référence 2003",
+   "url": "https://www.bnains.org/",
+   "supports": "accounts of 2003 and the years before"
+  },
+  {
+   "id": "SU3",
+   "published": "2002-04-11",
+   "filed": "document of 2002-04-10, no hour given, so used from the next trading day",
+   "title": "Schneider Electric document de référence 2001",
+   "url": "https://www.bnains.org/",
+   "supports": "accounts of 2001 and the years before"
+  },
+  {
+   "id": "SU41",
+   "published": "2011-02-17",
+   "filed": "release of 2011-02-17, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2010 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2010 results, Q4 2010 sales, dividend, 2011 objectives"
+  },
+  {
+   "id": "SU44",
+   "published": "2011-04-20",
+   "filed": "release of 2011-04-20, no hour given, so used from the next trading day",
+   "title": "Schneider Electric first-quarter 2011 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2011 sales, 2011 objectives"
+  },
+  {
+   "id": "SU46",
+   "published": "2011-07-29",
+   "filed": "released 2011-07-29 before 09:55 Paris time, public by that day's Paris close",
+   "title": "Schneider Electric first-half 2011 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2011 results, Q2 2011 sales, 2011 objectives"
+  },
+  {
+   "id": "SU47",
+   "published": "2011-07-29",
+   "filed": "published with the release of 2011-07-29, public by that day's Paris close",
+   "title": "Schneider Electric half-year financial report to 30 June 2011",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2011 accounts, share split"
+  },
+  {
+   "id": "SU49",
+   "published": "2011-10-20",
+   "filed": "release of 2011-10-20, no hour given, so used from the next trading day",
+   "title": "Schneider Electric third-quarter 2011 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2011 sales, 2011 objectives"
+  },
+  {
+   "id": "SU32",
+   "published": "2010-02-18",
+   "filed": "release of 2010-02-18, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2009 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2009 results, Q4 2009 sales, dividend, 2010 objectives"
+  },
+  {
+   "id": "SU36",
+   "published": "2010-05-28",
+   "filed": "release of 2010-05-28, no hour given, so used from the next trading day",
+   "title": "Schneider Electric release on the dividend paid in shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "new shares, 1.7% of the capital"
+  },
+  {
+   "id": "SU48",
+   "published": "2011-08-31",
+   "filed": "release dated 2011-08-30, after 17:00 New York time, so dated 2011-08-31",
+   "title": "Schneider Electric release on its completed offer for Telvent",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "control of Telvent"
+  },
+  {
+   "id": "W0",
+   "published": "2012-01-13",
+   "title": "Yahoo Finance daily prices, SU.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SU.PA/history",
+   "supports": "close €45.58 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

@@ -4,6 +4,7 @@ the range, and require that no model dated before the fact's publication changes
 does (a fact that changes nothing is 'inert').
 
     python3 retro/generators/su/controls_su.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2009-07-01 --end 2013-12-31
 
 Each print's EBITA is raised EUR 100M (its margins re-derived) and its organic growth lowered 5 points (its reported growth where it states none);
 each annual results print's full-year EPS and each vintage's last-year EPS is raised 0.01; each objective's words are replaced and its
@@ -97,6 +98,9 @@ for i, d in enumerate(facts0["dividends"]):
 for i, t in enumerate(facts0.get("theme_reads", [])):
     if inside(t):
         cs.append((f"{t['theme']} reading of {t['published']}, text replaced", t["published"], lambda f, i=i: f["theme_reads"][i].update(text="CONTROL")))
+for i, x in enumerate(facts0["splits"]):
+    if inside(x):
+        cs.append((f"split effective {x['effective']}, label replaced", x["effective"], lambda f, i=i: f["splits"][i].update(label="CONTROL")))
 for i, n in enumerate(facts0["company_names"]):
     if inside(n):
         cs.append((f"company name of {n['published']}", n["published"], lambda f, i=i: f["company_names"][i].update(name="CONTROL")))

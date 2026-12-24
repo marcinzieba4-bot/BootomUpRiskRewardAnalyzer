@@ -17,8 +17,12 @@ The method r2 inputs map as follows (retro/README.md, "SU"):
   - guided margin step: the EBITA margin objective, where it is a figure, against the last full year's margin on the basis the objective names,
   - a print is a quarter's sales, or a results release; each carries the latest results on hand at its day, a half or a year,
   - prices are as traded: Yahoo's later split is undone, and so is the March 2007 rights issue its series holds without listing it.
+Added for 2010-2013 (retro/README.md, "SU 2010-2013"): 2009 as the half-year report of July 2010 restates it is a vintage of its own; the
+two-for-one split of 2011-09-02 (`splits`; on_basis) puts per-share figures and share counts on each date's basis; 2012 is the company's EPS
+without its goodwill write-down; a dated note leaves once two later annual reports are out; CLOUD is read on the annual report in force.
 
   python3 retro/build_su.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_su.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SU/20*/ --no-index
 """
 import argparse
@@ -53,7 +57,7 @@ GUIDE_OPTIONAL = {"org_pct",          # the year's organic sales objective in nu
                   "english"}          # the company's own English text: its words need no translation
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
-NOTE_KINDS = ("apc", "impairment", "scrip", "areva")
+NOTE_KINDS = ("apc", "impairment", "scrip", "areva", "telvent", "invensys")
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the register's file names carry later deposit dates: never printed
 # what a results release's full year replaces in the vintage until the next document de référence
 ACTUAL_KEYS = ("prev_fy_op_margin", "prev_fy_op_margin_note", "profit_name", "prev_fy_net_margin", "prev_fy_sales_growth", "prev_fy_op_growth", "prev_fy_eps_growth", "tax_rate",
@@ -111,13 +115,50 @@ def check_print(p):
     assert abs(p["sales_pct"] - (r["rev_m"] / r["rev_prior_m"] - 1) * 100) < 0.11, (p["quarter"], "reported sales growth as stated, on unrounded figures")
 
 
+def on_basis(facts, as_of):
+    """The fact sheet with every per-share fact on the AS_OF share basis (the NVDA, GOOG and NFLX helper): a split effective on or before AS_OF
+    divides per-share figures published before it by its ratio and multiplies share counts by it. A figure's basis is the date of the document it
+    comes from ('eps_sources' and 'shares_sources' of a vintage, else the vintage's own date). Without such a split nothing changes."""
+    splits = [s for s in facts["splits"] if s["effective"] <= as_of]
+    if not splits:
+        return facts, []
+    k = lambda basis: math.prod(s["ratio"] for s in splits if basis < s["effective"])
+    pub = lambda v, src, y: facts["sources"][v[src][y]]["published"] if y in v.get(src, {}) else v["published"]
+    for v in facts["history_vintages"]:
+        notes = []
+        for s in splits:
+            ys = [y for y in sorted(v["eps_normalized"], key=int) if pub(v, "eps_sources", y) < s["effective"]]
+            if ys:
+                notes.append(f"per share ÷{s['ratio']:g} for the {s['label']} split effective {s['effective']} ({s['source']}) on FY{ys[0][2:]}-FY{ys[-1][2:]}, as first published")
+        v["eps_normalized"] = {y: x / k(pub(v, "eps_sources", y)) for y, x in v["eps_normalized"].items()}
+        v["shares_m"] = {y: x * k(pub(v, "shares_sources", y)) for y, x in v["shares_m"].items()}
+        v["normalization"] = "; ".join([v["normalization"], *notes])
+        if k(v["published"]) != 1:
+            v["dividend_annual"], v["dividend_note"] = v["dividend_annual"] / k(v["published"]), v["dividend_note"] + f", ÷{k(v['published']):g} for the split"
+    for p in facts["prints"]:
+        r = k(p["published"])
+        if r != 1:
+            p["eps"], p["eps_prior"] = p["eps"] / r, p["eps_prior"] / r
+            a = p.get("fy_actual")
+            if a:
+                a["eps_normalized"], a["shares_m"] = a["eps_normalized"] / r, a["shares_m"] * r if a["shares_m"] else None
+                a["normalization_note"] += f" (÷{r:g} for the split)"
+    for d in facts["dividends"]:
+        r = k(d["published"])
+        if r != 1:
+            d["annual"], d["note"] = d["annual"] / r, d["note"] + f", ÷{r:g} for the split"
+    return facts, [s["source"] for s in splits]
+
+
 def check_price_basis(facts, px, as_of):
     """The prices must be as traded: the yearly high, low and last price the document de référence prints."""
     pb = facts["price_basis"]
     for y, x in pb["years"].items():
         if facts["sources"][x["source"]]["published"] <= as_of:
             dd = sorted(d for d in px if d[:4] == y)
-            have = [max(px[d][0] for d in dd), min(px[d][1] for d in dd), px[dd[-1]][2]]
+            day = facts["sources"][x["source"]]["published"]      # a report printed before a split now effective has the prices of its own day
+            k = math.prod(s["ratio"] for s in facts["splits"] if day < s["effective"] <= as_of)
+            have = [v * k for v in (max(px[d][0] for d in dd), min(px[d][1] for d in dd), px[dd[-1]][2])]
             # None: a figure the document prints on another basis (the low of January 2007, before the rights issue)
             assert all(b is None or abs(a - b) < 0.0151 for a, b in zip(have, x["high_low_close"])), (y, "the SU.PA prices are not as traded", have, x)
 
@@ -139,7 +180,11 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
-    for k in ("events", "splits", "distributions", "company_names"):
+    assert all(factors.get(s["effective"]) == s["ratio"] for s in facts["splits"] if s["effective"] <= as_of), "a split must match the price data"
+    unencoded = [d for d in factors if d <= as_of and d not in {s["effective"] for s in facts["splits"]}]
+    assert not unencoded, (as_of, "a factor of the price data on or before AS_OF needs its record", unencoded)
+    facts, split_ids = on_basis(facts, as_of)
+    for k in ("events", "distributions", "company_names"):
         if [x for x in facts[k] if x["published"] <= as_of]:
             sys.exit(f"{as_of}: the SU builder has no encoding for {k} yet; decide one first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
@@ -232,7 +277,12 @@ def build(as_of, facts, raw, spx, engine, out):
         assert set(n) == NOTE_KEYS and n["kind"] in NOTE_KINDS, (n, "a note with no encoding yet")
         if n["published"] <= as_of:
             kinds[n["kind"]] = n
-    notes = [kinds[k] for k in NOTE_KINDS if k in kinds]
+    # a note leaves once two later annual reports are out (by fiscal year: the restated 2009 is no report of its own)
+    annual = {}
+    for v in vintages:
+        annual.setdefault(v["fy_label"], v["published"])
+    since = sorted(annual.values())[-3] if len(annual) > 2 else ""
+    notes = [kinds[k] for k in NOTE_KINDS if k in kinds and kinds[k]["published"] >= since]
 
     # ── dividend: the latest annual dividend proposed, from the latest document that states one ──
     divs = [(d["published"], d["annual"], d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
@@ -273,9 +323,18 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("Construction, factories and distributors' stocks drive the decline;\n  the bear needs emerging countries and services to stop covering it.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    assert all(k == "OFFSHORE" for _, k, _ in live), (as_of, "read the live themes on the company's own documents first", live)
+    # CLOUD (live 2012-10-30) is read on the words of the document de référence in force: the reading of the vintage's date
+    reads = {t["theme"]: t for t in facts.get("theme_reads", []) if t["published"] == h["published"]}
+    assert all(k == "OFFSHORE" or (k == "CLOUD" and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
+        as_of, "read the live themes on the company's own documents first", live)
+    scoped = "no disruption theme in the registry is live for an electrical-equipment company on this date (OFFSHORE is scoped to IT services)"
+    read_ids = []
+    if any(k == "CLOUD" for _, k, _ in live):
+        scoped = ("no disruption theme live on this date applies to an electrical-equipment company: OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, "
+                  f"storage and databases; {reads['CLOUD']['text']}")
+        read_ids = [reads["CLOUD"]["source"]]
     why = (h["business_line"] + ", sold worldwide to builders, industry, utilities and data centres; " + h["why"]
-           + "; no disruption theme in the registry is live for an electrical-equipment company on this date (OFFSHORE is scoped to IT services), so the watch list is empty")
+           + f"; {scoped}, so the watch list is empty")
     cat3 = f"(3) The {fy_now} objective: {ga['translation']} ({ga['doc']})" if ga else f"(3) The {fy_now} objective — none given yet"
     cat4 = f"(4) EPS — €{latest['eps']:.2f} in {latest['period']} ({latest['eps_pct']:+.1f}%): what margin, interest, tax and new shares leave"
 
@@ -290,7 +349,7 @@ def build(as_of, facts, raw, spx, engine, out):
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [x for p in prints for x in (p["source"], *p["also"])] + [x for g in guides for x in (g["source"], g.get("margin_base_source")) if x]
-           + ([dividend_src] if dividend_src else []) + [n["source"] for n in notes])
+           + ([dividend_src] if dividend_src else []) + [n["source"] for n in notes] + split_ids + read_ids)
     sources = [dict(id=i, **{k: facts["sources"][i][k] for k in SOURCE_KEYS}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, SU.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/SU.PA/history",
