@@ -13,6 +13,9 @@ fiscal-year GAAP EPS range by $0.10, operating margin row by 1 point, revenue ra
 cloud words; a range whose growth the document states takes +5 points instead.
 
     python3 retro/generators/intu/controls_intu.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31 --built --part 1/4
+    python3 retro/generators/intu/controls_intu.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31 --built --part 1/4
+
+From 2014 also each vintage's words on the stores that sell its packaged software (ECOMMERCE, live from 2015-01-01).
 """
 import argparse
 import contextlib
@@ -90,6 +93,9 @@ for i, v in enumerate(facts0["history_vintages"]):
                                         f["history_vintages"][i]["revenue_usd_b"].update({y: f["history_vintages"][i]["revenue_usd_b"][y] + 0.5}))))
     if inside(v) and v.get("cloud_quote"):
         cs.append((f"{v['fy_label']} vintage, its cloud words", v["published"], lambda f, i=i: f["history_vintages"][i].update(cloud_quote="CONTROL")))
+    if inside(v) and v.get("theme_words"):
+        cs.append((f"{v['fy_label']} vintage, its words on the stores that sell its software", v["published"],
+                   lambda f, i=i: f["history_vintages"][i].update(theme_words={"ECOMMERCE": "CONTROL"})))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of ${d['quarterly']:.2f} announced {d['published']}, +$0.05", d["published"],

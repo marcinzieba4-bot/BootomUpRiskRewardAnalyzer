@@ -35,6 +35,13 @@ before any INTU model was built or scored):
   - an 8-K between two releases that revises a range is a guide from its own publication; a field it does not state keeps the last one;
   - CLOUD, live from 2012-10-30, is scoped to on-premise hardware, storage, legacy databases and data-center outsourcing: not Intuit's
     business. The "why" says so with the company's own cloud words, and the watch list stays empty (the CRM and ADBE reading).
+2014-2017 (decided before any date of the range was built; retro/README.md, "INTU 2014-2017"):
+  - the FY2015 10-K restates its five years without Demandforce, QuickBase and Quicken, held for sale; the August 2015 guide leaves them out
+    and gives its own growth rates, used until that 10-K prints the year-ago quarter ('yoy_stated', 'prior_updates');
+  - a fiscal-year GAAP range stays as published when it holds a goodwill impairment (May 2015), a gain on businesses sold (to August 2014 and
+    from May 2016) or a new accounting standard's tax benefit (from November 2016): the guide's 'note' names the item;
+  - ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) are out of scope: Intuit owns no stores, TV networks or
+    reserves. The "why" says so, with the 10-K's own words on the stores that sell its packaged software ('theme_words').
 The kind is DURABLE. OFFSHORE is scoped to IT services. The builder refuses any other live theme and every event until an encoding is
 decided; it also refuses a change of company name and a distribution, none of which occurs.
 
@@ -48,6 +55,7 @@ Usage
   python3 retro/build_intu.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_intu.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_intu.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_intu.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/INTU/<AS_OF>
 """
 import argparse
@@ -362,16 +370,26 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  deferred revenue and the operating margin.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, live, "a theme with no encoding is live: decide its encoding first")
+    assert [k for _, k in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
+                                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
+                                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), (as_of, live, "a theme with no encoding is live: decide its encoding first")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a software company on this date (OFFSHORE, the one theme live, is "
            f"scoped to IT services; Intuit sells software and buys such services: '{h['offshore_quote']}'), so the watch list is empty and these "
            "words stay here (the PEP obesity rule)")
-    if len(live) == 2:      # CLOUD live (2012-10-30): out of scope, the company's own cloud words quoted (text only)
+    others = ""             # the themes live after CLOUD: out of scope (text only)
+    if len(live) > 2:
+        assert h.get("theme_words"), (as_of, "ECOMMERCE is live: the vintage needs the 10-K's own words")
+        others = (f"; ECOMMERCE covers physical retail, malls, grocery and distribution, while Intuit sells software, its packaged part also through "
+                  f"stores ('{h['theme_words']['ECOMMERCE']}', the {h['published_note']})")
+        if len(live) > 3:
+            others += ("; STREAMING covers linear TV networks and pay-TV bundles" + (" and ENERGY_TRANSITION oil, gas and coal reserves and refining" if len(live) > 4 else "")
+                       + f": Intuit owns none, and the {h['published_note']} has no words on them")
+    if len(live) >= 2:      # CLOUD live (2012-10-30): out of scope, the company's own cloud words quoted (text only)
         assert h.get("cloud_quote"), (as_of, "CLOUD is live: the vintage needs the company's own cloud words")
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is scoped to Intuit's business on this date: OFFSHORE covers IT services (Intuit "
                f"sells software and buys such services: '{h['offshore_quote']}'), and CLOUD covers on-premise hardware, storage, legacy databases and "
                f"data-center outsourcing, while the company's own cloud words are about how it delivers and grows ('{h['cloud_quote']}', {h['cloud_doc']})"
-               + (f" and about rivals in its markets ('{h['cloud_rival_quote']}', the same 10-K)" if h["cloud_rival_quote"] else "")
+               + (f" and about rivals in its markets ('{h['cloud_rival_quote']}', the same 10-K)" if h["cloud_rival_quote"] else "") + others
                + "; so the watch list is empty and these words stay here (the CRM and ADBE reading)")
     cat4 = (f"(4) Operating expenses — support, selling and marketing, R&D and G&A {latest['opex_pct']:+.1f}% against revenue "
             f"{latest['sales_pct']:+.1f}% in {latest['quarter']} ({latest['opex_gap_pp']:+.1f}pp)")

@@ -1,4 +1,4 @@
-# INTU retrospective, 2008-2013: findings (HINDSIGHT)
+# INTU retrospective, 2008-2017: findings (HINDSIGHT)
 
 Everything below is computed from `outcome.json` (market data after each date). These are hypotheses for the live model, never inputs: no rule,
 parameter or encoding of the INTU series (or any other ticker's) changes because of them (retro/README.md, "The one rule", point 3). The outcomes
@@ -101,3 +101,68 @@ Rank correlation with the two-year return (against SPY in brackets): Ratio B -0.
 
 Four years of weekly dates hold about two or three independent two-year windows of one stock. The November 2013 miss is one episode, not ten. The FY2002 exclusion alone decides 21 of the 32 dates that are not CHEAP
 (README, "INTU 2010-2013"), so the RICH and FAIR results rest partly on one early judgement call. None of the above is a rule.
+
+# 2014-2017
+
+Computed after every model of the range was built, checked, committed and firewall-tested. The same warning holds: labels, never inputs.
+
+## The numbers
+
+208 weekly dates, 2014-01-10 to 2017-12-29 (`findings_tables.py --from 2014-01-01 --to 2017-12-31 --groups`); returns include dividends.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RICH | 208 | +26.4 | +12.1 | +67.4 | +31.9 | +116.8 | +81.6 | +42.0 | -21.0 | 0/208 |
+| 2014 H1 | 25 | +28.1 | +15.9 | +34.2 | +22.2 | +66.6 | +32.2 | +26.7 | -26.1 | 0/25 |
+| 2014 H2 | 26 | +9.9 | +6.7 | +32.4 | +18.0 | +72.1 | +39.5 | +19.9 | -26.1 | 0/26 |
+| 2015 H1 | 26 | +3.2 | +4.4 | +30.8 | +13.8 | +88.2 | +49.4 | +13.4 | -26.1 | 0/26 |
+| 2015 H2 | 27 | +16.7 | +8.2 | +58.2 | +28.2 | +114.9 | +78.9 | +34.5 | -12.7 | 0/27 |
+| 2016 H1 | 25 | +26.1 | +6.1 | +80.0 | +37.8 | +149.4 | +101.1 | +46.7 | -10.4 | 0/25 |
+| 2016 H2 | 27 | +33.8 | +14.1 | +91.3 | +59.9 | +146.1 | +101.1 | +64.7 | -10.4 | 0/27 |
+| 2017 H1 | 26 | +44.8 | +29.9 | +97.8 | +73.4 | +118.5 | +90.8 | +68.8 | -21.0 | 0/26 |
+| 2017 H2 | 26 | +51.4 | +36.4 | +87.5 | +65.2 | +130.9 | +88.6 | +67.8 | -21.0 | 0/26 |
+| all | 208 | +26.4 | +12.1 | +67.4 | +31.9 | +116.8 | +81.6 | +42.0 | -21.0 | 0/208 |
+
+2-year scenario landing by class: RICH BASE 1, RICH BULL 36, RICH XBULL 171
+
+| grouping | range | 2y total % | 2y vs SPY | dates ahead of SPY at 2y |
+|---|---|---|---|---|
+| adj gap, highest third (69 dates) | -1.20 to -0.43 | +73.7 | +42.4 | 69/69 |
+| adj gap, middle third (70 dates) | -1.66 to -1.20 | +84.2 | +55.1 | 70/70 |
+| adj gap, lowest third (69 dates) | -2.63 to -1.67 | +32.0 | +16.5 | 69/69 |
+| premium over the EPP floor, %, highest third (69 dates) | 86.60 to 499.80 | +33.4 | +16.7 | 69/69 |
+| premium over the EPP floor, %, middle third (70 dates) | 59.50 to 86.40 | +80.0 | +48.2 | 70/70 |
+| premium over the EPP floor, %, lowest third (69 dates) | 26.00 to 59.10 | +72.4 | +50.5 | 69/69 |
+
+Rank correlation with the two-year return (against SPY in brackets): Ratio B -0.18 (-0.27), premium over the EPP floor -0.38 (-0.42), adj gap +0.46 (+0.48), price alone +0.67 (+0.69).
+
+| guide in force | dates | tiers | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY |
+|---|---|---|---|---|---|---|
+| FY2014's ranges, 2014-01-10 to 2014-08-15 | 32 | mixed | +29.5 | +18.6 | +37.7 | +23.4 |
+| FY2015's lowered range, 2014-08-22 to 2015-05-15 | 39 | AVOID | +6.0 | +5.3 | +28.4 | +15.1 |
+| its range with the goodwill charge, 2015-05-22 to 2015-08-14 | 13 | AVOID | +6.1 | +1.5 | +33.4 | +11.9 |
+| FY2016's, 2015-08-21 to 2016-05-20 | 40 | AVOID | +23.9 | +7.5 | +69.6 | +31.2 |
+| FY2016's with the gain on sales, 2016-05-26 to 2016-08-19 | 13 | AVOID | +23.4 | +8.5 | +90.9 | +56.9 |
+| FY2017's, 2016-08-25 to 2017-08-18 | 52 | AVOID | +43.2 | +20.5 | +99.3 | +70.2 |
+| FY2018's, 2017-08-24 to 2017-12-29 | 19 | AVOID | +43.8 | +32.7 | +73.7 | +50.0 |
+
+## What the series suggests (hypotheses)
+
+- **RICH was wrong on every date.** All 208 dates beat SPY over two years (median +67.4%, +31.9 points; the weakest date +19.8%), and none met the class's expectation. AVOID, 182 dates, returned
+  +71.4%, more than the 26 dates with a milder tier (medians +34.7% to +36.4%).
+- **The method's scenarios were far too low, not slightly.** 171 of 208 dates landed on XBULL two years later, 36 on BULL, 1 on BASE and none on BEAR.
+- **The robustness block did not warn.** All seven variants agreed with the main case on 170 dates. They move one input at a time around the same GAAP earnings and the same ten-year multiple, so they cannot show that both
+  have stopped describing the stock.
+- **One likely cause: earnings lowered by a change in revenue timing.** The company published the cause (deferred desktop revenue) and an adjusted revenue range on 2014-08-21, and deferred revenue then grew 59.5% while revenue
+  fell 8.1% (Q3 FY15). The method read the lower EPS as a higher price. This cannot be the whole story: 32 dates before it were RICH too and also beat SPY by 23.4 points, and RICH stayed wrong
+  after EPS had passed its old level.
+- **The other cause: a multiple measured only against its own past.** The P/E rose from about 23x to 30-41x and stayed there. A percentile rule calls such a stock RICH for as long as the old decade is in the window.
+- **Within the range the order held, weakly.** The adj gap ranked the two-year return at +0.46, the premium over the EPP floor at -0.38: the least overvalued dates did better. Price alone ranked +0.67, with the sign
+  reversed from 2008-2009 (-0.65): later and dearer entries did better, which is a trend, not a valuation signal.
+- **The May 2015 range with the goodwill charge** (P/E 114-120x) had the weakest first year against SPY (+1.5 points), but its class would have been RICH without the charge too.
+
+## Not concluded
+
+Four years of weekly dates hold about two or three independent two-year windows of one stock in one long rise, so "0 of 208" is close to two or three misses, not 208. Together with 2008-2009 (CHEAP, 105 of 105 right) the
+series shows a class that rarely changes on a stock that mostly rose. An adjustment for revenue-timing changes, or a shorter window (which would move 113 classes here), is a question for other tickers and a new method
+version, not a correction to this archive. None of the above is a rule.

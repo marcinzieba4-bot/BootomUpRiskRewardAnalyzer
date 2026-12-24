@@ -6041,4 +6041,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2013); a guide's year-ago quarter leaves out the business sold (10-K quarterly data, a difference of two printed totals, or the release's own rates until a 10-K prints it).
   Three 8-Ks between releases are guides (February, April and August 2013). Dividend from 2011-08-19; ten-year history from FY2012; CLOUD read as out of scope. CHEAP 177,
   RICH 25, FAIR 7. FY2002's exclusion moves 21 classes here (none in 2008-2009). Details and notes for 2014-2017: README, "INTU 2010-2013".
+  **2014-2017** (208 dates, none refused; `gen_intu_2014.py`): the same rules. The FY2015 10-K recasts FY2011-FY2014 without Demandforce, QuickBase and Quicken; FY2015 ($1.45, lowered by ratable
+  desktop revenue) is kept, so BEAR is about -51% a year from 2015-08-21. Ranges with a goodwill charge (May 2015, $0.88-0.90), gains on sales or ASU 2016-09 in them are used as published. Two 8-Ks between
+  releases are guides (2014-02-12, 2017-02-08). ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope. RICH on all 208 dates, AVOID on 182. A three-year P/E window would move 113.
+  Details and notes for 2018-2021: README, "INTU 2014-2017".
 <!-- INTU notes end -->

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  INTU  ·  Intuit Inc.  ·  $156.44  ·  RETROSPECTIVE as of 2017-12-01
+  Signal: ✕ AVOID   Ratio B: 6.15x   Adj gap: -0.61  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2017-12-01; latest print Q1 FY18 (November 20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Small Business                $  2.85  $ 2.85  $ 3.23    +0.00    +0.38
+    +13.3% revenue in FY17
+  Consumer Tax                  $  2.36  $ 2.36  $ 2.66    +0.00    +0.30
+    +8.6% revenue in FY17
+  ProConnect                    $  0.48  $ 0.48  $ 0.54    +0.00    +0.06
+    +2.1% revenue in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  5.69  $ 5.69  $ 6.43    +0.00    +0.74
+  FY2018E = FY17 $5.177B × (1 + 9.9%: FY18 revenue guide ($5,640-5,740M, Q1 FY18 release)); split pro rata to FY17 segment revenue (FY2017 10-K)
+  Q1 FY18 (November 20): revenue $0.886B +13.9% YoY (+5.2% QoQ); deferred revenue $0.799B +8.1%; support + S&M + R&D + G&A +13.9%;
+  gross margin 77.88% (+140.0bp); operating margin -6.43% (+140.7bp); EPS $(0.07) vs $(0.12)
+  Revenue: revenue $886.0M vs $778.0M a year earlier, $842.0M the quarter before (a seasonal business); deferred revenue $799.0M (2017-10-31) vs $739.0M a year earlier (the balance sheets); GAAP diluted EPS from continuing operations $(0.07) vs $(0.12); diluted shares 256.0M (a loss quarter: the basic count); 'Increased online ecosystem revenue by 35 percent.' (Q1 FY18 release)
+  Q2 FY18 outlook: Q2 FY18 revenue $1,160-1,180M ('Three Months Ending January 31, 2018: Revenue | 1,160 | 1,180') against Q2 FY17's $1,016.0M (IN67): +14.2% to +16.1% YoY (the release: 'Revenue of $1.160 billion to $1.180 billion, growth of 14 to 16 percent.'); display only: 'Three Months Ending January 31, 2018: Diluted earnings per share | 0.08 | 0.11'; FY18 guide (Q4 FY17 release, Q1 FY18 release): GAAP diluted EPS $4.00-4.10 ('Twelve Months Ending July 31, 2018: Diluted earnings per share | 4.00 | 4.10', Q1 FY18 release); non-GAAP 4.90 to 5.00, display only ('Reflects the estimated adjustments in item [c], income taxes related to these adjustments, and other income tax effects related to the use of the long-term non-GAAP tax rate.'); revenue $5,640-5,740M ('Twelve Months Ending July 31, 2018: Revenue | 5,640 | 5,740', Q1 FY18 release; the segment bridge only); GAAP operating income $1,485-1,535M (dollars, display only, Q1 FY18 release); no FY18 operating margin row, so no guided step (none is derived from two dollar ranges)
+
+  FY2018E EPS check:  $5.690B × 26.4% pre-tax × (1−29.0%) ÷ 0.256B  =  $4.17  (FY2018E EPS, guide midpoint ($4.00-4.10, Q1 FY18 release))
+  FY2020E BEAR check: $5.690B × 26.4% ÷ 0.241B  =  $4.42  (scenario $0.99)
+  FY2020E BULL check: $6.430B × 26.8% ÷ 0.241B  =  $5.08  (scenario $5.65)
+  Every 1pp of pre-tax margin ≈ $0.158 EPS ≈ $3.80/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -18.0%    ≥-1.0%    ≥16.0%    ≥36.0%    +13.9%  ◦ BASE  ██░░
+  Deferred revenue growth                -9.0%     ≥5.0%    ≥19.0%   ≥158.0%     +8.1%  ◦ BASE  ██░░
+  Gross margin change                 -840.0bp  ≥-380.0bp   ≥70.0bp  ≥300.0bp  +140.0bp  ▲ BULL  ███░
+  Opex growth less revenue             +11.0pp    ≤5.0pp   ≤-1.0pp  ≤-16.0pp    +0.0pp  ◦ BASE  ██░░
+  Operating margin change             -1540.0bp  ≥-740.0bp   ≥60.0bp  ≥1690.0bp  +140.7bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   2.91 / 4.00  (back-solved from $156.44 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.30  →  Gap -0.61  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 revenue +10.3%, gross margin 84.4%; Q1 deferred revenue +8.1% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 38.6x FY18E vs a 24.1x 10-yr median (90th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q2 FY18 revenue guide (Q1 FY18 release) +14.2-16.1% vs a 7.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and investments $0.777B (Q1 FY18), long-term debt $425.0M and short-term debt $450.0M, long-term investments $31.0M apart, FY17 free cash flow $1.369B (operating cash flow $1,599.0M less purchases of property and equipment $102.0M and internal use software $128.0M), dividend $1.56 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +13.9%    -18.0%  -31.9%  Tax units or small-business software …
+  Deferred revenue growth                +8.1%     -9.0%  -17.1%  Subscriptions and support plans stop …
+  Gross margin change                 +140.0bp  -840.0bp  -980.0bp  Services and amortization outgrow sof…
+  Opex growth less revenue              +0.0pp   +11.0pp  +11.0pp  Support, marketing, R&D and G&A outgr…
+  Operating margin change             +140.7bp  -1540.0bp  -1680.7bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$55.65  (model)  /  $17.03 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: revenue went from +11.7% (Q4 FY17) to +13.9% YoY (Q1 FY18), +5.2% on the quarter before (seasonal);
+  the bear case needs deferred revenue (+8.1% YoY now) and the operating
+  margin (+140.7bp now) giving way. A slowdown shows up in the next quarter's revenue guide first, then in
+  deferred revenue and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.05  (FY2018E EPS, guide midpoint ($4.00-4.10, Q1 FY18 release))
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2007 21.6x, 2008 13.6x, 2009 14.3x, 2010 16.4x, 2011 16.6x, 2012 21.7x, 2013 21.4x, 2014 23.7x, 2015 26.3x, 2016 28.3x, 2017 30.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $85.05/share
+  Current $156.44 vs Updated EPP $85.05:  +84%  ⚠ far above floor — large drawdown room
+  Bear $17.03 vs Updated EPP $85.05:  -80%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -1.0      -14.9   BASE floor (vs +14 now)
+  Deferred revenue growth                        5.0       -3.1   BASE floor (vs +8 now)
+  Gross margin change                         -380.0     -520.0   BASE floor (vs +140 now)
+  Opex growth less revenue                       5.0       +5.0   BASE floor (vs +0 now)
+  Operating margin change                     -740.0     -880.7   BASE floor (vs +141 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.05 × (1+16.1%)² = $5.46
+  At 24x P/E (conservative):  $131.01/share
+  + Cumul. dividends (2yr):  +$3.21/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $131.01  (▼25.43 from $156.44)
+  Conservative total return:  -14% over 2yr  = -7%/yr
+
+  16.1% EPS growth is what is left once the premium multiple (38.6x)
+  mean-reverts to 24x. Breakeven at 24x needs FY2020E EPS of $6.38,
+  i.e. 25.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $111.48  –  $158.90  (at 95th pct of range)
+  Annual dividend:      $1.56/share  (yield 1.0%)
+  Realized vol:         18% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.89
+  1-sigma range (1yr):  $128.91  –  $183.97  ($156.44 ± 18%)
+  2-sigma range (1yr):  $101.37  –  $211.51
+  ────────────────────────────────────────────────────────────
+  Bear $17.03 requires:  ~5.1σ price move  (unusual — requires fundamental break)
+  A seasonal software company, read year on year: the stock is +38% off its December
+  low (52 weeks) while revenue went from +11.7% (Q4 FY17) to +13.9% YoY (Q1 FY18), +5.2% on the quarter before (seasonal).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.99   17.2x  $  17.03    12.9%      4.9%    +8.1pp  EPS -50.7%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct
+  BASE        5.65   24.1x  $ 136.17    45.2%     16.9%   +28.3pp  EPS +18.1%/yr (Q2 FY18 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL        5.65   31.7x  $ 179.11    35.2%     59.2%   -24.0pp  EPS +18.1%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.39   39.0x  $ 405.21     6.6%     19.0%   -12.4pp  EPS +60.2%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $153.74  /  Market EV: $207.02  /  Current: $156.44
+  Conservative EV (2yr, ④): $131.01 + $3.21 divs = $134.23 total value
+  Downside (→ Bear $17.03): 89.1%   Upside (→ Bull $179.11): 14.5%   Ratio B 6.15x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $156.44 the market needs $206.89 in two years —
+  above the BULL case. That is a market composite of 2.91 against a model
+  read of 2.30: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       6.15x     +84%    -0.61  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.12x     +84%    +0.04  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +84%    -0.92  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.95x     +84%    -0.56  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          8.07x     +84%    -0.66  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             6.15x     +84%    -0.31  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 6.15x     +61%    -0.61  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    6.15x     +84%    -0.44  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY18 print (February) — revenue against the Q2 FY18 revenue guide (Q1 FY18 release): +14.2-16.1% YoY
+  (2) Deferred revenue — +8.1% YoY in Q1 FY18: subscriptions, support plans and tax services billed ahead of revenue
+  (3) The FY18 EPS guide — $4.00-4.10 GAAP (Q1 FY18 release)
+  (4) Operating expenses — support, selling and marketing, R&D and G&A +13.9% against revenue +13.9% in Q1 FY18 (+0.0pp)
+  (5) Capital structure at 39x — repurchases $0.84B in FY17 (purchases of treasury stock); cash dividends $0.353B
+  ✕ AVOID  |  EPP floor $85.05  |  ADD below ~$115.74  |  TRIM above $179.11
+════════════════════════════════════════════════════════════════════════
+
