@@ -1,0 +1,17 @@
+# Batch QCOM, TXN, PLTR, MRVL, ASML: state of the coordinating session
+
+Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owzh. Temporary folder: retro/briefs/ leaves the repository before the merge.
+
+- **Base:** the default branch claude/worst-case-valuation-analysis-5owe6 at 1e9843b65c (172 stocks with models, ACN included; 156,026 models). No branch of the repository held
+  work on the five tickers on 2026-12-24 13:20 UTC, and no session on them was listed.
+- **Each finished range:** SCRATCH=<dir> chk.sh T RANGE BASE_REF, read its log, terms.sh T, then step.sh (state row, merge, push). The next range starts from this branch,
+  with LATER_RANGES.md, T's LATER_POINTERS (prepare_batch.py) and the closing notes of the session before.
+- **Ranges:** 2008-2009, 2010-2013, 2014-2017, 2018-2021, 2022-2026. PLTR: one session, 2008-2026 (first usable year 2023).
+- **Final step:** all_years_summary --check for the five, rebuild the index, status lines, remove retro/briefs, merge the default branch if it moved, pull request
+  into claude/worst-case-valuation-analysis-5owe6, merge (the owner asked for the merge on 2026-12-24).
+- **Shared code changed before the batch:** retro_tool.py, UNLISTED_DIVIDENDS: ASML's EUR 9.18 a share of 2012-11-26 (scoring only; SHEL unchanged).
+
+| Ticker | Range | Session | Started (UTC) | State |
+|---|---|---|---|---|
+
+## Decisions given to sessions

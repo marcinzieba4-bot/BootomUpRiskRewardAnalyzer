@@ -6099,3 +6099,18 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Details: README, "INTU 2022-2026".
   *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 375, FAIR 51, RICH 564.
 <!-- INTU notes end -->
+<!-- QCOM notes start -->
+  QCOM (in progress)
+<!-- QCOM notes end -->
+<!-- TXN notes start -->
+  TXN (in progress)
+<!-- TXN notes end -->
+<!-- PLTR notes start -->
+  PLTR (in progress)
+<!-- PLTR notes end -->
+<!-- MRVL notes start -->
+  MRVL (in progress)
+<!-- MRVL notes end -->
+<!-- ASML notes start -->
+  ASML (in progress)
+<!-- ASML notes end -->

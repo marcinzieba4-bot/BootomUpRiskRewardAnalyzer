@@ -218,6 +218,11 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 CSCO         # the CSCO series (Cisco Systems, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2022-01-01 NOW          # the NOW series (ServiceNow, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 INTU         # the INTU series (Intuit Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 QCOM         # the QCOM series (Qualcomm Incorporated) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 TXN          # the TXN series (Texas Instruments Incorporated) in staging/retrospective
+    python3 retro/tools/firewall.py 2026-12-19 PLTR         # the PLTR series (Palantir Technologies Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 MRVL         # the MRVL series (Marvell Technology Group Ltd.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 ASML         # the ASML series (ASML Holding N.V.) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
     python3 retro/tools/firewall.py 2026-12-19 KHC          # KHC 2022-2026: also a planted organic guide, repurchase program and move of the listing
@@ -752,6 +757,11 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "CSCO": "staging/retrospective/CSCO",
           "NOW": "staging/retrospective/NOW",
           "INTU": "staging/retrospective/INTU",
+          "QCOM": "staging/retrospective/QCOM",
+          "TXN": "staging/retrospective/TXN",
+          "PLTR": "staging/retrospective/PLTR",
+          "MRVL": "staging/retrospective/MRVL",
+          "ASML": "staging/retrospective/ASML",
           "DHR": "staging/retrospective/DHR"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
@@ -1539,6 +1549,16 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                       raw=dict(sales_k=1, sales_prior_k=99, sales_prev_q_k=99, gross_profit_k=1, gross_profit_prior_k=1, opex_k=99,
                                opex_prior_k=1, op_income_k=-99, op_income_prior_k=99, deferred_k=1, deferred_prior_k=99)),
          # </INTU plant>
+         # <QCOM plant>
+         # </QCOM plant>
+         # <TXN plant>
+         # </TXN plant>
+         # <PLTR plant>
+         # </PLTR plant>
+         # <MRVL plant>
+         # </MRVL plant>
+         # <ASML plant>
+         # </ASML plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
                      eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, shares_label="PLANTED", cash_b=99.0, debt_note="PLANTED",
@@ -1964,6 +1984,16 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                             eps_adjustments="PLANTED",
                             prior_basis="PLANTED"),   # (INTU 2010-2013) the year-ago quarter's basis
                # </INTU guide plant>
+               # <QCOM guide plant>
+               # </QCOM guide plant>
+               # <TXN guide plant>
+               # </TXN guide plant>
+               # <PLTR guide plant>
+               # </PLTR guide plant>
+               # <MRVL guide plant>
+               # </MRVL guide plant>
+               # <ASML guide plant>
+               # </ASML guide plant>
                "DVN": dict(display="PLANTED", unused="PLANTED"),
                "COP": dict(display="PLANTED", unused="PLANTED", q=None),
                "ETR": dict(eps_lo=0.01, eps_hi=0.02, display="PLANTED", basis="PLANTED"),
@@ -9750,6 +9780,16 @@ try:
         v["revenue_usd_b"] = {**{y: 0.01 for y in v["revenue_usd_b"]}, "2099": 0.01}
         v["diluted_shares_m"] = {**{y: 1.0 for y in v["diluted_shares_m"]}, "2099": 1.0}
     # </INTU firewall block>
+    # <QCOM firewall block>
+    # </QCOM firewall block>
+    # <TXN firewall block>
+    # </TXN firewall block>
+    # <PLTR firewall block>
+    # </PLTR firewall block>
+    # <MRVL firewall block>
+    # </MRVL firewall block>
+    # <ASML firewall block>
+    # </ASML firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
         json.dump(f, fh, indent=1)

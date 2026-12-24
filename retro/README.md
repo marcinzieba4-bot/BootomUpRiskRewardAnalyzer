@@ -113308,6 +113308,36 @@ The hindsight results, with a section across all years, are in `staging/retrospe
 
 <!-- end of INTU -->
 
+## QCOM (Qualcomm Incorporated): the hundred-and-seventy-fifth ticker, in staging
+
+<!-- QCOM section: in progress -->
+
+<!-- end of QCOM -->
+
+## TXN (Texas Instruments Incorporated): the hundred-and-seventy-sixth ticker, in staging
+
+<!-- TXN section: in progress -->
+
+<!-- end of TXN -->
+
+## PLTR (Palantir Technologies Inc.): the hundred-and-seventy-seventh ticker, in staging
+
+<!-- PLTR section: in progress -->
+
+<!-- end of PLTR -->
+
+## MRVL (Marvell Technology Group Ltd., later Marvell Technology, Inc.): the hundred-and-seventy-eighth ticker, in staging
+
+<!-- MRVL section: in progress -->
+
+<!-- end of MRVL -->
+
+## ASML (ASML Holding N.V.): the hundred-and-seventy-ninth ticker, in staging
+
+<!-- ASML section: in progress -->
+
+<!-- end of ASML -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
