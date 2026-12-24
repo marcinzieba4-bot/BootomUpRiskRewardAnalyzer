@@ -8214,6 +8214,26 @@
     "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 22 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
    },
    {
+    "term": "Intuit Websites",
+    "first_seen": "2010-02-19",
+    "note": "an Intuit product, brand or segment name (INTU 2010-2013); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 36 hits, all returned; searched 2026-12-24): the Q2 FY10 release, 0000950123-10-014121 accepted 2010-02-18 16:14 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Health",
+    "first_seen": "2010-09-16",
+    "note": "an Intuit product, brand or segment name (INTU 2010-2013); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 41 hits, all returned; searched 2026-12-24): the FY2010 10-K, 0000950123-10-086635 accepted 2010-09-16 14:33 ET; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks 2011",
+    "first_seen": "2010-11-19",
+    "note": "an Intuit product, brand or segment name (INTU 2010-2013); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 1 hits, all returned; searched 2026-12-24): the Q1 FY11 release, 0000950123-10-107033 accepted 2010-11-18 16:09 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Full Service Payroll",
+    "first_seen": "2011-09-14",
+    "note": "an Intuit product, brand or segment name (INTU 2010-2013); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 46 hits, all returned; searched 2026-12-24): the FY2011 10-K, 0000896878-11-000093 accepted 2011-09-14 14:52 ET; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
     "term": "KEYTRUDA",
     "first_seen": "2014-10-27",
     "approx": true,

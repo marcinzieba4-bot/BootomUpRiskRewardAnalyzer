@@ -24,10 +24,19 @@ before any INTU model was built or scored):
   - guided margin step: the fiscal-year GAAP 'Operating margin' row of the guidance table (the ACN and ADBE rule), from the last full
     year's margin; a table without that row states none, and no margin is derived from two guided dollar ranges (the MSFT rule);
   - the fiscal-year revenue range sets the segment bridge's total only (display);
-  - dividend: none ('Intuit has never paid any cash dividends on its common stock.').
-The kind is DURABLE. No disruption theme in taxonomy_eras.json is live for a software company in 2008-2009 (OFFSHORE, the one theme live,
-is scoped to IT services), so the builder refuses any other live theme and every event until an encoding is decided; it also refuses a
-dividend, a change of company name and a distribution, none of which occurs.
+  - dividend: none to August 2011 ('Intuit has never paid any cash dividends on its common stock.'), then the latest declared quarterly rate
+    ('dividends', from the release that announces it), annualized: the MSFT and WMT rule.
+2010-2013 (decided before any date of the range was built; retro/README.md, "INTU 2010-2013"):
+  - each year's EPS stays the latest filing's (the FY2012 and FY2013 10-Ks restate five years without the businesses sold); from the FY2012
+    10-K the history holds ten fiscal years;
+  - a guide's year-ago quarter leaves out the business its range leaves out: from the 10-Ks' quarterly data, or as the difference of two
+    totals one filing prints; where no filing to date gives it, the document's own growth rates ('yoy_stated') until one does
+    ('prior_updates'), and without those the latest filing's figure as it stands ('prior_basis' says which);
+  - an 8-K between two releases that revises a range is a guide from its own publication; a field it does not state keeps the last one;
+  - CLOUD, live from 2012-10-30, is scoped to on-premise hardware, storage, legacy databases and data-center outsourcing: not Intuit's
+    business. The "why" says so with the company's own cloud words, and the watch list stays empty (the CRM and ADBE reading).
+The kind is DURABLE. OFFSHORE is scoped to IT services. The builder refuses any other live theme and every event until an encoding is
+decided; it also refuses a change of company name and a distribution, none of which occurs.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Intuit released after the close, so a print is dated the next trading day; a Thursday evening release is
@@ -38,6 +47,7 @@ Output goes to staging/retrospective/INTU until the series is added to the archi
 Usage
   python3 retro/build_intu.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_intu.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_intu.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/INTU/<AS_OF>
 """
 import argparse
@@ -46,6 +56,7 @@ import datetime as dt
 import json
 import math
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -64,7 +75,7 @@ SYMBOL = "INTU"
 HISTORY_YEARS = 10
 # the guide fields this builder has an encoding for; any other field needs its encoding decided first
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "level_m", "prior_label", "prior_sales_m", "prior_source",
-              "prior_row", "prior_note", "yoy_pct", "quote", "growth_quote", "display", "note",
+              "prior_row", "prior_note", "prior_basis", "prior_updates", "yoy_stated", "yoy_pct", "quote", "growth_quote", "display", "note",
               "rev_guide_m", "rev_quote",                                # the fiscal-year revenue range (the segment bridge)
               "op_margin_guide_pct", "margin_row",                       # the fiscal-year GAAP operating margin row (a guided step)
               "op_income_guide_m", "op_income_quote",                    # the fiscal-year GAAP operating income range (display)
@@ -137,7 +148,10 @@ def check_guide(g):
     if g.get("level_stated"):     # a dollar range for the next quarter, read against the year-ago quarter
         lv = g["level_m"]
         assert lv[0] <= lv[1], (g["doc"], lv)
-        assert [round((x / g["prior_sales_m"] - 1) * 100 + 0.0, 1) for x in lv] == g["yoy_pct"], (g["doc"], "yoy")
+        if g.get("yoy_stated"):   # the document's own growth rates, whole percents in its sentence
+            assert [float(x) for x in re.findall(r"growth of (\d+) to (\d+) percent", g["yoy_stated"])[0]] == g["yoy_pct"], (g["doc"], "stated yoy")
+        else:
+            assert [round((x / g["prior_sales_m"] - 1) * 100 + 0.0, 1) for x in lv] == g["yoy_pct"], (g["doc"], "yoy")
     if g.get("eps_guide") is not None:
         assert g["eps_guide"][0] <= g["eps_guide"][1], g["doc"]
 
@@ -198,7 +212,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if any(last_enc < d <= as_of for d in yahoo_splits):
         sys.exit(f"{as_of}: the price data has a split the fact sheet does not encode; encode it first")
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
-    for kind in ("events", "distributions", "dividends", "company_names"):
+    for kind in ("events", "distributions", "company_names"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the INTU builder has no encoding for {kind}; decide one first")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:      # a guide public on AS_OF may carry only encoded fields
@@ -209,7 +223,11 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for v in facts["history_vintages"]:
         assert v["fiscal_year"] == "ends on July 31" and "eps_excluded" not in v, "an excluded year inside the history needs its encoding first"
-        assert max(int(y) for y in v["eps_first_excluded"]) + 1 == min(int(y) for y in v["eps_normalized"]), "a gap in the history"
+        if v["published"] > as_of:      # a vintage not yet public is not looked at
+            continue
+        first = min(int(y) for y in v["eps_normalized"])      # the year after the excluded ones, or the first of ten full years
+        assert first == max(int(y) for y in v["eps_first_excluded"]) + 1 or len(v["eps_normalized"]) == HISTORY_YEARS, "a gap in the history"
+        assert len(v["eps_normalized"]) == max(int(y) for y in v["eps_normalized"]) - first + 1, "a gap in the history"
     facts, split_ids = on_basis(facts, as_of)
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -269,11 +287,17 @@ def build(as_of, facts, raw, spx, engine, out):
     if not qg:
         sys.exit(f"{as_of}: no {next_q} revenue range is public; decide the encoding first")
     g = qg[-1]
+    for u in [u for u in g.get("prior_updates", []) if u["published"] <= as_of]:      # a later filing public on AS_OF restates the year-ago quarter
+        g = {k: v for k, v in g.items() if k not in ("yoy_stated", "growth_quote")}
+        g.update({k: u[k] for k in ("prior_sales_m", "prior_row", "prior_basis")}, prior_source=u["source"],
+                 yoy_pct=[round((x / u["prior_sales_m"] - 1) * 100 + 0.0, 1) for x in g["level_m"]])
     fwd = list(g["yoy_pct"])
     fwd_label = f"{next_q} revenue guide ({g['doc']})"
     fwd_short, fwd_period = f"{next_q} guide YoY", next_q
-    q_text = (f"{next_q} revenue ${g['level_m'][0]:,.0f}-{g['level_m'][1]:,.0f}M ('{g['quote']}') against {g['prior_label']}'s "
-              f"${g['prior_sales_m']:,.1f}M ({g['prior_source']}): {_range(fwd)} YoY"
+    q_text = (f"{next_q} revenue ${g['level_m'][0]:,.0f}-{g['level_m'][1]:,.0f}M ('{g['quote']}'), "
+              f"{_range(fwd)} YoY as the document states it ('{g['yoy_stated']}'): {g['prior_basis']}" if g.get("yoy_stated") else
+              f"{next_q} revenue ${g['level_m'][0]:,.0f}-{g['level_m'][1]:,.0f}M ('{g['quote']}') against {g['prior_label']}'s "
+              f"${g['prior_sales_m']:,.1f}M ({g['prior_source']}{'; ' + g['prior_basis'] if g.get('prior_basis') else ''}): {_range(fwd)} YoY"
               + (f" (the release: '{g['growth_quote']}')" if g.get("growth_quote") else "") + f"; display only: '{g['display']}'")
     guide_ids = [g["source"], g["prior_source"]]
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
@@ -298,8 +322,10 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_margin_base = round(sum(gm["op_margin_guide_pct"]) / 2, 4) if gm else h["prev_fy_op_margin"]
     guide_src = [g["source"] for g in fy_guides]
 
-    # ── dividend: none (never paid) ──
-    dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
+    # ── dividend: the latest declared quarterly rate public on AS_OF, annualized, from a release or the vintage (none before August 2011) ──
+    divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
+    divs.append((h["published"], h["dividend_annual"], h["dividend_note"], None))
+    _, dividend, dividend_note, div_src = max(divs, key=lambda x: x[0])
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -336,10 +362,17 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  deferred revenue and the operating margin.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k in live] == ["OFFSHORE"], (as_of, live, "a theme with no encoding is live: decide its encoding first")
+    assert [k for _, k in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, live, "a theme with no encoding is live: decide its encoding first")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a software company on this date (OFFSHORE, the one theme live, is "
            f"scoped to IT services; Intuit sells software and buys such services: '{h['offshore_quote']}'), so the watch list is empty and these "
            "words stay here (the PEP obesity rule)")
+    if len(live) == 2:      # CLOUD live (2012-10-30): out of scope, the company's own cloud words quoted (text only)
+        assert h.get("cloud_quote"), (as_of, "CLOUD is live: the vintage needs the company's own cloud words")
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is scoped to Intuit's business on this date: OFFSHORE covers IT services (Intuit "
+               f"sells software and buys such services: '{h['offshore_quote']}'), and CLOUD covers on-premise hardware, storage, legacy databases and "
+               f"data-center outsourcing, while the company's own cloud words are about how it delivers and grows ('{h['cloud_quote']}', {h['cloud_doc']})"
+               + (f" and about rivals in its markets ('{h['cloud_rival_quote']}', the same 10-K)" if h["cloud_rival_quote"] else "")
+               + "; so the watch list is empty and these words stay here (the CRM and ADBE reading)")
     cat4 = (f"(4) Operating expenses — support, selling and marketing, R&D and G&A {latest['opex_pct']:+.1f}% against revenue "
             f"{latest['sales_pct']:+.1f}% in {latest['quarter']} ({latest['opex_gap_pp']:+.1f}pp)")
 
@@ -351,7 +384,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange = h["company"], h["exchange"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + guide_ids + guide_src + split_ids)
+           + [public[i - 1]["source"]] + guide_ids + guide_src + split_ids + ([div_src] if div_src else []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, INTU and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/INTU/history",
@@ -441,7 +474,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, gross margin {h['prev_fy_gross_margin']:.1f}%; {latest['quarter'].split()[0]} deferred revenue {latest['deferred_pct']:+.1f}% YoY")}
-BALANCE_TEXT    = {R(f"Cash, cash equivalents and investments ${latest['cash_b']:.3f}B ({latest['quarter']}), {latest.get('debt_note', 'no debt')}, {h['fcf_label']} free cash flow ${h['fcf_b']:.3f}B ({h['fcf_note']}), no dividend")}
+BALANCE_TEXT    = {R(f"Cash, cash equivalents and investments ${latest['cash_b']:.3f}B ({latest['quarter']}), {latest.get('debt_note', 'no debt')}, {h['fcf_label']} free cash flow ${h['fcf_b']:.3f}B ({h['fcf_note']}), " + (f"dividend ${dividend:.2f} a year" if dividend else "no dividend"))}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
 THEME_FACTORS   = {R(factors)}
@@ -452,6 +485,10 @@ KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
+    if min(eps_hist) > 2003:      # ten full years: the engine's comment on the short history no longer describes it
+        old = ("Intuit's history starts with\n# FY2003 (the years before it are losses or distorted), long enough to measure every rule.")
+        assert engine.count(old) == 1, "the engine's history comment has changed"
+        engine = engine.replace(old, "The history here holds\n# the ten fiscal years to the latest one, long enough to measure every rule.")
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
@@ -471,7 +508,7 @@ def main():
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
     dates = list(a.dates)
     if a.weekly:
-            dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["prints"])
+        dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["prints"])
     for d in sorted(set(dates)):
         tag, q, stage = build(d, facts, raw, spx, engine, os.path.abspath(a.out))
         print(f"{d}  {tag:<45}  latest print {q:<8}  theme evidence: {stage}")
