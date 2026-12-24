@@ -8530,8 +8530,9 @@ try:
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]},
                  theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")})
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
-        for y, q_ in sorted({(g["fy"], g["next_q"]) for g in f["guides"]}) + [(y0 + 1, "Q1 2099"), (y0 + 2, "Q1 2099")]:
+        for y, q_ in sorted({(g["fy"], g["next_q"]) for g in f["guides"] if not g.get("withdrawn")}) + [(y0 + 1, "Q1 2099"), (y0 + 2, "Q1 2099")]:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT, "next_q": q_})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "withdrawn": True, "quote": "PLANTED"})      # a later withdrawal (DE 2018-2021)
         f["notes"].append({"published": later, "source": last["source"], "topic": "quarter", "text": "PLANTED", "quote": "PLANTED"})
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
         f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "quote": "PLANTED"})

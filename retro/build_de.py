@@ -19,6 +19,11 @@ The method r2 inputs (decided before any DE model was built; retro/README.md, "D
     choice, a local-currency guide), a range at its midpoint; an outlook that states no currency effect is used as published,
   - guided margin step: none (no margin outlook in numbers); the margin signal uses the latest quarter's change,
   - the outlook for the full year's equipment sales sets the segment bridge only, with credit and other revenues held at the last year's level.
+From the Q4 FY2018 release the company gives no outlook for a quarter: BASE takes the full year's, less its currency effect (method r2's fallback). From the
+Q4 FY2019 release it gives equipment sales outlooks by division only; no company figure is stated and none is derived (the MSFT and NFLX segment rule), so BASE
+is the latest quarter's equipment sales growth (the UNP rule), which also sets the bridge. A net income outlook as a range counts at its midpoint; one given with
+and without tax-law charges counts without them (the ACN rule). A withdrawn outlook (2020-03-23) voids the ones before it for its year (the LOW 2020 rule).
+From the Q1 FY2021 release two segments replace agriculture and turf: the farm signal is n/r and scores BASE, and none replaces it (the IBM, BKR and SPGI reading).
 The revenue history and the pretax margin are the consolidated company's, credit included; the outlook, two divisions' sales and the equipment margin
 are the equipment operations'. From the Q3 FY2009 release the farm division is "Agriculture and turf" (two divisions combined), against the
 year-ago quarter as that release combines it. The sheet's 'notes' (costs announced outside an outlook) are display only.
@@ -32,6 +37,7 @@ Usage
   python3 retro/build_de.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_de.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_de.py --weekly 2014-01-06 2017-12-29      # 208 dates, 2014-01-10 .. 2017-12-29
+  python3 retro/build_de.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
   python3 retro/build_de.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DE/20*/ --no-index
 """
@@ -64,13 +70,14 @@ RAW_KEYS = {k + s for k in ("ag", "cf", "ns", "eop", "rev", "pt") for s in ("_m"
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "ag_label", "sales_b", "sales_pct", "ag_pct", "cf_pct",
               "eop_margin", "eop_margin_bp", "pt_margin", "pt_margin_bp", "rev_b", "rev_pct", "eps_q", "eps_q_prior", "eps_printed", "per_share_divided_by",
               "diluted_shares_m", "diluted_shares_printed_m", "items_note", "net_debt_m", "fs_debt_m", "net_debt_date", "capex_note", "buyback_note", "outlook",
-              "next_print", "fy_actual"}
+              "next_print", "fy_actual", "ag_split"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "revenue_usd_b", "diluted_shares_m", "sales_growth", "equipment_sales_b", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
 FYA_OPT = {"eps_source", "eps_note"}               # the company's figure without one-offs, where the slides of the same 8-K print it
 GUIDE_KEYS = {"published", "source", "doc", "fy", "next_q", "q_sales_pct", "q_currency_pp", "q_sales_lc", "fy_sales_pct", "fy_currency_pp", "ni_m", "shares_m",
               "eps", "quotes"}
-GUIDE_OPT = {"q_sales_range", "fy_sales_range", "currency_source", "currency_quote"}      # a range in percent; a currency effect only the slides of the same 8-K state
+GUIDE_OPT = {"q_sales_range", "fy_sales_range", "currency_source", "currency_quote", "ni_range", "ni_gaap_m"}      # a range in percent; a currency effect only the slides of the same 8-K state
+WITHDRAWN_KEYS = {"published", "source", "doc", "fy", "withdrawn", "quote"}                 # a filing that withdraws the outlook for a year
 NOTE_KEYS = {"published", "source", "topic", "text", "quote"}
 pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
 usd_b = lambda m: f"${m / 1000:.1f}B" if m % 100 == 0 else f"${m / 1000:.3f}".rstrip("0") + "B"      # "$2.1B", "$2.65B", "$3.275B"
@@ -106,8 +113,14 @@ def check_print(p):
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
     r = p["raw"]
     assert set(r) == RAW_KEYS, (p["quarter"], sorted(set(r) ^ RAW_KEYS), "a raw field with no encoding yet")
-    want = {"sales_b": round(r["ns_m"] / 1000, 4), "sales_pct": pct(r["ns_prior_m"], r["ns_m"]), "ag_pct": pct(r["ag_prior_m"], r["ag_m"]),
-            "cf_pct": pct(r["cf_prior_m"], r["cf_m"])}
+    want = {"sales_b": round(r["ns_m"] / 1000, 4), "sales_pct": pct(r["ns_prior_m"], r["ns_m"]), "cf_pct": pct(r["cf_prior_m"], r["cf_m"])}
+    if r["ag_m"] is None:                          # the farm division's line has ended: two segments in its place, display only
+        assert p["ag_pct"] is None and r["ag_prior_m"] is None and len(p["ag_split"]) == 2, (p["quarter"], "the lines that replace the farm division")
+        for j in (1, 2):
+            assert abs(sum(x[j] for x in p["ag_split"]) + r[("cf_m", "cf_prior_m")[j - 1]] - r[("ns_m", "ns_prior_m")[j - 1]]) <= 1, (p["quarter"], "segments")
+        assert all(pct(x[2], x[1]) == x[3] for x in p["ag_split"]), p["quarter"]
+    else:
+        want["ag_pct"] = pct(r["ag_prior_m"], r["ag_m"])
     for k, s in (("eop", "ns"), ("pt", "rev")):
         a, b = r[k + "_m"] / r[s + "_m"] * 100, r[k + "_prior_m"] / r[s + "_prior_m"] * 100
         want.update({k + "_margin": round(a, 2), k + "_margin_bp": round((a - b) * 100 + 0.0, 1)})
@@ -124,10 +137,29 @@ def check_guide(g):
     """Re-derive an outlook's local-currency growth and its EPS from the published figures."""
     assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_OPT, (g["doc"], sorted(set(g) ^ GUIDE_KEYS), "an outlook field with no encoding yet")
     for k in ("q_sales", "fy_sales"):              # a range: its midpoint is the stored percentage
+        if g[k + "_pct"] is None:                  # no outlook for the quarter, or none for the company's equipment sales
+            assert k + "_range" not in g and g["q_sales_pct"] is None, (g["doc"], k)
+            continue
         a, b = g.get(k + "_range", [g[k + "_pct"]] * 2)
         assert a <= b and a + b == 2 * g[k + "_pct"], (g["doc"], k, "midpoint")
-    assert g["q_sales_lc"] == g["q_sales_pct"] - (g["q_currency_pp"] or 0), (g["doc"], "currency")
+    assert g["q_sales_lc"] == (None if g["q_sales_pct"] is None else g["q_sales_pct"] - (g["q_currency_pp"] or 0)), (g["doc"], "currency")
+    assert "ni_range" not in g or sum(g["ni_range"]) == 2 * g["ni_m"], (g["doc"], "net income midpoint")
     assert (g["ni_m"] is None) == (g["eps"] is None) and (g["eps"] is None or abs(g["eps"] - g["ni_m"] / g["shares_m"]) < 6e-4), (g["doc"], "net income over shares")
+
+
+def farm_line_ended(engine, p):
+    """The engine text for a print without the farm division's line: the signal keeps its name, thresholds and weight, is n/r and scores BASE; the
+    two segments that replace it are shown in the text."""
+    two = " and ".join(f"{n.lower()} sales {g:+.1f}%" for n, _, _, g in p["ag_split"])
+    for a, b in (('float(LATEST["ag_pct"])', "None"),
+                 ("# the farm equipment division's sales in the text (every release states them)\n", "# the farm equipment division's line has ended; the two segments that replace it in the text\n"),
+                 ("""f"{L['ag_label'].lower()} sales went from {_now(PREV_AG[0], '%')} ({PREV_AG[1]}) to {L['ag_pct']:+.1f}% ({L['quarter']})\"""", f'"{two} ({p["quarter"]}), agriculture and turf no longer reported"'),
+                 ("""{L['ag_label'].lower()} "\n      f"{L['ag_pct']:+.1f}%, construction""", f"""{two}, "\n      f"construction"""),
+                 ("""the next read on {L['ag_label'].lower()} sales ({L['ag_pct']:+.1f}% now)""", "the next read on farm equipment sales (two segments now)"),
+                 ("""f"{L['ag_label'].lower()} sales {L['ag_pct']:+.1f}% and construction""", f"""f"{two}, construction""")):
+        assert engine.count(a) == 1, a
+        engine = engine.replace(a, b)
+    return engine
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -142,6 +174,9 @@ def build(as_of, facts, raw, spx, engine, out):
     for p in public:
         check_print(p)
     guides = [g for g in facts["guides"] if g["published"] <= as_of]
+    voids = [g for g in guides if g.get("withdrawn")]      # filings that withdraw a year's outlook
+    assert all(set(g) == WITHDRAWN_KEYS for g in voids), "a withdrawal with no encoding yet"
+    guides = [g for g in guides if not g.get("withdrawn")]
     for g in guides:
         check_guide(g)
     for k in ("events", "company_names"):
@@ -172,6 +207,8 @@ def build(as_of, facts, raw, spx, engine, out):
                 h["normalization"] = re.sub(rf"\b{gone_} \(.*?\), (?=\d)", "", h["normalization"])
                 h["normalization"] = re.sub(rf"\b{gone_} \([^)]*\) and (\d{{4}} \([^)]*\)) are the company's own figures without special items, .*? halved",
                                             r"\1 is the company's own figure without special items", h["normalization"])      # one company figure left
+                h["normalization"] = re.sub(rf"\b{gone_} \([^)]*\) and (\d{{4}} \([^)]*\)) are the company's own figures, without special items and without tax-law adjustments",
+                                            r"\1 is the company's own figure without tax-law adjustments", h["normalization"])
             for k in ("eps_normalized", "revenue_usd_b", "diluted_shares_m"):
                 d = {**h[k], y: a[k]}
                 h[k] = {yy: d[yy] for yy in sorted(d, key=int) if int(yy) > a["fy"] - 10}
@@ -193,24 +230,49 @@ def build(as_of, facts, raw, spx, engine, out):
     next_q = f"Q{latest['q'] % 4 + 1} FY{(latest['fy'] + (latest['q'] == 4)) % 100:02d}"
 
     # ── current-FY EPS: the latest outlook for the year's net income in dollars, over the diluted shares of its own release ──
-    ni = [g for g in guides if g["fy"] == cur_fy and g["ni_m"] is not None][-1:] if NI_GUIDE_AS_EPS else []
+    void = [w for w in voids if w["fy"] == cur_fy and w["published"] > guides[-1]["published"]]      # in force until the next release's outlook
+    ni = [g for g in guides if g["fy"] == cur_fy and g["ni_m"] is not None][-1:] if NI_GUIDE_AS_EPS and not void else []
     if ni:
         n_ = ni[0]
         eps_now = n_["eps"]
-        eps_label = f"{fy_e}: net income outlook of about {usd_b(n_['ni_m'])} over {n_['shares_m']:.1f}M diluted shares, {n_['doc']}"
+        ni_txt = f"about {usd_b(n_['ni_m'])}"
+        if "ni_range" in n_:
+            ni_txt = f"{usd_b(n_['ni_range'][0])} to {usd_b(n_['ni_range'][1])} (midpoint {usd_b(n_['ni_m'])})"
+        if "ni_gaap_m" in n_:
+            ni_txt += f" without the tax-law charges ({usd_b(n_['ni_gaap_m'])} with them)"
+        eps_label = f"{fy_e}: net income outlook of {ni_txt} over {n_['shares_m']:.1f}M diluted shares, {n_['doc']}"
     else:
         eps_now = eps_hist[last_fy]
         eps_label = f"{fy_e}: no net income outlook for the year in use, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+        if void:
+            eps_label = f"{fy_e}: net income outlook withdrawn on {void[-1]['published']}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
 
     # ── forward growth: the outlook for the next quarter's equipment net sales, without the currency effect it includes ──
     g_ = guides[-1]
     assert g_["published"] == latest["published"] and g_["next_q"] == next_q and g_["fy"] == cur_fy, (as_of, "the latest release's outlook")
-    fwd = [x - (g_["q_currency_pp"] or 0) for x in g_.get("q_sales_range", [g_["q_sales_pct"]] * 2)]
-    cur_ = "no currency effect stated" if g_["q_currency_pp"] is None else f"about {span(g_.get('q_sales_range'), g_['q_sales_pct'])} as reported, currency {g_['q_currency_pp']:+d} points"
-    fwd_label, fwd_short = f"{next_q} equipment sales outlook ({cur_})", f"{next_q[:2]} sales outlook"
     fy_g = g_["fy_sales_pct"]
-    fy_gs = f"about {span(g_.get('fy_sales_range'), fy_g)}" if fy_g else "about flat"
+    if g_["q_sales_pct"] is not None:
+        fwd = [x - (g_["q_currency_pp"] or 0) for x in g_.get("q_sales_range", [g_["q_sales_pct"]] * 2)]
+        cur_ = "no currency effect stated" if g_["q_currency_pp"] is None else f"about {span(g_.get('q_sales_range'), g_['q_sales_pct'])} as reported, currency {g_['q_currency_pp']:+d} points"
+        fwd_label, fwd_short, fwd_period = f"{next_q} equipment sales outlook ({cur_})", f"{next_q[:2]} sales outlook", next_q
+    elif fy_g is not None:                         # no outlook for a quarter: the full year's (method r2's fallback)
+        fwd = [fy_g - (g_["fy_currency_pp"] or 0)] * 2
+        cur_ = "no currency effect stated" if g_["fy_currency_pp"] is None else f"about {fy_g:+d}% as reported, currency {g_['fy_currency_pp']:+d} points"
+        fwd_label, fwd_short, fwd_period = f"{fy_now} equipment sales outlook ({cur_}; none for a quarter)", f"{fy_now} sales outlook", fy_now
+    else:                                          # outlooks by division only: the latest quarter's growth
+        fwd = [latest["sales_pct"]] * 2
+        fwd_label, fwd_short, fwd_period = f"{latest['quarter']} equipment sales growth (no company sales outlook, by division only)", f"{latest['quarter'][:2]} sales growth", latest["quarter"]
+    fwd_note = ("the next quarter's equipment net sales against the year-ago quarter, without the stated currency effect" if fwd_period == next_q else
+                "the year's equipment net sales, without the stated currency effect; no outlook for a quarter" if fy_g is not None else "the latest quarter's equipment net sales against the year-ago quarter, as reported")
+    if fy_g is None:
+        fy_g = latest["sales_pct"]
+        fy_gs, bridge = None, "the year's equipment sales at the latest quarter's growth, no company outlook, financial services and other revenues held"
+    else:
+        fy_gs = f"about {span(g_.get('fy_sales_range'), fy_g)}" if fy_g else "about flat"
+        bridge = f"the outlook of {fy_gs} for the year's equipment sales, credit and other revenues held"
     guide_text = f"{fy_now} outlook of the {g_['doc']}: " + " ".join(f"'{q}'" for q in g_["quotes"])
+    if void:
+        guide_text += f"; withdrawn ({void[-1]['published']}): '{void[-1]['quote'].rstrip('.')}'"
     if ni and ni[0] is not g_:
         guide_text += f"; it gives no net income for the full year, so the {ni[0]['doc']}'s stands"
     if "currency_quote" in g_:
@@ -275,7 +337,7 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company, exchange = h["company"], h["exchange"]
-    ids = list(h["sources"]) + [s for p in prints for s in (p["source"], p.get("fy_actual", {}).get("eps_source")) if s] + [public[i - 1]["source"], d_["source"], g_["source"]] + [x["source"] for x in ni + shown] + [g_[k] for k in ("currency_source",) if k in g_]
+    ids = list(h["sources"]) + [s for p in prints for s in (p["source"], p.get("fy_actual", {}).get("eps_source")) if s] + [public[i - 1]["source"], d_["source"], g_["source"]] + [x["source"] for x in ni + void + shown] + [g_[k] for k in ("currency_source",) if k in g_]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {h['symbol']}) and S&P 500, truncated at AS_OF",
@@ -289,6 +351,13 @@ def build(as_of, facts, raw, spx, engine, out):
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     fy_rev = h["equipment_sales_b"] * (1 + fy_g / 100) + rev[max(rev)] - h["equipment_sales_b"]
+    catalyst_3 = f"(3) {fy_now} outlook — equipment sales {fy_gs}" + (f", net income about {usd_b(ni[0]['ni_m'])}" if ni else "") + ": whether the next release raises or cuts it"
+    if fy_gs is None:
+        rg = ni[0].get("ni_range") if ni else None
+        catalyst_3 = f"(3) {fy_now} outlook — " + (f"withdrawn on {void[-1]['published']}: whether the next release gives a new one" if void else "none in use" if not ni else
+                                                  "net income " + (f"{usd_b(rg[0])} to {usd_b(rg[1])}" if rg else f"about {usd_b(ni[0]['ni_m'])}") + ": whether the next release raises or cuts it")
+    if latest["ag_pct"] is None:
+        engine = farm_line_ended(engine, latest)
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -353,13 +422,13 @@ LATEST          = {R(LATEST)}
 PREV_AG         = {R(prev)}
 EPP_TODAY_EPS   = {eps_now}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # the next quarter's equipment net sales against the year-ago quarter, without the stated currency effect
-FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(next_q)}, {R(fwd_short)}
+FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_note}
+FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = False   # no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = PREV_FY_MARGIN
 FY_REVENUE_B    = {fy_rev:.2f}
-FY_REVENUE_LABEL = {R(f"the outlook of {fy_gs} for the year's equipment sales, credit and other revenues held")}
+FY_REVENUE_LABEL = {R(bridge)}
 SHARES_DIL_B    = {num_lit(f"{latest['diluted_shares_m'] / 1000:.4f}", as_of)}
 GROUPS          = {re.sub(r"\b(20)(\d\d)\.0\b", r"\1_\2.0", R([tuple(g) for g in h["groups"]]))}
 GROUPS_BASIS    = {R(h["groups_basis"])}
@@ -373,7 +442,7 @@ THEME_SIGNAL_NAME    = "Disruption theme: none in scope"
 THEME_SIGNAL_TRIGGER = "No live theme covers farm and construction equipment"
 THEME_SUMMARY        = "no disruption theme has dated evidence"
 KEY_TRIGGER_TAIL     = "Farm\\n  equipment sales are 'affected by total farm cash receipts', by the company's own account."
-CATALYST_3      = {R(f"(3) {fy_now} outlook — equipment sales {fy_gs}" + (f", net income about {usd_b(ni[0]['ni_m'])}" if ni else "") + ": whether the next release raises or cuts it")}
+CATALYST_3      = {R(catalyst_3)}
 CATALYST_4      = {R(f"(4) Capital expenditures — {latest['capex_note']}")}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
