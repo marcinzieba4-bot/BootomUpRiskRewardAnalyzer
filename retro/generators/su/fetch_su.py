@@ -9,7 +9,7 @@ Schneider Electric files nothing with the SEC. A generic client name, no contact
     information (info-financiere.gouv.fr). It holds the register's own files under the register's own names. The register's other file host,
     fr.ftp.opendatasoft.com, closes itself to robots, and so does the register's /api/: neither is used here;
   - www.journal-officiel.gouv.fr (/telechargements/ is open, /api/ is not): the BALO, the official gazette of compulsory notices;
-  - www.se.com (/assets/ is open): the company's own annual report 2006;
+  - www.se.com (/assets/ is open): the company's own annual report 2006, and accounts and releases of 2014-2017 that DILA's index lacks;
   - www.bnains.org (closes nothing): an archive of the company's own PDFs, for documents older than the register;
   - www.automation.com (closes nothing): the company's English releases of October 2007 and January 2008, with their datelines;
 URLS below is the whole list. Later ranges append to it.
@@ -65,6 +65,18 @@ URLS = {
         ECO027670_20121025 ECO028851_20130221 ECO028849_20130221 ECO029561_20130423 ECO030799_20130731 ECO030801_20130731 ECO030806_20130731
         ECO031597_20131025 MAN095858_20100427 MAN145938_20110510 MAN132403_20120518""".split())},
     "rd2012": BNAINS + "20130321_Document_de_reference_2012_Schneider_Electric.pdf",
+    # 2014-2017: from February 2015 to October 2016 the company filed through another service, whose files DILA keeps under BWR
+    **{f"FC{t}_{d}": f"{REG}{t[:3]}/{d[:4]}/{d[4:6]}/FC{t}_{d}.pdf" for t, d in (x.split("_") for x in """
+        ECO032289_20140117 ECO032428_20140205 ECO032573_20140220 ECO032577_20140220 ECO032882_20140321 ECO033053_20140403 ECO033275_20140424 ECO034281_20140730
+        ECO034283_20140730 ECO034768_20141001 ECO034986_20141029 BWR083373_20150219 BWR083375_20150219 BWR083959_20150320 BWR086711_20150720 BWR086973_20150729
+        BWR088818_20151029 BWR088836_20151030 BWR089732_20151211 BWR089787_20151215 BWR090987_20160217 BWR092320_20160421 BWR094607_20160728 BWR094609_20160728
+        BWR096480_20161027 ECO042122_20170109 ECO042725_20170317 ECO042851_20170403 ECO043041_20170420 ECO043539_20170601 ECO044143_20170727 ECO044155_20170727
+        ECO044431_20170905 ECO044933_20171026 ECO044983_20171031""".split())},
+    **{n: f"https://www.se.com/ww/en/assets/564/document/{u}.pdf" for n, u in (
+        ("se_a2014", "15505/accounts-full-year-2014"), ("se_q12015", "57420/release-first-quarter-2015"), ("se_ah2015", "31557/accounts-half-year-2015"),
+        ("se_a2015", "38133/accounts-full-year-2015"), ("se_fy2016", "66785/release-full-year-2016"), ("se_a2016", "63829/accounts-full-year-2016"),
+        ("se_h12017", "18484/release-half-year-2017"))},
+    **{f"rd{y}": f"{BNAINS}{d}_Document_de_reference_{y}_Schneider_Electric.pdf" for y, d in ((2013, "20140320"), (2014, "20150319"), (2015, "20160317"), (2016, "20170317"))},
 }
 PAGES = {
     "am_20071023": "https://www.automation.com/article/schneider-electric-sales-up-in-third-quarter",
