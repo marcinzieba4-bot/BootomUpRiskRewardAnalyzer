@@ -23,6 +23,8 @@ The fiscal year is the calendar year. The method r2 inputs map as follows (retro
   - a 10-K whose risk factors name a live theme puts it on the watch list until the next 10-K ('events', the LOW rule): online competitors from
     the FY2017 10-K (a factor pair that nets to zero, the theme signal at 2/4), electric vehicles from the FY2020 10-K (an entry in the text, no
     factor: the COST and PSX rule). Text only, never re-filed,
+  - the 15-for-1 split effective 2025-06-10 ('splits', on_basis: the UNP and AVGO rule) divides every per-share figure published before that day by 15 and multiplies every
+    share count, each by its own filing's date; prices are as traded on AS_OF. Before that day only words speak of it, from the filing that announces it,
   - a guide marked 'withdrawn' voids every earlier figure for its year (the LOW 2020 rule), and the rules for a year without a guide apply: the last
     full year's EPS, the latest quarter's sales growth, no guided margin step.
 A Q4 release adds its year to the history, which keeps the ten years to the latest one ("Adding dates", step 4).
@@ -38,10 +40,12 @@ Usage
   python3 retro/build_orly.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_orly.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_orly.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_orly.py --weekly 2022-01-03 2026-12-18
   python3 retro/build_orly.py 2008-02-26
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ORLY/<AS_OF>
 """
 import argparse
+import copy
 import datetime as dt
 import json
 import math
@@ -76,9 +80,9 @@ WITHDRAWN_WORDS = [("(the latest quarter: no filing guides sales)", "(the latest
 BUYBACK_WORDS = [("{CAPITAL_RETURN}: where the cash goes instead\")", "{CAPITAL_RETURN}\")")]
 
 
-# the themes read so far: those live by 2013 (none for this business), then those of 2015 and of 2020, each on the 10-K in force
+# the themes read so far: those live by 2013 (none for this business), then those of 2015, 2020, 2022 and 2023, each on the 10-K in force
 THEMES_BEFORE = {"OFFSHORE", "CLOUD"}
-THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")
+THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")
 THEME_WORDS = {"ECOMMERCE": "e-commerce displacing physical retail", "EV": "battery-electric vehicles displacing combustion powertrains and their parts suppliers"}
 EVENT_KINDS = {"ECOMMERCE": "ecommerce_company_acknowledged", "EV": "ev_company_acknowledged"}
 
@@ -158,16 +162,57 @@ def check_print(p):
         assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
 
 
+def on_basis(facts, as_of):
+    """The fact sheet on the AS_OF share basis (the shared on_basis of build_unp.py, for a sheet without dividends): a split effective by AS_OF
+    divides each per-share figure published before its effective day by its ratio and multiplies the share counts, a history year by the date of
+    the 10-K it comes from (eps_sources, shares_sources). No split in effect: the sheet itself, untouched."""
+    splits = [s for s in facts.get("splits", []) if s["effective"] <= as_of]
+    if not splits:
+        return facts, []
+    f = copy.deepcopy(facts)
+    k = lambda pub: math.prod(s["ratio"] for s in splits if pub < s["effective"])
+    date = lambda v, key, y: facts["sources"][v[key][y]]["published"] if key in v else v["published"]
+    words = lambda pub: "".join(f" (before the {s['label']} split effective {s['effective']})" for s in splits if pub < s["effective"])      # for words that keep the basis they were published on
+    for v in f["history_vintages"]:
+        if v["published"] > as_of:
+            continue
+        for key, src, mult, note in (("eps_normalized", "eps_sources", lambda x, r: round(x / r, 4), "split_note"), ("diluted_shares_m", "shares_sources", lambda x, r: round(x * r, 3), "shares_note")):
+            ks = {y: k(date(v, src, y)) for y in v[key]}
+            v[key] = {y: mult(x, ks[y]) if ks[y] != 1 else x for y, x in v[key].items()}
+            ys = [y for y in sorted(ks) if ks[y] != 1]
+            if ys:
+                span = "" if len(ys) == len(ks) else f" on {ys[0]}-{ys[-1]}"
+                v[note] = "; ".join(f"{'per share ÷' if note == 'split_note' else '×'}{s['ratio']} for the {s['label']} split effective {s['effective']} ({s['source']}){span}" for s in splits)
+        v["cash_return_text"] += words(v["published"])
+    for p in f["prints"]:
+        if p["published"] <= as_of and k(p["published"]) != 1:
+            r = k(p["published"])
+            p.update(eps_q=round(p["eps_q"] / r, 4), eps_q_prior=round(p["eps_q_prior"] / r, 4), diluted_shares_m=round(p["diluted_shares_m"] * r, 3))
+            p["cash_return_text"] += words(p["published"])
+            if p.get("fy_actual"):
+                p["fy_actual"].update(eps_normalized=round(p["fy_actual"]["eps_normalized"] / r, 4), diluted_shares_m=round(p["fy_actual"]["diluted_shares_m"] * r, 3))
+    for g in f["guides"]:
+        if g["published"] <= as_of and "eps_guide" in g and k(g["published"]) != 1:
+            g["eps_guide_note"] = f"${money(g['eps_guide'][0])}-{money(g['eps_guide'][1])}{words(g['published']).replace(' (', ' ').replace(')', '')}; {g['eps_guide_note']}"
+            g["eps_guide"] = [e / k(g["published"]) for e in g["eps_guide"]]
+    return f, [s["source"] for s in splits]
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
     # every price of the window on one share basis: Yahoo's series times the split factors it books after AS_OF. Every per-share figure of the
-    # sheet is printed on the basis after the June 2005 split (10-Ks of FY2005 on), the last split a filing of the range knows
-    fx = retro_tool.split_factor(retro_tool.chart("ORLY"), as_of)
+    # sheet to 2021 is printed on the basis after the June 2005 split (10-Ks of FY2005 on); a later split is a 'splits' record (on_basis)
+    chart = retro_tool.chart("ORLY")
+    fx = retro_tool.split_factor(chart, as_of)
+    booked = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat() for v in chart.get("events", {}).get("splits", {}).values()}
+    if as_of >= "2022-01-01":                # every split of the price series after the first vintage must be encoded, and on its own day
+        assert {d for d in booked if "2008-01-01" < d <= as_of} == {s["effective"] for s in facts.get("splits", []) if s["effective"] <= as_of}, "a split of the price data without a 'splits' record"
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
+    facts, split_ids = on_basis(facts, as_of)
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -348,8 +393,10 @@ def build(as_of, facts, raw, spx, engine, out):
     renames = [n for n in facts.get("company_names", []) if h["published"] < n["published"] <= as_of]
     company = renames[-1]["name"] if renames else h["company"]
     exchange = h["exchange"]
+    split_eps = f"; {h['split_note']}, the figures named before it as published" if h.get("split_note") else ""
+    split_shares = f", {h['shares_note']}" if h.get("shares_note") else ""
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in all_guides] + [x["source"] for x in steps] + [c["source"] for c in (cap_h, cap_p) if c]
-           + [n["source"] for n in renames] + [public[i - 1]["source"]])
+           + [n["source"] for n in renames] + [public[i - 1]["source"]] + split_ids)
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "OR0", "published": as_of, "title": "Yahoo Finance daily prices, ORLY and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/ORLY/history",
@@ -416,9 +463,9 @@ REF_LOW         = {px[ref][2]:.2f}   # lowest close of the last 52 weeks, {ref}
 REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
-EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
+EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}{split_eps}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # sales, USD bn
-SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions
+SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions{split_shares}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {prev_margin}   # operating margin, {h["prev_fy_op_margin_note"]}
 TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
