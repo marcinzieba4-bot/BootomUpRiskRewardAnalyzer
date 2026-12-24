@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  SAP  ·  SAP SE  ·  €53.60  ·  RETROSPECTIVE as of 2014-11-07
+  Signal: ◎ ACCUMULATE   Ratio B: 0.78x   Adj gap: +0.20  [FAIRLY VALUED]
+  Point-in-time: 19 sources, latest published 2014-11-07; latest print Q3 FY14 (released 2014-10-20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, EUR bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Software                  €     4.8  €   4.8  €   5.8      +0.0      +1.0
+    -3.0% revenues in FY13
+  Cloud                     €     0.7  €   0.7  €   0.9      +0.0      +0.2
+    +157.8% revenues in FY13
+  Support                   €     9.3  €   9.3  €  11.2      +0.0      +1.9
+    +6.1% revenues in FY13
+  Consulting                €     2.4  €   2.4  €   2.9      +0.0      +0.5
+    -8.2% revenues in FY13
+  Other                     €     0.7  €   0.7  €   0.8      +0.0      +0.1
+    +1.1% revenues in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    17.9  €  17.9  €  21.6      +0.0      +3.7
+  FY2014E = FY13 €16.82B × (1 + 7.0%: midpoint of the FY14 software and software-related service revenue outlook, applied to total revenue); split pro rata to FY13 revenue by line (SAP FY2013 20-F)
+  Q3 FY14 (released 2014-10-20): revenue €4.25B +5.2%; software -2.5%, support +8.5%, services -5.8%;
+  software and software-related service revenue +7.4% (+7% at constant currencies); operating margin 27.20% (+141.3bp); EPS €0.73 vs €0.64, diluted, IFRS
+  By line: software €951M against €975M, cloud subscriptions and support €277M against €191M, support €2,370M against €2,184M, professional services €655M against €695M
+  FY14 outlook (Q3 FY14 release): 'With the customer-driven mix shift from upfront to cloud subscription revenue the Company now expects full-year 2014 non-IFRS operating profit to be in a range of €5.6 billion – €5.8 billion (previously €5.8 – €6.0 billion) at constant currencies (2013: €5.48 billion).' — non-IFRS software and software-related service revenue +6% to +8% at constant currencies, Concur left out; the operating profit outlook is a level in euros, and no margin is given or derived; no figure for EPS
+
+  FY2014E EPS check:  €17.9B × 26.1% pre-tax × (1−24.4%) ÷ 1.195B  =  €2.96  (FY2014E: no EPS outlook, FY13's €2.78 stands)
+  FY2016E BEAR check: €17.9B × 26.1% ÷ 1.183B  =  €2.99  (scenario €1.84)
+  FY2016E BULL check: €21.6B × 26.5% ÷ 1.183B  =  €3.66  (scenario €3.45)
+  Every 1pp of pre-tax margin ≈ €0.11 EPS ≈ €3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Software revenue growth            -30.0%  ≥-11.0%    ≥7.0%   ≥27.0%     -2.5%  ◦ BASE  ██░░
+  Support revenue growth              -1.0%    ≥6.0%   ≥13.0%   ≥44.0%     +8.5%  ◦ BASE  ██░░
+  Total revenue growth               -22.0%   ≥-5.0%   ≥12.0%   ≥23.0%     +5.2%  ◦ BASE  ██░░
+  Services revenue growth            -35.0%  ≥-14.0%    ≥7.0%   ≥27.0%     -5.8%  ◦ BASE  ██░░
+  Operating margin change           -1200.0bp  ≥-530.0bp  ≥140.0bp  ≥510.0bp  +141.3bp  ▲ BULL  ███░
+  Cloud: net effect on licences and support   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   2.10 / 4.00  (back-solved from €54 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.30  →  Gap +0.20  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY13 software revenue -3.0%, support +6.1%, total +3.6%, operating margin 26.64%; Software 27% of FY13 revenue; Q3 operating margin 27.20% (+141.3bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 19.3x FY14E vs a 22.2x 10-yr median (17th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: FY14 software and software-related service revenue outlook at constant currencies +6-8% vs a 12.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY13 year-end cash and cash equivalents €2.75B, FY13 free cash flow €3.27B, dividend €1.00 a year, SAP bought back no shares in 2013  (+0.30 × 15%  =  +0.045)
+    +  Cloud software: 'cloud subscription and support revenue' — SAP sells it as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition (FY2013 20-F): 'the potential loss of existing on-premise customers' as the market invests 'more in cloud solutions'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Software revenue growth              -2.5%    -30.0%  -27.5%  New licences are the first thing cut
+  Support revenue growth               +8.5%     -1.0%   -9.5%  The installed base stops paying more
+  Total revenue growth                 +5.2%    -22.0%  -27.2%  Licences and projects fall together
+  Services revenue growth              -5.8%    -35.0%  -29.2%  Fewer installations, fewer projects
+  Operating margin change           +141.3bp  -1200.0bp  -1341.3bp  Costs run ahead of licence revenue
+  Cloud: net effect on licences and support    +2.0/4    +1.0/4  -1.0/4  Customers rent rival cloud software
+
+  Bear composite:  1.00  →  Bear scenario price: ~€42  (model)  /  €29 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: software revenue growth went from -2.5% (Q2 FY14) to -2.5% (Q3 FY14);
+  the bear case needs the operating margin (+141.3bp on the year now) to
+  follow licence revenue down. The bear needs customers to stop
+  paying for support as well as for new licences.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €2.78  (FY2014E: no EPS outlook, FY13's €2.78 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2004 31.0x, 2005 23.7x, 2006 23.2x, 2007 21.1x, 2008 15.1x, 2009 17.0x, 2010 20.5x, 2011 11.9x, 2012 17.6x, 2013 18.8x, 2014 18.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €50/share
+  Current €54 vs Updated EPP €50:  +7%  moderate distance to floor
+  Bear €29 vs Updated EPP €50:  -42%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Software revenue growth                    -11.0       -8.5   BASE floor (vs -2 now)
+  Support revenue growth                       6.0       -2.5   BASE floor (vs +8 now)
+  Total revenue growth                        -5.0      -10.2   BASE floor (vs +5 now)
+  Services revenue growth                    -14.0       -8.2   BASE floor (vs -6 now)
+  Operating margin change                   -530.0     -671.3   BASE floor (vs +141 now)
+  Cloud: net effect on licences and support             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €2.78 × (1+5.5%)² = €3.09
+  At 22x P/E (conservative):  €68/share
+  + Cumul. dividends (2yr):  +€2.06/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €68  (▲14 from €54)
+  Conservative total return:  +31% over 2yr  = +15%/yr
+
+  At 19.3x the multiple is already near its 22x median, so the conservative
+  case is a growth question: breakeven at 22x needs FY2016E EPS of €2.34,
+  i.e. -8.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €50.08  –  €63.30  (at 27th pct of range)
+  Annual dividend:      €1.00/share  (yield 1.9%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 0.55
+  1-sigma range (1yr):  €43  –  €64  (€54 ± 19%)
+  2-sigma range (1yr):  €33  –  €74
+  ────────────────────────────────────────────────────────────
+  Bear €29 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  A business software company with a 0.6 beta: the stock is +5% off its October
+  low while software revenue growth went from -2.5% (Q2 FY14) to -2.5% (Q3 FY14).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.84  15.5x  €     29    15.5%     16.3%    -0.8pp  EPS -18.7%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        3.21  22.2x  €     71    54.1%     56.8%    -2.6pp  EPS +7.5%/yr (FY14 software and support outlook + margin + buyback); P/E at its 10-yr median
+  BULL        3.45  24.7x  €     85    25.6%     22.7%    +2.9pp  EPS +11.4%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.47  28.2x  €    154     4.8%      4.3%    +0.5pp  EPS +40.2%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €72  /  Market EV: €71  /  Current: €54
+  Conservative EV (2yr, ④): €68 + €2.06 divs = €70 total value
+  Downside (→ Bear €29): 45.9%   Upside (→ Bull €85): 58.6%   Ratio B 0.78x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from €54 the market needs €71 in two years —
+  at or below the BASE case. That is a market composite of 2.10 against a model
+  read of 2.30: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.78x      +7%    +0.20  FAIRLY VALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.38x      +7%    +0.54  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.14x      +7%    -0.08  FAIRLY VALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.72x      +7%    +0.29  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.87x      +7%    +0.12  FAIRLY VALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.78x      +7%    +0.50  MODESTLY UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.78x      -8%    +0.40  MODESTLY UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.78x      +7%    +0.45  MODESTLY UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY14 print (the release gives no date) — the next read on software revenue (-2.5% now) and the outlook
+  (2) Support revenue — +8.5% in Q3 FY14: the recurring base under the licence cycle
+  (3) The FY14 outlook: 'With the customer-driven mix shift from upfront to cloud subscription revenue the Company now expects full-year 2014 non-IFRS operating profit to be in a range of €5.6 billion – €5.8 billion (previously €5.8 – €6.0 billion) at constant currencies (2013: €5.48 billion).' (Q3 FY14 release)
+  (4) Operating margin — 27.20% in Q3 FY14 (+141.3bp); no margin outlook in numbers
+  (5) Capital return at 19x — dividend €1.00 a year; SAP bought back no shares in 2013: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor €50  |  ADD below ~€60  |  TRIM above €85
+════════════════════════════════════════════════════════════════════════
+

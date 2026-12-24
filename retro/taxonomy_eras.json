@@ -4680,6 +4680,30 @@
     "note": "a company SAP bought in 2013: the earliest of SAP's 6-Ks of 2010-2013 that names it, 0001193125-13-296674 (its interim report on the first half of 2013); no filing of the purchase was found; no other ticker's fact sheet, builder or template holds it (SAP 2010-2013)"
    },
    {
+    "term": "Concur Technologies",
+    "first_seen": "2014-09-18",
+    "approx": true,
+    "note": "a company SAP agreed to buy: SAP's release of that day, 6-K 0001193125-14-345861; no other ticker's fact sheet, builder or template holds it (SAP 2014-2017)"
+   },
+   {
+    "term": "Fieldglass",
+    "first_seen": "2014-04-23",
+    "approx": true,
+    "note": "a company SAP bought in 2014: the earliest of SAP's 6-Ks read here that names it, 0001193125-14-153736 (its interim report on the first quarter of 2014); no other ticker's fact sheet, builder or template holds it (SAP 2014-2017)"
+   },
+   {
+    "term": "SAP Cloud Platform",
+    "first_seen": "2017-01-25",
+    "approx": true,
+    "note": "a later SAP product name: the earliest of SAP's 6-Ks read here that has it, 0001193125-17-017387 (a release of 2017-01-24); no other ticker's fact sheet, builder or template holds it (SAP 2014-2017)"
+   },
+   {
+    "term": "SAP Leonardo",
+    "first_seen": "2017-02-28",
+    "approx": true,
+    "note": "a later SAP product: the earliest of SAP's filings read here that names it, the FY2016 20-F 0001193125-17-060157; no other ticker's fact sheet, builder or template holds it (SAP 2014-2017)"
+   },
+   {
     "term": "Trace Midstream",
     "first_seen": "2022-05-02",
     "approx": true,

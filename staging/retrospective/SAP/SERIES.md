@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $61.45 | SAP Q3 2013 results release | 1.95 | -0.74 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.0% | +6.4pp | +5.3% | ✗ |
 | 2013-12-27 | $62.08 | SAP Q3 2013 results release | 1.95 | -0.79 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.0% | +4.7pp | +4.5% | ✗ |
 | 2013-12-30 | $62.31 | SAP Q3 2013 results release | 1.95 | -0.81 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.1% | +4.7pp | +4.4% | ✗ |
+| 2014-01-10 | $61.00 | SAP Q3 2013 results release | 1.95 | -0.71 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.9% | +11.3pp | +7.2% | ✗ |
+| 2014-01-17 | $60.68 | SAP release on its preliminary 2013 results | 1.95 | -0.55 | 1.60x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +19.9% | +13.3pp | +8.2% | ✗ |
+| 2014-01-22 | $58.94 | SAP Q4 2013 results release | 1.95 | -0.19 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +25.7% | +18.0pp | +11.9% | ✗ |
+| 2014-01-31 | $56.66 | SAP Q4 2013 results release | 1.95 | -0.06 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +32.9% | +19.6pp | +17.0% | ✓ |
+| 2014-02-07 | $56.07 | SAP Q4 2013 results release | 1.95 | -0.03 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +25.0% | +15.9pp | +18.6% | ✓ |
+| 2014-02-14 | $58.25 | SAP Q4 2013 results release | 1.95 | -0.15 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.7% | +9.9pp | +14.4% | ✓ |
+| 2014-02-21 | $58.09 | SAP Q4 2013 results release | 1.95 | -0.16 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.4% | +14.6pp | +15.0% | ✓ |
+| 2014-02-28 | $58.52 | SAP Q4 2013 results release | 1.95 | -0.19 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +23.6% | +14.6pp | +14.4% | ✓ |
+| 2014-03-07 | $56.37 | SAP Q4 2013 results release | 1.95 | -0.06 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +27.1% | +16.3pp | +19.0% | ✓ |
+| 2014-03-14 | $54.31 | SAP Q4 2013 results release | 1.95 | +0.06 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.7% | +20.7pp | +23.7% | ✓ |
+| 2014-03-21 | $56.60 | SAP Q4 2013 results release | 1.95 | -0.08 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +28.6% | +14.3pp | +18.9% | ✓ |
+| 2014-03-28 | $58.70 | SAP Q4 2013 results release | 1.95 | -0.21 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.3% | +10.2pp | +14.8% | ✓ |
+| 2014-04-04 | $59.15 | SAP Q4 2013 results release | 1.95 | -0.25 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.0% | +6.9pp | +14.0% | ✓ |
+| 2014-04-11 | $56.96 | SAP Q4 2013 results release | 1.95 | -0.11 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.1% | +5.1pp | +18.4% | ✓ |
+| 2014-04-17 | $57.73 | SAP Q1 2014 results release | 1.95 | -0.16 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.4% | +8.5pp | +16.8% | ✓ |
+| 2014-04-25 | $56.34 | SAP Q1 2014 results release | 1.95 | -0.07 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.4% | +13.0pp | +19.8% | ✓ |
+| 2014-05-02 | $57.77 | SAP Q1 2014 results release | 1.95 | -0.16 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +22.9% | +8.0pp | +16.9% | ✓ |
+| 2014-05-09 | $54.84 | SAP Q1 2014 results release | 1.95 | +0.02 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +29.3% | +15.4pp | +23.1% | ✓ |
+| 2014-05-16 | $55.10 | SAP Q1 2014 results release | 1.95 | -0.02 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +30.2% | +15.8pp | +22.6% | ✓ |
+| 2014-05-23 | $54.54 | SAP Q1 2014 results release | 1.95 | +0.01 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +32.0% | +19.9pp | +23.9% | ✓ |
+| 2014-05-30 | $56.16 | SAP Q1 2014 results release | 1.95 | -0.09 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +33.9% | +20.5pp | +20.5% | ✗ |
+| 2014-06-06 | $55.15 | SAP Q1 2014 results release | 1.95 | -0.03 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +33.7% | +21.3pp | +22.8% | ✓ |
+| 2014-06-13 | $56.17 | SAP Q1 2014 results release | 1.95 | -0.09 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.4% | +13.8pp | +20.8% | ✓ |
+| 2014-06-20 | $57.24 | SAP Q1 2014 results release | 1.95 | -0.17 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.5% | +15.2pp | +18.7% | ✗ |
+| 2014-06-27 | $56.32 | SAP Q1 2014 results release | 1.95 | -0.11 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.8% | +13.5pp | +20.7% | ✓ |
+| 2014-07-04 | $57.74 | SAP Q1 2014 results release | 1.95 | -0.20 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +20.4% | +10.2pp | +17.9% | ✓ |
+| 2014-07-11 | $57.06 | SAP Q1 2014 results release | 1.95 | -0.16 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.7% | +14.9pp | +19.5% | ✓ |
+| 2014-07-18 | $60.20 | SAP Q2 2014 results release | 1.65 | -0.66 | 1.16x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +22.9% | +9.2pp | +13.3% | ✗ |
+| 2014-07-25 | $59.90 | SAP Q2 2014 results release | 1.65 | -0.64 | 1.14x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +32.5% | +18.6pp | +14.2% | ✗ |
+| 2014-08-01 | $57.57 | SAP Q2 2014 results release | 1.65 | -0.49 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +40.1% | +23.0pp | +19.2% | ✗ |
+| 2014-08-08 | $56.94 | SAP Q2 2014 results release | 1.65 | -0.46 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +39.9% | +22.7pp | +20.9% | ✗ |
+| 2014-08-15 | $56.60 | SAP Q2 2014 results release | 1.65 | -0.44 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +43.1% | +26.9pp | +22.2% | ✗ |
+| 2014-08-22 | $58.40 | SAP Q2 2014 results release | 1.65 | -0.57 | 1.07x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +36.2% | +22.3pp | +18.9% | ✗ |
+| 2014-08-29 | $59.20 | SAP Q2 2014 results release | 1.65 | -0.61 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +35.3% | +22.3pp | +17.9% | ✗ |
+| 2014-09-05 | $59.96 | SAP Q2 2014 results release | 1.65 | -0.67 | 1.19x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +38.3% | +25.6pp | +17.1% | ✗ |
+| 2014-09-12 | $59.86 | SAP Q2 2014 results release | 1.65 | -0.67 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +34.7% | +21.8pp | +18.0% | ✗ |
+| 2014-09-19 | $57.63 | SAP Q2 2014 results release | 1.65 | -0.51 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +41.1% | +30.5pp | +23.3% | ✗ |
+| 2014-09-26 | $57.31 | SAP Q2 2014 results release | 1.65 | -0.49 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +44.3% | +31.7pp | +24.8% | ✗ |
+| 2014-10-02 | $55.99 | SAP Q2 2014 results release | 1.65 | -0.40 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +48.5% | +32.9pp | +28.5% | ✗ |
+| 2014-10-10 | $54.56 | SAP Q2 2014 results release | 1.65 | -0.34 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +52.3% | +34.3pp | +32.6% | ✓ |
+| 2014-10-17 | $54.01 | SAP Q2 2014 results release | 1.65 | -0.31 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +49.6% | +32.4pp | +34.5% | ✓ |
+| 2014-10-21 | $51.87 | SAP Q3 2014 results release | 2.15 | +0.32 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +62.4% | +47.7pp | +40.4% | ✓ |
+| 2014-10-31 | $54.24 | SAP Q3 2014 results release | 2.15 | +0.16 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +52.9% | +43.2pp | +34.7% | ✓ |
+| 2014-11-07 | $53.60 | SAP Q3 2014 results release | 2.15 | +0.20 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +50.3% | +41.3pp | +36.5% | ✓ |
+| 2014-11-14 | $53.44 | SAP Q3 2014 results release | 2.15 | +0.21 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +46.1% | +35.9pp | +37.1% | ✓ |
+| 2014-11-21 | $56.08 | SAP Q3 2014 results release | 2.15 | +0.05 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +45.0% | +34.3pp | +30.8% | ✗ |
+| 2014-11-28 | $56.68 | SAP Q3 2014 results release | 2.15 | +0.01 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +45.4% | +34.9pp | +29.6% | ✗ |
+| 2014-12-05 | $56.94 | SAP Q3 2014 results release | 2.15 | -0.01 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +39.7% | +29.4pp | +29.2% | ✗ |
+| 2014-12-12 | $55.59 | SAP Q3 2014 results release | 2.15 | +0.08 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +47.2% | +30.3pp | +32.5% | ✗ |
+| 2014-12-19 | $57.86 | SAP Q3 2014 results release | 2.15 | -0.08 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +45.9% | +32.5pp | +27.7% | ✗ |
+| 2014-12-23 | $58.25 | SAP Q3 2014 results release | 2.15 | -0.11 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +44.7% | +31.8pp | +27.1% | ✗ |
+| 2015-01-02 | $58.26 | SAP Q3 2014 results release | 2.15 | -0.12 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +47.3% | +34.2pp | +27.4% | ✗ |
+| 2015-01-09 | $54.53 | SAP Q3 2014 results release | 2.15 | +0.14 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +58.8% | +43.6pp | +36.5% | ✓ |
+| 2015-01-16 | $57.57 | SAP release on its preliminary 2014 results | 2.00 | -0.26 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +49.3% | +32.4pp | +29.7% | ✗ |
+| 2015-01-21 | $55.21 | SAP Q4 2014 results release | 2.00 | -0.03 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +55.9% | +39.9pp | +35.6% | ✗ |
+| 2015-01-30 | $57.86 | SAP Q4 2014 results release | 2.00 | -0.23 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +51.0% | +32.6pp | +29.8% | ✗ |
+| 2015-02-06 | $59.20 | SAP Q4 2014 results release | 2.00 | -0.33 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +47.0% | +31.4pp | +27.4% | ✗ |
+| 2015-02-13 | $60.69 | SAP Q4 2014 results release | 2.00 | -0.47 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +47.7% | +32.6pp | +24.9% | ✗ |
+| 2015-02-20 | $60.93 | SAP Q4 2014 results release | 2.00 | -0.49 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +46.6% | +31.2pp | +25.0% | ✗ |
+| 2015-02-27 | $62.84 | SAP Q4 2014 results release | 2.00 | -0.66 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +43.2% | +26.5pp | +21.8% | ✗ |
+| 2015-03-06 | $63.47 | SAP Q4 2014 results release | 2.00 | -0.70 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +43.7% | +24.9pp | +21.2% | ✗ |
+| 2015-03-13 | $64.70 | SAP Q4 2014 results release | 2.00 | -0.79 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.3% | +21.5pp | +19.4% | ✗ |
+| 2015-03-20 | $67.10 | SAP Q4 2014 results release | 2.00 | -0.92 | 3.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +39.1% | +22.3pp | +15.7% | ✗ |
+| 2015-03-27 | $66.35 | SAP Q4 2014 results release | 2.00 | -0.88 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +38.1% | +20.3pp | +17.6% | ✗ |
+| 2015-04-02 | $67.07 | SAP Q4 2014 results release | 2.00 | -0.92 | 3.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.5% | +22.0pp | +16.8% | ✗ |
+| 2015-04-10 | $69.05 | SAP Q4 2014 results release | 2.00 | -1.10 | 3.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.1% | +19.9pp | +14.2% | ✗ |
+| 2015-04-17 | $66.61 | SAP Q4 2014 results release | 2.00 | -0.89 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.1% | +23.1pp | +18.8% | ✗ |
+| 2015-04-22 | $69.14 | SAP Q1 2015 results release | 2.55 | -0.55 | 3.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.8% | +19.2pp | +15.0% | ✗ |
+| 2015-04-30 | $67.93 | SAP Q1 2015 results release | 2.55 | -0.41 | 3.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +38.8% | +20.4pp | +17.7% | ✗ |
+| 2015-05-08 | $67.92 | SAP Q1 2015 results release | 2.55 | -0.41 | 3.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.0% | +24.6pp | +18.4% | ✗ |
+| 2015-05-15 | $67.48 | SAP Q1 2015 results release | 2.55 | -0.38 | 3.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.8% | +27.5pp | +20.0% | ✗ |
+| 2015-05-22 | $68.02 | SAP Q1 2015 results release | 2.55 | -0.41 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.7% | +25.1pp | +19.7% | ✗ |
+| 2015-05-29 | $67.39 | SAP Q1 2015 results release | 2.55 | -0.38 | 3.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.9% | +26.2pp | +21.5% | ✗ |
+| 2015-06-05 | $66.31 | SAP Q1 2015 results release | 2.55 | -0.32 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +48.5% | +28.0pp | +24.1% | ✗ |
+| 2015-06-12 | $65.41 | SAP Q1 2015 results release | 2.55 | -0.28 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.2% | +25.1pp | +26.5% | ✗ |
+| 2015-06-19 | $63.99 | SAP Q1 2015 results release | 2.55 | -0.20 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.9% | +32.6pp | +30.2% | ✗ |
+| 2015-06-26 | $65.67 | SAP Q1 2015 results release | 2.55 | -0.31 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +49.4% | +29.1pp | +27.6% | ✗ |
+| 2015-07-03 | $62.46 | SAP Q1 2015 results release | 2.55 | -0.08 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +49.8% | +28.6pp | +35.0% | ✗ |
+| 2015-07-10 | $64.81 | SAP Q1 2015 results release | 2.55 | -0.26 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.6% | +23.4pp | +30.8% | ✗ |
+| 2015-07-17 | $68.40 | SAP Q1 2015 results release | 2.55 | -0.45 | 3.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.5% | +16.7pp | +24.5% | ✗ |
+| 2015-07-22 | $66.83 | SAP Q2 2015 results release | 2.50 | -0.45 | 3.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.6% | +15.5pp | +27.8% | ✗ |
+| 2015-07-31 | $65.26 | SAP Q2 2015 results release | 2.50 | -0.36 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.0% | +20.5pp | +31.3% | ✗ |
+| 2015-08-07 | $65.54 | SAP Q2 2015 results release | 2.50 | -0.39 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.0% | +18.5pp | +31.1% | ✗ |
+| 2015-08-14 | $63.21 | SAP Q2 2015 results release | 2.50 | -0.24 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.9% | +23.9pp | +36.3% | ✗ |
+| 2015-08-21 | $59.96 | SAP Q2 2015 results release | 2.50 | +0.03 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +51.9% | +24.6pp | +44.1% | ✗ |
+| 2015-08-28 | $60.17 | SAP Q2 2015 results release | 2.50 | +0.02 | 1.71x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +50.0% | +22.7pp | +43.9% | ✗ |
+| 2015-09-04 | $58.22 | SAP Q2 2015 results release | 2.50 | +0.18 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +55.1% | +21.7pp | +49.0% | ✗ |
+| 2015-09-11 | $57.94 | SAP Q2 2015 results release | 2.50 | +0.21 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +62.5% | +31.3pp | +50.1% | ✗ |
+| 2015-09-18 | $57.56 | SAP Q2 2015 results release | 2.50 | +0.23 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +64.2% | +31.7pp | +51.5% | ✗ |
+| 2015-09-25 | $57.32 | SAP Q2 2015 results release | 2.50 | +0.25 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +64.5% | +30.6pp | +52.5% | ✗ |
+| 2015-10-02 | $57.69 | SAP Q2 2015 results release | 2.50 | +0.22 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +67.2% | +33.1pp | +52.0% | ✗ |
+| 2015-10-09 | $60.42 | SAP Q2 2015 results release | 2.50 | -0.01 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +61.9% | +31.2pp | +45.5% | ✗ |
+| 2015-10-16 | $66.12 | SAP release on its preliminary third quarter 2015 results | 2.50 | -0.44 | 2.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.7% | +16.6pp | +33.4% | ✗ |
+| 2015-10-21 | $67.56 | SAP Q3 2015 results release | 2.30 | -0.71 | 3.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.5% | +12.6pp | +31.0% | ✗ |
+| 2015-10-30 | $71.88 | SAP Q3 2015 results release | 2.30 | -0.94 | 6.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.2% | +11.3pp | +23.6% | ✗ |
+| 2015-11-06 | $73.14 | SAP Q3 2015 results release | 2.30 | -0.97 | 7.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.4% | +11.8pp | +22.0% | ✗ |
+| 2015-11-13 | $72.99 | SAP Q3 2015 results release | 2.30 | -0.97 | 7.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | +2.7pp | +22.8% | ✗ |
+| 2015-11-20 | $74.85 | SAP Q3 2015 results release | 2.30 | -1.02 | 11.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.8% | +5.0pp | +20.2% | ✗ |
+| 2015-11-27 | $74.54 | SAP Q3 2015 results release | 2.30 | -1.01 | 10.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.4% | +4.8pp | +21.2% | ✗ |
+| 2015-12-04 | $71.76 | SAP Q3 2015 results release | 2.30 | -0.94 | 6.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | +4.4pp | +26.3% | ✗ |
+| 2015-12-11 | $70.55 | SAP Q3 2015 results release | 2.30 | -0.90 | 5.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.6% | +1.2pp | +28.9% | ✗ |
+| 2015-12-18 | $72.28 | SAP Q3 2015 results release | 2.30 | -0.95 | 6.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.6% | +0.8pp | +26.3% | ✗ |
+| 2015-12-25 | $73.00 | SAP Q3 2015 results release | 2.30 | -0.97 | 7.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.8% | -1.8pp | +25.4% | ✗ |
+| 2015-12-30 | $73.38 | SAP Q3 2015 results release | 2.30 | -0.98 | 8.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.6% | -3.5pp | +24.9% | ✓ |
+| 2016-01-08 | $71.05 | SAP Q3 2015 results release | 2.30 | -0.92 | 5.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.9% | -8.7pp | +29.4% | ✗ |
+| 2016-01-15 | $70.68 | SAP release on its preliminary 2015 results | 2.30 | -0.86 | 5.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.8% | -22.1pp | +30.3% | ✓ |
+| 2016-01-22 | $72.00 | SAP Q4 2015 results release | 2.35 | -1.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.8% | -22.5pp | +28.1% | ✓ |
+| 2016-01-29 | $73.19 | SAP Q4 2015 results release | 2.35 | -1.14 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.1% | -22.7pp | +26.2% | ✓ |
+| 2016-02-05 | $67.96 | SAP Q4 2015 results release | 2.35 | -1.00 | 13.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.2% | -13.2pp | +36.0% | ✗ |
+| 2016-02-12 | $65.29 | SAP Q4 2015 results release | 2.35 | -0.93 | 6.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.2% | -15.9pp | +41.6% | ✓ |
+| 2016-02-19 | $69.58 | SAP Q4 2015 results release | 2.35 | -1.05 | 30.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.0% | -23.1pp | +32.7% | ✓ |
+| 2016-02-26 | $70.24 | SAP Q4 2015 results release | 2.35 | -1.06 | 58.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.2% | -23.0pp | +31.4% | ✓ |
+| 2016-03-04 | $69.89 | SAP Q4 2015 results release | 2.35 | -1.05 | 39.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.4% | -17.5pp | +32.0% | ✓ |
+| 2016-03-11 | $69.97 | SAP Q4 2015 results release | 2.35 | -1.06 | 42.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.8% | -12.4pp | +31.7% | ✓ |
+| 2016-03-18 | $71.03 | SAP Q4 2015 results release | 2.35 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.4% | -12.4pp | +29.7% | ✓ |
+| 2016-03-24 | $70.84 | SAP Q4 2015 results release | 2.35 | -1.09 | 280.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | -9.6pp | +29.9% | ✓ |
+| 2016-04-01 | $70.07 | SAP Q4 2015 results release | 2.35 | -1.07 | 47.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.7% | -7.0pp | +31.2% | ✓ |
+| 2016-04-08 | $67.51 | SAP Q4 2015 results release | 2.35 | -1.00 | 11.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.6% | +0.0pp | +36.0% | ✗ |
+| 2016-04-15 | $69.70 | SAP release on its preliminary first quarter 2016 results | 2.35 | -1.06 | 33.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.7% | -2.5pp | +31.6% | ✓ |
+| 2016-04-21 | $71.11 | SAP release on its preliminary first quarter 2016 results | 1.75 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.0% | -7.0pp | +28.9% | ✓ |
+| 2016-04-29 | $68.32 | SAP release on its preliminary first quarter 2016 results | 1.75 | -1.62 | 15.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.2% | +4.5pp | +34.1% | ✗ |
+| 2016-05-06 | $67.37 | SAP release on its preliminary first quarter 2016 results | 1.75 | -1.59 | 11.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.2% | +11.4pp | +36.0% | ✗ |
+| 2016-05-13 | $68.49 | SAP release on its preliminary first quarter 2016 results | 1.75 | -1.62 | 16.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.1% | +6.2pp | +33.9% | ✗ |
+| 2016-05-20 | $69.44 | SAP release on its preliminary first quarter 2016 results | 1.75 | -1.65 | 27.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.8% | +5.2pp | +32.1% | ✗ |
+| 2016-05-27 | $72.77 | SAP release on its preliminary first quarter 2016 results | 1.75 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.1% | +4.2pp | +26.1% | ✗ |
+| 2016-06-03 | $71.56 | SAP release on its preliminary first quarter 2016 results | 1.75 | -1.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.7% | +5.1pp | +28.3% | ✗ |
+| 2016-06-10 | $69.66 | SAP release on its preliminary first quarter 2016 results | 1.75 | -1.66 | 32.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.0% | +11.1pp | +31.9% | ✗ |
+| 2016-06-17 | $67.77 | SAP release on its preliminary first quarter 2016 results | 1.75 | -1.60 | 12.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.0% | +18.2pp | +35.8% | ✗ |
+| 2016-06-24 | $67.11 | SAP release on its preliminary first quarter 2016 results | 1.75 | -1.58 | 10.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.3% | +14.4pp | +37.3% | ✗ |
+| 2016-07-01 | $67.40 | SAP release on its preliminary first quarter 2016 results | 1.75 | -1.60 | 11.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.7% | +17.0pp | +36.9% | ✗ |
+| 2016-07-08 | $69.37 | SAP release on its preliminary first quarter 2016 results | 1.75 | -1.65 | 26.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.2% | +13.2pp | +33.2% | ✗ |
+| 2016-07-15 | $71.19 | SAP release on its preliminary first quarter 2016 results | 1.75 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.1% | +14.1pp | +30.1% | ✗ |
+| 2016-07-21 | $76.67 | SAP release on its preliminary first quarter 2016 results | 2.10 | -1.48 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.9% | +0.1pp | +21.1% | ✗ |
+| 2016-07-29 | $78.41 | SAP release on its preliminary first quarter 2016 results | 2.10 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.9% | +0.9pp | +18.7% | ✗ |
+| 2016-08-05 | $77.65 | SAP release on its preliminary first quarter 2016 results | 2.10 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.9% | -2.5pp | +20.1% | ✓ |
+| 2016-08-12 | $78.56 | SAP release on its preliminary first quarter 2016 results | 2.10 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.9% | -5.0pp | +19.0% | ✓ |
+| 2016-08-19 | $78.01 | SAP release on its preliminary first quarter 2016 results | 2.10 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.1% | -0.7pp | +20.1% | ✗ |
+| 2016-08-26 | $78.08 | SAP release on its preliminary first quarter 2016 results | 2.10 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.6% | -0.1pp | +20.4% | ✗ |
+| 2016-09-02 | $80.40 | SAP release on its preliminary first quarter 2016 results | 2.10 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.2% | -5.1pp | +17.3% | ✗ |
+| 2016-09-09 | $78.85 | SAP release on its preliminary first quarter 2016 results | 2.10 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.9% | -8.4pp | +19.9% | ✓ |
+| 2016-09-16 | $77.81 | SAP release on its preliminary first quarter 2016 results | 2.10 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.3% | -3.0pp | +21.8% | ✗ |
+| 2016-09-23 | $81.63 | SAP release on its preliminary first quarter 2016 results | 2.10 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.8% | -8.9pp | +16.3% | ✓ |
+| 2016-09-30 | $80.92 | SAP release on its preliminary first quarter 2016 results | 2.10 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.3% | -4.7pp | +17.7% | ✗ |
+| 2016-10-07 | $80.13 | SAP release on its preliminary first quarter 2016 results | 2.10 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.4% | -5.0pp | +19.1% | ✗ |
+| 2016-10-14 | $78.96 | SAP release on its preliminary first quarter 2016 results | 2.10 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.6% | -6.5pp | +21.0% | ✓ |
+| 2016-10-21 | $81.98 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.5% | -14.2pp | +16.6% | ✓ |
+| 2016-10-28 | $80.66 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.85 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.6% | -10.9pp | +18.4% | ✓ |
+| 2016-11-04 | $77.10 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.9% | -9.2pp | +23.8% | ✓ |
+| 2016-11-11 | $76.45 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.0% | -4.9pp | +24.7% | ✓ |
+| 2016-11-18 | $78.29 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.5% | -9.2pp | +21.7% | ✓ |
+| 2016-11-25 | $80.87 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.8% | -9.5pp | +17.6% | ✓ |
+| 2016-12-02 | $76.94 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.6% | -8.3pp | +23.5% | ✓ |
+| 2016-12-09 | $79.87 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.81 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.3% | -6.4pp | +18.8% | ✓ |
+| 2016-12-16 | $81.43 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.85 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.7% | -5.8pp | +16.4% | ✓ |
+| 2016-12-23 | $82.01 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.86 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.6% | -2.4pp | +15.4% | ✓ |
+| 2016-12-30 | $82.81 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.2% | -7.1pp | +14.2% | ✓ |
+| 2017-01-06 | $83.66 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.89 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.5% | -9.0pp | +12.9% | ✓ |
+| 2017-01-13 | $84.18 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.9% | -9.6pp | +12.1% | ✓ |
+| 2017-01-20 | $83.80 | SAP release on its preliminary first quarter 2016 results | 1.80 | -1.89 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.3% | -7.6pp | +12.6% | ✓ |
+| 2017-01-25 | $84.66 | SAP Q4 2015 results release | 2.15 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.6% | -7.5pp | +11.4% | ✓ |
+| 2017-02-03 | $85.48 | SAP Q4 2015 results release | 2.15 | -1.34 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.3% | -12.8pp | +10.4% | ✓ |
+| 2017-02-10 | $86.28 | SAP Q4 2015 results release | 2.15 | -1.36 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.3% | -11.8pp | +9.5% | ✓ |
+| 2017-02-17 | $86.89 | SAP Q4 2015 results release | 2.15 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.6% | -10.6pp | +9.0% | ✓ |
+| 2017-02-24 | $87.97 | SAP Q4 2015 results release | 2.15 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.5% | -10.6pp | +7.9% | ✓ |
+| 2017-03-03 | $89.28 | - | 2.15 | -1.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.3% | -12.5pp | +6.5% | ✓ |
+| 2017-03-10 | $89.03 | - | 2.15 | -1.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.4% | -9.3pp | +7.0% | ✓ |
+| 2017-03-17 | $90.95 | - | 2.15 | -1.44 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.1% | -10.8pp | +4.9% | ✓ |
+| 2017-03-24 | $90.80 | - | 2.15 | -1.44 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.6% | -12.1pp | +5.4% | ✓ |
+| 2017-03-31 | $91.98 | - | 2.15 | -1.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.9% | -9.3pp | +4.4% | ✓ |
+| 2017-04-07 | $91.79 | - | 2.15 | -1.46 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.6% | -12.4pp | +4.9% | ✓ |
+| 2017-04-13 | $91.10 | - | 2.15 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.0% | -17.1pp | +6.0% | ✓ |
+| 2017-04-21 | $90.92 | - | 2.15 | -1.44 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.4% | -14.5pp | +6.5% | ✓ |
+| 2017-04-26 | $92.45 | - | 2.35 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.5% | -0.8pp | +5.1% | ✓ |
+| 2017-05-05 | $93.84 | - | 2.35 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.9% | -2.9pp | +3.9% | ✓ |
+| 2017-05-12 | $94.66 | - | 2.35 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.9% | -6.8pp | +3.3% | ✓ |
+| 2017-05-19 | $94.10 | - | 2.35 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.9% | +0.7pp | +4.2% | ✗ |
+| 2017-05-26 | $94.82 | - | 2.35 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.9% | +1.7pp | +3.8% | ✗ |
+| 2017-06-02 | $96.10 | - | 2.35 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.9% | +1.0pp | +2.8% | ✗ |
+| 2017-06-09 | $96.00 | - | 2.35 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.5% | -0.8pp | +3.1% | ✓ |
+| 2017-06-16 | $94.40 | - | 2.35 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.3% | +0.5pp | +5.0% | ✗ |
+| 2017-06-23 | $95.93 | - | 2.35 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.6% | +1.4pp | +3.7% | ✗ |
+| 2017-06-30 | $91.45 | - | 2.35 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.2% | +9.8pp | +9.2% | ✗ |
+| 2017-07-07 | $90.36 | - | 2.35 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.1% | +11.6pp | +11.1% | ✗ |
+| 2017-07-14 | $91.34 | - | 2.35 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.7% | +9.1pp | +10.3% | ✗ |
+| 2017-07-21 | $88.88 | - | 1.80 | -1.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.3% | +4.7pp | +13.7% | ✗ |
+| 2017-07-28 | $90.30 | - | 1.80 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.6% | +3.1pp | +12.2% | ✗ |
+| 2017-08-04 | $91.44 | - | 1.80 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.8% | +0.3pp | +11.0% | ✗ |
+| 2017-08-11 | $88.43 | - | 1.80 | -1.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.2% | -0.5pp | +15.0% | ✓ |
+| 2017-08-18 | $89.24 | - | 1.80 | -1.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.5% | +0.2pp | +14.1% | ✗ |
+| 2017-08-25 | $88.35 | - | 1.80 | -1.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.7% | +3.0pp | +15.3% | ✗ |
+| 2017-09-01 | $88.60 | - | 1.80 | -1.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.8% | +3.7pp | +15.1% | ✗ |
+| 2017-09-08 | $90.54 | - | 1.80 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.1% | +1.1pp | +12.8% | ✗ |
+| 2017-09-15 | $92.01 | - | 1.80 | -1.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.4% | -4.1pp | +11.1% | ✓ |
+| 2017-09-22 | $92.09 | - | 1.80 | -1.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.4% | -1.3pp | +11.1% | ✓ |
+| 2017-09-29 | $92.69 | - | 1.80 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.4% | -2.3pp | +10.5% | ✓ |
+| 2017-10-06 | $94.30 | - | 1.80 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.3% | -5.6pp | +8.6% | ✓ |
+| 2017-10-13 | $95.12 | - | 1.80 | -1.81 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.7% | +4.3pp | +7.8% | ✗ |
+| 2017-10-20 | $95.22 | - | 1.95 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.7% | +4.7pp | +8.0% | ✗ |
+| 2017-10-27 | $98.32 | - | 1.95 | -1.71 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.2% | +3.1pp | +5.2% | ✗ |
+| 2017-11-03 | $98.85 | - | 1.95 | -1.71 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.9% | +1.4pp | +5.1% | ✗ |
+| 2017-11-10 | $96.26 | - | 1.95 | -1.66 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.1% | +7.3pp | +8.5% | ✗ |
+| 2017-11-17 | $96.51 | - | 1.95 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.0% | +5.1pp | +8.9% | ✗ |
+| 2017-11-24 | $97.25 | - | 1.95 | -1.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.3% | +5.8pp | +8.7% | ✗ |
+| 2017-12-01 | $93.17 | - | 1.95 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.6% | +12.8pp | +14.2% | ✗ |
+| 2017-12-08 | $95.54 | - | 1.95 | -1.63 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.9% | +8.4pp | +12.0% | ✗ |
+| 2017-12-15 | $97.35 | - | 1.95 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.5% | +8.0pp | +10.6% | ✗ |
+| 2017-12-22 | $94.58 | - | 1.95 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.9% | +7.0pp | +14.5% | ✗ |
+| 2017-12-29 | $93.45 | - | 1.95 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.0% | +8.0pp | +16.2% | ✗ |

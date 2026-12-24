@@ -5984,7 +5984,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Details: retro/README.md, "PANW". `FINDINGS.md` and the outcomes are hindsight only.
 <!-- PANW notes end -->
 <!-- SAP notes start -->
-  SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2013-12-30, 314 weekly dates).
+  SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2017-12-29, 522 weekly dates).
   Facts only from its 20-Fs and results 6-Ks. Calendar years; U.S. GAAP diluted EPS to the FY2009 20-F, then IFRS from FY2006, years printed before the bonus shares of December
   2006 divided by four. Yahoo's closes before 2000-01-03 are a third too high (divided by nine, not twelve): `price_series_fix` corrects them in `build_sap.py` only, retro_tool.py is unchanged.
   No outlook gives EPS, so the last full year's stands. BASE is the outlook for software and software-related service revenue at constant currencies plus the operating margin step; from 2008-10-28 the
@@ -5994,7 +5994,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013 (209 dates): the FY2009 20-F (2010-03-26) is the seam, IFRS for FY2006 on and U.S. GAAP before. The TomorrowNow provision stays in EPS both ways (FY2010 EUR 1.52, FY2011 EUR 2.89),
   because SAP prints only its effect a share; the step to FY2011's figure makes 2012 CHEAP (also without TomorrowNow). Operating profit outlooks in euros (2012, 2013) give no margin step; "at least 10%" ends the range (`growth_ends`). A release on a
   weekly date needs evidence of its hour. Announced dividends are `dividends` records; the special EUR 0.35 is no rate. CLOUD is on the watch list from 2012-11-02 (`theme_reads`). CHEAP 149, FAIR 44, RICH 16.
-  Regenerate the sheet with gen_sap_2010.py, never gen_sap.py without --check.
+  2014-2017 (208 dates): SAP SE from 2014-07-08 (`company_names`). IFRS EPS as published, no year out (FY2014 litigation, FY2015 restructuring of EUR 621M). From 2015-01-20 the outlook's line is cloud and
+  software revenue, without premium support (field `line` on outlooks and prints). Operating profit outlooks in euros: no margin step. ECOMMERCE, STREAMING and ENERGY_TRANSITION are read as out of scope. RICH 150,
+  FAIR 42, CHEAP 16; RICH on every date from 2015-10-16, so the class says nothing about timing there. Non-IFRS EPS would move 99 classes, a five-year window 43.
+  Regenerate the sheet with gen_sap_2014.py, never the two earlier generators without --check.
 <!-- SAP notes end -->
 <!-- CSCO notes start -->
   CSCO (Cisco Systems, Inc., Nasdaq: CSCO, CIK 858877), the hundred-and-seventy-second ticker, sits in `staging/retrospective/CSCO` (2008-01-04 to 2009-12-31, 105 dates,

@@ -1,4 +1,4 @@
-# SAP: findings (HINDSIGHT), 2008-2009 and 2010-2013
+# SAP: findings (HINDSIGHT), 2008-2009, 2010-2013 and 2014-2017
 
 **Everything below is hindsight.** It was written after the 105 models were built, validated, firewalled, committed and pushed (retro/README.md, "SAP"). These are hypotheses for the live model, to be
 tested on other tickers and periods. None may feed `retro/facts/SAP.json`, `retro/build_sap.py`, the engine or any rule of any ticker (CLAUDE.md, "Tickers are separate"). Tables:
@@ -183,3 +183,121 @@ Largest fall within two years, deepest and mildest (%): -21.5 and -19.4
 1-year total returns, lowest and highest (%): -14.9 and 13.3. Two-year excess over SPY: -51.8 to 7.6
 
 Largest fall within two years, deepest and mildest (%): -21.5 and -18.6
+
+# 2014-2017 (HINDSIGHT)
+
+Written after the 208 models of this range were built, validated, firewalled, committed and pushed (retro/README.md, "SAP 2014-2017"). The same rules hold as above: hypotheses only, never inputs. Tables:
+`python3 retro/generators/sap/findings_tables.py 2014,2015,2016,2017`. Returns are in euros with dividends in; the benchmark is SPY in dollars.
+
+## What happened, in one paragraph
+
+The share went from €61.00 (2014-01-10) to €93.45 (2017-12-29), with a low of €51.87 (2014-10-21) and a high of €98.85 (2017-11-03) on the weekly dates. No date lost money over two years: those of 2014 returned
++16% to +62%, those of 2015 +31% to +67%, those of 2016 +8% to +57% and those of 2017 +7% to +39%. 106 of 208 cleared the 15%/yr hurdle (27, 52, 22 and 5 by year), 143 beat SPY (51, 51, 14 and 27) and the
+call check held on 84 (28 of 51, 2 of 53, 29 of 52 and 25 of 52).
+
+## Observations (hypotheses)
+
+1. **RICH came far too early.** The 34 RICH dates before 2015-10-16 returned a median of +41%, all beat SPY and the call held on none. AVOID at €62.84 on 2015-02-27 was followed by €98.85 on 2017-11-03.
+   The multiple measured against a standing EPS that did not grow (€2.78, 2.74, 2.56) while the price followed something else: SAP's non-IFRS EPS rose every year (€3.35 to €3.89). The sensitivity fixed before the
+   outcomes already showed that this basis moves 99 classes, all cheaper. Hypothesis: where reported EPS is held down by purchase accounting, share-based pay and restructuring, a RICH call on it needs a second look.
+   This is one company and one bull market; it is no reason to change the EPS rule here.
+2. **One class for 116 weeks.** From 2015-10-16 every date is RICH and AVOID; the two-year returns run from +7% to +57%, 51 beat SPY and 38 cleared the hurdle. As in 2008-2009, when every date was CHEAP, a class that
+   never changes carries no timing.
+3. **CHEAP was right and rare.** All 16 CHEAP dates (€52 to €57, 15 of them in 2014) beat SPY and the call held on all; the median return was +34%. But the 42 FAIR dates did better (median +45%, all 42 beat SPY), so the order of
+   the classes says little.
+4. **The adjusted gap ranked better than the class.** Its rank correlation with the two-year return is +0.51 over the range and +0.91 within 2015, against -0.54 and -0.89 for the price alone. Within a year the gap
+   mostly restates the price, as before; within 2016 and 2017, once ratio B is infinite, it ranks hardly at all (+0.17 and +0.08).
+5. **The best entries followed bad news.** The highest two-year returns start between 2015-09-04 and 2015-10-09 (€57 to €60, down from €66 in early August) and in October 2014 (€52 to €55, after SAP cut its profit outlook).
+   The model called them FAIR or CHEAP: right in direction, modest in tone.
+6. **Late RICH was half right.** The call held on 55 of the 116 dates from 2015-10-16, most of them from January to April 2016 and from October 2016 to April 2017. It held because the share lagged the hurdle and
+   SPY, not because it fell: no date lost money.
+
+One long re-rating of one company: 208 overlapping weekly dates are about two independent two-year windows, not evidence for a rule.
+
+## Tables
+
+### 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-01-10) | 1 | +19.9% | +19.9% to +19.9% | 0 | 1 | +7.2% | 0 |
+| class RICH, legacy tier WATCHLIST (2014-01-17 to 2014-09-12) | 6 | +34.7% | +19.9% to +38.3% | 4 | 6 | +17.1% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2014-01-22 to 2014-12-23) | 27 | +27.7% | +15.7% to +48.5% | 12 | 27 | +19.8% | 13 |
+| class CHEAP, legacy tier ACCUMULATE (2014-01-31 to 2014-11-14) | 13 | +32.9% | +25.0% to +52.9% | 7 | 13 | +23.1% | 13 |
+| class CHEAP, legacy tier BUY (2014-03-14 to 2014-10-21) | 2 | +62.4% | +34.7% to +62.4% | 2 | 2 | +40.4% | 2 |
+| class RICH, legacy tier ACCUMULATE (2014-08-22 to 2014-09-19) | 2 | +41.1% | +36.2% to +41.1% | 2 | 2 | +23.3% | 0 |
+| FY13E €2.37 (2014-01-10 to 2014-01-17) | 2 | +19.9% | +19.9% to +19.9% | 0 | 2 | +8.2% | 0 |
+| FY14E €2.79 (2014-01-22 to 2014-03-14) | 8 | +25.7% | +15.7% to +34.7% | 2 | 8 | +17.0% | 7 |
+| FY14E €2.78 (2014-03-21 to 2014-12-23) | 41 | +35.3% | +19.8% to +62.4% | 25 | 41 | +20.9% | 21 |
+| latest print Q3 FY13 (2014-01-10 to 2014-01-17) | 2 | +19.9% | +19.9% to +19.9% | 0 | 2 | +8.2% | 0 |
+| latest print Q4 FY13 (2014-01-22 to 2014-04-11) | 12 | +25.0% | +15.7% to +34.7% | 2 | 12 | +17.0% | 11 |
+| latest print Q1 FY14 (2014-04-17 to 2014-07-11) | 13 | +27.7% | +19.8% to +33.9% | 2 | 13 | +20.5% | 11 |
+| latest print Q2 FY14 (2014-07-18 to 2014-10-17) | 14 | +40.1% | +22.9% to +52.3% | 13 | 14 | +20.9% | 2 |
+| latest print Q3 FY14 (2014-10-21 to 2014-12-23) | 10 | +46.1% | +39.7% to +62.4% | 10 | 10 | +32.5% | 4 |
+
+3y (51 dates with one): 48 of 51 cleared, 51 beat SPY; range +42.9% to +90.3%
+
+1-year total returns, lowest and highest (%): -9.0 and 38.6. Two-year excess over SPY: 5.1 to 47.7
+
+Largest fall within two years, deepest and mildest (%): -21.0 and -21.0
+
+### 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier ACCUMULATE (2015-01-02 to 2015-01-21) | 3 | +49.3% | +47.3% to +55.9% | 3 | 3 | +29.7% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2015-01-09 to 2015-01-09) | 1 | +58.8% | +58.8% to +58.8% | 1 | 1 | +36.5% | 1 |
+| class FAIR, legacy tier WATCHLIST (2015-01-30 to 2015-10-09) | 12 | +55.1% | +46.6% to +67.2% | 12 | 12 | +45.5% | 0 |
+| class RICH, legacy tier AVOID (2015-02-27 to 2015-12-30) | 37 | +40.5% | +30.6% to +52.9% | 36 | 35 | +23.6% | 1 |
+| FY14E €2.78 (2015-01-02 to 2015-01-16) | 3 | +49.3% | +47.3% to +58.8% | 3 | 3 | +29.7% | 1 |
+| FY15E €2.74 (2015-01-21 to 2015-12-30) | 50 | +43.7% | +30.6% to +67.2% | 49 | 48 | +26.3% | 1 |
+| latest print Q3 FY14 (2015-01-02 to 2015-01-16) | 3 | +49.3% | +47.3% to +58.8% | 3 | 3 | +29.7% | 1 |
+| latest print Q4 FY14 (2015-01-21 to 2015-04-17) | 13 | +43.2% | +36.1% to +55.9% | 13 | 13 | +21.2% | 0 |
+| latest print Q1 FY15 (2015-04-22 to 2015-07-17) | 13 | +44.8% | +34.8% to +52.9% | 13 | 13 | +24.1% | 0 |
+| latest print Q2 FY15 (2015-07-22 to 2015-10-16) | 13 | +51.9% | +36.6% to +67.2% | 13 | 13 | +44.1% | 0 |
+| latest print Q3 FY15 (2015-10-21 to 2015-12-30) | 11 | +34.8% | +30.6% to +44.5% | 10 | 9 | +24.9% | 1 |
+
+3y (53 dates with one): 25 of 53 cleared, 39 beat SPY; range +22.7% to +93.3%
+
+1-year total returns, lowest and highest (%): -0.6 and 44.4. Two-year excess over SPY: -3.5 to 43.6
+
+Largest fall within two years, deepest and mildest (%): -21.0 and -12.6
+
+### 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 52 | +30.9% | +8.2% to +57.0% | 22 | 14 | +28.1% | 29 |
+| FY15E €2.74 (2016-01-08 to 2016-01-15) | 2 | +38.9% | +30.8% to +38.9% | 1 | 0 | +30.3% | 1 |
+| FY16E €2.56 (2016-01-22 to 2016-12-30) | 50 | +30.9% | +8.2% to +57.0% | 21 | 14 | +26.2% | 28 |
+| latest print Q3 FY15 (2016-01-08 to 2016-01-15) | 2 | +38.9% | +30.8% to +38.9% | 1 | 0 | +30.3% | 1 |
+| latest print Q4 FY15 (2016-01-22 to 2016-04-15) | 13 | +29.1% | +21.4% to +32.2% | 1 | 0 | +31.6% | 11 |
+| latest print Q1 FY16 (2016-04-21 to 2016-07-15) | 13 | +45.2% | +25.0% to +57.0% | 12 | 12 | +33.2% | 1 |
+| latest print Q2 FY16 (2016-07-21 to 2016-10-14) | 13 | +33.4% | +27.6% to +37.3% | 8 | 2 | +19.9% | 5 |
+| latest print Q3 FY16 (2016-10-21 to 2016-12-30) | 11 | +18.6% | +8.2% to +28.0% | 0 | 0 | +18.4% | 11 |
+
+3y (52 dates with one): 23 of 52 cleared, 33 beat SPY; range +27.9% to +87.6%
+
+1-year total returns, lowest and highest (%): 11.8 and 44.8. Two-year excess over SPY: -23.1 to 18.2
+
+Largest fall within two years, deepest and mildest (%): -20.4 and -11.3
+
+### 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +23.3% | +6.5% to +39.1% | 5 | 27 | +9.0% | 25 |
+| FY16E €2.56 (2017-01-06 to 2017-01-20) | 3 | +8.9% | +6.5% to +14.3% | 0 | 0 | +12.6% | 3 |
+| FY17E €3.03 (2017-01-25 to 2017-02-24) | 5 | +11.5% | +9.3% to +12.6% | 0 | 0 | +9.5% | 5 |
+| FY17E €3.04 (2017-03-03 to 2017-12-29) | 44 | +23.9% | +9.3% to +39.1% | 5 | 27 | +8.6% | 17 |
+| latest print Q3 FY16 (2017-01-06 to 2017-01-20) | 3 | +8.9% | +6.5% to +14.3% | 0 | 0 | +12.6% | 3 |
+| latest print Q4 FY16 (2017-01-25 to 2017-04-21) | 13 | +11.6% | +9.3% to +14.9% | 0 | 0 | +6.5% | 13 |
+| latest print Q1 FY17 (2017-04-26 to 2017-07-14) | 12 | +24.9% | +17.9% to +39.1% | 3 | 8 | +4.2% | 4 |
+| latest print Q2 FY17 (2017-07-21 to 2017-10-13) | 13 | +23.5% | +14.3% to +29.6% | 0 | 8 | +12.2% | 5 |
+| latest print Q3 FY17 (2017-10-20 to 2017-12-29) | 11 | +30.5% | +23.9% to +35.6% | 2 | 11 | +8.9% | 0 |
+
+3y (52 dates with one): 10 of 52 cleared, 22 beat SPY; range -0.4% to +64.6%
+
+1-year total returns, lowest and highest (%): -7.1 and 19.3. Two-year excess over SPY: -17.1 to 12.8
+
+Largest fall within two years, deepest and mildest (%): -21.8 and -21.8
