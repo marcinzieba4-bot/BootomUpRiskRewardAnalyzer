@@ -156,4 +156,4 @@ if __name__ == "__main__":
         r = R[V[i][0]]
         ch = [d for d in dates if r[d][0] != base[d][0]]
         print(f"{i} {V[i][0]}: {len(ch)} classes {dict(Counter(f'{base[d][0]}->{r[d][0]}' for d in ch))} {ch[0] + '..' + ch[-1] if ch else ''}; "
-              f"{sum(r[d][1] != base[d][1] for d in dates)} tiers")
+              f"{sum(r[d][1] != base[d][1] for d in dates)} tiers; classes by year {dict(Counter(d[:4] for d in ch))}")
