@@ -27,6 +27,7 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | LRCX | 2010-2013 | session_01XUZFMmcf4vMtH6ooagGyNL | 12-24 10:37 | running |
 | NOW | 2018-2021 | session_01XUZFMiVHyWnxwXCdRvJ4nD | 12-24 10:40 | running |
 | CSCO | 2014-2017 | session_01XUZFMkQzpZ1KAT6np6ytAa | 12-24 10:57 | running |
+| INTU | 2014-2017 | session_01XUZFMnBiAPp2Gm3c41b4AY | 12-24 11:04 | running |
 
 ## Decisions given to sessions
 
