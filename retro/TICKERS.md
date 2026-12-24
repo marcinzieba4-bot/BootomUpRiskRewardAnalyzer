@@ -6178,7 +6178,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   RICH 185, FAIR 19, CHEAP 5 (December 2018); AVOID 182. A three-year window moves 74 classes, trailing EPS 36, FY2016 and FY2017 at derived figures 21, signals at BEAR 19, FY2020 at $2.34 18, FY2018 at $1.02 net 14, no guides 10, non-GAAP EPS 6.
 <!-- MRVL notes end -->
 <!-- ASML notes start -->
-  ASML (ASML Holding N.V., Euronext Amsterdam: ASML, Yahoo ASML.AS, euros; CIK 937966), the hundred-and-seventy-ninth ticker, sits in `staging/retrospective/ASML` (2008-2017, 522 weekly dates, none refused).
+  ASML (ASML Holding N.V., Euronext Amsterdam: ASML, Yahoo ASML.AS, euros; CIK 937966), the hundred-and-seventy-ninth ticker, sits in `staging/retrospective/ASML` (2008-2021, 731 weekly dates, none refused).
   Facts only from its 20-Fs and results 6-Ks (a release counts from its dateline). U.S. GAAP diluted EPS throughout. FY2003, a loss, takes the years before it: history from FY2004, P/E window from 2004-01-01.
   Yahoo's 8:9 factor of 2007-10-01 (nine shares for eight and EUR 2.04 repaid) is undone in `build_asml.py` only (`price_series_fix`): ASML restated no EPS or price for it, and the closes of 2004-2008 then equal the 20-Fs' tables to the cent.
   No outlook gives EPS, so the last full year's stands (EUR 0.74 through 2009). BASE takes the next quarter's net sales as a level, else the year's as a growth rate, else the latest quarter's growth; a one-sided "above" gives no figure
@@ -6192,4 +6192,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Aims for 2020 (EUR 10 billion, more than EUR 8 a share), bookings and backlog are words. The purchase of HMI closes for the models on 2017-01-18, the first release to say so. The 20-F for 2016 prints early 2016's prices less the dividend: the closes stay as traded.
   RICH 189, FAIR 17, CHEAP 2; AVOID on every date from 2014-06-06: the multiple (22 to 46 times the last full year's EPS) sets the class. A two-year P/E window would move 71 classes, the exchange of 2012 left in 31.
   No 20-F has the words of ECOMMERCE, STREAMING or ENERGY_TRANSITION. gen_asml_2014.py, sens_asml_2014.py.
+  2018-2021 (209 dates): €4.91, 6.08, 6.15 and 8.48. ASC 606 restates FY2016 to €3.64 and FY2017 to €4.79 from 2019-01-23, when the release's presentation first prints them (`restates`); no quarter of 2017 is restated, so 2018 is compared with it as printed.
+  The update of 2020-03-30 replaces January's outlook; the one withheld on 2020-04-15 gives no figure (`withheld`), so the last quarter's growth stands. Interim dividends from October 2019 state no rate for the year. The backlog leaves the tables in 2018, the price table the 20-F after FY2017.
+  RICH 198, FAIR 11; AVOID 195: 25 to 90 times the last full year's EPS. A two-year P/E window would move 61 classes, FY2009 kept 30, the outlooks as words 25. EV and CRYPTO: not in the 20-Fs. gen_asml_2018.py, sens_asml_2018.py.
 <!-- ASML notes end -->

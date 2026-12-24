@@ -1,6 +1,6 @@
 # ASML retrospective findings (hindsight)
 
-The dates of 2010-2013 and of 2014-2017 have their own parts at the end. This part: patterns seen in `outcome.json` for the 105 ASML weekly dates from 2008-01-04 to 2009-12-31 (ASML Holding N.V., Euronext Amsterdam, euros). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
+The dates of 2010-2013, of 2014-2017 and of 2018-2021 have their own parts at the end. This part: patterns seen in `outcome.json` for the 105 ASML weekly dates from 2008-01-04 to 2009-12-31 (ASML Holding N.V., Euronext Amsterdam, euros). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
 The outcomes were computed on 2026-12-24, only after the point-in-time build with its controls and sensitivities (ea7e30c622) and the README section with the firewall result (370a6d5b9a) were committed and pushed. All 6-month, 1-, 2- and 3-year horizons
 are complete. The 15%/yr hurdle is +32.2% over two years and +52.1% over three. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the benchmark, RICH should do neither. The benchmark is SPY in dollars, the stock is in euros.
 Medians of an even count take the upper middle value. The tables come from `python3 retro/generators/asml/findings_tables.py 2008,2009`.
@@ -237,3 +237,91 @@ with that correction: two-year returns rose by 0.1 to 0.7 points and three-year 
 - Weak outlooks marked good entries once more: 54 dates with a guided fall in sales returned a median of +73%, the 154 others +50%. The class rules read the same outlook as a reason for RICH.
 - Entry price ranked the two-year returns in 2014 to 2016 (Spearman -0.64, -0.86, -0.82) and the other way in 2017 (+0.72). The adjusted gap had the right sign in 2014 and 2015 (+0.44, +0.28) and the wrong one in 2016 and 2017 (-0.34, -0.71); over the four years it said nothing (-0.16).
 - One stock in one long rise: 208 overlapping weeks are about two independent two-year observations. As in 2010-2013, a market in which every date gained cannot test RICH.
+
+# 2018-2021 (hindsight)
+
+209 weekly dates, 2018-01-05 to 2021-12-31. The outcomes were computed on 2026-12-24, only after the build (00d10746be) and the README part with the firewall result (e2e67389cd) were committed and pushed. All horizons are complete. The tables come from
+`python3 retro/generators/asml/findings_tables.py 2018,2019,2020,2021`.
+
+| Class | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Call held |
+|---|---|---|---|---|---|---|
+| FAIR | 11 | +186.4% | +151.2% to +210.3% | 11 | 11 | 0 |
+| RICH | 198 | +74.7% | -23.2% to +263.6% | 146 | 175 | 23 |
+
+- **RICH failed on 175 of 198 dates.** All 23 on which it held lie between 2021-07-22 and 2021-12-31. AVOID kept its follower out of a rise from €152 to €707, and then, in the last five months, out of a fall.
+- **188 of 209 dates made money over two years,** 157 cleared the hurdle and 186 beat SPY, which itself returned -9.3% to +99.2%. Over three years 184 cleared the hurdle and 187 beat SPY. The 21 losses all start on 2021-08-06 or later.
+- **The way was not smooth.** 43 dates show a loss after one year (most of them from May 2021 on, down to -40%), and the largest fall inside two years was 48%.
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-11-30) | 47 | +81.5% | +28.2% to +147.9% | 46 | 47 | +39.6% | 0 |
+| class FAIR, legacy tier WATCHLIST (2018-11-23 to 2018-12-28) | 5 | +177.3% | +151.2% to +194.6% | 5 | 5 | +109.5% | 0 |
+| FY17E €3.44 (2018-01-05 to 2018-01-12) | 2 | +82.9% | +79.5% to +82.9% | 2 | 2 | +33.1% | 0 |
+| FY18E €4.91 (2018-01-18 to 2018-12-28) | 50 | +84.4% | +28.2% to +194.6% | 49 | 50 | +41.9% | 0 |
+| latest print Q3 FY17 (2018-01-05 to 2018-01-12) | 2 | +82.9% | +79.5% to +82.9% | 2 | 2 | +33.1% | 0 |
+| latest print Q4 FY17 (2018-01-18 to 2018-04-13) | 13 | +63.6% | +28.2% to +92.3% | 12 | 13 | +34.0% | 0 |
+| latest print Q1 FY18 (2018-04-19 to 2018-07-13) | 13 | +72.9% | +62.3% to +109.4% | 13 | 13 | +37.5% | 0 |
+| latest print Q2 FY18 (2018-07-19 to 2018-10-12) | 13 | +88.4% | +71.1% to +127.9% | 13 | 13 | +54.3% | 0 |
+| latest print Q3 FY18 (2018-10-18 to 2018-12-28) | 11 | +147.9% | +108.9% to +194.6% | 11 | 11 | +97.1% | 0 |
+
+- The label cost most here: AVOID on 47 dates at €146-186, and every one returned at least 28%. The eight FAIR dates from late November 2018 to January 2019 (€133-145) returned +151% to +210%, more than most RICH dates of the year, so the class did mark the low, but it never said CHEAP.
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2019-01-04 to 2019-01-18) | 3 | +208.1% | +198.8% to +210.3% | 3 | 3 | +118.8% | 0 |
+| class RICH, legacy tier AVOID (2019-01-24 to 2019-12-27) | 49 | +203.5% | +151.7% to +263.6% | 49 | 49 | +120.6% | 0 |
+| FY18E €4.91 (2019-01-04 to 2019-01-18) | 3 | +208.1% | +198.8% to +210.3% | 3 | 3 | +118.8% | 0 |
+| FY19E €6.08 (2019-01-24 to 2019-12-27) | 49 | +203.5% | +151.7% to +263.6% | 49 | 49 | +120.6% | 0 |
+| latest print Q3 FY18 (2019-01-04 to 2019-01-18) | 3 | +208.1% | +198.8% to +210.3% | 3 | 3 | +118.8% | 0 |
+| latest print Q4 FY18 (2019-01-24 to 2019-04-12) | 12 | +199.8% | +170.9% to +214.9% | 12 | 12 | +104.9% | 0 |
+| latest print Q1 FY19 (2019-04-18 to 2019-07-12) | 13 | +217.8% | +186.6% to +240.8% | 13 | 13 | +126.6% | 0 |
+| latest print Q2 FY19 (2019-07-18 to 2019-10-11) | 13 | +226.6% | +168.9% to +263.6% | 13 | 13 | +123.1% | 0 |
+| latest print Q3 FY19 (2019-10-17 to 2019-12-27) | 11 | +190.4% | +151.7% to +209.8% | 11 | 11 | +123.5% | 0 |
+
+- RICH failed on all 49 dates, by at least 106 points against SPY. The step from FAIR to RICH on 2019-01-24 came with the release that raised EPS to €6.08 and guided sales down 8%; the dates after it returned about as much as the FAIR ones before it.
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-12-31) | 50 | +66.5% | +23.7% to +168.5% | 46 | 50 | +93.2% | 0 |
+| class FAIR, legacy tier WATCHLIST (2020-03-13 to 2020-03-27) | 3 | +172.8% | +153.9% to +186.4% | 3 | 3 | +187.3% | 0 |
+| FY19E €6.08 (2020-01-03 to 2020-01-17) | 3 | +144.4% | +133.9% to +164.1% | 3 | 3 | +122.6% | 0 |
+| FY20E €6.15 (2020-01-23 to 2020-12-31) | 50 | +66.5% | +23.7% to +186.4% | 46 | 50 | +93.2% | 0 |
+| latest print Q3 FY19 (2020-01-03 to 2020-01-17) | 3 | +144.4% | +133.9% to +164.1% | 3 | 3 | +122.6% | 0 |
+| latest print Q4 FY19 (2020-01-23 to 2020-04-09) | 12 | +140.2% | +93.1% to +186.4% | 12 | 12 | +146.3% | 0 |
+| latest print Q1 FY20 (2020-04-16 to 2020-07-10) | 13 | +74.4% | +30.3% to +115.9% | 11 | 13 | +114.5% | 0 |
+| latest print Q2 FY20 (2020-07-16 to 2020-10-09) | 13 | +64.5% | +38.5% to +88.1% | 13 | 13 | +90.3% | 0 |
+| latest print Q3 FY20 (2020-10-15 to 2020-12-31) | 12 | +54.5% | +23.7% to +60.9% | 10 | 12 | +51.8% | 0 |
+
+- The three FAIR dates of March 2020 (€215-230) returned +154% to +186%. They rested on an outlook that ASML cut days later; the class went back to RICH on 2020-04-03 with the price little changed (€228).
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-12-31) | 49 | +8.3% | -23.2% to +41.1% | 3 | 26 | -4.9% | 23 |
+| class RICH, legacy tier WATCHLIST (2021-01-29 to 2021-03-12) | 3 | +40.2% | +31.8% to +43.3% | 2 | 3 | +20.1% | 0 |
+| FY20E €6.15 (2021-01-08 to 2021-01-15) | 2 | +41.0% | +34.9% to +41.0% | 2 | 2 | +27.1% | 0 |
+| FY21E €8.48 (2021-01-21 to 2021-12-31) | 50 | +8.8% | -23.2% to +43.3% | 3 | 27 | -4.8% | 23 |
+| latest print Q3 FY20 (2021-01-08 to 2021-01-15) | 2 | +41.0% | +34.9% to +41.0% | 2 | 2 | +27.1% | 0 |
+| latest print Q4 FY20 (2021-01-21 to 2021-04-16) | 13 | +26.8% | +15.1% to +43.3% | 3 | 13 | +12.0% | 0 |
+| latest print Q1 FY21 (2021-04-22 to 2021-07-16) | 13 | +16.5% | +8.3% to +25.5% | 0 | 13 | -2.5% | 0 |
+| latest print Q2 FY21 (2021-07-22 to 2021-10-15) | 13 | -9.6% | -23.2% to +4.0% | 0 | 0 | -14.1% | 13 |
+| latest print Q3 FY21 (2021-10-21 to 2021-12-31) | 11 | -6.0% | -18.2% to +6.8% | 0 | 1 | -13.4% | 10 |
+
+- RICH was right for a long run at last: it held on 23 of the 24 dates from 2021-07-22 on, at 73 to 90 times earnings. The 28 dates before it all beat SPY, but only five of them cleared the hurdle.
+
+## Hypotheses from 2018-2021 (never rules here)
+
+- **The level of the P/E ranked entries well; the class did not.** Two-year medians: +200% on 28 dates below 30 times the last full year's EPS, +109% on 102 dates at 30 to 50 times, +40% on 45 at 50 to 65, -5% on 34 above 65 (Spearman of P/E against the return -0.83, of the class's own adjusted gap -0.11).
+  The label RICH covers all four groups. A second threshold inside RICH is worth testing on other stocks that re-rated for years; the cut points above were read off these outcomes and prove nothing by themselves.
+- **The percentile saturates.** 126 dates stand at the 99th or 100th percentile of their own ten years, and they returned anything from -23% to +253%. How far the P/E stands above its old maximum may say more than the rank.
+- Below the 85th percentile the price was a good entry again: 24 dates, median +200%, the lowest +115% (2014-2017: +98%). CHEAP never appeared, so a buyer waiting for it bought nothing in four years.
+- Weak outlooks marked good entries once more: 39 dates with a guided fall in sales returned a median of +196%, the 170 others +75%. Part of this is the calendar, as 25 of the 39 fall in the first half of 2019.
+- EPS went from €4.91 to €8.48 in the range, +73%, and the price rose 4.7 times. Most of the rise was the multiple, which the method measures against a range that the multiple itself had left.
+- One stock in one long rise with one turn at its end: 209 overlapping weeks are about two independent two-year observations. The turn of 2021 is a single event.

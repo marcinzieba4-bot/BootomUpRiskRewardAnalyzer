@@ -10004,7 +10004,8 @@ try:
         public_ = [p for p in f["prints"] if p["published"] < cutoff]
         y0 = max([int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]] + [p["fy_actual"]["fy"] for p in public_ if p.get("fy_actual")]) + 1
         fa = {"fy_label": "FY99", "eps_normalized": 0.01, "revenue_eur_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED",
-              "pretax_margin": -99.0, "pretax_margin_note": "PLANTED", "gross_margin": 1.0, "sales_growth": -99.0, "tax_rate": 0.99, "tax_note": "PLANTED"}
+              "pretax_margin": -99.0, "pretax_margin_note": "PLANTED", "gross_margin": 1.0, "sales_growth": -99.0, "tax_rate": 0.99, "tax_note": "PLANTED",
+              "restates": {str(y0 - 1): {"eps": 0.01, "revenue_eur_b": 0.01}}, "restates_note": "PLANTED"}      # (ASML 2018-2021)
         for y, extra in ((y0, {}), (2098, {"eps_normalized": None, "excluded_note": "PLANTED"})):
             q4 = copy.deepcopy(last)
             q4.update(quarter=f"Q4 FY{y % 100:02d}", fy=y, q=4, fy_actual={"fy": y, **fa, **extra})
@@ -10013,7 +10014,8 @@ try:
         nxt_ = f"Q{lp['q'] % 4 + 1} FY{(lp['fy'] + (lp['q'] == 4)) % 100:02d}"
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
         for q in sorted({g["quarter"] for g in f["guides"]} | {nxt_}):
-            for form in ({}, {"bound": True}, {"fy_growth_pct": [-99, -98]},
+            for form in ({}, {"bound": True}, {"withheld": True},   # withheld: (ASML 2018-2021)
+                         {"fy_growth_pct": [-99, -98]},
                          {"level_m": [10, 20], "prior_label": "PLANTED", "prior_sales_m": 1000.0, "prior_source": last["source"], "yoy_pct": [-99.0, -98.0]},
                          {"fy_level_m": [10, 20], "fy_prior_sales_m": 1000.0, "fy_growth_pct": [-99.0, -98.0]}):
                 f["guides"].append({"fy": 2000 + int(q[-2:]), "published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "quote": "PLANTED", "display": "PLANTED", **form})

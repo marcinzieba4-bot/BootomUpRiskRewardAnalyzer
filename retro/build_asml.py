@@ -16,6 +16,9 @@ The method r2 inputs (decided before any ASML model was built; retro/README.md, 
     the year's net sales given as a growth rate; else the latest quarter's growth (the UNP rule). A one-sided bound ("above EUR 500 million") gives
     no figure and ends the quarter's earlier outlook (the SAP and CAT rule). Shipments, selling prices and gross margins guided are words.
     A one-sided bound given beside a figure for the whole year leaves the year's figure (Q4 2011),
+  - an outlook the company withholds (April 2020) gives no figure for the quarter or the year: the latest quarter's growth (the UNP rule),
+  - a year that a Q4 release's own filing prints restated ('restates': FY2016 and FY2017 for ASC 606, 2019-01-23) counts restated from that day,
+  - an interim dividend (from October 2019) states no rate for the year: the last full year's stands until the next is proposed,
   - margins: the company's own without a one-off charge where a release gives them (the ACN rule); no margin step, as no outlook gives a year's margin,
   - dividend: the latest rate a report states, from the release that proposes it,
   - a loss year that is the latest (FY2009) leaves the history and the P/E window alone (the XOM FY2020 rule); the EPS of the year before it stands,
@@ -31,6 +34,7 @@ Usage
   python3 retro/build_asml.py --weekly 2008-01-01 2009-12-31      # 105 dates
   python3 retro/build_asml.py --weekly 2010-01-04 2013-12-31      # 209 dates
   python3 retro/build_asml.py --weekly 2014-01-06 2017-12-31      # 208 dates
+  python3 retro/build_asml.py --weekly 2018-01-01 2021-12-31      # 209 dates
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ASML/20*/ --no-index
 """
 import argparse
@@ -58,7 +62,7 @@ ENGINE_THRESHOLDS = {"revenue": (-111, -41, 30, 76), "gross_margin": (-8040, -39
 RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (1, True), "inventory_gap": (1, True),
                "op_margin": (10, False)}           # (rounding unit, lower is better)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "quote", "display", "level_m", "prior_sales_m", "prior_source", "prior_label", "yoy_pct",
-              "fy_growth_pct", "bound", "fy_level_m", "fy_prior_sales_m"}
+              "fy_growth_pct", "bound", "withheld", "fy_level_m", "fy_prior_sales_m"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "raw", "sales_b", "sales_pct", "seq_pct", "gross_margin", "gross_margin_bp", "op_margin",
               "op_margin_bp", "opex_pct", "opex_gap_pp", "inventory_b", "inventory_pct", "inventory_gap_pp", "eps_q", "eps_q_prior", "sales_note", "margin_note",
               "inventory_note", "eps_note", "activity_note", "diluted_shares_m", "cash_text", "debt_note", "next_print", "cash_return_text", "note", "outlook",
@@ -129,12 +133,13 @@ def check_print(p):
         a = p["fy_actual"]
         assert p["q"] == 4 and a["fy"] == p["fy"] and (a["eps_normalized"] is None) == ("excluded_note" in a), (p["quarter"], "fy_actual")
         assert a["eps_normalized"] is None or a["eps_normalized"] > 0, (p["quarter"], "a loss is excluded, with its reason")
+        assert ("restates" in a) == ("restates_note" in a) and all(int(y) < p["fy"] and set(x) == {"eps", "revenue_eur_b"} and x["eps"] > 0 for y, x in a.get("restates", {}).items()), (p["quarter"], "restates")
 
 
 def check_guide(g):
     """An outlook: next-quarter net sales as a level, a year's net sales as a growth rate, a one-sided bound, or words."""
     assert set(g) <= GUIDE_KEYS, (g["doc"], "an outlook field with no encoding yet; decide one first")
-    assert sum(k in g for k in ("level_m", "fy_growth_pct", "bound")) <= 1, (g["doc"], "one form at a time")
+    assert sum(k in g for k in ("level_m", "fy_growth_pct", "bound", "withheld")) <= 1, (g["doc"], "one form at a time")
     if "level_m" in g:
         assert g["level_m"][0] <= g["level_m"][1] and [round((x / g["prior_sales_m"] - 1) * 100 + 0.0, 1) for x in g["level_m"]] == g["yoy_pct"], (g["doc"], "yoy")
     if "fy_growth_pct" in g:
@@ -217,6 +222,11 @@ def build(as_of, facts, raw, spx, engine, out):
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})',
                      eps_excluded={k: t for k, t in h["eps_excluded"].items() if int(k) > a["fy"] - 10})      # an excluded year older than the ten leaves too
+            for yy, x in a.get("restates", {}).items():       # earlier years the release's own filing prints restated, until the 20-F (the HON and D rule)
+                assert yy in h["eps_normalized"], (p["quarter"], yy, "restates a year outside the history")
+                h["eps_normalized"][yy], h["revenue_eur_b"][yy] = x["eps"], x["revenue_eur_b"]
+            if "restates" in a:
+                h["normalization"] += f"; {a['restates_note']}"
     latest = prints[-1]
     i = [p["quarter"] for p in public].index(latest["quarter"])
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
@@ -263,9 +273,11 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         fwd, basis = [latest["sales_pct"]] * 2, "no figure for the next quarter's or the year's net sales: the latest quarter's growth (the UNP rule)"
         fwd_label, fwd_short, fwd_period = f"{latest['quarter']} net sales growth (no {next_q} net sales figure)", f"{latest['quarter'].split()[0]} sales YoY", latest["quarter"]
-        what = "one-sided, so no figure, and it replaces the one before" if g and "bound" in g else "shipments and prices, no figure for net sales"
+        what = ("one-sided, so no figure, and it replaces the one before" if g and "bound" in g else "withheld, so no figure" if g and "withheld" in g else
+                "shipments and prices, no figure for net sales")
         guide_text = (f"{next_q} outlook ({g['doc']}): '{g['quote']}' ({what}){disp}" if g else f"{next_q}: no outlook in figures") + f"; the latest quarter's growth stands in; {none_fy}"
-        cat3 = f"(3) New orders — the {next_q} outlook gives " + ("net sales as a lower bound" if g and "bound" in g else "systems and prices, not net sales" if g else "no figure")
+        cat3 = f"(3) New orders — the {next_q} outlook " + ("is withheld" if g and "withheld" in g else "gives " + (
+            "net sales as a lower bound" if g and "bound" in g else "systems and prices, not net sales" if g else "no figure"))
 
     # the dividend: the latest rate a report states, the 20-F's or a release's
     divs = [d for d in facts["dividends"] if h["published"] < d["published"] <= as_of]
