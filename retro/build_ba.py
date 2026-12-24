@@ -12,7 +12,9 @@ own signals (retro/templates/ba_engine.py.tmpl). For each as-of date the builder
 The method r2 inputs (decided before any BA model was built; retro/README.md, "BA"):
   - EPS: diluted EPS from continuing operations, each year from the latest filing public on the date that reports it. A year for which
     the company publishes an EPS before the one-off items it lists uses that figure (2003, 2005, 2006 and 2007: the ACN and TGT rule).
-    1997, a loss with no figure without one-offs alone, is excluded, so the history and the P/E window start with 1998 (the ACN FY02 rule),
+    1997, a loss with no figure without one-offs alone, is excluded, so the history and the P/E window start with 1998 (the ACN FY02 rule).
+    2009, whose charges are larger than its EPS, with no figure without them, is excluded as the latest year ('eps_excluded'; the NKE FY2018
+    rule): its revenue and shares stay, its own days leave the P/E window and EPS growth is measured only between years in the history,
   - a Q4 release's full-year actuals extend the history until the 10-K, and the history keeps the ten fiscal years to the latest one;
     a release that republishes an earlier year's EPS restates it from its own date ('restates'),
   - current-FY EPS: the midpoint of the EPS guide in the release's outlook table (GAAP, as the table labels it),
@@ -24,14 +26,15 @@ The method r2 inputs (decided before any BA model was built; retro/README.md, "B
   - operating cash flow and airplane deliveries are guided too: display only, as no rule has an input for them.
 Signals: contractual backlog at the quarter's end against the year-ago quarter's end (that quarter's own release: the MSFT and LMT rule),
 revenues, commercial airplane deliveries in units, diluted EPS and the operating margin, each against the year-ago quarter in the release.
-The kind is CYCLICAL, on the 10-K's own word for its two markets (label only). OFFSHORE is the one theme live; it is scoped to IT services. The builder refuses a date on which another theme is live, and any event,
-split or change of name, until its encoding is decided.
+The kind is CYCLICAL, on the 10-K's own word for its two markets (label only). OFFSHORE, and CLOUD from 2012-10-30, are the themes live; both are scoped to
+IT. The builder refuses a date on which another theme is live, and any event, split or change of name, until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Every release was filed on a Wednesday, before the open or during the session.
 
 Usage
   python3 retro/build_ba.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+  python3 retro/build_ba.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_ba.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BA/20*/ --no-index
 """
@@ -64,6 +67,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "diluted_shares_m", "next_print", "cash_return_text", "note", "fy_actual", "restates"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "rev_guide_usd_b", "eps_guide", "eps_words", "rev_words", "cfo_words", "deliv_words", "note"}
 OFFSHORE_SCOPE = "offshore delivery taking share in Western consulting, systems integration and outsourcing"
+CLOUD_SCOPE = "public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing"
 
 
 def eps_rng(lo, hi):
@@ -132,15 +136,15 @@ def build(as_of, facts, raw, spx, engine, out):
     h = vintages[-1]                                   # latest annual history public on AS_OF
     for y, d in h["eps_detail"].items():
         assert d["figure"] == h["eps_normalized"][y] and facts["sources"][d["source"]]["published"] <= h["published"], (y, "differs from its printed figure")
-    reported = lambda h: {int(k) for k in h["eps_normalized"]}
+    reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}       # an excluded year is still reported
     first_fy = max(reported(h)) + 1
     prints = [p for p in public if p["fy"] + (p["q"] == 4) >= first_fy]
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     themes = retro_tool.load_taxonomy()["themes"]
     live = sorted(k for k, t in themes.items() if t["live_from"] <= as_of)
-    if live != ["OFFSHORE"]:
-        sys.exit(f"{as_of}: themes {live} are live and the BA builder reads OFFSHORE only; decide the others first")
+    if live not in (["OFFSHORE"], ["CLOUD", "OFFSHORE"]):
+        sys.exit(f"{as_of}: themes {live} are live and the BA builder reads OFFSHORE and CLOUD only; decide the others first")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
     h = {**h, "extended": ""}
     for p in prints:
@@ -148,7 +152,11 @@ def build(as_of, facts, raw, spx, engine, out):
         if a and a["fy"] > max(reported(h)):          # never a year older than the vintage's ten
             y = str(a["fy"])
             for k in ("eps_normalized", "revenue_usd_b", "diluted_shares_m"):       # the ten fiscal years to the latest one
-                h[k] = {yy: v for yy, v in {**h[k], y: a[k]}.items() if int(yy) > a["fy"] - 10}
+                h[k] = {yy: v for yy, v in {**h[k], y: a[k]}.items() if int(yy) > a["fy"] - 10 and v is not None}
+            if a["eps_normalized"] is None:           # a distorted year: reported, but not in the EPS history
+                h["eps_excluded"] = {**h.get("eps_excluded", {}), y: a["excluded_note"]}
+            else:
+                h["eps_detail"] = {**h["eps_detail"], y: {"reported": a["eps_reported"]}}
             h.update(fy_label=a["fy_label"], normalization=f'{h["normalization"]}; {a["normalization_note"]}',
                      prev_fy_op_margin=a["op_margin"], prev_fy_op_margin_note=f'FY{y[2:]} operating margin ({p["source"]})',
                      prev_fy_pretax_margin=a["pretax_margin"], prev_fy_pretax_margin_note=a["pretax_margin_note"],
@@ -167,8 +175,9 @@ def build(as_of, facts, raw, spx, engine, out):
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
     prev = (public[i - 1]["backlog_pct"], public[i - 1]["quarter"])
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
-    last_fy = max(eps_hist)
-    cur_fy = last_fy + 1
+    excluded = {int(k): v for k, v in h.get("eps_excluded", {}).items()}
+    last_fy = max(eps_hist)                            # the last full year in the history: cur_fy - 1 unless that year is excluded
+    cur_fy = max(reported(h)) + 1
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     last_rev = rev[max(rev)]
@@ -188,7 +197,10 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_fig = None
         eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     if h["eps_detail"].get(str(last_fy), {}).get("reported", eps_hist[last_fy]) != eps_hist[last_fy]:
-        eps_label += f"; the check's margin is FY{last_fy % 100:02d}'s as reported, one-offs included"
+        eps_label += (f"; the check's margin is FY{last_fy % 100:02d}'s as reported, one-offs included" if last_fy < 2009 else
+                      f"; the check's margin and tax rate are FY{last_fy % 100:02d}'s as reported, one-offs included")
+    if cur_fy > last_fy + 1:
+        eps_label += "".join(f"; FY{y % 100:02d} is excluded from the EPS history" for y in range(last_fy + 1, cur_fy)) + f"; the check's margin and tax rate are FY{(cur_fy - 1) % 100:02d}'s as reported, charges included"
     if gr:                                             # a dollar range, read against the last full year (the PFE rule)
         fwd = [round((v / last_rev - 1) * 100, 1) for v in gr["rev_guide_usd_b"]]
         rev_fig = usd_rng(*gr["rev_guide_usd_b"])
@@ -230,9 +242,11 @@ def build(as_of, facts, raw, spx, engine, out):
     eps = {**eps_hist, cur_fy: eps_now}                                # + current-FY EPS, for the P/E series
     fy = lambda d: min(int(d[:4]), cur_fy)     # a day past the last guided year keeps that year's EPS
     window = [d for d in days if d > minus_years(as_of, 10) and (not h["pe_window_start"] or d >= h["pe_window_start"])]
+    gone = sorted({fy(d) for d in window} & set(excluded))      # an excluded year's own days leave the window
+    window = [d for d in window if fy(d) not in excluded]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
-    window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -247,9 +261,13 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in scope for an aircraft and defense maker ──
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live theme covers aircraft or defense"
-    key_tail = ("The 10-K says airline customers\n"
-                "  may ask to cancel, modify or reschedule orders, and ties demand to traffic growth.")
+    key_tail = h.get("key_tail") or ("The 10-K says airline customers\n"
+                                     "  may ask to cancel, modify or reschedule orders, and ties demand to traffic growth.")
     reading = (f"OFFSHORE (live from {themes['OFFSHORE']['live_from']}) is scoped to {OFFSHORE_SCOPE}, not to aircraft or defense systems")
+    if "CLOUD" in live:
+        assert "CLOUD" in h.get("theme_reads", {}), (as_of, "the vintage needs a reading of CLOUD")
+        reading = (f"OFFSHORE (live from {themes['OFFSHORE']['live_from']}) is scoped to {OFFSHORE_SCOPE}, and CLOUD (live from {themes['CLOUD']['live_from']}) to {CLOUD_SCOPE}, "
+                   f"neither to aircraft or defense systems ({h['theme_reads']['CLOUD']})")
     theme_summary = reading + ", so no theme in scope has dated evidence"
     why = h["why"] + "; " + reading + ", so no disruption theme in scope is live"
     cat3 = (f"(3) {fy_now} EPS guide {eps_fig} ({ge['doc']}): the company's own read of the year, pension and development expense included"
