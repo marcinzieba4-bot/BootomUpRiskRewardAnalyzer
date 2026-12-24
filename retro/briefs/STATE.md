@@ -13,10 +13,10 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
-| BA | 2008-2009 | session_01XUZFMnFeJFx619FtUstU8R | 12-24 01:36 | running |
+| BA | 2008-2009 | session_01XUZFMnFeJFx619FtUstU8R | 12-24 01:36 | merged 12-24 (9eed98e59c1): 105 dates, CHEAP 94, RICH 11 |
 | ETN | 2008-2009 | session_01XUZFMnJ5QHVaHYDBEug34S | 12-24 01:36 | merged 12-24 (203f0cf2be0): 105 dates, CHEAP 54, RICH 39, FAIR 12 |
-| RTX | 2008-2009 | session_01XUZFMkpK2KmGWYZNvQw6FU | 12-24 01:36 | running |
-| SIE | 2008-2009 | session_01XUZFMmXvJnnBSCDGtbwY5R | 12-24 01:36 | running |
+| RTX | 2008-2009 | session_01XUZFMkpK2KmGWYZNvQw6FU | 12-24 01:36 | merged 12-24 (3d23c3b0557): 105 dates, CHEAP 80, RICH 22, FAIR 3 |
+| SIE | 2008-2009 | session_01XUZFMmXvJnnBSCDGtbwY5R | 12-24 01:36 | merged 12-24 (eb182c760ea): 105 dates, CHEAP 100, RICH 5; FY2001 at EUR 0.10 strips BEAR, XBULL and the gap of meaning until late 2010 |
 | SU | 2008-2009 | session_01XUZFMjTU7aoHanQ6Bgwyvt | 12-24 01:37 | running |
 | AIR | 2008-2009 | session_01XUZFMjxnyjhCeY4ALoUT6X | 12-24 01:37 | running |
 | RHM | 2008-2009 | session_01XUZFMisnZw2mph1rMqgzv8 | 12-24 01:37 | running |
@@ -24,6 +24,8 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ADS | 2008-2009 | session_01XUZFMmxPEVXvMpkB7NBqC6 | 12-24 01:37 | merged 12-24 (fa998557a64): 35 dates, 70 refused; CHEAP 26, FAIR 6, RICH 3 |
 | MBG | 2008-2009 | session_01XUZFMhwfTcLkFQcTMokD68 | 12-24 01:37 | running |
 | ETN | 2010-2013 | session_01XUZFMjQS4Evmpr41cZbW6M | 12-24 02:00 | running |
+| ORLY | 2010-2013 | session_01XUZFMk8fJA1hWvmpdLbSkW | 12-24 02:03 | running |
+| ADS | 2010-2013 | session_01XUZFMm837w48myYw2nibHZ | 12-24 02:03 | running |
 
 ## Decisions given to sessions
 
