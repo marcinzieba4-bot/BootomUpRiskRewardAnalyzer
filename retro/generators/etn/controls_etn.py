@@ -11,6 +11,7 @@ fields too; the dividend becomes $9.99; each note's text and each new name chang
     --start 2010-01-01 --end 2013-12-31 --from 2009-07-01 --to 2013-12-31      # ETN 2010-2013
     --start 2014-01-01 --end 2017-12-31 --from 2013-07-01 --to 2017-12-31      # ETN 2014-2017
     --start 2018-01-01 --end 2021-12-31 --from 2017-07-01 --to 2021-12-31      # ETN 2018-2021 (PART/PARTS as --part 0 --parts 4 runs a share)
+    --start 2022-01-01 --end 2026-12-18 --from 2021-07-01 --to 2026-12-18      # ETN 2022-2026
 """
 import argparse
 import contextlib
@@ -83,12 +84,12 @@ def bump(k, by):
         if k in ("outgrow_m", "core_m", "fx", "deals"):
             g[k] += by
             return
-        t = g[k]["pct"] if k == "q_markets" else g[k]
+        t = g[k]["pct"] if k in ("q_markets", "q_organic") else g[k]
         t[:] = [round(v + by, 4) for v in t]
     return f
 
 
-G = {"core_m": 500, "eps_guide": 0.1, "op_eps_guide": 0.1, "markets": 5, "outgrow_m": 500, "reported": 5, "q_markets": 5, "organic": 5, "fx": -5, "deals": -5, "withdrawn": 0}
+G = {"core_m": 500, "eps_guide": 0.1, "op_eps_guide": 0.1, "markets": 5, "outgrow_m": 500, "reported": 5, "q_markets": 5, "organic": 5, "fx": -5, "deals": -5, "withdrawn": 0, "q_organic": 5, "seg_margin": 5}
 KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, net sales +10%", bump_print),
          "text": ("prints", lambda x: f"{x['quarter']} print, sentence on markets", lambda x: x.update(outlook="CTRL")),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS and net sales up", bump_vintage),
