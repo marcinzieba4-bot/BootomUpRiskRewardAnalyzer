@@ -5733,6 +5733,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   vintage (2011 from continuing operations, $5.30) and carries the first 2012 guide with Goodrich; before it the guide is the base business alone. The FY2012 10-K recasts 2008-2011. 1999 leaves with the Q4 2009 release; 2009 ($4.12, then
   $4.00) sets BEAR from there on. From Q1 2012 the first signal is UTC Climate, Controls & Security (Carrier with UTC Fire & Security) on Carrier's thresholds. CLOUD out of scope. RICH 98, FAIR 56, CHEAP 55. The signals move 110 classes at
   BEAR and 124 at XBULL; the $0.46 of 2009 charges moves 48. The next range starts with the Q4 2013 release (2014-01-22), where `STOP` now stands.
+  2014-2017: 209 more dates, 2014-01-03 to 2017-12-29, none refused (523 in all; `gen_rtx_2014.py` runs the two older generators inside). EPS takes the company's adjusted figure from continuing operations from the Q4 2015 release (2014 $6.46, 2015 $6.30,
+  2016 $6.61; reported $6.65, $4.53, $6.13), and the guides from 2016 are on it. Sikorsky: guide with it to 2015-07-17, for continuing operations from 07-22, the $57-58B read on 2014's $65.1B with it until 2016-01-27 (27 dates, BASE -10.5%; the LOW 2011 rule), 2011-2014 recast by the FY2015
+  10-K. The Q4 2014 release came after the close. 2009 sets BEAR throughout. Five live themes, none in scope. RICH 207, FAIR 1, CHEAP 1: BASE of 2-5% a year against the 15% hurdle, so the class hardly separates these dates (AVOID 135, WATCHLIST 54, ACCUMULATE 13, BUY 7 do). No call moves more than 9
+  classes but every signal at XBULL (87). The next range starts with the Q4 2017 release (2018-01-24), where `STOP` now stands.
 <!-- RTX notes end -->
 <!-- SIE notes start -->
   SIE (Siemens AG, Xetra, euros; 2008 to July 2014, 343 weekly dates, 2008-01-04 to 2014-07-25; 179 refused, 2014-08-01 to 2017-12-29). Facts only from its 20-Fs and results 6-Ks (CIK 1135644).
