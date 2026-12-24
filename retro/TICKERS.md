@@ -5837,6 +5837,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-2021 (`gen_ads_2018.py`, AD61-AD101): all 209 dates built. EPS €5.29 (2016 restated), 7.00 (without the one-time tax effect), 8.45, 9.70, 2.15; 2020 stays in (a near case of the distorted-year test). The 2020
   outlook is void from 2020-04-15 (`withdrawn`), so €9.70 stands to March 2021; dividend suspended to 2021-02-22. The 2021 outlook is without Reebok (base €18.435B, margin 4.0%). ECOMMERCE on the watch list from the
   Annual Report 2017 (text only). RICH 153, FAIR 47, CHEAP 9; the 34 FAIR and CHEAP dates from May 2021 rest on the margin step of the recovery. Outcomes and FINDINGS.md are hindsight only.
+  2022-2026 (`gen_ads_2022.py`, AD102-AD164): all 259 dates built. EPS €2.31 (2020 without Reebok), 7.47, 4.24, 7.46. 2022 (€1.25; €350M of one-off costs after tax against €254M of net income) is a distorted year and 2023 (-€0.67) a loss: both out
+  (`eps_excluded`), so €7.47 stands from March 2023 to March 2025 and 8 of 10 years are left. Outlooks from 2023 are operating profit: text. The margin step of autumn 2022 passes -100% (20 dates, no cap; no class). Annual reports whose hosted file is
+  newer than the results count from the file (`report_texts`; text only); figures come from the release, fact sheet and supplement. GENAI and GLP1 out of scope, ECOMMERCE on the watch list. RICH 142, CHEAP 67, FAIR 50; the last date is CHEAP, BUY.
+  Keeping 2022 moves 43 classes, 2023 35. Outcomes and FINDINGS.md are hindsight only.
 <!-- ADS notes end -->
 <!-- MBG notes start -->
   MBG (Daimler AG in these years, DaimlerChrysler AG to October 2007; Xetra: DAI, Yahoo MBG.DE, euros; CIK 1067318), the hundred-and-sixty-seventh ticker, sits in
