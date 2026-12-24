@@ -6103,7 +6103,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   QCOM (in progress)
 <!-- QCOM notes end -->
 <!-- TXN notes start -->
-  TXN (in progress)
+  TXN (Texas Instruments Incorporated, NYSE: TXN, CIK 97476, hundred-and-seventy-sixth ticker): 2008-2009, 105 weekly dates (2008-01-04 to 2009-12-31), none refused. `gen_txn.py`, `build_txn.py`, own rule-T thresholds.
+  Closes as traded; the annual reports' 176 quarterly highs and lows of 1996-2008 agree within 0.05%. All splits precede the P/E window (from 2003).
+  EPS is GAAP diluted from continuing operations (Sensors & Controls, sold in 2006, is out). 2001 and 2002, losses, take the years before them, so the history starts with 2003 ($0.60, $0.96, $1.30, $1.69, $1.83, $1.45).
+  Quarters use the company's figures without restructuring charges where a release prints them; no full year's EPS without them is published, so 2008 stays at $1.45, the anchor through 2009.
+  Every release guides the next quarter's revenue, and a mid-quarter 8-K narrows it: each is a guide from its own day (year-ago level). Quarter EPS ranges and yearly items are text.
+  Dividends count when a filing states them as declared ($0.08, $0.10, $0.11, $0.12); the September plans are notes. Signals: the MU and NVDA set; orders and book-to-bill are display only. CYCLICAL on its own words.
+  CHEAP and BUY on all 105: BULL is the CAGR from 2003's low (19-41% a year). At BASE's rate instead 38 classes move, the last four quarters' EPS moves 34, a two-year window 26.
+  A later range starts with the Q4 2009 results (January 2010, filed twice); the FY2009 10-K restates 2007 and 2008 to $1.82 and $1.44. Any TXN profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "TXN").
 <!-- TXN notes end -->
 <!-- PLTR notes start -->
   PLTR (in progress)
