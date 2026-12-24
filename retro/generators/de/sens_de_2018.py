@@ -94,7 +94,7 @@ WIN = "d > minus_years(as_of, 10)]"
 LQ = '        fwd = [latest["sales_pct"]] * 2\n'
 QF = '    if g_["q_sales_pct"] is not None:\n'
 NRQ = 'for a, b in ((\'float(LATEST["ag_pct"])\', "None"),'
-NOTFARM = 'for a, b in ((%r, "None"),'
+NOTFARM = 'for a, b in ((\'(MARGIN_SIGNAL_NAME, "bp YoY"\', \'(MARGIN_SIGNAL_NAME, "bp YoY"\'),'      # the farm signal is already at the bound: nothing to replace
 FY = 'fy = lambda d: min(int(d[:4]) + (d[5:7] >= "11"), cur_fy)'
 FYS = ('fy = lambda d: min(int(d[:4]) + (d > {"2013": "2013-10-27", "2014": "2014-11-02", "2015": "2015-11-01", "2016": "2016-10-30", "2017": "2017-10-29", "2018": "2018-10-28", "2019": "2019-11-03", '
        '"2020": "2020-11-01"}.get(d[:4], d[:4] + "-10-31")), cur_fy)')
@@ -123,8 +123,8 @@ V = [
     ("the farm signal on the two new segments added up, 2021", facts0, engine0, [(NRQ, "for a, b in (('float(LATEST[\"ag_pct\"])', repr(round((sum(x[1] for x in p['ag_split']) / sum(x[2] for x in p['ag_split']) - 1) * 100, 1))),")], None),
     ("the farm signal at BEAR, 2021", facts0, engine0, [(NRQ, "for a, b in (('float(LATEST[\"ag_pct\"])', '-9999.0'),")], None),
     ("net sales and revenues, financial services included, in place of equipment net sales", facts0, sub(engine0, [('float(LATEST["sales_pct"])', 'float(LATEST["rev_pct"])')]), [], None),
-    ("every data signal at BEAR", facts0, sub(engine0, sig("-9999.0")), [(NRQ, NOTFARM % "-9999.0, True,\n     \"Farm cash")], None),
-    ("every data signal at XBULL", facts0, sub(engine0, sig("9999.0")), [(NRQ, NOTFARM % "9999.0, True,\n     \"Farm cash")], None),
+    ("every data signal at BEAR", facts0, sub(engine0, sig("-9999.0")), [(NRQ, NOTFARM)], None),
+    ("every data signal at XBULL", facts0, sub(engine0, sig("9999.0")), [(NRQ, NOTFARM)], None),
 ]
 if __name__ == "__main__":
     if len(sys.argv) > 2:
