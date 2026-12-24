@@ -7,6 +7,7 @@ does (a fact that changes nothing is 'inert').
     python3 retro/generators/air/controls_air.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
     python3 retro/generators/air/controls_air.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31
     python3 retro/generators/air/controls_air.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+    python3 retro/generators/air/controls_air.py --from 2022-01-01 --to 2026-12-18 --start 2022-01-01 --end 2026-12-18
 
 Each print's EBIT* is raised EUR 100M and its revenues EUR 500M (the rates re-derived); each Q4 print's full-year
 EPS and each vintage's last-year EPS is raised 0.01; each outlook's words and each dated note are replaced; each dividend is set to 9.99.
@@ -41,6 +42,7 @@ _chart = B.retro_tool.chart(B.SYMBOL)      # read once: nothing here changes a p
 B.retro_tool.chart = lambda *a, **k: _chart
 B.copy = types.SimpleNamespace(deepcopy=lambda x: pickle.loads(pickle.dumps(x, -1)))      # the same copy, faster (plain JSON data)
 dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
+dates = [d for d in dates if not B.refused(d, facts0)]      # (2022-2026) a refused date has no model
 tmp = tempfile.mkdtemp()
 
 
@@ -125,6 +127,11 @@ for i, p in enumerate(facts0["prints"]):                    # (2018-2021) the no
 for i, g in enumerate(facts0["guides"]):
     if inside(g) and g.get("withdrawn"):
         cs.append((f"FY{g['fy']} withdrawal ({g['doc']}) removed", g["published"], lambda f, i=i: f["guides"].pop(i)))
+for i, p in enumerate(facts0["prints"]):                    # (2022-2026) deliveries of the year in place of the quarter's, the period before
+    if inside(p) and p.get("deliv_note"):
+        cs.append((f"{p['quarter']} print, deliveries note replaced", p["published"], lambda f, i=i: f["prints"][i].update(deliv_note="CONTROL")))
+    if inside(p) and p.get("prev_sales"):
+        cs.append((f"{p['quarter']} print, period before replaced", p["published"], lambda f, i=i: f["prints"][i].update(prev_sales=[-1.0, "CONTROL"])))
 PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
 cs = cs[PART[0]::PART[1]]
 try:

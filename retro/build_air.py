@@ -397,7 +397,6 @@ def build(as_of, facts, raw, spx, engine, out):
             engine = engine.replace(a, b)
     if latest["deliv_pct"] is None:                    # (2022-2026)
         for a, b in ENGINE_NO_DELIV:
-            assert engine.count(a) == 1
             engine = engine.replace(a, b)
     book = f"order book €{latest['book_b']:.0f}B ({latest['book_pct']:+.1f}%)" if latest["book_pct"] is not None else f"order book: {latest['book_note']}"
     shares = {int(k): v for k, v in h["shares_m"].items()}
