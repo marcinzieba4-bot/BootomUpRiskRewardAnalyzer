@@ -56,7 +56,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | MBG | 2018-2021 | session_01XUZFMjH62VAPmPtniLY9LU | 12-24 04:02 | merged 12-24: 209 dates, CHEAP 91, RICH 90, FAIR 28 (2019 out, 2018 stands through 2020; 2019 kept moves 27) |
 | SU | 2018-2021 | session_01XUZFMk9WeSiN8kbvAXA7t8 | 12-24 04:07 | merged 12-24: 209 dates, RICH 182, FAIR 14, CHEAP 13 (adjusted EPS; as reported 27 move) |
 | RTX | 2022-2026 | session_01XUZFMiiJZdRGp9wpxJfQXh | 12-24 04:26 | running |
-| AIR | 2018-2021 | session_01XUZFMhmKrkSu9uevPxksYG | 12-24 04:32 | running |
+| AIR | 2018-2021 | session_01XUZFMhmKrkSu9uevPxksYG | 12-24 04:32 | merged 12-24: 209 dates, RICH 180, CHEAP 25, FAIR 4 (2018 EPS on 151 dates; +70% of Q2 2021 capped moves 13) |
 | RHM | 2022-2026 | session_01XUZFMmNZzxPwhLQtWzA2v8 | 12-24 04:41 | running |
 | MBG | 2022-2026 | session_01XUZFMjKe4yCNqAZ5EwSX6v | 12-24 04:41 | running |
 | SU | 2022-2026 | session_01XUZFMmEquHjj9ivJj1FKU4 | 12-24 04:53 | running |
