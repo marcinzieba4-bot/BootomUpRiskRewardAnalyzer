@@ -9812,9 +9812,11 @@ try:
             f["notes"].append({"published": later, "source": last["source"], "topic": t_, "text": "PLANTED"})
         for k_ in ("events", "company_names", "dividends"):
             f[k_].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
-        v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "pe_window_start")})
+        f.setdefault("exchanges", []).append({"published": later, "effective": "2000-01-03", "source": last["source"], "exchange": "PLANTED"})      # a later move of the listing (2010-2013)
+        v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "pe_window_start", "notes_since")})
         v.update(kind="DURABLE", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0, tax_rate=0.99, fcf_b=-99.0, dividend_annual=9.99,
                  groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},
+                 theme_reads={k_: "PLANTED" for k_ in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
     # </TXN firewall block>
     # <PLTR firewall block>
