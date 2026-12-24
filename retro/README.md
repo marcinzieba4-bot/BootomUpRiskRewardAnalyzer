@@ -109844,7 +109844,12 @@ Controls and checks (before any outcome):
   on "the second quarter of fiscal 2009". **Self-text scan:** 0 misses in 530 tokens.
 - **Read by eye:** the facts sections of models from each vintage and each kind of print (2008-01-04, 2008-02-08, 2008-11-21, 2009-08-07, 2009-09-11).
 - **Regression:** shared code is untouched but for the CSCO entries of the firewall tool and the eight terms.
-- **Firewall:** run at the 15 cutoffs above once this section is committed; the result is added here.
+- **Firewall** (run after the models and this section were committed, before any outcome): it passes at all 15 cutoffs above (every print,
+  vintage and 10-Q date of the range, 2008-01-10 and 2010-01-01; 1 to 105 dates each), 0 files changed and no planted text. The plants:
+  a print with absurd figures and notes, full-year actuals for the year after the latest vintage, a later Q4 print, planted words for every
+  quarter a model can look ahead to, a later vintage of the other kind with planted texts, figures and window start, a dividend, a
+  numeric guide, a company name, and prices from the cutoff multiplied by 10. The controls are the positive check. A full rebuild and a
+  regenerated fact sheet are byte-identical.
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP on all 105 dates, legacy tier BUY on all 105.** The robustness block keeps one price state on 88 dates and two on 17.
