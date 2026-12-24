@@ -4341,6 +4341,16 @@
     "note": "the name after the general meeting of April 2017; notice of the meeting in the CNMV index on 2017-03-01 (AIR); other issuers' filings not searched"
    },
    {
+    "term": "Artificial Intelligence Platform",
+    "first_seen": "2023-05-09",
+    "note": "Palantir's product (AIP), first in the Q1 2023 release, public 2023-05-09 (PLTR); no earlier Palantir filing downloaded has it"
+   },
+   {
+    "term": "Market-Vesting SAR",
+    "first_seen": "2024-11-05",
+    "note": "Palantir's stock appreciation rights with a market condition, first named so in the Q3 2024 10-Q, public 2024-11-05 (PLTR)"
+   },
+   {
     "term": "Cassidian",
     "first_seen": "2010-09-01",
     "approx": true,

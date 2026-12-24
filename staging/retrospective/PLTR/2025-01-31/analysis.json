@@ -1,0 +1,250 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PLTR",
+ "company": "Palantir Technologies Inc.",
+ "as_of": "2025-01-31",
+ "price_date": "2025-01-31",
+ "price": 82.49,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); subscription-software signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2023 10-K (PL12): 'We build software that empowers organizations to effectively integrate their data, decisions, and operations at scale.' 'We are fundamentally competing with the internal software development efforts of our potential customers.' 'Seasonality may cause fluctuations in our results of operations and financial position.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; CLOUD read on the filings (PL12, 2024-02-20): the company's software runs in public clouds and elsewhere ('We depend on computing infrastructure operated by Amazon Web Services (“AWS”), Microsoft, and other third parties to support some of our customers'); cloud vendors host it and are not named as its replacement, so CLOUD stays off the watch list; CRYPTO read on the filings (PL12, 2024-02-20): out of scope: a seller of data software to governments and companies, and no payments network, bank or exchange; ECOMMERCE read on the filings (PL12, 2024-02-20): out of scope: a seller of data software to governments and companies, and not a retailer or distributor; ENERGY_TRANSITION read on the filings (PL12, 2024-02-20): out of scope: a seller of data software to governments and companies, and no reserves and no refinery; EV read on the filings (PL12, 2024-02-20): out of scope: a seller of data software to governments and companies, and no vehicles or fuel; GENAI read on the filings (PL12, 2024-02-20): the scope names software; the FY2023 10-K has generative AI as the company's own product ('AIP leverages the power of our existing machine learning technologies alongside large language models (“LLMs”) directly within Gotham and/or Foundry'), and its rivals are named as 'In addition, our competitors include large enterprise software companies, government contractors, and system integrators.' GENAI is live but off the watch list; GLP1 read on the filings (PL12, 2024-02-20): out of scope: a seller of data software to governments and companies, and no food, beverage or medical device; STREAMING read on the filings (PL12, 2024-02-20): out of scope: a seller of data software to governments and companies, and no television network or pay-TV business, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2023 10-K (PL12): 'We build software that empowers organizations to effectively integrate their data, decisions, and operations at scale.' 'We are fundamentally competing with the internal software development efforts of our potential customers.' 'Seasonality may cause fluctuations in our results of operations and financial position.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; CLOUD read on the filings (PL12, 2024-02-20): the company's software runs in public clouds and elsewhere ('We depend on computing infrastructure operated by Amazon Web Services (“AWS”), Microsoft, and other third parties to support some of our customers'); cloud vendors host it and are not named as its replacement, so CLOUD stays off the watch list; CRYPTO read on the filings (PL12, 2024-02-20): out of scope: a seller of data software to governments and companies, and no payments network, bank or exchange; ECOMMERCE read on the filings (PL12, 2024-02-20): out of scope: a seller of data software to governments and companies, and not a retailer or distributor; ENERGY_TRANSITION read on the filings (PL12, 2024-02-20): out of scope: a seller of data software to governments and companies, and no reserves and no refinery; EV read on the filings (PL12, 2024-02-20): out of scope: a seller of data software to governments and companies, and no vehicles or fuel; GENAI read on the filings (PL12, 2024-02-20): the scope names software; the FY2023 10-K has generative AI as the company's own product ('AIP leverages the power of our existing machine learning technologies alongside large language models (“LLMs”) directly within Gotham and/or Foundry'), and its rivals are named as 'In addition, our competitors include large enterprise software companies, government contractors, and system integrators.' GENAI is live but off the watch list; GLP1 read on the filings (PL12, 2024-02-20): out of scope: a seller of data software to governments and companies, and no food, beverage or medical device; STREAMING read on the filings (PL12, 2024-02-20): out of scope: a seller of data software to governments and companies, and no television network or pay-TV business, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +418% to EPP floor; model-vs-market gap -1.80; conservative 2yr -63%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 15.93,
+  "epp_gap_pct": 417.8,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.4,
+  "sca": 0.0,
+  "adj_composite": 2.1,
+  "market_composite": 3.9,
+  "adj_gap": -1.8,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -63.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.09,
+    "pe": 90.6,
+    "price": 8,
+    "desc": "Flat EPS (no EPS change in FY23 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.14,
+    "pe": 218.8,
+    "price": 31,
+    "desc": "EPS +26.4%/yr (Q4 revenue guide + margin + buyback); P/E at its 2.1-yr median"
+   },
+   "BULL": {
+    "eps": 0.14,
+    "pe": 307.1,
+    "price": 43,
+    "desc": "EPS +26.4%/yr (no FY23 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.14,
+    "pe": 665.0,
+    "price": 93,
+    "desc": "EPS +26.4%/yr (no 2-yr run in FY23: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 417.8,
+   "adj_gap": -1.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 6.42,
+   "epp_gap_pct": 417.8,
+   "adj_gap": -1.39,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 417.8,
+   "adj_gap": -1.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 417.8,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 417.8,
+   "adj_gap": -1.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 417.8,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 409.2,
+   "adj_gap": -1.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 417.8,
+   "adj_gap": -1.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PLTR (retrospective, 2025-01-31) ✕ AVOID — Ratio B infx (90.3% downside to Bear $8 / +-47.9% upside to Bull $43) | Adj composite 2.10 vs market 3.90: gap -1.80 [OVERVALUED] | +418% above the EPP floor $16 (177x FY24E $0.09) | Conservative 2-yr case: -63.2% total (-31.6%/yr) | At 916.6x FY24E the 15% hurdle price $109 sits above the BULL case; revenue +30.0% and deferred revenue -5.4% in Q3 2024, forward revenue +26.1-26.7% (Q4 2024 revenue guide); no live theme is on the watch list; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PL12",
+   "published": "2024-02-20",
+   "filed": "2024-02-20 06:15 ET (before the open)",
+   "title": "Palantir Technologies Inc. FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000022/pltr-20231231.htm"
+  },
+  {
+   "id": "PL11",
+   "published": "2024-02-06",
+   "filed": "2024-02-05 16:07 ET (after the close)",
+   "title": "Palantir Q4 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000010/a2023q4ex991earningsrelease.htm"
+  },
+  {
+   "id": "PL13",
+   "published": "2024-05-07",
+   "filed": "2024-05-06 16:06 ET (after the close)",
+   "title": "Palantir Q1 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000069/a2024q1ex991earningsrelease.htm"
+  },
+  {
+   "id": "PL14",
+   "published": "2024-08-06",
+   "filed": "2024-08-05 16:08 ET (after the close)",
+   "title": "Palantir Q2 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000133/a2024q2ex991pressrelease.htm"
+  },
+  {
+   "id": "PL15",
+   "published": "2024-11-05",
+   "filed": "2024-11-04 16:07 ET (after the close)",
+   "title": "Palantir Q3 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000207/a2024q3ex991earningsrelease.htm"
+  },
+  {
+   "id": "PL10",
+   "published": "2023-11-02",
+   "filed": "2023-11-02 07:02 ET (before the open)",
+   "title": "Palantir Q3 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165523000115/a2023q3ex991earningsrelease.htm"
+  },
+  {
+   "id": "PL3",
+   "published": "2021-03-01",
+   "filed": "2021-02-26 16:39 ET (after the close)",
+   "title": "Palantir Technologies Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312521060650/d65934d10k.htm"
+  },
+  {
+   "id": "PL5",
+   "published": "2022-02-24",
+   "filed": "2022-02-24 06:20 ET (before the open)",
+   "title": "Palantir Technologies Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312522050913/d273589d10k.htm"
+  },
+  {
+   "id": "PL7",
+   "published": "2023-02-22",
+   "filed": "2023-02-21 16:35 ET (after the close)",
+   "title": "Palantir Technologies Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165523000011/pltr-20221231.htm"
+  },
+  {
+   "id": "PL1",
+   "published": "2020-09-30",
+   "filed": "2020-09-30 06:06 ET (before the open)",
+   "title": "Palantir Technologies Inc. 424B4, prospectus of the direct listing",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312520258493/d904406d424b4.htm"
+  },
+  {
+   "id": "PL9",
+   "published": "2023-08-08",
+   "filed": "2023-08-07 16:07 ET (after the close)",
+   "title": "Palantir Q2 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165523000086/a2023q2ex991pressrelease.htm"
+  },
+  {
+   "id": "PL16",
+   "published": "2024-11-15",
+   "filed": "2024-11-14 16:08 ET (after the close)",
+   "title": "Palantir 8-K, Item 3.01: transfer of the listing to Nasdaq",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000219/pltr-20241114.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-01-31",
+   "title": "Yahoo Finance daily prices, Palantir Class A common stock (Nasdaq: PLTR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PLTR/history",
+   "supports": "close $82.49 as traded on AS_OF, the 52-week range, realized vol, beta, the 2.1-yr P/E distribution (daily closes from 2023-01-03)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
