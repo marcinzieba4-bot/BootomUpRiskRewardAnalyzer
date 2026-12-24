@@ -169,7 +169,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'PSEG is an energy company with a diversified business mix.' 'As the competitive portion of PSEG’s business has grown, the resulting financial risks and rewards have become greater, causing financial requirements to change and increasing the volatility of earnings and cash flows.' (the FY2007 10-K's own words; no PSEG 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an energy holding company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+    "why": "'PSEG is an energy company with a diversified business mix.' 'As the competitive portion of PSEG’s business has grown, the resulting financial risks and rewards have become greater, causing financial requirements to change and increasing the volatility of earnings and cash flows.' (the FY2007 10-K's own words; no PSEG 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an energy holding company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
     "theme_watch": [],
     "evidence": [],
 }

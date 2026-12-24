@@ -377,7 +377,7 @@ def why(f):
          quote(D[f], "our services are of an essential nature, a weak economy generally results in decreases in volumes of "
                      "waste generated, which decreases our revenues.")]
     label = {"F2006": "FY2006", "F2007": "FY2007", "F2008": "FY2008"}[f]
-    return " ".join(f"'{x}'" for x in q) + (f" (the {label} 10-K's own words; no WM 10-K of FY2006-FY2008 calls the business "
+    return " ".join(f"'{x}'" for x in q) + (f" (the {label} 10-K's own words; no WM 10-K of FY2006{'' if label == 'FY2006' else '-' + label} calls the business "
                                             "cyclical, so DURABLE, the MU rule)")
 
 

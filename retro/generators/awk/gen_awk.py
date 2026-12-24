@@ -506,7 +506,7 @@ facts = {
     "company_eps": company_eps,
     "prints": prints,
     "guides": [],
-    "no_guide_note": "no release, 10-K, prospectus or 8-K of 2008-2009 guides revenue, EPS or a margin in numbers (the word 'guidance' "
+    "no_guide_note": "no release, 10-K, prospectus or 8-K to date guides revenue, EPS or a margin in numbers (the word 'guidance' "
                      "absent from every release and 8-K, asserted)",
     "dividends": dividends,
     "dividend_intention": {"published": SOURCES["AW1"]["published"], "source": "AW1", "quote": DIV_INTENT_Q,

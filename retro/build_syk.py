@@ -213,6 +213,7 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     window_splits = [s for s in facts["splits"] if s["effective"] > minus_years(as_of, 10) and s["effective"] <= as_of]
     h = vintages[-1]                                   # latest annual history public on AS_OF
+    tenk = h["fy_label"].replace("FY", "FY20")   # the 10-K the vintage's words come from: a Q4 release moves fy_label on before the year's 10-K is public
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
@@ -393,12 +394,12 @@ def build(as_of, facts, raw, spx, engine, out):
     if len(live) > 1:   # (SYK 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the MMM and UNH wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         tw = h.get("theme_words_absent")                # (SYK 2014-2017) each live theme's words, absent from the vintage's 10-K
-        note = (f"the {h['fy_label'].replace('FY', 'FY20')} 10-K names none of the live themes' words (" +
+        note = (f"the {tenk} 10-K names none of the live themes' words (" +
                 "; ".join(f"{k}: {', '.join(repr(w) for w in tw[k])}" for _, k, _ in live if k in tw) + f"; {h['theme_note']})"
                 if tw else h["cloud_note"])
         tq = {k: h["theme_quotes"][k] for _, k, _ in live if k in h.get("theme_quotes", {})}   # (SYK 2018-2021)
         if tw and tq:
-            note = (f"the {h['fy_label'].replace('FY', 'FY20')} 10-K names none of these live themes' words (" +
+            note = (f"the {tenk} 10-K names none of these live themes' words (" +
                     "; ".join(f"{k}: {', '.join(repr(w) for w in tw[k])}" for _, k, _ in live if tw.get(k)) +
                     f"; {h['theme_note']}), and the others only outside the themes' sense: " +
                     "; ".join(f"{k}: {v}" for k, v in tq.items()))

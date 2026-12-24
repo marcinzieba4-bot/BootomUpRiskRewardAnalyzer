@@ -312,6 +312,9 @@ ADJ[2019] = dict(eps=8.20, gaap=(7.99,), src="Q4 2019", rows=ADJ[2018]["rows"], 
                  what="the Q1 2019 litigation-related charge ($0.21 a share; GAAP $7.99)")
 ADJ_NOTE = {y: (f"FY{y % 100:02d} ${a['eps']:.2f}, diluted EPS excluding {a['what']} (the {a['src']} release's figure; the ACN "
                 f"rule)") for y, a in ADJ.items()}
+# before the FY2018 10-K is public, FY2017's note leaves out the figure that 10-K restates
+ADJ_2017_FIRST = ADJ_NOTE[2017].replace(", then $2.99 as the FY2018 10-K restates the year for the revenue recognition standard", "")
+assert ADJ_2017_FIRST != ADJ_NOTE[2017]
 V16 = old["history_vintages"][-1]
 assert V16["fy_label"] == "FY16"
 # the earlier batches' figures excluding one-offs (FY2012 $4.40, FY2013 $4.91, FY2015 $5.38, FY2016 $5.93), each with its GAAP figures
@@ -394,7 +397,7 @@ for q in REL:
         eps_n, why = y["eps"][0], f"diluted EPS, GAAP ({q} release)"
         if fy in ADJ and ADJ[fy]["src"] == q:
             assert y["eps"][0] in ADJ[fy]["gaap"], (q, y["eps"])
-            eps_n, why = ADJ[fy]["eps"], ADJ_NOTE[fy].split(", ", 1)[1]
+            eps_n, why = ADJ[fy]["eps"], (ADJ_2017_FIRST if fy == 2017 else ADJ_NOTE[fy]).split(", ", 1)[1]
         prior_eps = y["eps"][1]
         allg = {**OLD_ADJ, **{k: a["gaap"] for k, a in ADJ.items()}}
         adj_v = {**{k: V16["eps_normalized"][str(k)] for k in OLD_ADJ}, **{k: a["eps"] for k, a in ADJ.items()}}
@@ -576,7 +579,7 @@ for vfy in K:
            "stay here (the PEP obesity rule)")
     lo = vfy - 9
     adj_here = [y for y, a in ADJ.items() if y in h and SRC[RS[a["src"]]]["published"] <= vpub]
-    adj_txt = "; ".join(ADJ_NOTE[y] for y in sorted(adj_here))
+    adj_txt = "; ".join(ADJ_2017_FIRST if y == fy == 2017 else ADJ_NOTE[y] for y in sorted(adj_here))
     old_txt = ", ".join(f"FY{y % 100:02d} ${V16['eps_normalized'][str(y)]:.2f}" for y in sorted(OLD_ADJ) if y in h)
     norm_txt = ("diluted EPS from continuing operations before accounting changes, each year from the latest filing that reports it, "
                 "GAAP where no filing publishes a figure excluding only one-offs on that basis; no year meets the AAPL FY2002 test or "

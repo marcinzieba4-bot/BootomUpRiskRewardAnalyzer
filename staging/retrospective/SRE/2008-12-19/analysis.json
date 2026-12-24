@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "'Sempra Energy is a Fortune 500 energy services holding company.' 'The Sempra Utilities are subject to extensive regulation by state, federal and local legislation and regulatory authorities, which may adversely affect the operations, performance and growth of their businesses.' (the FY2007 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
+  "why": "'Sempra Energy is a Fortune 500 energy services holding company.' 'The Sempra Utilities are subject to extensive regulation by state, federal and local legislation and regulatory authorities, which may adversely affect the operations, performance and growth of their businesses.' (the FY2007 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "'Sempra Energy is a Fortune 500 energy services holding company.' 'The Sempra Utilities are subject to extensive regulation by state, federal and local legislation and regulatory authorities, which may adversely affect the operations, performance and growth of their businesses.' (the FY2007 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.62x; +17% to EPP floor; model-vs-market gap +0.02; conservative 2yr +2%.",
+  "quality_note": "'Sempra Energy is a Fortune 500 energy services holding company.' 'The Sempra Utilities are subject to extensive regulation by state, federal and local legislation and regulatory authorities, which may adversely affect the operations, performance and growth of their businesses.' (the FY2007 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.62x; +17% to EPP floor; model-vs-market gap +0.02; conservative 2yr +2%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -259,5 +259,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-16"
+ "generated": "2026-12-23"
 }

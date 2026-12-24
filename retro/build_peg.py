@@ -251,6 +251,7 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     h = copy.deepcopy(vintages[-1])
+    tenk = h["fy_label"].replace("FY", "FY20")   # the 10-K the vintage's words come from: a Q4 release moves fy_label on before the year's 10-K is public
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
@@ -398,7 +399,7 @@ def build(as_of, facts, raw, spx, engine, out):
                       f"to '{live[0][2]}'), so the watch list is empty")
     if len(live) > 1:                              # (PEG 2010-2013) each live theme's reading on the vintage's own 10-K
         rd = h["theme_reads"]
-        why = h["why"] + ("; the live themes read on the " + h["fy_label"].replace("FY", "FY20") + " 10-K's own words: "
+        why = h["why"] + ("; the live themes read on the " + tenk + " 10-K's own words: "
                           + "; ".join(f"{k} (live from {d}, scoped to '{sc}'): {rd[k]}" for d, k, sc in live)
                           + "; no live theme's scope names an energy holding company, so the watch list is empty")
         theme_summary = "no live theme in the registry covers an energy holding company on this date; none has dated evidence"

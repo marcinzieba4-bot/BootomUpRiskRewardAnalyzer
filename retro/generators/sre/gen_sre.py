@@ -537,7 +537,7 @@ def vintage(fy, sid):
          "margin_signal_name": "EPS growth (continuing operations)",
          "kind": "DURABLE",
          "kind_text": "A California utility holding company with energy infrastructure and commodities businesses",
-         "why": (f"'{hold}' '{risk}' (the FY{fy} 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2008 uses the word "
+         "why": (f"'{hold}' '{risk}' (the FY{fy} 10-K's own words; no Sempra Energy 10-K or annual report of FY2006{'' if fy == 2006 else f'-FY{fy}'} uses the word "
                  "cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)"),
          "listing_quote": LISTING[fy],
          "rows": [rcont, rrev5, rut, rgl, rtrev, rpti, rtax, rsh, rocf, rcapex, rdivp, rrep]}

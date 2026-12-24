@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "'Edison International is a holding company and, as such, Edison International has no operations of its own.' 'SCE’s financial viability depends upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EME has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices.' (the FY2007 10-K's own words; no Edison International 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+  "why": "'Edison International is a holding company and, as such, Edison International has no operations of its own.' 'SCE’s financial viability depends upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EME has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices.' (the FY2007 10-K's own words; no Edison International 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule)",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "'Edison International is a holding company and, as such, Edison International has no operations of its own.' 'SCE’s financial viability depends upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EME has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices.' (the FY2007 10-K's own words; no Edison International 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.55x; -6% to EPP floor; model-vs-market gap +1.55; conservative 2yr +89%.",
+  "quality_note": "'Edison International is a holding company and, as such, Edison International has no operations of its own.' 'SCE’s financial viability depends upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EME has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices.' (the FY2007 10-K's own words; no Edison International 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.55x; -6% to EPP floor; model-vs-market gap +1.55; conservative 2yr +89%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -234,5 +234,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-04"
+ "generated": "2026-12-23"
 }

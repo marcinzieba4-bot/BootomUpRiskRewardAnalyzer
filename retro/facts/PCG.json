@@ -923,7 +923,7 @@
    "margin_signal_name": "EPS growth (from operations)",
    "kind": "DURABLE",
    "kind_text": "A regulated electric and natural gas utility holding company",
-   "why": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary purpose is to hold interests in energy-based businesses.' 'PG&E Corporation's and the Utility's financial condition depends upon the Utility's ability to recover its costs in a timely manner from the Utility's customers through regulated rates and otherwise execute its business strategy.' (the FY2006 10-K's own words; no PG&E Corporation 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule)",
+   "why": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary purpose is to hold interests in energy-based businesses.' 'PG&E Corporation's and the Utility's financial condition depends upon the Utility's ability to recover its costs in a timely manner from the Utility's customers through regulated rates and otherwise execute its business strategy.' (the FY2006 10-K's own words; no PG&E Corporation 10-K of FY2006 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule)",
    "rows": [
     "Operating revenues | 12,539 | 11,703 | 11,080 | 10,435 | 10,505",
     "Earnings per common share from continuing operations, diluted | 2.76 | 2.34 | 8.97 | 1.92 | 4.49",
@@ -1080,7 +1080,7 @@
    "margin_signal_name": "EPS growth (from operations)",
    "kind": "DURABLE",
    "kind_text": "A regulated electric and natural gas utility holding company",
-   "why": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary purpose is to hold interests in energy-based businesses.' 'PG&E Corporation's and the Utility's financial condition depends upon the Utility's ability to recover its costs in a timely manner from the Utility's customers through regulated rates and otherwise execute its business strategy.' (the FY2007 10-K's own words; no PG&E Corporation 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule)",
+   "why": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary purpose is to hold interests in energy-based businesses.' 'PG&E Corporation's and the Utility's financial condition depends upon the Utility's ability to recover its costs in a timely manner from the Utility's customers through regulated rates and otherwise execute its business strategy.' (the FY2007 10-K's own words; no PG&E Corporation 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule)",
    "rows": [
     "Operating revenues | 13,237 | 12,539 | 11,703 | 11,080 | 10,435",
     "Earnings per common share from continuing operations, diluted | 2.78 | 2.76 | 2.34 | 8.97 | 1.92",

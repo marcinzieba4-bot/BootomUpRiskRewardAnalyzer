@@ -89,7 +89,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'We are a consumer products company and rely on continued global demand for our brands and products.' 'Our market environment is highly competitive, with global, regional and local competitors.' (the FY2008 10-K; no 10-K of FY2007-FY2009 calls the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not P&G's business (a consumer products company), so the watch list is empty",
+    "why": "'We are a consumer products company and rely on continued global demand for our brands and products.' 'Our market environment is highly competitive, with global, regional and local competitors.' (the FY2008 10-K; no 10-K of FY2007-FY2008 calls the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not P&G's business (a consumer products company), so the watch list is empty",
     "theme_watch": [],
     "evidence": [],
 }

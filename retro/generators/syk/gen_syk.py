@@ -419,7 +419,7 @@ for fy, (years) in ((2006, range(1997, 2007)), (2007, range(1998, 2008)), (2008,
         "groups": [[n, round(a / 1000, 4), pct1(b, a)] for n, a, b in SEG[fy]],
         "groups_basis": f"{fy} net sales by segment{' (Physical Therapy Services sold in 2007)' if fy == 2006 else ''}",
         "why": (f"'{WHY_DESC[fy]}' ({SID[fy]}); the risk factors name pricing, not the economy's cycle: '{RISK}' The business is called "
-                f"cyclical in no 10-K of FY2006-FY2008."),
+                f"cyclical in no 10-K of FY2006{'' if fy == 2006 else f'-FY{fy}'}."),
         "pe_window_start": None,
     })
     if fy == 2008:

@@ -314,7 +314,7 @@ for v in TENK:
          "fcf_note": f"operating cash flow ${ocf:,.0f}M less capital expenditures ${cap:,.0f}M",
          "cash_return_text": (f"${bb:,.0f}M of net purchases" if bb > 0 else f"${-bb:,.0f}M of net sales") + f" of treasury shares and ${paid:,.0f}M of dividends paid in {L}",
          "business_line": "Upstream and Downstream", "normalization": note, "groups": seg,
-         "groups_basis": f"{L} segment sales and other operating revenues, intersegment sales included (FY{v} 10-K; all other not shown)"}
+         "groups_basis": f"{L} segment sales and other operating revenues, {'after intersegment eliminations' if v >= 2019 else 'intersegment sales included'} (FY{v} 10-K; all other not shown)"}
     if gone:
         V["eps_excluded"] = {str(y): f"a net loss of ${-x[0]:.2f} a share, diluted, " + ("and a loss of $0.20 on the company's figure excluding special items and foreign currency effects (Q4 2020 release)"
                                                                                             if y == 2020 else "with no company figure excluding its items") + f", FY{v} 10-K" for y, x in gone.items()}
