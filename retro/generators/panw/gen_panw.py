@@ -511,7 +511,7 @@ rule_t = {"sub": rt(RT["sub"], 1, "%", False, SRC), "deferred": rt(RT["deferred"
 
 listing = {"first_trading_day": "2012-07-20", "exchange": "New York Stock Exchange", "symbol": "PANW", "source": SID["K2012"], "published": d_("K2012"),
            "quote": quote(p_("K2012"), "Our common stock, $0.0001 par value per share, began trading on the New York Stock Exchange on July 20, 2012, where its prices are quoted under the symbol “PANW.”"),
-           "moved": {"exchange": "Nasdaq", "on": "2021-10-22", "source": SID["K2022"], "quote": quote(p_("K2022"), "Prior to October 22, 2021, our common stock traded on the New York Stock Exchange")}}
+           "moved": {"exchange": "Nasdaq", "on": "2021-10-22", "published": d_("K2022"), "source": SID["K2022"], "quote": quote(p_("K2022"), "Prior to October 22, 2021, our common stock traded on the New York Stock Exchange")}}
 
 # ── the price series against prices the filings print ────────────────────────
 pc = retro_tool.chart("PANW")
