@@ -303,6 +303,20 @@
    "title": "Siemens FY2013 20-F",
    "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312513456190/d614475d20f.htm",
    "supports": "selected financial data, income statement, segment totals, shares outstanding, share prices"
+  },
+  "SI44": {
+   "published": "2014-01-28",
+   "filed": "released 2014-01-28; 6-K accepted 2014-01-28 15:08 German time",
+   "title": "Siemens Q1 FY2014 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312514023349/d659922d6k.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI45": {
+   "published": "2014-05-07",
+   "filed": "released 2014-05-07; 6-K accepted 2014-05-07 12:54 German time",
+   "title": "Siemens Q2 FY2014 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312514186096/d719944d6k.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
   }
  },
  "history_vintages": [
@@ -3194,6 +3208,120 @@
     "dividend_annual": 3.0,
     "dividend_note": "the FY13 dividend Siemens proposes (Siemens Q4 FY2013 results release)"
    }
+  },
+  {
+   "quarter": "Q1 FY14",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-01-28",
+   "source": "SI44",
+   "release": "released 2014-01-28",
+   "release_time": "press conference 'today' at 07:30 a.m. CET, before the open",
+   "raw": {
+    "orders_m": [
+     20836.0,
+     19173.0
+    ],
+    "sales_m": [
+     17325.0,
+     17925.0
+    ],
+    "op_sales_m": [
+     17559.0,
+     18106.0
+    ],
+    "op_profit_m": [
+     1789.0,
+     1560.0
+    ],
+    "gross_m": [
+     5239.0,
+     5187.0
+    ],
+    "pretax_m": [
+     1967.0,
+     1700.0
+    ],
+    "income_m": [
+     1386.0,
+     1150.0
+    ]
+   },
+   "sales_b": 17.325,
+   "sales_pct": -3.3,
+   "orders_pct": 8.7,
+   "op_name": "Total Sectors profit",
+   "op_margin": 10.19,
+   "op_margin_bp": 157.3,
+   "gross_margin": 30.24,
+   "gross_margin_bp": 130.2,
+   "pretax_margin": 11.35,
+   "pretax_margin_bp": 187.0,
+   "eps_q": 1.6,
+   "eps_q_prior": 1.33,
+   "shares_m": 844.115,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q1 FY2014 results release)",
+   "organic_pct": -1.0,
+   "organic_note": "revenue -1% adjusted for currency and portfolio effects, as the release prints it (-3.3% as reported)",
+   "factors_note": "orders €20.84B against €19.17B, book-to-bill 1.20; Total Sectors profit €1,789M against €1,560M",
+   "next_print": "Q2 FY14 print (the release gives no date)"
+  },
+  {
+   "quarter": "Q2 FY14",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-05-07",
+   "source": "SI45",
+   "release": "released 2014-05-07",
+   "release_time": "press and analyst conference 'today' at 8:45 a.m. CEST, before the open",
+   "raw": {
+    "orders_m": [
+     18430.0,
+     21235.0
+    ],
+    "sales_m": [
+     17449.0,
+     17779.0
+    ],
+    "op_sales_m": [
+     17708.0,
+     17984.0
+    ],
+    "op_profit_m": [
+     1566.0,
+     1348.0
+    ],
+    "gross_m": [
+     4980.0,
+     5016.0
+    ],
+    "pretax_m": [
+     1609.0,
+     1333.0
+    ],
+    "income_m": [
+     1163.0,
+     980.0
+    ]
+   },
+   "sales_b": 17.449,
+   "sales_pct": -1.9,
+   "orders_pct": -13.2,
+   "op_name": "Total Sectors profit",
+   "op_margin": 8.84,
+   "op_margin_bp": 134.8,
+   "gross_margin": 28.54,
+   "gross_margin_bp": 32.7,
+   "pretax_margin": 9.22,
+   "pretax_margin_bp": 172.4,
+   "eps_q": 1.33,
+   "eps_q_prior": 1.13,
+   "shares_m": 845.672,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q2 FY2014 results release)",
+   "organic_pct": 1.0,
+   "organic_note": "revenue +1% adjusted for currency and portfolio effects, as the release prints it (-1.9% as reported)",
+   "factors_note": "orders €18.43B against €21.23B, book-to-bill 1.06; Total Sectors profit €1,566M against €1,348M",
+   "next_print": "Q3 FY14 print (the release gives no date)"
   }
  ],
  "guides": [
@@ -3409,6 +3537,22 @@
    "published": "2013-11-07",
    "source": "SI42",
    "doc": "Q4 FY13 release",
+   "words": "Assuming that revenue on an organic basis remains level year-over-year, we expect basic earnings per share (Net Income) for fiscal 2014 to grow by at least 15% from €5.08 in fiscal 2013.",
+   "reading": "a one-sided bound, which sets no figure for EPS, and no figure for revenue"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-01-28",
+   "source": "SI44",
+   "doc": "Q1 FY14 release",
+   "words": "Assuming that revenue on an organic basis remains level year-over-year, we expect basic earnings per share (Net Income) for fiscal 2014 to grow by at least 15% from €5.08 in fiscal 2013.",
+   "reading": "a one-sided bound, which sets no figure for EPS, and no figure for revenue"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-05-07",
+   "source": "SI45",
+   "doc": "Q2 FY14 release",
    "words": "Assuming that revenue on an organic basis remains level year-over-year, we expect basic earnings per share (Net Income) for fiscal 2014 to grow by at least 15% from €5.08 in fiscal 2013.",
    "reading": "a one-sided bound, which sets no figure for EPS, and no figure for revenue"
   }
@@ -4058,5 +4202,6 @@
    }
   }
  },
- "_doc_2010_2013": "2010-2013 appended by retro/generators/sie/gen_sie_2010.py; the facts above it are gen_sie.py's, unchanged."
+ "_doc_2010_2013": "2010-2013 appended by retro/generators/sie/gen_sie_2010.py; the facts above it are gen_sie.py's, unchanged.",
+ "_doc_2014": "2014 appended by retro/generators/sie/gen_sie_2014.py; the facts above it are those of gen_sie.py and gen_sie_2010.py, unchanged."
 }

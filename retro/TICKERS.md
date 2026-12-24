@@ -5735,7 +5735,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BEAR and 124 at XBULL; the $0.46 of 2009 charges moves 48. The next range starts with the Q4 2013 release (2014-01-22), where `STOP` now stands.
 <!-- RTX notes end -->
 <!-- SIE notes start -->
-  SIE (Siemens AG, Xetra, euros; 2008-2013, 314 weekly dates, 2008-01-04 to 2013-12-30, none refused). Facts only from its 20-Fs and results 6-Ks (CIK 1135644).
+  SIE (Siemens AG, Xetra, euros; 2008 to July 2014, 343 weekly dates, 2008-01-04 to 2014-07-25; 179 refused, 2014-08-01 to 2017-12-29). Facts only from its 20-Fs and results 6-Ks (CIK 1135644).
   Fiscal years end on 30 September. EPS is diluted, continuing operations, from the latest 20-F public on the date: German GAAP FY1998, U.S. GAAP FY1999-FY2004, IFRS from
   FY2005. FY2000 and FY2001 use the company's EPS without special items (2.97 and 0.10); the 0.10 is kept by the near-zero rule, so BEAR, XBULL and the size of the gap carry no
   information until it leaves with the Q4 FY2011 release (2011-11-10). FY2008 fails the one-off test and is excluded with its days (53 classes: the largest call), so FY2007's 3.99 stands for
@@ -5747,6 +5747,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   latest print's shares; words and one-sided bounds ("at least") keep the last figure. Each 20-F recasts the past (Osram, IT business, solar, water, IAS 19R). FY2001-FY2010's
   CAGR makes BULL +52.6% a year from 2010-11-12 to 2011-11-04: read only BASE, the percentile and the class. The four Sectors of 2011-12-02 are a vintage; the OSRAM
   spin-off (2013-07-08) is a distribution, earlier closes as traded; CLOUD is out of scope. The five-year window (52 classes) and FY2008's exclusion (37) move most.
+  2014-2017 (`gen_sie_2014.py` runs `gen_sie_2010.py` in memory): 29 dates on the SEC releases of 2014-01-28 and 2014-05-07, all RICH. The FY2014 outlook ("at least 15%") is a bound, so FY2013's 4.80 stands;
+  read as a figure (5.84) it would move all 29 classes. From 2014-07-31 the builder refuses every date (GATE.md): the SEC registration ended on 2014-05-16, and the terms of Siemens' own sites, assets.new.siemens.com
+  and the files on ctfassets.net included, forbid data mining and AI training use. Don't fetch from them. FCA, LSE, Luxembourg and Unternehmensregister are closed too. Later ranges need a permitted source first.
 <!-- SIE notes end -->
 <!-- SU notes start -->
   SU (Schneider Electric SA, Euronext Paris: SU, Yahoo SU.PA, euros; not Suncor), the hundred-and-sixty-second ticker, sits in `staging/retrospective/SU` (2008-2009, 105 dates). No SEC filings:
