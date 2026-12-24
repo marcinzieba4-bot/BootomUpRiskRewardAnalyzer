@@ -23,6 +23,8 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 | QCOM | 2010-2013 | session_01XUZFMiY5ALgu37HdaJdxfo | 12-24 13:50 | merged: 209 dates, CHEAP 206, FAIR 1, RICH 2 (three-year window 34, FY2002 out 28, BULL at BASE 26, signals at BEAR 26, FY2009 out 11, GAAP instead of non-GAAP EPS 3) |
 | ASML | 2010-2013 | session_01XUZFMmW1U78mgGvXdYBK7E | 12-24 13:52 | running |
 | TXN | 2014-2017 | session_01XUZFMi61zfVYoTdV5PsCxw | 12-24 14:14 | running |
+| QCOM | 2014-2017 | session_01XUZFMkxMCxTJzAiHqpsPZu | 12-24 14:15 | running |
+| MRVL | 2014-2017 | session_01XUZFMnK4BFzmZPFbBqcz9h | 12-24 14:15 | running |
 
 ## Decisions given to sessions
 
