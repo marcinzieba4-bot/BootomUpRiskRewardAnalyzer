@@ -1550,6 +1550,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                                opex_prior_k=1, op_income_k=-99, op_income_prior_k=99, deferred_k=1, deferred_prior_k=99)),
          # </INTU plant>
          # <QCOM plant>
+         "QCOM": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01, sales_pct=-99.0, seq_pct=-99.0,
+                      gross_margin=10.0, gross_margin_bp=-4000.0, op_margin=-90.0, op_margin_bp=-11000.0, opex_pct=0.0, opex_gap_pp=99.0, inventory_b=0.9,
+                      inventory_pct=800.0, inventory_gap_pp=899.0, eps_q=0.01, eps_q_prior=9.99, diluted_shares_m=1.0, cash_b=99.0, sales_note="PLANTED",
+                      inventory_note="PLANTED", eps_note="PLANTED", shares_note="PLANTED", note="PLANTED", next_print="PLANTED", no_outlook=True,
+                      no_outlook_quote="PLANTED", extra_sources=[],
+                      raw=dict(sales_m=10, sales_prior_m=1000, sales_prev_q_m=1000, gross_profit_m=1, gross_profit_prior_m=500, opex_m=50, opex_prior_m=50,
+                               op_income_m=-9, op_income_prior_m=200, inventory_m=900, inventory_prior_m=100)),
          # </QCOM plant>
          # <TXN plant>
          "TXN": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED before the open", period_end="PLANTED", sales_b=0.01, sales_pct=-99.0, seq_pct=-99.0,
@@ -1998,6 +2005,10 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                             prior_basis="PLANTED"),   # (INTU 2010-2013) the year-ago quarter's basis
                # </INTU guide plant>
                # <QCOM guide plant>
+               "QCOM": dict(quarter="Q9 FY99", level_stated=True, level_m=[0.5, 0.6], prior_label="PLANTED", prior_sales_m=1, prior_source="QC1",
+                            prior_row="PLANTED", yoy_pct=[-99, -98], quote="PLANTED", growth_quote="PLANTED", display="PLANTED", note="PLANTED",
+                            rev_guide_m=[1.0, 2.0], rev_quote="PLANTED", op_income_guide_m=[-2.0, -1.0], op_income_quote="PLANTED", eps_quote="PLANTED",
+                            eps_guide_note="PLANTED", eps_non_gaap="PLANTED", eps_adjustments="PLANTED"),
                # </QCOM guide plant>
                # <TXN guide plant>
                "TXN": dict(doc="PLANTED", quarter="Q2 FY99", level_stated=True, level_m=[10, 20], prior_label="PLANTED", prior_sales_m=1000, prior_source="TI1",
@@ -9797,6 +9808,32 @@ try:
         v["diluted_shares_m"] = {**{y: 1.0 for y in v["diluted_shares_m"]}, "2099": 1.0}
     # </INTU firewall block>
     # <QCOM firewall block>
+    if TICKER == "QCOM":   # (the INTU block) a later guide for every quarter and fiscal year guided before CUTOFF with absurd values, then a still later
+                           # suspension of every guided year's EPS with words; absurd full-year actuals on the planted print for the year after the latest
+                           # vintage before CUTOFF; a later dividend; a later vintage with every text and figure the models quote planted
+        for g in [g for g in f["guides"] if g["published"] < cutoff and g.get("quarter")]:
+            f["guides"].append({**{k: v_ for k, v_ in copy.deepcopy(g).items() if k != "eps_suspended"}, "published": later, "doc": "PLANTED", "note": "PLANTED",
+                                "level_m": [0.5, 0.6], "yoy_pct": [round((x / g["prior_sales_m"] - 1) * 100, 1) for x in (0.5, 0.6)], "quote": "PLANTED",
+                                "growth_quote": "PLANTED", "display": "PLANTED", "prior_label": "PLANTED", "eps_guide": [0.01, 0.02], "eps_quote": "PLANTED",
+                                "eps_guide_note": "PLANTED", "eps_non_gaap": "PLANTED", "eps_adjustments": "PLANTED", "rev_guide_m": [1.0, 2.0],
+                                "rev_quote": "PLANTED", "op_income_guide_m": [-2.0, -1.0], "op_income_quote": "PLANTED"})
+        for y in sorted({g["fy"] for g in f["guides"]} | {2099}):
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(), "source": last["source"],
+                                "doc": "PLANTED", "eps_suspended": "PLANTED", "fy_words": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max(int(y) for y in v0["eps_normalized"]) + 1
+        last["fy_actual"] = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
+                             "op_margin": -99.0, "op_margin_note": "PLANTED", "pretax_margin": -99.0, "pretax_margin_note": "PLANTED", "gross_margin": 1.0,
+                             "sales_growth": -99.0, "tax_rate": 0.99, "tax_note": "PLANTED"}
+        v.update(why="PLANTED", normalization="PLANTED", business_line="PLANTED", prev_fy_op_margin=-99.0, prev_fy_op_margin_note="PLANTED",
+                 prev_fy_pretax_margin=-99.0, prev_fy_pretax_margin_note="PLANTED", prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0, tax_rate=0.99,
+                 tax_note="PLANTED", fcf_b=-99.0, fcf_note="PLANTED", fcf_label="PLANTED", debt_note="PLANTED", dividend_annual=9.99, dividend_note="PLANTED",
+                 cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED", company="PLANTED", kind="CYCLICAL",
+                 margin_signal_name="PLANTED", fy_label="PLANTED", published_note="PLANTED", pe_window_start="2099-01-01")
+        v["eps_normalized"] = {y: 0.01 for y in v["eps_normalized"]}
+        v["revenue_usd_b"] = {**{y: 0.01 for y in v["revenue_usd_b"]}, "2099": 0.01}
+        v["diluted_shares_m"] = {**{y: 1.0 for y in v["diluted_shares_m"]}, "2099": 1.0}
     # </QCOM firewall block>
     # <TXN firewall block>
     if TICKER == "TXN":    # absurd full-year actuals on a later Q4 print for the year after the latest one public before CUTOFF and on one that excludes its own

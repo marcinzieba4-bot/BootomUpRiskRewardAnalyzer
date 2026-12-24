@@ -1082,6 +1082,69 @@
     "note": "NIKE's strategy announced with its Q4 FY17 results"
    },
    {
+    "term": "FLO TV",
+    "first_seen": "2008-04-24",
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 52 hits, all returned; searched 2026-12-24): the Q2 FY08 release, 0000936392-08-000287, accepted after the close on 2008-04-23; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Brew Mobile Platform",
+    "first_seen": "2008-11-07",
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 4 hits, all returned; searched 2026-12-24): the FY2008 10-K, 0000936392-08-000707, accepted after the close on 2008-11-06; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "mirasol",
+    "first_seen": "2009-01-13",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 15 hits, all returned; searched 2026-12-24): the proxy statement 0000936392-09-000011, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Plaza Mobile",
+    "first_seen": "2009-11-05",
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 2 hits, all returned; searched 2026-12-24): the FY2009 10-K, 0000950123-09-057827, accepted after the close on 2009-11-04; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Hy-Fi",
+    "first_seen": "2011-11-02",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 2 hits, all returned; searched 2026-12-24): the FY2011 10-K, 0001234452-11-000360, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "RF360",
+    "first_seen": "2016-01-13",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 72 hits, all returned; searched 2026-12-24): the 8-K 0001193125-16-428370, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Snapdragon Ride",
+    "first_seen": "2021-10-04",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 5 hits, all returned; searched 2026-12-24): the 8-K 0001104659-21-122578, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Snapdragon Digital Chassis",
+    "first_seen": "2023-01-19",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 16 hits, all returned; searched 2026-12-24): the proxy statement 0001104659-23-005003, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Oryon",
+    "first_seen": "2024-01-08",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 16 hits, all returned; searched 2026-12-24): the preliminary proxy statement 0001104659-24-002246, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Snapdragon X Elite",
+    "first_seen": "2024-01-08",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 804328 (from 2001; 2 hits, all returned; searched 2026-12-24): the preliminary proxy statement 0001104659-24-002246, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
+    "term": "Dragonwing",
+    "first_seen": "2025-04-30",
+    "approx": true,
+    "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit for \"Qualcomm Dragonwing\" of EDGAR full-text search for filings under CIK 804328 (from 2001; 14 hits, all returned; searched 2026-12-24): the 8-K 0000804328-25-000029, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
+   },
+   {
     "term": "Consumer Direct Acceleration",
     "first_seen": "2020-06-25",
     "approx": true,
