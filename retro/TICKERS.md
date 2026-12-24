@@ -6146,6 +6146,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Four 8-Ks guide the next quarter's revenue (2008-11-03 in stated growth, 2009-01-22, 2009-06-22 and 2009-10-26 in dollars); outlooks given on calls are not guides, sentences in 10-Qs and 10-Ks are display only.
   The 8-K of 2009-06-09 puts a $72M settlement into Q1 FY10 from its own day (`print_revisions`). Signals: the AMD and NVDA set, GAAP margins, start-up years in rule T. DURABLE: the 10-Ks call the industry cyclical. No dividend.
   CHEAP 94, FAIR 6, RICH 5 (December 2009); BUY 100. BULL grows EPS 190.9% a year to February 2009 (FY2005 to FY2006, the only change). A history from FY2006 moves 44 classes, a three-year window 39, BULL at BASE's rate 39, FY2007 at a derived $0.09 27.
+  2010-2013 (`gen_mrvl_2010.py`): 209 more dates to 2013-12-31, none refused; 314 in all. FY2010 $0.54, FY2011 $1.34, FY2012 $0.99, FY2013 $0.54 (53 weeks). Restructuring recast into the year-ago cost lines in 2010: each release's own column.
+  Numeric revenue guides sit in 10-Ks and 10-Qs too (one as a change on the quarter before, `seq_stated`); from February 2013 every release prints an outlook. First dividend from 2012-05-18 ($0.06 a quarter), repurchase program from August 2010.
+  The Carnegie Mellon verdict of December 2012 ($1.17 billion) was never accrued in the range: text only. CLOUD is Marvell's own market. CHEAP 198, RICH 7 (to February 2010), FAIR 4; BUY 202.
+  XBULL grows EPS 141.4% a year from March 2011 (FY2009 to FY2011, no cap). A three-year window moves 56 classes, signals at BEAR 43, a history from FY2006 22, trailing EPS 15, BULL at BASE's rate 14, non-GAAP EPS 11.
 <!-- MRVL notes end -->
 <!-- ASML notes start -->
   ASML (ASML Holding N.V., Euronext Amsterdam: ASML, Yahoo ASML.AS, euros; CIK 937966), the hundred-and-seventy-ninth ticker, sits in `staging/retrospective/ASML` (2008-2009, 105 weekly dates, none refused).

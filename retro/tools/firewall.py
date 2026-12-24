@@ -9958,8 +9958,9 @@ try:
     if TICKER == "MRVL":   # absurd full-year actuals on a later Q4 print for the year after the latest one public before CUTOFF and on one that
                            # excludes its own year; a later vintage whose every text and figure the models quote is planted, excluding a year; a later
                            # guide in dollars, one in stated growth and one in words for every quarter and year guided and for the quarter after the
-                           # latest print; a later revision of every print public before CUTOFF; a later note on each topic; a later event, split
-                           # and dividend (MRVL 2008-2009)
+                           # latest print, and from 2010 one as a change on the quarter before; a later revision of every print public before
+                           # CUTOFF; a later note on each topic; a later event, split and dividend; a later reading of every theme and later
+                           # words on a lawsuit in the planted vintage (MRVL 2008-2009, extended for MRVL 2010-2013)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max([int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff]) + 1
         fa = {"fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED",
@@ -9978,12 +9979,15 @@ try:
                 num_ = {**base_, "prior_label": "PLANTED", "prior_sales_k": 1000, "prior_source": last["source"], "quote": "PLANTED", "display": "PLANTED"}
                 f["guides"].append({**num_, "level_stated": True, "level_k": [10, 20], "yoy_pct": [-99.0, -98.0]})
                 f["guides"].append({**num_, "yoy_stated": True, "yoy_pct": [-97.0, -96.0]})
+                f["guides"].append({**num_, "seq_stated": True, "seq_pct": [-98.0, -97.0], "prev_label": "PLANTED", "prev_sales_k": 1000, "level_k": [20, 30], "yoy_pct": [-98.0, -97.0]})
         for p in public_:
             f["print_revisions"].append({**{k_: x for k_, x in last.items() if k_ not in ("quarter", "fy", "q", "release_time", "extra_sources", "fy_actual")}, "quarter": p["quarter"], "published": later})
         for t_ in ("buyback", "action"):
             f["notes"].append({"published": later, "source": last["source"], "topic": t_, "text": "PLANTED"})
-        for k_ in ("events", "splits", "dividends"):
-            f[k_].append({"published": later, "effective": later, "source": last["source"], "ratio": 7.0, "quarterly": 9.99, "label": "PLANTED", "quote": "PLANTED"})
+        for k_ in ("events", "splits"):
+            f[k_].append({"published": later, "effective": later, "source": last["source"], "ratio": 7.0, "label": "PLANTED", "quote": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
+        v.update(theme_reads={k_: "PLANTED" for k_ in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}, action_text="PLANTED")
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "pe_window_start")})
         v.update(kind="CYCLICAL", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0, tax_rate=0.99, fcf_b=-99.0, dividend_annual=9.99,
                  groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},

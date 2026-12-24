@@ -16,18 +16,21 @@ The method r2 inputs (decided before any MRVL model was built; retro/README.md, 
     rule). FY2007 and FY2008, losses, each leave only themselves (the XOM FY2020 rule),
   - current-FY EPS: no filing guides a full year, so the last full year in the history stands,
   - forward revenue growth: the next quarter's revenue where a filing guides it, as a dollar range against the year-ago quarter (the NVDA level rule)
-    or as the growth on it that the filing states ('yoy_stated'); else the latest quarter's revenue growth (the UNP rule). Words are display only,
+    or as the growth on it that the filing states ('yoy_stated'), or as a change on the latest quarter ('seq_stated', FY2012 10-K: read on that
+    quarter's revenue and then against the year-ago quarter, the AMD and MU rule); else the latest quarter's revenue growth (the UNP rule). Words
+    are display only, and so are the margin, cost and EPS lines of the outlooks the releases print from February 2013, each for one quarter,
   - guided margin step: none; the margin signals take the latest quarter's change under U.S. GAAP, charges included (the AMD rule),
-  - no dividend.
+  - dividend: none until the 8-K of 2012-05-17 states the first rate; then the latest quarterly rate a filing states, annualized (the LRCX rule).
 The kind is DURABLE: the 10-Ks call the semiconductor and disk-drive industries cyclical, not the business (the AMD, AVGO and MU reading). OFFSHORE is
-scoped to IT services; a later theme needs its reading on the 10-K then current ('theme_reads'). Any event, change of name, dividend or split of the
-price data without a 'splits' record is refused until its encoding is decided.
+scoped to IT services; a later theme needs its reading on the 10-K then current ('theme_reads'; CLOUD from 2012-10-30). Any event, change of name or
+split of the price data without a 'splits' record is refused until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a release in a release's week. Every
 release came after the close and is dated the next trading day; on a Friday it meets that day's close.
 
 Usage
   python3 retro/build_mrvl.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+  python3 retro/build_mrvl.py --weekly 2010-01-04 2013-12-31      # the 2010-2013 dates
   python3 retro/build_mrvl.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MRVL/20*/ --no-index
 """
@@ -55,14 +58,22 @@ ENGINE_THRESHOLDS = {"revenue": (-8, 34, 76, 3300), "gross_margin": (-9920, -499
 RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (1, True), "inventory_gap": (1, True),
                "op_margin": (10, False)}           # (rounding unit, lower is better)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "level_k", "yoy_stated", "prior_label", "prior_sales_k", "prior_source",
-              "yoy_pct", "quote", "display", "words"}
+              "yoy_pct", "quote", "display", "words", "seq_stated", "seq_pct", "prev_label", "prev_sales_k"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "period_end", "raw", "extra_sources", "sales_b", "sales_pct",
               "seq_pct", "gross_margin", "gross_margin_bp", "op_margin", "op_margin_bp", "opex_pct", "opex_gap_pp", "inventory_b", "inventory_pct",
               "inventory_gap_pp", "inventory_note", "eps_q", "eps_q_prior", "eps_note", "margin_note", "sales_note", "diluted_shares_m", "cash_text",
               "debt_note", "activity_note", "next_print", "note", "outlook", "fy_actual"}
 NOTE_KEYS = {"published", "source", "topic", "text"}
+DIVIDEND_KEYS = {"published", "source", "quarterly", "note"}
 SPLIT_KEYS = {"published", "source", "effective", "ratio", "label", "quote"}
 WINDOW_FROM = "2004-01-31"      # the last day of FY2004: every split the vendor books after it needs a record
+
+
+# the engine's words on the history, true while no two-year run can be measured; from the first one (FY2009 to FY2011) the second text stands
+HISTORY_COMMENT = """a later loss year is a gap in it, so there is no two-year run to measure and XBULL is
+# BULL's rate; every other line is r2's."""
+HISTORY_COMMENT_RUN = """a later loss year is a gap in it, and growth is measured only
+# between years in it. It is long enough to measure every rule, so each line is r2's."""
 
 
 STATED_ENDS = {2007: dt.date(2007, 1, 27)}      # as the 10-K dates it, though February 3 was a day closer
@@ -151,7 +162,9 @@ def check_guide(g):
     if g.get("yoy_stated"):
         assert "level_k" not in g and g["yoy_pct"][0] <= g["yoy_pct"][1], (g["doc"], "a stated growth range")
         return
-    assert g.get("level_stated") and g["level_k"][0] <= g["level_k"][1], (g["doc"], "a numeric guide must be a stated dollar range")
+    if g.get("seq_stated"):
+        assert g["level_k"] == [round(g["prev_sales_k"] * (1 + x / 100)) for x in g["seq_pct"]], (g["doc"], "the dollars of a change on the quarter before")
+    assert (g.get("level_stated") or g.get("seq_stated")) and g["level_k"][0] <= g["level_k"][1], (g["doc"], "a numeric guide must be a stated dollar range")
     assert [round((x / g["prior_sales_k"] - 1) * 100 + 0.0, 1) for x in g["level_k"]] == g["yoy_pct"], (g["doc"], "yoy")
 
 
@@ -174,7 +187,7 @@ def build(as_of, facts, raw, spx, engine, out):
     assert all(set(s) == SPLIT_KEYS and s["effective"] <= as_of for s in in_effect), (as_of, "an announced split needs its encoding first")
     assert {d for d in booked if WINDOW_FROM < d <= as_of} == {s["effective"] for s in in_effect}, (as_of, "a split of the price data without a 'splits' record")
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}      # as traded: the vendor's series times the splits after AS_OF; from a split on, earlier days on the new basis
-    for k in ("events", "company_names", "dividends"):
+    for k in ("events", "company_names"):
         assert not [x for x in facts[k] if x["published"] <= as_of], (as_of, k, "needs its encoding first")
     for v in [v for v in facts["history_vintages"] if v["published"] <= as_of]:      # every per-share figure is on the basis after the last split
         assert all(s["effective"] < v["published"] for s in in_effect), (as_of, "a split after a vintage needs the ORLY and NOW encoding (on_basis)")
@@ -248,14 +261,15 @@ def build(as_of, facts, raw, spx, engine, out):
     if qg:
         g = qg[-1]
         fwd = list(g["yoy_pct"])
-        stated = g.get("yoy_stated")
+        stated, sq = g.get("yoy_stated"), g.get("seq_stated")
         lvl = "" if stated else f"${g['level_k'][0] / 1000:,.0f}M-${g['level_k'][1] / 1000:,.0f}M "
         fwd_label, fwd_short, fwd_period = f"{next_q} revenue guide ({g['doc']})", f"{next_q} guide YoY", next_q
-        guide_text = (f"{next_q} outlook ({g['doc']}): '{g['quote']}'" + (", the growth it states taken as such" if stated else f" against {g['prior_label']}'s ${g['prior_sales_k'] / 1000:,.1f}M")
+        guide_text = (f"{next_q} outlook ({g['doc']}): '{g['quote']}'" + (", the growth it states taken as such" if stated else
+                         f", that is ${g['level_k'][0] / 1000:,.1f}M to ${g['level_k'][1] / 1000:,.1f}M on {g['prev_label']}'s ${g['prev_sales_k'] / 1000:,.1f}M, against {g['prior_label']}'s ${g['prior_sales_k'] / 1000:,.1f}M" if sq else f" against {g['prior_label']}'s ${g['prior_sales_k'] / 1000:,.1f}M")
                       + f": {_range(fwd)} YoY; {g['display']}{tail}")
-        cat3 = f"(3) The {next_q} guide — revenue {lvl}({_range(fwd)} YoY), one quarter only"
+        cat3 = f"(3) The {next_q} guide — revenue {f"{g['seq_pct'][0]:g}% to {g['seq_pct'][1]:g}% above {g['prev_label']} " if sq else lvl}({_range(fwd)} YoY), one quarter only"
         guide_ids = [g["source"], g["prior_source"]]
-        fwd_note = "the next-quarter revenue guide as growth on the year-ago quarter" + (", as the filing states it" if stated else " (the NVDA level rule)")
+        fwd_note = "the next-quarter revenue guide as growth on the year-ago quarter" + (", as the filing states it" if stated else ", from the change on the quarter before that the filing states (the AMD and MU rule)" if sq else " (the NVDA level rule)")
     else:
         fwd = [latest["sales_pct"]] * 2
         fwd_label = f"{latest['quarter']} revenue growth (no {next_q} revenue guide in numbers)"
@@ -267,7 +281,14 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_note = "no revenue guide in numbers in any filing for the next quarter: the latest quarter's revenue growth (the UNP rule)"
     guide_ids += [year["source"]] if year else []
 
+    # the dividend: the latest rate a filing states, the 10-K's or a later 8-K's
+    divs = [d for d in facts["dividends"] if h["published"] < d["published"] <= as_of]
     dividend, dividend_note, cash_text = h["dividend_annual"], h["dividend_note"], h["cash_return_text"]
+    if divs:
+        d = divs[-1]
+        assert set(d) == DIVIDEND_KEYS, (as_of, "a dividend with no encoding yet")
+        dividend, dividend_note = round(d["quarterly"] * 4, 4), f"{d['note']} ({d['source']})"
+        cash_text = f"a dividend of {d['note']}; on share repurchases: " + cash_text.split("; on share repurchases: ", 1)[1]
     notes = [n for n in facts["notes"] if h["published"] < n["published"] <= as_of]      # a note stands until the next 10-K
     assert all(set(n) <= NOTE_KEYS and n["topic"] in ("buyback", "action") for n in notes), (as_of, "a note with no encoding yet")
     cash_return = cash_text + "".join(f"; {n['text']}" for n in notes if n["topic"] == "buyback")
@@ -325,7 +346,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange, symbol = h["company"], h["exchange"], h["symbol"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p["extra_sources"]] + [public[i - 1]["source"]] + guide_ids
-           + [n["source"] for n in notes] + [s["source"] for s in in_effect])
+           + [n["source"] for n in notes] + [d["source"] for d in divs[-1:]] + [s["source"] for s in in_effect])
     split_words = "".join(f", earlier days ÷{s['ratio']} for the split effective {s['effective']}" for s in in_effect)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {symbol} and S&P 500, truncated at AS_OF",
@@ -341,6 +362,7 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h["eps_first_excluded"].items()) if int(y) + 1 == min(reported(h)))
     rev_text = "; ".join([f"Revenue: {latest['sales_note']}", latest["margin_note"], latest["inventory_note"], latest["eps_note"], latest["activity_note"]]
+                         + ([f"company action: {h['action_text']}"] if h.get("action_text") else [])
                          + [f"company action: {n['text']}" for n in notes if n["topic"] == "action"]
                          + [latest[k] if k == "note" else f"the release: '{latest[k]}'" for k in ("note", "outlook") if latest[k]])
     R = repr
@@ -433,6 +455,9 @@ KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
+    if any(y - 2 in eps_hist for y in eps_hist):      # the engine's comment on the history, once a two-year run can be measured
+        assert engine.count(HISTORY_COMMENT) == 1, "the engine's comment on the history moved"
+        engine = engine.replace(HISTORY_COMMENT, HISTORY_COMMENT_RUN)
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
