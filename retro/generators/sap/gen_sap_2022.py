@@ -407,10 +407,11 @@ b["preliminary"](2021, "SA108", "Cloud and software revenue was up 4% year over 
                  "preliminary figures for the year: cloud and software revenue +5% at constant currencies; the release also gives an outlook for 2022, which counts once 2021 joins the history")
 P22 = ("7.8", "8.25")
 for sid in ("SA108", "SA109", "SA112"):
-    outlook(2022, sid, "24.08", (4, 6), "; Qualtrics included", P22)
+    outlook(2022, sid, "24.08", (4, 6), "", P22)
 sentence("SA112", r"At the beginning of March, SAP stopped all new sales in Russia and Belarus")
 for sid in ("SA113", "SA114"):
-    outlook(2022, sid, "24.08", (4, 6), "; Qualtrics included; the end of business in Russia and Belarus taken in", ("7.6", "7.9"))
+    outlook(2022, sid, "24.08", (4, 6), "; the end of business in Russia and Belarus taken in", ("7.6", "7.9"))
+# the release that says SAP explores a sale of its stake in Qualtrics; the earlier outlooks say nothing of it
 outlook(2023, "SA115", "26.52", (6, 8), "; Qualtrics included", ("8.8", "9.1"))
 outlook(2023, "SA118", "25.39", (6, 8), "; continuing operations, Qualtrics left out", ("8.6", "8.9"))
 sentence("SA118", r"SAP is updating its full-year 2023 outlook to cover only continuing operations")
