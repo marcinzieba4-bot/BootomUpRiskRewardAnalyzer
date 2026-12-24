@@ -106657,8 +106657,8 @@ earlier (20 against 22 December), and prints €31.95 as the year's last close w
 - **Themes:** OFFSHORE, the only live one, is scoped to IT services; the watch list is empty.
 - **Dated notes** (display only): the A400M (€1,370M in Q3 2007, €704M in 2008, €224M in nine months of 2009) and the A380's delivery plans.
 - **Anachronisms:** seven later names (Airbus Group, Airbus SE, Airbus Helicopters, Airbus Defence and Space, Cassidian, A320neo, A330neo); the dates are
-  approximate, two of them seen in CNMV titles. A search of every other ticker's models for them did not finish in this partial clone;
-  `retro/briefs/terms.sh` is the check for that.
+  approximate, two of them seen in CNMV titles. A search of every ticker's models on the merged branch (2026-12-24) found none of them
+  before its date.
 
 **Results.** CHEAP 105 of 105 dates, BUY 105. The price was 9.8x the standing EPS on 2008-01-04 against a 12.9x median, 4.8x on 2009-03-06 against 12.7x and
 7.2x on 2009-12-31 against 11.8x. **A series with one class on every date carries little information, and it leans on one call: 2006 out.**
@@ -109127,7 +109127,7 @@ PART=0/4 python3 retro/generators/mbg/sens_mbg_2010.py SCRATCH
 - The present addresses contain names of a later day. They stand here and in the fact sheet (`hosted_at`); the models print the document's title and id instead.
 
 Not used: PR Newswire and CarDekho (their terms bar automated copying), `media.mercedes-benz.com` (editorial use only; nothing before 2016), scribd, slideshare,
-mercedes-fans.de and ddd.uab.cat (closed by robots.txt), globenewswire and marketscreener (closed, see the briefs), news articles. **Not read:** conference calls, the
+mercedes-fans.de and ddd.uab.cat (closed by robots.txt), globenewswire and marketscreener (closed to robots or by their terms), news articles. **Not read:** conference calls, the
 interim reports of Q2 2010 to Q3 2012, and ad hoc notices beyond the two of preliminary figures. A reader with hindsight knows of an outlook cut in
 September 2012; it enters with the Q3 2012 release. It would be text only.
 

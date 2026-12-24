@@ -5713,6 +5713,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   are excluded and 2018's $17.85 is current-year EPS on every date, with 8 usable years in January 2022 and 3 in 2026. No release guides revenue or EPS in numbers. The preliminary quarters, the offerings of October 2024, Spirit AeroSystems and the
   digital sale are words. Boeing Capital leaves the segment lines on 2023-04-26. GENAI and GLP1 are out of scope. CHEAP and BUY on all 259: cheap against 2018's earnings only (47 classes move if 2025 stays at $2.48, 231 with a derived 2019 EPS, none with
   any signal) (README, "BA 2022-2026").
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 523, FAIR 128, RICH 339.
 <!-- BA notes end -->
 <!-- ETN notes start -->
   ETN (Eaton Corporation, NYSE: ETN, CIK 31277) is in staging for 2008-2009: 105 weekly dates, 2008-01-04 to 2009-12-31, none refused. Calendar year; the EMR
@@ -5735,6 +5736,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   segment bridge only. From 2024-04-30 a segment margin range is the guided margin step (`seg_margin`, the HON and PH rule). EPS is as reported, 2021 with the $617M gain on hydraulics; adjusted EPS is display only. The 10-Ks print three years. The FY2025
   statements recast for the Mobility segment are a vintage from 2026-10-19. GENAI, GLP1 and EV are read and not applied. RICH 257, FAIR 2: BEAR is 2020's -34% a year and the P/E stands high in its own ten years throughout, so the class hardly
   separates these dates (a five-year window moves 49). Next in the filings: the Q4 2026 release (February 2027) and the separation of the Mobility segment, which needs its own encoding.
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 183, FAIR 73, RICH 734.
 <!-- ETN notes end -->
 <!-- RTX notes start -->
   RTX (United Technologies Corporation, NYSE: UTX in this range, CIK 101829; RTX is only the series key), the hundred-and-sixtieth ticker, sits in `staging/retrospective/RTX`
@@ -5761,6 +5763,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   the last reported year stands ($2.58 through 2022, $3.51 through 2023, $2.23 through 2024, $3.55 through 2025, $4.96 through 2026). 2023, with the powder-metal charge, is 0.56 on the one-off test and stays in; leaving it out moves nothing. The 2023 sales guide is the reported one. Eight usable EPS years on every
   date. GENAI, GLP1 and EV read and not applied. RICH 255, FAIR 4 (September and October 2023); RICH and AVOID on the last date. The class hardly separates these dates: the ten-year window holds the years with Carrier and Otis at half today's multiple. On the company's adjusted basis throughout 5 classes
   move; a window from April 2020 only moves 30. Last range: the next filing is the Q4 2026 release (January 2027), where `STOP` (2026-12-21) has to move.
+  *Status 2026-12-24:* 961 weekly dates, 2008-01-04 to 2026-12-18, 30 refused (2020-04-03 to 2020-10-23). CHEAP 190, FAIR 75, RICH 696.
 <!-- RTX notes end -->
 <!-- SIE notes start -->
   SIE (Siemens AG, Xetra, euros; 2008 to July 2014, 343 weekly dates, 2008-01-04 to 2014-07-25; 179 refused, 2014-08-01 to 2017-12-29). Facts only from its 20-Fs and results 6-Ks (CIK 1135644).
@@ -5778,6 +5781,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 (`gen_sie_2014.py` runs `gen_sie_2010.py` in memory): 29 dates on the SEC releases of 2014-01-28 and 2014-05-07, all RICH. The FY2014 outlook ("at least 15%") is a bound, so FY2013's 4.80 stands;
   read as a figure (5.84) it would move all 29 classes. From 2014-07-31 the builder refuses every date (GATE.md): the SEC registration ended on 2014-05-16, and the terms of Siemens' own sites, assets.new.siemens.com
   and the files on ctfassets.net included, forbid data mining and AI training use. Don't fetch from them. FCA, LSE, Luxembourg and Unternehmensregister are closed too. Later ranges need a permitted source first.
+  *Status 2026-12-24:* 343 weekly dates, 2008-01-04 to 2014-07-25, refused from 2014-08-01 for want of a permitted source; 2018 to 2026 not opened. CHEAP 241, FAIR 10, RICH 92.
 <!-- SIE notes end -->
 <!-- SU notes start -->
   SU (Schneider Electric SA, Euronext Paris: SU, Yahoo SU.PA, euros; not Suncor), the hundred-and-sixty-second ticker, sits in `staging/retrospective/SU` (2008-2009, 105 dates). No SEC filings:
@@ -5804,6 +5808,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2024 €8.32, 2025 €8.59); no year restated or excluded, the Russia charge of 2022 outside the adjusted EPS. Objectives as before. Largest calls: the P/E window (62 to 94 classes) and the sales objectives (25); as reported 15 classes
   move. The 25 million shares of October 2026 (for PTC) are in no count yet (5 classes). GENAI is a risk factor in the reports from 2023 on (a lack of AI in the company's offers), read as not applicable; GLP1 not named. FY25's
   regions are the four used from 2026. se.com's page "regulatory information, overview" lists every release since 2014 by day. DILA's server stops answering when asked too fast: a few requests at a time (README, "SU 2022-2026").
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 109, FAIR 96, RICH 785.
 <!-- SU notes end -->
 <!-- AIR notes start -->
   AIR (European Aeronautic Defence and Space Company EADS N.V. in these years, later Airbus; Euronext Paris: EAD, Yahoo AIR.PA, euros), the hundred-and-sixty-third ticker, sits in
@@ -5831,6 +5836,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   releases from the full year 2024 on and the annual reports. Refused: 2022-02-18 and 2022-10-28 to 2025-02-14, for nine missing releases. EPS as reported, seven usable years throughout: €5.36 (2021) ends €3.94's stand on 2022-02-23, then
   €5.40, €4.80, €5.36, €6.61; 2016, 2019 and 2020 stay out. The seam at 2013 is gone from 2025. RICH 99, CHEAP 23, FAIR 15; AVOID 81, ACCUMULATE 26, WATCHLIST 20, BUY 10; last date RICH, AVOID. Weak: the 11 CHEAP dates of July to October
   2026 rest on +27.7% in Q2 2026. 2020 kept moves 31 classes, EPS scaled with the EBIT outlook 27, 2016 kept 25, a three-year window 17. GENAI and GLP1 read as out of scope. Q4 2024 has no quarterly deliveries (n/r). Next: `gen_air_2027.py`.
+  *Status 2026-12-24:* 868 weekly dates, 2008-01-04 to 2026-12-18, 122 refused (2022-02-18 and 2022-10-28 to 2025-02-14; `GATE.md`). CHEAP 222, FAIR 59, RICH 587.
 <!-- AIR notes end -->
 <!-- RHM notes start -->
   RHM (Rheinmetall AG, Xetra: RHM, Yahoo RHM.DE, euros), the hundred-and-sixty-fourth ticker, sits in `staging/retrospective/RHM/`. 2008-2009: 105 dates, none refused (README "RHM", `gen_rhm.py`,
@@ -5858,6 +5864,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Automotive figure: that signal is n/r. Outlooks changed during a year in 2022, 2023-01, 2025-12 (pro forma, without the civil business) and 2026. RICH on 257, FAIR on 2; AVOID 254, WATCHLIST 5; last date RICH, WATCHLIST.
   Few calls matter: a five-year P/E window moves 31 classes, EPS scaled with the outlooks 15. No report of 2021-2026 reserves its content against data mining or AI (searched 2026-12-24).
   The site prints a release's day in one of two forms by chance (`fetch_rhm.py` asks again). This is the last range.
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 417, FAIR 78, RICH 495.
 <!-- RHM notes end -->
 <!-- ORLY notes start -->
   ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2026-12-18, 990 dates,
@@ -5879,6 +5886,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   is a `splits` record: `on_basis` in the builder restates earlier per-share facts from that day; before it, only words. The FY2021-FY2025 10-Ks keep the ten-year table without the share counts
   (`shares_sources`). GENAI and GLP1 are read as out of scope, ECOMMERCE and EV stay on the watch list. 220 RICH, 27 CHEAP, 12 FAIR; the ten-year P/E window is the largest lever (55 classes).
   Next: the week of 2026-12-21, the Q4 FY26 release and the FY2026 10-K; source ids from OR151.
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 379, FAIR 111, RICH 500.
 <!-- ORLY notes end -->
 <!-- ADS notes start -->
   ADS (adidas AG, Xetra: ADS, Yahoo ADS.DE, euros), the hundred-and-sixty-sixth ticker, sits in `staging/retrospective/ADS` (2008-2009; README "ADS",
@@ -5903,6 +5911,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (`eps_excluded`), so €7.47 stands from March 2023 to March 2025 and 8 of 10 years are left. Outlooks from 2023 are operating profit: text. The margin step of autumn 2022 passes -100% (20 dates, no cap; no class). Annual reports whose hosted file is
   newer than the results count from the file (`report_texts`; text only); figures come from the release, fact sheet and supplement. GENAI and GLP1 out of scope, ECOMMERCE on the watch list. RICH 142, CHEAP 67, FAIR 50; the last date is CHEAP, BUY.
   Keeping 2022 moves 43 classes, 2023 35. Outcomes and FINDINGS.md are hindsight only.
+  *Status 2026-12-24:* 764 weekly dates, 2008-03-07 to 2026-12-18, 226 refused, all before 2014. CHEAP 102, FAIR 106, RICH 556.
 <!-- ADS notes end -->
 <!-- MBG notes start -->
   MBG (Daimler AG in these years, DaimlerChrysler AG to October 2007; Xetra: DAI, Yahoo MBG.DE, euros; CIK 1067318), the hundred-and-sixty-seventh ticker, sits in
@@ -5930,4 +5939,5 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   spin-off gain outside it), 13.55, 13.46, 10.19, 5.34; nine usable years on every date. The 2022 EPS comes from the results-day presentation until the fact sheet of 2023-03-13. Truck unit sales end with the Q4 2021 print: n/r, scored
   BASE. BASE takes reported growth (no currency figure in the reports). EV on the watch list; GENAI and GLP1 out of scope. CHEAP 176, RICH 60 (to 2022-02-18, August to October 2025, from 2026-02-13), FAIR 23; last date RICH, AVOID.
   2019 kept would move 31 classes, 2025 without its items 21, a five-year window 38, like-with-like at the spin-off 5. Details: README, "MBG 2022-2026". FINDINGS.md closes with all years; it and outcome.json are hindsight.
+  *Status 2026-12-24:* 988 weekly dates, 2008-01-04 to 2026-12-18, 3 refused (February 2014). CHEAP 716, FAIR 96, RICH 176.
 <!-- MBG notes end -->
