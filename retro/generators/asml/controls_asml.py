@@ -6,7 +6,7 @@ range, and require that no model dated before the fact's publication changes; re
 
 A print's control raises its net sales by a tenth (the rates re-derived, as the builder checks them), its text control changes the sentence on sales;
 full-year actuals raise EPS EUR 0.10; each vintage's last-year EPS and sales are raised; an outlook's figures or words, a note's text and a dividend are
-changed. Four processes, about a minute; PART=k/n runs every nth control.
+changed. For 2010-2013: --start 2010-01-04 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31. Four processes, about a minute; PART=k/n runs every nth control.
 """
 import argparse
 import contextlib
@@ -55,7 +55,8 @@ def bump_print(p):
     gm, om = r.get("gross_margin_ex", r["gross_profit_k"] / r["sales_k"] * 100), r.get("op_margin_ex", r["op_income_k"] / r["sales_k"] * 100)
     ox, inv = pct(r["rd_prior_k"] + r["sga_prior_k"], r["rd_k"] + r["sga_k"]), pct(r["inventory_prior_m"], r["inventory_m"])
     p.update(sales_b=round(r["sales_k"] / 1e6, 6), sales_pct=r1(g), seq_pct=r1(pct(r["sales_prev_q_m"], r["sales_m"])), gross_margin=round(gm, 2), op_margin=round(om, 2),
-             gross_margin_bp=r1((gm - r["gross_profit_prior_k"] / r["sales_prior_k"] * 100) * 100), op_margin_bp=r1((om - r["op_income_prior_k"] / r["sales_prior_k"] * 100) * 100),
+             gross_margin_bp=r1((gm - r.get("gross_margin_prior_ex", r["gross_profit_prior_k"] / r["sales_prior_k"] * 100)) * 100),
+             op_margin_bp=r1((om - r.get("op_margin_prior_ex", r["op_income_prior_k"] / r["sales_prior_k"] * 100)) * 100),
              opex_gap_pp=r1(ox - g), inventory_gap_pp=r1(inv - g))
 
 
@@ -80,7 +81,10 @@ def bump_guide(g):
     if "level_m" in g:
         g["level_m"] = [x + 50 for x in g["level_m"]]
         g["yoy_pct"] = [round((x / g["prior_sales_m"] - 1) * 100 + 0.0, 1) for x in g["level_m"]]
-    if "fy_growth_pct" in g:
+    if "fy_level_m" in g:
+        g["fy_level_m"] = [x + 200 for x in g["fy_level_m"]]
+        g["fy_growth_pct"] = [round((x / g["fy_prior_sales_m"] - 1) * 100 + 0.0, 1) for x in g["fy_level_m"]]
+    elif "fy_growth_pct" in g:
         g["fy_growth_pct"] = [x + 5 for x in g["fy_growth_pct"]]
 
 

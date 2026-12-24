@@ -8087,6 +8087,16 @@
     "note": "an ASML product name; first in a filing under CIK 937966 in the 6-K 0001193125-22-011881 and 0000937966-22-000004; earliest hit of EDGAR full-text search (every page of results, from 2001); no fact sheet, builder or template of any ticker contains it (ASML 2008-2009)"
    },
    {
+    "term": "Co-Investment Program",
+    "first_seen": "2012-07-09",
+    "note": "ASML's Customer Co-Investment Program, the shares sold to three customers; first in the release of 2012-07-09 (6-K 0001193125-12-298069); no fact sheet, builder or template of another ticker contains it (ASML 2010-2013)"
+   },
+   {
+    "term": "NXT:1970Ci",
+    "first_seen": "2013-07-17",
+    "note": "an ASML product name; first in the release of 2013-07-17 (6-K 0001193125-13-292463) among ASML's 6-Ks and 20-Fs of 2010-2013; no fact sheet, builder or template of any ticker contains it (ASML 2010-2013)"
+   },
+   {
     "term": "Erleada",
     "first_seen": "2018-04-17",
     "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-18-000015, accepted 2018-04-17 08:02 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
