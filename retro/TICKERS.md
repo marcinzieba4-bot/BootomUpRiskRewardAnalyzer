@@ -5744,6 +5744,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   margin, order book, Airbus deliveries, cash margin. CYCLICAL on the company's words; no live theme. CHEAP 105, BUY 105: one class throughout, and it leans on 2006 being out (kept at €0.25, 62 dates
   turn RICH); a three-year window moves 25, every other call none. `ln -sfn AIR.PA.json retro/.cache/AIR.json` before the firewall. Next: the 2009 results of 2010-03-09 (a loss as reported; read the
   company's own figure first), the 2009 document, CLOUD from 2012-10-30, the name change, the ten-year cut (not yet encoded).
+  2010-2013: 209 dates, none refused (README, "AIR 2010-2013"; `gen_air_2010.py` appends). 2009 is out (a loss, €-0.94), so 2008's €1.95 stands to 2011-03-04. The company prints EPS* before one-offs
+  from November 2011: 2010 €0.86 (€0.68 to then), 2011 €1.39, 2012 €2.24. Outlook figures are fields (EPS about €0.90, €1.95, €2.50; 2012 revenue around 10%), floors are not. The ten-year cut is encoded; share
+  counts and tax wait for the registration documents; CLOUD read as out of scope. Still EADS and EAD throughout: the new name and symbol (from 2 January 2014) are a note. CHEAP 66, FAIR 16, RICH 127; BUY 61,
+  AVOID 127. The turn to RICH in March 2011 is the EPS, not the price: 2010 at an EPS scaled with the EBIT* outlook turns 52 CHEAP dates RICH, EPS as reported in the history moves 88. Next: encode the name change.
 <!-- AIR notes end -->
 <!-- RHM notes start -->
   RHM (Rheinmetall AG, Xetra: RHM, Yahoo RHM.DE, euros), the hundred-and-sixty-fourth ticker, sits in `staging/retrospective/RHM/`. 2008-2009: 105 dates, none refused (README "RHM", `gen_rhm.py`,
