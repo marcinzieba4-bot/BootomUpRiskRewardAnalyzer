@@ -41,3 +41,10 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
   its code path returns before these functions).
 - Open for SU: Yahoo lists EUR 2.292 on 2014-05-14 and EUR 0.19 on 2018-05-02. Neither fits its neighbours. Scoring only; the SU session names the
   declared amounts with their sources, then they are corrected in the shared tool before any outcome that crosses those days is computed.
+- 2026-12-24, RHM: irpages2.eqs.com (the company's investor-relations file host) may be used, disclosed in the README. Checked here: every path that
+  does not exist answers 503 with one static page, robots.txt and `/` included, while a real report answers 303 to ir-api.eqs.com (robots.txt 404)
+  and then 200. So no rule is stated; it is not the 404 case of pdf.dfcfw.com, and the README must say 503. www.eqs-news.com is closed to AI bots.
+- 2026-12-24, ADS: 35 of 105 dates can be built, 70 are refused for want of six interim reports (9M 2007, Q1 and H1 2008, Q1, H1 and 9M 2009).
+  Searched here as well: only an August 2007 call transcript (H1 2007) turned up on the company's open host. Copies on `origin.` and `cms.` addresses
+  of adidas-group.com are not used: the main site refuses us, and they would go around that. The owner was asked whether they can supply the six files.
+  Quarterly documents on the open host start again by 2013 at the latest, so check 2010-2012 before opening the 2010-2013 session.
