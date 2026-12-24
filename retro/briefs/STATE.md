@@ -47,7 +47,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | MBG | 2014-2017 | session_01XUZFMksK6KLuweaF1n3ga2 | 12-24 03:17 | merged 12-24: 206 dates, CHEAP 153, FAIR 43, RICH 10; 3 of Feb 2014 refused (2013 without its special items moves 128) |
 | SU | 2014-2017 | session_01XUZFMmvzden11o4rew3DRF | 12-24 03:24 | running |
 | RTX | 2018-2021 | session_01XUZFMj119m1NiYm688Ecdx | 12-24 03:27 | running |
-| ORLY | 2022-2026 | session_01XUZFMjXELbuj6aWQ6kTzCZ | 12-24 03:29 | running |
+| ORLY | 2022-2026 | session_01XUZFMjXELbuj6aWQ6kTzCZ | 12-24 03:29 | merged 12-24: 259 dates, RICH 220, CHEAP 27, FAIR 12. Last range |
 | BA | 2022-2026 | session_01XUZFMmWMJof57fJcdGKQiB | 12-24 03:31 | merged 12-24: 259 dates, CHEAP 259, all on 2018 EPS (2025 kept would move 47; 2019 at a derived figure 231). Last range |
 | ETN | 2022-2026 | session_01XUZFMmqeQqSPbWc21CJbRL | 12-24 03:41 | running |
 | ADS | 2022-2026 | session_01XUZFMmjanemaizCLrkUumv | 12-24 03:41 | running |
