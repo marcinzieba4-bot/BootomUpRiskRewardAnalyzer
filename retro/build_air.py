@@ -9,17 +9,20 @@ price key AIR.PA). Paris trading days, retro method r2. For each as-of date the 
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The method r2 inputs map as follows (retro/README.md, "AIR"):
-  - EPS is the company's EPS* before goodwill and exceptionals, each year from the latest presentation that prints it; 2008 as reported,
+  - EPS is the company's EPS* before goodwill and exceptionals, each year from the latest presentation that prints it; 2008 as reported;
+    from 2011 its EPS* before one-offs, each year from the day the company first prints it ('eps_restated' where that is a later quarter),
   - a year that is a loss on that figure, or whose listed one-time effects exceed its profit, is excluded ('eps_excluded', the NKE FY2018,
     XOM FY2020 and ENI encoding): it leaves the EPS history and its own days leave the P/E window; revenue and shares stay,
-  - current-FY EPS: the outlooks give EBIT, a revenue floor and words, so none gives a field and the last full year in the history stands,
-  - forward revenue growth: no revenue guide in numbers, so the latest quarter's reported growth,
+  - current-FY EPS: the latest EPS figure of the year's outlooks ("about €1.95"); EBIT, floors and words give no field, and with no figure the
+    last full year in the history stands,
+  - forward revenue growth: the latest revenue growth figure of the year's outlooks, else the latest quarter's reported growth,
   - guided margin step: none; the margin signal takes the latest quarter's EBIT* margin change,
   - the P/E window runs from 2001-09-03, the first close of the price series (method r2, "A listing inside the window").
 
 Usage (from the repo root):
   python3 retro/build_air.py 2008-02-29 [...] [--out DIR]
   python3 retro/build_air.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_air.py --weekly 2010-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AIR/20*/ --no-index
 """
 import argparse
@@ -47,10 +50,12 @@ ENGINE_THRESHOLDS = {"sales": (-12, -3, 7, 27), "ebit_margin": (-1470, -730, 0, 
                      "fcf_margin": (-780, -430, -90, 520)}
 RULE_T_UNITS = {"sales": 1, "ebit_margin": 10, "book": 1, "deliveries": 1, "fcf_margin": 10}      # every signal is higher-is-better
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "ebit_margin", "ebit_margin_bp", "book_b",
-              "book_pct", "deliv_pct", "fcf_margin", "fcf_margin_bp", "ytd", "eps_q", "eps_q_prior", "next_print", "ebit_note", "fy_actual"}
+              "book_pct", "deliv_pct", "fcf_margin", "fcf_margin_bp", "ytd", "eps_q", "eps_q_prior", "next_print", "ebit_note", "fy_actual",
+              "eps_restated"}               # the first figure without one-offs for a year already in the history (2010-2013)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
+GUIDE_FIGURES = {"eps", "eps_bound", "rev_growth"}      # a figure is a field; a floor (eps_bound) is shown only (2010-2013)
 NOTE_KEYS = {"kind", "published", "source", "text"}
-NOTE_KINDS = ("a400m", "a380")
+NOTE_KINDS = ("a400m", "a380", "a350", "deals", "bae", "governance", "buyback", "name", "restructuring", "policy")      # from a350 on: 2010-2013
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the documents' addresses carry a later name: never printed
 # what a full-year release replaces in the vintage until the next registration document
 ACTUAL_KEYS = ("prev_fy_ebit_margin", "prev_fy_ebit_margin_note", "prev_fy_sales_growth", "prev_fy_ebit_m", "prev_fy_ebit_prior_m", "check_net_margin", "check_net_margin_note",
@@ -110,7 +115,7 @@ def check_price_basis(facts, px, as_of):
         for m, (hi, lo) in pb["months_high_low"]["values"].items():
             dd = [d for d in px if d[:7] == m]
             assert near(max(px[d][0] for d in dd), hi) and near(min(px[d][1] for d in dd), lo), (m, "the prices are not as traded")
-    for x in pb["points"]:
+    for x in pb["points"] + facts["price_points_2010_2013"]:
         if x["published"] <= as_of:
             have = (min(v[2] for d, v in px.items() if d[:4] == x["day"]) if x["field"] == "lowest close" else px[x["day"]][{"high": 0, "low": 1, "close": 2}[x["field"]]])
             assert near(have, x["value"]), (x, have, "the prices are not as traded")
@@ -134,7 +139,7 @@ def build(as_of, facts, raw, spx, engine, out):
         if [x for x in facts[k] if x["published"] <= as_of]:
             sys.exit(f"{as_of}: the AIR builder has no encoding for {k} yet; decide one first")
     live = sorted(k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    if set(live) - {"OFFSHORE"}:
+    if set(live) - {"OFFSHORE", "CLOUD"}:
         sys.exit(f"{as_of}: live themes {live} need their reading for the company decided first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -157,10 +162,28 @@ def build(as_of, facts, raw, spx, engine, out):
             else:
                 h["eps_normalized"] = {**h["eps_normalized"], y: a["eps_normalized"]}
             eps_sources.append(a["eps_source"])
-            h.update(fy_label=a["fy_label"], revenue_eur_b={**h["revenue_eur_b"], y: a["revenue_eur_b"]}, shares_m={**h["shares_m"], y: a["shares_m"]},
+            # (2010-2013) a results release without an average share count adds none: it enters with the registration document
+            h.update(fy_label=a["fy_label"], revenue_eur_b={**h["revenue_eur_b"], y: a["revenue_eur_b"]}, shares_m={**h["shares_m"], **({y: a["shares_m"]} if "shares_m" in a else {})},
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}', extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})',
                      **{k: a[k] for k in ACTUAL_KEYS})
-    assert len(reported(h)) <= 10, (as_of, "a history past ten years needs its cut encoded first")
+        x = p.get("eps_restated")                      # the company's first figure for a year without its one-offs, public after the vintage
+        if x and p["published"] > h["published"] and str(x["fy"]) in h["eps_normalized"]:
+            assert x["replaces"] in h["normalization"], (p["quarter"], "the year's own note differs")
+            h["eps_normalized"] = {**h["eps_normalized"], str(x["fy"]): x["eps"]}
+            h["normalization"] = h["normalization"].replace(x["replaces"], x["note"])
+            h["extended"] += f', FY{x["fy"] % 100:02d} EPS from {p["source"]} ({p["published"]})'
+    # (2010-2013) the ten fiscal years to the latest one: a results release's year beyond ten drops the earliest, excluded or not (the SGO rule)
+    while len(reported(h)) > 10:
+        y0 = str(min(reported(h)))
+        if y0 in h["eps_excluded"]:
+            t = f'; FY{y0[2:]} is excluded: {h["eps_excluded"][y0]}'
+            assert t in h["normalization"], (as_of, y0)
+            h["normalization"] = h["normalization"].replace(t, "")
+        for k in ("eps_normalized", "eps_excluded", "revenue_eur_b", "shares_m"):
+            h[k] = {y: v for y, v in h[k].items() if y != y0}
+        if y0 == "2000":
+            h["revenue_label"] = "revenues"            # the pro forma year has left
+        h["extended"] += f" (FY{y0[2:]} leaves: the ten fiscal years to the latest one)"
     latest = prints[-1]
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     i = public.index(latest)
@@ -174,33 +197,49 @@ def build(as_of, facts, raw, spx, engine, out):
     rev = {int(k): v for k, v in h["revenue_eur_b"].items()}
     last_rev = rev[max(rev)]
 
-    # ── the outlook for the current fiscal year: EBIT, a revenue floor and words, so none gives a field (the UNP 2016 and UNH rules) ──
+    # ── the outlook for the current fiscal year: EBIT, floors and words give no field (the UNP 2016 and UNH rules); from 2011 an EPS and in 2012
+    # a revenue growth figure do, and the latest figure stands while a later outlook gives only a floor or words ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     for g in guides:
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet")
+        assert set(g) - GUIDE_FIGURES == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet")
     ga = guides[-1] if guides else None
     eps_now = eps_hist[last_fy]                    # the last full year's EPS stands (the rollover rule)
     gap = "".join(f"; FY{y % 100:02d} is excluded: {excluded[y]}" for y in range(last_fy + 1, cur_fy))
     eps_label = f"{fy_e}: no EPS guide, FY{last_fy % 100:02d}'s €{money(eps_now)} stands" + (
         f" (FY{last_fy + 1} is excluded)" if cur_fy - last_fy == 2 else f" (FY{last_fy + 1} to FY{cur_fy - 1} are excluded)" if gap else "")
+    eps_guides, rev_guides = [g for g in guides if "eps" in g], [g for g in guides if "rev_growth" in g]
+    if eps_guides:
+        ge = eps_guides[-1]
+        eps_now, gap = ge["eps"], ""
+        eps_label = f"{fy_e}: the outlook's figure of about €{money(eps_now)} before one-offs, {ge['doc']}"
+    elif ga and "eps_bound" in ga:
+        eps_label = f"{fy_e}: the outlook gives a floor ({ga['eps_bound']}), no figure, so FY{last_fy % 100:02d}'s €{money(eps_now)} stands"
     q2, g_now = latest["quarter"][:2], latest["sales_pct"]
     fwd = [g_now] * 2
     fwd_label = f"no {fy_now} revenue guide in numbers, {latest['quarter']} reported growth"
     fwd_short, fwd_period = f"{q2} reported revenue growth", latest["quarter"]
     fwd_kind = f"no revenue guide in numbers: {latest['quarter']} reported growth"
-    fy_rev_b = last_rev * (1 + g_now / 100)
     fy_rev_label = f"{latest['quarter']} reported growth, applied to the year"
-    guide_text = (f"{fy_now} outlook ({ga['doc']}): '{ga['words']}'" + (f" (translation: {ga['translation']})" if ga["translation"] else "") + "; no figure for EPS or revenue growth"
+    if rev_guides:
+        gr = rev_guides[-1]
+        g_now = gr["rev_growth"]
+        fwd = [g_now] * 2
+        fwd_label, fwd_short, fwd_period = f"{fy_now} revenue outlook of around {g_now:g}%", f"{fy_now} revenue outlook", fy_now
+        fwd_kind, fy_rev_label = f"revenue growth of around {g_now:g}% in the {gr['doc']}", f"the outlook of the {gr['doc']}"
+    fy_rev_b = last_rev * (1 + g_now / 100)
+    guide_text = (f"{fy_now} outlook ({ga['doc']}): '{ga['words']}'" + (f" (translation: {ga['translation']})" if ga["translation"] else "") + ("; no figure for EPS or revenue growth" if not (eps_guides or rev_guides) else "; EPS is a field, revenue growth has no figure" if not rev_guides
+                     else "; EPS and the revenue growth of around " + f"{g_now:g}% are fields")
                   if ga else f"{fy_now}: no outlook yet")
     margin_guided = False                          # no margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_ebit_margin"]
     # the latest dated note of each kind: the A400M and the A380 programmes
     kinds = {}
     for n in facts["notes"]:
-        assert set(n) == NOTE_KEYS and n["kind"] in NOTE_KINDS, (n, "a note with no encoding yet")
+        assert set(n) - {"capital"} == NOTE_KEYS and n["kind"] in NOTE_KINDS, (n, "a note with no encoding yet")
         if n["published"] <= as_of:
             kinds[n["kind"]] = n
     notes = [kinds[k] for k in NOTE_KINDS if k in kinds]
+    capital = kinds.get("buyback", {}).get("capital")
 
     # ── dividend: the latest annual dividend proposed, from the latest document that states one ──
     divs = [(d["published"], d["annual"], d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
@@ -240,8 +279,13 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: no disruption theme has dated evidence on AS_OF ──
     key_tail = "Aircraft are priced in dollars\n  and built largely in euros; the bear needs weak traffic or a weak dollar to reach the order book."
+    scoped = "OFFSHORE is scoped to IT services"
+    if "CLOUD" in live:                                # live from 2012-10-30: read on the words of the registration document in force (the SGO rule)
+        rd = [t for t in facts["theme_reads"] if t["theme"] == "CLOUD" and t["published"] == h["published"]]
+        assert len(rd) == 1 and rd[0]["applies"] is False, (as_of, "read CLOUD on the registration document in force first")
+        scoped += "; " + rd[0]["text"]
     why = ("aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; " + h["why"]
-           + "; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty")
+           + "; no disruption theme in the registry is live for an aerospace company on this date (" + scoped + "), so the watch list is empty")
     cat3 = f"(3) The {fy_now} outlook: {ga['translation'] or ga['words']} ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     raw_l = latest["raw"]
     cat4 = (f"(4) Airbus deliveries — {raw_l['deliv']} in {latest['quarter']} against {raw_l['deliv_prior']} a year before ({latest['deliv_pct']:+.1f}%): cash comes mostly on delivery")
@@ -270,6 +314,7 @@ def build(as_of, facts, raw, spx, engine, out):
     volumes = f"Airbus delivered {raw_l['deliv']} aircraft in {latest['quarter']} ({raw_l['deliv_prior']} a year before)" + (f"; EBIT*: {latest['ebit_note']}" if latest["ebit_note"] else "")
     lead_name, lead_v = max(((n, v) for n, v, _ in groups), key=lambda x: x[1])
     lead = lead_v / sum(v for _, v, _ in groups) * 100
+    pays = f"dividend €{dividend:.2f} a year" if dividend else "no dividend"
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -309,7 +354,7 @@ REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
 PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below
 PE_NOW_PCTL     = {pe_now_pctl}    # share of those daily P/Es at or below the AS_OF one
-WINDOW_LABEL    = {R(window_label)}   # P/E window: {first_day} .. AS_OF, the price series' own start{"; the excluded years' days left out" if gone else ""}
+WINDOW_LABEL    = {R(window_label)}   # P/E window: {first_day} .. AS_OF, {"the price series' own start" if first_day == h["pe_window_start"] else "ten years"}{"; the excluded years' days left out" if gone else ""}
 YEARLY_MIN_PE   = {R(yearly)}   # (calendar year, lowest P/E, date)
 VOL_ANNUAL_PCT  = {vol:.3f}   # 1-yr realized, daily log returns
 VOL_BETA        = {beta:.2f}    # 1-yr beta vs S&P 500
@@ -347,10 +392,10 @@ GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenues {h['prev_fy_sales_growth']:+.1f}%, EBIT* €{h['prev_fy_ebit_m']:,.0f}M against €{h['prev_fy_ebit_prior_m']:,.0f}M; {lead_name} {lead:.0f}% of revenues; order book €{latest['book_b']:.0f}B ({latest['book_pct']:+.1f}%)")}
-BALANCE_TEXT    = {R(f"{h['cash_label']} year-end net cash €{h['net_cash_b']:.2f}B, {h['cash_label']} free cash flow before customer financing €{h['fcf_b']:.2f}B, dividend €{dividend:.2f} a year")}
+BALANCE_TEXT    = {R(f"{h['cash_label']} year-end net cash €{h['net_cash_b']:.2f}B, {h['cash_label']} free cash flow before customer financing €{h['fcf_b']:.2f}B, {pays}")}
 VOLUMES_TEXT    = {R(volumes)}
 DATED_NOTES     = {R([n["text"] for n in notes])}
-CAPITAL_RETURN  = {R(f"dividend €{dividend:.2f} a year")}
+CAPITAL_RETURN  = {R(pays + (f"; {capital}" if capital else ""))}
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none live"
 THEME_SIGNAL_TRIGGER = "No live disruption theme"

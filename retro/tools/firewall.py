@@ -9119,9 +9119,14 @@ try:
             v[k] = {y: x for y in v0[k]}
         f["guides"] = [g for g in f["guides"] if g["published"] != later]      # the generic plant's guides carry fields this builder refuses
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
-            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "translation": "PLANTED"})
-        for k in ("a400m", "a380"):
-            f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "translation": "PLANTED", "eps": 0.01, "rev_growth": -99.0})
+        for k in ("a400m", "a380", "a350", "deals", "bae", "governance", "buyback", "name", "restructuring", "policy"):      # (AIR 2010-2013) and a later first
+            # figure without one-offs for every year of the history, a later reading of CLOUD, a later printed price
+            f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED", **({"capital": "PLANTED"} if k == "buyback" else {})})
+        for y in v0["eps_normalized"]:
+            f["prints"].append({**copy.deepcopy(last), "eps_restated": {"fy": int(y), "eps": 0.01, "replaces": "", "note": "PLANTED"}})
+        f["theme_reads"].append({"theme": "CLOUD", "published": later, "source": last["source"], "applies": True, "text": "PLANTED"})
+        f["price_points_2010_2013"].append({"day": "2009-12-31", "field": "close", "value": 0.01, "published": later})
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
         for k in ("events", "splits", "distributions"):
             f[k].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
