@@ -1,0 +1,319 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RHM",
+ "company": "Rheinmetall Aktiengesellschaft",
+ "as_of": "2021-04-16",
+ "price_date": "2021-04-16",
+ "price": 91.82,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); defence and automotive signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Defence’s business areas are not directly dependent on the state of the economy.' 'Sales performance in the Automotive sector is strongly influenced by production trends in the automotive markets in Europe, North America and Asia' (Annual Report 2020); DURABLE: the report says cyclical of the car industry's production in 2020 and of metals, not of Rheinmetall's own business (CYCLICAL needs the company's own word for it), so the kind is the label only; of the live disruption themes only EV has Rheinmetall's own evidence on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': CLOUD read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2020 names cloud technology only among the risks of its own IT ('the use of new forms of technology (e.g. cloud technology, software-defined networks) entails new risks.'); ECOMMERCE read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2020 nowhere contains the word e-commerce; STREAMING read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2020 nowhere contains the word streaming; ENERGY_TRANSITION read as out of scope: its registered scope is oil, gas and coal reserves and refining, and the Annual Report 2020 names no such business of Rheinmetall's; it says of its own market that 'All-electric mobility will also become increasingly widespread.'; EV names auto parts suppliers, so it is in scope: the Annual Report 2020 says 'Upheaval is coming in the automotive and automotive supply industries due, among other things, to new drive concepts. Hybridization and electromobility require new vehicle components, making it necessary to redefine the classic technology and supply chain relationships between manufacturers and suppliers.'; CRYPTO read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2020 nowhere contains the word crypto, bitcoin or blockchain), so EV is on the watch list: company-acknowledged, with no dated evidence that the market prices it for Rheinmetall",
+  "theme_watch": [
+   {
+    "theme": "EV",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the Annual Report 2020 says 'Upheaval is coming in the automotive and automotive supply industries due, among other things, to new drive concepts. Hybridization and electromobility require new vehicle components, making it necessary to redefine the classic technology and supply chain relationships between manufacturers and suppliers.' It adds: 'Dependence on the combustion engine is being further reduced and, from the current level of nearly 30% of consolidated sales, is expected to be scaled down to below 20% by 2025.' The stock trades at 15.6x FY21E: a premium. Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric-vehicle substitution of Rheinmetall's combustion-engine parts specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Defence’s business areas are not directly dependent on the state of the economy.' 'Sales performance in the Automotive sector is strongly influenced by production trends in the automotive markets in Europe, North America and Asia' (Annual Report 2020); DURABLE: the report says cyclical of the car industry's production in 2020 and of metals, not of Rheinmetall's own business (CYCLICAL needs the company's own word for it), so the kind is the label only; of the live disruption themes only EV has Rheinmetall's own evidence on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': CLOUD read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2020 names cloud technology only among the risks of its own IT ('the use of new forms of technology (e.g. cloud technology, software-defined networks) entails new risks.'); ECOMMERCE read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2020 nowhere contains the word e-commerce; STREAMING read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2020 nowhere contains the word streaming; ENERGY_TRANSITION read as out of scope: its registered scope is oil, gas and coal reserves and refining, and the Annual Report 2020 names no such business of Rheinmetall's; it says of its own market that 'All-electric mobility will also become increasingly widespread.'; EV names auto parts suppliers, so it is in scope: the Annual Report 2020 says 'Upheaval is coming in the automotive and automotive supply industries due, among other things, to new drive concepts. Hybridization and electromobility require new vehicle components, making it necessary to redefine the classic technology and supply chain relationships between manufacturers and suppliers.'; CRYPTO read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2020 nowhere contains the word crypto, bitcoin or blockchain), so EV is on the watch list: company-acknowledged, with no dated evidence that the market prices it for Rheinmetall. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.92x; +74% to EPP floor; model-vs-market gap -0.27; conservative 2yr +22%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.92,
+  "ratio_b_fmt": "1.92x",
+  "epp": 52.92,
+  "epp_gap_pct": 73.5,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.65,
+  "sca": 0.056,
+  "adj_composite": 2.606,
+  "market_composite": 2.88,
+  "adj_gap": -0.27,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 22.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.37,
+    "pe": 8.4,
+    "price": 28,
+    "desc": "EPS -24.3%/yr (worst year FY11-FY20 ex-FY13 ex-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.58,
+    "pe": 13.2,
+    "price": 113,
+    "desc": "EPS +20.8%/yr (FY21 sales outlook + margin + buyback); P/E at its 10-yr ex-FY13 ex-FY14 median"
+   },
+   "BULL": {
+    "eps": 8.58,
+    "pe": 14.6,
+    "price": 125,
+    "desc": "EPS +20.8%/yr (FY11-FY20 ex-FY13 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.9,
+    "pe": 16.2,
+    "price": 144,
+    "desc": "EPS +23.0%/yr (best 2-yr run FY11-FY20 ex-FY13 ex-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.92,
+   "epp_gap_pct": 73.5,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.18,
+   "epp_gap_pct": 73.5,
+   "adj_gap": 0.34,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.15,
+   "epp_gap_pct": 73.5,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.69,
+   "epp_gap_pct": 73.5,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.15,
+   "epp_gap_pct": 73.5,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.92,
+   "epp_gap_pct": 73.5,
+   "adj_gap": 0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.92,
+   "epp_gap_pct": 30.1,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.92,
+   "epp_gap_pct": 73.5,
+   "adj_gap": 0.21,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 22.0,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "RHM (retrospective, 2021-04-16) ✕ AVOID — Ratio B 1.92x (69.5% downside to Bear €28 / +36.1% upside to Bull €125) | Adj composite 2.61 vs market 2.88: gap -0.27 [MODESTLY OVERVALUED] | +74% above the EPP floor €53 (9x FY21E €5.88) | Conservative 2-yr case: +22.0% total (+11.0%/yr) | At 15.6x FY21E the 15% hurdle price €121 sits between the BASE and BULL cases; Automotive EBIT +12.5%, Defence EBIT +3.8% in Q4 2020, forward revenues +7-9% (FY21 sales outlook); EV is live and company-acknowledged for the car parts business; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "RM1",
+   "published": "2003-05-28",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2002",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/en_gf_rhag_2002.pdf",
+   "supports": "1998-2002 group sales and EBIT, 2001 and 2002 by sector (rule T); 2002's EPS and the gain on Heimann Systems"
+  },
+  {
+   "id": "RM2",
+   "published": "2004-05-12",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2003",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/rhag_gb2003_engl.pdf",
+   "supports": "2002 and 2003 by sector (rule T); 2003's one-off items; the ordinary share's highest and lowest price of 2003"
+  },
+  {
+   "id": "RM3",
+   "published": "2005-05-11",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2004",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/rhag_gb_2004_en.pdf",
+   "supports": "2003 and 2004 by sector (rule T); the number of shares of 2003 and 2004"
+  },
+  {
+   "id": "RM4",
+   "published": "2006-05-10",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2005",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2005-EQ-E-01.pdf",
+   "supports": "2004 and 2005 by sector (rule T); the one class of shares since June 2005"
+  },
+  {
+   "id": "RM5",
+   "published": "2007-03-22",
+   "release_time": "released 2007-03-21 (as the 3Q/2006 report says); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2006",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2006-EQ-E-00.pdf",
+   "supports": "the five-year table 2002-2006, the 2006 sectors, cash flow, taxes and proposed dividend"
+  },
+  {
+   "id": "RM29",
+   "published": "2012-03-22",
+   "release_time": "released 2012-03-21 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2011",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2011-EQ-E-00.pdf",
+   "supports": "the year 2011, group and sectors; the five-year table 2007-2011; the proposed dividend; the 2012 forecast"
+  },
+  {
+   "id": "RM34",
+   "published": "2013-03-21",
+   "release_time": "released 2013-03-20 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2012",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2012-EQ-E-00.pdf",
+   "supports": "the year 2012, group and sectors; the five-year table 2008-2012; the proposed dividend; the 2013 forecast"
+  },
+  {
+   "id": "RM39",
+   "published": "2014-03-20",
+   "release_time": "released 2014-03-19 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2013",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2013-EQ-E-00.pdf",
+   "supports": "the year 2013, group and sectors; the seven-year table 2007-2013 with 2012 restated; the special items; the proposed dividend; the 2014 forecast"
+  },
+  {
+   "id": "RM46",
+   "published": "2015-03-20",
+   "release_time": "released 2015-03-19 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2014",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2014-EQ-E-00.pdf",
+   "supports": "the year 2014, group and sectors; the seven-year table 2008-2014; the special items; the proposed dividend; the 2015 forecast"
+  },
+  {
+   "id": "RM52",
+   "published": "2016-03-18",
+   "release_time": "released 2016-03-17 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2015",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2015-EQ-E-04.pdf",
+   "supports": "the year 2015, group and sectors; the seven-year table 2009-2015; the proposed dividend; the 2016 forecast"
+  },
+  {
+   "id": "RM56",
+   "published": "2017-03-24",
+   "release_time": "released 2017-03-23 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2016",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2016-EQ-E-00.pdf",
+   "supports": "the year 2016, group and sectors; the seven-year table 2010-2016; the proposed dividend; the 2017 forecast"
+  },
+  {
+   "id": "RM62",
+   "published": "2018-03-16",
+   "release_time": "released 2018-03-15 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2017",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2017-EQ-E-01.pdf",
+   "supports": "the year 2017, group and sectors; the seven-year table 2011-2017; the proposed dividend; the 2018 forecast"
+  },
+  {
+   "id": "RM68",
+   "published": "2019-03-14",
+   "release_time": "released 2019-03-13 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2018",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2018-EQ-E-00.pdf",
+   "supports": "the year 2018, group and sectors; the seven-year table 2012-2018; the proposed dividend; the 2019 forecast"
+  },
+  {
+   "id": "RM74",
+   "published": "2020-03-19",
+   "release_time": "released 2020-03-18 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2019",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2019-EQ-E-01.pdf",
+   "supports": "the year 2019, group and sectors; the seven-year table 2013-2019; the proposed dividend; the 2020 forecast"
+  },
+  {
+   "id": "RM81",
+   "published": "2021-03-19",
+   "release_time": "released 2021-03-18 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2020",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2020-EQ-E-00.pdf",
+   "supports": "the year 2020, group and sectors; the seven-year table 2014-2020; the proposed dividend; the 2021 forecast"
+  },
+  {
+   "id": "RM80",
+   "published": "2021-03-19",
+   "release_time": "released 2021-03-18 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall press release of 2021-03-18: the year 2020",
+   "url": "https://www.rheinmetall.com/en/media/news-watch/news/2021/2021-03-18_rheinmetall-achieves-success-in-crisis-year-2020",
+   "supports": "earnings per share of 2020 adjusted for special items, and the special items"
+  },
+  {
+   "id": "RM78",
+   "published": "2020-11-09",
+   "release_time": "released 2020-11-06 (as the report Q2/2020 says); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on 3Q/2020",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2020-EQ-E-01.pdf",
+   "supports": "nine months of 2020 and 2019, group and sectors; a new 2020 forecast"
+  },
+  {
+   "id": "RM77",
+   "published": "2020-08-07",
+   "release_time": "released 2020-08-06 (as the report Q1/2020 says); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on H1/2020",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q2-2020-EQ-E-00.pdf",
+   "supports": "six months of 2020 and 2019, group and sectors; no outlook for the group"
+  },
+  {
+   "id": "W0",
+   "published": "2021-04-16",
+   "title": "Yahoo Finance daily prices, RHM.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/RHM.DE/history",
+   "supports": "close €91.82 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY13 ex-FY14 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2025 after 2021 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}

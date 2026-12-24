@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Download the Rheinmetall documents of the RHM series (2008-2017) into DIR and convert them to text (never committed).
+Download the Rheinmetall documents of the RHM series (2008-2021) into DIR and convert them to text (never committed).
 
     python3 retro/generators/rhm/fetch_rhm.py DIR            # skips a file already there
     python3 retro/generators/rhm/fetch_rhm.py --urls         # the document URLs, one per line
 
 The annual and quarterly reports are Rheinmetall's own PDFs on its investor-relations file host (irpages2.eqs.com, which redirects to
-ir-api.eqs.com); the ad hoc releases are pages of www.rheinmetall.com. Neither file host has a robots.txt (retro/README.md, "RHM"). A plain
+ir-api.eqs.com); the ad hoc and press releases are pages of www.rheinmetall.com. Neither file host has a robots.txt (retro/README.md, "RHM"). A plain
 client name, no contact address. Each PDF becomes a .txt by `pdftotext -layout`, each page a one-line .txt.
 """
 import concurrent.futures as cf
@@ -44,6 +44,25 @@ URLS.update({"ar2013.pdf": A + "DE0007030009-JA-2013-EQ-E-00.pdf", "ar2014.pdf":
              "adhoc_1047839.html": H + "rheinmetall_s_bremen_subsidiary_accepts_imposition_of_fine/1047839",
              "adhoc_1047836.html": H + "rheinmetall_resolves_on_capital_increase_against_cash_contributions/1047836",
              "adhoc_1047833.html": H + "rheinmetall_successfully_places_shares_from_capital_increase/1047833"})
+
+# 2018-2021 (gen_rhm_2018.py): the reports, the seven ad hoc releases and six releases of the company's own press archive
+N = "https://www.rheinmetall.com/en/media/news-watch/news/"
+URLS.update({"ar2017.pdf": A + "DE0007030009-JA-2017-EQ-E-01.pdf", "ar2018.pdf": A + "DE0007030009-JA-2018-EQ-E-00.pdf",
+             "ar2019.pdf": A + "DE0007030009-JA-2019-EQ-E-01.pdf", "ar2020.pdf": A + "DE0007030009-JA-2020-EQ-E-00.pdf",
+             **{f"q{n}-{y}.pdf": Q + f"Q{n}-{y}-EQ-E-{'01' if (n, y) in ((3, 2020), (1, 2021), (2, 2021)) else '00'}.pdf" for y in (2018, 2019, 2020, 2021) for n in (1, 2, 3)},
+             "adhoc_1047830.html": H + "australian_government_selects_rheinmetall_as_preferred_supplier_for_land_400_project/1047830",
+             "adhoc_1047827.html": H + "rheinmetall_ag_confirms_talks_regarding_a_potential_acquisition_of_a_stake_in_knds_leading_to_an_indirect_acquisition_of_knds__subsidiary_krauss_maffei_wegmann_gmbh___co__kg/1047827",
+             "adhoc_1047824.html": H + "regional_disruption_of_production_due_to_malware_at_rheinmetall_automotive/1047824",
+             "adhoc_1047821.html": H + "non_cash_impairment_charges_for_automotive_sector_in_second_quarter_of_2020___quarterly_result_better_than_consensus/1047821",
+             "adhoc_1047818.html": H + "preliminary_figures_for_the_first_quarter_of_2021__rheinmetall_has_strong_start_to_the_year/1047818",
+             "adhoc_1047815.html": H + "record_first_half_result_further_value_adjustment_in_piston_business/1047815",
+             "adhoc_1047812.html": H + "full_year_forecast_for_operating_profit_margin_raised_to_around_10__despite_slightly_slower_sales_growth_due_to_shortage_of_semiconductors__divesting_process_pistons_continues/1047812",
+             "pr_2018-03-01.html": N + "2018/2018-03-01_rheinmetall-presents-preliminary-figures-for-fiscal-2017",
+             "pr_2019-03-01.html": N + "2019/2019-03-01_provisional-figures-for-fiscal-2018-",
+             "pr_2020-03-02.html": N + "2020/2020-03-02_provisional-figures-for-fiscal-2019",
+             "pr_2020-05-08.html": N + "2020/2020-05-08_rheinmetall-in-the-first-quarter-of-2020",
+             "pr_2021-02-05.html": N + "2021/2021-02-05_strategy-update",
+             "pr_2021-03-18.html": N + "2021/2021-03-18_rheinmetall-achieves-success-in-crisis-year-2020"})
 
 
 def get(item):

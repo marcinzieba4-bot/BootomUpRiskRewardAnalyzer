@@ -9193,6 +9193,8 @@ try:
         y0 = max(int(y) for y in v0["eps_normalized"]) + 1
         q4 = copy.deepcopy(last)
         q4.update(quarter="Q4 2098", q=4, fy=y0)
+        q4["fy_actual"] = dict(fy=y0, fy_label="PLANTED", eps_normalized=0.01, revenue_eur_b=0.01, sales_growth=-99.0, ebit_margin=-50.0, op_margin=0.1, groups=[["PLANTED", 1, -99]],
+                               groups_basis="PLANTED", normalization_note="PLANTED")      # (RHM 2018-2021)
         f["prints"].append(q4)
         w = {k: ("PLANTED" if isinstance(x, str) else x) for k, x in copy.deepcopy(v0).items()}
         w.update(published=later, sources=[last["source"]], pe_window_start="2098-01-01", groups=[["PLANTED", 1, -99]], dividend_annual=9.99,
@@ -9201,9 +9203,10 @@ try:
         for k, x in (("eps_normalized", 0.01), ("revenue_eur_b", 0.01), ("shares_m", 1.0)):
             w[k] = {**{y: x for y in v0[k]}, str(y0): x}
         w["operating_margin"] = {"by_year": {y: 0.1 for y in w["eps_normalized"]}, "note": "PLANTED"}      # (RHM 2014-2017)
+        w["ev_watch"] = dict(doc="PLANTED", quote="PLANTED", view="PLANTED")      # (RHM 2018-2021)
         f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
-            f["guides"].append({"fy": y, "published": later, "source": last["source"], **GUIDE_PLANT})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], **GUIDE_PLANT, "withdrawn": ["sales", "op_margin"], "withdrawn_quote": "PLANTED"})
         for k in ("capital_events", "strategy_events", "splits", "distributions"):
             f.setdefault(k, []).append({"published": later, "effective": later, "source": last["source"], "ratio": 9.0, "text": "PLANTED", "note": "PLANTED"})
     # </RHM firewall block>
