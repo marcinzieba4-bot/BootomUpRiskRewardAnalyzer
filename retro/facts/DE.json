@@ -6080,7 +6080,7 @@
    "prev_fy_pretax_margin_note": "income of the consolidated group before income taxes, $9,127M on $52,577M of net sales and revenues",
    "tax_rate": 0.2199,
    "tax_note": "$2,007M on the same income (DR124)",
-   "why": "DURABLE: no 10-K read to date calls the business cyclical; the FY2022 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields, and government policies, including global trade policies, the amount and timing of government payments, and policies related to climate change' and 'General economic conditions, interest rate levels, the availability of credit, and certain commodity prices, such as oil and gas, and those applicable to pulp, paper, and saw logs, also influence sales.'",
+   "why": "DURABLE: no 10-K read to date calls the business cyclical; the FY2022 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields, and government policies, including global trade policies, the amount and timing of government payments, and policies related to climate change' and 'General economic conditions, interest rate levels, the availability of credit, and certain commodity prices, such as oil and gas, and those applicable to pulp, paper, and saw logs, also influence sales'",
    "groups": [
     [
      "Production and precision ag",
@@ -6370,7 +6370,7 @@
    "prev_fy_pretax_margin_note": "income of the consolidated group before income taxes, $13,019M on $61,251M of net sales and revenues",
    "tax_rate": 0.2205,
    "tax_note": "$2,871M on the same income (DR132)",
-   "why": "DURABLE: no 10-K read to date calls the business cyclical; the FY2023 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields, and government policies, including global trade policies, the amount and timing of government payments, and policies related to climate change' and 'General economic conditions, interest rate levels, the availability of credit, and certain commodity prices, such as those applicable to oil and gas, pulp, paper, and saw logs, also influence sales.'",
+   "why": "DURABLE: no 10-K read to date calls the business cyclical; the FY2023 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields, and government policies, including global trade policies, the amount and timing of government payments, and policies related to climate change' and 'General economic conditions, interest rate levels, the availability of credit, and certain commodity prices, such as those applicable to oil and gas, pulp, paper, and saw logs, also influence sales'",
    "groups": [
     [
      "Production and precision ag",

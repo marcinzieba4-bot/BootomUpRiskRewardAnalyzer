@@ -353,7 +353,7 @@ for sid, y in (("DR124", 2022), ("DR132", 2023), ("DR139", 2024), ("DR145", 2025
     if y in CYC:
         why = f"CYCLICAL: the FY{y} Form 10-K calls sales of the company's own equipment cyclical ('{need(sid, CYC[y]).rstrip('.')}') and says '{farm}'"
     else:
-        why = f"DURABLE: no 10-K read to date calls the business cyclical; the FY{y} Form 10-K says '{farm}' and '{need(sid, WORLD[y])}'"
+        why = f"DURABLE: no 10-K read to date calls the business cyclical; the FY{y} Form 10-K says '{farm}' and '{need(sid, WORLD[y]).rstrip('.')}'"
     vin = {"published": pub(sid), "doc": SRC[sid][2], "sources": [sid] + co_sources(H["eps_detail"]), "fy_label": f"FY{y % 100:02d}", "company": "Deere & Company", "exchange": "NYSE", "symbol": "DE",
            "business_line": "agricultural, turf and construction equipment, with a finance arm", **H, "equipment_sales_b": a["equipment_sales_b"], "normalization": v28["normalization"],
            "one_off_test": {k: {"source": x[0], "item_m": x[1], "income_m": x[2], "note": x[3]} for k, x in ITEM.items() if y - 10 < int(k) <= y},
