@@ -112390,6 +112390,8 @@ Seen in the build (method behaviour, not tuned):
   From 2025-08-22 no class rests on it.
 - **The next-quarter rule still carries deals and shifted seasons forward:** BASE is +74.7% a year in January 2022 (Credit Karma and Mailchimp), -7.4% from 2022-05-26 (the earlier filing deadline), +25.1% in autumn 2022 and
   between +5.2% and +17.6% from December 2022.
+- **A display quirk of the frozen engine:** block ④ prints "the multiple is already near its 43x median" whenever the P/E is less than 10% above that median, also when it is far below it: on 81 dates here, down to 13.4x. The stored values and the
+  "Multiple" factor line are correct. Fixing the sentence means changing the engine that every model copies, so it is left for an explicit engine revision.
 
 How far each call moves the classes (`sens_intu_2022.py`, 259 dates, no outcome consulted):
 
