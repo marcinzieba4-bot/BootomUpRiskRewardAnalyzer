@@ -1,4 +1,4 @@
-# SIE: findings (HINDSIGHT), 2008-2009 first, 2010-2013 below
+# SIE: findings (HINDSIGHT), 2008-2009 first, 2010-2013 and 2014 below
 
 **Everything below is hindsight.** It was written after the 105 models were built, validated, firewalled, committed and pushed (retro/README.md, "SIE"). These are hypotheses
 for the live model, to be tested on other tickers and periods. None may feed `retro/facts/SIE.json`, `retro/build_sie.py`, the engine or any rule of any ticker (CLAUDE.md, "Tickers are
@@ -180,3 +180,37 @@ drawdown -20.9 -12.5
 1y range -5.4 37.9 excess 2y -25.7 4.1
 
 drawdown -25.8 -18.8
+
+# SIE 2014: findings (HINDSIGHT)
+
+**Everything below is hindsight**, written after the 29 models of 2014 were built, validated, firewalled, committed and pushed. The limits above hold here too: hypotheses only, SPY in dollars, overlapping weeks.
+August 2014 to 2017 has no models and so no outcomes (`GATE.md`).
+
+## What happened, in one paragraph
+
+The share stood between €90.62 and €100.55 on every date. Over two years, dividends in, the 29 dates returned -12.5% to +9.9%. None cleared the 15%/yr hurdle and none beat SPY. The call check held on all 29 RICH dates.
+
+## Observations (hypotheses)
+
+1. **RICH held every time, but this is close to one observation.** All 29 dates share one class, one EPS and seven months, and their two-year windows overlap almost fully.
+2. **The class rests on one reading.** With the company's "at least 15%" taken as a figure (€5.84 instead of €4.80), 28 of the dates would read FAIR and one CHEAP. That the bound reading fits the outcome is no evidence for the rule.
+3. **The horizon mattered.** Over three years 26 of the 29 dates beat SPY and one cleared the hurdle (+25.5% to +52.1%). RICH described the first two years only.
+4. **Better margins did not lift the return.** The segment margin rose by more than 130 bp on the year in both releases, while comparable revenue moved by -1% and +1%.
+
+## Tables
+
+### 2014 (29 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-07-25) | 29 | +1.1% | -12.5% to +9.9% | 0 | 0 | -6.2% | 29 |
+| FY14E €4.8 (2014-01-10 to 2014-07-25) | 29 | +1.1% | -12.5% to +9.9% | 0 | 0 | -6.2% | 29 |
+| latest print Q4 FY13 (2014-01-10 to 2014-01-24) | 3 | -8.3% | -12.5% to -7.0% | 0 | 0 | -4.5% | 3 |
+| latest print Q1 FY14 (2014-01-29 to 2014-05-02) | 14 | +0.1% | -8.0% to +8.1% | 0 | 0 | -4.1% | 14 |
+| latest print Q2 FY14 (2014-05-08 to 2014-07-25) | 12 | +4.1% | -1.9% to +9.9% | 0 | 0 | -6.6% | 12 |
+
+3y (29 dates with one): 1 of 29 cleared, 26 beat SPY; range +25.5% to +52.1%
+
+1y range -3.7 17.7 excess 2y -19.1 -3.9
+
+worst drawdown -25.8 on every date
