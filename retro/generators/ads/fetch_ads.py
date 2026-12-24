@@ -6,7 +6,8 @@ Download the documents of the ADS series (adidas AG) into DIR and convert each t
 
 The annual reports are the PDFs that adidas's own page https://company.adidas.com/en/investors/financial-reports links to (its robots.txt
 allows every page; the files sit on res.cloudinary.com, whose robots.txt disallows nothing). The ad hoc releases are the company's own
-text on presseportal.ch (news aktuell, the distributor of 'euro adhoc'; its robots.txt leaves /de/pm/ open). A refusal is final: no way round it.
+text on presseportal.ch (news aktuell, the distributor of 'euro adhoc'; its robots.txt leaves /de/pm/ open). The nine-month 2013 release is the
+company's own text on EuropaWire (robots.txt open; its licence allows the use of press releases with the source named). A refusal is final: no way round it.
 """
 import concurrent.futures as cf
 import html
@@ -24,6 +25,11 @@ URLS = {
     "ar2003": AR.format("v1706002640", "2003/gb03_gesamt_en_ic9iab.pdf"), "ar2004": AR.format("v1706002625", "2004/gb04_englisch_odytby.pdf"),
     "ar2005": AR.format("v1706002612", "2005/gb05_en_wbwymq.pdf"), "ar2006": AR.format("v1706002596", "2006/gb2006_en_nehkei.pdf"),
     "ar2007": AR.format("v1706002554", "2007/gb_2007_en_qu8twd.pdf"), "ar2008": AR.format("v1706002534", "2008/gb_2008_en_koklwm.pdf"),
+    "ar2009": AR.format("v1706002505", "2009/gb_2009_en_1_i5utcg.pdf"), "ar2010": AR.format("v1706002487", "2010/gb_2010_en_aokbn0.pdf"),
+    "ar2011": AR.format("v1706002463", "2011/gb_2011_en_1_e8xunj.pdf"), "ar2012": AR.format("v1706002438", "2012/gb_2012_en_ddi8fb.pdf"),
+    "h12013": AR.format("v1706080591", "2013/q2_2013_en_c5ctxh.pdf"),
+    "outlook2010": PP.format("100602071?langid=2"), "bond2012": PP.format("100714789?langid=2"),
+    "9m2013": "https://news.europawire.eu/adidas-group-posts-nine-months-2013-results-sales-stable-on-currency-neutral-basis-76543212343456789/eu-press-release/2013/11/14/21/03/16/20269/",
     "notice2006": PP.format("100526197"), "buyback1": PP.format("100553692"), "buyback2": PP.format("100572045"), "9m2008": PP.format("100572778"),
 }
 

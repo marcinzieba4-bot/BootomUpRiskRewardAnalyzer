@@ -9180,8 +9180,8 @@ try:
             w[k] = {y: x for y in v0[k]}
         f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
-            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED"})
-        for k in ("buyback", "reebok", "next_year", "ashworth"):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "eps": [99.0, 99.0], "op_margin": [99.0, 99.0]})
+        for k in ("prelim", "buyback", "reebok", "next_year", "ashworth", "bond", "shares", "goodwill", "india"):
             f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
         f["unreached_prints"].append({"quarter": "Q2 2098", "published": later, "released": later, "what": "PLANTED", "evidence": "PLANTED"})

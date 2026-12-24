@@ -7,8 +7,8 @@ Generate retro/facts/ADS.json (adidas AG, Xetra: ADS, euros) for 2008-2009 from 
 
 fetch_ads.py lists the exact URLs. Every raw figure is read by a pattern in its own document, every rate is computed here, every quotation is
 asserted, and DIR/checklist_ads.json lists the strings for retro/tools/verbatim.py. Six interim releases were not reached
-(UNREACHED): a session that has one adds its document to fetch_ads.py, its print to P and drops its line from UNREACHED. The next range
-appends sources, prints and vintages.
+(UNREACHED): a session that has one adds its document to fetch_ads.py, its print to P and drops its line from UNREACHED. The later
+ranges are appended by gen_ads_2010.py, which runs this file first: run that one to write the sheet.
 """
 import datetime as dt
 import json
@@ -19,7 +19,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
-OUT = os.path.join(ROOT, "retro", "facts", "ADS.json")
+OUT = os.environ.get("ADS_OUT") or os.path.join(ROOT, "retro", "facts", "ADS.json")      # gen_ads_2010.py builds on this sheet: it runs the file with a scratch path
 sys.path[:0] = [os.path.join(ROOT, "retro"), HERE]
 import retro_tool  # noqa: E402
 from fetch_ads import URLS  # noqa: E402

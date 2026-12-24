@@ -1,0 +1,232 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ADS",
+ "company": "adidas AG",
+ "as_of": "2013-03-15",
+ "price_date": "2013-03-15",
+ "price": 79.75,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); sporting goods signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Failure to anticipate and respond to changes in consumer demand for sporting goods products is one of the most serious threats' to the industry (Annual Report 2012), which nowhere calls the company's own business cyclical; no disruption theme in the registry is live for a sporting goods company on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the Annual Report 2012 never names it), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Failure to anticipate and respond to changes in consumer demand for sporting goods products is one of the most serious threats' to the industry (Annual Report 2012), which nowhere calls the company's own business cyclical; no disruption theme in the registry is live for a sporting goods company on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the Annual Report 2012 never names it), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.18x; +42% to EPP floor; model-vs-market gap -0.38; conservative 2yr +16%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.18,
+  "ratio_b_fmt": "3.18x",
+  "epp": 56.23,
+  "epp_gap_pct": 41.8,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.5,
+  "sca": -0.1,
+  "adj_composite": 2.3,
+  "market_composite": 2.68,
+  "adj_gap": -0.38,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 16.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.68,
+    "pe": 13.3,
+    "price": 9,
+    "desc": "EPS -60.3%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.82,
+    "pe": 16.2,
+    "price": 94,
+    "desc": "EPS +16.0%/yr (full year 2012, currency-neutral + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.82,
+    "pe": 17.5,
+    "price": 102,
+    "desc": "EPS +16.0%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.39,
+    "pe": 19.2,
+    "price": 199,
+    "desc": "EPS +55.0%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.18,
+   "epp_gap_pct": 41.8,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.16,
+   "epp_gap_pct": 41.8,
+   "adj_gap": 0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 4.96,
+   "epp_gap_pct": 41.8,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.8,
+   "epp_gap_pct": 41.8,
+   "adj_gap": -0.28,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.68,
+   "epp_gap_pct": 41.8,
+   "adj_gap": -0.48,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.18,
+   "epp_gap_pct": 41.8,
+   "adj_gap": -0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.18,
+   "epp_gap_pct": 15.2,
+   "adj_gap": -0.28,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.18,
+   "epp_gap_pct": 41.8,
+   "adj_gap": -0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ADS (retrospective, 2013-03-15) ✕ AVOID — Ratio B 3.18x (88.7% downside to Bear €9 / +27.9% upside to Bull €102) | Adj composite 2.30 vs market 2.68: gap -0.38 [MODESTLY OVERVALUED] | +42% above the EPP floor €56 (13x FY13E €4.33) | Conservative 2-yr case: +16.3% total (+8.1%/yr) | At 18.4x FY13E the 15% hurdle price €105 sits above the BULL case; sales +6.0% currency-neutral in the full year 2012, forward revenues +6% (no FY13 sales outlook in numbers, currency-neutral sales growth in the full year 2012); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AD16",
+   "published": "2013-03-08",
+   "filed": "published on 2013-03-07, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas Group Annual Report 2012",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002438/adidas-group/investors/financial-publications/2012/gb_2012_en_ddi8fb.pdf",
+   "supports": "2012 results, 2011 restated, ten-year overview, dividend, 2013 outlook"
+  },
+  {
+   "id": "AD2",
+   "published": "2005-05-04",
+   "filed": "dated by the annual general meeting of 4 May 2005 it was presented to, the latest day it can have been published",
+   "title": "adidas-Salomon Annual Report 2004",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002625/adidas-group/investors/financial-publications/2004/gb04_englisch_odytby.pdf",
+   "supports": "2004 results against 2003 on one basis, order backlogs"
+  },
+  {
+   "id": "AD3",
+   "published": "2006-05-11",
+   "filed": "dated by the annual general meeting of 11 May 2006 it was presented to, the latest day it can have been published",
+   "title": "adidas-Salomon Annual Report 2005",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002612/adidas-group/investors/financial-publications/2005/gb05_en_wbwymq.pdf",
+   "supports": "2005 and 2004 results from continuing operations, order backlogs"
+  },
+  {
+   "id": "AD4",
+   "published": "2007-03-08",
+   "filed": "published on 2007-03-07 at about 10:00 (ad hoc notice of 2007-03-06), so used from the next trading day",
+   "title": "adidas Group Annual Report 2006",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002596/adidas-group/investors/financial-publications/2006/gb2006_en_nehkei.pdf",
+   "supports": "2006 results, ten-year overview, order backlogs, 2007 targets"
+  },
+  {
+   "id": "AD5",
+   "published": "2008-03-07",
+   "filed": "2007 results released on 2008-03-05; the report's file was closed on 2008-03-06, so public by the Xetra close of the next trading day, from which it counts",
+   "title": "adidas Group Annual Report 2007",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002554/adidas-group/investors/financial-publications/2007/gb_2007_en_qu8twd.pdf",
+   "supports": "2007 results, ten-year overview, order backlogs, dividend, 2008 targets"
+  },
+  {
+   "id": "AD7",
+   "published": "2009-03-05",
+   "filed": "published on 2009-03-04, so used from the next trading day",
+   "title": "adidas Group Annual Report 2008",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002534/adidas-group/investors/financial-publications/2008/gb_2008_en_koklwm.pdf",
+   "supports": "2008 results, ten-year overview, order backlogs, dividend, 2009 outlook"
+  },
+  {
+   "id": "AD11",
+   "published": "2010-03-23",
+   "filed": "results released on 2010-03-03; the report's file was made on 2010-03-22, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas Group Annual Report 2009",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002505/adidas-group/investors/financial-publications/2009/gb_2009_en_1_i5utcg.pdf",
+   "supports": "2009 results, ten-year overview, dividend, 2010 outlook"
+  },
+  {
+   "id": "AD13",
+   "published": "2011-03-03",
+   "filed": "published on 2011-03-02, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas Group Annual Report 2010",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002487/adidas-group/investors/financial-publications/2010/gb_2010_en_aokbn0.pdf",
+   "supports": "2010 results, ten-year overview, dividend, 2011 outlook"
+  },
+  {
+   "id": "W0",
+   "published": "2013-03-15",
+   "title": "Yahoo Finance daily prices, ADS.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ADS.DE/history",
+   "supports": "close €79.75 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2015, 2092 after 2013 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}

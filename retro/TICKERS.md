@@ -5771,6 +5771,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Outlooks are words and one-sided bounds, no field; the "approaching 10.0%" operating margin of November 2008 is a guided step. BASE is
   currency-neutral sales growth for the year so far. Signals as NKE's: the adidas brand's order backlogs, gross margin, currency-neutral sales,
   inventories less sales, operating margin. CHEAP 26 (every date from 2008-11-07), FAIR 6, RICH 3 (spring 2008).
+  2010-2013 (`gen_ads_2010.py`, AD11-AD18): 46 of 209 dates built, 163 refused (eleven interim releases, two results days, the outlook change of 2013-09-19). EPS €1.22, 2.71, 3.20
+  (€2.93 restated from the Annual Report 2012), 2012 €3.78 before goodwill impairment (€2.52 with it). From 2010 the midpoint of the company's EPS range is the current-year EPS and
+  its operating margin the guided step. No order backlog figure since the Annual Report 2009: n/r. RICH 43, FAIR 3: 2009's -60% EPS is every date's BEAR case (without it 18 classes move
+  to CHEAP). finanzen.net, onvista.de, investegate.co.uk and hugin.info are closed to us. Outcomes and FINDINGS.md are hindsight only.
 <!-- ADS notes end -->
 <!-- MBG notes start -->
   MBG (Daimler AG in these years, DaimlerChrysler AG to October 2007; Xetra: DAI, Yahoo MBG.DE, euros; CIK 1067318), the hundred-and-sixty-seventh ticker, sits in
