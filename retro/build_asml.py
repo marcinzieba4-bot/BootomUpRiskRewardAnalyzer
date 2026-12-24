@@ -30,6 +30,7 @@ hour is unknown, so no model may be dated on the day of one.
 Usage
   python3 retro/build_asml.py --weekly 2008-01-01 2009-12-31      # 105 dates
   python3 retro/build_asml.py --weekly 2010-01-04 2013-12-31      # 209 dates
+  python3 retro/build_asml.py --weekly 2014-01-06 2017-12-31      # 208 dates
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ASML/20*/ --no-index
 """
 import argparse
