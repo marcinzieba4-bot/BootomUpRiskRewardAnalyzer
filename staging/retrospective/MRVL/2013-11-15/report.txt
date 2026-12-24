@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  MRVL  ·  Marvell Technology Group Ltd.  ·  $13.87  ·  RETROSPECTIVE as of 2013-11-15
+  Signal: ◉ BUY   Ratio B: 0.33x   Adj gap: +0.22  [MODESTLY UNDERVALUED]
+  Point-in-time: 16 sources, latest published 2013-11-15; latest print Q2 FY14 (Aug 22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Product group                  FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Storage                       $  1.67  $ 1.67  $ 2.11    +0.00    +0.44
+    -4.2% revenue in FY13
+  Mobile and Wireless           $  0.92  $ 0.92  $ 1.16    +0.00    +0.24
+    -15.1% revenue in FY13
+  Networking                    $  0.79  $ 0.79  $ 1.00    +0.00    +0.21
+    +1.6% revenue in FY13
+  Other                         $  0.16  $ 0.16  $ 0.20    +0.00    +0.04
+    -14.1% revenue in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  3.54  $ 3.54  $ 4.47    +0.00    +0.93
+  FY2014E = FY13 $3.169B × (1 + 11.4%: the Q3 FY14 revenue guide (release of August 22, 2013), YoY, applied to the year (no FY14 revenue guide)); split pro rata to FY13 revenue by end market (FY2013 10-K; one reportable segment)
+  Q2 FY14 (Aug 22): revenue $0.807B -1.1% YoY (+9.9% QoQ); inventories -3.0%; R&D + SG&A +8.3%;
+  gross margin 52.16% (-104.7bp); operating margin 6.44% (-462.6bp); EPS $0.12 vs $0.16
+  Revenue: $807.1M against $816.1M a year earlier and $734.4M the quarter before; margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included; inventories $335.3M against $345.7M a year earlier; diluted EPS $0.12 under U.S. GAAP, against $0.16 a year earlier; amortization and write-off of acquired intangible assets $10.6M in operating expenses; company action: 'a jury has awarded past damages in the amount of $1.17 billion in our litigation with CMU', Carnegie Mellon University (FY2013 10-K); the accrual of $5.7 million in fiscal 2013 'does not relate to the litigation with Carnegie Mellon University', so the figures to fiscal 2013 hold no charge for the verdict; company action: on September 23, 2013 the court in the Carnegie Mellon University lawsuit ruled, 'denying Marvell’s motion for judgment as a matter of law, new trial and/or remittitur with respect to damages'; 'The Court reserved its further rulings on the issue of enhanced damages' (8-K of September 26, 2013); the release: 'Our results in the second quarter were at the high-end of our guidance mainly due to better demand and share gains in our storage end market'
+  Q3 FY14 outlook (release of August 22, 2013): 'Revenue is expected to be in the range of $850 to $890 Million' against Q3 FY13's $780.9M: +8.9% to +14% YoY; +5% to +10% on Q2 FY14's $807.1M; for that quarter only, display only: 'GAAP Gross Margin is expected to be in the range of 50.7% +/- 100 bps', 'GAAP Operating Expenses are expected to be in the range of $370 Million +/- $10 Million', 'GAAP EPS expected to be in the range of $0.15 +/- $0.02'; the outlook leaves out 'pending litigation matters'; no fiscal-year revenue, EPS or margin guide in numbers
+
+  FY2014E EPS check:  $3.540B × 9.8% pre-tax × (1−1.2%) ÷ 0.501B  =  $0.68  (FY2014E: no EPS guide in numbers, FY13's $0.54 stands)
+  FY2016E BEAR check: $3.540B × 9.8% ÷ 0.493B  =  $0.69  (scenario $0.16)
+  FY2016E BULL check: $4.470B × 10.2% ÷ 0.493B  =  $0.91  (scenario $0.80)
+  Every 1pp of pre-tax margin ≈ $0.070 EPS ≈ $1.68/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         -8.0%    ≥34.0%    ≥76.0%  ≥3300.0%     -1.1%  ⚠ BEAR  █░░░
+  Gross margin change                 -9920.0bp  ≥-4990.0bp  ≥-60.0bp  ≥600.0bp  -104.7bp  ◦ BASE  ██░░
+  Opex growth less revenue            +109.0pp   ≤46.0pp  ≤-17.0pp  ≤-3249.0pp    +9.4pp  ◦ BASE  ██░░
+  Inventory growth less revenue       +935.0pp  ≤463.0pp   ≤-8.0pp  ≤-174.0pp    -1.9pp  ◦ BASE  ██░░
+  Operating margin change             -38560.0bp  ≥-18590.0bp  ≥1370.0bp  ≥118210.0bp  -462.6bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   1.52 / 4.00  (back-solved from $13.87 + 15% hurdle)
+  SCA adjustment:    +0.04  ·  EPP-distance adj -0.10  →  Adj composite 1.74  →  Gap +0.22  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenue -6.6%, gross margin 52.9%; Q2 gross margin 52.16% (-105bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 25.7x FY14E vs a 24.1x 9.8-yr ex-FY07 ex-FY08 median (53rd percentile of its own range)  (-0.05 × 25%  =  -0.013)
+    -  Growth vs own history: Q3 FY14 revenue guide (release of August 22, 2013) +8.9-14% vs a 15.3% 8-yr median  (-0.38 × 20%  =  -0.076)
+    +  Cash, cash equivalents and short-term investments $1,726.2M, no term loan or capital lease obligations beyond a year on the balance sheet (Q2 FY14), FY13 free cash flow $0.661B (net cash provided by operating activities $729.0M less purchases of property and equipment $68.2M), dividend $0.24 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -1.1%     -8.0%   -6.9%  Disk-drive and PC customers cut orders
+  Gross margin change                 -104.7bp  -9920.0bp  -9815.3bp  Prices fall faster than chip costs
+  Opex growth less revenue              +9.4pp  +109.0pp  +99.6pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue         -1.9pp  +935.0pp  +936.9pp  Inventory builds ahead of demand: wri…
+  Operating margin change             -462.6bp  -38560.0bp  -38097.4bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$11.45  (model)  /  $2.24 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: revenue went from -7.8% (Q1 FY14) to -1.1% YoY (Q2 FY14), +9.9% on the quarter before;
+  the bear case needs a downturn in gross margin (-104.7bp now)
+  and inventories (-1.9pp against revenue) giving way. A downturn shows up in customers'
+  orders first, then in revenue; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.54  (FY2014E: no EPS guide in numbers, FY13's $0.54 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2004 86.5x, 2005 50.6x, 2006 90.3x, 2008 20.8x, 2009 12.2x, 2010 10.8x, 2011 12.1x, 2012 13.2x, 2013 13.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $7.02/share
+  Current $13.87 vs Updated EPP $7.02:  +98%  ⚠ far above floor — large drawdown room
+  Bear $2.24 vs Updated EPP $7.02:  -68%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                34.0      +35.1   BASE floor (vs -1 now)
+  Gross margin change                        -4990.0    -4885.3   BASE floor (vs -105 now)
+  Opex growth less revenue                      46.0      +36.6   BASE floor (vs +9 now)
+  Inventory growth less revenue                463.0     +464.9   BASE floor (vs -2 now)
+  Operating margin change                   -18590.0   -18127.4   BASE floor (vs -463 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.54 × (1+10.2%)² = $0.66
+  At 24x P/E (conservative):  $15.74/share
+  + Cumul. dividends (2yr):  +$0.49/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $15.74  (▲1.87 from $13.87)
+  Conservative total return:  +17% over 2yr  = +9%/yr
+
+  At 25.7x the multiple is already near its 24x median, so the conservative
+  case is a growth question: breakeven at 24x needs FY2016E EPS of $0.56,
+  i.e. 1.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $6.98  –  $14.02  (at 98th pct of range)
+  Annual dividend:      $0.24/share  (yield 1.7%)
+  Realized vol:         31% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.18
+  1-sigma range (1yr):  $9.51  –  $18.23  ($13.87 ± 31%)
+  2-sigma range (1yr):  $5.16  –  $22.58
+  ────────────────────────────────────────────────────────────
+  Bear $2.24 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A chip designer for storage and communications, tied to a cyclical industry: the stock is +94% off its December
+  low (52 weeks) while revenue went from -7.8% (Q1 FY14) to -1.1% YoY (Q2 FY14), +9.9% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.16   14.0x  $   2.24    29.4%     51.4%   -22.0pp  EPS -45.5%/yr (worst year FY05-FY13 ex-FY07 ex-FY08, capped at 0%); P/E to its 10th pct
+  BASE        0.68   24.1x  $  16.39    52.7%     36.2%   +16.4pp  EPS +12.2%/yr (Q3 FY14 guide YoY + margin + buyback); P/E at its 9.8-yr ex-FY07 ex-FY08 median
+  BULL        0.80   61.3x  $  49.04    15.1%     10.4%    +4.7pp  EPS +22.0%/yr (FY05-FY13 ex-FY07 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.15  100.0x  $ 315.00     2.9%      2.0%    +0.9pp  EPS +141.4%/yr (best 2-yr run FY05-FY13 ex-FY07 ex-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $25.67  /  Market EV: $18.36  /  Current: $13.87
+  Conservative EV (2yr, ④): $15.74 + $0.49 divs = $16.23 total value
+  Downside (→ Bear $2.24): 83.9%   Upside (→ Bull $49.04): 253.6%   Ratio B 0.33x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $13.87 the market needs $18.34 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.52 against a model
+  read of 1.74: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.33x     +98%    +0.22  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.17x     +98%    +0.52  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.18x     +98%    -0.33  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.32x     +98%    +0.24  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.35x     +98%    +0.20  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.33x     +98%    +0.52  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.33x     +61%    +0.22  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.33x     +98%    +0.28  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY14 print (the quarter ends in late October or early November) — revenue against the Q3 FY14 revenue guide (release of August 22, 2013): +8.9-14% YoY
+  (2) Gross margin — -104.7bp in Q2 FY14: prices, mix and foundry cost, what must hold if revenue does not
+  (3) The Q3 FY14 guide — revenue $850M-$890M (+8.9% to +14% YoY), one quarter only
+  (4) Inventories — -3.0% against revenue -1.1% in Q2 FY14 (-1.9pp): write-downs follow if orders slow
+  (5) Capital structure at 26x — a dividend of $0.06 a quarter ('In May 2012, we announced the initiation of paying our first quarterly dividend of $0.06 per share', FY2013 10-K); on share repurchases: 'This increases the total available under the repurchase program to $3.0 billion' (FY2013 10-K)
+  ◉ BUY  |  EPP floor $7.02  |  ADD below ~$13.93  |  TRIM above $49.04
+════════════════════════════════════════════════════════════════════════
+
