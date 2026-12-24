@@ -40,7 +40,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | RTX | 2014-2017 | session_01XUZFMko8LeNVXVxZuCtgLa | 12-24 02:41 | merged 12-24: 209 dates, RICH 207, FAIR 1, CHEAP 1 (every data signal at XBULL would move 87) |
 | SIE | 2014-2017 | session_01XUZFMheRNay5bezWVWtc1q | 12-24 02:50 | merged 12-24: 29 dates (to 2014-07-25), RICH 29; 179 refused, no permitted source after SEC reporting ended. 2018-2021 and 2022-2026 are not opened: a source is the owner's question |
 | ORLY | 2018-2021 | session_01XUZFMkWFKeppXVCKfHwYmH | 12-24 03:02 | merged 12-24: 209 dates, CHEAP 75, FAIR 73, RICH 61 (the ten-year P/E window holds 113) |
-| ETN | 2018-2021 | session_01XUZFMmwjXVTuzePKAMfuxH | 12-24 03:07 | running |
+| ETN | 2018-2021 | session_01XUZFMmwjXVTuzePKAMfuxH | 12-24 03:07 | merged 12-24: 209 dates, RICH 151, CHEAP 42, FAIR 16 (2017 and 2018 at the company's EPS without one-offs holds 25) |
 | BA | 2018-2021 | session_01XUZFMj1NETJaDwCJyem6Qd | 12-24 03:07 | merged 12-24: 209 dates, RICH 110, CHEAP 85, FAIR 14 (FY2019 and FY2020 out as losses, 2018 EPS as the anchor holds 78) |
 | ADS | 2018-2021 | session_01XUZFMiBSvXEcRmjDPzXhGj | 12-24 03:07 | merged 12-24: 209 dates, RICH 153, FAIR 47, CHEAP 9 (the frozen margin step of 2021 holds 34) |
 | RHM | 2014-2017 | session_01XUZFMmYZzr5P4fdDbAQhw7 | 12-24 03:17 | running |
