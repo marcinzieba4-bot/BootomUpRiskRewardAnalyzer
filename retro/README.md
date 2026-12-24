@@ -104797,7 +104797,7 @@ restates sales without Mobility.
 
 <!-- end of ETN -->
 
-## RTX (United Technologies Corporation, later Raytheon Technologies Corporation and RTX Corporation): the hundred-and-sixtieth ticker, in staging, 2008-2021
+## RTX (United Technologies Corporation, later Raytheon Technologies Corporation and RTX Corporation): the hundred-and-sixtieth ticker, in staging, 2008-2026
 
 In this range the company is **United Technologies Corporation, NYSE: UTX** (CIK 101829). RTX is only the series key and Yahoo's symbol for the listing: it names the folder, the
 files and the `TICKER` constant (the MRSH precedent), and no report prints it. The series has its own fact sheet (`retro/facts/RTX.json`), generator
@@ -105311,6 +105311,136 @@ The 30 refused dates, built on $8.26 against the price without the two businesse
 **For the next range (2022-2026).** Start with the Q4 2021 release (2022-01-25, 06:56 ET) and the FY2021 10-K (accepted 2022-02-11 16:18 ET, after the close: counts from the next trading day), then move `STOP`. Write its generator on top of `gen_rtx_2018.py`. A new vintage without Carrier and Otis needs `basis`; the FY2019 10-K stays the
 source of the earlier years while they are among the ten and of the window's days before 2020-04-03. Check in the filings: 2021's one-offs on reported EPS (the EPS basis is reported from here), whether 2020 is restated, whether a later filing prints 2018 or 2015 without their items, segments renamed or redrawn, a change of the company's
 name, and the themes live from November 2022. No filing guides reported EPS in numbers so far.
+
+The hindsight results are in `staging/retrospective/RTX/FINDINGS.md`: hypotheses, never inputs.
+
+### RTX 2022-2026: 259 dates, none refused, EPS as reported with every guide on the company's adjusted basis, 2023 kept at 0.56 on the one-off test, a new name and three segments in July 2023
+
+The company is **Raytheon Technologies Corporation, NYSE: RTX**, to 2023-07-14 and **RTX Corporation** from 2023-07-17 (the same registrant, CIK 101829). 259 weekly dates, 2022-01-07 to 2026-12-18, on the same fact sheet, builder, engine, thresholds and method (r2). No date is refused.
+Every fact and model of 2008-2021 is unchanged. Built on 2026-12-24 without opening the earlier outcomes, `SERIES.md` or `FINDINGS.md`. This is the last range.
+
+```bash
+python3 -I retro/generators/rtx/gen_rtx_2022.py DIR       # runs gen_rtx_2018.py inside, asserts its facts unchanged, writes retro/facts/RTX.json (the docstring lists the downloads)
+python3 -I retro/tools/verbatim.py DIR/checklist.json     # 2446/2446
+python3 retro/build_rtx.py --weekly 2022-01-03 2026-12-18 # 259 built
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RTX/202[2-6]-*/ --no-index
+python3 retro/generators/rtx/controls_rtx.py --start 2021-11-01 --end 2026-12-18 --from 2022-01-01 --to 2026-12-18
+for k in 0 1 2; do python3 retro/generators/rtx/sens_rtx_2022.py SCRATCH $k 3; done
+for c in 2022-01-01 2022-01-25 2022-02-14 2022-04-26 2022-04-27 2022-07-26 2022-09-14 2022-10-25 2022-11-30 2023-01-24 2023-02-07 2023-04-25 2023-04-26 2023-06-20 2023-07-17 2023-07-25 2023-08-08 2023-09-11 2023-10-24\
+         2024-01-23 2024-02-06 2024-04-23 2024-07-25 2024-07-26 2024-10-22 2025-01-28 2025-02-04 2025-04-22 2025-07-22 2025-07-23 2025-10-21 2026-01-27 2026-02-09 2026-04-21 2026-07-23 2026-07-24 2026-10-20 2026-12-19; do
+  python3 retro/tools/firewall.py $c RTX; done            # one at a time
+```
+
+Do not run an older `gen_rtx*.py` by itself any more: each writes its own shorter sheet.
+
+**Filings read**, in scripted excerpts: the twenty earnings releases of Q4 2021 to Q3 2026; the FY2021 to FY2025 10-Ks; the 8-Ks of 2022-09-13, 2023-06-20, 2023-07-17, 2023-07-25 (segments) and 2023-09-11; five 10-Qs for the dividend. Every other 8-K of the range was read by item: debt, directors and
+officers, the share repurchase of October 2023, the settlements of August and October 2024, a cyber incident and a pension buy-out in 2025. None gives a guided figure for the year. **Not read:** the rest of the 10-Qs beyond a search for dividends, the proxy statements, and the investor day of June 2023 beyond its 8-K.
+`www.sec.gov` served every document to the generic client name. No source outside the SEC is used.
+
+**Dates.** Every release was accepted before the open. Eleven sources came after the close and count from the next trading day: the five 10-Ks, the five 10-Qs and the 8-K of 2022-09-13.
+
+**Encodings (decided before any class of the range was seen).**
+
+- **EPS** is diluted, continuing operations, as reported, on the basis without Carrier and Otis: 2016 $2.43, 2017 $1.64, 2019 $4.06, 2021 $2.58, 2022 $3.51, 2023 $2.23, 2024 $3.55, 2025 $4.96. 2015, 2018 and 2020 stay out for the reasons of the last range: no later filing prints them without only their items.
+- **The one-off test, each year on its own Q4 release.** The company's adjusted EPS also leaves out acquisition accounting adjustments, amortization of acquired intangibles among them. They recur, so they stay in, and the test asks about the other items alone. From 2024 the release gives each part per share; before, the part is taxed at the rate its own table gives.
+
+  | Year | As reported | Other items | Ratio | The company's adjusted EPS |
+  |---|---|---|---|---|
+  | 2021 | $2.58 | $742M after tax against $3,897M of income | 0.84 | $4.27 |
+  | 2022 | $3.51 | $396M against $5,216M | 0.93 | $4.78 |
+  | 2023 | $2.23 | $2,517M against $3,195M, the powder-metal charge at Pratt & Whitney above all | 0.56 | $5.06 |
+  | 2024 | $3.55 | $0.98 a share | 0.78 | $5.73 |
+  | 2025 | $4.96 | $0.18 a share | 0.96 | $6.29 |
+
+  **2023 stays in:** the line is one half. No filing prints an EPS without only those items, so none is derived. Leaving it out, or taking a computed $3.99, moves no class and no tier.
+- **Usable years:** 8 of 10 on every date (2011-2020 without 2018 and 2020 to 2022-01-21, then the ten years to the latest one without the same two). The FY2019 10-K's scaled years leave one by one; from the Q4 2025 release none is left. The P/E window still reads them for days before 2020-04-03.
+- **Current-year EPS is always the last reported year.** No filing guides reported EPS in numbers (asserted over all 36 documents), so each adjusted range is text (`adj_only`): $4.06 stands to 2022-01-21, $2.58 through 2022, $3.51 through 2023, $2.23 through 2024, $3.55 through 2025 and $4.96 through 2026, each to the next Q4 release.
+  In a year of growth this overstates the multiple: at the end of 2026 it is 41x on $4.96, against 26x on the company's $7.65-7.75.
+- **Sales guides:**
+
+  | Year | Sales guide | Adjusted EPS (text) |
+  |---|---|---|
+  | 2022 | $68.5-69.5B (2022-01-25), $67.75-68.75B (04-26, 07-26, 09-14), $67.0-67.3B (10-25) | $4.60-4.80, $4.70-4.80 (10-25) |
+  | 2023 | $72-73B (2023-01-24, 04-25, 06-20), $73-74B (07-25), $67.5-68.5B (09-11), about $68.5B (10-24) | $4.90-5.05, $4.95-5.05, $4.98-5.02 (10-24) |
+  | 2024 | $78-79B (2024-01-23, 04-23), $78.75-79.5B (07-25), $79.25-79.75B (10-22) | $5.25-5.40, $5.35-5.45, $5.50-5.58 |
+  | 2025 | $83-84B (2025-01-28, 04-22), $84.75-85.5B (07-22), $86.5-87.0B (10-21) | $6.00-6.15, $5.80-5.95, $6.10-6.20 |
+  | 2026 | $92-93B (2026-01-27), $92.5-93.5B (04-21), $95-96B (07-23), $97-97.5B (10-20) | $6.60-6.80, $6.70-6.90, $7.10-7.25, $7.65-7.75 |
+
+  - From 2023-09-11 the 2023 guide comes reported and adjusted. The reported one is used, like the history (the rule for a guide with and without an item); the adjusted one moves no class.
+  - The 2024 guide is read on 2023's sales as reported, $68.9B after a $5.4B charge: +13.2% to +15.7%, about eight points above the growth on $74.3B. That is the section's rule (as published on the last published year, like Goodrich in 2012); the other base moves no class.
+  - From July 2024 the ranges are "adjusted sales", without items that do not recur ($70M of 2024's $80.7B). They are the only figure, used as published.
+- **BASE is low throughout** (-3.9% to +10.4% a year): the ten-year share history starts before the Raytheon merger, so the net buyback is a dilution of 5-6% a year. Without it no class moves.
+- **Segments.** On 2023-07-25 an 8-K recasts 2022 into Collins Aerospace, Pratt & Whitney and Raytheon. It is a vintage from that day (groups and segment margin; the ten years are the FY2022 10-K's). The 8-K of 2023-06-20 gives the same year, but as a structure planned from July 1, so it is only the source of 2021's segment sales.
+  The Q3 2023 release is the first print on it and moves state income taxes on U.S. government contracts to income tax, so the year-ago pre-tax income moves by $40M or less a quarter.
+- **Signals** keep their weights, thresholds and reported basis. Carrier is not reported (BASE). Q3 2023 reads the charge in full (Pratt & Whitney -82.8%, segment margin -1,728bp) and Q3 2024 its absence (+681.7%, +1,821bp). The company's adjusted figures for both move no class.
+- **Orders:** each release's sentence on the backlog at the quarter's end, from Q2 2024 its headline line.
+- **Dividends,** each from the first filing that states it: $0.55 a quarter (2022-04-27), $0.59 (2023-04-26), $0.63 (2024-07-26), $0.68 (2025-07-23), $0.73 (2026-07-24). The first payment of the last three was earlier, so this can only lag.
+- **The name** is the one in force on the date; the models of 2023-07-21 to 2024-02-02 still quote the FY2022 10-K, which says Raytheon Technologies Corporation. Releases say "RTX" from June 2023; the registrant's name changes on July 17.
+- **Kind CYCLICAL, risk 2:** all five 10-Ks repeat "cyclical in nature".
+- **Nine live themes, none in scope,** each read in the company's own words:
+  - GENAI (2022-11-30). The FY2021 10-K does not mention artificial intelligence. FY2022 has "industry-leading machine learning based predictive analytics". FY2023 to FY2025 say the company invests in "the integration of artificial intelligence technologies into our processes and business operations", and name it as a tool of attackers and a legal risk. No 10-K names a product or service that it replaces.
+  - GLP1 (2023-08-08): no 10-K mentions obesity drugs.
+  - EV: from FY2023 the 10-Ks name hybrid-electric engines, for aircraft only.
+- **Anachronisms:** "powder metal matter" (2023-09-11) joins the list, read in this company's filings; the other tickers' models were not searched.
+
+**Results: RICH 255, FAIR 4.** AVOID on 255 dates, WATCHLIST on 4. **On the last date, 2026-12-18: RICH, AVOID** ($201.70, 40.7x $4.96, 91st percentile, +85% to the EPP floor).
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median | Against the EPP floor | BASE | Class |
+|---|---|---|---|---|---|---|---|---|
+| 2022-01-07 to 01-21 (3) | Q3 2021 | $4.06 | $87-92 | 21.5-22.7x (97-100) | 16.9x | +53% to +62% | +9.6% | RICH |
+| 2022-01-26 to 04-22 (13) | Q4 2021 | $2.58 | $89-104 | 34.5-40.4x (98-100) | 16.9-17.0x | +146% to +189% | +1.7% | RICH |
+| 2022-04-27 to 07-22 (13) | Q1 2022 | $2.58 | $89-99 | 34.4-38.3x (94-99) | 17.0-17.1x | +146% to +174% | +0.5% | RICH |
+| 2022-07-27 to 10-21 (13) | Q2 2022 | $2.58 | $82-95 | 31.7-36.8x (85-97) | 17.1-17.4x | +127% to +163% | +0.5% | RICH |
+| 2022-10-26 to 2023-01-20 (13) | Q3 2022 | $2.58 | $91-102 | 35.1-39.7x (93-100) | 17.4-17.6x | +144% to +184% | -1.2% | RICH |
+| 2023-01-25 to 04-21 (13) | Q4 2022 | $3.51 | $96-102 | 27.3-29.1x (84-90) | 17.6-17.7x | +82% to +94% | +2.8% | RICH |
+| 2023-04-26 to 07-21 (13) | Q1 2023 | $3.51 | $93-99 | 26.6-28.3x (79-87) | 17.7-17.8x | +77% to +89% | +2.8% | RICH |
+| 2023-07-26 to 10-20 (13) | Q2 2023 | $3.51 | $70-87 | 19.9-24.7x (70-73) | 17.8x | +33% to +65% | +4.3%, -3.9% | RICH 9, FAIR 4 |
+| 2023-10-25 to 2024-01-19 (13) | Q3 2023 | $3.51 | $78-86 | 22.3-24.6x (70-73) | 17.8-17.9x | +49% to +64% | -3.1% | RICH |
+| 2024-01-24 to 04-19 (13) | Q4 2023 | $2.23 | $89-102 | 40.1-45.6x (93-100) | 17.9-18.0x | +168% to +204% | +9.0% | RICH |
+| 2024-04-24 to 07-19 (13) | Q1 2024 | $2.23 | $100-108 | 45.0-48.5x (96-100) | 18.0x | +200% to +223% | +9.0% | RICH |
+| 2024-07-26 to 10-18 (13) | Q2 2024 | $2.23 | $114-126 | 51.1-56.5x (99-100) | 18.1-18.2x | +241% to +276% | +9.9% | RICH |
+| 2024-10-23 to 2025-01-24 (14) | Q3 2024 | $2.23 | $115-127 | 51.6-57.0x (95-100) | 18.2-18.4x | +223% to +257% | +10.4% | RICH |
+| 2025-01-29 to 04-17 (12) | Q4 2024 | $3.55 | $117-133 | 33.1-37.5x (79-93) | 18.4x | +107% to +134% | -1.2% | RICH |
+| 2025-04-23 to 07-18 (13) | Q1 2025 | $3.55 | $120-152 | 33.9-42.7x (83-94) | 18.4-18.6x | +112% to +167% | -1.2% | RICH |
+| 2025-07-23 to 10-17 (13) | Q2 2025 | $3.55 | $154-167 | 43.4-46.9x (95-100) | 18.7-24.8x | +171% to +193% | +0.9% | RICH |
+| 2025-10-22 to 2026-01-23 (14) | Q3 2025 | $3.55 | $170-202 | 47.8-56.9x (99-100) | 24.9-25.7x | +129% to +226% | +2.9% | RICH |
+| 2026-01-28 to 04-17 (12) | Q4 2025 | $4.96 | $190-210 | 38.2-42.3x (91-94) | 25.5-25.9x | +74% to +92% | -1.0% | RICH |
+| 2026-04-22 to 07-17 (13) | Q1 2026 | $4.96 | $171-199 | 34.5-40.2x (83-93) | 25.9-26.4x | +57% to +83% | -0.4% | RICH |
+| 2026-07-24 to 10-16 (13) | Q2 2026 | $4.96 | $185-223 | 37.2-45.0x (86-99) | 26.4-27.0x | +69% to +104% | +2.4% | RICH |
+| 2026-10-21 to 12-18 (9) | Q3 2026 | $4.96 | $190-206 | 38.2-41.6x (87-93) | 27.0-27.3x | +74% to +89% | +4.4% | RICH |
+
+- **The class hardly separates these dates.** The P/E window holds the years with Carrier and Otis, mostly at 13-20x on adjusted EPS, and the years since at 20-57x on reported EPS after amortization. The price stands at or above the 70th percentile on every date, and BASE stays under the 15% hurdle.
+- The four FAIR dates (2023-09-22, 09-29, 10-06 and 10-20) follow the powder-metal 8-K, at $70-73.
+- All eight robustness variants agree on 253 dates and two classes show on 6. No date shows three.
+
+How far each call moves the classes (`sens_rtx_2022.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| the adjusted ranges as the EPS guide, the history as built (two bases mixed) | 88 | 95 |
+| a P/E window from 2020-04-03 only | 30 | 30 |
+| a three-year P/E window / a five-year one | 28 / 2 | 28 / 7 |
+| the company's adjusted EPS throughout, 2019-2025 and the ranges | 5 | 9 |
+| every data signal at BEAR / at XBULL | 4 / 1 | 0 / 0 |
+| 2015 and 2018 kept as reported | 2 | 21 |
+| no revenue guide: the latest quarter's growth | 1 | 1 |
+| 2023 left out / at a computed $3.99 | 0 / 0 | 0 / 0 |
+| 2023's sales without the charge / the adjusted 2023 guide | 0 / 0 | 0 / 0 |
+| the company's adjusted segment figures / no net buyback | 0 / 0 | 0 / 0 |
+
+So RICH does not rest on the reported basis: on the company's own basis throughout, 254 of the 259 classes are the same. It rests on the ten-year window: against its own years since April 2020 the stock is FAIR or CHEAP on 30 dates of 2023 instead of 4.
+
+**Validation.** `retro_tool run` passes on all 259 dates with no warning. Verbatim 2446/2446. The generator asserts what it did before; each year-ago quarter that differs from its own release is a known restatement (two segments redrawn in 2021, three segments and the state income taxes from Q3 2023). The controls and the firewall follow this section's first commit.
+`leak_scan --show 9999`: 0 hits in 146,517 pairs; positive control 259 of 259. `forward_refs`: 0 in 91 facts. `selftext`: 0 misses. Models of each vintage were read by eye.
+
+**Regression.** All 702 earlier models rebuild byte for byte. The shared files gain only RTX's entries.
+
+**Judgement calls that could carry hindsight.** The session knew that the powder-metal charge came in 2023, that the shares fell to about $70 that October, and that they nearly tripled by 2026.
+- 2023 kept at 0.56, a figure that depends on the tax rate taken for the amortization: at 21% it is 0.56 too. It moves nothing.
+- Reported EPS with the adjusted guides as text (88 classes if the two bases are mixed, 5 if the company's basis is used throughout).
+- The 2024 guide on 2023's reported sales (0), and the reported 2023 guide (0).
+- The 8-K of June 2023 not taken as a vintage: display only, on the five dates before 2023-07-25.
+- GENAI and EV out of scope, on quotations picked by hand (label only).
 
 The hindsight results are in `staging/retrospective/RTX/FINDINGS.md`: hypotheses, never inputs.
 
