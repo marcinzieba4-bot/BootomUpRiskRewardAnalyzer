@@ -8749,7 +8749,7 @@ try:
                            # every text and figure the models quote is planted; a later guide with every field for every year guided before CUTOFF,
                            # the cutoff's year and the next two; a later capital event (TDG 2008-2009); a later excluded year, a guide set aside,
                            # a 10-Q organic figure, a special dividend and a CLOUD reading (TDG 2010-2013); readings of the themes live from 2015 (TDG 2014-2017);
-                           # a withdrawn guide and readings of EV and CRYPTO (TDG 2018-2021)
+                           # a withdrawn guide and readings of EV and CRYPTO (TDG 2018-2021); a margin guide and readings of GENAI and GLP1 (TDG 2022-2026)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         rep_y = {int(y) for y in v0["eps_normalized"]} | {int(y) for y in v0["eps_excluded"]} | {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
         last["fy_actual"] = {"fy": max(rep_y) + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.001, "diluted_shares_m": 1.0,
@@ -8768,11 +8768,12 @@ try:
         y0 = int(cutoff[:4])
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {y0, y0 + 1, y0 + 2}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "eps_guide": [0.01, 0.02],
-                                "eps_guide_note": "PLANTED", "rev_guide_usd_b": [0.001, 0.002], "display": "PLANTED", "adj_eps_guide": [0.01, 0.02]})
+                                "eps_guide_note": "PLANTED", "rev_guide_usd_b": [0.001, 0.002], "display": "PLANTED", "adj_eps_guide": [0.01, 0.02],
+                                "margin_guide": 1.0, "margin_quote": "PLANTED"})
             f["guides"].append({**f["guides"][-1], "eps_guide": None, "eps_void": "PLANTED", "eps_as_published": [0.01, 0.02]})
-            f["guides"].append({**f["guides"][-2], "eps_guide": None, "rev_guide_usd_b": None, "adj_eps_guide": None, "withdrawn": True})
+            f["guides"].append({**f["guides"][-2], "eps_guide": None, "rev_guide_usd_b": None, "adj_eps_guide": None, "margin_guide": None, "withdrawn": True})
         f.setdefault("special_dividends", []).append({"published": later, "source": last["source"], "amount": 99.0, "month": "PLANTED"})
-        for t in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"):
+        for t in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):
             f.setdefault("theme_readings", []).append({"theme": t, "published": later, "source": last["source"], "reading": "PLANTED", "why": "PLANTED"})
         f["capital"].append({"published": later, "filed": "PLANTED", "source": last["source"], "text": "PLANTED", "quote": "PLANTED"})
     # </TDG firewall block>
