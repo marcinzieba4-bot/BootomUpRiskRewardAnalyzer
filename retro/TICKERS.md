@@ -5714,6 +5714,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Carrier, Pratt & Whitney and total revenues, the segment and the pre-tax margin; rule T over 1997-2006. CYCLICAL; no theme in scope; eight later names join the anachronism list. CHEAP 80, RICH 22, FAIR 3;
   BUY on 96 dates, all the RICH ones included. The signals move most classes (17 at BEAR, 25 at XBULL). A later range starts with the Q4 2009 release (2010-01-27), where `STOP` refuses dates. Any 2026
   profile or report on RTX in the repository is never an input (retro/README.md, "RTX"; `FINDINGS.md` is hindsight).
+  2010-2013: 209 more dates, 2010-01-08 to 2013-12-31, none refused (`gen_rtx_2010.py` runs `gen_rtx.py` inside; do not run the old one alone). Revenues become net sales with the Q4 2010 release. The 8-K of 2012-03-15 is a
+  vintage (2011 from continuing operations, $5.30) and carries the first 2012 guide with Goodrich; before it the guide is the base business alone. The FY2012 10-K recasts 2008-2011. 1999 leaves with the Q4 2009 release; 2009 ($4.12, then
+  $4.00) sets BEAR from there on. From Q1 2012 the first signal is UTC Climate, Controls & Security (Carrier with UTC Fire & Security) on Carrier's thresholds. CLOUD out of scope. RICH 98, FAIR 56, CHEAP 55. The signals move 110 classes at
+  BEAR and 124 at XBULL; the $0.46 of 2009 charges moves 48. The next range starts with the Q4 2013 release (2014-01-22), where `STOP` now stands.
 <!-- RTX notes end -->
 <!-- SIE notes start -->
   SIE (Siemens AG, Xetra, euros; 2008-2009, 105 weekly dates, 2008-01-04 to 2009-12-30, none refused). Facts only from its 20-Fs and results 6-Ks (CIK 1135644).
