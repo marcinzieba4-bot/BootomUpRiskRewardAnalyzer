@@ -133,3 +133,111 @@ Spearman epp_gap: 2y +0.15, m12-24 +0.17
 Spearman ratio_b: 2y +0.21, m12-24 +0.19
 Spearman adj_gap: 2y -0.21, m12-24 -0.17
 Spearman proxy: 2y +0.27, m12-24 +0.30
+
+---
+
+# NOW 2018-2021: hindsight findings (labels, never inputs)
+
+**HINDSIGHT.** Written after the build, validation outputs, README section and firewall result of 2018-2021 were committed and pushed. The rules at the top of this file apply here too.
+All 209 dates have one-, two- and three-year outcomes. Tables from `retro/generators/now/findings_tables.py 2018,2019,2020,2021`.
+
+## Summary
+
+- **The entry year decided the result, not the label.** The median two-year return is +70.0%, 29 points ahead of SPY. Every date of 2018 and 2019 beat SPY; 17 of 53 did in 2020 and 10 of 52 in 2021.
+
+  | Year | CHEAP / FAIR / RICH | Median 2-yr return | Beat SPY | Calls held |
+  |---|---|---|---|---|
+  | 2018 | 32 / 15 / 5 | +128.6% | 52 of 52 | 32 |
+  | 2019 | 11 / 36 / 5 | +128.2% | 52 of 52 | 11 |
+  | 2020 | 38 / 12 / 3 | +16.2% | 17 of 53 | 15 |
+  | 2021 | 8 / 1 / 43 | -9.0% | 10 of 52 | 40 |
+
+- **CHEAP added little:** 60 of 89 dates beat SPY (67%), against 131 of 209 for all dates (63%).
+- **FAIR was wrong again** (1 of 64 calls held, median +119.8%), because most FAIR dates fall in 2019.
+- **RICH held for the first time:** 36 of 56, and 36 of the 43 in 2021 (0 of 25 in 2008-2017). It came with the new $0.59 anchor. Over three years 54 of the 56 RICH dates still beat SPY.
+- **AVOID and WATCHLIST meant something once two years of EPS existed.** The 10 AVOID dates returned a median -12.6% and none beat SPY. All are from 2021, so this is one episode.
+- **The 2020 margin step pointed the wrong way.** Without it, 39 dates from 2020-05-01 to 2021-01-22 would have been RICH. With it they read CHEAP or FAIR, and none beat SPY over two years (median -6.0%).
+- **Within a year a lower price paid more, except in 2018.** Price, distance to the floor and the adjusted gap have the right sign in 2019, 2020 and 2021: very strong in 2020 (rank correlation -0.97 for the price), weak in 2021 (-0.15). In 2018 price and floor ranked backwards.
+
+**The margin step, seen from here.** The frozen step was applied as written on guides of 2-5%, before any class was computed. The result above is one stock in one bear market (2022), not a reason to change the rule here. A cap for guided margins near zero would be a new method version, tested on every ticker.
+
+Hypotheses only (to test on other tickers or later dates, never to fold back):
+- a guided step measured on a margin of a few percent inflates BASE and hides a high price; the BMW dates of 2024-2026 show the same arithmetic;
+- tiers may say something only once at least two years of EPS stand in the history;
+- a change of anchor moves the label more than any news in the release that brings it.
+
+The 209 dates overlap and cover four years of one stock: closer to two independent observations than to 209.
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier ACCUMULATE | 3 | +116.3% | +115.6% to +119.7% | 3 | 3 | +86.9% | 0 |
+| class RICH, legacy tier WATCHLIST | 1 | +106.6% | +106.6% to +106.6% | 1 | 1 | +75.3% | 0 |
+| class CHEAP, legacy tier BUY | 32 | +128.8% | +55.0% to +240.0% | 32 | 32 | +72.7% | 32 |
+| class FAIR, legacy tier BUY | 15 | +134.0% | +56.2% to +188.5% | 15 | 15 | +66.9% | 0 |
+| class RICH, legacy tier BUY | 1 | +69.1% | +69.1% to +69.1% | 1 | 1 | +59.4% | 0 |
+| latest print Q3 2017 (2018-01-05 to 2018-01-26) | 4 | +116.3% | +106.6% to +119.7% | 4 | 4 | +86.9% | 0 |
+| latest print Q4 2017 (2018-02-02 to 2018-04-20) | 12 | +79.1% | +55.0% to +135.0% | 12 | 12 | +67.9% | 9 |
+| latest print Q1 2018 (2018-04-27 to 2018-07-20) | 13 | +115.5% | +89.1% to +135.1% | 13 | 13 | +64.1% | 10 |
+| latest print Q2 2018 (2018-07-27 to 2018-10-19) | 13 | +143.5% | +125.7% to +194.6% | 13 | 13 | +72.7% | 4 |
+| latest print Q3 2018 (2018-10-26 to 2018-12-28) | 10 | +193.6% | +166.2% to +240.0% | 10 | 10 | +118.0% | 9 |
+
+3-year: +158.5% to +305.8% (median +228.9%), cleared the 3-yr hurdle 52, beat SPY 52
+max drawdown within 2y: -30.2% to -27.2%; 2-yr landing: {'XBULL': 48, 'BULL': 3, 'BASE': 1}
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY | 11 | +170.3% | +98.4% to +193.9% | 11 | 11 | +116.4% | 11 |
+| class FAIR, legacy tier BUY | 36 | +126.6% | +66.5% to +178.6% | 36 | 36 | +98.2% | 0 |
+| class RICH, legacy tier BUY | 5 | +87.4% | +86.6% to +101.9% | 5 | 5 | +73.5% | 0 |
+| latest print Q3 2018 (2019-01-04 to 2019-01-25) | 4 | +181.5% | +170.3% to +193.9% | 4 | 4 | +121.2% | 4 |
+| latest print Q4 2018 (2019-02-01 to 2019-04-18) | 12 | +128.5% | +96.9% to +157.2% | 12 | 12 | +88.9% | 5 |
+| latest print Q1 2019 (2019-04-26 to 2019-07-19) | 13 | +86.6% | +66.5% to +109.4% | 13 | 13 | +79.0% | 0 |
+| latest print Q2 2019 (2019-07-26 to 2019-10-18) | 13 | +135.5% | +101.9% to +174.2% | 13 | 13 | +100.3% | 1 |
+| latest print Q3 2019 (2019-10-25 to 2019-12-27) | 10 | +140.3% | +114.2% to +185.6% | 10 | 10 | +108.9% | 1 |
+
+3-year: +32.7% to +237.0% (median +70.7%), cleared the 3-yr hurdle 39, beat SPY 52
+max drawdown within 2y: -30.2% to -30.2%; 2-yr landing: {'XBULL': 51, 'BULL': 1}
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY | 38 | +22.8% | -23.4% to +127.7% | 15 | 14 | +49.3% | 15 |
+| class RICH, legacy tier BUY | 3 | +70.0% | +69.9% to +91.4% | 3 | 3 | +86.4% | 0 |
+| class FAIR, legacy tier BUY | 12 | -26.8% | -34.9% to -19.3% | 0 | 0 | -5.1% | 0 |
+| latest print Q3 2019 (2020-01-03 to 2020-01-24) | 4 | +91.4% | +69.9% to +116.5% | 4 | 4 | +92.8% | 1 |
+| latest print Q4 2019 (2020-01-31 to 2020-04-24) | 13 | +72.4% | +55.6% to +127.7% | 13 | 13 | +92.1% | 13 |
+| latest print Q1 2020 (2020-05-01 to 2020-07-24) | 13 | +21.1% | +3.3% to +40.8% | 1 | 0 | +48.3% | 1 |
+| latest print Q2 2020 (2020-07-31 to 2020-10-23) | 13 | -6.0% | -34.9% to +16.2% | 0 | 0 | +20.5% | 0 |
+| latest print Q3 2020 (2020-10-30 to 2020-12-31) | 10 | -22.9% | -32.4% to -15.5% | 0 | 0 | -6.7% | 0 |
+
+3-year: +5.1% to +86.1% (median +31.2%), cleared the 3-yr hurdle 6, beat SPY 15
+max drawdown within 2y: -51.3% to -30.2%; 2-yr landing: {'XBULL': 4, 'BEAR': 46, 'BASE': 3}
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY | 8 | -1.1% | -30.8% to +19.0% | 0 | 3 | -7.2% | 3 |
+| class RICH, legacy tier ACCUMULATE | 9 | -10.7% | -20.2% to +5.9% | 0 | 0 | -18.8% | 9 |
+| class RICH, legacy tier WATCHLIST | 18 | -3.1% | -23.1% to +13.4% | 0 | 6 | -22.4% | 12 |
+| class RICH, legacy tier BUY | 6 | -8.8% | -15.2% to +7.2% | 0 | 1 | -11.0% | 5 |
+| class FAIR, legacy tier BUY | 1 | -10.1% | -10.1% to -10.1% | 0 | 0 | -10.2% | 1 |
+| class RICH, legacy tier AVOID | 10 | -12.3% | -21.0% to -3.2% | 0 | 0 | -28.3% | 10 |
+| latest print Q3 2020 (2021-01-08 to 2021-01-22) | 3 | -19.2% | -30.8% to -18.3% | 0 | 0 | -12.2% | 0 |
+| latest print Q4 2020 (2021-01-29 to 2021-04-23) | 13 | -15.2% | -23.1% to -6.3% | 0 | 0 | -15.7% | 12 |
+| latest print Q1 2021 (2021-04-30 to 2021-07-23) | 13 | +1.8% | -10.1% to +19.0% | 0 | 4 | -14.1% | 11 |
+| latest print Q2 2021 (2021-07-30 to 2021-10-22) | 13 | -10.9% | -21.0% to -3.1% | 0 | 0 | -27.4% | 13 |
+| latest print Q3 2021 (2021-10-29 to 2021-12-31) | 10 | +7.6% | -20.6% to +13.4% | 0 | 6 | -20.1% | 4 |
+
+3-year: +23.2% to +81.1% (median +40.3%), cleared the 3-yr hurdle 12, beat SPY 50
+max drawdown within 2y: -51.3% to -47.3%; 2-yr landing: {'BEAR': 18, 'BASE': 34}
+Spearman price: 2y -0.83, m12-24 -0.77
+Spearman epp_gap: 2y -0.52, m12-24 -0.52
+Spearman ratio_b: 2y -0.23, m12-24 -0.44
+Spearman adj_gap: 2y +0.18, m12-24 +0.40
+Spearman proxy: 2y +nan, m12-24 +nan
