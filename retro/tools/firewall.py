@@ -9202,6 +9202,9 @@ try:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "preliminary": "PLANTED"})
         for k in ("events", "company_names", "distributions"):
             f[k].append({"published": later, "effective": later, "source": last["source"], "name": "PLANTED", "note": "PLANTED"})
+        if f.get("theme_readings"):    # (MBG 2010-2013) a later reading of each theme read before
+            for t in sorted({r["theme"] for r in f["theme_readings"]}):
+                f["theme_readings"].append({"theme": t, "published": later, "source": last["source"], "text": "PLANTED"})
     # </MBG firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
