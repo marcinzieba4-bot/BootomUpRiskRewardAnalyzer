@@ -29,6 +29,10 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | BA | 2010-2013 | session_01XUZFMmEvsEvp99m36bRVYy | 12-24 02:11 | running |
 | RTX | 2010-2013 | session_01XUZFMkzZRUSdAx6fKc7rBX | 12-24 02:11 | running |
 | SIE | 2010-2013 | session_01XUZFMnJt1dQqSDoqDAPieq | 12-24 02:11 | running |
+| SU | 2010-2013 | session_01XUZFMmxnnooTScmzSNjwJs | 12-24 02:25 | running |
+| AIR | 2010-2013 | session_01XUZFMkbohdphsivegFjc5a | 12-24 02:25 | running |
+| RHM | 2010-2013 | session_01XUZFMiMbsd7A1UhLCLYi4o | 12-24 02:25 | running |
+| MBG | 2010-2013 | session_01XUZFMnN5zffFNRDHCRvptg | 12-24 02:25 | running |
 
 ## Decisions given to sessions
 
