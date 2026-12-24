@@ -6,6 +6,7 @@ range, and require that no model dated before the fact's publication changes; re
     python3 retro/generators/rtx/controls_rtx.py --start 2009-11-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31     # 2010-2013
     python3 retro/generators/rtx/controls_rtx.py --start 2013-11-01 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31 [--part 0/2]
     python3 retro/generators/rtx/controls_rtx.py --start 2017-11-01 --end 2021-12-31 --from 2018-01-01 --to 2021-12-31 --part 0/4
+    python3 retro/generators/rtx/controls_rtx.py --start 2021-11-01 --end 2026-12-18 --from 2022-01-01 --to 2026-12-18 --part 0/4
 
 A print's control raises its revenues by a tenth (the rates re-derived, as the builder checks them), and another replaces its sentence on
 orders; full-year actuals and each vintage's last year raise EPS $0.01; each guide's EPS moves $0.10 and its revenue $1B; the dividend
@@ -99,7 +100,9 @@ for i, g in enumerate(facts0["guides"]):
         cs.append((f"FY{g['fy']} adjusted-only range of {g['published']} ({g['doc']}), +$0.10", g["published"],
                    lambda f, i=i: f["guides"][i].update(adj_only=[x + 0.10 for x in f["guides"][i]["adj_only"]])))
 for i, x in enumerate(facts0["company_names"]):
-    cs += [(f"the name from {x['effective']}", x["effective"], lambda f, i=i: f["company_names"][i].update(company="CONTROL"))] if inside(x) else []
+    # with the vintages that carry the name, which the builder checks against the record
+    cs += [(f"the name from {x['effective']}", x["effective"], lambda f, i=i, c=x["company"]: (f["company_names"][i].update(company="CONTROL"),
+                                                                                               [v.update(company="CONTROL") for v in f["history_vintages"] if v["company"] == c]))] if inside(x) else []
 for i, x in enumerate(facts0["listings"]):
     cs += [(f"the symbol from {x['effective']}", x["effective"], lambda f, i=i: f["listings"][i].update(symbol="CONTROL"))] if inside(x) else []
 if any(inside(x) for x in facts0["distributions"]):
@@ -108,6 +111,7 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
 
+print(len(cs), "controls in all, the name's at", [i for i, c in enumerate(cs) if c[0].startswith("the name")], flush=True)
 cs = cs[int(a.part.split("/")[0])::int(a.part.split("/")[1])]
 
 
