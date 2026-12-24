@@ -5753,6 +5753,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   and vintage at once; quarters are differences of the cumulative reports. EBIT and sector forecasts are text; only 2007 has a group sales figure. DURABLE; signals: Defence and Automotive EBIT, sales, EBIT margin, Defence backlog.
   CHEAP on 102, FAIR on 3, BUY on all. The weak point: from 2009-05-12 the 2008 EPS stands while the company forecasts an EBIT near zero; scaled with that forecast, all 34 dates turn RICH.
   The Annual Report 2009 restates 2008 to 4.09 and brings a loss for 2009 (-1.60): the next range decides both by the loss-year rules.
+  2010-2013: 209 dates, none refused (`gen_rhm_2010.py`, README "RHM 2010-2013"). 2009 (-1.60, a loss; only an operating EBIT without its one-offs) is excluded and stays a gap; 2008's restated 4.09 stands through
+  2010, then 4.23, 5.55, 5.00. Every report from March 2010 on gives group sales, which is BASE; EBIT outlooks stay text. The releases of preliminary figures each February are not in the models: no permitted source.
+  CHEAP on 202, RICH on 5, FAIR on 2; BUY on 193, ACCUMULATE on 16. Weak points: 2009 kept at our own 1.77 would turn 72 classes, 2013's EPS scaled with the lowered EBIT outlook 42.
+  Next: the Annual Report 2013 (2014-03-19; take 2012 as it restates it), the ten-year cut (built in), readings for ECOMMERCE, STREAMING and ENERGY_TRANSITION.
 <!-- RHM notes end -->
 <!-- ORLY notes start -->
   ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2009-12-31, 105 dates,

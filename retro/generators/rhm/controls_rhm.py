@@ -105,6 +105,10 @@ PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
 cs = cs[PART[0]::PART[1]]
 try:
     base = build_all(facts0)
+    # no control alters a price: the base build has checked the price basis of every date and read the chart, so the rebuilds skip both
+    B.check_price_basis = lambda *a_: None
+    chart = B.retro_tool.chart(B.SYMBOL)
+    B.retro_tool.chart = lambda symbol: chart if symbol == B.SYMBOL else sys.exit(symbol)
     bad = live = 0
     for name, pub, fn in cs:
         f = copy.deepcopy(facts0)

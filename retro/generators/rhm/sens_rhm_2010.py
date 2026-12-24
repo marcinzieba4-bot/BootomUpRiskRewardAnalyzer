@@ -36,6 +36,8 @@ def variant_module(*pairs):
 def classify_all(facts, engine, mod=B):
     out = os.path.join(OUT, "m")
     res = {}
+    if facts is not facts0 or engine is not engine0 or mod is not B:
+        mod.check_price_basis = lambda *a_: None
     for d in dates:
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
@@ -57,6 +59,8 @@ def show(name, a, b):
 
 
 base = classify_all(facts0, engine0)
+_chart = {k: T.chart(k) for k in ("RHM.DE",)}             # no variant alters a price: the base build has checked the basis, the rebuilds skip it
+T.chart = B.retro_tool.chart = lambda symbol: _chart[symbol]
 if PART[0] == 0:
     cnt = {}
     for d in dates:
