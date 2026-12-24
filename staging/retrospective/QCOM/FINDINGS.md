@@ -9,6 +9,9 @@ middle value. The tables come from `python3 retro/generators/qcom/findings_table
 The 209 dates from 2010-01-08 to 2013-12-31 were added and scored on 2026-12-24 in the same way, after their build and validation, and their README part, sensitivities and firewall result (1d9a476ce1),
 were committed and pushed (tables: `findings_tables.py 2010,2011,2012,2013`). The sections on 2008 and 2009 are unchanged.
 
+The 208 dates from 2014-01-10 to 2017-12-29 were added and scored on 2026-12-24 in the same way, after their build and validation, and their README part, sensitivities and firewall result (614c0c525a),
+were committed and pushed (tables: `findings_tables.py 2014,2015,2016,2017`). The earlier sections are unchanged.
+
 ## 2008 (53 dates)
 
 | Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
@@ -166,3 +169,111 @@ were committed and pushed (tables: `findings_tables.py 2010,2011,2012,2013`). Th
   2002-2005 in the window and EPS growth measured from FY2002.
 - Hypotheses only, to test on other tickers and periods and never to fold into QCOM's method or fact sheet: (1) after a stock's multiple has stayed below its ten-year median for three years, CHEAP against that median is
   weak evidence; (2) below-floor entries are good evidence only while the yearly lows are not falling; (3) BASE from one quarter's guide overstates two-year growth when it is above the EPS CAGR.
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2014-01-10 to 2014-12-26) | 51 | -25.9% | -37.0% to +4.4% | 0 | 0 | -27.4% | 0 |
+| FY14E $4.35 (2014-01-10 to 2014-01-24) | 3 | -33.2% | -34.0% to -30.4% | 0 | 0 | -17.3% | 0 |
+| FY14E $4.43 (2014-01-31 to 2014-04-17) | 12 | -30.0% | -37.0% to -25.5% | 0 | 0 | -21.9% | 0 |
+| FY14E $4.47 (2014-04-25 to 2014-07-18) | 13 | -27.9% | -31.1% to -25.6% | 0 | 0 | -32.0% | 0 |
+| FY14E $4.645 (2014-07-25 to 2014-10-31) | 15 | -11.4% | -15.3% to -0.2% | 0 | 0 | -28.8% | 0 |
+| FY15E $4.48 (2014-11-07 to 2014-12-26) | 8 | -1.6% | -6.4% to +4.4% | 0 | 0 | -22.3% | 0 |
+| latest print Q4 FY13 (2014-01-10 to 2014-01-24) | 3 | -33.2% | -34.0% to -30.4% | 0 | 0 | -17.3% | 0 |
+| latest print Q1 FY14 (2014-01-31 to 2014-04-17) | 12 | -30.0% | -37.0% to -25.5% | 0 | 0 | -21.9% | 0 |
+| latest print Q2 FY14 (2014-04-25 to 2014-07-18) | 13 | -27.9% | -31.1% to -25.6% | 0 | 0 | -32.0% | 0 |
+| latest print Q3 FY14 (2014-07-25 to 2014-10-31) | 15 | -11.4% | -15.3% to -0.2% | 0 | 0 | -28.8% | 0 |
+| latest print Q4 FY14 (2014-11-07 to 2014-12-26) | 8 | -1.6% | -6.4% to +4.4% | 0 | 0 | -22.3% | 0 |
+
+- **CHEAP failed on all 51 dates,** as in 2013. The two-year return ran from +4.4% down to -37.0%, always 4.7pp or more behind SPY, and over three years no date did better than +2.3%.
+- **The floor failed again:** 27 dates were below it, none held. The guide was calm (BASE +3.6% to +9.2% a year); the fall came from fiscal 2015's cut ranges, the NDRC charge and a lower multiple.
+- The EPP gap ranked the year's returns best (-0.74), then the adjusted gap (+0.60) and the entry price (-0.56); Ratio B not at all (-0.04).
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2015-01-02 to 2015-02-06) | 6 | -6.9% | -18.5% to -0.7% | 0 | 0 | -18.5% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2015-02-13 to 2015-12-31) | 21 | -6.0% | -17.0% to +36.7% | 2 | 2 | -4.1% | 2 |
+| class FAIR, legacy tier WATCHLIST (2015-04-24 to 2015-12-04) | 14 | -7.7% | -16.7% to +31.6% | 0 | 1 | -10.0% | 2 |
+| class RICH, legacy tier WATCHLIST (2015-07-24 to 2015-10-30) | 7 | -6.8% | -11.5% to -0.9% | 0 | 0 | -3.5% | 7 |
+| class CHEAP, legacy tier ACCUMULATE (2015-11-20 to 2015-12-24) | 5 | +46.4% | +39.3% to +48.1% | 5 | 5 | +17.6% | 5 |
+| FY15E $4.48 (2015-01-02 to 2015-01-23) | 4 | -6.5% | -18.5% to -0.7% | 0 | 0 | -19.1% | 0 |
+| FY15E $4.19 (2015-01-30 to 2015-02-06) | 2 | -7.9% | -14.4% to -7.9% | 0 | 0 | -6.2% | 0 |
+| FY15E $3.66 (2015-02-13 to 2015-04-17) | 10 | -12.4% | -17.0% to -8.9% | 0 | 0 | -13.5% | 0 |
+| FY15E $3.48 (2015-04-24 to 2015-07-17) | 13 | -8.1% | -16.7% to -4.7% | 0 | 0 | -11.7% | 0 |
+| FY15E $3.175 (2015-07-24 to 2015-10-30) | 15 | -1.6% | -11.5% to +4.9% | 0 | 0 | +0.7% | 7 |
+| FY16E $3.22 (2015-11-06 to 2015-12-31) | 9 | +39.3% | +24.9% to +48.1% | 7 | 8 | +14.8% | 9 |
+| latest print Q4 FY14 (2015-01-02 to 2015-01-23) | 4 | -6.5% | -18.5% to -0.7% | 0 | 0 | -19.1% | 0 |
+| latest print Q1 FY15 (2015-01-30 to 2015-04-17) | 12 | -12.4% | -17.0% to -7.9% | 0 | 0 | -13.5% | 0 |
+| latest print Q2 FY15 (2015-04-24 to 2015-07-17) | 13 | -8.1% | -16.7% to -4.7% | 0 | 0 | -11.7% | 0 |
+| latest print Q3 FY15 (2015-07-24 to 2015-10-30) | 15 | -1.6% | -11.5% to +4.9% | 0 | 0 | +0.7% | 7 |
+| latest print Q4 FY15 (2015-11-06 to 2015-12-31) | 9 | +39.3% | +24.9% to +48.1% | 7 | 8 | +14.8% | 9 |
+
+- **RICH held on all 7 dates, FAIR on 4 of 35, CHEAP on 5 of 11.** The six CHEAP dates before the NDRC release failed (-18.5% to -0.7%); the five of November and December, at $47-50, all cleared the hurdle.
+- **The NDRC charge in the EPS ranges helped the labels here:** on the 38 dates from 2015-02-13 to 2015-10-30 no date cleared the hurdle or beat SPY, so the 30 CHEAP labels that the ranges without the charge would
+  give would all have failed. One stretch, not evidence for the encoding.
+- **The entry price ranked the year** (-0.85), Ratio B and the adjusted gap did not (-0.22 and -0.09).
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier ACCUMULATE (2016-01-08 to 2016-01-29) | 4 | +53.8% | +51.8% to +58.0% | 4 | 2 | +24.1% | 4 |
+| class CHEAP, legacy tier BUY (2016-02-05 to 2016-02-12) | 2 | +57.0% | +50.0% to +57.0% | 2 | 2 | +30.5% | 2 |
+| class FAIR, legacy tier ACCUMULATE (2016-02-19 to 2016-04-29) | 5 | +14.2% | +9.9% to +39.9% | 1 | 0 | +15.1% | 2 |
+| class FAIR, legacy tier WATCHLIST (2016-02-26 to 2016-12-30) | 18 | +16.2% | -5.7% to +38.1% | 1 | 0 | +10.4% | 5 |
+| class RICH, legacy tier AVOID (2016-07-22 to 2016-12-09) | 17 | +11.8% | -12.4% to +26.5% | 0 | 0 | -5.5% | 17 |
+| class FAIR, legacy tier AVOID (2016-11-04 to 2016-12-23) | 6 | -6.3% | -11.0% to +1.8% | 0 | 0 | -6.3% | 0 |
+| FY16E $3.22 (2016-01-08 to 2016-10-28) | 43 | +15.0% | -2.0% to +58.0% | 8 | 4 | +8.6% | 28 |
+| FY17E $3.81 (2016-11-04 to 2016-12-30) | 9 | -8.3% | -12.4% to +1.8% | 0 | 0 | -7.0% | 2 |
+| latest print Q4 FY15 (2016-01-08 to 2016-01-22) | 3 | +52.1% | +51.8% to +53.8% | 3 | 1 | +24.0% | 3 |
+| latest print Q1 FY16 (2016-01-29 to 2016-04-15) | 12 | +31.3% | +13.8% to +58.0% | 5 | 3 | +14.6% | 10 |
+| latest print Q2 FY16 (2016-04-22 to 2016-07-15) | 13 | +14.9% | +6.1% to +20.9% | 0 | 0 | +8.6% | 0 |
+| latest print Q3 FY16 (2016-07-22 to 2016-10-28) | 15 | +12.3% | -2.0% to +26.5% | 0 | 0 | -5.5% | 15 |
+| latest print Q4 FY16 (2016-11-04 to 2016-12-30) | 9 | -8.3% | -12.4% to +1.8% | 0 | 0 | -7.0% | 2 |
+
+- **The six CHEAP dates of January and February, at $44-48, all held** (median +53.8%), and all were below the floor. **RICH held on all 17 dates** (July to December, -12.4% to +26.5%).
+- **FAIR held on 7 of 29.** Its misses are returns too low for a fair price (a median of +14.8% against a hurdle of +32.2%).
+- Entry price -0.77, Ratio B -0.60. Only 4 dates beat SPY over two years.
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier AVOID (2017-01-06 to 2017-01-13) | 2 | -6.5% | -7.0% to -6.5% | 0 | 0 | -6.4% | 0 |
+| class FAIR, legacy tier WATCHLIST (2017-01-20 to 2017-06-02) | 4 | +22.4% | -4.7% to +49.6% | 1 | 3 | +7.7% | 2 |
+| class CHEAP, legacy tier ACCUMULATE (2017-01-27 to 2017-10-27) | 29 | +50.5% | +0.3% to +71.2% | 21 | 21 | +19.8% | 21 |
+| class CHEAP, legacy tier WATCHLIST (2017-02-24 to 2017-07-14) | 8 | +28.8% | -0.6% to +40.3% | 2 | 4 | +9.9% | 4 |
+| class RICH, legacy tier AVOID (2017-11-03 to 2017-12-29) | 9 | +43.2% | +30.2% to +53.2% | 8 | 9 | +8.4% | 0 |
+| FY17E $3.81 (2017-01-06 to 2017-10-27) | 43 | +44.4% | -7.0% to +71.2% | 24 | 28 | +12.1% | 27 |
+| FY18E $1.65 (2017-11-03 to 2017-12-29) | 9 | +43.2% | +30.2% to +53.2% | 8 | 9 | +8.4% | 0 |
+| latest print Q4 FY16 (2017-01-06 to 2017-01-20) | 3 | -6.5% | -7.0% to -4.7% | 0 | 0 | -6.4% | 0 |
+| latest print Q1 FY17 (2017-01-27 to 2017-04-13) | 12 | +3.4% | -0.6% to +16.9% | 0 | 0 | +5.2% | 0 |
+| latest print Q2 FY17 (2017-04-21 to 2017-07-14) | 13 | +46.5% | +21.2% to +71.2% | 9 | 13 | +11.0% | 12 |
+| latest print Q3 FY17 (2017-07-21 to 2017-10-27) | 15 | +55.8% | +44.4% to +67.4% | 15 | 15 | +25.6% | 15 |
+| latest print Q4 FY17 (2017-11-03 to 2017-12-29) | 9 | +43.2% | +30.2% to +53.2% | 8 | 9 | +8.4% | 0 |
+
+- **CHEAP held on 25 of 37 dates:** none of the 12 on the Q1 FY17 print (-0.6% to +16.9%, windows that end in early 2019), all 25 from 2017-04-21 on (+28.8% to +71.2%, windows that end after April 2019).
+- **The RICH calls on FY2017's $1.65 failed on all 9 dates:** +30.2% to +53.2% over two years, all ahead of SPY, and +114.9% to +158.8% over three. An EPS cut by fines and an award made the multiple look high.
+- **The stale $3.81 did no harm:** the 25 dates that the last four quarters' EPS would call RICH and the 12 it would call FAIR are the 37 CHEAP dates; 25 of those held.
+
+## Across 2008-2017
+
+| | Dates | Call held | Cleared 15%/yr hurdle | Beat SPY | A CHEAP label on every date |
+|---|---|---|---|---|---|
+| 2008-2009 | 105 | 69 | 35 | 46 | 69 |
+| 2010-2013 | 209 | 97 | 81 | 63 | 99 |
+| 2014-2017 | 208 | 73 | 47 | 49 | 53 |
+| all | 522 | 239 | 163 | 158 | 221 |
+
+- **2014-2017 is the first range in which the class adds something:** 73 held against 53 for CHEAP on every date. The gain is RICH (24 of 33 held); CHEAP held on 36 of 105 and FAIR on 13 of 70.
+- **But the classes do not rank the returns:** the median two-year return is -0.8% for CHEAP, +0.2% for FAIR and +12.3% for RICH in this range.
+- **The entry price ranked them** (-0.84 across the range, -0.56 to -0.85 within each year), which partly restates a price that ends each window at a similar level. Ratio B changes sign (+0.36 across the range).
+- **"Below the EPP floor":** 36 of 73 such dates held; 0 of 27 in 2014, 36 of 46 after it. From 2013 to early February 2015, 54 such dates in a row failed.
+- **The eight variants:** 34 of 83 dates with one class among them held, 28 of 68 with two, 11 of 57 with three. Full agreement added nothing over two classes; three classes went with the weakest calls.
+- **Where the price landed after two years:** nearest BASE on 130 dates, BEAR 43, BULL 34, XBULL 1.
+- **The close calls of this range did not decide it:** FY2017 kept or left out moves one class, the unfiled April 2017 update none.
+- Hypotheses only, to test on other tickers and periods and never to fold into QCOM's method or fact sheet: (1) RICH on an EPS that holds large fines is weak evidence when most of the year's fall is those fines;
+  (2) a class that rests on a last-full-year EPS is as good as that EPS, whichever way it errs; (3) the two-year windows of 2017 split on one date in April 2019, so many dates share one event: count them as few cases.
