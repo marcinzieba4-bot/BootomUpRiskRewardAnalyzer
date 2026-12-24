@@ -12,25 +12,27 @@ semiconductor signals and Lam's own rule-T thresholds (retro/templates/lrcx_engi
 The method r2 inputs (decided before any LRCX model was built; retro/README.md, "LRCX"):
   - EPS: GAAP diluted EPS, each year from the latest 10-K public on the date. Lam publishes figures without one-off items ('ongoing') for single
     quarters only, never for a full year. FY2003, a loss, is excluded and takes the years before it, so the history starts with FY2004 and the P/E
-    window on 2003-06-30 (the PFE 2003 and MU FY2003 rule). FY2009, a loss, leaves only itself (the XOM FY2020 rule),
+    window on 2003-06-30 (the PFE 2003 and MU FY2003 rule). FY2009, a loss, leaves only itself (the XOM FY2020 rule). FY2010-FY2013 are GAAP too: each passes the one-off test (FY2013 nearly fails it: 51%),
   - the FY2007 10-K came out nine months late, on 2008-04-01 by the acceptance rule, with FY2003-FY2006 restated for past stock option grants. The
     releases before it give no net income, so no Q4 release extends the history: until that day the FY2006 10-K's figures stand, FY2007 stays the
     current year and FY2006's EPS its EPS (the rollover rule: no EPS exists for the new year). The 8-K that withdraws the FY1997-FY2005
     statements is text (the PPG 2018 rule: it gives no figure, so the figures as filed stand),
   - current-FY EPS: no filing guides a full year, so the last full year in the history stands,
   - forward revenue growth: the next quarter's revenue where a filing guides it as a dollar range (the 8-K of 2008-12-19), against the year-ago
-    quarter (the NVDA level rule); else the latest quarter's revenue growth (the UNP rule). A guide of shipments and gross margin is words, display only,
+    quarter (the NVDA level rule), and the releases' outlooks from July 2013; else the latest quarter's revenue growth (the UNP rule). A guide of shipments and gross margin is words, display only,
   - guided margin step: none; the margin signals take the latest quarter's change, on the company's 'ongoing' basis where its releases give one,
-    for both quarters compared (the ACN and HAL rule). Research and selling costs and inventories are as reported,
+    for both quarters compared (the ACN and HAL rule). From the June 2012 quarter the company's figures also leave out the amortization of acquired
+    intangible assets, so both quarters are under U.S. GAAP ('margin_basis', the AVGO rule on figures without amortization). Research and selling costs and inventories are as reported,
   - a figure the release leaves out (inventories in the two selected-results releases) is None and scores BASE (the engine's 'n/r').
 The kind is CYCLICAL on the 10-Ks' own 'the cyclical nature of our business'. OFFSHORE is scoped to IT services; a later theme needs its reading on
-the 10-K then current ('theme_reads'). Any event, change of name, dividend or split in the window is refused until its encoding is decided.
+the 10-K then current ('theme_reads'; CLOUD from 2012-10-30). Any event, change of name, dividend or split in the window is refused until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a release in a release's week. Every
 release came after the close and is dated the next trading day; on a Friday (2008-01-25) it meets that day's close.
 
 Usage
   python3 retro/build_lrcx.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+  python3 retro/build_lrcx.py --weekly 2010-01-01 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_lrcx.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/LRCX/20*/ --no-index
 """
@@ -58,12 +60,12 @@ ENGINE_THRESHOLDS = {"revenue": (-81, -38, 4, 90), "gross_margin": (-3300, -1570
 RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (1, True), "inventory_gap": (1, True),
                "op_margin": (10, False)}           # (rounding unit, lower is better)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "level_k", "prior_label", "prior_sales_k", "prior_source",
-              "yoy_pct", "quote", "display", "words"}
+              "yoy_pct", "quote", "quote_unit", "display", "words", "words_on", "words_short"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "period_end", "raw", "extra_sources", "sales_b", "sales_pct",
               "seq_pct", "gross_margin", "gross_margin_bp", "op_margin", "op_margin_bp", "opex_pct", "opex_gap_pp", "inventory_b", "inventory_pct",
               "inventory_gap_pp", "inventory_note", "eps_q", "eps_gaap", "eps_q_prior", "eps_gaap_prior", "eps_note", "margin_note", "sales_note",
               "diluted_shares_m", "shares_note", "cash_text", "debt_note", "activity_note", "next_print", "cash_return_text", "note", "outlook",
-              "selected_only", "fy_actual"}
+              "selected_only", "fy_actual", "margin_basis"}
 NOTE_KEYS = {"published", "source", "topic", "text"}
 
 
@@ -140,6 +142,12 @@ def check_print(p):
         a = p["fy_actual"]
         assert p["q"] == 4 and a["fy"] == p["fy"] and (a["eps_normalized"] is None) == ("excluded_note" in a), (p["quarter"], "fy_actual")
         assert a["eps_normalized"] is None or a["eps_normalized"] > 0, (p["quarter"], "a loss is excluded, with its reason")
+
+
+MARGIN_COMMENT = """# margins are the company's own without the items it lists, where the release gives them, against the same for the year-ago quarter
+"""
+MARGIN_COMMENT_GAAP = """# margins are those under U.S. GAAP, against the same for the year-ago quarter: the company's own leave out amortization that recurs
+"""
 
 
 def check_guide(g):
@@ -240,7 +248,7 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd = list(g["yoy_pct"])
         lvl = f"${g['level_k'][0] / 1000:,.1f}M-${g['level_k'][1] / 1000:,.1f}M"
         fwd_label, fwd_short, fwd_period = f"{next_q} revenue guide ({g['doc']})", f"{next_q} guide YoY", next_q
-        guide_text = (f"{next_q} outlook ({g['doc']}): '{g['quote']}' (in thousands) against {g['prior_label']}'s ${g['prior_sales_k'] / 1000:,.1f}M: "
+        guide_text = (f"{next_q} outlook ({g['doc']}): '{g['quote']}'{g.get('quote_unit', ' (in thousands)')} against {g['prior_label']}'s ${g['prior_sales_k'] / 1000:,.1f}M: "
                       f"{_range(fwd)} YoY; display only: {g['display']}; no fiscal-year revenue, EPS or margin guide")
         cat3 = f"(3) The {next_q} guide — revenue {lvl} ({_range(fwd)} YoY), one quarter only"
         guide_ids = [g["source"], g["prior_source"]]
@@ -249,14 +257,14 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_label = f"{latest['quarter']} revenue growth (no {next_q} revenue guide)"
         fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
         guide_text = (f"{next_q}: no revenue guide in numbers in any filing (an outlook given on a call alone is not a filing)"
-                      + (f"; on shipments and gross margin, display only ({w['doc']}): '{w['words']}'" if w else "")
+                      + (f"; on {w.get('words_on', 'shipments and gross margin')}, display only ({w['doc']}): '{w['words']}'" if w else "")
                       + "; the latest quarter's revenue growth stands in (the UNP rule); no fiscal-year revenue, EPS or margin guide")
-        cat3 = f"(3) A {next_q} revenue guide — none in any filing" + (f"; the {w['doc']} on shipments: '{w['words'].split(';')[0]}'" if w else "")
+        cat3 = f"(3) A {next_q} revenue guide — none in any filing" + (f"; the {w['doc']} on {w.get('words_short', 'shipments')}: '{w['words'].split(';')[0]}'" if w else "")
         guide_ids = [w["source"]] if w else []
 
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
     notes = [n for n in facts["notes"] if h["published"] < n["published"] <= as_of]      # a note stands until the next 10-K
-    assert all(set(n) <= NOTE_KEYS and n["topic"] in ("history", "buyback") for n in notes), (as_of, "a note with no encoding yet")
+    assert all(set(n) <= NOTE_KEYS and n["topic"] in ("history", "buyback", "action") for n in notes), (as_of, "a note with no encoding yet")
     history_note = "; ".join(n["text"] for n in notes if n["topic"] == "history")
     history_note = f"On the history: {history_note}" if history_note else ""
     cash_return = (latest["cash_return_text"] or h["cash_return_text"]) + "".join(f"; {n['text']}" for n in notes if n["topic"] == "buyback")
@@ -332,6 +340,7 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h["eps_first_excluded"].items()))
     rev_text = "; ".join([f"Revenue: {latest['sales_note']}", latest["margin_note"], latest["inventory_note"], latest["eps_note"], latest["activity_note"]]
+                         + [f"company action: {n['text']}" for n in notes if n["topic"] == "action"]
                          + [latest[k] if k == "note" else f"the release: '{latest[k]}'" for k in ("note", "outlook") if latest[k]])
     R = repr
     head = f'''#!/usr/bin/env python3
@@ -424,6 +433,9 @@ KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
+    if latest.get("margin_basis") == "gaap":       # the engine's comment on the quarter's margins, on the print's own basis
+        assert engine.count(MARGIN_COMMENT) == 1, "the engine's comment on the quarter's margins moved"
+        engine = engine.replace(MARGIN_COMMENT, MARGIN_COMMENT_GAAP)
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
