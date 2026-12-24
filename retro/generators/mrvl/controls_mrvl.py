@@ -7,9 +7,10 @@ range, and require that no model dated before the fact's publication changes; re
 A print's control raises its revenue by a tenth (the rates re-derived, as the builder checks them), its text control changes the sentence on sales;
 full-year actuals raise EPS $0.10 (an excluded year comes back at $0.50); each vintage's last EPS and revenue are raised; the revision of a print
 changes a sentence; a guide's range or words are changed, a split's ratio in words, a dividend's rate, and a vintage's reading of a theme and words
-on a lawsuit. Four processes: under a minute for two years, about a minute and a half for four.
+on a lawsuit (company actions), a new company name. Four processes: under a minute for two years, about a minute and a half for four.
     2010-2013: --start 2009-10-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31
     2014-2017: --start 2013-10-01 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31
+    2018-2021: --start 2017-10-01 --end 2021-12-31 --from 2018-01-01 --to 2021-12-31
 """
 import argparse
 import contextlib
@@ -105,6 +106,7 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenue +10%", bu
          "dividend": ("dividends", lambda x: f"dividend of {x['published']}, rate +$0.01", lambda x: x.update(quarterly=round(x["quarterly"] + 0.01, 4))),
          "reads": ("history_vintages", lambda x: f"{x['fy_label']} vintage, its reading of CLOUD", lambda x: x["theme_reads"].update(CLOUD="CTRL")),
          "lawsuit": ("history_vintages", lambda x: f"{x['fy_label']} vintage, its words on the lawsuit", lambda x: x.update(action_text="CTRL")),
+         "name": ("company_names", lambda x: f"new name of {x['published']}", lambda x: x.update(name="CTRL")),
          "split": ("splits", lambda x: f"split of {x['effective']}, ratio in words", lambda x: x.update(ratio=5))}
 CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x)
       and (k != "reads" or "theme_reads" in x) and (k != "lawsuit" or "action_text" in x)]

@@ -6348,6 +6348,11 @@
     "note": "a Marvell memory architecture (MRVL 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 1058057, 19 hits): the 10-Q of June 2015, 0001193125-15-213442 accepted 2015-06-04 16:50 ET; no fact sheet, builder or template of any ticker holds it"
    },
    {
+    "term": "Avera Semiconductor",
+    "first_seen": "2019-05-21",
+    "note": "a chip business Marvell bought in 2019 (MRVL 2018-2021); earliest hit of EDGAR full-text search over all filers (33 hits to 2021): the 8-K 0001193125-19-151755 accepted 2019-05-20 16:11 ET; no fact sheet, generator, builder or template of another ticker holds it"
+   },
+   {
     "term": "HEETS Creations",
     "first_seen": "2020-04-21",
     "approx": true,

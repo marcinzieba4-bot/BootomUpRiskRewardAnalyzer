@@ -174,7 +174,7 @@ def debt_words(s):
             v = k(s, lab, 2, after=BSH)[0]
             out += [f"{words} {mil(v)}"] if v else []
     assert len(re.findall(r"(?:debt|[Nn]otes payable|[Tt]erm loan|borrowings)[^|]{0,20}\| \d", body)) == len(out), (s, "a debt line without words")
-    return " and ".join(out) if len(out) < 3 else ", ".join(out[:-1]) + " and " + out[-1] if out else "no debt on the balance sheet"
+    return ", ".join(out[:-1]) + " and " * (len(out) > 1) + out[-1] if out else "no debt on the balance sheet"
 
 
 def add_print(q, s, quote, n=3, note=None):
@@ -208,7 +208,7 @@ def add_print(q, s, quote, n=3, note=None):
         p["eps_note"] = p["eps_note"].replace("under U.S. GAAP", f"{CONT} under U.S. GAAP")
     act = f"restructuring related charges {mil(me['restr'])} on a line of their own" if me["restr"] > 0 else f"a restructuring related gain of {mil(-me['restr'])} on a line of its own"
     if me["legal"]:
-        act = f"a legal settlement {mil(me['legal'])} and " + act
+        act = f"a legal settlement {mil(me['legal'])} and " + act.replace("on a line of their own", "on lines of their own").replace("on a line of its own", "on lines of their own")
     p.update(diluted_shares_m=round(me["sh"] / 1000, 3), cash_text=f"cash{', cash equivalents and short-term investments' if sti else ' and cash equivalents'} {mil(cash)}", debt_note=debt_words(s),
              activity_note=act, next_print=NEXT[qn].format(f"{(y + (qn == 4)) % 100:02d}"), note="; ".join(notes) or None, outlook=need(s, quote))
     PR.append(p)
@@ -299,8 +299,8 @@ assert IS[2019]["ni"] < 0 and IS[2021]["ni"] + IS[2021]["restr"] + IS[2021]["leg
 W = {2016: lambda doc: f"a loss: $(1.45) a diluted share {CONT} as recast ({doc}), after $751.4M of charges for litigation; {NOFIG}, so no P/E; excluded, a gap",
      2017: lambda doc: f"distorted by one-off charges: $0.14 a diluted share {CONT} as recast ({doc}), $74.8M, after $96.8M of restructuring and other related charges and $68.0M of tax expense on them: the listed items exceed the year's income "
                        f"(the AAPL FY2002 test), and {NOFIG}, so the year is excluded, a gap",
-     2019: lambda doc: f"a loss: $(0.30) a diluted share as reported ({doc}), after $76.8M of restructuring related charges and a tax provision of $174.4M; {NOFIG}, so no P/E (the XOM FY2020 rule); excluded as the latest year, it stays a gap after",
-     2020: lambda doc: f"distorted by one-off benefits: $2.34 a diluted share as reported ({doc}), $1,584.4M, with other income of $1,122.6M, the most of it the gain on the business sold to NXP, and an income tax benefit of $786.0M: without them the year is a loss "
+     2019: lambda doc: f"a loss: $(0.30) a diluted share as reported ({doc}), after $76.8M of restructuring related charges and a tax provision of $174.4M; {NOFIG}, so no P/E (the XOM FY2020 rule); excluded as the latest year, it leaves only itself",
+     2020: lambda doc: f"distorted by one-off benefits: $2.34 a diluted share as reported ({doc}), $1,584.4M, with other income of $1,122.6M, most of it the gain on the business sold to NXP, and an income tax benefit of $786.0M: without them the year is a loss "
                        f"(the AVGO FY2018 mirror of the AAPL FY2002 test), and {NOFIG}, so the year is excluded; as the latest year it leaves only itself (the NKE FY2018 rule)",
      2021: lambda doc: f"a loss: $(0.41) a diluted share as reported ({doc}), after $170.8M of restructuring related charges and a legal settlement of $36.0M; {NOFIG}, so no P/E (the XOM FY2020 rule); excluded as the latest year, it leaves only itself"}
 assert (IS[2020]["other"], IS[2020]["tax"], IS[2019]["tax"], IS[2019]["restr"], IS[2021]["restr"], IS[2021]["legal"]) == (1122555, -786009, 174447, 76753, 170759, 36000)
@@ -353,7 +353,7 @@ ACTION = {
     "MV115": f"{qt('MV115', 'On July 6, 2018, we completed our acquisition of Cavium')}; {qt('MV115', 'In July 2018, as part of the integration of the acquired Cavium business, we initiated a restructuring plan')} (FY2019 10-K)",
     "MV127": f"{qt('MV127', 'On September 19, 2019, we completed the acquisition of Aquantia Corp.')}; {qt('MV127', 'On November 5, 2019, we completed the acquisition of Avera Semiconductor')}; "
              f"{qt('MV127', 'On December 6, 2019, we completed the sale of our Wi-Fi Connectivity business to NXP')}; {qt('MV127', 'On December 31, 2019, we completed an intra-entity transfer of the majority of our intellectual property to a subsidiary in Singapore')} (FY2020 10-K)",
-    "MV134": f"{qt('MV134', 'we will pay Inphi')}'s stockholders {qt('MV134', '$66 per share in cash and 2.323 common shares for each Inphi share, which represented purchase consideration of approximately $10 billion as of that date')}; "
+    "MV134": f"{qt('MV134', chr(39).join(('we will pay Inphi', 's stockholders $66 per share in cash and 2.323 common shares for each Inphi share, which represented purchase consideration of approximately $10 billion as of that date')))}; "
              f"{qt('MV134', 'As a result of the transaction, we, as the parent company, will be domiciled in the United States upon closing of the transaction')} (FY2021 10-K)"}
 LINE = {"MV107": "integrated circuits for storage, networking and connectivity", **{s: "integrated circuits for networking and storage" for s in ("MV115", "MV127", "MV134")}}
 VINT = []
@@ -365,7 +365,7 @@ for s, y in FYS.items():
         KNOWN[yy] = v
     allv = {yy: KNOWN[yy] for yy in range(y - 9, y + 1)}
     out_ = [yy for yy, v in allv.items() if v[0] < 0 or yy in (2017, 2020)]
-    excluded = {str(yy): W[yy](NAME[allv[yy][3]]).replace("; excluded as the latest year, it stays a gap after", "; excluded, a gap") if yy < y else W[yy](NAME[allv[yy][3]]) for yy in out_}
+    excluded = {str(yy): W[yy](NAME[allv[yy][3]]).replace("; excluded as the latest year, it leaves only itself", "; excluded, a gap") if yy < y else W[yy](NAME[allv[yy][3]]) for yy in out_}
     excluded = {yy: t.replace("; as the latest year it leaves only itself (the NKE FY2018 rule)", ", a gap") if int(yy) < y else t for yy, t in excluded.items()}
     eps = {str(yy): v[0] for yy, v in allv.items() if yy not in out_}
     srcs = {str(yy): v[3] for yy, v in allv.items()}
