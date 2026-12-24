@@ -104028,7 +104028,7 @@ stated only as operating earnings, with charges in dollars.
 
 <!-- end of ETN -->
 
-## RTX (United Technologies Corporation, later Raytheon Technologies Corporation and RTX Corporation): the hundred-and-sixtieth ticker, in staging, 2008-2013
+## RTX (United Technologies Corporation, later Raytheon Technologies Corporation and RTX Corporation): the hundred-and-sixtieth ticker, in staging, 2008-2017
 
 In this range the company is **United Technologies Corporation, NYSE: UTX** (CIK 101829). RTX is only the series key and Yahoo's symbol for the listing: it names the folder, the
 files and the `TICKER` constant (the MRSH precedent), and no report prints it. The series has its own fact sheet (`retro/facts/RTX.json`), generator
@@ -104277,6 +104277,128 @@ cover the new fields (`carrier_name`, `shares_from`, `restates`, `revenue_note`,
 
 **For the next range (2014-2017).** Start with the Q4 2013 release (2014-01-22, 07:24 ET) and the FY2013 10-K (2014-02-06), then move `STOP`. Write its generator on top of `gen_rtx_2010.py` the way that one sits on `gen_rtx.py`. The recast years 2008-2011 carry $4.00 for 2009, the trough until the FY2018 figures. 2004
 leaves the ten years with the FY2014 figures and takes XBULL's run (2004 to 2006) with it. Check in the filings: the segment of Otis and Carrier (an 8-K of 2013-09-26 names an organization, and says both keep reporting separately), disposals and restated years, new accounting standards, and the themes live from 2015.
+
+The hindsight results are in `staging/retrospective/RTX/FINDINGS.md`: hypotheses, never inputs.
+
+### RTX 2014-2017: 209 dates, Sikorsky sold and 2011-2014 recast, the company's adjusted EPS from January 2016, a 2015 sales guide on a base with Sikorsky, four new live themes out of scope
+
+The company is still **United Technologies Corporation, NYSE: UTX**, on every date. 209 weekly dates, 2014-01-03 to 2017-12-29, none refused, on the same fact sheet, builder, engine, thresholds and method (r2). Every fact and
+model of 2008-2013 is unchanged. Built on 2026-12-24 without opening the earlier outcomes, `SERIES.md` or `FINDINGS.md`.
+
+```bash
+python3 -I retro/generators/rtx/gen_rtx_2014.py DIR       # runs gen_rtx_2010.py inside, asserts its facts unchanged, writes retro/facts/RTX.json (the docstring lists the downloads)
+python3 -I retro/tools/verbatim.py DIR/checklist.json     # 1394/1394
+python3 retro/build_rtx.py --weekly 2014-01-01 2017-12-31 # 209 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RTX/201[4-7]*/ --no-index
+python3 retro/generators/rtx/controls_rtx.py --start 2013-11-01 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31
+python3 retro/generators/rtx/sens_rtx_2014.py SCRATCH
+for c in 2014-01-01 2014-01-22 2014-02-06 2014-04-22 2014-07-22 2014-10-21 2014-11-24 2015-01-01 2015-01-27 2015-02-05 2015-04-21 2015-04-24 2015-06-15 2015-07-21 2015-08-04 2015-08-25 2015-10-20 2015-11-06 \
+         2015-12-12 2016-01-27 2016-02-11 2016-04-27 2016-04-29 2016-05-17 2016-07-26 2016-08-29 2016-10-25 2017-01-25 2017-02-09 2017-04-26 2017-07-25 2017-07-28 2017-09-05 2017-10-24 2018-01-01; do
+  python3 retro/tools/firewall.py $c RTX; done            # one at a time
+```
+
+Do not run `gen_rtx.py` or `gen_rtx_2010.py` by itself any more: each writes its own shorter sheet.
+
+**Filings read**, in scripted excerpts: the sixteen earnings releases of Q4 2013 to Q3 2017; the FY2013 to FY2016 10-Ks (exhibit 13, with the business and risk-factor sentences of the 10-K itself); the twelve 10-Qs, searched for guides
+and dividends; the 47 other 8-Ks, by a search for guided figures, and by item where they touch a guide, a sale, a purchase or a charge. Seven of those give guided figures (2014-11-24, 2015-06-15, 2015-08-25, 2015-11-06, 2016-05-17, 2016-08-29 and
+2017-09-05, the agreement to buy Rockwell Collins). **Not read:** the rest of the 10-Qs, the proxy statements, and the investor meetings (December 2014, 2015 and 2016 among them) beyond what those 8-Ks print.
+
+**Prices.** The FY2013 to FY2016 annual reports print each quarter's high and low: all 2,014 comparisons of a daily close with the printed range fall inside it, and **each of the 32 highs and lows of 2013-2016 equals Yahoo's highest or lowest close to the cent**
+(these reports print closing prices, so Yahoo's intraday lows run up to 2% below).
+
+**Dates.** Every release came before the open but one: the Q4 2014 release was accepted at 16:21 ET on 2015-01-26, so it counts from 01-27 and its week's date is 01-28.
+
+**Encodings (decided before any model of the range was built).**
+
+- **EPS is still from continuing operations, but on the company's adjusted figure for the years a filing gives it for: 2014, 2015 and 2016.** Method r2 takes a company-published figure without one-off charges where one exists. No earlier
+  release prints one for a full year (asserted). The Q4 2015 release (2016-01-27) is the first: **2015 $6.30 (reported $4.53) and 2014 $6.46 (reported $6.65)**; the Q4 2016 release adds 2016 at $6.61 (reported $6.13).
+  - The adjustment removes restructuring and named one-time items. It leaves the amortization of acquired intangibles in, so the SYK and HON objection does not apply. Restructuring does recur every year ($0.31 a share in 2015): disclosed, and tested below.
+  - 2013 and earlier stay as reported: a seam of about nothing in 2013, where the release's items net to zero.
+  - No year fails the distortion test. 2015's reported EPS is 0.72 of the figure without its items.
+- **Sikorsky.** Announced for separation on 2015-06-15, agreed to be sold on 07-19/20, in discontinued operations from the Q3 2015 release, sold on 11-06.
+  - From 2015-06-19 to 07-17 the EPS guide is $6.55-6.85, the range **with** Sikorsky, as the accounts then were. The same 8-K's $6.35-6.55 without it is "pro forma" and not used.
+  - From 07-22 the guide is the release's own for continuing operations: $6.15-6.30 on sales of $57-58B. It also gives $6.45-6.60 with Sikorsky, tested below.
+  - **No filing prints 2014 without Sikorsky before 2016-01-27, so for 27 dates $57-58B is read on 2014's $65.1B with it: -12.4% to -10.9%.** This is the LOW 2011, PFE and LLY rule. BASE reads a sale as a decline, and the setting is an artefact of the basis. On a base computed
+    without Sikorsky ($57.649B) 3 classes move.
+  - The Q4 2015 release restates 2014 until the 10-K (`restates`). The FY2015 10-K recasts 2011-2014 ($4.70, $4.78, $5.75 and $6.65 as reported). 2008-2010 keep Sikorsky.
+- **Current-year EPS and sales** (years from 2016: the adjusted range, the only one given):
+
+  | Year | EPS guide | Sales guide |
+  |---|---|---|
+  | 2014 | $6.55-6.85 (2014-01-22), $6.65-6.85 (04-22), $6.75-6.85 (07-22) | $64B, $65B (10-21) |
+  | 2015 | $6.85-7.05 (2015-01-27), $6.55-6.85 (06-15), $6.15-6.30 (07-21) | $65-66B, $57-58B (07-21) |
+  | 2016 | $6.30-6.60 (2016-01-27), $6.45-6.60 (07-26), $6.55-6.60 (10-25) | $56-58B, $57-58B (07-26) |
+  | 2017 | $6.30-6.60 (2017-01-25), $6.45-6.60 (07-25), $6.58-6.63 (10-24) | $57.5-59B, $58.5-59.5B (07-25), $59-59.5B (10-24) |
+
+  - The Q4 2014 release names $7.00-7.20 as its earlier 2015 range. No filing before it gives that, so it is not used. The 10-Ks' organic ranges leave out currency and purchases, so the dollar figures stand.
+- **The trough and the best run.** 2009's -15.6% sets BEAR on every date. 2004 leaves with the Q4 2014 release and takes XBULL's 18.5% with it (17.0%, then 15.4% and 16.3%). BULL falls from 10% to 5% as slower years come in.
+- **Signals** keep their weights, thresholds and reported basis. Q4 2015 holds $1.6B of charges: segment margin 5.91%, down 1,015 bp, and up 872 bp a year later against it. The company's adjusted margins would move 1 class.
+  The first signal is UTC Climate, Controls & Security, reported as a segment of its own in every filing; so is Otis, through the organization of 2013-2015 that joined them.
+- **Dividends,** each from the first filing that states it: $0.64 a quarter (2015-04-24), $0.66 (2016-04-29), $0.70 (2017-07-28).
+- **The tax law of December 2017 touches no fact of the range:** the company filed no 8-K that month, and its Q4 2017 release came on 2018-01-24, where `STOP` now stands.
+- **Kind CYCLICAL, risk 2:** all four 10-Ks repeat "which are cyclical in nature". **Five live themes, none in scope,** each read on the 10-K in force (`cloud_reading`, `theme_readings`): no 10-K names e-commerce or streaming (asserted); cloud appears once, in the FY2016 10-K,
+  as a place of cyber attacks; on ENERGY_TRANSITION (2015-12-12), scoped to oil, gas and coal reserves and refining, the company holds none, and the 10-K's sentence on climate rules is quoted.
+- **Anachronisms:** no new term. The eight later names on the list stay absent.
+
+**Results: RICH 207, FAIR 1 (2014-10-22), CHEAP 1 (2015-09-25).** AVOID on 135 dates, WATCHLIST on 54, ACCUMULATE on 13, BUY on 7.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median | Against the EPP floor | BASE | Class |
+|---|---|---|---|---|---|---|---|---|
+| 2014-01-03 to 01-17 (3) | Q3 2013 | $6.125 | $113-114 | 18.4-18.6x (98-99) | 15.8x | +42% to +43% | +10.4% | RICH |
+| 2014-01-23 to 04-17 (13) | Q4 2013 | $6.70 | $111-119 | 16.5-17.7x (68-93) | 15.8x | +27% to +36% | +3.3% | RICH |
+| 2014-04-23 to 07-18 (13) | Q1 2014 | $6.75 | $114-120 | 16.8-17.7x (72-93) | 15.8x | +29% to +36% | +3.3% | RICH |
+| 2014-07-23 to 10-17 (13) | Q2 2014 | $6.80 | $100-110 | 14.7-16.1x (25-57) | 15.7-15.8x | +13% to +24% | +3.3% | RICH |
+| 2014-10-22 to 2015-01-23 (14) | Q3 2014 | $6.80 | $101-120 | 14.9-17.6x (29-95) | 15.7x | +14% to +36% | +4.9% | RICH 13, FAIR 1 |
+| 2015-01-28 to 06-12 (20) | Q4 2014, Q1 2015 | $6.95 | $115-124 | 16.6-17.9x (69-97) | 15.7x | +27% to +37% | +1.8% | RICH |
+| 2015-06-19 to 07-17 (5) | Q1 2015 | $6.70 | $110-115 | 16.4-17.1x (64-81) | 15.7x | +26% to +32% | +1.8% | RICH |
+| 2015-07-22 to 10-16 (13) | Q2 2015 | $6.225 | $87-102 | 14.0-16.3x (17-63) | 15.7x | +8% to +25% | -10.5% | RICH 12, CHEAP 1 |
+| 2015-10-21 to 2016-01-22 (14) | Q3 2015 | $6.225 | $86-101 | 13.8-16.2x (13-63) | 15.6-15.7x | +6% to +25% | -10.5% | RICH |
+| 2016-01-28 to 04-22 (13) | Q4 2015 | $6.45 | $86-106 | 13.3-16.4x (9-52) | 15.6x, 16.3x | -5% to +17% | +3.1% | RICH |
+| 2016-04-28 to 07-22 (13) | Q1 2016 | $6.45 | $99-106 | 15.3-16.4x (28-54) | 16.2-16.3x | +10% to +17% | +3.1% | RICH |
+| 2016-07-27 to 10-21 (13) | Q2 2016 | $6.525 | $99-109 | 15.1-16.7x (25-60) | 16.2x | +8% to +19% | +4.0% | RICH |
+| 2016-10-26 to 2017-01-20 (13) | Q3 2016 | $6.575 | $101-113 | 15.4-17.1x (31-71) | 16.1x | +10% to +22% | +4.0% | RICH |
+| 2017-01-26 to 04-21 (13) | Q4 2016 | $6.45 | $110-115 | 17.0-17.8x (68-82) | 16.1-16.2x | +21% to +27% | +3.8% | RICH |
+| 2017-04-27 to 07-21 (13) | Q1 2017 | $6.45 | $119-123 | 18.4-19.1x (91-98) | 16.2-16.3x | +32% to +37% | +3.8% | RICH |
+| 2017-07-26 to 10-20 (13) | Q2 2017 | $6.525 | $110-121 | 16.8-18.6x (60-92) | 16.3x | +20% to +33% | +5.1% | RICH |
+| 2017-10-25 to 12-29 (10) | Q3 2017 | $6.605 | $117-128 | 17.6-19.3x (76-99) | 16.3x | +26% to +38% | +5.5% | RICH |
+
+- **The label says more about the hurdle than about the multiple.** BASE grows 2% to 5% a year against a 15% hurdle, so the call stays RICH even at the 9th percentile of the multiple ($86 in February 2016). As a class it hardly separates the dates of this range; the multiple, the EPP distance and the tier do.
+- The median rises from 15.6x to 16.3x in one week (2016-02-12), because the FY2015 10-K takes Sikorsky's earnings out of 2011-2013 while the prices of those years held it.
+- Class and tier disagree on 18 dates (RICH with ACCUMULATE or BUY), from 2014-10-10 to 2016-02-19.
+- All eight robustness variants agree on 202 dates, two classes show on 6 and all three on 1 (2014-10-22): not calls.
+
+How far each call moves the classes (`sens_rtx_2014.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| every data signal at XBULL / at BEAR | 87 / 2 | 0 / 0 |
+| no EPS guide: the last full year's EPS | 9 | 52 |
+| $6.45-6.60 and $65-66B with Sikorsky from July to October 2015 | 8 | 6 |
+| a three-year P/E window / a five-year one | 7 / 0 | 63 / 40 |
+| $6.45-6.60 with Sikorsky over the same dates, the sales guide as built | 4 | 6 |
+| the 2015 sales guide read on 2014 without Sikorsky, $57.649B (27 dates) | 3 | 0 |
+| 2009 without its charges net of gains ($0.46 added back) | 1 | 98 |
+| the segment margin change on the company's adjusted figures | 1 | 0 |
+| no revenue guide: the latest quarter's growth | 1 | 0 |
+| 2014-2016 EPS as reported, the guides adjusted | 0 | 29 |
+| no year restated by a Q4 release | 0 | 1 |
+| the figures without Sikorsky from June 15; the first signal neutral; no 8-K guide but June 2015's; no net buyback | 0 each | 0 each |
+
+**Validation.** `retro_tool run` passes on all 209 dates with no warning. Verbatim 1394/1394. The generator asserts what it did before, and that each year-ago quarter equals that quarter's own release (from Q3 2015 to Q2 2016 only the segments Sikorsky never touched; the Q1 2017 release prints $1.41 for
+a quarter first reported at $1.42), that nine months and the fourth quarter add to the year, and that each release's adjusted EPS less its items equals the reported one. Controls: 108, none changes an earlier date, none inert. `leak_scan --show 9999`: 0 hits in 100,707 pairs, positive control 209 of 209.
+`forward_refs`: 0 in 84 facts. `selftext`: 0 misses. No year after AS_OF appears in a model or report outside the scenario labels, and no later company name. Models of each vintage were read by eye; one note was reworded (it said that no filing "yet" restated 2014).
+
+**Firewall:** to follow.
+
+**Judgement calls that could carry hindsight.** The session knew that Sikorsky was sold, that the shares bottomed in early 2016 and rose through 2017, and that the company broke up later.
+- Adjusted EPS from January 2016 (0 classes, 29 tiers). The rule is r2's and the company's guides are on it, but the 2010-2013 session kept reported figures because none other was published.
+- The continuing-operations guide from 2015-07-21 (8 classes against the figures with Sikorsky), and its sales read on 2014 with Sikorsky (3).
+- The signals as reported, with $1.6B of charges in one quarter (1 class).
+- 2009 as reported (1 class, 98 tiers), the trough that sets BEAR throughout.
+
+**For the next range (2018-2021).** Start with the Q4 2017 release (2018-01-24, 06:18 ET) and the FY2017 10-K (accepted 2018-02-08 19:27 ET, after the close: counts from 02-09), then move `STOP`. Write its generator on top of `gen_rtx_2014.py`. 2017 joins on the adjusted basis if the release prints one. 2007 leaves
+the ten years with the FY2017 figures, 2008 and then 2009 after it: with 2009 goes the BEAR trough. Check in the filings: the charge for the 2017 tax law in 2017's reported EPS, new accounting standards from January 2018, the agreed purchase of Rockwell Collins (guides with and without it), and segments that change
+name or join. Yahoo's one later factor stands in `YAHOO_FACTORS` and must be split into its two distributions there. `KEY_TRIGGER_TAIL` in the builder names elevator service, heating and cooling equipment and building systems: read it when the segments change.
 
 The hindsight results are in `staging/retrospective/RTX/FINDINGS.md`: hypotheses, never inputs.
 

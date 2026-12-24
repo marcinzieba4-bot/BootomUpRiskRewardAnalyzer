@@ -487,12 +487,14 @@ for sid, y1 in TK.items():
                 cl += 1
                 if not lo * 0.998 <= PX[d_][2] * LATER <= hi * 1.002:
                     outside.append((sid, d_, round(PX[d_][2] * LATER, 2), lo, hi))
-            for x, z in ((hi, max(PX[d][0] for d in ds_) * LATER), (lo, min(PX[d][1] for d in ds_) * LATER)):
+            if y < 2013:                     # 2012 is printed as in the older reports, intraday
+                continue
+            for x, z in ((hi, max(PX[d][2] for d in ds_) * LATER), (lo, min(PX[d][2] for d in ds_) * LATER)):      # these reports print closing prices
                 hl += 1
-                if abs(x / z - 1) > 0.012:
+                if abs(x - z) > 0.0051:
                     off_.append((sid, y, i + 1, x, round(z, 2)))
-print("2012-2016 price checks:", hl, "quarterly highs and lows, off by more than 1.2%:", off_, "|", cl, "closes, outside the printed range:", outside)
-assert not outside
+print("2012-2016 price checks:", hl, "quarterly highs and lows of 2013-2016 against the closes, off by a cent or more:", off_, "|", cl, "closes, outside the printed range:", outside)
+assert not outside and not off_
 
 facts = {**old, "_doc": old["_doc"].replace("gen_rtx_2010.py (2008-2009: gen_rtx.py)", "gen_rtx_2014.py (2008-2009: gen_rtx.py, 2010-2013: gen_rtx_2010.py)"),
          "sources": json.loads(json.dumps(SOURCES)), "history_vintages": VINT, "prints": prints, "guides": guides, "dividends": DIV}
