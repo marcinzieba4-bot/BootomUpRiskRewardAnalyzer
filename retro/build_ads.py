@@ -17,13 +17,15 @@ The method r2 inputs map as follows (retro/README.md, "ADS"):
     sales growth, for the months of the year so far,
   - guided margin step: the operating margin named as a level ("approaching 10.0%") or a range (its midpoint), from the last full year's; a bound gives none ("at least", "up to"),
     and the last figure stands; an outlook for the business without the units to be sold steps from the base the company states for it,
+  - an outlook the company says it cannot give (2020) voids the year's earlier fields ('withdrawn'); an outlook in words without Reebok (2021) applies the
+    growth so far to the sales base the company states,
   - 2012 enters without its goodwill impairment, the company's own figure; order backlogs have had no figure since the Annual Report 2009: not reported,
   - a print is an annual report or a release of the year so far; an annual report is the Q4 print and the vintage at once,
   - a date whose latest published print was not reached is refused (UNREACHED, from the fact sheet's 'unreached_prints'),
   - Yahoo's rows without volume (exchange holidays) are no trading days.
 
   python3 retro/build_ads.py --weekly 2008-01-01 2009-12-31; python3 retro/build_ads.py --weekly 2010-01-01 2013-12-31
-  python3 retro/build_ads.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_ads.py --weekly 2014-01-06 2017-12-31; python3 retro/build_ads.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_ads.py --gate-md          # staging/retrospective/ADS/GATE.md
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ADS/20*/ --no-index
 """
@@ -51,15 +53,18 @@ YAHOO_FACTORS = {"2006-06-06": 4.0}   # the factors Yahoo books on ADS.DE: any o
 ENGINE_THRESHOLDS = {"backlog": (-3, 1, 5, 9), "gross_margin": (-740, -360, 20, 230), "sales_cn": (1, 5, 10, 14), "inventory_gap": (35, 15, -5, -29), "op_margin": (-410, -190, 30, 110)}
 RULE_T_KEYS = {"backlog": (1, False), "gross_margin": (10, False), "sales_cn": (1, False), "inventory_gap": (1, True), "op_margin": (10, False)}  # (unit, lower is better)
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "span", "sales_b", "sales_pct", "cn_pct", "backlog_pct", "gross_margin", "gross_margin_bp",
-              "op_margin", "op_margin_bp", "inventory_pct", "inventory_gap", "eps", "eps_prior", "eps_pct", "shares_m", "margin_guide", "next_print"}
+              "op_margin", "op_margin_bp", "inventory_pct", "inventory_gap", "eps", "eps_prior", "eps_pct", "shares_m", "margin_guide", "next_print", "also"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words"}
 GUIDE_FIELDS = {"eps", "op_margin", "sales_cn"}      # numeric fields, each a [low, high] range; one figure named as a level is both
 # what stands beside a field: the net income outlook (EUR millions) and the share count behind 'eps', the sales and margin bases of an outlook without the units to be sold
-GUIDE_EXTRAS = {"ni_m", "ni_shares_m", "sales_base_b", "op_margin_base", "op_margin_base_note"}
+# 'withdrawn': the company says that it can give no outlook for the year, which voids every field given before
+GUIDE_EXTRAS = {"ni_m", "ni_shares_m", "sales_base_b", "op_margin_base", "op_margin_base_note", "withdrawn"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
-NOTE_KINDS = ("prelim", "buyback", "reebok", "next_year", "ashworth", "bond", "shares", "goodwill", "india", "chelsea", "rockport", "golf", "hockey", "perimeter", "deal")
+NOTE_KINDS = ("prelim", "buyback", "reebok", "next_year", "ashworth", "bond", "shares", "goodwill", "india", "chelsea", "rockport", "golf", "hockey", "perimeter", "deal",
+              "tax", "trademark", "supply", "leases", "corona", "loan", "reebok_sale")
 NOTES_EXPIRE = "2010-01-01"      # from the Annual Report 2009 on, a note lasts until the next annual report, as a 10-K's wording does (method r2)
-THEME_SCOPES = {"CLOUD": "on-premise hardware, storage and databases", "ECOMMERCE": "physical retail", "STREAMING": "linear television", "ENERGY_TRANSITION": "oil, gas and coal"}      # what each live theme beside OFFSHORE displaces
+THEME_SCOPES = {"CLOUD": "on-premise hardware, storage and databases", "ECOMMERCE": "physical retail", "STREAMING": "linear television", "ENERGY_TRANSITION": "oil, gas and coal",
+                "EV": "combustion-engine vehicles and their suppliers", "CRYPTO": "payment networks and banks"}      # what each live theme beside OFFSHORE displaces
 # the template's wording of 2008-2009 that later reports do not bear out, replaced in the models of the Annual Report 2009 and later vintages
 LATER_WORDING = (("North America and Reebok shrink", "Demand weakens in large markets"),)
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")
@@ -133,11 +138,12 @@ def check_print(p):
     pct = lambda a, b: round((a / b - 1) * 100 + 0.0, 1)
     want = {"sales_b": r["sales"][0] / 1000, "sales_pct": pct(*r["sales"]), "gross_margin": round(m("gross", 0), 2), "gross_margin_bp": round((m("gross", 0) - m("gross", 1)) * 100, 1),
             "op_margin": round(m("op", 0), 2), "op_margin_bp": round((m("op", 0) - m("op", 1)) * 100, 1), "inventory_pct": pct(*r["inv"]),
-            "inventory_gap": round((r["inv"][0] / r["inv"][1] - r["sales"][0] / r["sales"][1]) * 100, 1), "eps": r["eps"][0], "eps_prior": r["eps"][1], "eps_pct": pct(*r["eps"])}
+            "inventory_gap": round((r["inv"][0] / r["inv"][1] - r["sales"][0] / r["sales"][1]) * 100, 1), "eps": r["eps"][0], "eps_prior": r["eps"][1],
+            "eps_pct": pct(*r["eps"]) if r["eps"][1] > 0 else None}      # no rate from a loss a year before
     if "inv_kept_pct" in r:      # a business held for sale is out of the latest inventories only: the stated growth of those kept, against the same sales
         want.update(inventory_pct=r["inv_kept_pct"], inventory_gap=round(r["inv_kept_pct"] - (r["sales"][0] / r["sales"][1] - 1) * 100, 1))
     for k, v in want.items():
-        assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert p[k] == v or (v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
 
 
 def check_price_basis(facts, px, as_of):
@@ -205,7 +211,8 @@ def build(as_of, facts, raw, spx, engine, out):
         if "ni_m" in g:
             assert g["eps"] == [round(x / g["ni_shares_m"], 2) for x in g["ni_m"]], (g["doc"], "the EPS differs from the net income outlook over the shares")
     ga = guides[-1] if guides else None
-    field = {k: next((g for g in reversed(guides) if k in g), None) for k in GUIDE_FIELDS}      # the last numeric range of each field stands
+    last_no = max((i for i, g in enumerate(guides) if g.get("withdrawn")), default=-1)
+    field = {k: next((g for g in reversed(guides[last_no + 1:]) if k in g), None) for k in GUIDE_FIELDS}      # the last numeric range of each field stands, unless the outlook was withdrawn
     eps_now = eps_hist[last_fy]                    # the last full year's EPS stands (the rollover rule)
     eps_label = f"{fy_e}: no EPS target in euros, FY{last_fy % 100:02d}'s €{money(eps_now)} diluted stands"
     if field["eps"]:
@@ -232,6 +239,9 @@ def build(as_of, facts, raw, spx, engine, out):
         if "sales_base_b" in gs:
             rev_base = gs["sales_base_b"]
             fy_rev_label += f", {fwd[0]:g}% to {fwd[1]:g}% on the €{rev_base:.2f}B of {last_fy} without the units being sold"
+    elif ga and "sales_base_b" in ga:              # an outlook in words on the business without the units to be sold: the growth applies to its stated base
+        rev_base = ga["sales_base_b"]
+        fy_rev_label += f", on the €{rev_base:.2f}B of {last_fy} without the units being sold"
     fy_rev_b = rev_base * (1 + sum(fwd) / 200)
     guide_use = f"the {latest['margin_guide']}% operating margin is the guided step, no other field" if latest["margin_guide"] is not None and latest["fy"] == cur_fy else "no field filled"
     margin_guide = latest["margin_guide"] if latest["fy"] == cur_fy else None      # a level named by the latest print for the current year
@@ -299,16 +309,34 @@ def build(as_of, facts, raw, spx, engine, out):
         key_tail = "Cancelled orders and discounts to clear stock would drive a decline; the\n  bear needs growth in the emerging markets and own shops to stop covering it."
     theme_summary = "no disruption theme has dated evidence"
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
+    # a theme the company's own risk report names as a risk to its business is on the watch list (the NKE and LOW rule: company-acknowledged, no market read)
     # a theme that goes live inside a later range is read on the words of the annual report in force first
     reads = {t["theme"]: t for t in facts.get("theme_reads", []) if t["published"] <= h["published"]}
     assert all(k == "OFFSHORE" or (k in THEME_SCOPES and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
         as_of, "read the live themes on the company's own documents first", live)
     scoped = "OFFSHORE is scoped to IT services"
     named = [k for _, k, _ in live if k != "OFFSHORE"]
+    watched = [reads[k] for k in named if "watch" in reads[k]]
+    if watched:
+        named.sort(key=lambda k: "watch" in reads[k])      # the theme on the watch list is named last
     for i, k in enumerate(named):
         scoped += f"{' and' if len(named) == 1 else ';'} {k} to {THEME_SCOPES[k]}{';' if len(named) == 1 else ':'} {reads[k]['text']}"
     why = (h["why"] + f"; no disruption theme in the registry is live for a sporting goods company on this date ({scoped}), "
            "so the watch list is empty")
+    if watched:
+        (t,) = watched
+        w = t["watch"]
+        assert t["theme"] == "ECOMMERCE", (t["theme"], "no watch-list wording yet")
+        why = h["why"] + f"; ECOMMERCE is on the watch list, acknowledged by the company; no other disruption theme in the registry is live for a sporting goods company on this date ({scoped})"
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage = "ecommerce"
+        watch = [{"theme": "ECOMMERCE", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: the {w['doc']} says that {w['risk']}, and that failing to adjust to it could cost sales and profit. At the same time {w['offering']}. "
+                             f"The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing "
+                             "the shift away from physical retail into adidas's own sales specifically.")}]
+        factors = [(f"Digital commerce: {w['offering']}", 0.2, 0.10), (f"Shift to digital commerce ({w['doc']}): {w['risk']}", -0.2, 0.10)]
+        sig_name, trigger = "E-commerce: net effect on wholesale and store sales", "Shoppers leave physical retail faster than adidas's own online sales grow"
+        theme_summary = "e-commerce is live and company-acknowledged; no dated evidence ties the multiple to it"
     cat3 = f"(3) The {fy_now} outlook: {ga['words']} ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     doc = next((x for x in ("annual report", "half-year report") if latest["release"].endswith(x)), "release")
     cat4 = (f"(4) Inventories — {latest['inventory_pct']:+.1f}% at the end of the {latest['span']}, against sales {latest['sales_pct']:+.1f}% in euros; the {doc} gives no order backlog figure"
@@ -346,6 +374,11 @@ def build(as_of, facts, raw, spx, engine, out):
         for old, new in LATER_WORDING:
             assert engine.count(old) == 1, old
             engine = engine.replace(old, new)
+    if latest["eps_pct"] is None:      # a loss a year before: no rate
+        old = """({L['eps_pct']:+.1f}%)"""
+        assert engine.count(old) == 1, old
+        engine = engine.replace(old, "(a loss a year before)")
+    div_text = f"dividend €{dividend:.2f} a year" if dividend else "dividend payments suspended"
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -423,10 +456,10 @@ GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}% in euros, operating profit {h['prev_fy_op_growth']:+.1f}%, diluted EPS {h['prev_fy_eps_growth']:+.1f}%; {lead_name} {lead:.0f}% of brand sales; {latest['span']} gross margin {latest['gross_margin']:.1f}% ({latest['gross_margin_bp']:+.0f}bp)")}
-BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end {debt}, {h['fcf_label']} operating cash flow €{h['cf_b']:.2f}B, €{h['fcf_b']:.2f}B after investment, dividend €{dividend:.2f} a year")}
+BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end {debt}, {h['fcf_label']} operating cash flow €{h['cf_b']:.2f}B, €{h['fcf_b']:.2f}B after investment, {div_text}")}
 VOLUMES_TEXT    = {R(volumes)}
 DATED_NOTES     = {R([n["text"] for n in notes])}
-CAPITAL_RETURN  = {R(f"dividend €{dividend:.2f} a year")}
+CAPITAL_RETURN  = {R(div_text)}
 THEME_FACTORS   = {R(factors)}
 THEME_SIGNAL_NAME    = {R(sig_name)}
 THEME_SIGNAL_TRIGGER = {R(trigger)}
@@ -441,7 +474,7 @@ CATALYST_4      = {R(cat4)}
     return tag, latest["quarter"], stage
 
 
-def gate_md(facts, raw, start="2008-01-01", end="2017-12-31"):
+def gate_md(facts, raw, start="2008-01-01", end="2021-12-31"):
     """GATE.md: every weekly date and the reason it is refused, or that it is built."""
     every = _weekly_dates(start, end, sorted(raw), facts["prints"] + facts["unreached_prints"])
     rows = [(d, unreached(facts, d)) for d in every]
@@ -463,7 +496,7 @@ def main():
     ap.add_argument("dates", nargs="*")
     ap.add_argument("--weekly", nargs=2, metavar=("START", "END"))
     ap.add_argument("--out", default=OUT, help="output folder (default staging/retrospective/ADS)")
-    ap.add_argument("--gate-md", action="store_true", help="write GATE.md: every weekly date of 2008-2017, refused or built")
+    ap.add_argument("--gate-md", action="store_true", help="write GATE.md: every weekly date of 2008-2021, refused or built")
     a = ap.parse_args()
     with open(FACTS, encoding="utf-8") as fh:
         facts = json.load(fh)
