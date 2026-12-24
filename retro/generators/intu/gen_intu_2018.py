@@ -750,6 +750,7 @@ NO_TABLE = ("Q3 FY20", "Q4 FY20")       # two releases without a guidance table 
 for q in NO_TABLE:
     assert not any("Range of Estimate" in x or "The company expects:" in x or "Forward-looking Guidance" in x for x in lines(R[q])), q
     assert not re.search(r"(revenue|per share|income) of \$[\d.,]+ (billion|million)? ?to \$", text(R[q])), q
+    next(p for p in PRINTS if p["quarter"] == q)["no_outlook"] = True
 GUIDES = []
 DOCS = [(REL[q][2], f"{q} release", R[q], REL[q][0], int(q[1]) % 4 + 1, 2000 + int(q[-2:]) + (q[1] == "4")) for q in QUARTERS if q not in NO_TABLE] + \
        [(UPD[d][2], f"8-K of {d}", U[d], UPD[d][0], n, fy) for d, n, fy in (("2018-02-09", 2, 2018), ("2018-07-18", 4, 2018), ("2020-05-07", 3, 2020),

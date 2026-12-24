@@ -49,7 +49,7 @@ before any INTU model was built or scored):
     basis in Q1-Q3 FY19, so that growth is not comparable (deferred_pct None: the signal scores BASE, the MSFT Q1 FY18 rule);
   - the 8-K of 2020-05-07 withdraws the fiscal 2020 guidance ('withdrawn'): every earlier field of the year is void, and the no-guide rules
     apply (the LOW, ADBE and SPGI encoding): the last full year's EPS stands, and without a next-quarter range BASE takes the latest
-    quarter's revenue growth. The Q3 and Q4 FY20 releases give no range; the Q1 FY21 release gives them again;
+    quarter's revenue growth. The Q3 and Q4 FY20 releases give no range ('no_outlook'); the Q1 FY21 release gives them again;
   - words about a fiscal-year range ('fy_words', May 2021) leave the last numeric range (the ACN rule);
   - EV (2020-01-01) and CRYPTO (2020-10-21) are out of scope; the "why" says so with the 10-K's own words on payments ('theme_words').
 The kind is DURABLE. OFFSHORE is scoped to IT services. The builder refuses any other live theme and every event until an encoding is
@@ -315,7 +315,7 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = f"{fy_e} EPS, guide midpoint (${_eps_rng(ge['eps_guide'])}, {ge['doc']}: {ge['eps_guide_note']})"
         eps_label_short = f"{fy_e} EPS, guide midpoint (${_eps_rng(ge['eps_guide'])}, {ge['doc']})"
     else:       # withdrawn, or none given yet for the new year: the last full year's EPS stands (the rollover rule)
-        assert g_wd or (nq == 4 and not fy_guides), (as_of, "no EPS range for the year: decide the encoding first")
+        assert g_wd or latest.get("no_outlook"), (as_of, "no EPS range for the year: decide the encoding first")
         eps_now = eps_hist[last_fy]
         no_eps = (f"the {fy_now} guidance is withdrawn ('{g_wd['withdrawn_quote']}', {g_wd['doc']})" if g_wd else
                   f"no {fy_now} EPS range in a filing yet (the {latest['quarter']} release gives none)")
@@ -338,7 +338,7 @@ def build(as_of, facts, raw, spx, engine, out):
                   + (f" (the release: '{g['growth_quote']}')" if g.get("growth_quote") else "") + f"; display only: '{g['display']}'")
         guide_ids = [g["source"], g["prior_source"]]
     else:       # no range for the next quarter in a filing: the latest quarter's revenue growth stands in (the UNP rule)
-        assert g_wd or (nq == 4 and not fy_guides), (as_of, "no next-quarter range: decide the encoding first")
+        assert latest.get("no_outlook"), (as_of, "no next-quarter range: decide the encoding first")
         fwd = [latest["sales_pct"]] * 2
         fwd_label = f"{latest['quarter']} revenue growth (no {next_q} range in a filing)"
         fwd_short, fwd_period = f"{latest['quarter']} revenue YoY", latest["quarter"]

@@ -7890,7 +7890,8 @@
    "shares_note": "diluted shares 264.0M",
    "debt_note": "long-term debt $48.0M and short-term debt $350.0M, long-term investments $19.0M apart",
    "note": "'However, the COVID-19 pandemic resulted in the IRS extending the tax filing deadline to July 15. This caused the timing of millions of tax filings to shift later in the season, resulting in total revenue declining 8 percent in the quarter,' (Q3 FY20 release)",
-   "next_print": "Q4 FY20 print (August)"
+   "next_print": "Q4 FY20 print (August)",
+   "no_outlook": true
   },
   {
    "quarter": "Q4 FY20",
@@ -7990,7 +7991,8 @@
      "Income (loss) before income taxes | 486 | (137) | 2,198 | 1,881",
      "Income tax provision (benefit) [B] | 41 | (93) | 372 | 324"
     ]
-   }
+   },
+   "no_outlook": true
   },
   {
    "quarter": "Q1 FY21",
