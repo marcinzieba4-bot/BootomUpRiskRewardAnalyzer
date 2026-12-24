@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  ADS  ·  adidas AG  ·  €99.67  ·  RETROSPECTIVE as of 2016-03-11
+  Signal: ✕ AVOID   Ratio B: 20.94x   Adj gap: -0.68  [OVERVALUED]
+  Point-in-time: 9 sources, latest published 2016-03-11; latest print Q4 2015 (Mar 3, annual results release)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E net sales, EUR bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Brand                        FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  adidas                          15.5      15.5      17.4      +0.0      +1.9
+    +18.4% sales in FY15
+  Reebok                           1.9       1.9       2.2      +0.0      +0.3
+    +11.0% sales in FY15
+  TaylorMade-adidas Golf           1.0       1.0       1.1      +0.0      +0.1
+    -1.2% sales in FY15
+  Reebok-CCM Hockey                0.4       0.4       0.4      +0.0      +0.0
+    +17.8% sales in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                           18.8      18.8      21.1      +0.0      +2.3
+  FY2016E = FY15 €16.91B × (1 + 11.0%: the FY16 sales outlook, currency-neutral); split pro rata to FY15 sales by brand, growth in euros
+  Q4 2015 (Mar 3, annual results release): full year 2015 sales €16.91B, +16.4% in euros, +10.0% currency-neutral;
+  gross margin 48.3% (+65bp), operating margin 6.5% (-14bp); diluted EPS €3.54 vs €3.05 (+16.1%)
+  Order backlogs: no figure in the release; inventories +23.2%
+  FY16 outlook (annual 2015 release): currency-neutral sales up 10% to 12%, gross margin 47.3% to 47.8%, operating margin 'at least stable' (2015: 6.5%), net income from continuing operations up 10% to 12% to around €800M (the net income outlook over the diluted shares is the current-year EPS; the sales growth in figures is BASE's)
+  Reebok brand: sales €1,751M, +11.0% in euros, up 6% currency-neutral in 2015
+  Goodwill impairment of €34M in 2015: diluted EPS from continuing operations €3.37 with it, €3.54 without it (the figure used)
+
+  FY2016E EPS check:  €18.8B × 4.2% net margin ÷ 0.202B diluted shares  =  €3.94  (FY2016E: €3.97, the net income outlook of around €800M over 201.5M diluted shares, the latest count printed (annual 2015 release))
+  FY2018E BEAR check: €18.8B × 4.2% ÷ 0.198B  =  €4.01  (scenario €0.63)
+  FY2018E BULL check: €21.1B × 4.6% ÷ 0.198B  =  €4.93  (scenario €4.98)
+  Every 1pp of operating margin ≈ €0.63 EPS ≈ €11/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  adidas brand order backlogs         -3.0%    ≥1.0%    ≥5.0%    ≥9.0%       n/r  ◦ BASE  ██░░
+  Gross margin change               -740.0bp  ≥-360.0bp  ≥20.0bp  ≥230.0bp   +64.8bp  ▲ BULL  ███░
+  Sales growth, currency-neutral      +1.0%    ≥5.0%   ≥10.0%   ≥14.0%    +10.0%  ▲ BULL  ███░
+  Inventories less sales growth     +35.0pp  ≤15.0pp  ≤-5.0pp  ≤-29.0pp    +6.9pp  ◦ BASE  ██░░
+  Operating margin change           -410.0bp  ≥-190.0bp  ≥30.0bp  ≥110.0bp   -14.4bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   3.03 / 4.00  (back-solved from €100 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.35  →  Gap -0.68  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 sales +16.4% in euros, operating profit +13.8%, diluted EPS +16.1%; adidas 82% of brand sales; full year 2015 gross margin 48.3% (+65bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 25.1x FY16E vs a 17.6x 10-yr median (91st percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY16 sales outlook, currency-neutral (annual 2015 release) +10-12% vs a 4.9% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY15 year-end net borrowings €0.46B, FY15 operating cash flow €1.09B, €0.58B after investment, dividend €1.60 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  adidas brand order backlogs            n/r     -3.0%     n/r  Retailers cancel and order later
+  Gross margin change                +64.8bp  -740.0bp  -804.8bp  Discounts to clear stock
+  Sales growth, currency-neutral      +10.0%     +1.0%   -9.0%  Demand weakens in large markets
+  Inventories less sales growth       +6.9pp   +35.0pp  +28.1pp  Stock builds as orders fall
+  Operating margin change            -14.4bp  -410.0bp  -395.6bp  Marketing costs on slower sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€34  (model)  /  €9 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: currency-neutral sales growth went from +9.0% (first nine months of 2015) to +10.0% (full year 2015);
+  the bear case needs sales to weaken faster than stock and costs can follow (gross
+  margin 48.3%, +65bp in the full year 2015). Cancelled orders and discounts to clear stock would drive a decline; the
+  bear needs growth in the emerging markets and own shops to stop covering it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €3.97  (FY2016E: €3.97, the net income outlook of around €800M over 201.5M diluted shares, the latest count printed (annual 2015 release))
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2006 15.6x, 2007 13.7x, 2008 7.0x, 2009 18.6x, 2010 12.9x, 2011 14.7x, 2012 13.6x, 2013 16.9x, 2014 17.7x, 2015 15.4x, 2016 21.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €60/share
+  Current €100 vs Updated EPP €60:  +67%  ⚠ far above floor — large drawdown room
+  Bear €9 vs Updated EPP €60:  -85%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  adidas brand order backlogs                  1.0        n/r   BASE floor (not reported now)
+  Gross margin change                       -360.0     -424.8   BASE floor (vs +65 now)
+  Sales growth, currency-neutral               5.0       -5.0   BASE floor (vs +10 now)
+  Inventories less sales growth               15.0       +8.1   BASE floor (vs +7 now)
+  Operating margin change                   -190.0     -175.6   BASE floor (vs -14 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €3.97 × (1+9.9%)² = €4.80
+  At 17x P/E (conservative):  €82/share
+  + Cumul. dividends (2yr):  +€3.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €82  (▼18 from €100)
+  Conservative total return:  -15% over 2yr  = -7%/yr
+
+  9.9% EPS growth is what is left once the premium multiple (25.1x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2018E EPS of €5.67,
+  i.e. 19.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €62.51  –  €101.70  (at 95th pct of range)
+  Annual dividend:      €1.60/share  (yield 1.6%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 0.66
+  1-sigma range (1yr):  €71  –  €128  (€100 ± 28%)
+  2-sigma range (1yr):  €43  –  €156
+  ────────────────────────────────────────────────────────────
+  Bear €9 requires:  ~3.2σ price move  (unusual — requires fundamental break)
+  A sporting goods group with a 0.7 beta: the stock is +57% off its August
+  low while currency-neutral sales growth went from +9.0% (first nine months of 2015) to +10.0% (full year 2015).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E       EUR   Proxy%   Market%     Gap  Description
+  BEAR        0.63  14.1x         9    12.0%      4.4%    +7.6pp  EPS -60.3%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE        4.98  17.6x        88    42.0%     15.5%   +26.5pp  EPS +11.9%/yr (FY16 sales outlook, currency-neutral + margin + buyback); P/E at its 10-yr median
+  BULL        4.98  20.9x       104    38.7%     54.1%   -15.4pp  EPS +11.9%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.53  24.9x       237     7.3%     26.0%   -18.7pp  EPS +55.0%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €96  /  Market EV: €132  /  Current: €100
+  Conservative EV (2yr, ④): €82 + €3.30 divs = €85 total value
+  Downside (→ Bear €9): 91.0%   Upside (→ Bull €104): 4.3%   Ratio B 20.94x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €100 the market needs €132 in two years —
+  above the BULL case. That is a market composite of 3.03 against a model
+  read of 2.35: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      20.94x     +67%    -0.68  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.69x     +67%    -0.31  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +67%    -0.91  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         12.37x     +67%    -0.64  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         68.17x     +67%    -0.72  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            20.94x     +67%    -0.38  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                20.94x     +39%    -0.58  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   20.94x     +67%    -0.54  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2016 print (first-quarter results, May) — the next read on sales (+10.0% currency-neutral now) and the outlook
+  (2) Gross margin — +65bp in the full year 2015: own shops and product mix against input costs and clearance
+  (3) The FY16 outlook: currency-neutral sales up 10% to 12%, gross margin 47.3% to 47.8%, operating margin 'at least stable' (2015: 6.5%), net income from continuing operations up 10% to 12% to around €800M (annual 2015 release)
+  (4) Inventories — +23.2% at the end of the full year 2015, against sales +16.4% in euros; the release gives no order backlog figure
+  (5) Capital return at 25x — dividend €1.60 a year: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €60  |  ADD below ~€75  |  TRIM above €104
+════════════════════════════════════════════════════════════════════════
+

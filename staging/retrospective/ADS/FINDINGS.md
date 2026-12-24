@@ -67,19 +67,20 @@ Landing at two years: BASE 35.
 
 # ADS 2010-2013: findings (HINDSIGHT)
 
-**Everything below is hindsight,** written after the 46 models were built, validated, firewalled, committed and pushed (retro/README.md, "ADS 2010-2013"). Hypotheses only; none may feed a fact sheet, a builder, the engine or a rule.
+**Everything below is hindsight,** written after the 46 models were built, validated, firewalled, committed and pushed (retro/README.md, "ADS 2010-2013").
+Seven more dates, 2013-09-20 to 11-01, were built and checked the same way on 2026-12-24 and are in the figures below; they were scored last. Hypotheses only; none may feed a fact sheet, a builder, the engine or a rule.
 Tables: `python3 retro/generators/ads/findings_tables.py 2010,2011,2012,2013`. The benchmark is SPY in dollars, so excess returns hold the euro-dollar rate.
 
-**A thinner series still.** 163 of 209 weekly dates are missing (`GATE.md`). The 46 dates form six short runs: about six observations, not 46.
+**A thinner series still.** 156 of 209 weekly dates are missing (`GATE.md`). The 53 dates form five short runs: about five observations, not 53.
 
 ## What happened, in one paragraph
 
-The stock went from €39.29 (2010-03-24) to €92.64 (2013-12-30). The models said RICH on 43 dates and FAIR on 3. Over two years, dividends in, the dates of 2010 returned +30.6% to +50.0%, 2011 +53.7% to +89.9%, 2012 +31.2% to +38.2% and
-2013 -17.6% to +6.7%. The 15%/yr hurdle was cleared on 5 of 6, 9 of 9, 5 of 7 and 0 of 24. The call check held on 28 of 46: none in 2010 and 2011, 4 of 7 in 2012, all 24 in 2013.
+The stock went from €39.29 (2010-03-24) to €92.64 (2013-12-30). The models said RICH on 50 dates and FAIR on 3. Over two years, dividends in, the dates of 2010 returned +30.6% to +50.0%, 2011 +53.7% to +89.9%, 2012 +31.2% to +38.2% and
+2013 -17.6% to +6.7%. The 15%/yr hurdle was cleared on 5 of 6, 9 of 9, 5 of 7 and 0 of 31. The call check held on 35 of 53: none in 2010 and 2011, 4 of 7 in 2012, all 31 in 2013.
 
 ## Observations (hypotheses)
 
-1. **One bad year blinded the class.** 2009's EPS fall of 60% is the BEAR case of every date, so Ratio B was above 1.75 on 45 of 46 dates whatever the price. RICH was wrong for the 14 RICH dates of 2010 and 2011 and right for the 24 of 2013, but the class
+1. **One bad year blinded the class.** 2009's EPS fall of 60% is the BEAR case of every date, so Ratio B was above 1.75 on 52 of 53 dates whatever the price. RICH was wrong for the 14 RICH dates of 2010 and 2011 and right for the 31 of 2013, but the class
    had not changed between them: it said the same thing all the time. Hypothesis: after a deep earnings trough the label carries little information until the trough leaves the ten years, and the multiple's own percentile says more.
 2. **The multiple did separate the groups.** In spring 2011 the stock stood at 14 to 17 times the guided EPS, around its median (27th to 63rd percentile): the best two-year returns of the range. In 2013 it stood at 18 to 23 times, the 78th percentile or higher: the
    worst. Spring 2010 (19 to 21 times, about the 90th percentile) is the exception: +31% to +50% as earnings recovered. Hypothesis: a high multiple on depressed earnings is not the warning that a high multiple on record earnings is.
@@ -87,8 +88,9 @@ The stock went from €39.29 (2010-03-24) to €92.64 (2013-12-30). The models s
 4. **The adjusted gap was the better reading in 2012.** It was positive on all seven dates (+0.10 to +0.23) while Ratio B said AVOID; the two-year returns were +31.2% to +38.2%. Against SPY only two of the seven were ahead.
 5. **Outlooks were met until they were not.** The ranges for 2010 to 2012 were reached or beaten in the later reports of this series (€2.71 against 2.05-2.30; €3.20 against 2.98-3.12; €3.78 before impairment against 3.52-3.68). The range for 2013 was cut in September from €4.25-4.40 to
    €3.92-4.06. The six dates of August and September 2013, on the old range, had the worst two-year returns (-17.6% to -8.9%). Hypothesis: a sales outlook lowered while the EPS range is kept (August 2013) is an early warning.
-6. **2013's calls were right on two years and wrong on three.** 15 of its 24 dates cleared the three-year hurdle and 19 beat SPY, after a drawdown of up to 42%. The horizon decides the verdict.
-7. **What the gap hides:** every summer and autumn before August 2013, among them the summer of 2011, and the weeks after the September 2013 cut.
+   The seven dates after the cut returned -8.7% to +1.0%: the share had not fallen on it (€79.75 the week before, €80.11 after), and the cut was the first of two (July 2014).
+6. **2013's calls were right on two years and wrong on three.** 22 of its 31 dates cleared the three-year hurdle and 26 beat SPY, after a drawdown of up to 42%. The horizon decides the verdict.
+7. **What the gap hides:** every summer and autumn before August 2013, among them the summer of 2011.
 
 ## Tables
 
@@ -137,20 +139,135 @@ drawdown -23.5 -23.5
 
 drawdown -18.9 -18.0
 
-### 2013 (24 dates)
+### 2013 (31 dates)
 
 | Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
 |---|---|---|---|---|---|---|---|
-| class RICH, legacy tier AVOID (2013-03-08 to 2013-12-30) | 24 | -1.8% | -17.6% to +6.7% | 0 | 0 | -18.3% | 24 |
+| class RICH, legacy tier AVOID (2013-03-08 to 2013-12-30) | 31 | -2.3% | -17.6% to +6.7% | 0 | 0 | -18.3% | 31 |
 | FY13E €4.33 (2013-03-08 to 2013-09-13) | 15 | -8.7% | -17.6% to +2.7% | 0 | 0 | -17.2% | 15 |
-| FY13E €3.99 (2013-11-08 to 2013-12-30) | 9 | +2.3% | +0.3% to +6.7% | 0 | 0 | -20.8% | 9 |
+| FY13E €3.99 (2013-09-20 to 2013-12-30) | 16 | +1.2% | -8.7% to +6.7% | 0 | 0 | -19.4% | 16 |
 | latest print Q4 2012 (2013-03-08 to 2013-05-03) | 9 | -2.3% | -10.8% to +2.7% | 0 | 0 | -16.6% | 9 |
-| latest print Q2 2013 (2013-08-09 to 2013-09-13) | 6 | -13.6% | -17.6% to -8.9% | 0 | 0 | -17.7% | 6 |
+| latest print Q2 2013 (2013-08-09 to 2013-11-01) | 13 | -8.7% | -17.6% to +1.0% | 0 | 0 | -18.2% | 13 |
 | latest print Q3 2013 (2013-11-08 to 2013-12-30) | 9 | +2.3% | +0.3% to +6.7% | 0 | 0 | -20.8% | 9 |
 
-3y (24 dates with one): 15 of 24 cleared, 19 beat SPY; range +31.1% to +96.0%
+3y (31 dates with one): 22 of 31 cleared, 26 beat SPY; range +31.1% to +100.3%
 
 1y range -36.6 7.3 excess 2y -48.6 -12.3
 
 drawdown -42.0 -42.0
-Landing at two years: BASE 22, XBULL 13, BULL 11.
+Landing at two years: BASE 27, XBULL 13, BULL 13.
+
+# ADS 2014-2017: findings (HINDSIGHT)
+
+**Everything below is hindsight,** written after the 208 models were built, validated, firewalled, committed and pushed (retro/README.md, "ADS 2014-2017"). Hypotheses only; none may feed a fact sheet, a builder, the engine or a rule.
+Tables: `python3 retro/generators/ads/findings_tables.py 2014,2015,2016,2017`. The benchmark is SPY in dollars, so excess returns hold the euro-dollar rate.
+
+**The first unbroken stretch.** No date is missing, but weekly dates with two-year windows overlap: 208 dates are about two independent observations of one stock in one rise.
+
+## What happened, in one paragraph
+
+The stock went from €90.00 (2014-01-10) to €54.64 (2014-10-17, the lowest built date) and €199.95 (2017-08-04, the highest), and closed 2017 at €167.15. The models said RICH and AVOID on every date. Over two years, dividends in, the dates returned
+-4.2% to +206.7%: 187 of 208 cleared the 15%/yr hurdle and 193 beat SPY. The call check held on 10 of 208: 4 in early 2014, 2 in 2016, 4 in spring 2017. This is the worst stretch of the series for the class.
+
+## Observations (hypotheses)
+
+1. **The class was wrong for four years and never moved.** 2009's EPS fall of 60% is the BEAR case of every date (bear price €7 to €15), so Ratio B stayed above the AVOID line whatever the price. With 2010-2013 this makes 258 RICH dates out of 261.
+   Hypothesis: when the bear case is one trough year, RICH says "this company once had a bad year", not "this price is high". Read Ratio B with the bear case at 0% beside it before acting on AVOID.
+2. **Taking the trough out would not have saved it.** Without 2009 no class changes, and with a flat bear case only 16 of 208 turn FAIR. The other half of the verdict is the multiple, at or above its median on every date. An own-history multiple cannot call a re-rating:
+   it went from 17 to 33 times while earnings grew.
+3. **Inside the RICH label the multiple still ranked the dates.** By P/E percentile, the median two-year return was +162% below the 70th (16 dates), +147% from the 70th to the 84th (58), +77% from the 85th to the 94th (79) and +38% from the 95th (55). The rank correlation is -0.64 over all dates
+   and -0.57 to -0.82 within each year. Hypothesis: the percentile is worth more than the class for a stock whose class is stuck. Even the most expensive group had a median above the hurdle.
+4. **The signals ranked the wrong way again.** The proxy composite's rank correlation with the two-year return is -0.60, as in 2008-2009: best when the price had already moved.
+5. **The profit warning was the entry.** The 21 dates from 2014-08-08 to 2014-12-23, after the net income outlook fell from €830-930M to €650M, returned +117% to +192%, against -4% to +22% for the eight dates before the 2014 outlook. Hypothesis: a cut that resets the outlook low enough to be met, with
+   the two main brands still growing (+14% and +9% in that quarter), differs from a cut with falling demand. In this series that is one case.
+6. **Outlooks turned from too high to too low.** After 2013 and 2014, both cut, the outlook of 2015 was raised once and beaten (€720M against 7% to 10% on €642M), and that of 2016 was raised three times (€800M in March, €1,019M reached). BASE's growth took each raise only when it was in figures. Hypothesis: the direction
+   of the last two outlook changes is information that the models hold in text only.
+7. **2017 was right on price, wrong on the label.** Its dates returned +18% to +79% over two years, but only 18 of 52 cleared the three-year hurdle. The four calls that held (March and April 2017) follow the jump on the 2016 results.
+
+## Tables
+
+
+### 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-12-23) | 51 | +76.4% | -4.2% to +191.8% | 42 | 47 | +22.6% | 4 |
+| FY13E €3.99 (2014-01-10 to 2014-02-28) | 8 | +9.7% | -4.2% to +21.5% | 0 | 4 | -10.5% | 4 |
+| FY14E €4.21 (2014-03-07 to 2014-07-25) | 21 | +50.8% | +24.3% to +99.6% | 20 | 21 | +7.8% | 0 |
+| FY14E €3.02 (2014-08-01 to 2014-08-01) | 1 | +160.3% | +160.3% to +160.3% | 1 | 1 | +64.1% | 0 |
+| FY14E €3.10 (2014-08-08 to 2014-12-23) | 21 | +161.5% | +117.0% to +191.8% | 21 | 21 | +87.3% | 0 |
+| latest print Q3 2013 (2014-01-10 to 2014-02-28) | 8 | +9.7% | -4.2% to +21.5% | 0 | 4 | -10.5% | 4 |
+| latest print Q4 2013 (2014-03-07 to 2014-05-02) | 9 | +35.9% | +24.3% to +51.8% | 8 | 9 | +3.6% | 0 |
+| latest print Q1 2014 (2014-05-08 to 2014-08-01) | 13 | +64.8% | +44.4% to +160.3% | 13 | 13 | +16.8% | 0 |
+| latest print Q2 2014 (2014-08-08 to 2014-10-31) | 13 | +168.5% | +145.8% to +191.8% | 13 | 13 | +79.5% | 0 |
+| latest print Q3 2014 (2014-11-07 to 2014-12-23) | 8 | +138.4% | +117.0% to +161.7% | 8 | 8 | +100.4% | 0 |
+
+3y (51 dates with one): 51 of 51 cleared, 51 beat SPY; range +66.0% to +262.8%
+
+1y range -36.0 61.6 excess 2y -12.5 173.9
+
+drawdown -42.0 -17.5
+
+### 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-30) | 53 | +150.9% | +89.9% to +206.7% | 53 | 53 | +108.2% | 0 |
+| FY14E €3.10 (2015-01-02 to 2015-02-27) | 9 | +151.0% | +120.1% to +173.7% | 9 | 9 | +112.1% | 0 |
+| FY15E €3.33 (2015-03-06 to 2015-07-31) | 22 | +150.9% | +126.6% to +163.4% | 22 | 22 | +101.5% | 0 |
+| FY15E €3.44 (2015-08-07 to 2015-10-30) | 13 | +178.1% | +134.1% to +206.7% | 13 | 13 | +132.9% | 0 |
+| FY15E €3.50 (2015-11-06 to 2015-12-30) | 9 | +104.3% | +89.9% to +118.7% | 9 | 9 | +95.8% | 0 |
+| latest print Q3 2014 (2015-01-02 to 2015-02-27) | 9 | +151.0% | +120.1% to +173.7% | 9 | 9 | +112.1% | 0 |
+| latest print Q4 2014 (2015-03-06 to 2015-04-30) | 9 | +147.0% | +126.6% to +162.5% | 9 | 9 | +93.1% | 0 |
+| latest print Q1 2015 (2015-05-07 to 2015-07-31) | 13 | +150.9% | +133.4% to +163.4% | 13 | 13 | +118.5% | 0 |
+| latest print Q2 2015 (2015-08-07 to 2015-10-30) | 13 | +178.1% | +134.1% to +206.7% | 13 | 13 | +132.9% | 0 |
+| latest print Q3 2015 (2015-11-06 to 2015-12-30) | 9 | +104.3% | +89.9% to +118.7% | 9 | 9 | +95.8% | 0 |
+
+3y (53 dates with one): 53 of 53 cleared, 53 beat SPY; range +109.8% to +232.9%
+
+1y range 35.3 141.5 excess 2y 55.8 175.4
+
+drawdown -17.5 -17.4
+
+### 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 52 | +58.7% | +24.5% to +111.3% | 48 | 46 | +47.6% | 2 |
+| FY15E €3.50 (2016-01-08 to 2016-02-26) | 8 | +104.2% | +85.3% to +111.3% | 8 | 8 | +98.2% | 0 |
+| FY16E €3.97 (2016-03-04 to 2016-04-22) | 8 | +97.3% | +77.9% to +105.3% | 8 | 8 | +77.3% | 0 |
+| FY16E €4.17 (2016-04-29 to 2016-05-06) | 2 | +84.8% | +72.0% to +84.8% | 2 | 2 | +63.1% | 0 |
+| FY16E €4.47 (2016-05-13 to 2016-07-22) | 11 | +69.2% | +42.0% to +76.7% | 11 | 11 | +56.3% | 0 |
+| FY16E €4.90 (2016-07-29 to 2016-12-30) | 23 | +38.9% | +24.5% to +58.7% | 19 | 17 | +28.1% | 2 |
+| latest print Q3 2015 (2016-01-08 to 2016-02-26) | 8 | +104.2% | +85.3% to +111.3% | 8 | 8 | +98.2% | 0 |
+| latest print Q4 2015 (2016-03-04 to 2016-04-29) | 9 | +95.5% | +77.9% to +105.3% | 9 | 9 | +77.0% | 0 |
+| latest print Q1 2016 (2016-05-06 to 2016-07-29) | 13 | +69.2% | +32.1% to +76.7% | 12 | 12 | +56.3% | 1 |
+| latest print Q2 2016 (2016-08-05 to 2016-10-28) | 13 | +38.9% | +25.5% to +50.9% | 12 | 8 | +22.8% | 1 |
+| latest print Q3 2016 (2016-11-04 to 2016-12-30) | 9 | +44.0% | +24.5% to +58.7% | 7 | 9 | +38.3% | 0 |
+
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +70.8% to +144.6%
+
+1y range 12.7 84.4 excess 2y -8.6 73.1
+
+drawdown -17.4 -16.8
+
+### 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +46.1% | +18.4% to +78.6% | 44 | 47 | +21.4% | 4 |
+| FY16E €4.90 (2017-01-06 to 2017-03-03) | 9 | +37.0% | +35.1% to +38.4% | 9 | 9 | +31.8% | 0 |
+| FY17E €5.88 (2017-03-10 to 2017-07-21) | 20 | +51.6% | +18.4% to +65.4% | 12 | 15 | +18.7% | 4 |
+| FY17E €6.67 (2017-07-28 to 2017-12-29) | 23 | +48.2% | +38.3% to +78.6% | 23 | 23 | +21.4% | 0 |
+| latest print Q3 2016 (2017-01-06 to 2017-03-03) | 9 | +37.0% | +35.1% to +38.4% | 9 | 9 | +31.8% | 0 |
+| latest print Q4 2016 (2017-03-10 to 2017-04-28) | 8 | +27.1% | +18.4% to +31.2% | 0 | 3 | +12.1% | 4 |
+| latest print Q1 2017 (2017-05-05 to 2017-07-28) | 13 | +54.1% | +38.1% to +65.4% | 13 | 13 | +20.5% | 0 |
+| latest print Q2 2017 (2017-08-04 to 2017-11-03) | 14 | +46.0% | +38.3% to +53.4% | 14 | 14 | +20.3% | 0 |
+| latest print Q3 2017 (2017-11-10 to 2017-12-29) | 8 | +64.9% | +47.1% to +78.6% | 8 | 8 | +39.9% | 0 |
+
+3y (52 dates with one): 18 of 52 cleared, 38 beat SPY; range -1.2% to +114.3%
+
+1y range -3.9 24.0 excess 2y -4.5 53.6
+
+drawdown -16.8 -16.6
+Landing at two years: BULL 115, XBULL 93.

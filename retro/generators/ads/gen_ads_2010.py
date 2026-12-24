@@ -7,8 +7,8 @@ Extend retro/facts/ADS.json (adidas AG, Xetra: ADS, euros) to 2010-2013 from the
 
 It runs gen_ads.py (2008-2009) into a scratch file, appends the later sources, vintages, prints, outlooks and notes, and asserts that every
 earlier fact is unchanged. Every figure is read by a pattern in its own document; every quotation is asserted and listed for verbatim.py.
-Not reached (UNREACHED): eleven interim releases (that of November 2009 in gen_ads.py), the results days of 2010 and 2012, whose hosted annual reports were made days later, and the ad hoc
-release of 19 September 2013 that changed the outlook. A session that has one adds it to fetch_ads.py and to P, and drops its line.
+Not reached (UNREACHED): eleven interim releases (that of November 2009 in gen_ads.py) and the results days of 2010 and 2012, whose hosted annual reports were made days later. A session that has one adds it to fetch_ads.py and to P, and drops its line.
+The later range is appended by gen_ads_2014.py, which runs this file first: run that one to write the sheet.
 """
 import copy
 import json
@@ -24,7 +24,7 @@ _tmp = os.path.join(tempfile.mkdtemp(), "ADS.json")
 os.environ["ADS_OUT"] = _tmp
 sys.argv = [os.path.join(HERE, "gen_ads.py"), D]
 G = runpy.run_path(sys.argv[0])
-OUT = os.path.join(G["ROOT"], "retro", "facts", "ADS.json")
+OUT = os.environ.get("ADS_OUT_2010") or os.path.join(G["ROOT"], "retro", "facts", "ADS.json")      # gen_ads_2014.py builds on this sheet: it runs the file with a scratch path
 quote, grab, source, nxt, pct, text, SID, PUB = (G[k] for k in ("quote", "grab", "source", "nxt", "pct", "text", "SID", "PUB"))
 F, BASE = G["FACTS"], json.load(open(_tmp, encoding="utf-8"))
 NEXT = G["NEXT"] + " and public by that day's Xetra close"
@@ -43,6 +43,8 @@ CB12 = source("AD15", "bond2012", "adidas ad hoc release on a convertible bond (
               f"released 2012-03-14 07:51, before the open, {NEXT}")
 AR12 = source("AD16", "ar2012", "adidas Group Annual Report 2012", "2012 results, 2011 restated, ten-year overview, dividend, 2013 outlook", nxt("2013-03-07"), f"published on 2013-03-07, {NEXT}")
 H113 = source("AD17", "h12013", "adidas Group First Half Year Report 2013", "half-year 2013 results, 2013 outlook", nxt("2013-08-08"), f"published on 2013-08-08, {NEXT}")
+OL13 = source("AD60", "ol201309", "adidas ad hoc release on its 2013 outlook (company.adidas.com)", "the lower 2013 outlook", nxt("2013-09-19"), f"released 2013-09-19 19:49, after the close, {NEXT}")
+quote(OL13, "19.09.2013 19:49")
 N913 = source("AD18", "9m2013", "adidas Group release on the first nine months of 2013 (the company's text, on EuropaWire)", "nine-month 2013 results, 2013 outlook", nxt("2013-11-07"),
               f"released by the company on 2013-11-07, {NEXT}")
 SID.update({s["file"][:-4]: k for k, s in F["sources"].items()})
@@ -231,8 +233,7 @@ for q, day, what, ev in (
         ("Q4 2009", "2010-03-03", "annual 2009 results", cal(2010, AR09)), ("Q1 2010", "2010-05-04", "first-quarter 2010 results", cal(2010, AR09)), ("Q2 2010", "2010-08-04", "half-year 2010 results", cal(2010, AR09)),
         ("Q3 2010", "2010-11-04", "nine-month 2010 results", cal(2010, AR09)), ("Q1 2011", "2011-05-05", "first-quarter 2011 results", cal(2011, AR10)), ("Q2 2011", "2011-08-04", "half-year 2011 results", cal(2011, AR10)),
         ("Q3 2011", "2011-11-03", "nine-month 2011 results", cal(2011, AR10)), ("Q4 2011", "2012-03-07", "annual 2011 results", cal(2012, AR11)), ("Q1 2012", "2012-05-03", "first-quarter 2012 results", cal(2012, AR11)),
-        ("Q2 2012", "2012-08-02", "half-year 2012 results", cal(2012, AR11)), ("Q3 2012", "2012-11-08", "nine-month 2012 results", cal(2012, AR11)), ("Q1 2013", "2013-05-03", "first-quarter 2013 results", cal(2013, AR12)),
-        ("outlook 2013", "2013-09-19", "changes to the 2013 outlook", f"the nine-month 2013 release ({SID[N913]}): 'Following its announcement in September'")):
+        ("Q2 2012", "2012-08-02", "half-year 2012 results", cal(2012, AR11)), ("Q3 2012", "2012-11-08", "nine-month 2012 results", cal(2012, AR11)), ("Q1 2013", "2013-05-03", "first-quarter 2013 results", cal(2013, AR12))):
     F["unreached_prints"].append({"quarter": q, "published": nxt(day), "released": day, "what": what, "evidence": ev})
 quote(N913, "Following its announcement in September")
 
@@ -259,6 +260,15 @@ g_(2011, AR10, "Annual Report 2010", "currency-neutral sales up at a mid- to hig
 g_(2012, AR11, "Annual Report 2011", "currency-neutral sales up at a mid- to high-single-digit rate, gross margin around 47.5%, operating margin 'approaching 8.0%', EPS up 10% to 15% to €3.52 to €3.68", eps=eps12, op_margin=lv(AR11))
 g_(2013, AR12, "Annual Report 2012", "currency-neutral sales up at a mid-single-digit rate, gross margin 48.0% to 48.5%, operating margin 'approaching 9.0%', EPS up 12% to 16% to €4.25 to €4.40", eps=eps13, op_margin=lv(AR12))
 g_(2013, H113, "half-year report 2013", "currency-neutral sales up at a low- to mid-single-digit rate, gross margin 48.5% to 49.0% (before: 48.0% to 48.5%), operating margin 'approaching 9.0%', EPS €4.25 to €4.40", eps=eps13h, op_margin=lv(H113))
+# a net income outlook in euros over the latest diluted share count printed (the KMI rule): the nine-month release prints the same €3.92 to €4.06 seven weeks later
+ni13 = grab(OL13, r"to a level of EUR # million to EUR # million \(previously: EUR 890 million to EUR 920 million\)")
+assert ni13 == [820, 850] and grab(OL13, r"an operating margin of around #% \(previously: approaching 9\.0%\)") == 8.5
+quote(OL13, "For immediate release September 19, 2013")
+quote(OL13, "low-single-digit currency-neutral sales increase (previously: low- to mid-single digit increase)")
+sh13 = round(SH13[H113], 3)
+g_(2013, OL13, "ad hoc release of 19 September 2013", "currency-neutral sales up at a low-single-digit rate (before: low- to mid-single-digit), operating margin around 8.5% (before: approaching 9.0%), net income €820M to €850M (before: €890M to €920M)",
+   eps=[round(x / sh13, 2) for x in ni13], ni_m=ni13, ni_shares_m=sh13, op_margin=[8.5, 8.5])
+assert F["guides"][-1]["eps"] == eps13n
 g_(2013, N913, "nine-month 2013 release", "currency-neutral sales up at a low-single-digit rate, gross margin 48.5% to 49.0%, operating margin around 8.5%, EPS €3.92 to €4.06", eps=eps13n, op_margin=lv(N913))
 for f, s in ((AR09, "Increase gross margin to a level between 46% and 47%"), (AR09, "at a low- to mid-single-digit rate"), (AR10, "Gross margin level between 47.5% and 48.0%"), (AR10, "sales to increase at a mid- to high-single-digit rate"),
              (AR11, "around 47.5%"), (AR11, "increase at a rate of 10% to 15%"), (AR11, "mid- to high-single-digit rate"), (AR12, "48.0% – 48.5%"), (AR12, "at a rate of 12% to 16% to a level between"), (AR12, "increase at a mid-single-digit rate"),
