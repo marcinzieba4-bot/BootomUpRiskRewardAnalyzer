@@ -104335,6 +104335,8 @@ year 72 classes move, nearly all toward CHEAP.
 **Checks.** Verbatim 227/227; point-in-time validation passes on all 209 dates (its only warning is the year 2014 in the company's own words on Invensys); 93 controls all change dates from their publication on and
 none an earlier one. Leak scan: 81 hits in 104,418 pairs, all read and all coincidences: "0.2402" is 2010's tax rate and also 2008's share count in billions (52 models of 2009-2010), and "525.15" is 2010's doubled count, which the accounts for 2011 later print (29 models from the split on).
 Forward references 1 (that 2014). Self-text scan 10 misses, all "Pending", "Subject" or "French GAAP". Models of each vintage and print season were read by eye.
+**Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 29 cutoffs: 2010-01-01, every source date from 2010-01-20 to 2013-10-25, 2011-09-02 (the split), 2012-10-30
+(CLOUD) and 2014-01-01 (105 to 314 models). The price files are unchanged after the runs.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
 - 2009 kept as reported, with no per-share figure derived (20 classes), and as the worst year in BEAR (72);
