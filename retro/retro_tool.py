@@ -284,28 +284,33 @@ def add_unlisted_dividend(symbol, data):
 
 
 # One dividend in Yahoo's list that is not the amount the company declared: symbol -> (ex-date, amount listed, amount declared)
-MISSTATED_DIVIDENDS = {"FER.MC": ("2023-07-05", 0.244, 0.2871), "ETN": ("2020-05-13", 0.073, 0.73)}
+MISSTATED_DIVIDENDS = {
+    "FER.MC": (("2023-07-05", 0.244, 0.2871),),
+    "ETN": (("2020-05-13", 0.073, 0.73),),
+    "SU.PA": (("2014-05-14", 2.292, 1.87), ("2018-05-02", 0.19, 2.20)),
+}
 
 
 def gross_dividend(symbol, data):
-    """Set one dividend that Yahoo's list misstates to the declared gross amount, in the decoded chart only (the cache stays intact).
+    """Set each dividend that Yahoo's list misstates to the declared gross amount, in the decoded chart only (the cache stays intact).
 
     FER.MC: Ferrovial SE announced a flexible dividend of EUR 0.2871 a share with an ex-date of 2023-07-05 (CNMV, other relevant information no. 23203 of
     2023-06-22, FR131 in retro/facts/FER.json). Yahoo lists EUR 0.244 on that day: 85% of it, net of the 15% Dutch withholding tax. Yahoo's other amounts
     equal the company's gross ones. Scoring only: no model reads dividends from Yahoo (retro/README.md, "FER 2022-2026").
     ETN: Eaton's 10-Q for the second quarter of 2020 (0001551182-20-000167 of 2020-07-29) prints cash dividends declared of $0.73 per ordinary share for
     the quarter and $1.46 for the half. Yahoo lists $0.073. Scoring only.
+    SU.PA: Schneider Electric's release of 2014-05-07 on its shareholders' meeting (FCECO033504_20140507.pdf on echanges.dila.gouv.fr) states a dividend
+    of EUR 1.87 a share, payable on 2014-05-19; Yahoo lists EUR 2.292. The Annual Report 2018 (se.com) states EUR 2.20 a share paid in 2018 for 2017;
+    Yahoo lists EUR 0.19. Scoring only.
     """
-    if symbol not in MISSTATED_DIVIDENDS:
-        return data
-    ex, net, gross = MISSTATED_DIVIDENDS[symbol]
     offset = data["meta"]["gmtoffset"]
     divs = data.get("events", {}).get("dividends", {})
-    hits = [k for k, v in divs.items() if dt.datetime.fromtimestamp(v["date"] + offset, dt.timezone.utc).date().isoformat() == ex]
-    if len(hits) != 1 or abs(divs[hits[0]]["amount"] - net) > 1e-3:
-        raise ValueError(f"Yahoo's {symbol} list no longer holds exactly one dividend of {net} on {ex} "
-                         f"({[divs[k]['amount'] for k in hits]}): review this correction")
-    divs[hits[0]]["amount"] = gross
+    for ex, listed, gross in MISSTATED_DIVIDENDS.get(symbol, ()):
+        hits = [k for k, v in divs.items() if dt.datetime.fromtimestamp(v["date"] + offset, dt.timezone.utc).date().isoformat() == ex]
+        if len(hits) != 1 or abs(divs[hits[0]]["amount"] - listed) > 1e-3:
+            raise ValueError(f"Yahoo's {symbol} list no longer holds exactly one dividend of {listed} on {ex} "
+                             f"({[divs[k]['amount'] for k in hits]}): review this correction")
+        divs[hits[0]]["amount"] = gross
     return data
 
 

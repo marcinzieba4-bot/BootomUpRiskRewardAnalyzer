@@ -82,3 +82,14 @@ server https://echanges.dila.gouv.fr/OPENDATA/AMF/ is open (Licence Ouverte 2.0:
 Also closed, by robots.txt or terms (found by ADS and AIR, 2026-12-24): finanzen.net, onvista.de, investegate.co.uk, hugin.info, marketscreener.com,
 uk.finance.yahoo.com news, fashionnetwork.com, ots.at, globenewswire.com, financialreports.eu, annualreports.com. Read a site's terms as well as its
 robots.txt before you open a document. Open: www.cnmv.es (releases of companies listed in Madrid), www.presseportal.ch, news.europawire.eu.
+
+TERMS, NOT ONLY ROBOTS.TXT (2026-12-24). An open robots.txt is not enough: read the legal notice or terms of use of the company whose document it is, whatever
+host stores the file. A ban on text and data mining, on automated extraction or on use for AI closes the site and every file it links, on any host. Read on
+2026-12-24 by the coordinating session:
+- Closed: Siemens (www.siemens.com, press.siemens.com, assets.new.siemens.com, its files on assets.ctfassets.net): terms A.1.1, A.4.2 and A.6.2 ban text and data
+  mining and automated extraction for analysis or AI. Airbus (www.airbus.com): its terms strictly prohibit extracting any content to another medium. EQS's own
+  websites (www.eqs.com, www.eqs-news.com).
+- No such clause: adidas (company.adidas.com), Mercedes-Benz (group.mercedes-benz.com), Schneider (www.se.com), bnains.org, presseportal.ch (free for editorial use),
+  EuropaWire (a licence for press releases), Rheinmetall (its imprint; the reports it links on irpages2.eqs.com are its own, and EQS's clause speaks of EQS's website
+  and content). An ordinary copyright notice is no such clause: we take figures, not texts.
+Say in the README which terms you read, on which day, and what they say.

@@ -5697,6 +5697,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2009 on charges are words. Signals: contractual backlog, revenue, commercial deliveries, diluted EPS, operating margin; rule T over 1997-2006. CYCLICAL on the 10-K's own word; no theme in scope; six
   later names join the anachronism list. CHEAP and BUY on 94 dates, RICH on the 11 from 2009-10-22, when the guide falls to $1.35-1.55 with the 787 and 747 charges in it: on the guide before them all 11 are CHEAP.
   The next range must test FY2009 for one-offs first. Any BA profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "BA").
+  2010-2013: 209 more weekly dates to 2013-12-31, none refused (`gen_ba_2010.py`). FY2009 is excluded as the latest year (charges of $3.58 a share against $1.87; "10-yr ex-FY09"), its revenue and shares stay.
+  2011 is the company's $4.81 before a tax settlement; 2010 ($4.46) and 2012 ($5.11) are GAAP. Core EPS, printed from 2013-01-30, leaves out pension cost, which recurs: display only, and the anchor
+  stays the GAAP guide (32 classes on the core guide). CLOUD is read as out of scope; the builder refuses dates from 2015-01-01 until the later themes are read. RICH 85, CHEAP 80, FAIR 44:
+  CHEAP nearly all of 2012, RICH from May 2013. Half the classes move with the P/E window or the signals (README, "BA 2010-2013").
 <!-- BA notes end -->
 <!-- ETN notes start -->
   ETN (Eaton Corporation, NYSE: ETN, CIK 31277) is in staging for 2008-2009: 105 weekly dates, 2008-01-04 to 2009-12-31, none refused. Calendar year; the EMR
@@ -5704,6 +5708,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   so it is display only. Current-year EPS is the midpoint of the net income per share guide. BASE is the company's end-market outlook plus the dollars by which it expects to outgrow
   them; a next-quarter outlook comes first. The Axcelis shares paid on 2000-12-29 are a distribution: Yahoo's 10000:8677 is undone for the days before 2001-01-02. The builder refuses
   dates from 2011-03-01 (Yahoo's next factor). Before extending, read "Extending to 2010 and later" in the README section. FINDINGS.md and every outcome.json are hindsight.
+  2010-2013: 209 weekly dates, 2010-01-08 to 2013-12-31, none refused (314 in all). The company is Eaton Corporation plc (CIK 1551182) from 2012-11-30. The builder converts per-share facts
+  across the 2-for-1 split of 2011-03-01 (the FY2010 10-K is already on the new basis, `split_basis`) and refuses any other factor in Yahoo's series that the sheet does not hold. 2013's guides are
+  operating earnings less the integration charges in dollars, after tax per share. BASE leaves out acquisitions (Cooper Industries) and currency. 2009's EPS sets a BEAR case of -65% a year. Before
+  extending, read "Extending to 2014 and later" in the README section.
+  2014-2017: 208 weekly dates, 2014-01-10 to 2017-12-29, none refused (522 in all). BASE is the company's organic sales outlook from 2015 (its currency effect sizes the segment bridge only). 2014 stays as reported
+  ($3.76, with $.70 of litigation settlements and a gain); Q3 2017 leaves out the gain on the joint venture with Cummins, because the release prints EPS without it alone. The FY2016 10-K has five years, so 2007-2011
+  come from the FY2015 one. RICH 194, FAIR 14: BEAR of -65% a year and the shares issued for Cooper weigh on every date. Before extending, read "Extending to 2018 and later" in the README section.
 <!-- ETN notes end -->
 <!-- RTX notes start -->
   RTX (United Technologies Corporation, NYSE: UTX in this range, CIK 101829; RTX is only the series key), the hundred-and-sixtieth ticker, sits in `staging/retrospective/RTX`
@@ -5714,16 +5725,24 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Carrier, Pratt & Whitney and total revenues, the segment and the pre-tax margin; rule T over 1997-2006. CYCLICAL; no theme in scope; eight later names join the anachronism list. CHEAP 80, RICH 22, FAIR 3;
   BUY on 96 dates, all the RICH ones included. The signals move most classes (17 at BEAR, 25 at XBULL). A later range starts with the Q4 2009 release (2010-01-27), where `STOP` refuses dates. Any 2026
   profile or report on RTX in the repository is never an input (retro/README.md, "RTX"; `FINDINGS.md` is hindsight).
+  2010-2013: 209 more dates, 2010-01-08 to 2013-12-31, none refused (`gen_rtx_2010.py` runs `gen_rtx.py` inside; do not run the old one alone). Revenues become net sales with the Q4 2010 release. The 8-K of 2012-03-15 is a
+  vintage (2011 from continuing operations, $5.30) and carries the first 2012 guide with Goodrich; before it the guide is the base business alone. The FY2012 10-K recasts 2008-2011. 1999 leaves with the Q4 2009 release; 2009 ($4.12, then
+  $4.00) sets BEAR from there on. From Q1 2012 the first signal is UTC Climate, Controls & Security (Carrier with UTC Fire & Security) on Carrier's thresholds. CLOUD out of scope. RICH 98, FAIR 56, CHEAP 55. The signals move 110 classes at
+  BEAR and 124 at XBULL; the $0.46 of 2009 charges moves 48. The next range starts with the Q4 2013 release (2014-01-22), where `STOP` now stands.
 <!-- RTX notes end -->
 <!-- SIE notes start -->
-  SIE (Siemens AG, Xetra, euros; 2008-2009, 105 weekly dates, 2008-01-04 to 2009-12-30, none refused). Facts only from its 20-Fs and results 6-Ks (CIK 1135644).
+  SIE (Siemens AG, Xetra, euros; 2008-2013, 314 weekly dates, 2008-01-04 to 2013-12-30, none refused). Facts only from its 20-Fs and results 6-Ks (CIK 1135644).
   Fiscal years end on 30 September. EPS is diluted, continuing operations, from the latest 20-F public on the date: German GAAP FY1998, U.S. GAAP FY1999-FY2004, IFRS from
   FY2005. FY2000 and FY2001 use the company's EPS without special items (2.97 and 0.10); the 0.10 is kept by the near-zero rule, so BEAR, XBULL and the size of the gap carry no
-  information until it leaves with the Q4 FY2010 release. FY2008 fails the one-off test and is excluded with its days (53 classes: the largest call), so FY2007's 3.99 stands for
+  information until it leaves with the Q4 FY2011 release (2011-11-10). FY2008 fails the one-off test and is excluded with its days (53 classes: the largest call), so FY2007's 3.99 stands for
   FY2009; FY2010 uses the outlook of +20% on income from continuing operations (3.40). BASE is the release's revenue growth adjusted for currency and portfolio effects.
   Signals: new orders, segment profit margin (Group profit from Operations, then Total Sectors profit), revenue, gross and pre-tax margins. CHEAP 100, RICH 5.
   Prices: two factors Yahoo does not list are restored in retro_tool.py; the builder stops at the first (2013-07-08) until it is encoded. No SEC filings after 2014-05-16.
   Before the firewall: ln -sfn SIE.DE.json retro/.cache/SIE.json. Method, sources and checks: retro/README.md, "SIE". Outcomes and FINDINGS.md are hindsight only.
+  2010-2013 (`gen_sie_2010.py` runs `gen_sie.py` in memory): 209 dates, CHEAP 141, RICH 58, FAIR 10. Current-year EPS is the outlook for income from continuing operations over the
+  latest print's shares; words and one-sided bounds ("at least") keep the last figure. Each 20-F recasts the past (Osram, IT business, solar, water, IAS 19R). FY2001-FY2010's
+  CAGR makes BULL +52.6% a year from 2010-11-12 to 2011-11-04: read only BASE, the percentile and the class. The four Sectors of 2011-12-02 are a vintage; the OSRAM
+  spin-off (2013-07-08) is a distribution, earlier closes as traded; CLOUD is out of scope. The five-year window (52 classes) and FY2008's exclusion (37) move most.
 <!-- SIE notes end -->
 <!-- SU notes start -->
   SU (Schneider Electric SA, Euronext Paris: SU, Yahoo SU.PA, euros; not Suncor), the hundred-and-sixty-second ticker, sits in `staging/retrospective/SU` (2008-2009, 105 dates). No SEC filings:
@@ -5759,12 +5778,19 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   The Annual Report 2009 restates 2008 to 4.09 and brings a loss for 2009 (-1.60): the next range decides both by the loss-year rules.
 <!-- RHM notes end -->
 <!-- ORLY notes start -->
-  ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2009-12-31, 105 dates,
+  ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2017-12-29, 522 dates,
   none refused). Its builder is `retro/build_orly.py` (the TGT builder on a calendar year), its sheet comes from `retro/generators/orly/gen_orly.py`. EPS takes the company's figures without one-off
   items: 2004 $1.09, 2005 $1.41, 2008 $1.64 (reported $1.48), and the guides of 2008-2009 on the same basis. The releases guide EPS and comparable store sales, never total sales, so BASE is the
   latest quarter's sales growth. CSK Auto (closed 2008-07-11) stays in it as published: BASE runs +65% to +82%/yr from Q3 FY08 to Q2 FY09. That call holds 29 classes that comparable store sales
   would make RICH or FAIR. Releases count from EDGAR's acceptance, up to three trading days after the evening they were announced for. No dividend; the share count grows.
-  CHEAP and BUY on all 105 dates. Next: the Q4 FY09 release and the FY2009 10-K. Outcomes and FINDINGS.md are hindsight only.
+  CHEAP and BUY on all 105 dates of 2008-2009. Outcomes and FINDINGS.md are hindsight only.
+  2010-2013 (README "ORLY 2010-2013", `gen_orly_2010.py`, 209 dates): EPS and operating margin at the company's figures without one-offs: 2009 $2.26, 2010 $3.05
+  (CSK investigation, note gain), 2011 $3.81 (refinancing), 2012 $4.75 as reported. Sales in dollars and operating margin are guided from the Q4 FY10 release (2011-02-23): growth on last
+  year's sales and a guided step; before it the latest quarter's growth. Share repurchases since January 2011 are dated text; the ten-year share count still grows. 140 CHEAP, 52 RICH, 17 FAIR.
+  2014-2017 (README "ORLY 2014-2017", `gen_orly_2014.py`, 208 dates): EPS as reported ($6.03, $7.34, $9.17, $10.73); no adjusted figure is published. The 2017 guides include the
+  tax benefit of share-based pay (without it six classes move). Every release guides sales, margins and EPS. ECOMMERCE is read on each 10-K (`theme_reads`) and stays off the
+  watch list: only the FY2016 10-K names online retailers, in its list of competitors and in no risk factor (the LOW rule). 167 RICH, 32 CHEAP (all in 2017), 9 FAIR.
+  Next: the Q4 FY17 release and the FY2017 10-K (the tax law of December 2017); EV and CRYPTO need a reading from 2020.
 <!-- ORLY notes end -->
 <!-- ADS notes start -->
   ADS (adidas AG, Xetra: ADS, Yahoo ADS.DE, euros), the hundred-and-sixty-sixth ticker, sits in `staging/retrospective/ADS` (2008-2009; README "ADS",
@@ -5775,6 +5801,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Outlooks are words and one-sided bounds, no field; the "approaching 10.0%" operating margin of November 2008 is a guided step. BASE is
   currency-neutral sales growth for the year so far. Signals as NKE's: the adidas brand's order backlogs, gross margin, currency-neutral sales,
   inventories less sales, operating margin. CHEAP 26 (every date from 2008-11-07), FAIR 6, RICH 3 (spring 2008).
+  2010-2013 (`gen_ads_2010.py`, AD11-AD18): 46 of 209 dates built, 163 refused (eleven interim releases, two results days, the outlook change of 2013-09-19). EPS €1.22, 2.71, 3.20
+  (€2.93 restated from the Annual Report 2012), 2012 €3.78 before goodwill impairment (€2.52 with it). From 2010 the midpoint of the company's EPS range is the current-year EPS and
+  its operating margin the guided step. No order backlog figure since the Annual Report 2009: n/r. RICH 43, FAIR 3: 2009's -60% EPS is every date's BEAR case (without it 18 classes move
+  to CHEAP). finanzen.net, onvista.de, investegate.co.uk and hugin.info are closed to us. Outcomes and FINDINGS.md are hindsight only.
 <!-- ADS notes end -->
 <!-- MBG notes start -->
   MBG (Daimler AG in these years, DaimlerChrysler AG to October 2007; Xetra: DAI, Yahoo MBG.DE, euros; CIK 1067318), the hundred-and-sixty-seventh ticker, sits in

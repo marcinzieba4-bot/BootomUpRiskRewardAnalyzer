@@ -3,10 +3,12 @@
 model dated before its publication changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
     python3 retro/generators/orly/controls_orly.py                              # facts of 2007-2009
+    python3 retro/generators/orly/controls_orly.py 2010-01-01 2013-12-31
+    python3 retro/generators/orly/controls_orly.py 2014-01-01 2017-12-31        # also each vintage's ECOMMERCE reading, from the later of its date and the theme's
 
 A print's control alters its comparable store sales and its quarter EPS (build_orly.py's check_print re-derives every rate from the raw
-figures), a Q4 print's also its full-year revenue; a vintage's its last year's EPS; a guide's its range, or its words; a step of
-the CSK Auto purchase its text.
+figures), a Q4 print's also its full-year revenue; a vintage's its last year's EPS; a guide's its range, or its words, and its
+revenue and margin ranges; a step of the CSK Auto purchase and a repurchase authorization their text.
 """
 import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -18,7 +20,7 @@ START, END = sys.argv[1:3] if len(sys.argv) > 2 else ("2007-01-01", "2009-12-31"
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = load_series("ORLY"), load_series("^GSPC")
-dates = weekly_dates(max(START, "2008-01-01"), END, sorted(raw), facts0["prints"])
+dates = weekly_dates(max(START, "2008-01-01") if START != "2014-01-01" else "2014-01-06", END, sorted(raw), facts0["prints"])
 tmp = tempfile.mkdtemp()
 
 
@@ -46,14 +48,24 @@ for i, v in enumerate(facts0["history_vintages"]):
         y = max(v["eps_normalized"])
         C.append((f"{v['fy_label']} vintage, its {y} EPS", v["published"],
                   lambda f, i=i, y=y: f["history_vintages"][i]["eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01})))
+        if "theme_reads" in v and any(d >= max(v["published"], "2015-01-01") for d in dates):
+            C.append((f"{v['fy_label']} vintage, its ECOMMERCE reading", max(v["published"], "2015-01-01"),
+                      lambda f, i=i: f["history_vintages"][i]["theme_reads"].update(ECOMMERCE=f["history_vintages"][i]["theme_reads"]["ECOMMERCE"] + " CTRL")))
 for i, g in enumerate(facts0["guides"]):
     if inside(g):
         k = next(k for k in ("eps_guide", "fy_words") if k in g)
         C.append((f"FY{g['fy']} guide of {g['published']} ({g['doc']}, {k})", g["published"],
                   lambda f, i=i, k=k: f["guides"][i].update({k: f["guides"][i][k] + " CTRL" if k == "fy_words" else [x + 0.1 for x in f["guides"][i][k]]})))
+        for k in ("rev_guide_usd_b", "op_margin_guide_pct"):
+            if k in g:
+                C.append((f"FY{g['fy']} guide of {g['published']} ({g['doc']}, {k})", g["published"],
+                          lambda f, i=i, k=k: f["guides"][i].update({k: [x + 0.1 for x in f["guides"][i][k]]})))
+for i, d in enumerate(facts0.get("capital", [])):
+    if inside(d):
+        C.append((f"repurchase authorization of {d['published']}, its text", d["published"], lambda f, i=i: f["capital"][i].update(text=f["capital"][i]["text"] + " CTRL")))
 for i, d in enumerate(facts0["deal"]):
     if inside(d):
-        C.append((f"CSK Auto step of {d['published']}, its text", d["published"], lambda f, i=i: f["deal"][i].update(text=f["deal"][i]["text"] + " CTRL")))
+        C.append((f"step of {d['published']}, its text", d["published"], lambda f, i=i: f["deal"][i].update(text=f["deal"][i]["text"] + " CTRL")))
 base = build_all(facts0)
 
 

@@ -10,14 +10,16 @@ facts and NKE's choice of signals. For each as-of date the builder
 
 The method r2 inputs map as follows (retro/README.md, "ADS"):
   - EPS is diluted EPS as published, from continuing operations for 2004 and 2005, per share after the split of June 2006,
-  - current-FY EPS: every target is a growth rate or a one-sided bound ("at least 15 %"), so none gives a field and the last full year's stands,
+  - current-FY EPS: the midpoint of the latest range in euros (Annual Report 2009 on); before, every target was a growth rate or a one-sided bound
+    ("at least 15 %"), so none gives a field and the last full year's stands,
   - forward revenue growth: outlooks are words, so the latest currency-neutral sales growth, for the months of the year so far,
-  - guided margin step: the operating margin the latest print names as a level ("approaching 10.0%"), from the last full year's; a bound gives none,
+  - guided margin step: the operating margin named as a level ("approaching 10.0%") or a range (its midpoint), from the last full year's; a bound gives none,
+  - 2012 enters without its goodwill impairment, the company's own figure; order backlogs have had no figure since the Annual Report 2009: not reported,
   - a print is an annual report or a release of the year so far; an annual report is the Q4 print and the vintage at once,
   - a date whose latest published print was not reached is refused (UNREACHED, from the fact sheet's 'unreached_prints'),
   - Yahoo's rows without volume (exchange holidays) are no trading days.
 
-  python3 retro/build_ads.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_ads.py --weekly 2008-01-01 2009-12-31; python3 retro/build_ads.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_ads.py --gate-md          # staging/retrospective/ADS/GATE.md
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ADS/20*/ --no-index
 """
@@ -47,9 +49,13 @@ RULE_T_KEYS = {"backlog": (1, False), "gross_margin": (10, False), "sales_cn": (
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "span", "sales_b", "sales_pct", "cn_pct", "backlog_pct", "gross_margin", "gross_margin_bp",
               "op_margin", "op_margin_bp", "inventory_pct", "inventory_gap", "eps", "eps_prior", "eps_pct", "shares_m", "margin_guide", "next_print"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words"}
+GUIDE_FIELDS = {"eps", "op_margin"}      # numeric fields, each a [low, high] range; one figure named as a level is both
 NOTE_KEYS = {"kind", "published", "source", "text"}
-NOTE_KINDS = ("buyback", "reebok", "next_year", "ashworth")
-THEME_SCOPES = {}      # what each live theme beside OFFSHORE displaces: filled when one goes live inside a range (none before 2012-10-30)
+NOTE_KINDS = ("prelim", "buyback", "reebok", "next_year", "ashworth", "bond", "shares", "goodwill", "india")
+NOTES_EXPIRE = "2010-01-01"      # from the Annual Report 2009 on, a note lasts until the next annual report, as a 10-K's wording does (method r2)
+THEME_SCOPES = {"CLOUD": "on-premise hardware, storage and databases"}      # what each live theme beside OFFSHORE displaces
+# the template's wording of 2008-2009 that later reports do not bear out, replaced in the models of the Annual Report 2009 and later vintages
+LATER_WORDING = (("North America and Reebok shrink", "Demand weakens in large markets"),)
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")
 
 
@@ -187,10 +193,15 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── the outlook for the current fiscal year: words, a one-sided bound or a range for the gross margin (a component): no field ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     for g in guides:
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet")
+        assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_FIELDS, (g["doc"], "a guide field with no encoding yet")
     ga = guides[-1] if guides else None
+    field = {k: next((g for g in reversed(guides) if k in g), None) for k in GUIDE_FIELDS}      # the last numeric range of each field stands
     eps_now = eps_hist[last_fy]                    # the last full year's EPS stands (the rollover rule)
     eps_label = f"{fy_e}: no EPS target in euros, FY{last_fy % 100:02d}'s €{money(eps_now)} diluted stands"
+    if field["eps"]:
+        lo, hi = field["eps"]["eps"]
+        eps_now = round((lo + hi) / 2, 4)
+        eps_label = f"{fy_e}: midpoint of the €{lo:.2f} to €{hi:.2f} range ({field['eps']['doc']})"
     fwd = [latest["cn_pct"]] * 2
     fwd_label = f"no {fy_now} sales outlook in numbers, currency-neutral sales growth in the {latest['span']}"
     fwd_short, fwd_period = f"{latest['span']}, currency-neutral", latest["span"]
@@ -198,14 +209,18 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_rev_label = f"currency-neutral sales growth in the {latest['span']}, applied to the year"
     fy_rev_b = last_rev * (1 + sum(fwd) / 200)
     guide_use = f"the {latest['margin_guide']}% operating margin is the guided step, no other field" if latest["margin_guide"] is not None and latest["fy"] == cur_fy else "no field filled"
+    margin_guide = latest["margin_guide"] if latest["fy"] == cur_fy else None      # a level named by the latest print for the current year
+    if field["op_margin"]:
+        margin_guide = round(sum(field["op_margin"]["op_margin"]) / 2, 2)
+        guide_use = f"the {margin_guide:g}% operating margin is the guided step" + (", the EPS range's midpoint the current-year EPS" if field["eps"] else "")
     guide_text = f"{fy_now} outlook ({ga['doc']}): {ga['words']} ({guide_use})" if ga else f"{fy_now}: no outlook yet"
-    margin_guided = latest["margin_guide"] is not None and latest["fy"] == cur_fy      # a level named by the latest print for the current year
-    fy_margin_base = latest["margin_guide"] if margin_guided else h["prev_fy_op_margin"]
+    margin_guided = margin_guide is not None
+    fy_margin_base = margin_guide if margin_guided else h["prev_fy_op_margin"]
     # the latest dated note of each kind: the share buyback, Reebok, the words for the year after, Ashworth
     kinds = {}
     for n in facts["notes"]:
         assert set(n) == NOTE_KEYS and n["kind"] in NOTE_KINDS, (n, "a note with no encoding yet")
-        if n["published"] <= as_of:
+        if n["published"] <= as_of and not (h["published"] >= NOTES_EXPIRE and n["published"] < h["published"]):
             kinds[n["kind"]] = n
     notes = [kinds[k] for k in NOTE_KINDS if k in kinds]
 
@@ -246,6 +261,8 @@ def build(as_of, facts, raw, spx, engine, out):
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
     key_tail = ("Cancelled orders, discounts to clear stock and a weaker Reebok drive the\n  decline; the bear needs the adidas brand to stop covering them.")
+    if h["published"] >= NOTES_EXPIRE:
+        key_tail = "Cancelled orders and discounts to clear stock would drive a decline; the\n  bear needs growth in the emerging markets and own shops to stop covering it."
     theme_summary = "no disruption theme has dated evidence"
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
     # a theme that goes live inside a later range is read on the words of the annual report in force first
@@ -259,7 +276,10 @@ def build(as_of, facts, raw, spx, engine, out):
     why = (h["why"] + f"; no disruption theme in the registry is live for a sporting goods company on this date ({scoped}), "
            "so the watch list is empty")
     cat3 = f"(3) The {fy_now} outlook: {ga['words']} ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
-    cat4 = (f"(4) Order backlogs — the adidas brand {latest['backlog_pct']:+g}% currency-neutral at the end of the {latest['span']}, against inventories "
+    doc = {"Q4": "annual report", "Q2": "half-year report"}.get(latest["quarter"][:2], "release")
+    cat4 = (f"(4) Inventories — {latest['inventory_pct']:+.1f}% at the end of the {latest['span']}, against sales {latest['sales_pct']:+.1f}% in euros; the {doc} gives no order backlog figure"
+            if latest["backlog_pct"] is None else
+            f"(4) Order backlogs — the adidas brand {latest['backlog_pct']:+g}% currency-neutral at the end of the {latest['span']}, against inventories "
             f"{latest['inventory_pct']:+.1f}% (sales {latest['sales_pct']:+.1f}% in euros)")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -284,10 +304,14 @@ def build(as_of, facts, raw, spx, engine, out):
     latest_keys = ("quarter", "release", "span", "sales_b", "sales_pct", "cn_pct", "backlog_pct", "gross_margin", "gross_margin_bp", "op_margin", "op_margin_bp",
                    "inventory_pct", "inventory_gap", "eps", "eps_prior", "eps_pct")
     shares = {int(k): v for k, v in h["shares_m"].items()}
-    volumes = f"Order backlogs: the adidas brand {latest['backlog_pct']:+g}% currency-neutral at the end of the period, as stated; inventories {latest['inventory_pct']:+.1f}%"
+    volumes = f"Order backlogs: no figure in the {doc}; inventories {latest['inventory_pct']:+.1f}%" if latest["backlog_pct"] is None else f"Order backlogs: the adidas brand {latest['backlog_pct']:+g}% currency-neutral at the end of the period, as stated; inventories {latest['inventory_pct']:+.1f}%"
     lead_name, lead_v = max(((n, v) for n, v, _ in groups), key=lambda x: x[1])
     lead = lead_v / sum(v for _, v, _ in groups) * 100
-    debt = f"net borrowings €{h['net_debt_b']:.2f}B"
+    debt = f"net borrowings €{h['net_debt_b']:.2f}B" if h["net_debt_b"] >= 0 else f"net cash €{-h['net_debt_b']:.2f}B"
+    if h["published"] >= NOTES_EXPIRE:
+        for old, new in LATER_WORDING:
+            assert engine.count(old) == 1, old
+            engine = engine.replace(old, new)
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -383,15 +407,15 @@ CATALYST_4      = {R(cat4)}
     return tag, latest["quarter"], stage
 
 
-def gate_md(facts, raw, start="2008-01-01", end="2009-12-31"):
+def gate_md(facts, raw, start="2008-01-01", end="2013-12-31"):
     """GATE.md: every weekly date and the reason it is refused, or that it is built."""
     every = _weekly_dates(start, end, sorted(raw), facts["prints"] + facts["unreached_prints"])
     rows = [(d, unreached(facts, d)) for d in every]
     no = sum(bool(g) for _, g in rows)
     out = ["# ADS: the buildability gate", "",
            "Generated by `retro/build_ads.py --gate-md` (retro/README.md, \"ADS\"). Each weekly date (Xetra's trading days: the week's last, or in a results week the first after the",
-           "report) and the reason it is refused, or that its model is in this folder. Every refusal is data reachability: the latest print published by then is one of six interim",
-           "releases that no permitted source holds, and a model would have named an older print as the latest.", "", f"{len(rows)} weekly dates: {len(rows) - no} built, {no} refused.", "",
+           "report) and the reason it is refused, or that its model is in this folder. Every refusal is data reachability: the latest print or outlook",
+           "published by then is in a document that no permitted source holds, and a model would have named an older one as the latest.", "", f"{len(rows)} weekly dates: {len(rows) - no} built, {no} refused.", "",
            "| Print not reached | Released | Counts from | Dates refused |", "|---|---|---|---:|"]
     out += [f"| {u['what']} | {u['released']} | {u['published']} | {sum(g is u for _, g in rows)} |" for u in facts["unreached_prints"]]
     out += ["", "```"] + [f"{d}  " + (f"refused: the {g['what']} of {g['released']} were not reached" if g else "built") for d, g in rows] + ["```", ""]
@@ -405,7 +429,7 @@ def main():
     ap.add_argument("dates", nargs="*")
     ap.add_argument("--weekly", nargs=2, metavar=("START", "END"))
     ap.add_argument("--out", default=OUT, help="output folder (default staging/retrospective/ADS)")
-    ap.add_argument("--gate-md", action="store_true", help="write GATE.md: every weekly date of 2008-2009, refused or built")
+    ap.add_argument("--gate-md", action="store_true", help="write GATE.md: every weekly date of 2008-2013, refused or built")
     a = ap.parse_args()
     with open(FACTS, encoding="utf-8") as fh:
         facts = json.load(fh)

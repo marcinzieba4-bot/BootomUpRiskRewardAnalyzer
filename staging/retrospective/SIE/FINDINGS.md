@@ -1,4 +1,4 @@
-# SIE 2008-2009: findings (HINDSIGHT)
+# SIE: findings (HINDSIGHT), 2008-2009 first, 2010-2013 below
 
 **Everything below is hindsight.** It was written after the 105 models were built, validated, firewalled, committed and pushed (retro/README.md, "SIE"). These are hypotheses
 for the live model, to be tested on other tickers and periods. None may feed `retro/facts/SIE.json`, `retro/build_sie.py`, the engine or any rule of any ticker (CLAUDE.md, "Tickers are
@@ -68,3 +68,115 @@ drawdown -65.7 -31.7
 1y range 18.5 79.4 excess 2y -6.4 69.3
 
 drawdown -35.1 -12.2
+
+# SIE 2010-2013: findings (HINDSIGHT)
+
+**Everything below is hindsight**, written after the 209 models of 2010-2013 were built, validated, firewalled, committed and pushed. The limits above hold here too: hypotheses only, SPY in dollars, overlapping weeks.
+
+## What happened, in one paragraph
+
+The share rose from €66.95 (2010-01-08) to a weekly close of €99.38 on 2011-04-01, fell to €64.85 on 2012-06-01 and ended 2013 at €99.29. Two-year returns, dividends and the OSRAM shares in, ran from -14.4% to +66.7%.
+67 of the 209 dates cleared the 15%/yr hurdle and 26 beat SPY. The call check held on 125: 52 of 58 RICH, 7 of 10 FAIR, 66 of 141 CHEAP.
+
+## Observations (hypotheses)
+
+1. **RICH was the better label.** Its 58 dates returned a median +4.0% over two years and one cleared the hurdle. The six misses all date from January and February 2010.
+2. **CHEAP was wrong for its first eight months.** On the 37 dates from 2010-11-12 to 2011-07-22 no call held. The model had just raised current-year EPS from €3.39 to €6.15 on the company's outlook
+   and compared it with a ten-year median P/E of about 20x. The multiple fell instead. Hypothesis: for a cyclical company a low P/E on a sharply raised outlook deserves less weight than the same P/E on flat earnings.
+3. **CHEAP worked when the outlook had just been cut.** The 13 dates after the cut of 2012-04-25 all cleared the hurdle (median +59.0%). So did the 8 dates after the Q4 FY2011 release (median +47.1%), at 8.9x to 9.7x earnings that held a €1.0 billion
+   disposal gain. Even without the gain the class is the same.
+4. **The tier separated 2013.** BUY returned a median +35.9%, ACCUMULATE +30.7%, WATCHLIST +14.5%, AVOID +2.5%.
+5. **Bounds and words cost nothing in 2011-2012.** Reading "at least €7.5 billion" as a figure changes no class. At the end of 2013 the bound of "at least 15%" kept 9 dates RICH that a figure would call FAIR; they returned -4.3% to +6.1%.
+6. **One company, about two cycles.** The dates of 2010-2013 hold only a handful of independent two-year periods.
+
+## Tables
+
+### 2010 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2010-01-08 to 2010-11-05) | 44 | +7.3% | -7.1% to +32.2% | 1 | 5 | +3.7% | 38 |
+| class CHEAP, legacy tier BUY (2010-11-12 to 2010-12-30) | 8 | -4.3% | -7.0% to -1.2% | 0 | 0 | -18.2% | 0 |
+| FY10E €3.4 (2010-01-08 to 2010-07-23) | 29 | +7.3% | -7.1% to +32.2% | 1 | 5 | +7.9% | 23 |
+| FY10E €3.39 (2010-07-30 to 2010-11-05) | 15 | +6.7% | +0.1% to +12.1% | 0 | 0 | -5.6% | 15 |
+| FY11E €6.15 (2010-11-12 to 2010-12-30) | 8 | -4.3% | -7.0% to -1.2% | 0 | 0 | -18.2% | 0 |
+| latest print Q4 FY09 (2010-01-08 to 2010-01-22) | 3 | +20.1% | +20.1% to +27.1% | 0 | 3 | +26.1% | 0 |
+| latest print Q1 FY10 (2010-01-27 to 2010-04-23) | 13 | +17.7% | +2.4% to +32.2% | 1 | 2 | +18.1% | 10 |
+| latest print Q2 FY10 (2010-04-30 to 2010-07-23) | 13 | -1.5% | -7.1% to +7.3% | 0 | 0 | +2.6% | 13 |
+| latest print Q3 FY10 (2010-07-30 to 2010-11-05) | 15 | +6.7% | +0.1% to +12.1% | 0 | 0 | -5.6% | 15 |
+| latest print Q4 FY10 (2010-11-12 to 2010-12-30) | 8 | -4.3% | -7.0% to -1.2% | 0 | 0 | -18.2% | 0 |
+
+3y (52 dates with one): 0 of 52 cleared, 1 beat SPY; range +13.3% to +40.4%
+
+1y range -20.5 56.7 excess 2y -37.0 4.4
+
+drawdown -36.5 -35.1
+
+### 2011 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2011-01-07 to 2011-12-30) | 52 | -1.3% | -14.4% to +55.8% | 17 | 0 | -14.9% | 17 |
+| FY11E €6.15 (2011-01-07 to 2011-01-21) | 3 | -2.3% | -3.4% to -0.4% | 0 | 0 | -18.5% | 0 |
+| FY11E €6.14 (2011-01-26 to 2011-04-29) | 14 | -9.5% | -14.4% to -0.4% | 0 | 0 | -21.0% | 0 |
+| FY11E €6.12 (2011-05-05 to 2011-11-04) | 27 | +21.8% | -11.2% to +50.4% | 9 | 0 | +5.1% | 9 |
+| FY12E €7.73 (2011-11-11 to 2011-12-30) | 8 | +47.1% | +38.6% to +55.8% | 8 | 0 | +16.9% | 8 |
+| latest print Q4 FY10 (2011-01-07 to 2011-01-21) | 3 | -2.3% | -3.4% to -0.4% | 0 | 0 | -18.5% | 0 |
+| latest print Q1 FY11 (2011-01-26 to 2011-04-29) | 14 | -9.5% | -14.4% to -0.4% | 0 | 0 | -21.0% | 0 |
+| latest print Q2 FY11 (2011-05-05 to 2011-07-22) | 12 | -5.1% | -11.2% to -0.9% | 0 | 0 | -15.2% | 0 |
+| latest print Q3 FY11 (2011-07-29 to 2011-11-04) | 15 | +34.0% | -1.5% to +50.4% | 9 | 0 | +13.9% | 9 |
+| latest print Q4 FY11 (2011-11-11 to 2011-12-30) | 8 | +47.1% | +38.6% to +55.8% | 8 | 0 | +16.9% | 8 |
+
+3y (52 dates with one): 8 of 52 cleared, 0 beat SPY; range +8.2% to +69.8%
+
+1y range -27.1 25.4 excess 2y -40.1 -0.6
+
+drawdown -36.5 -20.9
+
+### 2012 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2012-01-06 to 2012-11-30) | 48 | +39.8% | +18.8% to +66.7% | 37 | 19 | +27.1% | 37 |
+| class CHEAP, legacy tier ACCUMULATE (2012-12-07 to 2012-12-28) | 4 | +26.2% | +22.3% to +28.3% | 0 | 0 | +18.9% | 0 |
+| FY12E €7.73 (2012-01-06 to 2012-04-20) | 16 | +40.6% | +25.0% to +50.9% | 15 | 7 | +19.1% | 15 |
+| FY12E €6.04 (2012-04-26 to 2012-07-20) | 13 | +59.0% | +46.8% to +66.7% | 13 | 11 | +41.5% | 13 |
+| FY12E €6.03 (2012-07-27 to 2012-11-02) | 15 | +33.4% | +18.8% to +52.6% | 9 | 1 | +27.1% | 9 |
+| FY13E €5.45 (2012-11-09 to 2012-12-28) | 8 | +27.2% | +21.6% to +31.7% | 0 | 0 | +22.9% | 0 |
+| latest print Q4 FY11 (2012-01-06 to 2012-01-20) | 3 | +42.4% | +40.4% to +42.6% | 3 | 0 | +13.6% | 3 |
+| latest print Q1 FY12 (2012-01-25 to 2012-04-20) | 13 | +39.8% | +25.0% to +50.9% | 12 | 7 | +19.1% | 12 |
+| latest print Q2 FY12 (2012-04-26 to 2012-07-20) | 13 | +59.0% | +46.8% to +66.7% | 13 | 11 | +41.5% | 13 |
+| latest print Q3 FY12 (2012-07-27 to 2012-11-02) | 15 | +33.4% | +18.8% to +52.6% | 9 | 1 | +27.1% | 9 |
+| latest print Q4 FY12 (2012-11-09 to 2012-12-28) | 8 | +27.2% | +21.6% to +31.7% | 0 | 0 | +22.9% | 0 |
+
+3y (52 dates with one): 19 of 52 cleared, 4 beat SPY; range +16.7% to +67.7%
+
+1y range 7.3 34.2 excess 2y -30.7 14.7
+
+drawdown -20.9 -12.5
+
+### 2013 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier ACCUMULATE (2013-01-04 to 2013-07-26) | 16 | +30.7% | +21.4% to +35.6% | 2 | 0 | +19.0% | 2 |
+| class CHEAP, legacy tier BUY (2013-01-24 to 2013-07-05) | 13 | +35.9% | +28.3% to +42.7% | 10 | 2 | +24.3% | 10 |
+| class FAIR, legacy tier ACCUMULATE (2013-07-19 to 2013-07-19) | 1 | +21.9% | +21.9% to +21.9% | 0 | 0 | +13.5% | 1 |
+| class FAIR, legacy tier WATCHLIST (2013-08-01 to 2013-09-27) | 9 | +14.5% | -3.9% to +26.3% | 0 | 0 | +12.2% | 6 |
+| class RICH, legacy tier AVOID (2013-10-04 to 2013-12-30) | 14 | +2.5% | -5.6% to +6.1% | 0 | 0 | -0.8% | 14 |
+| FY13E €5.45 (2013-01-04 to 2013-01-18) | 3 | +22.5% | +21.4% to +26.3% | 0 | 0 | +16.2% | 0 |
+| FY13E €5.62 (2013-01-24 to 2013-04-26) | 14 | +35.9% | +27.6% to +42.7% | 9 | 2 | +21.6% | 9 |
+| FY13E €5.33 (2013-05-03 to 2013-07-26) | 13 | +30.7% | +21.9% to +34.8% | 3 | 0 | +21.4% | 4 |
+| FY13E €4.74 (2013-08-01 to 2013-11-01) | 14 | +5.6% | -5.6% to +26.3% | 0 | 0 | +8.6% | 11 |
+| FY14E €4.8 (2013-11-08 to 2013-12-30) | 9 | +2.5% | -4.3% to +6.1% | 0 | 0 | -3.1% | 9 |
+| latest print Q4 FY12 (2013-01-04 to 2013-01-18) | 3 | +22.5% | +21.4% to +26.3% | 0 | 0 | +16.2% | 0 |
+| latest print Q1 FY13 (2013-01-24 to 2013-04-26) | 14 | +35.9% | +27.6% to +42.7% | 9 | 2 | +21.6% | 9 |
+| latest print Q2 FY13 (2013-05-03 to 2013-07-26) | 13 | +30.7% | +21.9% to +34.8% | 3 | 0 | +21.4% | 4 |
+| latest print Q3 FY13 (2013-08-01 to 2013-11-01) | 14 | +5.6% | -5.6% to +26.3% | 0 | 0 | +8.6% | 11 |
+| latest print Q4 FY13 (2013-11-08 to 2013-12-30) | 9 | +2.5% | -4.3% to +6.1% | 0 | 0 | -3.1% | 9 |
+
+3y (53 dates with one): 0 of 53 cleared, 8 beat SPY; range +12.8% to +47.7%
+
+1y range -5.4 37.9 excess 2y -25.7 4.1
+
+drawdown -25.8 -18.8

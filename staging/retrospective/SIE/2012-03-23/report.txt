@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  SIE  ·  Siemens Aktiengesellschaft  ·  €77.36  ·  RETROSPECTIVE as of 2012-03-23
+  Signal: ◉ BUY   Ratio B: 0.16x   Adj gap: +0.79  [UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2012-03-23; latest print Q1 FY12 (released 2012-01-24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenues, EUR bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Energy                    €    25.5  €  25.5  €  24.7      +0.0      -0.8
+    +8.8% revenues in FY11
+  Industry                  €    20.1  €  20.1  €  19.5      +0.0      -0.6
+    +12.3% revenues in FY11
+  Infrastructure & Cities   €    17.4  €  17.4  €  16.9      +0.0      -0.5
+    +2.2% revenues in FY11
+  Healthcare                €    12.8  €  12.8  €  12.4      +0.0      -0.4
+    +1.2% revenues in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    75.8  €  75.8  €  73.5      +0.0      -2.3
+  FY2012E = FY11 €73.52B × (1 + 3.0%: Q1 FY12 revenue growth adjusted for currency and portfolio effects, applied to the year); split pro rata to FY11 total revenue of the four new Sectors, intersegment revenue included (6-K of 2011-12-02)
+  Q1 FY12 (released 2012-01-24): revenue €17.90B +1.7%; new orders -4.9%; Total Sectors profit margin 8.85% (-306.0bp);
+  gross margin 28.39% (-369.8bp); pre-tax margin 10.31% (-445.3bp); EPS €1.52 vs €2.05, diluted, continuing operations
+  Volume: orders €19.81B against €20.84B, book-to-bill 1.11; Total Sectors profit €1,601M against €2,088M
+  FY12 outlook (Q4 FY11 release): 'We set our goal for fiscal 2012 income from continuing operations based on the high level we achieved in the prior year, excluding the net positive effect of €1.0 billion related to Areva that lifted income to €7.0 billion in fiscal 2011.' — no figure for EPS or revenue
+
+  FY2012E EPS check:  €75.8B × 12.6% pre-tax × (1−24.1%) ÷ 0.875B  =  €8.26  (FY2012E: no EPS outlook, FY11's €7.73 stands)
+  FY2014E BEAR check: €75.8B × 12.6% ÷ 0.872B  =  €8.29  (scenario €4.71)
+  FY2014E BULL check: €73.5B × 13.0% ÷ 0.872B  =  €8.29  (scenario €9.60)
+  Every 1pp of pre-tax margin ≈ €0.66 EPS ≈ €13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  New orders growth                  -37.0%  ≥-13.0%   ≥11.0%   ≥20.0%     -4.9%  ◦ BASE  ██░░
+  Segment profit margin change      -540.0bp  ≥-230.0bp  ≥80.0bp  ≥310.0bp  -306.0bp  ⚠ BEAR  █░░░
+  Revenue growth                     -31.0%  ≥-12.0%    ≥8.0%   ≥19.0%     +1.7%  ◦ BASE  ██░░
+  Gross margin change               -470.0bp  ≥-200.0bp  ≥70.0bp  ≥270.0bp  -369.8bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -1650.0bp  ≥-750.0bp  ≥150.0bp  ≥480.0bp  -445.3bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   1.37 / 4.00  (back-solved from €77 + 15% hurdle)
+  SCA adjustment:    +0.31  ·  EPP-distance adj +0.20  →  Adj composite 2.16  →  Gap +0.79  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 new orders +15.6%, revenue +6.6%, segment profit margin 12.27%; Energy 34% of FY11 revenue; Q1 Total Sectors profit margin 8.85% (-306.0bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.0x FY12E vs a 19.2x 10-yr ex-FY08 median (7th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no FY12 revenue figure, Q1 FY12 revenue growth adjusted for currency and portfolio effects +3% vs a -0.2% 9-yr median  (+0.32 × 20%  =  +0.064)
+    +  FY11 year-end cash and cash equivalents €12.51B, FY11 free cash flow €5.88B, dividend €3.00 a year, no share buyback in fiscal 2011  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  New orders growth                    -4.9%    -37.0%  -32.1%  Large orders and short-cycle demand fall
+  Segment profit margin change      -306.0bp  -540.0bp  -234.0bp  Project charges, idle capacity
+  Revenue growth                       +1.7%    -31.0%  -32.7%  The order backlog stops converting
+  Gross margin change               -369.8bp  -470.0bp  -100.2bp  Price pressure and fixed costs
+  Pre-tax margin change             -445.3bp  -1650.0bp  -1204.7bp  Restructuring, legal costs, equity st…
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€91  (model)  /  €55 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: growth of new orders went from -2.0% (Q4 FY11) to -4.9% (Q1 FY12);
+  the bear case needs the segments' profit margin (-306.0bp on the year now) to
+  follow the orders down. Siemens' own report ties its markets to the investment cycle;
+  the bear needs a full backlog to stop covering for it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €7.73  (FY2012E: no EPS outlook, FY11's €7.73 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2002 11.6x, 2003 14.3x, 2004 16.5x, 2005 19.7x, 2006 19.2x, 2007 21.6x, 2008 13.3x, 2009 12.9x, 2010 9.8x, 2011 8.3x, 2012 9.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €100/share
+  Current €77 vs Updated EPP €100:  -23%  ✓ BELOW panic floor — deep-value zone
+  Bear €55 vs Updated EPP €100:  -45%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  New orders growth                          -13.0       -8.1   BASE floor (vs -5 now)
+  Segment profit margin change              -230.0      +76.0   BASE floor (vs -306 now)
+  Revenue growth                             -12.0      -13.7   BASE floor (vs +2 now)
+  Gross margin change                       -200.0     +169.8   BASE floor (vs -370 now)
+  Pre-tax margin change                     -750.0     -304.7   BASE floor (vs -445 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €7.73 × (1+1.2%)² = €7.92
+  At 19x P/E (conservative):  €150/share
+  + Cumul. dividends (2yr):  +€6.18/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €150  (▲73 from €77)
+  Conservative total return:  +102% over 2yr  = +51%/yr
+
+  At 10.0x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2014E EPS of €3.75,
+  i.e. -30.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €62.13  –  €99.39  (at 41th pct of range)
+  Annual dividend:      €3.00/share  (yield 3.9%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 0.88
+  1-sigma range (1yr):  €55  –  €99  (€77 ± 28%)
+  2-sigma range (1yr):  €33  –  €121
+  ────────────────────────────────────────────────────────────
+  Bear €55 requires:  ~1.0σ price move  (within normal vol range)
+  An electrical engineering group with a 0.9 beta: the stock is +20% off its September
+  low while growth of new orders went from -2.0% (Q4 FY11) to -4.9% (Q1 FY12).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.71  11.7x  €     55    40.7%     63.6%   -22.9pp  EPS -21.9%/yr (worst year FY02-FY11 ex-FY08, capped at 0%); P/E to its 10th pct
+  BASE        8.23  19.2x  €    158    44.2%     27.2%   +17.1pp  EPS +3.2%/yr (Q1 adjusted revenue growth + margin + buyback); P/E at its 10-yr ex-FY08 median
+  BULL        9.60  22.2x  €    213    12.7%      7.8%    +4.9pp  EPS +11.4%/yr (FY02-FY11 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      22.38  25.1x  €    562     2.4%      1.5%    +0.9pp  EPS +70.2%/yr (best 2-yr run FY02-FY11 ex-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €133  /  Market EV: €103  /  Current: €77
+  Conservative EV (2yr, ④): €150 + €6.18 divs = €157 total value
+  Downside (→ Bear €55): 28.9%   Upside (→ Bull €213): 175.3%   Ratio B 0.16x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €77 the market needs €102 in two years —
+  at or below the BASE case. That is a market composite of 1.37 against a model
+  read of 2.16: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.16x     -23%    +0.79  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.03x     -23%    +0.94  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.29x     -23%    +0.60  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.14x     -23%    +0.83  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.19x     -23%    +0.76  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.16x     -23%    +1.09  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.16x     -37%    +0.79  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.16x     -23%    +0.88  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY12 print (the release gives no date) — the next read on new orders (-4.9% now) and the outlook
+  (2) Total Sectors profit margin — -306.0bp in Q1 FY12: project execution, mix and capacity utilization
+  (3) The FY12 outlook: 'We set our goal for fiscal 2012 income from continuing operations based on the high level we achieved in the prior year, excluding the net positive effect of €1.0 billion related to Areva that lifted income to €7.0 billion in fiscal 2011.' (Q4 FY11 release)
+  (4) Pre-tax margin — 10.31% in Q1 FY12 (-445.3bp): where restructuring, legal costs and equity stakes land
+  (5) Capital return at 10x — dividend €3.00 a year; no share buyback in fiscal 2011: management's own read of the multiple
+  ◉ BUY  |  EPP floor €100  |  ADD below ~€134  |  TRIM above €213
+════════════════════════════════════════════════════════════════════════
+

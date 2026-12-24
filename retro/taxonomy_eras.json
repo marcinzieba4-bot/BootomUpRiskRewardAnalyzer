@@ -953,6 +953,10 @@
     "first_seen": "2018-10-24"
    },
    {
+    "term": "T-7A",
+    "first_seen": "2019-10-23"
+   },
+   {
     "term": "macOS Sequoia",
     "first_seen": "2024-06-10"
    },
@@ -1563,6 +1567,30 @@
     "first_seen": "2025-05-02",
     "approx": true,
     "note": "A maker of power enclosures Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it; no fact sheet, builder, generator or template of an existing series contains it"
+   },
+   {
+    "term": "Eaton Cummins",
+    "first_seen": "2017-05-02",
+    "approx": true,
+    "note": "The joint venture for automated transmissions that Eaton and Cummins formed; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Ephesus Lighting",
+    "first_seen": "2015-10-30",
+    "approx": true,
+    "note": "A maker of stadium lighting Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Ulusoy Elektrik",
+    "first_seen": "2019-02-27",
+    "approx": true,
+    "note": "An electrical equipment maker Eaton agreed to buy; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Innovative Switchgear",
+    "first_seen": "2019-07-30",
+    "approx": true,
+    "note": "A switchgear maker Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
    },
    {
     "term": "Coca-Cola East Japan",
@@ -2827,6 +2855,11 @@
     "first_seen": "2017-04-01",
     "approx": true,
     "note": "Siemens' wind power business after the merger with Gamesa in April 2017; in no filing under CIK 1135644 (EDGAR full-text search to 2017)"
+   },
+   {
+    "term": "Siemens 2014",
+    "first_seen": "2012-11-08",
+    "note": "Siemens' profitability programme; first in a filing under CIK 1135644 in the results release of that day (6-K), search of the filings downloaded for 2002-2014"
    },
    {
     "term": "OSTTRA",
@@ -6011,6 +6044,11 @@
     "term": "Ultra BOOST",
     "first_seen": "2015-01-22",
     "note": "an adidas shoe (ADS 2008-2009); adidas's release on presseportal.ch dated 2015-01-23 01:16 Swiss time (2015-01-22 in New York, where it was shown); no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Reebok India",
+    "first_seen": "2012-04-30",
+    "note": "the unit whose commercial irregularities adidas announced (ADS 2010-2013); its ad hoc release on presseportal.ch dated 2012-04-30 07:32; the coordinating session searches the other tickers' models"
    },
    {
     "term": "Oleato",

@@ -211,6 +211,174 @@
    "title": "The Boeing Company, Q3 2009 results (8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312509210777/0001193125-09-210777.txt",
    "supports": "the Q3 2009 print and guide"
+  },
+  "BO31": {
+   "published": "2010-01-27",
+   "filed": "accepted 2010-01-27 07:47 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2009 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312510013708/0001193125-10-013708.txt",
+   "supports": "the Q4 2009 print and guide, the 2009 figures and the effect of the 787 and 747 charges"
+  },
+  "BO32": {
+   "published": "2010-02-09",
+   "filed": "accepted 2010-02-08 16:28 ET, after the close: dated the next trading day",
+   "title": "The Boeing Company, FY2009 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312510024406/0001193125-10-024406.txt",
+   "supports": "the FY2009 history vintage; the business and demand sentences"
+  },
+  "BO33": {
+   "published": "2010-03-31",
+   "filed": "accepted 2010-03-31 10:38 ET, during the session",
+   "title": "The Boeing Company, Charge for the health care law (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312510072743/0001193125-10-072743.txt",
+   "supports": "words only: a charge of $0.20 per share, the 2010 guide to be updated with the first quarter"
+  },
+  "BO34": {
+   "published": "2010-04-21",
+   "filed": "accepted 2010-04-21 08:47 ET, before the open",
+   "title": "The Boeing Company, Q1 2010 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312510088355/0001193125-10-088355.txt",
+   "supports": "the Q1 2010 print and guide"
+  },
+  "BO35": {
+   "published": "2010-07-28",
+   "filed": "accepted 2010-07-28 07:46 ET, before the open",
+   "title": "The Boeing Company, Q2 2010 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312510168093/0001193125-10-168093.txt",
+   "supports": "the Q2 2010 print and guide"
+  },
+  "BO36": {
+   "published": "2010-08-27",
+   "filed": "accepted 2010-08-27 07:08 ET, before the open",
+   "title": "The Boeing Company, 787 first delivery date (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312510198766/0001193125-10-198766.txt",
+   "supports": "words only: the schedule does not affect the guide"
+  },
+  "BO37": {
+   "published": "2010-10-20",
+   "filed": "accepted 2010-10-20 08:00 ET, before the open",
+   "title": "The Boeing Company, Q3 2010 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312510232203/0001193125-10-232203.txt",
+   "supports": "the Q3 2010 print and guide"
+  },
+  "BO38": {
+   "published": "2011-01-26",
+   "filed": "accepted 2011-01-26 07:41 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2010 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312511014362/0001193125-11-014362.txt",
+   "supports": "the Q4 2010 print and guide, and the 2010 figures"
+  },
+  "BO39": {
+   "published": "2011-02-09",
+   "filed": "accepted 2011-02-09 11:31 ET, during the session",
+   "title": "The Boeing Company, FY2010 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312511028490/0001193125-11-028490.txt",
+   "supports": "the FY2010 history vintage; the business and demand sentences"
+  },
+  "BO40": {
+   "published": "2011-04-27",
+   "filed": "accepted 2011-04-27 07:48 ET, before the open",
+   "title": "The Boeing Company, Q1 2011 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312511110686/0001193125-11-110686.txt",
+   "supports": "the Q1 2011 print and guide"
+  },
+  "BO41": {
+   "published": "2011-07-27",
+   "filed": "accepted 2011-07-27 07:36 ET, before the open",
+   "title": "The Boeing Company, Q2 2011 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312511198004/0001193125-11-198004.txt",
+   "supports": "the Q2 2011 print and guide"
+  },
+  "BO42": {
+   "published": "2011-10-26",
+   "filed": "accepted 2011-10-26 07:48 ET, before the open",
+   "title": "The Boeing Company, Q3 2011 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312511281198/0001193125-11-281198.txt",
+   "supports": "the Q3 2011 print and guide"
+  },
+  "BO43": {
+   "published": "2012-01-25",
+   "filed": "accepted 2012-01-25 07:46 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2011 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312512022591/0001193125-12-022591.txt",
+   "supports": "the Q4 2011 print and guide, the 2011 figures and 2011 adjusted EPS, before a tax settlement"
+  },
+  "BO44": {
+   "published": "2012-02-09",
+   "filed": "accepted 2012-02-09 12:37 ET, during the session",
+   "title": "The Boeing Company, FY2011 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312512048565/0001193125-12-048565.txt",
+   "supports": "the FY2011 history vintage; the business and demand sentences; the $0.44 quarterly dividend"
+  },
+  "BO45": {
+   "published": "2012-04-25",
+   "filed": "accepted 2012-04-25 07:43 ET, before the open",
+   "title": "The Boeing Company, Q1 2012 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312512180335/0001193125-12-180335.txt",
+   "supports": "the Q1 2012 print and guide"
+  },
+  "BO46": {
+   "published": "2012-07-25",
+   "filed": "accepted 2012-07-25 07:44 ET, before the open",
+   "title": "The Boeing Company, Q2 2012 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312512313392/0001193125-12-313392.txt",
+   "supports": "the Q2 2012 print and guide"
+  },
+  "BO47": {
+   "published": "2012-10-24",
+   "filed": "accepted 2012-10-24 07:37 ET, before the open",
+   "title": "The Boeing Company, Q3 2012 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312512432346/0001193125-12-432346.txt",
+   "supports": "the Q3 2012 print and guide"
+  },
+  "BO48": {
+   "published": "2012-12-18",
+   "filed": "accepted 2012-12-17 17:21 ET, after the close: dated the next trading day",
+   "title": "The Boeing Company, Dividend and share repurchase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292712000026/0000012927-12-000026.txt",
+   "supports": "the $0.485 quarterly dividend"
+  },
+  "BO49": {
+   "published": "2013-01-30",
+   "filed": "accepted 2013-01-30 07:38 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2012 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312513029057/0001193125-13-029057.txt",
+   "supports": "the Q4 2012 print and guide, and the 2012 figures"
+  },
+  "BO50": {
+   "published": "2013-02-11",
+   "filed": "accepted 2013-02-11 12:50 ET, during the session",
+   "title": "The Boeing Company, FY2012 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292713000014/0000012927-13-000014.txt",
+   "supports": "the FY2012 history vintage; the business and demand sentences"
+  },
+  "BO51": {
+   "published": "2013-04-24",
+   "filed": "accepted 2013-04-24 07:50 ET, before the open",
+   "title": "The Boeing Company, Q1 2013 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012313002570/0000950123-13-002570.txt",
+   "supports": "the Q1 2013 print and guide"
+  },
+  "BO52": {
+   "published": "2013-07-24",
+   "filed": "accepted 2013-07-24 07:50 ET, before the open",
+   "title": "The Boeing Company, Q2 2013 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012313004896/0000950123-13-004896.txt",
+   "supports": "the Q2 2013 print and guide"
+  },
+  "BO53": {
+   "published": "2013-10-23",
+   "filed": "accepted 2013-10-23 07:52 ET, before the open",
+   "title": "The Boeing Company, Q3 2013 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012313008052/0000950123-13-008052.txt",
+   "supports": "the Q3 2013 print and guide"
+  },
+  "BO54": {
+   "published": "2013-12-17",
+   "filed": "accepted 2013-12-16 17:30 ET, after the close: dated the next trading day",
+   "title": "The Boeing Company, Share repurchase and dividend (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292713000047/0000012927-13-000047.txt",
+   "supports": "the $0.73 quarterly dividend"
   }
  },
  "history_vintages": [
@@ -765,6 +933,764 @@
     ]
    ],
    "groups_basis": "FY08 revenues by segment (FY2008 10-K, five-year summary; other revenues and eliminations left out)"
+  },
+  {
+   "published": "2010-02-09",
+   "sources": [
+    "BO32",
+    "BO8",
+    "BO9",
+    "BO13",
+    "BO7",
+    "BO23",
+    "BO12",
+    "BO17",
+    "BO18",
+    "BO5",
+    "BO6",
+    "BO31"
+   ],
+   "company": "The Boeing Company",
+   "exchange": "NYSE",
+   "fy_label": "FY09",
+   "why": "'Our strategy also benefits as the cyclicality of commercial and defense markets often offset' (FY2009 10-K, Item 7): the 10-K calls both of its markets cyclical, so CYCLICAL, although it says that they often offset each other (the CB, NEM and HON precedent); 'In 2009, 43% of our revenues were derived from U.S. government contracts.' (Item 1A); 'The worldwide market for commercial jet aircraft is predominantly driven by long-term trends in airline passenger and cargo traffic.' (Item 1A)",
+   "fiscal_year_ends": {
+    "2000": "2000-12-31",
+    "2001": "2001-12-31",
+    "2002": "2002-12-31",
+    "2003": "2003-12-31",
+    "2004": "2004-12-31",
+    "2005": "2005-12-31",
+    "2006": "2006-12-31",
+    "2007": "2007-12-31",
+    "2008": "2008-12-31"
+   },
+   "eps_normalized": {
+    "2000": 2.37,
+    "2001": 3.4,
+    "2002": 2.84,
+    "2003": 1.9,
+    "2004": 2.24,
+    "2005": 2.39,
+    "2006": 3.83,
+    "2007": 5.26,
+    "2008": 3.65
+   },
+   "eps_detail": {
+    "2000": {
+     "figure": 2.37,
+     "source": "BO8",
+     "basis": "GAAP"
+    },
+    "2001": {
+     "figure": 3.4,
+     "source": "BO9",
+     "basis": "GAAP"
+    },
+    "2002": {
+     "figure": 2.84,
+     "source": "BO13",
+     "basis": "GAAP"
+    },
+    "2003": {
+     "figure": 1.9,
+     "source": "BO7",
+     "basis": "the company's, before the items it lists",
+     "reported": 0.85,
+     "reported_source": "BO18"
+    },
+    "2004": {
+     "figure": 2.24,
+     "source": "BO23",
+     "basis": "GAAP"
+    },
+    "2005": {
+     "figure": 2.39,
+     "source": "BO12",
+     "basis": "the company's, before the items it lists",
+     "reported": 3.19,
+     "reported_source": "BO32"
+    },
+    "2006": {
+     "figure": 3.83,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 2.84,
+     "reported_source": "BO32"
+    },
+    "2007": {
+     "figure": 5.26,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.26,
+     "reported_source": "BO32"
+    },
+    "2008": {
+     "figure": 3.65,
+     "source": "BO32",
+     "basis": "GAAP"
+    }
+   },
+   "eps_excluded": {
+    "2009": "the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them"
+   },
+   "normalization": "diluted EPS from continuing operations (before the cumulative effect of accounting changes), each year from the latest filing that reports it, up to the FY2009 10-K; a year for which the company publishes an EPS before the one-off items it lists uses that figure: 2003 $1.90 before goodwill impairment charges of $1.01 a share ($0.85 as reported from continuing operations; Q4 2004 release); 2005 $2.39 before tax settlements and business sales ($3.19 as reported; Q4 2006 release); 2006 $3.83 before the settlement with the Department of Justice and the Connexion exit ($2.84; Q4 2007 release, whose definition keeps tax items in); 2007 $5.26 (as reported from continuing operations); 2008 as reported, $3.65, with the strike and the 747 charge in it: no EPS without them is published, only estimates of each effect; 2009 is excluded: the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them",
+   "revenue_usd_b": {
+    "2000": 51.119,
+    "2001": 57.97,
+    "2002": 52.72,
+    "2003": 49.311,
+    "2004": 51.4,
+    "2005": 53.621,
+    "2006": 61.53,
+    "2007": 66.387,
+    "2008": 60.909,
+    "2009": 68.281
+   },
+   "revenue_sources": {
+    "2000": "BO8",
+    "2001": "BO9",
+    "2002": "BO13",
+    "2003": "BO18",
+    "2004": "BO23",
+    "2005": "BO32",
+    "2006": "BO32",
+    "2007": "BO32",
+    "2008": "BO32",
+    "2009": "BO32"
+   },
+   "diluted_shares_m": {
+    "2000": 871.3,
+    "2001": 829.3,
+    "2002": 808.4,
+    "2003": 808.9,
+    "2004": 813.0,
+    "2005": 802.9,
+    "2006": 787.6,
+    "2007": 772.5,
+    "2008": 729.0,
+    "2009": 713.4
+   },
+   "shares_sources": {
+    "2000": "BO5",
+    "2001": "BO6",
+    "2002": "BO8",
+    "2003": "BO9",
+    "2004": "BO13",
+    "2005": "BO18",
+    "2006": "BO23",
+    "2007": "BO32",
+    "2008": "BO32",
+    "2009": "BO32"
+   },
+   "pe_window_start": null,
+   "prev_fy_op_margin": 3.07,
+   "prev_fy_op_margin_note": "earnings from operations $2,096M / revenues $68,281M (FY2009 10-K)",
+   "prev_fy_pretax_margin": 2.54,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $1,731M / revenues $68,281M (FY2009 10-K)",
+   "prev_fy_sales_growth": 12.1,
+   "prev_fy_backlog_pct": -8.4,
+   "prev_fy_deliv_pct": 28.3,
+   "tax_rate": 0.2288,
+   "tax_note": "income tax expense $396M / earnings before income taxes $1,731M (FY2009 10-K)",
+   "cash_b": 11.223,
+   "cash_label": "FY09",
+   "cash_words": "cash, cash equivalents and short-term investments",
+   "cash_note": "cash and cash equivalents $9,215M and short-term investments $2,008M at December 31, 2009 (FY2009 10-K)",
+   "ocf_b": 5.603,
+   "ocf_note": "net cash from operating activities $5,603M in 2009 (FY2009 10-K)",
+   "cash_return_text": "common shares repurchased $50M in 2009 (FY2009 10-K)",
+   "business_line": "commercial jet aircraft, defense, space and security systems, and customer financing",
+   "groups": [
+    [
+     "Commercial Airplanes",
+     34.051,
+     20.5
+    ],
+    [
+     "Defense, Space & Security",
+     33.661,
+     5.0
+    ],
+    [
+     "Boeing Capital Corporation",
+     0.66,
+     -6.1
+    ]
+   ],
+   "groups_basis": "FY09 revenues by segment (FY2009 10-K, five-year summary; other revenues and eliminations left out)"
+  },
+  {
+   "published": "2011-02-09",
+   "sources": [
+    "BO39",
+    "BO9",
+    "BO13",
+    "BO7",
+    "BO23",
+    "BO12",
+    "BO17",
+    "BO18",
+    "BO32",
+    "BO6",
+    "BO8",
+    "BO31"
+   ],
+   "company": "The Boeing Company",
+   "exchange": "NYSE",
+   "fy_label": "FY10",
+   "why": "'Our strategy also benefits as the cyclicality of commercial and defense markets often offset' (FY2010 10-K, Item 7): the 10-K calls both of its markets cyclical, so CYCLICAL, although it says that they often offset each other (the CB, NEM and HON precedent); 'In 2010, 43% of our revenues were derived from U.S. government contracts.' (Item 1A); 'The worldwide market for commercial jet aircraft is predominantly driven by long-term trends in airline passenger and cargo traffic.' (Item 1A)",
+   "fiscal_year_ends": {
+    "2001": "2001-12-31",
+    "2002": "2002-12-31",
+    "2003": "2003-12-31",
+    "2004": "2004-12-31",
+    "2005": "2005-12-31",
+    "2006": "2006-12-31",
+    "2007": "2007-12-31",
+    "2008": "2008-12-31",
+    "2010": "2010-12-31"
+   },
+   "eps_normalized": {
+    "2001": 3.4,
+    "2002": 2.84,
+    "2003": 1.9,
+    "2004": 2.24,
+    "2005": 2.39,
+    "2006": 3.83,
+    "2007": 5.26,
+    "2008": 3.65,
+    "2010": 4.46
+   },
+   "eps_detail": {
+    "2001": {
+     "figure": 3.4,
+     "source": "BO9",
+     "basis": "GAAP"
+    },
+    "2002": {
+     "figure": 2.84,
+     "source": "BO13",
+     "basis": "GAAP"
+    },
+    "2003": {
+     "figure": 1.9,
+     "source": "BO7",
+     "basis": "the company's, before the items it lists",
+     "reported": 0.85,
+     "reported_source": "BO18"
+    },
+    "2004": {
+     "figure": 2.24,
+     "source": "BO23",
+     "basis": "GAAP"
+    },
+    "2005": {
+     "figure": 2.39,
+     "source": "BO12",
+     "basis": "the company's, before the items it lists",
+     "reported": 3.19,
+     "reported_source": "BO32"
+    },
+    "2006": {
+     "figure": 3.83,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 2.84,
+     "reported_source": "BO39"
+    },
+    "2007": {
+     "figure": 5.26,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.26,
+     "reported_source": "BO39"
+    },
+    "2008": {
+     "figure": 3.65,
+     "source": "BO39",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "figure": 4.46,
+     "source": "BO39",
+     "basis": "GAAP"
+    }
+   },
+   "eps_excluded": {
+    "2009": "the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them"
+   },
+   "normalization": "diluted EPS from continuing operations (before the cumulative effect of accounting changes), each year from the latest filing that reports it, up to the FY2010 10-K; a year for which the company publishes an EPS before the one-off items it lists uses that figure: 2003 $1.90 before goodwill impairment charges of $1.01 a share ($0.85 as reported from continuing operations; Q4 2004 release); 2005 $2.39 before tax settlements and business sales ($3.19 as reported; Q4 2006 release); 2006 $3.83 before the settlement with the Department of Justice and the Connexion exit ($2.84; Q4 2007 release, whose definition keeps tax items in); 2007 $5.26 (as reported from continuing operations); 2008 as reported, $3.65, with the strike and the 747 charge in it: no EPS without them is published, only estimates of each effect; 2009 is excluded: the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them; 2010 as reported, $4.46, with a tax settlement of $0.50 and a health care tax charge of $0.20 in it: no EPS without them is published",
+   "revenue_usd_b": {
+    "2001": 57.97,
+    "2002": 52.72,
+    "2003": 49.311,
+    "2004": 51.4,
+    "2005": 53.621,
+    "2006": 61.53,
+    "2007": 66.387,
+    "2008": 60.909,
+    "2009": 68.281,
+    "2010": 64.306
+   },
+   "revenue_sources": {
+    "2001": "BO9",
+    "2002": "BO13",
+    "2003": "BO18",
+    "2004": "BO23",
+    "2005": "BO32",
+    "2006": "BO39",
+    "2007": "BO39",
+    "2008": "BO39",
+    "2009": "BO39",
+    "2010": "BO39"
+   },
+   "diluted_shares_m": {
+    "2001": 829.3,
+    "2002": 808.4,
+    "2003": 808.9,
+    "2004": 813.0,
+    "2005": 802.9,
+    "2006": 787.6,
+    "2007": 772.5,
+    "2008": 729.0,
+    "2009": 713.4,
+    "2010": 744.3
+   },
+   "shares_sources": {
+    "2001": "BO6",
+    "2002": "BO8",
+    "2003": "BO9",
+    "2004": "BO13",
+    "2005": "BO18",
+    "2006": "BO23",
+    "2007": "BO32",
+    "2008": "BO39",
+    "2009": "BO39",
+    "2010": "BO39"
+   },
+   "pe_window_start": null,
+   "prev_fy_op_margin": 7.73,
+   "prev_fy_op_margin_note": "earnings from operations $4,971M / revenues $64,306M (FY2010 10-K)",
+   "prev_fy_pretax_margin": 7.01,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $4,507M / revenues $64,306M (FY2010 10-K)",
+   "prev_fy_sales_growth": -5.8,
+   "prev_fy_backlog_pct": 2.5,
+   "prev_fy_deliv_pct": -4.0,
+   "tax_rate": 0.2654,
+   "tax_note": "income tax expense $1,196M / earnings before income taxes $4,507M (FY2010 10-K)",
+   "cash_b": 10.517,
+   "cash_label": "FY10",
+   "cash_words": "cash, cash equivalents and short-term and other investments",
+   "cash_note": "cash and cash equivalents $5,359M and short-term and other investments $5,158M at December 31, 2010 (FY2010 10-K)",
+   "ocf_b": 2.952,
+   "ocf_note": "net cash from operating activities $2,952M in 2010 (FY2010 10-K)",
+   "cash_return_text": "no common shares repurchased in 2010 (FY2010 10-K, cash flow statement)",
+   "business_line": "commercial jet aircraft, defense, space and security systems, and customer financing",
+   "groups": [
+    [
+     "Commercial Airplanes",
+     31.834,
+     -6.5
+    ],
+    [
+     "Defense, Space & Security",
+     31.943,
+     -5.1
+    ],
+    [
+     "Boeing Capital Corporation",
+     0.639,
+     -3.2
+    ]
+   ],
+   "groups_basis": "FY10 revenues by segment (FY2010 10-K, five-year summary; other revenues and eliminations left out)"
+  },
+  {
+   "published": "2012-02-09",
+   "sources": [
+    "BO44",
+    "BO13",
+    "BO7",
+    "BO23",
+    "BO12",
+    "BO17",
+    "BO43",
+    "BO18",
+    "BO32",
+    "BO39",
+    "BO8",
+    "BO9",
+    "BO31"
+   ],
+   "company": "The Boeing Company",
+   "exchange": "NYSE",
+   "fy_label": "FY11",
+   "why": "'Our strategy also benefits as the cyclicality of commercial and defense markets often offset' (FY2011 10-K, Item 7): the 10-K calls both of its markets cyclical, so CYCLICAL, although it says that they often offset each other (the CB, NEM and HON precedent); 'In 2011, 38% of our revenues were derived from U.S. government contracts.' (Item 1A); 'The commercial aircraft market is predominantly driven by long-term trends in airline passenger and cargo traffic.' (Item 1A)",
+   "fiscal_year_ends": {
+    "2002": "2002-12-31",
+    "2003": "2003-12-31",
+    "2004": "2004-12-31",
+    "2005": "2005-12-31",
+    "2006": "2006-12-31",
+    "2007": "2007-12-31",
+    "2008": "2008-12-31",
+    "2010": "2010-12-31",
+    "2011": "2011-12-31"
+   },
+   "eps_normalized": {
+    "2002": 2.84,
+    "2003": 1.9,
+    "2004": 2.24,
+    "2005": 2.39,
+    "2006": 3.83,
+    "2007": 5.26,
+    "2008": 3.65,
+    "2010": 4.46,
+    "2011": 4.81
+   },
+   "eps_detail": {
+    "2002": {
+     "figure": 2.84,
+     "source": "BO13",
+     "basis": "GAAP"
+    },
+    "2003": {
+     "figure": 1.9,
+     "source": "BO7",
+     "basis": "the company's, before the items it lists",
+     "reported": 0.85,
+     "reported_source": "BO18"
+    },
+    "2004": {
+     "figure": 2.24,
+     "source": "BO23",
+     "basis": "GAAP"
+    },
+    "2005": {
+     "figure": 2.39,
+     "source": "BO12",
+     "basis": "the company's, before the items it lists",
+     "reported": 3.19,
+     "reported_source": "BO32"
+    },
+    "2006": {
+     "figure": 3.83,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 2.84,
+     "reported_source": "BO39"
+    },
+    "2007": {
+     "figure": 5.26,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.26,
+     "reported_source": "BO44"
+    },
+    "2008": {
+     "figure": 3.65,
+     "source": "BO44",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "figure": 4.46,
+     "source": "BO44",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "figure": 4.81,
+     "source": "BO43",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.33,
+     "reported_source": "BO44"
+    }
+   },
+   "eps_excluded": {
+    "2009": "the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them"
+   },
+   "normalization": "diluted EPS from continuing operations (before the cumulative effect of accounting changes), each year from the latest filing that reports it, up to the FY2011 10-K; a year for which the company publishes an EPS before the one-off items it lists uses that figure: 2003 $1.90 before goodwill impairment charges of $1.01 a share ($0.85 as reported from continuing operations; Q4 2004 release); 2005 $2.39 before tax settlements and business sales ($3.19 as reported; Q4 2006 release); 2006 $3.83 before the settlement with the Department of Justice and the Connexion exit ($2.84; Q4 2007 release, whose definition keeps tax items in); 2007 $5.26 (as reported from continuing operations); 2008 as reported, $3.65, with the strike and the 747 charge in it: no EPS without them is published, only estimates of each effect; 2009 is excluded: the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them; 2010 as reported, $4.46, with a tax settlement of $0.50 and a health care tax charge of $0.20 in it: no EPS without them is published; 2011 $4.81 before a tax settlement of $0.53 a share ($5.33 as reported from continuing operations; Q4 2011 release)",
+   "revenue_usd_b": {
+    "2002": 52.72,
+    "2003": 49.311,
+    "2004": 51.4,
+    "2005": 53.621,
+    "2006": 61.53,
+    "2007": 66.387,
+    "2008": 60.909,
+    "2009": 68.281,
+    "2010": 64.306,
+    "2011": 68.735
+   },
+   "revenue_sources": {
+    "2002": "BO13",
+    "2003": "BO18",
+    "2004": "BO23",
+    "2005": "BO32",
+    "2006": "BO39",
+    "2007": "BO44",
+    "2008": "BO44",
+    "2009": "BO44",
+    "2010": "BO44",
+    "2011": "BO44"
+   },
+   "diluted_shares_m": {
+    "2002": 808.4,
+    "2003": 808.9,
+    "2004": 813.0,
+    "2005": 802.9,
+    "2006": 787.6,
+    "2007": 772.5,
+    "2008": 729.0,
+    "2009": 713.4,
+    "2010": 744.3,
+    "2011": 753.1
+   },
+   "shares_sources": {
+    "2002": "BO8",
+    "2003": "BO9",
+    "2004": "BO13",
+    "2005": "BO18",
+    "2006": "BO23",
+    "2007": "BO32",
+    "2008": "BO39",
+    "2009": "BO44",
+    "2010": "BO44",
+    "2011": "BO44"
+   },
+   "pe_window_start": null,
+   "prev_fy_op_margin": 8.5,
+   "prev_fy_op_margin_note": "earnings from operations $5,844M / revenues $68,735M (FY2011 10-K)",
+   "prev_fy_pretax_margin": 7.85,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $5,393M / revenues $68,735M (FY2011 10-K)",
+   "prev_fy_sales_growth": 6.9,
+   "prev_fy_backlog_pct": 11.7,
+   "prev_fy_deliv_pct": 3.2,
+   "tax_rate": 0.2563,
+   "tax_note": "income tax expense $1,382M / earnings before income taxes $5,393M (FY2011 10-K)",
+   "cash_b": 11.272,
+   "cash_label": "FY11",
+   "cash_words": "cash, cash equivalents and short-term and other investments",
+   "cash_note": "cash and cash equivalents $10,049M and short-term and other investments $1,223M at December 31, 2011 (FY2011 10-K)",
+   "ocf_b": 4.023,
+   "ocf_note": "net cash from operating activities $4,023M in 2011 (FY2011 10-K)",
+   "cash_return_text": "no common shares repurchased in 2011 (FY2011 10-K, cash flow statement)",
+   "business_line": "commercial jet aircraft, defense, space and security systems, and customer financing",
+   "groups": [
+    [
+     "Commercial Airplanes",
+     36.171,
+     13.6
+    ],
+    [
+     "Defense, Space & Security",
+     31.976,
+     0.1
+    ],
+    [
+     "Boeing Capital Corporation",
+     0.532,
+     -16.7
+    ]
+   ],
+   "groups_basis": "FY11 revenues by segment (FY2011 10-K, five-year summary; other revenues and eliminations left out)",
+   "theme_reads": {
+    "CLOUD": "the FY2011 10-K does not use the word cloud"
+   },
+   "key_tail": "The 10-K says airline customers\n  may seek to postpone or cancel orders, and ties demand to traffic growth."
+  },
+  {
+   "published": "2013-02-11",
+   "sources": [
+    "BO50",
+    "BO7",
+    "BO23",
+    "BO12",
+    "BO17",
+    "BO43",
+    "BO18",
+    "BO32",
+    "BO39",
+    "BO44",
+    "BO9",
+    "BO13",
+    "BO31"
+   ],
+   "company": "The Boeing Company",
+   "exchange": "NYSE",
+   "fy_label": "FY12",
+   "why": "'Our strategy also benefits as the cyclicality of commercial and defense markets often offset' (FY2012 10-K, Item 7): the 10-K calls both of its markets cyclical, so CYCLICAL, although it says that they often offset each other (the CB, NEM and HON precedent); 'In 2012, 33% of our revenues were earned pursuant to U.S. government contracts, which include foreign military sales through the U.S. government.' (Item 1A); 'The commercial aircraft market is predominantly driven by long-term trends in airline passenger and cargo traffic.' (Item 1A)",
+   "fiscal_year_ends": {
+    "2003": "2003-12-31",
+    "2004": "2004-12-31",
+    "2005": "2005-12-31",
+    "2006": "2006-12-31",
+    "2007": "2007-12-31",
+    "2008": "2008-12-31",
+    "2010": "2010-12-31",
+    "2011": "2011-12-31",
+    "2012": "2012-12-31"
+   },
+   "eps_normalized": {
+    "2003": 1.9,
+    "2004": 2.24,
+    "2005": 2.39,
+    "2006": 3.83,
+    "2007": 5.26,
+    "2008": 3.65,
+    "2010": 4.46,
+    "2011": 4.81,
+    "2012": 5.11
+   },
+   "eps_detail": {
+    "2003": {
+     "figure": 1.9,
+     "source": "BO7",
+     "basis": "the company's, before the items it lists",
+     "reported": 0.85,
+     "reported_source": "BO18"
+    },
+    "2004": {
+     "figure": 2.24,
+     "source": "BO23",
+     "basis": "GAAP"
+    },
+    "2005": {
+     "figure": 2.39,
+     "source": "BO12",
+     "basis": "the company's, before the items it lists",
+     "reported": 3.19,
+     "reported_source": "BO32"
+    },
+    "2006": {
+     "figure": 3.83,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 2.84,
+     "reported_source": "BO39"
+    },
+    "2007": {
+     "figure": 5.26,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.26,
+     "reported_source": "BO44"
+    },
+    "2008": {
+     "figure": 3.65,
+     "source": "BO50",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "figure": 4.46,
+     "source": "BO50",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "figure": 4.81,
+     "source": "BO43",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.33,
+     "reported_source": "BO50"
+    },
+    "2012": {
+     "figure": 5.11,
+     "source": "BO50",
+     "basis": "GAAP"
+    }
+   },
+   "eps_excluded": {
+    "2009": "the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them"
+   },
+   "normalization": "diluted EPS from continuing operations (before the cumulative effect of accounting changes), each year from the latest filing that reports it, up to the FY2012 10-K; a year for which the company publishes an EPS before the one-off items it lists uses that figure: 2003 $1.90 before goodwill impairment charges of $1.01 a share ($0.85 as reported from continuing operations; Q4 2004 release); 2005 $2.39 before tax settlements and business sales ($3.19 as reported; Q4 2006 release); 2006 $3.83 before the settlement with the Department of Justice and the Connexion exit ($2.84; Q4 2007 release, whose definition keeps tax items in); 2007 $5.26 (as reported from continuing operations); 2008 as reported, $3.65, with the strike and the 747 charge in it: no EPS without them is published, only estimates of each effect; 2009 is excluded: the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them; 2010 as reported, $4.46, with a tax settlement of $0.50 and a health care tax charge of $0.20 in it: no EPS without them is published; 2011 $4.81 before a tax settlement of $0.53 a share ($5.33 as reported from continuing operations; Q4 2011 release); 2012 as reported, $5.11: core EPS leaves out pension cost, which recurs",
+   "revenue_usd_b": {
+    "2003": 49.311,
+    "2004": 51.4,
+    "2005": 53.621,
+    "2006": 61.53,
+    "2007": 66.387,
+    "2008": 60.909,
+    "2009": 68.281,
+    "2010": 64.306,
+    "2011": 68.735,
+    "2012": 81.698
+   },
+   "revenue_sources": {
+    "2003": "BO18",
+    "2004": "BO23",
+    "2005": "BO32",
+    "2006": "BO39",
+    "2007": "BO44",
+    "2008": "BO50",
+    "2009": "BO50",
+    "2010": "BO50",
+    "2011": "BO50",
+    "2012": "BO50"
+   },
+   "diluted_shares_m": {
+    "2003": 808.9,
+    "2004": 813.0,
+    "2005": 802.9,
+    "2006": 787.6,
+    "2007": 772.5,
+    "2008": 729.0,
+    "2009": 713.4,
+    "2010": 744.3,
+    "2011": 753.1,
+    "2012": 763.8
+   },
+   "shares_sources": {
+    "2003": "BO9",
+    "2004": "BO13",
+    "2005": "BO18",
+    "2006": "BO23",
+    "2007": "BO32",
+    "2008": "BO39",
+    "2009": "BO44",
+    "2010": "BO50",
+    "2011": "BO50",
+    "2012": "BO50"
+   },
+   "pe_window_start": null,
+   "prev_fy_op_margin": 7.72,
+   "prev_fy_op_margin_note": "earnings from operations $6,311M / revenues $81,698M (FY2012 10-K)",
+   "prev_fy_pretax_margin": 7.23,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $5,910M / revenues $81,698M (FY2012 10-K)",
+   "prev_fy_sales_growth": 18.9,
+   "prev_fy_backlog_pct": 9.6,
+   "prev_fy_deliv_pct": 26.0,
+   "tax_rate": 0.3396,
+   "tax_note": "income tax expense $2,007M / earnings before income taxes $5,910M (FY2012 10-K)",
+   "cash_b": 13.558,
+   "cash_label": "FY12",
+   "cash_words": "cash, cash equivalents and short-term and other investments",
+   "cash_note": "cash and cash equivalents $10,341M and short-term and other investments $3,217M at December 31, 2012 (FY2012 10-K)",
+   "ocf_b": 7.508,
+   "ocf_note": "net cash from operating activities $7,508M in 2012 (FY2012 10-K)",
+   "cash_return_text": "no common shares repurchased in 2012 (FY2012 10-K, cash flow statement)",
+   "business_line": "commercial jet aircraft, defense, space and security systems, and customer financing",
+   "groups": [
+    [
+     "Commercial Airplanes",
+     49.127,
+     35.8
+    ],
+    [
+     "Defense, Space & Security",
+     32.607,
+     2.0
+    ],
+    [
+     "Boeing Capital",
+     0.441,
+     -15.2
+    ]
+   ],
+   "groups_basis": "FY12 revenues by segment (FY2012 10-K, five-year summary; other revenues and eliminations left out)",
+   "theme_reads": {
+    "CLOUD": "the FY2012 10-K does not use the word cloud"
+   },
+   "key_tail": "The 10-K says airline customers\n  may seek to postpone or cancel orders, and ties demand to traffic growth."
   }
  ],
  "prints": [
@@ -1211,6 +2137,739 @@
    "next_print": "Q4 2009 print (late January)",
    "cash_return_text": "the release names no share repurchase in the quarter",
    "note": "the release on its guide: 'Earnings guidance for 2009 has been adjusted to between $1.35 and $1.55 per share, from $4.70 to $5.00, to reflect the 787 and 747 impacts'"
+  },
+  {
+   "quarter": "Q4 2009",
+   "fy": 2009,
+   "q": 4,
+   "published": "2010-01-27",
+   "source": "BO31",
+   "release": "Jan 27",
+   "release_time": "before the open on Jan 27: 8-K accepted 07:47 ET",
+   "period_end": "2009-12-31",
+   "raw": {
+    "rev_m": 17937.0,
+    "rev_prior_m": 12664.0,
+    "op_m": 1693.0,
+    "op_prior_m": -243.0,
+    "backlog_b": 296.5,
+    "backlog_prior_b": 323.9,
+    "deliveries": 122,
+    "deliveries_prior": 50,
+    "diluted_shares_m": 723.9
+   },
+   "backlog_prior_source": "BO22",
+   "backlog_prior_label": "December 31, 2008 (Q4 2008 release)",
+   "sales_b": 17.937,
+   "sales_pct": 41.6,
+   "backlog_pct": -8.5,
+   "deliv_pct": 144.0,
+   "op_margin": 9.44,
+   "op_margin_bp": 1135.7,
+   "eps_q": 1.77,
+   "eps_q_prior": -0.12,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 1575.0,
+   "diluted_shares_m": 723.9,
+   "next_print": "Q1 2010 print (late April)",
+   "cash_return_text": "the release names no share repurchase in the quarter",
+   "note": "the release on one-offs: 'Earnings for the year declined to $1.84 per share due to a combined $3.58 per share impact from previously announced 787 and 747 events in Commercial Airplanes'",
+   "fy_actual": {
+    "fy": 2009,
+    "fy_label": "FY09",
+    "eps_normalized": null,
+    "eps_reported": 1.87,
+    "revenue_usd_b": 68.281,
+    "diluted_shares_m": 713.4,
+    "normalization_note": "2009 is excluded: the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them",
+    "op_margin": 3.07,
+    "pretax_margin": 2.54,
+    "pretax_margin_note": "earnings before income taxes $1,731M / revenues $68,281M (Q4 2009 release)",
+    "sales_growth": 12.1,
+    "backlog_pct": -8.5,
+    "deliv_pct": 28.3,
+    "tax_rate": 0.2288,
+    "tax_note": "income tax expense $396M / earnings before income taxes $1,731M",
+    "groups": [
+     [
+      "Commercial Airplanes",
+      34.051,
+      20.5
+     ],
+     [
+      "Defense, Space & Security",
+      33.661,
+      5.0
+     ],
+     [
+      "Boeing Capital Corporation",
+      0.66,
+      -6.1
+     ]
+    ],
+    "groups_basis": "FY09 revenues by segment (Q4 2009 release; other revenues and eliminations left out)",
+    "excluded_note": "the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them"
+   }
+  },
+  {
+   "quarter": "Q1 2010",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-04-21",
+   "source": "BO34",
+   "release": "Apr 21",
+   "release_time": "before the open on Apr 21: 8-K accepted 08:47 ET",
+   "period_end": "2010-03-31",
+   "raw": {
+    "rev_m": 15216.0,
+    "rev_prior_m": 16502.0,
+    "op_m": 1174.0,
+    "op_prior_m": 1025.0,
+    "backlog_b": 298.9,
+    "backlog_prior_b": 314.7,
+    "deliveries": 108,
+    "deliveries_prior": 121,
+    "diluted_shares_m": 740.1
+   },
+   "backlog_prior_source": "BO25",
+   "backlog_prior_label": "March 31, 2009 (Q1 2009 release)",
+   "sales_b": 15.216,
+   "sales_pct": -7.8,
+   "backlog_pct": -5.0,
+   "deliv_pct": -10.7,
+   "op_margin": 7.72,
+   "op_margin_bp": 150.4,
+   "eps_q": 0.7,
+   "eps_q_prior": 0.87,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": -19.5,
+   "diluted_shares_m": 740.1,
+   "next_print": "Q2 2010 print (late July)",
+   "cash_return_text": "the release names no share repurchase in the quarter",
+   "note": "the release on a one-off: 'Current period results reflect solid performance across core businesses and a previously disclosed $0.20 charge on health care legislation'"
+  },
+  {
+   "quarter": "Q2 2010",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-07-28",
+   "source": "BO35",
+   "release": "Jul 28",
+   "release_time": "before the open on Jul 28: 8-K accepted 07:46 ET",
+   "period_end": "2010-06-30",
+   "raw": {
+    "rev_m": 15573.0,
+    "rev_prior_m": 17154.0,
+    "op_m": 1307.0,
+    "op_prior_m": 1529.0,
+    "backlog_b": 297.6,
+    "backlog_prior_b": 305.3,
+    "deliveries": 114,
+    "deliveries_prior": 125,
+    "diluted_shares_m": 742.9
+   },
+   "backlog_prior_source": "BO27",
+   "backlog_prior_label": "June 30, 2009 (Q2 2009 release)",
+   "sales_b": 15.573,
+   "sales_pct": -9.2,
+   "backlog_pct": -2.5,
+   "deliv_pct": -8.8,
+   "op_margin": 8.39,
+   "op_margin_bp": -52.1,
+   "eps_q": 1.06,
+   "eps_q_prior": 1.41,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": -24.8,
+   "diluted_shares_m": 742.9,
+   "next_print": "Q3 2010 print (late October)",
+   "cash_return_text": "'Debt was unchanged in the quarter, and the company did not acquire any of its shares'",
+   "note": "the release on the 787: 'First delivery continues to be planned for the end of this year, although there is added pressure to the schedule and risk that initial delivery may move a few weeks as the company completes flight test and certification requirements'"
+  },
+  {
+   "quarter": "Q3 2010",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-10-20",
+   "source": "BO37",
+   "release": "Oct 20",
+   "release_time": "before the open on Oct 20: 8-K accepted 08:00 ET",
+   "period_end": "2010-09-30",
+   "raw": {
+    "rev_m": 16967.0,
+    "rev_prior_m": 16688.0,
+    "op_m": 1387.0,
+    "op_prior_m": -2151.0,
+    "backlog_b": 301.5,
+    "backlog_prior_b": 298.9,
+    "deliveries": 124,
+    "deliveries_prior": 113,
+    "diluted_shares_m": 744.6
+   },
+   "backlog_prior_source": "BO30",
+   "backlog_prior_label": "September 30, 2009 (Q3 2009 release)",
+   "sales_b": 16.967,
+   "sales_pct": 1.7,
+   "backlog_pct": 0.9,
+   "deliv_pct": 9.7,
+   "op_margin": 8.17,
+   "op_margin_bp": 2106.4,
+   "eps_q": 1.12,
+   "eps_q_prior": -2.22,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 150.5,
+   "diluted_shares_m": 744.6,
+   "next_print": "Q4 2010 print (late January)",
+   "cash_return_text": "the release names no share repurchase in the quarter",
+   "note": "the release on the 787: 'First delivery is expected in mid-first quarter 2011'"
+  },
+  {
+   "quarter": "Q4 2010",
+   "fy": 2010,
+   "q": 4,
+   "published": "2011-01-26",
+   "source": "BO38",
+   "release": "Jan 26",
+   "release_time": "before the open on Jan 26: 8-K accepted 07:41 ET",
+   "period_end": "2010-12-31",
+   "raw": {
+    "rev_m": 16550.0,
+    "rev_prior_m": 17937.0,
+    "op_m": 1103.0,
+    "op_prior_m": 1693.0,
+    "backlog_b": 304.0,
+    "backlog_prior_b": 296.5,
+    "deliveries": 116,
+    "deliveries_prior": 122,
+    "diluted_shares_m": 747.0
+   },
+   "backlog_prior_source": "BO31",
+   "backlog_prior_label": "December 31, 2009 (Q4 2009 release)",
+   "sales_b": 16.55,
+   "sales_pct": -7.7,
+   "backlog_pct": 2.5,
+   "deliv_pct": -4.9,
+   "op_margin": 6.66,
+   "op_margin_bp": -277.4,
+   "eps_q": 1.56,
+   "eps_q_prior": 1.77,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": -11.9,
+   "diluted_shares_m": 747.0,
+   "next_print": "Q1 2011 print (late April)",
+   "cash_return_text": "'Debt was essentially unchanged in the quarter, and the company did not acquire any of its shares'",
+   "note": "the release on one-offs: 'a favorable tax settlement (+$0.50 per share), and a special one-time contribution to Boeing’s charitable trust (-$0.05 per share)'",
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 4.46,
+    "eps_reported": 4.46,
+    "revenue_usd_b": 64.306,
+    "diluted_shares_m": 744.3,
+    "normalization_note": "2010 as reported, $4.46, with a tax settlement of $0.50 and a health care tax charge of $0.20 in it: no EPS without them is published (Q4 2010 release)",
+    "op_margin": 7.73,
+    "pretax_margin": 7.01,
+    "pretax_margin_note": "earnings before income taxes $4,507M / revenues $64,306M (Q4 2010 release)",
+    "sales_growth": -5.8,
+    "backlog_pct": 2.5,
+    "deliv_pct": -4.0,
+    "tax_rate": 0.2654,
+    "tax_note": "income tax expense $1,196M / earnings before income taxes $4,507M",
+    "groups": [
+     [
+      "Commercial Airplanes",
+      31.834,
+      -6.5
+     ],
+     [
+      "Defense, Space & Security",
+      31.943,
+      -5.1
+     ],
+     [
+      "Boeing Capital Corporation",
+      0.639,
+      -3.2
+     ]
+    ],
+    "groups_basis": "FY10 revenues by segment (Q4 2010 release; other revenues and eliminations left out)"
+   }
+  },
+  {
+   "quarter": "Q1 2011",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-04-27",
+   "source": "BO40",
+   "release": "Apr 27",
+   "release_time": "before the open on Apr 27: 8-K accepted 07:48 ET",
+   "period_end": "2011-03-31",
+   "raw": {
+    "rev_m": 14910.0,
+    "rev_prior_m": 15216.0,
+    "op_m": 1000.0,
+    "op_prior_m": 1174.0,
+    "backlog_b": 310.7,
+    "backlog_prior_b": 298.9,
+    "deliveries": 104,
+    "deliveries_prior": 108,
+    "diluted_shares_m": 749.0
+   },
+   "backlog_prior_source": "BO34",
+   "backlog_prior_label": "March 31, 2010 (Q1 2010 release)",
+   "sales_b": 14.91,
+   "sales_pct": -2.0,
+   "backlog_pct": 3.9,
+   "deliv_pct": -3.7,
+   "op_margin": 6.71,
+   "op_margin_bp": -100.9,
+   "eps_q": 0.78,
+   "eps_q_prior": 0.7,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 11.4,
+   "diluted_shares_m": 749.0,
+   "next_print": "Q2 2011 print (late July)",
+   "cash_return_text": "the release names no share repurchase in the quarter",
+   "note": "the release on a one-off a year earlier: 'The year-ago quarter included a $0.20 per share tax charge on health care legislation'"
+  },
+  {
+   "quarter": "Q2 2011",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-07-27",
+   "source": "BO41",
+   "release": "Jul 27",
+   "release_time": "before the open on Jul 27: 8-K accepted 07:36 ET",
+   "period_end": "2011-06-30",
+   "raw": {
+    "rev_m": 16543.0,
+    "rev_prior_m": 15573.0,
+    "op_m": 1534.0,
+    "op_prior_m": 1307.0,
+    "backlog_b": 308.0,
+    "backlog_prior_b": 297.6,
+    "deliveries": 118,
+    "deliveries_prior": 114,
+    "diluted_shares_m": 752.6
+   },
+   "backlog_prior_source": "BO35",
+   "backlog_prior_label": "June 30, 2010 (Q2 2010 release)",
+   "sales_b": 16.543,
+   "sales_pct": 6.2,
+   "backlog_pct": 3.5,
+   "deliv_pct": 3.5,
+   "op_margin": 9.27,
+   "op_margin_bp": 88.0,
+   "eps_q": 1.25,
+   "eps_q_prior": 1.06,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 17.9,
+   "diluted_shares_m": 752.6,
+   "next_print": "Q3 2011 print (late October)",
+   "cash_return_text": "the release names no share repurchase in the quarter",
+   "note": "the release on its guide: 'The company increased its 2011 earnings per share guidance to between $3.90 and $4.10 per share reflecting the strong core performance'"
+  },
+  {
+   "quarter": "Q3 2011",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-10-26",
+   "source": "BO42",
+   "release": "Oct 26",
+   "release_time": "before the open on Oct 26: 8-K accepted 07:48 ET",
+   "period_end": "2011-09-30",
+   "raw": {
+    "rev_m": 17727.0,
+    "rev_prior_m": 16967.0,
+    "op_m": 1714.0,
+    "op_prior_m": 1387.0,
+    "backlog_b": 316.9,
+    "backlog_prior_b": 301.5,
+    "deliveries": 127,
+    "deliveries_prior": 124,
+    "diluted_shares_m": 753.9
+   },
+   "backlog_prior_source": "BO37",
+   "backlog_prior_label": "September 30, 2010 (Q3 2010 release)",
+   "sales_b": 17.727,
+   "sales_pct": 4.5,
+   "backlog_pct": 5.1,
+   "deliv_pct": 2.4,
+   "op_margin": 9.67,
+   "op_margin_bp": 149.4,
+   "eps_q": 1.46,
+   "eps_q_prior": 1.12,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 30.4,
+   "diluted_shares_m": 753.9,
+   "next_print": "Q4 2011 print (late January)",
+   "cash_return_text": "the release names no share repurchase in the quarter",
+   "note": "the release on its guide: 'The company increased its 2011 earnings per share guidance to between $4.30 and $4.40 per share reflecting the strong core performance'"
+  },
+  {
+   "quarter": "Q4 2011",
+   "fy": 2011,
+   "q": 4,
+   "published": "2012-01-25",
+   "source": "BO43",
+   "release": "Jan 25",
+   "release_time": "before the open on Jan 25: 8-K accepted 07:46 ET",
+   "period_end": "2011-12-31",
+   "raw": {
+    "rev_m": 19555.0,
+    "rev_prior_m": 16550.0,
+    "op_m": 1597.0,
+    "op_prior_m": 1103.0,
+    "backlog_b": 339.7,
+    "backlog_prior_b": 304.0,
+    "deliveries": 128,
+    "deliveries_prior": 116,
+    "diluted_shares_m": 757.1
+   },
+   "backlog_prior_source": "BO38",
+   "backlog_prior_label": "December 31, 2010 (Q4 2010 release)",
+   "sales_b": 19.555,
+   "sales_pct": 18.2,
+   "backlog_pct": 11.7,
+   "deliv_pct": 10.3,
+   "op_margin": 8.17,
+   "op_margin_bp": 150.2,
+   "eps_q": 1.83,
+   "eps_q_prior": 1.56,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 17.3,
+   "diluted_shares_m": 757.1,
+   "next_print": "Q1 2012 print (late April)",
+   "cash_return_text": "the release names no share repurchase in the quarter",
+   "note": "the release on a one-off and pensions: 'a $0.52 per share impact related to a favorable tax settlement, and higher pension expense'",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 4.81,
+    "eps_reported": 5.33,
+    "revenue_usd_b": 68.735,
+    "diluted_shares_m": 753.1,
+    "normalization_note": "2011 $4.81 before a tax settlement of $0.53 a share ($5.33 as reported from continuing operations; Q4 2011 release)",
+    "op_margin": 8.5,
+    "pretax_margin": 7.85,
+    "pretax_margin_note": "earnings before income taxes $5,393M / revenues $68,735M (Q4 2011 release)",
+    "sales_growth": 6.9,
+    "backlog_pct": 11.7,
+    "deliv_pct": 3.2,
+    "tax_rate": 0.2563,
+    "tax_note": "income tax expense $1,382M / earnings before income taxes $5,393M",
+    "groups": [
+     [
+      "Commercial Airplanes",
+      36.171,
+      13.6
+     ],
+     [
+      "Defense, Space & Security",
+      31.976,
+      0.1
+     ],
+     [
+      "Boeing Capital Corporation",
+      0.532,
+      -16.7
+     ]
+    ],
+    "groups_basis": "FY11 revenues by segment (Q4 2011 release; other revenues and eliminations left out)"
+   }
+  },
+  {
+   "quarter": "Q1 2012",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-04-25",
+   "source": "BO45",
+   "release": "Apr 25",
+   "release_time": "before the open on Apr 25: 8-K accepted 07:43 ET",
+   "period_end": "2012-03-31",
+   "raw": {
+    "rev_m": 19383.0,
+    "rev_prior_m": 14910.0,
+    "op_m": 1570.0,
+    "op_prior_m": 1000.0,
+    "backlog_b": 358.6,
+    "backlog_prior_b": 310.7,
+    "deliveries": 137,
+    "deliveries_prior": 104,
+    "diluted_shares_m": 759.6
+   },
+   "backlog_prior_source": "BO40",
+   "backlog_prior_label": "March 31, 2011 (Q1 2011 release)",
+   "sales_b": 19.383,
+   "sales_pct": 30.0,
+   "backlog_pct": 15.4,
+   "deliv_pct": 31.7,
+   "op_margin": 8.1,
+   "op_margin_bp": 139.3,
+   "eps_q": 1.22,
+   "eps_q_prior": 0.78,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 56.4,
+   "diluted_shares_m": 759.6,
+   "next_print": "Q2 2012 print (late July)",
+   "cash_return_text": "the release names no share repurchase in the quarter",
+   "note": "the release on a one-off: 'The results also include an increase in earnings of $0.11 per share related to a reduction in a litigation-related reserve'"
+  },
+  {
+   "quarter": "Q2 2012",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-07-25",
+   "source": "BO46",
+   "release": "Jul 25",
+   "release_time": "before the open on Jul 25: 8-K accepted 07:44 ET",
+   "period_end": "2012-06-30",
+   "raw": {
+    "rev_m": 20005.0,
+    "rev_prior_m": 16543.0,
+    "op_m": 1548.0,
+    "op_prior_m": 1534.0,
+    "backlog_b": 354.6,
+    "backlog_prior_b": 308.0,
+    "deliveries": 150,
+    "deliveries_prior": 118,
+    "diluted_shares_m": 762.0
+   },
+   "backlog_prior_source": "BO41",
+   "backlog_prior_label": "June 30, 2011 (Q2 2011 release)",
+   "sales_b": 20.005,
+   "sales_pct": 20.9,
+   "backlog_pct": 15.1,
+   "deliv_pct": 27.1,
+   "op_margin": 7.74,
+   "op_margin_bp": -153.5,
+   "eps_q": 1.27,
+   "eps_q_prior": 1.25,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 1.6,
+   "diluted_shares_m": 762.0,
+   "next_print": "Q3 2012 print (late October)",
+   "cash_return_text": "the release names no share repurchase in the quarter",
+   "note": "the release on its guide: 'Earnings per share guidance for 2012 increased to between $4.40 and $4.60 reflecting the strong core operating performance'"
+  },
+  {
+   "quarter": "Q3 2012",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-10-24",
+   "source": "BO47",
+   "release": "Oct 24",
+   "release_time": "before the open on Oct 24: 8-K accepted 07:37 ET",
+   "period_end": "2012-09-30",
+   "raw": {
+    "rev_m": 20008.0,
+    "rev_prior_m": 17727.0,
+    "op_m": 1564.0,
+    "op_prior_m": 1714.0,
+    "backlog_b": 357.7,
+    "backlog_prior_b": 316.9,
+    "deliveries": 149,
+    "deliveries_prior": 127,
+    "diluted_shares_m": 765.2
+   },
+   "backlog_prior_source": "BO42",
+   "backlog_prior_label": "September 30, 2011 (Q3 2011 release)",
+   "sales_b": 20.008,
+   "sales_pct": 12.9,
+   "backlog_pct": 12.9,
+   "deliv_pct": 17.3,
+   "op_margin": 7.82,
+   "op_margin_bp": -185.2,
+   "eps_q": 1.35,
+   "eps_q_prior": 1.46,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": -7.5,
+   "diluted_shares_m": 765.2,
+   "next_print": "Q4 2012 print (late January)",
+   "cash_return_text": "the release names no share repurchase in the quarter",
+   "note": "the release on pensions: 'Increased earnings at Commercial Airplanes and Defense, Space & Security were more than offset by higher pension expense of $194 million ($0.18 per share)'"
+  },
+  {
+   "quarter": "Q4 2012",
+   "fy": 2012,
+   "q": 4,
+   "published": "2013-01-30",
+   "source": "BO49",
+   "release": "Jan 30",
+   "release_time": "before the open on Jan 30: 8-K accepted 07:38 ET",
+   "period_end": "2012-12-31",
+   "raw": {
+    "rev_m": 22302.0,
+    "rev_prior_m": 19555.0,
+    "op_m": 1629.0,
+    "op_prior_m": 1597.0,
+    "backlog_b": 372.4,
+    "backlog_prior_b": 339.7,
+    "deliveries": 165,
+    "deliveries_prior": 128,
+    "diluted_shares_m": 768.3
+   },
+   "backlog_prior_source": "BO43",
+   "backlog_prior_label": "December 31, 2011 (Q4 2011 release)",
+   "sales_b": 22.302,
+   "sales_pct": 14.0,
+   "backlog_pct": 9.6,
+   "deliv_pct": 28.9,
+   "op_margin": 7.3,
+   "op_margin_bp": -86.2,
+   "eps_q": 1.28,
+   "eps_q_prior": 1.83,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": -30.1,
+   "diluted_shares_m": 768.3,
+   "next_print": "Q1 2013 print (late April)",
+   "cash_return_text": "the release names no share repurchase in the quarter",
+   "note": "the release on the grounded 787: 'The company’s current 2013 financial guidance (Table 7) assumes no significant financial impact from the FAA directive'",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": 5.11,
+    "eps_reported": 5.11,
+    "revenue_usd_b": 81.698,
+    "diluted_shares_m": 763.8,
+    "normalization_note": "2012 as reported, $5.11: core EPS leaves out pension cost, which recurs (Q4 2012 release)",
+    "op_margin": 7.72,
+    "pretax_margin": 7.23,
+    "pretax_margin_note": "earnings before income taxes $5,910M / revenues $81,698M (Q4 2012 release)",
+    "sales_growth": 18.9,
+    "backlog_pct": 9.6,
+    "deliv_pct": 26.0,
+    "tax_rate": 0.3396,
+    "tax_note": "income tax expense $2,007M / earnings before income taxes $5,910M",
+    "groups": [
+     [
+      "Commercial Airplanes",
+      49.127,
+      35.8
+     ],
+     [
+      "Defense, Space & Security",
+      32.607,
+      2.0
+     ],
+     [
+      "Boeing Capital",
+      0.441,
+      -15.2
+     ]
+    ],
+    "groups_basis": "FY12 revenues by segment (Q4 2012 release; other revenues and eliminations left out)"
+   }
+  },
+  {
+   "quarter": "Q1 2013",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-04-24",
+   "source": "BO51",
+   "release": "Apr 24",
+   "release_time": "before the open on Apr 24: 8-K accepted 07:50 ET",
+   "period_end": "2013-03-31",
+   "raw": {
+    "rev_m": 18893.0,
+    "rev_prior_m": 19383.0,
+    "op_m": 1528.0,
+    "op_prior_m": 1565.0,
+    "backlog_b": 373.6,
+    "backlog_prior_b": 358.6,
+    "deliveries": 137,
+    "deliveries_prior": 137,
+    "diluted_shares_m": 768.7
+   },
+   "backlog_prior_source": "BO45",
+   "backlog_prior_label": "March 31, 2012 (Q1 2012 release)",
+   "sales_b": 18.893,
+   "sales_pct": -2.5,
+   "backlog_pct": 4.2,
+   "deliv_pct": 0.0,
+   "op_margin": 8.09,
+   "op_margin_bp": 1.4,
+   "eps_q": 1.44,
+   "eps_q_prior": 1.22,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 18.0,
+   "diluted_shares_m": 768.7,
+   "next_print": "Q2 2013 print (late July)",
+   "cash_return_text": "the release names no share repurchase in the quarter",
+   "note": "the release on a one-off: 'First-quarter 2013 results included the expected benefit of $0.19 per share for the 2012 research and development tax credit'"
+  },
+  {
+   "quarter": "Q2 2013",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-07-24",
+   "source": "BO52",
+   "release": "Jul 24",
+   "release_time": "before the open on Jul 24: 8-K accepted 07:50 ET",
+   "period_end": "2013-06-30",
+   "raw": {
+    "rev_m": 21815.0,
+    "rev_prior_m": 20005.0,
+    "op_m": 1716.0,
+    "op_prior_m": 1542.0,
+    "backlog_b": 389.2,
+    "backlog_prior_b": 354.6,
+    "deliveries": 169,
+    "deliveries_prior": 150,
+    "diluted_shares_m": 771.8
+   },
+   "backlog_prior_source": "BO46",
+   "backlog_prior_label": "June 30, 2012 (Q2 2012 release)",
+   "sales_b": 21.815,
+   "sales_pct": 9.0,
+   "backlog_pct": 9.8,
+   "deliv_pct": 12.7,
+   "op_margin": 7.87,
+   "op_margin_bp": 15.8,
+   "eps_q": 1.41,
+   "eps_q_prior": 1.27,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 11.0,
+   "diluted_shares_m": 771.8,
+   "next_print": "Q3 2013 print (late October)",
+   "cash_return_text": "'During the quarter, the company repurchased 10.2 million shares for $1 billion and paid $0.4 billion in dividends, reflecting a 12 percent increase in dividends paid compared to the prior period'",
+   "note": "the release on its guide: 'earnings per share guidance increased to between $5.10 and $5.30'"
+  },
+  {
+   "quarter": "Q3 2013",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-10-23",
+   "source": "BO53",
+   "release": "Oct 23",
+   "release_time": "before the open on Oct 23: 8-K accepted 07:52 ET",
+   "period_end": "2013-09-30",
+   "raw": {
+    "rev_m": 22130.0,
+    "rev_prior_m": 20008.0,
+    "op_m": 1803.0,
+    "op_prior_m": 1559.0,
+    "backlog_b": 395.2,
+    "backlog_prior_b": 357.7,
+    "deliveries": 170,
+    "deliveries_prior": 149,
+    "diluted_shares_m": 769.1
+   },
+   "backlog_prior_source": "BO47",
+   "backlog_prior_label": "September 30, 2012 (Q3 2012 release)",
+   "sales_b": 22.13,
+   "sales_pct": 10.6,
+   "backlog_pct": 10.5,
+   "deliv_pct": 14.1,
+   "op_margin": 8.15,
+   "op_margin_bp": 35.5,
+   "eps_q": 1.51,
+   "eps_q_prior": 1.35,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 11.9,
+   "diluted_shares_m": 769.1,
+   "next_print": "Q4 2013 print (late January)",
+   "cash_return_text": "'During the quarter, the company repurchased 7.6 million shares for $0.8 billion and paid $0.4 billion in dividends, reflecting an 11 percent increase in dividends paid compared to the same period of the prior year'",
+   "note": "the release on its guide: 'earnings per share guidance increased to between $5.40 and $5.55'"
   }
  ],
  "guides": [
@@ -1482,6 +3141,312 @@
    "rev_words": "$68 - $69",
    "cfo_words": "more than $2.5 billion",
    "deliv_words": "480-485"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-01-27",
+   "source": "BO31",
+   "doc": "Q4 2009 release",
+   "rev_guide_usd_b": [
+    64.0,
+    66.0
+   ],
+   "eps_guide": [
+    3.7,
+    4.0
+   ],
+   "eps_words": "$3.70 - $4.00",
+   "rev_words": "$64 - $66",
+   "cfo_words": "about zero",
+   "deliv_words": "460-465"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-03-31",
+   "source": "BO33",
+   "doc": "8-K of March 31, 2010",
+   "note": "8-K of March 31, 2010, no figure of the guide changed: 'The charge is expected to reduce net earnings by approximately $150 million, or $0.20 per share, in the first quarter of 2010'; 'Guidance will be updated when results for the first quarter are released'"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-04-21",
+   "source": "BO34",
+   "doc": "Q1 2010 release",
+   "rev_guide_usd_b": [
+    64.0,
+    66.0
+   ],
+   "eps_guide": [
+    3.5,
+    3.8
+   ],
+   "eps_words": "3.50 - $3.80",
+   "rev_words": "64 - $66",
+   "cfo_words": "about zero",
+   "deliv_words": "460-465"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-07-28",
+   "source": "BO35",
+   "doc": "Q2 2010 release",
+   "rev_guide_usd_b": [
+    64.0,
+    66.0
+   ],
+   "eps_guide": [
+    3.5,
+    3.8
+   ],
+   "eps_words": "3.50 - $3.80",
+   "rev_words": "64 - $66",
+   "cfo_words": "about zero",
+   "deliv_words": "460-465"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-08-27",
+   "source": "BO36",
+   "doc": "8-K of August 27, 2010",
+   "note": "8-K of August 27, 2010, no figure of the guide changed: 'it now expects delivery of the first 787 in the middle of the first quarter 2011'; 'The schedule revision will not affect the company’s financial guidance'"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-10-20",
+   "source": "BO37",
+   "doc": "Q3 2010 release",
+   "rev_guide_usd_b": [
+    64.5,
+    65.5
+   ],
+   "eps_guide": [
+    3.8,
+    4.0
+   ],
+   "eps_words": "$3.80 - $4.00",
+   "rev_words": "$64.5 - $65.5",
+   "cfo_words": "more than $1.5 billion",
+   "deliv_words": "about 460"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-01-26",
+   "source": "BO38",
+   "doc": "Q4 2010 release",
+   "rev_guide_usd_b": [
+    68.0,
+    71.0
+   ],
+   "eps_guide": [
+    3.8,
+    4.0
+   ],
+   "eps_words": "$3.80 - 4.00",
+   "rev_words": "$68 - 71",
+   "cfo_words": "more than $2.5 billion",
+   "deliv_words": "485-500"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-04-27",
+   "source": "BO40",
+   "doc": "Q1 2011 release",
+   "rev_guide_usd_b": [
+    68.0,
+    71.0
+   ],
+   "eps_guide": [
+    3.8,
+    4.0
+   ],
+   "eps_words": "$3.80 - 4.00",
+   "rev_words": "$68 - 71",
+   "cfo_words": "more than $2.5 billion",
+   "deliv_words": "485-500"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-07-27",
+   "source": "BO41",
+   "doc": "Q2 2011 release",
+   "rev_guide_usd_b": [
+    68.0,
+    71.0
+   ],
+   "eps_guide": [
+    3.9,
+    4.1
+   ],
+   "eps_words": "$3.90 - 4.10",
+   "rev_words": "$68 - 71",
+   "cfo_words": "more than $2.5 billion",
+   "deliv_words": "485-495"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-10-26",
+   "source": "BO42",
+   "doc": "Q3 2011 release",
+   "rev_guide_usd_b": [
+    68.0,
+    70.0
+   ],
+   "eps_guide": [
+    4.3,
+    4.4
+   ],
+   "eps_words": "$4.30 - 4.40",
+   "rev_words": "$68 - 70",
+   "cfo_words": "more than $2.5 billion",
+   "deliv_words": "about 480"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-01-25",
+   "source": "BO43",
+   "doc": "Q4 2011 release",
+   "rev_guide_usd_b": [
+    78.0,
+    80.0
+   ],
+   "eps_guide": [
+    4.05,
+    4.25
+   ],
+   "eps_words": "$4.05 - 4.25",
+   "rev_words": "$78 - 80",
+   "cfo_words": "more than $5 billion",
+   "deliv_words": "585-600"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-04-25",
+   "source": "BO45",
+   "doc": "Q1 2012 release",
+   "rev_guide_usd_b": [
+    78.0,
+    80.0
+   ],
+   "eps_guide": [
+    4.15,
+    4.35
+   ],
+   "eps_words": "$4.15 - 4.35",
+   "rev_words": "$78 - 80",
+   "cfo_words": "more than $5 billion",
+   "deliv_words": "585-600"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-07-25",
+   "source": "BO46",
+   "doc": "Q2 2012 release",
+   "rev_guide_usd_b": [
+    79.5,
+    81.5
+   ],
+   "eps_guide": [
+    4.4,
+    4.6
+   ],
+   "eps_words": "$4.40 - 4.60",
+   "rev_words": "$79.5 - 81.5",
+   "cfo_words": "more than $5 billion",
+   "deliv_words": "585-600"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-10-24",
+   "source": "BO47",
+   "doc": "Q3 2012 release",
+   "rev_guide_usd_b": [
+    80.5,
+    82.0
+   ],
+   "eps_guide": [
+    4.8,
+    4.95
+   ],
+   "eps_words": "$4.80 - 4.95",
+   "rev_words": "$80.5 - 82.0",
+   "cfo_words": "more than $5.5 billion",
+   "deliv_words": "585-600"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-01-30",
+   "source": "BO49",
+   "doc": "Q4 2012 release",
+   "rev_guide_usd_b": [
+    82.0,
+    85.0
+   ],
+   "eps_guide": [
+    5.0,
+    5.2
+   ],
+   "eps_words": "$5.00 - 5.20",
+   "rev_words": "$82 - 85",
+   "cfo_words": "more than $6.5 billion",
+   "deliv_words": "635-645",
+   "note": "core EPS $6.10-6.30 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-04-24",
+   "source": "BO51",
+   "doc": "Q1 2013 release",
+   "rev_guide_usd_b": [
+    82.0,
+    85.0
+   ],
+   "eps_guide": [
+    5.0,
+    5.2
+   ],
+   "eps_words": "$5.00 - 5.20",
+   "rev_words": "$82 - 85",
+   "cfo_words": "more than $6.5 billion",
+   "deliv_words": "635-645",
+   "note": "core EPS $6.10-6.30 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-07-24",
+   "source": "BO52",
+   "doc": "Q2 2013 release",
+   "rev_guide_usd_b": [
+    83.0,
+    86.0
+   ],
+   "eps_guide": [
+    5.1,
+    5.3
+   ],
+   "eps_words": "$5.10 - 5.30",
+   "rev_words": "$83 - 86",
+   "cfo_words": "more than $6.5 billion",
+   "deliv_words": "635-645",
+   "note": "core EPS $6.20-6.40 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-10-23",
+   "source": "BO53",
+   "doc": "Q3 2013 release",
+   "rev_guide_usd_b": [
+    83.0,
+    86.0
+   ],
+   "eps_guide": [
+    5.4,
+    5.55
+   ],
+   "eps_words": "$5.40 - 5.55",
+   "rev_words": "$83 - 86",
+   "cfo_words": "more than $7 billion",
+   "deliv_words": "635-645",
+   "note": "core EPS $6.50-6.65 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
   }
  ],
  "dividends": [
@@ -1502,6 +3467,24 @@
    "source": "BO25",
    "quarterly": 0.42,
    "note": "$0.42 quarterly (paid in the first quarter of 2009, Q1 2009 release)"
+  },
+  {
+   "published": "2012-02-09",
+   "source": "BO44",
+   "quarterly": 0.44,
+   "note": "$0.44 quarterly ('We increased our dividend from $0.42 to $0.44 in December 2011', FY2011 10-K)"
+  },
+  {
+   "published": "2012-12-18",
+   "source": "BO48",
+   "quarterly": 0.485,
+   "note": "$0.485 quarterly ('a 10 percent increase in the company's regular quarterly dividend to 48.5 cents per share', 8-K of December 17, 2012)"
+  },
+  {
+   "published": "2013-12-17",
+   "source": "BO54",
+   "quarterly": 0.73,
+   "note": "$0.73 quarterly ('will increase by approximately 50 percent to 73 cents per share', 8-K of December 16, 2013)"
   }
  ],
  "events": [],
@@ -2003,5 +3986,6 @@
    }
   }
  },
- "price_basis": "Yahoo's BA series is adjusted for splits up to the 2-for-1 of 1997-06-09, before every P/E window (the first starts in January 1998) and every per-share fact used, so Yahoo's close is the price as traded; the quarterly high and low prices of the 10-Ks for 1997-2008 (96 figures) agree with it within 0.5%, except one low of 1998 ($30.38 printed, $29.00 at Yahoo)"
+ "price_basis": "Yahoo's BA series is adjusted for splits up to the 2-for-1 of 1997-06-09, before every P/E window (the first starts in January 1998) and every per-share fact used, so Yahoo's close is the price as traded; the quarterly high and low prices of the 10-Ks for 1997-2008 (96 figures) agree with it within 0.5%, except one low of 1998 ($30.38 printed, $29.00 at Yahoo)",
+ "price_check_2010": "the quarterly high and low prices of the 10-Ks for 2009-2012 (48 figures) agree with Yahoo's within 0.5%"
 }

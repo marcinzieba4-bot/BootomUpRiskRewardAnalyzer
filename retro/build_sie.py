@@ -16,6 +16,10 @@ The method r2 inputs map as follows (retro/README.md, "SIE"):
     full year's stands (the rollover rule),
   - forward revenue growth: no outlook has a figure, so the latest quarter's growth adjusted for currency and portfolio effects, as the release prints it,
   - guided margin step: none.
+2010-2013 (gen_sie_2010.py) adds: an outlook for the income from continuing operations in euros (its midpoint over the latest print's shares; words and one-sided
+bounds keep the last figure); the dividend a Q4 release proposes; share buyback announcements as text until the next annual report; the four Sectors of
+December 2011 as a vintage of its own day; the OSRAM spin-off as a 'distributions' record (the HON, DHR and SNW rule: earlier days stay as traded);
+CLOUD, live from 2012-10-30, read on the annual report in force.
 
 Output goes to staging/retrospective/SIE until the series is added to the archive (--out archive/retrospective/SIE).
 
@@ -49,7 +53,9 @@ RULE_T_KEYS = {"orders": 1, "op_margin": 10, "sales": 1, "gross_margin": 10, "pr
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "orders_pct", "op_name", "op_margin",
               "op_margin_bp", "gross_margin", "gross_margin_bp", "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior", "shares_m", "shares_basis",
               "organic_pct", "organic_note", "factors_note", "next_print", "fy_actual"}
-GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "income_growth", "income_base_m", "income_quote"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "income_growth", "income_base_m", "income_quote",
+              "income_growth_range", "income_lo_m", "income_hi_m", "reading"}                                # (SIE 2010-2013) the second line
+DIST_KEYS = {"published", "effective", "yahoo_factor", "source", "kind", "note"}
 
 
 def fiscal_year(day):
@@ -120,25 +126,32 @@ def build(as_of, facts, raw, spx, engine, out):
              for v in chart.get("events", {}).get("splits", {}).values()}
     splits = [x for x in facts["splits"] if x["effective"] <= as_of]
     assert all(yahoo.get(x["effective"]) == x["ratio"] and x["published"] <= x["effective"] for x in splits), "a split must match the price data"
-    unencoded = sorted(d for d in yahoo if d <= as_of and d not in {x["effective"] for x in splits})
+    dists = [x for x in facts["distributions"] if x["effective"] <= as_of]      # (SIE 2010-2013) a spin-off is not a split
+    for x in dists:
+        assert set(x) == DIST_KEYS and x["published"] <= as_of, (as_of, x["effective"], "a distribution with no encoding yet, or not published yet")
+        assert round(yahoo.get(x["effective"], 0), 6) == x["yahoo_factor"], (x["effective"], "the price series' factor of the distribution")
+    unencoded = sorted(d for d in yahoo if d <= as_of and d not in {x["effective"] for x in splits + dists})
     if unencoded:
         sys.exit(f"{as_of}: the price series' factor of {unencoded[0]} needs its encoding first")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the splits after AS_OF: the price as traded
+    for x in dists:                                # undone for the days before it: every price stays as traded, the spun-off business included
+        px = {d: (tuple(v * yahoo[x["effective"]] for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
     check_price_basis(facts, px, as_of)
     facts = copy.deepcopy(facts)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
-    for k in ("events", "distributions", "dividends"):
-        if [x for x in facts[k] if x["published"] <= as_of]:
-            sys.exit(f"{as_of}: the SIE builder has no encoding for {k} yet; decide one first")
+    if [x for x in facts["dividends"] if x["published"] <= as_of]:
+        sys.exit(f"{as_of}: the SIE builder has no encoding for dividends yet; decide one first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
     assert not splits, "a split needs its encoding first"
-    dividend = h["dividend_annual"]
+    events = [x for x in facts["events"] if h["published"] < x["published"] <= as_of]      # since the annual report in force, whose words replace them
+    for x in events:
+        assert x["kind"] == "share buyback" and set(x) == {"published", "source", "theme", "kind", "text"}, (as_of, "an event with no encoding yet")
     excluded = {int(y) for y in h["excluded_years"]}
     # an excluded year is a reported one: as the latest year it leaves the EPS history, not the calendar
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h["excluded_years"]}
@@ -166,6 +179,9 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_op_margin=a["op_margin"], prev_fy_sales_growth=a["sales_growth"], prev_fy_orders_pct=a["orders_pct"],
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+            if "dividend_annual" in a:                              # (SIE 2010-2013) the dividend the Q4 release proposes
+                h.update(dividend_annual=a["dividend_annual"], dividend_note=a["dividend_note"])
+    dividend = h["dividend_annual"]
     # the ten fiscal years to the latest one: a Q4 report's year beyond ten drops the earliest (the SNW and IBE rule); an excluded year counts
     y1 = max(reported(h))
     for k in ("eps_normalized", "revenue_eur_b", "shares_m"):
@@ -189,13 +205,21 @@ def build(as_of, facts, raw, spx, engine, out):
     ga = guides[-1] if guides else None
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS outlook, FY{last_fy % 100:02d}'s €{money(round(eps_now, 3))} stands"
-    ig = [g for g in guides if g.get("income_growth") is not None]
-    if ig:                                                              # the net income rule: over the latest print's shares, minorities not deducted
+    ig = [g for g in guides if g.get("income_growth") is not None or g.get("income_lo_m") is not None]
+    if ig and ig[-1].get("income_lo_m") is not None:                    # (SIE 2010-2013) the income itself: its midpoint
+        ig = ig[-1]
+        lo, hi = ig["income_lo_m"], ig["income_hi_m"]
+        eps_now = (lo + hi) / 2 / latest["shares_m"]
+        eps_label = (f"{fy_e} outlook: income from continuing operations " + (f"€{lo / 1000:.1f} billion" if lo == hi else f"€{lo / 1000:.1f}-{hi / 1000:.1f} billion, its midpoint")
+                     + f" over {latest['shares_m']:.1f}M shares, €{eps_now:.2f}")
+    elif ig:                                                            # the net income rule: over the latest print's shares, minorities not deducted
         ig = ig[-1]
         income = ig["income_base_m"] * (1 + ig["income_growth"] / 100)
         eps_now = income / latest["shares_m"]
         eps_label = (f"{fy_e} outlook: income from continuing operations {ig['income_growth']:+g}% on €{ig['income_base_m']:,.0f}M, over "
                      f"{latest['shares_m']:.1f}M shares, €{eps_now:.2f}")
+        if ig.get("income_growth_range"):
+            eps_label = eps_label.replace(f"{ig['income_growth']:+g}%", "{:+g}% to {:+g}% (midpoint {:+g}%)".format(*ig["income_growth_range"], ig["income_growth"]))
     q2 = latest["quarter"][:2]
     g_now = latest["organic_pct"]
     fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue figure, {latest['quarter']} revenue growth adjusted for currency and portfolio effects",
@@ -205,7 +229,10 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd = [g_now] * 2
     fy_rev_b = last_rev * (1 + g_now / 100)
     if ga:
-        guide_text = f"{fy_now} outlook ({ga['doc']}): '{ga['words']}' — " + (f"no figure for revenue; '{ig['income_quote']}', used for {fy_e} EPS" if ig else "no figure for EPS or revenue")
+        read = ga.get("reading")
+        guide_text = f"{fy_now} outlook ({ga['doc']}): '{ga['words']}' — " + (
+            (f"{read or 'no figure for revenue'}; " + (f"the {ig['doc']}'s " if ig is not ga else "") + f"'{ig['income_quote']}', used for {fy_e} EPS") if ig
+            else read or "no figure for EPS or revenue")
     else:
         guide_text = f"{fy_now}: no outlook yet"
     margin_guided = False                          # no margin guide in numbers: no guided step
@@ -245,7 +272,7 @@ def build(as_of, facts, raw, spx, engine, out):
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
     cyc = h["kind"] == "CYCLICAL"
-    key_tail = ("Siemens' own report ties its markets to the investment cycle;\n  the bear needs a full backlog to stop covering for it."
+    key_tail = (f"Siemens' own report {h.get('cycle_words', 'ties its markets to the investment cycle')};\n  the bear needs a full backlog to stop covering for it."
                 if cyc else "The bear needs the order backlog to stop\n  covering for weaker demand.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
@@ -255,7 +282,13 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: read the live themes {unread} on Siemens' own reports first")
     why = (h["why"] + "; no disruption theme in the registry is live for an electrical engineering group on this date (OFFSHORE is scoped to IT services: "
            "Siemens' own IT services business is a small part of revenue and its report names no offshore competition for it), so the watch list is empty")
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a second live theme needs its encoding first")
+    if h.get("it_services"):                                        # (SIE 2010-2013) the IT services business has left the continuing operations
+        a, b = why.index("Siemens' own IT services business"), why.index("), so the watch list is empty")
+        why = why[:a] + h["it_services"] + why[b:]
+    if [k for _, k, _ in live] == ["OFFSHORE", "CLOUD"]:            # (SIE 2010-2013) CLOUD, read on the report in force
+        why = why.replace("), so the watch list is empty", f"; CLOUD, scoped to '{live[1][2]}', {reads['CLOUD']}), so the watch list is empty")
+        assert reads["CLOUD"] in why
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "another live theme needs its encoding first")
     cat3 = f"(3) The {fy_now} outlook: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "where restructuring, legal costs and equity stakes land")
@@ -275,7 +308,7 @@ def build(as_of, facts, raw, spx, engine, out):
     groups = [tuple(g) for g in h["groups"]]
     rt_ids = sorted({r["source"] for v in facts["rule_t"].values() for r in v["raw"].values()}, key=lambda s: int(s[2:]))
     ids = (rt_ids + list(h["sources"]) + [x["source"] for x in h["excluded_years"].values()] + [p["source"] for p in prints]
-           + [public[i - 1]["source"]] + [g["source"] for g in guides] + [x["source"] for x in renames[-1:] + splits])
+           + [public[i - 1]["source"]] + [g["source"] for g in guides] + [x["source"] for x in renames[-1:] + splits + events + dists])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, SIE.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/SIE.DE/history",
@@ -289,7 +322,7 @@ def build(as_of, facts, raw, spx, engine, out):
     cash_text = f"{h['fcf_label']} year-end cash and cash equivalents €{h['cash_b']:.2f}B, " if h["cash_b"] is not None else ""
     volumes = f"Volume: {latest['factors_note']}"
     lead = groups[0][1] / sum(v for _, v, _ in groups) * 100
-    cash_return = h["cash_return_text"]
+    cash_return = "; ".join([h["cash_return_text"]] + [x["text"] for x in events])
     R = repr
     head = f'''#!/usr/bin/env python3
 """

@@ -1,0 +1,158 @@
+
+════════════════════════════════════════════════════════════════════════
+  UTX  ·  United Technologies Corporation  ·  $65.69  ·  RETROSPECTIVE as of 2010-02-12
+  Signal: ◎ ACCUMULATE   Ratio B: 0.78x   Adj gap: -0.82  [OVERVALUED]
+  Point-in-time: 11 sources, latest published 2010-02-12; latest print Q4 2009 (Jan 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2010E revenues, USD bn  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2010E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Otis                      $    11.2  $  11.2  $  13.0      +0.0      +1.8
+    -9.0% revenues in FY09
+  Carrier                   $    10.8  $  10.8  $  12.6      +0.0      +1.8
+    -23.6% revenues in FY09
+  UTC Fire & Security       $     5.3  $   5.3  $   6.1      +0.0      +0.8
+    -14.4% revenues in FY09
+  Pratt & Whitney           $    11.9  $  11.9  $  13.9      +0.0      +2.0
+    -10.4% revenues in FY09
+  Hamilton Sundstrand       $     5.3  $   5.3  $   6.2      +0.0      +0.9
+    -9.8% revenues in FY09
+  Sikorsky                  $     6.0  $   6.0  $   7.0      +0.0      +1.0
+    +17.7% revenues in FY09
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    50.5  $  50.5  $  58.8      +0.0      +8.3
+  FY2010E = FY09 $52.92B × (1 − 4.5%: the Q4 2009 revenue growth (no FY10 guide), applied to the year); split pro rata to FY09 segment revenues (FY2009 10-K)
+  Q4 2009 (Jan 27): revenues $14.10B -4.5%; Carrier -13.6%, Pratt & Whitney -9.3%;
+  segment margin 13.69% (+108.0bp); pre-tax margin 11.52% (+47.0bp); EPS $1.15 vs $1.23
+  Activity: revenues $14,100M vs $14,770M a year earlier ('Consolidated revenues for the quarter of $14.1 billion were 5 percent below prior year, including 6 points of organic decline and 1 point of net divestitures, offset by 3 points of favorable foreign currency translation'); the release restates the year-ago quarter for the accounting standards adopted on January 1, 2009; Otis -1.3%, UTC Fire & Security +2.0%, Hamilton Sundstrand -9.5%, Sikorsky +21.7%; segment operating profit $1,940M vs $1,861M, income before income taxes $1,624M vs $1,632M; 'Year over year order rates have remained stable, although at low levels, and we saw increases in some Asian economies, notably China'; cash and cash equivalents $4,449M at December 31, 2009; EPS diluted $1.15 vs $1.23 as reported ('Before these items, earnings per share grew 5 percent, or $0.06')
+  FY10 guide (Q4 2009 release, FY2009 10-K): EPS $4.40-4.65 (Q4 2009 release: diluted EPS range); no revenue guide in numbers; no margin guide in numbers; FY2009 10-K: 'we are expecting only flat to slight organic revenue growth in 2010 as compared with 2009.' (organic revenue growth in words: no figure)
+
+  FY2010E EPS check:  $50.5B × 10.9% pre-tax × (1−27.5%) ÷ 0.931B  =  $4.28  (FY2010E EPS, guide midpoint ($4.40-4.65, Q4 2009 release))
+  FY2012E BEAR check: $50.5B × 10.9% ÷ 0.912B  =  $4.37  (scenario $3.20)
+  FY2012E BULL check: $58.8B × 11.3% ÷ 0.912B  =  $5.27  (scenario $5.46)
+  Every 1pp of pre-tax margin ≈ $0.39 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Carrier revenue growth             -10.0%   ≥-1.0%    ≥7.0%   ≥18.0%    -13.6%  ⚠ BEAR  █░░░
+  Pratt & Whitney revenue growth     -13.0%   ≥-4.0%    ≥5.0%   ≥20.0%     -9.3%  ⚠ BEAR  █░░░
+  Revenue growth                      -6.0%    ≥1.0%    ≥9.0%   ≥21.0%     -4.5%  ⚠ BEAR  █░░░
+  Segment margin change             -550.0bp  ≥-260.0bp  ≥40.0bp  ≥520.0bp  +108.0bp  ▲ BULL  ███░
+  Pre-tax margin change             -590.0bp  ≥-270.0bp  ≥50.0bp  ≥520.0bp   +47.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   2.57 / 4.00  (back-solved from $66 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 1.74  →  Gap -0.82  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY09 revenue -11.4%, segment margin 13.12%; Q4 segment margin 13.69% (+108bp YoY), Pratt & Whitney revenues -9.3%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.5x FY10E vs a 16.4x 10-yr median (21st percentile of its own range)  (+0.48 × 25%  =  +0.120)
+    -  Growth vs own history: Q4 2009 revenue growth (no FY10 guide) -4.5% vs a 10.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY09 free cash flow $4.53B, dividend $1.54 a year, share repurchase $1,100M in 2009  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Carrier revenue growth              -13.6%    -10.0%   +3.6%  Housing and construction demand falls
+  Pratt & Whitney revenue growth       -9.3%    -13.0%   -3.7%  Airlines park aircraft and defer spares
+  Revenue growth                       -4.5%     -6.0%   -1.5%  Construction and aerospace turn together
+  Segment margin change             +108.0bp  -550.0bp  -658.0bp  Volume falls faster than costs
+  Pre-tax margin change              +47.0bp  -590.0bp  -637.0bp  Restructuring, pension and interest c…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers building systems…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$52  (model)  /  $42 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: Revenue growth went from -11.3% (Q3 2009) to -4.5% (Q4 2009);
+  the bear case needs Carrier (-13.6% now) and Pratt & Whitney
+  (-9.3% now) to weaken together. Elevator service, aircraft engine
+  spares and military programs carry the base; heating and cooling equipment and new
+  building systems swing with housing and construction.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.53  (FY2010E EPS, guide midpoint ($4.40-4.65, Q4 2009 release))
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2000 13.5x, 2001 11.5x, 2002 11.8x, 2003 12.2x, 2004 15.4x, 2005 15.6x, 2006 14.7x, 2007 14.6x, 2008 8.8x, 2009 9.1x, 2010 14.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $59/share
+  Current $66 vs Updated EPP $59:  +12%  moderate distance to floor
+  Bear $42 vs Updated EPP $59:  -29%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Carrier revenue growth                      -1.0      +12.6   BASE floor (vs -14 now)
+  Pratt & Whitney revenue growth              -4.0       +5.3   BASE floor (vs -9 now)
+  Revenue growth                               1.0       +5.5   BASE floor (vs -4 now)
+  Segment margin change                     -260.0     -368.0   BASE floor (vs +108 now)
+  Pre-tax margin change                     -270.0     -317.0   BASE floor (vs +47 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.53 × (1+0.0%)² = $4.53
+  At 16x P/E (conservative):  $72/share
+  + Cumul. dividends (2yr):  +$3.17/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $72  (▲7 from $66)
+  Conservative total return:  +15% over 2yr  = +8%/yr
+
+  At 14.5x the multiple carries no premium to its 16x median, so the conservative
+  case is a growth question: breakeven at 16x needs FY2012E EPS of $3.91,
+  i.e. -7.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $37.40  –  $72.94  (at 80th pct of range)
+  Annual dividend:      $1.54/share  (yield 2.3%)
+  Realized vol (1yr):   29% annualized
+  Beta vs broad market: 0.96
+  1-sigma range (1yr):  $46  –  $85  ($66 ± 29%)
+  2-sigma range (1yr):  $27  –  $104
+  ────────────────────────────────────────────────────────────
+  Bear $42 requires:  ~1.2σ price move  (within normal vol range)
+  A building systems and aerospace company with a 1.0 beta: the stock is +75% off its March
+  low while revenue growth went from -11.3% (Q3 2009) to -4.5% (Q4 2009).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.20  13.1x  $     42    44.8%      8.0%   +36.7pp  EPS -15.9%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct
+  BASE        4.21  16.4x  $     69    41.2%     28.1%   +13.1pp  EPS -3.5%/yr (Q4 revenues YoY + margin + buyback); P/E at its 10-yr median
+  BULL        5.46  17.6x  $     96    11.8%     53.7%   -41.9pp  EPS +9.8%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.36  19.3x  $    123     2.2%     10.2%    -7.9pp  EPS +18.5%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $61  /  Market EV: $87  /  Current: $66
+  Conservative EV (2yr, ④): $72 + $3.17 divs = $76 total value
+  Downside (→ Bear $42): 36.1%   Upside (→ Bull $96): 46.1%   Ratio B 0.78x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $66 the market needs $87 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.57 against a model
+  read of 1.74: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.78x     +12%    -0.82  OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.45x     +12%    -0.55  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.14x     +12%    -1.16  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.68x     +12%    -0.75  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.90x     +12%    -0.93  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.78x     +12%    -0.52  OVERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.78x      -9%    -0.62  OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.78x     +12%    -0.59  OVERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (mid-April) — the next read on Carrier (-13.6% now) and Pratt & Whitney (-9.3% now)
+  (2) Margins — segment +108.0bp and pre-tax +47.0bp in Q4 2009: volume, pricing and restructuring charges
+  (3) The FY10 EPS guide — $4.40-4.65 (Q4 2009 release)
+  (4) Orders and markets, in the Q4 2009 release's words — 'Year over year order rates have remained stable, although at low levels, and we saw increases in some Asian economies, notably China'
+  (5) Capital return at 15x — share repurchase $1,100M in 2009: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $59  |  ADD below ~$59  |  TRIM above $96
+════════════════════════════════════════════════════════════════════════
+

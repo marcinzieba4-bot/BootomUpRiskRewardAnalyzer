@@ -2,7 +2,7 @@
 """
 Build RTX retrospective models from the dated fact sheet (retro/facts/RTX.json).
 
-RTX is only the series key (Yahoo's symbol for the listing). In 2008-2009 the company is United Technologies Corporation, NYSE: UTX, CIK
+RTX is only the series key (Yahoo's symbol for the listing). In 2008-2013 the company is United Technologies Corporation, NYSE: UTX, CIK
 101829, and every model prints the name and symbol its vintage and listing records give. The frozen rules (retro method r2), the weekly
 dates and the market statistics are those of every series; the signals are the company's own (retro/templates/rtx_engine.py.tmpl). For
 each as-of date the builder
@@ -19,16 +19,25 @@ The method r2 inputs (decided before any RTX model was built or scored; retro/RE
     guides a quarter); a one-sided bound or words give no figure, and with none for the year the latest quarter's growth stands;
   - no margin guide in numbers, so no guided step; the margin signal uses the latest quarter's pre-tax margin change;
   - dividend: the latest quarterly rate from the first filing that states it in numbers, else the vintage's.
-The kind is CYCLICAL on each 10-K's own word for the aerospace markets (the class label only). OFFSHORE is the one theme live on these
-dates and is scoped to IT services; the builder refuses events, a change of name, a distribution and any other live theme until an
-encoding is decided, and every date from STOP on until the filings after it are encoded.
+The kind is CYCLICAL on each 10-K's own word for the aerospace markets (the class label only). OFFSHORE, and CLOUD from 2012-10-30, are
+the themes live on these dates; both are scoped to other businesses. The builder refuses events, a change of name, a distribution and
+any other live theme until an encoding is decided, and every date from STOP on until the filings after it are encoded.
+
+Added for 2010-2013 (retro/README.md, "RTX 2010-2013"), each a field an earlier fact does not carry, so 2008-2009 rebuild unchanged:
+  - 'carrier_name' on a print: the segment that holds Carrier once a release no longer reports Carrier alone. Its growth, against the
+    year-ago quarter as the same release shows it, is the first signal, on Carrier's own frozen thresholds (segment_engine);
+  - 'shares_from': a release without a share count takes the latest quarter's count public by then (the EPS check only); its full year
+    joins the share history with the 10-K;
+  - 'restates' on fy_actual: a Q4 release that prints the year before on a new basis replaces that year's EPS and revenues until the
+    10-K (the HON encoding);
+  - a vintage from an 8-K that revises the last year for discontinued operations; 'revenue_note' and 'cloud_reading' are its texts.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. A Q4 print's twelve months extend the history from its release until the 10-K; a year that would make
 eleven drops the first.
 
 Usage
-  python3 retro/build_rtx.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_rtx.py --weekly 2008-01-01 2013-12-31
   python3 retro/build_rtx.py 2008-01-24
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RTX/<AS_OF> --no-index
 """
@@ -56,10 +65,11 @@ ENGINE_THRESHOLDS = {"carrier": (-10, -1, 7, 18), "pw": (-13, -4, 5, 20), "reven
 RULE_T_KEYS = {"carrier": (1, False), "pw": (1, False), "revenue": (1, False), "seg_margin": (10, False), "pretax_margin": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct", "carrier_pct",
               "pw_pct", "segm", "segm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "diluted_shares_m", "sales_note", "seg_note",
-              "margin_note", "eps_note", "orders_note", "cash_note", "next_print", "source_title", "fy_actual"}
+              "margin_note", "eps_note", "orders_note", "cash_note", "next_print", "source_title", "fy_actual",
+              "carrier_name", "shares_from"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "more_quotes", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "note"}
 YAHOO_FACTORS = {"1999-05-18": 2.0, "2005-06-13": 2.0, "2020-04-03": 1.589}   # every factor Yahoo books from 1998 on; a new one is refused
-STOP = "2010-01-27"     # the Q4 2009 release, the first filing after the range that is not encoded: no date from it on is built
+STOP = "2014-01-22"     # the Q4 2013 release, the first filing after the range that is not encoded: no date from it on is built
 
 
 def fiscal_year(day):
@@ -130,6 +140,33 @@ def check_print(p):
         assert p[k] == v or (v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
 
 
+def segment_engine(engine, name, reported):
+    """The engine for a history that starts after FY2008 (reported: the last full year in it): what the comment says of
+    the two segments' size is dated to the 10-K that chose them. Once a print carries the segment that holds Carrier, its name replaces
+    Carrier's in the signal and the texts; the thresholds stay."""
+    def sub(old, new, n=1):
+        nonlocal engine
+        assert engine.count(old) == n, (old, engine.count(old))
+        engine = engine.replace(old, new)
+    if reported < 2009:
+        assert name == "Carrier"
+        return engine
+    if name == "Carrier":
+        sub("# Whitney, its two largest segments, total revenues,", "# Whitney, its two largest segments in the FY2006 10-K, total revenues,")
+        return engine
+    sub("# The house engine with United Technologies' own signals (revenues of Carrier and of Pratt &\n# Whitney, its two largest segments, total revenues,",
+        f"# The house engine with United Technologies' own signals (revenues of {name}, the segment\n# that holds Carrier, and of Pratt & "
+        "Whitney, total revenues,")
+    sub('("Carrier revenue growth", "% YoY",', f'("{name}", "% YoY",')
+    sub("# reported, restructuring charges and one-time items included",
+        "# reported, restructuring charges and one-time items included. The first signal keeps the thresholds of Carrier,\n# the larger part of its segment")
+    sub("; Carrier {_now(L['carrier_pct'], '%')}, ", "; " + name + " {_now(L['carrier_pct'], '%')}, ")
+    sub("the bear case needs Carrier ({_now", "the bear case needs " + name + " ({_now")
+    sub("the next read on Carrier ({_now", "the next read on " + name + " ({_now")
+    sub('f"Carrier revenues {_now', 'f"' + name + ' revenues {_now')
+    return engine
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
@@ -175,9 +212,16 @@ def build(as_of, facts, raw, spx, engine, out):
         if a and a["fy"] > max(reported(h)):           # the 10-K vintage, once out, wins
             y = str(a["fy"])
             assert a["eps_normalized"] > 0, (p["quarter"], "an excluded year needs an encoding first")
+            again = {k: x for k, x in a.get("restates", {}).items() if k in h["eps_normalized"]}
+            h.update(eps_normalized={**h["eps_normalized"], **{k: x["eps"] for k, x in again.items()}},
+                     revenue_usd_b={**h["revenue_usd_b"], **{k: x["revenue_usd_b"] for k, x in again.items()}},
+                     normalization=h["normalization"] + "".join(f'; {x["note"]}, until the 10-K' for x in again.values()),
+                     **({"revenue_note": h.get("revenue_note", "revenues, USD bn") + f"; FY{int(max(again)) % 100:02d} as the {p['quarter']} release shows it"}
+                        if again else {}))
             h.update(fy_label=a["fy_label"], eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]},
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
-                     diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
+                     diluted_shares_m={**h["diluted_shares_m"], **({y: a["diluted_shares_m"]} if a["diluted_shares_m"] is not None else {})},
+                     shares_note=h["shares_note"] + (f'; {a["shares_note"]}' if a.get("shares_note") else ""),
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
                      prev_fy_op_margin=a["op_margin"], prev_fy_op_margin_note=a["op_margin_note"],
                      check_pretax_margin=a["pretax_margin"], check_pretax_note=a["pretax_margin_note"],
@@ -190,6 +234,11 @@ def build(as_of, facts, raw, spx, engine, out):
         cut = lambda d: {k: v for k, v in d.items() if k in keep}
         h.update(eps_normalized=cut(h["eps_normalized"]), revenue_usd_b=cut(h["revenue_usd_b"]), diluted_shares_m=cut(h["diluted_shares_m"]),
                  pe_window_start=f"{ys[-10]}-01-01", extended=f'{h["extended"]}; FY{ys[0] % 100:02d} leaves (the ten fiscal years to the latest one)')
+        if ys[0] == 1999:                              # the vintage's sentence on 1999's charges leaves with the year
+            t0, t1 = " (1999's reported figure stays:", "publishes an EPS excluding them)"
+            n = h["normalization"]
+            assert n.count(t0) == 1 and n.count(t1) == 1
+            h["normalization"] = n[:n.index(t0)] + n[n.index(t1) + len(t1):]
     latest = prints[-1]
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
@@ -280,16 +329,18 @@ def build(as_of, facts, raw, spx, engine, out):
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(yr, key=lambda d: px[d][2])
 
-    # ── era-dependent text, from facts only: OFFSHORE, the one theme live on these dates, is scoped to IT services ──
+    # ── era-dependent text, from facts only: OFFSHORE and, from 2012-10-30, CLOUD are scoped to other businesses ──
     live = sorted((t["live_from"], k) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    assert [k for _, k in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for this company first", live)
+    assert [k for _, k in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for this company first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live theme covers building systems or aerospace"
     theme_summary = "no theme in the registry is live for building systems or aerospace on this date; none has dated evidence"
     key_tail = ("Elevator service, aircraft engine\n  spares and military programs carry the base; heating and cooling equipment and new\n"
                 "  building systems swing with housing and construction.")
-    why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for building systems or aerospace on this date (OFFSHORE is scoped "
-           "to IT services), so the watch list is empty")
+    scopes = "OFFSHORE is scoped to IT services" + (f" and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; "
+                                                    f"{h['cloud_reading']}" if len(live) > 1 else "")
+    why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for building systems or aerospace on this date ({scopes}), so the "
+           "watch list is empty")
     kind = h["kind"]
     cat4 = f"(4) Orders and markets, in the {latest['quarter']} release's words — {latest['orders_note']}"
 
@@ -305,7 +356,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [public[i - 1]["source"]]
-           + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]])
+           + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]]
+           + ([latest["shares_from"]["source"]] if latest.get("shares_from") else []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
@@ -324,6 +376,8 @@ def build(as_of, facts, raw, spx, engine, out):
                    f"Pratt & Whitney revenues {latest['pw_pct']:+.1f}%")
     fcf_text = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"
     LATEST = {k: latest.get(k) for k in latest_keys}
+    shares_q = latest["quarter"] if not latest.get("shares_from") else f'{latest["shares_from"]["quarter"]}: the {latest["quarter"]} release prints no count'
+    engine = segment_engine(engine, latest.get("carrier_name", "Carrier"), max(eps_hist))
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -375,7 +429,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
-REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # revenues, USD bn
+REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # {h.get("revenue_note", "revenues, USD bn")}
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # {h["shares_note"]}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {h["prev_fy_op_margin"]}   # {h["prev_fy_op_margin_note"]}
@@ -398,7 +452,7 @@ MARGIN_GUIDED   = {margin_guided}   # {margin_comment}
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {fy_rev_b:.4f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
-SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}   # diluted shares, bn ({latest["quarter"]})
+SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}   # diluted shares, bn ({shares_q})
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}

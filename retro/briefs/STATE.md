@@ -23,12 +23,22 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ORLY | 2008-2009 | session_01XUZFMkVkokJbs1Z4zqKVss | 12-24 01:37 | merged 12-24 (8caeb45cae7): 105 dates, CHEAP 105; CSK in the growth holds 29 of them (the UNP and SHW rule) |
 | ADS | 2008-2009 | session_01XUZFMmxPEVXvMpkB7NBqC6 | 12-24 01:37 | merged 12-24 (fa998557a64): 35 dates, 70 refused; CHEAP 26, FAIR 6, RICH 3 |
 | MBG | 2008-2009 | session_01XUZFMhwfTcLkFQcTMokD68 | 12-24 01:37 | merged 12-24 (c1a8efcf858): 105 dates, CHEAP 87, RICH 16, FAIR 2; FY2008 excluded holds 46 of them |
-| ETN | 2010-2013 | session_01XUZFMjQS4Evmpr41cZbW6M | 12-24 02:00 | running |
-| ORLY | 2010-2013 | session_01XUZFMk8fJA1hWvmpdLbSkW | 12-24 02:03 | running |
-| ADS | 2010-2013 | session_01XUZFMm837w48myYw2nibHZ | 12-24 02:03 | running |
-| BA | 2010-2013 | session_01XUZFMmEvsEvp99m36bRVYy | 12-24 02:11 | running |
-| RTX | 2010-2013 | session_01XUZFMkzZRUSdAx6fKc7rBX | 12-24 02:11 | running |
-| SIE | 2010-2013 | session_01XUZFMnJt1dQqSDoqDAPieq | 12-24 02:11 | running |
+| ETN | 2010-2013 | session_01XUZFMjQS4Evmpr41cZbW6M | 12-24 02:00 | merged 12-24: 209 dates, RICH 93, CHEAP 87, FAIR 29 |
+| ORLY | 2010-2013 | session_01XUZFMk8fJA1hWvmpdLbSkW | 12-24 02:03 | merged 12-24: 209 dates, CHEAP 140, RICH 52, FAIR 17 |
+| ADS | 2010-2013 | session_01XUZFMm837w48myYw2nibHZ | 12-24 02:03 | merged 12-24: 46 dates, 163 refused; RICH 43, FAIR 3 (FY2009 in the history holds 18 of them) |
+| BA | 2010-2013 | session_01XUZFMmEvsEvp99m36bRVYy | 12-24 02:11 | merged 12-24: 209 dates, RICH 85, CHEAP 80, FAIR 44 (FY2009 excluded holds 39) |
+| RTX | 2010-2013 | session_01XUZFMkzZRUSdAx6fKc7rBX | 12-24 02:11 | merged 12-24: 209 dates, RICH 98, FAIR 56, CHEAP 55 |
+| SIE | 2010-2013 | session_01XUZFMnJt1dQqSDoqDAPieq | 12-24 02:11 | merged 12-24: 209 dates, CHEAP 141, RICH 58, FAIR 10 (FY2008 excluded holds 37) |
+| SU | 2010-2013 | session_01XUZFMmxnnooTScmzSNjwJs | 12-24 02:25 | running |
+| AIR | 2010-2013 | session_01XUZFMkbohdphsivegFjc5a | 12-24 02:25 | running |
+| RHM | 2010-2013 | session_01XUZFMiMbsd7A1UhLCLYi4o | 12-24 02:25 | running |
+| MBG | 2010-2013 | session_01XUZFMnN5zffFNRDHCRvptg | 12-24 02:25 | running |
+| ADS | 2014-2017 | session_01XUZFMmBYTk8a1iG8XUFCtT | 12-24 02:27 | running |
+| ETN | 2014-2017 | session_01XUZFMm2K69FY1v2cW4xCL8 | 12-24 02:33 | merged 12-24: 208 dates, RICH 194, FAIR 14 (the 2009 recession in the growth rules holds 34) |
+| ORLY | 2014-2017 | session_01XUZFMmFT7V9UnAc4yaBEaf | 12-24 02:33 | merged 12-24: 208 dates, RICH 167, CHEAP 32, FAIR 9 |
+| BA | 2014-2017 | session_01XUZFMmcfKWSH2rcbk7wptD | 12-24 02:37 | running |
+| RTX | 2014-2017 | session_01XUZFMko8LeNVXVxZuCtgLa | 12-24 02:41 | running |
+| SIE | 2014-2017 | session_01XUZFMheRNay5bezWVWtc1q | 12-24 02:50 | running |
 
 ## Decisions given to sessions
 
@@ -61,3 +71,9 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 - 2026-12-24: `retro_tool.py series` names the latest results by source for ADS, MBG and RHM (their source titles don't carry the word it looks for). At the
   final step rerun `series` for these three, because sessions opened before that change write the old column.
 - 2026-12-24: 2008-2009 is complete: 980 models of the ten (945 with all 105 dates each for nine, 35 for ADS). SU's 2014 and 2018 dividends are still open.
+- 2026-12-24, ADS 2014-2017: every document has a permitted source (company.adidas.com press releases), 0 of about 209 dates refused. The same site holds the ad hoc
+  release of 2013-09-19, so the seven refused dates 2013-09-20 to 11-01 are reopened in that session, as a commit of their own. Its sitemap begins in May 2013: the other gaps of 2008-2013 stay.
+- 2026-12-24, sources: Siemens's terms ban text and data mining and use for AI, also for files it stores elsewhere. assets.new.siemens.com had been cleared by the
+  coordinating session on robots.txt alone (its mistake); withdrawn the same hour, copies deleted. SIE has no permitted source after the SEC release of 2014-05-07 yet.
+  Airbus's terms forbid extracting content: airbus.com closed from now on; the AIR session looks for EA1 to EA11 (2008-2009) on the CNMV register.
+- 2026-12-24: SU.PA dividends of 2014-05-14 (1.87) and 2018-05-02 (2.20) corrected in retro_tool.py (57fad203990).

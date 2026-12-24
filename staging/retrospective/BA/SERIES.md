@@ -109,3 +109,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2009-12-18 | $53.44 | The Boeing Company, Q3 2009 results | 2.05 | -1.54 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.2% | +24.4pp | +29.9% | ✗ |
 | 2009-12-24 | $55.48 | The Boeing Company, Q3 2009 results | 2.05 | -1.59 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.4% | +22.7pp | +25.4% | ✗ |
 | 2009-12-31 | $54.13 | The Boeing Company, Q3 2009 results | 2.05 | -1.54 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.7% | +24.8pp | +28.8% | ✗ |
+| 2010-01-08 | $61.60 | The Boeing Company, Q3 2009 results | 2.05 | -1.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.6% | +9.9pp | +13.4% | ✗ |
+| 2010-01-15 | $60.82 | The Boeing Company, Q3 2009 results | 2.05 | -1.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.2% | +10.5pp | +15.0% | ✗ |
+| 2010-01-22 | $57.77 | The Boeing Company, Q3 2009 results | 2.05 | -1.68 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.5% | +11.3pp | +21.2% | ✗ |
+| 2010-01-28 | $62.56 | The Boeing Company, Q4 and full-year 2009 results | 3.30 | +1.09 | 1.26x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +24.5% | -1.3pp | +12.0% | ✓ |
+| 2010-02-05 | $58.40 | The Boeing Company, Q4 and full-year 2009 results | 3.30 | +1.24 | 0.99x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +35.8% | +5.1pp | +20.1% | ✓ |
+| 2010-02-12 | $59.65 | The Boeing Company, Q4 and full-year 2009 results | 3.30 | +1.20 | 1.07x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +31.3% | +2.5pp | +17.7% | ✓ |
+| 2010-02-19 | $63.59 | The Boeing Company, Q4 and full-year 2009 results | 3.30 | +1.05 | 1.33x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +23.8% | -3.3pp | +10.5% | ✓ |
+| 2010-02-26 | $63.16 | The Boeing Company, Q4 and full-year 2009 results | 3.30 | +1.06 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +25.8% | -2.2pp | +11.4% | ✓ |
+| 2010-03-05 | $67.93 | The Boeing Company, Q4 and full-year 2009 results | 3.30 | +0.88 | 1.72x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +14.1% | -9.8pp | +3.7% | ✓ |
+| 2010-03-12 | $69.83 | The Boeing Company, Q4 and full-year 2009 results | 3.30 | +0.79 | 1.94x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.2% | -13.1pp | +0.9% | ✓ |
+| 2010-03-19 | $70.72 | The Boeing Company, Q4 and full-year 2009 results | 3.30 | +0.76 | 2.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +11.4% | -14.3pp | -0.2% | ✓ |
+| 2010-03-26 | $72.59 | The Boeing Company, Q4 and full-year 2009 results | 3.30 | +0.68 | 2.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +8.2% | -17.5pp | -2.7% | ✓ |
+| 2010-04-01 | $72.99 | The Boeing Company, Q4 and full-year 2009 results | 3.30 | +0.66 | 2.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +6.5% | -17.2pp | -3.2% | ✓ |
+| 2010-04-09 | $72.42 | The Boeing Company, Q4 and full-year 2009 results | 3.30 | +0.69 | 2.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +4.7% | -15.1pp | -2.4% | ✓ |
+| 2010-04-16 | $70.79 | The Boeing Company, Q4 and full-year 2009 results | 3.30 | +0.76 | 2.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +7.4% | -11.5pp | -0.2% | ✓ |
+| 2010-04-22 | $75.59 | The Boeing Company, Q1 2010 results | 2.15 | -0.73 | 3.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.8% | -16.3pp | -6.5% | ✓ |
+| 2010-04-30 | $72.43 | The Boeing Company, Q1 2010 results | 2.15 | -0.63 | 2.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +10.7% | -11.2pp | -2.5% | ✓ |
+| 2010-05-07 | $66.72 | The Boeing Company, Q1 2010 results | 2.15 | -0.35 | 1.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +18.3% | -9.4pp | +5.8% | ✓ |
+| 2010-05-14 | $69.82 | The Boeing Company, Q1 2010 results | 2.15 | -0.50 | 2.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +9.6% | -12.5pp | +0.9% | ✓ |
+| 2010-05-21 | $64.56 | The Boeing Company, Q1 2010 results | 2.15 | -0.25 | 1.67x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.4% | -9.1pp | +9.0% | ✓ |
+| 2010-05-28 | $64.18 | The Boeing Company, Q1 2010 results | 2.15 | -0.24 | 1.63x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.4% | -11.0pp | +9.4% | ✓ |
+| 2010-06-04 | $61.15 | The Boeing Company, Q1 2010 results | 2.15 | -0.10 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.9% | -8.6pp | +14.7% | ✓ |
+| 2010-06-11 | $65.38 | The Boeing Company, Q1 2010 results | 2.15 | -0.29 | 1.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +12.4% | -11.9pp | +7.1% | ✓ |
+| 2010-06-18 | $67.96 | The Boeing Company, Q1 2010 results | 2.15 | -0.40 | 2.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +10.8% | -14.1pp | +3.0% | ✓ |
+| 2010-06-25 | $68.77 | The Boeing Company, Q1 2010 results | 2.15 | -0.45 | 2.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +8.3% | -18.2pp | +1.8% | ✓ |
+| 2010-07-02 | $61.94 | The Boeing Company, Q1 2010 results | 2.15 | -0.13 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.6% | -15.0pp | +13.0% | ✓ |
+| 2010-07-09 | $64.66 | The Boeing Company, Q1 2010 results | 2.15 | -0.26 | 1.68x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.7% | -10.3pp | +8.2% | ✓ |
+| 2010-07-16 | $61.90 | The Boeing Company, Q1 2010 results | 2.15 | -0.13 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.4% | -8.4pp | +13.0% | ✓ |
+| 2010-07-23 | $67.93 | The Boeing Company, Q1 2010 results | 2.15 | -0.41 | 2.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +12.3% | -14.7pp | +3.1% | ✓ |
+| 2010-07-29 | $67.22 | The Boeing Company, Q2 2010 results | 2.00 | -0.52 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +17.4% | -13.0pp | +4.2% | ✓ |
+| 2010-08-06 | $68.70 | The Boeing Company, Q2 2010 results | 2.00 | -0.60 | 2.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +10.4% | -18.4pp | +2.2% | ✓ |
+| 2010-08-13 | $64.84 | The Boeing Company, Q2 2010 results | 2.00 | -0.42 | 1.70x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.0% | -15.7pp | +8.7% | ✗ |
+| 2010-08-20 | $64.60 | The Boeing Company, Q2 2010 results | 2.00 | -0.40 | 1.68x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.6% | -17.4pp | +9.5% | ✗ |
+| 2010-08-27 | $63.16 | The Boeing Company, Q2 2010 results | 2.00 | -0.35 | 1.59x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.4% | -18.8pp | +12.4% | ✗ |
+| 2010-09-03 | $64.64 | The Boeing Company, Q2 2010 results | 2.00 | -0.42 | 1.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +15.7% | -16.2pp | +10.0% | ✓ |
+| 2010-09-10 | $63.84 | The Boeing Company, Q2 2010 results | 2.00 | -0.38 | 1.66x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.7% | -16.6pp | +11.6% | ✗ |
+| 2010-09-17 | $62.95 | The Boeing Company, Q2 2010 results | 2.00 | -0.34 | 1.57x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.5% | -18.0pp | +13.4% | ✗ |
+| 2010-09-24 | $64.60 | The Boeing Company, Q2 2010 results | 2.00 | -0.42 | 1.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +13.7% | -17.8pp | +10.8% | ✓ |
+| 2010-10-01 | $66.83 | The Boeing Company, Q2 2010 results | 2.00 | -0.53 | 2.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +9.9% | -20.7pp | +7.3% | ✓ |
+| 2010-10-08 | $69.23 | The Boeing Company, Q2 2010 results | 2.00 | -0.65 | 2.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +6.9% | -22.7pp | +3.9% | ✓ |
+| 2010-10-15 | $70.11 | The Boeing Company, Q2 2010 results | 2.00 | -0.71 | 2.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +7.9% | -19.0pp | +2.8% | ✓ |
+| 2010-10-21 | $71.50 | The Boeing Company, Q3 2010 results | 2.95 | +0.37 | 2.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +8.3% | -17.6pp | +1.1% | ✓ |
+| 2010-10-29 | $70.64 | The Boeing Company, Q3 2010 results | 2.95 | +0.40 | 2.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +5.5% | -18.3pp | +2.5% | ✓ |
+| 2010-11-05 | $71.27 | The Boeing Company, Q3 2010 results | 2.95 | +0.37 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +3.0% | -16.9pp | +1.7% | ✓ |
+| 2010-11-12 | $63.09 | The Boeing Company, Q3 2010 results | 2.95 | +0.72 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +22.3% | +2.8pp | +15.1% | ✓ |
+| 2010-11-19 | $63.59 | The Boeing Company, Q3 2010 results | 2.95 | +0.69 | 1.38x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +18.6% | -1.5pp | +14.4% | ✓ |
+| 2010-11-26 | $64.80 | The Boeing Company, Q3 2010 results | 2.95 | +0.65 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.9% | -3.3pp | +12.5% | ✓ |
+| 2010-12-03 | $66.54 | The Boeing Company, Q3 2010 results | 2.95 | +0.57 | 1.65x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.4% | -3.0pp | +9.7% | ✓ |
+| 2010-12-10 | $64.16 | The Boeing Company, Q3 2010 results | 2.95 | +0.67 | 1.43x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.1% | +4.4pp | +13.9% | ✓ |
+| 2010-12-17 | $65.03 | The Boeing Company, Q3 2010 results | 2.95 | +0.63 | 1.50x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +20.1% | +0.7pp | +12.5% | ✓ |
+| 2010-12-23 | $65.06 | The Boeing Company, Q3 2010 results | 2.95 | +0.63 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.4% | +4.2pp | +12.5% | ✓ |
+| 2010-12-31 | $65.26 | The Boeing Company, Q3 2010 results | 2.95 | +0.61 | 1.58x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.7% | +3.8pp | +12.2% | ✓ |
+| 2011-01-07 | $69.38 | The Boeing Company, Q3 2010 results | 2.95 | +0.42 | 2.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +14.7% | -4.6pp | +5.6% | ✓ |
+| 2011-01-14 | $70.07 | The Boeing Company, Q3 2010 results | 2.95 | +0.39 | 2.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +14.2% | -3.9pp | +4.6% | ✓ |
+| 2011-01-21 | $71.68 | The Boeing Company, Q3 2010 results | 2.95 | +0.31 | 2.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +9.5% | -10.5pp | +2.3% | ✓ |
+| 2011-01-27 | $70.56 | The Boeing Company, Q4 and full-year 2010 results | 2.20 | +0.00 | 1.67x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +11.2% | -8.7pp | +3.9% | ✓ |
+| 2011-02-04 | $71.38 | The Boeing Company, Q4 and full-year 2010 results | 2.20 | -0.04 | 1.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +10.2% | -8.2pp | +2.7% | ✓ |
+| 2011-02-11 | $72.14 | The Boeing Company, Q4 and full-year 2010 results | 2.20 | -0.06 | 1.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +9.4% | -8.9pp | +1.6% | ✓ |
+| 2011-02-18 | $73.04 | The Boeing Company, Q4 and full-year 2010 results | 2.20 | -0.10 | 1.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +7.5% | -9.8pp | +0.3% | ✓ |
+| 2011-02-25 | $72.30 | The Boeing Company, Q4 and full-year 2010 results | 2.20 | -0.07 | 1.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +8.6% | -8.3pp | +1.4% | ✓ |
+| 2011-03-04 | $71.80 | The Boeing Company, Q4 and full-year 2010 results | 2.20 | -0.05 | 1.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +12.2% | -7.5pp | +2.1% | ✓ |
+| 2011-03-11 | $71.64 | The Boeing Company, Q4 and full-year 2010 results | 2.20 | -0.04 | 1.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +20.7% | -2.9pp | +2.5% | ✓ |
+| 2011-03-18 | $69.10 | The Boeing Company, Q4 and full-year 2010 results | 2.20 | +0.08 | 1.54x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +28.3% | +2.5pp | +6.6% | ✓ |
+| 2011-03-25 | $73.34 | The Boeing Company, Q4 and full-year 2010 results | 2.20 | -0.12 | 1.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +20.5% | -2.0pp | +0.7% | ✓ |
+| 2011-04-01 | $74.01 | The Boeing Company, Q4 and full-year 2010 results | 2.20 | -0.15 | 2.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +19.9% | -1.6pp | +0.1% | ✓ |
+| 2011-04-08 | $73.47 | The Boeing Company, Q4 and full-year 2010 results | 2.20 | -0.13 | 1.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +22.8% | +0.9pp | +1.1% | ✗ |
+| 2011-04-15 | $72.60 | The Boeing Company, Q4 and full-year 2010 results | 2.20 | -0.08 | 1.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +24.3% | +2.5pp | +2.7% | ✗ |
+| 2011-04-21 | $75.44 | The Boeing Company, Q4 and full-year 2010 results | 2.20 | -0.22 | 2.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +21.2% | +0.7pp | -0.8% | ✗ |
+| 2011-04-28 | $78.55 | The Boeing Company, Q1 2011 results | 2.20 | -0.47 | 2.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +22.7% | +2.1pp | -4.4% | ✗ |
+| 2011-05-06 | $79.31 | The Boeing Company, Q1 2011 results | 2.20 | -0.51 | 2.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +23.2% | -1.7pp | -4.8% | ✓ |
+| 2011-05-13 | $79.03 | The Boeing Company, Q1 2011 results | 2.20 | -0.49 | 2.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +24.4% | -1.9pp | -4.0% | ✓ |
+| 2011-05-20 | $77.52 | The Boeing Company, Q1 2011 results | 2.20 | -0.42 | 2.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +32.0% | +2.7pp | -1.4% | ✗ |
+| 2011-05-27 | $76.99 | The Boeing Company, Q1 2011 results | 2.20 | -0.39 | 2.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +34.5% | +6.3pp | -0.1% | ✗ |
+| 2011-06-03 | $74.84 | The Boeing Company, Q1 2011 results | 2.20 | -0.19 | 2.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +39.4% | +8.9pp | +3.5% | ✗ |
+| 2011-06-10 | $72.69 | The Boeing Company, Q1 2011 results | 2.20 | -0.09 | 1.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +45.6% | +11.8pp | +7.4% | ✗ |
+| 2011-06-17 | $74.16 | The Boeing Company, Q1 2011 results | 2.20 | -0.16 | 2.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.7% | +10.2pp | +6.1% | ✗ |
+| 2011-06-24 | $71.26 | The Boeing Company, Q1 2011 results | 2.20 | -0.02 | 1.74x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +42.3% | +13.7pp | +11.2% | ✓ |
+| 2011-07-01 | $74.27 | The Boeing Company, Q1 2011 results | 2.20 | -0.16 | 2.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.8% | +18.8pp | +7.5% | ✗ |
+| 2011-07-08 | $75.07 | The Boeing Company, Q1 2011 results | 2.20 | -0.19 | 2.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.8% | +17.3pp | +7.0% | ✗ |
+| 2011-07-15 | $71.28 | The Boeing Company, Q1 2011 results | 2.20 | -0.00 | 1.74x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +53.2% | +21.0pp | +13.6% | ✗ |
+| 2011-07-22 | $72.67 | The Boeing Company, Q1 2011 results | 2.20 | -0.07 | 1.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +52.0% | +21.5pp | +12.3% | ✗ |
+| 2011-07-28 | $70.66 | The Boeing Company, Q2 2011 results | 2.70 | +0.60 | 1.49x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +54.5% | +20.0pp | +16.3% | ✗ |
+| 2011-08-05 | $62.75 | The Boeing Company, Q2 2011 results | 2.70 | +0.99 | 0.99x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +77.0% | +29.8pp | +32.2% | ✓ |
+| 2011-08-12 | $61.75 | The Boeing Company, Q2 2011 results | 2.70 | +1.03 | 0.94x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +74.7% | +26.4pp | +35.3% | ✓ |
+| 2011-08-19 | $57.54 | The Boeing Company, Q2 2011 results | 2.70 | +1.19 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +88.3% | +36.7pp | +46.3% | ✓ |
+| 2011-08-26 | $62.80 | The Boeing Company, Q2 2011 results | 2.70 | +0.98 | 0.99x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +73.8% | +28.0pp | +35.1% | ✓ |
+| 2011-09-02 | $64.03 | The Boeing Company, Q2 2011 results | 2.70 | +0.91 | 1.05x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +68.0% | +24.0pp | +33.4% | ✓ |
+| 2011-09-09 | $61.79 | The Boeing Company, Q2 2011 results | 2.70 | +1.04 | 0.94x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +79.4% | +29.5pp | +39.2% | ✓ |
+| 2011-09-16 | $65.38 | The Boeing Company, Q2 2011 results | 2.70 | +0.85 | 1.13x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +82.5% | +37.9pp | +32.8% | ✓ |
+| 2011-09-23 | $59.51 | The Boeing Company, Q2 2011 results | 2.70 | +1.12 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +103.6% | +48.4pp | +47.5% | ✓ |
+| 2011-09-30 | $60.51 | The Boeing Company, Q2 2011 results | 2.70 | +1.08 | 0.88x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +100.2% | +46.2pp | +46.7% | ✓ |
+| 2011-10-07 | $61.81 | The Boeing Company, Q2 2011 results | 2.70 | +1.04 | 0.94x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +94.7% | +44.6pp | +45.1% | ✓ |
+| 2011-10-14 | $63.89 | The Boeing Company, Q2 2011 results | 2.70 | +0.92 | 1.05x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +92.7% | +48.1pp | +41.9% | ✓ |
+| 2011-10-21 | $64.59 | The Boeing Company, Q2 2011 results | 2.70 | +0.88 | 1.09x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +93.7% | +48.0pp | +41.8% | ✓ |
+| 2011-10-27 | $67.49 | The Boeing Company, Q3 2011 results | 2.70 | +0.94 | 1.00x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +99.8% | +58.1pp | +37.1% | ✓ |
+| 2011-11-04 | $65.80 | The Boeing Company, Q3 2011 results | 2.70 | +1.02 | 0.90x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +107.3% | +61.4pp | +42.4% | ✓ |
+| 2011-11-11 | $66.92 | The Boeing Company, Q3 2011 results | 2.70 | +0.98 | 0.95x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +103.6% | +58.6pp | +41.9% | ✓ |
+| 2011-11-18 | $67.46 | The Boeing Company, Q3 2011 results | 2.70 | +0.95 | 0.97x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +110.6% | +58.4pp | +42.6% | ✓ |
+| 2011-11-25 | $62.78 | The Boeing Company, Q3 2011 results | 2.70 | +1.14 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +117.7% | +57.1pp | +55.0% | ✓ |
+| 2011-12-02 | $71.30 | The Boeing Company, Q3 2011 results | 2.70 | +0.76 | 1.18x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +93.4% | +43.8pp | +38.0% | ✓ |
+| 2011-12-09 | $71.93 | The Boeing Company, Q3 2011 results | 2.70 | +0.74 | 1.21x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +92.4% | +43.5pp | +38.4% | ✓ |
+| 2011-12-16 | $71.01 | The Boeing Company, Q3 2011 results | 2.70 | +0.77 | 1.16x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +94.9% | +43.0pp | +41.8% | ✓ |
+| 2011-12-23 | $73.97 | The Boeing Company, Q3 2011 results | 2.70 | +0.64 | 1.34x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +89.4% | +39.9pp | +37.7% | ✗ |
+| 2011-12-30 | $73.35 | The Boeing Company, Q3 2011 results | 2.70 | +0.68 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +90.3% | +38.7pp | +40.2% | ✗ |
+| 2012-01-06 | $73.98 | The Boeing Company, Q3 2011 results | 2.70 | +0.65 | 1.34x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +92.1% | +44.2pp | +40.3% | ✗ |
+| 2012-01-13 | $74.60 | The Boeing Company, Q3 2011 results | 2.70 | +0.62 | 1.38x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +93.6% | +47.5pp | +40.9% | ✗ |
+| 2012-01-20 | $75.52 | The Boeing Company, Q3 2011 results | 2.70 | +0.58 | 1.45x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +90.9% | +46.8pp | +40.7% | ✗ |
+| 2012-01-26 | $75.31 | The Boeing Company, Q4 and full-year 2011 results | 2.85 | +0.90 | 1.18x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +86.4% | +45.8pp | +42.5% | ✓ |
+| 2012-02-03 | $76.34 | The Boeing Company, Q4 and full-year 2011 results | 2.85 | +0.85 | 1.23x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +66.1% | +31.8pp | +42.2% | ✓ |
+| 2012-02-10 | $74.95 | The Boeing Company, Q4 and full-year 2011 results | 2.85 | +0.91 | 1.16x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +74.0% | +35.2pp | +46.1% | ✓ |
+| 2012-02-17 | $75.35 | The Boeing Company, Q4 and full-year 2011 results | 2.85 | +0.89 | 1.18x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +78.0% | +38.4pp | +46.6% | ✓ |
+| 2012-02-24 | $76.06 | The Boeing Company, Q4 and full-year 2011 results | 2.85 | +0.86 | 1.22x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +75.6% | +35.9pp | +46.5% | ✓ |
+| 2012-03-02 | $74.90 | The Boeing Company, Q4 and full-year 2011 results | 2.85 | +0.92 | 1.16x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +77.4% | +37.1pp | +50.0% | ✓ |
+| 2012-03-09 | $73.29 | The Boeing Company, Q4 and full-year 2011 results | 2.85 | +0.99 | 1.08x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +80.8% | +39.3pp | +54.6% | ✓ |
+| 2012-03-16 | $75.20 | The Boeing Company, Q4 and full-year 2011 results | 2.85 | +0.90 | 1.17x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +69.0% | +33.2pp | +51.8% | ✓ |
+| 2012-03-23 | $73.97 | The Boeing Company, Q4 and full-year 2011 results | 2.85 | +0.97 | 1.11x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +71.1% | +33.0pp | +55.3% | ✓ |
+| 2012-03-30 | $74.37 | The Boeing Company, Q4 and full-year 2011 results | 2.85 | +0.94 | 1.13x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +72.7% | +36.3pp | +55.4% | ✓ |
+| 2012-04-05 | $73.59 | The Boeing Company, Q4 and full-year 2011 results | 2.85 | +1.00 | 1.09x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +78.5% | +40.4pp | +58.2% | ✓ |
+| 2012-04-13 | $72.92 | The Boeing Company, Q4 and full-year 2011 results | 2.85 | +1.04 | 1.06x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +72.9% | +35.7pp | +60.6% | ✓ |
+| 2012-04-20 | $73.55 | The Boeing Company, Q4 and full-year 2011 results | 2.85 | +1.00 | 1.09x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +79.3% | +39.4pp | +60.2% | ✓ |
+| 2012-04-26 | $76.99 | The Boeing Company, Q1 2012 results | 3.05 | +1.10 | 1.16x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +72.3% | +34.6pp | +54.1% | ✓ |
+| 2012-05-04 | $75.84 | The Boeing Company, Q1 2012 results | 3.05 | +1.15 | 1.10x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +76.6% | +34.5pp | +57.4% | ✓ |
+| 2012-05-11 | $73.56 | The Boeing Company, Q1 2012 results | 3.05 | +1.26 | 1.00x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +84.0% | +40.5pp | +63.2% | ✓ |
+| 2012-05-18 | $69.15 | The Boeing Company, Q1 2012 results | 3.05 | +1.44 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +95.4% | +45.3pp | +74.7% | ✓ |
+| 2012-05-25 | $70.00 | The Boeing Company, Q1 2012 results | 3.05 | +1.41 | 0.86x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +95.3% | +46.1pp | +73.5% | ✓ |
+| 2012-06-01 | $67.24 | The Boeing Company, Q1 2012 results | 3.05 | +1.50 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +107.5% | +52.0pp | +81.4% | ✓ |
+| 2012-06-08 | $69.94 | The Boeing Company, Q1 2012 results | 3.05 | +1.41 | 0.86x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +103.8% | +52.0pp | +75.4% | ✓ |
+| 2012-06-15 | $71.99 | The Boeing Company, Q1 2012 results | 3.05 | +1.34 | 0.94x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +89.7% | +40.5pp | +71.4% | ✓ |
+| 2012-06-22 | $71.96 | The Boeing Company, Q1 2012 results | 3.05 | +1.34 | 0.94x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +89.5% | +37.5pp | +72.3% | ✓ |
+| 2012-06-29 | $74.30 | The Boeing Company, Q1 2012 results | 3.05 | +1.23 | 1.03x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +78.8% | +29.8pp | +67.6% | ✓ |
+| 2012-07-06 | $73.69 | The Boeing Company, Q1 2012 results | 3.05 | +1.25 | 1.01x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +80.2% | +28.8pp | +69.5% | ✓ |
+| 2012-07-13 | $73.51 | The Boeing Company, Q1 2012 results | 3.05 | +1.27 | 1.00x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +80.1% | +30.1pp | +70.6% | ✓ |
+| 2012-07-20 | $73.89 | The Boeing Company, Q1 2012 results | 3.05 | +1.24 | 1.02x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +78.5% | +28.6pp | +70.3% | ✓ |
+| 2012-07-26 | $74.91 | The Boeing Company, Q2 2012 results | 2.55 | +0.93 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +70.2% | +19.9pp | +68.5% | ✓ |
+| 2012-08-03 | $72.81 | The Boeing Company, Q2 2012 results | 2.55 | +1.00 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +71.2% | +28.1pp | +73.8% | ✓ |
+| 2012-08-10 | $74.21 | The Boeing Company, Q2 2012 results | 2.55 | +0.96 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +69.3% | +27.2pp | +70.9% | ✓ |
+| 2012-08-17 | $73.91 | The Boeing Company, Q2 2012 results | 2.55 | +0.97 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +72.8% | +30.3pp | +72.0% | ✓ |
+| 2012-08-24 | $71.09 | The Boeing Company, Q2 2012 results | 2.55 | +1.06 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +85.7% | +40.1pp | +79.5% | ✓ |
+| 2012-08-31 | $71.40 | The Boeing Company, Q2 2012 results | 2.55 | +1.05 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +84.0% | +36.9pp | +79.4% | ✓ |
+| 2012-09-07 | $72.89 | The Boeing Company, Q2 2012 results | 2.55 | +1.00 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +77.3% | +33.2pp | +76.1% | ✓ |
+| 2012-09-14 | $71.28 | The Boeing Company, Q2 2012 results | 2.55 | +1.06 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +84.5% | +44.6pp | +80.6% | ✓ |
+| 2012-09-21 | $69.97 | The Boeing Company, Q2 2012 results | 2.55 | +1.09 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +91.4% | +49.0pp | +84.3% | ✓ |
+| 2012-09-28 | $69.60 | The Boeing Company, Q2 2012 results | 2.55 | +1.11 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +91.5% | +49.1pp | +85.5% | ✓ |
+| 2012-10-05 | $70.89 | The Boeing Company, Q2 2012 results | 2.55 | +1.06 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +84.7% | +45.4pp | +82.4% | ✓ |
+| 2012-10-12 | $71.85 | The Boeing Company, Q2 2012 results | 2.55 | +1.05 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +75.5% | +37.2pp | +80.2% | ✓ |
+| 2012-10-19 | $74.01 | The Boeing Company, Q2 2012 results | 2.55 | +0.97 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +72.7% | +36.3pp | +74.9% | ✓ |
+| 2012-10-25 | $71.54 | The Boeing Company, Q3 2012 results | 2.55 | +1.22 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +77.3% | +33.4pp | +80.9% | ✓ |
+| 2012-11-02 | $70.05 | The Boeing Company, Q3 2012 results | 2.55 | +1.24 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +84.8% | +37.4pp | +84.5% | ✓ |
+| 2012-11-09 | $73.25 | The Boeing Company, Q3 2012 results | 2.55 | +1.17 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +76.5% | +24.2pp | +76.3% | ✓ |
+| 2012-11-16 | $70.77 | The Boeing Company, Q3 2012 results | 2.55 | +1.23 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +89.0% | +34.0pp | +82.2% | ✓ |
+| 2012-11-23 | $73.74 | The Boeing Company, Q3 2012 results | 2.55 | +1.16 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +86.7% | +35.4pp | +74.8% | ✓ |
+| 2012-11-30 | $74.28 | The Boeing Company, Q3 2012 results | 2.55 | +1.14 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +87.4% | +36.7pp | +73.5% | ✓ |
+| 2012-12-07 | $74.64 | The Boeing Company, Q3 2012 results | 2.55 | +1.13 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +83.6% | +32.6pp | +72.7% | ✓ |
+| 2012-12-14 | $74.02 | The Boeing Company, Q3 2012 results | 2.55 | +1.15 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.7% | +23.4pp | +73.9% | ✓ |
+| 2012-12-21 | $76.17 | The Boeing Company, Q3 2012 results | 2.55 | +1.08 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.1% | +22.4pp | +68.7% | ✓ |
+| 2012-12-28 | $74.69 | The Boeing Company, Q3 2012 results | 2.55 | +1.13 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +82.7% | +28.8pp | +71.9% | ✓ |
+| 2013-01-04 | $77.69 | The Boeing Company, Q3 2012 results | 2.55 | +1.05 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +73.5% | +28.3pp | +65.1% | ✓ |
+| 2013-01-11 | $75.16 | The Boeing Company, Q3 2012 results | 2.55 | +1.11 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +81.5% | +37.7pp | +70.4% | ✓ |
+| 2013-01-18 | $75.04 | The Boeing Company, Q3 2012 results | 2.55 | +1.12 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +80.8% | +40.0pp | +70.4% | ✓ |
+| 2013-01-25 | $75.03 | The Boeing Company, Q3 2012 results | 2.55 | +1.12 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +85.9% | +44.7pp | +70.3% | ✓ |
+| 2013-01-31 | $73.87 | The Boeing Company, Q4 and full-year 2012 results | 2.55 | +0.71 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +103.4% | +65.3pp | +73.2% | ✓ |
+| 2013-02-08 | $76.56 | The Boeing Company, Q4 and full-year 2012 results | 2.55 | +0.58 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +99.7% | +59.5pp | +67.7% | ✓ |
+| 2013-02-15 | $75.03 | The Boeing Company, Q4 and full-year 2012 results | 2.55 | +0.65 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +106.6% | +64.0pp | +71.7% | ✓ |
+| 2013-02-22 | $76.66 | The Boeing Company, Q4 and full-year 2012 results | 2.55 | +0.58 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +113.4% | +69.6pp | +68.5% | ✓ |
+| 2013-03-01 | $77.28 | The Boeing Company, Q4 and full-year 2012 results | 2.55 | +0.55 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +102.0% | +58.8pp | +67.8% | ✓ |
+| 2013-03-08 | $81.23 | The Boeing Company, Q4 and full-year 2012 results | 2.55 | +0.43 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +95.0% | +56.9pp | +60.3% | ✗ |
+| 2013-03-15 | $86.43 | The Boeing Company, Q4 and full-year 2012 results | 2.55 | +0.29 | 1.08x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +81.5% | +45.2pp | +51.3% | ✗ |
+| 2013-03-22 | $84.82 | The Boeing Company, Q4 and full-year 2012 results | 2.55 | +0.33 | 1.01x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +88.4% | +48.4pp | +54.9% | ✗ |
+| 2013-03-28 | $85.85 | The Boeing Company, Q4 and full-year 2012 results | 2.55 | +0.30 | 1.05x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +79.5% | +43.5pp | +53.6% | ✗ |
+| 2013-04-05 | $86.17 | The Boeing Company, Q4 and full-year 2012 results | 2.55 | +0.30 | 1.07x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +79.4% | +41.5pp | +53.5% | ✗ |
+| 2013-04-12 | $88.89 | The Boeing Company, Q4 and full-year 2012 results | 2.55 | +0.22 | 1.19x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +79.6% | +42.7pp | +49.4% | ✗ |
+| 2013-04-19 | $87.96 | The Boeing Company, Q4 and full-year 2012 results | 2.55 | +0.25 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +76.1% | +37.6pp | +51.6% | ✗ |
+| 2013-04-25 | $91.67 | The Boeing Company, Q1 2013 results | 2.35 | -0.05 | 1.33x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +67.7% | +29.5pp | +45.9% | ✗ |
+| 2013-05-03 | $93.74 | The Boeing Company, Q1 2013 results | 2.35 | -0.12 | 1.45x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +60.0% | +24.8pp | +43.1% | ✗ |
+| 2013-05-10 | $94.24 | The Boeing Company, Q1 2013 results | 2.35 | -0.13 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +60.4% | +26.4pp | +42.6% | ✗ |
+| 2013-05-17 | $98.92 | The Boeing Company, Q1 2013 results | 2.35 | -0.26 | 1.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +54.3% | +22.6pp | +36.1% | ✗ |
+| 2013-05-24 | $100.00 | The Boeing Company, Q1 2013 results | 2.35 | -0.29 | 1.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +50.5% | +17.2pp | +34.9% | ✗ |
+| 2013-05-31 | $99.02 | The Boeing Company, Q1 2013 results | 2.35 | -0.26 | 1.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +47.7% | +14.0pp | +36.4% | ✗ |
+| 2013-06-07 | $102.49 | The Boeing Company, Q1 2013 results | 2.35 | -0.37 | 2.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +42.9% | +11.1pp | +31.9% | ✗ |
+| 2013-06-14 | $101.83 | The Boeing Company, Q1 2013 results | 2.35 | -0.35 | 2.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +45.8% | +12.6pp | +32.9% | ✗ |
+| 2013-06-21 | $99.98 | The Boeing Company, Q1 2013 results | 2.35 | -0.29 | 1.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +50.9% | +13.6pp | +35.6% | ✗ |
+| 2013-06-28 | $102.44 | The Boeing Company, Q1 2013 results | 2.35 | -0.37 | 2.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +44.7% | +9.1pp | +32.6% | ✗ |
+| 2013-07-05 | $104.20 | The Boeing Company, Q1 2013 results | 2.35 | -0.42 | 2.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +40.0% | +8.2pp | +30.5% | ✗ |
+| 2013-07-12 | $101.87 | The Boeing Company, Q1 2013 results | 2.35 | -0.35 | 2.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +47.4% | +19.0pp | +33.8% | ✗ |
+| 2013-07-19 | $106.96 | The Boeing Company, Q1 2013 results | 2.35 | -0.51 | 2.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +42.6% | +12.5pp | +27.8% | ✗ |
+| 2013-07-25 | $106.70 | The Boeing Company, Q2 2013 results | 2.55 | -0.20 | 2.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +40.4% | +12.7pp | +28.5% | ✗ |
+| 2013-08-02 | $107.90 | The Boeing Company, Q2 2013 results | 2.55 | -0.24 | 2.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +38.9% | +11.3pp | +27.4% | ✗ |
+| 2013-08-09 | $105.33 | The Boeing Company, Q2 2013 results | 2.55 | -0.14 | 2.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +41.0% | +13.7pp | +31.0% | ✗ |
+| 2013-08-16 | $103.47 | The Boeing Company, Q2 2013 results | 2.55 | -0.09 | 1.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +46.2% | +15.3pp | +33.8% | ✗ |
+| 2013-08-23 | $105.48 | The Boeing Company, Q2 2013 results | 2.55 | -0.15 | 2.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +30.7% | +7.4pp | +31.5% | ✗ |
+| 2013-08-30 | $103.92 | The Boeing Company, Q2 2013 results | 2.55 | -0.10 | 2.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +34.1% | +7.7pp | +33.5% | ✗ |
+| 2013-09-06 | $106.07 | The Boeing Company, Q2 2013 results | 2.55 | -0.17 | 2.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +28.1% | +7.5pp | +30.8% | ✗ |
+| 2013-09-13 | $111.33 | The Boeing Company, Q2 2013 results | 2.55 | -0.43 | 2.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +26.5% | +5.8pp | +24.8% | ✗ |
+| 2013-09-20 | $116.63 | The Boeing Company, Q2 2013 results | 2.55 | -0.54 | 3.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.9% | +2.9pp | +19.2% | ✗ |
+| 2013-09-27 | $118.74 | The Boeing Company, Q2 2013 results | 2.55 | -0.57 | 4.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.5% | -3.3pp | +17.2% | ✓ |
+| 2013-10-04 | $117.20 | The Boeing Company, Q2 2013 results | 2.55 | -0.55 | 3.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.3% | -1.7pp | +18.8% | ✓ |
+| 2013-10-11 | $117.98 | The Boeing Company, Q2 2013 results | 2.55 | -0.56 | 3.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.6% | +0.8pp | +18.2% | ✗ |
+| 2013-10-18 | $122.52 | The Boeing Company, Q2 2013 results | 2.55 | -0.63 | 5.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.3% | -3.7pp | +14.1% | ✓ |
+| 2013-10-24 | $128.98 | The Boeing Company, Q3 2013 results | 2.55 | -0.63 | 5.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.5% | -4.4pp | +8.7% | ✓ |
+| 2013-11-01 | $133.03 | The Boeing Company, Q3 2013 results | 2.55 | -0.68 | 6.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.9% | -6.5pp | +5.8% | ✓ |
+| 2013-11-08 | $133.49 | The Boeing Company, Q3 2013 results | 2.55 | -0.68 | 7.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.7% | -7.1pp | +5.7% | ✓ |
+| 2013-11-15 | $136.08 | The Boeing Company, Q3 2013 results | 2.55 | -0.71 | 9.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.6% | -7.2pp | +4.0% | ✓ |
+| 2013-11-22 | $135.97 | The Boeing Company, Q3 2013 results | 2.55 | -0.71 | 8.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.7% | -5.4pp | +4.3% | ✓ |
+| 2013-11-29 | $134.25 | The Boeing Company, Q3 2013 results | 2.55 | -0.68 | 7.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.3% | -5.7pp | +5.8% | ✓ |
+| 2013-12-06 | $135.18 | The Boeing Company, Q3 2013 results | 2.55 | -0.69 | 7.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.7% | -5.5pp | +5.3% | ✓ |
+| 2013-12-13 | $133.83 | The Boeing Company, Q3 2013 results | 2.55 | -0.67 | 6.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.0% | -4.8pp | +6.7% | ✓ |
+| 2013-12-20 | $136.67 | The Boeing Company, Q3 2013 results | 2.55 | -0.71 | 8.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.9% | -7.7pp | +4.7% | ✓ |
+| 2013-12-27 | $136.90 | The Boeing Company, Q3 2013 results | 2.55 | -0.71 | 9.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.6% | -6.6pp | +4.7% | ✓ |
+| 2013-12-31 | $136.49 | The Boeing Company, Q3 2013 results | 2.55 | -0.71 | 8.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.1% | -3.8pp | +5.1% | ✓ |

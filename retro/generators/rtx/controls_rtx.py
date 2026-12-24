@@ -3,10 +3,12 @@
 range, and require that no model dated before the fact's publication changes; report how many dates on or after it change ('inert': none).
 
     python3 retro/generators/rtx/controls_rtx.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-06-01] [--to 2009-12-31]
+    python3 retro/generators/rtx/controls_rtx.py --start 2009-11-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31     # 2010-2013
 
 A print's control raises its revenues by a tenth (the rates re-derived, as the builder checks them), and another replaces its sentence on
 orders; full-year actuals and each vintage's last year raise EPS $0.01; each guide's EPS moves $0.10 and its revenue $1B; the dividend
-becomes $0.99. Four processes, under a minute.
+becomes $0.99. A year that a Q4 release restates has its EPS raised $0.01, and the segment that holds Carrier its name changed. Four
+processes, one to three minutes.
 """
 import argparse
 import contextlib
@@ -63,6 +65,11 @@ for i, p in enumerate(facts0["prints"]):
         if p.get("fy_actual"):
             cs.append((f"{p['quarter']} print, full-year EPS +0.01", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(eps_normalized=f["prints"][i]["fy_actual"]["eps_normalized"] + 0.01)))
+            if p["fy_actual"].get("restates"):
+                cs.append((f"{p['quarter']} print, the restated year's EPS +0.01", p["published"],
+                           lambda f, i=i: [x.update(eps=x["eps"] + 0.01) for x in f["prints"][i]["fy_actual"]["restates"].values()]))
+        if p.get("carrier_name"):
+            cs.append((f"{p['quarter']} print, the segment that holds Carrier renamed", p["published"], lambda f, i=i: f["prints"][i].update(carrier_name="CONTROL")))
         cs.append((f"{p['quarter']} print, its sentence on orders", p["published"], lambda f, i=i: f["prints"][i].update(orders_note="CONTROL")))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
