@@ -5960,5 +5960,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   NOW (in progress)
 <!-- NOW notes end -->
 <!-- INTU notes start -->
-  INTU (in progress)
+  INTU (Intuit Inc., Nasdaq: INTU, CIK 896878), the hundred-and-seventy-fourth ticker, sits in `staging/retrospective/INTU` (2008-01-04 to 2009-12-31, 105 dates,
+  none refused), a full-data batch on the ADBE machinery (`build_intu.py`, `intu_engine.py.tmpl`, `retro/generators/intu/`). The fiscal year ends on July 31. Prices as
+  traded: Yahoo matches the 64 quarterly highs and lows and four closes the 10-Ks print; splits 1999-10-01 (3:1) and 2006-07-07 (2:1). EPS is GAAP diluted from
+  continuing operations; 1998 and 2001 are losses, 1999, 2000 and 2002 distorted (2002 narrowly), so history and P/E window start with FY2003 (2002-08-01).
+  Current-FY EPS is the fiscal-year GAAP range's midpoint (FY2008's includes about $0.08 of discontinued operations, as published); BASE the next quarter's
+  revenue range against the same quarter a year before (FY2007's quarters without IDMS); the guidance table's GAAP operating margin row is the guided step
+  (none for FY2010). Signals are the ADBE set by rule T over fiscal 1998-2007; units and segment lines are text. No dividend, DURABLE, empty watch list. CHEAP and
+  BUY on all 105 dates, robustness 8 of 8. Details and the notes for 2010-2013: README, "INTU".
 <!-- INTU notes end -->
