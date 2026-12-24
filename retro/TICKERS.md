@@ -5563,6 +5563,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY2019 $12.94, FY2020 $8.14, FY2021 $10.41, all from continuing operations; Esterline bought (BASE to +44% a year in 2019) and two of its businesses sold; the FY2020 guide withdrawn on 2020-05-05 (LOW and HON 2020 rule), then none for
   FY2021 or FY2022: the last full year's EPS stands and BASE takes the quarter's sales growth; special dividends of $30.00 and $32.50 as text; EV and CRYPTO out of scope. RICH 139, FAIR 38, CHEAP 32; adjusted EPS throughout moves 65 classes.
   A later range starts with the 10-K/A of 2022-01-28 and the Q1 FY22 release.
+  **2022-2026** (2022-01-07 to 2026-12-18, 259 dates, none refused; `gen_tdg_2022.py`, README "TDG 2022-2026"): the ticker's last range. FY2021's $10.41 stands to 2022-11-04; then guides again, each with an EBITDA As Defined
+  margin the company prints itself, so BASE carries a guided margin step (15 classes). Every year and guide passes the one-off test; FY2013 and FY2014 leave with FY2023 and FY2024, so no gap from 2024-11-08; special dividends of $18.50,
+  $35.00, $75.00 and $90.00 as text; GENAI and GLP1 out of scope; no split. FAIR 115, RICH 96, CHEAP 48 (last date CHEAP, tier BUY). The pandemic years' multiples lift the median to 39 times: without them 122 classes move, 102 to RICH.
 <!-- TDG notes end -->
 <!-- PH notes start -->
   PH (in progress)
