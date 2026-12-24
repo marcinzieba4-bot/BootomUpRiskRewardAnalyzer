@@ -1,0 +1,162 @@
+
+════════════════════════════════════════════════════════════════════════
+  AIR  ·  Airbus SE  ·  €106.92  ·  RETROSPECTIVE as of 2022-05-20
+  Signal: ◎ ACCUMULATE   Ratio B: 0.95x   Adj gap: +0.65  [UNDERVALUED]
+  Point-in-time: 17 sources, latest published 2022-05-20; latest print Q1 2022 (2022-05-06, before the Paris close)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, EUR bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Division                     FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Airbus (aircraft)         €    40.9  €  40.9  €  40.2      +0.0      -0.7
+    +5.6% revenues in FY21
+  Airbus Helicopters        €     7.4  €   7.4  €   7.2      +0.0      -0.2
+    +4.1% revenues in FY21
+  Airbus Defence and Space  €    11.5  €  11.5  €  11.3      +0.0      -0.2
+    -2.5% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    59.8  €  59.8  €  58.7      +0.0      -1.1
+  FY2022E = FY21 €52.15B × (1 + 14.7%: Q1 2022 reported growth, applied to the year); split pro rata to FY21 revenues by division before consolidation
+  Q1 2022 (2022-05-06, before the Paris close): revenues €12.00B +14.7%, EBIT* margin 11.91% (+749.2bp), EPS €1.55 vs €0.46 as reported;
+  order book: 7,023 aircraft on order at 31 March 2022 against 6,998 a year before; the release gives no value in euros; free cash flow before customer financing 1.77% of revenues in the Q1 (-971.6bp)
+  Airbus delivered 142 aircraft in Q1 2022 (125 a year before)
+  FY22 outlook (first-quarter 2022 release): 'La entrega de 720 aviones comerciales; (...) Un EBIT ajustado de 5.5 mil millones de euros;' (translation: about 720 deliveries in 2022, adjusted EBIT of about €5.5 billion and free cash flow of about €3.5 billion); no figure for EPS or revenue growth
+  A400M: €212 million of net charges in 2021, €209 million of them in Q4, on the delivery pattern of the launch contract (annual report 2021).
+  A380: €274 million of net gain in 2021; the last aircraft is delivered (annual report 2021).
+  A350: the first orders for the freighter version were booked in 2021 (annual report 2021).
+  Restructuring: about €0.2 billion of the provision was released in 2021 (annual report 2021).
+  A320 family: 75 aircraft a month are planned for 2025, after 65 in the summer of 2023; the A321XLR is to enter service in early 2024 instead of the end of 2023 (first-quarter 2022 release).
+  A330: output is to rise from about two to nearly three aircraft a month at the end of 2022 (nine-month 2021 release).
+  Compliance: final agreements with the French, British and U.S. authorities end the investigations; the penalties are €3,598 million plus interest and costs (release registered 2020-02-03).
+  A220: Bombardier leaves the programme for US$591 million; Airbus now holds 75% and Québec 25% (release of 2020-02-13).
+  COVID-19: €1.1 billion of charges in 2020's adjusted EBIT; the commercial market is expected back at its former level between 2023 and 2025 (full-year 2020 release).
+  Trade dispute: the French and Spanish launch-investment contracts of the A350 are amended to end the WTO case behind the U.S. tariffs (release of 2020-07-24).
+  Sanctions on Russia: €0.2 billion charged in Q1 2022; two aircraft booked as sold in December 2021 could not be handed over (first-quarter 2022 release).
+
+  FY2022E EPS check:  €59.8B × 8.1% net margin ÷ 0.785B average shares  =  €6.15  (FY2022E: no EPS guide, FY21's €5.36 stands)
+  FY2024E BEAR check: €59.8B × 8.1% ÷ 0.790B  =  €6.12  (scenario €3.70)
+  FY2024E BULL check: €58.7B × 8.5% ÷ 0.790B  =  €6.30  (scenario €7.02)
+  Every 1pp of EBIT* margin ≈ €0.63 EPS ≈ €13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth (quarter)           -12.0%   ≥-3.0%    ≥7.0%   ≥27.0%    +14.7%  ▲ BULL  ███░
+  EBIT* margin change (quarter)     -1470.0bp  ≥-730.0bp   ≥0.0bp  ≥260.0bp  +749.2bp  ★ XBULL  ████
+  Order book growth                  -21.0%   ≥-8.0%    ≥5.0%   ≥39.0%       n/r  ◦ BASE  ██░░
+  Airbus deliveries (quarter)        -18.0%   ≥-7.0%    ≥5.0%   ≥18.0%    +13.6%  ▲ BULL  ███░
+  Free cash flow margin (YTD)       -840.0bp  ≥-430.0bp  ≥-30.0bp  ≥520.0bp  -971.6bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.60 / 4.00
+  Market composite:   2.18 / 4.00  (back-solved from €107 + 15% hurdle)
+  SCA adjustment:    +0.23  ·  EPP-distance adj +0.00  →  Adj composite 2.83  →  Gap +0.65  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenues +4.5%, EBIT* €5,342M against €-510M; Airbus (aircraft) 68% of revenues; order book: 7,023 aircraft on order at 31 March 2022 against 6,998 a year before; the release gives no value in euros  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 19.9x FY22E vs a 20.3x 10-yr ex-FY16 ex-FY19 ex-FY20 median (49th percentile of its own range)  (+0.02 × 25%  =  +0.005)
+    +  Growth vs own history: no FY22 revenue guide in numbers, Q1 2022 reported growth +14.7% vs a 4.5% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY21 year-end net cash €7.64B, FY21 free cash flow before customer financing €3.52B, dividend €1.50 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth (quarter)            +14.7%    -12.0%  -26.7%  Deliveries are deferred, the dollar f…
+  EBIT* margin change (quarter)     +749.2bp  -1470.0bp  -2219.2bp  Programme charges and a weaker hedge …
+  Order book growth                      n/r    -21.0%     n/r  Airlines cancel and stop ordering
+  Airbus deliveries (quarter)         +13.6%    -18.0%  -31.6%  Airlines cannot finance new aircraft
+  Free cash flow margin (YTD)       -971.6bp  -840.0bp  +131.6bp  Advance payments dry up, stocks build
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€79  (model)  /  €51 (defined)
+  Bear probability (proxy model):  7.5%
+
+  KEY TRIGGER: revenue growth went from -14.0% (Q4 2021) to +14.7% (Q1 2022);
+  the bear case needs deliveries or prices to fall while programme costs rise (EBIT* margin
+  11.91% in Q1 2022, +749.2bp). Aircraft are priced in dollars
+  and built largely in euros; the bear needs weak traffic or a weak dollar to reach the order book.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €5.36  (FY2022E: no EPS guide, FY21's €5.36 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2012 10.9x, 2013 16.2x, 2014 13.6x, 2015 12.1x, 2017 20.6x, 2018 20.7x, 2021 15.5x, 2022 17.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €80/share
+  Current €107 vs Updated EPP €80:  +33%  moderate distance to floor
+  Bear €51 vs Updated EPP €80:  -37%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth (quarter)                    -3.0      -17.7   BASE floor (vs +15 now)
+  EBIT* margin change (quarter)             -730.0    -1479.2   BASE floor (vs +749 now)
+  Order book growth                           -8.0        n/r   BASE floor (not reported now)
+  Airbus deliveries (quarter)                 -7.0      -20.6   BASE floor (vs +14 now)
+  Free cash flow margin (YTD)               -430.0     +541.6   BASE floor (vs -972 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €5.36 × (1+12.4%)² = €6.77
+  At 20x P/E (conservative):  €135/share
+  + Cumul. dividends (2yr):  +€3.09/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €135  (▲29 from €107)
+  Conservative total return:  +30% over 2yr  = +15%/yr
+
+  At 19.9x the multiple is already near its 20x median, so the conservative
+  case is a growth question: breakeven at 20x needs FY2024E EPS of €5.19,
+  i.e. -1.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €90.24  –  €121.10  (at 54th pct of range)
+  Annual dividend:      €1.50/share  (yield 1.4%)
+  Realized vol (1yr):   37% annualized
+  Beta vs broad market: 0.62
+  1-sigma range (1yr):  €67  –  €147  (€107 ± 37%)
+  2-sigma range (1yr):  €27  –  €187
+  ────────────────────────────────────────────────────────────
+  Bear €51 requires:  ~1.4σ price move  (within normal vol range)
+  An aerospace group with a 0.6 beta: the stock is +14% off its March
+  low while revenue growth went from -14.0% (Q4 2021) to +14.7% (Q1 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.70  13.8x  €     51     7.5%     15.0%    -7.5pp  EPS -17.0%/yr (worst year FY12-FY21 ex-FY16 ex-FY19 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        7.02  20.3x  €    143    26.3%     52.4%   -26.1pp  EPS +14.4%/yr (Q1 reported revenue growth + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY19 ex-FY20 median
+  BULL        7.02  23.7x  €    166    55.7%     27.4%   +28.3pp  EPS +14.4%/yr (FY12-FY21 ex-FY16 ex-FY19 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.88  26.1x  €    258    10.5%      5.2%    +5.3pp  EPS +35.8%/yr (best 2-yr run FY12-FY21 ex-FY16 ex-FY19 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €161  /  Market EV: €141  /  Current: €107
+  Conservative EV (2yr, ④): €135 + €3.09 divs = €139 total value
+  Downside (→ Bear €51): 52.3%   Upside (→ Bull €166): 55.3%   Ratio B 0.95x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from €107 the market needs €141 in two years —
+  at or below the BASE case. That is a market composite of 2.18 against a model
+  read of 2.83: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.95x     +33%    +0.65  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.58x     +33%    +1.04  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.69x     +33%    +0.17  FAIRLY VALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.84x     +33%    +0.75  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.05x     +33%    +0.55  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.95x     +33%    +0.95  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.95x     +11%    +0.65  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.95x     +33%    +0.93  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2022 print — the next read on revenues (+14.7% now) and the outlook
+  (2) EBIT* margin — +749.2bp in Q1 2022: aircraft prices and the dollar against programme costs
+  (3) The FY22 outlook: about 720 deliveries in 2022, adjusted EBIT of about €5.5 billion and free cash flow of about €3.5 billion (first-quarter 2022 release)
+  (4) Airbus deliveries — 142 in Q1 2022 against 125 a year before (+13.6%): cash comes mostly on delivery
+  (5) Capital return at 20x — dividend €1.50 a year: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor €80  |  ADD below ~€122  |  TRIM above €166
+════════════════════════════════════════════════════════════════════════
+

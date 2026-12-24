@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  BA  ·  The Boeing Company  ·  $211.66  ·  RETROSPECTIVE as of 2023-02-17
+  Signal: ◉ BUY   Ratio B: -0.07x   Adj gap: +2.90  [UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2023-02-17; latest print Q4 2022 (Jan 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Business segment             FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial Airplanes      $    34.8  $  34.8  $  32.9      +0.0      -1.9
+    +32.7% revenues in FY22
+  Defense, Space & Securit  $    31.2  $  31.2  $  29.4      +0.0      -1.8
+    -12.7% revenues in FY22
+  Global Services           $    23.7  $  23.7  $  22.4      +0.0      -1.3
+    +7.9% revenues in FY22
+  Boeing Capital            $     0.3  $   0.3  $   0.3      +0.0      +0.0
+    -26.8% revenues in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    90.0  $  90.0  $  85.0      +0.0      -5.0
+  FY2023E = FY22 $66.61B × (1 + 35.1%: no FY23 revenue guide in numbers, Q4 2022 growth, applied to the year); split pro rata to FY22 revenues by segment (FY2022 10-K; unallocated items and eliminations left out)
+  Q4 2022 (Jan 25): revenues $19.98B +35.1%; contractual backlog +7.2%; commercial deliveries +53.5%;
+  operating margin -1.77% (+2642.9bp); diluted EPS $(1.06) vs $(7.02) (+84.9%), diluted EPS (GAAP)
+  Contractual backlog $382.0B at the quarter's end against $356.4B at December 31, 2021 (Q4 2021 release) (+7.2%); 152 commercial airplanes delivered against 99 a year earlier (+53.5%); earnings from operations $(353M) against $(4,171M); the release on commercial airplanes: 'Operating margin of (6.8) percent also reflects abnormal costs and period expenses, including research and development'
+  FY23: no guide in numbers yet; Q4 2022 release, cash flow only, no guide of revenue or EPS in numbers: 'Reaffirming guidance: $4.5-$6.5 billion of operating cash flow and $3.0-$5.0 billion free cash flow (non-GAAP)'
+
+  FY2023E EPS check:  $90.0B × -7.5% pre-tax × (1−-0.6%) ÷ 0.599B  =  $-11.40  (FY2023E: no EPS guide in numbers, FY18's $17.85 stands; FY19 is excluded from the EPS history; FY20 is excluded from the EPS history; FY21 is excluded from the EPS history; FY22 is excluded from the EPS history; the check's margin and tax rate are FY22's as reported, charges included)
+  FY2025E BEAR check: $90.0B × -7.5% ÷ 0.565B  =  $-12.09  (scenario $17.85)
+  FY2025E BULL check: $85.0B × -7.1% ÷ 0.565B  =  $-10.81  (scenario $33.99)
+  Every 1pp of pre-tax margin ≈ $1.51 EPS ≈ $27/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Contractual backlog growth         -24.0%  ≥-12.0%    ≥0.0%   ≥53.0%     +7.2%  ▲ BULL  ███░
+  Revenue growth                     -27.0%  ≥-11.0%    ≥4.0%   ≥29.0%    +35.1%  ★ XBULL  ████
+  Commercial deliveries growth       -60.0%  ≥-28.0%    ≥5.0%   ≥49.0%    +53.5%  ★ XBULL  ████
+  Diluted EPS growth                 -78.0%  ≥-33.0%   ≥12.0%  ≥117.0%    +84.9%  ▲ BULL  ███░
+  Operating margin change           -1570.0bp  ≥-760.0bp  ≥60.0bp  ≥330.0bp  +2642.9bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.35 / 4.00
+  Market composite:   1.00 / 4.00  (back-solved from $212 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.90  →  Gap +2.90  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 revenues +6.9%, contractual backlog +7.2%, commercial deliveries +41.2%; Q4 operating margin -1.77% (+2642.9bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 11.9x FY23E vs a 17.7x 10-yr ex-FY19 ex-FY20 ex-FY21 ex-FY22 median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no FY23 revenue guide in numbers, Q4 2022 growth +35.1% vs a 4.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY22 year-end cash, cash equivalents and short-term and other investments $17.220B, FY22 operating cash flow $3.512B, dividend $0.00 a year, no common shares repurchased in 2022 (FY2022 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Contractual backlog growth           +7.2%    -24.0%  -31.2%  Orders stop replacing deliveries
+  Revenue growth                      +35.1%    -27.0%  -62.1%  Deliveries and program volume fall
+  Commercial deliveries growth        +53.5%    -60.0%  -113.5%  Airlines defer or lines stop
+  Diluted EPS growth                  +84.9%    -78.0%  -162.9%  Program charges and R&D take profit
+  Operating margin change           +2642.9bp  -1570.0bp  -4212.9bp  Program margins slip
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers aircraft or defense
+
+  Bear composite:  1.00  →  Bear scenario price: ~$348  (model)  /  $243 (defined)
+  Bear probability (proxy model):  3.0%
+
+  KEY TRIGGER: contractual backlog growth went from +4.2% (Q3 2022) to +7.2% (Q4 2022);
+  the bear case needs orders to stop replacing deliveries (+53.5% now) while
+  program margins slip. The 10-K says airline customers
+  may seek to postpone or cancel orders, and ties demand to traffic growth.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $17.85  (FY2023E: no EPS guide in numbers, FY18's $17.85 stands; FY19 is excluded from the EPS history; FY20 is excluded from the EPS history; FY21 is excluded from the EPS history; FY22 is excluded from the EPS history; the check's margin and tax rate are FY22's as reported, charges included)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2013 12.5x, 2014 16.0x, 2015 16.9x, 2016 13.8x, 2017 11.3x, 2018 16.5x, 2023 10.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $232/share
+  Current $212 vs Updated EPP $232:  -9%  ✓ BELOW panic floor — deep-value zone
+  Bear $243 vs Updated EPP $232:  +5%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Contractual backlog growth                 -12.0      -19.2   BASE floor (vs +7 now)
+  Revenue growth                             -11.0      -46.1   BASE floor (vs +35 now)
+  Commercial deliveries growth               -28.0      -81.5   BASE floor (vs +54 now)
+  Diluted EPS growth                         -33.0     -117.9   BASE floor (vs +85 now)
+  Operating margin change                   -760.0    -3402.9   BASE floor (vs +2643 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $17.85 × (1+36.0%)² = $33.01
+  At 17x P/E (conservative):  $561/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $561  (▲350 from $212)
+  Conservative total return:  +165% over 2yr  = +83%/yr
+
+  At 11.9x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2025E EPS of $12.45,
+  i.e. -16.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $113.02  –  $221.33  (at 91th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   46% annualized
+  Beta vs broad market: 1.23
+  1-sigma range (1yr):  $115  –  $309  ($212 ± 46%)
+  2-sigma range (1yr):  $17  –  $406
+  ────────────────────────────────────────────────────────────
+  Bear $243 requires:  ~-0.3σ price move  (within normal vol range)
+  An aerospace and defense maker with a 1.2 beta: the stock is +83% off its June
+  low while contractual backlog growth went from +4.2% (Q3 2022) to +7.2% (Q4 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       17.85  13.6x  $    243     3.0%     72.2%   -69.3pp  Flat EPS (worst year FY13-FY18, capped at 0%); P/E to its 10th pct
+  BASE       33.99  17.7x  $    602    10.4%     20.7%   -10.3pp  EPS +38.0%/yr (Q4 revenues + margin + buyback); P/E at its 10-yr ex-FY19 ex-FY20 ex-FY21 ex-FY22 median
+  BULL       33.99  19.4x  $    659    36.2%      5.9%   +30.2pp  EPS +38.0%/yr (FY13-FY18 CAGR); P/E holds its 75th pct
+  XBULL      40.69  20.2x  $    822    50.5%      1.1%   +49.4pp  EPS +51.0%/yr (best 2-yr run FY13-FY18); P/E at its 90th pct
+
+  Proxy EV (2yr): $723  /  Market EV: $348  /  Current: $212
+  Conservative EV (2yr, ④): $561 + $0.00 divs = $561 total value
+  Downside (→ Bear $243): -14.8%   Upside (→ Bull $659): 211.3%   Ratio B -0.07x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $212 the market needs $280 in two years —
+  at or below the BASE case. That is a market composite of 1.00 against a model
+  read of 3.90: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.07x      -9%    +2.90  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.18x      -9%    +2.90  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    -0.04x      -9%    +2.90  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.08x      -9%    +2.90  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.06x      -9%    +2.79  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.07x      -9%    +3.20  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.07x     -26%    +2.90  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.07x      -9%    +2.90  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2023 print (late April) — the next read on contractual backlog (+7.2% now) and the outlook
+  (2) Operating margin — +2642.9bp in Q4 2022: program execution and development spending, what must hold if volume does not
+  (3) A FY23 EPS guide in numbers — none yet
+  (4) A FY23 revenue guide in numbers — none yet
+  (5) Capital return at 12x — no dividend and no repurchase program since March 2020; the release on its funds: 'The company has access to credit facilities of $12.0 billion, which remain undrawn': management's own read of the multiple
+  ◉ BUY  |  EPP floor $232  |  ADD below ~$512  |  TRIM above $659
+════════════════════════════════════════════════════════════════════════
+

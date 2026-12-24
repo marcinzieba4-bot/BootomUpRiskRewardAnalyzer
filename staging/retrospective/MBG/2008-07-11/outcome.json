@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "MBG",
+ "as_of": "2008-07-11",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (MBG, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2009-01-09",
+   "price": 27.23,
+   "dividends": 0,
+   "total_return_pct": -27.4,
+   "benchmark_total_return_pct": -26.9,
+   "excess_pct": -0.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2009-07-10",
+   "price": 24.23,
+   "dividends": 0.6,
+   "total_return_pct": -33.8,
+   "benchmark_total_return_pct": -27.0,
+   "excess_pct": -6.8,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2010-07-09",
+   "price": 41.63,
+   "dividends": 0.6,
+   "total_return_pct": 12.6,
+   "benchmark_total_return_pct": -9.1,
+   "excess_pct": 21.7,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2011-07-11",
+   "price": 51.0,
+   "dividends": 2.45,
+   "total_return_pct": 42.5,
+   "benchmark_total_return_pct": 12.2,
+   "excess_pct": 30.2,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2010-06-21",
+   "price": 44.5
+  },
+  "low": {
+   "date": "2009-03-02",
+   "price": 17.44
+  },
+  "max_drawdown_pct": -59.8,
+  "return_to_avg_price_m12_m24_pct": -5.8
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 3,
+   "why": "Mercedes: premium autos; China share loss, tariffs",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

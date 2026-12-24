@@ -1,0 +1,287 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BA",
+ "company": "The Boeing Company",
+ "as_of": "2020-11-13",
+ "price_date": "2020-11-13",
+ "price": 187.11,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aerospace signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Traditionally, the airline industry has been cyclical and very competitive and has experienced significant profit swings and constant challenges to be more cost competitive' (FY2019 10-K, Item 1A), so CYCLICAL (the CB, NEM and HON precedent); 'In 2019, 39% of our revenues were earned pursuant to U.S. government contracts, which include foreign military sales (FMS) through the U.S. government.' (Item 1A); 'The commercial aircraft market is predominantly driven by long-term trends in airline passenger and cargo traffic.' (Item 1A); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, ECOMMERCE (live from 2015-01-01) to online retail displacing physical stores, malls and distribution, STREAMING (live from 2015-08-04) to streaming displacing linear television and pay-TV bundles, ENERGY_TRANSITION (live from 2015-12-12) to decarbonization stranding oil, gas and coal reserves and refining, EV (live from 2020-01-01) to battery-electric vehicles displacing combustion engines, their parts suppliers and fuel retail and CRYPTO (live from 2020-10-21) to crypto assets displacing payment networks, banks and exchanges, none of them to aircraft or defense systems (the FY2019 10-K does not use the word cloud, nor e-commerce or internet, nor streaming or television, nor climate or emissions, and names 'environmental regulations' as one of many influences on aircraft demand, nor electric vehicles, nor cryptocurrency or blockchain), so no disruption theme in scope is live",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Traditionally, the airline industry has been cyclical and very competitive and has experienced significant profit swings and constant challenges to be more cost competitive' (FY2019 10-K, Item 1A), so CYCLICAL (the CB, NEM and HON precedent); 'In 2019, 39% of our revenues were earned pursuant to U.S. government contracts, which include foreign military sales (FMS) through the U.S. government.' (Item 1A); 'The commercial aircraft market is predominantly driven by long-term trends in airline passenger and cargo traffic.' (Item 1A); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, ECOMMERCE (live from 2015-01-01) to online retail displacing physical stores, malls and distribution, STREAMING (live from 2015-08-04) to streaming displacing linear television and pay-TV bundles, ENERGY_TRANSITION (live from 2015-12-12) to decarbonization stranding oil, gas and coal reserves and refining, EV (live from 2020-01-01) to battery-electric vehicles displacing combustion engines, their parts suppliers and fuel retail and CRYPTO (live from 2020-10-21) to crypto assets displacing payment networks, banks and exchanges, none of them to aircraft or defense systems (the FY2019 10-K does not use the word cloud, nor e-commerce or internet, nor streaming or television, nor climate or emissions, and names 'environmental regulations' as one of many influences on aircraft demand, nor electric vehicles, nor cryptocurrency or blockchain), so no disruption theme in scope is live. cyclical (obsolescence risk 2/5); price cheap; Ratio B -0.13x; -19% to EPP floor; model-vs-market gap -0.36; conservative 2yr +53%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.13,
+  "ratio_b_fmt": "-0.13x",
+  "epp": 232.05,
+  "epp_gap_pct": -19.4,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.15,
+  "sca": 0.15,
+  "adj_composite": 1.5,
+  "market_composite": 1.86,
+  "adj_gap": -0.36,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 52.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 17.85,
+    "pe": 12.5,
+    "price": 223,
+    "desc": "Flat EPS (worst year FY10-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.75,
+    "pe": 16.8,
+    "price": 164,
+    "desc": "EPS +-26.1%/yr (Q3 revenues + margin + buyback); P/E at its 10-yr ex-FY19 median"
+   },
+   "BULL": {
+    "eps": 25.25,
+    "pe": 18.7,
+    "price": 472,
+    "desc": "EPS +18.9%/yr (FY10-FY18 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 40.69,
+    "pe": 19.9,
+    "price": 810,
+    "desc": "EPS +51.0%/yr (best 2-yr run FY10-FY18); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.13,
+   "epp_gap_pct": -19.4,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.22,
+   "epp_gap_pct": -19.4,
+   "adj_gap": 0.28,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -19.4,
+   "adj_gap": -0.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.14,
+   "epp_gap_pct": -19.4,
+   "adj_gap": -0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.11,
+   "epp_gap_pct": -19.4,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.13,
+   "epp_gap_pct": -19.4,
+   "adj_gap": -0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.13,
+   "epp_gap_pct": -34.5,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.13,
+   "epp_gap_pct": -19.4,
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "BA (retrospective, 2020-11-13) ◉ BUY — Ratio B -0.13x (-19.2% downside to Bear $223 / +152.3% upside to Bull $472) | Adj composite 1.50 vs market 1.86: gap -0.36 [MODESTLY OVERVALUED] | -19% above the EPP floor $232 (13x FY20E $17.85) | Conservative 2-yr case: +52.6% total (+26.3%/yr) | At 10.5x FY20E the 15% hurdle price $247 sits between the BASE and BULL cases; contractual backlog -17.0% in Q3 2020, forward revenues -29.2% (no FY20 revenue guide in numbers, Q3 2020 growth); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, ECOMMERCE (live from 2015-01-01) to online retail displacing physical stores, malls and distribution, STREAMING (live from 2015-08-04) to streaming displacing linear television and pay-TV bundles, ENERGY_TRANSITION (live from 2015-12-12) to decarbonization stranding oil, gas and coal reserves and refining, EV (live from 2020-01-01) to battery-electric vehicles displacing combustion engines, their parts suppliers and fuel retail and CRYPTO (live from 2020-10-21) to crypto assets displacing payment networks, banks and exchanges, none of them to aircraft or defense systems (the FY2019 10-K does not use the word cloud, nor e-commerce or internet, nor streaming or television, nor climate or emissions, and names 'environmental regulations' as one of many influences on aircraft demand, nor electric vehicles, nor cryptocurrency or blockchain), so no theme in scope has dated evidence.",
+ "sources": [
+  {
+   "id": "BO103",
+   "published": "2020-01-31",
+   "filed": "accepted 2020-01-31 13:23 ET, during the session",
+   "title": "The Boeing Company, FY2019 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292720000014/0000012927-20-000014.txt",
+   "supports": "the FY2019 history vintage; the business and demand sentences"
+  },
+  {
+   "id": "BO63",
+   "published": "2015-02-12",
+   "filed": "accepted 2015-02-12 15:32 ET, during the session",
+   "title": "The Boeing Company, FY2014 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292715000011/0000012927-15-000011.txt",
+   "supports": "the FY2014 history vintage; the business and demand sentences"
+  },
+  {
+   "id": "BO43",
+   "published": "2012-01-25",
+   "filed": "accepted 2012-01-25 07:46 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2011 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312512022591/0001193125-12-022591.txt",
+   "supports": "the Q4 2011 print and guide, the 2011 figures and 2011 adjusted EPS, before a tax settlement"
+  },
+  {
+   "id": "BO79",
+   "published": "2017-02-08",
+   "filed": "accepted 2017-02-08 15:37 ET, during the session",
+   "title": "The Boeing Company, FY2016 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292717000006/0000012927-17-000006.txt",
+   "supports": "the FY2016 history vintage; the business and demand sentences"
+  },
+  {
+   "id": "BO85",
+   "published": "2018-02-12",
+   "filed": "accepted 2018-02-12 14:31 ET, during the session",
+   "title": "The Boeing Company, FY2017 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292718000007/0000012927-18-000007.txt",
+   "supports": "the FY2017 history vintage; the business and demand sentences"
+  },
+  {
+   "id": "BO94",
+   "published": "2019-02-08",
+   "filed": "accepted 2019-02-08 13:10 ET, during the session",
+   "title": "The Boeing Company, FY2018 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292719000010/0000012927-19-000010.txt",
+   "supports": "the FY2018 history vintage, with 2016 and 2017 on the new revenue standard; the business and demand sentences"
+  },
+  {
+   "id": "BO72",
+   "published": "2016-02-10",
+   "filed": "accepted 2016-02-10 10:57 ET, during the session",
+   "title": "The Boeing Company, FY2015 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292716000099/0000012927-16-000099.txt",
+   "supports": "the FY2015 history vintage; the business and demand sentences"
+  },
+  {
+   "id": "BO50",
+   "published": "2013-02-11",
+   "filed": "accepted 2013-02-11 12:50 ET, during the session",
+   "title": "The Boeing Company, FY2012 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292713000014/0000012927-13-000014.txt",
+   "supports": "the FY2012 history vintage; the business and demand sentences"
+  },
+  {
+   "id": "BO56",
+   "published": "2014-02-14",
+   "filed": "accepted 2014-02-14 12:00 ET, during the session",
+   "title": "The Boeing Company, FY2013 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292714000004/0000012927-14-000004.txt",
+   "supports": "the FY2013 history vintage; the business and demand sentences"
+  },
+  {
+   "id": "BO102",
+   "published": "2020-01-29",
+   "filed": "accepted 2020-01-29 07:40 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2019 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312520017662/0001193125-20-017662.txt",
+   "supports": "the Q4 2019 print and the 2019 figures"
+  },
+  {
+   "id": "BO105",
+   "published": "2020-04-29",
+   "filed": "accepted 2020-04-29 07:38 ET, before the open",
+   "title": "The Boeing Company, Q1 2020 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312520124475/0001193125-20-124475.txt",
+   "supports": "the Q1 2020 print"
+  },
+  {
+   "id": "BO106",
+   "published": "2020-07-29",
+   "filed": "accepted 2020-07-29 07:44 ET, before the open",
+   "title": "The Boeing Company, Q2 2020 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312520201808/0001193125-20-201808.txt",
+   "supports": "the Q2 2020 print"
+  },
+  {
+   "id": "BO107",
+   "published": "2020-10-28",
+   "filed": "accepted 2020-10-28 07:51 ET, before the open",
+   "title": "The Boeing Company, Q3 2020 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312520279185/0001193125-20-279185.txt",
+   "supports": "the Q3 2020 print"
+  },
+  {
+   "id": "BO99",
+   "published": "2019-10-23",
+   "filed": "accepted 2019-10-23 07:35 ET, before the open",
+   "title": "The Boeing Company, Q3 2019 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312519272082/0001193125-19-272082.txt",
+   "supports": "the Q3 2019 print"
+  },
+  {
+   "id": "BO104",
+   "published": "2020-03-23",
+   "filed": "accepted 2020-03-23 07:00 ET, before the open",
+   "title": "The Boeing Company, Actions on COVID-19 (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292720000030/0000012927-20-000030.txt",
+   "supports": "the dividend suspended and the repurchase authorization ended"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-11-13",
+   "title": "Yahoo Finance daily prices, BA and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BA/history",
+   "supports": "close $187.11 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY19 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

@@ -1,0 +1,206 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ETN",
+ "company": "Eaton Corporation plc",
+ "as_of": "2017-02-24",
+ "price_date": "2017-02-24",
+ "price": 72.39,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: the FY2016 10-K does not call its business cyclical. The business: Eaton 'is a power management company with 2016 net sales of $19.7 billion'; 'Principal methods of competition in these segments are performance of products and systems, technology, customer service and support, and price' (the Electrical segments); the risk: 'Future downturns in any of the markets could adversely affect revenues, operating results, and profitability'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is not applied: the FY2016 10-K does not mention the cloud, and data centers are one of the places that use its power equipment: 'These products are used wherever there is a demand for electrical power in commercial buildings, data centers, residences, apartment and office buildings, hospitals, factories, utilities, and industrial and energy facilities'; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is not applied: the FY2016 10-K mentions no online or retail trade, and the Electrical segments sell through distributors: 'In 2016, 16% of these segments' sales were made to seven large distributors of electrical products and electrical systems and services'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is not applied: the FY2016 10-K reports no television network and no pay-television service; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is not applied: the FY2016 10-K reports no oil, gas or coal reserves and no refining; oil and gas and renewable energy are both customers' markets: 'The principal markets for the Hydraulics segment include renewable energy, marine, agriculture, oil and gas')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "DURABLE: the FY2016 10-K does not call its business cyclical. The business: Eaton 'is a power management company with 2016 net sales of $19.7 billion'; 'Principal methods of competition in these segments are performance of products and systems, technology, customer service and support, and price' (the Electrical segments); the risk: 'Future downturns in any of the markets could adversely affect revenues, operating results, and profitability'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is not applied: the FY2016 10-K does not mention the cloud, and data centers are one of the places that use its power equipment: 'These products are used wherever there is a demand for electrical power in commercial buildings, data centers, residences, apartment and office buildings, hospitals, factories, utilities, and industrial and energy facilities'; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is not applied: the FY2016 10-K mentions no online or retail trade, and the Electrical segments sell through distributors: 'In 2016, 16% of these segments' sales were made to seven large distributors of electrical products and electrical systems and services'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is not applied: the FY2016 10-K reports no television network and no pay-television service; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is not applied: the FY2016 10-K reports no oil, gas or coal reserves and no refining; oil and gas and renewable energy are both customers' markets: 'The principal markets for the Hydraulics segment include renewable energy, marine, agriculture, oil and gas'). durable franchise (obsolescence risk 2/5); price rich; Ratio B 8.72x; +48% to EPP floor; model-vs-market gap -0.77; conservative 2yr -7%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 8.72,
+  "ratio_b_fmt": "8.72x",
+  "epp": 48.95,
+  "epp_gap_pct": 47.9,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.0,
+  "sca": -0.003,
+  "adj_composite": 1.896,
+  "market_composite": 2.67,
+  "adj_gap": -0.77,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -7.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.55,
+    "pe": 11.5,
+    "price": 6,
+    "desc": "EPS -64.9%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.06,
+    "pe": 14.7,
+    "price": 60,
+    "desc": "EPS -4.5%/yr (FY17 organic outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.73,
+    "pe": 17.0,
+    "price": 80,
+    "desc": "EPS +3.1%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 15.34,
+    "pe": 19.6,
+    "price": 301,
+    "desc": "EPS +85.7%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 8.72,
+   "epp_gap_pct": 47.9,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.17,
+   "epp_gap_pct": 47.9,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 47.9,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 6.16,
+   "epp_gap_pct": 47.9,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 11.83,
+   "epp_gap_pct": 47.9,
+   "adj_gap": -0.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 8.72,
+   "epp_gap_pct": 47.9,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 8.72,
+   "epp_gap_pct": 16.2,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 8.72,
+   "epp_gap_pct": 47.9,
+   "adj_gap": -0.61,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ETN (retrospective, 2017-02-24) ✕ AVOID — Ratio B 8.72x (91.7% downside to Bear $6 / +10.5% upside to Bull $80) | Adj composite 1.90 vs market 2.67: gap -0.77 [OVERVALUED] | +48% above the EPP floor $49 (11x FY17E $4.45) | Conservative 2-yr case: -7.1% total (-3.6%/yr) | At 16.3x FY17E the 15% hurdle price $96 sits above the BULL case; organic sales -3.0% and EPS -2.6% in Q4 FY16, forward sales +0% (FY17 organic growth outlook); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "ET63",
+   "published": "2016-02-24",
+   "filed": "accepted 2016-02-24 15:56 ET, before the close",
+   "title": "Eaton Corporation plc, FY2015 Form 10-K (accession 0001551182-16-000041)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118216000041/etn12312015form10-k.htm",
+   "supports": "the FY2015 history vintage: 2006-2015; the business and risk sentences; the $0.57 dividend"
+  },
+  {
+   "id": "ET68",
+   "published": "2017-02-23",
+   "filed": "accepted 2017-02-22 16:03 ET, after the close: counted from the next trading day",
+   "title": "Eaton Corporation plc, FY2016 Form 10-K (accession 0001551182-17-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118217000014/etn12312016form10-k.htm",
+   "supports": "the FY2016 history vintage: 2012-2016; the business and risk sentences; the $0.60 dividend"
+  },
+  {
+   "id": "ET67",
+   "published": "2017-02-02",
+   "filed": "accepted 2017-02-02 07:00 ET, before the open",
+   "title": "Eaton Corporation plc, Q4 and full-year 2016 results (8-K) (accession 0001157523-17-000308)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752317000308/a51503888.htm",
+   "supports": "the Q4 FY2016 print, the FY2016 figures and the FY2017 guide"
+  },
+  {
+   "id": "ET66",
+   "published": "2016-11-01",
+   "filed": "accepted 2016-11-01 07:00 ET, before the open",
+   "title": "Eaton Corporation plc, Q3 2016 results (8-K) (accession 0001157523-16-007143)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752316007143/a51450707.htm",
+   "supports": "the Q3 FY2016 print and the FY2016 guide"
+  },
+  {
+   "id": "ET44",
+   "published": "2012-11-30",
+   "filed": "accepted 2012-11-30 15:28 ET, before the close",
+   "title": "Eaton Corporation plc, registration of plan shares (S-8) (accession 0001193125-12-487405)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000119312512487405/d432654ds8.htm",
+   "supports": "the Cooper purchase completed; Eaton Corporation plc in place of Eaton Corporation"
+  },
+  {
+   "id": "Y0",
+   "published": "2017-02-24",
+   "title": "Yahoo Finance daily prices, Eaton Corporation plc ordinary shares (NYSE: ETN) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ETN/history",
+   "supports": "close $72.39 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

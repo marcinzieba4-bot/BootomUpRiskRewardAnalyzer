@@ -1,0 +1,303 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BA",
+ "company": "The Boeing Company",
+ "as_of": "2013-07-12",
+ "price_date": "2013-07-12",
+ "price": 101.87,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aerospace signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Our strategy also benefits as the cyclicality of commercial and defense markets often offset' (FY2012 10-K, Item 7): the 10-K calls both of its markets cyclical, so CYCLICAL, although it says that they often offset each other (the CB, NEM and HON precedent); 'In 2012, 33% of our revenues were earned pursuant to U.S. government contracts, which include foreign military sales through the U.S. government.' (Item 1A); 'The commercial aircraft market is predominantly driven by long-term trends in airline passenger and cargo traffic.' (Item 1A); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, and CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, neither to aircraft or defense systems (the FY2012 10-K does not use the word cloud), so no disruption theme in scope is live",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Our strategy also benefits as the cyclicality of commercial and defense markets often offset' (FY2012 10-K, Item 7): the 10-K calls both of its markets cyclical, so CYCLICAL, although it says that they often offset each other (the CB, NEM and HON precedent); 'In 2012, 33% of our revenues were earned pursuant to U.S. government contracts, which include foreign military sales through the U.S. government.' (Item 1A); 'The commercial aircraft market is predominantly driven by long-term trends in airline passenger and cargo traffic.' (Item 1A); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, and CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, neither to aircraft or defense systems (the FY2012 10-K does not use the word cloud), so no disruption theme in scope is live. cyclical (obsolescence risk 2/5); price rich; Ratio B 2.05x; +33% to EPP floor; model-vs-market gap -0.35; conservative 2yr -4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.05,
+  "ratio_b_fmt": "2.05x",
+  "epp": 76.5,
+  "epp_gap_pct": 33.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": -0.036,
+  "adj_composite": 2.313,
+  "market_composite": 2.66,
+  "adj_gap": -0.35,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -4.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.46,
+    "pe": 13.9,
+    "price": 34,
+    "desc": "EPS -30.6%/yr (worst year FY03-FY12 ex-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.39,
+    "pe": 18.0,
+    "price": 97,
+    "desc": "EPS +2.8%/yr (FY13 guide + margin + buyback); P/E at its 10-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 6.35,
+    "pe": 21.3,
+    "price": 135,
+    "desc": "EPS +11.6%/yr (FY03-FY12 ex-FY09 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 11.22,
+    "pe": 24.0,
+    "price": 269,
+    "desc": "EPS +48.4%/yr (best 2-yr run FY03-FY12 ex-FY09); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.05,
+   "epp_gap_pct": 33.2,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.31,
+   "epp_gap_pct": 33.2,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -4.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 5.68,
+   "epp_gap_pct": 33.2,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.8,
+   "epp_gap_pct": 33.2,
+   "adj_gap": -0.28,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.36,
+   "epp_gap_pct": 33.2,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.05,
+   "epp_gap_pct": 33.2,
+   "adj_gap": -0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.05,
+   "epp_gap_pct": 11.0,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.05,
+   "epp_gap_pct": 33.2,
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "BA (retrospective, 2013-07-12) ✕ AVOID — Ratio B 2.05x (66.6% downside to Bear $34 / +32.5% upside to Bull $135) | Adj composite 2.31 vs market 2.66: gap -0.35 [MODESTLY OVERVALUED] | +33% above the EPP floor $76 (15x FY13E $5.10) | Conservative 2-yr case: -4.4% total (-2.2%/yr) | At 20.0x FY13E the 15% hurdle price $135 sits between the BASE and BULL cases; contractual backlog +4.2% in Q1 2013, forward revenues +0.4-4% (FY13 revenue guide); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, and CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, neither to aircraft or defense systems (the FY2012 10-K does not use the word cloud), so no theme in scope has dated evidence.",
+ "sources": [
+  {
+   "id": "BO50",
+   "published": "2013-02-11",
+   "filed": "accepted 2013-02-11 12:50 ET, during the session",
+   "title": "The Boeing Company, FY2012 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292713000014/0000012927-13-000014.txt",
+   "supports": "the FY2012 history vintage; the business and demand sentences"
+  },
+  {
+   "id": "BO7",
+   "published": "2005-02-02",
+   "filed": "accepted 2005-02-02 06:13 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2004 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312505016729/0001193125-05-016729.txt",
+   "supports": "2003 adjusted EPS, before the goodwill impairment charges"
+  },
+  {
+   "id": "BO23",
+   "published": "2009-02-10",
+   "filed": "accepted 2009-02-09 17:10 ET, after the close: dated the next trading day",
+   "title": "The Boeing Company, FY2008 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312509022654/0001193125-09-022654.txt",
+   "supports": "the FY2008 history vintage; the business and demand sentences"
+  },
+  {
+   "id": "BO12",
+   "published": "2007-01-31",
+   "filed": "accepted 2007-01-31 09:26 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2006 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312507016878/0001193125-07-016878.txt",
+   "supports": "2005 and 2006 adjusted EPS; contractual backlog at December 31, 2006; the $0.35 quarterly dividend"
+  },
+  {
+   "id": "BO17",
+   "published": "2008-01-30",
+   "filed": "accepted 2008-01-30 09:51 ET, during the session",
+   "title": "The Boeing Company, Q4 and full-year 2007 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312508015035/0001193125-08-015035.txt",
+   "supports": "the Q4 2007 print and guide, the 2007 figures, and 2006 adjusted EPS as the company now defines it"
+  },
+  {
+   "id": "BO43",
+   "published": "2012-01-25",
+   "filed": "accepted 2012-01-25 07:46 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2011 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312512022591/0001193125-12-022591.txt",
+   "supports": "the Q4 2011 print and guide, the 2011 figures and 2011 adjusted EPS, before a tax settlement"
+  },
+  {
+   "id": "BO18",
+   "published": "2008-02-15",
+   "filed": "accepted 2008-02-15 13:37 ET, during the session",
+   "title": "The Boeing Company, FY2007 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312508032328/0001193125-08-032328.txt",
+   "supports": "the FY2007 history vintage; the business and demand sentences"
+  },
+  {
+   "id": "BO32",
+   "published": "2010-02-09",
+   "filed": "accepted 2010-02-08 16:28 ET, after the close: dated the next trading day",
+   "title": "The Boeing Company, FY2009 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312510024406/0001193125-10-024406.txt",
+   "supports": "the FY2009 history vintage; the business and demand sentences"
+  },
+  {
+   "id": "BO39",
+   "published": "2011-02-09",
+   "filed": "accepted 2011-02-09 11:31 ET, during the session",
+   "title": "The Boeing Company, FY2010 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312511028490/0001193125-11-028490.txt",
+   "supports": "the FY2010 history vintage; the business and demand sentences"
+  },
+  {
+   "id": "BO44",
+   "published": "2012-02-09",
+   "filed": "accepted 2012-02-09 12:37 ET, during the session",
+   "title": "The Boeing Company, FY2011 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312512048565/0001193125-12-048565.txt",
+   "supports": "the FY2011 history vintage; the business and demand sentences; the $0.44 quarterly dividend"
+  },
+  {
+   "id": "BO9",
+   "published": "2006-02-28",
+   "filed": "accepted 2006-02-28 12:47 ET, during the session",
+   "title": "The Boeing Company, FY2005 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312506040952/0001193125-06-040952.txt",
+   "supports": "2001 revenue and diluted EPS, 2003 diluted shares; rule T's 2002 changes (backlog, revenue) and 2004's (deliveries, operating margin)"
+  },
+  {
+   "id": "BO13",
+   "published": "2007-02-16",
+   "filed": "accepted 2007-02-16 14:11 ET, during the session",
+   "title": "The Boeing Company, FY2006 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312507033902/0001193125-07-033902.txt",
+   "supports": "the FY2006 history vintage; rule T's 2003-2006 changes; the business and demand sentences"
+  },
+  {
+   "id": "BO31",
+   "published": "2010-01-27",
+   "filed": "accepted 2010-01-27 07:47 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2009 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312510013708/0001193125-10-013708.txt",
+   "supports": "the Q4 2009 print and guide, the 2009 figures and the effect of the 787 and 747 charges"
+  },
+  {
+   "id": "BO49",
+   "published": "2013-01-30",
+   "filed": "accepted 2013-01-30 07:38 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2012 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312513029057/0001193125-13-029057.txt",
+   "supports": "the Q4 2012 print and guide, and the 2012 figures"
+  },
+  {
+   "id": "BO51",
+   "published": "2013-04-24",
+   "filed": "accepted 2013-04-24 07:50 ET, before the open",
+   "title": "The Boeing Company, Q1 2013 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012313002570/0000950123-13-002570.txt",
+   "supports": "the Q1 2013 print and guide"
+  },
+  {
+   "id": "BO45",
+   "published": "2012-04-25",
+   "filed": "accepted 2012-04-25 07:43 ET, before the open",
+   "title": "The Boeing Company, Q1 2012 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312512180335/0001193125-12-180335.txt",
+   "supports": "the Q1 2012 print and guide"
+  },
+  {
+   "id": "BO48",
+   "published": "2012-12-18",
+   "filed": "accepted 2012-12-17 17:21 ET, after the close: dated the next trading day",
+   "title": "The Boeing Company, Dividend and share repurchase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292712000026/0000012927-12-000026.txt",
+   "supports": "the $0.485 quarterly dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-07-12",
+   "title": "Yahoo Finance daily prices, BA and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BA/history",
+   "supports": "close $101.87 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY09 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

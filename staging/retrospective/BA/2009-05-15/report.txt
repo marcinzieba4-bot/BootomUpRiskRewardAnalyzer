@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  BA  ·  The Boeing Company  ·  $43.00  ·  RETROSPECTIVE as of 2009-05-15
+  Signal: ◉ BUY   Ratio B: 0.19x   Adj gap: +1.25  [UNDERVALUED]
+  Point-in-time: 17 sources, latest published 2009-05-15; latest print Q1 2009 (Apr 22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Business segment             FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial Airplanes      $    31.7  $  31.7  $  32.1      +0.0      +0.4
+    -15.3% revenues in FY08
+  Integrated Defense Syste  $    36.0  $  36.0  $  36.4      +0.0      +0.4
+    +0.0% revenues in FY08
+  Boeing Capital Corporati  $     0.8  $   0.8  $   0.8      +0.0      +0.0
+    -13.7% revenues in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    68.5  $  68.5  $  69.3      +0.0      +0.8
+  FY2009E = FY08 $60.91B × (1 + 12.5%: FY09 revenue guide midpoint); split pro rata to FY08 revenues by segment (FY2008 10-K, five-year summary; other revenues and eliminations left out)
+  Q1 2009 (Apr 22): revenues $16.50B +3.2%; contractual backlog -0.3%; commercial deliveries +5.2%;
+  operating margin 6.21% (-503.9bp); diluted EPS $0.87 vs $1.61 (-46.0%), diluted EPS from continuing operations
+  Contractual backlog $314.7B at the quarter's end against $315.6B at March 31, 2008 (Q1 2008 release) (-0.3%); 121 commercial airplanes delivered against 115 a year earlier (+5.2%); earnings from operations $1,025M against $1,799M; the release on its guide: 'Boeing lowered its 2009 earnings per share guidance to between $4.70 and $5.00 primarily due to the lower price escalation forecasts'
+  FY09 guide (Q1 2009 release): revenues $68-69B; EPS (GAAP) $4.70-5.00; operating cash flow more than $2.5 billion and 480-485 commercial deliveries (display only)
+
+  FY2009E EPS check:  $68.5B × 6.6% pre-tax × (1−33.6%) ÷ 0.707B  =  $4.22  (FY2009E EPS, guide midpoint (Q1 2009 release))
+  FY2011E BEAR check: $68.5B × 6.6% ÷ 0.670B  =  $4.46  (scenario $2.17)
+  FY2011E BULL check: $69.3B × 7.0% ÷ 0.670B  =  $4.78  (scenario $6.43)
+  Every 1pp of pre-tax margin ≈ $0.64 EPS ≈ $12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Contractual backlog growth         -24.0%  ≥-12.0%    ≥0.0%   ≥53.0%     -0.3%  ◦ BASE  ██░░
+  Revenue growth                     -27.0%  ≥-11.0%    ≥4.0%   ≥29.0%     +3.2%  ◦ BASE  ██░░
+  Commercial deliveries growth       -60.0%  ≥-28.0%    ≥5.0%   ≥49.0%     +5.2%  ▲ BULL  ███░
+  Diluted EPS growth                 -78.0%  ≥-33.0%   ≥12.0%  ≥117.0%    -46.0%  ⚠ BEAR  █░░░
+  Operating margin change           -1570.0bp  ≥-760.0bp  ≥60.0bp  ≥330.0bp  -503.9bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   1.30 / 4.00  (back-solved from $43 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 2.55  →  Gap +1.25  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 revenues -8.3%, contractual backlog +9.1%, commercial deliveries -15.0%; Q1 operating margin 6.21% (-503.9bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 8.9x FY09E vs a 18.3x 10-yr median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: FY09 revenue guide +11.6-13.3% vs a 4.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY08 year-end cash, cash equivalents and short-term investments $3.279B, FY08 operating cash flow -$0.401B, dividend $1.68 a year, common shares repurchased $2,937M in 2008 (FY2008 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Contractual backlog growth           -0.3%    -24.0%  -23.7%  Orders stop replacing deliveries
+  Revenue growth                       +3.2%    -27.0%  -30.2%  Deliveries and program volume fall
+  Commercial deliveries growth         +5.2%    -60.0%  -65.2%  Airlines defer or lines stop
+  Diluted EPS growth                  -46.0%    -78.0%  -32.0%  Program charges and R&D take profit
+  Operating margin change           -503.9bp  -1570.0bp  -1066.1bp  Program margins slip
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers aircraft or defense
+
+  Bear composite:  1.00  →  Bear scenario price: ~$54  (model)  /  $25 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: contractual backlog growth went from +9.1% (Q4 2008) to -0.3% (Q1 2009);
+  the bear case needs orders to stop replacing deliveries (+5.2% now) while
+  program margins slip. The 10-K says airline customers
+  may ask to cancel, modify or reschedule orders, and ties demand to traffic growth.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.85  (FY2009E EPS, guide midpoint (Q1 2009 release))
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 1999 15.0x, 2000 13.7x, 2001 8.8x, 2002 10.2x, 2003 13.2x, 2004 17.3x, 2005 20.8x, 2006 17.4x, 2007 16.2x, 2008 10.2x, 2009 6.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $63/share
+  Current $43 vs Updated EPP $63:  -32%  ✓ BELOW panic floor — deep-value zone
+  Bear $25 vs Updated EPP $63:  -60%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Contractual backlog growth                 -12.0      -11.7   BASE floor (vs -0 now)
+  Revenue growth                             -11.0      -14.2   BASE floor (vs +3 now)
+  Commercial deliveries growth               -28.0      -33.2   BASE floor (vs +5 now)
+  Diluted EPS growth                         -33.0      +13.0   BASE floor (vs -46 now)
+  Operating margin change                   -760.0     -256.1   BASE floor (vs -504 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.85 × (1+13.1%)² = $6.21
+  At 18x P/E (conservative):  $112/share
+  + Cumul. dividends (2yr):  +$3.46/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $112  (▲69 from $43)
+  Conservative total return:  +168% over 2yr  = +84%/yr
+
+  At 8.9x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2011E EPS of $2.20,
+  i.e. -32.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $29.05  –  $88.29  (at 24th pct of range)
+  Annual dividend:      $1.68/share  (yield 3.9%)
+  Realized vol (1yr):   54% annualized
+  Beta vs broad market: 0.94
+  1-sigma range (1yr):  $20  –  $66  ($43 ± 54%)
+  2-sigma range (1yr):  $-3  –  $89
+  ────────────────────────────────────────────────────────────
+  Bear $25 requires:  ~0.8σ price move  (within normal vol range)
+  An aerospace and defense maker with a 0.9 beta: the stock is +46% off its March
+  low while contractual backlog growth went from +9.1% (Q4 2008) to -0.3% (Q1 2009).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.17  11.7x  $     25    17.6%     68.8%   -51.2pp  EPS -33.1%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct
+  BASE        6.43  18.3x  $    118    61.5%     23.3%   +38.2pp  EPS +15.1%/yr (FY09 guide + margin + buyback); P/E at its 10-yr median
+  BULL        6.43  21.5x  $    138    17.6%      6.7%   +10.9pp  EPS +15.1%/yr (FY99-FY08 CAGR); P/E holds its 75th pct
+  XBULL      10.67  24.6x  $    262     3.3%      1.3%    +2.1pp  EPS +48.4%/yr (best 2-yr run FY99-FY08); P/E at its 90th pct
+
+  Proxy EV (2yr): $110  /  Market EV: $57  /  Current: $43
+  Conservative EV (2yr, ④): $112 + $3.46 divs = $115 total value
+  Downside (→ Bear $25): 41.9%   Upside (→ Bull $138): 220.9%   Ratio B 0.19x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $43 the market needs $57 in two years —
+  at or below the BASE case. That is a market composite of 1.30 against a model
+  read of 2.55: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.19x     -32%    +1.25  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.07x     -32%    +1.55  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.28x     -32%    +1.15  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.17x     -32%    +1.28  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.20x     -32%    +1.24  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.19x     -32%    +1.55  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.19x     -45%    +1.25  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.19x     -32%    +1.45  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2009 print (late July) — the next read on contractual backlog (-0.3% now) and the outlook
+  (2) Operating margin — -503.9bp in Q1 2009: program execution and development spending, what must hold if volume does not
+  (3) FY09 EPS guide $4.70-5.00 (Q1 2009 release): the company's own read of the year, pension and development expense included
+  (4) FY09 revenue guide $68-69B (Q1 2009 release): deliveries and program volume in one number
+  (5) Capital return at 9x — 'The company spent $50 million to acquire 1.2 million of its shares in the quarter': management's own read of the multiple
+  ◉ BUY  |  EPP floor $63  |  ADD below ~$100  |  TRIM above $138
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,158 @@
+
+════════════════════════════════════════════════════════════════════════
+  SU  ·  Schneider Electric SE  ·  €65.26  ·  RETROSPECTIVE as of 2017-03-10
+  Signal: ✕ AVOID   Ratio B: 31.76x   Adj gap: -1.27  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2017-03-10; latest print Q4 2016 (Feb 16, annual results)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, EUR bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Region                       FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Western Europe            €     6.6  €   6.6  €   7.2      +0.0      +0.6
+    +0.0% revenues in FY16
+  Asia-Pacific              €     6.6  €   6.6  €   7.1      +0.0      +0.5
+    -1.0% revenues in FY16
+  North America             €     6.8  €   6.8  €   7.3      +0.0      +0.5
+    -1.0% revenues in FY16
+  Rest of the world         €     4.3  €   4.3  €   4.6      +0.0      +0.3
+    -3.0% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    24.3  €  24.3  €  26.2      +0.0      +1.9
+  FY2017E = FY16 €24.69B × (1 − 1.7%: Q4 2016 organic sales growth, applied to the year); split pro rata to FY16 sales by region, organic growth (comparable structure and exchange rates)
+  Q4 2016 (Feb 16, annual results): sales €6.78B -5.8%, organic -1.7%;
+  FY 2016 results: EBITA margin 12.57% (+205.6bp), basic EPS €3.77 vs €3.73 (+1.1%), operating cash flow €2,942M vs €2,715M (+8.4%)
+  Sales in Q4 2016: organic sales -1.7% in the quarter as stated (comparable structure and exchange rates); -5.8% as reported
+  FY17 objective (annual results release 2016): 'Organic revenue growth between +1% and +3% for the Group outside Infrastructure. […] +20bps to +50bps organic improvement on adjusted EBITA margin.'; the EBITA margin of 14.44% against 14.09% (FY16 adjusted EBITA (before restructuring costs and other operating items) €3,480M / sales €24,693M, on an organic basis) is the guided margin step
+  2016 net income (€1,750M) is after €313M of restructuring costs and a €119M write-down of deferred tax assets; the EPS used here, €3.77, is the company's adjusted figure without them (€3.09 diluted as reported)
+  Invensys is consolidated from January 2014: with Electroshield-Samara it adds most of the €546M (+10.4%) that acquisitions bring to Q1 2014; organic growth leaves it out
+  The losses on the sales of Juno Lighting and of Telvent's transportation and services businesses (€324M) are in the 2015 results; the company's adjusted EPS leaves them out
+  The talks with AVEVA on combining industrial software businesses ended on 15 December 2015 without an agreement
+  €853M of shares were bought back in 2016, about €1.5bn over 2015 and 2016 together
+
+  FY2017E EPS check:  €24.3B × 7.1% net margin ÷ 0.567B diluted shares  =  €3.04  (FY2017E: no EPS objective, FY16's €3.77 stands)
+  FY2019E BEAR check: €24.3B × 7.1% ÷ 0.590B  =  €2.92  (scenario €0.84)
+  FY2019E BULL check: €26.2B × 7.5% ÷ 0.590B  =  €3.33  (scenario €3.87)
+  Every 1pp of operating margin ≈ €0.31 EPS ≈ €5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth (quarter)             -25.0%   ≥-8.0%   ≥10.0%   ≥18.0%     -5.8%  ◦ BASE  ██░░
+  Guided year EBITA margin step     -480.0bp  ≥-200.0bp  ≥80.0bp  ≥140.0bp   +35.0bp  ◦ BASE  ██░░
+  Organic sales growth (quarter)     -18.0%   ≥-5.0%    ≥7.0%   ≥11.0%     -1.7%  ◦ BASE  ██░░
+  EPS growth (basic)                -112.0%  ≥-46.0%   ≥19.0%   ≥32.0%     +1.1%  ◦ BASE  ██░░
+  Operating cash flow growth         -17.0%   ≥-3.0%   ≥11.0%   ≥34.0%     +8.4%  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.10 / 4.00  (back-solved from €65 + 15% hurdle)
+  SCA adjustment:    -0.07  ·  EPP-distance adj -0.10  →  Adj composite 1.83  →  Gap -1.27  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 sales -7.3%, EBITA +10.8%, EPS +1.1%; North America 28% of sales; FY 2016 EBITA margin 12.57% (+205.6bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.3x FY17E vs a 15.5x 10-yr median (73rd percentile of its own range)  (-0.38 × 25%  =  -0.095)
+    -  Growth vs own history: no FY17 sales objective as a range or figure, Q4 2016 organic sales growth -1.7% vs a 6.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY16 year-end net debt €4.82B, FY16 operating cash flow €2.94B, free cash flow €2.21B, dividend €2.04 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth (quarter)               -5.8%    -25.0%  -19.2%  Construction and industrial orders fall
+  Guided year EBITA margin step      +35.0bp  -480.0bp  -515.0bp  Volumes fall faster than costs
+  Organic sales growth (quarter)       -1.7%    -18.0%  -16.3%  Distributors destock, projects slip
+  EPS growth (basic)                   +1.1%   -112.0%  -113.1%  Lower margin, interest and write-downs
+  Operating cash flow growth           +8.4%    -17.0%  -25.4%  Lower cash earnings against the debt
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€25  (model)  /  €10 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: reported sales growth went from -8.0% (Q3 2016) to -5.8% (Q4 2016);
+  the bear case needs sales to weaken faster than costs can follow (EBITA
+  margin 12.57% in FY 2016, +205.6bp). Construction, factories and distributors' stocks drive the decline;
+  the bear needs emerging countries and services to stop covering it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €3.77  (FY2017E: no EPS objective, FY16's €3.77 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2007 12.8x, 2008 5.8x, 2009 12.6x, 2010 11.0x, 2011 10.6x, 2012 10.8x, 2013 15.5x, 2014 15.6x, 2015 13.1x, 2016 12.2x, 2017 16.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €45/share
+  Current €65 vs Updated EPP €45:  +44%  ⚠ far above floor — large drawdown room
+  Bear €10 vs Updated EPP €45:  -78%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth (quarter)                      -8.0       -2.2   BASE floor (vs -6 now)
+  Guided year EBITA margin step             -200.0     -235.0   BASE floor (vs +35 now)
+  Organic sales growth (quarter)              -5.0       -3.3   BASE floor (vs -2 now)
+  EPS growth (basic)                         -46.0      -47.1   BASE floor (vs +1 now)
+  Operating cash flow growth                  -3.0      -11.4   BASE floor (vs +8 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €3.77 × (1+0.0%)² = €3.77
+  At 15x P/E (conservative):  €57/share
+  + Cumul. dividends (2yr):  +€4.20/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €57  (▼9 from €65)
+  Conservative total return:  -7% over 2yr  = -3%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (17.3x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2019E EPS of €4.07,
+  i.e. 3.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €49.50  –  €69.53  (at 79th pct of range)
+  Annual dividend:      €2.04/share  (yield 3.1%)
+  Realized vol (1yr):   25% annualized
+  Beta vs broad market: 1.44
+  1-sigma range (1yr):  €49  –  €81  (€65 ± 25%)
+  2-sigma range (1yr):  €33  –  €98
+  ────────────────────────────────────────────────────────────
+  Bear €10 requires:  ~3.4σ price move  (unusual — requires fundamental break)
+  An electrical-equipment group with a 1.4 beta: the stock is +31% off its June
+  low while reported sales growth went from -8.0% (Q3 2016) to -5.8% (Q4 2016).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.84  11.4x  €     10    17.6%      4.2%   +13.5pp  EPS -52.7%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        3.67  15.5x  €     57    61.5%     14.5%   +47.0pp  EPS -1.3%/yr (Q4 organic sales + margin + buyback); P/E at its 10-yr median
+  BULL        3.87  17.4x  €     67    17.6%     50.6%   -33.0pp  EPS +1.3%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.65  18.7x  €    143     3.3%     30.7%   -27.4pp  EPS +42.5%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €53  /  Market EV: €87  /  Current: €65
+  Conservative EV (2yr, ④): €57 + €4.20 divs = €61 total value
+  Downside (→ Bear €10): 84.7%   Upside (→ Bull €67): 2.7%   Ratio B 31.76x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €65 the market needs €86 in two years —
+  above the BULL case. That is a market composite of 3.10 against a model
+  read of 1.83: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      31.76x     +44%    -1.27  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     8.05x     +44%    -1.02  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +44%    -1.40  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         14.78x     +44%    -1.22  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +44%    -1.31  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            31.76x     +44%    -0.97  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                31.76x     +15%    -1.17  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   31.76x     +44%    -1.12  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2017 print (first-quarter revenue, 20 April) — the next read on sales (-5.8% reported now) and the objectives
+  (2) EBITA margin — +205.6bp in FY 2016: selling prices and productivity against volumes, mix and materials
+  (3) The FY17 objective: Organic revenue growth between +1% and +3% for the Group outside Infrastructure. […] +20bps to +50bps organic improvement on adjusted EBITA margin. (annual results release 2016)
+  (4) EPS — €3.77 in FY 2016 (+1.1%): what margin, interest, tax and new shares leave
+  (5) Capital return at 17x — dividend €2.04 a year: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €45  |  ADD below ~€48  |  TRIM above €67
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  BA  ·  The Boeing Company  ·  $357.88  ·  RETROSPECTIVE as of 2018-06-15
+  Signal: ✕ AVOID   Ratio B: 3.17x   Adj gap: -0.59  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2018-06-15; latest print Q1 2018 (Apr 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenues, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Business segment             FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial Airplanes      $    59.3  $  59.3  $  65.3      +0.0      +6.0
+    -2.2% revenues in FY17
+  Defense, Space & Securit  $    22.0  $  22.0  $  24.2      +0.0      +2.2
+    -6.7% revenues in FY17
+  Global Services           $    15.3  $  15.3  $  16.8      +0.0      +1.5
+    +5.1% revenues in FY17
+  Boeing Capital            $     0.3  $   0.3  $   0.4      +0.0      +0.1
+    +3.0% revenues in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    96.9  $  96.9  $ 106.7      +0.0      +9.8
+  FY2018E = FY17 $93.39B × (1 + 3.9%: FY18 revenue guide midpoint); split pro rata to FY17 revenues by segment (FY2017 10-K; unallocated items and eliminations left out)
+  Q1 2018 (Apr 25): revenues $23.38B +6.5%; contractual backlog +0.1%; commercial deliveries +8.9%;
+  operating margin 12.30% (+225.1bp); diluted EPS $4.15 vs $2.54 (+63.4%), diluted EPS (GAAP)
+  Contractual backlog $461.7B at the quarter's end against $461.5B at March 31, 2017 (Q1 2017 release) (+0.1%); 184 commercial airplanes delivered against 169 a year earlier (+8.9%); earnings from operations $2,875M against $2,206M; the release on its guide: 'Operating cash flow, EPS and Commercial Airplanes margin guidance increased on performance'
+  FY18 guide (Q1 2018 release): revenues $96-98B; EPS (GAAP) $16.40-16.60; operating cash flow $15.0-15.5 billion and 810-815 commercial deliveries (display only); the revenue guide is read on FY17's $94.005B, as the Q4 2017 release restates it for the new revenue standard, on which it guides; 8-K of May 1, 2018, no figure of the guide changed: 'it has entered a definitive agreement to acquire KLX Inc'; 'No change to Boeing’s 2018 guidance or capital deployment strategy'
+
+  FY2018E EPS check:  $96.9B × 10.8% pre-tax × (1−18.4%) ÷ 0.597B  =  $14.24  (FY2018E EPS, guide midpoint (Q1 2018 release))
+  FY2020E BEAR check: $96.9B × 10.8% ÷ 0.574B  =  $14.83  (scenario $16.50)
+  FY2020E BULL check: $106.7B × 11.2% ÷ 0.574B  =  $16.93  (scenario $22.04)
+  Every 1pp of pre-tax margin ≈ $1.32 EPS ≈ $22/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Contractual backlog growth         -24.0%  ≥-12.0%    ≥0.0%   ≥53.0%     +0.1%  ▲ BULL  ███░
+  Revenue growth                     -27.0%  ≥-11.0%    ≥4.0%   ≥29.0%     +6.5%  ▲ BULL  ███░
+  Commercial deliveries growth       -60.0%  ≥-28.0%    ≥5.0%   ≥49.0%     +8.9%  ▲ BULL  ███░
+  Diluted EPS growth                 -78.0%  ≥-33.0%   ≥12.0%  ≥117.0%    +63.4%  ▲ BULL  ███░
+  Operating margin change           -1570.0bp  ≥-760.0bp  ≥60.0bp  ≥330.0bp  +225.1bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   3.29 / 4.00  (back-solved from $358 + 15% hurdle)
+  SCA adjustment:    -0.05  ·  EPP-distance adj -0.10  →  Adj composite 2.70  →  Gap -0.59  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 revenues -1.2%, contractual backlog +2.6%, commercial deliveries +2.0%; Q1 operating margin 12.30% (+225.1bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.7x FY18E vs a 16.6x 10-yr ex-FY09 median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY18 revenue guide +2.1-4.2% vs a 5.9% 9-yr median  (-0.27 × 20%  =  -0.054)
+    +  FY17 year-end cash, cash equivalents and short-term and other investments $9.992B, FY17 operating cash flow $13.344B, dividend $6.84 a year, common shares repurchased $9,236M in 2017 (FY2017 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Contractual backlog growth           +0.1%    -24.0%  -24.1%  Orders stop replacing deliveries
+  Revenue growth                       +6.5%    -27.0%  -33.5%  Deliveries and program volume fall
+  Commercial deliveries growth         +8.9%    -60.0%  -68.9%  Airlines defer or lines stop
+  Diluted EPS growth                  +63.4%    -78.0%  -141.4%  Program charges and R&D take profit
+  Operating margin change           +225.1bp  -1570.0bp  -1795.1bp  Program margins slip
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers aircraft or defense
+
+  Bear composite:  1.00  →  Bear scenario price: ~$253  (model)  /  $221 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: contractual backlog growth went from +2.6% (Q4 2017) to +0.1% (Q1 2018);
+  the bear case needs orders to stop replacing deliveries (+8.9% now) while
+  program margins slip. The 10-K says airline customers
+  may seek to postpone or cancel orders, and ties demand to traffic growth.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $16.50  (FY2018E EPS, guide midpoint (Q1 2018 release))
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2008 10.2x, 2010 12.6x, 2011 11.9x, 2012 13.2x, 2013 12.4x, 2014 16.0x, 2015 16.9x, 2016 14.2x, 2017 11.7x, 2018 18.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $198/share
+  Current $358 vs Updated EPP $198:  +81%  ⚠ far above floor — large drawdown room
+  Bear $221 vs Updated EPP $198:  +12%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Contractual backlog growth                 -12.0      -12.1   BASE floor (vs +0 now)
+  Revenue growth                             -11.0      -17.5   BASE floor (vs +6 now)
+  Commercial deliveries growth               -28.0      -36.9   BASE floor (vs +9 now)
+  Diluted EPS growth                         -33.0      -96.4   BASE floor (vs +63 now)
+  Operating margin change                   -760.0     -985.1   BASE floor (vs +225 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $16.50 × (1+3.1%)² = $17.55
+  At 16x P/E (conservative):  $281/share
+  + Cumul. dividends (2yr):  +$14.09/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $281  (▼77 from $358)
+  Conservative total return:  -18% over 2yr  = -9%/yr
+
+  3.1% EPS growth is what is left once the premium multiple (21.7x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2020E EPS of $21.49,
+  i.e. 14.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $195.81  –  $374.48  (at 91th pct of range)
+  Annual dividend:      $6.84/share  (yield 1.9%)
+  Realized vol (1yr):   26% annualized
+  Beta vs broad market: 1.25
+  1-sigma range (1yr):  $264  –  $451  ($358 ± 26%)
+  2-sigma range (1yr):  $171  –  $545
+  ────────────────────────────────────────────────────────────
+  Bear $221 requires:  ~1.5σ price move  (within normal vol range)
+  An aerospace and defense maker with a 1.2 beta: the stock is +82% off its June
+  low while contractual backlog growth went from +2.6% (Q4 2017) to +0.1% (Q1 2018).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       16.50  13.4x  $    221     5.0%      3.3%    +1.8pp  Flat EPS (worst year FY08-FY17 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE       18.24  16.6x  $    303    17.6%     11.4%    +6.1pp  EPS +5.1%/yr (FY18 guide + margin + buyback); P/E at its 10-yr ex-FY09 median
+  BULL       22.04  18.2x  $    401    61.3%     39.8%   +21.4pp  EPS +15.6%/yr (FY08-FY17 ex-FY09 CAGR); P/E holds its 75th pct
+  XBULL      29.78  20.1x  $    599    16.1%     45.5%   -29.4pp  EPS +34.4%/yr (best 2-yr run FY08-FY17 ex-FY09); P/E at its 90th pct
+
+  Proxy EV (2yr): $407  /  Market EV: $474  /  Current: $358
+  Conservative EV (2yr, ④): $281 + $14.09 divs = $295 total value
+  Downside (→ Bear $221): 38.2%   Upside (→ Bull $401): 12.0%   Ratio B 3.17x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $358 the market needs $473 in two years —
+  above the BULL case. That is a market composite of 3.29 against a model
+  read of 2.70: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.17x     +81%    -0.59  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.41x     +81%    -0.29  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    18.21x     +81%    -0.85  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.36x     +81%    -0.51  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.59x     +81%    -0.66  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.17x     +81%    -0.29  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.17x     +45%    -0.59  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.17x     +81%    -0.36  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2018 print (late July) — the next read on contractual backlog (+0.1% now) and the outlook
+  (2) Operating margin — +225.1bp in Q1 2018: program execution and development spending, what must hold if volume does not
+  (3) FY18 EPS guide $16.40-16.60 (Q1 2018 release): the company's own read of the year, pension and development expense included
+  (4) FY18 revenue guide $96-98B (Q1 2018 release): deliveries and program volume in one number
+  (5) Capital return at 22x — 'During the quarter, the company repurchased 8.9 million shares for $3.0 billion, leaving $15.0 billion remaining under the current repurchase authorization': management's own read of the multiple
+  ✕ AVOID  |  EPP floor $198  |  ADD below ~$258  |  TRIM above $401
+════════════════════════════════════════════════════════════════════════
+

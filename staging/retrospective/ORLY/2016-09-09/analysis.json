@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ORLY",
+ "company": "O'Reilly Automotive, Inc.",
+ "as_of": "2016-09-09",
+ "price_date": "2016-09-09",
+ "price": 278.21,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); auto-parts retail signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "O'Reilly: 'Both the do-it-yourself (\"DIY\") and professional service provider portions of our business are highly competitive, particularly in the more densely populated areas that we serve.'; 'Although demand for many of our products is primarily non-discretionary in nature and tend to be purchased by consumers out of necessity, rather than on an impulse basis, our sales are impacted by constraints on the economic health of our customers.' (the FY2015 10-K's own words): an auto parts chain that sells to vehicle owners and to repair shops; ECOMMERCE (e-commerce displacing physical retail) is live but not on the watch list: the FY2015 10-K names no online rival, neither in its list of competitors nor in a risk factor, and speaks of e-commerce as its own web shop, which takes orders 'for either home delivery or in-store pickup'; STREAMING is scoped to television, out of scope; ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining, out of scope",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "O'Reilly: 'Both the do-it-yourself (\"DIY\") and professional service provider portions of our business are highly competitive, particularly in the more densely populated areas that we serve.'; 'Although demand for many of our products is primarily non-discretionary in nature and tend to be purchased by consumers out of necessity, rather than on an impulse basis, our sales are impacted by constraints on the economic health of our customers.' (the FY2015 10-K's own words): an auto parts chain that sells to vehicle owners and to repair shops; ECOMMERCE (e-commerce displacing physical retail) is live but not on the watch list: the FY2015 10-K names no online rival, neither in its list of competitors nor in a risk factor, and speaks of e-commerce as its own web shop, which takes orders 'for either home delivery or in-store pickup'; STREAMING is scoped to television, out of scope; ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining, out of scope. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.57x; +66% to EPP floor; model-vs-market gap -1.34; conservative 2yr -14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.57,
+  "ratio_b_fmt": "2.57x",
+  "epp": 168.0,
+  "epp_gap_pct": 65.6,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.0,
+  "sca": -0.076,
+  "adj_composite": 1.824,
+  "market_composite": 3.16,
+  "adj_gap": -1.34,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -13.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 10.13,
+    "pe": 15.1,
+    "price": 153,
+    "desc": "EPS -1.8%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 13.08,
+    "pe": 19.1,
+    "price": 250,
+    "desc": "EPS +11.6%/yr (FY16 sales guide, guided margin step and the share count); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 15.59,
+    "pe": 21.0,
+    "price": 327,
+    "desc": "EPS +21.8%/yr (FY06-FY15 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 19.53,
+    "pe": 25.2,
+    "price": 492,
+    "desc": "EPS +36.4%/yr (best 2-yr run FY06-FY15); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.57,
+   "epp_gap_pct": 65.6,
+   "adj_gap": -1.34,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.95,
+   "epp_gap_pct": 65.6,
+   "adj_gap": -0.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -13.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 6.83,
+   "epp_gap_pct": 65.6,
+   "adj_gap": -1.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.04,
+   "epp_gap_pct": 65.6,
+   "adj_gap": -1.26,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.27,
+   "epp_gap_pct": 65.6,
+   "adj_gap": -1.41,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.57,
+   "epp_gap_pct": 65.6,
+   "adj_gap": -1.04,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.57,
+   "epp_gap_pct": 39.5,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.57,
+   "epp_gap_pct": 65.6,
+   "adj_gap": -1.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ORLY (retrospective, 2016-09-09) ✕ AVOID — Ratio B 2.57x (45.0% downside to Bear $153 / +17.5% upside to Bull $327) | Adj composite 1.82 vs market 3.16: gap -1.34 [OVERVALUED] | +66% above the EPP floor $168 (16x FY16E $10.50) | Conservative 2-yr case: -13.8% total (-6.9%/yr) | At 26.5x FY16E the 15% hurdle price $368 sits above the BULL case; comparable store sales +4.3% in Q2 FY16, forward revenue +5.4-7.9% (FY16 sales guide); no live disruption theme is on the watch list.",
+ "sources": [
+  {
+   "id": "OR66",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-26 13:14 ET, during the session",
+   "title": "O'Reilly Automotive, Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817316000276/0000898173-16-000276.txt",
+   "supports": "history vintage FY2015 (2006-2015); the 'why'"
+  },
+  {
+   "id": "OR21",
+   "published": "2009-02-20",
+   "filed": "accepted 2009-02-20 10:37 ET, during the session",
+   "title": "O'Reilly Automotive, Inc. Q4 FY08 results (8-K item 2.02)",
+   "url": "https://www.sec.gov/Archives/edgar/data/898173/000119312509033757/0001193125-09-033757.txt",
+   "supports": "Q4 FY08: sales, gross profit, operating income, comparable store sales, inventory, diluted EPS, the full year, the earnings guide"
+  },
+  {
+   "id": "OR33",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-02-26 16:37 ET, after the close: counts from 2010-03-01",
+   "title": "O'Reilly Automotive, Inc. FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/898173/000119312510043016/0001193125-10-043016.txt",
+   "supports": "history vintage FY2009 (2000-2009); the 'why'"
+  },
+  {
+   "id": "OR34",
+   "published": "2011-03-01",
+   "filed": "accepted 2011-02-28 16:31 ET, after the close: counts from 2011-03-01",
+   "title": "O'Reilly Automotive, Inc. FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/898173/000119312511049998/0001193125-11-049998.txt",
+   "supports": "history vintage FY2010 (2001-2010); the 'why'"
+  },
+  {
+   "id": "OR35",
+   "published": "2012-02-29",
+   "filed": "accepted 2012-02-28 16:33 ET, after the close: counts from 2012-02-29",
+   "title": "O'Reilly Automotive, Inc. FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/898173/000119312512085384/0001193125-12-085384.txt",
+   "supports": "history vintage FY2011 (2002-2011); the 'why'"
+  },
+  {
+   "id": "OR76",
+   "published": "2016-02-11",
+   "filed": "accepted 2016-02-10 16:33 ET, after the close: counts from 2016-02-11",
+   "title": "O'Reilly Automotive, Inc. Q4 FY15 results (8-K item 2.02)",
+   "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817316000251/0000898173-16-000251.txt",
+   "supports": "Q4 FY15: sales, gross profit, operating income, comparable store sales, inventory, diluted EPS, the full year, the guide for sales, margins and earnings"
+  },
+  {
+   "id": "OR77",
+   "published": "2016-04-28",
+   "filed": "accepted 2016-04-27 16:33 ET, after the close: counts from 2016-04-28",
+   "title": "O'Reilly Automotive, Inc. Q1 FY16 results (8-K item 2.02)",
+   "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817316000296/0000898173-16-000296.txt",
+   "supports": "Q1 FY16: sales, gross profit, operating income, comparable store sales, inventory, diluted EPS, the guide for sales, margins and earnings"
+  },
+  {
+   "id": "OR78",
+   "published": "2016-07-28",
+   "filed": "accepted 2016-07-27 16:33 ET, after the close: counts from 2016-07-28",
+   "title": "O'Reilly Automotive, Inc. Q2 FY16 results (8-K item 2.02)",
+   "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817316000355/0000898173-16-000355.txt",
+   "supports": "Q2 FY16: sales, gross profit, operating income, comparable store sales, inventory, diluted EPS, the guide for sales, margins and earnings"
+  },
+  {
+   "id": "OR0",
+   "published": "2016-09-09",
+   "title": "Yahoo Finance daily prices, ORLY and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ORLY/history",
+   "supports": "close $278.21 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

@@ -1,0 +1,156 @@
+
+════════════════════════════════════════════════════════════════════════
+  ETN  ·  Eaton Corporation plc  ·  $78.97  ·  RETROSPECTIVE as of 2017-07-21
+  Signal: ✕ AVOID   Ratio B: 14.31x   Adj gap: -0.74  [OVERVALUED]
+  Point-in-time: 7 sources, latest published 2017-07-21; latest print Q1 FY17 (2017-05-02)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E net sales, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electrical Products       $     6.9  $   6.9  $   7.5      +0.0      +0.6
+    -0.3% sales in FY16
+  Electrical Systems and S  $     5.6  $   5.6  $   6.1      +0.0      +0.5
+    -4.5% sales in FY16
+  Hydraulics                $     2.2  $   2.2  $   2.4      +0.0      +0.2
+    -9.6% sales in FY16
+  Aerospace                 $     1.7  $   1.7  $   1.9      +0.0      +0.2
+    -3.0% sales in FY16
+  Vehicle                   $     3.1  $   3.1  $   3.4      +0.0      +0.3
+    -14.4% sales in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    19.5  $  19.5  $  21.3      +0.0      +1.8
+  FY2017E = FY16 $19.75B × (1 − 1.5%: FY17 organic outlook 0% (Q4 FY16 release) and currency -1.5% (Q4 FY16 release)); split pro rata to FY16 segment net sales, $M (ET68)
+  Q1 FY17 (2017-05-02): net sales $4.85B +0.7%, organic +2.0%;
+  operating margin 10.52% (+52.6bp); pre-tax margin 9.57% (+38.7bp); EPS $0.96 vs $0.88 (+9.1%), continuing operations
+  Segment sales: Electrical Products +1.9%, Electrical Systems and Services -0.7%, Hydraulics +6.5%, Aerospace -3.8%, Vehicle -0.9%; acquisition integration charges $1M after tax vs $0M
+  FY17 guide: net income per share $4.45-4.75 (Q1 FY17 release); organic sales 0% (Q4 FY16 release), used for BASE; currency -1.5% of net sales (Q4 FY16 release, $300M on $19,747M), the segment bridge only
+  The agreed joint venture with Cummins, Inc. (ET70, 2017-05-02, display only): 'On April 10, 2017, Eaton announced an agreement with Cummins, Inc. to form a joint venture for automated transmissions for heavy-duty and medium-duty commercial vehicles'
+
+  FY2017E EPS check:  $19.5B × 10.8% pre-tax × (1−9.5%) ÷ 0.451B  =  $4.21  (FY2017E: the Q1 FY17 release's $4.45-4.75 (net income per share), midpoint $4.60)
+  FY2019E BEAR check: $19.5B × 10.8% ÷ 0.493B  =  $3.86  (scenario $0.57)
+  FY2019E BULL check: $21.3B × 11.2% ÷ 0.493B  =  $4.37  (scenario $4.89)
+  Every 1pp of pre-tax margin ≈ $0.39 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic sales growth               -24.0%  ≥-10.0%    ≥5.0%   ≥12.0%     +2.0%  ◦ BASE  ██░░
+  EPS growth                        -137.0%  ≥-54.0%   ≥30.0%   ≥73.0%     +9.1%  ◦ BASE  ██░░
+  Net sales growth                   -35.0%  ≥-12.0%   ≥10.0%   ≥26.0%     +0.7%  ◦ BASE  ██░░
+  Operating margin change           -580.0bp  ≥-300.0bp  ≥-30.0bp  ≥240.0bp   +52.6bp  ▲ BULL  ███░
+  Pre-tax margin change             -1130.0bp  ≥-520.0bp  ≥90.0bp  ≥370.0bp   +38.7bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   2.76 / 4.00  (back-solved from $79 + 15% hurdle)
+  SCA adjustment:    -0.03  ·  EPP-distance adj -0.10  →  Adj composite 2.02  →  Gap -0.74  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 net sales -5.3%, Electrical Products -0.3%, Electrical Systems and Services -4.5%, Hydraulics -9.6%, Aerospace -3.0%, Vehicle -14.4%; Q1 FY17 organic sales +2%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.2x FY17E vs a 14.9x 10-yr median (76th percentile of its own range)  (-0.43 × 25%  =  -0.107)
+    -  Growth vs own history: FY17 organic growth outlook +0% vs a 2.3% 9-yr median  (-0.23 × 20%  =  -0.046)
+    +  Net debt $7.69B at March 31, 2017 (borrowings less cash and short-term investments), dividend $2.40 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic sales growth                 +2.0%    -24.0%  -26.0%  End markets fall together worldwide
+  EPS growth                           +9.1%   -137.0%  -146.1%  Lost volume outruns the cost actions
+  Net sales growth                     +0.7%    -35.0%  -35.7%  Volume and a stronger dollar both cut
+  Operating margin change            +52.6bp  -580.0bp  -632.6bp  Volume and materials squeeze the margin
+  Pre-tax margin change              +38.7bp  -1130.0bp  -1168.7bp  Integration and severance costs weigh
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers an industrial
+
+  Bear composite:  1.00  →  Bear scenario price: ~$26  (model)  /  $7 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: Organic sales growth went from -3.0% (Q4 FY16) to +2.0% (Q1 FY17);
+  the bear case needs EPS growth (+9.1% now) and the pre-tax margin
+  (+38.7bp now) to give way as well. Five segments sell
+  to different end markets: the bear needs most of them to fall together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.60  (FY2017E: the Q1 FY17 release's $4.45-4.75 (net income per share), midpoint $4.60)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2007 13.3x, 2008 6.0x, 2009 13.3x, 2010 11.2x, 2011 8.7x, 2012 10.7x, 2013 14.1x, 2014 15.5x, 2015 11.8x, 2016 11.2x, 2017 14.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $51/share
+  Current $79 vs Updated EPP $51:  +56%  ⚠ far above floor — large drawdown room
+  Bear $7 vs Updated EPP $51:  -86%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic sales growth                       -10.0      -12.0   BASE floor (vs +2 now)
+  EPS growth                                 -54.0      -63.1   BASE floor (vs +9 now)
+  Net sales growth                           -12.0      -12.7   BASE floor (vs +1 now)
+  Operating margin change                   -300.0     -352.6   BASE floor (vs +53 now)
+  Pre-tax margin change                     -520.0     -558.7   BASE floor (vs +39 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.60 × (1+0.0%)² = $4.60
+  At 14x P/E (conservative):  $64/share
+  + Cumul. dividends (2yr):  +$4.94/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $64  (▼15 from $79)
+  Conservative total return:  -12% over 2yr  = -6%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (17.2x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2019E EPS of $5.29,
+  i.e. 7.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $59.07  –  $81.63  (at 88th pct of range)
+  Annual dividend:      $2.40/share  (yield 3.0%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 1.42
+  1-sigma range (1yr):  $64  –  $94  ($79 ± 18%)
+  2-sigma range (1yr):  $50  –  $108
+  ────────────────────────────────────────────────────────────
+  Bear $7 requires:  ~4.9σ price move  (unusual — requires fundamental break)
+  A diversified industrial with a 1.4 beta: the stock is +32% off its November
+  low while organic sales growth went from -3.0% (Q4 FY16) to +2.0% (Q1 FY17).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.57  11.5x  $      7    15.5%      5.2%   +10.3pp  EPS -64.9%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        4.19  14.9x  $     62    54.1%     18.3%   +35.8pp  EPS -4.5%/yr (FY17 organic outlook + margin + buyback); P/E at its 10-yr median
+  BULL        4.89  17.1x  $     84    25.6%     63.9%   -38.4pp  EPS +3.1%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      15.86  19.6x  $    311     4.8%     12.5%    -7.7pp  EPS +85.7%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $71  /  Market EV: $104  /  Current: $79
+  Conservative EV (2yr, ④): $64 + $4.94 divs = $69 total value
+  Downside (→ Bear $7): 91.1%   Upside (→ Bull $84): 6.4%   Ratio B 14.31x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $79 the market needs $104 in two years —
+  above the BULL case. That is a market composite of 2.76 against a model
+  read of 2.02: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      14.31x     +56%    -0.74  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     4.17x     +56%    -0.36  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +56%    -0.89  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         10.24x     +56%    -0.69  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         35.95x     +56%    -0.78  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            14.31x     +56%    -0.44  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                14.31x     +23%    -0.64  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   14.31x     +56%    -0.57  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY17 results (the next quarterly release) — the next read on organic sales (+2.0% now) against FY17 organic growth outlook +0%
+  (2) Operating margin — +52.6bp in Q1 FY17: volume and price against materials and integration costs
+  (3) The FY17 outlook — net income per share $4.45-4.75 (Q1 FY17 release); the Q1 FY17 release: 'This is the first quarter of revenue growth since the fourth quarter of 2014, evidence that a number of our markets are starting to turn up'
+  (4) Integrating acquired businesses — charges of $1M after tax in Q1 FY17, $0M a year earlier
+  (5) Capital return at 17x — a dividend of $2.40 a year; $730M of ordinary shares repurchased in 2016: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $51  |  ADD below ~$53  |  TRIM above $84
+════════════════════════════════════════════════════════════════════════
+

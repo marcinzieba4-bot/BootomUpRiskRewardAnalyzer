@@ -929,6 +929,62 @@
     "first_seen": "2024-06-10"
    },
    {
+    "term": "Boeing Defense, Space & Security",
+    "first_seen": "2010-01-27"
+   },
+   {
+    "term": "KC-46A",
+    "first_seen": "2011-04-27"
+   },
+   {
+    "term": "737 MAX",
+    "first_seen": "2011-10-26"
+   },
+   {
+    "term": "787-10",
+    "first_seen": "2013-07-24"
+   },
+   {
+    "term": "777X",
+    "first_seen": "2014-01-29"
+   },
+   {
+    "term": "MQ-25",
+    "first_seen": "2018-10-24"
+   },
+   {
+    "term": "T-7A",
+    "first_seen": "2019-10-23"
+   },
+   {
+    "term": "CST-100 Starliner",
+    "first_seen": "2016-03-18"
+   },
+   {
+    "term": "737 MAX 10",
+    "first_seen": "2017-07-26"
+   },
+   {
+    "term": "MCAS",
+    "first_seen": "2019-04-05"
+   },
+   {
+    "term": "F-15EX",
+    "first_seen": "2020-01-31"
+   },
+   {
+    "term": "777-8 Freighter",
+    "first_seen": "2022-03-11"
+   },
+   {
+    "term": "MQ-28",
+    "first_seen": "2025-03-07"
+   },
+   {
+    "term": "Digital Aviation Solutions",
+    "first_seen": "2025-03-07"
+   },
+   {
     "term": "macOS Sequoia",
     "first_seen": "2024-06-10"
    },
@@ -1503,6 +1559,138 @@
     "first_seen": "2018-08-31",
     "approx": true,
     "note": "A coffee company Coca-Cola bought; EDGAR full-text search over CIK 21344 (The Coca-Cola Company), read 2026-12-23: the earliest filing naming it; no fact sheet of an existing series contains it"
+   },
+   {
+    "term": "Cooper Industries plc",
+    "first_seen": "2012-05-21",
+    "approx": true,
+    "note": "An electrical equipment maker Eaton agreed to buy; EDGAR full-text search over CIK 31277 (Eaton Corporation), read 2026-12-24: the earliest filing naming it; no fact sheet, builder, generator or template of an existing series contains it"
+   },
+   {
+    "term": "Eaton Corporation plc",
+    "first_seen": "2012-05-21",
+    "approx": true,
+    "note": "The holding company formed for that purchase; not before the 8-K of the agreement"
+   },
+   {
+    "term": "CopperLogic",
+    "first_seen": "2010-10-20",
+    "approx": true,
+    "note": "A business Eaton bought; EDGAR full-text search over CIK 31277 (Eaton Corporation), read 2026-12-24: the earliest filing naming it; no fact sheet, builder, generator or template of an existing series contains it"
+   },
+   {
+    "term": "Tripp Lite",
+    "first_seen": "2021-01-29",
+    "approx": true,
+    "note": "A power products maker Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it; no fact sheet, builder, generator or template of an existing series contains it"
+   },
+   {
+    "term": "Cobham Mission Systems",
+    "first_seen": "2021-02-01",
+    "approx": true,
+    "note": "An aerospace business Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it; no fact sheet, builder, generator or template of an existing series contains it"
+   },
+   {
+    "term": "Fibrebond",
+    "first_seen": "2025-05-02",
+    "approx": true,
+    "note": "A maker of power enclosures Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it; no fact sheet, builder, generator or template of an existing series contains it"
+   },
+   {
+    "term": "Eaton Cummins",
+    "first_seen": "2017-05-02",
+    "approx": true,
+    "note": "The joint venture for automated transmissions that Eaton and Cummins formed; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Ephesus Lighting",
+    "first_seen": "2015-10-30",
+    "approx": true,
+    "note": "A maker of stadium lighting Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Ulusoy Elektrik",
+    "first_seen": "2019-02-27",
+    "approx": true,
+    "note": "An electrical equipment maker Eaton agreed to buy; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Innovative Switchgear",
+    "first_seen": "2019-07-30",
+    "approx": true,
+    "note": "A switchgear maker Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Green Motion SA",
+    "first_seen": "2021-05-04",
+    "approx": true,
+    "note": "A maker of electric vehicle chargers Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Jiangsu YiNeng Electric",
+    "first_seen": "2021-08-03",
+    "approx": true,
+    "note": "A maker of busways in which Eaton bought a stake; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Royal Power Solutions",
+    "first_seen": "2022-02-04",
+    "approx": true,
+    "note": "A maker of electrical connectors Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Exertherm",
+    "first_seen": "2024-08-01",
+    "approx": true,
+    "note": "A maker of thermal monitoring systems Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Resilient Power Systems",
+    "first_seen": "2025-08-05",
+    "approx": true,
+    "note": "A maker of solid-state transformers Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Boyd Thermal",
+    "first_seen": "2025-11-04",
+    "approx": true,
+    "note": "A liquid cooling business Eaton agreed to buy; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Jiangsu Huineng Electric",
+    "first_seen": "2022-08-02",
+    "approx": true,
+    "note": "A maker of low-voltage circuit breakers in which Eaton bought a stake; the earliest of the 8-Ks, 10-Qs and 10-Ks of CIK 1551182 (Eaton Corporation plc) of 2022-2026 naming it, read 2026-12-24"
+   },
+   {
+    "term": "Jiangsu Ryan Electrical",
+    "first_seen": "2023-05-02",
+    "approx": true,
+    "note": "A maker of transformers in which Eaton bought a stake; the earliest of the 8-Ks, 10-Qs and 10-Ks of CIK 1551182 (Eaton Corporation plc) of 2022-2026 naming it, read 2026-12-24"
+   },
+   {
+    "term": "NordicEPOD",
+    "first_seen": "2024-08-01",
+    "approx": true,
+    "note": "An assembler of power modules for data centers in which Eaton bought a stake; the earliest of the 8-Ks, 10-Qs and 10-Ks of CIK 1551182 (Eaton Corporation plc) of 2022-2026 naming it, read 2026-12-24"
+   },
+   {
+    "term": "Fibrebond Corporation",
+    "first_seen": "2025-05-02",
+    "approx": true,
+    "note": "A maker of modular power enclosures Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Ultra PCS",
+    "first_seen": "2025-08-05",
+    "approx": true,
+    "note": "An aerospace controls maker Eaton agreed to buy; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "COL Group",
+    "first_seen": "2026-11-03",
+    "approx": true,
+    "note": "An Italian maker of switchgear Eaton agreed to buy; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
    },
    {
     "term": "Coca-Cola East Japan",
@@ -2127,6 +2315,66 @@
     "note": "Versant Media, the cable-network company Comcast spun off; first in a Comcast filing in its Q2 2025 earnings 8-K (accepted 2025-07-31 07:07 ET, before the open), EDGAR full-text search"
    },
    {
+    "term": "PurePower",
+    "first_seen": "2009-02-11",
+    "note": "the Pratt & Whitney engine family; first in the FY2008 10-K, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "UTC Aerospace Systems",
+    "first_seen": "2011-09-23",
+    "note": "the segment United Technologies formed with Goodrich; first in the 8-K on the agreed purchase, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "UTC Climate",
+    "first_seen": "2011-09-29",
+    "note": "UTC Climate, Controls & Security, the segment that joined Carrier and UTC Fire & Security; first in an 8-K of September 2011, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "UTC Building & Industrial Systems",
+    "first_seen": "2013-09-26",
+    "note": "the segment that joined Otis with UTC Climate, Controls & Security; first in an 8-K of September 2013, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "Collins Aerospace",
+    "first_seen": "2017-09-05",
+    "note": "the segment formed with Rockwell Collins; first in the filings on the agreed purchase, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "Raytheon Technologies",
+    "first_seen": "2019-06-10",
+    "note": "the company's name after its merger with Raytheon Company; first in the filings on the agreed merger, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "Carrier Global Corporation",
+    "first_seen": "2020-02-28",
+    "note": "the separated Carrier business; first in an 8-K of February 2020, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "RTX Corporation",
+    "first_seen": "2023-07-17",
+    "note": "the company's name from July 2023; first in the 8-K on the change of name, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "Otis Worldwide Corporation",
+    "first_seen": "2019-07-17",
+    "note": "the separated Otis business; first in a filing of July 2019, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "Raytheon Intelligence & Space",
+    "first_seen": "2020-04-03",
+    "note": "a segment of the company formed on that day; first in the 8-K on the completed merger, EDGAR full-text search under CIK 101829"
+   },
+   {
+    "term": "Raytheon Missiles & Defense",
+    "first_seen": "2020-04-03",
+    "note": "a segment of the company formed on that day; first in the 8-K on the completed merger, EDGAR full-text search under CIK 101829"
+   },
+   {
+    "term": "powder metal matter",
+    "first_seen": "2023-09-11",
+    "note": "the inspection programme for Pratt & Whitney's geared turbofan engines; first in the 8-K of that day (accession 0000898822-23-000025), read under CIK 101829; the release of 2023-07-25 has 'powdered metal'"
+   },
+   {
     "term": "Bucyrus",
     "first_seen": "2010-01-28",
     "note": "the mining-equipment maker Caterpillar agreed to acquire on 2010-11-15 (completed 2011-07-08); first in a filing under Caterpillar's CIK in the transcript 8-K of its Q4 2009 call (accepted 2010-01-28 13:42 ET, during the session), EDGAR full-text search"
@@ -2707,6 +2955,33 @@
     "note": "the company formed by the 2016 IHS-Markit merger, merged into S&P Global on 2022-02-28; first in a filing under CIK 64040 in the FY2016 10-K (its peer group, 'IHS Markit Ltd.'), EDGAR full-text search"
    },
    {
+    "term": "Infrastructure & Cities",
+    "first_seen": "2011-03-29",
+    "note": "Siemens' fourth Sector; first in a filing under CIK 1135644 in the 6-K of that day, EDGAR full-text search"
+   },
+   {
+    "term": "OSRAM Licht",
+    "first_seen": "2012-12-07",
+    "note": "the listed name of Siemens' lighting business; first in a filing under CIK 1135644 in the 6-K of that day, EDGAR full-text search"
+   },
+   {
+    "term": "Siemens Healthineers",
+    "first_seen": "2016-05-01",
+    "approx": true,
+    "note": "the brand of Siemens' healthcare business from May 2016; in no filing under CIK 1135644 (EDGAR full-text search to 2017)"
+   },
+   {
+    "term": "Siemens Gamesa",
+    "first_seen": "2017-04-01",
+    "approx": true,
+    "note": "Siemens' wind power business after the merger with Gamesa in April 2017; in no filing under CIK 1135644 (EDGAR full-text search to 2017)"
+   },
+   {
+    "term": "Siemens 2014",
+    "first_seen": "2012-11-08",
+    "note": "Siemens' profitability programme; first in a filing under CIK 1135644 in the results release of that day (6-K), search of the filings downloaded for 2002-2014"
+   },
+   {
     "term": "OSTTRA",
     "first_seen": "2022-02-28",
     "note": "the post-trade joint venture with CME Group (formed September 2021, sold in 2025); first in a filing under CIK 64040 in the 8-K of 2022-02-28 (ex.99), EDGAR full-text search"
@@ -3280,6 +3555,72 @@
     "first_seen": "2011-10-25",
     "approx": true,
     "note": "a UPS consumer delivery service (UPS 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1090727 (from 2001); approximate"
+   },
+   {
+    "term": "EcoStruxure",
+    "first_seen": "2009-01-28",
+    "approx": true,
+    "note": "Schneider Electric's architecture for managing energy (SU 2008-2009); first named, as EcoStruXure, in the company's release of 2009-01-28 on its 2009-2011 programme, the earliest of the documents read; approximate"
+   },
+   {
+    "term": "Areva Distribution",
+    "first_seen": "2009-12-02",
+    "approx": true,
+    "note": "the distribution business of Areva T&D under the name of Schneider Electric's release of 2009-12-02 on its planned purchase (SU 2008-2009), the earliest of the documents read; approximate"
+   },
+   {
+    "term": "offer for Telvent",
+    "first_seen": "2011-06-01",
+    "approx": true,
+    "note": "Schneider Electric's offer for Telvent GIT, announced in its release of 2011-06-01 (SU 2010-2013), the earliest of the documents read; approximate"
+   },
+   {
+    "term": "offer for Invensys",
+    "first_seen": "2013-07-31",
+    "approx": true,
+    "note": "Schneider Electric's offer for Invensys plc; recommended terms in its release of 2013-07-31 (SU 2010-2013), the earliest of the documents read; talks were public some weeks before; approximate"
+   },
+   {
+    "term": "Schneider is On",
+    "first_seen": "2015-02-19",
+    "approx": true,
+    "note": "Schneider Electric's company programme for 2015-2020, launched in its release of 2015-02-19 (SU 2014-2017), the earliest of the documents read; approximate"
+   },
+   {
+    "term": "purchase of ASCO Power Technologies",
+    "first_seen": "2017-07-27",
+    "approx": true,
+    "note": "Schneider Electric's agreement to buy ASCO Power Technologies, announced in its release of 2017-07-27 (SU 2014-2017); approximate"
+   },
+   {
+    "term": "RIB Software",
+    "first_seen": "2020-02-13",
+    "approx": true,
+    "note": "a maker of construction software; Schneider Electric's planned offer for it was announced in its release of 2020-02-13 (SU 2018-2021), the earliest of the documents read; approximate"
+   },
+   {
+    "term": "purchase of OSIsoft",
+    "first_seen": "2020-08-25",
+    "approx": true,
+    "note": "AVEVA's purchase of OSIsoft, proposed on 2020-08-25 according to Schneider Electric's release of that day (SU 2018-2021); approximate"
+   },
+   {
+    "term": "Motivair",
+    "first_seen": "2024-10-17",
+    "approx": true,
+    "note": "a maker of liquid cooling for data centres; Schneider Electric's agreement to buy 75% of it was announced in its release of 2024-10-17 (SU 2022-2026), the earliest of the documents read; approximate"
+   },
+   {
+    "term": "Cognite",
+    "first_seen": "2026-06-30",
+    "approx": true,
+    "note": "a maker of industrial data software; Schneider Electric's agreement to buy it was announced in its release of 2026-06-30 (SU 2022-2026), the earliest of the documents read; approximate"
+   },
+   {
+    "term": "agreement of 5 October 2026 to buy PTC",
+    "first_seen": "2026-10-05",
+    "approx": true,
+    "note": "Schneider Electric's agreement to buy PTC, announced in its release of 2026-10-05 (SU 2022-2026)"
    },
    {
     "term": "UPS Access Point",
@@ -3877,6 +4218,54 @@
     "first_seen": "2020-02-26",
     "approx": true,
     "note": "Moderna's COVID-19 vaccine candidate (MRNA); first in the Moderna filings downloaded for \"MRNA\" (2018-11 to 2021-12): the Q4 2019 release, 8-K 0001193125-20-049112, accepted 2020-02-26 07:13 ET (before the open); other issuers' filings not searched; no model of any ticker contains it"
+   },
+   {
+    "term": "Airbus Group",
+    "first_seen": "2013-07-31",
+    "approx": true,
+    "note": "the name EADS took on 2014-01-02, announced with the half-year 2013 results; first in a title of its CNMV index on 2013-12-11 (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "Airbus Helicopters",
+    "first_seen": "2013-07-31",
+    "approx": true,
+    "note": "the new name of Eurocopter, announced with the half-year 2013 results (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "Airbus Defence and Space",
+    "first_seen": "2013-07-31",
+    "approx": true,
+    "note": "the division formed of Cassidian, Astrium and Airbus Military, announced with the half-year 2013 results; first in a title of the CNMV index on 2014-09-16 (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "Airbus SE",
+    "first_seen": "2017-03-01",
+    "approx": true,
+    "note": "the name after the general meeting of April 2017; notice of the meeting in the CNMV index on 2017-03-01 (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "Cassidian",
+    "first_seen": "2010-09-01",
+    "approx": true,
+    "note": "the name EADS Defence & Security took in September 2010 (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "A320neo",
+    "first_seen": "2010-12-01",
+    "approx": true,
+    "note": "the re-engined A320 family, launched on 2010-12-01 (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "A330neo",
+    "first_seen": "2014-07-14",
+    "approx": true,
+    "note": "the re-engined A330, launched on 2014-07-14 (title in the CNMV index of that day) (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "A220",
+    "first_seen": "2018-07-10",
+    "approx": true,
+    "note": "Airbus's name for the former Bombardier C Series; first in a document of its CNMV index in the first-half 2018 release of 2018-07-26 (AIR); other issuers' filings not searched"
    },
    {
     "term": "Moderna COVID-19 Vaccine",
@@ -4654,6 +5043,72 @@
     "note": "Intel's foundry business (INTC 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the 8-K 0001193125-21-091374; not read beyond the search result; no model of any ticker dated before it contains it"
    },
    {
+    "term": "Rheinmetall MAN Military Vehicles",
+    "first_seen": "2010-01-01",
+    "approx": true,
+    "note": "Rheinmetall's joint venture with MAN (RHM 2008-2009); absent from the Annual Report 2008 and the reports on 2009's quarters, first in the Annual Report 2009 (released 2010-03-23), so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Rheinmetall Automotive AG",
+    "first_seen": "2016-01-01",
+    "approx": true,
+    "note": "the later name of the Automotive sector's company, Kolbenschmidt Pierburg AG in 2008-2009 (RHM 2008-2009); absent from the Annual Reports 2007-2013, present in the Annual Report 2016, the day of the change not looked up, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "KSPG AG",
+    "first_seen": "2011-11-03",
+    "approx": true,
+    "note": "the later name of Kolbenschmidt Pierburg AG (RHM 2010-2013): the ad hoc release of 2011-07-28 and the report on 3Q/2011 (2011-11-03) do not hold it, the Annual Report 2011 (2012-03-21) does, the day of the change not looked up, so approx"
+   },
+   {
+    "term": "Rheinmetall 2015",
+    "first_seen": "2013-03-20",
+    "approx": true,
+    "note": "Rheinmetall's strategy programme (RHM 2010-2013): absent from the Annual Report 2012 (2013-03-20), first in the report on Q1/2013 (2013-05-08), so approx"
+   },
+   {
+    "term": "KS HUAYU AluTech",
+    "first_seen": "2014-11-07",
+    "approx": true,
+    "note": "Rheinmetall's joint venture for cylinder heads and blocks (RHM 2014-2017): absent from the report on 3Q/2014 (2014-11-06), first in the Annual Report 2014 (2015-03-19), so approx; no RHM model contains it"
+   },
+   {
+    "term": "Rheinmetall BAE Systems Land",
+    "first_seen": "2019-01-21",
+    "approx": true,
+    "note": "Rheinmetall's British joint venture with BAE Systems (RHM 2018-2021): announced on 2019-01-21, the name first in the Annual Report 2018 (2019-03-13), so approx; no RHM model contains it"
+   },
+   {
+    "term": "Materials and Trade",
+    "first_seen": "2021-02-05",
+    "approx": true,
+    "note": "a Rheinmetall division (RHM 2018-2021): absent from the report on 3Q/2020 (2020-11-06), first in the press release of 2021-02-05 ('Materials & Trade'), so approx"
+   },
+   {
+    "term": "Expal Systems",
+    "first_seen": "2022-11-13",
+    "approx": true,
+    "note": "the Spanish ammunition maker Rheinmetall bought (RHM 2022-2026): first in its ad hoc release of 2022-11-13, a Sunday, so approx"
+   },
+   {
+    "term": "Loc Performance",
+    "first_seen": "2024-08-13",
+    "approx": true,
+    "note": "the U.S. vehicle specialist Rheinmetall bought (RHM 2022-2026): first in its ad hoc release of 2024-08-13, so approx"
+   },
+   {
+    "term": "Naval Vessels Lürssen",
+    "first_seen": "2025-09-14",
+    "approx": true,
+    "note": "the shipyard group Rheinmetall bought (RHM 2022-2026): first in its ad hoc release of 2025-09-14; the company existed under the name before, so approx"
+   },
+   {
+    "term": "AEQUITA",
+    "first_seen": "2026-06-03",
+    "approx": true,
+    "note": "the buyer of Rheinmetall's civil business (RHM 2022-2026): first in its ad hoc release of 2026-06-03; the company existed before, so approx"
+   },
+   {
     "term": "GLOBALFOUNDRIES",
     "first_seen": "2009-03-05",
     "note": "AMD's manufacturing joint venture with ATIC (formed as The Foundry Company); first in an AMD filing in its 8-K of 2009-03-05 (Items 1.01, 2.01, 3.02, accepted 15:33 ET, during the session), EDGAR full-text search under CIK 2488 (later hits: the Q1 2009 release of 2009-04-21); no model of any other ticker contains the word"
@@ -5218,6 +5673,48 @@
     "note": "an Intel Xeon processor code name (INTC 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0001193125-22-045883; not read beyond the search result; no model of any ticker contains it"
    },
    {
+    "term": "O'Rewards",
+    "first_seen": "2014-02-28",
+    "approx": true,
+    "note": "O'Reilly's customer loyalty program (ORLY 2008-2009); the earliest file date among the EDGAR full-text search results for filings under CIK 898173 (from 2001): the filing 0000898173-14-000064; not read beyond the search result; other tickers' models were not searched for it"
+   },
+   {
+    "term": "VIP Parts, Tires",
+    "first_seen": "2012-12-18",
+    "approx": true,
+    "note": "a chain whose auto parts business O'Reilly bought (ORLY 2008-2009); the earliest file date among the EDGAR full-text search results for filings under CIK 898173 (from 2001): the filing 0000898173-12-000030; not read beyond the search result; other tickers' models were not searched for it"
+   },
+   {
+    "term": "Bond Auto Parts",
+    "first_seen": "2016-10-26",
+    "approx": true,
+    "note": "a chain whose assets O'Reilly bought (ORLY 2008-2009); the earliest file date among the EDGAR full-text search results for filings under CIK 898173 (from 2001): the filing 0000898173-16-000381; not read beyond the search result; other tickers' models were not searched for it"
+   },
+   {
+    "term": "Bennett Auto Supply",
+    "first_seen": "2018-11-13",
+    "approx": true,
+    "note": "a chain O'Reilly bought (ORLY 2008-2009); the earliest file date among the EDGAR full-text search results for filings under CIK 898173 (from 2001): the filing 0000898173-18-000201; not read beyond the search result; other tickers' models were not searched for it"
+   },
+   {
+    "term": "Mayasa",
+    "first_seen": "2019-08-20",
+    "approx": true,
+    "note": "a Mexican parts distributor O'Reilly bought (ORLY 2008-2009); the earliest file date among the EDGAR full-text search results for filings under CIK 898173 (from 2001): the filing 0000898173-19-000135; not read beyond the search result; other tickers' models were not searched for it"
+   },
+   {
+    "term": "Vast-Auto",
+    "first_seen": "2023-12-18",
+    "approx": true,
+    "note": "a Canadian parts distributor O'Reilly bought (ORLY 2008-2009); the earliest file date among the EDGAR full-text search results for filings under CIK 898173 (from 2001): the filing 0000898173-23-000067; not read beyond the search result; other tickers' models were not searched for it"
+   },
+   {
+    "term": "Groupe Del Vasto",
+    "first_seen": "2023-12-18",
+    "approx": true,
+    "note": "the Canadian parts distributor O'Reilly bought in January 2024 (ORLY 2022-2026); first named in O'Reilly's 8-K of that day, 0000898173-23-000067; other tickers' models were not searched for it"
+   },
+   {
     "term": "Sierra Forest",
     "first_seen": "2022-02-18",
     "approx": true,
@@ -5767,6 +6264,51 @@
     "note": "a Starbucks strategy name (SBUX 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 829224, 36 hits, sorted by filing date): the 8-K of 2022-06-06 (Items 7.01, 9.01), 8-K 0000829224-22-000032 accepted 2022-06-06 08:45 ET (before the open); no model of any ticker dated before it contains it"
    },
    {
+    "term": "Route 2015",
+    "first_seen": "2010-11-08",
+    "note": "an adidas strategy name (ADS 2008-2009); the Annual Report 2010 (adidas's own site, released 2011-03-02) dates it: '08.11. At its Investor Day, the adidas Group presents its 2015 strategic business plan: Route 2015'; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Ultra BOOST",
+    "first_seen": "2015-01-22",
+    "note": "an adidas shoe (ADS 2008-2009); adidas's release on presseportal.ch dated 2015-01-23 01:16 Swiss time (2015-01-22 in New York, where it was shown); no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Reebok India",
+    "first_seen": "2012-04-30",
+    "note": "the unit whose commercial irregularities adidas announced (ADS 2010-2013); its ad hoc release on presseportal.ch dated 2012-04-30 07:32; the coordinating session searches the other tickers' models"
+   },
+   {
+    "term": "Creating the New",
+    "first_seen": "2015-03-26",
+    "note": "adidas's strategic plan to 2020 (ADS 2014-2017); its release of 2015-03-26, AD30; the coordinating session searches the other tickers' models"
+   },
+   {
+    "term": "Runtastic",
+    "first_seen": "2015-08-05",
+    "note": "the fitness-app company adidas bought (ADS 2014-2017); its release of 2015-08-05, AD33; the coordinating session searches the other tickers' models"
+   },
+   {
+    "term": "KPS Capital Partners",
+    "first_seen": "2017-05-10",
+    "note": "the buyer of TaylorMade, Adams Golf and Ashworth (ADS 2014-2017); adidas's release of 2017-05-10, AD53; the coordinating session searches the other tickers' models"
+   },
+   {
+    "term": "Own the Game",
+    "first_seen": "2021-03-10",
+    "note": "adidas's strategy to 2025 (ADS 2018-2021); its Annual Report 2020 of 2021-03-10, AD92; the coordinating session searches the other tickers' models"
+   },
+   {
+    "term": "Authentic Brands Group",
+    "first_seen": "2021-08-12",
+    "note": "the buyer of Reebok (ADS 2018-2021); adidas's release of 2021-08-12, AD97; the coordinating session searches the other tickers' models"
+   },
+   {
+    "term": "Yeezy",
+    "first_seen": "2016-03-03",
+    "note": "the product line of adidas with Ye (ADS 2022-2026); first in its Annual Report 2015 of 2016-03-03, AD39; the coordinating session searches the other tickers' models"
+   },
+   {
     "term": "Oleato",
     "first_seen": "2023-05-03",
     "note": "a Starbucks beverage platform (SBUX 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 829224, 1 hits, sorted by filing date): the Q2 FY23 release, 8-K 0000829224-23-000035 accepted 2023-05-02 16:11 ET (after the close); no model of any ticker dated before it contains it"
@@ -6310,6 +6852,18 @@
     "first_seen": "2009-09-29",
     "approx": true,
     "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-09-056655; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Mercedes-Benz Group",
+    "first_seen": "2021-09-09",
+    "approx": true,
+    "note": "a later name of Daimler AG (MBG 2008-2009); the earliest file date in EDGAR full-text search results (from 2001; searched 2026-12-24), 0001140361-21-030728 of a Daimler finance company; the announcement can be earlier, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "car2go",
+    "first_seen": "2009-02-17",
+    "approx": true,
+    "note": "Daimler's car-sharing service (MBG 2008-2009); the earliest file date in EDGAR full-text search results (from 2001; searched 2026-12-24), 0001104659-09-009830; the announcement can be earlier, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
    },
    {
     "term": "Zortress",

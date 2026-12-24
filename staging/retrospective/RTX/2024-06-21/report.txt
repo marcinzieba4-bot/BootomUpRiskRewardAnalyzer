@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  RTX  ·  RTX Corporation  ·  $105.61  ·  RETROSPECTIVE as of 2024-06-21
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.80  [OVERVALUED]
+  Point-in-time: 23 sources, latest published 2024-06-21; latest print Q1 2024 (Apr 23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Collins Aerospace         $    29.1  $  29.1  $  35.4      +0.0      +6.3
+    +13.9% revenues in FY23
+  Pratt & Whitney           $    20.3  $  20.3  $  24.7      +0.0      +4.4
+    -10.9% revenues in FY23
+  Raytheon                  $    29.2  $  29.2  $  35.6      +0.0      +6.4
+    +4.7% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    78.6  $  78.6  $  95.7      +0.0     +17.1
+  FY2024E = FY23 $68.92B × (1 + 13.9%: FY24 revenue guide midpoint (Q1 2024 release)); split pro rata to FY23 segment sales (FY2023 10-K)
+  Q1 2024 (Apr 23): revenues $19.30B +12.1%; Carrier n/r, Pratt & Whitney +23.4%;
+  segment margin 11.41% (+74.0bp); pre-tax margin 9.59% (-96.0bp); EPS $1.28 vs $0.97
+  Activity: net sales $19,305M vs $17,214M a year earlier ('RTX reported first quarter sales of $19.3 billion, up 12 percent over the prior year'); Collins Aerospace +9.0%, Raytheon +5.8%; segment operating profit $2,257M vs $1,883M, income before income taxes $1,851M vs $1,816M; 'Backlog at the end of the first quarter was $202 billion, of which $125 billion was from commercial aerospace and $77 billion was from defense'; cash and cash equivalents $5,607M at March 31, 2024; EPS diluted $1.28 vs $0.97 as reported ('GAAP EPS of $1.28 was up 32 percent versus the prior year')
+  FY24 guide (Q4 2023 release, Q1 2024 release): adjusted EPS $5.25-5.40 (Q1 2024 release), text only; revenue $78-79B (+13.2-14.6% on FY23's $68.92B; Q1 2024 release); no margin guide in numbers; Q1 2024 release: 'Sales of $78.0 - $79.0 billion' (the company's adjusted EPS range is on the definition that also leaves out acquisition accounting adjustments, so it is text and no EPS figure; the growth is on 2023's sales as reported, after the powder-metal charge ($74.3 billion without it))
+
+  FY2024E EPS check:  $78.6B × 5.6% pre-tax × (1−11.9%) ÷ 1.337B  =  $2.88  (FY2024E: no guide used (adjusted only, without recurring amortization), FY23's $2.23 stands)
+  FY2026E BEAR check: $78.6B × 5.6% ÷ 1.472B  =  $2.62  (scenario $0.90)
+  FY2026E BULL check: $95.7B × 6.0% ÷ 1.472B  =  $3.42  (scenario $2.65)
+  Every 1pp of pre-tax margin ≈ $0.52 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Carrier revenue growth             -10.0%   ≥-1.0%    ≥7.0%   ≥18.0%       n/r  ◦ BASE  ██░░
+  Pratt & Whitney revenue growth     -13.0%   ≥-4.0%    ≥5.0%   ≥20.0%    +23.4%  ★ XBULL  ████
+  Revenue growth                      -6.0%    ≥1.0%    ≥9.0%   ≥21.0%    +12.1%  ▲ BULL  ███░
+  Segment margin change             -550.0bp  ≥-260.0bp  ≥40.0bp  ≥520.0bp   +74.0bp  ▲ BULL  ███░
+  Pre-tax margin change             -590.0bp  ≥-270.0bp  ≥50.0bp  ≥520.0bp   -96.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   3.30 / 4.00  (back-solved from $106 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.50  →  Gap -0.80  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenue +2.8%, segment margin 6.70%; Q1 segment margin 11.41% (+74bp YoY), Pratt & Whitney revenues +23.4%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 47.4x FY24E vs a 18.0x 10-yr ex-FY20 median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY24 revenue guide +13.2-14.6% vs a 4.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY23 free cash flow $5.47B, dividend $2.36 a year, share repurchase $12,870M in 2023  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Carrier revenue growth                 n/r    -10.0%     n/r  Distributed 2020-04-03: not reported
+  Pratt & Whitney revenue growth      +23.4%    -13.0%  -36.4%  Airlines park aircraft and defer spares
+  Revenue growth                      +12.1%     -6.0%  -18.1%  Airline and defense demand turn together
+  Segment margin change              +74.0bp  -550.0bp  -624.0bp  Volume falls faster than costs
+  Pre-tax margin change              -96.0bp  -590.0bp  -494.0bp  Restructuring, pension and interest c…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers aerospace or def…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$27  (model)  /  $14 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: Revenue growth went from +10.1% (Q4 2023) to +12.1% (Q1 2024);
+  the bear case needs Pratt & Whitney (+23.4% now) and total revenues
+  (+12.1% now) to weaken together. Military programs and the
+  installed engine and avionics fleet carry the base; airline traffic drives the spares.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.23  (FY2024E: no guide used (adjusted only, without recurring amortization), FY23's $2.23 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2014 15.4x, 2015 13.8x, 2016 12.8x, 2017 16.3x, 2018 13.4x, 2019 12.5x, 2020 9.1x, 2021 25.4x, 2022 23.1x, 2023 31.1x, 2024 38.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $33/share
+  Current $106 vs Updated EPP $33:  +216%  ⚠ far above floor — large drawdown room
+  Bear $14 vs Updated EPP $33:  -58%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Carrier revenue growth                      -1.0        n/r   BASE floor (not reported now)
+  Pratt & Whitney revenue growth              -4.0      -27.4   BASE floor (vs +23 now)
+  Revenue growth                               1.0      -11.1   BASE floor (vs +12 now)
+  Segment margin change                     -260.0     -334.0   BASE floor (vs +74 now)
+  Pre-tax margin change                     -270.0     -174.0   BASE floor (vs -96 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.23 × (1+7.0%)² = $2.55
+  At 18x P/E (conservative):  $46/share
+  + Cumul. dividends (2yr):  +$4.86/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $46  (▼60 from $106)
+  Conservative total return:  -52% over 2yr  = -26%/yr
+
+  7.0% EPS growth is what is left once the premium multiple (47.4x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2026E EPS of $5.60,
+  i.e. 58.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $68.56  –  $108.65  (at 92th pct of range)
+  Annual dividend:      $2.36/share  (yield 2.2%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.28
+  1-sigma range (1yr):  $82  –  $129  ($106 ± 22%)
+  2-sigma range (1yr):  $59  –  $152
+  ────────────────────────────────────────────────────────────
+  Bear $14 requires:  ~3.9σ price move  (unusual — requires fundamental break)
+  An aerospace and defense company with a 0.3 beta: the stock is +52% off its October
+  low while revenue growth went from +10.1% (Q4 2023) to +12.1% (Q1 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.90  15.2x  $     14     6.0%      3.2%    +2.8pp  EPS -36.5%/yr (worst year FY14-FY23 ex-FY18 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        2.65  18.0x  $     48    20.8%     11.2%    +9.6pp  EPS +9.0%/yr (FY24 guide + margin + buyback); P/E at its 10-yr ex-FY20 median
+  BULL        2.65  29.3x  $     78    61.6%     39.2%   +22.3pp  EPS +9.0%/yr (FY14-FY23 ex-FY18 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.52  40.4x  $    223    11.6%     46.3%   -34.7pp  EPS +57.3%/yr (best 2-yr run FY14-FY23 ex-FY18 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $85  /  Market EV: $140  /  Current: $106
+  Conservative EV (2yr, ④): $46 + $4.86 divs = $51 total value
+  Downside (→ Bear $14): 86.7%   Upside (→ Bull $78): -26.1%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $106 the market needs $140 in two years —
+  above the BULL case. That is a market composite of 3.30 against a model
+  read of 2.50: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +216%    -0.80  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    65.19x    +216%    -0.52  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +216%    -1.43  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +216%    -0.77  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +216%    -0.84  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +216%    -0.50  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +163%    -0.70  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +216%    -0.71  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (mid-July) — the next read on Pratt & Whitney (+23.4% now) and the segment margin
+  (2) Margins — segment +74.0bp and pre-tax -96.0bp in Q1 2024: volume, pricing and restructuring charges
+  (3) The company's adjusted FY24 range — $5.25-5.40 (Q1 2024 release), not on this model's EPS basis
+  (4) Orders and markets, in the Q1 2024 release's words — 'Backlog at the end of the first quarter was $202 billion, of which $125 billion was from commercial aerospace and $77 billion was from defense'
+  (5) Capital return at 47x — share repurchase $12,870M in 2023: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $33  |  ADD below ~$41  |  TRIM above $78
+════════════════════════════════════════════════════════════════════════
+

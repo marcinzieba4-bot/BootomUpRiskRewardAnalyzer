@@ -1,0 +1,165 @@
+
+════════════════════════════════════════════════════════════════════════
+  SU  ·  Schneider Electric SE  ·  €120.92  ·  RETROSPECTIVE as of 2022-09-16
+  Signal: ✕ AVOID   Ratio B: 1.79x   Adj gap: -0.90  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2022-09-16; latest print Q2 2022 (Jul 28, first-half results)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, EUR bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Region                       FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Western Europe            €     8.1  €   8.1  €   8.5      +0.0      +0.4
+    +9.9% revenues in FY21
+  Asia-Pacific              €     9.9  €   9.9  €  10.3      +0.0      +0.4
+    +13.7% revenues in FY21
+  North America             €     9.1  €   9.1  €   9.5      +0.0      +0.4
+    +12.6% revenues in FY21
+  Rest of the world         €     4.7  €   4.7  €   4.9      +0.0      +0.2
+    +16.2% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    31.8  €  31.8  €  33.2      +0.0      +1.4
+  FY2022E = FY21 €28.91B × (1 + 10.0%: midpoint of the FY22 organic sales objective); split pro rata to FY21 sales by region, organic growth (comparable structure and exchange rates)
+  Q2 2022 (Jul 28, first-half results): sales €8.51B +17.4%, organic +10.3%;
+  H1 2022 results: EBITA margin 14.88% (-163.9bp), basic EPS €3.24 vs €2.92 (+11.0%), operating cash flow €2,578M vs €2,136M (+20.7%)
+  Sales in Q2 2022: organic sales +10.3% in the quarter as stated (comparable structure and exchange rates); +17.4% as reported
+  FY22 objective (first-half 2022 results release): 'Revenue growth of +9% to +11% organic […] Adjusted EBITA margin up +30bps to +60bps organic'; the EBITA margin of 17.7% against 17.25% (FY21 adjusted EBITA (before restructuring costs and other operating items) €4,987M / sales €28,905M, on an organic basis) is the guided margin step
+  2021 net income (€3,204M) is after €225M of restructuring costs and €21M of other operating costs; the EPS used here, €6.13, is the company's adjusted figure without them (€5.67 diluted as reported)
+  Of the €1.5bn to €2.0bn of sales under review €1.1bn is addressed; the sale of Eurotherm (temperature controls) is signed
+  The company considers an offer for the shares of AVEVA (majority-owned and consolidated) that it does not own; no terms yet
+  €797M of the share buyback programme of €1.5bn to €2.0bn is done, €219M of it in 2022
+  IGE+XAO (software for electrical design) has been merged into Schneider Electric, five of its shares for three; the shareholders approved it in May 2022
+  Larsen & Toubro's electrical and automation business, consolidated from September 2020, now counts in organic growth
+  Schneider Electric owns 100% of RIB Software (construction software) since December 2021; it is consolidated since July 2020
+  OSIsoft (bought by AVEVA) is consolidated from March 2021: organic growth leaves it out for its first twelve months, reported growth holds it
+  ETAP (design of power networks) is consolidated from July 2021: organic growth leaves it out for its first twelve months, reported growth holds it; two small U.S. firms, Qmerit and EnergySage, were bought in December 2021
+  Bonds of €650M due 2026, convertible into shares, were placed in November 2020; they add 3.7 million shares to the diluted average of 2020
+  The Russian business is still to be sold; €220M of its net book value is written off in first-half 2022, outside the company's adjusted EPS used here
+  The French competition authority objects to the company's pricing with its distributors in France (statement of objections of 4 July 2022); the company disagrees; no amount named
+
+  FY2022E EPS check:  €31.8B × 11.1% net margin ÷ 0.565B diluted shares  =  €6.24  (FY2022E: no EPS objective, FY21's €6.13 stands)
+  FY2024E BEAR check: €31.8B × 11.1% ÷ 0.569B  =  €6.20  (scenario €4.83)
+  FY2024E BULL check: €33.2B × 11.5% ÷ 0.569B  =  €6.70  (scenario €7.72)
+  Every 1pp of operating margin ≈ €0.43 EPS ≈ €7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth (quarter)             -25.0%   ≥-8.0%   ≥10.0%   ≥18.0%    +17.4%  ▲ BULL  ███░
+  Guided year EBITA margin step     -480.0bp  ≥-200.0bp  ≥80.0bp  ≥140.0bp   +45.0bp  ◦ BASE  ██░░
+  Organic sales growth (quarter)     -18.0%   ≥-5.0%    ≥7.0%   ≥11.0%    +10.3%  ▲ BULL  ███░
+  EPS growth (basic)                -112.0%  ≥-46.0%   ≥19.0%   ≥32.0%    +11.0%  ◦ BASE  ██░░
+  Operating cash flow growth         -17.0%   ≥-3.0%   ≥11.0%   ≥34.0%    +20.7%  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   3.42 / 4.00  (back-solved from €121 + 15% hurdle)
+  SCA adjustment:    +0.12  ·  EPP-distance adj -0.10  →  Adj composite 2.52  →  Gap -0.90  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 sales +14.9%, EBITA +43.9%, EPS +29.9%; Asia-Pacific 31% of sales; H1 2022 EBITA margin 14.88% (-163.9bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 19.7x FY22E vs a 17.0x 10-yr median (76th percentile of its own range)  (-0.43 × 25%  =  -0.107)
+    +  Growth vs own history: FY22 organic sales objective (first-half 2022 results release) +9-11% vs a 3.9% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY21 year-end net debt €7.13B, FY21 operating cash flow €4.47B, free cash flow €2.80B, dividend €2.90 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth (quarter)              +17.4%    -25.0%  -42.4%  Construction and industrial orders fall
+  Guided year EBITA margin step      +45.0bp  -480.0bp  -525.0bp  Volumes fall faster than costs
+  Organic sales growth (quarter)      +10.3%    -18.0%  -28.3%  Distributors destock, projects slip
+  EPS growth (basic)                  +11.0%   -112.0%  -123.0%  Lower margin, interest and write-downs
+  Operating cash flow growth          +20.7%    -17.0%  -37.7%  Lower cash earnings against the debt
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€86  (model)  /  €67 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: reported sales growth went from +15.9% (Q1 2022) to +17.4% (Q2 2022);
+  the bear case needs sales to weaken faster than costs can follow (EBITA
+  margin 14.88% in H1 2022, -163.9bp). Construction, factories and distributors' stocks drive the decline;
+  the bear needs emerging countries and services to stop covering it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €6.13  (FY2022E: no EPS objective, FY21's €6.13 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2012 12.3x, 2013 15.5x, 2014 15.6x, 2015 13.1x, 2016 12.1x, 2017 15.0x, 2018 12.4x, 2019 10.8x, 2020 14.3x, 2021 19.7x, 2022 18.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €86/share
+  Current €121 vs Updated EPP €86:  +41%  ⚠ far above floor — large drawdown room
+  Bear €67 vs Updated EPP €86:  -22%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth (quarter)                      -8.0      -25.4   BASE floor (vs +17 now)
+  Guided year EBITA margin step             -200.0     -245.0   BASE floor (vs +45 now)
+  Organic sales growth (quarter)              -5.0      -15.3   BASE floor (vs +10 now)
+  EPS growth (basic)                         -46.0      -57.0   BASE floor (vs +11 now)
+  Operating cash flow growth                  -3.0      -23.7   BASE floor (vs +21 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €6.13 × (1+10.2%)² = €7.44
+  At 17x P/E (conservative):  €127/share
+  + Cumul. dividends (2yr):  +€5.97/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €127  (▲6 from €121)
+  Conservative total return:  +10% over 2yr  = +5%/yr
+
+  10.2% EPS growth is what is left once the premium multiple (19.7x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2024E EPS of €6.76,
+  i.e. 5.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €110.02  –  €178.78  (at 16th pct of range)
+  Annual dividend:      €2.90/share  (yield 2.4%)
+  Realized vol (1yr):   32% annualized
+  Beta vs broad market: 0.68
+  1-sigma range (1yr):  €82  –  €160  (€121 ± 32%)
+  2-sigma range (1yr):  €43  –  €199
+  ────────────────────────────────────────────────────────────
+  Bear €67 requires:  ~1.4σ price move  (within normal vol range)
+  An electrical-equipment group with a 0.7 beta: the stock is +9% off its July
+  low while reported sales growth went from +15.9% (Q1 2022) to +17.4% (Q2 2022).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.83  13.8x  €     67     9.3%      2.6%    +6.7pp  EPS -11.3%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE        7.72  17.0x  €    131    32.4%      9.2%   +23.2pp  EPS +12.2%/yr (FY22 organic objective + margin + buyback); P/E at its 10-yr median
+  BULL        7.72  19.5x  €    151    49.1%     31.9%   +17.2pp  EPS +12.2%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.72  22.6x  €    174     9.3%     56.3%   -47.0pp  EPS +12.2%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €139  /  Market EV: €160  /  Current: €121
+  Conservative EV (2yr, ④): €127 + €5.97 divs = €133 total value
+  Downside (→ Bear €67): 44.6%   Upside (→ Bull €151): 24.9%   Ratio B 1.79x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €121 the market needs €160 in two years —
+  above the BULL case. That is a market composite of 3.42 against a model
+  read of 2.52: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.79x     +41%    -0.90  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.90x     +41%    +0.07  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     5.75x     +41%    -1.23  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.52x     +41%    -0.72  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.23x     +41%    -1.10  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.79x     +41%    -0.60  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.79x     +16%    -0.80  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.79x     +41%    -0.28  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2022 print (third-quarter revenue, 27 October) — the next read on sales (+17.4% reported now) and the objectives
+  (2) EBITA margin — -163.9bp in H1 2022: selling prices and productivity against volumes, mix and materials
+  (3) The FY22 objective: Revenue growth of +9% to +11% organic […] Adjusted EBITA margin up +30bps to +60bps organic (first-half 2022 results release)
+  (4) EPS — €3.24 in H1 2022 (+11.0%): what margin, interest, tax and new shares leave
+  (5) Capital return at 20x — dividend €2.90 a year: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €86  |  ADD below ~€111  |  TRIM above €151
+════════════════════════════════════════════════════════════════════════
+

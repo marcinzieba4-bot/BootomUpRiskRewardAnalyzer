@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  SU  ·  Schneider Electric SA  ·  €71.24  ·  RETROSPECTIVE as of 2008-02-08
+  Signal: ◉ BUY   Ratio B: 0.46x   Adj gap: +1.70  [UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2008-02-08; latest print Q4 2007 (Jan 22, annual sales)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2007E revenues, EUR bn  →  FY2009E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Region                       FY2007E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Europe                    €     7.2  €   7.2  €   8.3      +0.0      +1.1
+    +9.6% revenues in FY06
+  North America             €     4.2  €   4.2  €   4.8      +0.0      +0.6
+    +7.5% revenues in FY06
+  Asia-Pacific              €     2.8  €   2.8  €   3.3      +0.0      +0.5
+    +15.7% revenues in FY06
+  Rest of the world         €     1.3  €   1.3  €   1.5      +0.0      +0.2
+    +17.6% revenues in FY06
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    15.5  €  15.5  €  17.9      +0.0      +2.4
+  FY2007E = FY06 €13.73B × (1 + 13.0%: midpoint of the FY07 organic sales objective); split pro rata to FY06 sales by region, organic growth (comparable structure and exchange rates)
+  Q4 2007 (Jan 22, annual sales): sales €4.59B +25.2%, organic +13.9%;
+  H1 2007 results: EBITA margin 14.24% (-25.0bp), basic EPS €3.16 vs €2.75 (+14.9%), operating cash flow €1,033M vs €924M (+11.8%)
+  Sales in Q4 2007: organic sales +13.9% in the quarter as stated (comparable structure and exchange rates); +25.2% as reported
+  FY07 objective (third-quarter 2007 sales release): 'revised upward to around 13% its organic sales growth target for full-year 2007'
+  American Power Conversion is consolidated from 15 February 2007 (€733M of H1 2007 sales): organic growth leaves it out, reported growth holds it
+
+  FY2007E EPS check:  €15.5B × 9.5% net margin ÷ 0.222B diluted shares  =  €6.66  (FY2007E: no EPS objective, FY06's €5.90 stands)
+  FY2009E BEAR check: €15.5B × 9.5% ÷ 0.240B  =  €6.15  (scenario €1.72)
+  FY2009E BULL check: €17.9B × 9.9% ÷ 0.240B  =  €7.40  (scenario €7.32)
+  Every 1pp of operating margin ≈ €0.50 EPS ≈ €8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth (quarter)             -25.0%   ≥-8.0%   ≥10.0%   ≥18.0%    +25.2%  ★ XBULL  ████
+  EBITA margin change               -480.0bp  ≥-200.0bp  ≥80.0bp  ≥140.0bp   -25.0bp  ◦ BASE  ██░░
+  Organic sales growth (quarter)     -18.0%   ≥-5.0%    ≥7.0%   ≥11.0%    +13.9%  ★ XBULL  ████
+  EPS growth (basic)                -112.0%  ≥-46.0%   ≥19.0%   ≥32.0%    +14.9%  ◦ BASE  ██░░
+  Operating cash flow growth         -17.0%   ≥-3.0%   ≥11.0%   ≥34.0%    +11.8%  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   1.66 / 4.00  (back-solved from €71 + 15% hurdle)
+  SCA adjustment:    +0.31  ·  EPP-distance adj +0.20  →  Adj composite 3.36  →  Gap +1.70  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY06 sales +17.6%, operating result +27.8%, EPS +30.0%; Europe 47% of sales; H1 2007 EBITA margin 14.24% (-25.0bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 12.1x FY07E vs a 16.9x 8.1-yr median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: FY07 organic sales objective (third-quarter 2007 sales release) +13% vs a 9.9% 9-yr median  (+0.31 × 20%  =  +0.062)
+    +  FY06 year-end net debt €1.83B, FY06 operating cash flow €1.92B, free cash flow €1.11B, dividend €3.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth (quarter)              +25.2%    -25.0%  -50.2%  Construction and industrial orders fall
+  EBITA margin change                -25.0bp  -480.0bp  -455.0bp  Volumes fall faster than costs
+  Organic sales growth (quarter)      +13.9%    -18.0%  -31.9%  Distributors destock, projects slip
+  EPS growth (basic)                  +14.9%   -112.0%  -126.9%  Lower margin, interest and write-downs
+  Operating cash flow growth          +11.8%    -17.0%  -28.8%  Lower cash earnings against the debt
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€56  (model)  /  €23 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: reported sales growth went from +28.4% (Q3 2007) to +25.2% (Q4 2007);
+  the bear case needs sales to weaken faster than costs can follow (EBITA
+  margin 14.24% in H1 2007, -25.0bp). Construction, factories and distributors' stocks drive the decline;
+  the bear needs emerging countries and services to stop covering it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €5.90  (FY2007E: no EPS objective, FY06's €5.90 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2000 14.0x, 2001 17.9x, 2002 20.6x, 2003 19.9x, 2004 13.2x, 2005 11.4x, 2006 12.3x, 2007 14.4x, 2008 12.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €83/share
+  Current €71 vs Updated EPP €83:  -14%  ✓ BELOW panic floor — deep-value zone
+  Bear €23 vs Updated EPP €83:  -72%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth (quarter)                      -8.0      -33.2   BASE floor (vs +25 now)
+  EBITA margin change                       -200.0     -175.0   BASE floor (vs -25 now)
+  Organic sales growth (quarter)              -5.0      -18.9   BASE floor (vs +14 now)
+  EPS growth (basic)                         -46.0      -60.9   BASE floor (vs +15 now)
+  Operating cash flow growth                  -3.0      -14.8   BASE floor (vs +12 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €5.90 × (1+7.0%)² = €6.75
+  At 16x P/E (conservative):  €108/share
+  + Cumul. dividends (2yr):  +€6.18/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €108  (▲37 from €71)
+  Conservative total return:  +60% over 2yr  = +30%/yr
+
+  At 12.1x the multiple is already near its 16x median, so the conservative
+  case is a growth question: breakeven at 16x needs FY2009E EPS of €4.07,
+  i.e. -17.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €69.01  –  €110.26  (at 5th pct of range)
+  Annual dividend:      €3.00/share  (yield 4.2%)
+  Realized vol (1yr):   30% annualized
+  Beta vs broad market: 0.66
+  1-sigma range (1yr):  €50  –  €93  (€71 ± 30%)
+  2-sigma range (1yr):  €28  –  €114
+  ────────────────────────────────────────────────────────────
+  Bear €23 requires:  ~2.2σ price move  (unusual — requires fundamental break)
+  An electrical-equipment group with a 0.7 beta: the stock is +0% off its February
+  low while reported sales growth went from +28.4% (Q3 2007) to +25.2% (Q4 2007).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.72  13.6x  €     23     5.0%     39.9%   -34.9pp  EPS -46.0%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct
+  BASE        7.01  16.9x  €    118    17.6%     44.8%   -27.3pp  EPS +9.0%/yr (FY07 organic objective + margin + buyback); P/E at its 8.1-yr median
+  BULL        7.32  24.2x  €    177    61.3%     12.8%   +48.4pp  EPS +11.4%/yr (FY97-FY06 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.81  29.0x  €    400    16.1%      2.4%   +13.7pp  EPS +53.0%/yr (best 2-yr run FY97-FY06, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €195  /  Market EV: €95  /  Current: €71
+  Conservative EV (2yr, ④): €108 + €6.18 divs = €114 total value
+  Downside (→ Bear €23): 67.7%   Upside (→ Bull €177): 148.5%   Ratio B 0.46x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €71 the market needs €94 in two years —
+  at or below the BASE case. That is a market composite of 1.66 against a model
+  read of 3.36: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.46x     -14%    +1.70  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.33x     -14%    +1.93  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.91x     -14%    +1.46  UNDERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.43x     -14%    +1.73  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.48x     -14%    +1.68  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.46x     -14%    +2.00  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.46x     -29%    +1.70  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.46x     -14%    +1.79  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2007 results print (annual results, 20 February) — the next read on sales (+25.2% reported now) and the objectives
+  (2) EBITA margin — -25.0bp in H1 2007: selling prices and productivity against volumes, mix and materials
+  (3) The FY07 objective: revised upward to around 13% its organic sales growth target for full-year 2007 (third-quarter 2007 sales release)
+  (4) EPS — €3.16 in H1 2007 (+14.9%): what margin, interest, tax and new shares leave
+  (5) Capital return at 12x — dividend €3.00 a year: management's own read of the multiple
+  ◉ BUY  |  EPP floor €83  |  ADD below ~€100  |  TRIM above €177
+════════════════════════════════════════════════════════════════════════
+
