@@ -5957,7 +5957,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   CSCO (in progress)
 <!-- CSCO notes end -->
 <!-- NOW notes start -->
-  NOW (in progress)
+  NOW (ServiceNow, Inc., NYSE: NOW, CIK 1373715), the hundred-and-seventy-third ticker: 2008-2017, 288 dates built (2012-06-29 to 2017-12-29), 234
+  refused (no close before the listing; `GATE.md`). The year to June 30, 2011 (GAAP $0.08 diluted) is the only usable year and anchors every date:
+  2012-2016 are losses, and the six-month transition period of 2011 is not a year. It is kept although an accounting change added $6.4M to its revenue
+  (a change in accounting is not a one-off); on the other reading every date is refused (`--asu-one-off`). The share counts from before the preferred
+  stock converted (fiscal 2011, 2012) are left out as not comparable (TRGP's rule, against META's): 227 classes the other way. The P/E window drops
+  each loss year, so it restarts every January. BASE is each release's next-quarter total revenue guide, in constant currency where stated; GAAP margin
+  guides are below zero and give no step. Signals: CRM's set. DURABLE, no theme in scope. CHEAP 197, FAIR 66, RICH 25; BUY 283: at 302x to 1,630x
+  earnings the class only says where the price sits in its own recent range. 2018-2021 is a batch of its own: extend the sheet by a new generator,
+  and read the README's list first (new revenue standard, no total revenue guide, FY2019's tax benefit).
 <!-- NOW notes end -->
 <!-- INTU notes start -->
   INTU (in progress)
