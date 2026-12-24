@@ -706,3 +706,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $82.28 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | +0.04 | 6.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.0% | -1.9pp | +10.4% | ✓ |
 | 2021-12-23 | $84.90 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | -0.02 | 9.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.3% | -0.1pp | +6.6% | ✓ |
 | 2021-12-31 | $86.06 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | -0.04 | 11.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.0% | +0.2pp | +4.9% | ✗ |
+| 2022-01-07 | $90.44 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | -0.12 | 111.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.6% | -3.8pp | -0.5% | ✓ |
+| 2022-01-14 | $92.33 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | -0.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.6% | -7.0pp | -2.8% | ✓ |
+| 2022-01-21 | $87.21 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | -0.05 | 12.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.2% | -9.9pp | +2.7% | ✓ |
+| 2022-01-26 | $88.98 | Raytheon Technologies Corporation, Q4 and full-year 2021 results | 2.65 | -0.98 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.6% | -8.8pp | +0.5% | ✓ |
+| 2022-02-04 | $93.01 | Raytheon Technologies Corporation, Q4 and full-year 2021 results | 2.65 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.7% | -9.4pp | -4.1% | ✓ |
+| 2022-02-11 | $95.27 | Raytheon Technologies Corporation, Q4 and full-year 2021 results | 2.65 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.3% | -17.0pp | -6.5% | ✓ |
+| 2022-02-18 | $93.37 | Raytheon Technologies Corporation, Q4 and full-year 2021 results | 2.65 | -0.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.3% | -15.7pp | -4.8% | ✓ |
+| 2022-02-25 | $98.12 | Raytheon Technologies Corporation, Q4 and full-year 2021 results | 2.65 | -1.05 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.6% | -22.6pp | -9.6% | ✓ |
+| 2022-03-04 | $99.59 | Raytheon Technologies Corporation, Q4 and full-year 2021 results | 2.65 | -1.06 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.1% | -26.7pp | -11.1% | ✓ |
+| 2022-03-11 | $96.92 | Raytheon Technologies Corporation, Q4 and full-year 2021 results | 2.65 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.0% | -25.8pp | -8.8% | ✓ |
+| 2022-03-18 | $97.52 | Raytheon Technologies Corporation, Q4 and full-year 2021 results | 2.65 | -1.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.5% | -17.8pp | -9.5% | ✓ |
+| 2022-03-25 | $102.43 | Raytheon Technologies Corporation, Q4 and full-year 2021 results | 2.65 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.2% | -19.9pp | -13.8% | ✓ |
+| 2022-04-01 | $100.17 | Raytheon Technologies Corporation, Q4 and full-year 2021 results | 2.65 | -1.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.1% | -16.1pp | -11.9% | ✓ |
+| 2022-04-08 | $100.40 | Raytheon Technologies Corporation, Q4 and full-year 2021 results | 2.65 | -1.01 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.0% | -12.8pp | -12.1% | ✓ |
+| 2022-04-14 | $104.27 | Raytheon Technologies Corporation, Q4 and full-year 2021 results | 2.65 | -1.05 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.4% | -19.3pp | -15.4% | ✓ |
+| 2022-04-22 | $100.49 | Raytheon Technologies Corporation, Q4 and full-year 2021 results | 2.65 | -1.01 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.6% | -14.8pp | -12.2% | ✓ |
+| 2022-04-27 | $98.84 | Raytheon Technologies Corporation, Q1 2022 results | 2.35 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.2% | -17.8pp | -10.7% | ✓ |
+| 2022-05-06 | $95.30 | Raytheon Technologies Corporation, Q1 2022 results | 2.35 | -1.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.7% | -17.1pp | -7.3% | ✓ |
+| 2022-05-13 | $91.92 | Raytheon Technologies Corporation, Q1 2022 results | 2.35 | -1.24 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.1% | -12.9pp | -3.7% | ✓ |
+| 2022-05-20 | $90.08 | Raytheon Technologies Corporation, Q1 2022 results | 2.35 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.7% | -17.7pp | -1.5% | ✓ |
+| 2022-05-27 | $96.71 | Raytheon Technologies Corporation, Q1 2022 results | 2.35 | -1.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.7% | -16.0pp | -8.1% | ✓ |
+| 2022-06-03 | $96.33 | Raytheon Technologies Corporation, Q1 2022 results | 2.35 | -1.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.3% | -15.5pp | -7.5% | ✓ |
+| 2022-06-10 | $95.49 | Raytheon Technologies Corporation, Q1 2022 results | 2.35 | -1.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.0% | -23.8pp | -6.5% | ✓ |
+| 2022-06-17 | $88.88 | Raytheon Technologies Corporation, Q1 2022 results | 2.35 | -1.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.8% | -29.9pp | +0.7% | ✓ |
+| 2022-06-24 | $94.20 | Raytheon Technologies Corporation, Q1 2022 results | 2.35 | -1.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.2% | -29.4pp | -4.9% | ✓ |
+| 2022-07-01 | $97.02 | Raytheon Technologies Corporation, Q1 2022 results | 2.35 | -1.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.4% | -39.2pp | -7.6% | ✓ |
+| 2022-07-08 | $95.12 | Raytheon Technologies Corporation, Q1 2022 results | 2.35 | -1.26 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.1% | -36.2pp | -5.7% | ✓ |
+| 2022-07-15 | $91.23 | Raytheon Technologies Corporation, Q1 2022 results | 2.35 | -1.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.5% | -32.8pp | -1.6% | ✓ |
+| 2022-07-22 | $94.21 | Raytheon Technologies Corporation, Q1 2022 results | 2.35 | -1.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.1% | -28.7pp | -4.6% | ✓ |
+| 2022-07-27 | $90.27 | Raytheon Technologies Corporation, Q2 2022 results | 2.20 | -1.36 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.4% | -7.7pp | -0.0% | ✓ |
+| 2022-08-05 | $93.03 | Raytheon Technologies Corporation, Q2 2022 results | 2.20 | -1.38 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.8% | +0.4pp | -2.2% | ✗ |
+| 2022-08-12 | $95.01 | Raytheon Technologies Corporation, Q2 2022 results | 2.20 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.6% | -0.4pp | -3.7% | ✓ |
+| 2022-08-19 | $93.40 | Raytheon Technologies Corporation, Q2 2022 results | 2.20 | -1.38 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.8% | -4.0pp | -1.3% | ✓ |
+| 2022-08-26 | $93.52 | Raytheon Technologies Corporation, Q2 2022 results | 2.20 | -1.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.0% | -9.7pp | -0.7% | ✓ |
+| 2022-09-02 | $87.59 | Raytheon Technologies Corporation, Q2 2022 results | 2.20 | -1.33 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +46.2% | -0.9pp | +6.7% | ✗ |
+| 2022-09-09 | $88.04 | Raytheon Technologies Corporation, Q2 2022 results | 2.20 | -1.33 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.0% | +5.3pp | +6.9% | ✗ |
+| 2022-09-16 | $85.20 | Raytheon Technologies Corporation, Q2 2022 results | 2.20 | -1.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.4% | -3.6pp | +11.5% | ✗ |
+| 2022-09-23 | $82.03 | Raytheon Technologies Corporation, Q2 2022 results | 2.20 | -1.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +52.4% | -6.1pp | +16.9% | ✗ |
+| 2022-09-30 | $81.86 | Raytheon Technologies Corporation, Q2 2022 results | 2.20 | -1.26 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +53.8% | -10.6pp | +18.3% | ✗ |
+| 2022-10-07 | $84.01 | Raytheon Technologies Corporation, Q2 2022 results | 2.20 | -1.29 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.5% | -5.8pp | +16.6% | ✗ |
+| 2022-10-14 | $82.59 | Raytheon Technologies Corporation, Q2 2022 results | 2.20 | -1.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +56.6% | -10.5pp | +19.8% | ✗ |
+| 2022-10-21 | $88.54 | Raytheon Technologies Corporation, Q2 2022 results | 2.20 | -1.33 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.5% | -12.0pp | +12.9% | ✗ |
+| 2022-10-26 | $90.52 | Raytheon Technologies Corporation, Q3 2022 results | 2.50 | -1.05 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.5% | -11.6pp | +11.3% | ✗ |
+| 2022-11-04 | $95.22 | Raytheon Technologies Corporation, Q3 2022 results | 2.50 | -1.09 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.9% | -26.1pp | +6.8% | ✓ |
+| 2022-11-11 | $93.65 | Raytheon Technologies Corporation, Q3 2022 results | 2.50 | -1.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.0% | -15.6pp | +9.4% | ✗ |
+| 2022-11-18 | $95.36 | Raytheon Technologies Corporation, Q3 2022 results | 2.50 | -1.09 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.2% | -21.7pp | +8.3% | ✓ |
+| 2022-11-25 | $97.47 | Raytheon Technologies Corporation, Q3 2022 results | 2.50 | -1.11 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.7% | -25.2pp | +6.7% | ✓ |
+| 2022-12-02 | $101.01 | Raytheon Technologies Corporation, Q3 2022 results | 2.50 | -1.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.2% | -29.4pp | +3.7% | ✓ |
+| 2022-12-09 | $98.27 | Raytheon Technologies Corporation, Q3 2022 results | 2.50 | -1.11 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.5% | -33.7pp | +7.3% | ✓ |
+| 2022-12-16 | $98.34 | Raytheon Technologies Corporation, Q3 2022 results | 2.50 | -1.11 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.0% | -36.4pp | +7.9% | ✓ |
+| 2022-12-23 | $99.30 | Raytheon Technologies Corporation, Q3 2022 results | 2.50 | -1.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.3% | -36.6pp | +7.6% | ✓ |
+| 2022-12-30 | $100.92 | Raytheon Technologies Corporation, Q3 2022 results | 2.50 | -1.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.9% | -38.5pp | +6.3% | ✓ |
+| 2023-01-06 | $102.46 | Raytheon Technologies Corporation, Q3 2022 results | 2.50 | -1.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.0% | -40.9pp | +5.2% | ✓ |
+| 2023-01-13 | $98.68 | Raytheon Technologies Corporation, Q3 2022 results | 2.50 | -1.11 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.2% | -25.2pp | +9.8% | ✓ |
+| 2023-01-20 | $94.36 | Raytheon Technologies Corporation, Q3 2022 results | 2.50 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.4% | -21.0pp | +15.4% | ✗ |
+| 2023-01-25 | $100.01 | Raytheon Technologies Corporation, Q4 and full-year 2022 results | 2.35 | -0.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.1% | -25.2pp | +9.5% | ✓ |
+| 2023-02-03 | $96.48 | Raytheon Technologies Corporation, Q4 and full-year 2022 results | 2.35 | -0.79 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.6% | -8.7pp | +14.4% | ✗ |
+| 2023-02-10 | $100.61 | Raytheon Technologies Corporation, Q4 and full-year 2022 results | 2.35 | -0.83 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.2% | -19.3pp | +10.4% | ✗ |
+| 2023-02-17 | $101.51 | Raytheon Technologies Corporation, Q4 and full-year 2022 results | 2.35 | -0.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.3% | -27.8pp | +10.1% | ✓ |
+| 2023-02-24 | $99.62 | Raytheon Technologies Corporation, Q4 and full-year 2022 results | 2.35 | -0.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.8% | -23.3pp | +12.8% | ✓ |
+| 2023-03-03 | $99.02 | Raytheon Technologies Corporation, Q4 and full-year 2022 results | 2.35 | -0.81 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.1% | -7.7pp | +14.3% | ✗ |
+| 2023-03-10 | $96.00 | Raytheon Technologies Corporation, Q4 and full-year 2022 results | 2.35 | -0.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.0% | -9.9pp | +18.7% | ✗ |
+| 2023-03-17 | $95.75 | Raytheon Technologies Corporation, Q4 and full-year 2022 results | 2.35 | -0.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.0% | -5.5pp | +19.8% | ✗ |
+| 2023-03-24 | $96.44 | Raytheon Technologies Corporation, Q4 and full-year 2022 results | 2.35 | -0.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.7% | -3.8pp | +19.7% | ✗ |
+| 2023-03-31 | $97.93 | Raytheon Technologies Corporation, Q4 and full-year 2022 results | 2.35 | -0.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.5% | +0.4pp | +18.5% | ✗ |
+| 2023-04-06 | $98.21 | Raytheon Technologies Corporation, Q4 and full-year 2022 results | 2.35 | -0.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.6% | -2.3pp | +18.8% | ✓ |
+| 2023-04-14 | $101.68 | Raytheon Technologies Corporation, Q4 and full-year 2022 results | 2.35 | -0.83 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.8% | -2.3pp | +15.3% | ✓ |
+| 2023-04-21 | $102.25 | Raytheon Technologies Corporation, Q4 and full-year 2022 results | 2.35 | -0.83 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.1% | +0.1pp | +15.1% | ✗ |
+| 2023-04-26 | $97.68 | Raytheon Technologies Corporation, Q1 2023 results | 2.65 | -0.49 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.2% | -6.4pp | +20.9% | ✗ |
+| 2023-05-05 | $96.58 | Raytheon Technologies Corporation, Q1 2023 results | 2.65 | -0.41 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.2% | -1.7pp | +22.8% | ✗ |
+| 2023-05-12 | $95.99 | Raytheon Technologies Corporation, Q1 2023 results | 2.65 | -0.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.1% | -3.9pp | +24.1% | ✗ |
+| 2023-05-19 | $96.13 | Raytheon Technologies Corporation, Q1 2023 results | 2.65 | -0.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.2% | +1.8pp | +24.5% | ✗ |
+| 2023-05-26 | $93.26 | Raytheon Technologies Corporation, Q1 2023 results | 2.65 | -0.36 | 39.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.2% | +6.1pp | +28.9% | ✗ |
+| 2023-06-02 | $96.08 | Raytheon Technologies Corporation, Q1 2023 results | 2.65 | -0.38 | 78.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +48.2% | +6.5pp | +25.7% | ✗ |
+| 2023-06-09 | $99.34 | Raytheon Technologies Corporation, Q1 2023 results | 2.65 | -0.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +46.9% | +4.2pp | +22.2% | ✗ |
+| 2023-06-16 | $97.74 | Raytheon Technologies Corporation, Q1 2023 results | 2.65 | -0.40 | 283.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.9% | +15.0pp | +24.9% | ✗ |
+| 2023-06-23 | $96.91 | Raytheon Technologies Corporation, Q1 2023 results | 2.65 | -0.38 | 34.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +55.6% | +13.8pp | +26.7% | ✗ |
+| 2023-06-30 | $97.96 | Raytheon Technologies Corporation, Q1 2023 results | 2.65 | -0.39 | 36.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.1% | +11.6pp | +26.2% | ✗ |
+| 2023-07-07 | $97.42 | Raytheon Technologies Corporation, Q1 2023 results | 2.65 | -0.38 | 20.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.9% | +10.2pp | +27.6% | ✗ |
+| 2023-07-14 | $96.17 | Raytheon Technologies Corporation, Q1 2023 results | 2.65 | -0.36 | 14.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +60.4% | +18.2pp | +30.2% | ✗ |
+| 2023-07-21 | $96.39 | Raytheon Technologies Corporation, Q1 2023 results | 2.65 | -0.36 | 15.70x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +62.4% | +20.2pp | +30.9% | ✗ |
+| 2023-07-26 | $86.30 | RTX Corporation, quarterly segment results recast into three segments | 2.35 | -0.45 | 4.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +87.5% | +44.6pp | +47.2% | ✗ |
+| 2023-08-04 | $84.55 | RTX Corporation, quarterly segment results recast into three segments | 2.35 | -0.42 | 3.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +92.0% | +47.6pp | +51.3% | ✗ |
+| 2023-08-11 | $86.84 | RTX Corporation, quarterly segment results recast into three segments | 2.35 | -0.46 | 4.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +84.0% | +38.1pp | +48.2% | ✗ |
+| 2023-08-18 | $85.80 | RTX Corporation, quarterly segment results recast into three segments | 2.35 | -0.44 | 4.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +87.1% | +36.5pp | +50.9% | ✗ |
+| 2023-08-25 | $84.69 | RTX Corporation, quarterly segment results recast into three segments | 2.35 | -0.42 | 3.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +90.5% | +41.3pp | +53.8% | ✗ |
+| 2023-09-01 | $86.28 | RTX Corporation, quarterly segment results recast into three segments | 2.35 | -0.45 | 4.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +89.7% | +43.6pp | +51.7% | ✗ |
+| 2023-09-08 | $83.48 | RTX Corporation, quarterly segment results recast into three segments | 2.35 | -0.38 | 3.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +90.8% | +42.0pp | +57.7% | ✗ |
+| 2023-09-15 | $75.80 | RTX Corporation, quarterly segment results recast into three segments | 2.35 | -0.38 | 2.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +115.6% | +63.7pp | +74.6% | ✗ |
+| 2023-09-22 | $71.58 | RTX Corporation, quarterly segment results recast into three segments | 2.35 | -0.18 | 1.62x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +129.8% | +71.6pp | +86.0% | ✗ |
+| 2023-09-29 | $71.97 | RTX Corporation, quarterly segment results recast into three segments | 2.35 | -0.18 | 1.65x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +134.4% | +75.8pp | +86.1% | ✗ |
+| 2023-10-06 | $69.77 | RTX Corporation, quarterly segment results recast into three segments | 2.35 | -0.13 | 1.47x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +149.2% | +89.5pp | +93.2% | ✗ |
+| 2023-10-13 | $73.25 | RTX Corporation, quarterly segment results recast into three segments | 2.35 | -0.22 | 1.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +123.8% | +66.8pp | +85.1% | ✗ |
+| 2023-10-20 | $72.55 | RTX Corporation, quarterly segment results recast into three segments | 2.35 | -0.20 | 1.71x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +128.5% | +65.7pp | +87.8% | ✗ |
+| 2023-10-25 | $78.41 | RTX Corporation, Q3 2023 results | 1.35 | -1.42 | 2.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +134.3% | +68.7pp | +74.9% | ✗ |
+| 2023-11-03 | $82.72 | RTX Corporation, Q3 2023 results | 1.35 | -1.53 | 3.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +120.1% | +59.7pp | +67.3% | ✗ |
+| 2023-11-10 | $82.22 | RTX Corporation, Q3 2023 results | 1.35 | -1.52 | 3.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +123.9% | +66.0pp | +69.7% | ✗ |
+| 2023-11-17 | $79.68 | RTX Corporation, Q3 2023 results | 1.35 | -1.46 | 2.61x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +126.0% | +75.2pp | +76.5% | ✗ |
+| 2023-11-24 | $79.98 | RTX Corporation, Q3 2023 results | 1.35 | -1.46 | 2.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +123.0% | +73.0pp | +77.2% | ✗ |
+| 2023-12-01 | $82.32 | RTX Corporation, Q3 2023 results | 1.35 | -1.52 | 3.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +110.4% | +59.1pp | +73.1% | ✗ |
+| 2023-12-08 | $81.32 | RTX Corporation, Q3 2023 results | 1.35 | -1.50 | 2.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +117.3% | +65.6pp | +76.5% | ✗ |
+| 2023-12-15 | $80.28 | RTX Corporation, Q3 2023 results | 1.35 | -1.47 | 2.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +133.3% | +85.6pp | +80.3% | ✗ |
+| 2023-12-22 | $83.23 | RTX Corporation, Q3 2023 results | 1.35 | -1.54 | 3.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +129.3% | +81.7pp | +75.5% | ✗ |
+| 2023-12-29 | $84.14 | RTX Corporation, Q3 2023 results | 1.35 | -1.57 | 3.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +125.3% | +77.6pp | +74.9% | ✗ |
+| 2024-01-05 | $85.38 | RTX Corporation, Q3 2023 results | 1.35 | -1.60 | 3.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +126.5% | +76.5pp | +73.6% | ✗ |
+| 2024-01-12 | $86.33 | RTX Corporation, Q3 2023 results | 1.35 | -1.61 | 4.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +130.5% | +81.7pp | +73.3% | ✗ |
+| 2024-01-19 | $85.53 | RTX Corporation, Q3 2023 results | 1.35 | -1.60 | 3.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +142.1% | +95.8pp | +76.5% | ✗ |
+| 2024-01-24 | $89.49 | RTX Corporation, Q4 and full-year 2023 results | 2.50 | -0.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +124.7% | +79.7pp | +70.0% | ✗ |
+| 2024-02-02 | $91.98 | RTX Corporation, Q4 and full-year 2023 results | 2.50 | -0.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +124.2% | +80.6pp | +67.2% | ✗ |
+| 2024-02-09 | $90.51 | RTX Corporation, Q4 and full-year 2023 results | 2.50 | -0.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +122.5% | +81.1pp | +71.4% | ✗ |
+| 2024-02-16 | $91.01 | RTX Corporation, Q4 and full-year 2023 results | 2.50 | -0.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +125.5% | +86.1pp | +71.8% | ✗ |
+| 2024-02-23 | $90.01 | RTX Corporation, Q4 and full-year 2023 results | 2.50 | -0.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +130.2% | +93.0pp | +75.4% | ✗ |
+| 2024-03-01 | $89.80 | RTX Corporation, Q4 and full-year 2023 results | 2.50 | -0.81 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +131.5% | +94.9pp | +77.2% | ✗ |
+| 2024-03-08 | $90.88 | RTX Corporation, Q4 and full-year 2023 results | 2.50 | -0.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +136.6% | +102.4pp | +76.8% | ✗ |
+| 2024-03-15 | $92.93 | RTX Corporation, Q4 and full-year 2023 results | 2.50 | -0.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +125.7% | +93.3pp | +74.5% | ✗ |
+| 2024-03-22 | $95.54 | RTX Corporation, Q4 and full-year 2023 results | 2.50 | -0.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +112.9% | +85.7pp | +71.2% | ✗ |
+| 2024-03-28 | $97.53 | RTX Corporation, Q4 and full-year 2023 results | 2.50 | -0.88 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +99.9% | +75.9pp | +68.9% | ✗ |
+| 2024-04-05 | $101.69 | RTX Corporation, Q4 and full-year 2023 results | 2.50 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +98.1% | +68.8pp | +63.2% | ✗ |
+| 2024-04-12 | $100.10 | RTX Corporation, Q4 and full-year 2023 results | 2.50 | -0.89 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +106.6% | +70.7pp | +67.3% | ✗ |
+| 2024-04-19 | $101.56 | RTX Corporation, Q4 and full-year 2023 results | 2.50 | -1.01 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +98.6% | +52.2pp | +66.1% | ✗ |
+| 2024-04-24 | $101.02 | RTX Corporation, Q1 2024 results | 2.70 | -0.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +77.7% | +33.5pp | +68.1% | ✗ |
+| 2024-05-03 | $101.40 | RTX Corporation, Q1 2024 results | 2.70 | -0.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +76.8% | +33.0pp | +68.6% | ✗ |
+| 2024-05-10 | $106.32 | RTX Corporation, Q1 2024 results | 2.70 | -0.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +70.6% | +26.1pp | +61.6% | ✗ |
+| 2024-05-17 | $104.18 | RTX Corporation, Q1 2024 results | 2.70 | -0.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +68.7% | +26.4pp | +65.8% | ✗ |
+| 2024-05-24 | $106.27 | RTX Corporation, Q1 2024 results | 2.70 | -0.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +71.6% | +28.0pp | +63.3% | ✗ |
+| 2024-05-31 | $107.81 | RTX Corporation, Q1 2024 results | 2.70 | -0.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +71.6% | +25.4pp | +61.6% | ✗ |
+| 2024-06-07 | $108.11 | RTX Corporation, Q1 2024 results | 2.70 | -0.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +72.4% | +31.5pp | +61.9% | ✗ |
+| 2024-06-14 | $104.23 | RTX Corporation, Q1 2024 results | 2.70 | -0.79 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +81.2% | +41.9pp | +68.7% | ✗ |
+| 2024-06-21 | $105.61 | RTX Corporation, Q1 2024 results | 2.70 | -0.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +80.8% | +41.0pp | +67.1% | ✗ |
+| 2024-06-28 | $100.39 | RTX Corporation, Q1 2024 results | 2.70 | -0.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +92.6% | +55.9pp | +76.6% | ✗ |
+| 2024-07-05 | $100.37 | RTX Corporation, Q1 2024 results | 2.70 | -0.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +103.8% | +66.9pp | +77.4% | ✗ |
+| 2024-07-12 | $101.28 | RTX Corporation, Q1 2024 results | 2.70 | -0.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +98.7% | +61.3pp | +76.8% | ✗ |
+| 2024-07-19 | $102.81 | RTX Corporation, Q1 2024 results | 2.70 | -0.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +93.4% | +55.3pp | +75.0% | ✗ |
+| 2024-07-26 | $113.95 | RTX Corporation, Q2 2024 results | 2.05 | -1.50 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +91.4% | +53.0pp | +58.7% | ✗ |
+| 2024-08-02 | $116.44 | RTX Corporation, Q2 2024 results | 2.05 | -1.52 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +89.4% | +46.5pp | +56.4% | ✗ |
+| 2024-08-09 | $116.15 | RTX Corporation, Q2 2024 results | 2.05 | -1.51 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +96.6% | +48.8pp | +57.9% | ✗ |
+| 2024-08-16 | $117.95 | RTX Corporation, Q2 2024 results | 2.05 | -1.51 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +93.6% | +50.9pp | +56.6% | ✗ |
+| 2024-08-23 | $118.52 | RTX Corporation, Q2 2024 results | 2.05 | -1.51 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +81.7% | +42.9pp | +56.9% | ✗ |
+| 2024-08-30 | $123.34 | RTX Corporation, Q2 2024 results | 2.05 | -1.55 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +76.1% | +37.0pp | +51.6% | ✗ |
+| 2024-09-06 | $118.44 | RTX Corporation, Q2 2024 results | 2.05 | -1.50 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +74.1% | +28.9pp | +58.6% | ✗ |
+| 2024-09-13 | $119.12 | RTX Corporation, Q2 2024 results | 2.05 | -1.51 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +70.5% | +31.9pp | +58.3% | ✗ |
+| 2024-09-20 | $118.15 | RTX Corporation, Q2 2024 results | 2.05 | -1.49 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +68.8% | +32.2pp | +60.3% | ✗ |
+| 2024-09-27 | $120.39 | RTX Corporation, Q2 2024 results | 2.05 | -1.52 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +61.8% | +24.3pp | +57.8% | ✗ |
+| 2024-10-04 | $124.91 | RTX Corporation, Q2 2024 results | 2.05 | -1.56 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +52.2% | +15.3pp | +52.4% | ✗ |
+| 2024-10-11 | $123.93 | RTX Corporation, Q2 2024 results | 2.05 | -1.54 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.5% | +17.6pp | +53.9% | ✗ |
+| 2024-10-18 | $125.92 | RTX Corporation, Q2 2024 results | 2.05 | -1.56 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +58.3% | +25.2pp | +51.9% | ✗ |
+| 2024-10-23 | $127.21 | RTX Corporation, Q3 2024 results | 3.30 | -0.31 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.4% | +20.4pp | +50.6% | ✗ |
+| 2024-11-01 | $118.75 | RTX Corporation, Q3 2024 results | 3.30 | -0.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +72.8% | +37.9pp | +61.7% | ✗ |
+| 2024-11-08 | $123.55 | RTX Corporation, Q3 2024 results | 3.30 | -0.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +57.8% | +32.4pp | +55.8% | ✗ |
+| 2024-11-15 | $118.53 | RTX Corporation, Q3 2024 results | 3.30 | -0.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +71.6% | +40.3pp | +62.8% | ✗ |
+| 2024-11-22 | $120.77 | RTX Corporation, Q3 2024 results | 3.30 | -0.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +62.1% | +43.7pp | +60.1% | ✗ |
+| 2024-11-29 | $121.83 | RTX Corporation, Q3 2024 results | 3.30 | -0.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +67.5% | +44.1pp | +59.0% | ✗ |
+| 2024-12-06 | $117.99 | RTX Corporation, Q3 2024 results | 3.30 | -0.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +79.5% | +57.3pp | +64.8% | ✗ |
+| 2024-12-13 | $117.75 | RTX Corporation, Q3 2024 results | 3.30 | -0.21 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +79.7% | +60.5pp | +65.6% | ✗ |
+| 2024-12-20 | $116.48 | RTX Corporation, Q3 2024 results | 3.30 | -0.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +77.9% | +52.3pp | +67.7% | ✗ |
+| 2024-12-27 | $116.71 | RTX Corporation, Q3 2024 results | 3.30 | -0.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +67.7% | - |
+| 2025-01-03 | $115.87 | RTX Corporation, Q3 2024 results | 3.30 | -0.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +69.0% | - |
+| 2025-01-10 | $115.11 | RTX Corporation, Q3 2024 results | 3.30 | -0.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +70.3% | - |
+| 2025-01-17 | $121.11 | RTX Corporation, Q3 2024 results | 3.30 | -0.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +61.8% | - |
+| 2025-01-24 | $125.31 | RTX Corporation, Q3 2024 results | 3.30 | -0.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +56.4% | - |
+| 2025-01-29 | $125.13 | RTX Corporation, Q4 and full-year 2024 results | 2.50 | -0.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +56.6% | - |
+| 2025-02-07 | $127.95 | RTX Corporation, Q4 and full-year 2024 results | 2.50 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +53.1% | - |
+| 2025-02-14 | $122.41 | RTX Corporation, Q4 and full-year 2024 results | 2.50 | -0.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +60.0% | - |
+| 2025-02-21 | $123.29 | RTX Corporation, Q4 and full-year 2024 results | 2.50 | -0.88 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +58.7% | - |
+| 2025-02-28 | $132.99 | RTX Corporation, Q4 and full-year 2024 results | 2.50 | -0.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +47.0% | - |
+| 2025-03-07 | $128.40 | RTX Corporation, Q4 and full-year 2024 results | 2.50 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +52.0% | - |
+| 2025-03-14 | $129.99 | RTX Corporation, Q4 and full-year 2024 results | 2.50 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +50.0% | - |
+| 2025-03-21 | $132.37 | RTX Corporation, Q4 and full-year 2024 results | 2.50 | -0.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +47.1% | - |
+| 2025-03-28 | $131.72 | RTX Corporation, Q4 and full-year 2024 results | 2.50 | -0.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +47.9% | - |
+| 2025-04-04 | $117.45 | RTX Corporation, Q4 and full-year 2024 results | 2.50 | -0.79 | 12.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +65.9% | - |
+| 2025-04-11 | $128.26 | RTX Corporation, Q4 and full-year 2024 results | 2.50 | -0.89 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +51.8% | - |
+| 2025-04-17 | $128.89 | RTX Corporation, Q4 and full-year 2024 results | 2.50 | -0.89 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +50.9% | - |
+| 2025-04-23 | $120.28 | RTX Corporation, Q1 2025 results | 2.20 | -1.11 | 17.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +61.9% | - |
+| 2025-05-02 | $130.21 | RTX Corporation, Q1 2025 results | 2.20 | -1.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +50.1% | - |
+| 2025-05-09 | $128.67 | RTX Corporation, Q1 2025 results | 2.20 | -1.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +52.4% | - |
+| 2025-05-16 | $135.48 | RTX Corporation, Q1 2025 results | 2.20 | -1.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +45.3% | - |
+| 2025-05-23 | $132.35 | RTX Corporation, Q1 2025 results | 2.20 | -1.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +49.2% | - |
+| 2025-05-30 | $136.48 | RTX Corporation, Q1 2025 results | 2.20 | -1.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +45.1% | - |
+| 2025-06-06 | $139.10 | RTX Corporation, Q1 2025 results | 2.20 | -1.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +42.9% | - |
+| 2025-06-13 | $145.69 | RTX Corporation, Q1 2025 results | 2.20 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +36.9% | - |
+| 2025-06-20 | $146.64 | RTX Corporation, Q1 2025 results | 2.20 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +36.3% | - |
+| 2025-06-27 | $144.66 | RTX Corporation, Q1 2025 results | 2.20 | -1.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +38.5% | - |
+| 2025-07-03 | $145.75 | RTX Corporation, Q1 2025 results | 2.20 | -1.31 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +37.7% | - |
+| 2025-07-11 | $146.87 | RTX Corporation, Q1 2025 results | 2.20 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +36.7% | - |
+| 2025-07-18 | $151.50 | RTX Corporation, Q1 2025 results | 2.20 | -1.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +32.7% | - |
+| 2025-07-23 | $156.49 | RTX Corporation, Q2 2025 results | 2.80 | -0.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +28.6% | - |
+| 2025-08-01 | $156.81 | RTX Corporation, Q2 2025 results | 2.80 | -0.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +27.8% | - |
+| 2025-08-08 | $154.86 | RTX Corporation, Q2 2025 results | 2.80 | -0.76 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +28.7% | - |
+| 2025-08-15 | $154.09 | RTX Corporation, Q2 2025 results | 2.80 | -0.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +28.5% | - |
+| 2025-08-22 | $156.24 | RTX Corporation, Q2 2025 results | 2.80 | -0.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +26.0% | - |
+| 2025-08-29 | $158.60 | RTX Corporation, Q2 2025 results | 2.80 | -0.76 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +23.6% | - |
+| 2025-09-05 | $157.52 | RTX Corporation, Q2 2025 results | 2.80 | -0.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +24.1% | - |
+| 2025-09-12 | $155.85 | RTX Corporation, Q2 2025 results | 2.80 | -0.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +25.3% | - |
+| 2025-09-19 | $158.24 | RTX Corporation, Q2 2025 results | 2.80 | -0.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +23.5% | - |
+| 2025-09-26 | $163.35 | RTX Corporation, Q2 2025 results | 2.80 | -0.79 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +19.8% | - |
+| 2025-10-03 | $166.58 | RTX Corporation, Q2 2025 results | 2.80 | -0.81 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +18.0% | - |
+| 2025-10-10 | $157.70 | RTX Corporation, Q2 2025 results | 2.80 | -0.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +25.4% | - |
+| 2025-10-17 | $157.95 | RTX Corporation, Q2 2025 results | 2.80 | -0.73 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +25.9% | - |
+| 2025-10-22 | $177.98 | RTX Corporation, Q3 2025 results | 2.65 | -1.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +12.1% | - |
+| 2025-10-31 | $178.50 | RTX Corporation, Q3 2025 results | 2.65 | -1.09 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +12.0% | - |
+| 2025-11-07 | $176.97 | RTX Corporation, Q3 2025 results | 2.65 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +13.2% | - |
+| 2025-11-14 | $175.57 | RTX Corporation, Q3 2025 results | 2.65 | -1.06 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +14.3% | - |
+| 2025-11-21 | $169.68 | RTX Corporation, Q3 2025 results | 2.65 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +19.0% | - |
+| 2025-11-28 | $174.91 | RTX Corporation, Q3 2025 results | 2.65 | -1.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +16.2% | - |
+| 2025-12-05 | $171.10 | RTX Corporation, Q3 2025 results | 2.65 | -1.01 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +18.9% | - |
+| 2025-12-12 | $178.66 | RTX Corporation, Q3 2025 results | 2.65 | -1.05 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +13.4% | - |
+| 2025-12-19 | $182.01 | RTX Corporation, Q3 2025 results | 2.65 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +13.8% | - |
+| 2025-12-26 | $185.17 | RTX Corporation, Q3 2025 results | 2.65 | -1.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $187.25 | RTX Corporation, Q3 2025 results | 2.65 | -0.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $188.50 | RTX Corporation, Q3 2025 results | 2.65 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $201.92 | RTX Corporation, Q3 2025 results | 2.65 | -1.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $195.93 | RTX Corporation, Q3 2025 results | 2.65 | -1.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-28 | $199.46 | RTX Corporation, Q4 and full-year 2025 results | 2.70 | -0.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $198.66 | RTX Corporation, Q4 and full-year 2025 results | 2.70 | -0.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $200.06 | RTX Corporation, Q4 and full-year 2025 results | 2.70 | -0.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $204.92 | RTX Corporation, Q4 and full-year 2025 results | 2.70 | -0.68 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $202.62 | RTX Corporation, Q4 and full-year 2025 results | 2.70 | -0.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $209.76 | RTX Corporation, Q4 and full-year 2025 results | 2.70 | -0.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $204.52 | RTX Corporation, Q4 and full-year 2025 results | 2.70 | -0.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $198.16 | RTX Corporation, Q4 and full-year 2025 results | 2.70 | -0.63 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $189.71 | RTX Corporation, Q4 and full-year 2025 results | 2.70 | -0.57 | 123.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $196.21 | RTX Corporation, Q4 and full-year 2025 results | 2.70 | -0.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $201.56 | RTX Corporation, Q4 and full-year 2025 results | 2.70 | -0.64 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $196.42 | RTX Corporation, Q4 and full-year 2025 results | 2.70 | -0.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-22 | $180.91 | RTX Corporation, Q1 2026 results | 2.50 | -0.69 | 14.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $173.99 | RTX Corporation, Q1 2026 results | 2.50 | -0.64 | 8.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $176.09 | RTX Corporation, Q1 2026 results | 2.50 | -0.65 | 9.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $171.18 | RTX Corporation, Q1 2026 results | 2.50 | -0.61 | 6.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $177.01 | RTX Corporation, Q1 2026 results | 2.50 | -0.66 | 9.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $179.66 | RTX Corporation, Q1 2026 results | 2.50 | -0.68 | 11.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $180.99 | RTX Corporation, Q1 2026 results | 2.50 | -0.69 | 13.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $183.53 | RTX Corporation, Q1 2026 results | 2.50 | -0.71 | 16.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $185.60 | RTX Corporation, Q1 2026 results | 2.50 | -0.72 | 20.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $187.99 | RTX Corporation, Q1 2026 results | 2.50 | -0.74 | 31.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $199.25 | RTX Corporation, Q1 2026 results | 2.50 | -0.81 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $195.93 | RTX Corporation, Q1 2026 results | 2.50 | -0.79 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $193.51 | RTX Corporation, Q1 2026 results | 2.50 | -0.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $212.79 | RTX Corporation, Q2 2026 results | 2.65 | -0.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $215.22 | RTX Corporation, Q2 2026 results | 2.65 | -0.73 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $223.03 | RTX Corporation, Q2 2026 results | 2.65 | -0.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $222.97 | RTX Corporation, Q2 2026 results | 2.65 | -0.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $209.91 | RTX Corporation, Q2 2026 results | 2.65 | -0.69 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $211.71 | RTX Corporation, Q2 2026 results | 2.65 | -0.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $200.79 | RTX Corporation, Q2 2026 results | 2.65 | -0.63 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $197.68 | RTX Corporation, Q2 2026 results | 2.65 | -0.61 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $194.00 | RTX Corporation, Q2 2026 results | 2.65 | -0.59 | 81.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $189.40 | RTX Corporation, Q2 2026 results | 2.65 | -0.56 | 23.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $184.68 | RTX Corporation, Q2 2026 results | 2.65 | -0.52 | 13.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $185.97 | RTX Corporation, Q2 2026 results | 2.65 | -0.53 | 15.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $193.92 | RTX Corporation, Q2 2026 results | 2.65 | -0.59 | 77.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-21 | $191.60 | RTX Corporation, Q3 2026 results | 2.65 | -0.54 | 29.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $199.80 | RTX Corporation, Q3 2026 results | 2.65 | -0.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $189.53 | RTX Corporation, Q3 2026 results | 2.65 | -0.53 | 21.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $198.58 | RTX Corporation, Q3 2026 results | 2.65 | -0.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $190.17 | RTX Corporation, Q3 2026 results | 2.65 | -0.53 | 20.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $198.48 | RTX Corporation, Q3 2026 results | 2.65 | -0.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $206.26 | RTX Corporation, Q3 2026 results | 2.65 | -0.63 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $206.04 | RTX Corporation, Q3 2026 results | 2.65 | -0.62 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $201.70 | RTX Corporation, Q3 2026 results | 2.65 | -0.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |

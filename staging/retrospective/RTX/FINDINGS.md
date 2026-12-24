@@ -1,6 +1,6 @@
 # RTX retrospective findings (hindsight)
 
-The 2010-2013, the 2014-2017 and the 2018-2021 dates have their own parts after it. This first part holds the patterns seen in `outcome.json` for the 105 RTX weekly dates from 2008-01-04 to 2009-12-31, all United Technologies Corporation (NYSE: UTX). They are **labels and
+The 2010-2013, the 2014-2017, the 2018-2021 and the 2022-2026 dates have their own parts after it, and a last part covers all years. This first part holds the patterns seen in `outcome.json` for the 105 RTX weekly dates from 2008-01-04 to 2009-12-31, all United Technologies Corporation (NYSE: UTX). They are **labels and
 hypotheses**: never feed them back into the method or the fact sheet, and never into another ticker's. The batch was scored only after its point-in-time build, validation outputs,
 README section and firewall result were committed and pushed (ea05da4ec, abdacc752, 744775272, 3ec5be563, fff35f5eb), on 2026-12-24. The one-line 2026 profile that `retro_tool outcome` copies into each `outcome.json`
 (`profile_drift`: today DURABLE, risk 1; then CYCLICAL, risk 2) was first seen there. Every date has its 6-month, 1-, 2- and 3-year horizons, with the dividends paid in each. The 15%/yr hurdle is
@@ -444,3 +444,155 @@ Deepest fall inside the two-year window: -33.9% to -22.8%.
 multiple in its lowest tenth. After a spin-off or a large merger, wait for a full year on the share's own basis: 2021's RICH came from a year too old to say much.
 
 **Limits.** One company, one crash and one recovery. The four dates below the floor are two moments. The windows of 99 dates, 2018-03-23 to 2020-02-07, hold the same fall of 52%. Weekly rows share almost all of their windows. The 2019 result and the 2020 result are each a single bet, counted many times.
+
+# 2022-2026 (hindsight)
+
+Patterns in `outcome.json` for the 259 weekly dates from 2022-01-07 to 2026-12-18: Raytheon Technologies Corporation (NYSE: RTX) to 2023-07-14, RTX Corporation from 2023-07-21. They were scored on 2026-12-24, on closes to 2026-12-23, only after the build, validation outputs, README section and
+firewall result were committed and pushed (2cefd5223, 83085458f, 8be3503d3). 155 dates have a two-year horizon (to 2024-12-20). 52 more have a one-year horizon only (2024-12-27 to 2025-12-19), and the 52 dates of 2025-12-26 to 2026-12-18 have no one-year result yet.
+The tables come from `retro/generators/rtx/findings_tables.py 2022,2023,2024,2025,2026`.
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2022-01-07 to 2022-12-30) | 52 | +18.9% | -5.1% to +56.6% | 10 | 2 | -1.5% | 41 |
+| FY21E $4.06 (2022-01-07 to 2022-01-21) | 3 | -0.6% | -1.6% to +3.2% | 0 | 0 | -0.5% | 3 |
+| FY22E $2.58 (2022-01-26 to 2022-12-30) | 49 | +20.1% | -5.1% to +56.6% | 10 | 2 | -1.6% | 38 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-21) | 3 | -0.6% | -1.6% to +3.2% | 0 | 0 | -0.5% | 3 |
+| latest print Q4 2021 (2022-01-26 to 2022-04-22) | 13 | +0.5% | -5.1% to +6.6% | 0 | 0 | -9.6% | 13 |
+| latest print Q1 2022 (2022-04-27 to 2022-07-22) | 13 | +15.1% | +7.2% to +22.8% | 0 | 0 | -5.7% | 13 |
+| latest print Q2 2022 (2022-07-27 to 2022-10-21) | 13 | +45.4% | +27.6% to +56.6% | 8 | 2 | +6.9% | 4 |
+| latest print Q3 2022 (2022-10-26 to 2022-12-30) | 10 | +26.7% | +18.9% to +43.5% | 2 | 0 | +7.6% | 8 |
+
+Three years: 32 of 52 cleared, 41 beat SPY; range +20.2% to +113.4%.
+One year: -16.2% to +15.7%. Two years against SPY: -39.2 to +5.3 points.
+Deepest fall inside the two-year window: -33.9% to -33.7%.
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2023-01-06 to 2023-12-29) | 48 | +54.9% | +16.0% to +134.3% | 40 | 31 | +26.7% | 7 |
+| class FAIR, legacy tier WATCHLIST (2023-09-22 to 2023-10-20) | 4 | +134.4% | +128.5% to +149.2% | 4 | 4 | +87.8% | 0 |
+| FY22E $2.58 (2023-01-06 to 2023-01-20) | 3 | +24.2% | +16.0% to +33.4% | 1 | 0 | +9.8% | 2 |
+| FY23E $3.51 (2023-01-25 to 2023-12-29) | 49 | +60.4% | +24.6% to +149.2% | 43 | 35 | +30.2% | 5 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-20) | 3 | +24.2% | +16.0% to +33.4% | 1 | 0 | +9.8% | 2 |
+| latest print Q4 2022 (2023-01-25 to 2023-04-21) | 13 | +32.2% | +24.6% to +44.7% | 7 | 2 | +15.1% | 5 |
+| latest print Q1 2023 (2023-04-26 to 2023-07-21) | 13 | +48.2% | +33.2% to +62.4% | 13 | 10 | +25.7% | 0 |
+| latest print Q2 2023 (2023-07-26 to 2023-10-20) | 13 | +92.0% | +84.0% to +149.2% | 13 | 13 | +57.7% | 0 |
+| latest print Q3 2023 (2023-10-25 to 2023-12-29) | 10 | +125.3% | +110.4% to +134.3% | 10 | 10 | +75.5% | 0 |
+
+Three years: 51 of the 51 dates with one cleared and beat SPY; range +86.2% to +177.8%.
+One year: -14.4% to +82.5%. Two years against SPY: -40.9 to +89.5 points.
+Deepest fall inside the two-year window: -33.7% to -16.2%.
+
+## 2024 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2024-01-05 to 2024-12-20) | 51 | +81.2% | +52.2% to +142.1% | 51 | 51 | +65.6% | 0 |
+| FY23E $3.51 (2024-01-05 to 2024-01-19) | 3 | +130.5% | +126.5% to +142.1% | 3 | 3 | +73.6% | 0 |
+| FY24E $2.23 (2024-01-24 to 2024-12-20) | 48 | +80.8% | +52.2% to +136.6% | 48 | 48 | +64.8% | 0 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-19) | 3 | +130.5% | +126.5% to +142.1% | 3 | 3 | +73.6% | 0 |
+| latest print Q4 2023 (2024-01-24 to 2024-04-19) | 13 | +124.2% | +98.1% to +136.6% | 13 | 13 | +71.2% | 0 |
+| latest print Q1 2024 (2024-04-24 to 2024-07-19) | 13 | +77.7% | +68.7% to +103.8% | 13 | 13 | +68.1% | 0 |
+| latest print Q2 2024 (2024-07-26 to 2024-10-18) | 13 | +74.1% | +52.2% to +96.6% | 13 | 13 | +56.9% | 0 |
+| latest print Q3 2024 (2024-10-23 to 2024-12-20) | 9 | +71.6% | +54.4% to +79.7% | 9 | 9 | +61.7% | 0 |
+
+One year: +18.0% to +58.6%. Two years against SPY: +15.3 to +102.4 points.
+Deepest fall inside the two-year window: -20.1% to -16.2%.
+
+## 2025 and 2026 (no two-year horizon yet)
+
+All 104 dates without a two-year horizon are RICH and AVOID. The 52 with one year behind them (2024-12-27 to 2025-12-19) returned a median of +35.5% in it (+8.7% to +69.4%), and 47 beat SPY. The call is not scored on one year, but so far it points the wrong way again.
+
+## What the 2022-2026 labels suggest (hypotheses only)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Call held |
+|---|---|---|---|---|---|---|
+| CHEAP | 0 | | | | | |
+| FAIR (tier WATCHLIST) | 4 | +134.4% | +128.5% to +149.2% | 4 | 4 | 0 |
+| RICH (tier AVOID) | 151 | +54.4% | -5.1% to +142.1% | 101 | 84 | 48 |
+| all dates | 155 | +54.5% | -5.1% to +149.2% | 105 | 88 | 48 |
+
+- **The model failed on this range.** It said RICH on 255 of 259 dates, and 48 of the 155 scored calls held: 41 in 2022, 7 in 2023, none in 2024. The shares went from about $70 in October 2023 to about $200 by the end of 2026.
+- **RICH held in 2022 for a reason it didn't give.** The two-year windows of early 2022 end in the fall that followed the powder-metal charge. SPY also did better than RTX from almost every date of that year.
+- **The label could not turn.** The price stood at or above the 70th percentile of its own ten years on every date, because those years hold the old company at 13-20x. BASE never passed the 15% hurdle, because the ten-year share history reads the Raytheon merger as dilution. The README says both before any outcome.
+- **The EPS basis is not the culprit.** On the company's adjusted EPS throughout, history and guides, 5 of 259 classes change. What the model lacked was the recovery itself: reported EPS went from $2.23 to $4.96 in two years (+49% a year), and no guide in the model's basis announced it.
+- **The low was visible in the price, not in the class.** The four FAIR dates of September and October 2023, $70-73 a week or more after the charge was sized, returned +128% to +149%. They were among the best of the range, and the only ones where the model eased.
+- **Inside the range the P/E percentile ranked best:** its rank correlation with the two-year return is -0.44, and -0.93 and -0.82 in the two halves (to 2023-09-08, and after). Below the 80th percentile 27 of 27 dates cleared the hurdle and beat SPY; at the 95th or above, 41 of 83 did.
+- **Distance to the EPP floor said nothing overall** (-0.10), because the EPS under the floor jumps with each Q4 release. Inside the halves it ranked well (-0.68, -0.87).
+- **The signals had the wrong sign for the fifth range running** (-0.24).
+- **Agreement among the variants was no comfort:** all eight agreed on 149 scored dates, and 48 held.
+
+**What could be used from this, once tested elsewhere:** after a merger or a spin-off that changes what the share is, don't act on RICH or CHEAP until the ten-year window holds mostly years of the new company. Read the percentile against the share's own recent years instead: a window from April 2020 alone puts 30 dates of 2023 at FAIR or CHEAP.
+And when a sized one-off charge takes the price to the bottom of that range while the company keeps its guide without the charge, treat it as a date to look at, whatever the class says.
+
+**Limits.** One company, one fall and one long rise in a strong market for defense and air travel. 67 of the 155 windows start after the powder-metal 8-K and hold the same recovery. The window from April 2020 was tried before the outcomes as a sensitivity, but choosing it now would be fitting.
+
+# Across 2008-2026 (hindsight)
+
+The whole series: 961 weekly dates, 2008-01-04 to 2026-12-18, of which 857 have a two-year horizon (to 2024-12-20). It was United Technologies Corporation (UTX) to 2020-04-02, Raytheon Technologies Corporation (RTX) to 2023-07-16 and RTX Corporation since. The numbers come from `python3 retro/tools/all_years_summary.py RTX`;
+`--check` proves that the tables still match the archive. All of it is outcome-derived: never an input.
+
+**30 dates of 2020 are refused and stand in no table** (`GATE.md`). From the distribution of Carrier and Otis on 2020-04-03 to the 8-K of 2020-10-27, no filing gave a full year's EPS without them: 2020-04-03, 04-09, 04-17, 04-24, 05-01, 05-08, 05-15, 05-22, 05-29, 06-05, 06-12, 06-19, 06-26, 07-02, 07-10, 07-17, 07-24, 07-29, 08-07, 08-14,
+08-21, 08-28, 09-04, 09-11, 09-18, 09-25, 10-02, 10-09, 10-16 and 10-23. The share stood at $50 to $72 on them, near the low of these years. So 2020 has 23 dates, and the results below leave out one of the best times to buy.
+
+**How the calls held over two years.** "The same call on every date" is what the label would have scored if it had been given every week.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 190 | 147 (77%) | 46% | +42.5% | +10.6 | 70% |
+| FAIR | 75 | 46 (61%) | 54% | +28.9% | -6.2 | 23% |
+| RICH | 592 | 374 (63%) | 54% | +17.1% | -6.7 | 31% |
+| All | 857 | 567 (66%) |  | +20.5% | -4.6 | 39% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 46.67-75.10 | 50/2/0 | +10.2% | +18.8 | 13 | 50 of 52 |
+| 2009 | 38.54-70.36 | 30/1/22 | +58.3% | +15.3 | 34 | 34 of 53 |
+| 2010 | 64.29-79.50 | 4/11/37 | +14.4% | -10.8 | 1 | 39 of 52 |
+| 2011 | 67.45-90.35 | 22/14/16 | +19.2% | -5.0 | 22 | 48 of 52 |
+| 2012 | 72.02-85.48 | 26/14/12 | +46.0% | +3.6 | 52 | 40 of 52 |
+| 2013 | 84.98-113.80 | 3/17/33 | +18.4% | -13.3 | 12 | 49 of 53 |
+| 2014 | 99.94-119.65 | 0/1/51 | -6.1% | -17.9 | 0 | 52 of 52 |
+| 2015 | 87.30-124.11 | 1/0/52 | +15.9% | -6.8 | 8 | 39 of 53 |
+| 2016 | 85.63-110.65 | 0/0/52 | +30.2% | -4.2 | 18 | 33 of 52 |
+| 2017 | 109.55-127.57 | 0/0/52 | +17.7% | -5.2 | 1 | 41 of 52 |
+| 2018 | 105.34-142.08 | 2/4/46 | -10.4% | -29.2 | 0 | 46 of 52 |
+| 2019 | 107.02-150.28 | 37/3/12 | +9.1% | -39.0 | 0 | 12 of 52 |
+| 2020 | 52.34-156.83 | 12/3/8 | +40.5% | +2.5 | 15 | 20 of 23 |
+| 2021 | 65.50-91.86 | 3/1/48 | +16.7% | +10.8 | 12 | 16 of 52 |
+| 2022 | 81.86-104.27 | 0/0/52 | +17.9% | -16.1 | 10 | 41 of 52 |
+| 2023 | 69.77-102.46 | 0/4/48 | +55.2% | +14.4 | 44 | 7 of 52 |
+| 2024 | 85.38-127.21 | 0/0/51 | +81.2% | +48.8 | 51 | 0 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 204 | +33.8% | +7.4 | 70% |
+| tier ACCUMULATE | 116 | +30.7% | -3.4 | 31% |
+| tier WATCHLIST | 126 | +17.6% | -6.9 | 17% |
+| tier AVOID | 411 | +16.0% | -8.0 | 32% |
+| price below the EPP floor | 62 | +63.8% | +22.4 | 100% |
+| price above the EPP floor | 795 | +18.4% | -6.0 | 34% |
+| CHEAP on the highest EPS of the history | 171 | +40.5% | +9.6 | 69% |
+| CHEAP on a lower EPS | 19 | +70.4% | +23.0 | 79% |
+| label holds in every robustness variant | 591 | +20.3% | -3.9 | 42% |
+| label changes in some variant | 266 | +20.8% | -6.1 | 31% |
+
+- **CHEAP carried information, RICH little.** CHEAP was right on 77% of its dates against 46% for the same call every week. RICH was right on 63% against 54%, and that edge comes from 2010-2018. From 2021 to 2024 it was right on 61 of 199.
+- **Two periods hold almost all of CHEAP's gains:** 2008-2009 (80 dates, near the low of the crash) and 2011-2012 (48). In 2019 CHEAP was wrong on all 37 dates: it rested on the bought growth of Rockwell Collins. No date since January 2021 is CHEAP.
+- **Below the EPP floor the record is clean:** 62 of 62 dates beat SPY, median +63.8%. They are 27 dates of 2008, 28 of 2009, one of 2011, two of 2016 and four of 2020: a handful of falls, not 62 independent cases. Above the floor 34% beat SPY.
+- **The price's place in its own history ranked the return best, the operating signals worst.** Rank correlation with the two-year return over all dates: P/E percentile -0.28, EPP gap -0.16, ratio B -0.12, adjusted gap +0.25 (the right sign for each). The proxy composite is -0.33, the wrong sign, and wrong in 15 of 17 years: good quarters came late in each cycle.
+- **The highest P/E is not the same warning in every state of earnings.** RICH on the highest EPS of the history returned a median of +3.0% and was right on 77% of its dates. RICH on a lower EPS, when earnings were still recovering, returned +27.5% and was right on 51%.
+- **The tier adds nothing to the class.** AVOID and WATCHLIST returned about the same (+16.0% and +17.6%).
+- **Agreement among the eight variants is no filter:** the median return is the same with it and without it.
+
+**What could be used from this, once tested on other companies:**
+
+1. A price below the EPP floor is the one state to act on: rare (62 dates in 19 years), and it always beat the index here.
+2. Treat CHEAP that rests on growth from a purchase as no call (2019), and RICH as weak evidence while EPS is below its own high (2021-2024).
+3. After a merger or spin-off, discount every label until the window holds mostly the new company's years. That covers 2020 to at least 2026 here.
+4. On the last date, 2026-12-18, the state is RICH and AVOID at $201.70: 40.7x reported EPS, the 91st percentile, 85% above the floor. EPS is at the high of its history, the state in which RICH was right on 77% of its dates over the full series. The label's own record since 2021 argues for a small weight on it.
+
+**Limits.** One company that changed its business in 2015, 2018 and 2020. Weekly rows share most of their windows, so 857 dates are about nine independent two-year periods. The last 104 dates have no two-year result: the 52 with one year behind them returned a median of +35.5%, and 47 beat SPY, all of them RICH.
