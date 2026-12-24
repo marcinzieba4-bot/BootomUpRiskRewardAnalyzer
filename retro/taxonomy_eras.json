@@ -8234,6 +8234,21 @@
     "note": "an Intuit product, brand or segment name (INTU 2010-2013); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 46 hits, all returned; searched 2026-12-24): the FY2011 10-K, 0000896878-11-000093 accepted 2011-09-14 14:52 ET; no other ticker's fact sheet, builder or template contains it"
    },
    {
+    "term": "QuickBooks Connect",
+    "first_seen": "2014-11-21",
+    "note": "an Intuit product, brand or segment name (INTU 2014-2017); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to June 2019; 3 hits, all returned; searched 2026-12-24): the Q1 FY15 release, 0000896878-14-000184 accepted 2014-11-20 16:02 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Mint Bills",
+    "first_seen": "2015-02-20",
+    "note": "an Intuit product, brand or segment name (INTU 2014-2017); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to June 2019; 12 hits, all returned; searched 2026-12-24): the 10-Q of January 2015, 0000896878-15-000034 accepted 2015-02-19 16:13 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Strategic Partner Group",
+    "first_seen": "2017-08-23",
+    "note": "an Intuit product, brand or segment name (INTU 2014-2017); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to June 2019; 11 hits, all returned; searched 2026-12-24): the Q4 FY17 release, 0000896878-17-000117 accepted 2017-08-22 16:03 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
     "term": "KEYTRUDA",
     "first_seen": "2014-10-27",
     "approx": true,
