@@ -28,7 +28,7 @@ The method r2 inputs map as follows (retro/README.md, "SAP"):
 Output goes to staging/retrospective/SAP until the series is added to the archive (--out archive/retrospective/SAP).
 
 Usage
-  python3 retro/build_sap.py --weekly 2008-01-01 2017-12-31
+  python3 retro/build_sap.py --weekly 2008-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SAP/20*/ --no-index
 """
 import argparse
