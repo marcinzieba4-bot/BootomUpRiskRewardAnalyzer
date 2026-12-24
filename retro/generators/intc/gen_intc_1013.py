@@ -662,7 +662,7 @@ for pr_, v in ((Q409, NV[0]), (Q410, NV[1]), (Q411, NV[2]), (Q412, NV[3])):
     y = str(a["fy"])
     assert round(v["revenue_usd_b"][y], 6) == a["revenue_usd_b"] and v["diluted_shares_m"][y] == a["diluted_shares_m"], y
     assert v["eps_normalized"][y] == a["eps_normalized"] or (y == "2010" and (a["eps_normalized"], v["eps_normalized"][y]) == (2.05, 2.01))
-Q410["fy_actual"]["normalization_note"] += " until the FY2010 10-K ($2.01 after the chipset design issue's charge)"
+Q410["fy_actual"]["normalization_note"] += " until the FY2010 10-K"   # the 10-K's $2.01 and the charge are not public yet
 
 # ── guides: the next quarter's revenue, a dollar level, read against the year-ago quarter from its own release (the NVDA level rule) ─
 G = []
