@@ -30,7 +30,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | RTX | 2010-2013 | session_01XUZFMkzZRUSdAx6fKc7rBX | 12-24 02:11 | merged 12-24: 209 dates, RICH 98, FAIR 56, CHEAP 55 |
 | SIE | 2010-2013 | session_01XUZFMnJt1dQqSDoqDAPieq | 12-24 02:11 | merged 12-24: 209 dates, CHEAP 141, RICH 58, FAIR 10 (FY2008 excluded holds 37) |
 | SU | 2010-2013 | session_01XUZFMmxnnooTScmzSNjwJs | 12-24 02:25 | merged 12-24: 209 dates, RICH 124, FAIR 71, CHEAP 14; tradingsat.com removed from both ranges (one class moved, 2011-07-29) |
-| AIR | 2010-2013 | session_01XUZFMkbohdphsivegFjc5a | 12-24 02:25 | running |
+| AIR | 2010-2013 | session_01XUZFMkbohdphsivegFjc5a | 12-24 02:25 | merged 12-24: 209 dates, RICH 126, CHEAP 69, FAIR 14; 2008-2009 rebuilt on the regulator's documents (0 classes moved; 2006 kept would move 62) |
 | RHM | 2010-2013 | session_01XUZFMiMbsd7A1UhLCLYi4o | 12-24 02:25 | merged 12-24: 209 dates, CHEAP 202, RICH 5, FAIR 2 (FY2009 excluded as a loss; 72 if kept at a derived figure) |
 | MBG | 2010-2013 | session_01XUZFMnN5zffFNRDHCRvptg | 12-24 02:25 | merged 12-24: 209 dates, CHEAP 209 (FY2008 out holds 61) |
 | ADS | 2014-2017 | session_01XUZFMmBYTk8a1iG8XUFCtT | 12-24 02:27 | merged 12-24: 208 dates, RICH 208; and 7 reopened dates of 2013 (2010-2013 is now 53 built, 156 refused) |
