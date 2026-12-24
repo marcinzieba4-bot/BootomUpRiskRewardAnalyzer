@@ -1,0 +1,481 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AIR",
+ "company": "Airbus Group SE",
+ "as_of": "2016-12-09",
+ "price_date": "2016-12-09",
+ "price": 59.58,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aerospace signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own 2015 report says: 'Historically, the market for commercial aircraft has shown cyclical trends, due in part to changes in passenger demand for air travel and cargo activity'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases, and neither its documentation for the general meeting of 2011 nor a results release since then uses the word; ECOMMERCE to physical retail, malls and distribution, and no results release to the nine months of 2014 uses the word; STREAMING to television networks and pay-TV bundles, and no results release to the first half of 2015 uses the word; ENERGY_TRANSITION to oil, gas and coal reserves and refining, and no results release to the nine months of 2015 uses the term), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own 2015 report says: 'Historically, the market for commercial aircraft has shown cyclical trends, due in part to changes in passenger demand for air travel and cargo activity'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases, and neither its documentation for the general meeting of 2011 nor a results release since then uses the word; ECOMMERCE to physical retail, malls and distribution, and no results release to the nine months of 2014 uses the word; STREAMING to television networks and pay-TV bundles, and no results release to the first half of 2015 uses the word; ENERGY_TRANSITION to oil, gas and coal reserves and refining, and no results release to the nine months of 2015 uses the term), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; Ratio B 2.95x; +34% to EPP floor; model-vs-market gap -0.70; conservative 2yr -3%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.95,
+  "ratio_b_fmt": "2.95x",
+  "epp": 44.59,
+  "epp_gap_pct": 33.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": -0.042,
+  "adj_composite": 1.958,
+  "market_composite": 2.66,
+  "adj_gap": -0.7,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -3.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.36,
+    "pe": 8.4,
+    "price": 20,
+    "desc": "EPS -17.0%/yr (worst year FY08-FY15 ex-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.34,
+    "pe": 16.1,
+    "price": 54,
+    "desc": "EPS -1.3%/yr (Q3 reported revenue growth + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 4.03,
+    "pe": 18.1,
+    "price": 73,
+    "desc": "EPS +8.4%/yr (FY08-FY15 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.93,
+    "pe": 21.7,
+    "price": 194,
+    "desc": "EPS +61.4%/yr (best 2-yr run FY08-FY15 ex-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.95,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.01,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -3.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 8.04,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.57,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.55,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.95,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -0.4,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.95,
+   "epp_gap_pct": 8.6,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.95,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -0.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "AIR (retrospective, 2016-12-09) ✕ AVOID — Ratio B 2.95x (66.4% downside to Bear €20 / +22.5% upside to Bull €73) | Adj composite 1.96 vs market 2.66: gap -0.70 [OVERVALUED] | +34% above the EPP floor €45 (13x FY16E €3.43) | Conservative 2-yr case: -3.4% total (-1.7%/yr) | At 17.4x FY16E the 15% hurdle price €79 sits above the BULL case; revenues -0.9% in Q3 2016, forward revenues -0.9% (no FY16 revenue guide in numbers, Q3 2016 reported growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "ES27",
+   "published": "2011-05-20",
+   "filed": "registered with the CNMV (Spain) as no. 144218 on 2011-05-20 at 12:12, before the Paris close",
+   "title": "EADS documentation for the annual general meeting of 2011",
+   "url": "https://www.cnmv.es/",
+   "supports": "FY2010 income statement, share prices of 2010, market cycle"
+  },
+  {
+   "id": "RA3",
+   "published": "2003-03-10",
+   "filed": "registered with the CNMV (Spain) as no. 13951 on 2003-03-10 at 08:18, before the Paris close",
+   "title": "EADS full-year 2002 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "EPS before goodwill and exceptionals 2002 and 2001 (scan, read by eye)"
+  },
+  {
+   "id": "RA4",
+   "published": "2004-03-08",
+   "filed": "registered with the CNMV (Spain) as no. 15979 on 2004-03-08 at 08:35, before the Paris close",
+   "title": "EADS full-year 2003 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "EPS before goodwill and exceptionals 2003 (scan, read by eye)"
+  },
+  {
+   "id": "RA6",
+   "published": "2006-03-08",
+   "filed": "registered with the CNMV (Spain) as no. 20169 on 2006-03-08 at 09:02, before the Paris close",
+   "title": "EADS full-year 2005 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "EPS 2005 and 2004 as reported (scan, read by eye)"
+  },
+  {
+   "id": "RA7",
+   "published": "2007-03-09",
+   "filed": "registered with the CNMV (Spain) as no. 22914 on 2007-03-09 at 08:28, before the Paris close",
+   "title": "EADS full-year 2006 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "FY2006 figures, impact of the A380 and A350 on 2006 (scan, read by eye)"
+  },
+  {
+   "id": "ES4",
+   "published": "2008-03-11",
+   "filed": "registered with the CNMV (Spain) as no. 25774 on 2008-03-11 at 08:57, before the Paris close",
+   "title": "EADS full-year 2007 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2007 figures by division, dividend, 2008 outlook"
+  },
+  {
+   "id": "ES10",
+   "published": "2009-03-10",
+   "filed": "registered with the CNMV (Spain) as no. 28323 on 2009-03-10 at 08:51, before the Paris close; read in no. 105350, registered 2009-03-11 at 09:26",
+   "title": "EADS full-year 2008 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2008 figures by division, dividend, 2009 outlook"
+  },
+  {
+   "id": "ES18",
+   "published": "2010-03-09",
+   "filed": "registered with the CNMV (Spain) as no. 122089 on 2010-03-09 at 08:36, before the Paris close",
+   "title": "EADS full-year 2009 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2009 figures by division, no dividend, 2010 outlook"
+  },
+  {
+   "id": "ES23",
+   "published": "2011-03-09",
+   "filed": "registered with the CNMV (Spain) as no. 139870 on 2011-03-09 at 12:13, before the Paris close",
+   "title": "EADS full-year 2010 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2010 figures by division, dividend, 2011 outlook"
+  },
+  {
+   "id": "ES32",
+   "published": "2012-03-08",
+   "filed": "registered with the CNMV (Spain) as no. 159897 on 2012-03-08 at 08:00, before the Paris close",
+   "title": "EADS full-year 2011 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2011 figures by division, EPS* before one-offs, dividend, 2012 outlook"
+  },
+  {
+   "id": "ES39",
+   "published": "2013-02-27",
+   "filed": "registered with the CNMV (Spain) as no. 182818 on 2013-02-27 at 09:21, before the Paris close; read in no. 182822, registered 2013-02-27 at 10:01",
+   "title": "EADS full-year 2012 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2012 figures by division, EPS* before one-offs, dividend, 2013 outlook"
+  },
+  {
+   "id": "ES52",
+   "published": "2014-02-26",
+   "filed": "registered with the CNMV (Spain) as no. 200903 on 2014-02-26 at 09:06, before the Paris close",
+   "title": "Airbus Group full-year 2013 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2013 figures by division, dividend, 2014 outlook"
+  },
+  {
+   "id": "ES63",
+   "published": "2015-02-27",
+   "filed": "registered with the CNMV (Spain) as no. 219241 on 2015-02-27 at 07:52, before the Paris close",
+   "title": "Airbus Group full-year 2014 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2014 figures by division, 2013 restated, dividend, 2015 outlook"
+  },
+  {
+   "id": "ES70",
+   "published": "2016-02-24",
+   "filed": "registered with the CNMV (Spain) as no. 235214 on 2016-02-24 at 08:35, before the Paris close",
+   "title": "Airbus Group full-year 2015 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2015 figures by division, dividend, 2016 outlook"
+  },
+  {
+   "id": "ES26",
+   "published": "2011-05-13",
+   "filed": "registered with the CNMV (Spain) as no. 143897 on 2011-05-13 at 10:52, before the Paris close",
+   "title": "EADS first-quarter 2011 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q1 2011 figures, 2011 outlook"
+  },
+  {
+   "id": "ES29",
+   "published": "2011-07-29",
+   "filed": "registered with the CNMV (Spain) as no. 148617 on 2011-07-29 at 10:47, before the Paris close",
+   "title": "EADS first-half 2011 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2011 and first-half figures, 2011 outlook"
+  },
+  {
+   "id": "ES31",
+   "published": "2011-11-10",
+   "filed": "registered with the CNMV (Spain) as no. 153071 on 2011-11-10 at 08:11, before the Paris close",
+   "title": "EADS nine-month 2011 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q3 2011 and nine-month figures, EPS before one-offs of 2010, 2011 outlook"
+  },
+  {
+   "id": "ES33",
+   "published": "2012-05-16",
+   "filed": "registered with the CNMV (Spain) as no. 164139 on 2012-05-16 at 09:33, before the Paris close",
+   "title": "EADS first-quarter 2012 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q1 2012 figures, 2012 outlook"
+  },
+  {
+   "id": "ES34",
+   "published": "2012-07-27",
+   "filed": "registered with the CNMV (Spain) as no. 171141 on 2012-07-27 at 08:17, before the Paris close",
+   "title": "EADS first-half 2012 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2012 and first-half figures, 2012 outlook"
+  },
+  {
+   "id": "ES37",
+   "published": "2012-11-08",
+   "filed": "registered with the CNMV (Spain) as no. 176449 on 2012-11-08 at 10:37, before the Paris close",
+   "title": "EADS nine-month 2012 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q3 2012 and nine-month figures, 2012 outlook"
+  },
+  {
+   "id": "ES43",
+   "published": "2013-05-14",
+   "filed": "registered with the CNMV (Spain) as no. 187208 on 2013-05-14 at 08:31, before the Paris close",
+   "title": "EADS first-quarter 2013 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q1 2013 figures, 2013 outlook"
+  },
+  {
+   "id": "ES45",
+   "published": "2013-07-31",
+   "filed": "registered with the CNMV (Spain) as no. 191392 on 2013-07-31 at 07:58, before the Paris close",
+   "title": "EADS first-half 2013 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2013 and first-half figures, 2013 outlook, strategy review"
+  },
+  {
+   "id": "ES47",
+   "published": "2013-11-14",
+   "filed": "registered with the CNMV (Spain) as no. 195180 on 2013-11-14 at 11:57, before the Paris close",
+   "title": "EADS nine-month 2013 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q3 2013 and nine-month figures, 2013 outlook"
+  },
+  {
+   "id": "ES53",
+   "published": "2014-05-13",
+   "filed": "registered with the CNMV (Spain) as no. 205379 on 2014-05-13 at 09:30, before the Paris close",
+   "title": "Airbus Group first-quarter 2014 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q1 2014 figures, 2014 outlook"
+  },
+  {
+   "id": "ES57",
+   "published": "2014-07-30",
+   "filed": "registered with the CNMV (Spain) as no. 209292 on 2014-07-30 at 08:55, before the Paris close",
+   "title": "Airbus Group first-half 2014 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2014 and first-half figures, 2014 outlook"
+  },
+  {
+   "id": "ES59",
+   "published": "2014-11-14",
+   "filed": "registered with the CNMV (Spain) as no. 214099 on 2014-11-14 at 09:05, before the Paris close",
+   "title": "Airbus Group nine-month 2014 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q3 2014 and nine-month figures, 2014 outlook, A400M"
+  },
+  {
+   "id": "ES64",
+   "published": "2015-04-30",
+   "filed": "registered with the CNMV (Spain) as no. 222161 on 2015-04-30 at 08:28, before the Paris close",
+   "title": "Airbus Group first-quarter 2015 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q1 2015 figures, 2015 outlook"
+  },
+  {
+   "id": "ES67",
+   "published": "2015-07-31",
+   "filed": "registered with the CNMV (Spain) as no. 227172 on 2015-07-31 at 08:51, before the Paris close",
+   "title": "Airbus Group first-half 2015 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2015 and first-half figures, 2015 outlook, A400M"
+  },
+  {
+   "id": "ES69",
+   "published": "2015-10-30",
+   "filed": "registered with the CNMV (Spain) as no. 230312 on 2015-10-30 at 08:31, before the Paris close",
+   "title": "Airbus Group nine-month 2015 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q3 2015 and nine-month figures, 2015 outlook, buyback"
+  },
+  {
+   "id": "ES74",
+   "published": "2016-04-28",
+   "filed": "registered with the CNMV (Spain) as no. 237912 on 2016-04-28 at 08:41, before the Paris close",
+   "title": "Airbus Group first-quarter 2016 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q1 2016 figures, 2016 outlook"
+  },
+  {
+   "id": "ES76",
+   "published": "2016-07-27",
+   "filed": "registered with the CNMV (Spain) as no. 241274 on 2016-07-27 at 08:30, before the Paris close",
+   "title": "Airbus Group first-half 2016 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2016 and first-half figures, 2016 outlook, A400M and A350 charges"
+  },
+  {
+   "id": "ES78",
+   "published": "2016-10-26",
+   "filed": "registered with the CNMV (Spain) as no. 244036 on 2016-10-26 at 08:30, before the Paris close",
+   "title": "Airbus Group nine-month 2016 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q3 2016 and nine-month figures, 2016 outlook"
+  },
+  {
+   "id": "ES65",
+   "published": "2015-05-28",
+   "filed": "registered with the CNMV (Spain) as no. 223609 on 2015-05-28 at 10:14, before the Paris close",
+   "title": "Airbus Group release on its annual general meeting of 2015",
+   "url": "https://www.cnmv.es/",
+   "supports": "conversion into an SE and a buyback authorised"
+  },
+  {
+   "id": "ES77",
+   "published": "2016-09-30",
+   "filed": "registered with the CNMV (Spain) as no. 243236 on 2016-09-30 at 08:44, before the Paris close",
+   "title": "Airbus Group release on its integration",
+   "url": "https://www.cnmv.es/",
+   "supports": "group and commercial aircraft merged"
+  },
+  {
+   "id": "ES62",
+   "published": "2014-12-12",
+   "filed": "registered with the CNMV (Spain) as no. 215281 on 2014-12-12 at 10:35, before the Paris close",
+   "title": "Airbus Group conclusions of its Global Investor Forum 2014",
+   "url": "https://www.cnmv.es/",
+   "supports": "outlook confirmed, effect of disposals"
+  },
+  {
+   "id": "ES72",
+   "published": "2016-03-21",
+   "filed": "registered with the CNMV (Spain) as no. 236551 on 2016-03-19 at 10:33, a day without trading, so used from the next trading day",
+   "title": "Airbus Group release on the sale of Defence Electronics",
+   "url": "https://www.cnmv.es/",
+   "supports": "price of Defence Electronics"
+  },
+  {
+   "id": "ES73",
+   "published": "2016-04-04",
+   "filed": "registered with the CNMV (Spain) as no. 236963 on 2016-04-04 at 08:58, before the Paris close",
+   "title": "Airbus Group announcement on U.K. export credit financing",
+   "url": "https://www.cnmv.es/",
+   "supports": "export credit suspended"
+  },
+  {
+   "id": "ES68",
+   "published": "2015-10-20",
+   "filed": "registered with the CNMV (Spain) as no. 229864 on 2015-10-20 at 11:57, before the Paris close",
+   "title": "Airbus Group SE release on the head of Airbus Defence and Space",
+   "url": "https://www.cnmv.es/",
+   "supports": "the legal name with SE"
+  },
+  {
+   "id": "ES71",
+   "published": "2016-03-17",
+   "filed": "registered with the CNMV (Spain) as no. 236436 on 2016-03-17 at 16:15, before the Paris close",
+   "title": "Airbus Group governance chapter of its 2015 report",
+   "url": "https://www.cnmv.es/",
+   "supports": "market cycle, average share prices of 2015"
+  },
+  {
+   "id": "W0",
+   "published": "2016-12-09",
+   "title": "Yahoo Finance daily prices of the Euronext Paris share (euros) and the S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/",
+   "supports": "close €59.58 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY06 ex-FY07 ex-FY09 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2017, 2018 after 2016 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}
