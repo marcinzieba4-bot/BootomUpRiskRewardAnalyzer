@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $136.67 | The Boeing Company, Q3 2013 results | 2.55 | -0.71 | 8.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.9% | -7.7pp | +4.7% | ✓ |
 | 2013-12-27 | $136.90 | The Boeing Company, Q3 2013 results | 2.55 | -0.71 | 9.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.6% | -6.6pp | +4.7% | ✓ |
 | 2013-12-31 | $136.49 | The Boeing Company, Q3 2013 results | 2.55 | -0.71 | 8.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.1% | -3.8pp | +5.1% | ✓ |
+| 2014-01-10 | $141.90 | The Boeing Company, Q3 2013 results | 2.55 | -0.76 | 14.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.8% | -12.4pp | +1.3% | ✓ |
+| 2014-01-17 | $140.46 | The Boeing Company, Q3 2013 results | 2.55 | -0.75 | 12.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.9% | -12.5pp | +2.3% | ✓ |
+| 2014-01-24 | $136.65 | The Boeing Company, Q3 2013 results | 2.55 | -0.70 | 8.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.0% | -15.0pp | +5.0% | ✓ |
+| 2014-01-30 | $126.53 | The Boeing Company, Q4 and full-year 2013 results | 2.55 | -0.26 | 2.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +0.1% | -12.4pp | +13.1% | ✓ |
+| 2014-02-07 | $127.02 | The Boeing Company, Q4 and full-year 2013 results | 2.55 | -0.27 | 2.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +1.7% | -7.4pp | +12.3% | ✓ |
+| 2014-02-14 | $130.16 | The Boeing Company, Q4 and full-year 2013 results | 2.55 | -0.35 | 2.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -11.2% | -17.0pp | +9.1% | ✓ |
+| 2014-02-21 | $128.28 | The Boeing Company, Q4 and full-year 2013 results | 2.55 | -0.31 | 2.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -4.8% | -13.6pp | +10.2% | ✓ |
+| 2014-02-28 | $128.92 | The Boeing Company, Q4 and full-year 2013 results | 2.55 | -0.33 | 2.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -3.0% | -12.0pp | +9.1% | ✓ |
+| 2014-03-07 | $128.54 | The Boeing Company, Q4 and full-year 2013 results | 2.55 | -0.32 | 2.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +1.0% | -9.8pp | +8.8% | ✓ |
+| 2014-03-14 | $123.11 | The Boeing Company, Q4 and full-year 2013 results | 2.55 | -0.17 | 1.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +8.2% | -5.8pp | +13.2% | ✓ |
+| 2014-03-21 | $122.58 | The Boeing Company, Q4 and full-year 2013 results | 2.55 | -0.16 | 1.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +16.5% | +2.1pp | +13.3% | ✗ |
+| 2014-03-28 | $124.46 | The Boeing Company, Q4 and full-year 2013 results | 2.55 | -0.21 | 1.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +11.0% | -3.0pp | +11.3% | ✓ |
+| 2014-04-04 | $127.38 | The Boeing Company, Q4 and full-year 2013 results | 2.55 | -0.28 | 2.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +4.6% | -10.5pp | +8.4% | ✓ |
+| 2014-04-11 | $122.07 | The Boeing Company, Q4 and full-year 2013 results | 2.55 | -0.15 | 1.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +10.5% | -6.5pp | +12.7% | ✓ |
+| 2014-04-17 | $127.92 | The Boeing Company, Q4 and full-year 2013 results | 2.55 | -0.29 | 2.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +7.9% | -8.0pp | +7.3% | ✓ |
+| 2014-04-24 | $129.86 | The Boeing Company, Q1 2014 results | 2.55 | -0.34 | 2.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +6.2% | -9.4pp | +5.4% | ✓ |
+| 2014-05-02 | $129.94 | The Boeing Company, Q1 2014 results | 2.55 | -0.35 | 2.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +8.5% | -6.5pp | +5.1% | ✓ |
+| 2014-05-09 | $131.10 | The Boeing Company, Q1 2014 results | 2.55 | -0.38 | 2.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +5.5% | -8.5pp | +4.0% | ✓ |
+| 2014-05-16 | $130.81 | The Boeing Company, Q1 2014 results | 2.55 | -0.36 | 2.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +8.1% | -6.2pp | +4.1% | ✓ |
+| 2014-05-23 | $132.41 | The Boeing Company, Q1 2014 results | 2.55 | -0.40 | 2.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +1.9% | -10.3pp | +2.5% | ✓ |
+| 2014-05-30 | $135.25 | The Boeing Company, Q1 2014 results | 2.55 | -0.46 | 2.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.9% | -12.5pp | +0.2% | ✓ |
+| 2014-06-06 | $138.25 | The Boeing Company, Q1 2014 results | 2.55 | -0.53 | 3.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.7% | -11.7pp | -2.1% | ✓ |
+| 2014-06-13 | $132.29 | The Boeing Company, Q1 2014 results | 2.55 | -0.40 | 2.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +3.7% | -7.9pp | +2.1% | ✓ |
+| 2014-06-20 | $132.10 | The Boeing Company, Q1 2014 results | 2.55 | -0.40 | 2.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +6.0% | -4.4pp | +2.1% | ✓ |
+| 2014-06-27 | $128.54 | The Boeing Company, Q1 2014 results | 2.55 | -0.30 | 2.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +1.1% | -5.1pp | +4.7% | ✓ |
+| 2014-07-03 | $128.51 | The Boeing Company, Q1 2014 results | 2.55 | -0.31 | 2.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +6.6% | -3.6pp | +4.5% | ✓ |
+| 2014-07-11 | $128.09 | The Boeing Company, Q1 2014 results | 2.55 | -0.30 | 2.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +8.8% | -4.0pp | +4.7% | ✓ |
+| 2014-07-18 | $127.64 | The Boeing Company, Q1 2014 results | 2.55 | -0.29 | 2.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +10.2% | -3.5pp | +4.8% | ✓ |
+| 2014-07-24 | $124.40 | The Boeing Company, Q2 2014 results | 2.50 | +0.13 | 1.29x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +13.1% | -0.4pp | +7.3% | ✓ |
+| 2014-08-01 | $120.38 | The Boeing Company, Q2 2014 results | 2.50 | +0.21 | 1.17x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.7% | -0.4pp | +10.8% | ✓ |
+| 2014-08-08 | $120.63 | The Boeing Company, Q2 2014 results | 2.50 | +0.20 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.0% | -2.2pp | +10.4% | ✓ |
+| 2014-08-15 | $123.16 | The Boeing Company, Q2 2014 results | 2.50 | +0.14 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +15.5% | -0.7pp | +7.9% | ✓ |
+| 2014-08-22 | $127.46 | The Boeing Company, Q2 2014 results | 2.50 | +0.04 | 1.44x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +11.9% | -2.0pp | +4.2% | ✓ |
+| 2014-08-29 | $126.80 | The Boeing Company, Q2 2014 results | 2.50 | +0.06 | 1.44x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +10.8% | -2.1pp | +4.8% | ✓ |
+| 2014-09-05 | $124.69 | The Boeing Company, Q2 2014 results | 2.50 | +0.10 | 1.37x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +11.3% | -1.4pp | +6.6% | ✓ |
+| 2014-09-12 | $126.95 | The Boeing Company, Q2 2014 results | 2.50 | +0.04 | 1.47x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +8.5% | -4.3pp | +4.6% | ✓ |
+| 2014-09-19 | $129.35 | The Boeing Company, Q2 2014 results | 2.50 | -0.01 | 1.58x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +4.5% | -6.1pp | +2.6% | ✓ |
+| 2014-09-26 | $128.69 | The Boeing Company, Q2 2014 results | 2.50 | -0.01 | 1.58x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +7.4% | -5.2pp | +3.1% | ✓ |
+| 2014-10-03 | $126.36 | The Boeing Company, Q2 2014 results | 2.50 | +0.05 | 1.47x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +10.8% | -3.3pp | +5.0% | ✓ |
+| 2014-10-10 | $121.50 | The Boeing Company, Q2 2014 results | 2.50 | +0.16 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +18.1% | +0.2pp | +9.1% | ✓ |
+| 2014-10-17 | $123.24 | The Boeing Company, Q2 2014 results | 2.50 | +0.12 | 1.34x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +14.9% | -2.3pp | +7.5% | ✓ |
+| 2014-10-23 | $122.03 | The Boeing Company, Q3 2014 results | 2.85 | +0.51 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.4% | +3.2pp | +8.5% | ✓ |
+| 2014-10-31 | $124.91 | The Boeing Company, Q3 2014 results | 2.85 | +0.44 | 1.41x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.6% | +11.0pp | +5.9% | ✓ |
+| 2014-11-07 | $124.45 | The Boeing Company, Q3 2014 results | 2.85 | +0.46 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +20.5% | +11.5pp | +6.2% | ✓ |
+| 2014-11-14 | $128.86 | The Boeing Company, Q3 2014 results | 2.85 | +0.34 | 1.62x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +22.6% | +12.4pp | +2.6% | ✓ |
+| 2014-11-21 | $132.78 | The Boeing Company, Q3 2014 results | 2.85 | +0.25 | 1.84x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.7% | +6.1pp | -0.4% | ✓ |
+| 2014-11-28 | $134.36 | The Boeing Company, Q3 2014 results | 2.85 | +0.20 | 1.98x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.4% | +6.9pp | -1.6% | ✓ |
+| 2014-12-05 | $132.21 | The Boeing Company, Q3 2014 results | 2.85 | +0.25 | 1.84x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +21.1% | +10.8pp | +0.1% | ✓ |
+| 2014-12-12 | $120.77 | The Boeing Company, Q3 2014 results | 2.85 | +0.52 | 1.28x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.8% | +19.9pp | +9.7% | ✗ |
+| 2014-12-19 | $126.23 | The Boeing Company, Q3 2014 results | 2.85 | +0.38 | 1.55x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.1% | +16.6pp | +5.1% | ✗ |
+| 2014-12-26 | $131.63 | The Boeing Company, Q3 2014 results | 2.85 | +0.25 | 1.85x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +26.0% | +13.5pp | +1.0% | ✓ |
+| 2015-01-02 | $129.95 | The Boeing Company, Q3 2014 results | 2.85 | +0.28 | 1.78x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +26.0% | +12.9pp | +2.4% | ✓ |
+| 2015-01-09 | $131.54 | The Boeing Company, Q3 2014 results | 2.85 | +0.24 | 1.88x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +26.4% | +11.3pp | +1.5% | ✓ |
+| 2015-01-16 | $130.78 | The Boeing Company, Q3 2014 results | 2.85 | +0.26 | 1.83x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.6% | +10.6pp | +2.5% | ✓ |
+| 2015-01-23 | $134.62 | The Boeing Company, Q3 2014 results | 2.85 | +0.16 | 2.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +23.2% | +8.6pp | +0.0% | ✗ |
+| 2015-01-29 | $147.78 | The Boeing Company, Q4 and full-year 2014 results | 2.65 | +0.24 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +18.9% | +1.2pp | -8.3% | ✓ |
+| 2015-02-06 | $148.00 | The Boeing Company, Q4 and full-year 2014 results | 2.65 | +0.24 | 1.45x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +16.2% | +0.6pp | -7.8% | ✓ |
+| 2015-02-13 | $149.73 | The Boeing Company, Q4 and full-year 2014 results | 2.65 | +0.20 | 1.54x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.9% | +2.8pp | -8.2% | ✓ |
+| 2015-02-20 | $158.31 | The Boeing Company, Q4 and full-year 2014 results | 2.65 | +0.04 | 1.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +14.5% | -1.0pp | -12.6% | ✓ |
+| 2015-02-27 | $150.85 | The Boeing Company, Q4 and full-year 2014 results | 2.65 | +0.16 | 1.61x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.6% | +7.9pp | -7.5% | ✓ |
+| 2015-03-06 | $153.12 | The Boeing Company, Q4 and full-year 2014 results | 2.65 | +0.13 | 1.71x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +23.7% | +4.9pp | -8.1% | ✓ |
+| 2015-03-13 | $151.57 | The Boeing Company, Q4 and full-year 2014 results | 2.65 | +0.15 | 1.67x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +23.7% | +4.0pp | -6.4% | ✓ |
+| 2015-03-20 | $154.50 | The Boeing Company, Q4 and full-year 2014 results | 2.65 | +0.09 | 1.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +21.6% | +4.9pp | -7.5% | ✗ |
+| 2015-03-27 | $148.85 | The Boeing Company, Q4 and full-year 2014 results | 2.65 | +0.20 | 1.55x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.0% | +6.2pp | -3.5% | ✓ |
+| 2015-04-02 | $149.28 | The Boeing Company, Q4 and full-year 2014 results | 2.65 | +0.18 | 1.62x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.2% | +5.7pp | -3.2% | ✓ |
+| 2015-04-10 | $154.38 | The Boeing Company, Q4 and full-year 2014 results | 2.65 | +0.08 | 1.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +20.5% | +4.3pp | -5.7% | ✗ |
+| 2015-04-17 | $149.60 | The Boeing Company, Q4 and full-year 2014 results | 2.65 | +0.17 | 1.67x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.4% | +8.3pp | -2.1% | ✓ |
+| 2015-04-23 | $149.87 | The Boeing Company, Q1 2015 results | 2.85 | +0.36 | 1.68x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +26.0% | +10.8pp | -1.8% | ✓ |
+| 2015-05-01 | $144.67 | The Boeing Company, Q1 2015 results | 2.85 | +0.46 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.0% | +14.5pp | +2.5% | ✓ |
+| 2015-05-08 | $145.46 | The Boeing Company, Q1 2015 results | 2.85 | +0.44 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.1% | +15.7pp | +2.7% | ✗ |
+| 2015-05-15 | $146.88 | The Boeing Company, Q1 2015 results | 2.85 | +0.41 | 1.57x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.3% | +13.0pp | +2.4% | ✓ |
+| 2015-05-22 | $144.81 | The Boeing Company, Q1 2015 results | 2.85 | +0.45 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.1% | +16.5pp | +4.5% | ✗ |
+| 2015-05-29 | $140.52 | The Boeing Company, Q1 2015 results | 2.85 | +0.54 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.2% | +20.5pp | +8.4% | ✗ |
+| 2015-06-05 | $140.73 | The Boeing Company, Q1 2015 results | 2.85 | +0.54 | 1.37x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.7% | +20.1pp | +9.1% | ✗ |
+| 2015-06-12 | $142.80 | The Boeing Company, Q1 2015 results | 2.85 | +0.49 | 1.45x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +39.4% | +19.3pp | +8.3% | ✗ |
+| 2015-06-19 | $145.13 | The Boeing Company, Q1 2015 results | 2.85 | +0.42 | 1.57x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +43.4% | +23.1pp | +7.4% | ✗ |
+| 2015-06-26 | $142.48 | The Boeing Company, Q1 2015 results | 2.85 | +0.48 | 1.46x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +46.7% | +26.4pp | +10.4% | ✗ |
+| 2015-07-02 | $140.21 | The Boeing Company, Q1 2015 results | 2.85 | +0.54 | 1.40x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +47.5% | +26.5pp | +13.1% | ✗ |
+| 2015-07-10 | $144.48 | The Boeing Company, Q1 2015 results | 2.85 | +0.42 | 1.60x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +47.4% | +26.3pp | +10.7% | ✗ |
+| 2015-07-17 | $146.84 | The Boeing Company, Q1 2015 results | 2.85 | +0.37 | 1.71x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +48.5% | +28.7pp | +9.9% | ✗ |
+| 2015-07-23 | $146.11 | The Boeing Company, Q2 2015 results | 2.55 | -0.09 | 2.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +51.4% | +29.6pp | +11.4% | ✗ |
+| 2015-07-31 | $144.17 | The Boeing Company, Q2 2015 results | 2.55 | -0.05 | 1.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +73.6% | +52.0pp | +14.2% | ✗ |
+| 2015-08-07 | $142.42 | The Boeing Company, Q2 2015 results | 2.55 | -0.01 | 1.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +74.4% | +50.8pp | +17.3% | ✗ |
+| 2015-08-14 | $145.09 | The Boeing Company, Q2 2015 results | 2.55 | -0.08 | 2.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +70.0% | +48.0pp | +16.5% | ✗ |
+| 2015-08-21 | $131.71 | The Boeing Company, Q2 2015 results | 2.55 | +0.25 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +86.2% | +58.8pp | +29.9% | ✗ |
+| 2015-08-28 | $133.24 | The Boeing Company, Q2 2015 results | 2.55 | +0.20 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +85.2% | +57.9pp | +29.9% | ✗ |
+| 2015-09-04 | $129.76 | The Boeing Company, Q2 2015 results | 2.55 | +0.28 | 1.29x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +92.6% | +59.2pp | +34.9% | ✗ |
+| 2015-09-11 | $134.67 | The Boeing Company, Q2 2015 results | 2.55 | +0.16 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +85.7% | +54.5pp | +31.4% | ✗ |
+| 2015-09-18 | $136.09 | The Boeing Company, Q2 2015 results | 2.55 | +0.11 | 1.58x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +93.0% | +60.5pp | +31.8% | ✗ |
+| 2015-09-25 | $131.01 | The Boeing Company, Q2 2015 results | 2.55 | +0.25 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +101.4% | +67.5pp | +38.8% | ✗ |
+| 2015-10-02 | $132.56 | The Boeing Company, Q2 2015 results | 2.55 | +0.19 | 1.45x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +100.3% | +66.2pp | +39.0% | ✗ |
+| 2015-10-09 | $139.70 | The Boeing Company, Q2 2015 results | 2.55 | +0.01 | 1.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +91.8% | +61.1pp | +33.6% | ✗ |
+| 2015-10-16 | $137.60 | The Boeing Company, Q2 2015 results | 2.55 | +0.06 | 1.68x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +95.7% | +65.6pp | +37.5% | ✗ |
+| 2015-10-22 | $146.31 | The Boeing Company, Q3 2015 results | 2.65 | -0.04 | 2.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +87.5% | +57.7pp | +30.8% | ✗ |
+| 2015-10-30 | $148.07 | The Boeing Company, Q3 2015 results | 2.65 | -0.08 | 2.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +81.5% | +53.6pp | +31.1% | ✗ |
+| 2015-11-06 | $147.94 | The Boeing Company, Q3 2015 results | 2.65 | -0.08 | 2.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +84.3% | +56.7pp | +32.8% | ✗ |
+| 2015-11-13 | $142.59 | The Boeing Company, Q3 2015 results | 2.65 | +0.06 | 1.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +91.1% | +59.0pp | +39.4% | ✗ |
+| 2015-11-20 | $149.40 | The Boeing Company, Q3 2015 results | 2.65 | -0.13 | 2.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +83.8% | +56.0pp | +34.6% | ✗ |
+| 2015-11-27 | $146.95 | The Boeing Company, Q3 2015 results | 2.65 | -0.06 | 2.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +87.6% | +59.0pp | +38.1% | ✗ |
+| 2015-12-04 | $148.50 | The Boeing Company, Q3 2015 results | 2.65 | -0.11 | 2.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +93.9% | +63.5pp | +38.3% | ✗ |
+| 2015-12-11 | $144.62 | The Boeing Company, Q3 2015 results | 2.65 | +0.00 | 2.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +102.7% | +66.3pp | +43.7% | ✗ |
+| 2015-12-18 | $139.58 | The Boeing Company, Q3 2015 results | 2.65 | +0.14 | 1.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +119.4% | +80.6pp | +50.9% | ✗ |
+| 2015-12-24 | $143.53 | The Boeing Company, Q3 2015 results | 2.65 | +0.02 | 2.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +112.6% | +78.0pp | +48.4% | ✗ |
+| 2015-12-31 | $144.59 | The Boeing Company, Q3 2015 results | 2.65 | -0.12 | 2.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +110.9% | +75.4pp | +48.9% | ✗ |
+| 2016-01-08 | $129.99 | The Boeing Company, Q3 2015 results | 2.65 | +0.38 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +146.3% | +98.7pp | +67.6% | ✗ |
+| 2016-01-15 | $125.63 | The Boeing Company, Q3 2015 results | 2.65 | +0.49 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +175.6% | +122.7pp | +75.7% | ✗ |
+| 2016-01-22 | $124.61 | The Boeing Company, Q3 2015 results | 2.65 | +0.51 | 1.16x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +179.3% | +126.0pp | +79.9% | ✓ |
+| 2016-01-28 | $118.01 | The Boeing Company, Q4 and full-year 2015 results | 2.00 | -0.13 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +199.3% | +142.9pp | +92.5% | ✓ |
+| 2016-02-05 | $122.56 | The Boeing Company, Q4 and full-year 2015 results | 2.00 | -0.22 | 0.96x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +176.5% | +131.1pp | +88.7% | ✗ |
+| 2016-02-12 | $108.63 | The Boeing Company, Q4 and full-year 2015 results | 2.00 | +0.09 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +226.3% | +179.1pp | +116.0% | ✓ |
+| 2016-02-19 | $115.16 | The Boeing Company, Q4 and full-year 2015 results | 2.00 | -0.07 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +217.6% | +170.4pp | +106.5% | ✓ |
+| 2016-02-26 | $118.16 | The Boeing Company, Q4 and full-year 2015 results | 2.00 | -0.13 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +216.6% | +169.4pp | +104.1% | ✓ |
+| 2016-03-04 | $121.07 | The Boeing Company, Q4 and full-year 2015 results | 2.00 | -0.20 | 0.93x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +193.5% | +154.6pp | +101.6% | ✗ |
+| 2016-03-11 | $124.63 | The Boeing Company, Q4 and full-year 2015 results | 2.00 | -0.29 | 1.03x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +193.0% | +150.9pp | +98.6% | ✗ |
+| 2016-03-18 | $133.96 | The Boeing Company, Q4 and full-year 2015 results | 2.00 | -0.54 | 1.37x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +154.7% | +115.9pp | +87.1% | ✗ |
+| 2016-03-24 | $132.12 | The Boeing Company, Q4 and full-year 2015 results | 2.00 | -0.50 | 1.29x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +151.0% | +119.4pp | +92.0% | ✗ |
+| 2016-04-01 | $126.96 | The Boeing Company, Q4 and full-year 2015 results | 2.00 | -0.38 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +166.7% | +134.9pp | +101.9% | ✗ |
+| 2016-04-08 | $127.88 | The Boeing Company, Q4 and full-year 2015 results | 2.00 | -0.40 | 1.16x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +163.4% | +131.8pp | +102.8% | ✗ |
+| 2016-04-15 | $131.13 | The Boeing Company, Q4 and full-year 2015 results | 2.00 | -0.49 | 1.28x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +159.2% | +127.1pp | +99.8% | ✗ |
+| 2016-04-22 | $131.05 | The Boeing Company, Q4 and full-year 2015 results | 2.00 | -0.49 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +166.6% | +134.5pp | +102.4% | ✗ |
+| 2016-04-28 | $134.80 | The Boeing Company, Q1 2016 results | 2.00 | -0.60 | 1.45x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +160.8% | +127.8pp | +99.0% | ✗ |
+| 2016-05-06 | $133.26 | The Boeing Company, Q1 2016 results | 2.00 | -0.57 | 1.39x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +159.0% | +125.1pp | +103.5% | ✗ |
+| 2016-05-13 | $132.12 | The Boeing Company, Q1 2016 results | 2.00 | -0.53 | 1.34x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +167.7% | +129.9pp | +107.7% | ✗ |
+| 2016-05-20 | $127.39 | The Boeing Company, Q1 2016 results | 2.00 | -0.41 | 1.16x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +184.6% | +148.0pp | +118.0% | ✗ |
+| 2016-05-27 | $129.22 | The Boeing Company, Q1 2016 results | 2.00 | -0.47 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +187.4% | +153.5pp | +117.6% | ✗ |
+| 2016-06-03 | $127.38 | The Boeing Company, Q1 2016 results | 2.00 | -0.42 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +188.9% | +154.3pp | +122.8% | ✗ |
+| 2016-06-10 | $131.14 | The Boeing Company, Q1 2016 results | 2.00 | -0.53 | 1.32x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +190.4% | +153.5pp | +119.1% | ✗ |
+| 2016-06-17 | $129.82 | The Boeing Company, Q1 2016 results | 2.00 | -0.49 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +184.4% | +145.5pp | +124.0% | ✗ |
+| 2016-06-24 | $126.52 | The Boeing Company, Q1 2016 results | 2.00 | -0.40 | 1.17x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +176.8% | +136.9pp | +132.1% | ✗ |
+| 2016-07-01 | $129.69 | The Boeing Company, Q1 2016 results | 2.00 | -0.50 | 1.29x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +167.4% | +133.6pp | +128.4% | ✗ |
+| 2016-07-08 | $130.09 | The Boeing Company, Q1 2016 results | 2.00 | -0.53 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +165.9% | +131.9pp | +129.4% | ✗ |
+| 2016-07-15 | $132.39 | The Boeing Company, Q1 2016 results | 2.00 | -0.60 | 1.42x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +173.5% | +139.5pp | +127.5% | ✗ |
+| 2016-07-22 | $133.47 | The Boeing Company, Q1 2016 results | 2.00 | -0.65 | 1.50x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +174.4% | +141.2pp | +127.8% | ✗ |
+| 2016-07-28 | $133.01 | The Boeing Company, Q2 2016 results | 1.70 | -2.11 | 6.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +179.6% | +145.4pp | +130.5% | ✗ |
+| 2016-08-05 | $131.73 | The Boeing Company, Q2 2016 results | 1.70 | -2.07 | 6.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +173.1% | +138.7pp | +134.5% | ✗ |
+| 2016-08-12 | $133.10 | The Boeing Company, Q2 2016 results | 1.70 | -2.11 | 6.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +163.9% | +130.0pp | +133.7% | ✗ |
+| 2016-08-19 | $134.44 | The Boeing Company, Q2 2016 results | 1.70 | -2.15 | 7.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +166.5% | +131.7pp | +132.9% | ✗ |
+| 2016-08-26 | $132.23 | The Boeing Company, Q2 2016 results | 1.70 | -2.08 | 6.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +173.2% | +136.5pp | +138.5% | ✗ |
+| 2016-09-02 | $131.16 | The Boeing Company, Q2 2016 results | 1.70 | -2.05 | 5.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +170.4% | +133.1pp | +142.1% | ✗ |
+| 2016-09-09 | $128.53 | The Boeing Company, Q2 2016 results | 1.70 | -1.98 | 4.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +181.0% | +141.7pp | +148.4% | ✗ |
+| 2016-09-16 | $126.70 | The Boeing Company, Q2 2016 results | 1.70 | -1.81 | 4.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +193.4% | +153.1pp | +153.7% | ✗ |
+| 2016-09-23 | $131.78 | The Boeing Company, Q2 2016 results | 1.70 | -2.07 | 6.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +191.5% | +151.8pp | +145.6% | ✗ |
+| 2016-09-30 | $131.74 | The Boeing Company, Q2 2016 results | 1.70 | -2.07 | 6.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +191.3% | +152.4pp | +147.4% | ✗ |
+| 2016-10-07 | $133.85 | The Boeing Company, Q2 2016 results | 1.70 | -2.13 | 7.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +197.6% | +159.2pp | +145.4% | ✗ |
+| 2016-10-14 | $133.50 | The Boeing Company, Q2 2016 results | 1.70 | -2.12 | 7.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +178.7% | +144.6pp | +147.7% | ✗ |
+| 2016-10-21 | $135.63 | The Boeing Company, Q2 2016 results | 1.70 | -2.19 | 8.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +171.4% | +137.8pp | +145.3% | ✗ |
+| 2016-10-27 | $143.31 | The Boeing Company, Q3 2016 results | 2.15 | -1.61 | 8.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +159.0% | +129.9pp | +133.5% | ✗ |
+| 2016-11-04 | $139.54 | The Boeing Company, Q3 2016 results | 2.15 | -1.43 | 5.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +164.9% | +129.8pp | +141.2% | ✗ |
+| 2016-11-11 | $148.52 | The Boeing Company, Q3 2016 results | 2.15 | -1.77 | 15.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +157.1% | +124.2pp | +128.0% | ✗ |
+| 2016-11-18 | $146.35 | The Boeing Company, Q3 2016 results | 2.15 | -1.70 | 11.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +138.1% | +108.3pp | +132.5% | ✗ |
+| 2016-11-25 | $150.04 | The Boeing Company, Q3 2016 results | 2.15 | -1.82 | 20.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +116.5% | +93.2pp | +127.3% | ✗ |
+| 2016-12-02 | $152.25 | The Boeing Company, Q3 2016 results | 2.15 | -1.82 | 37.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +136.0% | +106.0pp | +124.8% | ✗ |
+| 2016-12-09 | $156.49 | The Boeing Company, Q3 2016 results | 2.15 | -1.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +114.5% | +93.9pp | +119.5% | ✗ |
+| 2016-12-16 | $154.50 | The Boeing Company, Q3 2016 results | 2.15 | -1.82 | 213.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +114.4% | +94.9pp | +122.7% | ✗ |
+| 2016-12-23 | $157.81 | The Boeing Company, Q3 2016 results | 2.15 | -1.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +100.9% | +89.9pp | +118.3% | ✗ |
+| 2016-12-30 | $155.68 | The Boeing Company, Q3 2016 results | 2.15 | -1.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +111.3% | +96.0pp | +121.5% | ✗ |
+| 2017-01-06 | $159.10 | The Boeing Company, Q3 2016 results | 2.15 | -1.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +113.5% | +98.0pp | +116.9% | ✗ |
+| 2017-01-13 | $158.83 | The Boeing Company, Q3 2016 results | 2.15 | -1.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +130.1% | +111.6pp | +117.6% | ✗ |
+| 2017-01-20 | $159.53 | The Boeing Company, Q3 2016 results | 2.15 | -1.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +136.5% | +114.6pp | +116.8% | ✗ |
+| 2017-01-26 | $169.12 | The Boeing Company, Q4 and full-year 2016 results | 2.45 | -0.58 | 2.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +122.8% | +102.5pp | +104.7% | ✗ |
+| 2017-02-03 | $162.40 | The Boeing Company, Q4 and full-year 2016 results | 2.45 | -0.43 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +146.3% | +124.2pp | +113.5% | ✗ |
+| 2017-02-10 | $166.23 | The Boeing Company, Q4 and full-year 2016 results | 2.45 | -0.53 | 2.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +151.5% | +130.4pp | +109.4% | ✗ |
+| 2017-02-17 | $172.71 | The Boeing Company, Q4 and full-year 2016 results | 2.45 | -0.66 | 3.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +149.6% | +127.4pp | +102.3% | ✗ |
+| 2017-02-24 | $177.44 | The Boeing Company, Q4 and full-year 2016 results | 2.45 | -0.76 | 3.70x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +146.4% | +124.3pp | +97.5% | ✗ |
+| 2017-03-03 | $182.18 | The Boeing Company, Q4 and full-year 2016 results | 2.45 | -0.88 | 4.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +149.1% | +127.3pp | +93.2% | ✗ |
+| 2017-03-10 | $178.70 | The Boeing Company, Q4 and full-year 2016 results | 2.45 | -0.79 | 3.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +143.8% | +124.2pp | +97.8% | ✗ |
+| 2017-03-17 | $180.10 | The Boeing Company, Q4 and full-year 2016 results | 2.45 | -0.83 | 4.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +117.7% | +94.8pp | +96.8% | ✗ |
+| 2017-03-24 | $175.82 | The Boeing Company, Q4 and full-year 2016 results | 2.45 | -0.73 | 3.46x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +113.5% | +89.7pp | +102.1% | ✗ |
+| 2017-03-31 | $176.86 | The Boeing Company, Q4 and full-year 2016 results | 2.45 | -0.74 | 3.61x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +123.1% | +99.0pp | +101.4% | ✗ |
+| 2017-04-07 | $178.85 | The Boeing Company, Q4 and full-year 2016 results | 2.45 | -0.79 | 3.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +126.5% | +99.5pp | +99.8% | ✗ |
+| 2017-04-13 | $175.62 | The Boeing Company, Q4 and full-year 2016 results | 2.45 | -0.71 | 3.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +123.7% | +94.5pp | +104.0% | ✗ |
+| 2017-04-21 | $180.38 | The Boeing Company, Q4 and full-year 2016 results | 2.45 | -0.84 | 4.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +118.0% | +90.1pp | +99.0% | ✗ |
+| 2017-04-27 | $183.22 | The Boeing Company, Q1 2017 results | 2.30 | -1.01 | 4.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +115.0% | +87.8pp | +96.3% | ✗ |
+| 2017-05-05 | $185.01 | The Boeing Company, Q1 2017 results | 2.30 | -1.06 | 4.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +110.6% | +83.7pp | +94.9% | ✗ |
+| 2017-05-12 | $183.25 | The Boeing Company, Q1 2017 results | 2.30 | -1.01 | 4.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +101.1% | +76.3pp | +97.0% | ✗ |
+| 2017-05-19 | $180.76 | The Boeing Company, Q1 2017 results | 2.30 | -0.96 | 3.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +104.0% | +79.8pp | +99.7% | ✗ |
+| 2017-05-26 | $186.59 | The Boeing Company, Q1 2017 results | 2.30 | -1.10 | 5.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +97.6% | +76.4pp | +93.4% | ✗ |
+| 2017-06-02 | $190.23 | The Boeing Company, Q1 2017 results | 2.30 | -1.27 | 6.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +86.8% | +70.0pp | +89.7% | ✗ |
+| 2017-06-09 | $190.03 | The Boeing Company, Q1 2017 results | 2.30 | -1.16 | 6.74x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +93.4% | +71.1pp | +89.7% | ✗ |
+| 2017-06-16 | $196.44 | The Boeing Company, Q1 2017 results | 2.30 | -1.38 | 11.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +83.7% | +60.9pp | +83.3% | ✗ |
+| 2017-06-23 | $202.23 | The Boeing Company, Q1 2017 results | 2.30 | -1.47 | 23.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +90.7% | +65.5pp | +78.3% | ✗ |
+| 2017-06-30 | $197.75 | The Boeing Company, Q1 2017 results | 2.30 | -1.40 | 12.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +91.0% | +65.6pp | +82.8% | ✗ |
+| 2017-07-07 | $202.37 | The Boeing Company, Q1 2017 results | 2.30 | -1.47 | 23.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +82.7% | +55.1pp | +78.8% | ✗ |
+| 2017-07-14 | $208.51 | The Boeing Company, Q1 2017 results | 2.30 | -1.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +81.8% | +55.2pp | +73.6% | ✗ |
+| 2017-07-21 | $212.14 | The Boeing Company, Q1 2017 results | 2.30 | -1.63 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +84.4% | +59.8pp | +70.7% | ✗ |
+| 2017-07-27 | $241.00 | The Boeing Company, Q2 2017 results | 2.80 | -1.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +48.9% | +22.5pp | +50.3% | ✗ |
+| 2017-08-04 | $237.71 | The Boeing Company, Q2 2017 results | 2.80 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +48.6% | +26.2pp | +52.3% | ✗ |
+| 2017-08-11 | $234.88 | The Boeing Company, Q2 2017 results | 2.80 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +49.9% | +26.2pp | +54.0% | ✗ |
+| 2017-08-18 | $235.77 | The Boeing Company, Q2 2017 results | 2.80 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +46.3% | +23.0pp | +53.3% | ✗ |
+| 2017-08-25 | $235.89 | The Boeing Company, Q2 2017 results | 2.80 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +57.0% | +36.3pp | +53.2% | ✗ |
+| 2017-09-01 | $240.33 | The Boeing Company, Q2 2017 results | 2.80 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +57.5% | +35.3pp | +50.5% | ✗ |
+| 2017-09-08 | $238.78 | The Boeing Company, Q2 2017 results | 2.80 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +58.1% | +33.0pp | +51.5% | ✗ |
+| 2017-09-15 | $249.00 | The Boeing Company, Q2 2017 results | 2.80 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +58.3% | +33.8pp | +45.5% | ✗ |
+| 2017-09-22 | $256.45 | The Boeing Company, Q2 2017 results | 2.80 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +53.6% | +29.8pp | +41.4% | ✗ |
+| 2017-09-29 | $254.21 | The Boeing Company, Q2 2017 results | 2.80 | -1.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +56.3% | +34.5pp | +42.7% | ✗ |
+| 2017-10-06 | $258.58 | The Boeing Company, Q2 2017 results | 2.80 | -1.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +50.9% | +31.0pp | +40.2% | ✗ |
+| 2017-10-13 | $260.74 | The Boeing Company, Q2 2017 results | 2.80 | -1.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +49.3% | +29.0pp | +39.1% | ✗ |
+| 2017-10-20 | $264.75 | The Boeing Company, Q2 2017 results | 2.80 | -1.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.4% | +15.4pp | +37.0% | ✗ |
+| 2017-10-26 | $259.27 | The Boeing Company, Q3 2017 results | 2.50 | -1.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.6% | +14.5pp | +39.8% | ✗ |
+| 2017-11-03 | $261.75 | The Boeing Company, Q3 2017 results | 2.50 | -1.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.4% | +14.9pp | +38.4% | ✗ |
+| 2017-11-10 | $260.85 | The Boeing Company, Q3 2017 results | 2.50 | -1.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.3% | +16.6pp | +38.8% | ✗ |
+| 2017-11-17 | $262.26 | The Boeing Company, Q3 2017 results | 2.50 | -1.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.5% | +22.5pp | +38.2% | ✗ |
+| 2017-11-24 | $265.88 | The Boeing Company, Q3 2017 results | 2.50 | -1.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.3% | +21.9pp | +36.6% | ✗ |
+| 2017-12-01 | $271.38 | The Boeing Company, Q3 2017 results | 2.50 | -1.45 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.5% | +17.7pp | +34.1% | ✗ |
+| 2017-12-08 | $285.90 | The Boeing Company, Q3 2017 results | 2.50 | -1.45 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.1% | +6.6pp | +27.3% | ✗ |
+| 2017-12-15 | $293.94 | The Boeing Company, Q3 2017 results | 2.50 | -1.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.4% | -1.1pp | +24.0% | ✓ |
+| 2017-12-22 | $295.10 | The Boeing Company, Q3 2017 results | 2.50 | -1.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.3% | -7.6pp | +23.6% | ✓ |
+| 2017-12-29 | $294.91 | The Boeing Company, Q3 2017 results | 2.50 | -1.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.1% | -7.9pp | +23.8% | ✓ |
