@@ -100278,7 +100278,9 @@ two dollar guides. `retro_tool run` passes on all 259. Controls: 121, none chang
 `leak_scan`: 0 hits in 175,362 pairs, positive control 259 of 259. `forward_refs`: 18 hits, read: each is the guided year, a debt maturity or the release's own words. `selftext`: 20 misses in 1,015 tokens, read: ten guide figures the filings print with a comma
 ("$1,036 million") and a theme's own registry name ten times. Models of each vintage were read by eye.
 
-**Firewall:** to be run after this part is committed, before any outcome.
+**Firewall** (after the build and this part were committed, before any outcome). At all 62 cutoffs (each source date of the range, 2022-01-01, 2022-01-07, 2022-11-30, 2023-08-08 and 2026-12-19) 0 files changed and 0 models hold planted text. They ran as four
+separate copies of the checkout, each with its own price cache and one cutoff at a time. TDG's block now also plants a margin guide and readings of GENAI and GLP1. Positive controls: a print planted on 2024-06-04 reaches 2024-06-07 and leaves 2024-05-31
+unchanged, and a source dated after AS_OF is refused.
 
 **Judgement calls that could carry hindsight.** The session knew that air travel recovered, that the shares more than doubled by 2025, and that they fell back in 2026.
 - FY2020 and FY2021 kept in the history and the window (122 classes, the largest call): the frozen test decides it, and it makes 2023 to 2026 look cheaper than a window without the pandemic would.
