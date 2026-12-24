@@ -13,7 +13,7 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
-| QCOM | 2008-2009 | session_01XUZFMn9r3LrcpS8DfK7vBk | 12-24 13:24 | running |
+| QCOM | 2008-2009 | session_01XUZFMn9r3LrcpS8DfK7vBk | 12-24 13:24 | merged: 105 dates, CHEAP 96, FAIR 9 (FY2002 out 15, FY2009 at $0.95 9, year ranges as margin 9, GAAP instead of pro forma EPS 9, FY08's $1.90 on 40 dates without a guide 3) |
 | TXN | 2008-2009 | session_01XUZFMjTbJWT81EtjzutSRq | 12-24 13:24 | merged: 105 dates, CHEAP 105 (BULL at BASE 38, last four quarters 34, signals at BEAR 27, two-year window 26) |
 | PLTR | 2008-2026 | session_01XUZFMk4Yk2tvEtxbcifCUb | 12-24 13:24 | merged, PLTR complete (150 dates from 2024-02-07, 840 refused): RICH 92, FAIR 57, CHEAP 1; three usable years ($0.09, $0.19, $0.63); FY2024 without its one-time costs 13 classes, adjusted EPS 12, BULL at BASE 12 |
 | MRVL | 2008-2009 | session_01XUZFMmGz8fAdgukG2jkmnN | 12-24 13:24 | merged: 105 dates, CHEAP 94, FAIR 6, RICH 5; two usable years ($0.11, $0.32) until FY2009's $0.23 joins on 2009-03-06 (window from FY2006 44 classes, three-year window 39, BULL at BASE 39) |
