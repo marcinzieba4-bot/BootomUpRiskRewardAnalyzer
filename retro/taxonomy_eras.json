@@ -8177,6 +8177,41 @@
     "note": "an ASML product name; first in the 6-K 0001193125-21-287742 (the Investor Day presentations of 2021-09-29), among ASML's 6-Ks and 20-Fs of 2018-2021; no fact sheet, builder or template of another ticker contains it (ASML 2018-2021)"
    },
    {
+    "term": "NXT:870",
+    "first_seen": "2021-07-21",
+    "note": "an ASML product name; first in the statutory interim report filed on 2021-07-21 (6-K 0000937966-21-000016), the earliest hit of EDGAR full-text search under CIK 937966; no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
+   },
+   {
+    "term": "NXT:2100i",
+    "first_seen": "2021-07-21",
+    "note": "an ASML product name; first in the statutory interim report filed on 2021-07-21 (6-K 0000937966-21-000016), the earliest hit of EDGAR full-text search under CIK 937966; no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
+   },
+   {
+    "term": "EXE:5200",
+    "first_seen": "2021-09-29",
+    "note": "an ASML product name; first in the 6-K 0001193125-21-287742 (the Investor Day presentations of 2021-09-29), the earliest hit of EDGAR full-text search under CIK 937966; no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
+   },
+   {
+    "term": "eScan1100",
+    "first_seen": "2021-09-29",
+    "note": "an ASML product name; first in the 6-K 0001193125-21-287742 (the Investor Day presentations of 2021-09-29), the earliest hit of EDGAR full-text search under CIK 937966; no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
+   },
+   {
+    "term": "eScan460",
+    "first_seen": "2022-04-20",
+    "note": "an ASML product name; first in the release of 2022-04-20 (6-K 0000937966-22-000016), the earliest hit of EDGAR full-text search under CIK 937966; no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
+   },
+   {
+    "term": "XT:260",
+    "first_seen": "2024-07-17",
+    "note": "an ASML product name; first in the statutory interim report filed on 2024-07-17 (6-K 0000937966-24-000019), the earliest hit of EDGAR full-text search under CIK 937966; no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
+   },
+   {
+    "term": "Mistral AI",
+    "first_seen": "2023-06-13",
+    "note": "a French AI company founded in 2023; the date is that of its first financing round, before its earliest hit in EDGAR full-text search (2023-10-30, all filers); ASML first names it in the release of 2025-10-15 (6-K 0001628280-25-045043); no fact sheet, builder or template of another ticker contains it (ASML 2022-2026)"
+   },
+   {
     "term": "Erleada",
     "first_seen": "2018-04-17",
     "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-18-000015, accepted 2018-04-17 08:02 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"

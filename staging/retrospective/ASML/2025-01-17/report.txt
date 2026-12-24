@@ -1,0 +1,161 @@
+
+════════════════════════════════════════════════════════════════════════
+  ASML  ·  ASML Holding N.V.  ·  €739.10  ·  RETROSPECTIVE as of 2025-01-17
+  Signal: ◉ BUY   Ratio B: 0.61x   Adj gap: -0.23  [MODESTLY OVERVALUED]
+  Point-in-time: 24 sources, latest published 2025-01-17; latest print Q3 FY24 (released 2024-10-15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E net sales, EUR bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Region                         FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Taiwan                        € 10.04  €10.04  €14.17    +0.00    +4.13
+    -0.3% revenue in FY23
+  China                         €  9.02  € 9.02  €12.72    +0.00    +3.70
+    +148.7% revenue in FY23
+  South Korea                   €  8.64  € 8.64  €12.19    +0.00    +3.55
+    +14.9% revenue in FY23
+  United States                 €  3.92  € 3.92  € 5.53    +0.00    +1.61
+    +58.3% revenue in FY23
+  EMEA                          €  1.53  € 1.53  € 2.16    +0.00    +0.63
+    +94.4% revenue in FY23
+  Japan                         €  0.76  € 0.76  € 1.08    +0.00    +0.32
+    -39.2% revenue in FY23
+  Singapore                     €  0.35  € 0.35  € 0.49    +0.00    +0.14
+    -40.7% revenue in FY23
+  Rest of Asia                  €  0.00  € 0.00  € 0.01    +0.00    +0.01
+    -45.8% revenue in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         € 34.26  €34.26  €48.35    +0.00   +14.09
+  FY2024E = FY23 €27.558B × (1 + 24.4%: the Q4 FY24 net sales outlook (release of 2024-10-15), YoY, applied to the year (no FY24 net sales outlook)); split pro rata to FY23 net sales by customer location
+  Q3 FY24 (released 2024-10-15): net sales €7.467B +11.9% YoY (+19.6% QoQ); inventories +36.2%; R&D + SG&A +5.7%;
+  gross margin 50.80% (-107.5bp); operating margin 32.69% (-1.3bp); EPS €5.28 vs €4.81
+  Net sales €7,467.3M against €6,673.0M; reported gross margin 50.8% against 51.9% a year before, operating margin 32.7% against 32.7%; inventories €11,414.5M against €8,378.5M a year before; net income €2,076.5M, basic EPS €5.28; net bookings €2,633M (€2,602M a year before); the value holds all system orders and inflation-related adjustments; 116 lithography systems sold (112 a year before); company action: 'we expect annual revenue between approximately €44 billion and €60 billion with gross margin between approximately 56% and 60% by 2030' (an aim for a later year, not an outlook: no model input); the Q3 FY24 release: 'Regarding Logic, the competitive foundry dynamics have resulted in a slower ramp of new nodes at certain customers, leading to several fab push outs and resulting changes in litho demand timing, in particular EUV.'; the Q3 FY24 release: 'While there continue to be strong developments and upside potential in AI, other market segments are taking longer to recover.'
+  Q4 FY24 outlook (release of 2024-10-15): 'We expect fourth-quarter total net sales between €8.8 billion and €9.2 billion with a gross margin between 49% and 50%' Against Q4 FY23's €7,237.0M: +21.6% to +27.1% YoY; display only: 'ASML expects 2025 total net sales to be between €30 billion and €35 billion, with a gross margin between 51% and 53%'; no fiscal-year EPS or margin outlook
+
+  FY2024E EPS check:  €34.260B × 33.0% pre-tax × (1−15.8%) ÷ 0.394B  =  €24.15  (FY2024E: no EPS guide in numbers, FY23's €19.89 stands)
+  FY2026E BEAR check: €34.260B × 33.0% ÷ 0.384B  =  €24.76  (scenario €19.31)
+  FY2026E BULL check: €48.350B × 33.4% ÷ 0.384B  =  €35.36  (scenario €31.36)
+  Every 1pp of pre-tax margin ≈ €0.733 EPS ≈ €22.57/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                       -111.0%   ≥-41.0%    ≥30.0%    ≥76.0%    +11.9%  ◦ BASE  ██░░
+  Gross margin change                 -8040.0bp  ≥-3920.0bp  ≥200.0bp  ≥2190.0bp  -107.5bp  ◦ BASE  ██░░
+  Opex growth less revenue            +104.0pp   ≤44.0pp  ≤-16.0pp  ≤-53.0pp    -6.2pp  ◦ BASE  ██░░
+  Inventory growth less revenue        +41.0pp    ≤6.0pp  ≤-29.0pp  ≤-39.0pp   +24.3pp  ⚠ BEAR  █░░░
+  Operating margin change             -11930.0bp  ≥-5750.0bp  ≥440.0bp  ≥3240.0bp    -1.3bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   2.10 / 4.00  (back-solved from €739.10 + 15% hurdle)
+  SCA adjustment:    +0.12  ·  EPP-distance adj -0.10  →  Adj composite 1.88  →  Gap -0.23  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 net sales +30.2%, gross margin 51.3%; Q3 gross margin 50.80% (-108bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 37.2x FY24E vs a 30.8x 10-yr median (74th percentile of its own range)  (-0.40 × 25%  =  -0.100)
+    +  Growth vs own history: Q4 FY24 net sales outlook (release of 2024-10-15) +21.6-27.1% vs a 18.3% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents of €4,979.3M and short-term investments of €5.2M, long-term debt €4,692.2M (Q3 FY24), FY23 free cash flow €3.288B (operating cash flow €5,443.4M less property, plant and equipment €2,155.6M), dividend €6.10 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +11.9%   -111.0%  -122.9%  Chipmakers cut or delay equipment orders
+  Gross margin change                 -107.5bp  -8040.0bp  -7932.5bp  Factory and field work run below capa…
+  Opex growth less revenue              -6.2pp  +104.0pp  +110.2pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        +24.3pp   +41.0pp  +16.7pp  Inventory builds ahead of demand: wri…
+  Operating margin change               -1.3bp  -11930.0bp  -11928.7bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€633.64  (model)  /  €473.09 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: revenue went from -9.6% (Q2 FY24) to +11.9% YoY (Q3 FY24), +19.6% on the quarter before;
+  the bear case needs a downturn in gross margin (-107.5bp now)
+  and inventories (+24.3pp against revenue) giving way. A downturn shows up in orders first,
+  then in the backlog and in net sales; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €19.89  (FY2024E: no EPS guide in numbers, FY23's €19.89 stands)
+  Min viable P/E at panic:          22x  [median of calendar-year P/E lows: 2015 22.9x, 2016 19.7x, 2017 22.0x, 2018 21.5x, 2019 21.4x, 2020 21.9x, 2021 28.1x, 2022 28.1x, 2023 26.0x, 2024 30.7x, 2025 34.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €437.58/share
+  Current €739.10 vs Updated EPP €437.58:  +69%  ⚠ far above floor — large drawdown room
+  Bear €473.09 vs Updated EPP €437.58:  +8%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -41.0      -52.9   BASE floor (vs +12 now)
+  Gross margin change                        -3920.0    -3812.5   BASE floor (vs -108 now)
+  Opex growth less revenue                      44.0      +50.2   BASE floor (vs -6 now)
+  Inventory growth less revenue                  6.0      -18.3   BASE floor (vs +24 now)
+  Operating margin change                    -5750.0    -5748.7   BASE floor (vs -1 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €19.89 × (1+23.6%)² = €30.37
+  At 30x P/E (conservative):  €911.19/share
+  + Cumul. dividends (2yr):  +€12.57/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €911.19  (▲172.09 from €739.10)
+  Conservative total return:  +25% over 2yr  = +12%/yr
+
+  23.6% EPS growth is what is left once the premium multiple (37.2x)
+  mean-reverts to 30x. Breakeven at 30x needs FY2026E EPS of €24.22,
+  i.e. 10.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €605.70  –  €1,021.80  (at 32th pct of range)
+  Annual dividend:      €6.10/share  (yield 0.8%)
+  Realized vol:         43% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.34
+  1-sigma range (1yr):  €420.55  –  €1,057.65  (€739.10 ± 43%)
+  2-sigma range (1yr):  €102.00  –  €1,376.20
+  ────────────────────────────────────────────────────────────
+  Bear €473.09 requires:  ~0.8σ price move  (within normal vol range)
+  A supplier of lithography systems to chipmakers, in a cyclical industry: the stock is +21% off its November
+  low (52 weeks) while revenue went from -9.6% (Q2 FY24) to +11.9% YoY (Q3 FY24), +19.6% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       19.31   24.5x  € 473.09    26.1%     16.3%    +9.8pp  EPS -1.5%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE       31.36   30.8x  € 965.89    55.2%     56.8%    -1.6pp  EPS +25.6%/yr (Q4 FY24 outlook YoY + margin + buyback); P/E at its 10-yr median
+  BULL       31.36   37.4x  €1,172.86    15.8%     22.7%    -6.9pp  EPS +25.6%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      46.38   43.0x  €1,994.34     3.0%      4.3%    -1.3pp  EPS +52.7%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €900.90  /  Market EV: €976.81  /  Current: €739.10
+  Conservative EV (2yr, ④): €911.19 + €12.57 divs = €923.76 total value
+  Downside (→ Bear €473.09): 36.0%   Upside (→ Bull €1172.86): 58.7%   Ratio B 0.61x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €739.10 the market needs €977.46 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.10 against a model
+  read of 1.88: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.61x     +69%    -0.23  MODESTLY OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.36x     +69%    +0.20  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.25x     +69%    -0.73  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.54x     +69%    -0.12  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.70x     +69%    -0.33  MODESTLY OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.61x     +69%    +0.07  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.61x     +49%    -0.23  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.61x     +69%    +0.04  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY24 print (the quarter ends in December) — revenue against the Q4 FY24 net sales outlook (release of 2024-10-15): +21.6-27.1% YoY
+  (2) Gross margin — -107.5bp in Q3 FY24: volume, mix and factory use, what must hold if revenue does not
+  (3) The Q4 FY24 outlook — net sales of €8,800M-€9,200M (+21.6% to +27.1% YoY), one quarter only
+  (4) Inventories — +36.2% against net sales +11.9% in Q3 FY24 (+24.3pp): write-downs follow if orders stay slow
+  (5) Capital structure at 37x — dividend €6.10 a year; the Q3 FY24 release: 'An interim dividend of €1.52 per ordinary share will be made payable on November 7, 2024.'
+  ◉ BUY  |  EPP floor €437.58  |  ADD below ~€821.01  |  TRIM above €1,172.86
+════════════════════════════════════════════════════════════════════════
+
