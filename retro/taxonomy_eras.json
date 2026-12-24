@@ -6651,6 +6651,54 @@
     "note": "a later MasterCard name (MA 2008-2009): the earliest of the 40 hits of EDGAR full-text search under CIK 1141391 (from 2001); no model of any ticker contains it"
    },
    {
+    "term": "Unified Computing System",
+    "first_seen": "2009-05-07",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the Q3 FY09 release (8-K of 2009-05-06, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Internet of Everything",
+    "first_seen": "2012-11-14",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the Q1 FY13 release (8-K of 2012-11-13, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Application Centric Infrastructure",
+    "first_seen": "2013-08-15",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the Q4 FY13 release (8-K of 2013-08-14, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "HyperFlex",
+    "first_seen": "2016-09-09",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the FY2016 10-K (2016-09-08, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Tetration",
+    "first_seen": "2016-09-09",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the FY2016 10-K (2016-09-08, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Cisco DNA",
+    "first_seen": "2017-09-08",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the FY2017 10-K (2017-09-07, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Silicon One",
+    "first_seen": "2020-09-04",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the FY2020 10-K (2020-09-03, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Hypershield",
+    "first_seen": "2024-10-18",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the annual report of 2024-10-18; EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
     "term": "Morgan Stanley Smith Barney",
     "first_seen": "2009-01-15",
     "note": "the joint venture of Citigroup's Smith Barney and Morgan Stanley's wealth management (C 2008-2009): first in the filings read for C 2008-2009 in the 8-K 0000950103-09-000089 (Item 7.01), accepted 2009-01-14 16:52 ET (after the close: counts from 2009-01-15); no earlier filing read names it"

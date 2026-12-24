@@ -1490,6 +1490,15 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <SAP plant>
          # </SAP plant>
          # <CSCO plant>
+         "CSCO": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
+                      sales_pct=-60.0, seq_pct=-60.0, gross_margin=1.0, gross_margin_bp=-999.0, op_margin=-50.0, op_margin_bp=-999.0,
+                      opex_pct=99.0, opex_gap_pp=99.0, inventory_b=99.0, inventory_pct=99.0, inventory_gap_pp=99.0, eps_q=0.01,
+                      eps_q_prior=9.99, diluted_shares_m=1.0, cash_b=99.0, ltd_b=99.0, debt_note="PLANTED", sales_note="PLANTED",
+                      inventory_note="PLANTED", eps_note="PLANTED", shares_note="PLANTED", next_print="PLANTED",
+                      cash_return_text="PLANTED", note="PLANTED",
+                      raw=dict(sales_m=1, sales_prior_m=99, sales_prev_q_m=99, gross_profit_m=1, gross_profit_prior_m=1, rd_m=99,
+                               rd_prior_m=1, sga_m=99, sga_prior_m=1, op_income_m=-99, op_income_prior_m=99, inventory_m=99,
+                               inventory_prior_m=1)),   # (CSCO 2008-2009)
          # </CSCO plant>
          # <NOW plant>
          # </NOW plant>
@@ -1901,6 +1910,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <SAP guide plant>
                # </SAP guide plant>
                # <CSCO guide plant>
+               "CSCO": dict(quarter="Q9 FY99", words="PLANTED"),   # (CSCO 2008-2009) words only; numeric fields are refused
                # </CSCO guide plant>
                # <NOW guide plant>
                # </NOW guide plant>
@@ -9369,6 +9379,26 @@ try:
     # <SAP firewall block>
     # </SAP firewall block>
     # <CSCO firewall block>
+    if TICKER == "CSCO":   # (CSCO 2008-2009) planted words for every quarter a model can look ahead to, in the builder's own form, so a leak
+                           # would reach a model; absurd full-year actuals on the planted print for the year after the latest vintage (or
+                           # Q4 print) before CUTOFF, and a later Q4 print; a later vintage of the other kind with planted texts and figures
+        for q in sorted({f"Q{n} FY{y:02d}" for y in (8, 9, 10, 11) for n in (1, 2, 3, 4)}):
+            f["guides"].append({"fy": 2099, "published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "words": "PLANTED"})
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max(int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]) + 1
+        fa = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+              "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED", "pretax_margin": -99.0,
+              "pretax_margin_note": "PLANTED", "gross_margin": 1.0, "sales_growth": -99.0, "tax_rate": 0.99, "tax_note": "PLANTED"}
+        last["fy_actual"] = fa
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 FY98", fy=2098, q=4, published=later)
+        q4["fy_actual"] = {**fa, "fy": 2098, "fy_label": "FY98"}
+        f["prints"].append(q4)
+        v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
+        v.update({k: "PLANTED" for k, x in v.items() if isinstance(x, str) and k not in ("published", "pe_window_start", "kind")})
+        v.update(prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0, tax_rate=0.99,
+                 fcf_b=-99.0, dividend_annual=9.99, groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", kind="CYCLICAL",
+                 eps_first_excluded={"1990": "PLANTED"})
     # </CSCO firewall block>
     # <NOW firewall block>
     # </NOW firewall block>
