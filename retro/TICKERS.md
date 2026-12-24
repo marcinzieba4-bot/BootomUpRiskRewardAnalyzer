@@ -5698,6 +5698,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   so it is display only. Current-year EPS is the midpoint of the net income per share guide. BASE is the company's end-market outlook plus the dollars by which it expects to outgrow
   them; a next-quarter outlook comes first. The Axcelis shares paid on 2000-12-29 are a distribution: Yahoo's 10000:8677 is undone for the days before 2001-01-02. The builder refuses
   dates from 2011-03-01 (Yahoo's next factor). Before extending, read "Extending to 2010 and later" in the README section. FINDINGS.md and every outcome.json are hindsight.
+  2010-2013: 209 weekly dates, 2010-01-08 to 2013-12-31, none refused (314 in all). The company is Eaton Corporation plc (CIK 1551182) from 2012-11-30. The builder converts per-share facts
+  across the 2-for-1 split of 2011-03-01 (the FY2010 10-K is already on the new basis, `split_basis`) and refuses any other factor in Yahoo's series that the sheet does not hold. 2013's guides are
+  operating earnings less the integration charges in dollars, after tax per share. BASE leaves out acquisitions (Cooper Industries) and currency. 2009's EPS sets a BEAR case of -65% a year. Before
+  extending, read "Extending to 2014 and later" in the README section.
 <!-- ETN notes end -->
 <!-- RTX notes start -->
   RTX (in progress)
