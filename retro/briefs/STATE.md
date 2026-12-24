@@ -13,5 +13,10 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
+| QCOM | 2008-2009 | session_01XUZFMn9r3LrcpS8DfK7vBk | 12-24 13:24 | running |
+| TXN | 2008-2009 | session_01XUZFMjTbJWT81EtjzutSRq | 12-24 13:24 | running |
+| PLTR | 2008-2026 | session_01XUZFMk4Yk2tvEtxbcifCUb | 12-24 13:24 | running |
+| MRVL | 2008-2009 | session_01XUZFMmGz8fAdgukG2jkmnN | 12-24 13:24 | running |
+| ASML | 2008-2009 | session_01XUZFMm2Q3fnZrMTdfCSfe9 | 12-24 13:24 | running |
 
 ## Decisions given to sessions
