@@ -19,7 +19,7 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 | MRVL | 2008-2009 | session_01XUZFMmGz8fAdgukG2jkmnN | 12-24 13:24 | merged: 105 dates, CHEAP 94, FAIR 6, RICH 5; two usable years ($0.11, $0.32) until FY2009's $0.23 joins on 2009-03-06 (window from FY2006 44 classes, three-year window 39, BULL at BASE 39) |
 | ASML | 2008-2009 | session_01XUZFMm2Q3fnZrMTdfCSfe9 | 12-24 13:24 | merged: 105 dates, CHEAP 54, RICH 51 (FY2008 left out 40, BULL/XBULL growth at BASE 18, history from FY2006 14, FY2008 without charges 7); outcomes rescored with the gross dividends |
 | TXN | 2010-2013 | session_01XUZFMk7kyTzZHRaPZ5gXra | 12-24 13:47 | merged: 209 dates, CHEAP 129, FAIR 20, RICH 60 (all 2013 dates from 01-24 RICH; two-year window 73, last four quarters 55, BULL at BASE 50, history from 2004 48, years without charges 28) |
-| MRVL | 2010-2013 | session_01XUZFMiDViNg1Gz5MNCx17z | 12-24 13:50 | running |
+| MRVL | 2010-2013 | session_01XUZFMiDViNg1Gz5MNCx17z | 12-24 13:50 | merged: 209 dates, CHEAP 198, RICH 7, FAIR 4 (three-year window 56, signals at BEAR 43, FY2005 out 22, last four quarters 15, BULL at BASE 14, non-GAAP EPS 11); BULL exits at 60x or more on every date; XBULL +141% a year uncapped |
 | QCOM | 2010-2013 | session_01XUZFMiY5ALgu37HdaJdxfo | 12-24 13:50 | merged: 209 dates, CHEAP 206, FAIR 1, RICH 2 (three-year window 34, FY2002 out 28, BULL at BASE 26, signals at BEAR 26, FY2009 out 11, GAAP instead of non-GAAP EPS 3) |
 | ASML | 2010-2013 | session_01XUZFMmW1U78mgGvXdYBK7E | 12-24 13:52 | running |
 
