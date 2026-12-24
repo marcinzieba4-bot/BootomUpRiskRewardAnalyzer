@@ -37,7 +37,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ETN | 2014-2017 | session_01XUZFMm2K69FY1v2cW4xCL8 | 12-24 02:33 | merged 12-24: 208 dates, RICH 194, FAIR 14 (the 2009 recession in the growth rules holds 34) |
 | ORLY | 2014-2017 | session_01XUZFMmFT7V9UnAc4yaBEaf | 12-24 02:33 | merged 12-24: 208 dates, RICH 167, CHEAP 32, FAIR 9 |
 | BA | 2014-2017 | session_01XUZFMmcfKWSH2rcbk7wptD | 12-24 02:37 | merged 12-24: 208 dates, RICH 133, FAIR 70, CHEAP 5 |
-| RTX | 2014-2017 | session_01XUZFMko8LeNVXVxZuCtgLa | 12-24 02:41 | running |
+| RTX | 2014-2017 | session_01XUZFMko8LeNVXVxZuCtgLa | 12-24 02:41 | merged 12-24: 209 dates, RICH 207, FAIR 1, CHEAP 1 (every data signal at XBULL would move 87) |
 | SIE | 2014-2017 | session_01XUZFMheRNay5bezWVWtc1q | 12-24 02:50 | merged 12-24: 29 dates (to 2014-07-25), RICH 29; 179 refused, no permitted source after SEC reporting ended. 2018-2021 and 2022-2026 are not opened: a source is the owner's question |
 | ORLY | 2018-2021 | session_01XUZFMkWFKeppXVCKfHwYmH | 12-24 03:02 | running |
 | ETN | 2018-2021 | session_01XUZFMmwjXVTuzePKAMfuxH | 12-24 03:07 | running |
@@ -45,6 +45,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ADS | 2018-2021 | session_01XUZFMiBSvXEcRmjDPzXhGj | 12-24 03:07 | running |
 | RHM | 2014-2017 | session_01XUZFMmYZzr5P4fdDbAQhw7 | 12-24 03:17 | running |
 | MBG | 2014-2017 | session_01XUZFMksK6KLuweaF1n3ga2 | 12-24 03:17 | running |
+| SU | 2014-2017 | session_01XUZFMmvzden11o4rew3DRF | 12-24 03:24 | running |
 
 ## Decisions given to sessions
 
