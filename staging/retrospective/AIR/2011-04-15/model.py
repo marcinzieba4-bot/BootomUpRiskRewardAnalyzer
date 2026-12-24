@@ -200,7 +200,7 @@ EPP_TODAY_EPS   = 0.68   # FY2011E: the outlook gives a floor (above 2010's €0
 EPS_LABEL       = "FY2011E: the outlook gives a floor (above 2010's €0.68), no figure, so FY10's €0.68 stands"
 FWD_GUIDE       = (8.4, 8.4)   # no revenue guide in numbers: Q4 2010 reported growth
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY11 revenue guide in numbers, Q4 2010 reported growth', 'Q4 2010', 'Q4 reported revenue growth'
-GUIDE_TEXT      = "FY11 outlook (full-year 2010 release): 'Los ingresos de EADS en 2011 deberían ser superiores a los de 2010. (...) EADS prevé que el BPA de 2011 supere el nivel de 0,68 euros de 2010' (translation: 2011 revenues should be above 2010's; EBIT* before one-offs should stay practically stable at about €1.3 billion; at 1 EUR = 1.35 USD EPS should exceed 2010's €0.68); no figure for EPS or revenue growth"
+GUIDE_TEXT      = "FY11 outlook (full-year 2010 release): 'Los ingresos de EADS en 2011 deberían ser superiores a los de 2010. (...) EADS prevé que el BPA de 2011 supere el nivel de 0,68 euros de 2010' (translation: 2011 revenues should be above 2010's; EBIT* before one-offs should stay practically stable at about €1.3 billion; at 1 EUR = 1.35 USD, EPS should exceed 2010's €0.68); no figure for EPS or revenue growth"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 2.69
 FY_REVENUE_B    = 49.60
@@ -219,7 +219,7 @@ THEME_SIGNAL_NAME    = "Disruption theme: none live"
 THEME_SIGNAL_TRIGGER = "No live disruption theme"
 THEME_SUMMARY        = "no disruption theme has dated evidence"
 KEY_TRIGGER_TAIL     = 'Aircraft are priced in dollars\n  and built largely in euros; the bear needs weak traffic or a weak dollar to reach the order book.'
-CATALYST_3      = "(3) The FY11 outlook: 2011 revenues should be above 2010's; EBIT* before one-offs should stay practically stable at about €1.3 billion; at 1 EUR = 1.35 USD EPS should exceed 2010's €0.68 (full-year 2010 release)"
+CATALYST_3      = "(3) The FY11 outlook: 2011 revenues should be above 2010's; EBIT* before one-offs should stay practically stable at about €1.3 billion; at 1 EUR = 1.35 USD, EPS should exceed 2010's €0.68 (full-year 2010 release)"
 CATALYST_4      = '(4) Airbus deliveries — 130 in Q4 2010 against 140 a year before (-7.1%): cash comes mostly on delivery'
 
 # ═════════════════════════════════════════════════════════════════════════════

@@ -391,7 +391,7 @@ G(2010, C310, "nine-month 2010 release", ["Los ingresos de EADS deberían supera
 S11, E11 = "Los ingresos de EADS en 2011 deberían ser superiores a los de 2010.", "EADS prevé que el BPA de 2011 supere el nivel de 0,68 euros de 2010"
 B11 = "above 2010's €0.68"
 for f, doc, more in ((C410, "full-year 2010 release", ""), (C111, "first-quarter 2011 release", ""), (C211, "first-half 2011 release", "; at 1 EUR = 1.45 USD it can be below")):
-    G(2011, f, doc, [S11, E11], f"2011 revenues should be above 2010's; EBIT* before one-offs should stay practically stable at about €1.3 billion; at 1 EUR = 1.35 USD EPS should exceed 2010's €0.68{more}", eps_bound=B11)
+    G(2011, f, doc, [S11, E11], f"2011 revenues should be above 2010's; EBIT* before one-offs should stay practically stable at about €1.3 billion; at 1 EUR = 1.35 USD, EPS should exceed 2010's €0.68{more}", eps_bound=B11)
     quote(f, "permanezca prácticamente estable en comparación con el nivel de 2010, en unos 1.300 millones de euros")
 quote(C211, "1 EUR = 1,45 USD, puede ser inferior al nivel de 2010")
 num_ = lambda f, p: nums(f, p)[0]

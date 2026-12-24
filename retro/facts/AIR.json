@@ -2977,7 +2977,7 @@
    "source": "ES23",
    "doc": "full-year 2010 release",
    "words": "Los ingresos de EADS en 2011 deberían ser superiores a los de 2010. (...) EADS prevé que el BPA de 2011 supere el nivel de 0,68 euros de 2010",
-   "translation": "2011 revenues should be above 2010's; EBIT* before one-offs should stay practically stable at about €1.3 billion; at 1 EUR = 1.35 USD EPS should exceed 2010's €0.68",
+   "translation": "2011 revenues should be above 2010's; EBIT* before one-offs should stay practically stable at about €1.3 billion; at 1 EUR = 1.35 USD, EPS should exceed 2010's €0.68",
    "eps_bound": "above 2010's €0.68"
   },
   {
@@ -2986,7 +2986,7 @@
    "source": "ES26",
    "doc": "first-quarter 2011 release",
    "words": "Los ingresos de EADS en 2011 deberían ser superiores a los de 2010. (...) EADS prevé que el BPA de 2011 supere el nivel de 0,68 euros de 2010",
-   "translation": "2011 revenues should be above 2010's; EBIT* before one-offs should stay practically stable at about €1.3 billion; at 1 EUR = 1.35 USD EPS should exceed 2010's €0.68",
+   "translation": "2011 revenues should be above 2010's; EBIT* before one-offs should stay practically stable at about €1.3 billion; at 1 EUR = 1.35 USD, EPS should exceed 2010's €0.68",
    "eps_bound": "above 2010's €0.68"
   },
   {
@@ -2995,7 +2995,7 @@
    "source": "ES29",
    "doc": "first-half 2011 release",
    "words": "Los ingresos de EADS en 2011 deberían ser superiores a los de 2010. (...) EADS prevé que el BPA de 2011 supere el nivel de 0,68 euros de 2010",
-   "translation": "2011 revenues should be above 2010's; EBIT* before one-offs should stay practically stable at about €1.3 billion; at 1 EUR = 1.35 USD EPS should exceed 2010's €0.68; at 1 EUR = 1.45 USD it can be below",
+   "translation": "2011 revenues should be above 2010's; EBIT* before one-offs should stay practically stable at about €1.3 billion; at 1 EUR = 1.35 USD, EPS should exceed 2010's €0.68; at 1 EUR = 1.45 USD it can be below",
    "eps_bound": "above 2010's €0.68"
   },
   {
