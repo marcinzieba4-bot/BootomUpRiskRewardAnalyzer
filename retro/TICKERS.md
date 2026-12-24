@@ -6167,6 +6167,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY2017 distorted (listed items of $173.2M against $44.0M of income): both out, so FY2015 anchors every date from 2015-02-20. FY2005 leaves the history with FY2015, FY2006 with FY2016.
   Late reports: Q3 FY16 (preliminary) is the latest print to 2016-07-15, the FY2016 10-K counts from 2016-07-22. The preliminary release of 2015-09-11 has no balance sheet: the inventory signal is not reported (BASE). Year-ago columns are each release's own.
   CHEAP 160, FAIR 32, RICH 16 (13 of them from 2017-10-06 on); BUY 152. BULL at BASE's rate moves 153 classes, a history from FY2010 146, a three-year window 114, signals at BEAR 110, non-GAAP EPS 75, trailing EPS 68, FY2016 at a derived $0.06 62.
+  2018-2021 (`gen_mrvl_2018.py`): 209 more dates to 2021-12-31, none refused; 731 in all. The filer is Marvell Technology, Inc. (CIK 1835632) from 2021-04-20: fetch both CIKs; the models print the new name from 2021-04-23.
+  FY2018 $0.85 (continuing operations) anchors every date from 2018-03-09: FY2019 and FY2021 are losses, FY2020 ($2.34) is distorted by a $1.12 billion gain and $763.0M of tax benefits. Usable years per vintage: 8, 7, 6, 5.
+  The FY2018 10-K recasts FY2014 and FY2015 ($0.82, $1.00). Acquired revenue (Cavium, Inphi) stays in growth and guides. The FY2021 10-K has no five-year table. EV and CRYPTO have no word in the 10-Ks.
+  RICH 185, FAIR 19, CHEAP 5 (December 2018); AVOID 182. A three-year window moves 74 classes, trailing EPS 36, FY2016 and FY2017 at derived figures 21, signals at BEAR 19, FY2020 at $2.34 18, FY2018 at $1.02 net 14, no guides 10, non-GAAP EPS 6.
 <!-- MRVL notes end -->
 <!-- ASML notes start -->
   ASML (ASML Holding N.V., Euronext Amsterdam: ASML, Yahoo ASML.AS, euros; CIK 937966), the hundred-and-seventy-ninth ticker, sits in `staging/retrospective/ASML` (2008-2017, 522 weekly dates, none refused).

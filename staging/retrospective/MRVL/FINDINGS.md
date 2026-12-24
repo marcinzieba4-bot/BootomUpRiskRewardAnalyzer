@@ -1,9 +1,9 @@
 # MRVL retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the 522 MRVL weekly dates from 2008-01-04 to 2017-12-29 (Marvell Technology Group Ltd., Nasdaq: MRVL). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
-Each batch was scored only after its point-in-time build, controls and sensitivities (ffac8bb870; 44767f797a for 2010-2013; 6ddeebe28f for 2014-2017) and its README section with the firewall result (18c6c98393; c562551746; 27a1d31172) were committed and pushed; the outcomes were computed on 2026-12-24. Every
+Patterns seen in `outcome.json` for the 731 MRVL weekly dates from 2008-01-04 to 2021-12-31 (Marvell Technology Group Ltd., from April 2021 Marvell Technology, Inc., Nasdaq: MRVL). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
+Each batch was scored only after its point-in-time build, controls and sensitivities (ffac8bb870; 44767f797a for 2010-2013; 6ddeebe28f for 2014-2017; 49aa6a3616 for 2018-2021) and its README section with the firewall result (18c6c98393; c562551746; 27a1d31172; d9f5e66321) were committed and pushed; the outcomes were computed on 2026-12-24. Every
 date has its 6-month, 1-, 2- and 3-year horizons. The 15%/yr hurdle is +32.2% over two years and +52.1% over three. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the benchmark (SPY), RICH should miss both, FAIR should land within 15 points of SPY.
-Medians of an even count take the upper middle value. The tables come from `python3 retro/generators/mrvl/findings_tables.py 2008,2009` (and `2010,2011,2012,2013`, `2014,2015,2016,2017`).
+Medians of an even count take the upper middle value. The tables come from `python3 retro/generators/mrvl/findings_tables.py 2008,2009` (and `2010,2011,2012,2013`, `2014,2015,2016,2017`, `2018,2019,2020,2021`).
 
 ## 2008 (52 dates)
 
@@ -231,3 +231,91 @@ Medians of an even count take the upper middle value. The tables come from `pyth
 - Over the range price ranked the two-year return at -0.56 and the EPP gap at -0.64; Ratio B (-0.10), the adjusted gap (+0.12) and the proxy composite (-0.12) did not.
 - Hypotheses only, to test on other tickers and periods and never to fold into MRVL's method or fact sheet: (1) a CHEAP call below the 10th percentile on the last clean year, with that year's earnings in doubt, did better than one at the median on fresh earnings;
   (2) all eight variants agreeing marks the stronger CHEAP calls when the price is also low in its own range; (3) leaving a settlement year out is what kept the class useful through a one-off loss.
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-08-31) | 32 | +36.1% | -21.4% to +87.3% | 16 | 25 | +16.5% | 7 |
+| class RICH, legacy tier WATCHLIST (2018-02-02 to 2018-02-16) | 3 | +12.9% | +9.3% to +15.0% | 0 | 0 | +6.9% | 3 |
+| class FAIR, legacy tier ACCUMULATE (2018-09-07 to 2018-09-28) | 4 | +109.2% | +94.6% to +109.3% | 4 | 4 | +49.1% | 0 |
+| class FAIR, legacy tier BUY (2018-10-05 to 2018-11-30) | 9 | +160.5% | +112.5% to +190.3% | 9 | 9 | +87.7% | 0 |
+| class CHEAP, legacy tier BUY (2018-12-07 to 2018-12-28) | 4 | +203.3% | +189.0% to +220.6% | 4 | 4 | +112.1% | 4 |
+| FY18E $0.93 (2018-01-05 to 2018-03-02) | 9 | +13.2% | -4.2% to +22.3% | 0 | 2 | +4.0% | 7 |
+| FY19E $0.85 (2018-03-09 to 2018-12-28) | 43 | +71.4% | -21.4% to +220.6% | 33 | 40 | +25.8% | 7 |
+| latest print Q3 FY18 (2018-01-05 to 2018-03-02) | 9 | +13.2% | -4.2% to +22.3% | 0 | 2 | +4.0% | 7 |
+| latest print Q4 FY18 (2018-03-09 to 2018-05-25) | 12 | +23.2% | -21.4% to +37.1% | 2 | 9 | +15.9% | 3 |
+| latest print Q1 FY19 (2018-06-01 to 2018-08-31) | 14 | +69.9% | +50.9% to +87.3% | 14 | 14 | +21.3% | 0 |
+| latest print Q2 FY19 (2018-09-07 to 2018-11-30) | 13 | +138.3% | +94.6% to +190.3% | 13 | 13 | +68.1% | 0 |
+| latest print Q3 FY19 (2018-12-07 to 2018-12-28) | 4 | +203.3% | +189.0% to +220.6% | 4 | 4 | +112.1% | 4 |
+
+- **RICH held on 10 of 35 dates,** all by 2018-03-23 ($21-24). Later entries of the spring ran past SPY, those from June on past the hurdle: +50.9% to +87.3%.
+- **CHEAP held on all four dates** (December 2018, $15-16: +189.0% to +220.6%), and every FAIR call missed on the upside (+94.6% to +190.3%).
+- Price ranked the two-year return at -0.85, the EPP gap at -0.73, the P/E percentile at -0.71 and Ratio B at -0.62. The lower the price of an entry, the better it did; the class steps from RICH to FAIR to CHEAP point the same way.
+- Every entry sat through a fall of 38% to 41% at some point. Over three years all 52 cleared the hurdle and beat SPY.
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2019-01-04 to 2019-01-04) | 1 | +188.1% | +188.1% to +188.1% | 1 | 1 | +106.4% | 1 |
+| class FAIR, legacy tier ACCUMULATE (2019-01-11 to 2019-02-01) | 4 | +195.7% | +189.8% to +203.6% | 4 | 4 | +96.0% | 0 |
+| class FAIR, legacy tier WATCHLIST (2019-02-08 to 2019-02-15) | 2 | +188.4% | +183.2% to +188.4% | 2 | 2 | +95.2% | 0 |
+| class RICH, legacy tier AVOID (2019-02-22 to 2019-12-27) | 45 | +143.9% | +81.4% to +258.5% | 45 | 45 | +91.9% | 0 |
+| FY19E $0.85 (2019-01-04 to 2019-03-01) | 9 | +188.4% | +149.6% to +203.6% | 9 | 9 | +93.2% | 1 |
+| FY20E $0.85 (2019-03-08 to 2019-12-27) | 43 | +143.1% | +81.4% to +258.5% | 43 | 43 | +94.0% | 0 |
+| latest print Q3 FY19 (2019-01-04 to 2019-03-01) | 9 | +188.4% | +149.6% to +203.6% | 9 | 9 | +93.2% | 1 |
+| latest print Q4 FY19 (2019-03-08 to 2019-05-24) | 12 | +117.0% | +81.4% to +144.3% | 12 | 12 | +86.9% | 0 |
+| latest print Q1 FY20 (2019-05-31 to 2019-08-23) | 13 | +130.7% | +102.7% to +162.7% | 13 | 13 | +83.5% | 0 |
+| latest print Q2 FY20 (2019-08-30 to 2019-11-29) | 14 | +171.4% | +137.6% to +186.3% | 14 | 14 | +106.4% | 0 |
+| latest print Q3 FY20 (2019-12-05 to 2019-12-27) | 4 | +241.8% | +226.1% to +258.5% | 4 | 4 | +119.5% | 0 |
+
+- **RICH missed on all 45 dates:** each cleared the hurdle and beat SPY (+81.4% to +258.5%). FAIR missed on six, CHEAP held on its one.
+- The anchor is the reason for the class: at $0.85 the P/E sat at the 81st to 98th percentile of its range, while the price followed revenue and margins that GAAP earnings did not show.
+- Price hardly ranked the returns within the year (-0.08); Ratio B was infinite on 41 of 52 dates.
+- Over three years 49 of 52 cleared the hurdle and all beat SPY.
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-12-31) | 53 | +58.8% | -21.2% to +284.6% | 33 | 36 | +93.7% | 17 |
+| FY20E $0.85 (2020-01-03 to 2020-02-28) | 9 | +193.0% | +165.7% to +236.9% | 9 | 9 | +143.5% | 0 |
+| FY21E $0.85 (2020-03-06 to 2020-12-31) | 44 | +36.9% | -21.2% to +284.6% | 24 | 27 | +80.5% | 17 |
+| latest print Q3 FY20 (2020-01-03 to 2020-02-28) | 9 | +193.0% | +165.7% to +236.9% | 9 | 9 | +143.5% | 0 |
+| latest print Q4 FY20 (2020-03-06 to 2020-05-22) | 12 | +162.1% | +81.0% to +284.6% | 12 | 12 | +158.3% | 0 |
+| latest print Q1 FY21 (2020-05-29 to 2020-08-21) | 13 | +54.0% | +22.9% to +87.9% | 11 | 11 | +88.0% | 2 |
+| latest print Q2 FY21 (2020-08-28 to 2020-11-27) | 14 | +9.1% | -12.7% to +32.4% | 1 | 4 | +59.0% | 10 |
+| latest print Q3 FY21 (2020-12-04 to 2020-12-31) | 5 | -16.9% | -21.2% to +4.2% | 0 | 0 | +18.9% | 5 |
+
+- **RICH held on 17 of 53 dates,** two in July and all from 2020-09-25 ($37 and more). Entries to May returned +81.0% to +284.6%.
+- **Price ranked the two-year return at -0.96** and so did the EPP gap, with the class the same on every date: the distance from the floor said more than the label. Ratio B was infinite throughout.
+- Over three years 31 cleared the hurdle and 39 beat SPY.
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-12-31) | 52 | -11.8% | -40.1% to +36.6% | 1 | 9 | -20.1% | 43 |
+| FY21E $0.85 (2021-01-08 to 2021-02-26) | 8 | -14.0% | -25.5% to -6.0% | 0 | 0 | +2.4% | 8 |
+| FY22E $0.85 (2021-03-05 to 2021-12-31) | 44 | -11.5% | -40.1% to +36.6% | 1 | 9 | -21.8% | 35 |
+| latest print Q3 FY21 (2021-01-08 to 2021-02-26) | 8 | -14.0% | -25.5% to -6.0% | 0 | 0 | +2.4% | 8 |
+| latest print Q4 FY21 (2021-03-05 to 2021-06-04) | 14 | -11.5% | -19.9% to +36.6% | 1 | 2 | -0.5% | 12 |
+| latest print Q1 FY22 (2021-06-09 to 2021-08-20) | 11 | +4.9% | -4.7% to +20.1% | 0 | 7 | -21.1% | 4 |
+| latest print Q2 FY22 (2021-08-27 to 2021-11-26) | 14 | -17.0% | -30.3% to -5.0% | 0 | 0 | -26.0% | 14 |
+| latest print Q3 FY22 (2021-12-03 to 2021-12-31) | 5 | -30.7% | -40.1% to -28.5% | 0 | 0 | -41.7% | 5 |
+
+- **RICH held on 43 of 52 dates:** a median of -11.8%, one date over the hurdle (+36.6%). The nine misses, from 2021-05-28 to 08-06, beat SPY by 0.5 to 33.7 points.
+- All 19 entries from 2021-08-27 lost money over two years (-5.0% to -40.1%); the worst fall within two years was 62%.
+- Over three years only five cleared the hurdle and 21 beat SPY.
+
+## Across 2018-2021
+
+- **The call held on 75 of 209 dates:** CHEAP on 5 of 5, FAIR on none of 19, RICH on 70 of 185. 119 dates cleared the hurdle and 139 beat SPY; over three years 137 and 164 did. The same RICH call on every date of the range would have held on 70 as well.
+- **The anchor lost its use.** From March 2018 one year of GAAP earnings stands for the company through three acquisitions and three years out. RICH was then true of every date from February 2019 to December 2021, through a rise from $19 to $89, and so carried no information: it missed for a year and a half and
+  held for a year and a quarter.
+- **Unanimity marked nothing here:** all eight variants agree on 182 dates, all RICH, of which 69 held. In 2008-2009 and 2014-2017 it marked the stronger calls.
+- **What still ranked the returns was the price itself** (-0.70) and the EPP gap (-0.71), which move together while the anchor is fixed. Ratio B (-0.24), the adjusted gap (+0.13) and the proxy composite (-0.34) did less; Ratio B was infinite on 146 dates.
+- Outcomes landed nearest XBULL on 127 dates, BULL on 75 and BASE on 7: with an old anchor the scenarios sit far below the price.
+- Hypotheses only, to test on other tickers and periods and never to fold into MRVL's method or fact sheet: (1) a RICH call on an anchor more than two years old says little; (2) when the class does not change for years, the EPP gap ranks entries better than the label; (3) for a company whose GAAP results are
+  dominated by acquisition amortization, the years a rule leaves out are the ones that matter.
