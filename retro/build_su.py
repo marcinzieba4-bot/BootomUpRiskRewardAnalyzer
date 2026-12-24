@@ -26,11 +26,14 @@ replace it with no field (`margin_replaced`); 2014 to 2016 are the company's adj
 ENERGY_TRANSITION are read like CLOUD.
 Added for 2018-2021 (retro/README.md, "SU 2018-2021"): a suspension of the year's objectives (`withdrawn`, March 2020) voids every earlier objective
 for that year; dated notes for the purchases of these years; EV and CRYPTO are read like CLOUD.
+Added for 2022-2026 (retro/README.md, "SU 2022-2026"): dated notes for the exit from Russia, the purchases and the capital increase of these years; GENAI
+and GLP1 are read like CLOUD. No new rule.
 
   python3 retro/build_su.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_su.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_su.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_su.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_su.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SU/20*/ --no-index
 """
 import argparse
@@ -68,7 +71,8 @@ GUIDE_OPTIONAL = {"org_pct",          # the year's organic sales objective in nu
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
 NOTE_KINDS = ("apc", "impairment", "scrip", "areva", "telvent", "invensys", "disposal", "aveva", "asco", "solar", "buyback",
-              "ige", "india", "rib", "osisoft", "software", "convertible")      # the purchases and the convertible bonds of 2018-2021
+              "ige", "india", "rib", "osisoft", "software", "convertible",      # the purchases and the convertible bonds of 2018-2021
+              "russia", "antitrust", "ecoact", "bentley", "planon", "motivair", "starcharge", "leadership", "cognite", "shelly", "ptc")      # 2022-2026
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the register's file names carry later deposit dates: never printed
 # what a results release's full year replaces in the vintage until the next document de référence
 ACTUAL_KEYS = ("prev_fy_op_margin", "prev_fy_op_margin_note", "profit_name", "prev_fy_net_margin", "prev_fy_sales_growth", "prev_fy_op_growth", "prev_fy_eps_growth", "tax_rate",
@@ -342,7 +346,7 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
     # CLOUD (live 2012-10-30) is read on the words of the document de référence in force: the reading of the vintage's date
     reads = {t["theme"]: t for t in facts.get("theme_reads", []) if t["published"] == h["published"]}
-    assert all(k == "OFFSHORE" or (k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO") and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
+    assert all(k == "OFFSHORE" or (k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1") and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
         as_of, "read the live themes on the company's own documents first", live)
     scoped = "no disruption theme in the registry is live for an electrical-equipment company on this date (OFFSHORE is scoped to IT services)"
     read_ids = []

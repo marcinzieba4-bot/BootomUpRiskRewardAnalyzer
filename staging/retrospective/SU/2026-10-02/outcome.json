@@ -1,0 +1,32 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "SU",
+ "as_of": "2026-10-02",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (SU, benchmark SPY)",
+ "horizons": {},
+ "within_2y": {
+  "high": {
+   "date": "2026-10-05",
+   "price": 272.8
+  },
+  "low": {
+   "date": "2026-11-25",
+   "price": 216.65
+  },
+  "max_drawdown_pct": -28.5,
+  "return_to_avg_price_m12_m24_pct": null
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Schneider Electric: electrification/energy management leader",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

@@ -3605,6 +3605,24 @@
     "note": "AVEVA's purchase of OSIsoft, proposed on 2020-08-25 according to Schneider Electric's release of that day (SU 2018-2021); approximate"
    },
    {
+    "term": "Motivair",
+    "first_seen": "2024-10-17",
+    "approx": true,
+    "note": "a maker of liquid cooling for data centres; Schneider Electric's agreement to buy 75% of it was announced in its release of 2024-10-17 (SU 2022-2026), the earliest of the documents read; approximate"
+   },
+   {
+    "term": "Cognite",
+    "first_seen": "2026-06-30",
+    "approx": true,
+    "note": "a maker of industrial data software; Schneider Electric's agreement to buy it was announced in its release of 2026-06-30 (SU 2022-2026), the earliest of the documents read; approximate"
+   },
+   {
+    "term": "agreement of 5 October 2026 to buy PTC",
+    "first_seen": "2026-10-05",
+    "approx": true,
+    "note": "Schneider Electric's agreement to buy PTC, announced in its release of 2026-10-05 (SU 2022-2026)"
+   },
+   {
     "term": "UPS Access Point",
     "first_seen": "2013-04-26",
     "approx": true,

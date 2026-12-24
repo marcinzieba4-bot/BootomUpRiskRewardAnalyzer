@@ -97,6 +97,38 @@ URLS = {
     "rd2018": BNAINS + "20190315_Document_de_reference_2018_Schneider_Electric.pdf",
     "rd2019": BNAINS + "20200317_Document_d_enregistrement_universel_2019_Schneider_Electric.pdf",
     "rd2020": BNAINS + "20210323_Document_d_enregistrement_universel_2020_Schneider_Electric.pdf",
+    # 2022-2026: every address below is linked from se.com's results page or its regulated-information page, from bnains.org's page for the share or from DILA's index
+    **{f"FC{t}_{d}": f"{REG}{t[:3]}/{d[:4]}/{d[4:6]}/FC{t}_{d}.pdf" for t, d in (x.split("_") for x in """
+        ECO068292_20220824 ECO068554_20220921 ECO069226_20221111 ECO069322_20221125 ECO069839_20230118 ECO080462_20251211 ECO083462_20261016 ECO083485_20261020""".split())},
+    **{n: f"https://www.se.com/ww/en/assets/564/document/{u}.pdf" for n, u in (
+        ("se_fy2021", "310000/release-fy-results-2021"), ("se_a2021", "310228/accounts-fy-results-2021"), ("se_q12022", "325171/release-q1-revenues-2022"),
+        ("se_h12022", "342835/release-half-year-results-2022"), ("se_ah2022", "342833/accounts-half-year-results-2022"), ("se_q32022", "358390/release-Q3-revenues-2022"),
+        ("se_fy2022", "378891/release-fy-results-2022"), ("se_a2022", "379351/accounts-fy-results-2022"), ("se_q12023", "401333/release-q1-revenues-2023"),
+        ("se_h12023", "419038/release-hy-results-2023"), ("se_ah2023", "419633/accounts-hy-results-2023"), ("se_q32023", "439274/release-q3-revenues-2023"),
+        ("se_fy2023", "453165/release-fy-results-2023"), ("se_a2023", "453167/accounts-fy-results-2023"), ("se_q12024", "466322/release-Q1-revenues-2024"),
+        ("se_h12024", "480922/release-hy-results-2024"), ("se_ah2024", "481036/accounts-hy-results-2024"), ("se_q32024", "494532/release-Q3-revenues-2024"),
+        ("se_fy2024", "505646/release-fy-results-2024"), ("se_a2024", "505720/accounts-full-year-results-2024"), ("se_q12025", "513476/release-Q1-revenues-2025"),
+        ("se_h12025", "522132/release-hy-results-2025"), ("se_ah2025", "522134/accounts-hy-results-2025"), ("se_q32025", "527554/release-Q3-revenues-2025"),
+        ("se_fy2025", "528237/release-fy-results-2025"), ("se_a2025", "528238/accounts-fy-results-2025"), ("se_hist2025", "528226/Historical_revenues_data%202023-2025"),
+        ("co_russia", "338901/financial-release-disvestment-russia"), ("co_objections", "339383/financial-release-statement-of-objections"),
+        ("co_invest", "357838/20221020-PR_Schneider_EN_VDEF"), ("co_gutor", "423854/financial-release-disposal-gutor"),
+        ("co_telemec", "440728/financial-release-disposal-telemecanique-sensors"), ("co_ecoact", "440818/financial-release-acquisition-ecoact"),
+        ("co_cmd23", "441708/financial-release-2023-capital-markets-day"), ("co_oce23b", "443473/financial-release-success-offering-bonds"),
+        ("co_bentley1", "465961/schneider-electric-press-release-19-04-2024"),
+        ("co_bentley2", "470466/schneider-electric-announces-termination-of-discussions-with-bentley-systems"),
+        ("co_oce24b", "475022/release-success-offering-convertible-bonds-2024"), ("co_motiv1", "492190/Schneider-Electric-acquires-Motivair-Corporation"),
+        ("co_ceo", "495311/Schneider_Electric_new_leadership"), ("co_motiv2", "506659/Schneider%20Electric-completes-acquisition-of-Motivair-Corporation"),
+        ("co_seipl1", "522182/Schneider_Electric_reinforces_its_India_hub_strategy_"),
+        ("co_oce25b", "525609/Schneider_Electric_announces_the_success_of_its_offering_of_bonds_convertible"),
+        ("co_seipl2", "528144/Schneider_Electric_completes_transaction_to_acquire_remaining_35_stake_in_existing_Indian_JV"))},
+    **{n: f"https://www.se.com/ww/en/assets/pdf/{u}" for n, u in (
+        ("se_q12026", "release-q1-revenues-2026"), ("se_h12026", "release-hy-results-2026"), ("se_ah2026", "accounts-hy-results-2026"),
+        ("co_oce26", "Schneider-Electric-announces-the-success-of-its-offering-of-bonds-convertible"), ("co_cognite", "Schneider-Electric-announces-agreement-to-acquire-Cognite"),
+        ("co_shelly", "Schneider-Electric-announces-a-voluntary-public-takeover-offer-for-Shelly-Group-supported-by-founders"), ("co_ptc", "Schneider-Electric-to-acquire-PTC"),
+        ("co_bondeur", "2026-10-28-Successful-issue"), ("co_bondusd", "20261118-Successful-issue-of-a-USD-10-billion-bond"),
+        ("co_shelly2", "Schneider-Electric-announces-opening-of-acceptance-period-for-70.00-per-share-cash-offer-for-Shelly-Group"))},
+    **{f"rd{y}": f"{BNAINS}{d}_Document_d_enregistrement_universel_{y}_Schneider_Electric.pdf" for y, d in (
+        (2021, "20220329"), (2022, "20230328"), (2023, "20240328"), (2024, "20250326"), (2025, "20260327"))},
 }
 PAGES = {
     "am_20071023": "https://www.automation.com/article/schneider-electric-sales-up-in-third-quarter",

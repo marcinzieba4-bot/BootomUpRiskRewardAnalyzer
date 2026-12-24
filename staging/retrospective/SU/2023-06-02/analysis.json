@@ -1,0 +1,287 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SU",
+ "company": "Schneider Electric SE",
+ "as_of": "2023-06-02",
+ "price_date": "2023-06-02",
+ "price": 165.62,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electrical-equipment signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company counts 'cycles économiques' (translation: economic cycles) among the long-term disturbances its risk map names (document d'enregistrement universel 2022, risk factors); no disruption theme live on this date applies to an electrical-equipment company: OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document d'enregistrement universel 2022 names cloud and service providers as customers whose data centres the company equips, and the cloud in its risk factors as a driver of digitalization, not as a substitute for its electrical equipment; ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2022 names electronic commerce only in a director's career; STREAMING to television networks and pay-TV, which the company does not run; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the document d'enregistrement universel 2022 calls faster energy transition its purpose, with oil and gas as one customer group; EV to combustion powertrains, auto parts and fuel retail, none of which the company sells; the document d'enregistrement universel 2022 names the charging of electric vehicles among the uses of its power networks; CRYPTO to payment networks, banks and exchanges, none of which the company runs; the document d'enregistrement universel 2022 does not name it; GENAI to software seats, IT services and other work sold by the hour; the document d'enregistrement universel 2022 names generative AI only as the business of a proposed director's firm, in no risk factor, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company counts 'cycles économiques' (translation: economic cycles) among the long-term disturbances its risk map names (document d'enregistrement universel 2022, risk factors); no disruption theme live on this date applies to an electrical-equipment company: OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document d'enregistrement universel 2022 names cloud and service providers as customers whose data centres the company equips, and the cloud in its risk factors as a driver of digitalization, not as a substitute for its electrical equipment; ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2022 names electronic commerce only in a director's career; STREAMING to television networks and pay-TV, which the company does not run; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the document d'enregistrement universel 2022 calls faster energy transition its purpose, with oil and gas as one customer group; EV to combustion powertrains, auto parts and fuel retail, none of which the company sells; the document d'enregistrement universel 2022 names the charging of electric vehicles among the uses of its power networks; CRYPTO to payment networks, banks and exchanges, none of which the company runs; the document d'enregistrement universel 2022 does not name it; GENAI to software seats, IT services and other work sold by the hour; the document d'enregistrement universel 2022 names generative AI only as the business of a proposed director's firm, in no risk factor, so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; Ratio B 3.20x; +55% to EPP floor; model-vs-market gap -0.72; conservative 2yr +1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.2,
+  "ratio_b_fmt": "3.20x",
+  "epp": 106.65,
+  "epp_gap_pct": 55.3,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.85,
+  "sca": 0.1,
+  "adj_composite": 2.85,
+  "market_composite": 3.57,
+  "adj_gap": -0.72,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 1.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.6,
+    "pe": 14.0,
+    "price": 78,
+    "desc": "EPS -11.3%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.81,
+    "pe": 17.2,
+    "price": 169,
+    "desc": "EPS +17.4%/yr (FY23 organic objective + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 9.81,
+    "pe": 19.7,
+    "price": 193,
+    "desc": "EPS +17.4%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.71,
+    "pe": 22.1,
+    "price": 237,
+    "desc": "EPS +22.7%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.2,
+   "epp_gap_pct": 55.3,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.55,
+   "epp_gap_pct": 55.3,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 1.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 26.81,
+   "epp_gap_pct": 55.3,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.54,
+   "epp_gap_pct": 55.3,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.0,
+   "epp_gap_pct": 55.3,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.2,
+   "epp_gap_pct": 55.3,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.2,
+   "epp_gap_pct": 29.4,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.2,
+   "epp_gap_pct": 55.3,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "SU (retrospective, 2023-06-02) ✕ AVOID — Ratio B 3.20x (52.9% downside to Bear €78 / +16.5% upside to Bull €193) | Adj composite 2.85 vs market 3.57: gap -0.72 [OVERVALUED] | +55% above the EPP floor €107 (15x FY23E €7.11) | Conservative 2-yr case: +1.2% total (+0.6%/yr) | At 23.3x FY23E the 15% hurdle price €219 sits above the BULL case; sales +12.3% in Q1 2023, forward revenues +10-13% (FY23 organic sales objective (first-quarter 2023 revenue release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SU170",
+   "published": "2023-03-29",
+   "filed": "available from 2023-03-28, no hour given, so used from the next trading day",
+   "title": "Schneider Electric document d'enregistrement universel 2022",
+   "url": "https://www.bnains.org/",
+   "supports": "accounts of 2021-2022, dividend, share prices"
+  },
+  {
+   "id": "SU168",
+   "published": "2023-02-16",
+   "filed": "release of 2023-02-16, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2022 annual results release",
+   "url": "https://www.se.com/",
+   "supports": "2022 results, adjusted EPS, Q4 2022 revenue, dividend, 2023 objectives"
+  },
+  {
+   "id": "SU153",
+   "published": "2022-02-17",
+   "filed": "release of 2022-02-17, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2021 annual results release",
+   "url": "https://www.se.com/",
+   "supports": "2021 results, adjusted EPS, Q4 2021 revenue, dividend, 2022 objectives"
+  },
+  {
+   "id": "SU143",
+   "published": "2021-02-11",
+   "filed": "release of 2021-02-11, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2020 annual results release",
+   "url": "https://www.se.com/",
+   "supports": "2020 results, adjusted EPS, Q4 2020 revenue, dividend, 2021 objectives"
+  },
+  {
+   "id": "SU129",
+   "published": "2020-02-20",
+   "filed": "release of 2020-02-20, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2019 annual results release",
+   "url": "https://www.se.com/",
+   "supports": "2019 results, adjusted EPS, Q4 2019 revenue, dividend, 2020 objectives"
+  },
+  {
+   "id": "SU108",
+   "published": "2018-02-15",
+   "filed": "release of 2018-02-15, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2017 annual results release",
+   "url": "https://www.se.com/",
+   "supports": "2017 results, adjusted EPS, Q4 2017 revenue, dividend, 2018 objectives"
+  },
+  {
+   "id": "SU87",
+   "published": "2016-02-17",
+   "filed": "release of 2016-02-17, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2015 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2015 results, adjusted EPS, Q4 2015 revenue, dividend, 2016 objectives"
+  },
+  {
+   "id": "SU76",
+   "published": "2015-02-19",
+   "filed": "accounts published with the release of 2015-02-19, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2014",
+   "url": "https://www.se.com/",
+   "supports": "2014 income statement, cash flow, shares"
+  },
+  {
+   "id": "SU169",
+   "published": "2023-02-16",
+   "filed": "accounts published with the release of 2023-02-16, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2022",
+   "url": "https://www.se.com/",
+   "supports": "2022 income statement, shares"
+  },
+  {
+   "id": "SU171",
+   "published": "2023-04-27",
+   "filed": "release of 2023-04-27, no hour given, so used from the next trading day",
+   "title": "Schneider Electric first-quarter 2023 revenue release",
+   "url": "https://www.se.com/",
+   "supports": "Q1 2023 revenue, 2023 objectives"
+  },
+  {
+   "id": "SU160",
+   "published": "2022-07-28",
+   "filed": "accounts published with the release of 2022-07-28, no hour given, so used from the next trading day",
+   "title": "Schneider Electric half-year financial report to 30 June 2022",
+   "url": "https://www.se.com/",
+   "supports": "H1 2022 accounts"
+  },
+  {
+   "id": "SU164",
+   "published": "2022-10-27",
+   "filed": "release of 2022-10-27, no hour given, so used from the next trading day",
+   "title": "Schneider Electric third-quarter 2022 revenue release",
+   "url": "https://www.se.com/",
+   "supports": "Q3 2022 revenue, 2022 objectives, exit from Russia closed"
+  },
+  {
+   "id": "SU163",
+   "published": "2022-10-20",
+   "filed": "release of 2022-10-20, no hour given, so used from the next trading day",
+   "title": "Schneider Electric release on the French investigations of its sales through distributors",
+   "url": "https://www.se.com/",
+   "supports": "guarantees required"
+  },
+  {
+   "id": "SU47",
+   "published": "2011-08-01",
+   "filed": "published with the release of 2011-07-29, no hour given, so dated the next trading day",
+   "title": "Schneider Electric half-year financial report to 30 June 2011",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2011 accounts, share split"
+  },
+  {
+   "id": "SU72",
+   "published": "2014-07-30",
+   "filed": "accounts published with the release of 2014-07-30, no hour given, so used from the next trading day",
+   "title": "Schneider Electric half-year financial report to 30 June 2014",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2014 accounts, the company's new legal form"
+  },
+  {
+   "id": "W0",
+   "published": "2023-06-02",
+   "title": "Yahoo Finance daily prices, SU.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SU.PA/history",
+   "supports": "close €165.62 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

@@ -1,0 +1,166 @@
+
+════════════════════════════════════════════════════════════════════════
+  SU  ·  Schneider Electric SE  ·  €215.00  ·  RETROSPECTIVE as of 2024-03-15
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.71  [OVERVALUED]
+  Point-in-time: 24 sources, latest published 2024-03-15; latest print Q4 2023 (Feb 15, annual results)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, EUR bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Region                       FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Western Europe            €     9.5  €   9.5  €  10.3      +0.0      +0.8
+    +10.3% revenues in FY23
+  Asia-Pacific              €    11.0  €  11.0  €  11.9      +0.0      +0.9
+    +6.4% revenues in FY23
+  North America             €    13.1  €  13.1  €  14.2      +0.0      +1.1
+    +17.6% revenues in FY23
+  Rest of the world         €     4.8  €   4.8  €   5.3      +0.0      +0.5
+    +20.1% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    38.4  €  38.4  €  41.7      +0.0      +3.3
+  FY2024E = FY23 €35.90B × (1 + 7.0%: midpoint of the FY24 organic sales objective); split pro rata to FY23 sales by region, organic growth (comparable structure and exchange rates)
+  Q4 2023 (Feb 15, annual results): sales €9.48B +1.7%, organic +9.1%;
+  FY 2023 results: EBITA margin 17.72% (+204.9bp), basic EPS €7.26 vs €7.11 (+2.1%), operating cash flow €5,529M vs €5,393M (+2.5%)
+  Sales in Q4 2023: organic sales +9.1% in the quarter as stated (comparable structure and exchange rates); +1.7% as reported
+  FY24 objective (annual results release 2023): 'Revenue growth of +6% to +8% organic […] Adjusted EBITA margin up +40bps to +60bps organic'; the EBITA margin of 18.36% against 17.86% (FY23 adjusted EBITA (before restructuring costs and other operating items) €6,412M / sales €35,902M, on an organic basis) is the guided margin step
+  2023 net income (€4,003M) is after €147M of restructuring costs and includes €98M of other operating income, gains on business sales above all; the EPS used here, €7.26, is the company's adjusted figure without them (€7.07 diluted as reported)
+  The sale of Telemecanique Sensors for €723M closed on 31 October 2023; organic growth leaves it out
+  Net debt fell to €9,367M in 2023, with the rest of AVEVA paid for
+  €0.7bn of shares were bought back in 2023; the programme of 2019 has reached its range
+  IGE+XAO (software for electrical design) has been merged into Schneider Electric, five of its shares for three; the shareholders approved it in May 2022
+  Larsen & Toubro's electrical and automation business, consolidated from September 2020, now counts in organic growth
+  Schneider Electric owns 100% of RIB Software (construction software) since December 2021; it is consolidated since July 2020
+  OSIsoft (bought by AVEVA) is consolidated from March 2021: organic growth leaves it out for its first twelve months, reported growth holds it
+  The other 20% of ETAP (design of power networks, consolidated) was bought on 23 January 2024
+  Bonds of €650M due 2030, convertible into shares, were placed on 20 November 2023, beside those due 2026
+  The sale of the Russian business closed on 27 September 2022; it leaves the accounts from the fourth quarter and organic growth leaves it out for a year
+  A French investigating judge has charged the company over its sales through distributors and asks for guarantees of €100M (€80M of it in cash in January 2023); the company disagrees
+  The purchase of EcoAct (climate consulting) closed in early November 2023; it goes to Energy Management; no price given
+
+  FY2024E EPS check:  €38.4B × 11.2% net margin ÷ 0.567B diluted shares  =  €7.56  (FY2024E: no EPS objective, FY23's €7.26 stands)
+  FY2026E BEAR check: €38.4B × 11.2% ÷ 0.564B  =  €7.59  (scenario €5.71)
+  FY2026E BULL check: €41.7B × 11.6% ÷ 0.564B  =  €8.53  (scenario €8.77)
+  Every 1pp of operating margin ≈ €0.52 EPS ≈ €9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth (quarter)             -25.0%   ≥-8.0%   ≥10.0%   ≥18.0%     +1.7%  ◦ BASE  ██░░
+  Guided year EBITA margin step     -480.0bp  ≥-200.0bp  ≥80.0bp  ≥140.0bp   +50.0bp  ◦ BASE  ██░░
+  Organic sales growth (quarter)     -18.0%   ≥-5.0%    ≥7.0%   ≥11.0%     +9.1%  ▲ BULL  ███░
+  EPS growth (basic)                -112.0%  ≥-46.0%   ≥19.0%   ≥32.0%     +2.1%  ◦ BASE  ██░░
+  Operating cash flow growth         -17.0%   ≥-3.0%   ≥11.0%   ≥34.0%     +2.5%  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   3.80 / 4.00  (back-solved from €215 + 15% hurdle)
+  SCA adjustment:    +0.04  ·  EPP-distance adj -0.10  →  Adj composite 2.09  →  Gap -1.71  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 sales +5.1%, EBITA +18.8%, EPS +2.1%; North America 34% of sales; FY 2023 EBITA margin 17.72% (+204.9bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 29.6x FY24E vs a 17.4x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY24 organic sales objective (annual results release 2023) +6-8% vs a 5.1% 9-yr median  (+0.19 × 20%  =  +0.038)
+    +  FY23 year-end net debt €9.37B, FY23 operating cash flow €5.53B, free cash flow €4.59B, dividend €3.50 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth (quarter)               +1.7%    -25.0%  -26.7%  Construction and industrial orders fall
+  Guided year EBITA margin step      +50.0bp  -480.0bp  -530.0bp  Volumes fall faster than costs
+  Organic sales growth (quarter)       +9.1%    -18.0%  -27.1%  Distributors destock, projects slip
+  EPS growth (basic)                   +2.1%   -112.0%  -114.1%  Lower margin, interest and write-downs
+  Operating cash flow growth           +2.5%    -17.0%  -19.5%  Lower cash earnings against the debt
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€103  (model)  /  €80 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: reported sales growth went from +0.1% (Q3 2023) to +1.7% (Q4 2023);
+  the bear case needs sales to weaken faster than costs can follow (EBITA
+  margin 17.72% in FY 2023, +204.9bp). Construction, factories and distributors' stocks drive the decline;
+  the bear needs emerging countries and services to stop covering it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €7.26  (FY2024E: no EPS objective, FY23's €7.26 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2014 15.6x, 2015 13.1x, 2016 12.1x, 2017 15.0x, 2018 12.4x, 2019 10.8x, 2020 14.3x, 2021 19.7x, 2022 15.6x, 2023 18.3x, 2024 23.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €109/share
+  Current €215 vs Updated EPP €109:  +97%  ⚠ far above floor — large drawdown room
+  Bear €80 vs Updated EPP €109:  -27%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth (quarter)                      -8.0       -9.7   BASE floor (vs +2 now)
+  Guided year EBITA margin step             -200.0     -250.0   BASE floor (vs +50 now)
+  Organic sales growth (quarter)              -5.0      -14.1   BASE floor (vs +9 now)
+  EPS growth (basic)                         -46.0      -48.1   BASE floor (vs +2 now)
+  Operating cash flow growth                  -3.0       -5.5   BASE floor (vs +2 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €7.26 × (1+7.9%)² = €8.46
+  At 17x P/E (conservative):  €144/share
+  + Cumul. dividends (2yr):  +€7.21/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €144  (▼71 from €215)
+  Conservative total return:  -30% over 2yr  = -15%/yr
+
+  7.9% EPS growth is what is left once the premium multiple (29.6x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2026E EPS of €12.22,
+  i.e. 29.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €134.38  –  €217.65  (at 97th pct of range)
+  Annual dividend:      €3.50/share  (yield 1.6%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.57
+  1-sigma range (1yr):  €167  –  €263  (€215 ± 22%)
+  2-sigma range (1yr):  €119  –  €311
+  ────────────────────────────────────────────────────────────
+  Bear €80 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  An electrical-equipment group with a 0.6 beta: the stock is +54% off its October
+  low while reported sales growth went from +0.1% (Q3 2023) to +1.7% (Q4 2023).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.71  14.0x  €     80    15.5%      1.2%   +14.3pp  EPS -11.3%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        8.77  17.4x  €    153    54.1%      4.3%   +49.8pp  EPS +9.9%/yr (FY24 organic objective + margin + buyback); P/E at its 10-yr median
+  BULL        8.77  20.6x  €    181    25.6%     15.0%   +10.6pp  EPS +9.9%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.94  22.8x  €    249     4.8%     79.5%   -74.6pp  EPS +22.7%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €153  /  Market EV: €233  /  Current: €215
+  Conservative EV (2yr, ④): €144 + €7.21 divs = €151 total value
+  Downside (→ Bear €80): 62.8%   Upside (→ Bull €181): -15.8%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €215 the market needs €284 in two years —
+  above the BULL case. That is a market composite of 3.80 against a model
+  read of 2.09: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +97%    -1.71  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +97%    -1.52  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +97%    -1.68  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +97%    -1.68  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +97%    -1.68  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +97%    -1.41  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +65%    -1.71  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +97%    -1.71  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2024 print (first-quarter revenue, 25 April) — the next read on sales (+1.7% reported now) and the objectives
+  (2) EBITA margin — +204.9bp in FY 2023: selling prices and productivity against volumes, mix and materials
+  (3) The FY24 objective: Revenue growth of +6% to +8% organic […] Adjusted EBITA margin up +40bps to +60bps organic (annual results release 2023)
+  (4) EPS — €7.26 in FY 2023 (+2.1%): what margin, interest, tax and new shares leave
+  (5) Capital return at 30x — dividend €3.50 a year: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €109  |  ADD below ~€130  |  TRIM above €181
+════════════════════════════════════════════════════════════════════════
+
