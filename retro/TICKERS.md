@@ -5952,7 +5952,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Signals: new licenses, updates and support, total revenue, current deferred revenues, GAAP operating margin. CYCLICAL on the 10-Ks' own words (label only); watch list empty. First dividend 2009-03-19 ($0.05 a quarter).
   BEA and Sun are display-only notes from the first filing. CHEAP 104, FAIR 1; BUY 95, ACCUMULATE 7, WATCHLIST 3. Fiscal 2000 kept would move 37 classes, a five-year window 41, every signal at BEAR 50.
   Next: append to `SRC`, `PRINTS`, `TEN_K`, `WHY`; the Sun purchase closes in January 2010 and the releases' revenue lines change. Details: README, "ORCL". FINDINGS.md and outcome.json are hindsight.
-  *Status 2026-12-24:* 105 weekly dates, 2008-01-04 to 2009-12-31, 0 refused.
+  2010-2013 (209 dates, to 2013-12-31; `gen_orcl_2010.py`): EPS $1.21, $1.67, $1.96, $2.26. Sun's hardware lines are in revenue from the Q3 FY10 print and BASE keeps the bought growth, so BASE is +37% to +51% a year on
+  2010-06-25 to 2011-06-17 (without the hardware 36 classes move from CHEAP). CLOUD is on the watch list from 2012-11-02 (text only). The SAP benefit ($306M, Q1 FY13) stays in. The accelerated dividend of December 2012 leaves the rate.
+  NYSE from 2013-07-15 (`listings`). CHEAP 204, FAIR 5; BUY 190, ACCUMULATE 19. Next: `gen_orcl_2014.py`; watch the license and cloud line, the 2015 themes (`theme_reads`) and each 10-K's `cloud` words.
+  *Status 2026-12-24:* 314 weekly dates, 2008-01-04 to 2013-12-31, 0 refused.
 <!-- ORCL notes end -->
 <!-- PANW notes start -->
   PANW (Palo Alto Networks, Inc., CIK 0001327567, New York Stock Exchange, Nasdaq from 2021-10-22; in staging, 2023-08-22 to 2026-12-18, 174 dates): the stock lists on
