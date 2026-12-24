@@ -22,6 +22,8 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 OUT = os.path.join(ROOT, "retro", "facts", "SU.json")
 D = sys.argv[1]
 CHECK = "--check" in sys.argv
+if "--out" in sys.argv:                            # gen_su_2018.py regenerates this range as its base
+    OUT = sys.argv[sys.argv.index("--out") + 1]
 _BASE = os.path.join(D, "SU_2008_2013.json")
 _argv, sys.argv = sys.argv, [os.path.join(HERE, "gen_su_2010.py"), D, "--out", _BASE]
 _spec = importlib.util.spec_from_file_location("gen_su_2010", sys.argv[0])

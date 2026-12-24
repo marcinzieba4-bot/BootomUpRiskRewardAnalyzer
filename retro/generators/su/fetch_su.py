@@ -9,7 +9,7 @@ Schneider Electric files nothing with the SEC. A generic client name, no contact
     information (info-financiere.gouv.fr). It holds the register's own files under the register's own names. The register's other file host,
     fr.ftp.opendatasoft.com, closes itself to robots, and so does the register's /api/: neither is used here;
   - www.journal-officiel.gouv.fr (/telechargements/ is open, /api/ is not): the BALO, the official gazette of compulsory notices;
-  - www.se.com (/assets/ is open): the company's own annual report 2006, and accounts and releases of 2014-2017 that DILA's index lacks;
+  - www.se.com (/assets/, the results page and the newsroom are open): the company's own annual report 2006, accounts and releases from 2014 on;
   - www.bnains.org (closes nothing): an archive of the company's own PDFs, for documents older than the register;
   - www.automation.com (closes nothing): the company's English releases of October 2007 and January 2008, with their datelines;
 URLS below is the whole list. Later ranges append to it.
@@ -77,10 +77,32 @@ URLS = {
         ("se_a2015", "38133/accounts-full-year-2015"), ("se_fy2016", "66785/release-full-year-2016"), ("se_a2016", "63829/accounts-full-year-2016"),
         ("se_h12017", "18484/release-half-year-2017"))},
     **{f"rd{y}": f"{BNAINS}{d}_Document_de_reference_{y}_Schneider_Electric.pdf" for y, d in ((2013, "20140320"), (2014, "20150319"), (2015, "20160317"), (2016, "20170317"))},
+    # 2018-2021: every address below is linked from se.com's results page (English or French), from bnains.org's page for the share or from DILA's index
+    **{f"FC{t}_{d}": f"{REG}{t[:3]}/{d[:4]}/{d[4:6]}/FC{t}_{d}.pdf" for t, d in (x.split("_") for x in """
+        ECO045711_20180125 ECO046056_20180301 ECO046267_20180319 ECO046835_20180501 ECO049825_20190214 ECO049827_20190214 ECO050236_20190318 ECO050303_20190325
+        ECO050660_20190418 ECO051210_20190527 ECO051353_20190607 ECO053236_20191205 ECO053849_20200213 ECO055779_20200710 ECO056056_20200804 ECO056176_20200825 ECO056200_20200831 ECO057017_20201116
+        ECO057035_20201117 ECO057312_20201217 ECO057976_20210303 ECO058199_20210319 ECO058240_20210323 ECO059410_20210628 ECO059855_20210730 ECO060958_20211130""".split())},
+    **{n: f"https://www.se.com/ww/en/assets/564/document/{u}.pdf" for n, u in (
+        ("se_fy2017", "29436/15-release-full-year-results-2017"), ("se_a2017", "50885/15-accounts-full-year-results-2017"), ("se_q12018", "27563/revenues-first-quarter-2018"),
+        ("se_h12018", "23254/26-release-half-year-results-2018"), ("se_ah2018", "70191/26-accounts-half-year-results-2018"),
+        ("se_h12019", "31621/25-release-half-year-results-2019"), ("se_ah2019", "20094/25-accounts-half-year-results-2019"),
+        ("se_q32019", "72530/24-release-third-quarter-results-2019"), ("se_fy2019", "119965/release-full-year-2019-annual-results"),
+        ("se_a2019", "119963/accounts-full-year-2019-annual-results"), ("se_q12020", "132160/release-2020-first-quarter-financial-results"),
+        ("se_h12020", "150047/release-half-year-results-2020"), ("se_ah2020", "150050/accounts-half-year-results-2020"), ("se_q32020", "167073/release-third-quarter-revenues-2020"),
+        ("se_fy2020", "189255/release-2020-full-year-financial-results"), ("se_a2020", "189253/accounts-full-year-results-2020"),
+        ("se_q12021", "201107/release-first-quarter-revenues-2021"), ("se_ah2021", "220699/accounts-half-year-results-2021"), ("se_q32021", "234505/release-q3-2021-revenues"))},
+    "se_q32018fr": "https://www.se.com/ww/fr/assets/342/document/45797/25-presentation-T32018_FR_vF.pdf.pdf",      # the release itself (8888/...) is gone from the site
+    "se_q32018call": "https://www.se.com/ww/en/assets/564/document/61743/25-2018-transcript-third-quarter-results.pdf.pdf",      # a check on the slides only
+    "rd2017": BNAINS + "20180316_Document_de_reference_2017_Schneider_Electric.pdf",
+    "rd2018": BNAINS + "20190315_Document_de_reference_2018_Schneider_Electric.pdf",
+    "rd2019": BNAINS + "20200317_Document_d_enregistrement_universel_2019_Schneider_Electric.pdf",
+    "rd2020": BNAINS + "20210323_Document_d_enregistrement_universel_2020_Schneider_Electric.pdf",
 }
 PAGES = {
     "am_20071023": "https://www.automation.com/article/schneider-electric-sales-up-in-third-quarter",
     "am_20080122": "https://www.automation.com/article/schneider-reports-record-growth-in-2007",
+    # the company's newsroom (2018-2021)
+    "se_20200323": "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/schneider-electric-update-on-covid-19-5ef4b0f61416ef783d4e2487",
 }
 
 

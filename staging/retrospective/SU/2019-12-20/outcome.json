@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "SU",
+ "as_of": "2019-12-20",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (SU, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2020-06-19",
+   "price": 95.76,
+   "dividends": 2.55,
+   "total_return_pct": 6.4,
+   "benchmark_total_return_pct": -2.9,
+   "excess_pct": 9.3,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2020-12-18",
+   "price": 117.35,
+   "dividends": 2.55,
+   "total_return_pct": 29.8,
+   "benchmark_total_return_pct": 16.9,
+   "excess_pct": 12.9,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2021-12-20",
+   "price": 164.66,
+   "dividends": 5.15,
+   "total_return_pct": 83.8,
+   "benchmark_total_return_pct": 45.4,
+   "excess_pct": 38.4,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2022-12-20",
+   "price": 130.72,
+   "dividends": 8.05,
+   "total_return_pct": 50.2,
+   "benchmark_total_return_pct": 24.2,
+   "excess_pct": 26.0,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2021-12-09",
+   "price": 167.82
+  },
+  "low": {
+   "date": "2020-03-19",
+   "price": 67.28
+  },
+  "max_drawdown_pct": -34.6,
+  "return_to_avg_price_m12_m24_pct": 49.8
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Schneider Electric: electrification/energy management leader",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
