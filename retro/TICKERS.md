@@ -5548,6 +5548,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BASE takes the full year's sales outlook from the Q4 FY2018 release and the latest quarter's sales growth from the Q4 FY2019 one, when only outlooks by division are left (none is added up). The 8-K of 2020-03-23 withdraws the FY2020
   outlook: FY2019's EPS stands for eight dates. From fiscal 2021 two segments replace agriculture and turf: the farm signal is n/r at BASE. The recast 8-K of 2021-03-24 is a vintage. EV and CRYPTO read: neither applies.
   CHEAP 53, FAIR 52, RICH 104; AVOID 99, WATCHLIST 81, ACCUMULATE 26, BUY 3. Details: `retro/README.md`, "DE 2018-2021".
+  2022-2026 (259 dates, 2022-01-07 to 2026-12-18, none refused; `gen_de_2022.py`): 2022 to 2026 are GAAP, since no filing prints a full-year figure without the listed items. Outlooks stay by division
+  only, so BASE is the latest quarter's equipment sales growth; the Q2 FY2022 outlook includes a $220M gain and the FY2027 one a pension charge, both used as published. CYCLICAL from the FY2024 10-K (2024-12-12),
+  the first to call sales of Deere's own equipment cyclical (label only). GENAI and GLP1 read on each 10-K: neither applies. CHEAP 72, FAIR 49, RICH 138 (every date from 2024-11-22); BUY 52,
+  ACCUMULATE 45, WATCHLIST 36, AVOID 126. Last date: RICH, AVOID. Details: `retro/README.md`, "DE 2022-2026".
 <!-- DE notes end -->
 <!-- UBER notes start -->
   UBER (in progress)
