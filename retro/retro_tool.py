@@ -204,7 +204,8 @@ def add_unlisted_factor(symbol, data):
     SAN.PA: Sanofi distributed EUROAPI shares to its holders with an ex-date of 2022-05-06. Times the factor, the closes are whole cents and the
     yearly highs and lows are those of the 20-Fs (retro/README.md, "SNW").
     SIE.DE: OSRAM Licht (2013-07-08) and Siemens Energy (2020-09-28). Times the factors, all 4,783 closes from 2002 to 2020-09-25 are whole cents,
-    and so are the 1,590 after it as they stand. Closes before 2001-04-23 lack one more event (3 for 2) that is not added here.
+    and so are the 1,590 after it as they stand. Closes before 2001-04-30 are also divided by 1.5 for that day's 3-for-2 split, which Yahoo does not
+    list either. It is not added: the 20-Fs from FY2001 on restate earlier prices and EPS for it, so both are on one basis for any date from 2002.
     MBG.DE: Daimler Truck (2021-12-10). Times the factor, all 5,872 closes from 1999 are whole cents or half cents (the tick of those years).
     SU.PA: a factor before 2007-03-08. Times it (and the 2-for-1 of 2011, which Yahoo lists), all closes from 2000 are whole cents. Yahoo's
     dividends before that day are already on the basis of the closes.

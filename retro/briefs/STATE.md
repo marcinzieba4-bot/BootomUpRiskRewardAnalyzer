@@ -39,6 +39,8 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
   (SU) is on its tick with them. SIE.DE: EUR 0.534 of 2010-02-08 was never paid (6-K 0000950123-10-042522). ETN: $0.073 of 2020-05-13 is $0.73 (10-Q
   0001551182-20-000167). Old and new tool give the same closes and dividends for 19 other symbols; EA not compared (its price host answered 403;
   its code path returns before these functions).
+- 2026-12-24, SIE: the 3-for-2 split of 2001-04-30 (Yahoo lists no event) stays out of the correction, as the session asked: its P/E windows start in
+  1998, and the 20-Fs restate the earlier highs, lows and EPS for the split, so prices and EPS agree.
 - Open for SU: Yahoo lists EUR 2.292 on 2014-05-14 and EUR 0.19 on 2018-05-02. Neither fits its neighbours. Scoring only; the SU session names the
   declared amounts with their sources, then they are corrected in the shared tool before any outcome that crosses those days is computed.
 - 2026-12-24, RHM: irpages2.eqs.com (the company's investor-relations file host) may be used, disclosed in the README. Checked here: every path that
