@@ -5811,6 +5811,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   before one-offs, so 2013 is €1.85 (€1.86 restated), 2014 €2.99, 2015 €3.43 as reported; 2016 (€1.29, net adjustments of €-1.7B against €995M) is out, so €3.43 stands through 2017. Outlooks are words only (`eps_words`).
   RICH 182, FAIR 26; AVOID 180, WATCHLIST 28. 2016 in or out moves no class; 2006 kept moves 52, EPS of 2010-2012 as reported 46, a three-year window 50. Four themes read as out of scope. Share counts still end with 2009,
   tax with 2010 (no annual accounts on the register). Prices: five printed 20-day averages of openings match to the cent. Next: whether the 2017 release prints adjusted EPS, IFRS 15, the cut that leaves one share count.
+  2018-2021: 209 dates, none refused (README, "AIR 2018-2021"; `gen_air_2018.py` appends). 2017 is €3.71 (€3.05 restated for IFRS 15 from 2019-02-14), 2018 €3.94; 2019 (€-1.75) and 2020 (€-1.45) are out, as only an adjusted
+  EBIT is printed. **So €3.94 stands from 2019-02-15 to 2021-12-31, 151 dates.** The order book in euros is printed at year-ends only: n/r (BASE) in the quarters. The 2020 outlook and the 2019 dividend are withdrawn on 2020-03-23.
+  RICH 180, CHEAP 25, FAIR 4; AVOID 143, BUY 47, WATCHLIST 16, ACCUMULATE 3. Weak: the 13 CHEAP dates of July to October 2021 rest on +70% against the lockdown quarter; class and tier disagree on 22 dates of 2020 (RICH, BUY).
+  A three-year window moves 69 classes, EPS scaled with the EBIT outlook 43, no seam at 2013 28. Six themes read as out of scope. From February 2020 the register has two lists, IP and OIR. No share count is left in the ten years.
+  Next: 2022 starts on 2022-01-03; the 2021 results end €3.94's stand; GENAI and GLP1 need readings.
 <!-- AIR notes end -->
 <!-- RHM notes start -->
   RHM (Rheinmetall AG, Xetra: RHM, Yahoo RHM.DE, euros), the hundred-and-sixty-fourth ticker, sits in `staging/retrospective/RHM/`. 2008-2009: 105 dates, none refused (README "RHM", `gen_rhm.py`,
