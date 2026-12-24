@@ -48,7 +48,7 @@ SRC = {
     "OC47": ("0001193125-12-274031", "eightk", f"Q4 and full-year FY2012 {RES}", "the Q4 FY12 print and the fiscal 2012 figures"),
     "OC48": ("0001193125-12-284007", "tenk", "FY2012 Form 10-K", "the FY2012 history vintage: fiscal 2008-2012; the business, competition and cloud sentences"),
     "OC49": ("0001193125-12-398408", "eightk", f"Q1 FY2013 {RES}", "the Q1 FY13 print"),
-    "OC50": ("0001193125-12-489156", "eightk", "8-K on the accelerated dividend", "three quarterly dividends of fiscal 2013, $0.18 in all, paid at once"),
+    "OC50": ("0001193125-12-489156", "eightk", "8-K on the accelerated dividend", "three of FY13's quarterly dividends, $0.18 in all, paid at once"),
     "OC51": ("0001193125-12-506536", "eightk", f"Q2 FY2013 {RES}", "the Q2 FY13 print"),
     "OC52": ("0001193125-13-117200", "eightk", f"Q3 FY2013 {RES}", "the Q3 FY13 print"),
     "OC53": ("0001193125-13-265781", "eightk", f"Q4 and full-year FY2013 {RES}", "the Q4 FY13 print and the fiscal 2013 figures; the $0.12 quarterly dividend"),
@@ -119,6 +119,7 @@ BENEFIT = {     # what the release itself says sits in a quarter's acquisition r
     "OC49": "included a benefit of $306 million related to certain litigation",
     "OC51": "included a net benefit of $145 million due to an acquisition related item",
     "OC53": "included a net benefit of $269 million due to an acquisition related item"}
+BENEFIT_AGO = {"OC56": BENEFIT["OC49"], "OC57": BENEFIT["OC51"]}      # and what it says sat there a year earlier
 NOPLAN = r"(?i)five[- ]year (?:earnings|EPS|growth|plan)|20% (?:per year|EPS growth target)"
 by = {p["quarter"]: p for p in sheet["prints"]}
 out = sheet["prints"]
@@ -167,8 +168,10 @@ for qn, sid in PRINTS:
     if sid in BENEFIT:
         need(sid, BENEFIT[sid])
     aq_txt = (f"${aq:,.0f}M acquisition related" if aq >= 0 else f"a net benefit of ${-aq:,.0f}M on the acquisition related line" + (f" (the release: it '{BENEFIT[sid]}')" if sid in BENEFIT else ""))
+    if sid in BENEFIT_AGO:
+        aq_txt += f" (a year earlier, the release says, the line '{need(sid, BENEFIT_AGO[sid])}')"
     p = {"quarter": qn, "fy": fy, "q": q, "published": pub(sid), "source": sid,
-         "release": next(dt.datetime.strptime(RELEASED[sid].replace("Sept.", "September").replace("Dec.", "December").replace("Mar.", "March"), f).date().isoformat() for f in ("%B %d, %Y",)),
+         "release": dt.datetime.strptime(RELEASED[sid].replace("Sept.", "September").replace("Dec.", "December").replace("Mar.", "March"), "%B %d, %Y").date().isoformat(),
          "release_time": f"8-K {SOURCES[sid]['filed']}, so public before the open of {pub(sid)}", "raw": raw,
          "sales_b": round(t["rev"][0] / 1000, 4), "sales_pct": pct(t["rev"][2], t["rev"][0]), "sales_cc_pct": t["rev"][5], "lic_pct": pct(t["lic"][2], t["lic"][0]), "lic_cc_pct": t["lic"][5],
          "sup_pct": pct(t["sup"][2], t["sup"][0]), "sup_cc_pct": t["sup"][5], "svc_pct": pct(t["svc"][2], t["svc"][0]), "def_pct": pct(raw["def_prior_m"], dfr),
@@ -207,7 +210,7 @@ sheet["dividends"] += [
     {"published": pub("OC39"), "source": "OC39", "quarterly": 0.06, "quote": need("OC39", "declared a quarterly cash dividend of $0.06 per share of outstanding common stock, reflecting a 20% increase over the previous quarter’s dividend of $0.05"),
      "note": "$0.06 a quarter, raised from $0.05 with the Q3 FY11 results"},
     {"published": pub("OC50"), "source": "OC50", "quarterly": 0.06, "quote": need("OC50", "has declared an accelerated second, third and fourth quarter cash dividend totaling $0.18 per share of outstanding common stock"),
-     "note": "$0.06 a quarter; the three dividends left of fiscal 2013 are paid in one sum of $0.18, 'in lieu of quarterly dividends', so the rate stands"},
+     "note": "$0.06 a quarter; FY13's other three dividends are paid in one sum of $0.18, 'in lieu of quarterly dividends', so the rate stands"},
     {"published": pub("OC53"), "source": "OC53", "quarterly": 0.12, "quote": need("OC53", "declared a quarterly cash dividend of $0.12 per share of outstanding common stock, reflecting a 100% increase over the current quarterly dividend of $0.06"),
      "note": "$0.12 a quarter, raised from $0.06 with the Q4 FY13 results"}]
 need("OC50", "in lieu of quarterly dividends")
@@ -231,7 +234,7 @@ TEN_K = {"OC36": 2010, "OC41": 2011, "OC48": 2012, "OC54": 2013}
 ITEM = {y: a for y, a in ((2010, "OC36"), (2011, "OC41"), (2012, "OC48"), (2013, "OC54"))}
 WEAK = "The markets in which we sell our products and services have, at times, experienced weak economic conditions that have negatively affected our revenues."
 MARKET = "Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability"
-SAAS = "In addition, several companies offer software-as-a-service (SaaS) or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware, and customer interest in cloud or SaaS solutions is increasing."
+SAAS = "several companies offer software-as-a-service (SaaS) or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware, and customer interest in cloud or SaaS solutions is increasing."
 PRICE = "increased distribution of applications through cloud and SaaS providers, may reduce the average price for our products or adversely affect other sales of our products"
 WHY = {   # the business, weak economies, competing ways to deliver software; the CLOUD reading (from the FY2012 10-K, the one in force when the theme goes live)
     "OC36": ("We are the world’s largest enterprise software company. As a result of our acquisition of Sun Microsystems, Inc. (Sun) in January 2010, we are also a leading provider of hardware products and services.", WEAK,
@@ -298,7 +301,7 @@ for sid, y in TEN_K.items():
     if weak == MARKET:
         v["trigger_tail"] = "Economic conditions\n  'can adversely affect' its 'revenue growth and profitability', by the company's own account."
     if cloud:
-        v["cloud"] = {"doc": SRC[sid][2].replace("Form ", ""), "risk_quote": SAAS.replace("In addition, ", ""), "price_quote": need(sid, cloud[0]), "own_quote": need(sid, cloud[1])}
+        v["cloud"] = {"doc": SRC[sid][2].replace("Form ", ""), "risk_quote": SAAS, "price_quote": need(sid, cloud[0]), "own_quote": need(sid, cloud[1])}
         if sid == "OC54":
             v["cloud"]["more_quote"] = need(sid, "Vendors that offer SaaS, cloud or BPO solutions may persuade our customers not to purchase our on-premise products.")
     sheet["history_vintages"].append(v)

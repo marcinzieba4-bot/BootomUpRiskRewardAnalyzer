@@ -351,7 +351,7 @@
    "filed": "accepted 2012-12-03 16:12 ET, after the close: counted from the next trading day",
    "title": "Oracle Corporation, 8-K on the accelerated dividend (accession 0001193125-12-489156)",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312512489156/d448353d8k.htm",
-   "supports": "three quarterly dividends of fiscal 2013, $0.18 in all, paid at once"
+   "supports": "three of FY13's quarterly dividends, $0.18 in all, paid at once"
   },
   "OC51": {
    "published": "2012-12-19",
@@ -1772,7 +1772,7 @@
    "consulting_m": 4703.0,
    "consulting_share_pct": 12.7,
    "consulting_label": "services, consulting among them, were",
-   "why": "CYCLICAL, on the FY2012 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'We are the world’s largest provider of enterprise software and a leading provider of computer hardware products and services'; on competing ways to deliver software: 'In addition, several companies offer software-as-a-service (SaaS) or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware, and customer interest in cloud or SaaS solutions is increasing'",
+   "why": "CYCLICAL, on the FY2012 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'We are the world’s largest provider of enterprise software and a leading provider of computer hardware products and services'; on competing ways to deliver software: 'several companies offer software-as-a-service (SaaS) or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware, and customer interest in cloud or SaaS solutions is increasing'",
    "trigger_tail": "Economic conditions\n  'can adversely affect' its 'revenue growth and profitability', by the company's own account.",
    "cloud": {
     "doc": "FY2012 10-K",
@@ -1932,7 +1932,7 @@
    "consulting_m": 4371.0,
    "consulting_share_pct": 11.8,
    "consulting_label": "services, consulting among them, were",
-   "why": "CYCLICAL, on the FY2013 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'We are the world’s largest provider of enterprise software and a leading provider of computer hardware products and services that are engineered to work together in the cloud and in the data center'; on competing ways to deliver software: 'In addition, several companies offer software-as-a-service (SaaS) or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware, and customer interest in cloud or SaaS solutions is increasing'",
+   "why": "CYCLICAL, on the FY2013 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'We are the world’s largest provider of enterprise software and a leading provider of computer hardware products and services that are engineered to work together in the cloud and in the data center'; on competing ways to deliver software: 'several companies offer software-as-a-service (SaaS) or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware, and customer interest in cloud or SaaS solutions is increasing'",
    "trigger_tail": "Economic conditions\n  'can adversely affect' its 'revenue growth and profitability', by the company's own account.",
    "cloud": {
     "doc": "FY2013 10-K",
@@ -3248,7 +3248,7 @@
    "eps_non_gaap_prior": 0.53,
    "hw_m": 1261.0,
    "hw_prior_m": 1353.0,
-   "items_note": "operating expenses include $595M of amortization of intangible assets, $10M acquisition related and $56M of restructuring",
+   "items_note": "operating expenses include $595M of amortization of intangible assets, $10M acquisition related (a year earlier, the release says, the line 'included a benefit of $306 million related to certain litigation') and $56M of restructuring",
    "diluted_shares_m": 4674.0,
    "net_debt_m": -14996.0,
    "net_debt_date": "August 31, 2013",
@@ -3294,7 +3294,7 @@
    "eps_non_gaap_prior": 0.64,
    "hw_m": 1323.0,
    "hw_prior_m": 1321.0,
-   "items_note": "operating expenses include $577M of amortization of intangible assets, $17M acquisition related and $52M of restructuring",
+   "items_note": "operating expenses include $577M of amortization of intangible assets, $17M acquisition related (a year earlier, the release says, the line 'included a net benefit of $145 million due to an acquisition related item') and $52M of restructuring",
    "diluted_shares_m": 4600.0,
    "net_debt_m": -12808.0,
    "net_debt_date": "November 30, 2013",
@@ -3339,7 +3339,7 @@
    "source": "OC50",
    "quarterly": 0.06,
    "quote": "has declared an accelerated second, third and fourth quarter cash dividend totaling $0.18 per share of outstanding common stock",
-   "note": "$0.06 a quarter; the three dividends left of fiscal 2013 are paid in one sum of $0.18, 'in lieu of quarterly dividends', so the rate stands"
+   "note": "$0.06 a quarter; FY13's other three dividends are paid in one sum of $0.18, 'in lieu of quarterly dividends', so the rate stands"
   },
   {
    "published": "2013-06-21",

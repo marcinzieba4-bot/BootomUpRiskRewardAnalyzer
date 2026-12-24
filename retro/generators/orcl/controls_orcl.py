@@ -6,7 +6,8 @@ range, and require that no model dated before the fact's publication changes; re
 
 A print's control raises total and new license revenue by a tenth of the total and the constant-currency growth by ten points (the rates re-derived, as the
 builder checks them), its text control changes the quoted sentence; full-year actuals raise EPS $0.10; each vintage's last-year EPS and revenue are raised;
-a dividend becomes $9.99 a quarter; a note's quotation changes. Four processes, under a minute.
+a dividend becomes $9.99 a quarter; a note's quotation, a 10-K's words on cloud software and a listing's exchange change. Four processes, under a minute.
+    2010-2013: --start 2010-01-01 --end 2013-12-31 --from 2009-06-01 --to 2013-12-31
 """
 import argparse
 import contextlib
@@ -71,8 +72,10 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenue +10%", bu
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS and revenue up", bump_vintage),
          "dividend": ("dividends", lambda x: f"dividend of {x['published']}", lambda x: x.update(quarterly=9.99)),
          "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", bump_fy),
-         "note": ("notes", lambda x: f"note of {x['published']} ({x['topic']})", lambda x: x.update(quote="CTRL"))}
-CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x)]
+         "note": ("notes", lambda x: f"note of {x['published']} ({x['topic']})", lambda x: x.update(quote="CTRL")),
+         "cloud": ("history_vintages", lambda x: f"{x['fy_label']} vintage, its words on cloud software", lambda v: v["cloud"].update(risk_quote="CTRL")),
+         "listing": ("listings", lambda x: f"listing on the {x['exchange']} from {x['effective']}", lambda x: x.update(exchange="CTRL"))}
+CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "cloud" or "cloud" in x)]
 
 
 def control(c):

@@ -1490,7 +1490,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                       diluted_shares_m=1.0, net_debt_m=99999.0, net_debt_date="PLANTED", buyback_note="PLANTED", outlook="PLANTED",
                       plan_quote="PLANTED", next_print="PLANTED",
                       raw={**{k + "_m": 1.0 for k in ("lic", "sup", "rev", "def")}, **{k + "_prior_m": 10.0 for k in ("lic", "sup", "rev", "def")},
-                           "op_m": -1.0, "op_prior_m": 1.0}),
+                           "op_m": -1.0, "op_prior_m": 1.0}, hw_m=9999.0, hw_prior_m=1.0, lic_line="PLANTED"),      # (ORCL 2010-2013) the hardware and license line fields
          # </ORCL plant>
          # <PANW plant>
          # </PANW plant>
@@ -9417,6 +9417,9 @@ try:
         f["notes"].append({"published": later, "source": last["source"], "topic": "deal", "text": "PLANTED", "quote": "PLANTED"})
         for k in ("events", "guides", "splits"):
             f[k].append({"published": later, "effective": later, "source": last["source"], "fy": y0 + 1, "doc": "PLANTED", "note": "PLANTED", "ratio": 2.0})
+        # ORCL 2010-2013: the vintage's words on cloud software, its trigger and share labels; a later change of listing
+        v.update(cloud={k: "PLANTED" for k in ("doc", "risk_quote", "more_quote", "price_quote", "own_quote")}, trigger_tail="PLANTED", consulting_label="PLANTED")
+        f.setdefault("listings", []).append({"published": later, "effective": later, "source": last["source"], "exchange": "PLANTED", "quote": "PLANTED"})
     # </ORCL firewall block>
     # <PANW firewall block>
     if TICKER == "PANW":   # (retro/README.md, "PANW") first the gate's test (the KHC encoding): in memory, a later history vintage with a
