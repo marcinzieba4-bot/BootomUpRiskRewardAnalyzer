@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "QCOM",
+ "company": "QUALCOMM Incorporated",
+ "as_of": "2009-03-13",
+ "price_date": "2009-03-13",
+ "price": 36.75,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Qualcomm's rule-T thresholds; fiscal years ending on the last Sunday in September",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We design, manufacture, have manufactured on our behalf and market digital wireless telecommunications products and services based on our CDMA technology and other technologies. We derive revenues principally from sales of integrated circuit products, license fees and royalties for use of our intellectual property, messaging and other services and related hardware sales, software development and licensing and related services, software hosting services and services related to delivery of multimedia content.' Chips: 'The markets in which our QCT segment operates are intensely competitive.' 'We derive a significant portion of our QCT segment revenues from two major customers.' Licensing: 'We derive a significant portion of our royalty revenues in our QTL segment from a limited number of licensees'; 'The enforcement and protection of our intellectual property rights may be expensive and could divert our valuable resources.' 'We shipped approximately 336 million Mobile Station Modem (MSM) integrated circuits for CDMA-based wireless devices, an increase of 33%' (FY2008 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); no disruption theme in taxonomy_eras.json is live for a designer and licensor of wireless chips on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty (the MU and INTC reading)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We design, manufacture, have manufactured on our behalf and market digital wireless telecommunications products and services based on our CDMA technology and other technologies. We derive revenues principally from sales of integrated circuit products, license fees and royalties for use of our intellectual property, messaging and other services and related hardware sales, software development and licensing and related services, software hosting services and services related to delivery of multimedia content.' Chips: 'The markets in which our QCT segment operates are intensely competitive.' 'We derive a significant portion of our QCT segment revenues from two major customers.' Licensing: 'We derive a significant portion of our royalty revenues in our QTL segment from a limited number of licensees'; 'The enforcement and protection of our intellectual property rights may be expensive and could divert our valuable resources.' 'We shipped approximately 336 million Mobile Station Modem (MSM) integrated circuits for CDMA-based wireless devices, an increase of 33%' (FY2008 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); no disruption theme in taxonomy_eras.json is live for a designer and licensor of wireless chips on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty (the MU and INTC reading). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.02x; -3% to EPP floor; model-vs-market gap +1.28; conservative 2yr +48%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.02,
+  "ratio_b_fmt": "0.02x",
+  "epp": 38.0,
+  "epp_gap_pct": -3.3,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.35,
+  "sca": 0.15,
+  "adj_composite": 2.7,
+  "market_composite": 1.42,
+  "adj_gap": 1.28,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 48.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.8,
+    "pe": 19.7,
+    "price": 35.46,
+    "desc": "EPS -2.6%/yr (worst year FY02-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.53,
+    "pe": 28.6,
+    "price": 43.76,
+    "desc": "EPS -10.3%/yr (Q2 FY09 guide YoY + margin + buyback); P/E at its 7.4-yr median"
+   },
+   "BULL": {
+    "eps": 3.44,
+    "pe": 33.0,
+    "price": 113.52,
+    "desc": "EPS +34.6%/yr (FY02-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.12,
+    "pe": 45.5,
+    "price": 278.46,
+    "desc": "EPS +79.4%/yr (best 2-yr run FY02-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -3.3,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -3.3,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -3.3,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.0,
+   "epp_gap_pct": -3.3,
+   "adj_gap": 1.34,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -3.3,
+   "adj_gap": 1.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -3.3,
+   "adj_gap": 1.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -15.9,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -3.3,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "QCOM (retrospective, 2009-03-13) ◉ BUY — Ratio B 0.02x (3.5% downside to Bear $35.46 / +208.9% upside to Bull $113.52) | Adj composite 2.70 vs market 1.42: gap +1.28 [UNDERVALUED] | -3% above the EPP floor $38.00 (20x FY09E $1.90) | Conservative 2-yr case: +48.3% total (+24.2%/yr) | At 19.3x FY09E the 15% hurdle price $48.60 sits between the BASE and BULL cases; revenue +3.2% YoY in Q1 FY09, forward revenues -13.7% to -6% (Q2 FY09 revenue guide (Q1 FY09 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "QC11",
+   "published": "2008-11-07",
+   "filed": "accepted 2008-11-06 16:23 ET (after the close); public before the open of 2008-11-07",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000093639208000707/0000936392-08-000707.txt",
+   "supports": "the fiscal 2008 history vintage (five-year data 2004-2008, statements 2006-2008), segments"
+  },
+  {
+   "id": "QC6",
+   "published": "2003-11-06",
+   "filed": "accepted 2003-11-05 17:15 ET (after the close); public before the open of 2003-11-06",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2003",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000093639203001502/0000936392-03-001502.txt",
+   "supports": "the five-year data for fiscal 1999-2003 (rule T; the loss of fiscal 2001), the statements for fiscal 2001-2003"
+  },
+  {
+   "id": "QC9",
+   "published": "2006-11-03",
+   "filed": "accepted 2006-11-02 16:24 ET (after the close); public before the open of 2006-11-03",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2006",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000093639206000996/0000936392-06-000996.txt",
+   "supports": "the five-year data for fiscal 2002-2006 (EPS and shares of 2002-2004; rule T), the statements for fiscal 2004-2006"
+  },
+  {
+   "id": "QC10",
+   "published": "2007-11-09",
+   "filed": "accepted 2007-11-08 16:03 ET (after the close); public before the open of 2007-11-09",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2007",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000093639207000836/0000936392-07-000836.txt",
+   "supports": "the fiscal 2007 history vintage (five-year data 2003-2007, statements 2005-2007), segments"
+  },
+  {
+   "id": "QC21",
+   "published": "2008-11-07",
+   "filed": "accepted 2008-11-06 16:08 ET (after the close); public before the open of 2008-11-07",
+   "title": "Qualcomm Q4 FY08 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000093639208000705/0000936392-08-000705.txt",
+   "supports": "the Q4 FY08 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC20",
+   "published": "2008-07-24",
+   "filed": "accepted 2008-07-23 20:43 ET (after the close); public before the open of 2008-07-24",
+   "title": "Qualcomm Q3 FY08 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000093639208000470/0000936392-08-000470.txt",
+   "supports": "the Q3 FY08 statement of operations and balance sheet"
+  },
+  {
+   "id": "QC22",
+   "published": "2009-01-29",
+   "filed": "accepted 2009-01-28 16:08 ET (after the close); public before the open of 2009-01-29",
+   "title": "Qualcomm Q1 FY09 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000093639209000031/0000936392-09-000031.txt",
+   "supports": "the Q1 FY09 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC18",
+   "published": "2008-01-24",
+   "filed": "accepted 2008-01-23 16:08 ET (after the close); public before the open of 2008-01-24",
+   "title": "Qualcomm Q1 FY08 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000093639208000070/0000936392-08-000070.txt",
+   "supports": "the Q1 FY08 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC19",
+   "published": "2008-04-24",
+   "filed": "accepted 2008-04-23 16:10 ET (after the close); public before the open of 2008-04-24",
+   "title": "Qualcomm Q2 FY08 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000093639208000287/0000936392-08-000287.txt",
+   "supports": "the Q2 FY08 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-03-13",
+   "title": "Yahoo Finance daily prices, QCOM and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/QCOM/history",
+   "supports": "close $36.75 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 7.4-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
