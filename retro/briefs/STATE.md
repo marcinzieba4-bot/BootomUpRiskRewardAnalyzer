@@ -37,7 +37,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
   coordinating branch (the four sessions merge it; use it as BASE_REF in chk.sh). Factors without an event: SIE.DE 1.03196 before 2013-07-08 and
   1.109312 before 2020-09-28, MBG.DE 1.202288 before 2021-12-10, SU.PA 1.012041 before 2007-03-08. Every close from 2002 (SIE), 1999 (MBG) and 2000
   (SU) is on its tick with them. SIE.DE: EUR 0.534 of 2010-02-08 was never paid (6-K 0000950123-10-042522). ETN: $0.073 of 2020-05-13 is $0.73 (10-Q
-  0001551182-20-000167). Old and new tool give the same closes and dividends for 20 other symbols; EA not compared (its price host answered 403;
+  0001551182-20-000167). Old and new tool give the same closes and dividends for 19 other symbols; EA not compared (its price host answered 403;
   its code path returns before these functions).
 - Open for SU: Yahoo lists EUR 2.292 on 2014-05-14 and EUR 0.19 on 2018-05-02. Neither fits its neighbours. Scoring only; the SU session names the
   declared amounts with their sources, then they are corrected in the shared tool before any outcome that crosses those days is computed.
