@@ -159,6 +159,7 @@ for lab, vals in (("BEAR", ("-23.0", "-51.0", "-40.0", "-580.0", "-55.0")), ("XB
     for key, x in zip(('_f(LATEST["df_pct"])', '_f(LATEST["au_pct"])', 'float(LATEST["sales_pct"])', 'float(LATEST["ebit_margin_bp"])', '_f(LATEST["bl_pct"])'), vals):
         assert blk.count(key) == 1, key
         blk = blk.replace(key, x)
-    V[f"every data signal at its {lab} value"] = (facts0, engine0[:i0] + blk + engine0[i1:], B)
+    V[f"every data signal at its {lab} value"] = (facts0, engine0[:i0] + blk + engine0[i1:], variant_module("assert engine.count(old) == 1", "pass"))      # the margin stays at the level on guided dates too
+V = {k: v for k, v in V.items() if os.environ.get("ONLY", "") in k}      # ONLY=text runs the variants whose name holds it
 for name, (f, e, m) in list(V.items())[PART[0]::PART[1]]:
     show(name, base, classify_all(f, e, m))

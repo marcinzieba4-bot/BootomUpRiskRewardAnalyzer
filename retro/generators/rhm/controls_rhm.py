@@ -7,7 +7,8 @@ does (a fact that changes nothing is 'inert').
 
 Each print's EBT and each sector's EBIT are raised EUR 100M and its Defence backlog EUR 500M (margins and growth re-derived); each vintage's last-year
 EPS is raised 0.01 and its dividend set to 9.99; each outlook's words are replaced; the 2007 sales figure is raised EUR 5 billion; each event's text is
-replaced. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31. PART=k/n runs every nth control.
+replaced. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31; for 2014-2017: --from 2014-01-01 --to 2017-12-31
+--start 2014-01-06 --end 2017-12-31. PART=k/n runs every nth control.
 """
 import argparse
 import contextlib
@@ -74,8 +75,11 @@ def sales_figure(g):
     if "sales_range_b" in g:
         g["sales_range_b"] = [x + 5.0 for x in g["sales_range_b"]]
         g["sales_growth_range"] = [round((x / v[max(v)] - 1) * 100, 1) for x in g["sales_range_b"]]
+    if "sales_growth_stated" in g:                     # (2014-2017) an outlook stated as growth moves with the sales it implies
+        g["sales_growth_stated"] = g.get("sales_growth_range") or [g["sales_growth"]] * 2
 
 
+g_m = lambda g: g["op_margin"] + 2.0
 inside = lambda x: a.frm <= x["published"] <= a.to
 cs = []
 for i, p in enumerate(facts0["prints"]):
@@ -95,6 +99,12 @@ for i, g in enumerate(facts0["guides"]):
                    lambda f, i=i: f["guides"][i].update(words="CONTROL", doc="CONTROL")))
         if "sales_growth" in g:
             cs.append((f"FY{g['fy']} sales figure ({g['doc']}), +5 billion", g["published"], lambda f, i=i: sales_figure(f["guides"][i])))
+        if "op_margin" in g:
+            cs.append((f"FY{g['fy']} operating margin ({g['doc']}), +2 points", g["published"], lambda f, i=i: f["guides"][i].update(op_margin=g_m(f["guides"][i]))))
+for i, v in enumerate(facts0["history_vintages"]):
+    if inside(v) and "operating_margin" in v:
+        cs.append((f"{v['fy_label']} vintage, every operating margin +1 point", v["published"], lambda f, i=i: f["history_vintages"][i]["operating_margin"].update(
+            by_year={y: x + 1.0 for y, x in f["history_vintages"][i]["operating_margin"]["by_year"].items()})))
 for i, x in enumerate(facts0["capital_events"]):
     if inside(x):
         cs.append((f"capital event of {x['published']}, text replaced", x["published"], lambda f, i=i: f["capital_events"][i].update(text="CONTROL")))
