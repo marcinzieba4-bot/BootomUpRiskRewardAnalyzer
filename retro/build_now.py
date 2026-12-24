@@ -2,7 +2,7 @@
 """
 NOW (ServiceNow, Inc.) retrospective builder: the buildability gate, then the models of the dates that pass it (retro/README.md, "NOW").
 
-    python3 retro/build_now.py --weekly 2008-01-01 2026-12-18     # 234 refused, 756 built (2012-06-29 .. 2026-12-18)
+    python3 retro/build_now.py --weekly 2008-01-01 2026-12-18     # 234 refused, 757 built (2012-06-29 .. 2026-12-18)
     python3 retro/build_now.py --gate-md                          # staging/retrospective/NOW/GATE.md
     python3 retro/build_now.py --check START END --json           # the dates that pass the gate, as JSON (firewall.py)
     python3 retro/build_now.py --asu-one-off --check START END    # the other reading of fiscal 2011: no date before the FY2020 release

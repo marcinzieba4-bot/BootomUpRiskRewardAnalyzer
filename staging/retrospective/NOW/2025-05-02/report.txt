@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  NOW  ·  ServiceNow, Inc.  ·  $977.36  ·  RETROSPECTIVE as of 2025-05-02
+  Signal: ◉ BUY   Ratio B: 0.02x   Adj gap: +0.71  [UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2025-05-02; latest print Q1 2025 (Apr 23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenue, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2025E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Subscription                  $12.660  $12.660  $21.537   +0.000   +8.877
+    +22.6% revenue in FY24
+  Professional services and ot  $ 0.402  $0.402  $0.684   +0.000   +0.282
+    +16.2% revenue in FY24
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $13.062  $13.062  $22.221   +0.000   +9.159
+  FY2025E = FY24 $10.984B × (1 + 18.9%: the FY25 subscription revenue guide $12,640-12,680M at its midpoint against FY24's $10,646M, applied to total revenue); split pro rata to FY24 revenue lines
+  Q1 2025 (Apr 23): revenue $3.088B +18.6% YoY (+4.4% QoQ); subscription +19.1%; deferred revenue +18.2%; R&D + S&M + G&A +13.4%;
+  gross margin 78.92% (-110.5bp); operating margin 14.60% (+185.0bp); EPS $2.20 vs $1.67
+  Revenue: revenue $3,088.0M vs $2,603.0M a year earlier, $2,957.0M the quarter before; subscription $3,005.0M vs $2,523.0M; deferred revenue $6,854.0M vs $5,800.0M a year earlier (the Q1 2024 balance); GAAP diluted EPS $2.20 vs $1.67; weighted diluted shares 209.0M
+  Q2 2025: subscription revenue guided at $3,030-3,035M, +19% to +19.5% as reported and +19.5% in constant currency (NW62); FY25: subscription revenue $12,640-12,680M; no total revenue guide and no fiscal-year EPS guide; the FY25 GAAP operating margin guided at 14% is a guided step from FY24's 12.42%
+
+  FY2025E EPS check:  $13.062B × 15.8% pre-tax × (1−18.0%) ÷ 0.209B  =  $8.11  (FY2025E: no fiscal-year EPS guide, so the $6.84 of FY2024, the last full year, stands)
+  FY2027E BEAR check: $13.062B × 15.8% ÷ 0.223B  =  $7.61  (scenario $6.84)
+  FY2027E BULL check: $22.221B × 16.2% ÷ 0.223B  =  $13.28  (scenario $23.29)
+  Every 1pp of pre-tax margin ≈ $0.512 EPS ≈ $179.19/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscription revenue growth           +80.0%    ≥98.0%   ≥116.0%   ≥371.0%    +19.1%  ⚠ BEAR  █░░░
+  Deferred revenue growth               +31.0%    ≥70.0%   ≥109.0%   ≥143.0%    +18.2%  ⚠ BEAR  █░░░
+  Gross margin change                 -3720.0bp  ≥-1700.0bp  ≥330.0bp  ≥1120.0bp  -110.5bp  ◦ BASE  ██░░
+  Opex growth less revenue            +277.0pp   ≤96.0pp  ≤-86.0pp  ≤-283.0pp    -5.2pp  ◦ BASE  ██░░
+  Operating margin change             -12630.0bp  ≥-3490.0bp  ≥5660.0bp  ≥15530.0bp  +158.0bp  ◦ BASE  ██░░
+  Generative AI: net effect on software seats    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $977.36 + 15% hurdle)
+  SCA adjustment:    +0.13  ·  EPP-distance adj +0.20  →  Adj composite 1.93  →  Gap +0.71  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 revenue +22.4%, gross margin 79.2%; Q1 subscription revenue +19.1%, gross margin 78.92% (-110bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 142.9x FY25E vs a 349.7x 5.3-yr ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY23 median (24th percentile of its own range)  (+0.43 × 25%  =  +0.107)
+    -  Growth vs own history: Q2 2025 subscription revenue guide $3,030-3,035M vs $2,542M a year earlier, in constant currency as stated +19.5% vs a 30.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and investments $10.932B, long-term debt $1,490.0M (Q1 2025), FY24 cash from operations $4.267B, no dividend  (+0.30 × 15%  =  +0.045)
+    +  Generative AI: ServiceNow sells its own AI features on the same platform  (+0.20 × 10%  =  +0.020)
+    -  AI competition (FY2024 10-K): vendors build AI-powered automation that competes with its products  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Subscription revenue growth           +19.1%    +80.0%  +60.9%  New subscriptions and renewals slow: …
+  Deferred revenue growth               +18.2%    +31.0%  +12.8%  Billings slow ahead of revenue: the n…
+  Gross margin change                 -110.5bp  -3720.0bp  -3609.5bp  Data-center and service costs outgrow…
+  Opex growth less revenue              -5.2pp  +277.0pp  +282.2pp  Sales and marketing, R&D and G&A do n…
+  Operating margin change             +158.0bp  -12630.0bp  -12788.0bp  Operating leverage works in reverse
+  Generative AI: net effect on software seats    +2.0/4    +1.0/4  -1.0/4  Customers move workflows to AI tools …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$2,362.93  (model)  /  $770.87 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: revenue went from +21.3% (Q4 2024) to +18.6% YoY (Q1 2025), +4.4% on the quarter before;
+  the bear case needs a downturn in gross margin (-110.5bp now)
+  and deferred revenue growth (+18.2% YoY) giving way. New contracts slow first; the bear needs customers
+  to stop renewing and adding users at the same time.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.84  (FY2025E: no fiscal-year EPS guide, so the $6.84 of FY2024, the last full year, stands)
+  Min viable P/E at panic:          213x  [median of calendar-year P/E lows: 2020 423.0x, 2021 402.1x, 2022 213.6x, 2024 94.0x, 2025 105.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $1,456.92/share
+  Current $977.36 vs Updated EPP $1,456.92:  -33%  ✓ BELOW panic floor — deep-value zone
+  Bear $770.87 vs Updated EPP $1,456.92:  -47%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Subscription revenue growth                   98.0      +78.9   BASE floor (vs +19 now)
+  Deferred revenue growth                       70.0      +51.8   BASE floor (vs +18 now)
+  Gross margin change                        -1700.0    -1589.5   BASE floor (vs -110 now)
+  Opex growth less revenue                      96.0     +101.2   BASE floor (vs -5 now)
+  Operating margin change                    -3490.0    -3648.0   BASE floor (vs +158 now)
+  Generative AI: net effect on software seats             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.84 × (1+25.6%)² = $10.79
+  At 349x P/E (conservative):  $3,765.69/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $3,765.69  (▲2,788.33 from $977.36)
+  Conservative total return:  +285% over 2yr  = +143%/yr
+
+  At 142.9x the multiple is already near its 349x median, so the conservative
+  case is a growth question: breakeven at 349x needs FY2027E EPS of $2.80,
+  i.e. -36.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr, or since the listing on 2012-06-29)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $637.99  –  $1,198.09  (at 61th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         44% annualized (249 daily log returns, 1-yr or since the listing)
+  Beta vs broad market: 1.39
+  1-sigma range (1yr):  $552.21  –  $1,402.51  ($977.36 ± 44%)
+  2-sigma range (1yr):  $127.06  –  $1,827.66
+  ────────────────────────────────────────────────────────────
+  Bear $770.87 requires:  ~0.5σ price move  (within normal vol range)
+  A subscription business whose revenue follows contracts already signed: the stock is +52% off its May
+  low (52 weeks, or since the listing) while revenue went from +21.3% (Q4 2024) to +18.6% YoY (Q1 2025), +4.4% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        6.84  112.7x  $ 770.87    44.8%     72.2%   -27.5pp  EPS +0.0%/yr (worst year FY20-FY24 ex-FY23, capped at 0%); P/E to its 10th pct
+  BASE       11.14  349.7x  $3,895.66    41.2%     20.7%   +20.5pp  EPS +27.6%/yr (Q2 guide YoY + margin + buyback); P/E at its 5.3-yr ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY23 median
+  BULL       23.29  550.3x  $12,816.49    11.8%      5.9%    +5.9pp  EPS +84.5%/yr (FY20-FY24 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      29.24  731.2x  $21,380.29     2.2%      1.1%    +1.1pp  EPS +106.8%/yr (best 2-yr run FY20-FY24 ex-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $3,939.19  /  Market EV: $2,362.93  /  Current: $977.36
+  Conservative EV (2yr, ④): $3,765.69 + $0.00 divs = $3,765.69 total value
+  Downside (→ Bear $770.87): 21.1%   Upside (→ Bull $12816.49): 1211.3%   Ratio B 0.02x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $977.36 the market needs $1,292.56 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 1.93: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.02x     -33%    +0.71  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.00x     -33%    +0.93  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.03x     -33%    +0.71  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.01x     -33%    +0.83  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.02x     -33%    +0.93  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.02x     -33%    +1.01  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.02x     -34%    +0.71  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.02x     -33%    +0.71  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2025 print (the quarter ends in June) — revenue against the Q2 2025 subscription revenue guide $3,030-3,035M vs $2,542M a year earlier, in constant currency as stated: +19.5% YoY
+  (2) Gross margin — -110.5bp in Q1 2025: data-center and professional services costs against revenue
+  (3) The Q2 2025 subscription revenue guide, +19.5% YoY in constant currency: the release guides that line, not total revenue
+  (4) Deferred revenue, +18.2% YoY in Q1 2025: billings run ahead of revenue, so slower signings would show here first
+  (5) Capital structure at 143x — no dividend; 'ServiceNow repurchased approximately 316,000 shares of its common stock for $298 million as part of its share repurchase program' (the Q1 2025 release)
+  ◉ BUY  |  EPP floor $1,456.92  |  ADD below ~$3,311.31  |  TRIM above $12,816.49
+════════════════════════════════════════════════════════════════════════
+

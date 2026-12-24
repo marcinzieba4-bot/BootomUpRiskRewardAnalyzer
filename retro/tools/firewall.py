@@ -9657,7 +9657,12 @@ try:
         for q in sorted({x["quarter"] for x in f["guides"] if "quarter" in x} | {nq}):
             f["guides"].append({"published": later, "source": last["source"], "quarter": q, "fy": int(q.split()[1]), "q": int(q[1]), "year_ago_rev_k": 99999.0,
                                 **GUIDE_PLANT})
-        f["events"].append({"published": later, "source": last["source"], "text": "PLANTED"})
+        # (NOW 2022-2026) a later 10-K's AI words, a later repurchase statement, a later split and the later vintage's own fields
+        f["events"].append({"published": later, "source": last["source"], "theme": "GENAI", "kind": "genai_company_acknowledged", "text": "PLANTED", "doc": "PLANTED",
+                            "heading": "PLANTED", "risk_quote": "PLANTED", "offering": "PLANTED"})
+        f.setdefault("buybacks", []).append({"published": later, "source": last["source"], "text": "PLANTED"})
+        f["splits"].append({"published": later, "effective": later, "source": last["source"], "ratio": 99, "label": "PLANTED", "quote": "PLANTED"})
+        v.update(ai_words="PLANTED", ai_read="PLANTED", why="PLANTED", eps_sources={}, shares_sources={}, excluded_sources={})
     # </NOW firewall block>
     # <INTU firewall block>
     if TICKER == "INTU":   # (the ADBE block) a later guide for every quarter and fiscal year guided before CUTOFF with absurd values, then a
