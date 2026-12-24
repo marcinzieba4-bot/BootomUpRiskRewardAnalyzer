@@ -5976,4 +5976,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   revenue range against the same quarter a year before (FY2007's quarters without IDMS); the guidance table's GAAP operating margin row is the guided step
   (none for FY2010). Signals are the ADBE set by rule T over fiscal 1998-2007; units and segment lines are text. No dividend, DURABLE, empty watch list. CHEAP and
   BUY on all 105 dates, robustness 8 of 8. Details and the notes for 2010-2013: README, "INTU".
+  **2010-2013** (209 dates, none refused; `gen_intu_2010.py`): the same rules. Three sales recast the history (real estate 2010, Websites 2012, Financial Services and Health
+  2013); a guide's year-ago quarter leaves out the business sold (10-K quarterly data, a difference of two printed totals, or the release's own rates until a 10-K prints it).
+  Three 8-Ks between releases are guides (February, April and August 2013). Dividend from 2011-08-19; ten-year history from FY2012; CLOUD read as out of scope. CHEAP 177,
+  RICH 25, FAIR 7. FY2002's exclusion moves 21 classes here (none in 2008-2009). Details and notes for 2014-2017: README, "INTU 2010-2013".
 <!-- INTU notes end -->
