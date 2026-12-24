@@ -6120,6 +6120,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   8-K of 2018-02-20 estimates fiscal 2019 with NXP in it: void, not used (48 classes). The Apple and Huawei settlements stay in ranges and prints as filed (3 classes). EV and CRYPTO read as out of scope; the 10-Ks from
   FY2019 call the industry cyclical (DURABLE, the AVGO reading). The dividends of 2020 and 2021 are in the 10-Qs only.
   RICH on 199 dates, FAIR 10 (2020-03-20 and from 2021-11-05). Largest calls: FY2017 out too (93 classes), $3.13 for it (53), the 2018 estimate (48), non-GAAP EPS (47), a three-year window (46).
+  **2022-2026** (259 dates to 2026-12-18, none refused; `gen_qcom_2022.py`; the last range, 990 dates in all): FY2025 is left out from 2025-11-06 (a $5.7 billion valuation allowance above its net income: $5.01 is 48.6% of the EPS without it),
+  FY2024's $8.94 stands; FY2026's $12.70 holds the release of the same allowance and is kept (172%, under the mirror test's 200%): the last seven dates are CHEAP on it and RICH at $7.38. EPS from continuing operations: Veoneer's
+  Non-Arriver parts are discontinued in FY2022-FY2024 ($11.41, $6.52, $8.94). No yearly range. Dividend raises are in the April 10-Qs. GENAI and GLP1 read as out of scope; the industry is cyclical, the business is not said to be (DURABLE).
+  RICH on 108 dates, CHEAP 102, FAIR 49; the last date is CHEAP and BUY at $168.85, 13.3x. Largest calls: FY2019 at $1.96 (80 classes), non-GAAP EPS (54), BULL at BASE's rate (54), the last four quarters' EPS (53), FY2025 at $12.03 (45).
 <!-- QCOM notes end -->
 <!-- TXN notes start -->
   TXN (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN, CIK 97476, hundred-and-seventy-sixth ticker): 2008-2021, 731 weekly dates (2008-01-04 to 2021-12-31), none refused. `gen_txn.py`, `build_txn.py`, own rule-T thresholds.
