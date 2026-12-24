@@ -113399,7 +113399,7 @@ are `QC1`-`QC28`. Decided on 2026-12-24, before any QCOM model was built or any 
 - **Adds nothing:** the 10-K/A of 2009-12-22 furnishes one schedule in interactive data format that the 10-K's data left out; no figure changes.
 - **Anachronism list:** 11 Qualcomm product, brand and segment names, dated by EDGAR full-text search (FLO TV, Brew Mobile Platform, mirasol, Plaza Mobile,
   Hy-Fi, RF360, Snapdragon Ride, Snapdragon Digital Chassis, Oryon, Snapdragon X Elite, Dragonwing). Checked as for INTU: every fact sheet, builder, template and
-  generator in `retro/` was searched and none of another ticker holds a name; the models themselves were not scanned (a partial clone fetches them one by one).
+  generator in `retro/` was searched and none of another ticker holds a name; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 105 dates.** Its year check warns on 15, all false: trading-day counts of the P/E window (2012 to 2079) read as years.
@@ -113943,7 +113943,7 @@ annual reports print for 1996-2008 all agree with Yahoo's to the cent or nearly 
 - **Kind CYCLICAL, risk 2,** on each 10-K's own heading, "Cyclicality in the Semiconductor Market May Affect Our Performance" (label only). OFFSHORE is scoped to IT services. The builder refuses a later theme until it is read on TI's words.
 - **Segment bridge** (display only): Semiconductor and Education Technology to the FY2007 10-K; Analog, Embedded Processing, Wireless and Other from the FY2008 10-K.
 - **Adds nothing:** the 8-Ks on directors, officers, bylaws, pay plans and the certificate of elimination.
-- **Anachronisms:** OMAP 4, Sitara and LFAB, each from its earliest EDGAR full-text hit under CIK 97476. No fact sheet, generator, builder or template holds one. The models of other tickers were not searched: this checkout fetches file contents one by one, and the search did not finish.
+- **Anachronisms:** OMAP 4, Sitara and LFAB, each from its earliest EDGAR full-text hit under CIK 97476. No fact sheet, generator, builder or template holds one. A search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Results.** CHEAP and BUY on all 105 dates.
 
@@ -114386,7 +114386,7 @@ restructuring, the purchase of Silicon Labs, dividends and artificial intelligen
   FY2022 10-K): no word on the drugs; medical equipment is one of many uses of its chips. None applies; the kind stays CYCLICAL on the 10-Ks' own sentence. From 2026 the 10-K lists data centers as a market of their own (9% of revenue), a use of its chips and not a theme of the registry.
 - **Orders:** no release prints any.
 - **Adds nothing:** the 8-Ks on directors, officers, votes, bylaws and debt issues.
-- **Anachronisms:** RFAB2, LFAB1 and LFAB2 (earliest EDGAR full-text hits under CIK 97476); CHIPS and Science Act and One Big Beautiful Bill (earliest hits among all filers). The other tickers' models were not searched: the coordinating session does that.
+- **Anachronisms:** RFAB2, LFAB1 and LFAB2 (earliest EDGAR full-text hits under CIK 97476); CHIPS and Science Act and One Big Beautiful Bill (earliest hits among all filers). A search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Results.** RICH 182, CHEAP 66, FAIR 11; AVOID 155, BUY 104. By year (CHEAP/FAIR/RICH): 2022 48/1/3, 2023 18/8/26, 2024 0/2/50, 2025 0/0/52, 2026 0/0/51. **The last date, 2026-12-18: RICH, AVOID, $299.90, 55.0 times $5.45** (98th percentile of its ten years; 38.9 times the last four quarters' $7.71).
 
@@ -114561,8 +114561,8 @@ revenue), and each quarter is printed a year later as it was first published. So
 - **Release timing.** Every release from Q4 2023 came after the close on a Monday, so its week is dated the Wednesday. The FY2023 to FY2025 10-Ks were accepted before the open.
 - **Vintages:** the FY2022 to FY2025 10-Ks (2023-02-22, 2024-02-20, 2025-02-18, 2026-02-17). No kept year is restated.
 - **No dividend** (each 10-K). The $1.0 billion repurchase program of August 2023, ended in January 2026, is text.
-- **Names:** "Artificial Intelligence Platform" and "Market-Vesting SAR" join the anachronism list. This checkout is a partial clone without the other tickers' models, so earlier use was checked on what the
-  models are made from: no other fact sheet, builder, template or generator contains either.
+- **Names:** "Artificial Intelligence Platform" and "Market-Vesting SAR" join the anachronism list. No other fact sheet, builder, template or generator contains either, and
+  a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 Controls and checks (before any outcome):
 - **Controls:** 191, none changing an earlier date, none inert.
@@ -114701,8 +114701,8 @@ meet their own close. The 10-Ks count from 2007-07-03, 2008-03-31 and 2009-04-02
 - **Segment bridge** (display only): one reportable segment, so revenue by product group. The FY2009 10-K prints FY2008's storage and communications revenue the other way round from the FY2008 10-K; each is used as published, and the models say so.
 - **Fiscal calendar.** Each 10-K says "the Saturday closest to January 31", but FY2007 ended on 2007-01-27, four days before, with February 3 three days after. The builder takes the filing's date.
 - **Adds nothing:** the 8-Ks on directors, officers, plans, the SEC inquiry and settlement, the 2007 and 2009 job cuts, the loan repayment of November 2008 and the derivative settlement. Their charges reach the prints.
-- **Anachronisms:** Avastar, Kinoma and Final-Level Cache, each from its earliest EDGAR full-text hit under CIK 1058057. No fact sheet, generator, builder or template of any ticker holds one; the models themselves could not be searched in
-  this sparse, partial clone. "Marvell Technology, Inc." is no term: it was already the name of a subsidiary (FY2002 10-K, exhibit 21). No MRVL model prints it.
+- **Anachronisms:** Avastar, Kinoma and Final-Level Cache, each from its earliest EDGAR full-text hit under CIK 1058057. No fact sheet, generator, builder or template of any ticker holds one; a search of every ticker's models on the merged branch 
+  (2026-12-24) found none before its date. "Marvell Technology, Inc." is no term: it was already the name of a subsidiary (FY2002 10-K, exhibit 21). No MRVL model prints it.
 
 **Results.** CHEAP on 94 dates, FAIR on 6, RICH on 5. Legacy tier BUY on 100, ACCUMULATE on 2, WATCHLIST on 3.
 
@@ -115591,7 +115591,7 @@ The exhibits of every 6-K of the range but the statements were searched for outl
 - **Bookings and backlog stay words.** Their definition changed with Q4 2010 (full order value) and they exclude EUV from Q2 2011, one more reason not to score them.
 - **Cymer** enters as a note on 2012-10-17 and 2013-05-30. From Q2 2013 sales, inventories and margins include it, as published.
 - **CLOUD** goes live on 2012-10-30. No 20-F of the range has the word, and the models say so. Kind stays CYCLICAL, risk 2.
-- **Anachronisms:** "Co-Investment Program" (2012-07-09) and "NXT:1970Ci" (2013-03-12). No fact sheet, builder or template of another ticker holds one; the models of other tickers were not searched.
+- **Anachronisms:** "Co-Investment Program" (2012-07-09) and "NXT:1970Ci" (2013-03-12). No fact sheet, builder or template of another ticker holds one; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Results.** CHEAP 113, FAIR 55, RICH 41; BUY 168, AVOID 26, WATCHLIST 15.
 
@@ -115728,7 +115728,7 @@ both are the close times 0.9876, the usual adjustment for the dividend of €1.0
 - **HMI, the 24.9% of Carl Zeiss SMT and Nikon's patent claims** enter as notes on the day ASML announced or answered them, and stand until the next 20-F.
 - **Regions:** the 20-Fs from 2013 give the Netherlands a line of its own; it is shown with the rest of Europe, as before. The 20-F for 2016 splits China from the rest of Asia.
 - **Themes.** CLOUD, then ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12): no 20-F of the range has the words of any of them (`THEMES` in the generator), and the models say so. Kind stays CYCLICAL, risk 2.
-- **Anachronisms:** NXE:3350B (2014-01-22), NXT:1980 and NXE:3400 (2014-11-24), NXT:2000i (2017-02-08). No fact sheet, builder or template of another ticker holds one; the models of other tickers were not searched.
+- **Anachronisms:** NXE:3350B (2014-01-22), NXT:1980 and NXE:3400 (2014-11-24), NXT:2000i (2017-02-08). No fact sheet, builder or template of another ticker holds one; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Results.** RICH 189, FAIR 17, CHEAP 2; AVOID 187, ACCUMULATE 12, WATCHLIST 7, BUY 2.
 
@@ -115866,7 +115866,7 @@ No filing of the range prints a price for 2021. Yahoo has no row for 2015-12-31,
 - **Regions:** eight, as in the FY2016 20-F; "Korea" becomes "South Korea" in the FY2020 one.
 - **Themes.** EV (2020-01-01) and CRYPTO (2020-10-21): no 20-F in force has their words. The words of CLOUD and ENERGY_TRANSITION now appear, counted in the generator, but only as a use of chips and as ASML's own energy or that of its products; each model says which. None is a displacement of ASML's product. Kind stays CYCLICAL, risk 2;
   the 20-Fs' own heading softens from "is highly cyclical" to "is cyclical" (FY2017) and "can be cyclical" (from FY2018).
-- **Anachronisms:** NXE:3400C (2018-10-17), EXE:5000 (2018-11-08), NXT:1470 (2019-04-17), NXE:3600D, NXT:2050i, eScan 1000 and Berliner Glas (2020-07-15), NXE:3800 (2021-09-29). No fact sheet, builder or template of another ticker holds one; the models of other tickers were not searched.
+- **Anachronisms:** NXE:3400C (2018-10-17), EXE:5000 (2018-11-08), NXT:1470 (2019-04-17), NXE:3600D, NXT:2050i, eScan 1000 and Berliner Glas (2020-07-15), NXE:3800 (2021-09-29). No fact sheet, builder or template of another ticker holds one; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Results.** RICH 198, FAIR 11, CHEAP 0; AVOID 195, WATCHLIST 14.
 
@@ -116016,7 +116016,7 @@ the 6-K/A of 2022-11-14 (it corrects the day of the Investor Day, no figure) and
 - **Statements as page images.** From 2025-07-16 the statements are filed as images with a line of text a page; `flat()` reads the rows from it, and the same sums are asserted.
 - **Themes.** GENAI (2022-11-30) and GLP1 (2023-08-08) go live. No 20-F has the words of GLP1, ECOMMERCE or STREAMING. AI is a use that drives demand for chips in each 20-F, "generative AI" by name from FY2023, and from FY2024 also a tool in ASML's own work.
   EV is named from FY2022 and CRYPTO in FY2023 and FY2024, as uses of chips, transport or energy. None displaces ASML's product. Kind stays CYCLICAL, risk 2.
-- **Anachronisms:** NXT:870 and NXT:2100i (2021-07-21), EXE:5200 and eScan1100 (2021-09-29), eScan460 (2022-04-20), Mistral AI (2023-06-13), XT:260 (2024-07-17). No fact sheet, builder or template of another ticker holds one; the coordinating session searches the other tickers' models.
+- **Anachronisms:** NXT:870 and NXT:2100i (2021-07-21), EXE:5200 and eScan1100 (2021-09-29), eScan460 (2022-04-20), Mistral AI (2023-06-13), XT:260 (2024-07-17). No fact sheet, builder or template of another ticker holds one; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Results.** RICH 157, CHEAP 54, FAIR 48; AVOID 96, BUY 80, WATCHLIST 52, ACCUMULATE 31.
 

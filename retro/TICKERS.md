@@ -6124,6 +6124,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY2024's $8.94 stands; FY2026's $12.70 holds the release of the same allowance and is kept (172%, under the mirror test's 200%): the last seven dates are CHEAP on it and RICH at $7.38. EPS from continuing operations: Veoneer's
   Non-Arriver parts are discontinued in FY2022-FY2024 ($11.41, $6.52, $8.94). No yearly range. Dividend raises are in the April 10-Qs. GENAI and GLP1 read as out of scope; the industry is cyclical, the business is not said to be (DURABLE).
   RICH on 108 dates, CHEAP 102, FAIR 49; the last date is CHEAP and BUY at $168.85, 13.3x. Largest calls: FY2019 at $1.96 (80 classes), non-GAAP EPS (54), BULL at BASE's rate (54), the last four quarters' EPS (53), FY2025 at $12.03 (45).
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 509, FAIR 139, RICH 342.
 <!-- QCOM notes end -->
 <!-- TXN notes start -->
   TXN (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN, CIK 97476, hundred-and-seventy-sixth ticker): 2008-2026, 990 weekly dates (2008-01-04 to 2026-12-18), none refused. `gen_txn.py`, `build_txn.py`, own rule-T thresholds.
@@ -6152,6 +6153,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   From the FY2021 10-K there is no five-year table: three years a 10-K, earlier years from the latest 10-K that reported them. Costs of the Lehi factory before production are in "restructuring charges/other"; credits for factories lower depreciation (text).
   The agreement to buy Silicon Labs (8-K of 2026-02-04, not closed) outlasts the 10-K of two days later through `notes_since`. Dividends $1.15, $1.24, $1.30, $1.36, $1.42 from the Q4 releases; the $1.52 planned in September 2026 is a note. GENAI and GLP1 do not apply.
   The class turns on the Q4 releases of January 2022 (to CHEAP) and January 2024 (to RICH). Largest calls: the last four quarters' EPS with a two-year window 85 classes, a two-, three- or five-year window 64, 46 or 24, BULL at BASE's rate 61, the last four quarters' EPS 25.
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 300, FAIR 32, RICH 658.
 <!-- TXN notes end -->
 <!-- PLTR notes start -->
   PLTR (Palantir Technologies Inc., CIK 0001321655, New York Stock Exchange, Nasdaq from 2024-11-26; in staging, 2024-02-07 to 2026-12-18, 150 dates): the stock lists on
@@ -6189,6 +6191,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   GENAI is Marvell's own market; the FY2026 10-K also names it as a risk (quoted, out of scope). Lumentum, agreed 2026-11-01, is pending; its S-4's projections are no guides. From 2025 the P/E window holds only FY2018 and the current year's own days.
   RICH 259; AVOID 232, ACCUMULATE 12, WATCHLIST 8, BUY 7 (from 2026-11-06). Last date 2026-12-18: RICH, tier BUY, $175.20, 206x. A three-year window moves 130 classes, FY2020 at $2.34 83, non-GAAP EPS 60, FY2016 and FY2017 at derived figures 53,
   FY2023 at $0.20 16, trailing EPS 11, signals at XBULL 10, FY2026 at $3.07 4.
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 457, FAIR 61, RICH 472.
 <!-- MRVL notes end -->
 <!-- ASML notes start -->
   ASML (ASML Holding N.V., Euronext Amsterdam: ASML, Yahoo ASML.AS, euros; CIK 937966), the hundred-and-seventy-ninth ticker, sits in `staging/retrospective/ASML` (2008-2026, 990 weekly dates, none refused).
@@ -6212,4 +6215,5 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   The results of October 2024 count from their dateline, 2024-10-15 (the close fell 16% that day). Net bookings end with the release of 2026-01-28; they were never a signal. From July 2025 the statements are page images with a text line a page (`flat()`).
   RICH 157, CHEAP 54, FAIR 48; the last date is FAIR, BUY at €1,322.60, 53.5 times €24.71. A P/E window of two to five years would move 87-117 classes, every one toward CHEAP, the outlooks as words 83, the last four quarters' EPS 70.
   GENAI is a demand driver in the 20-Fs, GLP1 is not in them. Mistral AI enters with the release of 2025-10-15. gen_asml_2022.py, sens_asml_2022.py.
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 223, FAIR 131, RICH 636.
 <!-- ASML notes end -->
