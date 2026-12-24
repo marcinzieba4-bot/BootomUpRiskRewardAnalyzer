@@ -76,6 +76,13 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-08-30 | $80.00 | Q2 2013 results | 2.20 | -0.83 | 4.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.5% | -38.9pp | -17.7% | ✓ |
 | 2013-09-06 | $79.84 | Q2 2013 results | 2.20 | -0.81 | 4.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.6% | -35.2pp | -17.3% | ✓ |
 | 2013-09-13 | $79.75 | Q2 2013 results | 2.20 | -0.81 | 4.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.0% | -34.7pp | -17.0% | ✓ |
+| 2013-09-20 | $80.11 | Q2 2013 results | 2.20 | -0.96 | 9.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.7% | -27.7pp | -17.2% | ✓ |
+| 2013-09-27 | $80.12 | Q2 2013 results | 2.20 | -0.96 | 9.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.2% | -26.0pp | -17.0% | ✓ |
+| 2013-10-04 | $80.86 | Q2 2013 results | 2.20 | -0.97 | 10.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.5% | -27.6pp | -17.5% | ✓ |
+| 2013-10-11 | $82.02 | Q2 2013 results | 2.20 | -0.98 | 10.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.3% | -26.2pp | -18.2% | ✓ |
+| 2013-10-18 | $83.70 | Q2 2013 results | 2.20 | -1.01 | 14.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.8% | -25.9pp | -19.4% | ✓ |
+| 2013-10-25 | $84.20 | Q2 2013 results | 2.20 | -1.02 | 15.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.2% | -22.1pp | -19.4% | ✓ |
+| 2013-11-01 | $83.73 | Q2 2013 results | 2.20 | -1.01 | 14.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.0% | -21.5pp | -18.3% | ✓ |
 | 2013-11-08 | $86.94 | Q3 2013 results | 2.20 | -1.06 | 37.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.7% | -18.2pp | -20.7% | ✓ |
 | 2013-11-15 | $87.66 | Q3 2013 results | 2.20 | -1.07 | 58.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.2% | -15.6pp | -20.8% | ✓ |
 | 2013-11-22 | $89.16 | Q3 2013 results | 2.20 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.2% | -17.9pp | -21.6% | ✓ |
