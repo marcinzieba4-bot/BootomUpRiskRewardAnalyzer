@@ -128,6 +128,9 @@ def main(d):
     os.makedirs(d, exist_ok=True)
     refused = []
     for name, url in URLS.items():
+        if name in COMPANY:                            # closed by the site's terms of use (read 2026-12-24): never requested
+            refused.append(name)
+            continue
         pdf = os.path.join(d, name + ".pdf")
         if not os.path.exists(pdf):
             b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60).read()
@@ -139,7 +142,7 @@ def main(d):
                 fh.write(b)
         subprocess.run(["pdftotext", "-layout", pdf, os.path.join(d, name + ".txt")], check=True, stderr=subprocess.DEVNULL)
         subprocess.run(["pdftotext", pdf, os.path.join(d, name + ".raw.txt")], check=True, stderr=subprocess.DEVNULL)
-    print(len(URLS) - len(refused), "documents;", "refused by the site, not repeated: " + ", ".join(refused) if refused else "none refused")
+    print(len(URLS) - len(refused), "documents;", "not fetched (the company's site is closed by its terms): " + ", ".join(refused) if refused else "none refused")
 
 
 if __name__ == "__main__":

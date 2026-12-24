@@ -104396,17 +104396,24 @@ rebuild byte for byte. The builder's additions are marked 2010-2013. Models stil
 ```bash
 python3 retro/generators/air/fetch_air.py DIR                         # also the documents below
 python3 -I retro/generators/air/gen_air_2010.py DIR                   # appends to retro/facts/AIR.json (--check compares)
-python3 -I retro/tools/verbatim.py DIR/checklist_air_2010.json        # 301/301
+python3 -I retro/tools/verbatim.py DIR/checklist_air_2010.json        # 279/279
 python3 retro/build_air.py --weekly 2010-01-01 2013-12-31             # 209 dates, 2010-01-08 .. 2013-12-31, none refused
-PART=0/4 python3 retro/generators/air/controls_air.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31    # 110 controls
+PART=0/4 python3 retro/generators/air/controls_air.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31    # 106 controls
 PART=0/4 python3 retro/generators/air/sens_air_2010.py SCRATCH        # the calls below, offline
 ```
 
-**Sources.** The same two: cnmv.es holds every results release and corporate notice of these years, and the company's site the annual documents. Its bot
-check answered six files and the results index page; **they were left alone**: `result_pre_fy_2011_en`, `eads-2010-registration-document`,
-`Full_year_earnings_2009_en`, `eads-annual-review-2010-flight-into-the-future`, `eads-annual-review-2012` and `airbus-group-at-a-glance-2013-accessible` (and, among the older
-ones, four of the first range, so `gen_air.py` was not rerun: the new script reads its committed sheet). CNMV is
-`https://www.cnmv.es/webservices/verdocumento/ver?e=`, EADS is `https://www.airbus.com/sites/default/files/`.
+**Sources.** All 34 documents are from **cnmv.es**, whose robots.txt closes only `*.shtml` and whose legal notice allows other use of its information if it is reproduced faithfully and the source is
+named (read 2026-12-24). **www.airbus.com is closed.** Its terms of use, read on 2026-12-24 by the coordinating session, prohibit extracting or re-using the site's content in any form; together with the bot
+check, that closes it and its file folder. No figure of 2010-2013 rests on it: a first build of this range had taken four annual documents from there, and they were replaced by the register's copies
+or left out. What the register has and lacks:
+
+- the Spanish Registration Document 2009, registered on 2010-09-22: average share count, market cycle;
+- the documentation for the general meeting of 2011, registered on 2011-05-20: income statement and tax of 2010, market cycle, share prices of 2010;
+- **no annual document for 2011 and 2012** (only their governance chapters): the average share counts of 2010 to 2012 and the tax rates of 2011 and 2012 are left out. No date is refused for it: each
+  results release gives EPS, revenue, EBIT\*, cash and divisions, so FY2011 and FY2012 stay extensions by their releases.
+
+The EPS, revenue and share figures of 2001-2008, carried over from the first range, still rest on eleven files of that site (EA1 to EA11). They stand unchanged until that range is settled.
+CNMV is `https://www.cnmv.es/webservices/verdocumento/ver?e=`.
 
 | Id | Document | Used from | URL |
 |---|---|---|---|
@@ -104443,22 +104450,17 @@ ones, four of the first range, so `gen_air.py` was not rerun: the new script rea
 | ES47 | EADS nine-month 2013 results release | 2013-11-14 | CNMV `0cfbkA3xQbTqcrAzOOuOdbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV` |
 | ES48 | EADS release on the restructuring of defence and space | 2013-12-10 | CNMV `u2VrqFhCPW5nPjg83PUgyrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV` |
 | ES49 | EADS release on its Global Investor Forum 2013 | 2013-12-12 | CNMV `eF%2fzjU360bUJbgK%2bRw%2b6O7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV` |
-| EA12 | EADS Registration Document 2009 | 2010-04-22 | EADS `2021-07/eads-registration-document-2009.pdf` |
-| EA13 | EADS Financial Statements 2010 (Registration Document, part 2) | 2011-04-20 | EADS `2021-06/financial-statements-2010.pdf` |
-| EA14 | EADS Registration Document 2011 | 2012-04-13 | EADS `2021-07/eads-registration-document-2011_0.pdf` |
-| EA15 | EADS Registration Document 2012 | 2013-04-04 | EADS `2021-07/eads-registration-document-2012.pdf` |
-
-Read for a check only: `2021-06/2012-report-of-the-board-of-directors.pdf`, `2021-07/eads-at-a-glance-2011.pdf`, `2021-07/eads-annual-review-2012-at-a-glance_0.pdf`.
+| ES50 | EADS Registration Document 2009 (Spanish edition) | 2010-09-22 | CNMV `WDfcSfKNmsEHeu8SImbRC7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV` |
 
 **Dates and hours.** Every results release was registered between 07:42 and 12:13, before the 17:30 close, and counts from its own day. Four notices came after the
 close and count from the next trading day: BAE Systems (2012-09-12, 19:37), governance (2012-12-05, 18:51), the extraordinary meeting (2013-03-27, 21:44) and the
 investor forum (2013-12-11, 18:30). A release counts from its registration, not from the date it prints: the A400M agreement printed 5 March 2010 enters on 2010-03-09. The
-full-year 2012 release was corrected 40 minutes later (the A400M's first delivery); the corrected text is the one read. Registration documents count from the
-trading day after the AFM's approval (21 April 2010, 19 April 2011, 12 April 2012, 3 April 2013).
+full-year 2012 release was corrected 40 minutes later (the A400M's first delivery); the corrected text is the one read. The two annual documents
+count from their registration, months after the company first published them.
 
-**Prices.** Five closes printed by the company agree with Yahoo's to half a cent: 2010-03-05 (€15.96), 2011-01-03 (€17.79), 2011-07-25 (€25.04), 2011-12-30 (€24.15) and 2012-08-03 (€31.20). Two
-do not: €13.56 for 2010-05-07 (Yahoo €13.88) and €18.60 for 2011-03-16 (€18.78); both days lie between matching ones and no factor explains them. Yahoo lacks the
-sessions of 2010-12-31 and 2012-12-31, so those weeks end on 2010-12-30 and 2012-12-28.
+**Prices.** One close of 2010 printed by the company agrees with Yahoo's to half a cent: 2010-03-05 (€15.96). Another does not: €13.56 for 2010-05-07 (Yahoo €13.88), and no factor explains it. For 2011 to 2013 no
+printed close was read; the €37.35 a share of Lagardère's placing (release of 2013-04-15) lies in Yahoo's range of 2013-04-09. Yahoo lacks the sessions of 2010-12-31 and 2012-12-31, so those
+weeks end on 2010-12-30 and 2012-12-28.
 
 **Encodings (decided before any outcome was computed).**
 
@@ -104487,20 +104489,21 @@ sessions of 2010-12-31 and 2012-12-31, so those weeks end on 2010-12-30 and 2012
   EBIT\* figures (€1.0 to €3.5 billion) stay text: none is a margin.
 - **The ten-year cut:** a results release's year beyond ten drops the earliest, excluded or not (2000 on 2011-03-09, 2001 on 2012-03-08, 2002 on 2013-02-27), with its own words.
   From September 2011 the P/E window is a full ten years.
-- **Average share counts and tax rates** are not in the releases: they enter with the registration documents, not on the results day.
+- **Average share counts and tax rates** are not in the releases. The count of 2009 enters on 2010-09-22 and the tax rate of 2010 on 2011-05-20; later ones are left out, so the net share change in BASE is
+  measured to 2009 and the display divides by 2009's count.
 - **Year-ago figures** are the ones each release prints. The 2012 quarters restated for the revised IAS 19 therefore appear only in the 2013 prints; EPS\* 2012 stays €2.24, as
   the 2013 releases repeat it.
 - **Deliveries** are aircraft physically delivered; those counted for revenue differ by up to four.
 - **Divisions** are Airbus Commercial, Airbus Military, Eurocopter, Astrium and Defence & Security, which the FY2010 release prints as Cassidian.
 - **Dividends:** none for 2009, then €0.22, €0.45 and €0.60. **The buyback** (up to 15% proposed 2012-12-05, €3.75 billion approved 2013-04-02, 53.2 million shares cancelled by
   2013-09-27) is text; the frozen rules use share counts of finished years only.
-- **Signals and thresholds** are unchanged (rule T on 2001-2006). **Kind** stays CYCLICAL on each document's own words; the 2010 document could not be read, so its year quotes the 2009 one.
-- **CLOUD** (live 2012-10-30) does not apply: the only cloud in the registration documents of 2011 and 2012 is "a joint European-Japanese cloud and aerosol mission".
+- **Signals and thresholds** are unchanged (rule T on 2001-2006). **Kind** stays CYCLICAL on the documents' own words, the last of 2011.
+- **CLOUD** (live 2012-10-30) does not apply: neither the meeting documentation of 2011 nor any results release from March 2012 on uses the word "cloud" or "nube".
 - **The name.** The plan to take the Airbus name is public on 2013-07-31, the new name and the symbol AIR from 2 January 2014 on 2013-12-11 after the close. Both are dated notes; no
   model of the range changes its company or symbol.
 - **Dated notes** (display only) also cover the A350, the acquisitions of 2011, BAE Systems, governance, the restructuring of December 2013 and the dividend policy.
 
-**Results.** CHEAP 66, FAIR 16, RICH 127; BUY 61, ACCUMULATE 9, WATCHLIST 12, AVOID 127.
+**Results.** CHEAP 67, FAIR 16, RICH 126; BUY 61, ACCUMULATE 9, WATCHLIST 13, AVOID 126. Leaving airbus.com out moved two classes, 2012-11-30 (FAIR to CHEAP) and 2013-05-10 (RICH to FAIR).
 
 | Standing EPS | Dates | Classes | P/E at the start |
 |---|---|---|---|
@@ -104508,8 +104511,8 @@ sessions of 2010-12-31 and 2012-12-31, so those weeks end on 2010-12-30 and 2012
 | €0.68 (2010) | 2011-03-10 to 2011-11-04 | RICH 35 | 29.1x against 13.0x |
 | €0.90 (outlook) | 2011-11-11 to 2012-03-02 | RICH 17 | 24.7x against 13.4x |
 | €1.39 (2011) | 2012-03-09 to 2012-07-20 | RICH 20 | 21.6x against 13.5x |
-| €1.95 (outlook) | 2012-07-27 to 2013-02-22 | RICH 18, FAIR 8, CHEAP 5 | 15.3x against 13.3x |
-| €2.50 (outlook) | 2013-02-28 to 2013-12-31 | FAIR 8, RICH 37 | 15.7x against 13.0x |
+| €1.95 (outlook) | 2012-07-27 to 2013-02-22 | RICH 18, FAIR 7, CHEAP 6 | 15.3x against 13.3x |
+| €2.50 (outlook) | 2013-02-28 to 2013-12-31 | FAIR 9, RICH 36 | 15.7x against 13.0x |
 
 **The turn from CHEAP to RICH in March 2011 is the EPS changing from 2008's to 2010's, not the price.**
 
@@ -104517,32 +104520,33 @@ How far each call moves the classes (offline, before any outcome):
 
 | Change | Classes | Tiers |
 |---|---:|---:|
-| a three-year P/E window | 125 | 131 |
-| EPS as reported in the history, the outlooks' figures kept | 88, all to a cheaper class, from 2012-03-09 | 93 |
+| a three-year P/E window | 124 | 131 |
+| EPS as reported in the history, the outlooks' figures kept | 87, all to a cheaper class, from 2012-03-09 | 93 |
 | 2010's EPS as 2008's scaled with the EBIT\* outlook | **52, all CHEAP to RICH**, 2010-03-10 to 2011-03-04 | 52 |
-| EPS as reported throughout, no outlook figure | 45 | 55 |
-| no EPS figure of an outlook used | 21, all to RICH | 21 |
-| 2006 kept at €0.25 | 15 | 51 |
+| EPS as reported throughout, no outlook figure | 47 | 56 |
+| no EPS figure of an outlook used | 22, all to RICH | 22 |
+| 2006 kept at €0.25 | 17 | 52 |
 | the EPS floors read as points (€0.68, €1.65, €1.85) | 10 | 10 |
-| 2012's revenue outlook not used | 8 | 9 |
+| 2012's revenue outlook not used | 7 | 9 |
 | revenue floors and "stable" read as points | 0 | 7 |
-| 2010 at €0.68 to the 2011 document, or at €0.86 from its results day; share counts from the results day | 0 each | 0 |
-| every data signal at BEAR / at XBULL | 41 / 12 | 0 |
+| 2010 at €0.68 throughout | 1 | 0 |
+| 2010 at €0.86 from its results day; 2009's share count from the results day | 0 each | 0 |
+| every data signal at BEAR / at XBULL | 42 / 10 | 0 |
 
-**Checks.** Verbatim 301/301; point-in-time validation passes on all 209 dates, with calendar-year warnings that are all plans the company had published (the A350's entry into
-service, the new name, the job cuts, the 2015 target); 110 controls, all change dates on or after their publication, 0 change an earlier date; leak scan 18 hits, all read:
-the sentence on the EPS basis, which a results release adds and the next registration document repeats (positive control 209 of 209); forward references 8, all company plans; self-text 0
-misses. **Firewall:** 0 files changed and no planted text at all 39 cutoffs: 2010-01-01, every source date of the range, 2012-10-30 and 2014-01-01 (105 to 314 models).
+**Checks.** Verbatim 279/279; point-in-time validation passes on all 209 dates, with calendar-year warnings that are all plans the company had published (the A350's entry into
+service, the new name, the job cuts, the 2015 target); 106 controls, all change dates on or after their publication, 0 change an earlier date; leak scan 11 hits, all read: a price of €14.20 that is that
+day's own close, and the sentence on the EPS basis, which a results release adds and the next registration document repeats (positive control 209 of 209); forward references 8, all company plans; self-text 0
+misses. **Firewall:** 0 files changed and no planted text at all 36 cutoffs: 2010-01-01, every source date of the range, 2012-10-30 and 2014-01-01 (105 to 314 models).
 
 **Judgement calls that could carry hindsight.** The builder knows what followed; each call follows an existing rule and was made before any outcome:
 - 2009 out, so 2008's EPS stands for a year in which the company guided to about a third of 2008's EBIT\* (52 classes);
-- EPS before one-offs for 2011 and 2012 (88 classes if only the history is changed): the r2 rule for a published figure, and the basis of the company's own outlooks;
-- the outlooks' "about" figures as fields and floors not (21 and 10 classes);
-- 2006 out, as in the first range (15 classes);
+- EPS before one-offs for 2011 and 2012 (87 classes if only the history is changed): the r2 rule for a published figure, and the basis of the company's own outlooks;
+- the outlooks' "about" figures as fields and floors not (22 and 10 classes);
+- 2006 out, as in the first range (17 classes);
 - the dated notes' choice of events (no class).
 
 **Extending to 2014 and later.** Add `gen_air_2014.py`. Watch for: the 2013 results of February 2014 (EPS before one-offs, 2012 restated for IAS 19); the new name and symbol, which
-need `company_names` encoded in the builder (it stops on one now); new divisions; the 2013 registration document; ECOMMERCE, STREAMING and ENERGY_TRANSITION, which the builder refuses until they
+need `company_names` encoded in the builder (it stops on one now); new divisions; which annual documents the register holds (airbus.com is closed); ECOMMERCE, STREAMING and ENERGY_TRANSITION, which the builder refuses until they
 are read; the share count after the buyback.
 
 <!-- end of AIR -->

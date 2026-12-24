@@ -256,17 +256,17 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2012-10-12 | $26.34 | EADS first-half 2012 results release | 2.55 | +0.42 | 1.06x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +77.6% | +39.3pp | +91.4% | ✗ |
 | 2012-10-19 | $26.80 | EADS first-half 2012 results release | 2.55 | +0.37 | 1.16x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +69.1% | +32.7pp | +87.8% | ✗ |
 | 2012-10-26 | $27.12 | EADS first-half 2012 results release | 2.55 | +0.33 | 1.23x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +72.0% | +28.0pp | +85.3% | ✗ |
-| 2012-11-02 | $27.45 | EADS first-half 2012 results release | 2.55 | +0.20 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +78.3% | +30.9pp | +82.8% | ✗ |
-| 2012-11-09 | $26.32 | EADS nine-month 2012 results release | 2.55 | +0.42 | 1.06x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +88.4% | +36.1pp | +90.3% | ✗ |
-| 2012-11-16 | $25.17 | EADS nine-month 2012 results release | 2.55 | +0.56 | 0.86x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +97.9% | +42.9pp | +98.6% | ✓ |
-| 2012-11-23 | $24.90 | EADS nine-month 2012 results release | 2.55 | +0.60 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +99.3% | +48.1pp | +100.4% | ✓ |
-| 2012-11-30 | $25.89 | EADS nine-month 2012 results release | 2.55 | +0.47 | 0.98x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +94.5% | +43.7pp | +92.5% | ✗ |
-| 2012-12-07 | $29.80 | EADS nine-month 2012 results release | 2.55 | -0.09 | 2.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +71.8% | +20.7pp | +67.1% | ✗ |
-| 2012-12-14 | $28.92 | EADS nine-month 2012 results release | 2.55 | +0.03 | 1.72x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +45.4% | -0.9pp | +71.7% | ✓ |
-| 2012-12-21 | $30.00 | EADS nine-month 2012 results release | 2.55 | -0.11 | 2.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.5% | -6.2pp | +64.6% | ✗ |
-| 2012-12-28 | $29.40 | EADS nine-month 2012 results release | 2.55 | -0.04 | 1.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +45.9% | -8.1pp | +67.4% | ✗ |
-| 2013-01-04 | $30.80 | EADS nine-month 2012 results release | 2.55 | -0.22 | 2.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +39.2% | -6.1pp | +59.0% | ✗ |
-| 2013-01-11 | $32.29 | EADS nine-month 2012 results release | 2.55 | -0.34 | 3.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +42.1% | -1.6pp | +51.0% | ✗ |
+| 2012-11-02 | $27.45 | EADS first-half 2012 results release | 2.55 | +0.23 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +78.3% | +30.9pp | +82.8% | ✗ |
+| 2012-11-09 | $26.32 | EADS nine-month 2012 results release | 2.55 | +0.46 | 1.06x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +88.4% | +36.1pp | +90.3% | ✗ |
+| 2012-11-16 | $25.17 | EADS nine-month 2012 results release | 2.55 | +0.61 | 0.86x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +97.9% | +42.9pp | +98.6% | ✓ |
+| 2012-11-23 | $24.90 | EADS nine-month 2012 results release | 2.55 | +0.65 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +99.3% | +48.1pp | +100.4% | ✓ |
+| 2012-11-30 | $25.89 | EADS nine-month 2012 results release | 2.55 | +0.51 | 0.98x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +94.5% | +43.7pp | +92.5% | ✓ |
+| 2012-12-07 | $29.80 | EADS nine-month 2012 results release | 2.55 | -0.07 | 2.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +71.8% | +20.7pp | +67.1% | ✗ |
+| 2012-12-14 | $28.92 | EADS nine-month 2012 results release | 2.55 | +0.05 | 1.72x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +45.4% | -0.9pp | +71.7% | ✓ |
+| 2012-12-21 | $30.00 | EADS nine-month 2012 results release | 2.55 | -0.09 | 2.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.5% | -6.2pp | +64.6% | ✗ |
+| 2012-12-28 | $29.40 | EADS nine-month 2012 results release | 2.55 | -0.02 | 1.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +45.9% | -8.1pp | +67.4% | ✗ |
+| 2013-01-04 | $30.80 | EADS nine-month 2012 results release | 2.55 | -0.21 | 2.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +39.2% | -6.1pp | +59.0% | ✗ |
+| 2013-01-11 | $32.29 | EADS nine-month 2012 results release | 2.55 | -0.33 | 3.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +42.1% | -1.6pp | +51.0% | ✗ |
 | 2013-01-18 | $34.60 | EADS nine-month 2012 results release | 2.55 | -0.45 | 8.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +38.0% | -2.8pp | +40.3% | ✗ |
 | 2013-01-25 | $34.78 | EADS nine-month 2012 results release | 2.55 | -0.46 | 8.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +45.6% | +4.3pp | +39.1% | ✗ |
 | 2013-02-01 | $35.19 | EADS nine-month 2012 results release | 2.55 | -0.47 | 11.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +38.0% | +1.3pp | +37.2% | ✗ |
@@ -280,10 +280,10 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-03-28 | $39.70 | EADS full-year 2012 results release | 2.50 | +0.08 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +55.6% | +19.5pp | +22.8% | ✗ |
 | 2013-04-05 | $38.28 | EADS full-year 2012 results release | 2.50 | +0.19 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +62.3% | +24.4pp | +27.6% | ✗ |
 | 2013-04-12 | $37.65 | EADS full-year 2012 results release | 2.50 | +0.24 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +68.0% | +31.1pp | +30.1% | ✗ |
-| 2013-04-19 | $39.93 | EADS full-year 2012 results release | 2.50 | +0.06 | 1.52x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +59.1% | +20.6pp | +23.3% | ✗ |
-| 2013-04-26 | $40.00 | EADS full-year 2012 results release | 2.50 | +0.06 | 1.54x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +66.2% | +27.8pp | +23.8% | ✗ |
+| 2013-04-19 | $39.93 | EADS full-year 2012 results release | 2.50 | +0.06 | 1.52x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +59.1% | +20.6pp | +23.3% | ✗ |
+| 2013-04-26 | $40.00 | EADS full-year 2012 results release | 2.50 | +0.06 | 1.54x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +66.2% | +27.8pp | +23.8% | ✗ |
 | 2013-05-03 | $40.85 | EADS full-year 2012 results release | 2.50 | -0.01 | 1.72x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +55.1% | +19.9pp | +21.8% | ✗ |
-| 2013-05-10 | $41.51 | EADS full-year 2012 results release | 2.50 | -0.05 | 1.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +56.0% | +21.9pp | +20.4% | ✗ |
+| 2013-05-10 | $41.51 | EADS full-year 2012 results release | 2.50 | -0.03 | 1.72x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +56.0% | +21.9pp | +20.4% | ✗ |
 | 2013-05-15 | $43.12 | EADS first-quarter 2013 results release | 2.55 | -0.39 | 5.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +44.3% | +11.9pp | +16.4% | ✗ |
 | 2013-05-24 | $42.53 | EADS first-quarter 2013 results release | 2.55 | -0.37 | 5.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +53.0% | +19.7pp | +18.5% | ✗ |
 | 2013-05-31 | $44.45 | EADS first-quarter 2013 results release | 2.55 | -0.42 | 6.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +41.2% | +7.5pp | +13.9% | ✗ |
@@ -296,19 +296,19 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-07-19 | $42.64 | EADS first-quarter 2013 results release | 2.55 | -0.36 | 4.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +56.2% | +26.1pp | +22.3% | ✗ |
 | 2013-07-26 | $44.17 | EADS first-quarter 2013 results release | 2.55 | -0.41 | 6.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +47.2% | +19.7pp | +18.9% | ✗ |
 | 2013-08-01 | $45.28 | EADS first-half 2013 results release | 2.20 | -0.91 | 6.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.0% | +19.2pp | +16.8% | ✗ |
-| 2013-08-09 | $45.96 | EADS first-half 2013 results release | 2.20 | -0.94 | 8.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +49.0% | +21.6pp | +16.1% | ✗ |
+| 2013-08-09 | $45.96 | EADS first-half 2013 results release | 2.20 | -0.93 | 8.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +49.0% | +21.6pp | +16.1% | ✗ |
 | 2013-08-16 | $45.21 | EADS first-half 2013 results release | 2.20 | -0.91 | 6.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +42.4% | +11.5pp | +18.9% | ✗ |
-| 2013-08-23 | $44.45 | EADS first-half 2013 results release | 2.20 | -0.89 | 5.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.5% | +10.2pp | +21.6% | ✗ |
-| 2013-08-30 | $43.60 | EADS first-half 2013 results release | 2.20 | -0.86 | 4.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.1% | +11.7pp | +24.5% | ✗ |
-| 2013-09-06 | $45.39 | EADS first-half 2013 results release | 2.20 | -0.92 | 7.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.2% | +5.6pp | +19.9% | ✗ |
-| 2013-09-13 | $44.81 | EADS first-half 2013 results release | 2.20 | -0.90 | 5.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.4% | +7.7pp | +21.8% | ✗ |
+| 2013-08-23 | $44.45 | EADS first-half 2013 results release | 2.20 | -0.88 | 5.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.5% | +10.2pp | +21.6% | ✗ |
+| 2013-08-30 | $43.60 | EADS first-half 2013 results release | 2.20 | -0.85 | 4.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.1% | +11.7pp | +24.5% | ✗ |
+| 2013-09-06 | $45.39 | EADS first-half 2013 results release | 2.20 | -0.91 | 7.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.2% | +5.6pp | +19.9% | ✗ |
+| 2013-09-13 | $44.81 | EADS first-half 2013 results release | 2.20 | -0.89 | 5.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.4% | +7.7pp | +21.8% | ✗ |
 | 2013-09-20 | $46.97 | EADS first-half 2013 results release | 2.20 | -0.96 | 13.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.0% | +1.0pp | +16.5% | ✗ |
 | 2013-09-27 | $47.45 | EADS first-half 2013 results release | 2.20 | -0.98 | 17.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.3% | -0.5pp | +15.5% | ✓ |
 | 2013-10-04 | $49.21 | EADS first-half 2013 results release | 2.20 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.1% | -5.0pp | +11.5% | ✓ |
 | 2013-10-11 | $48.77 | EADS first-half 2013 results release | 2.20 | -1.01 | 125.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.1% | -0.7pp | +12.9% | ✓ |
 | 2013-10-18 | $48.96 | EADS first-half 2013 results release | 2.20 | -1.00 | 27.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.4% | -3.6pp | +13.0% | ✓ |
 | 2013-10-25 | $49.04 | EADS first-half 2013 results release | 2.20 | -1.00 | 30.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.7% | +4.3pp | +13.2% | ✗ |
-| 2013-11-01 | $50.61 | EADS first-half 2013 results release | 2.20 | -1.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.0% | +6.6pp | +10.3% | ✗ |
+| 2013-11-01 | $50.61 | EADS first-half 2013 results release | 2.20 | -1.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.0% | +6.6pp | +10.3% | ✗ |
 | 2013-11-08 | $53.44 | EADS first-half 2013 results release | 2.20 | -1.10 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.3% | +4.5pp | +5.1% | ✗ |
 | 2013-11-15 | $51.95 | EADS nine-month 2013 results release | 2.85 | -0.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.0% | +9.2pp | +8.7% | ✗ |
 | 2013-11-22 | $51.74 | EADS nine-month 2013 results release | 2.85 | -0.24 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.1% | +12.1pp | +9.9% | ✗ |

@@ -85,20 +85,20 @@ EADS rose from €14.35 (2010-01-08) to €55.81 (2013-12-31). The models said C
 
 | Class | Dates | Median 2-yr return | Range | Cleared 15%/yr | Beat SPY | Call held |
 |---|---|---|---|---|---|---|
-| CHEAP | 66 | +73.1% | +33.4% to +115.6% | 66 | 66 | 66 |
-| FAIR | 16 | +68.0% | +44.7% to +94.5% | 16 | 15 | 3 |
-| RICH | 127 | +74.2% | +14.0% to +156.8% | 110 | 114 | 6 |
-| all | 209 | | +14.0% to +156.8% | 192 | 195 | 75 |
+| CHEAP | 67 | +73.1% | +33.4% to +115.6% | 67 | 67 | 67 |
+| FAIR | 16 | +66.2% | +44.7% to +92.3% | 16 | 15 | 3 |
+| RICH | 126 | +74.7% | +14.0% to +156.8% | 109 | 113 | 6 |
+| all | 209 | | +14.0% to +156.8% | 192 | 195 | 76 |
 
 ## Observations (hypotheses)
 
-1. **The class did not separate good entries from bad.** RICH dates returned as much as CHEAP ones (medians +74.2% and +73.1%), and no date lost money over two years. "Always buy" beat the model.
+1. **The class did not separate good entries from bad.** RICH dates returned as much as CHEAP ones (medians +74.7% and +73.1%), and no date lost money over two years. "Always buy" beat the model.
 2. **RICH failed because the EPS was a trough.** From 2011-03-10 the P/E ran on €0.68 to €1.39, while the company's own EPS before one-offs went 0.86, 1.39, 2.24. All 90 RICH calls before
    2013-02-28 missed the hurdle test (median return +93.0%). Hypothesis for cyclical shares: a high P/E on recovering earnings is not a warning. Test it elsewhere.
 3. **CHEAP rested on an old EPS and was right all the same.** On the 52 dates from 2010-03-10 the P/E used 2008's €1.95. Scaled with the 2010 outlook those dates would have read RICH, and
    returned a median of +69.2%. Leaving 2009 out helped here; choosing the rule for that would be tuning.
 4. **The outlook's floors said more than the rule could use.** "Significant improvement" in 2012 (said from March 2011) and "above €1.65", then "above €1.85", gave no field. Read as points the floors
-   would have turned only 10 of the 127 RICH dates.
+   would have turned only 10 of the 126 RICH dates.
 5. **RICH worked best at the end.** The six RICH calls that held all date from 2013-09-27 on, at 19x to 22x the outlook's €2.50, when growth in EPS was already in the figure.
 6. **Scenarios sat too low this time:** 111 dates landed nearest BULL, 69 nearest XBULL, 29 nearest BASE and none nearest BEAR, the reverse of 2008-2009.
 7. **The governance reform and the buyback of 2012-2013 left no trace in the classes**, because the rules hold them as text; the share rose from €29.80 (2012-12-07) to €55.81 in the following year.
@@ -150,17 +150,17 @@ drawdown -21.8 -21.8
 | Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
 |---|---|---|---|---|---|---|---|
 | class RICH, legacy tier AVOID (2012-01-06 to 2012-12-28) | 39 | +74.7% | +41.1% to +128.1% | 39 | 35 | +68.8% | 0 |
-| class CHEAP, legacy tier ACCUMULATE (2012-09-14 to 2012-11-23) | 5 | +97.9% | +97.0% to +105.5% | 5 | 5 | +98.9% | 5 |
-| class FAIR, legacy tier ACCUMULATE (2012-10-05 to 2012-11-30) | 4 | +92.3% | +77.6% to +94.5% | 4 | 4 | +91.4% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2012-09-14 to 2012-11-30) | 6 | +97.9% | +94.5% to +105.5% | 6 | 6 | +98.9% | 6 |
+| class FAIR, legacy tier ACCUMULATE (2012-10-05 to 2012-11-09) | 3 | +88.4% | +77.6% to +92.3% | 3 | 3 | +90.5% | 0 |
 | class FAIR, legacy tier WATCHLIST (2012-10-19 to 2012-12-14) | 4 | +72.0% | +45.4% to +78.3% | 4 | 3 | +85.3% | 1 |
 | FY11E €0.9 (2012-01-06 to 2012-03-02) | 9 | +100.0% | +92.6% to +128.1% | 9 | 9 | +71.4% | 0 |
 | FY12E €1.39 (2012-03-09 to 2012-07-20) | 20 | +75.7% | +59.6% to +108.1% | 20 | 20 | +70.3% | 0 |
-| FY12E €1.95 (2012-07-27 to 2012-12-28) | 23 | +71.8% | +41.1% to +105.5% | 23 | 18 | +82.8% | 6 |
+| FY12E €1.95 (2012-07-27 to 2012-12-28) | 23 | +71.8% | +41.1% to +105.5% | 23 | 18 | +82.8% | 7 |
 | latest print Q3 2011 (2012-01-06 to 2012-03-02) | 9 | +100.0% | +92.6% to +128.1% | 9 | 9 | +71.4% | 0 |
 | latest print Q4 2011 (2012-03-09 to 2012-05-11) | 10 | +73.8% | +64.0% to +79.4% | 10 | 10 | +57.6% | 0 |
 | latest print Q1 2012 (2012-05-17 to 2012-07-20) | 10 | +93.0% | +59.6% to +108.1% | 10 | 10 | +83.8% | 0 |
 | latest print Q2 2012 (2012-07-27 to 2012-11-02) | 15 | +69.1% | +41.1% to +105.5% | 15 | 13 | +82.8% | 3 |
-| latest print Q3 2012 (2012-11-09 to 2012-12-28) | 8 | +88.4% | +43.5% to +99.3% | 8 | 5 | +90.3% | 3 |
+| latest print Q3 2012 (2012-11-09 to 2012-12-28) | 8 | +88.4% | +43.5% to +99.3% | 8 | 5 | +90.3% | 4 |
 
 3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +78.1% to +177.5%
 
@@ -172,8 +172,8 @@ drawdown -29.0 -21.8
 
 | Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
 |---|---|---|---|---|---|---|---|
-| class RICH, legacy tier AVOID (2013-01-04 to 2013-12-31) | 45 | +39.2% | +14.0% to +56.2% | 28 | 36 | +17.5% | 6 |
-| class FAIR, legacy tier WATCHLIST (2013-02-28 to 2013-05-03) | 8 | +59.1% | +44.7% to +68.0% | 8 | 8 | +23.3% | 2 |
+| class RICH, legacy tier AVOID (2013-01-04 to 2013-12-31) | 44 | +39.2% | +14.0% to +56.2% | 27 | 35 | +17.5% | 6 |
+| class FAIR, legacy tier WATCHLIST (2013-02-28 to 2013-05-10) | 9 | +56.0% | +44.7% to +68.0% | 9 | 9 | +22.8% | 2 |
 | FY12E €1.95 (2013-01-04 to 2013-02-22) | 8 | +42.1% | +38.0% to +49.9% | 8 | 5 | +39.1% | 0 |
 | FY13E €2.5 (2013-02-28 to 2013-12-31) | 45 | +42.4% | +14.0% to +68.0% | 28 | 39 | +17.5% | 8 |
 | latest print Q3 2012 (2013-01-04 to 2013-02-22) | 8 | +42.1% | +38.0% to +49.9% | 8 | 5 | +39.1% | 0 |
