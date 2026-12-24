@@ -36,12 +36,21 @@ Any other live theme ('theme_reads'), any event, guide, change of name or split 
   - three quarterly dividends paid at once in December 2012 leave the declared rate as it is,
   - 'listings': NYSE from its first trading day there, 2013-07-15.
 
+2014-2017 (retro/README.md, "ORCL 2014-2017"; no earlier model changes):
+  - from the Q4 FY14 release the license and cloud line is reported as two, and from the Q4 FY17 release platform services share a line with
+    infrastructure services. Signal 1 stays the sum of the lines that hold the old one ('lic_parts', 'lic_scope'; the HON rule for a signal whose line
+    is split), against the same lines a year earlier, on the same thresholds; its name and the sentences that quote it say so (LIC_TEXT),
+  - each vintage reads ECOMMERCE, STREAMING and ENERGY_TRANSITION on its own words ('theme_reads'): out of scope, in the "why",
+  - CLOUD stays on the watch list after its market-pricing date (2015-04-23): no filing shows the market pricing it (the MSFT rule),
+  - MICROS Systems and NetSuite are 'notes': the agreement, the shares accepted, the merger.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a print in a print's week. Every release
 came after the close, so a print counts from the next trading day; one that counts from a Friday meets that Friday's close.
 
 Usage
   python3 retro/build_orcl.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_orcl.py --weekly 2010-01-01 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
+  python3 retro/build_orcl.py --weekly 2014-01-01 2017-12-31      # 209 dates, 2014-01-03 .. 2017-12-29
   python3 retro/build_orcl.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ORCL/20*/ --no-index
 """
@@ -74,10 +83,19 @@ RAW_KEYS = {k + s for k in ("lic", "sup", "rev", "op", "def") for s in ("_m", "_
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "sales_cc_pct", "lic_pct", "lic_cc_pct",
               "sup_pct", "sup_cc_pct", "svc_pct", "def_pct", "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_non_gaap", "eps_non_gaap_prior",
               "items_note", "diluted_shares_m", "net_debt_m", "net_debt_date", "buyback_note", "outlook", "plan_quote", "next_print", "fy_actual",
-              "hw_m", "hw_prior_m", "lic_line"}
+              "hw_m", "hw_prior_m", "lic_line", "lic_parts", "lic_scope", "cloud_lines", "ia_m", "hw_name", "part_guide"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "revenue_usd_b", "diluted_shares_m", "sales_growth", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
 NOTE_KEYS = {"published", "source", "topic", "text", "quote", "ends"}
+# signal 1 once its line is split: the engine's words for it, by what the summed lines hold ('lic_scope')
+LIC_TEXT = {k: [('("New software license revenue", ', f'("New licenses and {k}", '),
+                ('revenue from new software licenses, from license updates and product support, total revenue,',
+                 f'revenue from new software licenses and {k} (the older reports show licenses and\n# cloud software subscriptions as one line), from license updates and product support, total revenue,'),
+                ("# new software license revenue in the text (every release states it)", f"# new software license and {k} revenue in the text (every release states its lines)"),
+                ('f"new license revenue went from', f'f"new license and {k} revenue went from'), ('in constant currency); new licenses "', f'in constant currency); new licenses and {k} "'),
+                ("the bear case needs new license sales to fall", f"the bear case needs new license and {k} sales to fall"),
+                ("the next read on new software licenses (", f"the next read on new licenses and {k} ("), ('f"new license revenue {L', f'f"new license and {k} revenue {{L')]
+            for k in ("cloud software", "cloud services")}
 pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
 fiscal_year = lambda d: int(d[:4]) + (d[5:7] >= "06")          # Oracle's fiscal year n ends on May 31 of calendar year n
 
@@ -116,6 +134,8 @@ def check_print(p):
             **{k: pct(r[f"{x}_prior_m"], r[f"{x}_m"]) for k, x in (("sales_pct", "rev"), ("lic_pct", "lic"), ("sup_pct", "sup"), ("def_pct", "def"))}}
     for k, v in want.items():
         assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+    if "lic_parts" in p:                          # signal 1 is the sum of its lines, in both columns
+        assert [sum(x[i] for x in p["lic_parts"]) for i in (1, 2)] == [r["lic_m"], r["lic_prior_m"]] and p["lic_scope"] in LIC_TEXT, (p["quarter"], "lic_parts")
     if "fy_actual" in p:
         a = p["fy_actual"]
         assert p["q"] == 4 and set(a) == FYA_KEYS and a["fy"] == p["fy"] and a["eps_normalized"] > 0, (p["quarter"], "fy_actual")
@@ -161,7 +181,10 @@ def build(as_of, facts, raw, spx, engine, out):
     latest = prints[-1]
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
-    prev = (public[i - 1]["lic_pct"], public[i - 1]["quarter"])
+    prev = (public[i - 1]["lic_pct"], public[i - 1]["quarter"] + (", infrastructure services not counted" if (latest.get("lic_scope"), public[i - 1].get("lic_scope")) == ("cloud services", "cloud software") else ""))
+    for a, b in LIC_TEXT.get(latest.get("lic_scope"), []):
+        assert engine.count(a) == 1, (a, "not once in the engine")
+        engine = engine.replace(a, b)
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
     last_fy = max(eps_hist)
     cur_fy = last_fy + 1
@@ -172,10 +195,17 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS guide in numbers in its releases, FY{last_fy % 100:02d}'s ${money(eps_now)} (GAAP) stands"
     fwd = [latest["sales_cc_pct"]] * 2
-    fwd_label, fwd_short = f"no {next_q} revenue guide, {latest['quarter']} revenue in constant currency", f"{latest['quarter'][:2]} revenue"
-    guide_text = (f"{fy_now}: no EPS, revenue or margin guide in numbers in its releases (BASE takes {latest['quarter']} revenue growth in constant currency); the {latest['quarter']} "
+    part = "part_guide" in latest                   # a growth rate for cloud software alone, a part of revenue: display only, and the sentences say what is not guided
+    total = "total " if part else ""
+    if part:
+        for a, b in (("no revenue or EPS guide in its releases to read it against", "no guide of total revenue or EPS in its releases to read it against"),):
+            assert engine.count(a) == 1, (a, "not once in the engine")
+            engine = engine.replace(a, b)
+    fwd_label, fwd_short = f"no {next_q} {total}revenue guide, {latest['quarter']} revenue in constant currency", f"{latest['quarter'][:2]} revenue"
+    guide_text = (f"{fy_now}: no EPS, {total}revenue or {'operating ' if part else ''}margin guide in numbers in its releases (BASE takes {latest['quarter']} revenue growth in constant currency); the {latest['quarter']} "
                   f"release's first quoted sentence, display only: '{latest['outlook']}'"
-                  + (f"; on its five-year plan, for non-GAAP EPS, display only: '{latest['plan_quote'].strip('“”').rstrip('.')}'" if "plan_quote" in latest else ""))
+                  + (f"; on its five-year plan, for non-GAAP EPS, display only: '{latest['plan_quote'].strip('“”').rstrip('.')}'" if "plan_quote" in latest else "")
+                  + (f"; on cloud SaaS and PaaS alone, a part of revenue, display only: '{latest['part_guide']}'" if part else ""))
     # the purchases, display only: the latest note, and a completed purchase until the next 10-K
     notes = [x for x in facts["notes"] if x["published"] <= as_of]
     assert all(set(x) <= NOTE_KEYS and x["topic"] == "deal" for x in notes), "a note with no encoding yet"
@@ -243,9 +273,15 @@ def build(as_of, facts, raw, spx, engine, out):
         sig_name, trigger = "Cloud: net effect on licenses", "Customers move to rivals' cloud software"
         theme_summary = "cloud is live and company-acknowledged; no dated evidence ties the multiple to it"
     cc = lambda v: f"{v:+.0f}%"
-    hardware = "" if "hw_m" not in latest else (f"hardware systems ${latest['hw_m']:,.0f}M " + (f"({pct(latest['hw_prior_m'], latest['hw_m']):+.1f}% in dollars); " if latest["hw_prior_m"] else "(none a year earlier); "))
+    hardware = "" if "hw_m" not in latest else (f"{latest.get('hw_name', 'hardware systems')} ${latest['hw_m']:,.0f}M " + (f"({pct(latest['hw_prior_m'], latest['hw_m']):+.1f}% in dollars); " if latest["hw_prior_m"] else "(none a year earlier); "))
     hardware += f"the release names the new license line '{latest['lic_line']}'; " if "lic_line" in latest else ""
-    activity = (f"In constant currency: new licenses {cc(latest['lic_cc_pct'])}, updates and support {cc(latest['sup_cc_pct'])}, total revenue {cc(latest['sales_cc_pct'])}; services "
+    licenses = f"new licenses {cc(latest['lic_cc_pct'])}"
+    if "lic_parts" in latest:
+        (_, new_m, _, _), (cl, cl_m, _, cl_cc) = latest["lic_parts"]
+        licenses += f", {cl} {cc(cl_cc)}, " + ", ".join(f"{n} {cc(g)}" for n, _, _, g in latest["cloud_lines"])
+        hardware += (f"signal 1 adds new licenses (${new_m:,.0f}M) and {cl} (${cl_m:,.0f}M), " +
+                     ("one line in the older reports; " if latest["lic_scope"] == "cloud software" else "because the release reports platform services in one line with infrastructure services; "))
+    activity = (f"In constant currency: {licenses}, updates and support {cc(latest['sup_cc_pct'])}, total revenue {cc(latest['sales_cc_pct'])}; services "
                 f"{latest['svc_pct']:+.1f}% in dollars; {hardware}{latest['items_note']}; the release's non-GAAP EPS, ${latest['eps_non_gaap']:.2f} vs ${latest['eps_non_gaap_prior']:.2f}, also "
                 f"removes stock-based compensation and that amortization: not used")
 
@@ -339,7 +375,7 @@ LATEST          = {R(LATEST)}
 PREV_LIC        = {R(prev)}
 EPP_TODAY_EPS   = {eps_now}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide: the latest quarter's revenue growth in constant currency, as the release prints it
+FWD_GUIDE       = {R(tuple(fwd))}   # no {total}revenue guide: the latest quarter's revenue growth in constant currency, as the release prints it
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(latest["quarter"])}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = False   # no margin guide, so no guided step; the signal uses the latest quarter's change
@@ -359,7 +395,7 @@ THEME_SIGNAL_NAME    = {J(sig_name)}
 THEME_SIGNAL_TRIGGER = {J(trigger)}
 THEME_SUMMARY        = {J(theme_summary)}
 KEY_TRIGGER_TAIL     = {J(h.get("trigger_tail", "Weak\n  economic conditions 'have negatively affected' revenues before, by the company's own account."))}
-CATALYST_3      = {R(f"(3) A {fy_now} guide — none in numbers in its releases; the {latest['quarter']} print carried GAAP EPS of ${latest['eps_q']:.2f}")}
+CATALYST_3      = {R(f"(3) A {fy_now} guide — none {'of total revenue, EPS or operating margin ' if part else ''}in numbers in its releases; the {latest['quarter']} print carried GAAP EPS of ${latest['eps_q']:.2f}")}
 CATALYST_4      = {R(f"(4) Deferred revenues — ${latest['raw']['def_m'] / 1000:.2f}B, {latest['def_pct']:+.1f}% on the year: support billed ahead")}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)

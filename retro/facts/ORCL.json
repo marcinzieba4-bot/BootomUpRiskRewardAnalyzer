@@ -401,6 +401,188 @@
    "title": "Oracle Corporation, Q2 FY2014 results (8-K) (accession 0001193125-13-477656)",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312513477656/d643146d8k.htm",
    "supports": "the Q2 FY14 print"
+  },
+  "OC58": {
+   "published": "2014-03-19",
+   "filed": "accepted 2014-03-18 16:48 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2014 results (8-K) (accession 0001193125-14-104432)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312514104432/d695293d8k.htm",
+   "supports": "the Q3 FY14 print"
+  },
+  "OC59": {
+   "published": "2014-06-20",
+   "filed": "accepted 2014-06-19 16:07 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2014 results (8-K) (accession 0001193125-14-242424)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312514242424/d740679d8k.htm",
+   "supports": "the Q4 FY14 print and the fiscal 2014 figures; the first with cloud revenue lines"
+  },
+  "OC60": {
+   "published": "2014-06-24",
+   "filed": "accepted 2014-06-24 06:08 ET, before the open",
+   "title": "Oracle Corporation, 8-K on the MICROS Systems merger agreement (accession 0001193125-14-246160)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312514246160/d748380d8k.htm",
+   "supports": "the agreed purchase of MICROS Systems"
+  },
+  "OC61": {
+   "published": "2014-06-27",
+   "filed": "accepted 2014-06-26 17:07 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2014 Form 10-K (accession 0001193125-14-251351)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312514251351/d725622d10k.htm",
+   "supports": "the FY2014 history vintage: fiscal 2010-2014; the listing; the business, competition and cloud sentences"
+  },
+  "OC62": {
+   "published": "2014-09-03",
+   "filed": "accepted 2014-09-03 08:25 ET, before the open",
+   "title": "Oracle Corporation, Schedule TO amendment on MICROS Systems (accession 0001193125-14-329786)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312514329786/d783809dsctota.htm",
+   "supports": "the tender offer for MICROS Systems: shares accepted for payment"
+  },
+  "OC63": {
+   "published": "2014-09-19",
+   "filed": "accepted 2014-09-18 16:34 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2015 results (8-K) (accession 0001193125-14-345688)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312514345688/d788531d8k.htm",
+   "supports": "the Q1 FY15 print"
+  },
+  "OC64": {
+   "published": "2014-09-24",
+   "filed": "accepted 2014-09-23 17:28 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2015 Form 10-Q (accession 0001193125-14-350291)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312514350291/d770194d10q.htm",
+   "supports": "the purchase of MICROS Systems completed"
+  },
+  "OC65": {
+   "published": "2014-12-18",
+   "filed": "accepted 2014-12-17 16:04 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2015 results (8-K) (accession 0001193125-14-445350)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312514445350/d836998d8k.htm",
+   "supports": "the Q2 FY15 print"
+  },
+  "OC66": {
+   "published": "2015-03-18",
+   "filed": "accepted 2015-03-17 16:25 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2015 results (8-K) (accession 0001193125-15-095415)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312515095415/d892005d8k.htm",
+   "supports": "the Q3 FY15 print; the $0.15 quarterly dividend"
+  },
+  "OC67": {
+   "published": "2015-06-18",
+   "filed": "accepted 2015-06-17 16:08 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2015 results (8-K) (accession 0001193125-15-225867)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312515225867/d942770d8k.htm",
+   "supports": "the Q4 FY15 print and the fiscal 2015 figures"
+  },
+  "OC68": {
+   "published": "2015-06-26",
+   "filed": "accepted 2015-06-25 17:03 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2015 Form 10-K (accession 0001193125-15-235239)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312515235239/d920711d10k.htm",
+   "supports": "the FY2015 history vintage: fiscal 2011-2015; the business, competition and cloud sentences"
+  },
+  "OC69": {
+   "published": "2015-09-17",
+   "filed": "accepted 2015-09-16 16:14 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2016 results (8-K) (accession 0001193125-15-321413)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312515321413/d44397d8k.htm",
+   "supports": "the Q1 FY16 print"
+  },
+  "OC70": {
+   "published": "2015-12-17",
+   "filed": "accepted 2015-12-16 16:37 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2016 results (8-K) (accession 0001193125-15-404914)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312515404914/d100103d8k.htm",
+   "supports": "the Q2 FY16 print"
+  },
+  "OC71": {
+   "published": "2016-03-16",
+   "filed": "accepted 2016-03-15 16:07 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2016 results (8-K) (accession 0001193125-16-505164)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312516505164/d118836d8k.htm",
+   "supports": "the Q3 FY16 print"
+  },
+  "OC72": {
+   "published": "2016-06-17",
+   "filed": "accepted 2016-06-16 16:07 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2016 results (8-K) (accession 0001193125-16-623620)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312516623620/d200599d8k.htm",
+   "supports": "the Q4 FY16 print and the fiscal 2016 figures"
+  },
+  "OC73": {
+   "published": "2016-06-23",
+   "filed": "accepted 2016-06-22 16:24 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2016 Form 10-K (accession 0001193125-16-628942)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312516628942/d203801d10k.htm",
+   "supports": "the FY2016 history vintage: fiscal 2012-2016; the business, competition and cloud sentences"
+  },
+  "OC74": {
+   "published": "2016-08-02",
+   "filed": "accepted 2016-08-01 17:12 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, 8-K on the NetSuite merger agreement (accession 0001193125-16-666792)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312516666792/d180474d8k.htm",
+   "supports": "the agreed purchase of NetSuite"
+  },
+  "OC75": {
+   "published": "2016-09-16",
+   "filed": "accepted 2016-09-15 16:06 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2017 results (8-K) (accession 0001193125-16-710982)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312516710982/d239177d8k.htm",
+   "supports": "the Q1 FY17 print"
+  },
+  "OC76": {
+   "published": "2016-11-07",
+   "filed": "accepted 2016-11-07 06:05 ET, before the open",
+   "title": "Oracle Corporation, Schedule TO amendment on NetSuite (accession 0001193125-16-760776)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312516760776/d284098dsctota.htm",
+   "supports": "the tender offer for NetSuite: shares accepted for payment"
+  },
+  "OC77": {
+   "published": "2016-12-16",
+   "filed": "accepted 2016-12-15 16:14 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2017 results (8-K) (accession 0001193125-16-794455)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312516794455/d309371d8k.htm",
+   "supports": "the Q2 FY17 print"
+  },
+  "OC78": {
+   "published": "2016-12-20",
+   "filed": "accepted 2016-12-19 16:12 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2017 Form 10-Q (accession 0001193125-16-797253)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312516797253/d289857d10q.htm",
+   "supports": "the purchase of NetSuite completed"
+  },
+  "OC79": {
+   "published": "2017-03-16",
+   "filed": "accepted 2017-03-15 16:11 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2017 results (8-K) (accession 0001193125-17-083638)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312517083638/d350212d8k.htm",
+   "supports": "the Q3 FY17 print; the $0.19 quarterly dividend"
+  },
+  "OC80": {
+   "published": "2017-06-22",
+   "filed": "accepted 2017-06-21 16:25 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2017 results (8-K) (accession 0001193125-17-209415)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312517209415/d383506d8k.htm",
+   "supports": "the Q4 FY17 print and the fiscal 2017 figures; platform services reported with infrastructure services"
+  },
+  "OC81": {
+   "published": "2017-06-28",
+   "filed": "accepted 2017-06-27 16:05 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2017 Form 10-K (accession 0001193125-17-214833)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312517214833/d385998d10k.htm",
+   "supports": "the FY2017 history vintage: fiscal 2013-2017; the business, competition and cloud sentences"
+  },
+  "OC82": {
+   "published": "2017-09-15",
+   "filed": "accepted 2017-09-14 16:14 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2018 results (8-K) (accession 0001193125-17-285108)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312517285108/d379846d8k.htm",
+   "supports": "the Q1 FY18 print"
+  },
+  "OC83": {
+   "published": "2017-12-15",
+   "filed": "accepted 2017-12-14 16:15 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2018 results (8-K) (accession 0001193125-17-369491)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312517369491/d506986d8k.htm",
+   "supports": "the Q2 FY18 print"
   }
  },
  "rule_t": {
@@ -1941,6 +2123,704 @@
     "own_quote": "Oracle Cloud is a comprehensive set of cloud service offerings that is designed to provide customers and partners with access to application services, social services, platform services and common infrastructure services on a subscription basis that we host, manage and support.",
     "more_quote": "Vendors that offer SaaS, cloud or BPO solutions may persuade our customers not to purchase our on-premise products."
    }
+  },
+  {
+   "published": "2014-06-27",
+   "doc": "FY2014 Form 10-K",
+   "sources": [
+    "OC61",
+    "OC54",
+    "OC48",
+    "OC41",
+    "OC36",
+    "OC26"
+   ],
+   "fy_label": "FY14",
+   "company": "Oracle Corporation",
+   "exchange": "NYSE",
+   "symbol": "ORCL",
+   "listing_quote": "Our common stock is traded on the New York Stock Exchange under the symbol “ORCL",
+   "business_line": "software and cloud services (database, middleware, applications), hardware and related services",
+   "eps_normalized": {
+    "2005": 0.55,
+    "2006": 0.64,
+    "2007": 0.81,
+    "2008": 1.06,
+    "2009": 1.09,
+    "2010": 1.21,
+    "2011": 1.67,
+    "2012": 1.96,
+    "2013": 2.26,
+    "2014": 2.38
+   },
+   "revenue_usd_b": {
+    "2005": 11.799,
+    "2006": 14.38,
+    "2007": 17.996,
+    "2008": 22.43,
+    "2009": 23.252,
+    "2010": 26.82,
+    "2011": 35.622,
+    "2012": 37.121,
+    "2013": 37.18,
+    "2014": 38.275
+   },
+   "diluted_shares_m": {
+    "2005": 5231.0,
+    "2006": 5287.0,
+    "2007": 5269.0,
+    "2008": 5229.0,
+    "2009": 5130.0,
+    "2010": 5073.0,
+    "2011": 5128.0,
+    "2012": 5095.0,
+    "2013": 4844.0,
+    "2014": 4604.0
+   },
+   "year_sources": {
+    "2005": "OC26",
+    "2006": "OC36",
+    "2007": "OC41",
+    "2008": "OC48",
+    "2009": "OC54",
+    "2010": "OC61",
+    "2011": "OC61",
+    "2012": "OC61",
+    "2013": "OC61",
+    "2014": "OC61"
+   },
+   "normalization": "GAAP diluted EPS, fiscal years to May 31",
+   "pe_window_start": null,
+   "excluded": {},
+   "one_off_test": {
+    "2005": {
+     "source": "OC13",
+     "listed_items_m": -353.0,
+     "pretax_income_m": 4051.0
+    },
+    "2006": {
+     "source": "OC13",
+     "listed_items_m": -197.0,
+     "pretax_income_m": 4810.0
+    },
+    "2007": {
+     "source": "OC20",
+     "listed_items_m": -159.0,
+     "pretax_income_m": 5986.0
+    },
+    "2008": {
+     "source": "OC26",
+     "listed_items_m": -165.0,
+     "pretax_income_m": 7834.0
+    },
+    "2009": {
+     "source": "OC26",
+     "listed_items_m": -234.0,
+     "pretax_income_m": 7834.0
+    },
+    "2010": {
+     "source": "OC36",
+     "listed_items_m": -776.0,
+     "pretax_income_m": 8243.0
+    },
+    "2011": {
+     "source": "OC41",
+     "listed_items_m": -695.0,
+     "pretax_income_m": 11411.0
+    },
+    "2012": {
+     "source": "OC48",
+     "listed_items_m": -351.0,
+     "pretax_income_m": 12962.0
+    },
+    "2013": {
+     "source": "OC54",
+     "listed_items_m": 252.0,
+     "pretax_income_m": 13898.0
+    },
+    "2014": {
+     "source": "OC61",
+     "listed_items_m": -224.0,
+     "pretax_income_m": 13704.0
+    }
+   },
+   "prev_fy_sales_growth": 2.9,
+   "prev_fy_pretax_margin": 35.8,
+   "prev_fy_pretax_margin_note": "income before provision for income taxes, $13,704M on $38,275M of revenue",
+   "tax_rate": 0.2006,
+   "tax_note": "$2,749M on the same income (OC61)",
+   "groups": [
+    [
+     "New licenses",
+     9416.0,
+     0.1
+    ],
+    [
+     "Cloud SaaS and PaaS",
+     1121.0,
+     23.2
+    ],
+    [
+     "Cloud IaaS",
+     456.0,
+     -0.2
+    ],
+    [
+     "Updates and support",
+     18206.0,
+     6.2
+    ],
+    [
+     "Hardware systems",
+     5372.0,
+     0.5
+    ],
+    [
+     "Services",
+     3704.0,
+     -5.4
+    ]
+   ],
+   "groups_basis": "FY14 revenue by line, $M (OC61)",
+   "consulting_m": 3704.0,
+   "consulting_share_pct": 9.7,
+   "consulting_label": "services, consulting among them, were",
+   "why": "CYCLICAL, on the FY2014 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'We are the world’s largest provider of enterprise software and a leading provider of computer hardware products and services that are engineered to work together in the cloud and in the data center'; on competing ways to deliver software: 'These vendors include on-premise software companies and companies that offer SaaS or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware'",
+   "trigger_tail": "Economic conditions\n  'can adversely affect' its 'revenue growth and profitability', by the company's own account.",
+   "cloud": {
+    "doc": "FY2014 10-K",
+    "risk_quote": "These vendors include on-premise software companies and companies that offer SaaS or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware.",
+    "price_quote": "the increasing prevalence of cloud and SaaS delivery models offered by us and our competitors may unfavorably impact pricing in both our on-premise enterprise software business and our cloud business, as well as overall demand for our on-premise software product and service offerings, which could reduce our revenues and profitability",
+    "own_quote": "Oracle Cloud is a comprehensive set of cloud offerings that is designed to provide customers and partners with access to application services, platform services and infrastructure services on a subscription basis that we host, manage and support."
+   },
+   "theme_reads": {
+    "ECOMMERCE": "is out of scope: the FY2014 10-K names retail only as an industry its products serve and never uses the word e-commerce"
+   }
+  },
+  {
+   "published": "2015-06-26",
+   "doc": "FY2015 Form 10-K",
+   "sources": [
+    "OC68",
+    "OC61",
+    "OC54",
+    "OC48",
+    "OC41",
+    "OC36"
+   ],
+   "fy_label": "FY15",
+   "company": "Oracle Corporation",
+   "exchange": "NYSE",
+   "symbol": "ORCL",
+   "listing_quote": "Our common stock is traded on the New York Stock Exchange under the symbol “ORCL",
+   "business_line": "software and cloud services (database, middleware, applications), hardware and related services",
+   "eps_normalized": {
+    "2006": 0.64,
+    "2007": 0.81,
+    "2008": 1.06,
+    "2009": 1.09,
+    "2010": 1.21,
+    "2011": 1.67,
+    "2012": 1.96,
+    "2013": 2.26,
+    "2014": 2.38,
+    "2015": 2.21
+   },
+   "revenue_usd_b": {
+    "2006": 14.38,
+    "2007": 17.996,
+    "2008": 22.43,
+    "2009": 23.252,
+    "2010": 26.82,
+    "2011": 35.622,
+    "2012": 37.121,
+    "2013": 37.18,
+    "2014": 38.275,
+    "2015": 38.226
+   },
+   "diluted_shares_m": {
+    "2006": 5287.0,
+    "2007": 5269.0,
+    "2008": 5229.0,
+    "2009": 5130.0,
+    "2010": 5073.0,
+    "2011": 5128.0,
+    "2012": 5095.0,
+    "2013": 4844.0,
+    "2014": 4604.0,
+    "2015": 4503.0
+   },
+   "year_sources": {
+    "2006": "OC36",
+    "2007": "OC41",
+    "2008": "OC48",
+    "2009": "OC54",
+    "2010": "OC61",
+    "2011": "OC68",
+    "2012": "OC68",
+    "2013": "OC68",
+    "2014": "OC68",
+    "2015": "OC68"
+   },
+   "normalization": "GAAP diluted EPS, fiscal years to May 31",
+   "pe_window_start": null,
+   "excluded": {},
+   "one_off_test": {
+    "2006": {
+     "source": "OC13",
+     "listed_items_m": -197.0,
+     "pretax_income_m": 4810.0
+    },
+    "2007": {
+     "source": "OC20",
+     "listed_items_m": -159.0,
+     "pretax_income_m": 5986.0
+    },
+    "2008": {
+     "source": "OC26",
+     "listed_items_m": -165.0,
+     "pretax_income_m": 7834.0
+    },
+    "2009": {
+     "source": "OC26",
+     "listed_items_m": -234.0,
+     "pretax_income_m": 7834.0
+    },
+    "2010": {
+     "source": "OC36",
+     "listed_items_m": -776.0,
+     "pretax_income_m": 8243.0
+    },
+    "2011": {
+     "source": "OC41",
+     "listed_items_m": -695.0,
+     "pretax_income_m": 11411.0
+    },
+    "2012": {
+     "source": "OC48",
+     "listed_items_m": -351.0,
+     "pretax_income_m": 12962.0
+    },
+    "2013": {
+     "source": "OC54",
+     "listed_items_m": 252.0,
+     "pretax_income_m": 13898.0
+    },
+    "2014": {
+     "source": "OC61",
+     "listed_items_m": -224.0,
+     "pretax_income_m": 13704.0
+    },
+    "2015": {
+     "source": "OC68",
+     "listed_items_m": -418.0,
+     "pretax_income_m": 12834.0
+    }
+   },
+   "prev_fy_sales_growth": -0.1,
+   "prev_fy_pretax_margin": 33.57,
+   "prev_fy_pretax_margin_note": "income before provision for income taxes, $12,834M on $38,226M of revenue",
+   "tax_rate": 0.2257,
+   "tax_note": "$2,896M on the same income (OC68)",
+   "groups": [
+    [
+     "New licenses",
+     8535.0,
+     -9.4
+    ],
+    [
+     "Cloud SaaS and PaaS",
+     1485.0,
+     32.5
+    ],
+    [
+     "Cloud IaaS",
+     608.0,
+     33.3
+    ],
+    [
+     "Updates and support",
+     18847.0,
+     3.5
+    ],
+    [
+     "Hardware systems",
+     5205.0,
+     -3.1
+    ],
+    [
+     "Services",
+     3546.0,
+     -4.3
+    ]
+   ],
+   "groups_basis": "FY15 revenue by line, $M (OC68)",
+   "consulting_m": 3546.0,
+   "consulting_share_pct": 9.3,
+   "consulting_label": "services, consulting among them, were",
+   "why": "CYCLICAL, on the FY2015 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'Oracle Corporation provides products and services that address all aspects of corporate information technology (IT) environments—application, platform and infrastructure'; on competing ways to deliver software: 'These vendors include on-premises software companies and companies that offer cloud based SaaS, PaaS, IaaS and DaaS offerings and business process outsourcing (BPO) as competitive alternatives to buying software and hardware'",
+   "trigger_tail": "Economic conditions\n  'can adversely affect' its 'revenue growth and profitability', by the company's own account.",
+   "cloud": {
+    "doc": "FY2015 10-K",
+    "risk_quote": "These vendors include on-premises software companies and companies that offer cloud based SaaS, PaaS, IaaS and DaaS offerings and business process outsourcing (BPO) as competitive alternatives to buying software and hardware.",
+    "price_quote": "the increasing prevalence of cloud and SaaS delivery models offered by us and our competitors may unfavorably impact the pricing of our on-premises enterprise software offerings and our cloud offerings, and has a dampening impact on overall demand for our on-premises software",
+    "own_quote": "Our Oracle Cloud offerings integrate the software, hardware and services on the customers’ behalf in IT environments that we deploy, support and manage for the customer."
+   },
+   "theme_reads": {
+    "ECOMMERCE": "is out of scope: the FY2015 10-K names retail only as an industry its products serve, and ecommerce only for one of its own applications ('to help sales teams, channels, and ecommerce sites sell faster, more easily, and more accurately')",
+    "STREAMING": "is out of scope: the FY2015 10-K uses the word only of data ('unstructured, streaming and structured data')",
+    "ENERGY_TRANSITION": "is out of scope: the FY2015 10-K names no climate change or greenhouse gas limit, and Oracle holds no oil, gas or coal reserves"
+   }
+  },
+  {
+   "published": "2016-06-23",
+   "doc": "FY2016 Form 10-K",
+   "sources": [
+    "OC73",
+    "OC68",
+    "OC61",
+    "OC54",
+    "OC48",
+    "OC41"
+   ],
+   "fy_label": "FY16",
+   "company": "Oracle Corporation",
+   "exchange": "NYSE",
+   "symbol": "ORCL",
+   "listing_quote": "Our common stock is traded on the New York Stock Exchange under the symbol “ORCL",
+   "business_line": "software and cloud services (database, middleware, applications), hardware and related services",
+   "eps_normalized": {
+    "2007": 0.81,
+    "2008": 1.06,
+    "2009": 1.09,
+    "2010": 1.21,
+    "2011": 1.67,
+    "2012": 1.96,
+    "2013": 2.26,
+    "2014": 2.38,
+    "2015": 2.21,
+    "2016": 2.07
+   },
+   "revenue_usd_b": {
+    "2007": 17.996,
+    "2008": 22.43,
+    "2009": 23.252,
+    "2010": 26.82,
+    "2011": 35.622,
+    "2012": 37.121,
+    "2013": 37.18,
+    "2014": 38.275,
+    "2015": 38.226,
+    "2016": 37.047
+   },
+   "diluted_shares_m": {
+    "2007": 5269.0,
+    "2008": 5229.0,
+    "2009": 5130.0,
+    "2010": 5073.0,
+    "2011": 5128.0,
+    "2012": 5095.0,
+    "2013": 4844.0,
+    "2014": 4604.0,
+    "2015": 4503.0,
+    "2016": 4305.0
+   },
+   "year_sources": {
+    "2007": "OC41",
+    "2008": "OC48",
+    "2009": "OC54",
+    "2010": "OC61",
+    "2011": "OC68",
+    "2012": "OC73",
+    "2013": "OC73",
+    "2014": "OC73",
+    "2015": "OC73",
+    "2016": "OC73"
+   },
+   "normalization": "GAAP diluted EPS, fiscal years to May 31",
+   "pe_window_start": null,
+   "excluded": {},
+   "one_off_test": {
+    "2007": {
+     "source": "OC20",
+     "listed_items_m": -159.0,
+     "pretax_income_m": 5986.0
+    },
+    "2008": {
+     "source": "OC26",
+     "listed_items_m": -165.0,
+     "pretax_income_m": 7834.0
+    },
+    "2009": {
+     "source": "OC26",
+     "listed_items_m": -234.0,
+     "pretax_income_m": 7834.0
+    },
+    "2010": {
+     "source": "OC36",
+     "listed_items_m": -776.0,
+     "pretax_income_m": 8243.0
+    },
+    "2011": {
+     "source": "OC41",
+     "listed_items_m": -695.0,
+     "pretax_income_m": 11411.0
+    },
+    "2012": {
+     "source": "OC48",
+     "listed_items_m": -351.0,
+     "pretax_income_m": 12962.0
+    },
+    "2013": {
+     "source": "OC54",
+     "listed_items_m": 252.0,
+     "pretax_income_m": 13898.0
+    },
+    "2014": {
+     "source": "OC61",
+     "listed_items_m": -224.0,
+     "pretax_income_m": 13704.0
+    },
+    "2015": {
+     "source": "OC68",
+     "listed_items_m": -418.0,
+     "pretax_income_m": 12834.0
+    },
+    "2016": {
+     "source": "OC73",
+     "listed_items_m": -500.0,
+     "pretax_income_m": 11442.0
+    }
+   },
+   "prev_fy_sales_growth": -3.1,
+   "prev_fy_pretax_margin": 30.89,
+   "prev_fy_pretax_margin_note": "income before provision for income taxes, $11,442M on $37,047M of revenue",
+   "tax_rate": 0.2221,
+   "tax_note": "$2,541M on the same income (OC73)",
+   "groups": [
+    [
+     "New licenses",
+     7276.0,
+     -14.8
+    ],
+    [
+     "Cloud SaaS and PaaS",
+     2207.0,
+     48.6
+    ],
+    [
+     "Cloud IaaS",
+     646.0,
+     6.2
+    ],
+    [
+     "Updates and support",
+     18861.0,
+     0.1
+    ],
+    [
+     "Hardware",
+     4668.0,
+     -10.3
+    ],
+    [
+     "Services",
+     3389.0,
+     -4.4
+    ]
+   ],
+   "groups_basis": "FY16 revenue by line, $M (OC73)",
+   "consulting_m": 3389.0,
+   "consulting_share_pct": 9.1,
+   "consulting_label": "services, consulting among them, were",
+   "why": "CYCLICAL, on the FY2016 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'Oracle Corporation provides products and services that address all aspects of corporate information technology (IT) environments—application, platform and infrastructure'; on competing ways to deliver software: 'These vendors include on-premise software companies and companies that offer cloud-based SaaS, PaaS, IaaS and DaaS offerings and business process outsourcing (BPO) as competitive alternatives to buying software and hardware'",
+   "trigger_tail": "Economic conditions\n  'can adversely affect' its 'revenue growth and profitability', by the company's own account.",
+   "cloud": {
+    "doc": "FY2016 10-K",
+    "risk_quote": "These vendors include on-premise software companies and companies that offer cloud-based SaaS, PaaS, IaaS and DaaS offerings and business process outsourcing (BPO) as competitive alternatives to buying software and hardware.",
+    "price_quote": "the increasing prevalence of cloud and SaaS delivery models offered by us and our competitors may unfavorably impact the pricing of our on-premise enterprise software offerings and our cloud offerings, and has a dampening impact on overall demand for our on-premise software product and service offerings, which has reduced and could continue to reduce our revenues and profitability, at least in the near term",
+    "own_quote": "Our Oracle Cloud offerings provide a comprehensive and fully integrated stack of application, platform, compute and storage services in all three primary layers of the cloud: Software as a Service (SaaS), Platform as a Service (PaaS) and Infrastructure as a Service (IaaS)."
+   },
+   "theme_reads": {
+    "ECOMMERCE": "is out of scope: the FY2016 10-K names retail only as an industry its products serve, and ecommerce only for one of its own applications ('to help sales teams, channels and ecommerce sites sell faster, more easily and more accurately')",
+    "STREAMING": "is out of scope: the FY2016 10-K uses the word only of data ('unstructured, streaming and structured data')",
+    "ENERGY_TRANSITION": "is out of scope: the FY2016 10-K names 'the effects of climate change (such as sea level rise, drought, flooding, wildfires and increased storm sensitivity)' only as a risk to its operations, and Oracle holds no oil, gas or coal reserves"
+   }
+  },
+  {
+   "published": "2017-06-28",
+   "doc": "FY2017 Form 10-K",
+   "sources": [
+    "OC81",
+    "OC73",
+    "OC68",
+    "OC61",
+    "OC54",
+    "OC48"
+   ],
+   "fy_label": "FY17",
+   "company": "Oracle Corporation",
+   "exchange": "NYSE",
+   "symbol": "ORCL",
+   "listing_quote": "Our common stock is traded on the New York Stock Exchange under the symbol “ORCL",
+   "business_line": "software and cloud services (database, middleware, applications), hardware and related services",
+   "eps_normalized": {
+    "2008": 1.06,
+    "2009": 1.09,
+    "2010": 1.21,
+    "2011": 1.67,
+    "2012": 1.96,
+    "2013": 2.26,
+    "2014": 2.38,
+    "2015": 2.21,
+    "2016": 2.07,
+    "2017": 2.21
+   },
+   "revenue_usd_b": {
+    "2008": 22.43,
+    "2009": 23.252,
+    "2010": 26.82,
+    "2011": 35.622,
+    "2012": 37.121,
+    "2013": 37.18,
+    "2014": 38.275,
+    "2015": 38.226,
+    "2016": 37.047,
+    "2017": 37.728
+   },
+   "diluted_shares_m": {
+    "2008": 5229.0,
+    "2009": 5130.0,
+    "2010": 5073.0,
+    "2011": 5128.0,
+    "2012": 5095.0,
+    "2013": 4844.0,
+    "2014": 4604.0,
+    "2015": 4503.0,
+    "2016": 4305.0,
+    "2017": 4217.0
+   },
+   "year_sources": {
+    "2008": "OC48",
+    "2009": "OC54",
+    "2010": "OC61",
+    "2011": "OC68",
+    "2012": "OC73",
+    "2013": "OC81",
+    "2014": "OC81",
+    "2015": "OC81",
+    "2016": "OC81",
+    "2017": "OC81"
+   },
+   "normalization": "GAAP diluted EPS, fiscal years to May 31",
+   "pe_window_start": null,
+   "excluded": {},
+   "one_off_test": {
+    "2008": {
+     "source": "OC26",
+     "listed_items_m": -165.0,
+     "pretax_income_m": 7834.0
+    },
+    "2009": {
+     "source": "OC26",
+     "listed_items_m": -234.0,
+     "pretax_income_m": 7834.0
+    },
+    "2010": {
+     "source": "OC36",
+     "listed_items_m": -776.0,
+     "pretax_income_m": 8243.0
+    },
+    "2011": {
+     "source": "OC41",
+     "listed_items_m": -695.0,
+     "pretax_income_m": 11411.0
+    },
+    "2012": {
+     "source": "OC48",
+     "listed_items_m": -351.0,
+     "pretax_income_m": 12962.0
+    },
+    "2013": {
+     "source": "OC54",
+     "listed_items_m": 252.0,
+     "pretax_income_m": 13898.0
+    },
+    "2014": {
+     "source": "OC61",
+     "listed_items_m": -224.0,
+     "pretax_income_m": 13704.0
+    },
+    "2015": {
+     "source": "OC68",
+     "listed_items_m": -418.0,
+     "pretax_income_m": 12834.0
+    },
+    "2016": {
+     "source": "OC73",
+     "listed_items_m": -500.0,
+     "pretax_income_m": 11442.0
+    },
+    "2017": {
+     "source": "OC81",
+     "listed_items_m": -566.0,
+     "pretax_income_m": 11517.0
+    }
+   },
+   "prev_fy_sales_growth": 1.8,
+   "prev_fy_pretax_margin": 30.53,
+   "prev_fy_pretax_margin_note": "income before provision for income taxes, $11,517M on $37,728M of revenue",
+   "tax_rate": 0.1895,
+   "tax_note": "$2,182M on the same income (OC81)",
+   "groups": [
+    [
+     "New licenses",
+     6418.0,
+     -11.8
+    ],
+    [
+     "Cloud SaaS",
+     3211.0,
+     60.5
+    ],
+    [
+     "Cloud PaaS and IaaS",
+     1360.0,
+     59.6
+    ],
+    [
+     "Updates and support",
+     19229.0,
+     2.0
+    ],
+    [
+     "Hardware",
+     4152.0,
+     -11.1
+    ],
+    [
+     "Services",
+     3358.0,
+     -0.9
+    ]
+   ],
+   "groups_basis": "FY17 revenue by line, $M (OC81)",
+   "consulting_m": 3358.0,
+   "consulting_share_pct": 8.9,
+   "consulting_label": "services, consulting among them, were",
+   "why": "CYCLICAL, on the FY2017 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'Oracle Corporation provides products and services that address all aspects of corporate information technology (IT) environments—applications, platform and infrastructure'; on competing ways to deliver software: 'These vendors include on-premise software companies and companies that offer cloud-based SaaS, PaaS, IaaS and DaaS offerings and business process outsourcing (BPO) as competitive alternatives to buying software and hardware'",
+   "trigger_tail": "Economic conditions\n  'can adversely affect' its 'revenue growth and profitability', by the company's own account.",
+   "cloud": {
+    "doc": "FY2017 10-K",
+    "risk_quote": "These vendors include on-premise software companies and companies that offer cloud-based SaaS, PaaS, IaaS and DaaS offerings and business process outsourcing (BPO) as competitive alternatives to buying software and hardware.",
+    "price_quote": "the increasing prevalence of cloud and SaaS delivery models offered by us and our competitors may unfavorably impact the pricing of our on-premise enterprise software offerings and our cloud offerings, and has a dampening impact on overall demand for our on-premise software product and service offerings, which has reduced and could continue to reduce our revenues and profitability, at least in the near term",
+    "own_quote": "Our Oracle Cloud offerings provide a comprehensive and fully integrated stack of application, platform, compute, storage and networking services in all three primary layers of the cloud: Software as a Service (SaaS), Platform as a Service (PaaS) and Infrastructure as a Service (IaaS)."
+   },
+   "theme_reads": {
+    "ECOMMERCE": "is out of scope: the FY2017 10-K names retail only as an industry its products serve, and ecommerce only for one of its own applications ('to help sales teams, channels and ecommerce sites sell faster, more easily and more accurately')",
+    "STREAMING": "is out of scope: the FY2017 10-K uses the word only of data ('unstructured, streaming and structured data')",
+    "ENERGY_TRANSITION": "is out of scope: the FY2017 10-K names 'the effects of climate change (such as sea level rise, drought, flooding, wildfires and increased storm sensitivity)' only as a risk to its operations, and Oracle holds no oil, gas or coal reserves"
+   }
   }
  ],
  "prints": [
@@ -3302,6 +4182,1295 @@
    "outlook": "We’re very pleased with our results as new software license and cloud software subscription revenue grew 1% in constant currency over the 18% growth reported last year",
    "next_print": "Q3 FY14 results (the next quarterly release)",
    "lic_line": "New software licenses and cloud software subscriptions"
+  },
+  {
+   "quarter": "Q3 FY14",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-03-19",
+   "source": "OC58",
+   "release": "2014-03-18",
+   "release_time": "8-K accepted 2014-03-18 16:48 ET, after the close: counted from the next trading day, so public before the open of 2014-03-19",
+   "raw": {
+    "lic_m": 2415.0,
+    "lic_prior_m": 2332.0,
+    "sup_m": 4564.0,
+    "sup_prior_m": 4340.0,
+    "rev_m": 9307.0,
+    "rev_prior_m": 8958.0,
+    "op_m": 3567.0,
+    "op_prior_m": 3334.0,
+    "def_m": 6473.0,
+    "def_prior_m": 6278.0
+   },
+   "sales_b": 9.307,
+   "sales_pct": 3.9,
+   "sales_cc_pct": 6.0,
+   "lic_pct": 3.6,
+   "lic_cc_pct": 6.0,
+   "sup_pct": 5.2,
+   "sup_cc_pct": 7.0,
+   "svc_pct": -3.8,
+   "def_pct": 3.1,
+   "op_margin": 38.33,
+   "op_margin_bp": 110.8,
+   "eps_q": 0.56,
+   "eps_q_prior": 0.52,
+   "eps_non_gaap": 0.68,
+   "eps_non_gaap_prior": 0.65,
+   "hw_m": 1323.0,
+   "hw_prior_m": 1241.0,
+   "items_note": "operating expenses include $560M of amortization of intangible assets, a net benefit of $5M on the acquisition related line and $38M of restructuring",
+   "diluted_shares_m": 4575.0,
+   "net_debt_m": -13032.0,
+   "net_debt_date": "February 28, 2014",
+   "buyback_note": "$7,841M of common stock repurchased in the first nine months of FY14",
+   "outlook": "In constant currency, our Cloud Software Subscriptions revenues grew 25% and our Engineered Systems revenue grew more than 30% in the quarter",
+   "next_print": "Q4 FY14 results (the next quarterly release)",
+   "lic_line": "New software licenses and cloud software subscriptions"
+  },
+  {
+   "quarter": "Q4 FY14",
+   "fy": 2014,
+   "q": 4,
+   "published": "2014-06-20",
+   "source": "OC59",
+   "release": "2014-06-19",
+   "release_time": "8-K accepted 2014-06-19 16:07 ET, after the close: counted from the next trading day, so public before the open of 2014-06-20",
+   "raw": {
+    "lic_m": 4091.0,
+    "lic_prior_m": 4026.0,
+    "sup_m": 4695.0,
+    "sup_prior_m": 4402.0,
+    "rev_m": 11320.0,
+    "rev_prior_m": 10947.0,
+    "op_m": 4909.0,
+    "op_prior_m": 5000.0,
+    "def_m": 7269.0,
+    "def_prior_m": 7118.0
+   },
+   "sales_b": 11.32,
+   "sales_pct": 3.4,
+   "sales_cc_pct": 3.0,
+   "lic_pct": 1.6,
+   "lic_cc_pct": -1.0,
+   "sup_pct": 6.7,
+   "sup_cc_pct": 6.0,
+   "svc_pct": -3.6,
+   "def_pct": 2.1,
+   "op_margin": 43.37,
+   "op_margin_bp": -230.9,
+   "eps_q": 0.8,
+   "eps_q_prior": 0.8,
+   "eps_non_gaap": 0.92,
+   "eps_non_gaap_prior": 0.87,
+   "hw_m": 1466.0,
+   "hw_prior_m": 1431.0,
+   "items_note": "operating expenses include $568M of amortization of intangible assets, $20M acquisition related (a year earlier, the release says, the line 'included a net benefit of $269 million due to an acquisition related item') and $37M of restructuring",
+   "diluted_shares_m": 4569.0,
+   "net_debt_m": -14644.0,
+   "net_debt_date": "May 31, 2014",
+   "buyback_note": "$9,813M of common stock repurchased in FY14",
+   "outlook": "Our cloud subscription business is now approaching a run rate of $2 billion a year",
+   "next_print": "Q1 FY15 results (the next quarterly release)",
+   "lic_parts": [
+    [
+     "new licenses",
+     3769.0,
+     3769.0,
+     -1.0
+    ],
+    [
+     "cloud software and platform services (SaaS and PaaS)",
+     322.0,
+     257.0,
+     25.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud infrastructure services",
+     128.0,
+     113.0,
+     13.0
+    ]
+   ],
+   "lic_scope": "cloud software",
+   "ia_m": 128.0,
+   "fy_actual": {
+    "fy": 2014,
+    "fy_label": "FY14",
+    "eps_normalized": 2.38,
+    "revenue_usd_b": 38.275,
+    "diluted_shares_m": 4604.0,
+    "sales_growth": 2.9,
+    "pretax_margin": 35.8,
+    "pretax_margin_note": "income before provision for income taxes, $13,704M on $38,275M of revenue",
+    "tax_rate": 0.2006,
+    "tax_note": "$2,749M on the same income",
+    "groups": [
+     [
+      "New licenses",
+      9416.0,
+      0.1
+     ],
+     [
+      "Cloud SaaS and PaaS",
+      1121.0,
+      23.2
+     ],
+     [
+      "Cloud IaaS",
+      456.0,
+      -0.2
+     ],
+     [
+      "Updates and support",
+      18206.0,
+      6.2
+     ],
+     [
+      "Hardware systems",
+      5372.0,
+      0.5
+     ],
+     [
+      "Services",
+      3704.0,
+      -5.4
+     ]
+    ],
+    "groups_basis": "FY14 revenue by line, $M (OC59)"
+   }
+  },
+  {
+   "quarter": "Q1 FY15",
+   "fy": 2015,
+   "q": 1,
+   "published": "2014-09-19",
+   "source": "OC63",
+   "release": "2014-09-18",
+   "release_time": "8-K accepted 2014-09-18 16:34 ET, after the close: counted from the next trading day, so public before the open of 2014-09-19",
+   "raw": {
+    "lic_m": 1707.0,
+    "lic_prior_m": 1653.0,
+    "sup_m": 4731.0,
+    "sup_prior_m": 4431.0,
+    "rev_m": 8596.0,
+    "rev_prior_m": 8372.0,
+    "op_m": 2963.0,
+    "op_prior_m": 2873.0,
+    "def_m": 8939.0,
+    "def_prior_m": 8524.0
+   },
+   "sales_b": 8.596,
+   "sales_pct": 2.7,
+   "sales_cc_pct": 2.0,
+   "lic_pct": 3.3,
+   "lic_cc_pct": -2.0,
+   "sup_pct": 6.8,
+   "sup_cc_pct": 6.0,
+   "svc_pct": -6.9,
+   "def_pct": 4.9,
+   "op_margin": 34.47,
+   "op_margin_bp": 15.3,
+   "eps_q": 0.48,
+   "eps_q_prior": 0.47,
+   "eps_non_gaap": 0.62,
+   "eps_non_gaap_prior": 0.59,
+   "hw_m": 1165.0,
+   "hw_prior_m": 1261.0,
+   "items_note": "operating expenses include $547M of amortization of intangible assets, $25M acquisition related and $69M of restructuring",
+   "diluted_shares_m": 4548.0,
+   "net_debt_m": -19049.0,
+   "net_debt_date": "August 31, 2014",
+   "buyback_note": "$2,000M of common stock repurchased in the first quarter of FY15",
+   "outlook": "We are increasing our cloud services growth rate while simultaneously delivering record levels of cash flow",
+   "next_print": "Q2 FY15 results (the next quarterly release)",
+   "lic_parts": [
+    [
+     "new licenses",
+     1370.0,
+     1399.0,
+     -2.0
+    ],
+    [
+     "cloud software and platform services (SaaS and PaaS)",
+     337.0,
+     254.0,
+     32.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud infrastructure services",
+     138.0,
+     109.0,
+     25.0
+    ]
+   ],
+   "lic_scope": "cloud software",
+   "ia_m": 138.0
+  },
+  {
+   "quarter": "Q2 FY15",
+   "fy": 2015,
+   "q": 2,
+   "published": "2014-12-18",
+   "source": "OC65",
+   "release": "2014-12-17",
+   "release_time": "8-K accepted 2014-12-17 16:04 ET, after the close: counted from the next trading day, so public before the open of 2014-12-18",
+   "raw": {
+    "lic_m": 2406.0,
+    "lic_prior_m": 2380.0,
+    "sup_m": 4768.0,
+    "sup_prior_m": 4516.0,
+    "rev_m": 9598.0,
+    "rev_prior_m": 9275.0,
+    "op_m": 3542.0,
+    "op_prior_m": 3410.0,
+    "def_m": 6816.0,
+    "def_prior_m": 6667.0
+   },
+   "sales_b": 9.598,
+   "sales_pct": 3.5,
+   "sales_cc_pct": 7.0,
+   "lic_pct": 1.1,
+   "lic_cc_pct": 0.0,
+   "sup_pct": 5.6,
+   "sup_cc_pct": 9.0,
+   "svc_pct": -2.5,
+   "def_pct": 2.2,
+   "op_margin": 36.9,
+   "op_margin_bp": 13.8,
+   "eps_q": 0.56,
+   "eps_q_prior": 0.56,
+   "eps_non_gaap": 0.69,
+   "eps_non_gaap_prior": 0.69,
+   "hw_m": 1334.0,
+   "hw_prior_m": 1323.0,
+   "items_note": "operating expenses include $568M of amortization of intangible assets, a net benefit of $20M on the acquisition related line and $51M of restructuring",
+   "diluted_shares_m": 4505.0,
+   "net_debt_m": -12277.0,
+   "net_debt_date": "November 30, 2014",
+   "buyback_note": "$4,087M of common stock repurchased in the first six months of FY15",
+   "outlook": "We continue to deliver industry-leading operating margins and cash flow even after adding the thousands of specialized sales people and engineers necessary to accelerate the growth of our new cloud businesses",
+   "next_print": "Q3 FY15 results (the next quarterly release)",
+   "lic_parts": [
+    [
+     "new licenses",
+     2045.0,
+     2121.0,
+     0.0
+    ],
+    [
+     "cloud software and platform services (SaaS and PaaS)",
+     361.0,
+     259.0,
+     41.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud infrastructure services",
+     155.0,
+     97.0,
+     62.0
+    ]
+   ],
+   "lic_scope": "cloud software",
+   "ia_m": 155.0
+  },
+  {
+   "quarter": "Q3 FY15",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-03-18",
+   "source": "OC66",
+   "release": "2015-03-17",
+   "release_time": "8-K accepted 2015-03-17 16:25 ET, after the close: counted from the next trading day, so public before the open of 2015-03-18",
+   "raw": {
+    "lic_m": 2354.0,
+    "lic_prior_m": 2415.0,
+    "sup_m": 4661.0,
+    "sup_prior_m": 4564.0,
+    "rev_m": 9327.0,
+    "rev_prior_m": 9307.0,
+    "op_m": 3383.0,
+    "op_prior_m": 3567.0,
+    "def_m": 6443.0,
+    "def_prior_m": 6473.0
+   },
+   "sales_b": 9.327,
+   "sales_pct": 0.2,
+   "sales_cc_pct": 6.0,
+   "lic_pct": -2.5,
+   "lic_cc_pct": 0.0,
+   "sup_pct": 2.1,
+   "sup_cc_pct": 8.0,
+   "svc_pct": -2.9,
+   "def_pct": -0.5,
+   "op_margin": 36.27,
+   "op_margin_bp": -205.5,
+   "eps_q": 0.56,
+   "eps_q_prior": 0.56,
+   "eps_non_gaap": 0.68,
+   "eps_non_gaap_prior": 0.68,
+   "hw_m": 1299.0,
+   "hw_prior_m": 1323.0,
+   "items_note": "operating expenses include $527M of amortization of intangible assets, $8M acquisition related and $48M of restructuring",
+   "diluted_shares_m": 4494.0,
+   "net_debt_m": -11520.0,
+   "net_debt_date": "February 28, 2015",
+   "buyback_note": "$6,079M of common stock repurchased in the first nine months of FY15",
+   "outlook": "We beat the midpoint of my constant currency guidance on every single financial metric this past quarter",
+   "next_print": "Q4 FY15 results (the next quarterly release)",
+   "lic_parts": [
+    [
+     "new licenses",
+     1982.0,
+     2128.0,
+     0.0
+    ],
+    [
+     "cloud software and platform services (SaaS and PaaS)",
+     372.0,
+     287.0,
+     34.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud infrastructure services",
+     155.0,
+     121.0,
+     32.0
+    ]
+   ],
+   "lic_scope": "cloud software",
+   "ia_m": 155.0
+  },
+  {
+   "quarter": "Q4 FY15",
+   "fy": 2015,
+   "q": 4,
+   "published": "2015-06-18",
+   "source": "OC67",
+   "release": "2015-06-17",
+   "release_time": "8-K accepted 2015-06-17 16:08 ET, after the close: counted from the next trading day, so public before the open of 2015-06-18",
+   "raw": {
+    "lic_m": 3554.0,
+    "lic_prior_m": 4091.0,
+    "sup_m": 4686.0,
+    "sup_prior_m": 4695.0,
+    "rev_m": 10706.0,
+    "rev_prior_m": 11320.0,
+    "op_m": 3982.0,
+    "op_prior_m": 4909.0,
+    "def_m": 7245.0,
+    "def_prior_m": 7269.0
+   },
+   "sales_b": 10.706,
+   "sales_pct": -5.4,
+   "sales_cc_pct": 3.0,
+   "lic_pct": -13.1,
+   "lic_cc_pct": -10.0,
+   "sup_pct": -0.2,
+   "sup_cc_pct": 8.0,
+   "svc_pct": -4.4,
+   "def_pct": -0.3,
+   "op_margin": 37.19,
+   "op_margin_bp": -617.2,
+   "eps_q": 0.62,
+   "eps_q_prior": 0.8,
+   "eps_non_gaap": 0.78,
+   "eps_non_gaap_prior": 0.92,
+   "hw_m": 1407.0,
+   "hw_prior_m": 1466.0,
+   "items_note": "operating expenses include $507M of amortization of intangible assets, $200M acquisition related and $39M of restructuring",
+   "diluted_shares_m": 4463.0,
+   "net_debt_m": -12410.0,
+   "net_debt_date": "May 31, 2015",
+   "buyback_note": "$8,087M of common stock repurchased in FY15",
+   "outlook": "We sold an astonishing $426 million of new SaaS and PaaS annually recurring cloud subscription revenue in Q4",
+   "next_print": "Q1 FY16 results (the next quarterly release)",
+   "part_guide": "SaaS and PaaS revenues grew at a 34% constant currency rate in our just completed Q4, but we expect that revenue growth rate to jump to around 60% in constant currency this new fiscal year",
+   "lic_parts": [
+    [
+     "new licenses",
+     3138.0,
+     3769.0,
+     -10.0
+    ],
+    [
+     "cloud software and platform services (SaaS and PaaS)",
+     416.0,
+     322.0,
+     35.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud infrastructure services",
+     160.0,
+     128.0,
+     31.0
+    ]
+   ],
+   "lic_scope": "cloud software",
+   "ia_m": 160.0,
+   "fy_actual": {
+    "fy": 2015,
+    "fy_label": "FY15",
+    "eps_normalized": 2.21,
+    "revenue_usd_b": 38.226,
+    "diluted_shares_m": 4503.0,
+    "sales_growth": -0.1,
+    "pretax_margin": 33.57,
+    "pretax_margin_note": "income before provision for income taxes, $12,834M on $38,226M of revenue",
+    "tax_rate": 0.2257,
+    "tax_note": "$2,896M on the same income",
+    "groups": [
+     [
+      "New licenses",
+      8535.0,
+      -9.4
+     ],
+     [
+      "Cloud SaaS and PaaS",
+      1485.0,
+      32.5
+     ],
+     [
+      "Cloud IaaS",
+      608.0,
+      33.3
+     ],
+     [
+      "Updates and support",
+      18847.0,
+      3.5
+     ],
+     [
+      "Hardware systems",
+      5205.0,
+      -3.1
+     ],
+     [
+      "Services",
+      3546.0,
+      -4.3
+     ]
+    ],
+    "groups_basis": "FY15 revenue by line, $M (OC67)"
+   }
+  },
+  {
+   "quarter": "Q1 FY16",
+   "fy": 2016,
+   "q": 1,
+   "published": "2015-09-17",
+   "source": "OC69",
+   "release": "2015-09-16",
+   "release_time": "8-K accepted 2015-09-16 16:14 ET, after the close: counted from the next trading day, so public before the open of 2015-09-17",
+   "raw": {
+    "lic_m": 1602.0,
+    "lic_prior_m": 1707.0,
+    "sup_m": 4696.0,
+    "sup_prior_m": 4731.0,
+    "rev_m": 8448.0,
+    "rev_prior_m": 8596.0,
+    "op_m": 2654.0,
+    "op_prior_m": 2963.0,
+    "def_m": 9078.0,
+    "def_prior_m": 8939.0
+   },
+   "sales_b": 8.448,
+   "sales_pct": -1.7,
+   "sales_cc_pct": 7.0,
+   "lic_pct": -6.2,
+   "lic_cc_pct": -9.0,
+   "sup_pct": -0.7,
+   "sup_cc_pct": 8.0,
+   "svc_pct": 0.8,
+   "def_pct": 1.6,
+   "op_margin": 31.42,
+   "op_margin_bp": -305.4,
+   "eps_q": 0.4,
+   "eps_q_prior": 0.48,
+   "eps_non_gaap": 0.53,
+   "eps_non_gaap_prior": 0.62,
+   "hw_m": 1128.0,
+   "hw_prior_m": 1165.0,
+   "items_note": "operating expenses include $452M of amortization of intangible assets, $31M acquisition related and $83M of restructuring",
+   "diluted_shares_m": 4412.0,
+   "net_debt_m": -13880.0,
+   "net_debt_date": "August 31, 2015",
+   "buyback_note": "$2,846M of common stock repurchased in the first quarter of FY16",
+   "outlook": "Our traditional on-premise software business plus our new cloud business grew at a combined rate of 6% in constant currency",
+   "next_print": "Q2 FY16 results (the next quarterly release)",
+   "lic_parts": [
+    [
+     "new licenses",
+     1151.0,
+     1370.0,
+     -9.0
+    ],
+    [
+     "cloud software and platform services (SaaS and PaaS)",
+     451.0,
+     337.0,
+     38.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud infrastructure services",
+     160.0,
+     138.0,
+     23.0
+    ]
+   ],
+   "lic_scope": "cloud software",
+   "ia_m": 160.0,
+   "hw_name": "hardware"
+  },
+  {
+   "quarter": "Q2 FY16",
+   "fy": 2016,
+   "q": 2,
+   "published": "2015-12-17",
+   "source": "OC70",
+   "release": "2015-12-16",
+   "release_time": "8-K accepted 2015-12-16 16:37 ET, after the close: counted from the next trading day, so public before the open of 2015-12-17",
+   "raw": {
+    "lic_m": 2161.0,
+    "lic_prior_m": 2406.0,
+    "sup_m": 4683.0,
+    "sup_prior_m": 4768.0,
+    "rev_m": 8993.0,
+    "rev_prior_m": 9598.0,
+    "op_m": 2955.0,
+    "op_prior_m": 3542.0,
+    "def_m": 6998.0,
+    "def_prior_m": 6816.0
+   },
+   "sales_b": 8.993,
+   "sales_pct": -6.3,
+   "sales_cc_pct": 0.0,
+   "lic_pct": -10.2,
+   "lic_cc_pct": -12.0,
+   "sup_pct": -1.8,
+   "sup_cc_pct": 5.0,
+   "svc_pct": -7.9,
+   "def_pct": 2.7,
+   "op_margin": 32.86,
+   "op_margin_bp": -404.5,
+   "eps_q": 0.51,
+   "eps_q_prior": 0.56,
+   "eps_non_gaap": 0.63,
+   "eps_non_gaap_prior": 0.69,
+   "hw_m": 1123.0,
+   "hw_prior_m": 1334.0,
+   "items_note": "operating expenses include $423M of amortization of intangible assets, a net benefit of $7M on the acquisition related line and $95M of restructuring",
+   "diluted_shares_m": 4316.0,
+   "net_debt_m": -10395.0,
+   "net_debt_date": "November 30, 2015",
+   "buyback_note": "$6,258M of common stock repurchased in the first six months of FY16",
+   "outlook": "We’re very pleased with our non-GAAP EPS of $0.63, beating the mid-point of guidance by 4 cents despite a stronger than expected currency headwind",
+   "next_print": "Q3 FY16 results (the next quarterly release)",
+   "part_guide": "We grew our SaaS and PaaS revenue 38% in constant dollars this past quarter, and we expect that revenue growth rate to accelerate to nearly 50% in Q3 and close to 60% in Q4",
+   "lic_parts": [
+    [
+     "new licenses",
+     1677.0,
+     2045.0,
+     -12.0
+    ],
+    [
+     "cloud software and platform services (SaaS and PaaS)",
+     484.0,
+     361.0,
+     39.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud infrastructure services",
+     165.0,
+     155.0,
+     11.0
+    ]
+   ],
+   "lic_scope": "cloud software",
+   "ia_m": 165.0,
+   "hw_name": "hardware"
+  },
+  {
+   "quarter": "Q3 FY16",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-03-16",
+   "source": "OC71",
+   "release": "2016-03-15",
+   "release_time": "8-K accepted 2016-03-15 16:07 ET, after the close: counted from the next trading day, so public before the open of 2016-03-16",
+   "raw": {
+    "lic_m": 2263.0,
+    "lic_prior_m": 2354.0,
+    "sup_m": 4669.0,
+    "sup_prior_m": 4661.0,
+    "rev_m": 9012.0,
+    "rev_prior_m": 9327.0,
+    "op_m": 3027.0,
+    "op_prior_m": 3383.0,
+    "def_m": 6912.0,
+    "def_prior_m": 6443.0
+   },
+   "sales_b": 9.012,
+   "sales_pct": -3.4,
+   "sales_cc_pct": 1.0,
+   "lic_pct": -3.9,
+   "lic_cc_pct": -11.0,
+   "sup_pct": 0.2,
+   "sup_cc_pct": 5.0,
+   "svc_pct": -7.6,
+   "def_pct": 7.3,
+   "op_margin": 33.59,
+   "op_margin_bp": -268.2,
+   "eps_q": 0.5,
+   "eps_q_prior": 0.56,
+   "eps_non_gaap": 0.64,
+   "eps_non_gaap_prior": 0.68,
+   "hw_m": 1135.0,
+   "hw_prior_m": 1299.0,
+   "items_note": "operating expenses include $408M of amortization of intangible assets, $11M acquisition related and $115M of restructuring",
+   "diluted_shares_m": 4256.0,
+   "net_debt_m": -10661.0,
+   "net_debt_date": "February 29, 2016",
+   "buyback_note": "$8,467M of common stock repurchased in the first nine months of FY16",
+   "outlook": "Our Cloud SaaS and PaaS revenue growth rate accelerated to 61% in constant currency in Q3",
+   "next_print": "Q4 FY16 results (the next quarterly release)",
+   "lic_parts": [
+    [
+     "new licenses",
+     1680.0,
+     1982.0,
+     -11.0
+    ],
+    [
+     "cloud software and platform services (SaaS and PaaS)",
+     583.0,
+     372.0,
+     61.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud infrastructure services",
+     152.0,
+     155.0,
+     2.0
+    ]
+   ],
+   "lic_scope": "cloud software",
+   "ia_m": 152.0,
+   "hw_name": "hardware"
+  },
+  {
+   "quarter": "Q4 FY16",
+   "fy": 2016,
+   "q": 4,
+   "published": "2016-06-17",
+   "source": "OC72",
+   "release": "2016-06-16",
+   "release_time": "8-K accepted 2016-06-16 16:07 ET, after the close: counted from the next trading day, so public before the open of 2016-06-17",
+   "raw": {
+    "lic_m": 3456.0,
+    "lic_prior_m": 3554.0,
+    "sup_m": 4814.0,
+    "sup_prior_m": 4686.0,
+    "rev_m": 10594.0,
+    "rev_prior_m": 10706.0,
+    "op_m": 3968.0,
+    "op_prior_m": 3982.0,
+    "def_m": 7655.0,
+    "def_prior_m": 7245.0
+   },
+   "sales_b": 10.594,
+   "sales_pct": -1.0,
+   "sales_cc_pct": 0.0,
+   "lic_pct": -2.8,
+   "lic_cc_pct": -10.0,
+   "sup_pct": 2.7,
+   "sup_cc_pct": 4.0,
+   "svc_pct": -3.0,
+   "def_pct": 5.7,
+   "op_margin": 37.46,
+   "op_margin_bp": 26.1,
+   "eps_q": 0.66,
+   "eps_q_prior": 0.62,
+   "eps_non_gaap": 0.81,
+   "eps_non_gaap_prior": 0.78,
+   "hw_m": 1283.0,
+   "hw_prior_m": 1407.0,
+   "items_note": "operating expenses include $355M of amortization of intangible assets, $7M acquisition related and $165M of restructuring",
+   "diluted_shares_m": 4238.0,
+   "net_debt_m": -12270.0,
+   "net_debt_date": "May 31, 2016",
+   "buyback_note": "$10,440M of common stock repurchased in FY16",
+   "outlook": "Fourth quarter SaaS and PaaS revenue growth accelerated to 68% in constant currency, significantly higher than my guidance",
+   "next_print": "Q1 FY17 results (the next quarterly release)",
+   "part_guide": "Bookings in Q4 were also very strong enabling us to raise our guidance for Q1 SaaS and PaaS revenue growth, which we now expect to be between 75% and 80%",
+   "lic_parts": [
+    [
+     "new licenses",
+     2766.0,
+     3138.0,
+     -10.0
+    ],
+    [
+     "cloud software and platform services (SaaS and PaaS)",
+     690.0,
+     416.0,
+     68.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud infrastructure services",
+     169.0,
+     160.0,
+     8.0
+    ]
+   ],
+   "lic_scope": "cloud software",
+   "ia_m": 169.0,
+   "hw_name": "hardware",
+   "fy_actual": {
+    "fy": 2016,
+    "fy_label": "FY16",
+    "eps_normalized": 2.07,
+    "revenue_usd_b": 37.047,
+    "diluted_shares_m": 4305.0,
+    "sales_growth": -3.1,
+    "pretax_margin": 30.89,
+    "pretax_margin_note": "income before provision for income taxes, $11,442M on $37,047M of revenue",
+    "tax_rate": 0.2221,
+    "tax_note": "$2,541M on the same income",
+    "groups": [
+     [
+      "New licenses",
+      7276.0,
+      -14.8
+     ],
+     [
+      "Cloud SaaS and PaaS",
+      2207.0,
+      48.6
+     ],
+     [
+      "Cloud IaaS",
+      646.0,
+      6.2
+     ],
+     [
+      "Updates and support",
+      18861.0,
+      0.1
+     ],
+     [
+      "Hardware",
+      4668.0,
+      -10.3
+     ],
+     [
+      "Services",
+      3389.0,
+      -4.4
+     ]
+    ],
+    "groups_basis": "FY16 revenue by line, $M (OC72)"
+   }
+  },
+  {
+   "quarter": "Q1 FY17",
+   "fy": 2017,
+   "q": 1,
+   "published": "2016-09-16",
+   "source": "OC75",
+   "release": "2016-09-15",
+   "release_time": "8-K accepted 2016-09-15 16:06 ET, after the close: counted from the next trading day, so public before the open of 2016-09-16",
+   "raw": {
+    "lic_m": 1828.0,
+    "lic_prior_m": 1602.0,
+    "sup_m": 4792.0,
+    "sup_prior_m": 4696.0,
+    "rev_m": 8595.0,
+    "rev_prior_m": 8448.0,
+    "op_m": 2641.0,
+    "op_prior_m": 2654.0,
+    "def_m": 9462.0,
+    "def_prior_m": 9078.0
+   },
+   "sales_b": 8.595,
+   "sales_pct": 1.7,
+   "sales_cc_pct": 3.0,
+   "lic_pct": 14.1,
+   "lic_cc_pct": -10.0,
+   "sup_pct": 2.0,
+   "sup_cc_pct": 3.0,
+   "svc_pct": -6.3,
+   "def_pct": 4.2,
+   "op_margin": 30.73,
+   "op_margin_bp": -68.9,
+   "eps_q": 0.43,
+   "eps_q_prior": 0.4,
+   "eps_non_gaap": 0.55,
+   "eps_non_gaap_prior": 0.53,
+   "hw_m": 996.0,
+   "hw_prior_m": 1128.0,
+   "items_note": "operating expenses include $311M of amortization of intangible assets, $14M acquisition related and $99M of restructuring",
+   "diluted_shares_m": 4221.0,
+   "net_debt_m": -14340.0,
+   "net_debt_date": "August 31, 2016",
+   "buyback_note": "$2,002M of common stock repurchased in the first quarter of FY17",
+   "outlook": "Our Cloud business plus our On-Premise Software business grew 7% in constant currency in the first quarter, on a non-GAAP basis",
+   "next_print": "Q2 FY17 results (the next quarterly release)",
+   "lic_parts": [
+    [
+     "new licenses",
+     1030.0,
+     1151.0,
+     -10.0
+    ],
+    [
+     "cloud software and platform services (SaaS and PaaS)",
+     798.0,
+     451.0,
+     79.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud infrastructure services",
+     171.0,
+     160.0,
+     10.0
+    ]
+   ],
+   "lic_scope": "cloud software",
+   "ia_m": 171.0,
+   "hw_name": "hardware"
+  },
+  {
+   "quarter": "Q2 FY17",
+   "fy": 2017,
+   "q": 2,
+   "published": "2016-12-16",
+   "source": "OC77",
+   "release": "2016-12-15",
+   "release_time": "8-K accepted 2016-12-15 16:14 ET, after the close: counted from the next trading day, so public before the open of 2016-12-16",
+   "raw": {
+    "lic_m": 2225.0,
+    "lic_prior_m": 2161.0,
+    "sup_m": 4777.0,
+    "sup_prior_m": 4683.0,
+    "rev_m": 9035.0,
+    "rev_prior_m": 8993.0,
+    "op_m": 3037.0,
+    "op_prior_m": 2955.0,
+    "def_m": 7411.0,
+    "def_prior_m": 6998.0
+   },
+   "sales_b": 9.035,
+   "sales_pct": 0.5,
+   "sales_cc_pct": 1.0,
+   "lic_pct": 3.0,
+   "lic_cc_pct": -19.0,
+   "sup_pct": 2.0,
+   "sup_cc_pct": 3.0,
+   "svc_pct": -2.0,
+   "def_pct": 5.9,
+   "op_margin": 33.61,
+   "op_margin_bp": 75.5,
+   "eps_q": 0.48,
+   "eps_q_prior": 0.51,
+   "eps_non_gaap": 0.61,
+   "eps_non_gaap_prior": 0.63,
+   "hw_m": 1014.0,
+   "hw_prior_m": 1123.0,
+   "items_note": "operating expenses include $302M of amortization of intangible assets, $40M acquisition related and $86M of restructuring",
+   "diluted_shares_m": 4195.0,
+   "net_debt_m": -3879.0,
+   "net_debt_date": "November 30, 2016",
+   "buyback_note": "$2,569M of common stock repurchased in the first six months of FY17",
+   "outlook": "For four consecutive quarters our Cloud SaaS & PaaS revenue growth rate has increased",
+   "next_print": "Q3 FY17 results (the next quarterly release)",
+   "lic_parts": [
+    [
+     "new licenses",
+     1347.0,
+     1677.0,
+     -19.0
+    ],
+    [
+     "cloud software and platform services (SaaS and PaaS)",
+     878.0,
+     484.0,
+     83.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud infrastructure services",
+     175.0,
+     165.0,
+     9.0
+    ]
+   ],
+   "lic_scope": "cloud software",
+   "ia_m": 175.0,
+   "hw_name": "hardware"
+  },
+  {
+   "quarter": "Q3 FY17",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-03-16",
+   "source": "OC79",
+   "release": "2017-03-15",
+   "release_time": "8-K accepted 2017-03-15 16:11 ET, after the close: counted from the next trading day, so public before the open of 2017-03-16",
+   "raw": {
+    "lic_m": 2425.0,
+    "lic_prior_m": 2263.0,
+    "sup_m": 4762.0,
+    "sup_prior_m": 4669.0,
+    "rev_m": 9205.0,
+    "rev_prior_m": 9012.0,
+    "op_m": 2959.0,
+    "op_prior_m": 3027.0,
+    "def_m": 7388.0,
+    "def_prior_m": 6912.0
+   },
+   "sales_b": 9.205,
+   "sales_pct": 2.1,
+   "sales_cc_pct": 3.0,
+   "lic_pct": 7.2,
+   "lic_cc_pct": -15.0,
+   "sup_pct": 2.0,
+   "sup_cc_pct": 3.0,
+   "svc_pct": 2.4,
+   "def_pct": 6.9,
+   "op_margin": 32.15,
+   "op_margin_bp": -144.3,
+   "eps_q": 0.53,
+   "eps_q_prior": 0.5,
+   "eps_non_gaap": 0.69,
+   "eps_non_gaap_prior": 0.64,
+   "hw_m": 1028.0,
+   "hw_prior_m": 1135.0,
+   "items_note": "operating expenses include $397M of amortization of intangible assets, $30M acquisition related and $161M of restructuring",
+   "diluted_shares_m": 4204.0,
+   "net_debt_m": -5385.0,
+   "net_debt_date": "February 28, 2017",
+   "buyback_note": "$3,067M of common stock repurchased in the first nine months of FY17",
+   "outlook": "The hyper-growth we continue to experience in the cloud has rapidly driven both our SaaS and PaaS businesses to scale",
+   "next_print": "Q4 FY17 results (the next quarterly release)",
+   "lic_parts": [
+    [
+     "new licenses",
+     1414.0,
+     1680.0,
+     -15.0
+    ],
+    [
+     "cloud software and platform services (SaaS and PaaS)",
+     1011.0,
+     583.0,
+     74.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud infrastructure services",
+     178.0,
+     152.0,
+     19.0
+    ]
+   ],
+   "lic_scope": "cloud software",
+   "ia_m": 178.0,
+   "hw_name": "hardware"
+  },
+  {
+   "quarter": "Q4 FY17",
+   "fy": 2017,
+   "q": 4,
+   "published": "2017-06-22",
+   "source": "OC80",
+   "release": "2017-06-21",
+   "release_time": "8-K accepted 2017-06-21 16:25 ET, after the close: counted from the next trading day, so public before the open of 2017-06-22",
+   "raw": {
+    "lic_m": 3987.0,
+    "lic_prior_m": 3625.0,
+    "sup_m": 4897.0,
+    "sup_prior_m": 4814.0,
+    "rev_m": 10892.0,
+    "rev_prior_m": 10594.0,
+    "op_m": 4073.0,
+    "op_prior_m": 3968.0,
+    "def_m": 8233.0,
+    "def_prior_m": 7655.0
+   },
+   "sales_b": 10.892,
+   "sales_pct": 2.8,
+   "sales_cc_pct": 4.0,
+   "lic_pct": 10.0,
+   "lic_cc_pct": -4.0,
+   "sup_pct": 1.7,
+   "sup_cc_pct": 3.0,
+   "svc_pct": 2.5,
+   "def_pct": 7.6,
+   "op_margin": 37.39,
+   "op_margin_bp": -6.1,
+   "eps_q": 0.76,
+   "eps_q_prior": 0.66,
+   "eps_non_gaap": 0.89,
+   "eps_non_gaap_prior": 0.81,
+   "hw_m": 1114.0,
+   "hw_prior_m": 1283.0,
+   "items_note": "operating expenses include $441M of amortization of intangible assets, $18M acquisition related and $118M of restructuring",
+   "diluted_shares_m": 4248.0,
+   "net_debt_m": -8169.0,
+   "net_debt_date": "May 31, 2017",
+   "buyback_note": "$3,561M of common stock repurchased in FY17",
+   "outlook": "Our fourth quarter results were very strong as revenue growth and earnings per share both substantially exceeded the high end of guidance",
+   "next_print": "Q1 FY18 results (the next quarterly release)",
+   "lic_parts": [
+    [
+     "new licenses",
+     2626.0,
+     2766.0,
+     -4.0
+    ],
+    [
+     "all cloud services",
+     1361.0,
+     859.0,
+     60.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud software services (SaaS)",
+     964.0,
+     576.0,
+     69.0
+    ],
+    [
+     "cloud platform and infrastructure services",
+     397.0,
+     283.0,
+     42.0
+    ]
+   ],
+   "lic_scope": "cloud services",
+   "hw_name": "hardware",
+   "fy_actual": {
+    "fy": 2017,
+    "fy_label": "FY17",
+    "eps_normalized": 2.21,
+    "revenue_usd_b": 37.728,
+    "diluted_shares_m": 4217.0,
+    "sales_growth": 1.8,
+    "pretax_margin": 30.53,
+    "pretax_margin_note": "income before provision for income taxes, $11,517M on $37,728M of revenue",
+    "tax_rate": 0.1895,
+    "tax_note": "$2,182M on the same income",
+    "groups": [
+     [
+      "New licenses",
+      6418.0,
+      -11.8
+     ],
+     [
+      "Cloud SaaS",
+      3211.0,
+      60.5
+     ],
+     [
+      "Cloud PaaS and IaaS",
+      1360.0,
+      59.6
+     ],
+     [
+      "Updates and support",
+      19229.0,
+      2.0
+     ],
+     [
+      "Hardware",
+      4152.0,
+      -11.1
+     ],
+     [
+      "Services",
+      3358.0,
+      -0.9
+     ]
+    ],
+    "groups_basis": "FY17 revenue by line, $M (OC80)"
+   }
+  },
+  {
+   "quarter": "Q1 FY18",
+   "fy": 2018,
+   "q": 1,
+   "published": "2017-09-15",
+   "source": "OC82",
+   "release": "2017-09-14",
+   "release_time": "8-K accepted 2017-09-14 16:14 ET, after the close: counted from the next trading day, so public before the open of 2017-09-15",
+   "raw": {
+    "lic_m": 2433.0,
+    "lic_prior_m": 1999.0,
+    "sup_m": 4951.0,
+    "sup_prior_m": 4792.0,
+    "rev_m": 9187.0,
+    "rev_prior_m": 8595.0,
+    "op_m": 2821.0,
+    "op_prior_m": 2641.0,
+    "def_m": 10269.0,
+    "def_prior_m": 9462.0
+   },
+   "sales_b": 9.187,
+   "sales_pct": 6.9,
+   "sales_cc_pct": 6.0,
+   "lic_pct": 21.7,
+   "lic_cc_pct": -7.0,
+   "sup_pct": 3.3,
+   "sup_cc_pct": 2.0,
+   "svc_pct": 6.4,
+   "def_pct": 8.5,
+   "op_margin": 30.71,
+   "op_margin_bp": -2.1,
+   "eps_q": 0.52,
+   "eps_q_prior": 0.43,
+   "eps_non_gaap": 0.62,
+   "eps_non_gaap_prior": 0.55,
+   "hw_m": 943.0,
+   "hw_prior_m": 996.0,
+   "items_note": "operating expenses include $411M of amortization of intangible assets, $12M acquisition related and $124M of restructuring",
+   "diluted_shares_m": 4284.0,
+   "net_debt_m": -13606.0,
+   "net_debt_date": "August 31, 2017",
+   "buyback_note": "$502M of common stock repurchased in the first quarter of FY18",
+   "outlook": "The sustained hyper-growth in our multi-billion dollar cloud business continues to drive Oracle’s overall revenue and earnings higher and higher",
+   "next_print": "Q2 FY18 results (the next quarterly release)",
+   "lic_parts": [
+    [
+     "new licenses",
+     966.0,
+     1030.0,
+     -7.0
+    ],
+    [
+     "all cloud services",
+     1467.0,
+     969.0,
+     51.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud software services (SaaS)",
+     1067.0,
+     657.0,
+     62.0
+    ],
+    [
+     "cloud platform and infrastructure services",
+     400.0,
+     312.0,
+     27.0
+    ]
+   ],
+   "lic_scope": "cloud services",
+   "hw_name": "hardware"
+  },
+  {
+   "quarter": "Q2 FY18",
+   "fy": 2018,
+   "q": 2,
+   "published": "2017-12-15",
+   "source": "OC83",
+   "release": "2017-12-14",
+   "release_time": "8-K accepted 2017-12-14 16:15 ET, after the close: counted from the next trading day, so public before the open of 2017-12-15",
+   "raw": {
+    "lic_m": 2872.0,
+    "lic_prior_m": 2400.0,
+    "sup_m": 4953.0,
+    "sup_prior_m": 4777.0,
+    "rev_m": 9621.0,
+    "rev_prior_m": 9035.0,
+    "op_m": 3069.0,
+    "op_prior_m": 3037.0,
+    "def_m": 8076.0,
+    "def_prior_m": 7411.0
+   },
+   "sales_b": 9.621,
+   "sales_pct": 6.5,
+   "sales_cc_pct": 5.0,
+   "lic_pct": 19.7,
+   "lic_cc_pct": -2.0,
+   "sup_pct": 3.7,
+   "sup_cc_pct": 2.0,
+   "svc_pct": 1.4,
+   "def_pct": 9.0,
+   "op_margin": 31.9,
+   "op_margin_bp": -171.5,
+   "eps_q": 0.52,
+   "eps_q_prior": 0.48,
+   "eps_non_gaap": 0.7,
+   "eps_non_gaap_prior": 0.61,
+   "hw_m": 940.0,
+   "hw_prior_m": 1014.0,
+   "items_note": "operating expenses include $400M of amortization of intangible assets, $17M acquisition related and $292M of restructuring",
+   "diluted_shares_m": 4283.0,
+   "net_debt_m": -10911.0,
+   "net_debt_date": "November 30, 2017",
+   "buyback_note": "$2,454M of common stock repurchased in the first six months of FY18",
+   "outlook": "Overall cloud revenue growth of 44% drove our quarterly revenue and earnings higher",
+   "next_print": "Q3 FY18 results (the next quarterly release)",
+   "lic_parts": [
+    [
+     "new licenses",
+     1353.0,
+     1347.0,
+     -2.0
+    ],
+    [
+     "all cloud services",
+     1519.0,
+     1053.0,
+     43.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud software services (SaaS)",
+     1123.0,
+     725.0,
+     53.0
+    ],
+    [
+     "cloud platform and infrastructure services",
+     396.0,
+     328.0,
+     19.0
+    ]
+   ],
+   "lic_scope": "cloud services",
+   "hw_name": "hardware"
   }
  ],
  "guides": [],
@@ -3347,6 +5516,20 @@
    "quarterly": 0.12,
    "quote": "declared a quarterly cash dividend of $0.12 per share of outstanding common stock, reflecting a 100% increase over the current quarterly dividend of $0.06",
    "note": "$0.12 a quarter, raised from $0.06 with the Q4 FY13 results"
+  },
+  {
+   "published": "2015-03-18",
+   "source": "OC66",
+   "quarterly": 0.15,
+   "quote": "declared a quarterly cash dividend of $0.15 per share of outstanding common stock, reflecting a 25% increase over the current quarterly dividend of $0.12",
+   "note": "$0.15 a quarter, raised from $0.12 with the Q3 FY15 results"
+  },
+  {
+   "published": "2017-03-16",
+   "source": "OC79",
+   "quarterly": 0.19,
+   "quote": "declared a quarterly cash dividend of $0.19 per share of outstanding common stock, reflecting a 27% increase over the current quarterly dividend of $0.15",
+   "note": "$0.19 a quarter, raised from $0.15 with the Q3 FY17 results"
   }
  ],
  "notes": [
@@ -3422,6 +5605,50 @@
    "topic": "deal",
    "text": "the purchase of Pillar Data Systems is complete",
    "quote": "On July 18, 2011, we acquired Pillar Data Systems, Inc. (Pillar Data), a provider of enterprise storage systems solutions.",
+   "ends": true
+  },
+  {
+   "published": "2014-06-24",
+   "source": "OC60",
+   "topic": "deal",
+   "text": "the agreed purchase of MICROS Systems",
+   "quote": "Merger Subsidiary has agreed to commence a cash tender offer to acquire all of the shares of the Company’s common stock (the “Offer”) for a purchase price of $68.00 per share, net to the holders thereof, in cash"
+  },
+  {
+   "published": "2014-09-03",
+   "source": "OC62",
+   "topic": "deal",
+   "text": "the tender offer for MICROS Systems has succeeded, the merger is to follow",
+   "quote": "All conditions to the Offer having been satisfied, Purchaser accepted for payment, and expects to promptly pay for, all Shares properly tendered and not validly withdrawn pursuant to the Offer."
+  },
+  {
+   "published": "2014-09-24",
+   "source": "OC64",
+   "topic": "deal",
+   "text": "the purchase of MICROS Systems is complete",
+   "quote": "On September 8, 2014, we effectuated the merger of MICROS with and into a wholly-owned subsidiary of Oracle pursuant to the terms of the Merger Agreement and applicable Maryland law and MICROS became an indirect, wholly-owned subsidiary of Oracle.",
+   "ends": true
+  },
+  {
+   "published": "2016-08-02",
+   "source": "OC74",
+   "topic": "deal",
+   "text": "the agreed purchase of NetSuite, partly owned by an entity that Lawrence J. Ellison controls",
+   "quote": "Merger Subsidiary has agreed to commence a cash tender offer to acquire all of the shares of the Company’s common stock (the “Offer”) for a purchase price of $109.00 per share, net to the holders thereof, in cash"
+  },
+  {
+   "published": "2016-11-07",
+   "source": "OC76",
+   "topic": "deal",
+   "text": "the tender offer for NetSuite has succeeded, the merger is to follow",
+   "quote": "As a result of the satisfaction of the Minimum Condition and each of the other conditions to the Offer, Purchaser has accepted for payment all Shares that were validly tendered and not properly withdrawn pursuant to the Offer."
+  },
+  {
+   "published": "2016-12-20",
+   "source": "OC78",
+   "topic": "deal",
+   "text": "the purchase of NetSuite is complete",
+   "quote": "On November 7, 2016, pursuant to the terms of the tender offer and applicable Delaware law, we accepted and paid for the substantial majority of outstanding NetSuite Shares and effectuated the merger of NetSuite with and into a wholly-owned subsidiary of Oracle and NetSuite became an indirect, wholly-owned subsidiary of Oracle.",
    "ends": true
   }
  ],
