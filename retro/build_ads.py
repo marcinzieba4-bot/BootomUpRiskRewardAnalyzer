@@ -55,7 +55,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words"}
 GUIDE_FIELDS = {"eps", "op_margin", "sales_cn"}      # numeric fields, each a [low, high] range; one figure named as a level is both
 # what stands beside a field: the net income outlook (EUR millions) and the share count behind 'eps', the sales and margin bases of an outlook without the units to be sold
-GUIDE_EXTRAS = {"ni_m", "ni_shares_m", "sales_base_b", "op_margin_base", "op_margin_base_note", "cited_until"}
+GUIDE_EXTRAS = {"ni_m", "ni_shares_m", "sales_base_b", "op_margin_base", "op_margin_base_note"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
 NOTE_KINDS = ("prelim", "buyback", "reebok", "next_year", "ashworth", "bond", "shares", "goodwill", "india", "chelsea", "rockport", "golf", "hockey", "perimeter", "deal")
 NOTES_EXPIRE = "2010-01-01"      # from the Annual Report 2009 on, a note lasts until the next annual report, as a 10-K's wording does (method r2)
@@ -326,7 +326,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
     groups = [tuple(g) for g in h["groups"]]
-    ids = (list(h["sources"]) + [x for p in prints for x in [p["source"], *p.get("also", [])]] + [g["source"] for g in guides if as_of < g.get("cited_until", "9")]
+    ids = (list(h["sources"]) + [x for p in prints for x in [p["source"], *p.get("also", [])]] + [g["source"] for g in guides]
            + ([dividend_src] if dividend_src else []) + [n["source"] for n in notes] + [reads[k]["source"] for k in named])
     sources = [dict(id=i, **{k: facts["sources"][i][k] for k in SOURCE_KEYS}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, ADS.DE (Xetra, euros) and S&P 500, truncated at AS_OF",

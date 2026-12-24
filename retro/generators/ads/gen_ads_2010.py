@@ -267,7 +267,7 @@ quote(OL13, "For immediate release September 19, 2013")
 quote(OL13, "low-single-digit currency-neutral sales increase (previously: low- to mid-single digit increase)")
 sh13 = round(SH13[H113], 3)
 g_(2013, OL13, "ad hoc release of 19 September 2013", "currency-neutral sales up at a low-single-digit rate (before: low- to mid-single-digit), operating margin around 8.5% (before: approaching 9.0%), net income €820M to €850M (before: €890M to €920M)",
-   eps=[round(x / sh13, 2) for x in ni13], ni_m=ni13, ni_shares_m=sh13, op_margin=[8.5, 8.5], cited_until=PUB(N913))      # found after the models from November 2013 on were built: they use nothing of it and do not list it
+   eps=[round(x / sh13, 2) for x in ni13], ni_m=ni13, ni_shares_m=sh13, op_margin=[8.5, 8.5])
 assert F["guides"][-1]["eps"] == eps13n
 g_(2013, N913, "nine-month 2013 release", "currency-neutral sales up at a low-single-digit rate, gross margin 48.5% to 49.0%, operating margin around 8.5%, EPS €3.92 to €4.06", eps=eps13n, op_margin=lv(N913))
 for f, s in ((AR09, "Increase gross margin to a level between 46% and 47%"), (AR09, "at a low- to mid-single-digit rate"), (AR10, "Gross margin level between 47.5% and 48.0%"), (AR10, "sales to increase at a mid- to high-single-digit rate"),

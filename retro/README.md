@@ -104755,7 +104755,7 @@ The hindsight results are in `staging/retrospective/ADS/FINDINGS.md`: hypotheses
 
 ### ADS 2010-2013: 53 of 209 weekly dates built, 156 refused
 
-Seven weeks, 2013-09-20 to 11-01, were reopened on 2026-12-24, after the range was scored, when the ad hoc release that they waited for (AD60) was found on company.adidas.com. The counts below include them; every other model is unchanged.
+Seven weeks, 2013-09-20 to 11-01, were reopened on 2026-12-24, after the range was scored, when the ad hoc release that they waited for (AD60) was found on company.adidas.com. The counts below include them; no other model changes except for one more source in 17 of them.
 
 `gen_ads_2010.py` runs `gen_ads.py`, appends the later facts and asserts that every earlier fact is unchanged; the 35 models of 2008-2009 rebuild byte for byte.
 The method is still r2, and the engine template, signals and thresholds are those of 2008-2009.
@@ -104819,7 +104819,7 @@ Built on the document before instead, the 145 refused dates after March 2010 wou
 
 **The outlook change of 2013-09-19 (AD60)** came out at 19:49, after the close, and counts from 2013-09-20: `https://company.adidas.com/en/investors/statutory-publications/ad-hoc-news/ad-hoc-adidas-ag-amends-full-year-2013-guidance-2013-09-19`.
 It gives net income of €820M to €850M and no EPS, so the KMI rule applies: over the 209.2M diluted shares of the half-year report that is €3.92 to €4.06, the range the company itself printed on 7 November. The operating margin of "around 8.5%" is a level.
-The 17 models from 2013-11-08 to 2014-02-28 were built before the release was found; they use nothing of it, and do not list it among their sources (`cited_until`), so that they stay as published.
+The 17 models from 2013-11-08 to 2014-02-28 now list it among their sources, by the builder's rule for every outlook of the year; no input, class, tier or price of theirs changes.
 
 **Encodings (decided before any outcome was computed).**
 

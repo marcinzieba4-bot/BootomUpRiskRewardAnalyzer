@@ -101,6 +101,14 @@ SOURCES = [
         "supports": "nine-month 2013 results, 2013 outlook"
     },
     {
+        "id": "AD60",
+        "published": "2013-09-20",
+        "filed": "released 2013-09-19 19:49, after the close, so used from the next trading day and public by that day's Xetra close",
+        "title": "adidas ad hoc release on its 2013 outlook (company.adidas.com)",
+        "url": "https://company.adidas.com/en/investors/statutory-publications/ad-hoc-news/ad-hoc-adidas-ag-amends-full-year-2013-guidance-2013-09-19",
+        "supports": "the lower 2013 outlook"
+    },
+    {
         "id": "W0",
         "published": "2014-02-14",
         "title": "Yahoo Finance daily prices, ADS.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
