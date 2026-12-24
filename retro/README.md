@@ -113415,10 +113415,10 @@ Controls and checks (before any outcome):
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP and BUY on 96 dates to 2009-10-30, FAIR and ACCUMULATE on the last 9.** The price is 17.6-32.5x the current-year EPS, the 0th-70th percentile of a window whose
-  median is 27.8-30.2x, and from 13.5% below to 54.7% above the EPP floor (20-22x); below it on 15 dates. Ratio B runs from -0.04 to 1.09.
+  median is 27.8-30.2x, and from 13.5% below to 54.7% above the EPP floor (20-21x); below it on 15 dates. Ratio B runs from -0.04 to 1.09.
 - **Two old years make the CHEAP calls.** FY2002's $0.32 is the base of a +43.5% a year CAGR (BULL; +34.6% with FY2008) and of XBULL's +79.4%, and FY2002-FY2005's
   multiples lift the median near 30x. No year to FY2007 fell, so BEAR is flat and the BEAR price sits near the market price.
-- **One year ends them.** FY2009's fall of 50.0% makes BEAR -50.0% a year from 2009-11-06 and cuts the CAGR to +16.8%: Ratio B goes from 0.12 to 0.94 in a week.
+- **One year ends them.** FY2009's fall of 50.0% makes BEAR -50.0% a year from 2009-11-06 and cuts the CAGR to +16.8%: Ratio B goes from 0.08 to 0.94 in a week.
 - **Robustness:** all eight variants agree on 90 dates; the last 9 dates hold all three classes among their eight.
 - **BASE** runs +15.5% a year in January 2008, +9.5% and +10.9% to July, +17.9% to October, then -2.0%, -10.3%, -9.9%, -20.9% and +4.8%.
 
