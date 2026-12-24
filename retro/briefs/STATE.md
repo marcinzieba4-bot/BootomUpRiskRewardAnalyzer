@@ -24,6 +24,7 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | INTU | 2010-2013 | session_01XUZFMmpQVqWRohAy2KCgps | 12-24 10:31 | running |
 | SAP | 2010-2013 | session_01XUZFMjrL3TnBRG12e1B48E | 12-24 10:36 | running |
 | ORCL | 2010-2013 | session_01XUZFMmT8pgsFY13y4n9sha | 12-24 10:36 | running |
+| LRCX | 2010-2013 | session_01XUZFMmcf4vMtH6ooagGyNL | 12-24 10:37 | running |
 
 ## Decisions given to sessions
 
