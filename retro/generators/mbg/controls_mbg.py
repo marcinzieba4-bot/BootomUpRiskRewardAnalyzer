@@ -32,7 +32,7 @@ a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
-dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
+dates = [d for d in B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"]) if not B.refused(d, facts0)]
 tmp = tempfile.mkdtemp()
 
 
