@@ -104243,10 +104243,10 @@ nor any 2026 analysis (`air_signal_model.py`, `data/business_profiles.json`, `re
 ```bash
 python3 retro/generators/air/fetch_air.py DIR                         # the documents below
 python3 -I retro/generators/air/gen_air.py DIR                        # -> retro/facts/AIR.json (--check compares)
-python3 -I retro/tools/verbatim.py DIR/checklist_air.json             # 216/216
+python3 -I retro/tools/verbatim.py DIR/checklist_air.json             # 144/144
 python3 retro/build_air.py --weekly 2008-01-01 2009-12-31             # 105 dates, 2008-01-04 .. 2009-12-31, none refused
 python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AIR/20*/ --no-index
-PART=0/4 python3 retro/generators/air/controls_air.py                 # 47 controls: 0 change an earlier date (PART=k/n: every nth)
+PART=0/4 python3 retro/generators/air/controls_air.py                 # 46 controls: 0 change an earlier date (PART=k/n: every nth)
 PART=0/4 python3 retro/generators/air/sens_air.py SCRATCH             # the calls below, offline
 python3 retro/tools/leak_scan.py AIR --show 9999; python3 retro/tools/forward_refs.py AIR
 python3 -I retro/tools/docs_corpus.py AIR DIR CORPUS; python3 -I retro/tools/selftext.py AIR --filings CORPUS
@@ -104254,30 +104254,37 @@ ln -sfn AIR.PA.json retro/.cache/AIR.json                             # once: fi
 for c in CUTOFFS; do python3 retro/tools/firewall.py $c AIR; done     # one at a time
 ```
 
-**Sources.** EADS files nothing with the SEC. Two sources were enough, both read with a generic client name:
+**Sources.** Every document is on the register of the Spanish securities regulator, **cnmv.es** (EADS was also listed in Madrid): results releases with their date and minute, and annual accounts under `/AUDITA/`.
+The index is `https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?division=1&nif=N0032826J%20&fechaDesde=01/01/2008&fechaHasta=31/12/2008&page=0` (search form: `BusquedaHR`; the entity is
+listed under its present name); the accounts are listed under `Consultas/IFA/ListadoIFA.aspx?id=0&nif=N0032826J`. robots.txt closes only `*.shtml`, and the legal notice allows other use of the information if it is
+reproduced faithfully and the source is named (read 2026-12-24).
 
-- **cnmv.es**, the register of the Spanish securities regulator. EADS was also listed in Madrid, so the register holds every results release with its date
-  and minute, from 2001 on. The index is `https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?division=1&nif=N0032826J%20&fechaDesde=01/01/2008&fechaHasta=31/12/2008&page=0`
-  (search form: `BusquedaHR`; the entity is listed under its present name). robots.txt closes only `*.shtml`.
-- **the company's own site**, `/sites/default/files/2021-07/`: annual reports, statements, presentations. A bot check answered 49 of about 110 requests on
-  2026-12-24 with a short page in place of the file. **Those files were left alone and not asked for again**; the register replaces them. (Its two
-  index pages gave the same answer to a first request under a browser-like client name, and opened under the repository's plain one.)
+**What left, and why.** The first build of this range took eleven annual documents and presentations from the company's site, www.airbus.com. Its terms of use, read on 2026-12-24, prohibit extracting or
+re-using its content in any form, so that site is closed to this archive. On the same day every figure was read again on the register or left out, and both ranges were rebuilt. The sources, dates and tests below were fixed
+before any class was looked at. **No class of 2008-2009 moved; four of 2010-2013 did.** What changed:
 
-CNMV is `https://www.cnmv.es/webservices/verdocumento/ver?e=`, EADS is the folder above. `fetch_air.py` holds the same list.
+- EPS 2004 and 2005 are as reported (€1.50, €2.11): the register's releases print no figure before exceptionals from 2004 on;
+- the ground for leaving 2006 out is now the full-year 2006 release itself;
+- no average share count for 2007 (in no register document), no 2001 free cash flow before customer financing;
+- registration documents count from their registration in Madrid, weeks or months after the Dutch approval; the register has none for 2007;
+- the monthly prices of 2001-2002 and single prices of 2004 and 2006 to 2009 are no longer checked.
+
+CNMV is `https://www.cnmv.es/webservices/verdocumento/ver?e=`. `fetch_air.py` holds the same list.
 
 | Id | Document | Used from | URL |
 |---|---|---|---|
-| EA1 | EADS Reference Document 2001 | 2002-04-22 | EADS `annual-report-reference-document-2001-en.pdf` |
-| EA2 | EADS full-year 2002 results presentation | 2003-03-10 | EADS `result_pre_fy_2002_en.pdf` |
-| EA3 | EADS Financial Statements and Corporate Governance 2003 | 2004-04-02 | EADS `eads-financial-statements-and-corporate-governance-2003.pdf` |
-| EA4 | EADS full-year 2004 results presentation | 2005-03-09 | EADS `result_pre_fy_2004_en.pdf` |
-| EA5 | EADS full-year 2005 results presentation | 2006-03-08 | EADS `result_pre_fy_2005_en.pdf` |
-| EA6 | EADS full-year 2006 results presentation | 2007-03-09 | EADS `result_pre_fy_2006_en.pdf` |
-| EA7 | EADS Financial Statements and Corporate Governance 2006 (Registration Document, part 1) | 2007-04-26 | EADS `financial-statements-and-corporate-governance-2006.pdf` |
-| EA8 | EADS full-year 2007 results presentation | 2008-03-11 | EADS `result_pre_fy_2007_en.pdf` |
-| EA9 | EADS Financial Statements and Corporate Governance 2007 (Registration Document, part 1) | 2008-04-25 | EADS `financial-statements-and-corporate-governance-2007.pdf` |
-| EA10 | EADS unaudited condensed consolidated financial information, year 2008 | 2009-03-10 | EADS `Full_year_earnings_2008_en_0.pdf` |
-| EA11 | EADS Registration Document 2008 | 2009-04-23 | EADS `annual-report08-registration-document-business-governance-en-08-1.pdf` |
+| RA1 | EADS presentation of the full-year 2000 results | 2001-03-19 | CNMV `iAE%2f1ToZMgDWg6rofeyjph%2f4NXo3a%2fZf%2bL1UYBcVzRF1eq1W238ebQFWOKTuGvYU` |
+| RA2 | EADS full-year 2001 results release | 2002-03-22 | CNMV `CZJcFFO7wyUWt%2bXGq%2bFiSHoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` |
+| RA3 | EADS full-year 2002 results release | 2003-03-10 | CNMV `sUL1u2WZNi%2fQS3cd2MY7RXoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` |
+| RA4 | EADS full-year 2003 results release | 2004-03-08 | CNMV `KGjI4HBS9sc2i9POL8xwznoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` |
+| RA5 | EADS full-year 2004 results release | 2005-03-09 | CNMV `Vilv2ExK8MkCv6xb052R8noVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE`, original `CPxGEEYGSpC7im6USdDjq3oVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` |
+| RA6 | EADS full-year 2005 results release | 2006-03-08 | CNMV `%2bjE2LkiCjc0gmd4EQgoi9noVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` |
+| RA7 | EADS full-year 2006 results release | 2007-03-09 | CNMV `8e4Hhwv0wKbfkZfuSKcv4HoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` |
+| RA8 | EADS Financial Statements and Corporate Governance 2003 (Spanish edition) | 2004-07-22 | `https://www.cnmv.es/AUDITA/2003/8458.pdf` |
+| RA9 | EADS Registration Document 2006 (Spanish edition) | 2007-06-15 | `https://www.cnmv.es/AUDITA/2006/10177.pdf` |
+| RA10 | EADS first-quarter 2006 results release | 2006-05-16 | CNMV `RWqnLcMg3KvIkacgXQoYN3oVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` |
+| RA11 | EADS documentation for the annual general meeting of 2006 | 2006-04-24 | CNMV `iABuDROh0RIOdRmRgdTSRnoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` |
+| RA12 | EADS Registration Document 2008 (Spanish edition) | 2009-09-15 | CNMV `020kWLkTYtsIFyL3GLXoqrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV` |
 | ES1 | EADS first-half 2007 results release | 2007-07-26 | CNMV `XdnmeSYtEbMPKF5Pn3BOVHoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE`, original `q6E4ncn8yz0mmu2R%2fz1fHHoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` |
 | ES14 | EADS first-half 2006 results release | 2006-07-27 | CNMV `dNkrAqgBwvciqFNjnUbUW3oVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` |
 | ES15 | EADS nine-month 2006 results release | 2006-11-08 | CNMV `RADzio8GLRiLpNjmvyNG6noVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` |
@@ -104295,47 +104302,48 @@ CNMV is `https://www.cnmv.es/webservices/verdocumento/ver?e=`, EADS is the folde
 | ES12 | EADS first-half 2009 results release | 2009-07-28 | CNMV `dZZZsXb8K8jhu24MHx55VXoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE`, original `bru4GRphkRS5z8VNXZvjXnoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` |
 | ES13 | EADS nine-month 2009 results release | 2009-11-16 | CNMV `38AA1NZGhkfWjEpquOHanrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV`, original `xqR02Uq34PgbwSlw53CE6HoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` |
 
-Read for a figure or a check only, not printed as a source: EADS `annual-report02-annual-review-en.pdf`, `annual-review-2006.pdf`, `result_pre_h1_2006_en.pdf`, `result_pre_q3_2006_en.pdf`, `result_pre_q1_2006_en.pdf`, `result_pre_h1_2007_en.pdf`, `result_pre_q3_2007_en.pdf`, `annual-review-2007.pdf`, `annual-report08-annual-review-en.pdf`, `annual-report08-financial-statements-2008-en.pdf`, `eads-annual-report-2004.pdf`, `1st_Quarter_earnings_2009_en.pdf`, `eads-annual-review-2009-bringing-our-world-together.pdf`; CNMV `Vilv2ExK8MkCv6xb052R8noVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` (17979), `%2bjE2LkiCjc0gmd4EQgoi9noVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` (20169), `8e4Hhwv0wKbfkZfuSKcv4HoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` (22914), `pzFPjKHJ3aNcWnMtHIH%2fN3oVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE` (26351), `ireRLijVvRC1%2fshOU%2b8nb7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV` (109289).
+Twelve of them are scans without a text layer. Their figures were read by eye, stand in the sheet with their page (`record.read_by_eye`, `record.scans`), and were checked against the next year's release, against
+the sums of their division columns and with a text recognition run.
 
-**Not used:** financialreports.eu (its robots.txt says `ai-train=no`; one page was opened to see what it holds, and nothing was kept), eqs-news.com (closed to
-ClaudeBot), finanznachrichten.de and `fr.ftp.opendatasoft.com` (closed to robots), the `/api/` of info-financiere.gouv.fr (closed to robots; the file server
-echanges.dila.gouv.fr holds no EADS release of the five results days searched), bdif.amf-france.org (answered 503), slides of calls, news articles.
-**Not reached:** the full-year 2008 presentation, so no 2008 EPS before exceptionals.
+**Not used:** www.airbus.com (above), financialreports.eu (its robots.txt says `ai-train=no`), eqs-news.com (closed to ClaudeBot), finanznachrichten.de and `fr.ftp.opendatasoft.com` (closed to robots), the `/api/` of
+info-financiere.gouv.fr (closed to robots), bdif.amf-france.org (answered 503), slides of calls, news articles.
 
-**Dates and hours.** Each English release was registered between 08:24 and 09:58, before or shortly after the open and long before the 17:30 close, so a
-release counts from its own day (Madrid and Paris keep the same time). The Spanish text, or for 2008 the English copy with a text layer, came later the
-same day or the next and is what the generator reads; the sheet's `filed` field names both. The one release on a Friday (2008-11-14) gives that week's
-model its date. Registration documents carry the Dutch AFM's approval date without an hour and count from the next trading day. Spanish words
-stand word for word, each with an English rendering marked "translation".
+**Dates and hours.** Each results release of the range was registered between 08:24 and 09:58, before or shortly after the open and long before the 17:30 close, so a release counts from its own day (Madrid and Paris
+keep the same time). The Spanish text, or for 2008 the English copy with a text layer, came later the same day or the next and is what the generator reads; the sheet's `filed` field names both. The one release on a
+Friday (2008-11-14) gives that week's model its date. The accounts under `/AUDITA/` have a day but no hour and count from the next trading day; the Registration Document 2008 counts from 2009-09-15. Spanish
+words stand word for word, each with an English rendering marked "translation".
 
-**Prices** are Yahoo's `AIR.PA`, euros, from 2001-09-03; the share was listed on 2000-07-10, so the P/E window starts with the series, not the listing (method
-r2, "A listing inside the window"): 6.3 years on 2008-01-04, 8.3 at the end. Yahoo lists no factor. The builder checks the closes, highs and lows against
-prices the company's reports print for every stretch: each month from September 2001 to March 2002 (high and low), 2004 (last and lowest close), 2006 (high and
-low), 2007 (last close, low), 2008 (last, highest and lowest close) and 2009 (last close). All agree to the cent. For 2003 and 2005 no printed price was read.
+**Prices** are Yahoo's `AIR.PA`, euros, from 2001-09-03; the share was listed on 2000-07-10, so the P/E window starts with the series, not the listing (method r2, "A listing inside the window"): 6.3 years on 2008-01-04, 8.3
+at the end. Yahoo lists no factor. The builder checks the series against the record price of 2005 that the company prints, €33.45, which is its highest price of that year to the cent. The company dates it two days
+earlier (20 against 22 December), and prints €31.95 as the year's last close where the series has €31.90. No other printed price of the window was found on the register, so this basis is thinner than before.
 
 **Encodings (decided before any outcome was computed).**
 
-- **EPS is the company's own EPS\* before goodwill and exceptionals**, each year from the latest presentation that prints it: 2001 €1.00, 2002 €0.87, 2003 €0.96,
-  2004 €1.68, 2005 €2.23. "Exceptionals" are fair-value depreciation from the EADS, Airbus and MBDA combinations and the 2001 dilution gain, not
-  programme charges. Goodwill amortisation is left out too, as published (it ended with 2003). 2008 is €1.95 as reported.
+- **EPS stands on two bases.** 2001 €1.00, 2002 €0.87 and 2003 €0.96 are the company's own EPS before goodwill and exceptionals, which its releases of those years print. From 2004 the releases print only EPS as
+  reported: 2004 €1.50 (as the 2005 release restates it), 2005 €2.11, 2008 €1.95. The seam lies between 2003 and 2004 and lifts growth across it; every model says so beside its EPS.
 - **Years out, each on its own report** (the year and its days leave the EPS history and the P/E window; revenue and shares stay):
 
-  | Year | Company's figure | As reported | Why out |
-  |---|---:|---:|---|
-  | 2000 (pro forma) | €-0.06 | – | a loss even on the company's figure |
-  | 2006 | €0.25 | €0.12 | one-time effects of around €3.4 billion in EBIT\* (A380, A400M, A350), listed in its own presentation, against €199 million of net income\*: over ten times as large, and no figure without them is published (the AAPL FY2002 test) |
-  | 2007 | €-0.54 | €-0.56 | a loss even on the company's figure (the XOM FY2020 rule) |
+  | Year | Company's figure | Why out |
+  |---|---:|---|
+  | 2000 (pro forma) | €-0.06 before goodwill and exceptionals | a loss even on the company's figure (release no. 12157) |
+  | 2006 | €0.12 as reported | programme charges at thirty times the year's income (the AAPL FY2002 test), below |
+  | 2007 | €-0.56 as reported | a loss (release no. 25774) |
 
-  2002 (€-0.37 reported) stays, on the company's €0.87. **So 2005's €2.23 stands from 2008-01-04 to 2009-03-06**, three years old by then, and 2008's €1.95 after it.
+  **2006:** release no. 22914 of 2007-03-09, page 5: "The financial impact of the A380 issues is € -2.5 billion, of which € -1.2 billion for extra costs and loss making contracts, € -0.8 billion in consideration of
+  settlement payments originally estimated to be recognised in outer years and € -0.5 billion for previously unannounced charges related largely to the impairment of A380 Freighter assets and to non-series cost. A350 related
+  charges (€ -0.5 billion) [...] are other important contributors to the loss." That is €3.0 billion of EBIT\* against €99 million of net income, and no figure per share without it is printed. The release does not call the
+  charges "one-time"; it names and sizes them. The A400M provision (€352 million at Airbus) is largely reversed at group level and not counted. The accounts of 2006 (no. 10177) confirm both figures.
+
+  2002 (€-0.37 reported) stays, on the company's €0.87. **So 2005's €2.11 stands from 2008-01-04 to 2009-03-06**, three years old by then, and 2008's €1.95 after it.
 - **No guide fills a field.** The outlooks give EBIT\* (€1.8 billion for 2008), a revenue floor ("above €40 billion") and words ("roughly in line with
   the 2008 level"). BASE takes the latest quarter's reported revenue growth. There is no guided margin step.
-- **Revenue** runs from 2000 (pro forma, as the company compares it); shares are the average count, 2001 on. MBDA is at 37.5% from 2007 (50% before): each
+- **Revenue** runs from 2000 (pro forma, as the company compares it); shares are the average count of 2001 to 2006 and 2008 (2008's from its registration document). MBDA is at 37.5% from 2007 (50% before): each
   print's year-ago figure is the one its own release prints.
 - **Q2 2009 EBIT\*** is €656 million: the first half less the first quarter, as in the release's division table. Its quarter table prints €679 million; the models note it.
 - **Three order books** a year back come from scans or older releases; 30 September 2006 (€236,524M) and 31 March 2007 (€261,539M) were read by eye, and each
   equals the sum of its divisions.
 - **Dividends:** €0.12 (2006 and 2007), €0.20 (2008, from 2009-03-10).
-- **Signals** (SGO's weights). Rule T on the annual changes of 2001-2006, each pair on one basis, charges in, 2006 included:
+- **Signals** (SGO's weights). Rule T on the annual changes of 2001-2006 (cash: 2003-2006), each pair on one basis, charges in, 2006 included:
 
   | Signal | Period | BEAR / BASE / BULL / XBULL |
   |---|---|---|
@@ -104343,7 +104351,7 @@ low), 2007 (last close, low), 2008 (last, highest and lowest close) and 2009 (la
   | EBIT\* margin change | quarter | -1470 / -730 / 0 / 260 bp |
   | order book growth | quarter's end | -21 / -8 / 5 / 39 % |
   | Airbus deliveries growth | quarter | -18 / -7 / 5 / 18 % |
-  | free cash flow margin change, before customer financing | year to date | -780 / -430 / -90 / 520 bp |
+  | free cash flow margin change, before customer financing | year to date | -840 / -430 / -30 / 520 bp |
 
 - **Kind:** CYCLICAL on every date, on the company's own words in each registration document ("has shown cyclical trends"; label only).
 - **Themes:** OFFSHORE, the only live one, is scoped to IT services; the watch list is empty.
@@ -104352,34 +104360,36 @@ low), 2007 (last close, low), 2008 (last, highest and lowest close) and 2009 (la
   approximate, two of them seen in CNMV titles. A search of every other ticker's models for them did not finish in this partial clone;
   `retro/briefs/terms.sh` is the check for that.
 
-**Results.** CHEAP 105 of 105 dates, BUY 105. The price was 9.3x the standing EPS on 2008-01-04 against a 12.1x median, 4.5x on 2009-03-06 against 12.0x and
-7.2x on 2009-12-31 against 11.1x. **A series with one class on every date carries little information, and it leans on one call: 2006 out.**
+**Results.** CHEAP 105 of 105 dates, BUY 105. The price was 9.8x the standing EPS on 2008-01-04 against a 12.9x median, 4.8x on 2009-03-06 against 12.7x and
+7.2x on 2009-12-31 against 11.8x. **A series with one class on every date carries little information, and it leans on one call: 2006 out.**
 
 How far each call moves the classes (offline, before any outcome):
 
 | Change | Classes | Tiers |
 |---|---:|---:|
-| 2006 kept at the company's €0.25 | **62, all CHEAP to RICH**, 2008-01-04 to 2009-03-06 | 62 |
+| 2006 kept at its €0.12 | **62, all CHEAP to RICH**, 2008-01-04 to 2009-03-06 | 62 |
 | a three-year P/E window | 25 (16 to RICH, 9 to FAIR), from 2009-05-22 | 19 |
 | EPS as reported (2002 out as a loss too) | 0 | 0 |
 | 2001 at the €1.16 first printed; history without 2000; no net share change in BASE | 0 each | 0 |
 | 2009's "in line" as 0% growth; all three outlooks as points | 0 each | 0 |
 | every data signal at BEAR / at XBULL; margin and cash thresholds without 2006 | 0 each | 0 |
 
-**Checks.** Verbatim 216/216; point-in-time validation passes on all 105 dates, with a calendar-year warning on dates of 2008 for the A380 plan for 2009, which the
-release of 2008-05-13 states; 47 controls, 44 change dates on or after their publication, 3 inert (two facts of July 2007 and one of 2007-11-05, all replaced
-before the first date), 0 change an earlier date; leak scan 12 hits, all read: the sentence on the EPS basis with the excluded year, which the Q4 release adds and
-the next registration document repeats (positive control 105 of 105); forward references 1, the same A380 plan; self-text 0 misses.
-**Firewall:** 0 files changed and no planted text at all 13 cutoffs: 2008-03-11, 04-25, 05-13, 05-14, 07-30 and 11-14, 2009-01-12, 03-10, 04-23, 05-12, 07-28 and
-11-16, and 2010-01-01 (10 to 105 models).
+**Checks.** Verbatim 144/144; point-in-time validation passes on all 105 dates, with a calendar-year warning on dates of 2008 for the A380 plan for 2009, which the
+release of 2008-05-13 states; 46 controls, 43 change dates on or after their publication, 3 inert (two facts of July 2007 and one of 2007-11-05, all replaced
+before the first date), 0 change an earlier date; leak scan 82 hits, all read: three prices of the day itself, and the sentence on the EPS basis with the excluded years, which a Q4 release adds and
+the next registration document repeats (positive control 105 of 105); forward references 1, the same A380 plan; self-text 2 misses, both "Registration Document", the English name
+of a Spanish document.
+**Firewall:** 0 files changed and no planted text at all 13 cutoffs: 2008-01-05, 03-11, 05-13, 05-14, 07-30 and 11-14, 2009-01-12, 03-10, 05-12, 07-28, 09-15 and
+11-16, and 2010-01-01 (1 to 105 models).
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
-- 2006 out (62 classes, by far the largest call). The rule's test is met on the company's own list, but programme charges are less clearly one-off than a
+- 2006 out (62 classes, by far the largest call). The rule's test is met on the figures the company gives, but the release does not call them one-time; programme charges are less clearly one-off than a
   disposal or a tax item, and further A400M and A380 charges did follow in 2007 to 2009;
 - 2005's EPS standing for more than three years, in a year the company guided to a much lower EBIT\* (€1.8 billion against €2.85 billion in 2005): the frozen rule has no
   use for an EBIT guide, so P/Es of 2008 read low;
 - 2008 as reported (€1.95), with €900 million of currency gains and €704 million of A400M charges in it, neither over half its profit;
 - the choice of signals (no class);
+- the change of EPS basis in 2004, forced by what the register prints (no class);
 - the window from the first Yahoo close; no price of July 2000 to August 2001 is in it.
 
 **Extending to 2010 and later.** Add `gen_air_2010.py`. The CNMV index already lists the 2010 releases. Watch for: the 2009 results of 2010-03-09 (registered 08:36, the A400M
@@ -104404,7 +104414,7 @@ PART=0/4 python3 retro/generators/air/sens_air_2010.py SCRATCH        # the call
 
 **Sources.** All 34 documents are from **cnmv.es**, whose robots.txt closes only `*.shtml` and whose legal notice allows other use of its information if it is reproduced faithfully and the source is
 named (read 2026-12-24). **www.airbus.com is closed.** Its terms of use, read on 2026-12-24 by the coordinating session, prohibit extracting or re-using the site's content in any form; together with the bot
-check, that closes it and its file folder. No figure of 2010-2013 rests on it: a first build of this range had taken four annual documents from there, and they were replaced by the register's copies
+check, that closes it and its file folder. No figure rests on it. A first build of this range had taken four annual documents from there, and they were replaced by the register's copies
 or left out. What the register has and lacks:
 
 - the Spanish Registration Document 2009, registered on 2010-09-22: average share count, market cycle;
@@ -104412,7 +104422,7 @@ or left out. What the register has and lacks:
 - **no annual document for 2011 and 2012** (only their governance chapters): the average share counts of 2010 to 2012 and the tax rates of 2011 and 2012 are left out. No date is refused for it: each
   results release gives EPS, revenue, EBIT\*, cash and divisions, so FY2011 and FY2012 stay extensions by their releases.
 
-The EPS, revenue and share figures of 2001-2008, carried over from the first range, still rest on eleven files of that site (EA1 to EA11). They stand unchanged until that range is settled.
+The figures of 2001-2008 carried over from the first range come from the register too since that range was rebuilt on 2026-12-24 (RA1 to RA12, above).
 CNMV is `https://www.cnmv.es/webservices/verdocumento/ver?e=`.
 
 | Id | Document | Used from | URL |
@@ -104503,16 +104513,16 @@ weeks end on 2010-12-30 and 2012-12-28.
   model of the range changes its company or symbol.
 - **Dated notes** (display only) also cover the A350, the acquisitions of 2011, BAE Systems, governance, the restructuring of December 2013 and the dividend policy.
 
-**Results.** CHEAP 67, FAIR 16, RICH 126; BUY 61, ACCUMULATE 9, WATCHLIST 13, AVOID 126. Leaving airbus.com out moved two classes, 2012-11-30 (FAIR to CHEAP) and 2013-05-10 (RICH to FAIR).
+**Results.** CHEAP 69, FAIR 14, RICH 126; BUY 61, ACCUMULATE 10, WATCHLIST 12, AVOID 126. Leaving airbus.com out moved four classes: 2012-10-12, 2012-11-09 and 2012-11-30 (FAIR to CHEAP) and 2013-05-10 (RICH to FAIR).
 
 | Standing EPS | Dates | Classes | P/E at the start |
 |---|---|---|---|
-| €1.95 (2008) | 2010-01-08 to 2011-03-04 | CHEAP 61 | 7.4x against a median of 11.1x |
-| €0.68 (2010) | 2011-03-10 to 2011-11-04 | RICH 35 | 29.1x against 13.0x |
-| €0.90 (outlook) | 2011-11-11 to 2012-03-02 | RICH 17 | 24.7x against 13.4x |
-| €1.39 (2011) | 2012-03-09 to 2012-07-20 | RICH 20 | 21.6x against 13.5x |
-| €1.95 (outlook) | 2012-07-27 to 2013-02-22 | RICH 18, FAIR 7, CHEAP 6 | 15.3x against 13.3x |
-| €2.50 (outlook) | 2013-02-28 to 2013-12-31 | FAIR 9, RICH 36 | 15.7x against 13.0x |
+| €1.95 (2008) | 2010-01-08 to 2011-03-04 | CHEAP 61 | 7.4x against a median of 11.8x |
+| €0.68 (2010) | 2011-03-10 to 2011-11-04 | RICH 35 | 29.1x against 13.8x |
+| €0.90 (outlook) | 2011-11-11 to 2012-03-02 | RICH 17 | 24.7x against 14.4x |
+| €1.39 (2011) | 2012-03-09 to 2012-07-20 | RICH 20 | 21.6x against 14.5x |
+| €1.95 (outlook) | 2012-07-27 to 2013-02-22 | RICH 18, FAIR 5, CHEAP 8 | 15.3x against 14.1x |
+| €2.50 (outlook) | 2013-02-28 to 2013-12-31 | FAIR 9, RICH 36 | 15.7x against 13.6x |
 
 **The turn from CHEAP to RICH in March 2011 is the EPS changing from 2008's to 2010's, not the price.**
 
@@ -104520,29 +104530,29 @@ How far each call moves the classes (offline, before any outcome):
 
 | Change | Classes | Tiers |
 |---|---:|---:|
-| a three-year P/E window | 124 | 131 |
-| EPS as reported in the history, the outlooks' figures kept | 87, all to a cheaper class, from 2012-03-09 | 93 |
+| a three-year P/E window | 122 | 131 |
+| EPS as reported in the history, the outlooks' figures kept | 85, all to a cheaper class, from 2012-03-09 | 93 |
 | 2010's EPS as 2008's scaled with the EBIT\* outlook | **52, all CHEAP to RICH**, 2010-03-10 to 2011-03-04 | 52 |
-| EPS as reported throughout, no outlook figure | 47 | 56 |
+| EPS as reported throughout, no outlook figure | 49 | 56 |
 | no EPS figure of an outlook used | 22, all to RICH | 22 |
-| 2006 kept at €0.25 | 17 | 52 |
+| 2006 kept at €0.12 | 19 | 52 |
 | the EPS floors read as points (€0.68, €1.65, €1.85) | 10 | 10 |
-| 2012's revenue outlook not used | 7 | 9 |
-| revenue floors and "stable" read as points | 0 | 7 |
-| 2010 at €0.68 throughout | 1 | 0 |
+| 2012's revenue outlook not used | 8 | 9 |
+| revenue floors and "stable" read as points | 0 | 3 |
+| 2010 at €0.68 throughout | 3 | 0 |
 | 2010 at €0.86 from its results day; 2009's share count from the results day | 0 each | 0 |
-| every data signal at BEAR / at XBULL | 42 / 10 | 0 |
+| every data signal at BEAR / at XBULL | 40 / 8 | 0 |
 
 **Checks.** Verbatim 279/279; point-in-time validation passes on all 209 dates, with calendar-year warnings that are all plans the company had published (the A350's entry into
-service, the new name, the job cuts, the 2015 target); 106 controls, all change dates on or after their publication, 0 change an earlier date; leak scan 11 hits, all read: a price of €14.20 that is that
-day's own close, and the sentence on the EPS basis, which a results release adds and the next registration document repeats (positive control 209 of 209); forward references 8, all company plans; self-text 0
-misses. **Firewall:** 0 files changed and no planted text at all 36 cutoffs: 2010-01-01, every source date of the range, 2012-10-30 and 2014-01-01 (105 to 314 models).
+service, the new name, the job cuts, the 2015 target); 106 controls, all change dates on or after their publication, 0 change an earlier date; leak scan 29 hits, all read: a price of €14.20 that is that
+day's own close, and the sentence on the EPS basis, which a results release adds and the next registration document repeats (positive control 209 of 209); forward references 8, all company plans; self-text 5 misses, all English
+renderings of Spanish words ("Registration Document", "Acquisitions", "Restructuring"). **Firewall:** 0 files changed and no planted text at all 36 cutoffs: 2010-01-01, every source date of the range, 2012-10-30 and 2014-01-01 (105 to 314 models).
 
 **Judgement calls that could carry hindsight.** The builder knows what followed; each call follows an existing rule and was made before any outcome:
 - 2009 out, so 2008's EPS stands for a year in which the company guided to about a third of 2008's EBIT\* (52 classes);
-- EPS before one-offs for 2011 and 2012 (87 classes if only the history is changed): the r2 rule for a published figure, and the basis of the company's own outlooks;
+- EPS before one-offs for 2011 and 2012 (85 classes if only the history is changed): the r2 rule for a published figure, and the basis of the company's own outlooks;
 - the outlooks' "about" figures as fields and floors not (22 and 10 classes);
-- 2006 out, as in the first range (17 classes);
+- 2006 out, as in the first range (19 classes);
 - the dated notes' choice of events (no class).
 
 **Extending to 2014 and later.** Add `gen_air_2014.py`. Watch for: the 2013 results of February 2014 (EPS before one-offs, 2012 restated for IAS 19); the new name and symbol, which
