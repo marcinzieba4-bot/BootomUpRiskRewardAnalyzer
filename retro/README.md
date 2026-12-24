@@ -110364,8 +110364,8 @@ lies inside Yahoo's range of that month every time.
 | 2021-09-15 to 12-03 (12) | Q1 FY22 | $4.55 | $88-98 | 19.3-21.6x (87-100) | 17x | +38% to +54% | +8.0% | 0 / 0 / 12 |
 | 2021-12-10 to 12-31 (4) | Q2 FY22 | $4.55 | $87-103 | 19.2-22.6x (83-100) | 17x | +37% to +61% | +12.0% | 0 / 0 / 4 |
 
-- **Why RICH almost throughout.** On all but 7 of the 209 dates the share trades above its own median multiple on GAAP earnings. The signals sit low on the thresholds of fiscal 1998-2007: from the Q4 FY18 print cloud services and license support, and deferred revenues, score BEAR in 13 of 15 prints
-  each. No threshold was changed. With every signal at XBULL, 59 dates would leave RICH.
+- **Why RICH almost throughout.** On all but 7 of the 209 dates the share trades above its own median multiple on GAAP earnings. The signals sit low on the thresholds of fiscal 1998-2007: from the Q4 FY18 print cloud services and license support score BEAR in 13 of 15 prints
+  and deferred revenues in 14. No threshold was changed. With every signal at XBULL, 59 dates would leave RICH.
 - BEAR is fiscal 2015 (-7.1%/yr) on every date. BULL is the EPS CAGR (7.0-10.5%/yr) or BASE where that is higher. XBULL is fiscal 2010-2012 (+27.3%/yr) to the Q3 FY20 print, then fiscal 2011-2013 (+16.3%/yr), then fiscal 2019-2021 (+23.8%/yr).
 - Ratio B is infinite on 40 dates (the price is above the BULL price).
 - Robustness: all eight variants agree on 202 dates.
