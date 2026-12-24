@@ -527,3 +527,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $86.75 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.35 | 2.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +59.0% | +36.5pp | +33.5% | ✗ |
 | 2017-12-22 | $89.77 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.54 | 2.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.9% | +31.0pp | +30.0% | ✗ |
 | 2017-12-29 | $89.19 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.52 | 2.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +55.2% | +30.2pp | +31.6% | ✗ |
+| 2018-01-05 | $89.71 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.54 | 2.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +53.0% | +31.1pp | +31.6% | ✗ |
+| 2018-01-12 | $91.10 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.58 | 3.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +48.5% | +27.4pp | +30.4% | ✗ |
+| 2018-01-19 | $90.93 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.57 | 3.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +51.8% | +29.6pp | +31.5% | ✗ |
+| 2018-01-26 | $93.82 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.66 | 3.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.6% | +25.1pp | +28.1% | ✗ |
+| 2018-02-01 | $96.60 | Ingersoll-Rand plc, Q4 and full-year 2017 results | 2.20 | -0.26 | 3.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +42.1% | +24.1pp | +25.1% | ✗ |
+| 2018-02-09 | $89.16 | Ingersoll-Rand plc, Q4 and full-year 2017 results | 2.20 | -0.01 | 2.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +63.6% | +32.5pp | +36.4% | ✗ |
+| 2018-02-16 | $91.03 | Ingersoll-Rand plc, Q4 and full-year 2017 results | 2.20 | -0.07 | 2.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +65.5% | +37.9pp | +34.5% | ✗ |
+| 2018-02-23 | $90.15 | Ingersoll-Rand plc, Q4 and full-year 2017 results | 2.20 | -0.04 | 2.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +66.1% | +40.8pp | +36.5% | ✗ |
+| 2018-03-02 | $86.29 | Ingersoll-Rand plc, Q4 and full-year 2017 results | 2.20 | +0.07 | 2.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +54.9% | +36.1pp | +43.3% | ✗ |
+| 2018-03-09 | $89.63 | Ingersoll-Rand plc, Q4 and full-year 2017 results | 2.20 | -0.02 | 2.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +55.5% | +53.3pp | +38.8% | ✗ |
+| 2018-03-16 | $89.48 | Ingersoll-Rand plc, Q4 and full-year 2017 results | 2.20 | -0.02 | 2.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +37.6% | +46.6pp | +39.6% | ✗ |
+| 2018-03-23 | $83.86 | Ingersoll-Rand plc, Q4 and full-year 2017 results | 2.20 | +0.13 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +14.7% | +24.0pp | +48.9% | ✗ |
+| 2018-03-29 | $85.51 | Ingersoll-Rand plc, Q4 and full-year 2017 results | 2.20 | +0.09 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +29.7% | +29.2pp | +46.1% | ✗ |
+| 2018-04-06 | $83.19 | Ingersoll-Rand plc, Q4 and full-year 2017 results | 2.20 | +0.16 | 1.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +40.1% | +33.8pp | +50.0% | ✗ |
+| 2018-04-13 | $84.13 | Ingersoll-Rand plc, Q4 and full-year 2017 results | 2.20 | +0.13 | 2.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +42.7% | +34.6pp | +48.5% | ✗ |
+| 2018-04-20 | $83.56 | Ingersoll-Rand plc, Q4 and full-year 2017 results | 2.20 | +0.15 | 1.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +36.3% | +26.6pp | +49.4% | ✗ |
+| 2018-04-26 | $85.01 | Ingersoll-Rand plc, Q1 2018 results | 2.55 | +0.46 | 2.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +32.5% | +22.1pp | +46.8% | ✗ |
+| 2018-05-04 | $86.67 | Ingersoll-Rand plc, Q1 2018 results | 2.55 | +0.41 | 2.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +31.6% | +20.9pp | +43.7% | ✗ |
+| 2018-05-11 | $88.82 | Ingersoll-Rand plc, Q1 2018 results | 2.55 | +0.35 | 2.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +22.4% | +11.1pp | +39.8% | ✗ |
+| 2018-05-18 | $89.91 | Ingersoll-Rand plc, Q1 2018 results | 2.55 | +0.32 | 2.52x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +21.5% | +8.7pp | +37.7% | ✗ |
+| 2018-05-25 | $89.81 | Ingersoll-Rand plc, Q1 2018 results | 2.55 | +0.33 | 2.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +24.4% | +11.8pp | +37.6% | ✗ |
+| 2018-06-01 | $88.27 | Ingersoll-Rand plc, Q1 2018 results | 2.55 | +0.37 | 2.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +36.9% | +21.2pp | +39.9% | ✗ |
+| 2018-06-08 | $90.69 | Ingersoll-Rand plc, Q1 2018 results | 2.55 | +0.29 | 2.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +45.7% | +25.6pp | +36.2% | ✗ |
+| 2018-06-15 | $92.14 | Ingersoll-Rand plc, Q1 2018 results | 2.55 | +0.24 | 2.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +31.7% | +17.4pp | +33.9% | ✗ |
+| 2018-06-22 | $90.76 | Ingersoll-Rand plc, Q1 2018 results | 2.55 | +0.30 | 2.61x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +33.1% | +16.0pp | +35.8% | ✗ |
+| 2018-06-29 | $89.73 | Ingersoll-Rand plc, Q1 2018 results | 2.55 | +0.33 | 2.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +33.2% | +16.9pp | +37.1% | ✗ |
+| 2018-07-06 | $89.87 | Ingersoll-Rand plc, Q1 2018 results | 2.55 | +0.32 | 2.52x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +37.8% | +18.6pp | +36.7% | ✗ |
+| 2018-07-13 | $91.05 | Ingersoll-Rand plc, Q1 2018 results | 2.55 | +0.28 | 2.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +35.4% | +18.8pp | +34.8% | ✗ |
+| 2018-07-20 | $91.80 | Ingersoll-Rand plc, Q1 2018 results | 2.55 | +0.25 | 2.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +50.1% | +30.2pp | +33.7% | ✗ |
+| 2018-07-26 | $97.73 | Ingersoll-Rand plc, Q2 2018 results | 2.35 | +0.30 | 1.96x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +41.5% | +24.3pp | +25.8% | ✗ |
+| 2018-08-03 | $96.95 | Ingersoll-Rand plc, Q2 2018 results | 2.35 | +0.32 | 1.91x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +53.9% | +34.0pp | +27.3% | ✗ |
+| 2018-08-10 | $96.25 | Ingersoll-Rand plc, Q2 2018 results | 2.35 | +0.34 | 1.87x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +63.9% | +41.4pp | +28.8% | ✗ |
+| 2018-08-17 | $99.81 | Ingersoll-Rand plc, Q2 2018 results | 2.35 | +0.23 | 2.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +58.7% | +36.3pp | +24.9% | ✗ |
+| 2018-08-24 | $99.59 | Ingersoll-Rand plc, Q2 2018 results | 2.35 | +0.23 | 2.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +58.5% | +35.3pp | +25.9% | ✗ |
+| 2018-08-31 | $101.29 | Ingersoll-Rand plc, Q2 2018 results | 2.35 | +0.18 | 2.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +57.6% | +33.0pp | +24.4% | ✗ |
+| 2018-09-07 | $100.29 | Ingersoll-Rand plc, Q2 2018 results | 2.35 | +0.22 | 2.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +56.1% | +33.1pp | +26.2% | ✗ |
+| 2018-09-14 | $103.40 | Ingersoll-Rand plc, Q2 2018 results | 2.35 | +0.12 | 2.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +52.9% | +32.7pp | +23.0% | ✗ |
+| 2018-09-21 | $104.03 | Ingersoll-Rand plc, Q2 2018 results | 2.35 | +0.10 | 2.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +53.3% | +37.5pp | +22.9% | ✗ |
+| 2018-09-28 | $102.30 | Ingersoll-Rand plc, Q2 2018 results | 2.35 | +0.16 | 2.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +57.7% | +38.9pp | +25.6% | ✗ |
+| 2018-10-05 | $103.12 | Ingersoll-Rand plc, Q2 2018 results | 2.35 | +0.14 | 2.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +63.2% | +41.3pp | +25.3% | ✗ |
+| 2018-10-12 | $97.14 | Ingersoll-Rand plc, Q2 2018 results | 2.35 | +0.33 | 1.93x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +79.9% | +48.2pp | +34.1% | ✗ |
+| 2018-10-19 | $93.83 | Ingersoll-Rand plc, Q2 2018 results | 2.35 | +0.42 | 1.74x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +80.2% | +52.3pp | +39.9% | ✗ |
+| 2018-10-25 | $95.52 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.41 | 1.76x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +79.3% | +47.1pp | +38.3% | ✗ |
+| 2018-11-02 | $98.18 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.34 | 1.91x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +85.4% | +59.8pp | +35.5% | ✗ |
+| 2018-11-09 | $102.86 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.19 | 2.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +87.1% | +55.4pp | +30.3% | ✗ |
+| 2018-11-16 | $104.35 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.15 | 2.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +92.8% | +56.3pp | +29.6% | ✗ |
+| 2018-11-23 | $101.93 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.22 | 2.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +89.1% | +49.1pp | +33.8% | ✗ |
+| 2018-11-30 | $103.52 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.16 | 2.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +86.6% | +51.2pp | +32.6% | ✗ |
+| 2018-12-07 | $97.98 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.35 | 1.90x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +90.6% | +46.3pp | +41.2% | ✗ |
+| 2018-12-14 | $95.97 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.40 | 1.78x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +90.0% | +45.7pp | +45.2% | ✗ |
+| 2018-12-21 | $88.96 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.62 | 1.45x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +111.4% | +53.9pp | +57.7% | ✗ |
+| 2018-12-28 | $91.06 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.55 | 1.54x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +109.5% | +54.7pp | +54.9% | ✗ |
+| 2019-01-04 | $93.10 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.47 | 1.63x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +104.6% | +54.0pp | +52.4% | ✗ |
+| 2019-01-11 | $94.96 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.43 | 1.73x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +111.8% | +61.2pp | +50.8% | ✗ |
+| 2019-01-18 | $96.11 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.39 | 1.83x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +105.6% | +60.3pp | +50.0% | ✗ |
+| 2019-01-25 | $94.47 | Ingersoll-Rand plc, Q3 2018 results | 2.35 | +0.43 | 1.74x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +111.1% | +62.2pp | +54.0% | ✗ |
+| 2019-01-31 | $100.04 | Ingersoll-Rand plc, Q4 and full-year 2018 results | 2.00 | +0.65 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +89.6% | +48.3pp | +46.2% | ✓ |
+| 2019-02-08 | $101.92 | Ingersoll-Rand plc, Q4 and full-year 2018 results | 2.00 | +0.59 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +93.2% | +44.6pp | +44.7% | ✓ |
+| 2019-02-15 | $104.73 | Ingersoll-Rand plc, Q4 and full-year 2018 results | 2.00 | +0.49 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +90.4% | +44.8pp | +41.5% | ✓ |
+| 2019-02-22 | $106.33 | Ingersoll-Rand plc, Q4 and full-year 2018 results | 2.00 | +0.44 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +89.9% | +47.2pp | +40.3% | ✓ |
+| 2019-03-01 | $106.05 | Ingersoll-Rand plc, Q4 and full-year 2018 results | 2.00 | +0.45 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +97.2% | +54.2pp | +41.9% | ✓ |
+| 2019-03-08 | $104.30 | Ingersoll-Rand plc, Q4 and full-year 2018 results | 2.00 | +0.51 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +107.2% | +64.0pp | +45.5% | ✓ |
+| 2019-03-15 | $106.10 | Ingersoll-Rand plc, Q4 and full-year 2018 results | 2.00 | +0.45 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +108.9% | +64.4pp | +44.4% | ✓ |
+| 2019-03-22 | $104.23 | Ingersoll-Rand plc, Q4 and full-year 2018 results | 2.00 | +0.51 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +108.1% | +63.4pp | +49.0% | ✓ |
+| 2019-03-29 | $107.95 | Ingersoll-Rand plc, Q4 and full-year 2018 results | 2.00 | +0.38 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +103.6% | +59.5pp | +45.9% | ✓ |
+| 2019-04-05 | $112.60 | Ingersoll-Rand plc, Q4 and full-year 2018 results | 2.00 | +0.19 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +96.2% | +51.5pp | +41.5% | ✓ |
+| 2019-04-12 | $114.41 | Ingersoll-Rand plc, Q4 and full-year 2018 results | 2.00 | +0.11 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +96.7% | +50.9pp | +40.9% | ✓ |
+| 2019-04-18 | $112.79 | Ingersoll-Rand plc, Q4 and full-year 2018 results | 2.00 | +0.17 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +101.0% | +53.2pp | +44.6% | ✓ |
+| 2019-04-26 | $113.11 | Ingersoll-Rand plc, Q4 and full-year 2018 results | 2.00 | +0.15 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +101.5% | +55.3pp | +46.4% | ✓ |
+| 2019-05-01 | $122.05 | Ingersoll-Rand plc, Q1 2019 results | 2.00 | -0.05 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +87.8% | +40.9pp | +37.3% | ✓ |
+| 2019-05-10 | $122.81 | Ingersoll-Rand plc, Q1 2019 results | 2.00 | -0.07 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +100.1% | +51.0pp | +38.7% | ✓ |
+| 2019-05-17 | $120.82 | Ingersoll-Rand plc, Q1 2019 results | 2.00 | -0.02 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +100.0% | +50.7pp | +43.2% | ✓ |
+| 2019-05-24 | $120.19 | Ingersoll-Rand plc, Q1 2019 results | 2.00 | -0.01 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +99.5% | +47.3pp | +46.1% | ✓ |
+| 2019-05-31 | $118.34 | Ingersoll-Rand plc, Q1 2019 results | 2.00 | +0.04 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +107.3% | +50.6pp | +50.0% | ✓ |
+| 2019-06-07 | $125.35 | Ingersoll-Rand plc, Q1 2019 results | 2.00 | -0.22 | 0.35x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +91.5% | +40.7pp | +43.4% | ✗ |
+| 2019-06-14 | $124.68 | Ingersoll-Rand plc, Q1 2019 results | 2.00 | -0.21 | 0.34x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +93.1% | +42.1pp | +46.0% | ✗ |
+| 2019-06-21 | $125.16 | Ingersoll-Rand plc, Q1 2019 results | 2.00 | -0.23 | 0.35x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +89.2% | +42.2pp | +47.3% | ✗ |
+| 2019-06-28 | $126.67 | Ingersoll-Rand plc, Q1 2019 results | 2.00 | -0.26 | 0.38x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +90.2% | +40.4pp | +47.4% | ✗ |
+| 2019-07-05 | $124.81 | Ingersoll-Rand plc, Q1 2019 results | 2.00 | -0.22 | 0.35x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +97.7% | +48.6pp | +51.2% | ✗ |
+| 2019-07-12 | $126.62 | Ingersoll-Rand plc, Q1 2019 results | 2.00 | -0.26 | 0.38x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +100.4% | +51.3pp | +51.0% | ✗ |
+| 2019-07-19 | $124.70 | Ingersoll-Rand plc, Q1 2019 results | 2.00 | -0.23 | 0.35x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +100.3% | +53.5pp | +55.2% | ✗ |
+| 2019-07-26 | $122.58 | Ingersoll-Rand plc, Q1 2019 results | 2.00 | -0.08 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +114.4% | +64.6pp | +59.8% | ✓ |
+| 2019-07-31 | $123.66 | Ingersoll-Rand plc, Q2 2019 results | 2.00 | -0.10 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +116.5% | +65.3pp | +60.0% | ✓ |
+| 2019-08-09 | $119.39 | Ingersoll-Rand plc, Q2 2019 results | 2.00 | +0.01 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +113.8% | +58.3pp | +67.9% | ✓ |
+| 2019-08-16 | $117.88 | Ingersoll-Rand plc, Q2 2019 results | 2.00 | +0.05 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +118.0% | +59.3pp | +71.7% | ✓ |
+| 2019-08-23 | $114.96 | Ingersoll-Rand plc, Q2 2019 results | 2.00 | +0.15 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +122.7% | +61.7pp | +77.7% | ✓ |
+| 2019-08-30 | $121.09 | Ingersoll-Rand plc, Q2 2019 results | 2.00 | -0.04 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +117.3% | +58.8pp | +70.4% | ✓ |
+| 2019-09-06 | $121.60 | Ingersoll-Rand plc, Q2 2019 results | 2.00 | -0.06 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +116.5% | +60.7pp | +71.2% | ✓ |
+| 2019-09-13 | $124.32 | Ingersoll-Rand plc, Q2 2019 results | 2.00 | -0.12 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +100.2% | +48.1pp | +68.8% | ✓ |
+| 2019-09-20 | $123.15 | Ingersoll-Rand plc, Q2 2019 results | 2.00 | -0.11 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +96.1% | +46.8pp | +71.7% | ✓ |
+| 2019-09-27 | $123.56 | Ingersoll-Rand plc, Q2 2019 results | 2.00 | -0.12 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +91.6% | +37.9pp | +72.4% | ✓ |
+| 2019-10-04 | $118.56 | Ingersoll-Rand plc, Q2 2019 results | 2.00 | +0.01 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +94.9% | +45.4pp | +80.9% | ✓ |
+| 2019-10-11 | $115.38 | Ingersoll-Rand plc, Q2 2019 results | 2.00 | +0.11 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +94.7% | +44.2pp | +86.9% | ✓ |
+| 2019-10-18 | $117.30 | Ingersoll-Rand plc, Q2 2019 results | 2.00 | +0.05 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +97.8% | +43.9pp | +84.7% | ✓ |
+| 2019-10-25 | $121.06 | Ingersoll-Rand plc, Q2 2019 results | 2.00 | -0.06 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +96.3% | +41.5pp | +80.1% | ✓ |
+| 2019-10-30 | $127.79 | Ingersoll-Rand plc, Q3 2019 results | 2.20 | -0.13 | 0.42x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +86.8% | +32.1pp | +71.6% | ✗ |
+| 2019-11-08 | $130.44 | Ingersoll-Rand plc, Q3 2019 results | 2.20 | -0.18 | 0.48x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +89.3% | +33.9pp | +69.0% | ✗ |
+| 2019-11-15 | $128.70 | Ingersoll-Rand plc, Q3 2019 results | 2.20 | -0.15 | 0.44x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +95.7% | +42.2pp | +72.1% | ✗ |
+| 2019-11-22 | $130.10 | Ingersoll-Rand plc, Q3 2019 results | 2.20 | -0.19 | 0.48x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +98.6% | +44.5pp | +71.2% | ✗ |
+| 2019-11-29 | $131.11 | Ingersoll-Rand plc, Q3 2019 results | 2.20 | -0.20 | 0.50x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +93.9% | +42.5pp | +70.7% | ✗ |
+| 2019-12-06 | $131.69 | Ingersoll-Rand plc, Q3 2019 results | 2.20 | -0.21 | 0.52x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +93.8% | +44.5pp | +70.8% | ✗ |
+| 2019-12-13 | $133.81 | Ingersoll-Rand plc, Q3 2019 results | 2.20 | -0.26 | 0.56x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +99.1% | +48.5pp | +69.3% | ✗ |
+| 2019-12-20 | $135.01 | Ingersoll-Rand plc, Q3 2019 results | 2.20 | -0.28 | 0.59x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +87.4% | +42.0pp | +68.9% | ✗ |
+| 2019-12-27 | $134.35 | Ingersoll-Rand plc, Q3 2019 results | 2.20 | -0.27 | 0.58x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +96.2% | +44.9pp | +70.5% | ✗ |
+| 2020-01-03 | $133.15 | Ingersoll-Rand plc, Q3 2019 results | 2.20 | -0.25 | 0.55x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +93.0% | +41.3pp | +73.0% | ✗ |
+| 2020-01-10 | $131.18 | Ingersoll-Rand plc, Q3 2019 results | 2.20 | -0.21 | 0.50x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +91.2% | +44.8pp | +76.4% | ✗ |
+| 2020-01-17 | $133.92 | Ingersoll-Rand plc, Q3 2019 results | 2.20 | -0.26 | 0.57x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +77.6% | +34.1pp | +73.5% | ✗ |
+| 2020-01-24 | $130.60 | Ingersoll-Rand plc, Q3 2019 results | 2.20 | -0.20 | 0.49x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +78.4% | +41.1pp | +78.3% | ✗ |
+| 2020-01-30 | $135.14 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | -0.74 | 0.89x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +68.5% | +30.1pp | +72.8% | ✗ |
+| 2020-02-07 | $141.81 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | -0.92 | 1.23x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +46.8% | +8.7pp | +64.9% | ✗ |
+| 2020-02-14 | $146.55 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | -1.02 | 1.56x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +37.2% | +3.7pp | +59.7% | ✗ |
+| 2020-02-21 | $145.64 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | -1.00 | 1.49x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +38.8% | +5.2pp | +60.7% | ✗ |
+| 2020-02-28 | $129.04 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | -0.51 | 0.66x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +58.2% | +7.0pp | +81.4% | ✗ |
+| 2020-03-06 | $112.53 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | -0.68 | 1.19x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +39.0% | -10.1pp | +61.4% | ✗ |
+| 2020-03-13 | $103.44 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | -0.26 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +48.3% | -11.9pp | +75.3% | ✓ |
+| 2020-03-20 | $75.68 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | +1.10 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +115.8% | +16.6pp | +139.3% | ✓ |
+| 2020-03-27 | $82.67 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | +0.63 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +93.8% | +10.7pp | +118.8% | ✓ |
+| 2020-04-03 | $80.03 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | +0.74 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +99.3% | +12.2pp | +125.7% | ✓ |
+| 2020-04-09 | $91.60 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | +0.16 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +68.6% | +3.6pp | +96.9% | ✓ |
+| 2020-04-17 | $89.91 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | +0.22 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.8% | +13.1pp | +100.3% | ✓ |
+| 2020-04-24 | $84.03 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | +0.54 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +82.7% | +28.1pp | +113.8% | ✓ |
+| 2020-05-01 | $86.81 | Ingersoll-Rand plc, Q4 and full-year 2019 results | 2.20 | +0.38 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.5% | +16.8pp | +106.2% | ✓ |
+| 2020-05-06 | $79.82 | Trane Technologies plc, Q1 2020 results | 1.85 | -0.10 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +73.9% | +25.2pp | +123.3% | ✓ |
+| 2020-05-15 | $77.21 | Trane Technologies plc, Q1 2020 results | 1.85 | +0.17 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +84.7% | +40.4pp | +129.6% | ✓ |
+| 2020-05-22 | $83.36 | Trane Technologies plc, Q1 2020 results | 1.85 | -0.23 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +62.4% | +26.6pp | +111.5% | ✓ |
+| 2020-05-29 | $90.21 | Trane Technologies plc, Q1 2020 results | 1.85 | -0.47 | 0.31x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +60.9% | +20.7pp | +94.4% | ✗ |
+| 2020-06-05 | $102.01 | Trane Technologies plc, Q1 2020 results | 1.85 | -0.84 | 0.68x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.4% | +8.3pp | +71.2% | ✗ |
+| 2020-06-12 | $90.39 | Trane Technologies plc, Q1 2020 results | 1.85 | -0.48 | 0.31x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +49.3% | +17.4pp | +92.1% | ✗ |
+| 2020-06-19 | $89.29 | Trane Technologies plc, Q1 2020 results | 1.85 | -0.45 | 0.29x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +40.8% | +18.5pp | +93.3% | ✗ |
+| 2020-06-26 | $84.64 | Trane Technologies plc, Q1 2020 results | 1.85 | -0.29 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +61.0% | +27.1pp | +102.9% | ✓ |
+| 2020-07-02 | $90.53 | Trane Technologies plc, Q1 2020 results | 1.85 | -0.49 | 0.32x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +50.4% | +24.6pp | +88.5% | ✗ |
+| 2020-07-10 | $91.64 | Trane Technologies plc, Q1 2020 results | 1.85 | -0.54 | 0.35x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +48.2% | +22.2pp | +85.2% | ✗ |
+| 2020-07-17 | $102.45 | Trane Technologies plc, Q1 2020 results | 1.85 | -0.88 | 0.72x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.1% | +7.8pp | +64.4% | ✗ |
+| 2020-07-24 | $103.76 | Trane Technologies plc, Q1 2020 results | 1.85 | -0.93 | 0.78x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.8% | +12.0pp | +61.2% | ✗ |
+| 2020-07-30 | $110.86 | Trane Technologies plc, Q2 2020 results | 1.85 | -1.37 | 1.18x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.9% | +6.1pp | +49.8% | ✗ |
+| 2020-08-07 | $116.85 | Trane Technologies plc, Q2 2020 results | 1.85 | -1.51 | 1.70x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.2% | +9.1pp | +41.3% | ✗ |
+| 2020-08-14 | $118.88 | Trane Technologies plc, Q2 2020 results | 1.85 | -1.55 | 1.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.6% | +11.4pp | +38.3% | ✗ |
+| 2020-08-21 | $117.57 | Trane Technologies plc, Q2 2020 results | 1.85 | -1.53 | 1.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.3% | +15.5pp | +39.3% | ✗ |
+| 2020-08-28 | $120.30 | Trane Technologies plc, Q2 2020 results | 1.85 | -1.58 | 2.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.3% | +14.4pp | +35.5% | ✗ |
+| 2020-09-04 | $117.77 | Trane Technologies plc, Q2 2020 results | 1.85 | -1.53 | 1.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.1% | +18.3pp | +37.7% | ✗ |
+| 2020-09-11 | $116.99 | Trane Technologies plc, Q2 2020 results | 1.85 | -1.51 | 1.72x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.2% | +19.0pp | +38.2% | ✗ |
+| 2020-09-18 | $122.96 | Trane Technologies plc, Q2 2020 results | 1.85 | -1.63 | 2.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.6% | +10.4pp | +31.1% | ✗ |
+| 2020-09-25 | $118.91 | Trane Technologies plc, Q2 2020 results | 1.85 | -1.55 | 1.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.2% | +12.7pp | +35.0% | ✗ |
+| 2020-10-02 | $123.86 | Trane Technologies plc, Q2 2020 results | 1.85 | -1.65 | 2.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.9% | +10.3pp | +29.1% | ✗ |
+| 2020-10-09 | $129.12 | Trane Technologies plc, Q2 2020 results | 1.85 | -1.74 | 4.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.1% | +9.1pp | +23.5% | ✗ |
+| 2020-10-16 | $131.21 | Trane Technologies plc, Q2 2020 results | 1.85 | -1.78 | 5.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.0% | +5.6pp | +21.1% | ✗ |
+| 2020-10-23 | $129.22 | Trane Technologies plc, Q2 2020 results | 1.85 | -1.75 | 4.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.9% | +4.2pp | +22.5% | ✗ |
+| 2020-10-29 | $132.05 | Trane Technologies plc, Q3 2020 results | 1.85 | -1.72 | 5.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.6% | +4.1pp | +19.5% | ✗ |
+| 2020-11-06 | $144.32 | Trane Technologies plc, Q3 2020 results | 1.85 | -1.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.9% | +8.1pp | +9.1% | ✗ |
+| 2020-11-13 | $147.99 | Trane Technologies plc, Q3 2020 results | 1.85 | -2.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.3% | +7.7pp | +6.1% | ✗ |
+| 2020-11-20 | $144.20 | Trane Technologies plc, Q3 2020 results | 1.85 | -1.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.6% | +10.8pp | +8.7% | ✗ |
+| 2020-11-27 | $143.50 | Trane Technologies plc, Q3 2020 results | 1.85 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.1% | +14.2pp | +9.0% | ✗ |
+| 2020-12-04 | $141.85 | Trane Technologies plc, Q3 2020 results | 1.85 | -1.93 | 452.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.7% | +16.5pp | +10.1% | ✗ |
+| 2020-12-11 | $139.94 | Trane Technologies plc, Q3 2020 results | 1.85 | -1.88 | 32.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.8% | +18.2pp | +11.2% | ✗ |
+| 2020-12-18 | $141.06 | Trane Technologies plc, Q3 2020 results | 1.85 | -1.91 | 71.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.3% | +17.3pp | +10.0% | ✗ |
+| 2020-12-24 | $143.66 | Trane Technologies plc, Q3 2020 results | 1.85 | -1.98 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.8% | +14.8pp | +7.8% | ✗ |
+| 2020-12-31 | $145.16 | Trane Technologies plc, Q3 2020 results | 1.85 | -2.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.3% | +13.8pp | +6.3% | ✗ |
+| 2021-01-08 | $152.58 | Trane Technologies plc, Q3 2020 results | 1.85 | -2.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.3% | +15.3pp | +0.7% | ✗ |
+| 2021-01-15 | $149.51 | Trane Technologies plc, Q3 2020 results | 1.85 | -2.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.0% | +16.7pp | +2.6% | ✗ |
+| 2021-01-22 | $152.67 | Trane Technologies plc, Q3 2020 results | 1.85 | -2.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.6% | +8.0pp | +0.5% | ✗ |
+| 2021-01-29 | $143.35 | Trane Technologies plc, Q3 2020 results | 1.85 | -1.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.0% | +14.1pp | +7.0% | ✗ |
+| 2021-02-05 | $149.35 | Trane Technologies plc, Q4 and full-year 2020 results | 2.00 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.1% | +18.7pp | +3.0% | ✗ |
+| 2021-02-12 | $150.93 | Trane Technologies plc, Q4 and full-year 2020 results | 2.00 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.7% | +17.7pp | +2.2% | ✗ |
+| 2021-02-19 | $153.96 | Trane Technologies plc, Q4 and full-year 2020 results | 2.00 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.9% | +15.4pp | +0.6% | ✗ |
+| 2021-02-26 | $153.24 | Trane Technologies plc, Q4 and full-year 2020 results | 2.00 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.9% | +14.5pp | +1.4% | ✗ |
+| 2021-03-05 | $160.42 | Trane Technologies plc, Q4 and full-year 2020 results | 2.00 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.2% | +15.7pp | -2.7% | ✗ |
+| 2021-03-12 | $163.68 | Trane Technologies plc, Q4 and full-year 2020 results | 2.00 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.9% | +15.9pp | -4.1% | ✗ |
+| 2021-03-19 | $164.10 | Trane Technologies plc, Q4 and full-year 2020 results | 2.00 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.4% | +8.1pp | -4.0% | ✗ |
+| 2021-03-26 | $168.09 | Trane Technologies plc, Q4 and full-year 2020 results | 2.00 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.4% | +8.4pp | -6.0% | ✗ |
+| 2021-04-01 | $165.44 | Trane Technologies plc, Q4 and full-year 2020 results | 2.00 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.3% | +9.1pp | -4.2% | ✗ |
+| 2021-04-09 | $169.55 | Trane Technologies plc, Q4 and full-year 2020 results | 2.00 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.7% | +1.3pp | -6.3% | ✗ |
+| 2021-04-16 | $171.96 | Trane Technologies plc, Q4 and full-year 2020 results | 2.00 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.8% | +3.0pp | -7.3% | ✗ |
+| 2021-04-23 | $175.33 | Trane Technologies plc, Q4 and full-year 2020 results | 2.00 | -2.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.9% | +2.0pp | -8.8% | ✗ |
+| 2021-04-30 | $173.83 | Trane Technologies plc, Q4 and full-year 2020 results | 2.00 | -2.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.9% | +7.3pp | -7.6% | ✗ |
+| 2021-05-06 | $181.92 | Trane Technologies plc, Q1 2021 results | 2.45 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.0% | -1.3pp | -11.2% | ✓ |
+| 2021-05-14 | $184.20 | Trane Technologies plc, Q1 2021 results | 2.45 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.7% | -2.4pp | -11.9% | ✓ |
+| 2021-05-21 | $182.09 | Trane Technologies plc, Q1 2021 results | 2.45 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.0% | -5.8pp | -10.4% | ✓ |
+| 2021-05-28 | $186.40 | Trane Technologies plc, Q1 2021 results | 2.45 | -1.45 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.7% | -10.6pp | -12.1% | ✓ |
+| 2021-06-04 | $181.64 | Trane Technologies plc, Q1 2021 results | 2.45 | -1.45 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.8% | -6.0pp | -9.5% | ✓ |
+| 2021-06-11 | $185.23 | Trane Technologies plc, Q1 2021 results | 2.45 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.0% | -6.2pp | -10.9% | ✓ |
+| 2021-06-18 | $173.41 | Trane Technologies plc, Q1 2021 results | 2.45 | -1.32 | 40.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.0% | +2.0pp | -4.1% | ✗ |
+| 2021-06-25 | $180.00 | Trane Technologies plc, Q1 2021 results | 2.45 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.4% | +1.9pp | -7.1% | ✗ |
+| 2021-07-02 | $187.30 | Trane Technologies plc, Q1 2021 results | 2.45 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.0% | -0.1pp | -10.1% | ✓ |
+| 2021-07-09 | $190.32 | Trane Technologies plc, Q1 2021 results | 2.45 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.2% | -1.3pp | -11.0% | ✓ |
+| 2021-07-16 | $192.26 | Trane Technologies plc, Q1 2021 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.9% | -2.2pp | -11.3% | ✓ |
+| 2021-07-23 | $201.45 | Trane Technologies plc, Q1 2021 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.1% | -6.7pp | -14.7% | ✓ |
+| 2021-07-30 | $203.61 | Trane Technologies plc, Q1 2021 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.2% | -6.9pp | -15.1% | ✓ |
+| 2021-08-05 | $195.43 | Trane Technologies plc, Q2 2021 results | 2.30 | -1.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.2% | +3.2pp | -11.0% | ✗ |
+| 2021-08-13 | $191.18 | Trane Technologies plc, Q2 2021 results | 2.30 | -1.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.1% | +6.3pp | -8.5% | ✗ |
+| 2021-08-20 | $193.41 | Trane Technologies plc, Q2 2021 results | 2.30 | -1.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.6% | +3.3pp | -9.2% | ✗ |
+| 2021-08-27 | $198.78 | Trane Technologies plc, Q2 2021 results | 2.30 | -1.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.6% | +4.1pp | -11.2% | ✗ |
+| 2021-09-03 | $199.94 | Trane Technologies plc, Q2 2021 results | 2.30 | -1.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.4% | +3.1pp | -11.3% | ✗ |
+| 2021-09-10 | $190.07 | Trane Technologies plc, Q2 2021 results | 2.30 | -1.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.3% | +8.4pp | -6.3% | ✗ |
+| 2021-09-17 | $183.80 | Trane Technologies plc, Q2 2021 results | 2.30 | -1.47 | 27.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.2% | +9.9pp | -2.6% | ✗ |
+| 2021-09-24 | $183.24 | Trane Technologies plc, Q2 2021 results | 2.30 | -1.47 | 23.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.4% | +12.6pp | -1.8% | ✗ |
+| 2021-10-01 | $174.74 | Trane Technologies plc, Q2 2021 results | 2.30 | -1.47 | 7.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.3% | +17.9pp | +3.6% | ✗ |
+| 2021-10-08 | $172.02 | Trane Technologies plc, Q2 2021 results | 2.30 | -1.47 | 6.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.0% | +21.0pp | +5.9% | ✗ |
+| 2021-10-15 | $174.00 | Trane Technologies plc, Q2 2021 results | 2.30 | -1.47 | 6.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.8% | +21.2pp | +5.4% | ✗ |
+| 2021-10-22 | $181.16 | Trane Technologies plc, Q2 2021 results | 2.30 | -1.47 | 12.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.4% | +10.7pp | +1.8% | ✗ |
+| 2021-10-29 | $180.93 | Trane Technologies plc, Q2 2021 results | 2.30 | -1.45 | 12.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.1% | +12.9pp | +2.3% | ✗ |
+| 2021-11-04 | $180.90 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.80 | 10.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.6% | +27.7pp | +2.7% | ✗ |
+| 2021-11-12 | $192.91 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.7% | +22.7pp | -3.1% | ✗ |
+| 2021-11-19 | $195.99 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.5% | +20.6pp | -4.1% | ✗ |
+| 2021-11-26 | $194.25 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.5% | +18.5pp | -2.9% | ✗ |
+| 2021-12-03 | $193.30 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.6% | +16.6pp | -1.9% | ✗ |
+| 2021-12-10 | $202.69 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.2% | +17.8pp | -5.9% | ✗ |
+| 2021-12-17 | $194.34 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.4% | +21.5pp | -1.2% | ✗ |
+| 2021-12-23 | $197.30 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.7% | +22.3pp | -2.0% | ✗ |
+| 2021-12-31 | $202.03 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.5% | +20.7pp | -3.7% | ✗ |
