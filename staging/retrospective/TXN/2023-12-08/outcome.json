@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "TXN",
+ "as_of": "2023-12-08",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (TXN, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2024-06-07",
+   "price": 195.61,
+   "dividends": 2.6,
+   "total_return_pct": 26.2,
+   "benchmark_total_return_pct": 16.8,
+   "excess_pct": 9.4,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2024-12-06",
+   "price": 193.1,
+   "dividends": 5.26,
+   "total_return_pct": 26.3,
+   "benchmark_total_return_pct": 33.6,
+   "excess_pct": -7.3,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2025-12-08",
+   "price": 180.94,
+   "dividends": 10.76,
+   "total_return_pct": 22.1,
+   "benchmark_total_return_pct": 51.6,
+   "excess_pct": -29.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2026-12-08",
+   "price": 276.17,
+   "dividends": 16.54,
+   "total_return_pct": 86.4,
+   "benchmark_total_return_pct": 62.1,
+   "excess_pct": 24.3,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2025-07-11",
+   "price": 221.25
+  },
+  "low": {
+   "date": "2025-04-21",
+   "price": 145.61
+  },
+  "max_drawdown_pct": -33.9,
+  "return_to_avg_price_m12_m24_pct": 16.9
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 1,
+   "why": "Texas Instruments: analog leader; industrial/auto semi cycle, capex-heavy",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
