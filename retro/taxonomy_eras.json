@@ -2267,6 +2267,21 @@
     "note": "the company's name from July 2023; first in the 8-K on the change of name, EDGAR full-text search under CIK 101829 (approximate)"
    },
    {
+    "term": "Otis Worldwide Corporation",
+    "first_seen": "2019-07-17",
+    "note": "the separated Otis business; first in a filing of July 2019, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "Raytheon Intelligence & Space",
+    "first_seen": "2020-04-03",
+    "note": "a segment of the company formed on that day; first in the 8-K on the completed merger, EDGAR full-text search under CIK 101829"
+   },
+   {
+    "term": "Raytheon Missiles & Defense",
+    "first_seen": "2020-04-03",
+    "note": "a segment of the company formed on that day; first in the 8-K on the completed merger, EDGAR full-text search under CIK 101829"
+   },
+   {
     "term": "Bucyrus",
     "first_seen": "2010-01-28",
     "note": "the mining-equipment maker Caterpillar agreed to acquire on 2010-11-15 (completed 2011-07-08); first in a filing under Caterpillar's CIK in the transcript 8-K of its Q4 2009 call (accepted 2010-01-28 13:42 ET, during the session), EDGAR full-text search"

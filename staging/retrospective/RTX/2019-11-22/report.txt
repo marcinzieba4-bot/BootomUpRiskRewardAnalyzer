@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  UTX  ·  United Technologies Corporation  ·  $147.70  ·  RETROSPECTIVE as of 2019-11-22
+  Signal: ◉ BUY   Ratio B: 0.70x   Adj gap: -0.93  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2019-11-22; latest print Q3 2019 (Oct 22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Otis                      $    14.5  $  14.5  $  15.4      +0.0      +0.9
+    +4.6% revenues in FY18
+  Carrier                   $    21.3  $  21.3  $  22.6      +0.0      +1.3
+    +6.2% revenues in FY18
+  Pratt & Whitney           $    21.8  $  21.8  $  23.2      +0.0      +1.4
+    +20.0% revenues in FY18
+  Collins Aerospace System  $    18.7  $  18.7  $  19.9      +0.0      +1.2
+    +13.2% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    76.3  $  76.3  $  81.1      +0.0      +4.8
+  FY2019E = FY18 $66.50B × (1 + 14.7%: FY19 revenue guide midpoint (Q3 2019 release)); split pro rata to FY18 segment sales (FY2018 10-K)
+  Q3 2019 (Oct 22): revenues $19.50B +18.1%; Carrier -1.2%, Pratt & Whitney +10.3%;
+  segment margin 14.22% (+206.0bp); pre-tax margin 12.25% (+154.0bp); EPS $1.33 vs $1.54
+  Activity: net sales $19,496M vs $16,510M a year earlier ('Third quarter sales of $19.5 billion were up 18 percent over the prior year, including 5 points of organic sales growth and 14 points of acquisition benefit offset by 1 point of foreign exchange headwind'); Otis +2.6%, Collins Aerospace Systems +64.2%; segment operating profit $2,831M vs $2,049M, income before income taxes $2,388M vs $1,768M; 'Equipment orders at Carrier were down 11 percent organically'; cash and cash equivalents $7,341M at September 30, 2019; EPS diluted $1.33 vs $1.54 as reported ('Adjusted EPS of $2.21 was up 15 percent')
+  FY19 guide (Q4 2018 release, Q1 2019 release, Q2 2019 release, 8-K of September 5, 2019, Q3 2019 release): EPS $8.05-8.15 (Q3 2019 release: diluted EPS range, the company's adjusted figure from continuing operations); revenue $76-76.5B (+14.3-15% on FY18's $66.50B; Q3 2019 release); no margin guide in numbers
+
+  FY2019E EPS check:  $76.3B × 12.4% pre-tax × (1−31.7%) ÷ 0.864B  =  $7.51  (FY2019E EPS, guide midpoint ($8.05-8.15, Q3 2019 release))
+  FY2021E BEAR check: $76.3B × 12.4% ÷ 0.838B  =  $7.74  (scenario $7.70)
+  FY2021E BULL check: $81.1B × 12.8% ÷ 0.838B  =  $8.50  (scenario $10.93)
+  Every 1pp of pre-tax margin ≈ $0.60 EPS ≈ $10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Carrier revenue growth             -10.0%   ≥-1.0%    ≥7.0%   ≥18.0%     -1.2%  ⚠ BEAR  █░░░
+  Pratt & Whitney revenue growth     -13.0%   ≥-4.0%    ≥5.0%   ≥20.0%    +10.3%  ▲ BULL  ███░
+  Revenue growth                      -6.0%    ≥1.0%    ≥9.0%   ≥21.0%    +18.1%  ▲ BULL  ███░
+  Segment margin change             -550.0bp  ≥-260.0bp  ≥40.0bp  ≥520.0bp  +206.0bp  ▲ BULL  ███░
+  Pre-tax margin change             -590.0bp  ≥-270.0bp  ≥50.0bp  ≥520.0bp  +154.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.45 / 4.00
+  Market composite:   3.48 / 4.00  (back-solved from $148 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 2.55  →  Gap -0.93  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenue +11.1%, segment margin 13.65%; Q3 segment margin 14.22% (+206bp YoY), Pratt & Whitney revenues +10.3%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.2x FY19E vs a 16.7x 10-yr median (86th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY19 revenue guide +14.3-15% vs a 3.6% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY18 free cash flow $4.42B, dividend $2.94 a year, share repurchase $325M in 2018  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Carrier revenue growth               -1.2%    -10.0%   -8.8%  Housing and construction demand falls
+  Pratt & Whitney revenue growth      +10.3%    -13.0%  -23.3%  Airlines park aircraft and defer spares
+  Revenue growth                      +18.1%     -6.0%  -24.1%  Construction and aerospace turn together
+  Segment margin change             +206.0bp  -550.0bp  -756.0bp  Volume falls faster than costs
+  Pre-tax margin change             +154.0bp  -590.0bp  -744.0bp  Restructuring, pension and interest c…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers building systems…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$135  (model)  /  $116 (defined)
+  Bear probability (proxy model):  10.2%
+
+  KEY TRIGGER: Revenue growth went from +17.5% (Q2 2019) to +18.1% (Q3 2019);
+  the bear case needs Carrier (-1.2% now) and Pratt & Whitney
+  (+10.3% now) to weaken together. Elevator service, aircraft engine
+  spares and military programs carry the base; heating and cooling equipment and new
+  building systems swing with housing and construction.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.10  (FY2019E EPS, guide midpoint ($8.05-8.15, Q3 2019 release))
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2009 16.8x, 2010 13.9x, 2011 14.3x, 2012 14.8x, 2013 14.5x, 2014 15.4x, 2015 13.8x, 2016 12.8x, 2017 16.3x, 2018 13.4x, 2019 12.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $113/share
+  Current $148 vs Updated EPP $113:  +30%  moderate distance to floor
+  Bear $116 vs Updated EPP $113:  +2%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Carrier revenue growth                      -1.0       +0.2   BASE floor (vs -1 now)
+  Pratt & Whitney revenue growth              -4.0      -14.3   BASE floor (vs +10 now)
+  Revenue growth                               1.0      -17.1   BASE floor (vs +18 now)
+  Segment margin change                     -260.0     -466.0   BASE floor (vs +206 now)
+  Pre-tax margin change                     -270.0     -424.0   BASE floor (vs +154 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.10 × (1+14.2%)² = $10.56
+  At 16x P/E (conservative):  $169/share
+  + Cumul. dividends (2yr):  +$6.06/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $169  (▲21 from $148)
+  Conservative total return:  +19% over 2yr  = +9%/yr
+
+  14.2% EPS growth is what is left once the premium multiple (18.2x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2021E EPS of $8.85,
+  i.e. 4.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $100.48  –  $149.81  (at 96th pct of range)
+  Annual dividend:      $2.94/share  (yield 2.0%)
+  Realized vol (1yr):   23% annualized
+  Beta vs broad market: 1.10
+  1-sigma range (1yr):  $114  –  $181  ($148 ± 23%)
+  2-sigma range (1yr):  $80  –  $215
+  ────────────────────────────────────────────────────────────
+  Bear $116 requires:  ~0.9σ price move  (within normal vol range)
+  A building systems and aerospace company with a 1.1 beta: the stock is +45% off its December
+  low while revenue growth went from +17.5% (Q2 2019) to +18.1% (Q3 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        7.70  15.0x  $    116    10.2%      2.3%    +7.9pp  EPS -2.5%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE       10.93  16.7x  $    183    35.5%      8.1%   +27.4pp  EPS +16.2%/yr (FY19 guide + margin + buyback); P/E at its 10-yr median
+  BULL       10.93  17.7x  $    193    45.6%     28.4%   +17.2pp  EPS +16.2%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.95  18.4x  $    201     8.6%     61.1%   -52.5pp  EPS +16.3%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $182  /  Market EV: $195  /  Current: $148
+  Conservative EV (2yr, ④): $169 + $6.06 divs = $175 total value
+  Downside (→ Bear $116): 21.5%   Upside (→ Bull $193): 30.7%   Ratio B 0.70x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $148 the market needs $195 in two years —
+  above the BULL case. That is a market composite of 3.48 against a model
+  read of 2.55: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.70x     +30%    -0.93  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.50x     +30%    -0.09  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.01x     +30%    -1.22  OVERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.56x     +30%    -0.40  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.89x     +30%    -1.22  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.70x     +30%    -0.63  OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.70x      +7%    -0.93  OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.70x     +30%    +0.27  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (late January) — the next read on Carrier (-1.2% now) and Pratt & Whitney (+10.3% now)
+  (2) Margins — segment +206.0bp and pre-tax +154.0bp in Q3 2019: volume, pricing and restructuring charges
+  (3) The FY19 EPS guide — $8.05-8.15 (Q3 2019 release)
+  (4) Orders and markets, in the Q3 2019 release's words — 'Equipment orders at Carrier were down 11 percent organically'
+  (5) Capital return at 18x — share repurchase $325M in 2018: management's own read of the multiple
+  ◉ BUY  |  EPP floor $113  |  ADD below ~$156  |  TRIM above $193
+════════════════════════════════════════════════════════════════════════
+

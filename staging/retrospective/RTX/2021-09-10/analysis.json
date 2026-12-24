@@ -1,0 +1,239 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RTX",
+ "company": "Raytheon Technologies Corporation",
+ "as_of": "2021-09-10",
+ "price_date": "2021-09-10",
+ "price": 83.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aerospace and defense signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Raytheon Technologies Corporation is an aerospace and defense company that provides advanced systems and services for commercial, military and government customers worldwide.' 'the performance of those businesses is directly tied to the economic conditions in the commercial aerospace industry, which is cyclical in nature' (the FY2020 10-K's own word, so CYCLICAL; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for aerospace or defense on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2020 10-K names the cloud only as a place of cyber attacks, 'attacks on the IT infrastructure of our customers, suppliers, subcontractors and other third parties with whom we do business routinely, both on premises and in the cloud'; ECOMMERCE to physical retail, malls, grocery and the distribution of consumer goods; the FY2020 10-K does not mention e-commerce; STREAMING to television networks and pay-TV; the FY2020 10-K does not mention streaming; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the company holds no oil, gas or coal reserves, and of climate rules the FY2020 10-K says 'Changes in environmental and climate change laws or regulations, including laws relating to greenhouse gas emissions, could lead to new or additional investment in product designs and could increase environmental compliance expenditures, including increased energy and raw materials costs'; EV to combustion powertrains, auto parts and fuel retail; the company makes no road vehicles or parts for them, and the FY2020 10-K does not mention electric vehicles; CRYPTO to payments networks, banks, exchanges and remittance; the FY2020 10-K does not mention cryptocurrencies or blockchain), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Raytheon Technologies Corporation is an aerospace and defense company that provides advanced systems and services for commercial, military and government customers worldwide.' 'the performance of those businesses is directly tied to the economic conditions in the commercial aerospace industry, which is cyclical in nature' (the FY2020 10-K's own word, so CYCLICAL; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for aerospace or defense on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2020 10-K names the cloud only as a place of cyber attacks, 'attacks on the IT infrastructure of our customers, suppliers, subcontractors and other third parties with whom we do business routinely, both on premises and in the cloud'; ECOMMERCE to physical retail, malls, grocery and the distribution of consumer goods; the FY2020 10-K does not mention e-commerce; STREAMING to television networks and pay-TV; the FY2020 10-K does not mention streaming; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the company holds no oil, gas or coal reserves, and of climate rules the FY2020 10-K says 'Changes in environmental and climate change laws or regulations, including laws relating to greenhouse gas emissions, could lead to new or additional investment in product designs and could increase environmental compliance expenditures, including increased energy and raw materials costs'; EV to combustion powertrains, auto parts and fuel retail; the company makes no road vehicles or parts for them, and the FY2020 10-K does not mention electric vehicles; CRYPTO to payments networks, banks, exchanges and remittance; the FY2020 10-K does not mention cryptocurrencies or blockchain), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; +2% to EPP floor; model-vs-market gap -0.47; conservative 2yr +52%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 81.2,
+  "epp_gap_pct": 2.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.15,
+  "sca": 0.15,
+  "adj_composite": 3.3,
+  "market_composite": 3.77,
+  "adj_gap": -0.47,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 51.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.06,
+    "pe": 18.5,
+    "price": 75,
+    "desc": "Flat EPS (no EPS change in FY19-FY19 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.49,
+    "pe": 30.7,
+    "price": 76,
+    "desc": "EPS -21.7%/yr (FY21 guide + margin + buyback); P/E at its 2.7-yr ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 2.49,
+    "pe": 32.9,
+    "price": 82,
+    "desc": "EPS -21.7%/yr (no FY19-FY19 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.49,
+    "pe": 35.3,
+    "price": 88,
+    "desc": "EPS -21.7%/yr (no 2-yr run in FY19-FY19: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 2.2,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 51.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.4,
+   "epp_gap_pct": 2.2,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 51.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 2.2,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 51.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 6.0,
+   "epp_gap_pct": 2.2,
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 51.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 2.2,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 51.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 2.2,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 51.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": -11.1,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 51.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 2.2,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 51.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "RTX (retrospective, 2021-09-10) ✕ AVOID — Ratio B infx (9.6% downside to Bear $75 / +-1.2% upside to Bull $82) | Adj composite 3.30 vs market 3.77: gap -0.47 [MODESTLY OVERVALUED] | +2% against the EPP floor $81 (20x FY21E $4.06) | Conservative 2-yr case: +51.8% total (+25.9%/yr) | At 20.4x FY21E the 15% hurdle price $110 sits above the BULL case; Pratt & Whitney revenues +22.7% in Q2 2021, forward revenues +13.8-15.6% (FY21 revenue guide); no theme in the registry is live for aerospace or defense on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "UT106",
+   "published": "2021-02-09",
+   "filed": "accepted 2021-02-08 17:07 ET, after the close: counted from the next trading day",
+   "title": "Raytheon Technologies Corporation, FY2020 Form 10-K (accession 0000101829-21-000008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182921000008/rtx-20201231.htm",
+   "supports": "the FY2020 history vintage; the business and risk-factor sentences"
+  },
+  {
+   "id": "UT104",
+   "published": "2020-10-28",
+   "filed": "accepted 2020-10-27 16:49 ET, after the close: counted from the next trading day",
+   "title": "Raytheon Technologies Corporation, 2019 annual report recast without Carrier and Otis (8-K exhibit 99.2) (accession 0000101829-20-000072)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000072/utx-20201027.htm",
+   "supports": "2019 from continuing operations; the one-off effects of 2017-2019 on that basis"
+  },
+  {
+   "id": "UT105",
+   "published": "2021-01-26",
+   "filed": "accepted 2021-01-26 06:57 ET, before the open",
+   "title": "Raytheon Technologies Corporation, Q4 and full-year 2020 results (8-K exhibit 99) (accession 0000101829-21-000004)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182921000004/rtx-20210126.htm",
+   "supports": "the Q4 2020 print, the 2020 figures and the 2021 guide"
+  },
+  {
+   "id": "UT107",
+   "published": "2021-04-27",
+   "filed": "accepted 2021-04-27 07:03 ET, before the open",
+   "title": "Raytheon Technologies Corporation, Q1 2021 results (8-K exhibit 99) (accession 0000101829-21-000021)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182921000021/rtx-20210427.htm",
+   "supports": "the Q1 2021 print and the 2021 guide"
+  },
+  {
+   "id": "UT110",
+   "published": "2021-07-27",
+   "filed": "accepted 2021-07-27 06:57 ET, before the open",
+   "title": "Raytheon Technologies Corporation, Q2 2021 results (8-K exhibit 99) (accession 0000101829-21-000045)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182921000045/rtx-20210727.htm",
+   "supports": "the Q2 2021 print and the 2021 guide"
+  },
+  {
+   "id": "UT109",
+   "published": "2021-05-18",
+   "filed": "accepted 2021-05-18 09:00 ET, before the open",
+   "title": "Raytheon Technologies Corporation, investor meeting of May 18, 2021 (8-K exhibit 99.1) (accession 0000101829-21-000032)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182921000032/rtx-20210518.htm",
+   "supports": "the 2021 guide, reaffirmed"
+  },
+  {
+   "id": "UT108",
+   "published": "2021-04-28",
+   "filed": "accepted 2021-04-27 16:05 ET, after the close: counted from the next trading day",
+   "title": "Raytheon Technologies Corporation, Q1 2021 Form 10-Q (accession 0000101829-21-000024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182921000024/rtx-20210331.htm",
+   "supports": "the $0.51 quarterly dividend"
+  },
+  {
+   "id": "UT98",
+   "published": "2020-04-03",
+   "filed": "accepted 2020-04-03 09:10 ET, before the open",
+   "title": "Raytheon Technologies Corporation, completion of the Raytheon merger (8-K, item 7.01) (accession 0001140361-20-007906)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000114036120007906/nc10010681x1_8k.htm",
+   "supports": "the new name and symbol; the outlooks of two segments withdrawn"
+  },
+  {
+   "id": "UT97",
+   "published": "2020-03-13",
+   "filed": "accepted 2020-03-13 08:01 ET, before the open",
+   "title": "United Technologies Corporation, board approval of the separations (8-K exhibit 99.1) (accession 0001140361-20-005675)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000114036120005675/nc10009877x1_8k.htm",
+   "supports": "the distributions of Carrier and Otis: ratios, record date and effective time"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-09-10",
+   "title": "Yahoo Finance daily prices, Raytheon Technologies Corporation common stock (NYSE: RTX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com",
+   "supports": "close $83.00 as traded on AS_OF, 52-week range, realized vol, beta, the 2.7-yr ex-FY20 P/E distribution from 2019-01-02, on the share basis after the 2-for-1 splits of 1999 and 2005; the days before 2020-04-03 as traded, with Carrier and Otis"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

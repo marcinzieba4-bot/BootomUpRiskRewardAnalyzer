@@ -9040,7 +9040,7 @@ try:
                              "sales_growth": -60.0, "normalization_note": "PLANTED", "shares_note": "PLANTED",      # (RTX 2010-2013) the later fields too
                              "restates": {str(y): {"eps": 0.01, "revenue_usd_b": 0.01, "note": "PLANTED"} for y in range(y0 - 9, y0 + 1)}, **yt}
         last.update(carrier_name="PLANTED", shares_from={"source": last["source"], "quarter": "PLANTED"})
-        v.update(revenue_note="PLANTED", cloud_reading="PLANTED", theme_readings={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})      # (RTX 2014-2017) the last
+        v.update(revenue_note="PLANTED", cloud_reading="PLANTED", theme_readings={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")})      # (RTX 2014-2021) the last
         v.update(yt, company="PLANTED", exchange="PLANTED", symbol="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED",
                  fy_label="FY99", doc="PLANTED", shares_note="PLANTED", prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED",
                  check_pretax_margin=-50.0, check_pretax_note="PLANTED", prev_fy_sales_growth=-60.0, dividend_annual=9.99, dividend_note="PLANTED",
@@ -9054,9 +9054,13 @@ try:
                                     "eps_guide": eps_, "eps_guide_note": "PLANTED", "rev_guide_usd_b": rev_, "note": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         f["listings"].append({"published": later, "effective": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED", "note": "PLANTED"})
-        f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED"})
+        f["company_names"].append({"published": later, "effective": later, "source": last["source"], "company": "PLANTED", "business_line": "PLANTED", "kind_text": "PLANTED", "note": "PLANTED"})
         f["splits"].append({"effective": later, "ratio": 0.01, "published": later, "source": last["source"], "note": "PLANTED"})
-        f["distributions"].append({"effective": later, "yahoo_factor": 9.99, "published": later, "source": last["source"], "note": "PLANTED"})
+        f["distributions"].append({"kind": "spin-off", "name": "PLANTED", "effective": later, "published": later, "source": last["source"], "shares_per_share": 9.99,
+                                   "joint_yahoo_factor": 9.99, "note": "PLANTED"})
+        for y in (int(cutoff[:4]), int(cutoff[:4]) + 1):      # (RTX 2018-2021) an adjusted-only range
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "more_quotes": [], "eps_guide": None,
+                                "eps_guide_note": None, "rev_guide_usd_b": None, "note": "PLANTED", "adj_only": [0.01, 0.02]})
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </RTX firewall block>
     # <SIE firewall block>
