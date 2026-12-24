@@ -25,7 +25,7 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | SAP | 2010-2013 | session_01XUZFMjrL3TnBRG12e1B48E | 12-24 10:36 | running |
 | ORCL | 2010-2013 | session_01XUZFMmT8pgsFY13y4n9sha | 12-24 10:36 | merged: 209 dates, CHEAP 204, FAIR 5 (Sun's hardware out of BASE 36, signals at BEAR 132, five-year window 53) |
 | LRCX | 2010-2013 | session_01XUZFMmcf4vMtH6ooagGyNL | 12-24 10:37 | merged: 209 dates, CHEAP 123, FAIR 10, RICH 76 (last four quarters' EPS 48, three-year window 35) |
-| NOW | 2018-2021 | session_01XUZFMiVHyWnxwXCdRvJ4nD | 12-24 10:40 | running |
+| NOW | 2018-2021 | session_01XUZFMiVHyWnxwXCdRvJ4nD | 12-24 10:40 | merged: 209 dates, CHEAP 89, FAIR 64, RICH 56 ($0.08 to 2021-01-22, then $0.59; frozen margin step 39, pre-conversion shares 110) |
 | CSCO | 2014-2017 | session_01XUZFMkQzpZ1KAT6np6ytAa | 12-24 10:57 | running |
 | INTU | 2014-2017 | session_01XUZFMnBiAPp2Gm3c41b4AY | 12-24 11:04 | running |
 | LRCX | 2014-2017 | session_01XUZFMmoEZej2rYCe39dkCX | 12-24 11:07 | running |
