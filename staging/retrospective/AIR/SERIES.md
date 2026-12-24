@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $55.90 | EADS nine-month 2013 results release | 2.85 | -0.43 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.7% | +2.1pp | +4.4% | ✗ |
 | 2013-12-27 | $56.24 | EADS nine-month 2013 results release | 2.85 | -0.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.0% | -2.3pp | +4.2% | ✓ |
 | 2013-12-31 | $55.81 | EADS nine-month 2013 results release | 2.85 | -0.43 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.6% | -0.2pp | +5.3% | ✓ |
+| 2014-01-10 | $55.28 | EADS nine-month 2013 results release | 2.85 | -0.41 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.8% | +1.2pp | +7.2% | ✗ |
+| 2014-01-17 | $57.03 | EADS nine-month 2013 results release | 2.85 | -0.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.9% | -4.8pp | +4.3% | ✓ |
+| 2014-01-24 | $52.78 | EADS nine-month 2013 results release | 2.85 | -0.24 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.6% | +0.6pp | +13.1% | ✗ |
+| 2014-01-31 | $52.61 | EADS nine-month 2013 results release | 2.85 | -0.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.6% | +0.4pp | +13.7% | ✗ |
+| 2014-02-07 | $52.51 | EADS nine-month 2013 results release | 2.85 | -0.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.7% | -2.4pp | +14.2% | ✓ |
+| 2014-02-14 | $53.20 | EADS nine-month 2013 results release | 2.85 | -0.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.1% | -5.7pp | +12.8% | ✓ |
+| 2014-02-21 | $52.38 | EADS nine-month 2013 results release | 2.85 | -0.21 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.2% | +0.4pp | +14.7% | ✗ |
+| 2014-02-27 | $53.78 | Airbus Group full-year 2013 results release | 2.15 | -1.50 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.6% | +1.2pp | +11.8% | ✗ |
+| 2014-03-07 | $51.31 | Airbus Group full-year 2013 results release | 2.15 | -1.43 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.6% | +12.8pp | +17.4% | ✗ |
+| 2014-03-14 | $49.96 | Airbus Group full-year 2013 results release | 2.15 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.8% | +10.8pp | +20.5% | ✗ |
+| 2014-03-21 | $51.90 | Airbus Group full-year 2013 results release | 2.15 | -1.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.1% | +6.7pp | +15.9% | ✗ |
+| 2014-03-28 | $52.60 | Airbus Group full-year 2013 results release | 2.15 | -1.45 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.3% | +3.3pp | +14.4% | ✗ |
+| 2014-04-04 | $54.00 | Airbus Group full-year 2013 results release | 2.15 | -1.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.8% | -5.3pp | +11.4% | ✓ |
+| 2014-04-11 | $49.81 | Airbus Group full-year 2013 results release | 2.15 | -1.37 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.0% | +0.1pp | +20.6% | ✗ |
+| 2014-04-17 | $51.33 | Airbus Group full-year 2013 results release | 2.15 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.0% | -1.9pp | +16.8% | ✓ |
+| 2014-04-25 | $50.40 | Airbus Group full-year 2013 results release | 2.15 | -1.38 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.2% | +3.8pp | +18.7% | ✗ |
+| 2014-05-02 | $49.25 | Airbus Group full-year 2013 results release | 2.15 | -1.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.8% | +1.8pp | +21.2% | ✗ |
+| 2014-05-09 | $48.66 | Airbus Group full-year 2013 results release | 2.15 | -1.33 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.4% | +4.5pp | +22.4% | ✗ |
+| 2014-05-14 | $51.97 | Airbus Group first-quarter 2014 results release | 2.65 | -0.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.4% | -0.3pp | +14.4% | ✓ |
+| 2014-05-23 | $51.59 | Airbus Group first-quarter 2014 results release | 2.65 | -0.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.0% | -0.1pp | +14.9% | ✓ |
+| 2014-05-30 | $52.61 | Airbus Group first-quarter 2014 results release | 2.65 | -0.83 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.8% | -1.6pp | +12.4% | ✓ |
+| 2014-06-06 | $53.69 | Airbus Group first-quarter 2014 results release | 2.65 | -0.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.4% | -9.0pp | +9.9% | ✓ |
+| 2014-06-13 | $51.28 | Airbus Group first-quarter 2014 results release | 2.65 | -0.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.9% | -6.8pp | +14.8% | ✓ |
+| 2014-06-20 | $50.19 | Airbus Group first-quarter 2014 results release | 2.65 | -0.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.2% | +0.8pp | +17.0% | ✗ |
+| 2014-06-27 | $49.29 | Airbus Group first-quarter 2014 results release | 2.65 | -0.73 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.4% | +0.1pp | +18.8% | ✗ |
+| 2014-07-04 | $47.97 | Airbus Group first-quarter 2014 results release | 2.65 | -0.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.1% | +2.0pp | +21.7% | ✗ |
+| 2014-07-11 | $47.11 | Airbus Group first-quarter 2014 results release | 2.65 | -0.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.9% | -1.0pp | +23.6% | ✓ |
+| 2014-07-18 | $44.48 | Airbus Group first-quarter 2014 results release | 2.65 | -0.52 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.0% | +9.3pp | +30.4% | ✗ |
+| 2014-07-25 | $44.50 | Airbus Group first-quarter 2014 results release | 2.65 | -0.51 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.4% | +6.6pp | +29.8% | ✗ |
+| 2014-07-31 | $43.36 | Airbus Group first-half 2014 results release | 3.00 | -0.04 | 52.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.1% | +10.3pp | +33.0% | ✗ |
+| 2014-08-08 | $42.22 | Airbus Group first-half 2014 results release | 3.00 | -0.01 | 18.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.2% | +8.0pp | +35.7% | ✗ |
+| 2014-08-15 | $43.47 | Airbus Group first-half 2014 results release | 3.00 | -0.04 | 63.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.0% | +9.8pp | +31.3% | ✗ |
+| 2014-08-22 | $44.73 | Airbus Group first-half 2014 results release | 3.00 | -0.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.3% | +3.4pp | +27.1% | ✗ |
+| 2014-08-29 | $46.81 | Airbus Group first-half 2014 results release | 3.00 | -0.13 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.9% | +2.0pp | +21.2% | ✗ |
+| 2014-09-05 | $49.19 | Airbus Group first-half 2014 results release | 3.00 | -0.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.6% | +1.8pp | +15.2% | ✗ |
+| 2014-09-12 | $48.50 | Airbus Group first-half 2014 results release | 3.00 | -0.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.5% | +4.7pp | +16.8% | ✗ |
+| 2014-09-19 | $49.38 | Airbus Group first-half 2014 results release | 3.00 | -0.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.0% | +1.4pp | +14.6% | ✗ |
+| 2014-09-26 | $49.34 | Airbus Group first-half 2014 results release | 3.00 | -0.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.5% | -1.1pp | +14.7% | ✓ |
+| 2014-10-03 | $49.58 | Airbus Group first-half 2014 results release | 3.00 | -0.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.4% | -0.7pp | +14.2% | ✓ |
+| 2014-10-10 | $45.44 | Airbus Group first-half 2014 results release | 3.00 | -0.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.1% | +7.1pp | +24.5% | ✗ |
+| 2014-10-17 | $43.96 | Airbus Group first-half 2014 results release | 3.00 | -0.04 | 32.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.6% | +8.4pp | +28.5% | ✗ |
+| 2014-10-24 | $45.29 | Airbus Group first-half 2014 results release | 3.00 | -0.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.6% | +12.8pp | +24.6% | ✗ |
+| 2014-10-31 | $47.60 | Airbus Group first-half 2014 results release | 3.00 | -0.13 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.8% | +11.2pp | +18.3% | ✗ |
+| 2014-11-07 | $48.24 | Airbus Group first-half 2014 results release | 3.00 | -0.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.4% | +6.3pp | +16.3% | ✗ |
+| 2014-11-14 | $48.46 | Airbus Group nine-month 2014 results release | 2.65 | -0.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.5% | +11.3pp | +15.3% | ✗ |
+| 2014-11-21 | $48.28 | Airbus Group nine-month 2014 results release | 2.65 | -0.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.7% | +14.0pp | +15.4% | ✗ |
+| 2014-11-28 | $48.99 | Airbus Group nine-month 2014 results release | 2.65 | -0.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.7% | +17.1pp | +13.4% | ✗ |
+| 2014-12-05 | $49.83 | Airbus Group nine-month 2014 results release | 2.65 | -0.76 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.2% | +14.8pp | +11.3% | ✗ |
+| 2014-12-12 | $40.71 | Airbus Group nine-month 2014 results release | 2.65 | -0.43 | 23.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.6% | +37.7pp | +36.0% | ✗ |
+| 2014-12-19 | $41.69 | Airbus Group nine-month 2014 results release | 2.65 | -0.46 | 102.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +57.7% | +44.3pp | +32.8% | ✗ |
+| 2014-12-24 | $41.53 | Airbus Group nine-month 2014 results release | 2.65 | -0.45 | 21.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +57.5% | +44.6pp | +33.3% | ✗ |
+| 2015-01-02 | $41.53 | Airbus Group nine-month 2014 results release | 2.65 | -0.45 | 21.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +57.3% | +44.2pp | +33.5% | ✗ |
+| 2015-01-09 | $44.55 | Airbus Group nine-month 2014 results release | 2.65 | -0.53 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +52.1% | +37.0pp | +24.6% | ✗ |
+| 2015-01-16 | $46.40 | Airbus Group nine-month 2014 results release | 2.65 | -0.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.9% | +28.9pp | +19.9% | ✗ |
+| 2015-01-23 | $49.28 | Airbus Group nine-month 2014 results release | 2.65 | -0.64 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.9% | +23.3pp | +13.3% | ✗ |
+| 2015-01-30 | $47.20 | Airbus Group nine-month 2014 results release | 2.65 | -0.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.4% | +20.9pp | +18.6% | ✗ |
+| 2015-02-06 | $48.35 | Airbus Group nine-month 2014 results release | 2.65 | -0.62 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.7% | +20.1pp | +16.1% | ✗ |
+| 2015-02-13 | $49.75 | Airbus Group nine-month 2014 results release | 2.65 | -0.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.4% | +22.3pp | +13.3% | ✗ |
+| 2015-02-20 | $52.46 | Airbus Group nine-month 2014 results release | 2.65 | -0.81 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.6% | +16.2pp | +7.9% | ✗ |
+| 2015-02-27 | $55.33 | Airbus Group full-year 2014 results release | 2.90 | +0.06 | 5.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +28.0% | +11.3pp | +2.7% | ✗ |
+| 2015-03-06 | $59.42 | Airbus Group full-year 2014 results release | 2.90 | -0.05 | 11.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +23.8% | +5.0pp | -4.0% | ✗ |
+| 2015-03-13 | $63.56 | Airbus Group full-year 2014 results release | 2.90 | -0.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.0% | -5.8pp | -10.0% | ✓ |
+| 2015-03-20 | $61.40 | Airbus Group full-year 2014 results release | 2.90 | -0.09 | 27.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.1% | +2.3pp | -6.5% | ✗ |
+| 2015-03-27 | $60.41 | Airbus Group full-year 2014 results release | 2.90 | -0.07 | 16.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.9% | +1.1pp | -4.7% | ✗ |
+| 2015-04-02 | $60.76 | Airbus Group full-year 2014 results release | 2.90 | -0.07 | 13.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.5% | +3.0pp | -4.9% | ✗ |
+| 2015-04-10 | $61.91 | Airbus Group full-year 2014 results release | 2.90 | -0.09 | 21.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.9% | +2.6pp | -6.1% | ✗ |
+| 2015-04-17 | $62.18 | Airbus Group full-year 2014 results release | 2.90 | -0.09 | 16.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.7% | +1.7pp | -6.2% | ✗ |
+| 2015-04-24 | $65.14 | Airbus Group full-year 2014 results release | 2.90 | -0.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.5% | +3.2pp | -10.1% | ✗ |
+| 2015-04-30 | $62.00 | Airbus Group first-quarter 2015 results release | 2.80 | -0.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.9% | +7.5pp | -5.1% | ✗ |
+| 2015-05-08 | $63.40 | Airbus Group first-quarter 2015 results release | 2.80 | -0.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.0% | +7.6pp | -6.5% | ✗ |
+| 2015-05-15 | $60.86 | Airbus Group first-quarter 2015 results release | 2.80 | -0.38 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.4% | +11.1pp | -2.0% | ✗ |
+| 2015-05-22 | $63.73 | Airbus Group first-quarter 2015 results release | 2.80 | -0.43 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.0% | +3.4pp | -5.8% | ✗ |
+| 2015-05-29 | $62.00 | Airbus Group first-quarter 2015 results release | 2.80 | -0.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.1% | +6.4pp | -2.7% | ✗ |
+| 2015-06-05 | $59.66 | Airbus Group first-quarter 2015 results release | 2.80 | -0.33 | 31.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.8% | +9.2pp | +1.8% | ✗ |
+| 2015-06-12 | $60.44 | Airbus Group first-quarter 2015 results release | 2.80 | -0.36 | 77.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.3% | +7.2pp | +1.1% | ✗ |
+| 2015-06-19 | $58.94 | Airbus Group first-quarter 2015 results release | 2.80 | -0.32 | 20.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.1% | +13.8pp | +4.5% | ✗ |
+| 2015-06-26 | $61.51 | Airbus Group first-quarter 2015 results release | 2.80 | -0.38 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.8% | +7.5pp | +0.8% | ✗ |
+| 2015-07-03 | $59.21 | Airbus Group first-quarter 2015 results release | 2.80 | -0.32 | 15.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.9% | +6.8pp | +5.5% | ✗ |
+| 2015-07-10 | $60.40 | Airbus Group first-quarter 2015 results release | 2.80 | -0.34 | 27.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.5% | +6.3pp | +4.2% | ✗ |
+| 2015-07-17 | $64.65 | Airbus Group first-quarter 2015 results release | 2.80 | -0.43 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.0% | -1.8pp | -2.0% | ✓ |
+| 2015-07-24 | $63.06 | Airbus Group first-quarter 2015 results release | 2.80 | -0.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.8% | -5.2pp | +1.1% | ✓ |
+| 2015-07-31 | $64.60 | Airbus Group first-half 2015 results release | 2.65 | -0.15 | 3.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +16.1% | -5.4pp | -0.8% | ✓ |
+| 2015-08-07 | $66.50 | Airbus Group first-half 2015 results release | 2.65 | -0.21 | 4.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +12.9% | -10.6pp | -3.0% | ✓ |
+| 2015-08-14 | $62.40 | Airbus Group first-half 2015 results release | 2.65 | -0.06 | 2.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +19.2% | -2.8pp | +4.0% | ✓ |
+| 2015-08-21 | $57.39 | Airbus Group first-half 2015 results release | 2.65 | +0.19 | 1.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +28.1% | +0.7pp | +13.8% | ✗ |
+| 2015-08-28 | $58.28 | Airbus Group first-half 2015 results release | 2.65 | +0.15 | 2.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +24.9% | -2.3pp | +12.8% | ✓ |
+| 2015-09-04 | $55.32 | Airbus Group first-half 2015 results release | 2.65 | +0.28 | 1.69x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.3% | -0.1pp | +19.4% | ✓ |
+| 2015-09-11 | $55.57 | Airbus Group first-half 2015 results release | 2.65 | +0.27 | 1.72x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.2% | +1.0pp | +19.5% | ✓ |
+| 2015-09-18 | $54.42 | Airbus Group first-half 2015 results release | 2.65 | +0.33 | 1.59x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +40.1% | +7.6pp | +22.7% | ✓ |
+| 2015-09-25 | $54.16 | Airbus Group first-half 2015 results release | 2.65 | +0.45 | 1.56x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +48.6% | +14.8pp | +24.1% | ✓ |
+| 2015-10-02 | $54.68 | Airbus Group first-half 2015 results release | 2.65 | +0.33 | 1.62x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +52.2% | +18.1pp | +23.9% | ✗ |
+| 2015-10-09 | $57.61 | Airbus Group first-half 2015 results release | 2.65 | +0.18 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +42.5% | +11.8pp | +18.5% | ✗ |
+| 2015-10-16 | $55.53 | Airbus Group first-half 2015 results release | 2.65 | +0.29 | 1.71x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +43.6% | +13.4pp | +23.8% | ✓ |
+| 2015-10-23 | $60.17 | Airbus Group first-half 2015 results release | 2.65 | +0.07 | 2.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +39.5% | +11.6pp | +15.1% | ✗ |
+| 2015-10-30 | $63.36 | Airbus Group nine-month 2015 results release | 2.45 | -0.61 | 17.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.9% | +10.0pp | +10.2% | ✗ |
+| 2015-11-06 | $66.10 | Airbus Group nine-month 2015 results release | 2.45 | -0.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.1% | +7.4pp | +6.7% | ✗ |
+| 2015-11-13 | $63.53 | Airbus Group nine-month 2015 results release | 2.45 | -0.60 | 13.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.2% | +3.1pp | +11.9% | ✗ |
+| 2015-11-20 | $66.42 | Airbus Group nine-month 2015 results release | 2.45 | -0.66 | 85.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.3% | +4.5pp | +7.9% | ✗ |
+| 2015-11-27 | $67.95 | Airbus Group nine-month 2015 results release | 2.45 | -0.69 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.0% | +1.4pp | +6.2% | ✗ |
+| 2015-12-04 | $64.01 | Airbus Group nine-month 2015 results release | 2.45 | -0.62 | 15.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.4% | +11.0pp | +13.6% | ✗ |
+| 2015-12-11 | $62.28 | Airbus Group nine-month 2015 results release | 2.45 | -0.58 | 9.59x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +42.2% | +5.8pp | +17.6% | ✗ |
+| 2015-12-18 | $63.26 | Airbus Group nine-month 2015 results release | 2.45 | -0.60 | 12.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.0% | +2.2pp | +16.5% | ✗ |
+| 2015-12-24 | $62.15 | Airbus Group nine-month 2015 results release | 2.45 | -0.56 | 9.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.3% | +5.7pp | +19.2% | ✗ |
+| 2015-12-30 | $62.58 | Airbus Group nine-month 2015 results release | 2.45 | -0.58 | 10.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.9% | +2.7pp | +18.9% | ✗ |
+| 2016-01-08 | $58.76 | Airbus Group nine-month 2015 results release | 2.45 | -0.45 | 5.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +51.9% | +4.3pp | +27.3% | ✗ |
+| 2016-01-15 | $56.15 | Airbus Group nine-month 2015 results release | 2.45 | -0.35 | 3.61x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +65.0% | +12.1pp | +34.1% | ✗ |
+| 2016-01-22 | $56.95 | Airbus Group nine-month 2015 results release | 2.45 | -0.38 | 3.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +68.4% | +15.1pp | +33.1% | ✗ |
+| 2016-01-29 | $57.82 | Airbus Group nine-month 2015 results release | 2.45 | -0.42 | 4.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +61.0% | +9.2pp | +31.9% | ✗ |
+| 2016-02-05 | $54.06 | Airbus Group nine-month 2015 results release | 2.45 | -0.12 | 2.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +65.1% | +19.7pp | +42.1% | ✗ |
+| 2016-02-12 | $51.31 | Airbus Group nine-month 2015 results release | 2.45 | +0.03 | 2.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +66.0% | +18.8pp | +50.5% | ✗ |
+| 2016-02-19 | $55.25 | Airbus Group nine-month 2015 results release | 2.45 | -0.29 | 3.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +76.5% | +29.4pp | +40.6% | ✗ |
+| 2016-02-25 | $57.37 | Airbus Group full-year 2015 results release | 2.30 | -0.07 | 2.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +76.0% | +30.7pp | +36.3% | ✗ |
+| 2016-03-04 | $62.10 | Airbus Group full-year 2015 results release | 2.30 | -0.33 | 3.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +55.6% | +16.6pp | +26.8% | ✗ |
+| 2016-03-11 | $60.13 | Airbus Group full-year 2015 results release | 2.30 | -0.22 | 2.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +67.9% | +25.8pp | +31.8% | ✗ |
+| 2016-03-18 | $60.60 | Airbus Group full-year 2015 results release | 2.30 | -0.24 | 2.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +62.8% | +24.0pp | +31.6% | ✗ |
+| 2016-03-24 | $59.77 | Airbus Group full-year 2015 results release | 2.30 | -0.19 | 2.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +59.9% | +28.2pp | +34.3% | ✗ |
+| 2016-04-01 | $56.98 | Airbus Group full-year 2015 results release | 2.30 | -0.04 | 2.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +69.3% | +37.6pp | +41.6% | ✗ |
+| 2016-04-08 | $57.51 | Airbus Group full-year 2015 results release | 2.30 | -0.06 | 2.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +68.8% | +37.2pp | +40.9% | ✗ |
+| 2016-04-15 | $56.58 | Airbus Group full-year 2015 results release | 2.30 | -0.02 | 2.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +66.4% | +34.3pp | +43.9% | ✗ |
+| 2016-04-22 | $58.17 | Airbus Group full-year 2015 results release | 2.30 | -0.10 | 2.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +69.0% | +36.9pp | +40.7% | ✗ |
+| 2016-04-29 | $54.61 | Airbus Group first-quarter 2016 results release | 1.85 | -0.54 | 1.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +85.1% | +51.4pp | +50.7% | ✗ |
+| 2016-05-06 | $54.03 | Airbus Group first-quarter 2016 results release | 1.85 | -0.51 | 1.67x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +87.9% | +54.1pp | +53.0% | ✗ |
+| 2016-05-13 | $55.14 | Airbus Group first-quarter 2016 results release | 1.85 | -0.56 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +85.5% | +47.7pp | +50.8% | ✗ |
+| 2016-05-20 | $54.41 | Airbus Group first-quarter 2016 results release | 1.85 | -0.52 | 1.72x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +85.1% | +48.4pp | +53.6% | ✗ |
+| 2016-05-27 | $56.02 | Airbus Group first-quarter 2016 results release | 1.85 | -0.61 | 1.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +80.4% | +46.5pp | +50.1% | ✗ |
+| 2016-06-03 | $53.35 | Airbus Group first-quarter 2016 results release | 1.85 | -0.48 | 1.59x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +91.6% | +57.1pp | +58.5% | ✗ |
+| 2016-06-10 | $52.66 | Airbus Group first-quarter 2016 results release | 1.85 | -0.44 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +97.0% | +60.1pp | +61.6% | ✗ |
+| 2016-06-17 | $50.83 | Airbus Group first-quarter 2016 results release | 1.85 | -0.35 | 1.32x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +109.4% | +70.6pp | +68.4% | ✗ |
+| 2016-06-24 | $52.11 | Airbus Group first-quarter 2016 results release | 1.85 | -0.43 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +98.6% | +58.7pp | +65.2% | ✗ |
+| 2016-07-01 | $51.48 | Airbus Group first-quarter 2016 results release | 1.85 | -0.39 | 1.44x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +100.3% | +66.5pp | +68.2% | ✗ |
+| 2016-07-08 | $49.03 | Airbus Group first-quarter 2016 results release | 1.85 | -0.28 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +106.7% | +72.7pp | +77.6% | ✗ |
+| 2016-07-15 | $52.61 | Airbus Group first-quarter 2016 results release | 1.85 | -0.45 | 1.57x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +109.6% | +75.6pp | +66.6% | ✗ |
+| 2016-07-22 | $51.40 | Airbus Group first-quarter 2016 results release | 1.85 | -0.39 | 1.43x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +111.3% | +78.2pp | +71.8% | ✗ |
+| 2016-07-28 | $53.57 | Airbus Group first-half 2016 results release | 2.55 | +0.18 | 1.69x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +109.2% | +74.9pp | +66.1% | ✗ |
+| 2016-08-05 | $51.00 | Airbus Group first-half 2016 results release | 2.55 | +0.31 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +116.9% | +82.5pp | +75.8% | ✗ |
+| 2016-08-12 | $52.03 | Airbus Group first-half 2016 results release | 2.55 | +0.25 | 1.50x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +112.1% | +78.1pp | +73.7% | ✗ |
+| 2016-08-19 | $49.86 | Airbus Group first-half 2016 results release | 2.55 | +0.35 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +121.8% | +86.9pp | +82.7% | ✗ |
+| 2016-08-26 | $51.04 | Airbus Group first-half 2016 results release | 2.55 | +0.30 | 1.35x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +116.2% | +79.5pp | +79.9% | ✗ |
+| 2016-09-02 | $53.19 | Airbus Group first-half 2016 results release | 2.55 | +0.20 | 1.59x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +105.1% | +67.8pp | +74.0% | ✗ |
+| 2016-09-09 | $55.63 | Airbus Group first-half 2016 results release | 2.55 | +0.08 | 1.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +93.6% | +54.3pp | +67.6% | ✗ |
+| 2016-09-16 | $52.58 | Airbus Group first-half 2016 results release | 2.55 | +0.22 | 1.52x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +107.4% | +67.1pp | +78.6% | ✗ |
+| 2016-09-23 | $53.81 | Airbus Group first-half 2016 results release | 2.55 | +0.16 | 1.67x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +103.8% | +64.0pp | +75.7% | ✗ |
+| 2016-09-30 | $53.84 | Airbus Group first-half 2016 results release | 2.55 | +0.15 | 1.68x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +106.2% | +67.3pp | +76.6% | ✗ |
+| 2016-10-07 | $53.83 | Airbus Group first-half 2016 results release | 2.55 | +0.15 | 1.68x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +98.5% | +60.1pp | +77.5% | ✗ |
+| 2016-10-14 | $52.60 | Airbus Group first-half 2016 results release | 2.55 | +0.22 | 1.52x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +96.0% | +61.9pp | +82.5% | ✗ |
+| 2016-10-21 | $54.26 | Airbus Group first-half 2016 results release | 2.55 | +0.12 | 1.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +85.8% | +52.1pp | +77.6% | ✗ |
+| 2016-10-27 | $55.45 | Airbus Group nine-month 2016 results release | 2.00 | -0.48 | 2.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +78.5% | +49.5pp | +74.2% | ✗ |
+| 2016-11-04 | $51.92 | Airbus Group nine-month 2016 results release | 2.00 | -0.30 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +89.6% | +54.6pp | +86.4% | ✗ |
+| 2016-11-11 | $54.76 | Airbus Group nine-month 2016 results release | 2.00 | -0.45 | 1.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +78.1% | +45.2pp | +77.1% | ✗ |
+| 2016-11-18 | $55.24 | Airbus Group nine-month 2016 results release | 2.00 | -0.47 | 1.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +73.3% | +43.6pp | +75.9% | ✗ |
+| 2016-11-25 | $60.31 | Airbus Group nine-month 2016 results release | 2.00 | -0.74 | 3.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +59.6% | +36.3pp | +61.4% | ✗ |
+| 2016-12-02 | $58.99 | Airbus Group nine-month 2016 results release | 2.00 | -0.68 | 2.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +65.2% | +35.3pp | +65.2% | ✗ |
+| 2016-12-09 | $59.58 | Airbus Group nine-month 2016 results release | 2.00 | -0.70 | 2.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +54.3% | +33.6pp | +63.7% | ✗ |
+| 2016-12-16 | $64.18 | Airbus Group nine-month 2016 results release | 2.00 | -1.01 | 5.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +42.6% | +23.1pp | +52.1% | ✗ |
+| 2016-12-23 | $62.90 | Airbus Group nine-month 2016 results release | 2.00 | -0.97 | 4.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.6% | +25.6pp | +55.2% | ✗ |
+| 2016-12-30 | $62.84 | Airbus Group nine-month 2016 results release | 2.00 | -0.97 | 4.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.8% | +22.6pp | +55.3% | ✗ |
+| 2017-01-06 | $65.14 | Airbus Group nine-month 2016 results release | 2.00 | -1.03 | 5.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.0% | +19.6pp | +49.8% | ✗ |
+| 2017-01-13 | $65.64 | Airbus Group nine-month 2016 results release | 2.00 | -1.04 | 5.46x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.0% | +20.6pp | +48.6% | ✗ |
+| 2017-01-20 | $65.34 | Airbus Group nine-month 2016 results release | 2.00 | -1.04 | 5.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.7% | +25.8pp | +49.4% | ✗ |
+| 2017-01-27 | $64.67 | Airbus Group nine-month 2016 results release | 2.00 | -1.01 | 4.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +53.6% | +33.2pp | +51.1% | ✗ |
+| 2017-02-03 | $63.06 | Airbus Group nine-month 2016 results release | 2.00 | -0.96 | 3.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +64.9% | +42.8pp | +55.2% | ✗ |
+| 2017-02-10 | $64.39 | Airbus Group nine-month 2016 results release | 2.00 | -1.01 | 4.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +59.6% | +38.5pp | +52.4% | ✗ |
+| 2017-02-17 | $65.40 | Airbus Group nine-month 2016 results release | 2.00 | -1.04 | 5.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +74.1% | +51.9pp | +50.6% | ✗ |
+| 2017-02-23 | $69.05 | Airbus full-year 2016 results release | 2.80 | -0.01 | 5.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +68.8% | +46.5pp | +43.1% | ✗ |
+| 2017-03-03 | $71.17 | Airbus full-year 2016 results release | 2.80 | -0.06 | 6.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +64.0% | +42.3pp | +39.2% | ✗ |
+| 2017-03-10 | $70.06 | Airbus full-year 2016 results release | 2.80 | -0.04 | 5.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +63.2% | +43.6pp | +41.9% | ✗ |
+| 2017-03-17 | $70.01 | Airbus full-year 2016 results release | 2.80 | -0.04 | 5.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +72.2% | +49.2pp | +42.6% | ✗ |
+| 2017-03-24 | $70.02 | Airbus full-year 2016 results release | 2.80 | -0.04 | 5.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +67.7% | +44.0pp | +43.2% | ✗ |
+| 2017-03-31 | $71.33 | Airbus full-year 2016 results release | 2.80 | -0.06 | 6.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +69.3% | +45.2pp | +41.1% | ✗ |
+| 2017-04-07 | $72.50 | Airbus full-year 2016 results release | 2.80 | -0.08 | 7.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +67.6% | +40.6pp | +39.5% | ✗ |
+| 2017-04-13 | $71.33 | Airbus full-year 2016 results release | 2.80 | -0.06 | 6.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +70.3% | +41.1pp | +42.4% | ✗ |
+| 2017-04-21 | $71.57 | Airbus full-year 2016 results release | 2.80 | -0.07 | 6.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +72.4% | +44.5pp | +42.6% | ✗ |
+| 2017-04-28 | $74.23 | Airbus first-quarter 2017 results release | 3.00 | -0.06 | 31.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +68.4% | +40.9pp | +38.0% | ✗ |
+| 2017-05-05 | $75.88 | Airbus first-quarter 2017 results release | 3.00 | -0.08 | 50.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +61.7% | +34.8pp | +35.5% | ✗ |
+| 2017-05-12 | $74.46 | Airbus first-quarter 2017 results release | 3.00 | -0.06 | 21.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +62.0% | +37.3pp | +38.6% | ✗ |
+| 2017-05-19 | $73.76 | Airbus first-quarter 2017 results release | 3.00 | -0.05 | 16.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +68.3% | +44.1pp | +40.5% | ✗ |
+| 2017-05-26 | $73.90 | Airbus first-quarter 2017 results release | 3.00 | -0.05 | 17.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +62.0% | +40.8pp | +40.7% | ✗ |
+| 2017-06-02 | $75.60 | Airbus first-quarter 2017 results release | 3.00 | -0.08 | 40.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +56.1% | +39.2pp | +38.0% | ✗ |
+| 2017-06-09 | $75.41 | Airbus first-quarter 2017 results release | 3.00 | -0.08 | 35.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +64.5% | +42.2pp | +38.9% | ✗ |
+| 2017-06-16 | $74.93 | Airbus first-quarter 2017 results release | 3.00 | -0.07 | 27.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +67.6% | +44.7pp | +40.3% | ✗ |
+| 2017-06-23 | $75.70 | Airbus first-quarter 2017 results release | 3.00 | -0.08 | 43.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +66.4% | +41.2pp | +39.5% | ✗ |
+| 2017-06-30 | $72.00 | Airbus first-quarter 2017 results release | 3.00 | -0.01 | 10.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +77.5% | +52.1pp | +47.4% | ✗ |
+| 2017-07-07 | $74.10 | Airbus first-quarter 2017 results release | 3.00 | -0.05 | 19.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +72.4% | +44.8pp | +43.9% | ✗ |
+| 2017-07-14 | $74.56 | Airbus first-quarter 2017 results release | 3.00 | -0.06 | 22.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +75.5% | +48.8pp | +43.6% | ✗ |
+| 2017-07-21 | $71.37 | Airbus first-quarter 2017 results release | 3.00 | -0.00 | 9.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +88.7% | +64.1pp | +50.7% | ✗ |
+| 2017-07-28 | $72.38 | Airbus first-half 2017 results release | 1.95 | -1.20 | 9.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +85.3% | +58.8pp | +49.2% | ✗ |
+| 2017-08-04 | $73.32 | Airbus first-half 2017 results release | 1.95 | -1.22 | 11.61x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +72.5% | +50.1pp | +47.9% | ✗ |
+| 2017-08-11 | $70.75 | Airbus first-half 2017 results release | 1.95 | -1.17 | 7.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +81.3% | +57.6pp | +53.7% | ✗ |
+| 2017-08-18 | $71.50 | Airbus first-half 2017 results release | 1.95 | -1.18 | 7.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +76.5% | +53.2pp | +52.5% | ✗ |
+| 2017-08-25 | $70.86 | Airbus first-half 2017 results release | 1.95 | -1.16 | 6.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +77.5% | +56.8pp | +54.4% | ✗ |
+| 2017-09-01 | $71.30 | Airbus first-half 2017 results release | 1.95 | -1.17 | 6.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +80.2% | +58.0pp | +53.8% | ✗ |
+| 2017-09-08 | $70.50 | Airbus first-half 2017 results release | 1.95 | -1.15 | 5.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +84.0% | +59.0pp | +56.2% | ✗ |
+| 2017-09-15 | $72.00 | Airbus first-half 2017 results release | 1.95 | -1.17 | 6.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +78.7% | +54.2pp | +53.4% | ✗ |
+| 2017-09-22 | $77.34 | Airbus first-half 2017 results release | 1.95 | -1.27 | 21.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +59.4% | +35.6pp | +43.2% | ✗ |
+| 2017-09-29 | $80.41 | Airbus first-half 2017 results release | 1.95 | -1.31 | 102.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +51.9% | +30.1pp | +38.1% | ✗ |
+| 2017-10-06 | $81.27 | Airbus first-half 2017 results release | 1.95 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +48.8% | +29.0pp | +36.9% | ✗ |
+| 2017-10-13 | $77.20 | Airbus first-half 2017 results release | 1.95 | -1.26 | 15.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +58.1% | +37.7pp | +44.5% | ✗ |
+| 2017-10-20 | $80.72 | Airbus first-half 2017 results release | 1.95 | -1.31 | 216.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +53.1% | +33.1pp | +38.7% | ✗ |
+| 2017-10-27 | $86.56 | Airbus first-half 2017 results release | 1.95 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +46.3% | +25.2pp | +30.0% | ✗ |
+| 2017-11-01 | $87.38 | Airbus nine-month 2017 results release | 2.20 | -1.13 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +52.4% | +29.4pp | +29.4% | ✗ |
+| 2017-11-10 | $83.72 | Airbus nine-month 2017 results release | 2.20 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +62.6% | +38.8pp | +36.0% | ✗ |
+| 2017-11-17 | $84.88 | Airbus nine-month 2017 results release | 2.20 | -1.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +64.4% | +39.4pp | +35.0% | ✗ |
+| 2017-11-24 | $85.80 | Airbus nine-month 2017 results release | 2.20 | -1.09 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +59.5% | +36.0pp | +34.6% | ✗ |
+| 2017-12-01 | $85.31 | Airbus nine-month 2017 results release | 2.20 | -1.09 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +60.1% | +37.2pp | +36.3% | ✗ |
+| 2017-12-08 | $87.77 | Airbus nine-month 2017 results release | 2.20 | -1.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +48.3% | +25.8pp | +33.2% | ✗ |
+| 2017-12-15 | $85.25 | Airbus nine-month 2017 results release | 2.20 | -1.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +51.4% | +28.9pp | +38.0% | ✗ |
+| 2017-12-22 | $84.55 | Airbus nine-month 2017 results release | 2.20 | -1.06 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +59.7% | +35.8pp | +40.2% | ✗ |
+| 2017-12-29 | $83.00 | Airbus nine-month 2017 results release | 2.20 | -1.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +64.4% | +39.4pp | +43.6% | ✗ |
