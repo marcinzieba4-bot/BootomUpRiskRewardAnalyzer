@@ -9525,12 +9525,13 @@ try:
         w = {k: ("PLANTED" if isinstance(x, str) else x) for k, x in copy.deepcopy(v0).items()}
         w.update(published=later, sources=[last["source"]], pe_window_start="2099-01-01", prev_fy_op_margin=-50.0, prev_fy_pretax_margin=-50.0, prev_fy_sales_growth=-60.0,
                  prev_fy_software_pct=-60.0, prev_fy_support_pct=-60.0, tax_rate=0.99, fcf_b=99.0, cash_b=99.0, dividend_annual=9.99, services_share=99.0,
-                 excluded_years={}, groups=[["PLANTED", 1, -99]], **{k: {y: 0.01 for y in v0[k]} for k in ("eps_normalized", "revenue_eur_b", "shares_m")})
+                 excluded_years={}, groups=[["PLANTED", 1, -99]], accounts="IFRS",
+                 theme_reads={"CLOUD": {k: "PLANTED" for k in ("doc", "risk", "effect", "offering", "risk_short", "offering_short")}}, **{k: {y: 0.01 for y in v0[k]} for k in ("eps_normalized", "revenue_eur_b", "shares_m")})
         f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]      # the generic plant's guides carry fields the builder refuses
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
-        f["dividends"].append({"published": later, "source": last["source"], "annual": 9.99, "note": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "fy": 2099, "annual": 9.99, "note": "PLANTED"})
         f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED"})
         for k in ("events", "splits", "distributions"):
             f[k].append({"published": later, "effective": later, "ratio": 10, "in_price_series": True, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})

@@ -5965,13 +5965,17 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Details: retro/README.md, "PANW". `FINDINGS.md` and the outcomes are hindsight only.
 <!-- PANW notes end -->
 <!-- SAP notes start -->
-  SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2009-12-30, 105 weekly dates).
-  Facts only from its 20-Fs and results 6-Ks. Calendar years; U.S. GAAP diluted EPS throughout (IFRS starts with the FY2009 report, in the next range), years printed before the bonus shares of December
+  SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2013-12-30, 314 weekly dates).
+  Facts only from its 20-Fs and results 6-Ks. Calendar years; U.S. GAAP diluted EPS to the FY2009 20-F, then IFRS from FY2006, years printed before the bonus shares of December
   2006 divided by four. Yahoo's closes before 2000-01-03 are a third too high (divided by nine, not twelve): `price_series_fix` corrects them in `build_sap.py` only, retro_tool.py is unchanged.
   No outlook gives EPS, so the last full year's stands. BASE is the outlook for software and software-related service revenue at constant currencies plus the operating margin step; from 2008-10-28 the
   range under the margin outlook serves, and the 2009 restructuring points SAP states are added back. FY2002 is a near case of the one-off test and is kept.
-  Signals: software, support, total and services revenue, operating margin. CHEAP and BUY on all 105 dates, because the ten-year window holds the multiples of 1998-2002: the class says nothing about timing
+  Signals: software, support, total and services revenue, operating margin. 2008-2009: CHEAP and BUY on all 105 dates, because the ten-year window holds the multiples of 1998-2002: the class says nothing about timing
   (a three-year window moves 23 dates to RICH). Before the firewall: ln -sfn SAP.DE.json retro/.cache/SAP.json. Method, sources and checks: retro/README.md, "SAP". Outcomes and FINDINGS.md are hindsight only.
+  2010-2013 (209 dates): the FY2009 20-F (2010-03-26) is the seam, IFRS for FY2006 on and U.S. GAAP before. The TomorrowNow provision stays in EPS both ways (FY2010 EUR 1.52, FY2011 EUR 2.89),
+  because SAP prints only its effect a share: FY2011's figure makes 2012 CHEAP. Operating profit outlooks in euros (2012, 2013) give no margin step; "at least 10%" ends the range (`growth_ends`). A release on a
+  weekly date needs evidence of its hour. Announced dividends are `dividends` records; the special EUR 0.35 is no rate. CLOUD is on the watch list from 2012-11-02 (`theme_reads`). CHEAP 149, FAIR 44, RICH 16.
+  Regenerate the sheet with gen_sap_2010.py, never gen_sap.py without --check.
 <!-- SAP notes end -->
 <!-- CSCO notes start -->
   CSCO (Cisco Systems, Inc., Nasdaq: CSCO, CIK 858877), the hundred-and-seventy-second ticker, sits in `staging/retrospective/CSCO` (2008-01-04 to 2009-12-31, 105 dates,

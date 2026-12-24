@@ -171,8 +171,8 @@ def build(as_of, facts, raw, spx, engine, out):
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
     dividend, dividend_note, dividend_ids = h["dividend_annual"], h["dividend_note"], []
     for x in facts["dividends"]:                       # a dividend announced after the annual report in force, until the next one
-        assert set(x) == DIVIDEND_KEYS, (x["published"], "a dividend field with no encoding yet")
         if h["published"] < x["published"] <= as_of:
+            assert set(x) == DIVIDEND_KEYS, (x["published"], "a dividend field with no encoding yet")
             dividend, dividend_note, dividend_ids = x["annual"], x["note"], [x["source"]]
     # the ten fiscal years to the latest one: a Q4 release's year beyond ten drops the earliest
     y1 = max(reported(h))
