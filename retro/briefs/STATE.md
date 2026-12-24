@@ -31,6 +31,7 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 | TXN | 2018-2021 | session_01XUZFMkMJZUfYrgZJzGVziL | 12-24 14:42 | merged: 209 dates, RICH 208, FAIR 1 (last four quarters plus two-year window 69, two-year window 52, three-year 27, last four quarters 12, signals at XBULL 35, 2017 without the tax charge 1) |
 | ASML | 2018-2021 | session_01XUZFMj7T6gRGotdrNMnug4 | 12-24 14:51 | running |
 | TXN | 2022-2026 | session_01XUZFMnEgW7SxhbRfh9qy7Q | 12-24 15:03 | running |
+| MRVL | 2022-2026 | session_01XUZFMhgc6Jwu5UvrMxLNgm | 12-24 15:06 | running |
 
 ## Decisions given to sessions
 
