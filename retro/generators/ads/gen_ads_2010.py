@@ -9,6 +9,7 @@ It runs gen_ads.py (2008-2009) into a scratch file, appends the later sources, v
 earlier fact is unchanged. Every figure is read by a pattern in its own document; every quotation is asserted and listed for verbatim.py.
 Not reached (UNREACHED): eleven interim releases (that of November 2009 in gen_ads.py), the results days of 2010 and 2012, whose hosted annual reports were made days later, and the ad hoc
 release of 19 September 2013 that changed the outlook. A session that has one adds it to fetch_ads.py and to P, and drops its line.
+The later range is appended by gen_ads_2014.py, which runs this file first: run that one to write the sheet.
 """
 import copy
 import json
@@ -24,7 +25,7 @@ _tmp = os.path.join(tempfile.mkdtemp(), "ADS.json")
 os.environ["ADS_OUT"] = _tmp
 sys.argv = [os.path.join(HERE, "gen_ads.py"), D]
 G = runpy.run_path(sys.argv[0])
-OUT = os.path.join(G["ROOT"], "retro", "facts", "ADS.json")
+OUT = os.environ.get("ADS_OUT_2010") or os.path.join(G["ROOT"], "retro", "facts", "ADS.json")      # gen_ads_2014.py builds on this sheet: it runs the file with a scratch path
 quote, grab, source, nxt, pct, text, SID, PUB = (G[k] for k in ("quote", "grab", "source", "nxt", "pct", "text", "SID", "PUB"))
 F, BASE = G["FACTS"], json.load(open(_tmp, encoding="utf-8"))
 NEXT = G["NEXT"] + " and public by that day's Xetra close"

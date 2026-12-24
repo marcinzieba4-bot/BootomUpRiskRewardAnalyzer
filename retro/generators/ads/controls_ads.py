@@ -5,9 +5,10 @@ does (a fact that changes nothing is 'inert').
 
     python3 retro/generators/ads/controls_ads.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/ads/controls_ads.py --from 2010-01-01 --to 2013-12-31 --start 2008-01-01 --end 2013-12-31      # the facts of 2010-2013
+    python3 retro/generators/ads/controls_ads.py --from 2014-01-01 --to 2017-12-31 --start 2013-11-08 --end 2017-12-31      # the facts of 2014-2017
 
 Each print's gross profit is raised EUR 100M (its margin re-derived), its currency-neutral growth lowered 5 points and its order backlogs 9; a named
-operating margin is raised one point; an earnings range is raised 0.50 and an operating margin outlook one point; each vintage's last-year EPS is raised 0.01; each outlook's words and each dated note are replaced; each
+operating margin is raised one point; an earnings range is raised 0.50 and an operating margin outlook one point; a net income outlook is raised EUR 100M and a sales outlook two points; each vintage's last-year EPS is raised 0.01; each outlook's words and each dated note are replaced; each
 dividend is set to 9.99. The last part also asserts that every weekly date behind a print that was not reached is refused.
 PART=k/n runs every nth control (independent parts, so they can run side by side).
 """
@@ -72,6 +73,11 @@ def margin(p):
     p["margin_guide"] = p["margin_guide"] + 1.0
 
 
+def net_income(g):
+    g["ni_m"] = [x + 100 for x in g["ni_m"]]
+    g["eps"] = [round(x / g["ni_shares_m"], 2) for x in g["ni_m"]]
+
+
 inside = lambda x: a.frm <= x["published"] <= a.to
 cs = []
 for i, p in enumerate(facts0["prints"]):
@@ -90,8 +96,10 @@ for i, g in enumerate(facts0["guides"]):
     if inside(g):
         cs.append((f"FY{g['fy']} outlook ({g['doc']}), words replaced", g["published"],
                    lambda f, i=i: f["guides"][i].update(words="CONTROL", doc="CONTROL")))
-        for k, x in (("eps", 0.5), ("op_margin", 1.0)):
-            if k in g:
+        if "ni_m" in g:      # the EPS follows the net income outlook over the stored share count
+            cs.append((f"FY{g['fy']} outlook ({g['doc']}), net income +EUR 100M", g["published"], lambda f, i=i: net_income(f["guides"][i])))
+        for k, x in (("eps", 0.5), ("op_margin", 1.0), ("sales_cn", 2.0)):
+            if k in g and not (k == "eps" and "ni_m" in g):
                 cs.append((f"FY{g['fy']} outlook ({g['doc']}), {k} +{x}", g["published"], lambda f, i=i, k=k, x=x: f["guides"][i].update({k: [v + x for v in f["guides"][i][k]]})))
 for i, x in enumerate(facts0["notes"]):
     if inside(x):
