@@ -6063,4 +6063,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   not comparable. Six 8-Ks between releases are guides; the one of 2020-05-07 withdraws FY2020's, and with no range until 2020-11-20 the last full year's EPS and the latest quarter's growth stand in. RICH 196, FAIR 1,
   CHEAP 12: those (2020-08-27 to 2020-11-13) come from the July 2020 quarter's +82.7% (the moved tax deadline) and are RICH on the full year's growth. EV and CRYPTO read as out of scope. Details and notes for 2022-2026:
   README, "INTU 2018-2021".
+  **2022-2026** (259 dates, none refused, the last range; `gen_intu_2022.py`): the same rules. No filing restates a figure; two 8-Ks recast segments (2025-11-20, 2026-11-19: vintages of their own day, display only) and two give
+  ranges between releases (2022-02-14, 2022-11-01). GENAI is on the watch list from the FY2023 10-K (text only), never re-filed. RICH 135, CHEAP 81, FAIR 43; the last date (2026-12-18, $277.76) is CHEAP / BUY at 13.7x
+  against a 43.6x median: far below its own old multiple. FY2015's fall leaves BEAR on 2024-08-23 (-50.7% to -3.7% a year), a window effect that moves 50 classes to August 2025. Non-GAAP ranges would move 167.
+  Details: README, "INTU 2022-2026".
 <!-- INTU notes end -->
