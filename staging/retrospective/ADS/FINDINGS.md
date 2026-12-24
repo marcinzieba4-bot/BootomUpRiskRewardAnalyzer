@@ -415,10 +415,19 @@ The stock closed at €247.45 on 2022-01-07, €99.35 on 2022-10-28 (the lowest 
    an EPS that the company itself calls distorted by one-offs says little; the price against the last normal EPS (about 13 to 18 times €7.47) would have said more. The models could not know that 2021 was the better anchor.
 3. **RICH was right in 2024, partly for a wrong reason.** All 45 RICH dates of 2024 lost money over two years. The class rested on 2021's €7.47, 22 to 32 times; 2025 then brought €7.46 and the price fell anyway. The multiple shrank while the earnings recovered.
    Hypothesis: when a price already pays the old peak EPS at an above-median multiple, a full recovery is priced in.
-4. **The two excluded years mattered less for the result than for the count.** Keeping them moves 57 classes at most, all after March 2023.
-5. **The bear case and Ratio B.** 2020's -76% is every date's bear case, so Ratio B mostly reads the upside alone. Within 2022 it ranked the returns the wrong way.
-6. **Words against figures.** From July 2022 BASE carried +11% to 13% while the company spoke of mid-single digits. It hardly mattered (3 classes), because the EPS outlook in figures did the work.
-7. **Overlap.** Weekly dates share most of their two-year window: 155 dates are about one fall, one recovery and one more fall, not 155 observations.
+4. **The dates anchored on 2021's €7.47, apart from the others.** With 2022 and 2023 out of the history, €7.47 is the current-year EPS on all 104 dates from 2023-03-10 to 2025-02-28; 94 of them are scored.
+
+   | EPS in use | scored dates | median 2y return | median vs SPY, points | cleared the hurdle | beat SPY | calls right | CHEAP | FAIR | RICH |
+   |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+   | 2021's €7.47 (2023-03-10 to 2024-12-20) | 94 | -13.8% | -54.7 | 9 | 5 | 83 | 2 of 2 | 6 of 14 | 75 of 78 |
+   | an outlook for the year (2022-01-07 to 2023-03-03) | 61 | +32.8% | -2.3 | 33 | 29 | 19 | 4 of 22 | 13 of 15 | 2 of 24 |
+
+   The calls on the old anchor were right on 88% of the dates, those on the company's own outlook on 31%. That is no proof for the anchor: the two groups are different stretches of one price path, and 78 of the 94 anchored dates read RICH while the share then fell or lagged.
+   Hypothesis: a last normal EPS is a steadier yardstick than an outlook that is being cut. No date after December 2024 is scored.
+5. **The two excluded years mattered less for the result than for the count.** Keeping them moves 57 classes at most, all after March 2023.
+6. **The bear case and Ratio B.** 2020's -76% is every date's bear case, so Ratio B mostly reads the upside alone. Within 2022 it ranked the returns the wrong way.
+7. **Words against figures.** From July 2022 BASE carried +11% to 13% while the company spoke of mid-single digits. It hardly mattered (3 classes), because the EPS outlook in figures did the work.
+8. **Overlap.** Weekly dates share most of their two-year window: 155 dates are about one fall, one recovery and one more fall, not 155 observations.
 
 ## Tables
 
