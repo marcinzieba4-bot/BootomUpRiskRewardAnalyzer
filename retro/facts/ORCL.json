@@ -1169,7 +1169,7 @@
    "diluted_shares_m": 5217.0,
    "net_debt_m": -1505.0,
    "net_debt_date": "August 31, 2007",
-   "buyback_note": "$530M of common stock repurchased in the first quarter of fiscal 2008",
+   "buyback_note": "$530M of common stock repurchased in the first quarter of FY08",
    "outlook": "We reported new software license revenues up 35%, the strongest growth of any quarter in ten years",
    "next_print": "Q2 FY08 results (the next quarterly release)",
    "plan_quote": "We’ve now completed thirteen quarters of our five year EPS growth plan of 20% per year, and we are delivering earnings growth well ahead of that target."
@@ -1213,7 +1213,7 @@
    "diluted_shares_m": 5232.0,
    "net_debt_m": -2194.0,
    "net_debt_date": "November 30, 2007",
-   "buyback_note": "$1,023M of common stock repurchased in the first six months of fiscal 2008",
+   "buyback_note": "$1,023M of common stock repurchased in the first six months of FY08",
    "outlook": "In Q1 we reported new software license revenues up 35%, the strongest growth of any quarter in ten years",
    "next_print": "Q3 FY08 results (the next quarterly release)"
   },
@@ -1256,7 +1256,7 @@
    "diluted_shares_m": 5235.0,
    "net_debt_m": -4268.0,
    "net_debt_date": "February 29, 2008",
-   "buyback_note": "$1,520M of common stock repurchased in the first nine months of fiscal 2008",
+   "buyback_note": "$1,520M of common stock repurchased in the first nine months of FY08",
    "outlook": "Oracle delivered another quarter of strong financial results and earnings growth",
    "next_print": "Q4 FY08 results (the next quarterly release)",
    "plan_quote": "In Q3, we once again exceeded our non-GAAP EPS growth target of 20%"
@@ -1300,7 +1300,7 @@
    "diluted_shares_m": 5233.0,
    "net_debt_m": 193.0,
    "net_debt_date": "May 31, 2008",
-   "buyback_note": "$2,023M of common stock repurchased in fiscal 2008",
+   "buyback_note": "$2,023M of common stock repurchased in FY08",
    "outlook": "Non-GAAP operating margins were up 200 basis points in FY08 to a record 43.0%",
    "next_print": "Q1 FY09 results (the next quarterly release)",
    "plan_quote": "“Four years ago we publicly announced a five year plan to deliver non-GAAP earnings per share at a compound annual growth rate of 20%",
@@ -1374,7 +1374,7 @@
    "diluted_shares_m": 5235.0,
    "net_debt_m": -1784.0,
    "net_debt_date": "August 31, 2008",
-   "buyback_note": "$500M of common stock repurchased in the first quarter of fiscal 2009",
+   "buyback_note": "$500M of common stock repurchased in the first quarter of FY09",
    "outlook": "Our non-GAAP EPS grew 32% in Q1, and this comes after the 27% growth in Q1 of last year",
    "next_print": "Q2 FY09 results (the next quarterly release)"
   },
@@ -1417,7 +1417,7 @@
    "diluted_shares_m": 5187.0,
    "net_debt_m": 592.0,
    "net_debt_date": "November 30, 2008",
-   "buyback_note": "$2,344M of common stock repurchased in the first six months of fiscal 2009",
+   "buyback_note": "$2,344M of common stock repurchased in the first six months of FY09",
    "outlook": "Our non-GAAP operating income grew 25% in constant currency to $2.6 billion in Q2, resulting in operating margins of 46%",
    "next_print": "Q3 FY09 results (the next quarterly release)"
   },
@@ -1460,7 +1460,7 @@
    "diluted_shares_m": 5056.0,
    "net_debt_m": -56.0,
    "net_debt_date": "February 28, 2009",
-   "buyback_note": "$3,704M of common stock repurchased in the first nine months of fiscal 2009",
+   "buyback_note": "$3,704M of common stock repurchased in the first nine months of FY09",
    "outlook": "Our non-GAAP operating income was $2.6 billion in Q3, which was an increase of 15% over the same period last year, resulting in operating margins of 46%",
    "next_print": "Q4 FY09 results (the next quarterly release)"
   },
@@ -1503,7 +1503,7 @@
    "diluted_shares_m": 5043.0,
    "net_debt_m": -2386.0,
    "net_debt_date": "May 31, 2009",
-   "buyback_note": "$3,972M of common stock repurchased in fiscal 2009",
+   "buyback_note": "$3,972M of common stock repurchased in FY09",
    "outlook": "Adjusted for the substantial movement in the US dollar exchange rate this fiscal year, which is beyond our control, we grew non-GAAP earnings per share by 19 percent for the year",
    "next_print": "Q1 FY10 results (the next quarterly release)",
    "fy_actual": {
@@ -1576,7 +1576,7 @@
    "diluted_shares_m": 5063.0,
    "net_debt_m": -5841.0,
    "net_debt_date": "August 31, 2009",
-   "buyback_note": "$244M of common stock repurchased in the first quarter of fiscal 2010",
+   "buyback_note": "$244M of common stock repurchased in the first quarter of FY10",
    "outlook": "Yesterday, Sun and Oracle announced Exadata Version 2, which is twice as fast as Exadata Version 1 for data warehousing, and the first and only database machine that runs online transaction processing – OLTP – applications",
    "next_print": "Q2 FY10 results (the next quarterly release)"
   },
@@ -1619,7 +1619,7 @@
    "diluted_shares_m": 5064.0,
    "net_debt_m": -6032.0,
    "net_debt_date": "November 30, 2009",
-   "buyback_note": "$496M of common stock repurchased in the first six months of fiscal 2010",
+   "buyback_note": "$496M of common stock repurchased in the first six months of FY10",
    "outlook": "We delivered results which were substantially better than we expected on both the top and bottom line, growing non-GAAP operating margins by 280 basis points to 49%, the highest Q2 non-GAAP operating margin in our history",
    "next_print": "Q3 FY10 results (the next quarterly release)"
   }

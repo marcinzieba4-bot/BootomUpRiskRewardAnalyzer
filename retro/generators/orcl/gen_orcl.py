@@ -338,7 +338,7 @@ for qn, sid in PRINTS:
     dfr = row(b, "Deferred revenues", 1)[0]
     c = sec(sid, CFS)
     rep = -row(c, "Payments for repurchases of common stock", 1)[0]
-    per = {1: "the first quarter of ", 2: "the first six months of ", 3: "the first nine months of ", 4: ""}[q] + f"fiscal {fy}"
+    per = {1: "the first quarter of ", 2: "the first six months of ", 3: "the first nine months of ", 4: ""}[q] + f"FY{fy % 100:02d}"
     need(sid, f"Calif., {RELEASED[sid]}")
     ago = f"Q{q} FY{fy % 100 - 1:02d}"
     if ago in by:
