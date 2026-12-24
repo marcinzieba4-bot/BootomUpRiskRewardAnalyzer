@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "FER",
+ "as_of": "2017-04-07",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (FER, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2017-10-06",
+   "price": 18.36,
+   "dividends": 0.32,
+   "total_return_pct": -2.4,
+   "benchmark_total_return_pct": 9.2,
+   "excess_pct": -11.6,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2018-04-06",
+   "price": 17.03,
+   "dividends": 0.72,
+   "total_return_pct": -7.2,
+   "benchmark_total_return_pct": 12.5,
+   "excess_pct": -19.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2019-04-05",
+   "price": 21.25,
+   "dividends": 1.44,
+   "total_return_pct": 18.5,
+   "benchmark_total_return_pct": 27.0,
+   "excess_pct": -8.4,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2020-04-07",
+   "price": 22.73,
+   "dividends": 2.16,
+   "total_return_pct": 30.0,
+   "benchmark_total_return_pct": 19.5,
+   "excess_pct": 10.6,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2019-04-03",
+   "price": 21.34
+  },
+  "low": {
+   "date": "2018-03-26",
+   "price": 16.2
+  },
+  "max_drawdown_pct": -21.9,
+  "return_to_avg_price_m12_m24_pct": -3.8
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ }
+}

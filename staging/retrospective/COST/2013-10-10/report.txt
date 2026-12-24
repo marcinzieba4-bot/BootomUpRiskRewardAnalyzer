@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  COST  ·  Costco Wholesale Corporation  ·  $115.70  ·  RETROSPECTIVE as of 2013-10-10
+  Signal: ✕ AVOID   Ratio B: 3.31x   Adj gap: -2.00  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2013-10-10; latest print Q4 FY13 (public 2013-10-09)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E net sales, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                      FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  United States             $    75.1  $  75.1  $  89.3      +0.0     +14.2
+    +10.6% total revenue in FY12
+  Canada                    $    16.4  $  16.4  $  19.6      +0.0      +3.2
+    +12.1% total revenue in FY12
+  Other International       $    12.2  $  12.2  $  14.5      +0.0      +2.3
+    +16.5% total revenue in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   103.7  $ 103.7  $ 123.4      +0.0     +19.7
+  FY2014E = FY13 $102.87B × (1 + 0.8%: Q4 FY13 net sales growth applied to the year (no FY14 net sales guide in numbers)); split pro rata to FY12 total revenue by segment (net sales and membership fees)
+  Q4 FY13 (16 weeks (against 17); public 2013-10-09): net sales $31.77B +0.8%; comparable sales +5.0% total company;
+  membership fees $716M +3.2%; gross margin 10.55% (+4.1bp); operating margin 3.00% (-0.8bp); EPS $1.40 vs $1.39
+  Comparable sales: U.S. +5%, international +4%, total company +5% (excluding foreign exchange effects, total company +5%); 638 warehouses at the release, Mexico included; EPS as reported; the quarter has 16 weeks against 17 the year before, as published
+  FY14 guide: no FY14 EPS guide in numbers; no FY14 net sales or margin guide in numbers; openings, display only: 'The Company plans to open up to an additional 11 new warehouses before the end of calendar year 2013.' (CO45)
+
+  FY2014E EPS check:  $103.7B × 2.97% pre-tax × (1−32.5%) ÷ 0.442B  =  $4.71  (FY2014E: no EPS guide in numbers, FY13's $4.63 stands)
+  FY2016E BEAR check: $103.7B × 2.97% ÷ 0.433B  =  $4.81  (scenario $3.38)
+  FY2016E BULL check: $123.4B × 3.37% ÷ 0.433B  =  $6.49  (scenario $5.68)
+  Every 1pp of pre-tax margin ≈ $1.59 EPS ≈ $34/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable sales, total company     +1.0%    ≥4.0%    ≥8.0%   ≥11.0%     +5.0%  ◦ BASE  ██░░
+  Gross margin change               -30.0bp  ≥-10.0bp   ≥0.0bp  ≥20.0bp    +4.1bp  ▲ BULL  ███░
+  Net sales growth                    +4.0%    ≥8.0%   ≥11.0%   ≥17.0%     +0.8%  ⚠ BEAR  █░░░
+  Membership fee growth               +6.0%    ≥9.0%   ≥13.0%   ≥21.0%     +3.2%  ⚠ BEAR  █░░░
+  Operating margin change           -70.0bp  ≥-40.0bp   ≥0.0bp  ≥60.0bp    -0.8bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.90 / 4.00
+  Market composite:   3.80 / 4.00  (back-solved from $116 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj +0.00  →  Adj composite 1.80  →  Gap -2.00  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 net sales +6.0% on comparable sales +6%, 638 warehouses at the release (Mexico included); Q4 membership fees +3.2%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 25.0x FY14E vs a 21.7x 10-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY14 net sales guide in numbers, Q4 FY13 net sales +0.8% vs a 10.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Balance sheet (FY2012 10-K): cash and short-term investments $4.85B, long-term debt $1.38B, free cash flow $1.58B (operating cash flow less additions to property and equipment), dividend $1.24 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable sales, total company      +5.0%     +1.0%   -4.0%  Members visit less often and spend less
+  Gross margin change                 +4.1bp   -30.0bp  -34.1bp  Held prices and markdowns take the ma…
+  Net sales growth                     +0.8%     +4.0%   +3.2%  Comps stall and new warehouses add less
+  Membership fee growth                +3.2%     +6.0%   +2.8%  Renewals and sign-ups slow
+  Operating margin change             -0.8bp   -70.0bp  -69.2bp  Warehouse wages outgrow sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$78  (model)  /  $65 (defined)
+  Bear probability (proxy model):  23.0%
+
+  KEY TRIGGER: total comparable sales went from +5.0% (Q3 FY13) to +5.0% (Q4 FY13);
+  the bear case needs members to spend less while gross margin (+4.1bp now)
+  and expense control no longer cover it. Membership fees are most of the operating
+  income: a renewal problem would show there first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.63  (FY2014E: no EPS guide in numbers, FY13's $4.63 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2003 18.0x, 2004 19.2x, 2005 18.0x, 2006 17.9x, 2007 19.7x, 2008 18.2x, 2009 15.6x, 2010 17.0x, 2011 20.0x, 2012 20.3x, 2013 21.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $83/share
+  Current $116 vs Updated EPP $83:  +39%  moderate distance to floor
+  Bear $65 vs Updated EPP $83:  -22%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable sales, total company              4.0       -1.0   BASE floor (vs +5 now)
+  Gross margin change                        -10.0      -14.1   BASE floor (vs +4 now)
+  Net sales growth                             8.0       +7.2   BASE floor (vs +1 now)
+  Membership fee growth                        9.0       +5.8   BASE floor (vs +3 now)
+  Operating margin change                    -40.0      -39.2   BASE floor (vs -1 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.63 × (1+0.0%)² = $4.63
+  At 21x P/E (conservative):  $97/share
+  + Cumul. dividends (2yr):  +$2.55/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $97  (▼18 from $116)
+  Conservative total return:  -14% over 2yr  = -7%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (25.0x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2016E EPS of $5.39,
+  i.e. 7.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $93.51  –  $120.20  (at 83th pct of range)
+  Annual dividend:      $1.24/share  (yield 1.1%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 0.75
+  1-sigma range (1yr):  $95  –  $136  ($116 ± 18%)
+  2-sigma range (1yr):  $75  –  $157
+  ────────────────────────────────────────────────────────────
+  Bear $65 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  A membership warehouse operator with a 0.8 beta: the stock is +22% off its November
+  low while total comparable sales went from +5.0% (Q3 FY13) to +5.0% (Q4 FY13).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.38  19.2x  $     65    23.0%      1.2%   +21.7pp  EPS -14.5%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        4.80  21.7x  $    104    57.5%      4.3%   +53.2pp  EPS +1.8%/yr (Q4 sales + margin + buyback); P/E at its 10-yr median
+  BULL        5.68  23.0x  $    131    16.5%     15.0%    +1.5pp  EPS +10.7%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.50  24.3x  $    158     3.1%     79.5%   -76.4pp  EPS +18.4%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $101  /  Market EV: $150  /  Current: $116
+  Conservative EV (2yr, ④): $97 + $2.55 divs = $100 total value
+  Downside (→ Bear $65): 43.8%   Upside (→ Bull $131): 13.2%   Ratio B 3.31x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $116 the market needs $153 in two years —
+  above the BULL case. That is a market composite of 3.80 against a model
+  read of 1.80: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.31x     +39%    -2.00  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.09x     +39%    -1.47  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)     7.22x     +39%    -2.13  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.52x     +39%    -1.85  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.66x     +39%    -1.97  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.31x     +39%    -1.70  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.31x     +19%    -2.00  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.31x     +39%    -1.55  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY14 results — the next read on comparable sales (+5.0% now) and membership fees (+3.2% now)
+  (2) Gross margin — +4.1bp in Q4 FY13: prices held low by policy, mix and gasoline against merchandise costs
+  (3) FY14 EPS against FY13's $4.63 — the company gives no fiscal-year EPS guide in numbers
+  (4) Operating margin — 3.00% in Q4 FY13 (-0.8bp): where wages and gasoline profits show first
+  (5) Capital return at 25x — in fiscal 2012 and 2011 'we repurchased 7,272,000 and 8,939,000 shares of common stock, at an average price of $84.75 and $71.74, totaling approximately $617 and $641, respectively' ($ millions, FY2012 10-K): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $83  |  ADD below ~$88  |  TRIM above $131
+════════════════════════════════════════════════════════════════════════
+

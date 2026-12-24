@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMD",
+ "company": "Advanced Micro Devices, Inc.",
+ "as_of": "2017-09-08",
+ "price_date": "2017-09-08",
+ "price": 12.25,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with AMD's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a global semiconductor company.' 'Intel Corporation’s dominance of the microprocessor market and its aggressive business practices may limit our ability to compete effectively.' 'The semiconductor industry is highly cyclical and has experienced severe downturns that have materially adversely affected, and may continue to materially adversely affect, our business in the future.' The 10-K calls the semiconductor industry cyclical, not AMD's own business (the AVGO and MU reading: DURABLE, label only); no disruption theme in the registry is live for a microprocessor and graphics maker on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining'; the FY2016 10-K names cloud computing only as a market AMD's server processors serve: 'Servers are also used in cloud computing, which is a computing model where data, applications and services are delivered over the internet or an intranet which can be rapidly provisioned and released with minimal effort.', the NVDA FY2013 and AVGO FY2012 reading; ECOMMERCE: the FY2016 10-K does not mention e-commerce, and AMD is a chip supplier, not a physical retailer; STREAMING: the FY2016 10-K names streaming only as a workload AMD's chips serve: 'virtual desktop infrastructure (VDI) use cases primarily focused on workstation-class virtualization, remote desktop and content streaming workloads.'; AMD sells no pay-TV; ENERGY_TRANSITION: the FY2016 10-K names no climate change, greenhouse gas or fossil fuel (its one 'climate' is the business climate of the goodwill test); AMD holds no reserves and refines nothing), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a global semiconductor company.' 'Intel Corporation’s dominance of the microprocessor market and its aggressive business practices may limit our ability to compete effectively.' 'The semiconductor industry is highly cyclical and has experienced severe downturns that have materially adversely affected, and may continue to materially adversely affect, our business in the future.' The 10-K calls the semiconductor industry cyclical, not AMD's own business (the AVGO and MU reading: DURABLE, label only); no disruption theme in the registry is live for a microprocessor and graphics maker on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining'; the FY2016 10-K names cloud computing only as a market AMD's server processors serve: 'Servers are also used in cloud computing, which is a computing model where data, applications and services are delivered over the internet or an intranet which can be rapidly provisioned and released with minimal effort.', the NVDA FY2013 and AVGO FY2012 reading; ECOMMERCE: the FY2016 10-K does not mention e-commerce, and AMD is a chip supplier, not a physical retailer; STREAMING: the FY2016 10-K names streaming only as a workload AMD's chips serve: 'virtual desktop infrastructure (VDI) use cases primarily focused on workstation-class virtualization, remote desktop and content streaming workloads.'; AMD sells no pay-TV; ENERGY_TRANSITION: the FY2016 10-K names no climate change, greenhouse gas or fossil fuel (its one 'climate' is the business climate of the goodwill test); AMD holds no reserves and refines nothing), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.34x; +52% to EPP floor; model-vs-market gap -1.10; conservative 2yr -23%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.34,
+  "ratio_b_fmt": "2.34x",
+  "epp": 8.04,
+  "epp_gap_pct": 52.4,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.65,
+  "sca": 0.125,
+  "adj_composite": 2.675,
+  "market_composite": 3.77,
+  "adj_gap": -1.1,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -22.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.67,
+    "pe": 8.1,
+    "price": 5.43,
+    "desc": "Flat EPS (no EPS change in FY11-FY11 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.82,
+    "pe": 12.9,
+    "price": 10.58,
+    "desc": "EPS +10.6%/yr (Q3 2017 guide YoY + margin + buyback); P/E at its 6.7-yr ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 median"
+   },
+   "BULL": {
+    "eps": 0.82,
+    "pe": 18.5,
+    "price": 15.17,
+    "desc": "EPS +10.6%/yr (no FY11-FY11 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.82,
+    "pe": 20.3,
+    "price": 16.65,
+    "desc": "EPS +10.6%/yr (no 2-yr run in FY11-FY11: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.34,
+   "epp_gap_pct": 52.4,
+   "adj_gap": -1.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.23,
+   "epp_gap_pct": 52.4,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 52.4,
+   "adj_gap": -1.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.97,
+   "epp_gap_pct": 52.4,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.83,
+   "epp_gap_pct": 52.4,
+   "adj_gap": -1.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.34,
+   "epp_gap_pct": 52.4,
+   "adj_gap": -0.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.34,
+   "epp_gap_pct": 21.9,
+   "adj_gap": -1.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.34,
+   "epp_gap_pct": 52.4,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AMD (retrospective, 2017-09-08) ✕ AVOID — Ratio B 2.34x (55.7% downside to Bear $5.43 / +23.8% upside to Bull $15.17) | Adj composite 2.67 vs market 3.77: gap -1.10 [OVERVALUED] | +52% above the EPP floor $8.04 (12x FY17E $0.67) | Conservative 2-yr case: -22.6% total (-11.3%/yr) | At 18.3x FY17E the 15% hurdle price $16.20 sits above the BULL case; revenue +19.0% YoY in Q2 2017, forward revenues +12.2-17.8% (Q3 2017 revenue guide (Q2 2017 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AMD103",
+   "published": "2017-02-22",
+   "filed": "2017-02-21 16:52 ET, after the close",
+   "title": "AMD FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248817000043/amd-12312016x10k.htm",
+   "supports": "the FY2016 history vintage (EPS, net revenue, diluted shares, margins, segments, cash flow, Items 1, 1A and 5)"
+  },
+  {
+   "id": "AMD91",
+   "published": "2017-02-01",
+   "filed": "2017-01-31 16:16 ET, after the close",
+   "title": "AMD Q4 2016 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248817000017/q416991.htm",
+   "supports": "the Q4 2016 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  {
+   "id": "AMD92",
+   "published": "2017-05-02",
+   "filed": "2017-05-01 16:19 ET, after the close",
+   "title": "AMD Q1 2017 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248817000096/q117991.htm",
+   "supports": "the Q1 2017 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  {
+   "id": "AMD93",
+   "published": "2016-04-29",
+   "filed": "2016-04-28 16:23 ET, after the close",
+   "title": "AMD Q1 2016 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248816000124/amd0326201610q.htm",
+   "supports": "the Q1 2016 quarter-end inventories, the year-ago column of the Q1 2017 print's inventory signal"
+  },
+  {
+   "id": "AMD94",
+   "published": "2017-07-26",
+   "filed": "2017-07-25 16:19 ET, after the close",
+   "title": "AMD Q2 2017 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248817000150/q217991.htm",
+   "supports": "the Q2 2017 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  {
+   "id": "AMD95",
+   "published": "2016-07-26",
+   "filed": "2016-07-25 18:22 ET, after the close",
+   "title": "AMD Q2 2016 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248816000213/amd0625201610q.htm",
+   "supports": "the Q2 2016 quarter-end inventories, the year-ago column of the Q2 2017 print's inventory signal"
+  },
+  {
+   "id": "AMD89",
+   "published": "2016-10-21",
+   "filed": "2016-10-20 16:16 ET, after the close",
+   "title": "AMD Q3 2016 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248816000258/amdreportsthirdquarterearn.htm",
+   "supports": "the Q3 2016 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  {
+   "id": "AMD99",
+   "published": "2014-12-10",
+   "filed": "2014-12-09 16:24 ET, after the close",
+   "title": "AMD 8-K of 2014-12-09 (Item 3.01): the transfer of the listing of its common stock to NASDAQ",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312514437727/d834230d8k.htm",
+   "supports": "NASDAQ: AMD from January 2, 2015 (display only)"
+  },
+  {
+   "id": "Y0",
+   "published": "2017-09-08",
+   "title": "Yahoo Finance daily prices, AMD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMD/history",
+   "supports": "close $12.25 as traded on AS_OF, 52-week range, realized vol, beta, the 6.7-yr ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 P/E distribution from 2010-12-27"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}

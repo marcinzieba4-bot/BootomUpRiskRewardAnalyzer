@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  MNST  ·  Hansen Natural Corporation  ·  $34.38  ·  RETROSPECTIVE as of 2008-06-06
+  Signal: ◎ ACCUMULATE   Ratio B: 0.78x   Adj gap: +0.47  [MODESTLY UNDERVALUED]
+  Point-in-time: 7 sources, latest published 2008-06-06; latest print Q1 2008 (May 07)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenue, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2008E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  DSD (energy drinks)           $  1.04  $ 1.04  $ 1.98    +0.00    +0.94
+    +57.5% revenue in FY07
+  Warehouse (juices and sodas)  $  0.12  $ 0.12  $ 0.23    +0.00    +0.11
+    +3.5% revenue in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  1.16  $ 1.16  $ 2.21    +0.00    +1.05
+  FY2008E = FY07 $0.904B × (1 + 27.9%: the Q1 2008 net sales growth (no Q2 2008 guide in numbers), YoY, applied to the year (no FY08 revenue guide)); split pro rata to FY07 net sales by segment (FY2007 10-K's segment note), growth on the year before
+  Q1 2008 (May 07): net sales $0.212B +27.9% YoY (-14.0% QoQ); gross sales +28.4%; promotional allowances 13.04% of gross sales (+30bp); opex +15.2%;
+  gross margin 49.35% (-228.0bp); operating margin 20.18% (+94.5bp); EPS $0.29 vs $0.21
+  Net sales: net sales $212.2M vs $165.9M a year earlier, $246.6M the quarter before; gross sales $244.0M vs $190.1M, promotional and other allowances 13.0% of gross sales vs 12.7% (the release's statement of income); GAAP diluted EPS $0.29 vs $0.21; diluted shares 99.0M
+  Q2 2008 and FY08 outlook: none in numbers (no release or 8-K of the range gives a revenue, EPS or margin outlook); the latest quarter's net sales growth stands in (the UNP rule) and the last full year's EPS stands (the rollover rule); no margin guide
+
+  FY2008E EPS check:  $1.160B × 26.5% pre-tax × (1−37.7%) ÷ 0.099B  =  $1.94  (FY2008E: no EPS guide in any filing, FY07's $1.51 stands (the rollover rule))
+  FY2010E BEAR check: $1.160B × 26.5% ÷ 0.103B  =  $1.86  (scenario $0.82)
+  FY2010E BULL check: $2.210B × 26.9% ÷ 0.103B  =  $3.61  (scenario $3.34)
+  Every 1pp of pre-tax margin ≈ $0.073 EPS ≈ $0.96/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net sales growth                       -6.0%     ≥8.0%    ≥23.0%    ≥93.0%    +27.9%  ▲ BULL  ███░
+  Promotional allowances share        +430.0bp  ≤240.0bp   ≤50.0bp  ≤-350.0bp   +30.0bp  ▲ BULL  ███░
+  Gross margin change                 -1080.0bp  ≥-460.0bp  ≥170.0bp  ≥780.0bp  -228.0bp  ◦ BASE  ██░░
+  Opex growth less net sales           +51.0pp   ≤26.0pp    ≤2.0pp  ≤-34.0pp   -12.7pp  ▲ BULL  ███░
+  Operating margin change             -780.0bp  ≥-350.0bp   ≥90.0bp  ≥1090.0bp   +94.5bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   1.94 / 4.00  (back-solved from $34.38 + 15% hurdle)
+  SCA adjustment:    -0.09  ·  EPP-distance adj -0.20  →  Adj composite 2.41  →  Gap +0.47  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 net sales +49.3%, gross sales +47.3%, gross margin 51.7%; DSD (energy drinks) 90% of FY07 net sales; Q1 net sales +27.9% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.8x FY08E vs a 13.2x 10-yr median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
+    -  Growth vs own history: Q1 2008 net sales growth (no Q2 2008 guide in numbers) +27.9% vs a 36.1% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and short-term investments $0.159B and long-term investments $0.164B (Q1 2008, the release's balance sheet), FY07 free cash flow $0.131B (net cash provided by operating activities $135.5M less purchases of property and equipment $4.1M (derived; the 10-K defines no free cash flow)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net sales growth                      +27.9%     -6.0%  -33.9%  Sell-in slows: distributors and retai…
+  Promotional allowances share         +30.0bp  +430.0bp  +400.0bp  More of each gross sales dollar goes …
+  Gross margin change                 -228.0bp  -1080.0bp  -852.0bp  Can, ingredient and freight costs out…
+  Opex growth less net sales           -12.7pp   +51.0pp  +63.7pp  Selling, marketing and distribution c…
+  Operating margin change              +94.5bp  -780.0bp  -874.5bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$20.36  (model)  /  $6.89 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: revenue went from +63.0% (Q4 2007) to +27.9% YoY (Q1 2008), -14.0% on the quarter before;
+  the bear case needs net sales growth (+27.9% YoY now) and the operating
+  margin (+94.5bp now) giving way. A sell-in slowdown shows up in the promotional allowances' share of gross sales
+  and the gross margin first, then in net sales a quarter or two later.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.51  (FY2008E: no EPS guide in any filing, FY07's $1.51 stands (the rollover rule))
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 1998 8.8x, 1999 8.6x, 2000 8.6x, 2001 10.5x, 2002 10.3x, 2003 6.2x, 2004 4.5x, 2005 6.4x, 2006 20.4x, 2007 21.8x, 2008 18.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $12.08/share
+  Current $34.38 vs Updated EPP $12.08:  +185%  ⚠ far above floor — large drawdown room
+  Bear $6.89 vs Updated EPP $12.08:  -43%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net sales growth                               8.0      -19.9   BASE floor (vs +28 now)
+  Promotional allowances share                 240.0     +210.0   BASE floor (vs +30 now)
+  Gross margin change                         -460.0     -232.0   BASE floor (vs -228 now)
+  Opex growth less net sales                    26.0      +38.7   BASE floor (vs -13 now)
+  Operating margin change                     -350.0     -444.5   BASE floor (vs +94 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.51 × (1+24.0%)² = $2.32
+  At 13x P/E (conservative):  $30.20/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $30.20  (▼4.18 from $34.38)
+  Conservative total return:  -12% over 2yr  = -6%/yr
+
+  24.0% EPS growth is what is left once the premium multiple (22.8x)
+  mean-reverts to 13x. Breakeven at 13x needs FY2010E EPS of $2.64,
+  i.e. 32.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $27.90  –  $68.40  (at 16th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         58% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.15
+  1-sigma range (1yr):  $14.54  –  $54.22  ($34.38 ± 58%)
+  2-sigma range (1yr):  $-5.29  –  $74.05
+  ────────────────────────────────────────────────────────────
+  Bear $6.89 requires:  ~1.4σ price move  (within normal vol range)
+  A beverage brand priced on its growth: the stock is +22% off its May
+  low (52 weeks) while revenue went from +63.0% (Q4 2007) to +27.9% YoY (Q1 2008), -14.0% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.82    8.4x  $   6.89     6.0%     20.7%   -14.7pp  EPS -26.3%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        2.40   13.2x  $  31.68    20.8%     59.2%   -38.3pp  EPS +26.0%/yr (Q1 net sales YoY + margin + buyback); P/E at its 10-yr median
+  BULL        3.34   20.9x  $  69.81    61.6%     16.9%   +44.6pp  EPS +48.7%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.02   29.8x  $ 417.80    11.6%      3.2%    +8.4pp  EPS +204.7%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $98.57  /  Market EV: $45.37  /  Current: $34.38
+  Conservative EV (2yr, ④): $30.20 + $0.00 divs = $30.20 total value
+  Downside (→ Bear $6.89): 80.0%   Upside (→ Bull $69.81): 103.1%   Ratio B 0.78x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $34.38 the market needs $45.47 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.94 against a model
+  read of 2.41: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.78x    +185%    +0.47  MODESTLY UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.39x    +185%    +0.92  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.91x    +185%    +0.16  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.73x    +185%    +0.51  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.83x    +185%    +0.41  MODESTLY UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.78x    +185%    +0.77  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.78x    +107%    +0.47  MODESTLY UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.78x    +185%    +0.60  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2008 print (August) — revenue against the Q1 2008 net sales growth (no Q2 2008 guide in numbers): +27.9% YoY
+  (2) Promotional allowances — 13.04% of gross sales in Q1 2008 (+30bp YoY): promotions rise before net sales slow
+  (3) A numeric FY08 guide — none: Hansen gives no revenue, EPS or margin outlook
+  (4) Operating margin — 20.18% in Q1 2008 (+94bp YoY): what the energy drinks' growth leaves after selling, marketing and distribution
+  (5) Capital structure at 23x — a $200 million repurchase program (authorized 2008-04-25; the November 2005 program, $27.7 million used, terminated) ('On April 25, 2008, Hansen Natural Corporation (the “Company”) issued a press release announcing that the Company’s Board of Directors authorized a new repurchase program for the repurchase of up to $200 million of the Company’s outstanding common stock.', 2008-04-25); no dividend
+  ◎ ACCUMULATE  |  EPP floor $12.08  |  ADD below ~$26.93  |  TRIM above $69.81
+════════════════════════════════════════════════════════════════════════
+

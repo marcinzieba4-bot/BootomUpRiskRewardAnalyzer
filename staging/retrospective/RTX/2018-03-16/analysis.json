@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RTX",
+ "company": "United Technologies Corporation",
+ "as_of": "2018-03-16",
+ "price_date": "2018-03-16",
+ "price": 128.33,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); building systems and aerospace signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'UTC provides high technology products and services to the building systems and aerospace industries worldwide.' The aerospace businesses, 'which generated approximately 50 percent of our consolidated sales in 2017': 'are directly tied to the economic conditions in the commercial aviation and defense industries, which are cyclical in nature' (the FY2017 10-K's own word, so CYCLICAL; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for building systems or aerospace on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2017 10-K names the cloud only as a place of cyber attacks, 'attacks on the IT infrastructure of third parties (both on premises and in the cloud)'; ECOMMERCE to physical retail, malls, grocery and the distribution of consumer goods; the FY2017 10-K does not mention e-commerce; STREAMING to television networks and pay-TV; the FY2017 10-K does not mention streaming; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the company holds no oil, gas or coal reserves, and of climate rules the FY2017 10-K says 'Changes in climate change concerns, or in the regulation of such concerns, including greenhouse gas emissions, could subject us to additional costs and restrictions, including compliance costs and increased energy and raw materials costs'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'UTC provides high technology products and services to the building systems and aerospace industries worldwide.' The aerospace businesses, 'which generated approximately 50 percent of our consolidated sales in 2017': 'are directly tied to the economic conditions in the commercial aviation and defense industries, which are cyclical in nature' (the FY2017 10-K's own word, so CYCLICAL; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for building systems or aerospace on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2017 10-K names the cloud only as a place of cyber attacks, 'attacks on the IT infrastructure of third parties (both on premises and in the cloud)'; ECOMMERCE to physical retail, malls, grocery and the distribution of consumer goods; the FY2017 10-K does not mention e-commerce; STREAMING to television networks and pay-TV; the FY2017 10-K does not mention streaming; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the company holds no oil, gas or coal reserves, and of climate rules the FY2017 10-K says 'Changes in climate change concerns, or in the regulation of such concerns, including greenhouse gas emissions, could subject us to additional costs and restrictions, including compliance costs and increased energy and raw materials costs'), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; Ratio B 4.18x; +31% to EPP floor; model-vs-market gap -1.33; conservative 2yr +2%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 4.18,
+  "ratio_b_fmt": "4.18x",
+  "epp": 97.65,
+  "epp_gap_pct": 31.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": 0.07,
+  "adj_composite": 2.42,
+  "market_composite": 3.75,
+  "adj_gap": -1.33,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 1.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.97,
+    "pe": 13.5,
+    "price": 67,
+    "desc": "EPS -15.6%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.1,
+    "pe": 16.3,
+    "price": 132,
+    "desc": "EPS +7.8%/yr (FY18 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 8.1,
+    "pe": 17.7,
+    "price": 143,
+    "desc": "EPS +7.8%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.43,
+    "pe": 18.5,
+    "price": 174,
+    "desc": "EPS +16.3%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 4.18,
+   "epp_gap_pct": 31.4,
+   "adj_gap": -1.33,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.41,
+   "epp_gap_pct": 31.4,
+   "adj_gap": -1.04,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 18.35,
+   "epp_gap_pct": 31.4,
+   "adj_gap": -1.33,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.02,
+   "epp_gap_pct": 31.4,
+   "adj_gap": -1.23,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 5.94,
+   "epp_gap_pct": 31.4,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 4.18,
+   "epp_gap_pct": 31.4,
+   "adj_gap": -1.03,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 4.18,
+   "epp_gap_pct": 8.2,
+   "adj_gap": -1.33,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 4.18,
+   "epp_gap_pct": 31.4,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "UTX (retrospective, 2018-03-16) ✕ AVOID — Ratio B 4.18x (47.8% downside to Bear $67 / +11.4% upside to Bull $143) | Adj composite 2.42 vs market 3.75: gap -1.33 [OVERVALUED] | +31% against the EPP floor $98 (14x FY18E $6.97) | Conservative 2-yr case: +1.8% total (+0.9%/yr) | At 18.4x FY18E the 15% hurdle price $170 sits above the BULL case; UTC Climate, Controls & Security revenues +6.4% and Pratt & Whitney revenues +11.7% in Q4 2017, forward revenues +4.5-7% (FY18 revenue guide); no theme in the registry is live for building systems or aerospace on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "UT82",
+   "published": "2018-02-09",
+   "filed": "accepted 2018-02-08 19:27 ET, after the close: counted from the next trading day",
+   "title": "United Technologies Corporation, FY2017 Form 10-K (annual report, exhibit 13) (accession 0000101829-18-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182918000005/a2017-12x31form10xk.htm",
+   "supports": "the FY2017 history vintage: 2013-2017"
+  },
+  {
+   "id": "UT75",
+   "published": "2017-02-09",
+   "filed": "accepted 2017-02-09 06:31 ET, before the open",
+   "title": "United Technologies Corporation, FY2016 Form 10-K (annual report, exhibit 13) (accession 0000101829-17-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182917000007/a2016-12x31form10xk.htm",
+   "supports": "the FY2016 history vintage: 2012-2016"
+  },
+  {
+   "id": "UT67",
+   "published": "2016-02-11",
+   "filed": "accepted 2016-02-11 06:43 ET, before the open",
+   "title": "United Technologies Corporation, FY2015 Form 10-K (annual report, exhibit 13) (accession 0000101829-16-000050)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182916000050/a2015-12x31form10xk.htm",
+   "supports": "the FY2015 history vintage: 2011-2015 without Sikorsky"
+  },
+  {
+   "id": "UT58",
+   "published": "2015-02-05",
+   "filed": "accepted 2015-02-05 06:57 ET, before the open",
+   "title": "United Technologies Corporation, FY2014 Form 10-K (annual report, exhibit 13) (accession 0000101829-15-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182915000005/a2014-12x31form10xk.htm",
+   "supports": "the FY2014 history vintage: 2010-2014"
+  },
+  {
+   "id": "UT52",
+   "published": "2014-02-06",
+   "filed": "accepted 2014-02-06 07:02 ET, before the open",
+   "title": "United Technologies Corporation, FY2013 Form 10-K (annual report, exhibit 13) (accession 0000101829-14-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182914000006/a2013-12x31form10xk.htm",
+   "supports": "the FY2013 history vintage: 2009-2013"
+  },
+  {
+   "id": "UT47",
+   "published": "2013-02-07",
+   "filed": "accepted 2013-02-07 07:05 ET, before the open",
+   "title": "United Technologies Corporation, FY2012 Form 10-K (annual report, exhibit 13) (accession 0001193125-13-042195)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000119312513042195/d477572d10k.htm",
+   "supports": "the FY2012 history vintage: 2008-2012 from continuing operations"
+  },
+  {
+   "id": "UT81",
+   "published": "2018-01-24",
+   "filed": "accepted 2018-01-24 06:18 ET, before the open",
+   "title": "United Technologies Corporation, Q4 and full-year 2017 results (8-K exhibit 99) (accession 0000101829-18-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182918000002/a2017-12x318xker.htm",
+   "supports": "the Q4 2017 print, the 2017 figures and the 2018 guide"
+  },
+  {
+   "id": "UT74",
+   "published": "2017-01-25",
+   "filed": "accepted 2017-01-25 07:10 ET, before the open",
+   "title": "United Technologies Corporation, Q4 and full-year 2016 results (8-K exhibit 99) (accession 0000101829-17-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182917000002/a2016-12x318xken.htm",
+   "supports": "the Q4 2016 print, the 2016 figures and the 2017 guide"
+  },
+  {
+   "id": "UT66",
+   "published": "2016-01-27",
+   "filed": "accepted 2016-01-27 07:28 ET, before the open",
+   "title": "United Technologies Corporation, Q4 and full-year 2015 results (8-K exhibit 99) (accession 0000101829-16-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182916000044/a2015-12x318xker.htm",
+   "supports": "the Q4 2015 print, adjusted EPS for 2015 and 2014, and the 2016 guide"
+  },
+  {
+   "id": "UT82K",
+   "published": "2018-02-09",
+   "filed": "accepted 2018-02-08 19:27 ET, after the close: counted from the next trading day",
+   "title": "United Technologies Corporation, FY2017 Form 10-K (accession 0000101829-18-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182918000005/a2017-12x31form10xk.htm",
+   "supports": "the business and risk-factor sentences"
+  },
+  {
+   "id": "UT80",
+   "published": "2017-10-24",
+   "filed": "accepted 2017-10-24 07:12 ET, before the open",
+   "title": "United Technologies Corporation, Q3 2017 results (8-K exhibit 99) (accession 0000101829-17-000042)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182917000042/a2017-09x308xker.htm",
+   "supports": "the Q3 2017 print and the 2017 guide"
+  },
+  {
+   "id": "UT11",
+   "published": "2007-10-17",
+   "filed": "accepted 2007-10-17 08:02 ET, before the open",
+   "title": "United Technologies Corporation, Q3 2007 results (8-K exhibit 99) (accession 0001193125-07-219734)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000119312507219734/d8k.htm",
+   "supports": "the Q3 2007 print and the 2007 guide; the NYSE symbol UTX"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-03-16",
+   "title": "Yahoo Finance daily prices, United Technologies Corporation common stock (NYSE: UTX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com",
+   "supports": "close $128.33 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2008-03-17, on the share basis after the 2-for-1 splits of 1999 and 2005"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

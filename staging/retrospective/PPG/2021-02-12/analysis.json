@@ -1,0 +1,286 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PPG",
+ "company": "PPG Industries, Inc.",
+ "as_of": "2021-02-12",
+ "price_date": "2021-02-12",
+ "price": 138.55,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); coatings and chemicals signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'business is comprised of two reportable business segments: Performance Coatings and Industrial Coatings' (FY2019 10-K); 'Our financial results are significantly affected by the cost of raw materials.' (FY2019 10-K); the only 'cyclical' in the FY2019 10-K is about the seasons: 'These cyclical activity levels result in the collection of outstanding receivables and lower inventory' (FY2019 10-K); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope names no maker of coatings and specialty materials; the FY2019 10-K names a 'cloud computing arrangement' only in an accounting standard; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope is retailers, malls and distributors, and PPG makes the paint its stores sell ('Company-owned stores, home centers and other regional or national consumer retail outlets, paint dealers, concessionaires, independent distributors and direct to consumers'); the FY2019 10-K contains none of 'e-commerce', 'internet', 'online' and 'Amazon'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: PPG has no television network; the FY2019 10-K does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: PPG holds no oil, gas or coal reserves and no refinery; the FY2019 10-K's words on climate are about its own and regulated emissions ('In 2019, we again made significant progress reducing our energy intensity, greenhouse gas emissions intensity and waste intensity.'); EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', live 2020-01-01): out of scope: PPG sells carmakers coatings, adhesives and sealants, no powertrain part and no fuel, so an electric car needs its products as another car does; the FY2019 10-K contains neither 'electric vehicle' nor 'electrification' and names battery cars only as customers for its products ('solutions for autonomous and battery-powered vehicles'); CRYPTO ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', live 2020-10-21): out of scope: PPG runs no payments network, bank or exchange; the FY2019 10-K contains none of 'cryptocurrency', 'blockchain' and 'bitcoin'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'business is comprised of two reportable business segments: Performance Coatings and Industrial Coatings' (FY2019 10-K); 'Our financial results are significantly affected by the cost of raw materials.' (FY2019 10-K); the only 'cyclical' in the FY2019 10-K is about the seasons: 'These cyclical activity levels result in the collection of outstanding receivables and lower inventory' (FY2019 10-K); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope names no maker of coatings and specialty materials; the FY2019 10-K names a 'cloud computing arrangement' only in an accounting standard; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope is retailers, malls and distributors, and PPG makes the paint its stores sell ('Company-owned stores, home centers and other regional or national consumer retail outlets, paint dealers, concessionaires, independent distributors and direct to consumers'); the FY2019 10-K contains none of 'e-commerce', 'internet', 'online' and 'Amazon'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: PPG has no television network; the FY2019 10-K does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: PPG holds no oil, gas or coal reserves and no refinery; the FY2019 10-K's words on climate are about its own and regulated emissions ('In 2019, we again made significant progress reducing our energy intensity, greenhouse gas emissions intensity and waste intensity.'); EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', live 2020-01-01): out of scope: PPG sells carmakers coatings, adhesives and sealants, no powertrain part and no fuel, so an electric car needs its products as another car does; the FY2019 10-K contains neither 'electric vehicle' nor 'electrification' and names battery cars only as customers for its products ('solutions for autonomous and battery-powered vehicles'); CRYPTO ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', live 2020-10-21): out of scope: PPG runs no payments network, bank or exchange; the FY2019 10-K contains none of 'cryptocurrency', 'blockchain' and 'bitcoin'. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.80x; +52% to EPP floor; model-vs-market gap -0.65; conservative 2yr -15%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.8,
+  "ratio_b_fmt": "1.80x",
+  "epp": 91.2,
+  "epp_gap_pct": 51.9,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.4,
+  "sca": -0.002,
+  "adj_composite": 2.297,
+  "market_composite": 2.95,
+  "adj_gap": -0.65,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -15.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.18,
+    "pe": 17.0,
+    "price": 71,
+    "desc": "EPS -14.3%/yr (worst year FY10-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.19,
+    "pe": 19.5,
+    "price": 121,
+    "desc": "EPS +4.2%/yr (Q4 sales ex currency + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.34,
+    "pe": 24.0,
+    "price": 176,
+    "desc": "EPS +13.4%/yr (FY10-FY20 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.42,
+    "pe": 26.4,
+    "price": 275,
+    "desc": "EPS +35.2%/yr (best 2-yr run FY10-FY20); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.8,
+   "epp_gap_pct": 51.9,
+   "adj_gap": -0.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 51.9,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 15.85,
+   "epp_gap_pct": 51.9,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.54,
+   "epp_gap_pct": 51.9,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.14,
+   "epp_gap_pct": 51.9,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.8,
+   "epp_gap_pct": 51.9,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.8,
+   "epp_gap_pct": 27.9,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.8,
+   "epp_gap_pct": 51.9,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PPG (retrospective, 2021-02-12) ✕ AVOID — Ratio B 1.80x (48.8% downside to Bear $71 / +27.0% upside to Bull $176) | Adj composite 2.30 vs market 2.95: gap -0.65 [OVERVALUED] | +52% above the EPP floor $91 (16x FY21E $5.70) | Conservative 2-yr case: -15.2% total (-7.6%/yr) | At 24.3x FY21E the 15% hurdle price $183 sits above the BULL case; coatings sales +2.3% in Q4 2020, forward revenues +0.8% (no FY21 sales guide in numbers, Q4 2020 net sales growth less currency); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PP66",
+   "published": "2013-07-29",
+   "filed": "2013-07-29 14:40 ET, during the session",
+   "title": "PPG Industries 8-K of 2013-07-29 (Item 8.01, exhibits 13.2, 99.1 and 99.2): FY2012 10-K recast",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987913000049/0000079879-13-000049.txt",
+   "supports": "2008-2012 with the commodity chemicals business as discontinued operations: selected data, statements, segments, EPS and the reconciliation of 2012's adjusted EPS"
+  },
+  {
+   "id": "PP70",
+   "published": "2014-02-20",
+   "filed": "2014-02-20 11:41 ET, during the session",
+   "title": "PPG Industries FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987914000010/0000079879-14-000010.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP78",
+   "published": "2015-02-19",
+   "filed": "2015-02-19 11:42 ET, during the session",
+   "title": "PPG Industries FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987915000009/0000079879-15-000009.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP84",
+   "published": "2016-02-18",
+   "filed": "2016-02-18 14:48 ET, during the session",
+   "title": "PPG Industries FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987916000065/0000079879-16-000065.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP92",
+   "published": "2017-02-17",
+   "filed": "2017-02-16 16:25 ET, after the close",
+   "title": "PPG Industries FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987917000009/0000079879-17-000009.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP102",
+   "published": "2018-06-28",
+   "filed": "2018-06-28 07:14 ET, before the open",
+   "title": "PPG Industries FY2017 10-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987918000039/0000079879-18-000039.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors; 2016 and 2017 as restated"
+  },
+  {
+   "id": "PP110",
+   "published": "2019-02-21",
+   "filed": "2019-02-21 11:53 ET, during the session",
+   "title": "PPG Industries FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987919000008/0000079879-19-000008.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP116",
+   "published": "2020-02-20",
+   "filed": "2020-02-20 11:43 ET, during the session",
+   "title": "PPG Industries FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987920000008/0000079879-20-000008.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP115",
+   "published": "2020-01-16",
+   "filed": "2020-01-16 13:27 ET, during the session",
+   "title": "PPG Industries Q4 2019 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987920000002/0000079879-20-000002.txt",
+   "supports": "Q4 2019 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency; the 2020 guidance"
+  },
+  {
+   "id": "PP117",
+   "published": "2020-04-28",
+   "filed": "2020-04-27 16:56 ET, after the close",
+   "title": "PPG Industries Q1 2020 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987920000026/0000079879-20-000026.txt",
+   "supports": "Q1 2020 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency; the 2020 guidance withdrawn"
+  },
+  {
+   "id": "PP118",
+   "published": "2020-07-17",
+   "filed": "2020-07-16 16:38 ET, after the close",
+   "title": "PPG Industries Q2 2020 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987920000039/0000079879-20-000039.txt",
+   "supports": "Q2 2020 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency"
+  },
+  {
+   "id": "PP121",
+   "published": "2020-10-20",
+   "filed": "2020-10-19 17:00 ET, after the close",
+   "title": "PPG Industries Q3 2020 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987920000051/0000079879-20-000051.txt",
+   "supports": "Q3 2020 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency"
+  },
+  {
+   "id": "PP123",
+   "published": "2021-01-22",
+   "filed": "2021-01-21 16:34 ET, after the close",
+   "title": "PPG Industries Q4 2020 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987921000002/0000079879-21-000002.txt",
+   "supports": "Q4 2020 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency"
+  },
+  {
+   "id": "PP122",
+   "published": "2020-10-20",
+   "filed": "2020-10-20 12:20 ET, during the session",
+   "title": "PPG Industries Q3 2020 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987920000056/0000079879-20-000056.txt",
+   "supports": "Q3 2020: dividends per common share $0.54"
+  },
+  {
+   "id": "PP80",
+   "published": "2015-04-16",
+   "filed": "2015-04-16 15:35 ET, during the session",
+   "title": "PPG Industries 8-K of 2015-04-16 (Item 8.01, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987915000020/0000079879-15-000020.txt",
+   "supports": "the two-for-one stock split and the quarterly dividend of 72 cents"
+  },
+  {
+   "id": "W0",
+   "published": "2021-02-12",
+   "title": "Yahoo Finance daily prices, PPG and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PPG/history",
+   "supports": "close $138.55 as traded on AS_OF (Yahoo's adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

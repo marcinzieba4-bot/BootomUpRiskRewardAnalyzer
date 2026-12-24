@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  VRTX  ·  Vertex Pharmaceuticals Incorporated  ·  $314.39  ·  RETROSPECTIVE as of 2023-03-24
+  Signal: ◉ BUY   Ratio B: 0.10x   Adj gap: +1.01  [UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2023-03-24; latest print Q4 2022 (2023-02-07)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Product revenues, net     $   9.623  $ 9.623  $16.042    +0.000    +6.419
+    +17.9% revenues in FY2022
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   9.623  $ 9.623  $16.042    +0.000    +6.419
+  FY2023E = FY2022 $8.931B × (1 + 7.8%: FY23 product revenue guide $9.55-9.7B vs FY22's $8.931B (VRT90), applied to the year); split pro rata to FY2022 revenues (the 10-K's product revenues, its only line)
+  Q4 2022 (2023-02-07): revenue $2.303B +11.1%; net product revenue +11.1%;
+  R&D +3.2%; pre-tax margin 46.76% (+474.3bp); EPS $3.15 vs $3.00
+  Activity: total revenue $2,303M vs $2,073M (net product revenues $2,303M vs $2,073M); R&D $717M vs $694M (acquired in-process R&D $23M vs $126M included), SG&A $267M vs $255M; income (loss) before income taxes $1,077M vs $871M; EPS GAAP, diluted
+  FY23: 'CF product revenues | $9.55 to $9.7 billion' (VRT90, 2023-02-08); no EPS or margin guide (the combined R&D and SG&A expense and tax rate outlooks are components, display only)
+
+  FY2023E EPS check:  $9.623B × 37.2% net ÷ 0.260B  =  $13.75  (FY2023E: no EPS guide, FY22's GAAP $12.82 stands)
+  FY2025E BEAR check: $9.623B × 37.2% ÷ 0.263B  =  $13.63  (scenario $9.83)
+  FY2025E BULL check: $16.042B × 37.6% ÷ 0.263B  =  $22.96  (scenario $35.01)
+  Every 1pp of net margin ≈ $0.37 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                    -145.0%  ≥-52.0%   ≥41.0%  ≥884.0%    +11.1%  ◦ BASE  ██░░
+  Net product revenue growth        -118.0%  ≥-42.0%   ≥34.0%  ≥105.0%    +11.1%  ◦ BASE  ██░░
+  R&D expense growth                 +39.0%   ≤26.0%   ≤14.0%   ≤-3.0%     +3.2%  ▲ BULL  ███░
+  Opex growth less revenue          +123.0pp  ≤52.0pp  ≤-19.0pp  ≤-850.0pp    -7.5pp  ◦ BASE  ██░░
+  Pre-tax margin change             -73980.0bp  ≥-36830.0bp  ≥330.0bp  ≥53060.0bp  +474.3bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   1.32 / 4.00  (back-solved from $314 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj +0.00  →  Adj composite 2.33  →  Gap +1.01  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY2022 revenue +17.9%; Q4 revenue +11.1%, pre-tax margin 46.8%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 24.5x FY23E vs a 24.8x 6.2-yr ex-FY18 median (49th percentile of its own range)  (+0.02 × 25%  =  +0.005)
+    -  Growth vs own history: FY23 product revenue guide $9.55-9.7B vs FY22's $8.931B (VRT90) +6.9-8.6% vs a 22.5% 5-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and marketable securities $10.8B (Q4 2022 release), no dividend; credit: 'which provides for a $500 million senior unsecured revolving facility' (VRT111); share repurchases ('its Board of Directors has authorized a share repurchase program of up to $500 million of common stock through December 31, 2019' (VRT56); 'the Board of Directors has authorized a share repurchase program of up to $500 million of common stock through December 31, 2020' (VRT62); 'has authorized a program to repurchase up to $500.0 million of the Company’s common stock through December 31, 2022' (VRT84); 'has authorized a program to repurchase up to $1.5 billion of the Company’s common stock through December 31, 2022' (VRT85); 'approved a new share repurchase program, authorizing the repurchase of up to $3.0 billion of our common stock' (VRT90)) reach BASE through the diluted share count  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth                      +11.1%   -145.0%  -156.1%  Product and collaboration revenue fall
+  Net product revenue growth          +11.1%   -118.0%  -129.1%  A rival or payers cut into sales
+  R&D expense growth                   +3.2%    +39.0%  +35.8%  Pipeline spending outruns revenue
+  Opex growth less revenue            -7.5pp  +123.0pp  +130.5pp  R&D and SG&A outgrow revenue
+  Pre-tax margin change             +474.3bp  -73980.0bp  -74454.3bp  The margin falls
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a mak…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$385  (model)  /  $202 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: revenue growth went from +17.6% (Q3 2022) to +11.1% (Q4 2022);
+  the bear case needs net product revenue (+11.1% now) and the
+  pre-tax margin (+474bp now) to give way as well. Cystic fibrosis medicines are
+  nearly all of product revenue: one franchise carries the numbers.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $12.82  (FY2023E: no EPS guide, FY22's GAAP $12.82 stands)
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2017 72.0x, 2019 36.3x, 2020 19.4x, 2021 19.6x, 2022 17.3x, 2023 22.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $256/share
+  Current $314 vs Updated EPP $256:  +23%  moderate distance to floor
+  Bear $202 vs Updated EPP $256:  -21%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth                             -52.0      -63.1   BASE floor (vs +11 now)
+  Net product revenue growth                 -42.0      -53.1   BASE floor (vs +11 now)
+  R&D expense growth                          26.0      +22.8   BASE floor (vs +3 now)
+  Opex growth less revenue                    52.0      +59.5   BASE floor (vs -8 now)
+  Pre-tax margin change                   -36830.0   -37304.3   BASE floor (vs +474 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $12.82 × (1+5.3%)² = $14.21
+  At 24x P/E (conservative):  $341/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $341  (▲27 from $314)
+  Conservative total return:  +8% over 2yr  = +4%/yr
+
+  At 24.5x the multiple is already near its 24x median, so the conservative
+  case is a growth question: breakeven at 24x needs FY2025E EPS of $13.10,
+  i.e. 1.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $233.01  –  $325.19  (at 88th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   32% annualized
+  Beta vs broad market: 0.64
+  1-sigma range (1yr):  $214  –  $414  ($314 ± 32%)
+  2-sigma range (1yr):  $114  –  $514
+  ────────────────────────────────────────────────────────────
+  Bear $202 requires:  ~1.1σ price move  (within normal vol range)
+  A cystic fibrosis medicines company with a 0.6 beta: the stock is +34% off its May
+  low while revenue growth went from +17.6% (Q3 2022) to +11.1% (Q4 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        9.83  20.6x  $    202    12.9%     67.3%   -54.4pp  EPS -12.4%/yr (worst year FY17-FY22 ex-FY18, capped at 0%); P/E to its 10th pct
+  BASE       14.76  24.8x  $    366    45.2%     24.4%   +20.8pp  EPS +7.3%/yr (FY23 guide + margin + buyback); P/E at its 6.2-yr ex-FY18 median
+  BULL       35.01  41.5x  $  1,453    35.2%      7.0%   +28.2pp  EPS +65.3%/yr (FY17-FY22 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      55.59  123.7x  $  6,876     6.6%      1.3%    +5.3pp  EPS +108.2%/yr (best 2-yr run FY17-FY22 ex-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,160  /  Market EV: $417  /  Current: $314
+  Conservative EV (2yr, ④): $341 + $0.00 divs = $341 total value
+  Downside (→ Bear $202): 35.7%   Upside (→ Bull $1453): 362.2%   Ratio B 0.10x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $314 the market needs $416 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.32 against a model
+  read of 2.33: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.10x     +23%    +1.01  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.02x     +23%    +1.33  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.22x     +23%    +0.58  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.09x     +23%    +1.04  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.11x     +23%    +0.99  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.10x     +23%    +1.31  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.10x      +7%    +1.01  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.10x     +23%    +1.11  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q1 2023 release — the next read on revenue (+11.1% now) and R&D (+3.2% now)
+  (2) Pre-tax margin — +474.3bp in Q4 2022: sales against research, selling and manufacturing costs
+  (3) The FY23 outlook — FY23 product revenue guide $9.55-9.7B vs FY22's $8.931B (VRT90)
+  (4) Spending — R&D +3.2% and R&D plus SG&A against revenue -7.5pp in Q4 2022: the cost of the pipeline against the sales that fund it
+  (5) Capital return at 25x — no dividend; 5 share repurchase authorizations since the Q4 2017 results; the share count's net change is in BASE: management's own read of the multiple
+  ◉ BUY  |  EPP floor $256  |  ADD below ~$311  |  TRIM above $1,453
+════════════════════════════════════════════════════════════════════════
+

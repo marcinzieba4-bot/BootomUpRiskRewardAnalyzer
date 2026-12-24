@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PYPL",
+ "as_of": "2018-12-28",
+ "computed": "2026-11-30",
+ "data_source": "Yahoo Finance daily closes + dividends (PYPL, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2019-06-28",
+   "price": 114.46,
+   "dividends": 0,
+   "total_return_pct": 37.5,
+   "benchmark_total_return_pct": 19.3,
+   "excess_pct": 18.1,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2019-12-27",
+   "price": 109.4,
+   "dividends": 0,
+   "total_return_pct": 31.4,
+   "benchmark_total_return_pct": 32.6,
+   "excess_pct": -1.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2020-12-28",
+   "price": 235.73,
+   "dividends": 0,
+   "total_return_pct": 183.1,
+   "benchmark_total_return_pct": 54.8,
+   "excess_pct": 128.3,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2021-12-28",
+   "price": 190.1,
+   "dividends": 0,
+   "total_return_pct": 128.3,
+   "benchmark_total_return_pct": 99.4,
+   "excess_pct": 29.0,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2020-12-22",
+   "price": 243.49
+  },
+  "low": {
+   "date": "2019-01-03",
+   "price": 82.09
+  },
+  "max_drawdown_pct": -31.2,
+  "return_to_avg_price_m12_m24_pct": 92.5
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "TURNAROUND",
+   "risk": 3,
+   "why": "PayPal: branded checkout share loss vs Apple/Shop Pay; Venmo monetisation unproven",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

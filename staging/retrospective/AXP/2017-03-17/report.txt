@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  AXP  ·  American Express Company  ·  $79.25  ·  RETROSPECTIVE as of 2017-03-17
+  Signal: ✕ AVOID   Ratio B: 2.22x   Adj gap: -0.71  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2017-03-17; latest print Q4 2016 (Jan 20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2017E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Discount revenue              $ 17.86  $17.86  $18.49    +0.00    +0.63
+    -3.2% revenue in FY16
+  Net card fees                 $  2.76  $ 2.76  $ 2.86    +0.00    +0.10
+    +6.9% revenue in FY16
+  Other revenues net of intere  $ 10.09  $10.09  $10.45    +0.00    +0.36
+    -2.5% revenue in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 30.71  $30.71  $31.80    +0.00    +1.09
+  FY2017E = FY16 $32.119B × (1 − 4.4%: the Q4 2016 revenue growth (no Q1 2017 guide), YoY, applied to the year (no FY17 revenue guide)); split pro rata to FY16 revenues by component (discount revenue, net card fees, the rest of total revenues net of interest expense; FY16 growth)
+  Q4 2016 (Jan 20): revenues net of interest expense $8.022B -4.4% YoY (+3.2% QoQ); card billed business $263.2B -3.7%;
+  provisions 7.79% of revenues (+97.4bp); expenses -2.0%; pre-tax margin 14.47% (-285.5bp); EPS $0.88 vs $0.89
+  Revenue: revenues net of interest expense $8,022M vs $8,391M a year earlier, $7,774M the quarter before (the release's five-quarter statement of income); card billed business $263.2B vs $273.2B; provisions for losses $625M vs $572M (7.79% of revenues); diluted EPS (no discontinued operations) $0.88 vs $0.89, GAAP; diluted shares 913M; expenses $6,236M vs $6,365M; the release prints the year's EPS excluding the restructuring charges ($5.93; GAAP $5.65), used as FY2016's EPS (the ACN rule): 'Adjusted EPS - normalized for restructuring charges | 0.91 | 5.93' 'Diluted earnings per share was $5.65, compared to $5.05 a year ago. Excluding restructuring charges related to cost reduction efforts, adjusted diluted earnings per share was $5.93.'
+  Q1 2017: no revenue or margin guide in numbers in any filing (billed business growth and write-off rates are components; the long-term targets of at least 8% revenue growth and 12-15% EPS growth 'on average and over time' are words); the latest quarter's revenue growth stands in (the UNP rule); FY2017E $5.60-5.80 EPS range midpoint (AXP64)
+
+  FY2017E EPS check:  $30.710B × 25.2% pre-tax × (1−33.2%) ÷ 0.913B  =  $5.66  (FY2017E $5.60-5.80 EPS range midpoint (AXP64))
+  FY2019E BEAR check: $30.710B × 25.2% ÷ 0.864B  =  $5.99  (scenario $2.22)
+  FY2019E BULL check: $31.800B × 25.6% ÷ 0.864B  =  $6.30  (scenario $6.43)
+  Every 1pp of pre-tax margin ≈ $0.225 EPS ≈ $3.08/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth (net of interest)      -18.0%    ≥-5.0%     ≥9.0%    ≥13.0%     -4.4%  ◦ BASE  ██░░
+  Card billed business growth           -12.0%     ≥0.0%    ≥13.0%    ≥18.0%     -3.7%  ⚠ BEAR  █░░░
+  Provisions / revenue change         +910.0bp  ≤430.0bp  ≤-50.0bp  ≤-290.0bp   +97.4bp  ◦ BASE  ██░░
+  Expense growth less revenue          +14.0pp    ≤7.0pp    ≤1.0pp  ≤-10.0pp    +2.4pp  ◦ BASE  ██░░
+  Pre-tax margin change               -1910.0bp  ≥-940.0bp   ≥30.0bp  ≥860.0bp  -285.5bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   2.53 / 4.00  (back-solved from $79.25 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj +0.00  →  Adj composite 1.82  →  Gap -0.71  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 revenues -2.1%, card billed business $1,037.5B (-0.2%); Q4 billed business -3.7%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 13.9x FY17E vs a 13.7x 10-yr median (52nd percentile of its own range)  (-0.03 × 25%  =  -0.007)
+    -  Growth vs own history: Q4 2016 revenue growth (no Q1 2017 guide) -4.4% vs a 4.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Provisions for losses 7.8% of revenues in Q4 2016 (+97bp YoY), pre-tax margin 14.5%, dividend $1.28 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth (net of interest)       -4.4%    -18.0%  -13.6%  Discount revenue and lending income f…
+  Card billed business growth            -3.7%    -12.0%   -8.3%  Cardmembers spend less
+  Provisions / revenue change          +97.4bp  +910.0bp  +812.6bp  Write-offs and reserves rise
+  Expense growth less revenue           +2.4pp   +14.0pp  +11.6pp  Expenses do not fall with revenue
+  Pre-tax margin change               -285.5bp  -1910.0bp  -1624.5bp  Expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$42.18  (model)  /  $23.98 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: revenue went from -5.1% (Q3 2016) to -4.4% YoY (Q4 2016), +3.2% on the quarter before;
+  the bear case needs card billed business (-3.7% YoY now) shrinking
+  and provisions (+97bp of revenue YoY) rising with it. Slower card spending shows up in billed business and discount revenue first;
+  the bear needs credit losses in the provisions as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.70  (FY2017E $5.60-5.80 EPS range midpoint (AXP64))
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2007 14.8x, 2008 7.0x, 2009 6.7x, 2010 11.0x, 2011 10.4x, 2012 11.0x, 2013 12.0x, 2014 14.4x, 2015 12.6x, 2016 8.6x, 2017 13.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $62.70/share
+  Current $79.25 vs Updated EPP $62.70:  +26%  moderate distance to floor
+  Bear $23.98 vs Updated EPP $62.70:  -62%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth (net of interest)              -5.0       -0.6   BASE floor (vs -4 now)
+  Card billed business growth                    0.0       +3.7   BASE floor (vs -4 now)
+  Provisions / revenue change                  430.0     +332.6   BASE floor (vs +97 now)
+  Expense growth less revenue                    7.0       +4.6   BASE floor (vs +2 now)
+  Pre-tax margin change                       -940.0     -654.5   BASE floor (vs -286 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.70 × (1+0.0%)² = $5.70
+  At 13x P/E (conservative):  $74.10/share
+  + Cumul. dividends (2yr):  +$2.64/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $74.10  (▼5.15 from $79.25)
+  Conservative total return:  -3% over 2yr  = -2%/yr
+
+  At 13.9x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2019E EPS of $5.89,
+  i.e. 1.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $57.15  –  $82.00  (at 89th pct of range)
+  Annual dividend:      $1.28/share  (yield 1.6%)
+  Realized vol:         20% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.20
+  1-sigma range (1yr):  $63.72  –  $94.78  ($79.25 ± 20%)
+  2-sigma range (1yr):  $48.18  –  $110.32
+  ────────────────────────────────────────────────────────────
+  Bear $23.98 requires:  ~3.6σ price move  (unusual — requires fundamental break)
+  A card issuer whose earnings follow spending and credit: the stock is +37% off its June
+  low (52 weeks) while revenue went from -5.1% (Q3 2016) to -4.4% YoY (Q4 2016), +3.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.22   10.8x  $  23.98    29.4%      8.7%   +20.7pp  EPS -37.7%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        5.51   13.7x  $  75.49    52.7%     30.5%   +22.2pp  EPS -1.7%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        6.43   16.2x  $ 104.17    15.1%     51.1%   -36.0pp  EPS +6.2%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      15.14   18.0x  $ 272.52     2.9%      9.7%    -6.8pp  EPS +63.0%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $70.29  /  Market EV: $104.67  /  Current: $79.25
+  Conservative EV (2yr, ④): $74.10 + $2.64 divs = $76.74 total value
+  Downside (→ Bear $23.98): 69.7%   Upside (→ Bull $104.17): 31.4%   Ratio B 2.22x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $79.25 the market needs $104.81 in two years —
+  above the BULL case. That is a market composite of 2.53 against a model
+  read of 1.82: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.22x     +26%    -0.71  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.44x     +26%    -0.38  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     6.43x     +26%    -1.01  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.94x     +26%    -0.66  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.57x     +26%    -0.77  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.22x     +26%    -0.41  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.22x      -1%    -0.51  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.22x     +26%    -0.55  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2017 print (the quarter ends in March) — revenue against the Q4 2016 revenue growth (no Q1 2017 guide): -4.4% YoY
+  (2) Card billed business — $263.2B in Q4 2016 (-3.7% YoY): discount revenue follows it
+  (3) A Q1 2017 revenue guide — none: American Express gives no revenue or margin outlook in numbers in any filing; card billed business and the write-off rates in each release track spending and credit
+  (4) Credit — provisions for losses 7.8% of revenues in Q4 2016 (+97bp YoY): the cost of the lending book
+  (5) Capital at 14x — dividend $0.32 a quarter: 'The dividend was raised to $0.32 per common share, from $0.29, payable on November 10, 2016 to shareholders of record on October 7, 2016.' (8-K of 2016-09-27, the first filing that states it as declared; the capital plan 8-K of 2016-06-29 is an intention)
+  ✕ AVOID  |  EPP floor $62.70  |  ADD below ~$64.17  |  TRIM above $104.17
+════════════════════════════════════════════════════════════════════════
+

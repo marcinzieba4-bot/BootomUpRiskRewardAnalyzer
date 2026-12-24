@@ -1,0 +1,215 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ABNB",
+ "company": "Airbnb, Inc.",
+ "as_of": "2023-10-27",
+ "price_date": "2023-10-27",
+ "price": 114.09,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); travel marketplace signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2022 10-K (AB8): 'We are a community based on connection and belonging' 'Our financial performance is dependent on the strength of the travel and hospitality industries' 'Our business is seasonal, reflecting typical travel behavior patterns over the course of the calendar year.' 'The business and industry in which we participate are highly competitive, and we may be unable to compete successfully with our current or future competitors.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; CLOUD read on the filings (AB8, 2023-02-21): out of scope: a marketplace for stays and experiences, and the FY2022 10-K names cloud computing as a service that it buys; CRYPTO read on the filings (AB8, 2023-02-21): out of scope: not a payments network, and the FY2022 10-K names cryptocurrencies only among the technologies it may have to adapt to; ECOMMERCE read on the filings (AB8, 2023-02-21): out of scope: a marketplace for stays and experiences, and the FY2022 10-K names e-commerce only among the subjects of the laws that apply to it; ENERGY_TRANSITION read on the filings (AB8, 2023-02-21): out of scope: the company holds no reserves and no refinery, and the FY2022 10-K names climate change as a risk to travel and to destinations; EV read on the filings (AB8, 2023-02-21): out of scope: a marketplace for stays and experiences, and the FY2022 10-K contains no words 'electric vehicle'; GENAI read on the filings (AB8, 2023-02-21): out of scope: the FY2022 10-K names artificial intelligence as a technology that Airbnb uses, not as a substitute for its marketplace; GLP1 read on the filings (AB8, 2023-02-21): out of scope: a marketplace for stays and experiences, and the FY2022 10-K contains no word on weight-loss drugs; STREAMING read on the filings (AB8, 2023-02-21): out of scope: a marketplace for stays and experiences, and the FY2022 10-K contains no word 'streaming', so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY2022 10-K (AB8): 'We are a community based on connection and belonging' 'Our financial performance is dependent on the strength of the travel and hospitality industries' 'Our business is seasonal, reflecting typical travel behavior patterns over the course of the calendar year.' 'The business and industry in which we participate are highly competitive, and we may be unable to compete successfully with our current or future competitors.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; CLOUD read on the filings (AB8, 2023-02-21): out of scope: a marketplace for stays and experiences, and the FY2022 10-K names cloud computing as a service that it buys; CRYPTO read on the filings (AB8, 2023-02-21): out of scope: not a payments network, and the FY2022 10-K names cryptocurrencies only among the technologies it may have to adapt to; ECOMMERCE read on the filings (AB8, 2023-02-21): out of scope: a marketplace for stays and experiences, and the FY2022 10-K names e-commerce only among the subjects of the laws that apply to it; ENERGY_TRANSITION read on the filings (AB8, 2023-02-21): out of scope: the company holds no reserves and no refinery, and the FY2022 10-K names climate change as a risk to travel and to destinations; EV read on the filings (AB8, 2023-02-21): out of scope: a marketplace for stays and experiences, and the FY2022 10-K contains no words 'electric vehicle'; GENAI read on the filings (AB8, 2023-02-21): out of scope: the FY2022 10-K names artificial intelligence as a technology that Airbnb uses, not as a substitute for its marketplace; GLP1 read on the filings (AB8, 2023-02-21): out of scope: a marketplace for stays and experiences, and the FY2022 10-K contains no word on weight-loss drugs; STREAMING read on the filings (AB8, 2023-02-21): out of scope: a marketplace for stays and experiences, and the FY2022 10-K contains no word 'streaming', so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.24x; +36% to EPP floor; model-vs-market gap +0.47; conservative 2yr +34%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.24,
+  "ratio_b_fmt": "0.24x",
+  "epp": 83.7,
+  "epp_gap_pct": 36.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.15,
+  "sca": 0.193,
+  "adj_composite": 2.342,
+  "market_composite": 1.87,
+  "adj_gap": 0.47,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 33.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.79,
+    "pe": 34.6,
+    "price": 97,
+    "desc": "Flat EPS (no EPS change in FY22 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.75,
+    "pe": 42.9,
+    "price": 161,
+    "desc": "EPS +16.0%/yr (Q3 revenue guide + margin + buyback); P/E at its 1.8-yr median"
+   },
+   "BULL": {
+    "eps": 3.75,
+    "pe": 49.6,
+    "price": 186,
+    "desc": "EPS +16.0%/yr (no FY22 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.75,
+    "pe": 56.6,
+    "price": 212,
+    "desc": "EPS +16.0%/yr (no 2-yr run in FY22: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 36.3,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 33.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 36.3,
+   "adj_gap": 0.81,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 33.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.45,
+   "epp_gap_pct": 36.3,
+   "adj_gap": -0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 33.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.19,
+   "epp_gap_pct": 36.3,
+   "adj_gap": 0.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 33.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.3,
+   "epp_gap_pct": 36.3,
+   "adj_gap": 0.34,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 33.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 36.3,
+   "adj_gap": 0.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 33.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 23.9,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 33.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 36.3,
+   "adj_gap": 0.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 33.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "ABNB (retrospective, 2023-10-27) ◉ BUY — Ratio B 0.24x (15.0% downside to Bear $97 / +63.0% upside to Bull $186) | Adj composite 2.34 vs market 1.87: gap +0.47 [MODESTLY UNDERVALUED] | +36% above the EPP floor $84 (30x FY23E $2.79) | Conservative 2-yr case: +33.5% total (+16.7%/yr) | At 40.9x FY23E the 15% hurdle price $151 sits at or below the BASE case; nights booked +11.0% and revenue +18.1% in Q2 2023, forward revenue +14-18% (Q3 2023 revenue guide); no live theme is in scope; none has dated evidence.",
+ "sources": [
+  {
+   "id": "AB8",
+   "published": "2023-02-21",
+   "filed": "2023-02-17 16:07 ET (after the close)",
+   "title": "Airbnb, Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972023000003/abnb-20221231.htm"
+  },
+  {
+   "id": "AB7",
+   "published": "2023-02-15",
+   "filed": "2023-02-14 16:02 ET (after the close)",
+   "title": "Airbnb Q4 2022 shareholder letter (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312523039008/d451233dex991.htm"
+  },
+  {
+   "id": "AB9",
+   "published": "2023-05-10",
+   "filed": "2023-05-09 16:01 ET (after the close)",
+   "title": "Airbnb Q1 2023 shareholder letter (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312523139392/d453262dex991.htm"
+  },
+  {
+   "id": "AB10",
+   "published": "2023-08-04",
+   "filed": "2023-08-03 16:01 ET (after the close)",
+   "title": "Airbnb Q2 2023 shareholder letter (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312523202832/d446942dex991.htm"
+  },
+  {
+   "id": "AB1",
+   "published": "2020-12-11",
+   "filed": "2020-12-11 06:09 ET (before the open)",
+   "title": "Airbnb, Inc. 424B4, prospectus of the initial public offering",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312520315318/d81668d424b4.htm"
+  },
+  {
+   "id": "AB3",
+   "published": "2021-03-01",
+   "filed": "2021-02-26 16:19 ET (after the close)",
+   "title": "Airbnb, Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972021000010/airbnb-10k.htm"
+  },
+  {
+   "id": "AB5",
+   "published": "2022-02-28",
+   "filed": "2022-02-25 16:09 ET (after the close)",
+   "title": "Airbnb, Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972022000006/abnb-20211231.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-10-27",
+   "title": "Yahoo Finance daily prices, Airbnb Class A common stock (Nasdaq: ABNB) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ABNB/history",
+   "supports": "close $114.09 as traded on AS_OF, the 52-week range, realized vol, beta, the 1.8-yr P/E distribution (daily closes from 2022-01-03)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

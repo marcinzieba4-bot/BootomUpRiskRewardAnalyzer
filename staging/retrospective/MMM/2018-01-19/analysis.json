@@ -1,0 +1,286 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MMM",
+ "company": "3M Company",
+ "as_of": "2018-01-19",
+ "price_date": "2018-01-19",
+ "price": 248.18,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals with 3M's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'3M is a diversified technology company with a global presence in the following businesses: Industrial; Safety and Graphics; Health Care; Electronics and Energy; and Consumer.' The first risk factor: 'Results are impacted by the effects of, and changes in, worldwide economic, political, and capital markets conditions.' No 3M 10-K of FY2006-FY2016 calls the business cyclical; no disruption theme in the registry is live for a diversified industrial on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a diversified industrial), so the watch list is empty; the FY2016 10-K uses the word cloud only for an accounting standard ('Customer’s Accounting for Fees Paid in a Cloud Arrangement') and for its library systems business's own 'an emerging cloud-based digital lending platform', neither a substitute for 3M's products (the SCHW cloud_words reading); no 3M 10-K of FY2006-FY2016 names e-commerce, online or streaming competition; the FY2016 10-K names climate change only as a disaster that could strike operations ('natural and other disasters or climate change affecting the operations of the Company or its customers and suppliers'), not the stranding of reserves ENERGY_TRANSITION is scoped to (3M holds none)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'3M is a diversified technology company with a global presence in the following businesses: Industrial; Safety and Graphics; Health Care; Electronics and Energy; and Consumer.' The first risk factor: 'Results are impacted by the effects of, and changes in, worldwide economic, political, and capital markets conditions.' No 3M 10-K of FY2006-FY2016 calls the business cyclical; no disruption theme in the registry is live for a diversified industrial on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a diversified industrial), so the watch list is empty; the FY2016 10-K uses the word cloud only for an accounting standard ('Customer’s Accounting for Fees Paid in a Cloud Arrangement') and for its library systems business's own 'an emerging cloud-based digital lending platform', neither a substitute for 3M's products (the SCHW cloud_words reading); no 3M 10-K of FY2006-FY2016 names e-commerce, online or streaming competition; the FY2016 10-K names climate change only as a disaster that could strike operations ('natural and other disasters or climate change affecting the operations of the Company or its customers and suppliers'), not the stranding of reserves ENERGY_TRANSITION is scoped to (3M holds none). durable franchise (obsolescence risk 2/5); price rich; +96% to EPP floor; model-vs-market gap -1.50; conservative 2yr -32%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 126.7,
+  "epp_gap_pct": 95.9,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.5,
+  "sca": 0.028,
+  "adj_composite": 2.428,
+  "market_composite": 3.93,
+  "adj_gap": -1.5,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -32.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.45,
+    "pe": 13.2,
+    "price": 98,
+    "desc": "EPS -9.3%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.24,
+    "pe": 16.0,
+    "price": 164,
+    "desc": "EPS +6.4%/yr (FY17 LC guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 10.24,
+    "pe": 20.4,
+    "price": 209,
+    "desc": "EPS +6.4%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 11.5,
+    "pe": 21.9,
+    "price": 252,
+    "desc": "EPS +12.7%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.9,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.9,
+   "adj_gap": -1.34,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.9,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.9,
+   "adj_gap": -1.37,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.9,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.9,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.3,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.9,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MMM (retrospective, 2018-01-19) ✕ AVOID — Ratio B infx (60.5% downside to Bear $98 / +-15.8% upside to Bull $209) | Adj composite 2.43 vs market 3.93: gap -1.50 [OVERVALUED] | +96% above the EPP floor $127 (14x FY17E $9.05) | Conservative 2-yr case: -32.5% total (-16.3%/yr) | At 27.4x FY17E the 15% hurdle price $328 sits above the BULL case; local-currency sales +6.6% and EPS +8.4% (excluding special items) in Q3 2017, forward revenues +4-5% (FY17 local-currency sales guide); no theme in the registry is live for a diversified industrial on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION are scoped to other industries).",
+ "sources": [
+  {
+   "id": "MM85",
+   "published": "2017-05-04",
+   "filed": "accepted 2017-05-04 15:53 ET, during the session",
+   "title": "3M 8-K updating the FY2016 10-K (Item 8.01, exhibit 99: the annual report recast)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837017003500/0001558370-17-003500.txt",
+   "supports": "history vintage FY2016 recast: the 2017 product line realignment and dual credit reporting change (segment sales only change)"
+  },
+  {
+   "id": "MM17",
+   "published": "2008-01-29",
+   "filed": "accepted 2008-01-29 07:53 ET, before the open",
+   "title": "3M Q4 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465908005272/0001104659-08-005272.txt",
+   "supports": "the Q4 2007 print: the statement of income, the reconciliation of the company's figures excluding special items, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM21",
+   "published": "2009-01-29",
+   "filed": "accepted 2009-01-29 08:20 ET, before the open",
+   "title": "3M Q4 2008 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465909004822/0001104659-09-004822.txt",
+   "supports": "the Q4 2008 print: the statement of income, the reconciliation of the company's figures excluding special items, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM30",
+   "published": "2010-01-28",
+   "filed": "accepted 2010-01-28 08:25 ET, before the open",
+   "title": "3M Q4 2009 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465910003430/0001104659-10-003430.txt",
+   "supports": "the Q4 2009 print: the statement of income, the reconciliation of the company's figures excluding special items where the release has one, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM39",
+   "published": "2011-01-25",
+   "filed": "accepted 2011-01-25 08:17 ET, before the open",
+   "title": "3M Q4 2010 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465911002755/0001104659-11-002755.txt",
+   "supports": "the Q4 2010 print: the statement of income, the reconciliation of the company's figures excluding special items where the release has one, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM75",
+   "published": "2016-02-12",
+   "filed": "accepted 2016-02-11 17:16 ET, after the close: counts from 2016-02-12",
+   "title": "3M Company FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837016003162/0001558370-16-003162.txt",
+   "supports": "history vintage FY2015: Item 6, the statements of income and cash flows, the business segments table, the dividend and repurchase paragraphs, Item 1 and Item 1A"
+  },
+  {
+   "id": "MM83",
+   "published": "2017-02-10",
+   "filed": "accepted 2017-02-09 16:56 ET, after the close: counts from 2017-02-10",
+   "title": "3M Company FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837017000479/0001558370-17-000479.txt",
+   "supports": "history vintage FY2016: Item 6, the statements of income and cash flows, the business segments table, the dividend and repurchase paragraphs, Item 1 and Item 1A"
+  },
+  {
+   "id": "MM82",
+   "published": "2017-01-24",
+   "filed": "accepted 2017-01-24 07:38 ET, before the open",
+   "title": "3M Q4 2016 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465917003686/0001104659-17-003686.txt",
+   "supports": "the Q4 2016 print: the statement of income, the special items the release states, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM84",
+   "published": "2017-04-25",
+   "filed": "accepted 2017-04-25 07:58 ET, before the open",
+   "title": "3M Q1 2017 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465917025639/0001104659-17-025639.txt",
+   "supports": "the Q1 2017 print: the statement of income, the special items the release states, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM86",
+   "published": "2017-07-25",
+   "filed": "accepted 2017-07-25 07:43 ET, before the open",
+   "title": "3M Q2 2017 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465917046666/0001104659-17-046666.txt",
+   "supports": "the Q2 2017 print: the statement of income, the special items the release states, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM87",
+   "published": "2017-10-24",
+   "filed": "accepted 2017-10-24 07:39 ET, before the open",
+   "title": "3M Q3 2017 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465917063455/0001104659-17-063455.txt",
+   "supports": "the Q3 2017 print: the statement of income, the special items the release states, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM81",
+   "published": "2016-12-13",
+   "filed": "accepted 2016-12-13 06:36 ET, before the open",
+   "title": "3M 8-K of 2016-12-13 (Item 7.01, exhibit 99: the outlook announced for the investor meeting)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465916161775/0001104659-16-161775.txt",
+   "supports": "the current year's outlook and the next year's"
+  },
+  {
+   "id": "MM88",
+   "published": "2017-12-12",
+   "filed": "accepted 2017-12-12 07:03 ET, before the open",
+   "title": "3M 8-K of 2017-12-12 (Item 7.01, exhibit 99: the outlook announced for the investor meeting)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465917072834/0001104659-17-072834.txt",
+   "supports": "the current year's outlook and the next year's"
+  },
+  {
+   "id": "MM8",
+   "published": "2005-02-24",
+   "filed": "accepted 2005-02-24 09:00 ET, before the open",
+   "title": "3M Company FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465905008057/0001104659-05-008057.txt",
+   "supports": "rule T: 2000-2004 net sales, 2003's components and the operating margin of 2002-2004; 2002 diluted shares; the 2003 two-for-one split"
+  },
+  {
+   "id": "MM10",
+   "published": "2007-02-26",
+   "filed": "accepted 2007-02-23 21:35 ET, after the close: counts from 2007-02-26",
+   "title": "3M Company FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465907013613/0001104659-07-013613.txt",
+   "supports": "history vintage FY2006; rule T: 2002-2006 net sales, 2005's and 2006's components and the 2004-2006 operating margin"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-01-19",
+   "title": "Yahoo Finance daily prices, 3M Company common stock (NYSE: MMM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MMM/history",
+   "supports": "close $248.18 as traded on AS_OF (Yahoo's adjusted close x1.196), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2008-01-22"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

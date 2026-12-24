@@ -1,0 +1,207 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DUK",
+ "company": "Duke Energy Corporation",
+ "as_of": "2012-03-09",
+ "price_date": "2012-03-09",
+ "price": 21.15,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals on Duke's own lines",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Duke Energy Corporation (collectively with its subsidiaries, Duke Energy) is an energy company headquartered in Charlotte, North Carolina.' (DK31); 'Duke Energy’s business model provides diversification between relatively stable regulated businesses like those in USFE&G, and the commodity cyclical and contracted businesses like Commercial Power and International Energy.' (DK31), read as the regulated franchise, by far the larger business, being the stable one; the greenhouse gas words: 'A subsequent EPA regulation of GHGs from mobile sources issued in 2010 resulted in GHGs being pollutants subject to regulation under the CAA, thereby subjecting newly constructed and modified stationary sources to the CAA’s Prevention of Significant Deterioration (PSD) permitting program for increases in GHGs.' (DK31); no disruption theme in the registry is live for an electric utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Duke Energy Corporation (collectively with its subsidiaries, Duke Energy) is an energy company headquartered in Charlotte, North Carolina.' (DK31); 'Duke Energy’s business model provides diversification between relatively stable regulated businesses like those in USFE&G, and the commodity cyclical and contracted businesses like Commercial Power and International Energy.' (DK31), read as the regulated franchise, by far the larger business, being the stable one; the greenhouse gas words: 'A subsequent EPA regulation of GHGs from mobile sources issued in 2010 resulted in GHGs being pollutants subject to regulation under the CAA, thereby subjecting newly constructed and modified stationary sources to the CAA’s Prevention of Significant Deterioration (PSD) permitting program for increases in GHGs.' (DK31); no disruption theme in the registry is live for an electric utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.35x; +10% to EPP floor; model-vs-market gap -0.91; conservative 2yr +13%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.35,
+  "ratio_b_fmt": "0.35x",
+  "epp": 19.2,
+  "epp_gap_pct": 10.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.15,
+  "sca": 0.105,
+  "adj_composite": 1.255,
+  "market_composite": 2.16,
+  "adj_gap": -0.91,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 12.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.84,
+    "pe": 14.8,
+    "price": 12,
+    "desc": "EPS -18.8%/yr (worst year FY04-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.11,
+    "pe": 17.8,
+    "price": 20,
+    "desc": "EPS +-6.7%/yr (Q4 revenue + margin + buyback); P/E at its 8.2-yr median"
+   },
+   "BULL": {
+    "eps": 1.56,
+    "pe": 29.9,
+    "price": 47,
+    "desc": "EPS +10.4%/yr (FY04-FY11 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.0,
+    "pe": 32.7,
+    "price": 65,
+    "desc": "EPS +24.9%/yr (best 2-yr run FY04-FY11); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 10.2,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 10.2,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.34,
+   "epp_gap_pct": 10.2,
+   "adj_gap": -1.39,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 12.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.3,
+   "epp_gap_pct": 10.2,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.38,
+   "epp_gap_pct": 10.2,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 10.2,
+   "adj_gap": -0.61,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.35,
+   "epp_gap_pct": -8.2,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 10.2,
+   "adj_gap": -0.79,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "DUK (retrospective, 2012-03-09) ◉ BUY — Ratio B 0.35x (43.3% downside to Bear $12 / +122.2% upside to Bull $47) | Adj composite 1.25 vs market 2.16: gap -0.91 [OVERVALUED] | +10% above the EPP floor $19 (15x FY12E $1.28) | Conservative 2-yr case: +12.6% total (+6.3%/yr) | At 16.5x FY12E the 15% hurdle price $28 sits between the BASE and BULL cases; U.S. Franchised Electric and Gas segment EBIT -8.8% in Q4 2011, forward revenues -2.2% (no Q1 2012 revenue guide, Q4 2011 revenue as reported); no disruption theme is live for an electric utility on this date.",
+ "sources": [
+  {
+   "id": "DK31",
+   "published": "2012-02-29",
+   "filed": "2012-02-28 16:47 ET (after the close)",
+   "title": "Duke Energy Corporation FY2011 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000119312512085533/d265218d10k",
+   "supports": "five-year selected data 2007-2011, the statements of operations and cash flows, the segment note, Item 7's U.S. Franchised Electric and Gas table, Items 1, 1A and 5"
+  },
+  {
+   "id": "DK30",
+   "published": "2012-02-16",
+   "filed": "2012-02-16 07:46 ET (before the open)",
+   "title": "Duke Energy Q4 2011 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000119312512064346/d300928dex991",
+   "supports": "Q4 2011 quarterly highlights (EPS, shares, dividends, U.S. Franchised Electric and Gas, GWh sales), the condensed consolidated statement of operations and the reconciliation of reported to adjusted earnings, the full year"
+  },
+  {
+   "id": "DK29",
+   "published": "2011-11-03",
+   "filed": "2011-11-03 07:58 ET (before the open)",
+   "title": "Duke Energy Q3 2011 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000119312511294015/d249820dex991",
+   "supports": "Q3 2011 quarterly highlights (EPS, shares, dividends, U.S. Franchised Electric and Gas, GWh sales), the condensed consolidated statement of operations and the reconciliation of reported to adjusted earnings"
+  },
+  {
+   "id": "DK4",
+   "published": "2007-03-02",
+   "filed": "2007-03-01 17:26 ET (after the close)",
+   "title": "Duke Energy Corporation FY2006 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000119312507044568/d10k",
+   "supports": "the April 2006 merger structure (Duke Energy Holding Corp. as the parent, one share for each Old Duke Energy share), the listing"
+  },
+  {
+   "id": "DK16",
+   "published": "2006-12-11",
+   "filed": "2006-12-11 15:13 ET (during the session)",
+   "title": "Duke Energy 8-K of 2006-12-11 (Item 8.01): the Spectra Energy distribution approved",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000110465906080687/a06-25402_18k",
+   "supports": "the distribution of one-half share of Spectra Energy common stock for each Duke Energy share, record date 2006-12-18"
+  },
+  {
+   "id": "W0",
+   "published": "2012-03-09",
+   "title": "Yahoo Finance daily prices, DUK and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DUK/history",
+   "supports": "close $21.15 as traded on AS_OF, 52-week range, realized vol, beta, the 8.2-yr P/E distribution (days before 2007-01-03 as traded, with Spectra Energy)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-16"
+}

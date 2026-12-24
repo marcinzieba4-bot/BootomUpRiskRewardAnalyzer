@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  SAN  ·  Sanofi  ·  €87.85  ·  RETROSPECTIVE as of 2021-09-03
+  Signal: ◉ BUY   Ratio B: 0.19x   Adj gap: +1.94  [UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2021-09-03; latest print Q2 2021 (Jul 29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, EUR bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceuticals           €    28.9  €  28.9  €  29.4      +0.0      +0.5
+    +3.1% revenues in FY20
+  Consumer Healthcare       €     4.9  €   4.9  €   5.0      +0.0      +0.1
+    -1.9% revenues in FY20
+  Vaccines                  €     6.7  €   6.7  €   6.8      +0.0      +0.1
+    +8.8% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    40.5  €  40.5  €  41.2      +0.0      +0.7
+  FY2021E = FY20 €36.04B × (1 + 12.4%: Q2 2021 sales growth ex-exchange, applied to the year); split pro rata to FY20 net sales by segment, growth at constant exchange rates (FY2020 20-F)
+  Q2 2021 (Jul 29): revenues €8.74B +6.5%; U.S. +20.4%; Europe +14.4%; gross margin 70.77% (+58.5bp);
+  pre-tax margin 16.91% (-8021.0bp); EPS €0.97 vs €6.07
+  Net sales by region: U.S. €3,195M +20.4%, Europe €2,244M +14.4%, rest of the world €3,305M +4.2%, at constant exchange rates, as stated; the releases of this year split sales into three regions, without an Emerging Markets line; excluding exchange rates +12.4% (net sales +12.4% at constant exchange rates, as stated (+6.5% reported; the year-ago IFRS EPS and pre-tax margin include the €7,382M gain on the Regeneron shares))
+  FY21 outlook (Q4 2020 release, Q1 2021 release, Q2 2021 release): growth in business EPS about +12% (constant exchange rates) (Q2 2021 release: 'now expects 2021 business EPS(1) to grow around 12% at CER(2)'), shown only: that figure excludes amortization and impairment of intangible assets and restructuring costs, and the amortization recurs; no IFRS EPS or sales guide
+
+  FY2021E EPS check:  €40.5B × 38.3% pre-tax × (1−13.1%) ÷ 1.251B  =  €10.77  (FY2021E: the outlook is a growth rate of the company's business EPS only, FY20's IFRS €9.77 stands)
+  FY2023E BEAR check: €40.5B × 38.3% ÷ 1.237B  =  €10.89  (scenario €4.41)
+  FY2023E BULL check: €41.2B × 38.7% ÷ 1.237B  =  €11.20  (scenario €12.47)
+  Every 1pp of pre-tax margin ≈ €0.28 EPS ≈ €6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                   -8.0%    ≥4.0%   ≥16.0%   ≥33.0%    +20.4%  ▲ BULL  ███░
+  European sales growth               -6.0%    ≥1.0%    ≥8.0%   ≥12.0%    +14.4%  ★ XBULL  ████
+  Net sales growth                    -4.0%    ≥4.0%   ≥12.0%   ≥87.0%     +6.5%  ◦ BASE  ██░░
+  Gross margin change               -1520.0bp  ≥-720.0bp  ≥80.0bp  ≥490.0bp   +58.5bp  ◦ BASE  ██░░
+  Pre-tax margin change             -1230.0bp  ≥-590.0bp  ≥60.0bp  ≥710.0bp  -8021.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.45 / 4.00
+  Market composite:   1.06 / 4.00  (back-solved from €88 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.00  →  Gap +1.94  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 sales -0.2% (U.S. +8.2%, Europe +1.5%), Pharmaceuticals 71% of sales; Q2 gross margin 70.77% (+58.5bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.0x FY21E vs a 22.3x 10-yr median (11th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no FY21 sales guide, Q2 2021 sales growth ex-exchange +12.4% vs a 2.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY20 year-end cash and cash equivalents €13.91B, FY20 free cash flow €5.33B, dividend €3.20 a year, €822M of treasury shares acquired in 2020  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                   +20.4%     -8.0%  -28.4%  Generic entry as U.S. patents expire
+  European sales growth               +14.4%     -6.0%  -20.4%  Health-care cost controls and generics
+  Net sales growth                     +6.5%     -4.0%  -10.5%  Exclusivity losses outrun new products
+  Gross margin change                +58.5bp  -1520.0bp  -1578.5bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             -8021.0bp  -1230.0bp  +6791.0bp  Impairments, restructuring and fallin…
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€116  (model)  /  €39 (defined)
+  Bear probability (proxy model):  10.2%
+
+  KEY TRIGGER: U.S. sales growth went from +6.4% (Q1 2021) to +20.4% (Q2 2021);
+  the bear case needs U.S. exclusivity losses that European growth (+14.4% now)
+  and the cost base no longer absorb. Lost patent protection and generic entry on its major products drive the decline, by the
+  company's own risk factors; the bear needs newer products and vaccines to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €9.77  (FY2021E: the outlook is a growth rate of the company's business EPS only, FY20's IFRS €9.77 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2011 10.9x, 2012 14.5x, 2013 24.0x, 2014 21.0x, 2015 22.5x, 2016 18.5x, 2017 24.1x, 2018 18.4x, 2019 31.3x, 2020 7.4x, 2021 7.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €176/share
+  Current €88 vs Updated EPP €176:  -50%  ✓ BELOW panic floor — deep-value zone
+  Bear €39 vs Updated EPP €176:  -78%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                            4.0      -16.4   BASE floor (vs +20 now)
+  European sales growth                        1.0      -13.4   BASE floor (vs +14 now)
+  Net sales growth                             4.0       -2.5   BASE floor (vs +6 now)
+  Gross margin change                       -720.0     -778.5   BASE floor (vs +58 now)
+  Pre-tax margin change                     -590.0    +7431.0   BASE floor (vs -8021 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €9.77 × (1+11.0%)² = €12.03
+  At 22x P/E (conservative):  €265/share
+  + Cumul. dividends (2yr):  +€6.59/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €265  (▲177 from €88)
+  Conservative total return:  +209% over 2yr  = +104%/yr
+
+  At 9.0x the multiple is already near its 22x median, so the conservative
+  case is a growth question: breakeven at 22x needs FY2023E EPS of €3.69,
+  i.e. -38.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €74.92  –  €91.14  (at 80th pct of range)
+  Annual dividend:      €3.20/share  (yield 3.6%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.31
+  1-sigma range (1yr):  €71  –  €105  (€88 ± 20%)
+  2-sigma range (1yr):  €53  –  €122
+  ────────────────────────────────────────────────────────────
+  Bear €39 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  A pharmaceutical group with a 0.3 beta: the stock is +17% off its March
+  low while U.S. sales growth went from +6.4% (Q1 2021) to +20.4% (Q2 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.41   8.9x  €     39    10.2%     72.2%   -62.1pp  EPS -32.8%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE       12.47  22.3x  €    278    35.5%     20.7%   +14.8pp  EPS +13.0%/yr (Q2 sales ex-FX + margin + buyback); P/E at its 10-yr median
+  BULL       12.47  27.5x  €    343    45.6%      5.9%   +39.7pp  EPS +13.0%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      27.75  31.3x  €    869     8.6%      1.1%    +7.5pp  EPS +68.5%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €334  /  Market EV: €116  /  Current: €88
+  Conservative EV (2yr, ④): €265 + €6.59 divs = €271 total value
+  Downside (→ Bear €39): 55.6%   Upside (→ Bull €343): 290.4%   Ratio B 0.19x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €88 the market needs €116 in two years —
+  at or below the BASE case. That is a market composite of 1.06 against a model
+  read of 3.00: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.19x     -50%    +1.94  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.06x     -50%    +1.78  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.26x     -50%    +1.60  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.18x     -50%    +1.78  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.20x     -50%    +1.73  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.19x     -50%    +2.24  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.19x     -57%    +1.94  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.19x     -50%    +2.00  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2021 print (end of October) — the next read on U.S. sales (+20.4% now) and the guide
+  (2) Gross margin — +58.5bp in Q2 2021: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) The FY21 outlook for business EPS: about +12% (constant exchange rates) (Q2 2021 release)
+  (4) Pre-tax margin — 16.91% in Q2 2021 (-8021.0bp): where impairments and restructuring costs land
+  (5) Capital return at 9x — dividend €3.20 a year; €822M of treasury shares acquired in 2020: management's own read of the multiple
+  ◉ BUY  |  EPP floor €176  |  ADD below ~€236  |  TRIM above €343
+════════════════════════════════════════════════════════════════════════
+

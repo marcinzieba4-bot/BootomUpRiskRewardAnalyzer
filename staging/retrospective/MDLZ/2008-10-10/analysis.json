@@ -1,0 +1,240 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MDLZ",
+ "company": "Kraft Foods Inc.",
+ "as_of": "2008-10-10",
+ "price_date": "2008-10-10",
+ "price": 27.25,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged food signals with the company's rule-T thresholds; calendar fiscal years",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We manufacture and market packaged food products, including snacks, beverages, cheese, convenient meals and various packaged grocery products, worldwide in more than 150 countries.' 'We operate in a highly competitive industry, which may affect our profitability.' (the FY2007 10-K, which does not call the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not this company's business (packaged food), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We manufacture and market packaged food products, including snacks, beverages, cheese, convenient meals and various packaged grocery products, worldwide in more than 150 countries.' 'We operate in a highly competitive industry, which may affect our profitability.' (the FY2007 10-K, which does not call the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not this company's business (packaged food), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 1.29x; -1% to EPP floor; model-vs-market gap +0.54; conservative 2yr +22%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.29,
+  "ratio_b_fmt": "1.29x",
+  "epp": 27.54,
+  "epp_gap_pct": -1.1,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.65,
+  "sca": 0.234,
+  "adj_composite": 3.084,
+  "market_composite": 2.54,
+  "adj_gap": 0.54,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 22.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.02,
+    "pe": 16.0,
+    "price": 16,
+    "desc": "EPS -20.5%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.7,
+    "pe": 19.5,
+    "price": 33,
+    "desc": "EPS +2.5%/yr (FY08 organic guide + margin + buyback); P/E at its 7.3-yr median"
+   },
+   "BULL": {
+    "eps": 1.76,
+    "pe": 20.7,
+    "price": 36,
+    "desc": "EPS +4.2%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.82,
+    "pe": 22.2,
+    "price": 63,
+    "desc": "EPS +31.9%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.29,
+   "epp_gap_pct": -1.1,
+   "adj_gap": 0.54,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.79,
+   "epp_gap_pct": -1.1,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 22.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.81,
+   "epp_gap_pct": -1.1,
+   "adj_gap": 0.25,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 22.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.95,
+   "epp_gap_pct": -1.1,
+   "adj_gap": 0.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 22.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.45,
+   "epp_gap_pct": -1.1,
+   "adj_gap": 0.41,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.29,
+   "epp_gap_pct": -1.1,
+   "adj_gap": 0.84,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.29,
+   "epp_gap_pct": -15.9,
+   "adj_gap": 0.54,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.29,
+   "epp_gap_pct": -1.1,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "KFT (retrospective, 2008-10-10) ◐ WATCHLIST — Ratio B 1.29x (41.3% downside to Bear $16 / +32.1% upside to Bull $36) | Adj composite 3.08 vs market 2.54: gap +0.54 [UNDERVALUED] | -1% above the EPP floor $28 (17x FY08E $1.62) | Conservative 2-yr case: +22.2% total (+11.1%/yr) | At 16.8x FY08E the 15% hurdle price $36 sits above the BULL case; organic net revenues +6.9% and volume/mix -0.3pp in Q2 FY08, forward revenues +3-4% (FY08 organic net revenue guide); no disruption theme in the registry is live for a packaged food company on this date.",
+ "sources": [
+  {
+   "id": "KFT7",
+   "published": "2008-02-26",
+   "filed": "accepted 2008-02-25 17:23 ET, after the close: counts from 2008-02-26",
+   "title": "Kraft Foods Inc. FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312508037590/0001193125-08-037590.txt",
+   "supports": "the five-year selected financial data; history vintage"
+  },
+  {
+   "id": "KFT19",
+   "published": "2008-09-19",
+   "filed": "accepted 2008-09-19 12:44 ET, during the session",
+   "title": "Kraft Foods Inc. 8-K: net revenues and operating income restated for the Post cereals split-off (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312508198503/0001193125-08-198503.txt",
+   "supports": "FY2006 and FY2007 net revenues without the Post cereals business"
+  },
+  {
+   "id": "KFT11",
+   "published": "2008-01-30",
+   "filed": "accepted 2008-01-30 07:44 ET, before the open",
+   "title": "Kraft Foods Inc. Q4 FY07 results (October - December 2007; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312508014951/0001193125-08-014951.txt",
+   "supports": "Q4 FY07: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares, the fiscal year; the outlook"
+  },
+  {
+   "id": "KFT12",
+   "published": "2008-04-30",
+   "filed": "accepted 2008-04-30 07:19 ET, before the open",
+   "title": "Kraft Foods Inc. Q1 FY08 results (January - March 2008; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312508096319/0001193125-08-096319.txt",
+   "supports": "Q1 FY08: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares; the outlook"
+  },
+  {
+   "id": "KFT13",
+   "published": "2008-07-28",
+   "filed": "accepted 2008-07-28 07:39 ET, before the open",
+   "title": "Kraft Foods Inc. Q2 FY08 results (April - June 2008; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312508158496/0001193125-08-158496.txt",
+   "supports": "Q2 FY08: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares; the outlook"
+  },
+  {
+   "id": "KFT23",
+   "published": "2007-02-20",
+   "filed": "accepted 2007-02-20 14:15 ET, during the session",
+   "title": "Kraft Foods Inc. 8-K: long-term strategy and guidance, an analyst conference (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000110465907012241/0001104659-07-012241.txt",
+   "supports": "organic net revenue and EPS guidance"
+  },
+  {
+   "id": "KFT25",
+   "published": "2008-09-03",
+   "filed": "accepted 2008-09-03 09:42 ET, during the session",
+   "title": "Kraft Foods Inc. 8-K: 2008 guidance updated and 2009 guidance given, an investor conference (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312508188928/0001193125-08-188928.txt",
+   "supports": "organic net revenue and EPS guidance"
+  },
+  {
+   "id": "KFT26",
+   "published": "2007-11-02",
+   "filed": "accepted 2007-11-02 14:45 ET, during the session",
+   "title": "Kraft Foods Inc. Q3 FY07 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312507233672/0001193125-07-233672.txt",
+   "supports": "the quarterly dividend rate, $0.27"
+  },
+  {
+   "id": "KFT6",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-03-01 15:39 ET, during the session",
+   "title": "Kraft Foods Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000104746907001530/0001047469-07-001530.txt",
+   "supports": "the five-year selected financial data; history vintage"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-10-10",
+   "title": "Yahoo Finance daily prices, Kraft Foods Inc. common stock (NYSE: KFT) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MDLZ/history",
+   "supports": "close $27.25 as traded on AS_OF, 52-week range, realized vol, beta, the 7.3-yr P/E distribution from 2001-06-13"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2009 after 2008 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

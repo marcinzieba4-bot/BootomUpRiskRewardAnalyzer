@@ -1,0 +1,156 @@
+
+════════════════════════════════════════════════════════════════════════
+  ADS  ·  adidas AG  ·  €282.50  ·  RETROSPECTIVE as of 2020-10-09
+  Signal: ✕ AVOID   Ratio B: 4.31x   Adj gap: -1.87  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2020-10-09; latest print Q2 2020 (Aug 6, half-year release)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E net sales, EUR bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Brand                        FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  adidas                          16.2      16.2      18.8      +0.0      +2.6
+    +8.3% sales in FY19
+  Reebok                           1.3       1.3       1.5      +0.0      +0.2
+    +3.6% sales in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                           17.5      17.5      20.3      +0.0      +2.8
+  FY2020E = FY19 €23.64B × (1 − 26.0%: currency-neutral sales growth in the first half of 2020, applied to the year); split pro rata to FY19 sales by brand, growth in euros
+  Q2 2020 (Aug 6, half-year release): first half of 2020 sales €8.33B, -26.9% in euros, -26.0% currency-neutral;
+  gross margin 50.1% (-344bp), operating margin -3.2% (-1654bp); diluted EPS €-1.33 vs €5.50 (-124.2%)
+  Order backlogs: no figure in the release; inventories +45.7%
+  FY20 outlook (half-year 2020 release): none: 'still not able to provide a full-year outlook including the coronavirus impact'; third quarter: sales down at a mid- to high-single-digit rate, operating profit €600M to €700M (no field filled)
+  Share buyback stopped for the rest of 2020 (31 March 2020)
+  Reebok brand: sales €1,748M, +3.6% in euros, up 2% currency-neutral in 2019
+  New lease standard in 2019: €54M less net income; without it net income from continuing operations is €1,972M (EPS used as published, €9.70)
+  Coronavirus: charges of around €500M in the first half of 2020 (order cancellations, allowances, stores and the Reebok trademark); no figure without them is given
+  Syndicated loan of €3.0B with the state bank KfW approved (14 April 2020); dividends and buybacks stop while it runs; no outlook for 2020 that includes the coronavirus
+
+  FY2020E EPS check:  €17.5B × 8.1% net margin ÷ 0.195B diluted shares  =  €7.26  (FY2020E: no EPS target in euros, FY19's €9.70 diluted stands)
+  FY2022E BEAR check: €17.5B × 8.1% ÷ 0.193B  =  €7.35  (scenario €5.84)
+  FY2022E BULL check: €20.3B × 8.5% ÷ 0.193B  =  €8.95  (scenario €12.88)
+  Every 1pp of operating margin ≈ €0.67 EPS ≈ €14/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  adidas brand order backlogs         -3.0%    ≥1.0%    ≥5.0%    ≥9.0%       n/r  ◦ BASE  ██░░
+  Gross margin change               -740.0bp  ≥-360.0bp  ≥20.0bp  ≥230.0bp  -343.9bp  ◦ BASE  ██░░
+  Sales growth, currency-neutral      +1.0%    ≥5.0%   ≥10.0%   ≥14.0%    -26.0%  ⚠ BEAR  █░░░
+  Inventories less sales growth     +35.0pp  ≤15.0pp  ≤-5.0pp  ≤-29.0pp   +72.5pp  ⚠ BEAR  █░░░
+  Operating margin change           -410.0bp  ≥-190.0bp  ≥30.0bp  ≥110.0bp  -1654.2bp  ⚠ BEAR  █░░░
+  E-commerce: net effect on wholesale and store sales   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.55 / 4.00
+  Market composite:   3.22 / 4.00  (back-solved from €282 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.35  →  Gap -1.87  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 sales +7.9% in euros, operating profit +12.3%, diluted EPS +14.8%; adidas 92% of brand sales; first half of 2020 gross margin 50.1% (-344bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 29.1x FY20E vs a 21.5x 10-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY20 sales outlook in numbers, currency-neutral sales growth in the first half of 2020 -26% vs a 9.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY19 year-end net cash €0.87B, FY19 operating cash flow €2.82B, €2.11B after investment, dividend payments suspended  (+0.30 × 15%  =  +0.045)
+    +  Digital commerce: the company sells online itself: its own e-commerce channel is 'our single biggest store'  (+0.20 × 10%  =  +0.020)
+    -  Shift to digital commerce (Annual Report 2019): the retail industry 'is experiencing increasing substitution of physical retail stores by digital commerce platforms'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  adidas brand order backlogs            n/r     -3.0%     n/r  Retailers cancel and order later
+  Gross margin change               -343.9bp  -740.0bp  -396.1bp  Discounts to clear stock
+  Sales growth, currency-neutral      -26.0%     +1.0%  +27.0%  Demand weakens in large markets
+  Inventories less sales growth      +72.5pp   +35.0pp  -37.5pp  Stock builds as orders fall
+  Operating margin change           -1654.2bp  -410.0bp  +1244.2bp  Marketing costs on slower sales
+  E-commerce: net effect on wholesale and store sales    +2.0/4    +1.0/4  -1.0/4  Shoppers leave physical retail faster…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€118  (model)  /  €95 (defined)
+  Bear probability (proxy model):  48.9%
+
+  KEY TRIGGER: currency-neutral sales growth went from -19.0% (first quarter of 2020) to -26.0% (first half of 2020);
+  the bear case needs sales to weaken faster than stock and costs can follow (gross
+  margin 50.1%, -344bp in the first half of 2020). Cancelled orders and discounts to clear stock would drive a decline; the
+  bear needs growth in the emerging markets and own shops to stop covering it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €9.70  (FY2020E: no EPS target in euros, FY19's €9.70 diluted stands)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2010 17.0x, 2011 14.7x, 2012 13.6x, 2013 16.9x, 2014 17.7x, 2015 15.4x, 2016 15.8x, 2017 20.5x, 2018 19.7x, 2019 19.0x, 2020 17.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €165/share
+  Current €282 vs Updated EPP €165:  +71%  ⚠ far above floor — large drawdown room
+  Bear €95 vs Updated EPP €165:  -42%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  adidas brand order backlogs                  1.0        n/r   BASE floor (not reported now)
+  Gross margin change                       -360.0      -16.1   BASE floor (vs -344 now)
+  Sales growth, currency-neutral               5.0      +31.0   BASE floor (vs -26 now)
+  Inventories less sales growth               15.0      -57.5   BASE floor (vs +72 now)
+  Operating margin change                   -190.0    +1464.2   BASE floor (vs -1654 now)
+  E-commerce: net effect on wholesale and store sales             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €9.70 × (1+0.0%)² = €9.70
+  At 21x P/E (conservative):  €204/share
+  + Cumul. dividends (2yr):  +€0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €204  (▼79 from €282)
+  Conservative total return:  -28% over 2yr  = -14%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (29.1x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2022E EPS of €13.45,
+  i.e. 17.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €162.20  –  €317.45  (at 77th pct of range)
+  Annual dividend:      €0.00/share  (yield 0.0%)
+  Realized vol (1yr):   40% annualized
+  Beta vs broad market: 0.53
+  1-sigma range (1yr):  €168  –  €397  (€282 ± 40%)
+  2-sigma range (1yr):  €54  –  €511
+  ────────────────────────────────────────────────────────────
+  Bear €95 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  A sporting goods group with a 0.5 beta: the stock is +69% off its March
+  low while currency-neutral sales growth went from -19.0% (first quarter of 2020) to -26.0% (first half of 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E       EUR   Proxy%   Market%     Gap  Description
+  BEAR        5.84  16.2x        95    48.9%      3.6%   +45.3pp  EPS -22.4%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        5.40  21.5x       116    38.1%     12.6%   +25.5pp  EPS -25.4%/yr (first half of 2020, currency-neutral + margin + buyback); P/E at its 10-yr median
+  BULL       12.88  25.3x       326    10.9%     44.0%   -33.1pp  EPS +15.2%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      19.18  27.9x       535     2.1%     39.8%   -37.7pp  EPS +40.6%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €137  /  Market EV: €374  /  Current: €282
+  Conservative EV (2yr, ④): €204 + €0.00 divs = €204 total value
+  Downside (→ Bear €95): 66.4%   Upside (→ Bull €326): 15.4%   Ratio B 4.31x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €282 the market needs €374 in two years —
+  above the BULL case. That is a market composite of 3.22 against a model
+  read of 1.35: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       4.31x     +71%    -1.87  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.31x     +71%    -1.64  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +71%    -2.07  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.47x     +71%    -1.81  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          5.69x     +71%    -1.92  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             4.31x     +71%    -1.57  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 4.31x     +46%    -1.87  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    4.31x     +71%    -1.70  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2020 print (nine-month results, November) — the next read on sales (-26.0% currency-neutral now) and the outlook
+  (2) Gross margin — -344bp in the first half of 2020: own shops and product mix against input costs and clearance
+  (3) The FY20 outlook: none: 'still not able to provide a full-year outlook including the coronavirus impact'; third quarter: sales down at a mid- to high-single-digit rate, operating profit €600M to €700M (half-year 2020 release)
+  (4) Inventories — +45.7% at the end of the first half of 2020, against sales -26.9% in euros; the release gives no order backlog figure
+  (5) Capital return at 29x — dividend payments suspended: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €165  |  ADD below ~€99  |  TRIM above €326
+════════════════════════════════════════════════════════════════════════
+

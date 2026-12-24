@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ORLY  ·  O'Reilly Automotive, Inc.  ·  $1,406.36  ·  RETROSPECTIVE as of 2025-05-02
+  Signal: ✕ AVOID   Ratio B: 7.26x   Adj gap: -1.91  [OVERVALUED]
+  Point-in-time: 9 sources, latest published 2025-05-02; latest print Q1 FY25 (April 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E sales, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Sales line                         FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Do-it-yourself customers        $     9.1  $   9.1  $  10.8      +0.0      +1.7
+    approximately 52% of the year's sales
+  Professional service providers  $     8.4  $   8.4  $   9.9      +0.0      +1.5
+    approximately 48% of the year's sales
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                           $    17.5  $  17.5  $  20.7      +0.0      +3.2
+  FY2025E = FY24 $16.71B × (1 + 5.0%: FY25 sales guide, midpoint); split pro rata to FY24 sales by type of customer (FY2024 10-K)
+  Q1 FY25 (April 24): sales $4.14B +4.0%; comparable store sales +3.6%; gross margin 51.28% (+12.4bp);
+  operating margin 17.92% (-100.1bp); EPS $9.35 vs $9.20; inventory +7.6% (+3.6pp vs sales)
+  Comparable store sales +3.6% (without the leap day of 2024, which last year's total sales include); inventory $5.17B +7.6% year on year; a 15-for-1 stock split, approved by the board on March 12, 2025, that still needs the shareholders' approval of more authorized shares
+  FY25 guide: EPS $42.90-43.40 (comparable store sales +2% to +4% for the year; no figure for the next quarter; Q1 FY25 release); sales $17.4-17.7B, +4.1% to +5.9% on FY24's $16.71B (Q1 FY25 release); operating margin 19.2-19.7% and gross margin 51.2-51.7% (Q1 FY25 release)
+
+  FY2025E EPS check:  ($17.5B × 19.45% − (+206.1M interest and other, net)) × (1−21.6%) ÷ 0.058B  =  $43.51  (FY2025E EPS, guide midpoint $43.15)
+  FY2027E BEAR check: ($17.5B × 19.45% − interest and other) ÷ 0.051B  =  $49.53  (scenario $43.15)
+  FY2027E BULL check: ($20.7B × 19.85% − interest and other) ÷ 0.051B  =  $60.46  (scenario $60.08)
+  Every 1pp of operating margin ≈ $2.38 EPS ≈ $51/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable store sales              +0.0%    ≥3.0%    ≥7.0%   ≥10.0%     +3.6%  ◦ BASE  ██░░
+  Gross margin change               -170.0bp  ≥-70.0bp  ≥30.0bp  ≥130.0bp   +12.4bp  ◦ BASE  ██░░
+  Sales growth                        +4.0%   ≥12.0%   ≥20.0%   ≥95.0%     +4.0%  ⚠ BEAR  █░░░
+  Inventory growth less sales growth  +51.0pp  ≤25.0pp  ≤-1.0pp  ≤-8.0pp    +3.6pp  ◦ BASE  ██░░
+  Operating margin change           -520.0bp  ≥-250.0bp  ≥20.0bp  ≥130.0bp    -1.0bp  ◦ BASE  ██░░
+  E-commerce: net effect on store sales   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   3.60 / 4.00  (back-solved from $1,406 + 15% hurdle)
+  SCA adjustment:    -0.06  ·  EPP-distance adj -0.10  →  Adj composite 1.69  →  Gap -1.91  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 sales +5.7% on comparable store sales +2.9%, 6,265 stores in the U.S. and Puerto Rico, 87 in Mexico and 26 in Canada; Q1 gross margin 51.28% (+12.4bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 32.6x FY25E vs a 21.5x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY25 sales guide +4.1-5.9% vs a 7.9% 9-yr median  (-0.29 × 20%  =  -0.058)
+    +  Cash $191M and debt $5,652M at 2025-03-31, FY24 free cash flow $2,026M, no dividend; 1.9 million shares repurchased in 2024 at an average of $1,072.47  (+0.30 × 15%  =  +0.045)
+    +  Omnichannel: its own websites, www.OReillyAuto.com and www.OReillyPro.com — O'Reilly sells online itself  (+0.20 × 10%  =  +0.020)
+    -  Online competition (FY2024 10-K): 'Some online competitors may have a lower cost structure than we do'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable store sales               +3.6%     +0.0%   -3.6%  Drivers defer maintenance and repairs
+  Gross margin change                +12.4bp  -170.0bp  -182.4bp  Price competition and parts costs
+  Sales growth                         +4.0%     +4.0%   +0.0%  Comps stall and new stores add less
+  Inventory growth less sales growth    +3.6pp   +51.0pp  +47.4pp  Inventory outruns sales
+  Operating margin change             -1.0bp  -520.0bp  -519.0bp  Store costs outgrow sales
+  E-commerce: net effect on store sales    +2.0/4    +1.0/4  -1.0/4  Online rivals take share faster than …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$864  (model)  /  $712 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: comparable store sales went from +4.4% (Q4 FY24) to +3.6% (Q1 FY25);
+  the bear case needs a demand recession that gross margin (+12.4bp now)
+  and expense control no longer cover. The bear needs repair
+  work deferred and price competition to rise while comparable store sales fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $43.15  (FY2025E EPS, guide midpoint)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2015 23.7x, 2016 21.6x, 2017 13.6x, 2018 13.8x, 2019 18.8x, 2020 11.1x, 2021 13.7x, 2022 17.1x, 2023 20.0x, 2024 22.8x, 2025 27.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $777/share
+  Current $1,406 vs Updated EPP $777:  +81%  ⚠ far above floor — large drawdown room
+  Bear $712 vs Updated EPP $777:  -8%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable store sales                       3.0       -0.6   BASE floor (vs +4 now)
+  Gross margin change                        -70.0      -82.4   BASE floor (vs +12 now)
+  Sales growth                                12.0       +8.0   BASE floor (vs +4 now)
+  Inventory growth less sales growth            25.0      +21.4   BASE floor (vs +4 now)
+  Operating margin change                   -250.0     -249.0   BASE floor (vs -1 now)
+  E-commerce: net effect on store sales             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $43.15 × (1+9.2%)² = $51.48
+  At 21x P/E (conservative):  $1,081/share
+  + Cumul. dividends (2yr):  none (no dividend)
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $1,081  (▼325 from $1,406)
+  Conservative total return:  -23% over 2yr  = -12%/yr
+
+  9.2% EPS growth is what is left once the premium multiple (32.6x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2027E EPS of $66.97,
+  i.e. 24.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $947.49  –  $1,458.37  (at 90th pct of range)
+  Annual dividend:      none
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.29
+  1-sigma range (1yr):  $1,119  –  $1,693  ($1,406 ± 20%)
+  2-sigma range (1yr):  $833  –  $1,980
+  ────────────────────────────────────────────────────────────
+  Bear $712 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  An auto parts retailer with a 0.3 beta: the stock is +47% off its June
+  low while comparable store sales went from +4.4% (Q4 FY24) to +3.6% (Q1 FY25).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       43.15  16.5x  $    712    26.1%      1.8%   +24.3pp  Flat EPS (worst year FY15-FY24, capped at 0%); P/E to its 10th pct
+  BASE       53.38  21.5x  $  1,148    55.2%      6.3%   +48.9pp  EPS +11.2%/yr (FY25 sales guide, guided margin step and the share count); P/E at its 10-yr median
+  BULL       60.08  25.0x  $  1,502    15.8%     21.8%    -6.0pp  EPS +18.0%/yr (FY15-FY24 CAGR); P/E holds its 75th pct
+  XBULL      75.05  27.5x  $  2,064     3.0%     70.1%   -67.1pp  EPS +31.9%/yr (best 2-yr run FY15-FY24); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,118  /  Market EV: $1,860  /  Current: $1,406
+  Conservative EV (2yr, ④): $1,081, no dividends
+  Downside (→ Bear $712): 49.4%   Upside (→ Bull $1502): 6.8%   Ratio B 7.26x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $1,406 the market needs $1,860 in two years —
+  above the BULL case. That is a market composite of 3.60 against a model
+  read of 1.69: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       7.26x     +81%    -1.91  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.37x     +81%    -1.45  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +81%    -2.08  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.79x     +81%    -1.80  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         14.13x     +81%    -2.04  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             7.26x     +81%    -1.61  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 7.26x     +55%    -1.91  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    7.26x     +81%    -1.62  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY25 print (late July) — the next read on comparable store sales (+3.6% now) and the guide
+  (2) Gross margin — +12.4bp in Q1 FY25: product cost and price competition, what must hold if comparable store sales do not
+  (3) FY25 EPS guide $42.90-43.40 (Q1 FY25 release)
+  (4) Operating margin — 17.92% in Q1 FY25 (-100.1bp): where expense deleverage shows first
+  (5) Capital return at 33x — no dividend; 0.4 million shares repurchased in the quarter for $559 million ($1,297.15 on average), $1.81 billion left under the authorizations on April 23, 2025
+  ✕ AVOID  |  EPP floor $777  |  ADD below ~$976  |  TRIM above $1,502
+════════════════════════════════════════════════════════════════════════
+

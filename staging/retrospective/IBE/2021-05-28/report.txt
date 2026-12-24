@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  IBE  ·  Iberdrola, S.A.  ·  €11.31  ·  RETROSPECTIVE as of 2021-05-28
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.31  [OVERVALUED]
+  Point-in-time: 37 sources, latest published 2021-05-28; latest print Q1 2021 (2021-05-12)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, EUR bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Iberdrola Group           €  35.465  €35.465  €35.831    +0.000    +0.366
+    -9.0% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €  35.465  €35.465  €35.831    +0.000    +0.366
+  FY2021E = FY20 €33.145B × (1 + 7.0%: no FY21 revenue guide in numbers, Q1 2021 revenue growth (derived quarter), applied to the year (no FY21 revenue guide)); split pro rata to FY20 revenue (one line: the segment revenues are not transcribed), EUR bn
+  Q1 2021 (2021-05-12): revenues €10.088B +7.0%; gross margin +1.3%;
+  EBIT margin 16.98% (-67.1bp), pre-tax margin 14.31% (-658.1bp); net profit €1,025.2M vs €1,272.7M (-19.4%)
+  Activity: Q1 2021 Q1 2021 is the document's three months: revenues €10,088.4M vs €9,425.9M, gross margin €4,604.1M vs €4,544.8M, EBIT €1,712.7M vs €1,663.5M, profit before tax €1,443.4M vs €1,968.9M; Avangrid, Inc. (81.5% held by Iberdrola) has agreed to merge with PNM Resources, Inc. (NYSE), subject to its conditions and regulatory approvals: text, in no figure until it closes
+  FY21: no revenue or margin guide in numbers (BASE takes Q1 2021 revenue growth); EPS from the FY2020 results presentation's net profit range (€3,700M to €3,800M), its midpoint over the latest print's shares: 'Beneficio Neto esperado de 3.700-3.800 M EUR en 2021' (the 2021 net profit expected, a range in euros: its midpoint over the 6,350.061M year-end shares of the Q4 2020 report (IB114), the latest print that day); the Perspectivas 2020-2025's net profit estimate for the plan's third year, with the pending PNM Resources merger (multi-year): display only (the ACN and MA rule): 'Perspectivas 2020-2025: Beneficio Neto 2022e 4.000 – 4.200 M Eur (incluye la estimación de Iberdrola para PNM Resources)' (IB124)
+
+  FY2021E EPS check:  €35.465B × 15.2% pre-tax × (1−21.4%) ÷ 6.437B  =  €0.66  (FY2021E: net profit guide, the FY2020 results presentation's 'Beneficio Neto esperado de 3.700-3.800 M EUR en 2021': the midpoint €3,750.0M over 6,350.061M shares (IB114) = €0.591)
+  FY2023E BEAR check: €35.465B × 15.2% ÷ 6.509B  =  €0.65  (scenario €0.49)
+  FY2023E BULL check: €35.831B × 15.7% ÷ 6.509B  =  €0.68  (scenario €0.67)
+  Every 1pp of pre-tax margin ≈ €0.04 EPS ≈ €0.62/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                     -26.0%   ≥-6.0%   ≥14.0%   ≥35.0%     +7.0%  ◦ BASE  ██░░
+  Gross margin growth                 +7.0%   ≥11.0%   ≥14.0%   ≥17.0%     +1.3%  ⚠ BEAR  █░░░
+  EBIT margin change                -770.0bp  ≥-350.0bp  ≥60.0bp  ≥480.0bp   -67.1bp  ◦ BASE  ██░░
+  Pre-tax margin change             -720.0bp  ≥-310.0bp  ≥90.0bp  ≥500.0bp  -658.1bp  ⚠ BEAR  █░░░
+  Net profit growth                  +13.0%   ≥16.0%   ≥18.0%   ≥20.0%    -19.4%  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.50 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from €11.31 + 15% hurdle)
+  SCA adjustment:    +0.06  ·  EPP-distance adj -0.10  →  Adj composite 1.46  →  Gap -2.31  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenues -9.0%; Q1 gross margin +1.3%, EBIT margin 16.98% (-67bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 19.2x FY21E vs a 14.4x 10-yr median (93rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY21 revenue guide in numbers, Q1 2021 revenue growth (derived quarter) +7% vs a 3.9% 9-yr median  (+0.31 × 20%  =  +0.062)
+    +  dividend €0.420 a share for the last full year; from June 2010 part of the dividend is paid through free-allocation (scrip) share issues, the rights saleable to Iberdrola at a fixed price (IB51); the March 2011 share issue to Qatar Holding (6.16% of the enlarged capital) (IB52); the July 2011 merger of Iberdrola Renovables into Iberdrola, its minority shares exchanged for new Iberdrola shares (IB35); a proposed capital reduction of up to 2.4% through repurchased shares (2013) (IB45); a buyback programme of up to 0.662% of the share capital for its redemption, a capital reduction (2014) (IB56); a buyback programme of up to 0.199% of the share capital for its redemption, a capital reduction (2015) (IB63); a buyback programme of up to 0.131% of the share capital for its redemption, a capital reduction (2016) (IB73); a buyback programme of up to 0.48% of the share capital for its redemption, a capital reduction (2017) (IB83); a buyback programme of up to 1.543% of the share capital for its redemption, a capital reduction (2018) (IB93); a buyback programme of up to 2.07% of the share capital for its redemption, a capital reduction (2019) (IB101); a buyback programme of up to 1.733% of the share capital for its redemption, a capital reduction (2020) (IB109); a buyback programme of up to 0.234% of the share capital for its redemption, a capital reduction (2021) (IB120) (the new shares in BASE as dilution)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth                       +7.0%    -26.0%  -33.0%  Prices, volumes and fuel pass-through…
+  Gross margin growth                  +1.3%     +7.0%   +5.7%  Generation margins and regulated inco…
+  EBIT margin change                 -67.1bp  -770.0bp  -702.9bp  Costs and depreciation outrun revenues
+  Pre-tax margin change             -658.1bp  -720.0bp  -61.9bp  Financing costs and asset gains turn …
+  Net profit growth                   -19.4%    +13.0%  +32.4%  Net profit falls
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€6.34  (model)  /  €4.90 (defined)
+  Bear probability (proxy model):  53.1%
+
+  KEY TRIGGER: gross margin growth went from +3.0% (Q4 2020) to +1.3% (Q1 2021);
+  the bear case needs the EBIT margin (-67.1bp now) and revenues
+  (+7.0% now) to give way as well. Spain's networks and generation carry most of the gross margin;
+  the bear needs the regulated income and the generation margins to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €0.59  (FY2021E: net profit guide, the FY2020 results presentation's 'Beneficio Neto esperado de 3.700-3.800 M EUR en 2021': the midpoint €3,750.0M over 6,350.061M shares (IB114) = €0.591)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2011 9.6x, 2012 6.2x, 2013 9.1x, 2014 12.5x, 2015 14.9x, 2016 12.7x, 2017 12.6x, 2018 12.7x, 2019 13.2x, 2020 14.8x, 2021 17.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €7.09/share
+  Current €11.31 vs Updated EPP €7.09:  +60%  ⚠ far above floor — large drawdown room
+  Bear €4.90 vs Updated EPP €7.09:  -31%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth                              -6.0      -13.0   BASE floor (vs +7 now)
+  Gross margin growth                         11.0       +9.7   BASE floor (vs +1 now)
+  EBIT margin change                        -350.0     -282.9   BASE floor (vs -67 now)
+  Pre-tax margin change                     -310.0     +348.1   BASE floor (vs -658 now)
+  Net profit growth                           16.0      +35.4   BASE floor (vs -19 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €0.59 × (1+4.4%)² = €0.64
+  At 14x P/E (conservative):  €9.02/share
+  + Cumul. dividends (2yr):  +€0.87/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €9.02  (▼2.29 from €11.31)
+  Conservative total return:  -13% over 2yr  = -6%/yr
+
+  4.4% EPS growth is what is left once the premium multiple (19.2x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2023E EPS of €0.75,
+  i.e. 12.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €9.40  –  €12.57  (at 60th pct of range)
+  Annual dividend:      €0.42/share  (yield 3.7%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 0.42
+  1-sigma range (1yr):  €9.12  –  €13.50  (€11.31 ± 19%)
+  2-sigma range (1yr):  €6.92  –  €15.70
+  ────────────────────────────────────────────────────────────
+  Bear €4.90 requires:  ~2.9σ price move  (unusual — requires fundamental break)
+  An integrated electricity utility (networks, generation, renewables) with a 0.4 beta: the stock is +17% off its June
+  low while gross margin growth went from +3.0% (Q4 2020) to +1.3% (Q1 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.49  10.0x  €   4.90    53.1%      1.2%   +51.9pp  EPS -9.3%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        0.67  14.4x  €   9.65    35.0%      4.3%   +30.7pp  EPS +6.4%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        0.67  16.4x  €  10.99    10.0%     15.0%    -5.0pp  EPS +6.4%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.73  18.1x  €  13.21     1.9%     79.5%   -77.6pp  EPS +11.6%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €7.33  /  Market EV: €12.62  /  Current: €11.31
+  Conservative EV (2yr, ④): €9.02 + €0.87 divs = €9.88 total value
+  Downside (→ Bear €4.9): 56.7%   Upside (→ Bull €10.99): -2.8%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €11.31 the market needs €14.96 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.46: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +60%    -2.31  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     6.21x     +60%    -2.31  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +60%    -2.29  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                        626.00x     +60%    -2.31  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +60%    -2.29  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +60%    -2.01  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +28%    -2.21  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +60%    -2.31  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the H1 2021 results (six months) (its date is announced by a relevant-fact notice nearer the time) — the next read on the gross margin (+1.3% now) and revenues (+7.0% now)
+  (2) Margins — EBIT -67.1bp, pre-tax -658.1bp in Q1 2021: regulated tariffs, fuel and CO2 costs, financing
+  (3) The FY21 outlook — EPS €0.591 (the FY2020 results presentation's net profit range (€3,700M to €3,800M), its midpoint over the latest print's shares); no revenue or margin guide in numbers
+  (4) Net profit — Q1 2021 €1,025.2M vs €1,272.7M (-19.4%), the pre-tax margin -658.1bp
+  (5) Capital return at 19x — a shareholder remuneration of €0.420 a share for the last full year (cash and the price Iberdrola guarantees for the scrip rights); a buyback programme of up to 0.234% of the share capital for its redemption, a capital reduction (2021) (IB120): management's own read of the multiple
+  ✕ AVOID  |  EPP floor €7.09  |  ADD below ~€8.20  |  TRIM above €10.99
+════════════════════════════════════════════════════════════════════════
+

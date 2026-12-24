@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BKNG",
+ "as_of": "2013-02-28",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (BKNG, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2013-08-28",
+   "price": 934.61,
+   "dividends": 0,
+   "total_return_pct": 35.6,
+   "benchmark_total_return_pct": 9.1,
+   "excess_pct": 26.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2014-02-28",
+   "price": 1348.84,
+   "dividends": 0,
+   "total_return_pct": 95.7,
+   "benchmark_total_return_pct": 25.1,
+   "excess_pct": 70.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2015-02-27",
+   "price": 1237.48,
+   "dividends": 0,
+   "total_return_pct": 79.6,
+   "benchmark_total_return_pct": 43.7,
+   "excess_pct": 35.9,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2016-02-26",
+   "price": 1254.27,
+   "dividends": 0,
+   "total_return_pct": 82.0,
+   "benchmark_total_return_pct": 36.2,
+   "excess_pct": 45.8,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2014-03-05",
+   "price": 1370.43
+  },
+  "low": {
+   "date": "2013-04-19",
+   "price": 683.57
+  },
+  "max_drawdown_pct": -27.2,
+  "return_to_avg_price_m12_m24_pct": 71.0
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "AI_EXPOSED",
+   "risk": 3,
+   "why": "Booking: hotel aggregation plus paid-search distribution is the exact layer an agentic travel assistant replaces; travel demand is fine yet the stock sits in the bottom quartile of its range, so the discount is the AI-disintermediation debate, not the cycle",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SHEL",
+ "company": "Royal Dutch Shell plc",
+ "as_of": "2010-06-25",
+ "price_date": "2010-06-25",
+ "price": 52.91,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Shell is one of the world’s largest independent oil and gas companies in terms of market capitalisation, operating cash flow and oil and gas production.'; 'Shell’s operating results and financial condition are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face significant competition in each of our businesses. While we try to differentiate our products, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher costs.' (its own FY2009 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; no disruption theme is live for an oil and gas producer, so the climate wording stays here; shown only, no field: Cosan joint venture: 'In early 2010 we announced our intention to form a $12 billion joint venture with Cosan in Brazil for the production, supply, distribution and retailing of ethanol-based transport fuels.' (FY2009 20-F); Arrow Energy: 'In Australia, Shell has entered into an agreement (Shell share 50%) with Arrow Energy Limited (Arrow) for the proposed acquisition, together with our partner PetroChina, of all of the shares in Arrow, representing a total consideration of some $3.2 billion.' (Q1 2010 release); East Resources: 'Shell has agreed to acquire subsidiaries which own substantially all of the business of East Resources, Inc (“East Resources”) for a cash consideration of $4.7 billion' (6-K of 2010-05-28)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Shell is one of the world’s largest independent oil and gas companies in terms of market capitalisation, operating cash flow and oil and gas production.'; 'Shell’s operating results and financial condition are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face significant competition in each of our businesses. While we try to differentiate our products, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher costs.' (its own FY2009 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; no disruption theme is live for an oil and gas producer, so the climate wording stays here; shown only, no field: Cosan joint venture: 'In early 2010 we announced our intention to form a $12 billion joint venture with Cosan in Brazil for the production, supply, distribution and retailing of ethanol-based transport fuels.' (FY2009 20-F); Arrow Energy: 'In Australia, Shell has entered into an agreement (Shell share 50%) with Arrow Energy Limited (Arrow) for the proposed acquisition, together with our partner PetroChina, of all of the shares in Arrow, representing a total consideration of some $3.2 billion.' (Q1 2010 release); East Resources: 'Shell has agreed to acquire subsidiaries which own substantially all of the business of East Resources, Inc (“East Resources”) for a cash consideration of $4.7 billion' (6-K of 2010-05-28). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.54x; +44% to EPP floor; model-vs-market gap +1.57; conservative 2yr +81%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.54,
+  "ratio_b_fmt": "0.54x",
+  "epp": 36.72,
+  "epp_gap_pct": 44.1,
+  "epp_adj": -0.1,
+  "proxy_composite": 3.2,
+  "sca": 0.168,
+  "adj_composite": 3.268,
+  "market_composite": 1.7,
+  "adj_gap": 1.57,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 81.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.94,
+    "pe": 7.7,
+    "price": 7,
+    "desc": "EPS -52.1%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.14,
+    "pe": 10.3,
+    "price": 94,
+    "desc": "EPS +49.7%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 9.14,
+    "pe": 15.1,
+    "price": 138,
+    "desc": "EPS +49.7%/yr (FY00-FY09 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.14,
+    "pe": 18.8,
+    "price": 172,
+    "desc": "EPS +49.7%/yr (best 2-yr run FY00-FY09); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 44.1,
+   "adj_gap": 1.57,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.38,
+   "epp_gap_pct": 44.1,
+   "adj_gap": 1.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 44.1,
+   "adj_gap": 1.22,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 81.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.52,
+   "epp_gap_pct": 44.1,
+   "adj_gap": 1.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 44.1,
+   "adj_gap": 1.54,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 44.1,
+   "adj_gap": 1.87,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 8.1,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 44.1,
+   "adj_gap": 1.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "RDS.A (retrospective, 2010-06-25) ◉ BUY — Ratio B 0.54x (86.8% downside to Bear $7 / +160.8% upside to Bull $138) | Adj composite 3.27 vs market 1.70: gap +1.57 [UNDERVALUED] | +44% above the EPP floor $37 (9x FY10E $4.08) | Conservative 2-yr case: +81.2% total (+40.6%/yr) | At 13.0x FY10E the 15% hurdle price $70 sits at or below the BASE case; oil-equivalent production +6.2% in Q1 2010, forward revenues +47.8% (no Q2 2010 revenue guide, Q1 2010 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "RS33",
+   "published": "2010-03-16",
+   "title": "Royal Dutch Shell FY2009 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012310024947/u07660e20vf.htm",
+   "filed": "2010-03-16 06:10 ET, before the open",
+   "supports": "FY2009 history vintage: five-year data, statements, revenue by segment, production, risk factors; the production outlook"
+  },
+  {
+   "id": "RS20",
+   "published": "2009-03-17",
+   "title": "Royal Dutch Shell FY2008 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000115697309000153/y06016e20vf.htm",
+   "filed": "2009-03-17 06:07 ET, before the open",
+   "supports": "FY2008 history vintage: five-year data, statements, revenue by segment, volumes, risk factors; the 2009 production outlook"
+  },
+  {
+   "id": "RS6",
+   "published": "2007-03-13",
+   "title": "Royal Dutch Shell FY2006 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000115697307000388/u50376e20vf.htm",
+   "filed": "2007-03-13 14:27 ET, during the session",
+   "supports": "FY2006 history vintage: five-year data, statements, revenue by segment, volumes, risk factors; the 2007 production outlook"
+  },
+  {
+   "id": "RS5",
+   "published": "2006-03-14",
+   "title": "Royal Dutch Shell FY2005 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000115697306000289/u49747e20vf.htm",
+   "filed": "2006-03-13 17:19 ET, after the close",
+   "supports": "2001 EPS, revenue and diluted shares (US GAAP); rule T"
+  },
+  {
+   "id": "RS4",
+   "published": "2005-05-04",
+   "title": "Royal Dutch Petroleum and Shell Transport FY2004 20-F/A, amendment no. 1",
+   "url": "https://www.sec.gov/Archives/edgar/data/85486/000115697305000623/u48638e20vfza.htm",
+   "filed": "2005-05-04 07:26 ET, before the open",
+   "supports": "2000 income from continuing operations, share count and net proceeds; rule T"
+  },
+  {
+   "id": "RS2",
+   "published": "2005-03-07",
+   "title": "Royal Dutch Petroleum and Shell Transport FY2002 20-F/A, amendment no. 2",
+   "url": "https://www.sec.gov/Archives/edgar/data/85486/000115697305000272/u48345e20vfza.htm",
+   "filed": "2005-03-07 06:40 ET, before the open",
+   "supports": "1998-2002 as restated: 1998 net income, 2000 earnings per Royal Dutch share in dollars; rule T"
+  },
+  {
+   "id": "RS31",
+   "published": "2010-02-04",
+   "title": "Royal Dutch Shell Q4 2009 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012310008569/u08318e6vk.htm",
+   "filed": "2010-02-04 09:46 ET, during the session",
+   "supports": "Q4 2009 results, volumes, capital investment"
+  },
+  {
+   "id": "RS35",
+   "published": "2010-04-28",
+   "title": "Royal Dutch Shell Q1 2010 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012310039212/u08841e6vk.htm",
+   "filed": "2010-04-28 07:47 ET, before the open",
+   "supports": "Q1 2010 results, volumes, capital investment"
+  },
+  {
+   "id": "RS36",
+   "published": "2010-04-28",
+   "title": "Royal Dutch Shell Q1 2010 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901410000289/htm_4955.htm",
+   "filed": "2010-04-28 06:36 ET, before the open",
+   "supports": "the Q1 2010 interim dividend per share"
+  },
+  {
+   "id": "RS37",
+   "published": "2010-05-28",
+   "title": "Royal Dutch Shell, agreement to acquire East Resources (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901410000367/htm_5035.htm",
+   "filed": "2010-05-28 09:51 ET, during the session",
+   "supports": "the first filing on East Resources"
+  },
+  {
+   "id": "C0",
+   "published": "2010-06-25",
+   "title": "Yahoo Finance daily prices, the NYSE: RDS.A history and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SHEL/history",
+   "supports": "close $52.91 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2012, 2014 after 2010 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

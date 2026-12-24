@@ -1,0 +1,300 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AXP",
+ "company": "American Express Company",
+ "as_of": "2021-02-12",
+ "price_date": "2021-02-12",
+ "price": 129.62,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, card billed business, credit cost, expense and pre-tax margin signals with American Express's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a globally integrated payments company that provides our customers with access to products, insights and experiences that enrich lives and build business success.' 'Difficult conditions in the business and economic environment, including as a result of the COVID-19 pandemic, have had and are expected to continue to have a material adverse effect on our business and results of operations.' 'We face continued intense competitive pressure that may materially impact the prices we charge for accepting our cards for payment for goods and services, as well as the risk of losing merchant relationships, which could have a material adverse impact on our business and results of operations.' 'We face intense competition for partner relationships, which could result in a loss or renegotiation of these arrangements that could have a material adverse impact on our business and results of operations.' (FY2020 10-K); DURABLE, risk 2: the 10-K ties results to the economy and names competition on merchant pricing and for partners, a cycle and a competitive field, but no 10-K of FY2006-FY2020 calls its own business cyclical (its 'countercyclical' is the capital buffer); no other disruption theme in taxonomy_eras.json is live for a card issuer and network on this date (of the other live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names card payments; OFFSHORE: the FY2020 10-K names no offshore delivery; CLOUD: the FY2020 10-K's one cloud is a technology of the third parties that process card transactions ('(including with respect to mobile technologies, tokenization, big data, artificial intelligence and cloud storage solutions)'), not a business it displaces; ECOMMERCE: the FY2020 10-K's one e-commerce is a shift in how card members pay ('an increased shift to e-commerce and demand for contactless payments'), not a retailer's; STREAMING: the FY2020 10-K's one streaming is a rewards category ('in categories that are relevant in the current environment, such as wireless, streaming services, business essentials and food delivery'), not a network it owns; ENERGY_TRANSITION: the FY2020 10-K names no greenhouse gas, oil or reserves; its climate change is a physical risk to operations ('Climate change may exacerbate certain of these threats, including the frequency and severity of weather-related events.'), its other climates the business climate; EV: the FY2020 10-K names no electric vehicle), so these words stay here (the PEP obesity rule); CRYPTO is live (from 2020-10-21) and its scope names payments networks and banks: the FY2020 10-K's words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for American Express",
+  "theme_watch": [
+   {
+    "theme": "CRYPTO",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: American Express's own FY2020 10-K lists among its competitors 'digital currencies developed by both governments and the private sector, blockchain and similar distributed ledger technologies'. The stock trades at 34.4x FY21E — a premium. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market pricing crypto disintermediation of American Express's network and card lending specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a globally integrated payments company that provides our customers with access to products, insights and experiences that enrich lives and build business success.' 'Difficult conditions in the business and economic environment, including as a result of the COVID-19 pandemic, have had and are expected to continue to have a material adverse effect on our business and results of operations.' 'We face continued intense competitive pressure that may materially impact the prices we charge for accepting our cards for payment for goods and services, as well as the risk of losing merchant relationships, which could have a material adverse impact on our business and results of operations.' 'We face intense competition for partner relationships, which could result in a loss or renegotiation of these arrangements that could have a material adverse impact on our business and results of operations.' (FY2020 10-K); DURABLE, risk 2: the 10-K ties results to the economy and names competition on merchant pricing and for partners, a cycle and a competitive field, but no 10-K of FY2006-FY2020 calls its own business cyclical (its 'countercyclical' is the capital buffer); no other disruption theme in taxonomy_eras.json is live for a card issuer and network on this date (of the other live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names card payments; OFFSHORE: the FY2020 10-K names no offshore delivery; CLOUD: the FY2020 10-K's one cloud is a technology of the third parties that process card transactions ('(including with respect to mobile technologies, tokenization, big data, artificial intelligence and cloud storage solutions)'), not a business it displaces; ECOMMERCE: the FY2020 10-K's one e-commerce is a shift in how card members pay ('an increased shift to e-commerce and demand for contactless payments'), not a retailer's; STREAMING: the FY2020 10-K's one streaming is a rewards category ('in categories that are relevant in the current environment, such as wireless, streaming services, business essentials and food delivery'), not a network it owns; ENERGY_TRANSITION: the FY2020 10-K names no greenhouse gas, oil or reserves; its climate change is a physical risk to operations ('Climate change may exacerbate certain of these threats, including the frequency and severity of weather-related events.'), its other climates the business climate; EV: the FY2020 10-K names no electric vehicle), so these words stay here (the PEP obesity rule); CRYPTO is live (from 2020-10-21) and its scope names payments networks and banks: the FY2020 10-K's words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for American Express. durable franchise (obsolescence risk 2/5); price rich; +186% to EPP floor; model-vs-market gap -2.17; conservative 2yr -56%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 45.24,
+  "epp_gap_pct": 186.5,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.9,
+  "sca": -0.1,
+  "adj_composite": 1.6,
+  "market_composite": 3.77,
+  "adj_gap": -2.17,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -56.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.8,
+    "pe": 11.1,
+    "price": 8.88,
+    "desc": "EPS -54.0%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.83,
+    "pe": 14.1,
+    "price": 39.9,
+    "desc": "EPS -13.3%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.7,
+    "pe": 15.6,
+    "price": 57.72,
+    "desc": "EPS -0.9%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.27,
+    "pe": 23.0,
+    "price": 121.21,
+    "desc": "EPS +18.2%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 186.5,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 186.5,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 186.5,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 186.5,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 186.5,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 186.5,
+   "adj_gap": -1.87,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.2,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 186.5,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AXP (retrospective, 2021-02-12) ✕ AVOID — Ratio B infx (93.1% downside to Bear $8.88 / -55.5% upside to Bull $57.72) | Adj composite 1.60 vs market 3.77: gap -2.17 [OVERVALUED] | +187% above the EPP floor $45.24 (12x FY21E $3.77) | Conservative 2-yr case: -56.5% total (-28.3%/yr) | At 34.4x FY21E the 15% hurdle price $171.42 sits above the BULL case; revenue -17.7% YoY in Q4 2020, forward revenues -17.7% (Q4 2020 revenue growth (no Q1 2021 guide)); crypto is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "AXP40",
+   "published": "2013-01-18",
+   "filed": "accepted 2013-01-17 16:04 ET (after the close), so dated the next trading day",
+   "title": "American Express Company Q4 2012 earnings release (8-K Items 2.02 and 7.01: exhibits 99.1, 99.2 and 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496213000007/ex99_2financials17jan.htm",
+   "supports": "Q4 2012 statements of income (five quarters), card billed business, diluted EPS and shares; the full-year actuals"
+  },
+  {
+   "id": "AXP46",
+   "published": "2014-01-17",
+   "filed": "accepted 2014-01-16 16:07 ET (after the close), so dated the next trading day",
+   "title": "American Express Company Q4 2013 earnings release (8-K Items 2.02 and 7.01: exhibits 99.1, 99.2, 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496214000007/ex99_1.htm",
+   "supports": "Q4 2013 statement of income (five quarters), card billed business, diluted EPS and shares; the full-year actuals"
+  },
+  {
+   "id": "AXP58",
+   "published": "2016-01-22",
+   "filed": "accepted 2016-01-21 16:12 ET (after the close), so dated the next trading day",
+   "title": "American Express Company Q4 2015 earnings release (8-K Items 2.02 and 7.01: exhibits 99.1, 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496216000116/99_1pressrelease.htm",
+   "supports": "Q4 2015 statement of income (five quarters), card billed business, diluted EPS and shares; the full-year actuals"
+  },
+  {
+   "id": "AXP59",
+   "published": "2016-02-19",
+   "filed": "accepted 2016-02-19 14:36 ET (during market hours)",
+   "title": "American Express Company FY2015 10-K (the financial statements in the 10-K itself)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000119312516469798/d131774d10k.htm",
+   "supports": "the FY2015 history vintage (2011-2015 from the five-year summary), the statement of income 2013-2015, card billed business 2013-2015, Item 1 and Item 1A"
+  },
+  {
+   "id": "AXP64",
+   "published": "2017-01-20",
+   "filed": "accepted 2017-01-19 16:08 ET (after the close), so dated the next trading day",
+   "title": "American Express Company Q4 2016 earnings release (8-K Items 2.02 and 7.01: exhibits 99.1, 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496217000005/ex99_1.htm",
+   "supports": "Q4 2016 statement of income (five quarters), card billed business, diluted EPS and shares; the full-year actuals"
+  },
+  {
+   "id": "AXP65",
+   "published": "2017-02-17",
+   "filed": "accepted 2017-02-17 11:45 ET (during market hours)",
+   "title": "American Express Company FY2016 10-K (the financial statements in the 10-K itself)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000119312517047588/d321397d10k.htm",
+   "supports": "the FY2016 history vintage (2012-2016 from the five-year summary), the statement of income 2014-2016, card billed business 2014-2016, Item 1 and Item 1A"
+  },
+  {
+   "id": "AXP70",
+   "published": "2018-01-19",
+   "filed": "accepted 2018-01-18 16:09 ET (after the close), so dated the next trading day",
+   "title": "American Express Company Q4 2017 earnings release (8-K Items 2.02 and 7.01: exhibits 99.1, 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496218000012/exhibit99_1.htm",
+   "supports": "Q4 2017 statement of income (five quarters), billed business, diluted EPS and shares; the full-year actuals"
+  },
+  {
+   "id": "AXP71",
+   "published": "2018-02-20",
+   "filed": "accepted 2018-02-16 16:54 ET (after the close), so dated the next trading day",
+   "title": "American Express Company FY2017 10-K (the financial statements in the 10-K itself)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496218000032/axp201710k.htm",
+   "supports": "the FY2017 history vintage (2013-2017 from Item 6, Selected Financial Data), the statement of income 2015-2017, billed business 2015-2017, Item 1 and Item 1A"
+  },
+  {
+   "id": "AXP77",
+   "published": "2019-02-14",
+   "filed": "accepted 2019-02-13 17:21 ET (after the close), so dated the next trading day",
+   "title": "American Express Company FY2018 10-K (the financial statements in the 10-K itself)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496219000018/axp201810k.htm",
+   "supports": "the FY2018 history vintage (2014-2018 from Item 6, Selected Financial Data), the statement of income 2016-2018, billed business 2016-2018, Item 1 and Item 1A"
+  },
+  {
+   "id": "AXP82",
+   "published": "2020-01-24",
+   "filed": "accepted 2020-01-24 07:07 ET (before the open)",
+   "title": "American Express Company Q4 2019 earnings release (8-K Items 2.02 and 7.01: exhibits 99.1, 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496220000013/q419exhibit991.htm",
+   "supports": "Q4 2019 statement of income (five quarters), billed business, diluted EPS and shares; the full-year actuals"
+  },
+  {
+   "id": "AXP83",
+   "published": "2020-02-14",
+   "filed": "accepted 2020-02-13 16:04 ET (after the close), so dated the next trading day",
+   "title": "American Express Company FY2019 10-K (the financial statements in the 10-K itself)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496220000030/axp-20191231.htm",
+   "supports": "the FY2019 history vintage (2015-2019 from Item 6, Selected Financial Data), the statement of income 2017-2019, billed business 2017-2019, Item 1 and Item 1A"
+  },
+  {
+   "id": "AXP89",
+   "published": "2021-02-12",
+   "filed": "accepted 2021-02-12 14:26 ET (during market hours)",
+   "title": "American Express Company FY2020 10-K (the financial statements in the 10-K itself)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496221000013/axp-20201231.htm",
+   "supports": "the FY2020 history vintage (2016-2020 from Item 6, Selected Financial Data), the statement of income 2018-2020, billed business 2018-2020, Item 1 and Item 1A"
+  },
+  {
+   "id": "AXP88",
+   "published": "2021-01-26",
+   "filed": "accepted 2021-01-26 07:03 ET (before the open)",
+   "title": "American Express Company Q4 2020 earnings release (8-K Items 2.02 and 7.01: exhibits 99.1, 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496221000006/q420exhibit991.htm",
+   "supports": "Q4 2020 statement of income (five quarters), billed business, diluted EPS and shares; the full-year actuals"
+  },
+  {
+   "id": "AXP87",
+   "published": "2020-10-23",
+   "filed": "accepted 2020-10-23 07:03 ET (before the open)",
+   "title": "American Express Company Q3 2020 earnings release (8-K Items 2.02 and 7.01: exhibits 99.1, 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496220000094/q320exhibit991.htm",
+   "supports": "Q3 2020 statement of income (five quarters), billed business, diluted EPS and shares"
+  },
+  {
+   "id": "AXP80",
+   "published": "2019-09-24",
+   "filed": "accepted 2019-09-23 16:12 ET (after the close), so dated the next trading day",
+   "title": "American Express Company 8-K of 2019-09-23 (Item 8.01, press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496219000071/exhibit991.htm",
+   "supports": "the quarterly dividend raised from $0.39 to $0.43 a share"
+  },
+  {
+   "id": "AXP8",
+   "published": "2006-03-07",
+   "filed": "accepted 2006-03-06 16:03 ET (after the close), so dated the next trading day",
+   "title": "American Express Company FY2005 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000119312506046095/d10k.htm",
+   "supports": "five-year summary 2001-2005 (2001, continuing operations: Ameriprise spun off on 2005-09-30), statements of income 2003-2005 and card billed business 2003-2005: the 2004 rule-T changes; the Ameriprise spin-off"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-02-12",
+   "title": "Yahoo Finance daily prices, AXP and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AXP/history",
+   "supports": "close $129.62 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2011-02-14 (days before 2005-10-03 as traded, with Ameriprise)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

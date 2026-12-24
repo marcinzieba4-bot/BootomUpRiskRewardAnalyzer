@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  DAI  ·  Daimler AG  ·  €49.12  ·  RETROSPECTIVE as of 2019-07-05
+  Signal: ◎ ACCUMULATE   Ratio B: 1.09x   Adj gap: -0.57  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2019-07-05; latest print Q1 2019 (published 2019-04-29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, EUR bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Mercedes-Benz Cars        €    87.7  €  87.7  € 103.7      +0.0     +16.0
+    -1.3% revenues in FY18
+  Daimler Trucks            €    36.1  €  36.1  €  42.6      +0.0      +6.5
+    +7.0% revenues in FY18
+  Mercedes-Benz Vans        €    12.8  €  12.8  €  15.2      +0.0      +2.4
+    +3.5% revenues in FY18
+  Daimler Buses             €     4.3  €   4.3  €   5.0      +0.0      +0.7
+    +0.1% revenues in FY18
+  Daimler Financial Servic  €    24.8  €  24.8  €  29.3      +0.0      +4.5
+    +7.1% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €   165.7  € 165.7  € 195.8      +0.0     +30.1
+  FY2019E = FY18 €167.36B × (1 − 1.0%: Q1 2019 revenue growth on the company's adjusted basis, applied to the year); split pro rata to FY18 revenue by division (fact sheet of the 2018 results)
+  Q1 2019 (published 2019-04-29): revenue €39.70B -0.2%; unit sales: Cars -6.6%, Trucks +1.8%; Cars return on sales 6.12% (-283.5bp);
+  Group EBIT margin 7.06% (-132.4bp); EPS from continuing operations €1.96 vs €2.12
+  EBIT Mercedes-Benz Cars €1,298M (€2,060M a year earlier), Daimler Trucks €582M (€647M), Group €2,802M (€3,335M)
+  FY19 outlook (Daimler ad hoc release of 2019-06-23): 'Outlook for Group EBIT in 2019 now expected to be in the magnitude of the previous year' — text, no EPS figure
+
+  FY2019E EPS check:  €165.7B × 6.7% EBIT × (1−31.9% tax and interest) ÷ 1.070B  =  €7.02  (FY2019E: no EPS outlook, FY18's €6.78 stands)
+  FY2021E BEAR check: €165.7B × 6.7% ÷ 1.085B  =  €6.92  (scenario €3.37)
+  FY2021E BULL check: €195.8B × 7.1% ÷ 1.085B  =  €8.67  (scenario €7.61)
+  Every 1pp of EBIT margin ≈ €1.06 EPS ≈ €9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Mercedes-Benz Cars unit sales       -5.0%   ≥-1.0%    ≥3.0%   ≥29.0%     -6.6%  ⚠ BEAR  █░░░
+  Daimler Trucks unit sales          -24.0%  ≥-10.0%    ≥3.0%   ≥42.0%     +1.8%  ◦ BASE  ██░░
+  Revenue growth                     -19.0%   ≥-7.0%    ≥4.0%   ≥14.0%     -0.2%  ◦ BASE  ██░░
+  Cars return on sales change       -860.0bp  ≥-440.0bp  ≥-10.0bp  ≥540.0bp  -283.5bp  ◦ BASE  ██░░
+  Group EBIT margin change          -1360.0bp  ≥-690.0bp  ≥-10.0bp  ≥540.0bp  -132.4bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   2.49 / 4.00  (back-solved from €49 + 15% hurdle)
+  SCA adjustment:    +0.12  ·  EPP-distance adj +0.00  →  Adj composite 1.92  →  Gap -0.57  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenue +2.0%, unit sales Mercedes-Benz Cars +0.4% and Trucks +9.9% in FY18, Mercedes-Benz Cars 53% of FY18 revenue; Q1 Cars return on sales 6.12% (-283.5bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 7.2x FY19E vs a 8.2x 9.5-yr ex-FY09 median (27th percentile of its own range)  (+0.38 × 25%  =  +0.095)
+    -  Growth vs own history: no FY19 revenue figure, Q1 2019 revenue growth on the company's adjusted basis -1% vs a 7.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY18 year-end cash and cash equivalents €15.85B, FY18 industrial free cash flow €2.90B, dividend €3.25 a year, a dividend cut from €3.65 for 2017  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Mercedes-Benz Cars unit sales        -6.6%     -5.0%   +1.6%  Premium car demand falls
+  Daimler Trucks unit sales            +1.8%    -24.0%  -25.8%  Freight falls and fleets stop ordering
+  Revenue growth                       -0.2%    -19.0%  -18.8%  Volume, mix and exchange rates together
+  Cars return on sales change       -283.5bp  -860.0bp  -576.5bp  Fixed costs on fewer cars, residual v…
+  Group EBIT margin change          -132.4bp  -1360.0bp  -1227.6bp  Division losses, special items
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€33  (model)  /  €22 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: Mercedes-Benz Cars unit growth went from +4.1% (Q4 2018) to -6.6% (Q1 2019);
+  the bear case needs truck unit sales (+1.8% now) and the other divisions to fall
+  with it. Daimler's own reports describe its truck markets as cyclical;
+  the bear needs cars and trucks to turn down together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €6.78  (FY2019E: no EPS outlook, FY18's €6.78 stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2010 7.1x, 2011 5.5x, 2012 5.5x, 2013 6.0x, 2014 8.6x, 2015 8.0x, 2016 6.5x, 2017 6.2x, 2018 6.7x, 2019 6.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €41/share
+  Current €49 vs Updated EPP €41:  +21%  moderate distance to floor
+  Bear €22 vs Updated EPP €41:  -46%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Mercedes-Benz Cars unit sales               -1.0       +5.6   BASE floor (vs -7 now)
+  Daimler Trucks unit sales                  -10.0      -11.8   BASE floor (vs +2 now)
+  Revenue growth                              -7.0       -6.8   BASE floor (vs -0 now)
+  Cars return on sales change               -440.0     -156.5   BASE floor (vs -284 now)
+  Group EBIT margin change                  -690.0     -557.6   BASE floor (vs -132 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €6.78 × (1+0.0%)² = €6.78
+  At 8x P/E (conservative):  €54/share
+  + Cumul. dividends (2yr):  +€6.70/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €54  (▲5 from €49)
+  Conservative total return:  +24% over 2yr  = +12%/yr
+
+  At 7.2x the multiple is already near its 8x median, so the conservative
+  case is a growth question: breakeven at 8x needs FY2021E EPS of €5.30,
+  i.e. -11.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €44.51  –  €60.00  (at 30th pct of range)
+  Annual dividend:      €3.25/share  (yield 6.6%)
+  Realized vol (1yr):   27% annualized
+  Beta vs broad market: 0.67
+  1-sigma range (1yr):  €36  –  €63  (€49 ± 27%)
+  2-sigma range (1yr):  €22  –  €76
+  ────────────────────────────────────────────────────────────
+  Bear €22 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  A maker of cars and trucks with a 0.7 beta: the stock is +10% off its January
+  low while Mercedes-Benz Cars unit growth went from +4.1% (Q4 2018) to -6.6% (Q1 2019).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.37   6.5x  €     22    29.4%      9.5%   +19.9pp  EPS -29.4%/yr (worst year FY10-FY18, capped at 0%); P/E to its 10th pct
+  BASE        6.55   8.2x  €     54    52.7%     33.0%   +19.7pp  EPS -1.7%/yr (Q1 revenue growth + margin + buyback); P/E at its 9.5-yr ex-FY09 median
+  BULL        7.61   9.7x  €     74    15.1%     48.4%   -33.3pp  EPS +5.9%/yr (FY10-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.54  10.6x  €    101     2.9%      9.1%    -6.3pp  EPS +18.6%/yr (best 2-yr run FY10-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €49  /  Market EV: €65  /  Current: €49
+  Conservative EV (2yr, ④): €54 + €6.70 divs = €61 total value
+  Downside (→ Bear €22): 55.2%   Upside (→ Bull €74): 50.7%   Ratio B 1.09x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from €49 the market needs €65 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.49 against a model
+  read of 1.92: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.09x     +21%    -0.57  OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.79x     +21%    -0.23  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     2.18x     +21%    -1.07  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.97x     +21%    -0.51  OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.23x     +21%    -0.65  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.09x     +21%    -0.27  MODESTLY OVERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.09x     -20%    -0.37  MODESTLY OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.09x     +21%    -0.36  MODESTLY OVERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2019 print (July 24, 2019) — the next read on car unit sales (-6.6% now) and the outlook
+  (2) Cars return on sales — -283.5bp in Q1 2019: volume and mix against plant utilization and residual values
+  (3) The FY19 outlook in words: 'Outlook for Group EBIT in 2019 now expected to be in the magnitude of the previous year' (Daimler ad hoc release of 2019-06-23)
+  (4) Group EBIT margin — 7.06% in Q1 2019 (-132.4bp): where special items and associated companies land
+  (5) Capital return at 7x — dividend €3.25 a year; a dividend cut from €3.65 for 2017: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor €41  |  ADD below ~€46  |  TRIM above €74
+════════════════════════════════════════════════════════════════════════
+

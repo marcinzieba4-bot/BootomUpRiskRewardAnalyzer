@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  MA  ·  Mastercard Incorporated  ·  $331.96  ·  RETROSPECTIVE as of 2022-08-26
+  Signal: ◐ WATCHLIST   Ratio B: 1.18x   Adj gap: +0.75  [UNDERVALUED]
+  Point-in-time: 24 sources, latest published 2022-08-26; latest print Q2 2022 (Jul 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Domestic assessments          $  9.90  $ 9.90  $12.20    +0.00    +2.30
+    +22.6% revenue in FY21
+  Cross-border volume fees      $  5.66  $ 5.66  $ 6.97    +0.00    +1.31
+    +32.8% revenue in FY21
+  Transaction processing        $ 13.11  $13.11  $16.15    +0.00    +3.04
+    +23.7% revenue in FY21
+  Other revenues                $  7.56  $ 7.56  $ 9.31    +0.00    +1.75
+    +31.9% revenue in FY21
+  Rebates and incentives        $-13.31  $-13.31  $-16.39    +0.00    -3.08
+    +31.8% revenue in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 22.92  $22.92  $28.24    +0.00    +5.32
+  FY2022E = FY21 $18.884B × (1 + 21.4%: the Q2 2022 net revenue growth (no FY22 revenue guide in numbers), YoY, applied to the year); split pro rata to FY21 gross revenue by type (domestic assessments, cross-border volume fees, transaction processing, other revenues), less rebates and incentives (FY2021 10-K's revenue analysis; growth on FY20)
+  Q2 2022 (Jul 28): net revenues $5.497B +21.4% YoY (+6.4% QoQ); receivables +14.5%; operating expenses ex special items +9.1%;
+  net-to-gross 63.15% (+43.2bp); operating margin 57.92% (+476.4bp); EPS $2.34 vs $2.08
+  Revenue: net revenue $5,497.0M vs $4,528.0M a year earlier, $5,167.0M the quarter before; gross revenue $8,704M vs $7,219M (the 10-Q's revenue table, its own year-ago column); operating expenses $2,479M as reported and $2,313M excluding special items, against $2,187M and $2,121M a year earlier (the release's reconciliation; the quarter's items: Litigation provisions, Russia-related impacts; the year-ago quarter's: Litigation provisions): the special items in operating expenses leave the operating margin and the expense signal, as the reconciliation does; accounts receivable $3,175.0M (2022-06-30) vs $2,773.0M a year earlier (2021-06-30); diluted EPS $2.34 vs $2.08 as reported (GAAP: the company's non-GAAP EPS also excludes gains and losses on equity investments, which recur; its figures $2.56 vs $1.95); diluted weighted average shares 974M (the release rounds to millions); the release's reconciliation also adjusts net revenue for the Russia-related impacts ($5,497M as reported, $5,491M adjusted; a year earlier $4,528M and $4,528M): net revenue stays as reported
+  FY22: no outlook in numbers in any filing; the Q2 2022 release files no presentation ('A live audio webcast of this call, along with presentation slides, can also be accessed through the Investor Relations section of the company’s website at investor.mastercard.com.': the slides were posted, not filed), so it gives no field: the latest quarter's net revenue growth stands in (the UNP rule), the last full year's EPS stands (the rollover rule), and there is no guided margin step; the investment community meetings' longer-term objectives are multi-year and add nothing
+
+  FY2022E EPS check:  $22.920B × 54.6% pre-tax × (1−15.7%) ÷ 0.974B  =  $10.82  (FY2022E: no EPS guide in numbers, FY21's $8.76 stands)
+  FY2024E BEAR check: $22.920B × 54.6% ÷ 0.923B  =  $11.43  (scenario $5.64)
+  FY2024E BULL check: $28.240B × 55.0% ÷ 0.923B  =  $14.18  (scenario $13.49)
+  Every 1pp of pre-tax margin ≈ $0.198 EPS ≈ $5.61/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         +8.0%    ≥11.0%    ≥15.0%    ≥19.0%    +21.4%  ★ XBULL  ████
+  Net-to-gross revenue change         -660.0bp  ≥-540.0bp  ≥-410.0bp   ≥50.0bp   +43.2bp  ▲ BULL  ███░
+  Opex growth less revenue             +20.0pp    ≤9.0pp   ≤-2.0pp   ≤-9.0pp   -12.3pp  ★ XBULL  ████
+  Receivables growth less revenue      +28.0pp   ≤17.0pp    ≤5.0pp   ≤-7.0pp    -6.9pp  ▲ BULL  ███░
+  Operating margin change (excl. special items)  -1440.0bp  ≥-630.0bp  ≥190.0bp  ≥700.0bp  +476.4bp  ▲ BULL  ███░
+  Crypto: disintermediation of card payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.20 / 4.00
+  Market composite:   2.47 / 4.00  (back-solved from $331.96 + 15% hurdle)
+  SCA adjustment:    +0.12  ·  EPP-distance adj -0.10  →  Adj composite 3.22  →  Gap +0.75  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net revenues +23.4%, 63.3% of gross revenues kept after rebates and incentives; Q2 63.15% (+43bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 37.9x FY22E vs a 28.3x 10-yr median (76th percentile of its own range)  (-0.43 × 25%  =  -0.107)
+    +  Growth vs own history: Q2 2022 net revenue growth (no FY22 revenue guide in numbers) +21.4% vs a 12.9% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $5.921B, long-term debt $13,746.0M (Q2 2022), FY21 free cash flow $8.649B (net cash provided by operating activities $9,463M less purchases of property and equipment and capitalized software $814M), dividend $1.96 a year  (+0.30 × 15%  =  +0.045)
+    +  Crypto: Mastercard's own crypto offering (FY21 10-K)  (+0.20 × 10%  =  +0.020)
+    -  Crypto competition (FY21 10-K): cryptocurrencies among the changes in global payments  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +21.4%     +8.0%  -13.4%  Spending and cross-border travel slow…
+  Net-to-gross revenue change          +43.2bp  -660.0bp  -703.2bp  Rebates and incentives take more of g…
+  Opex growth less revenue             -12.3pp   +20.0pp  +32.3pp  Marketing and personnel do not slow w…
+  Receivables growth less revenue       -6.9pp   +28.0pp  +34.9pp  Customers pay more slowly: collection…
+  Operating margin change (excl. special items)  +476.4bp  -1440.0bp  -1916.4bp  Operating leverage works in reverse
+  Crypto: disintermediation of card payments    +2.0/4    +1.0/4  -1.0/4  Payments move to crypto rails that by…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$209.54  (model)  /  $129.16 (defined)
+  Bear probability (proxy model):  3.7%
+
+  KEY TRIGGER: revenue went from +24.4% (Q1 2022) to +21.4% YoY (Q2 2022), +6.4% on the quarter before;
+  the bear case needs rebates and incentives taking more of gross revenues (+43.2bp now)
+  and receivables (-6.9pp against revenue) giving way. A spending slowdown shows up in gross dollar volume and cross-border volume first;
+  the bear needs it in processed transactions as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.76  (FY2022E: no EPS guide in numbers, FY21's $8.76 stands)
+  Min viable P/E at panic:          22x  [median of calendar-year P/E lows: 2012 19.1x, 2013 19.5x, 2014 22.2x, 2015 23.5x, 2016 21.4x, 2017 22.9x, 2018 23.4x, 2019 22.8x, 2020 31.9x, 2021 35.0x, 2022 35.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $192.72/share
+  Current $331.96 vs Updated EPP $192.72:  +72%  ⚠ far above floor — large drawdown room
+  Bear $129.16 vs Updated EPP $192.72:  -33%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                11.0      -10.4   BASE floor (vs +21 now)
+  Net-to-gross revenue change                 -540.0     -583.2   BASE floor (vs +43 now)
+  Opex growth less revenue                       9.0      +21.3   BASE floor (vs -12 now)
+  Receivables growth less revenue               17.0      +23.9   BASE floor (vs -7 now)
+  Operating margin change (excl. special items)          -630.0    -1106.4   BASE floor (vs +476 now)
+  Crypto: disintermediation of card payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.76 × (1+22.1%)² = $13.05
+  At 28x P/E (conservative):  $365.52/share
+  + Cumul. dividends (2yr):  +$4.04/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $365.52  (▲33.56 from $331.96)
+  Conservative total return:  +11% over 2yr  = +6%/yr
+
+  22.1% EPS growth is what is left once the premium multiple (37.9x)
+  mean-reverts to 28x. Breakeven at 28x needs FY2024E EPS of $11.71,
+  i.e. 15.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $303.65  –  $399.92  (at 29th pct of range)
+  Annual dividend:      $1.96/share  (yield 0.6%)
+  Realized vol:         34% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.15
+  1-sigma range (1yr):  $220.42  –  $443.50  ($331.96 ± 34%)
+  2-sigma range (1yr):  $108.88  –  $555.04
+  ────────────────────────────────────────────────────────────
+  Bear $129.16 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  A payments network whose revenue follows consumer spending: the stock is +8% off its December
+  low (52 weeks) while revenue went from +24.4% (Q1 2022) to +21.4% YoY (Q2 2022), +6.4% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        5.64   22.9x  $ 129.16     3.7%      9.8%    -6.1pp  EPS -19.8%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE       13.49   28.3x  $ 381.77    12.9%     34.3%   -21.3pp  EPS +24.1%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       13.49   37.3x  $ 503.18    45.1%     47.0%    -1.9pp  EPS +24.1%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      15.19   43.2x  $ 656.21    38.2%      8.9%   +29.3pp  EPS +31.7%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $532.10  /  Market EV: $438.45  /  Current: $331.96
+  Conservative EV (2yr, ④): $365.52 + $4.04 divs = $369.56 total value
+  Downside (→ Bear $129.16): 61.1%   Upside (→ Bull $503.18): 51.6%   Ratio B 1.18x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $331.96 the market needs $439.02 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.47 against a model
+  read of 3.22: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.18x     +72%    +0.75  UNDERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.76x     +72%    +1.34  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     4.26x     +72%    +0.01  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.07x     +72%    +0.82  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.32x     +72%    +0.66  UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.18x     +72%    +1.05  UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.18x     +52%    +0.75  UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.18x     +72%    +0.97  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2022 print — revenue against the Q2 2022 net revenue growth (no FY22 revenue guide in numbers): +21.4% YoY
+  (2) Rebates and incentives — 63.1% of gross revenues kept in Q2 2022 (+43.2bp YoY): pricing, what must hold if volume does not
+  (3) Gross dollar volume, processed transactions and cross-border volume — the drivers of assessments and operations fees, in each release (Q2 2022: see the revenue line)
+  (4) Receivables — +14.5% against revenue +21.4% in Q2 2022 (-6.9pp): customers paying more slowly would show here first
+  (5) Capital structure at 38x — dividend $0.49 a quarter, declared November 30, 2021 (the FY2021 10-K, the first filing that states it)
+  ◐ WATCHLIST  |  EPP floor $192.72  |  ADD below ~$324.50  |  TRIM above $503.18
+════════════════════════════════════════════════════════════════════════
+

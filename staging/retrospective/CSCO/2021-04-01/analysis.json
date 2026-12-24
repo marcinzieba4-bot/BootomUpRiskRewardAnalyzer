@@ -1,0 +1,268 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CSCO",
+ "company": "Cisco Systems, Inc.",
+ "as_of": "2021-04-01",
+ "price_date": "2021-04-01",
+ "price": 51.98,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); hardware signals with Cisco's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Cisco designs and sells a broad range of technologies that have been powering the Internet since 1984.' 'These markets are characterized by rapid change, converging technologies, and a migration to networking and communications solutions that offer relative advantages.' 'To the extent that an economic slowdown or uncertainty and related reduction in capital spending adversely affect spending on Internet infrastructure, including spending or investment related to anticipated market transitions, we could experience material harm to our business, operating results, and financial condition.' (FY2020 10-K); DURABLE: no Cisco 10-K of FY2007-FY2020 calls its own business cyclical (the MU and INTC rule: the word does not appear); CLOUD (from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing') is on the watch list; OFFSHORE is scoped to IT services; ECOMMERCE (from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'), STREAMING (from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'), ENERGY_TRANSITION (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'), EV (from 2020-01-01, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail') and CRYPTO (from 2020-10-21, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance') are read as out of scope: the FY2020 10-K does not use 'e-commerce' or 'streaming' or 'climate change' or 'fossil' or 'electric vehicle' or 'crypto', and Cisco sells networking equipment and services, not goods through physical retail, and owns no television network or bundle (its video software for service providers was sold: 'In the second quarter of fiscal 2019, we completed the sale of the Service Provider Video Software Solutions (SPVSS) business.'), and no reserves or refining, and makes no vehicles or vehicle parts and sells no fuel, and runs no payments network, bank or exchange; the slowdown words stay here (the PEP obesity rule)",
+  "theme_watch": [
+   {
+    "theme": "CLOUD",
+    "status": "live, in scope; not company-acknowledged; no market read",
+    "reason": "Live from 2012-10-30 and scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which covers the switches and servers Cisco sells into enterprise data centers. Cisco's FY2020 10-K describes the change ('The process of developing new technology, including intent-based networking, more programmable, flexible and virtual networks, and technology related to other market transitions— such as security, digital transformation and IoT, and cloud— is complex and uncertain, and if we fail to accurately predict customers’ changing needs and emerging technological trends our business could be harmed.') and names the cloud as a market it pursues ('We believe that customers and partners view our approach to the cloud as differentiated and unique, recognizing that we offer a solution for all cloud environments, including private, hybrid and public clouds.'), not as a substitute for its products. No dated evidence shows the market pricing cloud substitution for Cisco."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Cisco designs and sells a broad range of technologies that have been powering the Internet since 1984.' 'These markets are characterized by rapid change, converging technologies, and a migration to networking and communications solutions that offer relative advantages.' 'To the extent that an economic slowdown or uncertainty and related reduction in capital spending adversely affect spending on Internet infrastructure, including spending or investment related to anticipated market transitions, we could experience material harm to our business, operating results, and financial condition.' (FY2020 10-K); DURABLE: no Cisco 10-K of FY2007-FY2020 calls its own business cyclical (the MU and INTC rule: the word does not appear); CLOUD (from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing') is on the watch list; OFFSHORE is scoped to IT services; ECOMMERCE (from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'), STREAMING (from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'), ENERGY_TRANSITION (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'), EV (from 2020-01-01, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail') and CRYPTO (from 2020-10-21, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance') are read as out of scope: the FY2020 10-K does not use 'e-commerce' or 'streaming' or 'climate change' or 'fossil' or 'electric vehicle' or 'crypto', and Cisco sells networking equipment and services, not goods through physical retail, and owns no television network or bundle (its video software for service providers was sold: 'In the second quarter of fiscal 2019, we completed the sale of the Service Provider Video Software Solutions (SPVSS) business.'), and no reserves or refining, and makes no vehicles or vehicle parts and sells no fuel, and runs no payments network, bank or exchange; the slowdown words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 23.27x; +64% to EPP floor; model-vs-market gap -1.35; conservative 2yr -9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 23.27,
+  "ratio_b_fmt": "23.27x",
+  "epp": 31.68,
+  "epp_gap_pct": 64.1,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.35,
+  "sca": 0.034,
+  "adj_composite": 2.284,
+  "market_composite": 3.63,
+  "adj_gap": -1.35,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -9.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.69,
+    "pe": 11.2,
+    "price": 18.93,
+    "desc": "EPS -19.9%/yr (worst year FY11-FY20 ex-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.05,
+    "pe": 15.4,
+    "price": 46.97,
+    "desc": "EPS +7.5%/yr (Q3 revenue guide + margin + buyback); P/E at its 10-yr ex-FY18 median"
+   },
+   "BULL": {
+    "eps": 3.16,
+    "pe": 16.9,
+    "price": 53.4,
+    "desc": "EPS +9.5%/yr (FY11-FY20 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.2,
+    "pe": 18.1,
+    "price": 76.02,
+    "desc": "EPS +26.1%/yr (best 2-yr run FY11-FY20 ex-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 23.27,
+   "epp_gap_pct": 64.1,
+   "adj_gap": -1.35,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 5.68,
+   "epp_gap_pct": 64.1,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 64.1,
+   "adj_gap": -1.49,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 10.68,
+   "epp_gap_pct": 64.1,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 64.1,
+   "adj_gap": -1.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 23.27,
+   "epp_gap_pct": 64.1,
+   "adj_gap": -1.05,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 23.27,
+   "epp_gap_pct": 31.3,
+   "adj_gap": -1.25,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 23.27,
+   "epp_gap_pct": 64.1,
+   "adj_gap": -1.06,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "CSCO (retrospective, 2021-04-01) ✕ AVOID — Ratio B 23.27x (63.6% downside to Bear $18.93 / +2.7% upside to Bull $53.40) | Adj composite 2.28 vs market 3.63: gap -1.35 [OVERVALUED] | +64% above the EPP floor $31.68 (12x FY21E $2.64) | Conservative 2-yr case: -9.3% total (-4.6%/yr) | At 19.7x FY21E the 15% hurdle price $68.74 sits above the BULL case; revenue -0.4% YoY in Q2 FY21, forward revenues +3.5-5.5% (Q3 FY21 revenue guide (Q2 FY21 release)); cloud is live and in scope, but Cisco's 10-K names it only as a market it pursues; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "CSC64",
+   "published": "2015-09-09",
+   "filed": "accepted 2015-09-08 17:04 ET, after the close: counts from 2015-09-09",
+   "title": "Cisco FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887715000070/0000858877-15-000070.txt",
+   "supports": "history vintage FY2015 (selected data: FY2011-FY2015); the 'why'"
+  },
+  {
+   "id": "CSC69",
+   "published": "2016-09-09",
+   "filed": "accepted 2016-09-08 17:12 ET, after the close: counts from 2016-09-09",
+   "title": "Cisco FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887716000117/0000858877-16-000117.txt",
+   "supports": "history vintage FY2016 (selected data: FY2012-FY2016); the 'why'"
+  },
+  {
+   "id": "CSC74",
+   "published": "2017-09-08",
+   "filed": "accepted 2017-09-07 17:18 ET, after the close: counts from 2017-09-08",
+   "title": "Cisco FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887717000016/0000858877-17-000016.txt",
+   "supports": "history vintage FY2017 (selected data: FY2013-FY2017); the 'why'"
+  },
+  {
+   "id": "CSC79",
+   "published": "2018-09-07",
+   "filed": "accepted 2018-09-06 17:14 ET, after the close: counts from 2018-09-07",
+   "title": "Cisco FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887718000011/0000858877-18-000011.txt",
+   "supports": "history vintage FY2018 (selected data: FY2014-FY2018); the 'why'"
+  },
+  {
+   "id": "CSC84",
+   "published": "2019-09-06",
+   "filed": "accepted 2019-09-05 17:17 ET, after the close: counts from 2019-09-06",
+   "title": "Cisco FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887719000012/0000858877-19-000012.txt",
+   "supports": "history vintage FY2019 (selected data: FY2015-FY2019); the 'why'"
+  },
+  {
+   "id": "CSC89",
+   "published": "2020-09-04",
+   "filed": "accepted 2020-09-03 17:05 ET, after the close: counts from 2020-09-04",
+   "title": "Cisco FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887720000010/0000858877-20-000010.txt",
+   "supports": "history vintage FY2020 (selected data: FY2016-FY2020); the 'why'"
+  },
+  {
+   "id": "CSC88",
+   "published": "2020-08-13",
+   "filed": "accepted 2020-08-12 16:10 ET, after the close: counts from 2020-08-13",
+   "title": "Cisco Q4 fiscal 2020 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312520217658/0001193125-20-217658.txt",
+   "supports": "the Q4 FY20 print and FY2020; the Q1 FY21 revenue guide"
+  },
+  {
+   "id": "CSC87",
+   "published": "2020-05-14",
+   "filed": "accepted 2020-05-13 16:09 ET, after the close: counts from 2020-05-14",
+   "title": "Cisco Q3 fiscal 2020 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312520141598/0001193125-20-141598.txt",
+   "supports": "the Q3 FY20 print; the Q4 FY20 revenue guide"
+  },
+  {
+   "id": "CSC90",
+   "published": "2020-11-13",
+   "filed": "accepted 2020-11-12 16:09 ET, after the close: counts from 2020-11-13",
+   "title": "Cisco Q1 fiscal 2021 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312520291658/0001193125-20-291658.txt",
+   "supports": "the Q1 FY21 print; the Q2 FY21 revenue guide"
+  },
+  {
+   "id": "CSC85",
+   "published": "2019-11-14",
+   "filed": "accepted 2019-11-13 16:10 ET, after the close: counts from 2019-11-14",
+   "title": "Cisco Q1 fiscal 2020 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312519291002/0001193125-19-291002.txt",
+   "supports": "the Q1 FY20 print; the Q2 FY20 revenue guide"
+  },
+  {
+   "id": "CSC91",
+   "published": "2021-02-10",
+   "filed": "accepted 2021-02-09 16:11 ET, after the close: counts from 2021-02-10",
+   "title": "Cisco Q2 fiscal 2021 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312521034339/0001193125-21-034339.txt",
+   "supports": "the Q2 FY21 print; the Q3 FY21 revenue guide; the quarterly dividend of $0.37"
+  },
+  {
+   "id": "CSC86",
+   "published": "2020-02-13",
+   "filed": "accepted 2020-02-12 16:08 ET, after the close: counts from 2020-02-13",
+   "title": "Cisco Q2 fiscal 2020 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312520033208/0001193125-20-033208.txt",
+   "supports": "the Q2 FY20 print; the Q3 FY20 revenue guide; the quarterly dividend of $0.36"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-04-01",
+   "title": "Yahoo Finance daily prices, CSCO and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CSCO/history",
+   "supports": "close $51.98 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY18 P/E distribution from 2011-04-04"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

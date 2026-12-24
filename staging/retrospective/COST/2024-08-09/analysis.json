@@ -1,0 +1,393 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "COST",
+ "company": "Costco Wholesale Corporation",
+ "as_of": "2024-08-09",
+ "price_date": "2024-08-09",
+ "price": 854.93,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); membership-warehouse signals with Costco's rule-T thresholds; fiscal years ending on the Sunday nearest August 31",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "A membership warehouse operator (the FY2023 10-K: 'We operate membership warehouses and e-commerce websites based on the concept that offering our members low prices on a limited selection of nationally-branded and private-label products in a wide range of categories will produce high sales volumes and rapid inventory turnover'). 'Our industry is highly competitive, based on factors such as price, merchandise quality and selection, location, convenience, distribution strategy, and customer service'; next to other warehouse clubs 'We compete on a worldwide basis with global, national, and regional wholesalers and retailers, including supermarkets, supercenters, online' 'retailers, gasoline stations, hard discounters, department and specialty stores, and operators selling a single category or narrow range of merchandise'. 'Walmart, Target, Kroger, and Amazon are among our significant general merchandise retail competitors in the U.S.' Its risk factors: 'Higher energy and gasoline costs, inflation, levels of unemployment, healthcare costs, consumer debt levels, foreign-currency exchange rates, unsettled financial markets, weaknesses in housing and real estate markets, reduced consumer confidence, changes and uncertainties related to government fiscal, monetary and tax policies including changes in interest rates, tax rates, duties, tariffs, or other restrictions, sovereign debt crises, pandemics and other health crises, and other economic factors could adversely affect demand for our products and services'; ECOMMERCE is live (from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution') and its competition risk factor puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Costco; the other live themes are out of scope (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2023 10-K names the cloud once, as a service it buys ('Our IT systems and networks, or those managed by third parties such as cloud providers'); STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2023 10-K does not contain the word streaming; ENERGY_TRANSITION is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2023 10-K speaks of fuel as a retailer ('We also sell a substantial amount of gasoline, the demand for which could be impacted by concerns about climate change'), not of reserves or refining; CRYPTO is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2023 10-K does not mention crypto; GENAI is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', and the FY2023 10-K does not name artificial intelligence; GLP1 is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', and the FY2023 10-K names neither GLP-1 nor obesity drugs, though Costco sells food; Costco sells goods in its warehouses and online, and fuel at its gas stations); EV is live (from 2020-01-01, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail') and is on the watch list as well, for the gasoline Costco sells, on the FY2023 10-K's own words, with no dated evidence that the market prices it for Costco",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Costco's own FY2023 10-K says 'The evolution of retailing in online and mobile channels has improved the ability of customers to comparison shop, which has enhanced competition.' At the same time it sells online itself: 'Net sales for e-commerce represented approximately 6% of total net sales in 2023.' The stock trades at 60.4x FY24E — a premium. The theme registry dates the market's pricing of e-commerce to 2017-06-16 (Amazon agrees to buy Whole Foods; grocers and food retailers sell off the same day), evidence that does not name Costco. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of Costco's warehouse sales specifically."
+   },
+   {
+    "theme": "EV",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and Costco sells gasoline. Its own FY2023 10-K says 'More stringent fuel economy standards, changing public policies aimed at increasing the adoption of zero-emission and alternative fuel vehicles and other regulations related to climate change, and evolving consumer preferences will affect our future operations and will adversely impact certain elements of our profitability and require significant capital expenditures.' Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing the loss of fuel sales at Costco specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "A membership warehouse operator (the FY2023 10-K: 'We operate membership warehouses and e-commerce websites based on the concept that offering our members low prices on a limited selection of nationally-branded and private-label products in a wide range of categories will produce high sales volumes and rapid inventory turnover'). 'Our industry is highly competitive, based on factors such as price, merchandise quality and selection, location, convenience, distribution strategy, and customer service'; next to other warehouse clubs 'We compete on a worldwide basis with global, national, and regional wholesalers and retailers, including supermarkets, supercenters, online' 'retailers, gasoline stations, hard discounters, department and specialty stores, and operators selling a single category or narrow range of merchandise'. 'Walmart, Target, Kroger, and Amazon are among our significant general merchandise retail competitors in the U.S.' Its risk factors: 'Higher energy and gasoline costs, inflation, levels of unemployment, healthcare costs, consumer debt levels, foreign-currency exchange rates, unsettled financial markets, weaknesses in housing and real estate markets, reduced consumer confidence, changes and uncertainties related to government fiscal, monetary and tax policies including changes in interest rates, tax rates, duties, tariffs, or other restrictions, sovereign debt crises, pandemics and other health crises, and other economic factors could adversely affect demand for our products and services'; ECOMMERCE is live (from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution') and its competition risk factor puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Costco; the other live themes are out of scope (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2023 10-K names the cloud once, as a service it buys ('Our IT systems and networks, or those managed by third parties such as cloud providers'); STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2023 10-K does not contain the word streaming; ENERGY_TRANSITION is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2023 10-K speaks of fuel as a retailer ('We also sell a substantial amount of gasoline, the demand for which could be impacted by concerns about climate change'), not of reserves or refining; CRYPTO is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2023 10-K does not mention crypto; GENAI is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', and the FY2023 10-K does not name artificial intelligence; GLP1 is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', and the FY2023 10-K names neither GLP-1 nor obesity drugs, though Costco sells food; Costco sells goods in its warehouses and online, and fuel at its gas stations); EV is live (from 2020-01-01, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail') and is on the watch list as well, for the gasoline Costco sells, on the FY2023 10-K's own words, with no dated evidence that the market prices it for Costco. durable franchise (obsolescence risk 2/5); price rich; +152% to EPP floor; model-vs-market gap -1.40; conservative 2yr -40%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 339.84,
+  "epp_gap_pct": 151.6,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.55,
+  "sca": 0.008,
+  "adj_composite": 2.358,
+  "market_composite": 3.76,
+  "adj_gap": -1.4,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -40.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 13.95,
+    "pe": 25.6,
+    "price": 357,
+    "desc": "EPS -0.7%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 16.84,
+    "pe": 31.5,
+    "price": 530,
+    "desc": "EPS +9.1%/yr (Q3 sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 18.14,
+    "pe": 35.6,
+    "price": 646,
+    "desc": "EPS +13.2%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 20.63,
+    "pe": 41.2,
+    "price": 850,
+    "desc": "EPS +20.7%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 151.6,
+   "adj_gap": -1.4,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 151.6,
+   "adj_gap": -1.28,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 151.6,
+   "adj_gap": -1.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 151.6,
+   "adj_gap": -1.41,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 151.6,
+   "adj_gap": -1.41,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 151.6,
+   "adj_gap": -1.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 123.6,
+   "adj_gap": -1.4,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 151.6,
+   "adj_gap": -1.4,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "COST (retrospective, 2024-08-09) ✕ AVOID — Ratio B infx (58.2% downside to Bear $357 / +-24.4% upside to Bull $646) | Adj composite 2.36 vs market 3.76: gap -1.40 [OVERVALUED] | +152% above the EPP floor $340 (24x FY24E $14.16) | Conservative 2-yr case: -40.0% total (-20.0%/yr) | At 60.4x FY24E the 15% hurdle price $1,131 sits above the BULL case; comparable sales +6.6% in Q3 FY24, forward sales +9.1% (no FY24 net sales guide in numbers, Q3 FY24 net sales); e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "CO59",
+   "published": "2015-10-14",
+   "title": "Costco FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983215000014/0000909832-15-000014-index.htm",
+   "supports": "five-year selected data, fiscal 2011-2015; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2015-10-13 18:50 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO65",
+   "published": "2016-10-12",
+   "title": "Costco FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983216000032/0000909832-16-000032-index.htm",
+   "supports": "five-year selected data, fiscal 2012-2016; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2016-10-11 19:26 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO71",
+   "published": "2017-10-18",
+   "title": "Costco FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983217000014/0000909832-17-000014-index.htm",
+   "supports": "five-year selected data, fiscal 2013-2017; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2017-10-17 21:17 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO76",
+   "published": "2018-10-05",
+   "title": "Costco Q4 FY2018 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312518293414/0001193125-18-293414-index.htm",
+   "supports": "Q4 FY18 and fiscal 2018 results",
+   "filed": "accepted 2018-10-04 17:17 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO77",
+   "published": "2018-10-26",
+   "title": "Costco FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983218000013/0000909832-18-000013-index.htm",
+   "supports": "five-year selected data, fiscal 2014-2018; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2018-10-26 09:21 ET (before the open)"
+  },
+  {
+   "id": "CO82",
+   "published": "2019-10-04",
+   "title": "Costco Q4 FY2019 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312519261698/0001193125-19-261698-index.htm",
+   "supports": "Q4 FY19 and fiscal 2019 results",
+   "filed": "accepted 2019-10-03 16:41 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO83",
+   "published": "2019-10-11",
+   "title": "Costco FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983219000019/0000909832-19-000019-index.htm",
+   "supports": "five-year selected data, fiscal 2015-2019; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2019-10-10 18:06 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO88",
+   "published": "2020-05-29",
+   "title": "Costco Q3 FY2020 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520154276/0001193125-20-154276-index.htm",
+   "supports": "Q3 FY20 results",
+   "filed": "accepted 2020-05-28 16:15 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO89",
+   "published": "2020-09-25",
+   "title": "Costco Q4 FY2020 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520253502/0001193125-20-253502-index.htm",
+   "supports": "Q4 FY20 and fiscal 2020 results",
+   "filed": "accepted 2020-09-24 17:12 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO90",
+   "published": "2020-10-07",
+   "title": "Costco FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983220000017/0000909832-20-000017-index.htm",
+   "supports": "five-year selected data, fiscal 2016-2020; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2020-10-06 19:07 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO92",
+   "published": "2020-12-11",
+   "title": "Costco Q1 FY2021 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520314970/0001193125-20-314970-index.htm",
+   "supports": "Q1 FY21 results",
+   "filed": "accepted 2020-12-10 16:57 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO93",
+   "published": "2021-03-05",
+   "title": "Costco Q2 FY2021 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312521069673/0001193125-21-069673-index.htm",
+   "supports": "Q2 FY21 results",
+   "filed": "accepted 2021-03-04 17:01 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO95",
+   "published": "2021-05-28",
+   "title": "Costco Q3 FY2021 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312521175491/0001193125-21-175491-index.htm",
+   "supports": "Q3 FY21 results",
+   "filed": "accepted 2021-05-27 17:03 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO96",
+   "published": "2021-09-24",
+   "title": "Costco Q4 FY2021 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312521280728/0001193125-21-280728-index.htm",
+   "supports": "Q4 FY21 and fiscal 2021 results",
+   "filed": "accepted 2021-09-23 16:30 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO97",
+   "published": "2021-10-06",
+   "title": "Costco FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983221000014/0000909832-21-000014-index.htm",
+   "supports": "statement of income, fiscal 2019-2021 (no five-year table); segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2021-10-05 20:49 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO98",
+   "published": "2021-12-10",
+   "title": "Costco Q1 FY2022 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312521352764/0001193125-21-352764-index.htm",
+   "supports": "Q1 FY22 results",
+   "filed": "accepted 2021-12-09 17:07 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO101",
+   "published": "2022-05-27",
+   "title": "Costco Q3 FY2022 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312522161034/0001193125-22-161034-index.htm",
+   "supports": "Q3 FY22 results",
+   "filed": "accepted 2022-05-26 16:26 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO103",
+   "published": "2022-10-05",
+   "title": "Costco FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983222000021/0000909832-22-000021-index.htm",
+   "supports": "statement of income, fiscal 2020-2022 (no five-year table); segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2022-10-04 21:59 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO104",
+   "published": "2022-12-09",
+   "title": "Costco Q1 FY2023 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983222000029/0000909832-22-000029-index.htm",
+   "supports": "Q1 FY23 results",
+   "filed": "accepted 2022-12-08 18:48 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO107",
+   "published": "2023-05-26",
+   "title": "Costco Q3 FY2023 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000025/0000909832-23-000025-index.htm",
+   "supports": "Q3 FY23 results",
+   "filed": "accepted 2023-05-25 16:22 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO109",
+   "published": "2023-10-11",
+   "title": "Costco FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000042/0000909832-23-000042-index.htm",
+   "supports": "statement of income, fiscal 2021-2023 (no five-year table); segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2023-10-10 19:13 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO108",
+   "published": "2023-09-27",
+   "title": "Costco Q4 FY2023 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000038/0000909832-23-000038-index.htm",
+   "supports": "Q4 FY23 and fiscal 2023 results",
+   "filed": "accepted 2023-09-26 16:37 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO110",
+   "published": "2023-12-15",
+   "title": "Costco Q1 FY2024 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000062/0000909832-23-000062-index.htm",
+   "supports": "Q1 FY24 results; the special cash dividend of $15 per share",
+   "filed": "accepted 2023-12-14 16:39 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO111",
+   "published": "2024-03-08",
+   "title": "Costco Q2 FY2024 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000012/0000909832-24-000012-index.htm",
+   "supports": "Q2 FY24 results",
+   "filed": "accepted 2024-03-07 16:37 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO113",
+   "published": "2024-05-31",
+   "title": "Costco Q3 FY2024 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000026/0000909832-24-000026-index.htm",
+   "supports": "Q3 FY24 results",
+   "filed": "accepted 2024-05-30 16:26 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO114",
+   "published": "2024-07-11",
+   "title": "Costco 8-K, membership fee increase of July 10, 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000036/0000909832-24-000036-index.htm",
+   "supports": "the membership fee increase effective September 1, 2024 (words)",
+   "filed": "accepted 2024-07-10 16:19 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO112",
+   "published": "2024-04-11",
+   "title": "Costco 8-K, dividend of April 10, 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000020/0000909832-24-000020-index.htm",
+   "supports": "the quarterly dividend raised to $1.16",
+   "filed": "accepted 2024-04-10 16:38 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO0",
+   "published": "2024-08-09",
+   "title": "Yahoo Finance daily prices, COST and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/COST/history",
+   "supports": "close $854.93 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

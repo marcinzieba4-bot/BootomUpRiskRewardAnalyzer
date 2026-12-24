@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  NOVO B  ·  Novo Nordisk A/S  ·  DKK 449.25  ·  RETROSPECTIVE as of 2021-04-16
+  Signal: ◐ WATCHLIST   Ratio B: 1.15x   Adj gap: -1.83  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2021-04-16; latest print Q4 2020 (2021-02-03)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT SALES BRIDGE  (FY2021E sales, DKK bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Diabetes & Obesity care   DKK  111.261  DKK 111.261  DKK 128.518    +0.000    +17.257
+    +5.0% sales in FY20
+  Biopharm                  DKK   19.494  DKK 19.494  DKK 22.517    +0.000    +3.023
+    -1.3% sales in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     DKK  130.755  DKK 130.755  DKK 151.035    +0.000    +20.280
+  FY2021E = FY20 DKK 126.946B × (1 + 3.0%: the outlook's sales growth as reported, 1-5%); split pro rata to FY20 sales by segment, DKK bn
+  Q4 2020 (2021-02-03): sales DKK 32.138B -0.9%; Diabetes and Obesity care +1.6%, Biopharm -14.1%;
+  gross margin 82.52% (-72.7bp), operating margin 34.78% (-184.5bp); EPS DKK 4.01 vs DKK 3.70
+  Q4 2020: Diabetes and Obesity care DKK 27,767M vs DKK 27,330M, Biopharm DKK 4,371M vs DKK 5,087M, operating profit DKK 11,178M vs DKK 11,873M, profit before income taxes DKK 12,002M vs DKK 11,079M
+  FY21 outlook, Financial report for the period 1 January 2020 to 31 December 2020 (2021-02-03): sales 5-9% in local currencies, about 1-5% in kroner: 'at CER | 5% to 9%'; shown only: 'Operating profit growth at CER | 4% to 8%'; 'as reported | Around 6 percentage points lower'; 'Financial items (net) | Gain of around DKK 0.7 billion'; 'Effective tax rate | 20% to 22%'
+
+  FY2021E EPS check:  DKK 130.755B × 41.9% pre-tax × (1−20.7%) ÷ 2.340B  =  DKK 18.55  (FY2021E: no EPS guide (the outlook guides operating profit, financial items and tax), FY20's DKK 18.01 stands)
+  FY2023E BEAR check: DKK 130.755B × 41.9% ÷ 2.237B  =  DKK 19.40  (scenario DKK 18.01)
+  FY2023E BULL check: DKK 151.035B × 42.3% ÷ 2.237B  =  DKK 22.62  (scenario DKK 22.99)
+  Every 1pp of pre-tax margin ≈ DKK 0.44 EPS ≈ DKK 9.48/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Diabetes & Obesity care growth      -2.0%    ≥6.0%   ≥14.0%   ≥24.0%     +1.6%  ⚠ BEAR  █░░░
+  Biopharm growth                     -4.0%    ≥4.0%   ≥12.0%   ≥34.0%    -14.1%  ⚠ BEAR  █░░░
+  Total sales growth                  -4.0%    ≥5.0%   ≥14.0%   ≥27.0%     -0.9%  ⚠ BEAR  █░░░
+  Gross margin change               -420.0bp  ≥-180.0bp  ≥60.0bp  ≥240.0bp   -72.7bp  ◦ BASE  ██░░
+  Operating margin change           -120.0bp  ≥-50.0bp  ≥20.0bp  ≥210.0bp  -184.5bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.30 / 4.00
+  Market composite:   3.14 / 4.00  (back-solved from DKK 449.25 + 15% hurdle)
+  SCA adjustment:    +0.01  ·  EPP-distance adj +0.00  →  Adj composite 1.31  →  Gap -1.83  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 sales +4.0%; Q4 Diabetes and Obesity care +1.6%, Biopharm -14.1%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 24.9x FY21E vs a 21.4x 10-yr median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY21 local-currency sales outlook +5-9% vs a 6.3% 9-yr median  (+0.07 × 20%  =  +0.014)
+    +  dividend DKK 9.10 a share for the last full year; a new share repurchase programme of up to DKK 17 billion for the coming 12 months (in BASE as net buyback)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Diabetes & Obesity care growth       +1.6%     -2.0%   -3.6%  Insulin competition, prices and currency
+  Biopharm growth                     -14.1%     -4.0%  +10.1%  NovoSeven and growth hormone sales fall
+  Total sales growth                   -0.9%     -4.0%   -3.1%  Volumes and currency turn together
+  Gross margin change                -72.7bp  -420.0bp  -347.3bp  Mix, prices and currency cut gross ma…
+  Operating margin change           -184.5bp  -120.0bp  +64.5bp  Sales force and R&D costs outrun sales
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers healt…
+
+  Bear composite:  1.00  →  Bear scenario price: ~DKK 371.93  (model)  /  DKK 325.98 (defined)
+  Bear probability (proxy model):  68.8%
+
+  KEY TRIGGER: Diabetes and Obesity care sales growth went from +3.5% (Q3 2020) to +1.6% (Q4 2020);
+  the bear case needs Biopharm (-14.1% now) and the operating margin
+  (-184.5bp now) to give way as well. Diabetes and Obesity care is about 90% of sales;
+  the bear needs its growth and the margin to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          DKK 18.01  (FY2021E: no EPS guide (the outlook guides operating profit, financial items and tax), FY20's DKK 18.01 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2011 17.0x, 2012 17.0x, 2013 18.3x, 2014 20.0x, 2015 20.9x, 2016 14.8x, 2017 15.0x, 2018 16.8x, 2019 18.4x, 2020 19.5x, 2021 23.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     DKK 324.18/share
+  Current DKK 449.25 vs Updated EPP DKK 324.18:  +39%  moderate distance to floor
+  Bear DKK 325.98 vs Updated EPP DKK 324.18:  +1%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Diabetes & Obesity care growth               6.0       +4.4   BASE floor (vs +2 now)
+  Biopharm growth                              4.0      +18.1   BASE floor (vs -14 now)
+  Total sales growth                           5.0       +5.9   BASE floor (vs -1 now)
+  Gross margin change                       -180.0     -107.3   BASE floor (vs -73 now)
+  Operating margin change                    -50.0     +134.5   BASE floor (vs -184 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   DKK 18.01 × (1+7.2%)² = DKK 20.70
+  At 21x P/E (conservative):  DKK 434.78/share
+  + Cumul. dividends (2yr):  +DKK 18.75/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     DKK 434.78  (▼14.47 from DKK 449.25)
+  Conservative total return:  +1% over 2yr  = +0%/yr
+
+  7.2% EPS growth is what is left once the premium multiple (24.9x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2023E EPS of DKK 20.50,
+  i.e. 6.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        DKK 400.20  –  DKK 467.90  (at 72th pct of range)
+  Annual dividend:      DKK 9.10/share  (yield 2.0%)
+  Realized vol (1yr):   23% annualized
+  Beta vs broad market: 0.13
+  1-sigma range (1yr):  DKK 344.57  –  DKK 553.93  (DKK 449.25 ± 23%)
+  2-sigma range (1yr):  DKK 239.90  –  DKK 658.60
+  ────────────────────────────────────────────────────────────
+  Bear DKK 325.98 requires:  ~1.2σ price move  (within normal vol range)
+  A health care company with a 0.1 beta: the stock is +12% off its August
+  low while Diabetes and Obesity care sales growth went from +3.5% (Q3 2020) to +1.6% (Q4 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       18.01  18.1x  DKK  325.98    68.8%      4.0%   +64.8pp  EPS +0.0%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE       21.48  21.4x  DKK  459.67    23.3%     13.9%    +9.4pp  EPS +9.2%/yr (FY21 LC sales outlook + margin + buyback); P/E at its 10-yr median
+  BULL       22.99  24.2x  DKK  556.36     6.7%     48.5%   -41.8pp  EPS +13.0%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      28.07  26.3x  DKK  738.24     1.3%     33.6%   -32.4pp  EPS +24.8%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): DKK 377.67  /  Market EV: DKK 594.89  /  Current: DKK 449.25
+  Conservative EV (2yr, ④): DKK 434.78 + DKK 18.75 divs = DKK 453.52 total value
+  Downside (→ Bear DKK 325.98): 27.4%   Upside (→ Bull DKK 556.36): 23.8%   Ratio B 1.15x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from DKK 449.25 the market needs DKK 594.13 in two years —
+  above the BULL case. That is a market composite of 3.14 against a model
+  read of 1.31: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.15x     +39%    -1.83  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.61x     +39%    -1.27  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     3.35x     +39%    -2.16  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.92x     +39%    -1.71  OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.47x     +39%    -1.93  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.15x     +39%    -1.53  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.15x     +19%    -1.83  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.15x     +39%    -1.39  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 results: Financial statement for the first three months of 2021, 5 May 2021 — the next read on Diabetes and Obesity care sales (+1.6% now) and the outlook
+  (2) Gross margin — -72.7bp in Q4 2020: production costs and product mix against currency
+  (3) The FY21 outlook — sales 5-9% in local currencies (2021-02-03); operating profit guided too, no EPS
+  (4) Operating margin — 34.78% in Q4 2020 (-184.5bp): sales force and R&D spending against the gross margin
+  (5) Capital return at 25x — a dividend of DKK 9.10 a share for the last full year; a new share repurchase programme of up to DKK 17 billion for the coming 12 months (NN82): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor DKK 324.18  |  ADD below ~DKK 390.72  |  TRIM above DKK 556.36
+════════════════════════════════════════════════════════════════════════
+

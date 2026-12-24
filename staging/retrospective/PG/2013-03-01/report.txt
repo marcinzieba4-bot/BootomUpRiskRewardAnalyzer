@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  PG  ·  The Procter & Gamble Company  ·  $76.49  ·  RETROSPECTIVE as of 2013-03-01
+  Signal: ◉ BUY   Ratio B: 0.39x   Adj gap: -0.58  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2013-03-01; latest print Q2 FY13 (2013-01-25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenues, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Beauty                    $    20.3  $  20.3  $  23.7      +0.0      +3.4
+    +1.9% revenues in FY12
+  Grooming                  $     8.4  $   8.4  $   9.7      +0.0      +1.3
+    +1.1% revenues in FY12
+  Health Care               $    12.4  $  12.4  $  14.5      +0.0      +2.1
+    +3.2% revenues in FY12
+  Fabric Care and Home Car  $    27.3  $  27.3  $  31.8      +0.0      +4.5
+    +2.7% revenues in FY12
+  Baby Care and Family Car  $    16.5  $  16.5  $  19.2      +0.0      +2.7
+    +5.7% revenues in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    84.9  $  84.9  $  98.9      +0.0     +14.0
+  FY2013E = FY12 $83.68B × (1 + 1.5%: the Q2 FY13 release's FY13 net sales growth 1-2%); split pro rata to FY12 segment net sales (the segment results note)
+  Q2 FY13 (2013-01-25): net sales $22.18B +2.0%; organic sales +3.0%, organic volume +2.0%;
+  gross margin 50.94% (+84.0bp); operating margin 20.26% (+793.0bp); EPS $1.39 vs $0.56
+  Activity: net sales $22,175M vs $21,744M a year earlier (+2% as reported, the release's table); continuing operations, the year-ago quarter as the filing restates it; organic sales +3% and organic volume +2% (the release's reconciliation and the sales information table); gross margin 50.94% (+84bp), operating income $4,492M, a 20.26% operating margin (+793bp; GAAP, as the statement prints it); EPS diluted $1.39 vs $0.56 from continuing operations
+  FY13: BASE takes the Q2 FY13 release's next-quarter organic sales range: 'P&G is estimating net and organic sales growth in the range of three percent to four percent for the January – March quarter.'; fiscal year: 'The Company is increasing its organic sales growth guidance to a range of three percent to four percent for the fiscal year from a previous range of two percent to four percent.' (Q2 FY13 release); no operating margin guide; EPS $3.99 from the 8-K of 2013-02-21: 'Core EPS | $3.94 to $4.04 | $3.85' (diluted: 'Diluted Net Earnings Per Share - Continuing Operations | $3.92 to $4.04 | $3.12')
+
+  FY2013E EPS check:  $84.9B × 15.3% pre-tax × (1−27.1%) ÷ 2.919B  =  $3.24  (FY2013E: EPS guide, the 8-K of 2013-02-21's core EPS $3.94-4.04, midpoint (the figure excluding the announced one-offs, the ACN rule; diluted $3.92-4.04) = $3.99)
+  FY2015E BEAR check: $84.9B × 15.3% ÷ 2.950B  =  $3.20  (scenario $3.95)
+  FY2015E BULL check: $98.9B × 15.7% ÷ 2.950B  =  $3.83  (scenario $4.84)
+  Every 1pp of pre-tax margin ≈ $0.21 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic sales growth                +3.0%    ≥5.0%    ≥8.0%    ≥8.0%     +3.0%  ⚠ BEAR  █░░░
+  Organic volume growth               +3.0%    ≥5.0%    ≥7.0%   ≥10.0%     +2.0%  ⚠ BEAR  █░░░
+  Net sales growth                   -10.0%   ≥-2.0%    ≥6.0%   ≥20.0%     +2.0%  ◦ BASE  ██░░
+  Gross margin change               -600.0bp  ≥-250.0bp  ≥90.0bp  ≥410.0bp   +84.0bp  ◦ BASE  ██░░
+  Operating margin change           -760.0bp  ≥-340.0bp  ≥90.0bp  ≥420.0bp  +793.0bp  ★ XBULL  ████
+  Disruption: none live in scope     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.90 / 4.00
+  Market composite:   2.53 / 4.00  (back-solved from $76 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj +0.00  →  Adj composite 1.94  →  Gap -0.58  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 net sales +3.2%; Q2 organic sales +3%, organic volume +2%, gross margin 50.94% (+84bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 19.2x FY13E vs a 19.9x 10-yr median (45th percentile of its own range)  (+0.08 × 25%  =  +0.020)
+    -  Growth vs own history: Q3 FY13 organic sales guide +3-4% vs a 9.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY12 free cash flow $9.32B, dividend $2.25 a year, treasury purchases $4,024M in FY12 (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic sales growth                 +3.0%     +3.0%   +0.0%  Pricing stops covering lost volume
+  Organic volume growth                +2.0%     +3.0%   +1.0%  Consumers trade down to private label
+  Net sales growth                     +2.0%    -10.0%  -12.0%  The dollar and volume both turn again…
+  Gross margin change                +84.0bp  -600.0bp  -684.0bp  Commodity costs outrun pricing and sa…
+  Operating margin change           +793.0bp  -760.0bp  -1553.0bp  Marketing and overhead do not come do…
+  Disruption: none live in scope      +2.0/4    +1.0/4  -1.0/4  A registry theme comes to cover consu…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$71  (model)  /  $63 (defined)
+  Bear probability (proxy model):  23.0%
+
+  KEY TRIGGER: organic sales growth went from +2.0% (Q1 FY13) to +3.0% (Q2 FY13);
+  the bear case needs organic volume (+2.0% now) and net sales
+  (+2.0% now) to give way as well. Brands, pricing and productivity carry the margin; the bear needs
+  volume losses that pricing and savings cannot cover.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.99  (FY2013E: EPS guide, the 8-K of 2013-02-21's core EPS $3.94-4.04, midpoint (the figure excluding the announced one-offs, the ACN rule; diluted $3.92-4.04) = $3.99)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2003 21.1x, 2004 21.9x, 2005 20.9x, 2006 19.9x, 2007 18.2x, 2008 17.1x, 2009 13.2x, 2010 15.3x, 2011 15.2x, 2012 15.3x, 2013 17.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $68/share
+  Current $76 vs Updated EPP $68:  +13%  moderate distance to floor
+  Bear $63 vs Updated EPP $68:  -7%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic sales growth                         5.0       +2.0   BASE floor (vs +3 now)
+  Organic volume growth                        5.0       +3.0   BASE floor (vs +2 now)
+  Net sales growth                            -2.0       -4.0   BASE floor (vs +2 now)
+  Gross margin change                       -250.0     -334.0   BASE floor (vs +84 now)
+  Operating margin change                   -340.0    -1133.0   BASE floor (vs +793 now)
+  Disruption: none live in scope               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.99 × (1+1.0%)² = $4.07
+  At 19x P/E (conservative):  $77/share
+  + Cumul. dividends (2yr):  +$4.63/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $77  (▲1 from $76)
+  Conservative total return:  +7% over 2yr  = +4%/yr
+
+  At 19.2x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2015E EPS of $3.78,
+  i.e. -2.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $59.07  –  $77.77  (at 93th pct of range)
+  Annual dividend:      $2.25/share  (yield 2.9%)
+  Realized vol (1yr):   13% annualized
+  Beta vs broad market: 0.53
+  1-sigma range (1yr):  $66  –  $87  ($76 ± 13%)
+  2-sigma range (1yr):  $56  –  $97
+  ────────────────────────────────────────────────────────────
+  Bear $63 requires:  ~1.3σ price move  (within normal vol range)
+  A branded consumer products company with a 0.5 beta: the stock is +29% off its June
+  low while organic sales growth went from +2.0% (Q1 FY13) to +3.0% (Q2 FY13).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.95  15.9x  $     63    23.0%      8.7%   +14.2pp  EPS -0.5%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct
+  BASE        4.23  19.9x  $     84    57.5%     30.5%   +27.0pp  EPS +3.0%/yr (Q3 organic guide + margin + buyback); P/E at its 10-yr median
+  BULL        4.84  22.9x  $    111    16.5%     51.1%   -34.7pp  EPS +10.1%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.74  24.1x  $    138     3.1%      9.7%    -6.5pp  EPS +19.9%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $85  /  Market EV: $101  /  Current: $76
+  Conservative EV (2yr, ④): $77 + $4.63 divs = $82 total value
+  Downside (→ Bear $63): 17.6%   Upside (→ Bull $111): 45.1%   Ratio B 0.39x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $76 the market needs $101 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.53 against a model
+  read of 1.94: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.39x     +13%    -0.58  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.26x     +13%    -0.24  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.79x     +13%    -1.14  OVERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.31x     +13%    -0.49  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.49x     +13%    -0.69  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.39x     +13%    -0.28  MODESTLY OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.39x      -4%    -0.38  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.39x     +13%    -0.30  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY13 print (late April) — the next read on organic sales (+3.0% now) and organic volume (+2.0% now)
+  (2) Margins — gross +84.0bp and operating +793.0bp in Q2 FY13: commodities, pricing and productivity
+  (3) The FY13 outlook — EPS $3.99 (guided); organic sales 3-4% (Q3 organic guide); no operating margin guide
+  (4) Free cash flow — FY12 total operating activities $13,284M less capital expenditures $3,964M (the statement of cash flows)
+  (5) Capital return at 19x — treasury purchases $4,024M in FY12 (the statement of cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $68  |  ADD below ~$71  |  TRIM above $111
+════════════════════════════════════════════════════════════════════════
+

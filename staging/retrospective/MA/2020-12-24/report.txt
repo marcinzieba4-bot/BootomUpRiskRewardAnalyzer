@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  MA  ·  Mastercard Incorporated  ·  $336.00  ·  RETROSPECTIVE as of 2020-12-24
+  Signal: ✕ AVOID   Ratio B: 11.68x   Adj gap: -2.09  [OVERVALUED]
+  Point-in-time: 28 sources, latest published 2020-12-24; latest print Q3 2020 (Oct 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Domestic assessments          $  5.82  $ 5.82  $ 7.46    +0.00    +1.64
+    +10.5% revenue in FY19
+  Cross-border volume fees      $  4.82  $ 4.82  $ 6.17    +0.00    +1.35
+    +13.2% revenue in FY19
+  Transaction processing        $  7.27  $ 7.27  $ 9.32    +0.00    +2.05
+    +14.6% revenue in FY19
+  Other revenues                $  3.54  $ 3.54  $ 4.54    +0.00    +1.00
+    +23.2% revenue in FY19
+  Rebates and incentives        $ -6.96  $-6.96  $-8.91    +0.00    -1.95
+    +17.7% revenue in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 14.49  $14.49  $18.58    +0.00    +4.09
+  FY2020E = FY19 $16.883B × (1 − 14.1%: the Q3 2020 net revenue growth (no FY20 revenue guide in numbers), YoY, applied to the year); split pro rata to FY19 gross revenue by type (domestic assessments, cross-border volume fees, transaction processing, other revenues), less rebates and incentives (FY2019 10-K's revenue analysis; growth on FY18)
+  Q3 2020 (Oct 28): net revenues $3.837B -14.1% YoY (+15.1% QoQ); receivables -5.7%; operating expenses ex special items -4.4%;
+  net-to-gross 64.65% (-347.5bp); operating margin 54.86% (-457.5bp); EPS $1.51 vs $2.07
+  Revenue: net revenue $3,837.0M vs $4,467.0M a year earlier, $3,335.0M the quarter before; gross revenue $5,935M vs $6,557M (the 10-Q's revenue table, its own year-ago column); no special item in either quarter's operating expenses (the release's reconciliation); accounts receivable $2,357.0M (2020-09-30) vs $2,500.0M a year earlier (2019-09-30); diluted EPS $1.51 vs $2.07 as reported (GAAP: from the Q2 2019 release the company's non-GAAP EPS also excludes gains and losses on equity investments, which recur; its figures $1.60 vs $2.15); diluted weighted average shares 1005M (the release rounds to millions)
+  FY20: no outlook in numbers in any filing; the Q3 2020 release files no presentation ('A live audio webcast of this call, along with presentation slides, can also be accessed through the Investor Relations section of the company’s website at investor.mastercard.com.': the slides were posted, not filed), so it gives no field: the latest quarter's net revenue growth stands in (the UNP rule), the last full year's EPS stands (the rollover rule), and there is no guided margin step; the investment community meetings' longer-term objectives are multi-year and add nothing
+
+  FY2020E EPS check:  $14.490B × 57.6% pre-tax × (1−16.6%) ÷ 1.005B  =  $6.93  (FY2020E: no EPS guide in numbers, FY19's $7.94 stands)
+  FY2022E BEAR check: $14.490B × 57.6% ÷ 0.950B  =  $7.34  (scenario $7.94)
+  FY2022E BULL check: $18.580B × 58.0% ÷ 0.950B  =  $9.47  (scenario $11.66)
+  Every 1pp of pre-tax margin ≈ $0.120 EPS ≈ $3.13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         +8.0%    ≥11.0%    ≥15.0%    ≥19.0%    -14.1%  ⚠ BEAR  █░░░
+  Net-to-gross revenue change         -660.0bp  ≥-540.0bp  ≥-410.0bp   ≥50.0bp  -347.5bp  ▲ BULL  ███░
+  Opex growth less revenue             +20.0pp    ≤9.0pp   ≤-2.0pp   ≤-9.0pp    +9.7pp  ⚠ BEAR  █░░░
+  Receivables growth less revenue      +28.0pp   ≤17.0pp    ≤5.0pp   ≤-7.0pp    +8.4pp  ◦ BASE  ██░░
+  Operating margin change (excl. special items)  -1440.0bp  ≥-630.0bp  ≥190.0bp  ≥700.0bp  -457.5bp  ◦ BASE  ██░░
+  Crypto: disintermediation of card payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   3.74 / 4.00  (back-solved from $336.00 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.65  →  Gap -2.09  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 net revenues +12.9%, 67.6% of gross revenues kept after rebates and incentives; Q3 64.65% (-348bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 42.3x FY20E vs a 26.0x 10-yr median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q3 2020 net revenue growth (no FY20 revenue guide in numbers) -14.1% vs a 12.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and cash equivalents $10.225B, long-term debt $12,574.0M (Q3 2020), FY19 free cash flow $7.455B (net cash provided by operating activities $8,183M less purchases of property and equipment and capitalized software $728M), dividend $1.60 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        -14.1%     +8.0%  +22.1%  Spending and cross-border travel slow…
+  Net-to-gross revenue change         -347.5bp  -660.0bp  -312.5bp  Rebates and incentives take more of g…
+  Opex growth less revenue              +9.7pp   +20.0pp  +10.3pp  Marketing and personnel do not slow w…
+  Receivables growth less revenue       +8.4pp   +28.0pp  +19.6pp  Customers pay more slowly: collection…
+  Operating margin change (excl. special items)  -457.5bp  -1440.0bp  -982.5bp  Operating leverage works in reverse
+  Crypto: disintermediation of card payments    +2.0/4    +1.0/4  -1.0/4  Payments move to crypto rails that by…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$166.63  (model)  /  $147.68 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: revenue went from -18.9% (Q2 2020) to -14.1% YoY (Q3 2020), +15.1% on the quarter before;
+  the bear case needs rebates and incentives taking more of gross revenues (-347.5bp now)
+  and receivables (+8.4pp against revenue) giving way. A spending slowdown shows up in gross dollar volume and cross-border volume first;
+  the bear needs it in processed transactions as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.94  (FY2020E: no EPS guide in numbers, FY19's $7.94 stands)
+  Min viable P/E at panic:          22x  [median of calendar-year P/E lows: 2010 15.9x, 2011 11.8x, 2012 15.4x, 2013 19.5x, 2014 22.2x, 2015 23.5x, 2016 21.4x, 2017 22.9x, 2018 23.4x, 2019 22.8x, 2020 25.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $174.68/share
+  Current $336.00 vs Updated EPP $174.68:  +92%  ⚠ far above floor — large drawdown room
+  Bear $147.68 vs Updated EPP $174.68:  -15%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                11.0      +25.1   BASE floor (vs -14 now)
+  Net-to-gross revenue change                 -540.0     -192.5   BASE floor (vs -348 now)
+  Opex growth less revenue                       9.0       -0.7   BASE floor (vs +10 now)
+  Receivables growth less revenue               17.0       +8.6   BASE floor (vs +8 now)
+  Operating margin change (excl. special items)          -630.0     -172.5   BASE floor (vs -458 now)
+  Crypto: disintermediation of card payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.94 × (1+0.0%)² = $7.94
+  At 26x P/E (conservative):  $206.44/share
+  + Cumul. dividends (2yr):  +$3.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $206.44  (▼129.56 from $336.00)
+  Conservative total return:  -38% over 2yr  = -19%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (42.3x)
+  mean-reverts to 26x. Breakeven at 26x needs FY2022E EPS of $12.80,
+  i.e. 26.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $199.99  –  $367.25  (at 81th pct of range)
+  Annual dividend:      $1.60/share  (yield 0.5%)
+  Realized vol:         48% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.22
+  1-sigma range (1yr):  $173.04  –  $498.96  ($336.00 ± 48%)
+  2-sigma range (1yr):  $10.08  –  $661.92
+  ────────────────────────────────────────────────────────────
+  Bear $147.68 requires:  ~1.2σ price move  (within normal vol range)
+  A payments network whose revenue follows consumer spending: the stock is +65% off its March
+  low (52 weeks) while revenue went from -18.9% (Q2 2020) to -14.1% YoY (Q3 2020), +15.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        7.94   18.6x  $ 147.68    26.1%      1.3%   +24.8pp  EPS +0.0%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        6.25   26.0x  $ 162.50    55.2%      4.4%   +50.7pp  EPS -11.3%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       11.66   30.2x  $ 352.13    15.8%     15.4%    +0.4pp  EPS +21.2%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.76   35.1x  $ 482.98     3.0%     78.9%   -75.9pp  EPS +31.7%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $198.17  /  Market EV: $444.43  /  Current: $336.00
+  Conservative EV (2yr, ④): $206.44 + $3.30 divs = $209.74 total value
+  Downside (→ Bear $147.68): 56.0%   Upside (→ Bull $352.13): 4.8%   Ratio B 11.68x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $336.00 the market needs $444.36 in two years —
+  above the BULL case. That is a market composite of 3.74 against a model
+  read of 1.65: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      11.68x     +92%    -2.09  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.17x     +92%    -1.49  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +92%    -2.10  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          6.87x     +92%    -1.97  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         34.11x     +92%    -2.12  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            11.68x     +92%    -1.79  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                11.68x     +69%    -2.09  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   11.68x     +92%    -1.79  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2020 print — revenue against the Q3 2020 net revenue growth (no FY20 revenue guide in numbers): -14.1% YoY
+  (2) Rebates and incentives — 64.7% of gross revenues kept in Q3 2020 (-347.5bp YoY): pricing, what must hold if volume does not
+  (3) Gross dollar volume, processed transactions and cross-border volume — the drivers of assessments and operations fees, in each release (Q3 2020: see the revenue line)
+  (4) Receivables — -5.7% against revenue -14.1% in Q3 2020 (+8.4pp): customers paying more slowly would show here first
+  (5) Capital structure at 42x — dividend $0.40 a quarter, declared December 3, 2019 (the FY2019 10-K, the first filing that states it)
+  ✕ AVOID  |  EPP floor $174.68  |  ADD below ~$138.12  |  TRIM above $352.13
+════════════════════════════════════════════════════════════════════════
+

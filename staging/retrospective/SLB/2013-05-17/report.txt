@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  SLB  ·  Schlumberger Limited  ·  $75.74  ·  RETROSPECTIVE as of 2013-05-17
+  Signal: ◉ BUY   Ratio B: 0.65x   Adj gap: +0.45  [MODESTLY UNDERVALUED]
+  Point-in-time: 16 sources, latest published 2013-05-17; latest print Q1 2013 (2013-04-19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenues, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Reservoir Characterizati  $    12.3  $  12.3  $  16.9      +0.0      +4.6
+    +15.1% revenues in FY12
+  Drilling                  $    17.1  $  17.1  $  23.6      +0.0      +6.5
+    +15.2% revenues in FY12
+  Production                $    16.0  $  16.0  $  22.0      +0.0      +6.0
+    +13.2% revenues in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    45.4  $  45.4  $  62.5      +0.0     +17.1
+  FY2013E = FY12 $42.15B × (1 + 7.6%: no Q2 2013 revenue guide, Q1 2013 revenue as reported, applied to the year); split pro rata to FY12 revenue by product group, $M (SL52)
+  Q1 2013 (2013-04-19): total revenue $10.67B +7.6%; Oilfield Services in North America -4%, outside it +14%;
+  Oilfield Services pretax margin 18.99% (-59.9bp); pretax margin 16.60% (-56.0bp); EPS $1.01 vs $0.96, before charges and credits
+  Activity: Oilfield Services revenue $10,668M vs $9,918M (Latin America $1,904M, Europe/CIS/Africa $2,851M, Middle East & Asia $2,505M); Reservoir Characterization $2,803M, Production $3,785M, Drilling $4,132M; charges: before a $92M pretax currency devaluation loss in Venezuela; Q1 2012 before $15M of pretax merger and integration costs, without Distribution; with charges and credits $0.94 vs $0.95; gross margin with any charges 20.87% (-38.8bp)
+  FY13: no EPS, revenue or margin guide in numbers (BASE takes Q1 2013 revenue growth); the Q1 2013 release's outlook, in words, display only: 'As a result, we continue to see strong and consistent growth in line with our expectations in key regions that include Sub-Sahara Africa, Russia, the Middle East, China and Australia.'
+
+  FY2013E EPS check:  $45.4B × 17.4% pre-tax × (1−23.7%) ÷ 1.340B  =  $4.51  (FY2013E: no EPS guide in numbers, FY12's $4.17 before charges and credits stands)
+  FY2015E BEAR check: $45.4B × 17.4% ÷ 1.379B  =  $4.38  (scenario $1.59)
+  FY2015E BULL check: $62.5B × 17.8% ÷ 1.379B  =  $6.16  (scenario $6.17)
+  Every 1pp of pre-tax margin ≈ $0.26 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  North America revenue              -80.0%  ≥-30.0%   ≥20.0%   ≥49.0%     -4.0%  ◦ BASE  ██░░
+  Revenue outside North America      -57.0%  ≥-22.0%   ≥13.0%   ≥30.0%    +14.0%  ▲ BULL  ███░
+  Revenue growth                     -58.0%  ≥-22.0%   ≥15.0%   ≥34.0%     +7.6%  ◦ BASE  ██░░
+  Oilfield Services margin change   -1500.0bp  ≥-620.0bp  ≥260.0bp  ≥530.0bp   -59.9bp  ◦ BASE  ██░░
+  Pretax margin change              -1270.0bp  ≥-500.0bp  ≥270.0bp  ≥640.0bp   -56.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   1.89 / 4.00  (back-solved from $76 + 15% hurdle)
+  SCA adjustment:    +0.14  ·  EPP-distance adj +0.00  →  Adj composite 2.34  →  Gap +0.45  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 revenue +14.0%, Reservoir Characterization +15.1%, Drilling +15.2%, Production +13.2%; Q1 Oilfield Services margin 18.99% (-60bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 18.2x FY13E vs a 21.3x 10-yr median (22nd percentile of its own range)  (+0.47 × 25%  =  +0.117)
+    -  Growth vs own history: no Q2 2013 revenue guide, Q1 2013 revenue as reported +7.6% vs a 17.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Net debt $5.27B at March 31, 2013 (the release's own measure), dividend $1.25 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  North America revenue                -4.0%    -80.0%  -76.0%  Gas drilling in the US and Canada falls
+  Revenue outside North America       +14.0%    -57.0%  -71.0%  Overseas spending follows oil prices
+  Revenue growth                       +7.6%    -58.0%  -65.6%  Customers cut exploration and drilling
+  Oilfield Services margin change    -59.9bp  -1500.0bp  -1440.1bp  Pricing falls faster than costs
+  Pretax margin change               -56.0bp  -1270.0bp  -1214.0bp  Seismic and fixed costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers oilfield services
+
+  Bear composite:  1.00  →  Bear scenario price: ~$53  (model)  /  $26 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: North America revenue went from -3.0% (Q4 2012) to -4.0% (Q1 2013);
+  the bear case needs customers' drilling budgets to fall far enough that revenue outside North
+  America (+14.0% now) and the pretax margin (-56.0bp now) give way. Demand follows
+  the oil and gas industry's expenditures, by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.17  (FY2013E: no EPS guide in numbers, FY12's $4.17 before charges and credits stands)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2003 31.2x, 2004 26.0x, 2005 19.0x, 2006 17.0x, 2007 13.5x, 2008 8.4x, 2009 12.7x, 2010 18.1x, 2011 16.0x, 2012 14.3x, 2013 16.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $67/share
+  Current $76 vs Updated EPP $67:  +14%  moderate distance to floor
+  Bear $26 vs Updated EPP $67:  -61%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  North America revenue                      -30.0      -26.0   BASE floor (vs -4 now)
+  Revenue outside North America              -22.0      -36.0   BASE floor (vs +14 now)
+  Revenue growth                             -22.0      -29.6   BASE floor (vs +8 now)
+  Oilfield Services margin change           -620.0     -560.1   BASE floor (vs -60 now)
+  Pretax margin change                      -500.0     -444.0   BASE floor (vs -56 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.17 × (1+4.1%)² = $4.52
+  At 21x P/E (conservative):  $95/share
+  + Cumul. dividends (2yr):  +$2.58/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $95  (▲19 from $76)
+  Conservative total return:  +29% over 2yr  = +14%/yr
+
+  At 18.2x the multiple is already near its 21x median, so the conservative
+  case is a growth question: breakeven at 21x needs FY2015E EPS of $3.48,
+  i.e. -8.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $59.12  –  $82.00  (at 73th pct of range)
+  Annual dividend:      $1.25/share  (yield 1.7%)
+  Realized vol (1yr):   25% annualized
+  Beta vs broad market: 1.42
+  1-sigma range (1yr):  $57  –  $95  ($76 ± 25%)
+  2-sigma range (1yr):  $38  –  $113
+  ────────────────────────────────────────────────────────────
+  Bear $26 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  An oilfield services company with a 1.4 beta: the stock is +27% off its June
+  low while North America revenue went from -3.0% (Q4 2012) to -4.0% (Q1 2013).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.59  16.5x  $     26    14.7%     23.6%    -8.9pp  EPS -38.2%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct
+  BASE        4.70  21.3x  $    100    51.3%     57.0%    -5.7pp  EPS +6.1%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        6.17  24.7x  $    152    28.6%     16.3%   +12.3pp  EPS +21.6%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      12.49  31.4x  $    392     5.4%      3.1%    +2.3pp  EPS +73.1%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $120  /  Market EV: $100  /  Current: $76
+  Conservative EV (2yr, ④): $95 + $2.58 divs = $98 total value
+  Downside (→ Bear $26): 65.7%   Upside (→ Bull $152): 100.7%   Ratio B 0.65x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $76 the market needs $100 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.89 against a model
+  read of 2.34: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.65x     +14%    +0.45  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.39x     +14%    +0.69  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.94x     +14%    +0.17  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.60x     +14%    +0.50  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.70x     +14%    +0.39  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.65x     +14%    +0.75  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.65x      -4%    +0.65  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.65x     +14%    +0.58  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2013 results (the next quarterly release) — the next read on North America revenue (-4.0% now); no revenue or EPS guide to read it against
+  (2) Oilfield Services margin — -59.9bp in Q1 2013: pricing and utilization against costs
+  (3) A FY13 guide — none in numbers; the Q1 2013 outlook: 'As a result, we continue to see strong and consistent growth in line with our expectations in key regions that include Sub-Sahara Africa, Russia, the Middle East, China and Australia'
+  (4) Capital expenditures — 'Schlumberger capex is expected to be $3.9 billion for 2013'
+  (5) Capital return at 18x — a dividend of $1.25 a year; 'During the quarter, Schlumberger repurchased 2.5 million shares of its common stock at an average price of $77.63 for a total purchase price of $193 million': management's own read of the multiple
+  ◉ BUY  |  EPP floor $67  |  ADD below ~$85  |  TRIM above $152
+════════════════════════════════════════════════════════════════════════
+

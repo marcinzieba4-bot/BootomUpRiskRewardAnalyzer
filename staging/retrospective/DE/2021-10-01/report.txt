@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  DE  ·  Deere & Company  ·  $342.20  ·  RETROSPECTIVE as of 2021-10-01
+  Signal: ◎ ACCUMULATE   Ratio B: 1.09x   Adj gap: +0.86  [UNDERVALUED]
+  Point-in-time: 11 sources, latest published 2021-10-01; latest print Q3 FY21 (2021-08-20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E net sales and revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Production and precision  $    16.7  $  16.7  $  17.1      +0.0      +0.4
+    -3.0% revenues in FY20
+  Small ag and turf         $    12.0  $  12.0  $  12.3      +0.0      +0.3
+    -9.1% revenues in FY20
+  Construction and forestr  $    11.5  $  11.5  $  11.8      +0.0      +0.3
+    -20.3% revenues in FY20
+  Financial services        $     4.6  $   4.6  $   4.7      +0.0      +0.1
+    -0.9% revenues in FY20
+  Other                     $     0.9  $   0.9  $   0.9      +0.0      +0.0
+    -9.6% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    45.7  $  45.7  $  46.8      +0.0      +1.1
+  FY2021E = FY20 $35.54B × (1 + 28.6%: the year's equipment sales at the latest quarter's growth, no company outlook, financial services and other revenues held); split pro rata to FY20 net sales and revenues by line as recast, $M (DR108)
+  Q3 FY21 (2021-08-20): equipment net sales $10.41B +32.5%; production and precision ag sales +29.2% and small ag and turf sales +32.1%, construction and forestry +37.9%;
+  net sales and revenues $11.53B +29.2%; equipment operating margin 18.75% (+415.1bp); pretax margin 18.65% (+442.2bp); EPS $5.32 vs $2.57
+  Activity: equipment operating profit $1,952M vs $1,147M; pretax income $2,150M vs $1,270M, credit included; items: a gain of $27M pretax on the sale of a closed factory in China is in the quarter
+  FY21 outlook of the Q3 FY21 release: 'Net income attributable to Deere & Company for fiscal 2021 is forecasted to be in a range of $5.7 billion to $5.9 billion.'; on markets and costs: 'Industry Outlook for 2021, U.S. & Canada: Large Ag Up ~ 25%, Small Ag & Turf Up ~ 10%'; in the 10-Q, the end of the excavator joint venture with Hitachi (2021-08-26, display only): 'entered into a Joint Venture Dissolution Agreement (Dissolution Agreement) pursuant to which the parties agreed to voluntarily terminate (Termination) the joint venture agreement dated May 16, 1988'
+
+  FY2021E EPS check:  $45.7B × 10.9% pre-tax × (1−27.9%) ÷ 0.313B  =  $11.50  (FY2021E: net income outlook of $5.7B to $5.9B (midpoint $5.8B) over 313.4M diluted shares, Q3 FY21 release)
+  FY2023E BEAR check: $45.7B × 10.9% ÷ 0.293B  =  $12.28  (scenario $8.27)
+  FY2023E BULL check: $46.8B × 11.3% ÷ 0.293B  =  $13.04  (scenario $34.11)
+  Every 1pp of pre-tax margin ≈ $1.05 EPS ≈ $16/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Agriculture and turf sales         -70.0%  ≥-31.0%    ≥8.0%   ≥31.0%       n/r  ◦ BASE  ██░░
+  Construction & forestry sales      -47.0%  ≥-18.0%   ≥12.0%   ≥54.0%    +37.9%  ▲ BULL  ███░
+  Equipment net sales                -45.0%  ≥-19.0%    ≥8.0%   ≥32.0%    +32.5%  ★ XBULL  ████
+  Equipment margin change           -1910.0bp  ≥-920.0bp  ≥60.0bp  ≥550.0bp  +415.1bp  ▲ BULL  ███░
+  Pretax margin change              -1690.0bp  ≥-820.0bp  ≥60.0bp  ≥450.0bp  +442.2bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.80 / 4.00
+  Market composite:   1.94 / 4.00  (back-solved from $342 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.80  →  Gap +0.86  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 net sales and revenues -9.5%, production and precision ag -3.0%, small ag and turf -9.1%, construction and forestry -20.3%; Q3 equipment operating margin 18.75% (+415bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.5x FY21E vs a 15.6x 10-yr median (85th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q3 FY21 equipment sales growth (no company sales outlook, by division only) +32.5% vs a 4.5% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Equipment operations: net debt $3.73B at August 1, 2021 (borrowings less cash and marketable securities); the finance arm carries $37.6B of borrowings; dividend $4.20 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Agriculture and turf sales             n/r    -70.0%     n/r  Farm cash receipts fall
+  Construction & forestry sales       +37.9%    -47.0%  -84.9%  Building activity shrinks
+  Equipment net sales                 +32.5%    -45.0%  -77.5%  Dealers order less than they sell
+  Equipment margin change           +415.1bp  -1910.0bp  -2325.1bp  Factories run below their costs
+  Pretax margin change              +442.2bp  -1690.0bp  -2132.2bp  Credit losses add to weak sales
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers farm and constru…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$210  (model)  /  $80 (defined)
+  Bear probability (proxy model):  5.2%
+
+  KEY TRIGGER: production and precision ag sales +29.2% and small ag and turf sales +32.1% (Q3 FY21), agriculture and turf no longer reported;
+  the bear case needs farm and building demand to fall far enough that equipment net sales
+  (+32.5% now) and the equipment margin (+415.1bp now) give way. Farm
+  equipment sales are 'affected by total farm cash receipts', by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $18.51  (FY2021E: net income outlook of $5.7B to $5.9B (midpoint $5.8B) over 313.4M diluted shares, Q3 FY21 release)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2011 9.3x, 2012 9.1x, 2013 8.9x, 2014 9.3x, 2015 12.6x, 2016 13.2x, 2017 14.0x, 2018 13.8x, 2019 13.6x, 2020 12.5x, 2021 14.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $222/share
+  Current $342 vs Updated EPP $222:  +54%  ⚠ far above floor — large drawdown room
+  Bear $80 vs Updated EPP $222:  -64%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Agriculture and turf sales                 -31.0        n/r   BASE floor (not reported now)
+  Construction & forestry sales              -18.0      -55.9   BASE floor (vs +38 now)
+  Equipment net sales                        -19.0      -51.5   BASE floor (vs +32 now)
+  Equipment margin change                   -920.0    -1335.1   BASE floor (vs +415 now)
+  Pretax margin change                      -820.0    -1262.2   BASE floor (vs +442 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $18.51 × (1+33.8%)² = $33.11
+  At 15x P/E (conservative):  $497/share
+  + Cumul. dividends (2yr):  +$8.65/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $497  (▲154 from $342)
+  Conservative total return:  +48% over 2yr  = +24%/yr
+
+  33.8% EPS growth is what is left once the premium multiple (18.5x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2023E EPS of $22.24,
+  i.e. 9.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $215.02  –  $400.34  (at 69th pct of range)
+  Annual dividend:      $4.20/share  (yield 1.2%)
+  Realized vol (1yr):   29% annualized
+  Beta vs broad market: 1.02
+  1-sigma range (1yr):  $244  –  $440  ($342 ± 29%)
+  2-sigma range (1yr):  $146  –  $539
+  ────────────────────────────────────────────────────────────
+  Bear $80 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A farm and construction equipment maker with a 1.0 beta: the stock is +53% off its October
+  low while production and precision ag sales +29.2% and small ag and turf sales +32.1% (Q3 FY21), agriculture and turf no longer reported.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        8.27   9.7x  $     80     5.2%     20.7%   -15.5pp  EPS -33.1%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE       34.11  15.6x  $    532    18.0%     59.2%   -41.2pp  EPS +35.8%/yr (Q3 sales growth + margin + buyback); P/E at its 10-yr median
+  BULL       34.11  17.1x  $    583    62.8%     16.9%   +45.9pp  EPS +35.8%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      36.13  19.3x  $    697    14.0%      3.2%   +10.8pp  EPS +39.7%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $564  /  Market EV: $452  /  Current: $342
+  Conservative EV (2yr, ④): $497 + $8.65 divs = $505 total value
+  Downside (→ Bear $80): 76.6%   Upside (→ Bull $583): 70.4%   Ratio B 1.09x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $342 the market needs $453 in two years —
+  at or below the BASE case. That is a market composite of 1.94 against a model
+  read of 2.80: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.09x     +54%    +0.86  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.80x     +54%    +1.02  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     1.39x     +54%    +0.25  MODESTLY UNDERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          1.00x     +54%    +0.91  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.18x     +54%    +0.80  UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.09x     +54%    +1.16  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.09x     +23%    +0.96  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.09x     +54%    +0.99  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY21 results (the next quarterly release) — the next read on farm equipment sales (two segments now), against the Q3 FY21 equipment sales growth (no company sales outlook, by division only): +32.5%
+  (2) Equipment operating margin — +415.1bp in Q3 FY21: price realization against raw materials and factory schedules
+  (3) FY21 outlook — net income $5.7B to $5.9B: whether the next release raises or cuts it
+  (4) Capital expenditures — purchases of property and equipment $492M in the first nine months of FY21 against $594M a year earlier
+  (5) Capital return at 18x — a dividend of $4.20 a year; $1,780M of common stock repurchased in the first nine months of FY21: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $222  |  ADD below ~$452  |  TRIM above $583
+════════════════════════════════════════════════════════════════════════
+

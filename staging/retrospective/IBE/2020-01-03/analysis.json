@@ -1,0 +1,465 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "IBE",
+ "company": "Iberdrola, S.A.",
+ "as_of": "2020-01-03",
+ "price_date": "2020-01-03",
+ "price": 9.18,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electricity utility signals with Iberdrola's rule-T thresholds, from the filings Iberdrola registered with the CNMV",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Iberdrola: networks, generation and renewables in Spain, the United Kingdom (ScottishPower) and the Americas. The kind is DURABLE: no Iberdrola document read for these dates calls its business cyclical (the presentations, reports and accounts contain no 'cíclico'); the MU, MMM and AXP rule: a kind from the company's own words; no disruption theme in the registry is live for an electricity utility on this date: OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (live 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', read as out of scope: an electricity utility, no data-center outsourcing; the FY2018 accounts name no cloud computing service it sells or is displaced by (its one 'Cloud' is 'Flying Cloud Power Partners, LLC', a US wind company of the group) (IB103); ECOMMERCE (live 2015-01-01) to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', read as out of scope: an electricity utility, no physical retail; the FY2018 accounts contain no e-commerce and no 'comercio electrónico' (IB103); STREAMING (live 2015-08-04) to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', read as out of scope: an electricity utility, no television business; the FY2018 accounts contain no 'streaming' (their 'televisiones' is a documentary it advised, 'emitido en varias televisiones españolas') (IB103); ENERGY_TRANSITION (live 2015-12-12) to 'decarbonisation strands oil, gas and coal reserves and refining', read as out of scope: Iberdrola holds no oil, gas or coal reserves and no refinery; the FY2018 accounts name gas and other fuels among the commodities it buys ('materias primas (gas natural, carbón, fuelóleo, gasóleo, derechos de emisión, etc.), cuyo precio está'); 'La reducción con respecto al 2016 se debe al cierre de la central térmica de Longannet' (IB103); EV (live 2020-01-01) to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', read as out of scope: battery-electric vehicles are load for an electricity utility and a charging business of its own, not a displaced powertrain, parts or fuel-retail business; the FY2018 accounts: 'permite reservar y usar los puntos de recarga de la red de Iberdrola' (IB103); so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Iberdrola: networks, generation and renewables in Spain, the United Kingdom (ScottishPower) and the Americas. The kind is DURABLE: no Iberdrola document read for these dates calls its business cyclical (the presentations, reports and accounts contain no 'cíclico'); the MU, MMM and AXP rule: a kind from the company's own words; no disruption theme in the registry is live for an electricity utility on this date: OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (live 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', read as out of scope: an electricity utility, no data-center outsourcing; the FY2018 accounts name no cloud computing service it sells or is displaced by (its one 'Cloud' is 'Flying Cloud Power Partners, LLC', a US wind company of the group) (IB103); ECOMMERCE (live 2015-01-01) to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', read as out of scope: an electricity utility, no physical retail; the FY2018 accounts contain no e-commerce and no 'comercio electrónico' (IB103); STREAMING (live 2015-08-04) to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', read as out of scope: an electricity utility, no television business; the FY2018 accounts contain no 'streaming' (their 'televisiones' is a documentary it advised, 'emitido en varias televisiones españolas') (IB103); ENERGY_TRANSITION (live 2015-12-12) to 'decarbonisation strands oil, gas and coal reserves and refining', read as out of scope: Iberdrola holds no oil, gas or coal reserves and no refinery; the FY2018 accounts name gas and other fuels among the commodities it buys ('materias primas (gas natural, carbón, fuelóleo, gasóleo, derechos de emisión, etc.), cuyo precio está'); 'La reducción con respecto al 2016 se debe al cierre de la central térmica de Longannet' (IB103); EV (live 2020-01-01) to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', read as out of scope: battery-electric vehicles are load for an electricity utility and a charging business of its own, not a displaced powertrain, parts or fuel-retail business; the FY2018 accounts: 'permite reservar y usar los puntos de recarga de la red de Iberdrola' (IB103); so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +61% to EPP floor; model-vs-market gap -1.55; conservative 2yr -25%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 5.7,
+  "epp_gap_pct": 61.1,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.4,
+  "sca": -0.1,
+  "adj_composite": 2.2,
+  "market_composite": 3.75,
+  "adj_gap": -1.55,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -24.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.38,
+    "pe": 9.9,
+    "price": 3.76,
+    "desc": "EPS -10.7%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.4,
+    "pe": 13.7,
+    "price": 5.48,
+    "desc": "EPS -8.2%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 0.46,
+    "pe": 15.2,
+    "price": 6.99,
+    "desc": "EPS -1.3%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.59,
+    "pe": 17.1,
+    "price": 10.09,
+    "desc": "EPS +11.6%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.1,
+   "adj_gap": -1.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.1,
+   "adj_gap": -1.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.1,
+   "adj_gap": -1.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.1,
+   "adj_gap": -1.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.1,
+   "adj_gap": -1.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.1,
+   "adj_gap": -1.25,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 28.8,
+   "adj_gap": -1.45,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.1,
+   "adj_gap": -1.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "IBE (retrospective, 2020-01-03) ✕ AVOID — Ratio B infx (59.0% downside to Bear €3.76 / +-23.9% upside to Bull €6.99) | Adj composite 2.20 vs market 3.75: gap -1.55 [OVERVALUED] | +61% above the EPP floor €5.70 (12x FY19E €0.47) | Conservative 2-yr case: -24.9% total (-12.4%/yr) | At 19.3x FY19E the 15% hurdle price €12.14 sits above the BULL case; gross margin +5.2% and EBIT margin +326.9bp in Q3 2019, forward revenues -6% (no FY19 revenue guide in numbers, Q3 2019 revenue growth (derived quarter)); no theme in the registry is live for an electricity utility on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "IB30",
+   "published": "2011-02-28",
+   "release_time": "the CNMV register's publication date 2011-02-25 (the date of the last substitution; no time stated), the PDF's creation 2011-02-24 12:17 UTC and its modification 2011-02-25 09:21 UTC: counted from the next IBE.MC trading day after the latest, 2011-02-25",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2010 (audited annual accounts, CNMV register no. 12511)",
+   "url": "https://www.cnmv.es/AUDITA/2010/12511.pdf",
+   "supports": "the FY2010 history vintage: 2009 (restated) and 2010 (revenue, gross margin, operating profit, profit before tax, tax, net profit, EPS, average shares)"
+  },
+  {
+   "id": "IB39",
+   "published": "2012-02-24",
+   "release_time": "the CNMV register's publication date 2012-02-23 (the date of the last substitution; no time stated), the PDF's creation 2012-02-22 21:33 UTC and its modification 2012-02-22 21:33 UTC: counted from the next IBE.MC trading day after the latest, 2012-02-23",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2011 (audited annual accounts, CNMV register no. 13305)",
+   "url": "https://www.cnmv.es/AUDITA/2011/13305.pdf",
+   "supports": "the FY2011 history vintage: 2010 (EPS restated for the bonus issues) and 2011; the CLOUD reading"
+  },
+  {
+   "id": "IB46",
+   "published": "2013-03-06",
+   "release_time": "the CNMV register's publication date 2013-02-15 (the date of the last substitution; no time stated), the PDF's creation 2013-02-13 13:55 UTC and its modification 2013-03-05 12:42 UTC: counted from the next IBE.MC trading day after the latest, 2013-03-05",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2012 (audited annual accounts, CNMV register no. 14096)",
+   "url": "https://www.cnmv.es/AUDITA/2012/14096.pdf",
+   "supports": "the FY2012 history vintage: 2011 (EPS restated for the bonus issues) and 2012; the CLOUD reading"
+  },
+  {
+   "id": "IB57",
+   "published": "2014-02-24",
+   "release_time": "the CNMV register's publication date 2014-02-21 (the date of the last substitution; no time stated), the PDF's creation 2014-02-19 09:44 UTC and its modification 2014-02-21 09:12 UTC: counted from the next IBE.MC trading day after the latest, 2014-02-21",
+   "title": "Iberdrola, S.A., cuentas anuales individuales y consolidadas 2013 (audited annual accounts, CNMV register no. 14868)",
+   "url": "https://www.cnmv.es/AUDITA/2013/14868.pdf",
+   "supports": "the FY2013 history vintage: 2012 (restated) and 2013 from the consolidated statements; the theme readings"
+  },
+  {
+   "id": "IB64",
+   "published": "2015-02-23",
+   "release_time": "the CNMV register's publication date 2015-02-20 (the date of the last substitution; no time stated), the PDF's creation 2015-02-19 08:30 UTC and its modification 2015-02-19 12:58 UTC: counted from the next IBE.MC trading day after the latest, 2015-02-20",
+   "title": "Iberdrola, S.A., cuentas anuales individuales y consolidadas 2014 (audited annual accounts, CNMV register no. 15538)",
+   "url": "https://www.cnmv.es/AUDITA/2014/15538.pdf",
+   "supports": "the FY2014 history vintage: 2013 (restated) and 2014 from the consolidated statements; the theme readings"
+  },
+  {
+   "id": "IB74",
+   "published": "2016-02-29",
+   "release_time": "the CNMV register's publication date 2016-02-26 (the date of the last substitution; no time stated), the PDF's creation 2016-02-23 13:45 UTC and its modification 2016-02-25 08:30 UTC: counted from the next IBE.MC trading day after the latest, 2016-02-26",
+   "title": "Iberdrola, S.A., cuentas anuales individuales y consolidadas 2015 (audited annual accounts, CNMV register no. 16209)",
+   "url": "https://www.cnmv.es/AUDITA/2015/16209.pdf",
+   "supports": "the FY2015 history vintage: 2014 (EPS restated) and 2015 from the consolidated statements; the theme readings"
+  },
+  {
+   "id": "IB84",
+   "published": "2017-02-27",
+   "release_time": "the CNMV register's publication date 2017-02-24 (the date of the last substitution; no time stated), the PDF's creation 2017-02-24 08:42 UTC and its modification 2017-02-24 10:46 UTC: counted from the next IBE.MC trading day after the latest, 2017-02-24",
+   "title": "Iberdrola, S.A., cuentas anuales individuales y consolidadas 2016 (audited annual accounts, CNMV register no. 16782)",
+   "url": "https://www.cnmv.es/AUDITA/2016/16782.pdf",
+   "supports": "the FY2016 history vintage: 2015 (EPS restated) and 2016 from the consolidated statements; the theme readings"
+  },
+  {
+   "id": "IB94",
+   "published": "2018-02-26",
+   "release_time": "the CNMV register's publication date 2018-02-23 (the date of the last substitution; no time stated), the PDF's creation 2018-02-23 10:17 UTC and its modification 2018-02-23 12:42 UTC: counted from the next IBE.MC trading day after the latest, 2018-02-23",
+   "title": "Iberdrola, S.A., cuentas anuales individuales y consolidadas 2017 (audited annual accounts, CNMV register no. 17334)",
+   "url": "https://www.cnmv.es/AUDITA/2017/17334.pdf",
+   "supports": "the FY2017 history vintage: 2016 (restated, discontinued operations out) and 2017 from the consolidated statements; the theme readings"
+  },
+  {
+   "id": "IB103",
+   "published": "2019-02-25",
+   "release_time": "the CNMV register's publication date 2019-02-22 (the date of the last substitution; no time stated), the PDF's creation 2019-02-21 15:02 UTC and its modification 2019-02-22 14:15 UTC: counted from the next IBE.MC trading day after the latest, 2019-02-22",
+   "title": "Iberdrola, S.A., cuentas anuales individuales y consolidadas 2018 (audited annual accounts, CNMV register no. 17820)",
+   "url": "https://www.cnmv.es/AUDITA/2018/17820.pdf",
+   "supports": "the FY2018 history vintage: 2017 (EPS restated) and 2018 from the consolidated statements; the theme readings"
+  },
+  {
+   "id": "IB99",
+   "published": "2019-02-20",
+   "release_time": "registered with the CNMV 2019-02-20 08:17 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados 2018: informe trimestral (relevant fact 274930)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=%2bUOz8ng7ytkVGQAd1lWiGLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the FY2018 income statement (the Q4 2018 print) and its EPS of 0,47 on the year-end share count",
+   "registered": "2019-02-20 08:17"
+  },
+  {
+   "id": "IB104",
+   "published": "2019-04-25",
+   "release_time": "registered with the CNMV 2019-04-25 08:25 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer trimestre 2019 (interim financial information, CNMV nreg 2019047320; relevant fact 277380)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=e%2fXJaJRW%2f04QvGWkyCGldbwneu%2f5HaY53ZGmyXPqlNb1xVx9TYwe6nqlQTLZolJy",
+   "supports": "the Q1 2019 income statement (the Q1 2019 print)",
+   "registered": "2019-04-25 08:25"
+  },
+  {
+   "id": "IB105",
+   "published": "2019-07-24",
+   "release_time": "registered with the CNMV 2019-07-24 08:08 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer semestre 2019: informe trimestral (relevant fact 280485)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=M9RzgXpQqJIBv8UBi77tO7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the H1 2019 income statement (the Q2 2019 print)",
+   "registered": "2019-07-24 08:08"
+  },
+  {
+   "id": "IB106",
+   "published": "2019-10-30",
+   "release_time": "registered with the CNMV 2019-10-30 08:09 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados nueve meses 2019 (interim financial information, CNMV nreg 2019119424; relevant fact 283015)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=SUxBcE66%2b%2bS5K3dwl3sSsUXTq5qfMrJVFdlUWRKgcxX1xVx9TYwe6nqlQTLZolJy",
+   "supports": "the 9M 2019 income statement (the Q3 2019 print)",
+   "registered": "2019-10-30 08:09"
+  },
+  {
+   "id": "IB98",
+   "published": "2018-10-24",
+   "release_time": "registered with the CNMV 2018-10-24 08:14 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados nueve meses 2018 (interim financial information, CNMV nreg 2018119952; relevant fact 270772)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=5Zo%2bSbC73XOKzdGCHAN72wN%2bkxSSq5BZSDvE8jvzrjP1xVx9TYwe6nqlQTLZolJy",
+   "supports": "the 9M 2018 income statement (the Q3 2018 print)",
+   "registered": "2018-10-24 08:14"
+  },
+  {
+   "id": "IB10",
+   "published": "2007-10-24",
+   "release_time": "registered with the CNMV 2007-10-24 10:13 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación Plan Estratégico 2008-2010 (relevant fact 85187)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=gYVHOvYjNY60f%2f2b%2fevb73oVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "the 2010 targets (multi-year, display only) and the pending Energy East acquisition",
+   "registered": "2007-10-24 10:13"
+  },
+  {
+   "id": "IB23",
+   "published": "2010-02-24",
+   "release_time": "registered with the CNMV 2010-02-24 10:30 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Investor Day 2010 Londres, presentación 1 (relevant fact 121127)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=UUDOUENYMfvaFBlR%2bjreH7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the 2010-2012 targets (multi-year, display only)",
+   "registered": "2010-02-24 10:30"
+  },
+  {
+   "id": "IB43",
+   "published": "2012-10-24",
+   "release_time": "registered with the CNMV 2012-10-24 10:21 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Día del Inversor 2012 - 1: Perspectivas 2012-2014 (relevant fact 175583)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=Gc8dBRJMxAHGL8qGE2K28bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the 2014 targets and the 2012-2014 dividend policy (multi-year, display only)",
+   "registered": "2012-10-24 10:21"
+  },
+  {
+   "id": "IB55",
+   "published": "2014-02-19",
+   "release_time": "registered with the CNMV 2014-02-19 09:55 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Día del Inversor 2014 - 1: Pilares Estratégicos 2014-2016 (relevant fact 200606)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=HoOKZ6h6Vj8LHeGho1qlfLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "'Perspectivas 2014-2016': the 2014 estimate of net profit (≈2.300 MM Eur, the FY2014 guide) and the 2014-2016 growth (multi-year, display only)",
+   "registered": "2014-02-19 09:55"
+  },
+  {
+   "id": "IB72",
+   "published": "2016-02-24",
+   "release_time": "registered with the CNMV 2016-02-24 10:00 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Día del Inversor 2016 - 1: 2016-20 Pilares Estratégicos (relevant fact 235219)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=x%2b6HoOdet%2fTY03HSG2lkY7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "'Perspectivas 2016-2020': the 2015-2018 and 2015-2020 growth of EBITDA and net profit (multi-year, display only)",
+   "registered": "2016-02-24 10:00"
+  },
+  {
+   "id": "IB82",
+   "published": "2017-02-22",
+   "release_time": "registered with the CNMV 2017-02-22 10:56 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, actualización Perspectivas 2016/2020 - 1: Visión Estratégica (relevant fact 248367)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=99EiqCSHC3WIHhbuOSkBP7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the updated 2015-2020 growth of EBITDA and net profit (multi-year, display only)",
+   "registered": "2017-02-22 10:56"
+  },
+  {
+   "id": "IB92",
+   "published": "2018-02-21",
+   "release_time": "registered with the CNMV 2018-02-21 08:53 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Perspectivas 2018-2022 - 01: Visión Estratégica (relevant fact 261774)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=vgq3Y3jnrorubzIrKaGj2rojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the 2022 net profit target (multi-year, display only)",
+   "registered": "2018-02-21 08:53"
+  },
+  {
+   "id": "IB102",
+   "published": "2019-02-26",
+   "release_time": "registered with the CNMV 2019-02-26 07:50 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Actualización Perspectivas 2018-2022 (relevant fact 275112)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=%2b6JEAeq3gNKIyj0LRjSVz7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the updated 2022 net profit target (multi-year, display only)",
+   "registered": "2019-02-26 07:50"
+  },
+  {
+   "id": "IB100",
+   "published": "2019-02-20",
+   "release_time": "registered with the CNMV 2019-02-20 08:46 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, presentación de resultados 2018 (relevant fact 274932)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=bGW9wagce63ChWpM1jqOUrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the shareholder remuneration proposed for 2018 (0,351 EUR/acción); the 2019 outlook in words",
+   "registered": "2019-02-20 08:46"
+  },
+  {
+   "id": "IB8",
+   "published": "2007-09-25",
+   "release_time": "registered with the CNMV 2007-09-25 14:42 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, acuerdos del Consejo: ejecución de la reducción del nominal mediante desdoblamiento (relevant fact 84170)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=1N7QojsmBH4NiHNGh3eYznoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "the four-for-one split, effective 8 October 2007",
+   "registered": "2007-09-25 14:42"
+  },
+  {
+   "id": "IB51",
+   "published": "2010-06-29",
+   "release_time": "registered with the CNMV 2010-06-28 18:09 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, primera ejecución del aumento de capital liberado (relevant fact 127184)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=%2fXxKERQmq2TfPNzXDJqy8Lojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the first free-allocation (scrip) capital increase, executed in June 2010",
+   "registered": "2010-06-28 18:09"
+  },
+  {
+   "id": "IB52",
+   "published": "2011-03-14",
+   "release_time": "registered with the CNMV 2011-03-14 08:41 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, acuerdo con Qatar Holding LLC y aumento de capital (relevant fact 140127)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=%2b4nO2mFS%2f3pDzxkmFGP12rojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the share issue to Qatar Holding Luxembourg II (6,16% of the enlarged capital)",
+   "registered": "2011-03-14 08:41"
+  },
+  {
+   "id": "IB35",
+   "published": "2011-07-11",
+   "release_time": "registered with the CNMV 2011-07-08 17:54 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, inscripción de la fusión entre Iberdrola, S.A. e Iberdrola Renovables, S.A. (relevant fact 147260)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=kcTc1T4Wo%2bb8yML2SXwNgbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the merger of Iberdrola Renovables into Iberdrola, its shares exchanged for Iberdrola shares",
+   "registered": "2011-07-08 17:54"
+  },
+  {
+   "id": "IB45",
+   "published": "2013-02-14",
+   "release_time": "registered with the CNMV 2013-02-14 09:16 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación de resultados 2012 (relevant fact 182223)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=c1IBsyYv3NkyktYttl5L3bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the shareholder remuneration charged to 2012 (0,143 + 0,03 + at least 0,127) and the capital reduction of up to 2,4%",
+   "registered": "2013-02-14 09:16"
+  },
+  {
+   "id": "IB56",
+   "published": "2014-02-19",
+   "release_time": "registered with the CNMV 2014-02-18 17:50 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, programa de recompra de acciones (relevant fact 200588)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=s1txyFSkztWr0Qf0vLqPA7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "a buyback programme of up to 0,662% of the share capital, for its redemption",
+   "registered": "2014-02-18 17:50"
+  },
+  {
+   "id": "IB63",
+   "published": "2015-02-18",
+   "release_time": "registered with the CNMV 2015-02-17 17:49 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, programa de recompra de acciones (relevant fact 218696)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=R%2b%2fG4BFwcYlSH8KJAHoEkLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "a buyback programme of up to 0,199% of the share capital, for its redemption",
+   "registered": "2015-02-17 17:49"
+  },
+  {
+   "id": "IB73",
+   "published": "2016-02-24",
+   "release_time": "registered with the CNMV 2016-02-23 17:46 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, programa de recompra de acciones (relevant fact 235168)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=8xeNyZyL8n4zJFsugN%2bshrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "a buyback programme of up to 0,131% of the share capital, for its redemption",
+   "registered": "2016-02-23 17:46"
+  },
+  {
+   "id": "IB83",
+   "published": "2017-02-22",
+   "release_time": "registered with the CNMV 2017-02-21 17:42 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, programa de recompra de acciones (relevant fact 248327)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=RFoLi7QGGxNCS7SIyAJiubojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "a buyback programme of up to 0,48% of the share capital, for its redemption",
+   "registered": "2017-02-21 17:42"
+  },
+  {
+   "id": "IB93",
+   "published": "2018-02-20",
+   "release_time": "registered with the CNMV 2018-02-20 14:57 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, programa de recompra de acciones (relevant fact 261747)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=bNB%2bO3cEIfUI1Mvyxqa9M7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "a buyback programme of up to 1,543% of the share capital, for its redemption",
+   "registered": "2018-02-20 14:57"
+  },
+  {
+   "id": "IB101",
+   "published": "2019-02-20",
+   "release_time": "registered with the CNMV 2019-02-19 17:44 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, programa de recompra de acciones (relevant fact 274908)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=q4WsA5AS4itcRhI%2bHEl8uLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "a buyback programme of up to 2,07% of the share capital, for its redemption",
+   "registered": "2019-02-19 17:44"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-01-03",
+   "title": "Yahoo Finance daily prices, Iberdrola, S.A. (Mercado Continuo: IBE, IBE.MC, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/IBE.MC/history",
+   "supports": "close €9.18 as traded on AS_OF, 52-week range, realized vol, beta (vs the S&P 500 on the days both trade), the 10-yr P/E distribution from 2010-01-04"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2022 after 2020 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-17"
+}

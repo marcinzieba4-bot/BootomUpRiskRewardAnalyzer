@@ -1,0 +1,247 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GS",
+ "company": "The Goldman Sachs Group, Inc.",
+ "as_of": "2009-09-18",
+ "price_date": "2009-09-18",
+ "price": 183.18,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2; Goldman Sachs rule T",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "The annual filing states that conditions in global financial markets and the economy materially affect the businesses. Provisional profile follows the bank precedent when the issuer does not call the business cyclical.",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "The annual filing states that conditions in global financial markets and the economy materially affect the businesses. Provisional profile follows the bank precedent when the issuer does not call the business cyclical.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 12.69x; +272% to EPP floor; model-vs-market gap -0.37; conservative 2yr -26%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 12.69,
+  "ratio_b_fmt": "12.69x",
+  "epp": 49.17,
+  "epp_gap_pct": 272.5,
+  "epp_adj": -0.3,
+  "proxy_composite": 3.1,
+  "sca": 0.1,
+  "adj_composite": 2.9,
+  "market_composite": 3.27,
+  "adj_gap": -0.37,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -26.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.15,
+    "pe": 8.1,
+    "price": 1.21,
+    "desc": "EPS -81.9%/yr (worst year FY00-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.73,
+    "pe": 14.5,
+    "price": 141.09,
+    "desc": "EPS +47.5%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 9.8-yr median"
+   },
+   "BULL": {
+    "eps": 9.73,
+    "pe": 20.3,
+    "price": 197.52,
+    "desc": "EPS +47.5%/yr (FY00-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.89,
+    "pe": 33.4,
+    "price": 330.33,
+    "desc": "EPS +48.8%/yr (best 2-yr run FY00-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 12.69,
+   "epp_gap_pct": 272.5,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.28,
+   "epp_gap_pct": 272.5,
+   "adj_gap": 0.57,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 272.5,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 8.96,
+   "epp_gap_pct": 272.5,
+   "adj_gap": -0.31,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 21.51,
+   "epp_gap_pct": 272.5,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 12.69,
+   "epp_gap_pct": 272.5,
+   "adj_gap": -0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 12.69,
+   "epp_gap_pct": 192.7,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 12.69,
+   "epp_gap_pct": 272.5,
+   "adj_gap": -0.2,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "GS (retrospective, 2009-09-18) ✕ AVOID — Ratio B 12.69x (99.3% downside to Bear $1.21 / +7.8% upside to Bull $197.52) | Adj composite 2.90 vs market 3.27: gap -0.37 [MODESTLY OVERVALUED] | +273% above the EPP floor $49.17 (11x FY09E $4.47) | Conservative 2-yr case: -26.1% total (-13.0%/yr) | At 41.0x FY09E the 15% hurdle price $242.26 sits above the BULL case; revenue +46.1% YoY in Q2 FY09, forward revenues +46.1% (Q2 FY09 net revenue); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "10-K-2000-02-14",
+   "published": "2000-02-15",
+   "title": "Goldman Sachs Form 10-K filed 2000-02-14",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2000-02-14.html",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2000-02-14.html",
+   "filed": "2000-02-14",
+   "supports": "As-published 10-K statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-K-2009-01-27",
+   "published": "2009-01-28",
+   "title": "Goldman Sachs Form 10-K filed 2009-01-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012309001278/0000950123-09-001278.txt",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2009-01-27.html",
+   "filed": "2009-01-27",
+   "supports": "As-published 10-K statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-K-2008-01-29",
+   "published": "2008-01-30",
+   "title": "Goldman Sachs Form 10-K filed 2008-01-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012308000857/0000950123-08-000857.txt",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2008-01-29.html",
+   "filed": "2008-01-29",
+   "supports": "As-published 10-K statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-K-2007-02-06",
+   "published": "2007-02-07",
+   "title": "Goldman Sachs Form 10-K filed 2007-02-06",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012307001332/0000950123-07-001332.txt",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2007-02-06.html",
+   "filed": "2007-02-06",
+   "supports": "As-published 10-K statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-K-2006-02-07",
+   "published": "2006-02-08",
+   "title": "Goldman Sachs Form 10-K filed 2006-02-07",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2006-02-07.html",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2006-02-07.html",
+   "filed": "2006-02-07",
+   "supports": "As-published 10-K statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-K-2005-02-08",
+   "published": "2005-02-09",
+   "title": "Goldman Sachs Form 10-K filed 2005-02-08",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2005-02-08.html",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2005-02-08.html",
+   "filed": "2005-02-08",
+   "supports": "As-published 10-K statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-Q-2009-08-05",
+   "published": "2009-08-06",
+   "title": "Goldman Sachs Form 10-Q filed 2009-08-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012309029919/y78466e10vq.htm",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2009-08-05.html",
+   "filed": "2009-08-05",
+   "supports": "As-published 10-Q statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-Q-2008-07-07",
+   "published": "2008-07-08",
+   "title": "Goldman Sachs Form 10-Q filed 2008-07-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012308007597/y61922e10vq.htm",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2008-07-07.html",
+   "filed": "2008-07-07",
+   "supports": "As-published 10-Q statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-Q-2009-05-06",
+   "published": "2009-05-07",
+   "title": "Goldman Sachs Form 10-Q filed 2009-05-06",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012309008055/y76709e10vq.htm",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2009-05-06.html",
+   "filed": "2009-05-06",
+   "supports": "As-published 10-Q statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-09-18",
+   "title": "Yahoo Finance daily GS and S&P 500 prices",
+   "url": "https://finance.yahoo.com/quote/GS/history",
+   "supports": "Prices and market statistics through this date"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-09"
+}

@@ -1,0 +1,296 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RHO",
+ "company": "Roche Holding Ltd",
+ "as_of": "2018-07-06",
+ "price_date": "2018-07-06",
+ "price": 227.6,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); drug and diagnostics signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'reflecting the good underlying business performance' (release on the 2017 results); the Finance Report 2017 nowhere calls the business cyclical; no disruption theme in the registry is live for a drug and diagnostics company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases: the Finance Report 2017 and the release on the 2017 results nowhere name cloud computing; ECOMMERCE to physical retail and distribution: the Finance Report 2017 and the release on the 2017 results nowhere name online retail; STREAMING to linear television: the Finance Report 2017 and the release on the 2017 results nowhere name streaming; ENERGY_TRANSITION to fossil fuel reserves and refining: the Finance Report 2017 and the release on the 2017 results nowhere name the energy transition), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'reflecting the good underlying business performance' (release on the 2017 results); the Finance Report 2017 nowhere calls the business cyclical; no disruption theme in the registry is live for a drug and diagnostics company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases: the Finance Report 2017 and the release on the 2017 results nowhere name cloud computing; ECOMMERCE to physical retail and distribution: the Finance Report 2017 and the release on the 2017 results nowhere name online retail; STREAMING to linear television: the Finance Report 2017 and the release on the 2017 results nowhere name streaming; ENERGY_TRANSITION to fossil fuel reserves and refining: the Finance Report 2017 and the release on the 2017 results nowhere name the energy transition), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.32x; +8% to EPP floor; model-vs-market gap -1.03; conservative 2yr +14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.32,
+  "ratio_b_fmt": "1.32x",
+  "epp": 209.85,
+  "epp_gap_pct": 8.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.202,
+  "adj_composite": 2.202,
+  "market_composite": 3.23,
+  "adj_gap": -1.03,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 13.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 11.58,
+    "pe": 12.4,
+    "price": 144,
+    "desc": "EPS -9.0%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 15.72,
+    "pe": 16.6,
+    "price": 261,
+    "desc": "EPS +6.0%/yr (first quarter of 2018 in local currencies + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 15.72,
+    "pe": 18.5,
+    "price": 291,
+    "desc": "EPS +6.0%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 16.74,
+    "pe": 20.2,
+    "price": 338,
+    "desc": "EPS +9.4%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.32,
+   "epp_gap_pct": 8.5,
+   "adj_gap": -1.03,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.79,
+   "epp_gap_pct": 8.5,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 13.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.65,
+   "epp_gap_pct": 8.5,
+   "adj_gap": -1.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 13.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.1,
+   "epp_gap_pct": 8.5,
+   "adj_gap": -0.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.63,
+   "epp_gap_pct": 8.5,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.32,
+   "epp_gap_pct": 8.5,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.32,
+   "epp_gap_pct": -9.6,
+   "adj_gap": -0.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.32,
+   "epp_gap_pct": 8.5,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.9,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "RHO (retrospective, 2018-07-06) ◐ WATCHLIST — Ratio B 1.32x (36.7% downside to Bear CHF 144 / +27.9% upside to Bull CHF 291) | Adj composite 2.20 vs market 3.23: gap -1.03 [OVERVALUED] | +8% above the EPP floor CHF 210 (15x FY18E CHF 13.99) | Conservative 2-yr case: +13.9% total (+7.0%/yr) | At 16.3x FY18E the 15% hurdle price CHF 301 sits above the BULL case; sales +6.0% in local currencies in the first quarter of 2018, forward revenues +6% (no FY18 sales outlook in numbers, sales growth in local currencies in the first quarter of 2018); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "RH91",
+   "published": "2018-02-01",
+   "filed": "released 2018-02-01 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2017",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2017-Roche-fb17e.pdf",
+   "supports": "2017 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH92",
+   "published": "2018-02-01",
+   "filed": "released 2018-02-01, so used from the next trading day",
+   "title": "Roche full-year 2017 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2018-02-01",
+   "supports": "2018 outlook"
+  },
+  {
+   "id": "RH84",
+   "published": "2017-02-01",
+   "filed": "released 2017-02-01 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2016",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2016-Roche-fb16e.pdf",
+   "supports": "2016 Core results reconciled to IFRS, ten-year overview, dividend, share prices, patents"
+  },
+  {
+   "id": "RH77",
+   "published": "2016-01-28",
+   "filed": "released 2016-01-28 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2015",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2015-Roche-fb15e.pdf",
+   "supports": "2015 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH67",
+   "published": "2015-01-28",
+   "filed": "released 2015-01-28 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2014",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2014-Roche-fb14e.pdf",
+   "supports": "2014 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH55",
+   "published": "2014-01-30",
+   "filed": "released 2014-01-30 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2013 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/x/2e7a72c005/fb13e.pdf",
+   "supports": "2012 and 2013 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH34",
+   "published": "2012-02-01",
+   "filed": "released 2012-02-01 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2011",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2011-Roche-fb11e.pdf",
+   "supports": "2011 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH28",
+   "published": "2011-02-02",
+   "filed": "released 2011-02-02 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2010",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2010-Roche-fb10e.pdf",
+   "supports": "2009 and 2010 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH12",
+   "published": "2009-02-04",
+   "filed": "released 2009-02-04 with the annual results, so used from the next trading day",
+   "title": "Roche Annual Report 2008 (Business Report and Finance Report)",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2008.pdf",
+   "supports": "2008 results, ten-year overview, dividend, 2009 outlook, share prices"
+  },
+  {
+   "id": "RH96",
+   "published": "2018-04-26",
+   "filed": "released 2018-04-26, so used from the next trading day",
+   "title": "Roche first-quarter 2018 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2018-04-26",
+   "supports": "Q1 2018 sales growth, outlook"
+  },
+  {
+   "id": "RH60",
+   "published": "2014-07-24",
+   "filed": "released 2014-07-24, so used from the next trading day",
+   "title": "Roche half-year 2014 release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2014-07-24-e.pdf",
+   "supports": "H1 2014 sales growth, outlook"
+  },
+  {
+   "id": "RH76",
+   "published": "2015-11-13",
+   "filed": "released 2015-11-12, so used from the next trading day",
+   "title": "Roche release on its manufacturing network (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/3273-roche-to-restructure-its-manufacturing-network-for-small-molecules",
+   "supports": "four sites to be left, jobs"
+  },
+  {
+   "id": "RH40",
+   "published": "2012-04-23",
+   "filed": "filed with the SEC on 2012-04-20 after the Zurich close, so used from the next trading day",
+   "title": "Schedule TO amendment on the expired offer for Illumina (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1110803/000095010312002061/dp30079_sctota.htm",
+   "supports": "Illumina offer expired"
+  },
+  {
+   "id": "RH97",
+   "published": "2018-06-20",
+   "filed": "released 2018-06-19, so used from the next trading day",
+   "title": "Roche release on its agreement to buy the rest of Foundation Medicine (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2018-06-19",
+   "supports": "Foundation Medicine price"
+  },
+  {
+   "id": "RH93",
+   "published": "2018-02-09",
+   "filed": "released 2018-02-08, so used from the next trading day",
+   "title": "Roche release on the completed offer for Ignyta (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2018-02-08",
+   "supports": "Ignyta shares accepted for payment"
+  },
+  {
+   "id": "RH95",
+   "published": "2018-04-09",
+   "filed": "released 2018-04-06, so used from the next trading day",
+   "title": "Roche release on the completed purchase of Flatiron Health (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2018-04-06",
+   "supports": "Flatiron Health completion"
+  },
+  {
+   "id": "W0",
+   "published": "2018-07-06",
+   "title": "Yahoo Finance daily prices, RO.SW (SIX Swiss Exchange, Swiss francs) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/RO.SW/history",
+   "supports": "close CHF 227.60 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

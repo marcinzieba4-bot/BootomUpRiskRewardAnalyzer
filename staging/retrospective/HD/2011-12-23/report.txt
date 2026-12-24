@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  HD  ·  The Home Depot, Inc.  ·  $42.09  ·  RETROSPECTIVE as of 2011-12-23
+  Signal: ✕ AVOID   Ratio B: 2.79x   Adj gap: -1.12  [OVERVALUED]
+  Point-in-time: 7 sources, latest published 2011-12-23; latest print Q3 FY11 (November 15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E net sales, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Product group                FY2011E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Plumbing, electrical and  $    20.9  $  20.9  $  22.0      +0.0      +1.1
+    +3.4% in FY10
+  Hardware and seasonal     $    20.5  $  20.5  $  21.6      +0.0      +1.1
+    +3.8% in FY10
+  Building materials, lumb  $    15.1  $  15.1  $  15.9      +0.0      +0.8
+    +1.8% in FY10
+  Paint and flooring        $    13.2  $  13.2  $  13.9      +0.0      +0.7
+    +1.1% in FY10
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    69.7  $  69.7  $  73.4      +0.0      +3.7
+  FY2011E = FY10 $68.00B × (1 + 2.5%: FY11 sales growth guide); split pro rata to FY10 product groups (FY2010 10-K)
+  Q3 FY11 (November 15): net sales $17.33B +4.4%; comparable store sales +4.2%; gross margin 34.40% (+15.4bp);
+  operating margin 9.32% (+59.7bp); EPS $0.60 vs $0.51; inventory -2.5% (-6.9pp vs sales)
+  Volumes: customer transactions 325.3M (+1.2%), average ticket $53.03 (+3.0%); comparable store sales +4.2%; inventory $10.72B -2.5% year on year
+  FY11 guide: EPS $2.38 (about +18% from fiscal 2010's reported $2.01; Q3 FY11 release); sales +2.5% (confirmed; Q3 FY11 release); operating margin +40bp (year-on-year change; Q4 FY10 release)
+
+  FY2011E EPS check:  ($69.7B × 8.99% − $0.52B interest) × (1−36.7%) ÷ 1.548B  =  $2.35  (FY2011E EPS, guide figure $2.38)
+  FY2013E BEAR check: ($69.7B × 8.99% − interest) ÷ 1.428B  =  $2.55  (scenario $1.46)
+  FY2013E BULL check: ($73.4B × 9.39% − interest) ÷ 1.428B  =  $2.83  (scenario $2.93)
+  Every 1pp of operating margin ≈ $0.29 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                 BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable store sales                -9.0%   ≥-3.0%    ≥4.0%   ≥10.0%     +4.2%  ▲ BULL  ███░
+  Gross margin change                 -180.0bp  ≥-70.0bp  ≥30.0bp  ≥120.0bp   +15.4bp  ◦ BASE  ██░░
+  Net sales growth                      +7.0%   ≥11.0%   ≥14.0%   ≥27.0%     +4.4%  ⚠ BEAR  █░░░
+  Inventory growth less sales growth  +26.0pp  ≤13.0pp   ≤1.0pp  ≤-13.0pp    -6.9pp  ▲ BULL  ███░
+  Operating margin change             -220.0bp  ≥-80.0bp  ≥50.0bp  ≥110.0bp   +40.0bp  ◦ BASE  ██░░
+  Disruption theme: none live          +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   3.31 / 4.00  (back-solved from $42 + 15% hurdle)
+  SCA adjustment:    -0.01  ·  EPP-distance adj +0.00  →  Adj composite 2.19  →  Gap -1.12  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 net sales +2.8% on comparable store sales +2.9%, 2,248 stores; Q3 gross margin 34.40% (+15.4bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.7x FY11E vs a 15.7x 10-yr median (83rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY11 sales growth guide +2.5% vs a 2.8% 9-yr median  (-0.03 × 20%  =  -0.006)
+    +  Cash $2.23B at 2011-10-30, FY10 free cash flow $3.49B, dividend $1.16 a year, $2.6 billion of shares repurchased in 2010  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Comparable store sales                 +4.2%     -9.0%  -13.2%  Housing slump cuts big-ticket projects
+  Gross margin change                  +15.4bp  -180.0bp  -195.4bp  Markdowns and promotions compress it
+  Net sales growth                       +4.4%     +7.0%   +2.6%  Comps fall and new stores add less
+  Inventory growth less sales growth    -6.9pp   +26.0pp  +32.9pp  Inventory outruns sales; markdowns fo…
+  Operating margin change              +40.0bp  -220.0bp  -260.0bp  Expense deleverage on falling comps
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$28  (model)  /  $20 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: comparable store sales went from +4.3% (Q2 FY11) to +4.2% (Q3 FY11);
+  the bear case needs a demand recession that gross margin (+15.4bp now)
+  and expense control no longer cover. Housing and home improvement spending drive demand, by the
+  company's own account; the bear needs expenses to deleverage while comparable store sales fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.38  (FY2011E EPS, guide figure)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2001 39.5x, 2002 15.2x, 2003 11.1x, 2004 14.8x, 2005 13.3x, 2006 13.0x, 2007 11.4x, 2008 10.4x, 2009 10.8x, 2010 13.3x, 2011 12.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $31/share
+  Current $42 vs Updated EPP $31:  +36%  moderate distance to floor
+  Bear $20 vs Updated EPP $31:  -35%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Comparable store sales                        -3.0       -7.2   BASE floor (vs +4 now)
+  Gross margin change                          -70.0      -85.4   BASE floor (vs +15 now)
+  Net sales growth                              11.0       +6.6   BASE floor (vs +4 now)
+  Inventory growth less sales growth            13.0      +19.9   BASE floor (vs -7 now)
+  Operating margin change                      -80.0     -120.0   BASE floor (vs +40 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.38 × (1+8.9%)² = $2.82
+  At 15x P/E (conservative):  $42/share
+  + Cumul. dividends (2yr):  +$2.39/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $42  (▲0 from $42)
+  Conservative total return:  +6% over 2yr  = +3%/yr
+
+  8.9% EPS growth is what is left once the premium multiple (17.7x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2013E EPS of $2.65,
+  i.e. 5.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $28.13  –  $42.14  (at 100th pct of range)
+  Annual dividend:      $1.16/share  (yield 2.8%)
+  Realized vol (1yr):   26% annualized
+  Beta vs broad market: 0.85
+  1-sigma range (1yr):  $31  –  $53  ($42 ± 26%)
+  2-sigma range (1yr):  $20  –  $64
+  ────────────────────────────────────────────────────────────
+  Bear $20 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  A home improvement retailer with a 0.8 beta: the stock is +48% off its August
+  low while comparable store sales went from +4.3% (Q2 FY11) to +4.2% (Q3 FY11).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.46  13.4x  $     20    14.7%      3.2%   +11.5pp  EPS -21.6%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct
+  BASE        2.93  15.7x  $     46    51.3%     11.1%   +40.2pp  EPS +10.9%/yr (FY11 guide + margin + buyback); P/E at its 10-yr median
+  BULL        2.93  17.1x  $     50    28.6%     38.6%   -10.0pp  EPS +10.9%/yr (FY01-FY10 CAGR); P/E holds its 75th pct
+  XBULL       3.43  19.0x  $     65     5.4%     47.2%   -41.8pp  EPS +20.1%/yr (best 2-yr run FY01-FY10); P/E at its 90th pct
+
+  Proxy EV (2yr): $44  /  Market EV: $56  /  Current: $42
+  Conservative EV (2yr, ④): $42 + $2.39 divs = $45 total value
+  Downside (→ Bear $20): 52.5%   Upside (→ Bull $50): 18.8%   Ratio B 2.79x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $42 the market needs $56 in two years —
+  above the BULL case. That is a market composite of 3.31 against a model
+  read of 2.19: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.79x     +36%    -1.12  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.52x     +36%    -0.18  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     6.16x     +36%    -1.54  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.23x     +36%    -0.99  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.34x     +36%    -1.23  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.79x     +36%    -0.82  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.79x     +11%    -1.12  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.79x     +36%    -0.74  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY11 print (late February) — the next read on comparable store sales (+4.2% now) and the guide
+  (2) Gross margin — +15.4bp in Q3 FY11: markdowns and mix against price and sourcing, what must hold if comparable store sales do not
+  (3) FY11 EPS guide $2.38 (Q3 FY11 release)
+  (4) Operating margin — 9.32% in Q3 FY11 (+59.7bp): where expense deleverage shows first
+  (5) Capital return at 18x — $3,056 million of shares repurchased in the first nine months of fiscal 2011, the remaining $6.8 billion of the authorization intended by the end of fiscal 2014: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $31  |  ADD below ~$39  |  TRIM above $50
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ADBE  ·  Adobe Inc.  ·  $516.44  ·  RETROSPECTIVE as of 2020-08-28
+  Signal: ✕ AVOID   Ratio B: 26.47x   Adj gap: -0.47  [MODESTLY OVERVALUED]
+  Point-in-time: 15 sources, latest published 2020-08-28; latest print Q2 FY20 (June 11)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Digital Media                 $  8.56  $ 8.56  $10.88    +0.00    +2.32
+    +21.8% revenue in FY19
+  Digital Experience            $  3.56  $ 3.56  $ 4.53    +0.00    +0.97
+    +31.2% revenue in FY19
+  Publishing                    $  0.29  $ 0.29  $ 0.36    +0.00    +0.07
+    -1.1% revenue in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 12.41  $12.41  $15.77    +0.00    +3.36
+  FY2020E = FY19 $11.171B × (1 + 11.1%: the Q3 FY20 revenue target (Q2 FY20 release), YoY, applied to the year (no FY20 revenue target in numbers)); split pro rata to FY19 segment revenue (FY2019 10-K)
+  Q2 FY20 (June 11): revenue $3.128B +14.0% YoY (+1.2% QoQ); deferred revenue $3.461B +10.4%; R&D + S&M + G&A +7.3%;
+  gross margin 86.73% (+156.5bp); operating margin 32.48% (+514.8bp); EPS $2.27 vs $1.29
+  Revenue: revenue $3,128.0M vs $2,744.0M a year earlier, $3,091.0M the quarter before; deferred revenue $3,461.0M (2020-05-29) vs $3,134.1M a year earlier, current and long-term (the balance sheets); GAAP diluted EPS $2.27 vs $1.29; diluted shares 485.0M
+  Q3 FY20 outlook: Q3 FY20 revenue $3,150M ('Total revenue | Approximately $3.15 billion') against Q3 FY19's $2,834.1M: +11.1% YoY; display only: 'Earnings per share | GAAP: ~$1.78 | Non-GAAP: ~$2.40'; FY20 targets (Q2 FY20 release): no FY20 EPS target in numbers (withdrawn: 'In light of the macroeconomic environment and the strategic shifts for Advertising Cloud, Adobe is withdrawing the annual fiscal 2020 targets provided in December 2019.', Q2 FY20 release); no FY20 revenue target in numbers; 'Adobe today is providing third quarter financial targets factoring current macroeconomic conditions, continued impacts of the pandemic, typical Q3 summer seasonality and its updated strategy for Advertising Cloud.': the FY2020 targets are withdrawn from this release (every earlier FY2020 field void); the Q3 FY20 target stands; no FY20 margin target in numbers, so no guided step
+
+  FY2020E EPS check:  $12.410B × 28.7% pre-tax × (1−7.9%) ÷ 0.485B  =  $6.76  (FY2020E: the FY20 targets were withdrawn ('In light of the macroeconomic environment and the strategic shifts for Advertising Cloud, Adobe is withdrawing the annual fiscal 2020 targets provided in December 2019.', Q2 FY20 release), FY19's $6.00 stands)
+  FY2022E BEAR check: $12.410B × 28.7% ÷ 0.478B  =  $6.86  (scenario $0.68)
+  FY2022E BULL check: $15.770B × 29.1% ÷ 0.478B  =  $8.84  (scenario $8.20)
+  Every 1pp of pre-tax margin ≈ $0.236 EPS ≈ $10.82/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-5.0%    ≥15.0%    ≥31.0%    +14.0%  ◦ BASE  ██░░
+  Deferred revenue growth               -49.0%   ≥-11.0%    ≥27.0%   ≥141.0%    +10.4%  ◦ BASE  ██░░
+  Gross margin change                 -1240.0bp  ≥-560.0bp  ≥120.0bp  ≥410.0bp  +156.5bp  ▲ BULL  ███░
+  Opex growth less revenue             +29.0pp   ≤15.0pp    ≤1.0pp  ≤-12.0pp    -6.7pp  ▲ BULL  ███░
+  Operating margin change             -3440.0bp  ≥-1560.0bp  ≥310.0bp  ≥1160.0bp  +514.8bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.45 / 4.00
+  Market composite:   2.63 / 4.00  (back-solved from $516.44 + 15% hurdle)
+  SCA adjustment:    -0.09  ·  EPP-distance adj -0.20  →  Adj composite 2.16  →  Gap -0.47  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenue +23.7%, gross margin 85.0%; Q2 deferred revenue +10.4% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 86.1x FY20E vs a 45.9x 10-yr median (88th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q3 FY20 revenue target (Q2 FY20 release) +11.1% vs a 15.6% 9-yr median  (-0.45 × 20%  =  -0.090)
+    +  Cash, cash equivalents and short-term investments $4.351B (Q2 FY20), debt $4,114.0M (the balance sheet's long-term 'Debt' line), FY19 free cash flow $4.027B (net cash provided by operating activities $4,421.8M less purchases of property and equipment $394.5M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +14.0%    -25.0%  -39.0%  Creative and document software sales …
+  Deferred revenue growth               +10.4%    -49.0%  -59.4%  Maintenance and upgrade plans stop gr…
+  Gross margin change                 +156.5bp  -1240.0bp  -1396.5bp  Hosted services, OEM royalties or amo…
+  Opex growth less revenue              -6.7pp   +29.0pp  +35.7pp  R&D, sales and marketing and G&A do n…
+  Operating margin change             +514.8bp  -3440.0bp  -3954.8bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$142.58  (model)  /  $13.06 (defined)
+  Bear probability (proxy model):  10.2%
+
+  KEY TRIGGER: revenue went from +18.8% (Q1 FY20) to +14.0% YoY (Q2 FY20), +1.2% on the quarter before;
+  the bear case needs deferred revenue (+10.4% YoY now) and the operating
+  margin (+514.8bp now) giving way. A slowdown shows up in the next quarter's revenue target first, then in
+  deferred revenue and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.00  (FY2020E: the FY20 targets were withdrawn ('In light of the macroeconomic environment and the strategic shifts for Advertising Cloud, Adobe is withdrawing the annual fiscal 2020 targets provided in December 2019.', Q2 FY20 release), FY19's $6.00 stands)
+  Min viable P/E at panic:          34x  [median of calendar-year P/E lows: 2010 16.8x, 2011 13.8x, 2012 17.0x, 2013 67.4x, 2014 56.2x, 2015 38.3x, 2016 30.0x, 2017 30.6x, 2018 34.2x, 2019 35.9x, 2020 47.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $204.00/share
+  Current $516.44 vs Updated EPP $204.00:  +153%  ⚠ far above floor — large drawdown room
+  Bear $13.06 vs Updated EPP $204.00:  -94%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -5.0      -19.0   BASE floor (vs +14 now)
+  Deferred revenue growth                      -11.0      -21.4   BASE floor (vs +10 now)
+  Gross margin change                         -560.0     -716.5   BASE floor (vs +156 now)
+  Opex growth less revenue                      15.0      +21.7   BASE floor (vs -7 now)
+  Operating margin change                    -1560.0    -2074.8   BASE floor (vs +515 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.00 × (1+9.9%)² = $7.24
+  At 45x P/E (conservative):  $325.82/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $325.82  (▼190.62 from $516.44)
+  Conservative total return:  -37% over 2yr  = -18%/yr
+
+  9.9% EPS growth is what is left once the premium multiple (86.1x)
+  mean-reverts to 45x. Breakeven at 45x needs FY2022E EPS of $11.48,
+  i.e. 38.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $255.13  –  $533.70  (at 94th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         45% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.07
+  1-sigma range (1yr):  $285.07  –  $747.81  ($516.44 ± 45%)
+  2-sigma range (1yr):  $53.71  –  $979.17
+  ────────────────────────────────────────────────────────────
+  Bear $13.06 requires:  ~2.2σ price move  (unusual — requires fundamental break)
+  A software company priced on its growth: the stock is +98% off its October
+  low (52 weeks) while revenue went from +18.8% (Q1 FY20) to +14.0% YoY (Q2 FY20), +1.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.68   19.2x  $  13.06    10.2%      7.0%    +3.1pp  EPS -66.3%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        7.51   45.9x  $ 344.71    35.5%     24.6%   +11.0pp  EPS +11.9%/yr (Q3 FY20 target YoY + margin + buyback); P/E at its 10-yr median
+  BULL        8.20   65.3x  $ 535.46    45.6%     57.5%   -11.9pp  EPS +16.9%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      26.26  102.1x  $2,681.15     8.6%     10.9%    -2.2pp  EPS +109.2%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $599.43  /  Market EV: $684.86  /  Current: $516.44
+  Conservative EV (2yr, ④): $325.82 + $0.00 divs = $325.82 total value
+  Downside (→ Bear $13.06): 97.5%   Upside (→ Bull $535.46): 3.7%   Ratio B 26.47x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $516.44 the market needs $682.99 in two years —
+  above the BULL case. That is a market composite of 2.63 against a model
+  read of 2.16: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      26.47x    +153%    -0.47  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.54x    +153%    -0.03  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +153%    -0.86  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         14.29x    +153%    -0.42  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                        163.56x    +153%    -0.52  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            26.47x    +153%    -0.17  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                26.47x    +133%    -0.47  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   26.47x    +153%    -0.34  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY20 print (September) — revenue against the Q3 FY20 revenue target (Q2 FY20 release): +11.1% YoY
+  (2) Deferred revenue — +10.4% YoY in Q2 FY20: maintenance and upgrade plans billed ahead of revenue
+  (3) A numeric FY20 EPS target — none yet (quarterly targets only)
+  (4) Operating expenses — R&D, sales and marketing and G&A +7.3% against revenue +14.0% in Q2 FY20 (-6.7pp)
+  (5) Capital structure at 86x — repurchases $2.75B in FY19 (purchases of treasury stock); no dividend
+  ✕ AVOID  |  EPP floor $204.00  |  ADD below ~$293.00  |  TRIM above $535.46
+════════════════════════════════════════════════════════════════════════
+

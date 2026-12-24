@@ -1,0 +1,239 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SHEL",
+ "company": "Royal Dutch Shell plc",
+ "as_of": "2009-07-24",
+ "price_date": "2009-07-24",
+ "price": 52.24,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Shell is one of the world’s largest independent oil and gas companies in terms of market capitalisation, operating cash flow and oil and gas production.'; 'Shell’s operating results and financial condition are exposed to fluctuating prices for oil, natural gas, oil products and chemicals.' 'We face significant competition in each of our businesses'; and among its risk factors 'Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher cost.' (its own FY2008 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; no disruption theme is live for an oil and gas producer, so the climate wording stays here",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Shell is one of the world’s largest independent oil and gas companies in terms of market capitalisation, operating cash flow and oil and gas production.'; 'Shell’s operating results and financial condition are exposed to fluctuating prices for oil, natural gas, oil products and chemicals.' 'We face significant competition in each of our businesses'; and among its risk factors 'Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher cost.' (its own FY2008 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; no disruption theme is live for an oil and gas producer, so the climate wording stays here. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.14x; -23% to EPP floor; model-vs-market gap -0.21; conservative 2yr +60%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.14,
+  "ratio_b_fmt": "0.14x",
+  "epp": 68.16,
+  "epp_gap_pct": -23.4,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.5,
+  "sca": 0.15,
+  "adj_composite": 1.85,
+  "market_composite": 2.06,
+  "adj_gap": -0.21,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 60.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.09,
+    "pe": 6.8,
+    "price": 35,
+    "desc": "EPS -22.7%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.39,
+    "pe": 9.3,
+    "price": 22,
+    "desc": "EPS -47.1%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 11.14,
+    "pe": 16.0,
+    "price": 178,
+    "desc": "EPS +14.4%/yr (FY99-FY08 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 18.44,
+    "pe": 19.7,
+    "price": 363,
+    "desc": "EPS +47.1%/yr (best 2-yr run FY99-FY08); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.14,
+   "epp_gap_pct": -23.4,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -23.4,
+   "adj_gap": 0.28,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.41,
+   "epp_gap_pct": -23.4,
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -23.4,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.15,
+   "epp_gap_pct": -23.4,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": -23.4,
+   "adj_gap": 0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": -44.3,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.14,
+   "epp_gap_pct": -23.4,
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "RDS.A (retrospective, 2009-07-24) ◉ BUY — Ratio B 0.14x (33.0% downside to Bear $35 / +240.7% upside to Bull $178) | Adj composite 1.85 vs market 2.06: gap -0.21 [MODESTLY OVERVALUED] | -23% above the EPP floor $68 (8x FY09E $8.52) | Conservative 2-yr case: +60.0% total (+30.0%/yr) | At 6.1x FY09E the 15% hurdle price $69 sits between the BASE and BULL cases; oil-equivalent production -3.6% in Q1 2009, forward revenues -49.1% (no Q2 2009 revenue guide, Q1 2009 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "RS20",
+   "published": "2009-03-17",
+   "title": "Royal Dutch Shell FY2008 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000115697309000153/y06016e20vf.htm",
+   "filed": "2009-03-17 06:07 ET, before the open",
+   "supports": "FY2008 history vintage: five-year data, statements, revenue by segment, volumes, risk factors; the 2009 production outlook"
+  },
+  {
+   "id": "RS6",
+   "published": "2007-03-13",
+   "title": "Royal Dutch Shell FY2006 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000115697307000388/u50376e20vf.htm",
+   "filed": "2007-03-13 14:27 ET, during the session",
+   "supports": "FY2006 history vintage: five-year data, statements, revenue by segment, volumes, risk factors; the 2007 production outlook"
+  },
+  {
+   "id": "RS5",
+   "published": "2006-03-14",
+   "title": "Royal Dutch Shell FY2005 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000115697306000289/u49747e20vf.htm",
+   "filed": "2006-03-13 17:19 ET, after the close",
+   "supports": "2001 EPS, revenue and diluted shares (US GAAP); rule T"
+  },
+  {
+   "id": "RS4",
+   "published": "2005-05-04",
+   "title": "Royal Dutch Petroleum and Shell Transport FY2004 20-F/A, amendment no. 1",
+   "url": "https://www.sec.gov/Archives/edgar/data/85486/000115697305000623/u48638e20vfza.htm",
+   "filed": "2005-05-04 07:26 ET, before the open",
+   "supports": "2000 income from continuing operations, share count and net proceeds; rule T"
+  },
+  {
+   "id": "RS3",
+   "published": "2005-03-07",
+   "title": "Royal Dutch Petroleum and Shell Transport FY2003 20-F/A, amendment no. 2",
+   "url": "https://www.sec.gov/Archives/edgar/data/85486/000115697305000273/u48201e20vfza.htm",
+   "filed": "2005-03-07 06:51 ET, before the open",
+   "supports": "1999 net income, share count and net proceeds as restated; rule T"
+  },
+  {
+   "id": "RS2",
+   "published": "2005-03-07",
+   "title": "Royal Dutch Petroleum and Shell Transport FY2002 20-F/A, amendment no. 2",
+   "url": "https://www.sec.gov/Archives/edgar/data/85486/000115697305000272/u48345e20vfza.htm",
+   "filed": "2005-03-07 06:40 ET, before the open",
+   "supports": "1998-2002 as restated: 1998 net income, 2000 earnings per Royal Dutch share in dollars; rule T"
+  },
+  {
+   "id": "RS17",
+   "published": "2009-01-29",
+   "title": "Royal Dutch Shell Q4 2008 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000115697309000046/u06199e6vk.htm",
+   "filed": "2009-01-29 08:43 ET, before the open",
+   "supports": "Q4 2008 results, volumes, capital investment"
+  },
+  {
+   "id": "RS24",
+   "published": "2009-04-29",
+   "title": "Royal Dutch Shell Q1 2009 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000115697309000245/u06790e6vk.htm",
+   "filed": "2009-04-29 14:52 ET, during the session",
+   "supports": "Q1 2009 results, volumes, capital investment"
+  },
+  {
+   "id": "RS25",
+   "published": "2009-04-29",
+   "title": "Royal Dutch Shell Q1 2009 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901409000287/htm_3897.htm",
+   "filed": "2009-04-29 09:07 ET, before the open",
+   "supports": "the Q1 2009 interim dividend per share and per ADR"
+  },
+  {
+   "id": "C0",
+   "published": "2009-07-24",
+   "title": "Yahoo Finance daily prices, the NYSE: RDS.A history and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SHEL/history",
+   "supports": "close $52.24 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

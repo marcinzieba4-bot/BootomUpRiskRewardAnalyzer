@@ -1,0 +1,311 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "LIN",
+ "company": "Linde plc",
+ "as_of": "2025-12-12",
+ "price_date": "2025-12-12",
+ "price": 416.24,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); industrial gas signals with Praxair's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Linde is the largest industrial gas company worldwide and is a major technological innovator in the industrial gases industry.' The 10-K's risk factors: 'many of Linde’s customers are in businesses that are cyclical in nature, such as the chemicals, metals and energy industries.' It calls its customers' businesses cyclical, not its own; no disruption theme in the registry is live for an industrial gas company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names industrial gases), so the watch list is empty; the FY2024 10-K (PX150) never uses the word 'cloud'; ECOMMERCE is out of scope: the FY2024 10-K names no e-commerce, and Linde serves 'a diverse group of industries'; STREAMING is out of scope: the FY2024 10-K names no streaming or television; ENERGY_TRANSITION is read as out of scope: Linde supplies refiners and energy producers and the FY2024 10-K names no reserves or refinery of its own; it describes the 'application of hydrogen which supports the transition to clean energy' and reads climate rules as a cost: 'such regulations are expected to affect the cost of energy, which is a significant cost for Linde'; EV is out of scope: the FY2024 10-K names no electric vehicle and no automotive business; CRYPTO is out of scope: the FY2024 10-K names no crypto asset, and Linde runs no payments network, bank or exchange; GENAI is out of scope: the FY2024 10-K names no artificial intelligence, and Linde sells gases and plants, not software, content or office work, to 'a diverse group of industries including healthcare, chemicals and energy, manufacturing, metals and mining, food and beverage, and electronics'; GLP1 is out of scope: the FY2024 10-K names no obesity drug; Linde sells gases to food, beverage and healthcare customers, not their products",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Linde is the largest industrial gas company worldwide and is a major technological innovator in the industrial gases industry.' The 10-K's risk factors: 'many of Linde’s customers are in businesses that are cyclical in nature, such as the chemicals, metals and energy industries.' It calls its customers' businesses cyclical, not its own; no disruption theme in the registry is live for an industrial gas company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names industrial gases), so the watch list is empty; the FY2024 10-K (PX150) never uses the word 'cloud'; ECOMMERCE is out of scope: the FY2024 10-K names no e-commerce, and Linde serves 'a diverse group of industries'; STREAMING is out of scope: the FY2024 10-K names no streaming or television; ENERGY_TRANSITION is read as out of scope: Linde supplies refiners and energy producers and the FY2024 10-K names no reserves or refinery of its own; it describes the 'application of hydrogen which supports the transition to clean energy' and reads climate rules as a cost: 'such regulations are expected to affect the cost of energy, which is a significant cost for Linde'; EV is out of scope: the FY2024 10-K names no electric vehicle and no automotive business; CRYPTO is out of scope: the FY2024 10-K names no crypto asset, and Linde runs no payments network, bank or exchange; GENAI is out of scope: the FY2024 10-K names no artificial intelligence, and Linde sells gases and plants, not software, content or office work, to 'a diverse group of industries including healthcare, chemicals and energy, manufacturing, metals and mining, food and beverage, and electronics'; GLP1 is out of scope: the FY2024 10-K names no obesity drug; Linde sells gases to food, beverage and healthcare customers, not their products. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.61x; +5% to EPP floor; model-vs-market gap +0.63; conservative 2yr +11%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.61,
+  "ratio_b_fmt": "0.61x",
+  "epp": 394.98,
+  "epp_gap_pct": 5.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.85,
+  "sca": 0.095,
+  "adj_composite": 2.945,
+  "market_composite": 2.32,
+  "adj_gap": 0.63,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 11.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 12.16,
+    "pe": 21.3,
+    "price": 259,
+    "desc": "EPS -5.5%/yr (worst year FY15-FY24 ex-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 12.7,
+    "pe": 33.9,
+    "price": 431,
+    "desc": "EPS -3.4%/yr (Q3 sales ex currency + margin + buyback); P/E at its 10-yr ex-FY18 median"
+   },
+   "BULL": {
+    "eps": 16.47,
+    "pe": 40.8,
+    "price": 672,
+    "desc": "EPS +9.9%/yr (FY15-FY24 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 24.92,
+    "pe": 47.9,
+    "price": 1194,
+    "desc": "EPS +35.3%/yr (best 2-yr run FY15-FY24 ex-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 5.4,
+   "adj_gap": 0.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 5.4,
+   "adj_gap": 1.04,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.2,
+   "epp_gap_pct": 5.4,
+   "adj_gap": 0.25,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 5.4,
+   "adj_gap": 0.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.7,
+   "epp_gap_pct": 5.4,
+   "adj_gap": 0.57,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 5.4,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": -4.5,
+   "adj_gap": 0.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 5.4,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "LIN (retrospective, 2025-12-12) ◉ BUY — Ratio B 0.61x (37.8% downside to Bear $259 / +61.4% upside to Bull $672) | Adj composite 2.95 vs market 2.32: gap +0.63 [UNDERVALUED] | +5% above the EPP floor $395 (29x FY25E $13.62) | Conservative 2-yr case: +11.0% total (+5.5%/yr) | At 30.6x FY25E the 15% hurdle price $550 sits between the BASE and BULL cases; sales ex currency +2.1% and EPS +27.0% (reported) in Q3 2025, forward revenues +2.1% (no FY25 sales guide, Q3 2025 sales ex currency); no theme in the registry is live for an industrial gas company on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV, CRYPTO, GENAI, GLP1 are scoped to other industries).",
+ "sources": [
+  {
+   "id": "PX150",
+   "published": "2025-02-26",
+   "filed": "accepted 2025-02-26 10:17 ET, during the session",
+   "title": "Linde plc FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828025007990/0001628280-25-007990.txt",
+   "supports": "history vintage FY2024"
+  },
+  {
+   "id": "PX69",
+   "published": "2016-01-29",
+   "filed": "accepted 2016-01-29 06:40 ET, before the open",
+   "title": "Praxair Q4 2015 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000115752316004356/0001157523-16-004356.txt",
+   "supports": "the Q4 2015 print: the statement of income, the company's adjusted figures, the return on capital by quarter, the outlook"
+  },
+  {
+   "id": "PX78",
+   "published": "2017-01-26",
+   "filed": "accepted 2017-01-26 10:41 ET, during the session",
+   "title": "Praxair Q4 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000115752317000180/0001157523-17-000180.txt",
+   "supports": "the Q4 2016 print: the statement of income, the company's adjusted figures, the return on capital by quarter, the outlook"
+  },
+  {
+   "id": "PX88",
+   "published": "2018-01-25",
+   "filed": "accepted 2018-01-25 06:30 ET, before the open",
+   "title": "Praxair Q4 2017 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000115752318000107/0001157523-18-000107.txt",
+   "supports": "the Q4 2017 print: the statement of income, the reconciliations"
+  },
+  {
+   "id": "PX109",
+   "published": "2020-03-02",
+   "filed": "accepted 2020-03-02 15:19 ET, during the session",
+   "title": "Linde plc FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000170792520000015/0001707925-20-000015.txt",
+   "supports": "history vintage FY2019"
+  },
+  {
+   "id": "PX117",
+   "published": "2021-03-01",
+   "filed": "accepted 2021-03-01 13:29 ET, during the session",
+   "title": "Linde plc FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828021003574/0001628280-21-003574.txt",
+   "supports": "history vintage FY2020"
+  },
+  {
+   "id": "PX125",
+   "published": "2022-02-28",
+   "filed": "accepted 2022-02-28 14:42 ET, during the session",
+   "title": "Linde plc FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828022004180/0001628280-22-004180.txt",
+   "supports": "history vintage FY2021"
+  },
+  {
+   "id": "PX133",
+   "published": "2023-02-28",
+   "filed": "accepted 2023-02-28 13:10 ET, during the session",
+   "title": "Linde plc FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828023005434/0001628280-23-005434.txt",
+   "supports": "history vintage FY2022"
+  },
+  {
+   "id": "PX142",
+   "published": "2024-02-28",
+   "filed": "accepted 2024-02-28 09:56 ET, during the session",
+   "title": "Linde plc FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828024007424/0001628280-24-007424.txt",
+   "supports": "history vintage FY2023"
+  },
+  {
+   "id": "PX149",
+   "published": "2025-02-06",
+   "filed": "accepted 2025-02-06 06:44 ET, before the open",
+   "title": "Linde plc Q4 2024 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495425001186/0001654954-25-001186.txt",
+   "supports": "the Q4 2024 print: the text and the adjusted outlook, the return on capital from its page pictures"
+  },
+  {
+   "id": "PX151",
+   "published": "2025-05-01",
+   "filed": "accepted 2025-05-01 07:11 ET, before the open",
+   "title": "Linde plc Q1 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495425004916/0001654954-25-004916.txt",
+   "supports": "the Q1 2025 print: the text and the adjusted outlook, the return on capital from its page pictures"
+  },
+  {
+   "id": "PX153",
+   "published": "2025-08-01",
+   "filed": "accepted 2025-08-01 06:04 ET, before the open",
+   "title": "Linde plc Q2 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495425008771/0001654954-25-008771.txt",
+   "supports": "the Q2 2025 print: the text and the adjusted outlook, the return on capital from its page pictures"
+  },
+  {
+   "id": "PX155",
+   "published": "2025-10-31",
+   "filed": "accepted 2025-10-31 06:45 ET, before the open",
+   "title": "Linde plc Q3 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495425012384/0001654954-25-012384.txt",
+   "supports": "the Q3 2025 print: the text and the adjusted outlook, the return on capital from its page pictures"
+  },
+  {
+   "id": "PX154",
+   "published": "2025-08-01",
+   "filed": "accepted 2025-08-01 10:26 ET, during the session",
+   "title": "Linde plc Q2 2025 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828025037164/0001628280-25-037164.txt",
+   "supports": "the currency effect on the quarter's sales, in whole percent; the statement of income"
+  },
+  {
+   "id": "PX152",
+   "published": "2025-05-01",
+   "filed": "accepted 2025-05-01 10:21 ET, during the session",
+   "title": "Linde plc Q1 2025 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828025021379/0001628280-25-021379.txt",
+   "supports": "the currency effect on the quarter's sales, in whole percent; the statement of income"
+  },
+  {
+   "id": "PX156",
+   "published": "2025-10-31",
+   "filed": "accepted 2025-10-31 10:41 ET, during the session",
+   "title": "Linde plc Q3 2025 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828025047710/0001628280-25-047710.txt",
+   "supports": "the currency effect on the quarter's sales, in whole percent; the statement of income"
+  },
+  {
+   "id": "PX10",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:08 ET, after the close: counts from 2007-03-01",
+   "title": "Praxair, Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000119312507042590/0001193125-07-042590.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 sales, operating margin and return on capital"
+  },
+  {
+   "id": "PX139",
+   "published": "2023-10-26",
+   "filed": "accepted 2023-10-26 06:31 ET, before the open",
+   "title": "Linde plc Q3 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495423013397/0001654954-23-013397.txt",
+   "supports": "the Q3 2023 print: the statement of income, the return on capital; notice of the transfer of the listing to Nasdaq (8-K Item 3.01)"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-12-12",
+   "title": "Yahoo Finance daily prices, Linde plc ordinary shares (Nasdaq: LIN) and S&P 500, truncated at AS_OF; before 2018-10-31 Praxair, Inc.'s, exchanged one for one",
+   "url": "https://finance.yahoo.com/quote/LIN/history",
+   "supports": "close $416.24 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY18 P/E distribution from 2015-12-14"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

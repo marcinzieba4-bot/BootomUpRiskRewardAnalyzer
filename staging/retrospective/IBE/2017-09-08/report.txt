@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  IBE  ·  Iberdrola, S.A.  ·  €6.89  ·  RETROSPECTIVE as of 2017-09-08
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.95  [OVERVALUED]
+  Point-in-time: 31 sources, latest published 2017-09-08; latest print Q2 2017 (2017-07-20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, EUR bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Iberdrola Group           €  29.946  €29.946  €33.572    +0.000    +3.626
+    -7.0% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €  29.946  €29.946  €33.572    +0.000    +3.626
+  FY2017E = FY16 €29.215B × (1 + 2.5%: no FY17 revenue guide in numbers, Q2 2017 revenue growth (derived quarter), applied to the year (no FY17 revenue guide)); split pro rata to FY16 revenue (one line: the segment revenues are not transcribed), EUR bn
+  Q2 2017 (2017-07-20): revenues €6.879B +2.5%; gross margin +5.1%;
+  EBIT margin 15.84% (+88.0bp), pre-tax margin 12.86% (+60.4bp); net profit €690.8M vs €588.0M (+17.5%)
+  Activity: Q2 2017 Q2 2017 is H1 2017 (six months) (IB86) less Q1 2017 (three months) (IB85), each column as its own document prints it (Iberdrola reports cumulative periods): revenues €6,879.3M vs €6,713.2M, gross margin €3,284.6M vs €3,126.4M, EBIT €1,089.5M vs €1,004.1M, profit before tax €884.4M vs €822.5M; Elektro's incorporation into Neoenergia was completed on 24 August 2017 (Iberdrola Energía 52,45%): in the group's figures as published from its completion
+  FY17: no revenue or margin guide in numbers (BASE takes Q2 2017 revenue growth); no numeric EPS guide for the year in any filing public on this date; the updated 2016-2020 outlook (multi-year): display only (the ACN and MA rule): 'Actualización perspectivas 2016-2020: EBITDA ~10Bn in 2020, CAGR 2015-2020 >6%' (IB82)
+
+  FY2017E EPS check:  €29.946B × 12.8% pre-tax × (1−24.1%) ÷ 6.428B  =  €0.45  (FY2017E: no numeric EPS guide for the year, FY16's €0.421 stands)
+  FY2019E BEAR check: €29.946B × 12.8% ÷ 6.942B  =  €0.42  (scenario €0.34)
+  FY2019E BULL check: €33.572B × 13.2% ÷ 6.942B  =  €0.49  (scenario €0.41)
+  Every 1pp of pre-tax margin ≈ €0.04 EPS ≈ €0.46/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                     -26.0%   ≥-6.0%   ≥14.0%   ≥35.0%     +2.5%  ◦ BASE  ██░░
+  Gross margin growth                 +7.0%   ≥11.0%   ≥14.0%   ≥17.0%     +5.1%  ⚠ BEAR  █░░░
+  EBIT margin change                -770.0bp  ≥-350.0bp  ≥60.0bp  ≥480.0bp   +88.0bp  ▲ BULL  ███░
+  Pre-tax margin change             -720.0bp  ≥-310.0bp  ≥90.0bp  ≥500.0bp   +60.4bp  ◦ BASE  ██░░
+  Net profit growth                  +13.0%   ≥16.0%   ≥18.0%   ≥20.0%    +17.5%  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from €6.89 + 15% hurdle)
+  SCA adjustment:    -0.03  ·  EPP-distance adj -0.10  →  Adj composite 1.82  →  Gap -1.95  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 revenues -7.0%; Q2 gross margin +5.1%, EBIT margin 15.84% (+88bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 16.4x FY17E vs a 13.0x 10-yr median (85th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY17 revenue guide in numbers, Q2 2017 revenue growth (derived quarter) +2.5% vs a 4.0% 9-yr median  (-0.15 × 20%  =  -0.030)
+    +  dividend €0.310 a share for the last full year; from June 2010 part of the dividend is paid through free-allocation (scrip) share issues, the rights saleable to Iberdrola at a fixed price (IB51); the March 2011 share issue to Qatar Holding (6.16% of the enlarged capital) (IB52); the July 2011 merger of Iberdrola Renovables into Iberdrola, its minority shares exchanged for new Iberdrola shares (IB35); a proposed capital reduction of up to 2.4% through repurchased shares (2013) (IB45); a buyback programme of up to 0.662% of the share capital for its redemption, a capital reduction (2014) (IB56); a buyback programme of up to 0.199% of the share capital for its redemption, a capital reduction (2015) (IB63); a buyback programme of up to 0.131% of the share capital for its redemption, a capital reduction (2016) (IB73); a buyback programme of up to 0.48% of the share capital for its redemption, a capital reduction (2017) (IB83) (the new shares in BASE as dilution)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth                       +2.5%    -26.0%  -28.5%  Prices, volumes and fuel pass-through…
+  Gross margin growth                  +5.1%     +7.0%   +1.9%  Generation margins and regulated inco…
+  EBIT margin change                 +88.0bp  -770.0bp  -858.0bp  Costs and depreciation outrun revenues
+  Pre-tax margin change              +60.4bp  -720.0bp  -780.4bp  Financing costs and asset gains turn …
+  Net profit growth                   +17.5%    +13.0%   -4.5%  Net profit falls
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€3.93  (model)  /  €3.26 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: gross margin growth went from -2.3% (Q1 2017) to +5.1% (Q2 2017);
+  the bear case needs the EBIT margin (+88.0bp now) and revenues
+  (+2.5% now) to give way as well. Spain's networks and generation carry most of the gross margin;
+  the bear needs the regulated income and the generation margins to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €0.42  (FY2017E: no numeric EPS guide for the year, FY16's €0.421 stands)
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2007 18.0x, 2008 8.5x, 2009 8.4x, 2010 9.0x, 2011 9.6x, 2012 6.2x, 2013 9.1x, 2014 12.5x, 2015 14.9x, 2016 12.8x, 2017 13.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €3.79/share
+  Current €6.89 vs Updated EPP €3.79:  +82%  ⚠ far above floor — large drawdown room
+  Bear €3.26 vs Updated EPP €3.79:  -14%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth                              -6.0       -8.5   BASE floor (vs +2 now)
+  Gross margin growth                         11.0       +5.9   BASE floor (vs +5 now)
+  EBIT margin change                        -350.0     -438.0   BASE floor (vs +88 now)
+  Pre-tax margin change                     -310.0     -370.4   BASE floor (vs +60 now)
+  Net profit growth                           16.0       -1.5   BASE floor (vs +18 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €0.42 × (1+0.0%)² = €0.42
+  At 13x P/E (conservative):  €5.47/share
+  + Cumul. dividends (2yr):  +€0.64/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €5.47  (▼1.42 from €6.89)
+  Conservative total return:  -11% over 2yr  = -6%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (16.4x)
+  mean-reverts to 13x. Breakeven at 13x needs FY2019E EPS of €0.48,
+  i.e. 6.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €5.53  –  €7.30  (at 77th pct of range)
+  Annual dividend:      €0.31/share  (yield 4.5%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.39
+  1-sigma range (1yr):  €5.81  –  €7.97  (€6.89 ± 16%)
+  2-sigma range (1yr):  €4.73  –  €9.05
+  ────────────────────────────────────────────────────────────
+  Bear €3.26 requires:  ~3.4σ price move  (unusual — requires fundamental break)
+  An integrated electricity utility (networks, generation, renewables) with a 0.4 beta: the stock is +23% off its December
+  low while gross margin growth went from -2.3% (Q1 2017) to +5.1% (Q2 2017).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.34   9.6x  €   3.26    20.2%      1.2%   +18.9pp  EPS -10.7%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        0.41  13.0x  €   5.33    59.6%      4.3%   +55.3pp  EPS -1.4%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        0.41  15.4x  €   6.31    17.1%     15.0%    +2.1pp  EPS -1.4%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.49  16.8x  €   8.23     3.2%     79.5%   -76.2pp  EPS +8.3%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €5.17  /  Market EV: €7.76  /  Current: €6.89
+  Conservative EV (2yr, ④): €5.47 + €0.64 divs = €6.11 total value
+  Downside (→ Bear €3.26): 52.7%   Upside (→ Bull €6.31): -8.4%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €6.89 the market needs €9.11 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.82: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +82%    -1.95  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +82%    -1.59  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +82%    -1.98  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +82%    -1.98  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +82%    -1.95  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +82%    -1.65  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +36%    -1.85  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +82%    -1.95  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the 9M 2017 results (nine months) (its date is announced by a relevant-fact notice nearer the time) — the next read on the gross margin (+5.1% now) and revenues (+2.5% now)
+  (2) Margins — EBIT +88.0bp, pre-tax +60.4bp in Q2 2017: regulated tariffs, fuel and CO2 costs, financing
+  (3) The FY17 outlook — no numeric EPS guide for the year in force: Iberdrola guides in words and multi-year targets
+  (4) Net profit — Q2 2017 €690.8M vs €588.0M (+17.5%), the pre-tax margin +60.4bp
+  (5) Capital return at 16x — a shareholder remuneration of €0.310 a share for the last full year (cash and the price Iberdrola guarantees for the scrip rights); a buyback programme of up to 0.48% of the share capital for its redemption, a capital reduction (2017) (IB83): management's own read of the multiple
+  ✕ AVOID  |  EPP floor €3.79  |  ADD below ~€4.53  |  TRIM above €6.31
+════════════════════════════════════════════════════════════════════════
+

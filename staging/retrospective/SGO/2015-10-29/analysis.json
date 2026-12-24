@@ -1,0 +1,292 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SGO",
+ "company": "Compagnie de Saint-Gobain",
+ "as_of": "2015-10-29",
+ "price_date": "2015-10-29",
+ "price": 37.5,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); building-materials signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "glass, building materials and their distribution, sold mostly to construction and renovation; 'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2014, risk factors); online trade is the one live theme in the registry that touches the group (of the live themes, OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document de référence 2014 names the cloud only as a tool of the Group's own information systems; STREAMING is scoped to television networks and pay-TV; the document de référence 2014 says that online trade has lowered the barriers to entry), so ECOMMERCE is on the watch list, for the distribution division",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Saint-Gobain's own document de référence 2014 says that online trade 'a réduit les barrières à l’entrée' (translation: [the low investment needed to launch an online trading platform] has lowered the barriers to entry). At the same time the distribution brands develop e-commerce services of their own. The stock trades at 19.1x FY15E: a premium. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of its building distribution specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "glass, building materials and their distribution, sold mostly to construction and renovation; 'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2014, risk factors); online trade is the one live theme in the registry that touches the group (of the live themes, OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document de référence 2014 names the cloud only as a tool of the Group's own information systems; STREAMING is scoped to television networks and pay-TV; the document de référence 2014 says that online trade has lowered the barriers to entry), so ECOMMERCE is on the watch list, for the distribution division. cyclical (obsolescence risk 2/5); price rich; +59% to EPP floor; model-vs-market gap -0.59; conservative 2yr -20%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 23.52,
+  "epp_gap_pct": 59.4,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.5,
+  "sca": -0.023,
+  "adj_composite": 2.377,
+  "market_composite": 2.97,
+  "adj_gap": -0.59,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -20.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.11,
+    "pe": 10.2,
+    "price": 1,
+    "desc": "EPS -76.0%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.77,
+    "pe": 14.3,
+    "price": 25,
+    "desc": "EPS -5.1%/yr (Q3 like-for-like sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.77,
+    "pe": 19.5,
+    "price": 35,
+    "desc": "EPS -5.1%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.29,
+    "pe": 21.8,
+    "price": 115,
+    "desc": "EPS +64.3%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 59.4,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 24.33,
+   "epp_gap_pct": 59.4,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 59.4,
+   "adj_gap": -0.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 59.4,
+   "adj_gap": -0.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 59.4,
+   "adj_gap": -0.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 59.4,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 27.6,
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 59.4,
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "SGO (retrospective, 2015-10-29) ✕ AVOID — Ratio B infx (97.3% downside to Bear €1 / +-6.7% upside to Bull €35) | Adj composite 2.38 vs market 2.97: gap -0.59 [OVERVALUED] | +59% above the EPP floor €24 (12x FY15E €1.96) | Conservative 2-yr case: -20.0% total (-10.0%/yr) | At 19.1x FY15E the 15% hurdle price €50 sits above the BULL case; sales +2.2% in Q3 2015, forward revenues +0.2% (no FY15 sales guide, Q3 2015 like-for-like sales growth); e-commerce is live and named by the company; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "SG63",
+   "published": "2015-04-24",
+   "filed": "announced available 2015-04-23 17:54 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document de référence 2014 (AMF D.15-0389)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "2014 and restated 2013 figures, share prices, end of the car-glass case, online trade"
+  },
+  {
+   "id": "SG60",
+   "published": "2015-02-25",
+   "filed": "released 2015-02-25 17:50 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2014 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2014 figures, 2013 restated for IFRS 10 and 11, sales by division, dividend, 2015 objectives"
+  },
+  {
+   "id": "SG49",
+   "published": "2014-03-31",
+   "filed": "announced available 2014-03-31 16:13 Paris time, during the session",
+   "title": "Saint-Gobain document de référence 2013 (AMF D.14-0224)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "ten-year table of consolidated data, share prices, car-glass provision"
+  },
+  {
+   "id": "SG46",
+   "published": "2014-01-10",
+   "filed": "released 2014-01-10 18:12 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2013",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "555,176,790 shares in issue"
+  },
+  {
+   "id": "SG59",
+   "published": "2015-01-12",
+   "filed": "released 2015-01-12 18:47 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2014",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "561,895,566 shares in issue"
+  },
+  {
+   "id": "SG64",
+   "published": "2015-04-28",
+   "filed": "released 2015-04-28 18:48 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2015 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2015 sales, 2015 objectives"
+  },
+  {
+   "id": "SG61",
+   "published": "2015-04-03",
+   "filed": "released 2015-04-03 18:01 Paris time, not a trading day, so used from the next one",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 March 2015",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "562,171,222 shares in issue"
+  },
+  {
+   "id": "SG68",
+   "published": "2015-07-29",
+   "filed": "released 2015-07-29 18:42 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-half 2015 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2015 figures and H1 2014 restated without packaging, sales by quarter, 2015 objectives"
+  },
+  {
+   "id": "SG66",
+   "published": "2015-07-07",
+   "filed": "released 2015-07-07 19:23 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 June 2015",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "566,891,611 shares in issue"
+  },
+  {
+   "id": "SG71",
+   "published": "2015-10-28",
+   "filed": "released 2015-10-28 17:59 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain nine-month 2015 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "nine-month and Q3 2015 sales, 2015 objectives"
+  },
+  {
+   "id": "SG70",
+   "published": "2015-10-07",
+   "filed": "released 2015-10-07 20:40 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 September 2015",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "573,882,456 shares in issue"
+  },
+  {
+   "id": "SG17",
+   "published": "2010-02-25",
+   "filed": "released 2010-02-25 17:51 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2009 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2009 figures, sales by division, dividend, 2010 objectives"
+  },
+  {
+   "id": "SG69",
+   "published": "2015-10-05",
+   "filed": "released 2015-10-05 18:41 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 9 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "564.9 million shares in issue"
+  },
+  {
+   "id": "SG65",
+   "published": "2015-06-08",
+   "filed": "released 2015-06-08 08:59 Paris time, before the open",
+   "title": "Saint-Gobain release on exclusive talks with Apollo over Verallia",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "a firm offer of €2,945M"
+  },
+  {
+   "id": "SG67",
+   "published": "2015-07-23",
+   "filed": "released 2015-07-23 13:50 Paris time, during the session",
+   "title": "Saint-Gobain release on the European Commission's clearance of the Sika project",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "clearance without conditions"
+  },
+  {
+   "id": "W0",
+   "published": "2015-10-29",
+   "title": "Yahoo Finance daily prices, SGO.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SGO.PA/history",
+   "supports": "close €37.50 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

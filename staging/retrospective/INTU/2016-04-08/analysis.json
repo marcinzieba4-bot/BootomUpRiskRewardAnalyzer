@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "INTU",
+ "company": "Intuit Inc.",
+ "as_of": "2016-04-08",
+ "price_date": "2016-04-08",
+ "price": 103.38,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged-software signals with Intuit's rule-T thresholds; fiscal years ending on July 31",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Intuit Inc. creates business and financial management solutions that help simplify the business of life for small businesses, consumers, and accounting professionals.' 'We face intense competition in all of our businesses, both domestically and internationally.' 'Our small business products and services face competitive challenges from companies such as The Sage Group plc, which offers software and associated services that directly target small business customers.' Consumer tax: 'In the U.S. private sector we face intense competition from H&R Block, which provides tax preparation services in its stores and a competing software offering called H&R Block At Home' (FY2015 10-K). 'Our businesses are highly seasonal and our quarterly results could fluctuate significantly.' (the same 10-K): seasonal within the year, so every growth rate here is against the same quarter a year before; DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); no disruption theme in taxonomy_eras.json is scoped to Intuit's business on this date: OFFSHORE covers IT services (Intuit sells software and buys such services: 'We outsource to several firms domestically and internationally.'), and CLOUD covers on-premise hardware, storage, legacy databases and data-center outsourcing, while the company's own cloud words are about how it delivers and grows ('an increasingly borderless world, the prevalence of mobile devices, and the scalability of the cloud – we see significant opportunities to drive future growth', the FY2015 10-K) and about rivals in its markets ('There are also large, cloud-based service companies who innovate quickly and serve small businesses and consumers.', the same 10-K); ECOMMERCE covers physical retail, malls, grocery and distribution, while Intuit sells software, its packaged part also through stores ('We sell these products and services directly and through distributors to office supply superstores, warehouse clubs, consumer electronics retailers, general mass merchandisers, online retailers, and catalogs.', the FY2015 10-K); STREAMING covers linear TV networks and pay-TV bundles and ENERGY_TRANSITION oil, gas and coal reserves and refining: Intuit owns none, and the FY2015 10-K has no words on them; so the watch list is empty and these words stay here (the CRM and ADBE reading)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Intuit Inc. creates business and financial management solutions that help simplify the business of life for small businesses, consumers, and accounting professionals.' 'We face intense competition in all of our businesses, both domestically and internationally.' 'Our small business products and services face competitive challenges from companies such as The Sage Group plc, which offers software and associated services that directly target small business customers.' Consumer tax: 'In the U.S. private sector we face intense competition from H&R Block, which provides tax preparation services in its stores and a competing software offering called H&R Block At Home' (FY2015 10-K). 'Our businesses are highly seasonal and our quarterly results could fluctuate significantly.' (the same 10-K): seasonal within the year, so every growth rate here is against the same quarter a year before; DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); no disruption theme in taxonomy_eras.json is scoped to Intuit's business on this date: OFFSHORE covers IT services (Intuit sells software and buys such services: 'We outsource to several firms domestically and internationally.'), and CLOUD covers on-premise hardware, storage, legacy databases and data-center outsourcing, while the company's own cloud words are about how it delivers and grows ('an increasingly borderless world, the prevalence of mobile devices, and the scalability of the cloud – we see significant opportunities to drive future growth', the FY2015 10-K) and about rivals in its markets ('There are also large, cloud-based service companies who innovate quickly and serve small businesses and consumers.', the same 10-K); ECOMMERCE covers physical retail, malls, grocery and distribution, while Intuit sells software, its packaged part also through stores ('We sell these products and services directly and through distributors to office supply superstores, warehouse clubs, consumer electronics retailers, general mass merchandisers, online retailers, and catalogs.', the FY2015 10-K); STREAMING covers linear TV networks and pay-TV bundles and ENERGY_TRANSITION oil, gas and coal reserves and refining: Intuit owns none, and the FY2015 10-K has no words on them; so the watch list is empty and these words stay here (the CRM and ADBE reading). durable franchise (obsolescence risk 2/5); price rich; +91% to EPP floor; model-vs-market gap -0.96; conservative 2yr -34%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 54.08,
+  "epp_gap_pct": 91.2,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.95,
+  "sca": -0.062,
+  "adj_composite": 2.788,
+  "market_composite": 3.75,
+  "adj_gap": -0.96,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -34.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.63,
+    "pe": 17.2,
+    "price": 10.84,
+    "desc": "EPS -50.7%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.96,
+    "pe": 23.6,
+    "price": 69.86,
+    "desc": "EPS +7.3%/yr (Q3 FY16 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.96,
+    "pe": 26.2,
+    "price": 77.55,
+    "desc": "EPS +7.3%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.47,
+    "pe": 41.5,
+    "price": 144.0,
+    "desc": "EPS +16.1%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 91.2,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 4.64,
+   "epp_gap_pct": 91.2,
+   "adj_gap": -0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 91.2,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 91.2,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 91.2,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 91.2,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 67.3,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 91.2,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "INTU (retrospective, 2016-04-08) ✕ AVOID — Ratio B infx (89.5% downside to Bear $10.84 / -25.0% upside to Bull $77.55) | Adj composite 2.79 vs market 3.75: gap -0.96 [OVERVALUED] | +91% above the EPP floor $54.08 (21x FY16E $2.58) | Conservative 2-yr case: -34.1% total (-17.0%/yr) | At 40.1x FY16E the 15% hurdle price $136.72 sits above the BULL case; revenue +23.2% YoY in Q2 FY16, forward revenues +3.5-5.9% (Q3 FY16 revenue guide (Q2 FY16 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "IN52",
+   "published": "2015-09-02",
+   "filed": "accepted 2015-09-01 16:06 ET (after the close); public before the open of 2015-09-02",
+   "title": "Intuit Inc. 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687815000116/0000896878-15-000116.txt",
+   "supports": "the fiscal 2015 history vintage (five-year summary 2011-2015, statements 2013-2015), segments, the quarters of fiscal 2015 without the businesses held for sale"
+  },
+  {
+   "id": "IN12",
+   "published": "2008-09-12",
+   "filed": "accepted 2008-09-12 13:43 ET (during the session)",
+   "title": "Intuit Inc. 10-K for fiscal 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000095013408016540/0000950134-08-016540.txt",
+   "supports": "the fiscal 2008 history vintage (five-year summary 2004-2008, statements 2006-2008), segments"
+  },
+  {
+   "id": "IN13",
+   "published": "2009-09-16",
+   "filed": "accepted 2009-09-15 16:14 ET (after the close); public before the open of 2009-09-16",
+   "title": "Intuit Inc. 10-K for fiscal 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000095012309043307/0000950123-09-043307.txt",
+   "supports": "the fiscal 2009 history vintage (five-year summary 2005-2009, statements 2007-2009), segments"
+  },
+  {
+   "id": "IN28",
+   "published": "2010-09-16",
+   "filed": "accepted 2010-09-16 14:33 ET (during the session)",
+   "title": "Intuit Inc. 10-K for fiscal 2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000095012310086635/0000950123-10-086635.txt",
+   "supports": "the fiscal 2010 history vintage (five-year summary 2006-2010, statements 2008-2010), segments"
+  },
+  {
+   "id": "IN29",
+   "published": "2011-09-14",
+   "filed": "accepted 2011-09-14 14:52 ET (during the session)",
+   "title": "Intuit Inc. 10-K for fiscal 2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687811000093/0000896878-11-000093.txt",
+   "supports": "the fiscal 2011 history vintage (five-year summary 2007-2011, statements 2009-2011), segments"
+  },
+  {
+   "id": "IN30",
+   "published": "2012-09-13",
+   "filed": "accepted 2012-09-13 15:49 ET (during the session)",
+   "title": "Intuit Inc. 10-K for fiscal 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687812000146/0000896878-12-000146.txt",
+   "supports": "the fiscal 2012 history vintage (five-year summary 2008-2012, statements 2010-2012), segments, the quarters of fiscal 2012 without Intuit Websites"
+  },
+  {
+   "id": "IN31",
+   "published": "2013-09-16",
+   "filed": "accepted 2013-09-13 16:00 ET (38 seconds after the close); public before the open of 2013-09-16",
+   "title": "Intuit Inc. 10-K for fiscal 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687813000149/0000896878-13-000149.txt",
+   "supports": "the fiscal 2013 history vintage (five-year summary 2009-2013, statements 2011-2013), segments, the quarters of fiscal 2013 without the businesses sold"
+  },
+  {
+   "id": "IN51",
+   "published": "2014-09-12",
+   "filed": "accepted 2014-09-12 15:19 ET (during the session)",
+   "title": "Intuit Inc. 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687814000163/0000896878-14-000163.txt",
+   "supports": "the fiscal 2014 history vintage (five-year summary 2010-2014, statements 2012-2014), segments"
+  },
+  {
+   "id": "IN61",
+   "published": "2015-08-21",
+   "filed": "accepted 2015-08-20 16:02 ET (after the close); public before the open of 2015-08-21",
+   "title": "Intuit Q4 FY15 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687815000111/0000896878-15-000111.txt",
+   "supports": "the Q4 FY15 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN60",
+   "published": "2015-05-22",
+   "filed": "accepted 2015-05-21 16:12 ET (after the close); public before the open of 2015-05-22",
+   "title": "Intuit Q3 FY15 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687815000048/0000896878-15-000048.txt",
+   "supports": "the Q3 FY15 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN62",
+   "published": "2015-11-20",
+   "filed": "accepted 2015-11-19 16:03 ET (after the close); public before the open of 2015-11-20",
+   "title": "Intuit Q1 FY16 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687815000138/0000896878-15-000138.txt",
+   "supports": "the Q1 FY16 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN58",
+   "published": "2014-11-21",
+   "filed": "accepted 2014-11-20 16:02 ET (after the close); public before the open of 2014-11-21",
+   "title": "Intuit Q1 FY15 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687814000184/0000896878-14-000184.txt",
+   "supports": "the Q1 FY15 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN63",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-25 16:04 ET (after the close); public before the open of 2016-02-26",
+   "title": "Intuit Q2 FY16 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687816000195/0000896878-16-000195.txt",
+   "supports": "the Q2 FY16 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN59",
+   "published": "2015-02-20",
+   "filed": "accepted 2015-02-19 16:03 ET (after the close); public before the open of 2015-02-20",
+   "title": "Intuit Q2 FY15 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687815000032/0000896878-15-000032.txt",
+   "supports": "the Q2 FY15 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "Y0",
+   "published": "2016-04-08",
+   "title": "Yahoo Finance daily prices, INTU and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/INTU/history",
+   "supports": "close $103.38 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

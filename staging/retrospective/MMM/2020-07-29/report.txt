@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  MMM  ·  3M Company  ·  $156.25  ·  RETROSPECTIVE as of 2020-07-29
+  Signal: ◐ WATCHLIST   Ratio B: 1.10x   Adj gap: -1.45  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2020-07-29; latest print Q2 2020 (2020-07-28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Safety and Industrial     $    10.0  $  10.0  $  10.5      +0.0      +0.5
+    -7.1% revenues in 2019
+  Transportation and Elect  $     8.3  $   8.3  $   8.7      +0.0      +0.4
+    -5.0% revenues in 2019
+  Health Care               $     6.4  $   6.4  $   6.7      +0.0      +0.3
+    +8.9% revenues in 2019
+  Consumer                  $     4.4  $   4.4  $   4.6      +0.0      +0.2
+    +0.1% revenues in 2019
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    29.1  $  29.1  $  30.5      +0.0      +1.4
+  FY2020E = FY19 $32.14B × (1 − 9.2%: no FY20 sales guide in numbers, Q2 2020 local-currency growth, applied to the year); split pro rata to 2019 net sales by business segment
+  Q2 2020 (2020-07-28): net sales $7.18B -12.2%; local currency -9.2%, price +0.5%;
+  operating margin 19.62% (-121.0bp); EPS $1.78 vs $2.13 (-16.4%), both excluding special items
+  Activity: Q2 2020 local-currency sales -9.2%, selling prices +0.5%, net sales -12.2%; the release's reconciliation: the company's adjusted figures, operating income $1,408M (GAAP $1,740M) and diluted EPS $1.78 (GAAP $2.22); the year-ago quarter $1,702M and $2.13, as the release's reconciliation shows it; local-currency sales including acquisitions: organic -13.1% plus acquisitions +3.9%
+  FY20 guide (Q4 2019 release, Q1 2020 release, Q2 2020 release): no sales guide in numbers; outlook withdrawn (Q2 2020 release: guidance remains withdrawn)
+
+  FY2020E EPS check:  $29.1B × 17.8% pre-tax × (1−19.8%) ÷ 0.581B  =  $7.14  (FY2020E: the Q1 2020 release withdrew the year's outlook ('Therefore, 3M believes it is prudent to withdraw its previously communicated full-year 2020 outlook, which was provided on January 28, 2020.'); the Q2 2020 release: 'Therefore, 3M continues to believe it is prudent to not provide guidance.'; FY19's $9.10 stands (the rollover rule))
+  FY2022E BEAR check: $29.1B × 17.8% ÷ 0.553B  =  $7.50  (scenario $6.89)
+  FY2022E BULL check: $30.5B × 18.2% ÷ 0.553B  =  $8.04  (scenario $10.08)
+  Every 1pp of pre-tax margin ≈ $0.40 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Local-currency sales growth         -7.0%   ≥-1.0%    ≥6.0%   ≥11.0%     -9.2%  ⚠ BEAR  █░░░
+  EPS growth (ex special items)      -24.0%   ≥-7.0%   ≥10.0%   ≥24.0%    -16.4%  ⚠ BEAR  █░░░
+  Sales growth                       -14.0%   ≥-4.0%    ≥6.0%   ≥12.0%    -12.2%  ⚠ BEAR  █░░░
+  Op. margin chg (ex special)       -300.0bp  ≥-110.0bp  ≥80.0bp  ≥260.0bp  -121.0bp  ⚠ BEAR  █░░░
+  Selling price change                -3.0%   ≥-1.0%    ≥0.0%    ≥1.0%     +0.5%  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   2.99 / 4.00  (back-solved from $156 + 15% hurdle)
+  SCA adjustment:    +0.09  ·  EPP-distance adj +0.00  →  Adj composite 1.54  →  Gap -1.45  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 net sales -1.9%, local currency +0.5%; Q2 local currency -9.2%, operating margin 19.62% (-121bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 17.2x FY20E vs a 18.8x 10-yr median (34th percentile of its own range)  (+0.27 × 25%  =  +0.068)
+    -  Growth vs own history: no FY20 sales guide in numbers, Q2 2020 local-currency sales -9.2% vs a 3.1% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY19 free cash flow $5.37B (operating cash flow $7.070B less capital spending $1.699B), dividend $5.88 a year, In 2019, the Company purchased $1.4 billion of its own stock, compared to purchases of $4.9 billion in 2018 and $2.1 billion in 2017.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Local-currency sales growth          -9.2%     -7.0%   +2.2%  Organic volumes fall with industrial …
+  EPS growth (ex special items)       -16.4%    -24.0%   -7.6%  Volume deleverage outruns the cost ac…
+  Sales growth                        -12.2%    -14.0%   -1.8%  Volumes and a stronger dollar both cu…
+  Op. margin chg (ex special)       -121.0bp  -300.0bp  -179.0bp  Deleverage and raw materials squeeze …
+  Selling price change                 +0.5%     -3.0%   -3.5%  Prices cut to hold volume
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$116  (model)  /  $97 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: Local-currency sales growth went from +5.1% (Q1 2020) to -9.2% (Q2 2020);
+  the bear case needs EPS (-16.4% now) and sales
+  (-12.2% now) to give way as well. Four businesses, more than 60% of sales outside the United States and price
+  increases against raw materials; the bear needs volume to fall across most of them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $9.10  (FY2020E: the Q1 2020 release withdrew the year's outlook ('Therefore, 3M believes it is prudent to withdraw its previously communicated full-year 2020 outlook, which was provided on January 28, 2020.'); the Q2 2020 release: 'Therefore, 3M continues to believe it is prudent to not provide guidance.'; FY19's $9.10 stands (the rollover rule))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2010 13.7x, 2011 11.9x, 2012 13.1x, 2013 14.1x, 2014 16.5x, 2015 18.2x, 2016 16.8x, 2017 19.0x, 2018 17.1x, 2019 16.6x, 2020 13.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $146/share
+  Current $156 vs Updated EPP $146:  +7%  moderate distance to floor
+  Bear $97 vs Updated EPP $146:  -33%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Local-currency sales growth                 -1.0       +8.2   BASE floor (vs -9 now)
+  EPS growth (ex special items)               -7.0       +9.4   BASE floor (vs -16 now)
+  Sales growth                                -4.0       +8.2   BASE floor (vs -12 now)
+  Op. margin chg (ex special)               -110.0      +11.0   BASE floor (vs -121 now)
+  Selling price change                        -1.0       -1.5   BASE floor (vs +0 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $9.10 × (1+0.0%)² = $9.10
+  At 18x P/E (conservative):  $164/share
+  + Cumul. dividends (2yr):  +$12.11/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $164  (▲8 from $156)
+  Conservative total return:  +13% over 2yr  = +6%/yr
+
+  At 17.2x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2022E EPS of $8.01,
+  i.e. -6.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $114.04  –  $182.55  (at 62th pct of range)
+  Annual dividend:      $5.88/share  (yield 3.8%)
+  Realized vol (1yr):   38% annualized
+  Beta vs broad market: 0.86
+  1-sigma range (1yr):  $97  –  $216  ($156 ± 38%)
+  2-sigma range (1yr):  $37  –  $275
+  ────────────────────────────────────────────────────────────
+  Bear $97 requires:  ~1.0σ price move  (within normal vol range)
+  A diversified industrial with a 0.9 beta: the stock is +33% off its March
+  low while Local-currency sales growth went from +5.1% (Q1 2020) to -9.2% (Q2 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        6.89  14.1x  $     97    57.2%      4.6%   +52.6pp  EPS -13.0%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        7.91  18.8x  $    149    31.9%     16.0%   +15.9pp  EPS -6.8%/yr (Q2 LC sales + margin + buyback); P/E at its 10-yr median
+  BULL       10.08  20.8x  $    210     9.1%     55.9%   -46.8pp  EPS +5.2%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.66  22.2x  $    259     1.7%     23.5%   -21.8pp  EPS +13.2%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $127  /  Market EV: $207  /  Current: $156
+  Conservative EV (2yr, ④): $164 + $12.11 divs = $176 total value
+  Downside (→ Bear $97): 37.9%   Upside (→ Bull $210): 34.4%   Ratio B 1.10x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $156 the market needs $207 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.99 against a model
+  read of 1.54: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.10x      +7%    -1.45  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.73x      +7%    -1.03  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.84x      +7%    -1.80  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.94x      +7%    -1.29  OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.33x      +7%    -1.60  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.10x      +7%    -1.15  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.10x     -10%    -1.25  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.10x      +7%    -1.03  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2020 print — the next read on local-currency sales (-9.2% now) and price (+0.5% now)
+  (2) Margins — operating -121.0bp in Q2 2020 (excluding special items): volume, raw materials and restructuring
+  (3) The FY20 outlook — withdrawn (Q1 2020 release), FY19's $9.10 stands
+  (4) A FY20 sales guide in numbers — withdrawn (Q1 2020 release)
+  (5) Capital return at 17x — In 2019, the Company purchased $1.4 billion of its own stock, compared to purchases of $4.9 billion in 2018 and $2.1 billion in 2017.: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $146  |  ADD below ~$127  |  TRIM above $210
+════════════════════════════════════════════════════════════════════════
+

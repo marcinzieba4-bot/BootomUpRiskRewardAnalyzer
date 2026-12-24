@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  INTU  ·  Intuit Inc.  ·  $563.97  ·  RETROSPECTIVE as of 2026-01-23
+  Signal: ◉ BUY   Ratio B: 0.20x   Adj gap: +1.28  [UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2026-01-23; latest print Q1 FY26 (November 20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Global Business Solutions     $ 12.41  $12.41  $16.89    +0.00    +4.48
+    +16.2% revenue in FY25
+  Consumer                      $  8.68  $ 8.68  $11.83    +0.00    +3.15
+    +14.8% revenue in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 21.09  $21.09  $28.72    +0.00    +7.63
+  FY2026E = FY25 $18.831B × (1 + 12.0%: FY26 revenue guide ($20,997-21,186M, Q1 FY26 release)); split pro rata to FY25 segment revenue (as the 8-K of 2025-11-20 recasts it)
+  Q1 FY26 (November 20): revenue $3.885B +18.3% YoY (+1.4% QoQ); deferred revenue $1.045B +17.2%; support + S&M + R&D + G&A +13.9%;
+  gross margin 77.27% (+234.0bp); operating margin 13.75% (+549.1bp); EPS $1.59 vs $0.70
+  Revenue: revenue $3,885.0M vs $3,283.0M a year earlier, $3,831.0M the quarter before (a seasonal business); deferred revenue $1,045.0M (2025-10-31) vs $892.0M a year earlier (the balance sheets); GAAP diluted EPS $1.59 vs $0.70; diluted shares 281.0M; 'Grew total revenue to $3.9 billion, up 18 percent.' (Q1 FY26 release)
+  Q2 FY26 outlook: Q2 FY26 revenue $4,519-4,549M ('Three Months Ending January 31, 2026: Revenue | 4,519 | 4,549') against Q2 FY25's $3,963.0M (IN118): +14% to +14.8% YoY (the release: 'Revenue growth of approximately 14 to 15 percent'); display only: 'Three Months Ending January 31, 2026: Diluted net income per share | 1.76 | 1.81'; FY26 guide (Q4 FY25 release, Q1 FY26 release): GAAP diluted EPS $15.49-15.69 ('Twelve Months Ending July 31, 2026: Diluted net income per share | 15.49 | 15.69', Q1 FY26 release); non-GAAP 22.98 to 23.18, display only ('Reflects estimated adjustments in item [c], income taxes related to these adjustments, other income tax effects related to the use of the non-GAAP tax rate, and adjustments for a net loss on other long-term investments.'); revenue $20,997-21,186M ('Twelve Months Ending July 31, 2026: Revenue | 20,997 | 21,186', Q1 FY26 release; the segment bridge only); GAAP operating income $5,782-5,859M (dollars, display only, Q1 FY26 release); no FY26 operating margin row, so no guided step (none is derived from two dollar ranges)
+
+  FY2026E EPS check:  $21.090B × 25.7% pre-tax × (1−20.0%) ÷ 0.281B  =  $15.41  (FY2026E EPS, guide midpoint ($15.49-15.69, Q1 FY26 release))
+  FY2028E BEAR check: $21.090B × 25.7% ÷ 0.285B  =  $15.19  (scenario $14.46)
+  FY2028E BULL check: $28.720B × 26.1% ÷ 0.285B  =  $21.01  (scenario $21.77)
+  Every 1pp of pre-tax margin ≈ $0.600 EPS ≈ $26.30/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -18.0%    ≥-1.0%    ≥16.0%    ≥36.0%    +18.3%  ▲ BULL  ███░
+  Deferred revenue growth                -9.0%     ≥5.0%    ≥19.0%   ≥158.0%    +17.2%  ◦ BASE  ██░░
+  Gross margin change                 -840.0bp  ≥-380.0bp   ≥70.0bp  ≥300.0bp  +234.0bp  ▲ BULL  ███░
+  Opex growth less revenue             +11.0pp    ≤5.0pp   ≤-1.0pp  ≤-16.0pp    -4.4pp  ▲ BULL  ███░
+  Operating margin change             -1540.0bp  ≥-740.0bp   ≥60.0bp  ≥1690.0bp  +549.1bp  ▲ BULL  ███░
+  Generative AI: net effect on software seats    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   1.62 / 4.00  (back-solved from $563.97 + 15% hurdle)
+  SCA adjustment:    +0.25  ·  EPP-distance adj +0.00  →  Adj composite 2.90  →  Gap +1.28  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenue +15.6%, gross margin 79.6%; Q1 deferred revenue +17.2% YoY  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 36.2x FY26E vs a 43.8x 10-yr median (25th percentile of its own range)  (+0.42 × 25%  =  +0.105)
+    +  Growth vs own history: Q2 FY26 revenue guide (Q1 FY26 release) +14-14.8% vs a 13.3% 9-yr median  (+0.11 × 20%  =  +0.022)
+    +  Cash, cash equivalents and investments $3.696B (Q1 FY26), long-term debt $5,391.0M and short-term debt $749.0M, long-term investments $92.0M apart, FY25 free cash flow $6.083B (operating cash flow $6,207.0M less purchases of property and equipment $84.0M and internal use software $40.0M), dividend $4.80 a year  (+0.30 × 15%  =  +0.045)
+    +  Generative AI: Intuit builds AI into its own platform  (+0.20 × 10%  =  +0.020)
+    -  AI competition (FY2025 10-K): rivals may deploy AI that reduces demand for its products  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +18.3%    -18.0%  -36.3%  Tax units or small-business software …
+  Deferred revenue growth               +17.2%     -9.0%  -26.2%  Subscriptions and support plans stop …
+  Gross margin change                 +234.0bp  -840.0bp  -1074.0bp  Services and amortization outgrow sof…
+  Opex growth less revenue              -4.4pp   +11.0pp  +15.4pp  Support, marketing, R&D and G&A outgr…
+  Operating margin change             +549.1bp  -1540.0bp  -2089.1bp  Operating leverage works in reverse
+  Generative AI: net effect on software seats    +2.0/4    +1.0/4  -1.0/4  Customers move bookkeeping and tax wo…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$594.42  (model)  /  $451.15 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: revenue went from +20.3% (Q4 FY25) to +18.3% YoY (Q1 FY26), +1.4% on the quarter before (seasonal);
+  the bear case needs deferred revenue (+17.2% YoY now) and the operating
+  margin (+549.1bp now) giving way. A slowdown shows up in the next quarter's revenue guide first, then in
+  deferred revenue and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $15.59  (FY2026E EPS, guide midpoint ($15.49-15.69, Q1 FY26 release))
+  Min viable P/E at panic:          33x  [median of calendar-year P/E lows: 2016 27.9x, 2017 26.3x, 2018 30.0x, 2019 32.0x, 2020 28.1x, 2021 47.8x, 2022 42.9x, 2023 44.6x, 2024 44.0x, 2025 39.8x, 2026 33.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $514.47/share
+  Current $563.97 vs Updated EPP $514.47:  +10%  moderate distance to floor
+  Bear $451.15 vs Updated EPP $514.47:  -12%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -1.0      -19.3   BASE floor (vs +18 now)
+  Deferred revenue growth                        5.0      -12.2   BASE floor (vs +17 now)
+  Gross margin change                         -380.0     -614.0   BASE floor (vs +234 now)
+  Opex growth less revenue                       5.0       +9.4   BASE floor (vs -4 now)
+  Operating margin change                     -740.0    -1289.1   BASE floor (vs +549 now)
+  Generative AI: net effect on software seats             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $15.59 × (1+11.7%)² = $19.44
+  At 43x P/E (conservative):  $836.00/share
+  + Cumul. dividends (2yr):  +$9.89/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $836.00  (▲272.03 from $563.97)
+  Conservative total return:  +50% over 2yr  = +25%/yr
+
+  At 36.2x the multiple is already near its 43x median, so the conservative
+  case is a growth question: breakeven at 43x needs FY2028E EPS of $12.89,
+  i.e. -9.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $520.69  –  $813.70  (at 15th pct of range)
+  Annual dividend:      $4.80/share  (yield 0.9%)
+  Realized vol:         32% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.94
+  1-sigma range (1yr):  $382.94  –  $745.00  ($563.97 ± 32%)
+  2-sigma range (1yr):  $201.90  –  $926.04
+  ────────────────────────────────────────────────────────────
+  Bear $451.15 requires:  ~0.6σ price move  (within normal vol range)
+  A seasonal software company, read year on year: the stock is +7% off its January
+  low (52 weeks) while revenue went from +20.3% (Q4 FY25) to +18.3% YoY (Q1 FY26), +1.4% on the quarter before (seasonal).
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       14.46   31.2x  $ 451.15     6.7%     43.1%   -36.4pp  EPS -3.7%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE       20.14   43.8x  $ 882.13    23.5%     42.4%   -18.9pp  EPS +13.7%/yr (Q2 FY26 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL       21.77   52.4x  $1,140.75    58.7%     12.2%   +46.6pp  EPS +18.2%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      26.10   62.3x  $1,626.03    11.1%      2.3%    +8.8pp  EPS +29.4%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,087.47  /  Market EV: $744.75  /  Current: $563.97
+  Conservative EV (2yr, ④): $836.00 + $9.89 divs = $845.89 total value
+  Downside (→ Bear $451.15): 20.0%   Upside (→ Bull $1140.75): 102.3%   Ratio B 0.20x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $563.97 the market needs $745.85 in two years —
+  at or below the BASE case. That is a market composite of 1.62 against a model
+  read of 2.90: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.20x     +10%    +1.28  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.05x     +10%    +1.56  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.35x     +10%    +0.86  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.16x     +10%    +1.33  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.23x     +10%    +1.22  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.20x     +10%    +1.58  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.20x      +0%    +1.28  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.20x     +10%    +1.43  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY26 print (February) — revenue against the Q2 FY26 revenue guide (Q1 FY26 release): +14-14.8% YoY
+  (2) Deferred revenue — +17.2% YoY in Q1 FY26: subscriptions, support plans and tax services billed ahead of revenue
+  (3) The FY26 EPS guide — $15.49-15.69 GAAP (Q1 FY26 release)
+  (4) Operating expenses — support, selling and marketing, R&D and G&A +13.9% against revenue +18.3% in Q1 FY26 (-4.4pp)
+  (5) Capital structure at 36x — repurchases $2.77B in FY25 (purchases of treasury stock); cash dividends $1.189B
+  ◉ BUY  |  EPP floor $514.47  |  ADD below ~$749.81  |  TRIM above $1,140.75
+════════════════════════════════════════════════════════════════════════
+

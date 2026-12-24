@@ -1,0 +1,268 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CSCO",
+ "company": "Cisco Systems, Inc.",
+ "as_of": "2014-01-17",
+ "price_date": "2014-01-17",
+ "price": 22.74,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); hardware signals with Cisco's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We design, manufacture, and sell Internet Protocol (IP) based networking and other products related to the communications and information technology (IT) industry and provide services associated with these products and their use.' 'These markets are characterized by rapid change, converging technologies, and a migration to networking and communications solutions that offer relative advantages.' 'To the extent that an economic slowdown or uncertainty and related reduction in capital spending adversely affect spending on Internet infrastructure we could experience material harm to our business, operating results, and financial condition.' (FY2013 10-K); DURABLE: no Cisco 10-K of FY2007-FY2013 calls its own business cyclical (the MU and INTC rule: the word does not appear); the one theme in taxonomy_eras.json live besides OFFSHORE (scoped to IT services) is CLOUD (from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'), on the watch list; the slowdown words stay here (the PEP obesity rule)",
+  "theme_watch": [
+   {
+    "theme": "CLOUD",
+    "status": "live, in scope; not company-acknowledged; no market read",
+    "reason": "Live from 2012-10-30 and scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which covers the switches and servers Cisco sells into enterprise data centers. Cisco's FY2013 10-K describes the change ('We believe that disruption in the enterprise data center market is accelerating, due to changing technology trends such as the increasing adoption of virtualization, the rise in scalable processing, and the advent of cloud computing and cloud-based IT resource deployments and business models.') and names the cloud as a market it pursues ('We are also seeking to capitalize on this market transition through the development of other cloud-based product and service offerings through which we intend to enable customers to develop and deploy their own cloud-based IT solutions, including software-as-a-service (SaaS) and other-as-a-service (XaaS) solutions.'), not as a substitute for its products. No dated evidence shows the market pricing cloud substitution for Cisco."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We design, manufacture, and sell Internet Protocol (IP) based networking and other products related to the communications and information technology (IT) industry and provide services associated with these products and their use.' 'These markets are characterized by rapid change, converging technologies, and a migration to networking and communications solutions that offer relative advantages.' 'To the extent that an economic slowdown or uncertainty and related reduction in capital spending adversely affect spending on Internet infrastructure we could experience material harm to our business, operating results, and financial condition.' (FY2013 10-K); DURABLE: no Cisco 10-K of FY2007-FY2013 calls its own business cyclical (the MU and INTC rule: the word does not appear); the one theme in taxonomy_eras.json live besides OFFSHORE (scoped to IT services) is CLOUD (from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'), on the watch list; the slowdown words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.33x; -6% to EPP floor; model-vs-market gap +1.06; conservative 2yr +62%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.33,
+  "ratio_b_fmt": "0.33x",
+  "epp": 24.18,
+  "epp_gap_pct": -6.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.35,
+  "sca": 0.15,
+  "adj_composite": 2.7,
+  "market_composite": 1.64,
+  "adj_gap": 1.06,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 61.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.19,
+    "pe": 11.3,
+    "price": 13.45,
+    "desc": "EPS -19.8%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.05,
+    "pe": 18.4,
+    "price": 37.72,
+    "desc": "EPS +4.9%/yr (Q1 net sales YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.31,
+    "pe": 21.9,
+    "price": 50.59,
+    "desc": "EPS +11.5%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.96,
+    "pe": 23.7,
+    "price": 70.15,
+    "desc": "EPS +26.1%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.2,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.51,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.3,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 1.1,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.37,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 1.02,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 1.36,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -23.6,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 1.17,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "CSCO (retrospective, 2014-01-17) ◉ BUY — Ratio B 0.33x (40.9% downside to Bear $13.45 / +122.5% upside to Bull $50.59) | Adj composite 2.70 vs market 1.64: gap +1.06 [UNDERVALUED] | -6% above the EPP floor $24.18 (13x FY14E $1.86) | Conservative 2-yr case: +61.9% total (+31.0%/yr) | At 12.2x FY14E the 15% hurdle price $30.07 sits at or below the BASE case; revenue +1.8% YoY in Q1 FY14, forward revenues +1.8% (Q1 FY14 net sales growth (no Q2 FY14 guide)); cloud is live and in scope, but Cisco's 10-K names it only as a market it pursues; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "CSC9",
+   "published": "2006-09-18",
+   "filed": "accepted 2006-09-18 08:32 ET, before the open",
+   "title": "Cisco FY2006 10-K (exhibit 13.1, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312506192133/0001193125-06-192133.txt",
+   "supports": "the history's FY2002, and FY2004 before the cumulative effect of an accounting change; rule T: FY2003 net sales, FY2005 against FY2004, FY2006 year-end inventories"
+  },
+  {
+   "id": "CSC17",
+   "published": "2008-09-15",
+   "filed": "accepted 2008-09-15 06:17 ET, before the open",
+   "title": "Cisco FY2008 10-K (with exhibit 13.1, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312508195608/0001193125-08-195608.txt",
+   "supports": "history vintage FY2008 (selected data: FY2004-FY2008); the 'why'"
+  },
+  {
+   "id": "CSC26",
+   "published": "2009-09-11",
+   "filed": "accepted 2009-09-11 07:40 ET, before the open",
+   "title": "Cisco FY2009 10-K (with exhibit 13.1, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312509190326/0001193125-09-190326.txt",
+   "supports": "history vintage FY2009 (selected data: FY2005-FY2009); the 'why'"
+  },
+  {
+   "id": "CSC32",
+   "published": "2010-09-21",
+   "filed": "accepted 2010-09-21 07:01 ET, before the open",
+   "title": "Cisco FY2010 10-K (with exhibit 13.1, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312510213400/0001193125-10-213400.txt",
+   "supports": "history vintage FY2010 (selected data: FY2006-FY2010); the 'why'"
+  },
+  {
+   "id": "CSC42",
+   "published": "2011-09-14",
+   "filed": "accepted 2011-09-14 06:34 ET, before the open",
+   "title": "Cisco FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312511247394/0001193125-11-247394.txt",
+   "supports": "history vintage FY2011 (selected data: FY2007-FY2011); the 'why'"
+  },
+  {
+   "id": "CSC47",
+   "published": "2012-09-12",
+   "filed": "accepted 2012-09-12 06:06 ET, before the open",
+   "title": "Cisco FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312512388590/0001193125-12-388590.txt",
+   "supports": "history vintage FY2012 (selected data: FY2008-FY2012); the 'why'; the quarterly dividend of $0.14"
+  },
+  {
+   "id": "CSC52",
+   "published": "2013-09-11",
+   "filed": "accepted 2013-09-10 17:10 ET, after the close: counts from 2013-09-11",
+   "title": "Cisco FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887713000049/0000858877-13-000049.txt",
+   "supports": "history vintage FY2013 (selected data: FY2009-FY2013); the 'why'; the quarterly dividend of $0.17"
+  },
+  {
+   "id": "CSC51",
+   "published": "2013-08-15",
+   "filed": "accepted 2013-08-14 17:46 ET, after the close: counts from 2013-08-15",
+   "title": "Cisco Q4 fiscal 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312513334648/0001193125-13-334648.txt",
+   "supports": "the Q4 FY13 print and FY2013"
+  },
+  {
+   "id": "CSC50",
+   "published": "2013-05-16",
+   "filed": "accepted 2013-05-15 16:14 ET, after the close: counts from 2013-05-16",
+   "title": "Cisco Q3 fiscal 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312513222377/0001193125-13-222377.txt",
+   "supports": "the Q3 FY13 print; the quarterly dividend of $0.17"
+  },
+  {
+   "id": "CSC53",
+   "published": "2013-11-14",
+   "filed": "accepted 2013-11-13 16:09 ET, after the close: counts from 2013-11-14",
+   "title": "Cisco Q1 fiscal 2014 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312513440194/0001193125-13-440194.txt",
+   "supports": "the Q1 FY14 print"
+  },
+  {
+   "id": "CSC48",
+   "published": "2012-11-14",
+   "filed": "accepted 2012-11-13 16:16 ET, after the close: counts from 2012-11-14",
+   "title": "Cisco Q1 fiscal 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312512467422/0001193125-12-467422.txt",
+   "supports": "the Q1 FY13 print"
+  },
+  {
+   "id": "CSC54",
+   "published": "2013-11-22",
+   "filed": "accepted 2013-11-21 21:32 ET, after the close: counts from 2013-11-22",
+   "title": "Cisco 10-Q for the quarter ended October 26, 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887713000057/0000858877-13-000057.txt",
+   "supports": "the MD&A's words on the revenue of the quarter to come"
+  },
+  {
+   "id": "Y0",
+   "published": "2014-01-17",
+   "title": "Yahoo Finance daily prices, CSCO and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CSCO/history",
+   "supports": "close $22.74 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2004-01-20"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

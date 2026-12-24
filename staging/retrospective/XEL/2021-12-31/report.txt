@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  XEL  ·  Xcel Energy Inc.  ·  $67.70  ·  RETROSPECTIVE as of 2021-12-31
+  Signal: ✕ AVOID   Ratio B: 3.25x   Adj gap: -1.22  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2021-12-31; latest print Q3 2021 (Oct 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric utility          $    10.7  $  10.7  $  10.9      +0.0      +0.2
+    +2.4% revenues in FY20
+  Natural gas utility       $     1.8  $   1.8  $   1.8      +0.0      +0.0
+    -12.4% revenues in FY20
+  Nonregulated and other    $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    +2.3% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    12.6  $  12.6  $  12.8      +0.0      +0.2
+  FY2021E = FY20 $11.53B × (1 + 9.0%: no FY21 revenue guide, Q3 2021 revenue growth (the release's income statement), applied to the year (no FY21 revenue guide)); split pro rata to FY20 operating revenues by line (the statement of income)
+  Q3 2021 (Oct 28): revenues $3.47B +9.0%; retail electric sales +1.8%;
+  operating margin 23.80% (-175.0bp), continuing net margin 17.57% (-138.0bp); EPS $1.13 vs $1.14
+  Activity: operating revenues $3,467M vs $3,182M, operating income $825M vs $813M, net income (no discontinued operations) $609M vs $603M (the release's income statement, in whole millions); total retail electric sales +1.8% (actual, the release's sales growth table, the Xcel Energy column); EPS $1.13 vs $1.14 diluted, on net income (the release's GAAP figures, with no reconciling item in either quarter; no business is discontinued)
+  FY21: no revenue or margin guide in numbers (BASE takes Q3 2021 revenue growth); EPS $2.96 from the Q3 2021 release: 'Xcel Energy narrows its 2021 EPS earnings guidance range to $2.94 to $2.98 from $2.90 to $3.00.' (diluted EPS as the filing states the range, used as published unless a filing public on the date has made its basis one that leaves out a business's own recurring results)
+
+  FY2021E EPS check:  $12.6B × 12.7% pre-tax × (1−-0.4%) ÷ 0.539B  =  $2.99  (FY2021E: EPS guide, the Q3 2021 release's EPS range $2.94-2.98, midpoint = $2.96)
+  FY2023E BEAR check: $12.6B × 12.7% ÷ 0.549B  =  $2.93  (scenario $2.96)
+  FY2023E BULL check: $12.8B × 13.1% ÷ 0.549B  =  $3.07  (scenario $3.46)
+  Every 1pp of pre-tax margin ≈ $0.23 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Retail electric sales growth        -1.0%    ≥0.0%    ≥1.0%    ≥6.0%     +1.8%  ▲ BULL  ███░
+  Revenue growth                     -44.0%  ≥-19.0%    ≥6.0%   ≥19.0%     +9.0%  ▲ BULL  ███░
+  Operating margin change           -2180.0bp  ≥-1140.0bp  ≥-100.0bp  ≥1000.0bp  -175.0bp  ◦ BASE  ██░░
+  Continuing net margin change      -410.0bp  ≥-240.0bp  ≥-80.0bp  ≥240.0bp  -138.0bp  ◦ BASE  ██░░
+  EPS growth (continuing)            -54.0%  ≥-29.0%   ≥-5.0%   ≥75.0%     -0.9%  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $68 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.55  →  Gap -1.22  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenues -0.0%; Q3 retail electric sales +1.8%, operating margin 23.80% (-175bp), continuing net margin 17.57% (-138bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.9x FY21E vs a 18.4x 10-yr median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY21 revenue guide, Q3 2021 revenue growth (the release's income statement) +9% vs a 0.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY20 free cash flow $(2.52)B (consolidated), dividend $1.83 a year, dividends paid $856M in 2020 ($1.72 a share declared)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Retail electric sales growth         +1.8%     -1.0%   -2.8%  Weather and the economy shrink retail…
+  Revenue growth                       +9.0%    -44.0%  -53.0%  Fuel pass-through, prices and volumes…
+  Operating margin change           -175.0bp  -2180.0bp  -2005.0bp  Costs and charges outrun revenues
+  Continuing net margin change      -138.0bp  -410.0bp  -272.0bp  Financing costs, taxes and other inco…
+  EPS growth (continuing)              -0.9%    -54.0%  -53.1%  Earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$50  (model)  /  $44 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: retail electric sales growth went from +6.3% (Q2 2021) to +1.8% (Q3 2021);
+  the bear case needs the operating margin (-175.0bp now) and revenues
+  (+9.0% now) to give way as well. the regulated electric and natural gas utilities carry nearly all of the revenues and earnings;
+  the bear needs rate cases, sales or costs to turn against them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.96  (FY2021E: EPS guide, the Q3 2021 release's EPS range $2.94-2.98, midpoint = $2.96)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2012 14.3x, 2013 13.8x, 2014 13.5x, 2015 15.3x, 2016 16.2x, 2017 17.5x, 2018 17.1x, 2019 18.2x, 2020 17.9x, 2021 19.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $47/share
+  Current $68 vs Updated EPP $47:  +43%  ⚠ far above floor — large drawdown room
+  Bear $44 vs Updated EPP $47:  -7%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Retail electric sales growth                 0.0       -1.8   BASE floor (vs +2 now)
+  Revenue growth                             -19.0      -28.0   BASE floor (vs +9 now)
+  Operating margin change                  -1140.0     -965.0   BASE floor (vs -175 now)
+  Continuing net margin change              -240.0     -102.0   BASE floor (vs -138 now)
+  EPS growth (continuing)                    -29.0      -28.1   BASE floor (vs -1 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.96 × (1+6.1%)² = $3.33
+  At 18x P/E (conservative):  $60/share
+  + Cumul. dividends (2yr):  +$3.77/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $60  (▼8 from $68)
+  Conservative total return:  -6% over 2yr  = -3%/yr
+
+  6.1% EPS growth is what is left once the premium multiple (22.9x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2023E EPS of $3.55,
+  i.e. 9.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $57.23  –  $72.94  (at 67th pct of range)
+  Annual dividend:      $1.83/share  (yield 2.7%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 0.37
+  1-sigma range (1yr):  $55  –  $81  ($68 ± 19%)
+  2-sigma range (1yr):  $42  –  $94
+  ────────────────────────────────────────────────────────────
+  Bear $44 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  An electric and natural gas utility holding company (rate-regulated utilities in eight states) with a 0.4 beta: the stock is +17% off its March
+  low while retail electric sales growth went from +6.3% (Q2 2021) to +1.8% (Q3 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.96  14.7x  $     44     8.4%      1.2%    +7.2pp  EPS +0.0%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        3.46  18.4x  $     64    29.3%      4.3%   +25.0pp  EPS +8.1%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        3.46  21.6x  $     75    52.4%     15.0%   +37.4pp  EPS +8.1%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.46  23.6x  $     82     9.9%     79.5%   -69.6pp  EPS +8.1%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $70  /  Market EV: $80  /  Current: $68
+  Conservative EV (2yr, ④): $60 + $3.77 divs = $64 total value
+  Downside (→ Bear $44): 35.0%   Upside (→ Bull $75): 10.8%   Ratio B 3.25x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $68 the market needs $90 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.55: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.25x     +43%    -1.22  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.52x     +43%    -1.14  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +43%    -1.22  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.44x     +43%    -1.22  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.85x     +43%    -1.22  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.25x     +43%    -0.92  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.25x     +20%    -1.12  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.25x     +43%    -1.22  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (late January) — the next read on retail electric sales (+1.8% now) and revenues (+9.0% now)
+  (2) Margins — operating -175.0bp, continuing net -138.0bp in Q3 2021: rate cases, riders, fuel and purchased gas recovery
+  (3) The FY21 outlook — EPS $2.96 (the Q3 2021 release's EPS range $2.94-2.98, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY20 net cash provided by operating activities $2,848M less capital/construction expenditures $5,369M
+  (5) Capital return at 23x — dividends paid $856M in 2020 ($1.72 a share declared): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $47  |  ADD below ~$54  |  TRIM above $75
+════════════════════════════════════════════════════════════════════════
+

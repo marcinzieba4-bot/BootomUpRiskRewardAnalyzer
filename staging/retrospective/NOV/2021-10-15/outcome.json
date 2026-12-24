@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "NOV",
+ "as_of": "2021-10-15",
+ "computed": "2026-12-22",
+ "data_source": "Yahoo Finance daily closes + dividends (NOVO-B.CO in kroner, rows with no volume dropped; benchmark SPY in dollars)",
+ "horizons": {
+  "6m": {
+   "date": "2022-04-13",
+   "price": 810.0,
+   "dividends": 6.9,
+   "total_return_pct": 24.1,
+   "benchmark_total_return_pct": -1.1,
+   "excess_pct": 25.3,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2022-10-14",
+   "price": 798.9,
+   "dividends": 11.15,
+   "total_return_pct": 23.1,
+   "benchmark_total_return_pct": -18.4,
+   "excess_pct": 41.5,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2023-10-13",
+   "price": 1433.0,
+   "dividends": 25.3,
+   "total_return_pct": 121.6,
+   "benchmark_total_return_pct": -0.4,
+   "excess_pct": 122.0,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2024-10-15",
+   "price": 1604.8,
+   "dividends": 45.1,
+   "total_return_pct": 150.7,
+   "benchmark_total_return_pct": 34.4,
+   "excess_pct": 116.3,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2023-10-13",
+   "price": 1433.0
+  },
+  "low": {
+   "date": "2022-01-24",
+   "price": 608.9
+  },
+  "max_drawdown_pct": -21.0,
+  "return_to_avg_price_m12_m24_pct": 60.9
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ }
+}

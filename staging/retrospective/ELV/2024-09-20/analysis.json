@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ELV",
+ "company": "Elevance Health, Inc.",
+ "as_of": "2024-09-20",
+ "price_date": "2024-09-20",
+ "price": 539.86,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premium, benefit expense ratio, fee revenue, SG&A expense ratio and operating gain margin signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are one of the largest health insurers in the United States in terms of medical membership, serving approximately 47 million medical members through our affiliated health plans as of December 31, 2023.' 'Our profitability depends on accurately predicting and pricing healthcare costs and our ability to manage future healthcare costs through medical management, product design, negotiation of favorable provider contracts and underwriting criteria.' 'A significant reduction in the enrollment in our health benefits programs, pharmacy services or diversified products and services, particularly in states where we have large regional concentrations, could have an adverse effect on our business, cash flows, financial condition and results of operations.'; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names health benefits, and no 10-K names offshore delivery, and the FY23 10-K names cloud only in vendors' services to the company ('multi-cloud management services', 'third parties (including cloud service providers)'); it names artificial intelligence only as a risk of technology in general ('artificial intelligence and business processes supported by large language models that are used by businesses and consumers may not operate as expected')), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are one of the largest health insurers in the United States in terms of medical membership, serving approximately 47 million medical members through our affiliated health plans as of December 31, 2023.' 'Our profitability depends on accurately predicting and pricing healthcare costs and our ability to manage future healthcare costs through medical management, product design, negotiation of favorable provider contracts and underwriting criteria.' 'A significant reduction in the enrollment in our health benefits programs, pharmacy services or diversified products and services, particularly in states where we have large regional concentrations, could have an adverse effect on our business, cash flows, financial condition and results of operations.'; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names health benefits, and no 10-K names offshore delivery, and the FY23 10-K names cloud only in vendors' services to the company ('multi-cloud management services', 'third parties (including cloud service providers)'); it names artificial intelligence only as a risk of technology in general ('artificial intelligence and business processes supported by large language models that are used by businesses and consumers may not operate as expected')), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 5.03x; +78% to EPP floor; model-vs-market gap -2.19; conservative 2yr -27%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 5.03,
+  "ratio_b_fmt": "5.03x",
+  "epp": 302.64,
+  "epp_gap_pct": 78.4,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.65,
+  "sca": -0.1,
+  "adj_composite": 1.45,
+  "market_composite": 3.64,
+  "adj_gap": -2.19,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -27.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 23.88,
+    "pe": 13.3,
+    "price": 317.6,
+    "desc": "EPS -2.7%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 26.08,
+    "pe": 15.9,
+    "price": 414.67,
+    "desc": "EPS +1.7%/yr (Q2 operating revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 31.74,
+    "pe": 18.4,
+    "price": 584.02,
+    "desc": "EPS +12.2%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 38.86,
+    "pe": 20.1,
+    "price": 781.09,
+    "desc": "EPS +24.1%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 5.03,
+   "epp_gap_pct": 78.4,
+   "adj_gap": -2.19,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.0,
+   "epp_gap_pct": 78.4,
+   "adj_gap": -1.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 78.4,
+   "adj_gap": -2.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.44,
+   "epp_gap_pct": 78.4,
+   "adj_gap": -2.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 8.66,
+   "epp_gap_pct": 78.4,
+   "adj_gap": -2.35,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 5.03,
+   "epp_gap_pct": 78.4,
+   "adj_gap": -1.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 5.03,
+   "epp_gap_pct": 42.7,
+   "adj_gap": -2.19,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 5.03,
+   "epp_gap_pct": 78.4,
+   "adj_gap": -1.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ELV (retrospective, 2024-09-20) ✕ AVOID — Ratio B 5.03x (41.2% downside to Bear $317.60 / +8.2% upside to Bull $584.02) | Adj composite 1.45 vs market 3.64: gap -2.19 [OVERVALUED] | +78% above the EPP floor $302.64 (12x FY24E $25.22) | Conservative 2-yr case: -27.4% total (-13.7%/yr) | At 21.4x FY24E the 15% hurdle price $713.96 sits above the BULL case; operating revenue -0.4% YoY in Q2 2024, forward operating revenue -0.4% (Q2 2024 operating revenue growth (no FY24 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EL55",
+   "published": "2017-02-22",
+   "filed": "accepted 2017-02-22 13:09 ET, during the session",
+   "title": "Anthem, Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603917000002/0001156039-17-000002.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL91",
+   "published": "2018-02-21",
+   "filed": "accepted 2018-02-21 14:02 ET, during the session",
+   "title": "Anthem, Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603918000003/0001156039-18-000003.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL92",
+   "published": "2019-02-20",
+   "filed": "accepted 2019-02-20 14:53 ET, during the session",
+   "title": "Anthem, Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603919000004/0001156039-19-000004.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL93",
+   "published": "2020-02-19",
+   "filed": "accepted 2020-02-19 15:14 ET, during the session",
+   "title": "Anthem, Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603920000003/0001156039-20-000003.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL94",
+   "published": "2021-02-19",
+   "filed": "accepted 2021-02-18 16:03 ET, after the close: counts from 2021-02-19",
+   "title": "Anthem, Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603921000012/0001156039-21-000012.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL117",
+   "published": "2022-02-17",
+   "filed": "accepted 2022-02-16 16:01 ET, after the close: counts from 2022-02-17",
+   "title": "Anthem, Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603922000009/0001156039-22-000009.txt",
+   "supports": "statements of income and balance sheets, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL118",
+   "published": "2023-02-16",
+   "filed": "accepted 2023-02-15 16:44 ET, after the close: counts from 2023-02-16",
+   "title": "Elevance Health, Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603923000007/0001156039-23-000007.txt",
+   "supports": "statements of income and balance sheets, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL119",
+   "published": "2024-02-22",
+   "filed": "accepted 2024-02-21 16:30 ET, after the close: counts from 2024-02-22",
+   "title": "Elevance Health, Inc. FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603924000015/0001156039-24-000015.txt",
+   "supports": "statements of income and balance sheets, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL130",
+   "published": "2024-01-24",
+   "filed": "accepted 2024-01-24 06:04 ET, before the open",
+   "title": "Elevance Health, Inc. Q4 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312524013498/0001193125-24-013498.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  {
+   "id": "EL131",
+   "published": "2024-04-18",
+   "filed": "accepted 2024-04-18 06:07 ET, before the open",
+   "title": "Elevance Health, Inc. Q1 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312524099824/0001193125-24-099824.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  {
+   "id": "EL132",
+   "published": "2024-07-17",
+   "filed": "accepted 2024-07-17 06:09 ET, before the open",
+   "title": "Elevance Health, Inc. Q2 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603924000101/0001156039-24-000101.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  {
+   "id": "EL5",
+   "published": "2006-02-24",
+   "filed": "accepted 2006-02-23 16:12 ET, after the close: counts from 2006-02-24",
+   "title": "WellPoint, Inc. FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312506037706/0001193125-06-037706.txt",
+   "supports": "statements of income (rule T); per-share and operating revenue history of the earliest years"
+  },
+  {
+   "id": "EL145",
+   "published": "2024-07-17",
+   "filed": "accepted 2024-07-17 15:01 ET, during the session",
+   "title": "Elevance Health, Inc. Q2 2024 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603924000104/0001156039-24-000104.txt",
+   "supports": "the states of the deals and of the litigation text"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-09-20",
+   "title": "Yahoo Finance daily prices, ELV (the ELV history) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ELV/history",
+   "supports": "close $539.86 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2014-09-22"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

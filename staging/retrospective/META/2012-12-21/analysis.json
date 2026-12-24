@@ -1,0 +1,191 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "META",
+ "company": "Facebook, Inc.",
+ "as_of": "2012-12-21",
+ "price_date": "2012-12-21",
+ "price": 26.26,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, margin, expense and monthly active user signals with Facebook's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Our mission is to make the world more open and connected.' 'We generate substantially all of our revenue from advertising and from fees associated with our Payments infrastructure that enables users to purchase virtual and digital goods from our Platform developers.' 'If we fail to retain existing users or add new users, or if our users decrease their level of engagement with Facebook, our revenue, financial results, and business may be significantly harmed.' 'We face significant competition in almost every aspect of our business, including from companies such as Google, Microsoft, and Twitter, which offer a variety of Internet products, services, content, and online advertising offerings, as well as from mobile companies and smaller Internet companies that offer products and services that may compete with specific Facebook features.' 'Growth in use of Facebook through our mobile products, where our ability to monetize is unproven, as a substitute for use on personal computers may negatively affect our revenue and financial results.' No filing calls the business cyclical; the S-1/A names a season, not a cycle: 'Advertising spending is traditionally seasonally strong in the fourth quarter of each year.'; no disruption theme in the registry is live for a social network and advertising company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names social networking or online advertising, and no Facebook filing names the cloud), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Our mission is to make the world more open and connected.' 'We generate substantially all of our revenue from advertising and from fees associated with our Payments infrastructure that enables users to purchase virtual and digital goods from our Platform developers.' 'If we fail to retain existing users or add new users, or if our users decrease their level of engagement with Facebook, our revenue, financial results, and business may be significantly harmed.' 'We face significant competition in almost every aspect of our business, including from companies such as Google, Microsoft, and Twitter, which offer a variety of Internet products, services, content, and online advertising offerings, as well as from mobile companies and smaller Internet companies that offer products and services that may compete with specific Facebook features.' 'Growth in use of Facebook through our mobile products, where our ability to monetize is unproven, as a substitute for use on personal computers may negatively affect our revenue and financial results.' No filing calls the business cyclical; the S-1/A names a season, not a cycle: 'Advertising spending is traditionally seasonally strong in the fourth quarter of each year.'; no disruption theme in the registry is live for a social network and advertising company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names social networking or online advertising, and no Facebook filing names the cloud), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.07x; +50% to EPP floor; model-vs-market gap +0.02; conservative 2yr +38%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.07,
+  "ratio_b_fmt": "0.07x",
+  "epp": 17.48,
+  "epp_gap_pct": 50.2,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.5,
+  "sca": -0.005,
+  "adj_composite": 1.395,
+  "market_composite": 1.37,
+  "adj_gap": 0.02,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 37.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.46,
+    "pe": 42.0,
+    "price": 19.32,
+    "desc": "EPS +0.0%/yr (worst year FY09-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.75,
+    "pe": 50.2,
+    "price": 37.65,
+    "desc": "EPS +27.5%/yr (Q3 revenue YoY + margin + buyback); P/E at its 150-trading-day median"
+   },
+   "BULL": {
+    "eps": 2.12,
+    "pe": 61.1,
+    "price": 129.53,
+    "desc": "EPS +114.5%/yr (FY09-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.12,
+    "pe": 68.4,
+    "price": 145.01,
+    "desc": "EPS +114.5%/yr (best 2-yr run FY09-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 50.2,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 50.2,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": 50.2,
+   "adj_gap": -0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.06,
+   "epp_gap_pct": 50.2,
+   "adj_gap": 0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.08,
+   "epp_gap_pct": 50.2,
+   "adj_gap": -0.0,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 50.2,
+   "adj_gap": 0.32,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 39.2,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 50.2,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "META (retrospective, 2012-12-21) ◉ BUY — Ratio B 0.07x (26.4% downside to Bear $19.32 / +393.3% upside to Bull $129.53) | Adj composite 1.40 vs market 1.37: gap +0.02 [FAIRLY VALUED] | +50% above the EPP floor $17.48 (38x FY12E $0.46) | Conservative 2-yr case: +37.9% total (+18.9%/yr) | At 57.1x FY12E the 15% hurdle price $34.73 sits at or below the BASE case; revenue +32.3% YoY in Q3 2012, forward revenues +32.3% (Q3 2012 revenue growth (no Q4 2012 guide)); no theme in the registry is live for a social network on this date (CLOUD and OFFSHORE are scoped to IT).",
+ "sources": [
+  {
+   "id": "META1",
+   "published": "2012-05-16",
+   "filed": "accepted 2012-05-16 06:36 ET, before the open",
+   "title": "Facebook, Inc. registration statement on Form S-1, Amendment No. 8 (the last before the listing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312512235588/d287954ds1a.htm",
+   "supports": "selected consolidated financial data 2007-2011 and the first quarters of 2011 and 2012, the quarterly results of operations of the nine quarters to March 31, 2012, the EPS note (diluted shares, the Class A column), the balance sheets, revenue by source, the free cash flow reconciliation, the user metrics and the MD&A's annual MAU growth, the business description, risk factors and the dividend policy"
+  },
+  {
+   "id": "META2",
+   "published": "2012-07-27",
+   "filed": "accepted 2012-07-26 16:25 ET (after the 16:00 ET close)",
+   "title": "Facebook Q2 2012 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312512316895/d385430dex991.htm",
+   "supports": "the Q2 2012 statements of operations and balance sheet, the user metrics, the non-GAAP reconciliation"
+  },
+  {
+   "id": "META3",
+   "published": "2012-10-24",
+   "filed": "accepted 2012-10-23 16:29 ET (after the 16:00 ET close)",
+   "title": "Facebook Q3 2012 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312512431558/d427739dex991.htm",
+   "supports": "the Q3 2012 statements of operations and balance sheet, the user metrics, the non-GAAP reconciliation"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-12-21",
+   "title": "Yahoo Finance daily prices, Facebook, Inc. Class A common stock (NASDAQ: FB) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/META/history",
+   "supports": "close $26.26 as traded on AS_OF, 52-week range, realized vol, beta, the 150-trading-day P/E distribution from 2012-05-18"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

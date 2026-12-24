@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  INTU  ·  Intuit Inc.  ·  $102.33  ·  RETROSPECTIVE as of 2015-05-15
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.05  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2015-05-15; latest print Q2 FY15 (February 19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenue, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2015E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Small Business                $  2.16  $ 2.16  $ 2.59    +0.00    +0.43
+    +9.5% revenue in FY14
+  Consumer                      $  1.76  $ 1.76  $ 2.11    +0.00    +0.35
+    +7.2% revenue in FY14
+  Professional Tax              $  0.41  $ 0.41  $ 0.49    +0.00    +0.08
+    +3.9% revenue in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  4.33  $ 4.33  $ 5.19    +0.00    +0.86
+  FY2015E = FY14 $4.506B × (1 − 4.0%: FY15 revenue guide ($4,275-4,375M, Q2 FY15 release)); split pro rata to FY14 segment revenue (FY2014 10-K)
+  Q2 FY15 (February 19): revenue $0.808B +3.3% YoY (+20.2% QoQ); deferred revenue $0.888B +6.6%; support + S&M + R&D + G&A +7.3%;
+  gross margin 74.50% (-298.9bp); operating margin -12.13% (-624.6bp); EPS $(0.23) vs $(0.13)
+  Revenue: revenue $808.0M vs $782.0M a year earlier, $672.0M the quarter before (a seasonal business); deferred revenue $888.0M (2015-01-31) vs $833.0M a year earlier (the balance sheets); GAAP diluted EPS from continuing operations $(0.23) vs $(0.13); diluted shares 285.0M (a loss quarter: the basic count); 'Consumer Tax revenue grew 54 percent, benefitting from an earlier start to this year’s tax season compared with last year.' (Q2 FY15 release)
+  Q3 FY15 outlook: Q3 FY15 revenue $2,075-2,150M ('Three Months Ending April 30, 2015: Revenue | 2,075 | 2,150') against Q3 FY14's $2,388.0M (IN56): -13.1% to -10% YoY; display only: 'Three Months Ending April 30, 2015: Diluted earnings per share | 2.50 | 2.55'; FY15 guide (Q4 FY14 release, Q1 FY15 release, Q2 FY15 release): GAAP diluted EPS $1.70-1.75 ('Twelve Months Ending July 31, 2015: Diluted earnings per share | 1.70 | 1.75', Q2 FY15 release); non-GAAP 2.45 to 2.50, display only ('Reflects the estimated adjustments in item [d], income taxes related to these adjustments, and other income tax effects related to the use of the long-term non-GAAP tax rate.'); revenue $4,275-4,375M ('Twelve Months Ending July 31, 2015: Revenue | 4,275 | 4,375', Q2 FY15 release; the segment bridge only); GAAP operating income $800-830M (dollars, display only, Q2 FY15 release); no FY15 operating margin row, so no guided step (none is derived from two dollar ranges)
+
+  FY2015E EPS check:  $4.330B × 29.2% pre-tax × (1−34.5%) ÷ 0.285B  =  $2.90  (FY2015E EPS, guide midpoint ($1.70-1.75, Q2 FY15 release))
+  FY2017E BEAR check: $4.330B × 29.2% ÷ 0.269B  =  $3.08  (scenario $1.73)
+  FY2017E BULL check: $5.190B × 29.6% ÷ 0.269B  =  $3.74  (scenario $2.20)
+  Every 1pp of pre-tax margin ≈ $0.100 EPS ≈ $2.24/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -18.0%    ≥-1.0%    ≥16.0%    ≥36.0%     +3.3%  ◦ BASE  ██░░
+  Deferred revenue growth                -9.0%     ≥5.0%    ≥19.0%   ≥158.0%     +6.6%  ◦ BASE  ██░░
+  Gross margin change                 -840.0bp  ≥-380.0bp   ≥70.0bp  ≥300.0bp  -298.9bp  ◦ BASE  ██░░
+  Opex growth less revenue             +11.0pp    ≤5.0pp   ≤-1.0pp  ≤-16.0pp    +3.9pp  ◦ BASE  ██░░
+  Operating margin change             -1540.0bp  ≥-740.0bp   ≥60.0bp  ≥1690.0bp  -624.6bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $102.33 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.70  →  Gap -2.05  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenue +8.0%, gross margin 85.2%; Q2 deferred revenue +6.6% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 59.3x FY15E vs a 22.5x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q3 FY15 revenue guide (Q2 FY15 release) -13.1% to -10% vs a 10.7% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and investments $1.367B (Q2 FY15), long-term debt $499.0M, long-term investments $35.0M apart, FY14 free cash flow $1.260B (operating cash flow $1,446.0M less purchases of property and equipment $104.0M and internal use software $82.0M), dividend $1.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +3.3%    -18.0%  -21.3%  Tax units or small-business software …
+  Deferred revenue growth                +6.6%     -9.0%  -15.6%  Subscriptions and support plans stop …
+  Gross margin change                 -298.9bp  -840.0bp  -541.1bp  Services and amortization outgrow sof…
+  Opex growth less revenue              +3.9pp   +11.0pp  +7.1pp  Support, marketing, R&D and G&A outgr…
+  Operating margin change             -624.6bp  -1540.0bp  -915.4bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$32.09  (model)  /  $29.58 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: revenue went from +8.0% (Q1 FY15) to +3.3% YoY (Q2 FY15), +20.2% on the quarter before (seasonal);
+  the bear case needs deferred revenue (+6.6% YoY now) and the operating
+  margin (-624.6bp now) giving way. A slowdown shows up in the next quarter's revenue guide first, then in
+  deferred revenue and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.73  (FY2015E EPS, guide midpoint ($1.70-1.75, Q2 FY15 release))
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2005 20.1x, 2006 22.8x, 2007 19.7x, 2008 13.6x, 2009 14.3x, 2010 16.4x, 2011 15.9x, 2012 20.8x, 2013 21.0x, 2014 23.6x, 2015 49.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $34.50/share
+  Current $102.33 vs Updated EPP $34.50:  +197%  ⚠ far above floor — large drawdown room
+  Bear $29.58 vs Updated EPP $34.50:  -14%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -1.0       -4.3   BASE floor (vs +3 now)
+  Deferred revenue growth                        5.0       -1.6   BASE floor (vs +7 now)
+  Gross margin change                         -380.0      -81.1   BASE floor (vs -299 now)
+  Opex growth less revenue                       5.0       +1.1   BASE floor (vs +4 now)
+  Operating margin change                     -740.0     -115.4   BASE floor (vs -625 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.73 × (1+0.0%)² = $1.73
+  At 22x P/E (conservative):  $37.95/share
+  + Cumul. dividends (2yr):  +$2.06/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $37.95  (▼64.38 from $102.33)
+  Conservative total return:  -61% over 2yr  = -30%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (59.3x)
+  mean-reverts to 22x. Breakeven at 22x needs FY2017E EPS of $4.56,
+  i.e. 62.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $73.50  –  $104.24  (at 94th pct of range)
+  Annual dividend:      $1.00/share  (yield 1.0%)
+  Realized vol:         18% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.07
+  1-sigma range (1yr):  $83.60  –  $121.06  ($102.33 ± 18%)
+  2-sigma range (1yr):  $64.88  –  $139.78
+  ────────────────────────────────────────────────────────────
+  Bear $29.58 requires:  ~3.9σ price move  (unusual — requires fundamental break)
+  A seasonal software company, read year on year: the stock is +36% off its May
+  low (52 weeks) while revenue went from +8.0% (Q1 FY15) to +3.3% YoY (Q2 FY15), +20.2% on the quarter before (seasonal).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.73   17.1x  $  29.58    17.6%      1.2%   +16.4pp  EPS +0.0%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE        1.44   22.5x  $  32.40    61.5%      4.3%   +57.2pp  EPS -8.6%/yr (Q3 FY15 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL        2.20   24.8x  $  54.56    17.6%     15.0%    +2.6pp  EPS +12.8%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.51   27.6x  $  69.28     3.3%     79.5%   -76.1pp  EPS +20.7%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $37.03  /  Market EV: $65.00  /  Current: $102.33
+  Conservative EV (2yr, ④): $37.95 + $2.06 divs = $40.01 total value
+  Downside (→ Bear $29.58): 71.1%   Upside (→ Bull $54.56): -46.7%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $102.33 the market needs $135.33 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 1.70: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +197%    -2.05  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +197%    -2.10  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +197%    -2.05  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +197%    -2.05  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +197%    -2.05  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +197%    -1.75  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +158%    -2.05  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +197%    -2.05  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY15 print (May) — revenue against the Q3 FY15 revenue guide (Q2 FY15 release): -13.1% to -10% YoY
+  (2) Deferred revenue — +6.6% YoY in Q2 FY15: subscriptions, support plans and tax services billed ahead of revenue
+  (3) The FY15 EPS guide — $1.70-1.75 GAAP (Q2 FY15 release)
+  (4) Operating expenses — support, selling and marketing, R&D and G&A +7.3% against revenue +3.3% in Q2 FY15 (+3.9pp)
+  (5) Capital structure at 59x — repurchases $1.58B in FY14 (purchases of treasury stock); cash dividends $0.220B
+  ✕ AVOID  |  EPP floor $34.50  |  ADD below ~$27.54  |  TRIM above $54.56
+════════════════════════════════════════════════════════════════════════
+

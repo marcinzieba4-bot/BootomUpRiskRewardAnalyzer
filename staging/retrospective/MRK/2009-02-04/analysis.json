@@ -1,0 +1,257 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRK",
+ "company": "Merck & Co., Inc.",
+ "as_of": "2009-02-04",
+ "price_date": "2009-02-04",
+ "price": 29.9,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); pharmaceutical signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Merck & Co., Inc. (“Merck” or the “Company”) is a global research-driven pharmaceutical company that discovers, develops, manufactures and markets a broad range of innovative products to improve human and animal health.' (FY2007 10-K, Item 1); its risk factors: 'Certain of the Company’s major products are going to lose patent protection in the near future and, when that occurs, the Company expects a significant decline in sales of those products.' and 'The Company faces intense competition from lower-cost generic products.'; no 10-K of FY2006-FY2007 calls the business cyclical",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Merck & Co., Inc. (“Merck” or the “Company”) is a global research-driven pharmaceutical company that discovers, develops, manufactures and markets a broad range of innovative products to improve human and animal health.' (FY2007 10-K, Item 1); its risk factors: 'Certain of the Company’s major products are going to lose patent protection in the near future and, when that occurs, the Company expects a significant decline in sales of those products.' and 'The Company faces intense competition from lower-cost generic products.'; no 10-K of FY2006-FY2007 calls the business cyclical. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.23x; +40% to EPP floor; model-vs-market gap -1.18; conservative 2yr +3%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.23,
+  "ratio_b_fmt": "2.23x",
+  "epp": 21.42,
+  "epp_gap_pct": 39.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.45,
+  "sca": 0.138,
+  "adj_composite": 2.588,
+  "market_composite": 3.77,
+  "adj_gap": -1.18,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 2.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.06,
+    "pe": 7.5,
+    "price": 23,
+    "desc": "Flat EPS (no EPS change in FY08-FY08 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.94,
+    "pe": 9.8,
+    "price": 29,
+    "desc": "EPS -2.0%/yr (Q4 sales ex-FX + margin + buyback); P/E at its 1.1-yr median"
+   },
+   "BULL": {
+    "eps": 2.94,
+    "pe": 11.1,
+    "price": 33,
+    "desc": "EPS -2.0%/yr (no FY08-FY08 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.94,
+    "pe": 12.7,
+    "price": 37,
+    "desc": "EPS -2.0%/yr (no 2-yr run in FY08-FY08: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.23,
+   "epp_gap_pct": 39.6,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 39.6,
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 2.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 39.6,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.44,
+   "epp_gap_pct": 39.6,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.76,
+   "epp_gap_pct": 39.6,
+   "adj_gap": -1.34,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.23,
+   "epp_gap_pct": 39.6,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.23,
+   "epp_gap_pct": -2.3,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.23,
+   "epp_gap_pct": 39.6,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "MRK (retrospective, 2009-02-04) ✕ AVOID — Ratio B 2.23x (23.1% downside to Bear $23 / +10.4% upside to Bull $33) | Adj composite 2.59 vs market 3.77: gap -1.18 [OVERVALUED] | +40% above the EPP floor $21 (7x FY09E $3.06) | Conservative 2-yr case: +2.6% total (+1.3%/yr) | At 9.8x FY09E the 15% hurdle price $40 sits above the BULL case; U.S. sales -9.0% in Q4 2008, forward revenues -2% (no FY09 sales guide in numbers, Q4 2008 sales growth ex-exchange); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MK1",
+   "published": "2004-03-11",
+   "filed": "2004-03-10 16:11 ET, after the close",
+   "title": "Merck & Co., Inc. FY2003 annual report (Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012304003093/y94774exv13.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales"
+  },
+  {
+   "id": "MK2",
+   "published": "2005-03-14",
+   "filed": "2005-03-11 16:21 ET, after the close",
+   "title": "Merck & Co., Inc. FY2004 annual report (Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012305003003/y06253exv13.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales"
+  },
+  {
+   "id": "MK3",
+   "published": "2006-03-14",
+   "filed": "2006-03-13 16:10 ET, after the close",
+   "title": "Merck & Co., Inc. FY2005 annual report (Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012306003031/y18212exv13.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales"
+  },
+  {
+   "id": "MK4",
+   "published": "2007-03-01",
+   "filed": "2007-02-28 16:17 ET, after the close",
+   "title": "Merck & Co., Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012307002918/y30486e10vk.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales, statements and notes"
+  },
+  {
+   "id": "MK5",
+   "published": "2008-02-29",
+   "filed": "2008-02-28 16:41 ET, after the close",
+   "title": "Merck & Co., Inc. FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012308002272/y44547e10vk.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales, statements and notes"
+  },
+  {
+   "id": "MK10",
+   "published": "2008-01-30",
+   "filed": "2008-01-30 07:47 ET, before the open",
+   "title": "Merck & Co., Inc. Q4 2007 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012308000919/y47535exv99w1.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK11",
+   "published": "2008-04-21",
+   "filed": "2008-04-21 08:01 ET, before the open",
+   "title": "Merck & Co., Inc. Q1 2008 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000119312508085195/dex991.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK12",
+   "published": "2008-07-22",
+   "filed": "2008-07-21 16:52 ET, after the close",
+   "title": "Merck & Co., Inc. Q2 2008 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000119312508154408/dex991.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK13",
+   "published": "2008-10-22",
+   "filed": "2008-10-22 07:58 ET, before the open",
+   "title": "Merck & Co., Inc. Q3 2008 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000119312508214001/dex991.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK15",
+   "published": "2009-02-03",
+   "filed": "2009-02-03 07:57 ET, before the open",
+   "title": "Merck & Co., Inc. Q4 2008 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000119312509016985/dex991.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK14",
+   "published": "2008-12-09",
+   "filed": "2008-12-09 09:04 ET, before the open",
+   "title": "Merck & Co., Inc. 8-K of 2008-12-09 (Item 7.01: 2008 and 2009 guidance)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012308017190/y73068e8vk.htm",
+   "supports": "the 2008 and 2009 GAAP and non-GAAP EPS ranges"
+  },
+  {
+   "id": "W0",
+   "published": "2009-02-04",
+   "title": "Yahoo Finance daily prices, MRK and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MRK/history",
+   "supports": "close $29.90 as traded on AS_OF, 52-week range, realized vol, beta, the 1.1-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2039 after 2009 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

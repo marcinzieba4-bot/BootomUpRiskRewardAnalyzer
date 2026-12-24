@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  BAS  ·  BASF SE  ·  €69.31  ·  RETROSPECTIVE as of 2014-10-17
+  Signal: ✕ AVOID   Ratio B: 2.46x   Adj gap: +0.21  [MODESTLY UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2014-10-17; latest print Q2 2014 (released 2014-07-24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, EUR bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Functional Materials & S  €    18.0  €  18.0  €  21.0      +0.0      +3.0
+    +1.2% revenues in FY13
+  Chemicals                 €    17.8  €  17.8  €  20.7      +0.0      +2.9
+    -5.0% revenues in FY13
+  Performance Products      €    16.2  €  16.2  €  18.9      +0.0      +2.7
+    -1.1% revenues in FY13
+  Oil & Gas                 €    15.5  €  15.5  €  18.0      +0.0      +2.5
+    +16.0% revenues in FY13
+  Agricultural Solutions    €     5.5  €   5.5  €   6.4      +0.0      +0.9
+    +11.7% revenues in FY13
+  Other                     €     4.4  €   4.4  €   5.1      +0.0      +0.7
+    +3.2% revenues in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    77.4  €  77.4  €  90.1      +0.0     +12.7
+  FY2014E = FY13 €73.97B × (1 + 4.6%: Q2 2014 sales growth ex-currency, applied to the year); split pro rata to FY13 sales by segment (BASF Report 2013)
+  Q2 2014 (released 2014-07-24): sales €18.45B +0.6%; EBIT: Oil & Gas +53.5%, Chemicals +8.5%; EBIT margin 10.94% (+128.0bp);
+  pre-tax margin 10.20% (+142.5bp); EPS €1.41 vs €1.26
+  Factors influencing sales: volumes +6%, prices -2%, acquisitions and divestitures +1%, currencies -4%
+  FY14 outlook (BASF Interim Report 1st Half 2014): 'Sales expected to be slightly below 2013 levels on account of planned divestiture of gas trading and storage business in autumn 2014 as well as effects of currency exchange rates' — words, no figure
+
+  FY2014E EPS check:  €77.4B × 9.1% pre-tax × (1−22.9%) ÷ 0.918B  =  €5.89  (FY2014E: no EPS outlook, FY13's €5.27 stands)
+  FY2016E BEAR check: €77.4B × 9.1% ÷ 0.885B  =  €6.11  (scenario €1.28)
+  FY2016E BULL check: €90.1B × 9.5% ÷ 0.885B  =  €7.43  (scenario €6.67)
+  Every 1pp of pre-tax margin ≈ €0.65 EPS ≈ €7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil & Gas EBIT growth             -103.0%  ≥-42.0%   ≥20.0%  ≥168.0%    +53.5%  ▲ BULL  ███░
+  Chemicals EBIT growth              -84.0%  ≥-43.0%   ≥-3.0%  ≥216.0%     +8.5%  ▲ BULL  ███░
+  Sales growth                       -26.0%  ≥-10.0%    ≥7.0%   ≥23.0%     +0.6%  ◦ BASE  ██░░
+  EBIT margin change                -940.0bp  ≥-480.0bp  ≥-20.0bp  ≥500.0bp  +128.0bp  ▲ BULL  ███░
+  Pre-tax margin change             -1100.0bp  ≥-600.0bp  ≥-100.0bp  ≥630.0bp  +142.5bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   2.35 / 4.00  (back-solved from €69 + 15% hurdle)
+  SCA adjustment:    -0.04  ·  EPP-distance adj -0.10  →  Adj composite 2.56  →  Gap +0.21  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 sales +2.6% (EBIT: Oil & Gas +50.1%, Chemicals -4.0%), Functional Materials & Solutions 23% of FY13 sales; Q2 EBIT margin 10.94% (+128.0bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 13.2x FY14E vs a 11.2x 10-yr median (67th percentile of its own range)  (-0.28 × 25%  =  -0.070)
+    -  Growth vs own history: no FY14 sales figure, Q2 2014 sales growth ex-currency +4.6% vs a 10.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY13 year-end cash and cash equivalents €1.81B, FY13 free cash flow €3.21B, dividend €2.70 a year, 918.5 million shares outstanding at the end of 2013, as a year before  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Oil & Gas EBIT growth               +53.5%   -103.0%  -156.5%  Oil price falls, gas trading margins …
+  Chemicals EBIT growth                +8.5%    -84.0%  -92.5%  Cracker margins and volumes fall
+  Sales growth                         +0.6%    -26.0%  -26.6%  Demand and selling prices fall together
+  EBIT margin change                +128.0bp  -940.0bp  -1068.0bp  Fixed costs on idle plants
+  Pre-tax margin change             +142.5bp  -1100.0bp  -1242.5bp  Restructuring, interest and falling EBIT
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€31  (model)  /  €11 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: Oil & Gas EBIT growth went from -0.8% (Q1 2014) to +53.5% (Q2 2014);
+  the bear case needs Chemicals EBIT (+8.5% now) and the other segments to fall
+  with it. BASF's own reports describe its industry as cyclical;
+  the bear needs the less cyclical businesses to stop covering for it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €5.27  (FY2014E: no EPS outlook, FY13's €5.27 stands)
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2004 13.0x, 2005 8.7x, 2006 9.2x, 2007 8.6x, 2008 6.4x, 2009 13.4x, 2010 7.9x, 2011 6.5x, 2012 9.9x, 2013 12.3x, 2014 12.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €47/share
+  Current €69 vs Updated EPP €47:  +46%  ⚠ far above floor — large drawdown room
+  Bear €11 vs Updated EPP €47:  -77%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Oil & Gas EBIT growth                      -42.0      -95.5   BASE floor (vs +54 now)
+  Chemicals EBIT growth                      -43.0      -51.5   BASE floor (vs +8 now)
+  Sales growth                               -10.0      -10.6   BASE floor (vs +1 now)
+  EBIT margin change                        -480.0     -608.0   BASE floor (vs +128 now)
+  Pre-tax margin change                     -600.0     -742.5   BASE floor (vs +142 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €5.27 × (1+4.4%)² = €5.75
+  At 11x P/E (conservative):  €63/share
+  + Cumul. dividends (2yr):  +€5.56/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €63  (▼6 from €69)
+  Conservative total return:  -1% over 2yr  = -0%/yr
+
+  4.4% EPS growth is what is left once the premium multiple (13.2x)
+  mean-reverts to 11x. Breakeven at 11x needs FY2016E EPS of €5.80,
+  i.e. 4.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €64.27  –  €88.28  (at 21th pct of range)
+  Annual dividend:      €2.70/share  (yield 3.9%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.81
+  1-sigma range (1yr):  €56  –  €83  (€69 ± 20%)
+  2-sigma range (1yr):  €42  –  €97
+  ────────────────────────────────────────────────────────────
+  Bear €11 requires:  ~4.2σ price move  (unusual — requires fundamental break)
+  A chemicals group with a 0.8 beta: the stock is +6% off its October
+  low while Oil & Gas EBIT growth went from -0.8% (Q1 2014) to +53.5% (Q2 2014).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.28   8.7x  €     11     6.0%     12.0%    -6.1pp  EPS -50.8%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        5.97  11.2x  €     67    20.8%     42.0%   -21.2pp  EPS +6.4%/yr (Q2 sales growth + margin + buyback); P/E at its 10-yr median
+  BULL        6.67  13.9x  €     93    61.6%     38.7%   +22.9pp  EPS +12.5%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      23.06  15.8x  €    364    11.6%      7.3%    +4.3pp  EPS +109.2%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €114  /  Market EV: €92  /  Current: €69
+  Conservative EV (2yr, ④): €63 + €5.56 divs = €69 total value
+  Downside (→ Bear €11): 84.1%   Upside (→ Bull €93): 34.2%   Ratio B 2.46x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €69 the market needs €92 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.35 against a model
+  read of 2.56: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.46x     +46%    +0.21  MODESTLY UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.61x     +46%    +0.60  UNDERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    10.42x     +46%    -0.05  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.18x     +46%    +0.26  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.82x     +46%    +0.17  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.46x     +46%    +0.50  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.46x     +10%    +0.31  MODESTLY UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.46x     +46%    +0.33  MODESTLY UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2014 print (October 24, 2014) — the next read on Oil & Gas EBIT (+53.5% now) and the outlook
+  (2) EBIT margin — +128.0bp in Q2 2014: selling prices against raw material costs and plant utilization
+  (3) The FY14 outlook in words: 'Sales expected to be slightly below 2013 levels on account of planned divestiture of gas trading and storage business in autumn 2014 as well as effects of currency exchange rates' (BASF Interim Report 1st Half 2014)
+  (4) Pre-tax margin — 10.20% in Q2 2014 (+142.5bp): where restructuring costs and interest land
+  (5) Capital return at 13x — dividend €2.70 a year; 918.5 million shares outstanding at the end of 2013, as a year before: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €47  |  ADD below ~€57  |  TRIM above €93
+════════════════════════════════════════════════════════════════════════
+

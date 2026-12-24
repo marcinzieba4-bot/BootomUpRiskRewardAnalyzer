@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  MDLZ  ·  Mondelēz International, Inc.  ·  $44.03  ·  RETROSPECTIVE as of 2017-07-21
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.83  [OVERVALUED]
+  Point-in-time: 9 sources, latest published 2017-07-21; latest print Q1 FY17 (2017-05-03)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Latin America             $     3.4  $   3.4  $   3.6      +0.0      +0.2
+    -32.0% revenues in FY16
+  Asia, Middle East & Afri  $     5.9  $   5.9  $   6.2      +0.0      +0.3
+    -3.1% revenues in FY16
+  Europe                    $     9.8  $   9.8  $  10.5      +0.0      +0.7
+    -16.4% revenues in FY16
+  North America             $     7.0  $   7.0  $   7.5      +0.0      +0.5
+    -0.2% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    26.1  $  26.1  $  27.8      +0.0      +1.7
+  FY2017E = FY16 $25.92B × (1 + 0.6%: no numeric organic guide, Q1 FY17 organic growth, applied to the year (no FY17 net revenue guide)); split pro rata to FY16 segment net revenues (FY2016 10-K)
+  Q1 FY17 (2017-05-03): net revenues $6.41B -0.6%; organic +0.6%, volume/mix -0.5pp;
+  gross margin 39.37% (+10.0bp); operating margin 13.10% (+191.0bp); EPS $0.41 vs $0.35
+  Activity: net revenues $6,414M vs $6,455M a year earlier; organic net revenues +0.6%: volume/mix -0.5pp, price +1.1pp (the release's reconciliation); gross margin 39.37% (+10bp), operating income $840M, a 13.10% operating margin (+191bp); EPS diluted $0.41 vs $0.35; Adjusted EPS $0.53, shown only (it leaves out the restructuring and other costs the company lists); a cyber-attack of 2017-06-27 delayed shipments (KFT93)
+  FY17: no numeric organic net revenue guide (BASE takes Q1 FY17's organic growth, +0.6%); shown only: 'The company continues to expect Organic Net Revenue to increase at least 1 percent in 2017 and Adjusted Operating Income margin in the mid-16 percent range.' (Q1 FY17 release: a one-sided bound, no figure (the last numeric figure for the year, if any, stands)); no reported operating margin guide (shown only: 'The company continues to expect Organic Net Revenue to increase at least 1 percent in 2017 and Adjusted Operating Income margin in the mid-16 percent range.', Q1 FY17 release: the company's margin without the costs it lists, not the reported one); no numeric EPS guide for the year (FY16's $1.05 stands); shown only: 'The company also expects double-digit Adjusted EPS growth on a constant-currency basis.' (Q1 FY17 release: the company's EPS without the costs it lists, not a GAAP figure)
+
+  FY2017E EPS check:  $26.1B × 5.6% pre-tax × (1−8.9%) ÷ 1.550B  =  $0.86  (FY2017E: no numeric EPS guide for the year in scope, FY16's $1.05 stands (the rollover rule))
+  FY2019E BEAR check: $26.1B × 5.6% ÷ 1.544B  =  $0.86  (scenario $0.60)
+  FY2019E BULL check: $27.8B × 6.0% ÷ 1.544B  =  $0.99  (scenario $1.28)
+  Every 1pp of pre-tax margin ≈ $0.15 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic net revenue growth          +0.0%    ≥1.0%    ≥3.0%    ≥5.0%     +0.6%  ⚠ BEAR  █░░░
+  Volume/mix contribution            -1.0pp   ≥0.0pp   ≥2.0pp   ≥3.0pp    -0.5pp  ⚠ BEAR  █░░░
+  Net revenue growth                  -8.0%   ≥-3.0%    ≥2.0%   ≥26.0%     -0.6%  ◦ BASE  ██░░
+  Gross margin change               -510.0bp  ≥-230.0bp  ≥50.0bp  ≥220.0bp   +10.0bp  ◦ BASE  ██░░
+  Operating margin change           -930.0bp  ≥-490.0bp  ≥-40.0bp  ≥400.0bp  +191.0bp  ▲ BULL  ███░
+  Disruption: none live in scope     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.75 / 4.00
+  Market composite:   3.44 / 4.00  (back-solved from $44 + 15% hurdle)
+  SCA adjustment:    +0.06  ·  EPP-distance adj -0.20  →  Adj composite 1.61  →  Gap -1.83  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 net revenues -12.5%; Q1 organic net revenues +0.6%, volume/mix -0.5pp, gross margin 39.37% (+10bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 41.9x FY17E vs a 23.5x 10-yr ex-FY15 median (93rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no numeric organic guide, Q1 FY17 organic growth +0.6% vs a -2.2% 9-yr median  (+0.28 × 20%  =  +0.056)
+    +  FY16 free cash flow $1.61B, dividend $0.76 a year, share repurchases of up to $13.7 billion authorized through 2018 (the FY2016 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic net revenue growth           +0.6%     +0.0%   -0.6%  Pricing stops covering lost volume
+  Volume/mix contribution             -0.5pp    -1.0pp  -0.5pp  Consumers trade down to private label
+  Net revenue growth                   -0.6%     -8.0%   -7.4%  The dollar and volume both turn again…
+  Gross margin change                +10.0bp  -510.0bp  -520.0bp  Commodity costs outrun pricing and sa…
+  Operating margin change           +191.0bp  -930.0bp  -1121.0bp  Marketing and overhead do not come down
+  Disruption: none live in scope      +2.0/4    +1.0/4  -1.0/4  A registry theme comes to cover packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$15  (model)  /  $9 (defined)
+  Bear probability (proxy model):  33.0%
+
+  KEY TRIGGER: organic net revenue growth went from +0.6% (Q4 FY16) to +0.6% (Q1 FY17);
+  the bear case needs volume/mix (-0.5pp now) and net revenues
+  (-0.6% now) to give way as well. Brands, pricing and cost savings carry the margin; the bear needs
+  volume losses that pricing and savings cannot cover.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.05  (FY2017E: no numeric EPS guide for the year in scope, FY16's $1.05 stands (the rollover rule))
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2007 21.3x, 2008 22.6x, 2009 11.1x, 2010 19.0x, 2011 15.3x, 2012 18.5x, 2013 20.5x, 2014 25.0x, 2016 34.6x, 2017 40.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $21/share
+  Current $44 vs Updated EPP $21:  +110%  ⚠ far above floor — large drawdown room
+  Bear $9 vs Updated EPP $21:  -57%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic net revenue growth                   1.0       +0.4   BASE floor (vs +1 now)
+  Volume/mix contribution                      0.0       +0.5   BASE floor (vs -0 now)
+  Net revenue growth                          -3.0       -2.4   BASE floor (vs -1 now)
+  Gross margin change                       -230.0     -240.0   BASE floor (vs +10 now)
+  Operating margin change                   -490.0     -681.0   BASE floor (vs +191 now)
+  Disruption: none live in scope               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.05 × (1+0.0%)² = $1.05
+  At 23x P/E (conservative):  $24/share
+  + Cumul. dividends (2yr):  +$1.57/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $24  (▼20 from $44)
+  Conservative total return:  -42% over 2yr  = -21%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (41.9x)
+  mean-reverts to 23x. Breakeven at 23x needs FY2019E EPS of $1.85,
+  i.e. 32.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $40.50  –  $47.23  (at 52th pct of range)
+  Annual dividend:      $0.76/share  (yield 1.7%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 1.13
+  1-sigma range (1yr):  $35  –  $53  ($44 ± 21%)
+  2-sigma range (1yr):  $26  –  $63
+  ────────────────────────────────────────────────────────────
+  Bear $9 requires:  ~3.8σ price move  (unusual — requires fundamental break)
+  A branded snack food and beverage company with a 1.1 beta: the stock is +8% off its December
+  low while organic net revenue growth went from +0.6% (Q4 FY16) to +0.6% (Q1 FY17).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.60  15.0x  $      9    33.0%      2.5%   +30.4pp  EPS -24.7%/yr (worst year FY07-FY16 ex-FY10 ex-FY15, capped at 0%); P/E to its 10th pct
+  BASE        1.07  23.5x  $     25    50.0%      8.8%   +41.2pp  EPS +0.8%/yr (Q1 organic + margin + buyback); P/E at its 10-yr ex-FY15 median
+  BULL        1.28  29.1x  $     37    14.3%     30.7%   -16.4pp  EPS +10.4%/yr (FY07-FY16 ex-FY10 ex-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.86  41.2x  $     77     2.7%     57.9%   -55.2pp  EPS +33.0%/yr (best 2-yr run FY07-FY16 ex-FY10 ex-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $23  /  Market EV: $58  /  Current: $44
+  Conservative EV (2yr, ④): $24 + $1.57 divs = $26 total value
+  Downside (→ Bear $9): 79.6%   Upside (→ Bull $37): -16.0%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $44 the market needs $58 in two years —
+  above the BULL case. That is a market composite of 3.44 against a model
+  read of 1.61: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +110%    -1.83  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.57x    +110%    -1.51  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +110%    -2.14  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +110%    -1.78  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +110%    -1.89  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +110%    -1.53  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +82%    -1.73  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +110%    -1.69  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY17 print (early August) — the next read on organic net revenues (+0.6% now) and volume/mix (-0.5pp now)
+  (2) Margins — gross +10.0bp and operating +191.0bp in Q1 FY17: commodities, pricing and cost savings
+  (3) The FY17 outlook — EPS $1.05 (last full year); organic net revenues 0.6% (Q1 organic); no reported operating margin guide
+  (4) Free cash flow — FY16 net cash provided by operating activities $2,838M less capital expenditures $1,224M (the selected financial data)
+  (5) Capital return at 42x — share repurchases of up to $13.7 billion authorized through 2018 (the FY2016 10-K): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $21  |  ADD below ~$21  |  TRIM above $37
+════════════════════════════════════════════════════════════════════════
+

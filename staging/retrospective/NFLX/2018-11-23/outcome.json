@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "NFLX",
+ "as_of": "2018-11-23",
+ "computed": "2026-11-30",
+ "data_source": "Yahoo Finance daily closes + dividends (NFLX, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2019-05-23",
+   "price": 352.21,
+   "dividends": 0,
+   "total_return_pct": 36.1,
+   "benchmark_total_return_pct": 8.2,
+   "excess_pct": 27.9,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2019-11-22",
+   "price": 310.48,
+   "dividends": 0,
+   "total_return_pct": 20.0,
+   "benchmark_total_return_pct": 20.2,
+   "excess_pct": -0.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2020-11-23",
+   "price": 476.62,
+   "dividends": 0,
+   "total_return_pct": 84.2,
+   "benchmark_total_return_pct": 40.0,
+   "excess_pct": 44.1,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2021-11-23",
+   "price": 654.06,
+   "dividends": 0,
+   "total_return_pct": 152.7,
+   "benchmark_total_return_pct": 84.2,
+   "excess_pct": 68.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2020-09-01",
+   "price": 556.55
+  },
+  "low": {
+   "date": "2018-12-24",
+   "price": 233.88
+  },
+  "max_drawdown_pct": -33.9,
+  "return_to_avg_price_m12_m24_pct": 65.0
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 2,
+   "why": "Netflix: scaled streaming leader with ads flywheel",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

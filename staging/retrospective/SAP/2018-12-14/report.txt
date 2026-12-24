@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  SAP  ·  SAP SE  ·  €89.94  ·  RETROSPECTIVE as of 2018-12-14
+  Signal: ✕ AVOID   Ratio B: 4.21x   Adj gap: -1.14  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2018-12-14; latest print Q3 FY18 (released 2018-10-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenues, EUR bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Software licences         €     5.3  €   5.3  €   6.2      +0.0      +0.9
+    +0.2% revenues in FY17
+  Cloud                     €     4.1  €   4.1  €   4.8      +0.0      +0.7
+    +25.9% revenues in FY17
+  Software support          €    11.8  €  11.8  €  13.9      +0.0      +2.1
+    +3.2% revenues in FY17
+  Services                  €     4.2  €   4.2  €   5.0      +0.0      +0.8
+    +7.5% revenues in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    25.4  €  25.4  €  29.9      +0.0      +4.5
+  FY2018E = FY17 €23.46B × (1 + 8.5%: midpoint of the FY18 cloud and software revenue outlook, applied to total revenue); split pro rata to FY17 revenue by line (SAP FY2017 20-F)
+  Q3 FY18 (released 2018-10-18): revenue €6.02B +7.7%; software -9.3%, support +2.9%, services +8.7%;
+  cloud and software revenue +7.5% (+10% at constant currencies); operating margin 20.53% (-297.5bp); EPS €0.82 vs €0.82, diluted, IFRS
+  By line: software licences €937M against €1,033M, cloud subscriptions and support €1,304M against €937M, software support €2,765M against €2,687M, services €1,013M against €932M
+  FY18 outlook (Q3 FY18 release): 'Non-IFRS cloud and software revenue is now expected to be in a range of €21.150 – €21.350 billion at constant currencies (2017: €19.55 billion), up 8.0% – 9.0% at constant currencies.' — non-IFRS cloud and software revenue +8% to +9% at constant currencies, Callidus included; the outlook for total revenue is +7.5% to +8.5%; the operating profit outlook is a level in euros, and no margin is given or derived; no figure for EPS
+
+  FY2018E EPS check:  €25.4B × 21.4% pre-tax × (1−19.3%) ÷ 1.194B  =  €3.68  (FY2018E: no EPS outlook, FY17's €3.35 stands)
+  FY2020E BEAR check: €25.4B × 21.4% ÷ 1.196B  =  €3.67  (scenario €2.22)
+  FY2020E BULL check: €29.9B × 21.8% ÷ 1.196B  =  €4.40  (scenario €3.98)
+  Every 1pp of pre-tax margin ≈ €0.17 EPS ≈ €4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Software revenue growth            -30.0%  ≥-11.0%    ≥7.0%   ≥27.0%     -9.3%  ◦ BASE  ██░░
+  Support revenue growth              -1.0%    ≥6.0%   ≥13.0%   ≥44.0%     +2.9%  ⚠ BEAR  █░░░
+  Total revenue growth               -22.0%   ≥-5.0%   ≥12.0%   ≥23.0%     +7.7%  ◦ BASE  ██░░
+  Services revenue growth            -35.0%  ≥-14.0%    ≥7.0%   ≥27.0%     +8.7%  ▲ BULL  ███░
+  Operating margin change           -1200.0bp  ≥-530.0bp  ≥140.0bp  ≥510.0bp  -297.5bp  ◦ BASE  ██░░
+  Cloud: net effect on licences and support   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   3.03 / 4.00  (back-solved from €90 + 15% hurdle)
+  SCA adjustment:    +0.04  ·  EPP-distance adj -0.10  →  Adj composite 1.89  →  Gap -1.14  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 software revenue +0.2%, support +3.2%, total +6.3%, operating margin 20.79%; Software licences 21% of FY17 revenue; Q3 operating margin 20.53% (-297.5bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 26.8x FY18E vs a 22.7x 10-yr median (83rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY18 cloud and software revenue outlook at constant currencies +8-9% vs a 6.3% 9-yr median  (+0.22 × 20%  =  +0.044)
+    +  FY17 year-end cash and cash equivalents €4.01B, FY17 free cash flow €3.77B, dividend €1.40 a year, SAP bought back €0.50B of its shares in 2017  (+0.30 × 15%  =  +0.045)
+    +  Cloud software: 'hosted cloud offerings' — SAP sells it as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition (FY2017 20-F): 'potential loss of existing on-premise customers due to competing cloud market trends'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Software revenue growth              -9.3%    -30.0%  -20.7%  New licences are the first thing cut
+  Support revenue growth               +2.9%     -1.0%   -3.9%  The installed base stops paying more
+  Total revenue growth                 +7.7%    -22.0%  -29.7%  Licences and projects fall together
+  Services revenue growth              +8.7%    -35.0%  -43.7%  Fewer installations, fewer projects
+  Operating margin change           -297.5bp  -1200.0bp  -902.5bp  Costs run ahead of licence revenue
+  Cloud: net effect on licences and support    +2.0/4    +1.0/4  -1.0/4  Customers rent rival cloud software
+
+  Bear composite:  1.00  →  Bear scenario price: ~€52  (model)  /  €35 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: software revenue growth went from -8.6% (Q2 FY18) to -9.3% (Q3 FY18);
+  the bear case needs the operating margin (-297.5bp on the year now) to
+  follow licence revenue down. The bear needs customers to stop
+  paying for support as well as for new licences.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €3.35  (FY2018E: no EPS outlook, FY17's €3.35 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2008 15.5x, 2009 17.0x, 2010 20.5x, 2011 11.9x, 2012 17.6x, 2013 18.8x, 2014 18.6x, 2015 21.3x, 2016 21.3x, 2017 24.6x, 2018 24.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €60/share
+  Current €90 vs Updated EPP €60:  +49%  ⚠ far above floor — large drawdown room
+  Bear €35 vs Updated EPP €60:  -42%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Software revenue growth                    -11.0       -1.7   BASE floor (vs -9 now)
+  Support revenue growth                       6.0       +3.1   BASE floor (vs +3 now)
+  Total revenue growth                        -5.0      -12.7   BASE floor (vs +8 now)
+  Services revenue growth                    -14.0      -22.7   BASE floor (vs +9 now)
+  Operating margin change                   -530.0     -232.5   BASE floor (vs -298 now)
+  Cloud: net effect on licences and support             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €3.35 × (1+6.4%)² = €3.80
+  At 22x P/E (conservative):  €83/share
+  + Cumul. dividends (2yr):  +€2.88/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €83  (▼6 from €90)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  6.4% EPS growth is what is left once the premium multiple (26.8x)
+  mean-reverts to 22x. Breakeven at 22x needs FY2020E EPS of €3.96,
+  i.e. 8.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €82.05  –  €108.52  (at 30th pct of range)
+  Annual dividend:      €1.40/share  (yield 1.6%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.53
+  1-sigma range (1yr):  €70  –  €110  (€90 ± 22%)
+  2-sigma range (1yr):  €49  –  €130
+  ────────────────────────────────────────────────────────────
+  Bear €35 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A business software company with a 0.5 beta: the stock is +9% off its March
+  low while software revenue growth went from -8.6% (Q2 FY18) to -9.3% (Q3 FY18).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.22  15.6x  €     35    20.2%      4.4%   +15.7pp  EPS -18.7%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct
+  BASE        3.94  22.7x  €     89    59.6%     15.5%   +44.1pp  EPS +8.4%/yr (FY18 cloud and software outlook + margin + buyback); P/E at its 10-yr median
+  BULL        3.98  25.8x  €    103    17.1%     54.1%   -37.0pp  EPS +8.9%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.59  28.1x  €    185     3.2%     26.0%   -22.8pp  EPS +40.2%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €84  /  Market EV: €119  /  Current: €90
+  Conservative EV (2yr, ④): €83 + €2.88 divs = €86 total value
+  Downside (→ Bear €35): 61.1%   Upside (→ Bull €103): 14.5%   Ratio B 4.21x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €90 the market needs €119 in two years —
+  above the BULL case. That is a market composite of 3.03 against a model
+  read of 1.89: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       4.21x     +49%    -1.14  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.99x     +49%    -0.86  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)   965.67x     +49%    -1.33  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.36x     +49%    -1.07  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          5.56x     +49%    -1.19  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             4.21x     +49%    -0.84  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 4.21x     +28%    -1.04  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    4.21x     +49%    -0.92  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY18 print (the release gives no date) — the next read on software revenue (-9.3% now) and the outlook
+  (2) Support revenue — +2.9% in Q3 FY18: the recurring base under the licence cycle
+  (3) The FY18 outlook: 'Non-IFRS cloud and software revenue is now expected to be in a range of €21.150 – €21.350 billion at constant currencies (2017: €19.55 billion), up 8.0% – 9.0% at constant currencies.' (Q3 FY18 release)
+  (4) Operating margin — 20.53% in Q3 FY18 (-297.5bp); no margin outlook in numbers
+  (5) Capital return at 27x — dividend €1.40 a year; SAP bought back €0.50B of its shares in 2017: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €60  |  ADD below ~€76  |  TRIM above €103
+════════════════════════════════════════════════════════════════════════
+

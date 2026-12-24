@@ -1,0 +1,312 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SLB",
+ "company": "Schlumberger Limited",
+ "as_of": "2019-05-24",
+ "price_date": "2019-05-24",
+ "price": 37.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); oilfield services signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "CYCLICAL, on the 10-K's own words: 'The oil and gas industry has historically experienced periodic downturns, which have been characterized by diminished demand for our products and services'; 'Demand for our products and services is substantially dependent on the levels of expenditures by our customers'. The business: 'Founded in 1926, Schlumberger is the world’s leading provider of technology for reservoir characterization, drilling, production and processing to the oil and gas industry'; 'Technological innovation, quality of service and price differentiation are the principal methods of competition'; 'Our non-United States operations accounted for approximately 69% of our consolidated revenue in 2018'. On greenhouse gas rules: 'may significantly curtail demand for and production of fossil fuels such as oil and gas in areas of the world where our customers operate'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2018 10-K does not contain the word 'cloud', and Schlumberger sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2018 10-K does not contain the word 'e-commerce', and Schlumberger has no retail or distribution business; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2018 10-K does not contain the word 'streaming', and Schlumberger has no television business; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Schlumberger supplies 'technology for reservoir characterization, drilling, production and processing' to the owners of those reserves; the FY2018 10-K names greenhouse gas rules as a risk to its customers' demand, in the words quoted above)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "CYCLICAL, on the 10-K's own words: 'The oil and gas industry has historically experienced periodic downturns, which have been characterized by diminished demand for our products and services'; 'Demand for our products and services is substantially dependent on the levels of expenditures by our customers'. The business: 'Founded in 1926, Schlumberger is the world’s leading provider of technology for reservoir characterization, drilling, production and processing to the oil and gas industry'; 'Technological innovation, quality of service and price differentiation are the principal methods of competition'; 'Our non-United States operations accounted for approximately 69% of our consolidated revenue in 2018'. On greenhouse gas rules: 'may significantly curtail demand for and production of fossil fuels such as oil and gas in areas of the world where our customers operate'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2018 10-K does not contain the word 'cloud', and Schlumberger sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2018 10-K does not contain the word 'e-commerce', and Schlumberger has no retail or distribution business; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2018 10-K does not contain the word 'streaming', and Schlumberger has no television business; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Schlumberger supplies 'technology for reservoir characterization, drilling, production and processing' to the owners of those reserves; the FY2018 10-K names greenhouse gas rules as a risk to its customers' demand, in the words quoted above). cyclical (obsolescence risk 2/5); price fair; Ratio B 1.26x; +27% to EPP floor; model-vs-market gap -0.29; conservative 2yr +12%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.26,
+  "ratio_b_fmt": "1.26x",
+  "epp": 29.16,
+  "epp_gap_pct": 26.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.033,
+  "adj_composite": 2.033,
+  "market_composite": 2.32,
+  "adj_gap": -0.29,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 11.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.19,
+    "pe": 16.7,
+    "price": 3,
+    "desc": "EPS -66.2%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.59,
+    "pe": 23.1,
+    "price": 37,
+    "desc": "EPS -0.9%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.59,
+    "pe": 40.5,
+    "price": 64,
+    "desc": "EPS -0.9%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.3,
+    "pe": 56.9,
+    "price": 131,
+    "desc": "EPS +19.2%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.26,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.62,
+   "epp_gap_pct": 26.9,
+   "adj_gap": 0.32,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -1.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.17,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -0.25,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.36,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.26,
+   "epp_gap_pct": 26.9,
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.26,
+   "epp_gap_pct": 8.8,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.26,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.8,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "SLB (retrospective, 2019-05-24) ◐ WATCHLIST — Ratio B 1.26x (91.9% downside to Bear $3 / +73.0% upside to Bull $64) | Adj composite 2.03 vs market 2.32: gap -0.29 [MODESTLY OVERVALUED] | +27% above the EPP floor $29 (18x FY19E $1.62) | Conservative 2-yr case: +11.8% total (+5.9%/yr) | At 22.8x FY19E the 15% hurdle price $49 sits between the BASE and BULL cases; North America revenue -3.0% and revenue outside North America +3.0% in Q1 2019, forward revenues +0.6% (no Q2 2019 revenue guide, Q1 2019 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SL90",
+   "published": "2019-01-23",
+   "filed": "accepted 2019-01-23 11:24 ET, before the close",
+   "title": "Schlumberger Limited, FY2018 Form 10-K (accession 0001564590-19-000928)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459019000928/slb-10k_20181231.htm",
+   "supports": "the FY2018 history vintage: 2014-2018; the business and risk sentences"
+  },
+  {
+   "id": "SL89",
+   "published": "2019-01-18",
+   "filed": "accepted 2019-01-18 07:04 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2018 results (8-K, exhibit 99) (accession 0001193125-19-012016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312519012016/d660453d8k.htm",
+   "supports": "the Q4 2018 print and the 2018 figures"
+  },
+  {
+   "id": "SL85",
+   "published": "2018-01-24",
+   "filed": "accepted 2018-01-24 11:35 ET, before the close",
+   "title": "Schlumberger Limited, FY2017 Form 10-K (accession 0001564590-18-000821)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459018000821/slb-10k_20171231.htm",
+   "supports": "the FY2017 history vintage: 2013-2017; the business and risk sentences"
+  },
+  {
+   "id": "SL84",
+   "published": "2018-01-19",
+   "filed": "accepted 2018-01-19 07:08 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2017 results (8-K, exhibit 99) (accession 0001193125-18-013992)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312518013992/d504704d8k.htm",
+   "supports": "the Q4 2017 print and the 2017 figures"
+  },
+  {
+   "id": "SL80",
+   "published": "2017-01-25",
+   "filed": "accepted 2017-01-25 11:34 ET, before the close",
+   "title": "Schlumberger Limited, FY2016 Form 10-K (accession 0001564590-17-000589)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459017000589/slb-10k_20161231.htm",
+   "supports": "the FY2016 history vintage: 2012-2016; the business and risk sentences"
+  },
+  {
+   "id": "SL79",
+   "published": "2017-01-20",
+   "filed": "accepted 2017-01-20 06:01 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2016 results (8-K, exhibit 99.1) (accession 0001193125-17-013485)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312517013485/d326274d8k.htm",
+   "supports": "the Q4 2016 print and the 2016 figures"
+  },
+  {
+   "id": "SL73",
+   "published": "2016-01-27",
+   "filed": "accepted 2016-01-27 10:33 ET, before the close",
+   "title": "Schlumberger Limited, FY2015 Form 10-K (accession 0001564590-16-012009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459016012009/slb-10k_20151231.htm",
+   "supports": "the FY2015 history vintage: 2011-2015; the business and risk sentences"
+  },
+  {
+   "id": "SL72",
+   "published": "2016-01-22",
+   "filed": "accepted 2016-01-21 16:29 ET, after the close: counted from the next trading day",
+   "title": "Schlumberger Limited, Q4 and full-year 2015 results (8-K, exhibit 99.1) (accession 0001193125-16-434629)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312516434629/d101672d8k.htm",
+   "supports": "the Q4 2015 print and the 2015 figures"
+  },
+  {
+   "id": "SL65",
+   "published": "2015-01-29",
+   "filed": "accepted 2015-01-29 06:05 ET, before the open",
+   "title": "Schlumberger Limited, FY2014 Form 10-K (accession 0001564590-15-000337)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459015000337/slb-10k_20141231.htm",
+   "supports": "the FY2014 history vintage: 2010-2014; the business and risk sentences"
+  },
+  {
+   "id": "SL64",
+   "published": "2015-01-16",
+   "filed": "accepted 2015-01-15 16:26 ET, after the close: counted from the next trading day",
+   "title": "Schlumberger Limited, Q4 and full-year 2014 results (8-K, exhibit 99.1) (accession 0001193125-15-011936)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312515011936/d852325d8k.htm",
+   "supports": "the Q4 2014 print, the 2014 figures and the $0.50 dividend"
+  },
+  {
+   "id": "SL58",
+   "published": "2014-01-31",
+   "filed": "accepted 2014-01-31 08:41 ET, before the open",
+   "title": "Schlumberger Limited, FY2013 Form 10-K (accession 0001564590-14-000090)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459014000090/slb-10k_20131231.htm",
+   "supports": "the FY2013 history vintage: 2009-2013; the business and risk sentences"
+  },
+  {
+   "id": "SL57",
+   "published": "2014-01-17",
+   "filed": "accepted 2014-01-17 06:01 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2013 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-14-013592)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312514013592/d659263d8k.htm",
+   "supports": "the Q4 2013 print, the 2013 figures, 2012 without the operations in Iran and the $0.40 dividend"
+  },
+  {
+   "id": "SL52",
+   "published": "2013-01-31",
+   "filed": "accepted 2013-01-31 12:24 ET, before the close",
+   "title": "Schlumberger Limited, FY2012 Form 10-K (accession 0001193125-13-031766)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312513031766/d456349d10k.htm",
+   "supports": "the FY2012 history vintage: 2008-2012; the business and risk sentences"
+  },
+  {
+   "id": "SL51",
+   "published": "2013-01-18",
+   "filed": "accepted 2013-01-18 07:05 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2012 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-13-016649)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312513016649/d469041d8k.htm",
+   "supports": "the Q4 2012 print, the 2012 figures, 2011 without Distribution and the $0.3125 dividend"
+  },
+  {
+   "id": "SL46",
+   "published": "2012-02-02",
+   "filed": "accepted 2012-02-01 16:29 ET, after the close: counted from the next trading day",
+   "title": "Schlumberger Limited, FY2011 Form 10-K (accession 0001193125-12-034426)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312512034426/d272746d10k.htm",
+   "supports": "the FY2011 history vintage: 2007-2011; the business and risk sentences"
+  },
+  {
+   "id": "SL35",
+   "published": "2011-01-21",
+   "filed": "accepted 2011-01-21 06:30 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2010 results (8-K, exhibits 99.1 and 99.2) (accession 0000950123-11-004288)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000095012311004288/h79132e8vk.htm",
+   "supports": "the Q4 2010 print, the 2010 figures and the $0.25 dividend"
+  },
+  {
+   "id": "SL26",
+   "published": "2010-01-22",
+   "filed": "accepted 2010-01-22 06:10 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2009 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-10-010154)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312510010154/d8k.htm",
+   "supports": "the Q4 2009 print and the 2009 figures"
+  },
+  {
+   "id": "SL91",
+   "published": "2019-04-18",
+   "filed": "accepted 2019-04-18 07:12 ET, before the open",
+   "title": "Schlumberger Limited, Q1 2019 results (8-K, exhibit 99) (accession 0001193125-19-109852)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312519109852/d670498d8k.htm",
+   "supports": "the Q1 2019 print"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-05-24",
+   "title": "Yahoo Finance daily prices, Schlumberger Limited common stock (NYSE: SLB) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SLB/history",
+   "supports": "close $37.00 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

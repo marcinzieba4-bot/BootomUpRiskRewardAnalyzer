@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SRE",
+ "company": "Sempra Energy",
+ "as_of": "2010-10-15",
+ "price_date": "2010-10-15",
+ "price": 53.33,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals with Sempra Energy's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Sempra Energy is a Fortune 500 energy services holding company whose business units provide electric, natural gas and other energy products and services to their customers.' 'Sempra Energy's cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2009 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2009 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Sempra Energy is a Fortune 500 energy services holding company whose business units provide electric, natural gas and other energy products and services to their customers.' 'Sempra Energy's cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2009 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2009 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 11.73x; +104% to EPP floor; model-vs-market gap -1.68; conservative 2yr -13%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 11.73,
+  "ratio_b_fmt": "11.73x",
+  "epp": 26.2,
+  "epp_gap_pct": 103.5,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.35,
+  "sca": 0.1,
+  "adj_composite": 2.25,
+  "market_composite": 3.93,
+  "adj_gap": -1.68,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -12.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.79,
+    "pe": 7.9,
+    "price": 22,
+    "desc": "EPS -7.7%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.48,
+    "pe": 10.8,
+    "price": 48,
+    "desc": "EPS +17.0%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.48,
+    "pe": 12.6,
+    "price": 56,
+    "desc": "EPS +17.0%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.56,
+    "pe": 14.4,
+    "price": 66,
+    "desc": "EPS +18.0%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 11.73,
+   "epp_gap_pct": 103.5,
+   "adj_gap": -1.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.51,
+   "epp_gap_pct": 103.5,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 103.5,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 6.49,
+   "epp_gap_pct": 103.5,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 19.36,
+   "epp_gap_pct": 103.5,
+   "adj_gap": -1.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 11.73,
+   "epp_gap_pct": 103.5,
+   "adj_gap": -1.38,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 11.73,
+   "epp_gap_pct": 48.0,
+   "adj_gap": -1.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 11.73,
+   "epp_gap_pct": 103.5,
+   "adj_gap": -1.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "SRE (retrospective, 2010-10-15) ✕ AVOID — Ratio B 11.73x (58.7% downside to Bear $22 / +5.0% upside to Bull $56) | Adj composite 2.25 vs market 3.93: gap -1.68 [OVERVALUED] | +104% above the EPP floor $26 (8x FY10E $3.27) | Conservative 2-yr case: -12.7% total (-6.4%/yr) | At 16.3x FY10E the 15% hurdle price $71 sits above the BULL case; Utilities earnings +6.7% and utilities revenues +14.9% in Q2 2010, forward revenues +18.9% (no FY10 revenue guide in numbers, Q2 2010 revenue as reported); no theme in the registry is live for a utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "SE5",
+   "published": "2003-02-27",
+   "filed": "accepted 2003-02-26 17:24 ET, after the close: counts from 2003-02-27",
+   "title": "Sempra Energy FY2002 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652103000005/0000086521-03-000005.txt",
+   "supports": "rule T: revenues of 1999 against 1998 (the five-year summary, 1998-2002); the pre-tax margin of 2001 against 2000; the utilities' net income of 2001 against 2000 (net income by business unit); 1998's EPS and revenues; 2000's diluted share count"
+  },
+  {
+   "id": "SE6",
+   "published": "2004-02-25",
+   "filed": "accepted 2004-02-24 19:07 ET, after the close: counts from 2004-02-25",
+   "title": "Sempra Energy FY2003 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652104000004/0000086521-04-000004.txt",
+   "supports": "rule T: revenues of 2000 against 1999 (the five-year summary, 1999-2003); the pre-tax margin of 2002 against 2001; the utilities' net income of 2002 against 2001; 1999's EPS and revenues; 2001's diluted share count"
+  },
+  {
+   "id": "SE7",
+   "published": "2005-02-23",
+   "filed": "accepted 2005-02-23 15:54 ET, during the session",
+   "title": "Sempra Energy FY2004 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652105000014/0000086521-05-000014.txt",
+   "supports": "rule T: revenues of 2001 against 2000 (the five-year summary, 2000-2004); the pre-tax margin of 2003 against 2002; the utilities' net income of 2003 against 2002; 2000's EPS and revenues; 2002's diluted share count"
+  },
+  {
+   "id": "SE8",
+   "published": "2006-02-23",
+   "filed": "accepted 2006-02-22 18:50 ET, after the close: counts from 2006-02-23",
+   "title": "Sempra Energy FY2005 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652106000008/0000086521-06-000008.txt",
+   "supports": "rule T: revenues of 2002 against 2001 (the five-year summary, 2001-2005); the pre-tax margin of 2004 against 2003; the utilities' net income of 2004 against 2003; 2001's EPS and revenues; 2003's diluted share count"
+  },
+  {
+   "id": "SE9",
+   "published": "2007-02-23",
+   "filed": "accepted 2007-02-22 18:07 ET, after the close: counts from 2007-02-23",
+   "title": "Sempra Energy FY2006 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652107000014/0000086521-07-000014.txt",
+   "supports": "history vintage FY2006; rule T: revenues of 2003-2006 (the five-year summary, 2002-2006), the pre-tax margin of 2005-2006, the utilities' net income of 2005-2006; the 'why'"
+  },
+  {
+   "id": "SE10",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-26 16:46 ET, after the close: counts from 2008-02-27",
+   "title": "Sempra Energy FY2007 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652108000015/0000086521-08-000015.txt",
+   "supports": "history vintage FY2007; the 'why'"
+  },
+  {
+   "id": "SE11",
+   "published": "2009-02-25",
+   "filed": "accepted 2009-02-24 17:16 ET, after the close: counts from 2009-02-25",
+   "title": "Sempra Energy FY2008 10-K (combined with its subsidiary registrants; annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652109000010/0000086521-09-000010.txt",
+   "supports": "history vintage FY2008; the 'why'"
+  },
+  {
+   "id": "SE24",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-25 18:30 ET, after the close: counts from 2010-02-26",
+   "title": "Sempra Energy FY2009 10-K (combined with its subsidiary registrants; annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652110000019/0000086521-10-000019.txt",
+   "supports": "history vintage FY2009; the 'why'"
+  },
+  {
+   "id": "SE23",
+   "published": "2010-02-25",
+   "filed": "accepted 2010-02-25 12:11 ET, during the session",
+   "title": "Sempra Energy Q4 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652110000010/0000086521-10-000010.txt",
+   "supports": "the Q4 2009 print and its EPS guidance"
+  },
+  {
+   "id": "SE26",
+   "published": "2010-05-04",
+   "filed": "accepted 2010-05-04 11:58 ET, during the session",
+   "title": "Sempra Energy Q1 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652110000032/0000086521-10-000032.txt",
+   "supports": "the Q1 2010 print and its EPS guidance"
+  },
+  {
+   "id": "SE27",
+   "published": "2010-08-03",
+   "filed": "accepted 2010-08-03 12:05 ET, during the session",
+   "title": "Sempra Energy Q2 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652110000049/0000086521-10-000049.txt",
+   "supports": "the Q2 2010 print"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-10-15",
+   "title": "Yahoo Finance daily prices, Sempra Energy common stock (NYSE: SRE) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SRE/history",
+   "supports": "close $53.33 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2000-10-16"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

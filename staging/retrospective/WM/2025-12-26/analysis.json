@@ -1,0 +1,345 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "WM",
+ "company": "Waste Management, Inc.",
+ "as_of": "2025-12-26",
+ "price_date": "2025-12-26",
+ "price": 221.1,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); solid waste signals with Waste Management's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are North America’s leading provider of comprehensive environmental solutions' 'A weak economy generally results in decreased consumer spending and decreases in volumes of waste generated, which negatively impacts the ability to grow through new business or service upgrades, and may result in customer turnover and reduction in customers’ waste service needs.' (the FY2024 10-K's own words; no WM 10-K of FY2006-FY2024 calls the business cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a solid waste company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names solid waste collection or disposal), so the watch list is empty: Waste Management sold certain oil and gas producing properties in 2017 and no 10-K from FY2018 says it holds any, so ENERGY_TRANSITION is out of scope, the holder of no reserves (the TRGP and OKE reading), its risk factor reading 'The impact of climate change, and the adoption of climate change legislation or regulations restricting emissions of GHGs, could increase our costs to operate.'; for CLOUD the FY2024 10-K says 'Systems that increase our utilization of, and dependency on, third-party cloud computing services, and digital platforms to accommodate work-from-home arrangements, also increase various technology risks'; for EV the FY2024 10-K says 'For example, in April 2024, the EPA established new GHG emissions standards applicable to heavy-duty vehicles that rely on increased deployment of electric vehicles to meet declining emissions targets.'; for GENAI the FY2024 10-K says 'Artificial intelligence could disrupt certain aspects of our business and change use of technology in ways that are not yet known.', a user's words, not exposure (text only); no WM 10-K names cryptocurrency; no WM 10-K names GLP-1 drugs or obesity",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are North America’s leading provider of comprehensive environmental solutions' 'A weak economy generally results in decreased consumer spending and decreases in volumes of waste generated, which negatively impacts the ability to grow through new business or service upgrades, and may result in customer turnover and reduction in customers’ waste service needs.' (the FY2024 10-K's own words; no WM 10-K of FY2006-FY2024 calls the business cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a solid waste company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names solid waste collection or disposal), so the watch list is empty: Waste Management sold certain oil and gas producing properties in 2017 and no 10-K from FY2018 says it holds any, so ENERGY_TRANSITION is out of scope, the holder of no reserves (the TRGP and OKE reading), its risk factor reading 'The impact of climate change, and the adoption of climate change legislation or regulations restricting emissions of GHGs, could increase our costs to operate.'; for CLOUD the FY2024 10-K says 'Systems that increase our utilization of, and dependency on, third-party cloud computing services, and digital platforms to accommodate work-from-home arrangements, also increase various technology risks'; for EV the FY2024 10-K says 'For example, in April 2024, the EPA established new GHG emissions standards applicable to heavy-duty vehicles that rely on increased deployment of electric vehicles to meet declining emissions targets.'; for GENAI the FY2024 10-K says 'Artificial intelligence could disrupt certain aspects of our business and change use of technology in ways that are not yet known.', a user's words, not exposure (text only); no WM 10-K names cryptocurrency; no WM 10-K names GLP-1 drugs or obesity. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.55x; +46% to EPP floor; model-vs-market gap -0.58; conservative 2yr +13%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.55,
+  "ratio_b_fmt": "1.55x",
+  "epp": 151.83,
+  "epp_gap_pct": 45.6,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.7,
+  "sca": 0.1,
+  "adj_composite": 2.7,
+  "market_composite": 3.28,
+  "adj_gap": -0.58,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 13.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.07,
+    "pe": 21.0,
+    "price": 127,
+    "desc": "EPS -8.4%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.72,
+    "pe": 26.3,
+    "price": 256,
+    "desc": "EPS +15.9%/yr (revenue guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 9.72,
+    "pe": 29.0,
+    "price": 282,
+    "desc": "EPS +15.9%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.44,
+    "pe": 31.0,
+    "price": 324,
+    "desc": "EPS +20.1%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.55,
+   "epp_gap_pct": 45.6,
+   "adj_gap": -0.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 45.6,
+   "adj_gap": 0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 13.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.9,
+   "epp_gap_pct": 45.6,
+   "adj_gap": -1.06,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 13.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.31,
+   "epp_gap_pct": 45.6,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.87,
+   "epp_gap_pct": 45.6,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 13.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.55,
+   "epp_gap_pct": 45.6,
+   "adj_gap": -0.28,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.55,
+   "epp_gap_pct": 27.4,
+   "adj_gap": -0.48,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.55,
+   "epp_gap_pct": 45.6,
+   "adj_gap": 0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.4,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "WM (retrospective, 2025-12-26) ◐ WATCHLIST — Ratio B 1.55x (42.6% downside to Bear $127 / +27.5% upside to Bull $282) | Adj composite 2.70 vs market 3.28: gap -0.58 [OVERVALUED] | +46% above the EPP floor $152 (21x FY25E $7.23) | Conservative 2-yr case: +13.4% total (+6.7%/yr) | At 30.6x FY25E the 15% hurdle price $292 sits above the BULL case; base business yield +3.3% and volume +0.8% in Q3 2025, forward revenues +14.56% (FY25 total revenue growth guide (Q3 2025 release)); no theme in the registry is live for a solid waste company on this date (none of the live themes' scopes names solid waste; the oil and gas interests were sold in 2017).",
+ "sources": [
+  {
+   "id": "WM98",
+   "published": "2025-02-19",
+   "filed": "accepted 2025-02-19 13:25 ET, during the session",
+   "title": "Waste Management FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837025001132/0001558370-25-001132.txt",
+   "supports": "history vintage FY2024 (Item 6 '[Reserved]': operating revenues and diluted EPS for 2022-2024 from the statements of operations; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; MD&A: revenues by line of business or segment); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM97",
+   "published": "2025-01-30",
+   "filed": "accepted 2025-01-29 20:55 ET, after the close: counts from 2025-01-30",
+   "title": "Waste Management Q4 2024 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465925007338/0001104659-25-007338.txt",
+   "supports": "Q4 2024: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM93",
+   "published": "2024-02-13",
+   "filed": "accepted 2024-02-13 15:24 ET, during the session",
+   "title": "Waste Management FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837024001049/0001558370-24-001049.txt",
+   "supports": "history vintage FY2023 (Item 6 '[Reserved]': operating revenues and diluted EPS for 2021-2023 from the statements of operations; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; MD&A: revenues by line of business or segment); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM92",
+   "published": "2024-02-13",
+   "filed": "accepted 2024-02-12 18:22 ET, after the close: counts from 2024-02-13",
+   "title": "Waste Management Q4 2023 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465924015422/0001104659-24-015422.txt",
+   "supports": "Q4 2023: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM88",
+   "published": "2023-02-07",
+   "filed": "accepted 2023-02-07 14:39 ET, during the session",
+   "title": "Waste Management FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837023000964/0001558370-23-000964.txt",
+   "supports": "history vintage FY2022 (Item 6 '[Reserved]': operating revenues and diluted EPS for 2020-2022 from the statements of operations; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; MD&A: revenues by line of business or segment); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM87",
+   "published": "2023-02-01",
+   "filed": "accepted 2023-02-01 06:00 ET, before the open",
+   "title": "Waste Management Q4 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465923008880/0001104659-23-008880.txt",
+   "supports": "Q4 2022: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM83",
+   "published": "2022-02-15",
+   "filed": "accepted 2022-02-15 14:22 ET, during the session",
+   "title": "Waste Management FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837022001179/0001558370-22-001179.txt",
+   "supports": "history vintage FY2021 (Item 6 '[Reserved]': operating revenues and diluted EPS for 2019-2021 from the statements of operations; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; MD&A: revenues by line of business or segment); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM82",
+   "published": "2022-02-02",
+   "filed": "accepted 2022-02-02 07:47 ET, before the open",
+   "title": "Waste Management Q4 2021 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465922010614/0001104659-22-010614.txt",
+   "supports": "Q4 2021: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM78",
+   "published": "2021-02-22",
+   "filed": "accepted 2021-02-22 12:48 ET, during the session",
+   "title": "Waste Management FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837021001348/0001558370-21-001348.txt",
+   "supports": "history vintage FY2020 (no Item 6 table: operating revenues and diluted EPS for 2018-2020 from the statements of operations; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; MD&A: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM77",
+   "published": "2021-02-18",
+   "filed": "accepted 2021-02-18 07:16 ET, before the open",
+   "title": "Waste Management Q4 2020 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465921025021/0001104659-21-025021.txt",
+   "supports": "Q4 2020: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM73",
+   "published": "2020-02-13",
+   "filed": "accepted 2020-02-13 12:26 ET, during the session",
+   "title": "Waste Management FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837020000762/0001558370-20-000762.txt",
+   "supports": "history vintage FY2019 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; MD&A: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM72",
+   "published": "2020-02-13",
+   "filed": "accepted 2020-02-13 07:42 ET, before the open",
+   "title": "Waste Management Q4 2019 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465920019707/0001104659-20-019707.txt",
+   "supports": "Q4 2019: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM68",
+   "published": "2019-02-14",
+   "filed": "accepted 2019-02-14 11:54 ET, during the session",
+   "title": "Waste Management FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837019000662/0001558370-19-000662.txt",
+   "supports": "history vintage FY2018 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; MD&A: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM67",
+   "published": "2019-02-14",
+   "filed": "accepted 2019-02-14 07:43 ET, before the open",
+   "title": "Waste Management Q4 2018 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465919008371/0001104659-19-008371.txt",
+   "supports": "Q4 2018: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM62",
+   "published": "2018-02-15",
+   "filed": "accepted 2018-02-15 12:17 ET, during the session",
+   "title": "Waste Management FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837018000716/0001558370-18-000716.txt",
+   "supports": "history vintage FY2017 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; MD&A: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM61",
+   "published": "2018-02-15",
+   "filed": "accepted 2018-02-15 07:43 ET, before the open",
+   "title": "Waste Management Q4 2017 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465918009929/0001104659-18-009929.txt",
+   "supports": "Q4 2017: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM56",
+   "published": "2017-02-16",
+   "filed": "accepted 2017-02-16 07:43 ET, before the open",
+   "title": "Waste Management Q4 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312517045917/0001193125-17-045917.txt",
+   "supports": "Q4 2016: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM51",
+   "published": "2016-02-18",
+   "filed": "accepted 2016-02-18 07:44 ET, before the open",
+   "title": "Waste Management Q4 2015 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312516467730/0001193125-16-467730.txt",
+   "supports": "Q4 2015: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM99",
+   "published": "2025-04-29",
+   "filed": "accepted 2025-04-28 17:11 ET, after the close: counts from 2025-04-29",
+   "title": "Waste Management Q1 2025 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465925040282/0001104659-25-040282.txt",
+   "supports": "Q1 2025: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM100",
+   "published": "2025-07-29",
+   "filed": "accepted 2025-07-28 16:33 ET, after the close: counts from 2025-07-29",
+   "title": "Waste Management Q2 2025 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465925071187/0001104659-25-071187.txt",
+   "supports": "Q2 2025: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM101",
+   "published": "2025-10-28",
+   "filed": "accepted 2025-10-27 16:40 ET, after the close: counts from 2025-10-28",
+   "title": "Waste Management Q3 2025 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465925102615/0001104659-25-102615.txt",
+   "supports": "Q3 2025: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM20",
+   "published": "2009-10-29",
+   "filed": "accepted 2009-10-29 07:47 ET, before the open",
+   "title": "Waste Management Q3 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012309054492/0000950123-09-054492.txt",
+   "supports": "Q3 2009: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the base business yield and the volume change"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-12-26",
+   "title": "Yahoo Finance daily prices, Waste Management, Inc. common stock (NYSE: WM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/WM/history",
+   "supports": "close $221.10 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2015-12-28"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2062 after 2025 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-11-30"
+}

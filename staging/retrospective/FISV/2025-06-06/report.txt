@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  FI  ·  Fiserv, Inc.  ·  $166.71  ·  RETROSPECTIVE as of 2025-06-06
+  Signal: ◉ BUY   Ratio B: 0.61x   Adj gap: +0.22  [MODESTLY UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2025-06-06; latest print Q1 2025 (2025-04-24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenues, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Merchant                  $    11.4  $  11.4  $  15.5      +0.0      +4.1
+    +10.4% revenues in FY24
+  Financial                 $    11.3  $  11.3  $  15.2      +0.0      +3.9
+    +4.1% revenues in FY24
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    22.7  $  22.7  $  30.7      +0.0      +8.0
+  FY2025E = FY24 $20.46B × (1 + 11.0%: FY25 organic revenue growth guide, applied to the year's total revenues); split pro rata to FY24 reportable segment revenue before Corporate and Other (the FY2024 10-K's segment note)
+  Q1 2025 (2025-04-24): revenues $5.13B +5.1%; processing and services +1.1%; adjusted internal growth +7.0% as stated;
+  operating margin 27.19% (+300.0bp), pre-tax 20.39% (+169.0bp); EPS $1.51 vs $1.24 (+21.8%), GAAP from continuing operations
+  Activity: total revenue $5,130.0M vs $4,883.0M a year earlier (+5.1%), processing and services $4,045.0M vs $4,000.0M (+1.1%); organic revenue growth +7% as stated (total company, 'organic revenue growth' as the release's table states it (the company's organic measure, formerly called internal revenue growth: adjusted revenue excluding currency, acquisitions, dispositions and postage reimbursements); the release's table: 'Organic revenue | 4,855 | 4,538 | 7%'); operating margin 27.19% of total revenue (+300bp), pre-tax income $1,046.0M, a 20.39% pre-tax margin (+169bp); EPS GAAP diluted EPS attributable to Fiserv (no discontinued operations, so the figure from continuing operations) $1.51 vs $1.24 (GAAP)
+  FY25: revenue growth 10-12% (organic revenue growth (the company's organic measure, formerly called internal revenue growth: adjusted revenue growth excluding currency, acquisitions, dispositions and postage reimbursements)) from the Q1 2025 release: 'Fiserv continues to expect organic revenue growth of 10% to 12% and adjusted earnings per share of $10.10 to $10.30, representing growth of 15% to 17%, for 2025.'; no EPS range that excludes only one-offs (FY24's GAAP $5.38 stands); adjusted EPS, display only: 'Fiserv continues to expect organic revenue growth of 10% to 12% and adjusted earnings per share of $10.10 to $10.30, representing growth of 15% to 17%, for 2025.' ('Examples of non-cash or other items may include, but are not limited to, non-cash intangible asset amortization expense associated with acquisitions; non-cash impairment charges; severance costs; merger and integration costs; gains or losses from the sale of businesses, certain assets or investments; and certain discrete tax benefits and expenses.'); no margin guide
+
+  FY2025E EPS check:  $22.7B × 22.0% pre-tax × (1−14.2%) ÷ 0.565B  =  $7.60  (FY2025E: no EPS range for the year that excludes only one-offs (the Q1 2025 release's adjusted $10.10-10.30 also removes the recurring amortization of acquisition-related intangible assets: display only), FY24's GAAP $5.38 stands (the rollover rule))
+  FY2027E BEAR check: $22.7B × 22.0% ÷ 0.590B  =  $7.27  (scenario $1.91)
+  FY2027E BULL check: $30.7B × 22.4% ÷ 0.590B  =  $10.01  (scenario $7.16)
+  Every 1pp of pre-tax margin ≈ $0.34 EPS ≈ $10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Processing and services revenue growth    -7.0%    ≥5.0%   ≥17.0%   ≥23.0%     +1.1%  ⚠ BEAR  █░░░
+  EPS growth (GAAP, continuing)      -38.0%   ≥-7.0%   ≥24.0%   ≥51.0%    +21.8%  ◦ BASE  ██░░
+  Revenue growth                      +2.0%    ≥9.0%   ≥16.0%   ≥28.0%     +5.1%  ⚠ BEAR  █░░░
+  Operating margin change (GAAP)    -390.0bp  ≥-200.0bp  ≥-10.0bp  ≥130.0bp  +300.0bp  ★ XBULL  ████
+  Pre-tax margin change (GAAP)      -940.0bp  ≥-450.0bp  ≥40.0bp  ≥300.0bp  +169.0bp  ▲ BULL  ███░
+  Offshore: in scope, not acknowledged   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   2.03 / 4.00  (back-solved from $167 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.25  →  Gap +0.22  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 revenues +7.1%, processing and services +6.4%; Q1 processing and services revenues +1.1%, organic growth +7% as stated, operating margin 27.19% (+300bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 31.0x FY25E vs a 27.7x 10-yr median (60th percentile of its own range)  (-0.17 × 25%  =  -0.043)
+    +  Growth vs own history: FY25 organic revenue growth guide +10-12% vs a 7.6% 9-yr median  (+0.34 × 20%  =  +0.068)
+    +  FY24 free cash flow $5.06B, purchases of treasury stock $5,837.0M in 2024 (the statement of cash flows); no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Processing and services revenue growth     +1.1%     -7.0%   -8.1%  Clients consolidate or cut processing…
+  EPS growth (GAAP, continuing)       +21.8%    -38.0%  -59.8%  Acquisition interest and amortization…
+  Revenue growth                       +5.1%     +2.0%   -3.1%  Product and lending revenues fall
+  Operating margin change (GAAP)    +300.0bp  -390.0bp  -690.0bp  Fixed processing costs on lower volumes
+  Pre-tax margin change (GAAP)      +169.0bp  -940.0bp  -1109.0bp  Acquisition debt and charges add to t…
+  Offshore: in scope, not acknowledged    +2.0/4    +1.0/4  -1.0/4  The 10-K names offshore competitors a…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$101  (model)  /  $43 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: Processing and services revenue growth went from +5.8% (Q4 2024) to +1.1% (Q1 2025; adjusted internal revenue growth +7.0% as stated);
+  the bear case needs EPS (+21.8% now) and sales
+  (+5.1% now) to give way as well. Account processing is contracted for years at a time; the bear needs bank
+  failures and lending volumes to reach the recurring base as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.38  (FY2025E: no EPS range for the year that excludes only one-offs (the Q1 2025 release's adjusted $10.10-10.30 also removes the recurring amortization of acquisition-related intangible assets: display only), FY24's GAAP $5.38 stands (the rollover rule))
+  Min viable P/E at panic:          24x  [median of calendar-year P/E lows: 2015 26.6x, 2016 20.9x, 2017 18.4x, 2018 22.5x, 2019 41.0x, 2020 55.0x, 2021 48.0x, 2022 22.6x, 2023 20.0x, 2024 24.5x, 2025 29.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $129/share
+  Current $167 vs Updated EPP $129:  +29%  moderate distance to floor
+  Bear $43 vs Updated EPP $129:  -67%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Processing and services revenue growth             5.0       +3.9   BASE floor (vs +1 now)
+  EPS growth (GAAP, continuing)               -7.0      -28.8   BASE floor (vs +22 now)
+  Revenue growth                               9.0       +3.9   BASE floor (vs +5 now)
+  Operating margin change (GAAP)            -200.0     -500.0   BASE floor (vs +300 now)
+  Pre-tax margin change (GAAP)              -450.0     -619.0   BASE floor (vs +169 now)
+  Offshore: in scope, not acknowledged             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.38 × (1+6.8%)² = $6.14
+  At 27x P/E (conservative):  $166/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $166  (▼1 from $167)
+  Conservative total return:  -1% over 2yr  = -0%/yr
+
+  6.8% EPS growth is what is left once the premium multiple (31.0x)
+  mean-reverts to 27x. Breakeven at 27x needs FY2027E EPS of $6.17,
+  i.e. 7.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $146.25  –  $238.59  (at 22th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   37% annualized
+  Beta vs broad market: 0.67
+  1-sigma range (1yr):  $105  –  $229  ($167 ± 37%)
+  2-sigma range (1yr):  $43  –  $290
+  ────────────────────────────────────────────────────────────
+  Bear $43 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  A payments and financial-institution processor with a 0.7 beta: the stock is +13% off its July
+  low while Processing and services revenue growth went from +5.8% (Q4 2024) to +1.1% (Q1 2025; adjusted internal revenue growth +7.0% as stated).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.91  22.3x  $     43    16.3%     17.2%    -1.0pp  EPS -40.4%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct
+  BASE        6.37  27.7x  $    176    56.8%     60.1%    -3.4pp  EPS +8.8%/yr (FY25 organic growth guide + margin + buyback); P/E at its 10-yr median
+  BULL        7.16  51.7x  $    370    22.7%     19.0%    +3.7pp  EPS +15.3%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      15.03  67.5x  $  1,015     4.3%      3.6%    +0.7pp  EPS +67.1%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $234  /  Market EV: $220  /  Current: $167
+  Conservative EV (2yr, ④): $166 + $0.00 divs = $166 total value
+  Downside (→ Bear $43): 74.2%   Upside (→ Bull $370): 121.9%   Ratio B 0.61x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $167 the market needs $220 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.03 against a model
+  read of 2.25: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.61x     +29%    +0.22  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.38x     +29%    +0.73  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     4.02x     +29%    -0.23  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.57x     +29%    +0.26  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.65x     +29%    +0.18  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.61x     +29%    +0.52  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.61x     +15%    +0.22  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.61x     +29%    +0.36  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July) — the next read on processing and services revenues (+1.1% now) and internal growth (+7.0% now)
+  (2) Margins — operating +300.0bp in Q1 2025 (GAAP): integration synergies, lending volumes and amortization
+  (3) The FY25 outlook — no EPS range that excludes only one-offs: FY24's GAAP $5.38 stands; revenue growth 10-12% (FY25 organic revenue growth guide)
+  (4) Free cash flow — FY24 net cash provided by operating activities $6,631.0M less capital expenditures $1,569.0M (the statement of cash flows)
+  (5) Capital return at 31x — purchases of treasury stock $5,837.0M in 2024 (the statement of cash flows); no dividend: management's own read of the multiple
+  ◉ BUY  |  EPP floor $129  |  ADD below ~$150  |  TRIM above $370
+════════════════════════════════════════════════════════════════════════
+

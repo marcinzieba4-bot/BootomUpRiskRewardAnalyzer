@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AEP",
+ "company": "American Electric Power Company, Inc.",
+ "as_of": "2008-01-18",
+ "price_date": "2008-01-18",
+ "price": 44.82,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric utility signals with American Electric Power's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2006 10-K's own words; no AEP 10-K of FY2006 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an electric utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2006 10-K's own words; no AEP 10-K of FY2006 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an electric utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 16.80x; +27% to EPP floor; model-vs-market gap -0.38; conservative 2yr -7%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 16.8,
+  "ratio_b_fmt": "16.80x",
+  "epp": 35.4,
+  "epp_gap_pct": 26.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.35,
+  "sca": 0.044,
+  "adj_composite": 3.394,
+  "market_composite": 3.77,
+  "adj_gap": -0.38,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -7.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.31,
+    "pe": 10.7,
+    "price": 25,
+    "desc": "EPS -11.5%/yr (worst year FY01-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.04,
+    "pe": 13.8,
+    "price": 42,
+    "desc": "EPS +1.4%/yr (Q3 revenue + margin + buyback); P/E at its 7.0-yr median"
+   },
+   "BULL": {
+    "eps": 3.04,
+    "pe": 15.1,
+    "price": 46,
+    "desc": "EPS +1.4%/yr (FY01-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.51,
+    "pe": 16.0,
+    "price": 56,
+    "desc": "EPS +9.0%/yr (best 2-yr run FY01-FY06, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 16.8,
+   "epp_gap_pct": 26.6,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.78,
+   "epp_gap_pct": 26.6,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 26.6,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 9.09,
+   "epp_gap_pct": 26.6,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 115.67,
+   "epp_gap_pct": 26.6,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 16.8,
+   "epp_gap_pct": 26.6,
+   "adj_gap": -0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 16.8,
+   "epp_gap_pct": 1.3,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 16.8,
+   "epp_gap_pct": 26.6,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AEP (retrospective, 2008-01-18) ✕ AVOID — Ratio B 16.80x (44.2% downside to Bear $25 / +2.6% upside to Bull $46) | Adj composite 3.39 vs market 3.77: gap -0.38 [MODESTLY OVERVALUED] | +27% above the EPP floor $35 (12x FY07E $2.95) | Conservative 2-yr case: -7.3% total (-3.6%/yr) | At 15.2x FY07E the 15% hurdle price $59 sits above the BULL case; Utility Operations ongoing earnings +17.2% and retail KWH +4.8% in Q3 2007, forward revenues +5.4% (no FY07 revenue guide, Q3 2007 revenue growth (the statement of income)); no theme in the registry is live for an electric utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "AE7",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:00 ET, after the close: counts from 2007-03-01",
+   "title": "American Electric Power FY2006 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490407000041/0000004904-07-000041.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Selected Consolidated Financial Data: 2002-2006) and 2005-2006 retail KWH; the 'why'"
+  },
+  {
+   "id": "AE6",
+   "published": "2006-03-01",
+   "filed": "accepted 2006-02-28 18:52 ET, after the close: counts from 2006-03-01",
+   "title": "American Electric Power FY2005 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490406000034/0000004904-06-000034.txt",
+   "supports": "rule T: 2002 against 2001 (Selected Consolidated Financial Data: 2001-2005) and 2004's retail KWH; 2001's EPS, revenue and shares (the latest filing reporting the year)"
+  },
+  {
+   "id": "AE10",
+   "published": "2004-02-03",
+   "filed": "accepted 2004-02-03 09:30 ET, during the session",
+   "title": "AEP reports 2003 year-end and fourth-quarter earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000089109204000464/0000891092-04-000464.txt",
+   "supports": "the company's ongoing EPS for 2002; Utility Operations' ongoing earnings 2002-2003 (rule T)"
+  },
+  {
+   "id": "AE11",
+   "published": "2005-01-27",
+   "filed": "accepted 2005-01-27 10:25 ET, during the session",
+   "title": "AEP 2004 year-end and fourth-quarter earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000127528705000270/0001275287-05-000270.txt",
+   "supports": "the company's ongoing EPS for 2003; Utility Operations' ongoing earnings 2003-2004 (rule T)"
+  },
+  {
+   "id": "AE12",
+   "published": "2006-02-01",
+   "filed": "accepted 2006-02-01 08:29 ET, before the open",
+   "title": "AEP 2005 year-end and fourth-quarter earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000127528706000537/0001275287-06-000537.txt",
+   "supports": "the company's ongoing EPS for 2004; Utility Operations' ongoing earnings 2004-2005 (rule T)"
+  },
+  {
+   "id": "AE13",
+   "published": "2007-01-30",
+   "filed": "accepted 2007-01-30 08:31 ET, before the open",
+   "title": "AEP 2006 year-end and fourth-quarter earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000127528707000393/0001275287-07-000393.txt",
+   "supports": "the company's ongoing EPS for 2005 and 2006; Utility Operations' ongoing earnings 2005-2006 (rule T)"
+  },
+  {
+   "id": "AE14",
+   "published": "2007-07-31",
+   "filed": "accepted 2007-07-31 07:53 ET, before the open",
+   "title": "AEP Q2 2007 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000114420407039118/0001144204-07-039118.txt",
+   "supports": "the Q2 2007 print and its ongoing EPS guidance"
+  },
+  {
+   "id": "AE15",
+   "published": "2007-10-24",
+   "filed": "accepted 2007-10-24 08:49 ET, before the open",
+   "title": "AEP Q3 2007 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000114420407055938/0001144204-07-055938.txt",
+   "supports": "the Q3 2007 print and its ongoing EPS guidance"
+  },
+  {
+   "id": "AE25",
+   "published": "2007-11-02",
+   "filed": "accepted 2007-11-02 13:26 ET, during the session",
+   "title": "American Electric Power Q3 2007 10-Q (condensed consolidated statements of income)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490407000187/0000004904-07-000187.txt",
+   "supports": "the Q3 2007 quarter's revenues, operating income and dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-01-18",
+   "title": "Yahoo Finance daily prices, American Electric Power Company, Inc. common stock (NYSE: AEP) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AEP/history",
+   "supports": "close $44.82 as traded on AS_OF, 52-week range, realized vol, beta, the 7.0-yr P/E distribution from 2001-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

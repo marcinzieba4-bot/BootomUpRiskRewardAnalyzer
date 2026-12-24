@@ -1,0 +1,212 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "IBM",
+ "company": "International Business Machines Corporation",
+ "as_of": "2009-02-13",
+ "price_date": "2009-02-13",
+ "price": 93.84,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); IT services, software and systems signals with IBM's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'IBM is a globally integrated innovation company, serving the needs of enterprises and institutions worldwide.' 'The company addresses this by not only having a mix of offerings with long-term cash and income streams, as well as cyclical transaction-based sales, but also by continually developing competitive products and solutions and effectively managing a skilled resource base' (the 10-K's own words: CYCLICAL, the TMO and UPS rule; label only) 'Economic Environment and Corporate IT Spending Budgets: If overall demand for systems, software and services changes, whether due to general economic conditions or a shift in corporate buying patterns, sales performance ...' (the FY2007 10-K)",
+  "theme_watch": [
+   {
+    "theme": "OFFSHORE",
+    "status": "live, in scope; not company-acknowledged; no market read",
+    "reason": "Live from 2004-11-05 and scoped to Western consulting, systems integration and outsourcing, which covers IBM's Global Services; the FY2007 10-K names no offshore, low-cost or Indian competitor (searched: offshore, off-shore, low-cost, lower-cost, low cost, Indian service providers). No dated evidence shows the market pricing offshore substitution for IBM."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'IBM is a globally integrated innovation company, serving the needs of enterprises and institutions worldwide.' 'The company addresses this by not only having a mix of offerings with long-term cash and income streams, as well as cyclical transaction-based sales, but also by continually developing competitive products and solutions and effectively managing a skilled resource base' (the 10-K's own words: CYCLICAL, the TMO and UPS rule; label only) 'Economic Environment and Corporate IT Spending Budgets: If overall demand for systems, software and services changes, whether due to general economic conditions or a shift in corporate buying patterns, sales performance ...' (the FY2007 10-K). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.26x; -42% to EPP floor; model-vs-market gap +0.89; conservative 2yr +106%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.26,
+  "ratio_b_fmt": "0.26x",
+  "epp": 160.74,
+  "epp_gap_pct": -41.6,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.95,
+  "sca": 0.188,
+  "adj_composite": 2.338,
+  "market_composite": 1.45,
+  "adj_gap": 0.89,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 105.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.4,
+    "pe": 13.2,
+    "price": 45,
+    "desc": "EPS -38.3%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.37,
+    "pe": 21.2,
+    "price": 199,
+    "desc": "EPS +2.4%/yr (Q4 revenue @CC + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 10.72,
+    "pe": 26.6,
+    "price": 285,
+    "desc": "EPS +9.5%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 16.13,
+    "pe": 30.8,
+    "price": 497,
+    "desc": "EPS +34.4%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.26,
+   "epp_gap_pct": -41.6,
+   "adj_gap": 0.89,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -41.6,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.4,
+   "epp_gap_pct": -41.6,
+   "adj_gap": 0.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.24,
+   "epp_gap_pct": -41.6,
+   "adj_gap": 0.91,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.27,
+   "epp_gap_pct": -41.6,
+   "adj_gap": 0.87,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.26,
+   "epp_gap_pct": -41.6,
+   "adj_gap": 1.19,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.26,
+   "epp_gap_pct": -50.0,
+   "adj_gap": 0.89,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.26,
+   "epp_gap_pct": -41.6,
+   "adj_gap": 0.96,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "IBM (retrospective, 2009-02-13) ◉ BUY — Ratio B 0.26x (52.0% downside to Bear $45 / +203.7% upside to Bull $285) | Adj composite 2.34 vs market 1.45: gap +0.89 [UNDERVALUED] | -42% above the EPP floor $161 (18x FY09E $8.93) | Conservative 2-yr case: +105.9% total (+53.0%/yr) | At 10.5x FY09E the 15% hurdle price $124 sits at or below the BASE case; Global Services revenue -4.0% and Software revenue +2.6% in Q4 2008, forward revenues -1% (no FY09 revenue guide, Q4 2008 revenue growth adjusting for currency); offshore delivery is live and in scope for IBM's services, but its 10-K names no offshore competitor; no dated evidence.",
+ "sources": [
+  {
+   "id": "IB11",
+   "published": "2008-02-26",
+   "filed": "accepted 2008-02-26 14:06 ET, during the session",
+   "title": "IBM FY2007 10-K (Exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000104746908001731/0001047469-08-001731.txt",
+   "supports": "the statement of earnings and the five-year comparison of selected financial data; history vintage"
+  },
+  {
+   "id": "IB19",
+   "published": "2009-01-21",
+   "filed": "accepted 2009-01-20 16:13 ET, after the close: counts from 2009-01-21",
+   "title": "IBM Q4 2008 results (8-K Item 2.02, Attachment I)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465909003096/0001104659-09-003096.txt",
+   "supports": "Q4 2008: revenue (and its growth adjusting for currency), Global Technology Services, Global Business Services and Software revenues, gross profit, income from continuing operations before income taxes, diluted EPS and shares, the full year"
+  },
+  {
+   "id": "IB18",
+   "published": "2008-10-17",
+   "filed": "accepted 2008-10-16 16:10 ET, after the close: counts from 2008-10-17",
+   "title": "IBM Q3 2008 results (8-K Item 2.02, Attachment I)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465908064449/0001104659-08-064449.txt",
+   "supports": "Q3 2008: revenue (and its growth adjusting for currency), Global Technology Services, Global Business Services and Software revenues, gross profit, income from continuing operations before income taxes, diluted EPS and shares"
+  },
+  {
+   "id": "IB29",
+   "published": "2008-04-29",
+   "filed": "accepted 2008-04-29 13:58 ET, during the session",
+   "title": "IBM Q1 2008 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465908027817/0001104659-08-027817.txt",
+   "supports": "the quarterly dividend rate"
+  },
+  {
+   "id": "IB13",
+   "published": "2007-07-19",
+   "filed": "accepted 2007-07-18 16:20 ET, after the close: counts from 2007-07-19",
+   "title": "IBM Q2 2007 results (8-K Item 2.02, Attachment I)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465907054637/0001104659-07-054637.txt",
+   "supports": "Q2 2007: revenue (and its growth adjusting for currency), Global Technology Services, Global Business Services and Software revenues, gross profit, income from continuing operations before income taxes, diluted EPS and shares"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-02-13",
+   "title": "Yahoo Finance daily prices, International Business Machines Corporation common stock (NYSE: IBM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/IBM/history",
+   "supports": "close $93.84 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1999-02-16 (on today's share basis, after the 1999 two-for-one split, as every per-share fact is)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}

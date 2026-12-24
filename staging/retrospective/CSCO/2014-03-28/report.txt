@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  CSCO  ·  Cisco Systems, Inc.  ·  $22.33  ·  RETROSPECTIVE as of 2014-03-28
+  Signal: ◉ BUY   Ratio B: 0.32x   Adj gap: +0.71  [UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2014-03-28; latest print Q2 FY14 (Feb 12)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Americas                      $ 26.41  $26.41  $31.48    +0.00    +5.07
+    +8.1% revenue in FY13
+  EMEA                          $ 11.26  $11.26  $13.42    +0.00    +2.16
+    +1.1% revenue in FY13
+  APJC                          $  7.15  $ 7.15  $ 8.53    +0.00    +1.38
+    +3.6% revenue in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 44.82  $44.82  $53.43    +0.00    +8.61
+  FY2014E = FY13 $48.607B × (1 − 7.8%: the Q2 FY14 net sales growth (no Q3 FY14 guide), YoY, applied to the year (no FY14 revenue guide)); split pro rata to FY13 revenue by geography, the company's three segments (FY2013 10-K)
+  Q2 FY14 (Feb 12): revenue $11.155B -7.8% YoY (-7.7% QoQ); inventories -1.7%; R&D + SG&A -6.4%;
+  gross margin 53.35% (-734.8bp); operating margin 14.94% (-810.9bp); EPS $0.27 vs $0.59
+  Revenue: total revenue $11,155M vs $12,098M a year earlier, $12,085M the quarter before; inventories $1,548M (2014-01-25) vs $1,574M a year earlier (the year-ago quarter's release); GAAP diluted EPS $0.27 vs $0.59; diluted shares 5,327M; the charge stays in: 'GAAP net income for the second quarter of fiscal 2014 included a pre-tax charge of $655 million related to the expected cost of remediation of issues with memory components in certain products sold in prior fiscal years.' (no EPS excluding only it is published)
+  Q3 FY14: no revenue guide in numbers in any filing (the Q2 FY14 release leaves the outlook to the conference call, which is not filed); the 10-Q of 2014-02-21 speaks in words: 'we announced that we expected our revenue and earnings per share to decline on a year-over-year basis in the third quarter of fiscal 2014.' (display only: no figure); the latest quarter's net sales growth stands in (the UNP rule); no fiscal-year revenue, EPS or margin guide
+
+  FY2014E EPS check:  $44.820B × 23.1% pre-tax × (1−11.1%) ÷ 5.327B  =  $1.73  (FY2014E: no EPS guide in any filing, FY13's $1.86 stands)
+  FY2016E BEAR check: $44.820B × 23.1% ÷ 5.006B  =  $1.84  (scenario $1.19)
+  FY2016E BULL check: $53.430B × 23.5% ÷ 5.006B  =  $2.23  (scenario $2.31)
+  Every 1pp of pre-tax margin ≈ $0.075 EPS ≈ $1.36/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -48.0%   ≥-15.0%    ≥17.0%    ≥55.0%     -7.8%  ◦ BASE  ██░░
+  Gross margin change                 -2840.0bp  ≥-1470.0bp  ≥-100.0bp  ≥1380.0bp  -734.8bp  ◦ BASE  ██░░
+  Opex growth less revenue             +37.0pp   ≤19.0pp    ≤2.0pp   ≤-9.0pp    +1.4pp  ▲ BULL  ███░
+  Inventory growth less revenue        +69.0pp   ≤37.0pp    ≤5.0pp  ≤-33.0pp    +6.1pp  ◦ BASE  ██░░
+  Operating margin change             -5200.0bp  ≥-2610.0bp  ≥-10.0bp  ≥2440.0bp  -810.9bp  ◦ BASE  ██░░
+  Cloud: in scope, not acknowledged     +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   1.79 / 4.00  (back-solved from $22.33 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.50  →  Gap +0.71  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 net sales +5.5%, gross margin 60.6%; Q2 gross margin 53.35% (-735bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 12.0x FY14E vs a 18.2x 10-yr median (16th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q2 FY14 net sales growth (no Q3 FY14 guide) -7.8% vs a 10.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and investments $47.065B, debt $17.147B (Q2 FY14), FY13 free cash flow $11.734B (net cash provided by operating activities $12,894M less acquisition of property and equipment $1,160M), dividend $0.76 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -7.8%    -48.0%  -40.2%  Customers cut capital spending and de…
+  Gross margin change                 -734.8bp  -2840.0bp  -2105.2bp  Discounting, product mix and lower vo…
+  Opex growth less revenue              +1.4pp   +37.0pp  +35.6pp  R&D, sales and G&A do not come down w…
+  Inventory growth less revenue         +6.1pp   +69.0pp  +62.9pp  Inventory builds ahead of demand: wri…
+  Operating margin change             -810.9bp  -5200.0bp  -4389.1bp  Operating leverage works in reverse
+  Cloud: in scope, not acknowledged     +2.0/4    +1.0/4  -1.0/4  The 10-K names cloud as a substitute
+
+  Bear composite:  1.00  →  Bear scenario price: ~$19.82  (model)  /  $13.45 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: revenue went from +1.8% (Q1 FY14) to -7.8% YoY (Q2 FY14), -7.7% on the quarter before;
+  the bear case needs a downturn in gross margin (-734.8bp now)
+  and inventories (+6.1pp against revenue) giving way. A spending slowdown shows up in orders and net sales first; the bear
+  needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.86  (FY2014E: no EPS guide in any filing, FY13's $1.86 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2004 20.4x, 2005 19.0x, 2006 14.7x, 2007 20.6x, 2008 13.8x, 2009 13.0x, 2010 15.9x, 2011 9.2x, 2012 8.5x, 2013 10.9x, 2014 11.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $24.18/share
+  Current $22.33 vs Updated EPP $24.18:  -8%  ✓ BELOW panic floor — deep-value zone
+  Bear $13.45 vs Updated EPP $24.18:  -44%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -15.0       -7.2   BASE floor (vs -8 now)
+  Gross margin change                        -1470.0     -735.2   BASE floor (vs -735 now)
+  Opex growth less revenue                      19.0      +17.6   BASE floor (vs +1 now)
+  Inventory growth less revenue                 37.0      +30.9   BASE floor (vs +6 now)
+  Operating margin change                    -2610.0    -1799.1   BASE floor (vs -811 now)
+  Cloud: in scope, not acknowledged              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.86 × (1+0.0%)² = $1.86
+  At 18x P/E (conservative):  $33.48/share
+  + Cumul. dividends (2yr):  +$1.57/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $33.48  (▲11.15 from $22.33)
+  Conservative total return:  +57% over 2yr  = +28%/yr
+
+  At 12.0x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2016E EPS of $1.15,
+  i.e. -21.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $19.98  –  $26.49  (at 36th pct of range)
+  Annual dividend:      $0.76/share  (yield 3.4%)
+  Realized vol:         25% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.85
+  1-sigma range (1yr):  $16.77  –  $27.89  ($22.33 ± 25%)
+  2-sigma range (1yr):  $11.21  –  $33.45
+  ────────────────────────────────────────────────────────────
+  Bear $13.45 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  A networking maker whose sales follow customers' capital spending: the stock is +10% off its December
+  low (52 weeks) while revenue went from +1.8% (Q1 FY14) to -7.8% YoY (Q2 FY14), -7.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.19   11.3x  $  13.45    15.5%     30.1%   -14.6pp  EPS -19.8%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        1.69   18.2x  $  30.76    54.1%     52.1%    +2.0pp  EPS -4.7%/yr (Q2 net sales YoY + margin + buyback); P/E at its 10-yr median
+  BULL        2.31   21.6x  $  49.90    25.6%     14.9%   +10.6pp  EPS +11.5%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.96   23.4x  $  69.26     4.8%      2.8%    +2.0pp  EPS +26.1%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $34.83  /  Market EV: $29.50  /  Current: $22.33
+  Conservative EV (2yr, ④): $33.48 + $1.57 divs = $35.05 total value
+  Downside (→ Bear $13.45): 39.8%   Upside (→ Bull $49.90): 123.5%   Ratio B 0.32x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $22.33 the market needs $29.53 in two years —
+  at or below the BASE case. That is a market composite of 1.79 against a model
+  read of 2.50: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.32x      -8%    +0.71  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.20x      -8%    +0.96  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.49x      -8%    +0.27  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.29x      -8%    +0.76  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.36x      -8%    +0.65  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.32x      -8%    +1.01  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.32x     -25%    +0.71  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.32x      -8%    +0.85  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY14 print (May) — revenue against the Q2 FY14 net sales growth (no Q3 FY14 guide): -7.8% YoY
+  (2) Gross margin — -734.8bp in Q2 FY14: discounts, product mix and volume, what must hold if revenue does not
+  (3) A Q3 FY14 revenue guide — none in any filing; the 10-Q of 2014-02-21 says 'we announced that we expected our revenue and earnings per share to decline on a year-over-year basis in the third quarter of fiscal 2014.'
+  (4) Inventories — -1.7% against revenue -7.8% in Q2 FY14 (+6.1pp): write-downs follow if orders slow
+  (5) Capital structure at 12x — dividend $0.76 a year, $0.19 a quarter (Q2 FY14 release); 'Cisco repurchased approximately 185 million shares of common stock under the stock repurchase program at an average price of $21.73 per share for an aggregate purchase price of $4.0 billion during the second quarter of fiscal 2014.' (Q2 FY14 release)
+  ◉ BUY  |  EPP floor $24.18  |  ADD below ~$26.15  |  TRIM above $49.90
+════════════════════════════════════════════════════════════════════════
+

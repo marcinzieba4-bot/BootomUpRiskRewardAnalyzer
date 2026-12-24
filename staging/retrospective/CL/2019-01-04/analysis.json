@@ -1,0 +1,366 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CL",
+ "company": "Colgate-Palmolive Company",
+ "as_of": "2019-01-04",
+ "price_date": "2019-01-04",
+ "price": 59.52,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); consumer products signals with Colgate's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the FY2017 10-K: Colgate 'is a leading consumer products company whose products are marketed in over 200 countries and territories throughout the world'; 'The Company’s products are sold in a highly competitive global marketplace which has experienced increased trade concentration and the growing presence of e-commerce retailers, large-format retailers and discounters'; its risk factors: 'We face vigorous competition worldwide, including from strong local competitors and from other large, multinational companies, some of which may have greater resources than we do' and 'Raw and packaging material commodities such as resins, pulp, essential oils, tropical oils, tallow, poultry, corn and soybeans are subject to market price variations'; the 10-K does not contain the word cyclical; no disruption theme in the registry is live for a consumer products company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names one), so the watch list is empty; the FY2017 10-K does not contain the word cloud; ECOMMERCE: Colgate makes the goods and sells them through retailers, so online stores are a channel, not a substitute for its business; the FY2017 10-K's risk factor on sales channels: 'The emergence of new sales channels for our products may affect, and the growing presence of e-commerce retailers have affected and may continue to affect, consumer preferences and market dynamics and could also adversely impact our business, results of operations, cash flows and financial condition'; STREAMING: the FY2017 10-K has no word on streaming or television networks; ENERGY_TRANSITION: Colgate owns no oil, gas or coal reserves and refines nothing, and the FY2017 10-K names no effect of climate change on it",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "the FY2017 10-K: Colgate 'is a leading consumer products company whose products are marketed in over 200 countries and territories throughout the world'; 'The Company’s products are sold in a highly competitive global marketplace which has experienced increased trade concentration and the growing presence of e-commerce retailers, large-format retailers and discounters'; its risk factors: 'We face vigorous competition worldwide, including from strong local competitors and from other large, multinational companies, some of which may have greater resources than we do' and 'Raw and packaging material commodities such as resins, pulp, essential oils, tropical oils, tallow, poultry, corn and soybeans are subject to market price variations'; the 10-K does not contain the word cyclical; no disruption theme in the registry is live for a consumer products company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names one), so the watch list is empty; the FY2017 10-K does not contain the word cloud; ECOMMERCE: Colgate makes the goods and sells them through retailers, so online stores are a channel, not a substitute for its business; the FY2017 10-K's risk factor on sales channels: 'The emergence of new sales channels for our products may affect, and the growing presence of e-commerce retailers have affected and may continue to affect, consumer preferences and market dynamics and could also adversely impact our business, results of operations, cash flows and financial condition'; STREAMING: the FY2017 10-K has no word on streaming or television networks; ENERGY_TRANSITION: Colgate owns no oil, gas or coal reserves and refines nothing, and the FY2017 10-K names no effect of climate change on it. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.89x; +6% to EPP floor; model-vs-market gap -1.80; conservative 2yr +11%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.89,
+  "ratio_b_fmt": "0.89x",
+  "epp": 56.44,
+  "epp_gap_pct": 5.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.15,
+  "sca": 0.122,
+  "adj_composite": 1.272,
+  "market_composite": 3.07,
+  "adj_gap": -1.8,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 10.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.73,
+    "pe": 16.1,
+    "price": 44,
+    "desc": "EPS -4.1%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.07,
+    "pe": 21.3,
+    "price": 65,
+    "desc": "EPS +1.6%/yr (Q3 organic sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.24,
+    "pe": 23.7,
+    "price": 77,
+    "desc": "EPS +4.5%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.72,
+    "pe": 25.4,
+    "price": 94,
+    "desc": "EPS +11.8%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.89,
+   "epp_gap_pct": 5.5,
+   "adj_gap": -1.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.51,
+   "epp_gap_pct": 5.5,
+   "adj_gap": -1.31,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.85,
+   "epp_gap_pct": 5.5,
+   "adj_gap": -2.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 5.5,
+   "adj_gap": -1.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.07,
+   "epp_gap_pct": 5.5,
+   "adj_gap": -1.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.89,
+   "epp_gap_pct": 5.5,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.89,
+   "epp_gap_pct": -8.9,
+   "adj_gap": -1.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.89,
+   "epp_gap_pct": 5.5,
+   "adj_gap": -1.25,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "CL (retrospective, 2019-01-04) ◎ ACCUMULATE — Ratio B 0.89x (26.1% downside to Bear $44 / +29.4% upside to Bull $77) | Adj composite 1.27 vs market 3.07: gap -1.80 [OVERVALUED] | +5% above the EPP floor $56 (19x FY18E $2.97) | Conservative 2-yr case: +10.6% total (+5.3%/yr) | At 20.0x FY18E the 15% hurdle price $79 sits above the BULL case; organic sales -0.5% and EPS -1.4% (excluding restructuring and other items) in Q3 2018, forward revenues -0.5% (no FY18 sales guide in numbers, Q3 2018 organic sales); no theme in the registry is live for a consumer products company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "CL78",
+   "published": "2018-02-15",
+   "filed": "accepted 2018-02-15 14:33 ET, during the session",
+   "title": "Colgate-Palmolive Company FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166518000003/0000021665-18-000003.txt",
+   "supports": "history vintage FY2017 (2008-2017)"
+  },
+  {
+   "id": "CL22",
+   "published": "2009-01-29",
+   "filed": "accepted 2009-01-29 08:15 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2008 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752309000626/0001157523-09-000626.txt",
+   "supports": "the Q4 2008 print: the income statement as reported and excluding restructuring and other items, the components of the sales change, the outlook in words"
+  },
+  {
+   "id": "CL29",
+   "published": "2010-01-28",
+   "filed": "accepted 2010-01-28 09:18 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2009 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752310000417/0001157523-10-000417.txt",
+   "supports": "the Q4 2009 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL34",
+   "published": "2011-01-27",
+   "filed": "accepted 2011-01-27 08:08 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2010 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752311000402/0001157523-11-000402.txt",
+   "supports": "the Q4 2010 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL35",
+   "published": "2011-02-24",
+   "filed": "accepted 2011-02-24 15:10 ET, during the session",
+   "title": "Colgate-Palmolive Company FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000114036111011883/0001140361-11-011883.txt",
+   "supports": "history vintage FY2010 (2001-2010)"
+  },
+  {
+   "id": "CL41",
+   "published": "2012-01-26",
+   "filed": "accepted 2012-01-26 09:22 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2011 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752312000307/0001157523-12-000307.txt",
+   "supports": "the Q4 2011 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL42",
+   "published": "2012-02-23",
+   "filed": "accepted 2012-02-23 12:25 ET, during the session",
+   "title": "Colgate-Palmolive Company FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000144530512000409/0001445305-12-000409.txt",
+   "supports": "history vintage FY2011 (2002-2011)"
+  },
+  {
+   "id": "CL47",
+   "published": "2013-01-31",
+   "filed": "accepted 2013-01-31 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2012 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752313000392/0001157523-13-000392.txt",
+   "supports": "the Q4 2012 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL48",
+   "published": "2013-02-21",
+   "filed": "accepted 2013-02-21 15:51 ET, during the session",
+   "title": "Colgate-Palmolive Company FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000144530513000275/0001445305-13-000275.txt",
+   "supports": "history vintage FY2012 (2003-2012)"
+  },
+  {
+   "id": "CL53",
+   "published": "2014-01-30",
+   "filed": "accepted 2014-01-30 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2013 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752314000296/0001157523-14-000296.txt",
+   "supports": "the Q4 2013 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL54",
+   "published": "2014-02-21",
+   "filed": "accepted 2014-02-20 16:21 ET, after the close: counts from 2014-02-21",
+   "title": "Colgate-Palmolive Company FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000154554714000003/0001545547-14-000003.txt",
+   "supports": "history vintage FY2013 (2004-2013)"
+  },
+  {
+   "id": "CL59",
+   "published": "2015-01-29",
+   "filed": "accepted 2015-01-29 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2014 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752315000253/0001157523-15-000253.txt",
+   "supports": "the Q4 2014 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL60",
+   "published": "2015-02-19",
+   "filed": "accepted 2015-02-19 14:54 ET, during the session",
+   "title": "Colgate-Palmolive Company FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000162828015000846/0001628280-15-000846.txt",
+   "supports": "history vintage FY2014 (2005-2014)"
+  },
+  {
+   "id": "CL65",
+   "published": "2016-01-29",
+   "filed": "accepted 2016-01-29 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2015 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752316004358/0001157523-16-004358.txt",
+   "supports": "the Q4 2015 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL66",
+   "published": "2016-02-18",
+   "filed": "accepted 2016-02-18 09:07 ET, before the open",
+   "title": "Colgate-Palmolive Company FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000162828016011343/0001628280-16-011343.txt",
+   "supports": "history vintage FY2015 (2006-2015)"
+  },
+  {
+   "id": "CL71",
+   "published": "2017-01-27",
+   "filed": "accepted 2017-01-27 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2016 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752317000205/0001157523-17-000205.txt",
+   "supports": "the Q4 2016 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL72",
+   "published": "2017-02-24",
+   "filed": "accepted 2017-02-23 16:08 ET, after the close: counts from 2017-02-24",
+   "title": "Colgate-Palmolive Company FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166517000002/0000021665-17-000002.txt",
+   "supports": "history vintage FY2016 (2007-2016)"
+  },
+  {
+   "id": "CL77",
+   "published": "2018-01-26",
+   "filed": "accepted 2018-01-26 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2017 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752318000124/0001157523-18-000124.txt",
+   "supports": "the Q4 2017 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL79",
+   "published": "2018-04-27",
+   "filed": "accepted 2018-04-27 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q1 2018 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752318000849/0001157523-18-000849.txt",
+   "supports": "the Q1 2018 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL81",
+   "published": "2018-07-27",
+   "filed": "accepted 2018-07-27 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q2 2018 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752318001570/0001157523-18-001570.txt",
+   "supports": "the Q2 2018 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL82",
+   "published": "2018-10-26",
+   "filed": "accepted 2018-10-26 08:10 ET, before the open",
+   "title": "Colgate-Palmolive Q3 2018 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752318002167/0001157523-18-002167.txt",
+   "supports": "the Q3 2018 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL3",
+   "published": "2000-03-27",
+   "filed": "filed 2000-03-27 (EDGAR gives the filing date only; counted as before the open)",
+   "title": "Colgate-Palmolive Company FY1999 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000095013000001590/0000950130-00-001590.txt",
+   "supports": "rule T: 1998's margins, 1999's growth; 1997's diluted shares; the 1999 split"
+  },
+  {
+   "id": "CL49",
+   "published": "2013-03-07",
+   "filed": "accepted 2013-03-07 14:28 ET, during the session",
+   "title": "Colgate-Palmolive 8-K of 2013-03-07 (Item 8.01, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752313001289/0001157523-13-001289.txt",
+   "supports": "the two-for-one stock split and the quarterly dividend of $0.68 before it"
+  },
+  {
+   "id": "CL80",
+   "published": "2018-04-27",
+   "filed": "accepted 2018-04-27 09:03 ET, before the open",
+   "title": "Colgate-Palmolive Q1 2018 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166518000008/0000021665-18-000008.txt",
+   "supports": "the common stock dividend rate"
+  },
+  {
+   "id": "CL17",
+   "published": "2007-10-30",
+   "filed": "accepted 2007-10-30 07:17 ET, before the open",
+   "title": "Colgate-Palmolive Q3 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507228938/0001193125-07-228938.txt",
+   "supports": "the Q3 2007 print: the income statement as reported and excluding restructuring and other items, the components of the sales change, the outlook in words"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-01-04",
+   "title": "Yahoo Finance daily prices, Colgate-Palmolive Company common stock (NYSE: CL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CL/history",
+   "supports": "close $59.52 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2009-01-05"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

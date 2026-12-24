@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ISRG  ·  Intuitive Surgical, Inc.  ·  $93.68  ·  RETROSPECTIVE as of 2009-03-20
+  Signal: ◉ BUY   Ratio B: 0.05x   Adj gap: +0.65  [UNDERVALUED]
+  Point-in-time: 8 sources, latest published 2009-03-20; latest print Q4 2008 (2009-01-22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Instruments and accessor  $     0.3  $   0.3  $   0.8      +0.0      +0.5
+    +52.8% revenues in 2008
+  Systems                   $     0.5  $   0.5  $   1.3      +0.0      +0.8
+    +40.4% revenues in 2008
+  Services                  $     0.1  $   0.1  $   0.4      +0.0      +0.3
+    +49.5% revenues in 2008
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     0.9  $   0.9  $   2.5      +0.0      +1.6
+  FY2009E = FY08 $0.87B × (1 + 15.4%: FY09 revenue guide's stated growth, applied to FY08 revenue (no currency guide)); split pro rata to 2008 revenue by product line (USD millions, the MD&A table)
+  Q4 2008 (2009-01-22): revenue $0.23B +22.2%; instruments and accessories +45.4%, systems +4.7%;
+  gross margin 71.41% (+4.0bp), operating 35.73% (-301.0bp), pre-tax 38.12% (-507.0bp); EPS $1.27 vs $1.24 (+2.4%), GAAP diluted
+  Activity: Q4 2008 revenue +22.2%, instruments and accessories +45.4%, systems +4.7%; GAAP figures as the release reports them (it publishes no figure excluding a one-off), the year-ago quarter from its own column; instruments and accessories and systems from the statement of income's product lines (USD thousands)
+  FY09 guide (8-K of 2009-01-07): revenue +15% over 2008 revenue, as stated ('approximately 15%', a point) ('The Company expects revenue to increase approximately 15% in 2009 reflecting increased instrument, accessory and service revenue, while systems revenue is expected to remain relatively flat.'); no EPS or margin guide in any filing
+
+  FY2009E EPS check:  $0.9B × 38.3% pre-tax × (1−39.1%) ÷ 0.040B  =  $5.28  (FY2009E: no EPS guide in any filing (the outlook is given on the earnings call), so FY08's GAAP $5.12 stands (the rollover rule))
+  FY2011E BEAR check: $0.9B × 38.3% ÷ 0.042B  =  $4.95  (scenario $2.90)
+  FY2011E BULL check: $2.5B × 38.7% ÷ 0.042B  =  $13.90  (scenario $14.15)
+  Every 1pp of pre-tax margin ≈ $0.14 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Instruments & accessories growth   +43.0%   ≥65.0%   ≥86.0%  ≥102.0%    +45.4%  ⚠ BEAR  █░░░
+  Systems revenue growth              -8.0%   ≥10.0%   ≥28.0%   ≥65.0%     +4.7%  ⚠ BEAR  █░░░
+  Revenue growth                      -9.0%   ≥27.0%   ≥64.0%  ≥161.0%    +22.2%  ⚠ BEAR  █░░░
+  Op. margin chg (GAAP)             -1800.0bp  ≥-140.0bp  ≥1510.0bp  ≥10810.0bp  -301.0bp  ⚠ BEAR  █░░░
+  Gross margin change (GAAP)        -760.0bp  ≥-100.0bp  ≥550.0bp  ≥2260.0bp    +4.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.30 / 4.00
+  Market composite:   1.00 / 4.00  (back-solved from $94 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.65  →  Gap +0.65  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 revenue +45.6% as reported, instruments and accessories +52.8%, systems +40.4%; Q4 instruments and accessories +45.4%, operating margin 35.73% (-301bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 18.3x FY09E vs a 39.7x 5.2-yr median (5th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: FY09 revenue guide +15% vs a 62.5% 4-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY08 free cash flow $0.22B (operating cash flow $0.278B less property and equipment $0.062B), no dividend, the 8-K of 2009-03-06: 'today announced that its board of directors has authorized the repurchase of up to $300 million of the Company’s outstanding common stock.'  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Instruments & accessories growth    +45.4%    +43.0%   -2.4%  Procedure growth slows on the install…
+  Systems revenue growth               +4.7%     -8.0%  -12.7%  Hospitals defer capital purchases
+  Revenue growth                      +22.2%     -9.0%  -31.2%  Systems and recurring revenue slow to…
+  Op. margin chg (GAAP)             -301.0bp  -1800.0bp  -1499.0bp  Spending outgrows revenue
+  Gross margin change (GAAP)          +4.0bp  -760.0bp  -764.0bp  Price and mix squeeze the gross margin
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers surgi…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$151  (model)  /  $57 (defined)
+  Bear probability (proxy model):  68.8%
+
+  KEY TRIGGER: Instruments and accessories growth went from +53.5% (Q3 2008) to +45.4% (Q4 2008);
+  the bear case needs systems (+4.7% now) and revenue
+  (+22.2% now) to give way as well. Capital sales of systems beside recurring instruments, accessories
+  and service on the installed base; the bear needs procedures to slow as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.12  (FY2009E: no EPS guide in any filing (the outlook is given on the earnings call), so FY08's GAAP $5.12 stands (the rollover rule))
+  Min viable P/E at panic:          22x  [median of calendar-year P/E lows: 2004 22.6x, 2005 14.4x, 2006 46.6x, 2007 23.5x, 2008 21.8x, 2009 16.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $113/share
+  Current $94 vs Updated EPP $113:  -17%  ✓ BELOW panic floor — deep-value zone
+  Bear $57 vs Updated EPP $113:  -49%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Instruments & accessories growth            65.0      +19.6   BASE floor (vs +45 now)
+  Systems revenue growth                      10.0       +5.3   BASE floor (vs +5 now)
+  Revenue growth                              27.0       +4.8   BASE floor (vs +22 now)
+  Op. margin chg (GAAP)                     -140.0     +161.0   BASE floor (vs -301 now)
+  Gross margin change (GAAP)                -100.0     -104.0   BASE floor (vs +4 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.12 × (1+9.7%)² = $6.17
+  At 39x P/E (conservative):  $240/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $240  (▲147 from $94)
+  Conservative total return:  +157% over 2yr  = +78%/yr
+
+  At 18.3x the multiple is already near its 39x median, so the conservative
+  case is a growth question: breakeven at 39x needs FY2011E EPS of $2.40,
+  i.e. -31.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $84.86  –  $357.98  (at 3th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   72% annualized
+  Beta vs broad market: 1.10
+  1-sigma range (1yr):  $26  –  $161  ($94 ± 72%)
+  2-sigma range (1yr):  $-41  –  $229
+  ────────────────────────────────────────────────────────────
+  Bear $57 requires:  ~0.5σ price move  (within normal vol range)
+  A surgical robotics company with a 1.1 beta: the stock is +10% off its March
+  low while Instruments and accessories growth went from +53.5% (Q3 2008) to +45.4% (Q4 2008).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.90  19.6x  $     57    68.8%     72.2%    -3.5pp  EPS -24.7%/yr (worst year FY04-FY08, capped at 0%); P/E to its 10th pct
+  BASE        6.39  39.7x  $    254    23.3%     20.7%    +2.6pp  EPS +11.7%/yr (FY09 revenue guide + margin + buyback); P/E at its 5.2-yr median
+  BULL       14.15  56.1x  $    794     6.7%      5.9%    +0.7pp  EPS +66.3%/yr (FY04-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.44  62.4x  $    901     1.3%      1.1%    +0.1pp  EPS +68.0%/yr (best 2-yr run FY04-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $163  /  Market EV: $151  /  Current: $94
+  Conservative EV (2yr, ④): $240 + $0.00 divs = $240 total value
+  Downside (→ Bear $57): 39.2%   Upside (→ Bull $794): 747.6%   Ratio B 0.05x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $94 the market needs $124 in two years —
+  at or below the BASE case. That is a market composite of 1.00 against a model
+  read of 1.65: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.05x     -17%    +0.65  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.02x     -17%    +0.43  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.09x     -17%    +0.35  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.05x     -17%    +0.65  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.06x     -17%    +0.65  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.05x     -17%    +0.95  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.05x     -27%    +0.65  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.05x     -17%    +0.65  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2009 print — the next read on instruments and accessories (+45.4% now) and systems (+4.7% now)
+  (2) Margins — operating -301.0bp in Q4 2008 (GAAP): spending, stock-based compensation and mix
+  (3) The FY09 outlook — revenue +15% (8-K of 2009-01-07); no EPS or margin guide filed
+  (4) FY09 revenue growth +15% as stated (8-K of 2009-01-07, against 2008 revenue, as stated ('approximately 15%', a point))
+  (5) Capital return at 18x — the 8-K of 2009-03-06: 'today announced that its board of directors has authorized the repurchase of up to $300 million of the Company’s outstanding common stock.': management's own read of the multiple
+  ◉ BUY  |  EPP floor $113  |  ADD below ~$216  |  TRIM above $794
+════════════════════════════════════════════════════════════════════════
+

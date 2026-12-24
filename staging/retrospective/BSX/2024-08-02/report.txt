@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  BSX  ·  Boston Scientific Corporation  ·  $74.50  ·  RETROSPECTIVE as of 2024-08-02
+  Signal: ✕ AVOID   Ratio B: 1.80x   Adj gap: -0.42  [MODESTLY OVERVALUED]
+  Point-in-time: 14 sources, latest published 2024-08-02; latest print Q2 2024 (Jul 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Cardiology                $     7.6  $   7.6  $   8.8      +0.0      +1.2
+    +13.1% revenues in FY23
+  Endoscopy                 $     2.8  $   2.8  $   3.3      +0.0      +0.5
+    +11.8% revenues in FY23
+  Peripheral Interventions  $     2.4  $   2.4  $   2.8      +0.0      +0.4
+    +11.1% revenues in FY23
+  Urology                   $     2.2  $   2.2  $   2.6      +0.0      +0.4
+    +10.8% revenues in FY23
+  Neuromodulation           $     1.1  $   1.1  $   1.3      +0.0      +0.2
+    +6.4% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    16.1  $  16.1  $  18.8      +0.0      +2.7
+  FY2024E = FY23 $14.24B × (1 + 14.0%: FY24 net sales growth guide midpoint (Q2 2024 release) on FY23's net sales); split pro rata to FY23 net sales by business (FY2023 10-K, MD&A)
+  Q2 2024 (Jul 24): net sales $4.12B +14.5%; U.S. net sales +16.9%; international +11.1%; gross margin 69.17% (-142.8bp);
+  pre-tax margin 10.19% (-164.2bp); EPS $0.22 vs $0.18
+  U.S. and international net sales: U.S. $2,466M against $2,110M, international (EMEA, APAC and LACA) $1,654M against $1,489M, from the release's regional table in dollars ('U.S. | 2,466 | 2,110 | 16.9% | —% | 16.9%'); worldwide net sales +14.5% as reported, +16.1% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 4,120 | 3,599 | 14.5% | 1.6% | 16.1% | (1.4)% | 14.7%'); GAAP diluted EPS $0.22 against $0.18 (net income attributable to Boston Scientific common stockholders)
+  Guides (Q2 2024 release, Q4 2023 release, Q1 2024 release): Q3 2024 net sales +13-15% reported, GAAP EPS $0.36-0.38 (a quarter: no fiscal-year field); FY24 GAAP EPS $1.34-1.38; the company's adjusted EPS $2.38-2.42 (shown only: it also removes amortization expense, which recurs); FY24 net sales growth +13.5-14.5% reported (the segment bridge)
+
+  FY2024E EPS check:  $16.1B × 13.9% pre-tax × (1−19.8%) ÷ 1.484B  =  $1.21  (FY2024E GAAP EPS, guide midpoint)
+  FY2026E BEAR check: $16.1B × 13.9% ÷ 1.517B  =  $1.19  (scenario $1.36)
+  FY2026E BULL check: $18.8B × 14.3% ÷ 1.517B  =  $1.43  (scenario $1.73)
+  Every 1pp of pre-tax margin ≈ $0.09 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. net sales growth              -29.0%   ≥-9.0%   ≥10.0%   ≥82.0%    +16.9%  ▲ BULL  ███░
+  International net sales growth     -17.0%   ≥-1.0%   ≥15.0%   ≥37.0%    +11.1%  ◦ BASE  ██░░
+  Net sales growth                   -31.0%   ≥-6.0%   ≥19.0%   ≥62.0%    +14.5%  ◦ BASE  ██░░
+  Gross margin change               -1190.0bp  ≥-620.0bp  ≥-40.0bp  ≥470.0bp  -142.8bp  ◦ BASE  ██░░
+  Pre-tax margin change             -11470.0bp  ≥-5940.0bp  ≥-410.0bp  ≥3210.0bp  -164.2bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   2.91 / 4.00  (back-solved from $74 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.50  →  Gap -0.42  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 net sales +12.3% (U.S. net sales +10.4%, international +13.8%), Cardiology 47% of net sales; Q2 gross margin 69.17% (-142.8bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 54.8x FY24E vs a 49.3x 6.6-yr ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY19 ex-FY20 ex-FY22 median (69th percentile of its own range)  (-0.32 × 25%  =  -0.080)
+    +  Growth vs own history: Q3 2024 net sales guide +13-15% vs a 8.6% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY23 year-end cash and cash equivalents $0.86B, FY23 free cash flow $1.79B, dividend $0.00 a year, no dividend; 'We made no share repurchases in 2023 or 2022 and, as of December 31, 2023, had the full $1.000 billion remaining available under the 2020 Share Repurchase Program.' (FY2023 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. net sales growth               +16.9%    -29.0%  -45.9%  Stent and defibrillator markets shrin…
+  International net sales growth      +11.1%    -17.0%  -28.1%  Price cuts, competition and currency …
+  Net sales growth                    +14.5%    -31.0%  -45.5%  Franchise declines outrun new products
+  Gross margin change               -142.8bp  -1190.0bp  -1047.2bp  Price and mix pressure raise cost of …
+  Pre-tax margin change             -164.2bp  -11470.0bp  -11305.8bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$49  (model)  /  $34 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: U.S. net sales growth went from +12.7% (Q1 2024) to +16.9% (Q2 2024);
+  the bear case needs U.S. demand losses that international growth (+11.1% now)
+  and the cost base no longer absorb. Stent and defibrillator market swings drive the decline, by the company's own account
+  (the Q4 2006 release); the bear needs net sales to keep falling while charges continue.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.36  (FY2024E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          42x  [median of calendar-year P/E lows: 2018 21.2x, 2021 51.1x, 2023 42.1x, 2024 42.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $57/share
+  Current $74 vs Updated EPP $57:  +30%  moderate distance to floor
+  Bear $34 vs Updated EPP $57:  -40%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. net sales growth                       -9.0      -25.9   BASE floor (vs +17 now)
+  International net sales growth              -1.0      -12.1   BASE floor (vs +11 now)
+  Net sales growth                            -6.0      -20.5   BASE floor (vs +14 now)
+  Gross margin change                       -620.0     -477.2   BASE floor (vs -143 now)
+  Pre-tax margin change                    -5940.0    -5775.8   BASE floor (vs -164 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.36 × (1+10.9%)² = $1.67
+  At 49x P/E (conservative):  $82/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $82  (▲7 from $74)
+  Conservative total return:  +10% over 2yr  = +5%/yr
+
+  10.9% EPS growth is what is left once the premium multiple (54.8x)
+  mean-reverts to 49x. Breakeven at 49x needs FY2026E EPS of $1.52,
+  i.e. 5.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $48.35  –  $79.43  (at 84th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.52
+  1-sigma range (1yr):  $60  –  $89  ($74 ± 20%)
+  2-sigma range (1yr):  $45  –  $104
+  ────────────────────────────────────────────────────────────
+  Bear $34 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  A medical device company with a 0.5 beta: the stock is +53% off its October
+  low while U.S. net sales growth went from +12.7% (Q1 2024) to +16.9% (Q2 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.36  25.2x  $     34    12.0%      4.9%    +7.2pp  Flat EPS (no EPS change in FY18-FY23 ex-FY19 ex-FY20 ex-FY22 to measure: the 0% cap); P/E to its 10th pct
+  BASE        1.73  49.3x  $     85    42.0%     16.9%   +25.1pp  EPS +12.9%/yr (Q3 2024 guide + margin + buyback); P/E at its 6.6-yr ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY19 ex-FY20 ex-FY22 median
+  BULL        1.73  56.3x  $     97    38.7%     59.2%   -20.5pp  EPS +12.9%/yr (FY18-FY23 ex-FY19 ex-FY20 ex-FY22 CAGR); P/E holds its 75th pct
+  XBULL       2.11  62.5x  $    132     7.3%     19.0%   -11.7pp  EPS +24.5%/yr (best 2-yr run FY18-FY23 ex-FY19 ex-FY20 ex-FY22); P/E at its 90th pct
+
+  Proxy EV (2yr): $87  /  Market EV: $99  /  Current: $74
+  Conservative EV (2yr, ④): $82 + $0.00 divs = $82 total value
+  Downside (→ Bear $34): 54.4%   Upside (→ Bull $97): 30.2%   Ratio B 1.80x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $74 the market needs $99 in two years —
+  above the BULL case. That is a market composite of 2.91 against a model
+  read of 2.50: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.80x     +30%    -0.42  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.94x     +30%    +0.12  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     4.05x     +30%    -0.88  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.55x     +30%    -0.25  MODESTLY OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.13x     +30%    -0.53  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.80x     +30%    -0.12  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.80x     +22%    -0.42  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.80x     +30%    +0.02  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2024 print — the next read on U.S. net sales (+16.9% now) and the guide
+  (2) Gross margin — -142.8bp in Q2 2024: cost of products sold against price and mix, what must hold if U.S. net sales do not
+  (3) FY24 GAAP EPS guide $1.34-1.38 (Q2 2024 release)
+  (4) Pre-tax margin — 10.19% in Q2 2024 (-164.2bp): where litigation, purchased R&D, restructuring and impairment charges land
+  (5) Capital return at 55x — no dividend; 'We made no share repurchases in 2023 or 2022 and, as of December 31, 2023, had the full $1.000 billion remaining available under the 2020 Share Repurchase Program.' (FY2023 10-K): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $57  |  ADD below ~$72  |  TRIM above $97
+════════════════════════════════════════════════════════════════════════
+

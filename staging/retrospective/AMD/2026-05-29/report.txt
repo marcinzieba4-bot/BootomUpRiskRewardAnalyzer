@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMD  ·  Advanced Micro Devices, Inc.  ·  $516.10  ·  RETROSPECTIVE as of 2026-05-29
+  Signal: ✕ AVOID   Ratio B: 2.96x   Adj gap: +0.16  [FAIRLY VALUED]
+  Point-in-time: 7 sources, latest published 2026-05-29; latest print Q1 2026 (May 5)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Data Center                   $ 24.24  $24.24  $38.50    +0.00   +14.26
+    +32.2% revenue in FY25
+  Client and Gaming             $ 21.20  $21.20  $33.67    +0.00   +12.47
+    +50.8% revenue in FY25
+  Embedded                      $  5.03  $ 5.03  $ 7.99    +0.00    +2.96
+    -2.9% revenue in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 50.47  $50.47  $80.16    +0.00   +29.69
+  FY2026E = FY25 $34.639B × (1 + 45.7%: the Q2 2026 revenue guide (Q1 2026 release), YoY, applied to the year (no FY26 revenue guide)); split pro rata to FY25 segment net revenue (FY2025 10-K)
+  Q1 2026 (May 5): revenue $10.253B +37.8% YoY (-0.2% QoQ); inventories +25.4%; R&D + MG&A +39.6%;
+  gross margin 52.82% (+259.5bp); operating margin 14.40% (+356.0bp); EPS $0.83 vs $0.44
+  Revenue: net revenue $10,253M vs $7,438M a year earlier, $10,270M the quarter before; inventories $8,045M (2026-03-28) vs $6,416M a year earlier (the Q1 2025 10-Q); GAAP diluted EPS from continuing operations $0.83 vs $0.44; shares used in the per-share calculation 1,650M; ZT Systems' manufacturing business in discontinued operations (sold 2025-10-27): EPS from continuing operations, as published
+  Q2 2026 outlook (Q1 2026 release): revenue $10,900.00M-$11,500.00M ('For the second quarter of 2026, AMD expects revenue to be approximately $11.2 billion, plus or minus $300 million.') against Q2 2025's $7,685.0M: +41.8% to +49.6% YoY; display only: a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide); no fiscal-year revenue, EPS or margin guide
+
+  FY2026E EPS check:  $50.470B × 12.0% pre-tax × (1−-2.5%) ÷ 1.650B  =  $3.77  (FY2026E: no EPS guide in numbers, FY25's $2.61 stands)
+  FY2028E BEAR check: $50.470B × 12.0% ÷ 1.896B  =  $3.28  (scenario $0.28)
+  FY2028E BULL check: $80.160B × 12.4% ÷ 1.896B  =  $5.38  (scenario $5.01)
+  Every 1pp of pre-tax margin ≈ $0.313 EPS ≈ $25.51/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -76.0%   ≥-31.0%    ≥15.0%    ≥63.0%    +37.8%  ▲ BULL  ███░
+  Gross margin change                 -2830.0bp  ≥-1240.0bp  ≥350.0bp  ≥1460.0bp  +259.5bp  ◦ BASE  ██░░
+  Opex growth less revenue             +89.0pp   ≤48.0pp    ≤6.0pp  ≤-57.0pp    +1.8pp  ▲ BULL  ███░
+  Inventory growth less revenue       +220.0pp  ≤113.0pp    ≤6.0pp  ≤-72.0pp   -12.5pp  ▲ BULL  ███░
+  Operating margin change             -8630.0bp  ≥-4390.0bp  ≥-150.0bp  ≥3880.0bp  +356.0bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   2.29 / 4.00  (back-solved from $516.10 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.45  →  Gap +0.16  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY25 net revenue +34.3%, gross margin 49.5%; Q1 gross margin 52.82% (+260bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 197.7x FY26E vs a 81.4x 8.4-yr ex-FY16 ex-FY17 median (94th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q2 2026 revenue guide (Q1 2026 release) +41.8-49.6% vs a 23.3% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and marketable securities $12.347B, long-term debt $2,350M and short-term debt or the current portion $874M (Long-term debt; Current portion of long-term debt, net) (Q1 2026), FY25 free cash flow $5.519B (net cash provided by operating activities of continuing operations $6,493M less purchases of property and equipment $974M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +37.8%    -76.0%  -113.8%  Price competition and a weak PC marke…
+  Gross margin change                 +259.5bp  -2830.0bp  -3089.5bp  Average selling prices fall faster th…
+  Opex growth less revenue              +1.8pp   +89.0pp  +87.2pp  R&D and MG&A do not come down with re…
+  Inventory growth less revenue        -12.5pp  +220.0pp  +232.5pp  Inventory builds ahead of demand: wri…
+  Operating margin change             +356.0bp  -8630.0bp  -8986.0bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$176.33  (model)  /  $8.85 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: revenue went from +34.1% (Q4 2025) to +37.8% YoY (Q1 2026), -0.2% on the quarter before;
+  the bear case needs a downturn in gross margin (+259.5bp now)
+  and inventories (-12.5pp against revenue) giving way. A microprocessor price war shows up in average selling prices and
+  gross margin first; the bear needs it in inventories as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.61  (FY2026E: no EPS guide in numbers, FY25's $2.61 stands)
+  Min viable P/E at panic:          30x  [median of calendar-year P/E lows: 2018 29.8x, 2019 22.1x, 2020 18.8x, 2021 28.4x, 2022 66.6x, 2023 117.6x, 2024 46.3x, 2025 30.0x, 2026 73.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $78.30/share
+  Current $516.10 vs Updated EPP $78.30:  +559%  ⚠ far above floor — large drawdown room
+  Bear $8.85 vs Updated EPP $78.30:  -89%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -31.0      -68.8   BASE floor (vs +38 now)
+  Gross margin change                        -1240.0    -1499.5   BASE floor (vs +260 now)
+  Opex growth less revenue                      48.0      +46.2   BASE floor (vs +2 now)
+  Inventory growth less revenue                113.0     +125.5   BASE floor (vs -12 now)
+  Operating margin change                    -4390.0    -4746.0   BASE floor (vs +356 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.61 × (1+36.5%)² = $4.86
+  At 81x P/E (conservative):  $393.90/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $393.90  (▼122.20 from $516.10)
+  Conservative total return:  -24% over 2yr  = -12%/yr
+
+  36.5% EPS growth is what is left once the premium multiple (197.7x)
+  mean-reverts to 81x. Breakeven at 81x needs FY2028E EPS of $6.37,
+  i.e. 56.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $108.62  –  $527.20  (at 97th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         64% annualized (1-yr daily log returns)
+  Beta vs broad market: 2.77
+  1-sigma range (1yr):  $188.38  –  $843.82  ($516.10 ± 64%)
+  2-sigma range (1yr):  $-139.35  –  $1,171.55
+  ────────────────────────────────────────────────────────────
+  Bear $8.85 requires:  ~1.5σ price move  (unusual — requires fundamental break)
+  A microprocessor and graphics maker priced against one dominant rival: the stock is +366% off its May
+  low (52 weeks) while revenue went from +34.1% (Q4 2025) to +37.8% YoY (Q1 2026), -0.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.28   31.6x  $   8.85     6.7%     13.1%    -6.4pp  EPS -67.3%/yr (worst year FY18-FY25, capped at 0%); P/E to its 10th pct
+  BASE        5.01   81.4x  $ 407.81    23.5%     45.8%   -22.4pp  EPS +38.5%/yr (Q2 2026 guide YoY + margin + buyback); P/E at its 8.4-yr ex-FY16 ex-FY17 median
+  BULL        5.01  137.2x  $ 687.37    58.7%     34.5%   +24.2pp  EPS +38.5%/yr (FY18-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      22.36  178.7x  $3,995.73    11.1%      6.5%    +4.6pp  EPS +192.7%/yr (best 2-yr run FY18-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $942.97  /  Market EV: $685.87  /  Current: $516.10
+  Conservative EV (2yr, ④): $393.90 + $0.00 divs = $393.90 total value
+  Downside (→ Bear $8.85): 98.3%   Upside (→ Bull $687.37): 33.2%   Ratio B 2.96x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $516.10 the market needs $682.54 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.29 against a model
+  read of 2.45: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.96x    +559%    +0.16  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.33x    +559%    +0.65  UNDERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +559%    -0.31  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.64x    +559%    +0.19  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.37x    +559%    +0.14  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.96x    +559%    +0.46  MODESTLY UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.96x    +499%    +0.16  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.96x    +559%    +0.25  MODESTLY UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2026 print (early August) — revenue against the Q2 2026 revenue guide (Q1 2026 release): +41.8-49.6% YoY
+  (2) Gross margin — +259.5bp in Q1 2026: selling prices against unit cost, what must hold if revenue does not
+  (3) The Q2 2026 guide — revenue $10,900.00M-$11,500.00M (+41.8% to +49.6% YoY): AMD guides one quarter at a time, mostly in words
+  (4) Inventories — +25.4% against revenue +37.8% in Q1 2026 (-12.5pp): write-downs follow if selling prices fall below cost
+  (5) Capital structure at 198x — no dividend ('The expected dividend yield is zero as the Company does not expect to pay dividends in the near future.', FY2025 10-K); share repurchases, where made, reach the share counts
+  ✕ AVOID  |  EPP floor $78.30  |  ADD below ~$346.64  |  TRIM above $687.37
+════════════════════════════════════════════════════════════════════════
+

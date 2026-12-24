@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  AXP  ·  American Express Company  ·  $302.47  ·  RETROSPECTIVE as of 2025-06-06
+  Signal: ✕ AVOID   Ratio B: 8.30x   Adj gap: -0.80  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2025-06-06; latest print Q1 2025 (Apr 17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenue, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2025E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Discount revenue              $ 38.36  $38.36  $44.79    +0.00    +6.43
+    +5.3% revenue in FY24
+  Net card fees                 $  9.21  $ 9.21  $10.75    +0.00    +1.54
+    +16.5% revenue in FY24
+  Other revenues net of intere  $ 24.32  $24.32  $28.39    +0.00    +4.07
+    +12.4% revenue in FY24
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 71.89  $71.89  $83.93    +0.00   +12.04
+  FY2025E = FY24 $65.949B × (1 + 9.0%: the FY2025E revenue growth guide, as reported (AXP114), YoY, applied to the year); split pro rata to FY24 revenues by component (discount revenue, net card fees, the rest of total revenues net of interest expense; FY24 growth)
+  Q1 2025 (Apr 17): revenues net of interest expense $16.967B +7.4% YoY (-1.2% QoQ); card billed business $387.4B +5.6%;
+  provisions 6.78% of revenues (-125.3bp); expenses +9.7%; pre-tax margin 19.63% (-27.7bp); EPS $3.64 vs $3.33
+  Revenue: revenues net of interest expense $16,967M vs $15,801M a year earlier, $17,179M the quarter before (the release's five-quarter statement of income); billed business $387.4B vs $367.0B; provisions for credit losses $1,150M vs $1,269M (6.78% of revenues); diluted EPS (no discontinued operations) $3.64 vs $3.33, GAAP; diluted shares 702M; expenses $12,487M vs $11,387M
+  Q2 2025: FY2025 revenue growth 8-10% (as stated: no basis named, read as reported): 'we are maintaining our full-year guidance for revenue growth of 8 to 10 percent' (AXP114), method r2's fiscal-year revenue input; no margin guide in numbers (billed business growth and write-off rates are components); FY2025E $15.00-15.50 EPS range midpoint (AXP114)
+
+  FY2025E EPS check:  $71.890B × 19.6% pre-tax × (1−21.4%) ÷ 0.702B  =  $15.73  (FY2025E $15.00-15.50 EPS range midpoint (AXP114))
+  FY2027E BEAR check: $71.890B × 19.6% ÷ 0.649B  =  $17.02  (scenario $3.22)
+  FY2027E BULL check: $83.930B × 20.0% ÷ 0.649B  =  $20.27  (scenario $19.43)
+  Every 1pp of pre-tax margin ≈ $0.804 EPS ≈ $11.91/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth (net of interest)      -18.0%    ≥-5.0%     ≥9.0%    ≥13.0%     +7.4%  ◦ BASE  ██░░
+  Card billed business growth           -12.0%     ≥0.0%    ≥13.0%    ≥18.0%     +5.6%  ◦ BASE  ██░░
+  Provisions / revenue change         +910.0bp  ≤430.0bp  ≤-50.0bp  ≤-290.0bp  -125.3bp  ▲ BULL  ███░
+  Expense growth less revenue          +14.0pp    ≤7.0pp    ≤1.0pp  ≤-10.0pp    +2.3pp  ◦ BASE  ██░░
+  Pre-tax margin change               -1910.0bp  ≥-940.0bp   ≥30.0bp  ≥860.0bp   -27.7bp  ◦ BASE  ██░░
+  Crypto: disintermediation of card payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   2.85 / 4.00  (back-solved from $302.47 + 15% hurdle)
+  SCA adjustment:    +0.00  ·  EPP-distance adj -0.10  →  Adj composite 2.05  →  Gap -0.80  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 revenues +9.0%, card billed business $1,550.9B (+6.3%); Q1 billed business +5.6%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 19.8x FY25E vs a 14.8x 10-yr median (86th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    ·  Growth vs own history: FY2025E revenue growth guide, as reported (AXP114) +8-10% vs a 9.0% 9-yr median  (+0.00 × 20%  =  +0.000)
+    +  Provisions for losses 6.8% of revenues in Q1 2025 (-125bp YoY), pre-tax margin 19.6%, dividend $3.28 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth (net of interest)       +7.4%    -18.0%  -25.4%  Discount revenue and lending income f…
+  Card billed business growth            +5.6%    -12.0%  -17.6%  Cardmembers spend less
+  Provisions / revenue change         -125.3bp  +910.0bp  +1035.3bp  Write-offs and reserves rise
+  Expense growth less revenue           +2.3pp   +14.0pp  +11.7pp  Expenses do not fall with revenue
+  Pre-tax margin change                -27.7bp  -1910.0bp  -1882.3bp  Expenses outrun revenue
+  Crypto: disintermediation of card payments    +2.0/4    +1.0/4  -1.0/4  Payments move to crypto rails that by…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$117.44  (model)  /  $38.96 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: revenue went from +8.7% (Q4 2024) to +7.4% YoY (Q1 2025), -1.2% on the quarter before;
+  the bear case needs card billed business (+5.6% YoY now) shrinking
+  and provisions (-125bp of revenue YoY) rising with it. Slower card spending shows up in billed business and discount revenue first;
+  the bear needs credit losses in the provisions as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $15.25  (FY2025E $15.00-15.50 EPS range midpoint (AXP114))
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2015 12.6x, 2016 8.6x, 2017 12.8x, 2018 12.1x, 2019 11.4x, 2020 18.3x, 2021 11.4x, 2022 13.7x, 2023 12.6x, 2024 13.5x, 2025 15.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $183.00/share
+  Current $302.47 vs Updated EPP $183.00:  +65%  ⚠ far above floor — large drawdown room
+  Bear $38.96 vs Updated EPP $183.00:  -79%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth (net of interest)              -5.0      -12.4   BASE floor (vs +7 now)
+  Card billed business growth                    0.0       -5.6   BASE floor (vs +6 now)
+  Provisions / revenue change                  430.0     +555.3   BASE floor (vs -125 now)
+  Expense growth less revenue                    7.0       +4.7   BASE floor (vs +2 now)
+  Pre-tax margin change                       -940.0     -912.3   BASE floor (vs -28 now)
+  Crypto: disintermediation of card payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $15.25 × (1+10.9%)² = $18.74
+  At 14x P/E (conservative):  $262.41/share
+  + Cumul. dividends (2yr):  +$6.76/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $262.41  (▼40.06 from $302.47)
+  Conservative total return:  -11% over 2yr  = -6%/yr
+
+  10.9% EPS growth is what is left once the premium multiple (19.8x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2027E EPS of $21.12,
+  i.e. 17.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $220.43  –  $326.27  (at 78th pct of range)
+  Annual dividend:      $3.28/share  (yield 1.1%)
+  Realized vol:         32% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.33
+  1-sigma range (1yr):  $204.77  –  $400.17  ($302.47 ± 32%)
+  2-sigma range (1yr):  $107.07  –  $497.87
+  ────────────────────────────────────────────────────────────
+  Bear $38.96 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A card issuer whose earnings follow spending and credit: the stock is +36% off its June
+  low (52 weeks) while revenue went from +8.7% (Q4 2024) to +7.4% YoY (Q1 2025), -1.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        3.22   12.1x  $  38.96    15.5%      5.0%   +10.5pp  EPS -54.0%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct
+  BASE       19.43   14.8x  $ 287.56    54.1%     17.6%   +36.6pp  EPS +12.9%/yr (FY2025E revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL       19.43   17.2x  $ 334.20    25.6%     61.3%   -35.7pp  EPS +12.9%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      39.84   22.3x  $ 888.43     4.8%     16.1%   -11.3pp  EPS +61.6%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $289.95  /  Market EV: $400.67  /  Current: $302.47
+  Conservative EV (2yr, ④): $262.41 + $6.76 divs = $269.17 total value
+  Downside (→ Bear $38.96): 87.1%   Upside (→ Bull $334.20): 10.5%   Ratio B 8.30x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $302.47 the market needs $400.02 in two years —
+  above the BULL case. That is a market composite of 2.85 against a model
+  read of 2.05: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       8.30x     +65%    -0.80  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.98x     +65%    -0.23  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +65%    -1.06  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          6.27x     +65%    -0.75  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         12.15x     +65%    -0.84  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             8.30x     +65%    -0.50  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 8.30x     +32%    -0.70  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    8.30x     +65%    -0.61  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2025 print (the quarter ends in June) — revenue against the FY2025E revenue growth guide, as reported (AXP114): +8-10% YoY
+  (2) Card billed business — $387.4B in Q1 2025 (+5.6% YoY): discount revenue follows it
+  (3) The FY2025E revenue growth guide of 8-10% (AXP114): the spending and lending volumes in each release show whether it holds
+  (4) Credit — provisions for losses 6.8% of revenues in Q1 2025 (-125bp YoY): the cost of the lending book
+  (5) Capital at 20x — dividend $0.82 a quarter: 'The dividend was raised to $0.82 per common share, from $0.70, payable on May 9, 2025, to shareholders of record on April 4, 2025.' (8-K of 2025-03-03, the first filing that states it as declared)
+  ✕ AVOID  |  EPP floor $183.00  |  ADD below ~$244.43  |  TRIM above $334.20
+════════════════════════════════════════════════════════════════════════
+

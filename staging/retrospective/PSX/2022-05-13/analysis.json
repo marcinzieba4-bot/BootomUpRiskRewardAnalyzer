@@ -1,0 +1,256 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PSX",
+ "company": "Phillips 66",
+ "as_of": "2022-05-13",
+ "price_date": "2022-05-13",
+ "price": 94.6,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); refining and chemicals signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "FY2021 10-K (PSX68): 'Our financial results are affected by changing commodity prices and margins for refined petroleum, petrochemical and plastics products.' 'The refining and marketing industry is highly competitive with respect to both feedstock supply and refined petroleum product markets.' 'The chemicals and plastics industry is mainly a commodity-based industry where the margins for key products are based on supply and demand, as well as cost factors.' 'Historically, margins have been volatile, and we expect they will continue to be volatile in the future.' The kind is CYCLICAL: earnings follow commodity prices and refining and petrochemical margins. Risk factors also say: 'Additionally, renewable fuels, alternative energy mandates and energy conservation efforts could reduce demand for refined petroleum products.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a refining, midstream or chemicals business; CLOUD read on the filings (PSX68, 2022-02-22): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing, and the FY2021 10-K names the cloud only among its information systems' service providers; CRYPTO read on the filings (PSX68, 2022-02-22): out of scope: its scope names payments networks, banks, exchanges and remittance, and the FY2021 10-K contains no word 'cryptocurrency' or 'blockchain'; ECOMMERCE read on the filings (PSX68, 2022-02-22): out of scope: its scope names physical retail, malls, grocery and distribution, and the FY2021 10-K names no e-commerce or online retailing among the competitors of its fuel marketing; EV read on the filings (PSX68, 2022-02-22): in scope, on the watch list: its scope names fuel retail ('At December 31, 2021, we had approximately 7,110 branded outlets in 48 states and Puerto Rico.'), and the FY2021 10-K's own words tie vehicles that use no petroleum-based fuel to demand; STREAMING read on the filings (PSX68, 2022-02-22): out of scope: its scope names television networks and pay-TV, and the FY2021 10-K contains no word 'streaming'; ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): 'Our Refining segment refines crude oil and other feedstocks into petroleum products, such as gasoline, distillates and aviation fuels, as well as renewable fuels, at 12 refineries in the United States and Europe.' (FY2021 10-K, PSX68, 2022-02-22), and its climate-rule words, 'The adoption of climate change legislation or regulation could result in increased operating costs and reduced demand for the refined petroleum products we produce.', put the theme on the watch list, company-acknowledged, with no dated evidence that the market prices it for Phillips 66",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the FY2021 10-K says 'The adoption of climate change legislation or regulation could result in increased operating costs and reduced demand for the refined petroleum products we produce.' The stock trades at 16.6x FY22E — a premium. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Phillips 66's refining specifically."
+   },
+   {
+    "theme": "EV",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the FY2021 10-K says 'Advanced technology and increased use of vehicles that do not use petroleum-based transportation fuels or that are powered by hybrid engines would reduce demand for motor fuel.' Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric vehicles into Phillips 66's fuel marketing specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY2021 10-K (PSX68): 'Our financial results are affected by changing commodity prices and margins for refined petroleum, petrochemical and plastics products.' 'The refining and marketing industry is highly competitive with respect to both feedstock supply and refined petroleum product markets.' 'The chemicals and plastics industry is mainly a commodity-based industry where the margins for key products are based on supply and demand, as well as cost factors.' 'Historically, margins have been volatile, and we expect they will continue to be volatile in the future.' The kind is CYCLICAL: earnings follow commodity prices and refining and petrochemical margins. Risk factors also say: 'Additionally, renewable fuels, alternative energy mandates and energy conservation efforts could reduce demand for refined petroleum products.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a refining, midstream or chemicals business; CLOUD read on the filings (PSX68, 2022-02-22): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing, and the FY2021 10-K names the cloud only among its information systems' service providers; CRYPTO read on the filings (PSX68, 2022-02-22): out of scope: its scope names payments networks, banks, exchanges and remittance, and the FY2021 10-K contains no word 'cryptocurrency' or 'blockchain'; ECOMMERCE read on the filings (PSX68, 2022-02-22): out of scope: its scope names physical retail, malls, grocery and distribution, and the FY2021 10-K names no e-commerce or online retailing among the competitors of its fuel marketing; EV read on the filings (PSX68, 2022-02-22): in scope, on the watch list: its scope names fuel retail ('At December 31, 2021, we had approximately 7,110 branded outlets in 48 states and Puerto Rico.'), and the FY2021 10-K's own words tie vehicles that use no petroleum-based fuel to demand; STREAMING read on the filings (PSX68, 2022-02-22): out of scope: its scope names television networks and pay-TV, and the FY2021 10-K contains no word 'streaming'; ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): 'Our Refining segment refines crude oil and other feedstocks into petroleum products, such as gasoline, distillates and aviation fuels, as well as renewable fuels, at 12 refineries in the United States and Europe.' (FY2021 10-K, PSX68, 2022-02-22), and its climate-rule words, 'The adoption of climate change legislation or regulation could result in increased operating costs and reduced demand for the refined petroleum products we produce.', put the theme on the watch list, company-acknowledged, with no dated evidence that the market prices it for Phillips 66. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.55x; +84% to EPP floor; model-vs-market gap +2.14; conservative 2yr +116%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.55,
+  "ratio_b_fmt": "0.55x",
+  "epp": 51.3,
+  "epp_gap_pct": 84.4,
+  "epp_adj": -0.1,
+  "proxy_composite": 3.7,
+  "sca": 0.108,
+  "adj_composite": 3.708,
+  "market_composite": 1.57,
+  "adj_gap": 2.14,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 115.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.77,
+    "pe": 8.2,
+    "price": 6,
+    "desc": "EPS -63.2%/yr (worst year FY12-FY21 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 16.76,
+    "pe": 12.0,
+    "price": 201,
+    "desc": "EPS +71.5%/yr (Q1 sales growth + margin + buyback); P/E at its 10-yr ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 16.76,
+    "pe": 15.2,
+    "price": 255,
+    "desc": "EPS +71.5%/yr (FY12-FY21 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 23.67,
+    "pe": 27.0,
+    "price": 639,
+    "desc": "EPS +103.8%/yr (best 2-yr run FY12-FY21 ex-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 84.4,
+   "adj_gap": 2.14,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 84.4,
+   "adj_gap": 2.32,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.85,
+   "epp_gap_pct": 84.4,
+   "adj_gap": 1.96,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.52,
+   "epp_gap_pct": 84.4,
+   "adj_gap": 2.16,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.58,
+   "epp_gap_pct": 84.4,
+   "adj_gap": 2.11,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 84.4,
+   "adj_gap": 2.44,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 38.3,
+   "adj_gap": 2.24,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 84.4,
+   "adj_gap": 2.19,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "PSX (retrospective, 2022-05-13) ◉ BUY — Ratio B 0.55x (93.7% downside to Bear $6 / +169.6% upside to Bull $255) | Adj composite 3.71 vs market 1.57: gap +2.14 [UNDERVALUED] | +84% above the EPP floor $51 (9x FY22E $5.70) | Conservative 2-yr case: +115.7% total (+57.9%/yr) | At 16.6x FY22E the 15% hurdle price $125 sits at or below the BASE case; refinery production +8.6% and revenues +67.3% in Q1 2022, forward revenues +67.3% (Q1 2022 sales and other operating revenues growth, as reported); the energy transition and electric vehicles are live and company-acknowledged; no dated evidence ties the multiple to either.",
+ "sources": [
+  {
+   "id": "PSX68",
+   "published": "2022-02-22",
+   "filed": "2022-02-18 16:16 ET (after the close)",
+   "title": "Phillips 66 FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470122000078/psx-20211231.htm"
+  },
+  {
+   "id": "PSX67",
+   "published": "2022-01-28",
+   "filed": "2022-01-28 09:32 ET (during the session)",
+   "title": "Phillips 66 Q4 2021 earnings release and supplemental data (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470122000037/psx-20211231_erxsuppinfoxe.htm"
+  },
+  {
+   "id": "PSX30",
+   "published": "2017-02-17",
+   "filed": "2017-02-17 12:47 ET (during the session)",
+   "title": "Phillips 66 FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470117000051/psx-20161231_10k.htm"
+  },
+  {
+   "id": "PSX36",
+   "published": "2018-02-23",
+   "filed": "2018-02-23 12:22 ET (during the session)",
+   "title": "Phillips 66 FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470118000065/psx-20171231_10k.htm"
+  },
+  {
+   "id": "PSX50",
+   "published": "2020-02-21",
+   "filed": "2020-02-21 15:05 ET (during the session)",
+   "title": "Phillips 66 FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470120000070/psx-2019123110k.htm"
+  },
+  {
+   "id": "PSX59",
+   "published": "2021-02-24",
+   "filed": "2021-02-24 14:54 ET (during the session)",
+   "title": "Phillips 66 FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470121000074/psx-20201231.htm"
+  },
+  {
+   "id": "PSX69",
+   "published": "2022-04-29",
+   "filed": "2022-04-29 09:13 ET (before the open)",
+   "title": "Phillips 66 Q1 2022 earnings release and supplemental data (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470122000100/psx-2022331_erxsuppinfoxex.htm"
+  },
+  {
+   "id": "PSX1",
+   "published": "2012-04-05",
+   "filed": "2012-04-05 09:44 ET (during the session)",
+   "title": "Phillips 66 Form 10, Amendment No. 3, exhibit 99.1 (information statement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000119312512151117/d319224dex991.htm"
+  },
+  {
+   "id": "PSX70",
+   "published": "2022-04-29",
+   "filed": "2022-04-29 14:47 ET (during the session)",
+   "title": "Phillips 66 Q1 2022 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470122000103/psx-20220331.htm"
+  },
+  {
+   "id": "PSX2",
+   "published": "2012-05-02",
+   "filed": "2012-05-01 16:29 ET (after the close)",
+   "title": "Phillips 66 8-K, exhibit 99.1: press release of 2012-05-01 on the completed spin-off",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000119312512200916/d341711dex991.htm"
+  },
+  {
+   "id": "PSX65",
+   "published": "2021-10-29",
+   "filed": "2021-10-29 09:19 ET (before the open)",
+   "title": "Phillips 66 Q3 2021 earnings release and supplemental data (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470121000206/psx-2021930_erxsuppinfoxex.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-05-13",
+   "title": "Yahoo Finance daily prices, Phillips 66 common stock (NYSE: PSX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PSX/history",
+   "supports": "close $94.60 as traded on AS_OF, the 52-week range, realized vol, beta, the 10-yr ex-FY20 P/E distribution from the listing (2012-05-01)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2050 after 2022 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

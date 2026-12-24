@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  ABT  ·  Abbott Laboratories  ·  $92.23  ·  RETROSPECTIVE as of 2020-07-02
+  Signal: ◉ BUY   Ratio B: 0.11x   Adj gap: -0.09  [FAIRLY VALUED]
+  Point-in-time: 5 sources, latest published 2020-07-02; latest print Q1 2020 (Apr 16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Medical Devices           $    12.8  $  12.8  $  13.9      +0.0      +1.1
+    +7.6% revenues in FY19
+  Diagnostic Products       $     8.0  $   8.0  $   8.8      +0.0      +0.8
+    +2.9% revenues in FY19
+  Nutritional Products      $     7.7  $   7.7  $   8.4      +0.0      +0.7
+    +2.5% revenues in FY19
+  Established Pharmaceutic  $     4.7  $   4.7  $   5.1      +0.0      +0.4
+    +1.4% revenues in FY19
+  Other                     $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    -8.1% revenues in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    33.3  $  33.3  $  36.3      +0.0      +3.0
+  FY2020E = FY19 $31.90B × (1 + 4.3%: Q1 2020 sales growth ex-exchange, applied to the year); split pro rata to FY19 net sales to external customers by reportable segment, the rest as Other (FY2019 10-K, Note on segments)
+  Q1 2020 (Apr 16): revenues $7.73B +2.5%; U.S. +3.7%; international +1.8%; gross margin 50.27% (-134.1bp);
+  pre-tax margin 8.19% (-19.4bp); EPS $0.30 vs $0.38
+  U.S. and international sales: total U.S. sales $2,856M +3.7%, international $4,870M +1.8% (the release's sales summary, reported, as stated; continuing operations); sales growth ex-exchange +4.3% (the release's sales summary: total sales +2.5% reported, +4.3% organic (U.S. +3.7%, international +4.6%), the company's growth excluding exchange as stated ('Organic sales growth excludes the impact of foreign exchange.')); GAAP diluted EPS from continuing operations $0.30 against $0.38; the company's EPS excluding specified items $0.65 against $0.63 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)
+  FY20 guide suspended (Q1 2020 release: 'Due to uncertainties regarding the duration and impact of the coronavirus (COVID-19) pandemic, Abbott is suspending its previously announced annual guidance for 2020.'); no numeric guide since
+
+  FY2020E EPS check:  $33.3B × 12.8% pre-tax × (1−9.6%) ÷ 1.781B  =  $2.16  (FY2020E: the FY20 guide was suspended (Q1 2020 release) and no numeric GAAP EPS range follows, FY19's $2.06 stands)
+  FY2022E BEAR check: $33.3B × 12.8% ÷ 1.803B  =  $2.13  (scenario $2.06)
+  FY2022E BULL check: $36.3B × 13.2% ÷ 1.803B  =  $2.40  (scenario $5.09)
+  Every 1pp of pre-tax margin ≈ $0.17 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                  -20.0%   ≥-6.0%    ≥9.0%   ≥17.0%     +3.7%  ◦ BASE  ██░░
+  International sales growth          -6.0%    ≥2.0%   ≥10.0%   ≥21.0%     +1.8%  ⚠ BEAR  █░░░
+  Net sales growth                    -7.0%    ≥1.0%    ≥8.0%   ≥18.0%     +2.5%  ◦ BASE  ██░░
+  Gross margin change               -460.0bp  ≥-250.0bp  ≥-40.0bp  ≥400.0bp  -134.1bp  ◦ BASE  ██░░
+  Pre-tax margin change             -3260.0bp  ≥-1620.0bp  ≥20.0bp  ≥920.0bp   -19.4bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   1.97 / 4.00  (back-solved from $92 + 15% hurdle)
+  SCA adjustment:    +0.08  ·  EPP-distance adj +0.00  →  Adj composite 1.88  →  Gap -0.09  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY19 net sales +4.3% (U.S. +5.2%, international +3.9%), Medical Devices 38% of net sales; Q1 gross margin 50.27% (-134.1bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 44.8x FY20E vs a 43.2x 2.5-yr median (60th percentile of its own range)  (-0.17 × 25%  =  -0.043)
+    ·  Growth vs own history: no FY20 sales guide in numbers, Q1 2020 sales growth ex-exchange +4.3% vs a 4.3% 1-yr median  (-0.00 × 20%  =  -0.000)
+    +  FY19 year-end cash and short-term investments $3.86B, FY19 free cash flow $4.50B, dividend $1.44 a year, dividends $0.360 a quarter; purchases of common shares $718M in 2019 (FY2019 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    +3.7%    -20.0%  -23.7%  Generic entry as U.S. patents expire
+  International sales growth           +1.8%     -6.0%   -7.8%  Price cuts, competition and currency …
+  Net sales growth                     +2.5%     -7.0%   -9.5%  Exclusivity losses outrun new products
+  Gross margin change               -134.1bp  -460.0bp  -325.9bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change              -19.4bp  -3260.0bp  -3240.6bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$92  (model)  /  $76 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: U.S. sales growth went from +7.5% (Q4 2019) to +3.7% (Q1 2020);
+  the bear case needs U.S. exclusivity losses that international growth (+1.8% now)
+  and the cost base no longer absorb. Generic competition and pricing pressure on its branded generics drive the decline, by its 10-Ks'
+  risk factors; with AbbVie gone, the bear needs nutritionals, diagnostics and devices to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.06  (FY2020E: the FY20 guide was suspended (Q1 2020 release) and no numeric GAAP EPS range follows, FY19's $2.06 stands)
+  Min viable P/E at panic:          32x  [median of calendar-year P/E lows: 2018 43.0x, 2019 32.1x, 2020 30.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $66/share
+  Current $92 vs Updated EPP $66:  +40%  moderate distance to floor
+  Bear $76 vs Updated EPP $66:  +15%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                           -6.0       -9.7   BASE floor (vs +4 now)
+  International sales growth                   2.0       +0.2   BASE floor (vs +2 now)
+  Net sales growth                             1.0       -1.5   BASE floor (vs +2 now)
+  Gross margin change                       -250.0     -115.9   BASE floor (vs -134 now)
+  Pre-tax margin change                    -1620.0    -1600.6   BASE floor (vs -19 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.06 × (1+1.7%)² = $2.13
+  At 43x P/E (conservative):  $92/share
+  + Cumul. dividends (2yr):  +$2.97/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $92  (▼1 from $92)
+  Conservative total return:  +3% over 2yr  = +1%/yr
+
+  At 44.8x the multiple is already near its 43x median, so the conservative
+  case is a growth question: breakeven at 43x needs FY2022E EPS of $2.08,
+  i.e. 0.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $61.61  –  $100.00  (at 80th pct of range)
+  Annual dividend:      $1.44/share  (yield 1.6%)
+  Realized vol (1yr):   37% annualized
+  Beta vs broad market: 0.87
+  1-sigma range (1yr):  $58  –  $127  ($92 ± 37%)
+  2-sigma range (1yr):  $23  –  $161
+  ────────────────────────────────────────────────────────────
+  Bear $76 requires:  ~0.5σ price move  (within normal vol range)
+  A diversified health care company with a 0.9 beta: the stock is +47% off its March
+  low while U.S. sales growth went from +7.5% (Q4 2019) to +3.7% (Q1 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.06  37.1x  $     76    29.4%     19.1%   +10.3pp  EPS +0.0%/yr (worst year FY18-FY19, capped at 0%); P/E to its 10th pct
+  BASE        2.21  43.2x  $     95    52.7%     60.3%    -7.7pp  EPS +3.7%/yr (Q1 sales ex-FX + margin + buyback); P/E at its 2.5-yr median
+  BULL        5.09  47.2x  $    240    15.1%     17.3%    -2.2pp  EPS +57.3%/yr (FY18-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.09  52.2x  $    266     2.9%      3.3%    -0.4pp  EPS +57.3%/yr (no 2-yr run in FY18-FY19: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $116  /  Market EV: $122  /  Current: $92
+  Conservative EV (2yr, ④): $92 + $2.97 divs = $95 total value
+  Downside (→ Bear $76): 17.6%   Upside (→ Bull $240): 160.2%   Ratio B 0.11x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $92 the market needs $122 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.97 against a model
+  read of 1.88: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.11x     +40%    -0.09  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.06x     +40%    +0.19  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.14x     +40%    -0.22  MODESTLY OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.08x     +40%    +0.03  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.13x     +40%    -0.15  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.11x     +40%    +0.21  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.11x     +28%    -0.09  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.11x     +40%    +0.19  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2020 print (mid-July) — the next read on U.S. sales (+3.7% now) and the guide
+  (2) Gross margin — -134.1bp in Q1 2020: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) A numeric FY20 GAAP EPS guide — none yet
+  (4) Pre-tax margin — 8.19% in Q1 2020 (-19.4bp): where in-process R&D, cost reduction and integration charges land
+  (5) Capital return at 45x — 'On Feb. 21, 2020, the board of directors of Abbott declared the company's quarterly dividend of $0.36 per share': management's own read of the multiple
+  ◉ BUY  |  EPP floor $66  |  ADD below ~$81  |  TRIM above $240
+════════════════════════════════════════════════════════════════════════
+

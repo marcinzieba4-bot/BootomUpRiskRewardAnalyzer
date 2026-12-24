@@ -1,0 +1,214 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PG",
+ "company": "The Procter & Gamble Company",
+ "as_of": "2016-04-15",
+ "price_date": "2016-04-15",
+ "price": 82.3,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); branded consumer products signals with P&G's rule-T thresholds; fiscal year ends June 30",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a consumer products company that relies on continued global demand for our brands and products.' 'The consumer products industry is highly competitive.' (the FY2015 10-K's Item 1A (the recast 8-K has none); no filing of the vintage calls the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining': not P&G's business (a consumer products company), so the watch list is empty; CLOUD read on the vintage's 10-K: out of scope: the FY2015 10-K (the recast 8-K has no Item 1A) contains no 'cloud' (asserted); P&G's own filings give no reading that the theme covers a consumer products company; ECOMMERCE read on the vintage's 10-K: out of scope: P&G is a manufacturer that sells through retailers, e-commerce among them, not a physical retailer, mall, grocer or distributor; the FY2015 10-K (the recast 8-K has no Item 1A): 'We sell most of our products via retail customers, which include mass merchandisers, grocery stores, membership club stores, drug stores, department stores, salons, distributors, e-commerce and high-frequency stores.'; STREAMING read on the vintage's 10-K: out of scope: no pay-TV or media business, and the FY2015 10-K (the recast 8-K has no Item 1A) contains no 'streaming' (asserted); ENERGY_TRANSITION read on the vintage's 10-K: out of scope: P&G holds no oil, gas or coal reserves and no refining; the FY2015 10-K (the recast 8-K has no Item 1A) contains no 'climate' or 'greenhouse' (asserted), and names oil only as an input it buys: 'We have significant exposures to certain commodities, in particular certain oil-derived materials like resins, and volatility in the market price of these commodity input materials has a direct impact on our costs.'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a consumer products company that relies on continued global demand for our brands and products.' 'The consumer products industry is highly competitive.' (the FY2015 10-K's Item 1A (the recast 8-K has none); no filing of the vintage calls the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining': not P&G's business (a consumer products company), so the watch list is empty; CLOUD read on the vintage's 10-K: out of scope: the FY2015 10-K (the recast 8-K has no Item 1A) contains no 'cloud' (asserted); P&G's own filings give no reading that the theme covers a consumer products company; ECOMMERCE read on the vintage's 10-K: out of scope: P&G is a manufacturer that sells through retailers, e-commerce among them, not a physical retailer, mall, grocer or distributor; the FY2015 10-K (the recast 8-K has no Item 1A): 'We sell most of our products via retail customers, which include mass merchandisers, grocery stores, membership club stores, drug stores, department stores, salons, distributors, e-commerce and high-frequency stores.'; STREAMING read on the vintage's 10-K: out of scope: no pay-TV or media business, and the FY2015 10-K (the recast 8-K has no Item 1A) contains no 'streaming' (asserted); ENERGY_TRANSITION read on the vintage's 10-K: out of scope: P&G holds no oil, gas or coal reserves and no refining; the FY2015 10-K (the recast 8-K has no Item 1A) contains no 'climate' or 'greenhouse' (asserted), and names oil only as an input it buys: 'We have significant exposures to certain commodities, in particular certain oil-derived materials like resins, and volatility in the market price of these commodity input materials has a direct impact on our costs.'. durable franchise (obsolescence risk 2/5); price rich; Ratio B 13.07x; +29% to EPP floor; model-vs-market gap -2.00; conservative 2yr -4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 13.07,
+  "ratio_b_fmt": "13.07x",
+  "epp": 63.95,
+  "epp_gap_pct": 28.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.75,
+  "sca": 0.018,
+  "adj_composite": 1.768,
+  "market_composite": 3.77,
+  "adj_gap": -2.0,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -4.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.62,
+    "pe": 17.9,
+    "price": 47,
+    "desc": "EPS -14.2%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.8,
+    "pe": 20.8,
+    "price": 79,
+    "desc": "EPS +3.5%/yr (Q2 organic + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.89,
+    "pe": 21.9,
+    "price": 85,
+    "desc": "EPS +4.7%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.79,
+    "pe": 22.7,
+    "price": 109,
+    "desc": "EPS +16.2%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 13.07,
+   "epp_gap_pct": 28.7,
+   "adj_gap": -2.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 5.67,
+   "epp_gap_pct": 28.7,
+   "adj_gap": -1.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 28.7,
+   "adj_gap": -2.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 6.02,
+   "epp_gap_pct": 28.7,
+   "adj_gap": -2.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 51.86,
+   "epp_gap_pct": 28.7,
+   "adj_gap": -2.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 13.07,
+   "epp_gap_pct": 28.7,
+   "adj_gap": -1.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 13.07,
+   "epp_gap_pct": 10.3,
+   "adj_gap": -2.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 13.07,
+   "epp_gap_pct": 28.7,
+   "adj_gap": -1.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PG (retrospective, 2016-04-15) ✕ AVOID — Ratio B 13.07x (42.9% downside to Bear $47 / +3.3% upside to Bull $85) | Adj composite 1.77 vs market 3.77: gap -2.00 [OVERVALUED] | +29% above the EPP floor $64 (18x FY16E $3.55) | Conservative 2-yr case: -4.4% total (-2.2%/yr) | At 23.2x FY16E the 15% hurdle price $109 sits above the BULL case; organic sales +2.0% and organic volume -2.0% in Q2 FY16, forward revenues +2% (no organic sales guide, Q2 FY16 organic sales growth); no disruption theme in the registry is live for a consumer products company on this date.",
+ "sources": [
+  {
+   "id": "PG86",
+   "published": "2015-10-27",
+   "filed": "accepted 2015-10-26 16:03 ET, after the close: counts from 2015-10-27",
+   "title": "P&G 8-K: the FY2015 10-K's selected financial data, MD&A and financial statements revised for the Beauty Brands as discontinued operations (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042415000101/0000080424-15-000101.txt",
+   "supports": "the six-year financial summary, the statements of earnings and cash flows, the EPS note and the core EPS reconciliation; history vintage"
+  },
+  {
+   "id": "PG71",
+   "published": "2015-07-30",
+   "filed": "accepted 2015-07-30 07:03 ET, before the open",
+   "title": "P&G Q4 FY15 results (April - June 2015; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042415000063/0000080424-15-000063.txt",
+   "supports": "Q4 FY15: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares, the fiscal year and its core EPS; the guidance paragraphs"
+  },
+  {
+   "id": "PG72",
+   "published": "2015-10-23",
+   "filed": "accepted 2015-10-23 07:01 ET, before the open",
+   "title": "P&G Q1 FY16 results (July - September 2015; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042415000095/0000080424-15-000095.txt",
+   "supports": "Q1 FY16: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares; the guidance paragraphs"
+  },
+  {
+   "id": "PG73",
+   "published": "2016-01-26",
+   "filed": "accepted 2016-01-26 07:02 ET, before the open",
+   "title": "P&G Q2 FY16 results (October - December 2015; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042416000161/0000080424-16-000161.txt",
+   "supports": "Q2 FY16: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares; the guidance paragraphs"
+  },
+  {
+   "id": "PG94",
+   "published": "2016-04-11",
+   "filed": "accepted 2016-04-08 16:02 ET, after the close: counts from 2016-04-11",
+   "title": "P&G 8-K: quarterly dividend declaration (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042416000174/0000080424-16-000174.txt",
+   "supports": "the quarterly dividend rate"
+  },
+  {
+   "id": "PG11",
+   "published": "2007-08-03",
+   "filed": "accepted 2007-08-03 08:41 ET, before the open",
+   "title": "P&G Q4 FY07 results (April - June 2007; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042407000131/0000080424-07-000131.txt",
+   "supports": "Q4 FY07: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares, the fiscal year; the guidance paragraphs"
+  },
+  {
+   "id": "Y0",
+   "published": "2016-04-15",
+   "title": "Yahoo Finance daily prices, The Procter & Gamble Company common stock (NYSE: PG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PG/history",
+   "supports": "close $82.30 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2006-04-17 (on today's share basis, after the 2004 two-for-one split, as every per-share figure is)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-03"
+}

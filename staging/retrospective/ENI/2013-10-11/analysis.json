@@ -1,0 +1,246 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ENI",
+ "company": "Eni S.p.A.",
+ "as_of": "2013-10-11",
+ "price_date": "2013-10-11",
+ "price": 17.47,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Eni 'engages in the oil and gas exploration and production, gas marketing operations, power generation, chemicals, oilfield services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'Eni faces strong competition in each of its business segments.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2012): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' and CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names an oil and gas producer, and neither its own 20-F for FY2012 nor the Q2 2013 release contains the word cloud, so the watch list is empty; shown only, no field: Snam: 'Eni lost control over the entity in October 2012 as part of a transaction to divest 30% interest less one share in Snam to an Italian entity, Cassa Depositi e Prestiti' (20-F for FY2012); Galp Energia: 'we sold a 5% interest in Galp Energia to Amorim Energia' (20-F for FY2012); share buyback: 'In 2013, management would consider the activation of the buyback program, provided oil prices remain at current levels and Eni makes good progress on its business and cash flow targets' (20-F for FY2012); Mozambique, Area 4: 'have today concluded Eni’s sale to CNPC of 28.57% of Eni East Africa’s shares, owner of a 70% interest in Area 4, located off the coast of Mozambique' (press release of 2013-07-26)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Eni 'engages in the oil and gas exploration and production, gas marketing operations, power generation, chemicals, oilfield services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'Eni faces strong competition in each of its business segments.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2012): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' and CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names an oil and gas producer, and neither its own 20-F for FY2012 nor the Q2 2013 release contains the word cloud, so the watch list is empty; shown only, no field: Snam: 'Eni lost control over the entity in October 2012 as part of a transaction to divest 30% interest less one share in Snam to an Italian entity, Cassa Depositi e Prestiti' (20-F for FY2012); Galp Energia: 'we sold a 5% interest in Galp Energia to Amorim Energia' (20-F for FY2012); share buyback: 'In 2013, management would consider the activation of the buyback program, provided oil prices remain at current levels and Eni makes good progress on its business and cash flow targets' (20-F for FY2012); Mozambique, Area 4: 'have today concluded Eni’s sale to CNPC of 28.57% of Eni East Africa’s shares, owner of a 70% interest in Area 4, located off the coast of Mozambique' (press release of 2013-07-26). cyclical (obsolescence risk 2/5); price rich; +88% to EPP floor; model-vs-market gap -2.40; conservative 2yr -28%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 9.28,
+  "epp_gap_pct": 88.3,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.45,
+  "sca": -0.1,
+  "adj_composite": 1.25,
+  "market_composite": 3.65,
+  "adj_gap": -2.4,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -27.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.29,
+    "pe": 8.3,
+    "price": 2,
+    "desc": "EPS -49.8%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.02,
+    "pe": 9.6,
+    "price": 10,
+    "desc": "EPS -6.0%/yr (Q2 net sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.1,
+    "pe": 13.1,
+    "price": 14,
+    "desc": "EPS +-2.7%/yr (FY03-FY12 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.83,
+    "pe": 14.9,
+    "price": 27,
+    "desc": "EPS +25.7%/yr (best 2-yr run FY03-FY12); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 88.3,
+   "adj_gap": -2.4,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 88.3,
+   "adj_gap": -2.12,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 88.3,
+   "adj_gap": -2.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 88.3,
+   "adj_gap": -2.31,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 88.3,
+   "adj_gap": -2.49,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 88.3,
+   "adj_gap": -2.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.9,
+   "adj_gap": -2.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 88.3,
+   "adj_gap": -2.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ENI (retrospective, 2013-10-11) ✕ AVOID — Ratio B infx (88.6% downside to Bear €2 / +-19.9% upside to Bull €14) | Adj composite 1.25 vs market 3.65: gap -2.40 [OVERVALUED] | +88% above the EPP floor €9 (8x FY13E €1.16) | Conservative 2-yr case: -27.5% total (-13.8%/yr) | At 15.1x FY13E the 15% hurdle price €23 sits above the BULL case; oil-equivalent production -0.5% in Q2 2013, forward revenues -6.5% (no Q3 2013 sales guide, Q2 2013 net sales as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EN57",
+   "published": "2013-04-09",
+   "title": "Eni 20-F for FY2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000004/sj0413eni20f2012.htm",
+   "filed": "accepted by EDGAR 2013-04-09 17:23 Milan time, before the close",
+   "supports": "FY2012 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN44",
+   "published": "2012-04-10",
+   "title": "Eni 20-F for FY2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000005/sj0412en20f2011.htm",
+   "filed": "accepted by EDGAR 2012-04-05 17:56 Milan time, after the 17:30 close",
+   "supports": "FY2011 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN33",
+   "published": "2011-04-08",
+   "title": "Eni 20-F for FY2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000006/sj0411en20f10.htm",
+   "filed": "accepted by EDGAR 2011-04-07 19:33 Milan time, after the 17:30 close",
+   "supports": "FY2010 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN25",
+   "published": "2010-04-27",
+   "title": "Eni 20-F for FY2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143510000005/sj0410en20f.htm",
+   "filed": "accepted by EDGAR 2010-04-26 19:52 Milan time, after the 17:30 close",
+   "supports": "FY2009 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN17",
+   "published": "2009-05-15",
+   "title": "Eni 20-F for FY2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143509000006/sj0509en20f.htm",
+   "filed": "accepted by EDGAR 2009-05-14 18:55 Milan time, after the 17:30 close",
+   "supports": "FY2008 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN4",
+   "published": "2005-06-24",
+   "title": "Eni 20-F for FY2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143505000018/sj0605en20f2.htm",
+   "filed": "accepted by EDGAR 2005-06-24 16:13 Milan time, before the close",
+   "supports": "2000-2003 EPS and revenue, the last year under Italian GAAP; rule T"
+  },
+  {
+   "id": "EN54",
+   "published": "2013-02-15",
+   "title": "Eni Q4 2012 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000002/sj0213en6k.htm",
+   "filed": "dated 2013-02-15",
+   "supports": "Q4 2012 results, operating data, outlook"
+  },
+  {
+   "id": "EN58",
+   "published": "2013-04-24",
+   "title": "Eni Q1 2013 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000006/sj0413en6k.htm",
+   "filed": "dated 2013-04-24",
+   "supports": "Q1 2013 results, operating data, outlook"
+  },
+  {
+   "id": "EN60",
+   "published": "2013-08-01",
+   "title": "Eni Q2 2013 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000010/sj080213en6k.htm",
+   "filed": "dated 2013-08-01",
+   "supports": "Q2 2013 results, operating data, outlook"
+  },
+  {
+   "id": "EN59",
+   "published": "2013-07-29",
+   "title": "Eni, sale of an interest in Area 4, Mozambique, completed (press release of 2013-07-26)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000009/sj0713en6k.htm",
+   "filed": "dated 2013-07-26, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  {
+   "id": "E0",
+   "published": "2013-10-11",
+   "title": "Yahoo Finance daily prices, ENI.MI (Borsa Italiana, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ENI.MI/history",
+   "supports": "close €17.47 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

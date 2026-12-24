@@ -1,0 +1,166 @@
+
+════════════════════════════════════════════════════════════════════════
+  AIR  ·  Airbus SE  ·  €96.93  ·  RETROSPECTIVE as of 2018-04-27
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.96  [OVERVALUED]
+  Point-in-time: 45 sources, latest published 2018-04-27; latest print Q1 2018 (2018-04-27, before the Paris close)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenues, EUR bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Division                     FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial Aircraft       €    44.1  €  44.1  €  48.6      +0.0      +4.5
+    +3.5% revenues in FY17
+  Helicopters               €     5.6  €   5.6  €   6.1      +0.0      +0.5
+    -3.0% revenues in FY17
+  Defence and Space         €     9.3  €   9.3  €  10.3      +0.0      +1.0
+    -8.9% revenues in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    59.0  €  59.0  €  65.0      +0.0      +6.0
+  FY2018E = FY17 €66.77B × (1 − 11.6%: Q1 2018 reported growth, applied to the year); split pro rata to FY17 revenues by division before consolidation
+  Q1 2018 (2018-04-27, before the Paris close): revenues €10.12B -11.6%, EBIT* margin 1.97% (-305.9bp), EPS €0.37 vs €0.53 as reported;
+  order book: 7,189 aircraft on order at 31 March 2018 against 6,744 a year before; the release gives no value in euros; free cash flow before customer financing -37.94% of revenues in the Q1 (-2684.8bp)
+  Airbus delivered 121 aircraft in Q1 2018 (136 a year before); EBIT*: the year-ago quarter is restated for IFRS 15
+  FY18 outlook (first-quarter 2018 release): 'Airbus espera entregar en torno a 800 aviones comerciales (...) la empresa esperar declarar un EBIT Ajustado de 5.200 millones de euros aproximadamente, calculado de acuerdo con la NIIF 15, en 2018.' (translation: about 800 deliveries in 2018; adjusted EBIT of about €5.2 billion under IFRS 15, before mergers and acquisitions; free cash flow at about the 2017 level); no figure for EPS or revenue growth
+  A400M: €1,299 million charged in 2017, €1,149 million of it in Q4, on the new schedule and capabilities (full-year 2017 release).
+  A380: deliveries are to be cut to eight in 2019 (first-half 2017 release).
+  A350 XWB: 78 aircraft delivered in 2017; ten a month is still the target for the end of 2018 (full-year 2017 release).
+  Share buyback: the last part of the programme was spent in 2016 (full-year 2016 release).
+  Name: the annual meeting of 2017-04-12 approved the legal name Airbus SE (release registered that night).
+  Restructuring: €182 million provided in 2016 (full-year 2016 release).
+  A320neo: 181 aircraft delivered in 2017; a new engine problem at Pratt & Whitney is being assessed for the deliveries of 2018 (full-year 2017 release).
+  A330: output is to return to seven aircraft a month in 2017 (full-year 2015 release).
+  Dassault Aviation: €868 million of net gain in the first half of 2016 on the shares sold and the rest at market value (first-half 2016 release).
+  Space launchers: €1,175 million of net gain in 2016 on the joint venture with Safran (full-year 2016 release).
+  Portfolio: Defence Electronics is sold, a net gain of €560 million in Q1 2017 (first-quarter 2017 release).
+  Compliance: the Munich prosecutor closes the case on the Austrian Eurofighter sale of 2003 with a fine of €81.25 million (release registered 2018-02-12).
+  Bombardier: Airbus is to take 50.01% of the C Series programme, with no cash contribution at closing, subject to approvals (release of 2017-10-16, registered 2017-10-18).
+  Management: Tom Enders will not seek a new term as chief executive in April 2019; Guillaume Faury follows Fabrice Brégier at the head of commercial aircraft in February 2018 (release of 2017-12-15).
+  Accounting: under IFRS 15, in force from 2018, the revenues of 2017 are €59 billion instead of the €67 billion reported (release of 2018-04-09).
+
+  FY2018E EPS check:  €59.0B × 4.3% net margin ÷ 0.810B average shares  =  €3.13  (FY2018E: no EPS guide, FY17's €3.71 stands)
+  FY2020E BEAR check: €59.0B × 4.3% ÷ 0.815B  =  €3.11  (scenario €2.56)
+  FY2020E BULL check: €65.0B × 4.7% ÷ 0.815B  =  €3.75  (scenario €4.28)
+  Every 1pp of EBIT* margin ≈ €0.51 EPS ≈ €9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth (quarter)           -12.0%   ≥-3.0%    ≥7.0%   ≥27.0%    -11.6%  ⚠ BEAR  █░░░
+  EBIT* margin change (quarter)     -1470.0bp  ≥-730.0bp   ≥0.0bp  ≥260.0bp  -305.9bp  ◦ BASE  ██░░
+  Order book growth                  -21.0%   ≥-8.0%    ≥5.0%   ≥39.0%       n/r  ◦ BASE  ██░░
+  Airbus deliveries (quarter)        -18.0%   ≥-7.0%    ≥5.0%   ≥18.0%    -11.0%  ⚠ BEAR  █░░░
+  Free cash flow margin (YTD)       -840.0bp  ≥-430.0bp  ≥-30.0bp  ≥520.0bp  -2684.8bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.50 / 4.00
+  Market composite:   3.16 / 4.00  (back-solved from €97 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.20  →  Gap -1.96  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 revenues +0.3%, EBIT* €3,421M against €2,258M; Commercial Aircraft 75% of revenues; order book: 7,189 aircraft on order at 31 March 2018 against 6,744 a year before; the release gives no value in euros  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 26.1x FY18E vs a 17.2x 10-yr ex-FY09 ex-FY16 median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY18 revenue guide in numbers, Q1 2018 reported growth -11.6% vs a 5.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY17 year-end net cash €13.39B, FY17 free cash flow before customer financing €2.95B, dividend €1.50 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth (quarter)            -11.6%    -12.0%   -0.4%  Deliveries are deferred, the dollar f…
+  EBIT* margin change (quarter)     -305.9bp  -1470.0bp  -1164.1bp  Programme charges and a weaker hedge …
+  Order book growth                      n/r    -21.0%     n/r  Airlines cancel and stop ordering
+  Airbus deliveries (quarter)         -11.0%    -18.0%   -7.0%  Airlines cannot finance new aircraft
+  Free cash flow margin (YTD)       -2684.8bp  -840.0bp  +1844.8bp  Advance payments dry up, stocks build
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€39  (model)  /  €29 (defined)
+  Bear probability (proxy model):  53.1%
+
+  KEY TRIGGER: revenue growth went from -0.3% (Q4 2017) to -11.6% (Q1 2018);
+  the bear case needs deliveries or prices to fall while programme costs rise (EBIT* margin
+  1.97% in Q1 2018, -305.9bp). Aircraft are priced in dollars
+  and built largely in euros; the bear needs weak traffic or a weak dollar to reach the order book.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €3.71  (FY2018E: no EPS guide, FY17's €3.71 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2008 4.9x, 2010 15.8x, 2011 12.8x, 2012 10.9x, 2013 16.2x, 2014 13.6x, 2015 12.1x, 2017 16.9x, 2018 22.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €48/share
+  Current €97 vs Updated EPP €48:  +101%  ⚠ far above floor — large drawdown room
+  Bear €29 vs Updated EPP €48:  -40%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth (quarter)                    -3.0       +8.6   BASE floor (vs -12 now)
+  EBIT* margin change (quarter)             -730.0     -424.1   BASE floor (vs -306 now)
+  Order book growth                           -8.0        n/r   BASE floor (not reported now)
+  Airbus deliveries (quarter)                 -7.0       +4.0   BASE floor (vs -11 now)
+  Free cash flow margin (YTD)               -430.0    +2254.8   BASE floor (vs -2685 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €3.71 × (1+0.0%)² = €3.71
+  At 17x P/E (conservative):  €63/share
+  + Cumul. dividends (2yr):  +€3.09/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €63  (▼34 from €97)
+  Conservative total return:  -32% over 2yr  = -16%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (26.1x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2020E EPS of €5.52,
+  i.e. 22.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €68.42  –  €99.97  (at 90th pct of range)
+  Annual dividend:      €1.50/share  (yield 1.5%)
+  Realized vol (1yr):   25% annualized
+  Beta vs broad market: 0.57
+  1-sigma range (1yr):  €73  –  €121  (€97 ± 25%)
+  2-sigma range (1yr):  €49  –  €145
+  ────────────────────────────────────────────────────────────
+  Bear €29 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  An aerospace group with a 0.6 beta: the stock is +41% off its August
+  low while revenue growth went from -0.3% (Q4 2017) to -11.6% (Q1 2018).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.56  11.4x  €     29    53.1%      3.9%   +49.2pp  EPS -17.0%/yr (worst year FY08-FY17 ex-FY09 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        2.88  17.2x  €     50    35.0%     13.6%   +21.4pp  EPS -11.9%/yr (Q1 reported revenue growth + margin + buyback); P/E at its 10-yr ex-FY09 ex-FY16 median
+  BULL        4.28  20.1x  €     86    10.0%     47.4%   -37.4pp  EPS +7.4%/yr (FY08-FY17 ex-FY09 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.66  23.3x  €    225     1.9%     35.1%   -33.2pp  EPS +61.4%/yr (best 2-yr run FY08-FY17 ex-FY09 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €46  /  Market EV: €128  /  Current: €97
+  Conservative EV (2yr, ④): €63 + €3.09 divs = €66 total value
+  Downside (→ Bear €29): 70.1%   Upside (→ Bull €86): -11.3%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €97 the market needs €128 in two years —
+  above the BULL case. That is a market composite of 3.16 against a model
+  read of 1.20: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +101%    -1.96  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    19.52x    +101%    -1.73  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +101%    -2.14  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +101%    -1.93  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +101%    -2.00  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +101%    -1.66  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +63%    -1.86  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +101%    -1.86  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2018 print — the next read on revenues (-11.6% now) and the outlook
+  (2) EBIT* margin — -305.9bp in Q1 2018: aircraft prices and the dollar against programme costs
+  (3) The FY18 outlook: about 800 deliveries in 2018; adjusted EBIT of about €5.2 billion under IFRS 15, before mergers and acquisitions; free cash flow at about the 2017 level (first-quarter 2018 release)
+  (4) Airbus deliveries — 121 in Q1 2018 against 136 a year before (-11.0%): cash comes mostly on delivery
+  (5) Capital return at 26x — dividend €1.50 a year: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €48  |  ADD below ~€42  |  TRIM above €86
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  DVN  ·  Devon Energy Corporation  ·  $40.41  ·  RETROSPECTIVE as of 2017-11-10
+  Signal: ◉ BUY   Ratio B: 0.40x   Adj gap: -0.99  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2017-11-10; latest print Q3 2017 (Oct 31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2017E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Gas                           $  0.71  $ 0.71  $ 0.74    +0.00    +0.03
+    -24.6% revenue in FY16
+  Oil                           $  2.10  $ 2.10  $ 2.20    +0.00    +0.10
+    -23.0% revenue in FY16
+  Marketing, midstream and der  $  4.57  $ 4.57  $ 4.78    +0.00    +0.21
+    -21.1% revenue in FY16
+  Natural gas liquids           $  0.31  $ 0.31  $ 0.32    +0.00    +0.01
+    -10.6% revenue in FY16
+  Asset dispositions and other  $  1.41  $ 1.41  $ 1.48    +0.00    +0.07
+    new in FY16, no prior-year revenue
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  9.10  $ 9.10  $ 9.52    +0.00    +0.42
+  FY2017E = FY16 $12.197B × (1 − 25.4%: the Q3 2017 revenue growth (no revenue guide), YoY, applied to the year (no FY17 revenue guide)); split pro rata to FY16 revenues by product (FY2016 10-K)
+  Q3 2017 (Oct 31): revenue $3.156B -25.4% YoY; production -8.7%; lease operating expense $8.06 a Boe (+20.6%);
+  pre-tax margin 8.62% (-1921.0bp); EPS $0.43 vs $1.89 (-77.2%)
+  Revenue: revenues $3,156M vs $4,233M a year earlier, with oil and gas derivatives of $(144)M vs $79M in them and gains and losses on asset sales of $0M vs $1,351M; production 48.5 MMBoe vs 53.1 (527 vs 577 MBoe a day); lease operating expenses $391M, $8.06 a Boe vs $6.69; GAAP diluted EPS from continuing operations $0.43 vs $1.89; diluted shares 529M; shown only: the company's figure without the items it says analysts exclude, $0.46 per diluted share for the quarter
+  FY17 forecast (Q3 2017 release's guidance table, MBoe a day, low and high for the fourth quarter, 2017-11-01, display only): 'Total | 551 | 571' — a volume forecast, no input of method r2 (the XOM production rule); BASE takes Q3 2017 revenue growth; asset sales and deals (2017-11-01, text only): completed: Lavaca County at the end of the quarter; 'In the third quarter, the divestiture program progressed with an additional $80 million of asset sales, increasing overall proceeds to $420 million to date.'
+
+  FY2017E EPS check:  $9.100B × -31.8% pre-tax × (1−4.5%) ÷ 0.529B  =  $-5.22  (FY2017E: no EPS guide in numbers, FY14's $3.91 (GAAP) stands (FY15 excluded: a loss; FY16 excluded: a loss))
+  FY2019E BEAR check: $9.100B × -31.8% ÷ 0.544B  =  $-5.08  (scenario $3.63)
+  FY2019E BULL check: $9.520B × -31.4% ÷ 0.544B  =  $-5.24  (scenario $3.55)
+  Every 1pp of pre-tax margin ≈ $0.164 EPS ≈ $2.19/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production             -34.0%    ≥-9.0%    ≥15.0%    ≥49.0%     -8.7%  ◦ BASE  ██░░
+  Lease operating expense per Boe       +27.0%    ≤17.0%     ≤8.0%   ≤-14.0%    +20.6%  ⚠ BEAR  █░░░
+  Revenue growth                        -81.0%   ≥-30.0%    ≥21.0%   ≥127.0%    -25.4%  ◦ BASE  ██░░
+  EPS growth                             -4.0%     ≥2.0%     ≥7.0%    ≥42.0%    -77.2%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -12430.0bp  ≥-6200.0bp   ≥30.0bp  ≥6360.0bp  -1921.0bp  ◦ BASE  ██░░
+  Energy transition: oil, gas demand    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   2.99 / 4.00  (back-solved from $40.41 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.00  →  Gap -0.99  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 production 224 MMBoe (-9.9%), lease operating expense $7.08 a Boe (-16.5%) (FY2016 10-K; production from the Q4 2016 release); Q3 $8.06 (+20.6% YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.3x FY17E vs a 13.3x 10-yr ex-FY08 ex-FY09 ex-FY12 ex-FY13 ex-FY15 ex-FY16 median (15th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q3 2017 revenue growth (no revenue guide) -25.4% vs a 9.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and short-term investments $2.781B, total debt $10.403B, $3.541B of it EnLink's (Q3 2017), FY16 free cash flow $-0.584B (operating cash flow $1,746M less capital expenditures $2,330M (FY2016 10-K)), dividend $0.24 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Oil-equivalent production              -8.7%    -34.0%  -25.3%  Decline rates, asset sales, curtailments
+  Lease operating expense per Boe       +20.6%    +27.0%   +6.4%  Field services, power and currency
+  Revenue growth                        -25.4%    -81.0%  -55.6%  Oil and gas prices fall
+  EPS growth                            -77.2%     -4.0%  +73.2%  Write-downs and costs outrun prices
+  Pre-tax margin change               -1921.0bp  -12430.0bp  -10509.0bp  Costs and write-downs outrun prices
+  Energy transition: oil, gas demand    +2.0/4    +1.0/4  -1.0/4  Climate rules raise costs and cut demand
+
+  Bear composite:  1.00  →  Bear scenario price: ~$34.04  (model)  /  $33.40 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: production went from -16.8% (Q2 2017) to -8.7% YoY (Q3 2017), revenue -25.4%;
+  the bear case needs unit costs (+20.6% a Boe now) rising faster than oil and gas
+  prices, with the pre-tax margin (-1921.0bp now) giving way. An oil and gas producer's downturn shows up in commodity prices
+  first; the bear needs prices to stop covering costs, debt and drilling.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.91  (FY2017E: no EPS guide in numbers, FY14's $3.91 (GAAP) stands (FY15 excluded: a loss; FY16 excluded: a loss))
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2007 14.8x, 2010 11.3x, 2011 10.5x, 2014 13.5x, 2017 7.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $43.01/share
+  Current $40.41 vs Updated EPP $43.01:  -6%  ✓ BELOW panic floor — deep-value zone
+  Bear $33.40 vs Updated EPP $43.01:  -22%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Oil-equivalent production                     -9.0       -0.3   BASE floor (vs -9 now)
+  Lease operating expense per Boe               17.0       -3.6   BASE floor (vs +21 now)
+  Revenue growth                               -30.0       -4.6   BASE floor (vs -25 now)
+  EPS growth                                     2.0      +79.2   BASE floor (vs -77 now)
+  Pre-tax margin change                      -6200.0    -4279.0   BASE floor (vs -1921 now)
+  Energy transition: oil, gas demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.91 × (1+0.0%)² = $3.91
+  At 13x P/E (conservative):  $50.83/share
+  + Cumul. dividends (2yr):  +$0.49/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $50.83  (▲10.42 from $40.41)
+  Conservative total return:  +27% over 2yr  = +14%/yr
+
+  At 10.3x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2019E EPS of $3.07,
+  i.e. -11.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $28.79  –  $50.69  (at 53th pct of range)
+  Annual dividend:      $0.24/share  (yield 0.6%)
+  Realized vol:         33% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.28
+  1-sigma range (1yr):  $26.95  –  $53.87  ($40.41 ± 33%)
+  2-sigma range (1yr):  $13.50  –  $67.32
+  ────────────────────────────────────────────────────────────
+  Bear $33.40 requires:  ~0.5σ price move  (within normal vol range)
+  An oil and gas producer whose revenue follows prices: the stock is +37% off its July
+  low (52 weeks) while production went from -16.8% (Q2 2017) to -8.7% YoY (Q3 2017), revenue -25.4%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        3.63    9.2x  $  33.40    40.7%      4.6%   +36.1pp  EPS -3.6%/yr (worst year FY07-FY14 ex-FY08 ex-FY09 ex-FY12 ex-FY13, capped at 0%); P/E to its 10th pct
+  BASE        2.09   13.3x  $  27.80    44.2%     16.0%   +28.2pp  EPS -26.8%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY12 ex-FY13 ex-FY15 ex-FY16 median
+  BULL        3.55   16.3x  $  57.87    12.7%     55.9%   -43.2pp  EPS -4.8%/yr (FY07-FY14 ex-FY08 ex-FY09 ex-FY12 ex-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.55   18.1x  $  64.25     2.4%     23.5%   -21.1pp  EPS -4.8%/yr (no 2-yr run in FY07-FY14 ex-FY08 ex-FY09 ex-FY12 ex-FY13: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $34.76  /  Market EV: $53.43  /  Current: $40.41
+  Conservative EV (2yr, ④): $50.83 + $0.49 divs = $51.32 total value
+  Downside (→ Bear $33.40): 17.3%   Upside (→ Bull $57.87): 43.2%   Ratio B 0.40x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $40.41 the market needs $53.44 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.99 against a model
+  read of 2.00: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.40x      -6%    -0.99  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.10x      -6%    -0.51  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.56x      -6%    -1.64  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.31x      -6%    -0.76  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.51x      -6%    -1.16  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.40x      -6%    -0.69  OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.40x     -26%    -0.99  OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.40x      -6%    -0.60  OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 and full-year print (mid-February) — revenue against the Q3 2017 revenue growth (no revenue guide): -25.4% YoY
+  (2) Unit costs — lease operating expense +20.6% a Boe in Q3 2017: what must hold if prices do not
+  (3) The FY17 forecast — oil, gas and NGL production, not revenue or EPS (Q3 2017 release's guidance table, MBoe a day, low and high for the fourth quarter): prices set revenue
+  (4) Volumes — production -8.7% in Q3 2017 against revenue -25.4%: the gap is oil and gas prices, derivatives and marketing
+  (5) Capital structure at 10x — dividend $0.06 a quarter; 'In February 2016, we issued 79 million shares of our common stock to the public, inclusive of 10 million shares sold as part of the underwriters’ option.'
+  ◉ BUY  |  EPP floor $43.01  |  ADD below ~$23.63  |  TRIM above $57.87
+════════════════════════════════════════════════════════════════════════
+

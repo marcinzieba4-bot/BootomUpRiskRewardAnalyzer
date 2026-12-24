@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  FER  ·  Ferrovial, S.A.  ·  €24.11  ·  RETROSPECTIVE as of 2022-02-04
+  Signal: ✕ AVOID   Ratio B: 17.66x   Adj gap: -0.59  [OVERVALUED]
+  Point-in-time: 24 sources, latest published 2022-02-04; latest print Q3 2021 (2021-10-29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E sales, EUR bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Construction              €   6.422  € 6.422  € 5.757    +0.000    -0.665
+    +8.3% sales in FY20
+  Toll roads                €   0.443  € 0.443  € 0.397    +0.000    -0.046
+    -34.5% sales in FY20
+  Airports                  €   0.009  € 0.009  € 0.008    +0.000    -0.001
+    -58.1% sales in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €   6.874  € 6.874  € 6.162    +0.000    -0.712
+  FY2021E = FY20 €6.341B × (1 + 8.4%: no FY21 sales guide in numbers: 9M 2021 like-for-like sales growth on FY20 (display)); split pro rata to FY20 segment sales (cuentas anuales 2020), before other and eliminations
+  Q3 2021 (2021-10-29): sales €1.842B +8.4% as reported; like-for-like +8.4% (9M 2021);
+  407 ETR traffic +3.4% (year to date); construction order book €12.297B +16.0%;
+  EBITDA margin 10.21% (+461.5bp), EBIT margin 6.46% (+487.1bp); net profit €77M vs €-129M
+  The 407 ETR (43.23%) and Heathrow (25%) are equity accounted: their profit is in net profit, not in sales or margins. Services is a discontinued operation: its result is in net profit too
+  FY21 outlook (Q3 2021 release): no group sales, EPS or margin guide in numbers
+
+  FY2021E EPS check:  €6.874B × 8.5% pre-tax × (1−5.2%) ÷ 0.732B  =  €0.75  (FY2021E: no EPS guide in the company's reports (Q3 2021 release), so FY18's €0.61 stands (the rollover rule); FY19 is excluded: €545M of listed one-off gains after tax (the Ausol toll road €473M) in €448M from continuing operations (€0.61 a share; €0.35 with Services): a loss without them; FY20 is excluded: a loss: €0.57 a share (€410M), €0.50 from continuing operations)
+  FY2023E BEAR check: €6.874B × 8.5% ÷ 0.732B  =  €0.75  (scenario €0.59)
+  FY2023E BULL check: €6.162B × 8.9% ÷ 0.732B  =  €0.71  (scenario €0.72)
+  Every 1pp of pre-tax margin ≈ €0.09 EPS ≈ €2.64/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Like-for-like sales growth          -4.0%   ≥-1.0%    ≥3.0%    ≥9.0%     +8.4%  ▲ BULL  ███░
+  407 ETR traffic growth              -2.0%    ≥0.0%    ≥1.0%    ≥6.0%     +3.4%  ▲ BULL  ███░
+  Construction order book growth     -24.0%  ≥-13.0%   ≥-2.0%   ≥16.0%    +16.0%  ★ XBULL  ████
+  EBITDA margin change              -400.0bp  ≥-230.0bp  ≥-50.0bp  ≥110.0bp  +461.5bp  ★ XBULL  ████
+  EBIT margin change                -310.0bp  ≥-180.0bp  ≥-50.0bp  ≥80.0bp  +487.1bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.30 / 4.00
+  Market composite:   3.80 / 4.00  (back-solved from €24.11 + 15% hurdle)
+  SCA adjustment:    +0.01  ·  EPP-distance adj -0.10  →  Adj composite 3.21  →  Gap -0.59  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 sales +4.7% as reported; 9M 2021 407 ETR traffic +3.4%, construction order book +16.0%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 39.5x FY21E vs a 29.7x 8.1-yr ex-FY15 ex-FY16 ex-FY19 ex-FY20 median (82nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: 9M 2021 like-for-like sales growth +8.4% vs a 7.9% 6-yr median  (+0.05 × 20%  =  +0.010)
+    +  FY20 operating cash flow outside infrastructure projects, before income tax €0.839B, net cash outside them €1.991B at its end, dividend €0.502 a year; net share change in BASE; text only: Ferrovial agreed to sell its infrastructure upkeep business in Spain, part of Services, at an enterprise value of about €186M (FR101, 2021-10-28); text only: Ferrovial closed the sale of its waste and environment business in Spain and Portugal for about €1,032M, with an expected gain of about €330M (FR102, 2021-12-01); text only: Cintra completed the purchase of 24.86% of IRB Infrastructure Developers, an Indian toll-road company, for €369M (FR103, 2021-12-29)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Like-for-like sales growth           +8.4%     -4.0%  -12.4%  Contracts end and are not replaced
+  407 ETR traffic growth               +3.4%     -2.0%   -5.4%  Drivers leave the toll road
+  Construction order book growth      +16.0%    -24.0%  -40.0%  Public works tenders dry up
+  EBITDA margin change              +461.5bp  -400.0bp  -861.5bp  Contracts run at a loss
+  EBIT margin change                +487.1bp  -310.0bp  -797.1bp  Depreciation outruns the margin
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme is in scope
+
+  Bear composite:  1.00  →  Bear scenario price: ~€18.02  (model)  /  €16.34 (defined)
+  Bear probability (proxy model):  3.2%
+
+  KEY TRIGGER: like-for-like sales growth went from +6.3% (H1 2021) to +8.4% (9M 2021);
+  the bear case needs the EBITDA margin (+461.5bp now) and the order book
+  (+16.0% now) to give way as well. Net profit also carries asset sales and
+  derivative marks that sales and margins do not show.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €0.61  (FY2021E: no EPS guide in the company's reports (Q3 2021 release), so FY18's €0.61 stands (the rollover rule); FY19 is excluded: €545M of listed one-off gains after tax (the Ausol toll road €473M) in €448M from continuing operations (€0.61 a share; €0.35 with Services): a loss without them; FY20 is excluded: a loss: €0.57 a share (€410M), €0.50 from continuing operations)
+  Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2014 25.3x, 2017 27.0x, 2018 26.6x, 2021 32.5x, 2022 39.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €16.47/share
+  Current €24.11 vs Updated EPP €16.47:  +46%  ⚠ far above floor — large drawdown room
+  Bear €16.34 vs Updated EPP €16.47:  -1%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Like-for-like sales growth                  -1.0       -9.4   BASE floor (vs +8 now)
+  407 ETR traffic growth                       0.0       -3.4   BASE floor (vs +3 now)
+  Construction order book growth             -13.0      -29.0   BASE floor (vs +16 now)
+  EBITDA margin change                      -230.0     -691.5   BASE floor (vs +462 now)
+  EBIT margin change                        -180.0     -667.1   BASE floor (vs +487 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €0.61 × (1+6.4%)² = €0.69
+  At 29x P/E (conservative):  €20.04/share
+  + Cumul. dividends (2yr):  +€1.03/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €20.04  (▼4.07 from €24.11)
+  Conservative total return:  -13% over 2yr  = -6%/yr
+
+  6.4% EPS growth is what is left once the premium multiple (39.5x)
+  mean-reverts to 29x. Breakeven at 29x needs FY2023E EPS of €0.80,
+  i.e. 14.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €19.96  –  €28.07  (at 51th pct of range)
+  Annual dividend:      €0.50/share  (yield 2.1%)
+  Realized vol (1yr):   25% annualized
+  Beta vs broad market: 0.48
+  1-sigma range (1yr):  €18.15  –  €30.07  (€24.11 ± 25%)
+  2-sigma range (1yr):  €12.20  –  €36.02
+  ────────────────────────────────────────────────────────────
+  Bear €16.34 requires:  ~1.3σ price move  (within normal vol range)
+  An infrastructure group with a 0.5 beta: the stock is +20% off its February
+  low while like-for-like sales growth went from +6.3% (H1 2021) to +8.4% (9M 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.59  27.7x  €  16.34     3.2%      1.2%    +2.0pp  EPS -1.6%/yr (worst year FY14-FY18 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        0.72  29.7x  €  21.38    11.2%      4.3%    +6.9pp  EPS +8.4%/yr (9M 2021 like-for-like sales growth + margin + buyback); P/E at its 8.1-yr ex-FY15 ex-FY16 ex-FY19 ex-FY20 median
+  BULL        0.72  34.1x  €  24.55    39.2%     15.0%   +24.2pp  EPS +8.4%/yr (FY14-FY18 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.72  41.3x  €  29.74    46.3%     79.5%   -33.1pp  EPS +8.4%/yr (no 2-yr run in FY14-FY18 ex-FY15 ex-FY16: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): €26.33  /  Market EV: €28.44  /  Current: €24.11
+  Conservative EV (2yr, ④): €20.04 + €1.03 divs = €21.07 total value
+  Downside (→ Bear €16.34): 32.2%   Upside (→ Bull €24.55): 1.8%   Ratio B 17.66x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €24.11 the market needs €31.89 in two years —
+  above the BULL case. That is a market composite of 3.80 against a model
+  read of 3.21: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      17.66x     +46%    -0.59  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.28x     +46%    -0.72  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +46%    -0.56  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          6.16x     +46%    -0.59  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +46%    -0.55  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            17.66x     +46%    -0.29  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                17.66x     +32%    -0.49  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   17.66x     +46%    -0.59  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2021 results — the next read on like-for-like sales (+8.4% now) and 407 ETR traffic (+3.4% now)
+  (2) Margins — EBITDA +461.5bp, EBIT +487.1bp in Q3 2021: contract margins in construction and services
+  (3) The FY21 outlook — no group sales, EPS or margin guide in numbers
+  (4) Cash — net cash outside infrastructure projects, €1.991B at the end of FY20, and the projects' dividends
+  (5) Capital return at 40x — a flexible dividend of €0.502 a year in cash or shares, a buyback programme of up to 22.0 million shares or €320M, for a capital reduction (FR89, 2021-02-26): management's own read of the multiple
+  ✕ AVOID  |  EPP floor €16.47  |  ADD below ~€18.17  |  TRIM above €24.55
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  WEC  ·  WEC Energy Group, Inc.  ·  $63.13  ·  RETROSPECTIVE as of 2017-06-09
+  Signal: ✕ AVOID   Ratio B: 11.83x   Adj gap: -1.90  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2017-06-09; latest print Q1 2017 (May 2)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Utility operations        $     7.8  $   7.8  $   8.9      +0.0      +1.1
+    +27.0% revenues in FY16
+  We Power, corporate and   $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    -41.8% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     7.9  $   7.9  $   9.0      +0.0      +1.1
+  FY2017E = FY16 $7.47B × (1 + 5.1%: no FY17 revenue guide, Q1 2017 revenue growth (the release's income statement), applied to the year (no FY17 revenue guide)); split pro rata to FY16 total utility operating revenues (Item 1's regulated rates table) and the rest of operating revenues
+  Q1 2017 (May 2): revenues $2.30B +5.0%; electric MWh sales -1.8%;
+  operating margin 26.79% (-6.0bp), pre-tax margin 24.74% (-76.0bp); EPS $1.12 vs $1.09
+  Activity: operating revenues $2,304.5M vs $2,194.8M, operating income $617.3M vs $589.3M, pre-tax income $570.2M vs $559.6M (the release's income statement, each quarter as the release shows it); electric MWh sales 12,138.5 vs 12,360.8 thousand (the Q1 2017 10-Q (the Wisconsin segment's electric sales volumes)), public 2017-05-05; EPS $1.12 vs $1.09, diluted (net income attributed to common shareholders; no discontinued operations)
+  FY17: no revenue or margin guide in numbers (BASE takes Q1 2017 revenue growth); EPS $3.09 from the investor presentation 8-K of 2016-12-06 (Item 7.01, exhibit 99.1): 'Earnings in 2017 are expected to be in a range of $3.06 to $3.12 per share' (EPS from continuing operations, diluted, as the company states it ('earnings per share of common stock', 'earnings from continuing operations'); the guides are given in 8-Ks and releases, and no filing gives an adjusted range)
+
+  FY2017E EPS check:  $7.9B × 20.2% pre-tax × (1−37.6%) ÷ 0.317B  =  $3.13  (FY2017E: EPS guide, the investor presentation 8-K of 2016-12-06 (Item 7.01, exhibit 99.1)'s EPS range $3.06-3.12, midpoint = $3.09)
+  FY2019E BEAR check: $7.9B × 20.2% ÷ 0.338B  =  $2.94  (scenario $3.07)
+  FY2019E BULL check: $9.0B × 20.6% ÷ 0.338B  =  $3.42  (scenario $3.65)
+  Every 1pp of pre-tax margin ≈ $0.16 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Electric MWh sales growth           -7.0%   ≥-3.0%    ≥1.0%    ≥8.0%     -1.8%  ◦ BASE  ██░░
+  Revenue growth                     -27.0%   ≥-9.0%   ≥10.0%   ≥48.0%     +5.0%  ◦ BASE  ██░░
+  Operating margin change           -1620.0bp  ≥-770.0bp  ≥80.0bp  ≥410.0bp    -6.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -1210.0bp  ≥-580.0bp  ≥60.0bp  ≥230.0bp   -76.0bp  ◦ BASE  ██░░
+  EPS growth (continuing)            -72.0%  ≥-29.0%   ≥14.0%  ≥206.0%     +2.8%  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $63 + 15% hurdle)
+  SCA adjustment:    -0.03  ·  EPP-distance adj -0.10  →  Adj composite 1.87  →  Gap -1.90  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 revenues +26.1%; Q1 electric MWh sales -1.8%, operating margin 26.79% (-6bp), pre-tax margin 24.74% (-76bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.4x FY17E vs a 16.0x 10-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY17 revenue guide, Q1 2017 revenue growth (the release's income statement) +5% vs a 6.4% 9-yr median  (-0.14 × 20%  =  -0.028)
+    +  FY16 free cash flow $0.68B (consolidated), dividend $2.08 a year, dividends paid on common stock $624.9M in 2016 ($1.98 a share), purchase of common stock $108.0M  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Electric MWh sales growth            -1.8%     -7.0%   -5.2%  Weather, the economy and wholesale vo…
+  Revenue growth                       +5.0%    -27.0%  -32.0%  Fuel pass-through, prices and volumes…
+  Operating margin change             -6.0bp  -1620.0bp  -1614.0bp  Costs and charges outrun revenues
+  Pre-tax margin change              -76.0bp  -1210.0bp  -1134.0bp  Financing costs and other income turn…
+  EPS growth (continuing)              +2.8%    -72.0%  -74.8%  Earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$45  (model)  /  $41 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: electric MWh sales growth went from -3.5% (Q4 2016) to -1.8% (Q1 2017);
+  the bear case needs the operating margin (-6.0bp now) and revenues
+  (+5.0% now) to give way as well. the regulated utilities carry nearly all of the revenues and earnings;
+  ATC's equity earnings and We Power's leases the rest; the bear needs the regulated utilities to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.09  (FY2017E: EPS guide, the investor presentation 8-K of 2016-12-06 (Item 7.01, exhibit 99.1)'s EPS range $3.06-3.12, midpoint = $3.09)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2007 14.9x, 2008 12.5x, 2009 11.5x, 2010 12.4x, 2011 12.5x, 2012 14.4x, 2013 14.8x, 2014 15.2x, 2015 17.0x, 2016 17.3x, 2017 18.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $43/share
+  Current $63 vs Updated EPP $43:  +46%  ⚠ far above floor — large drawdown room
+  Bear $41 vs Updated EPP $43:  -5%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Electric MWh sales growth                   -3.0       -1.2   BASE floor (vs -2 now)
+  Revenue growth                              -9.0      -14.0   BASE floor (vs +5 now)
+  Operating margin change                   -770.0     -764.0   BASE floor (vs -6 now)
+  Pre-tax margin change                     -580.0     -504.0   BASE floor (vs -76 now)
+  EPS growth (continuing)                    -29.0      -31.8   BASE floor (vs +3 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.09 × (1+0.0%)² = $3.09
+  At 16x P/E (conservative):  $49/share
+  + Cumul. dividends (2yr):  +$4.28/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $49  (▼14 from $63)
+  Conservative total return:  -15% over 2yr  = -7%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (20.4x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2019E EPS of $3.68,
+  i.e. 9.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $53.66  –  $66.10  (at 76th pct of range)
+  Annual dividend:      $2.08/share  (yield 3.3%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.29
+  1-sigma range (1yr):  $53  –  $74  ($63 ± 16%)
+  2-sigma range (1yr):  $42  –  $84
+  ────────────────────────────────────────────────────────────
+  Bear $41 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  An electric and natural gas utility holding company (rate-regulated utilities in Wisconsin, Illinois, Michigan and Minnesota, and an equity interest in ATC) with a 0.3 beta: the stock is +16% off its November
+  low while electric MWh sales growth went from -3.5% (Q4 2016) to -1.8% (Q1 2017).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.07  13.2x  $     41    17.6%      1.2%   +16.4pp  EPS -0.4%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        3.20  16.0x  $     51    61.5%      4.3%   +57.2pp  EPS +1.8%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        3.65  17.9x  $     65    17.6%     15.0%    +2.6pp  EPS +8.7%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.35  19.6x  $     85     3.3%     79.5%   -76.1pp  EPS +18.7%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $53  /  Market EV: $80  /  Current: $63
+  Conservative EV (2yr, ④): $49 + $4.28 divs = $54 total value
+  Downside (→ Bear $41): 35.1%   Upside (→ Bull $65): 3.0%   Ratio B 11.83x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $63 the market needs $83 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.87: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      11.83x     +46%    -1.90  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.16x     +46%    -1.53  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +46%    -1.88  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          5.46x     +46%    -1.90  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +46%    -1.90  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            11.83x     +46%    -1.60  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                11.83x     +20%    -1.80  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   11.83x     +46%    -1.66  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July) — the next read on electric MWh sales (-1.8% now) and revenues (+5.0% now)
+  (2) Margins — operating -6.0bp, pre-tax -76.0bp in Q1 2017: rate cases, fuel recovery, the Point Beach bill credits
+  (3) The FY17 outlook — EPS $3.09 (the investor presentation 8-K of 2016-12-06 (Item 7.01, exhibit 99.1)'s EPS range $3.06-3.12, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY16 cash provided by operating activities $2,103.5M less capital expenditures $1,423.7M
+  (5) Capital return at 20x — dividends paid on common stock $624.9M in 2016 ($1.98 a share), purchase of common stock $108.0M: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $43  |  ADD below ~$43  |  TRIM above $65
+════════════════════════════════════════════════════════════════════════
+

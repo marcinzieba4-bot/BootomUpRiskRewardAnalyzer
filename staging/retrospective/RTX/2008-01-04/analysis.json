@@ -1,0 +1,248 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RTX",
+ "company": "United Technologies Corporation",
+ "as_of": "2008-01-04",
+ "price_date": "2008-01-04",
+ "price": 75.02,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); building systems and aerospace signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'UTC provides high technology products and services to the building systems and aerospace industries worldwide.' The aerospace businesses, 'which generated 37 percent of our revenues in 2006': 'The aviation industry is cyclical, and capital spending by airlines and aircraft manufacturers may be influenced by a wide variety of factors' (the FY2006 10-K's own word, so CYCLICAL; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for building systems or aerospace on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'UTC provides high technology products and services to the building systems and aerospace industries worldwide.' The aerospace businesses, 'which generated 37 percent of our revenues in 2006': 'The aviation industry is cyclical, and capital spending by airlines and aircraft manufacturers may be influenced by a wide variety of factors' (the FY2006 10-K's own word, so CYCLICAL; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for building systems or aerospace on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price fair; Ratio B 1.20x; +26% to EPP floor; model-vs-market gap +0.22; conservative 2yr +22%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.2,
+  "ratio_b_fmt": "1.20x",
+  "epp": 59.29,
+  "epp_gap_pct": 26.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": 0.146,
+  "adj_composite": 2.496,
+  "market_composite": 2.28,
+  "adj_gap": 0.22,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 21.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.12,
+    "pe": 15.0,
+    "price": 32,
+    "desc": "EPS -29.2%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.41,
+    "pe": 17.2,
+    "price": 93,
+    "desc": "EPS +13.0%/yr (FY07 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.74,
+    "pe": 19.4,
+    "price": 111,
+    "desc": "EPS +16.4%/yr (FY97-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.29,
+    "pe": 24.1,
+    "price": 224,
+    "desc": "EPS +48.1%/yr (best 2-yr run FY97-FY06, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.2,
+   "epp_gap_pct": 26.5,
+   "adj_gap": 0.22,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 21.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.65,
+   "epp_gap_pct": 26.5,
+   "adj_gap": 0.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 21.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.88,
+   "epp_gap_pct": 26.5,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 21.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.05,
+   "epp_gap_pct": 26.5,
+   "adj_gap": 0.31,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 21.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.33,
+   "epp_gap_pct": 26.5,
+   "adj_gap": 0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 21.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.2,
+   "epp_gap_pct": 26.5,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 21.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.2,
+   "epp_gap_pct": 4.2,
+   "adj_gap": 0.22,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 21.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.2,
+   "epp_gap_pct": 26.5,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 21.7,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "UTX (retrospective, 2008-01-04) ◐ WATCHLIST — Ratio B 1.20x (57.3% downside to Bear $32 / +48.0% upside to Bull $111) | Adj composite 2.50 vs market 2.28: gap +0.22 [MODESTLY UNDERVALUED] | +27% against the EPP floor $59 (14x FY07E $4.24) | Conservative 2-yr case: +21.7% total (+10.9%/yr) | At 17.7x FY07E the 15% hurdle price $99 sits between the BASE and BULL cases; Carrier revenues +3.6% and Pratt & Whitney revenues +9.6% in Q3 2007, forward revenues +12.9% (FY07 revenue guide); no theme in the registry is live for building systems or aerospace on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "UT9",
+   "published": "2007-02-09",
+   "filed": "accepted 2007-02-08 17:11 ET, after the close: counted from the next trading day",
+   "title": "United Technologies Corporation, FY2006 Form 10-K (annual report, exhibit 13) (accession 0001193125-07-024306)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000119312507024306/d10k.htm",
+   "supports": "the FY2006 history vintage: 2002-2006; rule T's 2005 and 2006 changes"
+  },
+  {
+   "id": "UT8",
+   "published": "2006-02-09",
+   "filed": "accepted 2006-02-09 07:42 ET, before the open",
+   "title": "United Technologies Corporation, FY2005 Form 10-K (annual report, exhibit 13) (accession 0001193125-06-024473)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000119312506024473/d10k.htm",
+   "supports": "2001 revenues, diluted EPS and shares; rule T's 2004 changes; the 2005 stock split"
+  },
+  {
+   "id": "UT7",
+   "published": "2005-02-11",
+   "filed": "accepted 2005-02-10 17:21 ET, after the close: counted from the next trading day",
+   "title": "United Technologies Corporation, FY2004 Form 10-K (annual report, exhibit 13) (accession 0001193125-05-025271)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000119312505025271/d10k.htm",
+   "supports": "2000 revenues, diluted EPS and shares; rule T's 2003 changes"
+  },
+  {
+   "id": "UT6",
+   "published": "2004-02-06",
+   "filed": "accepted 2004-02-05 17:08 ET, after the close: counted from the next trading day",
+   "title": "United Technologies Corporation, FY2003 Form 10-K (annual report, exhibit 13) (accession 0001193125-04-015495)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000119312504015495/d10k.htm",
+   "supports": "1999 revenues, diluted EPS and shares; rule T's 2002 changes"
+  },
+  {
+   "id": "UT5",
+   "published": "2003-03-04",
+   "filed": "accepted 2003-03-03 17:03 ET, after the close: counted from the next trading day",
+   "title": "United Technologies Corporation, FY2002 Form 10-K/A (annual report, exhibit 13) (accession 0000101829-03-000150)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182903000150/ten-ka2002.htm",
+   "supports": "1998 revenues, diluted EPS and shares; rule T's 2001 changes"
+  },
+  {
+   "id": "UT4",
+   "published": "2002-02-11",
+   "filed": "EDGAR filing date (no acceptance time before May 2002)",
+   "title": "United Technologies Corporation, FY2001 Form 10-K (annual report, exhibit 13) (accession 0000101829-02-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182902000006/tenkye2001.htm",
+   "supports": "1997 revenues, diluted EPS and shares; rule T's 2000 changes"
+  },
+  {
+   "id": "UT9K",
+   "published": "2007-02-09",
+   "filed": "accepted 2007-02-08 17:11 ET, after the close: counted from the next trading day",
+   "title": "United Technologies Corporation, FY2006 Form 10-K (accession 0001193125-07-024306)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000119312507024306/d10k.htm",
+   "supports": "the business and risk-factor sentences"
+  },
+  {
+   "id": "UT10",
+   "published": "2007-07-18",
+   "filed": "accepted 2007-07-18 08:09 ET, before the open",
+   "title": "United Technologies Corporation, Q2 2007 results (8-K exhibit 99.1) (accession 0001193125-07-156914)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000119312507156914/d8k.htm",
+   "supports": "the Q2 2007 print and the 2007 guide"
+  },
+  {
+   "id": "UT11",
+   "published": "2007-10-17",
+   "filed": "accepted 2007-10-17 08:02 ET, before the open",
+   "title": "United Technologies Corporation, Q3 2007 results (8-K exhibit 99) (accession 0001193125-07-219734)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000119312507219734/d8k.htm",
+   "supports": "the Q3 2007 print and the 2007 guide; the NYSE symbol UTX"
+  },
+  {
+   "id": "UT12",
+   "published": "2007-10-18",
+   "filed": "accepted 2007-10-18 07:57 ET, before the open",
+   "title": "United Technologies Corporation, Q3 2007 Form 10-Q (accession 0001193125-07-220802)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000119312507220802/d10q.htm",
+   "supports": "the $.32 quarterly dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-01-04",
+   "title": "Yahoo Finance daily prices, United Technologies Corporation common stock (NYSE: UTX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com",
+   "supports": "close $75.02 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-01-05, on the share basis after the 2-for-1 splits of 1999 and 2005"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

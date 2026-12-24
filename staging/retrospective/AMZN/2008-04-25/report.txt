@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMZN  ·  Amazon.com, Inc.  ·  $80.86  ·  RETROSPECTIVE as of 2008-04-25
+  Signal: ◎ ACCUMULATE   Ratio B: 0.94x   Adj gap: +0.43  [MODESTLY UNDERVALUED]
+  Point-in-time: 7 sources, latest published 2008-04-25; latest print Q1 2008 (Apr 23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenue, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2008E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  North America                 $ 10.67  $10.67  $17.73    +0.00    +7.06
+    +37.9% revenue in FY07
+  International                 $  8.88  $ 8.88  $14.77    +0.00    +5.89
+    +39.2% revenue in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 19.55  $19.55  $32.50    +0.00   +12.95
+  FY2008E = FY07 $14.835B × (1 + 31.8%: FY08 net sales guide midpoint ($19.1-20B, Q1 2008 release)); split pro rata to FY07 net sales by segment (FY2007 10-K), growth on the year before
+  Q1 2008 (Apr 23): revenue $4.135B +37.1% YoY (-27.1% QoQ); inventories +42.8%; operating expenses +31.0%;
+  gross margin 23.12% (-72.8bp); operating margin 4.79% (-2.1bp); EPS $0.34 vs $0.26
+  Q1 2008: net sales $4,135M vs $3,015M a year earlier (+31% excluding changes in foreign exchange rates, the release), $5,673M the quarter before; fulfillment, marketing, technology and content, and general and administrative expenses $752M vs $574M; inventories $1,077M vs $754M a year earlier; operating income $198M vs $145M; GAAP diluted EPS $0.34 vs $0.26; diluted shares 426M
+  Q2 2008 outlook: Q2 2008 net sales $3,875-4,075M ('Net sales are expected to be between $3.875 billion and $4.075 billion, or to grow between 34% and 41% compared with second quarter 2007.') against Q2 2007's $2,886M: +34.3% to +41.2% YoY; operating income $120-160M, display only ('Operating income is expected to be between $120 million and $160 million, or to grow between 3% and 38% compared with second quarter 2007.'); FY08 guide (Q1 2008 release): net sales $19.1-20B (the segment bridge only), operating income $740-940M, display only; no EPS guide; no margin guide (none is derived from two guided figures)
+
+  FY2008E EPS check:  $19.550B × 4.5% pre-tax × (1−27.9%) ÷ 0.426B  =  $1.47  (FY2008E: no EPS guide in any filing, FY07's $1.12 stands)
+  FY2010E BEAR check: $19.550B × 4.5% ÷ 0.425B  =  $1.47  (scenario $0.35)
+  FY2010E BULL check: $32.500B × 4.9% ÷ 0.425B  =  $2.67  (scenario $2.13)
+  Every 1pp of pre-tax margin ≈ $0.331 EPS ≈ $18.86/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net sales growth                       -7.0%    ≥13.0%    ≥33.0%   ≥839.0%    +37.1%  ▲ BULL  ███░
+  Gross margin change                 -790.0bp  ≥-420.0bp  ≥-50.0bp  ≥600.0bp   -72.8bp  ◦ BASE  ██░░
+  Opex growth less net sales          +143.0pp   ≤61.0pp  ≤-20.0pp  ≤-328.0pp    -6.1pp  ◦ BASE  ██░░
+  Inventory growth less net sales     +1252.0pp  ≤633.0pp   ≤13.0pp  ≤-89.0pp    +5.7pp  ▲ BULL  ███░
+  Operating margin change             -4200.0bp  ≥-1910.0bp  ≥380.0bp  ≥1890.0bp    -2.1bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   1.95 / 4.00  (back-solved from $80.86 + 15% hurdle)
+  SCA adjustment:    +0.13  ·  EPP-distance adj -0.10  →  Adj composite 2.38  →  Gap +0.43  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 net sales +38.5%, gross margin 22.6%; Q1 net sales +37.1% YoY (+31% excluding exchange rates)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 72.2x FY08E vs a 57.0x 4.3-yr median (73rd percentile of its own range)  (-0.38 × 25%  =  -0.095)
+    +  Growth vs own history: Q2 2008 net sales guide (Q1 2008 release) +34.3-41.2% vs a 26.2% 3-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and marketable securities $2.151B and long-term debt $0.467B (Q1 2008), FY07 free cash flow $1.181B (operating cash flow less purchases of fixed assets, the company's definition), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net sales growth                      +37.1%     -7.0%  -44.1%  Customers spend less or shop elsewhere
+  Gross margin change                  -72.8bp  -790.0bp  -717.2bp  Lower prices and free shipping cost more
+  Opex growth less net sales            -6.1pp  +143.0pp  +149.1pp  Fulfillment and technology outgrow sales
+  Inventory growth less net sales       +5.7pp  +1252.0pp  +1246.3pp  Inventory builds ahead of demand
+  Operating margin change               -2.1bp  -4200.0bp  -4197.9bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$43.88  (model)  /  $10.43 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: revenue went from +42.3% (Q4 2007) to +37.1% YoY (Q1 2008), -27.1% on the quarter before;
+  the bear case needs net sales growth and the gross margin (-72.8bp
+  now) giving way. Lower prices, free shipping and fulfillment
+  costs reach the margins first; the EPS follows.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.12  (FY2008E: no EPS guide in any filing, FY07's $1.12 stands)
+  Min viable P/E at panic:          40x  [median of calendar-year P/E lows: 2004 24.3x, 2005 40.7x, 2006 57.9x, 2007 32.5x, 2008 55.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $44.80/share
+  Current $80.86 vs Updated EPP $44.80:  +80%  ⚠ far above floor — large drawdown room
+  Bear $10.43 vs Updated EPP $44.80:  -77%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net sales growth                              13.0      -24.1   BASE floor (vs +37 now)
+  Gross margin change                         -420.0     -347.2   BASE floor (vs -73 now)
+  Opex growth less net sales                    61.0      +67.1   BASE floor (vs -6 now)
+  Inventory growth less net sales              633.0     +627.3   BASE floor (vs +6 now)
+  Operating margin change                    -1910.0    -1907.9   BASE floor (vs -2 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.12 × (1+35.8%)² = $2.07
+  At 57x P/E (conservative):  $117.78/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $117.78  (▲36.92 from $80.86)
+  Conservative total return:  +46% over 2yr  = +23%/yr
+
+  35.8% EPS growth is what is left once the premium multiple (72.2x)
+  mean-reverts to 57x. Breakeven at 57x needs FY2010E EPS of $1.42,
+  i.e. 12.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $56.07  –  $101.09  (at 55th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         49% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.23
+  1-sigma range (1yr):  $41.32  –  $120.40  ($80.86 ± 49%)
+  2-sigma range (1yr):  $1.78  –  $159.94
+  ────────────────────────────────────────────────────────────
+  Bear $10.43 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  An online retailer priced on its growth: the stock is +33% off its May
+  low (52 weeks) while revenue went from +42.3% (Q4 2007) to +37.1% YoY (Q1 2008), -27.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.35   29.8x  $  10.43    12.0%     20.2%    -8.1pp  EPS -43.9%/yr (worst year FY04-FY07, capped at 0%); P/E to its 10th pct
+  BASE        2.13   57.0x  $ 121.41    42.0%     59.6%   -17.5pp  EPS +37.8%/yr (Q2 2008 guide YoY + margin + buyback); P/E at its 4.3-yr median
+  BULL        2.13   73.1x  $ 155.70    38.7%     17.1%   +21.6pp  EPS +37.8%/yr (FY04-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.13   82.9x  $ 176.58     7.3%      3.2%    +4.1pp  EPS +37.8%/yr (best 2-yr run FY04-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $125.33  /  Market EV: $106.67  /  Current: $80.86
+  Conservative EV (2yr, ④): $117.78 + $0.00 divs = $117.78 total value
+  Downside (→ Bear $10.43): 87.1%   Upside (→ Bull $155.70): 92.6%   Ratio B 0.94x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $80.86 the market needs $106.94 in two years —
+  at or below the BASE case. That is a market composite of 1.95 against a model
+  read of 2.38: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.94x     +80%    +0.43  MODESTLY UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.71x     +80%    +0.69  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.75x     +80%    -0.26  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.88x     +80%    +0.47  MODESTLY UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.01x     +80%    +0.37  MODESTLY UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.94x     +80%    +0.73  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.94x     +68%    +0.43  MODESTLY UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.94x     +80%    +0.55  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2008 print (July) — revenue against the Q2 2008 net sales guide (Q1 2008 release): +34.3-41.2% YoY
+  (2) Gross margin — -72.8bp in Q1 2008: lower prices and free shipping against volume
+  (3) The FY08 operating income guide — $740-940M (Q1 2008 release)
+  (4) Operating margin — 4.79% in Q1 2008 (-2bp YoY): what growth, lower prices and technology spending leave
+  (5) Capital structure at 72x — 'In April 2007, our Board authorized a new 24-month program to repurchase up to $500 million of our common stock, which was replaced in February 2008 by a 24-month program to repurchase up to $1 billion of our common stock.' (FY2007 10-K); no dividend
+  ◎ ACCUMULATE  |  EPP floor $44.80  |  ADD below ~$103.20  |  TRIM above $155.70
+════════════════════════════════════════════════════════════════════════
+

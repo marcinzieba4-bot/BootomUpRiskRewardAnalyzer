@@ -1,0 +1,272 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "JNJ",
+ "company": "Johnson & Johnson",
+ "as_of": "2008-01-23",
+ "price_date": "2008-01-23",
+ "price": 64.2,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Johnson & Johnson’s primary focus has been on products related to human health and well-being.' (FY2006 10-K); 'This Committee oversees and coordinates the activities of the Consumer, Pharmaceutical and Medical Devices and Diagnostics business segments.' (FY2006 10-K); 'Sales of the Company’s two largest products, RISPERDAL®/RISPERDAL® CONSTA® and PROCRIT®/EPREX®, accounted for approximately 8% and 6% of Johnson & Johnson’s total revenues, respectively, for fiscal 2006.' (FY2006 10-K); 'During 2004, 2005 and 2006, DURAGESIC®/Fentanyl Transdermal (fentanyl transdermal system) lost its basic patent protection and is subject to generic competition in the United States and certain international markets and EPREX® (Epoetin alfa) lost its basic patent protection and is subject to generic competition in international markets.' (FY2006 10-K); 'RISPERDAL®, which is scheduled to expire in the United States in December 2007, and TOPAMAX®, which is scheduled to expire in the United States in September 2008.' (FY2006 10-K)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Johnson & Johnson’s primary focus has been on products related to human health and well-being.' (FY2006 10-K); 'This Committee oversees and coordinates the activities of the Consumer, Pharmaceutical and Medical Devices and Diagnostics business segments.' (FY2006 10-K); 'Sales of the Company’s two largest products, RISPERDAL®/RISPERDAL® CONSTA® and PROCRIT®/EPREX®, accounted for approximately 8% and 6% of Johnson & Johnson’s total revenues, respectively, for fiscal 2006.' (FY2006 10-K); 'During 2004, 2005 and 2006, DURAGESIC®/Fentanyl Transdermal (fentanyl transdermal system) lost its basic patent protection and is subject to generic competition in the United States and certain international markets and EPREX® (Epoetin alfa) lost its basic patent protection and is subject to generic competition in international markets.' (FY2006 10-K); 'RISPERDAL®, which is scheduled to expire in the United States in December 2007, and TOPAMAX®, which is scheduled to expire in the United States in September 2008.' (FY2006 10-K). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.06x; -2% to EPP floor; model-vs-market gap +1.58; conservative 2yr +71%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.06,
+  "ratio_b_fmt": "0.06x",
+  "epp": 65.34,
+  "epp_gap_pct": -1.7,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.55,
+  "sca": 0.258,
+  "adj_composite": 3.008,
+  "market_composite": 1.43,
+  "adj_gap": 1.58,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 70.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.44,
+    "pe": 17.2,
+    "price": 59,
+    "desc": "EPS -2.7%/yr (worst year FY97-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.58,
+    "pe": 24.2,
+    "price": 111,
+    "desc": "EPS +12.4%/yr (Q4 operational growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.69,
+    "pe": 31.0,
+    "price": 145,
+    "desc": "EPS +13.6%/yr (FY97-FY07 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.63,
+    "pe": 36.2,
+    "price": 204,
+    "desc": "EPS +24.5%/yr (best 2-yr run FY97-FY07); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -1.7,
+   "adj_gap": 1.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 70.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -1.7,
+   "adj_gap": 1.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 70.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.15,
+   "epp_gap_pct": -1.7,
+   "adj_gap": 1.2,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 70.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -1.7,
+   "adj_gap": 1.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 70.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -1.7,
+   "adj_gap": 1.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 70.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -1.7,
+   "adj_gap": 1.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 70.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -15.8,
+   "adj_gap": 1.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 70.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -1.7,
+   "adj_gap": 1.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 70.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "JNJ (retrospective, 2008-01-23) ◉ BUY — Ratio B 0.06x (8.1% downside to Bear $59 / +125.9% upside to Bull $145) | Adj composite 3.01 vs market 1.43: gap +1.58 [UNDERVALUED] | -2% above the EPP floor $65 (18x FY08E $3.63) | Conservative 2-yr case: +70.6% total (+35.3%/yr) | At 17.7x FY08E the 15% hurdle price $85 sits at or below the BASE case; U.S. sales +9.1% in Q4 2007, forward revenues +11.9% (no FY08 sales guide in numbers, Q4 2007 operational growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "JJ11",
+   "published": "2007-02-22",
+   "filed": "2007-02-21 17:22 ET, after the close",
+   "title": "Johnson & Johnson FY2006 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012307002542/y29901e10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration; rule T (the Summary's 1996-2006 columns)"
+  },
+  {
+   "id": "JJ13",
+   "published": "2007-07-17",
+   "filed": "2007-07-17 09:12 ET, before the open",
+   "title": "Johnson & Johnson Q2 2007 earnings release (8-K, Exhibits 99.15 and 99.20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040607000101/ninetyninefifteen.txt",
+   "supports": "Q2 2007: condensed consolidated statement of earnings (sales to customers $15,131M vs $13,363M, cost of products sold $4,358M, earnings before provision for taxes on income $4,031M, GAAP diluted EPS $1.05), supplementary sales data (U.S., international, worldwide operational growth +10.8%); FY2007 guide: EPS $4.02-4.07 excluding in-process R&D and other special items"
+  },
+  {
+   "id": "JJ14",
+   "published": "2007-10-16",
+   "filed": "2007-10-16 11:21 ET, during the session",
+   "title": "Johnson & Johnson Q3 2007 earnings release (8-K, Exhibits 99.15 and 99.20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040607000126/ninetyninefifteen.txt",
+   "supports": "Q3 2007: condensed consolidated statement of earnings (sales to customers $14,970M vs $13,287M, cost of products sold $4,274M, earnings before provision for taxes on income $3,268M, GAAP diluted EPS $0.88), supplementary sales data (U.S., international, worldwide operational growth +9.7%); FY2007 guide: EPS $4.10-4.13 excluding in-process R&D and other special items"
+  },
+  {
+   "id": "JJ15",
+   "published": "2008-01-22",
+   "filed": "2008-01-22 09:33 ET, during the session",
+   "title": "Johnson & Johnson Q4 2007 earnings release (8-K, Exhibits 99.15 and 99.20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040608000019/exhibit9915.htm",
+   "supports": "Q4 2007: condensed consolidated statement of earnings (sales to customers $15,957M vs $13,682M, cost of products sold $4,734M, earnings before provision for taxes on income $2,332M, GAAP diluted EPS $0.82), supplementary sales data (U.S., international, worldwide operational growth +11.9%); FY2008 guide: EPS $4.39-4.44 excluding in-process R&D and other special items"
+  },
+  {
+   "id": "JJ12",
+   "published": "2007-05-11",
+   "filed": "2007-05-10 17:23 ET, after the close",
+   "title": "Johnson & Johnson Q1 2007 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040607000076/tenq.txt",
+   "supports": "the quarterly dividend rate $0.415 (declared in April, first stated here)"
+  },
+  {
+   "id": "JJ3",
+   "published": "1999-04-01",
+   "filed": "filed 1999-04-01 (EDGAR gives the filing date only)",
+   "title": "Johnson & Johnson FY1998 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012399002942/0000950123-99-002942.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ4",
+   "published": "2000-03-31",
+   "filed": "filed 2000-03-31 (EDGAR gives the filing date only)",
+   "title": "Johnson & Johnson FY1999 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012300003132/0000950123-00-003132.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ5",
+   "published": "2001-03-30",
+   "filed": "filed 2001-03-30 (EDGAR gives the filing date only)",
+   "title": "Johnson & Johnson FY2000 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012301002941/y46182e10-k405.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ6",
+   "published": "2002-03-20",
+   "filed": "filed 2002-03-20 (EDGAR gives the filing date only)",
+   "title": "Johnson & Johnson FY2001 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012302002712/y58008e10-k.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ7",
+   "published": "2003-03-19",
+   "filed": "2003-03-18 16:06 ET, after the close",
+   "title": "Johnson & Johnson FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012303002936/y83983e10vk.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ8",
+   "published": "2004-03-11",
+   "filed": "2004-03-11 08:55 ET, before the open",
+   "title": "Johnson & Johnson FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012304003155/y94471e10vk.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ9",
+   "published": "2005-03-16",
+   "filed": "2005-03-15 16:26 ET, after the close",
+   "title": "Johnson & Johnson FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012305003140/y06203e10vk.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ10",
+   "published": "2006-03-15",
+   "filed": "2006-03-14 16:15 ET, after the close",
+   "title": "Johnson & Johnson FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012306003129/y17887e10vk.htm",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "W0",
+   "published": "2008-01-23",
+   "title": "Yahoo Finance daily prices, JNJ and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/JNJ/history",
+   "supports": "close $64.20 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2038 after 2008 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  FISV  ·  Fiserv, Inc.  ·  $85.37  ·  RETROSPECTIVE as of 2019-04-26
+  Signal: ✕ AVOID   Ratio B: 3.89x   Adj gap: -1.85  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2019-04-26; latest print Q4 2018 (2019-02-08)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Payments                  $     3.6  $   3.6  $   3.9      +0.0      +0.3
+    +7.2% revenues in FY18
+  Financial                 $     2.5  $   2.5  $   2.7      +0.0      +0.2
+    -5.3% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     6.1  $   6.1  $   6.6      +0.0      +0.5
+  FY2019E = FY18 $5.82B × (1 + 4.8%: FY19 internal revenue growth guide, applied to the year's total revenues); split pro rata to FY18 segment total revenues before Corporate and Other (the FY2018 10-K's segment note)
+  Q4 2018 (2019-02-08): revenues $1.55B +2.3%; processing and services +2.9%; adjusted internal growth +4.5% as stated;
+  operating margin 27.79% (-24.0bp), pre-tax 23.98% (-109.0bp); EPS $0.71 vs $1.25 (-43.2%), GAAP from continuing operations
+  Activity: total revenue $1,551.0M vs $1,516.0M a year earlier (+2.3%), processing and services $1,307.0M vs $1,270.0M (+2.9%); internal revenue growth +4.5% as stated (total company, 'internal revenue growth' (without postage reimbursements, with deferred revenue purchase accounting adjustments, excluding acquisitions and dispositions); the release's table: 'Total Company | 4.5% | 4.5%'); operating margin 27.79% of total revenue (-24bp), pre-tax income $372.0M, a 23.98% pre-tax margin (-109bp); EPS diluted from continuing operations $0.71 vs $1.25 (GAAP)
+  FY19: revenue growth 4.5-5% (internal revenue growth (the company's organic measure: adjusted revenue without postage reimbursements, with deferred revenue purchase accounting adjustments, excluding acquisitions and dispositions); the outlook leaves out the pending First Data acquisition, as the release states (used as published: the pending-deal rule)) from the Q4 2018 release: 'Fiserv expects internal revenue growth in a range of 4.5 to 5 percent for 2019'; no EPS range that excludes only one-offs (FY18's GAAP $2.87 stands); adjusted EPS, display only: 'The company also expects adjusted earnings per share in a range of $3.39 to $3.52' ('Examples of non-cash or other items may include, but are not limited to, non-cash deferred revenue adjustments arising from acquisitions, non-cash intangible asset amortization expense associated with acquisitions, non-cash impairment charges, severance costs, charges associated with early debt extinguishment, merger and integration costs, certain costs associated with the achievement of the company's operational effectiveness objectives, gains or losses from dispositions and unconsolidated affiliates, and certain discrete tax benefits and expenses.'); no margin guide
+
+  FY2019E EPS check:  $6.1B × 26.7% pre-tax × (1−24.3%) ÷ 0.405B  =  $3.05  (FY2019E: no EPS range for the year that excludes only one-offs (the Q4 2018 release's adjusted $3.39-3.52 also removes the recurring amortization of acquisition-related intangible assets: display only), FY18's GAAP $2.87 stands (the rollover rule))
+  FY2021E BEAR check: $6.1B × 26.7% ÷ 0.368B  =  $3.35  (scenario $2.87)
+  FY2021E BULL check: $6.6B × 27.1% ÷ 0.368B  =  $3.68  (scenario $3.87)
+  Every 1pp of pre-tax margin ≈ $0.11 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Processing and services revenue growth    -7.0%    ≥5.0%   ≥17.0%   ≥23.0%     +2.9%  ⚠ BEAR  █░░░
+  EPS growth (GAAP, continuing)      -38.0%   ≥-7.0%   ≥24.0%   ≥51.0%    -43.2%  ⚠ BEAR  █░░░
+  Revenue growth                      +2.0%    ≥9.0%   ≥16.0%   ≥28.0%     +2.3%  ⚠ BEAR  █░░░
+  Operating margin change (GAAP)    -390.0bp  ≥-200.0bp  ≥-10.0bp  ≥130.0bp   -24.0bp  ◦ BASE  ██░░
+  Pre-tax margin change (GAAP)      -940.0bp  ≥-450.0bp  ≥40.0bp  ≥300.0bp  -109.0bp  ◦ BASE  ██░░
+  Offshore: net effect on processing   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   3.22 / 4.00  (back-solved from $85 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj -0.10  →  Adj composite 1.37  →  Gap -1.85  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenues +2.2%, processing and services +2.9%; Q4 processing and services revenues +2.9%, adjusted internal growth +4.5% as stated, operating margin 27.79% (-24bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 29.7x FY19E vs a 20.4x 10-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY19 internal revenue growth guide +4.5-5% vs a 3.7% 9-yr median  (+0.10 × 20%  =  +0.020)
+    +  FY18 free cash flow $1.19B, purchases of treasury stock $1,946.0M in 2018 (the statement of cash flows); no dividend  (+0.30 × 15%  =  +0.045)
+    +  Own delivery: Fiserv runs operations in India itself (its 10-K's Rupee hedge)  (+0.20 × 10%  =  +0.020)
+    -  Infosys Ltd. among the vendors of transaction processing to financial institutions it competes with  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Processing and services revenue growth     +2.9%     -7.0%   -9.9%  Clients consolidate or cut processing…
+  EPS growth (GAAP, continuing)       -43.2%    -38.0%   +5.2%  Acquisition interest and amortization…
+  Revenue growth                       +2.3%     +2.0%   -0.3%  Product and lending revenues fall
+  Operating margin change (GAAP)     -24.0bp  -390.0bp  -366.0bp  Fixed processing costs on lower volumes
+  Pre-tax margin change (GAAP)      -109.0bp  -940.0bp  -831.0bp  Acquisition debt and charges add to t…
+  Offshore: net effect on processing    +2.0/4    +1.0/4  -1.0/4  India-based vendors take account-proc…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$54  (model)  /  $44 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: Processing and services revenue growth went from +2.0% (Q3 2018) to +2.9% (Q4 2018; adjusted internal revenue growth +4.5% as stated);
+  the bear case needs EPS (-43.2% now) and sales
+  (+2.3% now) to give way as well. Account processing is contracted for years at a time; the bear needs bank
+  failures and lending volumes to reach the recurring base as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.87  (FY2019E: no EPS range for the year that excludes only one-offs (the Q4 2018 release's adjusted $3.39-3.52 also removes the recurring amortization of acquisition-related intangible assets: display only), FY18's GAAP $2.87 stands (the rollover rule))
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2009 12.1x, 2010 13.6x, 2011 14.6x, 2012 13.5x, 2013 16.3x, 2014 18.3x, 2015 23.4x, 2016 20.9x, 2017 18.4x, 2018 22.5x, 2019 24.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $52/share
+  Current $85 vs Updated EPP $52:  +65%  ⚠ far above floor — large drawdown room
+  Bear $44 vs Updated EPP $52:  -15%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Processing and services revenue growth             5.0       +2.1   BASE floor (vs +3 now)
+  EPS growth (GAAP, continuing)               -7.0      +36.2   BASE floor (vs -43 now)
+  Revenue growth                               9.0       +6.7   BASE floor (vs +2 now)
+  Operating margin change (GAAP)            -200.0     -176.0   BASE floor (vs -24 now)
+  Pre-tax margin change (GAAP)              -450.0     -341.0   BASE floor (vs -109 now)
+  Offshore: net effect on processing             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.87 × (1+7.4%)² = $3.31
+  At 20x P/E (conservative):  $66/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $66  (▼19 from $85)
+  Conservative total return:  -22% over 2yr  = -11%/yr
+
+  7.4% EPS growth is what is left once the premium multiple (29.7x)
+  mean-reverts to 20x. Breakeven at 20x needs FY2021E EPS of $4.27,
+  i.e. 22.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $68.43  –  $91.19  (at 74th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.97
+  1-sigma range (1yr):  $67  –  $104  ($85 ± 22%)
+  2-sigma range (1yr):  $48  –  $122
+  ────────────────────────────────────────────────────────────
+  Bear $44 requires:  ~2.2σ price move  (unusual — requires fundamental break)
+  A financial-institution processor with a 1.0 beta: the stock is +24% off its May
+  low while Processing and services revenue growth went from +2.0% (Q3 2018) to +2.9% (Q4 2018; adjusted internal revenue growth +4.5% as stated).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.87  15.4x  $     44    57.2%      3.6%   +53.6pp  EPS +0.0%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        3.43  20.4x  $     70    31.9%     12.6%   +19.3pp  EPS +9.4%/yr (FY19 internal growth guide + margin + buyback); P/E at its 10-yr median
+  BULL        3.87  24.7x  $     96     9.1%     44.0%   -34.8pp  EPS +16.1%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.51  27.5x  $    152     1.7%     39.8%   -38.1pp  EPS +38.5%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $59  /  Market EV: $113  /  Current: $85
+  Conservative EV (2yr, ④): $66 + $0.00 divs = $66 total value
+  Downside (→ Bear $44): 48.5%   Upside (→ Bull $96): 12.5%   Ratio B 3.89x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $85 the market needs $113 in two years —
+  above the BULL case. That is a market composite of 3.22 against a model
+  read of 1.37: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.89x     +65%    -1.85  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.81x     +65%    -1.52  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +65%    -2.14  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.12x     +65%    -1.79  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          5.55x     +65%    -1.92  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.89x     +65%    -1.55  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.89x     +42%    -1.85  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.89x     +65%    -1.64  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April) — the next read on processing and services revenues (+2.9% now) and internal growth (+4.5% now)
+  (2) Margins — operating -24.0bp in Q4 2018 (GAAP): integration synergies, lending volumes and amortization
+  (3) The FY19 outlook — no EPS range that excludes only one-offs: FY18's GAAP $2.87 stands; revenue growth 4.5-5% (FY19 internal revenue growth guide)
+  (4) Free cash flow — FY18 net cash provided by operating activities from continuing operations $1,552.0M less capital expenditures $360.0M (the statement of cash flows)
+  (5) Capital return at 30x — purchases of treasury stock $1,946.0M in 2018 (the statement of cash flows); no dividend: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $52  |  ADD below ~$60  |  TRIM above $96
+════════════════════════════════════════════════════════════════════════
+

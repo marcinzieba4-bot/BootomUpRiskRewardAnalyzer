@@ -1,0 +1,148 @@
+
+════════════════════════════════════════════════════════════════════════
+  DTE  ·  DTE Energy Company  ·  $94.03  ·  RETROSPECTIVE as of 2016-11-25
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.70  [OVERVALUED]
+  Point-in-time: 23 sources, latest published 2016-11-25; latest print Q3 2016 (Oct 26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenues, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric Utility (DTE El  $     5.5  $   5.5  $   5.8      +0.0      +0.3
+    -7.2% revenues in FY15
+  Gas Utility, non-utility  $     6.1  $   6.1  $   6.5      +0.0      +0.4
+    -22.5% revenues in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    11.6  $  11.6  $  12.3      +0.0      +0.7
+  FY2016E = FY15 $10.34B × (1 + 12.7%: no Q4 2016 revenue guide, Q3 2016 revenue as reported, applied to the year (no FY16 revenue guide)); split pro rata to FY15 operating revenues: the Electric segment (MD&A) and the rest of the consolidated total
+  Q3 2016 (Oct 26): total revenues $2.93B +12.7%; Electric Utility reported earnings +33.2%; Detroit Edison electric sales +10.9%;
+  operating margin 17.32% (+37.9bp); EPS $1.88 vs $1.47 (as reported)
+  the release's segment net income: DTE Electric +33.2% ($214M to $285M reported); DTE Electric's total electric sales +10.9% (12,778 to 14,175 GWh; the release prints no sales analysis: the Q3 2016 10-Q's 'Total DTE Electric Sales and Deliveries' (accepted the same day, during the session), the line the sales analysis's TOTAL SALES was); operating revenues +12.7% ($2,598M to $2,928M); operating income $440M to $507M; EPS: diluted EPS $1.88 vs $1.47 (operating $1.96 vs $1.40, which also excludes 'certain mark-to-market adjustments')
+  FY16: operating EPS guidance $5.09-5.35 (Q3 2016 release, 2016-10-26, display only): DTE Energy recently raised its 2016 operating earnings per share guidance to $5.09 to $5.35 from $4.91 to $5.19. — basis: operating EPS; the Q1 2016 release, the first to reconcile 2016's results, lists 'Certain mark to market adjustments' among the items its operating earnings exclude (a recurring mark: the Energy Trading accounting timing of mark to market, listed in every release since the Q4 2013 one), so the 2016 operating range leaves a recurring item out and is not the company's figure excluding only one-offs (the D, AEP and PEG reading); no reported (GAAP) range is published ('Reconciliations to the comparable reported earnings guidance are not provided'); no revenue or margin guide in numbers (BASE takes Q3 2016 revenue growth)
+
+  FY2016E EPS check:  $11.6B × 9.2% pre-tax × (1−24.2%) ÷ 0.180B  =  $4.49  (FY2016E: no EPS guide on a usable basis (the Q3 2016 release's operating range leaves a recurring mark-to-market adjustment out), FY15's $4.05 stands)
+  FY2018E BEAR check: $11.6B × 9.2% ÷ 0.180B  =  $4.48  (scenario $2.55)
+  FY2018E BULL check: $12.3B × 9.6% ÷ 0.180B  =  $4.96  (scenario $5.14)
+  Every 1pp of pre-tax margin ≈ $0.49 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Electric Utility earnings          -98.0%  ≥-40.0%   ≥17.0%   ≥85.0%    +33.2%  ▲ BULL  ███░
+  Electric sales (GWh)                -2.0%   ≥-2.0%   ≥-1.0%    ≥4.0%    +10.9%  ★ XBULL  ████
+  Revenue growth                      -8.0%    ≥0.0%    ≥8.0%   ≥28.0%    +12.7%  ▲ BULL  ███░
+  EPS growth                         -72.0%  ≥-37.0%   ≥-2.0%   ≥76.0%    +27.9%  ▲ BULL  ███░
+  Operating margin change           -860.0bp  ≥-590.0bp  ≥-310.0bp  ≥330.0bp   +37.9bp  ▲ BULL  ███░
+  Disruption theme: none live for a utility   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.05 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $94 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 3.05  →  Gap -0.70  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 revenue -16.0%, the Electric Utility segment's net income +2.6% ($542M), DTE Electric's electric sales and deliveries -0.9% (47,073 GWh); Q3 2016 operating margin 17.3% (+37.9bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 23.2x FY16E vs a 15.0x 10-yr median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no Q4 2016 revenue guide, Q3 2016 revenue as reported +12.7% vs a 3.9% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY15 year-end cash $0.037B, FY15 free cash flow $-0.11B (net cash from operating activities $1,911M less plant and equipment expenditures $1,817M utility and $203M non-utility), dividend $3.08 a year, dividends on common stock $501M and repurchases of common stock $-0M in 2015 (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Electric Utility earnings           +33.2%    -98.0%  -131.2%  Rate cases, weather, storms and the M…
+  Electric sales (GWh)                +10.9%     -2.0%  -12.9%  Load loss in the auto industry, weath…
+  Revenue growth                      +12.7%     -8.0%  -20.7%  Commodity prices, fuel recovery and d…
+  EPS growth                          +27.9%    -72.0%  -99.9%  Costs, disallowances and lost sales o…
+  Operating margin change            +37.9bp  -860.0bp  -897.9bp  Fuel, O&M and interest outrun revenue
+  Disruption theme: none live for a utility    +2.0/4    +1.0/4  -1.0/4  No disruption theme is live for an el…
+
+  Bear composite:  1.20  →  Bear scenario price: ~$44  (model)  /  $30 (defined)
+  Bear probability (proxy model):  4.4%
+
+  KEY TRIGGER: the Electric Utility segment's reported earnings went from +36.4% (Q2 2016) to +33.2% (Q3 2016);
+  the bear case needs a regulatory, weather and load-loss squeeze that the operating margin (+37.9bp now)
+  and Detroit Edison's electric sales (+10.9% now) no longer absorb.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.05  (FY2016E: no EPS guide on a usable basis (the Q3 2016 release's operating range leaves a recurring mark-to-market adjustment out), FY15's $4.05 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2006 16.1x, 2007 15.6x, 2008 10.5x, 2009 7.2x, 2010 11.5x, 2011 11.7x, 2012 13.4x, 2013 16.1x, 2014 12.8x, 2015 18.2x, 2016 19.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $53/share
+  Current $94 vs Updated EPP $53:  +79%  ⚠ far above floor — large drawdown room
+  Bear $30 vs Updated EPP $53:  -43%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Electric Utility earnings                  -40.0      -73.2   BASE floor (vs +33 now)
+  Electric sales (GWh)                        -2.0      -12.9   BASE floor (vs +11 now)
+  Revenue growth                               0.0      -12.7   BASE floor (vs +13 now)
+  EPS growth                                 -37.0      -64.9   BASE floor (vs +28 now)
+  Operating margin change                   -590.0     -627.9   BASE floor (vs +38 now)
+  Disruption theme: none live for a utility             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.05 × (1+10.6%)² = $4.96
+  At 15x P/E (conservative):  $74/share
+  + Cumul. dividends (2yr):  +$6.34/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $74  (▼20 from $94)
+  Conservative total return:  -14% over 2yr  = -7%/yr
+
+  10.6% EPS growth is what is left once the premium multiple (23.2x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2018E EPS of $5.85,
+  i.e. 20.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $77.35  –  $100.45  (at 72th pct of range)
+  Annual dividend:      $3.08/share  (yield 3.3%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 0.41
+  1-sigma range (1yr):  $78  –  $110  ($94 ± 18%)
+  2-sigma range (1yr):  $61  –  $127
+  ────────────────────────────────────────────────────────────
+  Bear $30 requires:  ~3.9σ price move  (unusual — requires fundamental break)
+  A utility holding company with a 0.4 beta: the stock is +20% off its December
+  low while the Electric Utility segment's reported earnings went from +36.4% (Q2 2016) to +33.2% (Q3 2016).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.55  11.9x  $     30     4.4%      1.2%    +3.1pp  EPS -20.6%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE        5.14  15.0x  $     77    15.2%      4.3%   +10.9pp  EPS +12.6%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        5.14  17.9x  $     92    53.1%     15.0%   +38.1pp  EPS +12.6%/yr (FY06-FY15 CAGR); P/E holds its 75th pct
+  XBULL       5.24  20.6x  $    108    27.3%     79.5%   -52.2pp  EPS +13.8%/yr (best 2-yr run FY06-FY15); P/E at its 90th pct
+
+  Proxy EV (2yr): $91  /  Market EV: $103  /  Current: $94
+  Conservative EV (2yr, ④): $74 + $6.34 divs = $81 total value
+  Downside (→ Bear $30): 68.1%   Upside (→ Bull $92): -2.2%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $94 the market needs $124 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 3.05: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +79%    -0.70  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     5.10x     +79%    -0.72  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +79%    -0.75  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         64.98x     +79%    -0.88  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +79%    -0.72  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +79%    -0.40  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +45%    -0.70  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +79%    -0.70  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (February) — the next read on the Electric Utility segment's earnings (+33.2% now); no revenue guide in numbers to read it against
+  (2) Operating margin — +37.9bp in Q3 2016: fuel, purchased power and gas, O&M, depreciation and asset gains or losses against revenue
+  (3) The FY16 operating EPS guidance ($5.09-5.35, Q3 2016 release) — display only: it leaves a recurring mark-to-market adjustment out, so FY15's $4.05 anchors the multiple
+  (4) DTE Electric's electric sales — +10.9% in Q3 2016 (12,778 to 14,175 GWh): the Michigan economy and the auto industry, weather and Electric Choice
+  (5) Capital return at 23x — dividends on common stock $501M and repurchases of common stock $-0M in 2015 (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $53  |  ADD below ~$65  |  TRIM above $92
+════════════════════════════════════════════════════════════════════════
+

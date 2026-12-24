@@ -1,0 +1,51 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "KO",
+ "as_of": "2025-05-16",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (KO, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2025-11-14",
+   "price": 71.16,
+   "dividends": 1.02,
+   "total_return_pct": 0.3,
+   "benchmark_total_return_pct": 13.7,
+   "excess_pct": -13.4,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2026-05-15",
+   "price": 80.82,
+   "dividends": 2.06,
+   "total_return_pct": 15.1,
+   "benchmark_total_return_pct": 25.6,
+   "excess_pct": -10.5,
+   "hurdle_pct": 15.0
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-11-16",
+   "price": 99.48
+  },
+  "low": {
+   "date": "2025-09-26",
+   "price": 65.67
+  },
+  "max_drawdown_pct": -9.2,
+  "return_to_avg_price_m12_m24_pct": 22.5
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Coca-Cola: global beverage brand system",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

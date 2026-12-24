@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  PSX  ·  Phillips 66  ·  $76.29  ·  RETROSPECTIVE as of 2014-01-03
+  Signal: ✕ AVOID   Ratio B: 5.49x   Adj gap: -0.09  [FAIRLY VALUED]
+  Point-in-time: 9 sources, latest published 2014-01-03; latest print Q3 2013 (2013-10-30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenues, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  R&M                       $ 178.317  $178.317  $197.286    +0.000    +18.969
+    -7.7% revenues in 2012
+  Midstream                 $   6.322  $ 6.322  $ 6.995    +0.000    +0.673
+    -25.7% revenues in 2012
+  Chemicals                 $   0.011  $ 0.011  $ 0.013    +0.000    +0.002
+    +0.0% revenues in 2012
+  Corporate and Other       $   0.013  $ 0.013  $ 0.015    +0.000    +0.002
+    +333.3% revenues in 2012
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $ 184.663  $184.663  $204.309    +0.000    +19.646
+  FY2013E = FY12 $179.460B × (1 + 2.9%: no FY13 revenue guide in numbers: the Q3 2013 growth as reported (+2.9%) on FY12 (display)); split pro rata to 2012 sales and other operating revenues by segment (the FY2012 10-K's segment note)
+  Q3 2013 (2013-10-30): sales and other operating revenues $44.201B +2.9%; refinery production
+  +0.7%, marketing petroleum products sales +3.7%, CPChem volumes +2.8%;
+  pre-tax margin 1.87% (-383.4bp); EPS $0.87 vs $2.51 (GAAP)
+  Activity: refinery production 2,312 thousand barrels a day, marketing petroleum products sales 2,175, CPChem 5,504 million pounds; the quarter's adjusted EPS $0.87 (special items out)
+  FY13 outlook (Q3 2013 release): no revenue, EPS or margin guide in numbers
+
+  FY2013E EPS check:  $184.663B × 3.7% pre-tax × (1−37.7%) ÷ 0.615B  =  $6.91  (FY2013E: no EPS guide in a filing (Q3 2013 release), so FY12's adjusted $8.46 (GAAP $6.48) stands (the rollover rule))
+  FY2015E BEAR check: $184.663B × 3.7% ÷ 0.615B  =  $6.91  (scenario $0.27)
+  FY2015E BULL check: $204.309B × 4.1% ÷ 0.615B  =  $8.47  (scenario $12.02)
+  Every 1pp of pre-tax margin ≈ $1.87 EPS ≈ $13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Refinery production                 -4.0%   ≥-2.0%   ≥-1.0%    ≥0.0%     +0.7%  ★ XBULL  ████
+  Petroleum product sales             +2.0%    ≥2.0%    ≥3.0%    ≥3.0%     +3.7%  ★ XBULL  ████
+  Revenue growth                     -95.0%  ≥-34.0%   ≥27.0%   ≥34.0%     +2.9%  ◦ BASE  ██░░
+  CPChem marketed volumes             -1.0%    ≥3.0%    ≥7.0%   ≥11.0%     +2.8%  ⚠ BEAR  █░░░
+  Pre-tax margin change             -100.0bp  ≥10.0bp  ≥130.0bp  ≥250.0bp  -383.4bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   2.39 / 4.00  (back-solved from $76 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.30  →  Gap -0.09  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY12 sales -8.5%; Q3 refinery production +0.7%, sales +2.9%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 9.0x FY13E vs a 6.8x 1.7-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q3 2013 sales and other operating revenues growth, as reported +2.9% vs a 23.2% 5-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY12 free cash flow $2.58B, dividend $1.56 a year; no share counts of its own two years apart yet: no net buyback in BASE; pending, text only: the Phillips Specialty Products Inc. (PSPI) agreement (PSX10, 2013-12-31: 'Phillips 66 will exchange all of its common stock in Phillips Specialty Products Inc. ("PSPI") for approximately 19 million shares of Phillips 66 common stock owned by Berkshire Hathaway.')  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Refinery production                  +0.7%     -4.0%   -4.7%  Turnarounds and weak margins idle ref…
+  Petroleum product sales              +3.7%     +2.0%   -1.7%  Fuel demand falls and marketing outle…
+  Revenue growth                       +2.9%    -95.0%  -97.9%  Crude and product prices fall together
+  CPChem marketed volumes              +2.8%     -1.0%   -3.8%  Petrochemical demand follows industry…
+  Pre-tax margin change             -383.4bp  -100.0bp  +283.4bp  Crude discounts and crack spreads narrow
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a ref…
+
+  Bear composite:  1.20  →  Bear scenario price: ~$24  (model)  /  $1 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: refinery production growth went from +1.7% (Q2 2013) to +0.7% (Q3 2013);
+  the bear case needs sales (revenues +2.9% now) and the pre-tax
+  margin (-383.4bp now) to give way as well. Refining margins, crude discounts and natural gas liquids
+  prices set the cycle; one quarter's special items do not.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.46  (FY2013E: no EPS guide in a filing (Q3 2013 release), so FY12's adjusted $8.46 (GAAP $6.48) stands (the rollover rule))
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2012 3.5x, 2013 6.0x, 2014 9.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $51/share
+  Current $76 vs Updated EPP $51:  +50%  ⚠ far above floor — large drawdown room
+  Bear $1 vs Updated EPP $51:  -98%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Refinery production                         -2.0       -2.7   BASE floor (vs +1 now)
+  Petroleum product sales                      2.0       -1.7   BASE floor (vs +4 now)
+  Revenue growth                             -34.0      -36.9   BASE floor (vs +3 now)
+  CPChem marketed volumes                      3.0       +0.2   BASE floor (vs +3 now)
+  Pre-tax margin change                       10.0     +393.4   BASE floor (vs -383 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.46 × (1+0.9%)² = $8.61
+  At 6x P/E (conservative):  $52/share
+  + Cumul. dividends (2yr):  +$3.21/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $52  (▼25 from $76)
+  Conservative total return:  -28% over 2yr  = -14%/yr
+
+  0.9% EPS growth is what is left once the premium multiple (9.0x)
+  mean-reverts to 6x. Breakeven at 6x needs FY2015E EPS of $12.18,
+  i.e. 20.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $50.12  –  $77.32  (at 96th pct of range)
+  Annual dividend:      $1.56/share  (yield 2.0%)
+  Realized vol:         28% annualized (52-week, 251 daily returns)
+  Beta vs broad market: 1.48
+  1-sigma range (1yr):  $55  –  $98  ($76 ± 28%)
+  2-sigma range (1yr):  $34  –  $119
+  ────────────────────────────────────────────────────────────
+  Bear $1 requires:  ~3.5σ price move  (unusual — requires fundamental break)
+  A refining, midstream and chemicals company with a 1.5 beta: the stock is +51% off its January
+  low while refinery production growth went from +1.7% (Q2 2013) to +0.7% (Q3 2013).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.27   4.0x  $      1     9.3%     11.3%    -2.0pp  EPS -82.1%/yr (worst year FY08-FY12 ex-FY10, capped at 0%); P/E to its 10th pct
+  BASE        8.96   6.8x  $     61    32.4%     39.4%    -7.1pp  EPS +2.9%/yr (Q3 sales growth + margin + buyback); P/E at its 1.7-yr median
+  BULL       12.02   7.5x  $     90    49.1%     41.4%    +7.6pp  EPS +19.2%/yr (FY08-FY12 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      63.84   7.9x  $    504     9.3%      7.8%    +1.4pp  EPS +174.7%/yr (best 2-yr run FY08-FY12 ex-FY10, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $111  /  Market EV: $101  /  Current: $76
+  Conservative EV (2yr, ④): $52 + $3.21 divs = $55 total value
+  Downside (→ Bear $1): 98.7%   Upside (→ Bull $90): 18.0%   Ratio B 5.49x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $76 the market needs $101 in two years —
+  above the BULL case. That is a market composite of 2.39 against a model
+  read of 2.30: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       5.49x     +50%    -0.09  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     4.02x     +50%    +0.02  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    13.19x     +50%    -0.21  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.51x     +50%    -0.05  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          7.03x     +50%    -0.13  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             5.49x     +50%    +0.21  MODESTLY UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 5.49x      +0%    +0.01  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    5.49x     +50%    +0.01  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2013 results (the release date was not yet public) — the next read on refinery production (+0.7% now) and refining margins; no guide to read it against
+  (2) Pre-tax margin — -383.4bp in Q3 2013: crude discounts, crack spreads and special items move it
+  (3) The FY13 outlook — no revenue, EPS or margin guide in numbers in a filing
+  (4) Free cash flow — FY12 $2.58B: operating cash flow less capital expenditures and investments
+  (5) Capital return at 9x — a dividend of $1.56 a year ($0.39 a quarter) and another $1.0 billion of repurchases authorized beside the $2.0 billion program (PSX8, 2013-07-31): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $51  |  ADD below ~$52  |  TRIM above $90
+════════════════════════════════════════════════════════════════════════
+

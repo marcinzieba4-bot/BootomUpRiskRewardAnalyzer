@@ -1,0 +1,271 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "JNJ",
+ "company": "Johnson & Johnson",
+ "as_of": "2026-02-06",
+ "price_date": "2026-02-06",
+ "price": 239.99,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Johnson & Johnson and its subsidiaries (the Company) have approximately 138,100 employees worldwide engaged in the research and development, manufacture and sale of a broad range of products in the healthcare field.' (FY2024 10-K); 'The Company is organized into two business segments: Innovative Medicine and MedTech.' (FY2024 10-K); 'Sales of the Company’s largest product, collectively DARZALEX (daratumumab) and DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), accounted for approximately 13.1% of the Company's total revenues for fiscal 2024.' (FY2024 10-K); 'Sales of the Company’s second largest product, STELARA (ustekinumab) accounted for approximately 11.7% of the Company's total revenues for fiscal 2024.' (FY2024 10-K); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no health care products business, and the FY2024 10-K does not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope (physical retail, malls, grocery, distribution) names the retailers and distributors a maker of health care products sells through, not the maker (the PG channel reading); the FY2024 10-K, the Consumer Health business separated, does not contain the words 'e-commerce', 'eCommerce' or 'online'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: its scope (linear TV networks and pay-TV bundles) names no health care products business, and the FY2024 10-K does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: its scope (oil, gas and coal reserves and refining) names no health care products business, which holds no reserves or refinery; its climate words are a risk to the business itself: 'Climate change resulting from increased concentrations of carbon dioxide and other greenhouse gases in the atmosphere could present risks to our operations' (Item 1A); EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', live 2020-01-01): out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no health care products business, and the FY2024 10-K does not contain the words 'electric vehicle'; CRYPTO ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', live 2020-10-21): out of scope: its scope (payments networks, banks, exchanges, remittance) names no health care products business, and the FY2024 10-K does not contain 'crypto', 'blockchain', 'bitcoin' or 'digital currency'; GENAI ('generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', live 2022-11-30): out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content) names no health care products business; the FY2024 10-K's AI words are a regulatory and technology risk the company bears, not a substitute for its products: 'as a result of the broad scale release and availability of Artificial Intelligence (AI) technologies such as generative AI, a global trend towards more comprehensive and nuanced regulation' (Item 1A); GLP1 ('GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', live 2023-08-08): in scope (its scope names cardio devices, and the MedTech segment sells cardiovascular devices), but off the watch list: the FY2024 10-K does not contain 'GLP-1', 'obesity', 'weight loss' or 'bariatric', so no company filing acknowledges it (the PEP, MNST, ABT and BSX GLP1 rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Johnson & Johnson and its subsidiaries (the Company) have approximately 138,100 employees worldwide engaged in the research and development, manufacture and sale of a broad range of products in the healthcare field.' (FY2024 10-K); 'The Company is organized into two business segments: Innovative Medicine and MedTech.' (FY2024 10-K); 'Sales of the Company’s largest product, collectively DARZALEX (daratumumab) and DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), accounted for approximately 13.1% of the Company's total revenues for fiscal 2024.' (FY2024 10-K); 'Sales of the Company’s second largest product, STELARA (ustekinumab) accounted for approximately 11.7% of the Company's total revenues for fiscal 2024.' (FY2024 10-K); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no health care products business, and the FY2024 10-K does not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope (physical retail, malls, grocery, distribution) names the retailers and distributors a maker of health care products sells through, not the maker (the PG channel reading); the FY2024 10-K, the Consumer Health business separated, does not contain the words 'e-commerce', 'eCommerce' or 'online'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: its scope (linear TV networks and pay-TV bundles) names no health care products business, and the FY2024 10-K does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: its scope (oil, gas and coal reserves and refining) names no health care products business, which holds no reserves or refinery; its climate words are a risk to the business itself: 'Climate change resulting from increased concentrations of carbon dioxide and other greenhouse gases in the atmosphere could present risks to our operations' (Item 1A); EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', live 2020-01-01): out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no health care products business, and the FY2024 10-K does not contain the words 'electric vehicle'; CRYPTO ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', live 2020-10-21): out of scope: its scope (payments networks, banks, exchanges, remittance) names no health care products business, and the FY2024 10-K does not contain 'crypto', 'blockchain', 'bitcoin' or 'digital currency'; GENAI ('generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', live 2022-11-30): out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content) names no health care products business; the FY2024 10-K's AI words are a regulatory and technology risk the company bears, not a substitute for its products: 'as a result of the broad scale release and availability of Artificial Intelligence (AI) technologies such as generative AI, a global trend towards more comprehensive and nuanced regulation' (Item 1A); GLP1 ('GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', live 2023-08-08): in scope (its scope names cardio devices, and the MedTech segment sells cardiovascular devices), but off the watch list: the FY2024 10-K does not contain 'GLP-1', 'obesity', 'weight loss' or 'bariatric', so no company filing acknowledges it (the PEP, MNST, ABT and BSX GLP1 rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.90x; +9% to EPP floor; model-vs-market gap +0.50; conservative 2yr +33%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.9,
+  "ratio_b_fmt": "0.90x",
+  "epp": 220.6,
+  "epp_gap_pct": 8.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": 0.294,
+  "adj_composite": 2.643,
+  "market_composite": 2.14,
+  "adj_gap": 0.5,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 32.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.91,
+    "pe": 17.6,
+    "price": 139,
+    "desc": "EPS -15.3%/yr (worst year FY15-FY25 ex-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 12.79,
+    "pe": 25.1,
+    "price": 321,
+    "desc": "EPS +7.7%/yr (FY26 guide + margin + buyback); P/E at its 10-yr ex-FY17 median"
+   },
+   "BULL": {
+    "eps": 12.79,
+    "pe": 27.5,
+    "price": 352,
+    "desc": "EPS +7.7%/yr (FY15-FY25 ex-FY17 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 23.4,
+    "pe": 29.4,
+    "price": 688,
+    "desc": "EPS +45.6%/yr (best 2-yr run FY15-FY25 ex-FY17); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.9,
+   "epp_gap_pct": 8.8,
+   "adj_gap": 0.5,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 32.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.46,
+   "epp_gap_pct": 8.8,
+   "adj_gap": 0.84,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.52,
+   "epp_gap_pct": 8.8,
+   "adj_gap": 0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 32.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.79,
+   "epp_gap_pct": 8.8,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 32.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.04,
+   "epp_gap_pct": 8.8,
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 32.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.9,
+   "epp_gap_pct": 8.8,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 32.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.9,
+   "epp_gap_pct": -5.4,
+   "adj_gap": 0.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 32.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.9,
+   "epp_gap_pct": 8.8,
+   "adj_gap": 0.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 32.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "JNJ (retrospective, 2026-02-06) ◎ ACCUMULATE — Ratio B 0.90x (42.1% downside to Bear $139 / +46.7% upside to Bull $352) | Adj composite 2.64 vs market 2.14: gap +0.50 [UNDERVALUED] | +9% above the EPP floor $221 (20x FY26E $11.03) | Conservative 2-yr case: +32.8% total (+16.4%/yr) | At 21.8x FY26E the 15% hurdle price $317 sits at or below the BASE case; U.S. sales +7.5% in Q4 2025, forward revenues +5.7-6.7% (FY26 sales guide, operational growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "JJ91",
+   "published": "2020-02-19",
+   "filed": "2020-02-18 16:34 ET, after the close",
+   "title": "Johnson & Johnson FY2019 10-K (Item 6, Selected Financial Data, and Item 8, the financial statements; no Exhibit 13 is filed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040620000010/form10-k20191229.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); Item 6: Summary of Operations and Statistical Data; statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ96",
+   "published": "2021-02-23",
+   "filed": "2021-02-22 16:36 ET, after the close",
+   "title": "Johnson & Johnson FY2020 10-K (Item 6 reserved; Item 8, the financial statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040621000008/jnj-20210103.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ102",
+   "published": "2022-02-18",
+   "filed": "2022-02-17 16:06 ET, after the close",
+   "title": "Johnson & Johnson FY2021 10-K (Item 6 reserved; Item 8, the financial statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040622000022/jnj-20220102.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, segments, largest products); statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ108",
+   "published": "2023-02-17",
+   "filed": "2023-02-16 16:01 ET, after the close",
+   "title": "Johnson & Johnson FY2022 10-K (Item 6 reserved; Item 8, the financial statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000016/jnj-20230101.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, segments, largest products); statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ115",
+   "published": "2024-02-20",
+   "filed": "2024-02-16 16:12 ET, after the close",
+   "title": "Johnson & Johnson FY2023 10-K (Item 6 reserved; Item 8, the financial statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000013/jnj-20231231.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, segments, largest products); statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ121",
+   "published": "2025-02-14",
+   "filed": "2025-02-13 16:07 ET, after the close",
+   "title": "Johnson & Johnson FY2024 10-K (Item 6 reserved; Item 8, the financial statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/jnj-20241229.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, segments, largest products); statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ120",
+   "published": "2025-01-22",
+   "filed": "2025-01-22 06:35 ET, before the open",
+   "title": "Johnson & Johnson Q4 2024 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000003/a2024q4exhibit991.htm",
+   "supports": "Q4 2024: condensed consolidated statement of earnings (sales to customers $22,520M vs $21,395M, cost of products sold $7,128M, earnings before provision for taxes on income $3,887M, GAAP diluted EPS $1.41), supplementary sales data (U.S., international, worldwide operational growth +6.7%); FY2025 guide: adjusted EPS $10.50-10.70, estimated reported sales $89.2-90.0 billion (operational growth +2.5% to +3.5%)"
+  },
+  {
+   "id": "JJ122",
+   "published": "2025-04-15",
+   "filed": "2025-04-15 08:14 ET, before the open",
+   "title": "Johnson & Johnson Q1 2025 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000110/a2025q1exhibit991.htm",
+   "supports": "Q1 2025: condensed consolidated statement of earnings (sales to customers $21,893M vs $21,383M, cost of products sold $7,357M, earnings before provision for taxes on income $13,631M, GAAP diluted EPS $4.54), supplementary sales data (U.S., international, worldwide operational growth +4.2%); FY2025 guide: adjusted EPS $10.50-10.70, estimated reported sales $91.0-91.8 billion (operational growth +3.3% to +4.3%); the quarterly dividend rate $1.300 (the April increase, first stated here)"
+  },
+  {
+   "id": "JJ123",
+   "published": "2025-07-16",
+   "filed": "2025-07-16 08:06 ET, before the open",
+   "title": "Johnson & Johnson Q2 2025 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000170/a2025q2exhibit991.htm",
+   "supports": "Q2 2025: condensed consolidated statement of earnings (sales to customers $23,743M vs $22,447M, cost of products sold $7,628M, earnings before provision for taxes on income $6,491M, GAAP diluted EPS $2.29), supplementary sales data (U.S., international, worldwide operational growth +4.6%); FY2025 guide: adjusted EPS $10.80-10.90, estimated reported sales $93.2-93.6 billion (operational growth +4.5% to +5.0%)"
+  },
+  {
+   "id": "JJ124",
+   "published": "2025-10-14",
+   "filed": "2025-10-14 07:22 ET, before the open",
+   "title": "Johnson & Johnson Q3 2025 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000201/a2025q3exhibit991.htm",
+   "supports": "Q3 2025: condensed consolidated statement of earnings (sales to customers $23,993M vs $22,471M, cost of products sold $7,303M, earnings before provision for taxes on income $7,493M, GAAP diluted EPS $2.12), supplementary sales data (U.S., international, worldwide operational growth +5.4%); FY2025 guide: adjusted EPS $10.80-10.90, estimated reported sales $93.5-93.9 billion (operational growth +4.8% to +5.3%)"
+  },
+  {
+   "id": "JJ125",
+   "published": "2026-01-21",
+   "filed": "2026-01-21 07:46 ET, before the open",
+   "title": "Johnson & Johnson Q4 2025 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000002/a2025q4exhibit991.htm",
+   "supports": "Q4 2025: condensed consolidated statement of earnings (sales to customers $24,564M vs $22,520M, cost of products sold $7,968M, earnings before provision for taxes on income $4,966M, GAAP diluted EPS $2.10), supplementary sales data (U.S., international, worldwide operational growth +7.1%); FY2026 guide: adjusted EPS $11.43-11.63, estimated reported sales $100.0-101.0 billion (operational growth +5.7% to +6.7%)"
+  },
+  {
+   "id": "JJ72",
+   "published": "2017-02-28",
+   "filed": "2017-02-27 16:52 ET, after the close",
+   "title": "Johnson & Johnson FY2016 10-K (Item 6, Selected Financial Data, and Item 8, the financial statements; no Exhibit 13 is filed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040617000006/form10-k20170101.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); Items 6 and 8: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ84",
+   "published": "2019-02-21",
+   "filed": "2019-02-20 16:40 ET, after the close",
+   "title": "Johnson & Johnson FY2018 10-K (Item 6, Selected Financial Data, and Item 8, the financial statements; no Exhibit 13 is filed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040619000009/form10-k20181230.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); Item 6: Summary of Operations and Statistical Data; statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "W0",
+   "published": "2026-02-06",
+   "title": "Yahoo Finance daily prices, JNJ and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/JNJ/history",
+   "supports": "close $239.99 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY17 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,214 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SNW",
+ "company": "sanofi-aventis",
+ "as_of": "2009-09-25",
+ "price_date": "2009-09-25",
+ "price": 50.63,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); pharmaceutical signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a global pharmaceutical group engaged in the research, development, manufacture and marketing of healthcare products.' (FY2008 20-F, Item 4); its words on generics: 'Generic versions of some of our products may be approved for sale in one or more of their major markets' and 'We also face competition from generic drugs that enter the market when our patent protection or regulatory exclusivity expires'; the FY2008 20-F nowhere calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are a global pharmaceutical group engaged in the research, development, manufacture and marketing of healthcare products.' (FY2008 20-F, Item 4); its words on generics: 'Generic versions of some of our products may be approved for sale in one or more of their major markets' and 'We also face competition from generic drugs that enter the market when our patent protection or regulatory exclusivity expires'; the FY2008 20-F nowhere calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.63x; -4% to EPP floor; model-vs-market gap +0.71; conservative 2yr +42%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.63,
+  "ratio_b_fmt": "0.63x",
+  "epp": 52.92,
+  "epp_gap_pct": -4.3,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.15,
+  "sca": 0.27,
+  "adj_composite": 2.62,
+  "market_composite": 1.91,
+  "adj_gap": 0.71,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 42.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.68,
+    "pe": 15.2,
+    "price": 26,
+    "desc": "EPS -24.4%/yr (worst year FY04-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.82,
+    "pe": 23.2,
+    "price": 65,
+    "desc": "EPS -2.1%/yr (Q2 sales ex-FX + margin + buyback); P/E at its 5.7-yr median"
+   },
+   "BULL": {
+    "eps": 3.42,
+    "pe": 26.3,
+    "price": 90,
+    "desc": "EPS +7.9%/yr (FY04-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.81,
+    "pe": 40.4,
+    "price": 275,
+    "desc": "EPS +52.2%/yr (best 2-yr run FY04-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.63,
+   "epp_gap_pct": -4.3,
+   "adj_gap": 0.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.27,
+   "epp_gap_pct": -4.3,
+   "adj_gap": 1.0,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.9,
+   "epp_gap_pct": -4.3,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 42.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.58,
+   "epp_gap_pct": -4.3,
+   "adj_gap": 0.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.7,
+   "epp_gap_pct": -4.3,
+   "adj_gap": 0.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.63,
+   "epp_gap_pct": -4.3,
+   "adj_gap": 1.01,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.63,
+   "epp_gap_pct": -18.0,
+   "adj_gap": 0.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.63,
+   "epp_gap_pct": -4.3,
+   "adj_gap": 0.87,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "SNW (retrospective, 2009-09-25) ◉ BUY — Ratio B 0.63x (48.6% downside to Bear €26 / +77.8% upside to Bull €90) | Adj composite 2.62 vs market 1.91: gap +0.71 [UNDERVALUED] | -4% above the EPP floor €53 (18x FY09E €2.94) | Conservative 2-yr case: +42.5% total (+21.3%/yr) | At 17.2x FY09E the 15% hurdle price €67 sits between the BASE and BULL cases; U.S. sales +5.4% in Q2 2009, forward revenues +6.5% (no FY09 sales guide, Q2 2009 sales growth ex-exchange); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SW4",
+   "published": "2007-04-03",
+   "filed": "accepted 2007-04-03 15:25 Paris time, during the session",
+   "title": "sanofi-aventis FY2006 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312507072848/d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW5",
+   "published": "2008-03-07",
+   "filed": "accepted 2008-03-07 14:52 Paris time, during the session",
+   "title": "sanofi-aventis FY2007 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312508049502/d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW6",
+   "published": "2009-03-05",
+   "filed": "accepted 2009-03-04 21:11 Paris time, after the close",
+   "title": "sanofi-aventis FY2008 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312509044756/d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW17",
+   "published": "2009-02-11",
+   "filed": "release dated 2009-02-11, no hour given, so used from the next trading day",
+   "title": "sanofi-aventis Q4 2008 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312509025204/dex991.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "SW18",
+   "published": "2009-04-29",
+   "filed": "release dated 2009-04-29, no hour given, so used from the next trading day",
+   "title": "sanofi-aventis Q1 2009 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312509091665/dex994.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "SW19",
+   "published": "2009-07-29",
+   "filed": "release dated 2009-07-29, no hour given, so used from the next trading day",
+   "title": "sanofi-aventis Q2 2009 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312509158110/dex991.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "W0",
+   "published": "2009-09-25",
+   "title": "Yahoo Finance daily prices, SAN.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SAN.PA/history",
+   "supports": "close €50.63 as traded on AS_OF, 52-week range, realized vol, beta, the 5.7-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  MPC  ·  Marathon Petroleum Corporation  ·  $79.25  ·  RETROSPECTIVE as of 2014-10-17
+  Signal: ✕ AVOID   Ratio B: 3.31x   Adj gap: -0.08  [FAIRLY VALUED]
+  Point-in-time: 13 sources, latest published 2014-10-17; latest print Q2 2014 (2014-07-31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Refining & Marketing      $  89.463  $89.463  $105.781    +0.000    +16.318
+    +26.0% revenues in 2013
+  Speedway                  $  15.121  $15.121  $17.879    +0.000    +2.758
+    +1.6% revenues in 2013
+  Pipeline Transportation   $   0.083  $ 0.083  $ 0.098    +0.000    +0.015
+    +1.3% revenues in 2013
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $ 104.667  $104.667  $123.758    +0.000    +19.091
+  FY2014E = FY13 $100.160B × (1 + 4.5%: no FY14 revenue guide in numbers: the Q2 2014 growth as reported (+4.5%) on FY13 (display)); split pro rata to 2013 revenues from customers by segment (the FY2013 10-K's segment note)
+  Q2 2014 (2014-07-31): revenues $26.844B +4.5%; refinery throughputs
+  -1.7%, Speedway gallons +3.2%, pipeline volumes -6.2%;
+  pre-tax margin 4.92% (+135.8bp); EPS $2.95 vs $1.83 (GAAP)
+  Activity: refinery throughputs 1,832 thousand barrels a day, Speedway gasoline and distillate sales 806 million gallons, pipeline volumes 2,152 thousand barrels a day; the release publishes no adjusted EPS; it says: 'Second-quarter 2014 earnings included pretax pension settlement expenses of $5 million, compared with $60 million for the second quarter of 2013.'
+  FY14 outlook (Q2 2014 release): no revenue, EPS or margin guide in numbers
+
+  FY2014E EPS check:  $104.667B × 3.2% pre-tax × (1−34.3%) ÷ 0.289B  =  $7.71  (FY2014E: no EPS guide in a filing (Q2 2014 release), so FY13's adjusted $6.84 (GAAP $6.64) stands (the rollover rule))
+  FY2016E BEAR check: $104.667B × 3.2% ÷ 0.255B  =  $8.75  (scenario $0.93)
+  FY2016E BULL check: $123.758B × 3.6% ÷ 0.255B  =  $11.62  (scenario $8.37)
+  Every 1pp of pre-tax margin ≈ $2.38 EPS ≈ $24/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Refinery throughputs                -8.0%    ≥0.0%    ≥8.0%   ≥16.0%     -1.7%  ⚠ BEAR  █░░░
+  Speedway fuel volumes               +0.0%    ≥1.0%    ≥1.0%    ≥2.0%     +3.2%  ★ XBULL  ████
+  Revenue growth                     -68.0%  ≥-30.0%    ≥8.0%   ≥37.0%     +4.5%  ◦ BASE  ██░░
+  Pipeline volumes                   -10.0%   ≥-5.0%    ≥0.0%    ≥5.0%     -6.2%  ⚠ BEAR  █░░░
+  Pre-tax margin change             -220.0bp  ≥-140.0bp  ≥-60.0bp  ≥10.0bp  +135.8bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   2.29 / 4.00  (back-solved from $79 + 15% hurdle)
+  SCA adjustment:    -0.04  ·  EPP-distance adj -0.10  →  Adj composite 2.21  →  Gap -0.08  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenues +21.8%; Q2 refinery throughputs -1.7%, revenues +4.5%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 11.6x FY14E vs a 9.9x 3.3-yr median (67th percentile of its own range)  (-0.28 × 25%  =  -0.070)
+    -  Growth vs own history: Q2 2014 revenue growth, as reported +4.5% vs a 18.1% 7-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY13 free cash flow $2.20B, dividend $2.00 a year; net share change in BASE; closed, text only: the Hess retail operations purchase (MPC24, 2014-10-06: 'Buyer paid approximately $2.82 billion in cash, subject to post-closing adjustments, in total consideration for the Acquisition, which was funded by a combination of cash on hand and debt financing.')  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Refinery throughputs                 -1.7%     -8.0%   -6.3%  Turnarounds and weak margins idle ref…
+  Speedway fuel volumes                +3.2%     +0.0%   -3.2%  Fuel demand falls and stores are sold
+  Revenue growth                       +4.5%    -68.0%  -72.5%  Crude and product prices fall together
+  Pipeline volumes                     -6.2%    -10.0%   -3.8%  Crude and product flows leave the system
+  Pre-tax margin change             +135.8bp  -220.0bp  -355.8bp  Crude discounts and crack spreads narrow
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a ref…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$31  (model)  /  $4 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: refinery throughput growth went from -1.3% (Q1 2014) to -1.7% (Q2 2014);
+  the bear case needs sales (revenues +4.5% now) and the pre-tax
+  margin (+135.8bp now) to give way as well. Refining margins and crude oil differentials set the
+  cycle; one quarter's special items do not.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.84  (FY2014E: no EPS guide in a filing (Q2 2014 release), so FY13's adjusted $6.84 (GAAP $6.64) stands (the rollover rule))
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2011 4.0x, 2012 3.2x, 2013 8.8x, 2014 11.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $41/share
+  Current $79 vs Updated EPP $41:  +93%  ⚠ far above floor — large drawdown room
+  Bear $4 vs Updated EPP $41:  -90%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Refinery throughputs                         0.0       +1.7   BASE floor (vs -2 now)
+  Speedway fuel volumes                        1.0       -2.2   BASE floor (vs +3 now)
+  Revenue growth                             -30.0      -34.5   BASE floor (vs +4 now)
+  Pipeline volumes                            -5.0       +1.2   BASE floor (vs -6 now)
+  Pre-tax margin change                     -140.0     -275.8   BASE floor (vs +136 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.84 × (1+8.6%)² = $8.07
+  At 9x P/E (conservative):  $73/share
+  + Cumul. dividends (2yr):  +$4.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $73  (▼7 from $79)
+  Conservative total return:  -3% over 2yr  = -2%/yr
+
+  8.6% EPS growth is what is left once the premium multiple (11.6x)
+  mean-reverts to 9x. Breakeven at 9x needs FY2016E EPS of $8.35,
+  i.e. 10.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:           $68.42  –  $97.70  (at 37th pct of range)
+  Annual dividend:      $2.00/share  (yield 2.5%)
+  Realized vol:         28% annualized (52-week, 251 daily returns)
+  Beta vs broad market: 0.84
+  1-sigma range (1yr):  $57  –  $101  ($79 ± 28%)
+  2-sigma range (1yr):  $36  –  $123
+  ────────────────────────────────────────────────────────────
+  Bear $4 requires:  ~3.5σ price move  (unusual — requires fundamental break)
+  A refining, fuel retail and pipeline company with a 0.8 beta: the stock is +15% off its October
+  low while refinery throughput growth went from -1.3% (Q1 2014) to -1.7% (Q2 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.93   4.3x  $      4    12.0%     13.1%    -1.1pp  EPS -63.1%/yr (worst year FY06-FY13, capped at 0%); P/E to its 10th pct
+  BASE        8.37   9.9x  $     83    42.0%     45.8%    -3.8pp  EPS +10.6%/yr (Q2 revenue growth + margin + buyback); P/E at its 3.3-yr median
+  BULL        8.37  12.2x  $    102    38.7%     34.5%    +4.1pp  EPS +10.6%/yr (FY06-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      36.77  13.0x  $    478     7.3%      6.5%    +0.8pp  EPS +131.9%/yr (best 2-yr run FY06-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $110  /  Market EV: $105  /  Current: $79
+  Conservative EV (2yr, ④): $73 + $4.12 divs = $77 total value
+  Downside (→ Bear $4): 95.0%   Upside (→ Bull $102): 28.7%   Ratio B 3.31x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $79 the market needs $105 in two years —
+  above the BULL case. That is a market composite of 2.29 against a model
+  read of 2.21: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.31x     +93%    -0.08  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.50x     +93%    +0.12  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    20.07x     +93%    -0.40  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.92x     +93%    -0.04  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.81x     +93%    -0.12  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.31x     +93%    +0.21  MODESTLY UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.31x     +29%    +0.02  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.31x     +93%    +0.04  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2014 results (the release date was not yet public) — the next read on refinery throughputs (-1.7% now) and refining margins; no guide to read it against
+  (2) Pre-tax margin — +135.8bp in Q2 2014: crude discounts, crack spreads and special items move it
+  (3) The FY14 outlook — no revenue, EPS or margin guide in numbers in a filing
+  (4) Free cash flow — FY13 $2.20B: operating cash flow less additions to property, plant and equipment
+  (5) Capital return at 12x — a dividend of $2.00 a year ($0.50 a quarter) and another $2 billion of repurchases authorized through July 2016 (MPC23, 2014-07-31): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $41  |  ADD below ~$71  |  TRIM above $102
+════════════════════════════════════════════════════════════════════════
+

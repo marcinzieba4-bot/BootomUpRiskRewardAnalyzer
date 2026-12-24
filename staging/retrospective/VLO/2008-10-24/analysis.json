@@ -1,0 +1,302 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "VLO",
+ "company": "Valero Energy Corporation",
+ "as_of": "2008-10-24",
+ "price_date": "2008-10-24",
+ "price": 15.96,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); refining signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Valero: 'We own and operate 17 refineries located in the United States, Canada, and Aruba'; 'We also sell refined products through a network of about 5,800 retail and wholesale branded outlets in the United States, Canada, and Aruba.' Its first risk factor: 'Our financial results are affected by volatile refining margins.' 'Historically, refining margins have been volatile, and we believe they will continue to be volatile in the future'; and 'new environmental laws and regulations are continuously being enacted or proposed, such as those relating to greenhouse gas emissions and climate change' (its own FY2007 10-K): earnings that move with refining margins, by the company's own account; no disruption theme is live for a refiner, so the greenhouse-gas wording stays here; shown only, no field: share repurchases: 'VALERO BOARD APPROVES $3 BILLION SHARE BUYBACK' (8-K of 2008-02-29); the cycle: 'The refining business has always been seasonal, volatile, and cyclical.' (Q1 2008 release); refineries under review: 'we have not yet received a proposal that we believe is in the best interest of our employees and shareholders, so these refineries remain under strategic review.' (Q2 2008 release)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Valero: 'We own and operate 17 refineries located in the United States, Canada, and Aruba'; 'We also sell refined products through a network of about 5,800 retail and wholesale branded outlets in the United States, Canada, and Aruba.' Its first risk factor: 'Our financial results are affected by volatile refining margins.' 'Historically, refining margins have been volatile, and we believe they will continue to be volatile in the future'; and 'new environmental laws and regulations are continuously being enacted or proposed, such as those relating to greenhouse gas emissions and climate change' (its own FY2007 10-K): earnings that move with refining margins, by the company's own account; no disruption theme is live for a refiner, so the greenhouse-gas wording stays here; shown only, no field: share repurchases: 'VALERO BOARD APPROVES $3 BILLION SHARE BUYBACK' (8-K of 2008-02-29); the cycle: 'The refining business has always been seasonal, volatile, and cyclical.' (Q1 2008 release); refineries under review: 'we have not yet received a proposal that we believe is in the best interest of our employees and shareholders, so these refineries remain under strategic review.' (Q2 2008 release). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.12x; -66% to EPP floor; model-vs-market gap +0.93; conservative 2yr +572%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.12,
+  "ratio_b_fmt": "0.12x",
+  "epp": 46.74,
+  "epp_gap_pct": -65.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.6,
+  "sca": 0.35,
+  "adj_composite": 2.15,
+  "market_composite": 1.22,
+  "adj_gap": 0.93,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 571.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.07,
+    "pe": 4.2,
+    "price": 0,
+    "desc": "EPS -90.5%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 15.58,
+    "pe": 7.1,
+    "price": 111,
+    "desc": "EPS +41.4%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 16.25,
+    "pe": 9.1,
+    "price": 148,
+    "desc": "EPS +44.4%/yr (FY98-FY07 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 275.45,
+    "pe": 59.0,
+    "price": 16252,
+    "desc": "EPS +494.6%/yr (best 2-yr run FY98-FY07); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -65.9,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 571.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -65.9,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 571.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -65.9,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 571.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -65.9,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 571.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -65.9,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 571.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -65.9,
+   "adj_gap": 1.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 571.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -77.2,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 571.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -65.9,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 571.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "VLO (retrospective, 2008-10-24) ◉ BUY — Ratio B 0.12x (100.0% downside to Bear $0 / +827.3% upside to Bull $148) | Adj composite 2.15 vs market 1.22: gap +0.93 [UNDERVALUED] | -66% above the EPP floor $47 (6x FY08E $7.79) | Conservative 2-yr case: +571.7% total (+285.8%/yr) | At 2.0x FY08E the 15% hurdle price $21 sits at or below the BASE case; throughput margin per barrel -40.4% in Q2 2008, forward revenues +51.4% (no Q3 2008 revenue guide, Q2 2008 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "VL17",
+   "published": "2008-02-29",
+   "title": "Valero FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013408003802/d54294e10vk.htm",
+   "filed": "2008-02-29 10:30 ET, during the session",
+   "supports": "FY2007 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL16",
+   "published": "2008-01-29",
+   "title": "Valero Q4 2007 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013408001250/d53424exv99w01.htm",
+   "filed": "2008-01-29 10:12 ET, during the session",
+   "supports": "Q4 2007 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL13",
+   "published": "2007-02-26",
+   "title": "Valero FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000119312507039165/d10k.htm",
+   "filed": "2007-02-26 10:19 ET, during the session",
+   "supports": "FY2006 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL12",
+   "published": "2007-02-01",
+   "title": "Valero Q4 2006 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000119312507017888/dex991.htm",
+   "filed": "2007-02-01 09:16 ET, before the open",
+   "supports": "2006 net income per share excluding special items"
+  },
+  {
+   "id": "VL11",
+   "published": "2006-03-02",
+   "title": "Valero FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013406004061/d32462e10vk.htm",
+   "filed": "2006-03-01 17:14 ET, after the close",
+   "supports": "2001 EPS and revenue; 2003 diluted shares; the 2005 split; rule T"
+  },
+  {
+   "id": "VL9",
+   "published": "2005-03-14",
+   "title": "Valero FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013405004779/d23170e10vk.htm",
+   "filed": "2005-03-11 19:04 ET, after the close",
+   "supports": "2000 EPS and revenue; 2002 diluted shares; the 2004 split; rule T"
+  },
+  {
+   "id": "VL8",
+   "published": "2005-02-01",
+   "title": "Valero Q4 2004 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000110465905003410/a05-2565_1ex99d1.htm",
+   "filed": "2005-02-01 10:51 ET, during the session",
+   "supports": "2004 net income per share excluding special items"
+  },
+  {
+   "id": "VL7",
+   "published": "2004-03-15",
+   "title": "Valero FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013404003420/d13299e10vk.htm",
+   "filed": "2004-03-12 17:18 ET, after the close",
+   "supports": "1999 EPS and revenue; 2001 diluted shares; rule T"
+  },
+  {
+   "id": "VL6",
+   "published": "2004-01-28",
+   "title": "Valero Q4 2003 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013404000755/d12180exv99w1.htm",
+   "filed": "2004-01-27 16:54 ET, after the close",
+   "supports": "2003 net income per share excluding special items"
+  },
+  {
+   "id": "VL5",
+   "published": "2003-03-21",
+   "title": "Valero FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000111080503000007/f10k123102.txt",
+   "filed": "2003-03-21 14:49 ET, during the session",
+   "supports": "1998 revenue; 2000 diluted shares; rule T"
+  },
+  {
+   "id": "VL4",
+   "published": "2002-03-14",
+   "title": "Valero FY2001 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103570402000158/d94896e10-k405.txt",
+   "filed": "filed 2002-03-14 (EDGAR gives the filing date only)",
+   "supports": "1997 EPS and revenue; 1999 diluted shares; rule T"
+  },
+  {
+   "id": "VL3",
+   "published": "2001-02-23",
+   "title": "Valero FY2000 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/0000950134-01-001719.txt",
+   "filed": "filed 2001-02-23 (EDGAR gives the filing date only)",
+   "supports": "1998 diluted shares; rule T"
+  },
+  {
+   "id": "VL2",
+   "published": "2000-03-08",
+   "title": "Valero FY1999 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/0000950134-00-001705.txt",
+   "filed": "filed 2000-03-08 (EDGAR gives the filing date only)",
+   "supports": "1998 net income per share before inventory write-downs; 1997 diluted shares; rule T"
+  },
+  {
+   "id": "VL19",
+   "published": "2008-04-29",
+   "title": "Valero Q1 2008 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013408007722/d56208exv99w01.htm",
+   "filed": "2008-04-29 09:18 ET, before the open",
+   "supports": "Q1 2008 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL21",
+   "published": "2008-07-29",
+   "title": "Valero Q2 2008 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013408013521/d58844exv99w01.htm",
+   "filed": "2008-07-29 09:29 ET, before the open",
+   "supports": "Q2 2008 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL20",
+   "published": "2008-05-09",
+   "title": "Valero Q1 2008 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013408009050/d56597e10vq.htm",
+   "filed": "2008-05-09 13:00 ET, during the session",
+   "supports": "the quarterly dividend rate"
+  },
+  {
+   "id": "VL35",
+   "published": "2008-02-29",
+   "title": "Valero 8-K of 2008-02-29 (exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013408003800/d54525exv99w01.htm",
+   "filed": "2008-02-29 09:19 ET, before the open",
+   "supports": "the $3.0 billion repurchase authorization"
+  },
+  {
+   "id": "C0",
+   "published": "2008-10-24",
+   "title": "Yahoo Finance daily prices, VLO and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/VLO/history",
+   "supports": "close $15.96 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMD  ·  Advanced Micro Devices, Inc.  ·  $3.27  ·  RETROSPECTIVE as of 2013-11-08
+  Signal: ◉ BUY   Ratio B: -0.00x   Adj gap: +2.25  [UNDERVALUED]
+  Point-in-time: 9 sources, latest published 2013-11-08; latest print Q3 2013 (Oct 17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenue, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2013E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Computing Solutions           $  5.32  $ 5.32  $ 5.43    +0.00    +0.11
+    -19.9% revenue in FY12
+  Graphics                      $  1.88  $ 1.88  $ 1.92    +0.00    +0.04
+    -9.5% revenue in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  7.20  $ 7.20  $ 7.35    +0.00    +0.15
+  FY2013E = FY12 $5.422B × (1 + 32.8%: the Q4 2013 revenue guide (Q3 2013 release), YoY, applied to the year (no FY13 revenue guide)); split pro rata to FY12 segment net revenue (FY2012 10-K)
+  Q3 2013 (Oct 17): revenue $1.461B +15.1% YoY (+25.8% QoQ); inventories +23.9%; R&D + MG&A -14.1%;
+  gross margin 35.66% (+477.0bp); operating margin 6.50% (+1682.5bp); EPS $0.06 vs $(0.21)
+  Revenue: net revenue $1,461M vs $1,269M a year earlier, $1,161M the quarter before; inventories $922M (2013-09-28) vs $744M a year earlier (the Q3 2012 10-Q); GAAP diluted EPS $0.06 vs $(0.21); shares used in the per-share calculation 764M; restructuring and other special gains, net, of $22M in the operating income, as published; the year-ago quarter with the inventory write-down
+  Q4 2013 outlook (Q3 2013 release): revenue +2% to +8% on Q3 2013 of $1,461.0M, i.e. $1,490.22M-$1,577.88M ('For the fourth quarter of 2013, AMD expects revenue to increase 5 percent, plus or minus 3 percent, sequentially.') against Q4 2012's $1,155.0M: +29% to +36.6% YoY; display only: a stated sequential change plus or minus a stated amount, read as a range on the latest quarter's revenue (the MU plus-or-minus form); 'For additional details regarding AMD’s results and outlook please see the CFO commentary posted at quarterlyearnings.amd.com.' (a web page, not a filing: unused); no fiscal-year revenue, EPS or margin guide
+
+  FY2013E EPS check:  $7.200B × -22.4% pre-tax × (1−2.8%) ÷ 0.764B  =  $-2.06  (FY2013E: no EPS guide in numbers, FY11's $0.67 stands (FY12 excluded))
+  FY2015E BEAR check: $7.200B × -22.4% ÷ 0.896B  =  $-1.75  (scenario $0.67)
+  FY2015E BULL check: $7.350B × -22.1% ÷ 0.896B  =  $-1.76  (scenario $1.04)
+  Every 1pp of pre-tax margin ≈ $0.092 EPS ≈ $3.71/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -76.0%   ≥-31.0%    ≥15.0%    ≥63.0%    +15.1%  ▲ BULL  ███░
+  Gross margin change                 -2830.0bp  ≥-1240.0bp  ≥350.0bp  ≥1460.0bp  +477.0bp  ▲ BULL  ███░
+  Opex growth less revenue             +89.0pp   ≤48.0pp    ≤6.0pp  ≤-57.0pp   -29.3pp  ▲ BULL  ███░
+  Inventory growth less revenue       +220.0pp  ≤113.0pp    ≤6.0pp  ≤-72.0pp    +8.8pp  ◦ BASE  ██░░
+  Operating margin change             -8630.0bp  ≥-4390.0bp  ≥-150.0bp  ≥3880.0bp  +1682.5bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   1.00 / 4.00  (back-solved from $3.27 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.25  →  Gap +2.25  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 net revenue -17.4%, gross margin 22.8%; Q3 gross margin 35.66% (+477bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 4.9x FY13E vs a 40.5x 9.9-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY12 median (9th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q4 2013 revenue guide (Q3 2013 release) +29-36.6% vs a 0.1% 8-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and marketable securities $1.060B, long-term debt and capital lease obligations $2,044M and their current portion $5M (Q3 2013), FY12 free cash flow $(0.471)B (net cash provided by (used in) operating activities $-338M less purchases of property, plant and equipment $133M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +15.1%    -76.0%  -91.1%  Price competition and a weak PC marke…
+  Gross margin change                 +477.0bp  -2830.0bp  -3307.0bp  Average selling prices fall faster th…
+  Opex growth less revenue             -29.3pp   +89.0pp  +118.3pp  R&D and MG&A do not come down with re…
+  Inventory growth less revenue         +8.8pp  +220.0pp  +211.2pp  Inventory builds ahead of demand: wri…
+  Operating margin change             +1682.5bp  -8630.0bp  -10312.5bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$15.45  (model)  /  $3.35 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: revenue went from -17.8% (Q2 2013) to +15.1% YoY (Q3 2013), +25.8% on the quarter before;
+  the bear case needs a downturn in gross margin (+477.0bp now)
+  and inventories (+8.8pp against revenue) giving way. A microprocessor price war shows up in average selling prices and
+  gross margin first; the bear needs it in inventories as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.67  (FY2013E: no EPS guide in numbers, FY11's $0.67 stands (FY12 excluded))
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2003 59.6x, 2004 43.4x, 2005 38.3x, 2010 12.0x, 2011 6.8x, 2012 3.6x, 2013 3.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $8.04/share
+  Current $3.27 vs Updated EPP $8.04:  -59%  ✓ BELOW panic floor — deep-value zone
+  Bear $3.35 vs Updated EPP $8.04:  -58%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -31.0      -46.1   BASE floor (vs +15 now)
+  Gross margin change                        -1240.0    -1717.0   BASE floor (vs +477 now)
+  Opex growth less revenue                      48.0      +77.3   BASE floor (vs -29 now)
+  Inventory growth less revenue                113.0     +104.2   BASE floor (vs +9 now)
+  Operating margin change                    -4390.0    -6072.5   BASE floor (vs +1682 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.67 × (1+22.5%)² = $1.01
+  At 40x P/E (conservative):  $40.23/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $40.23  (▲36.96 from $3.27)
+  Conservative total return:  +1130% over 2yr  = +565%/yr
+
+  At 4.9x the multiple is already near its 40x median, so the conservative
+  case is a growth question: breakeven at 40x needs FY2015E EPS of $0.08,
+  i.e. -65.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $1.81  –  $4.65  (at 51th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         55% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.61
+  1-sigma range (1yr):  $1.47  –  $5.07  ($3.27 ± 55%)
+  2-sigma range (1yr):  $-0.33  –  $6.87
+  ────────────────────────────────────────────────────────────
+  Bear $3.35 requires:  ~-0.0σ price move  (within normal vol range)
+  A microprocessor and graphics maker priced against one dominant rival: the stock is +76% off its November
+  low (52 weeks) while revenue went from -17.8% (Q2 2013) to +15.1% YoY (Q3 2013), +25.8% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.67    5.0x  $   3.35     6.0%     72.2%   -66.3pp  EPS +0.0%/yr (worst year FY04-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10, capped at 0%); P/E to its 10th pct
+  BASE        1.04   40.5x  $  42.12    20.8%     20.7%    +0.1pp  EPS +24.5%/yr (Q4 2013 guide YoY + margin + buyback); P/E at its 9.9-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY12 median
+  BULL        1.04   57.7x  $  60.01    61.6%      5.9%   +55.6pp  EPS +24.5%/yr (FY04-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.04   64.9x  $  67.50    11.6%      1.1%   +10.5pp  EPS +24.5%/yr (no 2-yr run in FY04-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $53.77  /  Market EV: $15.45  /  Current: $3.27
+  Conservative EV (2yr, ④): $40.23 + $0.00 divs = $40.23 total value
+  Downside (→ Bear $3.35): -2.4%   Upside (→ Bull $60.01): 1735.2%   Ratio B -0.00x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $3.27 the market needs $4.32 in two years —
+  at or below the BASE case. That is a market composite of 1.00 against a model
+  read of 3.25: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.00x     -59%    +2.25  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.03x     -59%    +2.25  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.02x     -59%    +2.03  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.00x     -59%    +2.15  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.00x     -59%    +2.25  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.00x     -59%    +2.55  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.00x     -67%    +2.25  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.00x     -59%    +2.25  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2013 print (mid-January) — revenue against the Q4 2013 revenue guide (Q3 2013 release): +29-36.6% YoY
+  (2) Gross margin — +477.0bp in Q3 2013: selling prices against unit cost, what must hold if revenue does not
+  (3) The Q4 2013 guide — revenue +2% to +8% on Q3 2013 of $1,461.0M, i.e. $1,490.22M-$1,577.88M (+29% to +36.6% YoY): AMD guides one quarter at a time, mostly in words
+  (4) Inventories — +23.9% against revenue +15.1% in Q3 2013 (+8.8pp): write-downs follow if selling prices fall below cost
+  (5) Capital structure at 5x — no dividend ('Currently, we do not have any plans to pay dividends on our common stock.', FY2012 10-K) and no repurchase program
+  ◉ BUY  |  EPP floor $8.04  |  ADD below ~$35.80  |  TRIM above $60.01
+════════════════════════════════════════════════════════════════════════
+

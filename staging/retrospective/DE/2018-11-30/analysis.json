@@ -1,0 +1,234 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DE",
+ "company": "Deere & Company",
+ "as_of": "2018-11-30",
+ "price_date": "2018-11-30",
+ "price": 154.88,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); farm and construction equipment signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: no 10-K read to date calls the business cyclical; the FY2017 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields and government policies, including the amount and timing of government payments' and 'All of the company's businesses and its results are affected by general economic conditions in the global markets and industries in which the company operates'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2017 10-K has the word 'cloud' only in an accounting standard on cloud computing arrangements, and Deere sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: Deere is a manufacturer, not a retailer or distributor; the FY2017 10-K does not contain the words 'e-commerce' or 'online' and says 'John Deere manufactures its agriculture and turf equipment for sale primarily through independent retail dealer networks'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2017 10-K contains neither 'streaming' nor 'television'; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Deere owns no oil, gas or coal reserves and no refinery; the FY2017 10-K names emission rules as a cost ('John Deere may incur increased costs due to new or more stringent greenhouse gas emission standards designed to address climate change'), not as stranded assets)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "DURABLE: no 10-K read to date calls the business cyclical; the FY2017 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields and government policies, including the amount and timing of government payments' and 'All of the company's businesses and its results are affected by general economic conditions in the global markets and industries in which the company operates'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2017 10-K has the word 'cloud' only in an accounting standard on cloud computing arrangements, and Deere sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: Deere is a manufacturer, not a retailer or distributor; the FY2017 10-K does not contain the words 'e-commerce' or 'online' and says 'John Deere manufactures its agriculture and turf equipment for sale primarily through independent retail dealer networks'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2017 10-K contains neither 'streaming' nor 'television'; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Deere owns no oil, gas or coal reserves and no refinery; the FY2017 10-K names emission rules as a cost ('John Deere may incur increased costs due to new or more stringent greenhouse gas emission standards designed to address climate change'), not as stranded assets). durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.40x; +40% to EPP floor; model-vs-market gap +0.61; conservative 2yr +16%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.4,
+  "ratio_b_fmt": "1.40x",
+  "epp": 110.87,
+  "epp_gap_pct": 39.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.85,
+  "sca": 0.066,
+  "adj_composite": 2.916,
+  "market_composite": 2.31,
+  "adj_gap": 0.61,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 16.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.96,
+    "pe": 9.7,
+    "price": 48,
+    "desc": "EPS -33.1%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 13.89,
+    "pe": 13.8,
+    "price": 192,
+    "desc": "EPS +11.9%/yr (FY19 sales outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 14.46,
+    "pe": 16.0,
+    "price": 231,
+    "desc": "EPS +14.2%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 25.88,
+    "pe": 17.2,
+    "price": 445,
+    "desc": "EPS +52.8%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.4,
+   "epp_gap_pct": 39.7,
+   "adj_gap": 0.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.09,
+   "epp_gap_pct": 39.7,
+   "adj_gap": 0.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 16.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.41,
+   "epp_gap_pct": 39.7,
+   "adj_gap": 0.21,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.26,
+   "epp_gap_pct": 39.7,
+   "adj_gap": 0.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.56,
+   "epp_gap_pct": 39.7,
+   "adj_gap": 0.54,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.4,
+   "epp_gap_pct": 39.7,
+   "adj_gap": 0.91,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.4,
+   "epp_gap_pct": 7.5,
+   "adj_gap": 0.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.4,
+   "epp_gap_pct": 39.7,
+   "adj_gap": 0.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.1,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "DE (retrospective, 2018-11-30) ◐ WATCHLIST — Ratio B 1.40x (69.0% downside to Bear $48 / +49.1% upside to Bull $231) | Adj composite 2.92 vs market 2.31: gap +0.61 [UNDERVALUED] | +40% above the EPP floor $111 (10x FY19E $11.09) | Conservative 2-yr case: +16.1% total (+8.1%/yr) | At 14.0x FY19E the 15% hurdle price $205 sits between the BASE and BULL cases; agriculture and turf sales +3.1% and construction and forestry sales +65.2% in Q4 FY18, forward sales +9% (FY19 equipment sales outlook (about +7% as reported, currency -2 points; none for a quarter)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "DR87",
+   "published": "2017-12-18",
+   "filed": "accepted 2017-12-18 11:40 ET, before the close",
+   "title": "Deere & Company, FY2017 Form 10-K (accession 0001047469-17-007719)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000104746917007719/a2233505z10-k.htm",
+   "supports": "the FY2017 history vintage: 2008-2017; the business, demand and theme sentences"
+  },
+  {
+   "id": "DR30",
+   "published": "2009-11-25",
+   "filed": "accepted 2009-11-25 09:06 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2009 results slides (8-K, Exhibit 99.3) (accession 0001104659-09-066992)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465909066992/a09-34111_1ex99d3.htm",
+   "supports": "2009 EPS without the goodwill impairment and voluntary separations"
+  },
+  {
+   "id": "DR85",
+   "published": "2017-11-22",
+   "filed": "accepted 2017-11-22 06:04 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2017 results (8-K, Exhibit 99.1) (accession 0001104659-17-070026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465917070026/a17-27357_18k.htm",
+   "supports": "the Q4 FY2017 print, the FY2017 figures and the FY2018 outlook"
+  },
+  {
+   "id": "DR88",
+   "published": "2018-02-16",
+   "filed": "accepted 2018-02-16 06:05 ET, before the open",
+   "title": "Deere & Company, Q1 FY2018 results (8-K, Exhibit 99.1) (accession 0001104659-18-010168)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465918010168/a18-5956_18k.htm",
+   "supports": "the Q1 FY2018 print and the outlook"
+  },
+  {
+   "id": "DR89",
+   "published": "2018-05-18",
+   "filed": "accepted 2018-05-18 06:05 ET, before the open",
+   "title": "Deere & Company, Q2 FY2018 results (8-K, Exhibit 99.1) (accession 0001104659-18-034240)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465918034240/a18-13446_18k.htm",
+   "supports": "the Q2 FY2018 print and the outlook"
+  },
+  {
+   "id": "DR91",
+   "published": "2018-08-17",
+   "filed": "accepted 2018-08-17 06:05 ET, before the open",
+   "title": "Deere & Company, Q3 FY2018 results (8-K, Exhibit 99.1) (accession 0001104659-18-052534)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465918052534/a18-18689_18k.htm",
+   "supports": "the Q3 FY2018 print and the outlook"
+  },
+  {
+   "id": "DR92",
+   "published": "2018-11-21",
+   "filed": "accepted 2018-11-21 06:05 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2018 results (8-K, Exhibit 99.1) (accession 0001104659-18-069483)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465918069483/a18-40408_18k.htm",
+   "supports": "the Q4 FY2018 print, the FY2018 figures and the FY2019 outlook"
+  },
+  {
+   "id": "DR90",
+   "published": "2018-05-31",
+   "filed": "accepted 2018-05-31 13:41 ET, before the close",
+   "title": "Deere & Company, Q2 FY2018 Form 10-Q (accession 0001558370-18-005045)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000155837018005045/de-20180429x10q.htm",
+   "supports": "the quarterly dividend of 69 cents"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-11-30",
+   "title": "Yahoo Finance daily prices, Deere & Company common stock (NYSE: DE) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DE/history",
+   "supports": "close $154.88 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2019 after 2018 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

@@ -1,0 +1,298 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CVX",
+ "company": "Chevron Corporation",
+ "as_of": "2011-12-30",
+ "price_date": "2011-12-30",
+ "price": 106.4,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in fully integrated petroleum operations, chemicals operations, mining operations, power generation and energy services'; 'Chevron is exposed to the effects of changing commodity prices' 'Chevron is primarily in a commodities business with a history of price volatility. The single largest variable that affects the company’s results of operations is the price of crude oil, which can be influenced by general economic conditions and geopolitical risk.'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Regulation of greenhouse gas emissions could increase Chevron’s operational costs and reduce demand for Chevron’s products' (its own FY2010 10-K): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; shown only, no field: downstream restructuring: 'Due to redeployment efforts within the company, total employee terminations under the programs are expected to be reduced from approximately 3,800 employees to approximately 3,200 employees.' (FY2010 10-K); Atlas Energy: 'In February 2011, the company completed the acquisition of Atlas Energy, Inc., for $4.47 billion including assumed debt.' (FY2010 10-K); Ecuador judgment: 'On February 14, 2011, the Provincial Court in Lago Agrio rendered an adverse judgment in the case. The Provincial Court rejected Chevron’s defenses to the extent the Court addressed them in its opinion. The judgment assesses approximately $8.6 billion in damages and about $0.9 billion for the plaintiffs’ representatives.' (FY2010 10-K); downstream disposals: 'These assets are primarily associated with the company’s Pembroke Refinery and other downstream assets in the United Kingdom and Ireland, which were divested on August 1, 2011.' (Q2 2011 10-Q)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in fully integrated petroleum operations, chemicals operations, mining operations, power generation and energy services'; 'Chevron is exposed to the effects of changing commodity prices' 'Chevron is primarily in a commodities business with a history of price volatility. The single largest variable that affects the company’s results of operations is the price of crude oil, which can be influenced by general economic conditions and geopolitical risk.'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Regulation of greenhouse gas emissions could increase Chevron’s operational costs and reduce demand for Chevron’s products' (its own FY2010 10-K): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; shown only, no field: downstream restructuring: 'Due to redeployment efforts within the company, total employee terminations under the programs are expected to be reduced from approximately 3,800 employees to approximately 3,200 employees.' (FY2010 10-K); Atlas Energy: 'In February 2011, the company completed the acquisition of Atlas Energy, Inc., for $4.47 billion including assumed debt.' (FY2010 10-K); Ecuador judgment: 'On February 14, 2011, the Provincial Court in Lago Agrio rendered an adverse judgment in the case. The Provincial Court rejected Chevron’s defenses to the extent the Court addressed them in its opinion. The judgment assesses approximately $8.6 billion in damages and about $0.9 billion for the plaintiffs’ representatives.' (FY2010 10-K); downstream disposals: 'These assets are primarily associated with the company’s Pembroke Refinery and other downstream assets in the United Kingdom and Ireland, which were divested on August 1, 2011.' (Q2 2011 10-Q). cyclical (obsolescence risk 2/5); price fair; Ratio B 1.37x; +60% to EPP floor; model-vs-market gap +0.19; conservative 2yr +38%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.37,
+  "ratio_b_fmt": "1.37x",
+  "epp": 66.36,
+  "epp_gap_pct": 60.3,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.25,
+  "sca": 0.108,
+  "adj_composite": 2.257,
+  "market_composite": 2.07,
+  "adj_gap": 0.19,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 38.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.91,
+    "pe": 7.4,
+    "price": 14,
+    "desc": "EPS -55.1%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 16.08,
+    "pe": 9.1,
+    "price": 146,
+    "desc": "EPS +30.2%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 16.08,
+    "pe": 10.8,
+    "price": 174,
+    "desc": "EPS +30.2%/yr (FY01-FY10 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 27.65,
+    "pe": 15.2,
+    "price": 420,
+    "desc": "EPS +70.8%/yr (best 2-yr run FY01-FY10); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.37,
+   "epp_gap_pct": 60.3,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 38.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.66,
+   "epp_gap_pct": 60.3,
+   "adj_gap": 0.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.33,
+   "epp_gap_pct": 60.3,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 38.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.26,
+   "epp_gap_pct": 60.3,
+   "adj_gap": 0.27,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 38.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.5,
+   "epp_gap_pct": 60.3,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 38.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.37,
+   "epp_gap_pct": 60.3,
+   "adj_gap": 0.49,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 38.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.37,
+   "epp_gap_pct": 12.2,
+   "adj_gap": 0.29,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 38.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.37,
+   "epp_gap_pct": 60.3,
+   "adj_gap": 0.36,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 38.1,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "CVX (retrospective, 2011-12-30) ◐ WATCHLIST — Ratio B 1.37x (86.8% downside to Bear $14 / +63.5% upside to Bull $174) | Adj composite 2.26 vs market 2.07: gap +0.19 [FAIRLY VALUED] | +60% above the EPP floor $66 (7x FY11E $9.48) | Conservative 2-yr case: +38.1% total (+19.1%/yr) | At 11.2x FY11E the 15% hurdle price $141 sits at or below the BASE case; oil-equivalent production -5.1% in Q3 2011, forward revenues +29.6% (no Q4 2011 revenue guide, Q3 2011 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "CV46",
+   "published": "2011-02-24",
+   "title": "Chevron FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095012311017688/f56670e10vk.htm",
+   "filed": "2011-02-24 12:52 ET, during the session",
+   "supports": "FY2010 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2011 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV35",
+   "published": "2010-02-25",
+   "title": "Chevron FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095012310016846/f54086e10vk.htm",
+   "filed": "2010-02-25 12:56 ET, during the session",
+   "supports": "FY2009 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2010 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV32",
+   "published": "2006-01-27",
+   "title": "Chevron Q4 2005 release (8-K of 2006-01-27, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013406001295/f16580exv99w1.htm",
+   "filed": "2006-01-27 09:00 ET, before the open",
+   "supports": "2004's net special-item gains, in dollars and per share"
+  },
+  {
+   "id": "CV24",
+   "published": "2009-02-26",
+   "title": "Chevron FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000089161809000054/f50714e10vk.htm",
+   "filed": "filed 2009-02-26 (EDGAR gives the filing date only)",
+   "supports": "FY2008 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2009 production outlook"
+  },
+  {
+   "id": "CV14",
+   "published": "2008-02-28",
+   "title": "Chevron FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013408003672/f37829e10vk.htm",
+   "filed": "2008-02-28 08:31 ET, before the open",
+   "supports": "FY2007 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2008 production outlook"
+  },
+  {
+   "id": "CV9",
+   "published": "2007-03-01",
+   "title": "Chevron FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014907000074/f27542e10vk.htm",
+   "filed": "2007-02-28 17:24 ET, after the close",
+   "supports": "FY2006 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2007 production outlook"
+  },
+  {
+   "id": "CV8",
+   "published": "2006-03-01",
+   "title": "Chevron FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014906000076/f16935e10vk.htm",
+   "filed": "2006-03-01 12:24 ET, during the session",
+   "supports": "2001 revenue; diluted shares; rule T"
+  },
+  {
+   "id": "CV7",
+   "published": "2005-03-03",
+   "title": "ChevronTexaco FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013405004137/f04196e10vk.htm",
+   "filed": "2005-03-03 08:36 ET, before the open",
+   "supports": "2000 revenue; diluted shares; rule T"
+  },
+  {
+   "id": "CV5",
+   "published": "2004-03-09",
+   "title": "ChevronTexaco FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013404003128/f96742e10vk.htm",
+   "filed": "2004-03-09 12:55 ET, during the session",
+   "supports": "1999 revenue; rule T"
+  },
+  {
+   "id": "CV4",
+   "published": "2003-02-03",
+   "title": "ChevronTexaco Q4 2002 release (8-K of 2003-01-31, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014903000197/f87323exv99w1.txt",
+   "filed": "2003-01-31 17:10 ET, after the close",
+   "supports": "2001 and 2002 operating earnings per share, excluding special items and merger effects"
+  },
+  {
+   "id": "CV45",
+   "published": "2011-01-28",
+   "title": "Chevron Q4 2010 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095012311006393/f58047exv99w1.htm",
+   "filed": "2011-01-28 09:01 ET, before the open",
+   "supports": "Q4 2010 results, operating statistics, capital and exploratory expenditures"
+  },
+  {
+   "id": "CV48",
+   "published": "2011-04-29",
+   "title": "Chevron Q1 2011 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095012311041449/f59043exv99w1.htm",
+   "filed": "2011-04-29 09:05 ET, before the open",
+   "supports": "Q1 2011 results, operating statistics, capital and exploratory expenditures"
+  },
+  {
+   "id": "CV51",
+   "published": "2011-07-29",
+   "title": "Chevron Q2 2011 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095012311069999/f59677exv99w1.htm",
+   "filed": "2011-07-29 09:00 ET, before the open",
+   "supports": "Q2 2011 results, operating statistics, capital and exploratory expenditures"
+  },
+  {
+   "id": "CV54",
+   "published": "2011-10-28",
+   "title": "Chevron Q3 2011 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000119312511285262/d248306dex991.htm",
+   "filed": "2011-10-28 09:01 ET, before the open",
+   "supports": "Q3 2011 results, operating statistics, capital and exploratory expenditures"
+  },
+  {
+   "id": "CV52",
+   "published": "2011-08-04",
+   "title": "Chevron Q2 2011 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095012311072688/f59221e10vq.htm",
+   "filed": "2011-08-04 11:13 ET, during the session",
+   "supports": "the Pembroke Refinery divested"
+  },
+  {
+   "id": "CV6",
+   "published": "2004-07-29",
+   "title": "ChevronTexaco 8-K of 2004-07-29 (two-for-one stock split)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013404010822/f00628e8vk.htm",
+   "filed": "2004-07-29 11:32 ET, during the session",
+   "supports": "the two-for-one stock split announced on July 28, 2004"
+  },
+  {
+   "id": "C0",
+   "published": "2011-12-30",
+   "title": "Yahoo Finance daily prices, CVX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CVX/history",
+   "supports": "close $106.40 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2050 after 2011 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

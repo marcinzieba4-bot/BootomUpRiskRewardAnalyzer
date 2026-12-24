@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ISRG  ·  Intuitive Surgical, Inc.  ·  $524.43  ·  RETROSPECTIVE as of 2024-12-20
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.12  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2024-12-20; latest print Q3 2024 (2024-10-17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Instruments and accessor  $     5.0  $   5.0  $   6.5      +0.0      +1.5
+    +21.6% revenues in 2023
+  Systems                   $     2.0  $   2.0  $   2.6      +0.0      +0.6
+    -0.0% revenues in 2023
+  Services                  $     1.4  $   1.4  $   1.8      +0.0      +0.4
+    +14.0% revenues in 2023
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     8.4  $   8.4  $  10.9      +0.0      +2.5
+  FY2024E = FY23 $7.12B × (1 + 16.9%: no FY24 revenue guide, Q3 2024 revenue growth, applied to the year); split pro rata to 2023 revenue by product line (USD millions, the MD&A table)
+  Q3 2024 (2024-10-17): revenue $2.04B +16.9%; instruments and accessories +18.0%, systems +17.3%;
+  gross margin 67.41% (+47.0bp), operating 28.33% (+162.0bp), pre-tax 32.92% (+298.0bp); EPS $1.56 vs $1.16 (+34.5%), GAAP diluted
+  Activity: Q3 2024 revenue +16.9%, instruments and accessories +18.0%, systems +17.3%; GAAP figures as the release reports them (its non-GAAP figures also remove share-based compensation, intangible amortization, expensed IP and the excess tax benefits, which recur), the year-ago quarter from its own column; instruments and accessories and systems from the statement of income's product lines (USD millions); EPS attributable to Intuitive Surgical, Inc.
+  FY24: no revenue, EPS or margin guide in any filing (the releases give the outlook on the conference call and the website, never filed); da Vinci procedures +13-16% (8-K of 2024-01-09: 'The Company expects worldwide da Vinci procedures to increase approximately 13% to 16% in 2024 as compared to 2023.'; a volume component, display only: the XOM production and NEM ounces rule)
+
+  FY2024E EPS check:  $8.4B × 27.5% pre-tax × (1−7.2%) ÷ 0.363B  =  $5.91  (FY2024E: no EPS guide in any filing (the outlook is given on the earnings call), so FY23's GAAP $5.03 stands (the rollover rule))
+  FY2026E BEAR check: $8.4B × 27.5% ÷ 0.367B  =  $5.84  (scenario $2.93)
+  FY2026E BULL check: $10.9B × 27.9% ÷ 0.367B  =  $7.69  (scenario $6.87)
+  Every 1pp of pre-tax margin ≈ $0.21 EPS ≈ $12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Instruments & accessories growth   +43.0%   ≥65.0%   ≥86.0%  ≥102.0%    +18.0%  ⚠ BEAR  █░░░
+  Systems revenue growth              -8.0%   ≥10.0%   ≥28.0%   ≥65.0%    +17.3%  ◦ BASE  ██░░
+  Revenue growth                      -9.0%   ≥27.0%   ≥64.0%  ≥161.0%    +16.9%  ⚠ BEAR  █░░░
+  Op. margin chg (GAAP)             -1800.0bp  ≥-140.0bp  ≥1510.0bp  ≥10810.0bp  +162.0bp  ◦ BASE  ██░░
+  Gross margin change (GAAP)        -760.0bp  ≥-100.0bp  ≥550.0bp  ≥2260.0bp   +47.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   3.62 / 4.00  (back-solved from $524 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj -0.20  →  Adj composite 1.50  →  Gap -2.12  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenue +14.5% as reported, instruments and accessories +21.6%, systems -0.0%; Q3 instruments and accessories +18.0%, operating margin 28.33% (+162bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 104.3x FY24E vs a 54.8x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY24 revenue guide, Q3 2024 revenue growth +16.9% vs a 14.5% 9-yr median  (+0.24 × 20%  =  +0.048)
+    +  FY23 free cash flow $0.75B (operating cash flow $1.814B less property, plant, and equipment $1.064B), no dividend, the 8-K of 2022-10-25: 'On October 24, 2022, pursuant to existing stock repurchase authorizations, Intuitive Surgical, Inc. (the “Company”) entered into an accelerated share repurchase agreement (the “ASR Agreement”) with Citibank, N.A. (the “Dealer”) to repurchase an aggregate of $1 billion of the Company’s shares of common stock (the “ASR”).'  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Instruments & accessories growth    +18.0%    +43.0%  +25.0%  Procedure growth slows on the install…
+  Systems revenue growth              +17.3%     -8.0%  -25.3%  Hospitals defer capital purchases
+  Revenue growth                      +16.9%     -9.0%  -25.9%  Systems and recurring revenue slow to…
+  Op. margin chg (GAAP)             +162.0bp  -1800.0bp  -1962.0bp  Spending outgrows revenue
+  Gross margin change (GAAP)         +47.0bp  -760.0bp  -807.0bp  Price and mix squeeze the gross margin
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers surgi…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$184  (model)  /  $97 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: Instruments and accessories growth went from +15.7% (Q2 2024) to +18.0% (Q3 2024);
+  the bear case needs systems (+17.3% now) and revenue
+  (+16.9% now) to give way as well. Capital sales of systems beside recurring instruments, accessories
+  and service on the installed base; the bear needs procedures to slow as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.03  (FY2024E: no EPS guide in any filing (the outlook is given on the earnings call), so FY23's GAAP $5.03 stands (the rollover rule))
+  Min viable P/E at panic:          41x  [median of calendar-year P/E lows: 2014 47.4x, 2015 29.3x, 2016 27.0x, 2017 36.4x, 2018 39.5x, 2019 39.0x, 2020 41.7x, 2021 49.0x, 2022 50.2x, 2023 44.7x, 2024 64.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $206/share
+  Current $524 vs Updated EPP $206:  +154%  ⚠ far above floor — large drawdown room
+  Bear $97 vs Updated EPP $206:  -53%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Instruments & accessories growth            65.0      +47.0   BASE floor (vs +18 now)
+  Systems revenue growth                      10.0       -7.3   BASE floor (vs +17 now)
+  Revenue growth                              27.0      +10.1   BASE floor (vs +17 now)
+  Op. margin chg (GAAP)                     -140.0     -302.0   BASE floor (vs +162 now)
+  Gross margin change (GAAP)                -100.0     -147.0   BASE floor (vs +47 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.03 × (1+14.3%)² = $6.57
+  At 54x P/E (conservative):  $355/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $355  (▼169 from $524)
+  Conservative total return:  -32% over 2yr  = -16%/yr
+
+  14.3% EPS growth is what is left once the premium multiple (104.3x)
+  mean-reverts to 54x. Breakeven at 54x needs FY2026E EPS of $9.71,
+  i.e. 39.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $320.26  –  $556.23  (at 87th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   26% annualized
+  Beta vs broad market: 1.01
+  1-sigma range (1yr):  $388  –  $661  ($524 ± 26%)
+  2-sigma range (1yr):  $251  –  $798
+  ────────────────────────────────────────────────────────────
+  Bear $97 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  A surgical robotics company with a 1.0 beta: the stock is +63% off its January
+  low while Instruments and accessories growth went from +15.7% (Q2 2024) to +18.0% (Q3 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.93  33.1x  $     97    40.7%      1.7%   +39.0pp  EPS -23.6%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        6.81  54.8x  $    373    44.2%      6.0%   +38.3pp  EPS +16.3%/yr (Q3 revenue growth + margin + buyback); P/E at its 10-yr median
+  BULL        6.87  67.8x  $    466    12.7%     20.8%    -8.2pp  EPS +16.9%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.07  79.5x  $    801     2.4%     71.5%   -69.1pp  EPS +41.5%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $283  /  Market EV: $694  /  Current: $524
+  Conservative EV (2yr, ④): $355 + $0.00 divs = $355 total value
+  Downside (→ Bear $97): 81.5%   Upside (→ Bull $466): -11.1%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $524 the market needs $694 in two years —
+  above the BULL case. That is a market composite of 3.62 against a model
+  read of 1.50: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +154%    -2.12  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    18.43x    +154%    -1.61  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +154%    -2.30  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +154%    -2.04  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +154%    -2.21  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +154%    -1.82  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +137%    -2.12  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +154%    -1.91  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2024 print — the next read on instruments and accessories (+18.0% now) and systems (+17.3% now)
+  (2) Margins — operating +162.0bp in Q3 2024 (GAAP): spending, stock-based compensation and mix
+  (3) The FY24 outlook — none filed (given on the conference call)
+  (4) A FY24 revenue guide in numbers — none filed
+  (5) Capital return at 104x — the 8-K of 2022-10-25: 'On October 24, 2022, pursuant to existing stock repurchase authorizations, Intuitive Surgical, Inc. (the “Company”) entered into an accelerated share repurchase agreement (the “ASR Agreement”) with Citibank, N.A. (the “Dealer”) to repurchase an aggregate of $1 billion of the Company’s shares of common stock (the “ASR”).': management's own read of the multiple
+  ✕ AVOID  |  EPP floor $206  |  ADD below ~$317  |  TRIM above $466
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,255 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HAL",
+ "company": "Halliburton Company",
+ "as_of": "2015-01-02",
+ "price_date": "2015-01-02",
+ "price": 39.49,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); oilfield services signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "CYCLICAL, on the 10-K's own words: 'Demand for our services and products is particularly sensitive to the level of exploration, development, and production activity of, and the corresponding capital spending by, oil and natural gas companies'. The business: 'We are one of the world’s largest diversified energy services companies'; 'Our services and products are sold in highly competitive markets throughout the world'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2013 10-K does not contain the word 'cloud', and Halliburton sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2013 10-K does not contain the word 'e-commerce', and Halliburton has no retail or distribution business)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "CYCLICAL, on the 10-K's own words: 'Demand for our services and products is particularly sensitive to the level of exploration, development, and production activity of, and the corresponding capital spending by, oil and natural gas companies'. The business: 'We are one of the world’s largest diversified energy services companies'; 'Our services and products are sold in highly competitive markets throughout the world'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2013 10-K does not contain the word 'cloud', and Halliburton sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2013 10-K does not contain the word 'e-commerce', and Halliburton has no retail or distribution business). cyclical (obsolescence risk 2/5); price cheap; Ratio B 1.00x; +25% to EPP floor; model-vs-market gap +0.84; conservative 2yr +49%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 1.0,
+  "ratio_b_fmt": "1.00x",
+  "epp": 31.5,
+  "epp_gap_pct": 25.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.55,
+  "sca": 0.14,
+  "adj_composite": 2.69,
+  "market_composite": 1.85,
+  "adj_gap": 0.84,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 49.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.61,
+    "pe": 10.7,
+    "price": 7,
+    "desc": "EPS -56.0%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.25,
+    "pe": 14.5,
+    "price": 62,
+    "desc": "EPS +16.2%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.32,
+    "pe": 16.6,
+    "price": 72,
+    "desc": "EPS +17.1%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.46,
+    "pe": 19.2,
+    "price": 162,
+    "desc": "EPS +63.8%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.0,
+   "epp_gap_pct": 25.4,
+   "adj_gap": 0.84,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 49.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 25.4,
+   "adj_gap": 1.0,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 49.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.42,
+   "epp_gap_pct": 25.4,
+   "adj_gap": 0.51,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 49.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.94,
+   "epp_gap_pct": 25.4,
+   "adj_gap": 0.87,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 49.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.1,
+   "epp_gap_pct": 25.4,
+   "adj_gap": 0.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 49.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.0,
+   "epp_gap_pct": 25.4,
+   "adj_gap": 1.14,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 49.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.0,
+   "epp_gap_pct": -3.6,
+   "adj_gap": 1.04,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 49.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.0,
+   "epp_gap_pct": 25.4,
+   "adj_gap": 0.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 49.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "HAL (retrospective, 2015-01-02) ◎ ACCUMULATE — Ratio B 1.00x (82.3% downside to Bear $7 / +82.3% upside to Bull $72) | Adj composite 2.69 vs market 1.85: gap +0.84 [UNDERVALUED] | +25% above the EPP floor $32 (10x FY14E $3.15) | Conservative 2-yr case: +49.3% total (+24.6%/yr) | At 12.5x FY14E the 15% hurdle price $52 sits at or below the BASE case; North America revenue +21.7% and revenue outside North America +10.7% in Q3 2014, forward revenues +16.4% (no Q4 2014 revenue guide, Q3 2014 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "HL45",
+   "published": "2014-02-07",
+   "filed": "accepted 2014-02-07 11:18 ET, before the close",
+   "title": "Halliburton Company, FY2013 Form 10-K (accession 0000045012-14-000069)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501214000069/hal-12312013x10k.htm",
+   "supports": "the FY2013 history vintage: 2009-2013; the business and demand sentences"
+  },
+  {
+   "id": "HL44",
+   "published": "2014-01-21",
+   "filed": "accepted 2014-01-21 14:57 ET, before the close",
+   "title": "Halliburton Company, Q4 and full-year 2013 results (8-K) (accession 0000045012-14-000066)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501214000066/hal_12312013-er8k.htm",
+   "supports": "the Q4 2013 print, the 2013 figures, 2012 and 2013 without items and the $0.15 quarterly dividend"
+  },
+  {
+   "id": "HL40",
+   "published": "2013-02-11",
+   "filed": "accepted 2013-02-11 09:34 ET, before the close",
+   "title": "Halliburton Company, FY2012 Form 10-K (accession 0000045012-13-000086)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501213000086/hal-12312012x10k.htm",
+   "supports": "the FY2012 history vintage: 2008-2012; the business and demand sentences"
+  },
+  {
+   "id": "HL35",
+   "published": "2012-02-16",
+   "filed": "accepted 2012-02-16 14:27 ET, before the close",
+   "title": "Halliburton Company, FY2011 Form 10-K (accession 0000045012-12-000075)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501212000075/ed10k2011_final.htm",
+   "supports": "the FY2011 history vintage: 2007-2011; the business and demand sentences"
+  },
+  {
+   "id": "HL30",
+   "published": "2011-02-17",
+   "filed": "accepted 2011-02-17 10:33 ET, before the close",
+   "title": "Halliburton Company, FY2010 Form 10-K (accession 0000045012-11-000087)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501211000087/ed10k2010_final.htm",
+   "supports": "the FY2010 history vintage: 2006-2010; the business and demand sentences"
+  },
+  {
+   "id": "HL25",
+   "published": "2010-02-17",
+   "filed": "accepted 2010-02-17 13:01 ET, before the close",
+   "title": "Halliburton Company, FY2009 Form 10-K (accession 0000045012-10-000085)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501210000085/ed10k2009_final.htm",
+   "supports": "the FY2009 history vintage: 2005-2009; the business and demand sentences"
+  },
+  {
+   "id": "HL19",
+   "published": "2009-02-18",
+   "filed": "accepted 2009-02-18 14:57 ET, before the close",
+   "title": "Halliburton Company, FY2008 Form 10-K (accession 0000045012-09-000098)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501209000098/ed10k2008_final.htm",
+   "supports": "the FY2008 history vintage: 2004-2008; the business and demand sentences"
+  },
+  {
+   "id": "HL46",
+   "published": "2014-04-22",
+   "filed": "accepted 2014-04-21 16:11 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q1 2014 results (8-K) (accession 0000045012-14-000182)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501214000182/hal_03312014-er8k.htm",
+   "supports": "the Q1 2014 print"
+  },
+  {
+   "id": "HL47",
+   "published": "2014-07-21",
+   "filed": "accepted 2014-07-21 15:33 ET, before the close",
+   "title": "Halliburton Company, Q2 2014 results (8-K) (accession 0000045012-14-000275)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501214000275/hal_06302014-er8k.htm",
+   "supports": "the Q2 2014 print"
+  },
+  {
+   "id": "HL48",
+   "published": "2014-10-21",
+   "filed": "accepted 2014-10-20 16:38 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q3 2014 results (8-K) (accession 0000045012-14-000338)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501214000338/hal_09302014-er8k.htm",
+   "supports": "the Q3 2014 print and the 20% dividend increase"
+  },
+  {
+   "id": "HL49",
+   "published": "2014-11-18",
+   "filed": "accepted 2014-11-17 17:28 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, agreement to combine with Baker Hughes (8-K, press release) (accession 0001193125-14-415370)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000119312514415370/d822472d8k.htm",
+   "supports": "the agreed purchase of Baker Hughes"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-01-02",
+   "title": "Yahoo Finance daily prices, Halliburton Company common stock (NYSE: HAL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HAL/history",
+   "supports": "close $39.49 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

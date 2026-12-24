@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  IBE  ·  Iberdrola, S.A.  ·  €6.40  ·  RETROSPECTIVE as of 2009-09-04
+  Signal: ◉ BUY   Ratio B: 0.08x   Adj gap: -0.19  [FAIRLY VALUED]
+  Point-in-time: 11 sources, latest published 2009-09-04; latest print Q2 2009 (2009-07-22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, EUR bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Iberdrola Group           €  24.087  €24.087  €40.934    +0.000    +16.847
+    +44.2% revenues in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €  24.087  €24.087  €40.934    +0.000    +16.847
+  FY2009E = FY08 €25.196B × (1 − 4.4%: no FY09 revenue guide in numbers, Q2 2009 revenue growth (derived quarter), applied to the year (no FY09 revenue guide)); split pro rata to FY08 revenue (one line: the segment revenues are not transcribed), EUR bn
+  Q2 2009 (2009-07-22): revenues €5.466B -4.4%; gross margin +5.7%;
+  EBIT margin 16.70% (-163.9bp), pre-tax margin 15.30% (+60.7bp); net profit €713.5M vs €755.0M (-5.5%)
+  Activity: Q2 2009 Q2 2009 is H1 2009 (six months) (IB20) less Q1 2009 (three months) (IB19), each column as its own document prints it (Iberdrola reports cumulative periods): revenues €5,466.5M vs €5,719.0M, gross margin €2,498.3M vs €2,363.7M, EBIT €913.0M vs €1,048.9M, profit before tax €836.3M vs €840.2M
+  FY09: no revenue or margin guide in numbers (BASE takes Q2 2009 revenue growth); no numeric EPS guide for the year in any filing public on this date; the Strategic Plan 2008-2010's targets: multi-year objectives, display only (the ACN and MA rule): 'Crecimiento medio anual del 11% del Beneficio por Acción; El Beneficio Neto superará los 3.500 MM Eur en 2010' (IB10)
+
+  FY2009E EPS check:  €24.087B × 15.3% pre-tax × (1−23.2%) ÷ 4.895B  =  €0.58  (FY2009E: no numeric EPS guide for the year, FY08's €0.584 stands)
+  FY2011E BEAR check: €24.087B × 15.3% ÷ 5.645B  =  €0.50  (scenario €0.58)
+  FY2011E BULL check: €40.934B × 15.7% ÷ 5.645B  =  €0.88  (scenario €0.77)
+  Every 1pp of pre-tax margin ≈ €0.04 EPS ≈ €0.53/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                     -26.0%   ≥-6.0%   ≥14.0%   ≥35.0%     -4.4%  ◦ BASE  ██░░
+  Gross margin growth                 +7.0%   ≥11.0%   ≥14.0%   ≥17.0%     +5.7%  ⚠ BEAR  █░░░
+  EBIT margin change                -770.0bp  ≥-350.0bp  ≥60.0bp  ≥480.0bp  -163.9bp  ◦ BASE  ██░░
+  Pre-tax margin change             -720.0bp  ≥-310.0bp  ≥90.0bp  ≥500.0bp   +60.7bp  ◦ BASE  ██░░
+  Net profit growth                  +13.0%   ≥16.0%   ≥18.0%   ≥20.0%     -5.5%  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   2.19 / 4.00  (back-solved from €6.40 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.00  →  Gap -0.19  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY08 revenues +44.2%; Q2 gross margin +5.7%, EBIT margin 16.70% (-164bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 11.0x FY09E vs a 13.9x 5.7-yr median (15th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY09 revenue guide in numbers, Q2 2009 revenue growth (derived quarter) -4.4% vs a 39.4% 4-yr median  (-0.50 × 20%  =  -0.100)
+    +  dividend €0.327 a share for the last full year; the 2007 share issues for ScottishPower (in BASE as dilution)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth                       -4.4%    -26.0%  -21.6%  Prices, volumes and fuel pass-through…
+  Gross margin growth                  +5.7%     +7.0%   +1.3%  Generation margins and regulated inco…
+  EBIT margin change                -163.9bp  -770.0bp  -606.1bp  Costs and depreciation outrun revenues
+  Pre-tax margin change              +60.7bp  -720.0bp  -780.7bp  Financing costs and asset gains turn …
+  Net profit growth                    -5.5%    +13.0%  +18.5%  Net profit falls
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€6.49  (model)  /  €5.92 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: gross margin growth went from +15.7% (Q1 2009) to +5.7% (Q2 2009);
+  the bear case needs the EBIT margin (-163.9bp now) and revenues
+  (-4.4% now) to give way as well. Spain's networks and generation carry most of the gross margin;
+  the bear needs the regulated income and the generation margins to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €0.58  (FY2009E: no numeric EPS guide for the year, FY08's €0.584 stands)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2004 11.5x, 2005 12.0x, 2006 12.2x, 2007 15.2x, 2008 8.5x, 2009 7.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €6.42/share
+  Current €6.40 vs Updated EPP €6.42:  -0%  ✓ BELOW panic floor — deep-value zone
+  Bear €5.92 vs Updated EPP €6.42:  -8%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth                              -6.0       -1.6   BASE floor (vs -4 now)
+  Gross margin growth                         11.0       +5.3   BASE floor (vs +6 now)
+  EBIT margin change                        -350.0     -186.1   BASE floor (vs -164 now)
+  Pre-tax margin change                     -310.0     -370.7   BASE floor (vs +61 now)
+  Net profit growth                           16.0      +21.5   BASE floor (vs -6 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €0.58 × (1+0.0%)² = €0.58
+  At 13x P/E (conservative):  €7.59/share
+  + Cumul. dividends (2yr):  +€0.67/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €7.59  (▲1.19 from €6.40)
+  Conservative total return:  +29% over 2yr  = +15%/yr
+
+  At 11.0x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2011E EPS of €0.44,
+  i.e. -13.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €4.36  –  €7.96  (at 57th pct of range)
+  Annual dividend:      €0.33/share  (yield 5.1%)
+  Realized vol (1yr):   52% annualized
+  Beta vs broad market: 0.61
+  1-sigma range (1yr):  €3.09  –  €9.71  (€6.40 ± 52%)
+  2-sigma range (1yr):  €-0.22  –  €13.02
+  ────────────────────────────────────────────────────────────
+  Bear €5.92 requires:  ~0.1σ price move  (within normal vol range)
+  An integrated electricity utility (networks, generation, renewables) with a 0.6 beta: the stock is +43% off its March
+  low while gross margin growth went from +15.7% (Q1 2009) to +5.7% (Q2 2009).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.58  10.2x  €   5.92    40.7%     14.9%   +25.8pp  EPS +0.0%/yr (worst year FY04-FY08, capped at 0%); P/E to its 10th pct
+  BASE        0.45  13.9x  €   6.25    44.2%     51.9%    -7.6pp  EPS -11.8%/yr (Q2 revenue + margin + buyback); P/E at its 5.7-yr median
+  BULL        0.77  16.3x  €  12.55    12.7%     28.0%   -15.3pp  EPS +15.2%/yr (FY04-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.81  19.2x  €  15.55     2.4%      5.3%    -2.9pp  EPS +17.8%/yr (best 2-yr run FY04-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €7.14  /  Market EV: €8.46  /  Current: €6.40
+  Conservative EV (2yr, ④): €7.59 + €0.67 divs = €8.27 total value
+  Downside (→ Bear €5.92): 7.5%   Upside (→ Bull €12.55): 96.1%   Ratio B 0.08x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €6.40 the market needs €8.46 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.19 against a model
+  read of 2.00: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.08x      -0%    -0.19  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.10x      -0%    +0.38  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.19x      -0%    -0.42  MODESTLY OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.05x      -0%    -0.14  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.11x      -0%    -0.24  MODESTLY OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.08x      -0%    +0.11  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.08x     -22%    -0.19  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.08x      -0%    -0.03  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the 9M 2009 results (nine months) (its date is announced by a relevant-fact notice nearer the time) — the next read on the gross margin (+5.7% now) and revenues (-4.4% now)
+  (2) Margins — EBIT -163.9bp, pre-tax +60.7bp in Q2 2009: regulated tariffs, fuel and CO2 costs, financing
+  (3) The FY09 outlook — no numeric EPS guide for the year in force: Iberdrola guides in words and multi-year targets
+  (4) Net profit — Q2 2009 €713.5M vs €755.0M (-5.5%), the pre-tax margin +60.7bp
+  (5) Capital return at 11x — a dividend of €0.327 a share for the last full year (interim and complementary); no buyback programme in force: management's own read of the multiple
+  ◉ BUY  |  EPP floor €6.42  |  ADD below ~€5.31  |  TRIM above €12.55
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  WEC  ·  Wisconsin Energy Corporation  ·  $59.30  ·  RETROSPECTIVE as of 2011-01-14
+  Signal: ◐ WATCHLIST   Ratio B: 1.12x   Adj gap: +1.35  [UNDERVALUED]
+  Point-in-time: 18 sources, latest published 2011-01-14; latest print Q3 2010 (Oct 26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2010E revenues, USD bn  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2010E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Utility energy            $     4.9  $   4.9  $   5.3      +0.0      +0.4
+    -6.8% revenues in FY09
+  Non-utility energy and o  $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    +32.3% revenues in FY09
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     4.9  $   4.9  $   5.3      +0.0      +0.4
+  FY2010E = FY09 $4.13B × (1 + 19.2%: no FY10 revenue guide, Q3 2010 revenue growth (the release's income statement), applied to the year (no FY10 revenue guide)); split pro rata to FY09 operating revenues by segment (the selected data)
+  Q3 2010 (Oct 26): revenues $0.97B +19.3%; electric MWh sales +15.7%;
+  operating margin 20.86% (+806.0bp), pre-tax margin 18.01% (+684.0bp); EPS $0.95 vs $0.49
+  Activity: operating revenues $973.2M vs $815.5M, operating income $203.0M vs $104.4M, pre-tax income from continuing operations $175.3M vs $91.1M (the release's income statement, each quarter as the release shows it); electric MWh sales 8,391.9 vs 7,254.1 thousand (the Q3 2010 10-Q), public 2010-10-27; EPS $0.95 vs $0.49 from continuing operations, diluted
+  FY10: no revenue or margin guide in numbers (BASE takes Q3 2010 revenue growth); EPS $3.775 from the Q3 2010 release: '"Our revised earnings guidance for 2010 is in the range of $3.75 to $3.80 a share from continuing operations," Klappa added.' (EPS from continuing operations, diluted, as the company states it ('earnings per share of common stock', 'earnings from continuing operations'); the guides are given in 8-Ks and releases, and no filing gives an adjusted range)
+
+  FY2010E EPS check:  $4.9B × 14.4% pre-tax × (1−36.5%) ÷ 0.118B  =  $3.78  (FY2010E: EPS guide, the Q3 2010 release's EPS range $3.75-3.80, midpoint = $3.775)
+  FY2012E BEAR check: $4.9B × 14.4% ÷ 0.118B  =  $3.80  (scenario $1.99)
+  FY2012E BULL check: $5.3B × 14.8% ÷ 0.118B  =  $4.23  (scenario $5.40)
+  Every 1pp of pre-tax margin ≈ $0.26 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Electric MWh sales growth           -7.0%   ≥-3.0%    ≥1.0%    ≥8.0%    +15.7%  ★ XBULL  ████
+  Revenue growth                     -27.0%   ≥-9.0%   ≥10.0%   ≥48.0%    +19.3%  ▲ BULL  ███░
+  Operating margin change           -1620.0bp  ≥-770.0bp  ≥80.0bp  ≥410.0bp  +806.0bp  ★ XBULL  ████
+  Pre-tax margin change             -1210.0bp  ≥-580.0bp  ≥60.0bp  ≥230.0bp  +684.0bp  ★ XBULL  ████
+  EPS growth (continuing)            -72.0%  ≥-29.0%   ≥14.0%  ≥206.0%    +93.9%  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.35 / 4.00
+  Market composite:   2.17 / 4.00  (back-solved from $59 + 15% hurdle)
+  SCA adjustment:    +0.18  ·  EPP-distance adj +0.00  →  Adj composite 3.52  →  Gap +1.35  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY09 revenues -6.8%; Q3 electric MWh sales +15.7%, operating margin 20.86% (+806bp), pre-tax margin 18.01% (+684bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.7x FY10E vs a 15.3x 10-yr median (62nd percentile of its own range)  (-0.20 × 25%  =  -0.050)
+    +  Growth vs own history: no FY10 revenue guide, Q3 2010 revenue growth (the release's income statement) +19.3% vs a 4.7% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY09 free cash flow $(0.19)B (consolidated), dividend $1.60 a year, dividends paid on common stock $157.8M in 2009 ($1.35 a share), purchase of common stock $29.6M  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Electric MWh sales growth           +15.7%     -7.0%  -22.7%  Weather, the economy and wholesale vo…
+  Revenue growth                      +19.3%    -27.0%  -46.3%  Fuel pass-through, prices and volumes…
+  Operating margin change           +806.0bp  -1620.0bp  -2426.0bp  Costs and charges outrun revenues
+  Pre-tax margin change             +684.0bp  -1210.0bp  -1894.0bp  Financing costs and other income turn…
+  EPS growth (continuing)             +93.9%    -72.0%  -165.9%  Earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$43  (model)  /  $26 (defined)
+  Bear probability (proxy model):  3.0%
+
+  KEY TRIGGER: electric MWh sales growth went from +9.5% (Q2 2010) to +15.7% (Q3 2010);
+  the bear case needs the operating margin (+806.0bp now) and revenues
+  (+19.3% now) to give way as well. the utility energy segment carries nearly all of the revenues and earnings;
+  We Power's leases the rest; the bear needs the regulated utilities to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.77  (FY2010E: EPS guide, the Q3 2010 release's EPS range $3.75-3.80, midpoint = $3.775)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2001 12.1x, 2002 17.7x, 2003 13.3x, 2004 13.9x, 2005 13.8x, 2006 14.9x, 2007 14.8x, 2008 12.4x, 2009 11.4x, 2010 12.6x, 2011 15.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $49/share
+  Current $59 vs Updated EPP $49:  +21%  moderate distance to floor
+  Bear $26 vs Updated EPP $49:  -47%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Electric MWh sales growth                   -3.0      -18.7   BASE floor (vs +16 now)
+  Revenue growth                              -9.0      -28.3   BASE floor (vs +19 now)
+  Operating margin change                   -770.0    -1576.0   BASE floor (vs +806 now)
+  Pre-tax margin change                     -580.0    -1264.0   BASE floor (vs +684 now)
+  EPS growth (continuing)                    -29.0     -122.9   BASE floor (vs +94 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.77 × (1+17.6%)² = $5.22
+  At 15x P/E (conservative):  $78/share
+  + Cumul. dividends (2yr):  +$3.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $78  (▲19 from $59)
+  Conservative total return:  +38% over 2yr  = +19%/yr
+
+  At 15.7x the multiple is already near its 15x median, so the conservative
+  case is a growth question: breakeven at 15x needs FY2012E EPS of $3.73,
+  i.e. -0.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $46.84  –  $61.02  (at 88th pct of range)
+  Annual dividend:      $1.60/share  (yield 2.7%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.67
+  1-sigma range (1yr):  $50  –  $69  ($59 ± 16%)
+  2-sigma range (1yr):  $40  –  $78
+  ────────────────────────────────────────────────────────────
+  Bear $26 requires:  ~3.5σ price move  (unusual — requires fundamental break)
+  An electric and gas utility holding company (rate-regulated utilities in Wisconsin and Michigan) with a 0.7 beta: the stock is +24% off its June
+  low while electric MWh sales growth went from +9.5% (Q2 2010) to +15.7% (Q3 2010).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.99  13.3x  $     26     3.0%     15.2%   -12.2pp  EPS -27.3%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct
+  BASE        5.40  15.3x  $     83    10.4%     53.0%   -42.6pp  EPS +19.6%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        5.40  16.4x  $     89    36.2%     26.8%    +9.4pp  EPS +19.6%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.87  19.2x  $    132    50.5%      5.1%   +45.4pp  EPS +34.9%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $108  /  Market EV: $78  /  Current: $59
+  Conservative EV (2yr, ④): $78 + $3.30 divs = $82 total value
+  Downside (→ Bear $26): 56.2%   Upside (→ Bull $89): 50.1%   Ratio B 1.12x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $59 the market needs $78 in two years —
+  at or below the BASE case. That is a market composite of 2.17 against a model
+  read of 3.52: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.12x     +21%    +1.35  UNDERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.70x     +21%    +1.65  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.41x     +21%    +1.03  UNDERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          1.02x     +21%    +1.46  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.25x     +21%    +1.21  UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.12x     +21%    +1.66  UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.12x      -2%    +1.56  UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.12x     +21%    +1.65  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (early February) — the next read on electric MWh sales (+15.7% now) and revenues (+19.3% now)
+  (2) Margins — operating +806.0bp, pre-tax +684.0bp in Q3 2010: rate cases, fuel recovery, the Point Beach bill credits
+  (3) The FY10 outlook — EPS $3.775 (the Q3 2010 release's EPS range $3.75-3.80, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY09 cash provided by operating activities $628.8M less capital expenditures $817.7M
+  (5) Capital return at 16x — dividends paid on common stock $157.8M in 2009 ($1.35 a share), purchase of common stock $29.6M: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $49  |  ADD below ~$71  |  TRIM above $89
+════════════════════════════════════════════════════════════════════════
+

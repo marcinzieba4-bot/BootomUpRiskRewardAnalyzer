@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  TGT  ·  Target Corporation  ·  $88.64  ·  RETROSPECTIVE as of 2019-07-05
+  Signal: ✕ AVOID   Ratio B: 1.88x   Adj gap: -1.30  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2019-07-05; latest print Q1 FY19 (May 22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E total revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Sales                     $    78.2  $  78.2  $  80.7      +0.0      +2.5
+    +3.7% in FY18
+  Other revenue             $     1.0  $   1.0  $   1.0      +0.0      +0.0
+    -0.5% in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    79.2  $  79.2  $  81.7      +0.0      +2.5
+  FY2019E = FY18 $75.36B × (1 + 5.0%: Q1 FY19 total revenue growth applied to the year (no FY19 sales guide in numbers)); split pro rata to FY18 total revenue, two lines (FY2018 10-K)
+  Q1 FY19 (May 22): total revenues $17.63B +5.0%; comparable-store sales +4.8%; gross margin 29.61% (-17.1bp);
+  operating margin 6.51% (+26.2bp); EPS $1.53 vs $1.32; inventory +4.7% (-0.3pp vs revenues)
+  Revenue lines: sales $17.40B +5.1%, other revenue $0.23B +0.4%; comparable sales +4.8%; inventory $9.06B +4.7% year on year; EPS the company's adjusted figure, $1.53 as reported from continuing operations
+  FY19 guide: EPS $5.75-6.05 (from continuing operations, reported and adjusted alike; operating income to rise by a mid-single digit; Q1 FY19 release)
+
+  FY2019E EPS check:  ($79.2B × 5.49% − $0.46B interest) × (1−20.3%) ÷ 0.519B  =  $5.96  (FY2019E EPS, guide midpoint $5.90)
+  FY2021E BEAR check: ($79.2B × 5.49% − interest) ÷ 0.479B  =  $6.46  (scenario $4.79)
+  FY2021E BULL check: ($81.7B × 5.89% − interest) ÷ 0.479B  =  $7.23  (scenario $7.00)
+  Every 1pp of operating margin ≈ $1.22 EPS ≈ $17/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable-store sales              -2.0%    ≥1.0%    ≥5.0%    ≥6.0%     +4.8%  ◦ BASE  ██░░
+  Gross margin change               -80.0bp  ≥-20.0bp  ≥40.0bp  ≥90.0bp   -17.1bp  ◦ BASE  ██░░
+  Total revenue growth                +4.0%    ≥8.0%   ≥12.0%   ≥13.0%     +5.0%  ⚠ BEAR  █░░░
+  Inventory growth less rev. growth  +17.0pp   ≤7.0pp  ≤-3.0pp  ≤-6.0pp    -0.3pp  ◦ BASE  ██░░
+  Operating margin change           -60.0bp  ≥-20.0bp  ≥20.0bp  ≥140.0bp   +26.2bp  ▲ BULL  ███░
+  E-commerce: net effect on store sales   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.37 / 4.00  (back-solved from $89 + 15% hurdle)
+  SCA adjustment:    +0.07  ·  EPP-distance adj +0.00  →  Adj composite 2.07  →  Gap -1.30  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 total revenues +3.6% on comparable-store sales +5.0%, 1,844 stores; Q1 gross margin 29.61% (-17.1bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.0x FY19E vs a 14.0x 10-yr median (72nd percentile of its own range)  (-0.37 × 25%  =  -0.092)
+    +  Growth vs own history: no FY19 sales guide in numbers, Q1 FY19 total revenues +5% vs a 3.1% 9-yr median  (+0.19 × 20%  =  +0.038)
+    +  Cash $1.17B at 2019-05-04, FY18 free cash flow $2.45B, dividend $2.56 a year, $2.1 billion of shares repurchased in 2018  (+0.30 × 15%  =  +0.045)
+    +  Digital channels: digital sales added 1.8 points to fiscal 2018 comparable sales — Target sells online itself  (+0.20 × 10%  =  +0.020)
+    -  Online competition (FY2018 10-K): the retail industry's 'continuing migration to digital channels'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable-store sales               +4.8%     -2.0%   -6.8%  Traffic and ticket fall together
+  Gross margin change                -17.1bp   -80.0bp  -62.9bp  Markdowns and mix shift to food compr…
+  Total revenue growth                 +5.0%     +4.0%   -1.0%  Comps stall and new stores add less
+  Inventory growth less rev. growth    -0.3pp   +17.0pp  +17.3pp  Inventory outruns sales; markdowns fo…
+  Operating margin change            +26.2bp   -60.0bp  -86.2bp  Expense deleverage
+  E-commerce: net effect on store sales    +2.0/4    +1.0/4  -1.0/4  Online rivals take share faster than …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$69  (model)  /  $56 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: comparable-store sales went from +5.3% (Q4 FY18) to +4.8% (Q1 FY19);
+  the bear case needs a demand recession that gross margin (-17.1bp now)
+  and expense control no longer cover. Consumer spending drives demand, by the company's own account; the bear
+  needs markdowns to rise while comparable-store sales fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.90  (FY2019E EPS, guide midpoint)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2009 11.3x, 2010 12.6x, 2011 10.5x, 2012 10.6x, 2013 12.4x, 2014 13.0x, 2015 14.9x, 2016 13.3x, 2017 10.7x, 2018 11.3x, 2019 11.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $65/share
+  Current $89 vs Updated EPP $65:  +37%  moderate distance to floor
+  Bear $56 vs Updated EPP $65:  -14%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable-store sales                       1.0       -3.8   BASE floor (vs +5 now)
+  Gross margin change                        -20.0       -2.9   BASE floor (vs -17 now)
+  Total revenue growth                         8.0       +3.0   BASE floor (vs +5 now)
+  Inventory growth less rev. growth             7.0       +7.3   BASE floor (vs -0 now)
+  Operating margin change                    -20.0      -46.2   BASE floor (vs +26 now)
+  E-commerce: net effect on store sales             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.90 × (1+6.9%)² = $6.75
+  At 14x P/E (conservative):  $94/share
+  + Cumul. dividends (2yr):  +$5.27/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $94  (▲6 from $89)
+  Conservative total return:  +13% over 2yr  = +6%/yr
+
+  At 15.0x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2021E EPS of $5.95,
+  i.e. 0.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $60.15  –  $90.39  (at 94th pct of range)
+  Annual dividend:      $2.56/share  (yield 2.9%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 0.81
+  1-sigma range (1yr):  $64  –  $113  ($89 ± 28%)
+  2-sigma range (1yr):  $40  –  $137
+  ────────────────────────────────────────────────────────────
+  Bear $56 requires:  ~1.3σ price move  (within normal vol range)
+  A discount retailer with a 0.8 beta: the stock is +45% off its December
+  low while comparable-store sales went from +5.3% (Q4 FY18) to +4.8% (Q1 FY19).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.79  11.6x  $     56    17.6%      2.9%   +14.7pp  EPS -9.9%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        7.00  14.0x  $     98    61.5%     10.0%   +51.4pp  EPS +8.9%/yr (Q1 revenues + margin + buyback); P/E at its 10-yr median
+  BULL        7.00  15.2x  $    106    17.6%     35.0%   -17.4pp  EPS +8.9%/yr (FY09-FY18 CAGR); P/E holds its 75th pct
+  XBULL       7.98  16.5x  $    132     3.3%     52.2%   -48.8pp  EPS +16.3%/yr (best 2-yr run FY09-FY18); P/E at its 90th pct
+
+  Proxy EV (2yr): $93  /  Market EV: $117  /  Current: $89
+  Conservative EV (2yr, ④): $94 + $5.27 divs = $100 total value
+  Downside (→ Bear $56): 36.8%   Upside (→ Bull $106): 19.6%   Ratio B 1.88x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $89 the market needs $117 in two years —
+  above the BULL case. That is a market composite of 3.37 against a model
+  read of 2.07: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.88x     +37%    -1.30  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.01x     +37%    -0.83  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     3.70x     +37%    -1.70  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.48x     +37%    -1.15  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.41x     +37%    -1.44  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.88x     +37%    -1.00  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.88x      +7%    -1.30  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.88x     +37%    -0.85  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY19 print (mid-to-late August) — the next read on comparable-store sales (+4.8% now) and the guide
+  (2) Gross margin — -17.1bp in Q1 FY19: markdowns and mix against cost of sales, what must hold if comparable-store sales do not
+  (3) FY19 EPS guide $5.75-6.05 (Q1 FY19 release)
+  (4) Operating margin — 6.51% in Q1 FY19 (+26.2bp): where expense deleverage shows first
+  (5) Capital return at 15x — $277 million of shares repurchased in the quarter: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $65  |  ADD below ~$83  |  TRIM above $106
+════════════════════════════════════════════════════════════════════════
+

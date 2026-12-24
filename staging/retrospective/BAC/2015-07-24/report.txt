@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  BAC  ·  Bank of America Corporation  ·  $17.90  ·  RETROSPECTIVE as of 2015-07-24
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: +0.97  [UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2015-07-24; latest print Q1 FY15 (2015-04-29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenue, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2015E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 37.55  $37.55  $40.93    +0.00    +3.38
+    -5.5% revenue in FY14
+  Noninterest income            $ 41.64  $41.64  $45.38    +0.00    +3.74
+    -5.1% revenue in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 79.19  $79.19  $86.31    +0.00    +7.12
+  FY2015E = FY14 $84.247B × (1 − 6.0%: the Q1 FY15 filed revenue growth (draft guidance unavailable), YoY, applied to the year (draft guidance unverified)); split pro rata to FY14 income statement revenue components
+  Q1 FY15 (2015-04-29): revenue $21.202B -6.0% YoY (+13.2% QoQ); nonperforming assets -31.8% (loans -5.1%); noninterest expense -29.4%;
+  provision 3.61% of revenue (-86.3bp); pre-tax margin 22.37% (+2538.4bp); EPS $0.27 vs $(0.05)
+  Revenue: Q1 FY15 GAAP net revenue; Reported provision for credit losses; GAAP diluted EPS, normalization review pending; GAAP weighted-average diluted shares. The Q2 FY15 earnings call reported diluted EPS of +0.45; the operating signals still use the most recent complete filed comparison table
+  Q2 2015: interim draft uses reported revenue growth; releases and guidance are not complete
+
+  FY2015E EPS check:  $79.190B × 8.1% pre-tax × (1−29.5%) ÷ 11.267B  =  $0.40  (FY2015E: EPS guidance unavailable in draft sources, FY14's $0.36 stands)
+  FY2017E BEAR check: $79.190B × 8.1% ÷ 13.658B  =  $0.33  (scenario $0.01)
+  FY2017E BULL check: $86.310B × 8.5% ÷ 13.658B  =  $0.38  (scenario $0.25)
+  Every 1pp of pre-tax margin ≈ $0.050 EPS ≈ $1.59/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -16.0%    ≥-2.0%    ≥12.0%    ≥30.0%     -6.0%  ⚠ BEAR  █░░░
+  Credit cost (provision/revenue)     +940.0bp  ≤430.0bp  ≤-90.0bp  ≤-310.0bp   -86.3bp  ◦ BASE  ██░░
+  Expense growth less revenue          +12.0pp    ≤5.0pp   ≤-2.0pp   ≤-9.0pp   -23.4pp  ★ XBULL  ████
+  Nonperforming assets less loans      +37.0pp   ≤-6.0pp  ≤-48.0pp  ≤-51.0pp   -26.6pp  ◦ BASE  ██░░
+  Pre-tax margin change               -970.0bp  ≥-440.0bp  ≥100.0bp  ≥710.0bp  +2538.4bp  ★ XBULL  ████
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.40 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $17.90 + 15% hurdle)
+  SCA adjustment:    -0.01  ·  EPP-distance adj -0.20  →  Adj composite 2.19  →  Gap +0.97  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenue -5.3%, provision 2.7% of revenue; Q1 provision 3.6% of revenue (-86bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 49.7x FY15E vs a 32.0x 10-yr ex-FY09 ex-FY10 median (78th percentile of its own range)  (-0.47 × 25%  =  -0.117)
+    -  Growth vs own history: Q1 FY15 filed revenue growth (draft guidance unavailable) -6% vs a -5.3% 9-yr median  (-0.07 × 20%  =  -0.014)
+    +  Tier 1 capital ratio 12.30% (Q1 FY15), reported nonperforming assets $12.101B (-31.8% YoY) at the end of Q1 FY15, dividend $0.20 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -6.0%    -16.0%  -10.0%  Markets and fee revenue fall with the…
+  Credit cost (provision/revenue)      -86.3bp  +940.0bp  +1026.3bp  Loan losses and reserve builds take m…
+  Expense growth less revenue          -23.4pp   +12.0pp  +35.4pp  Noninterest expense does not fall wit…
+  Nonperforming assets less loans      -26.6pp   +37.0pp  +63.6pp  Problem assets grow faster than the l…
+  Pre-tax margin change               +2538.4bp  -970.0bp  -3508.4bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$231.45  (model)  /  $0.11 (defined)
+  Bear probability (proxy model):  11.1%
+
+  KEY TRIGGER: revenue went from -12.9% (Q4 FY14) to -6.0% YoY (Q1 FY15), +13.2% on the quarter before;
+  the bear case needs credit costs (-86.3bp of revenue now) rising further
+  and nonperforming assets (-26.6pp against loans) outgrowing the loan book. A credit downturn shows up in nonaccrual assets and the provision first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.36  (FY2015E: EPS guidance unavailable in draft sources, FY14's $0.36 stands)
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2005 10.3x, 2006 9.4x, 2007 12.5x, 2008 20.8x, 2011 499.0x, 2012 23.2x, 2013 12.3x, 2014 40.3x, 2015 42.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $7.20/share
+  Current $17.90 vs Updated EPP $7.20:  +149%  ⚠ far above floor — large drawdown room
+  Bear $0.11 vs Updated EPP $7.20:  -98%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -2.0       +4.0   BASE floor (vs -6 now)
+  Credit cost (provision/revenue)              430.0     +516.3   BASE floor (vs -86 now)
+  Expense growth less revenue                    5.0      +28.4   BASE floor (vs -23 now)
+  Nonperforming assets less loans               -6.0      +20.6   BASE floor (vs -27 now)
+  Pre-tax margin change                       -440.0    -2978.4   BASE floor (vs +2538 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.36 × (1+0.0%)² = $0.36
+  At 32x P/E (conservative):  $11.52/share
+  + Cumul. dividends (2yr):  +$0.41/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $11.52  (▼6.38 from $17.90)
+  Conservative total return:  -33% over 2yr  = -17%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (49.7x)
+  mean-reverts to 32x. Breakeven at 32x needs FY2017E EPS of $0.55,
+  i.e. 23.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $14.84  –  $18.48  (at 84th pct of range)
+  Annual dividend:      $0.20/share  (yield 1.1%)
+  Realized vol:         22% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.13
+  1-sigma range (1yr):  $14.05  –  $21.75  ($17.90 ± 22%)
+  2-sigma range (1yr):  $10.20  –  $25.60
+  ────────────────────────────────────────────────────────────
+  Bear $0.11 requires:  ~4.6σ price move  (unusual — requires fundamental break)
+  A bank whose earnings follow credit and markets: the stock is +19% off its August
+  low (52 weeks) while revenue went from -12.9% (Q4 FY14) to -6.0% YoY (Q1 FY15), +13.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.01   10.9x  $   0.11    11.1%     72.2%   -61.1pp  EPS -83.6%/yr (worst year FY05-FY14 ex-FY09 ex-FY10, capped at 0%); P/E to its 10th pct
+  BASE        0.25   32.0x  $   8.00    38.8%     20.7%   +18.1pp  EPS -16.1%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 ex-FY10 median
+  BULL        0.25   47.7x  $  11.93    42.1%      5.9%   +36.2pp  EPS -16.1%/yr (FY05-FY14 ex-FY09 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      32.40  631.0x  $20,444.40     8.0%      1.1%    +6.8pp  EPS +848.7%/yr (best 2-yr run FY05-FY14 ex-FY09 ex-FY10, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,635.72  /  Market EV: $231.45  /  Current: $17.90
+  Conservative EV (2yr, ④): $11.52 + $0.41 divs = $11.93 total value
+  Downside (→ Bear $0.11): 99.4%   Upside (→ Bull $11.93): -33.4%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $17.90 the market needs $23.67 in two years —
+  above the BULL case. That is a market composite of 1.22 against a model
+  read of 2.19: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +149%    +0.97  UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.13x    +149%    +1.14  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +149%    +0.83  UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +149%    +0.97  UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +149%    +0.97  UNDERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +149%    +1.27  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +116%    +0.97  UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +149%    +0.97  UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Release calendar unavailable in the draft source set — revenue against the Q1 FY15 filed revenue growth (draft guidance unavailable): -6% YoY
+  (2) Credit costs — the provision took 3.6% of revenue in Q1 FY15 (-86.3bp YoY): what must turn before earnings can
+  (3) Revenue guidance not yet verified in the point-in-time release set
+  (4) Nonaccrual loans and other assets — -31.8% against loans -5.1% in Q1 FY15 (-26.6pp): problem loans outgrowing the book would show here first
+  (5) Capital at 50x — dividend Management confirmed the increased quarterly rate of $0.05 on the earnings call.; Tier 1 capital ratio 12.30% at the end of Q1 FY15
+  ✕ AVOID  |  EPP floor $7.20  |  ADD below ~$6.80  |  TRIM above $11.93
+════════════════════════════════════════════════════════════════════════
+

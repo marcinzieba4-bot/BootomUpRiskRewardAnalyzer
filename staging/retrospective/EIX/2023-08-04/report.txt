@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  EIX  ·  Edison International  ·  $69.24  ·  RETROSPECTIVE as of 2023-08-04
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.57  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2023-08-04; latest print Q2 2023 (Jul 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric utility (SCE)    $    17.0  $  17.0  $  18.2      +0.0      +1.2
+    +15.4% revenues in FY22
+  Other (Edison Internatio  $     0.0  $   0.0  $   0.1      +0.0      +0.1
+    +54.8% revenues in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    17.0  $  17.0  $  18.3      +0.0      +1.3
+  FY2023E = FY22 $17.22B × (1 − 1.1%: no FY23 revenue guide in numbers, Q2 2023 revenue as reported, applied to the year (no FY23 revenue guide)); split pro rata to FY22 operating revenue, SCE and the rest (the statements of income)
+  Q2 2023 (Jul 27): revenues $3.96B -1.1%; SCE earnings (GAAP) +39.1%, EMG core earnings n/r;
+  operating margin 18.26% (+569.0bp); pre-tax margin 11.60% (+414.0bp); GAAP basic EPS $0.92 vs $0.63
+  Activity: total operating revenue $3,964M vs $4,008M a year earlier; SCE earnings (GAAP, net income available for common stock) $420M vs $302M (core $471M vs $418M: core earnings from the Q3 2019 release also exclude the amortization of SCE's Wildfire Insurance Fund contributions, an expense of each year of the fund's estimated ten-year life (it recurs), so GAAP basic EPS stands); EMG core earnings n/r: Edison Mission Energy is deconsolidated from 2012-12-17 (its Chapter 11 filing) and its results are non-core discontinued operations, so the release reports SCE and EIX parent & other only; operating income $724M, income before income taxes $460M; cash and cash equivalents $195M at the quarter's end (consolidated); EPS GAAP basic $0.92 vs $0.63 (core $1.01 vs $0.94)
+  FY23: no revenue or margin guide in numbers (BASE takes Q2 2023 revenue growth as reported); no GAAP EPS guide for the year: the Q2 2023 release's core range $4.55-4.85, 'EIX Core EPS | ​ | 4.55 | ​ | 4.85 | ​ | 4.55 | ​ | 4.85' (no field); shown only: 'EIX Basic EPS | ​ | 4.27 | ​ | 4.57 | ​ | 4.18 | ​ | 4.48' (Q2 2023 release, GAAP basic EPS, with the non-core items recorded to date only)
+
+  FY2023E EPS check:  $17.0B × 3.8% pre-tax × (1−-24.5%) ÷ 0.385B  =  $2.11  (FY2023E: no GAAP EPS guide for the year in scope (the Q2 2023 release's core range $4.55-4.85 gives no field: from the Q3 2019 release Edison International's core EPS range excludes the amortization of SCE's Wildfire Insurance Fund contributions, which recurs, and its basic EPS range includes non-core items recorded to date only, so it omits the rest of the year's amortization: neither is a GAAP EPS guide, so no field (the last full year's EPS stands, the SPGI and SYK reading)), FY20's GAAP basic $1.98 stands; the Q2 2023 release's $4.18-4.48 is GAAP basic EPS, with the non-core items recorded to date only, so it is shown only)
+  FY2025E BEAR check: $17.0B × 3.8% ÷ 0.398B  =  $2.04  (scenario $0.54)
+  FY2025E BULL check: $18.3B × 4.2% ÷ 0.398B  =  $2.42  (scenario $1.87)
+  Every 1pp of pre-tax margin ≈ $0.55 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  SCE earnings growth (GAAP)        -1036.0%  ≥-524.0%  ≥-11.0%  ≥216.0%    +39.1%  ▲ BULL  ███░
+  EMG core earnings growth          -113.0%  ≥-19.0%   ≥75.0%  ≥168.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                     -14.0%   ≥-5.0%    ≥4.0%   ≥17.0%     -1.1%  ◦ BASE  ██░░
+  Operating margin change           -7320.0bp  ≥-3750.0bp  ≥-190.0bp  ≥7110.0bp  +569.0bp  ▲ BULL  ███░
+  EPS growth (GAAP basic)            -69.0%  ≥-32.0%    ≥4.0%  ≥109.0%    +46.0%  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $69 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.20  →  Gap -1.57  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 revenues +15.5%; Q2 SCE earnings (GAAP) +39.1%, operating margin 18.26% (+569bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 35.0x FY23E vs a 16.7x 10-yr ex-FY21 ex-FY22 median (95th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY23 revenue guide in numbers, Q2 2023 revenue as reported -1.1% vs a 3.8% 9-yr median  (-0.49 × 20%  =  -0.098)
+    +  FY22 free cash flow $(2.56)B (consolidated), dividend $2.95 a year, common dividends paid $1,050M in 2022, no repurchase program (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  SCE earnings growth (GAAP)          +39.1%  -1036.0%  -1075.1%  Rate cases and cost recovery go again…
+  EMG core earnings growth               n/r   -113.0%     n/r  Wholesale power prices and margins fall
+  Revenue growth                       -1.1%    -14.0%  -12.9%  Fuel, power prices and volumes fall
+  Operating margin change           +569.0bp  -7320.0bp  -7889.0bp  Costs and charges outrun revenues
+  EPS growth (GAAP basic)             +46.0%    -69.0%  -115.0%  Earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$14  (model)  /  $7 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: SCE earnings growth went from +151.7% (Q1 2023) to +39.1% (Q2 2023);
+  the bear case needs EMG (n/r now) and revenues
+  (-1.1% now) to give way as well. SCE's rate-regulated earnings carry the cash; EME emerged from Chapter 11
+  on 2014-04-01 under its plan, and EMG no longer reports (n/r).
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.98  (FY2023E: no GAAP EPS guide for the year in scope (the Q2 2023 release's core range $4.55-4.85 gives no field: from the Q3 2019 release Edison International's core EPS range excludes the amortization of SCE's Wildfire Insurance Fund contributions, which recurs, and its basic EPS range includes non-core items recorded to date only, so it omits the rest of the year's amortization: neither is a GAAP EPS guide, so no field (the last full year's EPS stands, the SPGI and SYK reading)), FY20's GAAP basic $1.98 stands; the Q2 2023 release's $4.18-4.48 is GAAP basic EPS, with the non-core items recorded to date only, so it is shown only)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2013 11.7x, 2014 9.8x, 2015 13.6x, 2016 14.7x, 2017 14.1x, 2018 11.4x, 2019 14.2x, 2020 22.5x, 2023 32.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $28/share
+  Current $69 vs Updated EPP $28:  +150%  ⚠ far above floor — large drawdown room
+  Bear $7 vs Updated EPP $28:  -75%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  SCE earnings growth (GAAP)                -524.0     -563.1   BASE floor (vs +39 now)
+  EMG core earnings growth                   -19.0        n/r   BASE floor (not reported now)
+  Revenue growth                              -5.0       -3.9   BASE floor (vs -1 now)
+  Operating margin change                  -3750.0    -4319.0   BASE floor (vs +569 now)
+  EPS growth (GAAP basic)                    -32.0      -78.0   BASE floor (vs +46 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.98 × (1+0.0%)² = $1.98
+  At 16x P/E (conservative):  $32/share
+  + Cumul. dividends (2yr):  +$6.08/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $32  (▼38 from $69)
+  Conservative total return:  -45% over 2yr  = -23%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (35.0x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2025E EPS of $3.95,
+  i.e. 41.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $54.45  –  $74.92  (at 72th pct of range)
+  Annual dividend:      $2.95/share  (yield 4.3%)
+  Realized vol (1yr):   26% annualized
+  Beta vs broad market: 0.82
+  1-sigma range (1yr):  $51  –  $87  ($69 ± 26%)
+  2-sigma range (1yr):  $33  –  $105
+  ────────────────────────────────────────────────────────────
+  Bear $7 requires:  ~3.5σ price move  (unusual — requires fundamental break)
+  An electric utility holding company with a 0.8 beta: the stock is +26% off its October
+  low while SCE earnings growth went from +151.7% (Q1 2023) to +39.1% (Q2 2023).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.54  12.4x  $      7     9.3%      1.2%    +8.0pp  EPS -47.6%/yr (worst year FY13-FY20, capped at 0%); P/E to its 10th pct
+  BASE        1.87  16.7x  $     31    32.4%      4.3%   +28.1pp  EPS -2.8%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr ex-FY21 ex-FY22 median
+  BULL        1.87  18.9x  $     35    49.1%     15.0%   +34.1pp  EPS -2.8%/yr (FY13-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.17  32.2x  $     70     9.3%     79.5%   -70.2pp  EPS +4.8%/yr (best 2-yr run FY13-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $34  /  Market EV: $62  /  Current: $69
+  Conservative EV (2yr, ④): $32 + $6.08 divs = $38 total value
+  Downside (→ Bear $7): 89.9%   Upside (→ Bull $35): -49.5%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $69 the market needs $92 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.20: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +150%    -1.57  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +150%    -1.57  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +150%    -1.60  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +150%    -1.73  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +150%    -1.57  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +150%    -1.27  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +106%    -1.57  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +150%    -1.57  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October or early November) — the next read on SCE's GAAP (+39.1% now) and EMG's core (n/r now) earnings
+  (2) Margins — operating +569.0bp and pre-tax +414.0bp in Q2 2023: rate cases, power prices and charges
+  (3) The FY23 outlook — no GAAP EPS guide for the year in scope: the Q2 2023 release's core range excludes a recurring cost and its basic range the year's later non-core items
+  (4) Free cash flow — FY22 net cash provided by operating activities $3,216M less capital expenditures $5,778M (consolidated: SCE's utility investment above all)
+  (5) Capital return at 35x — common dividends paid $1,050M in 2022, no repurchase program (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $28  |  ADD below ~$26  |  TRIM above $35
+════════════════════════════════════════════════════════════════════════
+

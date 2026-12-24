@@ -1,0 +1,159 @@
+
+════════════════════════════════════════════════════════════════════════
+  KO  ·  The Coca-Cola Company  ·  $57.26  ·  RETROSPECTIVE as of 2023-11-17
+  Signal: ◎ ACCUMULATE   Ratio B: 1.07x   Adj gap: -0.54  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2023-11-17; latest print Q3 2023 (Oct 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2023E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Europe, Middle East and Afri  $  7.59  $ 7.59  $ 7.44    +0.00    -0.15
+    +5.1% revenue in FY22
+  Latin America                 $  5.40  $ 5.40  $ 5.30    +0.00    -0.10
+    +18.5% revenue in FY22
+  North America                 $ 17.23  $17.23  $16.91    +0.00    -0.32
+    +18.8% revenue in FY22
+  Asia Pacific                  $  5.18  $ 5.18  $ 5.08    +0.00    -0.10
+    +0.6% revenue in FY22
+  Global Ventures               $  3.13  $ 3.13  $ 3.07    +0.00    -0.06
+    +1.4% revenue in FY22
+  Bottling Investments          $  8.67  $ 8.67  $ 8.51    +0.00    -0.16
+    +9.6% revenue in FY22
+  Corporate                     $  0.10  $ 0.10  $ 0.10    +0.00    +0.00
+    +13.3% revenue in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 47.30  $47.30  $46.41    +0.00    -0.89
+  FY2023E = FY22 $43.004B × (1 + 10.0%: the Q3 2023 net revenue growth excluding currency (the outlook is for organic revenue), YoY, applied to the year (no FY23 revenue guide)); split pro rata to FY22 revenues from third parties by operating segment (FY2022 10-K)
+  Q3 2023 (Oct 24): net revenue $11.953B +8.0% YoY (+10% excluding currency); unit case volume +2%;
+  gross margin 61.04% (+231.2bp); operating margin 27.36% (-55.6bp); EPS $0.71 vs $0.65 (+9.2%)
+  Revenue: net operating revenues $11,953M vs $11,063M a year earlier; +10% excluding currency ('% Change — Comparable Currency Neutral (Non-GAAP): net operating revenues 10'); unit case volume +2% ('Global Unit Case Volume Grew 2%'); operating income as reported $3,270M vs $3,088M (after items impacting comparability, a hedge mark-to-market among them, $3,536M vs $3,258M); diluted EPS as reported $0.71 vs $0.65 (after those items $0.74 vs $0.69); diluted shares 4,339M
+  FY23: no guide on the model's measures; the latest outlook (Q3 2023 release, 2023-10-24, display only): 'The company expects to deliver organic revenue (non-GAAP) growth of 10% to 11%.' — organic revenue leaves out acquisitions, divestitures and structural changes; the EPS outlook is 'the company expects to deliver comparable currency neutral EPS (non-GAAP) growth of 13% to 14% and comparable EPS (non-GAAP) growth of 7% to 8%, versus $2.48 in 2022.', and comparable EPS also leaves out a hedge mark-to-market; the guided tax rate 'does not include the impact of ongoing tax litigation with the IRS, if the company were not to prevail'; BASE takes Q3 2023 net revenue growth excluding currency; deals (2023-10-24, text only): bottlers to be sold: 'As of September 29, 2023, the Company’s bottling operations in the Philippines and Bangladesh met the criteria to be classified as held for sale.' (Q3 2023 10-Q)
+
+  FY2023E EPS check:  $47.300B × 27.2% pre-tax × (1−18.1%) ÷ 4.339B  =  $2.43  (FY2023E: no GAAP EPS guide, FY22's GAAP $2.19 stands (the company's $2.48 after items impacting comparability also leaves out a hedge mark-to-market, a timing item))
+  FY2025E BEAR check: $47.300B × 27.2% ÷ 4.304B  =  $2.45  (scenario $1.55)
+  FY2025E BULL check: $46.410B × 27.6% ÷ 4.304B  =  $2.43  (scenario $2.67)
+  Every 1pp of pre-tax margin ≈ $0.089 EPS ≈ $2.37/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Unit case volume growth                +0.0%     ≥2.0%     ≥4.0%     ≥9.0%     +2.0%  ◦ BASE  ██░░
+  Gross margin change                 -440.0bp  ≥-190.0bp   ≥70.0bp  ≥430.0bp  +231.2bp  ▲ BULL  ███░
+  Net revenue growth                     -8.0%    ≥-2.0%     ≥4.0%    ≥12.0%     +8.0%  ▲ BULL  ███░
+  SG&A growth less revenue growth       +7.0pp    ≤5.0pp    ≤2.0pp   ≤-3.0pp    +3.8pp  ◦ BASE  ██░░
+  Operating margin change             -1330.0bp  ≥-670.0bp  ≥-10.0bp  ≥920.0bp   -55.6bp  ◦ BASE  ██░░
+  Disruption theme: none on the watch list    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   3.14 / 4.00  (back-solved from $57.26 + 15% hurdle)
+  SCA adjustment:    +0.25  ·  EPP-distance adj +0.00  →  Adj composite 2.60  →  Gap -0.54  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 unit case volume +5%, net operating revenues $43.004B (+11.3%) (FY2022 10-K); Q3 unit case volume +2% YoY  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 26.1x FY23E vs a 26.5x 10-yr ex-FY17 median (45th percentile of its own range)  (+0.08 × 25%  =  +0.020)
+    +  Growth vs own history: Q3 2023 net revenue growth excluding currency (the outlook is for organic revenue) +10% vs a -3.7% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, short-term investments and marketable securities $15.435B, loans, notes and long-term debt $40.171B (Q3 2023), FY22 free cash flow $9.534B (operating cash flow $11,018M less purchases of property, plant and equipment $1,484M (FY2022 10-K)), dividend $1.84 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Unit case volume growth                +2.0%     +0.0%   -2.0%  Consumers cut back or switch
+  Gross margin change                 +231.2bp  -440.0bp  -671.2bp  Input costs, bottler consolidation
+  Net revenue growth                     +8.0%     -8.0%  -16.0%  A stronger dollar, weaker pricing
+  SG&A growth less revenue growth       +3.8pp    +7.0pp  +3.2pp  Marketing outruns revenue
+  Operating margin change              -55.6bp  -1330.0bp  -1274.4bp  Costs outrun concentrate pricing
+  Disruption theme: none on the watch list    +2.0/4    +1.0/4  -1.0/4  A live disruption theme that Coca-Col…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$46.53  (model)  /  $36.58 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: unit case volume went from +0% (Q2 2023) to +2% YoY (Q3 2023), net revenue +8.0%;
+  the bear case needs volume stalling while SG&A (+3.8pp against revenue now) outruns
+  sales, with the operating margin (-55.6bp now) giving way. A beverage company's trouble shows up in unit cases
+  before earnings; the bear needs consumers to turn away or bottlers to cut.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.19  (FY2023E: no GAAP EPS guide, FY22's GAAP $2.19 stands (the company's $2.48 after items impacting comparability also leaves out a hedge mark-to-market, a timing item))
+  Min viable P/E at panic:          22x  [median of calendar-year P/E lows: 2013 20.6x, 2014 23.2x, 2015 22.7x, 2016 27.0x, 2018 27.7x, 2019 21.6x, 2020 21.0x, 2021 21.4x, 2022 24.8x, 2023 23.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $48.18/share
+  Current $57.26 vs Updated EPP $48.18:  +19%  moderate distance to floor
+  Bear $36.58 vs Updated EPP $48.18:  -24%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Unit case volume growth                        2.0       +0.0   BASE floor (vs +2 now)
+  Gross margin change                         -190.0     -421.2   BASE floor (vs +231 now)
+  Net revenue growth                            -2.0      -10.0   BASE floor (vs +8 now)
+  SG&A growth less revenue growth                5.0       +1.2   BASE floor (vs +4 now)
+  Operating margin change                     -670.0     -614.4   BASE floor (vs -56 now)
+  Disruption theme: none on the watch list             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.19 × (1+8.4%)² = $2.57
+  At 26x P/E (conservative):  $66.91/share
+  + Cumul. dividends (2yr):  +$3.79/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $66.91  (▲9.65 from $57.26)
+  Conservative total return:  +23% over 2yr  = +12%/yr
+
+  At 26.1x the multiple is already near its 26x median, so the conservative
+  case is a growth question: breakeven at 26x needs FY2025E EPS of $2.06,
+  i.e. -3.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $51.55  –  $64.99  (at 42th pct of range)
+  Annual dividend:      $1.84/share  (yield 3.2%)
+  Realized vol:         14% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.38
+  1-sigma range (1yr):  $49.47  –  $65.05  ($57.26 ± 14%)
+  2-sigma range (1yr):  $41.69  –  $72.83
+  ────────────────────────────────────────────────────────────
+  Bear $36.58 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A concentrate and bottling business sold in more than 200 countries: the stock is +9% off its October
+  low (52 weeks) while unit case volume went from +0% (Q2 2023) to +2% YoY (Q3 2023), net revenue +8.0%.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.55   23.6x  $  36.58    12.0%      4.0%    +8.1pp  EPS -15.8%/yr (worst year FY13-FY22 ex-FY17, capped at 0%); P/E to its 10th pct
+  BASE        2.67   26.5x  $  70.75    42.0%     13.9%   +28.1pp  EPS +10.4%/yr (Q3 net revenue YoY ex currency + margin + buyback); P/E at its 10-yr ex-FY17 median
+  BULL        2.67   28.7x  $  76.63    38.7%     48.5%    -9.9pp  EPS +10.4%/yr (FY13-FY22 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.68   30.3x  $  81.20     7.3%     33.6%   -26.3pp  EPS +10.6%/yr (best 2-yr run FY13-FY22 ex-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $69.67  /  Market EV: $75.75  /  Current: $57.26
+  Conservative EV (2yr, ④): $66.91 + $3.79 divs = $70.70 total value
+  Downside (→ Bear $36.58): 36.1%   Upside (→ Bull $76.63): 33.8%   Ratio B 1.07x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $57.26 the market needs $75.73 in two years —
+  between the BASE and BULL cases. That is a market composite of 3.14 against a model
+  read of 2.60: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.07x     +19%    -0.54  OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.80x     +19%    +0.16  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     1.65x     +19%    -1.17  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.90x     +19%    -0.10  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.27x     +19%    -0.90  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.07x     +19%    -0.25  MODESTLY OVERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.07x      +5%    -0.54  OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.07x     +19%    +0.28  MODESTLY UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 and full-year print (February) — net revenue against the Q3 2023 net revenue growth excluding currency (the outlook is for organic revenue): +10% YoY
+  (2) Gross margin — +231.2bp in Q3 2023: input costs and consolidated bottlers against pricing
+  (3) The FY23 outlook (Q3 2023 release) — organic revenue growth and comparable EPS, measures the model does not use (display only)
+  (4) Price, mix, currency and bottlers bought or sold — unit case volume +2% in Q3 2023 against net revenue +8.0%: acquisitions, divestitures and structural items -1 points
+  (5) Capital structure at 26x — dividend $0.46 a quarter; repurchases: 'The company continues to expect to repurchase shares to offset dilution resulting from employee stock-based compensation plans and may also use a portion of the proceeds we expect to receive from nonoperating activities to repurchase additional shares.' (Q3 2023 release)
+  ◎ ACCUMULATE  |  EPP floor $48.18  |  ADD below ~$60.14  |  TRIM above $76.63
+════════════════════════════════════════════════════════════════════════
+

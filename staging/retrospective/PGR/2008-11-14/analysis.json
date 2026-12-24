@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PGR",
+ "company": "The Progressive Corporation",
+ "as_of": "2008-11-14",
+ "price_date": "2008-11-14",
+ "price": 14.13,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); net premiums earned, combined ratio, investment income, book value and pre-tax margin signals (the CB set) with Progressive's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Progressive’s insurance subsidiaries and affiliate provide personal and commercial automobile insurance and other specialty property-casualty insurance and related services throughout the United States.' (FY2007 10-K, Item 1): no FY2007 10-K sentence calls the business cyclical (the word appears in no Item 1, 1A or annual report passage), so DURABLE (the CHTR and SPGI reading; label only); 'We also do not provide earnings estimates to the market and do not comment on earnings estimates by analysts.'; no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Progressive’s insurance subsidiaries and affiliate provide personal and commercial automobile insurance and other specialty property-casualty insurance and related services throughout the United States.' (FY2007 10-K, Item 1): no FY2007 10-K sentence calls the business cyclical (the word appears in no Item 1, 1A or annual report passage), so DURABLE (the CHTR and SPGI reading; label only); 'We also do not provide earnings estimates to the market and do not comment on earnings estimates by analysts.'; no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.42x; -22% to EPP floor; model-vs-market gap +0.41; conservative 2yr +66%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.42,
+  "ratio_b_fmt": "0.42x",
+  "epp": 18.15,
+  "epp_gap_pct": -22.1,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.35,
+  "sca": 0.15,
+  "adj_composite": 1.7,
+  "market_composite": 1.29,
+  "adj_gap": 0.41,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 65.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.04,
+    "pe": 10.9,
+    "price": 0.44,
+    "desc": "EPS -84.8%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.64,
+    "pe": 14.0,
+    "price": 8.96,
+    "desc": "EPS -37.9%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.14,
+    "pe": 21.9,
+    "price": 46.87,
+    "desc": "EPS +13.9%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 24.75,
+    "pe": 43.1,
+    "price": 1066.73,
+    "desc": "EPS +287.3%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.42,
+   "epp_gap_pct": -22.1,
+   "adj_gap": 0.41,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.17,
+   "epp_gap_pct": -22.1,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.87,
+   "epp_gap_pct": -22.1,
+   "adj_gap": 0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 65.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.4,
+   "epp_gap_pct": -22.1,
+   "adj_gap": 0.42,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.44,
+   "epp_gap_pct": -22.1,
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.42,
+   "epp_gap_pct": -22.1,
+   "adj_gap": 0.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.42,
+   "epp_gap_pct": -38.8,
+   "adj_gap": 0.41,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.42,
+   "epp_gap_pct": -22.1,
+   "adj_gap": 0.59,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "PGR (retrospective, 2008-11-14) ◉ BUY — Ratio B 0.42x (96.9% downside to Bear $0.44 / +231.7% upside to Bull $46.87) | Adj composite 1.70 vs market 1.29: gap +0.41 [MODESTLY UNDERVALUED] | -22% above the EPP floor $18.15 (11x FY08E $1.65) | Conservative 2-yr case: +65.5% total (+32.8%/yr) | At 8.6x FY08E the 15% hurdle price $18.69 sits between the BASE and BULL cases; revenue -40.4% YoY in Q3 2008, forward revenues -40.4% (Q3 2008 revenue growth (no Q4 2008 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PG10",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-27 10:46 ET, during the session",
+   "title": "Progressive FY2007 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000095015208001442/0000950152-08-001442.txt",
+   "supports": "the statements of income; the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG3",
+   "published": "2001-03-29",
+   "filed": "filed 2001-03-29 (EDGAR gives the date only)",
+   "title": "Progressive FY2000 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000095015201001830/0000950152-01-001830.txt",
+   "supports": "the statements of income; rule T and the diluted shares of the history's earlier years"
+  },
+  {
+   "id": "PG4",
+   "published": "2002-03-28",
+   "filed": "the 10-K405 filed 2002-03-28 (EDGAR gives the date only)",
+   "title": "Progressive FY2001 10-K405 (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000095015202002479/0000950152-02-002479.txt",
+   "supports": "the statements of income; rule T and the diluted shares of the history's earlier years"
+  },
+  {
+   "id": "PG5",
+   "published": "2003-03-14",
+   "filed": "accepted 2003-03-14 12:47 ET, during the session",
+   "title": "Progressive FY2002 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000095015203002937/0000950152-03-002937.txt",
+   "supports": "the statements of income; rule T and the diluted shares of the history's earlier years"
+  },
+  {
+   "id": "PG6",
+   "published": "2004-03-05",
+   "filed": "accepted 2004-03-04 17:05 ET, after the close: counts from 2004-03-05",
+   "title": "Progressive FY2003 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000095015204001600/0000950152-04-001600.txt",
+   "supports": "the statements of income; rule T and the diluted shares of the history's earlier years"
+  },
+  {
+   "id": "PG7",
+   "published": "2005-03-01",
+   "filed": "accepted 2005-03-01 14:53 ET, during the session",
+   "title": "Progressive FY2004 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000095015205001650/0000950152-05-001650.txt",
+   "supports": "the statements of income; rule T and the diluted shares of the history's earlier years"
+  },
+  {
+   "id": "PG8",
+   "published": "2006-03-01",
+   "filed": "accepted 2006-02-28 16:01 ET, after the close: counts from 2006-03-01",
+   "title": "Progressive FY2005 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000095015206001512/0000950152-06-001512.txt",
+   "supports": "the statements of income; rule T and the Ten Year Summary for 1996 and the diluted shares of the history's earlier years"
+  },
+  {
+   "id": "PG9",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-28 11:28 ET, during the session",
+   "title": "Progressive FY2006 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000095015207001579/0000950152-07-001579.txt",
+   "supports": "the statements of income; the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG18",
+   "published": "2008-01-16",
+   "filed": "accepted 2008-01-16 10:09 ET, during the session: public before that day's close",
+   "title": "Progressive December 2007 results (8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000095015208000286/0000950152-08-000286.txt",
+   "supports": "Q4 2007: the month and quarter table, the year-to-date statement of income, book value per share; the full year"
+  },
+  {
+   "id": "PG19",
+   "published": "2008-04-09",
+   "filed": "accepted 2008-04-09 10:24 ET, during the session: public before that day's close",
+   "title": "Progressive March 2008 results (8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000095015208002665/0000950152-08-002665.txt",
+   "supports": "Q1 2008: the month and quarter table, the year-to-date statement of income, book value per share"
+  },
+  {
+   "id": "PG20",
+   "published": "2008-07-10",
+   "filed": "accepted 2008-07-10 10:05 ET, during the session: public before that day's close",
+   "title": "Progressive June 2008 results (8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000095015208005311/0000950152-08-005311.txt",
+   "supports": "Q2 2008: the month and quarter table, the year-to-date statement of income, book value per share"
+  },
+  {
+   "id": "PG21",
+   "published": "2008-10-10",
+   "filed": "accepted 2008-10-10 11:27 ET, during the session: public before that day's close",
+   "title": "Progressive September 2008 results (8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000119312508208901/0001193125-08-208901.txt",
+   "supports": "Q3 2008: the month and quarter table, the year-to-date statement of income, book value per share"
+  },
+  {
+   "id": "PG17",
+   "published": "2007-10-10",
+   "filed": "accepted 2007-10-10 10:27 ET, during the session: public before that day's close",
+   "title": "Progressive September 2007 results (8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000095015207007959/0000950152-07-007959.txt",
+   "supports": "Q3 2007: the month and quarter table, the year-to-date statement of income, book value per share"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-11-14",
+   "title": "Yahoo Finance daily prices, PGR and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PGR/history",
+   "supports": "close $14.13 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-11-16"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}

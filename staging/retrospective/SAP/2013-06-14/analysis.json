@@ -1,0 +1,296 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SAP",
+ "company": "SAP AG",
+ "as_of": "2013-06-14",
+ "price_date": "2013-06-14",
+ "price": 57.26,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); software, support, services and margin signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We derive our revenue from fees charged to our customers for licensing of our on-premise software products, solutions, and the use of our cloud subscription solutions.' (FY2012 20-F); the report does not call its business cyclical; CLOUD is on the watch list, acknowledged in the report's own words; OFFSHORE is scoped to IT services: services are 19% of revenue and the report names no offshore competition for them",
+  "theme_watch": [
+   {
+    "theme": "CLOUD",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: SAP's own FY2012 20-F says 'The software industry continues to evolve rapidly and currently is undergoing a significant shift due to innovations in the areas of mobile, Big Data, cloud computing, and social media.' and 'This could result in increased price pressure, cost increases, and loss of market share'. SAP sells cloud software as well: 'We generate cloud subscription and support revenue when we provide software and the respective support for delivery in the cloud'. The stock trades at 24.2x FY13E — near its own median. Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market pricing cloud substitution of SAP's licensed software specifically."
+   }
+  ],
+  "evidence": [
+   "SA47"
+  ]
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'We derive our revenue from fees charged to our customers for licensing of our on-premise software products, solutions, and the use of our cloud subscription solutions.' (FY2012 20-F); the report does not call its business cyclical; CLOUD is on the watch list, acknowledged in the report's own words; OFFSHORE is scoped to IT services: services are 19% of revenue and the report names no offshore competition for them. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.25x; +15% to EPP floor; model-vs-market gap -0.24; conservative 2yr +24%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.25,
+  "ratio_b_fmt": "1.25x",
+  "epp": 49.77,
+  "epp_gap_pct": 15.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.1,
+  "adj_composite": 2.099,
+  "market_composite": 2.34,
+  "adj_gap": -0.24,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 24.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.59,
+    "pe": 15.6,
+    "price": 25,
+    "desc": "EPS -18.0%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.0,
+    "pe": 24.0,
+    "price": 72,
+    "desc": "EPS +12.5%/yr (FY13 software and support outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.0,
+    "pe": 27.8,
+    "price": 83,
+    "desc": "EPS +12.5%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.66,
+    "pe": 31.1,
+    "price": 145,
+    "desc": "EPS +40.2%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.25,
+   "epp_gap_pct": 15.0,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 24.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.65,
+   "epp_gap_pct": 15.0,
+   "adj_gap": 0.22,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.32,
+   "epp_gap_pct": 15.0,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 24.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.09,
+   "epp_gap_pct": 15.0,
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 24.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.4,
+   "epp_gap_pct": 15.0,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 24.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.25,
+   "epp_gap_pct": 15.0,
+   "adj_gap": 0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 24.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.25,
+   "epp_gap_pct": 0.7,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 24.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.25,
+   "epp_gap_pct": 15.0,
+   "adj_gap": 0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 24.3,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "SAP (retrospective, 2013-06-14) ◐ WATCHLIST — Ratio B 1.25x (56.3% downside to Bear €25 / +45.0% upside to Bull €83) | Adj composite 2.10 vs market 2.34: gap -0.24 [MODESTLY OVERVALUED] | +15% above the EPP floor €50 (21x FY13E €2.37) | Conservative 2-yr case: +24.3% total (+12.2%/yr) | At 24.2x FY13E the 15% hurdle price €76 sits between the BASE and BULL cases; software revenue +3.1% in Q1 FY13, forward revenue growth +11-13% (FY13 software and software-related service revenue outlook at constant currencies); cloud is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "SA1",
+   "published": "2001-03-28",
+   "filed": "filed 2001-03-28 (EDGAR gives no hour)",
+   "title": "SAP FY2000 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000095012301002748/y99519e20-f.txt",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA2",
+   "published": "2002-03-28",
+   "filed": "filed 2002-03-28 (EDGAR gives no hour)",
+   "title": "SAP FY2001 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000089322002000372/w58561e20-f.txt",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA3",
+   "published": "2003-03-24",
+   "filed": "accepted 2003-03-21 23:18 German time, after the close",
+   "title": "SAP FY2002 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000115697303000399/f00507e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA4",
+   "published": "2004-03-24",
+   "filed": "accepted 2004-03-23 23:22 German time, after the close",
+   "title": "SAP FY2003 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000115697304000314/f00725e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA5",
+   "published": "2005-03-23",
+   "filed": "accepted 2005-03-22 22:56 German time, after the close",
+   "title": "SAP FY2004 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000115697305000351/f00929e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA6",
+   "published": "2006-03-23",
+   "filed": "accepted 2006-03-22 23:31 German time, after the close",
+   "title": "SAP FY2005 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693206000103/f01197e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA7",
+   "published": "2007-04-04",
+   "filed": "accepted 2007-04-03 18:15 German time, after the close",
+   "title": "SAP FY2006 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693207000138/f01557e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA8",
+   "published": "2008-04-03",
+   "filed": "accepted 2008-04-02 23:02 German time, after the close",
+   "title": "SAP FY2007 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693208000133/f01936e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA9",
+   "published": "2009-03-27",
+   "filed": "accepted 2009-03-26 22:00 German time, after the close",
+   "title": "SAP FY2008 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693209000072/f03049e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA31",
+   "published": "2011-03-21",
+   "filed": "accepted 2011-03-18 22:30 German time, after the close",
+   "title": "SAP FY2010 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000095012311026935/f03567e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA39",
+   "published": "2012-03-23",
+   "filed": "accepted 2012-03-23 12:20 German time, during the session",
+   "title": "SAP FY2011 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000119312512128394/d300632d20f.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA47",
+   "published": "2013-03-22",
+   "filed": "accepted 2013-03-22 13:11 German time, during the session",
+   "title": "SAP FY2012 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000119312513120941/d481961d20f.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA46",
+   "published": "2013-01-23",
+   "filed": "released 2013-01-23, before the 6-K",
+   "title": "SAP Q4 2012 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000119312513021397/d472202dex991.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  {
+   "id": "SA48",
+   "published": "2013-04-19",
+   "filed": "released 2013-04-19, before the 6-K",
+   "title": "SAP Q1 2013 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000119312513164506/d525784dex991.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  {
+   "id": "SA22",
+   "published": "2006-12-21",
+   "filed": "accepted 2006-12-21 12:05 German time, during the session",
+   "title": "SAP announcement of its bonus shares",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693206000397/f01501e6vk.htm",
+   "supports": "bonus shares"
+  },
+  {
+   "id": "W0",
+   "published": "2013-06-14",
+   "title": "Yahoo Finance daily prices, SAP.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SAP.DE/history",
+   "supports": "close €57.26 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

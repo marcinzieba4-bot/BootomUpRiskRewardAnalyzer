@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  DE  ·  Deere & Company  ·  $69.18  ·  RETROSPECTIVE as of 2008-07-25
+  Signal: ◉ BUY   Ratio B: 0.50x   Adj gap: +1.54  [UNDERVALUED]
+  Point-in-time: 8 sources, latest published 2008-07-25; latest print Q2 FY08 (2008-05-14)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E net sales and revenues, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Agricultural equipment    $    14.3  $  14.3  $  16.3      +0.0      +2.0
+    +18.5% revenues in FY07
+  Commercial and consumer   $     5.1  $   5.1  $   5.8      +0.0      +0.7
+    +11.8% revenues in FY07
+  Construction and forestr  $     5.9  $   5.9  $   6.8      +0.0      +0.9
+    -12.8% revenues in FY07
+  Credit                    $     2.5  $   2.5  $   2.8      +0.0      +0.3
+    +15.1% revenues in FY07
+  Other                     $     0.6  $   0.6  $   0.7      +0.0      +0.1
+    +12.1% revenues in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    28.4  $  28.4  $  32.4      +0.0      +4.0
+  FY2008E = FY07 $24.08B × (1 + 17.8%: the outlook of about +20% for the year's equipment sales, credit and other revenues held); split pro rata to FY07 net sales and revenues by line, $M (DR13)
+  Q2 FY08 (2008-05-14): equipment net sales $7.47B +19.2%; agricultural equipment +34.4%, construction and forestry -7.2%;
+  net sales and revenues $8.10B +17.7%; equipment operating margin 14.75% (+152.4bp); pretax margin 14.36% (+143.9bp); EPS $1.74 vs $1.36
+  Activity: equipment operating profit $1,102M vs $829M; pretax income $1,163M vs $889M, credit included; items: none listed
+  FY08 outlook of the Q2 FY08 release: 'Company equipment sales are projected to increase by about 20 percent for both the full year and the third quarter of 2008.' 'Included in the forecast is about 5 percent of currency translation impact for the year and about 4 percent for the quarter.' 'Deere’s net income is forecast to be about $2.2 billion for full-year 2008 and in a range of $550 million to $575 million for the third quarter.'; on markets and costs: 'Escalating raw-material costs and the availability of various parts and components are expected to have an impact on operations for the balance of the year'
+
+  FY2008E EPS check:  $28.4B × 11.1% pre-tax × (1−33.0%) ÷ 0.440B  =  $4.81  (FY2008E: net income outlook of about $2.2B over 439.6M diluted shares, Q2 FY08 release)
+  FY2010E BEAR check: $28.4B × 11.1% ÷ 0.432B  =  $4.89  (scenario $0.27)
+  FY2010E BULL check: $32.4B × 11.5% ÷ 0.432B  =  $5.78  (scenario $6.83)
+  Every 1pp of pre-tax margin ≈ $0.43 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Agricultural equipment sales       -70.0%  ≥-31.0%    ≥8.0%   ≥31.0%    +34.4%  ★ XBULL  ████
+  Construction & forestry sales      -47.0%  ≥-18.0%   ≥12.0%   ≥54.0%     -7.2%  ◦ BASE  ██░░
+  Equipment net sales                -45.0%  ≥-19.0%    ≥8.0%   ≥32.0%    +19.2%  ▲ BULL  ███░
+  Equipment margin change           -1910.0bp  ≥-920.0bp  ≥60.0bp  ≥550.0bp  +152.4bp  ▲ BULL  ███░
+  Pretax margin change              -1690.0bp  ≥-820.0bp  ≥60.0bp  ≥450.0bp  +143.9bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   1.59 / 4.00  (back-solved from $69 + 15% hurdle)
+  SCA adjustment:    +0.28  ·  EPP-distance adj +0.00  →  Adj composite 3.13  →  Gap +1.54  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 net sales and revenues +8.7%, agricultural equipment +18.5%, commercial and consumer +11.8%, construction and forestry -12.8%; Q2 equipment operating margin 14.75% (+152bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 13.8x FY08E vs a 17.0x 10-yr median (37th percentile of its own range)  (+0.22 × 25%  =  +0.055)
+    +  Growth vs own history: Q3 FY08 equipment sales outlook (about +20% as reported, currency +4 points) +16% vs a 8.7% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Equipment operations: net cash $0.60B at April 30, 2008 (borrowings less cash and marketable securities); the finance arm carries $20.9B of borrowings; dividend $1.12 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Agricultural equipment sales        +34.4%    -70.0%  -104.4%  Farm cash receipts fall
+  Construction & forestry sales        -7.2%    -47.0%  -39.8%  Building activity shrinks
+  Equipment net sales                 +19.2%    -45.0%  -64.2%  Dealers order less than they sell
+  Equipment margin change           +152.4bp  -1910.0bp  -2062.4bp  Factories run below their costs
+  Pretax margin change              +143.9bp  -1690.0bp  -1833.9bp  Credit losses add to weak sales
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers farm and constru…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$48  (model)  /  $3 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: agricultural equipment sales went from +32.5% (Q1 FY08) to +34.4% (Q2 FY08);
+  the bear case needs farm and building demand to fall far enough that equipment net sales
+  (+19.2% now) and the equipment margin (+152.4bp now) give way. Farm
+  equipment sales are 'affected by total farm cash receipts', by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.00  (FY2008E: net income outlook of about $2.2B over 439.6M diluted shares, Q2 FY08 release)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 1998 6.9x, 1999 18.0x, 2000 15.2x, 2001 25.3x, 2002 17.9x, 2003 10.8x, 2004 10.4x, 2005 9.4x, 2006 10.5x, 2007 11.4x, 2008 12.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $55/share
+  Current $69 vs Updated EPP $55:  +26%  moderate distance to floor
+  Bear $3 vs Updated EPP $55:  -95%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Agricultural equipment sales               -31.0      -65.4   BASE floor (vs +34 now)
+  Construction & forestry sales              -18.0      -10.8   BASE floor (vs -7 now)
+  Equipment net sales                        -19.0      -38.2   BASE floor (vs +19 now)
+  Equipment margin change                   -920.0    -1072.4   BASE floor (vs +152 now)
+  Pretax margin change                      -820.0     -963.9   BASE floor (vs +144 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.00 × (1+14.9%)² = $6.60
+  At 17x P/E (conservative):  $112/share
+  + Cumul. dividends (2yr):  +$2.31/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $112  (▲43 from $69)
+  Conservative total return:  +66% over 2yr  = +33%/yr
+
+  At 13.8x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2010E EPS of $3.93,
+  i.e. -11.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $56.96  –  $94.89  (at 32th pct of range)
+  Annual dividend:      $1.12/share  (yield 1.6%)
+  Realized vol (1yr):   41% annualized
+  Beta vs broad market: 1.13
+  1-sigma range (1yr):  $41  –  $98  ($69 ± 41%)
+  2-sigma range (1yr):  $12  –  $126
+  ────────────────────────────────────────────────────────────
+  Bear $3 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A farm and construction equipment maker with a 1.1 beta: the stock is +18% off its August
+  low while agricultural equipment sales went from +32.5% (Q1 FY08) to +34.4% (Q2 FY08).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.27  11.1x  $      3     5.0%     45.6%   -40.6pp  EPS -76.8%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        6.83  17.0x  $    116    17.6%     40.6%   -23.0pp  EPS +16.9%/yr (Q3 sales outlook + margin + buyback); P/E at its 10-yr median
+  BULL        6.83  29.5x  $    201    61.3%     11.6%   +49.6pp  EPS +16.9%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      19.86  46.1x  $    916    16.1%      2.2%   +14.0pp  EPS +99.2%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $292  /  Market EV: $92  /  Current: $69
+  Conservative EV (2yr, ④): $112 + $2.31 divs = $115 total value
+  Downside (→ Bear $3): 95.7%   Upside (→ Bull $201): 190.5%   Ratio B 0.50x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $69 the market needs $91 in two years —
+  at or below the BASE case. That is a market composite of 1.59 against a model
+  read of 3.13: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.50x     +26%    +1.54  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.27x     +26%    +1.81  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.41x     +26%    +1.13  UNDERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.48x     +26%    +1.56  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.53x     +26%    +1.52  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.50x     +26%    +1.84  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.50x      -1%    +1.74  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.50x     +26%    +1.60  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY08 results (the next quarterly release) — the next read on agricultural equipment sales (+34.4% now), against the Q3 FY08 equipment sales outlook (about +20% as reported, currency +4 points): +16%
+  (2) Equipment operating margin — +152.4bp in Q2 FY08: price realization against raw materials and factory schedules
+  (3) FY08 outlook — equipment sales about +20%, net income about $2.2B: whether the next release raises or cuts it
+  (4) Capital expenditures — purchases of property and equipment $429M in the first six months of FY08 against $528M a year earlier
+  (5) Capital return at 14x — a dividend of $1.12 a year; $1,002M of common stock repurchased in the first six months of FY08: management's own read of the multiple
+  ◉ BUY  |  EPP floor $55  |  ADD below ~$99  |  TRIM above $201
+════════════════════════════════════════════════════════════════════════
+

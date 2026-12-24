@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "MDLZ",
+ "as_of": "2011-05-06",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (MDLZ, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2011-11-04",
+   "price": 35.18,
+   "dividends": 0.58,
+   "total_return_pct": 4.9,
+   "benchmark_total_return_pct": -5.6,
+   "excess_pct": 10.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2012-05-04",
+   "price": 39.25,
+   "dividends": 1.16,
+   "total_return_pct": 18.6,
+   "benchmark_total_return_pct": 4.1,
+   "excess_pct": 14.5,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2013-05-06",
+   "price": 31.15,
+   "dividends": 16.3,
+   "total_return_pct": 39.2,
+   "benchmark_total_return_pct": 24.9,
+   "excess_pct": 14.4,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2014-05-06",
+   "price": 35.22,
+   "dividends": 16.85,
+   "total_return_pct": 52.8,
+   "benchmark_total_return_pct": 46.1,
+   "excess_pct": 6.7,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2012-10-01",
+   "price": 42.52
+  },
+  "low": {
+   "date": "2012-11-15",
+   "price": 25.11
+  },
+  "max_drawdown_pct": -40.9,
+  "return_to_avg_price_m12_m24_pct": -4.1
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 2,
+   "why": "Mondelez: snacking leader; cocoa costs easing, GLP-1 headwind",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

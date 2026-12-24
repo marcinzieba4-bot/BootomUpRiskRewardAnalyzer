@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NOV",
+ "company": "Novo Nordisk A/S",
+ "as_of": "2023-02-24",
+ "price_date": "2023-02-24",
+ "price": 997.1,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals with Novo Nordisk's rule-T thresholds, from the company announcements and annual reports it filed on Form 6-K",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the Annual Report 2022: 'we increased our value market share by 1.8 percentage points to 31.9%, driven by strong growth for our GLP-1 products across both North America and International Operations'; 'Intensifying competition and continued pricing pressure within Diabetes care are included in the guidance.'; Diabetes and Obesity care 88% of 2022 sales. The kind is DURABLE: no annual report read for these dates calls the business cyclical; no disruption theme in the registry is live for a health care company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is read as out of scope: its registered scope names no health care business, and no Novo Nordisk annual report of FY2009-FY2022 contains the word cloud; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is read as out of scope: its registered scope is physical retail, the Annual Report 2022 contains neither 'e-commerce' nor 'Amazon', and the company's discounts go to 'distributors, wholesalers, hospitals, pharmacies, etc.'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is read as out of scope: its registered scope is television networks and pay-TV, no medicine maker, and the Annual Report 2022 does not name them; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is read as out of scope: its registered scope is fossil fuel reserves and refining, and energy is only an input here ('sourcing 100% renewable power', the Annual Report 2022); EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', is read as out of scope: its registered scope is car makers, their suppliers and fuel retail, and the Annual Report 2022 names electric vehicles only for its own transport emissions ('the availability of electric vehicles and charging infrastructure remains limited in many countries'); CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', is read as out of scope: its registered scope is payments networks, banks, exchanges and remittance, no medicine maker, and the Annual Report 2022 contains neither 'crypto' nor 'blockchain'; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', is read as out of scope: its registered scope is software, services and information that generative AI substitutes, the core product here is a medicine, and the Annual Report 2022 names it only as a research tool ('accelerate R&D using artificial intelligence and big data')), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "the Annual Report 2022: 'we increased our value market share by 1.8 percentage points to 31.9%, driven by strong growth for our GLP-1 products across both North America and International Operations'; 'Intensifying competition and continued pricing pressure within Diabetes care are included in the guidance.'; Diabetes and Obesity care 88% of 2022 sales. The kind is DURABLE: no annual report read for these dates calls the business cyclical; no disruption theme in the registry is live for a health care company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is read as out of scope: its registered scope names no health care business, and no Novo Nordisk annual report of FY2009-FY2022 contains the word cloud; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is read as out of scope: its registered scope is physical retail, the Annual Report 2022 contains neither 'e-commerce' nor 'Amazon', and the company's discounts go to 'distributors, wholesalers, hospitals, pharmacies, etc.'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is read as out of scope: its registered scope is television networks and pay-TV, no medicine maker, and the Annual Report 2022 does not name them; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is read as out of scope: its registered scope is fossil fuel reserves and refining, and energy is only an input here ('sourcing 100% renewable power', the Annual Report 2022); EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', is read as out of scope: its registered scope is car makers, their suppliers and fuel retail, and the Annual Report 2022 names electric vehicles only for its own transport emissions ('the availability of electric vehicles and charging infrastructure remains limited in many countries'); CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', is read as out of scope: its registered scope is payments networks, banks, exchanges and remittance, no medicine maker, and the Annual Report 2022 contains neither 'crypto' nor 'blockchain'; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', is read as out of scope: its registered scope is software, services and information that generative AI substitutes, the core product here is a medicine, and the Annual Report 2022 names it only as a research tool ('accelerate R&D using artificial intelligence and big data')), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +115% to EPP floor; model-vs-market gap -1.50; conservative 2yr -22%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 464.36,
+  "epp_gap_pct": 114.7,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.35,
+  "sca": 0.1,
+  "adj_composite": 2.25,
+  "market_composite": 3.75,
+  "adj_gap": -1.5,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -21.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 24.44,
+    "pe": 18.4,
+    "price": 449.7,
+    "desc": "EPS +0.0%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 33.98,
+    "pe": 23.0,
+    "price": 781.54,
+    "desc": "EPS +17.9%/yr (FY23 LC sales outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 33.98,
+    "pe": 26.7,
+    "price": 907.27,
+    "desc": "EPS +17.9%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 36.31,
+    "pe": 31.6,
+    "price": 1147.4,
+    "desc": "EPS +21.9%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 114.7,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 6.63,
+   "epp_gap_pct": 114.7,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 114.7,
+   "adj_gap": -1.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 114.7,
+   "adj_gap": -1.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 114.7,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 114.7,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 85.4,
+   "adj_gap": -1.4,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 114.7,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "NOVO B (retrospective, 2023-02-24) ✕ AVOID — Ratio B infx (54.9% downside to Bear DKK 449.7 / +-9.0% upside to Bull DKK 907.27) | Adj composite 2.25 vs market 3.75: gap -1.50 [OVERVALUED] | +115% above the EPP floor DKK 464.36 (19x FY23E DKK 24.44) | Conservative 2-yr case: -21.7% total (-10.8%/yr) | At 40.8x FY23E the 15% hurdle price DKK 1,318.66 sits above the BULL case; Diabetes and Obesity care sales +28.6% and operating margin -3.7bp in Q4 2022, forward sales +13-19% (FY23 local-currency sales outlook); no theme in the registry is live for a health care company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "NN67",
+   "published": "2018-02-08",
+   "release_time": "its 6-K accepted 2018-02-08 13:09 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Report 2017 (6-K, accession 0001628280-18-001261)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828018001261/form6kar2017.htm",
+   "supports": "the FY2017 history vintage: the summary 2013-2017; the business and competition sentences"
+  },
+  {
+   "id": "NN72",
+   "published": "2019-02-05",
+   "release_time": "its 6-K accepted 2019-02-04 18:53 Copenhagen time, after the 17:00 close: counted from the next trading day",
+   "title": "Novo Nordisk A/S, Annual Report 2018 (6-K, accession 0001628280-19-000870)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828019000870/nnar18ukonline.htm",
+   "supports": "the FY2018 history vintage: the summary 2014-2018; the business and competition sentences"
+  },
+  {
+   "id": "NN56",
+   "published": "2016-02-03",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "title": "Novo Nordisk A/S, Financial statement for 2015 (6-K, accession 0001171843-16-007677)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184316007677/f6k_020316.htm",
+   "supports": "the Q4 2015 print, the 2015 figures and diluted EPS without the NNIT gain, the 2016 outlook, the proposed dividend of DKK 6.40"
+  },
+  {
+   "id": "NN83",
+   "published": "2021-02-04",
+   "release_time": "its 6-K accepted 2021-02-03 20:01 Copenhagen time, after the 17:00 close: counted from the next trading day",
+   "title": "Novo Nordisk A/S, Annual Report 2020 (6-K, accession 0001628280-21-001358)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828021001358/nvo-20201231.htm",
+   "supports": "the FY2020 history vintage: the summary 2016-2020; the business and competition sentences"
+  },
+  {
+   "id": "NN89",
+   "published": "2022-02-02",
+   "release_time": "its 20-F accepted 2022-02-02 15:06 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Report 2021 (20-F, exhibit 15.1, accession 0001628280-22-001639)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828022001639/nvo-20211231_d2.htm",
+   "supports": "the FY2021 history vintage: the summary 2017-2021; the business and competition sentences"
+  },
+  {
+   "id": "NN94",
+   "published": "2023-02-01",
+   "release_time": "its 20-F accepted 2023-02-01 13:53 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Report 2022 (20-F, exhibit 15.1, accession 0001628280-23-001868)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828023001868/nvo-20221231_d2.htm",
+   "supports": "the FY2022 history vintage: the summary 2018-2022; the business and competition sentences"
+  },
+  {
+   "id": "NN57",
+   "published": "2016-02-10",
+   "release_time": "its 6-K accepted 2016-02-10 15:08 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Report 2015 (6-K, accession 0001171843-16-007794)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184316007794/f6k_021016.htm",
+   "supports": "the FY2015 history vintage: the summary 2011-2015; the business and competition sentences"
+  },
+  {
+   "id": "NN62",
+   "published": "2017-02-09",
+   "release_time": "its 6-K accepted 2017-02-09 13:14 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Report 2016 (6-K, accession 0001171843-17-000779)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184317000779/f6k_020917.htm",
+   "supports": "the FY2016 history vintage: the summary 2012-2016; the business and competition sentences"
+  },
+  {
+   "id": "NN76",
+   "published": "2020-02-05",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2019 to 31 December 2019 (6-K, accession 0001628280-20-001025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828020001025/caq42019.htm",
+   "supports": "the Q4 2019 print, the 2019 figures, the 2020 outlook, the total dividend of DKK 8.35"
+  },
+  {
+   "id": "NN93",
+   "published": "2023-02-01",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2022 to 31 December 2022 (6-K, accession 0001628280-23-001872)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828023001872/caq42022.htm",
+   "supports": "the Q4 2022 print, the 2022 figures, the 2023 outlook, the total dividend of DKK 12.40"
+  },
+  {
+   "id": "NN92",
+   "published": "2022-11-02",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2022 to 30 September 2022 (6-K, accession 0001628280-22-027653)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828022027653/caq32022.htm",
+   "supports": "the Q3 2022 print and the 2022 outlook"
+  },
+  {
+   "id": "NN13",
+   "published": "2007-11-26",
+   "release_time": "its 6-K accepted 2007-11-26 12:28 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Novo Nordisk stock split information (6-K, accession 0001208646-07-000555)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864607000555/c97594.txt",
+   "supports": "the split of each B share of DKK 2 into two of DKK 1 on 3 December 2007"
+  },
+  {
+   "id": "NN45",
+   "published": "2013-12-10",
+   "release_time": "its 6-K accepted 2013-12-10 15:05 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Stock split information (6-K, accession 0001208646-13-000339)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864613000339/c109272.htm",
+   "supports": "the 5:1 split of the B shares, first traded in the new unit on 2 January 2014"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-02-24",
+   "title": "Yahoo Finance daily prices, Novo Nordisk A/S B shares (Copenhagen: NOVO B, NOVO-B.CO, Danish kroner) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NOVO-B.CO/history",
+   "supports": "close DKK 997.10 as traded on AS_OF, 52-week range, realized vol, beta (vs the S&P 500 on the days both trade), the 10-yr P/E distribution from 2013-02-25"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

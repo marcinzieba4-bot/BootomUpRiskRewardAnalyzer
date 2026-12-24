@@ -1,0 +1,280 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CVX",
+ "company": "Chevron Corporation",
+ "as_of": "2016-09-09",
+ "price_date": "2016-09-09",
+ "price": 101.27,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in integrated energy and chemicals operations'; 'Chevron is exposed to the effects of changing commodity prices' 'Chevron is primarily in a commodities business that has a history of price volatility. The single largest variable that affects the company’s results of operations is the price of crude oil'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Regulation of greenhouse gas (GHG) emissions could increase Chevron’s operational costs and reduce demand for Chevron’s hydrocarbon and other products' (its own FY2015 10-K): earnings that move with the commodity cycle, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and the FY2015 10-K does not contain the words cloud, e-commerce or streaming; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the greenhouse-gas risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Chevron; shown only, no field: Ecuador judgment: 'On March 4, 2014, the Federal District Court entered a judgment in favor of Chevron, prohibiting the defendants from seeking to enforce the Lago Agrio judgment in the United States and further prohibiting them from profiting from their illegal acts.' (FY2015 10-K); asset sales: 'Other income of $3.9 billion in 2015 included net gains from asset sales of $3.2 billion before-tax.' (FY2015 10-K); capital spending: 'The company estimates that 2016 capital and exploratory expenditures will be $26.6 billion, including $4.5 billion of spending by affiliates.' (FY2015 10-K); share repurchases: 'No purchases were made under the company's share repurchase program in 2015.' (FY2015 10-K); Partitioned Zone: 'Beginning in May 2015, production in the Partitioned Zone was shut in as a result of continued difficulties in securing work and equipment permits.' (FY2015 10-K); workforce reductions: 'The employee reductions are expected to be substantially completed by the end of 2016.' (FY2015 10-K); Tengiz expansion: 'We recently announced the final investment decision on the Future Growth and Wellhead Pressure Management Project at Tengiz in Kazakhstan' (Q2 2016 release)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Chevron's own FY2015 10-K names as a risk factor 'Regulation of greenhouse gas (GHG) emissions could increase Chevron’s operational costs and reduce demand for Chevron’s hydrocarbon and other products' and says 'These and other GHG emissions-related laws and regulations and the effects of operating in a potentially carbon-constrained environment may result in increased and substantial capital, compliance, operating and maintenance costs and could, among other things, reduce demand for hydrocarbons and the company’s hydrocarbon-based products, make the company’s products more expensive, and adversely affect the company’s sales volumes, revenues and margins.' Of its lower-carbon businesses: 'Chevron holds a 40 percent interest in an affiliate that develops and produces geothermal steam resources in southern Luzon, which supplies steam to third-party power generation facilities with a combined operating capacity of 692 megawatts.' The stock trades at 41.3x FY16E — a premium. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Chevron's reserves and refining specifically."
+   }
+  ],
+  "evidence": [
+   "CV90"
+  ]
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in integrated energy and chemicals operations'; 'Chevron is exposed to the effects of changing commodity prices' 'Chevron is primarily in a commodities business that has a history of price volatility. The single largest variable that affects the company’s results of operations is the price of crude oil'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Regulation of greenhouse gas (GHG) emissions could increase Chevron’s operational costs and reduce demand for Chevron’s hydrocarbon and other products' (its own FY2015 10-K): earnings that move with the commodity cycle, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and the FY2015 10-K does not contain the words cloud, e-commerce or streaming; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the greenhouse-gas risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Chevron; shown only, no field: Ecuador judgment: 'On March 4, 2014, the Federal District Court entered a judgment in favor of Chevron, prohibiting the defendants from seeking to enforce the Lago Agrio judgment in the United States and further prohibiting them from profiting from their illegal acts.' (FY2015 10-K); asset sales: 'Other income of $3.9 billion in 2015 included net gains from asset sales of $3.2 billion before-tax.' (FY2015 10-K); capital spending: 'The company estimates that 2016 capital and exploratory expenditures will be $26.6 billion, including $4.5 billion of spending by affiliates.' (FY2015 10-K); share repurchases: 'No purchases were made under the company's share repurchase program in 2015.' (FY2015 10-K); Partitioned Zone: 'Beginning in May 2015, production in the Partitioned Zone was shut in as a result of continued difficulties in securing work and equipment permits.' (FY2015 10-K); workforce reductions: 'The employee reductions are expected to be substantially completed by the end of 2016.' (FY2015 10-K); Tengiz expansion: 'We recently announced the final investment decision on the Future Growth and Wellhead Pressure Management Project at Tengiz in Kazakhstan' (Q2 2016 release). cyclical (obsolescence risk 2/5); price rich; +490% to EPP floor; model-vs-market gap -1.56; conservative 2yr -67%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 17.15,
+  "epp_gap_pct": 490.5,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.2,
+  "sca": -0.1,
+  "adj_composite": 1.8,
+  "market_composite": 3.36,
+  "adj_gap": -1.56,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -67.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.14,
+    "pe": 7.4,
+    "price": 1,
+    "desc": "EPS -75.8%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.36,
+    "pe": 10.0,
+    "price": 14,
+    "desc": "EPS -25.6%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.89,
+    "pe": 12.8,
+    "price": 24,
+    "desc": "EPS +-12.1%/yr (FY06-FY15 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.28,
+    "pe": 38.6,
+    "price": 242,
+    "desc": "EPS +60.2%/yr (best 2-yr run FY06-FY15); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 490.5,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -67.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 490.5,
+   "adj_gap": -1.33,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -67.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 490.5,
+   "adj_gap": -1.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -67.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 490.5,
+   "adj_gap": -1.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -67.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 490.5,
+   "adj_gap": -1.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -67.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 490.5,
+   "adj_gap": -1.26,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -67.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 313.3,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -67.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 490.5,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -67.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "CVX (retrospective, 2016-09-09) ✕ AVOID — Ratio B infx (99.0% downside to Bear $1 / +-76.3% upside to Bull $24) | Adj composite 1.80 vs market 3.36: gap -1.56 [OVERVALUED] | +490% above the EPP floor $17 (7x FY16E $2.45) | Conservative 2-yr case: -67.1% total (-33.6%/yr) | At 41.3x FY16E the 15% hurdle price $134 sits above the BULL case; oil-equivalent production -2.6% in Q2 2016, forward revenues -27.4% (no Q3 2016 revenue guide, Q2 2016 revenue as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "CV90",
+   "published": "2016-02-25",
+   "title": "Chevron FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341016000049/cvx-123115x10kdoc.htm",
+   "filed": "2016-02-25 12:08 ET, during the session",
+   "supports": "FY2015 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2016 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV84",
+   "published": "2015-02-20",
+   "title": "Chevron FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341015000010/cvx-123114x10kdoc.htm",
+   "filed": "2015-02-20 11:36 ET, during the session",
+   "supports": "FY2014 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2015 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV75",
+   "published": "2014-02-21",
+   "title": "Chevron FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341014000011/cvx-123113x10kdoc.htm",
+   "filed": "2014-02-21 11:21 ET, during the session",
+   "supports": "FY2013 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2014 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV67",
+   "published": "2013-02-22",
+   "title": "Chevron FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341013000003/cvx-123112x10kdoc.htm",
+   "filed": "2013-02-22 11:55 ET, during the session",
+   "supports": "FY2012 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2013 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV57",
+   "published": "2012-02-23",
+   "title": "Chevron FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095012312002976/f60351e10vk.htm",
+   "filed": "2012-02-23 13:51 ET, during the session",
+   "supports": "FY2011 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2012 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV46",
+   "published": "2011-02-24",
+   "title": "Chevron FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095012311017688/f56670e10vk.htm",
+   "filed": "2011-02-24 12:52 ET, during the session",
+   "supports": "FY2010 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2011 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV35",
+   "published": "2010-02-25",
+   "title": "Chevron FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095012310016846/f54086e10vk.htm",
+   "filed": "2010-02-25 12:56 ET, during the session",
+   "supports": "FY2009 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2010 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV24",
+   "published": "2009-02-26",
+   "title": "Chevron FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000089161809000054/f50714e10vk.htm",
+   "filed": "filed 2009-02-26 (EDGAR gives the filing date only)",
+   "supports": "FY2008 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2009 production outlook"
+  },
+  {
+   "id": "CV89",
+   "published": "2016-01-29",
+   "title": "Chevron Q4 2015 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341016000040/cvx-12312015x8xkex991.htm",
+   "filed": "2016-01-29 09:01 ET, before the open",
+   "supports": "Q4 2015 results, operating statistics, capital and exploratory expenditures"
+  },
+  {
+   "id": "CV91",
+   "published": "2016-04-29",
+   "title": "Chevron Q1 2016 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341016000053/cvx-03312016x8xkex991.htm",
+   "filed": "2016-04-29 09:02 ET, before the open",
+   "supports": "Q1 2016 results, operating statistics, capital and exploratory expenditures"
+  },
+  {
+   "id": "CV92",
+   "published": "2016-07-29",
+   "title": "Chevron Q2 2016 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341016000064/cvx-06302016x8xkex991.htm",
+   "filed": "2016-07-29 09:00 ET, before the open",
+   "supports": "Q2 2016 results, operating statistics, capital and exploratory expenditures"
+  },
+  {
+   "id": "CV93",
+   "published": "2016-08-04",
+   "title": "Chevron Q2 2016 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341016000070/cvx-06302016x10qdoc.htm",
+   "filed": "2016-08-04 11:25 ET, during the session",
+   "supports": "the 2016 production outlook as revised"
+  },
+  {
+   "id": "CV6",
+   "published": "2004-07-29",
+   "title": "ChevronTexaco 8-K of 2004-07-29 (two-for-one stock split)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013404010822/f00628e8vk.htm",
+   "filed": "2004-07-29 11:32 ET, during the session",
+   "supports": "the two-for-one stock split announced on July 28, 2004"
+  },
+  {
+   "id": "C0",
+   "published": "2016-09-09",
+   "title": "Yahoo Finance daily prices, CVX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CVX/history",
+   "supports": "close $101.27 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2050 after 2016 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

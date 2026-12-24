@@ -1,0 +1,394 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RHO",
+ "company": "Roche Holding Ltd",
+ "as_of": "2025-10-03",
+ "price_date": "2025-10-03",
+ "price": 301.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); drug and diagnostics signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'The fourth quarter was the third consecutive quarter of 9% sales growth' (release on the 2024 results); the Finance Report 2024 nowhere calls the business cyclical; no disruption theme in the registry is live for a drug and diagnostics company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases: the Finance Report 2024 and the release on the 2024 results name the cloud only as something Roche spends on; ECOMMERCE to physical retail and distribution: the Finance Report 2024 and the release on the 2024 results nowhere name online retail; STREAMING to linear television: the Finance Report 2024 and the release on the 2024 results nowhere name streaming; ENERGY_TRANSITION to fossil fuel reserves and refining: the Finance Report 2024 and the release on the 2024 results nowhere name the energy transition; EV to combustion engines, their parts and fuel: the Finance Report 2024 and the release on the 2024 results nowhere name electric vehicles; CRYPTO to payment networks, banks and exchanges: the Finance Report 2024 and the release on the 2024 results nowhere name cryptocurrencies; GENAI to software seats, IT services and professional information: the Finance Report 2024 and the release on the 2024 results name artificial intelligence only as something Roche spends on, not as a rival to its medicines or tests; GLP1 to snacks, drinks and devices for conditions tied to obesity: the Finance Report 2024 and the release on the 2024 results name obesity medicines only as medicines of Roche's own in trials, not as a threat to its sales), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'The fourth quarter was the third consecutive quarter of 9% sales growth' (release on the 2024 results); the Finance Report 2024 nowhere calls the business cyclical; no disruption theme in the registry is live for a drug and diagnostics company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases: the Finance Report 2024 and the release on the 2024 results name the cloud only as something Roche spends on; ECOMMERCE to physical retail and distribution: the Finance Report 2024 and the release on the 2024 results nowhere name online retail; STREAMING to linear television: the Finance Report 2024 and the release on the 2024 results nowhere name streaming; ENERGY_TRANSITION to fossil fuel reserves and refining: the Finance Report 2024 and the release on the 2024 results nowhere name the energy transition; EV to combustion engines, their parts and fuel: the Finance Report 2024 and the release on the 2024 results nowhere name electric vehicles; CRYPTO to payment networks, banks and exchanges: the Finance Report 2024 and the release on the 2024 results nowhere name cryptocurrencies; GENAI to software seats, IT services and professional information: the Finance Report 2024 and the release on the 2024 results name artificial intelligence only as something Roche spends on, not as a rival to its medicines or tests; GLP1 to snacks, drinks and devices for conditions tied to obesity: the Finance Report 2024 and the release on the 2024 results name obesity medicines only as medicines of Roche's own in trials, not as a threat to its sales), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.99x; +12% to EPP floor; model-vs-market gap -0.73; conservative 2yr +20%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.99,
+  "ratio_b_fmt": "0.99x",
+  "epp": 268.5,
+  "epp_gap_pct": 12.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.05,
+  "sca": 0.195,
+  "adj_composite": 2.245,
+  "market_composite": 2.97,
+  "adj_gap": -0.73,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 19.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 15.2,
+    "pe": 14.1,
+    "price": 214,
+    "desc": "EPS -7.8%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 20.8,
+    "pe": 17.3,
+    "price": 360,
+    "desc": "EPS +7.8%/yr (first half of 2025 in local currencies + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 20.8,
+    "pe": 18.7,
+    "price": 389,
+    "desc": "EPS +7.8%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 23.76,
+    "pe": 20.5,
+    "price": 487,
+    "desc": "EPS +15.2%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.99,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 19.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.63,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.8,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -0.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 19.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.22,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.99,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 19.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.99,
+   "epp_gap_pct": -6.6,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 19.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.99,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 19.8,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "RHO (retrospective, 2025-10-03) ◎ ACCUMULATE — Ratio B 0.99x (28.9% downside to Bear CHF 214 / +29.2% upside to Bull CHF 389) | Adj composite 2.25 vs market 2.97: gap -0.73 [OVERVALUED] | +12% above the EPP floor CHF 268 (15x FY25E CHF 17.90) | Conservative 2-yr case: +19.8% total (+9.9%/yr) | At 16.8x FY25E the 15% hurdle price CHF 398 sits above the BULL case; sales +7.0% in local currencies in the first half of 2025, forward revenues +7% (no FY25 sales outlook in numbers, sales growth in local currencies in the first half of 2025); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "RH148",
+   "published": "2025-01-30",
+   "filed": "released 2025-01-30 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2024 (the company's report, copy of East Money)",
+   "url": "https://pdf.dfcfw.com/pdf/H2_AN202505191675304172_1.pdf",
+   "supports": "2024 and 2023 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH149",
+   "published": "2025-01-30",
+   "filed": "released 2025-01-30, so used from the next trading day",
+   "title": "Roche full-year 2024 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-01-30",
+   "supports": "2025 outlook"
+  },
+  {
+   "id": "RH150",
+   "published": "2025-01-30",
+   "filed": "released 2025-01-30 with the annual results, so used from the next trading day",
+   "title": "Roche investor update on the 2024 results (the company's file at OTC Markets)",
+   "url": "https://www.otcmarkets.com/news-otcapi/news/document/content/id?id=79947",
+   "supports": "2024 Core results reconciled to IFRS, balance sheet"
+  },
+  {
+   "id": "RH133",
+   "published": "2023-02-02",
+   "filed": "released 2023-02-02 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2022 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/x/8971737b76/fb22e.pdf",
+   "supports": "2022 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH127",
+   "published": "2022-02-03",
+   "filed": "released 2022-02-03 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2021 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/x/8df367bf68/fb21e.pdf",
+   "supports": "2021 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH116",
+   "published": "2021-02-04",
+   "filed": "released 2021-02-04 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2020 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/84508b6936/fb20e.pdf",
+   "supports": "2020 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH109",
+   "published": "2020-01-30",
+   "filed": "released 2020-01-30 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2019 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/dc13dd5d97/fb19e.pdf",
+   "supports": "2019 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH102",
+   "published": "2019-01-31",
+   "filed": "released 2019-01-31 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2018 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/x/76260d5548/fb18e.pdf",
+   "supports": "2018 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH91",
+   "published": "2018-02-01",
+   "filed": "released 2018-02-01 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2017",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2017-Roche-fb17e.pdf",
+   "supports": "2017 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH84",
+   "published": "2017-02-01",
+   "filed": "released 2017-02-01 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2016",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2016-Roche-fb16e.pdf",
+   "supports": "2016 Core results reconciled to IFRS, ten-year overview, dividend, share prices, patents"
+  },
+  {
+   "id": "RH77",
+   "published": "2016-01-28",
+   "filed": "released 2016-01-28 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2015",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2015-Roche-fb15e.pdf",
+   "supports": "2015 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH153",
+   "published": "2025-04-24",
+   "filed": "released 2025-04-24, so used from the next trading day",
+   "title": "Roche first-quarter 2025 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-04-24",
+   "supports": "Q1 2025 sales growth, outlook"
+  },
+  {
+   "id": "RH155",
+   "published": "2025-07-24",
+   "filed": "released 2025-07-24, so used from the next trading day",
+   "title": "Roche half-year 2025 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-07-24",
+   "supports": "H1 2025 sales growth, outlook"
+  },
+  {
+   "id": "RH156",
+   "published": "2025-07-24",
+   "filed": "released 2025-07-24, so used from the next trading day",
+   "title": "Roche appendix tables on the half-year 2025 results (the company's file at Ritzau)",
+   "url": "https://via.ritzau.dk/files/90446/14504417/254269/en",
+   "supports": "H1 2025 Core results reconciled to IFRS"
+  },
+  {
+   "id": "RH67",
+   "published": "2015-01-28",
+   "filed": "released 2015-01-28 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2014",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2014-Roche-fb14e.pdf",
+   "supports": "2014 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH60",
+   "published": "2014-07-24",
+   "filed": "released 2014-07-24, so used from the next trading day",
+   "title": "Roche half-year 2014 release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2014-07-24-e.pdf",
+   "supports": "H1 2014 sales growth, outlook"
+  },
+  {
+   "id": "RH98",
+   "published": "2018-07-26",
+   "filed": "released 2018-07-26, so used from the next trading day",
+   "title": "Roche half-year 2018 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2018-07-26",
+   "supports": "H1 2018 sales growth, outlook"
+  },
+  {
+   "id": "RH76",
+   "published": "2015-11-13",
+   "filed": "released 2015-11-12, so used from the next trading day",
+   "title": "Roche release on its manufacturing network (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/3273-roche-to-restructure-its-manufacturing-network-for-small-molecules",
+   "supports": "four sites to be left, jobs"
+  },
+  {
+   "id": "RH40",
+   "published": "2012-04-23",
+   "filed": "filed with the SEC on 2012-04-20 after the Zurich close, so used from the next trading day",
+   "title": "Schedule TO amendment on the expired offer for Illumina (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1110803/000095010312002061/dp30079_sctota.htm",
+   "supports": "Illumina offer expired"
+  },
+  {
+   "id": "RH100",
+   "published": "2018-08-02",
+   "filed": "released 2018-07-31, so used from the next trading day",
+   "title": "Roche release on the completed offer for Foundation Medicine (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2018-07-31",
+   "supports": "Foundation Medicine shares accepted for payment"
+  },
+  {
+   "id": "RH93",
+   "published": "2018-02-09",
+   "filed": "released 2018-02-08, so used from the next trading day",
+   "title": "Roche release on the completed offer for Ignyta (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2018-02-08",
+   "supports": "Ignyta shares accepted for payment"
+  },
+  {
+   "id": "RH95",
+   "published": "2018-04-09",
+   "filed": "released 2018-04-06, so used from the next trading day",
+   "title": "Roche release on the completed purchase of Flatiron Health (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2018-04-06",
+   "supports": "Flatiron Health completion"
+  },
+  {
+   "id": "RH108",
+   "published": "2019-12-18",
+   "filed": "released 2019-12-17, so used from the next trading day",
+   "title": "Roche release on the completed purchase of Spark Therapeutics (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2019-12-17b",
+   "supports": "Spark Therapeutics completion"
+  },
+  {
+   "id": "RH120",
+   "published": "2021-04-23",
+   "filed": "released 2021-04-22, so used from the next trading day",
+   "title": "Roche release on the completed offer for GenMark Diagnostics (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2021-04-22",
+   "supports": "GenMark shares accepted for payment"
+  },
+  {
+   "id": "RH151",
+   "published": "2025-03-13",
+   "filed": "released 2025-03-12, so used from the next trading day",
+   "title": "Roche release on its agreement with Zealand Pharma (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-03-12",
+   "supports": "petrelintide payments"
+  },
+  {
+   "id": "RH152",
+   "published": "2025-04-23",
+   "filed": "released 2025-04-22, so used from the next trading day",
+   "title": "Roche release on its investments in the United States (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-04-22",
+   "supports": "size and term of the programme"
+  },
+  {
+   "id": "RH154",
+   "published": "2025-07-23",
+   "filed": "released 2025-07-22, so used from the next trading day",
+   "title": "Roche release on its non-voting equity securities (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-07-22",
+   "supports": "exchange for participation certificates, par value repaid on the bearer share"
+  },
+  {
+   "id": "RH157",
+   "published": "2025-09-19",
+   "filed": "released 2025-09-18, so used from the next trading day",
+   "title": "Roche release on its agreement to buy 89bio (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-09-18",
+   "supports": "89bio price"
+  },
+  {
+   "id": "W0",
+   "published": "2025-10-03",
+   "title": "Yahoo Finance daily prices, RO.SW (SIX Swiss Exchange, Swiss francs) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/RO.SW/history",
+   "supports": "close CHF 301.00 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2026 after 2025 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

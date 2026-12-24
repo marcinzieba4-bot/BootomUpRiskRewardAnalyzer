@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  BA  ·  The Boeing Company  ·  $129.86  ·  RETROSPECTIVE as of 2014-04-24
+  Signal: ✕ AVOID   Ratio B: 2.33x   Adj gap: -0.34  [MODESTLY OVERVALUED]
+  Point-in-time: 18 sources, latest published 2014-04-24; latest print Q1 2014 (Apr 23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Business segment             FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial Airplanes      $    54.5  $  54.5  $  61.2      +0.0      +6.7
+    +7.8% revenues in FY13
+  Defense, Space & Securit  $    34.1  $  34.1  $  38.3      +0.0      +4.2
+    +1.8% revenues in FY13
+  Boeing Capital            $     0.4  $   0.4  $   0.5      +0.0      +0.1
+    -12.8% revenues in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    89.0  $  89.0  $ 100.0      +0.0     +11.0
+  FY2014E = FY13 $86.62B × (1 + 2.7%: FY14 revenue guide midpoint); split pro rata to FY13 revenues by segment (FY2013 10-K, five-year summary; other revenues and eliminations left out)
+  Q1 2014 (Apr 23): revenues $20.46B +8.3%; contractual backlog +13.1%; commercial deliveries +17.5%;
+  operating margin 7.53% (-55.3bp); diluted EPS $1.28 vs $1.44 (-11.1%), diluted EPS from continuing operations
+  Contractual backlog $422.7B at the quarter's end against $373.6B at March 31, 2013 (Q1 2013 release) (+13.1%); 161 commercial airplanes delivered against 137 a year earlier (+17.5%); earnings from operations $1,542M against $1,528M; the release on one-offs: 'GAAP earnings from operations included previously announced non-cash charges totaling $334 million ($0.29 per share) for retirement plan changes'
+  FY14 guide (Q1 2014 release): revenues $87.5-90.5B; EPS (GAAP) $6.10-6.30; operating cash flow about $6.25 billion and 715-725 commercial deliveries (display only); core EPS $7.15-7.35 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only
+
+  FY2014E EPS check:  $89.0B × 7.2% pre-tax × (1−26.4%) ÷ 0.754B  =  $6.24  (FY2014E EPS, guide midpoint (Q1 2014 release))
+  FY2016E BEAR check: $89.0B × 7.2% ÷ 0.745B  =  $6.32  (scenario $2.99)
+  FY2016E BULL check: $100.0B × 7.6% ÷ 0.745B  =  $7.50  (scenario $7.71)
+  Every 1pp of pre-tax margin ≈ $0.87 EPS ≈ $15/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Contractual backlog growth         -24.0%  ≥-12.0%    ≥0.0%   ≥53.0%    +13.1%  ▲ BULL  ███░
+  Revenue growth                     -27.0%  ≥-11.0%    ≥4.0%   ≥29.0%     +8.3%  ▲ BULL  ███░
+  Commercial deliveries growth       -60.0%  ≥-28.0%    ≥5.0%   ≥49.0%    +17.5%  ▲ BULL  ███░
+  Diluted EPS growth                 -78.0%  ≥-33.0%   ≥12.0%  ≥117.0%    -11.1%  ◦ BASE  ██░░
+  Operating margin change           -1570.0bp  ≥-760.0bp  ≥60.0bp  ≥330.0bp   -55.3bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   2.75 / 4.00  (back-solved from $130 + 15% hurdle)
+  SCA adjustment:    -0.04  ·  EPP-distance adj -0.10  →  Adj composite 2.41  →  Gap -0.34  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenues +6.0%, contractual backlog +13.5%, commercial deliveries +7.8%; Q1 operating margin 7.53% (-55.3bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.9x FY14E vs a 17.8x 10-yr ex-FY09 median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
+    -  Growth vs own history: FY14 revenue guide +1-4.5% vs a 6.9% 9-yr median  (-0.41 × 20%  =  -0.082)
+    +  FY13 year-end cash, cash equivalents and short-term and other investments $15.258B, FY13 operating cash flow $8.179B, dividend $2.92 a year, common shares repurchased $2,801M in 2013 (FY2013 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Contractual backlog growth          +13.1%    -24.0%  -37.1%  Orders stop replacing deliveries
+  Revenue growth                       +8.3%    -27.0%  -35.3%  Deliveries and program volume fall
+  Commercial deliveries growth        +17.5%    -60.0%  -77.5%  Airlines defer or lines stop
+  Diluted EPS growth                  -11.1%    -78.0%  -66.9%  Program charges and R&D take profit
+  Operating margin change            -55.3bp  -1570.0bp  -1514.7bp  Program margins slip
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers aircraft or defense
+
+  Bear composite:  1.00  →  Bear scenario price: ~$68  (model)  /  $41 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: contractual backlog growth went from +13.5% (Q4 2013) to +13.1% (Q1 2014);
+  the bear case needs orders to stop replacing deliveries (+17.5% now) while
+  program margins slip. The 10-K says airline customers
+  may seek to postpone or cancel orders, and ties demand to traffic growth.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.20  (FY2014E EPS, guide midpoint (Q1 2014 release))
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2004 19.0x, 2005 20.8x, 2006 17.4x, 2007 16.2x, 2008 10.2x, 2010 12.6x, 2011 11.9x, 2012 13.2x, 2013 12.4x, 2014 19.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $87/share
+  Current $130 vs Updated EPP $87:  +50%  ⚠ far above floor — large drawdown room
+  Bear $41 vs Updated EPP $87:  -53%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Contractual backlog growth                 -12.0      -25.1   BASE floor (vs +13 now)
+  Revenue growth                             -11.0      -19.3   BASE floor (vs +8 now)
+  Commercial deliveries growth               -28.0      -45.5   BASE floor (vs +18 now)
+  Diluted EPS growth                         -33.0      -21.9   BASE floor (vs -11 now)
+  Operating margin change                   -760.0     -704.7   BASE floor (vs -55 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.20 × (1+1.4%)² = $6.37
+  At 17x P/E (conservative):  $108/share
+  + Cumul. dividends (2yr):  +$6.02/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $108  (▼22 from $130)
+  Conservative total return:  -12% over 2yr  = -6%/yr
+
+  1.4% EPS growth is what is left once the premium multiple (20.9x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2016E EPS of $7.28,
+  i.e. 8.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $90.07  –  $144.57  (at 73th pct of range)
+  Annual dividend:      $2.92/share  (yield 2.2%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 1.13
+  1-sigma range (1yr):  $102  –  $158  ($130 ± 22%)
+  2-sigma range (1yr):  $74  –  $186
+  ────────────────────────────────────────────────────────────
+  Bear $41 requires:  ~3.2σ price move  (unusual — requires fundamental break)
+  An aerospace and defense maker with a 1.1 beta: the stock is +42% off its May
+  low while contractual backlog growth went from +13.5% (Q4 2013) to +13.1% (Q1 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.99  13.7x  $     41     8.4%      5.3%    +3.1pp  EPS -30.6%/yr (worst year FY04-FY13 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE        6.62  17.8x  $    118    29.3%     18.4%   +10.9pp  EPS +3.4%/yr (FY14 guide + margin + buyback); P/E at its 10-yr ex-FY09 median
+  BULL        7.71  21.8x  $    168    52.4%     64.2%   -11.8pp  EPS +11.5%/yr (FY04-FY13 ex-FY09 CAGR); P/E holds its 75th pct
+  XBULL      13.65  24.0x  $    328     9.9%     12.1%    -2.2pp  EPS +48.4%/yr (best 2-yr run FY04-FY13 ex-FY09); P/E at its 90th pct
+
+  Proxy EV (2yr): $159  /  Market EV: $172  /  Current: $130
+  Conservative EV (2yr, ④): $108 + $6.02 divs = $114 total value
+  Downside (→ Bear $41): 68.4%   Upside (→ Bull $168): 29.4%   Ratio B 2.33x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $130 the market needs $172 in two years —
+  above the BULL case. That is a market composite of 2.75 against a model
+  read of 2.41: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.33x     +50%    -0.34  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.56x     +50%    +0.00  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    12.73x     +50%    -0.65  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.04x     +50%    -0.26  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.71x     +50%    -0.42  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.33x     +50%    -0.04  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.33x     +23%    -0.24  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.33x     +50%    -0.12  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2014 print (late July) — the next read on contractual backlog (+13.1% now) and the outlook
+  (2) Operating margin — -55.3bp in Q1 2014: program execution and development spending, what must hold if volume does not
+  (3) FY14 EPS guide $6.10-6.30 (Q1 2014 release): the company's own read of the year, pension and development expense included
+  (4) FY14 revenue guide $87.5-90.5B (Q1 2014 release): deliveries and program volume in one number
+  (5) Capital return at 21x — 'During the quarter, the company repurchased 19.4 million shares for $2.5 billion, leaving $8.3 billion remaining under the current repurchase authorization expected to be completed over the next 2-3 years': management's own read of the multiple
+  ✕ AVOID  |  EPP floor $87  |  ADD below ~$100  |  TRIM above $168
+════════════════════════════════════════════════════════════════════════
+

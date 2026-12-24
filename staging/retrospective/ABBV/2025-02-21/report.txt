@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  ABBV  ·  AbbVie Inc.  ·  $202.08  ·  RETROSPECTIVE as of 2025-02-21
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.24  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2025-02-21; latest print Q4 2024 (2025-01-31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenues, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  United States             $  45.654  $45.654  $55.786    +0.000    +10.132
+    +2.7% revenues in 2024
+  International             $  14.117  $14.117  $17.250    +0.000    +3.133
+    +7.0% revenues in 2024
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  59.771  $59.771  $73.036    +0.000    +13.265
+  FY2025E = FY24 $56.334B × (1 + 6.1%: no FY25 revenue guide in numbers: the Q4 2024 growth excluding exchange (+6.1%) on FY24 (display)); split pro rata to 2024 net revenues by region (the FY2024 10-K's MD&A)
+  Q4 2024 (2025-01-31): net sales $15.102B +5.6% (+6.1% excl. FX); U.S. +5.6%, international +7.8% excl. FX;
+  gross margin 70.89% (+1077.7bp); operating margin -9.87% (-3220.7bp); EPS $(0.02) vs $0.46
+  Activity: U.S. net sales $11,734M, international $3,368M (+5.6% reported, +7.8% excluding exchange); EPS GAAP, diluted; adjusted EPS $2.16 shown only (the adjusted figure excludes intangible asset amortization and the change in fair value of contingent consideration, which recur (from 2022 it keeps acquired IPR&D and milestones, the 8-K of 2022-04-21): unused (the AVGO, PFE, V, LLY and AMGN rule, as decided in 2013; the LLY 2022 reading))
+  FY25 outlook (Q4 2024 release): no GAAP diluted EPS range (no filing gives a GAAP diluted EPS range for the year (the releases guide adjusted diluted EPS only): the last full year's GAAP EPS stands (the rollover rule; the BMY and LLY encoding of a year guided on a non-GAAP basis only)); adjusted $12.12-12.32 shown only ('AbbVie is issuing its adjusted diluted EPS guidance for the full-year 2025 of $12.12 to $12.32.': the adjusted figure excludes intangible asset amortization and the change in fair value of contingent consideration, which recur (from 2022 it keeps acquired IPR&D and milestones, the 8-K of 2022-04-21): unused (the AVGO, PFE, V, LLY and AMGN rule, as decided in 2013; the LLY 2022 reading)); no revenue or margin guide in numbers
+
+  FY2025E EPS check:  $59.771B × 6.6% pre-tax × (1−-15.3%) ÷ 1.769B  =  $2.57  (FY2025E: no GAAP diluted EPS guide in a filing (Q4 2024 release: adjusted diluted EPS only), so FY23's GAAP $2.72 stands (the rollover rule))
+  FY2027E BEAR check: $59.771B × 6.6% ÷ 1.800B  =  $2.53  (scenario $0.46)
+  FY2027E BULL check: $73.036B × 7.0% ÷ 1.800B  =  $3.28  (scenario $3.01)
+  Every 1pp of pre-tax margin ≈ $0.39 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. net sales growth               +7.0%    ≥7.0%    ≥8.0%   ≥11.0%     +5.6%  ⚠ BEAR  █░░░
+  International sales growth (excl. FX)    +6.0%    ≥8.0%   ≥10.0%   ≥12.0%     +7.8%  ⚠ BEAR  █░░░
+  Revenue growth                      -7.0%    ≥0.0%    ≥8.0%   ≥12.0%     +5.6%  ◦ BASE  ██░░
+  Gross margin change               +60.0bp  ≥90.0bp  ≥110.0bp  ≥210.0bp  +1077.7bp  ★ XBULL  ████
+  Operating margin change           -1430.0bp  ≥-940.0bp  ≥-450.0bp  ≥1090.0bp  -3220.7bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.75 / 4.00
+  Market composite:   3.61 / 4.00  (back-solved from $202 + 15% hurdle)
+  SCA adjustment:    -0.08  ·  EPP-distance adj -0.30  →  Adj composite 1.37  →  Gap -2.24  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 net sales +3.7%; Q4 U.S. net sales +5.6%, net sales +6.1% excluding exchange  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 74.3x FY25E vs a 21.5x 10-yr ex-FY24 median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q4 2024 net sales growth excluding exchange (as the Q4 2024 release states it) +6.1% vs a 10.1% 9-yr median  (-0.40 × 20%  =  -0.080)
+    +  FY24 free cash flow $17.83B, dividend $6.56 a year; net share change in BASE; the Cerevel Therapeutics transaction closed (ABBV88, 2024-08-07): in the figures as published from its close  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. net sales growth                +5.6%     +7.0%   +1.4%  Generic entry and U.S. pricing outrun…
+  International sales growth (excl. FX)     +7.8%     +6.0%   -1.8%  Austerity pricing and competition sta…
+  Revenue growth                       +5.6%     -7.0%  -12.6%  Net sales shrink: loss of exclusivity…
+  Gross margin change               +1077.7bp   +60.0bp  -1017.7bp  Mix, rebates and generic erosion sque…
+  Operating margin change           -3220.7bp  -1430.0bp  +1790.7bp  Operating leverage works in reverse
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a res…
+
+  Bear composite:  1.20  →  Bear scenario price: ~$28  (model)  /  $7 (defined)
+  Bear probability (proxy model):  33.0%
+
+  KEY TRIGGER: U.S. net sales growth went from +2.7% (Q3 2024) to +5.6% (Q4 2024);
+  the bear case needs net sales (revenues +6.1% excluding exchange now) and the
+  gross margin (+1077.7bp now) to give way as well. Loss of exclusivity and biosimilars are the company's own named risks; with Humira facing
+  U.S. biosimilars from 2023, the bear needs the rest of the portfolio to stall, not one quarter's currency.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.72  (FY2025E: no GAAP diluted EPS guide in a filing (Q4 2024 release: adjusted diluted EPS only), so FY23's GAAP $2.72 stands (the rollover rule))
+  Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 2015 15.4x, 2016 14.1x, 2017 18.2x, 2018 21.3x, 2019 11.9x, 2020 23.7x, 2021 15.9x, 2022 19.9x, 2023 48.7x, 2025 62.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $52/share
+  Current $202 vs Updated EPP $52:  +291%  ⚠ far above floor — large drawdown room
+  Bear $7 vs Updated EPP $52:  -86%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. net sales growth                        7.0       +1.4   BASE floor (vs +6 now)
+  International sales growth (excl. FX)             8.0       +0.2   BASE floor (vs +8 now)
+  Revenue growth                               0.0       -5.6   BASE floor (vs +6 now)
+  Gross margin change                         90.0     -987.7   BASE floor (vs +1078 now)
+  Operating margin change                   -940.0    +2280.7   BASE floor (vs -3221 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.72 × (1+3.2%)² = $2.90
+  At 21x P/E (conservative):  $61/share
+  + Cumul. dividends (2yr):  +$13.51/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $61  (▼141 from $202)
+  Conservative total return:  -63% over 2yr  = -32%/yr
+
+  3.2% EPS growth is what is left once the premium multiple (74.3x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2027E EPS of $8.98,
+  i.e. 81.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $153.58  –  $207.32  (at 90th pct of range)
+  Annual dividend:      $6.56/share  (yield 3.2%)
+  Realized vol:         25% annualized (52-week, 250 daily returns)
+  Beta vs broad market: 0.10
+  1-sigma range (1yr):  $151  –  $253  ($202 ± 25%)
+  2-sigma range (1yr):  $99  –  $305
+  ────────────────────────────────────────────────────────────
+  Bear $7 requires:  ~3.8σ price move  (unusual — requires fundamental break)
+  A research-based pharmaceutical company with a 0.1 beta: the stock is +31% off its May
+  low while U.S. net sales growth went from +2.7% (Q3 2024) to +5.6% (Q4 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.46  15.5x  $      7    33.0%      1.8%   +31.2pp  EPS -59.0%/yr (worst year FY15-FY23, capped at 0%); P/E to its 10th pct
+  BASE        3.01  21.5x  $     65    50.0%      6.1%   +43.9pp  EPS +5.2%/yr (Q4 growth (excl. FX) + margin + buyback); P/E at its 10-yr ex-FY24 median
+  BULL        3.01  29.4x  $     88    14.3%     21.3%    -7.0pp  EPS +5.2%/yr (FY15-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.63  52.1x  $    345     2.7%     70.8%   -68.1pp  EPS +56.1%/yr (best 2-yr run FY15-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $57  /  Market EV: $267  /  Current: $202
+  Conservative EV (2yr, ④): $61 + $13.51 divs = $74 total value
+  Downside (→ Bear $7): 96.5%   Upside (→ Bull $88): -56.5%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $202 the market needs $267 in two years —
+  above the BULL case. That is a market composite of 3.61 against a model
+  read of 1.37: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +291%    -2.24  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +291%    -1.82  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +291%    -2.40  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +291%    -2.20  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +291%    -2.28  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +291%    -1.94  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +238%    -2.24  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +291%    -2.13  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2025 results (the release date was not yet public) — the next read on U.S. sales (+5.6% now) and HUMIRA-led growth (+6.1% net sales excl. FX now)
+  (2) Currency — revenues +5.6% as reported against +6.1% excluding currency in Q4 2024: the dollar moves EPS
+  (3) The FY25 outlook — GAAP diluted EPS none in numbers in a filing
+  (4) Free cash flow — FY24 $17.83B: operating cash flow less capital expenditures
+  (5) Capital return at 74x — a dividend of $6.56 a year ($1.64 a quarter) and a $5.0 billion increase to the existing stock repurchase authorization (2023-02-16) (ABBV81, 2023-02-17): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $52  |  ADD below ~$55  |  TRIM above $88
+════════════════════════════════════════════════════════════════════════
+

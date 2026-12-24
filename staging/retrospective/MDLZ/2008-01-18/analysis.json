@@ -1,0 +1,207 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MDLZ",
+ "company": "Kraft Foods Inc.",
+ "as_of": "2008-01-18",
+ "price_date": "2008-01-18",
+ "price": 30.15,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged food signals with the company's rule-T thresholds; calendar fiscal years",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'The Company manufactures and markets packaged food products, consisting principally of beverages, cheese, snacks, convenient meals and various packaged grocery products.' 'In order to protect existing market share or capture increased market share in this highly competitive environment, the Company may also need to increase its spending on marketing, advertising and new product innovation.' (the FY2006 10-K, which does not call the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not this company's business (packaged food), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'The Company manufactures and markets packaged food products, consisting principally of beverages, cheese, snacks, convenient meals and various packaged grocery products.' 'In order to protect existing market share or capture increased market share in this highly competitive environment, the Company may also need to increase its spending on marketing, advertising and new product innovation.' (the FY2006 10-K, which does not call the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not this company's business (packaged food), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.07x; +4% to EPP floor; model-vs-market gap -0.02; conservative 2yr +9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.07,
+  "ratio_b_fmt": "2.07x",
+  "epp": 28.98,
+  "epp_gap_pct": 4.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.65,
+  "sca": 0.214,
+  "adj_composite": 2.864,
+  "market_composite": 2.88,
+  "adj_gap": -0.02,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 9.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.02,
+    "pe": 15.8,
+    "price": 16,
+    "desc": "EPS -20.5%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.68,
+    "pe": 19.6,
+    "price": 33,
+    "desc": "EPS +2.1%/yr (FY07 organic guide + margin + buyback); P/E at its 6.6-yr median"
+   },
+   "BULL": {
+    "eps": 1.76,
+    "pe": 20.8,
+    "price": 37,
+    "desc": "EPS +4.6%/yr (FY97-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.8,
+    "pe": 22.4,
+    "price": 63,
+    "desc": "EPS +31.9%/yr (best 2-yr run FY97-FY06, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.07,
+   "epp_gap_pct": 4.0,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.37,
+   "epp_gap_pct": 4.0,
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 9.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.94,
+   "epp_gap_pct": 4.0,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.68,
+   "epp_gap_pct": 4.0,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 9.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.42,
+   "epp_gap_pct": 4.0,
+   "adj_gap": -0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.07,
+   "epp_gap_pct": 4.0,
+   "adj_gap": 0.28,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.07,
+   "epp_gap_pct": -10.8,
+   "adj_gap": 0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.07,
+   "epp_gap_pct": 4.0,
+   "adj_gap": 0.33,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "KFT (retrospective, 2008-01-18) ✕ AVOID — Ratio B 2.07x (46.9% downside to Bear $16 / +22.7% upside to Bull $37) | Adj composite 2.86 vs market 2.88: gap -0.02 [FAIRLY VALUED] | +4% above the EPP floor $29 (18x FY07E $1.61) | Conservative 2-yr case: +9.0% total (+4.5%/yr) | At 18.7x FY07E the 15% hurdle price $40 sits above the BULL case; organic net revenues +6.2% and volume/mix +3.9pp in Q3 FY07, forward revenues +3-4% (FY07 organic net revenue guide); no disruption theme in the registry is live for a packaged food company on this date.",
+ "sources": [
+  {
+   "id": "KFT6",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-03-01 15:39 ET, during the session",
+   "title": "Kraft Foods Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000104746907001530/0001047469-07-001530.txt",
+   "supports": "the five-year selected financial data; history vintage"
+  },
+  {
+   "id": "KFT9",
+   "published": "2007-08-01",
+   "filed": "accepted 2007-08-01 07:00 ET, before the open",
+   "title": "Kraft Foods Inc. Q2 FY07 results (April - June 2007; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312507167357/0001193125-07-167357.txt",
+   "supports": "Q2 FY07: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares; the outlook"
+  },
+  {
+   "id": "KFT10",
+   "published": "2007-10-31",
+   "filed": "accepted 2007-10-31 07:18 ET, before the open",
+   "title": "Kraft Foods Inc. Q3 FY07 results (July - September 2007; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312507230370/0001193125-07-230370.txt",
+   "supports": "Q3 FY07: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares; the outlook"
+  },
+  {
+   "id": "KFT23",
+   "published": "2007-02-20",
+   "filed": "accepted 2007-02-20 14:15 ET, during the session",
+   "title": "Kraft Foods Inc. 8-K: long-term strategy and guidance, an analyst conference (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000110465907012241/0001104659-07-012241.txt",
+   "supports": "organic net revenue and EPS guidance"
+  },
+  {
+   "id": "KFT26",
+   "published": "2007-11-02",
+   "filed": "accepted 2007-11-02 14:45 ET, during the session",
+   "title": "Kraft Foods Inc. Q3 FY07 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312507233672/0001193125-07-233672.txt",
+   "supports": "the quarterly dividend rate, $0.27"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-01-18",
+   "title": "Yahoo Finance daily prices, Kraft Foods Inc. common stock (NYSE: KFT) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MDLZ/history",
+   "supports": "close $30.15 as traded on AS_OF, 52-week range, realized vol, beta, the 6.6-yr P/E distribution from 2001-06-13"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

@@ -1,0 +1,279 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EMR",
+ "company": "Emerson Electric Co.",
+ "as_of": "2008-05-30",
+ "price_date": "2008-05-30",
+ "price": 58.18,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: the 10-K does not call its business cyclical. The business: 'Having expanded its product lines through internal growth and acquisition, Emerson today is designing and supplying product technology and delivering engineering services in a wide range of industrial, commercial and consumer markets around the world'; 'Our businesses operate in markets that are highly competitive'; the risk: 'Future downturns in any of the markets that we serve could adversely affect our overall sales and operating results'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "DURABLE: the 10-K does not call its business cyclical. The business: 'Having expanded its product lines through internal growth and acquisition, Emerson today is designing and supplying product technology and delivering engineering services in a wide range of industrial, commercial and consumer markets around the world'; 'Our businesses operate in markets that are highly competitive'; the risk: 'Future downturns in any of the markets that we serve could adversely affect our overall sales and operating results'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.02x; +27% to EPP floor; model-vs-market gap +0.10; conservative 2yr +21%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 1.02,
+  "ratio_b_fmt": "1.02x",
+  "epp": 45.75,
+  "epp_gap_pct": 27.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.65,
+  "sca": 0.101,
+  "adj_composite": 2.75,
+  "market_composite": 2.65,
+  "adj_gap": 0.1,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 21.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.21,
+    "pe": 16.8,
+    "price": 37,
+    "desc": "EPS -15.0%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.71,
+    "pe": 19.2,
+    "price": 71,
+    "desc": "EPS +10.3%/yr (FY08 underlying guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.71,
+    "pe": 21.2,
+    "price": 79,
+    "desc": "EPS +10.3%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.59,
+    "pe": 22.4,
+    "price": 103,
+    "desc": "EPS +22.6%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 27.2,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 21.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 27.2,
+   "adj_gap": 0.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 21.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.73,
+   "epp_gap_pct": 27.2,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 21.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.88,
+   "epp_gap_pct": 27.2,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 21.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 27.2,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 21.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 27.2,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 21.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 6.0,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 21.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 27.2,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 21.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "EMR (retrospective, 2008-05-30) ◎ ACCUMULATE — Ratio B 1.02x (36.4% downside to Bear $37 / +35.8% upside to Bull $79) | Adj composite 2.75 vs market 2.65: gap +0.10 [FAIRLY VALUED] | +27% above the EPP floor $46 (15x FY08E $3.05) | Conservative 2-yr case: +21.0% total (+10.5%/yr) | At 19.1x FY08E the 15% hurdle price $77 sits between the BASE and BULL cases; underlying sales +6.0% and EPS +23.0% in Q2 FY08, forward sales +5-7% (FY08 underlying sales guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EM12",
+   "published": "2007-11-19",
+   "filed": "accepted 2007-11-19 15:34 ET, before the close",
+   "title": "Emerson Electric Co., FY2007 Form 10-K (accession 0001144204-07-063041)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420407063041/v094142_10k.htm",
+   "supports": "the FY2007 history vintage: FY2003-FY2007; the business and risk sentences; the FY2008 outlook"
+  },
+  {
+   "id": "EM9",
+   "published": "2006-11-21",
+   "filed": "accepted 2006-11-20 17:35 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2006 Form 10-K (accession 0001193125-06-239412)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000119312506239412/d10k.htm",
+   "supports": "FY2002 net sales and EPS; FY2004 diluted shares; rule T's FY2003 sales and FY2005-FY2006 changes"
+  },
+  {
+   "id": "EM8",
+   "published": "2005-11-01",
+   "filed": "accepted 2005-11-01 07:35 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2005 results (8-K) (accession 0000950138-05-001061)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013805001061/form8k.htm",
+   "supports": "FY2005 EPS without the tax on repatriated earnings"
+  },
+  {
+   "id": "EM7",
+   "published": "2005-11-22",
+   "filed": "accepted 2005-11-22 11:23 ET, before the close",
+   "title": "Emerson Electric Co., FY2005 Form 10-K (accession 0001193125-05-230745)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000119312505230745/d10k.htm",
+   "supports": "FY2001 net sales and EPS; FY2003 diluted shares; rule T's FY2002 sales and FY2004 changes"
+  },
+  {
+   "id": "EM6",
+   "published": "2004-11-19",
+   "filed": "accepted 2004-11-18 16:42 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2004 Form 10-K (accession 0000032604-04-000033)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260404000033/form10kemerson2004.htm",
+   "supports": "FY2000 net sales and EPS; FY2002 diluted shares; rule T's FY2001 sales and FY2003 changes"
+  },
+  {
+   "id": "EM5",
+   "published": "2003-11-17",
+   "filed": "accepted 2003-11-14 16:45 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2003 Form 10-K (accession 0000032604-03-000015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260403000015/ye03-10k.htm",
+   "supports": "FY1999 net sales and EPS; FY2001 diluted shares; rule T's FY2000 sales and FY2002 changes"
+  },
+  {
+   "id": "EM4",
+   "published": "2002-12-24",
+   "filed": "accepted 2002-12-23 17:00 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2002 Form 10-K (accession 0000032604-02-000022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260402000022/ye02-10k.htm",
+   "supports": "FY1998 net sales and EPS; FY2000 diluted shares; rule T's FY1999 sales and FY2001 margin changes"
+  },
+  {
+   "id": "EM3",
+   "published": "2001-12-21",
+   "filed": "EDGAR filing date (no acceptance time before May 2002)",
+   "title": "Emerson Electric Co., FY2001 Form 10-K (accession 0000032604-01-500032)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260401500032/ye0110k.htm",
+   "supports": "FY1999 diluted shares; FY2001 EPS without the repositioning charge; rule T's FY1998 sales and EPS and FY2000 margin changes"
+  },
+  {
+   "id": "EM2",
+   "published": "2001-07-03",
+   "filed": "EDGAR filing date (no acceptance time before May 2002)",
+   "title": "Emerson Electric Co., FY2000 Form 10-K/A (Amendment No. 1) (accession 0000032604-01-500018)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260401500018/amended10ka.txt",
+   "supports": "FY1998 diluted shares; rule T's FY1999 margin changes and FY2000 underlying sales growth"
+  },
+  {
+   "id": "EM15",
+   "published": "2008-05-07",
+   "filed": "accepted 2008-05-07 12:21 ET, before the close",
+   "title": "Emerson Electric Co., Q2 FY2008 Form 10-Q (accession 0001144204-08-026482)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420408026482/v112540_10q.htm",
+   "supports": "FY2007 EPS from continuing operations without the European appliance motor and pump business"
+  },
+  {
+   "id": "EM16",
+   "published": "2008-05-21",
+   "filed": "accepted 2008-05-20 17:22 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., April 2008 orders and reclassified FY2007 figures (8-K) (accession 0000950138-08-000375)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013808000375/form8k.htm",
+   "supports": "FY2007 without the European appliance motor and pump business; the FY2008 guide reaffirmed; orders"
+  },
+  {
+   "id": "EM11",
+   "published": "2007-11-06",
+   "filed": "accepted 2007-11-06 07:01 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2007 results (8-K) (accession 0000950138-07-000881)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013807000881/form8k.htm",
+   "supports": "the Q4 FY2007 print, the FY2008 guide and the $0.30 dividend"
+  },
+  {
+   "id": "EM13",
+   "published": "2008-02-05",
+   "filed": "accepted 2008-02-05 06:55 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2008 results (8-K) (accession 0000950138-08-000071)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013808000071/form8k.htm",
+   "supports": "the Q1 FY2008 print and the FY2008 guide"
+  },
+  {
+   "id": "EM14",
+   "published": "2008-05-06",
+   "filed": "accepted 2008-05-06 06:45 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2008 results (8-K) (accession 0000950138-08-000336)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013808000336/form8k.htm",
+   "supports": "the Q2 FY2008 print and the FY2008 guide"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-05-30",
+   "title": "Yahoo Finance daily prices, Emerson Electric Co. common stock (NYSE: EMR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EMR/history",
+   "supports": "close $58.18 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

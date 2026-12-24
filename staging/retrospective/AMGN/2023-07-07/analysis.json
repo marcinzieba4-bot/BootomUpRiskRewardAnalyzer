@@ -1,0 +1,246 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMGN",
+ "company": "Amgen Inc.",
+ "as_of": "2023-07-07",
+ "price_date": "2023-07-07",
+ "price": 218.65,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biotechnology signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) is a biotechnology company committed to unlocking the potential of biology for patients suffering from serious illnesses by discovering, developing, manufacturing and delivering innovative human therapeutics.' (FY2022 10-K); 'We operate in one business segment: human therapeutics.' (FY2022 10-K); 'Our sales depend on coverage and reimbursement from government and commercial third-party payers, and pricing and reimbursement pressures have affected, and are likely to continue to affect, our profitability.' (FY2022 10-K); 'Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from biosimilars and generics.' (FY2022 10-K); no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names a drug maker; the FY2022 10-K names no e-commerce, streaming, cryptocurrencies or blockchains, or artificial intelligence; the FY2022 10-K names cloud services only as Amgen's own information technology: 'To achieve our business objectives, we rely on sophisticated information technology systems, including software, mobile applications, cloud services and network-connected control systems, some of which are managed, hosted, provided or serviced by third parties.'; it names climate change only as a natural-disaster risk to Amgen's own facilities: 'The severity and frequency of weather-related natural disasters has been amplified, and is expected to continue to be amplified by, global climate change.'; it names electric vehicles only as components for Amgen's own environmental sustainability goals: 'For example, impacts on the commodity market and supply chains caused by the armed conflict in Ukraine could limit the availability of electric vehicle components, impairing our ability to meet some of our environmental sustainability goals.'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) is a biotechnology company committed to unlocking the potential of biology for patients suffering from serious illnesses by discovering, developing, manufacturing and delivering innovative human therapeutics.' (FY2022 10-K); 'We operate in one business segment: human therapeutics.' (FY2022 10-K); 'Our sales depend on coverage and reimbursement from government and commercial third-party payers, and pricing and reimbursement pressures have affected, and are likely to continue to affect, our profitability.' (FY2022 10-K); 'Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from biosimilars and generics.' (FY2022 10-K); no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names a drug maker; the FY2022 10-K names no e-commerce, streaming, cryptocurrencies or blockchains, or artificial intelligence; the FY2022 10-K names cloud services only as Amgen's own information technology: 'To achieve our business objectives, we rely on sophisticated information technology systems, including software, mobile applications, cloud services and network-connected control systems, some of which are managed, hosted, provided or serviced by third parties.'; it names climate change only as a natural-disaster risk to Amgen's own facilities: 'The severity and frequency of weather-related natural disasters has been amplified, and is expected to continue to be amplified by, global climate change.'; it names electric vehicles only as components for Amgen's own environmental sustainability goals: 'For example, impacts on the commodity market and supply chains caused by the armed conflict in Ukraine could limit the availability of electric vehicle components, impairing our ability to meet some of our environmental sustainability goals.'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.43x; -2% to EPP floor; model-vs-market gap +0.30; conservative 2yr +41%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.43,
+  "ratio_b_fmt": "0.43x",
+  "epp": 223.79,
+  "epp_gap_pct": -2.3,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.8,
+  "sca": 0.204,
+  "adj_composite": 2.204,
+  "market_composite": 1.9,
+  "adj_gap": 0.3,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 41.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 11.15,
+    "pe": 14.3,
+    "price": 159,
+    "desc": "EPS -16.5%/yr (worst year FY13-FY22 ex-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 17.8,
+    "pe": 17.3,
+    "price": 308,
+    "desc": "EPS +5.5%/yr (FY23 guide + margin + buyback); P/E at its 10-yr ex-FY17 median"
+   },
+   "BULL": {
+    "eps": 18.27,
+    "pe": 19.6,
+    "price": 358,
+    "desc": "EPS +6.9%/yr (FY13-FY22 ex-FY17 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 24.43,
+    "pe": 22.1,
+    "price": 540,
+    "desc": "EPS +23.6%/yr (best 2-yr run FY13-FY22 ex-FY17); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.43,
+   "epp_gap_pct": -2.3,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 41.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.26,
+   "epp_gap_pct": -2.3,
+   "adj_gap": 0.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 41.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.65,
+   "epp_gap_pct": -2.3,
+   "adj_gap": -0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 41.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.36,
+   "epp_gap_pct": -2.3,
+   "adj_gap": 0.38,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 41.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.5,
+   "epp_gap_pct": -2.3,
+   "adj_gap": 0.21,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 41.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.43,
+   "epp_gap_pct": -2.3,
+   "adj_gap": 0.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 41.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.43,
+   "epp_gap_pct": -19.5,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 41.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.43,
+   "epp_gap_pct": -2.3,
+   "adj_gap": 0.51,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 41.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "AMGN (retrospective, 2023-07-07) ◉ BUY — Ratio B 0.43x (27.3% downside to Bear $159 / +63.7% upside to Bull $358) | Adj composite 2.20 vs market 1.90: gap +0.30 [MODESTLY UNDERVALUED] | -2% above the EPP floor $224 (14x FY23E $15.98) | Conservative 2-yr case: +41.2% total (+20.6%/yr) | At 13.7x FY23E the 15% hurdle price $289 sits at or below the BASE case; U.S. product sales -1.5% in Q1 2023, forward revenues -0.5% to +3.7% (FY23 revenue guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AM70",
+   "published": "2016-11-01",
+   "filed": "2016-10-31 16:35 ET, after the close",
+   "title": "Amgen 8-K recasting the FY2015 10-K (Items 6, 7, 7A, 8 and 9A) for ASU 2015-03 and ASU 2016-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815416000055/amgn8k.htm",
+   "supports": "history vintage: the recast five-year summary (Exhibit 99.1), MD&A product sales table (Exhibit 99.2), statements of income and cash flows and balance sheet (Exhibit 99.4)"
+  },
+  {
+   "id": "AM72",
+   "published": "2017-02-15",
+   "filed": "2017-02-14 16:21 ET, after the close",
+   "title": "Amgen FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815417000004/amgn-12312016x10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.15 declared in December 2016"
+  },
+  {
+   "id": "AM78",
+   "published": "2018-02-14",
+   "filed": "2018-02-13 16:48 ET, after the close",
+   "title": "Amgen FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815418000004/amgn-12312017x10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.32 declared in December 2017"
+  },
+  {
+   "id": "AM83",
+   "published": "2019-02-14",
+   "filed": "2019-02-13 17:20 ET, after the close",
+   "title": "Amgen FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815419000008/amgn-12312018x10kq42018.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.45 declared in December 2018"
+  },
+  {
+   "id": "AM89",
+   "published": "2020-02-13",
+   "filed": "2020-02-12 17:15 ET, after the close",
+   "title": "Amgen FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815420000017/amgn-12312019x10kq42019.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.60 declared in December 2019"
+  },
+  {
+   "id": "AM94",
+   "published": "2021-02-09",
+   "filed": "2021-02-08 19:24 ET, after the close",
+   "title": "Amgen FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815421000010/amgn-20201231.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.76 declared in December 2020"
+  },
+  {
+   "id": "AM99",
+   "published": "2022-02-17",
+   "filed": "2022-02-16 16:39 ET, after the close",
+   "title": "Amgen FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815422000010/amgn-20211231.htm",
+   "supports": "history vintage: statements of income and cash flows (Item 6 reserved), balance sheet, product sales table, Items 1, 1A and 1C; the quarterly dividend $1.94 declared in December 2021"
+  },
+  {
+   "id": "AM104",
+   "published": "2023-02-10",
+   "filed": "2023-02-09 16:26 ET, after the close",
+   "title": "Amgen FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000017/amgn-20221231.htm",
+   "supports": "history vintage: statements of income and cash flows (Item 6 reserved), balance sheet, product sales table, Items 1, 1A and 1C; the quarterly dividend $2.13 declared in December 2022"
+  },
+  {
+   "id": "AM103",
+   "published": "2023-02-01",
+   "filed": "2023-01-31 16:15 ET, after the close",
+   "title": "Amgen Q4 2022 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000011/amgn-20221231earningsrelea.htm",
+   "supports": "Q4 2022: statement of income (total revenues $6,839M vs $6,846M, product sales $6,552M, cost of sales $1,747M, income before income taxes $1,748M, GAAP diluted EPS $3.00), product sales by U.S. and rest of world, the full year 2022 (EPS $12.11); FY2023 guide: GAAP EPS $13.16-14.41, non-GAAP EPS $17.40-18.60, total revenue $26.0-27.2B"
+  },
+  {
+   "id": "AM105",
+   "published": "2023-04-28",
+   "filed": "2023-04-27 16:11 ET, after the close",
+   "title": "Amgen Q1 2023 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000026/amgn-2023331earningsrelease.htm",
+   "supports": "Q1 2023: statement of income (total revenues $6,105M vs $6,238M, product sales $5,846M, cost of sales $1,720M, income before income taxes $3,442M, GAAP diluted EPS $5.28), product sales by U.S. and rest of world; FY2023 guide: GAAP EPS $15.38-16.59, non-GAAP EPS $17.60-18.70, total revenue $26.2-27.3B"
+  },
+  {
+   "id": "W0",
+   "published": "2023-07-07",
+   "title": "Yahoo Finance daily prices, AMGN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMGN/history",
+   "supports": "close $218.65 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY17 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}

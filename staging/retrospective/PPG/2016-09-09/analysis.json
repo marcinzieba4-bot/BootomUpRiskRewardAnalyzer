@@ -1,0 +1,272 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PPG",
+ "company": "PPG Industries, Inc.",
+ "as_of": "2016-09-09",
+ "price_date": "2016-09-09",
+ "price": 100.86,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); coatings and chemicals signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'PPG’s business is comprised of three reportable business segments: Performance Coatings, Industrial Coatings and Glass.' (FY2015 10-K); 'PPG is a major global supplier of coatings.' (FY2015 10-K); 'Our financial results are significantly affected by the cost of raw materials.' (FY2015 10-K); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope names no maker of coatings, specialty materials and glass; the FY2015 10-K names 'Cloud Computing' only in the title of an accounting standard; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope is retailers, malls and distributors, and PPG makes the paint its stores sell ('products are sold through a combination of about 685 company-owned stores, regional home centers, paint dealers, and independent distributors', of the architectural coatings of Europe, the Middle East and Africa); the FY2015 10-K contains none of 'e-commerce', 'internet', 'online' and 'Amazon'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: PPG has no television network; the FY2015 10-K does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: PPG holds no oil, gas or coal reserves and no refinery; the FY2015 10-K's words on climate are about emissions rules ('Public and governmental concerns related to climate change continue to grow, leading to efforts to limit the greenhouse gas (“GHG”) emissions believed to be responsible.')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'PPG’s business is comprised of three reportable business segments: Performance Coatings, Industrial Coatings and Glass.' (FY2015 10-K); 'PPG is a major global supplier of coatings.' (FY2015 10-K); 'Our financial results are significantly affected by the cost of raw materials.' (FY2015 10-K); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope names no maker of coatings, specialty materials and glass; the FY2015 10-K names 'Cloud Computing' only in the title of an accounting standard; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope is retailers, malls and distributors, and PPG makes the paint its stores sell ('products are sold through a combination of about 685 company-owned stores, regional home centers, paint dealers, and independent distributors', of the architectural coatings of Europe, the Middle East and Africa); the FY2015 10-K contains none of 'e-commerce', 'internet', 'online' and 'Amazon'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: PPG has no television network; the FY2015 10-K does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: PPG holds no oil, gas or coal reserves and no refinery; the FY2015 10-K's words on climate are about emissions rules ('Public and governmental concerns related to climate change continue to grow, leading to efforts to limit the greenhouse gas (“GHG”) emissions believed to be responsible.'). durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.59x; +18% to EPP floor; model-vs-market gap +0.53; conservative 2yr +13%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.59,
+  "ratio_b_fmt": "1.59x",
+  "epp": 85.35,
+  "epp_gap_pct": 18.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.55,
+  "sca": 0.118,
+  "adj_composite": 2.667,
+  "market_composite": 2.14,
+  "adj_gap": 0.53,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 13.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.86,
+    "pe": 15.0,
+    "price": 13,
+    "desc": "EPS -61.0%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.07,
+    "pe": 19.6,
+    "price": 119,
+    "desc": "EPS +3.3%/yr (Q2 sales ex currency + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.08,
+    "pe": 22.1,
+    "price": 156,
+    "desc": "EPS +11.6%/yr (FY06-FY15 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 18.89,
+    "pe": 30.7,
+    "price": 580,
+    "desc": "EPS +82.2%/yr (best 2-yr run FY06-FY15); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.59,
+   "epp_gap_pct": 18.2,
+   "adj_gap": 0.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.74,
+   "epp_gap_pct": 18.2,
+   "adj_gap": 0.84,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.33,
+   "epp_gap_pct": 18.2,
+   "adj_gap": 0.28,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 13.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.46,
+   "epp_gap_pct": 18.2,
+   "adj_gap": 0.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.72,
+   "epp_gap_pct": 18.2,
+   "adj_gap": 0.49,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.59,
+   "epp_gap_pct": 18.2,
+   "adj_gap": 0.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.59,
+   "epp_gap_pct": -1.5,
+   "adj_gap": 0.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.59,
+   "epp_gap_pct": 18.2,
+   "adj_gap": 0.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.3,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "PPG (retrospective, 2016-09-09) ◐ WATCHLIST — Ratio B 1.59x (87.1% downside to Bear $13 / +54.7% upside to Bull $156) | Adj composite 2.67 vs market 2.14: gap +0.53 [UNDERVALUED] | +18% above the EPP floor $85 (15x FY16E $5.69) | Conservative 2-yr case: +13.3% total (+6.6%/yr) | At 17.7x FY16E the 15% hurdle price $133 sits between the BASE and BULL cases; coatings sales -1.0% in Q2 2016, forward revenues +1.1% (no FY16 sales guide in numbers, Q2 2016 net sales growth less currency); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PP25",
+   "published": "2009-02-19",
+   "filed": "2009-02-19 11:39 ET, during the session",
+   "title": "PPG Industries FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312509032796/0001193125-09-032796.txt",
+   "supports": "selected data and statements of income (automotive glass back in continuing operations), segments, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP34",
+   "published": "2010-02-18",
+   "filed": "2010-02-18 10:57 ET, during the session",
+   "title": "PPG Industries FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312510033939/0001193125-10-033939.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP43",
+   "published": "2011-02-17",
+   "filed": "2011-02-17 10:14 ET, during the session",
+   "title": "PPG Industries FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312511038642/0001193125-11-038642.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP52",
+   "published": "2012-02-16",
+   "filed": "2012-02-16 11:47 ET, during the session",
+   "title": "PPG Industries FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312512064763/0001193125-12-064763.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP66",
+   "published": "2013-07-29",
+   "filed": "2013-07-29 14:40 ET, during the session",
+   "title": "PPG Industries 8-K of 2013-07-29 (Item 8.01, exhibits 13.2, 99.1 and 99.2): FY2012 10-K recast",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987913000049/0000079879-13-000049.txt",
+   "supports": "2008-2012 with the commodity chemicals business as discontinued operations: selected data, statements, segments, EPS and the reconciliation of 2012's adjusted EPS"
+  },
+  {
+   "id": "PP70",
+   "published": "2014-02-20",
+   "filed": "2014-02-20 11:41 ET, during the session",
+   "title": "PPG Industries FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987914000010/0000079879-14-000010.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP78",
+   "published": "2015-02-19",
+   "filed": "2015-02-19 11:42 ET, during the session",
+   "title": "PPG Industries FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987915000009/0000079879-15-000009.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP84",
+   "published": "2016-02-18",
+   "filed": "2016-02-18 14:48 ET, during the session",
+   "title": "PPG Industries FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987916000065/0000079879-16-000065.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP83",
+   "published": "2016-01-21",
+   "filed": "2016-01-21 11:35 ET, during the session",
+   "title": "PPG Industries Q4 2015 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987916000061/0000079879-16-000061.txt",
+   "supports": "Q4 2015 statement of operations, business segment information, Regulation G reconciliation; the currency effect on the quarter's sales"
+  },
+  {
+   "id": "PP85",
+   "published": "2016-04-21",
+   "filed": "2016-04-21 11:04 ET, during the session",
+   "title": "PPG Industries Q1 2016 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987916000068/0000079879-16-000068.txt",
+   "supports": "Q1 2016 statement of operations, business segment information, Regulation G reconciliation; the currency effect on the quarter's sales"
+  },
+  {
+   "id": "PP87",
+   "published": "2016-07-21",
+   "filed": "2016-07-21 12:20 ET, during the session",
+   "title": "PPG Industries Q2 2016 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987916000090/0000079879-16-000090.txt",
+   "supports": "Q2 2016 statement of operations, business segment information, Regulation G reconciliation; the currency effect on the quarter's sales"
+  },
+  {
+   "id": "PP86",
+   "published": "2016-04-22",
+   "filed": "2016-04-21 16:21 ET, after the close",
+   "title": "PPG Industries Q1 2016 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987916000071/0000079879-16-000071.txt",
+   "supports": "Q1 2016: the quarterly dividend of $0.40"
+  },
+  {
+   "id": "PP80",
+   "published": "2015-04-16",
+   "filed": "2015-04-16 15:35 ET, during the session",
+   "title": "PPG Industries 8-K of 2015-04-16 (Item 8.01, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987915000020/0000079879-15-000020.txt",
+   "supports": "the two-for-one stock split and the quarterly dividend of 72 cents"
+  },
+  {
+   "id": "W0",
+   "published": "2016-09-09",
+   "title": "Yahoo Finance daily prices, PPG and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PPG/history",
+   "supports": "close $100.86 as traded on AS_OF (Yahoo's adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

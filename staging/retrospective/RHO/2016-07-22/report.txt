@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  RO  ·  Roche Holding Ltd  ·  CHF 252.25  ·  RETROSPECTIVE as of 2016-07-22
+  Signal: ✕ AVOID   Ratio B: 4.04x   Adj gap: -1.45  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2016-07-22; latest print Q2 2016 (Jul 21, half-year results)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenues, CHF bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Division                     FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceuticals                 39.2      39.2      40.4      +0.0      +1.2
+    +5.1% revenues in FY15
+  Diagnostics                     11.4      11.4      11.7      +0.0      +0.3
+    +5.9% revenues in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                           50.6      50.6      52.1      +0.0      +1.5
+  FY2016E = FY15 CHF 48.15B × (1 + 5.0%: sales growth in local currencies in the first half of 2016, applied to the year); split pro rata to FY15 sales by division, growth in local currencies (the company's 'constant exchange rates')
+  Q2 2016 (Jul 21, half-year results): first half of 2016 sales CHF 25.0B, +6.0% in francs, +5.0% in local currencies (Pharmaceuticals +4.0%, Diagnostics +6.0%);
+  H1 2016 results: operating margin before exceptional items 35.80% (+3.2bp); EPS before one-offs CHF 7.05 vs CHF 6.61 (+6.7%)
+  Growth read: sales in local currencies +5% in the first half of 2016, as stated at constant exchange rates; +6% in Swiss francs
+  FY16 outlook (half-year 2016 release): confirmed: low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales (no field filled)
+  Results: the first half of 2016, Core EPS (CHF 7.74) with amortisation put back; as reported diluted EPS was CHF 6.24 (5.98)
+  Genentech: fully owned since March 2009; 74% of the debt raised for it had been repaid by the end of 2014
+  Ventana: bought in February 2008, the Tissue Diagnostics business of Diagnostics; the first half of 2014 holds impairments of CHF 414 million on it
+  Tamiflu: sales fell in 2015 on a mild influenza season
+  Manufacturing: on 12 November 2015 Roche announced it would leave four sites that make small-molecule medicines
+  Illumina: Roche's offer of $51.00 a share expired on 20 April 2012; it bought no shares
+  InterMune: bought in September 2014; its medicine Esbriet is amortised over the years to come (CHF 6.8 billion left at the end of 2015); net debt was CHF 14.1 billion
+  Foundation Medicine: a 61.3% holding since 7 April 2015, bought for $1.0 billion
+
+  FY2016E EPS check:  CHF 50.6B × 22.4% net margin before one-offs ÷ 0.861B diluted shares  =  CHF 13.16  (FY2016E: no EPS target on this basis in francs, FY15's CHF 12.51 before one-offs stands)
+  FY2018E BEAR check: CHF 50.6B × 22.4% ÷ 0.861B  =  CHF 13.16  (scenario CHF 10.36)
+  FY2018E BULL check: CHF 52.1B × 22.8% ÷ 0.861B  =  CHF 13.79  (scenario CHF 13.79)
+  Every 1pp of operating margin ≈ CHF 0.44 EPS ≈ CHF 8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth in francs              -6.0%    ≥0.0%    ≥6.0%   ≥31.0%     +6.0%  ▲ BULL  ███░
+  Operating margin change           -510.0bp  ≥-200.0bp  ≥100.0bp  ≥250.0bp    +3.2bp  ◦ BASE  ██░░
+  Pharmaceuticals, local currencies   -11.0%    ≥1.0%   ≥13.0%   ≥25.0%     +4.0%  ◦ BASE  ██░░
+  Diagnostics, local currencies       +0.0%    ≥4.0%    ≥8.0%   ≥12.0%     +6.0%  ◦ BASE  ██░░
+  EPS growth (before one-offs)       -49.0%  ≥-17.0%   ≥16.0%   ≥38.0%     +6.7%  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from CHF 252 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 2.30  →  Gap -1.45  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 sales +1.4% in francs, operating profit -6.3%, EPS before one-offs -9.0%; Pharmaceuticals 78% of sales; H1 2016 operating margin 35.80% (+3.2bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.2x FY16E vs a 17.4x 10-yr median (72nd percentile of its own range)  (-0.37 × 25%  =  -0.092)
+    +  Growth vs own history: no FY16 sales outlook in numbers, sales growth in local currencies in the first half of 2016 +5% vs a 1.5% 9-yr median  (+0.35 × 20%  =  +0.070)
+    +  FY15 year-end net debt CHF 14.08B, FY15 cash flow CHF 15.25B, CHF 11.14B after investment, dividend CHF 8.10 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth in francs               +6.0%     -6.0%  -12.0%  The franc rises, pandemic orders end
+  Operating margin change             +3.2bp  -510.0bp  -513.2bp  Research spending on slower sales
+  Pharmaceuticals, local currencies     +4.0%    -11.0%  -15.0%  Cancer medicines stop growing
+  Diagnostics, local currencies        +6.0%     +0.0%   -6.0%  Price pressure in diabetes care
+  EPS growth (before one-offs)         +6.7%    -49.0%  -55.7%  Margin falls, less financial income
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~CHF 163  (model)  /  CHF 128 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: local-currency sales growth went from +4.0% (first quarter of 2016) to +5.0% (first half of 2016);
+  the bear case needs sales to weaken faster than costs can follow (operating
+  margin 35.80% in H1 2016, +3.2bp). Lost pandemic orders, price cuts and new competitors drive the decline;
+  the bear needs the cancer medicines and new tests to stop covering it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          CHF 12.51  (FY2016E: no EPS target on this basis in francs, FY15's CHF 12.51 before one-offs stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2006 24.9x, 2007 18.8x, 2008 15.1x, 2009 11.0x, 2010 10.9x, 2011 10.4x, 2012 12.0x, 2013 13.8x, 2014 17.4x, 2015 19.5x, 2016 19.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     CHF 188/share
+  Current CHF 252 vs Updated EPP CHF 188:  +34%  moderate distance to floor
+  Bear CHF 128 vs Updated EPP CHF 188:  -32%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth in francs                       0.0       -6.0   BASE floor (vs +6 now)
+  Operating margin change                   -200.0     -203.2   BASE floor (vs +3 now)
+  Pharmaceuticals, local currencies             1.0       -3.0   BASE floor (vs +4 now)
+  Diagnostics, local currencies                4.0       -2.0   BASE floor (vs +6 now)
+  EPS growth (before one-offs)               -17.0      -23.7   BASE floor (vs +7 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   CHF 12.51 × (1+3.0%)² = CHF 13.27
+  At 17x P/E (conservative):  CHF 226/share
+  + Cumul. dividends (2yr):  +CHF 16.69/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     CHF 226  (▼27 from CHF 252)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  3.0% EPS growth is what is left once the premium multiple (20.2x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2018E EPS of CHF 13.86,
+  i.e. 5.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        CHF 233.70  –  CHF 280.00  (at 40th pct of range)
+  Annual dividend:      CHF 8.10/share  (yield 3.2%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.53
+  1-sigma range (1yr):  CHF 197  –  CHF 307  (CHF 252 ± 22%)
+  2-sigma range (1yr):  CHF 142  –  CHF 362
+  ────────────────────────────────────────────────────────────
+  Bear CHF 128 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A drug and diagnostics group with a 0.5 beta: the stock is +6% off its March
+  low while local-currency sales growth went from +4.0% (first quarter of 2016) to +5.0% (first half of 2016).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E       CHF   Proxy%   Market%     Gap  Description
+  BEAR       10.36  12.4x       128    14.7%      1.2%   +13.5pp  EPS -9.0%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE       13.79  17.4x       240    51.3%      4.3%   +47.0pp  EPS +5.0%/yr (first half of 2016 in local currencies + margin + buyback); P/E at its 10-yr median
+  BULL       13.79  20.5x       283    28.6%     15.0%   +13.6pp  EPS +5.0%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.97  21.8x       326     5.4%     79.5%   -74.1pp  EPS +9.4%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): CHF 240  /  Market EV: CHF 313  /  Current: CHF 252
+  Conservative EV (2yr, ④): CHF 226 + CHF 16.69 divs = CHF 242 total value
+  Downside (→ Bear CHF 128): 49.3%   Upside (→ Bull CHF 283): 12.2%   Ratio B 4.04x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from CHF 252 the market needs CHF 334 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 2.30: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       4.04x     +34%    -1.45  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.30x     +34%    -0.86  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +34%    -1.47  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.10x     +34%    -1.47  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          5.85x     +34%    -1.45  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             4.04x     +34%    -1.15  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 4.04x     +12%    -1.45  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    4.04x     +34%    -1.24  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2016 print (nine-month sales, October) — the next read on sales (+5.0% in local currencies now) and the outlook
+  (2) Operating margin — +3.2bp in H1 2016: cancer medicines and cost control against research spending
+  (3) The FY16 outlook: confirmed: low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales (half-year 2016 release)
+  (4) EPS before one-offs — CHF 7.05 in H1 2016 (+6.7%): what margin, financial income, tax and the minority interests leave
+  (5) Capital return at 20x — dividend CHF 8.10 a year: management's own read of the multiple
+  ✕ AVOID  |  EPP floor CHF 188  |  ADD below ~CHF 204  |  TRIM above CHF 283
+════════════════════════════════════════════════════════════════════════
+

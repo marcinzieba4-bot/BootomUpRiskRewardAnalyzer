@@ -1,0 +1,271 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BSX",
+ "company": "Boston Scientific Corporation",
+ "as_of": "2024-11-01",
+ "price_date": "2024-11-01",
+ "price": 83.62,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); medical device signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Boston Scientific Corporation is a global developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2023 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2023 calls the business cyclical; no disruption theme in the registry is live for a medical device maker on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names medical devices but GLP1, read below), so the watch list is empty; the FY2023 10-K contains no cloud words; ECOMMERCE: read on the FY23 10-K, no e-commerce words, out of scope; STREAMING: read on the FY23 10-K, no streaming words, out of scope; ENERGY_TRANSITION: read on the FY23 10-K, no oil, gas or coal reserves or refining of its own; 'The effects of global climate change present risks to our business.' (the company's own operations and supply chain, not reserves), out of scope; EV: read on the FY23 10-K, no electric vehicle words: a medical device maker makes no powertrains, auto parts or fuel, out of scope; CRYPTO: read on the FY23 10-K, no crypto, digital currency or blockchain words, out of scope; GENAI: read on the FY23 10-K, 'Digital technologies, including artificial intelligence (AI) and machine learning capabilities, have and may continue to increase in their applicability and importance to various aspects of our business, operating and competitive environments, R&D pipeline and product portfolio.' (AI in Boston Scientific's own business and products, and a cyber risk: it substitutes no software seat, IT service or information product of the company's), out of scope; GLP1: read on the FY23 10-K, no GLP-1 or other weight-loss drug words; its obesity words are its own endobariatric devices ('(Apollo), a public company which offers a portfolio of devices used during endoluminal procedures to close gastrointestinal defects, manage gastrointestinal complications and aid in weight loss for patients suffering from obesity.'), in scope (its registered scope names cardio devices, which Boston Scientific makes) but off the watch list, as no Boston Scientific filing names GLP-1 or other weight-loss drugs (the PEP and SYK GLP1 rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Boston Scientific Corporation is a global developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2023 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2023 calls the business cyclical; no disruption theme in the registry is live for a medical device maker on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names medical devices but GLP1, read below), so the watch list is empty; the FY2023 10-K contains no cloud words; ECOMMERCE: read on the FY23 10-K, no e-commerce words, out of scope; STREAMING: read on the FY23 10-K, no streaming words, out of scope; ENERGY_TRANSITION: read on the FY23 10-K, no oil, gas or coal reserves or refining of its own; 'The effects of global climate change present risks to our business.' (the company's own operations and supply chain, not reserves), out of scope; EV: read on the FY23 10-K, no electric vehicle words: a medical device maker makes no powertrains, auto parts or fuel, out of scope; CRYPTO: read on the FY23 10-K, no crypto, digital currency or blockchain words, out of scope; GENAI: read on the FY23 10-K, 'Digital technologies, including artificial intelligence (AI) and machine learning capabilities, have and may continue to increase in their applicability and importance to various aspects of our business, operating and competitive environments, R&D pipeline and product portfolio.' (AI in Boston Scientific's own business and products, and a cyber risk: it substitutes no software seat, IT service or information product of the company's), out of scope; GLP1: read on the FY23 10-K, no GLP-1 or other weight-loss drug words; its obesity words are its own endobariatric devices ('(Apollo), a public company which offers a portfolio of devices used during endoluminal procedures to close gastrointestinal defects, manage gastrointestinal complications and aid in weight loss for patients suffering from obesity.'), in scope (its registered scope names cardio devices, which Boston Scientific makes) but off the watch list, as no Boston Scientific filing names GLP-1 or other weight-loss drugs (the PEP and SYK GLP1 rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.48x; +51% to EPP floor; model-vs-market gap -0.65; conservative 2yr +1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.48,
+  "ratio_b_fmt": "2.48x",
+  "epp": 55.47,
+  "epp_gap_pct": 50.7,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.65,
+  "sca": 0.1,
+  "adj_composite": 2.65,
+  "market_composite": 3.3,
+  "adj_gap": -0.65,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 0.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.29,
+    "pe": 25.5,
+    "price": 33,
+    "desc": "Flat EPS (no EPS change in FY18-FY23 ex-FY19 ex-FY20 ex-FY22 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.75,
+    "pe": 50.4,
+    "price": 88,
+    "desc": "EPS +16.4%/yr (Q4 2024 guide + margin + buyback); P/E at its 6.8-yr ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY19 ex-FY20 ex-FY22 median"
+   },
+   "BULL": {
+    "eps": 1.75,
+    "pe": 59.5,
+    "price": 104,
+    "desc": "EPS +16.4%/yr (FY18-FY23 ex-FY19 ex-FY20 ex-FY22 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.0,
+    "pe": 63.5,
+    "price": 127,
+    "desc": "EPS +24.5%/yr (best 2-yr run FY18-FY23 ex-FY19 ex-FY20 ex-FY22); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.48,
+   "epp_gap_pct": 50.7,
+   "adj_gap": -0.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.52,
+   "epp_gap_pct": 50.7,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 0.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 12.24,
+   "epp_gap_pct": 50.7,
+   "adj_gap": -1.12,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.12,
+   "epp_gap_pct": 50.7,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.97,
+   "epp_gap_pct": 50.7,
+   "adj_gap": -0.79,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.48,
+   "epp_gap_pct": 50.7,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.48,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -0.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.48,
+   "epp_gap_pct": 50.7,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "BSX (retrospective, 2024-11-01) ✕ AVOID — Ratio B 2.48x (60.5% downside to Bear $33 / +24.4% upside to Bull $104) | Adj composite 2.65 vs market 3.30: gap -0.65 [OVERVALUED] | +51% above the EPP floor $55 (43x FY24E $1.29) | Conservative 2-yr case: +0.9% total (+0.5%/yr) | At 64.8x FY24E the 15% hurdle price $111 sits above the BULL case; U.S. net sales +23.5% in Q3 2024, forward revenues +16.5-18.5% (Q4 2024 net sales guide); of the themes in the registry only GLP1 is in scope for a medical device maker (its scope names cardio devices); no Boston Scientific filing names GLP-1 or other weight-loss drugs, so the watch list is empty (CLOUD and OFFSHORE are scoped to IT, the others to retail, pay-TV, fossil reserves, combustion vehicles, payments networks and software seats).",
+ "sources": [
+  {
+   "id": "BX74",
+   "published": "2017-02-24",
+   "filed": "2017-02-23 16:07 ET, after the close",
+   "title": "Boston Scientific FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572517000006/a2016form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by division and by geography, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX103",
+   "published": "2018-02-20",
+   "filed": "2018-02-20 06:20 ET, before the open",
+   "title": "Boston Scientific FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572518000010/a2017form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by business and by region, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX104",
+   "published": "2019-02-20",
+   "filed": "2019-02-19 17:21 ET, after the close",
+   "title": "Boston Scientific FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572519000011/a2018form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by business and by region, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX105",
+   "published": "2020-02-26",
+   "filed": "2020-02-25 16:58 ET, after the close",
+   "title": "Boston Scientific FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572520000012/a2019form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by business and by region, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX106",
+   "published": "2021-02-24",
+   "filed": "2021-02-23 16:21 ET, after the close",
+   "title": "Boston Scientific FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572521000008/bsx-20201231.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by business and by region, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX145",
+   "published": "2022-02-24",
+   "filed": "2022-02-23 16:34 ET, after the close",
+   "title": "Boston Scientific FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572522000006/bsx-20211231.htm",
+   "supports": "history vintage: statement of operations (Item 6 reserved: three years), net sales by business and by region, balance sheet, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX146",
+   "published": "2023-02-24",
+   "filed": "2023-02-23 16:20 ET, after the close",
+   "title": "Boston Scientific FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572523000008/bsx-20221231.htm",
+   "supports": "history vintage: statement of operations (Item 6 reserved: three years), net sales by business and by region, balance sheet, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX147",
+   "published": "2024-02-21",
+   "filed": "2024-02-20 16:23 ET, after the close",
+   "title": "Boston Scientific FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572524000017/bsx-20231231.htm",
+   "supports": "history vintage: statement of operations (Item 6 reserved: three years), net sales by business and by region, balance sheet, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX158",
+   "published": "2024-01-31",
+   "filed": "2024-01-31 06:32 ET, before the open",
+   "title": "Boston Scientific Q4 2023 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572524000011/q42023earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "BX159",
+   "published": "2024-04-24",
+   "filed": "2024-04-24 06:34 ET, before the open",
+   "title": "Boston Scientific Q1 2024 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572524000040/q12024earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "BX160",
+   "published": "2024-07-24",
+   "filed": "2024-07-24 06:35 ET, before the open",
+   "title": "Boston Scientific Q2 2024 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572524000060/q22024earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "BX161",
+   "published": "2024-10-23",
+   "filed": "2024-10-23 06:32 ET, before the open",
+   "title": "Boston Scientific Q3 2024 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572524000070/q32024earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "BX6",
+   "published": "2004-03-15",
+   "filed": "2004-03-15 15:39 ET, during the session",
+   "title": "Boston Scientific FY2003 10-K (annual report exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000095013504001301/b48996bsexv13w1.txt",
+   "supports": "rule T: statement of operations and the MD&A's U.S. and international net sales"
+  },
+  {
+   "id": "W0",
+   "published": "2024-11-01",
+   "title": "Yahoo Finance daily prices, BSX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BSX/history",
+   "supports": "close $83.62 as traded on AS_OF, 52-week range, realized vol, beta, the 6.8-yr ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY19 ex-FY20 ex-FY22 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

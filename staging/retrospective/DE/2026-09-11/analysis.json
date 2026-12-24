@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DE",
+ "company": "Deere & Company",
+ "as_of": "2026-09-11",
+ "price_date": "2026-09-11",
+ "price": 675.74,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); farm and construction equipment signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "CYCLICAL: the FY2025 Form 10-K calls sales of the company's own equipment cyclical ('Historically, the agricultural industry has been cyclical and subject to a variety of economic and other factors; consequently, sales of agricultural equipment are also cyclical and generally reflect the economic health of the agricultural industry') and says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity and protein prices, world grain stocks, acreage available and planted, crop yields, soil conditions, farm input costs, government policies, including global trade policies, and the amount and timing of government support'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2025 10-K names the cloud as a service Deere uses ('Our reliance on cloud-based systems owned by third parties creates particular risks'), and Deere sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: Deere is a manufacturer, not a retailer or distributor; the FY2025 10-K has 'e-commerce' once, for its own offer ('owner support tools sold through our e-commerce John Deere Store') and says 'Through the U.S. and Canada, we market products to approximately 2,050 independent dealer locations'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2025 10-K contains neither 'streaming' nor 'television'; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Deere owns no oil, gas or coal reserves and no refinery; the FY2025 10-K names emission rules as a cost ('compliance with emissions regulations adds to the cost of our products'), not as stranded assets; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', does not apply: Deere sells tractors and construction machines, not cars, car parts or fuel; the FY2025 10-K does not contain the words 'electric vehicle' and names battery machines as its own products to come ('we plan to deliver hybrid-electric and battery electric equipment solutions to help customers reduce tailpipe emissions without sacrificing power and performance'); CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', does not apply: Deere's finance arm lends against equipment; the FY2025 10-K does not contain the words 'crypto', 'bitcoin' or 'blockchain'; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', does not apply: Deere sells tractors, combines and construction machines, none of the products in that scope; the FY2025 10-K names the technology as a tool of its own ('We utilize and intend to expand our use of automation and machine learning in many of our products, including consumer-facing features, and we leverage generative artificial intelligence in our business processes'), not as a substitute for its products; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', does not apply: Deere sells no food, beverage or medical device; the FY2025 10-K does not contain the words 'obesity' or 'weight-loss')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "CYCLICAL: the FY2025 Form 10-K calls sales of the company's own equipment cyclical ('Historically, the agricultural industry has been cyclical and subject to a variety of economic and other factors; consequently, sales of agricultural equipment are also cyclical and generally reflect the economic health of the agricultural industry') and says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity and protein prices, world grain stocks, acreage available and planted, crop yields, soil conditions, farm input costs, government policies, including global trade policies, and the amount and timing of government support'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2025 10-K names the cloud as a service Deere uses ('Our reliance on cloud-based systems owned by third parties creates particular risks'), and Deere sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: Deere is a manufacturer, not a retailer or distributor; the FY2025 10-K has 'e-commerce' once, for its own offer ('owner support tools sold through our e-commerce John Deere Store') and says 'Through the U.S. and Canada, we market products to approximately 2,050 independent dealer locations'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2025 10-K contains neither 'streaming' nor 'television'; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Deere owns no oil, gas or coal reserves and no refinery; the FY2025 10-K names emission rules as a cost ('compliance with emissions regulations adds to the cost of our products'), not as stranded assets; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', does not apply: Deere sells tractors and construction machines, not cars, car parts or fuel; the FY2025 10-K does not contain the words 'electric vehicle' and names battery machines as its own products to come ('we plan to deliver hybrid-electric and battery electric equipment solutions to help customers reduce tailpipe emissions without sacrificing power and performance'); CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', does not apply: Deere's finance arm lends against equipment; the FY2025 10-K does not contain the words 'crypto', 'bitcoin' or 'blockchain'; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', does not apply: Deere sells tractors, combines and construction machines, none of the products in that scope; the FY2025 10-K names the technology as a tool of its own ('We utilize and intend to expand our use of automation and machine learning in many of our products, including consumer-facing features, and we leverage generative artificial intelligence in our business processes'), not as a substitute for its products; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', does not apply: Deere sells no food, beverage or medical device; the FY2025 10-K does not contain the words 'obesity' or 'weight-loss'). cyclical (obsolescence risk 2/5); price rich; +189% to EPP floor; model-vs-market gap -1.18; conservative 2yr -50%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 234.12,
+  "epp_gap_pct": 188.6,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.5,
+  "sca": -0.1,
+  "adj_composite": 2.2,
+  "market_composite": 3.38,
+  "adj_gap": -1.18,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -50.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 9.39,
+    "pe": 12.7,
+    "price": 119,
+    "desc": "EPS -27.8%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 20.97,
+    "pe": 16.5,
+    "price": 346,
+    "desc": "EPS +7.9%/yr (Q3 sales growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 24.29,
+    "pe": 19.8,
+    "price": 481,
+    "desc": "EPS +16.1%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 48.25,
+    "pe": 27.0,
+    "price": 1303,
+    "desc": "EPS +63.7%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 188.6,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -50.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 188.6,
+   "adj_gap": -0.81,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -50.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 188.6,
+   "adj_gap": -1.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -50.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 188.6,
+   "adj_gap": -1.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -50.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 188.6,
+   "adj_gap": -1.22,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -50.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 188.6,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -50.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 134.5,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -50.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 188.6,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -50.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "DE (retrospective, 2026-09-11) ✕ AVOID — Ratio B infx (82.4% downside to Bear $119 / +-28.8% upside to Bull $481) | Adj composite 2.20 vs market 3.38: gap -1.18 [OVERVALUED] | +189% above the EPP floor $234 (13x FY26E $18.01) | Conservative 2-yr case: -50.2% total (-25.1%/yr) | At 37.5x FY26E the 15% hurdle price $894 sits above the BULL case; production and precision ag sales -6.4% and small ag and turf sales +11.8%, construction and forestry sales +18.3% in Q3 FY26, forward sales +6.2% (Q3 FY26 equipment sales growth (no company sales outlook, by division only)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "DR145",
+   "published": "2025-12-18",
+   "filed": "accepted 2025-12-18 08:15 ET, before the open",
+   "title": "Deere & Company, FY2025 Form 10-K (accession 0001104659-25-122321)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+   "supports": "the FY2025 history vintage: 2016-2025; the business, demand and theme sentences"
+  },
+  {
+   "id": "DR92",
+   "published": "2018-11-21",
+   "filed": "accepted 2018-11-21 06:05 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2018 results (8-K, Exhibit 99.1) (accession 0001104659-18-069483)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465918069483/a18-40408_18k.htm",
+   "supports": "the Q4 FY2018 print, the FY2018 figures and the FY2019 outlook"
+  },
+  {
+   "id": "DR98",
+   "published": "2019-11-27",
+   "filed": "accepted 2019-11-27 06:05 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2019 results (8-K, Exhibit 99.1) (accession 0001558370-19-011223)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000155837019011223/de-20190702x8kd3d8324.htm",
+   "supports": "the Q4 FY2019 print, the FY2019 figures and the FY2020 outlook"
+  },
+  {
+   "id": "DR144",
+   "published": "2025-11-26",
+   "filed": "accepted 2025-11-26 06:00 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2025 results (8-K, Exhibit 99.1) (accession 0001104659-25-116130)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925116130/de-20251126x8k.htm",
+   "supports": "the Q4 FY2025 print, the FY2025 figures and the FY2026 outlook"
+  },
+  {
+   "id": "DR146",
+   "published": "2026-02-19",
+   "filed": "accepted 2026-02-19 06:03 ET, before the open",
+   "title": "Deere & Company, Q1 FY2026 results (8-K, Exhibit 99.1) (accession 0001104659-26-017239)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926017239/de-20260219x8k.htm",
+   "supports": "the Q1 FY2026 print and the outlook"
+  },
+  {
+   "id": "DR147",
+   "published": "2026-05-21",
+   "filed": "accepted 2026-05-21 06:00 ET, before the open",
+   "title": "Deere & Company, Q2 FY2026 results (8-K, Exhibit 99.1) (accession 0001104659-26-064747)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926064747/de-20260521x8k.htm",
+   "supports": "the Q2 FY2026 print and the outlook"
+  },
+  {
+   "id": "DR148",
+   "published": "2026-08-20",
+   "filed": "accepted 2026-08-20 06:00 ET, before the open",
+   "title": "Deere & Company, Q3 FY2026 results (8-K, Exhibit 99.1) (accession 0001104659-26-098904)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926098904/de-20260820x8k.htm",
+   "supports": "the Q3 FY2026 print and the outlook"
+  },
+  {
+   "id": "DR138",
+   "published": "2024-12-03",
+   "filed": "accepted 2024-12-03 14:24 ET, before the close",
+   "title": "Deere & Company, dividend announcement (8-K, Exhibit 99.1) (accession 0001558370-24-015982)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000155837024015982/de-20241203x8k.htm",
+   "supports": "the quarterly dividend of $1.62"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-09-11",
+   "title": "Yahoo Finance daily prices, Deere & Company common stock (NYSE: DE) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DE/history",
+   "supports": "close $675.74 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

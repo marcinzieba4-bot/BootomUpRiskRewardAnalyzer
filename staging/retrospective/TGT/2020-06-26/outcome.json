@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "TGT",
+ "as_of": "2020-06-26",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (TGT, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2020-12-24",
+   "price": 175.19,
+   "dividends": 1.36,
+   "total_return_pct": 50.9,
+   "benchmark_total_return_pct": 24.0,
+   "excess_pct": 26.9,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2021-06-25",
+   "price": 240.55,
+   "dividends": 2.72,
+   "total_return_pct": 107.9,
+   "benchmark_total_return_pct": 44.0,
+   "excess_pct": 63.9,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2022-06-24",
+   "price": 150.42,
+   "dividends": 6.32,
+   "total_return_pct": 33.9,
+   "benchmark_total_return_pct": 33.9,
+   "excess_pct": 0.1,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2023-06-26",
+   "price": 134.5,
+   "dividends": 10.64,
+   "total_return_pct": 24.0,
+   "benchmark_total_return_pct": 49.8,
+   "excess_pct": -25.8,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2021-11-16",
+   "price": 266.39
+  },
+  "low": {
+   "date": "2020-07-08",
+   "price": 117.7
+  },
+  "max_drawdown_pct": -47.7,
+  "return_to_avg_price_m12_m24_pct": 94.2
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 3,
+   "why": "Target: discretionary-heavy retailer losing share to Walmart/Amazon",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

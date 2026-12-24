@@ -1,0 +1,242 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PSX",
+ "company": "Phillips 66",
+ "as_of": "2019-08-09",
+ "price_date": "2019-08-09",
+ "price": 100.44,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); refining and chemicals signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "FY2018 10-K (PSX42): 'Our operating results and future rate of growth are exposed to the effects of changing commodity prices and refining, marketing and petrochemical margins.' 'The refining and marketing industry is highly competitive with respect to both feedstock supply and refined petroleum product markets.' 'The chemicals and plastics industry is mainly a commodity-based industry where the margins for key products are based on supply and demand, as well as cost factors.' 'In addition, the petrochemicals industry is both cyclical and volatile.' The kind is CYCLICAL: earnings follow commodity prices and refining and petrochemical margins. Risk factors also say: 'Additionally, renewable fuels, alternative energy mandates and energy conservation efforts could reduce demand for refined petroleum products.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names a refining, midstream or chemicals business; CLOUD read on the filings (PSX42, 2019-02-22): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing, and the FY2018 10-K names the cloud only among its information systems' service providers; ECOMMERCE read on the filings (PSX42, 2019-02-22): out of scope: its scope names physical retail, malls, grocery and distribution, and the FY2018 10-K names no e-commerce or online retailing among the competitors of its fuel marketing; STREAMING read on the filings (PSX42, 2019-02-22): out of scope: its scope names television networks and pay-TV, and the FY2018 10-K contains no word 'streaming'; ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): 'Our Refining segment refines crude oil and other feedstocks into petroleum products (such as gasoline, distillates and aviation fuels) at 13 refineries in the United States and Europe.' (FY2018 10-K, PSX42, 2019-02-22), and its climate-rule words, 'The adoption of climate change legislation or regulation could result in increased operating costs and reduced demand for the refined petroleum products we produce.', put the theme on the watch list, company-acknowledged, with no dated evidence that the market prices it for Phillips 66",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the FY2018 10-K says 'The adoption of climate change legislation or regulation could result in increased operating costs and reduced demand for the refined petroleum products we produce.' The stock trades at 8.6x FY19E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Phillips 66's refining specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY2018 10-K (PSX42): 'Our operating results and future rate of growth are exposed to the effects of changing commodity prices and refining, marketing and petrochemical margins.' 'The refining and marketing industry is highly competitive with respect to both feedstock supply and refined petroleum product markets.' 'The chemicals and plastics industry is mainly a commodity-based industry where the margins for key products are based on supply and demand, as well as cost factors.' 'In addition, the petrochemicals industry is both cyclical and volatile.' The kind is CYCLICAL: earnings follow commodity prices and refining and petrochemical margins. Risk factors also say: 'Additionally, renewable fuels, alternative energy mandates and energy conservation efforts could reduce demand for refined petroleum products.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names a refining, midstream or chemicals business; CLOUD read on the filings (PSX42, 2019-02-22): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing, and the FY2018 10-K names the cloud only among its information systems' service providers; ECOMMERCE read on the filings (PSX42, 2019-02-22): out of scope: its scope names physical retail, malls, grocery and distribution, and the FY2018 10-K names no e-commerce or online retailing among the competitors of its fuel marketing; STREAMING read on the filings (PSX42, 2019-02-22): out of scope: its scope names television networks and pay-TV, and the FY2018 10-K contains no word 'streaming'; ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): 'Our Refining segment refines crude oil and other feedstocks into petroleum products (such as gasoline, distillates and aviation fuels) at 13 refineries in the United States and Europe.' (FY2018 10-K, PSX42, 2019-02-22), and its climate-rule words, 'The adoption of climate change legislation or regulation could result in increased operating costs and reduced demand for the refined petroleum products we produce.', put the theme on the watch list, company-acknowledged, with no dated evidence that the market prices it for Phillips 66. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.31x; +7% to EPP floor; model-vs-market gap +1.42; conservative 2yr +24%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.31,
+  "ratio_b_fmt": "0.31x",
+  "epp": 93.68,
+  "epp_gap_pct": 7.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.65,
+  "sca": 0.251,
+  "adj_composite": 2.901,
+  "market_composite": 1.48,
+  "adj_gap": 1.42,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 24.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.58,
+    "pe": 7.2,
+    "price": 11,
+    "desc": "EPS -63.2%/yr (worst year FY09-FY18 ex-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.98,
+    "pe": 10.7,
+    "price": 128,
+    "desc": "EPS +1.1%/yr (Q2 sales growth + margin + buyback); P/E at its 7.3-yr median"
+   },
+   "BULL": {
+    "eps": 21.76,
+    "pe": 17.9,
+    "price": 390,
+    "desc": "EPS +36.3%/yr (FY09-FY18 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 92.05,
+    "pe": 27.8,
+    "price": 2559,
+    "desc": "EPS +180.4%/yr (best 2-yr run FY09-FY18 ex-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.31,
+   "epp_gap_pct": 7.2,
+   "adj_gap": 1.42,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.17,
+   "epp_gap_pct": 7.2,
+   "adj_gap": 1.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.7,
+   "epp_gap_pct": 7.2,
+   "adj_gap": 1.16,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.29,
+   "epp_gap_pct": 7.2,
+   "adj_gap": 1.44,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.32,
+   "epp_gap_pct": 7.2,
+   "adj_gap": 1.41,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.31,
+   "epp_gap_pct": 7.2,
+   "adj_gap": 1.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.31,
+   "epp_gap_pct": -22.0,
+   "adj_gap": 1.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.31,
+   "epp_gap_pct": 7.2,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "PSX (retrospective, 2019-08-09) ◉ BUY — Ratio B 0.31x (89.0% downside to Bear $11 / +288.3% upside to Bull $390) | Adj composite 2.90 vs market 1.48: gap +1.42 [UNDERVALUED] | +7% above the EPP floor $94 (8x FY19E $11.71) | Conservative 2-yr case: +24.0% total (+12.0%/yr) | At 8.6x FY19E the 15% hurdle price $133 sits between the BASE and BULL cases; refinery production +0.5% and revenues -3.9% in Q2 2019, forward revenues -3.9% (Q2 2019 sales and other operating revenues growth, as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "PSX42",
+   "published": "2019-02-22",
+   "filed": "2019-02-22 13:29 ET (during the session)",
+   "title": "Phillips 66 FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470119000063/psx-20181231_10k.htm"
+  },
+  {
+   "id": "PSX41",
+   "published": "2019-02-08",
+   "filed": "2019-02-08 10:04 ET (during the session)",
+   "title": "Phillips 66 Q4 2018 earnings release and supplemental data (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470119000058/psx-20181231_erxsuppinfoxe.htm"
+  },
+  {
+   "id": "PSX30",
+   "published": "2017-02-17",
+   "filed": "2017-02-17 12:47 ET (during the session)",
+   "title": "Phillips 66 FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470117000051/psx-20161231_10k.htm"
+  },
+  {
+   "id": "PSX36",
+   "published": "2018-02-23",
+   "filed": "2018-02-23 12:22 ET (during the session)",
+   "title": "Phillips 66 FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470118000065/psx-20171231_10k.htm"
+  },
+  {
+   "id": "PSX43",
+   "published": "2019-04-30",
+   "filed": "2019-04-30 09:30 ET (during the session)",
+   "title": "Phillips 66 Q1 2019 earnings release and supplemental data (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470119000070/psx-2019331_erxsuppinfoxex.htm"
+  },
+  {
+   "id": "PSX45",
+   "published": "2019-07-26",
+   "filed": "2019-07-26 10:39 ET (during the session)",
+   "title": "Phillips 66 Q2 2019 earnings release and supplemental data (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470119000092/psx-2019630ersuppinfoe.htm"
+  },
+  {
+   "id": "PSX1",
+   "published": "2012-04-05",
+   "filed": "2012-04-05 09:44 ET (during the session)",
+   "title": "Phillips 66 Form 10, Amendment No. 3, exhibit 99.1 (information statement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000119312512151117/d319224dex991.htm"
+  },
+  {
+   "id": "PSX46",
+   "published": "2019-07-26",
+   "filed": "2019-07-26 15:24 ET (during the session)",
+   "title": "Phillips 66 Q2 2019 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470119000095/psx-201963010q.htm"
+  },
+  {
+   "id": "PSX37",
+   "published": "2018-04-27",
+   "filed": "2018-04-27 09:47 ET (during the session)",
+   "title": "Phillips 66 Q1 2018 earnings release and supplemental data (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470118000069/psx-2018331_erxsuppinfoxex.htm"
+  },
+  {
+   "id": "PSX2",
+   "published": "2012-05-02",
+   "filed": "2012-05-01 16:29 ET (after the close)",
+   "title": "Phillips 66 8-K, exhibit 99.1: press release of 2012-05-01 on the completed spin-off",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000119312512200916/d341711dex991.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-08-09",
+   "title": "Yahoo Finance daily prices, Phillips 66 common stock (NYSE: PSX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PSX/history",
+   "supports": "close $100.44 as traded on AS_OF, the 52-week range, realized vol, beta, the 7.3-yr P/E distribution from the listing (2012-05-01)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

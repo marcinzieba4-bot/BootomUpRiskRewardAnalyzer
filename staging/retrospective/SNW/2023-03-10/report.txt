@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  SAN  ·  Sanofi  ·  €89.55  ·  RETROSPECTIVE as of 2023-03-10
+  Signal: ◉ BUY   Ratio B: 0.55x   Adj gap: +0.87  [UNDERVALUED]
+  Point-in-time: 9 sources, latest published 2023-03-10; latest print Q4 2022 (Feb 3)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, EUR bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceuticals           €    31.5  €  31.5  €  33.9      +0.0      +2.4
+    +6.9% revenues in FY22
+  Vaccines                  €     7.4  €   7.4  €   8.0      +0.0      +0.6
+    +6.3% revenues in FY22
+  Consumer Healthcare       €     5.2  €   5.2  €   5.6      +0.0      +0.4
+    +8.6% revenues in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    44.1  €  44.1  €  47.5      +0.0      +3.4
+  FY2023E = FY22 €43.00B × (1 + 2.6%: Q4 2022 sales growth ex-exchange, applied to the year); split pro rata to FY22 net sales by segment, growth at constant exchange rates (FY2022 20-F)
+  Q4 2022 (Feb 3): revenues €10.72B +7.3%; U.S. +8.7%; Europe -5.6%; gross margin 72.00% (+255.8bp);
+  pre-tax margin 17.91% (+399.3bp); EPS €1.16 vs €0.90
+  Net sales by region: U.S. €4,671M +8.7%, Europe €2,636M -5.6%, rest of the world €3,418M +2.4%, at constant exchange rates, as stated; excluding exchange rates +2.6% (net sales +2.6% at constant exchange rates, as stated (+7.3% reported))
+  FY23 outlook (Q4 2022 release): growth in business EPS low single digit (constant exchange rates) (Q4 2022 release: 'expects 2023 business EPS(1) to grow low single digit(2) at CER'), shown only: that figure excludes amortization and impairment of intangible assets and restructuring costs, and the amortization recurs; no IFRS EPS or sales guide
+
+  FY2023E EPS check:  €44.1B × 24.2% pre-tax × (1−19.2%) ÷ 1.254B  =  €6.88  (FY2023E: the outlook is a growth rate of the company's business EPS only, FY22's IFRS €6.66 stands)
+  FY2025E BEAR check: €44.1B × 24.2% ÷ 1.236B  =  €6.98  (scenario €1.71)
+  FY2025E BULL check: €47.5B × 24.6% ÷ 1.236B  =  €7.64  (scenario €8.09)
+  Every 1pp of pre-tax margin ≈ €0.28 EPS ≈ €6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                   -8.0%    ≥4.0%   ≥16.0%   ≥33.0%     +8.7%  ◦ BASE  ██░░
+  European sales growth               -6.0%    ≥1.0%    ≥8.0%   ≥12.0%     -5.6%  ⚠ BEAR  █░░░
+  Net sales growth                    -4.0%    ≥4.0%   ≥12.0%   ≥87.0%     +7.3%  ◦ BASE  ██░░
+  Gross margin change               -1520.0bp  ≥-720.0bp  ≥80.0bp  ≥490.0bp  +255.8bp  ▲ BULL  ███░
+  Pre-tax margin change             -1230.0bp  ≥-590.0bp  ≥60.0bp  ≥710.0bp  +399.3bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   1.66 / 4.00  (back-solved from €90 + 15% hurdle)
+  SCA adjustment:    +0.23  ·  EPP-distance adj +0.20  →  Adj composite 2.53  →  Gap +0.87  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 sales +13.9% (U.S. +12.2%, Europe +2.4%), Pharmaceuticals 71% of sales; Q4 gross margin 72.00% (+255.8bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 13.4x FY23E vs a 21.8x 10-yr median (15th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY23 sales guide, Q4 2022 sales growth ex-exchange +2.6% vs a 3.7% 9-yr median  (-0.11 × 20%  =  -0.022)
+    +  FY22 year-end cash and cash equivalents €12.74B, FY22 free cash flow €8.32B, dividend €3.56 a year, €497M of treasury shares acquired in 2022  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    +8.7%     -8.0%  -16.7%  Generic entry as U.S. patents expire
+  European sales growth                -5.6%     -6.0%   -0.4%  Health-care cost controls and generics
+  Net sales growth                     +7.3%     -4.0%  -11.3%  Exclusivity losses outrun new products
+  Gross margin change               +255.8bp  -1520.0bp  -1775.8bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             +399.3bp  -1230.0bp  -1629.3bp  Impairments, restructuring and fallin…
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€64  (model)  /  €17 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: U.S. sales growth went from +15.0% (Q3 2022) to +8.7% (Q4 2022);
+  the bear case needs U.S. exclusivity losses that European growth (-5.6% now)
+  and the cost base no longer absorb. Lost patent protection and generic entry on its major products drive the decline, by the
+  company's own risk factors; the bear needs newer products and vaccines to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €6.66  (FY2023E: the outlook is a growth rate of the company's business EPS only, FY22's IFRS €6.66 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2013 25.9x, 2014 21.0x, 2015 22.5x, 2016 18.5x, 2017 24.1x, 2018 18.4x, 2019 31.8x, 2020 7.4x, 2021 15.2x, 2022 11.6x, 2023 12.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €120/share
+  Current €90 vs Updated EPP €120:  -25%  ✓ BELOW panic floor — deep-value zone
+  Bear €17 vs Updated EPP €120:  -86%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                            4.0       -4.7   BASE floor (vs +9 now)
+  European sales growth                        1.0       +6.6   BASE floor (vs -6 now)
+  Net sales growth                             4.0       -3.3   BASE floor (vs +7 now)
+  Gross margin change                       -720.0     -975.8   BASE floor (vs +256 now)
+  Pre-tax margin change                     -590.0     -989.3   BASE floor (vs +399 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €6.66 × (1+1.3%)² = €6.84
+  At 21x P/E (conservative):  €144/share
+  + Cumul. dividends (2yr):  +€7.33/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €144  (▲54 from €90)
+  Conservative total return:  +68% over 2yr  = +34%/yr
+
+  At 13.4x the multiple is already near its 21x median, so the conservative
+  case is a growth question: breakeven at 21x needs FY2025E EPS of €3.92,
+  i.e. -23.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €76.45  –  €106.66  (at 43th pct of range)
+  Annual dividend:      €3.56/share  (yield 4.0%)
+  Realized vol (1yr):   24% annualized
+  Beta vs broad market: 0.06
+  1-sigma range (1yr):  €68  –  €111  (€90 ± 24%)
+  2-sigma range (1yr):  €47  –  €132
+  ────────────────────────────────────────────────────────────
+  Bear €17 requires:  ~3.4σ price move  (unusual — requires fundamental break)
+  A pharmaceutical group with a 0.1 beta: the stock is +16% off its September
+  low while U.S. sales growth went from +15.0% (Q3 2022) to +8.7% (Q4 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.71   9.7x  €     17    16.3%     39.9%   -23.6pp  EPS -49.3%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct
+  BASE        7.11  21.8x  €    155    56.8%     44.8%   +11.9pp  EPS +3.3%/yr (Q4 sales ex-FX + margin + buyback); P/E at its 10-yr median
+  BULL        8.09  27.5x  €    222    22.7%     12.8%    +9.8pp  EPS +10.2%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      18.90  31.2x  €    590     4.3%      2.4%    +1.9pp  EPS +68.4%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €166  /  Market EV: €119  /  Current: €90
+  Conservative EV (2yr, ④): €144 + €7.33 divs = €151 total value
+  Downside (→ Bear €17): 81.0%   Upside (→ Bull €222): 147.9%   Ratio B 0.55x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €90 the market needs €118 in two years —
+  at or below the BASE case. That is a market composite of 1.66 against a model
+  read of 2.53: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.55x     -25%    +0.87  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.37x     -25%    +1.06  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.86x     -25%    +0.61  UNDERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.52x     -25%    +0.90  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.58x     -25%    +0.85  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.55x     -25%    +1.17  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.55x     -36%    +0.87  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.55x     -25%    +0.95  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2023 print (end of April) — the next read on U.S. sales (+8.7% now) and the guide
+  (2) Gross margin — +255.8bp in Q4 2022: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) The FY23 outlook for business EPS: low single digit (constant exchange rates) (Q4 2022 release)
+  (4) Pre-tax margin — 17.91% in Q4 2022 (+399.3bp): where impairments and restructuring costs land
+  (5) Capital return at 13x — dividend €3.56 a year; €497M of treasury shares acquired in 2022: management's own read of the multiple
+  ◉ BUY  |  EPP floor €120  |  ADD below ~€132  |  TRIM above €222
+════════════════════════════════════════════════════════════════════════
+

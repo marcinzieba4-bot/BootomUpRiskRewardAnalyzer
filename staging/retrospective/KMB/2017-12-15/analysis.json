@@ -1,0 +1,326 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KMB",
+ "company": "Kimberly-Clark Corporation",
+ "as_of": "2017-12-15",
+ "price_date": "2017-12-15",
+ "price": 118.51,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); branded health and hygiene products signals with Kimberly-Clark's rule-T thresholds; calendar fiscal year",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'a global company focused on leading the world in essentials for a better life' 'We operate in highly competitive domestic and international markets against well-known, branded products and low-cost or private label products.' 'Significant increases in prices for raw materials, energy, transportation and other necessary supplies and services, without corresponding increases in our selling prices, could adversely affect our financial results.' (the FY2016 10-K, which does not use 'cyclical', so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining': not Kimberly-Clark's business (health and hygiene products), so the watch list is empty; ECOMMERCE read on the 10-K: out of scope, a sales channel for goods Kimberly-Clark makes, not a shop, mall or distributor it runs: household products are sold to retailers 'as well as through other distributors and e-commerce', and 'These new channels include sales of consumer and other products via e-commerce' among the emerging channels that 'could adversely impact our financial results' (the FY2016 10-K); STREAMING read on the 10-K: out of scope: the FY2016 10-K does not use the word; ENERGY_TRANSITION read on the 10-K: out of scope, a buyer of energy with no oil, gas or coal reserves: 'Our manufacturing operations utilize electricity, natural gas and petroleum-based fuels.' (the FY2016 10-K)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'a global company focused on leading the world in essentials for a better life' 'We operate in highly competitive domestic and international markets against well-known, branded products and low-cost or private label products.' 'Significant increases in prices for raw materials, energy, transportation and other necessary supplies and services, without corresponding increases in our selling prices, could adversely affect our financial results.' (the FY2016 10-K, which does not use 'cyclical', so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining': not Kimberly-Clark's business (health and hygiene products), so the watch list is empty; ECOMMERCE read on the 10-K: out of scope, a sales channel for goods Kimberly-Clark makes, not a shop, mall or distributor it runs: household products are sold to retailers 'as well as through other distributors and e-commerce', and 'These new channels include sales of consumer and other products via e-commerce' among the emerging channels that 'could adversely impact our financial results' (the FY2016 10-K); STREAMING read on the 10-K: out of scope: the FY2016 10-K does not use the word; ENERGY_TRANSITION read on the 10-K: out of scope, a buyer of energy with no oil, gas or coal reserves: 'Our manufacturing operations utilize electricity, natural gas and petroleum-based fuels.' (the FY2016 10-K). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.68x; +18% to EPP floor; model-vs-market gap -1.71; conservative 2yr -5%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.68,
+  "ratio_b_fmt": "2.68x",
+  "epp": 100.4,
+  "epp_gap_pct": 18.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.95,
+  "sca": 0.09,
+  "adj_composite": 2.04,
+  "market_composite": 3.75,
+  "adj_gap": -1.71,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -5.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.93,
+    "pe": 13.0,
+    "price": 77,
+    "desc": "EPS -2.8%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.77,
+    "pe": 16.5,
+    "price": 112,
+    "desc": "EPS +3.9%/yr (FY17 organic guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.78,
+    "pe": 19.7,
+    "price": 134,
+    "desc": "EPS +4.0%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.11,
+    "pe": 20.9,
+    "price": 149,
+    "desc": "EPS +6.5%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.68,
+   "epp_gap_pct": 18.0,
+   "adj_gap": -1.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -5.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.55,
+   "epp_gap_pct": 18.0,
+   "adj_gap": -1.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -5.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 18.0,
+   "adj_gap": -1.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -5.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.03,
+   "epp_gap_pct": 18.0,
+   "adj_gap": -1.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -5.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.79,
+   "epp_gap_pct": 18.0,
+   "adj_gap": -1.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -5.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.68,
+   "epp_gap_pct": 18.0,
+   "adj_gap": -1.41,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -5.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.68,
+   "epp_gap_pct": -0.6,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -5.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.68,
+   "epp_gap_pct": 18.0,
+   "adj_gap": -1.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -5.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "KMB (retrospective, 2017-12-15) ✕ AVOID — Ratio B 2.68x (35.0% downside to Bear $77 / +13.1% upside to Bull $134) | Adj composite 2.04 vs market 3.75: gap -1.71 [OVERVALUED] | +18% above the EPP floor $100 (16x FY17E $6.28) | Conservative 2-yr case: -5.4% total (-2.7%/yr) | At 18.9x FY17E the 15% hurdle price $157 sits above the BULL case; organic sales +0.0% and volume +1.0% in Q3 2017, forward revenues +1-2% (FY17 organic sales guide); no disruption theme in the registry is live for a health and hygiene products company on this date.",
+ "sources": [
+  {
+   "id": "KC64",
+   "published": "2017-02-08",
+   "filed": "accepted 2017-02-08 12:05 ET, during the session",
+   "title": "Kimberly-Clark FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578517000017/0000055785-17-000017.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC63",
+   "published": "2017-01-24",
+   "filed": "accepted 2017-01-24 08:40 ET, before the open",
+   "title": "Kimberly-Clark Q4 2016 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578517000007/0000055785-17-000007.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC36",
+   "published": "2012-02-29",
+   "filed": "accepted 2012-02-29 11:39 ET, during the session",
+   "title": "Kimberly-Clark FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578512000021/0000055785-12-000021.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC41",
+   "published": "2013-02-22",
+   "filed": "accepted 2013-02-22 11:35 ET, during the session",
+   "title": "Kimberly-Clark FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578513000011/0000055785-13-000011.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC46",
+   "published": "2014-02-14",
+   "filed": "accepted 2014-02-14 10:34 ET, during the session",
+   "title": "Kimberly-Clark FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578514000015/0000055785-14-000015.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC54",
+   "published": "2015-02-18",
+   "filed": "accepted 2015-02-18 09:11 ET, before the open",
+   "title": "Kimberly-Clark FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578515000014/0000055785-15-000014.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC59",
+   "published": "2016-02-11",
+   "filed": "accepted 2016-02-11 11:19 ET, during the session",
+   "title": "Kimberly-Clark FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578516000138/0000055785-16-000138.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC26",
+   "published": "2010-02-24",
+   "filed": "accepted 2010-02-24 13:38 ET, during the session",
+   "title": "Kimberly-Clark FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000119312510038621/0001193125-10-038621.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC31",
+   "published": "2011-02-23",
+   "filed": "accepted 2011-02-23 13:08 ET, during the session",
+   "title": "Kimberly-Clark FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000119312511043300/0001193125-11-043300.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC16",
+   "published": "2008-01-24",
+   "filed": "accepted 2008-01-24 09:13 ET, before the open",
+   "title": "Kimberly-Clark Q4 2007 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578508000003/0000055785-08-000003.txt",
+   "supports": "the income statement, the changes in sales by cause, adjusted earnings and operating profit, the outlook"
+  },
+  {
+   "id": "KC25",
+   "published": "2010-01-22",
+   "filed": "accepted 2010-01-22 09:05 ET, before the open",
+   "title": "Kimberly-Clark Q4 2009 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578510000005/0000055785-10-000005.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC30",
+   "published": "2011-01-25",
+   "filed": "accepted 2011-01-25 09:01 ET, before the open",
+   "title": "Kimberly-Clark Q4 2010 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578511000005/0000055785-11-000005.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC35",
+   "published": "2012-01-24",
+   "filed": "accepted 2012-01-24 09:34 ET, during the session",
+   "title": "Kimberly-Clark Q4 2011 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578512000011/0000055785-12-000011.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC40",
+   "published": "2013-01-25",
+   "filed": "accepted 2013-01-25 09:20 ET, before the open",
+   "title": "Kimberly-Clark Q4 2012 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578513000005/0000055785-13-000005.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC53",
+   "published": "2015-01-23",
+   "filed": "accepted 2015-01-23 08:41 ET, before the open",
+   "title": "Kimberly-Clark Q4 2014 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578515000005/0000055785-15-000005.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC58",
+   "published": "2016-01-25",
+   "filed": "accepted 2016-01-25 08:50 ET, before the open",
+   "title": "Kimberly-Clark Q4 2015 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578516000126/0000055785-16-000126.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC65",
+   "published": "2017-04-24",
+   "filed": "accepted 2017-04-24 08:56 ET, before the open",
+   "title": "Kimberly-Clark Q1 2017 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578517000030/0000055785-17-000030.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC66",
+   "published": "2017-07-25",
+   "filed": "accepted 2017-07-25 08:43 ET, before the open",
+   "title": "Kimberly-Clark Q2 2017 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578517000055/0000055785-17-000055.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC67",
+   "published": "2017-10-23",
+   "filed": "accepted 2017-10-23 08:21 ET, before the open",
+   "title": "Kimberly-Clark Q3 2017 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578517000065/0000055785-17-000065.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC14",
+   "published": "2007-07-24",
+   "filed": "accepted 2007-07-24 09:01 ET, before the open",
+   "title": "Kimberly-Clark Q2 2007 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578507000139/0000055785-07-000139.txt",
+   "supports": "the income statement, the changes in sales by cause, adjusted earnings and operating profit, the outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2017-12-15",
+   "title": "Yahoo Finance daily prices, Kimberly-Clark Corporation common stock (NYSE: KMB) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KMB/history",
+   "supports": "close $118.51 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2007-12-17 (prices as traded on each day; the days before 2014-11-03 with the health care business)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

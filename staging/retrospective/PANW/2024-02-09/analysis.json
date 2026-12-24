@@ -1,0 +1,250 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PANW",
+ "company": "Palo Alto Networks, Inc.",
+ "as_of": "2024-02-09",
+ "price_date": "2024-02-09",
+ "price": 376.9,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); subscription security signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2023 10-K (PA26): 'Palo Alto Networks, Inc. is a global cybersecurity provider with a vision of a world where each day is safer and more secure than the one before.' 'We operate in the intensely competitive enterprise security industry that is characterized by constant change and innovation.' 'Our business is affected by seasonal fluctuations in customer spending patterns.' 'We expect our revenue to vary from quarter to quarter based on seasonal and cyclical factors'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; CLOUD read on the filings (PA26, 2023-09-05): the company secures public clouds as well as customers' own networks, and the FY2023 10-K counts among its rivals 'public cloud vendors and startups that offer solutions for cloud security (private, public, and hybrid cloud)'; it names cloud vendors as rivals in one category, not as a replacement for its products, so CLOUD stays off the watch list; CRYPTO read on the filings (PA26, 2023-09-05): out of scope: a seller of security products and subscriptions, and no payments network, bank or exchange; ECOMMERCE read on the filings (PA26, 2023-09-05): out of scope: a seller of security products and subscriptions, and not a retailer or distributor; ENERGY_TRANSITION read on the filings (PA26, 2023-09-05): out of scope: a seller of security products and subscriptions, and no reserves and no refinery; EV read on the filings (PA26, 2023-09-05): out of scope: a seller of security products and subscriptions, and no vehicles or fuel; GENAI read on the filings (PA26, 2023-09-05): the scope names software seats, and security software is sold by subscription; the FY2023 10-K has AI as part of the company's own products ('We have incorporated, and are continuing to develop and deploy, AI into many of our products') and names no AI company as a rival, so GENAI is live but off the watch list; GLP1 read on the filings (PA26, 2023-09-05): out of scope: a seller of security products and subscriptions, and no food, beverage or medical device; STREAMING read on the filings (PA26, 2023-09-05): out of scope: a seller of security products and subscriptions, and no television network or pay-TV business, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2023 10-K (PA26): 'Palo Alto Networks, Inc. is a global cybersecurity provider with a vision of a world where each day is safer and more secure than the one before.' 'We operate in the intensely competitive enterprise security industry that is characterized by constant change and innovation.' 'Our business is affected by seasonal fluctuations in customer spending patterns.' 'We expect our revenue to vary from quarter to quarter based on seasonal and cyclical factors'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; CLOUD read on the filings (PA26, 2023-09-05): the company secures public clouds as well as customers' own networks, and the FY2023 10-K counts among its rivals 'public cloud vendors and startups that offer solutions for cloud security (private, public, and hybrid cloud)'; it names cloud vendors as rivals in one category, not as a replacement for its products, so CLOUD stays off the watch list; CRYPTO read on the filings (PA26, 2023-09-05): out of scope: a seller of security products and subscriptions, and no payments network, bank or exchange; ECOMMERCE read on the filings (PA26, 2023-09-05): out of scope: a seller of security products and subscriptions, and not a retailer or distributor; ENERGY_TRANSITION read on the filings (PA26, 2023-09-05): out of scope: a seller of security products and subscriptions, and no reserves and no refinery; EV read on the filings (PA26, 2023-09-05): out of scope: a seller of security products and subscriptions, and no vehicles or fuel; GENAI read on the filings (PA26, 2023-09-05): the scope names software seats, and security software is sold by subscription; the FY2023 10-K has AI as part of the company's own products ('We have incorporated, and are continuing to develop and deploy, AI into many of our products') and names no AI company as a rival, so GENAI is live but off the watch list; GLP1 read on the filings (PA26, 2023-09-05): out of scope: a seller of security products and subscriptions, and no food, beverage or medical device; STREAMING read on the filings (PA26, 2023-09-05): out of scope: a seller of security products and subscriptions, and no television network or pay-TV business, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +175% to EPP floor; model-vs-market gap -1.55; conservative 2yr -29%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 136.96,
+  "epp_gap_pct": 175.2,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.4,
+  "sca": 0.0,
+  "adj_composite": 2.2,
+  "market_composite": 3.75,
+  "adj_gap": -1.55,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -29.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.28,
+    "pe": 123.4,
+    "price": 158,
+    "desc": "Flat EPS (no EPS change in FY23 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.81,
+    "pe": 152.6,
+    "price": 276,
+    "desc": "EPS +19.0%/yr (Q2 revenue guide + margin + buyback); P/E at its 1.5-yr median"
+   },
+   "BULL": {
+    "eps": 1.81,
+    "pe": 192.0,
+    "price": 348,
+    "desc": "EPS +19.0%/yr (no FY23 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.81,
+    "pe": 230.4,
+    "price": 417,
+    "desc": "EPS +19.0%/yr (no 2-yr run in FY23: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 175.2,
+   "adj_gap": -1.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 5.13,
+   "epp_gap_pct": 175.2,
+   "adj_gap": -1.49,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 175.2,
+   "adj_gap": -1.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 175.2,
+   "adj_gap": -1.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 175.2,
+   "adj_gap": -1.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 175.2,
+   "adj_gap": -1.25,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 167.7,
+   "adj_gap": -1.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 175.2,
+   "adj_gap": -1.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PANW (retrospective, 2024-02-09) ✕ AVOID — Ratio B infx (58.1% downside to Bear $158 / +-7.7% upside to Bull $348) | Adj composite 2.20 vs market 3.75: gap -1.55 [OVERVALUED] | +175% above the EPP floor $137 (107x FY24E $1.28) | Conservative 2-yr case: -29.3% total (-14.7%/yr) | At 294.5x FY24E the 15% hurdle price $498 sits above the BULL case; subscription and support +24.6% and revenue +20.1% in Q1 FY2024, forward revenue +18-20% (Q2 FY2024 revenue guide); no live theme is on the watch list; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PA26",
+   "published": "2023-09-05",
+   "filed": "2023-09-01 16:15 ET (after the close)",
+   "title": "Palo Alto Networks, Inc. FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756723000024/panw-20230731.htm"
+  },
+  {
+   "id": "PA25",
+   "published": "2023-08-21",
+   "filed": "2023-08-18 16:22 ET (after the close)",
+   "title": "Palo Alto Networks Q4 FY2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756723000020/ex991q423earningsrelease.htm"
+  },
+  {
+   "id": "PA27",
+   "published": "2023-11-16",
+   "filed": "2023-11-15 16:08 ET (after the close)",
+   "title": "Palo Alto Networks Q1 FY2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756723000030/ex991q124earningsrelease.htm"
+  },
+  {
+   "id": "PA13",
+   "published": "2017-09-08",
+   "filed": "2017-09-07 17:19 ET (after the close)",
+   "title": "Palo Alto Networks, Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756717000027/panw-7312017x10k.htm"
+  },
+  {
+   "id": "PA15",
+   "published": "2018-09-14",
+   "filed": "2018-09-13 16:30 ET (after the close)",
+   "title": "Palo Alto Networks, Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756718000024/panw-7312018x10k.htm"
+  },
+  {
+   "id": "PA17",
+   "published": "2019-09-10",
+   "filed": "2019-09-09 17:23 ET (after the close)",
+   "title": "Palo Alto Networks, Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756719000032/panw-7312019x10k.htm"
+  },
+  {
+   "id": "PA19",
+   "published": "2020-09-08",
+   "filed": "2020-09-04 16:27 ET (after the close)",
+   "title": "Palo Alto Networks, Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756720000032/panw-20200731.htm"
+  },
+  {
+   "id": "PA21",
+   "published": "2021-09-07",
+   "filed": "2021-09-03 16:42 ET (after the close)",
+   "title": "Palo Alto Networks, Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756721000029/panw-20210731.htm"
+  },
+  {
+   "id": "PA23",
+   "published": "2022-09-07",
+   "filed": "2022-09-06 16:07 ET (after the close)",
+   "title": "Palo Alto Networks, Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756722000028/panw-20220731.htm"
+  },
+  {
+   "id": "PA3",
+   "published": "2012-10-05",
+   "filed": "2012-10-04 17:04 ET (after the close)",
+   "title": "Palo Alto Networks, Inc. FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312512415530/d405168d10k.htm"
+  },
+  {
+   "id": "PA28",
+   "published": "2023-11-20",
+   "filed": "2023-11-17 16:36 ET (after the close)",
+   "title": "Palo Alto Networks 8-K, Item 8.01: repurchase authorization",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756723000035/panw-20231116.htm"
+  },
+  {
+   "id": "PA22",
+   "published": "2022-08-23",
+   "filed": "2022-08-22 16:14 ET (after the close)",
+   "title": "Palo Alto Networks Q4 FY2022 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756722000020/ex991q422earningsrelease.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-02-09",
+   "title": "Yahoo Finance daily prices, Palo Alto Networks common stock (Nasdaq: PANW) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PANW/history",
+   "supports": "close $376.90 as traded on AS_OF, the 52-week range, realized vol, beta, the 1.5-yr P/E distribution (daily closes from 2022-08-01); prices before 2022-09-14 on the three-for-one split's basis (PA22)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

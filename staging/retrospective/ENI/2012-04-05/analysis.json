@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ENI",
+ "company": "Eni S.p.A.",
+ "as_of": "2012-04-05",
+ "price_date": "2012-04-05",
+ "price": 17.2,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Eni 'is engaged in the oil and gas exploration and production, gas marketing operations, management of gas infrastructures, power generation, petrochemicals, oil field services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'Eni faces strong competition in each of its business segments.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2010): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; shown only, no field: Libya: 'From April 2011, Eni production in Libya has been flowing at a level of 50-55 kboe/d' (Q1 2011 release); international gas pipelines: 'Today Eni has finalized the agreement signed with Cassa depositi e prestiti (CDP) and announced on June 10, 2011 for the sale of 89% of the existing shares in Trans Gasleitung Austria GmbH' (press release of 2011-12-22); Galp Energia: 'it will sell 5% of Galp Energia SGPS, S.A. (\"Galp Energia\") to Amorim Energia and, following the sale, will cease to be bound by the shareholders agreement currently in place between the three companies' (press release of 2012-03-29)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Eni 'is engaged in the oil and gas exploration and production, gas marketing operations, management of gas infrastructures, power generation, petrochemicals, oil field services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'Eni faces strong competition in each of its business segments.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2010): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; shown only, no field: Libya: 'From April 2011, Eni production in Libya has been flowing at a level of 50-55 kboe/d' (Q1 2011 release); international gas pipelines: 'Today Eni has finalized the agreement signed with Cassa depositi e prestiti (CDP) and announced on June 10, 2011 for the sale of 89% of the existing shares in Trans Gasleitung Austria GmbH' (press release of 2011-12-22); Galp Energia: 'it will sell 5% of Galp Energia SGPS, S.A. (\"Galp Energia\") to Amorim Energia and, following the sale, will cease to be bound by the shareholders agreement currently in place between the three companies' (press release of 2012-03-29). cyclical (obsolescence risk 2/5); price rich; Ratio B 2.75x; +14% to EPP floor; model-vs-market gap -1.04; conservative 2yr +23%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.75,
+  "ratio_b_fmt": "2.75x",
+  "epp": 15.12,
+  "epp_gap_pct": 13.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.6,
+  "sca": 0.089,
+  "adj_composite": 1.688,
+  "market_composite": 2.73,
+  "adj_gap": -1.04,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 23.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.47,
+    "pe": 8.3,
+    "price": 4,
+    "desc": "EPS -50.2%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.19,
+    "pe": 9.3,
+    "price": 20,
+    "desc": "EPS +7.7%/yr (Q4 net sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.19,
+    "pe": 10.0,
+    "price": 22,
+    "desc": "EPS +7.7%/yr (FY02-FY11 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.99,
+    "pe": 13.3,
+    "price": 40,
+    "desc": "EPS +25.7%/yr (best 2-yr run FY02-FY11); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.75,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -1.04,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 23.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.12,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 23.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 4.71,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 23.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.28,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 23.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.47,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 23.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.75,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 23.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.75,
+   "epp_gap_pct": -17.3,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 23.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.75,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 23.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ENI (retrospective, 2012-04-05) ✕ AVOID — Ratio B 2.75x (76.7% downside to Bear €4 / +27.9% upside to Bull €22) | Adj composite 1.69 vs market 2.73: gap -1.04 [OVERVALUED] | +14% above the EPP floor €15 (8x FY12E €1.89) | Conservative 2-yr case: +23.0% total (+11.5%/yr) | At 9.1x FY12E the 15% hurdle price €23 sits above the BULL case; oil-equivalent production -14.1% in Q4 2011, forward revenues +7.1% (no Q1 2012 sales guide, Q4 2011 net sales as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EN33",
+   "published": "2011-04-08",
+   "title": "Eni 20-F for FY2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000006/sj0411en20f10.htm",
+   "filed": "accepted by EDGAR 2011-04-07 19:33 Milan time, after the 17:30 close",
+   "supports": "FY2010 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN25",
+   "published": "2010-04-27",
+   "title": "Eni 20-F for FY2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143510000005/sj0410en20f.htm",
+   "filed": "accepted by EDGAR 2010-04-26 19:52 Milan time, after the 17:30 close",
+   "supports": "FY2009 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN17",
+   "published": "2009-05-15",
+   "title": "Eni 20-F for FY2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143509000006/sj0509en20f.htm",
+   "filed": "accepted by EDGAR 2009-05-14 18:55 Milan time, after the 17:30 close",
+   "supports": "FY2008 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN4",
+   "published": "2005-06-24",
+   "title": "Eni 20-F for FY2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143505000018/sj0605en20f2.htm",
+   "filed": "accepted by EDGAR 2005-06-24 16:13 Milan time, before the close",
+   "supports": "2000-2003 EPS and revenue, the last year under Italian GAAP; rule T"
+  },
+  {
+   "id": "EN30",
+   "published": "2011-02-16",
+   "title": "Eni Q4 2010 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000002/sj0211en6k.htm",
+   "filed": "dated 2011-02-16",
+   "supports": "Q4 2010 results, operating data, outlook"
+  },
+  {
+   "id": "EN34",
+   "published": "2011-04-27",
+   "title": "Eni Q1 2011 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000009/sj0411iien6k.htm",
+   "filed": "dated 2011-04-27",
+   "supports": "Q1 2011 results, operating data, outlook"
+  },
+  {
+   "id": "EN36",
+   "published": "2011-07-29",
+   "title": "Eni Q2 2011 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000012/sj0711en6k.htm",
+   "filed": "dated 2011-07-29",
+   "supports": "Q2 2011 results, operating data, outlook"
+  },
+  {
+   "id": "EN38",
+   "published": "2011-10-27",
+   "title": "Eni Q3 2011 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000016/sj1011en6k.htm",
+   "filed": "dated 2011-10-27",
+   "supports": "Q3 2011 results, operating data, outlook"
+  },
+  {
+   "id": "EN41",
+   "published": "2012-02-15",
+   "title": "Eni Q4 2011 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000003/sj0212en6k.htm",
+   "filed": "dated 2012-02-15",
+   "supports": "Q4 2011 results, operating data, outlook"
+  },
+  {
+   "id": "EN42",
+   "published": "2012-03-16",
+   "title": "Eni, consolidated financial statements for 2011 (press release of 2012-03-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000004/sj0312en6k.htm",
+   "filed": "dated 2012-03-15, no hour given: used from the next trading day",
+   "supports": "FY2011 as approved by the Board"
+  },
+  {
+   "id": "EN40",
+   "published": "2011-12-23",
+   "title": "Eni, sale of Trans Gasleitung Austria completed (press release of 2011-12-22)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000001/sj1211en6k.htm",
+   "filed": "dated 2011-12-22, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  {
+   "id": "EN43",
+   "published": "2012-03-30",
+   "title": "Eni, agreements on the interest in Galp Energia (press release of 2012-03-29)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000004/sj0312en6k.htm",
+   "filed": "dated 2012-03-29, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  {
+   "id": "E0",
+   "published": "2012-04-05",
+   "title": "Yahoo Finance daily prices, ENI.MI (Borsa Italiana, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ENI.MI/history",
+   "supports": "close €17.20 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

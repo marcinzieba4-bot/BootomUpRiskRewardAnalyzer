@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  PH  ·  Parker-Hannifin Corporation  ·  $871.86  ·  RETROSPECTIVE as of 2026-11-20
+  Signal: ✕ AVOID   Ratio B: 4.59x   Adj gap: -0.06  [FAIRLY VALUED]
+  Point-in-time: 16 sources, latest published 2026-11-20; latest print Q1 FY27 (Nov 5)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2027E revenues, USD bn  →  FY2029E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2027E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Diversified Industrial N  $     9.9  $   9.9  $  11.2      +0.0      +1.3
+    +3.2% revenues in FY26
+  Diversified Industrial I  $     7.1  $   7.1  $   8.1      +0.0      +1.0
+    +9.3% revenues in FY26
+  Aerospace Systems         $     8.3  $   8.3  $   9.4      +0.0      +1.1
+    +14.2% revenues in FY26
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    25.3  $  25.3  $  28.7      +0.0      +3.4
+  FY2027E = FY26 $21.50B × (1 + 17.5%: FY27 sales guide midpoint); split pro rata to FY26 segment net sales, $M (FY2026 10-K management's discussion and segment table)
+  Q1 FY27 (Nov 5): net sales $5.99B +17.9%; Diversified Industrial North America +19.6%, Diversified Industrial International +22.0%; total orders +13% (not scored);
+  segment margin 24.41% (+18.0bp); pre-tax margin 18.98% (-148.0bp); EPS $6.92 vs $6.29
+  Activity: net sales $5,992M vs $5,084M a year earlier; Aerospace Systems +13.8%; total orders +13% on a rolling 12 months (Diversified Industrial North America +11%, Diversified Industrial International +14%, Aerospace Systems +14%), at constant currency and without divestitures, as the release states them; total segment operating income $1,469M vs $1,232M on segment sales of $6,019M, income before taxes $1,137M vs $1,040M; cash $711M, notes payable and long-term debt $17,478M on September 30; EPS diluted $6.92 vs $6.29 as reported; the company's adjusted figures ($8.90 vs $7.22) also leave out the amortization of acquired intangibles ($1.48 vs $1.09 a share before tax), which recurs, and are not used; the release's other items this quarter: business realignment charges $0.13, integration costs to achieve $0.18, acquisition-related expenses $0.61, tariff refunds (net) $0.17, tax effect of adjustments -$0.59
+  FY27 guide (Q4 FY26 release, Q1 FY27 release): EPS $29.65-30.45 (Q1 FY27 release: as reported, with Filtration Group; it holds, a share before tax: amortization of acquired intangibles $6.77, business realignment charges $0.74, integration costs to achieve $0.47, acquisition-related expenses $0.63, tariff refunds (net) $0.16; the company's adjusted $36.45-37.25 also leaves out that amortization, which recurs, and is not used); total sales against FY26 +16-19% and total segment margin 23.6-24.0%, a step of -73bp on FY26's 24.53% (margins as reported, as the release states); no range by segment in the Q1 FY27 release
+
+  FY2027E EPS check:  $25.3B × 21.2% pre-tax × (1−20.0%) ÷ 0.128B  =  $33.59  (FY2027E EPS, guide midpoint ($29.65-30.45, Q1 FY27 release))
+  FY2029E BEAR check: $25.3B × 21.2% ÷ 0.126B  =  $34.02  (scenario $17.17)
+  FY2029E BULL check: $28.7B × 21.6% ÷ 0.126B  =  $39.32  (scenario $39.79)
+  Every 1pp of pre-tax margin ≈ $1.58 EPS ≈ $31/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Div. Industrial N. America sales   -21.0%   ≥-5.0%   ≥11.0%   ≥18.0%    +19.6%  ★ XBULL  ████
+  Div. Industrial Int'l sales        -14.0%    ≥0.0%   ≥15.0%   ≥34.0%    +22.0%  ▲ BULL  ███░
+  Net sales growth                    -5.0%    ≥3.0%   ≥11.0%   ≥17.0%    +17.9%  ★ XBULL  ████
+  Segment margin change             -860.0bp  ≥-400.0bp  ≥50.0bp  ≥260.0bp   +18.0bp  ◦ BASE  ██░░
+  Guided segment margin step        -1120.0bp  ≥-530.0bp  ≥70.0bp  ≥230.0bp   -73.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.90 / 4.00
+  Market composite:   2.96 / 4.00  (back-solved from $872 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.90  →  Gap -0.06  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY26 net sales +8.3%, segment margin 24.53%; Q1 segment margin 24.41% (+18bp YoY), orders +13%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 29.0x FY27E vs a 19.8x 10-yr median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY27 sales guide +16-19% vs a 4.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY26 free cash flow $3.90B, dividend $8.00 a year, $1,262M paid for common shares in FY26  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Div. Industrial N. America sales    +19.6%    -21.0%  -40.6%  Factory and mobile equipment demand f…
+  Div. Industrial Int'l sales         +22.0%    -14.0%  -36.0%  Europe, Asia and the currencies turn
+  Net sales growth                    +17.9%     -5.0%  -22.9%  Industrial and aerospace turn together
+  Segment margin change              +18.0bp  -860.0bp  -878.0bp  Volume falls faster than costs
+  Guided segment margin step         -73.0bp  -1120.0bp  -1047.0bp  Realignment, interest and corporate c…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$427  (model)  /  $251 (defined)
+  Bear probability (proxy model):  4.9%
+
+  KEY TRIGGER: Net sales growth went from +9.8% (Q4 FY26) to +17.9% (Q1 FY27);
+  the bear case needs Diversified Industrial North America (+19.6% now) and Diversified Industrial
+  International (+22.0% now) to give way as well. The 10-K ties results to
+  economic conditions in its industrial and aerospace markets.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $30.05  (FY2027E EPS, guide midpoint ($29.65-30.45, Q1 FY27 release))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2016 16.9x, 2017 14.9x, 2018 11.9x, 2019 12.2x, 2020 9.0x, 2021 18.7x, 2022 14.9x, 2023 16.8x, 2024 18.5x, 2025 19.1x, 2026 28.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $481/share
+  Current $872 vs Updated EPP $481:  +81%  ⚠ far above floor — large drawdown room
+  Bear $251 vs Updated EPP $481:  -48%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Div. Industrial N. America sales            -5.0      -24.6   BASE floor (vs +20 now)
+  Div. Industrial Int'l sales                  0.0      -22.0   BASE floor (vs +22 now)
+  Net sales growth                             3.0      -14.9   BASE floor (vs +18 now)
+  Segment margin change                     -400.0     -418.0   BASE floor (vs +18 now)
+  Guided segment margin step                -530.0     -457.0   BASE floor (vs -73 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $30.05 × (1+13.1%)² = $38.41
+  At 19x P/E (conservative):  $730/share
+  + Cumul. dividends (2yr):  +$16.48/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $730  (▼142 from $872)
+  Conservative total return:  -14% over 2yr  = -7%/yr
+
+  13.1% EPS growth is what is left once the premium multiple (29.0x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2029E EPS of $45.02,
+  i.e. 22.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $815.01  –  $1,099.94  (at 20th pct of range)
+  Annual dividend:      $8.00/share  (yield 0.9%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 0.88
+  1-sigma range (1yr):  $632  –  $1,112  ($872 ± 28%)
+  2-sigma range (1yr):  $392  –  $1,351
+  ────────────────────────────────────────────────────────────
+  Bear $251 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  A diversified industrial manufacturer with a 0.9 beta: the stock is +6% off its June
+  low while Net sales growth went from +9.8% (Q4 FY26) to +17.9% (Q1 FY27).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       17.17  14.6x  $    251     4.9%      4.7%    +0.2pp  EPS -24.4%/yr (worst year FY17-FY26, capped at 0%); P/E to its 10th pct
+  BASE       39.79  19.8x  $    788    17.1%     16.4%    +0.7pp  EPS +15.1%/yr (FY27 sales guide + margin + buyback); P/E at its 10-yr median
+  BULL       39.79  25.3x  $  1,007    59.5%     57.2%    +2.3pp  EPS +15.1%/yr (FY17-FY26 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      65.04  30.9x  $  2,010    18.5%     21.7%    -3.2pp  EPS +47.1%/yr (best 2-yr run FY17-FY26, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,119  /  Market EV: $1,154  /  Current: $872
+  Conservative EV (2yr, ④): $730 + $16.48 divs = $746 total value
+  Downside (→ Bear $251): 71.2%   Upside (→ Bull $1007): 15.5%   Ratio B 4.59x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $872 the market needs $1,153 in two years —
+  above the BULL case. That is a market composite of 2.96 against a model
+  read of 2.90: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       4.59x     +81%    -0.06  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.63x     +81%    +0.44  MODESTLY UNDERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +81%    -0.40  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.72x     +81%    +0.00  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          5.98x     +81%    -0.11  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             4.59x     +81%    +0.24  MODESTLY UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 4.59x     +53%    -0.06  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    4.59x     +81%    +0.13  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY27 print (January or February) — the next read on Diversified Industrial North America (+19.6% now), Diversified Industrial International (+22.0% now) and orders (+13% now)
+  (2) Margins — segment +18.0bp and pre-tax -148.0bp in Q1 FY27: volume, costs and realignment charges
+  (3) The FY27 EPS guide — $29.65-30.45 (Q1 FY27 release)
+  (4) Corporate, interest and other costs — the gap between segment margin 24.41% and pre-tax margin 18.98% in Q1 FY27
+  (5) Capital return at 29x — $1,262M paid for common shares in FY26: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $481  |  ADD below ~$670  |  TRIM above $1,007
+════════════════════════════════════════════════════════════════════════
+

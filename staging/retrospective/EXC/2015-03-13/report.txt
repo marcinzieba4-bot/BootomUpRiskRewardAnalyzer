@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  EXC  ·  Exelon Corporation  ·  $32.39  ·  RETROSPECTIVE as of 2015-03-13
+  Signal: ◐ WATCHLIST   Ratio B: 1.67x   Adj gap: +0.08  [FAIRLY VALUED]
+  Point-in-time: 10 sources, latest published 2015-03-13; latest print Q4 2014 (Feb 13)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenues, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  ComEd                     $     5.4  $   5.4  $   6.2      +0.0      +0.8
+    +2.2% revenues in FY14
+  PECO                      $     3.6  $   3.6  $   4.2      +0.0      +0.6
+    -0.2% revenues in FY14
+  Generation, BGE and othe  $    23.2  $  23.2  $  26.7      +0.0      +3.5
+    +14.1% revenues in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    32.2  $  32.2  $  37.1      +0.0      +4.9
+  FY2015E = FY14 $27.43B × (1 + 17.5%: no FY15 revenue guide, Q4 2014 revenue growth (the release's statements), applied to the year (no FY15 revenue guide)); split pro rata to FY14 operating revenues by registrant (the selected data: ComEd's and PECO's own, the rest of Exelon's total)
+  Q4 2014 (Feb 13): revenues $7.25B +17.5%; nuclear output +26.1%, retail deliveries -2.8%;
+  operating margin 4.80% (-960.0bp); GAAP EPS $0.02 vs $0.58
+  Activity: operating revenues $7,255M vs $6,175M, operating income $348M vs $889M (the release's consolidating statements of operations); Generation's nuclear supply 44,533 vs 35,329 GWh ('Total Nuclear Generation'; CENG's units at their total output, fully consolidated; the year-ago quarter is before CENG's units were consolidated (from 2014-04-01), a seam as published); ComEd's and PECO's total retail electric deliveries 29,965 vs 30,833 GWh (ComEd 21,095 vs 21,676, PECO 8,870 vs 9,157; BGE's are not in the signal); EPS GAAP $0.02 vs $0.58 diluted (adjusted (non-GAAP) operating $0.48 vs $0.50)
+  FY15: no revenue or margin guide in numbers (BASE takes Q4 2014 revenue growth); no GAAP EPS guide for the year; the Q4 2014 release's adjusted (non-GAAP) operating range $2.25-2.55, 'Exelon introduced a guidance range for 2015 adjusted (non-GAAP) operating earnings of $2.25 to $2.55 per share.', is display only: it removes recurring items and no filing gives a GAAP range for the year (the GAAP EPS range is the field; the adjusted (non-GAAP) operating outlook excludes 'mark-to-market adjustments from economic hedging activities', which recur, so it is display only; 'Both Exelon’s operating earnings and GAAP earnings guidance are based on the assumption of normal weather.' (each release from the Q2 2007 release))
+
+  FY2015E EPS check:  $32.2B × 9.1% pre-tax × (1−26.8%) ÷ 0.868B  =  $2.46  (FY2015E: no GAAP EPS guide for the year in scope, FY14's GAAP $1.88 stands)
+  FY2017E BEAR check: $32.2B × 9.1% ÷ 0.921B  =  $2.32  (scenario $0.27)
+  FY2017E BULL check: $37.1B × 9.5% ÷ 0.921B  =  $2.79  (scenario $2.46)
+  Every 1pp of pre-tax margin ≈ $0.27 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Nuclear output growth               -3.0%   ≥-1.0%    ≥1.0%   ≥16.0%    +26.1%  ★ XBULL  ████
+  Retail deliveries growth            -5.0%   ≥-2.0%    ≥2.0%    ≥5.0%     -2.8%  ⚠ BEAR  █░░░
+  Revenue growth                     -15.0%   ≥-7.0%    ≥2.0%    ≥9.0%    +17.5%  ★ XBULL  ████
+  Operating margin change           -1380.0bp  ≥-740.0bp  ≥-100.0bp  ≥890.0bp  -960.0bp  ⚠ BEAR  █░░░
+  EPS growth (GAAP)                 -116.0%  ≥-50.0%   ≥16.0%  ≥105.0%    -96.6%  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   2.34 / 4.00  (back-solved from $32 + 15% hurdle)
+  SCA adjustment:    +0.22  ·  EPP-distance adj +0.00  →  Adj composite 2.42  →  Gap +0.08  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenues +10.2%; Q4 nuclear output +26.1%, retail deliveries -2.8%, operating margin 4.80% (-960bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.2x FY15E vs a 16.7x 9.2-yr median (52nd percentile of its own range)  (-0.03 × 25%  =  -0.007)
+    +  Growth vs own history: no FY15 revenue guide, Q4 2014 revenue growth (the release's statements) +17.5% vs a 6.8% 8-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY14 free cash flow $(1.62)B (consolidated), dividend $1.24 a year, dividends paid on common stock $1,065M in 2014 ($1.24 a share); no treasury stock purchased  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Nuclear output growth               +26.1%     -3.0%  -29.1%  Refueling and unplanned outages cut o…
+  Retail deliveries growth             -2.8%     -5.0%   -2.2%  Weather and industrial demand fall
+  Revenue growth                      +17.5%    -15.0%  -32.5%  Power prices and volumes fall
+  Operating margin change           -960.0bp  -1380.0bp  -420.0bp  Costs, charges and hedge marks outrun…
+  EPS growth (GAAP)                   -96.6%   -116.0%  -19.4%  GAAP earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$15  (model)  /  $3 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: Generation's nuclear output growth went from +25.2% (Q3 2014) to +26.1% (Q4 2014);
+  the bear case needs retail deliveries (-2.8% now) and revenues
+  (+17.5% now) to give way as well. Generation's nuclear fleet carries most of the earnings; ComEd
+  and PECO the rest; the bear needs power prices and the fleet to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.88  (FY2015E: no GAAP EPS guide for the year in scope, FY14's GAAP $1.88 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2006 21.9x, 2007 14.7x, 2008 11.0x, 2009 9.8x, 2010 9.7x, 2011 10.6x, 2012 20.1x, 2013 13.5x, 2014 14.2x, 2015 16.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $24/share
+  Current $32 vs Updated EPP $24:  +33%  moderate distance to floor
+  Bear $3 vs Updated EPP $24:  -88%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Nuclear output growth                       -1.0      -27.1   BASE floor (vs +26 now)
+  Retail deliveries growth                    -2.0       +0.8   BASE floor (vs -3 now)
+  Revenue growth                              -7.0      -24.5   BASE floor (vs +18 now)
+  Operating margin change                   -740.0     +220.0   BASE floor (vs -960 now)
+  EPS growth (GAAP)                          -50.0      +46.6   BASE floor (vs -97 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.88 × (1+12.5%)² = $2.38
+  At 16x P/E (conservative):  $38/share
+  + Cumul. dividends (2yr):  +$2.55/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $38  (▲6 from $32)
+  Conservative total return:  +25% over 2yr  = +13%/yr
+
+  At 17.2x the multiple is already near its 16x median, so the conservative
+  case is a growth question: breakeven at 16x needs FY2017E EPS of $1.86,
+  i.e. -0.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $30.34  –  $38.93  (at 24th pct of range)
+  Annual dividend:      $1.24/share  (yield 3.8%)
+  Realized vol (1yr):   23% annualized
+  Beta vs broad market: 0.62
+  1-sigma range (1yr):  $25  –  $40  ($32 ± 23%)
+  2-sigma range (1yr):  $18  –  $47
+  ────────────────────────────────────────────────────────────
+  Bear $3 requires:  ~4.0σ price move  (unusual — requires fundamental break)
+  A utility services holding company (merchant nuclear generation with regulated electric and gas delivery) with a 0.6 beta: the stock is +6% off its March
+  low while Generation's nuclear output growth went from +25.2% (Q3 2014) to +26.1% (Q4 2014).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.27  11.1x  $      3    14.7%     12.2%    +2.5pp  EPS -62.1%/yr (worst year FY06-FY14, capped at 0%); P/E to its 10th pct
+  BASE        2.46  16.7x  $     41    51.3%     42.7%    +8.6pp  EPS +14.5%/yr (Q4 revenue + margin + buyback); P/E at its 9.2-yr median
+  BULL        2.46  20.5x  $     50    28.6%     38.0%    -9.3pp  EPS +14.5%/yr (FY06-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.28  25.7x  $     84     5.4%      7.2%    -1.8pp  EPS +32.1%/yr (best 2-yr run FY06-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $40  /  Market EV: $43  /  Current: $32
+  Conservative EV (2yr, ④): $38 + $2.55 divs = $41 total value
+  Downside (→ Bear $3): 90.7%   Upside (→ Bull $50): 54.4%   Ratio B 1.67x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $32 the market needs $43 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.34 against a model
+  read of 2.42: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.67x     +33%    +0.08  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.96x     +33%    +0.52  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     3.41x     +33%    -0.54  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.50x     +33%    +0.15  FAIRLY VALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.77x     +33%    +0.03  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.67x     +33%    +0.38  MODESTLY UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.67x      +8%    +0.08  FAIRLY VALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.67x     +33%    +0.29  MODESTLY UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April or early May) — the next read on nuclear output (+26.1% now) and retail deliveries (-2.8% now)
+  (2) Margins — operating -960.0bp in Q4 2014: power prices, hedges and their marks, rate cases and charges
+  (3) The FY15 outlook — no GAAP EPS guide for the year in scope; no revenue or margin guide in numbers
+  (4) Free cash flow — FY14 net cash flows provided by operating activities $4,457M less capital expenditures $6,077M (nuclear fuel, the utilities' delivery systems and generation)
+  (5) Capital return at 17x — dividends paid on common stock $1,065M in 2014 ($1.24 a share); no treasury stock purchased: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $24  |  ADD below ~$35  |  TRIM above $50
+════════════════════════════════════════════════════════════════════════
+

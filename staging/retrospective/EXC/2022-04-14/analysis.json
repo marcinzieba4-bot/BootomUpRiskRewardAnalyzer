@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EXC",
+ "company": "Exelon Corporation",
+ "as_of": "2022-04-14",
+ "price_date": "2022-04-14",
+ "price": 49.03,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals with Exelon's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'As of December 31, 2021, Exelon was a utility services holding company engaged in the generation, delivery, and marketing of energy through Generation and the energy distribution and transmission businesses through ComEd, PECO, BGE, Pepco, DPL, and ACE.' 'Generation’s integrated business operations include physical delivery and marketing of power and natural gas.' (the FY2021 10-K's own words; no Exelon 10-K of FY2006-FY2021 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2021 10-K's own words: OFFSHORE (live from 2004-11-05): out of scope: scoped to IT services; the 10-K does not contain the word offshore; CLOUD (live from 2012-10-30): out of scope: scoped to on-premise IT; the 10-K's cloud words are Exelon's own software costs ('Similar costs incurred for cloud-based solutions treated as'); ECOMMERCE (live from 2015-01-01): out of scope: scoped to physical retail and distribution; the 10-K names neither e-commerce nor online retail; STREAMING (live from 2015-08-04): out of scope: scoped to linear and pay television; the 10-K does not contain the word streaming; ENERGY_TRANSITION (live from 2015-12-12): out of scope: Exelon holds no oil, gas or coal reserves or refining (no Upstream business is named); Generation's fossil units are generation, not reserves; EV (live from 2020-01-01): out of scope: scoped to ICE powertrains, auto parts suppliers and fuel retail; the 10-K names vehicle electrification as load and policy an electric utility supports ('To support this transition, Exelon is advocating for public policy supportive of vehicle electrification, investing in enabling infrastructure and technology, and supporting customer education and adoption.'); CRYPTO (live from 2020-10-21): out of scope: scoped to payments networks, banks, exchanges and remittance; the 10-K does not name crypto, blockchain or digital currencies; no live theme is in scope, so the watch list is empty; (distribution) the distribution of Constellation Energy Corporation (Generation): 'The Exelon board of directors declared a pro rata dividend of Constellation common stock to be made effective at 12:01 a.m., Eastern Time, on February 1, 2022 (the “Distribution Date”), to Exelon’s shareholders of record as of 5:00 p.m., Eastern Time, on January 20, 2022 (the “Record Date”).' 'On the Distribution Date, each Exelon shareholder of record as of the Record Date will receive a distribution of one share of Constellation common stock for every three shares of common stock of Exelon that the shareholder holds on the Record Date.' (the 8-K of 2022-01-06, EX97); Yahoo books it as a 1402:1000 split on 2022-02-02, the first day Exelon trades without Constellation (the stock traded ex-distribution from that day); it is not a split, so its factor is undone for the days before it and prices stay as traded (the window's days before it with Generation: the SO Mirant, OKE, HON, WMB, IBM and DTE reading); per-share facts are not restated, and the history keeps Generation until a filing restates it; completed: 'At 12:01 a.m. Eastern Time on February 1, 2022, Exelon effected the Distribution and completed the separation of Constellation from Exelon.' (the 8-K of 2022-02-02, EX98)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'As of December 31, 2021, Exelon was a utility services holding company engaged in the generation, delivery, and marketing of energy through Generation and the energy distribution and transmission businesses through ComEd, PECO, BGE, Pepco, DPL, and ACE.' 'Generation’s integrated business operations include physical delivery and marketing of power and natural gas.' (the FY2021 10-K's own words; no Exelon 10-K of FY2006-FY2021 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2021 10-K's own words: OFFSHORE (live from 2004-11-05): out of scope: scoped to IT services; the 10-K does not contain the word offshore; CLOUD (live from 2012-10-30): out of scope: scoped to on-premise IT; the 10-K's cloud words are Exelon's own software costs ('Similar costs incurred for cloud-based solutions treated as'); ECOMMERCE (live from 2015-01-01): out of scope: scoped to physical retail and distribution; the 10-K names neither e-commerce nor online retail; STREAMING (live from 2015-08-04): out of scope: scoped to linear and pay television; the 10-K does not contain the word streaming; ENERGY_TRANSITION (live from 2015-12-12): out of scope: Exelon holds no oil, gas or coal reserves or refining (no Upstream business is named); Generation's fossil units are generation, not reserves; EV (live from 2020-01-01): out of scope: scoped to ICE powertrains, auto parts suppliers and fuel retail; the 10-K names vehicle electrification as load and policy an electric utility supports ('To support this transition, Exelon is advocating for public policy supportive of vehicle electrification, investing in enabling infrastructure and technology, and supporting customer education and adoption.'); CRYPTO (live from 2020-10-21): out of scope: scoped to payments networks, banks, exchanges and remittance; the 10-K does not name crypto, blockchain or digital currencies; no live theme is in scope, so the watch list is empty; (distribution) the distribution of Constellation Energy Corporation (Generation): 'The Exelon board of directors declared a pro rata dividend of Constellation common stock to be made effective at 12:01 a.m., Eastern Time, on February 1, 2022 (the “Distribution Date”), to Exelon’s shareholders of record as of 5:00 p.m., Eastern Time, on January 20, 2022 (the “Record Date”).' 'On the Distribution Date, each Exelon shareholder of record as of the Record Date will receive a distribution of one share of Constellation common stock for every three shares of common stock of Exelon that the shareholder holds on the Record Date.' (the 8-K of 2022-01-06, EX97); Yahoo books it as a 1402:1000 split on 2022-02-02, the first day Exelon trades without Constellation (the stock traded ex-distribution from that day); it is not a split, so its factor is undone for the days before it and prices stay as traded (the window's days before it with Generation: the SO Mirant, OKE, HON, WMB, IBM and DTE reading); per-share facts are not restated, and the history keeps Generation until a filing restates it; completed: 'At 12:01 a.m. Eastern Time on February 1, 2022, Exelon effected the Distribution and completed the separation of Constellation from Exelon.' (the 8-K of 2022-02-02, EX98). durable franchise (obsolescence risk 2/5); price rich; Ratio B 22.35x; +101% to EPP floor; model-vs-market gap -1.48; conservative 2yr -15%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 22.35,
+  "ratio_b_fmt": "22.35x",
+  "epp": 24.36,
+  "epp_gap_pct": 101.3,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.25,
+  "sca": 0.1,
+  "adj_composite": 2.15,
+  "market_composite": 3.63,
+  "adj_gap": -1.48,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -14.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.47,
+    "pe": 10.3,
+    "price": 5,
+    "desc": "EPS -48.0%/yr (worst year FY12-FY21 ex-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.37,
+    "pe": 17.8,
+    "price": 42,
+    "desc": "EPS +16.7%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median"
+   },
+   "BULL": {
+    "eps": 2.37,
+    "pe": 21.4,
+    "price": 51,
+    "desc": "EPS +16.7%/yr (FY12-FY21 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.73,
+    "pe": 26.3,
+    "price": 72,
+    "desc": "EPS +25.2%/yr (best 2-yr run FY12-FY21 ex-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 22.35,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -1.48,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.24,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -0.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -1.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 14.82,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -1.39,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -1.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 22.35,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 22.35,
+   "epp_gap_pct": 65.8,
+   "adj_gap": -1.38,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 22.35,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "EXC (retrospective, 2022-04-14) ✕ AVOID — Ratio B 22.35x (89.8% downside to Bear $5 / +4.0% upside to Bull $51) | Adj composite 2.15 vs market 3.63: gap -1.48 [OVERVALUED] | +101% above the EPP floor $24 (14x FY22E $1.74) | Conservative 2-yr case: -14.9% total (-7.5%/yr) | At 28.2x FY22E the 15% hurdle price $65 sits above the BULL case; nuclear output -2.6% and retail deliveries n/r in Q4 2021, forward revenues +18.7% (no FY22 revenue guide, Q4 2021 revenue growth (the release's statements)); no theme in the registry is live for a utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "EX91",
+   "published": "2022-02-25",
+   "filed": "accepted 2022-02-25 15:02 ET, during the session",
+   "title": "Exelon Corporation FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935722000039/0001109357-22-000039.txt",
+   "supports": "history vintage FY2021; the 'why'; the live themes' words; the Q4 2021 print (no Q4 2021 earnings release was filed: the year less the Q3 2021 release's nine months)"
+  },
+  {
+   "id": "EX50",
+   "published": "2016-02-11",
+   "filed": "accepted 2016-02-10 16:36 ET, after the close: counts from 2016-02-11",
+   "title": "Exelon Corporation FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312516457652/0001193125-16-457652.txt",
+   "supports": "history vintage FY2015; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX51",
+   "published": "2017-02-13",
+   "filed": "accepted 2017-02-13 10:58 ET, during the session",
+   "title": "Exelon Corporation FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312517039639/0001193125-17-039639.txt",
+   "supports": "history vintage FY2016; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX69",
+   "published": "2018-02-09",
+   "filed": "accepted 2018-02-09 08:40 ET, before the open",
+   "title": "Exelon Corporation FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000162828018001324/0001628280-18-001324.txt",
+   "supports": "history vintage FY2017; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX70",
+   "published": "2019-02-08",
+   "filed": "accepted 2019-02-08 15:11 ET, during the session",
+   "title": "Exelon Corporation FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000162828019001107/0001628280-19-001107.txt",
+   "supports": "history vintage FY2018; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX71",
+   "published": "2020-02-12",
+   "filed": "accepted 2020-02-11 16:02 ET, after the close: counts from 2020-02-12",
+   "title": "Exelon Corporation FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935720000053/0001109357-20-000053.txt",
+   "supports": "history vintage FY2019; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX72",
+   "published": "2021-02-24",
+   "filed": "accepted 2021-02-24 15:10 ET, during the session",
+   "title": "Exelon Corporation FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935721000022/0001109357-21-000022.txt",
+   "supports": "history vintage FY2020; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX88",
+   "published": "2021-11-03",
+   "filed": "accepted 2021-11-03 06:55 ET, before the open",
+   "title": "Exelon Q3 2021 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935721000104/0001109357-21-000104.txt",
+   "supports": "the Q3 2021 print"
+  },
+  {
+   "id": "EX99",
+   "published": "2022-01-10",
+   "filed": "accepted 2022-01-10 07:02 ET, before the open",
+   "title": "Exelon 8-K of 2022-01-10 (Item 7.01: the investor event; exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935722000010/0001109357-22-000010.txt",
+   "supports": "the 2022 adjusted (non-GAAP) operating earnings range, display only"
+  },
+  {
+   "id": "EX89",
+   "published": "2019-09-16",
+   "filed": "accepted 2019-09-13 16:08 ET, after the close: counts from 2019-09-16",
+   "title": "Exelon 8-K of 2019-09-13 (Item 3.01: the transfer of the listing to Nasdaq)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000162828019011701/0001628280-19-011701.txt",
+   "supports": "the listing: Nasdaq from 2019-09-25, the symbol unchanged"
+  },
+  {
+   "id": "EX2",
+   "published": "2005-02-24",
+   "filed": "accepted 2005-02-23 16:24 ET, after the close: counts from 2005-02-24",
+   "title": "Exelon Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312505035141/0001193125-05-035141.txt",
+   "supports": "rule T: nuclear generation and retail deliveries, 2003 against 2002 (MD&A); the 2-for-1 stock split of May 5, 2004"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-04-14",
+   "title": "Yahoo Finance daily prices, Exelon Corporation common stock (NASDAQ: EXC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EXC/history",
+   "supports": "close $49.03 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 P/E distribution from 2012-04-16"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

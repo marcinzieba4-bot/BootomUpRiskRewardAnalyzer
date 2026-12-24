@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  COP  ·  ConocoPhillips  ·  $77.40  ·  RETROSPECTIVE as of 2018-09-28
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.38  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2018-09-28; latest print Q2 2018 (Jul 26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Alaska                        $  5.30  $ 5.30  $ 4.68    +0.00    -0.62
+    +14.8% revenue in FY17
+  Lower 48                      $ 16.26  $16.26  $14.35    +0.00    -1.91
+    +21.1% revenue in FY17
+  Canada                        $  3.28  $ 3.28  $ 2.90    +0.00    -0.38
+    +32.7% revenue in FY17
+  Europe and North Africa       $  6.50  $ 6.50  $ 5.74    +0.00    -0.76
+    +49.7% revenue in FY17
+  Asia Pacific and Middle East  $  5.03  $ 5.03  $ 4.44    +0.00    -0.59
+    +8.3% revenue in FY17
+  Corporate and Other           $  0.13  $ 0.13  $ 0.12    +0.00    -0.01
+    -38.5% revenue in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 36.50  $36.50  $32.23    +0.00    -4.27
+  FY2018E = FY17 $29.106B × (1 + 25.4%: the Q2 2018 revenue growth (no revenue guide), YoY, applied to the year (no FY18 revenue guide)); split pro rata to FY17 sales and other operating revenues by segment after intersegment eliminations (FY2017 10-K)
+  Q2 2018 (Jul 26): revenue $8.504B +25.4% YoY; E&P production 1,249 MBOE/D (-13.1%); petroleum products sales n/r;
+  pre-tax margin 30.80% (+9510.9bp); EPS $1.09 vs $0.14 (+678.6%)
+  Revenue: sales and other operating revenues $8,504M vs $6,781M a year earlier; production 1,249 thousand BOE a day (equity affiliates in) vs 1,437; petroleum products sales no longer reported (Phillips 66 separated); diluted EPS on the company's adjusted earnings, $1.09 vs $0.14 (GAAP $1.39 vs $(2.78)); diluted shares 1,181M
+  FY18 outlook (Q2 2018 release, 2018-07-26, display only): 'The company increased full-year 2018 production guidance to 1,225 to 1,255 MBOED to reflect the higher-than-budgeted partner-operated activity, improved performance across several operating areas and completion of the Alaska Western North Slope bolt-on acquisition.' — a production outlook, no input of method r2 (a volume, not revenue, EPS or a margin); BASE takes Q2 2018 revenue growth; acquisition closed, exchange agreed: 'Closed previously announced Alaska bolt-on acquisition on the Western North Slope.' and 'Agreed to acquire 39.2 percent interest in the Greater Kuparuk Area in Alaska and sell a subsidiary that will hold a 16.5 percent interest in the UK Clair Field, subject to regulatory approval.' (the exchange pending: in no figure)
+
+  FY2018E EPS check:  $36.500B × -9.0% pre-tax × (1−69.7%) ÷ 1.181B  =  $-0.84  (FY2018E: no EPS guide in numbers, FY17's $0.60 (the company's adjusted earnings; GAAP $(0.70)) stands)
+  FY2020E BEAR check: $36.500B × -9.0% ÷ 1.121B  =  $-0.89  (scenario $0.42)
+  FY2020E BULL check: $32.230B × -8.6% ÷ 1.121B  =  $-0.75  (scenario $0.98)
+  Every 1pp of pre-tax margin ≈ $0.094 EPS ≈ $1.24/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  E&P production                        -15.0%    ≥-3.0%     ≥9.0%    ≥49.0%    -13.1%  ⚠ BEAR  █░░░
+  Petroleum products sales               -8.0%    ≥-2.0%     ≥3.0%   ≥129.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                        -63.0%   ≥-20.0%    ≥23.0%   ≥128.0%    +25.4%  ▲ BULL  ███░
+  EPS growth                           -218.0%   ≥-76.0%    ≥66.0%   ≥204.0%   +678.6%  ★ XBULL  ████
+  Pre-tax margin change               -2090.0bp  ≥-920.0bp  ≥240.0bp  ≥890.0bp  +9510.9bp  ★ XBULL  ████
+  Energy transition: oil and gas reserves    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   3.73 / 4.00  (back-solved from $77.40 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.35  →  Gap -1.38  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 E&P production 1,377 thousand BOE a day (-12.2%) (FY2017 10-K); Q2 1,249 (-13.1% YoY); petroleum products sales no longer reported  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 129.0x FY18E vs a 13.2x 9.7-yr ex-FY15 ex-FY16 median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q2 2018 revenue growth (no revenue guide) +25.4% vs a -4.8% 8-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $3.457B, restricted cash included, total debt $14.974B (Q2 2018), FY17 free cash flow $2.486B (operating cash flow $7,077M less capital expenditures and investments $4,591M (FY2017 10-K)), dividend $1.14 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  E&P production                        -13.1%    -15.0%   -1.9%  Decline, downtime and lost concessions
+  Petroleum products sales                 n/r     -8.0%     n/r  Not reported since the separation
+  Revenue growth                        +25.4%    -63.0%  -88.4%  Oil and gas prices fall
+  EPS growth                           +678.6%   -218.0%  -896.6%  Oil and gas prices fall
+  Pre-tax margin change               +9510.9bp  -2090.0bp  -11600.9bp  Costs, taxes and impairments outrun p…
+  Energy transition: oil and gas reserves    +2.0/4    +1.0/4  -1.0/4  Decarbonisation strands oil and gas r…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$7.93  (model)  /  $3.65 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: E&P production went from -20.3% (Q1 2018) to -13.1% YoY (Q2 2018), revenue +25.4%;
+  the bear case needs revenue (+25.4% now) falling faster than costs and taxes,
+  with the pre-tax margin (+9510.9bp now) giving way. An oil and gas producer's downturn shows up in oil and gas
+  prices first; the bear needs them to stop covering costs, taxes and capital spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.60  (FY2018E: no EPS guide in numbers, FY17's $0.60 (the company's adjusted earnings; GAAP $(0.70)) stands)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2009 14.4x, 2010 6.9x, 2011 10.6x, 2012 9.5x, 2013 10.0x, 2014 11.6x, 2017 70.8x, 2018 86.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $6.60/share
+  Current $77.40 vs Updated EPP $6.60:  +1073%  ⚠ far above floor — large drawdown room
+  Bear $3.65 vs Updated EPP $6.60:  -45%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  E&P production                                -3.0      +10.1   BASE floor (vs -13 now)
+  Petroleum products sales                      -2.0        n/r   BASE floor (n/r now)
+  Revenue growth                               -20.0      -45.4   BASE floor (vs +25 now)
+  EPS growth                                   -76.0     -754.6   BASE floor (vs +679 now)
+  Pre-tax margin change                       -920.0   -10430.9   BASE floor (vs +9511 now)
+  Energy transition: oil and gas reserves             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.60 × (1+26.0%)² = $0.95
+  At 13x P/E (conservative):  $12.38/share
+  + Cumul. dividends (2yr):  +$2.35/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $12.38  (▼65.02 from $77.40)
+  Conservative total return:  -81% over 2yr  = -40%/yr
+
+  26.0% EPS growth is what is left once the premium multiple (129.0x)
+  mean-reverts to 13x. Breakeven at 13x needs FY2020E EPS of $5.77,
+  i.e. 210.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $48.70  –  $78.68  (at 96th pct of range)
+  Annual dividend:      $1.14/share  (yield 1.5%)
+  Realized vol:         25% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.91
+  1-sigma range (1yr):  $58.28  –  $96.52  ($77.40 ± 25%)
+  2-sigma range (1yr):  $39.16  –  $115.64
+  ────────────────────────────────────────────────────────────
+  Bear $3.65 requires:  ~3.9σ price move  (unusual — requires fundamental break)
+  An oil and gas producer whose revenue follows oil and gas prices: the stock is +58% off its October
+  low (52 weeks) while E&P production went from -20.3% (Q1 2018) to -13.1% YoY (Q2 2018), revenue +25.4%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.42    8.7x  $   3.65     8.4%      1.3%    +7.1pp  EPS -16.4%/yr (worst year FY09-FY17 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        0.98   13.2x  $  12.94    29.3%      4.5%   +24.7pp  EPS +28.0%/yr (Q2 revenue YoY + margin + buyback); P/E at its 9.7-yr ex-FY15 ex-FY16 median
+  BULL        0.98   20.8x  $  20.38    52.4%     15.8%   +36.6pp  EPS +28.0%/yr (FY09-FY17 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.41   89.0x  $ 125.49     9.9%     78.4%   -68.4pp  EPS +53.5%/yr (best 2-yr run FY09-FY17 ex-FY15 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $27.21  /  Market EV: $102.18  /  Current: $77.40
+  Conservative EV (2yr, ④): $12.38 + $2.35 divs = $14.73 total value
+  Downside (→ Bear $3.65): 95.3%   Upside (→ Bull $20.38): -73.7%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $77.40 the market needs $102.36 in two years —
+  above the BULL case. That is a market composite of 3.73 against a model
+  read of 2.35: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx   +1073%    -1.38  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     7.42x   +1073%    -0.73  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx   +1073%    -1.40  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx   +1073%    -1.34  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx   +1073%    -1.42  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx   +1073%    -1.08  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +821%    -1.38  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx   +1073%    -1.25  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — revenue against the Q2 2018 revenue growth (no revenue guide): +25.4% YoY
+  (2) Pre-tax margin — +9511bp in Q2 2018: what must hold if oil and gas prices do not
+  (3) The FY18 outlook — production volumes, not revenue or EPS (Q2 2018 release): oil and gas prices set revenue
+  (4) Volumes — E&P production -13.1% in Q2 2018 against revenue +25.4%: the gap is price, mix and purchased volumes
+  (5) Capital structure at 129x — 'Expanded 2018 planned share repurchases by 50 percent to $3 billion and increased the total share repurchase authorization from $6 billion to $15 billion.'; dividend $0.285 a quarter
+  ✕ AVOID  |  EPP floor $6.60  |  ADD below ~$11.00  |  TRIM above $20.38
+════════════════════════════════════════════════════════════════════════
+

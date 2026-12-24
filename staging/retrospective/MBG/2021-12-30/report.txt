@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  DAI  ·  Daimler AG  ·  €67.59  ·  RETROSPECTIVE as of 2021-12-30
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.97  [OVERVALUED]
+  Point-in-time: 26 sources, latest published 2021-12-30; latest print Q3 2021 (published 2021-11-01)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, EUR bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Mercedes-Benz Cars & Van  €    94.0  €  94.0  € 102.1      +0.0      +8.1
+    -7.8% revenues in FY20
+  Daimler Trucks & Buses    €    33.1  €  33.1  €  35.9      +0.0      +2.8
+    -22.0% revenues in FY20
+  Daimler Mobility          €    26.4  €  26.4  €  28.7      +0.0      +2.3
+    -3.3% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €   153.5  € 153.5  € 166.7      +0.0     +13.2
+  FY2021E = FY20 €154.31B × (1 − 0.5%: Q3 2021 revenue growth as reported, applied to the year); split pro rata to FY20 revenue by division (fact sheet of the 2020 results)
+  Q3 2021 (published 2021-11-01): revenue €40.08B -0.5%; unit sales: Cars -32.3%, Trucks +8.0%; Cars & Vans return on sales 7.83% (-37.6bp);
+  Group EBIT margin 8.93% (+130.8bp); EPS from continuing operations €1.81 vs €1.59
+  EBIT Mercedes-Benz Cars & Vans €2,004M (€2,118M a year earlier), Daimler Trucks & Buses €482M (€541M), Group €3,579M (€3,070M)
+  FY21 outlook (Daimler release of the Q3 2021 results): 'Outlook for fiscal year 2021 (Daimler Trucks & Buses included for 12 months): Group EBIT to be significantly above the prior-year level' — text, no EPS figure. Also: the Daimler ad hoc release of 2021-02-03: 'today decided to evaluate a spin-off of its Truck and Bus business and begin preparations for a separate listing of Daimler Truck'. Also: the Daimler release of 2021-07-30: 'Daimler shareholders are to receive one additional share in Daimler Truck Holding AG, the global market leader for commercial vehicles, for every two shares they hold in Daimler AG'. Also: the Daimler release on the shareholders' meeting of 2021-10-01 (Dutch text): 'één extra aandeel in Daimler Truck Holding AG voor elke twee aandelen in Daimler AG'. Also: the Daimler page on the truck business's capital market day, 2021-11-11: 'Stock market listing intended on December 10th, 2021'. Daimler Truck has left the share: 65% of Daimler Truck Holding AG, one share for every two Daimler shares; from its listing on 2021-12-10 the price is without the truck business. Closes before it stay as traded; the last full year's EPS still holds the trucks, and no report prints a full year without them
+
+  FY2021E EPS check:  €153.5B × 4.3% EBIT × (1−39.3% tax and interest) ÷ 1.070B  =  €3.73  (FY2021E: no EPS outlook, FY20's €3.39 stands)
+  FY2023E BEAR check: €153.5B × 4.3% ÷ 1.071B  =  €3.73  (scenario €1.69)
+  FY2023E BULL check: €166.7B × 4.7% ÷ 1.071B  =  €4.42  (scenario €3.35)
+  Every 1pp of EBIT margin ≈ €0.87 EPS ≈ €8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Mercedes-Benz Cars unit sales       -5.0%   ≥-1.0%    ≥3.0%   ≥29.0%    -32.3%  ⚠ BEAR  █░░░
+  Daimler Trucks unit sales          -24.0%  ≥-10.0%    ≥3.0%   ≥42.0%     +8.0%  ▲ BULL  ███░
+  Revenue growth                     -19.0%   ≥-7.0%    ≥4.0%   ≥14.0%     -0.5%  ◦ BASE  ██░░
+  Cars & Vans return on sales change  -860.0bp  ≥-440.0bp  ≥-10.0bp  ≥540.0bp   -37.6bp  ◦ BASE  ██░░
+  Group EBIT margin change          -1360.0bp  ≥-690.0bp  ≥-10.0bp  ≥540.0bp  +130.8bp  ▲ BULL  ███░
+  EV shift: net effect on Daimler's profit   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from €68 + 15% hurdle)
+  SCA adjustment:    -0.07  ·  EPP-distance adj -0.30  →  Adj composite 1.78  →  Gap -1.97  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenue -10.7%, unit sales Mercedes-Benz Cars -12.5% and Trucks -26.6% in FY20, Mercedes-Benz Cars & Vans 61% of FY20 revenue; Q3 Cars & Vans return on sales 7.83% (-37.6bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 19.9x FY21E vs a 8.9x 10-yr ex-FY19 median (91st percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY21 revenue figure, Q3 2021 revenue growth as reported -0.5% vs a 3.2% 9-yr median  (-0.37 × 20%  =  -0.074)
+    +  FY20 year-end cash and cash equivalents €23.05B, FY20 industrial free cash flow €8.26B, dividend €1.35 a year, a dividend raised from €0.90 for 2019  (+0.30 × 15%  =  +0.045)
+    +  Electrified vehicles of its own: Daimler sells them as well  (+0.20 × 10%  =  +0.020)
+    -  EV shift (Annual Report 2020): restrictions in cities may hurt unit sales of conventional vehicles  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Mercedes-Benz Cars unit sales       -32.3%     -5.0%  +27.3%  Premium car demand falls
+  Daimler Trucks unit sales            +8.0%    -24.0%  -32.0%  Freight falls and fleets stop ordering
+  Revenue growth                       -0.5%    -19.0%  -18.5%  Volume, mix and exchange rates together
+  Cars & Vans return on sales change   -37.6bp  -860.0bp  -822.4bp  Fixed costs on fewer cars, residual v…
+  Group EBIT margin change          +130.8bp  -1360.0bp  -1490.8bp  Division losses, special items
+  EV shift: net effect on Daimler's profit    +2.0/4    +1.0/4  -1.0/4  Demand moves to electric vehicles fas…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€17  (model)  /  €11 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: Mercedes-Benz Cars unit growth went from +27.5% (Q2 2021) to -32.3% (Q3 2021);
+  the bear case needs truck unit sales (+8.0% now) and the other divisions to fall
+  with it. The truck business has left the share; the last reported quarter still
+  holds it. The bear needs car demand and margins to turn down together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €3.39  (FY2021E: no EPS outlook, FY20's €3.39 stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2012 5.5x, 2013 6.0x, 2014 8.6x, 2015 8.0x, 2016 6.5x, 2017 6.2x, 2018 6.7x, 2020 6.4x, 2021 16.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €20/share
+  Current €68 vs Updated EPP €20:  +232%  ⚠ far above floor — large drawdown room
+  Bear €11 vs Updated EPP €20:  -46%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Mercedes-Benz Cars unit sales               -1.0      +31.3   BASE floor (vs -32 now)
+  Daimler Trucks unit sales                  -10.0      -18.0   BASE floor (vs +8 now)
+  Revenue growth                              -7.0       -6.5   BASE floor (vs -0 now)
+  Cars & Vans return on sales change          -440.0     -402.4   BASE floor (vs -38 now)
+  Group EBIT margin change                  -690.0     -820.8   BASE floor (vs +131 now)
+  EV shift: net effect on Daimler's profit             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €3.39 × (1+0.0%)² = €3.39
+  At 8x P/E (conservative):  €27/share
+  + Cumul. dividends (2yr):  +€2.78/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €27  (▼40 from €68)
+  Conservative total return:  -56% over 2yr  = -28%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (19.9x)
+  mean-reverts to 8x. Breakeven at 8x needs FY2023E EPS of €8.10,
+  i.e. 54.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €66.48  –  €76.11  (at 12th pct of range)
+  Annual dividend:      €1.35/share  (yield 2.0%)
+  Realized vol (1yr):   27% annualized
+  Beta vs broad market: 0.53
+  1-sigma range (1yr):  €49  –  €86  (€68 ± 27%)
+  2-sigma range (1yr):  €31  –  €104
+  ────────────────────────────────────────────────────────────
+  Bear €11 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  A maker of cars and trucks with a 0.5 beta: the stock is +0% off its December
+  low while Mercedes-Benz Cars unit growth went from +27.5% (Q2 2021) to -32.3% (Q3 2021).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.69   6.7x  €     11    15.5%      1.2%   +14.3pp  EPS -29.4%/yr (worst year FY11-FY20 ex-FY19, capped at 0%); P/E to its 10th pct
+  BASE        3.35   8.9x  €     30    54.1%      4.3%   +49.8pp  EPS -0.5%/yr (Q3 revenue growth + margin + buyback); P/E at its 10-yr ex-FY19 median
+  BULL        3.35  10.7x  €     36    25.6%     15.0%   +10.6pp  EPS -0.5%/yr (FY11-FY20 ex-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.17  19.2x  €     80     4.8%     79.5%   -74.6pp  EPS +10.9%/yr (best 2-yr run FY11-FY20 ex-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €31  /  Market EV: €70  /  Current: €68
+  Conservative EV (2yr, ④): €27 + €2.78 divs = €30 total value
+  Downside (→ Bear €11): 83.7%   Upside (→ Bull €36): -46.7%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €68 the market needs €89 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 1.78: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +232%    -1.97  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +232%    -1.69  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +232%    -1.99  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +232%    -1.99  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +232%    -1.97  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +232%    -1.67  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +122%    -1.87  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +232%    -1.97  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2021 print (early 2022) — the next read on car unit sales (-32.3% now) and the outlook
+  (2) Cars & Vans return on sales — -37.6bp in Q3 2021: volume and mix against plant utilization and residual values
+  (3) The FY21 outlook in words: 'Outlook for fiscal year 2021 (Daimler Trucks & Buses included for 12 months): Group EBIT to be significantly above the prior-year level' (Daimler release of the Q3 2021 results)
+  (4) Group EBIT margin — 8.93% in Q3 2021 (+130.8bp): where special items and associated companies land
+  (5) Capital return at 20x — dividend €1.35 a year; a dividend raised from €0.90 for 2019: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €20  |  ADD below ~€26  |  TRIM above €36
+════════════════════════════════════════════════════════════════════════
+

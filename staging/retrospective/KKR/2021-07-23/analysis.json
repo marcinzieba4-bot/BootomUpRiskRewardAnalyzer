@@ -1,0 +1,266 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KKR",
+ "company": "KKR & Co. Inc.",
+ "as_of": "2021-07-23",
+ "price_date": "2021-07-23",
+ "price": 61.42,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); alternative asset manager signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY20 history (KK25, the FY2020 10-K): the FY2020 10-K uses 'cyclical' once, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated'), not for its business (asserted), so the kind is DURABLE (label only; the CHTR and NFLX reading of a 'cyclical' that names the environment): an alternative asset manager whose fees, carried interest and principal investments ride the markets: 'Difficult market and economic conditions can adversely affect our business in many ways, including by reducing the value or performance of the investments that we manage or by reducing the ability of our funds to raise or deploy capital, each of which could negatively impact our net income and cash flow and adversely affect our financial prospects and condition.' 'Many parts of our earnings are highly variable from quarter to quarter due to the volatility of investment returns of most of our funds, other investment vehicles and our balance sheet assets and the transaction and other fees earned from our businesses.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; OFFSHORE: its scope names IT services, consulting and outsourcing providers, not an asset manager; the FY2020 10-K does not use the word 'offshore' and uses 'outsourc' only for services Global Atlantic buys ('A number of elements of Global Atlantic's operations are managed on an outsourced basis.'), asserted; CLOUD: its scope names on-premise hardware, storage and data-center outsourcing, not an asset manager; the FY2020 10-K uses 'cloud' only for an accounting standard ('the FASB issued ASU No. 2018-15, which addresses a customer’s accounting for implementation costs incurred in a cloud computing arrangement (\"CCA\") that is a service contract.'), asserted; ECOMMERCE: its scope names physical retail and distribution, not an asset manager, and the FY2020 10-K does not use the words 'e-commerce' or 'online retail' (asserted); STREAMING: its scope names linear TV networks and pay-TV bundles, not an asset manager, and the FY2020 10-K does not use the words 'streaming' or 'cord-cutting' (asserted); ENERGY_TRANSITION: in scope, as KKR's energy funds and balance sheet hold oil and natural gas properties ('Certain energy investments are made through consolidated investment funds, including investments in working and royalty interests in oil and natural gas properties as well as investments in operating companies that operate in the energy industry.' 'Given our investments in oil and gas companies and assets, the value of this portfolio and the investment income we realize is sensitive to oil and gas prices.'); the FY2020 10-K names climate change only as a physical risk to portfolio companies and real assets ('Natural disasters, such as extreme weather events, climate change, earthquakes, tsunamis or floods, can also have an adverse impact on certain of our portfolio companies and investments, especially our real asset investments and portfolio companies that rely on physical factories, plants or stores located in the affected areas.'), and no greenhouse gas, carbon or decarbonisation (asserted): no dated evidence of a transition that strands the reserves, so it stays off the watch list (the MMM reading of climate change as a disaster affecting operations; text only); EV: its scope names ICE powertrains, auto parts suppliers and fuel retail, not an asset manager, and the FY2020 10-K does not use the words 'electric vehicle' (asserted); CRYPTO: its scope names payments networks, banks, exchanges and remittance, not an asset manager, and the FY2020 10-K does not use the words 'crypto', 'bitcoin', 'blockchain' or 'digital asset' (asserted)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY20 history (KK25, the FY2020 10-K): the FY2020 10-K uses 'cyclical' once, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated'), not for its business (asserted), so the kind is DURABLE (label only; the CHTR and NFLX reading of a 'cyclical' that names the environment): an alternative asset manager whose fees, carried interest and principal investments ride the markets: 'Difficult market and economic conditions can adversely affect our business in many ways, including by reducing the value or performance of the investments that we manage or by reducing the ability of our funds to raise or deploy capital, each of which could negatively impact our net income and cash flow and adversely affect our financial prospects and condition.' 'Many parts of our earnings are highly variable from quarter to quarter due to the volatility of investment returns of most of our funds, other investment vehicles and our balance sheet assets and the transaction and other fees earned from our businesses.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; OFFSHORE: its scope names IT services, consulting and outsourcing providers, not an asset manager; the FY2020 10-K does not use the word 'offshore' and uses 'outsourc' only for services Global Atlantic buys ('A number of elements of Global Atlantic's operations are managed on an outsourced basis.'), asserted; CLOUD: its scope names on-premise hardware, storage and data-center outsourcing, not an asset manager; the FY2020 10-K uses 'cloud' only for an accounting standard ('the FASB issued ASU No. 2018-15, which addresses a customer’s accounting for implementation costs incurred in a cloud computing arrangement (\"CCA\") that is a service contract.'), asserted; ECOMMERCE: its scope names physical retail and distribution, not an asset manager, and the FY2020 10-K does not use the words 'e-commerce' or 'online retail' (asserted); STREAMING: its scope names linear TV networks and pay-TV bundles, not an asset manager, and the FY2020 10-K does not use the words 'streaming' or 'cord-cutting' (asserted); ENERGY_TRANSITION: in scope, as KKR's energy funds and balance sheet hold oil and natural gas properties ('Certain energy investments are made through consolidated investment funds, including investments in working and royalty interests in oil and natural gas properties as well as investments in operating companies that operate in the energy industry.' 'Given our investments in oil and gas companies and assets, the value of this portfolio and the investment income we realize is sensitive to oil and gas prices.'); the FY2020 10-K names climate change only as a physical risk to portfolio companies and real assets ('Natural disasters, such as extreme weather events, climate change, earthquakes, tsunamis or floods, can also have an adverse impact on certain of our portfolio companies and investments, especially our real asset investments and portfolio companies that rely on physical factories, plants or stores located in the affected areas.'), and no greenhouse gas, carbon or decarbonisation (asserted): no dated evidence of a transition that strands the reserves, so it stays off the watch list (the MMM reading of climate change as a disaster affecting operations; text only); EV: its scope names ICE powertrains, auto parts suppliers and fuel retail, not an asset manager, and the FY2020 10-K does not use the words 'electric vehicle' (asserted); CRYPTO: its scope names payments networks, banks, exchanges and remittance, not an asset manager, and the FY2020 10-K does not use the words 'crypto', 'bitcoin', 'blockchain' or 'digital asset' (asserted). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.73x; +102% to EPP floor; model-vs-market gap +1.68; conservative 2yr -22%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.73,
+  "ratio_b_fmt": "1.73x",
+  "epp": 30.33,
+  "epp_gap_pct": 102.5,
+  "epp_adj": -0.2,
+  "proxy_composite": 3.15,
+  "sca": -0.05,
+  "adj_composite": 2.9,
+  "market_composite": 1.22,
+  "adj_gap": 1.68,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": -22.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.0,
+    "pe": 6.6,
+    "price": 0,
+    "desc": "EPS -99.4%/yr (worst year FY10-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.83,
+    "pe": 10.7,
+    "price": 52,
+    "desc": "EPS +19.7%/yr (Q1 fees + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.83,
+    "pe": 20.1,
+    "price": 97,
+    "desc": "EPS +19.7%/yr (FY10-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 775.1,
+    "pe": 23.9,
+    "price": 18525,
+    "desc": "EPS +1416.6%/yr (best 2-yr run FY10-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.73,
+   "epp_gap_pct": 102.5,
+   "adj_gap": 1.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 102.5,
+   "adj_gap": 1.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 102.5,
+   "adj_gap": 1.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.59,
+   "epp_gap_pct": 102.5,
+   "adj_gap": 1.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.89,
+   "epp_gap_pct": 102.5,
+   "adj_gap": 1.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.73,
+   "epp_gap_pct": 102.5,
+   "adj_gap": 1.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.73,
+   "epp_gap_pct": 51.9,
+   "adj_gap": 1.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -22.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.73,
+   "epp_gap_pct": 102.5,
+   "adj_gap": 1.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -22.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "KKR (retrospective, 2021-07-23) ◐ WATCHLIST — Ratio B 1.73x (100.0% downside to Bear $0 / +57.9% upside to Bull $97) | Adj composite 2.90 vs market 1.22: gap +1.68 [UNDERVALUED] | +103% above the EPP floor $30 (9x FY21E $3.37) | Conservative 2-yr case: -22.0% total (-11.0%/yr) | At 18.2x FY21E the 15% hurdle price $81 sits between the BASE and BULL cases; fees +29.6% and AUM +77.5% in Q1 2021, forward revenues +29.6% (no FY21 revenue guide in numbers, Q1 2021 GAAP fees); ENERGY_TRANSITION is in scope through the energy funds' oil and gas properties, with no dated evidence of a transition in KKR's filings; no other live theme covers an alternative asset manager.",
+ "sources": [
+  {
+   "id": "KK25",
+   "published": "2021-02-22",
+   "filed": "2021-02-19 16:43 ET (after the close)",
+   "accession": "0001404912-21-000008",
+   "title": "KKR & Co. Inc. annual report on Form 10-K for fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491221000008/kkr-20201231.htm",
+   "supports": "the statement of operations, 2018-2020 (no Item 6 table) (total revenues, net income attributable to the common stockholders, diluted earnings per common share and the diluted weighted average); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK24",
+   "published": "2020-02-18",
+   "filed": "2020-02-14 18:25 ET (after the close)",
+   "accession": "0001404912-20-000006",
+   "title": "KKR & Co. Inc. annual report on Form 10-K for fiscal 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491220000006/kkr-2019123110xk.htm",
+   "supports": "Item 6, 2015-2019 (total revenues, net income attributable to the common stockholders, diluted earnings per common share and the diluted weighted average); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK5",
+   "published": "2015-03-02",
+   "filed": "2015-02-27 17:07 ET (after the close)",
+   "accession": "0001047469-15-001418",
+   "title": "KKR & Co. L.P. annual report on Form 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000104746915001418/a2223180z10-k.htm",
+   "supports": "Item 6 selected financial data 2010-2014 (fees, net income attributable to KKR & Co. L.P., diluted earnings per common unit and weighted average common units); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK6",
+   "published": "2016-02-29",
+   "filed": "2016-02-26 17:20 ET (after the close)",
+   "accession": "0001404912-16-000009",
+   "title": "KKR & Co. L.P. annual report on Form 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491216000009/kkr-2015123110xk.htm",
+   "supports": "Item 6 selected financial data 2011-2015 (fees, net income attributable to KKR & Co. L.P., diluted earnings per common unit and weighted average common units); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK7",
+   "published": "2017-02-27",
+   "filed": "2017-02-24 16:33 ET (after the close)",
+   "accession": "0001404912-17-000005",
+   "title": "KKR & Co. L.P. annual report on Form 10-K for fiscal 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491217000005/kkr-2016123110xk.htm",
+   "supports": "Item 6 selected financial data 2012-2016 (fees, net income attributable to KKR & Co. L.P. common unitholders, diluted earnings per common unit and weighted average common units); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK8",
+   "published": "2018-02-26",
+   "filed": "2018-02-23 16:40 ET (after the close)",
+   "accession": "0001404912-18-000005",
+   "title": "KKR & Co. L.P. annual report on Form 10-K for fiscal 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491218000005/kkr-2017123110xk.htm",
+   "supports": "Item 6, 2013-2017 (fees and other, net income attributable to the common unitholders, diluted earnings per common unit and the diluted weighted average); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK9",
+   "published": "2019-02-19",
+   "filed": "2019-02-15 16:57 ET (after the close)",
+   "accession": "0001404912-19-000006",
+   "title": "KKR & Co. Inc. annual report on Form 10-K for fiscal 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491219000006/kkr-2018123110xk.htm",
+   "supports": "Item 6, 2014-2018 (total revenues, net income attributable to the common stockholders, diluted earnings per common share and the diluted weighted average); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK72",
+   "published": "2021-02-09",
+   "filed": "2021-02-08 17:02 ET (after the close)",
+   "accession": "0001404912-21-000005",
+   "title": "KKR & Co. Inc. Q4 2020 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491221000005/q420earningsrelease.htm",
+   "supports": "the GAAP statement of operations (fees and other, net income attributable to the common unitholders or stockholders, diluted earnings per common unit or share and the diluted weighted average); the segment fees, fee related earnings, AUM and FPAUM; the dividend or distribution declared"
+  },
+  {
+   "id": "KK73",
+   "published": "2021-05-04",
+   "filed": "2021-05-04 06:55 ET (before the open)",
+   "accession": "0001140361-21-015625",
+   "title": "KKR & Co. Inc. Q1 2021 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036121015625/brhc10023921_ex99-1.htm",
+   "supports": "the GAAP statement of operations (fees and other, net income attributable to the common unitholders or stockholders, diluted earnings per common unit or share and the diluted weighted average); the segment fees, fee related earnings, AUM and FPAUM; the dividend or distribution declared"
+  },
+  {
+   "id": "KK69",
+   "published": "2020-05-06",
+   "filed": "2020-05-06 06:48 ET (before the open)",
+   "accession": "0001404912-20-000009",
+   "title": "KKR & Co. Inc. Q1 2020 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491220000009/q120earningsrelease.htm",
+   "supports": "the GAAP statement of operations (fees and other, net income attributable to the common unitholders or stockholders, diluted earnings per common unit or share and the diluted weighted average); the segment fees, fee related earnings, AUM and FPAUM; the dividend or distribution declared"
+  },
+  {
+   "id": "KK77",
+   "published": "2018-07-02",
+   "filed": "2018-07-02 07:13 ET (before the open)",
+   "accession": "0001140361-18-030821",
+   "title": "KKR & Co. Inc. current report on Form 8-K of 2018-07-02 (Items 3.01, 3.03, 5.02, 5.03, 8.01: the Conversion)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036118030821/form8k.htm",
+   "supports": "the conversion of KKR & Co. L.P. into KKR & Co. Inc. effective 2018-07-01; each common unit converted into one share of Class A common stock; the successor registrant"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-07-23",
+   "title": "Yahoo Finance daily prices, KKR & Co. Inc. (NYSE: KKR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KKR/history",
+   "supports": "close $61.42 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from the listing (2011-07-25)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}

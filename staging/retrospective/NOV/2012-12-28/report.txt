@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  NOVO B  ·  Novo Nordisk A/S  ·  DKK 916.50  ·  RETROSPECTIVE as of 2012-12-28
+  Signal: ✕ AVOID   Ratio B: 25.94x   Adj gap: -1.07  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2012-12-28; latest print Q3 2012 (2012-10-31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT SALES BRIDGE  (FY2012E sales, DKK bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Diabetes care             DKK   58.997  DKK 58.997  DKK 73.374    +0.000    +14.377
+    +10.3% sales in FY11
+  Biopharmaceuticals        DKK   18.628  DKK 18.628  DKK 23.167    +0.000    +4.539
+    +5.7% sales in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     DKK   77.625  DKK 77.625  DKK 96.541    +0.000    +18.916
+  FY2012E = FY11 DKK 66.346B × (1 + 17.0%: the outlook's sales growth as reported, 16-18%); split pro rata to FY11 sales by segment, DKK bn
+  Q3 2012 (2012-10-31): sales DKK 19.845B +20.0%; diabetes care +23.2%, biopharmaceuticals +9.9%;
+  gross margin 82.44% (+210.4bp), operating margin 39.63% (+569.3bp); EPS DKK 10.33 vs DKK 7.39
+  Q3 2012: diabetes care DKK 15,539M vs DKK 12,613M, biopharmaceuticals DKK 4,306M vs DKK 3,919M, operating profit DKK 7,864M vs DKK 5,610M, profit before income taxes DKK 7,359M vs DKK 5,456M
+  FY12 outlook, Financial report for the first nine months of 2012 (2012-10-31): sales 10-12% in local currencies, about 16-18% in kroner: '- in local currencies | 10-12% | 9–12%'; shown only: '- as reported | Around 6 percentage | Around 7 percentage'; '- in local currencies | 16-18% | Around 15%'; 'DKK 1,700 million | DKK 1,950 million'; 'Effective tax rate | Around 23% | Around 23%'
+
+  FY2012E EPS check:  DKK 77.625B × 33.0% pre-tax × (1−22.0%) ÷ 0.570B  =  DKK 35.09  (FY2012E: no EPS guide (the outlook guides operating profit, financial items and tax), FY11's DKK 29.99 stands)
+  FY2014E BEAR check: DKK 77.625B × 33.0% ÷ 0.545B  =  DKK 36.70  (scenario DKK 29.99)
+  FY2014E BULL check: DKK 96.541B × 33.4% ÷ 0.545B  =  DKK 46.19  (scenario DKK 43.00)
+  Every 1pp of pre-tax margin ≈ DKK 1.06 EPS ≈ DKK 20.49/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Diabetes care sales growth          -2.0%    ≥6.0%   ≥14.0%   ≥24.0%    +23.2%  ▲ BULL  ███░
+  Biopharmaceuticals growth           -4.0%    ≥4.0%   ≥12.0%   ≥34.0%     +9.9%  ◦ BASE  ██░░
+  Total sales growth                  -4.0%    ≥5.0%   ≥14.0%   ≥27.0%    +20.0%  ▲ BULL  ███░
+  Gross margin change               -420.0bp  ≥-180.0bp  ≥60.0bp  ≥240.0bp  +210.4bp  ▲ BULL  ███░
+  Operating margin change           -120.0bp  ≥-50.0bp  ≥20.0bp  ≥210.0bp  +569.3bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.80 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from DKK 916.50 + 15% hurdle)
+  SCA adjustment:    +0.00  ·  EPP-distance adj -0.10  →  Adj composite 2.70  →  Gap -1.07  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 sales +9.2%; Q3 diabetes care +23.2%, biopharmaceuticals +9.9%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 30.6x FY12E vs a 19.3x 10-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    ·  Growth vs own history: FY12 local-currency sales outlook +10-12% vs a 11.0% 9-yr median  (+0.00 × 20%  =  +0.000)
+    +  dividend DKK 14.00 a share for the last full year; a new DKK 12 billion share repurchase programme for the coming 12 months (in BASE as net buyback)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Diabetes care sales growth          +23.2%     -2.0%  -25.2%  Insulin competition, prices and currency
+  Biopharmaceuticals growth            +9.9%     -4.0%  -13.9%  NovoSeven and growth hormone sales fall
+  Total sales growth                  +20.0%     -4.0%  -24.0%  Volumes and currency turn together
+  Gross margin change               +210.4bp  -420.0bp  -630.4bp  Mix, prices and currency cut gross ma…
+  Operating margin change           +569.3bp  -120.0bp  -689.3bp  Sales force and R&D costs outrun sales
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers healt…
+
+  Bear composite:  1.00  →  Bear scenario price: ~DKK 573.78  (model)  /  DKK 485.84 (defined)
+  Bear probability (proxy model):  5.2%
+
+  KEY TRIGGER: diabetes care sales growth went from +24.2% (Q2 2012) to +23.2% (Q3 2012);
+  the bear case needs biopharmaceuticals (+9.9% now) and the operating margin
+  (+569.3bp now) to give way as well. Diabetes care is about 80% of sales;
+  the bear needs its growth and the margin to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          DKK 29.99  (FY2012E: no EPS guide (the outlook guides operating profit, financial items and tax), FY11's DKK 29.99 stands)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2002 17.3x, 2003 12.4x, 2004 15.5x, 2005 15.9x, 2006 16.9x, 2007 17.4x, 2008 16.5x, 2009 13.2x, 2010 13.6x, 2011 17.0x, 2012 22.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     DKK 479.84/share
+  Current DKK 916.50 vs Updated EPP DKK 479.84:  +91%  ⚠ far above floor — large drawdown room
+  Bear DKK 485.84 vs Updated EPP DKK 479.84:  +1%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Diabetes care sales growth                   6.0      -17.2   BASE floor (vs +23 now)
+  Biopharmaceuticals growth                    4.0       -5.9   BASE floor (vs +10 now)
+  Total sales growth                           5.0      -15.0   BASE floor (vs +20 now)
+  Gross margin change                       -180.0     -390.4   BASE floor (vs +210 now)
+  Operating margin change                    -50.0     -619.3   BASE floor (vs +569 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   DKK 29.99 × (1+11.2%)² = DKK 37.09
+  At 19x P/E (conservative):  DKK 704.79/share
+  + Cumul. dividends (2yr):  +DKK 28.84/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     DKK 704.79  (▼211.71 from DKK 916.50)
+  Conservative total return:  -20% over 2yr  = -10%/yr
+
+  11.2% EPS growth is what is left once the premium multiple (30.6x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2014E EPS of DKK 46.72,
+  i.e. 24.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        DKK 648.00  –  DKK 980.50  (at 81th pct of range)
+  Annual dividend:      DKK 14.00/share  (yield 1.5%)
+  Realized vol (1yr):   23% annualized
+  Beta vs broad market: 0.27
+  1-sigma range (1yr):  DKK 707.54  –  DKK 1,125.46  (DKK 916.50 ± 23%)
+  2-sigma range (1yr):  DKK 498.58  –  DKK 1,334.42
+  ────────────────────────────────────────────────────────────
+  Bear DKK 485.84 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  A health care company with a 0.3 beta: the stock is +40% off its December
+  low while diabetes care sales growth went from +24.2% (Q2 2012) to +23.2% (Q3 2012).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       29.99  16.2x  DKK  485.84     5.2%      1.2%    +3.9pp  EPS +0.0%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct
+  BASE       38.44  19.3x  DKK  741.89    18.0%      4.3%   +13.7pp  EPS +13.2%/yr (FY12 LC sales outlook + margin + buyback); P/E at its 10-yr median
+  BULL       43.00  21.7x  DKK  933.10    62.8%     15.0%   +47.8pp  EPS +19.7%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      50.47  24.5x  DKK 1,236.51    14.0%     79.5%   -65.4pp  EPS +29.7%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): DKK 918.15  /  Market EV: DKK 1,160.46  /  Current: DKK 916.50
+  Conservative EV (2yr, ④): DKK 704.79 + DKK 28.84 divs = DKK 733.63 total value
+  Downside (→ Bear DKK 485.84): 47.0%   Upside (→ Bull DKK 933.1): 1.8%   Ratio B 25.94x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from DKK 916.50 the market needs DKK 1,212.07 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.70: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      25.94x     +91%    -1.07  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.86x     +91%    -0.47  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +91%    -1.07  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          9.29x     +91%    -1.07  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +91%    -1.05  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            25.94x     +91%    -0.77  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                25.94x     +61%    -1.07  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   25.94x     +91%    -0.84  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 results: Financial statement for 2012, 31 January 2013 — the next read on diabetes care sales (+23.2% now) and the outlook
+  (2) Gross margin — +210.4bp in Q3 2012: production costs and product mix against currency
+  (3) The FY12 outlook — sales 10-12% in local currencies (2012-10-31); operating profit guided too, no EPS
+  (4) Operating margin — 39.63% in Q3 2012 (+569.3bp): sales force and R&D spending against the gross margin
+  (5) Capital return at 31x — a dividend of DKK 14.00 a share for the last full year; a new DKK 12 billion share repurchase programme for the coming 12 months (NN35): management's own read of the multiple
+  ✕ AVOID  |  EPP floor DKK 479.84  |  ADD below ~DKK 630.61  |  TRIM above DKK 933.10
+════════════════════════════════════════════════════════════════════════
+

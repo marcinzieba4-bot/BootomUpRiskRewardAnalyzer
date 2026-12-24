@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  PG  ·  The Procter & Gamble Company  ·  $155.14  ·  RETROSPECTIVE as of 2022-03-04
+  Signal: ✕ AVOID   Ratio B: 16.83x   Adj gap: -1.88  [OVERVALUED]
+  Point-in-time: 7 sources, latest published 2022-03-04; latest print Q2 FY22 (2022-01-19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Beauty                    $    15.0  $  15.0  $  15.1      +0.0      +0.1
+    +7.9% revenues in FY21
+  Grooming                  $     6.7  $   6.7  $   6.8      +0.0      +0.1
+    +6.1% revenues in FY21
+  Health Care               $    10.4  $  10.4  $  10.5      +0.0      +0.1
+    +10.3% revenues in FY21
+  Fabric & Home Care        $    27.1  $  27.1  $  27.3      +0.0      +0.2
+    +9.6% revenues in FY21
+  Baby, Feminine & Family   $    19.6  $  19.6  $  19.8      +0.0      +0.2
+    +2.6% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    78.8  $  78.8  $  79.5      +0.0      +0.7
+  FY2022E = FY21 $76.12B × (1 + 3.5%: the Q2 FY22 release's FY22 net sales growth 3-4%); split pro rata to FY21 segment net sales (the segment results note)
+  Q2 FY22 (2022-01-19): net sales $20.95B +6.1%; organic sales +6.0%, organic volume +3.0%;
+  gross margin 49.11% (-403.0bp); operating margin 24.66% (-259.0bp); EPS $1.66 vs $1.47
+  Activity: net sales $20,953M vs $19,745M a year earlier (+6% as reported, the release's table); organic sales +6% and organic volume +3% (the release's reconciliation and the net sales change drivers table); gross margin 49.11% (-403bp), operating income $5,168M, a 24.66% operating margin (-259bp; GAAP, as the statement prints it); EPS diluted $1.66 vs $1.47
+  FY22: no Q3 FY22 organic guide, so BASE takes the Q2 FY22 release's fiscal-year organic sales range: 'The Company also raised its guidance for organic sales growth from a range of two to four percent to a range of four to five percent.' (the ACN rule); no operating margin guide; EPS $5.915 from the Q2 FY22 release: 'The Company continues to expect core earnings per share growth for fiscal 2022 in the range of three to six percent versus fiscal 2021 Core EPS of $5.66.' (diluted: 'P&G confirmed its outlook for fiscal 2022 GAAP diluted net earnings per share growth in the range of six to nine percent versus fiscal 2021 GAAP EPS of $5.50.')
+
+  FY2022E EPS check:  $78.8B × 23.1% pre-tax × (1−18.5%) ÷ 2.544B  =  $5.84  (FY2022E: EPS guide, the Q2 FY22 release's core EPS growth of 3-6% on FY21 core EPS $5.66 (the release) = $5.8298-5.9996, midpoint (converted, the UPS 'eps_growth' rule; reported EPS growth 6-9% on $5.50) = $5.915)
+  FY2024E BEAR check: $78.8B × 23.1% ÷ 2.475B  =  $6.00  (scenario $5.64)
+  FY2024E BULL check: $79.5B × 23.5% ÷ 2.475B  =  $6.16  (scenario $6.83)
+  Every 1pp of pre-tax margin ≈ $0.25 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic sales growth                +3.0%    ≥5.0%    ≥8.0%    ≥8.0%     +6.0%  ◦ BASE  ██░░
+  Organic volume growth               +3.0%    ≥5.0%    ≥7.0%   ≥10.0%     +3.0%  ⚠ BEAR  █░░░
+  Net sales growth                   -10.0%   ≥-2.0%    ≥6.0%   ≥20.0%     +6.1%  ▲ BULL  ███░
+  Gross margin change               -600.0bp  ≥-250.0bp  ≥90.0bp  ≥410.0bp  -403.0bp  ⚠ BEAR  █░░░
+  Operating margin change           -760.0bp  ≥-340.0bp  ≥90.0bp  ≥420.0bp  -259.0bp  ◦ BASE  ██░░
+  Disruption: none live in scope     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $155 + 15% hurdle)
+  SCA adjustment:    +0.07  ·  EPP-distance adj +0.00  →  Adj composite 1.87  →  Gap -1.88  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net sales +7.3%; Q2 organic sales +6%, organic volume +3%, gross margin 49.11% (-403bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 26.2x FY22E vs a 21.9x 10-yr median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY22 organic sales guide (no Q3 FY22 guide) +4-5% vs a 1.1% 9-yr median  (+0.34 × 20%  =  +0.068)
+    +  FY21 free cash flow $15.58B, dividend $3.48 a year, treasury purchases $11,009M in FY21 (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic sales growth                 +6.0%     +3.0%   -3.0%  Pricing stops covering lost volume
+  Organic volume growth                +3.0%     +3.0%   +0.0%  Consumers trade down to private label
+  Net sales growth                     +6.1%    -10.0%  -16.1%  The dollar and volume both turn again…
+  Gross margin change               -403.0bp  -600.0bp  -197.0bp  Commodity costs outrun pricing and sa…
+  Operating margin change           -259.0bp  -760.0bp  -501.0bp  Marketing and overhead do not come do…
+  Disruption: none live in scope      +2.0/4    +1.0/4  -1.0/4  A registry theme comes to cover consu…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$119  (model)  /  $107 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: organic sales growth went from +4.0% (Q1 FY22) to +6.0% (Q2 FY22);
+  the bear case needs organic volume (+3.0% now) and net sales
+  (+6.1% now) to give way as well. Brands, pricing and productivity carry the margin; the bear needs
+  volume losses that pricing and savings cannot cover.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.92  (FY2022E: EPS guide, the Q2 FY22 release's core EPS growth of 3-6% on FY21 core EPS $5.66 (the release) = $5.8298-5.9996, midpoint (converted, the UPS 'eps_growth' rule; reported EPS growth 6-9% on $5.50) = $5.915)
+  Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 2012 16.8x, 2013 18.8x, 2014 19.7x, 2015 18.5x, 2016 20.4x, 2017 20.4x, 2018 16.8x, 2019 20.0x, 2020 19.1x, 2021 21.6x, 2022 25.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $112/share
+  Current $155 vs Updated EPP $112:  +38%  moderate distance to floor
+  Bear $107 vs Updated EPP $112:  -5%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic sales growth                         5.0       -1.0   BASE floor (vs +6 now)
+  Organic volume growth                        5.0       +2.0   BASE floor (vs +3 now)
+  Net sales growth                            -2.0       -8.1   BASE floor (vs +6 now)
+  Gross margin change                       -250.0     +153.0   BASE floor (vs -403 now)
+  Operating margin change                   -340.0      -81.0   BASE floor (vs -259 now)
+  Disruption: none live in scope               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.92 × (1+3.9%)² = $6.38
+  At 21x P/E (conservative):  $134/share
+  + Cumul. dividends (2yr):  +$7.17/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $134  (▼21 from $155)
+  Conservative total return:  -9% over 2yr  = -4%/yr
+
+  3.9% EPS growth is what is left once the premium multiple (26.2x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2024E EPS of $7.05,
+  i.e. 9.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $122.55  –  $165.35  (at 76th pct of range)
+  Annual dividend:      $3.48/share  (yield 2.2%)
+  Realized vol (1yr):   15% annualized
+  Beta vs broad market: 0.25
+  1-sigma range (1yr):  $132  –  $178  ($155 ± 15%)
+  2-sigma range (1yr):  $109  –  $202
+  ────────────────────────────────────────────────────────────
+  Bear $107 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  A branded consumer products company with a 0.2 beta: the stock is +23% off its March
+  low while organic sales growth went from +4.0% (Q1 FY22) to +6.0% (Q2 FY22).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.64  18.9x  $    107    29.4%      1.2%   +28.2pp  EPS -2.4%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE        6.63  21.9x  $    145    52.7%      4.3%   +48.4pp  EPS +5.9%/yr (FY22 organic guide + margin + buyback); P/E at its 10-yr median
+  BULL        6.83  23.2x  $    158    15.1%     15.0%    +0.1pp  EPS +7.4%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.67  24.3x  $    186     2.9%     79.5%   -76.6pp  EPS +13.9%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $137  /  Market EV: $179  /  Current: $155
+  Conservative EV (2yr, ④): $134 + $7.17 divs = $141 total value
+  Downside (→ Bear $107): 31.0%   Upside (→ Bull $158): 1.8%   Ratio B 16.83x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $155 the market needs $205 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 1.87: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      16.83x     +38%    -1.88  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.51x     +38%    -1.90  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +38%    -2.03  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          5.74x     +38%    -1.90  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +38%    -1.90  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            16.83x     +38%    -1.58  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                16.83x     +19%    -1.88  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   16.83x     +38%    -1.88  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY22 print (late April) — the next read on organic sales (+6.0% now) and organic volume (+3.0% now)
+  (2) Margins — gross -403.0bp and operating -259.0bp in Q2 FY22: commodities, pricing and productivity
+  (3) The FY22 outlook — EPS $5.915 (guided); organic sales 4-5% (FY22 organic guide); no operating margin guide
+  (4) Free cash flow — FY21 total operating activities $18,371M less capital expenditures $2,787M (the statement of cash flows)
+  (5) Capital return at 26x — treasury purchases $11,009M in FY21 (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $112  |  ADD below ~$123  |  TRIM above $158
+════════════════════════════════════════════════════════════════════════
+

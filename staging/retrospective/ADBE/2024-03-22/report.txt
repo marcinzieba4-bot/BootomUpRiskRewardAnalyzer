@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  ADBE  ·  Adobe Inc.  ·  $499.52  ·  RETROSPECTIVE as of 2024-03-22
+  Signal: ◉ BUY   Ratio B: 0.14x   Adj gap: +0.68  [UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2024-03-22; latest print Q1 FY24 (March 14)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Digital Media                 $ 15.67  $15.67  $22.09    +0.00    +6.42
+    +10.7% revenue in FY23
+  Digital Experience            $  5.39  $ 5.39  $ 7.60    +0.00    +2.21
+    +10.7% revenue in FY23
+  Publishing and Advertising    $  0.33  $ 0.33  $ 0.47    +0.00    +0.14
+    -12.3% revenue in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 21.39  $21.39  $30.16    +0.00    +8.77
+  FY2024E = FY23 $19.409B × (1 + 10.2%: FY24 revenue growth target (9.7-10.8% on FY23's $19.409B, Q4 FY23 release)); split pro rata to FY23 segment revenue (FY2023 10-K)
+  Q1 FY24 (March 14): revenue $5.182B +11.3% YoY (+2.7% QoQ); deferred revenue $6.110B +11.6%; R&D + S&M + G&A +7.5%;
+  gross margin 88.61% (+81.6bp); operating margin 17.50% (-1656.8bp); EPS $1.36 vs $2.71
+  Revenue: revenue $5,182.0M vs $4,655.0M a year earlier, $5,048.0M the quarter before; deferred revenue $6,110.0M (2024-03-01) vs $5,477.0M a year earlier, current and long-term (the balance sheets); GAAP diluted EPS $1.36 vs $2.71; diluted shares 456.0M; the quarter's operating income carries the $1,000 million acquisition termination fee paid to Figma (its own statement line; the opex signal's R&D, sales and marketing and G&A exclude it): 'Acquisition termination fee | 1,000 | —'; '(*) Associated with the Figma transaction, and includes deal costs, certain professional fees and the termination fee' (the non-GAAP reconciliation)
+  Q2 FY24 outlook: Q2 FY24 revenue $5,250-5,300M ('Total revenue | $5.25 billion to $5.30 billion') against Q2 FY23's $4,816.0M: +9% to +10% YoY; display only: 'Earnings per share1 | GAAP: $3.35 to $3.40 | Non-GAAP: $4.35 to $4.40'; FY24 targets (Q4 FY23 release, Q1 FY24 release): GAAP EPS $13.45-13.85 ('Earnings per share1 | GAAP: $13.45 to $13.85 | Non-GAAP: $17.60 to $18.00', Q4 FY23 release); non-GAAP, display only: 'Non-GAAP: $17.60 to $18.00'; revenue growth 9.7-10.8% ('Total revenue | $21.30 billion to $21.50 billion', Q4 FY23 release; the segment bridge only); no fiscal-year target in this release: the Q4 FY23 release's FY2024 targets stand, as published (they predate the termination of the Figma merger agreement of 2023-12-18 (AD134) and its $1 billion fee, booked in this quarter; no filing revises them until the Q2 FY24 release); no FY24 margin target in numbers, so no guided step
+
+  FY2024E EPS check:  $21.390B × 35.0% pre-tax × (1−20.2%) ÷ 0.456B  =  $13.11  (FY2024E EPS, guide midpoint ($13.45-13.85, Q4 FY23 release))
+  FY2026E BEAR check: $21.390B × 35.0% ÷ 0.446B  =  $13.42  (scenario $11.68)
+  FY2026E BULL check: $30.160B × 35.4% ÷ 0.446B  =  $19.14  (scenario $27.21)
+  Every 1pp of pre-tax margin ≈ $0.374 EPS ≈ $16.73/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-5.0%    ≥15.0%    ≥31.0%    +11.3%  ◦ BASE  ██░░
+  Deferred revenue growth               -49.0%   ≥-11.0%    ≥27.0%   ≥141.0%    +11.6%  ◦ BASE  ██░░
+  Gross margin change                 -1240.0bp  ≥-560.0bp  ≥120.0bp  ≥410.0bp   +81.6bp  ◦ BASE  ██░░
+  Opex growth less revenue             +29.0pp   ≤15.0pp    ≤1.0pp  ≤-12.0pp    -3.8pp  ▲ BULL  ███░
+  Operating margin change             -3440.0bp  ≥-1560.0bp  ≥310.0bp  ≥1160.0bp  -1656.8bp  ⚠ BEAR  █░░░
+  Generative AI: net effect on subscription seats    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   1.47 / 4.00  (back-solved from $499.52 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.15  →  Gap +0.68  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenue +10.2%, gross margin 87.9%; Q1 deferred revenue +11.6% YoY  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 36.6x FY24E vs a 44.7x 10-yr median (18th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q2 FY24 revenue target (Q1 FY24 release) +9-10% vs a 22.1% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and short-term investments $6.820B (Q1 FY24), debt $2,138.0M (the balance sheet's long-term 'Debt' line), FY23 free cash flow $6.942B (net cash provided by operating activities $7,302.0M less purchases of property and equipment $360.0M), no dividend  (+0.30 × 15%  =  +0.045)
+    +  Generative AI: Adobe builds generative AI (Adobe Firefly) into its own products  (+0.20 × 10%  =  +0.020)
+    -  AI competition (FY2023 10-K): companies offering text-to-image generative AI that may compete directly with its creative offerings  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +11.3%    -25.0%  -36.3%  Creative and document software sales …
+  Deferred revenue growth               +11.6%    -49.0%  -60.6%  Maintenance and upgrade plans stop gr…
+  Gross margin change                  +81.6bp  -1240.0bp  -1321.6bp  Hosted services, OEM royalties or amo…
+  Opex growth less revenue              -3.8pp   +29.0pp  +32.8pp  R&D, sales and marketing and G&A do n…
+  Operating margin change             -1656.8bp  -3440.0bp  -1783.2bp  Operating leverage works in reverse
+  Generative AI: net effect on subscription seats    +2.0/4    +1.0/4  -1.0/4  Customers move creative and document …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$554.05  (model)  /  $376.10 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: revenue went from +11.6% (Q4 FY23) to +11.3% YoY (Q1 FY24), +2.7% on the quarter before;
+  the bear case needs deferred revenue (+11.6% YoY now) and the operating
+  margin (-1656.8bp now) giving way. A slowdown shows up in the next quarter's revenue target first, then in
+  deferred revenue and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $13.65  (FY2024E EPS, guide midpoint ($13.45-13.85, Q4 FY23 release))
+  Min viable P/E at panic:          30x  [median of calendar-year P/E lows: 2014 56.2x, 2015 38.3x, 2016 30.0x, 2017 30.6x, 2018 34.2x, 2019 27.9x, 2020 26.3x, 2021 42.0x, 2022 27.2x, 2023 27.1x, 2024 36.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $409.50/share
+  Current $499.52 vs Updated EPP $409.50:  +22%  moderate distance to floor
+  Bear $376.10 vs Updated EPP $409.50:  -8%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -5.0      -16.3   BASE floor (vs +11 now)
+  Deferred revenue growth                      -11.0      -22.6   BASE floor (vs +12 now)
+  Gross margin change                         -560.0     -641.6   BASE floor (vs +82 now)
+  Opex growth less revenue                      15.0      +18.8   BASE floor (vs -4 now)
+  Operating margin change                    -1560.0      +96.8   BASE floor (vs -1657 now)
+  Generative AI: net effect on subscription seats             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $13.65 × (1+8.6%)² = $16.11
+  At 44x P/E (conservative):  $708.92/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $708.92  (▲209.40 from $499.52)
+  Conservative total return:  +42% over 2yr  = +21%/yr
+
+  At 36.6x the multiple is already near its 44x median, so the conservative
+  case is a growth question: breakeven at 44x needs FY2026E EPS of $11.35,
+  i.e. -8.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $331.89  –  $638.25  (at 55th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         34% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.72
+  1-sigma range (1yr):  $328.68  –  $670.36  ($499.52 ± 34%)
+  2-sigma range (1yr):  $157.85  –  $841.19
+  ────────────────────────────────────────────────────────────
+  Bear $376.10 requires:  ~0.7σ price move  (within normal vol range)
+  A software company priced on its growth: the stock is +49% off its May
+  low (52 weeks) while revenue went from +11.6% (Q4 FY23) to +11.3% YoY (Q1 FY24), +2.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       11.68   32.2x  $ 376.10    17.6%     55.6%   -38.0pp  EPS -7.5%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE       16.71   44.7x  $ 746.94    61.5%     33.1%   +28.3pp  EPS +10.6%/yr (Q2 FY24 target YoY + margin + buyback); P/E at its 10-yr median
+  BULL       27.21   51.6x  $1,404.04    17.6%      9.5%    +8.1pp  EPS +41.2%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      59.75   66.4x  $3,967.40     3.3%      1.8%    +1.5pp  EPS +109.2%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $904.45  /  Market EV: $661.04  /  Current: $499.52
+  Conservative EV (2yr, ④): $708.92 + $0.00 divs = $708.92 total value
+  Downside (→ Bear $376.10): 24.7%   Upside (→ Bull $1404.04): 181.1%   Ratio B 0.14x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $499.52 the market needs $660.62 in two years —
+  at or below the BASE case. That is a market composite of 1.47 against a model
+  read of 2.15: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.14x     +22%    +0.68  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.03x     +22%    +1.15  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.21x     +22%    +0.51  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.12x     +22%    +0.72  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.16x     +22%    +0.64  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.14x     +22%    +0.98  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.14x     +11%    +0.68  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.14x     +22%    +0.79  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY24 print (June) — revenue against the Q2 FY24 revenue target (Q1 FY24 release): +9-10% YoY
+  (2) Deferred revenue — +11.6% YoY in Q1 FY24: maintenance and upgrade plans billed ahead of revenue
+  (3) The FY24 EPS target — $13.45-13.85 GAAP (Q4 FY23 release)
+  (4) Operating expenses — R&D, sales and marketing and G&A +7.5% against revenue +11.3% in Q1 FY24 (-3.8pp)
+  (5) Capital structure at 37x — repurchases $4.40B in FY23 (repurchases of common stock, the cash flows); no dividend
+  ◉ BUY  |  EPP floor $409.50  |  ADD below ~$634.90  |  TRIM above $1,404.04
+════════════════════════════════════════════════════════════════════════
+

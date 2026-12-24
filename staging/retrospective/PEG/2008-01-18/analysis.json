@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PEG",
+ "company": "Public Service Enterprise Group Incorporated",
+ "as_of": "2008-01-18",
+ "price_date": "2008-01-18",
+ "price": 94.44,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); energy holding company signals with Public Service Enterprise Group's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'PSEG is an energy company with a diversified business mix.' 'As the competitive portion of PSEG’s business has grown, the resulting financial risks and rewards have become greater, causing financial requirements to change and increasing the volatility of earnings and cash flows.' (the FY2006 10-K's own words; no PSEG 10-K of FY2006 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an energy holding company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'PSEG is an energy company with a diversified business mix.' 'As the competitive portion of PSEG’s business has grown, the resulting financial risks and rewards have become greater, causing financial requirements to change and increasing the volatility of earnings and cash flows.' (the FY2006 10-K's own words; no PSEG 10-K of FY2006 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an energy holding company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 50.92x; +62% to EPP floor; model-vs-market gap -0.42; conservative 2yr -18%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 50.92,
+  "ratio_b_fmt": "50.92x",
+  "epp": 58.3,
+  "epp_gap_pct": 62.0,
+  "epp_adj": -0.1,
+  "proxy_composite": 3.05,
+  "sca": 0.004,
+  "adj_composite": 2.954,
+  "market_composite": 3.37,
+  "adj_gap": -0.42,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -18.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.47,
+    "pe": 10.3,
+    "price": 15,
+    "desc": "EPS -47.3%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.78,
+    "pe": 13.1,
+    "price": 76,
+    "desc": "EPS +4.5%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.83,
+    "pe": 16.5,
+    "price": 96,
+    "desc": "EPS +4.9%/yr (FY97-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.85,
+    "pe": 18.1,
+    "price": 160,
+    "desc": "EPS +29.2%/yr (best 2-yr run FY97-FY06, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 50.92,
+   "epp_gap_pct": 62.0,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 6.7,
+   "epp_gap_pct": 62.0,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 62.0,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 17.2,
+   "epp_gap_pct": 62.0,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 62.0,
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 50.92,
+   "epp_gap_pct": 62.0,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 50.92,
+   "epp_gap_pct": 27.3,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 50.92,
+   "epp_gap_pct": 62.0,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PEG (retrospective, 2008-01-18) ✕ AVOID — Ratio B 50.92x (84.1% downside to Bear $15 / +1.7% upside to Bull $96) | Adj composite 2.95 vs market 3.37: gap -0.42 [MODESTLY OVERVALUED] | +62% above the EPP floor $58 (11x FY07E $5.30) | Conservative 2-yr case: -18.3% total (-9.1%/yr) | At 17.8x FY07E the 15% hurdle price $125 sits above the BULL case; PSEG Power earnings +64.9% and PSE&G earnings +23.3% in Q3 2007, forward revenues +5.4% (no FY07 revenue guide, Q3 2007 revenue growth (the release's consolidating statement of operations)); no theme in the registry is live for an energy holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PG9",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 21:56 ET, after the close: counts from 2007-02-28",
+   "title": "Public Service Enterprise Group FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041307001699/0000930413-07-001699.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 revenue and the 2005-2006 operating margin changes; 2002's EPS; the 'why'"
+  },
+  {
+   "id": "PG2",
+   "published": "2000-02-28",
+   "filed": "filed 2000-02-28 (EDGAR gives the filing date only)",
+   "title": "Public Service Enterprise Group FY1999 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000095011000000138/0000950110-00-000138.txt",
+   "supports": "rule T: the 1998 operating margin change (statements of income 1997-1999); 1997's diluted shares"
+  },
+  {
+   "id": "PG3",
+   "published": "2001-03-06",
+   "filed": "filed 2001-03-06 (EDGAR gives the filing date only)",
+   "title": "Public Service Enterprise Group FY2000 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000095011001000215/0000950110-01-000215.txt",
+   "supports": "rule T: 1997 revenue (selected data 1996-2000) and the 1999 operating margin change (statements 1998-2000); 1998's shares"
+  },
+  {
+   "id": "PG4",
+   "published": "2002-03-04",
+   "filed": "filed 2002-03-04 (EDGAR gives the filing date only)",
+   "title": "Public Service Enterprise Group FY2001 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000095013602000584/0000950136-02-000584.txt",
+   "supports": "rule T: 1998 revenue (selected data 1997-2001) and the 2000 operating margin change; 1997's EPS and revenue, 1999's shares (the latest filing reporting each)"
+  },
+  {
+   "id": "PG5",
+   "published": "2003-02-27",
+   "filed": "accepted 2003-02-26 16:16 ET, after the close: counts from 2003-02-27",
+   "title": "Public Service Enterprise Group FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000120677403000082/0001206774-03-000082.txt",
+   "supports": "rule T: 1999 revenue and the 2001 operating margin change; 1998's EPS and revenue, 2000's shares"
+  },
+  {
+   "id": "PG6",
+   "published": "2004-02-26",
+   "filed": "accepted 2004-02-25 17:20 ET, after the close: counts from 2004-02-26",
+   "title": "Public Service Enterprise Group FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000095011704000775/0000950117-04-000775.txt",
+   "supports": "rule T: 2000 revenue and the 2002 operating margin change; 1999's EPS and revenue, 2001's shares"
+  },
+  {
+   "id": "PG7",
+   "published": "2005-03-01",
+   "filed": "accepted 2005-02-28 21:58 ET, after the close: counts from 2005-03-01",
+   "title": "Public Service Enterprise Group FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000095011705000790/0000950117-05-000790.txt",
+   "supports": "rule T: 2001 revenue and the 2003 operating margin change; 2000's EPS and revenue, 2002's shares"
+  },
+  {
+   "id": "PG8",
+   "published": "2006-02-28",
+   "filed": "accepted 2006-02-27 21:55 ET, after the close: counts from 2006-02-28",
+   "title": "Public Service Enterprise Group FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000095011706000927/0000950117-06-000927.txt",
+   "supports": "rule T: 2002 revenue and the 2004 operating margin change; 2001's EPS and revenue, 2003's shares"
+  },
+  {
+   "id": "PG13",
+   "published": "2005-02-04",
+   "filed": "accepted 2005-02-03 17:22 ET, after the close: counts from 2005-02-04",
+   "title": "PSEG Q4 2004 and full-year earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000095011705000460/0000950117-05-000460.txt",
+   "supports": "the company's EPS for 2003 (income from continuing operations, no item excluded); PSE&G's and PSEG Power's earnings 2003-2004 (rule T)"
+  },
+  {
+   "id": "PG14",
+   "published": "2006-02-03",
+   "filed": "accepted 2006-02-02 17:21 ET, after the close: counts from 2006-02-03",
+   "title": "PSEG Q4 2005 and full-year earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000095011706000460/0000950117-06-000460.txt",
+   "supports": "the company's operating EPS for 2004; PSE&G's and PSEG Power's operating earnings 2004-2005 (rule T)"
+  },
+  {
+   "id": "PG15",
+   "published": "2007-02-01",
+   "filed": "accepted 2007-01-31 17:10 ET, after the close: counts from 2007-02-01",
+   "title": "PSEG Q4 2006 and full-year earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041307000854/0000930413-07-000854.txt",
+   "supports": "the company's operating EPS for 2005 and 2006; PSE&G's and PSEG Power's operating earnings 2005-2006 (rule T)"
+  },
+  {
+   "id": "PG16",
+   "published": "2007-08-02",
+   "filed": "accepted 2007-08-01 17:04 ET, after the close: counts from 2007-08-02",
+   "title": "PSEG Q2 2007 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041307006377/0000930413-07-006377.txt",
+   "supports": "the Q2 2007 print and its operating EPS guidance"
+  },
+  {
+   "id": "PG17",
+   "published": "2007-11-02",
+   "filed": "accepted 2007-11-01 17:30 ET, after the close: counts from 2007-11-02",
+   "title": "PSEG Q3 2007 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041307008340/0000930413-07-008340.txt",
+   "supports": "the Q3 2007 print and its operating EPS guidance"
+  },
+  {
+   "id": "PG27",
+   "published": "2007-11-02",
+   "filed": "accepted 2007-11-01 21:53 ET, after the close: counts from 2007-11-02",
+   "title": "Public Service Enterprise Group Q3 2007 10-Q (condensed consolidated statements of operations)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041307008345/0000930413-07-008345.txt",
+   "supports": "the Q3 2007 quarter's dividends paid per share"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-01-18",
+   "title": "Yahoo Finance daily prices, Public Service Enterprise Group Incorporated common stock (NYSE: PEG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PEG/history",
+   "supports": "close $94.44 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-01-20"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

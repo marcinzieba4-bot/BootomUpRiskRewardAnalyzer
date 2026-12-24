@@ -1,0 +1,286 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "FISV",
+ "company": "Fiserv, Inc.",
+ "as_of": "2025-03-07",
+ "price_date": "2025-03-07",
+ "price": 218.04,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); financial-institution processor signals with Fiserv's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Fiserv, Inc. is a leading global provider of payments and financial services technology solutions.' (the FY2024 10-K's own words); the FY2024 10-K does not use the word cyclical: DURABLE (the MU, CAT and TMO rule; label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; GENAI (from 2022-11-30), scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility'; GLP1 (from 2023-08-08), scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; ECOMMERCE: out of scope: Fiserv is a payments and financial services technology provider, not a physical retailer, mall, grocer or distributor; the FY2024 10-K names e-commerce as a service Fiserv itself provides ('account processing and digital banking solutions; card issuer processing and network services; payments; e-commerce; merchant acquiring and processing; and the Clover® cloud-based point-of-sale'), which serves online and physical sales alike; STREAMING: out of scope: Fiserv owns no linear TV network or pay-TV bundle; the FY2024 10-K does not use the words streaming, television or cord-cutting; ENERGY_TRANSITION: out of scope: Fiserv holds no oil, gas or coal reserves and no refining; the FY2024 10-K does not use the words climate, greenhouse, carbon, oil or fossil; EV: out of scope: Fiserv makes no vehicles, powertrains or auto parts and sells no fuel; the FY2024 10-K does not use the words electric vehicle; CRYPTO: in scope (Fiserv processes payments and runs debit networks for banks and merchants) but off the watch list: the FY2024 10-K does not use the words crypto, cryptocurrency, stablecoin, digital currency, digital asset, blockchain, distributed ledger or bitcoin (the SCHW and MNST rule: no filing names it); GENAI: in scope (its scope names IT services and BPO hours, which covers Fiserv's outsourced account and transaction processing for financial institutions: the OFFSHORE and CLOUD reading, the IBM encoding) and on the watch list, not company-acknowledged: the FY2024 10-K names artificial intelligence as Fiserv's own tool ('We currently use AI in a variety of ways, including to enable higher quality customer service experiences, platform analytics, and fraud mitigation across a number of solutions.') and as part of the pace of technological change ('If we fail to keep pace with technological change, including as a result of artificial intelligence, we could lose clients or have trouble attracting new clients, and our ability to grow may be limited.') that competitors may adopt faster ('In addition, our competitors and other third parties may incorporate artificial intelligence into their products and offerings more quickly or more successfully than us, which could impair our ability to compete effectively and adversely affect our results of operations.'), never as a substitute for the processing it sells or as a shift of its clients' work away from it; label only, no factor; GLP1: out of scope: Fiserv sells no snacks, beverages or medical devices; the FY2024 10-K does not use the words GLP-1, obesity or weight-loss",
+  "theme_watch": [
+   {
+    "theme": "OFFSHORE",
+    "status": "live, in scope; not company-acknowledged; no market read",
+    "reason": "Live from 2004-11-05 and scoped to Western consulting, systems integration and outsourcing, which covers Fiserv's outsourced account and transaction processing for financial institutions; the FY2024 10-K does not use the word offshore and names no offshore or Indian provider among its competitors (the sentence that named Infosys Ltd. in the FY2017-FY2020 10-Ks now names none: 'In addition, we compete with vendors that offer similar transaction processing products and services to financial institutions.'). No dated evidence shows the market pricing offshore substitution for Fiserv."
+   },
+   {
+    "theme": "CLOUD",
+    "status": "live, in scope; not company-acknowledged; no market read",
+    "reason": "Live from 2012-10-30 and scoped to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, which covers Fiserv's account and transaction processing hosted in its own data centers for financial institutions; the FY2024 10-K names cloud only as Fiserv's own offering or delivery ('account processing and digital banking solutions; card issuer processing and network services; payments; e-commerce; merchant acquiring and processing; and the Clover® cloud-based point-of-sale'), never as a competitor or a shift away from its hosted processing (its competitors: 'Our principal competitors include other large, integrated providers of financial services technology and payment systems, data processing affiliates of large companies, processing centers owned or operated as user cooperatives, financial institutions, merchant acquirers, ISOs, ISVs, payments companies and payment network operators.'). No dated evidence shows the market pricing cloud substitution for Fiserv."
+   },
+   {
+    "theme": "GENAI",
+    "status": "live, in scope; not company-acknowledged; no market read",
+    "reason": "Live from 2022-11-30 and scoped to generative AI substituting software seats, IT services and BPO hours, which covers Fiserv's outsourced account and transaction processing for financial institutions; the FY2024 10-K names artificial intelligence as Fiserv's own tool ('We currently use AI in a variety of ways, including to enable higher quality customer service experiences, platform analytics, and fraud mitigation across a number of solutions.') and as part of the pace of technological change ('If we fail to keep pace with technological change, including as a result of artificial intelligence, we could lose clients or have trouble attracting new clients, and our ability to grow may be limited.') that competitors may adopt faster ('In addition, our competitors and other third parties may incorporate artificial intelligence into their products and offerings more quickly or more successfully than us, which could impair our ability to compete effectively and adversely affect our results of operations.'), never as a substitute for the processing it sells or as a shift of its clients' work away from it. No dated evidence shows the market pricing AI substitution for Fiserv."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Fiserv, Inc. is a leading global provider of payments and financial services technology solutions.' (the FY2024 10-K's own words); the FY2024 10-K does not use the word cyclical: DURABLE (the MU, CAT and TMO rule; label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; GENAI (from 2022-11-30), scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility'; GLP1 (from 2023-08-08), scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; ECOMMERCE: out of scope: Fiserv is a payments and financial services technology provider, not a physical retailer, mall, grocer or distributor; the FY2024 10-K names e-commerce as a service Fiserv itself provides ('account processing and digital banking solutions; card issuer processing and network services; payments; e-commerce; merchant acquiring and processing; and the Clover® cloud-based point-of-sale'), which serves online and physical sales alike; STREAMING: out of scope: Fiserv owns no linear TV network or pay-TV bundle; the FY2024 10-K does not use the words streaming, television or cord-cutting; ENERGY_TRANSITION: out of scope: Fiserv holds no oil, gas or coal reserves and no refining; the FY2024 10-K does not use the words climate, greenhouse, carbon, oil or fossil; EV: out of scope: Fiserv makes no vehicles, powertrains or auto parts and sells no fuel; the FY2024 10-K does not use the words electric vehicle; CRYPTO: in scope (Fiserv processes payments and runs debit networks for banks and merchants) but off the watch list: the FY2024 10-K does not use the words crypto, cryptocurrency, stablecoin, digital currency, digital asset, blockchain, distributed ledger or bitcoin (the SCHW and MNST rule: no filing names it); GENAI: in scope (its scope names IT services and BPO hours, which covers Fiserv's outsourced account and transaction processing for financial institutions: the OFFSHORE and CLOUD reading, the IBM encoding) and on the watch list, not company-acknowledged: the FY2024 10-K names artificial intelligence as Fiserv's own tool ('We currently use AI in a variety of ways, including to enable higher quality customer service experiences, platform analytics, and fraud mitigation across a number of solutions.') and as part of the pace of technological change ('If we fail to keep pace with technological change, including as a result of artificial intelligence, we could lose clients or have trouble attracting new clients, and our ability to grow may be limited.') that competitors may adopt faster ('In addition, our competitors and other third parties may incorporate artificial intelligence into their products and offerings more quickly or more successfully than us, which could impair our ability to compete effectively and adversely affect our results of operations.'), never as a substitute for the processing it sells or as a shift of its clients' work away from it; label only, no factor; GLP1: out of scope: Fiserv sells no snacks, beverages or medical devices; the FY2024 10-K does not use the words GLP-1, obesity or weight-loss. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.15x; +69% to EPP floor; model-vs-market gap -0.17; conservative 2yr -24%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.15,
+  "ratio_b_fmt": "1.15x",
+  "epp": 129.12,
+  "epp_gap_pct": 68.9,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.15,
+  "sca": 0.113,
+  "adj_composite": 2.163,
+  "market_composite": 2.33,
+  "adj_gap": -0.17,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -24.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.91,
+    "pe": 22.3,
+    "price": 43,
+    "desc": "EPS -40.4%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.37,
+    "pe": 27.2,
+    "price": 173,
+    "desc": "EPS +8.8%/yr (FY25 organic growth guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.16,
+    "pe": 51.7,
+    "price": 370,
+    "desc": "EPS +15.3%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 15.03,
+    "pe": 67.5,
+    "price": 1015,
+    "desc": "EPS +67.1%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 68.9,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -24.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.65,
+   "epp_gap_pct": 68.9,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -24.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 68.9,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.07,
+   "epp_gap_pct": 68.9,
+   "adj_gap": -0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -24.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.26,
+   "epp_gap_pct": 68.9,
+   "adj_gap": -0.2,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -24.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 68.9,
+   "adj_gap": 0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -24.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 50.1,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -24.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 68.9,
+   "adj_gap": -0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -24.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "FI (retrospective, 2025-03-07) ◐ WATCHLIST — Ratio B 1.15x (80.3% downside to Bear $43 / +69.7% upside to Bull $370) | Adj composite 2.16 vs market 2.33: gap -0.17 [FAIRLY VALUED] | +69% above the EPP floor $129 (24x FY25E $5.38) | Conservative 2-yr case: -24.0% total (-12.0%/yr) | At 40.5x FY25E the 15% hurdle price $288 sits between the BASE and BULL cases; processing and services revenues +5.8% and EPS +13.1% (GAAP, continuing) in Q4 2024, forward revenues +10-12% (FY25 organic revenue growth guide); offshore delivery is live and in scope for Fiserv's outsourcing, but its 10-K names no offshore competitor; no dated evidence; public cloud is live and in scope for its hosted processing, but its 10-K names cloud only as its own offering; no dated evidence; generative AI is live and in scope for its outsourced processing, but its 10-K names AI only as its own tool and a pace of change; no dated evidence.",
+ "sources": [
+  {
+   "id": "FV91",
+   "published": "2025-02-20",
+   "filed": "accepted 2025-02-20 07:34 ET, before the open: public from 2025-02-20",
+   "title": "Fiserv FY2024 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835425000047/0000798354-25-000047.txt",
+   "supports": "the statements of income and cash flows (three years; Item 6 reserved) and the segment note; history vintage"
+  },
+  {
+   "id": "FV69",
+   "published": "2020-02-28",
+   "filed": "accepted 2020-02-27 17:10 ET, after the close: counts from 2020-02-28",
+   "title": "Fiserv FY2019 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835420000006/0000798354-20-000006.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV70",
+   "published": "2021-02-26",
+   "filed": "accepted 2021-02-26 07:28 ET, before the open: public from 2021-02-26",
+   "title": "Fiserv FY2020 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835421000004/0000798354-21-000004.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV88",
+   "published": "2022-02-24",
+   "filed": "accepted 2022-02-24 08:40 ET, before the open: public from 2022-02-24",
+   "title": "Fiserv FY2021 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835422000004/0000798354-22-000004.txt",
+   "supports": "the statements of income and cash flows (three years; Item 6 reserved) and the segment note; history vintage"
+  },
+  {
+   "id": "FV89",
+   "published": "2023-02-23",
+   "filed": "accepted 2023-02-23 07:33 ET, before the open: public from 2023-02-23",
+   "title": "Fiserv FY2022 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835423000004/0000798354-23-000004.txt",
+   "supports": "the statements of income and cash flows (three years; Item 6 reserved) and the segment note; history vintage"
+  },
+  {
+   "id": "FV90",
+   "published": "2024-02-22",
+   "filed": "accepted 2024-02-22 06:52 ET, before the open: public from 2024-02-22",
+   "title": "Fiserv FY2023 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835424000037/0000798354-24-000037.txt",
+   "supports": "the statements of income and cash flows (three years; Item 6 reserved) and the segment note; history vintage"
+  },
+  {
+   "id": "FV67",
+   "published": "2018-02-23",
+   "filed": "accepted 2018-02-22 17:17 ET, after the close: counts from 2018-02-23",
+   "title": "Fiserv FY2017 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835418000005/0000798354-18-000005.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV68",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-21 17:08 ET, after the close: counts from 2019-02-22",
+   "title": "Fiserv FY2018 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835419000005/0000798354-19-000005.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV107",
+   "published": "2025-02-05",
+   "filed": "accepted 2025-02-05 07:13 ET, before the open: public from 2025-02-05",
+   "title": "Fiserv Q4 2024 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835425000018/0000798354-25-000018.txt",
+   "supports": "Q4 2024: processing and services and total revenue, operating income, pre-tax income, diluted EPS and shares, organic revenue growth, the full year, the outlook"
+  },
+  {
+   "id": "FV106",
+   "published": "2024-10-22",
+   "filed": "accepted 2024-10-22 07:15 ET, before the open: public from 2024-10-22",
+   "title": "Fiserv Q3 2024 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835424000188/0000798354-24-000188.txt",
+   "supports": "Q3 2024: processing and services and total revenue, operating income, pre-tax income, diluted EPS and shares, organic revenue growth, the outlook"
+  },
+  {
+   "id": "FV93",
+   "published": "2023-05-26",
+   "filed": "accepted 2023-05-25 16:07 ET, after the close: counts from 2023-05-26",
+   "title": "Fiserv 8-K: transfer of the listing of the common stock from Nasdaq to the NYSE (Items 3.01 and 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312523154199/0001193125-23-154199.txt",
+   "supports": "the listing of the common stock on the NYSE under the symbol FI from the market open on or about 2023-06-07"
+  },
+  {
+   "id": "FV45",
+   "published": "2013-12-04",
+   "filed": "accepted 2013-12-03 16:27 ET, after the close: counts from 2013-12-04",
+   "title": "Fiserv 8-K: amendment to the articles effecting a two-for-one stock split (Item 5.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312513460615/0001193125-13-460615.txt",
+   "supports": "the two-for-one split of the common stock"
+  },
+  {
+   "id": "FV66",
+   "published": "2018-02-28",
+   "filed": "accepted 2018-02-27 17:02 ET, after the close: counts from 2018-02-28",
+   "title": "Fiserv 8-K: amendment to the articles effecting a two-for-one stock split (Item 5.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312518061085/0001193125-18-061085.txt",
+   "supports": "the two-for-one split of the common stock"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-03-07",
+   "title": "Yahoo Finance daily prices, Fiserv, Inc. common stock (NYSE: FI) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/FISV/history",
+   "supports": "close $218.04 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2015-03-09 (on AS_OF's share basis, after the 2001 three-for-two split, as every per-share fact is, and after the 2013 two-for-one split, every earlier per-share fact restated to it)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}

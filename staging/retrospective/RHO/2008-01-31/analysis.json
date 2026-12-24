@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RHO",
+ "company": "Roche Holding Ltd",
+ "as_of": "2008-01-31",
+ "price_date": "2008-01-31",
+ "price": 215.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); drug and diagnostics signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'except for CellCept, none of our major products is facing patent expiry over the next several years' (Annual Report 2007), which nowhere calls the business cyclical; no disruption theme in the registry is live for a drug and diagnostics company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'except for CellCept, none of our major products is facing patent expiry over the next several years' (Annual Report 2007), which nowhere calls the business cyclical; no disruption theme in the registry is live for a drug and diagnostics company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.12x; -29% to EPP floor; model-vs-market gap +1.93; conservative 2yr +99%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.12,
+  "ratio_b_fmt": "0.12x",
+  "epp": 301.32,
+  "epp_gap_pct": -28.6,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.75,
+  "sca": 0.334,
+  "adj_composite": 3.284,
+  "market_composite": 1.35,
+  "adj_gap": 1.93,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 98.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.77,
+    "pe": 21.9,
+    "price": 170,
+    "desc": "EPS -16.5%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 13.55,
+    "pe": 32.6,
+    "price": 442,
+    "desc": "EPS +10.2%/yr (full year 2007 in local currencies + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 13.55,
+    "pe": 42.7,
+    "price": 579,
+    "desc": "EPS +10.2%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 20.59,
+    "pe": 50.6,
+    "price": 1042,
+    "desc": "EPS +35.8%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -28.6,
+   "adj_gap": 1.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -28.6,
+   "adj_gap": 2.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": -28.6,
+   "adj_gap": 1.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.1,
+   "epp_gap_pct": -28.6,
+   "adj_gap": 1.96,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.14,
+   "epp_gap_pct": -28.6,
+   "adj_gap": 1.89,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -28.6,
+   "adj_gap": 2.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -35.8,
+   "adj_gap": 1.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -28.6,
+   "adj_gap": 2.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "RHO (retrospective, 2008-01-31) ◉ BUY — Ratio B 0.12x (20.9% downside to Bear CHF 170 / +169.3% upside to Bull CHF 579) | Adj composite 3.28 vs market 1.35: gap +1.93 [UNDERVALUED] | -29% above the EPP floor CHF 301 (27x FY08E CHF 11.16) | Conservative 2-yr case: +98.9% total (+49.4%/yr) | At 19.3x FY08E the 15% hurdle price CHF 284 sits at or below the BASE case; sales +10.2% in local currencies in the full year 2007, forward revenues +10.2% (no FY08 sales outlook in numbers, sales growth in local currencies in the full year 2007); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "RH9",
+   "published": "2008-01-30",
+   "filed": "released 2008-01-30 with the annual results, so used from the next trading day",
+   "title": "Roche Annual Report 2007 (Business Report and Finance Report)",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2007.pdf",
+   "supports": "2007 results, ten-year overview, dividend, 2008 outlook, share prices"
+  },
+  {
+   "id": "RH1",
+   "published": "2000-05-09",
+   "filed": "dated by the annual general meeting of 9 May 2000 it was presented to, the latest day it can have been published",
+   "title": "Roche Annual Report 1999",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_1999.pdf",
+   "supports": "1997-1999 results before special items, share prices"
+  },
+  {
+   "id": "RH2",
+   "published": "2001-04-03",
+   "filed": "dated by the annual general meeting of 3 April 2001 it was presented to, the latest day it can have been published",
+   "title": "Roche Annual Report 2000",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2000.pdf",
+   "supports": "1999-2000 results on an adjusted basis, share prices before and after the Givaudan spin-off"
+  },
+  {
+   "id": "RH3",
+   "published": "2003-04-01",
+   "filed": "dated by the annual general meeting of 1 April 2003 it was presented to, the latest day it can have been published",
+   "title": "Roche Annual Report 2002",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2002.pdf",
+   "supports": "2001-2002 results on an adjusted basis"
+  },
+  {
+   "id": "RH4",
+   "published": "2004-04-06",
+   "filed": "dated by the annual general meeting of 6 April 2004 it was presented to, the latest day it can have been published",
+   "title": "Roche Annual Report 2003",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2003.pdf",
+   "supports": "2003 results, share prices"
+  },
+  {
+   "id": "RH5",
+   "published": "2006-02-27",
+   "filed": "dated by the annual general meeting of 27 February 2006 it was presented to, the latest day it can have been published",
+   "title": "Roche Finance Report 2005",
+   "url": "https://assets.cwp.roche.com/f/126832/4ff92c8f51/fb05e.pdf",
+   "supports": "2004-2005 results before exceptional items"
+  },
+  {
+   "id": "RH6",
+   "published": "2007-03-05",
+   "filed": "dated by the annual general meeting of 5 March 2007 it was presented to, the latest day it can have been published",
+   "title": "Roche Annual Report 2006 (Business Report and Finance Report)",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2006.pdf",
+   "supports": "ten-year overview, 2006 results, share prices"
+  },
+  {
+   "id": "RH15",
+   "published": "2008-01-23",
+   "filed": "filed with the SEC on 2008-01-22, so used from the next trading day",
+   "title": "Roche media release on the Ventana merger agreement (SEC, Schedule TO exhibit (a)(5)(xvii))",
+   "url": "https://www.sec.gov/Archives/edgar/data/889131/000095010308000100/dp08279_ex-a5xvii.htm",
+   "supports": "Ventana offer price"
+  },
+  {
+   "id": "W0",
+   "published": "2008-01-31",
+   "title": "Yahoo Finance daily prices, RO.SW (SIX Swiss Exchange, Swiss francs) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/RO.SW/history",
+   "supports": "close CHF 215.00 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

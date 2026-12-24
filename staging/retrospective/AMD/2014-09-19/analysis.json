@@ -1,0 +1,222 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMD",
+ "company": "Advanced Micro Devices, Inc.",
+ "as_of": "2014-09-19",
+ "price_date": "2014-09-19",
+ "price": 3.81,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with AMD's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a global semiconductor company with facilities around the world.' 'Intel Corporation’s dominance of the microprocessor market and its aggressive business practices may limit our ability to compete effectively.' 'The semiconductor industry is highly cyclical and has experienced severe downturns that have materially adversely affected, and may continue to materially adversely affect, our business in the future.' The 10-K calls the semiconductor industry cyclical, not AMD's own business (the AVGO and MU reading: DURABLE, label only); no disruption theme in the registry is live for a microprocessor and graphics maker on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; the FY2013 10-K names cloud computing only as a market AMD's server processors serve: 'Servers are also used in cloud computing, which is a computing model where data, applications and services are delivered over the internet or an intranet.', the NVDA FY2013 and AVGO FY2012 reading), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are a global semiconductor company with facilities around the world.' 'Intel Corporation’s dominance of the microprocessor market and its aggressive business practices may limit our ability to compete effectively.' 'The semiconductor industry is highly cyclical and has experienced severe downturns that have materially adversely affected, and may continue to materially adversely affect, our business in the future.' The 10-K calls the semiconductor industry cyclical, not AMD's own business (the AVGO and MU reading: DURABLE, label only); no disruption theme in the registry is live for a microprocessor and graphics maker on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; the FY2013 10-K names cloud computing only as a market AMD's server processors serve: 'Servers are also used in cloud computing, which is a computing model where data, applications and services are delivered over the internet or an intranet.', the NVDA FY2013 and AVGO FY2012 reading), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.00x; -37% to EPP floor; model-vs-market gap +1.76; conservative 2yr +111%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.0,
+  "ratio_b_fmt": "-0.00x",
+  "epp": 6.03,
+  "epp_gap_pct": -36.8,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.5,
+  "sca": 0.28,
+  "adj_composite": 2.98,
+  "market_composite": 1.22,
+  "adj_gap": 1.76,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 111.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.67,
+    "pe": 5.9,
+    "price": 3.95,
+    "desc": "EPS +0.0%/yr (worst year FY04-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.58,
+    "pe": 12.6,
+    "price": 7.31,
+    "desc": "EPS -7.0%/yr (Q3 2014 guide YoY + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY12 ex-FY13 median"
+   },
+   "BULL": {
+    "eps": 0.89,
+    "pe": 51.4,
+    "price": 45.75,
+    "desc": "EPS +15.1%/yr (FY04-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.89,
+    "pe": 66.3,
+    "price": 59.01,
+    "desc": "EPS +15.1%/yr (no 2-yr run in FY04-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -36.8,
+   "adj_gap": 1.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -36.8,
+   "adj_gap": 1.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": -36.8,
+   "adj_gap": 1.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -36.8,
+   "adj_gap": 1.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -36.8,
+   "adj_gap": 1.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -36.8,
+   "adj_gap": 2.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -52.6,
+   "adj_gap": 1.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -36.8,
+   "adj_gap": 1.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "AMD (retrospective, 2014-09-19) ◉ BUY — Ratio B -0.00x (-3.7% downside to Bear $3.95 / +1100.8% upside to Bull $45.75) | Adj composite 2.98 vs market 1.22: gap +1.76 [UNDERVALUED] | -37% above the EPP floor $6.03 (9x FY14E $0.67) | Conservative 2-yr case: +111.0% total (+55.5%/yr) | At 5.7x FY14E the 15% hurdle price $5.04 sits at or below the BASE case; revenue +24.1% YoY in Q2 2014, forward revenues -2.4% to +3.6% (Q3 2014 revenue guide (Q2 2014 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AMD100",
+   "published": "2014-02-19",
+   "filed": "2014-02-18 16:56 ET, after the close",
+   "title": "AMD FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312514057240/d674550d10k.htm",
+   "supports": "the FY2013 history vintage (EPS, net revenue, diluted shares, margins, segments, cash flow, Items 1, 1A and 5)"
+  },
+  {
+   "id": "AMD70",
+   "published": "2014-01-22",
+   "filed": "2014-01-21 16:45 ET, after the close",
+   "title": "AMD Q4 2013 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312514016032/d661810dex991.htm",
+   "supports": "the Q4 2013 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  {
+   "id": "AMD71",
+   "published": "2014-04-21",
+   "filed": "2014-04-17 16:25 ET, after the close",
+   "title": "AMD Q1 2014 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312514147719/d712160dex991.htm",
+   "supports": "the Q1 2014 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  {
+   "id": "AMD72",
+   "published": "2013-05-07",
+   "filed": "2013-05-06 16:18 ET, after the close",
+   "title": "AMD Q1 2013 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312513201635/d528331d10q.htm",
+   "supports": "the Q1 2013 quarter-end inventories, the year-ago column of the Q1 2014 print's inventory signal"
+  },
+  {
+   "id": "AMD73",
+   "published": "2014-07-18",
+   "filed": "2014-07-17 16:30 ET, after the close",
+   "title": "AMD Q2 2014 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312514271677/d758714dex991.htm",
+   "supports": "the Q2 2014 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  {
+   "id": "AMD74",
+   "published": "2013-08-02",
+   "filed": "2013-08-01 17:10 ET, after the close",
+   "title": "AMD Q2 2013 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312513315281/d573303d10q.htm",
+   "supports": "the Q2 2013 quarter-end inventories, the year-ago column of the Q2 2014 print's inventory signal"
+  },
+  {
+   "id": "AMD61",
+   "published": "2013-10-18",
+   "filed": "2013-10-17 16:27 ET, after the close",
+   "title": "AMD Q3 2013 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312513402500/d612689dex991.htm",
+   "supports": "the Q3 2013 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2014-09-19",
+   "title": "Yahoo Finance daily prices, AMD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMD/history",
+   "supports": "close $3.81 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY12 ex-FY13 P/E distribution from 2004-09-20"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  CVX  ·  Chevron Corporation  ·  $191.43  ·  RETROSPECTIVE as of 2026-05-22
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: +1.45  [UNDERVALUED]
+  Point-in-time: 18 sources, latest published 2026-05-22; latest print Q1 2026 (May 1)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Upstream                  $    56.0  $  56.0  $  62.6      +0.0      +6.6
+    +14.1% revenues in FY25
+  Downstream                $   137.0  $ 137.0  $ 153.2      +0.0     +16.2
+    -10.6% revenues in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   193.0  $ 193.0  $ 215.8      +0.0     +22.8
+  FY2026E = FY25 $189.03B × (1 + 2.1%: no Q2 2026 revenue guide, Q1 2026 revenue as reported, applied to the year (no FY26 revenue guide)); split pro rata to FY25 segment sales and other operating revenues, after intersegment eliminations (FY2025 10-K; all other not shown)
+  Q1 2026 (May 1): total revenues $48.61B +2.1%; oil-equivalent production +15.1%; product sales +2.5%;
+  refinery input +2.1%; pre-tax margin 8.12% (-360.8bp); EPS $1.11 vs $2.00
+  Volumes: oil-equivalent production +15.1% ('Production in the first quarter of 2026 was higher than first quarter last year largely due to the acquisition of Hess Corporation (Hess) and growth in the Gulf of America and the Permian Basin'); refined product sales +2.5%; refinery crude input +2.1%; revenue +2.1% as reported (total revenues and other income $48,607M vs $47,610M); the release names, among other items: 'Included in the quarter was a net loss of $360 million related to a legal reserve.' The release's earnings per share excluding special items and foreign currency effects: $1.41 vs $2.18 for the quarter (shown only).
+  FY26: no earnings, revenue or margin guide in numbers (BASE takes Q1 2026 revenue growth); production outlook (FY2025 10-K): 'The company estimates its average worldwide oil-equivalent production in 2026 to increase 7 to 10 percent over 2025, assuming a Brent crude oil price of $60 per barrel and excluding the impact of asset sales.' (a growth range, against 2025's 3,723 thousand barrels a day; display only: method r2 has no volume input)
+
+  FY2026E EPS check:  $193.0B × 10.4% pre-tax × (1−36.8%) ÷ 1.986B  =  $6.42  (FY2026E: no EPS guide in numbers, FY25's $7.29 stands)
+  FY2028E BEAR check: $193.0B × 10.4% ÷ 1.982B  =  $6.43  (scenario $0.00)
+  FY2028E BULL check: $215.8B × 10.8% ÷ 1.982B  =  $7.46  (scenario $8.07)
+  Every 1pp of pre-tax margin ≈ $0.61 EPS ≈ $10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production           -8.0%   ≥-5.0%   ≥-2.0%    ≥6.0%    +15.1%  ★ XBULL  ████
+  Refined product sales              -16.0%   ≥-9.0%   ≥-1.0%    ≥7.0%     +2.5%  ▲ BULL  ███░
+  Revenue growth                     -74.0%  ≥-28.0%   ≥17.0%   ≥39.0%     +2.1%  ◦ BASE  ██░░
+  Refinery crude input               -15.0%   ≥-9.0%   ≥-2.0%    ≥6.0%     +2.1%  ▲ BULL  ███░
+  Pre-tax margin change             -1270.0bp  ≥-510.0bp  ≥250.0bp  ≥630.0bp  -360.8bp  ◦ BASE  ██░░
+  Energy transition: net effect on hydrocarbon demand   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.75 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $191 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj -0.10  →  Adj composite 2.67  →  Gap +1.45  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenue -6.8%, oil-equivalent production +11.5% (3,723 thousand barrels a day vs 3,338, FY2025 10-K); Q1 pre-tax margin 8.12% (-361bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 26.3x FY26E vs a 15.9x 9.4-yr ex-FY16 median (88th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no Q2 2026 revenue guide, Q1 2026 revenue as reported +2.1% vs a 0.9% 9-yr median  (+0.12 × 20%  =  +0.024)
+    +  Cash and cash equivalents $5.32B, FY25 free cash flow $16.59B, dividend $7.12 a year, $11,855M of net purchases of treasury shares and $12,751M of dividends paid in FY25  (+0.30 × 15%  =  +0.045)
+    +  Lower-carbon businesses (FY2025 10-K): 'a majority interest in ACES Delta, LLC'  (+0.20 × 10%  =  +0.020)
+    -  Greenhouse-gas rules (FY2025 10-K): 'reduce demand for hydrocarbons and the company’s hydrocarbon-based products'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Oil-equivalent production           +15.1%     -8.0%  -23.1%  Field decline and entitlements outrun…
+  Refined product sales                +2.5%    -16.0%  -18.5%  Fuel demand falls with the economy
+  Revenue growth                       +2.1%    -74.0%  -76.1%  Crude, gas and product prices fall to…
+  Refinery crude input                 +2.1%    -15.0%  -17.1%  Weak refining margins or outages cut …
+  Pre-tax margin change             -360.8bp  -1270.0bp  -909.2bp  Costs stay up while prices and margin…
+  Energy transition: net effect on hydrocarbon demand    +2.0/4    +1.0/4  -1.0/4  Greenhouse-gas rules cut hydrocarbon …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$13,502  (model)  /  $0 (defined)
+  Bear probability (proxy model):  5.3%
+
+  KEY TRIGGER: oil-equivalent production went from +20.7% (Q4 2025) to +15.1% (Q1 2026);
+  the bear case needs a commodity-price fall that the pre-tax margin (-360.8bp now)
+  and product sales (+2.5% now) no longer absorb. Prices drive earnings, by the company's own account; the bear needs crude oil
+  and gas realizations to fall, not only volumes.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.29  (FY2026E: no EPS guide in numbers, FY25's $7.29 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2017 21.2x, 2018 12.5x, 2019 17.3x, 2020 602.4x, 2021 10.4x, 2022 6.3x, 2023 10.8x, 2024 13.7x, 2025 18.3x, 2026 21.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $109/share
+  Current $191 vs Updated EPP $109:  +75%  ⚠ far above floor — large drawdown room
+  Bear $0 vs Updated EPP $109:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Oil-equivalent production                   -5.0      -20.1   BASE floor (vs +15 now)
+  Refined product sales                       -9.0      -11.5   BASE floor (vs +2 now)
+  Revenue growth                             -28.0      -30.1   BASE floor (vs +2 now)
+  Refinery crude input                        -9.0      -11.1   BASE floor (vs +2 now)
+  Pre-tax margin change                     -510.0     -149.2   BASE floor (vs -361 now)
+  Energy transition: net effect on hydrocarbon demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.29 × (1+0.2%)² = $7.32
+  At 15x P/E (conservative):  $110/share
+  + Cumul. dividends (2yr):  +$14.67/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $110  (▼82 from $191)
+  Conservative total return:  -35% over 2yr  = -17%/yr
+
+  0.2% EPS growth is what is left once the premium multiple (26.3x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2028E EPS of $11.78,
+  i.e. 27.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $134.06  –  $214.71  (at 71th pct of range)
+  Annual dividend:      $7.12/share  (yield 3.7%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: -0.24
+  1-sigma range (1yr):  $149  –  $234  ($191 ± 22%)
+  2-sigma range (1yr):  $107  –  $276
+  ────────────────────────────────────────────────────────────
+  Bear $0 requires:  ~4.5σ price move  (unusual — requires fundamental break)
+  An integrated oil and gas company with a -0.2 beta: the stock is +41% off its May
+  low while oil-equivalent production went from +20.7% (Q4 2025) to +15.1% (Q1 2026).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.00   9.6x  $      0     5.3%     72.2%   -67.0pp  EPS -98.6%/yr (worst year FY17-FY25, capped at 0%); P/E to its 10th pct
+  BASE        7.61  15.9x  $    121    18.4%     20.7%    -2.3pp  EPS +2.2%/yr (Q1 revenue + margin + buyback); P/E at its 9.4-yr ex-FY16 median
+  BULL        8.07  21.7x  $    175    64.2%      5.9%   +58.3pp  EPS +5.2%/yr (FY17-FY25 CAGR); P/E holds its 75th pct
+  XBULL     1525.23  788.2x  $1,202,186    12.1%      1.1%   +11.0pp  EPS +1346.5%/yr (best 2-yr run FY17-FY25); P/E at its 90th pct
+
+  Proxy EV (2yr): $145,925  /  Market EV: $13,502  /  Current: $191
+  Conservative EV (2yr, ④): $110 + $14.67 divs = $124 total value
+  Downside (→ Bear $0): 100.0%   Upside (→ Bull $175): -8.6%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $191 the market needs $253 in two years —
+  above the BULL case. That is a market composite of 1.22 against a model
+  read of 2.67: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +75%    +1.45  UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.03x     +75%    +1.45  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +75%    +1.45  UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +75%    +1.45  UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +75%    +1.45  UNDERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +75%    +1.75  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +46%    +1.45  UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +75%    +1.45  UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2026 print (late July or early August) — the next read on oil-equivalent production (+15.1% now); no guide to read it against
+  (2) Pre-tax margin — -360.8bp in Q1 2026: realizations against costs, and refining margins
+  (3) The FY26 production outlook — 'The company estimates its average worldwide oil-equivalent production in 2026 to increase 7 to 10 percent over 2025, assuming a Brent crude oil price of $60 per barrel and excluding the impact of asset sales.' (FY2025 10-K; display only): no earnings or revenue guide
+  (4) Capital expenditures — $4,063M vs $3,927M in Q1 2026: the projects the volumes need
+  (5) Capital return at 26x — 'share repurchases of $2.5 billion and dividends of $3.5 billion' (Q1 2026 release): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $109  |  ADD below ~$103  |  TRIM above $175
+════════════════════════════════════════════════════════════════════════
+

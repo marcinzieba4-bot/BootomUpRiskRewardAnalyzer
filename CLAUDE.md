@@ -20,12 +20,16 @@ touching either directory.
 - **Adding dates:** follow `retro/README.md`, "Adding dates" (tools in `retro/tools/`). Results so far,
   labelled as hindsight, are in `archive/retrospective/ACN/FINDINGS.md`; they are hypotheses, never inputs.
 - **Tickers are separate.** Each has its own fact sheet, builder and engine; nothing from one ticker's facts,
-  outcomes or findings enters another's models. UNP (2008-2026 so far), LOW (2008-2026 so far), AAPL (2008-2026 so far),
-  NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
-  (2008 to 2026-10-30 so far) and XOM (2008 to 2026-10-30 so far) sit in `staging/retrospective/` until the owner adds them to the archive (retro/README.md,
-  "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM"). The live `nke_signal_model.py`, `avgo_*.py` and `msft_signal_model.py` files
-  and today's profiles in `data/business_profiles.json` are 2026 analyses: never inputs to a retrospective. AVGO did not trade
-  before its IPO, so its series starts at the listing (the listing and bounds rules of method r2).
+  outcomes or findings enters another's models. The staging tickers sit in `staging/retrospective/` until the owner adds them
+  to the archive. The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`,
+  `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`,
+  `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
+  and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and
+  NEE's included) are 2026 analyses: never inputs to a retrospective.
+- **Ticker notes:** the range built for each ticker and its method notes are in [retro/TICKERS.md](retro/TICKERS.md), moved there
+  from this file on 2026-12-22 because every session loads this file whole (it had reached 607 KB). Before working on a ticker,
+  read its paragraph there and its section of `retro/README.md`. Don't load either file whole:
+  `grep -n "^  TICKER (" retro/TICKERS.md` and `grep -n "^##* TICKER" retro/README.md` give the lines. Add new notes there, not here.
 - **MS, BRK.B and MRSH** have 989 weeks each through 2026-12-11 in staging. See retro/README.md,
   “Weekly coverage for MS, BRK.B and MRSH”, and [retro/financial_checks.md](retro/financial_checks.md).
   Run `python3 retro/tools/check_financial_vintages.py` offline and `python3 retro/tools/replay_staged.py TICKER --cache retro/.cache`

@@ -1,0 +1,335 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "D",
+ "company": "Dominion Resources, Inc.",
+ "as_of": "2010-06-18",
+ "price_date": "2010-06-18",
+ "price": 42.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals on Dominion's own lines",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Dominion manages its daily operations through three primary operating segments: DVP, Dominion Generation and Dominion Energy.' (D29); 'Variability in earnings provided by Dominion’s merchant fleet relates to changes in market-based prices received for electricity and capacity.' (D29); no FY2009 10-K word 'cyclical' (asserted); among the rules it faces: 'There is no current economically viable technological solution to retro-fit existing fossil-fueled technology to capture and store GHG emissions.' (D29); no disruption theme in the registry is live for an electric utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Dominion manages its daily operations through three primary operating segments: DVP, Dominion Generation and Dominion Energy.' (D29); 'Variability in earnings provided by Dominion’s merchant fleet relates to changes in market-based prices received for electricity and capacity.' (D29); no FY2009 10-K word 'cyclical' (asserted); among the rules it faces: 'There is no current economically viable technological solution to retro-fit existing fossil-fueled technology to capture and store GHG emissions.' (D29); no disruption theme in the registry is live for an electric utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.64x; +6% to EPP floor; model-vs-market gap -0.74; conservative 2yr +19%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.64,
+  "ratio_b_fmt": "1.64x",
+  "epp": 39.6,
+  "epp_gap_pct": 6.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.15,
+  "adj_composite": 2.15,
+  "market_composite": 2.89,
+  "adj_gap": -0.74,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 19.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.56,
+    "pe": 12.1,
+    "price": 19,
+    "desc": "EPS -31.3%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.58,
+    "pe": 14.5,
+    "price": 37,
+    "desc": "EPS +-11.6%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.5,
+    "pe": 16.0,
+    "price": 56,
+    "desc": "EPS +3.0%/yr (FY00-FY09 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.79,
+    "pe": 17.1,
+    "price": 82,
+    "desc": "EPS +20.4%/yr (best 2-yr run FY00-FY09); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.64,
+   "epp_gap_pct": 6.1,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.17,
+   "epp_gap_pct": 6.1,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.67,
+   "epp_gap_pct": 6.1,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 19.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.44,
+   "epp_gap_pct": 6.1,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.0,
+   "epp_gap_pct": 6.1,
+   "adj_gap": -0.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 19.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.64,
+   "epp_gap_pct": 6.1,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.64,
+   "epp_gap_pct": -15.2,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.64,
+   "epp_gap_pct": 6.1,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.0,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "D (retrospective, 2010-06-18) ◐ WATCHLIST — Ratio B 1.64x (54.8% downside to Bear $19 / +33.3% upside to Bull $56) | Adj composite 2.15 vs market 2.89: gap -0.74 [OVERVALUED] | +6% above the EPP floor $40 (12x FY10E $3.30) | Conservative 2-yr case: +19.0% total (+9.5%/yr) | At 12.7x FY10E the 15% hurdle price $56 sits between the BASE and BULL cases; Dominion Generation operating earnings -11.9% in Q1 2010, forward revenues -9.1% (no Q2 2010 revenue guide, Q1 2010 revenue as reported); no disruption theme is live for an electric utility on this date.",
+ "sources": [
+  {
+   "id": "D4",
+   "published": "2003-03-21",
+   "filed": "2003-03-20 17:03 ET (after the close)",
+   "title": "Dominion Resources, Inc. FY2002 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000928385-03-000725.txt",
+   "supports": "FY2002 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables"
+  },
+  {
+   "id": "D5",
+   "published": "2004-03-01",
+   "filed": "2004-02-27 18:50 ET (after the close)",
+   "title": "Dominion Resources, Inc. FY2003 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0001193125-04-031543.txt",
+   "supports": "FY2003 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables"
+  },
+  {
+   "id": "D6",
+   "published": "2005-03-01",
+   "filed": "2005-02-28 16:40 ET (after the close)",
+   "title": "Dominion Resources, Inc. FY2004 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0001193125-05-038704.txt",
+   "supports": "FY2004 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables"
+  },
+  {
+   "id": "D7",
+   "published": "2006-03-02",
+   "filed": "2006-03-02 08:40 ET (before the open)",
+   "title": "Dominion Resources, Inc. FY2005 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0001193125-06-043336.txt",
+   "supports": "FY2005 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables"
+  },
+  {
+   "id": "D8",
+   "published": "2007-03-01",
+   "filed": "2007-02-28 16:14 ET (after the close)",
+   "title": "Dominion Resources, Inc. FY2006 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0001193125-07-042607.txt",
+   "supports": "FY2006 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, Item 1 and Item 1A"
+  },
+  {
+   "id": "D9",
+   "published": "2008-02-28",
+   "filed": "2008-02-28 09:40 ET (during the session)",
+   "title": "Dominion Resources, Inc. FY2007 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0001193125-08-041046.txt",
+   "supports": "FY2007 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, Item 1 and Item 1A"
+  },
+  {
+   "id": "D10",
+   "published": "2009-02-27",
+   "filed": "2009-02-26 16:27 ET (after the close)",
+   "title": "Dominion Resources, Inc. FY2008 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0001193125-09-039102.txt",
+   "supports": "FY2008 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, Item 1 and Item 1A"
+  },
+  {
+   "id": "D11",
+   "published": "2002-01-29",
+   "filed": "2002-01-29 (time not recorded by EDGAR)",
+   "title": "Dominion Q4 2001 earnings release (8-K, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000715957-02-000007.txt",
+   "supports": "operating earnings and operating EPS for 2001 and 2000, the items excluded from operating earnings"
+  },
+  {
+   "id": "D12",
+   "published": "2003-01-23",
+   "filed": "2003-01-23 13:19 ET (during the session)",
+   "title": "Dominion Q4 2002 earnings release (8-K, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000715957-03-000014.txt",
+   "supports": "operating earnings and operating EPS for 2002 and 2001, the items excluded from operating earnings"
+  },
+  {
+   "id": "D13",
+   "published": "2004-01-23",
+   "filed": "2004-01-23 09:46 ET (during the session)",
+   "title": "Dominion Q4 2003 earnings release (8-K, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000715957-04-000004.txt",
+   "supports": "operating earnings and operating EPS for 2003 and 2002, the items excluded from operating earnings"
+  },
+  {
+   "id": "D14",
+   "published": "2005-01-27",
+   "filed": "2005-01-27 09:20 ET (before the open)",
+   "title": "Dominion Q4 2004 earnings release (8-K, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000715957-05-000002.txt",
+   "supports": "operating earnings and operating EPS for 2004 and 2003, the items excluded from operating earnings"
+  },
+  {
+   "id": "D15",
+   "published": "2006-01-26",
+   "filed": "2006-01-26 09:53 ET (during the session)",
+   "title": "Dominion Q4 2005 earnings release (8-K, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000715957-06-000002.txt",
+   "supports": "operating earnings and operating EPS for 2005 and 2004, the items excluded from operating earnings"
+  },
+  {
+   "id": "D16",
+   "published": "2007-01-31",
+   "filed": "2007-01-31 09:10 ET (before the open)",
+   "title": "Dominion Q4 2006 earnings release (8-K, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000023738-07-000004.txt",
+   "supports": "operating earnings and operating EPS for 2006 and 2005, the items excluded from operating earnings"
+  },
+  {
+   "id": "D19",
+   "published": "2008-01-30",
+   "filed": "2008-01-30 09:10 ET (before the open)",
+   "title": "Dominion Q4 2007 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0001193125-08-015008.txt",
+   "supports": "Q4 2007: Schedule 1's operating revenue, segment and consolidated operating earnings and EPS, GAAP earnings and EPS, the diluted share count, and the reconciliations of operating to GAAP earnings"
+  },
+  {
+   "id": "D23",
+   "published": "2009-01-29",
+   "filed": "2009-01-29 09:09 ET (before the open)",
+   "title": "Dominion Q4 2008 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000103682-09-000002.txt",
+   "supports": "Q4 2008: Schedule 1's operating revenue, segment and consolidated operating earnings and EPS, GAAP earnings and EPS, the diluted share count, and the reconciliations of operating to GAAP earnings"
+  },
+  {
+   "id": "D29",
+   "published": "2010-03-01",
+   "filed": "2010-02-26 16:06 ET (after the close)",
+   "title": "Dominion Resources, Inc. FY2009 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312510042883/d10k",
+   "supports": "FY2009 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, the quarterly financial data, Item 1 and Item 1A"
+  },
+  {
+   "id": "D33",
+   "published": "2010-01-28",
+   "filed": "2010-01-28 08:35 ET (before the open)",
+   "title": "Dominion Q4 2009 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000071595710000004/news_release",
+   "supports": "Q4 2009: Schedule 1's segment and consolidated operating earnings and EPS, reported (GAAP) earnings and EPS, the diluted share count, operating revenue, and the reconciliations of operating to reported earnings"
+  },
+  {
+   "id": "D34",
+   "published": "2010-04-29",
+   "filed": "2010-04-29 08:27 ET (before the open)",
+   "title": "Dominion Q1 2010 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000071595710000007/exhibit99",
+   "supports": "Q1 2010: Schedule 1's segment and consolidated operating earnings and EPS, reported (GAAP) earnings and EPS, the diluted share count, operating revenue, and the reconciliations of operating to reported earnings"
+  },
+  {
+   "id": "D56",
+   "published": "2010-02-26",
+   "filed": "2010-02-26 09:12 ET (before the open)",
+   "title": "Dominion 8-K (Item 2.02) of 2010-02-26: reported earnings revised for the Q4 2009 release",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312510041832/d8k",
+   "supports": "Q4 2009 and FY2009: reported (GAAP) earnings and EPS revised; operating earnings unchanged"
+  },
+  {
+   "id": "D17",
+   "published": "2007-08-01",
+   "filed": "2007-08-01 09:37 ET (during the session)",
+   "title": "Dominion Q2 2007 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000715957-07-000048.txt",
+   "supports": "Q2 2007: Schedule 1's operating revenue, segment and consolidated operating earnings and EPS, GAAP earnings and EPS, the diluted share count, and the reconciliations of operating to GAAP earnings"
+  },
+  {
+   "id": "D28",
+   "published": "2007-10-30",
+   "filed": "2007-10-29 17:08 ET (after the close)",
+   "title": "Dominion 8-K (Items 5.02 and 8.01, exhibit 99): the two-for-one stock split and the dividend increase",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000715957-07-000063.txt",
+   "supports": "the two-for-one split of the common stock and the quarterly dividend rate of $0.79 (39.5 cents after the split)"
+  },
+  {
+   "id": "W0",
+   "published": "2010-06-18",
+   "title": "Yahoo Finance daily prices, D and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/D/history",
+   "supports": "close $42.00 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-16"
+}

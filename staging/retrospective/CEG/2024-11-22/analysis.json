@@ -1,0 +1,222 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CEG",
+ "company": "Constellation Energy Corporation",
+ "as_of": "2024-11-22",
+ "price_date": "2024-11-22",
+ "price": 249.89,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); power generation signals on Constellation's own lines",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the FY2023 10-K does not call the business cyclical (the word does not occur), so the kind is DURABLE (label only; the LLY rule); the CE16's own description: 'We are the nation’s largest producer of carbon-free energy and a leading supplier of energy products and services to businesses, homes, community aggregations and public sector customers across the continental United States'; no disruption theme in the registry is live for a competitive power generator on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; read on the vintage's own 10-K: OFFSHORE: no FY2023 10-K sentence names offshore delivery of IT services; the theme is scoped to IT services; CLOUD: the 10-K's one cloud sentence is an accounting policy ('Similar costs incurred for cloud-based solutions treated as service arrangements are capitalized in Other current assets and Deferred debits and other assets in the Consolidated Balance Sheets.'); ECOMMERCE: the 10-K contains no e-commerce or online retail words; the theme is scoped to physical retail; STREAMING: the 10-K contains no streaming words; the theme is scoped to pay-TV bundles; ENERGY_TRANSITION: Constellation holds no oil, gas or coal reserves and no refinery (its generation is nuclear, hydro, wind, solar and natural gas and oil fired plants), so the scope (reserves and refining) does not name it (the SO 2022, TRGP and ETR reading); the 10-K's climate words are a physical risk to its plants: 'We periodically perform analyses to better understand how climate change could affect our facilities and operations.'; EV: the 10-K names electric vehicles only in its glossary (no sentence on a shift from internal combustion engines); CRYPTO: the 10-K contains no crypto, blockchain or digital-asset words; GENAI: the 10-K names AI only as a tool of cyber threat actors: 'For example, as Artificial Intelligence (AI) continues to evolve, threat actors could use AI to develop malicious code and sophisticated phishing attempts.' (text only); GLP1: the 10-K contains no weight-loss drug words; the theme is scoped to snacks, beverages and devices), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "the FY2023 10-K does not call the business cyclical (the word does not occur), so the kind is DURABLE (label only; the LLY rule); the CE16's own description: 'We are the nation’s largest producer of carbon-free energy and a leading supplier of energy products and services to businesses, homes, community aggregations and public sector customers across the continental United States'; no disruption theme in the registry is live for a competitive power generator on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; read on the vintage's own 10-K: OFFSHORE: no FY2023 10-K sentence names offshore delivery of IT services; the theme is scoped to IT services; CLOUD: the 10-K's one cloud sentence is an accounting policy ('Similar costs incurred for cloud-based solutions treated as service arrangements are capitalized in Other current assets and Deferred debits and other assets in the Consolidated Balance Sheets.'); ECOMMERCE: the 10-K contains no e-commerce or online retail words; the theme is scoped to physical retail; STREAMING: the 10-K contains no streaming words; the theme is scoped to pay-TV bundles; ENERGY_TRANSITION: Constellation holds no oil, gas or coal reserves and no refinery (its generation is nuclear, hydro, wind, solar and natural gas and oil fired plants), so the scope (reserves and refining) does not name it (the SO 2022, TRGP and ETR reading); the 10-K's climate words are a physical risk to its plants: 'We periodically perform analyses to better understand how climate change could affect our facilities and operations.'; EV: the 10-K names electric vehicles only in its glossary (no sentence on a shift from internal combustion engines); CRYPTO: the 10-K contains no crypto, blockchain or digital-asset words; GENAI: the 10-K names AI only as a tool of cyber threat actors: 'For example, as Artificial Intelligence (AI) continues to evolve, threat actors could use AI to develop malicious code and sophisticated phishing attempts.' (text only); GLP1: the 10-K contains no weight-loss drug words; the theme is scoped to snacks, beverages and devices), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +177% to EPP floor; model-vs-market gap -0.92; conservative 2yr -48%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 90.18,
+  "epp_gap_pct": 177.1,
+  "epp_adj": -0.2,
+  "proxy_composite": 3.05,
+  "sca": 0.0,
+  "adj_composite": 2.85,
+  "market_composite": 3.77,
+  "adj_gap": -0.92,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -47.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.01,
+    "pe": 15.7,
+    "price": 79,
+    "desc": "Flat EPS (no EPS change in FY23-FY23 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.76,
+    "pe": 23.4,
+    "price": 135,
+    "desc": "EPS +7.2%/yr (Q3 revenue + margin + buyback); P/E at its 1.9-yr median"
+   },
+   "BULL": {
+    "eps": 5.76,
+    "pe": 37.9,
+    "price": 218,
+    "desc": "EPS +7.2%/yr (no FY23-FY23 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.76,
+    "pe": 44.8,
+    "price": 258,
+    "desc": "EPS +7.2%/yr (no 2-yr run in FY23-FY23: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 177.1,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -47.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 19.47,
+   "epp_gap_pct": 177.1,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -47.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 177.1,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -47.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 177.1,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -47.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 177.1,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -47.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 177.1,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -47.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 137.5,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -47.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 177.1,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -47.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "CEG (retrospective, 2024-11-22) ✕ AVOID — Ratio B infx (68.4% downside to Bear $79 / +-12.8% upside to Bull $218) | Adj composite 2.85 vs market 3.77: gap -0.92 [OVERVALUED] | +177% above the EPP floor $90 (18x FY24E $5.01) | Conservative 2-yr case: -47.8% total (-23.9%/yr) | At 49.9x FY24E the 15% hurdle price $330 sits above the BULL case; revenue +7.2% and nuclear generation +3.1% in Q3 2024, forward revenues +7.2% (no Q4 2024 revenue guide, Q3 2024 revenue as reported); no theme in the registry is live for a competitive power generator on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "CE16",
+   "published": "2024-02-27",
+   "filed": "2024-02-27 11:57 ET (during the session)",
+   "title": "Constellation Energy Corporation FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000014/ceg-20231231",
+   "supports": "the consolidated statement of operations (2021-2023: total operating revenues, operating and maintenance, operating income, income before income taxes, income taxes, net income attributable to common shareholders, diluted shares and diluted EPS), Item 5's dividend, the MD&A's nuclear output and operating revenues by region, the balance sheet's cash, and the words read for the live themes; Item 6 reserved"
+  },
+  {
+   "id": "CE15",
+   "published": "2024-02-27",
+   "filed": "2024-02-27 06:02 ET (before the open)",
+   "title": "Constellation Energy Corporation Q4 2023 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000010/ceg-20240227991",
+   "supports": "the consolidated statements of operations (the quarter and the year-ago quarter), the GAAP reconciliation table's diluted EPS and shares, and the statistics' total nuclear generation; the full year and the reconciliation's listed items"
+  },
+  {
+   "id": "CE17",
+   "published": "2024-05-09",
+   "filed": "2024-05-09 06:52 ET (before the open)",
+   "title": "Constellation Energy Corporation Q1 2024 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000023/ceg-20240509991",
+   "supports": "the consolidated statements of operations (the quarter and the year-ago quarter), the GAAP reconciliation table's diluted EPS and shares, and the statistics' total nuclear generation"
+  },
+  {
+   "id": "CE18",
+   "published": "2024-08-06",
+   "filed": "2024-08-06 06:56 ET (before the open)",
+   "title": "Constellation Energy Corporation Q2 2024 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000051/ceg-20240806991",
+   "supports": "the consolidated statements of operations (the quarter and the year-ago quarter), the GAAP reconciliation table's diluted EPS and shares, and the statistics' total nuclear generation"
+  },
+  {
+   "id": "CE19",
+   "published": "2024-11-04",
+   "filed": "2024-11-04 06:54 ET (before the open)",
+   "title": "Constellation Energy Corporation Q3 2024 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000066/ceg-20241104991",
+   "supports": "the consolidated statements of operations (the quarter and the year-ago quarter), the GAAP reconciliation table's diluted EPS and shares, and the statistics' total nuclear generation"
+  },
+  {
+   "id": "CE15b",
+   "published": "2024-02-27",
+   "filed": "2024-02-27 06:02 ET (before the open)",
+   "title": "Constellation Energy Corporation Q4 2023 release's investor update (exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000010/ceg-20240227992",
+   "supports": "the FY2024 Adjusted (non-GAAP) Operating Earnings guidance per share (display only)"
+  },
+  {
+   "id": "CE6",
+   "published": "2022-02-25",
+   "filed": "2022-02-25 14:23 ET (during the session)",
+   "title": "Constellation Energy Corporation FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827522000020/ceg-20211231",
+   "supports": "the consolidated statements of operations (Constellation, formerly Generation: total operating revenues and net income attributable to membership interest, 2019-2021, no per-share figure; Item 6 'Not Applicable'); Item 5 (the listing)"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-11-22",
+   "title": "Yahoo Finance daily prices, Constellation Energy Corporation common stock (Nasdaq: CEG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CEG/history",
+   "supports": "close $249.89 as traded on AS_OF, 52-week range, realized vol, beta, the 1.9-yr P/E distribution from the history start (2023-01-03)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

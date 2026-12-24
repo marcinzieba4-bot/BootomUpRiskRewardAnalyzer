@@ -1,0 +1,268 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TGT",
+ "company": "Target Corporation",
+ "as_of": "2021-06-04",
+ "price_date": "2021-06-04",
+ "price": 231.34,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); discount-retail signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Target: 'We offer to our customers, referred to as \"guests,\" everyday essentials and fashionable, differentiated merchandise at discounted prices.'; 'We compete with traditional and internet retailers, including department stores, off-price general merchandise retailers, wholesale clubs, category-specific retailers, drug stores, supermarkets, and other forms of retail commerce.'; 'Our earnings depend on the state of macroeconomic conditions and consumer confidence in the U.S.' (the FY2020 10-K's own words): a discount-store chain in the United States with small-format stores, digital channels and same-day services, whose demand follows consumer spending by its own account; ECOMMERCE is live (from 2015-01-01) and its risk factor on online retailing puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Target",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Target's own FY2020 10-K says 'The retail industry's continuing migration to digital channels has affected the ways we differentiate from other retailers.' At the same time it sells online itself: 'Comparable digital originated sales increased 145 percent' in fiscal 2020. The stock trades at 24.6x FY21E — a premium. The theme registry dates the market's pricing of e-commerce to 2017-06-16 (Amazon agrees to buy Whole Foods; grocers and food retailers sell off the same day), evidence that names no company. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of Target's store sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Target: 'We offer to our customers, referred to as \"guests,\" everyday essentials and fashionable, differentiated merchandise at discounted prices.'; 'We compete with traditional and internet retailers, including department stores, off-price general merchandise retailers, wholesale clubs, category-specific retailers, drug stores, supermarkets, and other forms of retail commerce.'; 'Our earnings depend on the state of macroeconomic conditions and consumer confidence in the U.S.' (the FY2020 10-K's own words): a discount-store chain in the United States with small-format stores, digital channels and same-day services, whose demand follows consumer spending by its own account; ECOMMERCE is live (from 2015-01-01) and its risk factor on online retailing puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Target. durable franchise (obsolescence risk 2/5); price rich; Ratio B 10.42x; +123% to EPP floor; model-vs-market gap -0.47; conservative 2yr -9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 10.42,
+  "ratio_b_fmt": "10.42x",
+  "epp": 103.62,
+  "epp_gap_pct": 123.3,
+  "epp_adj": -0.2,
+  "proxy_composite": 3.4,
+  "sca": 0.1,
+  "adj_composite": 3.3,
+  "market_composite": 3.77,
+  "adj_gap": -0.47,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -8.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.65,
+    "pe": 11.6,
+    "price": 89,
+    "desc": "EPS -9.9%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 15.15,
+    "pe": 14.2,
+    "price": 215,
+    "desc": "EPS +26.8%/yr (Q1 revenues + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 15.15,
+    "pe": 16.2,
+    "price": 245,
+    "desc": "EPS +26.8%/yr (FY11-FY20 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 16.46,
+    "pe": 17.5,
+    "price": 288,
+    "desc": "EPS +32.2%/yr (best 2-yr run FY11-FY20); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 10.42,
+   "epp_gap_pct": 123.3,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 4.02,
+   "epp_gap_pct": 123.3,
+   "adj_gap": 0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 123.3,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 6.48,
+   "epp_gap_pct": 123.3,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 21.82,
+   "epp_gap_pct": 123.3,
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 10.42,
+   "epp_gap_pct": 123.3,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 10.42,
+   "epp_gap_pct": 75.4,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 10.42,
+   "epp_gap_pct": 123.3,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TGT (retrospective, 2021-06-04) ✕ AVOID — Ratio B 10.42x (61.5% downside to Bear $89 / +5.9% upside to Bull $245) | Adj composite 3.30 vs market 3.77: gap -0.47 [MODESTLY OVERVALUED] | +123% above the EPP floor $104 (11x FY21E $9.42) | Conservative 2-yr case: -8.8% total (-4.4%/yr) | At 24.6x FY21E the 15% hurdle price $306 sits above the BULL case; comparable-store sales +22.9% in Q1 FY21, forward revenue +23.4% (no FY21 sales guide in numbers, Q1 FY21 total revenues); e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "TG107",
+   "published": "2021-03-10",
+   "filed": "accepted 2021-03-10 14:49 ET, during the session",
+   "title": "Target Corporation FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741921000010/0000027419-21-000010.txt",
+   "supports": "history vintage FY2020 (2018-2020); the 'why'; its words on online retailing"
+  },
+  {
+   "id": "TG110",
+   "published": "2018-05-23",
+   "filed": "accepted 2018-05-23 06:45 ET, before the open",
+   "title": "Target Corporation Q1 FY18 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741918000016/0000027419-18-000016.txt",
+   "supports": "Q1 FY18: sales, cost of sales, earnings before interest and taxes, comparable sales, inventory, diluted EPS, the EPS guide; adjusted EPS of 2015-2017 recast"
+  },
+  {
+   "id": "TG106",
+   "published": "2020-03-12",
+   "filed": "accepted 2020-03-11 16:14 ET, after the close: counts from 2020-03-12",
+   "title": "Target Corporation FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741920000008/0000027419-20-000008.txt",
+   "supports": "history vintage FY2019 (2015-2019); the dividend; the 'why'; its words on online retailing"
+  },
+  {
+   "id": "TG105",
+   "published": "2019-03-14",
+   "filed": "accepted 2019-03-13 16:27 ET, after the close: counts from 2019-03-14",
+   "title": "Target Corporation FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741919000006/0000027419-19-000006.txt",
+   "supports": "history vintage FY2018 (2014-2018); the dividend; the 'why'; its words on online retailing"
+  },
+  {
+   "id": "TG104",
+   "published": "2018-03-14",
+   "filed": "accepted 2018-03-14 14:09 ET, during the session",
+   "title": "Target Corporation FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741918000010/0000027419-18-000010.txt",
+   "supports": "history vintage FY2017 (2013-2017); the dividend; the 'why'; its words on online retailing"
+  },
+  {
+   "id": "TG79",
+   "published": "2017-03-09",
+   "filed": "accepted 2017-03-08 16:22 ET, after the close: counts from 2017-03-09",
+   "title": "Target Corporation FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741917000008/0000027419-17-000008.txt",
+   "supports": "history vintage FY2016 (2012-2016); the dividend; the 'why'; its words on online retailing"
+  },
+  {
+   "id": "TG78",
+   "published": "2016-03-11",
+   "filed": "accepted 2016-03-11 13:48 ET, during the session",
+   "title": "Target Corporation FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741916000043/0000027419-16-000043.txt",
+   "supports": "history vintage FY2015 (2010-2015); the dividend; the 'why'; its words on online retailing"
+  },
+  {
+   "id": "TG77",
+   "published": "2015-03-13",
+   "filed": "accepted 2015-03-13 15:24 ET, during the session",
+   "title": "Target Corporation FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741915000012/0000027419-15-000012.txt",
+   "supports": "history vintage FY2014 (2009-2014, continuing operations); the dividend; the 'why'; its words on online retailing"
+  },
+  {
+   "id": "TG76",
+   "published": "2014-03-14",
+   "filed": "accepted 2014-03-14 12:54 ET, during the session",
+   "title": "Target Corporation FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741914000014/0000027419-14-000014.txt",
+   "supports": "history vintage FY2013 (2008-2013); the dividend; the 'why'; its words on online retailing"
+  },
+  {
+   "id": "TG121",
+   "published": "2021-03-02",
+   "filed": "accepted 2021-03-02 07:01 ET, before the open",
+   "title": "Target Corporation Q4 FY20 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741921000007/0000027419-21-000007.txt",
+   "supports": "Q4 FY20: sales, cost of sales, earnings before interest and taxes, comparable sales, inventory, diluted EPS, the full year"
+  },
+  {
+   "id": "TG122",
+   "published": "2021-05-19",
+   "filed": "accepted 2021-05-19 07:00 ET, before the open",
+   "title": "Target Corporation Q1 FY21 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741921000013/0000027419-21-000013.txt",
+   "supports": "Q1 FY21: sales, cost of sales, earnings before interest and taxes, comparable sales, inventory, diluted EPS"
+  },
+  {
+   "id": "TG119",
+   "published": "2020-08-19",
+   "filed": "accepted 2020-08-19 06:42 ET, before the open",
+   "title": "Target Corporation Q2 FY20 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741920000020/0000027419-20-000020.txt",
+   "supports": "Q2 FY20: sales, cost of sales, earnings before interest and taxes, comparable sales, inventory, diluted EPS, the dividend"
+  },
+  {
+   "id": "TG0",
+   "published": "2021-06-04",
+   "title": "Yahoo Finance daily prices, TGT and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TGT/history",
+   "supports": "close $231.34 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

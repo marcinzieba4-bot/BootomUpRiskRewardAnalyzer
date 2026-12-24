@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PG",
+ "as_of": "2022-08-05",
+ "computed": "2026-12-04",
+ "data_source": "Yahoo Finance daily closes + dividends (PG, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2023-02-03",
+   "price": 142.61,
+   "dividends": 1.83,
+   "total_return_pct": -0.2,
+   "benchmark_total_return_pct": 0.5,
+   "excess_pct": -0.7,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2023-08-04",
+   "price": 155.28,
+   "dividends": 3.71,
+   "total_return_pct": 9.9,
+   "benchmark_total_return_pct": 9.6,
+   "excess_pct": 0.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2024-08-05",
+   "price": 168.06,
+   "dividends": 7.6,
+   "total_return_pct": 21.4,
+   "benchmark_total_return_pct": 28.4,
+   "excess_pct": -7.0,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2025-08-05",
+   "price": 150.51,
+   "dividends": 11.73,
+   "total_return_pct": 12.1,
+   "benchmark_total_return_pct": 56.8,
+   "excess_pct": -44.7,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-08-02",
+   "price": 170.08
+  },
+  "low": {
+   "date": "2022-10-10",
+   "price": 123.76
+  },
+  "max_drawdown_pct": -17.5,
+  "return_to_avg_price_m12_m24_pct": 8.3
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "P&G: consumer staples compounder, 70 dividend increases",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

@@ -1,0 +1,447 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "FER",
+ "company": "Ferrovial N.V.",
+ "as_of": "2026-12-11",
+ "price_date": "2026-12-11",
+ "price": 56.72,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); infrastructure signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "FY2025 accounts for the business, FY2024 accounts for the cycle: 'Highways: Development, financing and operation of highways.' 'the toll roads and aviation businesses are cyclical by nature and are closely linked to general economic conditions'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; CLOUD read on the FY2025 accounts (FR125, 2026-02-26): out of scope, the mentions are of the group's own systems ('Migration of corporate applications and functions to the cloud'); CRYPTO read on the FY2025 accounts (FR125, 2026-02-26): out of scope, no mention of crypto-assets; no segment is a bank, an exchange or a payments network; ECOMMERCE read on the FY2025 accounts (FR125, 2026-02-26): out of scope, no segment sells to consumers in shops; the accounts name it for its effect on traffic ('impact of e-commerce on heavy vehicles traffic'); ENERGY_TRANSITION read on the FY2025 accounts (FR125, 2026-02-26): out of scope, the segments are construction, highways, airports and energy; none holds oil, gas or coal reserves or refines; the accounts name it as a source of demand for infrastructure ('Energy is focused on developing projects for the energy transition'); EV read on the FY2025 accounts (FR125, 2026-02-26): out of scope, no segment makes engines or parts or sells fuel; the accounts name electric vehicles as a source of business ('the development of electric vehicle (EV) charging networks'); GENAI read on the FY2025 accounts (FR125, 2026-02-26): out of scope, no segment sells software, information, teaching or staff hours; the accounts name generative AI as a tool of the group's own ('driven by generative artificial intelligence, both for optimization purposes'); GLP1 read on the FY2025 accounts (FR125, 2026-02-26): out of scope, no mention of GLP-1 drugs; no segment sells food, drinks or medical devices; STREAMING read on the FY2025 accounts (FR125, 2026-02-26): out of scope, no mention of streaming, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "FY2025 accounts for the business, FY2024 accounts for the cycle: 'Highways: Development, financing and operation of highways.' 'the toll roads and aviation businesses are cyclical by nature and are closely linked to general economic conditions'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; CLOUD read on the FY2025 accounts (FR125, 2026-02-26): out of scope, the mentions are of the group's own systems ('Migration of corporate applications and functions to the cloud'); CRYPTO read on the FY2025 accounts (FR125, 2026-02-26): out of scope, no mention of crypto-assets; no segment is a bank, an exchange or a payments network; ECOMMERCE read on the FY2025 accounts (FR125, 2026-02-26): out of scope, no segment sells to consumers in shops; the accounts name it for its effect on traffic ('impact of e-commerce on heavy vehicles traffic'); ENERGY_TRANSITION read on the FY2025 accounts (FR125, 2026-02-26): out of scope, the segments are construction, highways, airports and energy; none holds oil, gas or coal reserves or refines; the accounts name it as a source of demand for infrastructure ('Energy is focused on developing projects for the energy transition'); EV read on the FY2025 accounts (FR125, 2026-02-26): out of scope, no segment makes engines or parts or sells fuel; the accounts name electric vehicles as a source of business ('the development of electric vehicle (EV) charging networks'); GENAI read on the FY2025 accounts (FR125, 2026-02-26): out of scope, no segment sells software, information, teaching or staff hours; the accounts name generative AI as a tool of the group's own ('driven by generative artificial intelligence, both for optimization purposes'); GLP1 read on the FY2025 accounts (FR125, 2026-02-26): out of scope, no mention of GLP-1 drugs; no segment sells food, drinks or medical devices; STREAMING read on the FY2025 accounts (FR125, 2026-02-26): out of scope, no mention of streaming, so the watch list is empty. cyclical (obsolescence risk 2/5); price fair; Ratio B 1.39x; +42% to EPP floor; model-vs-market gap +0.87; conservative 2yr +12%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.39,
+  "ratio_b_fmt": "1.39x",
+  "epp": 39.93,
+  "epp_gap_pct": 42.0,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.95,
+  "sca": 0.136,
+  "adj_composite": 2.986,
+  "market_composite": 2.12,
+  "adj_gap": 0.87,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 11.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.17,
+    "pe": 29.0,
+    "price": 33.93,
+    "desc": "EPS -1.6%/yr (worst year FY17-FY25 ex-FY19 ex-FY20 ex-FY21 ex-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.49,
+    "pe": 42.5,
+    "price": 63.33,
+    "desc": "EPS +11.0%/yr (9M 2026 like-for-like sales growth + margin + buyback); P/E at its 10-yr ex-FY19 ex-FY20 ex-FY21 ex-FY24 median"
+   },
+   "BULL": {
+    "eps": 1.49,
+    "pe": 49.1,
+    "price": 73.16,
+    "desc": "EPS +11.0%/yr (FY17-FY25 ex-FY19 ex-FY20 ex-FY21 ex-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.44,
+    "pe": 152.8,
+    "price": 372.83,
+    "desc": "EPS +42.0%/yr (best 2-yr run FY17-FY25 ex-FY19 ex-FY20 ex-FY21 ex-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.39,
+   "epp_gap_pct": 42.0,
+   "adj_gap": 0.87,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": 42.0,
+   "adj_gap": 1.49,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.54,
+   "epp_gap_pct": 42.0,
+   "adj_gap": -0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.17,
+   "epp_gap_pct": 42.0,
+   "adj_gap": 0.92,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.67,
+   "epp_gap_pct": 42.0,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.39,
+   "epp_gap_pct": 42.0,
+   "adj_gap": 1.17,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.39,
+   "epp_gap_pct": 30.2,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.39,
+   "epp_gap_pct": 42.0,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.5,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "FER (retrospective, 2026-12-11) ◐ WATCHLIST — Ratio B 1.39x (40.2% downside to Bear €33.93 / +29.0% upside to Bull €73.16) | Adj composite 2.99 vs market 2.12: gap +0.87 [UNDERVALUED] | +42% above the EPP floor €39.93 (33x FY26E €1.21) | Conservative 2-yr case: +11.5% total (+5.7%/yr) | At 46.9x FY26E the 15% hurdle price €75.01 sits above the BULL case; like-for-like sales +10.8% (9M 2026) and EBIT margin +164.9bp in Q3 2026, forward sales +10.8% (9M 2026 like-for-like sales growth); no live disruption theme is in scope; none has dated evidence.",
+ "sources": [
+  {
+   "id": "FR125",
+   "published": "2026-02-26",
+   "release_time": "registered with the CNMV 2026-02-25 23:31 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001468522",
+   "title": "Ferrovial, Integrated Annual Report 2025 (CNMV, other relevant information no. 39156; read as exhibit 99.1 of the SEC Form 6-K 0001628280-26-011797)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1468522/000162828026011797/iai2025ferrovial.htm",
+   "supports": "2025's results, EPS, one-off items, share count and segments"
+  },
+  {
+   "id": "FR121",
+   "published": "2025-02-28",
+   "release_time": "registered with the CNMV 2025-02-28 11:08 (Madrid), during the session",
+   "listed_on": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR.aspx?nif=N0119863I",
+   "title": "Ferrovial, Integrated Annual Report 2024 (other relevant information no. 33169)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b705f82d3-2feb-451e-a023-73b220c51519%7d",
+   "supports": "2024's results, EPS, one-off items, share count and segments"
+  },
+  {
+   "id": "FR117",
+   "published": "2024-02-28",
+   "release_time": "registered with the CNMV 2024-02-28 00:07 (Madrid), before the open",
+   "listed_on": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR.aspx?nif=N0119863I",
+   "title": "Ferrovial, Integrated Annual Report 2023 (other relevant information no. 26835)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b0bbf9b20-f3d5-4f64-a545-f255d29a000d%7d",
+   "supports": "2023's results, EPS, one-off items, share count and segments, and 2022's EPS restated"
+  },
+  {
+   "id": "FR112",
+   "published": "2023-03-01",
+   "release_time": "registered with the CNMV 2023-02-28 22:58 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A81939209",
+   "title": "Ferrovial, cuentas anuales 2022 (audited annual accounts, CNMV register no. 19692, the consolidated XHTML)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=CyqSe80t0WdoIfADtWoq7EvGON43wHHcXbrRTjRnO%2bCze5HLI2BThe6mgBjw3Gx%2f",
+   "supports": "2022's one-off items, EPS from continuing operations, share count and segments"
+  },
+  {
+   "id": "FR106",
+   "published": "2022-02-25",
+   "release_time": "registered with the CNMV 2022-02-24 22:07 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A81939209",
+   "title": "Ferrovial, cuentas anuales 2021 (audited annual accounts, CNMV register no. 19225, the consolidated XHTML)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=Eah0pHSs3c8UhK2ZsFwDTEvGON43wHHcXbrRTjRnO%2bCze5HLI2BThe6mgBjw3Gx%2f",
+   "supports": "2021's one-off items, EPS from continuing operations, share count and segments"
+  },
+  {
+   "id": "FR74",
+   "published": "2021-03-01",
+   "release_time": "the CNMV register's publication date 2021-02-26 (no time): counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A81939209",
+   "title": "Ferrovial, cuentas anuales 2020 (audited annual accounts, CNMV register no. 18775, the consolidated XHTML)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=Ny6PMrJehSAgrkDK%2fvhTtUvGON43wHHcXbrRTjRnO%2bCze5HLI2BThe6mgBjw3Gx%2f",
+   "supports": "2020's net result, share count, one-off items and segments"
+  },
+  {
+   "id": "FR72",
+   "published": "2021-02-26",
+   "release_time": "registered with the CNMV 2021-02-25 17:44 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A81939209",
+   "title": "Ferrovial, informacion financiera intermedia, II semestre de 2020 (register no. 2021025421)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=%2bvFPScwycv9HVnJ29WyvLGnixCQegMO5kmgcwJ5azDX1xVx9TYwe6nqlQTLZolJy",
+   "supports": "2020's EPS and income statement"
+  },
+  {
+   "id": "FR68",
+   "published": "2020-03-05",
+   "release_time": "the CNMV register's publication date 2020-02-28 (no time) and the PDF's modification 2020-03-04: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A81939209",
+   "title": "Ferrovial, cuentas anuales 2019 (audited annual accounts, CNMV register no. 18333)",
+   "url": "https://www.cnmv.es/AUDITA/2019/18333.pdf",
+   "supports": "EPS from continuing operations of 2019 and 2018, 2019's share count, one-off items and like-for-like growth"
+  },
+  {
+   "id": "FR62",
+   "published": "2019-03-04",
+   "release_time": "the CNMV register's publication date 2019-03-01 (no time): counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A81939209",
+   "title": "Ferrovial, cuentas anuales 2018 (audited annual accounts, CNMV register no. 17880)",
+   "url": "https://www.cnmv.es/AUDITA/2018/17880.pdf",
+   "supports": "2018's net result, share count, one-off items and like-for-like growth"
+  },
+  {
+   "id": "FR56",
+   "published": "2018-03-01",
+   "release_time": "the CNMV register's publication date 2018-02-28 (no time): counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A81939209",
+   "title": "Ferrovial, cuentas anuales 2017 (audited annual accounts, CNMV register no. 17387)",
+   "url": "https://www.cnmv.es/AUDITA/2017/17387.pdf",
+   "supports": "2017's net result, share count, one-off items, segments, like-for-like growth and traffic"
+  },
+  {
+   "id": "FR34",
+   "published": "2017-03-01",
+   "release_time": "the CNMV register's publication date 2017-02-28 (no time): counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A81939209",
+   "title": "Ferrovial, cuentas anuales 2016 (audited annual accounts, CNMV register no. 16797)",
+   "url": "https://www.cnmv.es/AUDITA/2016/16797.pdf",
+   "supports": "2016's net result, share count, one-off items, segments, like-for-like growth and traffic"
+  },
+  {
+   "id": "FR28",
+   "published": "2016-03-14",
+   "release_time": "the CNMV register's publication date 2016-02-26 (no time) and the PDF's modification 2016-03-11: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A81939209",
+   "title": "Ferrovial, cuentas anuales 2015 (audited annual accounts, CNMV register no. 16198)",
+   "url": "https://www.cnmv.es/AUDITA/2015/16198.pdf",
+   "supports": "2015's net result, share count, one-off items, segments and like-for-like growth"
+  },
+  {
+   "id": "FR22",
+   "published": "2015-02-26",
+   "release_time": "the CNMV register's publication date 2015-02-25 (no time): counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A81939209",
+   "title": "Ferrovial, cuentas anuales 2014 (audited annual accounts, CNMV register no. 15545)",
+   "url": "https://www.cnmv.es/AUDITA/2014/15545.pdf",
+   "supports": "2014's net result, share count, one-off items, segments, like-for-like growth and traffic"
+  },
+  {
+   "id": "FR126",
+   "published": "2026-05-08",
+   "release_time": "registered with the CNMV 2026-05-07 22:34 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR.aspx?nif=N0119863I",
+   "title": "Ferrovial, informe de resultados, primer trimestre de 2026 (other relevant information no. 40725)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bc8763d86-0ab9-4421-b03c-dcd8dac374f0%7d",
+   "supports": "the first quarter of 2026"
+  },
+  {
+   "id": "FR127",
+   "published": "2026-07-29",
+   "release_time": "registered with the CNMV 2026-07-28 22:59 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Informacion-Privilegiada/Resultado-IP.aspx?nif=N0119863I",
+   "title": "Ferrovial, Unaudited Interim Management Report, January-June 2026 (inside information no. 3308)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bc568d8e1-e61f-46e9-b07e-38fbb667a03d%7d",
+   "supports": "the first half of 2026"
+  },
+  {
+   "id": "FR128",
+   "published": "2026-10-28",
+   "release_time": "registered with the CNMV 2026-10-27 21:21 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Informacion-Privilegiada/Resultado-IP.aspx?nif=N0119863I",
+   "title": "Ferrovial, Unaudited operating results report, January-September 2026 (inside information no. 3371)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b1daba387-db30-443c-a80b-10ba38729adf%7d",
+   "supports": "the first nine months of 2026"
+  },
+  {
+   "id": "FR124",
+   "published": "2025-10-29",
+   "release_time": "registered with the CNMV 2025-10-28 21:12 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR.aspx?nif=N0119863I",
+   "title": "Ferrovial, informe de resultados, enero-septiembre 2025 (other relevant information no. 37398)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b4c125f4b-9be0-4833-9f68-50ff6776c2ad%7d",
+   "supports": "the first nine months of 2025"
+  },
+  {
+   "id": "FR13",
+   "published": "2011-02-23",
+   "release_time": "registered with the CNMV 2011-02-23 09:37 (Madrid), during the session",
+   "listed_on": "https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A81939209",
+   "title": "Ferrovial, Resultados enero-diciembre 2010 (relevant fact no. 138672)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=yijOiQKwtzV58DtnJlA0NLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "2010's net result and the gain on the 407 ETR, public before the accounts"
+  },
+  {
+   "id": "FR12",
+   "published": "2012-02-24",
+   "release_time": "registered with the CNMV 2012-02-23 18:37 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A81939209",
+   "title": "Ferrovial, Resultados enero-diciembre 2011 (relevant fact no. 158709)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=EYCdOoQZKCiQD7Cy76ZSybojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "2011's net result and the gain on losing control of BAA, public before the accounts"
+  },
+  {
+   "id": "FR10",
+   "published": "2013-02-20",
+   "release_time": "registered with the CNMV 2013-02-19 18:00 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A81939209",
+   "title": "Ferrovial, Resultados enero-diciembre 2012 (relevant fact no. 182435)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=RtWgklCCbVW5tj9RQcGdI7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "2012's gains, which the report calls 'extraordinarios'"
+  },
+  {
+   "id": "FR16",
+   "published": "2014-02-27",
+   "release_time": "the CNMV register's publication date 2014-02-26 (no time): counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A81939209",
+   "title": "Ferrovial, cuentas anuales 2013 (audited annual accounts, CNMV register no. 14871)",
+   "url": "https://www.cnmv.es/AUDITA/2013/14871.pdf",
+   "supports": "2013's net result and its one-off items after tax (notes 9 and 23); 2013's sales, margins, order book and traffic"
+  },
+  {
+   "id": "FR2",
+   "published": "2009-12-03",
+   "release_time": "registered with the CNMV 2009-12-03 19:26 (Madrid)",
+   "listed_on": "https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A-28606556",
+   "title": "Sociedad de Bolsas, Instruccion Operativa 124/2009 (relevant fact no. 117120)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=pxbx%2bqdXXx%2bLwELJcDC89Lojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "Grupo Ferrovial's exclusion from trading, and the admission of the merged company's 733,510,255 shares"
+  },
+  {
+   "id": "FR139",
+   "published": "2026-05-15",
+   "release_time": "registered with the CNMV 2026-05-15 08:14 (Madrid), before the open",
+   "listed_on": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR.aspx?nif=N0119863I",
+   "title": "Ferrovial, importe del dividendo flexible (other relevant information no. 40904)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bfa3f7fef-ab30-4170-9750-a29e5183a2ee%7d",
+   "supports": "the cash price of a flexible dividend, paid in shares or cash"
+  },
+  {
+   "id": "FR140",
+   "published": "2026-11-03",
+   "release_time": "registered with the CNMV 2026-11-03 08:17 (Madrid), before the open",
+   "listed_on": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR.aspx?nif=N0119863I",
+   "title": "Ferrovial, importe del segundo dividendo flexible (other relevant information no. 43459)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7beda4c92f-f078-4e7b-ad82-835a06928448%7d",
+   "supports": "the cash price of a flexible dividend, paid in shares or cash"
+  },
+  {
+   "id": "FR149",
+   "published": "2026-09-15",
+   "release_time": "registered with the CNMV 2026-09-14 20:14 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR.aspx?nif=N0119863I",
+   "title": "Ferrovial, Programa de recompra de acciones (other relevant information no. 42735)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7ba761e863-7488-4a2c-973e-7d952ea5a898%7d",
+   "supports": "the buyback programme's maximum"
+  },
+  {
+   "id": "FR173",
+   "published": "2026-04-30",
+   "release_time": "registered with the CNMV 2026-04-30 17:07 (Madrid), during the session",
+   "listed_on": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR.aspx?nif=N0119863I",
+   "title": "Ferrovial, transformacion en Ferrovial N.V. (other relevant information no. 40601)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b22ae6af7-707a-44e0-b517-114f22689b57%7d",
+   "supports": "transformacion en Ferrovial N.V."
+  },
+  {
+   "id": "FR174",
+   "published": "2026-08-20",
+   "release_time": "registered with the CNMV 2026-08-20 02:50 (Madrid), before the open",
+   "listed_on": "https://www.cnmv.es/portal/Informacion-Privilegiada/Resultado-IP.aspx?nif=N0119863I",
+   "title": "Ferrovial, seleccion para la I-24 en Tennessee (inside information no. 3339)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b5d82f588-649b-4baa-bf25-1821986df328%7d",
+   "supports": "seleccion para la I-24 en Tennessee"
+  },
+  {
+   "id": "FR175",
+   "published": "2026-09-11",
+   "release_time": "registered with the CNMV 2026-09-11 08:12 (Madrid), before the open",
+   "listed_on": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR.aspx?nif=N0119863I",
+   "title": "Ferrovial, exclusion de cotizacion de Euronext Amsterdam (other relevant information no. 42692)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bbd657eeb-bd41-4670-9ab5-679c80f8ead5%7d",
+   "supports": "exclusion de cotizacion de Euronext Amsterdam"
+  },
+  {
+   "id": "FR176",
+   "published": "2026-10-16",
+   "release_time": "registered with the CNMV 2026-10-15 20:52 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR.aspx?nif=N0119863I",
+   "title": "Ferrovial, seleccion para la I-285 East en Georgia (other relevant information no. 43192)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bc651ca71-6c5d-4f5a-ba3d-241d4049a4a5%7d",
+   "supports": "seleccion para la I-285 East en Georgia"
+  },
+  {
+   "id": "FR158",
+   "published": "2023-06-12",
+   "release_time": "registered with the CNMV 2023-06-12 17:04 (Madrid), during the session",
+   "listed_on": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR.aspx?nif=A81939209",
+   "title": "Ferrovial, procedimiento de canje de las acciones (other relevant information no. 22996)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b1a1c8fdf-7479-448f-a222-65df986a5cb4%7d",
+   "supports": "procedimiento de canje de las acciones"
+  },
+  {
+   "id": "FR172",
+   "published": "2025-07-04",
+   "release_time": "registered with the CNMV 2025-07-03 18:38 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR.aspx?nif=N0119863I",
+   "title": "Ferrovial, cierre de la venta de Heathrow (other relevant information no. 35654)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bae3b589d-7343-4bc4-a6de-6f94cd3e61d8%7d",
+   "supports": "cierre de la venta de Heathrow"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-12-11",
+   "title": "Yahoo Finance daily prices, Ferrovial N.V. (FER.MC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/FER.MC/history",
+   "supports": "close €56.72 as traded on AS_OF, the 52-week range, realized vol, beta, the 10-yr ex-FY19 ex-FY20 ex-FY21 ex-FY24 P/E distribution (daily closes from 2017-01-02); the same company in another legal form, after the exchange of one share for one in June 2023, so the price series goes on (ISIN NL0015001FS8, FR158, FR173)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

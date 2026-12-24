@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PCG  ·  PG&E Corporation  ·  $39.59  ·  RETROSPECTIVE as of 2008-05-30
+  Signal: ✕ AVOID   Ratio B: 2.04x   Adj gap: +0.30  [MODESTLY UNDERVALUED]
+  Point-in-time: 11 sources, latest published 2008-05-30; latest print Q1 2008 (May 6)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenues, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric                  $    10.5  $  10.5  $  11.4      +0.0      +0.9
+    +8.3% revenues in FY07
+  Natural gas               $     4.2  $   4.2  $   4.5      +0.0      +0.3
+    -0.8% revenues in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    14.7  $  14.7  $  15.9      +0.0      +1.2
+  FY2008E = FY07 $13.24B × (1 + 11.2%: no FY08 revenue guide in numbers, Q1 2008 revenue as reported, applied to the year (no FY08 revenue guide)); split pro rata to FY07 operating revenues by line (the statement of income)
+  Q1 2008 (May 6): revenues $3.73B +11.2%; Utility earnings -9.7%, electric revenues +15.6%;
+  operating margin 13.21% (-255.0bp); pre-tax margin 8.95% (-282.0bp); EPS from operations $0.62 vs $0.71
+  Activity: total operating revenues $3,733M vs $3,356M a year earlier; Pacific Gas and Electric Company earnings from operations $233M vs $258M; electric operating revenues $2,514M vs $2,175M; operating income $493M, income before income taxes $334M; dividends declared $0.39 a share in the quarter; EPS from operations $0.62 vs $0.71 (GAAP net $0.62 vs $0.71)
+  FY08: no revenue or margin guide in numbers (BASE takes Q1 2008 revenue growth as reported); EPS from operations $2.95 from the Q1 2008 release: 'Guidance for 2008 earnings from operations is reaffirmed in the $2.90-$3.00 per share range'
+
+  FY2008E EPS check:  $14.7B × 11.7% pre-tax × (1−34.9%) ÷ 0.356B  =  $3.14  (FY2008E: EPS from operations guide, the Q1 2008 release's earnings from operations EPS range $2.90-3.00, midpoint = $2.95)
+  FY2010E BEAR check: $14.7B × 11.7% ÷ 0.352B  =  $3.17  (scenario $0.54)
+  FY2010E BULL check: $15.9B × 12.1% ÷ 0.352B  =  $3.55  (scenario $3.68)
+  Every 1pp of pre-tax margin ≈ $0.27 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utility earnings growth           -1123.0%  ≥-560.0%    ≥4.0%  ≥340.0%     -9.7%  ◦ BASE  ██░░
+  Electric revenue growth            -17.0%   ≥-7.0%    ≥2.0%   ≥12.0%    +15.6%  ★ XBULL  ████
+  Revenue growth                     -16.0%   ≥-5.0%    ≥6.0%   ≥59.0%    +11.2%  ▲ BULL  ███░
+  Operating margin change           -14390.0bp  ≥-7420.0bp  ≥-450.0bp  ≥7780.0bp  -255.0bp  ▲ BULL  ███░
+  EPS growth (from operations)      -125.0%  ≥-57.0%   ≥10.0%   ≥60.0%    -12.7%  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   2.63 / 4.00  (back-solved from $40 + 15% hurdle)
+  SCA adjustment:    +0.23  ·  EPP-distance adj +0.00  →  Adj composite 2.93  →  Gap +0.30  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 revenues +5.6%; Q1 Utility earnings from operations -9.7%, operating margin 13.21% (-255bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 13.4x FY08E vs a 13.5x 7.4-yr median (48th percentile of its own range)  (+0.03 × 25%  =  +0.007)
+    +  Growth vs own history: no FY08 revenue guide in numbers, Q1 2008 revenue as reported +11.2% vs a 5.6% 6-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY07 free cash flow $(0.22)B (consolidated), dividend $1.56 a year, common stock dividends paid $496M in 2007; common stock repurchased none (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utility earnings growth              -9.7%  -1123.0%  -1113.3%  Rate cases and cost recovery go again…
+  Electric revenue growth             +15.6%    -17.0%  -32.6%  Electric rates, loads and procurement…
+  Revenue growth                      +11.2%    -16.0%  -27.2%  Gas and power prices and volumes fall
+  Operating margin change           -255.0bp  -14390.0bp  -14135.0bp  Costs and charges outrun revenues
+  EPS growth (from operations)        -12.7%   -125.0%  -112.3%  Earnings from operations per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$16  (model)  /  $2 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: Utility earnings growth went from +17.3% (Q4 2007) to -9.7% (Q1 2008);
+  the bear case needs electric revenues (+15.6% now) and revenues
+  (+11.2% now) to give way as well. the Utility's rate-regulated earnings on its rate base carry almost
+  all of it; the bear needs the rate cases to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.95  (FY2008E: EPS from operations guide, the Q1 2008 release's earnings from operations EPS range $2.90-3.00, midpoint = $2.95)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2001 2.3x, 2002 1.8x, 2003 6.2x, 2004 12.4x, 2005 13.6x, 2006 14.1x, 2007 15.4x, 2008 12.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $35/share
+  Current $40 vs Updated EPP $35:  +12%  moderate distance to floor
+  Bear $2 vs Updated EPP $35:  -94%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utility earnings growth                   -560.0     -550.3   BASE floor (vs -10 now)
+  Electric revenue growth                     -7.0      -22.6   BASE floor (vs +16 now)
+  Revenue growth                              -5.0      -16.2   BASE floor (vs +11 now)
+  Operating margin change                  -7420.0    -7165.0   BASE floor (vs -255 now)
+  EPS growth (from operations)               -57.0      -44.3   BASE floor (vs -13 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.95 × (1+9.7%)² = $3.55
+  At 13x P/E (conservative):  $46/share
+  + Cumul. dividends (2yr):  +$3.21/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $46  (▲7 from $40)
+  Conservative total return:  +25% over 2yr  = +12%/yr
+
+  At 13.4x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2010E EPS of $2.80,
+  i.e. -2.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $36.26  –  $49.80  (at 25th pct of range)
+  Annual dividend:      $1.56/share  (yield 3.9%)
+  Realized vol (1yr):   23% annualized
+  Beta vs broad market: 0.71
+  1-sigma range (1yr):  $30  –  $49  ($40 ± 23%)
+  2-sigma range (1yr):  $21  –  $58
+  ────────────────────────────────────────────────────────────
+  Bear $2 requires:  ~4.1σ price move  (unusual — requires fundamental break)
+  A regulated electric and natural gas utility holding company with a 0.7 beta: the stock is +9% off its March
+  low while Utility earnings growth went from +17.3% (Q4 2007) to -9.7% (Q1 2008).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.54   4.1x  $      2     6.0%      7.0%    -1.1pp  EPS -57.2%/yr (worst year FY01-FY07, capped at 0%); P/E to its 10th pct
+  BASE        3.68  13.5x  $     50    20.8%     24.6%    -3.7pp  EPS +11.7%/yr (Q1 revenue + margin + buyback); P/E at its 7.4-yr median
+  BULL        3.68  15.7x  $     58    61.6%     57.5%    +4.1pp  EPS +11.7%/yr (FY01-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.68  16.7x  $     61    11.6%     10.9%    +0.8pp  EPS +11.7%/yr (best 2-yr run FY01-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $53  /  Market EV: $52  /  Current: $40
+  Conservative EV (2yr, ④): $46 + $3.21 divs = $49 total value
+  Downside (→ Bear $2): 94.9%   Upside (→ Bull $58): 46.5%   Ratio B 2.04x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $40 the market needs $52 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.63 against a model
+  read of 2.93: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.04x     +12%    +0.30  MODESTLY UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.66x     +12%    +0.66  UNDERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     3.61x     +12%    -0.61  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.84x     +12%    +0.41  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.29x     +12%    +0.12  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.04x     +12%    +0.60  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.04x     -11%    +0.50  UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.04x     +12%    +0.59  UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (early August) — the next read on the Utility's earnings (-9.7% now) and electric revenues (+15.6% now)
+  (2) Margins — operating -255.0bp and pre-tax -282.0bp in Q1 2008: rate cases, power prices and charges
+  (3) The FY08 outlook — EPS from operations $2.95 (the Q1 2008 release's earnings from operations EPS range $2.90-3.00, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY07 net cash provided by operating activities $2,546M less capital expenditures $2,769M (consolidated: the Utility's investment in its rate base above all)
+  (5) Capital return at 13x — common stock dividends paid $496M in 2007; common stock repurchased none (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $35  |  ADD below ~$42  |  TRIM above $58
+════════════════════════════════════════════════════════════════════════
+

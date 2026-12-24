@@ -1,0 +1,65 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "NFLX",
+ "as_of": "2024-02-02",
+ "computed": "2026-11-30",
+ "data_source": "Yahoo Finance daily closes + dividends (NFLX, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2024-08-02",
+   "price": 613.64,
+   "dividends": 0,
+   "total_return_pct": 8.7,
+   "benchmark_total_return_pct": 8.5,
+   "excess_pct": 0.2,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2025-01-31",
+   "price": 976.76,
+   "dividends": 0,
+   "total_return_pct": 73.0,
+   "benchmark_total_return_pct": 23.2,
+   "excess_pct": 49.8,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2026-02-02",
+   "price": 827.6,
+   "dividends": 0,
+   "total_return_pct": 46.6,
+   "benchmark_total_return_pct": 43.6,
+   "excess_pct": 3.0,
+   "hurdle_pct": 32.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2025-06-30",
+   "price": 1339.13
+  },
+  "low": {
+   "date": "2024-04-30",
+   "price": 550.64
+  },
+  "max_drawdown_pct": -38.2,
+  "return_to_avg_price_m12_m24_pct": 93.7
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 2,
+   "why": "Netflix: scaled streaming leader with ads flywheel",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

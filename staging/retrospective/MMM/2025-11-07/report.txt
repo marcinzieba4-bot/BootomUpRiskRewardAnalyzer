@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  MMM  ·  3M Company  ·  $164.84  ·  RETROSPECTIVE as of 2025-11-07
+  Signal: ✕ AVOID   Ratio B: 661.50x   Adj gap: -1.88  [OVERVALUED]
+  Point-in-time: 11 sources, latest published 2025-11-07; latest print Q3 2025 (2025-10-21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenues, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Safety and Industrial     $    11.3  $  11.3  $  10.8      +0.0      -0.5
+    +0.0% revenues in 2024
+  Transportation and Elect  $     8.7  $   8.7  $   8.3      +0.0      -0.4
+    -1.4% revenues in 2024
+  Consumer                  $     5.1  $   5.1  $   4.9      +0.0      -0.2
+    -1.9% revenues in 2024
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    25.1  $  25.1  $  24.0      +0.0      -1.1
+  FY2025E = FY24 $24.57B × (1 + 2.0%: FY25 local-currency sales guide midpoint, applied to FY24 net sales (no currency guide)); split pro rata to 2024 net sales by business segment
+  Q3 2025 (2025-10-21): net sales $6.52B +3.5%; local currency +2.6%, price n/r;
+  operating margin 22.20% (+129.0bp); EPS $1.55 vs $2.48 (-37.5%), both as reported (GAAP)
+  Activity: Q3 2025 local-currency sales +2.6%, selling prices n/r, net sales +3.5%; as reported from continuing operations (GAAP): operating income $1,447M and diluted EPS $1.55 (the company's adjusted figures also remove recurring items: no field); the year-ago quarter $1,316M and $2.48 as the release shows it; local-currency sales including acquisitions: organic +2.6% (no acquisitions in the period); no selling price contribution printed (n/r)
+  FY25 guide (Q4 2024 release, Q1 2025 release, Q2 2025 release, Q3 2025 release): local-currency sales +2% (adjusted organic sales growth, excluding the manufactured PFAS products being exited (the 2007 divestiture-adjusted reading) ('~2.0 percent', a point)); adjusted basis (Q3 2025 release): •Adjusted EPS1 in the range of $7.95 to $8.05. (no field); adjusted organic sales growth '>2 percent', a one-sided bound: no field (the Q2 2025 point stands) (Q3 2025 release)
+
+  FY2025E EPS check:  $25.1B × 19.6% pre-tax × (1−16.7%) ÷ 0.538B  =  $7.62  (FY2025E: no EPS range for the year yet, FY24's $7.26 stands (GAAP; the year's EPS guides are on the company's adjusted basis only: no field))
+  FY2027E BEAR check: $25.1B × 19.6% ÷ 0.521B  =  $7.87  (scenario $3.54)
+  FY2027E BULL check: $24.0B × 20.0% ÷ 0.521B  =  $7.68  (scenario $7.79)
+  Every 1pp of pre-tax margin ≈ $0.39 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Local-currency sales growth         -7.0%   ≥-1.0%    ≥6.0%   ≥11.0%     +2.6%  ◦ BASE  ██░░
+  EPS growth (as reported)           -24.0%   ≥-7.0%   ≥10.0%   ≥24.0%    -37.5%  ⚠ BEAR  █░░░
+  Sales growth                       -14.0%   ≥-4.0%    ≥6.0%   ≥12.0%     +3.5%  ◦ BASE  ██░░
+  Op. margin chg (as reported)      -300.0bp  ≥-110.0bp  ≥80.0bp  ≥260.0bp  +129.0bp  ▲ BULL  ███░
+  Selling price change                -3.0%   ≥-1.0%    ≥0.0%    ≥1.0%       n/r  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $165 + 15% hurdle)
+  SCA adjustment:    +0.04  ·  EPP-distance adj -0.10  →  Adj composite 1.89  →  Gap -1.88  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 net sales -0.1%, local currency +0.0%; Q3 local currency +2.6%, operating margin 22.20% (+129bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.7x FY25E vs a 19.9x 10-yr ex-FY23 median (89th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY25 local-currency sales guide +2% vs a -0.1% 9-yr median  (+0.21 × 20%  =  +0.042)
+    +  FY24 free cash flow $0.64B (operating cash flow $1.819B less capital spending $1.181B), dividend $2.92 a year, In 2024, the Company purchased $1,801 million of its own stock, compared to $33 million of stock purchases in 2023.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Local-currency sales growth          +2.6%     -7.0%   -9.6%  Organic volumes fall with industrial …
+  EPS growth (as reported)            -37.5%    -24.0%  +13.5%  Volume deleverage outruns the cost ac…
+  Sales growth                         +3.5%    -14.0%  -17.5%  Volumes and a stronger dollar both cu…
+  Op. margin chg (as reported)      +129.0bp  -300.0bp  -429.0bp  Deleverage and raw materials squeeze …
+  Selling price change                   n/r     -3.0%     n/r  Prices cut to hold volume
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$87  (model)  /  $59 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: Local-currency sales growth went from +0.6% (Q2 2025) to +2.6% (Q3 2025);
+  the bear case needs EPS (-37.5% now) and sales
+  (+3.5% now) to give way as well. Three businesses, more than half of sales outside the United States and price
+  increases against raw materials; the bear needs volume to fall across most of them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.26  (FY2025E: no EPS range for the year yet, FY24's $7.26 stands (GAAP; the year's EPS guides are on the company's adjusted basis only: no field))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2015 19.4x, 2016 16.8x, 2017 19.0x, 2018 18.0x, 2019 17.1x, 2020 13.3x, 2021 16.3x, 2022 15.2x, 2024 12.5x, 2025 17.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $116/share
+  Current $165 vs Updated EPP $116:  +42%  ⚠ far above floor — large drawdown room
+  Bear $59 vs Updated EPP $116:  -49%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Local-currency sales growth                 -1.0       -3.6   BASE floor (vs +3 now)
+  EPS growth (as reported)                    -7.0      +30.5   BASE floor (vs -38 now)
+  Sales growth                                -4.0       -7.5   BASE floor (vs +4 now)
+  Op. margin chg (as reported)              -110.0     -239.0   BASE floor (vs +129 now)
+  Selling price change                        -1.0        n/r   BASE floor (not reported now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.26 × (1+1.6%)² = $7.49
+  At 19x P/E (conservative):  $142/share
+  + Cumul. dividends (2yr):  +$6.02/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $142  (▼22 from $165)
+  Conservative total return:  -10% over 2yr  = -5%/yr
+
+  1.6% EPS growth is what is left once the premium multiple (22.7x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2027E EPS of $8.36,
+  i.e. 7.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $121.98  –  $172.85  (at 84th pct of range)
+  Annual dividend:      $2.92/share  (yield 1.8%)
+  Realized vol (1yr):   30% annualized
+  Beta vs broad market: 1.08
+  1-sigma range (1yr):  $116  –  $214  ($165 ± 30%)
+  2-sigma range (1yr):  $67  –  $262
+  ────────────────────────────────────────────────────────────
+  Bear $59 requires:  ~2.2σ price move  (unusual — requires fundamental break)
+  A diversified industrial with a 1.1 beta: the stock is +31% off its December
+  low while Local-currency sales growth went from +0.6% (Q2 2025) to +2.6% (Q3 2025).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.54  16.8x  $     59    20.2%      1.2%   +18.9pp  EPS -30.1%/yr (worst year FY15-FY24 ex-FY23, capped at 0%); P/E to its 10th pct
+  BASE        7.79  19.9x  $    155    59.6%      4.3%   +55.3pp  EPS +3.6%/yr (FY25 LC guide + margin + buyback); P/E at its 10-yr ex-FY23 median
+  BULL        7.79  21.2x  $    165    17.1%     15.0%    +2.1pp  EPS +3.6%/yr (FY15-FY24 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.82  22.9x  $    202     3.2%     79.5%   -76.2pp  EPS +10.2%/yr (best 2-yr run FY15-FY24 ex-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $139  /  Market EV: $193  /  Current: $165
+  Conservative EV (2yr, ④): $142 + $6.02 divs = $148 total value
+  Downside (→ Bear $59): 64.2%   Upside (→ Bull $165): 0.1%   Ratio B 661.50x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $165 the market needs $218 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.89: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                     661.50x     +42%    -1.88  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     7.66x     +42%    -1.79  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +42%    -1.88  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         20.12x     +42%    -1.91  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +42%    -1.91  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)           661.50x     +42%    -1.58  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)               661.50x     +20%    -1.78  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                  661.50x     +42%    -1.88  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2025 print — the next read on local-currency sales (+2.6% now) and price (n/r now)
+  (2) Margins — operating +129.0bp in Q3 2025 (as reported): volume, raw materials, restructuring and litigation
+  (3) The FY25 outlook — EPS on the company's adjusted basis only (Q3 2025 release): no GAAP range
+  (4) FY25 local-currency sales guide +2% (Q2 2025 release)
+  (5) Capital return at 23x — In 2024, the Company purchased $1,801 million of its own stock, compared to $33 million of stock purchases in 2023.: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $116  |  ADD below ~$132  |  TRIM above $165
+════════════════════════════════════════════════════════════════════════
+

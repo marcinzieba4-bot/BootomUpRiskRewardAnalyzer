@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DE",
+ "company": "Deere & Company",
+ "as_of": "2023-09-15",
+ "price_date": "2023-09-15",
+ "price": 412.11,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); farm and construction equipment signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: no 10-K read to date calls the business cyclical; the FY2022 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields, and government policies, including global trade policies, the amount and timing of government payments, and policies related to climate change' and 'General economic conditions, interest rate levels, the availability of credit, and certain commodity prices, such as oil and gas, and those applicable to pulp, paper, and saw logs, also influence sales'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2022 10-K does not contain the word 'cloud', and Deere sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: Deere is a manufacturer, not a retailer or distributor; the FY2022 10-K does not contain the word 'e-commerce' and says 'John Deere manufactures its production and precision agriculture equipment for sale primarily through independent retail dealer networks'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2022 10-K contains neither 'streaming' nor 'television'; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Deere owns no oil, gas or coal reserves and no refinery; the FY2022 10-K names emission rules as a cost ('Compliance with emissions regulations has added and will continue to add to the cost of John Deere’s products'), not as stranded assets; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', does not apply: Deere sells tractors and construction machines, not cars, car parts or fuel; the FY2022 10-K does not contain the words 'electric vehicle' and names bans on engines as a rule-making risk ('Increasingly stringent engine emission regulations or bans on internal combustion engines could impact John Deere’s ability to manufacture and distribute certain engines or equipment'), not as sales lost to battery machines; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', does not apply: Deere's finance arm lends against equipment; the FY2022 10-K does not contain the words 'crypto', 'bitcoin' or 'blockchain'; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', does not apply: Deere sells tractors, combines and construction machines, none of the products in that scope; the FY2022 10-K contains neither 'generative' nor 'artificial intelligence'; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', does not apply: Deere sells no food, beverage or medical device; the FY2022 10-K does not contain the words 'obesity' or 'weight-loss')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "DURABLE: no 10-K read to date calls the business cyclical; the FY2022 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields, and government policies, including global trade policies, the amount and timing of government payments, and policies related to climate change' and 'General economic conditions, interest rate levels, the availability of credit, and certain commodity prices, such as oil and gas, and those applicable to pulp, paper, and saw logs, also influence sales'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2022 10-K does not contain the word 'cloud', and Deere sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: Deere is a manufacturer, not a retailer or distributor; the FY2022 10-K does not contain the word 'e-commerce' and says 'John Deere manufactures its production and precision agriculture equipment for sale primarily through independent retail dealer networks'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2022 10-K contains neither 'streaming' nor 'television'; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Deere owns no oil, gas or coal reserves and no refinery; the FY2022 10-K names emission rules as a cost ('Compliance with emissions regulations has added and will continue to add to the cost of John Deere’s products'), not as stranded assets; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', does not apply: Deere sells tractors and construction machines, not cars, car parts or fuel; the FY2022 10-K does not contain the words 'electric vehicle' and names bans on engines as a rule-making risk ('Increasingly stringent engine emission regulations or bans on internal combustion engines could impact John Deere’s ability to manufacture and distribute certain engines or equipment'), not as sales lost to battery machines; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', does not apply: Deere's finance arm lends against equipment; the FY2022 10-K does not contain the words 'crypto', 'bitcoin' or 'blockchain'; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', does not apply: Deere sells tractors, combines and construction machines, none of the products in that scope; the FY2022 10-K contains neither 'generative' nor 'artificial intelligence'; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', does not apply: Deere sells no food, beverage or medical device; the FY2022 10-K does not contain the words 'obesity' or 'weight-loss'). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.77x; +2% to EPP floor; model-vs-market gap +1.40; conservative 2yr +53%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.77,
+  "ratio_b_fmt": "0.77x",
+  "epp": 405.68,
+  "epp_gap_pct": 1.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.8,
+  "sca": 0.346,
+  "adj_composite": 3.146,
+  "market_composite": 1.75,
+  "adj_gap": 1.4,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 53.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 15.11,
+    "pe": 10.6,
+    "price": 160,
+    "desc": "EPS -33.1%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 42.86,
+    "pe": 15.9,
+    "price": 681,
+    "desc": "EPS +12.6%/yr (Q3 sales growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 42.86,
+    "pe": 17.3,
+    "price": 741,
+    "desc": "EPS +12.6%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 90.57,
+    "pe": 19.1,
+    "price": 1730,
+    "desc": "EPS +63.7%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 1.6,
+   "adj_gap": 1.4,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 53.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.5,
+   "epp_gap_pct": 1.6,
+   "adj_gap": 1.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 53.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.97,
+   "epp_gap_pct": 1.6,
+   "adj_gap": 1.22,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 53.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.7,
+   "epp_gap_pct": 1.6,
+   "adj_gap": 1.44,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 53.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.84,
+   "epp_gap_pct": 1.6,
+   "adj_gap": 1.36,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 53.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 1.6,
+   "adj_gap": 1.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 53.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.77,
+   "epp_gap_pct": -18.7,
+   "adj_gap": 1.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 53.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 1.6,
+   "adj_gap": 1.51,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 53.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "DE (retrospective, 2023-09-15) ◎ ACCUMULATE — Ratio B 0.77x (61.2% downside to Bear $160 / +79.8% upside to Bull $741) | Adj composite 3.15 vs market 1.75: gap +1.40 [UNDERVALUED] | +2% above the EPP floor $406 (12x FY23E $33.81) | Conservative 2-yr case: +53.2% total (+26.6%/yr) | At 12.2x FY23E the 15% hurdle price $545 sits at or below the BASE case; production and precision ag sales +11.6% and small ag and turf sales +2.9%, construction and forestry sales +14.4% in Q3 FY23, forward sales +9.9% (Q3 FY23 equipment sales growth (no company sales outlook, by division only)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "DR124",
+   "published": "2022-12-15",
+   "filed": "accepted 2022-12-15 11:32 ET, before the close",
+   "title": "Deere & Company, FY2022 Form 10-K (accession 0001558370-22-018703)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000155837022018703/de-20221030x10k.htm",
+   "supports": "the FY2022 history vintage: 2013-2022; the business, demand and theme sentences; a repurchase authorization"
+  },
+  {
+   "id": "DR92",
+   "published": "2018-11-21",
+   "filed": "accepted 2018-11-21 06:05 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2018 results (8-K, Exhibit 99.1) (accession 0001104659-18-069483)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465918069483/a18-40408_18k.htm",
+   "supports": "the Q4 FY2018 print, the FY2018 figures and the FY2019 outlook"
+  },
+  {
+   "id": "DR98",
+   "published": "2019-11-27",
+   "filed": "accepted 2019-11-27 06:05 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2019 results (8-K, Exhibit 99.1) (accession 0001558370-19-011223)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000155837019011223/de-20190702x8kd3d8324.htm",
+   "supports": "the Q4 FY2019 print, the FY2019 figures and the FY2020 outlook"
+  },
+  {
+   "id": "DR122",
+   "published": "2022-11-23",
+   "filed": "accepted 2022-11-23 06:03 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2022 results (8-K, Exhibit 99.1) (accession 0001558370-22-018162)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000155837022018162/de-20221123x8k.htm",
+   "supports": "the Q4 FY2022 print, the FY2022 figures and the FY2023 outlook"
+  },
+  {
+   "id": "DR125",
+   "published": "2023-02-17",
+   "filed": "accepted 2023-02-17 06:05 ET, before the open",
+   "title": "Deere & Company, Q1 FY2023 results (8-K, Exhibit 99.1) (accession 0001558370-23-001480)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000155837023001480/de-20230217x8k.htm",
+   "supports": "the Q1 FY2023 print and the outlook"
+  },
+  {
+   "id": "DR127",
+   "published": "2023-05-19",
+   "filed": "accepted 2023-05-19 06:01 ET, before the open",
+   "title": "Deere & Company, Q2 FY2023 results (8-K, Exhibit 99.1) (accession 0001558370-23-010220)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000155837023010220/de-20230519x8k.htm",
+   "supports": "the Q2 FY2023 print and the outlook"
+  },
+  {
+   "id": "DR128",
+   "published": "2023-08-18",
+   "filed": "accepted 2023-08-18 06:01 ET, before the open",
+   "title": "Deere & Company, Q3 FY2023 results (8-K, Exhibit 99.1) (accession 0001558370-23-015085)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000155837023015085/de-20230818x8k.htm",
+   "supports": "the Q3 FY2023 print and the outlook"
+  },
+  {
+   "id": "DR129",
+   "published": "2023-08-30",
+   "filed": "accepted 2023-08-30 12:25 ET, before the close",
+   "title": "Deere & Company, dividend announcement (8-K, Exhibit 99.1) (accession 0001558370-23-015338)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000155837023015338/de-20230830x8k.htm",
+   "supports": "the quarterly dividend of $1.35"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-09-15",
+   "title": "Yahoo Finance daily prices, Deere & Company common stock (NYSE: DE) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DE/history",
+   "supports": "close $412.11 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

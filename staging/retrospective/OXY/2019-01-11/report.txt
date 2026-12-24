@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  OXY  ·  Occidental Petroleum Corporation  ·  $66.22  ·  RETROSPECTIVE as of 2019-01-11
+  Signal: ◉ BUY   Ratio B: 0.50x   Adj gap: +1.72  [UNDERVALUED]
+  Point-in-time: 24 sources, latest published 2019-01-11; latest print Q3 2018 (Nov 5)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oil and Gas                   $ 13.69  $13.69  $11.87    +0.00    -1.82
+    +23.4% revenue in FY17
+  Chemical                      $  7.57  $ 7.57  $ 6.57    +0.00    -1.00
+    +15.9% revenue in FY17
+  Midstream and marketing, net  $  0.49  $ 0.49  $ 0.43    +0.00    -0.06
+    -758.1% revenue in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 21.75  $21.75  $18.87    +0.00    -2.88
+  FY2018E = FY17 $12.508B × (1 + 73.9%: the Q3 2018 revenue growth (no revenue guide), YoY, applied to the year (no FY18 revenue guide)); split pro rata to FY17 net sales by segment (FY2017 10-K)
+  Q3 2018 (Nov 5): net sales $5.216B +73.9% YoY; production 681 MBOE a day (+13.5%); chemical net sales $1.185B (+10.6%);
+  pre-tax margin 49.44% (+4027.4bp); EPS $1.77 vs $0.18 (+883.3%)
+  Revenue: net sales $5,216M vs $2,999M a year earlier; production 681 thousand BOE a day vs 600, as reported, sold operations in; chemical net sales $1,185M vs $1,071M; core results per diluted share $1.77 vs $0.18 (GAAP, net income $2.44 vs $0.25); diluted shares 763M
+  FY18 outlook (display only; BASE takes Q3 2018 net sales growth): '2018 capital budget of $3.9 billion and estimated production growth of 8 to 12 percent, with 40 percent annual growth in Permian Resources' (Q4 2017 release, 2018-02-14) — a volume outlook, no input of method r2 (the XOM production rule); sales and purchases (2018-11-06, text only): completed: 'In September 2018, Occidental closed on the sale of certain domestic midstream assets for total consideration of $2.6 billion'; the end of a contract: 'Qatar Petroleum’s decision to take over operatorship and ownership of the Idd El-Shargi North Dome offshore field in Qatar upon the contract expiration in October 2019'
+
+  FY2018E EPS check:  $21.750B × 7.8% pre-tax × (1−1.8%) ÷ 0.763B  =  $2.17  (FY2018E: no EPS guide in numbers, FY17's $0.89 (core results per diluted share) stands)
+  FY2020E BEAR check: $21.750B × 7.8% ÷ 0.752B  =  $2.21  (scenario $0.00)
+  FY2020E BULL check: $18.870B × 8.2% ÷ 0.752B  =  $2.01  (scenario $2.72)
+  Every 1pp of pre-tax margin ≈ $0.280 EPS ≈ $4.76/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil and gas production                -11.0%    ≥-3.0%     ≥5.0%    ≥14.0%    +13.5%  ▲ BULL  ███░
+  Chemical net sales                    -66.0%   ≥-32.0%     ≥3.0%    ≥26.0%    +10.6%  ▲ BULL  ███░
+  Revenue growth                        -53.0%   ≥-18.0%    ≥16.0%    ≥52.0%    +73.9%  ★ XBULL  ████
+  EPS growth                            -85.0%   ≥-21.0%    ≥44.0%   ≥422.0%   +883.3%  ★ XBULL  ████
+  Pre-tax margin change               -1850.0bp  ≥-720.0bp  ≥420.0bp  ≥1090.0bp  +4027.4bp  ★ XBULL  ████
+  Energy transition: oil and gas reserves    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.30 / 4.00
+  Market composite:   1.40 / 4.00  (back-solved from $66.22 + 15% hurdle)
+  SCA adjustment:    +0.12  ·  EPP-distance adj -0.30  →  Adj composite 3.12  →  Gap +1.72  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 production 602 thousand BOE a day (-4.4%), chemical net sales $4.355B (+15.9%) (FY2017 10-K); Q3 681 and $1.185B (+13.5% and +10.6% YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 74.4x FY18E vs a 17.0x 10-yr ex-FY16 median (76th percentile of its own range)  (-0.43 × 25%  =  -0.107)
+    +  Growth vs own history: Q3 2018 revenue growth (no revenue guide) +73.9% vs a 0.3% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $2.954B, total debt $10.314B (Q3 2018), FY17 free cash flow $1.397B (operating cash flow from continuing operations $4,996M less capital expenditures $3,599M (FY2017 10-K)), dividend $3.12 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Oil and gas production                +13.5%    -11.0%  -24.5%  Decline, contract terms and disruptions
+  Chemical net sales                    +10.6%    -66.0%  -76.6%  Housing and industrial demand fall
+  Revenue growth                        +73.9%    -53.0%  -126.9%  Oil and gas prices fall
+  EPS growth                           +883.3%    -85.0%  -968.3%  Prices fall faster than costs and taxes
+  Pre-tax margin change               +4027.4bp  -1850.0bp  -5877.4bp  Costs and impairments outrun prices
+  Energy transition: oil and gas reserves    +2.0/4    +1.0/4  -1.0/4  Decarbonisation strands oil and gas r…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$63.02  (model)  /  $0.00 (defined)
+  Bear probability (proxy model):  3.2%
+
+  KEY TRIGGER: production went from +6.3% (Q2 2018) to +13.5% YoY (Q3 2018), revenue +73.9%;
+  the bear case needs revenue (+73.9% now) falling faster than costs and taxes,
+  with the pre-tax margin (+4027.4bp now) giving way. An oil and gas producer's downturn shows up in commodity prices
+  first; the bear needs prices to stop covering costs, taxes and capital spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.89  (FY2018E: no EPS guide in numbers, FY17's $0.89 (core results per diluted share) stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2009 12.1x, 2010 12.6x, 2011 8.2x, 2012 10.4x, 2013 13.5x, 2014 15.1x, 2015 530.3x, 2017 65.2x, 2018 64.2x, 2019 68.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $12.46/share
+  Current $66.22 vs Updated EPP $12.46:  +431%  ⚠ far above floor — large drawdown room
+  Bear $0.00 vs Updated EPP $12.46:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Oil and gas production                        -3.0      -16.5   BASE floor (vs +14 now)
+  Chemical net sales                           -32.0      -42.6   BASE floor (vs +11 now)
+  Revenue growth                               -18.0      -91.9   BASE floor (vs +74 now)
+  EPS growth                                   -21.0     -904.3   BASE floor (vs +883 now)
+  Pre-tax margin change                       -720.0    -4747.4   BASE floor (vs +4027 now)
+  Energy transition: oil and gas reserves             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.89 × (1+72.7%)² = $2.65
+  At 17x P/E (conservative):  $45.11/share
+  + Cumul. dividends (2yr):  +$6.43/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $45.11  (▼21.11 from $66.22)
+  Conservative total return:  -22% over 2yr  = -11%/yr
+
+  72.7% EPS growth is what is left once the premium multiple (74.4x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2020E EPS of $3.52,
+  i.e. 98.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $56.83  –  $87.67  (at 30th pct of range)
+  Annual dividend:      $3.12/share  (yield 4.7%)
+  Realized vol:         26% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.90
+  1-sigma range (1yr):  $48.94  –  $83.50  ($66.22 ± 26%)
+  2-sigma range (1yr):  $31.65  –  $100.79
+  ────────────────────────────────────────────────────────────
+  Bear $0.00 requires:  ~3.8σ price move  (unusual — requires fundamental break)
+  An oil and gas producer with a chemicals business, whose revenue follows prices: the stock is +16% off its December
+  low (52 weeks) while production went from +6.3% (Q2 2018) to +13.5% YoY (Q3 2018), revenue +73.9%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.00   11.8x  $   0.00     3.2%     61.2%   -58.0pp  EPS -97.5%/yr (worst year FY08-FY17 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        2.72   17.0x  $  46.24    11.2%     28.9%   -17.7pp  EPS +74.7%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY16 median
+  BULL        2.72   73.1x  $ 198.83    39.2%      8.3%   +30.9pp  EPS +74.7%/yr (FY08-FY17 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.60  563.4x  $3,718.44    46.3%      1.6%   +44.8pp  EPS +172.3%/yr (best 2-yr run FY08-FY17 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,805.88  /  Market EV: $88.04  /  Current: $66.22
+  Conservative EV (2yr, ④): $45.11 + $6.43 divs = $51.54 total value
+  Downside (→ Bear $0.00): 100.0%   Upside (→ Bull $198.83): 200.3%   Ratio B 0.50x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $66.22 the market needs $87.58 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.40 against a model
+  read of 3.12: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.50x    +431%    +1.72  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.05x    +431%    +1.90  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +431%    +0.50  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.48x    +431%    +1.74  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.52x    +431%    +1.71  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.50x    +431%    +2.02  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.50x    +338%    +1.72  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.50x    +431%    +1.76  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 and full-year print (mid February) — revenue against the Q3 2018 revenue growth (no revenue guide): +73.9% YoY
+  (2) Pre-tax margin — +4027bp in Q3 2018: what must hold if oil and gas prices do not
+  (3) The FY18 outlook — production volumes and chemical earnings, not revenue or EPS (Q4 2017 release): oil and gas prices set revenue
+  (4) Volumes — production +13.5% and chemical net sales +10.6% in Q3 2018 against net sales +73.9%: the gap is mostly oil and gas prices
+  (5) Capital structure at 74x — dividend raised to $0.78 a quarter; 'Share repurchases of $887 million'
+  ◉ BUY  |  EPP floor $12.46  |  ADD below ~$39.30  |  TRIM above $198.83
+════════════════════════════════════════════════════════════════════════
+

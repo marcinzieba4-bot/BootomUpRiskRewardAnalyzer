@@ -1,0 +1,310 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SBUX",
+ "company": "Starbucks Corporation",
+ "as_of": "2021-06-11",
+ "price_date": "2021-06-11",
+ "price": 112.56,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); specialty-coffee retail signals with Starbucks' rule-T thresholds; fiscal years ending on the Sunday closest to September 30",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Our fiscal year ends on the Sunday closest to September 30.' 'Our primary competitors for coffee beverage sales are specialty coffee shops.' 'We continue to experience direct competition from large competitors in the quick-service restaurant sector and the ready-to-drink coffee beverage market, in addition to both well-established and start-up companies in many international markets ...' (FY2020 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); no disruption theme in taxonomy_eras.json is live for a coffee retailer on this date: OFFSHORE (from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30) is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01) is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04) is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12) is scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01) is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21) is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; Starbucks sells coffee in its own and licensed stores; CLOUD read on the FY2020 10-K: the FY2020 10-K's one cloud word is about Starbucks' own information technology systems ('Many of our information technology systems (and those of our licensees and other third-party business partners, whether cloud-based or hosted in proprietary servers) ...'): Starbucks uses cloud services and sells no on-premise hardware, storage, databases or data-center outsourcing, so out of scope; ECOMMERCE read on the FY2020 10-K: the FY2020 10-K contains neither 'e-commerce' nor 'ecommerce' (asserted); its one 'Amazon' is a Starbucks officer's seat on Amazon.com, Inc.'s board ('a director on the Board of Directors of Amazon.com, Inc.'); 'online' is Starbucks' own channel ('point-of-sale processing and payment in our stores and online'), and Starbucks' primary competitors are coffee shops and quick-service restaurants ('Our primary competitors for coffee beverage sales are specialty coffee shops.'): a coffee house's handcrafted beverages are not the goods e-commerce displaces from physical retail, so out of scope (as read in 2014-2017); STREAMING read on the FY2020 10-K: no FY2020 10-K contains the word streaming (asserted): a coffee retailer is not the linear television network or pay-television bundle the theme's scope names; ENERGY_TRANSITION read on the FY2020 10-K: the FY2020 10-K's climate words are about its coffee supply and operating costs ('weather (including the potential effects of climate change)'); Starbucks holds no oil, gas or coal reserves and no refinery, so out of scope; EV read on the FY2020 10-K: no FY2020 10-K contains 'electric vehicle' (asserted): Starbucks makes no internal-combustion powertrain or auto part and runs no fuel retail, so out of scope; CRYPTO read on the FY2020 10-K: no FY2020 10-K contains crypto, bitcoin, blockchain or digital currency (asserted): Starbucks is a coffee retailer, not the payments network, bank, exchange or remittance business the theme's scope names (its stored value cards are its own customers' prepayments), so out of scope; so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Our fiscal year ends on the Sunday closest to September 30.' 'Our primary competitors for coffee beverage sales are specialty coffee shops.' 'We continue to experience direct competition from large competitors in the quick-service restaurant sector and the ready-to-drink coffee beverage market, in addition to both well-established and start-up companies in many international markets ...' (FY2020 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); no disruption theme in taxonomy_eras.json is live for a coffee retailer on this date: OFFSHORE (from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30) is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01) is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04) is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12) is scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01) is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21) is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; Starbucks sells coffee in its own and licensed stores; CLOUD read on the FY2020 10-K: the FY2020 10-K's one cloud word is about Starbucks' own information technology systems ('Many of our information technology systems (and those of our licensees and other third-party business partners, whether cloud-based or hosted in proprietary servers) ...'): Starbucks uses cloud services and sells no on-premise hardware, storage, databases or data-center outsourcing, so out of scope; ECOMMERCE read on the FY2020 10-K: the FY2020 10-K contains neither 'e-commerce' nor 'ecommerce' (asserted); its one 'Amazon' is a Starbucks officer's seat on Amazon.com, Inc.'s board ('a director on the Board of Directors of Amazon.com, Inc.'); 'online' is Starbucks' own channel ('point-of-sale processing and payment in our stores and online'), and Starbucks' primary competitors are coffee shops and quick-service restaurants ('Our primary competitors for coffee beverage sales are specialty coffee shops.'): a coffee house's handcrafted beverages are not the goods e-commerce displaces from physical retail, so out of scope (as read in 2014-2017); STREAMING read on the FY2020 10-K: no FY2020 10-K contains the word streaming (asserted): a coffee retailer is not the linear television network or pay-television bundle the theme's scope names; ENERGY_TRANSITION read on the FY2020 10-K: the FY2020 10-K's climate words are about its coffee supply and operating costs ('weather (including the potential effects of climate change)'); Starbucks holds no oil, gas or coal reserves and no refinery, so out of scope; EV read on the FY2020 10-K: no FY2020 10-K contains 'electric vehicle' (asserted): Starbucks makes no internal-combustion powertrain or auto part and runs no fuel retail, so out of scope; CRYPTO read on the FY2020 10-K: no FY2020 10-K contains crypto, bitcoin, blockchain or digital currency (asserted): Starbucks is a coffee retailer, not the payments network, bank, exchange or remittance business the theme's scope names (its stored value cards are its own customers' prepayments), so out of scope; so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.63x; +98% to EPP floor; model-vs-market gap +1.06; conservative 2yr +123%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.63,
+  "ratio_b_fmt": "0.63x",
+  "epp": 56.7,
+  "epp_gap_pct": 98.5,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.65,
+  "sca": 0.1,
+  "adj_composite": 2.65,
+  "market_composite": 1.59,
+  "adj_gap": 1.06,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 123.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.2,
+    "pe": 19.0,
+    "price": 3.8,
+    "desc": "EPS -72.9%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.04,
+    "pe": 28.6,
+    "price": 258.54,
+    "desc": "EPS +83.0%/yr (FY21 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 9.04,
+    "pe": 31.4,
+    "price": 283.86,
+    "desc": "EPS +83.0%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.04,
+    "pe": 43.6,
+    "price": 394.14,
+    "desc": "EPS +83.0%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.63,
+   "epp_gap_pct": 98.5,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 123.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.38,
+   "epp_gap_pct": 98.5,
+   "adj_gap": 1.2,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 123.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 98.5,
+   "adj_gap": 0.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 123.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.6,
+   "epp_gap_pct": 98.5,
+   "adj_gap": 1.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 123.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.67,
+   "epp_gap_pct": 98.5,
+   "adj_gap": 1.04,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 123.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.63,
+   "epp_gap_pct": 98.5,
+   "adj_gap": 1.36,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 123.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.63,
+   "epp_gap_pct": 73.7,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 123.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.63,
+   "epp_gap_pct": 98.5,
+   "adj_gap": 1.11,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 123.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "SBUX (retrospective, 2021-06-11) ◉ BUY — Ratio B 0.63x (96.6% downside to Bear $3.80 / +152.2% upside to Bull $283.86) | Adj composite 2.65 vs market 1.59: gap +1.06 [UNDERVALUED] | +99% above the EPP floor $56.70 (21x FY21E $2.70) | Conservative 2-yr case: +123.4% total (+61.7%/yr) | At 41.7x FY21E the 15% hurdle price $148.86 sits at or below the BASE case; revenue +11.2% YoY in Q2 FY21, forward revenues +21.18-24.59% (FY21 revenue growth guide (Q2 FY21 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SB90",
+   "published": "2020-11-13",
+   "filed": "accepted 2020-11-12 16:59 ET (after the close); public before the open of 2020-11-13",
+   "title": "Starbucks 10-K for fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922420000078/0000829224-20-000078.txt",
+   "supports": "the fiscal 2020 history vintage (five-year data 2016-2020, statements 2018-2020), segments, the Item 1, competition, listing and dividend sentences, and the live themes' words"
+  },
+  {
+   "id": "SB30",
+   "published": "2013-11-19",
+   "filed": "accepted 2013-11-18 16:44 ET (after the close); public before the open of 2013-11-19",
+   "title": "Starbucks 10-K for fiscal 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922413000044/0000829224-13-000044.txt",
+   "supports": "the fiscal 2013 history vintage (five-year data 2009-2013, statements 2011-2013), segments, the Item 1, competition, listing and dividend sentences"
+  },
+  {
+   "id": "SB38",
+   "published": "2011-11-04",
+   "filed": "accepted 2011-11-03 16:06 ET (after the close); public before the open of 2011-11-04",
+   "title": "Starbucks Q4 FY11 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000115752311006416/0001157523-11-006416.txt",
+   "supports": "the Q4 FY11 statement of earnings, store data, balance sheet (Q4 releases) and targets"
+  },
+  {
+   "id": "SB48",
+   "published": "2013-11-13",
+   "filed": "accepted 2013-11-13 06:18 ET (before the open)",
+   "title": "Starbucks 8-K (Items 2.02, 9.01), 2013-11-12: the Kraft arbitration award and the updated fiscal 2013 statements, exhibit 99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922413000041/0000829224-13-000041.txt",
+   "supports": "the Q4 FY13 and fiscal 2013 results restated for the $2,784.1 million litigation charge (GAAP EPS $(1.64) and $0.01) and the company's figures excluding it ($0.63 and $2.26, unchanged from the release); the vintage's fiscal 2013 EPS"
+  },
+  {
+   "id": "SB53",
+   "published": "2014-11-17",
+   "filed": "accepted 2014-11-14 16:08 ET (after the close); public before the open of 2014-11-17",
+   "title": "Starbucks 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922414000041/0000829224-14-000041.txt",
+   "supports": "the fiscal 2014 history vintage (five-year data 2010-2014, statements 2012-2014), segments, the Item 1, competition, listing and dividend sentences, and the live themes' words"
+  },
+  {
+   "id": "SB54",
+   "published": "2015-11-13",
+   "filed": "accepted 2015-11-12 16:26 ET (after the close); public before the open of 2015-11-13",
+   "title": "Starbucks 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922415000038/0000829224-15-000038.txt",
+   "supports": "the fiscal 2015 history vintage (five-year data 2011-2015, statements 2013-2015), segments, the Item 1, competition, listing and dividend sentences, and the live themes' words"
+  },
+  {
+   "id": "SB55",
+   "published": "2016-11-21",
+   "filed": "accepted 2016-11-18 16:06 ET (after the close); public before the open of 2016-11-21",
+   "title": "Starbucks 10-K for fiscal 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922416000083/0000829224-16-000083.txt",
+   "supports": "the fiscal 2016 history vintage (five-year data 2012-2016, statements 2014-2016), segments, the Item 1, competition, listing and dividend sentences, and the live themes' words"
+  },
+  {
+   "id": "SB56",
+   "published": "2017-11-20",
+   "filed": "accepted 2017-11-17 16:10 ET (after the close); public before the open of 2017-11-20",
+   "title": "Starbucks 10-K for fiscal 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922417000049/0000829224-17-000049.txt",
+   "supports": "the fiscal 2017 history vintage (five-year data 2013-2017, statements 2015-2017), segments, the Item 1, competition, listing and dividend sentences, and the live themes' words"
+  },
+  {
+   "id": "SB60",
+   "published": "2014-10-31",
+   "filed": "accepted 2014-10-30 16:19 ET (after the close); public before the open of 2014-10-31",
+   "title": "Starbucks Q4 FY14 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922414000037/0000829224-14-000037.txt",
+   "supports": "the Q4 FY14 statement of earnings, comparable store sales, store data, balance sheet (Q4 releases) and targets"
+  },
+  {
+   "id": "SB88",
+   "published": "2018-11-19",
+   "filed": "accepted 2018-11-16 16:44 ET (after the close); public before the open of 2018-11-19",
+   "title": "Starbucks 10-K for fiscal 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922418000052/0000829224-18-000052.txt",
+   "supports": "the fiscal 2018 history vintage (five-year data 2014-2018, statements 2016-2018), segments, the Item 1, competition, listing and dividend sentences, and the live themes' words"
+  },
+  {
+   "id": "SB89",
+   "published": "2019-11-18",
+   "filed": "accepted 2019-11-15 16:16 ET (after the close); public before the open of 2019-11-18",
+   "title": "Starbucks 10-K for fiscal 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922419000051/0000829224-19-000051.txt",
+   "supports": "the fiscal 2019 history vintage (five-year data 2015-2019, statements 2017-2019), segments, the Item 1, competition, listing and dividend sentences, and the live themes' words"
+  },
+  {
+   "id": "SB103",
+   "published": "2020-10-30",
+   "filed": "accepted 2020-10-29 16:14 ET (after the close); public before the open of 2020-10-30",
+   "title": "Starbucks Q4 FY20 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922420000073/0000829224-20-000073.txt",
+   "supports": "the Q4 FY20 statement of earnings, comparable store sales, store data, balance sheet and targets"
+  },
+  {
+   "id": "SB102",
+   "published": "2020-07-29",
+   "filed": "accepted 2020-07-28 16:09 ET (after the close); public before the open of 2020-07-29",
+   "title": "Starbucks Q3 FY20 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922420000065/0000829224-20-000065.txt",
+   "supports": "the Q3 FY20 statement of earnings, comparable store sales, store data, balance sheet and targets"
+  },
+  {
+   "id": "SB104",
+   "published": "2021-01-27",
+   "filed": "accepted 2021-01-26 16:07 ET (after the close); public before the open of 2021-01-27",
+   "title": "Starbucks Q1 FY21 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922421000027/0000829224-21-000027.txt",
+   "supports": "the Q1 FY21 statement of earnings, comparable store sales, store data, balance sheet and targets"
+  },
+  {
+   "id": "SB105",
+   "published": "2021-04-28",
+   "filed": "accepted 2021-04-27 16:08 ET (after the close); public before the open of 2021-04-28",
+   "title": "Starbucks Q2 FY21 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922421000051/0000829224-21-000051.txt",
+   "supports": "the Q2 FY21 statement of earnings, comparable store sales, store data, balance sheet and targets"
+  },
+  {
+   "id": "SB118",
+   "published": "2021-01-08",
+   "filed": "accepted 2021-01-07 16:05 ET (after the close); public before the open of 2021-01-08",
+   "title": "Starbucks 8-K (Items 5.02, 7.01, 9.01), 2021-01-07: the reaffirmation of the fiscal 2021 guidance, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000119312521004151/0001193125-21-004151.txt",
+   "supports": "a reaffirmation in words (no field; the guidance it names from an investor day was not filed)"
+  },
+  {
+   "id": "SB6",
+   "published": "2005-12-19",
+   "filed": "accepted 2005-12-16 17:27 ET (after the close); public before the open of 2005-12-19",
+   "title": "Starbucks 10-K for fiscal 2005",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000089102005000350/0000891020-05-000350.txt",
+   "supports": "five-year data 2001-2005 on the 2005 split basis; statement 2003-2005"
+  },
+  {
+   "id": "SB73",
+   "published": "2015-03-20",
+   "filed": "accepted 2015-03-19 16:42 ET (after the close); public before the open of 2015-03-20",
+   "title": "Starbucks 8-K (Items 5.03, 8.01, 9.01), 2015-03-19: the two-for-one stock split and the fiscal 2015 EPS targets on a split-adjusted basis, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922415000009/0000829224-15-000009.txt",
+   "supports": "the 2015 two-for-one split (record date March 30, split-adjusted trading from April 9, 2015); the fiscal 2015 GAAP EPS range of $1.77 to $1.79 on the split-adjusted basis (a guide)"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-06-11",
+   "title": "Yahoo Finance daily prices, SBUX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SBUX/history",
+   "supports": "close $112.56 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-04"
+}

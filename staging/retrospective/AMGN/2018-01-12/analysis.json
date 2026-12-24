@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMGN",
+ "company": "Amgen Inc.",
+ "as_of": "2018-01-12",
+ "price_date": "2018-01-12",
+ "price": 185.04,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biotechnology signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) is a global biotechnology pioneer that discovers, develops, manufactures and delivers innovative human therapeutics.' (FY2016 10-K); 'We operate in one business segment: human therapeutics.' (FY2016 10-K); 'Our sales depend on coverage and reimbursement from third-party payers, and pricing and reimbursement pressures may affect our profitability.' (FY2016 10-K); 'Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from biosimilars.' (FY2016 10-K); no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a drug maker, and no Amgen 10-K to this date names cloud computing, e-commerce, streaming, climate change or greenhouse gases), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) is a global biotechnology pioneer that discovers, develops, manufactures and delivers innovative human therapeutics.' (FY2016 10-K); 'We operate in one business segment: human therapeutics.' (FY2016 10-K); 'Our sales depend on coverage and reimbursement from third-party payers, and pricing and reimbursement pressures may affect our profitability.' (FY2016 10-K); 'Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from biosimilars.' (FY2016 10-K); no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a drug maker, and no Amgen 10-K to this date names cloud computing, e-commerce, streaming, climate change or greenhouse gases), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.49x; +39% to EPP floor; model-vs-market gap -1.07; conservative 2yr -8%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.49,
+  "ratio_b_fmt": "1.49x",
+  "epp": 132.96,
+  "epp_gap_pct": 39.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.95,
+  "sca": -0.08,
+  "adj_composite": 1.87,
+  "market_composite": 2.94,
+  "adj_gap": -1.07,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -7.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.88,
+    "pe": 11.6,
+    "price": 91,
+    "desc": "EPS -15.7%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.96,
+    "pe": 14.7,
+    "price": 176,
+    "desc": "EPS +3.9%/yr (FY17 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 14.85,
+    "pe": 16.7,
+    "price": 248,
+    "desc": "EPS +15.8%/yr (FY07-FY16 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 18.24,
+    "pe": 17.8,
+    "price": 325,
+    "desc": "EPS +28.3%/yr (best 2-yr run FY07-FY16); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 39.2,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.08,
+   "epp_gap_pct": 39.2,
+   "adj_gap": -0.61,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.94,
+   "epp_gap_pct": 39.2,
+   "adj_gap": -1.41,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.3,
+   "epp_gap_pct": 39.2,
+   "adj_gap": -0.94,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.72,
+   "epp_gap_pct": 39.2,
+   "adj_gap": -1.19,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 39.2,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 11.3,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 39.2,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AMGN (retrospective, 2018-01-12) ◐ WATCHLIST — Ratio B 1.49x (50.8% downside to Bear $91 / +34.0% upside to Bull $248) | Adj composite 1.87 vs market 2.94: gap -1.07 [OVERVALUED] | +39% above the EPP floor $133 (12x FY17E $11.08) | Conservative 2-yr case: -7.9% total (-3.9%/yr) | At 16.7x FY17E the 15% hurdle price $245 sits between the BASE and BULL cases; U.S. product sales -2.0% in Q3 2017, forward revenues -1.3% to +0% (FY17 revenue guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AM36",
+   "published": "2010-03-01",
+   "filed": "2010-03-01 13:04 ET, during the session",
+   "title": "Amgen FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312510044311/d10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A"
+  },
+  {
+   "id": "AM41",
+   "published": "2011-02-28",
+   "filed": "2011-02-25 16:38 ET, after the close",
+   "title": "Amgen FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000095012311018800/v57113e10vk.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A"
+  },
+  {
+   "id": "AM46",
+   "published": "2012-02-29",
+   "filed": "2012-02-29 06:02 ET, before the open",
+   "title": "Amgen FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312512086670/d241420d10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $0.36 declared in December 2011"
+  },
+  {
+   "id": "AM51",
+   "published": "2013-02-28",
+   "filed": "2013-02-27 16:18 ET, after the close",
+   "title": "Amgen FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000144530513000364/amgn-12312012x10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $0.47 declared in December 2012"
+  },
+  {
+   "id": "AM56",
+   "published": "2014-02-25",
+   "filed": "2014-02-24 16:07 ET, after the close",
+   "title": "Amgen FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815414000004/amgn-12312013x10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $0.61 declared in December 2013"
+  },
+  {
+   "id": "AM61",
+   "published": "2015-02-20",
+   "filed": "2015-02-19 17:06 ET, after the close",
+   "title": "Amgen FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815415000005/amgn-12312014x10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $0.79 declared in December 2014"
+  },
+  {
+   "id": "AM70",
+   "published": "2016-11-01",
+   "filed": "2016-10-31 16:35 ET, after the close",
+   "title": "Amgen 8-K recasting the FY2015 10-K (Items 6, 7, 7A, 8 and 9A) for ASU 2015-03 and ASU 2016-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815416000055/amgn8k.htm",
+   "supports": "history vintage: the recast five-year summary (Exhibit 99.1), MD&A product sales table (Exhibit 99.2), statements of income and cash flows and balance sheet (Exhibit 99.4)"
+  },
+  {
+   "id": "AM72",
+   "published": "2017-02-15",
+   "filed": "2017-02-14 16:21 ET, after the close",
+   "title": "Amgen FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815417000004/amgn-12312016x10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.15 declared in December 2016"
+  },
+  {
+   "id": "AM71",
+   "published": "2017-02-03",
+   "filed": "2017-02-02 16:55 ET, after the close",
+   "title": "Amgen Q4 2016 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312517029270/d321688dex991.htm",
+   "supports": "Q4 2016: statement of operations (total revenues $5,965M vs $5,536M, product sales $5,663M, cost of sales $1,067M, income before income taxes $2,283M, GAAP diluted EPS $2.59), product sales by U.S. and international, the full year 2016 (EPS $10.24); FY2017 guide: GAAP EPS $10.45-11.31, non-GAAP EPS $11.80-12.60, total revenue $22.3-23.1B; the quarterly dividend $1.15"
+  },
+  {
+   "id": "AM73",
+   "published": "2017-04-27",
+   "filed": "2017-04-26 16:23 ET, after the close",
+   "title": "Amgen Q1 2017 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312517139540/d373079dex991.htm",
+   "supports": "Q1 2017: statement of operations (total revenues $5,464M vs $5,527M, product sales $5,199M, cost of sales $996M, income before income taxes $2,460M, GAAP diluted EPS $2.79), product sales by U.S. and international; FY2017 guide: GAAP EPS $10.64-11.32, non-GAAP EPS $12.00-12.60, total revenue $22.3-23.1B"
+  },
+  {
+   "id": "AM74",
+   "published": "2017-07-26",
+   "filed": "2017-07-25 16:16 ET, after the close",
+   "title": "Amgen Q2 2017 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312517235011/d427228dex991.htm",
+   "supports": "Q2 2017: statement of operations (total revenues $5,810M vs $5,688M, product sales $5,574M, cost of sales $1,024M, income before income taxes $2,542M, GAAP diluted EPS $2.91), product sales by U.S. and international; FY2017 guide: GAAP EPS $10.79-11.37, non-GAAP EPS $12.15-12.65, total revenue $22.5-23.0B"
+  },
+  {
+   "id": "AM75",
+   "published": "2017-10-26",
+   "filed": "2017-10-25 16:20 ET, after the close",
+   "title": "Amgen Q3 2017 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312517319303/d479780dex991.htm",
+   "supports": "Q3 2017: statement of operations (total revenues $5,773M vs $5,811M, product sales $5,453M, cost of sales $990M, income before income taxes $2,381M, GAAP diluted EPS $2.76), product sales by U.S. and international; FY2017 guide: GAAP EPS $10.96-11.20, non-GAAP EPS $12.50-12.70, total revenue $22.7-23.0B"
+  },
+  {
+   "id": "AM76",
+   "published": "2017-12-26",
+   "filed": "2017-12-22 16:10 ET, after the close",
+   "title": "Amgen 8-K (Item 7.01) on the expected impact of U.S. tax reform",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312517377669/d514705d8k.htm",
+   "supports": "the expected GAAP net tax expense of the tax reform legislation (in dollars) and its words on the 2017 GAAP EPS guidance (no EPS range)"
+  },
+  {
+   "id": "W0",
+   "published": "2018-01-12",
+   "title": "Yahoo Finance daily prices, AMGN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMGN/history",
+   "supports": "close $185.04 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}

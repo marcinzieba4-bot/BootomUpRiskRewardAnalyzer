@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HAL",
+ "company": "Halliburton Company",
+ "as_of": "2009-01-23",
+ "price_date": "2009-01-23",
+ "price": 18.25,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); oilfield services signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "CYCLICAL, on the 10-K's own words: 'Demand for our services and products is particularly sensitive to the level of exploration, development, and production activity of, and the corresponding capital spending by, oil and natural gas companies, including national oil companies'. The business: 'We are one of the world’s largest diversified energy services companies'; 'The industries we serve are highly competitive'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "CYCLICAL, on the 10-K's own words: 'Demand for our services and products is particularly sensitive to the level of exploration, development, and production activity of, and the corresponding capital spending by, oil and natural gas companies, including national oil companies'. The business: 'We are one of the world’s largest diversified energy services companies'; 'The industries we serve are highly competitive'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.03x; -31% to EPP floor; model-vs-market gap +2.08; conservative 2yr +307%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.03,
+  "ratio_b_fmt": "0.03x",
+  "epp": 26.6,
+  "epp_gap_pct": -31.4,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.75,
+  "sca": 0.35,
+  "adj_composite": 3.3,
+  "market_composite": 1.22,
+  "adj_gap": 2.08,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 307.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.29,
+    "pe": 11.5,
+    "price": 15,
+    "desc": "EPS -30.5%/yr (worst year FY99-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.0,
+    "pe": 19.0,
+    "price": 76,
+    "desc": "EPS +22.6%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.11,
+    "pe": 26.8,
+    "price": 137,
+    "desc": "EPS +38.6%/yr (FY99-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 11.02,
+    "pe": 101.9,
+    "price": 1123,
+    "desc": "EPS +103.5%/yr (best 2-yr run FY99-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -31.4,
+   "adj_gap": 2.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 307.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -31.4,
+   "adj_gap": 2.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 307.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -31.4,
+   "adj_gap": 2.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 307.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -31.4,
+   "adj_gap": 2.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 307.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -31.4,
+   "adj_gap": 2.25,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 307.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -31.4,
+   "adj_gap": 2.38,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 307.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -47.2,
+   "adj_gap": 2.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 307.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -31.4,
+   "adj_gap": 2.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 307.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "HAL (retrospective, 2009-01-23) ◉ BUY — Ratio B 0.03x (17.8% downside to Bear $15 / +650.7% upside to Bull $137) | Adj composite 3.30 vs market 1.22: gap +2.08 [UNDERVALUED] | -31% above the EPP floor $27 (10x FY08E $2.66) | Conservative 2-yr case: +307.1% total (+153.5%/yr) | At 6.9x FY08E the 15% hurdle price $24 sits at or below the BASE case; North America revenue +21.6% and revenue outside North America +25.3% in Q3 2008, forward revenues +23.5% (no Q4 2008 revenue guide, Q3 2008 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "HL14",
+   "published": "2008-02-22",
+   "filed": "accepted 2008-02-22 12:46 ET, before the close",
+   "title": "Halliburton Company, FY2007 Form 10-K (accession 0000045012-08-000122)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501208000122/ed10k2007_final.htm",
+   "supports": "the FY2007 history vintage: 2003-2007; the business and demand sentences"
+  },
+  {
+   "id": "HL9",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 21:00 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, FY2006 Form 10-K (accession 0000045012-07-000072)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501207000072/ed10k2006_final.htm",
+   "supports": "the FY2006 history vintage: 2002-2006; rule T's 2005 and 2006 changes; the business and demand sentences"
+  },
+  {
+   "id": "HL8",
+   "published": "2006-03-13",
+   "filed": "accepted 2006-03-10 17:32 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, FY2005 Form 10-K (accession 0000045012-06-000124)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501206000124/ed10k2005_final.htm",
+   "supports": "2001 revenue, diluted EPS and shares; rule T's 2004 changes"
+  },
+  {
+   "id": "HL7",
+   "published": "2005-03-01",
+   "filed": "accepted 2005-03-01 12:38 ET, before the close",
+   "title": "Halliburton Company, FY2004 Form 10-K (accession 0000045012-05-000055)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501205000055/ed10k2004_final.htm",
+   "supports": "2000 revenue, diluted EPS and shares; rule T's 2003 changes"
+  },
+  {
+   "id": "HL6",
+   "published": "2004-05-12",
+   "filed": "accepted 2004-05-11 17:34 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, FY2003 Form 10-K/A (Amendment No. 2) (accession 0001015402-04-001976)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000101540204001976/body_10ka.htm",
+   "supports": "1999 revenue, diluted EPS and shares; rule T's 2002 changes"
+  },
+  {
+   "id": "HL4",
+   "published": "2003-02-21",
+   "filed": "accepted 2003-02-21 12:05 ET, before the close",
+   "title": "Halliburton Company, Q4 and full-year 2002 results (8-K) (accession 0000950129-03-000932)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000095012903000932/h03508e8vk.txt",
+   "supports": "2002 diluted EPS from continuing operations before the items the company lists"
+  },
+  {
+   "id": "HL13",
+   "published": "2008-01-30",
+   "filed": "accepted 2008-01-29 17:31 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2007 results (8-K) (accession 0001140361-08-002201)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000114036108002201/form8k.htm",
+   "supports": "the Q4 2007 print, the 2007 figures and 2006 without KBR"
+  },
+  {
+   "id": "HL15",
+   "published": "2008-04-23",
+   "filed": "accepted 2008-04-22 17:39 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q1 2008 results (8-K) (accession 0000045012-08-000238)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501208000238/halannouncesfirstqtr.htm",
+   "supports": "the Q1 2008 print"
+  },
+  {
+   "id": "HL16",
+   "published": "2008-07-23",
+   "filed": "accepted 2008-07-22 16:33 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q2 2008 results (8-K) (accession 0000045012-08-000350)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501208000350/halannouncessecondatr.htm",
+   "supports": "the Q2 2008 print"
+  },
+  {
+   "id": "HL17",
+   "published": "2008-10-21",
+   "filed": "accepted 2008-10-21 15:55 ET, before the close",
+   "title": "Halliburton Company, Q3 2008 results (8-K) (accession 0000045012-08-000479)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501208000479/halannouncesthirdqtrearnings.htm",
+   "supports": "the Q3 2008 print"
+  },
+  {
+   "id": "HL12",
+   "published": "2007-10-29",
+   "filed": "accepted 2007-10-26 17:21 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q3 2007 Form 10-Q (accession 0000045012-07-000309)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501207000309/edsept200710q_final.htm",
+   "supports": "the $0.09 quarterly dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-01-23",
+   "title": "Yahoo Finance daily prices, Halliburton Company common stock (NYSE: HAL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HAL/history",
+   "supports": "close $18.25 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

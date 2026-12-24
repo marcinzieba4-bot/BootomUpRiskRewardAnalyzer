@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MNST",
+ "company": "Hansen Natural Corporation",
+ "as_of": "2010-05-07",
+ "price_date": "2010-05-07",
+ "price": 37.35,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); beverage signals with Hansen Natural's rule-T thresholds; no guide in any filing (the rollover and UNP rules)",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We develop, market, sell and distribute “alternative” beverage category natural sodas' 'The beverage industry is highly competitive. The principal areas of competition are pricing, packaging, development of new products and flavors and marketing campaigns.' 'A substantial portion of our sales are derived from our energy drinks, including in particular our Monster Energy® brand energy drinks. Our DSD segment, which comprises primarily energy drinks, represented 91.9% of net sales for the year ended December 31, 2009.' (FY2009 10-K); no 10-K of the range calls the business cyclical; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'We develop, market, sell and distribute “alternative” beverage category natural sodas' 'The beverage industry is highly competitive. The principal areas of competition are pricing, packaging, development of new products and flavors and marketing campaigns.' 'A substantial portion of our sales are derived from our energy drinks, including in particular our Monster Energy® brand energy drinks. Our DSD segment, which comprises primarily energy drinks, represented 91.9% of net sales for the year ended December 31, 2009.' (FY2009 10-K); no 10-K of the range calls the business cyclical; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.30x; +69% to EPP floor; model-vs-market gap +0.09; conservative 2yr -11%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.3,
+  "ratio_b_fmt": "0.30x",
+  "epp": 22.1,
+  "epp_gap_pct": 69.0,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.85,
+  "sca": -0.012,
+  "adj_composite": 1.738,
+  "market_composite": 1.65,
+  "adj_gap": 0.09,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -11.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.19,
+    "pe": 8.4,
+    "price": 10.0,
+    "desc": "EPS -26.5%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.04,
+    "pe": 15.0,
+    "price": 30.6,
+    "desc": "EPS -3.9%/yr (Q1 net sales YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.19,
+    "pe": 24.8,
+    "price": 128.71,
+    "desc": "EPS +53.2%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 20.52,
+    "pe": 32.0,
+    "price": 656.64,
+    "desc": "EPS +204.7%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.3,
+   "epp_gap_pct": 69.0,
+   "adj_gap": 0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": 69.0,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.7,
+   "epp_gap_pct": 69.0,
+   "adj_gap": -0.28,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.28,
+   "epp_gap_pct": 69.0,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.32,
+   "epp_gap_pct": 69.0,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.3,
+   "epp_gap_pct": 69.0,
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.3,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.3,
+   "epp_gap_pct": 69.0,
+   "adj_gap": 0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.2,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR"
+ ],
+ "summary": "MNST (retrospective, 2010-05-07) ◉ BUY — Ratio B 0.30x (73.2% downside to Bear $10.00 / +244.6% upside to Bull $128.71) | Adj composite 1.74 vs market 1.65: gap +0.09 [FAIRLY VALUED] | +69% above the EPP floor $22.10 (10x FY10E $2.21) | Conservative 2-yr case: -11.2% total (-5.6%/yr) | At 16.9x FY10E the 15% hurdle price $49.40 sits between the BASE and BULL cases; revenue -2.5% YoY in Q1 2010, forward revenues -2.5% (Q1 2010 net sales growth (no Q2 2010 guide in numbers)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MN38",
+   "published": "2010-03-02",
+   "filed": "accepted 2010-03-01 16:57 ET, after the close: counts from 2010-03-02",
+   "title": "Hansen Natural Corporation FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465910010880/0001104659-10-010880.txt",
+   "supports": "history vintage FY2009: Item 6, the statements of income, the segment note, the cash flow statement, the balance sheet; the 'why'"
+  },
+  {
+   "id": "MN9",
+   "published": "2007-06-07",
+   "filed": "accepted 2007-06-06 16:15 ET, after the close: counts from 2007-06-07",
+   "title": "Hansen Natural Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465907045794/0001104659-07-045794.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Item 6); the stock option restatement; the four-for-one split of 2006; the listing and the 'why'"
+  },
+  {
+   "id": "MN42",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-25 16:29 ET, after the close: counts from 2010-02-26",
+   "title": "Hansen Natural Corporation Q4 2009 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000086575210000006/0000865752-10-000006.txt",
+   "supports": "Q4 2009 print: condensed consolidated statements of income and balance sheets"
+  },
+  {
+   "id": "MN43",
+   "published": "2010-05-07",
+   "filed": "accepted 2010-05-06 16:27 ET, after the close: counts from 2010-05-07",
+   "title": "Hansen Natural Corporation Q1 2010 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000086575210000012/0000865752-10-000012.txt",
+   "supports": "Q1 2010 print: condensed consolidated statements of income and balance sheets"
+  },
+  {
+   "id": "MN35",
+   "published": "2009-12-16",
+   "filed": "accepted 2009-12-15 16:07 ET, after the close: counts from 2009-12-16",
+   "title": "Hansen Natural Corporation 8-K of 2009-12-15 (Item 7.01): investor presentation",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465909070081/0001104659-09-070081.txt",
+   "supports": "no guide in numbers (display only)"
+  },
+  {
+   "id": "MN8",
+   "published": "2006-03-16",
+   "filed": "accepted 2006-03-15 17:29 ET, after the close: counts from 2006-03-16",
+   "title": "Hansen Natural Corporation FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000086575206000099/0000865752-06-000099.txt",
+   "supports": "rule T: 2002 against 2001 (Item 6); 2001's EPS and net sales; 2003's diluted shares; the two-for-one split of 2005"
+  },
+  {
+   "id": "MN31",
+   "published": "2008-04-25",
+   "filed": "accepted 2008-04-25 11:33 ET, during the session",
+   "title": "Hansen Natural Corporation 8-K of 2008-04-25 (Item 8.01): the $200 million share repurchase program",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465908026790/0001104659-08-026790.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN58",
+   "published": "2010-03-12",
+   "filed": "accepted 2010-03-12 15:13 ET, during the session",
+   "title": "Hansen Natural Corporation 8-K of 2010-03-12 (Item 8.01): the $200 million share repurchase program of 2010-03-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465910013967/0001104659-10-013967.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-05-07",
+   "title": "Yahoo Finance daily prices, MNST (the HANS history) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MNST/history",
+   "supports": "close $37.35 as traded on AS_OF (Yahoo's split-adjusted close x24), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2000-05-08"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-03"
+}

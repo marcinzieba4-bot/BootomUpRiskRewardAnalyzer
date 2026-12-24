@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  LIN  ·  Linde plc  ·  $339.17  ·  RETROSPECTIVE as of 2021-12-23
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.65  [OVERVALUED]
+  Point-in-time: 23 sources, latest published 2021-12-23; latest print Q3 2021 (2021-10-28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Americas                  $    11.5  $  11.5  $  14.0      +0.0      +2.5
+    -4.8% revenues in 2020
+  EMEA                      $     7.1  $   7.1  $   8.6      +0.0      +1.5
+    -2.9% revenues in 2020
+  APAC                      $     6.3  $   6.3  $   7.6      +0.0      +1.3
+    -1.6% revenues in 2020
+  Engineering               $     3.1  $   3.1  $   3.8      +0.0      +0.7
+    +1.9% revenues in 2020
+  Other                     $     2.0  $   2.0  $   2.4      +0.0      +0.4
+    -8.0% revenues in 2020
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    30.0  $  30.0  $  36.4      +0.0      +6.4
+  FY2021E = FY20 $27.24B × (1 + 9.9%: no FY21 sales guide, Q3 2021 growth without currency, applied to the year); split pro rata to 2020 sales by segment
+  Q3 2021 (2021-10-28): sales $7.67B +11.9%; without currency +9.9%, return on capital 6.3% (+240.0bp);
+  operating margin 16.85% (+271.0bp); EPS $1.88 vs $1.32 (+42.4%), the figures as reported, both quarters from one filing
+  Activity: Q3 2021 sales +11.9%, without currency +9.9%; operating profit $1,292M and diluted EPS $1.88 as reported from continuing operations, with the amortization of the merger's purchase accounting in both quarters; currency added 2% to sales (the quarter's 10-Q, PX123); the return on capital is on reported profit (the release's adjusted one also leaves out the purchase accounting)
+  FY21 guide: adjusted EPS $10.52-10.62 (Q3 2021 release; without the merger's purchase accounting too, so display only); no sales guide
+
+  FY2021E EPS check:  $30.0B × 12.4% pre-tax × (1−25.0%) ÷ 0.520B  =  $5.37  (FY2021E: no EPS range on the history's basis (the Q3 2021 release's $10.52-10.62 is adjusted and also leaves out the merger's purchase accounting), FY20's $4.70 stands)
+  FY2023E BEAR check: $30.0B × 12.4% ÷ 0.583B  =  $4.79  (scenario $4.02)
+  FY2023E BULL check: $36.4B × 12.8% ÷ 0.583B  =  $6.00  (scenario $5.08)
+  Every 1pp of pre-tax margin ≈ $0.43 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth ex currency            -3.0%    ≥2.0%    ≥7.0%   ≥14.0%     +9.9%  ▲ BULL  ███░
+  EPS growth (reported)              -52.0%  ≥-17.0%   ≥18.0%   ≥26.0%    +42.4%  ★ XBULL  ████
+  Sales growth                       -16.0%   ≥-4.0%    ≥8.0%   ≥17.0%    +11.9%  ▲ BULL  ███░
+  Op. margin chg (reported)         -340.0bp  ≥-160.0bp  ≥20.0bp  ≥140.0bp  +271.0bp  ★ XBULL  ████
+  After-tax ROC change              -330.0bp  ≥-160.0bp  ≥10.0bp  ≥180.0bp  +240.0bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.35 / 4.00
+  Market composite:   3.80 / 4.00  (back-solved from $339 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 3.15  →  Gap -0.65  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 sales -3.5%, without currency -2.5%; Q3 ex currency +9.9%, operating margin 16.85% (+271bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 72.2x FY21E vs a 21.2x 10-yr ex-FY18 median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY21 sales guide, Q3 2021 sales ex currency +9.9% vs a 2.9% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY20 free cash flow $4.03B (operating cash flow $7.429B less capital spending $3.400B), dividend $4.24 a year, On January 25, 2021 the company's board of directors approved the repurchase of $5.0 billion of its ordinary shares  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth ex currency             +9.9%     -3.0%  -12.9%  Volumes fall with industrial output
+  EPS growth (reported)               +42.4%    -52.0%  -94.4%  Volume deleverage outruns cost actions
+  Sales growth                        +11.9%    -16.0%  -27.9%  Volumes and a stronger dollar cut sales
+  Op. margin chg (reported)         +271.0bp  -340.0bp  -611.0bp  Deleverage and energy costs hit margins
+  After-tax ROC change              +240.0bp  -330.0bp  -570.0bp  New plants earn less than planned
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers industrial gases
+
+  Bear composite:  1.00  →  Bear scenario price: ~$94  (model)  /  $76 (defined)
+  Bear probability (proxy model):  3.0%
+
+  KEY TRIGGER: Sales growth ex currency went from +12.9% (Q2 2021) to +9.9% (Q3 2021);
+  the bear case needs EPS (+42.4% now) and sales
+  (+11.9% now) to give way as well. On-site gases are
+  sold under long-term contracts; the bear needs volume to fall in most regions at once.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.70  (FY2021E: no EPS range on the history's basis (the Q3 2021 release's $10.52-10.62 is adjusted and also leaves out the merger's purchase accounting), FY20's $4.70 stands)
+  Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 2011 19.5x, 2012 18.3x, 2013 18.2x, 2014 18.9x, 2015 17.1x, 2016 17.5x, 2017 19.8x, 2019 38.1x, 2020 31.9x, 2021 51.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $89/share
+  Current $339 vs Updated EPP $89:  +280%  ⚠ far above floor — large drawdown room
+  Bear $76 vs Updated EPP $89:  -15%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth ex currency                     2.0       -7.9   BASE floor (vs +10 now)
+  EPS growth (reported)                      -17.0      -59.4   BASE floor (vs +42 now)
+  Sales growth                                -4.0      -15.9   BASE floor (vs +12 now)
+  Op. margin chg (reported)                 -160.0     -431.0   BASE floor (vs +271 now)
+  After-tax ROC change                      -160.0     -400.0   BASE floor (vs +240 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.70 × (1+2.0%)² = $4.89
+  At 21x P/E (conservative):  $103/share
+  + Cumul. dividends (2yr):  +$8.73/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $103  (▼237 from $339)
+  Conservative total return:  -67% over 2yr  = -34%/yr
+
+  2.0% EPS growth is what is left once the premium multiple (72.2x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2023E EPS of $15.74,
+  i.e. 83.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $240.80  –  $343.31  (at 96th pct of range)
+  Annual dividend:      $4.24/share  (yield 1.3%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 0.97
+  1-sigma range (1yr):  $275  –  $404  ($339 ± 19%)
+  2-sigma range (1yr):  $210  –  $468
+  ────────────────────────────────────────────────────────────
+  Bear $76 requires:  ~4.1σ price move  (unusual — requires fundamental break)
+  An industrial gas company with a 1.0 beta: the stock is +40% off its January
+  low while Sales growth ex currency went from +12.9% (Q2 2021) to +9.9% (Q3 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.02  19.0x  $     76     3.0%      1.2%    +1.7pp  EPS -7.5%/yr (worst year FY11-FY20 ex-FY18, capped at 0%); P/E to its 10th pct
+  BASE        5.08  21.2x  $    108    10.4%      4.3%    +6.1pp  EPS +4.0%/yr (Q3 sales ex currency + margin + buyback); P/E at its 10-yr ex-FY18 median
+  BULL        5.08  45.2x  $    230    36.2%     15.0%   +21.2pp  EPS +4.0%/yr (FY11-FY20 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.29  54.8x  $    290    50.5%     79.5%   -29.0pp  EPS +6.1%/yr (best 2-yr run FY11-FY20 ex-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $243  /  Market EV: $271  /  Current: $339
+  Conservative EV (2yr, ④): $103 + $8.73 divs = $111 total value
+  Downside (→ Bear $76): 77.6%   Upside (→ Bull $230): -32.2%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $339 the market needs $449 in two years —
+  above the BULL case. That is a market composite of 3.80 against a model
+  read of 3.15: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +280%    -0.65  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +280%    -0.62  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +280%    -0.60  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +280%    -0.60  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +280%    -0.62  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +280%    -0.35  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +228%    -0.65  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +280%    -0.65  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2021 print — the next read on sales ex currency (+9.9% now) and return on capital (6.3% now)
+  (2) Margins — operating +271.0bp in Q3 2021 (reported): volume, price against energy costs, productivity
+  (3) The FY21 outlook — adjusted EPS $10.52-10.62 (Q3 2021 release), without the merger's purchase accounting too: display only
+  (4) A FY21 sales guide — none yet
+  (5) Capital return at 72x — On January 25, 2021 the company's board of directors approved the repurchase of $5.0 billion of its ordinary shares: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $89  |  ADD below ~$92  |  TRIM above $230
+════════════════════════════════════════════════════════════════════════
+

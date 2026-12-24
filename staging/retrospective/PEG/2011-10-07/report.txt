@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PEG  ·  Public Service Enterprise Group Incorporated  ·  $32.32  ·  RETROSPECTIVE as of 2011-10-07
+  Signal: ◎ ACCUMULATE   Ratio B: 1.03x   Adj gap: +0.98  [UNDERVALUED]
+  Point-in-time: 19 sources, latest published 2011-10-07; latest print Q2 2011 (Aug 3)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E revenues, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2011E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  PSE&G (regulated electri  $     8.2  $   8.2  $   9.3      +0.0      +1.1
+    -4.5% revenues in FY10
+  PSEG Power, Energy Holdi  $     4.1  $   4.1  $   4.6      +0.0      +0.5
+    +3.5% revenues in FY10
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    12.3  $  12.3  $  13.9      +0.0      +1.6
+  FY2011E = FY10 $11.79B × (1 + 4.6%: no FY11 revenue guide, Q2 2011 revenue growth (the release's consolidating statement of operations), applied to the year (no FY11 revenue guide)); split pro rata to FY10 operating revenues (the segment note: PSE&G's and the rest of PSEG's total, net of intercompany sales; the selected data no longer prints PSE&G's)
+  Q2 2011 (Aug 3): revenues $2.47B +4.6%; PSEG Power earnings +1.5%, PSE&G earnings +3400.0%;
+  operating margin 25.15% (+690.0bp); EPS (reported) $0.63 vs $0.44
+  Activity: operating revenues $2,469M vs $2,361M, operating income $621M vs $431M (the release's consolidating statement of operations); income from continuing operations (GAAP): PSEG Power $205M vs $202M, PSE&G $105M vs $3M (their operating earnings $186M and $105M leave out the NDT fund's and MTM results); EPS GAAP from continuing operations $0.63 vs $0.44 (operating $0.59 vs $0.63, which also excludes the NDT fund's and MTM results, recurring marks)
+  FY11: no revenue or margin guide in numbers (BASE takes Q2 2011 revenue growth); the Q4 2010 release: 'We are providing operating earnings guidance for 2011 in the range of $2.50- $2.75 per share', but 'Operating Earnings exclude the impact of returns/(losses) associated with Nuclear Decommissioning Trust (NDT) investments and Mark-To-Market accounting as well as other one-time items not related to ongoing operations.' (the NDT fund's and MTM results recur, so a guide on that basis gives no field: the D rule; the last full year's GAAP EPS from continuing operations stands)
+
+  FY2011E EPS check:  $12.3B × 22.2% pre-tax × (1−40.5%) ÷ 0.507B  =  $3.20  (FY2011E: the Q4 2010 release's operating EPS guide also excludes recurring items, so it gives no field; FY10's GAAP $3.07 stands)
+  FY2013E BEAR check: $12.3B × 22.2% ÷ 0.529B  =  $3.07  (scenario $0.85)
+  FY2013E BULL check: $13.9B × 22.6% ÷ 0.529B  =  $3.53  (scenario $3.44)
+  Every 1pp of pre-tax margin ≈ $0.14 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  PSEG Power earnings growth         -78.0%  ≥-35.0%    ≥8.0%   ≥22.0%     +1.5%  ◦ BASE  ██░░
+  PSE&G earnings growth              -60.0%  ≥-24.0%   ≥11.0%   ≥41.0%  +3400.0%  ★ XBULL  ████
+  Revenue growth                     -10.0%   ≥-2.0%    ≥6.0%   ≥35.0%     +4.6%  ◦ BASE  ██░░
+  Operating margin change           -1740.0bp  ≥-920.0bp  ≥-100.0bp  ≥320.0bp  +690.0bp  ★ XBULL  ████
+  EPS growth (reported)             -105.0%  ≥-47.0%   ≥11.0%   ≥92.0%    +43.2%  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   2.10 / 4.00  (back-solved from $32 + 15% hurdle)
+  SCA adjustment:    +0.23  ·  EPP-distance adj +0.00  →  Adj composite 3.08  →  Gap +0.98  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 revenues -2.0%; Q2 PSEG Power earnings +1.5%, PSE&G earnings +3400.0% (income from continuing operations), operating margin 25.15% (+690bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.5x FY11E vs a 13.2x 10-yr median (26th percentile of its own range)  (+0.40 × 25%  =  +0.100)
+    ·  Growth vs own history: no FY11 revenue guide, Q2 2011 revenue growth (the release's consolidating statement of operations) +4.6% vs a 4.6% 9-yr median  (-0.00 × 20%  =  -0.000)
+    +  FY10 free cash flow $0.00B (consolidated), dividend $1.37 a year, cash dividends paid on common stock $693M in 2010 ($1.37 a share paid)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  PSEG Power earnings growth           +1.5%    -78.0%  -79.5%  Power prices, hedges and nuclear outp…
+  PSE&G earnings growth             +3400.0%    -60.0%  -3460.0%  Rate cases, weather and costs go agai…
+  Revenue growth                       +4.6%    -10.0%  -14.6%  Energy prices and volumes fall
+  Operating margin change           +690.0bp  -1740.0bp  -2430.0bp  Costs and charges outrun revenues
+  EPS growth (reported)               +43.2%   -105.0%  -148.2%  Earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$19  (model)  /  $8 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: PSEG Power earnings growth went from -19.7% (Q1 2011) to +1.5% (Q2 2011);
+  the bear case needs PSE&G (+3400.0% now) and revenues
+  (+4.6% now) to give way as well. PSEG Power carries most of the operating earnings, PSE&G most of the
+  rest; the bear needs the merchant fleet's prices to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.07  (FY2011E: the Q4 2010 release's operating EPS guide also excludes recurring items, so it gives no field; FY10's GAAP $3.07 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2001 10.5x, 2002 11.2x, 2003 8.8x, 2004 12.0x, 2005 13.2x, 2006 17.3x, 2007 11.9x, 2008 8.6x, 2009 7.6x, 2010 9.5x, 2011 9.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $31/share
+  Current $32 vs Updated EPP $31:  +5%  moderate distance to floor
+  Bear $8 vs Updated EPP $31:  -74%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  PSEG Power earnings growth                 -35.0      -36.5   BASE floor (vs +2 now)
+  PSE&G earnings growth                      -24.0    -3424.0   BASE floor (vs +3400 now)
+  Revenue growth                              -2.0       -6.6   BASE floor (vs +5 now)
+  Operating margin change                   -920.0    -1610.0   BASE floor (vs +690 now)
+  EPS growth (reported)                      -47.0      -90.2   BASE floor (vs +43 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.07 × (1+0.4%)² = $3.10
+  At 13x P/E (conservative):  $40/share
+  + Cumul. dividends (2yr):  +$2.82/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $40  (▲8 from $32)
+  Conservative total return:  +33% over 2yr  = +17%/yr
+
+  At 10.5x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2013E EPS of $2.27,
+  i.e. -14.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $27.97  –  $35.48  (at 58th pct of range)
+  Annual dividend:      $1.37/share  (yield 4.2%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 0.72
+  1-sigma range (1yr):  $26  –  $39  ($32 ± 21%)
+  2-sigma range (1yr):  $19  –  $46
+  ────────────────────────────────────────────────────────────
+  Bear $8 requires:  ~3.6σ price move  (unusual — requires fundamental break)
+  An energy holding company (a rate-regulated New Jersey utility beside merchant nuclear and fossil generation) with a 0.7 beta: the stock is +12% off its August
+  low while PSEG Power earnings growth went from -19.7% (Q1 2011) to +1.5% (Q2 2011).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.85   9.9x  $      8     5.0%     16.3%   -11.2pp  EPS -47.3%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct
+  BASE        3.22  13.2x  $     43    17.6%     56.8%   -39.2pp  EPS +2.4%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        3.44  16.4x  $     56    61.3%     22.7%   +38.6pp  EPS +5.9%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.20  19.2x  $    100    16.1%      4.3%   +11.9pp  EPS +30.1%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $58  /  Market EV: $43  /  Current: $32
+  Conservative EV (2yr, ④): $40 + $2.82 divs = $43 total value
+  Downside (→ Bear $8): 75.2%   Upside (→ Bull $56): 73.3%   Ratio B 1.03x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $32 the market needs $43 in two years —
+  at or below the BASE case. That is a market composite of 2.10 against a model
+  read of 3.08: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.03x      +5%    +0.98  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.69x      +5%    +1.32  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.92x      +5%    +0.52  UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.91x      +5%    +1.05  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.07x      +5%    +0.90  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             1.03x      +5%    +1.27  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.03x     -19%    +1.18  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.03x      +5%    +1.17  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (early November) — the next read on PSEG Power (+1.5% now) and PSE&G (+3400.0% now)
+  (2) Margins — operating +690.0bp in Q2 2011: rate cases, fuel recovery, off-system sales and charges
+  (3) The FY11 outlook — no operating EPS guide on a one-off basis in scope: PSEG guides operating EPS, not revenue or a margin
+  (4) Free cash flow — FY10 net cash provided by operating activities $2,164M less additions to property, plant and equipment $2,160M
+  (5) Capital return at 11x — cash dividends paid on common stock $693M in 2010 ($1.37 a share paid): management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $31  |  ADD below ~$37  |  TRIM above $56
+════════════════════════════════════════════════════════════════════════
+

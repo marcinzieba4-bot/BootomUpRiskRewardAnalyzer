@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PPG  ·  PPG Industries, Inc.  ·  $119.68  ·  RETROSPECTIVE as of 2022-05-20
+  Signal: ◉ BUY   Ratio B: 0.39x   Adj gap: +0.52  [UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2022-05-20; latest print Q1 2022 (Apr 22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Performance Coatings      $    11.8  $  11.8  $  12.7      +0.0      +0.9
+    +21.6% revenues in FY21
+  Industrial Coatings       $     7.4  $   7.4  $   7.9      +0.0      +0.5
+    +21.2% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    19.2  $  19.2  $  20.6      +0.0      +1.4
+  FY2022E = FY21 $16.80B × (1 + 14.0%: Q1 2022 net sales growth less currency, applied to the year); split pro rata to FY21 net sales by reportable segment (FY2021 10-K, segment results)
+  Q1 2022 (Apr 22): sales $4.31B +11.0%; coatings +11.0%; optical and specialty n/r (no such segment); gross margin 37.37% (-511.7bp);
+  pre-tax margin 1.81% (-1104.7bp); EPS $0.08 vs $1.58
+  Segments: coatings segments $2,570M + $1,738M against $2,319M + $1,562M (the release's segment tables); GAAP diluted EPS from continuing operations $0.08 against $1.58; the company's adjusted $1.37 against $1.88 (without amortization of acquired intangibles too; shown only); the pre-tax margin carries a $290M impairment charge ('In the first quarter 2022, the Company recorded impairment and other related charges associated with the wind down of the company’s operations in Russia.')
+  FY22 guides: Q2 2022 in words or volumes, shown only ('Aggregate sales volumes down a low-to-mid-single-digit percentage', Q1 2022 release); Q2 2022 EPS $1.44-1.74 (as reported, $1.60-1.90 on the company's adjusted basis, without amortization of acquired intangibles; Q1 2022 release, 'Reported EPS of $1.44 to $1.74'; a quarter's range, shown only)
+
+  FY2022E EPS check:  $19.2B × 10.8% pre-tax × (1−20.6%) ÷ 0.238B  =  $6.91  (FY2022E: no fiscal-year EPS range, FY21's $5.93 stands)
+  FY2024E BEAR check: $19.2B × 10.8% ÷ 0.224B  =  $7.33  (scenario $4.98)
+  FY2024E BULL check: $20.6B × 11.2% ÷ 0.224B  =  $8.16  (scenario $8.11)
+  Every 1pp of pre-tax margin ≈ $0.64 EPS ≈ $13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Coatings sales growth              -19.0%   ≥-5.0%    ≥8.0%   ≥17.0%    +11.0%  ▲ BULL  ███░
+  Gross margin change               -220.0bp  ≥-110.0bp  ≥-10.0bp  ≥50.0bp  -511.7bp  ⚠ BEAR  █░░░
+  Net sales growth                   -16.0%   ≥-5.0%    ≥5.0%    ≥9.0%    +11.0%  ★ XBULL  ████
+  Optical & specialty sales growth   -18.0%   ≥-7.0%    ≥3.0%   ≥18.0%       n/r  ◦ BASE  ██░░
+  Pre-tax margin change             -1620.0bp  ≥-850.0bp  ≥-80.0bp  ≥1000.0bp  -1104.7bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   1.87 / 4.00  (back-solved from $120 + 15% hurdle)
+  SCA adjustment:    +0.24  ·  EPP-distance adj +0.00  →  Adj composite 2.39  →  Gap +0.52  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net sales +21.5% (coatings +21.5%), Performance Coatings 61% of sales; Q1 gross margin 37.37% (-511.7bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 20.2x FY22E vs a 20.9x 10-yr median (47th percentile of its own range)  (+0.05 × 25%  =  +0.013)
+    +  Growth vs own history: no FY22 sales guide in numbers, Q1 2022 net sales growth less currency +14% vs a 3.3% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY21 year-end cash and cash equivalents $1.00B, FY21 free cash flow $1.19B, dividend $2.36 a year, purchase of treasury stock $210M in FY21 (FY2021 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Coatings sales growth               +11.0%    -19.0%  -30.0%  Automotive, industrial and paint volu…
+  Gross margin change               -511.7bp  -220.0bp  +291.7bp  Raw materials and energy outrun prices
+  Net sales growth                    +11.0%    -16.0%  -27.0%  Volumes and currency fall together
+  Optical & specialty sales growth       n/r    -18.0%     n/r  No segment reports it now: BASE
+  Pre-tax margin change             -1104.7bp  -1620.0bp  -515.3bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$113  (model)  /  $86 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: Coatings sales growth went from +11.5% (Q4 2021) to +11.0% (Q1 2022);
+  the bear case needs coatings demand losses that prices
+  and the cost base no longer absorb. Lower volumes in automotive, construction and general industrial markets drive the
+  decline; the bear needs prices, acquisitions and cost cuts to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.93  (FY2022E: no fiscal-year EPS range, FY21's $5.93 stands)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2012 23.4x, 2013 20.6x, 2014 23.1x, 2015 15.9x, 2016 15.8x, 2017 16.3x, 2018 16.1x, 2019 15.8x, 2020 12.7x, 2021 22.7x, 2022 19.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $95/share
+  Current $120 vs Updated EPP $95:  +26%  moderate distance to floor
+  Bear $86 vs Updated EPP $95:  -9%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Coatings sales growth                       -5.0      -16.0   BASE floor (vs +11 now)
+  Gross margin change                       -110.0     +401.7   BASE floor (vs -512 now)
+  Net sales growth                            -5.0      -16.0   BASE floor (vs +11 now)
+  Optical & specialty sales growth            -7.0        n/r   BASE floor (not reported now)
+  Pre-tax margin change                     -850.0     +254.7   BASE floor (vs -1105 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.93 × (1+14.9%)² = $7.83
+  At 20x P/E (conservative):  $157/share
+  + Cumul. dividends (2yr):  +$4.86/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $157  (▲37 from $120)
+  Conservative total return:  +35% over 2yr  = +17%/yr
+
+  At 20.2x the multiple is already near its 20x median, so the conservative
+  case is a growth question: breakeven at 20x needs FY2024E EPS of $5.74,
+  i.e. -1.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $111.32  –  $182.97  (at 12th pct of range)
+  Annual dividend:      $2.36/share  (yield 2.0%)
+  Realized vol (1yr):   26% annualized
+  Beta vs broad market: 0.87
+  1-sigma range (1yr):  $88  –  $151  ($120 ± 26%)
+  2-sigma range (1yr):  $56  –  $183
+  ────────────────────────────────────────────────────────────
+  Bear $86 requires:  ~1.1σ price move  (within normal vol range)
+  A coatings company with a 0.9 beta: the stock is +5% off its March
+  low while coatings sales growth went from +11.5% (Q4 2021) to +11.0% (Q1 2022).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.98  17.3x  $     86    15.5%     24.8%    -9.3pp  EPS -8.4%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE        8.11  20.9x  $    169    54.1%     56.1%    -2.0pp  EPS +16.9%/yr (Q1 sales ex currency + margin + buyback); P/E at its 10-yr median
+  BULL        8.11  25.3x  $    205    25.6%     16.1%    +9.5pp  EPS +16.9%/yr (FY12-FY21 CAGR); P/E holds its 75th pct
+  XBULL      10.84  27.6x  $    299     4.8%      3.0%    +1.8pp  EPS +35.2%/yr (best 2-yr run FY12-FY21); P/E at its 90th pct
+
+  Proxy EV (2yr): $172  /  Market EV: $158  /  Current: $120
+  Conservative EV (2yr, ④): $157 + $4.86 divs = $161 total value
+  Downside (→ Bear $86): 28.1%   Upside (→ Bull $205): 71.3%   Ratio B 0.39x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $120 the market needs $158 in two years —
+  at or below the BASE case. That is a market composite of 1.87 against a model
+  read of 2.39: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.39x     +26%    +0.52  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.27x     +26%    +0.81  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.74x     +26%    +0.03  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.34x     +26%    +0.60  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.45x     +26%    +0.43  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.39x     +26%    +0.82  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.39x      +6%    +0.52  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.39x     +26%    +0.71  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2022 print (mid-July) — the next read on coatings sales (+11.0% now) and demand
+  (2) Gross margin — -511.7bp in Q1 2022: raw materials and energy against prices, what must hold if coatings volumes do not
+  (3) Q2 2022 EPS range $1.44-1.74 (Q1 2022 release; as reported, $1.60-1.90 on the company's adjusted basis, without amortization of acquired intangibles)
+  (4) Pre-tax margin — 1.81% in Q1 2022 (-1104.7bp): where restructuring, acquisition and asbestos charges land
+  (5) Capital return at 20x — purchase of treasury stock $210M in FY21 (FY2021 10-K, statement of cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $95  |  ADD below ~$144  |  TRIM above $205
+════════════════════════════════════════════════════════════════════════
+

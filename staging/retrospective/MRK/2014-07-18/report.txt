@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  MRK  ·  Merck & Co., Inc.  ·  $58.34  ·  RETROSPECTIVE as of 2014-07-18
+  Signal: ✕ AVOID   Ratio B: 5.01x   Adj gap: -1.76  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2014-07-18; latest print Q1 2014 (Apr 29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceutical segment    $    36.4  $  36.4  $  33.3      +0.0      -3.1
+    -7.8% revenues in FY13
+  Other segments (as the 1  $     6.1  $   6.1  $   5.6      +0.0      -0.5
+    -1.4% revenues in FY13
+  Other revenues            $     0.3  $   0.3  $   0.2      +0.0      -0.1
+    +6.7% revenues in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    42.8  $  42.8  $  39.1      +0.0      -3.7
+  FY2014E = FY13 $44.03B × (1 − 2.8%: FY14 revenue guide midpoint); split pro rata to FY13 sales by segment, the rest as other revenues (FY2013 10-K)
+  Q1 2014 (Apr 29): revenues $10.26B -3.8%; U.S. -2.0%; international -5.0%; gross margin 61.97% (-92.6bp);
+  pre-tax margin 20.37% (+584.7bp); EPS $0.57 vs $0.52
+  U.S. and international sales: U.S. sales $4,146M -2%, international $6,119M -5% (the release's sales table by geography, as stated); sales growth ex-exchange -2.0% (sales -3.8% as the statement of operations reports them; foreign exchange -2 points as the release states it, so -2% excluding exchange (acquisitions and divestitures in, as published) ('Worldwide sales were $10.3 billion for the first quarter of 2014, a decrease of 4 percent compared with the first quarter of 2013, including a 2 percent negative effect from foreign exchange.')); GAAP diluted EPS $0.57 against $0.52; the release's headline: 'First-Quarter 2014 Non-GAAP EPS of $0.88, Excluding Certain Items; GAAP EPS of $0.57; Confirms 2014 Full-Year Non-GAAP EPS Target of $3.35 to $3.53, Excluding Certain Items; GAAP EPS Range of $2.15 to $2.47' (the non-GAAP figure is shown only: it removes the amortization of acquired intangibles and the restructuring costs, which recur)
+  FY14 guide (Q4 2013 release, Q1 2014 release): GAAP EPS $2.15-2.47; the company's non-GAAP EPS $3.35-3.53 (shown only: it also removes the recurring amortization of acquired intangibles and the restructuring costs, Q1 2014 release); the GAAP range's one-off test: its reconciliation's one-off items (Restructuring costs 1,300, Gain on AZ option exercise -700 to Restructuring costs 1,000, Gain on AZ option exercise -725 before tax, the recurring acquisition- and divestiture-related costs left out) come to about $0.14 to $0.06 a share after tax against the GAAP range (midpoint $2.310 against about $0.10 of one-offs a share; a negative figure is a net benefit); revenue $42.4-43.2B (-3.7% to -1.9% on FY13's $44.03B): 'At current exchange rates, Merck continues to expect full-year 2014 revenues to be between $42.4 billion and $43.2 billion.'
+
+  FY2014E EPS check:  $42.8B × 12.6% pre-tax × (1−18.5%) ÷ 2.971B  =  $1.48  (FY2014E GAAP EPS, guide midpoint)
+  FY2016E BEAR check: $42.8B × 12.6% ÷ 2.875B  =  $1.53  (scenario $1.25)
+  FY2016E BULL check: $39.1B × 13.0% ÷ 2.875B  =  $1.44  (scenario $2.26)
+  Every 1pp of pre-tax margin ≈ $0.12 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                  -12.0%   ≥-5.0%    ≥1.0%    ≥8.0%     -2.0%  ◦ BASE  ██░░
+  International sales growth         -12.0%   ≥-4.0%    ≥3.0%   ≥11.0%     -5.0%  ⚠ BEAR  █░░░
+  Net sales growth                   -14.0%   ≥-4.0%    ≥5.0%   ≥16.0%     -3.8%  ◦ BASE  ██░░
+  Gross margin change               -510.0bp  ≥-310.0bp  ≥-110.0bp  ≥190.0bp   -92.6bp  ▲ BULL  ███░
+  Pre-tax margin change             -1000.0bp  ≥-600.0bp  ≥-190.0bp  ≥760.0bp  +584.7bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   3.93 / 4.00  (back-solved from $58 + 15% hurdle)
+  SCA adjustment:    +0.07  ·  EPP-distance adj +0.00  →  Adj composite 2.17  →  Gap -1.76  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 sales -6.8% (U.S. -10.5%, international -4.0%), Pharmaceutical segment 85% of sales; Q1 gross margin 61.97% (-92.6bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 25.3x FY14E vs a 22.1x 3.5-yr median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
+    +  Growth vs own history: FY14 sales guide -3.7% to -1.9% vs a -4.2% 2-yr median  (+0.14 × 20%  =  +0.028)
+    +  FY13 year-end cash and short-term investments $17.49B, FY13 free cash flow $10.11B, dividend $1.76 a year, dividends $0.44 a quarter; purchases of treasury stock $6,516.0M in 2013 (FY2013 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    -2.0%    -12.0%  -10.0%  Generic entry as U.S. patents expire
+  International sales growth           -5.0%    -12.0%   -7.0%  Price cuts, competition and currency …
+  Net sales growth                     -3.8%    -14.0%  -10.2%  Exclusivity losses outrun new products
+  Gross margin change                -92.6bp  -510.0bp  -417.4bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             +584.7bp  -1000.0bp  -1584.7bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$30  (model)  /  $20 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: U.S. sales growth went from -4.0% (Q4 2013) to -2.0% (Q1 2014);
+  the bear case needs U.S. exclusivity losses that international growth (-5.0% now)
+  and the cost base no longer absorb. Lost patent protection and generic entry on its major products drive the decline, by the
+  company's own risk factors; the bear needs newer products and vaccines to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.31  (FY2014E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2011 14.8x, 2012 18.6x, 2013 27.8x, 2014 21.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $46/share
+  Current $58 vs Updated EPP $46:  +26%  moderate distance to floor
+  Bear $20 vs Updated EPP $46:  -57%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                           -5.0       -3.0   BASE floor (vs -2 now)
+  International sales growth                  -4.0       +1.0   BASE floor (vs -5 now)
+  Net sales growth                            -4.0       -0.2   BASE floor (vs -4 now)
+  Gross margin change                       -310.0     -217.4   BASE floor (vs -93 now)
+  Pre-tax margin change                     -600.0    -1184.7   BASE floor (vs +585 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.31 × (1+0.0%)² = $2.31
+  At 22x P/E (conservative):  $51/share
+  + Cumul. dividends (2yr):  +$3.63/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $51  (▼8 from $58)
+  Conservative total return:  -7% over 2yr  = -3%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (25.3x)
+  mean-reverts to 22x. Breakeven at 22x needs FY2016E EPS of $2.49,
+  i.e. 3.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $44.62  –  $59.84  (at 90th pct of range)
+  Annual dividend:      $1.76/share  (yield 3.0%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.67
+  1-sigma range (1yr):  $49  –  $68  ($58 ± 16%)
+  2-sigma range (1yr):  $39  –  $77
+  ────────────────────────────────────────────────────────────
+  Bear $20 requires:  ~4.1σ price move  (unusual — requires fundamental break)
+  A diversified health care company with a 0.7 beta: the stock is +29% off its October
+  low while U.S. sales growth went from -4.0% (Q4 2013) to -2.0% (Q1 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.25  16.4x  $     20    16.3%      1.2%   +15.0pp  EPS -26.5%/yr (worst year FY11-FY13, capped at 0%); P/E to its 10th pct
+  BASE        2.26  22.1x  $     50    56.8%      4.3%   +52.5pp  EPS -1.2%/yr (FY14 guide + margin + buyback); P/E at its 3.5-yr median
+  BULL        2.26  29.2x  $     66    22.7%     15.0%    +7.7pp  EPS -1.2%/yr (FY11-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.26  32.5x  $     73     4.3%     79.5%   -75.2pp  EPS -1.2%/yr (best 2-yr run FY11-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $50  /  Market EV: $70  /  Current: $58
+  Conservative EV (2yr, ④): $51 + $3.63 divs = $54 total value
+  Downside (→ Bear $20): 65.7%   Upside (→ Bull $66): 13.1%   Ratio B 5.01x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $58 the market needs $77 in two years —
+  above the BULL case. That is a market composite of 3.93 against a model
+  read of 2.17: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       5.01x     +26%    -1.76  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.41x     +26%    -1.60  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +26%    -1.60  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.87x     +26%    -1.58  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          6.77x     +26%    -1.59  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             5.01x     +26%    -1.46  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 5.01x     +10%    -1.76  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    5.01x     +26%    -1.76  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2014 print (late July) — the next read on U.S. sales (-2.0% now) and the guide
+  (2) Gross margin — -92.6bp in Q1 2014: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) FY14 GAAP EPS guide $2.15-2.47 (Q1 2014 release)
+  (4) Pre-tax margin — 20.37% in Q1 2014 (+584.7bp): where restructuring costs and legal charges land
+  (5) Capital return at 25x — dividends as the latest 10-K states them; the release states no new dividend rate: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $46  |  ADD below ~$42  |  TRIM above $66
+════════════════════════════════════════════════════════════════════════
+

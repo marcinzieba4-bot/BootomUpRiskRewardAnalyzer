@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BAS",
+ "company": "BASF SE",
+ "as_of": "2011-09-23",
+ "price_date": "2011-09-23",
+ "price": 44.27,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); chemicals and oil & gas signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Long-term goal to make our business less cyclical' (BASF Report 2010); no disruption theme in the registry is live for a chemicals company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Long-term goal to make our business less cyclical' (BASF Report 2010); no disruption theme in the registry is live for a chemicals company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.45x; -1% to EPP floor; model-vs-market gap +1.53; conservative 2yr +90%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.45,
+  "ratio_b_fmt": "0.45x",
+  "epp": 44.64,
+  "epp_gap_pct": -0.8,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.5,
+  "sca": 0.35,
+  "adj_composite": 3.05,
+  "market_composite": 1.52,
+  "adj_gap": 1.53,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 89.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.2,
+    "pe": 9.1,
+    "price": 11,
+    "desc": "EPS -50.8%/yr (worst year FY02-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.45,
+    "pe": 11.9,
+    "price": 89,
+    "desc": "EPS +22.6%/yr (Q2 sales growth + margin + buyback); P/E at its 9.7-yr ex-FY01 median"
+   },
+   "BULL": {
+    "eps": 7.45,
+    "pe": 15.9,
+    "price": 118,
+    "desc": "EPS +22.6%/yr (FY02-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 17.57,
+    "pe": 23.3,
+    "price": 409,
+    "desc": "EPS +88.2%/yr (best 2-yr run FY02-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.45,
+   "epp_gap_pct": -0.8,
+   "adj_gap": 1.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.25,
+   "epp_gap_pct": -0.8,
+   "adj_gap": 1.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.77,
+   "epp_gap_pct": -0.8,
+   "adj_gap": 1.34,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.43,
+   "epp_gap_pct": -0.8,
+   "adj_gap": 1.54,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.47,
+   "epp_gap_pct": -0.8,
+   "adj_gap": 1.5,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.45,
+   "epp_gap_pct": -0.8,
+   "adj_gap": 1.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.45,
+   "epp_gap_pct": -25.6,
+   "adj_gap": 1.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.45,
+   "epp_gap_pct": -0.8,
+   "adj_gap": 1.59,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BAS (retrospective, 2011-09-23) ◉ BUY — Ratio B 0.45x (75.2% downside to Bear €11 / +166.5% upside to Bull €118) | Adj composite 3.05 vs market 1.52: gap +1.53 [UNDERVALUED] | -1% above the EPP floor €45 (9x FY11E €4.96) | Conservative 2-yr case: +89.5% total (+44.7%/yr) | At 8.9x FY11E the 15% hurdle price €59 sits at or below the BASE case; Oil & Gas EBIT -35.5% in Q2 2011, forward revenues +19.9% (no FY11 sales figure, Q2 2011 sales growth ex-currency); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BF1",
+   "published": "2000-03-16",
+   "release_time": "published 2000-03-15, as the report itself says; no hour is stated, so it counts from the next Xetra trading day",
+   "title": "BASF Annual Report 1999",
+   "url": "https://www.basf.com/dam/jcr:4f6bd505-09e9-3eb4-b9aa-743d3d5f6508/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2000/BASF_Annual_Report_1999.pdf",
+   "supports": "1997-1999 income from operations by segment (rule T); 1999's and 1998's net special items"
+  },
+  {
+   "id": "BF2",
+   "published": "2001-03-15",
+   "release_time": "published 2001-03-14, as the report itself says; no hour is stated, so it counts from the next Xetra trading day",
+   "title": "BASF Financial Report 2000",
+   "url": "https://www.basf.com/dam/jcr:c46747ed-d4af-37df-b3d4-4bab922801b2/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2001/BASF_Financial_Report_2000.pdf",
+   "supports": "2000 and 1999 income from operations by segment (rule T)"
+  },
+  {
+   "id": "BF3",
+   "published": "2002-03-15",
+   "release_time": "published 2002-03-14, as the report itself says; no hour is stated, so it counts from the next Xetra trading day",
+   "title": "BASF Financial Report 2001",
+   "url": "https://www.basf.com/dam/jcr:e1fcf4a0-3ebc-3906-8883-2de8ac777702/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2002/BASF_Financial_Report_2001.pdf",
+   "supports": "2001 and 2000 income from operations by segment (rule T); 2001's extraordinary income and earnings per share without it"
+  },
+  {
+   "id": "BF4",
+   "published": "2003-03-19",
+   "release_time": "published 2003-03-18, as the report itself says; no hour is stated, so it counts from the next Xetra trading day",
+   "title": "BASF Financial Report 2002",
+   "url": "https://www.basf.com/dam/jcr:07fafdfb-a2a1-3df7-9c76-80818a69e668/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2003/BASF_Financial_Report_2002.pdf",
+   "supports": "2002 and 2001 income from operations by segment (rule T); 2002's special items"
+  },
+  {
+   "id": "BF5",
+   "published": "2004-03-18",
+   "release_time": "published 2004-03-17, as the report itself says; no hour is stated, so it counts from the next Xetra trading day",
+   "title": "BASF Financial Report 2003",
+   "url": "https://www.basf.com/dam/jcr:8a945c0c-3e7a-34c6-b5b3-d682a204f148/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2004/BASF_Financial_Report_2003.pdf",
+   "supports": "2003 and 2002 income from operations by segment (rule T)"
+  },
+  {
+   "id": "BF6",
+   "published": "2005-03-10",
+   "release_time": "published 2005-03-09, as the report itself says; no hour is stated, so it counts from the next Xetra trading day",
+   "title": "BASF Financial Report 2004",
+   "url": "https://www.basf.com/dam/jcr:4f47b436-637a-3eca-87dd-57b6c34df32f/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2005/BASF_Financial_Report_2004.pdf",
+   "supports": "the ten-year summary 1995-2004 under German GAAP and 2004's segments (rule T); 2003's and 2004's special items"
+  },
+  {
+   "id": "BF7",
+   "published": "2006-03-15",
+   "release_time": "published 2006-03-14, as the report itself says; no hour is stated, so it counts from the next Xetra trading day",
+   "title": "BASF Financial Report 2005",
+   "url": "https://www.basf.com/dam/jcr:a257a12a-a048-3c5c-9254-75119f3c2749/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2006/BASF_Financial_Report_2005.pdf",
+   "supports": "2005 and 2004 income from operations by segment under IFRS (rule T)"
+  },
+  {
+   "id": "BF8",
+   "published": "2007-03-15",
+   "release_time": "published 2007-03-14, as the report itself says; no hour is stated, so it counts from the next Xetra trading day",
+   "title": "BASF Financial Report 2006",
+   "url": "https://www.basf.com/dam/jcr:19fdacea-7aea-3701-86d0-a41221191e11/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2007/BASF_Financial_Report_2006.pdf",
+   "supports": "the ten-year summary 1997-2006 (sales, earnings per share, shares, dividend), the 2006 segments, cash flow and taxes; its words on cyclicality"
+  },
+  {
+   "id": "BF28",
+   "published": "2011-03-11",
+   "release_time": "published 2011-03-10, the day the overview of the full year gives; it counts from the next Xetra trading day",
+   "title": "BASF Report 2010",
+   "url": "https://www.basf.com/dam/jcr:06e3a972-f054-3693-b169-9b3665eca81c/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2011/BASF_Report_2010.pdf",
+   "supports": "the ten-year summary 2001-2010, the 2010 segments, cash flow and taxes, the proposed dividend; its words on cyclicality"
+  },
+  {
+   "id": "BF27",
+   "published": "2011-02-25",
+   "release_time": "published 2011-02-24, the day of the annual press conference it was written for, as it says itself; it counts from the next Xetra trading day",
+   "title": "BASF Overview Full Year and 4th Quarter 2010",
+   "url": "https://www.basf.com/dam/jcr:e43a4c3c-13ab-3e2f-aa5a-9cce3e4e45ab/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2011/BASF_Overview_Full_Year_2010.pdf",
+   "supports": "Q4 2010 and the full year 2010: sales, income, segments, earnings per share, special items; the 2011 outlook"
+  },
+  {
+   "id": "BF29",
+   "published": "2011-05-09",
+   "release_time": "published 2011-05-06, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Interim Report 1st Quarter 2011",
+   "url": "https://www.basf.com/dam/jcr:1f10074e-866e-3149-9bd0-950f0af4d669/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2011/BASF_First_Quarter_Results_2011.pdf",
+   "supports": "Q1 2011 and Q1 2010 sales, income, segments; the 2011 outlook"
+  },
+  {
+   "id": "BF30",
+   "published": "2011-07-29",
+   "release_time": "published 2011-07-28, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Interim Report 1st Half 2011",
+   "url": "https://www.basf.com/dam/jcr:be78c145-34de-3b33-aaf7-35c76df10655/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2011/BASF_Second_Quarter_Results_2011.pdf",
+   "supports": "Q2 2011 and Q2 2010 sales, income, segments; the 2011 outlook"
+  },
+  {
+   "id": "BF13",
+   "published": "2008-04-25",
+   "release_time": "published 2008-04-24, as the report itself says; no hour is stated, so it counts from the next Xetra trading day",
+   "title": "BASF Group First-Quarter Results 2008",
+   "url": "https://www.basf.com/dam/jcr:29d4c4ae-8f98-3e63-9618-82fb9590ca19/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2008/BASF_First-Quarter_Results_2008.pdf",
+   "supports": "Q1 2008 and Q1 2007 sales, income, segments; the 2008 outlook; the proposed share split"
+  },
+  {
+   "id": "W0",
+   "published": "2011-09-23",
+   "title": "Yahoo Finance daily prices, BAS.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BAS.DE/history",
+   "supports": "close €44.27 as traded on AS_OF, 52-week range, realized vol, beta, the 9.7-yr ex-FY01 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

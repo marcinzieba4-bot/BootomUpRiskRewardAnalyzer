@@ -1,0 +1,2635 @@
+{
+  "companyfacts_source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+  "companyfacts_sha256": "a23441fcb996d7ea4f7290dced87bc7644542fa8b55977b388c20f9f2f6c3f8b",
+  "base_freeze_commit": "2310982c75c66db5c2a9dfffa08f952483dbcb20",
+  "market_cache_sha256": "7d4eb008c34604cb6b45d0bbf361e542dd0599a8d0f8749afac290c73986665f",
+  "eligible_week_count": 155,
+  "tranches": [
+    {
+      "quarter": "2019Q1",
+      "accn": "0001564590-19-017793",
+      "filed": "2019-05-09",
+      "eligible_from": "2019-05-10",
+      "eligible_until": "2019-07-18",
+      "earnings_release": {
+        "call_or_accepted_date": "2019-04-16",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4254752-blackrock-inc-s-blk-ceo-laurence-fink-on-q1-2019-results-earnings-call-transcript.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2019-07-19",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4276063-blackrock-inc-blk-ceo-laurence-fink-on-q2-2019-results-earnings-call-transcript.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2019-01-01",
+          "end": "2019-03-31",
+          "val": 3346000000,
+          "accn": "0001564590-19-017793",
+          "fy": 2019,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2019-05-09"
+        },
+        "expense": {
+          "start": "2019-01-01",
+          "end": "2019-03-31",
+          "val": 2113000000,
+          "accn": "0001564590-19-017793",
+          "fy": 2019,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2019-05-09"
+        },
+        "op": {
+          "start": "2019-01-01",
+          "end": "2019-03-31",
+          "val": 1233000000,
+          "accn": "0001564590-19-017793",
+          "fy": 2019,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2019-05-09"
+        },
+        "eps": {
+          "start": "2019-01-01",
+          "end": "2019-03-31",
+          "val": 6.61,
+          "accn": "0001564590-19-017793",
+          "fy": 2019,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2019-05-09"
+        },
+        "shares": {
+          "start": "2019-01-01",
+          "end": "2019-03-31",
+          "val": 159348431,
+          "accn": "0001564590-19-017793",
+          "fy": 2019,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2019-05-09"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2018-01-01",
+          "end": "2018-03-31",
+          "val": 3583000000,
+          "accn": "0001564590-19-017793",
+          "fy": 2019,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2019-05-09",
+          "frame": "CY2018Q1"
+        },
+        "expense": {
+          "start": "2018-01-01",
+          "end": "2018-03-31",
+          "val": 2208000000,
+          "accn": "0001564590-19-017793",
+          "fy": 2019,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2019-05-09",
+          "frame": "CY2018Q1"
+        },
+        "op": {
+          "start": "2018-01-01",
+          "end": "2018-03-31",
+          "val": 1375000000,
+          "accn": "0001564590-19-017793",
+          "fy": 2019,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2019-05-09"
+        },
+        "eps": {
+          "start": "2018-01-01",
+          "end": "2018-03-31",
+          "val": 6.68,
+          "accn": "0001564590-19-017793",
+          "fy": 2019,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2019-05-09"
+        },
+        "shares": {
+          "start": "2018-01-01",
+          "end": "2018-03-31",
+          "val": 162918961,
+          "accn": "0001564590-19-017793",
+          "fy": 2019,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2019-05-09"
+        }
+      },
+      "preceding_revenue": {
+        "method": "direct preserved Q4 2018 and Q4 2017 revenue",
+        "available": "2019-03-01",
+        "source": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2019-02-28.html",
+        "row_source": "BLK-2019-02-28",
+        "current": 3434000000.0,
+        "prior": 3764000000.0
+      },
+      "latest_annual_year": 2018,
+      "latest_annual_source": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2019-02-28.html",
+      "annual_history_eligible_from": "2019-03-01",
+      "cash_dividend_ex_date": "2019-03-05",
+      "cash_dividend_dollars": 3.3,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2019-05-10",
+        "2019-05-17",
+        "2019-05-24",
+        "2019-05-31",
+        "2019-06-07",
+        "2019-06-14",
+        "2019-06-21",
+        "2019-06-28",
+        "2019-07-05",
+        "2019-07-12",
+        "2019-07-18"
+      ]
+    },
+    {
+      "quarter": "2019Q2",
+      "accn": "0001564590-19-030654",
+      "filed": "2019-08-08",
+      "eligible_from": "2019-08-09",
+      "eligible_until": "2019-10-14",
+      "earnings_release": {
+        "call_or_accepted_date": "2019-07-19",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4276063-blackrock-inc-blk-ceo-laurence-fink-on-q2-2019-results-earnings-call-transcript.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2019-10-15",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4296600-blackrock-inc-blk-ceo-laurence-fink-on-q3-2019-results-earnings-call-transcript.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2019-04-01",
+          "end": "2019-06-30",
+          "val": 3524000000,
+          "accn": "0001564590-19-030654",
+          "fy": 2019,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2019-08-08"
+        },
+        "expense": {
+          "start": "2019-04-01",
+          "end": "2019-06-30",
+          "val": 2246000000,
+          "accn": "0001564590-19-030654",
+          "fy": 2019,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2019-08-08"
+        },
+        "op": {
+          "start": "2019-04-01",
+          "end": "2019-06-30",
+          "val": 1278000000,
+          "accn": "0001564590-19-030654",
+          "fy": 2019,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2019-08-08"
+        },
+        "eps": {
+          "start": "2019-04-01",
+          "end": "2019-06-30",
+          "val": 6.41,
+          "accn": "0001564590-19-030654",
+          "fy": 2019,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2019-08-08"
+        },
+        "shares": {
+          "start": "2019-04-01",
+          "end": "2019-06-30",
+          "val": 156360741,
+          "accn": "0001564590-19-030654",
+          "fy": 2019,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2019-08-08"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2018-04-01",
+          "end": "2018-06-30",
+          "val": 3605000000,
+          "accn": "0001564590-19-030654",
+          "fy": 2019,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2019-08-08",
+          "frame": "CY2018Q2"
+        },
+        "expense": {
+          "start": "2018-04-01",
+          "end": "2018-06-30",
+          "val": 2165000000,
+          "accn": "0001564590-19-030654",
+          "fy": 2019,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2019-08-08",
+          "frame": "CY2018Q2"
+        },
+        "op": {
+          "start": "2018-04-01",
+          "end": "2018-06-30",
+          "val": 1440000000,
+          "accn": "0001564590-19-030654",
+          "fy": 2019,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2019-08-08"
+        },
+        "eps": {
+          "start": "2018-04-01",
+          "end": "2018-06-30",
+          "val": 6.62,
+          "accn": "0001564590-19-030654",
+          "fy": 2019,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2019-08-08"
+        },
+        "shares": {
+          "start": "2018-04-01",
+          "end": "2018-06-30",
+          "val": 162161937,
+          "accn": "0001564590-19-030654",
+          "fy": 2019,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2019-08-08"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original direct quarterly comparative",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "available": "2019-05-10",
+        "current": 3346000000,
+        "prior": 3583000000,
+        "current_source": {
+          "start": "2019-01-01",
+          "end": "2019-03-31",
+          "val": 3346000000,
+          "accn": "0001564590-19-017793",
+          "fy": 2019,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2019-05-09"
+        },
+        "prior_source": {
+          "start": "2018-01-01",
+          "end": "2018-03-31",
+          "val": 3583000000,
+          "accn": "0001564590-19-017793",
+          "fy": 2019,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2019-05-09",
+          "frame": "CY2018Q1"
+        }
+      },
+      "latest_annual_year": 2018,
+      "latest_annual_source": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2019-02-28.html",
+      "annual_history_eligible_from": "2019-03-01",
+      "cash_dividend_ex_date": "2019-06-05",
+      "cash_dividend_dollars": 3.3,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2019-08-09",
+        "2019-08-16",
+        "2019-08-23",
+        "2019-08-30",
+        "2019-09-06",
+        "2019-09-13",
+        "2019-09-20",
+        "2019-09-27",
+        "2019-10-04",
+        "2019-10-11",
+        "2019-10-14"
+      ]
+    },
+    {
+      "quarter": "2019Q3",
+      "accn": "0001564590-19-042157",
+      "filed": "2019-11-08",
+      "eligible_from": "2019-11-11",
+      "eligible_until": "2020-01-14",
+      "earnings_release": {
+        "call_or_accepted_date": "2019-10-15",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4296600-blackrock-inc-blk-ceo-laurence-fink-on-q3-2019-results-earnings-call-transcript.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2020-01-15",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4317087-blackrock-inc-blk-ceo-larry-fink-on-q4-2019-earnings-call-transcript.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2019-07-01",
+          "end": "2019-09-30",
+          "val": 3692000000,
+          "accn": "0001564590-19-042157",
+          "fy": 2019,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2019-11-08"
+        },
+        "expense": {
+          "start": "2019-07-01",
+          "end": "2019-09-30",
+          "val": 2190000000,
+          "accn": "0001564590-19-042157",
+          "fy": 2019,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2019-11-08"
+        },
+        "op": {
+          "start": "2019-07-01",
+          "end": "2019-09-30",
+          "val": 1502000000,
+          "accn": "0001564590-19-042157",
+          "fy": 2019,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2019-11-08"
+        },
+        "eps": {
+          "start": "2019-07-01",
+          "end": "2019-09-30",
+          "val": 7.15,
+          "accn": "0001564590-19-042157",
+          "fy": 2019,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2019-11-08"
+        },
+        "shares": {
+          "start": "2019-07-01",
+          "end": "2019-09-30",
+          "val": 156447387,
+          "accn": "0001564590-19-042157",
+          "fy": 2019,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2019-11-08"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2018-07-01",
+          "end": "2018-09-30",
+          "val": 3576000000,
+          "accn": "0001564590-19-042157",
+          "fy": 2019,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2019-11-08",
+          "frame": "CY2018Q3"
+        },
+        "expense": {
+          "start": "2018-07-01",
+          "end": "2018-09-30",
+          "val": 2180000000,
+          "accn": "0001564590-19-042157",
+          "fy": 2019,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2019-11-08",
+          "frame": "CY2018Q3"
+        },
+        "op": {
+          "start": "2018-07-01",
+          "end": "2018-09-30",
+          "val": 1396000000,
+          "accn": "0001564590-19-042157",
+          "fy": 2019,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2019-11-08"
+        },
+        "eps": {
+          "start": "2018-07-01",
+          "end": "2018-09-30",
+          "val": 7.54,
+          "accn": "0001564590-19-042157",
+          "fy": 2019,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2019-11-08"
+        },
+        "shares": {
+          "start": "2018-07-01",
+          "end": "2018-09-30",
+          "val": 161378217,
+          "accn": "0001564590-19-042157",
+          "fy": 2019,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2019-11-08"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original direct quarterly comparative",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "available": "2019-08-09",
+        "current": 3524000000,
+        "prior": 3605000000,
+        "current_source": {
+          "start": "2019-04-01",
+          "end": "2019-06-30",
+          "val": 3524000000,
+          "accn": "0001564590-19-030654",
+          "fy": 2019,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2019-08-08"
+        },
+        "prior_source": {
+          "start": "2018-04-01",
+          "end": "2018-06-30",
+          "val": 3605000000,
+          "accn": "0001564590-19-030654",
+          "fy": 2019,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2019-08-08",
+          "frame": "CY2018Q2"
+        }
+      },
+      "latest_annual_year": 2018,
+      "latest_annual_source": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2019-02-28.html",
+      "annual_history_eligible_from": "2019-03-01",
+      "cash_dividend_ex_date": "2019-09-04",
+      "cash_dividend_dollars": 3.3,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2019-11-15",
+        "2019-11-22",
+        "2019-11-29",
+        "2019-12-06",
+        "2019-12-13",
+        "2019-12-20",
+        "2019-12-27",
+        "2020-01-03",
+        "2020-01-10",
+        "2020-01-14"
+      ]
+    },
+    {
+      "quarter": "2020Q1",
+      "accn": "0001564590-20-023352",
+      "filed": "2020-05-08",
+      "eligible_from": "2020-05-11",
+      "eligible_until": "2020-07-16",
+      "earnings_release": {
+        "call_or_accepted_date": "2020-04-16",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4338041-blackrock-inc-blk-ceo-larry-fink-on-q1-2020-results-earnings-call-transcript.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2020-07-17",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4359137-blackrock-inc-blk-ceo-larry-fink-on-q2-2020-results-earnings-call-transcript.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2020-01-01",
+          "end": "2020-03-31",
+          "val": 3710000000,
+          "accn": "0001564590-20-023352",
+          "fy": 2020,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2020-05-08"
+        },
+        "expense": {
+          "start": "2020-01-01",
+          "end": "2020-03-31",
+          "val": 3026000000,
+          "accn": "0001564590-20-023352",
+          "fy": 2020,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2020-05-08"
+        },
+        "op": {
+          "start": "2020-01-01",
+          "end": "2020-03-31",
+          "val": 684000000,
+          "accn": "0001564590-20-023352",
+          "fy": 2020,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2020-05-08"
+        },
+        "eps": {
+          "start": "2020-01-01",
+          "end": "2020-03-31",
+          "val": 5.15,
+          "accn": "0001564590-20-023352",
+          "fy": 2020,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2020-05-08"
+        },
+        "shares": {
+          "start": "2020-01-01",
+          "end": "2020-03-31",
+          "val": 156416726,
+          "accn": "0001564590-20-023352",
+          "fy": 2020,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2020-05-08"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2019-01-01",
+          "end": "2019-03-31",
+          "val": 3346000000,
+          "accn": "0001564590-20-023352",
+          "fy": 2020,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2020-05-08",
+          "frame": "CY2019Q1"
+        },
+        "expense": {
+          "start": "2019-01-01",
+          "end": "2019-03-31",
+          "val": 2113000000,
+          "accn": "0001564590-20-023352",
+          "fy": 2020,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2020-05-08",
+          "frame": "CY2019Q1"
+        },
+        "op": {
+          "start": "2019-01-01",
+          "end": "2019-03-31",
+          "val": 1233000000,
+          "accn": "0001564590-20-023352",
+          "fy": 2020,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2020-05-08",
+          "frame": "CY2019Q1"
+        },
+        "eps": {
+          "start": "2019-01-01",
+          "end": "2019-03-31",
+          "val": 6.61,
+          "accn": "0001564590-20-023352",
+          "fy": 2020,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2020-05-08",
+          "frame": "CY2019Q1"
+        },
+        "shares": {
+          "start": "2019-01-01",
+          "end": "2019-03-31",
+          "val": 159348431,
+          "accn": "0001564590-20-023352",
+          "fy": 2020,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2020-05-08",
+          "frame": "CY2019Q1"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original GAAP annual less originally filed nine-month revenue",
+        "available": "2020-03-02",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "current": 3977000000,
+        "prior": 3434000000,
+        "current_FY": {
+          "start": "2019-01-01",
+          "end": "2019-12-31",
+          "val": 14539000000,
+          "accn": "0001564590-20-007807",
+          "fy": 2019,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2020-02-28"
+        },
+        "current_9M": {
+          "start": "2019-01-01",
+          "end": "2019-09-30",
+          "val": 10562000000,
+          "accn": "0001564590-19-042157",
+          "fy": 2019,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2019-11-08"
+        },
+        "prior_FY": {
+          "start": "2018-01-01",
+          "end": "2018-12-31",
+          "val": 14198000000,
+          "accn": "0001564590-20-007807",
+          "fy": 2019,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2020-02-28"
+        },
+        "prior_9M": {
+          "start": "2018-01-01",
+          "end": "2018-09-30",
+          "val": 10764000000,
+          "accn": "0001564590-19-042157",
+          "fy": 2019,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2019-11-08"
+        }
+      },
+      "latest_annual_year": 2019,
+      "latest_annual_source": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2019/BLK.txt",
+      "annual_history_eligible_from": "2020-03-02",
+      "cash_dividend_ex_date": "2020-03-04",
+      "cash_dividend_dollars": 3.63,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2020-05-15",
+        "2020-05-22",
+        "2020-05-29",
+        "2020-06-05",
+        "2020-06-12",
+        "2020-06-19",
+        "2020-06-26",
+        "2020-07-02",
+        "2020-07-10",
+        "2020-07-16"
+      ]
+    },
+    {
+      "quarter": "2020Q2",
+      "accn": "0001564590-20-038433",
+      "filed": "2020-08-07",
+      "eligible_from": "2020-08-10",
+      "eligible_until": "2020-10-12",
+      "earnings_release": {
+        "call_or_accepted_date": "2020-07-17",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4359137-blackrock-inc-blk-ceo-larry-fink-on-q2-2020-results-earnings-call-transcript.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2020-10-13",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4378855-blackrock-inc-blk-ceo-laurence-fink-on-q3-2020-results-earnings-call-transcript.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2020-04-01",
+          "end": "2020-06-30",
+          "val": 3648000000,
+          "accn": "0001564590-20-038433",
+          "fy": 2020,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2020-08-07"
+        },
+        "expense": {
+          "start": "2020-04-01",
+          "end": "2020-06-30",
+          "val": 2242000000,
+          "accn": "0001564590-20-038433",
+          "fy": 2020,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2020-08-07"
+        },
+        "op": {
+          "start": "2020-04-01",
+          "end": "2020-06-30",
+          "val": 1406000000,
+          "accn": "0001564590-20-038433",
+          "fy": 2020,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2020-08-07"
+        },
+        "eps": {
+          "start": "2020-04-01",
+          "end": "2020-06-30",
+          "val": 7.85,
+          "accn": "0001564590-20-038433",
+          "fy": 2020,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2020-08-07"
+        },
+        "shares": {
+          "start": "2020-04-01",
+          "end": "2020-06-30",
+          "val": 154712032,
+          "accn": "0001564590-20-038433",
+          "fy": 2020,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2020-08-07"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2019-04-01",
+          "end": "2019-06-30",
+          "val": 3524000000,
+          "accn": "0001564590-20-038433",
+          "fy": 2020,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2020-08-07",
+          "frame": "CY2019Q2"
+        },
+        "expense": {
+          "start": "2019-04-01",
+          "end": "2019-06-30",
+          "val": 2246000000,
+          "accn": "0001564590-20-038433",
+          "fy": 2020,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2020-08-07",
+          "frame": "CY2019Q2"
+        },
+        "op": {
+          "start": "2019-04-01",
+          "end": "2019-06-30",
+          "val": 1278000000,
+          "accn": "0001564590-20-038433",
+          "fy": 2020,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2020-08-07",
+          "frame": "CY2019Q2"
+        },
+        "eps": {
+          "start": "2019-04-01",
+          "end": "2019-06-30",
+          "val": 6.41,
+          "accn": "0001564590-20-038433",
+          "fy": 2020,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2020-08-07",
+          "frame": "CY2019Q2"
+        },
+        "shares": {
+          "start": "2019-04-01",
+          "end": "2019-06-30",
+          "val": 156360741,
+          "accn": "0001564590-20-038433",
+          "fy": 2020,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2020-08-07",
+          "frame": "CY2019Q2"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original direct quarterly comparative",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "available": "2020-05-11",
+        "current": 3710000000,
+        "prior": 3346000000,
+        "current_source": {
+          "start": "2020-01-01",
+          "end": "2020-03-31",
+          "val": 3710000000,
+          "accn": "0001564590-20-023352",
+          "fy": 2020,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2020-05-08"
+        },
+        "prior_source": {
+          "start": "2019-01-01",
+          "end": "2019-03-31",
+          "val": 3346000000,
+          "accn": "0001564590-20-023352",
+          "fy": 2020,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2020-05-08",
+          "frame": "CY2019Q1"
+        }
+      },
+      "latest_annual_year": 2019,
+      "latest_annual_source": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2019/BLK.txt",
+      "annual_history_eligible_from": "2020-03-02",
+      "cash_dividend_ex_date": "2020-06-04",
+      "cash_dividend_dollars": 3.63,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2020-08-14",
+        "2020-08-21",
+        "2020-08-28",
+        "2020-09-04",
+        "2020-09-11",
+        "2020-09-18",
+        "2020-09-25",
+        "2020-10-02",
+        "2020-10-09",
+        "2020-10-12"
+      ]
+    },
+    {
+      "quarter": "2020Q3",
+      "accn": "0001564590-20-051202",
+      "filed": "2020-11-05",
+      "eligible_from": "2020-11-06",
+      "eligible_until": "2021-01-13",
+      "earnings_release": {
+        "call_or_accepted_date": "2020-10-13",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4378855-blackrock-inc-blk-ceo-laurence-fink-on-q3-2020-results-earnings-call-transcript.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2021-01-14",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4398979-blackrock-inc-blk-ceo-laurence-fink-on-q4-2020-results-earnings-call-transcript.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2020-07-01",
+          "end": "2020-09-30",
+          "val": 4369000000,
+          "accn": "0001564590-20-051202",
+          "fy": 2020,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2020-11-05"
+        },
+        "expense": {
+          "start": "2020-07-01",
+          "end": "2020-09-30",
+          "val": 2612000000,
+          "accn": "0001564590-20-051202",
+          "fy": 2020,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2020-11-05"
+        },
+        "op": {
+          "start": "2020-07-01",
+          "end": "2020-09-30",
+          "val": 1757000000,
+          "accn": "0001564590-20-051202",
+          "fy": 2020,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2020-11-05"
+        },
+        "eps": {
+          "start": "2020-07-01",
+          "end": "2020-09-30",
+          "val": 8.87,
+          "accn": "0001564590-20-051202",
+          "fy": 2020,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2020-11-05"
+        },
+        "shares": {
+          "start": "2020-07-01",
+          "end": "2020-09-30",
+          "val": 153742264,
+          "accn": "0001564590-20-051202",
+          "fy": 2020,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2020-11-05"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2019-07-01",
+          "end": "2019-09-30",
+          "val": 3692000000,
+          "accn": "0001564590-20-051202",
+          "fy": 2020,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2020-11-05",
+          "frame": "CY2019Q3"
+        },
+        "expense": {
+          "start": "2019-07-01",
+          "end": "2019-09-30",
+          "val": 2190000000,
+          "accn": "0001564590-20-051202",
+          "fy": 2020,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2020-11-05",
+          "frame": "CY2019Q3"
+        },
+        "op": {
+          "start": "2019-07-01",
+          "end": "2019-09-30",
+          "val": 1502000000,
+          "accn": "0001564590-20-051202",
+          "fy": 2020,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2020-11-05",
+          "frame": "CY2019Q3"
+        },
+        "eps": {
+          "start": "2019-07-01",
+          "end": "2019-09-30",
+          "val": 7.15,
+          "accn": "0001564590-20-051202",
+          "fy": 2020,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2020-11-05",
+          "frame": "CY2019Q3"
+        },
+        "shares": {
+          "start": "2019-07-01",
+          "end": "2019-09-30",
+          "val": 156447387,
+          "accn": "0001564590-20-051202",
+          "fy": 2020,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2020-11-05",
+          "frame": "CY2019Q3"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original direct quarterly comparative",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "available": "2020-08-10",
+        "current": 3648000000,
+        "prior": 3524000000,
+        "current_source": {
+          "start": "2020-04-01",
+          "end": "2020-06-30",
+          "val": 3648000000,
+          "accn": "0001564590-20-038433",
+          "fy": 2020,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2020-08-07"
+        },
+        "prior_source": {
+          "start": "2019-04-01",
+          "end": "2019-06-30",
+          "val": 3524000000,
+          "accn": "0001564590-20-038433",
+          "fy": 2020,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2020-08-07",
+          "frame": "CY2019Q2"
+        }
+      },
+      "latest_annual_year": 2019,
+      "latest_annual_source": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2019/BLK.txt",
+      "annual_history_eligible_from": "2020-03-02",
+      "cash_dividend_ex_date": "2020-09-03",
+      "cash_dividend_dollars": 3.63,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2020-11-06",
+        "2020-11-13",
+        "2020-11-20",
+        "2020-11-27",
+        "2020-12-04",
+        "2020-12-11",
+        "2020-12-18",
+        "2020-12-24",
+        "2020-12-31",
+        "2021-01-08",
+        "2021-01-13"
+      ]
+    },
+    {
+      "quarter": "2021Q1",
+      "accn": "0001564590-21-024726",
+      "filed": "2021-05-06",
+      "eligible_from": "2021-05-07",
+      "eligible_until": "2021-07-13",
+      "earnings_release": {
+        "call_or_accepted_date": "2021-04-15",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4419244-blackrock-inc-blk-ceo-laurence-fink-on-q1-2021-results-earnings-call-transcript.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2021-07-14",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4439214-blackrock-inc-blk-ceo-laurence-fink-on-q2-2021-results-earnings-call-transcript.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2021-01-01",
+          "end": "2021-03-31",
+          "val": 4398000000,
+          "accn": "0001564590-21-024726",
+          "fy": 2021,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2021-05-06"
+        },
+        "expense": {
+          "start": "2021-01-01",
+          "end": "2021-03-31",
+          "val": 2853000000,
+          "accn": "0001564590-21-024726",
+          "fy": 2021,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2021-05-06"
+        },
+        "op": {
+          "start": "2021-01-01",
+          "end": "2021-03-31",
+          "val": 1545000000,
+          "accn": "0001564590-21-024726",
+          "fy": 2021,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2021-05-06"
+        },
+        "eps": {
+          "start": "2021-01-01",
+          "end": "2021-03-31",
+          "val": 7.77,
+          "accn": "0001564590-21-024726",
+          "fy": 2021,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2021-05-06"
+        },
+        "shares": {
+          "start": "2021-01-01",
+          "end": "2021-03-31",
+          "val": 154301812,
+          "accn": "0001564590-21-024726",
+          "fy": 2021,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2021-05-06"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2020-01-01",
+          "end": "2020-03-31",
+          "val": 3710000000,
+          "accn": "0001564590-21-024726",
+          "fy": 2021,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2021-05-06",
+          "frame": "CY2020Q1"
+        },
+        "expense": {
+          "start": "2020-01-01",
+          "end": "2020-03-31",
+          "val": 3026000000,
+          "accn": "0001564590-21-024726",
+          "fy": 2021,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2021-05-06",
+          "frame": "CY2020Q1"
+        },
+        "op": {
+          "start": "2020-01-01",
+          "end": "2020-03-31",
+          "val": 684000000,
+          "accn": "0001564590-21-024726",
+          "fy": 2021,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2021-05-06",
+          "frame": "CY2020Q1"
+        },
+        "eps": {
+          "start": "2020-01-01",
+          "end": "2020-03-31",
+          "val": 5.15,
+          "accn": "0001564590-21-024726",
+          "fy": 2021,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2021-05-06",
+          "frame": "CY2020Q1"
+        },
+        "shares": {
+          "start": "2020-01-01",
+          "end": "2020-03-31",
+          "val": 156416726,
+          "accn": "0001564590-21-024726",
+          "fy": 2021,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2021-05-06",
+          "frame": "CY2020Q1"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original GAAP annual less originally filed nine-month revenue",
+        "available": "2021-02-26",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "current": 4478000000,
+        "prior": 3977000000,
+        "current_FY": {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "val": 16205000000,
+          "accn": "0001564590-21-008796",
+          "fy": 2020,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2021-02-25"
+        },
+        "current_9M": {
+          "start": "2020-01-01",
+          "end": "2020-09-30",
+          "val": 11727000000,
+          "accn": "0001564590-20-051202",
+          "fy": 2020,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2020-11-05"
+        },
+        "prior_FY": {
+          "start": "2019-01-01",
+          "end": "2019-12-31",
+          "val": 14539000000,
+          "accn": "0001564590-21-008796",
+          "fy": 2020,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2021-02-25"
+        },
+        "prior_9M": {
+          "start": "2019-01-01",
+          "end": "2019-09-30",
+          "val": 10562000000,
+          "accn": "0001564590-20-051202",
+          "fy": 2020,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2020-11-05"
+        }
+      },
+      "latest_annual_year": 2020,
+      "latest_annual_source": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2020/BLK.txt",
+      "annual_history_eligible_from": "2021-02-26",
+      "cash_dividend_ex_date": "2021-03-04",
+      "cash_dividend_dollars": 4.13,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2021-05-07",
+        "2021-05-14",
+        "2021-05-21",
+        "2021-05-28",
+        "2021-06-04",
+        "2021-06-11",
+        "2021-06-18",
+        "2021-06-25",
+        "2021-07-02",
+        "2021-07-09",
+        "2021-07-13"
+      ]
+    },
+    {
+      "quarter": "2021Q2",
+      "accn": "0001564590-21-041406",
+      "filed": "2021-08-05",
+      "eligible_from": "2021-08-06",
+      "eligible_until": "2021-10-12",
+      "earnings_release": {
+        "call_or_accepted_date": "2021-07-14",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4439214-blackrock-inc-blk-ceo-laurence-fink-on-q2-2021-results-earnings-call-transcript.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2021-10-13",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4459701-blackrock-inc-blk-ceo-laurence-fink-on-q3-2021-results-earnings-call-transcript.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2021-04-01",
+          "end": "2021-06-30",
+          "val": 4820000000,
+          "accn": "0001564590-21-041406",
+          "fy": 2021,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2021-08-05"
+        },
+        "expense": {
+          "start": "2021-04-01",
+          "end": "2021-06-30",
+          "val": 2889000000,
+          "accn": "0001564590-21-041406",
+          "fy": 2021,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2021-08-05"
+        },
+        "op": {
+          "start": "2021-04-01",
+          "end": "2021-06-30",
+          "val": 1931000000,
+          "accn": "0001564590-21-041406",
+          "fy": 2021,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2021-08-05"
+        },
+        "eps": {
+          "start": "2021-04-01",
+          "end": "2021-06-30",
+          "val": 8.92,
+          "accn": "0001564590-21-041406",
+          "fy": 2021,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2021-08-05"
+        },
+        "shares": {
+          "start": "2021-04-01",
+          "end": "2021-06-30",
+          "val": 154417581,
+          "accn": "0001564590-21-041406",
+          "fy": 2021,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2021-08-05"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2020-04-01",
+          "end": "2020-06-30",
+          "val": 3648000000,
+          "accn": "0001564590-21-041406",
+          "fy": 2021,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2021-08-05",
+          "frame": "CY2020Q2"
+        },
+        "expense": {
+          "start": "2020-04-01",
+          "end": "2020-06-30",
+          "val": 2242000000,
+          "accn": "0001564590-21-041406",
+          "fy": 2021,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2021-08-05",
+          "frame": "CY2020Q2"
+        },
+        "op": {
+          "start": "2020-04-01",
+          "end": "2020-06-30",
+          "val": 1406000000,
+          "accn": "0001564590-21-041406",
+          "fy": 2021,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2021-08-05",
+          "frame": "CY2020Q2"
+        },
+        "eps": {
+          "start": "2020-04-01",
+          "end": "2020-06-30",
+          "val": 7.85,
+          "accn": "0001564590-21-041406",
+          "fy": 2021,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2021-08-05",
+          "frame": "CY2020Q2"
+        },
+        "shares": {
+          "start": "2020-04-01",
+          "end": "2020-06-30",
+          "val": 154712032,
+          "accn": "0001564590-21-041406",
+          "fy": 2021,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2021-08-05",
+          "frame": "CY2020Q2"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original direct quarterly comparative",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "available": "2021-05-07",
+        "current": 4398000000,
+        "prior": 3710000000,
+        "current_source": {
+          "start": "2021-01-01",
+          "end": "2021-03-31",
+          "val": 4398000000,
+          "accn": "0001564590-21-024726",
+          "fy": 2021,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2021-05-06"
+        },
+        "prior_source": {
+          "start": "2020-01-01",
+          "end": "2020-03-31",
+          "val": 3710000000,
+          "accn": "0001564590-21-024726",
+          "fy": 2021,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2021-05-06",
+          "frame": "CY2020Q1"
+        }
+      },
+      "latest_annual_year": 2020,
+      "latest_annual_source": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2020/BLK.txt",
+      "annual_history_eligible_from": "2021-02-26",
+      "cash_dividend_ex_date": "2021-06-03",
+      "cash_dividend_dollars": 4.13,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2021-08-06",
+        "2021-08-13",
+        "2021-08-20",
+        "2021-08-27",
+        "2021-09-03",
+        "2021-09-10",
+        "2021-09-17",
+        "2021-09-24",
+        "2021-10-01",
+        "2021-10-08",
+        "2021-10-12"
+      ]
+    },
+    {
+      "quarter": "2021Q3",
+      "accn": "0001564590-21-054838",
+      "filed": "2021-11-05",
+      "eligible_from": "2021-11-08",
+      "eligible_until": "2022-01-13",
+      "earnings_release": {
+        "call_or_accepted_date": "2021-10-13",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4459701-blackrock-inc-blk-ceo-laurence-fink-on-q3-2021-results-earnings-call-transcript.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2022-01-14",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4479724-blackrock-inc-blk-ceo-laurence-fink-on-q4-2021-results-earnings-call-transcript.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2021-07-01",
+          "end": "2021-09-30",
+          "val": 5050000000,
+          "accn": "0001564590-21-054838",
+          "fy": 2021,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2021-11-05"
+        },
+        "expense": {
+          "start": "2021-07-01",
+          "end": "2021-09-30",
+          "val": 3115000000,
+          "accn": "0001564590-21-054838",
+          "fy": 2021,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2021-11-05"
+        },
+        "op": {
+          "start": "2021-07-01",
+          "end": "2021-09-30",
+          "val": 1935000000,
+          "accn": "0001564590-21-054838",
+          "fy": 2021,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2021-11-05"
+        },
+        "eps": {
+          "start": "2021-07-01",
+          "end": "2021-09-30",
+          "val": 10.89,
+          "accn": "0001564590-21-054838",
+          "fy": 2021,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2021-11-05"
+        },
+        "shares": {
+          "start": "2021-07-01",
+          "end": "2021-09-30",
+          "val": 154343277,
+          "accn": "0001564590-21-054838",
+          "fy": 2021,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2021-11-05"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2020-07-01",
+          "end": "2020-09-30",
+          "val": 4369000000,
+          "accn": "0001564590-21-054838",
+          "fy": 2021,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2021-11-05",
+          "frame": "CY2020Q3"
+        },
+        "expense": {
+          "start": "2020-07-01",
+          "end": "2020-09-30",
+          "val": 2612000000,
+          "accn": "0001564590-21-054838",
+          "fy": 2021,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2021-11-05",
+          "frame": "CY2020Q3"
+        },
+        "op": {
+          "start": "2020-07-01",
+          "end": "2020-09-30",
+          "val": 1757000000,
+          "accn": "0001564590-21-054838",
+          "fy": 2021,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2021-11-05",
+          "frame": "CY2020Q3"
+        },
+        "eps": {
+          "start": "2020-07-01",
+          "end": "2020-09-30",
+          "val": 8.87,
+          "accn": "0001564590-21-054838",
+          "fy": 2021,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2021-11-05",
+          "frame": "CY2020Q3"
+        },
+        "shares": {
+          "start": "2020-07-01",
+          "end": "2020-09-30",
+          "val": 153742264,
+          "accn": "0001564590-21-054838",
+          "fy": 2021,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2021-11-05",
+          "frame": "CY2020Q3"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original direct quarterly comparative",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "available": "2021-08-06",
+        "current": 4820000000,
+        "prior": 3648000000,
+        "current_source": {
+          "start": "2021-04-01",
+          "end": "2021-06-30",
+          "val": 4820000000,
+          "accn": "0001564590-21-041406",
+          "fy": 2021,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2021-08-05"
+        },
+        "prior_source": {
+          "start": "2020-04-01",
+          "end": "2020-06-30",
+          "val": 3648000000,
+          "accn": "0001564590-21-041406",
+          "fy": 2021,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2021-08-05",
+          "frame": "CY2020Q2"
+        }
+      },
+      "latest_annual_year": 2020,
+      "latest_annual_source": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2020/BLK.txt",
+      "annual_history_eligible_from": "2021-02-26",
+      "cash_dividend_ex_date": "2021-09-03",
+      "cash_dividend_dollars": 4.13,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2021-11-12",
+        "2021-11-19",
+        "2021-11-26",
+        "2021-12-03",
+        "2021-12-10",
+        "2021-12-17",
+        "2021-12-23",
+        "2021-12-31",
+        "2022-01-07",
+        "2022-01-13"
+      ]
+    },
+    {
+      "quarter": "2022Q1",
+      "accn": "0001564590-22-018505",
+      "filed": "2022-05-06",
+      "eligible_from": "2022-05-09",
+      "eligible_until": "2022-07-14",
+      "earnings_release": {
+        "call_or_accepted_date": "2022-04-13",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4501204-blackrock-inc-blk-ceo-laurence-fink-on-q1-2022-results-earnings-call-transcript.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2022-07-15",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4523627-blackrock-inc-blk-ceo-laurence-fink-on-q2-2022-results-earnings-call-transcript.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "val": 4699000000,
+          "accn": "0001564590-22-018505",
+          "fy": 2022,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2022-05-06"
+        },
+        "expense": {
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "val": 2935000000,
+          "accn": "0001564590-22-018505",
+          "fy": 2022,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2022-05-06"
+        },
+        "op": {
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "val": 1764000000,
+          "accn": "0001564590-22-018505",
+          "fy": 2022,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2022-05-06"
+        },
+        "eps": {
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "val": 9.35,
+          "accn": "0001564590-22-018505",
+          "fy": 2022,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2022-05-06"
+        },
+        "shares": {
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "val": 153530395,
+          "accn": "0001564590-22-018505",
+          "fy": 2022,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2022-05-06"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2021-01-01",
+          "end": "2021-03-31",
+          "val": 4398000000,
+          "accn": "0001564590-22-018505",
+          "fy": 2022,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2022-05-06",
+          "frame": "CY2021Q1"
+        },
+        "expense": {
+          "start": "2021-01-01",
+          "end": "2021-03-31",
+          "val": 2853000000,
+          "accn": "0001564590-22-018505",
+          "fy": 2022,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2022-05-06",
+          "frame": "CY2021Q1"
+        },
+        "op": {
+          "start": "2021-01-01",
+          "end": "2021-03-31",
+          "val": 1545000000,
+          "accn": "0001564590-22-018505",
+          "fy": 2022,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2022-05-06",
+          "frame": "CY2021Q1"
+        },
+        "eps": {
+          "start": "2021-01-01",
+          "end": "2021-03-31",
+          "val": 7.77,
+          "accn": "0001564590-22-018505",
+          "fy": 2022,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2022-05-06",
+          "frame": "CY2021Q1"
+        },
+        "shares": {
+          "start": "2021-01-01",
+          "end": "2021-03-31",
+          "val": 154301812,
+          "accn": "0001564590-22-018505",
+          "fy": 2022,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2022-05-06",
+          "frame": "CY2021Q1"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original GAAP annual less originally filed nine-month revenue",
+        "available": "2022-02-28",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "current": 5106000000,
+        "prior": 4478000000,
+        "current_FY": {
+          "start": "2021-01-01",
+          "end": "2021-12-31",
+          "val": 19374000000,
+          "accn": "0001564590-22-007117",
+          "fy": 2021,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2022-02-25"
+        },
+        "current_9M": {
+          "start": "2021-01-01",
+          "end": "2021-09-30",
+          "val": 14268000000,
+          "accn": "0001564590-21-054838",
+          "fy": 2021,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2021-11-05"
+        },
+        "prior_FY": {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "val": 16205000000,
+          "accn": "0001564590-22-007117",
+          "fy": 2021,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2022-02-25"
+        },
+        "prior_9M": {
+          "start": "2020-01-01",
+          "end": "2020-09-30",
+          "val": 11727000000,
+          "accn": "0001564590-21-054838",
+          "fy": 2021,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2021-11-05"
+        }
+      },
+      "latest_annual_year": 2021,
+      "latest_annual_source": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2021/BLK.txt",
+      "annual_history_eligible_from": "2022-02-28",
+      "cash_dividend_ex_date": "2022-03-04",
+      "cash_dividend_dollars": 4.88,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2022-05-13",
+        "2022-05-20",
+        "2022-05-27",
+        "2022-06-03",
+        "2022-06-10",
+        "2022-06-17",
+        "2022-06-24",
+        "2022-07-01",
+        "2022-07-08",
+        "2022-07-14"
+      ]
+    },
+    {
+      "quarter": "2022Q2",
+      "accn": "0001564590-22-028139",
+      "filed": "2022-08-05",
+      "eligible_from": "2022-08-08",
+      "eligible_until": "2022-10-12",
+      "earnings_release": {
+        "call_or_accepted_date": "2022-07-15",
+        "reference_date_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4523627-blackrock-inc-blk-ceo-laurence-fink-on-q2-2022-results-earnings-call-transcript.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2022-10-13",
+        "reference_date_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/BLK/BLK_22_10_13_2030.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2022-04-01",
+          "end": "2022-06-30",
+          "val": 4526000000,
+          "accn": "0001564590-22-028139",
+          "fy": 2022,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2022-08-05"
+        },
+        "expense": {
+          "start": "2022-04-01",
+          "end": "2022-06-30",
+          "val": 2858000000,
+          "accn": "0001564590-22-028139",
+          "fy": 2022,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2022-08-05"
+        },
+        "op": {
+          "start": "2022-04-01",
+          "end": "2022-06-30",
+          "val": 1668000000,
+          "accn": "0001564590-22-028139",
+          "fy": 2022,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2022-08-05"
+        },
+        "eps": {
+          "start": "2022-04-01",
+          "end": "2022-06-30",
+          "val": 7.06,
+          "accn": "0001564590-22-028139",
+          "fy": 2022,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2022-08-05"
+        },
+        "shares": {
+          "start": "2022-04-01",
+          "end": "2022-06-30",
+          "val": 152452320,
+          "accn": "0001564590-22-028139",
+          "fy": 2022,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2022-08-05"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2021-04-01",
+          "end": "2021-06-30",
+          "val": 4820000000,
+          "accn": "0001564590-22-028139",
+          "fy": 2022,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2022-08-05",
+          "frame": "CY2021Q2"
+        },
+        "expense": {
+          "start": "2021-04-01",
+          "end": "2021-06-30",
+          "val": 2889000000,
+          "accn": "0001564590-22-028139",
+          "fy": 2022,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2022-08-05",
+          "frame": "CY2021Q2"
+        },
+        "op": {
+          "start": "2021-04-01",
+          "end": "2021-06-30",
+          "val": 1931000000,
+          "accn": "0001564590-22-028139",
+          "fy": 2022,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2022-08-05",
+          "frame": "CY2021Q2"
+        },
+        "eps": {
+          "start": "2021-04-01",
+          "end": "2021-06-30",
+          "val": 8.92,
+          "accn": "0001564590-22-028139",
+          "fy": 2022,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2022-08-05",
+          "frame": "CY2021Q2"
+        },
+        "shares": {
+          "start": "2021-04-01",
+          "end": "2021-06-30",
+          "val": 154417581,
+          "accn": "0001564590-22-028139",
+          "fy": 2022,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2022-08-05",
+          "frame": "CY2021Q2"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original direct quarterly comparative",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "available": "2022-05-09",
+        "current": 4699000000,
+        "prior": 4398000000,
+        "current_source": {
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "val": 4699000000,
+          "accn": "0001564590-22-018505",
+          "fy": 2022,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2022-05-06"
+        },
+        "prior_source": {
+          "start": "2021-01-01",
+          "end": "2021-03-31",
+          "val": 4398000000,
+          "accn": "0001564590-22-018505",
+          "fy": 2022,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2022-05-06",
+          "frame": "CY2021Q1"
+        }
+      },
+      "latest_annual_year": 2021,
+      "latest_annual_source": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2021/BLK.txt",
+      "annual_history_eligible_from": "2022-02-28",
+      "cash_dividend_ex_date": "2022-06-03",
+      "cash_dividend_dollars": 4.88,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2022-08-12",
+        "2022-08-19",
+        "2022-08-26",
+        "2022-09-02",
+        "2022-09-09",
+        "2022-09-16",
+        "2022-09-23",
+        "2022-09-30",
+        "2022-10-07",
+        "2022-10-12"
+      ]
+    },
+    {
+      "quarter": "2022Q3",
+      "accn": "0000950170-22-022155",
+      "filed": "2022-11-04",
+      "eligible_from": "2022-11-07",
+      "eligible_until": "2023-01-12",
+      "earnings_release": {
+        "call_or_accepted_date": "2022-10-13",
+        "reference_date_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/BLK/BLK_22_10_13_2030.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2023-01-13",
+        "reference_date_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/BLK/BLK_23_01_13_2130.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2022-07-01",
+          "end": "2022-09-30",
+          "val": 4311000000,
+          "accn": "0000950170-22-022155",
+          "fy": 2022,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2022-11-04"
+        },
+        "expense": {
+          "start": "2022-07-01",
+          "end": "2022-09-30",
+          "val": 2785000000,
+          "accn": "0000950170-22-022155",
+          "fy": 2022,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2022-11-04"
+        },
+        "op": {
+          "start": "2022-07-01",
+          "end": "2022-09-30",
+          "val": 1526000000,
+          "accn": "0000950170-22-022155",
+          "fy": 2022,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2022-11-04"
+        },
+        "eps": {
+          "start": "2022-07-01",
+          "end": "2022-09-30",
+          "val": 9.25,
+          "accn": "0000950170-22-022155",
+          "fy": 2022,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2022-11-04"
+        },
+        "shares": {
+          "start": "2022-07-01",
+          "end": "2022-09-30",
+          "val": 151961389,
+          "accn": "0000950170-22-022155",
+          "fy": 2022,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2022-11-04"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2021-07-01",
+          "end": "2021-09-30",
+          "val": 5050000000,
+          "accn": "0000950170-22-022155",
+          "fy": 2022,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2022-11-04",
+          "frame": "CY2021Q3"
+        },
+        "expense": {
+          "start": "2021-07-01",
+          "end": "2021-09-30",
+          "val": 3115000000,
+          "accn": "0000950170-22-022155",
+          "fy": 2022,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2022-11-04",
+          "frame": "CY2021Q3"
+        },
+        "op": {
+          "start": "2021-07-01",
+          "end": "2021-09-30",
+          "val": 1935000000,
+          "accn": "0000950170-22-022155",
+          "fy": 2022,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2022-11-04",
+          "frame": "CY2021Q3"
+        },
+        "eps": {
+          "start": "2021-07-01",
+          "end": "2021-09-30",
+          "val": 10.89,
+          "accn": "0000950170-22-022155",
+          "fy": 2022,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2022-11-04",
+          "frame": "CY2021Q3"
+        },
+        "shares": {
+          "start": "2021-07-01",
+          "end": "2021-09-30",
+          "val": 154343277,
+          "accn": "0000950170-22-022155",
+          "fy": 2022,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2022-11-04",
+          "frame": "CY2021Q3"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original direct quarterly comparative",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "available": "2022-08-08",
+        "current": 4526000000,
+        "prior": 4820000000,
+        "current_source": {
+          "start": "2022-04-01",
+          "end": "2022-06-30",
+          "val": 4526000000,
+          "accn": "0001564590-22-028139",
+          "fy": 2022,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2022-08-05"
+        },
+        "prior_source": {
+          "start": "2021-04-01",
+          "end": "2021-06-30",
+          "val": 4820000000,
+          "accn": "0001564590-22-028139",
+          "fy": 2022,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2022-08-05",
+          "frame": "CY2021Q2"
+        }
+      },
+      "latest_annual_year": 2021,
+      "latest_annual_source": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2021/BLK.txt",
+      "annual_history_eligible_from": "2022-02-28",
+      "cash_dividend_ex_date": "2022-09-06",
+      "cash_dividend_dollars": 4.88,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2022-11-11",
+        "2022-11-18",
+        "2022-11-25",
+        "2022-12-02",
+        "2022-12-09",
+        "2022-12-16",
+        "2022-12-23",
+        "2022-12-30",
+        "2023-01-06",
+        "2023-01-12"
+      ]
+    },
+    {
+      "quarter": "2023Q1",
+      "accn": "0000950170-23-018214",
+      "filed": "2023-05-05",
+      "eligible_from": "2023-05-08",
+      "eligible_until": "2023-07-13",
+      "earnings_release": {
+        "call_or_accepted_date": "2023-04-14",
+        "reference_date_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/BLK/BLK_23_04_14_1930.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2023-07-14",
+        "reference_date_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/BLK/BLK_23_07_14_1930.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2023-01-01",
+          "end": "2023-03-31",
+          "val": 4243000000,
+          "accn": "0000950170-23-018214",
+          "fy": 2023,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2023-05-05"
+        },
+        "expense": {
+          "start": "2023-01-01",
+          "end": "2023-03-31",
+          "val": 2805000000,
+          "accn": "0000950170-23-018214",
+          "fy": 2023,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2023-05-05"
+        },
+        "op": {
+          "start": "2023-01-01",
+          "end": "2023-03-31",
+          "val": 1438000000,
+          "accn": "0000950170-23-018214",
+          "fy": 2023,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2023-05-05"
+        },
+        "eps": {
+          "start": "2023-01-01",
+          "end": "2023-03-31",
+          "val": 7.64,
+          "accn": "0000950170-23-018214",
+          "fy": 2023,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2023-05-05"
+        },
+        "shares": {
+          "start": "2023-01-01",
+          "end": "2023-03-31",
+          "val": 151349829,
+          "accn": "0000950170-23-018214",
+          "fy": 2023,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2023-05-05"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "val": 4699000000,
+          "accn": "0000950170-23-018214",
+          "fy": 2023,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2023-05-05",
+          "frame": "CY2022Q1"
+        },
+        "expense": {
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "val": 2935000000,
+          "accn": "0000950170-23-018214",
+          "fy": 2023,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2023-05-05",
+          "frame": "CY2022Q1"
+        },
+        "op": {
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "val": 1764000000,
+          "accn": "0000950170-23-018214",
+          "fy": 2023,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2023-05-05",
+          "frame": "CY2022Q1"
+        },
+        "eps": {
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "val": 9.35,
+          "accn": "0000950170-23-018214",
+          "fy": 2023,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2023-05-05",
+          "frame": "CY2022Q1"
+        },
+        "shares": {
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "val": 153530395,
+          "accn": "0000950170-23-018214",
+          "fy": 2023,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2023-05-05",
+          "frame": "CY2022Q1"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original GAAP annual less originally filed nine-month revenue",
+        "available": "2023-02-27",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "current": 4337000000,
+        "prior": 5106000000,
+        "current_FY": {
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "val": 17873000000,
+          "accn": "0000950170-23-004343",
+          "fy": 2022,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2023-02-24"
+        },
+        "current_9M": {
+          "start": "2022-01-01",
+          "end": "2022-09-30",
+          "val": 13536000000,
+          "accn": "0000950170-22-022155",
+          "fy": 2022,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2022-11-04"
+        },
+        "prior_FY": {
+          "start": "2021-01-01",
+          "end": "2021-12-31",
+          "val": 19374000000,
+          "accn": "0000950170-23-004343",
+          "fy": 2022,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2023-02-24"
+        },
+        "prior_9M": {
+          "start": "2021-01-01",
+          "end": "2021-09-30",
+          "val": 14268000000,
+          "accn": "0000950170-22-022155",
+          "fy": 2022,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2022-11-04"
+        }
+      },
+      "latest_annual_year": 2022,
+      "latest_annual_source": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2022/BLK.txt",
+      "annual_history_eligible_from": "2023-02-27",
+      "cash_dividend_ex_date": "2023-03-06",
+      "cash_dividend_dollars": 5.0,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2023-05-12",
+        "2023-05-19",
+        "2023-05-26",
+        "2023-06-02",
+        "2023-06-09",
+        "2023-06-16",
+        "2023-06-23",
+        "2023-06-30",
+        "2023-07-07",
+        "2023-07-13"
+      ]
+    },
+    {
+      "quarter": "2023Q2",
+      "accn": "0000950170-23-038497",
+      "filed": "2023-08-04",
+      "eligible_from": "2023-08-07",
+      "eligible_until": "2023-10-12",
+      "earnings_release": {
+        "call_or_accepted_date": "2023-07-14",
+        "reference_date_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/BLK/BLK_23_07_14_1930.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2023-10-13",
+        "reference_date_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/BLK/BLK_23_10_13_1930.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2023-04-01",
+          "end": "2023-06-30",
+          "val": 4463000000,
+          "accn": "0000950170-23-038497",
+          "fy": 2023,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2023-08-04"
+        },
+        "expense": {
+          "start": "2023-04-01",
+          "end": "2023-06-30",
+          "val": 2848000000,
+          "accn": "0000950170-23-038497",
+          "fy": 2023,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2023-08-04"
+        },
+        "op": {
+          "start": "2023-04-01",
+          "end": "2023-06-30",
+          "val": 1615000000,
+          "accn": "0000950170-23-038497",
+          "fy": 2023,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2023-08-04"
+        },
+        "eps": {
+          "start": "2023-04-01",
+          "end": "2023-06-30",
+          "val": 9.06,
+          "accn": "0000950170-23-038497",
+          "fy": 2023,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2023-08-04"
+        },
+        "shares": {
+          "start": "2023-04-01",
+          "end": "2023-06-30",
+          "val": 150739213,
+          "accn": "0000950170-23-038497",
+          "fy": 2023,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2023-08-04"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2022-04-01",
+          "end": "2022-06-30",
+          "val": 4526000000,
+          "accn": "0000950170-23-038497",
+          "fy": 2023,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2023-08-04",
+          "frame": "CY2022Q2"
+        },
+        "expense": {
+          "start": "2022-04-01",
+          "end": "2022-06-30",
+          "val": 2858000000,
+          "accn": "0000950170-23-038497",
+          "fy": 2023,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2023-08-04",
+          "frame": "CY2022Q2"
+        },
+        "op": {
+          "start": "2022-04-01",
+          "end": "2022-06-30",
+          "val": 1668000000,
+          "accn": "0000950170-23-038497",
+          "fy": 2023,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2023-08-04",
+          "frame": "CY2022Q2"
+        },
+        "eps": {
+          "start": "2022-04-01",
+          "end": "2022-06-30",
+          "val": 7.06,
+          "accn": "0000950170-23-038497",
+          "fy": 2023,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2023-08-04",
+          "frame": "CY2022Q2"
+        },
+        "shares": {
+          "start": "2022-04-01",
+          "end": "2022-06-30",
+          "val": 152452320,
+          "accn": "0000950170-23-038497",
+          "fy": 2023,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2023-08-04",
+          "frame": "CY2022Q2"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original direct quarterly comparative",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "available": "2023-05-08",
+        "current": 4243000000,
+        "prior": 4699000000,
+        "current_source": {
+          "start": "2023-01-01",
+          "end": "2023-03-31",
+          "val": 4243000000,
+          "accn": "0000950170-23-018214",
+          "fy": 2023,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2023-05-05"
+        },
+        "prior_source": {
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "val": 4699000000,
+          "accn": "0000950170-23-018214",
+          "fy": 2023,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2023-05-05",
+          "frame": "CY2022Q1"
+        }
+      },
+      "latest_annual_year": 2022,
+      "latest_annual_source": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2022/BLK.txt",
+      "annual_history_eligible_from": "2023-02-27",
+      "cash_dividend_ex_date": "2023-06-07",
+      "cash_dividend_dollars": 5.0,
+      "known_aum": null,
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2023-08-11",
+        "2023-08-18",
+        "2023-08-25",
+        "2023-09-01",
+        "2023-09-08",
+        "2023-09-15",
+        "2023-09-22",
+        "2023-09-29",
+        "2023-10-06",
+        "2023-10-12"
+      ]
+    },
+    {
+      "quarter": "2023Q3",
+      "accn": "0000950170-23-059279",
+      "filed": "2023-11-06",
+      "eligible_from": "2023-11-07",
+      "eligible_until": "2024-01-11",
+      "earnings_release": {
+        "call_or_accepted_date": "2023-10-13",
+        "reference_date_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/BLK/BLK_23_10_13_1930.txt"
+      },
+      "next_earnings_release": {
+        "call_or_accepted_date": "2024-01-12",
+        "reference_date_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/BLK/BLK_24_01_12_2030.txt"
+      },
+      "current": {
+        "revenue": {
+          "start": "2023-07-01",
+          "end": "2023-09-30",
+          "val": 4522000000,
+          "accn": "0000950170-23-059279",
+          "fy": 2023,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2023-11-06",
+          "frame": "CY2023Q3"
+        },
+        "expense": {
+          "start": "2023-07-01",
+          "end": "2023-09-30",
+          "val": 2885000000,
+          "accn": "0000950170-23-059279",
+          "fy": 2023,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2023-11-06",
+          "frame": "CY2023Q3"
+        },
+        "op": {
+          "start": "2023-07-01",
+          "end": "2023-09-30",
+          "val": 1637000000,
+          "accn": "0000950170-23-059279",
+          "fy": 2023,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2023-11-06",
+          "frame": "CY2023Q3"
+        },
+        "eps": {
+          "start": "2023-07-01",
+          "end": "2023-09-30",
+          "val": 10.66,
+          "accn": "0000950170-23-059279",
+          "fy": 2023,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2023-11-06",
+          "frame": "CY2023Q3"
+        },
+        "shares": {
+          "start": "2023-07-01",
+          "end": "2023-09-30",
+          "val": 150505143,
+          "accn": "0000950170-23-059279",
+          "fy": 2023,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2023-11-06",
+          "frame": "CY2023Q3"
+        }
+      },
+      "prior": {
+        "revenue": {
+          "start": "2022-07-01",
+          "end": "2022-09-30",
+          "val": 4311000000,
+          "accn": "0000950170-23-059279",
+          "fy": 2023,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2023-11-06",
+          "frame": "CY2022Q3"
+        },
+        "expense": {
+          "start": "2022-07-01",
+          "end": "2022-09-30",
+          "val": 2785000000,
+          "accn": "0000950170-23-059279",
+          "fy": 2023,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2023-11-06",
+          "frame": "CY2022Q3"
+        },
+        "op": {
+          "start": "2022-07-01",
+          "end": "2022-09-30",
+          "val": 1526000000,
+          "accn": "0000950170-23-059279",
+          "fy": 2023,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2023-11-06",
+          "frame": "CY2022Q3"
+        },
+        "eps": {
+          "start": "2022-07-01",
+          "end": "2022-09-30",
+          "val": 9.25,
+          "accn": "0000950170-23-059279",
+          "fy": 2023,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2023-11-06",
+          "frame": "CY2022Q3"
+        },
+        "shares": {
+          "start": "2022-07-01",
+          "end": "2022-09-30",
+          "val": 151961389,
+          "accn": "0000950170-23-059279",
+          "fy": 2023,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2023-11-06",
+          "frame": "CY2022Q3"
+        }
+      },
+      "preceding_revenue": {
+        "method": "original direct quarterly comparative",
+        "source": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+        "available": "2023-08-07",
+        "current": 4463000000,
+        "prior": 4526000000,
+        "current_source": {
+          "start": "2023-04-01",
+          "end": "2023-06-30",
+          "val": 4463000000,
+          "accn": "0000950170-23-038497",
+          "fy": 2023,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2023-08-04"
+        },
+        "prior_source": {
+          "start": "2022-04-01",
+          "end": "2022-06-30",
+          "val": 4526000000,
+          "accn": "0000950170-23-038497",
+          "fy": 2023,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2023-08-04",
+          "frame": "CY2022Q2"
+        }
+      },
+      "latest_annual_year": 2022,
+      "latest_annual_source": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2022/BLK.txt",
+      "annual_history_eligible_from": "2023-02-27",
+      "cash_dividend_ex_date": "2023-09-07",
+      "cash_dividend_dollars": 5.0,
+      "known_aum": {
+        "current_usd_m": 9100825,
+        "prior_usd_m": 7961373,
+        "source": "https://github.com/ai92-github/ParseExtract/blob/54f6e09a66d66a6981c3dcb3da30d7775e06123b/output_examples.md#L407"
+      },
+      "quarter_fee": null,
+      "eligible_friday_or_exchange_week_end": [
+        "2023-11-10",
+        "2023-11-17",
+        "2023-11-24",
+        "2023-12-01",
+        "2023-12-08",
+        "2023-12-15",
+        "2023-12-22",
+        "2023-12-29",
+        "2024-01-05",
+        "2024-01-11"
+      ]
+    }
+  ]
+}

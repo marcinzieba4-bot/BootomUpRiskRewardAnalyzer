@@ -1,0 +1,163 @@
+
+════════════════════════════════════════════════════════════════════════
+  SU  ·  Schneider Electric SE  ·  €114.65  ·  RETROSPECTIVE as of 2020-12-11
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.15  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2020-12-11; latest print Q3 2020 (Oct 22, third-quarter revenue)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, EUR bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Region                       FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Western Europe            €     6.7  €   6.7  €   7.2      +0.0      +0.5
+    +1.9% revenues in FY19
+  Asia-Pacific              €     7.3  €   7.3  €   7.9      +0.0      +0.6
+    +4.4% revenues in FY19
+  North America             €     7.4  €   7.4  €   8.0      +0.0      +0.6
+    +6.0% revenues in FY19
+  Rest of the world         €     4.1  €   4.1  €   4.4      +0.0      +0.3
+    +4.4% revenues in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    25.5  €  25.5  €  27.5      +0.0      +2.0
+  FY2020E = FY19 €27.16B × (1 − 6.0%: midpoint of the FY20 organic sales objective); split pro rata to FY19 sales by region, organic growth (comparable structure and exchange rates)
+  Q3 2020 (Oct 22, third-quarter revenue): sales €6.46B -2.8%, organic +1.3%;
+  H1 2020 results: EBITA margin 11.11% (-35.0bp), basic EPS €1.80 vs €2.42 (-25.6%), operating cash flow €1,459M vs €1,791M (-18.5%)
+  Sales in Q3 2020: organic sales +1.3% in the quarter as stated (comparable structure and exchange rates); -2.8% as reported
+  FY20 objective (third-quarter 2020 revenue release): 'Revenue expected to be between -5% to -7% organic […] Adjusted EBITA margin expected to be between -20bps to +10bps organic'; the EBITA margin of 15.55% against 15.60% (FY19 adjusted EBITA (before restructuring costs and other operating items) €4,238M / sales €27,158M, on an organic basis) is the guided margin step
+  2019 net income (€2,413M) is after €255M of restructuring costs and €411M of other operating costs, the loss on Pelco among them; the EPS used here, €5.32, is the company's adjusted figure without them (€4.33 diluted as reported)
+  Of the €1.5bn to €2.0bn of sales under review €0.6bn is addressed: Pelco, Converse Energy Projects and Electroshield Samara (deconsolidated in 2020) among them
+  AVEVA (majority-owned, consolidated since March 2018) now counts in organic growth
+  The share buyback is no longer suspended, but is to be handled with caution in the coming months; €316M of the programme of €1.5bn to €2.0bn is done
+  IGE+XAO (software for electrical design) is consolidated from February 2018: organic growth leaves it out for its first twelve months, reported growth holds it
+  Larsen & Toubro's electrical and automation business is consolidated from September 2020: organic growth leaves it out for its first twelve months, reported growth holds it
+  RIB Software (construction software) is consolidated from July 2020: organic growth leaves it out for its first twelve months, reported growth holds it
+  Pending: AVEVA (60.2% owned and consolidated) proposes to buy OSIsoft for $5bn; in no figure here
+  Pending: agreements for a controlling stake in ETAP (design of power networks) and a minority stake in Planon (building management software); in no figure here
+  Bonds of €650M due 2026, convertible into shares, were placed on 17 November 2020; in no figure here
+
+  FY2020E EPS check:  €25.5B × 8.9% net margin ÷ 0.557B diluted shares  =  €4.07  (FY2020E: no EPS objective, FY19's €5.32 stands)
+  FY2022E BEAR check: €25.5B × 8.9% ÷ 0.565B  =  €4.01  (scenario €4.42)
+  FY2022E BULL check: €27.5B × 9.3% ÷ 0.565B  =  €4.52  (scenario €5.92)
+  Every 1pp of operating margin ≈ €0.36 EPS ≈ €6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth (quarter)             -25.0%   ≥-8.0%   ≥10.0%   ≥18.0%     -2.8%  ◦ BASE  ██░░
+  Guided year EBITA margin step     -480.0bp  ≥-200.0bp  ≥80.0bp  ≥140.0bp    -5.0bp  ◦ BASE  ██░░
+  Organic sales growth (quarter)     -18.0%   ≥-5.0%    ≥7.0%   ≥11.0%     +1.3%  ◦ BASE  ██░░
+  EPS growth (basic)                -112.0%  ≥-46.0%   ≥19.0%   ≥32.0%    -25.6%  ◦ BASE  ██░░
+  Operating cash flow growth         -17.0%   ≥-3.0%   ≥11.0%   ≥34.0%    -18.5%  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   3.80 / 4.00  (back-solved from €115 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.65  →  Gap -2.15  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 sales +5.6%, EBITA -0.0%, EPS +14.7%; North America 29% of sales; H1 2020 EBITA margin 11.11% (-35.0bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.6x FY20E vs a 16.1x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY20 organic sales objective (third-quarter 2020 revenue release) -7% to -5% vs a 5.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY19 year-end net debt €3.79B, FY19 operating cash flow €4.01B, free cash flow €3.48B, dividend €2.55 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth (quarter)               -2.8%    -25.0%  -22.2%  Construction and industrial orders fall
+  Guided year EBITA margin step       -5.0bp  -480.0bp  -475.0bp  Volumes fall faster than costs
+  Organic sales growth (quarter)       +1.3%    -18.0%  -19.3%  Distributors destock, projects slip
+  EPS growth (basic)                  -25.6%   -112.0%  -86.4%  Lower margin, interest and write-downs
+  Operating cash flow growth          -18.5%    -17.0%   +1.5%  Lower cash earnings against the debt
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€64  (model)  /  €57 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: reported sales growth went from -16.7% (Q2 2020) to -2.8% (Q3 2020);
+  the bear case needs sales to weaken faster than costs can follow (EBITA
+  margin 11.11% in H1 2020, -35.0bp). Construction, factories and distributors' stocks drive the decline;
+  the bear needs emerging countries and services to stop covering it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €5.32  (FY2020E: no EPS objective, FY19's €5.32 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2010 17.3x, 2011 10.6x, 2012 10.8x, 2013 15.5x, 2014 15.6x, 2015 13.1x, 2016 12.1x, 2017 15.0x, 2018 12.4x, 2019 10.8x, 2020 12.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €64/share
+  Current €115 vs Updated EPP €64:  +80%  ⚠ far above floor — large drawdown room
+  Bear €57 vs Updated EPP €64:  -11%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth (quarter)                      -8.0       -5.2   BASE floor (vs -3 now)
+  Guided year EBITA margin step             -200.0     -195.0   BASE floor (vs -5 now)
+  Organic sales growth (quarter)              -5.0       -6.3   BASE floor (vs +1 now)
+  EPS growth (basic)                         -46.0      -20.4   BASE floor (vs -26 now)
+  Operating cash flow growth                  -3.0      +15.5   BASE floor (vs -18 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €5.32 × (1+0.0%)² = €5.32
+  At 16x P/E (conservative):  €85/share
+  + Cumul. dividends (2yr):  +€5.25/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €85  (▼30 from €115)
+  Conservative total return:  -21% over 2yr  = -11%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (21.6x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2022E EPS of €6.84,
+  i.e. 13.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €61.72  –  €121.80  (at 88th pct of range)
+  Annual dividend:      €2.55/share  (yield 2.2%)
+  Realized vol (1yr):   39% annualized
+  Beta vs broad market: 0.68
+  1-sigma range (1yr):  €70  –  €159  (€115 ± 39%)
+  2-sigma range (1yr):  €26  –  €203
+  ────────────────────────────────────────────────────────────
+  Bear €57 requires:  ~1.3σ price move  (within normal vol range)
+  An electrical-equipment group with a 0.7 beta: the stock is +70% off its March
+  low while reported sales growth went from -16.7% (Q2 2020) to -2.8% (Q3 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.42  12.9x  €     57    26.1%      1.2%   +24.8pp  EPS -8.8%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        4.60  16.1x  €     74    55.2%      4.3%   +50.9pp  EPS -7.0%/yr (FY20 organic objective + margin + buyback); P/E at its 10-yr median
+  BULL        5.92  17.4x  €    103    15.8%     15.0%    +0.8pp  EPS +5.5%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.64  18.6x  €    124     3.0%     79.5%   -76.5pp  EPS +11.8%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €76  /  Market EV: €118  /  Current: €115
+  Conservative EV (2yr, ④): €85 + €5.25 divs = €90 total value
+  Downside (→ Bear €57): 50.3%   Upside (→ Bull €103): -10.2%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €115 the market needs €152 in two years —
+  above the BULL case. That is a market composite of 3.80 against a model
+  read of 1.65: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +80%    -2.15  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +80%    -2.12  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +80%    -2.12  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +80%    -2.15  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +80%    -2.12  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +80%    -1.85  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +44%    -2.15  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +80%    -2.15  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2020 print (annual results, 25 February) — the next read on sales (-2.8% reported now) and the objectives
+  (2) EBITA margin — -35.0bp in H1 2020: selling prices and productivity against volumes, mix and materials
+  (3) The FY20 objective: Revenue expected to be between -5% to -7% organic […] Adjusted EBITA margin expected to be between -20bps to +10bps organic (third-quarter 2020 revenue release)
+  (4) EPS — €1.80 in H1 2020 (-25.6%): what margin, interest, tax and new shares leave
+  (5) Capital return at 22x — dividend €2.55 a year: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €64  |  ADD below ~€63  |  TRIM above €103
+════════════════════════════════════════════════════════════════════════
+

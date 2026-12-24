@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMZN  ·  Amazon.com, Inc.  ·  $308.01  ·  RETROSPECTIVE as of 2014-05-02
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.26  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2014-05-02; latest print Q1 2014 (Apr 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  North America                 $ 53.73  $53.73  $91.10    +0.00   +37.37
+    +27.9% revenue in FY13
+  International                 $ 36.13  $36.13  $61.26    +0.00   +25.13
+    +13.9% revenue in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 89.86  $89.86  $152.36    +0.00   +62.50
+  FY2014E = FY13 $74.452B × (1 + 20.7%: the Q2 2014 net sales guide (Q1 2014 release), YoY, applied to the year (no FY14 net sales guide)); split pro rata to FY13 net sales by segment (FY2013 10-K), growth on the year before
+  Q1 2014 (Apr 24): revenue $19.741B +22.8% YoY (-22.8% QoQ); inventories +24.5%; operating expenses +35.7%;
+  gross margin 28.80% (+223.8bp); operating margin 0.74% (-38.7bp); EPS $0.23 vs $0.18
+  Q1 2014: net sales $19,741M vs $16,070M a year earlier (+23% excluding changes in foreign exchange rates, the release), $25,587M the quarter before; fulfillment, marketing, technology and content, and general and administrative expenses $5,505M vs $4,057M; inventories $6,716M vs $5,395M a year earlier; operating income $146M vs $181M; GAAP diluted EPS $0.23 vs $0.18; diluted shares 468M
+  Q2 2014 outlook: Q2 2014 net sales $18,100-19,800M ('Net sales are expected to be between $18.1 billion and $19.8 billion, or to grow between 15% and 26% compared with second quarter 2013.') against Q2 2013's $15,704M: +15.3% to +26.1% YoY; operating income $(455)M to $(55)M, display only ('Operating income (loss) is expected to be between $(455) million and $(55) million, compared to $79 million in second quarter 2013.'); FY14: no full-year guide in numbers; no EPS guide; no margin guide (none is derived from two guided figures)
+
+  FY2014E EPS check:  $89.860B × 0.7% pre-tax × (1−31.8%) ÷ 0.468B  =  $0.89  (FY2014E: no EPS guide in any filing, FY13's $0.59 stands)
+  FY2016E BEAR check: $89.860B × 0.7% ÷ 0.477B  =  $0.87  (scenario $0.17)
+  FY2016E BULL check: $152.360B × 1.1% ÷ 0.477B  =  $2.35  (scenario $0.85)
+  Every 1pp of pre-tax margin ≈ $1.309 EPS ≈ $78.05/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net sales growth                       -7.0%    ≥13.0%    ≥33.0%   ≥839.0%    +22.8%  ◦ BASE  ██░░
+  Gross margin change                 -790.0bp  ≥-420.0bp  ≥-50.0bp  ≥600.0bp  +223.8bp  ▲ BULL  ███░
+  Opex growth less net sales          +143.0pp   ≤61.0pp  ≤-20.0pp  ≤-328.0pp   +12.8pp  ◦ BASE  ██░░
+  Inventory growth less net sales     +1252.0pp  ≤633.0pp   ≤13.0pp  ≤-89.0pp    +1.6pp  ▲ BULL  ███░
+  Operating margin change             -4200.0bp  ≥-1910.0bp  ≥380.0bp  ≥1890.0bp   -38.7bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   3.21 / 4.00  (back-solved from $308.01 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.30  →  Adj composite 1.95  →  Gap -1.26  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 net sales +21.9%, gross margin 27.2%; Q1 net sales +22.8% YoY (+23% excluding exchange rates)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 522.1x FY14E vs a 59.6x 10-yr ex-FY12 median (93rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q2 2014 net sales guide (Q1 2014 release) +15.3-26.1% vs a 27.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and marketable securities $8.666B and long-term debt $3.147B (Q1 2014), FY13 free cash flow $2.031B (operating cash flow less purchases of property and equipment, the company's definition), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net sales growth                      +22.8%     -7.0%  -29.8%  Customers spend less or shop elsewhere
+  Gross margin change                 +223.8bp  -790.0bp  -1013.8bp  Lower prices and free shipping cost more
+  Opex growth less net sales           +12.8pp  +143.0pp  +130.2pp  Fulfillment and technology outgrow sales
+  Inventory growth less net sales       +1.6pp  +1252.0pp  +1250.4pp  Inventory builds ahead of demand
+  Operating margin change              -38.7bp  -4200.0bp  -4161.3bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$31.09  (model)  /  $5.71 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: revenue went from +20.3% (Q4 2013) to +22.8% YoY (Q1 2014), -22.8% on the quarter before;
+  the bear case needs net sales growth and the gross margin (+223.8bp
+  now) giving way. Lower prices, free shipping and fulfillment
+  costs reach the margins first; the EPS follows.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.59  (FY2014E: no EPS guide in any filing, FY13's $0.59 stands)
+  Min viable P/E at panic:          41x  [median of calendar-year P/E lows: 2004 24.3x, 2005 40.7x, 2006 57.9x, 2007 32.5x, 2008 23.5x, 2009 23.7x, 2010 42.9x, 2011 117.5x, 2013 420.7x, 2014 502.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $24.19/share
+  Current $308.01 vs Updated EPP $24.19:  +1173%  ⚠ far above floor — large drawdown room
+  Bear $5.71 vs Updated EPP $24.19:  -76%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net sales growth                              13.0       -9.8   BASE floor (vs +23 now)
+  Gross margin change                         -420.0     -643.8   BASE floor (vs +224 now)
+  Opex growth less net sales                    61.0      +48.2   BASE floor (vs +13 now)
+  Inventory growth less net sales              633.0     +631.4   BASE floor (vs +2 now)
+  Operating margin change                    -1910.0    -1871.3   BASE floor (vs -39 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.59 × (1+17.7%)² = $0.82
+  At 59x P/E (conservative):  $48.23/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $48.23  (▼259.78 from $308.01)
+  Conservative total return:  -84% over 2yr  = -42%/yr
+
+  17.7% EPS growth is what is left once the premium multiple (522.1x)
+  mean-reverts to 59x. Breakeven at 59x needs FY2016E EPS of $5.22,
+  i.e. 197.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $252.91  –  $408.06  (at 36th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         30% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.56
+  1-sigma range (1yr):  $216.22  –  $399.80  ($308.01 ± 30%)
+  2-sigma range (1yr):  $124.44  –  $491.58
+  ────────────────────────────────────────────────────────────
+  Bear $5.71 requires:  ~3.3σ price move  (unusual — requires fundamental break)
+  An online retailer priced on its growth: the stock is +20% off its May
+  low (52 weeks) while revenue went from +20.3% (Q4 2013) to +22.8% YoY (Q1 2014), -22.8% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.17   33.6x  $   5.71    12.0%      3.7%    +8.4pp  EPS -45.8%/yr (worst year FY04-FY13 ex-FY12, capped at 0%); P/E to its 10th pct
+  BASE        0.85   59.6x  $  50.66    42.0%     12.8%   +29.2pp  EPS +19.7%/yr (Q2 2014 guide YoY + margin + buyback); P/E at its 10-yr ex-FY12 median
+  BULL        0.85  125.6x  $ 106.76    38.7%     44.6%    -5.9pp  EPS +19.7%/yr (FY04-FY13 ex-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.95  464.7x  $ 906.16     7.3%     39.0%   -31.7pp  EPS +82.0%/yr (best 2-yr run FY04-FY13 ex-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $129.39  /  Market EV: $407.70  /  Current: $308.01
+  Conservative EV (2yr, ④): $48.23 + $0.00 divs = $48.23 total value
+  Downside (→ Bear $5.71): 98.1%   Upside (→ Bull $106.76): -65.3%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $308.01 the market needs $407.34 in two years —
+  above the BULL case. That is a market composite of 3.21 against a model
+  read of 1.95: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx   +1173%    -1.26  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.45x   +1173%    -0.70  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx   +1173%    -1.82  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx   +1173%    -1.24  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx   +1173%    -1.28  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx   +1173%    -0.96  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx   +1086%    -1.26  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx   +1173%    -1.20  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2014 print (July) — revenue against the Q2 2014 net sales guide (Q1 2014 release): +15.3-26.1% YoY
+  (2) Gross margin — +223.8bp in Q1 2014: lower prices and free shipping against volume
+  (3) The Q2 2014 operating income guide — $(455)M to $(55)M (Q1 2014 release)
+  (4) Operating margin — 0.74% in Q1 2014 (-39bp YoY): what growth, lower prices and technology spending leave
+  (5) Capital structure at 522x — 'We repurchased 5.3 million shares of common stock for $960 million in 2012 and 1.5 million shares of common stock for $277 million in 2011 under the $2.0 billion repurchase program authorized by our Board of Directors in January 2010.' 'We have $763 million remaining under the $2.0 billion repurchase program.' (FY2013 10-K); no dividend
+  ✕ AVOID  |  EPP floor $24.19  |  ADD below ~$43.06  |  TRIM above $106.76
+════════════════════════════════════════════════════════════════════════
+

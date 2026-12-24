@@ -1,0 +1,294 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ADBE",
+ "company": "Adobe Systems Incorporated",
+ "as_of": "2015-10-23",
+ "price_date": "2015-10-23",
+ "price": 87.86,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged-software signals with Adobe's rule-T thresholds; fiscal years ending on the Friday closest to November 30",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Founded in 1982, Adobe Systems Incorporated is one of the largest and most diversified software companies in the world.' 'The markets for our products and services are characterized by intense competition, new industry standards, evolving business and distribution models, disruptive software and hardware technology developments, frequent new product introductions, short product life cycles, price cutting with resulting downward pressure on gross margins and price sensitivity on the part of consumers.' 'Our competitors include offerings from companies such as Apple, Autodesk, Avid, Corel, Microsoft, Quark and others, as well as from many lower-end offerings available on touch- 11 Table of Contents enabled devices via app stores, and from various open source initiatives.' (FY2014 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); 4 disruption themes in taxonomy_eras.json are live on this date, none scoped to Adobe's business (OFFSHORE: 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD: 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE: 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING: 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): Adobe sells creative, document and marketing software, not delivery hours, hardware, storage, databases or data-center outsourcing, and the FY2014 10-K's own cloud words are its own delivery model ('We offer many of our products via a Software-as-a-Service (“SaaS”) model or a managed services model (both of which are referred to as a hosted or cloud-based model) as well as through term subscription and pay-per-use models.' '... For example, with our cloud-based services and subscription-based licensing models, such as Creative Cloud, we have entered markets that may not be fully accustomed to cloud-based subscription offerings.'); ECOMMERCE: Adobe sells software, not goods in stores; the FY2014 10-K's commerce words are its customers' online commerce ('Dreamweaver provides a broad range of capabilities for web publishing, enabling online commerce, and providing online customer service and educational content, and includes capabilities for visually designing HTML5 pages, coding HTML5 and application logic.'); STREAMING: Adobe owns no TV network or pay-TV bundle; the FY2014 10-K's video words are Adobe Primetime, tools it sells to content programmers and distributors ('Adobe Primetime is a modular platform for video publishing, advertising, and analytics, enabling content programmers and distributors to profit from their video content by making every screen a TV—including PC, smartphone and tablet screens.' 'Primetime consists of the following components: PayTV Pass, a universal system for validating access to pay TV content;'); so the watch list is empty and these words stay here (the CRM reading, text only)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Founded in 1982, Adobe Systems Incorporated is one of the largest and most diversified software companies in the world.' 'The markets for our products and services are characterized by intense competition, new industry standards, evolving business and distribution models, disruptive software and hardware technology developments, frequent new product introductions, short product life cycles, price cutting with resulting downward pressure on gross margins and price sensitivity on the part of consumers.' 'Our competitors include offerings from companies such as Apple, Autodesk, Avid, Corel, Microsoft, Quark and others, as well as from many lower-end offerings available on touch- 11 Table of Contents enabled devices via app stores, and from various open source initiatives.' (FY2014 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); 4 disruption themes in taxonomy_eras.json are live on this date, none scoped to Adobe's business (OFFSHORE: 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD: 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE: 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING: 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): Adobe sells creative, document and marketing software, not delivery hours, hardware, storage, databases or data-center outsourcing, and the FY2014 10-K's own cloud words are its own delivery model ('We offer many of our products via a Software-as-a-Service (“SaaS”) model or a managed services model (both of which are referred to as a hosted or cloud-based model) as well as through term subscription and pay-per-use models.' '... For example, with our cloud-based services and subscription-based licensing models, such as Creative Cloud, we have entered markets that may not be fully accustomed to cloud-based subscription offerings.'); ECOMMERCE: Adobe sells software, not goods in stores; the FY2014 10-K's commerce words are its customers' online commerce ('Dreamweaver provides a broad range of capabilities for web publishing, enabling online commerce, and providing online customer service and educational content, and includes capabilities for visually designing HTML5 pages, coding HTML5 and application logic.'); STREAMING: Adobe owns no TV network or pay-TV bundle; the FY2014 10-K's video words are Adobe Primetime, tools it sells to content programmers and distributors ('Adobe Primetime is a modular platform for video publishing, advertising, and analytics, enabling content programmers and distributors to profit from their video content by making every screen a TV—including PC, smartphone and tablet screens.' 'Primetime consists of the following components: PayTV Pass, a universal system for validating access to pay TV content;'); so the watch list is empty and these words stay here (the CRM reading, text only). durable franchise (obsolescence risk 2/5); price rich; +563% to EPP floor; model-vs-market gap -0.65; conservative 2yr -71%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 13.25,
+  "epp_gap_pct": 563.1,
+  "epp_adj": -0.3,
+  "proxy_composite": 3.0,
+  "sca": 0.1,
+  "adj_composite": 2.8,
+  "market_composite": 3.45,
+  "adj_gap": -0.65,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -70.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.06,
+    "pe": 18.8,
+    "price": 1.13,
+    "desc": "EPS -66.3%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.78,
+    "pe": 34.1,
+    "price": 26.6,
+    "desc": "EPS +21.1%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 0.78,
+    "pe": 77.9,
+    "price": 60.76,
+    "desc": "EPS +21.1%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.2,
+    "pe": 135.3,
+    "price": 162.36,
+    "desc": "EPS +50.3%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 563.1,
+   "adj_gap": -0.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -70.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 4.9,
+   "epp_gap_pct": 563.1,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -70.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 563.1,
+   "adj_gap": -1.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -70.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 563.1,
+   "adj_gap": -0.61,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -70.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 563.1,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -70.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 563.1,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -70.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 492.0,
+   "adj_gap": -0.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -70.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 563.1,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -70.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ADBE (retrospective, 2015-10-23) ✕ AVOID — Ratio B infx (98.7% downside to Bear $1.13 / -30.8% upside to Bull $60.76) | Adj composite 2.80 vs market 3.45: gap -0.65 [OVERVALUED] | +563% above the EPP floor $13.25 (25x FY15E $0.53) | Conservative 2-yr case: -70.9% total (-35.5%/yr) | At 165.8x FY15E the 15% hurdle price $116.19 sits above the BULL case; revenue +21.1% YoY in Q3 FY15, forward revenues +21.1% (Q3 FY15 revenue growth (no Q4 FY15 target in a filing)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AD56",
+   "published": "2015-01-20",
+   "filed": "accepted 2015-01-20 06:42 ET (before the open)",
+   "title": "Adobe Systems 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634315000022/0000796343-15-000022.txt",
+   "supports": "the fiscal 2014 history vintage (five-year data 2010-2014, statements 2012-2014), segments, the Item 1, competition, listing, dividend, cloud and theme sentences; the revision of the Q4 FY14 release (Note 19 and the sales and marketing sentence)"
+  },
+  {
+   "id": "AD11",
+   "published": "2008-01-24",
+   "filed": "accepted 2008-01-24 11:15 ET (during the session)",
+   "title": "Adobe Systems 10-K for fiscal 2007",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000104746908000497/0001047469-08-000497.txt",
+   "supports": "the fiscal 2007 history vintage (five-year data 2003-2007, statements 2005-2007), segments, the fiscal calendar sentence"
+  },
+  {
+   "id": "AD12",
+   "published": "2009-01-23",
+   "filed": "accepted 2009-01-23 15:10 ET (during the session)",
+   "title": "Adobe Systems 10-K for fiscal 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634309000007/0000796343-09-000007.txt",
+   "supports": "the fiscal 2008 history vintage (five-year data 2004-2008, statements 2006-2008), segments, the 2005 split sentence"
+  },
+  {
+   "id": "AD31",
+   "published": "2010-01-22",
+   "filed": "accepted 2010-01-22 12:14 ET (during the session)",
+   "title": "Adobe Systems 10-K for fiscal 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634310000003/0000796343-10-000003.txt",
+   "supports": "the fiscal 2009 history vintage (five-year data 2005-2009, statements 2007-2009), segments, the Item 1, competition, listing and dividend sentences"
+  },
+  {
+   "id": "AD32",
+   "published": "2011-01-27",
+   "filed": "accepted 2011-01-27 13:14 ET (during the session)",
+   "title": "Adobe Systems 10-K for fiscal 2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634311000003/0000796343-11-000003.txt",
+   "supports": "the fiscal 2010 history vintage (five-year data 2006-2010, statements 2008-2010), segments, the Item 1, competition, listing and dividend sentences"
+  },
+  {
+   "id": "AD33",
+   "published": "2012-01-27",
+   "filed": "accepted 2012-01-26 16:10 ET (after the close); public before the open of 2012-01-27",
+   "title": "Adobe Systems 10-K for fiscal 2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634312000003/0000796343-12-000003.txt",
+   "supports": "the fiscal 2011 history vintage (five-year data 2007-2011, statements 2009-2011), segments, the Item 1, competition, listing and dividend sentences, the cloud sentences"
+  },
+  {
+   "id": "AD34",
+   "published": "2013-01-23",
+   "filed": "accepted 2013-01-22 17:31 ET (after the close); public before the open of 2013-01-23",
+   "title": "Adobe Systems 10-K for fiscal 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634313000008/0000796343-13-000008.txt",
+   "supports": "the fiscal 2012 history vintage (five-year data 2008-2012, statements 2010-2012), segments, the Item 1, competition, listing and dividend sentences, the cloud sentences"
+  },
+  {
+   "id": "AD55",
+   "published": "2014-01-22",
+   "filed": "accepted 2014-01-21 16:15 ET (after the close); public before the open of 2014-01-22",
+   "title": "Adobe Systems 10-K for fiscal 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000004/0000796343-14-000004.txt",
+   "supports": "the fiscal 2013 history vintage (five-year data 2009-2013, statements 2011-2013), segments, the Item 1, competition, listing, dividend, cloud and theme sentences"
+  },
+  {
+   "id": "AD62",
+   "published": "2014-12-12",
+   "filed": "accepted 2014-12-11 16:07 ET (after the close); public before the open of 2014-12-12",
+   "title": "Adobe Q4 FY14 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000112/0000796343-14-000112.txt",
+   "supports": "the Q4 FY14 statement of income and balance sheet; no target filed"
+  },
+  {
+   "id": "AD61",
+   "published": "2014-09-17",
+   "filed": "accepted 2014-09-16 16:14 ET (after the close); public before the open of 2014-09-17",
+   "title": "Adobe Q3 FY14 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000082/0000796343-14-000082.txt",
+   "supports": "the Q3 FY14 statement of income and balance sheet; no target filed"
+  },
+  {
+   "id": "AD63",
+   "published": "2015-03-18",
+   "filed": "accepted 2015-03-17 16:05 ET (after the close); public before the open of 2015-03-18",
+   "title": "Adobe Q1 FY15 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634315000077/0000796343-15-000077.txt",
+   "supports": "the Q1 FY15 statement of income and balance sheet; no target filed"
+  },
+  {
+   "id": "AD59",
+   "published": "2014-03-19",
+   "filed": "accepted 2014-03-18 16:06 ET (after the close); public before the open of 2014-03-19",
+   "title": "Adobe Q1 FY14 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000018/0000796343-14-000018.txt",
+   "supports": "the Q1 FY14 statement of income and balance sheet; no target filed"
+  },
+  {
+   "id": "AD64",
+   "published": "2015-06-17",
+   "filed": "accepted 2015-06-16 16:04 ET (after the close); public before the open of 2015-06-17",
+   "title": "Adobe Q2 FY15 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634315000142/0000796343-15-000142.txt",
+   "supports": "the Q2 FY15 statement of income and balance sheet; no target filed"
+  },
+  {
+   "id": "AD60",
+   "published": "2014-06-18",
+   "filed": "accepted 2014-06-17 16:24 ET (after the close); public before the open of 2014-06-18",
+   "title": "Adobe Q2 FY14 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000038/0000796343-14-000038.txt",
+   "supports": "the Q2 FY14 statement of income and balance sheet; no target filed"
+  },
+  {
+   "id": "AD65",
+   "published": "2015-09-18",
+   "filed": "accepted 2015-09-17 16:04 ET (after the close); public before the open of 2015-09-18",
+   "title": "Adobe Q3 FY15 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634315000186/0000796343-15-000186.txt",
+   "supports": "the Q3 FY15 statement of income and balance sheet; no target filed"
+  },
+  {
+   "id": "AD9",
+   "published": "2006-02-09",
+   "filed": "accepted 2006-02-08 16:29 ET (after the close); public before the open of 2006-02-09",
+   "title": "Adobe Systems 10-K for fiscal 2005",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000104746906001601/0001047469-06-001601.txt",
+   "supports": "five-year data 2001-2005 on the 2005 split basis, statements 2003-2005"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-10-23",
+   "title": "Yahoo Finance daily prices, ADBE and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ADBE/history",
+   "supports": "close $87.86 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}

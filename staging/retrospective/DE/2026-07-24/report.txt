@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  DE  ·  Deere & Company  ·  $628.16  ·  RETROSPECTIVE as of 2026-07-24
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.44  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2026-07-24; latest print Q2 FY26 (2026-05-21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E net sales and revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Production and precision  $    18.1  $  18.1  $  20.4      +0.0      +2.3
+    -16.9% revenues in FY25
+  Small ag and turf         $    10.7  $  10.7  $  12.1      +0.0      +1.4
+    -6.8% revenues in FY25
+  Construction and forestr  $    11.9  $  11.9  $  13.4      +0.0      +1.5
+    -12.1% revenues in FY25
+  Financial services        $     6.1  $   6.1  $   6.9      +0.0      +0.8
+    +0.7% revenues in FY25
+  Other                     $     1.0  $   1.0  $   1.1      +0.0      +0.1
+    -19.5% revenues in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    47.8  $  47.8  $  53.9      +0.0      +6.1
+  FY2026E = FY25 $45.68B × (1 + 4.6%: the year's equipment sales at the latest quarter's growth, no company outlook, financial services and other revenues held); split pro rata to FY25 net sales and revenues by line, $M (DR145)
+  Q2 FY26 (2026-05-21): equipment net sales $11.78B +5.4%; production and precision ag sales -13.9% and small ag and turf sales +16.4%, construction and forestry +28.6%;
+  net sales and revenues $13.37B +4.7%; equipment operating margin 16.86% (-194.6bp); pretax margin 17.15% (-115.9bp); EPS $6.55 vs $6.64
+  Activity: equipment operating profit $1,986M vs $2,101M; pretax income $2,293M vs $2,337M, credit included; items: a recovery of $272M of import tariffs is in the quarter
+  FY26 outlook of the Q2 FY26 release: 'Net income attributable to Deere & Company for fiscal 2026 is forecasted to be in a range of $4.5 billion to $5.0 billion.'; on markets and costs: 'Industry Outlook for Fiscal 2026, U.S. & Canada: Large Ag Down 15 to 20%, Small Ag & Turf Flat to up 5%'
+
+  FY2026E EPS check:  $47.8B × 13.7% pre-tax × (1−20.1%) ÷ 0.271B  =  $19.32  (FY2026E: net income outlook of $4.5B to $5.0B (midpoint $4.75B) over 270.8M diluted shares, Q2 FY26 release)
+  FY2028E BEAR check: $47.8B × 13.7% ÷ 0.262B  =  $20.00  (scenario $9.15)
+  FY2028E BULL check: $53.9B × 14.1% ÷ 0.262B  =  $23.21  (scenario $23.66)
+  Every 1pp of pre-tax margin ≈ $1.41 EPS ≈ $23/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Agriculture and turf sales         -70.0%  ≥-31.0%    ≥8.0%   ≥31.0%       n/r  ◦ BASE  ██░░
+  Construction & forestry sales      -47.0%  ≥-18.0%   ≥12.0%   ≥54.0%    +28.6%  ▲ BULL  ███░
+  Equipment net sales                -45.0%  ≥-19.0%    ≥8.0%   ≥32.0%     +5.4%  ◦ BASE  ██░░
+  Equipment margin change           -1910.0bp  ≥-920.0bp  ≥60.0bp  ≥550.0bp  -194.6bp  ◦ BASE  ██░░
+  Pretax margin change              -1690.0bp  ≥-820.0bp  ≥60.0bp  ≥450.0bp  -115.9bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   3.34 / 4.00  (back-solved from $628 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.90  →  Gap -1.44  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 net sales and revenues -11.7%, production and precision ag -16.9%, small ag and turf -6.8%, construction and forestry -12.1%; Q2 equipment operating margin 16.86% (-195bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 35.8x FY26E vs a 16.4x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q2 FY26 equipment sales growth (no company sales outlook, by division only) +5.4% vs a 11.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Equipment operations: net debt $3.17B at May 3, 2026 (borrowings less cash and marketable securities); the finance arm carries $54.6B of borrowings; dividend $6.48 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Agriculture and turf sales             n/r    -70.0%     n/r  Farm cash receipts fall
+  Construction & forestry sales       +28.6%    -47.0%  -75.6%  Building activity shrinks
+  Equipment net sales                  +5.4%    -45.0%  -50.4%  Dealers order less than they sell
+  Equipment margin change           -194.6bp  -1910.0bp  -1715.4bp  Factories run below their costs
+  Pretax margin change              -115.9bp  -1690.0bp  -1574.1bp  Credit losses add to weak sales
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers farm and constru…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$194  (model)  /  $116 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: production and precision ag sales -13.9% and small ag and turf sales +16.4% (Q2 FY26), agriculture and turf no longer reported;
+  the bear case needs farm and building demand to fall far enough that equipment net sales
+  (+5.4% now) and the equipment margin (-194.6bp now) give way. Farm
+  equipment sales are 'affected by total farm cash receipts', by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $17.54  (FY2026E: net income outlook of $4.5B to $5.0B (midpoint $4.75B) over 270.8M diluted shares, Q2 FY26 release)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2016 13.2x, 2017 14.0x, 2018 13.8x, 2019 13.6x, 2020 12.2x, 2021 14.1x, 2022 11.1x, 2023 10.0x, 2024 13.5x, 2025 22.1x, 2026 26.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $228/share
+  Current $628 vs Updated EPP $228:  +175%  ⚠ far above floor — large drawdown room
+  Bear $116 vs Updated EPP $228:  -49%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Agriculture and turf sales                 -31.0        n/r   BASE floor (not reported now)
+  Construction & forestry sales              -18.0      -46.6   BASE floor (vs +29 now)
+  Equipment net sales                        -19.0      -24.4   BASE floor (vs +5 now)
+  Equipment margin change                   -920.0     -725.4   BASE floor (vs -195 now)
+  Pretax margin change                      -820.0     -704.1   BASE floor (vs -116 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $17.54 × (1+5.1%)² = $19.38
+  At 16x P/E (conservative):  $310/share
+  + Cumul. dividends (2yr):  +$13.35/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $310  (▼318 from $628)
+  Conservative total return:  -49% over 2yr  = -24%/yr
+
+  5.1% EPS growth is what is left once the premium multiple (35.8x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2028E EPS of $38.43,
+  i.e. 48.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $433.00  –  $674.19  (at 81th pct of range)
+  Annual dividend:      $6.48/share  (yield 1.0%)
+  Realized vol (1yr):   31% annualized
+  Beta vs broad market: 0.54
+  1-sigma range (1yr):  $434  –  $822  ($628 ± 31%)
+  2-sigma range (1yr):  $240  –  $1,016
+  ────────────────────────────────────────────────────────────
+  Bear $116 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  A farm and construction equipment maker with a 0.5 beta: the stock is +43% off its October
+  low while production and precision ag sales -13.9% and small ag and turf sales +16.4% (Q2 FY26), agriculture and turf no longer reported.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        9.15  12.7x  $    116    14.7%      3.0%   +11.7pp  EPS -27.8%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE       20.13  16.4x  $    330    51.3%     10.5%   +40.7pp  EPS +7.1%/yr (Q2 sales growth + margin + buyback); P/E at its 10-yr median
+  BULL       23.66  19.5x  $    461    28.6%     36.8%    -8.2pp  EPS +16.1%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      46.99  26.7x  $  1,255     5.4%     49.7%   -44.3pp  EPS +63.7%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $386  /  Market EV: $831  /  Current: $628
+  Conservative EV (2yr, ④): $310 + $13.35 divs = $323 total value
+  Downside (→ Bear $116): 81.5%   Upside (→ Bull $461): -26.6%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $628 the market needs $831 in two years —
+  above the BULL case. That is a market composite of 3.34 against a model
+  read of 1.90: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +175%    -1.44  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)   127.91x    +175%    -1.08  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +175%    -1.87  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +175%    -1.40  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +175%    -1.48  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +175%    -1.14  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +124%    -1.44  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +175%    -1.34  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY26 results (the next quarterly release) — the next read on farm equipment sales (two segments now), against the Q2 FY26 equipment sales growth (no company sales outlook, by division only): +5.4%
+  (2) Equipment operating margin — -194.6bp in Q2 FY26: price realization against raw materials and factory schedules
+  (3) FY26 outlook — net income $4.5B to $5.0B: whether the next release raises or cuts it
+  (4) Capital expenditures — purchases of property and equipment $451M in the first six months of FY26 against $555M a year earlier
+  (5) Capital return at 36x — a dividend of $6.48 a year; $500M of common stock repurchased in the first six months of FY26: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $228  |  ADD below ~$280  |  TRIM above $461
+════════════════════════════════════════════════════════════════════════
+

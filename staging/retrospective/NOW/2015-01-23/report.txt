@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  NOW  ·  ServiceNow, Inc.  ·  $68.74  ·  RETROSPECTIVE as of 2015-01-23
+  Signal: ◉ BUY   Ratio B: 0.20x   Adj gap: +0.06  [FAIRLY VALUED]
+  Point-in-time: 6 sources, latest published 2015-01-23; latest print Q3 2014 (Oct 22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Subscription                  $ 0.559  $0.559  $1.852   +0.000   +1.293
+    +71.0% revenue in FY13
+  Professional services and ot  $ 0.119  $0.119  $0.396   +0.000   +0.277
+    +91.0% revenue in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 0.678  $0.678  $2.248   +0.000   +1.570
+  FY2014E = FY13 $0.425B × (1 + 59.7%: FY14 total revenue guide $0.677-0.679B at its midpoint); split pro rata to FY13 revenue lines
+  Q3 2014 (Oct 22): revenue $0.179B +60.6% YoY (+7.2% QoQ); subscription +61.7%; deferred revenue +55.4%; R&D + S&M + G&A +74.5%;
+  gross margin 63.02% (+38.9bp); operating margin -19.30% (-613.7bp); EPS $(0.28) vs $(0.11)
+  Revenue: revenue $178.7M vs $111.3M a year earlier, $166.8M the quarter before; subscription $150.4M vs $93.0M; deferred revenue $350.8M vs $225.8M a year earlier (the Q3 2013 balance); GAAP diluted EPS $(0.28) vs $(0.11); weighted diluted shares 146.3M (a loss quarter's count is the basic one)
+  Q4 2014: 'Total revenues between $192 and $194 million, representing year-over-year growth between 53% and 55%' (NW11); FY14: 'revenues to be in the range of $677 to $679 million'; no fiscal-year EPS guide; no FY14 GAAP operating margin guide
+
+  FY2014E EPS check:  $0.678B × -16.8% pre-tax × (1−-3.5%) ÷ 0.146B  =  $(0.80)  (FY2014E: no fiscal-year EPS guide, so the $0.08 of fiscal 2011 (the year to June 30, 2011) stands; FY12, FY13 are losses)
+  FY2016E BEAR check: $0.678B × -16.8% ÷ 0.146B  =  $(0.80)  (scenario $0.08)
+  FY2016E BULL check: $2.248B × -16.4% ÷ 0.146B  =  $(2.60)  (scenario $0.19)
+  Every 1pp of pre-tax margin ≈ $0.048 EPS ≈ $36.27/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscription revenue growth           +80.0%    ≥98.0%   ≥116.0%   ≥371.0%    +61.7%  ⚠ BEAR  █░░░
+  Deferred revenue growth               +31.0%    ≥70.0%   ≥109.0%   ≥143.0%    +55.4%  ⚠ BEAR  █░░░
+  Gross margin change                 -3720.0bp  ≥-1700.0bp  ≥330.0bp  ≥1120.0bp   +38.9bp  ◦ BASE  ██░░
+  Opex growth less revenue            +277.0pp   ≤96.0pp  ≤-86.0pp  ≤-283.0pp   +13.8pp  ◦ BASE  ██░░
+  Operating margin change             -12630.0bp  ≥-3490.0bp  ≥5660.0bp  ≥15530.0bp  -613.7bp  ◦ BASE  ██░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   1.44 / 4.00  (back-solved from $68.74 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj +0.00  →  Adj composite 1.50  →  Gap +0.06  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenue +74.2%, gross margin 63.4%; Q3 subscription revenue +61.7%, gross margin 63.02% (+39bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 859.2x FY14E vs a 756.0x 1.1-yr ex-FY12 ex-FY13 median (94th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q4 2014 total revenue guide $192-194M vs $125.23M a year earlier +53.32-54.91% vs a 82.3% 2-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and investments $0.884B, convertible senior notes $436.3M net (Q3 2014), FY13 cash from operations $0.082B, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Subscription revenue growth           +61.7%    +80.0%  +18.3%  New subscriptions and renewals slow: …
+  Deferred revenue growth               +55.4%    +31.0%  -24.4%  Billings slow ahead of revenue: the n…
+  Gross margin change                  +38.9bp  -3720.0bp  -3758.9bp  Data-center and service costs outgrow…
+  Opex growth less revenue             +13.8pp  +277.0pp  +263.2pp  Sales and marketing, R&D and G&A do n…
+  Operating margin change             -613.7bp  -12630.0bp  -12016.3bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers this …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$77.67  (model)  /  $51.18 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: revenue went from +63.1% (Q2 2014) to +60.6% YoY (Q3 2014), +7.2% on the quarter before;
+  the bear case needs a downturn in gross margin (+38.9bp now)
+  and deferred revenue growth (+55.4% YoY) giving way. New contracts slow first; the bear needs customers
+  to stop renewing and adding users at the same time.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.08  (FY2014E: no fiscal-year EPS guide, so the $0.08 of fiscal 2011 (the year to June 30, 2011) stands; FY12, FY13 are losses)
+  Min viable P/E at panic:          687x  [median of calendar-year P/E lows: 2014 580.2x, 2015 795.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $54.96/share
+  Current $68.74 vs Updated EPP $54.96:  +25%  moderate distance to floor
+  Bear $51.18 vs Updated EPP $54.96:  -7%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Subscription revenue growth                   98.0      +36.3   BASE floor (vs +62 now)
+  Deferred revenue growth                       70.0      +14.6   BASE floor (vs +55 now)
+  Gross margin change                        -1700.0    -1738.9   BASE floor (vs +39 now)
+  Opex growth less revenue                      96.0      +82.2   BASE floor (vs +14 now)
+  Operating margin change                    -3490.0    -2876.3   BASE floor (vs -614 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.08 × (1+52.1%)² = $0.19
+  At 756x P/E (conservative):  $139.94/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $139.94  (▲71.20 from $68.74)
+  Conservative total return:  +104% over 2yr  = +52%/yr
+
+  52.1% EPS growth is what is left once the premium multiple (859.2x)
+  mean-reverts to 756x. Breakeven at 756x needs FY2016E EPS of $0.09,
+  i.e. 6.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr, or since the listing on 2012-06-29)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $44.17  –  $71.80  (at 89th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         44% annualized (251 daily log returns, 1-yr or since the listing)
+  Beta vs broad market: 1.96
+  1-sigma range (1yr):  $38.29  –  $99.19  ($68.74 ± 44%)
+  2-sigma range (1yr):  $7.84  –  $129.64
+  ────────────────────────────────────────────────────────────
+  Bear $51.18 requires:  ~0.6σ price move  (within normal vol range)
+  A subscription business whose revenue follows contracts already signed: the stock is +48% off its April
+  low (52 weeks, or since the listing) while revenue went from +63.1% (Q2 2014) to +60.6% YoY (Q3 2014), +7.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.08  639.8x  $  51.18    44.8%     58.0%   -13.2pp  Flat EPS (no EPS change in FY11 to measure: the 0% cap); P/E to its 10th pct
+  BASE        0.19  756.0x  $ 143.64    41.2%     31.3%    +9.9pp  EPS +54.1%/yr (Q4 guide YoY + margin + buyback); P/E at its 1.1-yr ex-FY12 ex-FY13 median
+  BULL        0.19  812.9x  $ 154.45    11.8%      9.0%    +2.8pp  EPS +54.1%/yr (no FY11 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       0.19  847.4x  $ 161.01     2.2%      1.7%    +0.5pp  EPS +54.1%/yr (no 2-yr run in FY11: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $103.90  /  Market EV: $91.26  /  Current: $68.74
+  Conservative EV (2yr, ④): $139.94 + $0.00 divs = $139.94 total value
+  Downside (→ Bear $51.18): 25.5%   Upside (→ Bull $154.45): 124.7%   Ratio B 0.20x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $68.74 the market needs $90.91 in two years —
+  at or below the BASE case. That is a market composite of 1.44 against a model
+  read of 1.50: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.20x     +25%    +0.06  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.13x     +25%    +0.16  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.26x     +25%    -0.01  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.18x     +25%    +0.10  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.24x     +25%    +0.03  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.20x     +25%    +0.36  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.20x     +25%    +0.06  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.20x     +25%    +0.17  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2014 print (the quarter ends in December) — revenue against the Q4 2014 total revenue guide $192-194M vs $125.23M a year earlier: +53.32-54.91% YoY
+  (2) Gross margin — +38.9bp in Q3 2014: data-center and professional services costs against revenue
+  (3) The Q4 2014 total revenue guide, +53.3% to +54.9% YoY: each release gives the next quarter's range
+  (4) Deferred revenue, +55.4% YoY in Q3 2014: billings run ahead of revenue, so slower signings would show here first
+  (5) Capital structure at 859x — no dividend ('We have never paid any cash dividends on our common stock.') and no share repurchase program
+  ◉ BUY  |  EPP floor $54.96  |  ADD below ~$122.09  |  TRIM above $154.45
+════════════════════════════════════════════════════════════════════════
+

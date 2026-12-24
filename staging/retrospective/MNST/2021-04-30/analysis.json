@@ -1,0 +1,375 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MNST",
+ "company": "Monster Beverage Corporation",
+ "as_of": "2021-04-30",
+ "price_date": "2021-04-30",
+ "price": 97.05,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); beverage signals with Hansen Natural's rule-T thresholds; no guide in any filing (the rollover and UNP rules)",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We develop, market, sell and distribute energy drink beverages and concentrates for energy drink beverages' 'The beverage industry is highly competitive. The principal areas of competition are pricing, packaging, development of new products and flavors as well as promotional and marketing strategies.' 'Virtually all of our sales are derived from our energy drinks, including our Monster Energy® brand energy drinks, our Reign Total Body Fuel® energy drinks and our Strategic Brands energy drinks (including our affordable brand energy drinks, principally Predator®). Any decrease in the sales of our Monster Energy® brand and other energy drinks could significantly adversely affect our future revenues and net income.' (FY2020 10-K); no 10-K of the range calls the business cyclical; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': CLOUD out of scope: Monster sells beverages, holding no on-premise hardware, storage, database or data-center business; the FY2020 10-K's cloud words are an accounting standard's title and Monster's own IT providers ('We rely on relationships with third parties, including suppliers, distributors, bottlers, contract packers, contractors, cloud data storage and other information technology service providers and other external business partners, for certain functions or for services in support of our operations.'; 'We rely on relationships with third parties for cloud data storage and other information technology services for certain functions or for services in support of our operations.'; 'Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That is a Service Contract'); ECOMMERCE out of scope: Monster owns brands it sells through bottlers and distributors to retailers, and is no physical retailer, mall, grocer or distributor whose channel e-commerce displaces; the FY2020 10-K names e-commerce as a shift among the channels its products sell through ('The rapid growth in sales through e-commerce retailers, e-commerce websites, mobile commerce applications and subscription services, and closures of physical retail operations, particularly during, and potentially following, the COVID-19 pandemic, may result in a shift away from physical retail operations to digital channels and a reduction in impulse purchases.'), a channel risk the brand owner bears, not the scope's displaced business (the PG reading); STREAMING out of scope: the FY2020 10-K contains neither stream nor streaming (asserted), and Monster holds no TV network or pay-TV business; ENERGY_TRANSITION out of scope: Monster holds no oil, gas or coal reserves or refining, and the FY2020 10-K's climate risk factor names it a bearer of costs ('In addition, public expectations for reductions in greenhouse gas emissions could result in increased energy, transportation and raw material costs, and may require us to make additional investments in facilities and equipment.'); EV out of scope: Monster makes no ICE powertrains or auto parts and runs no fuel retail; the FY2020 10-K names electric vehicles as a risk to one of the channels its drinks sell through ('Sales in gas chains may also be affected by improvements in fuel efficiency and increased consumer preferences for electric or alternative fuel-powered vehicles, which may result in fewer trips by consumers to gas stations and a corresponding reduction in purchases by consumers in convenience gas retailers.'), a channel risk the brand owner bears, not the scope's displaced business (the ECOMMERCE reading); CRYPTO out of scope: Monster holds no payments network, bank, exchange or remittance business, and the FY2020 10-K contains none of crypto, blockchain, bitcoin, digital currency or digital asset (asserted)), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We develop, market, sell and distribute energy drink beverages and concentrates for energy drink beverages' 'The beverage industry is highly competitive. The principal areas of competition are pricing, packaging, development of new products and flavors as well as promotional and marketing strategies.' 'Virtually all of our sales are derived from our energy drinks, including our Monster Energy® brand energy drinks, our Reign Total Body Fuel® energy drinks and our Strategic Brands energy drinks (including our affordable brand energy drinks, principally Predator®). Any decrease in the sales of our Monster Energy® brand and other energy drinks could significantly adversely affect our future revenues and net income.' (FY2020 10-K); no 10-K of the range calls the business cyclical; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': CLOUD out of scope: Monster sells beverages, holding no on-premise hardware, storage, database or data-center business; the FY2020 10-K's cloud words are an accounting standard's title and Monster's own IT providers ('We rely on relationships with third parties, including suppliers, distributors, bottlers, contract packers, contractors, cloud data storage and other information technology service providers and other external business partners, for certain functions or for services in support of our operations.'; 'We rely on relationships with third parties for cloud data storage and other information technology services for certain functions or for services in support of our operations.'; 'Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That is a Service Contract'); ECOMMERCE out of scope: Monster owns brands it sells through bottlers and distributors to retailers, and is no physical retailer, mall, grocer or distributor whose channel e-commerce displaces; the FY2020 10-K names e-commerce as a shift among the channels its products sell through ('The rapid growth in sales through e-commerce retailers, e-commerce websites, mobile commerce applications and subscription services, and closures of physical retail operations, particularly during, and potentially following, the COVID-19 pandemic, may result in a shift away from physical retail operations to digital channels and a reduction in impulse purchases.'), a channel risk the brand owner bears, not the scope's displaced business (the PG reading); STREAMING out of scope: the FY2020 10-K contains neither stream nor streaming (asserted), and Monster holds no TV network or pay-TV business; ENERGY_TRANSITION out of scope: Monster holds no oil, gas or coal reserves or refining, and the FY2020 10-K's climate risk factor names it a bearer of costs ('In addition, public expectations for reductions in greenhouse gas emissions could result in increased energy, transportation and raw material costs, and may require us to make additional investments in facilities and equipment.'); EV out of scope: Monster makes no ICE powertrains or auto parts and runs no fuel retail; the FY2020 10-K names electric vehicles as a risk to one of the channels its drinks sell through ('Sales in gas chains may also be affected by improvements in fuel efficiency and increased consumer preferences for electric or alternative fuel-powered vehicles, which may result in fewer trips by consumers to gas stations and a corresponding reduction in purchases by consumers in convenience gas retailers.'), a channel risk the brand owner bears, not the scope's displaced business (the ECOMMERCE reading); CRYPTO out of scope: Monster holds no payments network, bank, exchange or remittance business, and the FY2020 10-K contains none of crypto, blockchain, bitcoin, digital currency or digital asset (asserted)), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.22x; +78% to EPP floor; model-vs-market gap -0.71; conservative 2yr +5%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.22,
+  "ratio_b_fmt": "1.22x",
+  "epp": 54.51,
+  "epp_gap_pct": 78.0,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.3,
+  "sca": 0.1,
+  "adj_composite": 2.3,
+  "market_composite": 3.01,
+  "adj_gap": -0.71,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 5.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.37,
+    "pe": 25.4,
+    "price": 60.2,
+    "desc": "EPS +0.0%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.31,
+    "pe": 32.3,
+    "price": 106.91,
+    "desc": "EPS +18.1%/yr (Q4 net sales YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.33,
+    "pe": 38.2,
+    "price": 127.21,
+    "desc": "EPS +18.6%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.54,
+    "pe": 44.4,
+    "price": 157.18,
+    "desc": "EPS +22.3%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.22,
+   "epp_gap_pct": 78.0,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 5.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.58,
+   "epp_gap_pct": 78.0,
+   "adj_gap": 0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 5.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.73,
+   "epp_gap_pct": 78.0,
+   "adj_gap": -1.45,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 78.0,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 5.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.47,
+   "epp_gap_pct": 78.0,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 5.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.22,
+   "epp_gap_pct": 78.0,
+   "adj_gap": -0.41,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 5.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.22,
+   "epp_gap_pct": 57.5,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 5.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.22,
+   "epp_gap_pct": 78.0,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 5.4,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "MNST (retrospective, 2021-04-30) ◐ WATCHLIST — Ratio B 1.22x (38.0% downside to Bear $60.20 / +31.1% upside to Bull $127.21) | Adj composite 2.30 vs market 3.01: gap -0.71 [OVERVALUED] | +78% above the EPP floor $54.51 (23x FY21E $2.37) | Conservative 2-yr case: +5.4% total (+2.7%/yr) | At 40.9x FY21E the 15% hurdle price $128.35 sits above the BULL case; revenue +17.6% YoY in Q4 2020, forward revenues +17.6% (Q4 2020 net sales growth (no Q1 2021 guide in numbers)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MN112",
+   "published": "2021-03-01",
+   "filed": "accepted 2021-03-01 15:46 ET, during the session",
+   "title": "Monster Beverage Corporation FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465921029943/0001104659-21-029943.txt",
+   "supports": "history vintage FY2020: Item 6, the statements of income, the segment note, the cash flow statement, the balance sheet, the MD&A gross sales table; the 'why'"
+  },
+  {
+   "id": "MN9",
+   "published": "2007-06-07",
+   "filed": "accepted 2007-06-06 16:15 ET, after the close: counts from 2007-06-07",
+   "title": "Hansen Natural Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465907045794/0001104659-07-045794.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Item 6); the stock option restatement; the four-for-one split of 2006; the listing and the 'why'"
+  },
+  {
+   "id": "MN125",
+   "published": "2021-02-26",
+   "filed": "accepted 2021-02-25 16:20 ET, after the close: counts from 2021-02-26",
+   "title": "Monster Beverage Corporation Q4 2020 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465921028257/0001104659-21-028257.txt",
+   "supports": "Q4 2020 print: condensed consolidated statements of income and balance sheets"
+  },
+  {
+   "id": "MN124",
+   "published": "2020-11-06",
+   "filed": "accepted 2020-11-05 16:28 ET, after the close: counts from 2020-11-06",
+   "title": "Monster Beverage Corporation Q3 2020 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465920121827/0001104659-20-121827.txt",
+   "supports": "Q3 2020 print: condensed consolidated statements of income and balance sheets"
+  },
+  {
+   "id": "MN151",
+   "published": "2021-01-15",
+   "filed": "accepted 2021-01-14 16:04 ET, after the close: counts from 2021-01-15",
+   "title": "Monster Beverage Corporation 8-K of 2021-01-14 (Items 5.02, 7.01): investor meeting slides",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465921004226/0001104659-21-004226.txt",
+   "supports": "no guide in numbers (display only)"
+  },
+  {
+   "id": "MN8",
+   "published": "2006-03-16",
+   "filed": "accepted 2006-03-15 17:29 ET, after the close: counts from 2006-03-16",
+   "title": "Hansen Natural Corporation FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000086575206000099/0000865752-06-000099.txt",
+   "supports": "rule T: 2002 against 2001 (Item 6); 2001's EPS and net sales; 2003's diluted shares; the two-for-one split of 2005"
+  },
+  {
+   "id": "MN37",
+   "published": "2012-01-12",
+   "filed": "accepted 2012-01-11 16:38 ET, after the close: counts from 2012-01-12",
+   "title": "Monster Beverage Corporation 8-K of 2012-01-11 (Item 8.01): the two-for-one stock split",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465912001617/0001104659-12-001617.txt",
+   "supports": "the two-for-one split, effective on Yahoo's split date 2012-02-16"
+  },
+  {
+   "id": "MN68",
+   "published": "2016-10-14",
+   "filed": "accepted 2016-10-14 08:16 ET, before the open",
+   "title": "Monster Beverage Corporation 8-K of 2016-10-14 (Items 5.03, 5.07, 8.01, 9.01): the three-for-one stock split",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465916150144/0001104659-16-150144.txt",
+   "supports": "the three-for-one split, effective on Yahoo's split date 2016-11-10"
+  },
+  {
+   "id": "MN31",
+   "published": "2008-04-25",
+   "filed": "accepted 2008-04-25 11:33 ET, during the session",
+   "title": "Hansen Natural Corporation 8-K of 2008-04-25 (Item 8.01): the $200 million share repurchase program",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465908026790/0001104659-08-026790.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN58",
+   "published": "2010-03-12",
+   "filed": "accepted 2010-03-12 15:13 ET, during the session",
+   "title": "Hansen Natural Corporation 8-K of 2010-03-12 (Item 8.01): the $200 million share repurchase program of 2010-03-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465910013967/0001104659-10-013967.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN59",
+   "published": "2011-10-13",
+   "filed": "accepted 2011-10-12 17:22 ET, after the close: counts from 2011-10-13",
+   "title": "Hansen Natural Corporation 8-K of 2011-10-12 (Item 8.01): the $250 million share repurchase program of 2011-10-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000086575211000010/0000865752-11-000010.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN60",
+   "published": "2012-08-14",
+   "filed": "accepted 2012-08-13 16:27 ET, after the close: counts from 2012-08-14",
+   "title": "Monster Beverage Corporation 8-K of 2012-08-13 (Item 8.01): the $250 million increase of 2012-08-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000086575212000009/0000865752-12-000009.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN61",
+   "published": "2012-11-13",
+   "filed": "accepted 2012-11-13 14:20 ET, during the session",
+   "title": "Monster Beverage Corporation 8-K of 2012-11-13 (Item 8.01): the $250 million share repurchase program of 2012-11-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000086575212000013/0000865752-12-000013.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN62",
+   "published": "2013-04-09",
+   "filed": "accepted 2013-04-08 16:24 ET, after the close: counts from 2013-04-09",
+   "title": "Monster Beverage Corporation 8-K of 2013-04-08 (Item 8.01): the $200 million share repurchase program of 2013-04-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000086575213000004/0000865752-13-000004.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN91",
+   "published": "2015-09-14",
+   "filed": "accepted 2015-09-11 16:52 ET, after the close: counts from 2015-09-14",
+   "title": "Monster Beverage Corporation 8-K of 2015-09-11 (Item 8.01): the $500 million share repurchase program of 2015-09-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465915064756/0001104659-15-064756.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN92",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-25 16:20 ET, after the close: counts from 2016-02-26",
+   "title": "Monster Beverage Corporation 8-K of 2016-02-25 (Item 8.01): the $1.75 billion share repurchase program of 2016-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465916100009/0001104659-16-100009.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN93",
+   "published": "2016-04-29",
+   "filed": "accepted 2016-04-29 09:16 ET, before the open",
+   "title": "Monster Beverage Corporation 8-K of 2016-04-29 (Item 8.01): the intended $2.0 billion tender offer of 2016-04-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465916115637/0001104659-16-115637.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN94",
+   "published": "2016-08-05",
+   "filed": "accepted 2016-08-04 16:20 ET, after the close: counts from 2016-08-05",
+   "title": "Monster Beverage Corporation 8-K of 2016-08-04 (Item 8.01): the $250.0 million share repurchase program of 2016-08-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465916137041/0001104659-16-137041.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN95",
+   "published": "2017-03-02",
+   "filed": "accepted 2017-03-01 16:09 ET, after the close: counts from 2017-03-02",
+   "title": "Monster Beverage Corporation 8-K of 2017-03-01 (Item 8.01): the $500 million share repurchase program of 2017-02-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465917013039/0001104659-17-013039.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN140",
+   "published": "2018-05-30",
+   "filed": "accepted 2018-05-30 08:08 ET, before the open",
+   "title": "Monster Beverage Corporation 8-K of 2018-05-30 (Item 8.01): the $500 million share repurchase program of 2018-05-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465918036554/0001104659-18-036554.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN141",
+   "published": "2018-08-09",
+   "filed": "accepted 2018-08-08 16:15 ET, after the close: counts from 2018-08-09",
+   "title": "Monster Beverage Corporation 8-K of 2018-08-08 (Item 8.01): the $500 million share repurchase program of 2018-08-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465918050513/0001104659-18-050513.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN142",
+   "published": "2019-02-28",
+   "filed": "accepted 2019-02-27 16:20 ET, after the close: counts from 2019-02-28",
+   "title": "Monster Beverage Corporation 8-K of 2019-02-27 (Item 8.01): the $500.0 million share repurchase program of 2019-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465919011114/0001104659-19-011114.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN143",
+   "published": "2019-11-08",
+   "filed": "accepted 2019-11-07 16:24 ET, after the close: counts from 2019-11-08",
+   "title": "Monster Beverage Corporation 8-K of 2019-11-07 (Item 8.01): the $500.0 million share repurchase program of 2019-11-06",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465919061144/0001104659-19-061144.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN144",
+   "published": "2020-03-16",
+   "filed": "accepted 2020-03-13 16:49 ET, after the close: counts from 2020-03-16",
+   "title": "Monster Beverage Corporation 8-K of 2020-03-13 (Item 8.01): the $500.0 million share repurchase program of 2020-03-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465920033182/0001104659-20-033182.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN36",
+   "published": "2012-01-06",
+   "filed": "accepted 2012-01-06 15:01 ET, during the session",
+   "title": "Monster Beverage Corporation 8-K of 2012-01-06 (Items 5.03, 5.07, 8.01): the name Monster Beverage Corporation and the symbol MNST",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465912000837/0001104659-12-000837.txt",
+   "supports": "the company's name from its publication; the symbol MNST from the effective date the 8-K states"
+  },
+  {
+   "id": "MN67",
+   "published": "2015-06-19",
+   "filed": "accepted 2015-06-18 17:09 ET, after the close: counts from 2015-06-19",
+   "title": "Monster Beverage Corporation 8-K12B of 2015-06-18 (Items 1.01, 2.01, 3.01, 3.02, 3.03, 5.01, 5.02, 5.03, 8.01, 9.01): the holding company reorganization and the successor issuer",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465915046213/0001104659-15-046213.txt",
+   "supports": "the registrant from 2015-06-12 is the successor issuer under Rule 12g-3(a), same name, symbol, CIK and file number; one new share for each Old Monster share"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-04-30",
+   "title": "Yahoo Finance daily prices, MNST and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MNST/history",
+   "supports": "close $97.05 as traded on AS_OF (Yahoo's split-adjusted close x4), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2011-05-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-04"
+}

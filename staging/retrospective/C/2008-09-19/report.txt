@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  C  ·  Citigroup Inc.  ·  $20.65  ·  RETROSPECTIVE as of 2008-09-19
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.26  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2008-09-19; latest print Q2 2008 (Jul 18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenue, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2008E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest revenue          $ 33.02  $33.02  $37.61    +0.00    +4.59
+    +19.1% revenue in FY07
+  Non-interest revenues         $ 24.12  $24.12  $27.47    +0.00    +3.35
+    -30.9% revenue in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 57.14  $57.14  $65.08    +0.00    +7.94
+  FY2008E = FY07 $80.707B × (1 − 29.2%: the Q2 2008 revenue growth (no Q3 2008 guide), YoY, applied to the year (no FY08 revenue guide)); split pro rata to FY07 revenue by component (net interest revenue, non-interest revenues; FY07 growth)
+  Q2 2008 (Jul 18): revenue $18.652B -29.2% YoY (+43.3% QoQ); cash-basis (non-accrual) loans +110.6% (loans +0.5%); operating expenses +8.5%;
+  provision 38.53% of revenue (+2824.0bp); pre-tax margin -24.01% (-5792.0bp); EPS $(0.49) vs $1.23
+  Revenues: revenues, net of interest expense $18,652M vs $26,330M a year earlier, $13,020M the quarter before; provisions for credit losses and for benefits and claims $7,187M vs $2,710M; cash-basis (non-accrual) loans $12,126M vs $5,759M a year earlier; loans $746,790M vs $742,924M; diluted EPS from continuing operations $(0.49) vs $1.23, GAAP; diluted shares 5,800.0M; Tier 1 capital ratio 8.70%; operating expenses $15,943M vs $14,691M
+  Q3 2008: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the releases give credit outlooks in words, which method r2 has no input for
+
+  FY2008E EPS check:  $57.140B × 1.8% pre-tax × (1−-159.9%) ÷ 5.800B  =  $0.45  (FY2008E: no EPS guide in numbers, FY07's $0.68 stands)
+  FY2010E BEAR check: $57.140B × 1.8% ÷ 5.762B  =  $0.46  (scenario $0.02)
+  FY2010E BULL check: $65.080B × 2.2% ÷ 5.762B  =  $0.64  (scenario $0.61)
+  Every 1pp of pre-tax margin ≈ $0.256 EPS ≈ $4.28/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         +0.0%     ≥4.0%     ≥8.0%    ≥22.0%    -29.2%  ⚠ BEAR  █░░░
+  Credit cost (provision/revenue)     +890.0bp  ≤410.0bp  ≤-60.0bp  ≤-410.0bp  +2824.0bp  ⚠ BEAR  █░░░
+  Expense growth less revenue          +45.0pp   ≤22.0pp   ≤-2.0pp  ≤-14.0pp   +37.7pp  ⚠ BEAR  █░░░
+  Nonperforming assets less loans     +107.0pp   ≤48.0pp  ≤-11.0pp  ≤-38.0pp  +110.0pp  ⚠ BEAR  █░░░
+  Pre-tax margin change               -1250.0bp  ≥-660.0bp  ≥-70.0bp  ≥900.0bp  -5792.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.15 / 4.00
+  Market composite:   3.11 / 4.00  (back-solved from $20.65 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 0.85  →  Gap -2.26  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 revenue -8.8%, provision 22.9% of revenue; Q2 provision 38.5% of revenue (+2824bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 30.4x FY08E vs a 16.7x 10-yr median (86th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q2 2008 revenue growth (no Q3 2008 guide) -29.2% vs a 7.7% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Tier 1 capital ratio 8.70%, cash-basis (non-accrual) loans $12.126B (+110.6% YoY) at the end of Q2 2008, dividend $1.28 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        -29.2%     +0.0%  +29.2%  Markets and fee revenue fall with the…
+  Credit cost (provision/revenue)     +2824.0bp  +890.0bp  -1934.0bp  Loan losses and reserve builds take m…
+  Expense growth less revenue          +37.7pp   +45.0pp  +7.3pp  Operating expenses do not fall with r…
+  Nonperforming assets less loans     +110.0pp  +107.0pp  -3.0pp  Problem assets grow faster than the l…
+  Pre-tax margin change               -5792.0bp  -1250.0bp  +4542.0bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$2.83  (model)  /  $0.23 (defined)
+  Bear probability (proxy model):  72.2%
+
+  KEY TRIGGER: revenue went from -48.1% (Q1 2008) to -29.2% YoY (Q2 2008), +43.3% on the quarter before;
+  the bear case needs credit costs (+2824.0bp of revenue now) rising further
+  and nonperforming assets (+110.0pp against loans) outgrowing the loan book. A credit downturn shows up in non-accrual loans and the provisions first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.68  (FY2008E: no EPS guide in numbers, FY07's $0.68 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 1998 14.4x, 1999 12.8x, 2000 15.2x, 2001 15.5x, 2002 11.0x, 2003 9.6x, 2004 13.9x, 2005 11.5x, 2006 10.7x, 2007 43.1x, 2008 20.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $8.84/share
+  Current $20.65 vs Updated EPP $8.84:  +134%  ⚠ far above floor — large drawdown room
+  Bear $0.23 vs Updated EPP $8.84:  -97%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 4.0      +33.2   BASE floor (vs -29 now)
+  Credit cost (provision/revenue)              410.0    -2414.0   BASE floor (vs +2824 now)
+  Expense growth less revenue                   22.0      -15.7   BASE floor (vs +38 now)
+  Nonperforming assets less loans               48.0      -62.0   BASE floor (vs +110 now)
+  Pre-tax margin change                       -660.0    +5132.0   BASE floor (vs -5792 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.68 × (1+0.0%)² = $0.68
+  At 16x P/E (conservative):  $10.88/share
+  + Cumul. dividends (2yr):  +$2.64/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $10.88  (▼9.77 from $20.65)
+  Conservative total return:  -35% over 2yr  = -17%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (30.4x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2010E EPS of $1.13,
+  i.e. 28.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $12.85  –  $48.95  (at 22th pct of range)
+  Annual dividend:      $1.28/share  (yield 6.2%)
+  Realized vol:         65% annualized (1-yr daily log returns)
+  Beta vs broad market: 2.36
+  1-sigma range (1yr):  $7.21  –  $34.09  ($20.65 ± 65%)
+  2-sigma range (1yr):  $-6.24  –  $47.54
+  ────────────────────────────────────────────────────────────
+  Bear $0.23 requires:  ~1.5σ price move  (unusual — requires fundamental break)
+  A bank whose earnings follow credit and markets: the stock is +47% off its September
+  low (52 weeks) while revenue went from -48.1% (Q1 2008) to -29.2% YoY (Q2 2008), +43.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.02   11.7x  $   0.23    72.2%      4.1%   +68.1pp  EPS -83.8%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        0.34   16.7x  $   5.68    20.7%     14.4%    +6.3pp  EPS -28.9%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        0.61   21.5x  $  13.12     5.9%     50.1%   -44.2pp  EPS -5.2%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.47   43.0x  $  63.21     1.1%     31.4%   -30.3pp  EPS +46.8%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $2.83  /  Market EV: $27.26  /  Current: $20.65
+  Conservative EV (2yr, ④): $10.88 + $2.64 divs = $13.52 total value
+  Downside (→ Bear $0.23): 98.9%   Upside (→ Bull $13.12): -36.5%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $20.65 the market needs $27.31 in two years —
+  above the BULL case. That is a market composite of 3.11 against a model
+  read of 0.85: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +134%    -2.26  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.65x    +134%    -1.68  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +134%    -2.92  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +134%    -2.24  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +134%    -2.28  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +134%    -1.96  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +90%    -2.16  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +134%    -2.20  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2008 print (the quarter ends in September) — revenue against the Q2 2008 revenue growth (no Q3 2008 guide): -29.2% YoY
+  (2) Credit costs — the provision took 38.5% of revenue in Q2 2008 (+2824.0bp YoY): what must turn before earnings can
+  (3) A Q3 2008 revenue guide — none: Citigroup gives no company-wide revenue, EPS or margin outlook in any filing; net credit losses, reserve builds and write-downs are in each release
+  (4) Cash-basis (non-accrual) loans — +110.6% against loans +0.5% in Q2 2008 (+110.0pp): problem loans outgrowing the book would show here first
+  (5) Capital at 30x — dividend $0.32 a quarter: 'The Board has declared a quarterly dividend on the company’s common stock of $.32 per share, payable on February 22, 2008, to stockholders of record on February 4, 2008' (8-K of 2008-01-15, exhibit 99.1); Tier 1 capital ratio 8.70% at the end of Q2 2008
+  ✕ AVOID  |  EPP floor $8.84  |  ADD below ~$4.83  |  TRIM above $13.12
+════════════════════════════════════════════════════════════════════════
+

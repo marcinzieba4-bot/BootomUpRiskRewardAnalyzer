@@ -1,0 +1,272 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MCD",
+ "company": "McDonald's Corporation",
+ "as_of": "2026-11-27",
+ "price_date": "2026-11-27",
+ "price": 282.62,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); restaurant signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "A global fast-food franchisor that also runs restaurants itself (the FY2025 10-K: 'Approximately 95% of the restaurants at year-end 2025 were franchised'). The same 10-K says 'We compete primarily in the IEO segment, which is highly competitive' (informal eating out), names 'online retailers' last among its competitors and says 'Unfavorable general economic conditions could adversely affect our business and financial results'. It names artificial intelligence as a tool and a risk to its systems or property, not as a substitute for its food ('rapid technological developments, including artificial intelligence (AI)-driven tools, may increase our exposure to existing intellectual property risks'). It does not say demand is cyclical, and the one live theme its filings tie to demand for its food, weight-loss drugs, is on the watch list",
+  "theme_watch": [
+   {
+    "theme": "GLP1",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: McDonald's own FY2025 10-K, under 'If we do not anticipate and address industry trends and evolving consumer preferences and effectively execute our pricing, promotional and marketing plans, our business could suffer', says 'health, environmental and other scientific studies and practices (such as changes to dietary guidelines or use of weight-loss medications), continuously evolve and may have contradictory implications, drive popular opinion, litigation and regulation, and alter consumer behavior'. The stock trades at 23.2x FY26E — near its own median. Re-file as DISRUPTION_EXPOSED (GLP1) only if dated evidence shows the market pricing lower demand from weight-loss drugs into McDonald's own multiple."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "A global fast-food franchisor that also runs restaurants itself (the FY2025 10-K: 'Approximately 95% of the restaurants at year-end 2025 were franchised'). The same 10-K says 'We compete primarily in the IEO segment, which is highly competitive' (informal eating out), names 'online retailers' last among its competitors and says 'Unfavorable general economic conditions could adversely affect our business and financial results'. It names artificial intelligence as a tool and a risk to its systems or property, not as a substitute for its food ('rapid technological developments, including artificial intelligence (AI)-driven tools, may increase our exposure to existing intellectual property risks'). It does not say demand is cyclical, and the one live theme its filings tie to demand for its food, weight-loss drugs, is on the watch list. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.42x; +10% to EPP floor; model-vs-market gap -0.15; conservative 2yr +12%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.42,
+  "ratio_b_fmt": "1.42x",
+  "epp": 256.2,
+  "epp_gap_pct": 10.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": 0.21,
+  "adj_composite": 2.56,
+  "market_composite": 2.71,
+  "adj_gap": -0.15,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 11.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.27,
+    "pe": 20.8,
+    "price": 151,
+    "desc": "EPS -22.8%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 12.96,
+    "pe": 24.6,
+    "price": 319,
+    "desc": "EPS +3.1%/yr (Q3 revenue ex-currency + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 14.6,
+    "pe": 25.7,
+    "price": 375,
+    "desc": "EPS +9.4%/yr (FY16-FY25 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 20.37,
+    "pe": 28.2,
+    "price": 574,
+    "desc": "EPS +29.2%/yr (best 2-yr run FY16-FY25); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.42,
+   "epp_gap_pct": 10.3,
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.91,
+   "epp_gap_pct": 10.3,
+   "adj_gap": 0.22,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 11.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.8,
+   "epp_gap_pct": 10.3,
+   "adj_gap": -0.4,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.21,
+   "epp_gap_pct": 10.3,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.67,
+   "epp_gap_pct": 10.3,
+   "adj_gap": -0.28,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.42,
+   "epp_gap_pct": 10.3,
+   "adj_gap": 0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.42,
+   "epp_gap_pct": -3.5,
+   "adj_gap": 0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.42,
+   "epp_gap_pct": 10.3,
+   "adj_gap": 0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.5,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "MCD (retrospective, 2026-11-27) ◐ WATCHLIST — Ratio B 1.42x (46.6% downside to Bear $151 / +32.7% upside to Bull $375) | Adj composite 2.56 vs market 2.71: gap -0.15 [FAIRLY VALUED] | +10% above the EPP floor $256 (21x FY26E $12.20) | Conservative 2-yr case: +11.5% total (+5.7%/yr) | At 23.2x FY26E the 15% hurdle price $374 sits between the BASE and BULL cases; comparable sales +1.5% in Q3 FY26, forward revenue +1% (no FY26 revenue guide, Q3 FY26 revenue ex-currency); weight-loss drugs are live and company-acknowledged; no dated evidence ties the multiple to them.",
+ "sources": [
+  {
+   "id": "MC139",
+   "published": "2026-02-24",
+   "filed": "accepted 2026-02-24 11:12 ET, during the session",
+   "title": "McDonald's Corporation FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/0000063908-26-000035.txt",
+   "supports": "history vintage FY2025 (2023-2025); segments; the 'why'"
+  },
+  {
+   "id": "MC112",
+   "published": "2021-02-23",
+   "filed": "accepted 2021-02-23 13:50 ET, during the session",
+   "title": "McDonald's Corporation FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390821000013/0000063908-21-000013.txt",
+   "supports": "history vintage FY2020 (2016-2020); segments; the 'why'"
+  },
+  {
+   "id": "MC104",
+   "published": "2020-02-26",
+   "filed": "accepted 2020-02-26 11:58 ET, during the session",
+   "title": "McDonald's Corporation FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390820000022/0000063908-20-000022.txt",
+   "supports": "history vintage FY2019 (2015-2019); segments; the 'why'"
+  },
+  {
+   "id": "MC118",
+   "published": "2022-02-25",
+   "filed": "accepted 2022-02-24 16:19 ET, after the close: counts from 2022-02-25",
+   "title": "McDonald's Corporation FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000011/0000063908-22-000011.txt",
+   "supports": "history vintage FY2021 (2017-2021); segments; the 'why'"
+  },
+  {
+   "id": "MC124",
+   "published": "2023-02-24",
+   "filed": "accepted 2023-02-24 12:34 ET, during the session",
+   "title": "McDonald's Corporation FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000012/0000063908-23-000012.txt",
+   "supports": "history vintage FY2022 (2020-2022); segments; the 'why'"
+  },
+  {
+   "id": "MC129",
+   "published": "2024-02-22",
+   "filed": "accepted 2024-02-22 12:31 ET, during the session",
+   "title": "McDonald's Corporation FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000072/0000063908-24-000072.txt",
+   "supports": "history vintage FY2023 (2021-2023); segments; the 'why'"
+  },
+  {
+   "id": "MC134",
+   "published": "2025-02-25",
+   "filed": "accepted 2025-02-25 13:19 ET, during the session",
+   "title": "McDonald's Corporation FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000012/0000063908-25-000012.txt",
+   "supports": "history vintage FY2024 (2022-2024); segments; the 'why'"
+  },
+  {
+   "id": "MC97",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-22 09:48 ET, during the session",
+   "title": "McDonald's Corporation FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390819000010/0000063908-19-000010.txt",
+   "supports": "history vintage FY2018 (2013-2018); segments; the 'why'"
+  },
+  {
+   "id": "MC138",
+   "published": "2026-02-12",
+   "filed": "accepted 2026-02-11 16:02 ET, after the close: counts from 2026-02-12",
+   "title": "McDonald's Corporation Q4 2025 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000032/0000063908-26-000032.txt",
+   "supports": "Q4 FY25 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC140",
+   "published": "2026-05-07",
+   "filed": "accepted 2026-05-07 07:01 ET, before the open",
+   "title": "McDonald's Corporation Q1 2026 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000048/0000063908-26-000048.txt",
+   "supports": "Q1 FY26 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC141",
+   "published": "2026-08-04",
+   "filed": "accepted 2026-08-04 07:01 ET, before the open",
+   "title": "McDonald's Corporation Q2 2026 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000067/0000063908-26-000067.txt",
+   "supports": "Q2 FY26 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC142",
+   "published": "2026-11-04",
+   "filed": "accepted 2026-11-04 07:01 ET, before the open",
+   "title": "McDonald's Corporation Q3 2026 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/0000063908-26-000080.txt",
+   "supports": "Q3 FY26 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC0",
+   "published": "2026-11-27",
+   "title": "Yahoo Finance daily prices, MCD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MCD/history",
+   "supports": "close $282.62 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2027, 2078 after 2026 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

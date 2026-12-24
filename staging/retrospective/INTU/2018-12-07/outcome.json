@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "INTU",
+ "as_of": "2018-12-07",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (INTU, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2019-06-07",
+   "price": 257.47,
+   "dividends": 0.94,
+   "total_return_pct": 27.6,
+   "benchmark_total_return_pct": 10.1,
+   "excess_pct": 17.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2019-12-06",
+   "price": 256.18,
+   "dividends": 1.94,
+   "total_return_pct": 27.5,
+   "benchmark_total_return_pct": 21.5,
+   "excess_pct": 5.9,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2020-12-07",
+   "price": 372.19,
+   "dividends": 4.12,
+   "total_return_pct": 85.9,
+   "benchmark_total_return_pct": 44.3,
+   "excess_pct": 41.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2021-12-07",
+   "price": 673.3,
+   "dividends": 6.57,
+   "total_return_pct": 235.8,
+   "benchmark_total_return_pct": 84.1,
+   "excess_pct": 151.8,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2020-12-07",
+   "price": 372.19
+  },
+  "low": {
+   "date": "2018-12-24",
+   "price": 182.75
+  },
+  "max_drawdown_pct": -36.3,
+  "return_to_avg_price_m12_m24_pct": 45.8
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "AI_EXPOSED",
+   "risk": 3,
+   "why": "Intuit: AI substitution has spread past TurboTax into the QuickBooks/Global Business Solutions core (JPMorgan cut to Neutral, $605 -> $331), against a reaffirmed FY2027 guide of 9-10% growth",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

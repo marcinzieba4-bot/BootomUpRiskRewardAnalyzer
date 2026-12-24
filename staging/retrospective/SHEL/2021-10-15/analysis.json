@@ -1,0 +1,267 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SHEL",
+ "company": "Royal Dutch Shell plc",
+ "as_of": "2021-10-15",
+ "price_date": "2021-10-15",
+ "price": 48.71,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Shell is an international energy company engaged in the principal aspects of the oil and gas industry and reports its business through segments.'; 'We are exposed to macroeconomic risks including fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'In the crude oil, natural gas, Oil Products and Chemicals businesses we seek to differentiate our products, but many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns and the effects of the energy transition have led and could lead to a decrease in demand and potentially affect prices for fossil fuels.' (its own FY2020 20-F); the report calls neither the business cyclical nor itself a commodity business (its one 'cyclical' is of executive pay: 'balancing cyclical performance'), though prices move its earnings; of the live themes, CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names an oil and gas producer, and the FY2020 20-F does not contain the words cloud, streaming or cryptocurrency and uses the word e-commerce only of a director's career ('the forefront of retailing and customer service, which extended in more recent years to e-commerce and the digital arena'); ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the climate risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Shell (the registry's market evidence, of 2020-08-31, is 'ExxonMobil removed from the Dow Jones Industrial Average': it does not name Shell; the FY2020 20-F says of its own shares what could happen, not that it has: 'Some groups are putting pressure on certain investors to divest their investments in fossil fuel companies. If this were to continue, it could have a material adverse effect on the price of our securities'); EV is live from 2020-01-01 and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the same report's words on electric vehicles put it on the watch list, with no dated evidence that the market prices it for Shell; shown only, no field: asset sales: 'In addition, we expect operating costs to be no higher than $35 billion and to deliver a divestment programme totalling around $4 billion a year in this period.' (FY2020 20-F); capital investment plan: 'For cash capital expenditure, we plan to spend between $19 and 22 billion per annum in the near term.' (FY2020 20-F); COVID-19: 'As a result of COVID-19, there continues to be significant uncertainty in the macroeconomic conditions with an expected negative impact on demand for oil, gas and related products.' (FY2020 20-F); emissions target: 'That is why we have set a target to become a net-zero emissions energy business by 2050, in step with society.' (FY2020 20-F); share buybacks: 'Share buybacks of $2 billion launched today which is targeted to be completed by the end of 2021.' (Q2 2021 release); refining portfolio: 'In May 2021, Shell Oil Company reached an agreement for the sale of its interest in Deer Park Refining Limited Partnership' (Q2 2021 release); Dutch climate case: 'In May 2021 the District Court in The Hague delivered its ruling in the climate change case filed against Royal Dutch Shell plc (“Shell”) by Milieudefensie (Friends of the Earth Netherlands), other NGOs and a group of private individuals.' (Q2 2021 release); results update: 'Hurricane Ida in the US Gulf of Mexico had an impact on our operations and is expected to have an aggregate adverse impact of around $400 million on Adjusted Earnings and CFFO in the third quarter 2021.' (6-K of 2021-10-07)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Shell's own FY2020 20-F names as a risk factor 'Rising climate change concerns and the effects of the energy transition have led and could lead to a decrease in demand and potentially affect prices for fossil fuels.' and says 'We also expect that actions by customers to reduce their emissions will continue to lower demand and potentially affect prices for fossil fuels, as will GHG emissions regulation through taxes, fees and/or other incentives.' Of its lower-carbon businesses: 'In New Energies, which was rebranded to Renewables and Energy Solutions in 2021, we are exploring emerging opportunities and investing in those where we believe sufficient commercial value is available.' The stock trades at 12.5x FY21E — near its own median. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Shell's reserves and refining specifically."
+   },
+   {
+    "theme": "EV",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the theme's scope names fuel retail, and Shell's own FY2020 20-F says 'Shell is the world’s largest mobility retailer, by number of sites, with almost 46,000 service stations operating in nearly 80 countries at the end of 2020.' and, of its risks, 'Government actions may also affect the prices of crude oil, natural gas, oil products and chemicals. This could happen, for example, if governments promote the sale of lower-carbon electric vehicles or even prohibit future sales of new diesel or gasoline vehicles, such as the prohibition in the United Kingdom (UK) that is expected to come into force in 2030.' Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric vehicles into Shell's fuel sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Shell is an international energy company engaged in the principal aspects of the oil and gas industry and reports its business through segments.'; 'We are exposed to macroeconomic risks including fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'In the crude oil, natural gas, Oil Products and Chemicals businesses we seek to differentiate our products, but many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns and the effects of the energy transition have led and could lead to a decrease in demand and potentially affect prices for fossil fuels.' (its own FY2020 20-F); the report calls neither the business cyclical nor itself a commodity business (its one 'cyclical' is of executive pay: 'balancing cyclical performance'), though prices move its earnings; of the live themes, CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names an oil and gas producer, and the FY2020 20-F does not contain the words cloud, streaming or cryptocurrency and uses the word e-commerce only of a director's career ('the forefront of retailing and customer service, which extended in more recent years to e-commerce and the digital arena'); ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the climate risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Shell (the registry's market evidence, of 2020-08-31, is 'ExxonMobil removed from the Dow Jones Industrial Average': it does not name Shell; the FY2020 20-F says of its own shares what could happen, not that it has: 'Some groups are putting pressure on certain investors to divest their investments in fossil fuel companies. If this were to continue, it could have a material adverse effect on the price of our securities'); EV is live from 2020-01-01 and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the same report's words on electric vehicles put it on the watch list, with no dated evidence that the market prices it for Shell; shown only, no field: asset sales: 'In addition, we expect operating costs to be no higher than $35 billion and to deliver a divestment programme totalling around $4 billion a year in this period.' (FY2020 20-F); capital investment plan: 'For cash capital expenditure, we plan to spend between $19 and 22 billion per annum in the near term.' (FY2020 20-F); COVID-19: 'As a result of COVID-19, there continues to be significant uncertainty in the macroeconomic conditions with an expected negative impact on demand for oil, gas and related products.' (FY2020 20-F); emissions target: 'That is why we have set a target to become a net-zero emissions energy business by 2050, in step with society.' (FY2020 20-F); share buybacks: 'Share buybacks of $2 billion launched today which is targeted to be completed by the end of 2021.' (Q2 2021 release); refining portfolio: 'In May 2021, Shell Oil Company reached an agreement for the sale of its interest in Deer Park Refining Limited Partnership' (Q2 2021 release); Dutch climate case: 'In May 2021 the District Court in The Hague delivered its ruling in the climate change case filed against Royal Dutch Shell plc (“Shell”) by Milieudefensie (Friends of the Earth Netherlands), other NGOs and a group of private individuals.' (Q2 2021 release); results update: 'Hurricane Ida in the US Gulf of Mexico had an impact on our operations and is expected to have an aggregate adverse impact of around $400 million on Adjusted Earnings and CFFO in the third quarter 2021.' (6-K of 2021-10-07). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.21x; +4% to EPP floor; model-vs-market gap +1.97; conservative 2yr +252%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.21,
+  "ratio_b_fmt": "0.21x",
+  "epp": 46.8,
+  "epp_gap_pct": 4.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.8,
+  "sca": 0.275,
+  "adj_composite": 3.075,
+  "market_composite": 1.1,
+  "adj_gap": 1.97,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 251.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.45,
+    "pe": 8.2,
+    "price": 12,
+    "desc": "EPS -39.0%/yr (worst year FY11-FY19 ex-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 13.16,
+    "pe": 13.7,
+    "price": 180,
+    "desc": "EPS +83.7%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 13.16,
+    "pe": 17.0,
+    "price": 224,
+    "desc": "EPS +83.7%/yr (FY11-FY19 ex-FY15 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 18.83,
+    "pe": 40.9,
+    "price": 770,
+    "desc": "EPS +119.7%/yr (best 2-yr run FY11-FY19 ex-FY15); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 4.1,
+   "adj_gap": 1.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 251.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 4.1,
+   "adj_gap": 1.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 251.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.29,
+   "epp_gap_pct": 4.1,
+   "adj_gap": 1.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 251.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.2,
+   "epp_gap_pct": 4.1,
+   "adj_gap": 1.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 251.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 4.1,
+   "adj_gap": 1.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 251.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 4.1,
+   "adj_gap": 2.27,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 251.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -16.7,
+   "adj_gap": 2.17,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 251.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 4.1,
+   "adj_gap": 1.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 251.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "RDS.A (retrospective, 2021-10-15) ◉ BUY — Ratio B 0.21x (75.4% downside to Bear $12 / +359.9% upside to Bull $224) | Adj composite 3.07 vs market 1.10: gap +1.97 [UNDERVALUED] | +4% above the EPP floor $47 (12x FY21E $3.90) | Conservative 2-yr case: +251.9% total (+125.9%/yr) | At 12.5x FY21E the 15% hurdle price $64 sits at or below the BASE case; oil-equivalent production -3.7% in Q2 2021, forward revenues +86.2% (no Q3 2021 revenue guide, Q2 2021 revenue as reported); the energy transition and electric vehicles are live and company-acknowledged; no dated evidence ties the multiple to either.",
+ "sources": [
+  {
+   "id": "RS166",
+   "published": "2021-03-11",
+   "title": "Royal Dutch Shell FY2020 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696521000025/rdsa-20201231.htm",
+   "filed": "2021-03-11 06:35 ET, before the open",
+   "supports": "FY2020 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS153",
+   "published": "2020-03-12",
+   "title": "Royal Dutch Shell FY2019 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696520000014/royaldutchshell20-f2019.htm",
+   "filed": "2020-03-12 08:10 ET, before the open",
+   "supports": "FY2019 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS143",
+   "published": "2019-03-14",
+   "title": "Royal Dutch Shell FY2018 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459019007740/rdsa-20f_20181231.htm",
+   "filed": "2019-03-14 14:01 ET, during the session",
+   "supports": "FY2018 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS132",
+   "published": "2018-03-15",
+   "title": "Royal Dutch Shell FY2017 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459018005735/rdsa-20f_20171231.htm",
+   "filed": "2018-03-15 09:42 ET, during the session",
+   "supports": "FY2017 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS120",
+   "published": "2017-03-09",
+   "title": "Royal Dutch Shell FY2016 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459017003822/rdsa-20f_20161231.htm",
+   "filed": "2017-03-09 14:28 ET, during the session",
+   "supports": "FY2016 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS109",
+   "published": "2016-03-10",
+   "title": "Royal Dutch Shell FY2015 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516499117/d943478d20f.htm",
+   "filed": "2016-03-10 06:38 ET, before the open",
+   "supports": "FY2015 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS165",
+   "published": "2021-02-04",
+   "title": "Royal Dutch Shell Q4 2020 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696521000004/q42020exhibit992.htm",
+   "filed": "2021-02-04 07:49 ET, before the open",
+   "supports": "Q4 2020 results, volumes, capital investment"
+  },
+  {
+   "id": "RS168",
+   "published": "2021-04-29",
+   "title": "Royal Dutch Shell Q1 2021 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696521000032/q12021exhibit992.htm",
+   "filed": "2021-04-29 06:06 ET, before the open",
+   "supports": "Q1 2021 results, volumes, capital investment, interim dividend"
+  },
+  {
+   "id": "RS170",
+   "published": "2021-07-29",
+   "title": "Royal Dutch Shell Q2 2021 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696521000043/rdsa-20210630_d2.htm",
+   "filed": "2021-07-29 06:19 ET, before the open",
+   "supports": "Q2 2021 results, volumes, capital investment"
+  },
+  {
+   "id": "RS171",
+   "published": "2021-07-29",
+   "title": "Royal Dutch Shell Q2 2021 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321005233/f6k_072921.htm",
+   "filed": "2021-07-29 06:35 ET, before the open",
+   "supports": "the Q2 2021 interim dividend per share"
+  },
+  {
+   "id": "RS172",
+   "published": "2021-10-07",
+   "title": "Royal Dutch Shell, update on the third quarter 2021 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321006891/f6k_100721.htm",
+   "filed": "2021-10-07 07:12 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  {
+   "id": "C0",
+   "published": "2021-10-15",
+   "title": "Yahoo Finance daily prices, the NYSE: RDS.A history and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SHEL/history",
+   "supports": "close $48.71 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY15 ex-FY20 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2030, 2050 after 2021 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

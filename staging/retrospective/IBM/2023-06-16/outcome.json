@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "IBM",
+ "as_of": "2023-06-16",
+ "computed": "2026-12-02",
+ "data_source": "Yahoo Finance daily closes + dividends (IBM, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2023-12-15",
+   "price": 162.23,
+   "dividends": 3.32,
+   "total_return_pct": 20.4,
+   "benchmark_total_return_pct": 7.6,
+   "excess_pct": 12.8,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2024-06-14",
+   "price": 169.21,
+   "dividends": 6.65,
+   "total_return_pct": 27.9,
+   "benchmark_total_return_pct": 24.7,
+   "excess_pct": 3.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2025-06-16",
+   "price": 281.83,
+   "dividends": 13.34,
+   "total_return_pct": 114.7,
+   "benchmark_total_return_pct": 39.9,
+   "excess_pct": 74.8,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2026-06-16",
+   "price": 270.81,
+   "dividends": 20.07,
+   "total_return_pct": 111.6,
+   "benchmark_total_return_pct": 75.2,
+   "excess_pct": 36.4,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2025-06-16",
+   "price": 281.83
+  },
+  "low": {
+   "date": "2023-06-23",
+   "price": 129.43
+  },
+  "max_drawdown_pct": -16.9,
+  "return_to_avg_price_m12_m24_pct": 64.1
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "AI_EXPOSED",
+   "risk": 3,
+   "why": "IBM: consulting + software + mainframe; consulting is the AI-deflation exposure",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

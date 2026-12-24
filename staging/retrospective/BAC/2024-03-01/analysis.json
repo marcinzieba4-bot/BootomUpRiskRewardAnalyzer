@@ -1,0 +1,215 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BAC",
+ "company": "Bank of America Corporation",
+ "as_of": "2024-03-01",
+ "price_date": "2024-03-01",
+ "price": 34.35,
+ "methodology": "INTERNAL DRAFT: original dated earnings exhibits, release inventory incomplete; house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with Bank of America's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Draft bank franchise classification. Issuer and theme evidence reviews are pending.",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Draft bank franchise classification. Issuer and theme evidence reviews are pending.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.66x; +24% to EPP floor; model-vs-market gap -0.72; conservative 2yr +4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.66,
+  "ratio_b_fmt": "0.66x",
+  "epp": 27.72,
+  "epp_gap_pct": 23.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.35,
+  "sca": 0.075,
+  "adj_composite": 1.425,
+  "market_composite": 2.15,
+  "adj_gap": -0.72,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 4.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.42,
+    "pe": 9.4,
+    "price": 13.35,
+    "desc": "EPS -32.0%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.64,
+    "pe": 11.8,
+    "price": 31.15,
+    "desc": "EPS -7.5%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.8,
+    "pe": 13.8,
+    "price": 66.24,
+    "desc": "EPS +24.8%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.93,
+    "pe": 18.4,
+    "price": 201.11,
+    "desc": "EPS +88.4%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.66,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.96,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -0.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.66,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.66,
+   "epp_gap_pct": -7.1,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.66,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "BAC (retrospective, 2024-03-01) ◉ BUY — Ratio B 0.66x (61.1% downside to Bear $13.35 / +92.8% upside to Bull $66.24) | Adj composite 1.43 vs market 2.15: gap -0.72 [OVERVALUED] | +24% above the EPP floor $27.72 (9x FY24E $3.08) | Conservative 2-yr case: +4.4% total (+2.2%/yr) | At 11.2x FY24E the 15% hurdle price $45.43 sits between the BASE and BULL cases; revenue -10.5% YoY in Q4 FY23, forward revenues -10.5% (Q4 FY23 reported revenue growth (draft guidance unavailable)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BAC8K20240112",
+   "published": "2024-01-16",
+   "title": "BAC Form 8-K Exhibit 99.1 of 2024-01-12",
+   "url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2023-Q4/bac-4q23-press-release.html",
+   "source_date_url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/data/backfill_provenance.csv",
+   "supports": "Original preliminary consolidated GAAP operating, credit and capital tables; accession 0000070858-24-000011; report dated 2024-01-12, used from the following session"
+  },
+  {
+   "id": "BAC10K20190226",
+   "published": "2019-02-27",
+   "title": "BAC Form 10-K filed 2019-02-26",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2019-02-26.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-19-000012; archive SEC acceptance 16:38:01 Eastern, effective next trading session",
+   "acceptance_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858/filings.tsv"
+  },
+  {
+   "id": "BAC8K20210119",
+   "published": "2021-01-20",
+   "title": "BAC Form 8-K Exhibit 99.1 of 2021-01-19",
+   "url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2020-Q4/bac-4q20-press-release.html",
+   "source_date_url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/data/backfill_provenance.csv",
+   "supports": "Original preliminary consolidated GAAP operating, credit and capital tables; accession 0000070858-21-000004; report dated 2021-01-19, used from the following session"
+  },
+  {
+   "id": "BAC8K20220119",
+   "published": "2022-01-20",
+   "title": "BAC Form 8-K Exhibit 99.1 of 2022-01-19",
+   "url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2021-Q4/bac-4q21-press-release.html",
+   "source_date_url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/data/backfill_provenance.csv",
+   "supports": "Original preliminary consolidated GAAP operating, credit and capital tables; accession 0000070858-22-000009; report dated 2022-01-19, used from the following session"
+  },
+  {
+   "id": "BAC8K20230113",
+   "published": "2023-01-17",
+   "title": "BAC Form 8-K Exhibit 99.1 of 2023-01-13",
+   "url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2022-Q4/bac-4q22-press-release.html",
+   "source_date_url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/data/backfill_provenance.csv",
+   "supports": "Original preliminary consolidated GAAP operating, credit and capital tables; accession 0000070858-23-000005; report dated 2023-01-13, used from the following session"
+  },
+  {
+   "id": "BAC8K20231017",
+   "published": "2023-10-18",
+   "title": "BAC Form 8-K Exhibit 99.1 of 2023-10-17",
+   "url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2023-Q3/bac-3q23-press-release.html",
+   "source_date_url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/data/backfill_provenance.csv",
+   "supports": "Original preliminary consolidated GAAP operating, credit and capital tables; accession 0000070858-23-000264; report dated 2023-10-17, used from the following session"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-03-01",
+   "title": "Yahoo Finance daily prices, BAC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BAC/history",
+   "supports": "close $34.35 as traded on AS_OF (share basis of the available filings), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2014-03-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-09"
+}

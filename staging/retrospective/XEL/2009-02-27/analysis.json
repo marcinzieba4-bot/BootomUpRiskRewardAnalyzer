@@ -1,0 +1,263 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "XEL",
+ "company": "Xcel Energy Inc.",
+ "as_of": "2009-02-27",
+ "price_date": "2009-02-27",
+ "price": 17.74,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric and gas utility signals with Xcel Energy's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Xcel Energy is a public utility holding company. In 2007, Xcel Energy continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in 8 states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2007 10-K's own words; no FY2006-FY2007 10-K uses the word cyclical, so DURABLE); no disruption theme in the registry is live for a utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Xcel Energy is a public utility holding company. In 2007, Xcel Energy continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in 8 states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2007 10-K's own words; no FY2006-FY2007 10-K uses the word cyclical, so DURABLE); no disruption theme in the registry is live for a utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 1.06x; -9% to EPP floor; model-vs-market gap +0.75; conservative 2yr +38%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 1.06,
+  "ratio_b_fmt": "1.06x",
+  "epp": 19.5,
+  "epp_gap_pct": -9.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.65,
+  "sca": 0.188,
+  "adj_composite": 3.038,
+  "market_composite": 2.29,
+  "adj_gap": 0.75,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 38.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.81,
+    "pe": 11.4,
+    "price": 9,
+    "desc": "EPS -26.7%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.53,
+    "pe": 15.1,
+    "price": 23,
+    "desc": "EPS +0.9%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.53,
+    "pe": 16.9,
+    "price": 26,
+    "desc": "EPS +0.9%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.17,
+    "pe": 19.3,
+    "price": 42,
+    "desc": "EPS +20.2%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.06,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 0.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 38.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.55,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 1.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.04,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 38.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.84,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 0.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 38.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.2,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 38.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.06,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 38.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.06,
+   "epp_gap_pct": -26.1,
+   "adj_gap": 0.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 38.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.06,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 1.07,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 38.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "XEL (retrospective, 2009-02-27) ◎ ACCUMULATE — Ratio B 1.06x (49.3% downside to Bear $9 / +46.6% upside to Bull $26) | Adj composite 3.04 vs market 2.29: gap +0.75 [UNDERVALUED] | -9% above the EPP floor $20 (13x FY09E $1.50) | Conservative 2-yr case: +38.0% total (+19.0%/yr) | At 11.8x FY09E the 15% hurdle price $23 sits between the BASE and BULL cases; retail electric sales +1.3% and operating margin +193.0bp in Q4 2008, forward revenues +4% (no FY09 revenue guide, Q4 2008 revenue growth (the release's income statement)); no theme in the registry is live for an electric and gas utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "XE9",
+   "published": "2008-02-21",
+   "filed": "accepted 2008-02-20 17:28 ET, after the close: counts from 2008-02-21",
+   "title": "Xcel Energy Inc. FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000104746908001516/0001047469-08-001516.txt",
+   "supports": "history vintage FY2007; the 'why'"
+  },
+  {
+   "id": "XE3",
+   "published": "2003-04-01",
+   "filed": "accepted 2003-03-31 17:10 ET, after the close: counts from 2003-04-01",
+   "title": "Xcel Energy Inc. FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000095013403005065/0000950134-03-005065.txt",
+   "supports": "1998's EPS from continuing operations, revenue and diluted shares (the latest filing reporting the year); rule T: the selected data's changes of 1999 (Item 6: 1998-2002) and retail electric sales of 2001 (Item 1: 2000-2002)"
+  },
+  {
+   "id": "XE4",
+   "published": "2004-03-16",
+   "filed": "accepted 2004-03-15 17:27 ET, after the close: counts from 2004-03-16",
+   "title": "Xcel Energy Inc. FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000095013404003528/0000950134-04-003528.txt",
+   "supports": "1999's EPS from continuing operations (NRG Energy in discontinued operations), revenue and diluted shares; rule T: the selected data's changes of 2000 (Item 6: 1999-2003) and retail electric sales of 2002 (Item 1: 2001-2003); NRG's 2003 divestiture"
+  },
+  {
+   "id": "XE5",
+   "published": "2005-03-04",
+   "filed": "accepted 2005-03-03 20:30 ET, after the close: counts from 2005-03-04",
+   "title": "Xcel Energy Inc. FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465905009425/0001104659-05-009425.txt",
+   "supports": "2000's EPS from continuing operations, revenue and diluted shares; rule T: the selected data's changes of 2001 (Item 6: 2000-2004) and retail electric sales of 2003 (Item 1: 2002-2004)"
+  },
+  {
+   "id": "XE6",
+   "published": "2006-02-27",
+   "filed": "accepted 2006-02-24 21:48 ET, after the close: counts from 2006-02-27",
+   "title": "Xcel Energy Inc. FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465906012011/0001104659-06-012011.txt",
+   "supports": "2001's EPS from continuing operations, revenue and diluted shares; rule T: the selected data's changes of 2002 (Item 6: 2001-2005) and retail electric sales of 2004 (Item 1: 2003-2005)"
+  },
+  {
+   "id": "XE8",
+   "published": "2007-12-14",
+   "filed": "accepted 2007-12-13 17:06 ET, after the close: counts from 2007-12-14",
+   "title": "Xcel Energy Inc. 8-K/A of 2007-12-13 (Items 6-8 of the FY2006 10-K restated, PSRI in continuing operations)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465907088750/0001104659-07-088750.txt",
+   "supports": "history vintage FY2006 (2002-2006 restated; equal to the FY2006 10-K's selected data); rule T: the selected data's changes of 2003-2006"
+  },
+  {
+   "id": "XE12",
+   "published": "2009-01-29",
+   "filed": "accepted 2009-01-29 08:30 ET, before the open",
+   "title": "Xcel Energy 2008 year end earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465909004826/0001104659-09-004826.txt",
+   "supports": "the Q4 2008 print; FY2008's ongoing EPS ($1.45)"
+  },
+  {
+   "id": "XE15",
+   "published": "2008-01-30",
+   "filed": "accepted 2008-01-30 07:15 ET, before the open",
+   "title": "Xcel Energy Q4 2007 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465908005582/0001104659-08-005582.txt",
+   "supports": "the Q4 2007 print"
+  },
+  {
+   "id": "XE16",
+   "published": "2008-05-01",
+   "filed": "accepted 2008-05-01 07:32 ET, before the open",
+   "title": "Xcel Energy Q1 2008 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465908028648/0001104659-08-028648.txt",
+   "supports": "the Q1 2008 print"
+  },
+  {
+   "id": "XE17",
+   "published": "2008-07-31",
+   "filed": "accepted 2008-07-31 06:59 ET, before the open",
+   "title": "Xcel Energy Q2 2008 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465908048754/0001104659-08-048754.txt",
+   "supports": "the Q2 2008 print"
+  },
+  {
+   "id": "XE18",
+   "published": "2008-10-23",
+   "filed": "accepted 2008-10-23 07:30 ET, before the open",
+   "title": "Xcel Energy Q3 2008 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465908065335/0001104659-08-065335.txt",
+   "supports": "the Q3 2008 print"
+  },
+  {
+   "id": "XE7",
+   "published": "2007-02-23",
+   "filed": "accepted 2007-02-23 06:37 ET, before the open",
+   "title": "Xcel Energy Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465907013272/0001104659-07-013272.txt",
+   "supports": "rule T: retail electric sales of 2005 and 2006 (Item 1: 2004-2006); the FY2006 vintage's words (Items 1, 1A and 5: the 8-K/A of 2007-12-13 restates only Items 6-8)"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-02-27",
+   "title": "Yahoo Finance daily prices, Xcel Energy Inc. common stock (NYSE: XEL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/XEL/history",
+   "supports": "close $17.74 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1999-03-01"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

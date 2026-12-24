@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "GS",
+ "as_of": "2020-08-14",
+ "computed": "2026-12-09",
+ "data_source": "Yahoo Finance daily closes + dividends (GS, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2021-02-12",
+   "price": 306.32,
+   "dividends": 2.5,
+   "total_return_pct": 48.5,
+   "benchmark_total_return_pct": 17.4,
+   "excess_pct": 31.1,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2021-08-13",
+   "price": 410.78,
+   "dividends": 5.0,
+   "total_return_pct": 99.9,
+   "benchmark_total_return_pct": 34.0,
+   "excess_pct": 65.9,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2022-08-12",
+   "price": 353.82,
+   "dividends": 13.0,
+   "total_return_pct": 76.4,
+   "benchmark_total_return_pct": 30.2,
+   "excess_pct": 46.1,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2023-08-14",
+   "price": 337.74,
+   "dividends": 23.0,
+   "total_return_pct": 73.5,
+   "benchmark_total_return_pct": 38.4,
+   "excess_pct": 35.1,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2021-11-02",
+   "price": 423.85
+  },
+  "low": {
+   "date": "2020-09-23",
+   "price": 186.12
+  },
+  "max_drawdown_pct": -34.0,
+  "return_to_avg_price_m12_m24_pct": 71.1
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}

@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  HON  ·  Honeywell International Inc.  ·  $174.38  ·  RETROSPECTIVE as of 2020-10-09
+  Signal: ✕ AVOID   Ratio B: 4.47x   Adj gap: -2.48  [OVERVALUED]
+  Point-in-time: 22 sources, latest published 2020-10-09; latest print Q2 2020 (Jul 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace                 $    11.4  $  11.4  $  11.7      +0.0      +0.3
+    -9.3% revenues in FY19
+  Honeywell Building Techn  $     4.6  $   4.6  $   4.8      +0.0      +0.2
+    -38.5% revenues in FY19
+  Performance Materials an  $     8.8  $   8.8  $   9.0      +0.0      +0.2
+    +1.5% revenues in FY19
+  Safety and Productivity   $     4.9  $   4.9  $   5.1      +0.0      +0.2
+    -3.7% revenues in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    29.7  $  29.7  $  30.6      +0.0      +0.9
+  FY2020E = FY19 $36.71B × (1 − 19.1%: the Q2 2020 sales growth (no FY20 guide), applied to the year); split pro rata to FY19 segment net sales (FY2019 10-K segment note)
+  Q2 2020 (Jul 24): net sales $7.48B -19.1%; Aerospace -27.5%, Automation and Control Solutions -9.5%;
+  segment margin 18.52% (-279.0bp); pre-tax margin 16.30% (-514.0bp); EPS $1.53 vs $2.10
+  Activity: net sales $7,477M vs $9,243M a year earlier; Aerospace $2,543M vs $3,508M, Honeywell Building Technologies plus Safety and Productivity Solutions $2,716M vs $3,000M (the realigned Automation and Control Solutions: 'Honeywell also announced today that it is realigning its ACS business segment into two new segments: Home and Building Technologies (HBT) and Safety and Productivity Solutions (SPS).'; Home and Building Technologies without the Homes business is Honeywell Building Technologies: 'the spin-offs of the former Transportation Systems business (formerly in Aerospace) and the former Homes and ADI Global Distribution business (formerly in Honeywell Building Technologies)'); total segment profit $1,385M vs $1,970M, income before taxes $1,219M vs $1,982M; cash and cash equivalents $13,778M at the quarter's end; EPS diluted $1.53 vs $2.10
+  FY20 guide (Q4 2019 release, Q1 2020 release): no EPS range in numbers; no sales guide in numbers; no margin guide in numbers; Q1 2020 release: 'Due to the evolving nature of the COVID-19 pandemic and related supply chain and market disruptions, Honeywell announced that it has temporarily suspended its full-year financial guidance until the economic impact of COVID-19 stabilizes.' (the full-year guidance suspended ('Suspended Full Year Guidance Due to Uncertainty Related to the COVID-19 Pandemic'): no FY2020 field stands from this release until a later one states one)
+
+  FY2020E EPS check:  $29.7B × 20.6% pre-tax × (1−17.6%) ÷ 0.708B  =  $7.12  (FY2020E: the guide suspended (Q1 2020 release), FY19's $8.16 stands)
+  FY2022E BEAR check: $29.7B × 20.6% ÷ 0.698B  =  $7.23  (scenario $8.16)
+  FY2022E BULL check: $30.6B × 21.0% ÷ 0.698B  =  $7.59  (scenario $10.19)
+  Every 1pp of pre-tax margin ≈ $0.35 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace sales growth             -17.0%   ≥-8.0%    ≥1.0%   ≥18.0%    -27.5%  ⚠ BEAR  █░░░
+  Automation & Control sales         -13.0%   ≥-3.0%    ≥7.0%   ≥21.0%     -9.5%  ⚠ BEAR  █░░░
+  Net sales growth                   -16.0%   ≥-6.0%    ≥5.0%   ≥13.0%    -19.1%  ⚠ BEAR  █░░░
+  Segment margin change             -650.0bp  ≥-290.0bp  ≥70.0bp  ≥150.0bp  -279.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -2280.0bp  ≥-1140.0bp  ≥10.0bp  ≥1130.0bp  -514.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   3.73 / 4.00  (back-solved from $174 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.25  →  Gap -2.48  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 net sales -12.2%, segment margin 21.08%; Q2 segment margin 18.52% (-279bp YoY), Aerospace sales -27.5%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.4x FY20E vs a 17.0x 10-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q2 2020 sales growth (no FY20 guide) -19.1% vs a 3.1% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY19 free cash flow $6.06B, dividend $3.60 a year, repurchases of common stock $4,400M in 2019 (FY2019 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Aerospace sales growth              -27.5%    -17.0%  +10.5%  Flying hours, OE builds and defense b…
+  Automation & Control sales           -9.5%    -13.0%   -3.5%  Construction and industrial spending …
+  Net sales growth                    -19.1%    -16.0%   +3.1%  Autos, chemicals and aerospace turn t…
+  Segment margin change             -279.0bp  -650.0bp  -371.0bp  Volume falls faster than costs
+  Pre-tax margin change             -514.0bp  -2280.0bp  -1766.0bp  Repositioning, asbestos and interest …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$112  (model)  /  $109 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: Net sales growth went from -4.7% (Q1 2020) to -19.1% (Q2 2020);
+  the bear case needs Aerospace (-27.5% now) and Automation and Control
+  (-9.5% now) to give way as well. Aerospace aftermarket, building controls and process automation carry the base;
+  specialty materials, UOP and warehouse automation swing with chemicals, refining and capex.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.16  (FY2020E: the guide suspended (Q1 2020 release), FY19's $8.16 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2010 15.2x, 2011 10.4x, 2012 11.8x, 2013 13.0x, 2014 15.3x, 2015 15.0x, 2016 14.6x, 2017 16.2x, 2018 15.6x, 2019 15.9x, 2020 12.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $122/share
+  Current $174 vs Updated EPP $122:  +42%  ⚠ far above floor — large drawdown room
+  Bear $109 vs Updated EPP $122:  -11%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Aerospace sales growth                      -8.0      +19.5   BASE floor (vs -28 now)
+  Automation & Control sales                  -3.0       +6.5   BASE floor (vs -10 now)
+  Net sales growth                            -6.0      +13.1   BASE floor (vs -19 now)
+  Segment margin change                     -290.0      -11.0   BASE floor (vs -279 now)
+  Pre-tax margin change                    -1140.0     -626.0   BASE floor (vs -514 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.16 × (1+0.0%)² = $8.16
+  At 17x P/E (conservative):  $139/share
+  + Cumul. dividends (2yr):  +$7.42/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $139  (▼36 from $174)
+  Conservative total return:  -16% over 2yr  = -8%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (21.4x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2022E EPS of $9.82,
+  i.e. 9.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $101.08  –  $184.06  (at 88th pct of range)
+  Annual dividend:      $3.60/share  (yield 2.1%)
+  Realized vol (1yr):   44% annualized
+  Beta vs broad market: 1.07
+  1-sigma range (1yr):  $99  –  $250  ($174 ± 44%)
+  2-sigma range (1yr):  $23  –  $326
+  ────────────────────────────────────────────────────────────
+  Bear $109 requires:  ~0.9σ price move  (within normal vol range)
+  A diversified industrial whose 10-K calls no business cyclical with a 1.1 beta: the stock is +68% off its March
+  low while Net sales growth went from -4.7% (Q1 2020) to -19.1% (Q2 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        8.16  13.4x  $    109    57.2%      1.3%   +55.9pp  EPS +0.0%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        5.44  17.0x  $     92    31.9%      4.5%   +27.4pp  EPS -18.4%/yr (Q2 sales YoY + margin + buyback); P/E at its 10-yr median
+  BULL       10.19  18.5x  $    189     9.1%     15.8%    -6.7pp  EPS +11.8%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      12.19  20.4x  $    249     1.7%     78.4%   -76.6pp  EPS +22.2%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $113  /  Market EV: $231  /  Current: $174
+  Conservative EV (2yr, ④): $139 + $7.42 divs = $146 total value
+  Downside (→ Bear $109): 37.5%   Upside (→ Bull $189): 8.4%   Ratio B 4.47x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $174 the market needs $231 in two years —
+  above the BULL case. That is a market composite of 3.73 against a model
+  read of 1.25: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       4.47x     +42%    -2.48  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.44x     +42%    -2.14  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +42%    -2.55  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.13x     +42%    -2.36  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          7.93x     +42%    -2.52  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             4.47x     +42%    -2.18  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 4.47x     +19%    -2.38  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    4.47x     +42%    -2.16  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — the next read on Aerospace (-27.5% now) and Automation and Control (-9.5% now)
+  (2) Margins — segment -279.0bp and pre-tax -514.0bp in Q2 2020: volume, pricing and repositioning charges
+  (3) A numeric FY20 EPS guide — none yet
+  (4) Repositioning and other charges — the gap between segment margin 18.52% and pre-tax margin 16.30% in Q2 2020: where repositioning, environmental and asbestos charges land
+  (5) Capital return at 21x — repurchases of common stock $4,400M in 2019 (FY2019 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $122  |  ADD below ~$78  |  TRIM above $189
+════════════════════════════════════════════════════════════════════════
+

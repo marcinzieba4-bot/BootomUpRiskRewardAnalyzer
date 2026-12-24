@@ -1,0 +1,159 @@
+
+════════════════════════════════════════════════════════════════════════
+  ETN  ·  Eaton Corporation plc  ·  $60.30  ·  RETROSPECTIVE as of 2013-04-12
+  Signal: ✕ AVOID   Ratio B: 2.90x   Adj gap: -0.99  [OVERVALUED]
+  Point-in-time: 6 sources, latest published 2013-04-12; latest print Q4 FY12 (2013-02-05)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E net sales, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electrical Americas       $     6.4  $   6.4  $   7.6      +0.0      +1.2
+    +7.8% sales in FY12
+  Electrical Rest of World  $     3.9  $   3.9  $   4.6      +0.0      +0.7
+    -8.5% sales in FY12
+  Cooper                    $     0.7  $   0.7  $   0.8      +0.0      +0.1
+    new in FY12 (no prior year)
+  Hydraulics                $     4.2  $   4.2  $   5.0      +0.0      +0.8
+    +4.4% sales in FY12
+  Aerospace                 $     2.4  $   2.4  $   2.9      +0.0      +0.5
+    +4.3% sales in FY12
+  Truck                     $     3.3  $   3.3  $   3.9      +0.0      +0.6
+    -12.7% sales in FY12
+  Automotive                $     2.3  $   2.3  $   2.7      +0.0      +0.4
+    -8.1% sales in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    23.2  $  23.2  $  27.5      +0.0      +4.3
+  FY2013E = FY12 $16.31B × (1 + 42.0%: FY13 net sales outlook 42% (FY2012 10-K)); split pro rata to FY12 segment net sales, $M (ET47)
+  Q4 FY12 (2013-02-05): net sales $4.33B +7.4%, organic -6.0%;
+  operating margin 6.00% (-411.6bp); pre-tax margin 2.03% (-763.9bp); EPS $0.46 vs $1.07 (-57.0%), continuing operations
+  Segment sales: Electrical Americas +2.9%, Electrical Rest of World +1.7%, Cooper $470M (new), Hydraulics -1.7%, Aerospace +0.9%, Truck -25.9%, Automotive -7.8%; end markets -5%; acquisition integration charges and transaction costs $137M after tax vs $4M
+  FY13 guide: net income per share $3.82-4.22 (Q4 FY12 release); operating earnings per share $4.05-4.45 before integration charges (Q4 FY12 release), shown only; end markets 2% to 3% (FY2012 10-K); outgrowing them by $492M (FY2012 10-K, derived); net sales 42% with deals and currency (FY2012 10-K), the segment bridge only
+
+  FY2013E EPS check:  $23.2B × 7.7% pre-tax × (1−2.5%) ÷ 0.384B  =  $4.51  (FY2013E: the Q4 FY12 release's $3.82-4.22 (operating earnings of $4.05 to $4.45 less $0.23 of integration charges: $145M before tax, taxed as the release's own charges are ($222M before tax, $167M after), over 467.8M diluted shares with those issued for Cooper (ET45)), midpoint $4.02)
+  FY2015E BEAR check: $23.2B × 7.7% ÷ 0.398B  =  $4.37  (scenario $0.49)
+  FY2015E BULL check: $27.5B × 8.1% ÷ 0.398B  =  $5.44  (scenario $5.11)
+  Every 1pp of pre-tax margin ≈ $0.59 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic sales growth               -24.0%  ≥-10.0%    ≥5.0%   ≥12.0%     -6.0%  ◦ BASE  ██░░
+  EPS growth                        -137.0%  ≥-54.0%   ≥30.0%   ≥73.0%    -57.0%  ⚠ BEAR  █░░░
+  Net sales growth                   -35.0%  ≥-12.0%   ≥10.0%   ≥26.0%     +7.4%  ◦ BASE  ██░░
+  Operating margin change           -580.0bp  ≥-300.0bp  ≥-30.0bp  ≥240.0bp  -411.6bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -1130.0bp  ≥-520.0bp  ≥90.0bp  ≥370.0bp  -763.9bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.50 / 4.00
+  Market composite:   2.43 / 4.00  (back-solved from $60 + 15% hurdle)
+  SCA adjustment:    -0.06  ·  EPP-distance adj +0.00  →  Adj composite 1.44  →  Gap -0.99  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 net sales +1.6%, Electrical Americas +7.8%, Electrical Rest of World -8.5%, Cooper new, Hydraulics +4.4%, Aerospace +4.3%, Truck -12.7%, Automotive -8.1%; Q4 FY12 organic sales -6%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.0x FY13E vs a 13.7x 10-yr median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
+    -  Growth vs own history: FY13 organic growth outlook +5-6% vs a 13.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Net debt $9.73B at December 31, 2012 (borrowings less cash and short-term investments), dividend $1.68 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic sales growth                 -6.0%    -24.0%  -18.0%  End markets fall together worldwide
+  EPS growth                          -57.0%   -137.0%  -80.0%  Lost volume outruns the cost actions
+  Net sales growth                     +7.4%    -35.0%  -42.4%  Volume and a stronger dollar both cut
+  Operating margin change           -411.6bp  -580.0bp  -168.4bp  Volume and materials squeeze the margin
+  Pre-tax margin change             -763.9bp  -1130.0bp  -366.1bp  Integration and severance costs weigh
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers an industrial
+
+  Bear composite:  1.00  →  Bear scenario price: ~$24  (model)  /  $6 (defined)
+  Bear probability (proxy model):  53.1%
+
+  KEY TRIGGER: Organic sales growth went from -2.0% (Q3 FY12) to -6.0% (Q4 FY12);
+  the bear case needs EPS growth (-57.0% now) and the pre-tax margin
+  (-763.9bp now) to give way as well. Seven segments sell
+  to different end markets: the bear needs most of them to fall together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.02  (FY2013E: the Q4 FY12 release's $3.82-4.22 (operating earnings of $4.05 to $4.45 less $0.23 of integration charges: $145M before tax, taxed as the release's own charges are ($222M before tax, $167M after), over 467.8M diluted shares with those issued for Cooper (ET45)), midpoint $4.02)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2003 16.1x, 2004 13.3x, 2005 11.2x, 2006 10.7x, 2007 11.6x, 2008 6.0x, 2009 13.3x, 2010 11.2x, 2011 8.7x, 2012 10.7x, 2013 13.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $44/share
+  Current $60 vs Updated EPP $44:  +36%  moderate distance to floor
+  Bear $6 vs Updated EPP $44:  -86%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic sales growth                       -10.0       -4.0   BASE floor (vs -6 now)
+  EPS growth                                 -54.0       +3.0   BASE floor (vs -57 now)
+  Net sales growth                           -12.0      -19.4   BASE floor (vs +7 now)
+  Operating margin change                   -300.0     +111.6   BASE floor (vs -412 now)
+  Pre-tax margin change                     -520.0     +243.9   BASE floor (vs -764 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.02 × (1+1.8%)² = $4.17
+  At 13x P/E (conservative):  $54/share
+  + Cumul. dividends (2yr):  +$3.46/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $54  (▼6 from $60)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  1.8% EPS growth is what is left once the premium multiple (15.0x)
+  mean-reverts to 13x. Breakeven at 13x needs FY2015E EPS of $4.37,
+  i.e. 4.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $36.38  –  $63.81  (at 87th pct of range)
+  Annual dividend:      $1.68/share  (yield 2.8%)
+  Realized vol (1yr):   25% annualized
+  Beta vs broad market: 1.40
+  1-sigma range (1yr):  $45  –  $75  ($60 ± 25%)
+  2-sigma range (1yr):  $30  –  $90
+  ────────────────────────────────────────────────────────────
+  Bear $6 requires:  ~3.6σ price move  (unusual — requires fundamental break)
+  A diversified industrial with a 1.4 beta: the stock is +63% off its July
+  low while organic sales growth went from -2.0% (Q3 FY12) to -6.0% (Q4 FY12).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.49  11.3x  $      6    53.1%     10.6%   +42.5pp  EPS -64.9%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct
+  BASE        4.33  13.7x  $     59    35.0%     36.8%    -1.8pp  EPS +3.8%/yr (FY13 organic outlook + margin + buyback); P/E at its 10-yr median
+  BULL        5.11  15.4x  $     79    10.0%     44.3%   -34.2pp  EPS +12.7%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.86  19.4x  $    269     1.9%      8.4%    -6.5pp  EPS +85.7%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $37  /  Market EV: $80  /  Current: $60
+  Conservative EV (2yr, ④): $54 + $3.46 divs = $58 total value
+  Downside (→ Bear $6): 90.0%   Upside (→ Bull $79): 31.0%   Ratio B 2.90x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $60 the market needs $80 in two years —
+  above the BULL case. That is a market composite of 2.43 against a model
+  read of 1.44: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.90x     +36%    -0.99  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.40x     +36%    -0.68  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     5.70x     +36%    -1.27  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.62x     +36%    -0.95  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.52x     +36%    -1.04  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.90x     +36%    -0.69  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.90x      +7%    -0.99  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.90x     +36%    -0.86  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY13 results (the next quarterly release) — the next read on organic sales (-6.0% now) against FY13 organic growth outlook +5-6%
+  (2) Operating margin — -411.6bp in Q4 FY12: volume and price against materials and integration costs
+  (3) The FY13 outlook — net income per share $3.82-4.22 (Q4 FY12 release); the Q4 FY12 release: 'In 2013, we anticipate our revenues will grow approximately 42 percent'
+  (4) Integrating acquired businesses — charges and transaction costs of $137M after tax in Q4 FY12, $4M a year earlier
+  (5) Capital return at 15x — a dividend of $1.68 a year; no ordinary or common shares repurchased in 2012: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $44  |  ADD below ~$50  |  TRIM above $79
+════════════════════════════════════════════════════════════════════════
+

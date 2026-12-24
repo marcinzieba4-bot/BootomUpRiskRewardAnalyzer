@@ -1,0 +1,279 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CVX",
+ "company": "Chevron Corporation",
+ "as_of": "2021-06-18",
+ "price_date": "2021-06-18",
+ "price": 103.03,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in integrated energy and chemicals operations'; 'Chevron is exposed to the effects of changing commodity prices' 'Chevron is primarily in a commodities business that has a history of price volatility. The single largest variable that affects the company’s results of operations is the price of crude'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Legislation, regulation, and other government actions related to greenhouse gas (GHG) emissions and climate change could continue to increase Chevron’s operational costs and reduce demand for Chevron’s hydrocarbon and other products' (its own FY2020 10-K): earnings that move with the commodity cycle, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names an oil and gas producer, and the FY2020 10-K does not contain the words e-commerce, streaming or cryptocurrency and uses the word cloud only of its own computer systems ('the IT systems of cloud providers'); EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and Chevron sells fuel at retail ('the company supplied directly or through retailers and marketers approximately 8,000 Chevron- and Texaco- branded service stations'), but the FY2020 10-K does not contain the words electric vehicle, so EV is not recorded: what the 10-K says of demand for its fuels is under ENERGY_TRANSITION; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the greenhouse-gas risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Chevron (the registry's market evidence, of 2020-08-31, is 'ExxonMobil removed from the Dow Jones Industrial Average': it does not name Chevron); shown only, no field: Noble Energy: 'with approximately 58 million shares of Chevron common stock issued as consideration in the transaction, representing approximately 3 percent of shares of Chevron common stock outstanding' (FY2020 10-K); Ecuador judgment: 'In August 2018, the Tribunal issued an award holding that the Ecuadorian judgment was based on environmental claims that Ecuador had settled and released, and that it was procured through fraud, bribery, and corruption.' (FY2020 10-K); capital spending: 'The company estimates that 2021 organic capital and exploratory expenditures will be $14 billion, including $4.2 billion of spending by affiliates.' (FY2020 10-K); share repurchases: 'The stock repurchase program was suspended in March 2020.' (FY2020 10-K); Partitioned Zone: 'During the fourth quarter 2020, oil equivalent production in the Partitioned Zone averaged 40 thousand barrels per day.' (FY2020 10-K); COVID-19: 'we are currently unable to predict whether COVID-19 will have a material adverse impact on our ability to complete FGP/WPMP on schedule or within the current cost estimate for the project.' (FY2020 10-K); Noble Midstream: 'the company announced an agreement to acquire all the publicly held common units representing limited partner interests in Noble Midstream Partners LP not already owned by Chevron and its affiliates in exchange for shares of common stock in Chevron.' (Q1 2021 release)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Chevron's own FY2020 10-K names as a risk factor 'Legislation, regulation, and other government actions related to greenhouse gas (GHG) emissions and climate change could continue to increase Chevron’s operational costs and reduce demand for Chevron’s hydrocarbon and other products' and says 'GHG emissions-related legislation, regulations, and government actions and the effects of operating in a potentially carbon-constrained environment may result in increased and substantial capital, compliance, operating, and maintenance costs and could, among other things, reduce demand for hydrocarbons and the company’s hydrocarbon-based products; make the company’s products more expensive; adversely affect the economic feasibility of the company’s resources; and adversely affect the company’s sales volumes, revenues, and margins.' Of its lower-carbon businesses: 'At the El Segundo Refinery in California, enhancements are underway to enable production of renewable fuels including diesel, jet and gasoline from bio-feedstocks.' The stock trades at 16.4x FY21E — near its own median. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Chevron's reserves and refining specifically."
+   }
+  ],
+  "evidence": [
+   "CV130"
+  ]
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in integrated energy and chemicals operations'; 'Chevron is exposed to the effects of changing commodity prices' 'Chevron is primarily in a commodities business that has a history of price volatility. The single largest variable that affects the company’s results of operations is the price of crude'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Legislation, regulation, and other government actions related to greenhouse gas (GHG) emissions and climate change could continue to increase Chevron’s operational costs and reduce demand for Chevron’s hydrocarbon and other products' (its own FY2020 10-K): earnings that move with the commodity cycle, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names an oil and gas producer, and the FY2020 10-K does not contain the words e-commerce, streaming or cryptocurrency and uses the word cloud only of its own computer systems ('the IT systems of cloud providers'); EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and Chevron sells fuel at retail ('the company supplied directly or through retailers and marketers approximately 8,000 Chevron- and Texaco- branded service stations'), but the FY2020 10-K does not contain the words electric vehicle, so EV is not recorded: what the 10-K says of demand for its fuels is under ENERGY_TRANSITION; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the greenhouse-gas risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Chevron (the registry's market evidence, of 2020-08-31, is 'ExxonMobil removed from the Dow Jones Industrial Average': it does not name Chevron); shown only, no field: Noble Energy: 'with approximately 58 million shares of Chevron common stock issued as consideration in the transaction, representing approximately 3 percent of shares of Chevron common stock outstanding' (FY2020 10-K); Ecuador judgment: 'In August 2018, the Tribunal issued an award holding that the Ecuadorian judgment was based on environmental claims that Ecuador had settled and released, and that it was procured through fraud, bribery, and corruption.' (FY2020 10-K); capital spending: 'The company estimates that 2021 organic capital and exploratory expenditures will be $14 billion, including $4.2 billion of spending by affiliates.' (FY2020 10-K); share repurchases: 'The stock repurchase program was suspended in March 2020.' (FY2020 10-K); Partitioned Zone: 'During the fourth quarter 2020, oil equivalent production in the Partitioned Zone averaged 40 thousand barrels per day.' (FY2020 10-K); COVID-19: 'we are currently unable to predict whether COVID-19 will have a material adverse impact on our ability to complete FGP/WPMP on schedule or within the current cost estimate for the project.' (FY2020 10-K); Noble Midstream: 'the company announced an agreement to acquire all the publicly held common units representing limited partner interests in Noble Midstream Partners LP not already owned by Chevron and its affiliates in exchange for shares of common stock in Chevron.' (Q1 2021 release). cyclical (obsolescence risk 2/5); price rich; Ratio B 3.34x; +37% to EPP floor; model-vs-market gap -0.59; conservative 2yr -3%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.34,
+  "ratio_b_fmt": "3.34x",
+  "epp": 75.24,
+  "epp_gap_pct": 36.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.7,
+  "sca": 0.188,
+  "adj_composite": 1.887,
+  "market_composite": 2.48,
+  "adj_gap": -0.59,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -3.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.37,
+    "pe": 7.9,
+    "price": 3,
+    "desc": "EPS -75.8%/yr (worst year FY11-FY19 ex-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.58,
+    "pe": 14.6,
+    "price": 96,
+    "desc": "EPS +2.5%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 6.58,
+    "pe": 20.2,
+    "price": 133,
+    "desc": "EPS +2.5%/yr (FY11-FY19 ex-FY16 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 12.41,
+    "pe": 35.8,
+    "price": 444,
+    "desc": "EPS +40.7%/yr (best 2-yr run FY11-FY19 ex-FY16); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.34,
+   "epp_gap_pct": 36.9,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.74,
+   "epp_gap_pct": 36.9,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -3.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.9,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.94,
+   "epp_gap_pct": 36.9,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.85,
+   "epp_gap_pct": 36.9,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.34,
+   "epp_gap_pct": 36.9,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.34,
+   "epp_gap_pct": 9.5,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.34,
+   "epp_gap_pct": 36.9,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "CVX (retrospective, 2021-06-18) ✕ AVOID — Ratio B 3.34x (97.1% downside to Bear $3 / +29.1% upside to Bull $133) | Adj composite 1.89 vs market 2.48: gap -0.59 [OVERVALUED] | +37% above the EPP floor $75 (12x FY21E $6.27) | Conservative 2-yr case: -3.3% total (-1.7%/yr) | At 16.4x FY21E the 15% hurdle price $136 sits above the BULL case; oil-equivalent production -3.5% in Q1 2021, forward revenues +1.7% (no Q2 2021 revenue guide, Q1 2021 revenue as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "CV130",
+   "published": "2021-02-25",
+   "title": "Chevron FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341021000009/cvx-20201231.htm",
+   "filed": "2021-02-25 14:32 ET, during the session",
+   "supports": "FY2020 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2021 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV121",
+   "published": "2020-02-21",
+   "title": "Chevron FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341020000010/cvx12312019-10kdoc.htm",
+   "filed": "2020-02-21 11:40 ET, during the session",
+   "supports": "FY2019 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2020 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV120",
+   "published": "2020-01-31",
+   "title": "Chevron Q4 2019 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341020000005/a12312019ex9918-k.htm",
+   "filed": "2020-01-31 09:00 ET, before the open",
+   "supports": "Q4 2019 results, operating statistics, capital and exploratory expenditures"
+  },
+  {
+   "id": "CV112",
+   "published": "2019-02-22",
+   "title": "Chevron FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341019000008/cvx12312018-10kdoc.htm",
+   "filed": "2019-02-22 11:25 ET, during the session",
+   "supports": "FY2018 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2019 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV106",
+   "published": "2018-02-22",
+   "title": "Chevron FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341018000010/cvx12312017-10kdoc.htm",
+   "filed": "2018-02-22 11:49 ET, during the session",
+   "supports": "FY2017 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2018 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV97",
+   "published": "2017-02-23",
+   "title": "Chevron FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341017000013/cvx-123116x10kdoc.htm",
+   "filed": "2017-02-23 12:18 ET, during the session",
+   "supports": "FY2016 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2017 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV90",
+   "published": "2016-02-25",
+   "title": "Chevron FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341016000049/cvx-123115x10kdoc.htm",
+   "filed": "2016-02-25 12:08 ET, during the session",
+   "supports": "FY2015 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2016 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV84",
+   "published": "2015-02-20",
+   "title": "Chevron FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341015000010/cvx-123114x10kdoc.htm",
+   "filed": "2015-02-20 11:36 ET, during the session",
+   "supports": "FY2014 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2015 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV75",
+   "published": "2014-02-21",
+   "title": "Chevron FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341014000011/cvx-123113x10kdoc.htm",
+   "filed": "2014-02-21 11:21 ET, during the session",
+   "supports": "FY2013 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2014 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV129",
+   "published": "2021-01-29",
+   "title": "Chevron Q4 2020 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341021000003/a12312020ex9918-kng.htm",
+   "filed": "2021-01-29 07:32 ET, before the open",
+   "supports": "Q4 2020 results, operating statistics, capital and exploratory expenditures"
+  },
+  {
+   "id": "CV131",
+   "published": "2021-04-30",
+   "title": "Chevron Q1 2021 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341021000012/a03312021ex9918-k.htm",
+   "filed": "2021-04-30 06:33 ET, before the open",
+   "supports": "Q1 2021 results, operating statistics, capital and exploratory expenditures"
+  },
+  {
+   "id": "CV132",
+   "published": "2021-05-06",
+   "title": "Chevron Q1 2021 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341021000015/cvx-20210331.htm",
+   "filed": "2021-05-06 11:37 ET, during the session",
+   "supports": "the dividend of $1.34 a quarter"
+  },
+  {
+   "id": "CV6",
+   "published": "2004-07-29",
+   "title": "ChevronTexaco 8-K of 2004-07-29 (two-for-one stock split)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013404010822/f00628e8vk.htm",
+   "filed": "2004-07-29 11:32 ET, during the session",
+   "supports": "the two-for-one stock split announced on July 28, 2004"
+  },
+  {
+   "id": "C0",
+   "published": "2021-06-18",
+   "title": "Yahoo Finance daily prices, CVX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CVX/history",
+   "supports": "close $103.03 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 ex-FY20 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

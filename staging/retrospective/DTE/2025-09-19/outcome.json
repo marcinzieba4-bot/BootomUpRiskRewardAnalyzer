@@ -1,0 +1,51 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "DTE",
+ "as_of": "2025-09-19",
+ "computed": "2026-12-17",
+ "data_source": "Yahoo Finance daily closes + dividends (DTE, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-03-19",
+   "price": 147.14,
+   "dividends": 2.33,
+   "total_return_pct": 10.2,
+   "benchmark_total_return_pct": -0.3,
+   "excess_pct": 10.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2026-09-18",
+   "price": 128.52,
+   "dividends": 3.5,
+   "total_return_pct": -2.7,
+   "benchmark_total_return_pct": 15.9,
+   "excess_pct": -18.6,
+   "hurdle_pct": 15.0
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-06-26",
+   "price": 154.43
+  },
+  "low": {
+   "date": "2026-09-28",
+   "price": 120.83
+  },
+  "max_drawdown_pct": -21.8,
+  "return_to_avg_price_m12_m24_pct": -2.5
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Regulated Michigan utility; data-center docket is the catalyst",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

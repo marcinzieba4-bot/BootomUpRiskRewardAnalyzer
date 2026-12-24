@@ -1,0 +1,271 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DTE",
+ "company": "DTE Energy Company",
+ "as_of": "2020-04-09",
+ "price_date": "2020-04-09",
+ "price": 111.25,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals on DTE's own lines",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'DTE Energy is a diversified energy company with 2019 Operating Revenues of approximately $12.7 billion and Total Assets of approximately $41.9 billion.' 'Given the seasonal nature of the business, revenues and Net Income are concentrated in the first and fourth quarters of the calendar year.' (the FY2019 10-K's own words; no DTE 10-K of FY2006-FY2019 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an electric and gas utility on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; read on the vintage's own 10-K: CLOUD: the FY2019 10-K's one 'cloud' is the title of an accounting standard (ASU No. 2018-15, 'Customer's Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That is a Service Contract'): no cloud product or exposure is named; ECOMMERCE: no DTE Energy 10-K of FY2019 contains 'e-commerce' or online retail (an electric and gas utility, no retail goods); STREAMING: no DTE Energy 10-K of FY2019 contains 'streaming' or cord-cutting (no television or media business); ENERGY_TRANSITION: DTE Energy holds no oil, gas or coal reserves of its own and no refinery (its unconventional gas production business was sold in 2012; no FY2019 10-K names proved reserves, coal reserves or a mine of its own), so decarbonisation strands no reserve of the company's: out of scope (the ETR, EIX and TRGP reading); the 10-K's greenhouse gas words, on its fossil-fuelled generation, are quoted here: 'If increased regulations of GHG emissions are implemented, the operations of DTE Electric's fossil-fueled generation assets may be significantly impacted.'; the reserves the 10-K names are its gathering systems' producers': 'DTE Energy believes its long-term agreements with producers and the quality of the natural gas reserves in the Marcellus/Utica and Haynesville shale regions soundly position the business for future growth.'; EV: no DTE Energy 10-K of FY2019 contains 'electric vehicle' (an electric utility, which would serve battery-electric vehicles as load; no ICE powertrain, auto parts or fuel retail business of its own): out of scope (the AEP, D and EIX reading)), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'DTE Energy is a diversified energy company with 2019 Operating Revenues of approximately $12.7 billion and Total Assets of approximately $41.9 billion.' 'Given the seasonal nature of the business, revenues and Net Income are concentrated in the first and fourth quarters of the calendar year.' (the FY2019 10-K's own words; no DTE 10-K of FY2006-FY2019 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an electric and gas utility on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; read on the vintage's own 10-K: CLOUD: the FY2019 10-K's one 'cloud' is the title of an accounting standard (ASU No. 2018-15, 'Customer's Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That is a Service Contract'): no cloud product or exposure is named; ECOMMERCE: no DTE Energy 10-K of FY2019 contains 'e-commerce' or online retail (an electric and gas utility, no retail goods); STREAMING: no DTE Energy 10-K of FY2019 contains 'streaming' or cord-cutting (no television or media business); ENERGY_TRANSITION: DTE Energy holds no oil, gas or coal reserves of its own and no refinery (its unconventional gas production business was sold in 2012; no FY2019 10-K names proved reserves, coal reserves or a mine of its own), so decarbonisation strands no reserve of the company's: out of scope (the ETR, EIX and TRGP reading); the 10-K's greenhouse gas words, on its fossil-fuelled generation, are quoted here: 'If increased regulations of GHG emissions are implemented, the operations of DTE Electric's fossil-fueled generation assets may be significantly impacted.'; the reserves the 10-K names are its gathering systems' producers': 'DTE Energy believes its long-term agreements with producers and the quality of the natural gas reserves in the Marcellus/Utica and Haynesville shale regions soundly position the business for future growth.'; EV: no DTE Energy 10-K of FY2019 contains 'electric vehicle' (an electric utility, which would serve battery-electric vehicles as load; no ICE powertrain, auto parts or fuel retail business of its own): out of scope (the AEP, D and EIX reading)), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.77x; +12% to EPP floor; model-vs-market gap -0.52; conservative 2yr +8%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.77,
+  "ratio_b_fmt": "1.77x",
+  "epp": 99.15,
+  "epp_gap_pct": 12.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.038,
+  "adj_composite": 2.538,
+  "market_composite": 3.06,
+  "adj_gap": -0.52,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 8.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.17,
+    "pe": 13.1,
+    "price": 55,
+    "desc": "EPS -20.6%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.54,
+    "pe": 17.1,
+    "price": 78,
+    "desc": "EPS +-17.1%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.49,
+    "pe": 19.1,
+    "price": 143,
+    "desc": "EPS +6.4%/yr (FY10-FY19 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.31,
+    "pe": 20.1,
+    "price": 207,
+    "desc": "EPS +24.9%/yr (best 2-yr run FY10-FY19); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.77,
+   "epp_gap_pct": 12.2,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 8.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.26,
+   "epp_gap_pct": 12.2,
+   "adj_gap": -0.28,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 8.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.48,
+   "epp_gap_pct": 12.2,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 8.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.55,
+   "epp_gap_pct": 12.2,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 8.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.1,
+   "epp_gap_pct": 12.2,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 8.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.77,
+   "epp_gap_pct": 12.2,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 8.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.77,
+   "epp_gap_pct": -6.5,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 8.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.77,
+   "epp_gap_pct": 12.2,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 8.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "DTE (retrospective, 2020-04-09) ✕ AVOID — Ratio B 1.77x (50.6% downside to Bear $55 / +28.5% upside to Bull $143) | Adj composite 2.54 vs market 3.06: gap -0.52 [OVERVALUED] | +12% above the EPP floor $99 (15x FY20E $6.61) | Conservative 2-yr case: +8.1% total (+4.1%/yr) | At 16.8x FY20E the 15% hurdle price $147 sits above the BULL case; Electric Utility reported earnings +126.8% in Q4 2019, forward revenues -16.1% (no Q1 2020 revenue guide, Q4 2019 revenue as reported); no disruption theme is live for an electric and gas utility on this date.",
+ "sources": [
+  {
+   "id": "DT83",
+   "published": "2020-02-05",
+   "filed": "accepted 2020-02-05 15:13 ET, during the session",
+   "title": "DTE Energy FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634020000127/0000936340-20-000127.txt",
+   "supports": "history vintage FY2019; the 'why' and the reading of every live theme"
+  },
+  {
+   "id": "DT32",
+   "published": "2013-02-21",
+   "filed": "accepted 2013-02-20 17:30 ET, after the close: counts from 2013-02-21",
+   "title": "DTE Energy FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634013000028/0000936340-13-000028.txt",
+   "supports": "history vintage FY2012 (the Unconventional Gas Production business a discontinued operation, 2008-2012 restated); the 'why'"
+  },
+  {
+   "id": "DT41",
+   "published": "2012-02-16",
+   "filed": "accepted 2012-02-16 07:00 ET, before the open",
+   "title": "DTE Energy Q4 2011 earnings release (8-K Item 2.02, exhibit 99.1; supplemental financial information, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000095012312002639/0000950123-12-002639.txt",
+   "supports": "the Q4 2011 print and its operating EPS guidance"
+  },
+  {
+   "id": "DT45",
+   "published": "2013-02-20",
+   "filed": "accepted 2013-02-20 07:00 ET, before the open",
+   "title": "DTE Energy Q4 2012 earnings release (8-K Item 2.02, exhibit 99.1; supplemental financial information, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634013000026/0000936340-13-000026.txt",
+   "supports": "the Q4 2012 print and its operating EPS guidance"
+  },
+  {
+   "id": "DT51",
+   "published": "2014-02-14",
+   "filed": "accepted 2014-02-14 15:54 ET, during the session",
+   "title": "DTE Energy FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634014000014/0000936340-14-000014.txt",
+   "supports": "history vintage FY2013; the 'why' and the reading of every live theme"
+  },
+  {
+   "id": "DT52",
+   "published": "2015-02-13",
+   "filed": "accepted 2015-02-13 15:27 ET, during the session",
+   "title": "DTE Energy FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634015000014/0000936340-15-000014.txt",
+   "supports": "history vintage FY2014; the 'why' and the reading of every live theme"
+  },
+  {
+   "id": "DT53",
+   "published": "2016-02-10",
+   "filed": "accepted 2016-02-10 15:39 ET, during the session",
+   "title": "DTE Energy FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634016000243/0000936340-16-000243.txt",
+   "supports": "history vintage FY2015; the 'why' and the reading of every live theme"
+  },
+  {
+   "id": "DT54",
+   "published": "2017-02-09",
+   "filed": "accepted 2017-02-09 14:04 ET, during the session",
+   "title": "DTE Energy FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634017000064/0000936340-17-000064.txt",
+   "supports": "history vintage FY2016; the 'why' and the reading of every live theme"
+  },
+  {
+   "id": "DT81",
+   "published": "2018-02-16",
+   "filed": "accepted 2018-02-16 11:02 ET, during the session",
+   "title": "DTE Energy FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634018000082/0000936340-18-000082.txt",
+   "supports": "history vintage FY2017; the 'why' and the reading of every live theme"
+  },
+  {
+   "id": "DT82",
+   "published": "2019-02-07",
+   "filed": "accepted 2019-02-07 12:52 ET, during the session",
+   "title": "DTE Energy FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634019000086/0000936340-19-000086.txt",
+   "supports": "history vintage FY2018; the 'why' and the reading of every live theme"
+  },
+  {
+   "id": "DT93",
+   "published": "2020-02-05",
+   "filed": "accepted 2020-02-05 06:46 ET, before the open",
+   "title": "DTE Energy Q4 2019 earnings release (8-K Item 2.02, exhibit 99.1; the earnings presentation, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634020000122/0000936340-20-000122.txt",
+   "supports": "the Q4 2019 print's reported EPS, Electric segment earnings and operating EPS guidance"
+  },
+  {
+   "id": "DT92",
+   "published": "2019-10-28",
+   "filed": "accepted 2019-10-28 06:46 ET, before the open",
+   "title": "DTE Energy Q3 2019 earnings release (8-K Item 2.02, exhibit 99.1; the earnings presentation, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634019000254/0000936340-19-000254.txt",
+   "supports": "the Q3 2019 print's reported EPS, Electric segment earnings and operating EPS guidance"
+  },
+  {
+   "id": "DT11",
+   "published": "2007-08-14",
+   "filed": "accepted 2007-08-14 06:04 ET, before the open",
+   "title": "DTE Energy Q2 2007 earnings release (8-K Item 2.02, exhibit 99.1, supplement 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000095012407004240/0000950124-07-004240.txt",
+   "supports": "the Q2 2007 print and its operating EPS guidance"
+  },
+  {
+   "id": "W0",
+   "published": "2020-04-09",
+   "title": "Yahoo Finance daily prices, DTE and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DTE/history",
+   "supports": "close $111.25 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

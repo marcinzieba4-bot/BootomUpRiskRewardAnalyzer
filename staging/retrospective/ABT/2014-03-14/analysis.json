@@ -1,0 +1,190 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ABT",
+ "company": "Abbott Laboratories",
+ "as_of": "2014-03-14",
+ "price_date": "2014-03-14",
+ "price": 38.97,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Abbott Laboratories is an Illinois corporation, incorporated in 1900. Abbott's* principal business is the discovery, development, manufacture, and sale of a broad and diversified line of health care products.' (FY2013 10-K); 'The expiration or loss of patent protection and licenses may affect Abbott's future revenues and operating income.' (FY2013 10-K); no disruption theme in the registry is live for a diversified health care company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names a health care business, and no Abbott 10-K to this date contains the words cloud, e-commerce or streaming, and Abbott holds no oil, gas or coal reserves and no refining), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Abbott Laboratories is an Illinois corporation, incorporated in 1900. Abbott's* principal business is the discovery, development, manufacture, and sale of a broad and diversified line of health care products.' (FY2013 10-K); 'The expiration or loss of patent protection and licenses may affect Abbott's future revenues and operating income.' (FY2013 10-K); no disruption theme in the registry is live for a diversified health care company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names a health care business, and no Abbott 10-K to this date contains the words cloud, e-commerce or streaming, and Abbott holds no oil, gas or coal reserves and no refining), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +32% to EPP floor; model-vs-market gap -1.67; conservative 2yr -21%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 29.5,
+  "epp_gap_pct": 32.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.1,
+  "sca": 0.0,
+  "adj_composite": 2.1,
+  "market_composite": 3.77,
+  "adj_gap": -1.67,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -20.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.18,
+    "pe": 22.3,
+    "price": 26,
+    "desc": "Flat EPS (no EPS change in FY13-FY13 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.26,
+    "pe": 24.3,
+    "price": 31,
+    "desc": "EPS +3.3%/yr (Q4 sales ex-FX + margin + buyback); P/E at its 1.2-yr median"
+   },
+   "BULL": {
+    "eps": 1.26,
+    "pe": 25.2,
+    "price": 32,
+    "desc": "EPS +3.3%/yr (no FY13-FY13 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.26,
+    "pe": 32.8,
+    "price": 41,
+    "desc": "EPS +3.3%/yr (no 2-yr run in FY13-FY13: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 5.9,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -1.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -1.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -1.37,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 17.9,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ABT (retrospective, 2014-03-14) ✕ AVOID — Ratio B infx (33.3% downside to Bear $26 / +-17.9% upside to Bull $32) | Adj composite 2.10 vs market 3.77: gap -1.67 [OVERVALUED] | +32% above the EPP floor $30 (25x FY14E $1.18) | Conservative 2-yr case: -20.8% total (-10.4%/yr) | At 33.0x FY14E the 15% hurdle price $52 sits above the BULL case; U.S. sales -0.8% in Q4 2013, forward revenues +3.3% (no FY14 sales guide in numbers, Q4 2013 sales growth ex-exchange); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AB45",
+   "published": "2014-02-24",
+   "filed": "2014-02-21 17:16 ET, after the close",
+   "title": "Abbott Laboratories FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000104746914001176/a2218043z10-k.htm",
+   "supports": "history vintage: selected financial data (Item 6), statement of earnings, statement of cash flows, segment and geographic notes, Items 1 and 1A"
+  },
+  {
+   "id": "AB49",
+   "published": "2014-01-22",
+   "filed": "2014-01-22 08:20 ET, before the open",
+   "title": "Abbott Q4 2013 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465914003455/a14-3954_1ex99d1.htm",
+   "supports": "Q4 2013: sales summary (total U.S. sales -0.8%, international +0.9%, total +0.4% reported, +3.3% operational), consolidated statement of earnings (net sales $5,655.0M vs $5,632.0M, cost of products sold, earnings before taxes $737.0M, GAAP diluted EPS $0.37), the declared dividend; the 2013 specified items, after tax and per share: the one-off test; 2012 restated from continuing operations without AbbVie ($0.36), the one-off test; FY2014 guide: GAAP EPS $1.13-1.23, excluding specified items $2.16-2.26"
+  },
+  {
+   "id": "AB40",
+   "published": "2013-01-23",
+   "filed": "2013-01-23 08:43 ET, before the open",
+   "title": "Abbott Q4 2012 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465913004015/a13-3363_1ex99d1.htm",
+   "supports": "Q4 2012: sales summary (total U.S. sales +4.4%, international +4.4%, operational growth +5.6%), consolidated statement of earnings (net sales $10,837.0M vs $10,377.0M, cost of products sold, earnings before taxes $874.0M, GAAP diluted EPS $0.66), the declared dividend; the 2012 specified items, after tax and per share: the one-off test; FY2013 guide: GAAP EPS $1.39-1.45, excluding specified items $1.98-2.04"
+  },
+  {
+   "id": "W0",
+   "published": "2014-03-14",
+   "title": "Yahoo Finance daily prices, ABT and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ABT/history",
+   "supports": "close $38.97 as traded on AS_OF, 52-week range, realized vol, beta, the 1.2-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

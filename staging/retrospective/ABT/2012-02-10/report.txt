@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  ABT  ·  Abbott Laboratories  ·  $55.11  ·  RETROSPECTIVE as of 2012-02-10
+  Signal: ◉ BUY   Ratio B: 0.40x   Adj gap: +0.94  [UNDERVALUED]
+  Point-in-time: 9 sources, latest published 2012-02-10; latest print Q4 2011 (Jan 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenues, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceutical Products   $    22.8  $  22.8  $  28.0      +0.0      +5.2
+    +20.7% revenues in FY10
+  Nutritional Products      $     6.4  $   6.4  $   7.8      +0.0      +1.4
+    +4.7% revenues in FY10
+  Diagnostic Products       $     4.4  $   4.4  $   5.3      +0.0      +0.9
+    +6.0% revenues in FY10
+  Vascular Products         $     3.7  $   3.7  $   4.5      +0.0      +0.8
+    +18.6% revenues in FY10
+  Other                     $     3.2  $   3.2  $   3.9      +0.0      +0.7
+    +1.0% revenues in FY10
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    40.5  $  40.5  $  49.5      +0.0      +9.0
+  FY2012E = FY11 $38.85B × (1 + 3.9%: Q4 2011 sales growth ex-exchange, applied to the year); split pro rata to FY10 net sales to external customers by reportable segment, the rest as Other (FY2010 10-K, Note on segments)
+  Q4 2011 (Jan 25): revenues $10.38B +4.1%; U.S. +4.3%; international +4.0%; gross margin 63.01% (+359.4bp);
+  pre-tax margin 18.83% (+109.3bp); EPS $1.02 vs $0.92
+  U.S. and international sales: total U.S. sales $4,471M +4.3%, international $5,906M +4.0% (the release's sales summary, as stated); sales growth ex-exchange +3.9% (the release's sales summary: total sales +4.1% reported, +3.9% operational (the exchange effect is the difference)); GAAP diluted EPS $1.02 against $0.92; the company's EPS excluding specified items $1.45 against $1.30 (shown only: it also removes recurring acquired in-process R&D, cost reduction and integration costs)
+  FY12 guide (Q4 2011 release): GAAP EPS $4.60-4.70; the company's EPS excluding specified items $4.95-5.05 (shown only: it also removes acquired in-process R&D, cost reduction and integration costs, which recur, Q4 2011 release)
+
+  FY2012E EPS check:  $40.5B × 13.4% pre-tax × (1−9.0%) ÷ 1.577B  =  $3.13  (FY2012E GAAP EPS, guide midpoint)
+  FY2014E BEAR check: $40.5B × 13.4% ÷ 1.581B  =  $3.12  (scenario $2.99)
+  FY2014E BULL check: $49.5B × 13.8% ÷ 1.581B  =  $3.93  (scenario $5.31)
+  Every 1pp of pre-tax margin ≈ $0.23 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                  -20.0%   ≥-6.0%    ≥9.0%   ≥17.0%     +4.3%  ◦ BASE  ██░░
+  International sales growth          -6.0%    ≥2.0%   ≥10.0%   ≥21.0%     +4.0%  ◦ BASE  ██░░
+  Net sales growth                    -7.0%    ≥1.0%    ≥8.0%   ≥18.0%     +4.1%  ◦ BASE  ██░░
+  Gross margin change               -460.0bp  ≥-250.0bp  ≥-40.0bp  ≥400.0bp  +359.4bp  ▲ BULL  ███░
+  Pre-tax margin change             -3260.0bp  ≥-1620.0bp  ≥20.0bp  ≥920.0bp  +109.3bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   1.71 / 4.00  (back-solved from $55 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.65  →  Gap +0.94  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 net sales +10.5% (U.S. +5.4%, international +14.3%), Pharmaceutical Products 57% of net sales; Q4 gross margin 63.01% (+359.4bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 11.9x FY12E vs a 17.4x 5.1-yr median (2nd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY12 sales guide in numbers, Q4 2011 sales growth ex-exchange +3.9% vs a 12.2% 4-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY10 year-end cash and short-term investments $3.65B, FY10 free cash flow $7.72B, dividend $1.92 a year, dividends $0.440 a quarter; purchases of common shares $866.8M in 2010 (FY2010 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    +4.3%    -20.0%  -24.3%  Generic entry as U.S. patents expire
+  International sales growth           +4.0%     -6.0%  -10.0%  Price cuts, competition and currency …
+  Net sales growth                     +4.1%     -7.0%  -11.1%  Exclusivity losses outrun new products
+  Gross margin change               +359.4bp  -460.0bp  -819.4bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             +109.3bp  -3260.0bp  -3369.3bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$53  (model)  /  $37 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: U.S. sales growth went from +5.8% (Q3 2011) to +4.3% (Q4 2011);
+  the bear case needs U.S. exclusivity losses that international growth (+4.0% now)
+  and the cost base no longer absorb. Generic entry on its drugs (Depakote, Omnicef) and slower U.S. sales drive the decline, by the
+  company's own account; the bear needs HUMIRA, devices and nutritionals to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.65  (FY2012E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2007 21.2x, 2008 16.3x, 2009 11.3x, 2010 15.5x, 2011 15.0x, 2012 11.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $70/share
+  Current $55 vs Updated EPP $70:  -21%  ✓ BELOW panic floor — deep-value zone
+  Bear $37 vs Updated EPP $70:  -47%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                           -6.0      -10.3   BASE floor (vs +4 now)
+  International sales growth                   2.0       -2.0   BASE floor (vs +4 now)
+  Net sales growth                             1.0       -3.1   BASE floor (vs +4 now)
+  Gross margin change                       -250.0     -609.4   BASE floor (vs +359 now)
+  Pre-tax margin change                    -1620.0    -1729.3   BASE floor (vs +109 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.65 × (1+1.8%)² = $4.82
+  At 17x P/E (conservative):  $82/share
+  + Cumul. dividends (2yr):  +$3.96/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $82  (▲27 from $55)
+  Conservative total return:  +56% over 2yr  = +28%/yr
+
+  At 11.9x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2014E EPS of $3.01,
+  i.e. -19.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $45.28  –  $56.84  (at 85th pct of range)
+  Annual dividend:      $1.92/share  (yield 3.5%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 0.54
+  1-sigma range (1yr):  $45  –  $65  ($55 ± 18%)
+  2-sigma range (1yr):  $36  –  $74
+  ────────────────────────────────────────────────────────────
+  Bear $37 requires:  ~1.9σ price move  (unusual — requires fundamental break)
+  A diversified health care company with a 0.5 beta: the stock is +21% off its February
+  low while U.S. sales growth went from +5.8% (Q3 2011) to +4.3% (Q4 2011).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.99  12.5x  $     37    12.9%     36.0%   -23.0pp  EPS -19.8%/yr (worst year FY07-FY11, capped at 0%); P/E to its 10th pct
+  BASE        5.01  17.4x  $     87    45.2%     47.8%    -2.6pp  EPS +3.8%/yr (Q4 sales ex-FX + margin + buyback); P/E at its 5.1-yr median
+  BULL        5.31  18.8x  $    100    35.2%     13.7%   +21.5pp  EPS +6.8%/yr (FY07-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.43  23.4x  $    174     6.6%      2.6%    +4.1pp  EPS +26.4%/yr (best 2-yr run FY07-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $91  /  Market EV: $73  /  Current: $55
+  Conservative EV (2yr, ④): $82 + $3.96 divs = $86 total value
+  Downside (→ Bear $37): 32.9%   Upside (→ Bull $100): 81.5%   Ratio B 0.40x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $55 the market needs $73 in two years —
+  at or below the BASE case. That is a market composite of 1.71 against a model
+  read of 2.65: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.40x     -21%    +0.94  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.12x     -21%    +1.17  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.52x     -21%    +0.76  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.34x     -21%    +1.00  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.46x     -21%    +0.90  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.40x     -21%    +1.24  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.40x     -34%    +0.94  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.40x     -21%    +1.08  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2012 print (mid-April) — the next read on U.S. sales (+4.3% now) and the guide
+  (2) Gross margin — +359.4bp in Q4 2011: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) FY12 GAAP EPS guide $4.60-4.70 (Q4 2011 release)
+  (4) Pre-tax margin — 18.83% in Q4 2011 (+109.3bp): where in-process R&D, cost reduction and integration charges land
+  (5) Capital return at 12x — 'On Dec. 9, 2011, the board of directors of Abbott declared the company’s quarterly common dividend of 48 cents per share': management's own read of the multiple
+  ◉ BUY  |  EPP floor $70  |  ADD below ~$74  |  TRIM above $100
+════════════════════════════════════════════════════════════════════════
+

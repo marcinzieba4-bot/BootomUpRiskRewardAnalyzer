@@ -1,0 +1,148 @@
+
+════════════════════════════════════════════════════════════════════════
+  RHM  ·  Rheinmetall Aktiengesellschaft  ·  €28.29  ·  RETROSPECTIVE as of 2008-10-10
+  Signal: ◉ BUY   Ratio B: -0.19x   Adj gap: +1.85  [UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2008-10-10; latest print Q2 2008 (released 2008-08-12)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenues, EUR bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Corporate sector             FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Automotive                €     2.2  €   2.2  €   2.2      +0.0      +0.0
+    +3.1% revenues in FY07
+  Defence                   €     1.7  €   1.7  €   1.7      +0.0      +0.0
+    +21.6% revenues in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €     3.9  €   3.9  €   3.9      +0.0      +0.0
+  FY2008E = FY07 €4.00B × (1 − 0.6%: Q2 2008 sales growth as reported, applied to the year); split pro rata to FY07 sales by sector (Annual Report 2007)
+  Q2 2008 (released 2008-08-12): sales €0.96B -0.7%; EBIT: Defence +33.3%, Automotive -15.4%; EBIT margin 5.50% (+14.3bp);
+  Defence order backlog +14.1% on the year;  pre-tax margin 4.15% (+23.6bp); EPS €0.80 vs €0.66
+  Sales by sector: Defence sales +0.0%, Automotive -1.2%; the quarter is the six months less the three months before
+  FY08 outlook (report on H1/2008): 'the Group’s EBIT of between €280 million and €290 million budgeted for all of 2008 can be reconfirmed.' — text, no field
+
+  FY2008E EPS check:  €3.9B × 5.3% pre-tax × (1−29.6%) ÷ 0.035B  =  €4.21  (FY2008E: no EPS outlook, FY07's €4.15 stands)
+  FY2010E BEAR check: €3.9B × 5.3% ÷ 0.034B  =  €4.27  (scenario €4.15)
+  FY2010E BULL check: €3.9B × 5.7% ÷ 0.034B  =  €4.59  (scenario €6.45)
+  Every 1pp of pre-tax margin ≈ €0.79 EPS ≈ €11/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Defence EBIT growth                -23.0%   ≥-4.0%   ≥14.0%   ≥26.0%    +33.3%  ★ XBULL  ████
+  Automotive EBIT growth             -51.0%  ≥-23.0%    ≥6.0%   ≥35.0%    -15.4%  ◦ BASE  ██░░
+  Sales growth                       -40.0%  ≥-20.0%    ≥1.0%    ≥9.0%     -0.7%  ◦ BASE  ██░░
+  EBIT margin change                -580.0bp  ≥-280.0bp  ≥20.0bp  ≥200.0bp   +14.3bp  ◦ BASE  ██░░
+  Defence order backlog growth       -55.0%  ≥-25.0%    ≥5.0%   ≥10.0%    +14.1%  ★ XBULL  ████
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from €28 + 15% hurdle)
+  SCA adjustment:    +0.17  ·  EPP-distance adj +0.20  →  Adj composite 3.07  →  Gap +1.85  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 sales +10.5% (EBIT: Defence +44.1%, Automotive +6.2%), Automotive 56% of FY07 sales; Q2 EBIT margin 5.50% (+14.3bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 6.8x FY08E vs a 13.5x 5.8-yr median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY08 group sales figure, Q2 2008 sales growth as reported -0.7% vs a 3.1% 4-yr median  (-0.38 × 20%  =  -0.076)
+    +  FY07 year-end cash €163M, FY07 free cash flow €21M, dividend €1.30 a year, Rheinmetall held 1,051,417 treasury shares at the end of 2007 and 1,476,090 by February 22, 2008  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Defence EBIT growth                 +33.3%    -23.0%  -56.3%  Defence budgets cut, awards delayed
+  Automotive EBIT growth              -15.4%    -51.0%  -35.6%  Carmakers cut call orders and prices
+  Sales growth                         -0.7%    -40.0%  -39.3%  Vehicle output falls, deliveries slip
+  EBIT margin change                 +14.3bp  -580.0bp  -594.3bp  Fixed costs on idle plants
+  Defence order backlog growth        +14.1%    -55.0%  -69.1%  Deliveries outrun new orders
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€49  (model)  /  €42 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: Automotive EBIT growth went from +0.0% (Q1 2008) to -15.4% (Q2 2008);
+  the bear case needs Defence EBIT (+33.3% now) to fall as well. Defence hedges the car cycle only
+  while its orders are billed on time and its budgets hold.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €4.15  (FY2008E: no EPS outlook, FY07's €4.15 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2003 7.2x, 2004 8.9x, 2005 12.0x, 2006 14.0x, 2007 11.6x, 2008 6.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €42/share
+  Current €28 vs Updated EPP €42:  -32%  ✓ BELOW panic floor — deep-value zone
+  Bear €42 vs Updated EPP €42:  +1%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Defence EBIT growth                         -4.0      -37.3   BASE floor (vs +33 now)
+  Automotive EBIT growth                     -23.0       -7.6   BASE floor (vs -15 now)
+  Sales growth                               -20.0      -19.3   BASE floor (vs -1 now)
+  EBIT margin change                        -280.0     -294.3   BASE floor (vs +14 now)
+  Defence order backlog growth               -25.0      -39.1   BASE floor (vs +14 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €4.15 × (1+0.0%)² = €4.15
+  At 13x P/E (conservative):  €54/share
+  + Cumul. dividends (2yr):  +€2.68/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €54  (▲26 from €28)
+  Conservative total return:  +100% over 2yr  = +50%/yr
+
+  At 6.8x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2010E EPS of €1.97,
+  i.e. -31.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €26.54  –  €64.97  (at 5th pct of range)
+  Annual dividend:      €1.30/share  (yield 4.6%)
+  Realized vol (1yr):   49% annualized
+  Beta vs broad market: 0.67
+  1-sigma range (1yr):  €14  –  €42  (€28 ± 49%)
+  2-sigma range (1yr):  €0  –  €56
+  ────────────────────────────────────────────────────────────
+  Bear €42 requires:  ~-1.0σ price move  (within normal vol range)
+  A defence and automotive group with a 0.7 beta: the stock is +0% off its October
+  low while Automotive EBIT growth went from +0.0% (Q1 2008) to -15.4% (Q2 2008).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.15  10.2x  €     42     6.0%     72.2%   -66.3pp  EPS +0.0%/yr (worst year FY03-FY07, capped at 0%); P/E to its 10th pct
+  BASE        4.15  13.5x  €     56    20.8%     20.7%    +0.1pp  EPS +0.0%/yr (Q2 sales growth + margin + buyback); P/E at its 5.8-yr median
+  BULL        6.45  15.7x  €    101    61.6%      5.9%   +55.6pp  EPS +24.6%/yr (FY03-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.70  16.9x  €    130    11.6%      1.1%   +10.5pp  EPS +36.2%/yr (best 2-yr run FY03-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €91  /  Market EV: €49  /  Current: €28
+  Conservative EV (2yr, ④): €54 + €2.68 divs = €57 total value
+  Downside (→ Bear €42): -48.5%   Upside (→ Bull €101): 257.0%   Ratio B -0.19x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €28 the market needs €37 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 3.07: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.19x     -32%    +1.85  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.26x     -32%    +1.96  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    -0.15x     -32%    +2.07  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.21x     -32%    +1.85  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.18x     -32%    +1.85  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.19x     -32%    +2.15  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.19x     -48%    +1.85  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.19x     -32%    +1.85  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2008 print (November 5, 2008) — the next read on Automotive EBIT (-15.4% now) and the forecast
+  (2) EBIT margin — +14.3bp in Q2 2008: plant utilization in Automotive against the mix of Defence orders billed
+  (3) The FY08 outlook: 'the Group’s EBIT of between €280 million and €290 million budgeted for all of 2008 can be reconfirmed.' (report on H1/2008)
+  (4) Pre-tax margin — 4.15% in Q2 2008 (+23.6bp): EBIT after interest
+  (5) Capital return at 7x — dividend €1.30 a year; Rheinmetall held 1,051,417 treasury shares at the end of 2007 and 1,476,090 by February 22, 2008: management's own read of the multiple
+  ◉ BUY  |  EPP floor €42  |  ADD below ~€48  |  TRIM above €101
+════════════════════════════════════════════════════════════════════════
+

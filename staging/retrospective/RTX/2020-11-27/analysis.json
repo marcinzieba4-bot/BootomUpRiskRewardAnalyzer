@@ -1,0 +1,319 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RTX",
+ "company": "Raytheon Technologies Corporation",
+ "as_of": "2020-11-27",
+ "price_date": "2020-11-27",
+ "price": 73.91,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aerospace and defense signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'As a result of the Separation Transactions, we are now a focused aerospace and defense company with a defined operating cycle.' The FY2019 10-K, whose risk factors the 8-K leaves as they are, says that the results of the commercial and military aerospace businesses 'are directly tied to the economic conditions in the commercial aviation and defense industries, which are cyclical in nature' (its own word, so CYCLICAL; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for aerospace or defense on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2019 10-K names the cloud only as a place of cyber attacks, 'attacks on the IT infrastructure of third parties (both on premises and in the cloud)'; ECOMMERCE to physical retail, malls, grocery and the distribution of consumer goods; the FY2019 10-K does not mention e-commerce; STREAMING to television networks and pay-TV; the FY2019 10-K does not mention streaming; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the company holds no oil, gas or coal reserves, and of climate rules the FY2019 10-K says 'Changes in climate-related concerns, or in the regulation of such concerns, including greenhouse gas emissions, could subject us to additional costs and restrictions, including compliance costs and increased energy and raw materials costs'; EV to combustion powertrains, auto parts and fuel retail; the company makes no road vehicles or parts for them, and the FY2019 10-K does not mention electric vehicles; CRYPTO to payments networks, banks, exchanges and remittance; the FY2019 10-K does not mention cryptocurrencies or blockchain), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'As a result of the Separation Transactions, we are now a focused aerospace and defense company with a defined operating cycle.' The FY2019 10-K, whose risk factors the 8-K leaves as they are, says that the results of the commercial and military aerospace businesses 'are directly tied to the economic conditions in the commercial aviation and defense industries, which are cyclical in nature' (its own word, so CYCLICAL; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for aerospace or defense on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2019 10-K names the cloud only as a place of cyber attacks, 'attacks on the IT infrastructure of third parties (both on premises and in the cloud)'; ECOMMERCE to physical retail, malls, grocery and the distribution of consumer goods; the FY2019 10-K does not mention e-commerce; STREAMING to television networks and pay-TV; the FY2019 10-K does not mention streaming; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the company holds no oil, gas or coal reserves, and of climate rules the FY2019 10-K says 'Changes in climate-related concerns, or in the regulation of such concerns, including greenhouse gas emissions, could subject us to additional costs and restrictions, including compliance costs and increased energy and raw materials costs'; EV to combustion powertrains, auto parts and fuel retail; the company makes no road vehicles or parts for them, and the FY2019 10-K does not mention electric vehicles; CRYPTO to payments networks, banks, exchanges and remittance; the FY2019 10-K does not mention cryptocurrencies or blockchain), so the watch list is empty. cyclical (obsolescence risk 2/5); price fair; Ratio B 0.94x; +30% to EPP floor; model-vs-market gap +0.01; conservative 2yr +50%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.94,
+  "ratio_b_fmt": "0.94x",
+  "epp": 56.84,
+  "epp_gap_pct": 30.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.8,
+  "sca": 0.1,
+  "adj_composite": 1.9,
+  "market_composite": 1.89,
+  "adj_gap": 0.01,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 50.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.85,
+    "pe": 15.0,
+    "price": 28,
+    "desc": "EPS -32.5%/yr (worst year FY10-FY19 ex-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.91,
+    "pe": 16.7,
+    "price": 115,
+    "desc": "EPS +30.4%/yr (Q3 revenues YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.91,
+    "pe": 17.8,
+    "price": 123,
+    "desc": "EPS +30.4%/yr (FY10-FY19 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.05,
+    "pe": 18.5,
+    "price": 186,
+    "desc": "EPS +57.3%/yr (best 2-yr run FY10-FY19 ex-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.94,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 50.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.83,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 50.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 30.0,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 50.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.85,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 50.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.04,
+   "epp_gap_pct": 30.0,
+   "adj_gap": -0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 50.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.94,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 0.31,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 50.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.94,
+   "epp_gap_pct": 7.1,
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 50.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.94,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 50.3,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "RTX (retrospective, 2020-11-27) ◎ ACCUMULATE — Ratio B 0.94x (62.1% downside to Bear $28 / +66.4% upside to Bull $123) | Adj composite 1.90 vs market 1.89: gap +0.01 [FAIRLY VALUED] | +30% against the EPP floor $57 (14x FY20E $4.06) | Conservative 2-yr case: +50.3% total (+25.1%/yr) | At 18.2x FY20E the 15% hurdle price $98 sits at or below the BASE case; Pratt & Whitney revenues -33.9% in Q3 2020, forward revenues +29.7% (Q3 2020 revenue growth (no FY20 guide)); no theme in the registry is live for aerospace or defense on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "UT104",
+   "published": "2020-10-28",
+   "filed": "accepted 2020-10-27 16:49 ET, after the close: counted from the next trading day",
+   "title": "Raytheon Technologies Corporation, 2019 annual report recast without Carrier and Otis (8-K exhibit 99.2) (accession 0000101829-20-000072)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000072/utx-20201027.htm",
+   "supports": "2019 from continuing operations; the one-off effects of 2017-2019 on that basis"
+  },
+  {
+   "id": "UT96K",
+   "published": "2020-02-06",
+   "filed": "accepted 2020-02-06 06:55 ET, before the open",
+   "title": "United Technologies Corporation, FY2019 Form 10-K (accession 0000101829-20-000013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000013/utx-20191231_d2.htm",
+   "supports": "the business and risk-factor sentences"
+  },
+  {
+   "id": "UT103",
+   "published": "2020-10-28",
+   "filed": "accepted 2020-10-27 16:43 ET, after the close: counted from the next trading day",
+   "title": "Raytheon Technologies Corporation, Q3 2020 Form 10-Q (accession 0000101829-20-000071)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000071/utx-20200930.htm",
+   "supports": "the $0.475 quarterly dividend, again"
+  },
+  {
+   "id": "UT95",
+   "published": "2020-01-28",
+   "filed": "accepted 2020-01-28 06:46 ET, before the open",
+   "title": "United Technologies Corporation, Q4 and full-year 2019 results (8-K exhibit 99) (accession 0000101829-20-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000005/utx-20200128.htm",
+   "supports": "the Q4 2019 print and the 2019 figures; no 2020 guide for the company"
+  },
+  {
+   "id": "UT99",
+   "published": "2020-05-07",
+   "filed": "accepted 2020-05-07 07:07 ET, before the open",
+   "title": "Raytheon Technologies Corporation, Q1 2020 results (8-K exhibit 99) (accession 0000101829-20-000029)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000029/utx-20200507.htm",
+   "supports": "the Q1 2020 print; no outlook"
+  },
+  {
+   "id": "UT101",
+   "published": "2020-07-28",
+   "filed": "accepted 2020-07-28 06:58 ET, before the open",
+   "title": "Raytheon Technologies Corporation, Q2 2020 results (8-K exhibit 99) (accession 0000101829-20-000051)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000051/rtx-20200728.htm",
+   "supports": "the Q2 2020 print, Carrier and Otis discontinued"
+  },
+  {
+   "id": "UT102",
+   "published": "2020-10-27",
+   "filed": "accepted 2020-10-27 06:59 ET, before the open",
+   "title": "Raytheon Technologies Corporation, Q3 2020 results (8-K exhibit 99) (accession 0000101829-20-000066)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000066/rtx-20201027.htm",
+   "supports": "the Q3 2020 print"
+  },
+  {
+   "id": "UT98",
+   "published": "2020-04-03",
+   "filed": "accepted 2020-04-03 09:10 ET, before the open",
+   "title": "Raytheon Technologies Corporation, completion of the Raytheon merger (8-K, item 7.01) (accession 0001140361-20-007906)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000114036120007906/nc10010681x1_8k.htm",
+   "supports": "the new name and symbol; the outlooks of two segments withdrawn"
+  },
+  {
+   "id": "UT97",
+   "published": "2020-03-13",
+   "filed": "accepted 2020-03-13 08:01 ET, before the open",
+   "title": "United Technologies Corporation, board approval of the separations (8-K exhibit 99.1) (accession 0001140361-20-005675)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000114036120005675/nc10009877x1_8k.htm",
+   "supports": "the distributions of Carrier and Otis: ratios, record date and effective time"
+  },
+  {
+   "id": "UT96",
+   "published": "2020-02-06",
+   "filed": "accepted 2020-02-06 06:55 ET, before the open",
+   "title": "United Technologies Corporation, FY2019 Form 10-K (annual report, exhibit 13) (accession 0000101829-20-000013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000013/utx-20191231_d2.htm",
+   "supports": "the FY2019 history vintage: 2015-2019"
+  },
+  {
+   "id": "UT90",
+   "published": "2019-02-07",
+   "filed": "accepted 2019-02-07 06:40 ET, before the open",
+   "title": "United Technologies Corporation, FY2018 Form 10-K (annual report, exhibit 13) (accession 0000101829-19-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182919000007/a2018-12x31form10xk.htm",
+   "supports": "the FY2018 history vintage: 2014-2018"
+  },
+  {
+   "id": "UT82",
+   "published": "2018-02-09",
+   "filed": "accepted 2018-02-08 19:27 ET, after the close: counted from the next trading day",
+   "title": "United Technologies Corporation, FY2017 Form 10-K (annual report, exhibit 13) (accession 0000101829-18-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182918000005/a2017-12x31form10xk.htm",
+   "supports": "the FY2017 history vintage: 2013-2017"
+  },
+  {
+   "id": "UT75",
+   "published": "2017-02-09",
+   "filed": "accepted 2017-02-09 06:31 ET, before the open",
+   "title": "United Technologies Corporation, FY2016 Form 10-K (annual report, exhibit 13) (accession 0000101829-17-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182917000007/a2016-12x31form10xk.htm",
+   "supports": "the FY2016 history vintage: 2012-2016"
+  },
+  {
+   "id": "UT67",
+   "published": "2016-02-11",
+   "filed": "accepted 2016-02-11 06:43 ET, before the open",
+   "title": "United Technologies Corporation, FY2015 Form 10-K (annual report, exhibit 13) (accession 0000101829-16-000050)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182916000050/a2015-12x31form10xk.htm",
+   "supports": "the FY2015 history vintage: 2011-2015 without Sikorsky"
+  },
+  {
+   "id": "UT58",
+   "published": "2015-02-05",
+   "filed": "accepted 2015-02-05 06:57 ET, before the open",
+   "title": "United Technologies Corporation, FY2014 Form 10-K (annual report, exhibit 13) (accession 0000101829-15-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182915000005/a2014-12x31form10xk.htm",
+   "supports": "the FY2014 history vintage: 2010-2014"
+  },
+  {
+   "id": "UT89",
+   "published": "2019-01-23",
+   "filed": "accepted 2019-01-23 07:10 ET, before the open",
+   "title": "United Technologies Corporation, Q4 and full-year 2018 results (8-K exhibit 99) (accession 0000101829-19-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182919000002/a2018-12x318xker.htm",
+   "supports": "the Q4 2018 print, the 2018 figures and the 2019 guide"
+  },
+  {
+   "id": "UT81",
+   "published": "2018-01-24",
+   "filed": "accepted 2018-01-24 06:18 ET, before the open",
+   "title": "United Technologies Corporation, Q4 and full-year 2017 results (8-K exhibit 99) (accession 0000101829-18-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182918000002/a2017-12x318xker.htm",
+   "supports": "the Q4 2017 print, the 2017 figures and the 2018 guide"
+  },
+  {
+   "id": "UT74",
+   "published": "2017-01-25",
+   "filed": "accepted 2017-01-25 07:10 ET, before the open",
+   "title": "United Technologies Corporation, Q4 and full-year 2016 results (8-K exhibit 99) (accession 0000101829-17-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182917000002/a2016-12x318xken.htm",
+   "supports": "the Q4 2016 print, the 2016 figures and the 2017 guide"
+  },
+  {
+   "id": "UT66",
+   "published": "2016-01-27",
+   "filed": "accepted 2016-01-27 07:28 ET, before the open",
+   "title": "United Technologies Corporation, Q4 and full-year 2015 results (8-K exhibit 99) (accession 0000101829-16-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182916000044/a2015-12x318xker.htm",
+   "supports": "the Q4 2015 print, adjusted EPS for 2015 and 2014, and the 2016 guide"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-11-27",
+   "title": "Yahoo Finance daily prices, Raytheon Technologies Corporation common stock (NYSE: RTX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com",
+   "supports": "close $73.91 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2010-11-29, on the share basis after the 2-for-1 splits of 1999 and 2005; the days before 2020-04-03 as traded, with Carrier and Otis"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

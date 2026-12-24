@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  WMB  ·  The Williams Companies, Inc.  ·  $28.32  ·  RETROSPECTIVE as of 2021-10-08
+  Signal: ◉ BUY   Ratio B: 0.30x   Adj gap: +1.01  [UNDERVALUED]
+  Point-in-time: 22 sources, latest published 2021-10-08; latest print Q2 2021 (Aug 2)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Transmission & Gulf of M  $     4.3  $   4.3  $   4.3      +0.0      +0.0
+    -4.7% revenues in FY20
+  Northeast G&P             $     1.9  $   1.9  $   1.9      +0.0      +0.0
+    +1.9% revenues in FY20
+  West                      $     3.7  $   3.7  $   3.6      +0.0      -0.1
+    -11.1% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     9.9  $   9.9  $   9.8      +0.0      -0.1
+  FY2021E = FY20 $7.72B × (1 + 28.3%: no FY21 revenue guide in numbers, Q2 2021 revenues as reported, applied to the year (no FY21 revenue guide)); split pro rata to FY20 segment revenues (the segment note; Other and eliminations left out)
+  Q2 2021 (Aug 2): revenues $2.28B +28.2%; Midstream segment profit n/r, E&P segment profit n/r;
+  operating margin 26.28% (-808.0bp); pre-tax margin 19.32% (-494.0bp); EPS $0.27 vs $0.25
+  Activity: revenues $2,283M vs $1,781M a year earlier; Midstream Gas & Liquids segment profit n/r: from the Q1 2010 release the Williams Partners segment holds the midstream business with the gas pipelines, and no release reports Midstream Gas & Liquids segment profit (scored at BASE); Exploration & Production segment profit n/r: WPX Energy, the former segment, is in discontinued operations from the Q4 2011 release (spun off 2011-12-31; scored at BASE); operating income $600M, income before income taxes $441M (before the noncontrolling interests; the year-ago quarter as the release shows it); cash and cash equivalents $1,201M at the quarter's end (consolidated); EPS adjusted diluted $0.27 vs $0.25 (GAAP $0.25 vs $0.25)
+  FY21: no revenue or margin guide in numbers (BASE takes Q2 2021 revenue growth as reported); EPS $1.17 from the Q2 2021 release: 'Adjusted diluted earnings per common share | 1.09 | 1.17 | 1.25'
+
+  FY2021E EPS check:  $9.9B × 3.6% pre-tax × (1−28.5%) ÷ 1.218B  =  $0.21  (FY2021E: adjusted EPS guide (the history's measure), the Q2 2021 release's 'Adjusted diluted earnings per common share' $1.09-1.25, midpoint = $1.17)
+  FY2023E BEAR check: $9.9B × 3.6% ÷ 1.409B  =  $0.18  (scenario $0.62)
+  FY2023E BULL check: $9.8B × 4.0% ÷ 1.409B  =  $0.20  (scenario $1.70)
+  Every 1pp of pre-tax margin ≈ $0.06 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Midstream segment profit growth    -81.0%  ≥-38.0%    ≥4.0%  ≥179.0%       n/r  ◦ BASE  ██░░
+  E&P segment profit growth         -134.0%  ≥-41.0%   ≥52.0%  ≥982.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                     -72.0%  ≥-30.0%   ≥12.0%  ≥385.0%    +28.2%  ▲ BULL  ███░
+  Operating margin change           -4710.0bp  ≥-2460.0bp  ≥-220.0bp  ≥540.0bp  -808.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -9060.0bp  ≥-4550.0bp  ≥-40.0bp  ≥2610.0bp  -494.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   1.48 / 4.00  (back-solved from $28 + 15% hurdle)
+  SCA adjustment:    +0.34  ·  EPP-distance adj +0.00  →  Adj composite 2.49  →  Gap +1.01  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenues -5.9%; Q2 Midstream segment profit n/r, operating margin 26.28% (-808bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 24.2x FY21E vs a 35.0x 10-yr median (22nd percentile of its own range)  (+0.47 × 25%  =  +0.117)
+    +  Growth vs own history: no FY21 revenue guide in numbers, Q2 2021 revenues as reported +28.2% vs a -3.6% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY20 free cash flow $2.26B (consolidated), dividend $1.64 a year, no purchases of treasury stock in 2020 (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Midstream segment profit growth        n/r    -81.0%     n/r  NGL margins and processing volumes fall
+  E&P segment profit growth              n/r   -134.0%     n/r  Gas prices and basis differentials fall
+  Revenue growth                      +28.2%    -72.0%  -100.2%  Commodity prices and marketed volumes…
+  Operating margin change           -808.0bp  -4710.0bp  -3902.0bp  Costs and charges outrun revenues
+  Pre-tax margin change             -494.0bp  -9060.0bp  -8566.0bp  Interest and charges as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers natur…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$28  (model)  /  $12 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: Midstream segment profit growth went from n/r (Q1 2021) to n/r (Q2 2021);
+  the bear case needs E&P (n/r now) and revenues
+  (+28.2% now) to give way as well. Fee-based pipelines and gathering carry most of the cash, NGL and olefin margins
+  the rest; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.17  (FY2021E: adjusted EPS guide (the history's measure), the Q2 2021 release's 'Adjusted diluted earnings per common share' $1.09-1.25, midpoint = $1.17)
+  Min viable P/E at panic:          24x  [median of calendar-year P/E lows: 2011 21.5x, 2012 24.2x, 2013 39.1x, 2014 53.6x, 2015 39.9x, 2016 18.6x, 2017 42.9x, 2018 26.1x, 2019 22.2x, 2020 8.4x, 2021 17.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $28/share
+  Current $28 vs Updated EPP $28:  +1%  moderate distance to floor
+  Bear $12 vs Updated EPP $28:  -57%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Midstream segment profit growth            -38.0        n/r   BASE floor (not reported now)
+  E&P segment profit growth                  -41.0        n/r   BASE floor (not reported now)
+  Revenue growth                             -30.0      -58.2   BASE floor (vs +28 now)
+  Operating margin change                  -2460.0    -1652.0   BASE floor (vs -808 now)
+  Pre-tax margin change                    -4550.0    -4056.0   BASE floor (vs -494 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.17 × (1+18.6%)² = $1.65
+  At 35x P/E (conservative):  $58/share
+  + Cumul. dividends (2yr):  +$3.38/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $58  (▲29 from $28)
+  Conservative total return:  +115% over 2yr  = +58%/yr
+
+  At 24.2x the multiple is already near its 35x median, so the conservative
+  case is a growth question: breakeven at 35x needs FY2023E EPS of $0.71,
+  i.e. -22.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $18.26  –  $28.35  (at 100th pct of range)
+  Annual dividend:      $1.64/share  (yield 5.8%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 0.77
+  1-sigma range (1yr):  $20  –  $36  ($28 ± 28%)
+  2-sigma range (1yr):  $13  –  $44
+  ────────────────────────────────────────────────────────────
+  Bear $12 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  An energy infrastructure company: interstate gas pipelines, gathering and processing, NGLs and olefins with a 0.8 beta: the stock is +55% off its November
+  low while Midstream segment profit growth went from n/r (Q1 2021) to n/r (Q2 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.62  19.6x  $     12    15.5%     54.7%   -39.2pp  EPS -27.0%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        1.70  35.0x  $     60    54.1%     33.8%   +20.3pp  EPS +20.6%/yr (Q2 revenues + margin + buyback); P/E at its 10-yr median
+  BULL        1.70  48.1x  $     82    25.6%      9.7%   +15.9pp  EPS +20.6%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.84  78.3x  $    144     4.8%      1.8%    +3.0pp  EPS +25.4%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $62  /  Market EV: $37  /  Current: $28
+  Conservative EV (2yr, ④): $58 + $3.38 divs = $61 total value
+  Downside (→ Bear $12): 57.6%   Upside (→ Bull $82): 189.5%   Ratio B 0.30x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $28 the market needs $37 in two years —
+  at or below the BASE case. That is a market composite of 1.48 against a model
+  read of 2.49: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.30x      +1%    +1.01  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.12x      +1%    +1.49  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.55x      +1%    +0.69  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.28x      +1%    +1.03  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.32x      +1%    +0.99  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.30x      +1%    +1.31  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.30x     -10%    +1.21  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.30x      +1%    +1.08  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October or early November) — the next read on Midstream (n/r now) and E&P (n/r now) segment profit
+  (2) Margins — operating -808.0bp and pre-tax -494.0bp in Q2 2021: charges, interest and commodity prices
+  (3) The FY21 outlook — adjusted EPS $1.17 (the Q2 2021 release's 'Adjusted diluted earnings per common share' $1.09-1.25, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY20 net cash provided by operating activities $3,496.0M less capital expenditures $1,239.0M (consolidated)
+  (5) Capital return at 24x — no purchases of treasury stock in 2020 (the statement of cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $28  |  ADD below ~$51  |  TRIM above $82
+════════════════════════════════════════════════════════════════════════
+
