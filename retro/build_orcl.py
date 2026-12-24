@@ -26,11 +26,22 @@ The kind is CYCLICAL on the 10-K's own words ("cyclicality and seasonality of ou
 live, is scoped to IT services; Oracle's consulting business is under a sixth of revenue, so the watch list is empty and the "why" says so.
 Any other live theme ('theme_reads'), any event, guide, change of name or split is refused until its encoding is decided.
 
+2010-2013 (retro/README.md, "ORCL 2010-2013"; no earlier model changes):
+  - Sun Microsystems' hardware systems lines are in total revenue as reported from the Q3 FY10 release, so BASE holds the bought growth (the AVGO rule);
+    the signals keep their five lines, and hardware systems is a line of the segment bridge from the Q4 FY10 print,
+  - the P/E window's start (June 2000) stops binding in June 2010, and fiscal 2000 leaves the ten years with the FY2010 10-K,
+  - CLOUD goes live on 2012-10-30 and its scope names legacy databases: the 10-K in force says that rivals offer cloud software as an alternative to
+    buying it ('cloud' on the vintage), so CLOUD is on the watch list, company-acknowledged, with no market read (the MSFT rule: text only),
+  - the new license line takes the releases' new name from the Q1 FY13 release ('lic_line'),
+  - three quarterly dividends paid at once in December 2012 leave the declared rate as it is,
+  - 'listings': NYSE from its first trading day there, 2013-07-15.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a print in a print's week. Every release
 came after the close, so a print counts from the next trading day; one that counts from a Friday meets that Friday's close.
 
 Usage
   python3 retro/build_orcl.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+  python3 retro/build_orcl.py --weekly 2010-01-01 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_orcl.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ORCL/20*/ --no-index
 """
@@ -62,7 +73,8 @@ RULE_T_UNITS = {"licenses": 1, "support": 1, "revenue": 1, "deferred": 1, "op_ma
 RAW_KEYS = {k + s for k in ("lic", "sup", "rev", "op", "def") for s in ("_m", "_prior_m")}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "sales_cc_pct", "lic_pct", "lic_cc_pct",
               "sup_pct", "sup_cc_pct", "svc_pct", "def_pct", "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_non_gaap", "eps_non_gaap_prior",
-              "items_note", "diluted_shares_m", "net_debt_m", "net_debt_date", "buyback_note", "outlook", "plan_quote", "next_print", "fy_actual"}
+              "items_note", "diluted_shares_m", "net_debt_m", "net_debt_date", "buyback_note", "outlook", "plan_quote", "next_print", "fy_actual",
+              "hw_m", "hw_prior_m", "lic_line"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "revenue_usd_b", "diluted_shares_m", "sales_growth", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
 NOTE_KEYS = {"published", "source", "topic", "text", "quote", "ends"}
@@ -201,15 +213,40 @@ def build(as_of, facts, raw, spx, engine, out):
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(yr, key=lambda d: px[d][2])
 
-    # ── era-dependent text: no disruption theme in scope for an enterprise software company ──
+    # ── era-dependent text: which live themes the company's own 10-K brings into scope ──
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
     reads = h.get("theme_reads", {})               # a later theme's reading on the 10-K's own words, one per vintage
-    assert live[0][1] == "OFFSHORE" and all(k in reads for _, k, _ in live[1:]), (as_of, "a live theme needs its reading of Oracle's own filings first", live)
-    why = (f"{h['why']}. No disruption theme in the registry covers enterprise software on this date (OFFSHORE is scoped to '{live[0][2]}'; consulting was "
-           f"{h['consulting_share_pct']:.1f}% of revenue in that 10-K)" + "".join(f"; {k}, scoped to '{sc}', {reads[k]}" for _, k, sc in live[1:]))
+    cloud = h.get("cloud") if any(k == "CLOUD" for _, k, _ in live) else None
+    other = [x for x in live[1:] if not (cloud and x[1] == "CLOUD")]
+    assert live[0][1] == "OFFSHORE" and all(k in reads for _, k, _ in other), (as_of, "a live theme needs its reading of Oracle's own filings first", live)
+    share = f"{h.get('consulting_label', 'consulting was')} {h['consulting_share_pct']:.1f}% of revenue in that 10-K"
+    if cloud:
+        scope = next(sc for _, k, sc in live if k == "CLOUD")
+        why = (f"{h['why']}. CLOUD, live and scoped to '{scope}', is on the watch list, company-acknowledged, with no market read; OFFSHORE is scoped to "
+               f"'{live[0][2]}' ({share})")
+    else:
+        why = f"{h['why']}. No disruption theme in the registry covers enterprise software on this date (OFFSHORE is scoped to '{live[0][2]}'; {share})"
+    why += "".join(f"; {k}, scoped to '{sc}', {reads[k]}" for _, k, sc in other)
+    watch, factors, evidence = [], [], []
+    sig_name, trigger = "Disruption theme: none in scope", "No live theme covers software makers"
+    theme_summary = "no disruption theme has dated evidence"
+    if cloud:       # the MSFT CLOUD rule: the 10-K's competition words put it on the watch list; the factor pair nets to zero and the signal stays at 2/4
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        watch = [{"theme": "CLOUD", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: Oracle's own {cloud['doc']} says '{cloud['risk_quote']}'" + (f" and '{cloud['more_quote']}'" if "more_quote" in cloud else "") +
+                             f" It adds that '{cloud['price_quote']}'. It sells such services itself: '{cloud['own_quote']}' The stock trades at {close / eps_now:.1f}x "
+                             f"{fy_e_s}: {val_word}. Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market pricing cloud "
+                             "substitution of Oracle's licensed software specifically.")}]
+        factors = [("Cloud services: Oracle sells its applications and database by subscription as well", 0.2, 0.10),
+                   (f"Cloud competition ({cloud['doc']}): 'competitive alternatives to buying software and hardware'", -0.2, 0.10)]
+        evidence = [h["sources"][0]]
+        sig_name, trigger = "Cloud: net effect on licenses", "Customers move to rivals' cloud software"
+        theme_summary = "cloud is live and company-acknowledged; no dated evidence ties the multiple to it"
     cc = lambda v: f"{v:+.0f}%"
+    hardware = "" if "hw_m" not in latest else (f"hardware systems ${latest['hw_m']:,.0f}M " + (f"({pct(latest['hw_prior_m'], latest['hw_m']):+.1f}% in dollars); " if latest["hw_prior_m"] else "(none a year earlier); "))
+    hardware += f"the release names the new license line '{latest['lic_line']}'; " if "lic_line" in latest else ""
     activity = (f"In constant currency: new licenses {cc(latest['lic_cc_pct'])}, updates and support {cc(latest['sup_cc_pct'])}, total revenue {cc(latest['sales_cc_pct'])}; services "
-                f"{latest['svc_pct']:+.1f}% in dollars; {latest['items_note']}; the release's non-GAAP EPS, ${latest['eps_non_gaap']:.2f} vs ${latest['eps_non_gaap_prior']:.2f}, also "
+                f"{latest['svc_pct']:+.1f}% in dollars; {hardware}{latest['items_note']}; the release's non-GAAP EPS, ${latest['eps_non_gaap']:.2f} vs ${latest['eps_non_gaap_prior']:.2f}, also "
                 f"removes stock-based compensation and that amortization: not used")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -220,7 +257,10 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company, exchange = h["company"], h["exchange"]
-    ids = list(h["sources"]) + [x["note_source"] for x in h["excluded"].values()] + [p["source"] for p in prints] + [public[i - 1]["source"], d_["source"]] + [x["source"] for x in shown]
+    listing = [x for x in facts.get("listings", []) if x["published"] <= as_of and x["effective"] <= as_of and x["effective"] > h["published"]][-1:]
+    if listing:
+        exchange = listing[0]["exchange"]
+    ids = list(h["sources"]) + [x["note_source"] for x in h["excluded"].values()] + [p["source"] for p in prints] + [public[i - 1]["source"], d_["source"]] + [x["source"] for x in shown + listing]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {h['symbol']}) and S&P 500, truncated at AS_OF",
@@ -235,6 +275,7 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     R = repr
+    J = lambda s: json.dumps(s, ensure_ascii=False)
     head = f'''#!/usr/bin/env python3
 """
 ORCL Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
@@ -262,8 +303,8 @@ PIT_PROFILE = {{
     "kind": "CYCLICAL",
     "risk": 2,
     "why": {R(why)},
-    "theme_watch": [],
-    "evidence": [],
+    "theme_watch": {R(watch)},
+    "evidence": {R(evidence)},
 }}
 
 # ── FACTS: market (prices truncated at AS_OF, as traded on each day) ──────────
@@ -309,22 +350,22 @@ SHARES_DIL_B    = {num_lit(f"{latest['diluted_shares_m'] / 1000:.4f}", as_of)}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, " + ", ".join(f"{n} {g:+.1f}%" for n, _, g in h["groups"]) + f"; {latest['quarter']} operating margin {latest['op_margin']:.2f}% ({latest['op_margin_bp']:+.0f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, " + ", ".join(f"{n} {g:+.1f}%" if g is not None else f"{n} new" for n, _, g in h["groups"]) + f"; {latest['quarter']} operating margin {latest['op_margin']:.2f}% ({latest['op_margin_bp']:+.0f}bp)")}
 BALANCE_TEXT    = {R((f"Net debt ${latest['net_debt_m'] / 1000:.2f}B" if latest["net_debt_m"] > 0 else f"Net cash ${-latest['net_debt_m'] / 1000:.2f}B") + f" at {latest['net_debt_date']} (borrowings against cash and marketable securities in its release), " + (f"dividend ${dividend:.2f} a year" if dividend else "no dividend"))}
 ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R((f"a dividend of ${dividend:.2f} a year; " if dividend else "no dividend; ") + latest["buyback_note"])}
-THEME_FACTORS   = []
-THEME_SIGNAL_NAME    = "Disruption theme: none in scope"
-THEME_SIGNAL_TRIGGER = "No live theme covers software makers"
-THEME_SUMMARY        = "no disruption theme has dated evidence"
-KEY_TRIGGER_TAIL     = "Weak\\n  economic conditions 'have negatively affected' revenues before, by the company's own account."
+THEME_FACTORS   = {R(factors)}
+THEME_SIGNAL_NAME    = {J(sig_name)}
+THEME_SIGNAL_TRIGGER = {J(trigger)}
+THEME_SUMMARY        = {J(theme_summary)}
+KEY_TRIGGER_TAIL     = {J(h.get("trigger_tail", "Weak\n  economic conditions 'have negatively affected' revenues before, by the company's own account."))}
 CATALYST_3      = {R(f"(3) A {fy_now} guide — none in numbers in its releases; the {latest['quarter']} print carried GAAP EPS of ${latest['eps_q']:.2f}")}
 CATALYST_4      = {R(f"(4) Deferred revenues — ${latest['raw']['def_m'] / 1000:.2f}B, {latest['def_pct']:+.1f}% on the year: support billed ahead")}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
-    return tag, latest["quarter"], "none"
+    return tag, latest["quarter"], "CLOUD (watch)" if cloud else "none"
 
 
 def main():

@@ -1,0 +1,256 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ORCL",
+ "company": "Oracle Corporation",
+ "as_of": "2013-12-27",
+ "price_date": "2013-12-27",
+ "price": 37.98,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); enterprise software signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "CYCLICAL, on the FY2013 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'We are the world’s largest provider of enterprise software and a leading provider of computer hardware products and services that are engineered to work together in the cloud and in the data center'; on competing ways to deliver software: 'several companies offer software-as-a-service (SaaS) or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware, and customer interest in cloud or SaaS solutions is increasing'. CLOUD, live and scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is on the watch list, company-acknowledged, with no market read; OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' (services, consulting among them, were 11.8% of revenue in that 10-K)",
+  "theme_watch": [
+   {
+    "theme": "CLOUD",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Oracle's own FY2013 10-K says 'several companies offer software-as-a-service (SaaS) or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware, and customer interest in cloud or SaaS solutions is increasing.' and 'Vendors that offer SaaS, cloud or BPO solutions may persuade our customers not to purchase our on-premise products.' It adds that 'increased distribution of applications through cloud and SaaS providers, may reduce the average price for our products or adversely affect other sales of our products'. It sells such services itself: 'Oracle Cloud is a comprehensive set of cloud service offerings that is designed to provide customers and partners with access to application services, social services, platform services and common infrastructure services on a subscription basis that we host, manage and support.' The stock trades at 16.8x FY14E: near its own median. Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market pricing cloud substitution of Oracle's licensed software specifically."
+   }
+  ],
+  "evidence": [
+   "OC54"
+  ]
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "CYCLICAL, on the FY2013 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'We are the world’s largest provider of enterprise software and a leading provider of computer hardware products and services that are engineered to work together in the cloud and in the data center'; on competing ways to deliver software: 'several companies offer software-as-a-service (SaaS) or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware, and customer interest in cloud or SaaS solutions is increasing'. CLOUD, live and scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is on the watch list, company-acknowledged, with no market read; OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' (services, consulting among them, were 11.8% of revenue in that 10-K). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.21x; +20% to EPP floor; model-vs-market gap -0.37; conservative 2yr +14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.21,
+  "ratio_b_fmt": "0.21x",
+  "epp": 31.64,
+  "epp_gap_pct": 20.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.65,
+  "sca": 0.088,
+  "adj_composite": 1.737,
+  "market_composite": 2.11,
+  "adj_gap": -0.37,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 14.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.26,
+    "pe": 14.2,
+    "price": 32,
+    "desc": "Flat EPS (worst year FY04-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.45,
+    "pe": 18.7,
+    "price": 46,
+    "desc": "EPS +4.1%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.16,
+    "pe": 20.8,
+    "price": 66,
+    "desc": "EPS +18.2%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.74,
+    "pe": 23.0,
+    "price": 86,
+    "desc": "EPS +28.7%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 20.0,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": 20.0,
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.33,
+   "epp_gap_pct": 20.0,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.17,
+   "epp_gap_pct": 20.0,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.27,
+   "epp_gap_pct": 20.0,
+   "adj_gap": -0.48,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 20.0,
+   "adj_gap": -0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -1.1,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 20.0,
+   "adj_gap": -0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "ORCL (retrospective, 2013-12-27) ◉ BUY — Ratio B 0.21x (15.7% downside to Bear $32 / +73.8% upside to Bull $66) | Adj composite 1.74 vs market 2.11: gap -0.37 [MODESTLY OVERVALUED] | +20% above the EPP floor $32 (14x FY14E $2.26) | Conservative 2-yr case: +14.2% total (+7.1%/yr) | At 16.8x FY14E the 15% hurdle price $50 sits between the BASE and BULL cases; new license revenue -0.4% and updates and support +6.0% in Q2 FY14, forward revenues +3% (no Q3 FY14 revenue guide, Q2 FY14 revenue in constant currency); cloud is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "OC54",
+   "published": "2013-06-27",
+   "filed": "accepted 2013-06-26 17:24 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2013 Form 10-K (accession 0001193125-13-272832)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312513272832/d531515d10k.htm",
+   "supports": "the FY2013 history vintage: fiscal 2009-2013; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC48",
+   "published": "2012-06-27",
+   "filed": "accepted 2012-06-26 17:25 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2012 Form 10-K (accession 0001193125-12-284007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312512284007/d369484d10k.htm",
+   "supports": "the FY2012 history vintage: fiscal 2008-2012; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC41",
+   "published": "2011-06-28",
+   "filed": "accepted 2011-06-27 21:44 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2011 Form 10-K (accession 0001193125-11-174819)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312511174819/d10k.htm",
+   "supports": "the FY2011 history vintage: fiscal 2007-2011; the business and competition sentences"
+  },
+  {
+   "id": "OC36",
+   "published": "2010-07-01",
+   "filed": "accepted 2010-06-30 21:59 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2010 Form 10-K (accession 0001193125-10-151896)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312510151896/d10k.htm",
+   "supports": "the FY2010 history vintage: fiscal 2006-2010; the business and competition sentences"
+  },
+  {
+   "id": "OC26",
+   "published": "2009-06-30",
+   "filed": "accepted 2009-06-29 17:05 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2009 Form 10-K (accession 0000950123-09-018689)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095012309018689/f52658e10vk.htm",
+   "supports": "the FY2009 history vintage: fiscal 2005-2009; the business and competition sentences"
+  },
+  {
+   "id": "OC20",
+   "published": "2008-07-02",
+   "filed": "accepted 2008-07-02 06:01 ET, before the open",
+   "title": "Oracle Corporation, FY2008 Form 10-K (accession 0000950134-08-012257)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095013408012257/f41477e10vk.htm",
+   "supports": "the FY2008 history vintage: fiscal 2004-2008; the business and competition sentences"
+  },
+  {
+   "id": "OC53",
+   "published": "2013-06-21",
+   "filed": "accepted 2013-06-20 16:08 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2013 results (8-K) (accession 0001193125-13-265781)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312513265781/d547425d8k.htm",
+   "supports": "the Q4 FY13 print and the fiscal 2013 figures; the $0.12 quarterly dividend"
+  },
+  {
+   "id": "OC56",
+   "published": "2013-09-19",
+   "filed": "accepted 2013-09-18 16:11 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2014 results (8-K) (accession 0001193125-13-370408)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312513370408/d598627d8k.htm",
+   "supports": "the Q1 FY14 print"
+  },
+  {
+   "id": "OC57",
+   "published": "2013-12-19",
+   "filed": "accepted 2013-12-18 16:17 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2014 results (8-K) (accession 0001193125-13-477656)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312513477656/d643146d8k.htm",
+   "supports": "the Q2 FY14 print"
+  },
+  {
+   "id": "OC55",
+   "published": "2013-07-03",
+   "filed": "accepted 2013-07-03 13:28 ET, before the close",
+   "title": "Oracle Corporation, Form 8-A (accession 0001193125-13-282389)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312513282389/d563977d8a12b.htm",
+   "supports": "the transfer of the listing to the New York Stock Exchange, first trading day there"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-12-27",
+   "title": "Yahoo Finance daily prices, Oracle Corporation common stock (NYSE: ORCL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ORCL/history",
+   "supports": "close $37.98 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

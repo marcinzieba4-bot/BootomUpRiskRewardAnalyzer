@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  ORCL  ·  Oracle Corporation  ·  $31.39  ·  RETROSPECTIVE as of 2012-10-05
+  Signal: ◉ BUY   Ratio B: 0.08x   Adj gap: +0.21  [MODESTLY UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2012-10-05; latest print Q1 FY13 (2012-09-20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenues, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Line of business             FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  New licenses              $    10.2  $  10.2  $  13.8      +0.0      +3.6
+    +7.3% revenues in FY12
+  Updates and support       $    16.7  $  16.7  $  22.6      +0.0      +5.9
+    +9.6% revenues in FY12
+  Hardware systems          $     6.5  $   6.5  $   8.8      +0.0      +2.3
+    -9.2% revenues in FY12
+  Services                  $     4.8  $   4.8  $   6.6      +0.0      +1.8
+    +1.2% revenues in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    38.2  $  38.2  $  51.8      +0.0     +13.6
+  FY2013E = FY12 $37.12B × (1 + 3.0%: no Q2 FY13 revenue guide, Q1 FY13 revenue in constant currency, applied to the year); split pro rata to FY12 revenue by line, $M (OC48)
+  Q1 FY13 (2012-09-20): total revenue $8.18B -2.3% (+3% in constant currency); new licenses +5.1%, updates and support +2.9%;
+  deferred revenues +4.9%; operating margin 35.19% (+315.2bp); GAAP EPS $0.41 vs $0.36
+  In constant currency: new licenses +10%, updates and support +8%, total revenue +3%; services -5.6% in dollars; hardware systems $1,353M (-19.2% in dollars); the release names the new license line 'New software licenses and cloud software subscriptions'; operating expenses include $619M of amortization of intangible assets, a net benefit of $258M on the acquisition related line (the release: it 'included a benefit of $306 million related to certain litigation') and $145M of restructuring; the release's non-GAAP EPS, $0.53 vs $0.48, also removes stock-based compensation and that amortization: not used
+  FY13: no EPS, revenue or margin guide in numbers in its releases (BASE takes Q1 FY13 revenue growth in constant currency); the Q1 FY13 release's first quoted sentence, display only: 'On a non-GAAP basis, new software licenses and cloud software subscriptions sales grew 11% in constant currency and operating margin increased to 44% in Q1'
+
+  FY2013E EPS check:  $38.2B × 34.9% pre-tax × (1−23.0%) ÷ 4.939B  =  $2.08  (FY2013E: no EPS guide in numbers in its releases, FY12's $1.96 (GAAP) stands)
+  FY2015E BEAR check: $38.2B × 34.9% ÷ 4.872B  =  $2.11  (scenario $1.96)
+  FY2015E BULL check: $51.8B × 35.3% ÷ 4.872B  =  $2.89  (scenario $2.75)
+  Every 1pp of pre-tax margin ≈ $0.06 EPS ≈ $1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  New software license revenue       -64.0%  ≥-25.0%   ≥13.0%   ≥21.0%     +5.1%  ◦ BASE  ██░░
+  License updates and support         -8.0%    ≥7.0%   ≥22.0%   ≥36.0%     +2.9%  ⚠ BEAR  █░░░
+  Revenue growth                     -39.0%  ≥-12.0%   ≥15.0%   ≥26.0%     -2.3%  ◦ BASE  ██░░
+  Deferred revenue growth             -4.0%    ≥5.0%   ≥14.0%   ≥53.0%     +4.9%  ⚠ BEAR  █░░░
+  Operating margin change           -1060.0bp  ≥-480.0bp  ≥100.0bp  ≥920.0bp  +315.2bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   1.74 / 4.00  (back-solved from $31 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 1.95  →  Gap +0.21  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 revenue +4.2%, New licenses +7.3%, Updates and support +9.6%, Hardware systems -9.2%, Services +1.2%; Q1 FY13 operating margin 35.19% (+315bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 16.0x FY13E vs a 19.7x 10-yr median (16th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no Q2 FY13 revenue guide, Q1 FY13 revenue in constant currency +3% vs a 16.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Net cash $16.84B at August 31, 2012 (borrowings against cash and marketable securities in its release), dividend $0.24 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  New software license revenue         +5.1%    -64.0%  -69.1%  Customers put off new purchases
+  License updates and support          +2.9%     -8.0%  -10.9%  Customers let support contracts lapse
+  Revenue growth                       -2.3%    -39.0%  -36.7%  IT budgets are cut
+  Deferred revenue growth              +4.9%     -4.0%   -8.9%  Less support is billed ahead
+  Operating margin change           +315.2bp  -1060.0bp  -1375.2bp  Costs stay while revenue falls
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers software makers
+
+  Bear composite:  1.00  →  Bear scenario price: ~$34  (model)  /  $29 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: new license revenue went from +6.7% (Q4 FY12) to +5.1% (Q1 FY13);
+  the bear case needs new license sales to fall far enough that support revenue (+2.9%
+  now) and the operating margin (+315.2bp now) give way. Economic conditions
+  'can adversely affect' its 'revenue growth and profitability', by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.96  (FY2013E: no EPS guide in numbers in its releases, FY12's $1.96 (GAAP) stands)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2002 17.9x, 2003 22.5x, 2004 17.9x, 2005 18.7x, 2006 16.2x, 2007 17.7x, 2008 14.1x, 2009 12.7x, 2010 12.9x, 2011 12.6x, 2012 13.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $31/share
+  Current $31 vs Updated EPP $31:  +0%  moderate distance to floor
+  Bear $29 vs Updated EPP $31:  -8%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  New software license revenue               -25.0      -30.1   BASE floor (vs +5 now)
+  License updates and support                  7.0       +4.1   BASE floor (vs +3 now)
+  Revenue growth                             -12.0       -9.7   BASE floor (vs -2 now)
+  Deferred revenue growth                      5.0       +0.1   BASE floor (vs +5 now)
+  Operating margin change                   -480.0     -795.2   BASE floor (vs +315 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.96 × (1+1.7%)² = $2.03
+  At 19x P/E (conservative):  $39/share
+  + Cumul. dividends (2yr):  +$0.49/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $39  (▲7 from $31)
+  Conservative total return:  +24% over 2yr  = +12%/yr
+
+  At 16.0x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2015E EPS of $1.63,
+  i.e. -8.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $24.91  –  $33.81  (at 73th pct of range)
+  Annual dividend:      $0.24/share  (yield 0.8%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 1.21
+  1-sigma range (1yr):  $23  –  $40  ($31 ± 28%)
+  2-sigma range (1yr):  $14  –  $49
+  ────────────────────────────────────────────────────────────
+  Bear $29 requires:  ~0.3σ price move  (within normal vol range)
+  An enterprise software company with a 1.2 beta: the stock is +23% off its December
+  low while new license revenue went from +6.7% (Q4 FY12) to +5.1% (Q1 FY13).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.96  14.9x  $     29    29.4%     33.7%    -4.3pp  Flat EPS (worst year FY03-FY12, capped at 0%); P/E to its 10th pct
+  BASE        2.11  19.7x  $     42    52.7%     49.5%    +3.2pp  EPS +3.7%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        2.75  22.4x  $     62    15.1%     14.2%    +0.9pp  EPS +18.4%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.25  24.9x  $     81     2.9%      2.7%    +0.2pp  EPS +28.7%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $42  /  Market EV: $41  /  Current: $31
+  Conservative EV (2yr, ④): $39 + $0.49 divs = $39 total value
+  Downside (→ Bear $29): 7.6%   Upside (→ Bull $62): 97.5%   Ratio B 0.08x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $31 the market needs $42 in two years —
+  at or below the BASE case. That is a market composite of 1.74 against a model
+  read of 1.95: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.08x      +0%    +0.21  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.07x      +0%    +0.56  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.15x      +0%    -0.22  MODESTLY OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.04x      +0%    +0.28  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.12x      +0%    +0.07  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.08x      +0%    +0.51  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.08x     -16%    +0.41  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.08x      +0%    +0.44  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY13 results (the next quarterly release) — the next read on new software licenses (+5.1% now); no revenue or EPS guide in its releases to read it against
+  (2) Operating margin — +315.2bp in Q1 FY13: revenue against costs, the amortization of its purchases included
+  (3) A FY13 guide — none in numbers in its releases; the Q1 FY13 print carried GAAP EPS of $0.41
+  (4) Deferred revenues — $8.32B, +4.9% on the year: support billed ahead
+  (5) Capital return at 16x — a dividend of $0.24 a year; $3,076M of common stock repurchased in the first quarter of FY13: management's own read of the multiple
+  ◉ BUY  |  EPP floor $31  |  ADD below ~$36  |  TRIM above $62
+════════════════════════════════════════════════════════════════════════
+
