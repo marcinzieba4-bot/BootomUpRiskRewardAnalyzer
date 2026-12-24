@@ -526,3 +526,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $293.94 | The Boeing Company, Q3 2017 results | 2.50 | -1.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.4% | -1.1pp | +24.0% | ✓ |
 | 2017-12-22 | $295.10 | The Boeing Company, Q3 2017 results | 2.50 | -1.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.3% | -7.6pp | +23.6% | ✓ |
 | 2017-12-29 | $294.91 | The Boeing Company, Q3 2017 results | 2.50 | -1.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.1% | -7.9pp | +23.8% | ✓ |
+| 2018-01-05 | $308.84 | The Boeing Company, Q3 2017 results | 2.50 | -1.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.6% | -9.2pp | +18.3% | ✓ |
+| 2018-01-12 | $336.21 | The Boeing Company, Q3 2017 results | 2.50 | -1.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.6% | -18.4pp | +8.6% | ✓ |
+| 2018-01-19 | $337.73 | The Boeing Company, Q3 2017 results | 2.50 | -1.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.4% | -21.8pp | +8.0% | ✓ |
+| 2018-01-26 | $343.22 | The Boeing Company, Q3 2017 results | 2.50 | -1.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.5% | -20.0pp | +6.0% | ✓ |
+| 2018-02-01 | $356.94 | The Boeing Company, Q4 and full-year 2017 results | 2.85 | -0.64 | 4.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.6% | -24.7pp | +1.6% | ✓ |
+| 2018-02-09 | $332.83 | The Boeing Company, Q4 and full-year 2017 results | 2.85 | -0.46 | 2.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +5.2% | -25.9pp | +8.5% | ✓ |
+| 2018-02-16 | $355.04 | The Boeing Company, Q4 and full-year 2017 results | 2.85 | -0.63 | 3.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.2% | -27.3pp | +1.4% | ✓ |
+| 2018-02-23 | $356.66 | The Boeing Company, Q4 and full-year 2017 results | 2.85 | -0.64 | 4.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.0% | -28.3pp | +0.5% | ✓ |
+| 2018-03-02 | $344.67 | The Boeing Company, Q4 and full-year 2017 results | 2.85 | -0.55 | 2.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -11.6% | -30.5pp | +3.2% | ✓ |
+| 2018-03-09 | $354.52 | The Boeing Company, Q4 and full-year 2017 results | 2.85 | -0.62 | 3.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -31.6% | -33.8pp | -0.6% | ✓ |
+| 2018-03-16 | $330.47 | The Boeing Company, Q4 and full-year 2017 results | 2.85 | -0.45 | 1.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -56.1% | -47.1pp | +5.4% | ✓ |
+| 2018-03-23 | $321.00 | The Boeing Company, Q4 and full-year 2017 results | 2.85 | -0.37 | 1.53x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -62.3% | -53.0pp | +6.8% | ✗ |
+| 2018-03-29 | $327.88 | The Boeing Company, Q4 and full-year 2017 results | 2.85 | -0.43 | 1.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -45.9% | -46.4pp | +3.5% | ✓ |
+| 2018-04-06 | $326.12 | The Boeing Company, Q4 and full-year 2017 results | 2.85 | -0.41 | 1.73x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -49.7% | -55.9pp | +2.3% | ✗ |
+| 2018-04-13 | $329.28 | The Boeing Company, Q4 and full-year 2017 results | 2.85 | -0.44 | 1.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -50.6% | -58.7pp | +0.2% | ✓ |
+| 2018-04-20 | $338.67 | The Boeing Company, Q4 and full-year 2017 results | 2.85 | -0.51 | 2.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -53.0% | -62.8pp | -3.9% | ✓ |
+| 2018-04-26 | $342.79 | The Boeing Company, Q1 2018 results | 2.85 | -0.48 | 2.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -57.9% | -68.3pp | -6.3% | ✓ |
+| 2018-05-04 | $334.43 | The Boeing Company, Q1 2018 results | 2.85 | -0.41 | 1.70x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -56.1% | -66.8pp | -5.6% | ✗ |
+| 2018-05-11 | $342.46 | The Boeing Company, Q1 2018 results | 2.85 | -0.48 | 2.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -58.4% | -69.6pp | -9.2% | ✓ |
+| 2018-05-18 | $351.23 | The Boeing Company, Q1 2018 results | 2.85 | -0.54 | 2.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -57.5% | -70.3pp | -12.7% | ✓ |
+| 2018-05-25 | $360.09 | The Boeing Company, Q1 2018 results | 2.85 | -0.60 | 3.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -58.0% | -70.6pp | -15.9% | ✓ |
+| 2018-06-01 | $356.72 | The Boeing Company, Q1 2018 results | 2.85 | -0.58 | 3.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -53.7% | -69.4pp | -16.1% | ✓ |
+| 2018-06-08 | $369.50 | The Boeing Company, Q1 2018 results | 2.85 | -0.67 | 4.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.9% | -54.1pp | -19.9% | ✓ |
+| 2018-06-15 | $357.88 | The Boeing Company, Q1 2018 results | 2.85 | -0.59 | 3.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.8% | -57.1pp | -18.1% | ✓ |
+| 2018-06-22 | $338.91 | The Boeing Company, Q1 2018 results | 2.85 | -0.45 | 1.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -40.3% | -57.5pp | -14.6% | ✓ |
+| 2018-06-29 | $335.51 | The Boeing Company, Q1 2018 results | 2.85 | -0.42 | 1.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -37.9% | -54.3pp | -14.8% | ✓ |
+| 2018-07-06 | $334.64 | The Boeing Company, Q1 2018 results | 2.85 | -0.41 | 1.66x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -39.8% | -58.9pp | -15.4% | ✗ |
+| 2018-07-13 | $350.79 | The Boeing Company, Q1 2018 results | 2.85 | -0.52 | 2.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -46.0% | -62.6pp | -20.3% | ✓ |
+| 2018-07-20 | $354.90 | The Boeing Company, Q1 2018 results | 2.85 | -0.55 | 2.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -47.0% | -66.9pp | -22.3% | ✓ |
+| 2018-07-26 | $359.32 | The Boeing Company, Q2 2018 results | 2.50 | -0.90 | 3.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -47.8% | -65.0pp | -24.2% | ✓ |
+| 2018-08-03 | $348.44 | The Boeing Company, Q2 2018 results | 2.50 | -0.82 | 2.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -49.5% | -69.4pp | -22.9% | ✓ |
+| 2018-08-10 | $339.41 | The Boeing Company, Q2 2018 results | 2.50 | -0.75 | 1.73x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -43.6% | -66.1pp | -21.8% | ✓ |
+| 2018-08-17 | $346.40 | The Boeing Company, Q2 2018 results | 2.50 | -0.79 | 2.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -46.9% | -69.3pp | -24.3% | ✓ |
+| 2018-08-24 | $349.38 | The Boeing Company, Q2 2018 results | 2.50 | -0.81 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -45.5% | -68.7pp | -25.9% | ✓ |
+| 2018-08-31 | $342.79 | The Boeing Company, Q2 2018 results | 2.50 | -0.75 | 1.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -45.2% | -69.8pp | -25.4% | ✓ |
+| 2018-09-07 | $349.28 | The Boeing Company, Q2 2018 results | 2.50 | -0.80 | 2.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -47.6% | -70.6pp | -27.8% | ✓ |
+| 2018-09-14 | $359.80 | The Boeing Company, Q2 2018 results | 2.50 | -0.87 | 2.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -50.7% | -70.9pp | -31.1% | ✓ |
+| 2018-09-21 | $372.23 | The Boeing Company, Q2 2018 results | 2.50 | -0.96 | 3.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -54.8% | -70.6pp | -34.5% | ✓ |
+| 2018-09-28 | $371.90 | The Boeing Company, Q2 2018 results | 2.50 | -0.96 | 3.58x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -52.1% | -70.9pp | -35.7% | ✓ |
+| 2018-10-05 | $386.47 | The Boeing Company, Q2 2018 results | 2.50 | -1.05 | 5.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -52.6% | -74.5pp | -39.2% | ✓ |
+| 2018-10-12 | $360.11 | The Boeing Company, Q2 2018 results | 2.50 | -0.86 | 2.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -50.2% | -82.0pp | -35.9% | ✓ |
+| 2018-10-19 | $356.26 | The Boeing Company, Q2 2018 results | 2.50 | -0.83 | 2.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -49.7% | -77.6pp | -36.3% | ✓ |
+| 2018-10-25 | $363.77 | The Boeing Company, Q3 2018 results | 2.35 | -0.95 | 2.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -50.7% | -82.9pp | -38.5% | ✓ |
+| 2018-11-02 | $357.75 | The Boeing Company, Q3 2018 results | 2.35 | -0.89 | 1.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -55.1% | -80.7pp | -38.6% | ✓ |
+| 2018-11-09 | $369.34 | The Boeing Company, Q3 2018 results | 2.35 | -0.98 | 2.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -48.7% | -80.3pp | -41.6% | ✓ |
+| 2018-11-16 | $335.95 | The Boeing Company, Q3 2018 results | 2.35 | -0.70 | 1.11x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -36.7% | -73.2pp | -36.8% | ✓ |
+| 2018-11-23 | $312.32 | The Boeing Company, Q3 2018 results | 2.35 | -0.35 | 0.69x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -29.0% | -69.0pp | -33.1% | ✗ |
+| 2018-11-30 | $346.76 | The Boeing Company, Q3 2018 results | 2.35 | -0.79 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -36.3% | -71.7pp | -40.4% | ✓ |
+| 2018-12-07 | $323.22 | The Boeing Company, Q3 2018 results | 2.35 | -0.49 | 0.83x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -23.1% | -67.4pp | -36.9% | ✗ |
+| 2018-12-14 | $318.75 | The Boeing Company, Q3 2018 results | 2.35 | -0.42 | 0.76x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -25.1% | -69.3pp | -36.7% | ✗ |
+| 2018-12-21 | $304.55 | The Boeing Company, Q3 2018 results | 2.35 | -0.24 | 0.57x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -24.6% | -82.1pp | -34.4% | ✗ |
+| 2018-12-28 | $316.38 | The Boeing Company, Q3 2018 results | 2.35 | -0.39 | 0.73x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -28.5% | -83.2pp | -37.4% | ✗ |
+| 2019-01-04 | $327.08 | The Boeing Company, Q3 2018 results | 2.35 | -0.56 | 0.90x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | -34.9% | -85.5pp | -40.1% | ✓ |
+| 2019-01-11 | $352.90 | The Boeing Company, Q3 2018 results | 2.35 | -0.84 | 1.50x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.5% | -89.1pp | -45.1% | ✓ |
+| 2019-01-18 | $364.73 | The Boeing Company, Q3 2018 results | 2.35 | -0.93 | 1.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.2% | -86.4pp | -47.6% | ✓ |
+| 2019-01-25 | $364.20 | The Boeing Company, Q3 2018 results | 2.35 | -0.93 | 1.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.3% | -90.2pp | -48.0% | ✓ |
+| 2019-01-31 | $385.62 | The Boeing Company, Q4 and full-year 2018 results | 2.50 | +0.39 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -47.0% | -88.3pp | -51.4% | ✗ |
+| 2019-02-08 | $404.91 | The Boeing Company, Q4 and full-year 2018 results | 2.50 | +0.09 | 0.62x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -45.6% | -94.2pp | -54.4% | ✗ |
+| 2019-02-15 | $417.97 | The Boeing Company, Q4 and full-year 2018 results | 2.50 | -0.03 | 0.75x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -47.6% | -93.2pp | -56.5% | ✗ |
+| 2019-02-22 | $424.05 | The Boeing Company, Q4 and full-year 2018 results | 2.50 | -0.07 | 0.80x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -47.9% | -90.6pp | -57.5% | ✗ |
+| 2019-03-01 | $440.62 | The Boeing Company, Q4 and full-year 2018 results | 2.50 | -0.20 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -47.2% | -90.2pp | -59.5% | ✗ |
+| 2019-03-08 | $422.54 | The Boeing Company, Q4 and full-year 2018 results | 2.50 | -0.06 | 0.79x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -45.0% | -88.2pp | -58.0% | ✗ |
+| 2019-03-15 | $378.99 | The Boeing Company, Q4 and full-year 2018 results | 2.50 | +0.44 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -27.7% | -72.2pp | -52.9% | ✗ |
+| 2019-03-22 | $362.17 | The Boeing Company, Q4 and full-year 2018 results | 2.50 | +0.63 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -28.4% | -73.0pp | -49.9% | ✗ |
+| 2019-03-29 | $381.42 | The Boeing Company, Q4 and full-year 2018 results | 2.50 | +0.42 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -32.2% | -76.3pp | -51.9% | ✗ |
+| 2019-04-05 | $391.93 | The Boeing Company, Q4 and full-year 2018 results | 2.50 | +0.31 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -31.7% | -76.5pp | -52.6% | ✗ |
+| 2019-04-12 | $379.64 | The Boeing Company, Q4 and full-year 2018 results | 2.50 | +0.43 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -32.1% | -77.9pp | -50.6% | ✗ |
+| 2019-04-18 | $380.07 | The Boeing Company, Q4 and full-year 2018 results | 2.50 | +0.43 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -32.5% | -80.3pp | -50.2% | ✗ |
+| 2019-04-25 | $382.80 | The Boeing Company, Q1 2019 results | 2.00 | -1.14 | 1.48x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.6% | -82.2pp | -50.0% | ✓ |
+| 2019-05-03 | $376.46 | The Boeing Company, Q1 2019 results | 2.00 | -1.10 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.3% | -81.4pp | -48.6% | ✓ |
+| 2019-05-10 | $354.67 | The Boeing Company, Q1 2019 results | 2.00 | -0.92 | 0.91x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -32.6% | -81.6pp | -44.8% | ✓ |
+| 2019-05-17 | $355.02 | The Boeing Company, Q1 2019 results | 2.00 | -0.92 | 0.92x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -34.0% | -83.4pp | -44.3% | ✓ |
+| 2019-05-24 | $354.90 | The Boeing Company, Q1 2019 results | 2.00 | -0.91 | 0.89x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -31.4% | -83.6pp | -43.8% | ✓ |
+| 2019-05-31 | $341.61 | The Boeing Company, Q1 2019 results | 2.00 | -0.80 | 0.71x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -25.9% | -82.6pp | -41.1% | ✓ |
+| 2019-06-07 | $353.70 | The Boeing Company, Q1 2019 results | 2.00 | -0.90 | 0.88x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -26.8% | -77.5pp | -42.7% | ✓ |
+| 2019-06-14 | $347.16 | The Boeing Company, Q1 2019 results | 2.00 | -0.85 | 0.78x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -27.6% | -78.6pp | -41.3% | ✓ |
+| 2019-06-21 | $371.84 | The Boeing Company, Q1 2019 results | 2.00 | -1.05 | 1.19x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -32.4% | -79.4pp | -45.0% | ✓ |
+| 2019-06-28 | $364.01 | The Boeing Company, Q1 2019 results | 2.00 | -0.99 | 1.04x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -32.4% | -82.1pp | -43.4% | ✓ |
+| 2019-07-05 | $355.86 | The Boeing Company, Q1 2019 results | 2.00 | -0.91 | 0.91x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -31.8% | -80.9pp | -41.9% | ✓ |
+| 2019-07-12 | $365.33 | The Boeing Company, Q1 2019 results | 2.00 | -0.99 | 1.05x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.1% | -82.2pp | -43.1% | ✓ |
+| 2019-07-19 | $377.36 | The Boeing Company, Q1 2019 results | 2.00 | -1.08 | 1.28x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.5% | -90.3pp | -44.7% | ✓ |
+| 2019-07-25 | $348.09 | The Boeing Company, Q2 2019 results | 1.35 | -1.68 | 0.78x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -34.6% | -85.0pp | -39.8% | ✓ |
+| 2019-08-02 | $339.56 | The Boeing Company, Q2 2019 results | 1.35 | -1.58 | 0.68x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -31.8% | -85.2pp | -37.9% | ✓ |
+| 2019-08-09 | $337.55 | The Boeing Company, Q2 2019 results | 1.35 | -1.57 | 0.65x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -30.0% | -85.5pp | -37.2% | ✓ |
+| 2019-08-16 | $330.45 | The Boeing Company, Q2 2019 results | 1.35 | -1.51 | 0.58x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -29.4% | -88.1pp | -35.5% | ✓ |
+| 2019-08-23 | $356.01 | The Boeing Company, Q2 2019 results | 1.35 | -1.73 | 0.90x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -37.2% | -98.2pp | -39.8% | ✓ |
+| 2019-08-30 | $364.09 | The Boeing Company, Q2 2019 results | 1.35 | -1.78 | 1.03x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.1% | -97.6pp | -40.9% | ✓ |
+| 2019-09-06 | $363.00 | The Boeing Company, Q2 2019 results | 1.35 | -1.78 | 1.01x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.8% | -94.6pp | -40.5% | ✓ |
+| 2019-09-13 | $379.76 | The Boeing Company, Q2 2019 results | 1.35 | -1.87 | 1.34x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.4% | -94.5pp | -42.9% | ✓ |
+| 2019-09-20 | $379.39 | The Boeing Company, Q2 2019 results | 1.35 | -1.86 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.7% | -93.0pp | -42.6% | ✓ |
+| 2019-09-27 | $382.86 | The Boeing Company, Q2 2019 results | 1.35 | -1.88 | 1.41x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.4% | -94.1pp | -42.8% | ✓ |
+| 2019-10-04 | $375.70 | The Boeing Company, Q2 2019 results | 1.35 | -1.84 | 1.25x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.3% | -88.8pp | -41.4% | ✓ |
+| 2019-10-11 | $374.92 | The Boeing Company, Q2 2019 results | 1.35 | -1.83 | 1.20x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.5% | -89.0pp | -41.0% | ✓ |
+| 2019-10-18 | $344.00 | The Boeing Company, Q2 2019 results | 1.35 | -1.62 | 0.72x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.7% | -89.6pp | -35.3% | ✓ |
+| 2019-10-24 | $344.55 | The Boeing Company, Q3 2019 results | 1.50 | -1.41 | 0.72x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -37.0% | -91.6pp | -35.2% | ✓ |
+| 2019-11-01 | $345.19 | The Boeing Company, Q3 2019 results | 1.50 | -1.41 | 0.73x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.6% | -90.6pp | -35.0% | ✓ |
+| 2019-11-08 | $351.00 | The Boeing Company, Q3 2019 results | 1.50 | -1.47 | 0.81x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.0% | -91.4pp | -35.7% | ✓ |
+| 2019-11-15 | $371.68 | The Boeing Company, Q3 2019 results | 1.50 | -1.62 | 1.14x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.7% | -90.3pp | -39.0% | ✓ |
+| 2019-11-22 | $371.34 | The Boeing Company, Q3 2019 results | 1.50 | -1.61 | 1.13x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.9% | -96.9pp | -38.9% | ✓ |
+| 2019-11-29 | $366.18 | The Boeing Company, Q3 2019 results | 1.50 | -1.58 | 1.04x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -45.2% | -96.7pp | -38.1% | ✓ |
+| 2019-12-06 | $354.09 | The Boeing Company, Q3 2019 results | 1.50 | -1.49 | 0.85x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.3% | -90.6pp | -36.1% | ✓ |
+| 2019-12-13 | $341.67 | The Boeing Company, Q3 2019 results | 1.50 | -1.38 | 0.69x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.6% | -92.2pp | -34.0% | ✓ |
+| 2019-12-20 | $328.00 | The Boeing Company, Q3 2019 results | 1.50 | -1.26 | 0.54x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.9% | -87.3pp | -31.4% | ✓ |
+| 2019-12-27 | $330.14 | The Boeing Company, Q3 2019 results | 1.50 | -1.27 | 0.55x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -37.8% | -89.2pp | -31.9% | ✓ |
+| 2020-01-03 | $332.76 | The Boeing Company, Q3 2019 results | 1.50 | -1.30 | 0.58x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.9% | -88.6pp | -32.5% | ✓ |
+| 2020-01-10 | $329.92 | The Boeing Company, Q3 2019 results | 1.50 | -1.27 | 0.55x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.9% | -82.4pp | -31.9% | ✓ |
+| 2020-01-17 | $324.15 | The Boeing Company, Q3 2019 results | 1.50 | -1.13 | 0.49x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -29.7% | -73.1pp | -30.6% | ✓ |
+| 2020-01-24 | $323.05 | The Boeing Company, Q3 2019 results | 1.50 | -1.12 | 0.48x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.2% | -73.4pp | -30.4% | ✓ |
+| 2020-01-30 | $323.30 | The Boeing Company, Q4 and full-year 2019 results | 1.35 | -1.41 | 0.54x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.4% | -78.8pp | -30.4% | ✓ |
+| 2020-02-07 | $336.75 | The Boeing Company, Q4 and full-year 2019 results | 1.35 | -1.63 | 0.69x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.5% | -74.5pp | -33.2% | ✓ |
+| 2020-02-14 | $340.49 | The Boeing Company, Q4 and full-year 2019 results | 1.35 | -1.66 | 0.74x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.3% | -71.7pp | -33.9% | ✓ |
+| 2020-02-21 | $330.38 | The Boeing Company, Q4 and full-year 2019 results | 1.35 | -1.56 | 0.62x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.7% | -70.4pp | -31.9% | ✓ |
+| 2020-02-28 | $275.11 | The Boeing Company, Q4 and full-year 2019 results | 1.35 | -1.04 | 0.16x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -25.4% | -76.6pp | -18.4% | ✓ |
+| 2020-03-06 | $262.33 | The Boeing Company, Q4 and full-year 2019 results | 1.35 | -0.95 | 0.09x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -31.1% | -80.2pp | -14.6% | ✓ |
+| 2020-03-13 | $170.20 | The Boeing Company, Q4 and full-year 2019 results | 1.35 | -0.30 | -0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.5% | -56.7pp | +30.8% | ✗ |
+| 2020-03-20 | $95.01 | The Boeing Company, Q4 and full-year 2019 results | 1.35 | -0.30 | -0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +103.0% | +3.7pp | +132.8% | ✓ |
+| 2020-03-27 | $162.00 | The Boeing Company, Q4 and full-year 2019 results | 1.35 | -0.30 | -0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.6% | -66.5pp | +35.9% | ✗ |
+| 2020-04-03 | $124.52 | The Boeing Company, Q4 and full-year 2019 results | 1.35 | -0.30 | -0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.2% | -33.9pp | +75.9% | ✓ |
+| 2020-04-09 | $151.84 | The Boeing Company, Q4 and full-year 2019 results | 1.35 | -0.30 | -0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.4% | -49.6pp | +43.3% | ✗ |
+| 2020-04-17 | $154.00 | The Boeing Company, Q4 and full-year 2019 results | 1.35 | -0.30 | -0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.1% | -38.6pp | +40.4% | ✗ |
+| 2020-04-24 | $128.98 | The Boeing Company, Q4 and full-year 2019 results | 1.35 | -0.30 | -0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.2% | -17.4pp | +66.8% | ✓ |
+| 2020-04-30 | $141.02 | The Boeing Company, Q1 2020 results | 1.35 | +0.48 | -0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +5.5% | -40.2pp | +51.5% | ✗ |
+| 2020-05-08 | $133.44 | The Boeing Company, Q1 2020 results | 1.35 | +0.48 | -0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.6% | -33.0pp | +58.9% | ✗ |
+| 2020-05-15 | $120.00 | The Boeing Company, Q1 2020 results | 1.35 | +0.48 | -0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.0% | -38.3pp | +75.1% | ✗ |
+| 2020-05-22 | $137.53 | The Boeing Company, Q1 2020 results | 1.35 | +0.48 | -0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.2% | -48.0pp | +51.3% | ✗ |
+| 2020-05-29 | $145.85 | The Boeing Company, Q1 2020 results | 1.35 | +0.48 | -0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.3% | -49.5pp | +41.0% | ✗ |
+| 2020-06-05 | $205.43 | The Boeing Company, Q1 2020 results | 1.35 | -0.36 | -0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -32.2% | -64.3pp | -0.8% | ✗ |
+| 2020-06-12 | $189.51 | The Boeing Company, Q1 2020 results | 1.35 | +0.13 | -0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -33.0% | -64.9pp | +6.4% | ✗ |
+| 2020-06-19 | $187.02 | The Boeing Company, Q1 2020 results | 1.35 | +0.26 | -0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -26.9% | -49.1pp | +6.6% | ✗ |
+| 2020-06-26 | $170.01 | The Boeing Company, Q1 2020 results | 1.35 | +0.48 | -0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -16.8% | -50.6pp | +16.1% | ✗ |
+| 2020-07-02 | $180.81 | The Boeing Company, Q1 2020 results | 1.35 | +0.48 | -0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -22.7% | -48.5pp | +8.1% | ✗ |
+| 2020-07-10 | $178.44 | The Boeing Company, Q1 2020 results | 1.35 | +0.48 | -0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -22.1% | -48.1pp | +8.6% | ✗ |
+| 2020-07-17 | $175.66 | The Boeing Company, Q1 2020 results | 1.35 | +0.48 | -0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -15.9% | -39.2pp | +9.4% | ✗ |
+| 2020-07-24 | $173.76 | The Boeing Company, Q1 2020 results | 1.35 | +0.48 | -0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.0% | -35.7pp | +9.9% | ✗ |
+| 2020-07-30 | $161.95 | The Boeing Company, Q2 2020 results | 1.60 | +0.73 | -0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.6% | -32.4pp | +17.1% | ✗ |
+| 2020-08-07 | $170.02 | The Boeing Company, Q2 2020 results | 1.60 | +0.73 | -0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.9% | -30.0pp | +10.8% | ✗ |
+| 2020-08-14 | $178.08 | The Boeing Company, Q2 2020 results | 1.60 | +0.73 | -0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.5% | -34.8pp | +5.0% | ✗ |
+| 2020-08-21 | $167.50 | The Boeing Company, Q2 2020 results | 1.60 | +0.73 | -0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.7% | -30.5pp | +11.0% | ✗ |
+| 2020-08-28 | $175.80 | The Boeing Company, Q2 2020 results | 1.60 | +0.73 | -0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.4% | -25.3pp | +5.2% | ✗ |
+| 2020-09-04 | $171.05 | The Boeing Company, Q2 2020 results | 1.60 | +0.73 | -0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.2% | -29.1pp | +7.4% | ✗ |
+| 2020-09-11 | $160.23 | The Boeing Company, Q2 2020 results | 1.60 | +0.73 | -0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.7% | -26.9pp | +14.1% | ✗ |
+| 2020-09-18 | $161.14 | The Boeing Company, Q2 2020 results | 1.60 | +0.73 | -0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.5% | -30.6pp | +12.6% | ✗ |
+| 2020-09-25 | $156.03 | The Boeing Company, Q2 2020 results | 1.60 | +0.73 | -0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -15.9% | -31.4pp | +15.4% | ✗ |
+| 2020-10-02 | $168.08 | The Boeing Company, Q2 2020 results | 1.60 | +0.73 | -0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -28.0% | -38.5pp | +6.0% | ✗ |
+| 2020-10-09 | $167.33 | The Boeing Company, Q2 2020 results | 1.60 | +0.84 | -0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -22.4% | -30.4pp | +5.3% | ✗ |
+| 2020-10-16 | $167.35 | The Boeing Company, Q2 2020 results | 1.60 | +0.84 | -0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.4% | -26.8pp | +4.2% | ✗ |
+| 2020-10-23 | $167.36 | The Boeing Company, Q2 2020 results | 1.60 | +0.84 | -0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -15.6% | -27.2pp | +3.3% | ✗ |
+| 2020-10-29 | $148.29 | The Boeing Company, Q3 2020 results | 1.15 | +0.39 | -0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -3.0% | -24.5pp | +15.7% | ✗ |
+| 2020-11-06 | $157.74 | The Boeing Company, Q3 2020 results | 1.15 | +0.39 | -0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.4% | -9.4pp | +7.9% | ✗ |
+| 2020-11-13 | $187.11 | The Boeing Company, Q3 2020 results | 1.15 | -0.36 | -0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -5.1% | -19.7pp | -9.5% | ✗ |
+| 2020-11-20 | $199.62 | The Boeing Company, Q3 2020 results | 1.15 | -0.57 | -0.09x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -12.9% | -27.7pp | -15.7% | ✓ |
+| 2020-11-27 | $216.50 | The Boeing Company, Q3 2020 results | 1.15 | -0.66 | -0.02x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -17.6% | -31.5pp | -22.5% | ✓ |
+| 2020-12-04 | $232.71 | The Boeing Company, Q3 2020 results | 1.15 | -0.95 | 0.05x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.4% | -34.6pp | -28.1% | ✓ |
+| 2020-12-11 | $230.33 | The Boeing Company, Q3 2020 results | 1.15 | -0.73 | 0.04x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -22.1% | -32.6pp | -27.6% | ✓ |
+| 2020-12-18 | $219.75 | The Boeing Company, Q3 2020 results | 1.15 | -0.68 | -0.00x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -15.9% | -23.0pp | -24.2% | ✓ |
+| 2020-12-24 | $217.15 | The Boeing Company, Q3 2020 results | 1.15 | -0.67 | -0.01x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -12.9% | -20.0pp | -23.3% | ✓ |
+| 2020-12-31 | $214.06 | The Boeing Company, Q3 2020 results | 1.15 | -0.65 | -0.02x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -11.0% | -16.5pp | -22.3% | ✓ |
+| 2021-01-08 | $209.90 | The Boeing Company, Q3 2020 results | 1.15 | -0.63 | -0.03x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +1.5% | -3.5pp | -21.0% | ✓ |
+| 2021-01-15 | $204.32 | The Boeing Company, Q3 2020 results | 1.15 | -0.60 | -0.04x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +4.8% | -4.5pp | -18.9% | ✓ |
+| 2021-01-22 | $205.84 | The Boeing Company, Q3 2020 results | 1.15 | -0.61 | -0.04x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +0.4% | -6.1pp | -19.6% | ✓ |
+| 2021-01-28 | $197.23 | The Boeing Company, Q4 and full-year 2020 results | 1.30 | +0.36 | -0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.1% | -3.5pp | -15.9% | ✗ |
+| 2021-02-05 | $207.93 | The Boeing Company, Q4 and full-year 2020 results | 1.30 | +0.12 | -0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.9% | -10.4pp | -20.2% | ✗ |
+| 2021-02-12 | $210.98 | The Boeing Company, Q4 and full-year 2020 results | 1.30 | +0.06 | -0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.9% | -6.1pp | -21.3% | ✗ |
+| 2021-02-19 | $217.47 | The Boeing Company, Q4 and full-year 2020 results | 1.30 | -0.07 | -0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.7% | -10.2pp | -23.7% | ✗ |
+| 2021-02-26 | $212.01 | The Boeing Company, Q4 and full-year 2020 results | 1.30 | +0.04 | -0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.5% | -13.9pp | -21.7% | ✗ |
+| 2021-03-05 | $223.22 | The Boeing Company, Q4 and full-year 2020 results | 1.30 | -0.22 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -3.6% | -12.1pp | -25.5% | ✗ |
+| 2021-03-12 | $269.19 | The Boeing Company, Q4 and full-year 2020 results | 1.30 | -0.86 | 0.16x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -24.6% | -25.5pp | -38.0% | ✓ |
+| 2021-03-19 | $255.82 | The Boeing Company, Q4 and full-year 2020 results | 1.30 | -0.74 | 0.09x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -21.4% | -24.7pp | -34.6% | ✓ |
+| 2021-03-26 | $244.87 | The Boeing Company, Q4 and full-year 2020 results | 1.30 | -0.67 | 0.04x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -19.3% | -22.4pp | -31.6% | ✓ |
+| 2021-04-01 | $252.96 | The Boeing Company, Q4 and full-year 2020 results | 1.30 | -0.72 | 0.08x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -16.0% | -21.3pp | -33.7% | ✓ |
+| 2021-04-09 | $252.36 | The Boeing Company, Q4 and full-year 2020 results | 1.30 | -0.72 | 0.08x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -16.2% | -18.7pp | -33.3% | ✓ |
+| 2021-04-16 | $248.18 | The Boeing Company, Q4 and full-year 2020 results | 1.30 | -0.69 | 0.06x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -18.7% | -20.5pp | -31.9% | ✓ |
+| 2021-04-23 | $238.38 | The Boeing Company, Q4 and full-year 2020 results | 1.30 | -0.63 | 0.02x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -13.9% | -15.8pp | -28.9% | ✓ |
+| 2021-04-29 | $235.94 | The Boeing Company, Q1 2021 results | 2.55 | +0.78 | 0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.4% | -14.3pp | -27.8% | ✗ |
+| 2021-05-07 | $235.47 | The Boeing Company, Q1 2021 results | 2.55 | +0.79 | 0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -15.8% | -16.4pp | -27.2% | ✗ |
+| 2021-05-14 | $228.47 | The Boeing Company, Q1 2021 results | 2.55 | +1.13 | -0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.2% | -13.9pp | -24.4% | ✗ |
+| 2021-05-21 | $234.82 | The Boeing Company, Q1 2021 results | 2.55 | +0.80 | 0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.5% | -16.3pp | -25.8% | ✗ |
+| 2021-05-28 | $247.02 | The Boeing Company, Q1 2021 results | 2.55 | +0.64 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.6% | -20.5pp | -28.8% | ✗ |
+| 2021-06-04 | $249.92 | The Boeing Company, Q1 2021 results | 2.55 | +0.61 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.6% | -18.8pp | -29.2% | ✗ |
+| 2021-06-11 | $247.28 | The Boeing Company, Q1 2021 results | 2.55 | +0.63 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.1% | -16.3pp | -27.8% | ✗ |
+| 2021-06-18 | $237.35 | The Boeing Company, Q1 2021 results | 2.55 | +0.74 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -7.3% | -16.2pp | -24.0% | ✗ |
+| 2021-06-25 | $248.38 | The Boeing Company, Q1 2021 results | 2.55 | +0.63 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.3% | -21.8pp | -26.9% | ✗ |
+| 2021-07-02 | $236.68 | The Boeing Company, Q1 2021 results | 2.55 | +0.75 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.8% | -15.9pp | -22.7% | ✗ |
+| 2021-07-09 | $239.59 | The Boeing Company, Q1 2021 results | 2.55 | +0.69 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.5% | -15.0pp | -23.1% | ✗ |
+| 2021-07-16 | $217.74 | The Boeing Company, Q1 2021 results | 2.55 | +1.30 | -0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.1% | -9.2pp | -14.8% | ✗ |
+| 2021-07-23 | $221.52 | The Boeing Company, Q1 2021 results | 2.55 | +1.24 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.4% | -10.0pp | -15.7% | ✗ |
+| 2021-07-29 | $231.63 | The Boeing Company, Q2 2021 results | 3.30 | +2.63 | -0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.0% | -3.5pp | -18.8% | ✗ |
+| 2021-08-06 | $231.33 | The Boeing Company, Q2 2021 results | 3.30 | +2.85 | -0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.0% | -3.8pp | -18.1% | ✗ |
+| 2021-08-13 | $234.46 | The Boeing Company, Q2 2021 results | 3.30 | +2.65 | 0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.5% | -2.2pp | -18.6% | ✗ |
+| 2021-08-20 | $212.67 | The Boeing Company, Q2 2021 results | 3.30 | +2.85 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.6% | +5.3pp | -9.7% | ✓ |
+| 2021-08-27 | $221.75 | The Boeing Company, Q2 2021 results | 3.30 | +2.85 | -0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.7% | +0.2pp | -12.8% | ✓ |
+| 2021-09-03 | $218.17 | The Boeing Company, Q2 2021 results | 3.30 | +2.63 | -0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.4% | +0.0pp | -10.8% | ✗ |
+| 2021-09-10 | $210.30 | The Boeing Company, Q2 2021 results | 3.30 | +2.63 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.5% | -2.4pp | -7.0% | ✗ |
+| 2021-09-17 | $213.36 | The Boeing Company, Q2 2021 results | 3.30 | +2.63 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.5% | -5.8pp | -7.7% | ✗ |
+| 2021-09-24 | $221.39 | The Boeing Company, Q2 2021 results | 3.30 | +2.63 | -0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.7% | -10.5pp | -10.5% | ✗ |
+| 2021-10-01 | $226.00 | The Boeing Company, Q2 2021 results | 3.30 | +2.63 | -0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -15.2% | -16.5pp | -11.8% | ✗ |
+| 2021-10-08 | $226.39 | The Boeing Company, Q2 2021 results | 3.30 | +2.63 | -0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.2% | -18.2pp | -11.4% | ✗ |
+| 2021-10-15 | $217.04 | The Boeing Company, Q2 2021 results | 3.30 | +2.63 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.8% | -14.4pp | -7.1% | ✗ |
+| 2021-10-22 | $212.97 | The Boeing Company, Q2 2021 results | 3.30 | +2.63 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -15.5% | -11.2pp | -4.9% | ✗ |
+| 2021-10-28 | $207.85 | The Boeing Company, Q3 2021 results | 2.95 | +2.34 | -0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -13.5% | -5.9pp | -2.1% | ✗ |
+| 2021-11-05 | $224.46 | The Boeing Company, Q3 2021 results | 2.95 | +2.10 | -0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -13.1% | -8.6pp | -9.0% | ✗ |
+| 2021-11-12 | $220.96 | The Boeing Company, Q3 2021 results | 2.95 | +2.13 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.0% | -8.0pp | -7.4% | ✗ |
+| 2021-11-19 | $214.13 | The Boeing Company, Q3 2021 results | 2.95 | +2.20 | -0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.8% | -1.7pp | -4.1% | ✗ |
+| 2021-11-26 | $199.21 | The Boeing Company, Q3 2021 results | 2.95 | +2.47 | -0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.4% | +8.5pp | +3.4% | ✓ |
+| 2021-12-03 | $198.49 | The Boeing Company, Q3 2021 results | 2.95 | +2.47 | -0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.8% | +13.8pp | +4.3% | ✓ |
+| 2021-12-10 | $205.06 | The Boeing Company, Q3 2021 results | 2.95 | +2.34 | -0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.3% | +18.9pp | +1.5% | ✓ |
+| 2021-12-17 | $192.63 | The Boeing Company, Q3 2021 results | 2.95 | +2.34 | -0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.2% | +32.3pp | +8.7% | ✓ |
+| 2021-12-23 | $204.22 | The Boeing Company, Q3 2021 results | 2.95 | +2.47 | -0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.5% | +24.1pp | +3.3% | ✓ |
+| 2021-12-31 | $201.32 | The Boeing Company, Q3 2021 results | 2.95 | +2.34 | -0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +29.5% | +26.7pp | +5.3% | ✓ |

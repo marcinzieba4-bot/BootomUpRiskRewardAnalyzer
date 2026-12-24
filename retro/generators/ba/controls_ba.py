@@ -5,6 +5,7 @@ range, and require that no model dated before the fact's publication changes; re
     python3 retro/generators/ba/controls_ba.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-01-01] [--to 2009-12-31]
     python3 retro/generators/ba/controls_ba.py --start 2010-01-04 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31
     python3 retro/generators/ba/controls_ba.py --start 2014-01-06 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31
+    python3 retro/generators/ba/controls_ba.py --start 2018-01-01 --end 2021-12-31 --from 2018-01-01 --to 2021-12-31
 
 A print's control raises revenues by a tenth and contractual backlog by a tenth (the rates re-derived, as the builder checks them), its text control
 changes the capital-return sentence; full-year actuals raise EPS $0.10; the restatement raises its year's EPS; each vintage's last-year EPS and revenue

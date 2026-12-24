@@ -21,13 +21,17 @@ The method r2 inputs (decided before any BA model was built; retro/README.md, "B
   - forward revenue growth: no next-quarter guide, so the fiscal-year revenue guide in dollars, read against the last full year (the PFE,
     CAT and LMT rule); a level stated as about is a number (the LMT rule),
   - guided margin step: none. The tables guide segment margins, not the company's; the signal uses the latest quarter's margin change,
+  - a release that says the guide does not reflect a known event and that a new one will come (Q1 2019, the 737 MAX) voids the year's range (the AAPL and LOW
+    2020 rule): the last full year's EPS stands and BASE takes the latest quarter's revenue growth, until the company guides again. A guide on a restated
+    year (2018, the new revenue standard) is read on the base the company states (the ACN FY19 and LMT 2018 rule),
+  - 2019 and 2020 are losses, on the company's core figure too: excluded like 2009, so 2018's EPS stands in 2020 and 2021,
   - a release without an outlook table that withdraws no figure (Q3 2008, during the machinists' strike), and an announcement that the
     guide will be updated later, are words: the last numeric range stands and the words go in the guide line,
   - operating cash flow and airplane deliveries are guided too: display only, as no rule has an input for them.
 Signals: contractual backlog at the quarter's end against the year-ago quarter's end (that quarter's own release: the MSFT and LMT rule),
 revenues, commercial airplane deliveries in units, diluted EPS and the operating margin, each against the year-ago quarter in the release.
 The kind is CYCLICAL, on the 10-K's own word for its two markets (label only). OFFSHORE, CLOUD from 2012-10-30, ECOMMERCE from 2015-01-01, STREAMING from
-2015-08-04 and ENERGY_TRANSITION from 2015-12-12 are the themes live to 2017; none is scoped to aircraft or defense. A segment change is a vintage from the release
+2015-08-04, ENERGY_TRANSITION from 2015-12-12, EV from 2020-01-01 and CRYPTO from 2020-10-21 are the themes live to 2021; none is scoped to aircraft or defense. A segment change is a vintage from the release
 that gives the last full year on the new lines (Q3 2017). The builder refuses a date on which another theme is live, and any event, split or change of name, until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
@@ -37,6 +41,7 @@ Usage
   python3 retro/build_ba.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_ba.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_ba.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
+  python3 retro/build_ba.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
   python3 retro/build_ba.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BA/20*/ --no-index
 """
@@ -67,11 +72,14 @@ RULE_T_RAW = {"backlog": "backlog_m", "sales": "sales_m", "deliveries": "units",
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "period_end", "raw", "backlog_prior_source", "backlog_prior_label",
               "sales_b", "sales_pct", "backlog_pct", "deliv_pct", "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_basis", "eps_pct",
               "diluted_shares_m", "next_print", "cash_return_text", "note", "fy_actual", "restates"}
-GUIDE_KEYS = {"fy", "published", "source", "doc", "rev_guide_usd_b", "eps_guide", "eps_words", "rev_words", "cfo_words", "deliv_words", "note"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "rev_guide_usd_b", "eps_guide", "eps_words", "rev_words", "cfo_words", "deliv_words", "note",
+              "withdrawn", "rev_base_usd_b", "rev_base_note"}                      # (BA 2018-2021) a guide that no longer stands; the base a guide states
 OFFSHORE_SCOPE = "offshore delivery taking share in Western consulting, systems integration and outsourcing"
 CLOUD_SCOPE = "public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing"
 LATER_SCOPES = {"ECOMMERCE": "online retail displacing physical stores, malls and distribution", "STREAMING": "streaming displacing linear television and pay-TV bundles",
-                "ENERGY_TRANSITION": "decarbonization stranding oil, gas and coal reserves and refining"}      # in the order they go live
+                "ENERGY_TRANSITION": "decarbonization stranding oil, gas and coal reserves and refining",
+                "EV": "battery-electric vehicles displacing combustion engines, their parts suppliers and fuel retail",
+                "CRYPTO": "crypto assets displacing payment networks, banks and exchanges"}      # in the order they go live
 
 
 def eps_rng(lo, hi):
@@ -172,6 +180,8 @@ def build(as_of, facts, raw, spx, engine, out):
         if p.get("restates") and p["published"] > h["published"]:
             for yy, rr in p["restates"].items():
                 assert yy in h["eps_normalized"], (p["quarter"], yy, "restates a year outside the history")
+                if "revenue_usd_b" in rr:              # the year's revenue too, where the release restates it
+                    h["revenue_usd_b"] = {**h["revenue_usd_b"], yy: rr["revenue_usd_b"]}
                 h.update(eps_normalized={**h["eps_normalized"], yy: rr["eps"]}, normalization=f'{h["normalization"]}; {rr["note"]}',
                          extended=f'{h["extended"]}, FY{yy[2:]} EPS restated by {p["source"]} ({p["published"]})')
     latest = prints[-1]
@@ -190,7 +200,9 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── guides for the current fiscal year, each field from the latest guide that states it ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     assert all(set(g) <= GUIDE_KEYS for g in guides), "a guide field with no encoding yet"
-    stated = lambda k: next((g for g in reversed(guides) if k in g), None)
+    wd = next((g for g in reversed(guides) if g.get("withdrawn")), None)       # it voids every earlier guide for its year (the LOW 2020 rule)
+    standing = guides[guides.index(wd) + 1:] if wd else guides
+    stated = lambda k: next((g for g in reversed(standing) if k in g), None)
     ge, gr = stated("eps_guide"), stated("rev_guide_usd_b")
     if ge:                                             # a dollar range: its midpoint
         eps_now = round(sum(ge["eps_guide"]) / 2, 3)
@@ -206,9 +218,10 @@ def build(as_of, facts, raw, spx, engine, out):
     if cur_fy > last_fy + 1:
         eps_label += "".join(f"; FY{y % 100:02d} is excluded from the EPS history" for y in range(last_fy + 1, cur_fy)) + f"; the check's margin and tax rate are FY{(cur_fy - 1) % 100:02d}'s as reported, charges included"
     if gr:                                             # a dollar range, read against the last full year (the PFE rule)
-        fwd = [round((v / last_rev - 1) * 100, 1) for v in gr["rev_guide_usd_b"]]
+        base_rev = gr.get("rev_base_usd_b", last_rev)       # a guide on a restated year steps from the base the company states (the ACN FY19 and LMT 2018 rule)
+        fwd = [round((v / base_rev - 1) * 100, 1) for v in gr["rev_guide_usd_b"]]
         rev_fig = usd_rng(*gr["rev_guide_usd_b"])
-        fwd_kind = f"fiscal-year revenue guide {rev_fig} on {fy_prev_s}'s ${last_rev:.3f}B (no next-quarter guide)"
+        fwd_kind = f"fiscal-year revenue guide {rev_fig} on {fy_prev_s}'s ${base_rev:.3f}B{', ' + gr['rev_base_note'] if 'rev_base_note' in gr else ''} (no next-quarter guide)"
         fy_rev_b, fy_rev_label = sum(gr["rev_guide_usd_b"]) / 2, f"{fy_now} revenue guide" + (" midpoint" if gr["rev_guide_usd_b"][0] != gr["rev_guide_usd_b"][1] else "")
         fwd_label, fwd_short, fwd_period = f"{fy_now} revenue guide", f"{fy_now} guide", fy_now
     else:                                              # no revenue guide in numbers: the latest quarter's growth as reported
@@ -223,6 +236,12 @@ def build(as_of, facts, raw, spx, engine, out):
         assert ge is gr, "one outlook table states both"
         guide_text = (f"{fy_now} guide ({ge['doc']}): revenues {rev_fig}; EPS (GAAP) {eps_fig}; operating cash flow {ge['cfo_words']} and "
                       f"{ge['deliv_words']} commercial deliveries (display only)")
+        if "rev_base_usd_b" in gr:
+            guide_text += f"; the revenue guide is read on {fy_prev_s}'s ${base_rev:.3f}B, {gr['rev_base_note']}"
+    elif wd:
+        guide_text = f"{fy_now}: no guide in numbers stands"
+        if guides[-1] is not wd:                       # the words since then follow below
+            guide_text += f"; {wd['note']}"
     else:
         guide_text = f"{fy_now}: no guide in numbers yet"
     guide_text += "".join(f"; {g['note']}" for g in guides[-1:] if g.get("note"))       # words since the last table
@@ -283,6 +302,8 @@ def build(as_of, facts, raw, spx, engine, out):
     why = h["why"] + "; " + reading + ", so no disruption theme in scope is live"
     cat3 = (f"(3) {fy_now} EPS guide {eps_fig} ({ge['doc']}): the company's own read of the year, pension and development expense included"
             if ge else f"(3) A {fy_now} EPS guide in numbers — none yet")
+    if wd and not ge:
+        cat3 = f"(3) A new {fy_now} EPS guide, which the {wd['doc']} puts off to 'a future date'"
     cat4 = (f"(4) {fy_now} revenue guide {rev_fig} ({gr['doc']}): deliveries and program volume in one number" if gr else
             f"(4) A {fy_now} revenue guide in numbers — none yet")
 
