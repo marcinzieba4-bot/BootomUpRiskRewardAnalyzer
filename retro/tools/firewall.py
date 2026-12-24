@@ -9154,6 +9154,11 @@ try:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "translation": "PLANTED", "withdrawn": True})
         for k in ("EV", "CRYPTO"):
             f["theme_reads"].append({"theme": k, "published": later, "source": last["source"], "applies": True, "text": "PLANTED", "searched": "PLANTED"})
+        # (SU 2022-2026) a later dated note of each kind added there, later GENAI and GLP1 readings
+        for k in ("russia", "antitrust", "ecoact", "bentley", "planon", "motivair", "starcharge", "leadership", "cognite", "shelly", "ptc"):
+            f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
+        for k in ("GENAI", "GLP1"):
+            f["theme_reads"].append({"theme": k, "published": later, "source": last["source"], "applies": True, "text": "PLANTED", "searched": "PLANTED"})
     # </SU firewall block>
     # <AIR firewall block>
     if TICKER == "AIR":    # (retro/README.md, "AIR") a later Q4 print with absurd full-year actuals for the year after the latest one before CUTOFF; a later

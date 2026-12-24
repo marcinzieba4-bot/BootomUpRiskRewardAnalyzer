@@ -5796,6 +5796,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018 €4.62 and €4.64 from March 2020, 2019 €5.32, 2020 €4.72); as reported 27 classes move. 2009 leaves BEAR on 2019-02-15. Objectives are group ranges, sales and margin both; the suspension of 2020-03-23
   (`withdrawn`) voids February's until July, and no class depends on it. The Q3 2018 release is gone from se.com and DILA lacks July to 25 October 2018: the company's French slides stand in. EV and CRYPTO are read
   like CLOUD: neither applies. Next: 2022 starts on 2022-01-03; 2021 results on 2022-02-17 (README, "SU 2018-2021", "Extending").
+  2022-2026 (259 dates, none refused): RICH 248, FAIR 11; AVOID 240, WATCHLIST 17, ACCUMULATE 2; the last date, 2026-12-18, is FAIR and WATCHLIST. Ten adjusted EPS years on every date (2021 €6.13, 2022 €7.11, 2023 €7.26,
+  2024 €8.32, 2025 €8.59); no year restated or excluded, the Russia charge of 2022 outside the adjusted EPS. Objectives as before. Largest calls: the P/E window (62 to 94 classes) and the sales objectives (25); as reported 15 classes
+  move. The 25 million shares of October 2026 (for PTC) are in no count yet (5 classes). GENAI is a risk factor in the reports from 2023 on (a lack of AI in the company's offers), read as not applicable; GLP1 not named. FY25's
+  regions are the four used from 2026. se.com's page "regulatory information, overview" lists every release since 2014 by day. DILA's server stops answering when asked too fast: a few requests at a time (README, "SU 2022-2026").
 <!-- SU notes end -->
 <!-- AIR notes start -->
   AIR (European Aeronautic Defence and Space Company EADS N.V. in these years, later Airbus; Euronext Paris: EAD, Yahoo AIR.PA, euros), the hundred-and-sixty-third ticker, sits in
