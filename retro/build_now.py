@@ -2,28 +2,34 @@
 """
 NOW (ServiceNow, Inc.) retrospective builder: the buildability gate, then the models of the dates that pass it (retro/README.md, "NOW").
 
-    python3 retro/build_now.py --weekly 2008-01-01 2017-12-31     # 234 refused, 288 built (2012-06-29 .. 2017-12-29)
+    python3 retro/build_now.py --weekly 2008-01-01 2021-12-31     # 234 refused, 497 built (2012-06-29 .. 2021-12-31)
     python3 retro/build_now.py --gate-md                          # staging/retrospective/NOW/GATE.md
     python3 retro/build_now.py --check START END --json           # the dates that pass the gate, as JSON (firewall.py)
-    python3 retro/build_now.py --asu-one-off --check START END    # the other reading of fiscal 2011: every date refused
+    python3 retro/build_now.py --asu-one-off --check START END    # the other reading of fiscal 2011: no date before the FY2020 release
     python3 retro/build_now.py 2013-02-01                         # one date
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/NOW/<AS_OF>
 
 The gate (method r2, the listing and loss rules): (1) a close of the stock as traded, from its first trading day, 2012-06-29; (2) a full
 twelve-month year of positive EPS that the company's own filings public on the date print. The year to June 30, 2011 is that year: $0.08
 diluted. The six months to December 31, 2011 are a transition period, not a year. ASU_ONE_OFF reads the revenue that the accounting
-standard adopted on 2010-07-01 added to fiscal 2011 as a one-off benefit; the mirror test then excludes the year and no date can be built.
+standard adopted on 2010-07-01 added to fiscal 2011 as a one-off benefit; the mirror test then excludes the year, and no date can be built
+until the Q4 2020 release prints the next usable year.
 
 The model:
-  - EPS: GAAP diluted. 2012 on are losses, each excluded as the latest year and then a gap; no filing guides a fiscal year's EPS, so fiscal
-    2011's $0.08 stands on every date (the rollover rule);
+  - EPS: GAAP diluted. 2012-2018 are losses and 2019 fails the mirror test (a one-off tax benefit), each excluded as the latest year and
+    then a gap; no filing guides a fiscal year's EPS, so fiscal 2011's $0.08 stands until the Q4 2020 release (the rollover rule), then
+    2020's $0.59, which passes both one-off tests (one_off_check re-derives them);
   - the P/E window: from the listing, up to ten years; an excluded year's own days leave it, so it restarts each January;
-  - revenue: fiscal 2011 until the Q4 2012 release, then the calendar year 2011 that the filings set beside 2012;
+  - revenue: fiscal 2011 until the Q4 2012 release, then the calendar year 2011 that the filings set beside 2012; 2017, then 2016, on
+    Topic 606 from the first filing that restates the year;
   - diluted shares from 2013, the first full year after the preferred stock converted; the averages of fiscal 2011 and 2012 mix in the
     pre-offering count and are left out as not comparable;
   - BASE: the next quarter's total revenue range of each release, in constant currency where the release states that growth, else in dollars
-    against the year-ago quarter; before the first release, the latest quarter's growth;
-  - no guided margin step: every fiscal-year GAAP operating margin guided is below zero, where the step has no meaning (read as no guide).
+    against the year-ago quarter; before the first release, the latest quarter's growth. From the Q4 2017 release only subscription revenue is
+    guided: the same reading on that line (the GILD product sales rule). A release with no outlook in figures (Q4 2020, Q1 2021): the latest
+    quarter's total revenue growth in constant currency;
+  - the guided margin step only where the guided fiscal-year GAAP operating margin and the last full year's are both above zero (from the Q4
+    2019 release): at zero the step divides by zero (the BMW 2026 rule), and growth from a loss has no rate.
 Weekly dates: one per ISO week, the last trading day, except in a release week, where it is the first trading day after the release's date.
 Yahoo's series is put back on the price as traded by retro_tool.split_factor.
 """
@@ -45,7 +51,7 @@ FACTS = os.path.join(HERE, "facts", "NOW.json")
 ENGINE = os.path.join(HERE, "templates", "now_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "NOW")
 SYMBOL = "NOW"
-LAST_BUILT = "2017-12-31"
+LAST_BUILT = "2021-12-31"
 GATE_RANGES = [("2008-01-01", LAST_BUILT)]
 ASU_ONE_OFF = False
 ENGINE_THRESHOLDS = {"subscription": (80, 98, 116, 371), "deferred": (31, 70, 109, 143), "gross_margin": (-3720, -1700, 330, 1120),
@@ -53,9 +59,15 @@ ENGINE_THRESHOLDS = {"subscription": (80, 98, 116, 371), "deferred": (31, 70, 10
 RULE_T_KEYS = {"subscription": (1, False), "deferred": (1, False), "gross_margin": (10, False), "opex_gap": (1, True), "op_margin": (10, False)}
 # the live themes whose registered scope has been read against ServiceNow's filings
 THEMES_READ = (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"], ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
-               ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"])
+               ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
+               ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
+               ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"])
 THEME_SUBJECT = {"OFFSHORE": "IT services", "CLOUD": "on-premise IT", "ECOMMERCE": "physical retail", "STREAMING": "linear TV and pay-TV",
-                 "ENERGY_TRANSITION": "fossil reserves and refining"}
+                 "ENERGY_TRANSITION": "fossil reserves and refining", "EV": "combustion vehicles and fuel retail", "CRYPTO": "payments, banks and exchanges"}
+# sentences of the engine's comments that hold only while fiscal 2011 is the one year of EPS, and their wording from the second year on
+ENGINE_TWO_YEARS = [("The EPS history holds one year, fiscal 2011 (to June 30, 2011).",
+                     "The EPS history holds two years, fiscal 2011 (to June 30, 2011) and 2020."),
+                    ("(display only): with a loss year the check is negative while fiscal 2011's EPS stands", "(display only)")]
 
 
 def fiscal_year(day):
@@ -119,6 +131,16 @@ def check_print(p):
         assert p[k] == v, (p["quarter"], k, p[k], v)
 
 
+def one_off_check(a):
+    """The AAPL FY2002 test and its mirror on the one-off items a profitable year's release lists; True: the year is usable."""
+    t = a["one_off_test"]
+    ben, cha = sum(v for v in t["items_k"].values() if v > 0), -sum(v for v in t["items_k"].values() if v < 0)
+    assert (ben, cha) == (t["benefits_k"], t["charges_k"])
+    ok = not (ben > t["net_income_k"] - ben or cha > t["net_income_k"])
+    assert ok == (not (t["mirror_fails"] or t["charges_fail"])) == ("excluded_note" not in a), (a["fy"], "the one-off test differs")
+    return ok
+
+
 def _pct_range_(a, b):
     return f"{a:+g}%" if a == b else f"{a:+g}% to {b:+g}%"
 
@@ -146,6 +168,8 @@ def gate(as_of, facts, closes):
     if not vs:
         return why + (["no offering document or 10-K of the fact sheet is public"] if not why else [])
     kept = {y: e for y, e in vs[-1]["eps_normalized"].items() if e > 0}
+    kept.update({str(p["fy_actual"]["fy"]): p["fy_actual"]["eps_gaap"] for p in facts["prints"] if p["published"] <= as_of and p.get("fy_actual")
+                 and "one_off_test" in p["fy_actual"] and one_off_check(p["fy_actual"])})
     if ASU_ONE_OFF:
         a = facts["history_vintages"][0]["accounting_change"]
         if a["added_revenue_k"] > a["net_income_k"] - a["added_revenue_k"]:         # the mirror test
@@ -194,6 +218,8 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     h = {**vintages[-1], "extended": ""}
+    if ASU_ONE_OFF:                                   # fiscal 2011 out of the history as a distorted year (sensitivity only)
+        h.update(eps_normalized={y: e for y, e in h["eps_normalized"].items() if y != "2011"}, eps_excluded={**h["eps_excluded"], "2011": "distorted"})
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h["eps_excluded"]}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
@@ -203,17 +229,22 @@ def build(as_of, facts, raw, spx, engine, out):
     for p in prints:                                  # a Q4 release's year extends the history until the 10-K
         a = p.get("fy_actual")
         if a and a["fy"] > max(reported(h)):
-            assert a["eps_gaap"] <= 0, (p["quarter"], "a positive year needs its one-off test encoded")
+            usable = a["eps_gaap"] > 0 and one_off_check(a)
             y = str(a["fy"])
             rev = dict(h["revenue_usd_b"])
             if "prior_revenue_usd_b" in a:            # the calendar year the release sets beside the new one replaces the June fiscal year
                 rev[str(a["fy"] - 1)] = a["prior_revenue_usd_b"]
                 h["revenue_note"] = f"{a['fy'] - 1} is the calendar year (unaudited) that the {p['quarter']} release sets beside {a['fy']}"
-            h.update({k: a[k] for k in a if k.startswith("prev_fy_") or k in ("tax_rate", "tax_note", "fy_label", "groups", "groups_basis")})
+            old = a.get("restates")                   # the release restates the year before (Topic 606)
+            if old:
+                rev[str(old["fy"])] = old["revenue_usd_b"]
+                h.update(revenue_note=old["revenue_note"], eps_excluded={**h["eps_excluded"], str(old["fy"]): old["excluded_note"]})
+            h.update({k: a[k] for k in a if k.startswith("prev_fy_") or k in ("tax_rate", "tax_note", "fy_label", "groups", "groups_basis", "sub_k", "normalization")})
             if not a["shares_comparable"]:
                 h["shares_note"] = h["shares_note"].replace("no other count yet", f"FY{y[2:]}'s {a['diluted_shares_m']:.1f}M carry that average for "
                                                             "half the year and are left out too")
-            h.update(eps_excluded={**h["eps_excluded"], y: a["excluded_note"]}, revenue_usd_b={**rev, y: a["revenue_usd_b"]},
+            h.update(**({"eps_normalized": {**h["eps_normalized"], y: a["eps_gaap"]}} if usable else {"eps_excluded": {**h["eps_excluded"], y: a["excluded_note"]}}),
+                     revenue_usd_b={**rev, y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], **({y: a["diluted_shares_m"]} if a["shares_comparable"] else {})},
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
     latest = prints[-1]
@@ -224,20 +255,61 @@ def build(as_of, facts, raw, spx, engine, out):
     excluded = {int(k): v for k, v in h["eps_excluded"].items()}
     cur_fy = max(reported(h)) + 1
     last_fy = max(eps_hist)
-    assert last_fy == 2011 and len(eps_hist) == 1
+    assert sorted(eps_hist) in ([2011], [2011, 2020]) or ASU_ONE_OFF, (as_of, sorted(eps_hist))
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     next_q = f"Q{latest['q'] % 4 + 1} {latest['fy'] + (1 if latest['q'] == 4 else 0)}"
     doc = vintages[-1]["doc"]
 
     # ── current-FY EPS: no fiscal-year EPS guide, so the last full year in the history stands ──
     eps_now = eps_hist[last_fy]
-    gone_txt = ", ".join(f"FY{y % 100:02d}" for y in range(last_fy + 1, cur_fy))
-    eps_label = f"{fy_e}: no fiscal-year EPS guide, so the ${money(eps_now)} of fiscal 2011 (the year to June 30, 2011) stands" + (
-        f"; {gone_txt} {'are losses' if ',' in gone_txt else 'is a loss'}" if gone_txt else "")
+    losses = [y for y in range(last_fy + 1, cur_fy) if excluded[y].startswith("a GAAP loss")]
+    gone_txt = ", ".join(f"FY{y % 100:02d}" for y in losses)
+    if last_fy == 2011:
+        eps_label = f"{fy_e}: no fiscal-year EPS guide, so the ${money(eps_now)} of fiscal 2011 (the year to June 30, 2011) stands" + (
+            f"; {gone_txt} {'are losses' if ',' in gone_txt else 'is a loss'}" if gone_txt else "") + "".join(
+            f"; FY{y % 100:02d} is distorted by a one-off tax benefit and left out" for y in range(last_fy + 1, cur_fy) if y not in losses)
+    else:
+        assert last_fy == cur_fy - 1
+        eps_label = f"{fy_e}: no fiscal-year EPS guide, so the ${money(eps_now)} of FY{last_fy}, the last full year, stands"
     # ── forward revenue growth ──
     gs = [g for g in facts["guides"] if g["published"] <= as_of and g["published"] >= latest["published"]]
     g = next((g for g in reversed(gs) if g["quarter"] == next_q), None)
-    if g:
+    margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
+    if g and g.get("line"):                           # from the Q4 2017 release: subscription revenue only
+        fwd = g["cc_growth_pct"]
+        amt = "-".join(f"{x / 1000:,g}" for x in g["sub_k"])
+        fwd_label = f"{next_q} subscription revenue guide ${amt}M vs ${g['year_ago_sub_k'] / 1000:,g}M a year earlier, in constant currency " + (
+            "as stated" if g["cc_basis"] == "stated" else "from the stated currency effect")
+        fwd_short, fwd_period = f"{next_q.split()[0]} guide YoY", next_q
+        fwd_note = ("the release's own constant-currency growth of the next quarter's subscription revenue guide" if g["cc_basis"] == "stated" else
+                    "the next quarter's subscription revenue guide less the currency effect the release states, against the year-ago quarter") + "; total revenue is not guided"
+        fs = sum(g["fy_sub_k"]) / 2 / h["sub_k"]
+        fy_rev = h["revenue_usd_b"][str(cur_fy - 1)] * fs
+        fy_rev_label = (f"the {fy_now} subscription revenue guide ${'-'.join(f'{x / 1000:,g}' for x in g['fy_sub_k'])}M at its midpoint against {h['fy_label']}'s "
+                        f"{_m(h['sub_k'])}, applied to total revenue")
+        mg, m0 = sum(g["fy_gaap_margin_pct"]) / len(g["fy_gaap_margin_pct"]), h["prev_fy_op_margin"]
+        margin_guided = mg > 0 and m0 > 0
+        if margin_guided:
+            fy_margin_base = mg
+            margin_words = f"the {fy_now} GAAP operating margin guided at {mg:g}% is a guided step from {h['fy_label']}'s {m0:.2f}%"
+        elif mg > 0:
+            margin_words = f"the {fy_now} GAAP operating margin guided at {mg:g}% follows {h['fy_label']}'s {m0:.2f}%: growth from a loss has no rate, so no step is taken"
+        else:
+            margin_words = f"the {fy_now} GAAP operating margin guided at {mg:g}% is {'zero' if mg == 0 else 'below zero'}, where a guided step has no meaning, so none is taken"
+        guide_text = (f"{next_q}: subscription revenue guided at ${amt}M, {_pct_range_(*g['stated_growth_pct'])} as reported and {_pct_range_(*fwd)} in constant currency ({g['source']}); "
+                      f"{fy_now}: subscription revenue ${'-'.join(f'{x / 1000:,g}' for x in g['fy_sub_k'])}M; no total revenue guide and no fiscal-year EPS guide; {margin_words}")
+        cat3 = f"(3) The {next_q} subscription revenue guide, {_pct_range_(*[round(x, 1) for x in fwd])} YoY in constant currency: the release guides that line, not total revenue"
+    elif not g and latest.get("no_outlook_quote"):    # a release with no outlook in figures
+        fwd = [latest["cc_sales_pct"]] * 2
+        fwd_label = f"{latest['quarter']} total revenue growth in constant currency (no {next_q} guide in figures)"
+        fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
+        fwd_note = "no outlook in figures in the release: the latest quarter's total revenue growth in constant currency, as it states it"
+        fy_rev = h["revenue_usd_b"][str(cur_fy - 1)] * (1 + fwd[0] / 100)
+        fy_rev_label = f"the {latest['quarter']} total revenue growth in constant currency"
+        guide_text = (f"{next_q}: no outlook in figures in the release ('{latest['no_outlook_quote']}', {latest['source']}); the latest quarter's total revenue growth in constant "
+                      "currency stands in; no fiscal-year EPS guide and no margin guide")
+        cat3 = f"(3) The outlook for {next_q}: the {latest['quarter']} release gives none in figures"
+    elif g:
         spot = [round(pct(g["year_ago_rev_k"], x), 2) for x in g["rev_k"]]
         fwd = g.get("cc_growth_pct") or spot
         amt = "-".join(f"{x / 1000:g}" for x in g["rev_k"])
@@ -263,8 +335,6 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_rev_label = f"the {fwd_label}, applied to the year to June 30, 2011 (display only)"
         guide_text = f"{next_q}: no revenue, EPS or margin guide in the prospectus; the latest quarter's revenue growth stands in"
         cat3 = f"(3) The first release as a listed company, for {next_q}, and whether it gives an outlook"
-    margin_guided = False
-    fy_margin_base = h["prev_fy_op_margin"]
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
     exchange, symbol = h["exchange"], h["listed_symbol"]
 
@@ -388,7 +458,7 @@ REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
 PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below
 PE_NOW_PCTL     = {pe_now_pctl}    # share of those daily P/Es at or below the AS_OF one
-WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF ({n_days} trading days; from the listing, loss years' own days out)
+WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF ({n_days} trading days; from the listing, {'loss' if all(t.startswith('a GAAP loss') for t in excluded.values()) else 'excluded'} years' own days out)
 YEARLY_MIN_PE   = {R(yearly)}   # (calendar year, lowest P/E, date)
 VOL_RETURNS     = {len(ra)}   # daily returns in the last year (since the listing)
 VOL_ANNUAL_PCT  = {f"{vol:.3f}" if vol is not None else None}   # realized, daily log returns (None: fewer than two returns)
@@ -420,7 +490,7 @@ EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_note}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = {margin_guided}   # False: no usable margin guide, so no guided step; the signal uses the latest quarter's change
+MARGIN_GUIDED   = {margin_guided}   # {"True: a guided step from the last full year's GAAP operating margin; the signal takes the step" if margin_guided else "False: no usable margin guide, so no guided step; the signal uses the latest quarter's change"}
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {fy_rev:.6f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
@@ -440,6 +510,10 @@ KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
+    if last_fy != 2011:
+        for a_, b_ in ENGINE_TWO_YEARS:
+            assert engine.count(a_) == 1, a_
+            engine = engine.replace(a_, b_)
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
