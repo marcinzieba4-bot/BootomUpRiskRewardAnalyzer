@@ -18,7 +18,8 @@ The method r2 inputs map as follows (retro/README.md, "AIR"):
     a withdrawn outlook voids the year's earlier ones ('withdrawn', 2020),
   - forward revenue growth: the latest revenue growth figure of the year's outlooks, else the latest quarter's reported growth,
   - guided margin step: none; the margin signal takes the latest quarter's EBIT* margin change,
-  - the P/E window runs from 2001-09-03, the first close of the price series (method r2, "A listing inside the window").
+  - the P/E window runs from 2001-09-03, the first close of the price series (method r2, "A listing inside the window"),
+  - a date on which a results release is out that no permitted source holds is refused ('refused', 2022-2026; GATE.md).
 
 Usage (from the repo root):
   python3 retro/build_air.py 2008-02-29 [...] [--out DIR]
@@ -26,6 +27,8 @@ Usage (from the repo root):
   python3 retro/build_air.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_air.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_air.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_air.py --weekly 2022-01-01 2026-12-18
+  python3 retro/build_air.py --gate-md                          # staging/retrospective/AIR/GATE.md
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AIR/20*/ --no-index
 """
 import argparse
@@ -55,19 +58,24 @@ RULE_T_UNITS = {"sales": 1, "ebit_margin": 10, "book": 1, "deliveries": 1, "fcf_
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "ebit_margin", "ebit_margin_bp", "book_b",
               "book_pct", "deliv_pct", "fcf_margin", "fcf_margin_bp", "ytd", "eps_q", "eps_q_prior", "next_print", "ebit_note", "fy_actual",
               "eps_restated",               # the first figure without one-offs for a year already in the history (2010-2013)
-              "book_note"}                  # (2018-2021) aircraft on order, where the release gives no order book in euros or no comparison
+              "book_note",                  # (2018-2021) aircraft on order, where the release gives no order book in euros or no comparison
+              "deliv_note",                 # (2022-2026) the year's deliveries, where no document of the date gives the quarter's
+              "prev_sales"}                 # (2022-2026) the period before the quarter, where its own release is in no permitted source
 # (2018-2021) the engine's passages that need an order book in euros: from the first release without one on, None scores BASE and prints n/r (the rule
 # for a figure a company stops publishing: the signal keeps its name, thresholds and weight, and no other measure replaces it)
 ENGINE_NO_BOOK = (('float(LATEST["book_pct"]), True,', '_f(LATEST["book_pct"]), True,   # None: the release gives no comparable value in euros; scored BASE'),
                   ("""order book €{L['book_b']:.1f}B ({L['book_pct']:+.1f}%); free""", """{_book}; free"""),
                   ("""print(f"  {FY_E} = {FY_PREV}""", """_book = f"order book €{L['book_b']:.1f}B ({L['book_pct']:+.1f}%)" if L['book_pct'] is not None else f"order book: {L['book_note']}"
 print(f"  {FY_E} = {FY_PREV}"""))
+# (2022-2026) the same for a quarter's deliveries that no document public on the date gives; used on such a print's own dates only
+ENGINE_NO_DELIV = (('float(LATEST["deliv_pct"]), True,', '_f(LATEST["deliv_pct"]), True,   # None: no document public on AS_OF gives the quarter; scored BASE'),)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
 GUIDE_FIGURES = {"eps", "eps_bound", "eps_words", "rev_growth"}      # a figure is a field; a floor (eps_bound) or words (eps_words, 2014-2017) are shown only
 NOTE_KEYS = {"kind", "published", "source", "text"}
 NOTE_KINDS = ("a400m", "a380", "a350", "deals", "bae", "governance", "buyback", "name", "restructuring", "policy",      # from a350 on: 2010-2013
               "a320", "a330", "dassault", "launchers", "portfolio", "compliance", "bombardier", "management",      # 2014-2017
-              "accounting", "covid", "tariffs")      # 2018-2021
+              "accounting", "covid", "tariffs",      # 2018-2021
+              "sanctions", "space", "suppliers", "targets")      # 2022-2026
 NOTE_YEARS, NOTE_YEARS_FROM = 3, "2014-01-01"      # (2014-2017) a note older than three years is no longer shown
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the documents' addresses carry a later name: never printed
 # what a full-year release replaces in the vintage until the next registration document
@@ -114,11 +122,12 @@ def check_print(p):
     m, m0 = r["ebit_m"] / r["rev_m"] * 100, r["ebit_prior_m"] / r["rev_prior_m"] * 100
     c, c0 = r["ytd_fcf_m"] / r["ytd_rev_m"] * 100, r["ytd_fcf_prior_m"] / r["ytd_rev_prior_m"] * 100
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_m"], r["rev_prior_m"]), "ebit_margin": round(m, 2), "ebit_margin_bp": round((m - m0) * 100, 1),
-            "book_b": round(r["book_m"] / 1000, 3) if r["book_m"] else None, "book_pct": pct(r["book_m"], r["book_prior_m"]) if r["book_prior_m"] else None, "deliv_pct": pct(r["deliv"], r["deliv_prior"]),
+            "book_b": round(r["book_m"] / 1000, 3) if r["book_m"] else None, "book_pct": pct(r["book_m"], r["book_prior_m"]) if r["book_prior_m"] else None, "deliv_pct": pct(r["deliv"], r["deliv_prior"]) if r["deliv"] is not None else None,
             "fcf_margin": round(c, 2), "fcf_margin_bp": round((c - c0) * 100, 1)}
     for k, v in want.items():
         assert p[k] is v is None or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     assert p["book_pct"] is not None or p.get("book_note"), (p["quarter"], "no order book growth and no note on it")
+    assert p["deliv_pct"] is not None or p.get("deliv_note"), (p["quarter"], "no deliveries of the quarter and no note on it")
 
 
 BASIS_2003 = ("two bases: 2001 to 2003 are the company's EPS before goodwill and exceptionals (amortisation of goodwill, fair-value adjustments from the EADS, Airbus and MBDA "
@@ -130,7 +139,7 @@ def check_price_basis(facts, px, as_of):
     """The prices must be the listed share's as traded: single prices the company's documents print."""
     pb = facts["price_basis"]
     near = lambda a, b: abs(a - b) < 0.0051
-    for x in pb["points"] + facts["price_points_2010_2013"]:
+    for x in pb["points"] + facts["price_points_2010_2013"] + facts["price_points_2022_2026"]:
         if x["published"] <= as_of:
             have = (max(v[0] for d, v in px.items() if d[:4] == x["day"]) if x["field"] == "highest price" else px[x["day"]][{"high": 0, "low": 1, "close": 2}[x["field"]]])
             assert near(have, x["value"]), (x, have, "the prices are not as traded")
@@ -143,7 +152,25 @@ def check_price_basis(facts, px, as_of):
             assert near(sum(v) / len(v), x["value"]), (x, sum(v) / len(v), "the prices are not as traded")
 
 
+def refused(as_of, facts):
+    """The reason a date cannot be built (None: it passes the gate): a results release is out that no permitted source holds."""
+    return next((x["why"] for x in facts["refused"] if x["from"] <= as_of < x["before"]), None)
+
+
+def write_gate_md(facts, days, out):
+    """GATE.md: the weekly dates of each refused stretch, with the reason and the documents that would reopen them."""
+    with open(os.path.join(out, "GATE.md"), "w", encoding="utf-8") as fh:
+        fh.write("# AIR: the buildability gate\n\nGenerated by `retro/build_air.py --gate-md` (retro/README.md, \"AIR 2022-2026\"). Every weekly date from 2008 to 2026-12-18 that is not listed here is built.\n")
+        week = weekly_dates(facts["refused"][0]["from"][:4] + "-01-01", days[-1], days, facts["prints"])
+        for x in facts["refused"]:
+            ds = [d for d in week if x["from"] <= d < x["before"]]
+            fh.write(f"\n## {ds[0]} to {ds[-1]}: {len(ds)} refused\n\nReason: {x['why']}.\n\nWhat would reopen them: {x['reopens']}, from a source whose robots.txt and terms permit this use.\n\n"
+                     + "\n".join(", ".join(ds[i:i + 10]) for i in range(0, len(ds), 10)) + "\n")
+
+
 def build(as_of, facts, raw, spx, engine, out):
+    if refused(as_of, facts):
+        sys.exit(f"{as_of}: refused, {refused(as_of, facts)}")
     if as_of not in raw:
         sys.exit(f"{as_of} is not a Paris trading day")
     chart = retro_tool.chart(SYMBOL)
@@ -161,7 +188,7 @@ def build(as_of, facts, raw, spx, engine, out):
         if [x for x in facts[k] if x["published"] <= as_of]:
             sys.exit(f"{as_of}: the AIR builder has no encoding for {k} yet; decide one first")
     live = sorted(k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    if set(live) - {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}:
+    if set(live) - {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}:
         sys.exit(f"{as_of}: live themes {live} need their reading for the company decided first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -219,7 +246,7 @@ def build(as_of, facts, raw, spx, engine, out):
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
-    prev = (public[i - 1]["sales_pct"], public[i - 1]["quarter"])
+    prev = tuple(latest.get("prev_sales") or (public[i - 1]["sales_pct"], public[i - 1]["quarter"]))
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
     excluded = {int(k): v for k, v in h["eps_excluded"].items()}
     cur_fy = max(reported(h)) + 1
@@ -320,7 +347,7 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = "Aircraft are priced in dollars\n  and built largely in euros; the bear needs weak traffic or a weak dollar to reach the order book."
     scoped = "OFFSHORE is scoped to IT services"
     if "CLOUD" in live:                                # live from 2012-10-30: read on the words of the registration document in force (the SGO rule)
-        for th in [t for t in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO") if t in live]:      # each on its latest reading public (2014-2017)
+        for th in [t for t in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1") if t in live]:      # each on its latest reading public (2014-2017)
             rd = [t for t in facts["theme_reads"] if t["theme"] == th and t["published"] <= as_of]
             assert rd and rd[-1]["applies"] is False, (as_of, th, "read the theme on the company's own words first")
             scoped += "; " + rd[-1]["text"]
@@ -331,7 +358,8 @@ def build(as_of, facts, raw, spx, engine, out):
            + "; no disruption theme in the registry is live for an aerospace company on this date (" + scoped + "), so the watch list is empty")
     cat3 = f"(3) The {fy_now} outlook: {ga['translation'] or ga['words']} ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     raw_l = latest["raw"]
-    cat4 = (f"(4) Airbus deliveries — {raw_l['deliv']} in {latest['quarter']} against {raw_l['deliv_prior']} a year before ({latest['deliv_pct']:+.1f}%): cash comes mostly on delivery")
+    cat4 = (f"(4) Airbus deliveries — {raw_l['deliv']} in {latest['quarter']} against {raw_l['deliv_prior']} a year before ({latest['deliv_pct']:+.1f}%): cash comes mostly on delivery"
+            if latest["deliv_pct"] is not None else f"(4) Airbus deliveries — {latest['deliv_note']}: cash comes mostly on delivery")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
@@ -339,6 +367,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if same_day:
         assert "public by that day's Paris close" in same_day[-1]["release_time"], (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the close")
         tag = f"(day of the {same_day[-1]['quarter']} release, public by the close)"
+        if "after the Paris close" in same_day[-1]["release"]:      # (2022-2026) an evening release, used from the next trading day
+            tag = f"(first trading day after the {same_day[-1]['quarter']} release)"
 
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
     names = [x for x in facts["company_names"] if x["published"] <= as_of and x["effective"] <= as_of]      # (2014-2017) the name and symbol of the day
@@ -365,9 +395,12 @@ def build(as_of, facts, raw, spx, engine, out):
         latest_keys += ("book_note",)
         for a, b in ENGINE_NO_BOOK:
             engine = engine.replace(a, b)
+    if latest["deliv_pct"] is None:                    # (2022-2026)
+        for a, b in ENGINE_NO_DELIV:
+            engine = engine.replace(a, b)
     book = f"order book €{latest['book_b']:.0f}B ({latest['book_pct']:+.1f}%)" if latest["book_pct"] is not None else f"order book: {latest['book_note']}"
     shares = {int(k): v for k, v in h["shares_m"].items()}
-    volumes = f"Airbus delivered {raw_l['deliv']} aircraft in {latest['quarter']} ({raw_l['deliv_prior']} a year before)" + (f"; EBIT*: {latest['ebit_note']}" if latest["ebit_note"] else "")
+    volumes = (f"Airbus delivered {raw_l['deliv']} aircraft in {latest['quarter']} ({raw_l['deliv_prior']} a year before)" if latest["deliv_pct"] is not None else f"Airbus delivered {latest['deliv_note']}") + (f"; EBIT*: {latest['ebit_note']}" if latest["ebit_note"] else "")
     lead_name, lead_v = max(((n, v) for n, v, _ in groups), key=lambda x: x[1])
     lead = lead_v / sum(v for _, v, _ in groups) * 100
     pays = f"dividend €{dividend:.2f} a year" if dividend else "no dividend"
@@ -471,16 +504,22 @@ def main():
     ap.add_argument("dates", nargs="*")
     ap.add_argument("--weekly", nargs=2, metavar=("START", "END"))
     ap.add_argument("--out", default=OUT, help="output folder (default staging/retrospective/AIR)")
+    ap.add_argument("--gate-md", action="store_true", help="write GATE.md: the refused dates")
     a = ap.parse_args()
     with open(FACTS, encoding="utf-8") as fh:
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
+    if a.gate_md:
+        write_gate_md(facts, [d for d in sorted(raw) if d <= "2026-12-18"], os.path.abspath(a.out))
     dates = list(a.dates)
     if a.weekly:
         dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["prints"])
     for d in sorted(set(dates)):
+        if a.weekly and refused(d, facts):
+            print(f"{d}  refused: {refused(d, facts)}")
+            continue
         tag, q, stage = build(d, facts, raw, spx, engine, os.path.abspath(a.out))
         print(f"{d}  {tag:<34}  latest print {q:<8}  theme evidence: {stage}")
 

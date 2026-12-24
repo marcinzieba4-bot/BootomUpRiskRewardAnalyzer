@@ -1,0 +1,162 @@
+
+════════════════════════════════════════════════════════════════════════
+  AIR  ·  Airbus SE  ·  €175.50  ·  RETROSPECTIVE as of 2026-03-06
+  Signal: ✕ AVOID   Ratio B: 1.82x   Adj gap: -1.01  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2026-03-06; latest print Q4 2025 (2026-02-19, before the Paris close)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, EUR bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Division                     FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Airbus (aircraft)         €    54.1  €  54.1  €  55.3      +0.0      +1.2
+    +3.8% revenues in FY25
+  Airbus Helicopters        €     9.2  €   9.2  €   9.4      +0.0      +0.2
+    +13.0% revenues in FY25
+  Airbus Defence and Space  €    13.8  €  13.8  €  14.1      +0.0      +0.3
+    +11.0% revenues in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    77.1  €  77.1  €  78.8      +0.0      +1.7
+  FY2026E = FY25 €73.42B × (1 + 5.1%: Q4 2025 reported growth, applied to the year); split pro rata to FY25 revenues by division before consolidation
+  Q4 2025 (2026-02-19, before the Paris close): revenues €25.98B +5.1%, EBIT* margin 10.46% (-12.0bp), EPS €3.27 vs €3.07 as reported;
+  order book €618.8B (-1.6%); free cash flow before customer financing 6.23% of revenues in the full year (-21.7bp)
+  Airbus delivered 286 aircraft in Q4 2025 (269 a year before)
+  FY26 outlook (full-year 2025 release): 'Around 870 commercial aircraft deliveries; (...) EBIT Adjusted of around € 7.5 billion; (...) Free Cash Flow before Customer Financing of around € 4.5 billion.'; no figure for EPS or revenue growth
+  A400M: €73 million charged in Q4 2025; a contract amendment advances seven deliveries for France and Spain (full-year 2025 release).
+  A350: 12 aircraft a month are planned for 2028; the freighter is now expected in the second half of 2027, and supplies, notably from Spirit AeroSystems, hold back the A350 and A220 (full-year 2024 release).
+  Share buyback: up to 4,140,000 shares by 16 January 2026 for employee plans (release of 2025-09-08).
+  Restructuring: €105 million charged in Q1 2025 for job cuts at Airbus Defence and Space (first-quarter 2025 release).
+  A320 family: 70 to 75 aircraft a month are now expected by the end of 2027, as Pratt & Whitney does not commit to the engines ordered (full-year 2025 release).
+  A330: five aircraft a month are planned for 2029, after four now (first-half 2025 release).
+  Portfolio: Airbus, Leonardo and Thales plan to put their space activities into one company, which could start in 2027 (nine-month 2025 release).
+  Accounting: from 2024 free cash flow leaves out mergers and acquisitions, so 2023's figure before customer financing is €4,532 million (annual report 2024).
+  Tariffs: the 2025 outlook now takes in the tariffs that apply (nine-month 2025 release).
+  Space: €1.3 billion charged on space programmes in 2024, €0.3 billion of it in Q4, inside adjusted EBIT (full-year 2024 release).
+  Spirit AeroSystems: Airbus completed the purchase of the plants that work for it on 8 December 2025 (annual report 2025).
+
+  FY2026E EPS check:  €77.1B × 7.1% net margin ÷ 0.790B average shares  =  €6.94  (FY2026E: no EPS guide, FY25's €6.61 stands)
+  FY2028E BEAR check: €77.1B × 7.1% ÷ 0.792B  =  €6.92  (scenario €5.22)
+  FY2028E BULL check: €78.8B × 7.5% ÷ 0.792B  =  €7.47  (scenario €8.02)
+  Every 1pp of EBIT* margin ≈ €0.76 EPS ≈ €19/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth (quarter)           -12.0%   ≥-3.0%    ≥7.0%   ≥27.0%     +5.1%  ◦ BASE  ██░░
+  EBIT* margin change (quarter)     -1470.0bp  ≥-730.0bp   ≥0.0bp  ≥260.0bp   -12.0bp  ◦ BASE  ██░░
+  Order book growth                  -21.0%   ≥-8.0%    ≥5.0%   ≥39.0%     -1.6%  ◦ BASE  ██░░
+  Airbus deliveries (quarter)        -18.0%   ≥-7.0%    ≥5.0%   ≥18.0%     +6.3%  ▲ BULL  ███░
+  Free cash flow margin (YTD)       -840.0bp  ≥-430.0bp  ≥-30.0bp  ≥520.0bp   -21.7bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   3.33 / 4.00  (back-solved from €176 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj +0.00  →  Adj composite 2.32  →  Gap -1.01  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenues +6.1%, EBIT* €6,082M against €5,304M; Airbus (aircraft) 70% of revenues; order book €619B (-1.6%)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 26.6x FY26E vs a 24.6x 10-yr ex-FY16 ex-FY19 ex-FY20 median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
+    -  Growth vs own history: no FY26 revenue guide in numbers, Q4 2025 reported growth +5.1% vs a 6.1% 9-yr median  (-0.10 × 20%  =  -0.020)
+    +  FY25 year-end net cash €12.17B, FY25 free cash flow before customer financing €4.57B, dividend €3.20 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth (quarter)             +5.1%    -12.0%  -17.1%  Deliveries are deferred, the dollar f…
+  EBIT* margin change (quarter)      -12.0bp  -1470.0bp  -1458.0bp  Programme charges and a weaker hedge …
+  Order book growth                    -1.6%    -21.0%  -19.4%  Airlines cancel and stop ordering
+  Airbus deliveries (quarter)          +6.3%    -18.0%  -24.3%  Airlines cannot finance new aircraft
+  Free cash flow margin (YTD)        -21.7bp  -840.0bp  -818.3bp  Advance payments dry up, stocks build
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€125  (model)  /  €100 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: revenue growth went from +13.6% (Q3 2025) to +5.1% (Q4 2025);
+  the bear case needs deliveries or prices to fall while programme costs rise (EBIT* margin
+  10.46% in Q4 2025, -12.0bp). Aircraft are priced in dollars
+  and built largely in euros; the bear needs weak traffic or a weak dollar to reach the order book.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €6.61  (FY2026E: no EPS guide, FY25's €6.61 stands)
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2017 20.6x, 2018 20.7x, 2021 15.5x, 2022 16.3x, 2023 23.4x, 2024 23.6x, 2025 20.1x, 2026 26.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €132/share
+  Current €176 vs Updated EPP €132:  +33%  moderate distance to floor
+  Bear €100 vs Updated EPP €132:  -24%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth (quarter)                    -3.0       -8.1   BASE floor (vs +5 now)
+  EBIT* margin change (quarter)             -730.0     -718.0   BASE floor (vs -12 now)
+  Order book growth                           -8.0       -6.4   BASE floor (vs -2 now)
+  Airbus deliveries (quarter)                 -7.0      -13.3   BASE floor (vs +6 now)
+  Free cash flow margin (YTD)               -430.0     -408.3   BASE floor (vs -22 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €6.61 × (1+2.9%)² = €7.00
+  At 24x P/E (conservative):  €168/share
+  + Cumul. dividends (2yr):  +€6.59/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €168  (▼7 from €176)
+  Conservative total return:  -0% over 2yr  = -0%/yr
+
+  2.9% EPS growth is what is left once the premium multiple (26.6x)
+  mean-reverts to 24x. Breakeven at 24x needs FY2028E EPS of €7.04,
+  i.e. 3.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €126.40  –  €221.30  (at 52th pct of range)
+  Annual dividend:      €3.20/share  (yield 1.8%)
+  Realized vol (1yr):   29% annualized
+  Beta vs broad market: 0.37
+  1-sigma range (1yr):  €124  –  €227  (€176 ± 29%)
+  2-sigma range (1yr):  €73  –  €278
+  ────────────────────────────────────────────────────────────
+  Bear €100 requires:  ~1.5σ price move  (within normal vol range)
+  An aerospace group with a 0.4 beta: the stock is +32% off its April
+  low while revenue growth went from +13.6% (Q3 2025) to +5.1% (Q4 2025).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.22  19.1x  €    100    12.9%      3.1%    +9.9pp  EPS -11.1%/yr (worst year FY17-FY25 ex-FY19 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        7.28  24.6x  €    179    45.2%     10.7%   +34.5pp  EPS +4.9%/yr (Q4 reported revenue growth + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY19 ex-FY20 median
+  BULL        8.02  27.1x  €    217    35.2%     37.4%    -2.2pp  EPS +10.2%/yr (FY17-FY25 ex-FY19 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.10  29.0x  €    264     6.6%     48.8%   -42.2pp  EPS +17.3%/yr (best 2-yr run FY17-FY25 ex-FY19 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €188  /  Market EV: €232  /  Current: €176
+  Conservative EV (2yr, ④): €168 + €6.59 divs = €175 total value
+  Downside (→ Bear €100): 43.0%   Upside (→ Bull €217): 23.6%   Ratio B 1.82x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €176 the market needs €232 in two years —
+  above the BULL case. That is a market composite of 3.33 against a model
+  read of 2.32: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.82x     +33%    -1.01  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.12x     +33%    -0.54  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     3.84x     +33%    -1.39  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.49x     +33%    -0.87  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.21x     +33%    -1.14  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.82x     +33%    -0.71  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.82x     +15%    -1.01  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.82x     +33%    -0.54  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2026 print — the next read on revenues (+5.1% now) and the outlook
+  (2) EBIT* margin — -12.0bp in Q4 2025: aircraft prices and the dollar against programme costs
+  (3) The FY26 outlook: Around 870 commercial aircraft deliveries; (...) EBIT Adjusted of around € 7.5 billion; (...) Free Cash Flow before Customer Financing of around € 4.5 billion. (full-year 2025 release)
+  (4) Airbus deliveries — 286 in Q4 2025 against 269 a year before (+6.3%): cash comes mostly on delivery
+  (5) Capital return at 27x — dividend €3.20 a year: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €132  |  ADD below ~€152  |  TRIM above €217
+════════════════════════════════════════════════════════════════════════
+

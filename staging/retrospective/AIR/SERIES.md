@@ -735,3 +735,140 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $104.14 | Airbus nine-month 2021 results release | 2.35 | -0.89 | 2.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.1% | +32.3pp | +21.1% | ✗ |
 | 2021-12-24 | $111.68 | Airbus nine-month 2021 results release | 2.35 | -1.04 | 3.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.8% | +24.4pp | +13.4% | ✗ |
 | 2021-12-31 | $112.36 | Airbus nine-month 2021 results release | 2.35 | -1.05 | 3.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.3% | +24.5pp | +13.1% | ✗ |
+| 2022-01-07 | $117.70 | Airbus nine-month 2021 results release | 2.35 | -1.15 | 5.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.5% | +18.3pp | +8.3% | ✗ |
+| 2022-01-14 | $117.34 | Airbus nine-month 2021 results release | 2.35 | -1.13 | 5.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.0% | +24.6pp | +9.1% | ✗ |
+| 2022-01-21 | $113.40 | Airbus nine-month 2021 results release | 2.35 | -1.06 | 3.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.2% | +21.1pp | +13.5% | ✗ |
+| 2022-01-28 | $111.38 | Airbus nine-month 2021 results release | 2.35 | -1.02 | 3.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.0% | +23.8pp | +16.0% | ✗ |
+| 2022-02-04 | $110.32 | Airbus nine-month 2021 results release | 2.35 | -1.00 | 3.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.3% | +25.3pp | +17.7% | ✗ |
+| 2022-02-11 | $118.50 | Airbus nine-month 2021 results release | 2.35 | -1.15 | 5.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.8% | +13.1pp | +10.2% | ✗ |
+| 2022-02-24 | $108.92 | Airbus nine-month 2021 results release | 2.50 | -0.18 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.9% | +17.3pp | +20.9% | ✗ |
+| 2022-03-04 | $97.10 | Airbus nine-month 2021 results release | 2.50 | +0.10 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +63.4% | +41.9pp | +36.2% | ✓ |
+| 2022-03-11 | $103.56 | Airbus nine-month 2021 results release | 2.50 | -0.06 | 1.06x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +54.6% | +29.8pp | +28.4% | ✗ |
+| 2022-03-18 | $106.14 | Airbus nine-month 2021 results release | 2.50 | -0.11 | 1.17x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +56.9% | +38.5pp | +26.0% | ✗ |
+| 2022-03-25 | $107.54 | Airbus nine-month 2021 results release | 2.50 | -0.15 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +61.3% | +43.5pp | +25.3% | ✗ |
+| 2022-04-01 | $111.02 | Airbus nine-month 2021 results release | 2.50 | -0.23 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +56.7% | +38.5pp | +22.0% | ✗ |
+| 2022-04-08 | $103.40 | Airbus nine-month 2021 results release | 2.50 | -0.05 | 1.06x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +68.1% | +49.3pp | +31.8% | ✗ |
+| 2022-04-14 | $106.12 | Airbus nine-month 2021 results release | 2.50 | -0.11 | 1.17x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +56.6% | +36.9pp | +28.9% | ✗ |
+| 2022-04-22 | $104.66 | Airbus nine-month 2021 results release | 2.50 | -0.08 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +58.6% | +38.3pp | +31.4% | ✗ |
+| 2022-04-29 | $105.54 | Airbus nine-month 2021 results release | 2.50 | -0.10 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +52.1% | +25.1pp | +31.0% | ✗ |
+| 2022-05-06 | $107.50 | Airbus first-quarter 2022 results release | 2.60 | +0.63 | 0.97x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +50.0% | +21.2pp | +29.0% | ✓ |
+| 2022-05-13 | $106.36 | Airbus first-quarter 2022 results release | 2.60 | +0.67 | 0.93x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +52.8% | +19.9pp | +31.1% | ✓ |
+| 2022-05-20 | $106.92 | Airbus first-quarter 2022 results release | 2.60 | +0.65 | 0.95x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +54.8% | +15.4pp | +31.0% | ✓ |
+| 2022-05-27 | $111.86 | Airbus first-quarter 2022 results release | 2.60 | +0.49 | 1.12x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +46.7% | +16.0pp | +25.8% | ✗ |
+| 2022-06-03 | $108.68 | Airbus first-quarter 2022 results release | 2.60 | +0.60 | 0.99x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +47.1% | +15.4pp | +30.1% | ✓ |
+| 2022-06-10 | $102.00 | Airbus first-quarter 2022 results release | 2.60 | +0.85 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +51.0% | +10.2pp | +39.1% | ✓ |
+| 2022-06-17 | $94.12 | Airbus first-quarter 2022 results release | 2.60 | +1.10 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +59.8% | +7.1pp | +51.1% | ✓ |
+| 2022-06-24 | $92.50 | Airbus first-quarter 2022 results release | 2.60 | +1.14 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +65.8% | +23.3pp | +54.1% | ✓ |
+| 2022-07-01 | $95.24 | Airbus first-quarter 2022 results release | 2.60 | +1.07 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +43.0% | -3.5pp | +49.7% | ✓ |
+| 2022-07-08 | $96.04 | Airbus first-quarter 2022 results release | 2.60 | +1.05 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +46.1% | -0.2pp | +48.5% | ✓ |
+| 2022-07-15 | $103.72 | Airbus first-quarter 2022 results release | 2.60 | +0.79 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +32.7% | -16.6pp | +37.5% | ✓ |
+| 2022-07-22 | $105.58 | Airbus first-quarter 2022 results release | 2.60 | +0.72 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +29.9% | -13.9pp | +35.1% | ✗ |
+| 2022-07-29 | $104.88 | Airbus first-half 2022 results release | 1.65 | -0.89 | 1.02x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.5% | -6.9pp | +35.9% | ✓ |
+| 2022-08-05 | $104.78 | Airbus first-half 2022 results release | 1.65 | -0.89 | 0.99x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.9% | +0.6pp | +36.1% | ✗ |
+| 2022-08-12 | $108.42 | Airbus first-half 2022 results release | 1.65 | -0.97 | 1.15x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.6% | -0.4pp | +31.6% | ✓ |
+| 2022-08-19 | $106.24 | Airbus first-half 2022 results release | 1.65 | -0.91 | 1.05x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.7% | -1.0pp | +34.4% | ✗ |
+| 2022-08-26 | $101.92 | Airbus first-half 2022 results release | 1.65 | -0.81 | 0.88x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.0% | +1.3pp | +40.3% | ✗ |
+| 2022-09-02 | $98.96 | Airbus first-half 2022 results release | 1.65 | -0.73 | 0.76x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.0% | -4.1pp | +44.6% | ✗ |
+| 2022-09-09 | $96.00 | Airbus first-half 2022 results release | 1.65 | -0.65 | 0.67x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +40.0% | +2.3pp | +49.0% | ✗ |
+| 2022-09-16 | $91.74 | Airbus first-half 2022 results release | 1.65 | -0.54 | 0.56x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +46.1% | -2.9pp | +55.9% | ✗ |
+| 2022-09-23 | $91.98 | Airbus first-half 2022 results release | 1.65 | -0.54 | 0.55x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +49.5% | -9.0pp | +55.6% | ✗ |
+| 2022-09-30 | $88.89 | Airbus first-half 2022 results release | 1.65 | -0.48 | 0.47x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +52.8% | -11.6pp | +61.2% | ✓ |
+| 2022-10-07 | $92.33 | Airbus first-half 2022 results release | 1.65 | -0.56 | 0.56x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +43.0% | -17.3pp | +55.3% | ✗ |
+| 2022-10-14 | $96.59 | Airbus first-half 2022 results release | 1.65 | -0.67 | 0.67x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +44.7% | -22.5pp | +48.5% | ✗ |
+| 2022-10-21 | $100.92 | Airbus first-half 2022 results release | 1.65 | -0.78 | 0.79x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +42.1% | -17.4pp | +42.4% | ✗ |
+| 2025-02-21 | $160.00 | Airbus full-year 2024 results release | 2.55 | -1.41 | 21.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +18.3% | - |
+| 2025-02-28 | $165.70 | Airbus full-year 2024 results release | 2.55 | -1.41 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +14.3% | - |
+| 2025-03-07 | $169.56 | Airbus full-year 2024 results release | 2.55 | -1.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +11.9% | - |
+| 2025-03-14 | $169.20 | Airbus full-year 2024 results release | 2.55 | -1.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +12.4% | - |
+| 2025-03-21 | $166.64 | Airbus full-year 2024 results release | 2.55 | -1.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +14.5% | - |
+| 2025-03-28 | $166.26 | Airbus full-year 2024 results release | 2.55 | -1.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +15.1% | - |
+| 2025-04-04 | $146.90 | Airbus full-year 2024 results release | 2.55 | -1.16 | 3.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +30.7% | - |
+| 2025-04-11 | $134.86 | Airbus full-year 2024 results release | 2.55 | -1.09 | 1.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +42.8% | - |
+| 2025-04-17 | $136.46 | Airbus full-year 2024 results release | 2.55 | -1.10 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +41.5% | - |
+| 2025-04-25 | $140.60 | Airbus full-year 2024 results release | 2.55 | -1.13 | 2.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +37.8% | - |
+| 2025-05-02 | $154.96 | Airbus first-quarter 2025 results release | 2.30 | -1.74 | 25.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +25.4% | - |
+| 2025-05-09 | $158.44 | Airbus first-quarter 2025 results release | 2.30 | -1.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +22.9% | - |
+| 2025-05-16 | $160.24 | Airbus first-quarter 2025 results release | 2.30 | -1.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +22.0% | - |
+| 2025-05-23 | $157.30 | Airbus first-quarter 2025 results release | 2.30 | -1.56 | 47.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +24.8% | - |
+| 2025-05-30 | $162.08 | Airbus first-quarter 2025 results release | 2.30 | -1.56 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +21.5% | - |
+| 2025-06-06 | $165.34 | Airbus first-quarter 2025 results release | 2.30 | -1.56 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +19.6% | - |
+| 2025-06-13 | $161.58 | Airbus first-quarter 2025 results release | 2.30 | -1.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +22.9% | - |
+| 2025-06-20 | $167.50 | Airbus first-quarter 2025 results release | 2.30 | -1.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +18.8% | - |
+| 2025-06-27 | $178.20 | Airbus first-quarter 2025 results release | 2.30 | -1.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +11.8% | - |
+| 2025-07-04 | $175.38 | Airbus first-quarter 2025 results release | 2.30 | -1.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +13.6% | - |
+| 2025-07-11 | $183.22 | Airbus first-quarter 2025 results release | 2.30 | -1.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +8.7% | - |
+| 2025-07-18 | $186.22 | Airbus first-quarter 2025 results release | 2.30 | -1.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +7.1% | - |
+| 2025-07-25 | $180.20 | Airbus first-quarter 2025 results release | 2.30 | -1.56 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +10.6% | - |
+| 2025-08-01 | $169.10 | Airbus first-half 2025 results release | 2.20 | -1.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +17.6% | - |
+| 2025-08-08 | $176.22 | Airbus first-half 2025 results release | 2.20 | -1.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +12.5% | - |
+| 2025-08-15 | $186.88 | Airbus first-half 2025 results release | 2.20 | -1.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +5.6% | - |
+| 2025-08-22 | $180.72 | Airbus first-half 2025 results release | 2.20 | -1.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +8.8% | - |
+| 2025-08-29 | $179.06 | Airbus first-half 2025 results release | 2.20 | -1.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +9.6% | - |
+| 2025-09-05 | $183.84 | Airbus first-half 2025 results release | 2.20 | -1.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +6.7% | - |
+| 2025-09-12 | $193.22 | Airbus first-half 2025 results release | 2.20 | -1.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +1.5% | - |
+| 2025-09-19 | $193.86 | Airbus first-half 2025 results release | 2.20 | -1.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +1.2% | - |
+| 2025-09-26 | $195.72 | Airbus first-half 2025 results release | 2.20 | -1.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +0.3% | - |
+| 2025-10-03 | $203.55 | Airbus first-half 2025 results release | 2.20 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -3.3% | - |
+| 2025-10-10 | $202.00 | Airbus first-half 2025 results release | 2.20 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -2.1% | - |
+| 2025-10-17 | $200.40 | Airbus first-half 2025 results release | 2.20 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -1.0% | - |
+| 2025-10-24 | $208.45 | Airbus first-half 2025 results release | 2.20 | -1.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -4.6% | - |
+| 2025-10-31 | $213.40 | Airbus nine-month 2025 results release | 2.70 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -6.5% | - |
+| 2025-11-07 | $208.05 | Airbus nine-month 2025 results release | 2.70 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -3.9% | - |
+| 2025-11-14 | $206.50 | Airbus nine-month 2025 results release | 2.70 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -3.9% | - |
+| 2025-11-21 | $202.75 | Airbus nine-month 2025 results release | 2.70 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -2.1% | - |
+| 2025-11-28 | $204.45 | Airbus nine-month 2025 results release | 2.70 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -2.2% | - |
+| 2025-12-05 | $196.70 | Airbus nine-month 2025 results release | 2.70 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +2.0% | - |
+| 2025-12-12 | $194.02 | Airbus nine-month 2025 results release | 2.70 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +3.6% | - |
+| 2025-12-19 | $195.84 | Airbus nine-month 2025 results release | 2.70 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +5.9% | - |
+| 2025-12-24 | $195.96 | Airbus nine-month 2025 results release | 2.70 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $203.70 | Airbus nine-month 2025 results release | 2.70 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $215.10 | Airbus nine-month 2025 results release | 2.70 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $217.40 | Airbus nine-month 2025 results release | 2.70 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $206.80 | Airbus nine-month 2025 results release | 2.70 | -1.05 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $193.40 | Airbus nine-month 2025 results release | 2.70 | -1.05 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $191.30 | Airbus nine-month 2025 results release | 2.70 | -1.07 | 157.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $192.42 | Airbus nine-month 2025 results release | 2.70 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $189.74 | Airbus full-year 2025 results release | 2.30 | -1.56 | 3.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $184.24 | Airbus full-year 2025 results release | 2.30 | -1.28 | 2.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $175.50 | Airbus full-year 2025 results release | 2.30 | -1.01 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $168.38 | Airbus full-year 2025 results release | 2.30 | -0.78 | 1.41x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-03-20 | $160.92 | Airbus full-year 2025 results release | 2.30 | -0.46 | 1.09x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-03-27 | $160.42 | Airbus full-year 2025 results release | 2.30 | -0.43 | 1.07x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-04-02 | $165.14 | Airbus full-year 2025 results release | 2.30 | -0.66 | 1.26x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-04-10 | $169.50 | Airbus full-year 2025 results release | 2.30 | -0.81 | 1.46x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-04-17 | $179.48 | Airbus full-year 2025 results release | 2.30 | -1.13 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $165.92 | Airbus full-year 2025 results release | 2.30 | -0.68 | 1.29x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-04-30 | $174.88 | Airbus first-quarter 2026 results release | 1.50 | -1.95 | 1.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $179.88 | Airbus first-quarter 2026 results release | 1.50 | -2.10 | 2.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $167.68 | Airbus first-quarter 2026 results release | 1.50 | -1.73 | 1.37x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $169.52 | Airbus first-quarter 2026 results release | 1.50 | -1.79 | 1.46x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $179.70 | Airbus first-quarter 2026 results release | 1.50 | -2.10 | 2.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $178.96 | Airbus first-quarter 2026 results release | 1.50 | -2.07 | 2.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $179.28 | Airbus first-quarter 2026 results release | 1.50 | -2.07 | 2.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-19 | $189.42 | Airbus first-quarter 2026 results release | 1.50 | -2.63 | 3.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $191.90 | Airbus first-quarter 2026 results release | 1.50 | -2.63 | 3.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-03 | $206.15 | Airbus first-quarter 2026 results release | 1.50 | -2.63 | 9.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $197.26 | Airbus first-quarter 2026 results release | 1.50 | -2.63 | 4.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $194.32 | Airbus first-quarter 2026 results release | 1.50 | -2.63 | 4.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $206.05 | Airbus first-quarter 2026 results release | 1.50 | -2.63 | 9.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $202.20 | Airbus first-half 2026 results release | 3.25 | +0.75 | 1.15x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-08-07 | $213.60 | Airbus first-half 2026 results release | 3.25 | +0.35 | 1.45x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-08-14 | $215.40 | Airbus first-half 2026 results release | 3.25 | +0.24 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-08-21 | $203.70 | Airbus first-half 2026 results release | 3.25 | +0.73 | 1.17x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-08-28 | $203.05 | Airbus first-half 2026 results release | 3.25 | +0.74 | 1.16x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-09-04 | $198.96 | Airbus first-half 2026 results release | 3.25 | +0.84 | 1.06x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-11 | $199.40 | Airbus first-half 2026 results release | 3.25 | +0.84 | 1.07x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-18 | $193.38 | Airbus first-half 2026 results release | 3.25 | +0.99 | 0.94x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-25 | $192.40 | Airbus first-half 2026 results release | 3.25 | +1.01 | 0.92x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $189.30 | Airbus first-half 2026 results release | 3.25 | +1.10 | 0.86x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $187.80 | Airbus first-half 2026 results release | 3.25 | +1.14 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $198.82 | Airbus first-half 2026 results release | 3.25 | +0.87 | 1.05x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-23 | $192.46 | Airbus first-half 2026 results release | 3.25 | +1.02 | 0.92x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-30 | $192.40 | Airbus nine-month 2026 results release | 2.20 | -1.93 | 3.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $196.40 | Airbus nine-month 2026 results release | 2.20 | -1.93 | 4.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $206.65 | Airbus nine-month 2026 results release | 2.20 | -1.93 | 7.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $189.96 | Airbus nine-month 2026 results release | 2.20 | -1.68 | 2.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $195.72 | Airbus nine-month 2026 results release | 2.20 | -1.93 | 3.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $200.85 | Airbus nine-month 2026 results release | 2.20 | -1.93 | 5.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $202.60 | Airbus nine-month 2026 results release | 2.20 | -1.93 | 5.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $199.48 | Airbus nine-month 2026 results release | 2.20 | -1.76 | 4.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |

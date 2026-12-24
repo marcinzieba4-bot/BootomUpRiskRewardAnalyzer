@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "AIR",
+ "as_of": "2022-05-13",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (AIR, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2022-11-11",
+   "price": 113.0,
+   "dividends": 0,
+   "total_return_pct": 6.2,
+   "benchmark_total_return_pct": -0.0,
+   "excess_pct": 6.3,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2023-05-12",
+   "price": 122.8,
+   "dividends": 1.8,
+   "total_return_pct": 17.1,
+   "benchmark_total_return_pct": 4.1,
+   "excess_pct": 13.1,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2024-05-13",
+   "price": 157.96,
+   "dividends": 4.6,
+   "total_return_pct": 52.8,
+   "benchmark_total_return_pct": 33.0,
+   "excess_pct": 19.9,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2025-05-13",
+   "price": 161.1,
+   "dividends": 7.6,
+   "total_return_pct": 58.6,
+   "benchmark_total_return_pct": 51.1,
+   "excess_pct": 7.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-03-27",
+   "price": 171.6
+  },
+  "low": {
+   "date": "2022-09-29",
+   "price": 88.09
+  },
+  "max_drawdown_pct": -21.7,
+  "return_to_avg_price_m12_m24_pct": 31.1
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Airbus: aircraft duopoly with 9,000+ backlog; delivery pace is the swing",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

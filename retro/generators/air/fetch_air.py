@@ -9,13 +9,18 @@ listed in Madrid), index at https://www.cnmv.es/portal/HR/BusquedaHR. robots.txt
 of the information if it is reproduced faithfully and the source is named (both read 2026-12-24). The company's own site is not used: its terms
 prohibit extracting or re-using its content (read 2026-12-24). Older releases and accounts are scans without a text layer: gen_air.py holds the
 figures read from their pages.
+For 2022-2026 a second register is used, the Dutch regulator's (www.afm.nl, below).
 Each PDF gets NAME.txt (pdftotext -layout) and NAME.raw.txt (reading order, for sentences in two-column pages).
 """
+import html
+import io
 import os
+import re
 import subprocess
 import sys
 import time
 import urllib.request
+import zipfile
 
 UA = {"User-Agent": "retro-research/1.0"}
 CNMV = {      # registration number: (registered, Madrid time; document)
@@ -206,12 +211,72 @@ CNMV_2018 = {      # 2018-2021, for gen_air_2018.py
     "OIR12417": ("2021-10-28 10:41", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b72ca4247-319b-4f8d-99c7-1df9fb32608a%7d"),
 }
 CNMV.update(CNMV_2018)
+CNMV_2022 = {                                           # 2022-2026: after the first half of 2022 the register has no results release
+    "OIR16082": ("2022-05-06 11:52", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b45b395e5-07e8-473f-b648-48e1e418444d%7d"),
+    "OIR17684": ("2022-07-28 10:40", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b7ce6db6d-c614-43cb-8c5f-bc309506f82c%7d"),
+    "OIR36570": ("2025-09-08 09:44", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bf8d49ecb-c59b-4939-ae08-998f9bd30ee4%7d"),
+    "OIR42747": ("2026-09-15 16:18", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b794490cf-0c80-436b-9da7-47e6efd5ad37%7d"),
+    "OIR43593": ("2026-11-10 16:43", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b97aad37c-3018-4fe9-b085-d7299b127006%7d"),
+}
+CNMV.update(CNMV_2022)
+# (2022-2026) the public registers of the Dutch regulator, www.afm.nl: robots.txt closes only /sitecore; its disclaimer allows copying if the AFM is
+# named as the source (both read 2026-12-24). Id: registered, Amsterdam time. Ids with a C are press releases ("Publication of inside information"), the
+# others financial reports ("Financial reporting"); the document's address is the entry's page, which links the file.
+AFM = {
+    "68858": "2022-02-23 08:35",
+    "A2204-02164": "2023-02-28 17:18",
+    "A2304-04043": "2024-02-15 06:45",
+    "A2402-07201": "2025-02-20 16:55",
+    "A2412-00268": "2025-07-30 18:04",
+    "A2510-03552": "2026-02-19 06:10",
+    "C2502-04216": "2025-02-20 07:00",
+    "C2505-09934": "2025-04-30 08:00",
+    "C2507-02103": "2025-07-30 17:45",
+    "C2510-01615": "2025-10-29 18:00",
+    "C2512-00279": "2025-12-03 07:30",
+    "C2602-01215": "2026-02-19 06:10",
+    "C2604-01079": "2026-04-14 16:00",
+    "C2604-02021": "2026-04-28 17:45",
+    "C2607-01423": "2026-07-21 18:00",
+    "C2607-01824": "2026-07-29 18:00",
+    "C2610-01548": "2026-10-28 18:00",
+}
+AFM_PAGE = "https://www.afm.nl/en/sector/registers/meldingenregisters/{}/details?id={}"
+AFM_URLS = {f"F{i}": AFM_PAGE.format("openbaarmaking-voorwetenschap" if i[0] == "C" else "financiele-verslaggeving", i) for i in AFM}
 URLS = {**{f"R{n}": u for n, (_, u) in CNMV.items()}, **{f"A{n}": u for n, (_, u) in AUDITA.items()}}
+
+
+def afm_document(page, base):
+    """The file an AFM entry links: a PDF, or for annual reports a zip whose XHTML report is written as text, one line per block."""
+    get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=90).read()
+    link = re.search(r'href="(/downloadregisterfile[^"]*)"', get(page).decode("utf-8", "replace"))
+    b = get("https://www.afm.nl" + html.unescape(link[1]))
+    time.sleep(1)
+    if b.startswith(b"%PDF"):
+        with open(base + ".pdf", "wb") as fh:
+            fh.write(b)
+        return
+    with zipfile.ZipFile(io.BytesIO(b)) as z:
+        t = z.read(next(n for n in z.namelist() if "/reports/" in n and n.endswith("html"))).decode("utf-8", "replace")
+    t = re.sub(r"<(script|style)\b.*?</\1>|<ix:header>.*?</ix:header>", "", t, flags=re.S)
+    t = html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"</(div|p|tr|td|h\d|li)>", "\n", t)))
+    with open(base + ".txt", "w", encoding="utf-8") as fh:
+        fh.write(re.sub(r"\n\s*\n+", "\n", re.sub(r"[ \t\u00a0\ua880]+", " ", t)))
 
 
 def main(d):
     os.makedirs(d, exist_ok=True)
     refused = []
+    for name, url in AFM_URLS.items():
+        base = os.path.join(d, name)
+        if not os.path.exists(base + ".pdf") and not os.path.exists(base + ".txt"):
+            afm_document(url, base)
+        if os.path.exists(base + ".pdf"):
+            subprocess.run(["pdftotext", "-layout", base + ".pdf", base + ".txt"], check=True, stderr=subprocess.DEVNULL)
+        with open(base + ".txt", encoding="utf-8") as fh:
+            t = fh.read()
+        with open(base + ".txt", "w", encoding="utf-8") as fh:
+            fh.write(t.replace("\u200b", ""))
     for name, url in URLS.items():
         pdf = os.path.join(d, name + ".pdf")
         if not os.path.exists(pdf):
@@ -229,7 +294,7 @@ def main(d):
         if "\u200b" in t:                                  # zero-width spaces of the releases of 2020 and 2021
             with open(os.path.join(d, name + ".txt"), "w", encoding="utf-8") as fh:
                 fh.write(t.replace("\u200b", ""))
-    print(len(URLS) - len(refused), "documents;", "no PDF answered: " + ", ".join(refused) if refused else "none refused")
+    print(len(URLS) + len(AFM_URLS) - len(refused), "documents;", "no PDF answered: " + ", ".join(refused) if refused else "none refused")
 
 
 if __name__ == "__main__":

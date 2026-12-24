@@ -1497,6 +1497,248 @@
    "document_url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b72ca4247-319b-4f8d-99c7-1df9fb32608a%7d",
    "original_url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b72ca4247-319b-4f8d-99c7-1df9fb32608a%7d",
    "language": "Spanish"
+  },
+  "NL1": {
+   "published": "2022-02-23",
+   "filed": "registered with the AFM (Netherlands) as no. 68858 on 2022-02-23 at 08:35, before the Paris close",
+   "title": "Airbus annual report 2021",
+   "url": "https://www.afm.nl/",
+   "supports": "FY2021 accounts and figures by division, order book, adjustments, share count, dividend, 2022 targets, market cycle",
+   "file": "F68858.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=68858",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=68858",
+   "language": "English"
+  },
+  "ES125": {
+   "published": "2022-05-06",
+   "filed": "registered with the CNMV (Spain) as no. 16082 (other relevant information) on 2022-05-06 at 11:52, before the Paris close",
+   "title": "Airbus first-quarter 2022 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q1 2022 figures, 2022 outlook, A320 output",
+   "file": "ROIR16082.txt",
+   "document_url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b45b395e5-07e8-473f-b648-48e1e418444d%7d",
+   "original_url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b45b395e5-07e8-473f-b648-48e1e418444d%7d",
+   "language": "Spanish"
+  },
+  "ES126": {
+   "published": "2022-07-28",
+   "filed": "registered with the CNMV (Spain) as no. 17684 (other relevant information) on 2022-07-28 at 10:40, before the Paris close",
+   "title": "Airbus first-half 2022 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2022 and first-half figures, 2022 deliveries outlook lowered",
+   "file": "ROIR17684.txt",
+   "document_url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b7ce6db6d-c614-43cb-8c5f-bc309506f82c%7d",
+   "original_url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b7ce6db6d-c614-43cb-8c5f-bc309506f82c%7d",
+   "language": "Spanish"
+  },
+  "NL2": {
+   "published": "2023-02-28",
+   "filed": "registered with the AFM (Netherlands) as no. A2204-02164 on 2023-02-28 at 17:18, before the Paris close",
+   "title": "Airbus annual report 2022",
+   "url": "https://www.afm.nl/",
+   "supports": "FY2022 accounts and figures by division, share count, dividend, market cycle",
+   "file": "FA2204-02164.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2204-02164",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2204-02164",
+   "language": "English"
+  },
+  "NL3": {
+   "published": "2024-02-15",
+   "filed": "registered with the AFM (Netherlands) as no. A2304-04043 on 2024-02-15 at 06:45, before the Paris close",
+   "title": "Airbus annual report 2023",
+   "url": "https://www.afm.nl/",
+   "supports": "FY2023 accounts and figures by division, share count, dividend, market cycle",
+   "file": "FA2304-04043.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2304-04043",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2304-04043",
+   "language": "English"
+  },
+  "NL4": {
+   "published": "2025-02-20",
+   "filed": "registered with the AFM (Netherlands) as no. C2502-04216 on 2025-02-20 at 07:00, before the Paris close",
+   "title": "Airbus full-year 2024 results release",
+   "url": "https://www.afm.nl/",
+   "supports": "Q4 and FY2024 figures by division, adjustments, dividend, 2025 outlook",
+   "file": "FC2502-04216.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2502-04216",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2502-04216",
+   "language": "English"
+  },
+  "NL5": {
+   "published": "2025-02-20",
+   "filed": "registered with the AFM (Netherlands) as no. A2402-07201 on 2025-02-20 at 16:55, before the Paris close",
+   "title": "Airbus annual report 2024",
+   "url": "https://www.afm.nl/",
+   "supports": "FY2024 accounts, share count, tax, Spirit AeroSystems, market cycle, wording on artificial intelligence",
+   "file": "FA2402-07201.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2402-07201",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2402-07201",
+   "language": "English"
+  },
+  "NL6": {
+   "published": "2025-05-02",
+   "filed": "registered with the AFM (Netherlands) as no. C2505-09934 on 2025-04-30 at 08:00 (an evening release: its analyst call was at 18:30), after the Paris close, so used from the next trading day",
+   "title": "Airbus first-quarter 2025 results release",
+   "url": "https://www.afm.nl/",
+   "supports": "Q1 2025 figures, 2025 outlook",
+   "file": "FC2505-09934.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2505-09934",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2505-09934",
+   "language": "English"
+  },
+  "NL7": {
+   "published": "2025-07-31",
+   "filed": "registered with the AFM (Netherlands) as no. C2507-02103 on 2025-07-30 at 17:45, after the Paris close, so used from the next trading day",
+   "title": "Airbus first-half 2025 results release",
+   "url": "https://www.afm.nl/",
+   "supports": "Q2 2025 and first-half figures, 2025 outlook",
+   "file": "FC2507-02103.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2507-02103",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2507-02103",
+   "language": "English"
+  },
+  "NL8": {
+   "published": "2025-07-31",
+   "filed": "registered with the AFM (Netherlands) as no. A2412-00268 on 2025-07-30 at 18:04, after the Paris close, so used from the next trading day",
+   "title": "Airbus half-year financial report 2025",
+   "url": "https://www.afm.nl/",
+   "supports": "agreement with Spirit AeroSystems",
+   "file": "FA2412-00268.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2412-00268",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2412-00268",
+   "language": "English"
+  },
+  "ES127": {
+   "published": "2025-09-08",
+   "filed": "registered with the CNMV (Spain) as no. 36570 (other relevant information) on 2025-09-08 at 09:44, before the Paris close",
+   "title": "Airbus release on a share buyback for employee plans",
+   "url": "https://www.cnmv.es/",
+   "supports": "purchase of up to 4.14 million shares",
+   "file": "ROIR36570.txt",
+   "document_url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bf8d49ecb-c59b-4939-ae08-998f9bd30ee4%7d",
+   "original_url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bf8d49ecb-c59b-4939-ae08-998f9bd30ee4%7d",
+   "language": "English"
+  },
+  "NL9": {
+   "published": "2025-10-30",
+   "filed": "registered with the AFM (Netherlands) as no. C2510-01615 on 2025-10-29 at 18:00, after the Paris close, so used from the next trading day",
+   "title": "Airbus nine-month 2025 results release",
+   "url": "https://www.afm.nl/",
+   "supports": "Q3 2025 and nine-month figures, 2025 outlook with tariffs, space venture",
+   "file": "FC2510-01615.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2510-01615",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2510-01615",
+   "language": "English"
+  },
+  "NL10": {
+   "published": "2025-12-03",
+   "filed": "registered with the AFM (Netherlands) as no. C2512-00279 on 2025-12-03 at 07:30, before the Paris close",
+   "title": "Airbus release on its delivery target for 2025",
+   "url": "https://www.afm.nl/",
+   "supports": "2025 deliveries outlook lowered",
+   "file": "FC2512-00279.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2512-00279",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2512-00279",
+   "language": "English"
+  },
+  "NL11": {
+   "published": "2026-02-19",
+   "filed": "registered with the AFM (Netherlands) as no. C2602-01215 on 2026-02-19 at 06:10, before the Paris close",
+   "title": "Airbus full-year 2025 results release",
+   "url": "https://www.afm.nl/",
+   "supports": "Q4 and FY2025 figures by division, adjustments, dividend, 2026 outlook",
+   "file": "FC2602-01215.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2602-01215",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2602-01215",
+   "language": "English"
+  },
+  "NL12": {
+   "published": "2026-02-19",
+   "filed": "registered with the AFM (Netherlands) as no. A2510-03552 on 2026-02-19 at 06:10, before the Paris close",
+   "title": "Airbus annual report 2025",
+   "url": "https://www.afm.nl/",
+   "supports": "FY2025 accounts, share count, tax, Spirit AeroSystems, market cycle, wording on artificial intelligence",
+   "file": "FA2510-03552.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03552",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03552",
+   "language": "English"
+  },
+  "NL13": {
+   "published": "2026-04-14",
+   "filed": "registered with the AFM (Netherlands) as no. C2604-01079 on 2026-04-14 at 16:00, before the Paris close",
+   "title": "Airbus release on its annual general meeting of 2026",
+   "url": "https://www.afm.nl/",
+   "supports": "chair of the board from October 2026",
+   "file": "FC2604-01079.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2604-01079",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2604-01079",
+   "language": "English"
+  },
+  "NL14": {
+   "published": "2026-04-29",
+   "filed": "registered with the AFM (Netherlands) as no. C2604-02021 on 2026-04-28 at 17:45, after the Paris close, so used from the next trading day",
+   "title": "Airbus first-quarter 2026 results release",
+   "url": "https://www.afm.nl/",
+   "supports": "Q1 2026 figures, 2026 outlook",
+   "file": "FC2604-02021.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2604-02021",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2604-02021",
+   "language": "English"
+  },
+  "NL15": {
+   "published": "2026-07-22",
+   "filed": "registered with the AFM (Netherlands) as no. C2607-01423 on 2026-07-21 at 18:00, after the Paris close, so used from the next trading day",
+   "title": "Airbus release on its mid-term outlook",
+   "url": "https://www.afm.nl/",
+   "supports": "EBIT target for 2029, share buyback of €5 billion",
+   "file": "FC2607-01423.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2607-01423",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2607-01423",
+   "language": "English"
+  },
+  "NL16": {
+   "published": "2026-07-30",
+   "filed": "registered with the AFM (Netherlands) as no. C2607-01824 on 2026-07-29 at 18:00, after the Paris close, so used from the next trading day",
+   "title": "Airbus first-half 2026 results release",
+   "url": "https://www.afm.nl/",
+   "supports": "Q2 2026 and first-half figures, 2026 outlook",
+   "file": "FC2607-01824.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2607-01824",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2607-01824",
+   "language": "English"
+  },
+  "ES128": {
+   "published": "2026-09-15",
+   "filed": "registered with the CNMV (Spain) as no. 42747 (other relevant information) on 2026-09-15 at 16:18, before the Paris close",
+   "title": "Airbus release on a share buyback for employee plans",
+   "url": "https://www.cnmv.es/",
+   "supports": "purchase of up to 4.1 million shares",
+   "file": "ROIR42747.txt",
+   "document_url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b794490cf-0c80-436b-9da7-47e6efd5ad37%7d",
+   "original_url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b794490cf-0c80-436b-9da7-47e6efd5ad37%7d",
+   "language": "English"
+  },
+  "NL17": {
+   "published": "2026-10-29",
+   "filed": "registered with the AFM (Netherlands) as no. C2610-01548 on 2026-10-28 at 18:00, after the Paris close, so used from the next trading day",
+   "title": "Airbus nine-month 2026 results release",
+   "url": "https://www.afm.nl/",
+   "supports": "Q3 2026 and nine-month figures, 2026 outlook",
+   "file": "FC2610-01548.txt",
+   "document_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2610-01548",
+   "original_url": "https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2610-01548",
+   "language": "English"
+  },
+  "ES129": {
+   "published": "2026-11-10",
+   "filed": "registered with the CNMV (Spain) as no. 43593 (other relevant information) on 2026-11-10 at 16:43, before the Paris close",
+   "title": "Airbus release on the start of its share buyback programme",
+   "url": "https://www.cnmv.es/",
+   "supports": "first tranche of the buyback of up to €5 billion",
+   "file": "ROIR43593.txt",
+   "document_url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b97aad37c-3018-4fe9-b085-d7299b127006%7d",
+   "original_url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b97aad37c-3018-4fe9-b085-d7299b127006%7d",
+   "language": "English"
   }
  },
  "history_vintages": [
@@ -1953,6 +2195,444 @@
     ]
    ],
    "groups_basis": "FY10 revenues by division before consolidation"
+  },
+  {
+   "published": "2022-02-23",
+   "sources": [
+    "NL1",
+    "ES39",
+    "ES63",
+    "ES70",
+    "ES80",
+    "ES98",
+    "ES108",
+    "ES119"
+   ],
+   "company": "Airbus SE",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "AIR",
+   "fy_label": "FY21",
+   "business_line": "Airbus aircraft, military aircraft, helicopters, space and missiles",
+   "eps_normalized": {
+    "2012": 2.24,
+    "2013": 1.86,
+    "2014": 2.99,
+    "2015": 3.43,
+    "2017": 3.05,
+    "2018": 3.94,
+    "2021": 5.36
+   },
+   "eps_excluded": {
+    "2016": "the company's own full-year 2016 release lists net adjustments of €-1.7 billion, A400M charges of €2.2 billion among them, against €995 million of net income (€1.29 a share), and names an adjusted EPS without printing a figure for it",
+    "2019": "a loss as the company reports it, €-1.75 a share; its figure before adjustments is an EBIT (€6.9 billion), not a figure per share",
+    "2020": "a loss as the company reports it, €-1.45 a share; its figure before adjustments is an EBIT (€1.7 billion), not a figure per share"
+   },
+   "revenue_eur_b": {
+    "2012": 56.48,
+    "2013": 57.567,
+    "2014": 60.713,
+    "2015": 64.45,
+    "2016": 66.581,
+    "2017": 59.022,
+    "2018": 63.707,
+    "2019": 70.478,
+    "2020": 49.912,
+    "2021": 52.149
+   },
+   "revenue_label": "revenues",
+   "shares_m": {
+    "2020": 783.178,
+    "2021": 785.326
+   },
+   "pe_window_start": "2001-09-03",
+   "normalization": "EPS as reported unless a year's note below says otherwise; on the average share count; FY12 the company's EPS* before one-offs (€1.50 as reported); FY13 as reported and restated for IFRS 10 and 11 in the full-year 2014 release (€1.85 first printed); FY14 as reported, no figure before one-offs in the release; FY15 as reported, no figure before one-offs in the release; FY16 is excluded: the company's own full-year 2016 release lists net adjustments of €-1.7 billion, A400M charges of €2.2 billion among them, against €995 million of net income (€1.29 a share), and names an adjusted EPS without printing a figure for it; FY17 as reported and restated, with its revenues, for IFRS 15 in the full-year 2018 release (€3.71 first printed), the years before it not restated; FY18 as reported, no adjusted figure in the release; FY19 is excluded: a loss as the company reports it, €-1.75 a share; its figure before adjustments is an EBIT (€6.9 billion), not a figure per share; FY20 is excluded: a loss as the company reports it, €-1.45 a share; its figure before adjustments is an EBIT (€1.7 billion), not a figure per share; FY21 as reported, no adjusted figure in the report",
+   "kind": "CYCLICAL",
+   "why": "its own 2021 report says: 'Historically, the Company has experienced that order intake for commercial aircraft has shown cyclical trends, due in part to changes in passenger demand for air travel and the air cargo share of freight activity'",
+   "dividend_annual": 1.5,
+   "dividend_note": "the dividend for 2021, proposed 2022-02-23",
+   "prev_fy_ebit_margin": 10.24,
+   "prev_fy_ebit_margin_note": "FY21 EBIT as reported €5,342M / revenues €52,149M",
+   "prev_fy_sales_growth": 4.5,
+   "prev_fy_ebit_m": 5342.0,
+   "prev_fy_ebit_prior_m": -510.0,
+   "check_net_margin": 8.08,
+   "check_net_margin_note": "FY21 net income €4,213M / revenues",
+   "tax_rate": 0.17,
+   "tax_note": "FY21 income tax €853M / profit before tax €5,027M",
+   "cash_label": "FY21",
+   "net_cash_b": 7.643,
+   "fcf_b": 3.515,
+   "groups": [
+    [
+     "Airbus (aircraft)",
+     36.164,
+     5.6
+    ],
+    [
+     "Airbus Helicopters",
+     6.509,
+     4.1
+    ],
+    [
+     "Airbus Defence and Space",
+     10.186,
+     -2.5
+    ]
+   ],
+   "groups_basis": "FY21 revenues by division before consolidation"
+  },
+  {
+   "published": "2023-02-28",
+   "sources": [
+    "NL2",
+    "ES63",
+    "ES70",
+    "ES80",
+    "ES98",
+    "ES108",
+    "ES119",
+    "NL1"
+   ],
+   "company": "Airbus SE",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "AIR",
+   "fy_label": "FY22",
+   "business_line": "Airbus aircraft, military aircraft, helicopters, space and missiles",
+   "eps_normalized": {
+    "2013": 1.86,
+    "2014": 2.99,
+    "2015": 3.43,
+    "2017": 3.05,
+    "2018": 3.94,
+    "2021": 5.36,
+    "2022": 5.4
+   },
+   "eps_excluded": {
+    "2016": "the company's own full-year 2016 release lists net adjustments of €-1.7 billion, A400M charges of €2.2 billion among them, against €995 million of net income (€1.29 a share), and names an adjusted EPS without printing a figure for it",
+    "2019": "a loss as the company reports it, €-1.75 a share; its figure before adjustments is an EBIT (€6.9 billion), not a figure per share",
+    "2020": "a loss as the company reports it, €-1.45 a share; its figure before adjustments is an EBIT (€1.7 billion), not a figure per share"
+   },
+   "revenue_eur_b": {
+    "2013": 57.567,
+    "2014": 60.713,
+    "2015": 64.45,
+    "2016": 66.581,
+    "2017": 59.022,
+    "2018": 63.707,
+    "2019": 70.478,
+    "2020": 49.912,
+    "2021": 52.149,
+    "2022": 58.763
+   },
+   "revenue_label": "revenues",
+   "shares_m": {
+    "2020": 783.178,
+    "2021": 785.326,
+    "2022": 787.081
+   },
+   "pe_window_start": "2001-09-03",
+   "normalization": "EPS as reported unless a year's note below says otherwise; on the average share count; FY13 as reported and restated for IFRS 10 and 11 in the full-year 2014 release (€1.85 first printed); FY14 as reported, no figure before one-offs in the release; FY15 as reported, no figure before one-offs in the release; FY16 is excluded: the company's own full-year 2016 release lists net adjustments of €-1.7 billion, A400M charges of €2.2 billion among them, against €995 million of net income (€1.29 a share), and names an adjusted EPS without printing a figure for it; FY17 as reported and restated, with its revenues, for IFRS 15 in the full-year 2018 release (€3.71 first printed), the years before it not restated; FY18 as reported, no adjusted figure in the release; FY19 is excluded: a loss as the company reports it, €-1.75 a share; its figure before adjustments is an EBIT (€6.9 billion), not a figure per share; FY20 is excluded: a loss as the company reports it, €-1.45 a share; its figure before adjustments is an EBIT (€1.7 billion), not a figure per share; FY21 as reported, no adjusted figure in the report; FY22 as reported, no adjusted figure in the report",
+   "kind": "CYCLICAL",
+   "why": "its own 2022 report says: 'Historically, the Company has experienced that order intake for commercial aircraft has shown cyclical trends, due in part to changes in passenger demand for air travel and the air cargo share of freight activity'",
+   "dividend_annual": 1.8,
+   "dividend_note": "the dividend for 2022, proposed 2023-02-28",
+   "prev_fy_ebit_margin": 9.06,
+   "prev_fy_ebit_margin_note": "FY22 EBIT as reported €5,325M / revenues €58,763M",
+   "prev_fy_sales_growth": 12.7,
+   "prev_fy_ebit_m": 5325.0,
+   "prev_fy_ebit_prior_m": 5342.0,
+   "check_net_margin": 7.23,
+   "check_net_margin_note": "FY22 net income €4,247M / revenues",
+   "tax_rate": 0.185,
+   "tax_note": "FY22 income tax €939M / profit before tax €5,075M",
+   "cash_label": "FY22",
+   "net_cash_b": 9.431,
+   "fcf_b": 4.68,
+   "groups": [
+    [
+     "Airbus (aircraft)",
+     41.428,
+     14.6
+    ],
+    [
+     "Airbus Helicopters",
+     7.048,
+     8.3
+    ],
+    [
+     "Airbus Defence and Space",
+     11.259,
+     10.5
+    ]
+   ],
+   "groups_basis": "FY22 revenues by division before consolidation"
+  },
+  {
+   "published": "2024-02-15",
+   "sources": [
+    "NL3",
+    "ES63",
+    "ES70",
+    "ES80",
+    "ES98",
+    "ES108",
+    "ES119",
+    "NL1",
+    "NL2"
+   ],
+   "company": "Airbus SE",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "AIR",
+   "fy_label": "FY23",
+   "business_line": "Airbus aircraft, military aircraft, helicopters, space and missiles",
+   "eps_normalized": {
+    "2014": 2.99,
+    "2015": 3.43,
+    "2017": 3.05,
+    "2018": 3.94,
+    "2021": 5.36,
+    "2022": 5.4,
+    "2023": 4.8
+   },
+   "eps_excluded": {
+    "2016": "the company's own full-year 2016 release lists net adjustments of €-1.7 billion, A400M charges of €2.2 billion among them, against €995 million of net income (€1.29 a share), and names an adjusted EPS without printing a figure for it",
+    "2019": "a loss as the company reports it, €-1.75 a share; its figure before adjustments is an EBIT (€6.9 billion), not a figure per share",
+    "2020": "a loss as the company reports it, €-1.45 a share; its figure before adjustments is an EBIT (€1.7 billion), not a figure per share"
+   },
+   "revenue_eur_b": {
+    "2014": 60.713,
+    "2015": 64.45,
+    "2016": 66.581,
+    "2017": 59.022,
+    "2018": 63.707,
+    "2019": 70.478,
+    "2020": 49.912,
+    "2021": 52.149,
+    "2022": 58.763,
+    "2023": 65.446
+   },
+   "revenue_label": "revenues",
+   "shares_m": {
+    "2020": 783.178,
+    "2021": 785.326,
+    "2022": 787.081,
+    "2023": 788.721
+   },
+   "pe_window_start": "2001-09-03",
+   "normalization": "EPS as reported unless a year's note below says otherwise; on the average share count; FY14 as reported, no figure before one-offs in the release; FY15 as reported, no figure before one-offs in the release; FY16 is excluded: the company's own full-year 2016 release lists net adjustments of €-1.7 billion, A400M charges of €2.2 billion among them, against €995 million of net income (€1.29 a share), and names an adjusted EPS without printing a figure for it; FY17 as reported and restated, with its revenues, for IFRS 15 in the full-year 2018 release (€3.71 first printed), the years before it not restated; FY18 as reported, no adjusted figure in the release; FY19 is excluded: a loss as the company reports it, €-1.75 a share; its figure before adjustments is an EBIT (€6.9 billion), not a figure per share; FY20 is excluded: a loss as the company reports it, €-1.45 a share; its figure before adjustments is an EBIT (€1.7 billion), not a figure per share; FY21 as reported, no adjusted figure in the report; FY22 as reported, no adjusted figure in the report; FY23 as reported, no adjusted figure in the report",
+   "kind": "CYCLICAL",
+   "why": "its own 2023 report says: 'Historically, the Company has experienced that order intake for commercial aircraft has shown cyclical trends, due in part to changes in passenger demand for air travel and the air cargo share of freight activity'",
+   "dividend_annual": 1.8,
+   "dividend_note": "the dividend for 2023, proposed 2024-02-15; a special dividend of €1.00 comes on top and is no rate",
+   "prev_fy_ebit_margin": 7.03,
+   "prev_fy_ebit_margin_note": "FY23 EBIT as reported €4,603M / revenues €65,446M",
+   "prev_fy_sales_growth": 11.4,
+   "prev_fy_ebit_m": 4603.0,
+   "prev_fy_ebit_prior_m": 5325.0,
+   "check_net_margin": 5.79,
+   "check_net_margin_note": "FY23 net income €3,789M / revenues",
+   "tax_rate": 0.242,
+   "tax_note": "FY23 income tax €1,156M / profit before tax €4,769M",
+   "cash_label": "FY23",
+   "net_cash_b": 10.726,
+   "fcf_b": 4.386,
+   "groups": [
+    [
+     "Airbus (aircraft)",
+     47.763,
+     15.3
+    ],
+    [
+     "Airbus Helicopters",
+     7.337,
+     4.1
+    ],
+    [
+     "Airbus Defence and Space",
+     11.495,
+     2.1
+    ]
+   ],
+   "groups_basis": "FY23 revenues by division before consolidation"
+  },
+  {
+   "published": "2025-02-20",
+   "sources": [
+    "NL5",
+    "ES70",
+    "ES80",
+    "ES98",
+    "ES108",
+    "ES119",
+    "NL1",
+    "NL2",
+    "NL3"
+   ],
+   "company": "Airbus SE",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "AIR",
+   "fy_label": "FY24",
+   "business_line": "Airbus aircraft, military aircraft, helicopters, space and missiles",
+   "eps_normalized": {
+    "2015": 3.43,
+    "2017": 3.05,
+    "2018": 3.94,
+    "2021": 5.36,
+    "2022": 5.4,
+    "2023": 4.8,
+    "2024": 5.36
+   },
+   "eps_excluded": {
+    "2016": "the company's own full-year 2016 release lists net adjustments of €-1.7 billion, A400M charges of €2.2 billion among them, against €995 million of net income (€1.29 a share), and names an adjusted EPS without printing a figure for it",
+    "2019": "a loss as the company reports it, €-1.75 a share; its figure before adjustments is an EBIT (€6.9 billion), not a figure per share",
+    "2020": "a loss as the company reports it, €-1.45 a share; its figure before adjustments is an EBIT (€1.7 billion), not a figure per share"
+   },
+   "revenue_eur_b": {
+    "2015": 64.45,
+    "2016": 66.581,
+    "2017": 59.022,
+    "2018": 63.707,
+    "2019": 70.478,
+    "2020": 49.912,
+    "2021": 52.149,
+    "2022": 58.763,
+    "2023": 65.446,
+    "2024": 69.23
+   },
+   "revenue_label": "revenues",
+   "shares_m": {
+    "2020": 783.178,
+    "2021": 785.326,
+    "2022": 787.081,
+    "2023": 788.721,
+    "2024": 789.962
+   },
+   "pe_window_start": "2001-09-03",
+   "normalization": "EPS as reported unless a year's note below says otherwise; on the average share count; FY15 as reported, no figure before one-offs in the release; FY16 is excluded: the company's own full-year 2016 release lists net adjustments of €-1.7 billion, A400M charges of €2.2 billion among them, against €995 million of net income (€1.29 a share), and names an adjusted EPS without printing a figure for it; FY17 as reported and restated, with its revenues, for IFRS 15 in the full-year 2018 release (€3.71 first printed), the years before it not restated; FY18 as reported, no adjusted figure in the release; FY19 is excluded: a loss as the company reports it, €-1.75 a share; its figure before adjustments is an EBIT (€6.9 billion), not a figure per share; FY20 is excluded: a loss as the company reports it, €-1.45 a share; its figure before adjustments is an EBIT (€1.7 billion), not a figure per share; FY21 as reported, no adjusted figure in the report; FY22 as reported, no adjusted figure in the report; FY23 as reported, no adjusted figure in the report; FY24 as reported, no adjusted figure in the report",
+   "kind": "CYCLICAL",
+   "why": "its own 2024 report says: 'Historically, the commercial aircraft market has experienced cyclical trends (including as expressed by order intake), reflecting changes in demand for passenger air travel and air freight.'",
+   "dividend_annual": 2.0,
+   "dividend_note": "the dividend for 2024, proposed 2025-02-20; a special dividend of €1.00 comes on top and is no rate",
+   "prev_fy_ebit_margin": 7.66,
+   "prev_fy_ebit_margin_note": "FY24 EBIT as reported €5,304M / revenues €69,230M",
+   "prev_fy_sales_growth": 5.8,
+   "prev_fy_ebit_m": 5304.0,
+   "prev_fy_ebit_prior_m": 4603.0,
+   "check_net_margin": 6.11,
+   "check_net_margin_note": "FY24 net income €4,232M / revenues",
+   "tax_rate": 0.248,
+   "tax_note": "FY24 income tax €1,347M / profit before tax €5,425M",
+   "cash_label": "FY24",
+   "net_cash_b": 11.753,
+   "fcf_b": 4.463,
+   "groups": [
+    [
+     "Airbus (aircraft)",
+     50.646,
+     6.0
+    ],
+    [
+     "Airbus Helicopters",
+     7.941,
+     8.2
+    ],
+    [
+     "Airbus Defence and Space",
+     12.082,
+     5.1
+    ]
+   ],
+   "groups_basis": "FY24 revenues by division before consolidation"
+  },
+  {
+   "published": "2026-02-19",
+   "sources": [
+    "NL12",
+    "ES80",
+    "ES98",
+    "ES108",
+    "ES119",
+    "NL1",
+    "NL2",
+    "NL3",
+    "NL5"
+   ],
+   "company": "Airbus SE",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "AIR",
+   "fy_label": "FY25",
+   "business_line": "Airbus aircraft, military aircraft, helicopters, space and missiles",
+   "eps_normalized": {
+    "2017": 3.05,
+    "2018": 3.94,
+    "2021": 5.36,
+    "2022": 5.4,
+    "2023": 4.8,
+    "2024": 5.36,
+    "2025": 6.61
+   },
+   "eps_excluded": {
+    "2016": "the company's own full-year 2016 release lists net adjustments of €-1.7 billion, A400M charges of €2.2 billion among them, against €995 million of net income (€1.29 a share), and names an adjusted EPS without printing a figure for it",
+    "2019": "a loss as the company reports it, €-1.75 a share; its figure before adjustments is an EBIT (€6.9 billion), not a figure per share",
+    "2020": "a loss as the company reports it, €-1.45 a share; its figure before adjustments is an EBIT (€1.7 billion), not a figure per share"
+   },
+   "revenue_eur_b": {
+    "2016": 66.581,
+    "2017": 59.022,
+    "2018": 63.707,
+    "2019": 70.478,
+    "2020": 49.912,
+    "2021": 52.149,
+    "2022": 58.763,
+    "2023": 65.446,
+    "2024": 69.23,
+    "2025": 73.42
+   },
+   "revenue_label": "revenues",
+   "shares_m": {
+    "2020": 783.178,
+    "2021": 785.326,
+    "2022": 787.081,
+    "2023": 788.721,
+    "2024": 789.962,
+    "2025": 789.573
+   },
+   "pe_window_start": "2001-09-03",
+   "normalization": "EPS as reported unless a year's note below says otherwise; on the average share count; FY16 is excluded: the company's own full-year 2016 release lists net adjustments of €-1.7 billion, A400M charges of €2.2 billion among them, against €995 million of net income (€1.29 a share), and names an adjusted EPS without printing a figure for it; FY17 as reported and restated, with its revenues, for IFRS 15 in the full-year 2018 release (€3.71 first printed), the years before it not restated; FY18 as reported, no adjusted figure in the release; FY19 is excluded: a loss as the company reports it, €-1.75 a share; its figure before adjustments is an EBIT (€6.9 billion), not a figure per share; FY20 is excluded: a loss as the company reports it, €-1.45 a share; its figure before adjustments is an EBIT (€1.7 billion), not a figure per share; FY21 as reported, no adjusted figure in the report; FY22 as reported, no adjusted figure in the report; FY23 as reported, no adjusted figure in the report; FY24 as reported, no adjusted figure in the report; FY25 as reported, no adjusted figure in the report",
+   "kind": "CYCLICAL",
+   "why": "its own 2025 report says: 'Historically, the commercial aircraft market has experienced cyclical trends (including as expressed by order intake), reflecting changes in demand for passenger air travel and air freight.'",
+   "dividend_annual": 3.2,
+   "dividend_note": "the dividend for 2025, proposed 2026-02-19",
+   "prev_fy_ebit_margin": 8.28,
+   "prev_fy_ebit_margin_note": "FY25 EBIT as reported €6,082M / revenues €73,420M",
+   "prev_fy_sales_growth": 6.1,
+   "prev_fy_ebit_m": 6082.0,
+   "prev_fy_ebit_prior_m": 5304.0,
+   "check_net_margin": 7.11,
+   "check_net_margin_note": "FY25 net income €5,221M / revenues",
+   "tax_rate": 0.219,
+   "tax_note": "FY25 income tax €1,390M / profit before tax €6,350M",
+   "cash_label": "FY25",
+   "net_cash_b": 12.171,
+   "fcf_b": 4.574,
+   "groups": [
+    [
+     "Airbus (aircraft)",
+     52.577,
+     3.8
+    ],
+    [
+     "Airbus Helicopters",
+     8.972,
+     13.0
+    ],
+    [
+     "Airbus Defence and Space",
+     13.405,
+     11.0
+    ]
+   ],
+   "groups_basis": "FY25 revenues by division before consolidation"
   }
  ],
  "prints": [
@@ -4894,6 +5574,451 @@
    "next_print": "Q4 2021 print",
    "ebit_note": "",
    "book_note": "6,894 aircraft on order at 30 September 2021 against 7,441 a year before; the release gives no value in euros"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-23",
+   "source": "NL1",
+   "release": "2022-02-23, before the Paris close",
+   "release_time": "registered in Amsterdam at 08:35, so public by that day's Paris close",
+   "raw": {
+    "rev_m": 16994.0,
+    "rev_prior_m": 19751.0,
+    "ebit_m": 1905.0,
+    "ebit_prior_m": 1675.0,
+    "book_m": 398439.0,
+    "book_prior_m": 373127.0,
+    "deliv": 187,
+    "deliv_prior": 225,
+    "ytd_rev_m": 52149.0,
+    "ytd_rev_prior_m": 49912.0,
+    "ytd_fcf_m": 3515.0,
+    "ytd_fcf_prior_m": -6935.0,
+    "net_income_m": 1578.0,
+    "net_income_prior_m": 1553.0
+   },
+   "sales_b": 16.994,
+   "sales_pct": -14.0,
+   "ebit_margin": 11.21,
+   "ebit_margin_bp": 272.9,
+   "book_b": 398.439,
+   "book_pct": 6.8,
+   "deliv_pct": -16.9,
+   "fcf_margin": 6.74,
+   "fcf_margin_bp": 2063.5,
+   "ytd": "full year",
+   "eps_q": 2.01,
+   "eps_q_prior": 1.98,
+   "next_print": "Q1 2022 print",
+   "ebit_note": "the annual report prints no quarter: revenues, EBIT, net income and EPS of Q4 2021 are the year less its first three quarters as released",
+   "book_note": "7,082 aircraft on order at 31 December 2021 against 7,184 a year before"
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-05-06",
+   "source": "ES125",
+   "release": "2022-05-06, before the Paris close",
+   "release_time": "registered in Madrid at 11:52, so public by that day's Paris close",
+   "raw": {
+    "rev_m": 12000.0,
+    "rev_prior_m": 10460.0,
+    "ebit_m": 1429.0,
+    "ebit_prior_m": 462.0,
+    "book_m": null,
+    "book_prior_m": null,
+    "deliv": 142,
+    "deliv_prior": 125,
+    "ytd_rev_m": 12000.0,
+    "ytd_rev_prior_m": 10460.0,
+    "ytd_fcf_m": 213.0,
+    "ytd_fcf_prior_m": 1202.0,
+    "net_income_m": 1219.0,
+    "net_income_prior_m": 362.0
+   },
+   "sales_b": 12.0,
+   "sales_pct": 14.7,
+   "ebit_margin": 11.91,
+   "ebit_margin_bp": 749.2,
+   "book_b": null,
+   "book_pct": null,
+   "deliv_pct": 13.6,
+   "fcf_margin": 1.77,
+   "fcf_margin_bp": -971.6,
+   "ytd": "Q1",
+   "eps_q": 1.55,
+   "eps_q_prior": 0.46,
+   "next_print": "Q2 2022 print",
+   "ebit_note": "",
+   "book_note": "7,023 aircraft on order at 31 March 2022 against 6,998 a year before; the release gives no value in euros"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-28",
+   "source": "ES126",
+   "release": "2022-07-28, before the Paris close",
+   "release_time": "registered in Madrid at 10:40, so public by that day's Paris close",
+   "raw": {
+    "rev_m": 12810.0,
+    "rev_prior_m": 14177.0,
+    "ebit_m": 1150.0,
+    "ebit_prior_m": 2265.0,
+    "book_m": null,
+    "book_prior_m": null,
+    "deliv": 155,
+    "deliv_prior": 172,
+    "ytd_rev_m": 24810.0,
+    "ytd_rev_prior_m": 24637.0,
+    "ytd_fcf_m": 1955.0,
+    "ytd_fcf_prior_m": 2051.0,
+    "net_income_m": 682.0,
+    "net_income_prior_m": 1869.0
+   },
+   "sales_b": 12.81,
+   "sales_pct": -9.6,
+   "ebit_margin": 8.98,
+   "ebit_margin_bp": -699.9,
+   "book_b": null,
+   "book_pct": null,
+   "deliv_pct": -9.9,
+   "fcf_margin": 7.88,
+   "fcf_margin_bp": -44.5,
+   "ytd": "first half",
+   "eps_q": 0.87,
+   "eps_q_prior": 2.38,
+   "next_print": "Q3 2022 print",
+   "ebit_note": "",
+   "book_note": "7,046 aircraft on order at 30 June 2022 against 6,925 a year before; the release gives no value in euros"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-02-20",
+   "source": "NL4",
+   "release": "2025-02-20, before the Paris close",
+   "release_time": "registered in Amsterdam at 07:00, so public by that day's Paris close",
+   "raw": {
+    "rev_m": 24716.0,
+    "rev_prior_m": 22886.0,
+    "ebit_m": 2614.0,
+    "ebit_prior_m": 1891.0,
+    "book_m": 628917.0,
+    "book_prior_m": 553893.0,
+    "deliv": null,
+    "deliv_prior": null,
+    "ytd_rev_m": 69230.0,
+    "ytd_rev_prior_m": 65446.0,
+    "ytd_fcf_m": 4463.0,
+    "ytd_fcf_prior_m": 4532.0,
+    "net_income_m": 2424.0,
+    "net_income_prior_m": 1457.0
+   },
+   "sales_b": 24.716,
+   "sales_pct": 8.0,
+   "ebit_margin": 10.58,
+   "ebit_margin_bp": 231.3,
+   "book_b": 628.917,
+   "book_pct": 13.5,
+   "deliv_pct": null,
+   "fcf_margin": 6.45,
+   "fcf_margin_bp": -47.8,
+   "ytd": "full year",
+   "eps_q": 3.07,
+   "eps_q_prior": 1.85,
+   "next_print": "Q1 2025 print",
+   "ebit_note": "",
+   "book_note": "8,658 aircraft on order at 31 December 2024 against 8,598 a year before",
+   "deliv_note": "766 aircraft in the year against 735; the release gives no figure for the quarter",
+   "prev_sales": [
+    4.6,
+    "nine months of 2024"
+   ]
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-05-02",
+   "source": "NL6",
+   "release": "2025-04-30, after the Paris close",
+   "release_time": "released on 2025-04-30 after the Paris close; used from 2025-05-02, so public by that day's Paris close",
+   "raw": {
+    "rev_m": 13542.0,
+    "rev_prior_m": 12830.0,
+    "ebit_m": 473.0,
+    "ebit_prior_m": 609.0,
+    "book_m": null,
+    "book_prior_m": null,
+    "deliv": 136,
+    "deliv_prior": 142,
+    "ytd_rev_m": 13542.0,
+    "ytd_rev_prior_m": 12830.0,
+    "ytd_fcf_m": -310.0,
+    "ytd_fcf_prior_m": -1791.0,
+    "net_income_m": 793.0,
+    "net_income_prior_m": 595.0
+   },
+   "sales_b": 13.542,
+   "sales_pct": 5.5,
+   "ebit_margin": 3.49,
+   "ebit_margin_bp": -125.4,
+   "book_b": null,
+   "book_pct": null,
+   "deliv_pct": -4.2,
+   "fcf_margin": -2.29,
+   "fcf_margin_bp": 1167.0,
+   "ytd": "Q1",
+   "eps_q": 1.01,
+   "eps_q_prior": 0.76,
+   "next_print": "Q2 2025 print",
+   "ebit_note": "",
+   "book_note": "8,726 aircraft on order at 31 March 2025 against 8,626 a year before; the release gives no value in euros"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-31",
+   "source": "NL7",
+   "release": "2025-07-30, after the Paris close",
+   "release_time": "released on 2025-07-30 after the Paris close; used from 2025-07-31, so public by that day's Paris close",
+   "raw": {
+    "rev_m": 16068.0,
+    "rev_prior_m": 15995.0,
+    "ebit_m": 1144.0,
+    "ebit_prior_m": 847.0,
+    "book_m": null,
+    "book_prior_m": null,
+    "deliv": 170,
+    "deliv_prior": 181,
+    "ytd_rev_m": 29610.0,
+    "ytd_rev_prior_m": 28825.0,
+    "ytd_fcf_m": -1610.0,
+    "ytd_fcf_prior_m": -529.0,
+    "net_income_m": 732.0,
+    "net_income_prior_m": 230.0
+   },
+   "sales_b": 16.068,
+   "sales_pct": 0.5,
+   "ebit_margin": 7.12,
+   "ebit_margin_bp": 182.4,
+   "book_b": null,
+   "book_pct": null,
+   "deliv_pct": -6.1,
+   "fcf_margin": -5.44,
+   "fcf_margin_bp": -360.2,
+   "ytd": "first half",
+   "eps_q": 0.93,
+   "eps_q_prior": 0.29,
+   "next_print": "Q3 2025 print",
+   "ebit_note": "",
+   "book_note": "8,754 aircraft on order at 30 June 2025 against 8,585 a year before; the release gives no value in euros"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-30",
+   "source": "NL9",
+   "release": "2025-10-29, after the Paris close",
+   "release_time": "released on 2025-10-29 after the Paris close; used from 2025-10-30, so public by that day's Paris close",
+   "raw": {
+    "rev_m": 17826.0,
+    "rev_prior_m": 15689.0,
+    "ebit_m": 1748.0,
+    "ebit_prior_m": 1234.0,
+    "book_m": null,
+    "book_prior_m": null,
+    "deliv": 201,
+    "deliv_prior": 174,
+    "ytd_rev_m": 47436.0,
+    "ytd_rev_prior_m": 44514.0,
+    "ytd_fcf_m": -914.0,
+    "ytd_fcf_prior_m": -845.0,
+    "net_income_m": 1116.0,
+    "net_income_prior_m": 983.0
+   },
+   "sales_b": 17.826,
+   "sales_pct": 13.6,
+   "ebit_margin": 9.81,
+   "ebit_margin_bp": 194.1,
+   "book_b": null,
+   "book_pct": null,
+   "deliv_pct": 15.5,
+   "fcf_margin": -1.93,
+   "fcf_margin_bp": -2.9,
+   "ytd": "nine months",
+   "eps_q": 1.41,
+   "eps_q_prior": 1.24,
+   "next_print": "Q4 2025 print",
+   "ebit_note": "",
+   "book_note": "8,665 aircraft on order at 30 September 2025 against 8,749 a year before; the release gives no value in euros"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-19",
+   "source": "NL11",
+   "release": "2026-02-19, before the Paris close",
+   "release_time": "registered in Amsterdam at 06:10, so public by that day's Paris close",
+   "raw": {
+    "rev_m": 25984.0,
+    "rev_prior_m": 24716.0,
+    "ebit_m": 2717.0,
+    "ebit_prior_m": 2614.0,
+    "book_m": 618824.0,
+    "book_prior_m": 628917.0,
+    "deliv": 286,
+    "deliv_prior": 269,
+    "ytd_rev_m": 73420.0,
+    "ytd_rev_prior_m": 69230.0,
+    "ytd_fcf_m": 4574.0,
+    "ytd_fcf_prior_m": 4463.0,
+    "net_income_m": 2580.0,
+    "net_income_prior_m": 2424.0
+   },
+   "sales_b": 25.984,
+   "sales_pct": 5.1,
+   "ebit_margin": 10.46,
+   "ebit_margin_bp": -12.0,
+   "book_b": 618.824,
+   "book_pct": -1.6,
+   "deliv_pct": 6.3,
+   "fcf_margin": 6.23,
+   "fcf_margin_bp": -21.7,
+   "ytd": "full year",
+   "eps_q": 3.27,
+   "eps_q_prior": 3.07,
+   "next_print": "Q1 2026 print",
+   "ebit_note": "",
+   "book_note": "8,754 aircraft on order at 31 December 2025 against 8,658 a year before"
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-29",
+   "source": "NL14",
+   "release": "2026-04-28, after the Paris close",
+   "release_time": "released on 2026-04-28 after the Paris close; used from 2026-04-29, so public by that day's Paris close",
+   "raw": {
+    "rev_m": 12651.0,
+    "rev_prior_m": 13542.0,
+    "ebit_m": 224.0,
+    "ebit_prior_m": 473.0,
+    "book_m": null,
+    "book_prior_m": null,
+    "deliv": 114,
+    "deliv_prior": 136,
+    "ytd_rev_m": 12651.0,
+    "ytd_rev_prior_m": 13542.0,
+    "ytd_fcf_m": -2485.0,
+    "ytd_fcf_prior_m": -310.0,
+    "net_income_m": 586.0,
+    "net_income_prior_m": 793.0
+   },
+   "sales_b": 12.651,
+   "sales_pct": -6.6,
+   "ebit_margin": 1.77,
+   "ebit_margin_bp": -172.2,
+   "book_b": null,
+   "book_pct": null,
+   "deliv_pct": -16.2,
+   "fcf_margin": -19.64,
+   "fcf_margin_bp": -1735.4,
+   "ytd": "Q1",
+   "eps_q": 0.74,
+   "eps_q_prior": 1.01,
+   "next_print": "Q2 2026 print",
+   "ebit_note": "",
+   "book_note": "9,037 aircraft on order at 31 March 2026 against 8,726 a year before; the release gives no value in euros"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-30",
+   "source": "NL16",
+   "release": "2026-07-29, after the Paris close",
+   "release_time": "released on 2026-07-29 after the Paris close; used from 2026-07-30, so public by that day's Paris close",
+   "raw": {
+    "rev_m": 20525.0,
+    "rev_prior_m": 16068.0,
+    "ebit_m": 2521.0,
+    "ebit_prior_m": 1144.0,
+    "book_m": null,
+    "book_prior_m": null,
+    "deliv": 237,
+    "deliv_prior": 170,
+    "ytd_rev_m": 33176.0,
+    "ytd_rev_prior_m": 29610.0,
+    "ytd_fcf_m": -1166.0,
+    "ytd_fcf_prior_m": -1610.0,
+    "net_income_m": 1657.0,
+    "net_income_prior_m": 732.0
+   },
+   "sales_b": 20.525,
+   "sales_pct": 27.7,
+   "ebit_margin": 12.28,
+   "ebit_margin_bp": 516.3,
+   "book_b": null,
+   "book_pct": null,
+   "deliv_pct": 39.4,
+   "fcf_margin": -3.51,
+   "fcf_margin_bp": 192.3,
+   "ytd": "first half",
+   "eps_q": 2.1,
+   "eps_q_prior": 0.93,
+   "next_print": "Q3 2026 print",
+   "ebit_note": "",
+   "book_note": "9,222 aircraft on order at 30 June 2026 against 8,754 a year before; the release gives no value in euros"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-29",
+   "source": "NL17",
+   "release": "2026-10-28, after the Paris close",
+   "release_time": "released on 2026-10-28 after the Paris close; used from 2026-10-29, so public by that day's Paris close",
+   "raw": {
+    "rev_m": 17469.0,
+    "rev_prior_m": 17826.0,
+    "ebit_m": 1805.0,
+    "ebit_prior_m": 1748.0,
+    "book_m": null,
+    "book_prior_m": null,
+    "deliv": 196,
+    "deliv_prior": 201,
+    "ytd_rev_m": 50645.0,
+    "ytd_rev_prior_m": 47436.0,
+    "ytd_fcf_m": -1268.0,
+    "ytd_fcf_prior_m": -914.0,
+    "net_income_m": 1344.0,
+    "net_income_prior_m": 1116.0
+   },
+   "sales_b": 17.469,
+   "sales_pct": -2.0,
+   "ebit_margin": 10.33,
+   "ebit_margin_bp": 52.7,
+   "book_b": null,
+   "book_pct": null,
+   "deliv_pct": -2.5,
+   "fcf_margin": -2.5,
+   "fcf_margin_bp": -57.7,
+   "ytd": "nine months",
+   "eps_q": 1.7,
+   "eps_q_prior": 1.41,
+   "next_print": "Q4 2026 print",
+   "ebit_note": "",
+   "book_note": "9,310 aircraft on order at 30 September 2026 against 8,665 a year before; the release gives no value in euros"
   }
  ],
  "guides": [
@@ -5394,6 +6519,102 @@
    "doc": "nine-month 2021 release",
    "words": "La entrega de 600 aviones comerciales; ● Un EBIT ajustado de 4.500 millones de euros;",
    "translation": "about 600 deliveries in 2021, adjusted EBIT of about €4.5 billion and free cash flow of about €2.5 billion"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-23",
+   "source": "NL1",
+   "doc": "annual report 2021",
+   "words": "the Company targets to achieve in 2022 around: (...) 720 commercial aircraft deliveries; (...) EBIT Adjusted of € 5.5 billion; (...) Free Cash Flow before M&A and Customer Financing of € 3.5 billion.",
+   "translation": ""
+  },
+  {
+   "fy": 2022,
+   "published": "2022-05-06",
+   "source": "ES125",
+   "doc": "first-quarter 2022 release",
+   "words": "La entrega de 720 aviones comerciales; (...) Un EBIT ajustado de 5.5 mil millones de euros;",
+   "translation": "about 720 deliveries in 2022, adjusted EBIT of about €5.5 billion and free cash flow of about €3.5 billion"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-28",
+   "source": "ES126",
+   "doc": "first-half 2022 release",
+   "words": "El objetivo actual de la compañía es entregar en torno a 700 aviones comerciales en 2022. (...) La compañía mantiene su objetivo de alcanzar aproximadamente 5.5 mil millones de euros de EBIT ajustado",
+   "translation": "about 700 deliveries in 2022 instead of 720; adjusted EBIT of about €5.5 billion and free cash flow of about €3.5 billion maintained"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-02-20",
+   "source": "NL4",
+   "doc": "full-year 2024 release",
+   "words": "Around 820 commercial aircraft deliveries; (...) EBIT Adjusted of around € 7.0 billion; (...) Free Cash Flow before Customer Financing of around € 4.5 billion.",
+   "translation": ""
+  },
+  {
+   "fy": 2025,
+   "published": "2025-05-02",
+   "source": "NL6",
+   "doc": "first-quarter 2025 release",
+   "words": "Around 820 commercial aircraft deliveries; (...) EBIT Adjusted of around € 7.0 billion; (...) Free Cash Flow before Customer Financing of around € 4.5 billion.",
+   "translation": ""
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-31",
+   "source": "NL7",
+   "doc": "first-half 2025 release",
+   "words": "Around 820 commercial aircraft deliveries; (...) EBIT Adjusted of around € 7.0 billion; (...) Free Cash Flow before Customer Financing of around € 4.5 billion.",
+   "translation": ""
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-30",
+   "source": "NL9",
+   "doc": "nine-month 2025 release",
+   "words": "Around 820 commercial aircraft deliveries; (...) EBIT Adjusted of around € 7.0 billion; (...) Free Cash Flow before Customer Financing of around € 4.5 billion.",
+   "translation": ""
+  },
+  {
+   "fy": 2025,
+   "published": "2025-12-03",
+   "source": "NL10",
+   "doc": "release of 2025-12-03",
+   "words": "The Company now targets around 790 commercial aircraft deliveries in 2025. (...) The Company still targets an EBIT Adjusted of around € 7.0 billion and Free Cash Flow before Customer Financing of around € 4.5 billion.",
+   "translation": ""
+  },
+  {
+   "fy": 2026,
+   "published": "2026-02-19",
+   "source": "NL11",
+   "doc": "full-year 2025 release",
+   "words": "Around 870 commercial aircraft deliveries; (...) EBIT Adjusted of around € 7.5 billion; (...) Free Cash Flow before Customer Financing of around € 4.5 billion.",
+   "translation": ""
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-29",
+   "source": "NL14",
+   "doc": "first-quarter 2026 release",
+   "words": "Around 870 commercial aircraft deliveries; (...) EBIT Adjusted of around € 7.5 billion; (...) Free Cash Flow before Customer Financing of around € 4.5 billion.",
+   "translation": ""
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-30",
+   "source": "NL16",
+   "doc": "first-half 2026 release",
+   "words": "Around 870 commercial aircraft deliveries; (...) EBIT Adjusted of around € 7.5 billion; (...) Free Cash Flow before Customer Financing of around € 4.5 billion.",
+   "translation": ""
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-29",
+   "source": "NL17",
+   "doc": "nine-month 2026 release",
+   "words": "Around 870 commercial aircraft deliveries; (...) EBIT Adjusted of around € 7.5 billion; (...) Free Cash Flow before Customer Financing of around € 4.5 billion.",
+   "translation": ""
   }
  ],
  "dividends": [
@@ -5486,6 +6707,36 @@
    "source": "ES119",
    "annual": 0.0,
    "note": "no dividend for 2020 (2021-02-18)"
+  },
+  {
+   "published": "2022-02-23",
+   "source": "NL1",
+   "annual": 1.5,
+   "note": "the dividend for 2021, proposed 2022-02-23"
+  },
+  {
+   "published": "2023-02-28",
+   "source": "NL2",
+   "annual": 1.8,
+   "note": "the dividend for 2022, proposed 2023-02-28"
+  },
+  {
+   "published": "2024-02-15",
+   "source": "NL3",
+   "annual": 1.8,
+   "note": "the dividend for 2023, proposed 2024-02-15; a special dividend of €1.00 comes on top and is no rate"
+  },
+  {
+   "published": "2025-02-20",
+   "source": "NL4",
+   "annual": 2.0,
+   "note": "the dividend for 2024, proposed 2025-02-20; a special dividend of €1.00 comes on top and is no rate"
+  },
+  {
+   "published": "2026-02-19",
+   "source": "NL11",
+   "annual": 3.2,
+   "note": "the dividend for 2025, proposed 2026-02-19"
   }
  ],
  "notes": [
@@ -6404,6 +7655,218 @@
    "published": "2021-10-28",
    "source": "ES124",
    "text": "A330: output is to rise from about two to nearly three aircraft a month at the end of 2022 (nine-month 2021 release)."
+  },
+  {
+   "kind": "a400m",
+   "published": "2022-02-23",
+   "source": "NL1",
+   "text": "A400M: €212 million of net charges in 2021, €209 million of them in Q4, on the delivery pattern of the launch contract (annual report 2021)."
+  },
+  {
+   "kind": "a380",
+   "published": "2022-02-23",
+   "source": "NL1",
+   "text": "A380: €274 million of net gain in 2021; the last aircraft is delivered (annual report 2021)."
+  },
+  {
+   "kind": "a320",
+   "published": "2022-02-23",
+   "source": "NL1",
+   "text": "A320 family: 65 aircraft a month are planned by the summer of 2023; higher rates are being assessed with suppliers (annual report 2021)."
+  },
+  {
+   "kind": "a350",
+   "published": "2022-02-23",
+   "source": "NL1",
+   "text": "A350: the first orders for the freighter version were booked in 2021 (annual report 2021)."
+  },
+  {
+   "kind": "restructuring",
+   "published": "2022-02-23",
+   "source": "NL1",
+   "text": "Restructuring: about €0.2 billion of the provision was released in 2021 (annual report 2021)."
+  },
+  {
+   "kind": "sanctions",
+   "published": "2022-05-06",
+   "source": "ES125",
+   "text": "Sanctions on Russia: €0.2 billion charged in Q1 2022; two aircraft booked as sold in December 2021 could not be handed over (first-quarter 2022 release)."
+  },
+  {
+   "kind": "a320",
+   "published": "2022-05-06",
+   "source": "ES125",
+   "text": "A320 family: 75 aircraft a month are planned for 2025, after 65 in the summer of 2023; the A321XLR is to enter service in early 2024 instead of the end of 2023 (first-quarter 2022 release)."
+  },
+  {
+   "kind": "a400m",
+   "published": "2022-07-28",
+   "source": "ES126",
+   "text": "A400M: €218 million charged in the first half of 2022, mainly for inflation in the launch contract (first-half 2022 release)."
+  },
+  {
+   "kind": "a320",
+   "published": "2022-07-28",
+   "source": "ES126",
+   "text": "A320 family: 65 aircraft a month are now planned for early 2024, about six months later than before, because of the supply chain; 75 in 2025 stays the aim (first-half 2022 release)."
+  },
+  {
+   "kind": "space",
+   "published": "2022-07-28",
+   "source": "ES126",
+   "text": "Space: the delay of the Ariane 6 launcher led to an impairment in the first half of 2022 (first-half 2022 release)."
+  },
+  {
+   "kind": "a320",
+   "published": "2025-02-20",
+   "source": "NL4",
+   "text": "A320 family: 75 aircraft a month are planned for 2027 (full-year 2024 release)."
+  },
+  {
+   "kind": "a350",
+   "published": "2025-02-20",
+   "source": "NL4",
+   "text": "A350: 12 aircraft a month are planned for 2028; the freighter is now expected in the second half of 2027, and supplies, notably from Spirit AeroSystems, hold back the A350 and A220 (full-year 2024 release)."
+  },
+  {
+   "kind": "space",
+   "published": "2025-02-20",
+   "source": "NL4",
+   "text": "Space: €1.3 billion charged on space programmes in 2024, €0.3 billion of it in Q4, inside adjusted EBIT (full-year 2024 release)."
+  },
+  {
+   "kind": "a400m",
+   "published": "2025-02-20",
+   "source": "NL4",
+   "text": "A400M: €121 million charged in 2024 (full-year 2024 release)."
+  },
+  {
+   "kind": "suppliers",
+   "published": "2025-02-20",
+   "source": "NL5",
+   "text": "Spirit AeroSystems: under a binding term sheet of 30 June 2024 Airbus may take over the plants that work for it, for a nominal US$1.00 and a payment to it of US$559 million (annual report 2024)."
+  },
+  {
+   "kind": "accounting",
+   "published": "2025-02-20",
+   "source": "NL5",
+   "text": "Accounting: from 2024 free cash flow leaves out mergers and acquisitions, so 2023's figure before customer financing is €4,532 million (annual report 2024)."
+  },
+  {
+   "kind": "restructuring",
+   "published": "2025-05-02",
+   "source": "NL6",
+   "text": "Restructuring: €105 million charged in Q1 2025 for job cuts at Airbus Defence and Space (first-quarter 2025 release)."
+  },
+  {
+   "kind": "tariffs",
+   "published": "2025-05-02",
+   "source": "NL6",
+   "text": "Tariffs: the 2025 outlook leaves out their effect (first-quarter 2025 release)."
+  },
+  {
+   "kind": "suppliers",
+   "published": "2025-07-31",
+   "source": "NL8",
+   "text": "Spirit AeroSystems: the definitive agreement of 28 April 2025 gives Airbus the plants that work for it and a payment of US$439 million; closing is planned for Q4 2025 (half-year report 2025)."
+  },
+  {
+   "kind": "tariffs",
+   "published": "2025-07-31",
+   "source": "NL7",
+   "text": "Tariffs: the European Union and the United States have agreed to return to zero tariffs for civil aircraft; the 2025 outlook still leaves tariffs out (first-half 2025 release)."
+  },
+  {
+   "kind": "a330",
+   "published": "2025-07-31",
+   "source": "NL7",
+   "text": "A330: five aircraft a month are planned for 2029, after four now (first-half 2025 release)."
+  },
+  {
+   "kind": "a320",
+   "published": "2025-07-31",
+   "source": "NL7",
+   "text": "A320 family: 75 aircraft a month are planned for 2027; missing engines hold back deliveries (first-half 2025 release)."
+  },
+  {
+   "kind": "buyback",
+   "published": "2025-09-08",
+   "source": "ES127",
+   "text": "Share buyback: up to 4,140,000 shares by 16 January 2026 for employee plans (release of 2025-09-08)."
+  },
+  {
+   "kind": "tariffs",
+   "published": "2025-10-30",
+   "source": "NL9",
+   "text": "Tariffs: the 2025 outlook now takes in the tariffs that apply (nine-month 2025 release)."
+  },
+  {
+   "kind": "portfolio",
+   "published": "2025-10-30",
+   "source": "NL9",
+   "text": "Portfolio: Airbus, Leonardo and Thales plan to put their space activities into one company, which could start in 2027 (nine-month 2025 release)."
+  },
+  {
+   "kind": "a320",
+   "published": "2025-12-03",
+   "source": "NL10",
+   "text": "A320 family: a supplier's quality problem with fuselage panels delays deliveries (release of 2025-12-03)."
+  },
+  {
+   "kind": "a320",
+   "published": "2026-02-19",
+   "source": "NL11",
+   "text": "A320 family: 70 to 75 aircraft a month are now expected by the end of 2027, as Pratt & Whitney does not commit to the engines ordered (full-year 2025 release)."
+  },
+  {
+   "kind": "a400m",
+   "published": "2026-02-19",
+   "source": "NL11",
+   "text": "A400M: €73 million charged in Q4 2025; a contract amendment advances seven deliveries for France and Spain (full-year 2025 release)."
+  },
+  {
+   "kind": "suppliers",
+   "published": "2026-02-19",
+   "source": "NL12",
+   "text": "Spirit AeroSystems: Airbus completed the purchase of the plants that work for it on 8 December 2025 (annual report 2025)."
+  },
+  {
+   "kind": "management",
+   "published": "2026-04-14",
+   "source": "NL13",
+   "text": "Management: Amparo Moraleda is to follow René Obermann as chair of the board on 1 October 2026 (release of 2026-04-14)."
+  },
+  {
+   "kind": "targets",
+   "published": "2026-07-22",
+   "source": "NL15",
+   "text": "Targets: adjusted EBIT of €12 billion to €13 billion in 2029, at US$1.22 to the euro (release of 2026-07-21, after the close)."
+  },
+  {
+   "kind": "buyback",
+   "published": "2026-07-22",
+   "source": "NL15",
+   "text": "Share buyback: the board has approved up to €5 billion over three years (release of 2026-07-21, after the close).",
+   "capital": "a share buyback of up to €5 billion over three years approved"
+  },
+  {
+   "kind": "restructuring",
+   "published": "2026-07-30",
+   "source": "NL16",
+   "text": "Restructuring: €60 million of the provision for job cuts at Airbus Defence and Space was released in the first half of 2026 (first-half 2026 release)."
+  },
+  {
+   "kind": "suppliers",
+   "published": "2026-10-29",
+   "source": "NL17",
+   "text": "Spirit AeroSystems: taking in the plants bought cost €235 million in the nine months of 2026, outside adjusted EBIT (nine-month 2026 release)."
+  },
+  {
+   "kind": "buyback",
+   "published": "2026-11-10",
+   "source": "ES129",
+   "text": "Share buyback: up to €5 billion by 31 July 2029, the shares to be cancelled; a first tranche of up to €800 million runs from 9 November to 23 December 2026 (release of 2026-11-09, registered 2026-11-10).",
+   "capital": "a share buyback of up to €5 billion by July 2029 under way"
   }
  ],
  "events": [],
@@ -7148,6 +8611,118 @@
    "source": "ES120",
    "applies": false,
    "text": "ENERGY_TRANSITION to oil, gas and coal reserves and refining; its release of 2021-04-12 names the decarbonisation of aviation as an ambition of its industry, not as a loss of demand"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2022-02-23",
+   "source": "NL1",
+   "applies": false,
+   "text": "CLOUD to on-premise hardware, storage and databases, and its 2021 report names cloud services only as a risk to its own IT systems"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2022-02-23",
+   "source": "NL1",
+   "applies": false,
+   "text": "ECOMMERCE to physical retail, malls and distribution, and its 2021 report names e-commerce only for its effect on air cargo volumes"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2022-02-23",
+   "source": "NL1",
+   "applies": false,
+   "text": "ENERGY_TRANSITION to oil, gas and coal reserves and refining; its 2021 report names the decarbonisation of aviation as its own purpose, not as a loss of demand"
+  },
+  {
+   "theme": "EV",
+   "published": "2022-02-23",
+   "source": "NL1",
+   "applies": false,
+   "text": "EV to makers of combustion-engine vehicles, their suppliers and fuel retail, and its 2021 report uses the words electric vehicle only for an aircraft of its own"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2024-02-15",
+   "source": "NL3",
+   "applies": false,
+   "text": "GENAI to software, IT services, information and education, and its 2023 report names generative AI only as a tool for its own work"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2024-02-15",
+   "source": "NL3",
+   "applies": false,
+   "text": "GLP1 to food, beverages and medical devices, and its 2023 report names no such drug"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2025-02-20",
+   "source": "NL5",
+   "applies": false,
+   "text": "CLOUD to on-premise hardware, storage and databases, and its 2024 report names cloud computing only as a skill of its staff and as part of its defence systems"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2025-02-20",
+   "source": "NL5",
+   "applies": false,
+   "text": "ECOMMERCE to physical retail, malls and distribution, and its 2024 report names e-commerce only as a source of demand for air cargo"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2025-02-20",
+   "source": "NL5",
+   "applies": false,
+   "text": "CRYPTO to payment networks, banks and exchanges, and its 2024 report uses the word only for encryption in its defence products"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2025-02-20",
+   "source": "NL5",
+   "applies": false,
+   "text": "GENAI to software, IT services, information and education, and its 2024 report names generative AI only as a tool for its own work"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2025-02-20",
+   "source": "NL5",
+   "applies": false,
+   "text": "GLP1 to food, beverages and medical devices, and its 2024 report names no such drug"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2026-02-19",
+   "source": "NL12",
+   "applies": false,
+   "text": "GENAI to software, IT services, information and education, and its 2025 report names generative AI only as a tool for its own work"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2026-02-19",
+   "source": "NL12",
+   "applies": false,
+   "text": "GLP1 to food, beverages and medical devices, and its 2025 report names no such drug"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2026-02-19",
+   "source": "NL12",
+   "applies": false,
+   "text": "CLOUD to on-premise hardware, storage and databases, and its 2025 report names cloud computing only as a skill of its staff and as part of its defence systems"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2026-02-19",
+   "source": "NL12",
+   "applies": false,
+   "text": "ECOMMERCE to physical retail, malls and distribution, and its 2025 report names e-commerce only as a source of demand for air cargo"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2026-02-19",
+   "source": "NL12",
+   "applies": false,
+   "text": "CRYPTO to payment networks, banks and exchanges, and its 2025 report uses the word only for encryption in its defence products"
   }
  ],
  "price_points_2010_2013": [
@@ -7229,6 +8804,31 @@
    "published": "2020-03-05",
    "source": "ES110",
    "why": "its own 2019 report says: 'Historically, the Company has experienced that order intake for commercial aircraft has shown cyclical trends, due in part to changes in passenger demand for air travel and the air cargo share of freight activity'"
+  },
+  {
+   "published": "2022-02-23",
+   "source": "NL1",
+   "why": "its own 2021 report says: 'Historically, the Company has experienced that order intake for commercial aircraft has shown cyclical trends, due in part to changes in passenger demand for air travel and the air cargo share of freight activity'"
+  },
+  {
+   "published": "2023-02-28",
+   "source": "NL2",
+   "why": "its own 2022 report says: 'Historically, the Company has experienced that order intake for commercial aircraft has shown cyclical trends, due in part to changes in passenger demand for air travel and the air cargo share of freight activity'"
+  },
+  {
+   "published": "2024-02-15",
+   "source": "NL3",
+   "why": "its own 2023 report says: 'Historically, the Company has experienced that order intake for commercial aircraft has shown cyclical trends, due in part to changes in passenger demand for air travel and the air cargo share of freight activity'"
+  },
+  {
+   "published": "2025-02-20",
+   "source": "NL5",
+   "why": "its own 2024 report says: 'Historically, the commercial aircraft market has experienced cyclical trends (including as expressed by order intake), reflecting changes in demand for passenger air travel and air freight.'"
+  },
+  {
+   "published": "2026-02-19",
+   "source": "NL12",
+   "why": "its own 2025 report says: 'Historically, the commercial aircraft market has experienced cyclical trends (including as expressed by order intake), reflecting changes in demand for passenger air travel and air freight.'"
   }
  ],
  "price_averages_2014_2017": [
@@ -7425,5 +9025,130 @@
    "2020": -2216.0
   }
  },
- "_doc_2018_2021": "2018-2021 appended by retro/generators/air/gen_air_2018.py (retro/README.md, 'AIR 2018-2021'). Do not edit by hand."
+ "_doc_2018_2021": "2018-2021 appended by retro/generators/air/gen_air_2018.py (retro/README.md, 'AIR 2018-2021'). Do not edit by hand.",
+ "refused": [
+  {
+   "from": "2022-02-17",
+   "before": "2022-02-23",
+   "why": "the full-year 2021 results were released on 2022-02-17; the AFM's register gives their title and hour but no file, the CNMV's does not list them, and the annual report was registered on 2022-02-23",
+   "reopens": "the full-year 2021 results release"
+  },
+  {
+   "from": "2022-10-28",
+   "before": "2023-02-28",
+   "why": "the nine-month 2022 results were released on 2022-10-28; the AFM's register gives their title and hour but no file, and the CNMV's does not list them",
+   "reopens": "the nine-month 2022 results release"
+  },
+  {
+   "from": "2023-02-28",
+   "before": "2024-02-15",
+   "why": "the annual report 2022 gives the year but not its last quarter, which needs the nine-month 2022 or the full-year 2022 release; from May 2023 on the releases of 2023 are missing too (accounts for the first quarter of 2023 were registered on 2023-07-05, without deliveries or free cash flow before customer financing)",
+   "reopens": "the full-year 2022 results release, and the releases for the first quarter, first half and nine months of 2023"
+  },
+  {
+   "from": "2024-02-15",
+   "before": "2025-02-20",
+   "why": "the annual report 2023 gives the year but not its last quarter, which needs the nine-month 2023 or the full-year 2023 release; from April 2024 on the releases of 2024 are missing too (the half-year report 2024 gives no second quarter)",
+   "reopens": "the full-year 2023 results release, and the releases for the first quarter, first half and nine months of 2024"
+  }
+ ],
+ "price_points_2022_2026": [
+  {
+   "day": "2021-12-31",
+   "field": "close",
+   "value": 112.36,
+   "published": "2022-02-23"
+  },
+  {
+   "day": "2021-09-01",
+   "field": "close",
+   "value": 118.0,
+   "published": "2022-02-23"
+  },
+  {
+   "day": "2022-12-30",
+   "field": "close",
+   "value": 111.02,
+   "published": "2023-02-28"
+  },
+  {
+   "day": "2023-12-29",
+   "field": "close",
+   "value": 139.78,
+   "published": "2024-02-15"
+  },
+  {
+   "day": "2024-12-31",
+   "field": "close",
+   "value": 154.78,
+   "published": "2025-02-20"
+  },
+  {
+   "day": "2025-12-31",
+   "field": "close",
+   "value": 198.4,
+   "published": "2026-02-19"
+  },
+  {
+   "day": "2025-11-03",
+   "field": "close",
+   "value": 214.15,
+   "published": "2026-02-19"
+  }
+ ],
+ "record_2022_2026": {
+  "deliveries_cumulative": {
+   "2021-Q4": 611,
+   "2022-Q1": 142,
+   "2022-Q2": 297,
+   "2023-Q4": 735,
+   "2024-Q1": 142,
+   "2024-Q2": 323,
+   "2024-Q3": 497,
+   "2024-Q4": 766,
+   "2025-Q1": 136,
+   "2025-Q2": 306,
+   "2025-Q3": 507,
+   "2025-Q4": 793,
+   "2026-Q1": 114,
+   "2026-Q2": 351,
+   "2026-Q3": 547
+  },
+  "price_points_near": [
+   {
+    "day": "2024-03-27",
+    "printed": 170.55,
+    "series": 171.6
+   }
+  ],
+  "eps_as_reported": {
+   "2021": 5.36,
+   "2022": 5.4,
+   "2023": 4.8,
+   "2024": 5.36,
+   "2025": 6.61
+  },
+  "ebit_adjusted_m": {
+   "2021": 4865.0,
+   "2022": 5627.0,
+   "2023": 5838.0,
+   "2024": 5354.0,
+   "2025": 7128.0
+  },
+  "net_adjustments_m": {
+   "2021": 477.0,
+   "2022": -302.0,
+   "2023": -1235.0,
+   "2024": -50.0,
+   "2025": -1046.0
+  },
+  "average_shares_m": {
+   "2021": 785.326,
+   "2022": 787.081,
+   "2023": 788.721,
+   "2024": 789.962,
+   "2025": 789.573
+  }
+ },
+ "_doc_2022_2026": "2022-2026 appended by retro/generators/air/gen_air_2022.py (retro/README.md, 'AIR 2022-2026'). Do not edit by hand."
 }

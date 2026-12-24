@@ -1,0 +1,305 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AIR",
+ "company": "Airbus SE",
+ "as_of": "2026-03-13",
+ "price_date": "2026-03-13",
+ "price": 168.38,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aerospace signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own 2025 report says: 'Historically, the commercial aircraft market has experienced cyclical trends (including as expressed by order intake), reflecting changes in demand for passenger air travel and air freight.'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases, and its 2025 report names cloud computing only as a skill of its staff and as part of its defence systems; ECOMMERCE to physical retail, malls and distribution, and its 2025 report names e-commerce only as a source of demand for air cargo; STREAMING to television networks and pay-TV bundles, and no results release to the first half of 2015 uses the word; ENERGY_TRANSITION to oil, gas and coal reserves and refining; its 2021 report names the decarbonisation of aviation as its own purpose, not as a loss of demand; EV to makers of combustion-engine vehicles, their suppliers and fuel retail, and its 2021 report uses the words electric vehicle only for an aircraft of its own; CRYPTO to payment networks, banks and exchanges, and its 2025 report uses the word only for encryption in its defence products; GENAI to software, IT services, information and education, and its 2025 report names generative AI only as a tool for its own work; GLP1 to food, beverages and medical devices, and its 2025 report names no such drug), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own 2025 report says: 'Historically, the commercial aircraft market has experienced cyclical trends (including as expressed by order intake), reflecting changes in demand for passenger air travel and air freight.'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases, and its 2025 report names cloud computing only as a skill of its staff and as part of its defence systems; ECOMMERCE to physical retail, malls and distribution, and its 2025 report names e-commerce only as a source of demand for air cargo; STREAMING to television networks and pay-TV bundles, and no results release to the first half of 2015 uses the word; ENERGY_TRANSITION to oil, gas and coal reserves and refining; its 2021 report names the decarbonisation of aviation as its own purpose, not as a loss of demand; EV to makers of combustion-engine vehicles, their suppliers and fuel retail, and its 2021 report uses the words electric vehicle only for an aircraft of its own; CRYPTO to payment networks, banks and exchanges, and its 2025 report uses the word only for encryption in its defence products; GENAI to software, IT services, information and education, and its 2025 report names generative AI only as a tool for its own work; GLP1 to food, beverages and medical devices, and its 2025 report names no such drug), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; Ratio B 1.41x; +27% to EPP floor; model-vs-market gap -0.78; conservative 2yr +4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.41,
+  "ratio_b_fmt": "1.41x",
+  "epp": 132.2,
+  "epp_gap_pct": 27.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.3,
+  "sca": 0.062,
+  "adj_composite": 2.362,
+  "market_composite": 3.14,
+  "adj_gap": -0.78,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 3.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.22,
+    "pe": 19.1,
+    "price": 100,
+    "desc": "EPS -11.1%/yr (worst year FY17-FY25 ex-FY19 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.28,
+    "pe": 24.6,
+    "price": 179,
+    "desc": "EPS +4.9%/yr (Q4 reported revenue growth + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY19 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 8.02,
+    "pe": 27.1,
+    "price": 217,
+    "desc": "EPS +10.2%/yr (FY17-FY25 ex-FY19 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.1,
+    "pe": 29.0,
+    "price": 264,
+    "desc": "EPS +17.3%/yr (best 2-yr run FY17-FY25 ex-FY19 ex-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.41,
+   "epp_gap_pct": 27.4,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.89,
+   "epp_gap_pct": 27.4,
+   "adj_gap": -0.26,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 3.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.6,
+   "epp_gap_pct": 27.4,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.18,
+   "epp_gap_pct": 27.4,
+   "adj_gap": -0.61,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.67,
+   "epp_gap_pct": 27.4,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.41,
+   "epp_gap_pct": 27.4,
+   "adj_gap": -0.48,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.41,
+   "epp_gap_pct": 10.8,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.41,
+   "epp_gap_pct": 27.4,
+   "adj_gap": -0.25,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.7,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "AIR (retrospective, 2026-03-13) ◐ WATCHLIST — Ratio B 1.41x (40.6% downside to Bear €100 / +28.9% upside to Bull €217) | Adj composite 2.36 vs market 3.14: gap -0.78 [OVERVALUED] | +27% above the EPP floor €132 (20x FY26E €6.61) | Conservative 2-yr case: +3.7% total (+1.9%/yr) | At 25.5x FY26E the 15% hurdle price €223 sits above the BULL case; revenues +5.1% in Q4 2025, forward revenues +5.1% (no FY26 revenue guide in numbers, Q4 2025 reported growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "NL12",
+   "published": "2026-02-19",
+   "filed": "registered with the AFM (Netherlands) as no. A2510-03552 on 2026-02-19 at 06:10, before the Paris close",
+   "title": "Airbus annual report 2025",
+   "url": "https://www.afm.nl/",
+   "supports": "FY2025 accounts, share count, tax, Spirit AeroSystems, market cycle, wording on artificial intelligence"
+  },
+  {
+   "id": "ES80",
+   "published": "2017-02-22",
+   "filed": "registered with the CNMV (Spain) as no. 248352 on 2017-02-22 at 08:36, before the Paris close",
+   "title": "Airbus full-year 2016 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2016 figures by division, adjustments, dividend, 2017 outlook"
+  },
+  {
+   "id": "ES98",
+   "published": "2019-02-14",
+   "filed": "registered with the CNMV (Spain) as no. 274712 on 2019-02-14 at 08:42, before the Paris close",
+   "title": "Airbus full-year 2018 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2018 figures by division, 2017 restated, adjustments, dividend, 2019 outlook"
+  },
+  {
+   "id": "ES108",
+   "published": "2020-02-13",
+   "filed": "registered with the CNMV (Spain) as no. 8 (inside information) on 2020-02-13 at 08:50, before the Paris close",
+   "title": "Airbus full-year 2019 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2019 figures by division, adjustments, dividend, 2020 outlook"
+  },
+  {
+   "id": "ES119",
+   "published": "2021-02-18",
+   "filed": "registered with the CNMV (Spain) as no. 727 (inside information) on 2021-02-18 at 08:32, before the Paris close",
+   "title": "Airbus full-year 2020 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2020 figures by division, adjustments, no dividend, 2021 outlook"
+  },
+  {
+   "id": "NL1",
+   "published": "2022-02-23",
+   "filed": "registered with the AFM (Netherlands) as no. 68858 on 2022-02-23 at 08:35, before the Paris close",
+   "title": "Airbus annual report 2021",
+   "url": "https://www.afm.nl/",
+   "supports": "FY2021 accounts and figures by division, order book, adjustments, share count, dividend, 2022 targets, market cycle"
+  },
+  {
+   "id": "NL2",
+   "published": "2023-02-28",
+   "filed": "registered with the AFM (Netherlands) as no. A2204-02164 on 2023-02-28 at 17:18, before the Paris close",
+   "title": "Airbus annual report 2022",
+   "url": "https://www.afm.nl/",
+   "supports": "FY2022 accounts and figures by division, share count, dividend, market cycle"
+  },
+  {
+   "id": "NL3",
+   "published": "2024-02-15",
+   "filed": "registered with the AFM (Netherlands) as no. A2304-04043 on 2024-02-15 at 06:45, before the Paris close",
+   "title": "Airbus annual report 2023",
+   "url": "https://www.afm.nl/",
+   "supports": "FY2023 accounts and figures by division, share count, dividend, market cycle"
+  },
+  {
+   "id": "NL5",
+   "published": "2025-02-20",
+   "filed": "registered with the AFM (Netherlands) as no. A2402-07201 on 2025-02-20 at 16:55, before the Paris close",
+   "title": "Airbus annual report 2024",
+   "url": "https://www.afm.nl/",
+   "supports": "FY2024 accounts, share count, tax, Spirit AeroSystems, market cycle, wording on artificial intelligence"
+  },
+  {
+   "id": "NL11",
+   "published": "2026-02-19",
+   "filed": "registered with the AFM (Netherlands) as no. C2602-01215 on 2026-02-19 at 06:10, before the Paris close",
+   "title": "Airbus full-year 2025 results release",
+   "url": "https://www.afm.nl/",
+   "supports": "Q4 and FY2025 figures by division, adjustments, dividend, 2026 outlook"
+  },
+  {
+   "id": "NL4",
+   "published": "2025-02-20",
+   "filed": "registered with the AFM (Netherlands) as no. C2502-04216 on 2025-02-20 at 07:00, before the Paris close",
+   "title": "Airbus full-year 2024 results release",
+   "url": "https://www.afm.nl/",
+   "supports": "Q4 and FY2024 figures by division, adjustments, dividend, 2025 outlook"
+  },
+  {
+   "id": "ES127",
+   "published": "2025-09-08",
+   "filed": "registered with the CNMV (Spain) as no. 36570 (other relevant information) on 2025-09-08 at 09:44, before the Paris close",
+   "title": "Airbus release on a share buyback for employee plans",
+   "url": "https://www.cnmv.es/",
+   "supports": "purchase of up to 4.14 million shares"
+  },
+  {
+   "id": "NL6",
+   "published": "2025-05-02",
+   "filed": "registered with the AFM (Netherlands) as no. C2505-09934 on 2025-04-30 at 08:00 (an evening release: its analyst call was at 18:30), after the Paris close, so used from the next trading day",
+   "title": "Airbus first-quarter 2025 results release",
+   "url": "https://www.afm.nl/",
+   "supports": "Q1 2025 figures, 2025 outlook"
+  },
+  {
+   "id": "NL7",
+   "published": "2025-07-31",
+   "filed": "registered with the AFM (Netherlands) as no. C2507-02103 on 2025-07-30 at 17:45, after the Paris close, so used from the next trading day",
+   "title": "Airbus first-half 2025 results release",
+   "url": "https://www.afm.nl/",
+   "supports": "Q2 2025 and first-half figures, 2025 outlook"
+  },
+  {
+   "id": "NL9",
+   "published": "2025-10-30",
+   "filed": "registered with the AFM (Netherlands) as no. C2510-01615 on 2025-10-29 at 18:00, after the Paris close, so used from the next trading day",
+   "title": "Airbus nine-month 2025 results release",
+   "url": "https://www.afm.nl/",
+   "supports": "Q3 2025 and nine-month figures, 2025 outlook with tariffs, space venture"
+  },
+  {
+   "id": "ES83",
+   "published": "2017-04-13",
+   "filed": "registered with the CNMV (Spain) as no. 250711 on 2017-04-12 at 23:12, after the Paris close, so used from the next trading day",
+   "title": "Airbus release on its annual general meeting of 2017",
+   "url": "https://www.cnmv.es/",
+   "supports": "change of the legal name approved"
+  },
+  {
+   "id": "ES67",
+   "published": "2015-07-31",
+   "filed": "registered with the CNMV (Spain) as no. 227172 on 2015-07-31 at 08:51, before the Paris close",
+   "title": "Airbus Group first-half 2015 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2015 and first-half figures, 2015 outlook, A400M"
+  },
+  {
+   "id": "W0",
+   "published": "2026-03-13",
+   "title": "Yahoo Finance daily prices of the Euronext Paris share (euros) and the S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/",
+   "supports": "close €168.38 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 ex-FY19 ex-FY20 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2027, 2028, 2029 after 2026 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}

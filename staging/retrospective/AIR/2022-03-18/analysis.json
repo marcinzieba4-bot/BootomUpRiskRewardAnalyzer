@@ -1,0 +1,298 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AIR",
+ "company": "Airbus SE",
+ "as_of": "2022-03-18",
+ "price_date": "2022-03-18",
+ "price": 106.14,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aerospace signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own 2021 report says: 'Historically, the Company has experienced that order intake for commercial aircraft has shown cyclical trends, due in part to changes in passenger demand for air travel and the air cargo share of freight activity'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases, and its 2021 report names cloud services only as a risk to its own IT systems; ECOMMERCE to physical retail, malls and distribution, and its 2021 report names e-commerce only for its effect on air cargo volumes; STREAMING to television networks and pay-TV bundles, and no results release to the first half of 2015 uses the word; ENERGY_TRANSITION to oil, gas and coal reserves and refining; its 2021 report names the decarbonisation of aviation as its own purpose, not as a loss of demand; EV to makers of combustion-engine vehicles, their suppliers and fuel retail, and its 2021 report uses the words electric vehicle only for an aircraft of its own; CRYPTO to payment networks, banks and exchanges, and no results release to the first half of 2020 uses the word), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own 2021 report says: 'Historically, the Company has experienced that order intake for commercial aircraft has shown cyclical trends, due in part to changes in passenger demand for air travel and the air cargo share of freight activity'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases, and its 2021 report names cloud services only as a risk to its own IT systems; ECOMMERCE to physical retail, malls and distribution, and its 2021 report names e-commerce only for its effect on air cargo volumes; STREAMING to television networks and pay-TV bundles, and no results release to the first half of 2015 uses the word; ENERGY_TRANSITION to oil, gas and coal reserves and refining; its 2021 report names the decarbonisation of aviation as its own purpose, not as a loss of demand; EV to makers of combustion-engine vehicles, their suppliers and fuel retail, and its 2021 report uses the words electric vehicle only for an aircraft of its own; CRYPTO to payment networks, banks and exchanges, and no results release to the first half of 2020 uses the word), so the watch list is empty. cyclical (obsolescence risk 2/5); price fair; Ratio B 1.17x; +32% to EPP floor; model-vs-market gap -0.11; conservative 2yr +4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.17,
+  "ratio_b_fmt": "1.17x",
+  "epp": 80.4,
+  "epp_gap_pct": 32.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.03,
+  "adj_composite": 2.53,
+  "market_composite": 2.64,
+  "adj_gap": -0.11,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 3.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.7,
+    "pe": 13.6,
+    "price": 50,
+    "desc": "EPS -17.0%/yr (worst year FY12-FY21 ex-FY16 ex-FY19 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.94,
+    "pe": 20.2,
+    "price": 80,
+    "desc": "EPS -14.3%/yr (Q4 reported revenue growth + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY19 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 6.51,
+    "pe": 23.7,
+    "price": 154,
+    "desc": "EPS +10.2%/yr (FY12-FY21 ex-FY16 ex-FY19 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.88,
+    "pe": 26.1,
+    "price": 258,
+    "desc": "EPS +35.8%/yr (best 2-yr run FY12-FY21 ex-FY16 ex-FY19 ex-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.17,
+   "epp_gap_pct": 32.0,
+   "adj_gap": -0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.69,
+   "epp_gap_pct": 32.0,
+   "adj_gap": 0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 3.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.33,
+   "epp_gap_pct": 32.0,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 32.0,
+   "adj_gap": -0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 3.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.3,
+   "epp_gap_pct": 32.0,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.17,
+   "epp_gap_pct": 32.0,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.17,
+   "epp_gap_pct": 10.0,
+   "adj_gap": -0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.17,
+   "epp_gap_pct": 32.0,
+   "adj_gap": 0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.9,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "AIR (retrospective, 2022-03-18) ◐ WATCHLIST — Ratio B 1.17x (52.9% downside to Bear €50 / +45.1% upside to Bull €154) | Adj composite 2.53 vs market 2.64: gap -0.11 [FAIRLY VALUED] | +32% above the EPP floor €80 (15x FY22E €5.36) | Conservative 2-yr case: +3.9% total (+2.0%/yr) | At 19.8x FY22E the 15% hurdle price €140 sits between the BASE and BULL cases; revenues -14.0% in Q4 2021, forward revenues -14% (no FY22 revenue guide in numbers, Q4 2021 reported growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "NL1",
+   "published": "2022-02-23",
+   "filed": "registered with the AFM (Netherlands) as no. 68858 on 2022-02-23 at 08:35, before the Paris close",
+   "title": "Airbus annual report 2021",
+   "url": "https://www.afm.nl/",
+   "supports": "FY2021 accounts and figures by division, order book, adjustments, share count, dividend, 2022 targets, market cycle"
+  },
+  {
+   "id": "ES39",
+   "published": "2013-02-27",
+   "filed": "registered with the CNMV (Spain) as no. 182818 on 2013-02-27 at 09:21, before the Paris close; read in no. 182822, registered 2013-02-27 at 10:01",
+   "title": "EADS full-year 2012 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2012 figures by division, EPS* before one-offs, dividend, 2013 outlook"
+  },
+  {
+   "id": "ES63",
+   "published": "2015-02-27",
+   "filed": "registered with the CNMV (Spain) as no. 219241 on 2015-02-27 at 07:52, before the Paris close",
+   "title": "Airbus Group full-year 2014 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2014 figures by division, 2013 restated, dividend, 2015 outlook"
+  },
+  {
+   "id": "ES70",
+   "published": "2016-02-24",
+   "filed": "registered with the CNMV (Spain) as no. 235214 on 2016-02-24 at 08:35, before the Paris close",
+   "title": "Airbus Group full-year 2015 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2015 figures by division, dividend, 2016 outlook"
+  },
+  {
+   "id": "ES80",
+   "published": "2017-02-22",
+   "filed": "registered with the CNMV (Spain) as no. 248352 on 2017-02-22 at 08:36, before the Paris close",
+   "title": "Airbus full-year 2016 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2016 figures by division, adjustments, dividend, 2017 outlook"
+  },
+  {
+   "id": "ES98",
+   "published": "2019-02-14",
+   "filed": "registered with the CNMV (Spain) as no. 274712 on 2019-02-14 at 08:42, before the Paris close",
+   "title": "Airbus full-year 2018 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2018 figures by division, 2017 restated, adjustments, dividend, 2019 outlook"
+  },
+  {
+   "id": "ES108",
+   "published": "2020-02-13",
+   "filed": "registered with the CNMV (Spain) as no. 8 (inside information) on 2020-02-13 at 08:50, before the Paris close",
+   "title": "Airbus full-year 2019 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2019 figures by division, adjustments, dividend, 2020 outlook"
+  },
+  {
+   "id": "ES119",
+   "published": "2021-02-18",
+   "filed": "registered with the CNMV (Spain) as no. 727 (inside information) on 2021-02-18 at 08:32, before the Paris close",
+   "title": "Airbus full-year 2020 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q4 and FY2020 figures by division, adjustments, no dividend, 2021 outlook"
+  },
+  {
+   "id": "ES124",
+   "published": "2021-10-28",
+   "filed": "registered with the CNMV (Spain) as no. 12417 (other relevant information) on 2021-10-28 at 10:41, before the Paris close",
+   "title": "Airbus nine-month 2021 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q3 2021 and nine-month figures, 2021 outlook raised"
+  },
+  {
+   "id": "ES107",
+   "published": "2020-02-03",
+   "filed": "registered with the CNMV (Spain) as no. 286407 on 2020-02-03 at 08:48, before the Paris close",
+   "title": "Airbus release on its agreements with the authorities",
+   "url": "https://www.cnmv.es/",
+   "supports": "size of the penalties"
+  },
+  {
+   "id": "ES109",
+   "published": "2020-02-13",
+   "filed": "registered with the CNMV (Spain) as no. 9 (inside information) on 2020-02-13 at 09:05, before the Paris close",
+   "title": "Airbus, Bombardier and Québec release on the A220",
+   "url": "https://www.cnmv.es/",
+   "supports": "stake in the A220 programme"
+  },
+  {
+   "id": "ES101",
+   "published": "2019-04-11",
+   "filed": "registered with the CNMV (Spain) as no. 277032 on 2019-04-11 at 14:35, before the Paris close",
+   "title": "Airbus release on its new executive committee",
+   "url": "https://www.cnmv.es/",
+   "supports": "Guillaume Faury chief executive"
+  },
+  {
+   "id": "ES115",
+   "published": "2020-07-24",
+   "filed": "registered with the CNMV (Spain) as no. 3585 (other relevant information) on 2020-07-24 at 09:05, before the Paris close",
+   "title": "Airbus release on the WTO dispute",
+   "url": "https://www.cnmv.es/",
+   "supports": "launch investment contracts amended"
+  },
+  {
+   "id": "ES83",
+   "published": "2017-04-13",
+   "filed": "registered with the CNMV (Spain) as no. 250711 on 2017-04-12 at 23:12, after the Paris close, so used from the next trading day",
+   "title": "Airbus release on its annual general meeting of 2017",
+   "url": "https://www.cnmv.es/",
+   "supports": "change of the legal name approved"
+  },
+  {
+   "id": "ES116",
+   "published": "2020-07-30",
+   "filed": "registered with the CNMV (Spain) as no. 3777 (other relevant information) on 2020-07-30 at 10:40, before the Paris close",
+   "title": "Airbus first-half 2020 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2020 and first-half figures, no new outlook"
+  },
+  {
+   "id": "ES67",
+   "published": "2015-07-31",
+   "filed": "registered with the CNMV (Spain) as no. 227172 on 2015-07-31 at 08:51, before the Paris close",
+   "title": "Airbus Group first-half 2015 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2015 and first-half figures, 2015 outlook, A400M"
+  },
+  {
+   "id": "W0",
+   "published": "2022-03-18",
+   "title": "Yahoo Finance daily prices of the Euronext Paris share (euros) and the S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/",
+   "supports": "close €106.14 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 ex-FY19 ex-FY20 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2023, 2025, 2063 after 2022 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}
