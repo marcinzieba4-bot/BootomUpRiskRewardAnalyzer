@@ -5706,7 +5706,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   dates from 2011-03-01 (Yahoo's next factor). Before extending, read "Extending to 2010 and later" in the README section. FINDINGS.md and every outcome.json are hindsight.
 <!-- ETN notes end -->
 <!-- RTX notes start -->
-  RTX (in progress)
+  RTX (United Technologies Corporation, NYSE: UTX in this range, CIK 101829; RTX is only the series key), the hundred-and-sixtieth ticker, sits in `staging/retrospective/RTX`
+  (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch (`build_rtx.py`, `rtx_engine.py.tmpl`, `retro/generators/rtx/`). Prices: Yahoo RTX with its one later factor multiplied back; every
+  close of 1997-2008 lies inside the quarterly ranges ten annual reports print. The splits of 1999 and 2005 are `splits` records. EPS is diluted from continuing operations as reported, 1997-2008, no year
+  excluded; 1999 ($0.825 after $1.1B of charges) sets BEAR in 2008 and starts BULL and XBULL in 2009. Current-year EPS is the releases' range midpoint; BASE is the year's revenue guide in dollars on the last
+  full year, else the latest quarter's growth. "More than $60 billion" is a bound, no figure. An 8-K of 2009-03-13 cuts 2009 revenue to $55B and gives no EPS, so $4.65-5.15 stands to 2009-04-17. Signals:
+  Carrier, Pratt & Whitney and total revenues, the segment and the pre-tax margin; rule T over 1997-2006. CYCLICAL; no theme in scope; eight later names join the anachronism list. CHEAP 80, RICH 22, FAIR 3;
+  BUY on 96 dates, all the RICH ones included. The signals move most classes (17 at BEAR, 25 at XBULL). A later range starts with the Q4 2009 release (2010-01-27), where `STOP` refuses dates. Any 2026
+  profile or report on RTX in the repository is never an input (retro/README.md, "RTX"; `FINDINGS.md` is hindsight).
 <!-- RTX notes end -->
 <!-- SIE notes start -->
   SIE (in progress)

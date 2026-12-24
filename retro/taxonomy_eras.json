@@ -2187,6 +2187,46 @@
     "note": "Versant Media, the cable-network company Comcast spun off; first in a Comcast filing in its Q2 2025 earnings 8-K (accepted 2025-07-31 07:07 ET, before the open), EDGAR full-text search"
    },
    {
+    "term": "PurePower",
+    "first_seen": "2009-02-11",
+    "note": "the Pratt & Whitney engine family; first in the FY2008 10-K, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "UTC Aerospace Systems",
+    "first_seen": "2011-09-23",
+    "note": "the segment United Technologies formed with Goodrich; first in the 8-K on the agreed purchase, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "UTC Climate",
+    "first_seen": "2011-09-29",
+    "note": "UTC Climate, Controls & Security, the segment that joined Carrier and UTC Fire & Security; first in an 8-K of September 2011, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "UTC Building & Industrial Systems",
+    "first_seen": "2013-09-26",
+    "note": "the segment that joined Otis with UTC Climate, Controls & Security; first in an 8-K of September 2013, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "Collins Aerospace",
+    "first_seen": "2017-09-05",
+    "note": "the segment formed with Rockwell Collins; first in the filings on the agreed purchase, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "Raytheon Technologies",
+    "first_seen": "2019-06-10",
+    "note": "the company's name after its merger with Raytheon Company; first in the filings on the agreed merger, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "Carrier Global Corporation",
+    "first_seen": "2020-02-28",
+    "note": "the separated Carrier business; first in an 8-K of February 2020, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
+    "term": "RTX Corporation",
+    "first_seen": "2023-07-17",
+    "note": "the company's name from July 2023; first in the 8-K on the change of name, EDGAR full-text search under CIK 101829 (approximate)"
+   },
+   {
     "term": "Bucyrus",
     "first_seen": "2010-01-28",
     "note": "the mining-equipment maker Caterpillar agreed to acquire on 2010-11-15 (completed 2011-07-08); first in a filing under Caterpillar's CIK in the transcript 8-K of its Q4 2009 call (accepted 2010-01-28 13:42 ET, during the session), EDGAR full-text search"
