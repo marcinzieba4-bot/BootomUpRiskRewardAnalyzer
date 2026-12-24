@@ -6124,7 +6124,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-24:* 150 weekly dates, 2024-02-07 to 2026-12-18, 840 refused (every date before 2024-02-07). CHEAP 1, FAIR 57, RICH 92.
 <!-- PLTR notes end -->
 <!-- MRVL notes start -->
-  MRVL (in progress)
+  MRVL (Marvell Technology Group Ltd., CIK 1058057, hundred-and-seventy-eighth ticker): 2008-2009, 105 weekly dates (2008-01-04 to 2009-12-31), none refused. `gen_mrvl.py`, `build_mrvl.py`, own rule-T thresholds.
+  The fiscal year ends on a Saturday near January 31 (fiscal 2008 ended 2008-02-02). Closes as traded; 64 quarterly highs and lows in the 10-Ks of FY2002-FY2009 agree within 0.05%. Both splits (2004, 2006) precede every per-share figure used.
+  EPS is GAAP (the company's non-GAAP figures also leave out stock compensation and amortization). The FY2007 10-K, late after the option review, restates the past: FY2004 is a loss and takes the years before it, FY2005 $0.11 and FY2006 $0.32 stand,
+  FY2007 and FY2008 are losses and gaps. $0.32 anchors all dates to February 2009, FY2009's $0.23 those from 2009-03-06.
+  Four 8-Ks guide the next quarter's revenue (2008-11-03 in stated growth, 2009-01-22, 2009-06-22 and 2009-10-26 in dollars); outlooks given on calls are not guides, sentences in 10-Qs and 10-Ks are display only.
+  The 8-K of 2009-06-09 puts a $72M settlement into Q1 FY10 from its own day (`print_revisions`). Signals: the AMD and NVDA set, GAAP margins, start-up years in rule T. DURABLE: the 10-Ks call the industry cyclical. No dividend.
+  CHEAP 94, FAIR 6, RICH 5 (December 2009); BUY 100. BULL grows EPS 190.9% a year to February 2009 (FY2005 to FY2006, the only change). A history from FY2006 moves 44 classes, a three-year window 39, BULL at BASE's rate 39, FY2007 at a derived $0.09 27.
 <!-- MRVL notes end -->
 <!-- ASML notes start -->
   ASML (in progress)
