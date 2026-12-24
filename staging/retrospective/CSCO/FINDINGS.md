@@ -1,4 +1,4 @@
-# CSCO 2008-2021: findings (HINDSIGHT — hypotheses, never inputs)
+# CSCO 2008-2026: findings (HINDSIGHT — hypotheses, never inputs)
 
 ## 2008-2009
 
@@ -194,3 +194,113 @@ What the tables suggest (to test on other tickers and periods, never rules for t
 - **Agreement across the robustness lines added nothing:** RICH on every line -13.8pp, on some lines only -13.6pp.
 
 The sample is one company in one stretch that holds the 2020 crash and rebound, with overlapping two-year windows: 209 rows are a handful of independent observations.
+
+## 2022-2026
+
+Computed on 2026-12-24 from `outcome.json` (closes to 2026-12-23), after all 259 models were built, validated (`retro_tool run`, controls, leak, forward-reference and self-text scans) and firewalled at 29 cutoffs, and
+after the README section was committed. The two-year window has closed for 155 dates (to 2024-12-20), the one-year window for 207 (to 2025-12-19); the rest is open. Tables:
+`python3 retro/generators/csco/findings_tables_2226.py`.
+
+| dates | n | 1y closed | median 1y total return | median 1y excess | 2y closed | median 2y excess | median 2y total return | 2y beat SPY | cleared 2y hurdle | median to avg price m12-m24 | call_check hit | landings |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| all | 259 | 207 | +24.3 | +10.2 | 155 | -13.9 | +36.5 | 58 | 91 | +15.2 | 72 | BASE 74, BULL 26, XBULL 55 |
+| CHEAP | 1 | 1 | +11.2 | -31.5 | 1 | -25.6 | +44.7 | 0 | 1 | +22.6 | 1 | BULL 1 |
+| FAIR | 50 | 46 | +4.8 | -25.8 | 46 | -14.2 | +36.0 | 5 | 31 | +15.3 | 22 | BASE 36, BULL 5, XBULL 5 |
+| RICH | 208 | 160 | +28.2 | +14.8 | 108 | -10.2 | +38.8 | 53 | 59 | +14.4 | 49 | BASE 38, BULL 20, XBULL 50 |
+| ACCUMULATE | 26 | 25 | +6.1 | -25.3 | 25 | -8.8 | +39.1 | 4 | 21 | +17.1 | 15 | BASE 16, BULL 5, XBULL 4 |
+| AVOID | 188 | 140 | +31.6 | +15.6 | 88 | -14.8 | +36.7 | 42 | 45 | +12.8 | 43 | BASE 30, BULL 16, XBULL 42 |
+| WATCHLIST | 45 | 42 | +18.9 | -6.8 | 42 | -14.2 | +35.5 | 12 | 25 | +13.3 | 14 | BASE 28, BULL 5, XBULL 9 |
+| 2022 | 52 | 52 | +10.9 | +4.8 | 52 | -24.4 | +12.5 | 0 | 7 | +6.6 | 39 | BASE 41, BULL 11 |
+| 2023 | 52 | 52 | +1.6 | -28.9 | 52 | -13.3 | +35.2 | 7 | 33 | +11.5 | 33 | BASE 33, BULL 12, XBULL 7 |
+| 2024 | 52 | 52 | +34.0 | +18.1 | 51 | +63.3 | +101.8 | 51 | 51 | +66.7 | 0 | BULL 3, XBULL 48 |
+| 2025 | 52 | 51 | +57.6 | +39.5 | 0 | — | — | 0 | 0 | — | 0 | — |
+| 2026 | 51 | 0 | — | — | 0 | — | — | 0 | 0 | — | 0 | — |
+| FY22 guide $2.80-2.875 | 32 | 32 | -2.7 | +2.7 | 32 | -23.7 | +1.3 | 0 | 0 | +1.2 | 26 | BASE 32 |
+| FY23 guide $2.695-2.955 | 52 | 52 | +4.8 | -16.7 | 52 | -18.0 | +32.8 | 0 | 27 | +9.5 | 39 | BASE 35, BULL 17 |
+| FY24 guide $3.255, $3.025 | 26 | 26 | +16.6 | -16.5 | 26 | -4.7 | +49.8 | 13 | 19 | +25.9 | 7 | BASE 7, BULL 9, XBULL 10 |
+| FY24 guide $2.67, $2.485 | 26 | 26 | +36.5 | +20.1 | 26 | +84.3 | +125.6 | 26 | 26 | +55.0 | 0 | XBULL 26 |
+| FY25 guide $1.99-2.555 | 52 | 52 | +36.3 | +19.3 | 19 | +80.4 | +107.4 | 19 | 19 | +73.0 | 0 | XBULL 19 |
+| FY26 guide $2.85-3.185 | 52 | 19 | +61.2 | +43.5 | 0 | — | — | 0 | 0 | — | 0 | — |
+| FY27 guide $4.03, $4.41 | 19 | 0 | — | — | 0 | — | — | 0 | 0 | — | 0 | — |
+| BASE on a range below zero, FY24-FY25 | 52 | 52 | +29.7 | +15.6 | 52 | +58.7 | +94.7 | 52 | 52 | +55.0 | 2 | BULL 3, XBULL 49 |
+| RICH after the last FAIR of 2023 | 150 | 105 | +36.8 | +20.4 | 53 | +63.2 | +97.0 | 53 | 53 | +66.6 | 0 | BULL 3, XBULL 50 |
+| up to 40% above the floor | 122 | 121 | +16.4 | -5.0 | 121 | -14.3 | +36.0 | 39 | 72 | +15.0 | 57 | BASE 60, BULL 25, XBULL 36 |
+| 40-80% above the floor | 97 | 74 | +36.8 | +20.3 | 24 | -16.9 | -1.9 | 9 | 9 | -6.3 | 15 | BASE 14, BULL 1, XBULL 9 |
+| more than 80% above the floor | 40 | 12 | +33.1 | +14.2 | 10 | +75.2 | +112.2 | 10 | 10 | +73.5 | 0 | XBULL 10 |
+| robustness block: 1 price state | 166 | 125 | +34.0 | +18.0 | 73 | +40.4 | +69.5 | 45 | 45 | +47.0 | 28 | BASE 17, BULL 11, XBULL 45 |
+| robustness block: 2 price states | 37 | 29 | +12.6 | -5.0 | 29 | -22.8 | +22.5 | 0 | 10 | +10.6 | 23 | BASE 19, BULL 10 |
+| robustness block: 3 price states | 56 | 53 | +6.1 | -19.2 | 53 | -8.5 | +36.2 | 13 | 36 | +15.4 | 21 | BASE 38, BULL 5, XBULL 10 |
+| RICH on every robustness line | 166 | 125 | +34.0 | +18.0 | 73 | +40.4 | +69.5 | 45 | 45 | +47.0 | 28 | BASE 17, BULL 11, XBULL 45 |
+| RICH on some lines only | 42 | 35 | +18.2 | -3.4 | 35 | -21.6 | +25.1 | 8 | 14 | +10.7 | 21 | BASE 21, BULL 9, XBULL 5 |
+
+What the tables suggest (to test on other tickers and periods, never rules for this archive):
+- **One label, two opposite results.** RICH in 2022 was mostly right: its 41 dates trailed SPY by a median 24.3pp and none beat it. RICH in 2024 was the most costly error of the series: all 51 scored dates beat SPY, by a
+  median 63.3pp, and all cleared the 15%/yr hurdle. The median over the range (-10.2pp for RICH) hides both.
+- **The FY2024 guide cuts set the trap.** From November 2023 to November 2024 the quarter guides were below zero while customers used up their stock, and the GAAP EPS guide fell from $3.26 to $1.99, partly from Splunk's amortization.
+  Low EPS made the multiple look high: from August 2024, 22-29x, the 94th-100th percentile. The 52 dates returned a median +94.7% over two years, all ahead of SPY, as the 52 dates on falling guides in 2016-2017 did (2020's 65 did not).
+- **RICH after December 2023 has been wrong so far.** Of its 150 dates, the 53 with a closed two-year window all beat SPY (median +63.2pp); the 105 with a closed year returned a median +36.8%. The dates of 2026 have no closed window.
+- **FAIR was near its band but behind the market:** 46 scored, median -14.2pp against SPY and +36.0% total; 5 beat SPY, 31 cleared the hurdle.
+- **The one CHEAP date** (2023-10-27) returned +44.7% over two years and trailed SPY by 25.6pp.
+- **The distance above the floor did not rank the dates here:** the ten scored dates more than 80% above it did best (+112.2%), those 40-80% above it worst (-1.9%); in 2018-2021 it ranked them the other way.
+- **Agreement across the robustness lines meant more certainty, not more accuracy:** RICH on every line was right on 28 of 73.
+
+The sample is one company in one stretch that ends in an AI-led rerating, with overlapping two-year windows: 155 scored rows are a handful of independent observations.
+
+## Across 2008-2026
+
+990 weekly dates, 2008-01-04 to 2026-12-18; 886 have a closed two-year window (to 2024-12-20). Numbers: `python3 retro/tools/all_years_summary.py CSCO`; the three tables are its `--tables` output, and `--check` proves they match the archive.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 354 | 177 (50%) | 53% | +18.7% | -4.1 | 42% |
+| FAIR | 149 | 49 (33%) | 42% | +42.7% | +14.6 | 61% |
+| RICH | 383 | 210 (55%) | 47% | +18.0% | -3.5 | 40% |
+| All | 886 | 436 (49%) |  | +22.7% | -2.5 | 45% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 15.17-26.75 | 52/0/0 | +2.5% | +7.9 | 2 | 37 of 52 |
+| 2009 | 14.18-24.17 | 53/0/0 | -19.1% | -48.8 | 2 | 2 of 53 |
+| 2010 | 19.07-27.47 | 50/2/0 | -19.2% | -45.0 | 0 | 0 of 52 |
+| 2011 | 14.93-22.05 | 52/0/0 | +29.5% | +2.6 | 23 | 31 of 52 |
+| 2012 | 15.69-21.15 | 52/0/0 | +39.2% | -4.0 | 34 | 34 of 52 |
+| 2013 | 20.24-26.19 | 53/0/0 | +31.4% | -1.0 | 25 | 32 of 53 |
+| 2014 | 21.35-28.35 | 31/13/7 | +26.6% | +12.6 | 10 | 30 of 51 |
+| 2015 | 25.52-29.61 | 4/17/32 | +24.0% | +2.3 | 13 | 32 of 53 |
+| 2016 | 22.89-31.83 | 6/35/11 | +60.4% | +24.9 | 52 | 6 of 52 |
+| 2017 | 30.07-38.55 | 0/20/32 | +58.5% | +36.9 | 46 | 0 of 52 |
+| 2018 | 39.53-48.65 | 0/0/52 | +2.6% | -10.4 | 0 | 46 of 52 |
+| 2019 | 42.92-57.95 | 0/0/52 | +7.2% | -42.8 | 6 | 46 of 52 |
+| 2020 | 35.60-49.02 | 0/16/37 | +18.6% | -13.6 | 10 | 38 of 53 |
+| 2021 | 44.58-63.37 | 0/0/52 | +0.6% | -1.7 | 0 | 30 of 52 |
+| 2022 | 40.00-61.36 | 0/11/41 | +12.5% | -24.4 | 7 | 39 of 52 |
+| 2023 | 46.25-57.84 | 1/35/16 | +35.2% | -13.3 | 33 | 33 of 52 |
+| 2024 | 45.47-59.89 | 0/0/51 | +101.8% | +63.3 | 51 | 0 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 340 | +18.7% | -4.0 | 42% |
+| tier ACCUMULATE | 53 | +37.6% | -5.7 | 40% |
+| tier WATCHLIST | 130 | +49.3% | +18.6 | 67% |
+| tier AVOID | 363 | +16.6% | -3.6 | 40% |
+| price below the EPP floor | 210 | +27.4% | -1.6 | 45% |
+| price above the EPP floor | 676 | +22.1% | -3.0 | 45% |
+| CHEAP on the highest EPS of the history | 240 | +20.9% | -0.7 | 49% |
+| CHEAP on a lower EPS | 114 | +15.7% | -27.2 | 28% |
+| label holds in every robustness variant | 570 | +16.6% | -4.0 | 41% |
+| label changes in some variant | 316 | +32.4% | +0.8 | 52% |
+
+What the whole series suggests (hindsight; to test on other tickers, never inputs):
+- **The labels did not beat a fixed call by much.** 436 of 886 calls were right (49%). CHEAP was right on 50% of its dates, where the same call on every date would have been right on 53%; FAIR on 33% against 42%; RICH on 55% against 47%. Only
+  RICH added something, and it owes that to 2018-2022.
+- **RICH and CHEAP came in long blocks.** CHEAP held almost without a break to mid-2014 and RICH on most dates from 2018. Each block holds years where the call worked (CHEAP 2008 and 2011-2013, RICH 2018-2020 and 2022) and a year where it failed on
+  nearly every date (CHEAP 2009 and 2010, RICH 2017 and 2024). A block of one label is a few bets, not hundreds.
+- **Within a year, cheaper dates did better.** Entry price ranked the two-year return the right way in all 17 years, the P/E percentile and the distance to the floor in 16; across all years together each is close to zero (-0.03, -0.14,
+  -0.17). The signals say when in a year to buy, not in which year. Overlapping windows inside one year make part of this automatic.
+- **2024 is the year they all failed:** the P/E percentile, the floor gap, Ratio B and the adjusted gap all ranked it the wrong way round, on EPS guides cut by customers' stock and Splunk's costs.
+- **CHEAP on peak EPS was better than CHEAP on reduced EPS** (median -0.7pp against SPY and 142 of 240 right; on a lower EPS -27.2pp and 35 of 114): the weakest are the 51 on FY2009's $1.05 (August 2009 to August 2010; -45.9pp, none right).
+  The 53 on FY2011's $1.17 were right on 25.
+- **The proxy composite was no help:** the right sign in 6 of 17 years.
+- **Not yet scored over two years:** the 52 dates of 2024-12-27 to 2025-12-19, all RICH, returned a median +57.6% in their first year, and all 52 beat SPY. On the last date, 2026-12-18, the call is RICH, tier AVOID, at $130.97.
+
+One company, 17 scored years, overlapping windows and a method whose builder knew the outcome of most of them: hypotheses only.

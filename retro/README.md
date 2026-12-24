@@ -111700,7 +111700,8 @@ Controls and checks (before any outcome):
   dollars, a later revision of every earlier print and a later vintage's words on AI. The controls are the positive check.
 
 Seen in the build (method behaviour, not tuned):
-- **RICH on 208 dates, FAIR on 50, CHEAP on 1 (2023-10-27); legacy tier AVOID on 188, WATCHLIST on 45, ACCUMULATE on 26.** The robustness block keeps one price state on 176 dates, two on 78 and three on 5. **On the
+- **RICH on 208 dates, FAIR on 50, CHEAP on 1 (2023-10-27); legacy tier AVOID on 188, WATCHLIST on 45, ACCUMULATE on 26.** The robustness block keeps one price state on 166 dates, two on 37
+  and three on 56. **On the
   last date, 2026-12-18, RICH and AVOID:** $130.97 is 29.7x FY27E's $4.41, the 98th percentile of a 19.2x median, 98% above the $66.15 floor; every line of its robustness block says the same.
 - **FY22E $2.80-2.875** (32 dates; FAIR 6, RICH 26): $42.60-61.36 is 15.2-21.7x, the 33rd-98th percentile of a 16.1-16.3x median. BASE -0.5 to +8.2%/yr.
 - **FY23E $2.695-2.955** (52 dates; FAIR 25, RICH 27): 14.2-18.4x, the 22nd-79th percentile. BASE +5.6 to +17.8%/yr.
