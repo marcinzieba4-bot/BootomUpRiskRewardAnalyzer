@@ -104022,7 +104022,8 @@ How far each call moves the classes (`sens_rtx_2010.py`; no outcome consulted):
 release's year-ago quarter, and that each Q4 release's restated year equals the 10-K's. Controls: 90, none changes an earlier date, none inert. `leak_scan --show 9999`: 2 hits in 115,054 pairs, both read: the vintages' common sentence on the EPS basis, no fact; positive control 209 of 209.
 `forward_refs`: 0 in 77 facts. `selftext`: 2 misses, both the unit "USD". Models of each vintage were read by eye.
 
-**Firewall:** run after this section is committed.
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). At all 30 cutoffs above 0 files changed and 0 models hold planted text, with 105 models before the first and 314 before the last. The plants now
+cover the new fields (`carrier_name`, `shares_from`, `restates`, `revenue_note`, `cloud_reading`). Positive controls: a print planted on 2012-06-05 reaches 2012-06-08 and not 2012-06-01, and the same print citing a source dated after AS_OF is refused.
 
 **Judgement calls that could carry hindsight.** The session knew that Goodrich closed, that the shares fell in August 2011 and rose through 2013.
 - The signals, as in 2008-2009 (110 classes at BEAR, 124 at XBULL): most classes of this range rest on them.
