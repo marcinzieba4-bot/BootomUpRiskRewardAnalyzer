@@ -1,4 +1,4 @@
-# SIE: findings (HINDSIGHT), 2008-2009 first, 2010-2013 and 2014 below
+# SIE: findings (HINDSIGHT), 2008-2009 first, 2010-2013, 2014 and 2008-2014 as a whole below
 
 **Everything below is hindsight.** It was written after the 105 models were built, validated, firewalled, committed and pushed (retro/README.md, "SIE"). These are hypotheses
 for the live model, to be tested on other tickers and periods. None may feed `retro/facts/SIE.json`, `retro/build_sie.py`, the engine or any rule of any ticker (CLAUDE.md, "Tickers are
@@ -214,3 +214,55 @@ The share stood between €90.62 and €100.55 on every date. Over two years, di
 1y range -3.7 17.7 excess 2y -19.1 -3.9
 
 worst drawdown -25.8 on every date
+
+# SIE across 2008-2014 (HINDSIGHT)
+
+**Everything below is hindsight:** labels, never inputs to any model, fact sheet or rule. `python3 retro/tools/all_years_summary.py SIE` prints the numbers, `--check` proves the tables. SPY is in dollars, the share in euros.
+
+**What is missing.** The series has 343 weekly dates, 2008-01-04 to 2014-07-25, none refused before that day. **It stops there:** no source that this archive may use holds the company's releases from Q3 FY2014 on (`GATE.md`). Nothing below says anything about Siemens after July 2014, except the prices that score the last dates.
+
+**The calls beat a coin, the share did not beat the index.** 240 of 343 were right (70%), but only 117 dates beat SPY (34%).
+
+- **CHEAP** was right on 152 of 241 dates (63%), where CHEAP on every date would have been right on 47%. Its median return was +30.8%, 2.4 points behind SPY. The weak year is 2011: 52 CHEAP dates, 17 right, none ahead of SPY.
+- **RICH** was right on 81 of 92 (88%, against 52% for every date), with a median of +3.5%. 73 of the 92 stand in two stretches, 2010 and the first half of 2014.
+- **FAIR** has 10 dates, all in 2013: too few to judge.
+
+**What ranked the returns.** A lower entry price, P/E percentile, distance to the EPP floor and Ratio B each went with a better return in all seven years. The proxy composite, the reading of the business itself, had the right sign in 3 and the wrong one in 4. Hypothesis: for this stock the price paid carried
+the information, not the state of the business.
+
+**The panic floor worked in the crisis, less so later.** The price stood below the EPP floor on 121 dates, and 104 of the calls on them were right. In 2008-2009, 52 of 54 beat SPY; from 2010 on, 19 of 67 did.
+
+**Robustness hardly helped.** Labels that held in every variant were right on 72%, those that changed in some variant on 68%.
+
+**What to take from it (hypotheses, to be tested elsewhere):** treat a price under the EPP floor in a market-wide fall as the strongest entry signal here; take RICH as a warning about the next two years, not longer (over three years 26 of the 29 dates of 2014 beat SPY). Seven years hold about one crisis, one recovery and
+one flat stretch, not 343 observations.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 241 | 152 (63%) | 47% | +30.8% | -2.4 | 44% |
+| FAIR | 10 | 7 (70%) | 50% | +16.6% | -8.9 | 0% |
+| RICH | 92 | 81 (88%) | 52% | +3.5% | -14.9 | 11% |
+| All | 343 | 240 (70%) |  | +20.1% | -6.3 | 34% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 39.98-103.30 | 52/0/0 | +8.4% | +20.1 | 12 | 41 of 52 |
+| 2009 | 38.49-66.56 | 48/0/5 | +77.0% | +34.2 | 34 | 45 of 53 |
+| 2010 | 61.67-94.78 | 8/0/44 | +3.0% | -23.0 | 1 | 38 of 52 |
+| 2011 | 64.96-99.38 | 52/0/0 | -1.4% | -25.6 | 17 | 17 of 52 |
+| 2012 | 64.85-82.47 | 52/0/0 | +38.8% | -3.5 | 37 | 37 of 52 |
+| 2013 | 76.14-100.25 | 29/10/14 | +24.8% | -8.2 | 12 | 33 of 53 |
+| 2014 | 90.62-100.55 | 0/0/29 | +1.1% | -11.3 | 0 | 29 of 29 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 181 | +37.3% | -2.8 | 45% |
+| tier ACCUMULATE | 60 | +18.9% | -2.3 | 43% |
+| tier WATCHLIST | 10 | +10.2% | -11.8 | 0% |
+| tier AVOID | 92 | +3.5% | -14.9 | 11% |
+| price below the EPP floor | 121 | +47.7% | +6.7 | 59% |
+| price above the EPP floor | 222 | +4.2% | -12.4 | 21% |
+| CHEAP on the highest EPS of the history | 176 | +22.8% | +1.5 | 53% |
+| CHEAP on a lower EPS | 65 | +32.9% | -5.0 | 22% |
+| label holds in every robustness variant | 185 | +34.2% | -3.6 | 44% |
+| label changes in some variant | 158 | +8.6% | -8.1 | 22% |
