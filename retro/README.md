@@ -110618,10 +110618,13 @@ Controls and checks (before any outcome):
 - **Controls** (231 dates from August 2013, in memory): 41, each changes dates from its publication on; none changes an earlier one.
 - **Leak scan:** 9 hits in 120,235 pairs, no leak: each is that day's close or a 52-week high or low ($21.91, $22.71, $28.35, $29.66, $22.43). Positive control
   208 of 208. **Forward references:** 2, the release's own words on "the second quarter of fiscal 2016". **Self-text scan:** 0 misses in 774 tokens.
-- **Read by eye:** the facts or report of 2014-01-10, 2014-02-28, 2015-09-11, 2016-03-04 and 2017-12-29.
+- **Read by eye:** the facts or report of 2014-01-10, 2014-02-28, 2015-01-02, 2015-09-11, 2015-11-13, 2016-03-04, 2016-12-09 and
+  2017-12-29.
 - **Regression:** the 314 earlier models and a regenerated fact sheet are byte-identical; shared code changed only in the CSCO entries of the firewall
   tool and the three terms.
-- **Firewall:** run after the models and this section are committed, before any outcome, at the 26 cutoffs above.
+- **Firewall** (run after the models and this section were committed and pushed, before any outcome): it passes at all 26 cutoffs above (every print,
+  vintage and 10-Q date of the range, its first day, the three themes' live dates and 2018-01-01; 314 to 522 dates each), 0 files changed and no
+  planted text. The plants now also cover a release's revenue range and a later vintage's words on the 2015 themes. The controls are the positive check.
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP on 41 dates, FAIR on 85, RICH on 82; legacy tier BUY on 35, ACCUMULATE on 17, WATCHLIST on 74, AVOID on 82.** The robustness block keeps one price
