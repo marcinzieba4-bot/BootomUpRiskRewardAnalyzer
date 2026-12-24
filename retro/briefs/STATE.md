@@ -31,7 +31,7 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | LRCX | 2014-2017 | session_01XUZFMmoEZej2rYCe39dkCX | 12-24 11:07 | merged: 208 dates, CHEAP 28, FAIR 24, RICH 156 (five-year window 130, FY2009 as a new start 79, one-quarter guide capped at 20% 43) |
 | ORCL | 2014-2017 | session_01XUZFMnD8EpZqbSyFeTb5Wg | 12-24 11:08 | merged: 209 dates, RICH 170, CHEAP 29, FAIR 10 (non-GAAP EPS 139, signals at XBULL 133, five-year window 39) |
 | NOW | 2022-2026 | session_01XUZFMnCY2XiskEyJBRVtfi | 12-24 11:09 | running |
-| SAP | 2014-2017 | session_01XUZFMid2KHiMwoKBvMxuRN | 12-24 11:09 | running |
+| SAP | 2014-2017 | session_01XUZFMid2KHiMwoKBvMxuRN | 12-24 11:09 | merged: 208 dates, RICH 150, FAIR 42, CHEAP 16 (non-IFRS EPS 99, litigation out 60, five-year window 43) |
 | CSCO | 2018-2021 | session_01XUZFMhr3sK5Wm23hTzY5GT | 12-24 11:28 | running |
 | ORCL | 2018-2021 | session_01XUZFMkGaYgGvwtNhTz8xio | 12-24 11:28 | running |
 | INTU | 2018-2021 | session_01XUZFMhd8VKecYFJRCWv159 | 12-24 11:29 | running |
