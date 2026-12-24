@@ -5085,6 +5085,30 @@
     "note": "a Rheinmetall division (RHM 2018-2021): absent from the report on 3Q/2020 (2020-11-06), first in the press release of 2021-02-05 ('Materials & Trade'), so approx"
    },
    {
+    "term": "Expal Systems",
+    "first_seen": "2022-11-13",
+    "approx": true,
+    "note": "the Spanish ammunition maker Rheinmetall bought (RHM 2022-2026): first in its ad hoc release of 2022-11-13, a Sunday, so approx"
+   },
+   {
+    "term": "Loc Performance",
+    "first_seen": "2024-08-13",
+    "approx": true,
+    "note": "the U.S. vehicle specialist Rheinmetall bought (RHM 2022-2026): first in its ad hoc release of 2024-08-13, so approx"
+   },
+   {
+    "term": "Naval Vessels Lürssen",
+    "first_seen": "2025-09-14",
+    "approx": true,
+    "note": "the shipyard group Rheinmetall bought (RHM 2022-2026): first in its ad hoc release of 2025-09-14; the company existed under the name before, so approx"
+   },
+   {
+    "term": "AEQUITA",
+    "first_seen": "2026-06-03",
+    "approx": true,
+    "note": "the buyer of Rheinmetall's civil business (RHM 2022-2026): first in its ad hoc release of 2026-06-03; the company existed before, so approx"
+   },
+   {
     "term": "GLOBALFOUNDRIES",
     "first_seen": "2009-03-05",
     "note": "AMD's manufacturing joint venture with ATIC (formed as The Foundry Company); first in an AMD filing in its 8-K of 2009-03-05 (Items 1.01, 2.01, 3.02, accepted 15:33 ET, during the session), EDGAR full-text search under CIK 2488 (later hits: the Q1 2009 release of 2009-04-21); no model of any other ticker contains the word"

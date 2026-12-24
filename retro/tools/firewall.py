@@ -9221,9 +9221,11 @@ try:
             w[k] = {**{y: x for y in v0[k]}, str(y0): x}
         w["operating_margin"] = {"by_year": {y: 0.1 for y in w["eps_normalized"]}, "note": "PLANTED"}      # (RHM 2014-2017)
         w["ev_watch"] = dict(doc="PLANTED", quote="PLANTED", view="PLANTED")      # (RHM 2018-2021)
+        w.update(civil_out=True, shares_note="PLANTED")      # (RHM 2022-2026)
         f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
-            f["guides"].append({"fy": y, "published": later, "source": last["source"], **GUIDE_PLANT, "withdrawn": ["sales", "op_margin"], "withdrawn_quote": "PLANTED"})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], **GUIDE_PLANT, "withdrawn": ["sales", "op_margin"], "withdrawn_quote": "PLANTED",
+                                "op_margin_base": 1.0, "sales_base_b": 0.02, "base_note": "PLANTED"})      # the pro forma base: (RHM 2022-2026)
         for k in ("capital_events", "strategy_events", "splits", "distributions"):
             f.setdefault(k, []).append({"published": later, "effective": later, "source": last["source"], "ratio": 9.0, "text": "PLANTED", "note": "PLANTED"})
     # </RHM firewall block>

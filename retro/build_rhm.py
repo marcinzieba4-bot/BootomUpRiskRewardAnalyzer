@@ -26,6 +26,10 @@ The method r2 inputs map as follows (retro/README.md, "RHM"):
     leaves out stays None and scores BASE,
   - an outlook the company gives up is void for the fields it names (`withdrawn`, the LOW, AAPL and SHW rule), and an outlook measured from a pro forma
     year steps from that stated base (`sales_base_b`, `op_margin_base`, the ACN FY19 rule),
+  - from the Annual Report 2021 EPS is from continuing operations where a report prints it (from 2020 on), diluted from 2023, each year from the latest annual
+    report (the LOW and UNP rule); the pistons (2022) and the civil business (2026) leave as seams,
+  - from the Annual Report 2025 no report gives an Automotive figure (`civil_out`, `no_automotive`): the signal is n/r and scores BASE, and the engine's
+    sentences speak of defence alone,
   - price rows without volume (days Xetra was closed) are dropped (the RHO reading).
 
 Output goes to staging/retrospective/RHM until the series is added to the archive (--out archive/retrospective/RHM).
@@ -35,6 +39,7 @@ Usage
   python3 retro/build_rhm.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_rhm.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_rhm.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_rhm.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RHM/20*/ --no-index
 """
 import argparse
@@ -62,7 +67,7 @@ ENGINE_THRESHOLDS = {"defence_ebit": (-23, -4, 14, 26), "auto_ebit": (-51, -23, 
 RULE_T_KEYS = {"defence_ebit": 1, "auto_ebit": 1, "sales": 1, "ebit_margin": 10, "defence_backlog": 1}      # rounding unit; higher is better
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "less_source", "release", "release_time", "raw", "sales_b", "sales_pct", "df_pct", "au_pct",
               "bl_pct", "ebit_margin", "ebit_margin_bp", "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior", "eps_how", "shares_m",
-              "shares_basis", "lc_pct", "lc_note", "factors_note", "next_print", "fy_actual"}
+              "shares_basis", "lc_pct", "lc_note", "factors_note", "next_print", "fy_actual", "no_automotive"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "sales_b", "sales_growth", "sales_quote", "sales_word", "sales_range_b", "sales_growth_range",
               "sales_growth_stated", "op_margin", "op_margin_quote", "op_margin_range", "op_margin_base", "sales_base_b", "base_note", "withdrawn", "withdrawn_quote"}
 FLOWS = ("sales_m", "ebit_m", "ebt_m", "net_m", "df_sales_m", "df_ebit_m", "au_sales_m", "au_ebit_m")
@@ -117,7 +122,7 @@ def check_print(p):
     r = p["raw"]
     for k in FLOWS:                                     # the quarter is the reported period less the one before it, this year and last
         if r[k] is None:                                # a release before the annual report leaves this figure out
-            assert "fy_actual" in p and r["period"][k] is None and r["less"][k] is None, (p["quarter"], k)
+            assert ("fy_actual" in p or ("no_automotive" in p and k.startswith("au_"))) and r["period"][k] is None and (not r["less"] or r["less"][k] is None), (p["quarter"], k)
             continue
         assert r[k] == [r["period"][k][i] - (r["less"][k][i] if r["less"] else 0.0) for i in (0, 1)], (p["quarter"], k)
     # growth over a year-ago loss is measured on the loss's absolute value (the CAT rule)
@@ -135,7 +140,7 @@ def check_price_basis(facts, px, as_of):
     """The closes must give the yearly high, low and last close that the reports public on AS_OF print for the ordinary share."""
     pb = facts["price_basis"]
     done = {"RM2": ["2003"], "RM9": ["2003", "2004", "2005", "2006", "2007"], "RM14": list(pb["yearly_close_high_low_last"])}
-    later = [facts[k] for k in ("price_basis_2010_2013", "price_basis_2014_2017", "price_basis_2018_2021") if k in facts]
+    later = [facts[k] for k in ("price_basis_2010_2013", "price_basis_2014_2017", "price_basis_2018_2021", "price_basis_2022_2026") if k in facts]
     for sid, ys, table in [(s, done[s], pb) for s in pb["sources"]] + [(s, ys, x) for x in later for s, ys in x["sources"].items()]:
         if facts["sources"][sid]["published"] > as_of:
             continue
@@ -261,7 +266,7 @@ def build(as_of, facts, raw, spx, engine, out):
         left = [fields[x][1] for x in void[-1]["withdrawn"] if not [g for g in since(x) if fields[x][0] in g]]
         if left:
             guide_text += f". The {void[-1]['doc']}: '{void[-1]['withdrawn_quote']}', so no earlier figure for {' or '.join(left)} stands"
-    plans = [e for e in facts.get("strategy_events", []) if h["published"] <= e["published"] <= as_of]      # since the annual report: text only
+    plans = [e for e in facts.get("strategy_events", []) if h["published"] <= e["published"] <= as_of < e.get("until", "9999")]      # since the annual report, or until the report that replaces it: text only
     if plans:
         guide_text += f". Rheinmetall {plans[-1]['text']}"
     mg = [g for g in since("op_margin") if "op_margin" in g]   # an operating margin in numbers: the guided step from the last full year's (the last numeric one stands)
@@ -347,6 +352,18 @@ def build(as_of, facts, raw, spx, engine, out):
         old = "pre-tax margin {L['pretax_margin']:.2f}% ({L['pretax_margin_bp']:+.1f}bp)"
         assert engine.count(old) == 1
         engine = engine.replace(old, "pre-tax margin n/r")
+    if h.get("civil_out"):                                          # the civil business is for sale and in no report's figures: the sentences speak of defence alone
+        prev = (before["df_pct"], before["quarter"])
+        key_tail = "The car parts business is\n  for sale, so nothing stands beside the defence budgets and the orders billed."
+        for a, b in (("_pr_move = f\"Automotive EBIT growth went from {_now(PREV_AU[0], '%')} ({PREV_AU[1]}) to {_now(L['au_pct'], '%')} ({L['quarter']})\"",
+                      "_pr_move = f\"Defence EBIT growth went from {_now(PREV_DF[0], '%')} ({PREV_DF[1]}) to {_now(L['df_pct'], '%')} ({L['quarter']})\""),
+                     ("# the sector whose market moves with the economy in the text", "# the one sector left in the reports"),
+                     ("the bear case needs Defence EBIT ({_now(L['df_pct'], '%')} now) to fall as well.", "the bear case needs Defence EBIT to fall."),
+                     ("A defence and automotive group with a", "A defence group with a"),
+                     ("the next read on Automotive EBIT ({_now(L['au_pct'], '%')} now) and the forecast", "the next read on Defence EBIT ({_now(L['df_pct'], '%')} now) and the forecast"),
+                     ("plant utilization in Automotive against the mix of Defence orders billed", "the mix of Defence orders billed")):
+            assert engine.count(a) == 1, a
+            engine = engine.replace(a, b)
     cat3 = f"(3) The {fy_now} outlook: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "EBIT after interest") if latest["pretax_margin"] is not None else f"(4) Pre-tax margin — not in the {latest['quarter']} release: EBIT after interest"
@@ -431,7 +448,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # {h["revenue_label"]}, EUR bn
-SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # weighted average, both classes to 2005, millions
+SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # {h.get("shares_note", "weighted average, both classes to 2005, millions")}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {margin_from}   # {margin_from_note}
 CHECK_PRETAX_MARGIN = {h["prev_fy_pretax_margin"]}   # {"the same" if not margin_guided else "pre-tax margin, " + h["prev_fy_pretax_margin_note"]}, for the EPS check
@@ -441,7 +458,7 @@ VOL_DIVIDEND  = CONS_DIVIDEND
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} outlook ──
 LATEST          = {R({k: latest.get(k) for k in latest_keys})}
-PREV_AU         = {R(prev)}
+{"PREV_DF" if h.get("civil_out") else "PREV_AU"}         = {R(prev)}
 EPP_TODAY_EPS   = {round(eps_now, 4)}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_kind}
