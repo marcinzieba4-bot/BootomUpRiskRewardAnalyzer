@@ -38,7 +38,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ORLY | 2014-2017 | session_01XUZFMmFT7V9UnAc4yaBEaf | 12-24 02:33 | merged 12-24: 208 dates, RICH 167, CHEAP 32, FAIR 9 |
 | BA | 2014-2017 | session_01XUZFMmcfKWSH2rcbk7wptD | 12-24 02:37 | merged 12-24: 208 dates, RICH 133, FAIR 70, CHEAP 5 |
 | RTX | 2014-2017 | session_01XUZFMko8LeNVXVxZuCtgLa | 12-24 02:41 | running |
-| SIE | 2014-2017 | session_01XUZFMheRNay5bezWVWtc1q | 12-24 02:50 | running |
+| SIE | 2014-2017 | session_01XUZFMheRNay5bezWVWtc1q | 12-24 02:50 | merged 12-24: 29 dates (to 2014-07-25), RICH 29; 179 refused, no permitted source after SEC reporting ended. 2018-2021 and 2022-2026 are not opened: a source is the owner's question |
 | ORLY | 2018-2021 | session_01XUZFMkWFKeppXVCKfHwYmH | 12-24 03:02 | running |
 | ETN | 2018-2021 | session_01XUZFMmwjXVTuzePKAMfuxH | 12-24 03:07 | running |
 | BA | 2018-2021 | session_01XUZFMj1NETJaDwCJyem6Qd | 12-24 03:07 | running |
