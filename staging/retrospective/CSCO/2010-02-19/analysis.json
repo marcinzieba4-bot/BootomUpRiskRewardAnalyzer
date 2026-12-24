@@ -1,0 +1,265 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CSCO",
+ "company": "Cisco Systems, Inc.",
+ "as_of": "2010-02-19",
+ "price_date": "2010-02-19",
+ "price": 24.36,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); hardware signals with Cisco's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We design, manufacture, and sell Internet Protocol (IP)-based networking and other products related to the communications and information technology (IT) industry and provide services associated with these products and their use.' 'These markets are characterized by rapid change, converging technologies, and a migration to networking and communications solutions that offer relative advantages.' 'To the extent that an economic slowdown and reduction in capital spending adversely affect spending on Internet infrastructure, as we are currently seeing, we could experience material harm to our business, operating results, and financial condition.' (FY2009 10-K); DURABLE: no Cisco 10-K of FY2007-FY2009 calls its own business cyclical (the MU and INTC rule: the word does not appear); no theme in taxonomy_eras.json is live for a networking equipment maker on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and the slowdown words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We design, manufacture, and sell Internet Protocol (IP)-based networking and other products related to the communications and information technology (IT) industry and provide services associated with these products and their use.' 'These markets are characterized by rapid change, converging technologies, and a migration to networking and communications solutions that offer relative advantages.' 'To the extent that an economic slowdown and reduction in capital spending adversely affect spending on Internet infrastructure, as we are currently seeing, we could experience material harm to our business, operating results, and financial condition.' (FY2009 10-K); DURABLE: no Cisco 10-K of FY2007-FY2009 calls its own business cyclical (the MU and INTC rule: the word does not appear); no theme in taxonomy_eras.json is live for a networking equipment maker on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and the slowdown words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.56x; +22% to EPP floor; model-vs-market gap +0.77; conservative 2yr +14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.56,
+  "ratio_b_fmt": "0.56x",
+  "epp": 19.95,
+  "epp_gap_pct": 22.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.65,
+  "sca": -0.005,
+  "adj_composite": 2.645,
+  "market_composite": 1.88,
+  "adj_gap": 0.77,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 13.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.67,
+    "pe": 18.0,
+    "price": 12.06,
+    "desc": "EPS -19.8%/yr (worst year FY02-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.31,
+    "pe": 22.7,
+    "price": 29.74,
+    "desc": "EPS +11.5%/yr (Q2 net sales YoY + margin + buyback); P/E at its 8.6-yr median"
+   },
+   "BULL": {
+    "eps": 1.58,
+    "pe": 29.4,
+    "price": 46.45,
+    "desc": "EPS +22.8%/yr (FY02-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.94,
+    "pe": 55.0,
+    "price": 161.7,
+    "desc": "EPS +67.3%/yr (best 2-yr run FY02-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 22.1,
+   "adj_gap": 0.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.17,
+   "epp_gap_pct": 22.1,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.16,
+   "epp_gap_pct": 22.1,
+   "adj_gap": 0.33,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.51,
+   "epp_gap_pct": 22.1,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 22.1,
+   "adj_gap": 0.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 22.1,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 5.5,
+   "adj_gap": 0.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 22.1,
+   "adj_gap": 0.92,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "CSCO (retrospective, 2010-02-19) ◉ BUY — Ratio B 0.56x (50.5% downside to Bear $12.06 / +90.7% upside to Bull $46.45) | Adj composite 2.65 vs market 1.88: gap +0.77 [UNDERVALUED] | +22% above the EPP floor $19.95 (19x FY10E $1.05) | Conservative 2-yr case: +13.7% total (+6.8%/yr) | At 23.2x FY10E the 15% hurdle price $32.22 sits between the BASE and BULL cases; revenue +8.0% YoY in Q2 FY10, forward revenues +8% (Q2 FY10 net sales growth (no Q3 FY10 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "CSC4",
+   "published": "2001-09-24",
+   "filed": "filed 2001-09-24 (EDGAR gives the filing date only)",
+   "title": "Cisco FY2001 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000109581101505065/0001095811-01-505065.txt",
+   "supports": "rule T: FY1998 net sales (selected data), FY2000 against FY1999 (the statements), FY2001 year-end inventories; the FY2001 loss"
+  },
+  {
+   "id": "CSC8",
+   "published": "2005-09-19",
+   "filed": "accepted 2005-09-19 06:27 ET, before the open",
+   "title": "Cisco FY2005 10-K (exhibit 13.1, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312505187168/0001193125-05-187168.txt",
+   "supports": "the FY2001 loss (the latest filing that reports the year); rule T: FY2002 net sales, FY2004 against FY2003, FY2005 inventories"
+  },
+  {
+   "id": "CSC9",
+   "published": "2006-09-18",
+   "filed": "accepted 2006-09-18 08:32 ET, before the open",
+   "title": "Cisco FY2006 10-K (exhibit 13.1, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312506192133/0001193125-06-192133.txt",
+   "supports": "the history's FY2002, and FY2004 before the cumulative effect of an accounting change; rule T: FY2003 net sales, FY2005 against FY2004, FY2006 year-end inventories"
+  },
+  {
+   "id": "CSC10",
+   "published": "2007-09-18",
+   "filed": "accepted 2007-09-18 06:32 ET, before the open",
+   "title": "Cisco FY2007 10-K (with exhibit 13.1, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312507202552/0001193125-07-202552.txt",
+   "supports": "history vintage FY2007 (selected data: FY2003-FY2007); the 'why'; rule T: FY2004-FY2007 net sales, FY2006 and FY2007 against the year before"
+  },
+  {
+   "id": "CSC17",
+   "published": "2008-09-15",
+   "filed": "accepted 2008-09-15 06:17 ET, before the open",
+   "title": "Cisco FY2008 10-K (with exhibit 13.1, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312508195608/0001193125-08-195608.txt",
+   "supports": "history vintage FY2008 (selected data: FY2004-FY2008); the 'why'"
+  },
+  {
+   "id": "CSC26",
+   "published": "2009-09-11",
+   "filed": "accepted 2009-09-11 07:40 ET, before the open",
+   "title": "Cisco FY2009 10-K (with exhibit 13.1, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312509190326/0001193125-09-190326.txt",
+   "supports": "history vintage FY2009 (selected data: FY2005-FY2009); the 'why'"
+  },
+  {
+   "id": "CSC27",
+   "published": "2009-08-06",
+   "filed": "accepted 2009-08-05 16:12 ET, after the close: counts from 2009-08-06",
+   "title": "Cisco Q4 fiscal 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312509165404/0001193125-09-165404.txt",
+   "supports": "the Q4 FY09 print and FY2009"
+  },
+  {
+   "id": "CSC24",
+   "published": "2009-05-07",
+   "filed": "accepted 2009-05-06 16:17 ET, after the close: counts from 2009-05-07",
+   "title": "Cisco Q3 fiscal 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312509101570/0001193125-09-101570.txt",
+   "supports": "the Q3 FY09 print"
+  },
+  {
+   "id": "CSC28",
+   "published": "2009-11-05",
+   "filed": "accepted 2009-11-04 16:14 ET, after the close: counts from 2009-11-05",
+   "title": "Cisco Q1 fiscal 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312509223763/0001193125-09-223763.txt",
+   "supports": "the Q1 FY10 print"
+  },
+  {
+   "id": "CSC20",
+   "published": "2008-11-06",
+   "filed": "accepted 2008-11-05 16:14 ET, after the close: counts from 2008-11-06",
+   "title": "Cisco Q1 fiscal 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312508225857/0001193125-08-225857.txt",
+   "supports": "the Q1 FY09 print"
+  },
+  {
+   "id": "CSC29",
+   "published": "2010-02-04",
+   "filed": "accepted 2010-02-03 16:15 ET, after the close: counts from 2010-02-04",
+   "title": "Cisco Q2 fiscal 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312510020775/0001193125-10-020775.txt",
+   "supports": "the Q2 FY10 print"
+  },
+  {
+   "id": "CSC22",
+   "published": "2009-02-05",
+   "filed": "accepted 2009-02-04 16:18 ET, after the close: counts from 2009-02-05",
+   "title": "Cisco Q2 fiscal 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312509018793/0001193125-09-018793.txt",
+   "supports": "the Q2 FY09 print"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-02-19",
+   "title": "Yahoo Finance daily prices, CSCO and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CSCO/history",
+   "supports": "close $24.36 as traded on AS_OF, 52-week range, realized vol, beta, the 8.6-yr P/E distribution from 2001-07-30"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2027 after 2010 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}
