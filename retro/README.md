@@ -109762,10 +109762,22 @@ python3 retro/tools/firewall.py <cutoff> NOW                                # th
 
 ### NOW 2008-2017: 288 dates, 2012-06-29 to 2017-12-29, on one year's $0.08; every date before refused
 
-**Read these classes with great care.** Every model stands on one year of earnings, $0.08 a share for the year to June 30, 2011, while every later year is a loss. The stock trades
-at 302x to 1,630x that figure. All days of a window share the same $0.08, so the class says only where the price sits in its own recent range and how fast revenue is guided to
-grow. It says nothing about value on earnings. **Two calls decide the series:** fiscal 2011 is kept (else no date can be built), and the share counts from before the preferred
-stock converted are left out (227 classes the other way).
+**The whole series rests on one call: fiscal 2011 (the year to June 30, 2011, $0.08 a share) is kept.** An accounting change added $6.39M to that year's revenue, against $9.83M of net income. The coordinator agreed on
+2026-12-24 that a change in accounting stays in as published, and that nothing is tuned or capped.
+
+| Reading of fiscal 2011 | Built | Refused |
+|---|---|---|
+| **kept, as published (used)** | **288 (2012-06-29 to 2017-12-29)** | 234, all before the listing |
+| excluded, the accounting change read as a one-off benefit (`--asu-one-off`) | 0 | 522: the 288 have no other usable year, as 2012-2016 are losses |
+
+A second call moves most of the classes: the share counts from before the preferred stock converted are left out (227 classes the other way; below).
+
+**What the outputs can and cannot tell.** The one $0.08 year anchors every date to 2017, up to six and a half years after it ended. The stock trades at 302x to 1,630x it. Every day of a window shares the same $0.08, so the earnings cancel out:
+
+- **Class (CHEAP, FAIR, RICH):** tells where the price sits in its own range since January (since the listing in 2012) and how fast revenue is guided to grow. It cannot tell whether the stock is cheap on earnings, or compare it with another stock.
+- **Tier (BUY to AVOID):** tells little. With one year of EPS, BEAR is flat and BULL takes BASE's revenue growth as EPS growth, so ratio B is low whatever the price: 283 of 288 are BUY.
+- **Floor gap:** tells how far the price is above the lowest close of the same window. The floor is not a level that earnings would support in a panic.
+- None of the three sees the losses, their widening to 2016, or a change in margins except through the signals.
 
 **What was asked and what could be built.** The owner asked for 2008-2021. Dates before 2018 can be built, so this batch ends on 2017-12-29, as the brief says; 2018-2021 is a batch of its own.
 
@@ -109884,7 +109896,13 @@ The hindsight results are in `staging/retrospective/NOW/FINDINGS.md` (computed a
 - the new revenue standard from Q1 2018 (the Q4 2017 release already guides on it) and restated year-ago columns;
 - total revenue is no longer guided from the Q4 2017 release (subscription revenue and billings only): BASE needs its reading;
 - a fiscal-year GAAP operating margin guide of 0%, then positive ones: decide the step first (the builder uses none);
-- the first positive GAAP years: the builder asserts a loss until the one-off test is encoded, and FY2019 needs the mirror test on its tax benefit;
+- **which release ends the $0.08 anchor.** Read on 2026-12-24 in XBRL company facts and the FY2019 10-K, only for this note (no 2008-2017 fact or model uses them):
+  - FY2017 $(0.87) and FY2018 $(0.15) are GAAP losses: excluded as before, so $0.08 stands on.
+  - **FY2019, $3.18: run the mirror test** on its Q4 release (2020-01-29, after the close) and again on its 10-K. The 10-K lists a $574.2M tax benefit from releasing the Irish valuation allowance, inside $626.7M of net income: $52.5M without it, so
+    the year fails and is excluded as the latest year, unless a filing prints an EPS without that benefit alone. The non-GAAP figure also removes stock-based compensation. $0.08 then stands through 2020.
+  - **FY2020, $0.59: the first candidate to end the anchor,** with the Q4 2020 release (2021-01-27, after the close; first weekly date 2021-01-29). Run both one-off tests on what its release and 10-K list (note debt extinguishment, equity investment gains and tax items);
+    they were not read here. If the year passes, it anchors 2021, and fiscal 2011 stays in the ten years as the first year of BULL's CAGR.
+  - The builder asserts a loss year, a single EPS year and the $0.08 anchor. Encode the tests before lifting those assertions;
 - fiscal 2011 leaves the ten years with the FY2021 history; EV and CRYPTO need their scope readings.
 
 <!-- end of NOW -->
