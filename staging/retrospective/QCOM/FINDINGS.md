@@ -12,6 +12,9 @@ were committed and pushed (tables: `findings_tables.py 2010,2011,2012,2013`). Th
 The 208 dates from 2014-01-10 to 2017-12-29 were added and scored on 2026-12-24 in the same way, after their build and validation, and their README part, sensitivities and firewall result (614c0c525a),
 were committed and pushed (tables: `findings_tables.py 2014,2015,2016,2017`). The earlier sections are unchanged.
 
+The 209 dates from 2018-01-05 to 2021-12-31 were added and scored on 2026-12-24 in the same way, after their build and validation, and their README part, sensitivities and firewall result (3083664f65),
+were committed and pushed (tables: `findings_tables.py 2018,2019,2020,2021`). The earlier sections are unchanged.
+
 ## 2008 (53 dates)
 
 | Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
@@ -277,3 +280,103 @@ were committed and pushed (tables: `findings_tables.py 2014,2015,2016,2017`). Th
 - **The close calls of this range did not decide it:** FY2017 kept or left out moves one class, the unfiled April 2017 update none.
 - Hypotheses only, to test on other tickers and periods and never to fold into QCOM's method or fact sheet: (1) RICH on an EPS that holds large fines is weak evidence when most of the year's fall is those fines;
   (2) a class that rests on a last-full-year EPS is as good as that EPS, whichever way it errs; (3) the two-year windows of 2017 split on one date in April 2019, so many dates share one event: count them as few cases.
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-12-28) | 52 | +59.9% | +14.5% to +191.2% | 47 | 52 | +36.5% | 0 |
+| FY18E $1.65 (2018-01-05 to 2018-11-02) | 44 | +55.8% | +14.5% to +110.0% | 39 | 44 | +31.2% | 0 |
+| FY19E $1.65 (2018-11-09 to 2018-12-28) | 8 | +169.4% | +160.3% to +191.2% | 8 | 8 | +73.4% | 0 |
+| latest print Q4 FY17 (2018-01-05 to 2018-01-26) | 4 | +45.6% | +38.0% to +48.2% | 4 | 4 | +8.4% | 0 |
+| latest print Q1 FY18 (2018-02-02 to 2018-04-20) | 12 | +40.4% | +14.5% to +54.1% | 7 | 12 | +29.1% | 0 |
+| latest print Q2 FY18 (2018-04-27 to 2018-07-20) | 13 | +58.4% | +39.5% to +69.3% | 13 | 13 | +38.4% | 0 |
+| latest print Q3 FY18 (2018-07-27 to 2018-11-02) | 15 | +76.3% | +55.8% to +110.0% | 15 | 15 | +25.6% | 0 |
+| latest print Q4 FY18 (2018-11-09 to 2018-12-28) | 8 | +169.4% | +160.3% to +191.2% | 8 | 8 | +73.4% | 0 |
+
+- **RICH failed on all 52 dates.** The two-year return ran from +14.5% to +191.2%, every date beat SPY by 12.3pp or more and 47 cleared the hurdle; over three years all 52 did both.
+- **The label rested on FY2017's $1.65,** an EPS cut by two fines and an award, and stayed on it after FY2018 left the history as a loss. The price was 31-46x that figure and never near the EPP floor ($24.75).
+- The eight dates of November and December 2018, at $55-58, did best (median +169.4%): their two years end after the settlement with Apple and the first 5G phones. Nothing in the model could see either.
+- No measure ranked the year's returns (entry price -0.05, Ratio B +0.05, EPP gap -0.05).
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2019-01-04 to 2019-12-27) | 47 | +104.8% | +56.1% to +235.9% | 47 | 47 | +80.6% | 0 |
+| class RICH, legacy tier WATCHLIST (2019-05-24 to 2019-06-21) | 5 | +107.3% | +91.3% to +108.9% | 5 | 5 | +87.6% | 0 |
+| FY19E $1.65 (2019-01-04 to 2019-01-25) | 4 | +193.4% | +171.3% to +230.3% | 4 | 4 | +90.0% | 0 |
+| FY19E $1.64 (2019-02-01 to 2019-11-01) | 40 | +97.6% | +56.1% to +235.9% | 40 | 40 | +82.9% | 0 |
+| FY20E $3.59 (2019-11-08 to 2019-12-27) | 8 | +115.6% | +81.9% to +126.1% | 8 | 8 | +63.6% | 0 |
+| latest print Q4 FY18 (2019-01-04 to 2019-01-25) | 4 | +193.4% | +171.3% to +230.3% | 4 | 4 | +90.0% | 0 |
+| latest print Q1 FY19 (2019-02-01 to 2019-04-26) | 13 | +150.3% | +66.3% to +235.9% | 13 | 13 | +107.0% | 0 |
+| latest print Q2 FY19 (2019-05-03 to 2019-07-26) | 13 | +92.7% | +56.1% to +108.9% | 13 | 13 | +78.0% | 0 |
+| latest print Q3 FY19 (2019-08-02 to 2019-11-01) | 14 | +89.5% | +67.5% to +116.4% | 14 | 14 | +82.6% | 0 |
+| latest print Q4 FY19 (2019-11-08 to 2019-12-27) | 8 | +115.6% | +81.9% to +126.1% | 8 | 8 | +63.6% | 0 |
+
+- **RICH failed on all 52 dates again,** and by more: +56.1% to +235.9%, every date over the hurdle and ahead of SPY.
+- **The price after the Apple settlement was called RICH at 40-54x FY2017's $1.64** and then returned a median of +92.7% to +97.6%. The 13 dates on the Q2 FY19 print, whose BASE of +75.5% a year came from a one-off payment, were no better called.
+- FY2019's $3.59, from November, cut the multiple in half and moved no label: the window's 75th percentile was 21x.
+- The EPP gap and the entry price ranked the year (-0.77 and -0.73): the lower the price, the better, as so often in this series.
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-07-24) | 29 | +90.2% | +40.4% to +145.2% | 29 | 29 | +72.2% | 0 |
+| class FAIR, legacy tier WATCHLIST (2020-03-20 to 2020-03-20) | 1 | +161.5% | +161.5% to +161.5% | 1 | 1 | +146.8% | 0 |
+| class RICH, legacy tier ACCUMULATE (2020-07-31 to 2020-12-11) | 10 | +21.3% | -13.6% to +43.8% | 4 | 4 | +33.1% | 6 |
+| class RICH, legacy tier WATCHLIST (2020-08-28 to 2020-12-31) | 13 | -10.5% | -24.1% to +21.7% | 0 | 1 | +16.0% | 12 |
+| FY20E $3.59 (2020-01-03 to 2020-10-30) | 44 | +79.0% | -10.5% to +161.5% | 34 | 35 | +68.6% | 9 |
+| FY21E $4.52 (2020-11-06 to 2020-12-31) | 9 | -16.7% | -24.1% to -10.3% | 0 | 0 | -0.8% | 9 |
+| latest print Q4 FY19 (2020-01-03 to 2020-01-31) | 5 | +102.2% | +95.6% to +120.0% | 5 | 5 | +63.7% | 0 |
+| latest print Q1 FY20 (2020-02-07 to 2020-04-24) | 12 | +108.0% | +81.7% to +161.5% | 12 | 12 | +98.6% | 0 |
+| latest print Q2 FY20 (2020-05-01 to 2020-07-24) | 13 | +65.6% | +40.4% to +91.7% | 13 | 13 | +72.2% | 0 |
+| latest print Q3 FY20 (2020-07-31 to 2020-10-30) | 14 | +17.9% | -10.5% to +43.8% | 4 | 5 | +31.5% | 9 |
+| latest print Q4 FY20 (2020-11-06 to 2020-12-31) | 9 | -16.7% | -24.1% to -10.3% | 0 | 0 | -0.8% | 9 |
+
+- **The year splits at the start of September.** All 35 dates to 2020-08-28 failed (+21.7% to +161.5%, all ahead of SPY). All 18 from 2020-09-04 held (-24.1% to +21.3%, none ahead of SPY).
+- The one FAIR date, 2020-03-20, at the low of $60.91, returned +161.5%: too cautious as well.
+- **The class stayed RICH through a price that rose from $61 to $158,** so the split comes from the later path of the price, not from the label. The entry price ranked the year (-0.90).
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2021-01-08 to 2021-07-23) | 21 | -8.9% | -22.8% to -0.3% | 0 | 0 | -8.5% | 21 |
+| class RICH, legacy tier AVOID (2021-02-05 to 2021-10-29) | 16 | -12.9% | -21.4% to -3.6% | 0 | 0 | -11.6% | 16 |
+| class RICH, legacy tier ACCUMULATE (2021-05-14 to 2021-06-18) | 6 | -9.6% | -16.0% to -3.4% | 0 | 0 | -6.9% | 6 |
+| class FAIR, legacy tier WATCHLIST (2021-11-05 to 2021-12-31) | 9 | -23.0% | -26.8% to -15.6% | 0 | 0 | -33.2% | 0 |
+| FY21E $4.52 (2021-01-08 to 2021-10-29) | 43 | -11.0% | -22.8% to -0.3% | 0 | 0 | -9.5% | 43 |
+| FY22E $7.87 (2021-11-05 to 2021-12-31) | 9 | -23.0% | -26.8% to -15.6% | 0 | 0 | -33.2% | 0 |
+| latest print Q4 FY20 (2021-01-08 to 2021-01-29) | 4 | -19.9% | -22.8% to -11.0% | 0 | 0 | -13.0% | 4 |
+| latest print Q1 FY21 (2021-02-05 to 2021-04-23) | 12 | -4.6% | -9.0% to -0.3% | 0 | 0 | -5.8% | 12 |
+| latest print Q2 FY21 (2021-04-30 to 2021-07-23) | 13 | -12.4% | -16.9% to -3.4% | 0 | 0 | -8.3% | 13 |
+| latest print Q3 FY21 (2021-07-30 to 2021-10-29) | 14 | -12.9% | -21.4% to -7.7% | 0 | 0 | -11.7% | 14 |
+| latest print Q4 FY21 (2021-11-05 to 2021-12-31) | 9 | -23.0% | -26.8% to -15.6% | 0 | 0 | -33.2% | 0 |
+
+- **RICH held on all 43 dates** (-22.8% to -0.3%, none ahead of SPY) and **FAIR failed on all 9** (-26.8% to -15.6%).
+- The change to FAIR on 2021-11-05 came from FY2021's $7.87, a peak year: the multiple fell from 29x to 21x, and the label improved just before the worst two-year returns of the year.
+- The entry price ranked the year (-0.63); Ratio B did not (-0.15).
+
+## Across 2008-2021
+
+| | Dates | Call held | Cleared 15%/yr hurdle | Beat SPY | A CHEAP label on every date |
+|---|---|---|---|---|---|
+| 2008-2009 | 105 | 69 | 35 | 46 | 69 |
+| 2010-2013 | 209 | 97 | 81 | 63 | 99 |
+| 2014-2017 | 208 | 73 | 47 | 49 | 53 |
+| 2018-2021 | 209 | 61 | 133 | 139 | 139 |
+| all | 731 | 300 | 296 | 297 | 360 |
+
+- **2018-2021 is the range where the class did most harm:** 61 of 209 held, against 139 for CHEAP on every date. RICH held on 61 of 199, FAIR on none of 10, and there was no CHEAP date at all.
+- **The calls came in three blocks, not 209 cases:** 139 dates in a row failed (to 2020-08-28), 61 held (2020-09-04 to 2021-10-29), 9 failed. One rise and one fall of the share price decide them.
+- **Over the whole series the classes rank the returns the wrong way round:** the median two-year return is +21.6% for CHEAP, +1.8% for FAIR and +46.4% for RICH.
+- **The entry price ranked this range** (-0.76), Ratio B with the wrong sign (+0.50), the adjusted gap weakly (-0.42), the EPP gap not at all (+0.05).
+- **"Below the EPP floor"** never came up in this range; over the series 84 of 147 such dates held.
+- **The eight variants:** 23 of 132 dates with one class among them held, 17 of 53 with two, 21 of 24 with three. Full agreement went with the weakest calls here, the reverse of 2014-2017.
+- **Where the price landed after two years:** nearest BULL on 72 dates, XBULL 66, BASE 55, BEAR 16.
+- **What the disclosed calls would have done,** in hindsight only: leaving FY2017 out as well turns 89 RICH dates of this range into FAIR or CHEAP. That is no reason to
+  change the rule, which was set and applied before these outcomes were read, and which the same data cannot test.
+- Hypotheses only, to test on other tickers and periods and never to fold into QCOM's method or fact sheet: (1) RICH on a last-full-year EPS that large fines have cut, or that follows a year left out as a loss, is weak evidence;
+  (2) a guided quarter that holds a one-off settlement makes a poor two-year growth rate; (3) an improvement in class that comes from a record EPS says little about the next two years.

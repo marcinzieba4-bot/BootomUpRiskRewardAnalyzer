@@ -71,7 +71,10 @@ cs = []
 for i, p in enumerate(facts0["prints"]):
     if inside(p):
         cs.append((f"{p['quarter']} print, inventories +$50M and quarter EPS +$0.01", p["published"], lambda f, i=i: bump_print(f["prints"][i])))
-        if p.get("fy_actual"):
+        if p.get("fy_actual") and p["fy_actual"]["eps_normalized"] is None:      # QCOM 2018-2021: a year left out has no EPS in the history
+            cs.append((f"{p['quarter']} print, full-year revenue +$0.5B", p["published"],
+                       lambda f, i=i: f["prints"][i]["fy_actual"].update(revenue_usd_b=f["prints"][i]["fy_actual"]["revenue_usd_b"] + 0.5)))
+        elif p.get("fy_actual"):
             cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(eps_normalized=round(f["prints"][i]["fy_actual"]["eps_normalized"] + 0.10, 2))))
 for i, v in enumerate(facts0["history_vintages"]):
@@ -79,6 +82,12 @@ for i, v in enumerate(facts0["history_vintages"]):
         cs.append((f"{v['fy_label']} vintage, its last EPS +0.01 and revenue +0.5", v["published"], lambda f, i=i: bump_vintage(f["history_vintages"][i])))
         if v.get("theme_readings"):      # QCOM 2014-2017
             cs.append((f"{v['fy_label']} vintage, its reading of CLOUD", v["published"], lambda f, i=i: f["history_vintages"][i]["theme_readings"].update(CLOUD="CONTROL")))
+        for th in ("EV", "CRYPTO"):      # QCOM 2018-2021: from the FY2019 10-K, printed once each theme is live
+            if th in v.get("theme_readings", {}):
+                cs.append((f"{v['fy_label']} vintage, its reading of {th}", v["published"], lambda f, i=i, th=th: f["history_vintages"][i]["theme_readings"].update({th: "CONTROL"})))
+        if v.get("eps_excluded"):
+            cs.append((f"{v['published_note']}: the note on the year left out", v["published"],
+                       lambda f, i=i: f["history_vintages"][i].update(eps_excluded={y: "CONTROL" for y in f["history_vintages"][i]["eps_excluded"]})))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of ${d['quarterly']:.2f} stated {d['published']}, +$0.05", d["published"],

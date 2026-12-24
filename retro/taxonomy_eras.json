@@ -1145,6 +1145,16 @@
     "note": "a Qualcomm product, brand or segment name (QCOM 2008-2009); the earliest hit for \"Qualcomm Dragonwing\" of EDGAR full-text search for filings under CIK 804328 (from 2001; 14 hits, all returned; searched 2026-12-24): the 8-K 0000804328-25-000029, its file date; an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it"
    },
    {
+    "term": "NuVia",
+    "first_seen": "2021-01-13",
+    "note": "the chip designer Qualcomm agreed to buy (QCOM 2018-2021): its first Qualcomm filing is the 8-K 0001728949-21-000009, accepted 2021-01-13 09:09 ET; the spelling of the 8-K"
+   },
+   {
+    "term": "NUVIA",
+    "first_seen": "2021-01-13",
+    "note": "the chip designer Qualcomm agreed to buy (QCOM 2018-2021): its first Qualcomm filing is the 8-K 0001728949-21-000009, accepted 2021-01-13 09:09 ET; the spelling of Qualcomm's later reports"
+   },
+   {
     "term": "Consumer Direct Acceleration",
     "first_seen": "2020-06-25",
     "approx": true,

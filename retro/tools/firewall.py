@@ -9829,7 +9829,7 @@ try:
                                 "doc": "PLANTED", "eps_suspended": "PLANTED", "fy_words": "PLANTED", "no_year_guide": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
-        y0 = max(int(y) for y in v0["eps_normalized"]) + 1
+        y0 = max(int(y) for y in {**v0["eps_normalized"], **v0.get("eps_excluded", {})}) + 1
         last["fy_actual"] = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
                              "op_margin": -99.0, "op_margin_note": "PLANTED", "pretax_margin": -99.0, "pretax_margin_note": "PLANTED", "gross_margin": 1.0,
                              "sales_growth": -99.0, "tax_rate": 0.99, "tax_note": "PLANTED"}
@@ -9839,7 +9839,8 @@ try:
                  cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED", company="PLANTED", kind="CYCLICAL",
                  margin_signal_name="PLANTED", fy_label="PLANTED", published_note="PLANTED", pe_window_start="2099-01-01",
                  cloud_quote="PLANTED",      # QCOM 2010-2013: the reading of CLOUD too; 2014-2017: every theme's reading
-                 theme_readings={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})
+                 theme_readings={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")},
+                 eps_excluded={"2018": "PLANTED"})      # QCOM 2018-2021: the year left out
         v["eps_normalized"] = {y: 0.01 for y in v["eps_normalized"]}
         v["revenue_usd_b"] = {**{y: 0.01 for y in v["revenue_usd_b"]}, "2099": 0.01}
         v["diluted_shares_m"] = {**{y: 1.0 for y in v["diluted_shares_m"]}, "2099": 1.0}
