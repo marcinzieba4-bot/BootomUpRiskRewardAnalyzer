@@ -109878,6 +109878,8 @@ Judgement calls that could carry hindsight (the builder knows how the stock did,
 - the margin guides unused (74 through the frozen step), constant currency (8), CRM's signals (80 to 123 at the extremes);
 - DURABLE and CLOUD out of scope (labels only).
 
+The hindsight results are in `staging/retrospective/NOW/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
 **To extend (2018 on):** add a generator that reads this sheet, asserts its facts unchanged and appends; move `LAST_BUILT` and `GATE_RANGES`. Watch for:
 - the new revenue standard from Q1 2018 (the Q4 2017 release already guides on it) and restated year-ago columns;
 - total revenue is no longer guided from the Q4 2017 release (subscription revenue and billings only): BASE needs its reading;
