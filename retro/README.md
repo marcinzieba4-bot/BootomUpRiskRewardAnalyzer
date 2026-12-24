@@ -103644,7 +103644,9 @@ How far each call moves the classes (offline, before any outcome):
 **Checks.** Verbatim 219/219; point-in-time validation passes on all 105 dates with no warning; 61 controls, 53 change dates on or after their publication, 8 inert (the Q2 2007 print, never the
 latest one here, and objectives replaced before their year became current), 0 change an earlier date; leak scan 0 hits in 10,429 pairs (positive control 105 of 105); forward references 0; self-text scan 8
 misses, all read: "French GAAP", month names and "Pending". Models of each vintage and print season were read by eye.
-**Firewall:** run after this commit, before any outcome; its result follows here.
+**Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 17 cutoffs: 2008-01-04 (no model before it), 01-22, 02-20, 03-17, 05-12, 08-01, 10-22
+and 12-17, 2009-01-28, 02-19, 03-18, 04-23, 05-28, 07-31, 10-22 and 12-02, and 2010-01-01 (3 to 105 models). The same plants dated 2009-03-03 reach the model of 2009-03-06 and not that of 2009-02-27. The price
+files are unchanged after the runs.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
 - the guided margin step taken from a 2009 objective before restructuring costs, on the basis it names (8 classes, all toward RICH in the recovery of 2009);
