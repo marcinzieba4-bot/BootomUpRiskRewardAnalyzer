@@ -9,20 +9,23 @@ software ones (a full-year revenue range at constant currencies, an operating ma
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The method r2 inputs map as follows (retro/README.md, "SAP"):
-  - EPS is U.S. GAAP diluted EPS (from continuing operations where a 20-F prints it), each year from the latest 20-F public on AS_OF that prints it; years
-    printed before the bonus shares of December 2006 are divided by four,
+  - EPS is diluted EPS as published, each year from the latest 20-F public on AS_OF that prints it: U.S. GAAP (from continuing operations where a 20-F prints
+    it) until the FY2009 20-F, then IFRS from FY2006 and U.S. GAAP before; years printed before the bonus shares of December 2006 are divided by four,
   - the fiscal year is the calendar year,
   - current-FY EPS: no outlook gives one, so the last full year's stands (the rollover rule),
   - forward revenue growth: the outlook's range for software and software-related service revenue at constant currencies, or the range its margin outlook is
-    based on; without either, the latest quarter's growth of the same line at constant currencies,
+    based on; without either, or once a one-sided bound ("at least 10%") has replaced the range, the latest quarter's growth of the same line at constant
+    currencies,
   - guided margin step: the outlook's operating margin range against the margin it names for the year before; charges whose size in margin points the outlook
-    states are left out (a guide given with and without an item),
+    states are left out (a guide given with and without an item); an operating profit outlook in euros gives no margin,
+  - a release made on a weekly date is used only with evidence that it was out before that day's close,
+  - CLOUD, once live, goes on the watch list with the words of the 20-F in force (company-acknowledged, no market read): text only,
   - prices: the series' closes before 2000-01-03 carry the split of June 2000 twice and not the bonus shares; the fact sheet's factor puts them right.
 
 Output goes to staging/retrospective/SAP until the series is added to the archive (--out archive/retrospective/SAP).
 
 Usage
-  python3 retro/build_sap.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_sap.py --weekly 2008-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SAP/20*/ --no-index
 """
 import argparse
@@ -52,7 +55,12 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "ssrs_pct", "op_margin", "op_margin_bp", "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior", "eps_basis", "shares_m", "shares_basis",
               "ssrs_cc_pct", "ssrs_note", "factors_note", "next_print", "fy_actual"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "growth", "growth_quote", "margin", "margin_quote", "margin_base", "margin_base_note", "margin_item_pp",
-              "reading"}
+              "reading", "growth_ends", "hour"}
+PUBLIC = "public by that day's Xetra close"      # the evidence a release needs to meet the close of its own day
+DIVIDEND_KEYS = {"published", "source", "fy", "annual", "note"}
+# engine comments that name the accounts of the annual report in force: (U.S. GAAP reports, IFRS reports)
+ENGINE_ACCOUNTS = [("(U.S. GAAP income before income taxes, so the check runs above EPS by the small minority share)",
+                    "(profit before tax, so the check runs above EPS by the small minority share)")]
 
 
 def fiscal_year(day):
@@ -134,8 +142,8 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
-    if [x for k in ("dividends", "events", "company_names") for x in facts[k] if x["published"] <= as_of]:
-        sys.exit(f"{as_of}: the SAP builder has no encoding for dividends, events or a change of name yet; decide one first")
+    if [x for k in ("events", "company_names") for x in facts[k] if x["published"] <= as_of]:
+        sys.exit(f"{as_of}: the SAP builder has no encoding for events or a change of name yet; decide one first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -161,7 +169,11 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_pretax_margin_note=a["pretax_margin_note"], prev_fy_sales_growth=a["sales_growth"], prev_fy_software_pct=a["software_pct"],
                      prev_fy_support_pct=a["support_pct"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
-    dividend = h["dividend_annual"]
+    dividend, dividend_note, dividend_ids = h["dividend_annual"], h["dividend_note"], []
+    for x in facts["dividends"]:                       # a dividend announced after the annual report in force, until the next one
+        assert set(x) == DIVIDEND_KEYS, (x["published"], "a dividend field with no encoding yet")
+        if h["published"] < x["published"] <= as_of:
+            dividend, dividend_note, dividend_ids = x["annual"], x["note"], [x["source"]]
     # the ten fiscal years to the latest one: a Q4 release's year beyond ten drops the earliest
     y1 = max(reported(h))
     for k in ("eps_normalized", "revenue_eur_b", "shares_m"):
@@ -182,11 +194,13 @@ def build(as_of, facts, raw, spx, engine, out):
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     for g in guides:
         assert set(g) <= GUIDE_KEYS, (g["doc"], "an outlook field with no encoding yet")
+        assert g["published"] < as_of or g.get("hour", "").startswith(PUBLIC), (as_of, g["doc"], "a release of the day itself: no evidence of its hour")
     ga = guides[-1] if guides else None
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS outlook, FY{last_fy % 100:02d}'s €{money(round(eps_now, 3))} stands"
     q2 = latest["quarter"][:2]
-    gg = next((g for g in reversed(guides) if g.get("growth")), None)
+    gg = next((g for g in reversed(guides) if g.get("growth") or g.get("growth_ends")), None)
+    gg = gg if gg and gg.get("growth") else None       # a one-sided bound that replaces the range gives none, and the range no longer stands
     line = "software and software-related service revenue"
     if gg:
         fwd = [float(x) for x in gg["growth"]]
@@ -252,22 +266,42 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = "The bear needs customers to stop\n  paying for support as well as for new licences."
     theme_summary = "no disruption theme has dated evidence"
     live = [k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of]
-    if live != ["OFFSHORE"]:
+    reads = h["theme_reads"]                                           # by theme, on the words of the 20-F in force
+    if set(live) - {"OFFSHORE"} - set(reads):
         sys.exit(f"{as_of}: read the live themes {live} on SAP's own reports first")
-    why = (h["why"] + f"; no disruption theme in the registry is live for a software company on this date (OFFSHORE is scoped to IT services: services are "
-           f"{h['services_share']:.0f}% of revenue and the report names no offshore competition for them), so the watch list is empty")
+    offshore = (f"OFFSHORE is scoped to IT services: services are {h['services_share']:.0f}% of revenue and the report names no offshore competition for them")
+    why = h["why"] + f"; no disruption theme in the registry is live for a software company on this date ({offshore}), so the watch list is empty"
+    evidence = []
+    if "CLOUD" in live:
+        # CLOUD is live from 2012-10-30 and scoped to on-premise IT; the 20-F's own words put it on the watch list (the ACN and MSFT rule: company-
+        # acknowledged, no market read). The factor pair nets to zero and the theme signal stays at 2/4, so only text changes
+        c = reads["CLOUD"]
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage, evidence = "cloud", [h["sources"][-1]]
+        watch = [{"theme": "CLOUD", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: SAP's own {c['doc']} says '{c['risk']}' and '{c['effect']}'. SAP sells cloud software as well: '{c['offering']}'. The stock trades at "
+                             f"{close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market pricing cloud "
+                             "substitution of SAP's licensed software specifically.")}]
+        factors = [(f"Cloud software: {c['offering_short']} — SAP sells it as well", 0.2, 0.10), (f"Cloud competition ({c['doc']}): {c['risk_short']}", -0.2, 0.10)]
+        sig_name = "Cloud: net effect on licences and support"
+        trigger = "Customers rent rival cloud software"
+        theme_summary = "cloud is live and company-acknowledged; no dated evidence ties the multiple to it"
+        why = h["why"] + f"; CLOUD is on the watch list, acknowledged in the report's own words; {offshore}"
     cat3 = f"(3) The {fy_now} outlook: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     cat4 = f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp); {margin_text}"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
-    assert not [p for p in prints if p["published"] == as_of], (as_of, "a release of the day itself: no evidence of its hour")
+    same_day = [p for p in prints if p["published"] == as_of]
+    if same_day:
+        assert PUBLIC in same_day[-1]["release_time"], (as_of, "a release of the day itself: no evidence of its hour")
+        tag = f"(day of the {same_day[-1]['quarter']} print, {PUBLIC})"
 
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
     groups = [tuple(g) for g in h["groups"]]
     rt_ids = sorted({r["source"] for v in facts["rule_t"].values() for r in v["raw"].values()}, key=lambda s: int(s[2:]))
     ids = (rt_ids + list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + [g["source"] for g in guides]
-           + [x["source"] for x in splits])
+           + dividend_ids + [x["source"] for x in splits])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, SAP.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/SAP.DE/history",
@@ -282,6 +316,10 @@ def build(as_of, facts, raw, spx, engine, out):
     volumes = f"By line: {latest['factors_note']}"
     lead = groups[0][1] / sum(v for _, v, _ in groups) * 100
     cash_return = h["cash_return_text"]
+    if h.get("accounts") == "IFRS":                    # the report in force is under IFRS: the engine's comments say so
+        for us, ifrs in ENGINE_ACCOUNTS:
+            assert engine.count(us) == 1, us
+            engine = engine.replace(us, ifrs)
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -312,7 +350,7 @@ PIT_PROFILE = {{
     "risk": 2,
     "why": {R(why)},
     "theme_watch": {R(watch)},
-    "evidence": [],
+    "evidence": {R(evidence)},
 }}
 
 # ── FACTS: market (prices truncated at AS_OF) ──────────
@@ -338,7 +376,7 @@ FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"
 PREV_FY_MARGIN = {prev_margin}   # operating margin of the year before: {prev_margin_note}
 CHECK_PRETAX_MARGIN = {h["prev_fy_pretax_margin"]}   # for the EPS check: {h["prev_fy_pretax_margin_note"]}
 TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
-CONS_DIVIDEND = {dividend:.2f}   # {h["dividend_note"]}
+CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = {R(h["margin_signal_name"])}
 
