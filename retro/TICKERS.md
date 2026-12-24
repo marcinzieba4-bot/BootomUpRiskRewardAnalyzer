@@ -6110,7 +6110,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Every release guides the next quarter's revenue, and a mid-quarter 8-K narrows it: each is a guide from its own day (year-ago level). Quarter EPS ranges and yearly items are text.
   Dividends count when a filing states them as declared ($0.08, $0.10, $0.11, $0.12); the September plans are notes. Signals: the MU and NVDA set; orders and book-to-bill are display only. CYCLICAL on its own words.
   CHEAP and BUY on all 105: BULL is the CAGR from 2003's low (19-41% a year). At BASE's rate instead 38 classes move, the last four quarters' EPS moves 34, a two-year window 26.
-  A later range starts with the Q4 2009 results (January 2010, filed twice); the FY2009 10-K restates 2007 and 2008 to $1.82 and $1.44. Any TXN profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "TXN").
+  Any TXN profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "TXN").
   2010-2013 (`gen_txn_2010.py`, 209 dates): CHEAP 129, FAIR 20, RICH 60. GAAP EPS $1.15, $2.62, $1.88, $1.51 (2007 and 2008 are $1.82 and $1.44 from the FY2009 10-K); no full year's EPS without the charges is published.
   The 8-K of 2010-01-25 attached the wrong release; that of 2010-01-26 is the source. Quarters are as reported; the adjusted $0.36 of Q4 2012 leaves out amortization too, so it is a note.
   National Semiconductor (closed 2011-09-23) is text and charges. The 8-K of 2013-05-03 recasts segments without Wireless: a vintage for the segment lines, and `notes_since` keeps the notes made after the 10-K.
