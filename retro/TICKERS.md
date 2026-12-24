@@ -5726,7 +5726,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Before the firewall: ln -sfn SIE.DE.json retro/.cache/SIE.json. Method, sources and checks: retro/README.md, "SIE". Outcomes and FINDINGS.md are hindsight only.
 <!-- SIE notes end -->
 <!-- SU notes start -->
-  SU (in progress)
+  SU (Schneider Electric SA, Euronext Paris: SU, Yahoo SU.PA, euros; not Suncor), the hundred-and-sixty-second ticker, sits in `staging/retrospective/SU` (2008-2009, 105 dates). No SEC filings:
+  facts come from hosts open to robots only, above all DILA's own copy of the French register (`echanges.dila.gouv.fr/OPENDATA/AMF/`), the BALO's PDFs, se.com, bnains.org and automation.com
+  (`retro/generators/su/fetch_su.py`). Don't use `fr.ftp.opendatasoft.com` or the register's `/api/`: their robots.txt closes them. **Yahoo hides a factor:** prices before 2007-03-12 are those
+  traded divided by 1.012041 (the 2007 rights issue); the builder multiplies it back and checks the annual reports' highs and lows. EPS is diluted as published, French GAAP to 2003, IFRS from 2004; 2001 is the company's own
+  €2.23 without the Legrand write-down. Sales are quarterly, results half-yearly: a print carries the latest results on hand. BASE takes the organic sales objective while a range or figure stands (a minimum
+  gives no field) plus the guided EBITA margin step, for 2009 on the basis before restructuring costs, which drives BASE to about -50% a year from April 2009 (8 classes). The Q1 2008 release was not reached;
+  the gazette of 2008-05-12 stands in (3 dates show older sales, no class moves). CYCLICAL throughout. CHEAP 82, RICH 23 (from 2009-07-31), BUY on all. Next: a `splits` record from the 2011 split's day,
+  CLOUD from 2012-10-30, the 2009 report's restatements (README, "SU").
 <!-- SU notes end -->
 <!-- AIR notes start -->
   AIR (European Aeronautic Defence and Space Company EADS N.V. in these years, later Airbus; Euronext Paris: EAD, Yahoo AIR.PA, euros), the hundred-and-sixty-third ticker, sits in

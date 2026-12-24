@@ -1423,6 +1423,11 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      factors_note="PLANTED", next_print="PLANTED print"),
          # </SIE plant>
          # <SU plant>
+         "SU": dict(quarter="Q1 2099", fy=2099, q=1, also=[], release="PLANTED", release_time="PLANTED", sales_b=0.002, sales_pct=-99.0, org_pct=-99.0,
+                    fwd_note="PLANTED", period="PLANTED", results_new=True, ebita_margin=1.0, ebita_margin_bp=-9000.0, eps=0.01, eps_prior=1.0, eps_pct=-99.0,
+                    cf_m=1.0, cf_prior_m=100.0, cf_pct=-99.0, next_print="PLANTED",
+                    raw={"rev_m": 2.0, "rev_prior_m": 200.0,
+                         "results": {"sales": [100.0, 100.0], "ebita": [1.0, 91.0], "eps": [0.01, 1.0], "cf": [1.0, 100.0]}}),
          # </SU plant>
          # <AIR plant>
          "AIR": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.002, sales_pct=-99.0, ebit_margin=-50.0, ebit_margin_bp=-14900.0,
@@ -9066,6 +9071,34 @@ try:
             f[k].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     # </SIE firewall block>
     # <SU firewall block>
+    if TICKER == "SU":     # absurd full-year actuals on a later Q4 print for the year after the latest vintage (or annual results) before CUTOFF; a
+                           # later vintage whose every figure and text is planted; later objectives, one with an organic sales range and an EBITA
+                           # margin and one with their minimums, for every year guided and the cutoff's and next; a later dividend, a later dated note
+                           # of each kind, a later event and distribution (SU 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max({int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}) + 1
+        acts = dict(prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED", profit_name="PLANTED", prev_fy_net_margin=-50.0, prev_fy_sales_growth=-60.0,
+                    prev_fy_op_growth=-60.0, prev_fy_eps_growth=-60.0, tax_rate=0.99, tax_note="PLANTED", fcf_label="PLANTED", cf_b=999.0, fcf_b=999.0,
+                    debt_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED")
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", q=4, fy=y0, fy_actual={"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_eur_b": 0.01, "shares_m": 1.0,
+                                                            "normalization_note": "PLANTED", **acts})
+        f["prints"].append(q4)
+        w = {k: ("PLANTED" if isinstance(x, str) else x) for k, x in copy.deepcopy(v0).items()}
+        w.update(published=later, sources=[last["source"]], pe_window_start="2098-01-01", dividend_annual=9.99, **copy.deepcopy(acts))
+        for k, x in (("eps_normalized", 0.01), ("revenue_eur_b", 0.01), ("shares_m", 1.0)):
+            w[k] = {y: x for y in v0[k]}
+        f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            g = {"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "translation": "PLANTED"}
+            f["guides"].append({**g, "org_pct": [90.0, 95.0], "margin_pct": [90.0, 90.0], "margin_base": 1.0, "margin_base_note": "PLANTED",
+                                "margin_base_source": last["source"]})
+            f["guides"].append({**g, "org_bound": 90.0, "margin_bound": 90.0})
+        for k in ("apc", "impairment", "scrip", "areva"):
+            f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
+        for k in ("events", "distributions"):
+            f[k].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     # </SU firewall block>
     # <AIR firewall block>
     if TICKER == "AIR":    # (retro/README.md, "AIR") a later Q4 print with absurd full-year actuals for the year after the latest one before CUTOFF; a later
