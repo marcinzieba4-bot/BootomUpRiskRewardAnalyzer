@@ -526,3 +526,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $97.35 | - | 1.95 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.5% | +8.0pp | +10.6% | ✗ |
 | 2017-12-22 | $94.58 | - | 1.95 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.9% | +7.0pp | +14.5% | ✗ |
 | 2017-12-29 | $93.45 | - | 1.95 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.0% | +8.0pp | +16.2% | ✗ |
+| 2018-01-05 | $96.44 | - | 1.95 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | +6.1pp | +13.0% | ✗ |
+| 2018-01-12 | $90.73 | - | 1.95 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.6% | +18.5pp | +20.9% | ✗ |
+| 2018-01-19 | $92.30 | - | 1.95 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.6% | +17.4pp | +19.6% | ✗ |
+| 2018-01-26 | $91.72 | - | 1.95 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.5% | +23.1pp | +21.1% | ✗ |
+| 2018-01-31 | $90.83 | - | 1.80 | -1.42 | 7.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.3% | +13.3pp | +22.7% | ✗ |
+| 2018-02-09 | $82.86 | - | 1.80 | -1.12 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.2% | +22.1pp | +35.5% | ✗ |
+| 2018-02-16 | $84.31 | - | 1.80 | -1.16 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.2% | +26.7pp | +33.9% | ✗ |
+| 2018-02-23 | $84.52 | - | 1.80 | -1.27 | 3.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.7% | +27.4pp | +34.4% | ✗ |
+| 2018-03-02 | $82.47 | - | 1.80 | -1.09 | 3.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.1% | +19.3pp | +38.2% | ✗ |
+| 2018-03-09 | $88.39 | - | 1.80 | -1.37 | 5.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.2% | +13.0pp | +29.3% | ✗ |
+| 2018-03-16 | $87.35 | - | 1.80 | -1.34 | 4.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.1% | +15.1pp | +30.8% | ✗ |
+| 2018-03-23 | $84.07 | - | 1.80 | -1.14 | 3.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.0% | +22.4pp | +35.7% | ✗ |
+| 2018-03-29 | $84.97 | - | 1.80 | -1.27 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.9% | +20.5pp | +34.3% | ✗ |
+| 2018-04-06 | $86.47 | - | 1.80 | -1.32 | 4.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.6% | +14.4pp | +31.8% | ✗ |
+| 2018-04-13 | $87.97 | - | 1.80 | -1.35 | 4.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.3% | +20.2pp | +29.8% | ✗ |
+| 2018-04-20 | $86.52 | - | 1.80 | -1.32 | 4.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | +25.1pp | +32.1% | ✗ |
+| 2018-04-25 | $89.14 | - | 2.10 | -1.06 | 5.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.9% | +11.4pp | +28.2% | ✗ |
+| 2018-05-04 | $95.44 | - | 2.10 | -1.19 | 13.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.0% | +4.3pp | +19.6% | ✗ |
+| 2018-05-11 | $97.42 | - | 2.10 | -1.23 | 24.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.4% | +1.2pp | +17.1% | ✗ |
+| 2018-05-18 | $95.85 | - | 2.10 | -1.20 | 14.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.6% | +0.8pp | +18.9% | ✗ |
+| 2018-05-25 | $97.83 | - | 2.10 | -1.23 | 29.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.2% | +4.6pp | +16.4% | ✗ |
+| 2018-06-01 | $97.33 | - | 2.10 | -1.22 | 23.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.8% | +4.1pp | +17.0% | ✗ |
+| 2018-06-08 | $100.44 | - | 2.10 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.8% | +2.6pp | +13.5% | ✗ |
+| 2018-06-15 | $103.78 | - | 2.10 | -1.34 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.2% | -1.2pp | +9.9% | ✓ |
+| 2018-06-22 | $100.90 | - | 2.10 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.0% | +8.8pp | +13.1% | ✗ |
+| 2018-06-29 | $98.95 | - | 2.10 | -1.25 | 61.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | +10.5pp | +15.4% | ✗ |
+| 2018-07-06 | $99.45 | - | 2.10 | -1.26 | 119.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.5% | +15.4pp | +14.9% | ✗ |
+| 2018-07-13 | $102.78 | - | 2.10 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.8% | +20.2pp | +11.4% | ✗ |
+| 2018-07-20 | $99.99 | - | 1.80 | -1.55 | 65.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.3% | +22.4pp | +14.9% | ✗ |
+| 2018-07-27 | $103.14 | - | 1.80 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.0% | +19.2pp | +11.9% | ✗ |
+| 2018-08-03 | $99.77 | - | 1.80 | -1.54 | 53.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.9% | +21.1pp | +16.2% | ✗ |
+| 2018-08-10 | $98.65 | - | 1.80 | -1.51 | 27.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.9% | +17.5pp | +18.1% | ✗ |
+| 2018-08-17 | $101.98 | - | 1.80 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.0% | +13.6pp | +14.8% | ✗ |
+| 2018-08-24 | $103.98 | - | 1.80 | -1.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.3% | +13.1pp | +13.2% | ✗ |
+| 2018-08-31 | $103.62 | - | 1.80 | -1.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.8% | +13.2pp | +14.1% | ✗ |
+| 2018-09-07 | $100.56 | - | 1.80 | -1.54 | 151.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.1% | +16.1pp | +18.2% | ✗ |
+| 2018-09-14 | $104.20 | - | 1.80 | -1.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.1% | +12.9pp | +14.6% | ✗ |
+| 2018-09-21 | $104.10 | - | 1.80 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.8% | +13.0pp | +15.2% | ✗ |
+| 2018-09-28 | $106.00 | - | 1.80 | -1.64 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.9% | +11.2pp | +13.6% | ✗ |
+| 2018-10-05 | $104.22 | - | 1.80 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.0% | +8.1pp | +16.0% | ✗ |
+| 2018-10-12 | $98.07 | - | 1.80 | -1.47 | 16.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.2% | +8.4pp | +23.8% | ✗ |
+| 2018-10-19 | $95.30 | - | 1.95 | -1.26 | 9.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.7% | +12.8pp | +27.7% | ✗ |
+| 2018-10-26 | $92.99 | - | 1.95 | -1.21 | 6.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.2% | -24.0pp | +30.9% | ✓ |
+| 2018-11-02 | $94.39 | - | 1.95 | -1.24 | 7.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.2% | -26.7pp | +28.4% | ✓ |
+| 2018-11-09 | $95.17 | - | 1.95 | -1.26 | 8.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.2% | -24.4pp | +26.8% | ✓ |
+| 2018-11-16 | $91.70 | - | 1.95 | -1.18 | 5.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.7% | -23.8pp | +31.2% | ✓ |
+| 2018-11-23 | $89.35 | - | 1.95 | -1.12 | 3.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.4% | -26.6pp | +34.1% | ✓ |
+| 2018-11-30 | $90.92 | - | 1.95 | -1.16 | 4.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.6% | -19.8pp | +31.3% | ✓ |
+| 2018-12-07 | $88.67 | - | 1.95 | -1.11 | 3.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.2% | -26.1pp | +34.2% | ✓ |
+| 2018-12-14 | $89.94 | - | 1.95 | -1.14 | 4.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.5% | -29.8pp | +31.8% | ✓ |
+| 2018-12-21 | $86.42 | - | 1.95 | -1.02 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.0% | -36.6pp | +36.8% | ✓ |
+| 2018-12-28 | $86.93 | - | 1.95 | -1.04 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.6% | -30.2pp | +35.7% | ✓ |
+| 2019-01-04 | $86.44 | - | 1.95 | -0.92 | 3.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.4% | -25.2pp | +36.3% | ✓ |
+| 2019-01-11 | $89.00 | - | 1.95 | -1.01 | 3.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.6% | -28.0pp | +32.0% | ✓ |
+| 2019-01-18 | $93.10 | - | 1.95 | -1.10 | 5.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.2% | -31.0pp | +25.8% | ✓ |
+| 2019-01-25 | $92.66 | - | 1.95 | -1.10 | 5.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.2% | -31.7pp | +26.0% | ✓ |
+| 2019-01-30 | $88.83 | - | 2.10 | -0.76 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.4% | -21.1pp | +31.2% | ✓ |
+| 2019-02-08 | $91.66 | - | 2.10 | -0.85 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.2% | -26.3pp | +26.8% | ✓ |
+| 2019-02-15 | $94.30 | - | 2.10 | -0.91 | 4.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.7% | -27.0pp | +22.9% | ✓ |
+| 2019-02-22 | $95.41 | - | 2.10 | -0.93 | 5.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.1% | -30.6pp | +21.0% | ✓ |
+| 2019-03-01 | $94.89 | - | 2.10 | -0.92 | 4.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.2% | -30.8pp | +21.3% | ✓ |
+| 2019-03-08 | $95.60 | - | 2.10 | -0.94 | 5.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.7% | -30.5pp | +20.3% | ✓ |
+| 2019-03-15 | $99.35 | - | 2.10 | -1.11 | 8.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.4% | -38.1pp | +15.9% | ✓ |
+| 2019-03-22 | $98.68 | - | 2.10 | -1.09 | 7.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.0% | -36.6pp | +16.9% | ✓ |
+| 2019-03-29 | $103.00 | - | 2.10 | -1.17 | 16.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.3% | -39.9pp | +12.1% | ✓ |
+| 2019-04-05 | $102.50 | - | 2.10 | -1.16 | 14.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.2% | -37.6pp | +12.9% | ✓ |
+| 2019-04-12 | $99.39 | - | 2.10 | -1.10 | 8.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.0% | -30.8pp | +16.5% | ✓ |
+| 2019-04-18 | $100.48 | - | 2.10 | -1.12 | 9.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.7% | -29.1pp | +15.2% | ✓ |
+| 2019-04-25 | $115.04 | - | 2.15 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.5% | -40.1pp | +0.8% | ✓ |
+| 2019-05-03 | $113.66 | - | 2.15 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.3% | -40.8pp | +2.2% | ✓ |
+| 2019-05-10 | $110.24 | - | 2.15 | -1.24 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.7% | -41.4pp | +5.5% | ✓ |
+| 2019-05-17 | $114.60 | - | 2.15 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.6% | -47.8pp | +1.6% | ✓ |
+| 2019-05-24 | $113.62 | - | 2.15 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.1% | -48.1pp | +2.6% | ✓ |
+| 2019-05-31 | $110.42 | - | 2.15 | -1.24 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.4% | -49.4pp | +5.6% | ✓ |
+| 2019-06-07 | $113.72 | - | 2.15 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.7% | -46.1pp | +2.5% | ✓ |
+| 2019-06-14 | $113.54 | - | 2.15 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.6% | -42.3pp | +2.6% | ✓ |
+| 2019-06-21 | $118.50 | - | 2.15 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.5% | -44.5pp | -1.7% | ✓ |
+| 2019-06-28 | $120.76 | - | 2.15 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.0% | -48.8pp | -3.6% | ✓ |
+| 2019-07-05 | $122.82 | - | 2.15 | -1.46 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.4% | -49.5pp | -5.3% | ✓ |
+| 2019-07-12 | $121.06 | - | 2.15 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.7% | -42.4pp | -4.1% | ✓ |
+| 2019-07-19 | $112.00 | - | 1.95 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.7% | -34.1pp | +3.5% | ✓ |
+| 2019-07-26 | $114.10 | - | 1.95 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.1% | -43.7pp | +1.2% | ✓ |
+| 2019-08-02 | $109.36 | - | 1.95 | -1.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.1% | -39.3pp | +5.3% | ✓ |
+| 2019-08-09 | $106.08 | - | 1.95 | -1.35 | 24.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.8% | -34.7pp | +8.4% | ✓ |
+| 2019-08-16 | $107.30 | - | 1.95 | -1.37 | 41.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.3% | -38.3pp | +6.9% | ✓ |
+| 2019-08-23 | $106.38 | - | 1.95 | -1.35 | 26.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.3% | -38.7pp | +7.7% | ✓ |
+| 2019-08-30 | $108.60 | - | 1.95 | -1.39 | 181.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.0% | -38.5pp | +5.2% | ✓ |
+| 2019-09-06 | $111.30 | - | 1.95 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.8% | -38.0pp | +2.5% | ✓ |
+| 2019-09-13 | $107.88 | - | 1.95 | -1.37 | 64.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.9% | -35.2pp | +5.5% | ✓ |
+| 2019-09-20 | $109.86 | - | 1.95 | -1.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.4% | -37.9pp | +3.4% | ✓ |
+| 2019-09-27 | $107.80 | - | 1.95 | -1.36 | 32.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.8% | -37.9pp | +5.2% | ✓ |
+| 2019-10-04 | $104.84 | - | 1.95 | -1.31 | 13.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.8% | -36.7pp | +7.8% | ✓ |
+| 2019-10-11 | $115.68 | SAP release on its preliminary third quarter 2019 results | 1.95 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.2% | -46.3pp | -2.6% | ✓ |
+| 2019-10-18 | $115.82 | SAP release on its preliminary third quarter 2019 results | 1.95 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.9% | -43.0pp | -2.8% | ✓ |
+| 2019-10-22 | $119.50 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.4% | -51.0pp | -5.9% | ✓ |
+| 2019-11-01 | $119.62 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.5% | -45.5pp | -5.5% | ✓ |
+| 2019-11-08 | $123.26 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.4% | -48.0pp | -7.7% | ✓ |
+| 2019-11-15 | $122.60 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.5% | -49.0pp | -6.8% | ✓ |
+| 2019-11-22 | $122.80 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.9% | -52.1pp | -6.6% | ✓ |
+| 2019-11-29 | $123.48 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.6% | -54.1pp | -6.8% | ✓ |
+| 2019-12-06 | $122.20 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.0% | -51.3pp | -5.6% | ✓ |
+| 2019-12-13 | $124.16 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.4% | -49.2pp | -6.8% | ✓ |
+| 2019-12-20 | $120.94 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.5% | -42.9pp | -4.0% | ✓ |
+| 2019-12-27 | $121.40 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.1% | -46.3pp | -4.1% | ✓ |
+| 2020-01-03 | $120.46 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.24 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.0% | -45.7pp | -3.2% | ✓ |
+| 2020-01-10 | $123.76 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.3% | -46.1pp | -5.5% | ✓ |
+| 2020-01-17 | $125.96 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.34 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.0% | -43.4pp | -6.9% | ✓ |
+| 2020-01-24 | $126.90 | SAP release on its preliminary third quarter 2019 results | 2.25 | -1.36 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.9% | -43.1pp | -7.3% | ✓ |
+| 2020-01-29 | $120.00 | - | 1.80 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.0% | -45.8pp | -1.9% | ✓ |
+| 2020-02-07 | $124.08 | - | 1.80 | -2.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.6% | -45.7pp | -5.1% | ✓ |
+| 2020-02-14 | $127.14 | - | 1.80 | -2.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.4% | -47.8pp | -7.4% | ✓ |
+| 2020-02-21 | $126.16 | - | 1.80 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.2% | -50.8pp | -6.7% | ✓ |
+| 2020-02-28 | $111.56 | - | 1.80 | -2.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.1% | -57.3pp | +5.4% | ✓ |
+| 2020-03-06 | $107.52 | - | 1.80 | -2.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.8% | -55.9pp | +9.4% | ✓ |
+| 2020-03-13 | $92.67 | - | 1.80 | -1.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.2% | -49.1pp | +26.8% | ✓ |
+| 2020-03-20 | $91.26 | - | 1.80 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.4% | -81.9pp | +28.7% | ✓ |
+| 2020-03-27 | $99.87 | - | 1.80 | -1.94 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.4% | -78.7pp | +17.6% | ✓ |
+| 2020-04-03 | $97.35 | - | 1.80 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.0% | -81.1pp | +20.5% | ✓ |
+| 2020-04-09 | $110.00 | SAP release on its preliminary first quarter 2020 results | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.6% | -70.6pp | +6.5% | ✓ |
+| 2020-04-17 | $113.06 | SAP release on its preliminary first quarter 2020 results | 1.80 | -2.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.0% | -67.7pp | +3.4% | ✓ |
+| 2020-04-22 | $108.24 | SAP release on its preliminary first quarter 2020 results | 2.05 | -2.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.7% | -63.4pp | +7.7% | ✓ |
+| 2020-04-30 | $108.94 | SAP release on its preliminary first quarter 2020 results | 2.05 | -2.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.3% | -53.0pp | +6.6% | ✓ |
+| 2020-05-08 | $107.74 | SAP release on its preliminary first quarter 2020 results | 2.05 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.8% | -56.3pp | +7.4% | ✓ |
+| 2020-05-15 | $103.74 | SAP release on its preliminary first quarter 2020 results | 2.05 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.1% | -49.4pp | +11.2% | ✓ |
+| 2020-05-22 | $106.38 | SAP release on its preliminary first quarter 2020 results | 2.05 | -1.81 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.5% | -45.2pp | +8.0% | ✓ |
+| 2020-05-29 | $113.50 | SAP release on its preliminary first quarter 2020 results | 2.05 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.4% | -53.6pp | +0.8% | ✓ |
+| 2020-06-05 | $121.14 | SAP release on its preliminary first quarter 2020 results | 2.05 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.2% | -51.3pp | -5.8% | ✓ |
+| 2020-06-12 | $115.30 | SAP release on its preliminary first quarter 2020 results | 2.05 | -2.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.1% | -50.9pp | -1.5% | ✓ |
+| 2020-06-19 | $123.48 | SAP release on its preliminary first quarter 2020 results | 2.05 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.4% | -46.7pp | -8.5% | ✓ |
+| 2020-06-26 | $122.12 | SAP release on its preliminary first quarter 2020 results | 2.05 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.9% | -54.7pp | -7.9% | ✓ |
+| 2020-07-03 | $127.58 | SAP release on its preliminary first quarter 2020 results | 2.05 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -28.7% | -54.5pp | -12.3% | ✓ |
+| 2020-07-10 | $135.04 | SAP release on its preliminary second quarter 2020 results | 2.05 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -30.5% | -56.5pp | -17.7% | ✓ |
+| 2020-07-17 | $135.90 | SAP release on its preliminary second quarter 2020 results | 2.05 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.6% | -56.0pp | -18.8% | ✓ |
+| 2020-07-24 | $135.64 | SAP release on its preliminary second quarter 2020 results | 2.05 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -29.0% | -55.7pp | -19.0% | ✓ |
+| 2020-07-28 | $137.76 | SAP release on its preliminary second quarter 2020 results | 1.90 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -31.6% | -61.7pp | -20.6% | ✓ |
+| 2020-08-07 | $137.22 | SAP release on its preliminary second quarter 2020 results | 1.90 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -29.7% | -56.7pp | -20.8% | ✓ |
+| 2020-08-14 | $135.24 | SAP release on its preliminary second quarter 2020 results | 1.90 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -28.0% | -58.3pp | -20.2% | ✓ |
+| 2020-08-21 | $135.80 | SAP release on its preliminary second quarter 2020 results | 1.90 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -29.6% | -57.4pp | -21.0% | ✓ |
+| 2020-08-28 | $139.76 | SAP release on its preliminary second quarter 2020 results | 1.90 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -35.9% | -54.8pp | -23.7% | ✓ |
+| 2020-09-04 | $132.86 | SAP release on its preliminary second quarter 2020 results | 1.90 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.5% | -50.4pp | -20.4% | ✓ |
+| 2020-09-11 | $135.50 | SAP release on its preliminary second quarter 2020 results | 1.90 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.9% | -58.1pp | -22.5% | ✓ |
+| 2020-09-18 | $135.50 | SAP release on its preliminary second quarter 2020 results | 1.90 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -35.1% | -55.3pp | -23.1% | ✓ |
+| 2020-09-25 | $129.96 | SAP release on its preliminary second quarter 2020 results | 1.90 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -34.3% | -49.8pp | -20.3% | ✓ |
+| 2020-10-02 | $132.76 | SAP release on its preliminary second quarter 2020 results | 1.90 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -33.4% | -43.9pp | -22.5% | ✓ |
+| 2020-10-09 | $133.06 | SAP release on its preliminary second quarter 2020 results | 1.90 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -31.6% | -39.6pp | -23.1% | ✓ |
+| 2020-10-16 | $132.84 | SAP release on its preliminary second quarter 2020 results | 1.90 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -30.6% | -37.0pp | -23.5% | ✓ |
+| 2020-10-23 | $124.90 | SAP release on its preliminary second quarter 2020 results | 1.90 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.4% | -35.0pp | -19.2% | ✓ |
+| 2020-10-30 | $91.49 | SAP release on its preliminary second quarter 2020 results | 1.45 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.5% | -11.2pp | +9.7% | ✓ |
+| 2020-11-06 | $97.25 | SAP release on its preliminary second quarter 2020 results | 1.45 | -2.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.4% | -7.5pp | +2.6% | ✓ |
+| 2020-11-13 | $101.22 | SAP release on its preliminary second quarter 2020 results | 1.45 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.0% | -5.6pp | -2.0% | ✓ |
+| 2020-11-20 | $98.80 | SAP release on its preliminary second quarter 2020 results | 1.45 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.8% | -4.0pp | +0.1% | ✓ |
+| 2020-11-27 | $100.14 | SAP release on its preliminary second quarter 2020 results | 1.45 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.2% | -3.7pp | -1.5% | ✓ |
+| 2020-12-04 | $102.78 | SAP release on its preliminary second quarter 2020 results | 1.45 | -2.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.8% | -5.5pp | -4.2% | ✓ |
+| 2020-12-11 | $99.75 | SAP release on its preliminary second quarter 2020 results | 1.45 | -2.14 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.9% | -3.7pp | -1.6% | ✓ |
+| 2020-12-18 | $104.26 | SAP release on its preliminary second quarter 2020 results | 1.45 | -2.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.5% | -7.6pp | -6.3% | ✓ |
+| 2020-12-23 | $103.76 | SAP release on its preliminary second quarter 2020 results | 1.45 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.0% | -9.5pp | -6.2% | ✓ |
+| 2020-12-30 | $107.22 | SAP release on its preliminary second quarter 2020 results | 1.45 | -2.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.1% | -12.1pp | -9.6% | ✓ |
+| 2021-01-08 | $106.18 | SAP release on its preliminary second quarter 2020 results | 1.45 | -2.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.4% | -4.5pp | -9.1% | ✓ |
+| 2021-01-15 | $103.52 | SAP release on its preliminary 2020 results | 1.45 | -2.16 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.1% | -1.1pp | -7.1% | ✓ |
+| 2021-01-22 | $104.70 | SAP release on its preliminary 2020 results | 1.45 | -2.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.3% | -0.3pp | -8.4% | ✓ |
+| 2021-01-29 | $104.80 | SAP release on its preliminary 2020 results | 1.60 | -1.42 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.1% | -8.8pp | -8.6% | ✓ |
+| 2021-02-05 | $108.48 | SAP release on its preliminary 2020 results | 1.60 | -1.55 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.5% | -2.0pp | -11.8% | ✓ |
+| 2021-02-12 | $108.56 | SAP release on its preliminary 2020 results | 1.60 | -1.56 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.9% | -2.0pp | -11.8% | ✓ |
+| 2021-02-19 | $104.94 | SAP release on its preliminary 2020 results | 1.60 | -1.42 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.4% | +0.9pp | -8.7% | ✗ |
+| 2021-02-26 | $102.06 | SAP release on its preliminary 2020 results | 1.60 | -1.31 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.0% | +1.6pp | -5.9% | ✗ |
+| 2021-03-05 | $101.78 | SAP release on its preliminary 2020 results | 1.60 | -1.29 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.7% | +3.2pp | -5.5% | ✗ |
+| 2021-03-12 | $103.04 | SAP release on its preliminary 2020 results | 1.60 | -1.35 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.4% | +10.4pp | -6.4% | ✗ |
+| 2021-03-19 | $103.60 | SAP release on its preliminary 2020 results | 1.60 | -1.37 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.9% | +8.6pp | -6.8% | ✗ |
+| 2021-03-26 | $102.88 | SAP release on its preliminary 2020 results | 1.60 | -1.34 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.0% | +11.9pp | -5.9% | ✗ |
+| 2021-04-01 | $106.78 | SAP release on its preliminary 2020 results | 1.60 | -1.49 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.7% | +7.5pp | -9.1% | ✗ |
+| 2021-04-09 | $112.30 | SAP release on its preliminary 2020 results | 1.60 | -1.68 | 2.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.0% | +5.6pp | -13.3% | ✗ |
+| 2021-04-16 | $116.22 | SAP release on its preliminary first quarter 2021 results | 1.60 | -1.81 | 3.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.5% | +1.7pp | -16.0% | ✗ |
+| 2021-04-23 | $119.42 | SAP release on its preliminary first quarter 2021 results | 1.85 | -1.67 | 5.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.5% | +3.6pp | -18.0% | ✗ |
+| 2021-04-30 | $116.76 | SAP release on its preliminary first quarter 2021 results | 1.85 | -1.57 | 3.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.9% | +6.3pp | -15.7% | ✗ |
+| 2021-05-07 | $117.36 | SAP release on its preliminary first quarter 2021 results | 1.85 | -1.60 | 4.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.8% | +7.1pp | -15.7% | ✗ |
+| 2021-05-14 | $114.04 | SAP release on its preliminary first quarter 2021 results | 1.85 | -1.48 | 3.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.3% | +8.5pp | -12.7% | ✗ |
+| 2021-05-21 | $114.88 | SAP release on its preliminary first quarter 2021 results | 1.85 | -1.50 | 3.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.3% | +8.4pp | -12.9% | ✗ |
+| 2021-05-28 | $115.12 | SAP release on its preliminary first quarter 2021 results | 1.85 | -1.52 | 3.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.4% | +7.5pp | -12.5% | ✗ |
+| 2021-06-04 | $114.80 | SAP release on its preliminary first quarter 2021 results | 1.85 | -1.50 | 3.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.2% | +8.1pp | -11.8% | ✗ |
+| 2021-06-11 | $118.34 | SAP release on its preliminary first quarter 2021 results | 1.85 | -1.63 | 4.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.9% | +3.7pp | -13.9% | ✗ |
+| 2021-06-18 | $118.20 | SAP release on its preliminary first quarter 2021 results | 1.85 | -1.62 | 4.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.9% | +1.9pp | -13.2% | ✗ |
+| 2021-06-25 | $117.68 | SAP release on its preliminary first quarter 2021 results | 1.85 | -1.61 | 4.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.0% | +3.5pp | -12.3% | ✗ |
+| 2021-07-02 | $119.30 | SAP release on its preliminary first quarter 2021 results | 1.85 | -1.66 | 4.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.7% | +3.6pp | -12.9% | ✗ |
+| 2021-07-09 | $124.72 | SAP release on its preliminary first quarter 2021 results | 1.85 | -1.85 | 9.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.0% | -2.6pp | -16.2% | ✓ |
+| 2021-07-16 | $125.46 | SAP release on its preliminary first quarter 2021 results | 1.85 | -1.87 | 9.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.2% | -0.9pp | -16.1% | ✓ |
+| 2021-07-22 | $119.00 | SAP release on its preliminary first quarter 2021 results | 1.60 | -1.87 | 4.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.5% | -1.2pp | -10.9% | ✓ |
+| 2021-07-30 | $120.84 | SAP release on its preliminary first quarter 2021 results | 1.60 | -1.93 | 5.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.0% | -1.1pp | -11.7% | ✓ |
+| 2021-08-06 | $124.84 | SAP release on its preliminary first quarter 2021 results | 1.60 | -2.08 | 8.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.0% | -2.8pp | -14.1% | ✓ |
+| 2021-08-13 | $125.48 | SAP release on its preliminary first quarter 2021 results | 1.60 | -2.10 | 8.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.4% | +0.6pp | -14.0% | ✗ |
+| 2021-08-20 | $126.30 | SAP release on its preliminary first quarter 2021 results | 1.60 | -2.13 | 10.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.9% | +0.6pp | -14.1% | ✗ |
+| 2021-08-27 | $125.76 | SAP release on its preliminary first quarter 2021 results | 1.60 | -2.10 | 8.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.9% | +3.4pp | -13.1% | ✗ |
+| 2021-09-03 | $125.60 | SAP release on its preliminary first quarter 2021 results | 1.60 | -2.10 | 8.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.7% | +3.3pp | -12.3% | ✗ |
+| 2021-09-10 | $123.20 | SAP release on its preliminary first quarter 2021 results | 1.60 | -2.01 | 6.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.4% | +7.5pp | -9.9% | ✗ |
+| 2021-09-17 | $122.08 | SAP release on its preliminary first quarter 2021 results | 1.60 | -1.96 | 5.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.9% | +4.6pp | -8.4% | ✗ |
+| 2021-09-24 | $121.24 | SAP release on its preliminary first quarter 2021 results | 1.60 | -1.93 | 4.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.9% | +7.0pp | -7.1% | ✗ |
+| 2021-10-01 | $116.26 | SAP release on its preliminary first quarter 2021 results | 1.60 | -1.74 | 3.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.5% | +8.1pp | -2.5% | ✗ |
+| 2021-10-08 | $117.44 | SAP release on its preliminary first quarter 2021 results | 1.60 | -1.79 | 3.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.0% | +8.0pp | -2.8% | ✗ |
+| 2021-10-15 | $126.28 | SAP release on its preliminary third quarter 2021 results | 1.60 | -2.11 | 8.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.3% | +0.7pp | -9.1% | ✗ |
+| 2021-10-22 | $121.28 | SAP release on its preliminary third quarter 2021 results | 1.80 | -1.71 | 4.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.9% | +10.1pp | -4.8% | ✗ |
+| 2021-10-29 | $125.32 | SAP release on its preliminary third quarter 2021 results | 1.80 | -1.87 | 7.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.4% | +11.2pp | -7.4% | ✗ |
+| 2021-11-05 | $128.98 | SAP release on its preliminary third quarter 2021 results | 1.80 | -2.11 | 13.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.7% | +8.2pp | -9.5% | ✗ |
+| 2021-11-12 | $125.10 | SAP release on its preliminary third quarter 2021 results | 1.80 | -1.87 | 7.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.4% | +14.4pp | -6.2% | ✗ |
+| 2021-11-19 | $125.88 | SAP release on its preliminary third quarter 2021 results | 1.80 | -1.89 | 7.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.6% | +13.7pp | -6.4% | ✗ |
+| 2021-11-26 | $115.22 | SAP release on its preliminary third quarter 2021 results | 1.80 | -1.48 | 2.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.3% | +24.4pp | +2.9% | ✗ |
+| 2021-12-03 | $114.16 | SAP release on its preliminary third quarter 2021 results | 1.80 | -1.44 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.4% | +28.4pp | +4.5% | ✗ |
+| 2021-12-10 | $119.38 | SAP release on its preliminary third quarter 2021 results | 1.80 | -1.64 | 3.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | +27.4pp | +0.7% | ✗ |
+| 2021-12-17 | $123.52 | SAP release on its preliminary third quarter 2021 results | 1.80 | -1.79 | 5.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.2% | +13.3pp | -2.0% | ✗ |
+| 2021-12-23 | $123.52 | SAP release on its preliminary third quarter 2021 results | 1.80 | -1.79 | 5.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.6% | +12.2pp | -1.4% | ✗ |
+| 2021-12-30 | $124.90 | SAP release on its preliminary third quarter 2021 results | 1.80 | -1.85 | 6.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.3% | +12.7pp | -2.0% | ✗ |
