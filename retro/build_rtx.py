@@ -74,7 +74,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "margin_note", "eps_note", "orders_note", "cash_note", "next_print", "source_title", "fy_actual",
               "carrier_name", "shares_from"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "more_quotes", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "note"}
-YAHOO_FACTORS = {"1999-05-18": 2.0, "2005-06-13": 2.0, "2020-04-03": 1.589}   # every factor Yahoo books from 1998 on; a new one is refused
+YAHOO_FACTORS = {"1999-05-18": 2.0, "2005-06-13": 2.0, "2020-04-03": 1.6954}   # every factor from 1998 on, the last as retro_tool.py restates it; a new one is refused
 STOP = "2018-01-24"     # the Q4 2017 release, the first filing after the range that is not encoded: no date from it on is built
 
 

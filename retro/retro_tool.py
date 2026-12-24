@@ -231,6 +231,38 @@ def add_unlisted_factor(symbol, data):
     return data
 
 
+# A distribution Yahoo books as a split at a factor that is not what the holders received: symbol -> (ex-date, factor listed, factor by the closes)
+MISSTATED_FACTORS = {"RTX": ("2020-04-03", 1.589, 1.6954)}
+
+
+def restate_factor(symbol, data):
+    """Set a factor Yahoo misstates to the value distributed, in the decoded chart only (the cache stays intact).
+
+    Quotes and dividends before the day are rescaled with it, so every close as traded stays what it was; only returns that cross the day change.
+    RTX: United Technologies distributed one Carrier share and half an Otis share on 2020-04-03. Yahoo books 1.589. The closes of 2020-04-02 are
+    $86.01, and $13.28 and $44.00 when issued: 86.01 / (86.01 - 13.28 - 22.00) = 1.6954. The company's total-return index confirms it. The 10-K for
+    2020 (0000101829-21-000008) prints -16.73% for the year; this factor gives -16.7%, Yahoo's -21.9%. Scoring only.
+    """
+    if symbol not in MISSTATED_FACTORS:
+        return data
+    ex, listed, factor = MISSTATED_FACTORS[symbol]
+    offset = data["meta"]["gmtoffset"]
+    day = lambda t: dt.datetime.fromtimestamp(t + offset, dt.timezone.utc).date().isoformat()
+    hits = [v for v in data.get("events", {}).get("splits", {}).values() if day(v["date"]) == ex]
+    if len(hits) != 1 or abs(hits[0]["numerator"] / hits[0]["denominator"] - listed) > 1e-6:
+        raise ValueError(f"Yahoo's {symbol} list no longer holds exactly one factor of {listed} on {ex} ({hits}): review this correction")
+    scale = listed / factor
+    before = [day(t) < ex for t in data["timestamp"]]
+    for key in ("open", "high", "low", "close"):
+        series = data["indicators"]["quote"][0][key]
+        data["indicators"]["quote"][0][key] = [x * scale if b and x is not None else x for x, b in zip(series, before)]
+    for v in data["events"].get("dividends", {}).values():
+        if day(v["date"]) < ex:
+            v["amount"] *= scale
+    hits[0].update(numerator=factor, denominator=1, splitRatio=f"{factor}:1")
+    return data
+
+
 # Dividends in Yahoo's lists that the company never paid: symbol -> (ex-date, amount as Yahoo lists it)
 UNPAID_DIVIDENDS = {"ENI.MI": ("2010-10-18", 0.3625), "SIE.DE": ("2010-02-08", 0.5341)}
 
@@ -336,8 +368,10 @@ def chart(symbol):
         with urllib.request.urlopen(req, timeout=30) as r, open(fp, "wb") as fh:
             fh.write(r.read())
     with open(fp, encoding="utf-8") as fh:
-        return gross_dividend(symbol, add_unlisted_dividend(symbol, add_unlisted_factor(symbol, drop_unpaid_dividend(symbol, correct_adr_quotes(
-            symbol, json.load(fh)["chart"]["result"][0])))))
+        data = json.load(fh)["chart"]["result"][0]
+    for repair in (correct_adr_quotes, drop_unpaid_dividend, restate_factor, add_unlisted_factor, add_unlisted_dividend, gross_dividend):
+        data = repair(symbol, data)
+    return data
 
 
 def split_factor(d, date):

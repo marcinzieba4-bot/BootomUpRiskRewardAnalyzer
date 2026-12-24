@@ -104435,7 +104435,7 @@ earnings releases of Q2 2007 to Q3 2009; the Q3 2007 10-Q for the dividend. The 
 `www.sec.gov` served every document to the generic client name.
 
 **Prices.** Yahoo RTX carries UTX's history, adjusted for the 2-for-1 splits of 1999-05-18 and 2005-06-13 and for one factor booked years after this range. The builder multiplies that one back
-(x1.589), which gives the close as traded ($76.54 on 2007-12-31, $53.60 on 2008-12-31, $69.41 on 2009-12-31). Ten annual reports print each quarter's high and low for 1997-2008:
+(Yahoo's 1.589, restated to 1.6954 with the quotes before it in `retro_tool.py`), which gives the close as traded ($76.54 on 2007-12-31, $53.60 on 2008-12-31, $69.41 on 2009-12-31). Ten annual reports print each quarter's high and low for 1997-2008:
 - **every one of the 5,030 comparisons of a daily close with the printed range falls inside it**, so the series is the priced share throughout the window;
 - the highs and lows themselves agree within 1.2% on 125 of 160, and on all of them from 2005. The 35 others are Yahoo's intraday figures of 1998-2004, which no model uses.
 
@@ -104540,7 +104540,7 @@ each. The first run stopped the build: the builder's own check of the split reco
 
 **For the next range (2010-2013).** Append to `SRC`, `PRINTS`, `GUIDES`, `TEN_K` and the vintages, in a second generator that loads this sheet or in this one. Start with the Q4 2009 release (2010-01-27, 07:39 ET) and the FY2009 10-K (2010-02-11), then move
 `STOP`. Watch for: 2008 and 2007 restated for the 2009 standards; 1999 leaving the ten years with the FY2009 figures (BULL and XBULL lose their trough); discontinued operations and the segments joined in 2011; "net income attributable to common shareowners"; the themes live from 2012.
-Yahoo's one later factor belongs to the 2018-2021 session: `YAHOO_FACTORS` holds it, and the builder must split it into its two distributions there.
+The one later factor belongs to the 2018-2021 session: `YAHOO_FACTORS` holds it, as `retro_tool.py` restates it.
 
 The hindsight results are in `staging/retrospective/RTX/FINDINGS.md`: hypotheses, never inputs.
 
@@ -104781,7 +104781,7 @@ controls: a print planted on 2016-06-07 reaches 2016-06-10 and not 2016-06-03, a
 
 **For the next range (2018-2021).** Start with the Q4 2017 release (2018-01-24, 06:18 ET) and the FY2017 10-K (accepted 2018-02-08 19:27 ET, after the close: counts from 02-09), then move `STOP`. Write its generator on top of `gen_rtx_2014.py`. 2017 joins on the adjusted basis if the release prints one. 2007 leaves
 the ten years with the FY2017 figures, 2008 and then 2009 after it: with 2009 goes the BEAR trough. Check in the filings: the charge for the 2017 tax law in 2017's reported EPS, new accounting standards from January 2018, the agreed purchase of Rockwell Collins (guides with and without it), and segments that change
-name or join. Yahoo's one later factor stands in `YAHOO_FACTORS` and must be split into its two distributions there. `KEY_TRIGGER_TAIL` in the builder names elevator service, heating and cooling equipment and building systems: read it when the segments change.
+name or join. The one later factor stands in `YAHOO_FACTORS` as `retro_tool.py` restates it (`restate_factor`: 1.6954, where Yahoo lists 1.589; closes as traded are the same). `KEY_TRIGGER_TAIL` in the builder names elevator service, heating and cooling equipment and building systems: read it when the segments change.
 
 The hindsight results are in `staging/retrospective/RTX/FINDINGS.md`: hypotheses, never inputs.
 

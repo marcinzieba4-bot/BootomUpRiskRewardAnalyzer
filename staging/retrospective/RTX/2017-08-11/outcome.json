@@ -34,11 +34,11 @@
   },
   "3y": {
    "date": "2020-08-11",
-   "price": 102.11,
-   "dividends": 8.66,
-   "total_return_pct": -5.2,
+   "price": 108.95,
+   "dividends": 8.72,
+   "total_return_pct": 0.7,
    "benchmark_total_return_pct": 42.9,
-   "excess_pct": -48.1,
+   "excess_pct": -42.3,
    "hurdle_pct": 52.1
   }
  },
