@@ -141,6 +141,8 @@ V = [
     ("a five-year P/E window", facts0, engine0, [("d > minus_years(as_of, 10) and", "d > minus_years(as_of, 5) and")], None),
     ("no net buyback in BASE", facts0, sub(engine0, [("BUYBACK           = _cagr(SHARES_HIST[max(SHARES_HIST)], SHARES_HIST[min(SHARES_HIST)], max(SHARES_HIST) - min(SHARES_HIST))", "BUYBACK           = 0.0")]), [], None),
     ("Q1 2010's EPS growth on a year-ago loss at BASE", facts_with(lambda f: [p["raw"].update(eps_prior=p["raw"]["eps"]) or p.update(eps_pct=0.0, eps_q_prior=p["eps_q"]) for p in f["prints"] if p["quarter"] == "Q1 FY10"]), engine0, [], None),
+    ("the 2009 recession year outside the BEAR and XBULL growth rules", facts0, sub(engine0, [("for y in _FY[1:] if y - 1 in EPS_NORM]", "for y in _FY[1:] if y - 1 in EPS_NORM and y != 2009]"),
+        ("for y in _FY[2:] if y - 2 in EPS_NORM)", "for y in _FY[2:] if y - 2 in EPS_NORM and y - 2 != 2009)")]), [], None),
     ("every data signal at BEAR", facts0, sub(engine0, sig("-99999.0")), [], None),
     ("every data signal at XBULL", facts0, sub(engine0, sig("99999.0")), [], None),
 ]
