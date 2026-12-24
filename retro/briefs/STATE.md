@@ -20,7 +20,7 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 | ASML | 2008-2009 | session_01XUZFMm2Q3fnZrMTdfCSfe9 | 12-24 13:24 | merged: 105 dates, CHEAP 54, RICH 51 (FY2008 left out 40, BULL/XBULL growth at BASE 18, history from FY2006 14, FY2008 without charges 7); outcomes rescored with the gross dividends |
 | TXN | 2010-2013 | session_01XUZFMk7kyTzZHRaPZ5gXra | 12-24 13:47 | merged: 209 dates, CHEAP 129, FAIR 20, RICH 60 (all 2013 dates from 01-24 RICH; two-year window 73, last four quarters 55, BULL at BASE 50, history from 2004 48, years without charges 28) |
 | MRVL | 2010-2013 | session_01XUZFMiDViNg1Gz5MNCx17z | 12-24 13:50 | running |
-| QCOM | 2010-2013 | session_01XUZFMiY5ALgu37HdaJdxfo | 12-24 13:50 | running |
+| QCOM | 2010-2013 | session_01XUZFMiY5ALgu37HdaJdxfo | 12-24 13:50 | merged: 209 dates, CHEAP 206, FAIR 1, RICH 2 (three-year window 34, FY2002 out 28, BULL at BASE 26, signals at BEAR 26, FY2009 out 11, GAAP instead of non-GAAP EPS 3) |
 | ASML | 2010-2013 | session_01XUZFMmW1U78mgGvXdYBK7E | 12-24 13:52 | running |
 
 ## Decisions given to sessions
