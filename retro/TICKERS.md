@@ -6171,6 +6171,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY2018 $0.85 (continuing operations) anchors every date from 2018-03-09: FY2019 and FY2021 are losses, FY2020 ($2.34) is distorted by a $1.12 billion gain and $763.0M of tax benefits. Usable years per vintage: 8, 7, 6, 5.
   The FY2018 10-K recasts FY2014 and FY2015 ($0.82, $1.00). Acquired revenue (Cavium, Inphi) stays in growth and guides. The FY2021 10-K has no five-year table. EV and CRYPTO have no word in the 10-Ks.
   RICH 185, FAIR 19, CHEAP 5 (December 2018); AVOID 182. A three-year window moves 74 classes, trailing EPS 36, FY2016 and FY2017 at derived figures 21, signals at BEAR 19, FY2020 at $2.34 18, FY2018 at $1.02 net 14, no guides 10, non-GAAP EPS 6.
+  2022-2026 (`gen_mrvl_2022.py`): 259 more dates to 2026-12-18, none refused; 990 in all, the last range. FY2022 to FY2025 are losses, and FY2026 ($3.07) is distorted by a $1.83 billion gain on the automotive ethernet business: FY2018's $0.85 anchors every date.
+  Usable years per vintage: 4, 3, 2, 1, 1, so the bounds rule gives XBULL, then BEAR, then BULL. FY2023 is out although it would be about $0.20 without its three listed items: no company figure says so. Releases print millions from Q1 FY23.
+  GENAI is Marvell's own market; the FY2026 10-K also names it as a risk (quoted, out of scope). Lumentum, agreed 2026-11-01, is pending; its S-4's projections are no guides. From 2025 the P/E window holds only FY2018 and the current year's own days.
+  RICH 259; AVOID 232, ACCUMULATE 12, WATCHLIST 8, BUY 7 (from 2026-11-06). Last date 2026-12-18: RICH, tier BUY, $175.20, 206x. A three-year window moves 130 classes, FY2020 at $2.34 83, non-GAAP EPS 60, FY2016 and FY2017 at derived figures 53,
+  FY2023 at $0.20 16, trailing EPS 11, signals at XBULL 10, FY2026 at $3.07 4.
 <!-- MRVL notes end -->
 <!-- ASML notes start -->
   ASML (ASML Holding N.V., Euronext Amsterdam: ASML, Yahoo ASML.AS, euros; CIK 937966), the hundred-and-seventy-ninth ticker, sits in `staging/retrospective/ASML` (2008-2017, 522 weekly dates, none refused).
