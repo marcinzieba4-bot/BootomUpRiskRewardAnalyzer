@@ -104878,8 +104878,8 @@ PDF dates (when a file was made, not when it was published), SEC filings on the 
 next trading day: they are dated the Monday after, and the first models with them are those of 2008-08-05 and 2011-08-02.
 
 **Corrected on 2026-12-24, after the first outcomes.** The hours first came from dated news items of tradingsat.com. That site's terms have no clause against data mining, but its robots.txt shuts out GPTBot, ChatGPT-User and CCBot by name, which
-reserves it against AI use; the coordinating session closed it, and nothing from it remains (it also gave the day of the Q1 2008 release). Two weekly dates moved (2008-08-08 to 08-05, 2011-08-05 to 08-02) and two lost results that were in
-fact out that morning (2008-08-01, 2011-07-29). **One class changed: 2011-07-29, FAIR to CHEAP.** The other models change only in how a source states its hour or day. The source rule alone decided this, not the outcomes. All checks were run again.
+reserves it against AI use; the coordinating session closed it, and nothing from it remains (it also gave the day of the Q1 2008 release). Two weekly dates moved (2008-08-08 to 08-05, 2011-08-05 to 08-02) and two models no longer use the results
+of their own day (2008-08-01, 2011-07-29). **One class changed: 2011-07-29, FAIR to CHEAP.** The other models change only in how a source states its hour or day. The source rule alone decided this, not the outcomes. All checks were run again.
 
 **Terms of use, read on 2026-12-24.** DILA: Licence Ouverte 2.0, reuse allowed with attribution. se.com and bnains.org: no clause against data mining, automated extraction or use for AI (read by the coordinating session).
 

@@ -7,6 +7,9 @@ Tables: `python3 retro/generators/su/findings_tables.py 2008,2009` (2-year total
 held" is `call_check_2y`). The benchmark is SPY in dollars, so the excess returns mix in the euro-dollar rate. `SERIES.md` prints "$" before
 euro prices (the shared table's fixed sign). Weekly dates overlap heavily: 105 dates are about one fall and one recovery, not 105 observations.
 
+*Corrected on 2026-12-24:* two releases without a permitted source for their hour now count from the next trading day (retro/README.md, "SU 2010-2013"). Dates 2008-08-08 and 2011-08-05 became 2008-08-05 and
+2011-08-02, and 2011-07-29 went from FAIR to CHEAP. No observation changed.
+
 ## What happened, in one paragraph
 
 The share fell from €85.84 (2008-01-04) to €41.69 (2008-11-21) and ended 2009 at €81.78. The models said CHEAP on every date to 2009-07-24, RICH on
@@ -14,9 +17,9 @@ every date from 2009-07-31, and BUY on all 105.
 
 | Class | Dates | Median 2-yr return | Range | Beat SPY | Cleared 15%/yr | Call held |
 |---|---:|---:|---|---:|---:|---:|
-| CHEAP | 82 | +91.0% | +3.9% to +184.3% | 82 | 52 | 82 |
+| CHEAP | 82 | +91.1% | +3.9% to +184.3% | 82 | 52 | 82 |
 | RICH | 23 | +20.4% | +4.6% to +66.9% | 14 | 7 | 9 |
-| every date | 105 | +41.2% | +3.9% to +184.3% | 96 | 59 | 91 |
+| every date | 105 | +41.3% | +3.9% to +184.3% | 96 | 59 | 91 |
 
 ## Observations (hypotheses)
 
@@ -29,7 +32,7 @@ every date from 2009-07-31, and BUY on all 105.
    (offline run), all of them among the 14 that did not hold. Hypothesis: in a guided trough year the step belongs in the year guided only. Test it on other cyclical tickers with numeric margin guides
    before any method change; doing it here would be tuning.
 5. **Ratio B stayed under 0.75 throughout,** so the legacy tier never said anything but BUY. Every date had a positive two-year return, but the tier could not separate +184% from +5%.
-6. **Class and tier disagreed on all 23 RICH dates.** They returned a median of +20.4%, against +91.0% for the dates where the two agreed.
+6. **Class and tier disagreed on all 23 RICH dates.** They returned a median of +20.4%, against +91.1% for the dates where the two agreed.
 7. **The missing April 2008 release did not matter** (no class moves), nor did the accounting seam of 2004.
 
 ## Tables
@@ -38,14 +41,14 @@ every date from 2009-07-31, and BUY on all 105.
 
 | Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
 |---|---|---|---|---|---|---|---|
-| class CHEAP, legacy tier BUY (2008-01-04 to 2008-12-24) | 52 | +30.3% | +3.9% to +179.5% | 22 | 52 | +8.9% | 52 |
+| class CHEAP, legacy tier BUY (2008-01-04 to 2008-12-24) | 52 | +30.3% | +3.9% to +179.5% | 22 | 52 | +9.8% | 52 |
 | FY07E €5.9 (2008-01-04 to 2008-02-15) | 7 | +8.3% | +3.9% to +14.9% | 0 | 7 | -20.3% | 7 |
 | FY08E €6.78 (2008-02-21 to 2008-03-14) | 4 | +15.6% | +12.1% to +18.2% | 0 | 4 | -15.1% | 4 |
-| FY08E €6.7 (2008-03-20 to 2008-12-24) | 41 | +33.7% | +4.9% to +179.5% | 22 | 41 | +15.8% | 41 |
+| FY08E €6.7 (2008-03-20 to 2008-12-24) | 41 | +35.4% | +4.9% to +179.5% | 22 | 41 | +15.8% | 41 |
 | latest print Q3 2007 (2008-01-04 to 2008-01-18) | 3 | +7.3% | +3.9% to +10.5% | 0 | 3 | -24.9% | 3 |
 | latest print Q4 2007 (2008-01-23 to 2008-05-09) | 16 | +13.0% | +3.9% to +18.2% | 0 | 16 | -14.9% | 16 |
-| latest print Q1 2008 (2008-05-13 to 2008-07-25) | 11 | +30.3% | +4.9% to +48.2% | 3 | 11 | +1.0% | 11 |
-| latest print Q2 2008 (2008-08-01 to 2008-10-17) | 12 | +44.2% | +28.6% to +137.6% | 9 | 12 | +23.8% | 12 |
+| latest print Q1 2008 (2008-05-13 to 2008-08-01) | 12 | +30.5% | +4.9% to +48.2% | 4 | 12 | +7.5% | 12 |
+| latest print Q2 2008 (2008-08-05 to 2008-10-17) | 11 | +44.2% | +28.6% to +137.6% | 8 | 11 | +23.8% | 11 |
 | latest print Q3 2008 (2008-10-23 to 2008-12-24) | 10 | +137.3% | +122.7% to +179.5% | 10 | 10 | +80.1% | 10 |
 
 ### 2009 (53 dates)
@@ -62,7 +65,7 @@ every date from 2009-07-31, and BUY on all 105.
 | latest print Q2 2009 (2009-07-31 to 2009-10-16) | 12 | +35.5% | +14.4% to +66.9% | 6 | 12 | +61.5% | 0 |
 | latest print Q3 2009 (2009-10-23 to 2009-12-31) | 11 | +15.1% | +4.6% to +35.1% | 1 | 2 | +40.9% | 9 |
 
-3y (2008): 38 of 52 cleared, 52 beat SPY; range +30.1% to +119.8%. 3y (2009): 41 of 53 cleared, 53 beat SPY; range +41.3% to +153.9%.
+3y (2008): 38 of 52 cleared, 52 beat SPY; range +31.2% to +119.8%. 3y (2009): 41 of 53 cleared, 53 beat SPY; range +41.3% to +153.9%.
 
 Scenario landing after two years: 92 dates nearest BASE, 13 nearest BULL, none nearest BEAR or XBULL.
 
@@ -72,6 +75,9 @@ Scenario landing after two years: 92 dates nearest BASE, 13 nearest BULL, none n
 because of them. Tables: `python3 retro/generators/su/findings_tables.py 2010,2011,2012,2013`. Returns are in euros and SPY's in dollars. Prices before 2011-09-02 are on the old share basis; the returns are adjusted for the split. The dates
 overlap heavily: they are about one rise, one fall, one recovery and one pause, not 209 observations.
 
+*Corrected on 2026-12-24:* two releases without a permitted source for their hour now count from the next trading day (retro/README.md, "SU 2010-2013"). Dates 2008-08-08 and 2011-08-05 became 2008-08-05 and
+2011-08-02, and 2011-07-29 went from FAIR to CHEAP. No observation changed.
+
 ## What happened, in one paragraph
 
 The share rose from €80.32 (2010-01-08) to €123.20 (2011-04-01), fell 42% to its low of November 2011 (€71.32 on the same basis, €35.66 after the split), recovered to about €63 in 2013 and stayed near that level for the two years after. The models said RICH
@@ -79,10 +85,10 @@ to February 2011, FAIR and CHEAP in the fall and the first months of the recover
 
 | Class | Dates | Median 2-yr return | Range | Beat SPY | Cleared 15%/yr | Call held |
 |---|---:|---:|---|---:|---:|---:|
-| CHEAP | 13 | +65.0% | +12.5% to +81.7% | 11 | 12 | 12 |
-| FAIR | 72 | +36.7% | -3.8% to +77.4% | 24 | 44 | 44 |
+| CHEAP | 14 | +65.0% | +12.5% to +81.7% | 11 | 12 | 12 |
+| FAIR | 71 | +36.2% | -3.8% to +77.4% | 24 | 44 | 43 |
 | RICH | 124 | +16.0% | -15.3% to +45.2% | 10 | 12 | 108 |
-| every date | 209 | +21.9% | -15.3% to +81.7% | 45 | 68 | 164 |
+| every date | 209 | +21.9% | -15.3% to +81.7% | 45 | 68 | 163 |
 
 | Tier | Dates | Median 2-yr return | Beat SPY | Cleared 15%/yr |
 |---|---:|---:|---:|---:|
@@ -98,12 +104,12 @@ to February 2011, FAIR and CHEAP in the fall and the first months of the recover
 3. **The first six dates of 2010 repeat the lesson of late 2009.** RICH beside BUY, with BASE carrying a guided margin fall for two years: median +34.3%, 5 of 6 ahead of SPY, one call held.
 4. **A trough EPS made 2010 look dearer than it was.** From 2010-02-19 the P/E stood on 2009's EPS (23.7x). The dates to September 2010 returned a median of +17.6%, those from October to February +1.1%, so the class held on nearly all of them, but its reason (a
    high multiple of a depressed year) was half accounting: the objective already guided a margin 1 to 3 points higher. Hypothesis: a P/E on a trough year should be read beside the guided margin. Test it on other cyclicals first.
-5. **FAIR before the fall of 2011 was the costly call.** The 23 FAIR dates from 2011-02-18 to 2011-07-29 returned a median of +6.1%, none ahead of SPY. EPS had just doubled, so the multiple looked ordinary (18x against 15x) at the peak of the price.
-6. **CHEAP came late in the fall and was right.** The 12 dates from 2011-08-19 to 2011-12-23 returned +50% to +82%, and all cleared the hurdle. The one in July (2011-07-15, +12.5%) did not.
+5. **FAIR before the fall of 2011 was the costly call.** The 22 FAIR dates from 2011-02-18 to 2011-07-22 returned a median of +6.1%, none ahead of SPY. EPS had just doubled, so the multiple looked ordinary (18x against 15x) at the peak of the price.
+6. **CHEAP came late in the fall and was right.** The 12 dates from 2011-08-19 to 2011-12-23 returned +50% to +82%, and all cleared the hurdle. The two in July (2011-07-15, +12.5%; 2011-07-29, +21.6%) did not.
 7. **The lowered margin objective of October 2011 was no signal to sell.** The 11 dates that carry it to year-end returned a median of +64.2%, all ahead of SPY.
 8. **The BEAR price said nothing.** At 8% to 25% of the market it was never near: no date landed nearest BEAR (98 nearest BASE, 111 nearest BULL). One bad year (2009) as a rate for two years running is a description of a crash, not of a bear case.
    The tier still worked because Ratio B then depends on the room to BULL alone.
-9. **The calls that move the most classes** (the IFRS-only window, 84; 2009 out of BEAR, 72) would have pushed the 2011-2012 dates in opposite directions: more RICH in the first case, more CHEAP in the second. Neither variant was scored.
+9. **The calls that move the most classes** (the IFRS-only window, 84; 2009 out of BEAR, 71) would have pushed the 2011-2012 dates in opposite directions: more RICH in the first case, more CHEAP in the second. Neither variant was scored.
 
 **What to take from it for a live SU model:** treat RICH as "expect less than the index", not as a warning of a fall; look twice when the P/E rests on a trough year or on a year that has just doubled; and give weight to CHEAP when the price falls
 faster than the guidance.
@@ -132,19 +138,19 @@ faster than the guidance.
 | Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
 |---|---|---|---|---|---|---|---|
 | class RICH, legacy tier AVOID (2011-01-07 to 2011-02-11) | 6 | +3.2% | +0.0% to +4.5% | 0 | 0 | -14.8% | 6 |
-| class FAIR, legacy tier WATCHLIST (2011-02-18 to 2011-07-29) | 21 | +9.2% | -3.8% to +21.6% | 0 | 0 | -9.0% | 5 |
+| class FAIR, legacy tier WATCHLIST (2011-02-18 to 2011-07-22) | 20 | +9.2% | -3.8% to +17.4% | 0 | 0 | -9.0% | 4 |
 | class FAIR, legacy tier AVOID (2011-04-01 to 2011-04-08) | 2 | -2.1% | -2.6% to -2.1% | 0 | 0 | -17.5% | 0 |
-| class CHEAP, legacy tier WATCHLIST (2011-07-15 to 2011-07-15) | 1 | +12.5% | +12.5% to +12.5% | 0 | 0 | +3.3% | 0 |
-| class FAIR, legacy tier ACCUMULATE (2011-08-05 to 2011-12-30) | 10 | +44.6% | +35.7% to +64.6% | 10 | 4 | +26.9% | 10 |
+| class CHEAP, legacy tier WATCHLIST (2011-07-15 to 2011-07-29) | 2 | +21.6% | +12.5% to +21.6% | 0 | 0 | +7.4% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2011-08-02 to 2011-12-30) | 10 | +44.6% | +35.7% to +64.6% | 10 | 4 | +26.9% | 10 |
 | class CHEAP, legacy tier ACCUMULATE (2011-08-19 to 2011-12-23) | 5 | +58.3% | +50.3% to +69.4% | 5 | 4 | +35.8% | 5 |
 | class CHEAP, legacy tier BUY (2011-09-09 to 2011-12-16) | 7 | +68.6% | +62.9% to +81.7% | 7 | 7 | +49.3% | 7 |
 | FY10E €3.31 (2011-01-07 to 2011-02-11) | 6 | +3.2% | +0.0% to +4.5% | 0 | 0 | -14.8% | 6 |
-| FY11E €6.55 (2011-02-18 to 2011-08-26) | 28 | +10.6% | -3.8% to +50.3% | 4 | 0 | -8.4% | 9 |
+| FY11E €6.55 (2011-02-18 to 2011-08-26) | 28 | +10.6% | -3.8% to +50.3% | 4 | 0 | -8.4% | 8 |
 | FY11E €3.275 (2011-09-02 to 2011-12-30) | 18 | +64.2% | +42.6% to +81.7% | 18 | 15 | +40.6% | 18 |
 | latest print Q3 2010 (2011-01-07 to 2011-02-11) | 6 | +3.2% | +0.0% to +4.5% | 0 | 0 | -14.8% | 6 |
 | latest print Q4 2010 (2011-02-18 to 2011-04-15) | 9 | +2.9% | -3.8% to +10.6% | 0 | 0 | -16.1% | 2 |
-| latest print Q1 2011 (2011-04-21 to 2011-07-22) | 14 | +11.2% | -3.8% to +17.4% | 0 | 0 | -6.3% | 2 |
-| latest print Q2 2011 (2011-07-29 to 2011-10-14) | 12 | +47.1% | +21.6% to +81.7% | 11 | 4 | +28.9% | 12 |
+| latest print Q1 2011 (2011-04-21 to 2011-07-29) | 15 | +11.2% | -3.8% to +21.6% | 0 | 0 | -6.3% | 2 |
+| latest print Q2 2011 (2011-08-02 to 2011-10-14) | 11 | +47.1% | +35.7% to +81.7% | 11 | 4 | +28.9% | 11 |
 | latest print Q3 2011 (2011-10-21 to 2011-12-30) | 11 | +64.2% | +43.0% to +80.5% | 11 | 11 | +42.9% | 11 |
 
 3y (52 dates with one): 16 of 52 cleared, 2 beat SPY; range +13.0% to +98.0%.

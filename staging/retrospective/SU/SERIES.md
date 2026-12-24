@@ -34,8 +34,8 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2008-07-11 | $61.34 | Schneider Electric 2007 annual results release | 2.35 | +1.20 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.2% | +57.3pp | +24.6% | ✓ |
 | 2008-07-18 | $68.01 | Schneider Electric 2007 annual results release | 2.35 | +1.11 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +33.1% | +44.7pp | +13.3% | ✓ |
 | 2008-07-25 | $70.26 | Schneider Electric 2007 annual results release | 2.35 | +1.08 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.4% | +43.7pp | +10.4% | ✓ |
-| 2008-08-01 | $66.84 | Schneider Electric first-half 2008 results release | 2.65 | +1.53 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.6% | +49.6pp | +16.9% | ✓ |
-| 2008-08-08 | $72.24 | Schneider Electric first-half 2008 results release | 2.65 | +1.46 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +33.7% | +43.3pp | +8.9% | ✓ |
+| 2008-08-01 | $66.84 | Schneider Electric 2007 annual results release | 2.35 | +1.13 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.6% | +49.6pp | +16.9% | ✓ |
+| 2008-08-05 | $69.13 | Schneider Electric first-half 2008 results release | 2.65 | +1.50 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +41.3% | +49.8pp | +13.5% | ✓ |
 | 2008-08-15 | $72.12 | Schneider Electric first-half 2008 results release | 2.65 | +1.46 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +28.6% | +41.8pp | +9.8% | ✓ |
 | 2008-08-22 | $70.17 | Schneider Electric first-half 2008 results release | 2.65 | +1.49 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.4% | +43.9pp | +13.5% | ✓ |
 | 2008-08-29 | $68.90 | Schneider Electric first-half 2008 results release | 2.65 | +1.51 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.0% | +43.4pp | +16.1% | ✓ |
@@ -190,8 +190,8 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2011-07-08 | $111.55 | Schneider Electric 2010 annual results release | 3.30 | +0.81 | 1.47x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +9.2% | -17.3pp | -4.0% | ✗ |
 | 2011-07-15 | $104.15 | Schneider Electric 2010 annual results release | 3.30 | +1.04 | 1.23x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +12.5% | -19.8pp | +3.3% | ✗ |
 | 2011-07-22 | $106.55 | Schneider Electric 2010 annual results release | 3.30 | +0.98 | 1.33x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.5% | -16.9pp | +1.5% | ✗ |
-| 2011-07-29 | $101.15 | Schneider Electric first-half 2011 results release | 2.35 | +0.10 | 1.16x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +21.6% | -13.4pp | +7.4% | ✓ |
-| 2011-08-05 | $90.75 | Schneider Electric first-half 2011 results release | 2.35 | +0.36 | 0.90x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +43.1% | -4.1pp | +20.3% | ✓ |
+| 2011-07-29 | $101.15 | Schneider Electric 2010 annual results release | 3.30 | +1.09 | 1.16x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +21.6% | -13.4pp | +7.4% | ✗ |
+| 2011-08-02 | $95.93 | Schneider Electric first-half 2011 results release | 2.35 | +0.21 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +36.2% | -4.8pp | +13.7% | ✓ |
 | 2011-08-12 | $95.39 | Schneider Electric first-half 2011 results release | 2.35 | +0.22 | 1.01x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +35.7% | -12.5pp | +14.9% | ✓ |
 | 2011-08-19 | $85.26 | Schneider Electric first-half 2011 results release | 2.35 | +0.50 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +50.3% | -1.4pp | +29.1% | ✓ |
 | 2011-08-26 | $88.45 | Schneider Electric first-half 2011 results release | 2.35 | +0.41 | 0.87x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +44.6% | -1.2pp | +24.9% | ✓ |
