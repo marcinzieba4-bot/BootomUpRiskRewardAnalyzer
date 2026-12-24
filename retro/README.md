@@ -104388,7 +104388,8 @@ How far each call moves the classes (`sens_rtx_2014.py`; no outcome consulted):
 a quarter first reported at $1.42), that nine months and the fourth quarter add to the year, and that each release's adjusted EPS less its items equals the reported one. Controls: 108, none changes an earlier date, none inert. `leak_scan --show 9999`: 0 hits in 100,707 pairs, positive control 209 of 209.
 `forward_refs`: 0 in 84 facts. `selftext`: 0 misses. No year after AS_OF appears in a model or report outside the scenario labels, and no later company name. Models of each vintage were read by eye; one note was reworded (it said that no filing "yet" restated 2014).
 
-**Firewall:** to follow.
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). At all 35 cutoffs above 0 files changed and 0 models hold planted text, with 314 models before the first and 523 before the last. The plants now cover `theme_readings`. Positive
+controls: a print planted on 2016-06-07 reaches 2016-06-10 and not 2016-06-03, and the same print citing a source dated after AS_OF is refused.
 
 **Judgement calls that could carry hindsight.** The session knew that Sikorsky was sold, that the shares bottomed in early 2016 and rose through 2017, and that the company broke up later.
 - Adjusted EPS from January 2016 (0 classes, 29 tiers). The rule is r2's and the company's guides are on it, but the 2010-2013 session kept reported figures because none other was published.
