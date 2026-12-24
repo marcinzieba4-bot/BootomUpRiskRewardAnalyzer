@@ -1746,7 +1746,7 @@
   },
   "SU183": {
    "published": "2024-04-19",
-   "filed": "release of 2024-04-19, no hour given, so used from the next trading day",
+   "filed": "deposited with the register 2024-04-19, file stamped 11:00 on its publisher's server, public by that day's Paris close",
    "title": "Schneider Electric release on talks with Bentley Systems",
    "url": "https://www.se.com/",
    "supports": "talks confirmed",
@@ -1972,7 +1972,7 @@
   },
   "SU208": {
    "published": "2026-04-30",
-   "filed": "release of 2026-04-30, no hour given, so used from the next trading day",
+   "filed": "deposited with the register 2026-04-30, file stamped 09:00 on its publisher's server, public by that day's Paris close",
    "title": "Schneider Electric first-quarter 2026 revenue release",
    "url": "https://www.se.com/",
    "supports": "Q1 2026 revenue, 2026 objectives",
@@ -9077,7 +9077,7 @@
    "source": "SU208",
    "also": [],
    "release": "Apr 30, first-quarter revenue",
-   "release_time": "release of 2026-04-30, no hour given, so used from the next trading day",
+   "release_time": "deposited with the register 2026-04-30, file stamped 09:00 on its publisher's server, public by that day's Paris close",
    "raw": {
     "rev_m": 9767.0,
     "rev_prior_m": 9325.0,

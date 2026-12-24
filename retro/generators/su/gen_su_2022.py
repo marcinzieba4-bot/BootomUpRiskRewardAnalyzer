@@ -75,7 +75,7 @@ E23 = rel("se_fy2023", "2023 annual results release", "2023 results, adjusted EP
 A23 = acc("se_a2023", "consolidated accounts 2023", "2023 income statement, shares", "2024-02-15")
 R23 = source("rd2023", T("document d'enregistrement universel 2023"), "accounts of 2022-2023, dividend, share prices", nxt("2024-03-28"),
              "available from 2024-03-28, the announcement stamped 20:05 on the register's publisher's server, so used from the next trading day", "bnains")
-BEN1 = rel("co_bentley1", "release on talks with Bentley Systems", "talks confirmed", "2024-04-19")
+BEN1 = source("co_bentley1", T("release on talks with Bentley Systems"), "talks confirmed", "2024-04-19", SAME("2024-04-19", "11:00"), "co")      # the register's own copy: FCECO074474_20240419.pdf
 S124 = rel("se_q12024", "first-quarter 2024 revenue release", "Q1 2024 revenue, 2024 objectives", "2024-04-25")
 BEN2 = rel("co_bentley2", "release on the end of its talks with Bentley Systems", "talks ended", "2024-05-22")
 OC24 = rel("co_oce24b", "release on its convertible bonds due 2031", "bonds placed", "2024-06-25")
@@ -103,7 +103,7 @@ REC = source("se_hist2025", T("historical revenues of 2023-2025 in the regions u
              "published on the results page, file made final on the day of the 2025 annual results, so used from the next trading day", "co")
 R25 = source("rd2025", T("document d'enregistrement universel 2025"), "accounts of 2024-2025, dividend, share prices", nxt("2026-03-27"),
              "available from 2026-03-27, the announcement stamped 20:05 on the register's publisher's server, so used from the next trading day", "bnains")
-S126 = rel("se_q12026", "first-quarter 2026 revenue release", "Q1 2026 revenue, 2026 objectives", "2026-04-30")
+S126 = source("se_q12026", T("first-quarter 2026 revenue release"), "Q1 2026 revenue, 2026 objectives", "2026-04-30", SAME("2026-04-30", "09:00"), "co")      # a Thursday, the last session of its week; the register's own copy: FCECO081812_20260430.pdf
 OC26 = rel("co_oce26", "release on its convertible bonds due 2034", "bonds placed", "2026-06-04")
 COG = rel("co_cognite", "release on its agreement to buy Cognite", "agreement signed", "2026-06-30")
 H126 = rel("se_h12026", "first-half 2026 results release", "H1 2026 results, Q2 2026 revenue, 2026 objectives", "2026-07-30")
