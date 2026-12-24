@@ -145,7 +145,8 @@ def organic(x):
     if x["fy"] == 2026 and x["source"] in ("RM122", "RM123", "RM124", "RM128"):
         [x.pop(k, None) for k in SG]
         b = 9.935
-        x.update(sales_b=round((b * 1.28 + b * 1.31) / 2, 4), sales_quote="v", sales_word="v", sales_range_b=[round(b * 1.28, 3), round(b * 1.31, 3)])
+        r = [round(b * 1.28, 3), round(b * 1.31, 3)]
+        x.update(sales_b=round(sum(r) / 2, 4), sales_quote="v", sales_word="v", sales_range_b=r)
         x["sales_growth"] = round((x["sales_b"] / b - 1) * 100, 1)
         x["sales_growth_range"] = [round((q / b - 1) * 100, 1) for q in x["sales_range_b"]]
 
