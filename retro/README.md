@@ -100975,10 +100975,9 @@ Not applicable with no model: `retro_tool run`, `leak_scan`, `forward_refs`, `se
 **Considered, not used.** The four dates of December 2009 on Grupo Ferrovial's FY2007 EPS (EUR 5.23) divided by the four shares exchanged for each: that is another share's EPS,
 against a P/E window of its 2000-2004 closes with a five-year hole, the substitution that the listing rule refuses.
 
-**Open to the owner.**
-- Official daily closes of Grupo Ferrovial for 2004-10-27 to 2009-12-03 would reopen the 101 dates.
-- 2008-2009 could be built as **Cintra**, its own price on its own accounts (the BKR/BHI route: Ferrovial, S.A. is the renamed Cintra, the same legal entity and ISIN). That
-  changes which company the series is. Cintra's earnings years were not tested and no outcome was looked at.
+**Decided by the owner (2026-12-24): 2008-2009 stays refused.** The alternative was to build those years as **Cintra**, its own price on its own accounts (the
+BKR/BHI route: Ferrovial, S.A. is the renamed Cintra, the same legal entity and ISIN), which would change which company the series is. Cintra's earnings
+years were not tested and no outcome was looked at. Only official daily closes of Grupo Ferrovial for 2004-10-27 to 2009-12-03 would reopen the 101 dates.
 
 **Judgement calls that could carry hindsight,** made by a builder who knows the later years: the 2012 test (46 dates, above), and the listing rule for 2009's four dates.
 
@@ -103788,7 +103787,8 @@ Checks (no model exists, so `retro_tool.py run`, outcomes and the leak scan have
   template contains it.
 
 Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
-- **FY2024 read as distorted:** the call that decides 100 dates. Both readings of the test in use agree, and the netted one is the closer;
+- **FY2024 read as distorted:** the call that decides 100 dates. Both readings of the test in use agree, and the netted one is the closer.
+  The owner decided on 2026-12-24 that the rule stays: no exception for FY2024;
 - restructuring read as a listed one-off in the netted reading (read as recurring, FY2024 fails by more);
 - quarters and trailing twelve months not read as a year (75 dates), as for CEG and CTVA;
 - stopping at the gate rather than preparing prints and signals that no model would use.

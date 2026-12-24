@@ -5576,8 +5576,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   refused, no model; see its GATE.md. Yahoo's closes from 2004-10-27 to 2009-12-04 are Cintra's, not Grupo Ferrovial's, and must never be read; the
   series starts with the merged share on 2009-12-07. FY2009 is a loss; FY2010, FY2011 and FY2012 fail the mirror of the AAPL FY2002 test (one-off
   gains larger than the rest of the year). 2012 is the close call: 46 dates pass only if impairments are netted and the listed derivative gain is
-  left out. The next range starts with the FY2013 results of February 2014 and writes the engine with the first date that passes. Open to the
-  owner: Grupo Ferrovial's official closes, or 2008-2009 as Cintra. Method, checks and calls: retro/README.md, "FER".
+  left out. The next range starts with the FY2013 results of February 2014 and writes the engine with the first date that passes. The owner
+  decided on 2026-12-24 that 2008-2009 stays refused (not built as Cintra). Method, checks and calls: retro/README.md, "FER".
   2014-2017: 60 dates refused to 2015-02-20 (FY2013 fails the one-off test too), 149 built from 2015-02-26, all RICH. EPS history is FY2014 alone (EUR 0.55):
   FY2015 and FY2016 fail the test; FY2016 is the close call (0 classes). BASE is the stated like-for-like sales growth, year to date (54 classes against growth as
   reported). Signals: like-for-like sales, 407 ETR traffic, construction order book, EBITDA and EBIT margins. Yahoo's scrip values equal the company's
@@ -5689,7 +5689,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2024-04-02 (Yahoo's when-issued days from 2024-03-27 are not read). 2021-2023 are losses, on the company's adjusted net income too. FY2024
   ($5.58) and FY2025 ($17.69) both fail the mirror of the AAPL FY2002 test: gains on business sales and an arbitration refund in 2024, the release of
   the U.S. valuation allowance in 2025. No filing gives a full-year EPS without only those items, and a distorted year can leave the history only
-  while another usable year stays in it. FY2024 is the deciding call: kept, 100 dates from 2025-01-24 would pass the gate. The fact sheet holds only
+  while another usable year stays in it. FY2024 is the deciding call: kept, 100 dates from 2025-01-24 would pass the gate; the owner decided on
+  2026-12-24 that the rule stays. The fact sheet holds only
   what decides the gate; no print, guide or signal is transcribed, and the builder (`retro/build_gev.py`) stops at a date that passes. The firewall
   is `retro/generators/gev/firewall_gev.py`, because the shared one needs a sheet with model fields. FY2026 has to pass both tests before a date can be
   built; its first quarter holds a large gain on the Prolec GE purchase. See retro/README.md, "GEV".
