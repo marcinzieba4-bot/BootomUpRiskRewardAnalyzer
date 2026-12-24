@@ -379,6 +379,209 @@
    "title": "The Boeing Company, Share repurchase and dividend (8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292713000047/0000012927-13-000047.txt",
    "supports": "the $0.73 quarterly dividend"
+  },
+  "BO55": {
+   "published": "2014-01-29",
+   "filed": "accepted 2014-01-29 07:48 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2013 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012314000750/0000950123-14-000750.txt",
+   "supports": "the Q4 2013 print and guide, and the 2013 figures"
+  },
+  "BO56": {
+   "published": "2014-02-14",
+   "filed": "accepted 2014-02-14 12:00 ET, during the session",
+   "title": "The Boeing Company, FY2013 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292714000004/0000012927-14-000004.txt",
+   "supports": "the FY2013 history vintage; the business and demand sentences"
+  },
+  "BO57": {
+   "published": "2014-03-12",
+   "filed": "accepted 2014-03-11 16:04 ET, after the close: dated the next trading day",
+   "title": "The Boeing Company, Changes to retirement plans (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292714000015/0000012927-14-000015.txt",
+   "supports": "words only: a curtailment charge in GAAP earnings of 2014, no figure of the guide changed"
+  },
+  "BO58": {
+   "published": "2014-04-23",
+   "filed": "accepted 2014-04-23 07:46 ET, before the open",
+   "title": "The Boeing Company, Q1 2014 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012314004017/0000950123-14-004017.txt",
+   "supports": "the Q1 2014 print and guide"
+  },
+  "BO59": {
+   "published": "2014-07-23",
+   "filed": "accepted 2014-07-23 07:50 ET, before the open",
+   "title": "The Boeing Company, Q2 2014 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012314007318/0000950123-14-007318.txt",
+   "supports": "the Q2 2014 print and guide"
+  },
+  "BO60": {
+   "published": "2014-10-22",
+   "filed": "accepted 2014-10-22 07:51 ET, before the open",
+   "title": "The Boeing Company, Q3 2014 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012314010390/0000950123-14-010390.txt",
+   "supports": "the Q3 2014 print and guide"
+  },
+  "BO61": {
+   "published": "2014-12-16",
+   "filed": "accepted 2014-12-15 16:59 ET, after the close: dated the next trading day",
+   "title": "The Boeing Company, Share repurchase and dividend (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292714000065/0000012927-14-000065.txt",
+   "supports": "the $0.91 quarterly dividend"
+  },
+  "BO62": {
+   "published": "2015-01-28",
+   "filed": "accepted 2015-01-28 07:47 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2014 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012315000561/0000950123-15-000561.txt",
+   "supports": "the Q4 2014 print and guide, and the 2014 figures"
+  },
+  "BO63": {
+   "published": "2015-02-12",
+   "filed": "accepted 2015-02-12 15:32 ET, during the session",
+   "title": "The Boeing Company, FY2014 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292715000011/0000012927-15-000011.txt",
+   "supports": "the FY2014 history vintage; the business and demand sentences"
+  },
+  "BO64": {
+   "published": "2015-04-22",
+   "filed": "accepted 2015-04-22 07:46 ET, before the open",
+   "title": "The Boeing Company, Q1 2015 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012315004560/0000950123-15-004560.txt",
+   "supports": "the Q1 2015 print and guide"
+  },
+  "BO65": {
+   "published": "2015-07-17",
+   "filed": "accepted 2015-07-17 08:39 ET, before the open",
+   "title": "The Boeing Company, Charge on the KC-46 tanker (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292715000050/0000012927-15-000050.txt",
+   "supports": "words only: a charge of $0.77 per share, the 2015 EPS guide to be updated on July 22"
+  },
+  "BO66": {
+   "published": "2015-07-22",
+   "filed": "accepted 2015-07-22 07:47 ET, before the open",
+   "title": "The Boeing Company, Q2 2015 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012315007564/0000950123-15-007564.txt",
+   "supports": "the Q2 2015 print and guide"
+  },
+  "BO67": {
+   "published": "2015-10-21",
+   "filed": "accepted 2015-10-21 07:40 ET, before the open",
+   "title": "The Boeing Company, Q3 2015 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012315010348/0000950123-15-010348.txt",
+   "supports": "the Q3 2015 print and guide"
+  },
+  "BO68": {
+   "published": "2015-12-16",
+   "filed": "accepted 2015-12-15 16:47 ET, after the close: dated the next trading day",
+   "title": "The Boeing Company, Share repurchase and dividend (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292715000083/0000012927-15-000083.txt",
+   "supports": "the $1.09 quarterly dividend"
+  },
+  "BO69": {
+   "published": "2016-01-22",
+   "filed": "accepted 2016-01-21 16:38 ET, after the close: dated the next trading day",
+   "title": "The Boeing Company, 747 production rate and charge (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292716000086/0000012927-16-000086.txt",
+   "supports": "words only: a charge of $0.84 per share in the fourth quarter of 2015"
+  },
+  "BO70": {
+   "published": "2016-01-27",
+   "filed": "accepted 2016-01-27 07:46 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2015 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012316013052/0000950123-16-013052.txt",
+   "supports": "the Q4 2015 print and guide, and the 2015 figures"
+  },
+  "BO71": {
+   "published": "2016-01-28",
+   "filed": "accepted 2016-01-28 10:07 ET, during the session",
+   "title": "The Boeing Company, Slides of the fourth-quarter 2015 call (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292716000094/0000012927-16-000094.txt",
+   "supports": "what the company's adjusted 2014 and 2015 core EPS leave out: display only"
+  },
+  "BO72": {
+   "published": "2016-02-10",
+   "filed": "accepted 2016-02-10 10:57 ET, during the session",
+   "title": "The Boeing Company, FY2015 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292716000099/0000012927-16-000099.txt",
+   "supports": "the FY2015 history vintage; the business and demand sentences"
+  },
+  "BO73": {
+   "published": "2016-04-27",
+   "filed": "accepted 2016-04-27 07:46 ET, before the open",
+   "title": "The Boeing Company, Q1 2016 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012316016033/0000950123-16-016033.txt",
+   "supports": "the Q1 2016 print and guide"
+  },
+  "BO74": {
+   "published": "2016-07-22",
+   "filed": "accepted 2016-07-21 16:37 ET, after the close: dated the next trading day",
+   "title": "The Boeing Company, 787 reclassification, 747 and KC-46 charges (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292716000137/0000012927-16-000137.txt",
+   "supports": "words only: an after-tax impact of $2.1 billion, the 2016 EPS guide to be updated on July 27"
+  },
+  "BO75": {
+   "published": "2016-07-27",
+   "filed": "accepted 2016-07-27 07:59 ET, before the open",
+   "title": "The Boeing Company, Q2 2016 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012316018547/0000950123-16-018547.txt",
+   "supports": "the Q2 2016 print and guide"
+  },
+  "BO76": {
+   "published": "2016-10-26",
+   "filed": "accepted 2016-10-26 07:39 ET, before the open",
+   "title": "The Boeing Company, Q3 2016 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012316020852/0000950123-16-020852.txt",
+   "supports": "the Q3 2016 print and guide"
+  },
+  "BO77": {
+   "published": "2016-12-13",
+   "filed": "accepted 2016-12-12 16:45 ET, after the close: dated the next trading day",
+   "title": "The Boeing Company, Dividend and share repurchase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292716000170/0000012927-16-000170.txt",
+   "supports": "the $1.42 quarterly dividend"
+  },
+  "BO78": {
+   "published": "2017-01-25",
+   "filed": "accepted 2017-01-25 07:44 ET, before the open",
+   "title": "The Boeing Company, Q4 and full-year 2016 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012317000426/0000950123-17-000426.txt",
+   "supports": "the Q4 2016 print and guide, and the 2016 figures"
+  },
+  "BO79": {
+   "published": "2017-02-08",
+   "filed": "accepted 2017-02-08 15:37 ET, during the session",
+   "title": "The Boeing Company, FY2016 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292717000006/0000012927-17-000006.txt",
+   "supports": "the FY2016 history vintage; the business and demand sentences"
+  },
+  "BO80": {
+   "published": "2017-04-26",
+   "filed": "accepted 2017-04-26 07:37 ET, before the open",
+   "title": "The Boeing Company, Q1 2017 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012317003588/0000950123-17-003588.txt",
+   "supports": "the Q1 2017 print and guide"
+  },
+  "BO81": {
+   "published": "2017-07-26",
+   "filed": "accepted 2017-07-26 07:54 ET, before the open",
+   "title": "The Boeing Company, Q2 2017 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012317006317/0000950123-17-006317.txt",
+   "supports": "the Q2 2017 print and guide"
+  },
+  "BO82": {
+   "published": "2017-10-25",
+   "filed": "accepted 2017-10-25 07:43 ET, before the open",
+   "title": "The Boeing Company, Q3 2017 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000095012317009196/0000950123-17-009196.txt",
+   "supports": "the Q3 2017 print and guide, and the 2016 segment revenues on the lines in use from July 1, 2017"
+  },
+  "BO83": {
+   "published": "2017-12-12",
+   "filed": "accepted 2017-12-11 17:11 ET, after the close: dated the next trading day",
+   "title": "The Boeing Company, Dividend and share repurchase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292717000082/0000012927-17-000082.txt",
+   "supports": "the $1.71 quarterly dividend"
   }
  },
  "history_vintages": [
@@ -1691,6 +1894,962 @@
     "CLOUD": "the FY2012 10-K does not use the word cloud"
    },
    "key_tail": "The 10-K says airline customers\n  may seek to postpone or cancel orders, and ties demand to traffic growth."
+  },
+  {
+   "published": "2014-02-14",
+   "sources": [
+    "BO56",
+    "BO23",
+    "BO12",
+    "BO17",
+    "BO50",
+    "BO43",
+    "BO32",
+    "BO39",
+    "BO44",
+    "BO13",
+    "BO18",
+    "BO31"
+   ],
+   "company": "The Boeing Company",
+   "exchange": "NYSE",
+   "fy_label": "FY13",
+   "why": "'Our strategy also benefits as the cyclicality of commercial and defense markets often offset' (FY2013 10-K, Item 7): the 10-K calls both of its markets cyclical, so CYCLICAL, although it says that they often offset each other (the CB, NEM and HON precedent); 'In 2013, 34% of our revenues were earned pursuant to U.S. government contracts, which include foreign military sales through the U.S. government.' (Item 1A); 'The commercial aircraft market is predominantly driven by long-term trends in airline passenger and cargo traffic.' (Item 1A)",
+   "fiscal_year_ends": {
+    "2004": "2004-12-31",
+    "2005": "2005-12-31",
+    "2006": "2006-12-31",
+    "2007": "2007-12-31",
+    "2008": "2008-12-31",
+    "2010": "2010-12-31",
+    "2011": "2011-12-31",
+    "2012": "2012-12-31",
+    "2013": "2013-12-31"
+   },
+   "eps_normalized": {
+    "2004": 2.24,
+    "2005": 2.39,
+    "2006": 3.83,
+    "2007": 5.26,
+    "2008": 3.65,
+    "2010": 4.46,
+    "2011": 4.81,
+    "2012": 5.11,
+    "2013": 5.96
+   },
+   "eps_detail": {
+    "2004": {
+     "figure": 2.24,
+     "source": "BO23",
+     "basis": "GAAP"
+    },
+    "2005": {
+     "figure": 2.39,
+     "source": "BO12",
+     "basis": "the company's, before the items it lists",
+     "reported": 3.19,
+     "reported_source": "BO32"
+    },
+    "2006": {
+     "figure": 3.83,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 2.84,
+     "reported_source": "BO39"
+    },
+    "2007": {
+     "figure": 5.26,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.26,
+     "reported_source": "BO44"
+    },
+    "2008": {
+     "figure": 3.65,
+     "source": "BO50",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "figure": 4.46,
+     "source": "BO56",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "figure": 4.81,
+     "source": "BO43",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.33,
+     "reported_source": "BO56"
+    },
+    "2012": {
+     "figure": 5.11,
+     "source": "BO56",
+     "basis": "GAAP"
+    },
+    "2013": {
+     "figure": 5.96,
+     "source": "BO56",
+     "basis": "GAAP"
+    }
+   },
+   "eps_excluded": {
+    "2009": "the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them"
+   },
+   "normalization": "diluted EPS from continuing operations (before the cumulative effect of accounting changes), each year from the latest filing that reports it, up to the FY2013 10-K; a year for which the company publishes an EPS before the one-off items it lists uses that figure: 2005 $2.39 before tax settlements and business sales ($3.19 as reported; Q4 2006 release); 2006 $3.83 before the settlement with the Department of Justice and the Connexion exit ($2.84; Q4 2007 release, whose definition keeps tax items in); 2007 $5.26 (as reported from continuing operations); 2008 as reported, $3.65, with the strike and the 747 charge in it: no EPS without them is published, only estimates of each effect; 2009 is excluded: the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them; 2010 as reported, $4.46, with a tax settlement of $0.50 and a health care tax charge of $0.20 in it: no EPS without them is published; 2011 $4.81 before a tax settlement of $0.53 a share ($5.33 as reported from continuing operations; Q4 2011 release); 2012 as reported, $5.11: core EPS leaves out pension cost, which recurs; 2013 as reported, $5.96, with a litigation charge of $0.34 and a tax benefit of $0.28 in it: no EPS without them is published",
+   "revenue_usd_b": {
+    "2004": 51.4,
+    "2005": 53.621,
+    "2006": 61.53,
+    "2007": 66.387,
+    "2008": 60.909,
+    "2009": 68.281,
+    "2010": 64.306,
+    "2011": 68.735,
+    "2012": 81.698,
+    "2013": 86.623
+   },
+   "revenue_sources": {
+    "2004": "BO23",
+    "2005": "BO32",
+    "2006": "BO39",
+    "2007": "BO44",
+    "2008": "BO50",
+    "2009": "BO56",
+    "2010": "BO56",
+    "2011": "BO56",
+    "2012": "BO56",
+    "2013": "BO56"
+   },
+   "diluted_shares_m": {
+    "2004": 813.0,
+    "2005": 802.9,
+    "2006": 787.6,
+    "2007": 772.5,
+    "2008": 729.0,
+    "2009": 713.4,
+    "2010": 744.3,
+    "2011": 753.1,
+    "2012": 763.8,
+    "2013": 769.5
+   },
+   "shares_sources": {
+    "2004": "BO13",
+    "2005": "BO18",
+    "2006": "BO23",
+    "2007": "BO32",
+    "2008": "BO39",
+    "2009": "BO44",
+    "2010": "BO50",
+    "2011": "BO56",
+    "2012": "BO56",
+    "2013": "BO56"
+   },
+   "pe_window_start": null,
+   "prev_fy_op_margin": 7.58,
+   "prev_fy_op_margin_note": "earnings from operations $6,562M / revenues $86,623M (FY2013 10-K)",
+   "prev_fy_pretax_margin": 7.19,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $6,232M / revenues $86,623M (FY2013 10-K)",
+   "prev_fy_sales_growth": 6.0,
+   "prev_fy_backlog_pct": 13.5,
+   "prev_fy_deliv_pct": 7.8,
+   "tax_rate": 0.2641,
+   "tax_note": "income tax expense $1,646M / earnings before income taxes $6,232M (FY2013 10-K)",
+   "cash_b": 15.258,
+   "cash_label": "FY13",
+   "cash_words": "cash, cash equivalents and short-term and other investments",
+   "cash_note": "cash and cash equivalents $9,088M and short-term and other investments $6,170M at December 31, 2013 (FY2013 10-K)",
+   "ocf_b": 8.179,
+   "ocf_note": "net cash from operating activities $8,179M in 2013 (FY2013 10-K)",
+   "cash_return_text": "common shares repurchased $2,801M in 2013 (FY2013 10-K)",
+   "business_line": "commercial jet aircraft, defense, space and security systems, and customer financing",
+   "groups": [
+    [
+     "Commercial Airplanes",
+     52.981,
+     7.8
+    ],
+    [
+     "Defense, Space & Security",
+     33.197,
+     1.8
+    ],
+    [
+     "Boeing Capital",
+     0.408,
+     -12.8
+    ]
+   ],
+   "groups_basis": "FY13 revenues by segment (FY2013 10-K, five-year summary; other revenues and eliminations left out)",
+   "theme_reads": {
+    "CLOUD": "the FY2013 10-K does not use the word cloud",
+    "ECOMMERCE": "nor e-commerce or internet"
+   },
+   "key_tail": "The 10-K says airline customers\n  may seek to postpone or cancel orders, and ties demand to traffic growth."
+  },
+  {
+   "published": "2015-02-12",
+   "sources": [
+    "BO63",
+    "BO12",
+    "BO17",
+    "BO50",
+    "BO43",
+    "BO32",
+    "BO39",
+    "BO44",
+    "BO56",
+    "BO18",
+    "BO23",
+    "BO31"
+   ],
+   "company": "The Boeing Company",
+   "exchange": "NYSE",
+   "fy_label": "FY14",
+   "why": "'Our strategy also benefits us as the cyclicality of commercial and defense markets sometimes offset' (FY2014 10-K, Item 7): the 10-K calls both of its markets cyclical, so CYCLICAL, although it says that they sometimes offset each other (the CB, NEM and HON precedent); 'In 2014, 30% of our revenues were earned pursuant to U.S. government contracts, which include foreign military sales through the U.S. government.' (Item 1A); 'The commercial aircraft market is predominantly driven by long-term trends in airline passenger and cargo traffic.' (Item 1A)",
+   "fiscal_year_ends": {
+    "2005": "2005-12-31",
+    "2006": "2006-12-31",
+    "2007": "2007-12-31",
+    "2008": "2008-12-31",
+    "2010": "2010-12-31",
+    "2011": "2011-12-31",
+    "2012": "2012-12-31",
+    "2013": "2013-12-31",
+    "2014": "2014-12-31"
+   },
+   "eps_normalized": {
+    "2005": 2.39,
+    "2006": 3.83,
+    "2007": 5.26,
+    "2008": 3.65,
+    "2010": 4.46,
+    "2011": 4.81,
+    "2012": 5.11,
+    "2013": 5.96,
+    "2014": 7.38
+   },
+   "eps_detail": {
+    "2005": {
+     "figure": 2.39,
+     "source": "BO12",
+     "basis": "the company's, before the items it lists",
+     "reported": 3.19,
+     "reported_source": "BO32"
+    },
+    "2006": {
+     "figure": 3.83,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 2.84,
+     "reported_source": "BO39"
+    },
+    "2007": {
+     "figure": 5.26,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.26,
+     "reported_source": "BO44"
+    },
+    "2008": {
+     "figure": 3.65,
+     "source": "BO50",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "figure": 4.46,
+     "source": "BO63",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "figure": 4.81,
+     "source": "BO43",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.33,
+     "reported_source": "BO63"
+    },
+    "2012": {
+     "figure": 5.11,
+     "source": "BO63",
+     "basis": "GAAP"
+    },
+    "2013": {
+     "figure": 5.96,
+     "source": "BO63",
+     "basis": "GAAP"
+    },
+    "2014": {
+     "figure": 7.38,
+     "source": "BO63",
+     "basis": "GAAP"
+    }
+   },
+   "eps_excluded": {
+    "2009": "the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them"
+   },
+   "normalization": "diluted EPS from continuing operations (before the cumulative effect of accounting changes), each year from the latest filing that reports it, up to the FY2014 10-K; a year for which the company publishes an EPS before the one-off items it lists uses that figure: 2005 $2.39 before tax settlements and business sales ($3.19 as reported; Q4 2006 release); 2006 $3.83 before the settlement with the Department of Justice and the Connexion exit ($2.84; Q4 2007 release, whose definition keeps tax items in); 2007 $5.26 (as reported from continuing operations); 2008 as reported, $3.65, with the strike and the 747 charge in it: no EPS without them is published, only estimates of each effect; 2009 is excluded: the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them; 2010 as reported, $4.46, with a tax settlement of $0.50 and a health care tax charge of $0.20 in it: no EPS without them is published; 2011 $4.81 before a tax settlement of $0.53 a share ($5.33 as reported from continuing operations; Q4 2011 release); 2012 as reported, $5.11: core EPS leaves out pension cost, which recurs; 2013 as reported, $5.96, with a litigation charge of $0.34 and a tax benefit of $0.28 in it: no EPS without them is published; 2014 as reported, $7.38, with a tanker charge of $0.37, retirement plan charges of $0.29 and tax benefits in it: no EPS without them alone is published",
+   "revenue_usd_b": {
+    "2005": 53.621,
+    "2006": 61.53,
+    "2007": 66.387,
+    "2008": 60.909,
+    "2009": 68.281,
+    "2010": 64.306,
+    "2011": 68.735,
+    "2012": 81.698,
+    "2013": 86.623,
+    "2014": 90.762
+   },
+   "revenue_sources": {
+    "2005": "BO32",
+    "2006": "BO39",
+    "2007": "BO44",
+    "2008": "BO50",
+    "2009": "BO56",
+    "2010": "BO63",
+    "2011": "BO63",
+    "2012": "BO63",
+    "2013": "BO63",
+    "2014": "BO63"
+   },
+   "diluted_shares_m": {
+    "2005": 802.9,
+    "2006": 787.6,
+    "2007": 772.5,
+    "2008": 729.0,
+    "2009": 713.4,
+    "2010": 744.3,
+    "2011": 753.1,
+    "2012": 763.8,
+    "2013": 769.5,
+    "2014": 738.0
+   },
+   "shares_sources": {
+    "2005": "BO18",
+    "2006": "BO23",
+    "2007": "BO32",
+    "2008": "BO39",
+    "2009": "BO44",
+    "2010": "BO50",
+    "2011": "BO56",
+    "2012": "BO63",
+    "2013": "BO63",
+    "2014": "BO63"
+   },
+   "pe_window_start": null,
+   "prev_fy_op_margin": 8.23,
+   "prev_fy_op_margin_note": "earnings from operations $7,473M / revenues $90,762M (FY2014 10-K)",
+   "prev_fy_pretax_margin": 7.86,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $7,137M / revenues $90,762M (FY2014 10-K)",
+   "prev_fy_sales_growth": 4.8,
+   "prev_fy_backlog_pct": 15.2,
+   "prev_fy_deliv_pct": 11.6,
+   "tax_rate": 0.2369,
+   "tax_note": "income tax expense $1,691M / earnings before income taxes $7,137M (FY2014 10-K)",
+   "cash_b": 13.092,
+   "cash_label": "FY14",
+   "cash_words": "cash, cash equivalents and short-term and other investments",
+   "cash_note": "cash and cash equivalents $11,733M and short-term and other investments $1,359M at December 31, 2014 (FY2014 10-K)",
+   "ocf_b": 8.858,
+   "ocf_note": "net cash from operating activities $8,858M in 2014 (FY2014 10-K)",
+   "cash_return_text": "common shares repurchased $6,001M in 2014 (FY2014 10-K)",
+   "business_line": "commercial jet aircraft, defense, space and security systems, and customer financing",
+   "groups": [
+    [
+     "Commercial Airplanes",
+     59.99,
+     13.2
+    ],
+    [
+     "Defense, Space & Security",
+     30.881,
+     -7.0
+    ],
+    [
+     "Boeing Capital",
+     0.416,
+     2.0
+    ]
+   ],
+   "groups_basis": "FY14 revenues by segment (FY2014 10-K, five-year summary; other revenues and eliminations left out)",
+   "theme_reads": {
+    "CLOUD": "the FY2014 10-K does not use the word cloud",
+    "ECOMMERCE": "nor e-commerce or internet",
+    "STREAMING": "nor streaming or television",
+    "ENERGY_TRANSITION": "nor climate or emissions, and names 'environmental regulations' as one of many influences on aircraft demand"
+   },
+   "key_tail": "The 10-K says airline customers\n  may seek to postpone or cancel orders, and ties demand to traffic growth."
+  },
+  {
+   "published": "2016-02-10",
+   "sources": [
+    "BO72",
+    "BO17",
+    "BO50",
+    "BO63",
+    "BO43",
+    "BO39",
+    "BO44",
+    "BO56",
+    "BO23",
+    "BO32",
+    "BO31"
+   ],
+   "company": "The Boeing Company",
+   "exchange": "NYSE",
+   "fy_label": "FY15",
+   "why": "'Our strategy also benefits us as the cyclicality of commercial and defense markets sometimes offset' (FY2015 10-K, Item 7): the 10-K calls both of its markets cyclical, so CYCLICAL, although it says that they sometimes offset each other (the CB, NEM and HON precedent); 'In 2015, 27% of our revenues were earned pursuant to U.S. government contracts, which include foreign military sales through the U.S. government.' (Item 1A); 'The commercial aircraft market is predominantly driven by long-term trends in airline passenger and cargo traffic.' (Item 1A)",
+   "fiscal_year_ends": {
+    "2006": "2006-12-31",
+    "2007": "2007-12-31",
+    "2008": "2008-12-31",
+    "2010": "2010-12-31",
+    "2011": "2011-12-31",
+    "2012": "2012-12-31",
+    "2013": "2013-12-31",
+    "2014": "2014-12-31",
+    "2015": "2015-12-31"
+   },
+   "eps_normalized": {
+    "2006": 3.83,
+    "2007": 5.26,
+    "2008": 3.65,
+    "2010": 4.46,
+    "2011": 4.81,
+    "2012": 5.11,
+    "2013": 5.96,
+    "2014": 7.38,
+    "2015": 7.44
+   },
+   "eps_detail": {
+    "2006": {
+     "figure": 3.83,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 2.84,
+     "reported_source": "BO39"
+    },
+    "2007": {
+     "figure": 5.26,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.26,
+     "reported_source": "BO44"
+    },
+    "2008": {
+     "figure": 3.65,
+     "source": "BO50",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "figure": 4.46,
+     "source": "BO63",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "figure": 4.81,
+     "source": "BO43",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.33,
+     "reported_source": "BO72"
+    },
+    "2012": {
+     "figure": 5.11,
+     "source": "BO72",
+     "basis": "GAAP"
+    },
+    "2013": {
+     "figure": 5.96,
+     "source": "BO72",
+     "basis": "GAAP"
+    },
+    "2014": {
+     "figure": 7.38,
+     "source": "BO72",
+     "basis": "GAAP"
+    },
+    "2015": {
+     "figure": 7.44,
+     "source": "BO72",
+     "basis": "GAAP"
+    }
+   },
+   "eps_excluded": {
+    "2009": "the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them"
+   },
+   "normalization": "diluted EPS from continuing operations (before the cumulative effect of accounting changes), each year from the latest filing that reports it, up to the FY2015 10-K; a year for which the company publishes an EPS before the one-off items it lists uses that figure: 2006 $3.83 before the settlement with the Department of Justice and the Connexion exit ($2.84; Q4 2007 release, whose definition keeps tax items in); 2007 $5.26 (as reported from continuing operations); 2008 as reported, $3.65, with the strike and the 747 charge in it: no EPS without them is published, only estimates of each effect; 2009 is excluded: the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them; 2010 as reported, $4.46, with a tax settlement of $0.50 and a health care tax charge of $0.20 in it: no EPS without them is published; 2011 $4.81 before a tax settlement of $0.53 a share ($5.33 as reported from continuing operations; Q4 2011 release); 2012 as reported, $5.11: core EPS leaves out pension cost, which recurs; 2013 as reported, $5.96, with a litigation charge of $0.34 and a tax benefit of $0.28 in it: no EPS without them is published; 2014 as reported, $7.38, with a tanker charge of $0.37, retirement plan charges of $0.29 and tax benefits in it: no EPS without them alone is published; 2015 as reported, $7.44, with charges of $1.61 a share on the tanker and the 747 in it: no EPS without them alone is published",
+   "revenue_usd_b": {
+    "2006": 61.53,
+    "2007": 66.387,
+    "2008": 60.909,
+    "2009": 68.281,
+    "2010": 64.306,
+    "2011": 68.735,
+    "2012": 81.698,
+    "2013": 86.623,
+    "2014": 90.762,
+    "2015": 96.114
+   },
+   "revenue_sources": {
+    "2006": "BO39",
+    "2007": "BO44",
+    "2008": "BO50",
+    "2009": "BO56",
+    "2010": "BO63",
+    "2011": "BO72",
+    "2012": "BO72",
+    "2013": "BO72",
+    "2014": "BO72",
+    "2015": "BO72"
+   },
+   "diluted_shares_m": {
+    "2006": 787.6,
+    "2007": 772.5,
+    "2008": 729.0,
+    "2009": 713.4,
+    "2010": 744.3,
+    "2011": 753.1,
+    "2012": 763.8,
+    "2013": 769.5,
+    "2014": 738.0,
+    "2015": 696.1
+   },
+   "shares_sources": {
+    "2006": "BO23",
+    "2007": "BO32",
+    "2008": "BO39",
+    "2009": "BO44",
+    "2010": "BO50",
+    "2011": "BO56",
+    "2012": "BO63",
+    "2013": "BO72",
+    "2014": "BO72",
+    "2015": "BO72"
+   },
+   "pe_window_start": null,
+   "prev_fy_op_margin": 7.74,
+   "prev_fy_op_margin_note": "earnings from operations $7,443M / revenues $96,114M (FY2015 10-K)",
+   "prev_fy_pretax_margin": 7.44,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $7,155M / revenues $96,114M (FY2015 10-K)",
+   "prev_fy_sales_growth": 5.9,
+   "prev_fy_backlog_pct": -2.2,
+   "prev_fy_deliv_pct": 5.4,
+   "tax_rate": 0.2766,
+   "tax_note": "income tax expense $1,979M / earnings before income taxes $7,155M (FY2015 10-K)",
+   "cash_b": 12.052,
+   "cash_label": "FY15",
+   "cash_words": "cash, cash equivalents and short-term and other investments",
+   "cash_note": "cash and cash equivalents $11,302M and short-term and other investments $750M at December 31, 2015 (FY2015 10-K)",
+   "ocf_b": 9.363,
+   "ocf_note": "net cash from operating activities $9,363M in 2015 (FY2015 10-K)",
+   "cash_return_text": "common shares repurchased $6,751M in 2015 (FY2015 10-K)",
+   "business_line": "commercial jet aircraft, defense, space and security systems, and customer financing",
+   "groups": [
+    [
+     "Commercial Airplanes",
+     66.048,
+     10.1
+    ],
+    [
+     "Defense, Space & Security",
+     30.388,
+     -1.6
+    ],
+    [
+     "Boeing Capital",
+     0.413,
+     -0.7
+    ]
+   ],
+   "groups_basis": "FY15 revenues by segment (FY2015 10-K, five-year summary; other revenues and eliminations left out)",
+   "theme_reads": {
+    "CLOUD": "the FY2015 10-K does not use the word cloud",
+    "ECOMMERCE": "nor e-commerce or internet",
+    "STREAMING": "nor streaming or television",
+    "ENERGY_TRANSITION": "nor climate or emissions, and names 'environmental regulations' as one of many influences on aircraft demand"
+   },
+   "key_tail": "The 10-K says airline customers\n  may seek to postpone or cancel orders, and ties demand to traffic growth."
+  },
+  {
+   "published": "2017-02-08",
+   "sources": [
+    "BO79",
+    "BO17",
+    "BO50",
+    "BO63",
+    "BO43",
+    "BO44",
+    "BO72",
+    "BO56",
+    "BO32",
+    "BO39",
+    "BO31"
+   ],
+   "company": "The Boeing Company",
+   "exchange": "NYSE",
+   "fy_label": "FY16",
+   "why": "'Our strategy also benefits us as the cyclicality of commercial and defense markets sometimes offset' (FY2016 10-K, Item 7): the 10-K calls both of its markets cyclical, so CYCLICAL, although it says that they sometimes offset each other (the CB, NEM and HON precedent); 'In 2016, 23% of our revenues were earned pursuant to U.S. government contracts, which include foreign military sales through the U.S. government.' (Item 1A); 'The commercial aircraft market is predominantly driven by long-term trends in airline passenger and cargo traffic.' (Item 1A)",
+   "fiscal_year_ends": {
+    "2007": "2007-12-31",
+    "2008": "2008-12-31",
+    "2010": "2010-12-31",
+    "2011": "2011-12-31",
+    "2012": "2012-12-31",
+    "2013": "2013-12-31",
+    "2014": "2014-12-31",
+    "2015": "2015-12-31",
+    "2016": "2016-12-31"
+   },
+   "eps_normalized": {
+    "2007": 5.26,
+    "2008": 3.65,
+    "2010": 4.46,
+    "2011": 4.81,
+    "2012": 5.11,
+    "2013": 5.96,
+    "2014": 7.38,
+    "2015": 7.44,
+    "2016": 7.61
+   },
+   "eps_detail": {
+    "2007": {
+     "figure": 5.26,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.26,
+     "reported_source": "BO44"
+    },
+    "2008": {
+     "figure": 3.65,
+     "source": "BO50",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "figure": 4.46,
+     "source": "BO63",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "figure": 4.81,
+     "source": "BO43",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.33,
+     "reported_source": "BO72"
+    },
+    "2012": {
+     "figure": 5.11,
+     "source": "BO79",
+     "basis": "GAAP"
+    },
+    "2013": {
+     "figure": 5.96,
+     "source": "BO79",
+     "basis": "GAAP"
+    },
+    "2014": {
+     "figure": 7.38,
+     "source": "BO79",
+     "basis": "GAAP"
+    },
+    "2015": {
+     "figure": 7.44,
+     "source": "BO79",
+     "basis": "GAAP"
+    },
+    "2016": {
+     "figure": 7.61,
+     "source": "BO79",
+     "basis": "GAAP"
+    }
+   },
+   "eps_excluded": {
+    "2009": "the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them"
+   },
+   "normalization": "diluted EPS from continuing operations (before the cumulative effect of accounting changes), each year from the latest filing that reports it, up to the FY2016 10-K; a year for which the company publishes an EPS before the one-off items it lists uses that figure: 2007 $5.26 (as reported from continuing operations); 2008 as reported, $3.65, with the strike and the 747 charge in it: no EPS without them is published, only estimates of each effect; 2009 is excluded: the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them; 2010 as reported, $4.46, with a tax settlement of $0.50 and a health care tax charge of $0.20 in it: no EPS without them is published; 2011 $4.81 before a tax settlement of $0.53 a share ($5.33 as reported from continuing operations; Q4 2011 release); 2012 as reported, $5.11: core EPS leaves out pension cost, which recurs; 2013 as reported, $5.96, with a litigation charge of $0.34 and a tax benefit of $0.28 in it: no EPS without them is published; 2014 as reported, $7.38, with a tanker charge of $0.37, retirement plan charges of $0.29 and tax benefits in it: no EPS without them alone is published; 2015 as reported, $7.44, with charges of $1.61 a share on the tanker and the 747 in it: no EPS without them alone is published; 2016 as reported, $7.61, with second-quarter items of $3.23 a share (787 reclassification, 747 and tanker charges) and tax benefits in it: no EPS without them alone is published",
+   "revenue_usd_b": {
+    "2007": 66.387,
+    "2008": 60.909,
+    "2009": 68.281,
+    "2010": 64.306,
+    "2011": 68.735,
+    "2012": 81.698,
+    "2013": 86.623,
+    "2014": 90.762,
+    "2015": 96.114,
+    "2016": 94.571
+   },
+   "revenue_sources": {
+    "2007": "BO44",
+    "2008": "BO50",
+    "2009": "BO56",
+    "2010": "BO63",
+    "2011": "BO72",
+    "2012": "BO79",
+    "2013": "BO79",
+    "2014": "BO79",
+    "2015": "BO79",
+    "2016": "BO79"
+   },
+   "diluted_shares_m": {
+    "2007": 772.5,
+    "2008": 729.0,
+    "2009": 713.4,
+    "2010": 744.3,
+    "2011": 753.1,
+    "2012": 763.8,
+    "2013": 769.5,
+    "2014": 738.0,
+    "2015": 696.1,
+    "2016": 643.8
+   },
+   "shares_sources": {
+    "2007": "BO32",
+    "2008": "BO39",
+    "2009": "BO44",
+    "2010": "BO50",
+    "2011": "BO56",
+    "2012": "BO63",
+    "2013": "BO72",
+    "2014": "BO79",
+    "2015": "BO79",
+    "2016": "BO79"
+   },
+   "pe_window_start": null,
+   "prev_fy_op_margin": 6.17,
+   "prev_fy_op_margin_note": "earnings from operations $5,834M / revenues $94,571M (FY2016 10-K)",
+   "prev_fy_pretax_margin": 5.89,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $5,568M / revenues $94,571M (FY2016 10-K)",
+   "prev_fy_sales_growth": -1.6,
+   "prev_fy_backlog_pct": -3.8,
+   "prev_fy_deliv_pct": -1.8,
+   "tax_rate": 0.1209,
+   "tax_note": "income tax expense $673M / earnings before income taxes $5,568M (FY2016 10-K)",
+   "cash_b": 10.029,
+   "cash_label": "FY16",
+   "cash_words": "cash, cash equivalents and short-term and other investments",
+   "cash_note": "cash and cash equivalents $8,801M and short-term and other investments $1,228M at December 31, 2016 (FY2016 10-K)",
+   "ocf_b": 10.499,
+   "ocf_note": "net cash from operating activities $10,499M in 2016 (FY2016 10-K)",
+   "cash_return_text": "common shares repurchased $7,001M in 2016 (FY2016 10-K)",
+   "business_line": "commercial jet aircraft, defense, space and security systems, and customer financing",
+   "groups": [
+    [
+     "Commercial Airplanes",
+     65.069,
+     -1.5
+    ],
+    [
+     "Defense, Space & Security",
+     29.498,
+     -2.9
+    ],
+    [
+     "Boeing Capital",
+     0.298,
+     -27.8
+    ]
+   ],
+   "groups_basis": "FY16 revenues by segment (FY2016 10-K, five-year summary; other revenues and eliminations left out)",
+   "theme_reads": {
+    "CLOUD": "the FY2016 10-K does not use the word cloud",
+    "ECOMMERCE": "nor e-commerce or internet",
+    "STREAMING": "nor streaming or television",
+    "ENERGY_TRANSITION": "nor climate or emissions, and names 'environmental regulations' as one of many influences on aircraft demand"
+   },
+   "key_tail": "The 10-K says airline customers\n  may seek to postpone or cancel orders, and ties demand to traffic growth."
+  },
+  {
+   "published": "2017-10-25",
+   "sources": [
+    "BO79",
+    "BO17",
+    "BO50",
+    "BO63",
+    "BO43",
+    "BO44",
+    "BO72",
+    "BO56",
+    "BO32",
+    "BO39",
+    "BO31",
+    "BO82"
+   ],
+   "company": "The Boeing Company",
+   "exchange": "NYSE",
+   "fy_label": "FY16",
+   "why": "'Our strategy also benefits us as the cyclicality of commercial and defense markets sometimes offset' (FY2016 10-K, Item 7): the 10-K calls both of its markets cyclical, so CYCLICAL, although it says that they sometimes offset each other (the CB, NEM and HON precedent); 'In 2016, 23% of our revenues were earned pursuant to U.S. government contracts, which include foreign military sales through the U.S. government.' (Item 1A); 'The commercial aircraft market is predominantly driven by long-term trends in airline passenger and cargo traffic.' (Item 1A)",
+   "fiscal_year_ends": {
+    "2007": "2007-12-31",
+    "2008": "2008-12-31",
+    "2010": "2010-12-31",
+    "2011": "2011-12-31",
+    "2012": "2012-12-31",
+    "2013": "2013-12-31",
+    "2014": "2014-12-31",
+    "2015": "2015-12-31",
+    "2016": "2016-12-31"
+   },
+   "eps_normalized": {
+    "2007": 5.26,
+    "2008": 3.65,
+    "2010": 4.46,
+    "2011": 4.81,
+    "2012": 5.11,
+    "2013": 5.96,
+    "2014": 7.38,
+    "2015": 7.44,
+    "2016": 7.61
+   },
+   "eps_detail": {
+    "2007": {
+     "figure": 5.26,
+     "source": "BO17",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.26,
+     "reported_source": "BO44"
+    },
+    "2008": {
+     "figure": 3.65,
+     "source": "BO50",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "figure": 4.46,
+     "source": "BO63",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "figure": 4.81,
+     "source": "BO43",
+     "basis": "the company's, before the items it lists",
+     "reported": 5.33,
+     "reported_source": "BO72"
+    },
+    "2012": {
+     "figure": 5.11,
+     "source": "BO79",
+     "basis": "GAAP"
+    },
+    "2013": {
+     "figure": 5.96,
+     "source": "BO79",
+     "basis": "GAAP"
+    },
+    "2014": {
+     "figure": 7.38,
+     "source": "BO79",
+     "basis": "GAAP"
+    },
+    "2015": {
+     "figure": 7.44,
+     "source": "BO79",
+     "basis": "GAAP"
+    },
+    "2016": {
+     "figure": 7.61,
+     "source": "BO79",
+     "basis": "GAAP"
+    }
+   },
+   "eps_excluded": {
+    "2009": "the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them"
+   },
+   "normalization": "diluted EPS from continuing operations (before the cumulative effect of accounting changes), each year from the latest filing that reports it, up to the FY2016 10-K; a year for which the company publishes an EPS before the one-off items it lists uses that figure: 2007 $5.26 (as reported from continuing operations); 2008 as reported, $3.65, with the strike and the 747 charge in it: no EPS without them is published, only estimates of each effect; 2009 is excluded: the 787 and 747 events, which the company puts at a combined $3.58 a share (Q4 2009 release), are larger than the year's $1.87 from continuing operations, and it publishes no EPS without them; 2010 as reported, $4.46, with a tax settlement of $0.50 and a health care tax charge of $0.20 in it: no EPS without them is published; 2011 $4.81 before a tax settlement of $0.53 a share ($5.33 as reported from continuing operations; Q4 2011 release); 2012 as reported, $5.11: core EPS leaves out pension cost, which recurs; 2013 as reported, $5.96, with a litigation charge of $0.34 and a tax benefit of $0.28 in it: no EPS without them is published; 2014 as reported, $7.38, with a tanker charge of $0.37, retirement plan charges of $0.29 and tax benefits in it: no EPS without them alone is published; 2015 as reported, $7.44, with charges of $1.61 a share on the tanker and the 747 in it: no EPS without them alone is published; 2016 as reported, $7.61, with second-quarter items of $3.23 a share (787 reclassification, 747 and tanker charges) and tax benefits in it: no EPS without them alone is published",
+   "revenue_usd_b": {
+    "2007": 66.387,
+    "2008": 60.909,
+    "2009": 68.281,
+    "2010": 64.306,
+    "2011": 68.735,
+    "2012": 81.698,
+    "2013": 86.623,
+    "2014": 90.762,
+    "2015": 96.114,
+    "2016": 94.571
+   },
+   "revenue_sources": {
+    "2007": "BO44",
+    "2008": "BO50",
+    "2009": "BO56",
+    "2010": "BO63",
+    "2011": "BO72",
+    "2012": "BO79",
+    "2013": "BO79",
+    "2014": "BO79",
+    "2015": "BO79",
+    "2016": "BO79"
+   },
+   "diluted_shares_m": {
+    "2007": 772.5,
+    "2008": 729.0,
+    "2009": 713.4,
+    "2010": 744.3,
+    "2011": 753.1,
+    "2012": 763.8,
+    "2013": 769.5,
+    "2014": 738.0,
+    "2015": 696.1,
+    "2016": 643.8
+   },
+   "shares_sources": {
+    "2007": "BO32",
+    "2008": "BO39",
+    "2009": "BO44",
+    "2010": "BO50",
+    "2011": "BO56",
+    "2012": "BO63",
+    "2013": "BO72",
+    "2014": "BO79",
+    "2015": "BO79",
+    "2016": "BO79"
+   },
+   "pe_window_start": null,
+   "prev_fy_op_margin": 6.17,
+   "prev_fy_op_margin_note": "earnings from operations $5,834M / revenues $94,571M (FY2016 10-K)",
+   "prev_fy_pretax_margin": 5.89,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $5,568M / revenues $94,571M (FY2016 10-K)",
+   "prev_fy_sales_growth": -1.6,
+   "prev_fy_backlog_pct": -3.8,
+   "prev_fy_deliv_pct": -1.8,
+   "tax_rate": 0.1209,
+   "tax_note": "income tax expense $673M / earnings before income taxes $5,568M (FY2016 10-K)",
+   "cash_b": 10.029,
+   "cash_label": "FY16",
+   "cash_words": "cash, cash equivalents and short-term and other investments",
+   "cash_note": "cash and cash equivalents $8,801M and short-term and other investments $1,228M at December 31, 2016 (FY2016 10-K)",
+   "ocf_b": 10.499,
+   "ocf_note": "net cash from operating activities $10,499M in 2016 (FY2016 10-K)",
+   "cash_return_text": "common shares repurchased $7,001M in 2016 (FY2016 10-K)",
+   "business_line": "commercial jet aircraft, defense, space and security systems, and customer financing",
+   "groups": [
+    [
+     "Commercial Airplanes",
+     58.012,
+     null
+    ],
+    [
+     "Defense, Space & Security",
+     22.563,
+     null
+    ],
+    [
+     "Global Services",
+     13.925,
+     null
+    ],
+    [
+     "Boeing Capital",
+     0.298,
+     null
+    ]
+   ],
+   "groups_basis": "FY16-recast revenues by segment (the lines in use from July 1, 2017; four quarters in the Q3 2017 release; other revenues and eliminations left out)",
+   "theme_reads": {
+    "CLOUD": "the FY2016 10-K does not use the word cloud",
+    "ECOMMERCE": "nor e-commerce or internet",
+    "STREAMING": "nor streaming or television",
+    "ENERGY_TRANSITION": "nor climate or emissions, and names 'environmental regulations' as one of many influences on aircraft demand"
+   },
+   "key_tail": "The 10-K says airline customers\n  may seek to postpone or cancel orders, and ties demand to traffic growth."
   }
  ],
  "prints": [
@@ -2870,6 +4029,738 @@
    "next_print": "Q4 2013 print (late January)",
    "cash_return_text": "'During the quarter, the company repurchased 7.6 million shares for $0.8 billion and paid $0.4 billion in dividends, reflecting an 11 percent increase in dividends paid compared to the same period of the prior year'",
    "note": "the release on its guide: 'earnings per share guidance increased to between $5.40 and $5.55'"
+  },
+  {
+   "quarter": "Q4 2013",
+   "fy": 2013,
+   "q": 4,
+   "published": "2014-01-29",
+   "source": "BO55",
+   "release": "Jan 29",
+   "release_time": "before the open on Jan 29: 8-K accepted 07:48 ET",
+   "period_end": "2013-12-31",
+   "raw": {
+    "rev_m": 23785.0,
+    "rev_prior_m": 22302.0,
+    "op_m": 1515.0,
+    "op_prior_m": 1624.0,
+    "backlog_b": 422.6,
+    "backlog_prior_b": 372.4,
+    "deliveries": 172,
+    "deliveries_prior": 165,
+    "diluted_shares_m": 768.4
+   },
+   "backlog_prior_source": "BO49",
+   "backlog_prior_label": "December 31, 2012 (Q4 2012 release)",
+   "sales_b": 23.785,
+   "sales_pct": 6.6,
+   "backlog_pct": 13.5,
+   "deliv_pct": 4.2,
+   "op_margin": 6.37,
+   "op_margin_bp": -91.2,
+   "eps_q": 1.61,
+   "eps_q_prior": 1.28,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 25.8,
+   "diluted_shares_m": 768.4,
+   "next_print": "Q1 2014 print (late April)",
+   "cash_return_text": "'During the quarter, the company repurchased 7.6 million shares for $1.0 billion and paid $0.4 billion in dividends, reflecting a 10 percent increase in dividends paid compared to the same period of the prior year'",
+   "note": "the release on one-offs: 'Core and GAAP earnings per share includes a charge of $0.34 per share related to A-12 partially offset by a benefit of $0.28 per share for a tax regulation change'",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 5.96,
+    "eps_reported": 5.96,
+    "revenue_usd_b": 86.623,
+    "diluted_shares_m": 769.5,
+    "normalization_note": "2013 as reported, $5.96, with a litigation charge of $0.34 and a tax benefit of $0.28 in it: no EPS without them is published (Q4 2013 release)",
+    "op_margin": 7.58,
+    "pretax_margin": 7.19,
+    "pretax_margin_note": "earnings before income taxes $6,232M / revenues $86,623M (Q4 2013 release)",
+    "sales_growth": 6.0,
+    "backlog_pct": 13.5,
+    "deliv_pct": 7.8,
+    "tax_rate": 0.2641,
+    "tax_note": "income tax expense $1,646M / earnings before income taxes $6,232M",
+    "groups": [
+     [
+      "Commercial Airplanes",
+      52.981,
+      7.8
+     ],
+     [
+      "Defense, Space & Security",
+      33.197,
+      1.8
+     ],
+     [
+      "Boeing Capital",
+      0.408,
+      -12.8
+     ]
+    ],
+    "groups_basis": "FY13 revenues by segment (Q4 2013 release; other revenues and eliminations left out)"
+   }
+  },
+  {
+   "quarter": "Q1 2014",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-04-23",
+   "source": "BO58",
+   "release": "Apr 23",
+   "release_time": "before the open on Apr 23: 8-K accepted 07:46 ET",
+   "period_end": "2014-03-31",
+   "raw": {
+    "rev_m": 20465.0,
+    "rev_prior_m": 18893.0,
+    "op_m": 1542.0,
+    "op_prior_m": 1528.0,
+    "backlog_b": 422.7,
+    "backlog_prior_b": 373.6,
+    "deliveries": 161,
+    "deliveries_prior": 137,
+    "diluted_shares_m": 754.1
+   },
+   "backlog_prior_source": "BO51",
+   "backlog_prior_label": "March 31, 2013 (Q1 2013 release)",
+   "sales_b": 20.465,
+   "sales_pct": 8.3,
+   "backlog_pct": 13.1,
+   "deliv_pct": 17.5,
+   "op_margin": 7.53,
+   "op_margin_bp": -55.3,
+   "eps_q": 1.28,
+   "eps_q_prior": 1.44,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": -11.1,
+   "diluted_shares_m": 754.1,
+   "next_print": "Q2 2014 print (late July)",
+   "cash_return_text": "'During the quarter, the company repurchased 19.4 million shares for $2.5 billion, leaving $8.3 billion remaining under the current repurchase authorization expected to be completed over the next 2-3 years'",
+   "note": "the release on one-offs: 'GAAP earnings from operations included previously announced non-cash charges totaling $334 million ($0.29 per share) for retirement plan changes'"
+  },
+  {
+   "quarter": "Q2 2014",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-07-23",
+   "source": "BO59",
+   "release": "Jul 23",
+   "release_time": "before the open on Jul 23: 8-K accepted 07:50 ET",
+   "period_end": "2014-06-30",
+   "raw": {
+    "rev_m": 22045.0,
+    "rev_prior_m": 21815.0,
+    "op_m": 1787.0,
+    "op_prior_m": 1716.0,
+    "backlog_b": 426.0,
+    "backlog_prior_b": 389.2,
+    "deliveries": 181,
+    "deliveries_prior": 169,
+    "diluted_shares_m": 740.1
+   },
+   "backlog_prior_source": "BO52",
+   "backlog_prior_label": "June 30, 2013 (Q2 2013 release)",
+   "sales_b": 22.045,
+   "sales_pct": 1.1,
+   "backlog_pct": 9.5,
+   "deliv_pct": 7.1,
+   "op_margin": 8.11,
+   "op_margin_bp": 24.0,
+   "eps_q": 2.24,
+   "eps_q_prior": 1.41,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 58.9,
+   "diluted_shares_m": 740.1,
+   "next_print": "Q3 2014 print (late October)",
+   "cash_return_text": "'During the quarter, the company repurchased 11.4 million shares for $1.5 billion, leaving $6.8 billion remaining under the current repurchase authorization expected to be completed over approximately the next two years'",
+   "note": "the release on one-offs: 'Second-quarter 2014 results included a $272 million after-tax charge ($0.37 per share) on the KC-46A Tanker program reflecting the cost of additional engineering and systems installation work required to complete the Engineering and Manufacturing Development contract. Favorable tax items include the previously announced tax benefit of $116 million for the 2007-2008 tax settlement, as well as an additional tax benefit of $408 million in the second quarter'"
+  },
+  {
+   "quarter": "Q3 2014",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-10-22",
+   "source": "BO60",
+   "release": "Oct 22",
+   "release_time": "before the open on Oct 22: 8-K accepted 07:51 ET",
+   "period_end": "2014-09-30",
+   "raw": {
+    "rev_m": 23784.0,
+    "rev_prior_m": 22130.0,
+    "op_m": 2119.0,
+    "op_prior_m": 1803.0,
+    "backlog_b": 475.1,
+    "backlog_prior_b": 395.2,
+    "deliveries": 186,
+    "deliveries_prior": 170,
+    "diluted_shares_m": 731.9
+   },
+   "backlog_prior_source": "BO53",
+   "backlog_prior_label": "September 30, 2013 (Q3 2013 release)",
+   "sales_b": 23.784,
+   "sales_pct": 7.5,
+   "backlog_pct": 20.2,
+   "deliv_pct": 9.4,
+   "op_margin": 8.91,
+   "op_margin_bp": 76.2,
+   "eps_q": 1.86,
+   "eps_q_prior": 1.51,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 23.2,
+   "diluted_shares_m": 731.9,
+   "next_print": "Q4 2014 print (late January)",
+   "cash_return_text": "'During the quarter, the company repurchased 8 million shares for $1 billion, leaving $5.8 billion remaining under the current repurchase authorization expected to be completed over approximately the next one to two years'",
+   "note": "the release on its guide: 'GAAP earnings per share guidance for 2014 increased to between $6.90 and $7.10, from $6.85 to $7.05'"
+  },
+  {
+   "quarter": "Q4 2014",
+   "fy": 2014,
+   "q": 4,
+   "published": "2015-01-28",
+   "source": "BO62",
+   "release": "Jan 28",
+   "release_time": "before the open on Jan 28: 8-K accepted 07:47 ET",
+   "period_end": "2014-12-31",
+   "raw": {
+    "rev_m": 24468.0,
+    "rev_prior_m": 23785.0,
+    "op_m": 2025.0,
+    "op_prior_m": 1515.0,
+    "backlog_b": 487.0,
+    "backlog_prior_b": 422.6,
+    "deliveries": 195,
+    "deliveries_prior": 172,
+    "diluted_shares_m": 724.8
+   },
+   "backlog_prior_source": "BO55",
+   "backlog_prior_label": "December 31, 2013 (Q4 2013 release)",
+   "sales_b": 24.468,
+   "sales_pct": 2.9,
+   "backlog_pct": 15.2,
+   "deliv_pct": 13.4,
+   "op_margin": 8.28,
+   "op_margin_bp": 190.7,
+   "eps_q": 2.02,
+   "eps_q_prior": 1.61,
+   "eps_basis": "diluted EPS from continuing operations",
+   "eps_pct": 25.5,
+   "diluted_shares_m": 724.8,
+   "next_print": "Q1 2015 print (late April)",
+   "cash_return_text": "'During the quarter, the company repurchased 7.8 million shares for $1 billion and paid $0.5 billion in dividends'",
+   "note": "the release on a one-off a year earlier: 'Fourth-quarter 2013 results included a $406 million non-cash charge ($0.34 per share) related to the A-12 settlement'",
+   "fy_actual": {
+    "fy": 2014,
+    "fy_label": "FY14",
+    "eps_normalized": 7.38,
+    "eps_reported": 7.38,
+    "revenue_usd_b": 90.762,
+    "diluted_shares_m": 738.0,
+    "normalization_note": "2014 as reported, $7.38, with a tanker charge of $0.37, retirement plan charges of $0.29 and tax benefits in it: no EPS without them alone is published (Q4 2014 release)",
+    "op_margin": 8.23,
+    "pretax_margin": 7.86,
+    "pretax_margin_note": "earnings before income taxes $7,137M / revenues $90,762M (Q4 2014 release)",
+    "sales_growth": 4.8,
+    "backlog_pct": 15.2,
+    "deliv_pct": 11.6,
+    "tax_rate": 0.2369,
+    "tax_note": "income tax expense $1,691M / earnings before income taxes $7,137M",
+    "groups": [
+     [
+      "Commercial Airplanes",
+      59.99,
+      13.2
+     ],
+     [
+      "Defense, Space & Security",
+      30.881,
+      -7.0
+     ],
+     [
+      "Boeing Capital",
+      0.416,
+      2.0
+     ]
+    ],
+    "groups_basis": "FY14 revenues by segment (Q4 2014 release; other revenues and eliminations left out)"
+   }
+  },
+  {
+   "quarter": "Q1 2015",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-04-22",
+   "source": "BO64",
+   "release": "Apr 22",
+   "release_time": "before the open on Apr 22: 8-K accepted 07:46 ET",
+   "period_end": "2015-03-31",
+   "raw": {
+    "rev_m": 22149.0,
+    "rev_prior_m": 20465.0,
+    "op_m": 2019.0,
+    "op_prior_m": 1542.0,
+    "backlog_b": 482.6,
+    "backlog_prior_b": 422.7,
+    "deliveries": 184,
+    "deliveries_prior": 161,
+    "diluted_shares_m": 714.2
+   },
+   "backlog_prior_source": "BO58",
+   "backlog_prior_label": "March 31, 2014 (Q1 2014 release)",
+   "sales_b": 22.149,
+   "sales_pct": 8.2,
+   "backlog_pct": 14.2,
+   "deliv_pct": 14.3,
+   "op_margin": 9.12,
+   "op_margin_bp": 158.1,
+   "eps_q": 1.87,
+   "eps_q_prior": 1.28,
+   "eps_basis": "diluted EPS (GAAP)",
+   "eps_pct": 46.1,
+   "diluted_shares_m": 714.2,
+   "next_print": "Q2 2015 print (late July)",
+   "cash_return_text": "'During the quarter, the company repurchased 17 million shares for $2.5 billion, leaving $9.5 billion remaining under the current repurchase authorization which is expected to be completed over approximately the next two to three years'",
+   "note": "the release on its guide: 'The Company reaffirmed its 2015 financial and deliveries guidance'"
+  },
+  {
+   "quarter": "Q2 2015",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-07-22",
+   "source": "BO66",
+   "release": "Jul 22",
+   "release_time": "before the open on Jul 22: 8-K accepted 07:47 ET",
+   "period_end": "2015-06-30",
+   "raw": {
+    "rev_m": 24543.0,
+    "rev_prior_m": 22045.0,
+    "op_m": 1683.0,
+    "op_prior_m": 1787.0,
+    "backlog_b": 479.2,
+    "backlog_prior_b": 426.0,
+    "deliveries": 197,
+    "deliveries_prior": 181,
+    "diluted_shares_m": 698.9
+   },
+   "backlog_prior_source": "BO59",
+   "backlog_prior_label": "June 30, 2014 (Q2 2014 release)",
+   "sales_b": 24.543,
+   "sales_pct": 11.3,
+   "backlog_pct": 12.5,
+   "deliv_pct": 8.8,
+   "op_margin": 6.86,
+   "op_margin_bp": -124.9,
+   "eps_q": 1.59,
+   "eps_q_prior": 2.24,
+   "eps_basis": "diluted EPS (GAAP)",
+   "eps_pct": -29.0,
+   "diluted_shares_m": 698.9,
+   "next_print": "Q3 2015 print (late October)",
+   "cash_return_text": "'During the quarter, the company repurchased 14 million shares for $2.0 billion, leaving $7.5 billion remaining under the current repurchase authorization which is expected to be completed over approximately the next two years'",
+   "note": "the release on a one-off: 'Second quarter 2015 results included the previously announced $536 million after-tax charge ($0.77 per share) on the KC-46 Tanker program reflecting higher estimated costs'"
+  },
+  {
+   "quarter": "Q3 2015",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-10-21",
+   "source": "BO67",
+   "release": "Oct 21",
+   "release_time": "before the open on Oct 21: 8-K accepted 07:40 ET",
+   "period_end": "2015-09-30",
+   "raw": {
+    "rev_m": 25849.0,
+    "rev_prior_m": 23784.0,
+    "op_m": 2580.0,
+    "op_prior_m": 2119.0,
+    "backlog_b": 472.2,
+    "backlog_prior_b": 475.1,
+    "deliveries": 199,
+    "deliveries_prior": 186,
+    "diluted_shares_m": 689.0
+   },
+   "backlog_prior_source": "BO60",
+   "backlog_prior_label": "September 30, 2014 (Q3 2014 release)",
+   "sales_b": 25.849,
+   "sales_pct": 8.7,
+   "backlog_pct": -0.6,
+   "deliv_pct": 7.0,
+   "op_margin": 9.98,
+   "op_margin_bp": 107.2,
+   "eps_q": 2.47,
+   "eps_q_prior": 1.86,
+   "eps_basis": "diluted EPS (GAAP)",
+   "eps_pct": 32.8,
+   "diluted_shares_m": 689.0,
+   "next_print": "Q4 2015 print (late January)",
+   "cash_return_text": "'During the quarter, the company repurchased 11 million shares for $1.5 billion, leaving $6.0 billion remaining under the current repurchase authorization'",
+   "note": "the release on its guide: 'GAAP earnings per share guidance for 2015 increased to between $7.65 and $7.85, from $7.60 and $7.80'"
+  },
+  {
+   "quarter": "Q4 2015",
+   "fy": 2015,
+   "q": 4,
+   "published": "2016-01-27",
+   "source": "BO70",
+   "release": "Jan 27",
+   "release_time": "before the open on Jan 27: 8-K accepted 07:46 ET",
+   "period_end": "2015-12-31",
+   "raw": {
+    "rev_m": 23573.0,
+    "rev_prior_m": 24468.0,
+    "op_m": 1161.0,
+    "op_prior_m": 2025.0,
+    "backlog_b": 476.6,
+    "backlog_prior_b": 487.0,
+    "deliveries": 182,
+    "deliveries_prior": 195,
+    "diluted_shares_m": 681.2
+   },
+   "backlog_prior_source": "BO62",
+   "backlog_prior_label": "December 31, 2014 (Q4 2014 release)",
+   "sales_b": 23.573,
+   "sales_pct": -3.7,
+   "backlog_pct": -2.1,
+   "deliv_pct": -6.7,
+   "op_margin": 4.93,
+   "op_margin_bp": -335.1,
+   "eps_q": 1.51,
+   "eps_q_prior": 2.02,
+   "eps_basis": "diluted EPS (GAAP)",
+   "eps_pct": -25.2,
+   "diluted_shares_m": 681.2,
+   "next_print": "Q1 2016 print (late April)",
+   "cash_return_text": "'During the quarter, the company repurchased 5 million shares for $0.8 billion and paid $0.6 billion in dividends'",
+   "note": "the release on a one-off: 'Fourth quarter 2015 results reflect the previously announced $569 million after-tax charge ($0.84 per share) on the 747 program as a result of a slow recovery in the air cargo market'",
+   "fy_actual": {
+    "fy": 2015,
+    "fy_label": "FY15",
+    "eps_normalized": 7.44,
+    "eps_reported": 7.44,
+    "revenue_usd_b": 96.114,
+    "diluted_shares_m": 696.1,
+    "normalization_note": "2015 as reported, $7.44, with charges of $1.61 a share on the tanker and the 747 in it: no EPS without them alone is published (Q4 2015 release)",
+    "op_margin": 7.74,
+    "pretax_margin": 7.44,
+    "pretax_margin_note": "earnings before income taxes $7,155M / revenues $96,114M (Q4 2015 release)",
+    "sales_growth": 5.9,
+    "backlog_pct": -2.1,
+    "deliv_pct": 5.4,
+    "tax_rate": 0.2766,
+    "tax_note": "income tax expense $1,979M / earnings before income taxes $7,155M",
+    "groups": [
+     [
+      "Commercial Airplanes",
+      66.048,
+      10.1
+     ],
+     [
+      "Defense, Space & Security",
+      30.388,
+      -1.6
+     ],
+     [
+      "Boeing Capital",
+      0.413,
+      -0.7
+     ]
+    ],
+    "groups_basis": "FY15 revenues by segment (Q4 2015 release; other revenues and eliminations left out)"
+   }
+  },
+  {
+   "quarter": "Q1 2016",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-04-27",
+   "source": "BO73",
+   "release": "Apr 27",
+   "release_time": "before the open on Apr 27: 8-K accepted 07:46 ET",
+   "period_end": "2016-03-31",
+   "raw": {
+    "rev_m": 22632.0,
+    "rev_prior_m": 22149.0,
+    "op_m": 1788.0,
+    "op_prior_m": 2019.0,
+    "backlog_b": 470.2,
+    "backlog_prior_b": 482.6,
+    "deliveries": 176,
+    "deliveries_prior": 184,
+    "diluted_shares_m": 665.8
+   },
+   "backlog_prior_source": "BO64",
+   "backlog_prior_label": "March 31, 2015 (Q1 2015 release)",
+   "sales_b": 22.632,
+   "sales_pct": 2.2,
+   "backlog_pct": -2.6,
+   "deliv_pct": -4.3,
+   "op_margin": 7.9,
+   "op_margin_bp": -121.5,
+   "eps_q": 1.83,
+   "eps_q_prior": 1.87,
+   "eps_basis": "diluted EPS (GAAP)",
+   "eps_pct": -2.1,
+   "diluted_shares_m": 665.8,
+   "next_print": "Q2 2016 print (late July)",
+   "cash_return_text": "'During the quarter, the company repurchased 28.6 million shares for $3.5 billion, leaving $10.5 billion remaining under the current repurchase authorization which is expected to be completed over approximately the next two years'",
+   "note": "the release on a one-off: 'a $156 million after-tax charge ($0.24 per share) on the KC-46 Tanker program to maintain schedule'"
+  },
+  {
+   "quarter": "Q2 2016",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-07-27",
+   "source": "BO75",
+   "release": "Jul 27",
+   "release_time": "before the open on Jul 27: 8-K accepted 07:59 ET",
+   "period_end": "2016-06-30",
+   "raw": {
+    "rev_m": 24755.0,
+    "rev_prior_m": 24543.0,
+    "op_m": -419.0,
+    "op_prior_m": 1683.0,
+    "backlog_b": 463.0,
+    "backlog_prior_b": 479.2,
+    "deliveries": 199,
+    "deliveries_prior": 197,
+    "diluted_shares_m": 636.3
+   },
+   "backlog_prior_source": "BO66",
+   "backlog_prior_label": "June 30, 2015 (Q2 2015 release)",
+   "sales_b": 24.755,
+   "sales_pct": 0.9,
+   "backlog_pct": -3.4,
+   "deliv_pct": 1.0,
+   "op_margin": -1.69,
+   "op_margin_bp": -855.0,
+   "eps_q": -0.37,
+   "eps_q_prior": 1.59,
+   "eps_basis": "diluted EPS (GAAP)",
+   "eps_pct": -123.3,
+   "diluted_shares_m": 636.3,
+   "next_print": "Q3 2016 print (late October)",
+   "cash_return_text": "'During the quarter, the company repurchased 15.3 million shares for $2.0 billion, leaving $8.5 billion remaining under the current repurchase authorization which is expected to be completed over approximately the next two years'",
+   "note": "the release on one-offs: 'GAAP loss per share of $0.37 and core loss per share (non-GAAP)* of $0.44 reflect the previously announced 787 cost reclassification ($1.33 per share) and charges on the 747 program ($1.28 per share) and the KC-46 Tanker program ($0.62 per share)'"
+  },
+  {
+   "quarter": "Q3 2016",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-10-26",
+   "source": "BO76",
+   "release": "Oct 26",
+   "release_time": "before the open on Oct 26: 8-K accepted 07:39 ET",
+   "period_end": "2016-09-30",
+   "raw": {
+    "rev_m": 23898.0,
+    "rev_prior_m": 25849.0,
+    "op_m": 2282.0,
+    "op_prior_m": 2580.0,
+    "backlog_b": 448.9,
+    "backlog_prior_b": 472.2,
+    "deliveries": 188,
+    "deliveries_prior": 199,
+    "diluted_shares_m": 632.7
+   },
+   "backlog_prior_source": "BO67",
+   "backlog_prior_label": "September 30, 2015 (Q3 2015 release)",
+   "sales_b": 23.898,
+   "sales_pct": -7.5,
+   "backlog_pct": -4.9,
+   "deliv_pct": -5.5,
+   "op_margin": 9.55,
+   "op_margin_bp": -43.2,
+   "eps_q": 3.6,
+   "eps_q_prior": 2.47,
+   "eps_basis": "diluted EPS (GAAP)",
+   "eps_pct": 45.7,
+   "diluted_shares_m": 632.7,
+   "next_print": "Q4 2016 print (late January)",
+   "cash_return_text": "'During the quarter, the company repurchased 7.6 million shares for $1.0 billion, leaving $7.5 billion remaining under the current repurchase authorization'",
+   "note": "the release on tax items: 'reflecting overall solid execution on production programs and services, favorable tax items ($0.98 per share), and timing of aircraft deliveries'"
+  },
+  {
+   "quarter": "Q4 2016",
+   "fy": 2016,
+   "q": 4,
+   "published": "2017-01-25",
+   "source": "BO78",
+   "release": "Jan 25",
+   "release_time": "before the open on Jan 25: 8-K accepted 07:44 ET",
+   "period_end": "2016-12-31",
+   "raw": {
+    "rev_m": 23286.0,
+    "rev_prior_m": 23573.0,
+    "op_m": 2183.0,
+    "op_prior_m": 1161.0,
+    "backlog_b": 458.3,
+    "backlog_prior_b": 476.6,
+    "deliveries": 185,
+    "deliveries_prior": 182,
+    "diluted_shares_m": 630.3
+   },
+   "backlog_prior_source": "BO70",
+   "backlog_prior_label": "December 31, 2015 (Q4 2015 release)",
+   "sales_b": 23.286,
+   "sales_pct": -1.2,
+   "backlog_pct": -3.8,
+   "deliv_pct": 1.6,
+   "op_margin": 9.37,
+   "op_margin_bp": 445.0,
+   "eps_q": 2.59,
+   "eps_q_prior": 1.51,
+   "eps_basis": "diluted EPS (GAAP)",
+   "eps_pct": 71.5,
+   "diluted_shares_m": 630.3,
+   "next_print": "Q1 2017 print (late April)",
+   "cash_return_text": "'During the quarter, the company repurchased 3.7 million shares for $500 million and paid $672 million in dividends'",
+   "note": "the release on a one-off: 'a $243 million pre-tax charge on the KC-46 Tanker program primarily related to additional effort to incorporate previously identified changes into initial production aircraft'",
+   "fy_actual": {
+    "fy": 2016,
+    "fy_label": "FY16",
+    "eps_normalized": 7.61,
+    "eps_reported": 7.61,
+    "revenue_usd_b": 94.571,
+    "diluted_shares_m": 643.8,
+    "normalization_note": "2016 as reported, $7.61, with second-quarter items of $3.23 a share (787 reclassification, 747 and tanker charges) and tax benefits in it: no EPS without them alone is published (Q4 2016 release)",
+    "op_margin": 6.17,
+    "pretax_margin": 5.89,
+    "pretax_margin_note": "earnings before income taxes $5,568M / revenues $94,571M (Q4 2016 release)",
+    "sales_growth": -1.6,
+    "backlog_pct": -3.8,
+    "deliv_pct": -1.8,
+    "tax_rate": 0.1209,
+    "tax_note": "income tax expense $673M / earnings before income taxes $5,568M",
+    "groups": [
+     [
+      "Commercial Airplanes",
+      65.069,
+      -1.5
+     ],
+     [
+      "Defense, Space & Security",
+      29.498,
+      -2.9
+     ],
+     [
+      "Boeing Capital",
+      0.298,
+      -27.8
+     ]
+    ],
+    "groups_basis": "FY16 revenues by segment (Q4 2016 release; other revenues and eliminations left out)"
+   }
+  },
+  {
+   "quarter": "Q1 2017",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-04-26",
+   "source": "BO80",
+   "release": "Apr 26",
+   "release_time": "before the open on Apr 26: 8-K accepted 07:37 ET",
+   "period_end": "2017-03-31",
+   "raw": {
+    "rev_m": 20976.0,
+    "rev_prior_m": 22632.0,
+    "op_m": 2024.0,
+    "op_prior_m": 1788.0,
+    "backlog_b": 461.5,
+    "backlog_prior_b": 470.2,
+    "deliveries": 169,
+    "deliveries_prior": 176,
+    "diluted_shares_m": 621.2
+   },
+   "backlog_prior_source": "BO73",
+   "backlog_prior_label": "March 31, 2016 (Q1 2016 release)",
+   "sales_b": 20.976,
+   "sales_pct": -7.3,
+   "backlog_pct": -1.9,
+   "deliv_pct": -4.0,
+   "op_margin": 9.65,
+   "op_margin_bp": 174.9,
+   "eps_q": 2.34,
+   "eps_q_prior": 1.83,
+   "eps_basis": "diluted EPS (GAAP)",
+   "eps_pct": 27.9,
+   "diluted_shares_m": 621.2,
+   "next_print": "Q2 2017 print (late July)",
+   "cash_return_text": "'During the quarter, the company repurchased 14.9 million shares for $2.5 billion, leaving $11.5 billion remaining under the current repurchase authorization which is expected to be completed over approximately the next two years'",
+   "note": "the release on its guide: 'GAAP earnings per share guidance increased to between $10.35 and $10.55 from $10.25 and $10.45'"
+  },
+  {
+   "quarter": "Q2 2017",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-07-26",
+   "source": "BO81",
+   "release": "Jul 26",
+   "release_time": "before the open on Jul 26: 8-K accepted 07:54 ET",
+   "period_end": "2017-06-30",
+   "raw": {
+    "rev_m": 22739.0,
+    "rev_prior_m": 24755.0,
+    "op_m": 2535.0,
+    "op_prior_m": -419.0,
+    "backlog_b": 467.6,
+    "backlog_prior_b": 463.0,
+    "deliveries": 183,
+    "deliveries_prior": 199,
+    "diluted_shares_m": 609.6
+   },
+   "backlog_prior_source": "BO75",
+   "backlog_prior_label": "June 30, 2016 (Q2 2016 release)",
+   "sales_b": 22.739,
+   "sales_pct": -8.1,
+   "backlog_pct": 1.0,
+   "deliv_pct": -8.0,
+   "op_margin": 11.15,
+   "op_margin_bp": 1284.1,
+   "eps_q": 2.89,
+   "eps_q_prior": -0.37,
+   "eps_basis": "diluted EPS (GAAP)",
+   "eps_pct": 881.1,
+   "diluted_shares_m": 609.6,
+   "next_print": "Q3 2017 print (late October)",
+   "cash_return_text": "'During the quarter, the company repurchased 13.6 million shares for $2.5 billion, leaving $9.0 billion remaining under the current repurchase authorization'",
+   "note": "the release on its guide: 'GAAP earnings per share guidance increased to between $11.10 and $11.30 from $10.35 and $10.55'"
+  },
+  {
+   "quarter": "Q3 2017",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-10-25",
+   "source": "BO82",
+   "release": "Oct 25",
+   "release_time": "before the open on Oct 25: 8-K accepted 07:43 ET",
+   "period_end": "2017-09-30",
+   "raw": {
+    "rev_m": 24309.0,
+    "rev_prior_m": 23898.0,
+    "op_m": 2689.0,
+    "op_prior_m": 2282.0,
+    "backlog_b": 459.871,
+    "backlog_prior_b": 448.9,
+    "deliveries": 202,
+    "deliveries_prior": 188,
+    "diluted_shares_m": 606.3
+   },
+   "backlog_prior_source": "BO76",
+   "backlog_prior_label": "September 30, 2016 (Q3 2016 release)",
+   "sales_b": 24.309,
+   "sales_pct": 1.7,
+   "backlog_pct": 2.4,
+   "deliv_pct": 7.4,
+   "op_margin": 11.06,
+   "op_margin_bp": 151.3,
+   "eps_q": 3.06,
+   "eps_q_prior": 3.6,
+   "eps_basis": "diluted EPS (GAAP)",
+   "eps_pct": -15.0,
+   "diluted_shares_m": 606.3,
+   "next_print": "Q4 2017 print (late January)",
+   "cash_return_text": "'During the quarter, the company repurchased 11 million shares for $2.5 billion, leaving $6.5 billion remaining under the current repurchase authorization'",
+   "note": "the release on its guide: 'Full year EPS guidance is increased to between $11.20 and $11.40 from $11.10 and $11.30'"
   }
  ],
  "guides": [
@@ -3447,6 +5338,338 @@
    "cfo_words": "more than $7 billion",
    "deliv_words": "635-645",
    "note": "core EPS $6.50-6.65 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-01-29",
+   "source": "BO55",
+   "doc": "Q4 2013 release",
+   "rev_guide_usd_b": [
+    87.5,
+    90.5
+   ],
+   "eps_guide": [
+    6.1,
+    6.3
+   ],
+   "eps_words": "$6.10 - 6.30",
+   "rev_words": "$87.5 - 90.5",
+   "cfo_words": "about $6.25 billion",
+   "deliv_words": "715-725",
+   "note": "core EPS $7.00-7.20 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-03-12",
+   "source": "BO57",
+   "doc": "8-K of March 11, 2014",
+   "note": "8-K of March 11, 2014, no figure of the guide changed: 'GAAP earnings for 2014 will also include a non-cash pension curtailment charge of approximately $110 million that will be recorded in the first quarter'"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-04-23",
+   "source": "BO58",
+   "doc": "Q1 2014 release",
+   "rev_guide_usd_b": [
+    87.5,
+    90.5
+   ],
+   "eps_guide": [
+    6.1,
+    6.3
+   ],
+   "eps_words": "$6.10 - 6.30",
+   "rev_words": "$87.5 - 90.5",
+   "cfo_words": "about $6.25 billion",
+   "deliv_words": "715-725",
+   "note": "core EPS $7.15-7.35 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-07-23",
+   "source": "BO59",
+   "doc": "Q2 2014 release",
+   "rev_guide_usd_b": [
+    87.5,
+    90.5
+   ],
+   "eps_guide": [
+    6.85,
+    7.05
+   ],
+   "eps_words": "$6.85 - 7.05",
+   "rev_words": "$87.5 - 90.5",
+   "cfo_words": "about $6.25 billion",
+   "deliv_words": "715-725",
+   "note": "core EPS $7.90-8.10 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-10-22",
+   "source": "BO60",
+   "doc": "Q3 2014 release",
+   "rev_guide_usd_b": [
+    87.5,
+    90.5
+   ],
+   "eps_guide": [
+    6.9,
+    7.1
+   ],
+   "eps_words": "$6.90 - 7.10",
+   "rev_words": "$87.5 - 90.5",
+   "cfo_words": "more than $6.25 billion",
+   "deliv_words": "715-725",
+   "note": "core EPS $8.10-8.30 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-01-28",
+   "source": "BO62",
+   "doc": "Q4 2014 release",
+   "rev_guide_usd_b": [
+    94.5,
+    96.5
+   ],
+   "eps_guide": [
+    8.1,
+    8.3
+   ],
+   "eps_words": "$8.10 - 8.30",
+   "rev_words": "$94.5 - 96.5",
+   "cfo_words": "more than $9 billion",
+   "deliv_words": "750-755",
+   "note": "core EPS $8.20-8.40 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-04-22",
+   "source": "BO64",
+   "doc": "Q1 2015 release",
+   "rev_guide_usd_b": [
+    94.5,
+    96.5
+   ],
+   "eps_guide": [
+    8.1,
+    8.3
+   ],
+   "eps_words": "$8.10 - 8.30",
+   "rev_words": "$94.5 - 96.5",
+   "cfo_words": "more than $9 billion",
+   "deliv_words": "750-755",
+   "note": "core EPS $8.20-8.40 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-07-17",
+   "source": "BO65",
+   "doc": "8-K of July 17, 2015",
+   "note": "8-K of July 17, 2015, no figure of the guide changed: 'The after-tax charge of $536 million ($0.77 per share) reflects higher estimated engineering and manufacturing costs'; 'The company will update guidance on Wednesday, July 22 and expects an adjustment to 2015 EPS guidance that will reflect the impact of the Tanker charge'"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-07-22",
+   "source": "BO66",
+   "doc": "Q2 2015 release",
+   "rev_guide_usd_b": [
+    94.5,
+    96.5
+   ],
+   "eps_guide": [
+    7.6,
+    7.8
+   ],
+   "eps_words": "$7.60 - 7.80",
+   "rev_words": "$94.5 - 96.5",
+   "cfo_words": "more than $9 billion",
+   "deliv_words": "750-755",
+   "note": "core EPS $7.70-7.90 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-10-21",
+   "source": "BO67",
+   "doc": "Q3 2015 release",
+   "rev_guide_usd_b": [
+    95.0,
+    97.0
+   ],
+   "eps_guide": [
+    7.65,
+    7.85
+   ],
+   "eps_words": "$7.65 - 7.85",
+   "rev_words": "$95.0 - 97.0",
+   "cfo_words": "about $9.5 billion",
+   "deliv_words": "755-760",
+   "note": "core EPS $7.95-8.15 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2015,
+   "published": "2016-01-22",
+   "source": "BO69",
+   "doc": "8-K of January 21, 2016",
+   "note": "8-K of January 21, 2016, no figure of the guide changed: 'the company will recognize a $569 million after-tax charge ($0.84 per share) when it announces financial results for the fourth quarter of 2015'"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-01-27",
+   "source": "BO70",
+   "doc": "Q4 2015 release",
+   "rev_guide_usd_b": [
+    93.0,
+    95.0
+   ],
+   "eps_guide": [
+    8.45,
+    8.65
+   ],
+   "eps_words": "$8.45 - 8.65",
+   "rev_words": "$93.0 - 95.0",
+   "cfo_words": "about $10 billion",
+   "deliv_words": "740-745",
+   "note": "core EPS $8.15-8.35 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-04-27",
+   "source": "BO73",
+   "doc": "Q1 2016 release",
+   "rev_guide_usd_b": [
+    93.0,
+    95.0
+   ],
+   "eps_guide": [
+    8.45,
+    8.65
+   ],
+   "eps_words": "$8.45 - 8.65",
+   "rev_words": "$93.0 - 95.0",
+   "cfo_words": "about $10 billion",
+   "deliv_words": "740-745",
+   "note": "core EPS $8.15-8.35 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-07-22",
+   "source": "BO74",
+   "doc": "8-K of July 21, 2016",
+   "note": "8-K of July 21, 2016, no figure of the guide changed: 'In total, the company will record an after-tax earnings impact of $2.1 billion'; 'Guidance for 2016 revenue and cash is reaffirmed and the company will update earnings per share guidance on July 27'"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-07-27",
+   "source": "BO75",
+   "doc": "Q2 2016 release",
+   "rev_guide_usd_b": [
+    93.0,
+    95.0
+   ],
+   "eps_guide": [
+    6.4,
+    6.6
+   ],
+   "eps_words": "$6.40 - 6.60",
+   "rev_words": "$93.0 - 95.0",
+   "cfo_words": "about $10 billion",
+   "deliv_words": "740-745",
+   "note": "core EPS $6.10-6.30 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-10-26",
+   "source": "BO76",
+   "doc": "Q3 2016 release",
+   "rev_guide_usd_b": [
+    93.5,
+    95.5
+   ],
+   "eps_guide": [
+    7.1,
+    7.3
+   ],
+   "eps_words": "$7.10 - 7.30",
+   "rev_words": "$93.5 - 95.5",
+   "cfo_words": "about $10 billion",
+   "deliv_words": "745-750",
+   "note": "core EPS $6.80-7.00 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-01-25",
+   "source": "BO78",
+   "doc": "Q4 2016 release",
+   "rev_guide_usd_b": [
+    90.5,
+    92.5
+   ],
+   "eps_guide": [
+    10.25,
+    10.45
+   ],
+   "eps_words": "$10.25 - 10.45",
+   "rev_words": "$90.5 - 92.5",
+   "cfo_words": "about $10.75 billion",
+   "deliv_words": "760-765",
+   "note": "core EPS $9.10-9.30 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-04-26",
+   "source": "BO80",
+   "doc": "Q1 2017 release",
+   "rev_guide_usd_b": [
+    90.5,
+    92.5
+   ],
+   "eps_guide": [
+    10.35,
+    10.55
+   ],
+   "eps_words": "$10.35 - 10.55",
+   "rev_words": "$90.5 - 92.5",
+   "cfo_words": "about $10.75 billion",
+   "deliv_words": "760-765",
+   "note": "core EPS $9.20-9.40 beside it leaves out unallocated pension and post-retirement expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-07-26",
+   "source": "BO81",
+   "doc": "Q2 2017 release",
+   "rev_guide_usd_b": [
+    90.5,
+    92.5
+   ],
+   "eps_guide": [
+    11.1,
+    11.3
+   ],
+   "eps_words": "$11.10 - 11.30",
+   "rev_words": "$90.5 - 92.5",
+   "cfo_words": "about $12.25 billion",
+   "deliv_words": "760-765",
+   "note": "core EPS $9.80-10.00 beside it leaves out unallocated pension and other postretirement benefit expense, which recurs, so it is display only"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-10-25",
+   "source": "BO82",
+   "doc": "Q3 2017 release",
+   "rev_guide_usd_b": [
+    90.5,
+    92.5
+   ],
+   "eps_guide": [
+    11.2,
+    11.4
+   ],
+   "eps_words": "$11.20 - 11.40",
+   "rev_words": "$90.5 - 92.5",
+   "cfo_words": "about $12.5 billion",
+   "deliv_words": "760-765",
+   "note": "core EPS $9.90-10.10 beside it leaves out unallocated pension and other postretirement benefit expense, which recurs, so it is display only"
   }
  ],
  "dividends": [
@@ -3485,6 +5708,30 @@
    "source": "BO54",
    "quarterly": 0.73,
    "note": "$0.73 quarterly ('will increase by approximately 50 percent to 73 cents per share', 8-K of December 16, 2013)"
+  },
+  {
+   "published": "2014-12-16",
+   "source": "BO61",
+   "quarterly": 0.91,
+   "note": "$0.91 quarterly ('will increase by 25 percent to 91 cents per share', 8-K of December 15, 2014)"
+  },
+  {
+   "published": "2015-12-16",
+   "source": "BO68",
+   "quarterly": 1.09,
+   "note": "$1.09 quarterly ('will increase 20 percent to $1.09 per share', 8-K of December 14, 2015)"
+  },
+  {
+   "published": "2016-12-13",
+   "source": "BO77",
+   "quarterly": 1.42,
+   "note": "$1.42 quarterly ('will increase 30 percent to $1.42 per share', 8-K of December 12, 2016)"
+  },
+  {
+   "published": "2017-12-12",
+   "source": "BO83",
+   "quarterly": 1.71,
+   "note": "$1.71 quarterly ('will increase 20 percent to $1.71 per share', 8-K of December 11, 2017)"
   }
  ],
  "events": [],
@@ -3987,5 +6234,6 @@
   }
  },
  "price_basis": "Yahoo's BA series is adjusted for splits up to the 2-for-1 of 1997-06-09, before every P/E window (the first starts in January 1998) and every per-share fact used, so Yahoo's close is the price as traded; the quarterly high and low prices of the 10-Ks for 1997-2008 (96 figures) agree with it within 0.5%, except one low of 1998 ($30.38 printed, $29.00 at Yahoo)",
- "price_check_2010": "the quarterly high and low prices of the 10-Ks for 2009-2012 (48 figures) agree with Yahoo's within 0.5%"
+ "price_check_2010": "the quarterly high and low prices of the 10-Ks for 2009-2012 (48 figures) agree with Yahoo's within 0.5%",
+ "price_check_2014": "the quarterly high and low prices of the 10-Ks for 2013-2016 (32 figures) agree with Yahoo's within 0.5%"
 }

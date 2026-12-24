@@ -8,7 +8,8 @@ gen_ba.py, to a later date:
     python3 -I retro/generators/ba/gen_ba_2010.py DIR          # -> retro/facts/BA.json, DIR/checklist_2010.json (--check compares only)
     python3 -I retro/tools/verbatim.py DIR/checklist_2010.json
 
-It reads the sheet of gen_ba.py out of retro/facts/BA.json (sources BO1-BO30 and what cites them), so it can run again on its own output. Every figure is read
+It reads the sheet of gen_ba.py out of retro/facts/BA.json (sources BO1-BO30 and what cites them), so it can run again on its own output, and puts the facts of later
+ranges back unchanged. Every figure is read
 from its own labelled row, every quotation asserted word for word, and only filings of 2010-2013 are read (the FY2008 10-K for the years they no longer report).
 """
 import datetime as dt
@@ -35,7 +36,9 @@ norm = lambda s: re.sub(r"\s+", " ", s.replace("\xad", "")).strip()
 LAST = "2009-12-31"
 sheet = json.load(open(OUT, encoding="utf-8"))
 early = lambda xs: [x for x in xs if x["published"] <= LAST]
-old = {k: (early(v) if isinstance(v, list) else {s: x for s, x in v.items() if x["published"] <= LAST} if k == "sources" else v) for k, v in sheet.items() if k != "price_check_2010"}
+old = {k: (early(v) if isinstance(v, list) else {s: x for s, x in v.items() if x["published"] <= LAST} if k == "sources" else v) for k, v in sheet.items() if not k.startswith("price_check_")}
+LATE = "2013-12-31"                                        # facts of the ranges after this one, put back at the end
+late = {k: ([x for x in v if x["published"] > LATE] if isinstance(v, list) else {s: x for s, x in v.items() if x["published"] > LATE}) for k, v in sheet.items() if isinstance(v, list) or k == "sources"}
 digest = hashlib.sha256(json.dumps(old, ensure_ascii=False, indent=1).encode()).hexdigest()
 assert digest == "46c92d91f235a3e4f5037a787d66ea4f6cebf6c35703e87d97b6f75ebf8696cd", ("the 2008-2009 facts changed", digest)
 
@@ -437,11 +440,12 @@ sources = {sid: {"published": PUB[sid][0], "filed": PUB[sid][1], "title": f"The 
                  "url": f"https://www.sec.gov/Archives/edgar/data/12927/{acc.replace('-', '')}/{acc}.txt", "supports": sup} for sid, (acc, _, title, sup) in SRC.items()}
 facts = {}
 for k, v in old.items():
-    facts[k] = {**v, **sources} if k == "sources" else v + {"history_vintages": vint, "prints": prints, "guides": guides, "dividends": dividends}.get(k, []) if isinstance(v, list) else v
+    facts[k] = {**v, **sources, **late["sources"]} if k == "sources" else v + {"history_vintages": vint, "prints": prints, "guides": guides, "dividends": dividends}.get(k, []) + late[k] if isinstance(v, list) else v
     if k == "price_basis":
         facts["price_check_2010"] = f"the quarterly high and low prices of the 10-Ks for 2009-2012 ({nprice} figures) agree with Yahoo's within 0.5%"
 if "price_check_2010" not in facts:
     raise SystemExit("no price_basis in the sheet")
+facts.update({k: v for k, v in sheet.items() if k not in facts})             # the later ranges' own keys
 text = json.dumps(facts, ensure_ascii=False, indent=1) + "\n"
 json.dump(CHECK, open(os.path.join(DIR, "checklist_2010.json"), "w"), ensure_ascii=False, indent=1)
 if "--check" in sys.argv:

@@ -26,8 +26,9 @@ The method r2 inputs (decided before any BA model was built; retro/README.md, "B
   - operating cash flow and airplane deliveries are guided too: display only, as no rule has an input for them.
 Signals: contractual backlog at the quarter's end against the year-ago quarter's end (that quarter's own release: the MSFT and LMT rule),
 revenues, commercial airplane deliveries in units, diluted EPS and the operating margin, each against the year-ago quarter in the release.
-The kind is CYCLICAL, on the 10-K's own word for its two markets (label only). OFFSHORE, and CLOUD from 2012-10-30, are the themes live; both are scoped to
-IT. The builder refuses a date on which another theme is live, and any event, split or change of name, until its encoding is decided.
+The kind is CYCLICAL, on the 10-K's own word for its two markets (label only). OFFSHORE, CLOUD from 2012-10-30, ECOMMERCE from 2015-01-01, STREAMING from
+2015-08-04 and ENERGY_TRANSITION from 2015-12-12 are the themes live to 2017; none is scoped to aircraft or defense. A segment change is a vintage from the release
+that gives the last full year on the new lines (Q3 2017). The builder refuses a date on which another theme is live, and any event, split or change of name, until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Every release was filed on a Wednesday, before the open or during the session.
@@ -35,6 +36,7 @@ the first trading day after it. Every release was filed on a Wednesday, before t
 Usage
   python3 retro/build_ba.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_ba.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
+  python3 retro/build_ba.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_ba.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BA/20*/ --no-index
 """
@@ -68,6 +70,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
 GUIDE_KEYS = {"fy", "published", "source", "doc", "rev_guide_usd_b", "eps_guide", "eps_words", "rev_words", "cfo_words", "deliv_words", "note"}
 OFFSHORE_SCOPE = "offshore delivery taking share in Western consulting, systems integration and outsourcing"
 CLOUD_SCOPE = "public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing"
+LATER_SCOPES = {"ECOMMERCE": "online retail displacing physical stores, malls and distribution", "STREAMING": "streaming displacing linear television and pay-TV bundles",
+                "ENERGY_TRANSITION": "decarbonization stranding oil, gas and coal reserves and refining"}      # in the order they go live
 
 
 def eps_rng(lo, hi):
@@ -143,8 +147,8 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     themes = retro_tool.load_taxonomy()["themes"]
     live = sorted(k for k, t in themes.items() if t["live_from"] <= as_of)
-    if live not in (["OFFSHORE"], ["CLOUD", "OFFSHORE"]):
-        sys.exit(f"{as_of}: themes {live} are live and the BA builder reads OFFSHORE and CLOUD only; decide the others first")
+    if set(live) - {"OFFSHORE", "CLOUD", *LATER_SCOPES}:
+        sys.exit(f"{as_of}: themes {live} are live and the BA builder reads OFFSHORE, CLOUD, {', '.join(LATER_SCOPES)} only; decide the others first")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
     h = {**h, "extended": ""}
     for p in prints:
@@ -268,6 +272,13 @@ def build(as_of, facts, raw, spx, engine, out):
         assert "CLOUD" in h.get("theme_reads", {}), (as_of, "the vintage needs a reading of CLOUD")
         reading = (f"OFFSHORE (live from {themes['OFFSHORE']['live_from']}) is scoped to {OFFSHORE_SCOPE}, and CLOUD (live from {themes['CLOUD']['live_from']}) to {CLOUD_SCOPE}, "
                    f"neither to aircraft or defense systems ({h['theme_reads']['CLOUD']})")
+    later = [k for k in LATER_SCOPES if k in live]
+    if later:
+        reads = h.get("theme_reads", {})
+        assert {"CLOUD", *later} <= set(reads), (as_of, "the vintage needs a reading of", later)
+        parts = [f"{k} (live from {themes[k]['live_from']}) to {scope}" for k, scope in {"CLOUD": CLOUD_SCOPE, **LATER_SCOPES}.items() if k in live]
+        reading = (f"OFFSHORE (live from {themes['OFFSHORE']['live_from']}) is scoped to {OFFSHORE_SCOPE}, {', '.join(parts[:-1])} and {parts[-1]}, "
+                   f"none of them to aircraft or defense systems ({', '.join(reads[k] for k in ['CLOUD'] + later)})")
     theme_summary = reading + ", so no theme in scope has dated evidence"
     why = h["why"] + "; " + reading + ", so no disruption theme in scope is live"
     cat3 = (f"(3) {fy_now} EPS guide {eps_fig} ({ge['doc']}): the company's own read of the year, pension and development expense included"

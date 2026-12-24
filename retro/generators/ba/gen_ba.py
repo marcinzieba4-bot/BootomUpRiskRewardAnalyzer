@@ -16,7 +16,7 @@ release agrees with the 10-K that follows, or the difference is stated; and the 
 Dates. A filing counts from its EDGAR acceptance (UTC, converted to ET): before the 16:00 close, that day; after it, the next trading day.
 EDGAR gives no time before May 2002.
 
-Extending: append the later filings to SRC, PRINTS and VINTAGES and keep every earlier entry as it is.
+Extending: gen_ba_2010.py and gen_ba_2014.py add the later ranges. A run of this file puts their facts back unchanged.
 """
 import datetime as dt
 import glob
@@ -508,6 +508,15 @@ facts = {
     "price_basis": "Yahoo's BA series is adjusted for splits up to the 2-for-1 of 1997-06-09, before every P/E window (the first starts in January 1998) and every per-share fact used, so Yahoo's close is the "
                    f"price as traded; the quarterly high and low prices of the 10-Ks for 1997-2008 ({nprice} figures) agree with it within 0.5%, except one low of 1998 ($30.38 printed, $29.00 at Yahoo)",
 }
+if os.path.exists(OUT):                                    # the facts of the later ranges (gen_ba_2010.py on), as they stand in the sheet
+    sheet = json.load(open(OUT, encoding="utf-8"))
+    for k, v in sheet.items():
+        if k == "sources":
+            facts[k] = {**facts[k], **{s: x for s, x in v.items() if x["published"] > "2009-12-31"}}
+        elif isinstance(v, list):
+            facts[k] = facts[k] + [x for x in v if x["published"] > "2009-12-31"]
+        elif k not in facts:
+            facts[k] = v
 text = json.dumps(facts, ensure_ascii=False, indent=1) + "\n"
 json.dump({k: v for k, v in CHECK.items()}, open(os.path.join(DIR, "checklist.json"), "w"), ensure_ascii=False, indent=1)
 if "--check" in sys.argv:
