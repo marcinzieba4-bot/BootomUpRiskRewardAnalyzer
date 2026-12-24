@@ -43,6 +43,8 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ETN | 2018-2021 | session_01XUZFMmwjXVTuzePKAMfuxH | 12-24 03:07 | running |
 | BA | 2018-2021 | session_01XUZFMj1NETJaDwCJyem6Qd | 12-24 03:07 | running |
 | ADS | 2018-2021 | session_01XUZFMiBSvXEcRmjDPzXhGj | 12-24 03:07 | running |
+| RHM | 2014-2017 | session_01XUZFMmYZzr5P4fdDbAQhw7 | 12-24 03:17 | running |
+| MBG | 2014-2017 | session_01XUZFMksK6KLuweaF1n3ga2 | 12-24 03:17 | running |
 
 ## Decisions given to sessions
 
