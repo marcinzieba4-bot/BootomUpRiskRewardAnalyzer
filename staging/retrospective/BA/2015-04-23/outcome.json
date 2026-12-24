@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BA",
+ "as_of": "2015-04-23",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (BA, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2015-10-23",
+   "price": 146.7,
+   "dividends": 1.82,
+   "total_return_pct": -0.9,
+   "benchmark_total_return_pct": -0.8,
+   "excess_pct": -0.1,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2016-04-22",
+   "price": 131.05,
+   "dividends": 3.82,
+   "total_return_pct": -10.0,
+   "benchmark_total_return_pct": 1.0,
+   "excess_pct": -11.0,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2017-04-21",
+   "price": 180.38,
+   "dividends": 8.51,
+   "total_return_pct": 26.0,
+   "benchmark_total_return_pct": 15.3,
+   "excess_pct": 10.8,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2018-04-23",
+   "price": 338.84,
+   "dividends": 14.48,
+   "total_return_pct": 135.8,
+   "benchmark_total_return_pct": 32.7,
+   "excess_pct": 103.0,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2017-03-01",
+   "price": 183.91
+  },
+  "low": {
+   "date": "2016-02-11",
+   "price": 108.44
+  },
+  "max_drawdown_pct": -27.6,
+  "return_to_avg_price_m12_m24_pct": -1.8
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "TURNAROUND",
+   "risk": 2,
+   "why": "Boeing: duopoly franchise in a multi-year production/quality recovery",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
