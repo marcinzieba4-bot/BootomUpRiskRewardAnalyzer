@@ -258,6 +258,26 @@ def add_unlisted_dividend(symbol, data):
     return data
 
 
+def gross_dividend(symbol, data):
+    """Set one Ferrovial dividend that Yahoo's FER.MC list holds net of tax to its gross amount, in the decoded chart only (the cache stays intact).
+
+    Ferrovial SE announced a flexible dividend of EUR 0.2871 a share with an ex-date of 2023-07-05 (CNMV, other relevant information no. 23203 of 2023-06-22,
+    FR131 in retro/facts/FER.json). Yahoo lists EUR 0.244 on that day: 85% of it, net of the 15% Dutch withholding tax. Yahoo's other amounts equal the
+    company's gross ones. Scoring only: no model reads dividends from Yahoo (retro/README.md, "FER 2022-2026").
+    """
+    if symbol != "FER.MC":
+        return data
+    ex, net, gross = "2023-07-05", 0.244, 0.2871
+    offset = data["meta"]["gmtoffset"]
+    divs = data.get("events", {}).get("dividends", {})
+    hits = [k for k, v in divs.items() if dt.datetime.fromtimestamp(v["date"] + offset, dt.timezone.utc).date().isoformat() == ex]
+    if len(hits) != 1 or abs(divs[hits[0]]["amount"] - net) > 1e-3:
+        raise ValueError(f"Yahoo's FER.MC list no longer holds exactly one dividend of {net} on {ex} "
+                         f"({[divs[k]['amount'] for k in hits]}): review this correction")
+    divs[hits[0]]["amount"] = gross
+    return data
+
+
 def chart(symbol):
     """The cached Yahoo chart result for the full history (from 1990; prices split-adjusted, with dividends and splits)."""
     if symbol == "EA":
@@ -280,8 +300,8 @@ def chart(symbol):
         with urllib.request.urlopen(req, timeout=30) as r, open(fp, "wb") as fh:
             fh.write(r.read())
     with open(fp, encoding="utf-8") as fh:
-        return add_unlisted_dividend(symbol, drop_unpaid_dividend(symbol, add_unlisted_factor(symbol, correct_adr_quotes(
-            symbol, json.load(fh)["chart"]["result"][0]))))
+        return gross_dividend(symbol, add_unlisted_dividend(symbol, drop_unpaid_dividend(symbol, add_unlisted_factor(symbol, correct_adr_quotes(
+            symbol, json.load(fh)["chart"]["result"][0])))))
 
 
 def split_factor(d, date):
