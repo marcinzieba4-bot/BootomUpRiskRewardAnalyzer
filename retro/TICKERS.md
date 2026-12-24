@@ -5954,7 +5954,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   SAP (in progress)
 <!-- SAP notes end -->
 <!-- CSCO notes start -->
-  CSCO (in progress)
+  CSCO (Cisco Systems, Inc., Nasdaq: CSCO, CIK 858877), the hundred-and-seventy-second ticker, sits in `staging/retrospective/CSCO` (2008-01-04 to 2009-12-31, 105 dates,
+  none refused), a full-data batch on the INTC machinery (`build_csco.py`, `csco_engine.py.tmpl`, `retro/generators/csco/`). The fiscal year ends on the last Saturday of July; releases
+  come after the close. Prices as traded: the last split (2000-03-23) is before the P/E window. EPS is GAAP diluted before the cumulative effect of an accounting change (FY04 $0.70);
+  the non-GAAP figures remove share-based compensation and amortization. FY2001 is a loss and takes the years before it, so the history starts with FY2002 and the window on 2001-07-29.
+  FY06 on carries share-based compensation, FY02-FY05 do not (a seam as published). The outlook is given on the calls, which are not filed: the last full year's EPS stands ($1.17, $1.31,
+  $1.05), BASE is the latest quarter's net sales growth plus the buyback, and three 10-Qs' words on falling revenue are display only. No dividend. Signals: the INTC set, rule T
+  over FY1998-FY2007. DURABLE, no live theme. CHEAP and BUY on all 105 dates; a five-year P/E window moves 18 classes and the signals at BEAR 22, all from August 2009; the EPS
+  choices move none. The builder refuses a dividend, a numeric guide, a restated print and CLOUD's live date until encoded. Next: the Q2 FY10 release (February 2010). Any CSCO profile
+  or report in the repository is a 2026 analysis, never an input (retro/README.md, "CSCO"). Outcomes and FINDINGS.md are hindsight only.
 <!-- CSCO notes end -->
 <!-- NOW notes start -->
   NOW (in progress)
