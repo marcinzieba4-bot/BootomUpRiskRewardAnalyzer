@@ -10,7 +10,7 @@ after it changes (a fact that changes nothing is 'inert').
     python3 retro/generators/tdg/controls_tdg.py --from 2022-01-01 --to 2026-12-18 --start 2021-06-01 --end 2026-12-18 --shard 1/4    # .. 4/4
 
 Each print's net sales are raised 10% with every derived field re-derived, each Q4 print's full-year EPS by $0.01, each vintage's last-year EPS
-and net sales, each guide's EPS range by $0.10 its net sales guide by $50M and its margin guide by a point (each field alone), and each capital event's text, and a withdrawal's
+and net sales, each guide's EPS range by $0.10, its net sales guide by $50M and its margin guide by a point (each field alone), and each capital event's text, and a withdrawal's
 words, are changed.
 """
 import argparse
