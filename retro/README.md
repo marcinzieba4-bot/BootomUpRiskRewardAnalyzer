@@ -110228,7 +110228,8 @@ The 20-Fs of FY2009 and FY2010 came after the close (used from 2010-03-26 and 20
 | 2013 | 3 | 34 | 16 | 21.3x on €2.89 against 23.7x |
 
 - **As the multiples of 2000-2002 leave the window, the class starts to move.** The median falls from 28.9x to 23.7x and the 75th percentile from 55x to 26x.
-- **2012 is CHEAP because of FY2011's €2.89.** On 2012-01-26 the multiple fell from 28x to 16x in a week, on the anchor alone. On 2013-01-24 €2.37 replaced it and CHEAP turned FAIR.
+- **2012 is CHEAP because the anchor went from €1.52 to €2.89.** On 2012-01-26 the multiple fell from 29x to 16x within a week, almost all on the anchor. On 2013-01-24 €2.37 replaced it and CHEAP turned FAIR.
+  Without TomorrowNow (€2.04, then €2.52) no date of 2012 leaves CHEAP: the step from one year's EPS to the next is enough.
 - **XBULL's +60% a year** still starts from the impairment year FY2002, until the FY2012 release drops it.
 
 How far each call moves the 209 classes (offline, before any outcome):
@@ -110257,7 +110258,7 @@ on purpose, the builder stops on the planted source. The cutoffs ran in four iso
 **Not done here:** the search of every other ticker's models for the three new terms (the checkout does not hold them).
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
-- the TomorrowNow provision left in EPS both ways (30 classes; 2012 rests on it), and IFRS rather than non-IFRS EPS (60);
+- the TomorrowNow provision left in EPS both ways (30 classes, all of them FAIR dates), and IFRS rather than non-IFRS EPS (60);
 - the ten-year window, by the frozen rule (98 classes at five years);
 - no margin derived for 2012 and 2013 (3), and the margin signal on the IFRS change (4);
 - "at least 10%" as no field (1), and the hour rule for the Friday releases (1);

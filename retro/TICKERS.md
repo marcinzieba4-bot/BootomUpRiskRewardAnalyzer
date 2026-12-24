@@ -5973,7 +5973,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Signals: software, support, total and services revenue, operating margin. 2008-2009: CHEAP and BUY on all 105 dates, because the ten-year window holds the multiples of 1998-2002: the class says nothing about timing
   (a three-year window moves 23 dates to RICH). Before the firewall: ln -sfn SAP.DE.json retro/.cache/SAP.json. Method, sources and checks: retro/README.md, "SAP". Outcomes and FINDINGS.md are hindsight only.
   2010-2013 (209 dates): the FY2009 20-F (2010-03-26) is the seam, IFRS for FY2006 on and U.S. GAAP before. The TomorrowNow provision stays in EPS both ways (FY2010 EUR 1.52, FY2011 EUR 2.89),
-  because SAP prints only its effect a share: FY2011's figure makes 2012 CHEAP. Operating profit outlooks in euros (2012, 2013) give no margin step; "at least 10%" ends the range (`growth_ends`). A release on a
+  because SAP prints only its effect a share; the step to FY2011's figure makes 2012 CHEAP (also without TomorrowNow). Operating profit outlooks in euros (2012, 2013) give no margin step; "at least 10%" ends the range (`growth_ends`). A release on a
   weekly date needs evidence of its hour. Announced dividends are `dividends` records; the special EUR 0.35 is no rate. CLOUD is on the watch list from 2012-11-02 (`theme_reads`). CHEAP 149, FAIR 44, RICH 16.
   Regenerate the sheet with gen_sap_2010.py, never gen_sap.py without --check.
 <!-- SAP notes end -->
