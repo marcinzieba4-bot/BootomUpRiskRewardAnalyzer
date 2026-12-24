@@ -22,6 +22,7 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 | MRVL | 2010-2013 | session_01XUZFMiDViNg1Gz5MNCx17z | 12-24 13:50 | merged: 209 dates, CHEAP 198, RICH 7, FAIR 4 (three-year window 56, signals at BEAR 43, FY2005 out 22, last four quarters 15, BULL at BASE 14, non-GAAP EPS 11); BULL exits at 60x or more on every date; XBULL +141% a year uncapped |
 | QCOM | 2010-2013 | session_01XUZFMiY5ALgu37HdaJdxfo | 12-24 13:50 | merged: 209 dates, CHEAP 206, FAIR 1, RICH 2 (three-year window 34, FY2002 out 28, BULL at BASE 26, signals at BEAR 26, FY2009 out 11, GAAP instead of non-GAAP EPS 3) |
 | ASML | 2010-2013 | session_01XUZFMmW1U78mgGvXdYBK7E | 12-24 13:52 | running |
+| TXN | 2014-2017 | session_01XUZFMi61zfVYoTdV5PsCxw | 12-24 14:14 | running |
 
 ## Decisions given to sessions
 
