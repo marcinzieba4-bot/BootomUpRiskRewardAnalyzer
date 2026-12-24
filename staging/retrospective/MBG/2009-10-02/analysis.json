@@ -1,0 +1,303 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MBG",
+ "company": "Daimler AG",
+ "as_of": "2009-10-02",
+ "price_date": "2009-10-02",
+ "price": 32.79,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); vehicle-maker signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "the release of the 2008 results says that in Western Europe 'the commercial vehicle business is at the beginning of a distinct cyclical downturn phase'; no disruption theme in the registry is live for a vehicle maker on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "the release of the 2008 results says that in Western Europe 'the commercial vehicle business is at the beginning of a distinct cyclical downturn phase'; no disruption theme in the registry is live for a vehicle maker on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.77x; -42% to EPP floor; model-vs-market gap -0.19; conservative 2yr +103%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.77,
+  "ratio_b_fmt": "0.77x",
+  "epp": 56.04,
+  "epp_gap_pct": -41.5,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.15,
+  "sca": 0.15,
+  "adj_composite": 1.5,
+  "market_composite": 1.69,
+  "adj_gap": -0.19,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 103.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.21,
+    "pe": 9.7,
+    "price": 2,
+    "desc": "EPS -79.0%/yr (worst year FY99-FY07 ex-FY03, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.52,
+    "pe": 14.8,
+    "price": 37,
+    "desc": "EPS -26.5%/yr (Q2 revenue growth + margin + buyback); P/E at its 10-yr ex-FY03 ex-FY08 median"
+   },
+   "BULL": {
+    "eps": 4.35,
+    "pe": 16.7,
+    "price": 73,
+    "desc": "EPS -3.5%/yr (FY99-FY07 ex-FY03 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.1,
+    "pe": 60.8,
+    "price": 614,
+    "desc": "EPS +47.0%/yr (best 2-yr run FY99-FY07 ex-FY03, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.77,
+   "epp_gap_pct": -41.5,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 103.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -41.5,
+   "adj_gap": 0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 103.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.02,
+   "epp_gap_pct": -41.5,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 103.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.73,
+   "epp_gap_pct": -41.5,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 103.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.83,
+   "epp_gap_pct": -41.5,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 103.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.77,
+   "epp_gap_pct": -41.5,
+   "adj_gap": 0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 103.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.77,
+   "epp_gap_pct": -53.2,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 103.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.77,
+   "epp_gap_pct": -41.5,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 103.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "MBG (retrospective, 2009-10-02) ◎ ACCUMULATE — Ratio B 0.77x (93.9% downside to Bear €2 / +122.6% upside to Bull €73) | Adj composite 1.50 vs market 1.69: gap -0.19 [FAIRLY VALUED] | -41% above the EPP floor €56 (12x FY09E €4.67) | Conservative 2-yr case: +103.2% total (+51.6%/yr) | At 7.0x FY09E the 15% hurdle price €43 sits between the BASE and BULL cases; Mercedes-Benz Cars unit sales -18.9% in Q2 2009, forward revenues -27% (no FY09 revenue figure, Q2 2009 revenue growth on the company's adjusted basis); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MB1",
+   "published": "1999-04-01",
+   "release_time": "filed 1999-03-31, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler AG, Form 20-F for 1998",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746999012557/0001047469-99-012557-index.htm",
+   "supports": "1997 and 1998 earnings per share excluding non-recurring items; 1998 and 1997 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB2",
+   "published": "2000-02-29",
+   "release_time": "filed 2000-02-28, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler AG, Form 20-F for 1999",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205700008581/0000912057-00-008581-index.htm",
+   "supports": "1999 and 1998 unit sales, revenues and operating profit (rule T); the 1999 share prices"
+  },
+  {
+   "id": "MB4",
+   "published": "2001-02-27",
+   "release_time": "filed 2001-02-26, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler AG, Form 20-F for 2000",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205701006601/0000912057-01-006601-index.htm",
+   "supports": "2000 and 1999 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB6",
+   "published": "2002-02-21",
+   "release_time": "filed 2002-02-20, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler AG, Form 20-F for 2001",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205702006905/0000912057-02-006905-index.htm",
+   "supports": "1997 revenues and shares; 2001 and 2000 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB8",
+   "published": "2003-02-20",
+   "release_time": "accepted by EDGAR 2003-02-20 15:08 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2002",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746903006136/0001047469-03-006136-index.htm",
+   "supports": "1998 revenues and shares; 2002 and 2001 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB9",
+   "published": "2004-02-19",
+   "release_time": "accepted by EDGAR 2004-02-19 14:52 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2003",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746904004930/0001047469-04-004930-index.htm",
+   "supports": "1999 revenues and shares; 2003 and 2002 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB10",
+   "published": "2005-02-28",
+   "release_time": "accepted by EDGAR 2005-02-28 17:13 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746905004930/0001047469-05-004930-index.htm",
+   "supports": "2000 revenues and shares; 2004 and 2003 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB11",
+   "published": "2006-03-06",
+   "release_time": "accepted by EDGAR 2006-03-06 12:30 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2005",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205706000280/0000912057-06-000280-index.htm",
+   "supports": "2001 revenues and shares; 2005 and 2004 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB13",
+   "published": "2007-02-27",
+   "release_time": "accepted by EDGAR 2007-02-27 14:31 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2006",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746907001419/0001047469-07-001419-index.htm",
+   "supports": "2002-2006 earnings per share, revenues and shares under U.S. GAAP; 2006 and 2005 unit sales, revenues and operating profit (rule T); share prices"
+  },
+  {
+   "id": "MB3",
+   "published": "2001-02-08",
+   "release_time": "filed 2001-02-07, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler release of the 2000 results (Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205701004206/0000912057-01-004206-index.htm",
+   "supports": "1999 and 2000 earnings per share adjusted for one-time effects"
+  },
+  {
+   "id": "MB5",
+   "published": "2002-02-07",
+   "release_time": "filed 2002-02-06, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler release of the 2001 results (Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205702004214/0000912057-02-004214-index.htm",
+   "supports": "2001 earnings per share adjusted for one-time effects"
+  },
+  {
+   "id": "MB7",
+   "published": "2003-02-05",
+   "release_time": "accepted by EDGAR 2003-02-04 20:47 Stuttgart time, after the Xetra close: it counts from the next trading day",
+   "title": "DaimlerChrysler release of the 2002 results (Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746903003858/0001047469-03-003858-index.htm",
+   "supports": "2002 earnings per share excluding one-time effects"
+  },
+  {
+   "id": "MB23",
+   "published": "2009-02-17",
+   "release_time": "accepted by EDGAR 2009-02-17 14:00 Stuttgart time: public by that day's Xetra close",
+   "title": "Daimler release of the 2008 results (Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000110465909009829/0001104659-09-009829-index.htm",
+   "supports": "2008 special items, dividend and free cash flow; the 2009 outlook; its words on the commercial vehicle cycle"
+  },
+  {
+   "id": "MB24",
+   "published": "2009-02-17",
+   "release_time": "accepted by EDGAR 2009-02-17 14:00 Stuttgart time: public by that day's Xetra close",
+   "title": "Daimler annual press conference of 2009-02-17 with tables (Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000110465909009830/0001104659-09-009830-index.htm",
+   "supports": "Q4 2008 and the full year 2008: unit sales, revenue, EBIT, earnings per share, shares"
+  },
+  {
+   "id": "MB25",
+   "published": "2009-02-27",
+   "release_time": "accepted by EDGAR 2009-02-27 12:03 Stuttgart time: public by that day's Xetra close",
+   "title": "Daimler AG, Form 20-F for 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746909001917/0001047469-09-001917-index.htm",
+   "supports": "2005-2008 earnings per share from continuing operations, revenue and shares; the statutory tax rate; share buyback; share prices"
+  },
+  {
+   "id": "MB26",
+   "published": "2009-04-28",
+   "release_time": "accepted by EDGAR 2009-04-28 13:49 Stuttgart time: public by that day's Xetra close",
+   "title": "Daimler Interim Report Q1 2009 (Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000110465909026530/0001104659-09-026530-index.htm",
+   "supports": "Q1 2009 and Q1 2008 unit sales, revenue, EBIT and earnings per share; the 2009 outlook"
+  },
+  {
+   "id": "MB27",
+   "published": "2009-07-29",
+   "release_time": "accepted by EDGAR 2009-07-29 12:53 Stuttgart time: public by that day's Xetra close",
+   "title": "Daimler Interim Report Q2 2009 (Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000110465909045335/0001104659-09-045335-index.htm",
+   "supports": "Q2 2009 and Q2 2008 unit sales, revenue, EBIT and earnings per share; the 2009 outlook"
+  },
+  {
+   "id": "W0",
+   "published": "2009-10-02",
+   "title": "Yahoo Finance daily prices, MBG.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MBG.DE/history",
+   "supports": "close €32.79 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY03 ex-FY08 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

@@ -5753,5 +5753,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   inventories less sales, operating margin. CHEAP 26 (every date from 2008-11-07), FAIR 6, RICH 3 (spring 2008).
 <!-- ADS notes end -->
 <!-- MBG notes start -->
-  MBG (in progress)
+  MBG (Daimler AG in these years, DaimlerChrysler AG to October 2007; Xetra: DAI, Yahoo MBG.DE, euros; CIK 1067318), the hundred-and-sixty-seventh ticker, sits in
+  `staging/retrospective/MBG` (2008-01-04 to 2009-12-30, 105 dates, none refused), from the company's 20-Fs and 6-Ks (`gen_mbg.py --urls` lists 29), each dated by EDGAR's
+  acceptance in Stuttgart time. MBG is only the series key: models print Daimler AG and DAI. EPS is basic EPS from continuing operations: without one-time effects as the company
+  printed it for 1997-2002 (2001 at €0.73), U.S. GAAP to 2004, IFRS from 2005. 2003 (a loss) and 2008 (special items take more than half) are excluded, so 2007's €4.67 stands
+  through 2009. No EPS is guided; BASE is the 2007 revenue figure (0%), then the latest quarter's growth on the company's adjusted basis. Yahoo's closes need the factor 1.202288
+  that `retro_tool.add_unlisted_factor` holds; the closes as traded match the 20-Fs' prices to the cent. Signals: car and truck unit sales, revenue, Cars return on sales,
+  Group EBIT margin. CYCLICAL, no live theme. CHEAP 87, RICH 16, FAIR 2. Keeping 2008 at €1.71 would turn all 46 dates from 2009-02-18 to RICH; EPS from net profit
+  would move 29. The next range is a new `gen_mbg_2010.py`: 2009 is a loss, and SEC filings end in June 2010. Details: README, "MBG". FINDINGS.md and outcome.json are hindsight.
 <!-- MBG notes end -->
