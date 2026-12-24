@@ -11,6 +11,7 @@ on a lawsuit (company actions), a new company name. Four processes: under a minu
     2010-2013: --start 2009-10-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31
     2014-2017: --start 2013-10-01 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31
     2018-2021: --start 2017-10-01 --end 2021-12-31 --from 2018-01-01 --to 2021-12-31
+    2022-2026: --start 2021-10-01 --end 2026-12-18 --from 2022-01-01 --to 2026-12-18
 """
 import argparse
 import contextlib

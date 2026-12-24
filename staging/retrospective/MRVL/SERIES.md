@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $84.03 | Marvell Technology, Inc., Q3 FY22 results | 2.00 | -1.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -28.5% | -33.4pp | -40.3% | ✓ |
 | 2021-12-23 | $87.68 | Marvell Technology, Inc., Q3 FY22 results | 2.00 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -30.7% | -34.1pp | -42.3% | ✓ |
 | 2021-12-31 | $87.49 | Marvell Technology, Inc., Q3 FY22 results | 2.00 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -30.5% | -33.3pp | -41.7% | ✓ |
+| 2022-01-07 | $83.11 | Marvell Technology, Inc., Q3 FY22 results | 2.00 | -1.64 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.3% | -30.5pp | -38.2% | ✓ |
+| 2022-01-14 | $83.00 | Marvell Technology, Inc., Q3 FY22 results | 2.00 | -1.63 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.3% | -25.7pp | -37.5% | ✓ |
+| 2022-01-21 | $72.55 | Marvell Technology, Inc., Q3 FY22 results | 2.00 | -1.46 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.4% | -14.5pp | -27.9% | ✓ |
+| 2022-01-28 | $66.32 | Marvell Technology, Inc., Q3 FY22 results | 2.00 | -1.36 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.3% | -9.9pp | -20.3% | ✓ |
+| 2022-02-04 | $71.10 | Marvell Technology, Inc., Q3 FY22 results | 2.00 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.3% | -17.4pp | -25.0% | ✓ |
+| 2022-02-11 | $67.99 | Marvell Technology, Inc., Q3 FY22 results | 2.00 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.9% | -14.8pp | -20.9% | ✓ |
+| 2022-02-18 | $67.34 | Marvell Technology, Inc., Q3 FY22 results | 2.00 | -1.34 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.8% | -18.9pp | -19.5% | ✓ |
+| 2022-02-25 | $68.75 | Marvell Technology, Inc., Q3 FY22 results | 2.00 | -1.36 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.0% | -20.0pp | -20.6% | ✓ |
+| 2022-03-04 | $63.41 | Marvell Technology, Inc., Q4 and full-year FY22 results | 2.00 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.9% | +4.4pp | -13.0% | ✗ |
+| 2022-03-11 | $63.09 | Marvell Technology, Inc., Q4 and full-year FY22 results | 2.00 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.5% | -9.3pp | -11.3% | ✓ |
+| 2022-03-18 | $71.33 | Marvell Technology, Inc., Q4 and full-year FY22 results | 2.00 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.1% | -23.5pp | -20.8% | ✓ |
+| 2022-03-25 | $74.37 | Marvell Technology, Inc., Q4 and full-year FY22 results | 2.00 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.4% | -28.2pp | -23.3% | ✓ |
+| 2022-04-01 | $71.07 | Marvell Technology, Inc., Q4 and full-year FY22 results | 2.00 | -1.96 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.7% | -14.5pp | -19.0% | ✓ |
+| 2022-04-08 | $63.15 | Marvell Technology, Inc., Q4 and full-year FY22 results | 2.00 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.6% | -4.3pp | -8.0% | ✓ |
+| 2022-04-14 | $60.97 | Marvell Technology, Inc., Q4 and full-year FY22 results | 2.00 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.9% | -3.8pp | -3.7% | ✓ |
+| 2022-04-22 | $58.44 | Marvell Technology, Inc., Q4 and full-year FY22 results | 2.00 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.4% | -12.0pp | +1.3% | ✓ |
+| 2022-04-29 | $58.08 | Marvell Technology, Inc., Q4 and full-year FY22 results | 2.00 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.2% | -7.8pp | +2.9% | ✓ |
+| 2022-05-06 | $57.75 | Marvell Technology, Inc., Q4 and full-year FY22 results | 2.00 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.7% | -7.1pp | +4.4% | ✓ |
+| 2022-05-13 | $57.57 | Marvell Technology, Inc., Q4 and full-year FY22 results | 2.00 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.7% | -12.2pp | +5.7% | ✓ |
+| 2022-05-20 | $54.07 | Marvell Technology, Inc., Q4 and full-year FY22 results | 2.00 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.6% | -0.8pp | +13.6% | ✗ |
+| 2022-05-27 | $60.82 | Marvell Technology, Inc., Q1 FY23 results | 2.65 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | -3.8pp | +1.7% | ✓ |
+| 2022-06-03 | $58.96 | Marvell Technology, Inc., Q1 FY23 results | 2.65 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.5% | -15.3pp | +5.3% | ✓ |
+| 2022-06-10 | $53.07 | Marvell Technology, Inc., Q1 FY23 results | 2.65 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.8% | -9.0pp | +17.4% | ✓ |
+| 2022-06-17 | $46.04 | Marvell Technology, Inc., Q1 FY23 results | 2.65 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.0% | +4.3pp | +35.7% | ✗ |
+| 2022-06-24 | $48.22 | Marvell Technology, Inc., Q1 FY23 results | 2.65 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.5% | -1.0pp | +30.0% | ✗ |
+| 2022-07-01 | $42.55 | Marvell Technology, Inc., Q1 FY23 results | 2.65 | -0.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.0% | +21.4pp | +47.8% | ✗ |
+| 2022-07-08 | $46.99 | Marvell Technology, Inc., Q1 FY23 results | 2.65 | -0.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.3% | +14.0pp | +34.3% | ✗ |
+| 2022-07-15 | $48.22 | Marvell Technology, Inc., Q1 FY23 results | 2.65 | -1.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.6% | +4.4pp | +31.3% | ✗ |
+| 2022-07-22 | $52.02 | Marvell Technology, Inc., Q1 FY23 results | 2.65 | -1.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.6% | -10.2pp | +21.9% | ✗ |
+| 2022-07-29 | $55.68 | Marvell Technology, Inc., Q1 FY23 results | 2.65 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.7% | -18.8pp | +13.9% | ✓ |
+| 2022-08-05 | $56.94 | Marvell Technology, Inc., Q1 FY23 results | 2.65 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.1% | -26.2pp | +11.4% | ✓ |
+| 2022-08-12 | $55.36 | Marvell Technology, Inc., Q1 FY23 results | 2.65 | -1.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.2% | -17.8pp | +14.5% | ✓ |
+| 2022-08-19 | $53.14 | Marvell Technology, Inc., Q1 FY23 results | 2.65 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.6% | -1.1pp | +19.6% | ✗ |
+| 2022-08-26 | $50.17 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.1% | -3.5pp | +27.2% | ✗ |
+| 2022-09-02 | $45.76 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -0.96 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.7% | +20.5pp | +40.0% | ✗ |
+| 2022-09-09 | $49.74 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.5% | +1.9pp | +29.2% | ✗ |
+| 2022-09-16 | $46.35 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -0.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.4% | +10.4pp | +39.4% | ✗ |
+| 2022-09-23 | $43.29 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -0.89 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.0% | +8.5pp | +50.2% | ✗ |
+| 2022-09-30 | $42.91 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -0.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +69.2% | +4.8pp | +52.4% | ✗ |
+| 2022-10-07 | $42.35 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -0.86 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +75.1% | +14.8pp | +55.3% | ✗ |
+| 2022-10-14 | $37.01 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -0.71 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +111.2% | +44.0pp | +78.8% | ✗ |
+| 2022-10-21 | $39.54 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -0.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +108.2% | +48.6pp | +68.8% | ✗ |
+| 2022-10-28 | $41.01 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -0.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +104.6% | +51.9pp | +64.4% | ✗ |
+| 2022-11-04 | $38.97 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -0.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +117.8% | +62.8pp | +74.8% | ✗ |
+| 2022-11-11 | $43.35 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +113.9% | +60.3pp | +59.0% | ✗ |
+| 2022-11-18 | $44.00 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +102.7% | +50.8pp | +58.2% | ✗ |
+| 2022-11-25 | $42.98 | Marvell Technology, Inc., Q2 FY23 results | 2.70 | -0.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +115.7% | +63.9pp | +63.4% | ✗ |
+| 2022-12-02 | $44.72 | Marvell Technology, Inc., Q3 FY23 results | 2.15 | -1.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +117.7% | +66.0pp | +58.6% | ✗ |
+| 2022-12-09 | $41.50 | Marvell Technology, Inc., Q3 FY23 results | 2.15 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +159.1% | +101.9pp | +73.7% | ✗ |
+| 2022-12-16 | $38.99 | Marvell Technology, Inc., Q3 FY23 results | 2.15 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +221.3% | +159.9pp | +87.8% | ✗ |
+| 2022-12-23 | $37.19 | Marvell Technology, Inc., Q3 FY23 results | 2.15 | -1.46 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +207.2% | +148.3pp | +99.6% | ✗ |
+| 2022-12-30 | $37.04 | Marvell Technology, Inc., Q3 FY23 results | 2.15 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +202.8% | +145.4pp | +102.7% | ✗ |
+| 2023-01-06 | $36.10 | Marvell Technology, Inc., Q3 FY23 results | 2.15 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +230.8% | +173.9pp | +110.5% | ✗ |
+| 2023-01-13 | $40.67 | Marvell Technology, Inc., Q3 FY23 results | 2.15 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +184.3% | +135.0pp | +89.0% | ✗ |
+| 2023-01-20 | $39.48 | Marvell Technology, Inc., Q3 FY23 results | 2.15 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +217.2% | +162.8pp | +96.7% | ✗ |
+| 2023-01-27 | $44.25 | Marvell Technology, Inc., Q3 FY23 results | 2.15 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +127.8% | +76.7pp | +77.8% | ✗ |
+| 2023-02-03 | $46.58 | Marvell Technology, Inc., Q3 FY23 results | 2.15 | -1.64 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +144.8% | +96.5pp | +70.7% | ✗ |
+| 2023-02-10 | $44.55 | Marvell Technology, Inc., Q3 FY23 results | 2.15 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +154.3% | +102.7pp | +80.5% | ✗ |
+| 2023-02-17 | $44.14 | Marvell Technology, Inc., Q3 FY23 results | 2.15 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +142.4% | +89.3pp | +83.6% | ✗ |
+| 2023-02-24 | $43.85 | Marvell Technology, Inc., Q3 FY23 results | 2.15 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +124.4% | +70.3pp | +86.5% | ✗ |
+| 2023-03-03 | $44.04 | Marvell Technology, Inc., Q4 and full-year FY23 results | 1.80 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +96.0% | +48.2pp | +86.6% | ✗ |
+| 2023-03-10 | $38.68 | Marvell Technology, Inc., Q4 and full-year FY23 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +71.0% | +22.2pp | +112.3% | ✗ |
+| 2023-03-17 | $39.97 | Marvell Technology, Inc., Q4 and full-year FY23 results | 1.80 | -2.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +77.3% | +28.8pp | +105.4% | ✗ |
+| 2023-03-24 | $41.07 | Marvell Technology, Inc., Q4 and full-year FY23 results | 1.80 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +78.3% | +29.8pp | +100.1% | ✗ |
+| 2023-03-31 | $43.30 | Marvell Technology, Inc., Q4 and full-year FY23 results | 1.80 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.4% | +5.3pp | +89.7% | ✗ |
+| 2023-04-06 | $39.26 | Marvell Technology, Inc., Q4 and full-year FY23 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.0% | +0.1pp | +108.5% | ✗ |
+| 2023-04-14 | $40.29 | Marvell Technology, Inc., Q4 and full-year FY23 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.9% | -3.2pp | +102.0% | ✓ |
+| 2023-04-21 | $39.02 | Marvell Technology, Inc., Q4 and full-year FY23 results | 1.80 | -2.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.8% | -0.3pp | +108.1% | ✓ |
+| 2023-04-28 | $39.48 | Marvell Technology, Inc., Q4 and full-year FY23 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.9% | +14.1pp | +105.2% | ✗ |
+| 2023-05-05 | $40.97 | Marvell Technology, Inc., Q4 and full-year FY23 results | 1.80 | -2.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.5% | +12.5pp | +97.4% | ✗ |
+| 2023-05-12 | $40.12 | Marvell Technology, Inc., Q4 and full-year FY23 results | 1.80 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.0% | +16.9pp | +101.2% | ✗ |
+| 2023-05-19 | $45.46 | Marvell Technology, Inc., Q4 and full-year FY23 results | 1.80 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.7% | -6.7pp | +77.3% | ✗ |
+| 2023-05-26 | $65.51 | Marvell Technology, Inc., Q1 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.6% | -47.8pp | +22.7% | ✓ |
+| 2023-06-02 | $60.18 | Marvell Technology, Inc., Q1 FY24 results | 1.80 | -2.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.9% | -38.8pp | +33.2% | ✓ |
+| 2023-06-09 | $60.01 | Marvell Technology, Inc., Q1 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.0% | -26.7pp | +33.5% | ✓ |
+| 2023-06-16 | $61.12 | Marvell Technology, Inc., Q1 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.0% | -23.9pp | +31.0% | ✓ |
+| 2023-06-23 | $57.82 | Marvell Technology, Inc., Q1 FY24 results | 1.80 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.2% | -18.5pp | +38.4% | ✓ |
+| 2023-06-30 | $59.78 | Marvell Technology, Inc., Q1 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.3% | -12.3pp | +34.2% | ✓ |
+| 2023-07-07 | $59.15 | Marvell Technology, Inc., Q1 FY24 results | 1.80 | -2.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.7% | -23.1pp | +35.7% | ✓ |
+| 2023-07-14 | $63.45 | Marvell Technology, Inc., Q1 FY24 results | 1.80 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.0% | -27.2pp | +26.4% | ✓ |
+| 2023-07-21 | $63.41 | Marvell Technology, Inc., Q1 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.0% | -26.2pp | +26.6% | ✓ |
+| 2023-07-28 | $64.91 | Marvell Technology, Inc., Q1 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.7% | -24.8pp | +23.9% | ✓ |
+| 2023-08-04 | $62.69 | Marvell Technology, Inc., Q1 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.8% | -21.6pp | +28.8% | ✓ |
+| 2023-08-11 | $57.09 | Marvell Technology, Inc., Q1 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.2% | -9.6pp | +42.0% | ✗ |
+| 2023-08-18 | $57.59 | Marvell Technology, Inc., Q1 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.1% | -16.5pp | +41.2% | ✗ |
+| 2023-08-25 | $53.50 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.3% | -12.0pp | +52.1% | ✗ |
+| 2023-09-01 | $57.95 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.3% | -36.8pp | +40.5% | ✓ |
+| 2023-09-08 | $55.74 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.3% | -29.5pp | +45.8% | ✓ |
+| 2023-09-15 | $54.49 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.6% | -27.2pp | +48.9% | ✓ |
+| 2023-09-22 | $52.30 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.3% | -12.9pp | +55.2% | ✗ |
+| 2023-09-29 | $54.13 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.1% | -5.5pp | +50.2% | ✗ |
+| 2023-10-06 | $54.53 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.8% | +4.2pp | +49.6% | ✗ |
+| 2023-10-13 | $52.62 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +70.8% | +13.8pp | +55.7% | ✗ |
+| 2023-10-20 | $49.47 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +74.5% | +11.7pp | +65.9% | ✗ |
+| 2023-10-27 | $47.26 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +88.7% | +18.4pp | +73.7% | ✗ |
+| 2023-11-03 | $51.36 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +76.9% | +16.4pp | +60.2% | ✗ |
+| 2023-11-10 | $54.62 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.36 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +71.6% | +13.7pp | +50.7% | ✗ |
+| 2023-11-17 | $55.58 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.0% | +0.2pp | +47.9% | ✗ |
+| 2023-11-24 | $56.03 | Marvell Technology, Inc., Q2 FY24 results | 1.80 | -2.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.4% | +0.4pp | +46.3% | ✗ |
+| 2023-12-01 | $52.80 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +73.4% | +22.2pp | +55.2% | ✗ |
+| 2023-12-08 | $52.88 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +74.9% | +23.2pp | +54.5% | ✗ |
+| 2023-12-15 | $59.59 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.2% | -5.5pp | +36.3% | ✗ |
+| 2023-12-22 | $60.25 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.5% | -6.1pp | +33.9% | ✗ |
+| 2023-12-29 | $60.31 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.0% | -4.7pp | +33.0% | ✗ |
+| 2024-01-05 | $59.92 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.3% | +1.2pp | +33.2% | ✗ |
+| 2024-01-12 | $65.68 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | -21.9pp | +20.8% | ✓ |
+| 2024-01-19 | $71.08 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.9% | -32.5pp | +10.5% | ✓ |
+| 2024-01-26 | $68.04 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.9% | -24.2pp | +14.5% | ✓ |
+| 2024-02-02 | $67.53 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.2% | -26.4pp | +14.6% | ✓ |
+| 2024-02-09 | $68.83 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.3% | -21.0pp | +11.4% | ✓ |
+| 2024-02-16 | $66.29 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.3% | -20.0pp | +14.8% | ✓ |
+| 2024-02-23 | $67.58 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.8% | -21.4pp | +11.9% | ✓ |
+| 2024-03-01 | $77.61 | Marvell Technology, Inc., Q3 FY24 results | 1.80 | -2.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.9% | -30.7pp | -2.9% | ✓ |
+| 2024-03-08 | $75.42 | Marvell Technology, Inc., Q4 and full-year FY24 results | 1.95 | -2.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.4% | -14.8pp | -0.1% | ✓ |
+| 2024-03-15 | $66.87 | Marvell Technology, Inc., Q4 and full-year FY24 results | 1.95 | -2.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.1% | -0.3pp | +13.3% | ✓ |
+| 2024-03-22 | $66.54 | Marvell Technology, Inc., Q4 and full-year FY24 results | 1.95 | -2.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.8% | +5.6pp | +14.5% | ✗ |
+| 2024-03-28 | $70.88 | Marvell Technology, Inc., Q4 and full-year FY24 results | 1.95 | -2.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.5% | +10.5pp | +8.2% | ✗ |
+| 2024-04-05 | $72.65 | Marvell Technology, Inc., Q4 and full-year FY24 results | 1.95 | -2.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.1% | +18.8pp | +6.6% | ✗ |
+| 2024-04-12 | $70.16 | Marvell Technology, Inc., Q4 and full-year FY24 results | 1.95 | -2.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +83.8% | +48.0pp | +12.2% | ✗ |
+| 2024-04-19 | $62.13 | Marvell Technology, Inc., Q4 and full-year FY24 results | 1.95 | -2.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +125.6% | +79.3pp | +29.2% | ✗ |
+| 2024-04-26 | $69.62 | Marvell Technology, Inc., Q4 and full-year FY24 results | 1.95 | -2.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +136.7% | +93.4pp | +18.3% | ✗ |
+| 2024-05-03 | $68.51 | Marvell Technology, Inc., Q4 and full-year FY24 results | 1.95 | -2.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +141.5% | +97.7pp | +23.1% | ✗ |
+| 2024-05-10 | $68.47 | Marvell Technology, Inc., Q4 and full-year FY24 results | 1.95 | -2.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +149.2% | +104.8pp | +26.3% | ✗ |
+| 2024-05-17 | $71.92 | Marvell Technology, Inc., Q4 and full-year FY24 results | 1.95 | -2.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +146.6% | +104.3pp | +23.3% | ✗ |
+| 2024-05-24 | $76.68 | Marvell Technology, Inc., Q4 and full-year FY24 results | 1.95 | -2.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +156.7% | +113.1pp | +18.8% | ✗ |
+| 2024-05-31 | $68.81 | Marvell Technology, Inc., Q1 FY25 results | 2.00 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +198.6% | +152.4pp | +35.7% | ✗ |
+| 2024-06-07 | $67.99 | Marvell Technology, Inc., Q1 FY25 results | 2.00 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +288.2% | +247.4pp | +43.6% | ✗ |
+| 2024-06-14 | $73.27 | Marvell Technology, Inc., Q1 FY25 results | 2.00 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +282.4% | +243.1pp | +38.9% | ✗ |
+| 2024-06-21 | $71.89 | Marvell Technology, Inc., Q1 FY25 results | 2.00 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +332.7% | +292.9pp | +46.5% | ✗ |
+| 2024-06-28 | $69.90 | Marvell Technology, Inc., Q1 FY25 results | 2.00 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +282.3% | +245.7pp | +56.6% | ✗ |
+| 2024-07-05 | $72.08 | Marvell Technology, Inc., Q1 FY25 results | 2.00 | -2.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +241.0% | +204.0pp | +56.3% | ✗ |
+| 2024-07-12 | $73.59 | Marvell Technology, Inc., Q1 FY25 results | 2.00 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +221.1% | +183.7pp | +57.6% | ✗ |
+| 2024-07-19 | $66.51 | Marvell Technology, Inc., Q1 FY25 results | 2.00 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +184.4% | +146.3pp | +78.3% | ✗ |
+| 2024-07-26 | $65.72 | Marvell Technology, Inc., Q1 FY25 results | 2.00 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +196.3% | +157.9pp | +84.4% | ✗ |
+| 2024-08-02 | $59.25 | Marvell Technology, Inc., Q1 FY25 results | 2.00 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +217.4% | +174.4pp | +108.0% | ✗ |
+| 2024-08-09 | $60.56 | Marvell Technology, Inc., Q1 FY25 results | 2.00 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +262.0% | +214.1pp | +107.9% | ✗ |
+| 2024-08-16 | $69.32 | Marvell Technology, Inc., Q1 FY25 results | 2.00 | -2.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +221.0% | +178.3pp | +85.6% | ✗ |
+| 2024-08-23 | $71.84 | Marvell Technology, Inc., Q1 FY25 results | 2.00 | -2.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +230.6% | +191.8pp | +83.7% | ✗ |
+| 2024-08-30 | $76.24 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +184.8% | +145.7pp | +77.3% | ✗ |
+| 2024-09-06 | $66.20 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +238.4% | +193.2pp | +108.2% | ✗ |
+| 2024-09-13 | $74.48 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +217.6% | +179.0pp | +89.0% | ✗ |
+| 2024-09-20 | $73.87 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +231.3% | +194.6pp | +94.9% | ✗ |
+| 2024-09-27 | $70.99 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +269.7% | +232.1pp | +107.9% | ✗ |
+| 2024-10-04 | $73.41 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +271.6% | +234.7pp | +105.9% | ✗ |
+| 2024-10-11 | $74.01 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +272.6% | +235.7pp | +109.4% | ✗ |
+| 2024-10-18 | $79.85 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +185.9% | +152.8pp | +98.1% | ✗ |
+| 2024-10-25 | $81.61 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +180.6% | +146.8pp | +97.5% | ✗ |
+| 2024-11-01 | $84.77 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +132.3% | +97.3pp | +93.5% | ✗ |
+| 2024-11-08 | $93.80 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.0% | +25.6pp | +76.2% | ✗ |
+| 2024-11-15 | $87.83 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +79.0% | +47.7pp | +89.8% | ✗ |
+| 2024-11-22 | $92.51 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.7% | +14.4pp | +81.5% | ✗ |
+| 2024-11-29 | $92.69 | Marvell Technology, Inc., Q2 FY25 results | 2.35 | -1.93 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.1% | +28.8pp | +82.0% | ✗ |
+| 2024-12-05 | $113.37 | Marvell Technology, Inc., Q3 FY25 results | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.4% | +12.0pp | +49.8% | ✗ |
+| 2024-12-13 | $120.77 | Marvell Technology, Inc., Q3 FY25 results | 1.95 | -2.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.7% | +4.5pp | +41.6% | ✗ |
+| 2024-12-20 | $111.90 | Marvell Technology, Inc., Q3 FY25 results | 1.95 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.0% | +31.4pp | +54.2% | ✗ |
+| 2024-12-27 | $113.62 | Marvell Technology, Inc., Q3 FY25 results | 1.95 | -2.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +53.1% | - |
+| 2025-01-03 | $118.18 | Marvell Technology, Inc., Q3 FY25 results | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +48.4% | - |
+| 2025-01-10 | $114.32 | Marvell Technology, Inc., Q3 FY25 results | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +55.0% | - |
+| 2025-01-17 | $124.76 | Marvell Technology, Inc., Q3 FY25 results | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +43.7% | - |
+| 2025-01-24 | $124.02 | Marvell Technology, Inc., Q3 FY25 results | 1.95 | -2.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +45.9% | - |
+| 2025-01-31 | $112.86 | Marvell Technology, Inc., Q3 FY25 results | 1.95 | -2.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +62.3% | - |
+| 2025-02-07 | $110.62 | Marvell Technology, Inc., Q3 FY25 results | 1.95 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +67.7% | - |
+| 2025-02-14 | $106.51 | Marvell Technology, Inc., Q3 FY25 results | 1.95 | -1.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +76.5% | - |
+| 2025-02-21 | $103.81 | Marvell Technology, Inc., Q3 FY25 results | 1.95 | -1.92 | 35.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +83.0% | - |
+| 2025-02-28 | $91.82 | Marvell Technology, Inc., Q3 FY25 results | 1.95 | -1.53 | 5.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +109.8% | - |
+| 2025-03-07 | $70.84 | Marvell Technology, Inc., Q4 and full-year FY25 results | 2.45 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +175.9% | - |
+| 2025-03-14 | $68.74 | Marvell Technology, Inc., Q4 and full-year FY25 results | 2.45 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +188.2% | - |
+| 2025-03-21 | $70.39 | Marvell Technology, Inc., Q4 and full-year FY25 results | 2.45 | -0.94 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +185.5% | - |
+| 2025-03-28 | $62.04 | Marvell Technology, Inc., Q4 and full-year FY25 results | 2.45 | -0.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +228.5% | - |
+| 2025-04-04 | $49.43 | Marvell Technology, Inc., Q4 and full-year FY25 results | 2.45 | -0.44 | 7.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +316.9% | - |
+| 2025-04-11 | $53.39 | Marvell Technology, Inc., Q4 and full-year FY25 results | 2.45 | -0.54 | 48.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +290.7% | - |
+| 2025-04-17 | $51.70 | Marvell Technology, Inc., Q4 and full-year FY25 results | 2.45 | -0.48 | 9.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +307.6% | - |
+| 2025-04-25 | $58.92 | Marvell Technology, Inc., Q4 and full-year FY25 results | 2.45 | -0.64 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +260.3% | - |
+| 2025-05-02 | $62.33 | Marvell Technology, Inc., Q4 and full-year FY25 results | 2.45 | -0.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +243.2% | - |
+| 2025-05-09 | $59.65 | Marvell Technology, Inc., Q4 and full-year FY25 results | 2.45 | -0.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +261.1% | - |
+| 2025-05-16 | $63.76 | Marvell Technology, Inc., Q4 and full-year FY25 results | 2.45 | -0.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +239.9% | - |
+| 2025-05-23 | $60.69 | Marvell Technology, Inc., Q4 and full-year FY25 results | 2.45 | -0.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +259.0% | - |
+| 2025-05-30 | $60.19 | Marvell Technology, Inc., Q1 FY26 results | 2.65 | -0.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +262.6% | - |
+| 2025-06-06 | $68.35 | Marvell Technology, Inc., Q1 FY26 results | 2.65 | -0.13 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +216.1% | - |
+| 2025-06-13 | $67.19 | Marvell Technology, Inc., Q1 FY26 results | 2.65 | -0.08 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +218.4% | - |
+| 2025-06-20 | $73.51 | Marvell Technology, Inc., Q1 FY26 results | 2.65 | -0.17 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +187.5% | - |
+| 2025-06-27 | $77.16 | Marvell Technology, Inc., Q1 FY26 results | 2.65 | -0.21 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +170.3% | - |
+| 2025-07-03 | $75.18 | Marvell Technology, Inc., Q1 FY26 results | 2.65 | -0.11 | 1.06x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +174.5% | - |
+| 2025-07-11 | $72.71 | Marvell Technology, Inc., Q1 FY26 results | 2.65 | -0.05 | 0.93x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +182.0% | - |
+| 2025-07-18 | $74.65 | Marvell Technology, Inc., Q1 FY26 results | 2.65 | -0.06 | 0.93x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +174.7% | - |
+| 2025-07-25 | $74.21 | Marvell Technology, Inc., Q1 FY26 results | 2.65 | -0.04 | 0.89x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +176.4% | - |
+| 2025-08-01 | $74.45 | Marvell Technology, Inc., Q1 FY26 results | 2.65 | -0.03 | 0.88x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +177.2% | - |
+| 2025-08-08 | $77.34 | Marvell Technology, Inc., Q1 FY26 results | 2.65 | -0.06 | 0.95x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +166.6% | - |
+| 2025-08-15 | $76.19 | Marvell Technology, Inc., Q1 FY26 results | 2.65 | -0.02 | 0.90x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +169.9% | - |
+| 2025-08-22 | $73.00 | Marvell Technology, Inc., Q1 FY26 results | 2.65 | +0.04 | 0.78x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +179.3% | - |
+| 2025-08-29 | $62.87 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | +0.01 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +221.3% | - |
+| 2025-09-05 | $63.33 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | -0.01 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +217.9% | - |
+| 2025-09-12 | $67.35 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | -0.20 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +196.5% | - |
+| 2025-09-19 | $74.26 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | -0.50 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +165.8% | - |
+| 2025-09-26 | $83.17 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | -0.89 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +131.2% | - |
+| 2025-10-03 | $86.22 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | -1.00 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +115.7% | - |
+| 2025-10-10 | $85.61 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | -0.93 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +106.8% | - |
+| 2025-10-17 | $87.95 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | -0.97 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +92.5% | - |
+| 2025-10-24 | $84.13 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | -0.75 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +92.0% | - |
+| 2025-10-31 | $93.74 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | -1.05 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +62.6% | - |
+| 2025-11-07 | $90.92 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | -0.91 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +67.2% | - |
+| 2025-11-14 | $86.45 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | -0.71 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +74.1% | - |
+| 2025-11-21 | $77.45 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | -0.28 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +97.4% | - |
+| 2025-11-28 | $89.40 | Marvell Technology, Inc., Q2 FY26 results | 2.65 | -0.79 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +75.0% | - |
+| 2025-12-04 | $98.19 | Marvell Technology, Inc., Q3 FY26 results | 2.85 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +60.6% | - |
+| 2025-12-12 | $84.43 | Marvell Technology, Inc., Q3 FY26 results | 2.85 | -1.12 | 5.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +93.8% | - |
+| 2025-12-19 | $84.09 | Marvell Technology, Inc., Q3 FY26 results | 2.85 | -1.12 | 5.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +98.6% | - |
+| 2025-12-26 | $86.34 | Marvell Technology, Inc., Q3 FY26 results | 2.85 | -1.12 | 5.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $89.39 | Marvell Technology, Inc., Q3 FY26 results | 2.85 | -1.02 | 7.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $83.22 | Marvell Technology, Inc., Q3 FY26 results | 2.85 | -1.18 | 4.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $80.46 | Marvell Technology, Inc., Q3 FY26 results | 2.85 | -0.85 | 3.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $80.23 | Marvell Technology, Inc., Q3 FY26 results | 2.85 | -0.83 | 3.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $78.92 | Marvell Technology, Inc., Q3 FY26 results | 2.85 | -0.76 | 2.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $80.28 | Marvell Technology, Inc., Q3 FY26 results | 2.85 | -0.83 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $78.61 | Marvell Technology, Inc., Q3 FY26 results | 2.85 | -0.63 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $79.48 | Marvell Technology, Inc., Q3 FY26 results | 2.85 | -0.66 | 2.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $81.69 | Marvell Technology, Inc., Q3 FY26 results | 2.85 | -0.81 | 3.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $89.57 | Marvell Technology, Inc., Q4 and full-year FY26 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $87.86 | Marvell Technology, Inc., Q4 and full-year FY26 results | 2.00 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $87.91 | Marvell Technology, Inc., Q4 and full-year FY26 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $94.88 | Marvell Technology, Inc., Q4 and full-year FY26 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $107.11 | Marvell Technology, Inc., Q4 and full-year FY26 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $128.49 | Marvell Technology, Inc., Q4 and full-year FY26 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $139.69 | Marvell Technology, Inc., Q4 and full-year FY26 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $164.31 | Marvell Technology, Inc., Q4 and full-year FY26 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $164.95 | Marvell Technology, Inc., Q4 and full-year FY26 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $170.13 | Marvell Technology, Inc., Q4 and full-year FY26 results | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $176.89 | Marvell Technology, Inc., Q4 and full-year FY26 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $196.33 | Marvell Technology, Inc., Q4 and full-year FY26 results | 2.00 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $205.00 | Marvell Technology, Inc., Q1 FY27 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $263.47 | Marvell Technology, Inc., Q1 FY27 results | 2.00 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $279.70 | Marvell Technology, Inc., Q1 FY27 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $310.58 | Marvell Technology, Inc., Q1 FY27 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $266.77 | Marvell Technology, Inc., Q1 FY27 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $245.29 | Marvell Technology, Inc., Q1 FY27 results | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $235.81 | Marvell Technology, Inc., Q1 FY27 results | 2.00 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $188.68 | Marvell Technology, Inc., Q1 FY27 results | 2.00 | -1.79 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $194.23 | Marvell Technology, Inc., Q1 FY27 results | 2.00 | -1.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $187.56 | Marvell Technology, Inc., Q1 FY27 results | 2.00 | -1.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $218.72 | Marvell Technology, Inc., Q1 FY27 results | 2.00 | -1.91 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $222.02 | Marvell Technology, Inc., Q1 FY27 results | 2.00 | -1.89 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $237.04 | Marvell Technology, Inc., Q1 FY27 results | 2.00 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $216.62 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -1.18 | 11.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $223.55 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -1.13 | 4.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $236.10 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -1.17 | 4.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $244.25 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -1.13 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $261.94 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -1.19 | 3.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $272.29 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -1.21 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $275.28 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -1.20 | 3.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $227.83 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -0.73 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $228.51 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -0.69 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $196.40 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -0.50 | 0.92x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $141.20 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -0.23 | 0.52x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-13 | $156.76 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -0.31 | 0.64x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-20 | $122.28 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -0.13 | 0.42x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-27 | $140.54 | Marvell Technology, Inc., Q2 FY27 results | 2.20 | -0.23 | 0.54x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-03 | $161.45 | Marvell Technology, Inc., Q3 FY27 results | 2.20 | -0.16 | 0.43x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-11 | $148.86 | Marvell Technology, Inc., Q3 FY27 results | 2.20 | -0.09 | 0.38x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $175.20 | Marvell Technology, Inc., Q3 FY27 results | 2.20 | -0.22 | 0.49x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

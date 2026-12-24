@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  MRVL  ·  Marvell Technology, Inc.  ·  $58.96  ·  RETROSPECTIVE as of 2022-06-03
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.32  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2022-06-03; latest print Q1 FY23 (May 26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Product group                  FY2023E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Data center                   $  2.51  $ 2.51  $ 2.71    +0.00    +0.20
+    +71.5% revenue in FY22
+  Enterprise networking         $  1.28  $ 1.28  $ 1.38    +0.00    +0.10
+    +42.7% revenue in FY22
+  Carrier infrastructure        $  1.16  $ 1.16  $ 1.25    +0.00    +0.09
+    +36.8% revenue in FY22
+  Consumer                      $  0.99  $ 0.99  $ 1.06    +0.00    +0.07
+    +21.8% revenue in FY22
+  Automotive/industrial         $  0.35  $ 0.35  $ 0.38    +0.00    +0.03
+    +111.6% revenue in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  6.29  $ 6.29  $ 6.78    +0.00    +0.49
+  FY2023E = FY22 $4.462B × (1 + 40.8%: the Q2 FY23 revenue guide (release of May 26, 2022), YoY, applied to the year (no FY23 revenue guide)); split pro rata to FY22 revenue by end market (FY2022 10-K; one reportable segment)
+  Q1 FY23 (May 26): revenue $1.447B +73.8% YoY (+7.7% QoQ); inventories +55.3%; R&D + SG&A +39.4%;
+  gross margin 51.90% (+165.1bp); operating margin 4.82% (+1471.2bp); EPS $(0.20) vs $(0.13)
+  Revenue: $1,446.9M against $832.3M a year earlier and $1,343.0M the quarter before; margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included; inventories $835.5M against $538.1M a year earlier; diluted EPS $(0.20) under U.S. GAAP, against $(0.13) a year earlier; restructuring related charges $1.3M on a line of their own; company action: 'On April 20, 2021, we completed our acquisition of Inphi Corporation'; 'On October 5, 2021, we completed our acquisition of Innovium, Inc.' (FY2022 10-K); the year-ago quarter holds Inphi from April 20, 2021 alone; provision for income taxes $204.9M on income before taxes of $39.2M; the release: 'We are guiding for growth to continue in the second quarter, projecting revenue at the midpoint to grow 5 percent sequentially and 41 percent year over year'
+  Q2 FY23 outlook (release of May 26, 2022): 'Net revenue is expected to be $1.515 billion +/- 3%' against Q2 FY22's $1,075.9M: +36.6% to +45% YoY; +2% to +8% on Q1 FY23's $1,446.9M; for that quarter only, display only: 'GAAP gross margin is expected to be 49.6% to 51.9%', 'GAAP operating expenses are expected to be approximately $669 million', 'GAAP diluted income per share is expected to be $0.06 +/- $0.04 per share'; no fiscal-year revenue, EPS or margin guide in numbers
+
+  FY2023E EPS check:  $6.290B × -10.8% pre-tax × (1−12.9%) ÷ 0.848B  =  $-0.70  (FY2023E: no EPS guide in numbers, FY18's $0.85 stands (FY19 excluded, a loss; FY20 excluded, distorted by one-off benefits; FY21 excluded, a loss; FY22 excluded, a loss))
+  FY2025E BEAR check: $6.290B × -10.8% ÷ 0.913B  =  $-0.65  (scenario $0.85)
+  FY2025E BULL check: $6.780B × -10.4% ÷ 0.913B  =  $-0.67  (scenario $1.60)
+  Every 1pp of pre-tax margin ≈ $0.065 EPS ≈ $1.01/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         -8.0%    ≥34.0%    ≥76.0%  ≥3300.0%    +73.8%  ◦ BASE  ██░░
+  Gross margin change                 -9920.0bp  ≥-4990.0bp  ≥-60.0bp  ≥600.0bp  +165.1bp  ▲ BULL  ███░
+  Opex growth less revenue            +109.0pp   ≤46.0pp  ≤-17.0pp  ≤-3249.0pp   -34.4pp  ▲ BULL  ███░
+  Inventory growth less revenue       +935.0pp  ≤463.0pp   ≤-8.0pp  ≤-174.0pp   -18.6pp  ▲ BULL  ███░
+  Operating margin change             -38560.0bp  ≥-18590.0bp  ≥1370.0bp  ≥118210.0bp  +1471.2bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $58.96 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.45  →  Gap -1.32  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 revenue +50.3%, gross margin 46.3%; Q1 gross margin 51.90% (+165bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 69.4x FY23E vs a 15.7x 10-yr ex-FY16 ex-FY17 ex-FY19 ex-FY20 ex-FY21 ex-FY22 median (94th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q2 FY23 revenue guide (release of May 26, 2022) +36.6-45% vs a 4.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $465.0M, short-term debt $74.1M and long-term debt $4,465.3M (Q1 FY23), FY22 free cash flow $0.650B (net cash provided by operating activities $819.4M less purchases of property and equipment $169.3M), dividend $0.24 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +73.8%     -8.0%  -81.8%  Disk-drive and PC customers cut orders
+  Gross margin change                 +165.1bp  -9920.0bp  -10085.1bp  Prices fall faster than chip costs
+  Opex growth less revenue             -34.4pp  +109.0pp  +143.4pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        -18.6pp  +935.0pp  +953.6pp  Inventory builds ahead of demand: wri…
+  Operating margin change             +1471.2bp  -38560.0bp  -40031.2bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$15.35  (model)  /  $10.88 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: revenue went from +68.3% (Q4 FY22) to +73.8% YoY (Q1 FY23), +7.7% on the quarter before;
+  the bear case needs a downturn in gross margin (+165.1bp now)
+  and inventories (-18.6pp against revenue) giving way. A downturn shows up in customers'
+  orders first, then in revenue; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.85  (FY2023E: no EPS guide in numbers, FY18's $0.85 stands (FY19 excluded, a loss; FY20 excluded, distorted by one-off benefits; FY21 excluded, a loss; FY22 excluded, a loss))
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2012 10.7x, 2013 11.0x, 2014 11.7x, 2015 14.3x, 2017 17.3x, 2018 26.1x, 2022 61.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $11.90/share
+  Current $58.96 vs Updated EPP $11.90:  +395%  ⚠ far above floor — large drawdown room
+  Bear $10.88 vs Updated EPP $11.90:  -9%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                34.0      -39.8   BASE floor (vs +74 now)
+  Gross margin change                        -4990.0    -5155.1   BASE floor (vs +165 now)
+  Opex growth less revenue                      46.0      +80.4   BASE floor (vs -34 now)
+  Inventory growth less revenue                463.0     +481.6   BASE floor (vs -19 now)
+  Operating margin change                   -18590.0   -20061.2   BASE floor (vs +1471 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.85 × (1+35.0%)² = $1.55
+  At 15x P/E (conservative):  $23.24/share
+  + Cumul. dividends (2yr):  +$0.49/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $23.24  (▼35.72 from $58.96)
+  Conservative total return:  -60% over 2yr  = -30%/yr
+
+  35.0% EPS growth is what is left once the premium multiple (69.4x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2025E EPS of $3.90,
+  i.e. 114.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $47.62  –  $93.85  (at 25th pct of range)
+  Annual dividend:      $0.24/share  (yield 0.4%)
+  Realized vol:         52% annualized (1-yr daily log returns)
+  Beta vs broad market: 2.07
+  1-sigma range (1yr):  $28.18  –  $89.74  ($58.96 ± 52%)
+  2-sigma range (1yr):  $-2.59  –  $120.51
+  ────────────────────────────────────────────────────────────
+  Bear $10.88 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  A chip designer for storage and communications, tied to a cyclical industry: the stock is +22% off its June
+  low (52 weeks) while revenue went from +68.3% (Q4 FY22) to +73.8% YoY (Q1 FY23), +7.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.85   12.8x  $  10.88     6.7%      1.2%    +5.5pp  EPS +0.0%/yr (worst year FY13-FY18 ex-FY16 ex-FY17, capped at 0%); P/E to its 10th pct
+  BASE        1.60   15.7x  $  25.12    23.5%      4.3%   +19.2pp  EPS +37.0%/yr (Q2 FY23 guide YoY + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY17 ex-FY19 ex-FY20 ex-FY21 ex-FY22 median
+  BULL        1.60   18.9x  $  30.24    58.7%     15.0%   +43.7pp  EPS +37.0%/yr (FY13-FY18 ex-FY16 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.60   27.4x  $  43.84    11.1%     79.5%   -68.4pp  EPS +37.0%/yr (best 2-yr run FY13-FY18 ex-FY16 ex-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $29.24  /  Market EV: $40.59  /  Current: $58.96
+  Conservative EV (2yr, ④): $23.24 + $0.49 divs = $23.74 total value
+  Downside (→ Bear $10.88): 81.5%   Upside (→ Bull $30.24): -48.7%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $58.96 the market needs $77.97 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.45: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +395%    -1.32  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +395%    -0.72  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +395%    -1.30  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +395%    -1.30  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +395%    -1.32  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +395%    -1.02  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +308%    -1.32  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +395%    -1.32  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY23 print (the quarter ends in late July or early August) — revenue against the Q2 FY23 revenue guide (release of May 26, 2022): +36.6-45% YoY
+  (2) Gross margin — +165.1bp in Q1 FY23: prices, mix and foundry cost, what must hold if revenue does not
+  (3) The Q2 FY23 guide — revenue $1,470M-$1,560M (+36.6% to +45% YoY), one quarter only
+  (4) Inventories — +55.3% against revenue +73.8% in Q1 FY23 (-18.6pp): write-downs follow if orders slow
+  (5) Capital structure at 69x — a dividend of $0.06 a quarter ('quarterly cash dividends of $0.06 per share payable to holders of our common stock in each quarter of fiscal 2022', FY2022 10-K); on share repurchases: 'Although stock repurchases are temporarily suspended, we have $564.5 million of repurchase authority remaining under our current stock repurchase program' (FY2022 10-K); 'The Company resumed its stock repurchase program in the first quarter of fiscal 2023' (Q1 FY23 10-Q)
+  ✕ AVOID  |  EPP floor $11.90  |  ADD below ~$21.35  |  TRIM above $30.24
+════════════════════════════════════════════════════════════════════════
+

@@ -982,6 +982,272 @@
    "title": "Marvell Technology, Inc., Q3 FY22 results (8-K) (accession 0001835632-21-000026)",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563221000026/mrvl-20211202.htm",
    "supports": "the Q3 FY22 print and the outlook for the fourth quarter"
+  },
+  "MV141": {
+   "published": "2022-03-04",
+   "filed": "accepted 2022-03-03 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q4 and full-year FY22 results (8-K) (accession 0001835632-22-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563222000006/mrvl-20220303.htm",
+   "supports": "the Q4 FY22 print, the FY2022 figures and the outlook for the first quarter of fiscal 2023"
+  },
+  "MV142": {
+   "published": "2022-03-11",
+   "filed": "accepted 2022-03-10 16:05 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., FY2022 Form 10-K (accession 0001835632-22-000016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563222000016/mrvl-20220129.htm",
+   "supports": "the FY2022 history vintage; the business, industry, cloud, dividend, repurchase and acquisition sentences; revenue by five end markets"
+  },
+  "MV143": {
+   "published": "2022-05-27",
+   "filed": "accepted 2022-05-26 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q1 FY23 results (8-K) (accession 0001835632-22-000021)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563222000021/mrvl-20220526.htm",
+   "supports": "the Q1 FY23 print and the outlook for the second quarter of fiscal 2023"
+  },
+  "MV144": {
+   "published": "2022-05-31",
+   "filed": "accepted 2022-05-27 16:04 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q1 FY23 Form 10-Q (accession 0001835632-22-000028)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563222000028/mrvl-20220430.htm",
+   "supports": "the resumed repurchases"
+  },
+  "MV145": {
+   "published": "2022-08-26",
+   "filed": "accepted 2022-08-25 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q2 FY23 results (8-K) (accession 0001835632-22-000038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563222000038/mrvl-20220825.htm",
+   "supports": "the Q2 FY23 print and the outlook for the third quarter of fiscal 2023"
+  },
+  "MV146": {
+   "published": "2022-12-02",
+   "filed": "accepted 2022-12-01 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q3 FY23 results (8-K) (accession 0001835632-22-000050)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563222000050/mrvl-20221201.htm",
+   "supports": "the Q3 FY23 print and the outlook for the fourth quarter of fiscal 2023"
+  },
+  "MV147": {
+   "published": "2023-01-12",
+   "filed": "accepted 2023-01-11 16:09 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Form 8-K of January 11, 2023 (accession 0001193125-23-006474)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312523006474/d446978d8k.htm",
+   "supports": "the narrower range of revenue for the quarter ending January 28, 2023"
+  },
+  "MV148": {
+   "published": "2023-03-03",
+   "filed": "accepted 2023-03-02 16:07 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q4 and full-year FY23 results (8-K) (accession 0001835632-23-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563223000007/mrvl-20230302.htm",
+   "supports": "the Q4 FY23 print, the FY2023 figures and the outlook for the first quarter of fiscal 2024"
+  },
+  "MV149": {
+   "published": "2023-03-10",
+   "filed": "accepted 2023-03-09 16:03 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., FY2023 Form 10-K (accession 0001835632-23-000013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563223000013/mrvl-20230128.htm",
+   "supports": "the FY2023 history vintage; the business, industry, cloud, dividend, repurchase and settlement sentences"
+  },
+  "MV150": {
+   "published": "2023-05-26",
+   "filed": "accepted 2023-05-25 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q1 FY24 results (8-K) (accession 0001835632-23-000022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563223000022/mrvl-20230525.htm",
+   "supports": "the Q1 FY24 print and the outlook for the second quarter of fiscal 2024"
+  },
+  "MV151": {
+   "published": "2023-08-25",
+   "filed": "accepted 2023-08-24 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q2 FY24 results (8-K) (accession 0001835632-23-000036)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563223000036/mrvl-20230824.htm",
+   "supports": "the Q2 FY24 print and the outlook for the third quarter of fiscal 2024"
+  },
+  "MV152": {
+   "published": "2023-12-01",
+   "filed": "accepted 2023-11-30 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q3 FY24 results (8-K) (accession 0001835632-23-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563223000044/mrvl-20231130.htm",
+   "supports": "the Q3 FY24 print and the outlook for the fourth quarter of fiscal 2024"
+  },
+  "MV153": {
+   "published": "2024-03-08",
+   "filed": "accepted 2024-03-07 16:07 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q4 and full-year FY24 results (8-K) (accession 0001835632-24-000004)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000004/mrvl-20240307.htm",
+   "supports": "the Q4 FY24 print, the FY2024 figures and the outlook for the first quarter of fiscal 2025"
+  },
+  "MV154": {
+   "published": "2024-03-08",
+   "filed": "accepted 2024-03-07 16:10 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Form 8-K of March 7, 2024 (accession 0001835632-24-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000005/mrvl-20240304.htm",
+   "supports": "the $3 billion addition to the repurchase program"
+  },
+  "MV155": {
+   "published": "2024-03-14",
+   "filed": "accepted 2024-03-13 16:04 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., FY2024 Form 10-K (accession 0001835632-24-000009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000009/mrvl-20240203.htm",
+   "supports": "the FY2024 history vintage; the business, industry, cloud, artificial intelligence, dividend, repurchase and restructuring sentences"
+  },
+  "MV156": {
+   "published": "2024-05-31",
+   "filed": "accepted 2024-05-30 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q1 FY25 results (8-K) (accession 0001835632-24-000060)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000060/mrvl-20240530.htm",
+   "supports": "the Q1 FY25 print and the outlook for the second quarter of fiscal 2025"
+  },
+  "MV157": {
+   "published": "2024-08-30",
+   "filed": "accepted 2024-08-29 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q2 FY25 results (8-K) (accession 0001835632-24-000140)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000140/mrvl-20240829.htm",
+   "supports": "the Q2 FY25 print and the outlook for the third quarter of fiscal 2025"
+  },
+  "MV158": {
+   "published": "2024-12-02",
+   "filed": "accepted 2024-12-02 08:44 ET, before the open",
+   "title": "Marvell Technology, Inc., Form 8-K of December 2, 2024 (accession 0001835632-24-000193)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000193/mrvl-20241202.htm",
+   "supports": "the five-year agreement with Amazon Web Services"
+  },
+  "MV159": {
+   "published": "2024-12-04",
+   "filed": "accepted 2024-12-03 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q3 FY25 results (8-K) (accession 0001835632-24-000197)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000197/mrvl-20241203.htm",
+   "supports": "the Q3 FY25 print and the outlook for the fourth quarter of fiscal 2025"
+  },
+  "MV160": {
+   "published": "2025-03-06",
+   "filed": "accepted 2025-03-05 16:09 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q4 and full-year FY25 results (8-K) (accession 0001835632-25-000051)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000051/mrvl-20250305.htm",
+   "supports": "the Q4 FY25 print, the FY2025 figures and the outlook for the first quarter of fiscal 2026"
+  },
+  "MV161": {
+   "published": "2025-03-13",
+   "filed": "accepted 2025-03-12 16:05 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., FY2025 Form 10-K (accession 0001835632-25-000057)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000057/mrvl-20250201.htm",
+   "supports": "the FY2025 history vintage; the business, industry, cloud, artificial intelligence, dividend, repurchase and restructuring sentences"
+  },
+  "MV162": {
+   "published": "2025-04-08",
+   "filed": "accepted 2025-04-07 18:56 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Form 8-K of April 7, 2025 (accession 0001193125-25-074816)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312525074816/d892114d8k.htm",
+   "supports": "the agreement to sell the automotive ethernet business to Infineon"
+  },
+  "MV163": {
+   "published": "2025-05-07",
+   "filed": "accepted 2025-05-06 17:02 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Form 8-K of May 6, 2025 (accession 0001193125-25-113881)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312525113881/d920821d8k.htm",
+   "supports": "the narrower range of revenue for the quarter ended May 3, 2025"
+  },
+  "MV164": {
+   "published": "2025-05-30",
+   "filed": "accepted 2025-05-29 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q1 FY26 results (8-K) (accession 0001835632-25-000115)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000115/mrvl-20250529.htm",
+   "supports": "the Q1 FY26 print and the outlook for the second quarter of fiscal 2026"
+  },
+  "MV165": {
+   "published": "2025-08-14",
+   "filed": "accepted 2025-08-14 09:04 ET, before the open",
+   "title": "Marvell Technology, Inc., Form 8-K of August 14, 2025 (accession 0001193125-25-180425)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312525180425/d96358d8k.htm",
+   "supports": "the completed sale of the automotive ethernet business"
+  },
+  "MV166": {
+   "published": "2025-08-29",
+   "filed": "accepted 2025-08-28 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q2 FY26 results (8-K) (accession 0001835632-25-000187)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000187/mrvl-20250828.htm",
+   "supports": "the Q2 FY26 print and the outlook for the third quarter of fiscal 2026"
+  },
+  "MV167": {
+   "published": "2025-09-24",
+   "filed": "accepted 2025-09-24 09:15 ET, before the open",
+   "title": "Marvell Technology, Inc., Form 8-K of September 24, 2025 (accession 0001193125-25-214314)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312525214314/d19206d8k.htm",
+   "supports": "the $5 billion addition to the repurchase program and the accelerated repurchase"
+  },
+  "MV168": {
+   "published": "2025-12-03",
+   "filed": "accepted 2025-12-02 16:11 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q3 FY26 results (8-K) (accession 0001835632-25-000193)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000193/mrvl-20251202.htm",
+   "supports": "the Q3 FY26 print and the outlook for the fourth quarter of fiscal 2026"
+  },
+  "MV169": {
+   "published": "2025-12-03",
+   "filed": "accepted 2025-12-02 16:15 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Form 8-K of December 2, 2025 (accession 0001193125-25-305289)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312525305289/d34367d8k.htm",
+   "supports": "the agreement to acquire Celestial AI Inc."
+  },
+  "MV170": {
+   "published": "2026-02-02",
+   "filed": "accepted 2026-02-02 09:16 ET, before the open",
+   "title": "Marvell Technology, Inc., Form 8-K/A of February 2, 2026 (accession 0001193125-26-032861)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526032861/d45933d8ka.htm",
+   "supports": "the completed acquisition of Celestial AI"
+  },
+  "MV171": {
+   "published": "2026-03-06",
+   "filed": "accepted 2026-03-05 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q4 and full-year FY26 results (8-K) (accession 0001835632-26-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000006/mrvl-20260305.htm",
+   "supports": "the Q4 FY26 print, the FY2026 figures and the outlook for the first quarter of fiscal 2027"
+  },
+  "MV172": {
+   "published": "2026-03-12",
+   "filed": "accepted 2026-03-11 16:04 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., FY2026 Form 10-K (accession 0001835632-26-000011)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+   "supports": "the FY2026 history vintage; the business, industry, cloud, artificial intelligence, dividend, repurchase and sale sentences; revenue by two end markets"
+  },
+  "MV173": {
+   "published": "2026-04-01",
+   "filed": "accepted 2026-03-31 16:01 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Form 8-K of March 31, 2026 (accession 0001193125-26-134462)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526134462/d113606d8k.htm",
+   "supports": "the $2 billion of preferred stock sold to NVIDIA"
+  },
+  "MV174": {
+   "published": "2026-05-28",
+   "filed": "accepted 2026-05-27 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q1 FY27 results (8-K) (accession 0001835632-26-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000014/mrvl-20260527.htm",
+   "supports": "the Q1 FY27 print and the outlook for the second quarter of fiscal 2027"
+  },
+  "MV175": {
+   "published": "2026-08-19",
+   "filed": "accepted 2026-08-19 08:25 ET, before the open",
+   "title": "Marvell Technology, Inc., Form 8-K of August 19, 2026 (accession 0001193125-26-356217)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526356217/d412696d8k.htm",
+   "supports": "the commercial agreement with Google and its warrant"
+  },
+  "MV176": {
+   "published": "2026-08-28",
+   "filed": "accepted 2026-08-27 16:05 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q2 FY27 results (8-K) (accession 0001835632-26-000022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/mrvl-20260827.htm",
+   "supports": "the Q2 FY27 print and the outlook for the third quarter of fiscal 2027"
+  },
+  "MV177": {
+   "published": "2026-11-02",
+   "filed": "accepted 2026-11-02 08:06 ET, before the open",
+   "title": "Marvell Technology, Inc., Form 8-K of November 2, 2026 (accession 0001193125-26-442714)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187d8k.htm",
+   "supports": "the agreement to acquire Lumentum Holdings Inc. and the narrower range of revenue for the quarter ended October 31, 2026"
+  },
+  "MV178": {
+   "published": "2026-12-02",
+   "filed": "accepted 2026-12-01 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology, Inc., Q3 FY27 results (8-K) (accession 0001104659-26-133339)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
+   "supports": "the Q3 FY27 print and the outlook for the fourth quarter of fiscal 2027"
   }
  },
  "rule_t": {
@@ -3712,6 +3978,751 @@
     "CRYPTO": "has no word in the FY2021 10-K, which names no digital currencies: out of scope"
    },
    "action_text": "'we will pay Inphi's stockholders $66 per share in cash and 2.323 common shares for each Inphi share, which represented purchase consideration of approximately $10 billion as of that date'; 'As a result of the transaction, we, as the parent company, will be domiciled in the United States upon closing of the transaction' (FY2021 10-K)"
+  },
+  {
+   "published": "2022-03-11",
+   "sources": [
+    "MV142",
+    "MV100",
+    "MV107",
+    "MV115",
+    "MV127",
+    "MV134"
+   ],
+   "fy_label": "FY22",
+   "kind": "DURABLE",
+   "why": "Marvell calls itself 'a fabless semiconductor supplier of high-performance standard and semi-custom products'. 'The markets for our products are intensely competitive, and are characterized by rapid technological change'; among the risks it cannot control the FY2022 10-K names 'business cycles and seasonal trends of the computing, infrastructure, semiconductor and related industries and end markets': the cycle named is the industries'",
+   "eps_normalized": {
+    "2013": 0.67,
+    "2014": 0.82,
+    "2015": 1.0,
+    "2018": 0.85
+   },
+   "eps_sources": {
+    "2013": "MV100",
+    "2014": "MV107",
+    "2015": "MV115",
+    "2016": "MV127",
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV142",
+    "2022": "MV142"
+   },
+   "eps_excluded": {
+    "2016": "a loss: $(1.45) a diluted share from continuing operations as recast (FY2020 10-K), after $751.4M of charges for litigation; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E; excluded, a gap",
+    "2017": "distorted by one-off charges: $0.14 a diluted share from continuing operations as recast (FY2020 10-K), $74.8M, after $96.8M of restructuring and other related charges and $68.0M of tax expense on them: the listed items exceed the year's income (the AAPL FY2002 test), and no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so the year is excluded, a gap",
+    "2019": "a loss: $(0.30) a diluted share as reported (FY2021 10-K), after $76.8M of restructuring related charges and a tax provision of $174.4M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2020": "distorted by one-off benefits: $2.34 a diluted share as reported (FY2022 10-K), $1,584.4M, with other income of $1,122.6M, most of it the gain on the business sold to NXP, and an income tax benefit of $786.0M: without them the year is a loss (the AVGO FY2018 mirror of the AAPL FY2002 test), and no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so the year is excluded, a gap",
+    "2021": "a loss: $(0.41) a diluted share as reported (FY2022 10-K), after $170.8M of restructuring related charges and a legal settlement of $36.0M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2022": "a loss: $(0.53) a diluted share as reported (FY2022 10-K), after $32.3M of restructuring related charges; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded as the latest year, it leaves only itself"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2013": 3.155165,
+    "2014": 3.30715,
+    "2015": 3.585226,
+    "2016": 2.602497,
+    "2017": 2.300992,
+    "2018": 2.40917,
+    "2019": 2.865791,
+    "2020": 2.699161,
+    "2021": 2.9689,
+    "2022": 4.462383
+   },
+   "revenue_sources": {
+    "2013": "MV100",
+    "2014": "MV107",
+    "2015": "MV115",
+    "2016": "MV127",
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV142",
+    "2022": "MV142"
+   },
+   "diluted_shares_m": {
+    "2013": 563.123,
+    "2014": 504.413,
+    "2015": 520.76,
+    "2016": 510.945,
+    "2017": 517.513,
+    "2018": 509.667,
+    "2019": 591.232,
+    "2020": 676.094,
+    "2021": 668.772,
+    "2022": 796.855
+   },
+   "shares_sources": {
+    "2013": "MV100",
+    "2014": "MV107",
+    "2015": "MV115",
+    "2016": "MV127",
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV142",
+    "2022": "MV142"
+   },
+   "fiscal_year_ends": {
+    "2022": "2022-01-29"
+   },
+   "normalization": "GAAP diluted EPS, from continuing operations where the 10-K reports that line (the LOW and UNP rule), each year from the latest 10-K that reports it: FY13 $0.67 (FY2017 10-K), FY14 $0.82 (FY2018 10-K), FY15 $1.00 (FY2019 10-K), FY18 $0.85 (FY2020 10-K); no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), and the listed items are small beside each year's income (FY13 a litigation matter $5.7M and costs of earlier acquisitions $4.9M; FY14 litigation settlements $14.7M, an impaired intangible asset $8.1M and restructuring $4.7M, against a gain of $7.0M; FY15 restructuring $13.8M and costs of a surety bond $7.3M, against a gain of $8.8M; FY18 a litigation settlement $74.4M and restructuring $5.3M)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": -7.79,
+   "prev_fy_op_margin_note": "FY22 operating income $(347.7)M / revenue $4,462.4M (FY2022 10-K)",
+   "prev_fy_pretax_margin": -10.83,
+   "prev_fy_pretax_margin_note": "FY22 income before income taxes $(483.5)M / revenue $4,462.4M (FY2022 10-K)",
+   "prev_fy_gross_margin": 46.26,
+   "prev_fy_sales_growth": 50.3,
+   "tax_rate": 0.1292,
+   "tax_note": "FY22 provision for income taxes $(62.5)M / pre-tax $(483.5)M (FY2022 10-K) (a benefit on a loss)",
+   "fcf_b": 0.65,
+   "fcf_label": "FY22",
+   "fcf_note": "net cash provided by operating activities $819.4M less purchases of property and equipment $169.3M",
+   "dividend_annual": 0.24,
+   "dividend_note": "$0.06 a quarter: 'quarterly cash dividends of $0.06 per share payable to holders of our common stock in each quarter of fiscal 2022' (FY2022 10-K)",
+   "cash_return_text": "a dividend of $0.06 a quarter ('quarterly cash dividends of $0.06 per share payable to holders of our common stock in each quarter of fiscal 2022', FY2022 10-K); on share repurchases: 'Although stock repurchases are temporarily suspended, we have $564.5 million of repurchase authority remaining under our current stock repurchase program' (FY2022 10-K)",
+   "business_line": "integrated circuits for data infrastructure",
+   "groups": [
+    [
+     "Data center",
+     1.784644,
+     71.5
+    ],
+    [
+     "Enterprise networking",
+     0.907736,
+     42.7
+    ],
+    [
+     "Carrier infrastructure",
+     0.820377,
+     36.8
+    ],
+    [
+     "Consumer",
+     0.699985,
+     21.8
+    ],
+    [
+     "Automotive/industrial",
+     0.249641,
+     111.6
+    ]
+   ],
+   "groups_basis": "FY22 revenue by end market (FY2022 10-K; one reportable segment)",
+   "company": "Marvell Technology, Inc.",
+   "exchange": "Nasdaq",
+   "symbol": "MRVL",
+   "pe_window_start": "2004-02-01",
+   "theme_reads": {
+    "CLOUD": "is Marvell's own market in the FY2022 10-K: 'high-speed optical communication semiconductor solutions for inside cloud data centers' describes its chips; it names no loss of business to the cloud, so out of scope (the MU, AMD and NVDA reading)",
+    "ECOMMERCE": "has no word in the FY2022 10-K, which names no online retailing: out of scope",
+    "ENERGY_TRANSITION": "is not in the FY2022 10-K, which speaks of climate alone ('Marvell recognizes that climate change may pose potential risks and may create potential opportunities to our organization') and names no fuel: out of scope",
+    "STREAMING": "has no word in the FY2022 10-K: out of scope",
+    "EV": "has no word in the FY2022 10-K, which names no electric vehicles: out of scope",
+    "CRYPTO": "has no word in the FY2022 10-K, which names no digital currencies: out of scope",
+    "GENAI": "is Marvell's own market in the FY2022 10-K: 'Cloud and on-premise Artificial intelligence (AI) systems' is among the uses it lists for its data center chips, and it has no word on generative AI; the theme covers software seats, services and content, so out of scope (the MU, AMD and NVDA reading)"
+   },
+   "action_text": "'On April 20, 2021, we completed our acquisition of Inphi Corporation'; 'On October 5, 2021, we completed our acquisition of Innovium, Inc.' (FY2022 10-K)"
+  },
+  {
+   "published": "2023-03-10",
+   "sources": [
+    "MV149",
+    "MV107",
+    "MV115",
+    "MV127",
+    "MV134",
+    "MV142"
+   ],
+   "fy_label": "FY23",
+   "kind": "DURABLE",
+   "why": "Marvell calls itself 'a fabless semiconductor supplier of high-performance standard and semi-custom products'. 'The markets for our products are intensely competitive, and are characterized by rapid technological change'; among the risks it cannot control the FY2023 10-K names 'business cycles and seasonal trends of the computing, infrastructure, semiconductor and related industries and end markets': the cycle named is the industries'",
+   "eps_normalized": {
+    "2014": 0.82,
+    "2015": 1.0,
+    "2018": 0.85
+   },
+   "eps_sources": {
+    "2014": "MV107",
+    "2015": "MV115",
+    "2016": "MV127",
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV149",
+    "2022": "MV149",
+    "2023": "MV149"
+   },
+   "eps_excluded": {
+    "2016": "a loss: $(1.45) a diluted share from continuing operations as recast (FY2020 10-K), after $751.4M of charges for litigation; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E; excluded, a gap",
+    "2017": "distorted by one-off charges: $0.14 a diluted share from continuing operations as recast (FY2020 10-K), $74.8M, after $96.8M of restructuring and other related charges and $68.0M of tax expense on them: the listed items exceed the year's income (the AAPL FY2002 test), and no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so the year is excluded, a gap",
+    "2019": "a loss: $(0.30) a diluted share as reported (FY2021 10-K), after $76.8M of restructuring related charges and a tax provision of $174.4M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2020": "distorted by one-off benefits: $2.34 a diluted share as reported (FY2022 10-K), $1,584.4M, with other income of $1,122.6M, most of it the gain on the business sold to NXP, and an income tax benefit of $786.0M: without them the year is a loss (the AVGO FY2018 mirror of the AAPL FY2002 test), and no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so the year is excluded, a gap",
+    "2021": "a loss: $(0.41) a diluted share as reported (FY2023 10-K), after $170.8M of restructuring related charges and a legal settlement of $36.0M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2022": "a loss: $(0.53) a diluted share as reported (FY2023 10-K), after $32.3M of restructuring related charges; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2023": "a loss: $(0.19) a diluted share as reported (FY2023 10-K), after a legal settlement of $100.0M, $21.6M of restructuring related charges and $213.6M of tax expense on deferred taxes remeasured in Singapore; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded as the latest year, it leaves only itself"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2014": 3.30715,
+    "2015": 3.585226,
+    "2016": 2.602497,
+    "2017": 2.300992,
+    "2018": 2.40917,
+    "2019": 2.865791,
+    "2020": 2.699161,
+    "2021": 2.9689,
+    "2022": 4.4624,
+    "2023": 5.9196
+   },
+   "revenue_sources": {
+    "2014": "MV107",
+    "2015": "MV115",
+    "2016": "MV127",
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV149",
+    "2022": "MV149",
+    "2023": "MV149"
+   },
+   "diluted_shares_m": {
+    "2014": 504.413,
+    "2015": 520.76,
+    "2016": 510.945,
+    "2017": 517.513,
+    "2018": 509.667,
+    "2019": 591.232,
+    "2020": 676.094,
+    "2021": 668.8,
+    "2022": 796.9,
+    "2023": 851.4
+   },
+   "shares_sources": {
+    "2014": "MV107",
+    "2015": "MV115",
+    "2016": "MV127",
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV149",
+    "2022": "MV149",
+    "2023": "MV149"
+   },
+   "fiscal_year_ends": {
+    "2023": "2023-01-28"
+   },
+   "normalization": "GAAP diluted EPS, from continuing operations where the 10-K reports that line (the LOW and UNP rule), each year from the latest 10-K that reports it: FY14 $0.82 (FY2018 10-K), FY15 $1.00 (FY2019 10-K), FY18 $0.85 (FY2020 10-K); no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), and the listed items are small beside each year's income (FY14 litigation settlements $14.7M, an impaired intangible asset $8.1M and restructuring $4.7M, against a gain of $7.0M; FY15 restructuring $13.8M and costs of a surety bond $7.3M, against a gain of $8.8M; FY18 a litigation settlement $74.4M and restructuring $5.3M)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 4.02,
+   "prev_fy_op_margin_note": "FY23 operating income $238.0M / revenue $5,919.6M (FY2023 10-K)",
+   "prev_fy_pretax_margin": 1.44,
+   "prev_fy_pretax_margin_note": "FY23 income before income taxes $85.1M / revenue $5,919.6M (FY2023 10-K)",
+   "prev_fy_gross_margin": 50.47,
+   "prev_fy_sales_growth": 32.7,
+   "tax_rate": 2.9213,
+   "tax_note": "FY23 provision for income taxes $248.6M / pre-tax $85.1M (FY2023 10-K) (more than the year's income before taxes)",
+   "fcf_b": 1.0826,
+   "fcf_label": "FY23",
+   "fcf_note": "net cash provided by operating activities $1,288.8M less purchases of property and equipment $206.2M",
+   "dividend_annual": 0.24,
+   "dividend_note": "$0.06 a quarter: 'quarterly cash dividends of $0.06 per share payable to holders of our common stock in each quarter of fiscal 2023' (FY2023 10-K)",
+   "cash_return_text": "a dividend of $0.06 a quarter ('quarterly cash dividends of $0.06 per share payable to holders of our common stock in each quarter of fiscal 2023', FY2023 10-K); on share repurchases: 'there was $449.5 million remaining available for future stock repurchases' (FY2023 10-K)",
+   "business_line": "integrated circuits for data infrastructure",
+   "groups": [
+    [
+     "Data center",
+     2.4088,
+     35.0
+    ],
+    [
+     "Enterprise networking",
+     1.3692,
+     50.8
+    ],
+    [
+     "Carrier infrastructure",
+     1.084,
+     32.1
+    ],
+    [
+     "Consumer",
+     0.7011,
+     0.2
+    ],
+    [
+     "Automotive/industrial",
+     0.3565,
+     42.8
+    ]
+   ],
+   "groups_basis": "FY23 revenue by end market (FY2023 10-K; one reportable segment)",
+   "company": "Marvell Technology, Inc.",
+   "exchange": "Nasdaq",
+   "symbol": "MRVL",
+   "pe_window_start": "2004-02-01",
+   "theme_reads": {
+    "CLOUD": "is Marvell's own market in the FY2023 10-K: 'high-speed optical communication semiconductor solutions for inside cloud data centers' describes its chips; it names no loss of business to the cloud, so out of scope (the MU, AMD and NVDA reading)",
+    "ECOMMERCE": "has no word in the FY2023 10-K, which names no online retailing: out of scope",
+    "ENERGY_TRANSITION": "is not in the FY2023 10-K, which speaks of climate alone ('We recognize that climate change may pose potential risks and may create potential') and names no fuel: out of scope",
+    "STREAMING": "has no word in the FY2023 10-K: out of scope",
+    "EV": "has no word in the FY2023 10-K, which names no electric vehicles: out of scope",
+    "CRYPTO": "has no word in the FY2023 10-K, which names no digital currencies: out of scope",
+    "GENAI": "is Marvell's own market in the FY2023 10-K: 'Cloud and on-premise Artificial intelligence (AI) systems' is among the uses it lists for its data center chips, and it has no word on generative AI; the theme covers software seats, services and content, so out of scope (the MU, AMD and NVDA reading)",
+    "GLP1": "has no word in the FY2023 10-K, which names no such drugs: out of scope"
+   },
+   "action_text": "'We recorded a charge of $100.0 million in fiscal year 2023 related to the settlement of a contractual dispute'; 'We resumed our stock repurchase program in the first quarter of fiscal 2023, which had been temporarily suspended in fiscal 2021 to preserve cash during the COVID-19 pandemic' (FY2023 10-K)"
+  },
+  {
+   "published": "2024-03-14",
+   "sources": [
+    "MV155",
+    "MV115",
+    "MV127",
+    "MV134",
+    "MV142",
+    "MV149"
+   ],
+   "fy_label": "FY24",
+   "kind": "DURABLE",
+   "why": "Marvell calls itself 'a fabless semiconductor supplier of high-performance standard and semi-custom products'. 'The markets for our products are intensely competitive, and are characterized by rapid technological change'; among the risks it cannot control the FY2024 10-K names 'business cycles and seasonal trends of the computing, infrastructure, semiconductor and related industries and end markets': the cycle named is the industries'",
+   "eps_normalized": {
+    "2015": 1.0,
+    "2018": 0.85
+   },
+   "eps_sources": {
+    "2015": "MV115",
+    "2016": "MV127",
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV149",
+    "2022": "MV155",
+    "2023": "MV155",
+    "2024": "MV155"
+   },
+   "eps_excluded": {
+    "2016": "a loss: $(1.45) a diluted share from continuing operations as recast (FY2020 10-K), after $751.4M of charges for litigation; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E; excluded, a gap",
+    "2017": "distorted by one-off charges: $0.14 a diluted share from continuing operations as recast (FY2020 10-K), $74.8M, after $96.8M of restructuring and other related charges and $68.0M of tax expense on them: the listed items exceed the year's income (the AAPL FY2002 test), and no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so the year is excluded, a gap",
+    "2019": "a loss: $(0.30) a diluted share as reported (FY2021 10-K), after $76.8M of restructuring related charges and a tax provision of $174.4M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2020": "distorted by one-off benefits: $2.34 a diluted share as reported (FY2022 10-K), $1,584.4M, with other income of $1,122.6M, most of it the gain on the business sold to NXP, and an income tax benefit of $786.0M: without them the year is a loss (the AVGO FY2018 mirror of the AAPL FY2002 test), and no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so the year is excluded, a gap",
+    "2021": "a loss: $(0.41) a diluted share as reported (FY2023 10-K), after $170.8M of restructuring related charges and a legal settlement of $36.0M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2022": "a loss: $(0.53) a diluted share as reported (FY2024 10-K), after $32.3M of restructuring related charges; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2023": "a loss: $(0.19) a diluted share as reported (FY2024 10-K), after a legal settlement of $100.0M, $21.6M of restructuring related charges and $213.6M of tax expense on deferred taxes remeasured in Singapore; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2024": "a loss: $(1.08) a diluted share as reported (FY2024 10-K), after $131.1M of restructuring related charges and income taxes of $174.7M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded as the latest year, it leaves only itself"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2015": 3.585226,
+    "2016": 2.602497,
+    "2017": 2.300992,
+    "2018": 2.40917,
+    "2019": 2.865791,
+    "2020": 2.699161,
+    "2021": 2.9689,
+    "2022": 4.4624,
+    "2023": 5.9196,
+    "2024": 5.5077
+   },
+   "revenue_sources": {
+    "2015": "MV115",
+    "2016": "MV127",
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV149",
+    "2022": "MV155",
+    "2023": "MV155",
+    "2024": "MV155"
+   },
+   "diluted_shares_m": {
+    "2015": 520.76,
+    "2016": 510.945,
+    "2017": 517.513,
+    "2018": 509.667,
+    "2019": 591.232,
+    "2020": 676.094,
+    "2021": 668.8,
+    "2022": 796.9,
+    "2023": 851.4,
+    "2024": 861.3
+   },
+   "shares_sources": {
+    "2015": "MV115",
+    "2016": "MV127",
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV149",
+    "2022": "MV155",
+    "2023": "MV155",
+    "2024": "MV155"
+   },
+   "fiscal_year_ends": {
+    "2024": "2024-02-03"
+   },
+   "normalization": "GAAP diluted EPS, from continuing operations where the 10-K reports that line (the LOW and UNP rule), each year from the latest 10-K that reports it: FY15 $1.00 (FY2019 10-K), FY18 $0.85 (FY2020 10-K); no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), and the listed items are small beside each year's income (FY15 restructuring $13.8M and costs of a surety bond $7.3M, against a gain of $8.8M; FY18 a litigation settlement $74.4M and restructuring $5.3M)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": -10.31,
+   "prev_fy_op_margin_note": "FY24 operating income $(567.7)M / revenue $5,507.7M (FY2024 10-K)",
+   "prev_fy_pretax_margin": -13.78,
+   "prev_fy_pretax_margin_note": "FY24 income before income taxes $(758.7)M / revenue $5,507.7M (FY2024 10-K)",
+   "prev_fy_gross_margin": 41.64,
+   "prev_fy_sales_growth": -7.0,
+   "tax_rate": -0.2303,
+   "tax_note": "FY24 provision for income taxes $174.7M / pre-tax $(758.7)M (FY2024 10-K) (a charge on a loss)",
+   "fcf_b": 1.0342,
+   "fcf_label": "FY24",
+   "fcf_note": "net cash provided by operating activities $1,370.5M less purchases of property and equipment $336.3M",
+   "dividend_annual": 0.24,
+   "dividend_note": "$0.06 a quarter: 'quarterly cash dividends of $0.06 per share payable to holders of our common stock in each quarter of fiscal 2024' (FY2024 10-K)",
+   "cash_return_text": "a dividend of $0.06 a quarter ('quarterly cash dividends of $0.06 per share payable to holders of our common stock in each quarter of fiscal 2024', FY2024 10-K); on share repurchases: '$3.3 billion remains available for future stock repurchases as of March 6, 2024' (FY2024 10-K)",
+   "business_line": "integrated circuits for data infrastructure",
+   "groups": [
+    [
+     "Data center",
+     2.2167,
+     -8.0
+    ],
+    [
+     "Enterprise networking",
+     1.2284,
+     -10.3
+    ],
+    [
+     "Carrier infrastructure",
+     1.0519,
+     -3.0
+    ],
+    [
+     "Consumer",
+     0.6224,
+     -11.2
+    ],
+    [
+     "Automotive/industrial",
+     0.3883,
+     8.9
+    ]
+   ],
+   "groups_basis": "FY24 revenue by end market (FY2024 10-K; one reportable segment)",
+   "company": "Marvell Technology, Inc.",
+   "exchange": "Nasdaq",
+   "symbol": "MRVL",
+   "pe_window_start": "2004-02-01",
+   "theme_reads": {
+    "CLOUD": "is Marvell's own market in the FY2024 10-K: 'high-speed optical communication semiconductor solutions for inside cloud data centers' describes its chips; it names no loss of business to the cloud, so out of scope (the MU, AMD and NVDA reading)",
+    "ECOMMERCE": "has no word in the FY2024 10-K, which names no online retailing: out of scope",
+    "ENERGY_TRANSITION": "is not in the FY2024 10-K, which speaks of climate alone ('We are working on climate change mitigation and adaptation strategies in our direct operations and supply chain') and names no fuel: out of scope",
+    "STREAMING": "has no word in the FY2024 10-K: out of scope",
+    "EV": "is a market for Marvell's own chips in the FY2024 10-K (its products are used in 'battery electric vehicles' and in 'internal combustion engine' vehicles alike): out of scope",
+    "CRYPTO": "has no word in the FY2024 10-K, which names no digital currencies: out of scope",
+    "GENAI": "is Marvell's own market in the FY2024 10-K: 'Cloud and on-premise Artificial intelligence (“AI”) systems' is among the uses it lists for its data center chips, and it has no word on generative AI; the theme covers software seats, services and content, so out of scope (the MU, AMD and NVDA reading)",
+    "GLP1": "has no word in the FY2024 10-K, which names no such drugs: out of scope"
+   },
+   "action_text": "'We recorded total restructuring related charges of $131.1 million in fiscal 2024 as a result of our restructuring plan to streamline our organization and optimize resources' (FY2024 10-K)"
+  },
+  {
+   "published": "2025-03-13",
+   "sources": [
+    "MV161",
+    "MV127",
+    "MV134",
+    "MV142",
+    "MV149",
+    "MV155"
+   ],
+   "fy_label": "FY25",
+   "kind": "DURABLE",
+   "why": "Marvell calls itself 'a fabless supplier of high-performance semiconductor products'. 'The markets for our products are intensely competitive, and are characterized by rapid technological change'; among the risks it cannot control the FY2025 10-K names 'business cycles and seasonal trends of the computing, infrastructure, semiconductor and related industries and end markets': the cycle named is the industries'",
+   "eps_normalized": {
+    "2018": 0.85
+   },
+   "eps_sources": {
+    "2016": "MV127",
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV149",
+    "2022": "MV155",
+    "2023": "MV161",
+    "2024": "MV161",
+    "2025": "MV161"
+   },
+   "eps_excluded": {
+    "2016": "a loss: $(1.45) a diluted share from continuing operations as recast (FY2020 10-K), after $751.4M of charges for litigation; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E; excluded, a gap",
+    "2017": "distorted by one-off charges: $0.14 a diluted share from continuing operations as recast (FY2020 10-K), $74.8M, after $96.8M of restructuring and other related charges and $68.0M of tax expense on them: the listed items exceed the year's income (the AAPL FY2002 test), and no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so the year is excluded, a gap",
+    "2019": "a loss: $(0.30) a diluted share as reported (FY2021 10-K), after $76.8M of restructuring related charges and a tax provision of $174.4M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2020": "distorted by one-off benefits: $2.34 a diluted share as reported (FY2022 10-K), $1,584.4M, with other income of $1,122.6M, most of it the gain on the business sold to NXP, and an income tax benefit of $786.0M: without them the year is a loss (the AVGO FY2018 mirror of the AAPL FY2002 test), and no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so the year is excluded, a gap",
+    "2021": "a loss: $(0.41) a diluted share as reported (FY2023 10-K), after $170.8M of restructuring related charges and a legal settlement of $36.0M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2022": "a loss: $(0.53) a diluted share as reported (FY2024 10-K), after $32.3M of restructuring related charges; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2023": "a loss: $(0.19) a diluted share as reported (FY2025 10-K), after a legal settlement of $100.0M, $21.6M of restructuring related charges and $213.6M of tax expense on deferred taxes remeasured in Singapore; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2024": "a loss: $(1.08) a diluted share as reported (FY2025 10-K), after $131.1M of restructuring related charges and income taxes of $174.7M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2025": "a loss: $(1.02) a diluted share as reported (FY2025 10-K), after $353.9M of restructuring related charges; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded as the latest year, it leaves only itself"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2016": 2.602497,
+    "2017": 2.300992,
+    "2018": 2.40917,
+    "2019": 2.865791,
+    "2020": 2.699161,
+    "2021": 2.9689,
+    "2022": 4.4624,
+    "2023": 5.9196,
+    "2024": 5.5077,
+    "2025": 5.7673
+   },
+   "revenue_sources": {
+    "2016": "MV127",
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV149",
+    "2022": "MV155",
+    "2023": "MV161",
+    "2024": "MV161",
+    "2025": "MV161"
+   },
+   "diluted_shares_m": {
+    "2016": 510.945,
+    "2017": 517.513,
+    "2018": 509.667,
+    "2019": 591.232,
+    "2020": 676.094,
+    "2021": 668.8,
+    "2022": 796.9,
+    "2023": 851.4,
+    "2024": 861.3,
+    "2025": 865.5
+   },
+   "shares_sources": {
+    "2016": "MV127",
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV149",
+    "2022": "MV155",
+    "2023": "MV161",
+    "2024": "MV161",
+    "2025": "MV161"
+   },
+   "fiscal_year_ends": {
+    "2025": "2025-02-01"
+   },
+   "normalization": "GAAP diluted EPS, from continuing operations where the 10-K reports that line (the LOW and UNP rule), each year from the latest 10-K that reports it: FY18 $0.85 (FY2020 10-K); no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), and the listed items are small beside each year's income (FY18 a litigation settlement $74.4M and restructuring $5.3M)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": -12.49,
+   "prev_fy_op_margin_note": "FY25 operating income $(720.3)M / revenue $5,767.3M (FY2025 10-K)",
+   "prev_fy_pretax_margin": -15.51,
+   "prev_fy_pretax_margin_note": "FY25 income before income taxes $(894.7)M / revenue $5,767.3M (FY2025 10-K)",
+   "prev_fy_gross_margin": 41.31,
+   "prev_fy_sales_growth": 4.7,
+   "tax_rate": 0.0108,
+   "tax_note": "FY25 provision for income taxes $(9.7)M / pre-tax $(894.7)M (FY2025 10-K) (a benefit on a loss)",
+   "fcf_b": 1.3966,
+   "fcf_label": "FY25",
+   "fcf_note": "net cash provided by operating activities $1,681.2M less purchases of property and equipment $284.6M",
+   "dividend_annual": 0.24,
+   "dividend_note": "$0.06 a quarter: 'quarterly cash dividends of $0.06 per share payable to holders of our common stock in each quarter of fiscal 2025' (FY2025 10-K)",
+   "cash_return_text": "a dividend of $0.06 a quarter ('quarterly cash dividends of $0.06 per share payable to holders of our common stock in each quarter of fiscal 2025', FY2025 10-K); on share repurchases: 'there was $2.6 billion remaining available for future stock repurchases' (FY2025 10-K)",
+   "business_line": "integrated circuits for data infrastructure",
+   "groups": [
+    [
+     "Data center",
+     4.1642,
+     87.9
+    ],
+    [
+     "Enterprise networking",
+     0.6264,
+     -49.0
+    ],
+    [
+     "Carrier infrastructure",
+     0.3382,
+     -67.8
+    ],
+    [
+     "Automotive/industrial",
+     0.3224,
+     -17.0
+    ],
+    [
+     "Consumer",
+     0.3161,
+     -49.2
+    ]
+   ],
+   "groups_basis": "FY25 revenue by end market (FY2025 10-K; one reportable segment)",
+   "company": "Marvell Technology, Inc.",
+   "exchange": "Nasdaq",
+   "symbol": "MRVL",
+   "pe_window_start": "2004-02-01",
+   "theme_reads": {
+    "CLOUD": "is Marvell's own market in the FY2025 10-K: 'high-speed interconnect semiconductor solutions for inside cloud data centers' describes its chips; it names no loss of business to the cloud, so out of scope (the MU, AMD and NVDA reading)",
+    "ECOMMERCE": "has no word in the FY2025 10-K, which names no online retailing: out of scope",
+    "ENERGY_TRANSITION": "is not in the FY2025 10-K, which speaks of climate alone ('Addressing climate change-related issues is an important priority for Marvell and our stakeholders') and names no fuel: out of scope",
+    "STREAMING": "has no word in the FY2025 10-K: out of scope",
+    "EV": "is a market for Marvell's own chips in the FY2025 10-K (its products are used in 'battery electric vehicles' and in 'internal combustion engine' vehicles alike): out of scope",
+    "CRYPTO": "has no word in the FY2025 10-K, which names no digital currencies: out of scope",
+    "GENAI": "is Marvell's own market in the FY2025 10-K: 'Cloud and on-premise Artificial intelligence (“AI”) systems' is among the uses it lists for its data center chips, and it has no word on generative AI; the theme covers software seats, services and content, so out of scope (the MU, AMD and NVDA reading)",
+    "GLP1": "has no word in the FY2025 10-K, which names no such drugs: out of scope"
+   },
+   "action_text": "'a restructuring plan was initiated during the third quarter of fiscal 2025 to increase research and development investment in the data center end market'; 'During fiscal 2025, the Company issued a warrant to a customer for the purchase of up to 4.2 million shares' (FY2025 10-K)"
+  },
+  {
+   "published": "2026-03-12",
+   "sources": [
+    "MV172",
+    "MV127",
+    "MV134",
+    "MV142",
+    "MV149",
+    "MV155",
+    "MV161"
+   ],
+   "fy_label": "FY26",
+   "kind": "DURABLE",
+   "why": "Marvell calls itself 'a fabless supplier of high-performance semiconductor products'. 'The markets for our products are intensely competitive, and are characterized by rapid technological change'; among the risks it cannot control the FY2026 10-K names 'business cycles and seasonal trends of the computing, infrastructure, semiconductor and related industries and end markets': the cycle named is the industries'",
+   "eps_normalized": {
+    "2018": 0.85
+   },
+   "eps_sources": {
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV149",
+    "2022": "MV155",
+    "2023": "MV161",
+    "2024": "MV172",
+    "2025": "MV172",
+    "2026": "MV172"
+   },
+   "eps_excluded": {
+    "2017": "distorted by one-off charges: $0.14 a diluted share from continuing operations as recast (FY2020 10-K), $74.8M, after $96.8M of restructuring and other related charges and $68.0M of tax expense on them: the listed items exceed the year's income (the AAPL FY2002 test), and no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so the year is excluded, a gap",
+    "2019": "a loss: $(0.30) a diluted share as reported (FY2021 10-K), after $76.8M of restructuring related charges and a tax provision of $174.4M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2020": "distorted by one-off benefits: $2.34 a diluted share as reported (FY2022 10-K), $1,584.4M, with other income of $1,122.6M, most of it the gain on the business sold to NXP, and an income tax benefit of $786.0M: without them the year is a loss (the AVGO FY2018 mirror of the AAPL FY2002 test), and no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so the year is excluded, a gap",
+    "2021": "a loss: $(0.41) a diluted share as reported (FY2023 10-K), after $170.8M of restructuring related charges and a legal settlement of $36.0M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2022": "a loss: $(0.53) a diluted share as reported (FY2024 10-K), after $32.3M of restructuring related charges; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2023": "a loss: $(0.19) a diluted share as reported (FY2025 10-K), after a legal settlement of $100.0M, $21.6M of restructuring related charges and $213.6M of tax expense on deferred taxes remeasured in Singapore; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2024": "a loss: $(1.08) a diluted share as reported (FY2026 10-K), after $131.1M of restructuring related charges and income taxes of $174.7M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2025": "a loss: $(1.02) a diluted share as reported (FY2026 10-K), after $353.9M of restructuring related charges; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded, a gap",
+    "2026": "distorted by one-off benefits: $3.07 a diluted share as reported (FY2026 10-K), $2,670.1M, with a gain of $1,830.4M before taxes on the automotive ethernet business sold to Infineon: more than the $839.7M left without it (the AVGO FY2018 mirror of the AAPL FY2002 test), and no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so the year is excluded; as the latest year it leaves only itself (the NKE FY2018 rule)"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2017": 2.300992,
+    "2018": 2.40917,
+    "2019": 2.865791,
+    "2020": 2.699161,
+    "2021": 2.9689,
+    "2022": 4.4624,
+    "2023": 5.9196,
+    "2024": 5.5077,
+    "2025": 5.7673,
+    "2026": 8.1946
+   },
+   "revenue_sources": {
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV149",
+    "2022": "MV155",
+    "2023": "MV161",
+    "2024": "MV172",
+    "2025": "MV172",
+    "2026": "MV172"
+   },
+   "diluted_shares_m": {
+    "2017": 517.513,
+    "2018": 509.667,
+    "2019": 591.232,
+    "2020": 676.094,
+    "2021": 668.8,
+    "2022": 796.9,
+    "2023": 851.4,
+    "2024": 861.3,
+    "2025": 865.5,
+    "2026": 869.7
+   },
+   "shares_sources": {
+    "2017": "MV127",
+    "2018": "MV127",
+    "2019": "MV134",
+    "2020": "MV142",
+    "2021": "MV149",
+    "2022": "MV155",
+    "2023": "MV161",
+    "2024": "MV172",
+    "2025": "MV172",
+    "2026": "MV172"
+   },
+   "fiscal_year_ends": {
+    "2026": "2026-01-31"
+   },
+   "normalization": "GAAP diluted EPS, from continuing operations where the 10-K reports that line (the LOW and UNP rule), each year from the latest 10-K that reports it: FY18 $0.85 (FY2020 10-K); no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), and the listed items are small beside each year's income (FY18 a litigation settlement $74.4M and restructuring $5.3M)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 16.14,
+   "prev_fy_op_margin_note": "FY26 operating income $1,322.9M / revenue $8,194.6M (FY2026 10-K)",
+   "prev_fy_pretax_margin": 37.18,
+   "prev_fy_pretax_margin_note": "FY26 income before income taxes $3,046.6M / revenue $8,194.6M (FY2026 10-K)",
+   "prev_fy_gross_margin": 51.02,
+   "prev_fy_sales_growth": 42.1,
+   "tax_rate": 0.1236,
+   "tax_note": "FY26 provision for income taxes $376.5M / pre-tax $3,046.6M (FY2026 10-K)",
+   "fcf_b": 1.3964,
+   "fcf_label": "FY26",
+   "fcf_note": "net cash provided by operating activities $1,750.5M less purchases of property and equipment $354.1M",
+   "dividend_annual": 0.24,
+   "dividend_note": "$0.06 a quarter: 'quarterly cash dividends of $0.06 per share payable to holders of our common stock in each quarter of fiscal 2026' (FY2026 10-K)",
+   "cash_return_text": "a dividend of $0.06 a quarter ('quarterly cash dividends of $0.06 per share payable to holders of our common stock in each quarter of fiscal 2026', FY2026 10-K); on share repurchases: 'there was $5.5 billion remaining available for future stock repurchases' (FY2026 10-K)",
+   "business_line": "integrated circuits for data infrastructure",
+   "groups": [
+    [
+     "Data center",
+     6.1003,
+     46.5
+    ],
+    [
+     "Communications and other",
+     2.0943,
+     30.6
+    ]
+   ],
+   "groups_basis": "FY26 revenue by end market (FY2026 10-K; one reportable segment)",
+   "company": "Marvell Technology, Inc.",
+   "exchange": "Nasdaq",
+   "symbol": "MRVL",
+   "pe_window_start": "2004-02-01",
+   "theme_reads": {
+    "CLOUD": "is Marvell's own market in the FY2026 10-K: 'high-speed interconnect semiconductor solutions for inside cloud data centers' describes its chips; it names no loss of business to the cloud, so out of scope (the MU, AMD and NVDA reading)",
+    "ECOMMERCE": "has no word in the FY2026 10-K, which names no online retailing: out of scope",
+    "ENERGY_TRANSITION": "is not in the FY2026 10-K, which speaks of climate alone ('Addressing climate change-related issues is an important priority for Marvell and our stakeholders') and names no fuel: out of scope",
+    "STREAMING": "has no word in the FY2026 10-K: out of scope",
+    "EV": "has no word in the FY2026 10-K, which names no electric vehicles: out of scope",
+    "CRYPTO": "has no word in the FY2026 10-K, which names no digital currencies: out of scope",
+    "GENAI": "is Marvell's own market in the FY2026 10-K: 'Cloud and on-premise Artificial intelligence (“AI”) systems' is among the uses it lists for its data center chips; under its risks it says that AI tools 'could fundamentally alter the semiconductor industry and disrupt our business model and operations' and, by letting customers design their own chips, 'could reduce demand for our products and erode our market share': a risk to who designs the chips, not a substitute for them; the theme covers software seats, services and content, so out of scope (the MU, AMD and NVDA reading)",
+    "GLP1": "has no word in the FY2026 10-K, which names no such drugs: out of scope"
+   },
+   "action_text": "'On August 14, 2025, we completed the sale of our automotive ethernet business to Infineon Technologies AG for $2.5 billion in cash'; 'On February 2, 2026, we completed our acquisition of Celestial AI, Inc. and on February 10, 2026, we completed our acquisition of XConn Technologies' (FY2026 10-K)"
   }
  ],
  "prints": [
@@ -7076,6 +8087,1171 @@
    "next_print": "Q4 FY22 print (the fiscal year ends on the Saturday closest to January 31)",
    "note": "'Marvell’s results for the third quarter of fiscal 2022 include the results of Innovium from the acquisition date, while prior periods presented do not'",
    "outlook": "Revenue grew substantially in each of our five end markets, led by data center, our largest contributor at 41 percent of total revenue"
+  },
+  {
+   "quarter": "Q4 FY22",
+   "fy": 2022,
+   "q": 4,
+   "published": "2022-03-04",
+   "source": "MV141",
+   "release": "Mar 3",
+   "release_time": "after the close on Mar 3: 8-K accepted 2022-03-03 16:06 ET; public before the open of the next trading day",
+   "period_end": "2022-01-29",
+   "raw": {
+    "sales_k": 1342978,
+    "sales_prior_k": 797819,
+    "sales_prev_q_k": 1211245,
+    "gross_profit_k": 686434,
+    "gross_profit_prior_k": 421132,
+    "op_income_k": 34652,
+    "op_income_prior_k": -1736,
+    "rd_k": 399269,
+    "rd_prior_k": 260380,
+    "sga_k": 251212,
+    "sga_prior_k": 116918,
+    "inventory_k": 720331,
+    "inventory_prior_k": 268228
+   },
+   "extra_sources": [
+    "MV133",
+    "MV140"
+   ],
+   "sales_b": 1.343,
+   "sales_pct": 68.3,
+   "seq_pct": 10.9,
+   "gross_margin": 51.11,
+   "gross_margin_bp": -167.3,
+   "op_margin": 2.58,
+   "op_margin_bp": 279.8,
+   "opex_pct": 72.4,
+   "opex_gap_pp": 4.1,
+   "inventory_b": 0.7203,
+   "inventory_pct": 168.6,
+   "inventory_gap_pp": 100.2,
+   "inventory_note": "inventories $720.3M against $268.2M a year earlier",
+   "eps_q": 0.01,
+   "eps_q_prior": 0.02,
+   "eps_note": "diluted EPS $0.01 under U.S. GAAP, against $0.02 a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,343.0M against $797.8M a year earlier and $1,211.2M the quarter before",
+   "diluted_shares_m": 862.062,
+   "cash_text": "cash and cash equivalents $613.5M",
+   "debt_note": "short-term debt $63.2M and long-term debt $4,484.8M",
+   "activity_note": "restructuring related charges $1.3M on a line of their own",
+   "next_print": "Q1 FY23 print (the quarter ends in late April or early May)",
+   "note": "the year-ago quarter holds no revenue of Inphi, acquired on April 20, 2021, or of Innovium, acquired on October 5, 2021",
+   "outlook": "Revenue grew in all five of our end markets in the fourth quarter, with strong contributions from cloud, 5G and auto, which together represented 40% of total revenue",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": null,
+    "revenue_usd_b": 4.462383,
+    "diluted_shares_m": 796.855,
+    "normalization_note": "FY22 excluded: a loss (Q4 FY22 release)",
+    "op_margin": -7.79,
+    "op_margin_note": "FY22 operating income $(347.7)M / revenue $4,462.4M (Q4 FY22 release)",
+    "pretax_margin": -10.83,
+    "pretax_margin_note": "FY22 income before income taxes $(483.5)M / revenue $4,462.4M (Q4 FY22 release)",
+    "gross_margin": 46.26,
+    "sales_growth": 50.3,
+    "tax_rate": 0.1292,
+    "tax_note": "FY22 provision for income taxes $(62.5)M / pre-tax $(483.5)M (a benefit on a loss)",
+    "excluded_note": "a loss: $(0.53) a diluted share as reported (Q4 FY22 release), after $32.3M of restructuring related charges; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded as the latest year, it leaves only itself"
+   }
+  },
+  {
+   "quarter": "Q1 FY23",
+   "fy": 2023,
+   "q": 1,
+   "published": "2022-05-27",
+   "source": "MV143",
+   "release": "May 26",
+   "release_time": "after the close on May 26: 8-K accepted 2022-05-26 16:06 ET; public before the open of the next trading day",
+   "period_end": "2022-04-30",
+   "raw": {
+    "sales_k": 1446900,
+    "sales_prior_k": 832300,
+    "sales_prev_q_k": 1343000,
+    "gross_profit_k": 750900,
+    "gross_profit_prior_k": 418200,
+    "op_income_k": 69800,
+    "op_income_prior_k": -82300,
+    "rd_k": 444100,
+    "rd_prior_k": 286100,
+    "sga_k": 235700,
+    "sga_prior_k": 201500,
+    "inventory_k": 835500,
+    "inventory_prior_k": 538117
+   },
+   "extra_sources": [
+    "MV136",
+    "MV141"
+   ],
+   "sales_b": 1.4469,
+   "sales_pct": 73.8,
+   "seq_pct": 7.7,
+   "gross_margin": 51.9,
+   "gross_margin_bp": 165.1,
+   "op_margin": 4.82,
+   "op_margin_bp": 1471.2,
+   "opex_pct": 39.4,
+   "opex_gap_pp": -34.4,
+   "inventory_b": 0.8355,
+   "inventory_pct": 55.3,
+   "inventory_gap_pp": -18.6,
+   "inventory_note": "inventories $835.5M against $538.1M a year earlier",
+   "eps_q": -0.2,
+   "eps_q_prior": -0.13,
+   "eps_note": "diluted EPS $(0.20) under U.S. GAAP, against $(0.13) a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,446.9M against $832.3M a year earlier and $1,343.0M the quarter before",
+   "diluted_shares_m": 848.0,
+   "cash_text": "cash and cash equivalents $465.0M",
+   "debt_note": "short-term debt $74.1M and long-term debt $4,465.3M",
+   "activity_note": "restructuring related charges $1.3M on a line of their own",
+   "next_print": "Q2 FY23 print (the quarter ends in late July or early August)",
+   "note": "the year-ago quarter holds Inphi from April 20, 2021 alone; provision for income taxes $204.9M on income before taxes of $39.2M",
+   "outlook": "We are guiding for growth to continue in the second quarter, projecting revenue at the midpoint to grow 5 percent sequentially and 41 percent year over year"
+  },
+  {
+   "quarter": "Q2 FY23",
+   "fy": 2023,
+   "q": 2,
+   "published": "2022-08-26",
+   "source": "MV145",
+   "release": "Aug 25",
+   "release_time": "after the close on Aug 25: 8-K accepted 2022-08-25 16:06 ET; public before the open of the next trading day",
+   "period_end": "2022-07-30",
+   "raw": {
+    "sales_k": 1516900,
+    "sales_prior_k": 1075900,
+    "sales_prev_q_k": 1446900,
+    "gross_profit_k": 786000,
+    "gross_profit_prior_k": 371800,
+    "op_income_k": 39100,
+    "op_income_prior_k": -266700,
+    "rd_k": 449000,
+    "rd_prior_k": 367000,
+    "sga_k": 211700,
+    "sga_prior_k": 259200,
+    "inventory_k": 913100,
+    "inventory_prior_k": 459532
+   },
+   "extra_sources": [
+    "MV138",
+    "MV143"
+   ],
+   "sales_b": 1.5169,
+   "sales_pct": 41.0,
+   "seq_pct": 4.8,
+   "gross_margin": 51.82,
+   "gross_margin_bp": 1725.9,
+   "op_margin": 2.58,
+   "op_margin_bp": 2736.6,
+   "opex_pct": 5.5,
+   "opex_gap_pp": -35.5,
+   "inventory_b": 0.9131,
+   "inventory_pct": 98.7,
+   "inventory_gap_pp": 57.7,
+   "inventory_note": "inventories $913.1M against $459.5M a year earlier",
+   "eps_q": 0.01,
+   "eps_q_prior": -0.34,
+   "eps_note": "diluted EPS $0.01 under U.S. GAAP, against $(0.34) a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,516.9M against $1,075.9M a year earlier and $1,446.9M the quarter before",
+   "diluted_shares_m": 857.9,
+   "cash_text": "cash and cash equivalents $617.1M",
+   "debt_note": "short-term debt $653.5M and long-term debt $3,947.4M",
+   "activity_note": "a legal settlement $85.0M and restructuring related charges $1.2M on lines of their own",
+   "next_print": "Q3 FY23 print (the quarter ends in late October or early November)",
+   "note": "the settlement 'Relates to a settlement in principle of a contractual dispute'; this release takes $15.0M of it out of the selling, general and administrative expense of the quarter before",
+   "outlook": "Looking ahead, we expect sequential revenue growth to accelerate in the fourth quarter as supply constraints begin to ease"
+  },
+  {
+   "quarter": "Q3 FY23",
+   "fy": 2023,
+   "q": 3,
+   "published": "2022-12-02",
+   "source": "MV146",
+   "release": "Dec 1",
+   "release_time": "after the close on Dec 1: 8-K accepted 2022-12-01 16:06 ET; public before the open of the next trading day",
+   "period_end": "2022-10-29",
+   "raw": {
+    "sales_k": 1537300,
+    "sales_prior_k": 1211200,
+    "sales_prev_q_k": 1516900,
+    "gross_profit_k": 777300,
+    "gross_profit_prior_k": 587800,
+    "op_income_k": 105800,
+    "op_income_prior_k": -33400,
+    "rd_k": 448100,
+    "rd_prior_k": 371900,
+    "sga_k": 207800,
+    "sga_prior_k": 243400,
+    "inventory_k": 957500,
+    "inventory_prior_k": 628600
+   },
+   "extra_sources": [
+    "MV140",
+    "MV145"
+   ],
+   "sales_b": 1.5373,
+   "sales_pct": 26.9,
+   "seq_pct": 1.3,
+   "gross_margin": 50.56,
+   "gross_margin_bp": 203.2,
+   "op_margin": 6.88,
+   "op_margin_bp": 964.0,
+   "opex_pct": 6.6,
+   "opex_gap_pp": -20.3,
+   "inventory_b": 0.9575,
+   "inventory_pct": 52.3,
+   "inventory_gap_pp": 25.4,
+   "inventory_note": "inventories $957.5M against $628.6M a year earlier",
+   "eps_q": 0.02,
+   "eps_q_prior": -0.08,
+   "eps_note": "diluted EPS $0.02 under U.S. GAAP, against $(0.08) a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,537.3M against $1,211.2M a year earlier and $1,516.9M the quarter before",
+   "diluted_shares_m": 858.4,
+   "cash_text": "cash and cash equivalents $723.4M",
+   "debt_note": "short-term debt $584.0M and long-term debt $3,927.6M",
+   "activity_note": "restructuring related charges $15.6M on a line of their own",
+   "next_print": "Q4 FY23 print (the fiscal year ends on the Saturday closest to January 31)",
+   "note": null,
+   "outlook": "Inventory reductions, in particular at our storage customers, are impacting our near-term results and guidance"
+  },
+  {
+   "quarter": "Q4 FY23",
+   "fy": 2023,
+   "q": 4,
+   "published": "2023-03-03",
+   "source": "MV148",
+   "release": "Mar 2",
+   "release_time": "after the close on Mar 2: 8-K accepted 2023-03-02 16:07 ET; public before the open of the next trading day",
+   "period_end": "2023-01-28",
+   "raw": {
+    "sales_k": 1418500,
+    "sales_prior_k": 1343000,
+    "sales_prev_q_k": 1537300,
+    "gross_profit_k": 673300,
+    "gross_profit_prior_k": 686400,
+    "op_income_k": 23300,
+    "op_income_prior_k": 34700,
+    "rd_k": 443100,
+    "rd_prior_k": 399200,
+    "sga_k": 203400,
+    "sga_prior_k": 251200,
+    "inventory_k": 1068300,
+    "inventory_prior_k": 720300
+   },
+   "extra_sources": [
+    "MV141",
+    "MV146"
+   ],
+   "sales_b": 1.4185,
+   "sales_pct": 5.6,
+   "seq_pct": -7.7,
+   "gross_margin": 47.47,
+   "gross_margin_bp": -364.4,
+   "op_margin": 1.64,
+   "op_margin_bp": -94.1,
+   "opex_pct": -0.6,
+   "opex_gap_pp": -6.2,
+   "inventory_b": 1.0683,
+   "inventory_pct": 48.3,
+   "inventory_gap_pp": 42.7,
+   "inventory_note": "inventories $1,068.3M against $720.3M a year earlier",
+   "eps_q": -0.02,
+   "eps_q_prior": 0.01,
+   "eps_note": "diluted EPS $(0.02) under U.S. GAAP, against $0.01 a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,418.5M against $1,343.0M a year earlier and $1,537.3M the quarter before",
+   "diluted_shares_m": 854.1,
+   "cash_text": "cash and cash equivalents $911.0M",
+   "debt_note": "short-term debt $584.4M and long-term debt $3,907.7M",
+   "activity_note": "restructuring related charges $3.5M on a line of their own",
+   "next_print": "Q1 FY24 print (the quarter ends in late April or early May)",
+   "note": null,
+   "outlook": "While inventory corrections and resulting changes in product mix are impacting our guidance for fiscal first quarter revenue and gross margin, we expect these headwinds to subside later in fiscal 2024",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": null,
+    "revenue_usd_b": 5.9196,
+    "diluted_shares_m": 851.4,
+    "normalization_note": "FY23 excluded: a loss (Q4 FY23 release)",
+    "op_margin": 4.02,
+    "op_margin_note": "FY23 operating income $238.0M / revenue $5,919.6M (Q4 FY23 release)",
+    "pretax_margin": 1.44,
+    "pretax_margin_note": "FY23 income before income taxes $85.1M / revenue $5,919.6M (Q4 FY23 release)",
+    "gross_margin": 50.47,
+    "sales_growth": 32.7,
+    "tax_rate": 2.9213,
+    "tax_note": "FY23 provision for income taxes $248.6M / pre-tax $85.1M (more than the year's income before taxes)",
+    "excluded_note": "a loss: $(0.19) a diluted share as reported (Q4 FY23 release), after a legal settlement of $100.0M, $21.6M of restructuring related charges and $213.6M of tax expense on deferred taxes remeasured in Singapore; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded as the latest year, it leaves only itself"
+   }
+  },
+  {
+   "quarter": "Q1 FY24",
+   "fy": 2024,
+   "q": 1,
+   "published": "2023-05-26",
+   "source": "MV150",
+   "release": "May 25",
+   "release_time": "after the close on May 25: 8-K accepted 2023-05-25 16:06 ET; public before the open of the next trading day",
+   "period_end": "2023-04-29",
+   "raw": {
+    "sales_k": 1321700,
+    "sales_prior_k": 1446900,
+    "sales_prev_q_k": 1418500,
+    "gross_profit_k": 557200,
+    "gross_profit_prior_k": 750900,
+    "op_income_k": -182400,
+    "op_income_prior_k": 69800,
+    "rd_k": 480700,
+    "rd_prior_k": 444100,
+    "sga_k": 199000,
+    "sga_prior_k": 235700,
+    "inventory_k": 1026000,
+    "inventory_prior_k": 835500
+   },
+   "extra_sources": [
+    "MV143",
+    "MV148"
+   ],
+   "sales_b": 1.3217,
+   "sales_pct": -8.7,
+   "seq_pct": -6.8,
+   "gross_margin": 42.16,
+   "gross_margin_bp": -973.9,
+   "op_margin": -13.8,
+   "op_margin_bp": -1862.5,
+   "opex_pct": -0.0,
+   "opex_gap_pp": 8.6,
+   "inventory_b": 1.026,
+   "inventory_pct": 22.8,
+   "inventory_gap_pp": 31.5,
+   "inventory_note": "inventories $1,026.0M against $835.5M a year earlier",
+   "eps_q": -0.2,
+   "eps_q_prior": -0.2,
+   "eps_note": "diluted EPS $(0.20) under U.S. GAAP, against $(0.20) a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,321.7M against $1,446.9M a year earlier and $1,418.5M the quarter before",
+   "diluted_shares_m": 856.7,
+   "cash_text": "cash and cash equivalents $1,028.3M",
+   "debt_note": "short-term debt $1,517.6M and long-term debt $3,154.9M",
+   "activity_note": "restructuring related charges $59.9M on a line of their own",
+   "next_print": "Q2 FY24 print (the quarter ends in late July or early August)",
+   "note": null,
+   "outlook": "While we are still in the early stages of our AI ramp, we are forecasting our AI revenue in fiscal 2024 to at least double from the prior year"
+  },
+  {
+   "quarter": "Q2 FY24",
+   "fy": 2024,
+   "q": 2,
+   "published": "2023-08-25",
+   "source": "MV151",
+   "release": "Aug 24",
+   "release_time": "after the close on Aug 24: 8-K accepted 2023-08-24 16:06 ET; public before the open of the next trading day",
+   "period_end": "2023-07-29",
+   "raw": {
+    "sales_k": 1340900,
+    "sales_prior_k": 1516900,
+    "sales_prev_q_k": 1321700,
+    "gross_profit_k": 521100,
+    "gross_profit_prior_k": 786000,
+    "op_income_k": -205700,
+    "op_income_prior_k": 39100,
+    "rd_k": 474800,
+    "rd_prior_k": 449000,
+    "sga_k": 210000,
+    "sga_prior_k": 211700,
+    "inventory_k": 1015800,
+    "inventory_prior_k": 913100
+   },
+   "extra_sources": [
+    "MV145",
+    "MV150"
+   ],
+   "sales_b": 1.3409,
+   "sales_pct": -11.6,
+   "seq_pct": 1.5,
+   "gross_margin": 38.86,
+   "gross_margin_bp": -1295.4,
+   "op_margin": -15.34,
+   "op_margin_bp": -1791.8,
+   "opex_pct": 3.6,
+   "opex_gap_pp": 15.3,
+   "inventory_b": 1.0158,
+   "inventory_pct": 11.2,
+   "inventory_gap_pp": 22.9,
+   "inventory_note": "inventories $1,015.8M against $913.1M a year earlier",
+   "eps_q": -0.24,
+   "eps_q_prior": 0.01,
+   "eps_note": "diluted EPS $(0.24) under U.S. GAAP, against $0.01 a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,340.9M against $1,516.9M a year earlier and $1,321.7M the quarter before",
+   "diluted_shares_m": 860.9,
+   "cash_text": "cash and cash equivalents $423.4M",
+   "debt_note": "short-term debt $1,018.6M and long-term debt $3,134.5M",
+   "activity_note": "restructuring related charges $42.0M on a line of their own",
+   "next_print": "Q3 FY24 print (the quarter ends in late October or early November)",
+   "note": null,
+   "outlook": "Our strategy to focus on data infrastructure across a diverse set of end markets is serving us well despite the backdrop of a softening macroenvironment"
+  },
+  {
+   "quarter": "Q3 FY24",
+   "fy": 2024,
+   "q": 3,
+   "published": "2023-12-01",
+   "source": "MV152",
+   "release": "Nov 30",
+   "release_time": "after the close on Nov 30: 8-K accepted 2023-11-30 16:06 ET; public before the open of the next trading day",
+   "period_end": "2023-10-28",
+   "raw": {
+    "sales_k": 1418600,
+    "sales_prior_k": 1537300,
+    "sales_prev_q_k": 1340900,
+    "gross_profit_k": 551200,
+    "gross_profit_prior_k": 777300,
+    "op_income_k": -146300,
+    "op_income_prior_k": 105800,
+    "rd_k": 481100,
+    "rd_prior_k": 448100,
+    "sga_k": 213000,
+    "sga_prior_k": 207800,
+    "inventory_k": 941500,
+    "inventory_prior_k": 957500
+   },
+   "extra_sources": [
+    "MV146",
+    "MV151"
+   ],
+   "sales_b": 1.4186,
+   "sales_pct": -7.7,
+   "seq_pct": 5.8,
+   "gross_margin": 38.86,
+   "gross_margin_bp": -1170.7,
+   "op_margin": -10.31,
+   "op_margin_bp": -1719.5,
+   "opex_pct": 5.8,
+   "opex_gap_pp": 13.5,
+   "inventory_b": 0.9415,
+   "inventory_pct": -1.7,
+   "inventory_gap_pp": 6.1,
+   "inventory_note": "inventories $941.5M against $957.5M a year earlier",
+   "eps_q": -0.19,
+   "eps_q_prior": 0.02,
+   "eps_note": "diluted EPS $(0.19) under U.S. GAAP, against $0.02 a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,418.6M against $1,537.3M a year earlier and $1,340.9M the quarter before",
+   "diluted_shares_m": 862.6,
+   "cash_text": "cash and cash equivalents $725.6M",
+   "debt_note": "short-term debt $96.3M and long-term debt $4,089.6M",
+   "activity_note": "restructuring related charges $3.4M on a line of their own",
+   "next_print": "Q4 FY24 print (the fiscal year ends on the Saturday closest to January 31)",
+   "note": null,
+   "outlook": "Revenue from our datacenter end market grew over 20% sequentially in the third quarter, and we expect growth of over 30% sequentially in our fourth quarter"
+  },
+  {
+   "quarter": "Q4 FY24",
+   "fy": 2024,
+   "q": 4,
+   "published": "2024-03-08",
+   "source": "MV153",
+   "release": "Mar 7",
+   "release_time": "after the close on Mar 7: 8-K accepted 2024-03-07 16:07 ET; public before the open of the next trading day",
+   "period_end": "2024-02-03",
+   "raw": {
+    "sales_k": 1426500,
+    "sales_prior_k": 1418500,
+    "sales_prev_q_k": 1418600,
+    "gross_profit_k": 664100,
+    "gross_profit_prior_k": 673300,
+    "op_income_k": -33300,
+    "op_income_prior_k": 23300,
+    "rd_k": 459600,
+    "rd_prior_k": 443100,
+    "sga_k": 212000,
+    "sga_prior_k": 203400,
+    "inventory_k": 864400,
+    "inventory_prior_k": 1068300
+   },
+   "extra_sources": [
+    "MV148",
+    "MV152"
+   ],
+   "sales_b": 1.4265,
+   "sales_pct": 0.6,
+   "seq_pct": 0.6,
+   "gross_margin": 46.55,
+   "gross_margin_bp": -91.1,
+   "op_margin": -2.33,
+   "op_margin_bp": -397.7,
+   "opex_pct": 3.9,
+   "opex_gap_pp": 3.3,
+   "inventory_b": 0.8644,
+   "inventory_pct": -19.1,
+   "inventory_gap_pp": -19.7,
+   "inventory_note": "inventories $864.4M against $1,068.3M a year earlier",
+   "eps_q": -0.45,
+   "eps_q_prior": -0.02,
+   "eps_note": "diluted EPS $(0.45) under U.S. GAAP, against $(0.02) a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,426.5M against $1,418.5M a year earlier and $1,418.6M the quarter before",
+   "diluted_shares_m": 864.7,
+   "cash_text": "cash and cash equivalents $950.8M",
+   "debt_note": "short-term debt $107.3M and long-term debt $4,058.6M",
+   "activity_note": "restructuring related charges $25.8M on a line of their own",
+   "next_print": "Q1 FY25 print (the quarter ends in late April or early May)",
+   "note": "a 14-week quarter, the fiscal year ended 'February 3,2024' having 53 weeks by the calendar rule each 10-K states; provision for income taxes $305.4M on a loss before taxes",
+   "outlook": "While we are forecasting soft demand impacting consumer, carrier infrastructure, and enterprise networking in the near term, we expect revenue declines in these end markets to be behind us after the first quarter",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": null,
+    "revenue_usd_b": 5.5077,
+    "diluted_shares_m": 861.3,
+    "normalization_note": "FY24 excluded: a loss (Q4 FY24 release)",
+    "op_margin": -10.31,
+    "op_margin_note": "FY24 operating income $(567.7)M / revenue $5,507.7M (Q4 FY24 release)",
+    "pretax_margin": -13.78,
+    "pretax_margin_note": "FY24 income before income taxes $(758.7)M / revenue $5,507.7M (Q4 FY24 release)",
+    "gross_margin": 41.64,
+    "sales_growth": -7.0,
+    "tax_rate": -0.2303,
+    "tax_note": "FY24 provision for income taxes $174.7M / pre-tax $(758.7)M (a charge on a loss)",
+    "excluded_note": "a loss: $(1.08) a diluted share as reported (Q4 FY24 release), after $131.1M of restructuring related charges and income taxes of $174.7M; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded as the latest year, it leaves only itself"
+   }
+  },
+  {
+   "quarter": "Q1 FY25",
+   "fy": 2025,
+   "q": 1,
+   "published": "2024-05-31",
+   "source": "MV156",
+   "release": "May 30",
+   "release_time": "after the close on May 30: 8-K accepted 2024-05-30 16:06 ET; public before the open of the next trading day",
+   "period_end": "2024-05-04",
+   "raw": {
+    "sales_k": 1160900,
+    "sales_prior_k": 1321700,
+    "sales_prev_q_k": 1426500,
+    "gross_profit_k": 527800,
+    "gross_profit_prior_k": 557200,
+    "op_income_k": -152300,
+    "op_income_prior_k": -182400,
+    "rd_k": 476100,
+    "rd_prior_k": 480700,
+    "sga_k": 199900,
+    "sga_prior_k": 199000,
+    "inventory_k": 826400,
+    "inventory_prior_k": 1026000
+   },
+   "extra_sources": [
+    "MV150",
+    "MV153"
+   ],
+   "sales_b": 1.1609,
+   "sales_pct": -12.2,
+   "seq_pct": -18.6,
+   "gross_margin": 45.46,
+   "gross_margin_bp": 330.7,
+   "op_margin": -13.12,
+   "op_margin_bp": 68.1,
+   "opex_pct": -0.5,
+   "opex_gap_pp": 11.6,
+   "inventory_b": 0.8264,
+   "inventory_pct": -19.5,
+   "inventory_gap_pp": -7.3,
+   "inventory_note": "inventories $826.4M against $1,026.0M a year earlier",
+   "eps_q": -0.25,
+   "eps_q_prior": -0.2,
+   "eps_note": "diluted EPS $(0.25) under U.S. GAAP, against $(0.20) a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,160.9M against $1,321.7M a year earlier and $1,426.5M the quarter before",
+   "diluted_shares_m": 865.0,
+   "cash_text": "cash and cash equivalents $847.7M",
+   "debt_note": "short-term debt $118.3M and long-term debt $4,027.6M",
+   "activity_note": "restructuring related charges $4.1M on a line of their own",
+   "next_print": "Q2 FY25 print (the quarter ends in late July or early August)",
+   "note": null,
+   "outlook": "Our data center revenue grew 87% year over year, with the start of a ramp in our custom AI programs complementing our substantial base of electro-optics revenue"
+  },
+  {
+   "quarter": "Q2 FY25",
+   "fy": 2025,
+   "q": 2,
+   "published": "2024-08-30",
+   "source": "MV157",
+   "release": "Aug 29",
+   "release_time": "after the close on Aug 29: 8-K accepted 2024-08-29 16:06 ET; public before the open of the next trading day",
+   "period_end": "2024-08-03",
+   "raw": {
+    "sales_k": 1272900,
+    "sales_prior_k": 1340900,
+    "sales_prev_q_k": 1160900,
+    "gross_profit_k": 587600,
+    "gross_profit_prior_k": 521100,
+    "op_income_k": -100400,
+    "op_income_prior_k": -205700,
+    "rd_k": 486700,
+    "rd_prior_k": 474800,
+    "sga_k": 197300,
+    "sga_prior_k": 210000,
+    "inventory_k": 817800,
+    "inventory_prior_k": 1015800
+   },
+   "extra_sources": [
+    "MV151",
+    "MV156"
+   ],
+   "sales_b": 1.2729,
+   "sales_pct": -5.1,
+   "seq_pct": 9.6,
+   "gross_margin": 46.16,
+   "gross_margin_bp": 730.0,
+   "op_margin": -7.89,
+   "op_margin_bp": 745.3,
+   "opex_pct": -0.1,
+   "opex_gap_pp": 5.0,
+   "inventory_b": 0.8178,
+   "inventory_pct": -19.5,
+   "inventory_gap_pp": -14.4,
+   "inventory_note": "inventories $817.8M against $1,015.8M a year earlier",
+   "eps_q": -0.22,
+   "eps_q_prior": -0.24,
+   "eps_note": "diluted EPS $(0.22) under U.S. GAAP, against $(0.24) a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,272.9M against $1,340.9M a year earlier and $1,160.9M the quarter before",
+   "diluted_shares_m": 865.7,
+   "cash_text": "cash and cash equivalents $808.7M",
+   "debt_note": "short-term debt $129.3M and long-term debt $3,996.5M",
+   "activity_note": "restructuring related charges $4.0M on a line of their own",
+   "next_print": "Q3 FY25 print (the quarter ends in late October or early November)",
+   "note": null,
+   "outlook": "Next quarter, we expect our combined enterprise networking and carrier end markets to return to growth, while our data center end market growth accelerates"
+  },
+  {
+   "quarter": "Q3 FY25",
+   "fy": 2025,
+   "q": 3,
+   "published": "2024-12-04",
+   "source": "MV159",
+   "release": "Dec 3",
+   "release_time": "after the close on Dec 3: 8-K accepted 2024-12-03 16:06 ET; public before the open of the next trading day",
+   "period_end": "2024-11-02",
+   "raw": {
+    "sales_k": 1516100,
+    "sales_prior_k": 1418600,
+    "sales_prev_q_k": 1272900,
+    "gross_profit_k": 349400,
+    "gross_profit_prior_k": 551200,
+    "op_income_k": -702800,
+    "op_income_prior_k": -146300,
+    "rd_k": 488600,
+    "rd_prior_k": 481100,
+    "sga_k": 205300,
+    "sga_prior_k": 213000,
+    "inventory_k": 859400,
+    "inventory_prior_k": 941500
+   },
+   "extra_sources": [
+    "MV152",
+    "MV157"
+   ],
+   "sales_b": 1.5161,
+   "sales_pct": 6.9,
+   "seq_pct": 19.1,
+   "gross_margin": 23.05,
+   "gross_margin_bp": -1580.9,
+   "op_margin": -46.36,
+   "op_margin_bp": -3604.3,
+   "opex_pct": -0.0,
+   "opex_gap_pp": -6.9,
+   "inventory_b": 0.8594,
+   "inventory_pct": -8.7,
+   "inventory_gap_pp": -15.6,
+   "inventory_note": "inventories $859.4M against $941.5M a year earlier",
+   "eps_q": -0.78,
+   "eps_q_prior": -0.19,
+   "eps_note": "diluted EPS $(0.78) under U.S. GAAP, against $(0.19) a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,516.1M against $1,418.6M a year earlier and $1,272.9M the quarter before",
+   "diluted_shares_m": 865.7,
+   "cash_text": "cash and cash equivalents $868.1M",
+   "debt_note": "short-term debt $129.4M and long-term debt $3,965.5M",
+   "activity_note": "restructuring related charges $358.3M on a line of their own",
+   "next_print": "Q4 FY25 print (the fiscal year ends on the Saturday closest to January 31)",
+   "note": "restructuring and other related items of $356.8M in the release's reconciliation, cost of goods sold included",
+   "outlook": "The exceptional performance in the third quarter, and our strong forecast for the fourth quarter, are primarily driven by our custom AI silicon programs, which are now in volume production"
+  },
+  {
+   "quarter": "Q4 FY25",
+   "fy": 2025,
+   "q": 4,
+   "published": "2025-03-06",
+   "source": "MV160",
+   "release": "Mar 5",
+   "release_time": "after the close on Mar 5: 8-K accepted 2025-03-05 16:09 ET; public before the open of the next trading day",
+   "period_end": "2025-02-01",
+   "raw": {
+    "sales_k": 1817400,
+    "sales_prior_k": 1426500,
+    "sales_prev_q_k": 1516100,
+    "gross_profit_k": 917400,
+    "gross_profit_prior_k": 664100,
+    "op_income_k": 235200,
+    "op_income_prior_k": -33300,
+    "rd_k": 499000,
+    "rd_prior_k": 459600,
+    "sga_k": 195700,
+    "sga_prior_k": 212000,
+    "inventory_k": 1029700,
+    "inventory_prior_k": 864400
+   },
+   "extra_sources": [
+    "MV153",
+    "MV159"
+   ],
+   "sales_b": 1.8174,
+   "sales_pct": 27.4,
+   "seq_pct": 19.9,
+   "gross_margin": 50.48,
+   "gross_margin_bp": 392.4,
+   "op_margin": 12.94,
+   "op_margin_bp": 1527.6,
+   "opex_pct": 3.4,
+   "opex_gap_pp": -24.0,
+   "inventory_b": 1.0297,
+   "inventory_pct": 19.1,
+   "inventory_gap_pp": -8.3,
+   "inventory_note": "inventories $1,029.7M against $864.4M a year earlier",
+   "eps_q": 0.23,
+   "eps_q_prior": -0.45,
+   "eps_note": "diluted EPS $0.23 under U.S. GAAP, against $(0.45) a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,817.4M against $1,426.5M a year earlier and $1,516.1M the quarter before",
+   "diluted_shares_m": 879.9,
+   "cash_text": "cash and cash equivalents $948.3M",
+   "debt_note": "short-term debt $129.5M and long-term debt $3,934.3M",
+   "activity_note": "a restructuring related gain of $12.5M on a line of its own",
+   "next_print": "Q1 FY26 print (the quarter ends in late April or early May)",
+   "note": "the year-ago quarter has 14 weeks",
+   "outlook": "We expect first-quarter revenue growth of over 60 percent year-over-year at the mid-point of guidance, and we anticipate strong revenue growth for the full fiscal year",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": null,
+    "revenue_usd_b": 5.7673,
+    "diluted_shares_m": 865.5,
+    "normalization_note": "FY25 excluded: a loss (Q4 FY25 release)",
+    "op_margin": -12.49,
+    "op_margin_note": "FY25 operating income $(720.3)M / revenue $5,767.3M (Q4 FY25 release)",
+    "pretax_margin": -15.51,
+    "pretax_margin_note": "FY25 income before income taxes $(894.7)M / revenue $5,767.3M (Q4 FY25 release)",
+    "gross_margin": 41.31,
+    "sales_growth": 4.7,
+    "tax_rate": 0.0108,
+    "tax_note": "FY25 provision for income taxes $(9.7)M / pre-tax $(894.7)M (a benefit on a loss)",
+    "excluded_note": "a loss: $(1.02) a diluted share as reported (Q4 FY25 release), after $353.9M of restructuring related charges; no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so no P/E (the XOM FY2020 rule); excluded as the latest year, it leaves only itself"
+   }
+  },
+  {
+   "quarter": "Q1 FY26",
+   "fy": 2026,
+   "q": 1,
+   "published": "2025-05-30",
+   "source": "MV164",
+   "release": "May 29",
+   "release_time": "after the close on May 29: 8-K accepted 2025-05-29 16:06 ET; public before the open of the next trading day",
+   "period_end": "2025-05-03",
+   "raw": {
+    "sales_k": 1895300,
+    "sales_prior_k": 1160900,
+    "sales_prev_q_k": 1817400,
+    "gross_profit_k": 952400,
+    "gross_profit_prior_k": 527800,
+    "op_income_k": 270600,
+    "op_income_prior_k": -152300,
+    "rd_k": 507700,
+    "rd_prior_k": 476100,
+    "sga_k": 186400,
+    "sga_prior_k": 199900,
+    "inventory_k": 1071400,
+    "inventory_prior_k": 826400
+   },
+   "extra_sources": [
+    "MV156",
+    "MV160"
+   ],
+   "sales_b": 1.8953,
+   "sales_pct": 63.3,
+   "seq_pct": 4.3,
+   "gross_margin": 50.25,
+   "gross_margin_bp": 478.6,
+   "op_margin": 14.28,
+   "op_margin_bp": 2739.7,
+   "opex_pct": 2.7,
+   "opex_gap_pp": -60.6,
+   "inventory_b": 1.0714,
+   "inventory_pct": 29.6,
+   "inventory_gap_pp": -33.6,
+   "inventory_note": "inventories $1,071.4M against $826.4M a year earlier",
+   "eps_q": 0.2,
+   "eps_q_prior": -0.25,
+   "eps_note": "diluted EPS $0.20 under U.S. GAAP, against $(0.25) a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$1,895.3M against $1,160.9M a year earlier and $1,817.4M the quarter before",
+   "diluted_shares_m": 875.6,
+   "cash_text": "cash and cash equivalents $885.9M",
+   "debt_note": "short-term debt $1,255.2M and long-term debt $2,977.4M",
+   "activity_note": "a restructuring related gain of $12.3M on a line of its own",
+   "next_print": "Q2 FY26 print (the quarter ends in late July or early August)",
+   "note": null,
+   "outlook": "This momentum is being fueled by strong AI demand in the data center end market, where our revenue is benefiting from the rapid scaling of our custom silicon programs and robust shipments of our electro-optics products"
+  },
+  {
+   "quarter": "Q2 FY26",
+   "fy": 2026,
+   "q": 2,
+   "published": "2025-08-29",
+   "source": "MV166",
+   "release": "Aug 28",
+   "release_time": "after the close on Aug 28: 8-K accepted 2025-08-28 16:06 ET; public before the open of the next trading day",
+   "period_end": "2025-08-02",
+   "raw": {
+    "sales_k": 2006100,
+    "sales_prior_k": 1272900,
+    "sales_prev_q_k": 1895300,
+    "gross_profit_k": 1010600,
+    "gross_profit_prior_k": 587600,
+    "op_income_k": 290100,
+    "op_income_prior_k": -100400,
+    "rd_k": 519000,
+    "rd_prior_k": 486700,
+    "sga_k": 192800,
+    "sga_prior_k": 197300,
+    "inventory_k": 1051600,
+    "inventory_prior_k": 817800
+   },
+   "extra_sources": [
+    "MV157",
+    "MV164"
+   ],
+   "sales_b": 2.0061,
+   "sales_pct": 57.6,
+   "seq_pct": 5.8,
+   "gross_margin": 50.38,
+   "gross_margin_bp": 421.4,
+   "op_margin": 14.46,
+   "op_margin_bp": 2234.8,
+   "opex_pct": 4.1,
+   "opex_gap_pp": -53.5,
+   "inventory_b": 1.0516,
+   "inventory_pct": 28.6,
+   "inventory_gap_pp": -29.0,
+   "inventory_note": "inventories $1,051.6M against $817.8M a year earlier",
+   "eps_q": 0.22,
+   "eps_q_prior": -0.22,
+   "eps_note": "diluted EPS $0.22 under U.S. GAAP, against $(0.22) a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$2,006.1M against $1,272.9M a year earlier and $1,895.3M the quarter before",
+   "diluted_shares_m": 870.4,
+   "cash_text": "cash and cash equivalents $1,224.4M",
+   "debt_note": "short-term debt $499.3M and long-term debt $3,967.9M",
+   "activity_note": "restructuring related charges $8.7M on a line of their own",
+   "next_print": "Q3 FY26 print (the quarter ends in late October or early November)",
+   "note": null,
+   "outlook": "Our custom AI design activity is at an all-time high, with the Marvell team now engaged in over 50 new opportunities across more than 10 customers"
+  },
+  {
+   "quarter": "Q3 FY26",
+   "fy": 2026,
+   "q": 3,
+   "published": "2025-12-03",
+   "source": "MV168",
+   "release": "Dec 2",
+   "release_time": "after the close on Dec 2: 8-K accepted 2025-12-02 16:11 ET; public before the open of the next trading day",
+   "period_end": "2025-11-01",
+   "raw": {
+    "sales_k": 2074500,
+    "sales_prior_k": 1516100,
+    "sales_prev_q_k": 2006100,
+    "gross_profit_k": 1069800,
+    "gross_profit_prior_k": 349400,
+    "op_income_k": 357800,
+    "op_income_prior_k": -702800,
+    "rd_k": 512500,
+    "rd_prior_k": 488600,
+    "sga_k": 189900,
+    "sga_prior_k": 205300,
+    "inventory_k": 1014500,
+    "inventory_prior_k": 859400
+   },
+   "extra_sources": [
+    "MV159",
+    "MV166"
+   ],
+   "sales_b": 2.0745,
+   "sales_pct": 36.8,
+   "seq_pct": 3.4,
+   "gross_margin": 51.57,
+   "gross_margin_bp": 2852.3,
+   "op_margin": 17.25,
+   "op_margin_bp": 6360.3,
+   "opex_pct": 1.2,
+   "opex_gap_pp": -35.6,
+   "inventory_b": 1.0145,
+   "inventory_pct": 18.0,
+   "inventory_gap_pp": -18.8,
+   "inventory_note": "inventories $1,014.5M against $859.4M a year earlier",
+   "eps_q": 2.2,
+   "eps_q_prior": -0.78,
+   "eps_note": "diluted EPS $2.20 under U.S. GAAP, against $(0.78) a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$2,074.5M against $1,516.1M a year earlier and $2,006.1M the quarter before",
+   "diluted_shares_m": 863.7,
+   "cash_text": "cash and cash equivalents $2,714.5M",
+   "debt_note": "short-term debt $499.5M and long-term debt $3,969.4M",
+   "activity_note": "restructuring related charges $9.6M on a line of their own",
+   "next_print": "Q4 FY26 print (the fiscal year ends on the Saturday closest to January 31)",
+   "note": "the quarter's income holds the gain of $1,830.4M before taxes on the business sold to Infineon; 'Marvell's results for the third quarter of fiscal 2026 include the results of the automotive ethernet business through the sale date, while prior periods presented include the results of the automotive ethernet business for the entire period'",
+   "outlook": "We are guiding for robust growth in the fourth quarter and are on track for a strong finish to the fiscal year, with full-year revenue growth forecasted to exceed 40%"
+  },
+  {
+   "quarter": "Q4 FY26",
+   "fy": 2026,
+   "q": 4,
+   "published": "2026-03-06",
+   "source": "MV171",
+   "release": "Mar 5",
+   "release_time": "after the close on Mar 5: 8-K accepted 2026-03-05 16:06 ET; public before the open of the next trading day",
+   "period_end": "2026-01-31",
+   "raw": {
+    "sales_k": 2218700,
+    "sales_prior_k": 1817400,
+    "sales_prev_q_k": 2074500,
+    "gross_profit_k": 1147900,
+    "gross_profit_prior_k": 917400,
+    "op_income_k": 404400,
+    "op_income_prior_k": 235200,
+    "rd_k": 536000,
+    "rd_prior_k": 499000,
+    "sga_k": 198000,
+    "sga_prior_k": 195700,
+    "inventory_k": 1388000,
+    "inventory_prior_k": 1029700
+   },
+   "extra_sources": [
+    "MV160",
+    "MV168"
+   ],
+   "sales_b": 2.2187,
+   "sales_pct": 22.1,
+   "seq_pct": 7.0,
+   "gross_margin": 51.74,
+   "gross_margin_bp": 125.9,
+   "op_margin": 18.23,
+   "op_margin_bp": 528.5,
+   "opex_pct": 5.7,
+   "opex_gap_pp": -16.4,
+   "inventory_b": 1.388,
+   "inventory_pct": 34.8,
+   "inventory_gap_pp": 12.7,
+   "inventory_note": "inventories $1,388.0M against $1,029.7M a year earlier",
+   "eps_q": 0.46,
+   "eps_q_prior": 0.23,
+   "eps_note": "diluted EPS $0.46 under U.S. GAAP, against $0.23 a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$2,218.7M against $1,817.4M a year earlier and $2,074.5M the quarter before",
+   "diluted_shares_m": 856.2,
+   "cash_text": "cash and cash equivalents $2,638.8M",
+   "debt_note": "short-term debt $499.8M and long-term debt $3,970.8M",
+   "activity_note": "restructuring related charges $9.5M on a line of their own",
+   "next_print": "Q1 FY27 print (the quarter ends in late April or early May)",
+   "note": "the year-ago quarter holds the automotive ethernet business, sold on August 14, 2025",
+   "outlook": "We expect year-over-year revenue growth to accelerate each quarter in fiscal 2027, driven by continued strength in our data center business, with bookings continuing to grow at a record pace",
+   "fy_actual": {
+    "fy": 2026,
+    "fy_label": "FY26",
+    "eps_normalized": null,
+    "revenue_usd_b": 8.1946,
+    "diluted_shares_m": 869.7,
+    "normalization_note": "FY26 excluded: distorted by one-off benefits (Q4 FY26 release)",
+    "op_margin": 16.14,
+    "op_margin_note": "FY26 operating income $1,322.9M / revenue $8,194.6M (Q4 FY26 release)",
+    "pretax_margin": 37.18,
+    "pretax_margin_note": "FY26 income before income taxes $3,046.6M / revenue $8,194.6M (Q4 FY26 release)",
+    "gross_margin": 51.02,
+    "sales_growth": 42.1,
+    "tax_rate": 0.1236,
+    "tax_note": "FY26 provision for income taxes $376.5M / pre-tax $3,046.6M",
+    "excluded_note": "distorted by one-off benefits: $3.07 a diluted share as reported (Q4 FY26 release), $2,670.1M, with a gain of $1,830.4M before taxes on the automotive ethernet business sold to Infineon: more than the $839.7M left without it (the AVGO FY2018 mirror of the AAPL FY2002 test), and no company figure leaves out only one-off items (its non-GAAP figures also leave out stock-based compensation and the amortization of acquired intangible assets), so the year is excluded; as the latest year it leaves only itself (the NKE FY2018 rule)"
+   }
+  },
+  {
+   "quarter": "Q1 FY27",
+   "fy": 2027,
+   "q": 1,
+   "published": "2026-05-28",
+   "source": "MV174",
+   "release": "May 27",
+   "release_time": "after the close on May 27: 8-K accepted 2026-05-27 16:06 ET; public before the open of the next trading day",
+   "period_end": "2026-05-02",
+   "raw": {
+    "sales_k": 2417800,
+    "sales_prior_k": 1895300,
+    "sales_prev_q_k": 2218700,
+    "gross_profit_k": 1260800,
+    "gross_profit_prior_k": 952400,
+    "op_income_k": 339400,
+    "op_income_prior_k": 270600,
+    "rd_k": 652300,
+    "rd_prior_k": 507700,
+    "sga_k": 258400,
+    "sga_prior_k": 186400,
+    "inventory_k": 1400900,
+    "inventory_prior_k": 1071400
+   },
+   "extra_sources": [
+    "MV164",
+    "MV171"
+   ],
+   "sales_b": 2.4178,
+   "sales_pct": 27.6,
+   "seq_pct": 9.0,
+   "gross_margin": 52.15,
+   "gross_margin_bp": 189.6,
+   "op_margin": 14.04,
+   "op_margin_bp": -24.0,
+   "opex_pct": 31.2,
+   "opex_gap_pp": 3.6,
+   "inventory_b": 1.4009,
+   "inventory_pct": 30.8,
+   "inventory_gap_pp": 3.2,
+   "inventory_note": "inventories $1,400.9M against $1,071.4M a year earlier",
+   "eps_q": 0.04,
+   "eps_q_prior": 0.2,
+   "eps_note": "diluted EPS $0.04 under U.S. GAAP, against $0.20 a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$2,417.8M against $1,895.3M a year earlier and $2,218.7M the quarter before",
+   "diluted_shares_m": 893.3,
+   "cash_text": "cash and cash equivalents $3,843.6M",
+   "debt_note": "long-term debt $4,961.3M",
+   "activity_note": "restructuring related charges $10.7M on a line of their own",
+   "next_print": "Q2 FY27 print (the quarter ends in late July or early August)",
+   "note": "'Marvell’s financial results include the results of Celestial and XConn for the period from the dates of acquisition through the first quarter of fiscal 2027'; other income and expense hold a loss of $331.8M on the fair value of contingent consideration and a gain of $81.1M on a forward stock purchase contract",
+   "outlook": "We are seeing exceptional AI-related bookings, and as a result, we are significantly raising Marvell’s revenue outlook for both fiscal 2027 and fiscal 2028 compared with the guidance we provided last quarter"
+  },
+  {
+   "quarter": "Q2 FY27",
+   "fy": 2027,
+   "q": 2,
+   "published": "2026-08-28",
+   "source": "MV176",
+   "release": "Aug 27",
+   "release_time": "after the close on Aug 27: 8-K accepted 2026-08-27 16:05 ET; public before the open of the next trading day",
+   "period_end": "2026-08-01",
+   "raw": {
+    "sales_k": 2739300,
+    "sales_prior_k": 2006100,
+    "sales_prev_q_k": 2417800,
+    "gross_profit_k": 1455600,
+    "gross_profit_prior_k": 1010600,
+    "op_income_k": 459700,
+    "op_income_prior_k": 290100,
+    "rd_k": 741100,
+    "rd_prior_k": 519000,
+    "sga_k": 257600,
+    "sga_prior_k": 192800,
+    "inventory_k": 1360600,
+    "inventory_prior_k": 1051600
+   },
+   "extra_sources": [
+    "MV166",
+    "MV174"
+   ],
+   "sales_b": 2.7393,
+   "sales_pct": 36.5,
+   "seq_pct": 13.3,
+   "gross_margin": 53.14,
+   "gross_margin_bp": 276.1,
+   "op_margin": 16.78,
+   "op_margin_bp": 232.1,
+   "opex_pct": 40.3,
+   "opex_gap_pp": 3.8,
+   "inventory_b": 1.3606,
+   "inventory_pct": 29.4,
+   "inventory_gap_pp": -7.2,
+   "inventory_note": "inventories $1,360.6M against $1,051.6M a year earlier",
+   "eps_q": 0.33,
+   "eps_q_prior": 0.22,
+   "eps_note": "diluted EPS $0.33 under U.S. GAAP, against $0.22 a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$2,739.3M against $2,006.1M a year earlier and $2,417.8M the quarter before",
+   "diluted_shares_m": 921.2,
+   "cash_text": "cash and cash equivalents $3,932.8M",
+   "debt_note": "long-term debt $4,962.9M",
+   "activity_note": "a restructuring related gain of $2.8M on a line of its own",
+   "next_print": "Q3 FY27 print (the quarter ends in late October or early November)",
+   "note": "other income and expense hold a loss of $101.9M on the fair value of contingent consideration and a gain of $49.9M on a forward stock purchase contract",
+   "outlook": "Given this strength, we are again raising our revenue outlook for both fiscal 2027 and fiscal 2028 compared with the guidance we provided last quarter"
+  },
+  {
+   "quarter": "Q3 FY27",
+   "fy": 2027,
+   "q": 3,
+   "published": "2026-12-02",
+   "source": "MV178",
+   "release": "Dec 1",
+   "release_time": "after the close on Dec 1: 8-K accepted 2026-12-01 16:06 ET; public before the open of the next trading day",
+   "period_end": "2026-10-31",
+   "raw": {
+    "sales_k": 3155200,
+    "sales_prior_k": 2074500,
+    "sales_prev_q_k": 2739300,
+    "gross_profit_k": 1667300,
+    "gross_profit_prior_k": 1069800,
+    "op_income_k": 643900,
+    "op_income_prior_k": 357800,
+    "rd_k": 777900,
+    "rd_prior_k": 512500,
+    "sga_k": 245600,
+    "sga_prior_k": 189900,
+    "inventory_k": 1640700,
+    "inventory_prior_k": 1014500
+   },
+   "extra_sources": [
+    "MV168",
+    "MV176"
+   ],
+   "sales_b": 3.1552,
+   "sales_pct": 52.1,
+   "seq_pct": 15.2,
+   "gross_margin": 52.84,
+   "gross_margin_bp": 127.4,
+   "op_margin": 20.41,
+   "op_margin_bp": 316.0,
+   "opex_pct": 45.7,
+   "opex_gap_pp": -6.4,
+   "inventory_b": 1.6407,
+   "inventory_pct": 61.7,
+   "inventory_gap_pp": 9.6,
+   "inventory_note": "inventories $1,640.7M against $1,014.5M a year earlier",
+   "eps_q": 0.75,
+   "eps_q_prior": 2.2,
+   "eps_note": "diluted EPS $0.75 under U.S. GAAP, against $2.20 a year earlier",
+   "margin_note": "margins as reported under U.S. GAAP, stock-based compensation, amortization and charges included",
+   "sales_note": "$3,155.2M against $2,074.5M a year earlier and $2,739.3M the quarter before",
+   "diluted_shares_m": 922.3,
+   "cash_text": "cash and cash equivalents $3,922.0M",
+   "debt_note": "long-term debt $4,964.7M",
+   "activity_note": "a restructuring related gain of $0.1M on a line of its own",
+   "next_print": "Q4 FY27 print (the fiscal year ends on the Saturday closest to January 31)",
+   "note": "other income and expense hold a gain of $47.6M on the fair value of contingent consideration and a gain of $17.2M on a forward stock purchase contract",
+   "outlook": "AI-related bookings remain exceptionally strong, and we expect our revenue growth to accelerate further in the fourth fiscal quarter, with our Data Center business more than doubling year over year"
   }
  ],
  "print_revisions": [
@@ -8358,6 +10534,489 @@
    ],
    "quote": "Net revenue is expected to be $1.320 billion +/- 3%",
    "display": "+6% to +12% on Q3 FY22's $1,211.2M; for that quarter only, display only: 'GAAP gross margin is expected to be 47.9% to 49.8%', 'GAAP operating expenses are expected to be $630 million to $640 million', 'GAAP diluted loss per share is expected to be $(0.03) +/- $0.04 per share'; 'The financial outlook for the fourth quarter of fiscal 2022 includes expected results of Innovium for the full quarter'"
+  },
+  {
+   "fy": 2023,
+   "published": "2022-03-04",
+   "source": "MV141",
+   "doc": "release of March 3, 2022",
+   "quarter": "Q1 FY23",
+   "level_stated": true,
+   "level_k": [
+    1382250,
+    1467750
+   ],
+   "prior_label": "Q1 FY22",
+   "prior_sales_k": 832279,
+   "prior_source": "MV136",
+   "yoy_pct": [
+    66.1,
+    76.4
+   ],
+   "quote": "Net revenue is expected to be $1.425 billion +/- 3%",
+   "display": "+3% to +9% on Q4 FY22's $1,343.0M; for that quarter only, display only: 'GAAP gross margin is expected to be 49.6% to 50.6%', 'GAAP operating expenses are expected to be $667 million to $677 million', 'GAAP diluted income per share is expected to be $0.01 +/- $0.04 per share'"
+  },
+  {
+   "fy": 2023,
+   "published": "2022-05-27",
+   "source": "MV143",
+   "doc": "release of May 26, 2022",
+   "quarter": "Q2 FY23",
+   "level_stated": true,
+   "level_k": [
+    1469550,
+    1560450
+   ],
+   "prior_label": "Q2 FY22",
+   "prior_sales_k": 1075881,
+   "prior_source": "MV138",
+   "yoy_pct": [
+    36.6,
+    45.0
+   ],
+   "quote": "Net revenue is expected to be $1.515 billion +/- 3%",
+   "display": "+2% to +8% on Q1 FY23's $1,446.9M; for that quarter only, display only: 'GAAP gross margin is expected to be 49.6% to 51.9%', 'GAAP operating expenses are expected to be approximately $669 million', 'GAAP diluted income per share is expected to be $0.06 +/- $0.04 per share'"
+  },
+  {
+   "fy": 2023,
+   "published": "2022-08-26",
+   "source": "MV145",
+   "doc": "release of August 25, 2022",
+   "quarter": "Q3 FY23",
+   "level_stated": true,
+   "level_k": [
+    1513200,
+    1606800
+   ],
+   "prior_label": "Q3 FY22",
+   "prior_sales_k": 1211245,
+   "prior_source": "MV140",
+   "yoy_pct": [
+    24.9,
+    32.7
+   ],
+   "quote": "Net revenue is expected to be $1.560 billion +/- 3%",
+   "display": "+0% to +6% on Q2 FY23's $1,516.9M; for that quarter only, display only: 'GAAP gross margin is expected to be 51.1% +/- 1.1%', 'GAAP operating expenses are expected to be $667 million to $677 million', 'GAAP diluted income per share is expected to be $0.09 +/- $0.04 per share'"
+  },
+  {
+   "fy": 2023,
+   "published": "2022-12-02",
+   "source": "MV146",
+   "doc": "release of December 1, 2022",
+   "quarter": "Q4 FY23",
+   "level_stated": true,
+   "level_k": [
+    1330000,
+    1470000
+   ],
+   "prior_label": "Q4 FY22",
+   "prior_sales_k": 1342978,
+   "prior_source": "MV141",
+   "yoy_pct": [
+    -1.0,
+    9.5
+   ],
+   "quote": "Net revenue is expected to be $1.400 billion +/- 5%",
+   "display": "-13% to -4% on Q3 FY23's $1,537.3M; for that quarter only, display only: 'GAAP gross margin is expected to be 49.2% +/- 1%', 'GAAP operating expenses are expected to be approximately $646 million', 'GAAP diluted income per share is expected to be $0.00 +/- $0.05 per share'"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-01-12",
+   "source": "MV147",
+   "doc": "8-K of January 11, 2023",
+   "quarter": "Q4 FY23",
+   "level_stated": true,
+   "level_k": [
+    1358000,
+    1442000
+   ],
+   "prior_label": "Q4 FY22",
+   "prior_sales_k": 1342978,
+   "prior_source": "MV141",
+   "yoy_pct": [
+    1.1,
+    7.4
+   ],
+   "quote": "Net revenue is now expected to be $1.400 billion +/- 3% versus the prior +/- 5%",
+   "display": "-12% to -6% on Q3 FY23's $1,537.3M; given 17 days before the quarter ended"
+  },
+  {
+   "fy": 2024,
+   "published": "2023-03-03",
+   "source": "MV148",
+   "doc": "release of March 2, 2023",
+   "quarter": "Q1 FY24",
+   "level_stated": true,
+   "level_k": [
+    1235000,
+    1365000
+   ],
+   "prior_label": "Q1 FY23",
+   "prior_sales_k": 1446900,
+   "prior_source": "MV143",
+   "yoy_pct": [
+    -14.6,
+    -5.7
+   ],
+   "quote": "Net revenue is expected to be $1.300 billion +/- 5%",
+   "display": "-13% to -4% on Q4 FY23's $1,418.5M; for that quarter only, display only: 'GAAP gross margin is expected to be 45.1% +/- 1%', 'GAAP operating expenses are expected to be approximately $687 million', 'GAAP diluted loss per share is expected to be $(0.17) +/- $0.05 per share'"
+  },
+  {
+   "fy": 2024,
+   "published": "2023-05-26",
+   "source": "MV150",
+   "doc": "release of May 25, 2023",
+   "quarter": "Q2 FY24",
+   "level_stated": true,
+   "level_k": [
+    1263500,
+    1396500
+   ],
+   "prior_label": "Q2 FY23",
+   "prior_sales_k": 1516900,
+   "prior_source": "MV145",
+   "yoy_pct": [
+    -16.7,
+    -7.9
+   ],
+   "quote": "Net revenue is expected to be $1.330 billion +/- 5%",
+   "display": "-4% to +6% on Q1 FY24's $1,321.7M; for that quarter only, display only: 'GAAP gross margin is expected to be 44.3% - 46.8%', 'GAAP operating expenses are expected to be approximately $694 million', 'GAAP diluted loss per share is expected to be $(0.16) +/- $0.05 per share'"
+  },
+  {
+   "fy": 2024,
+   "published": "2023-08-25",
+   "source": "MV151",
+   "doc": "release of August 24, 2023",
+   "quarter": "Q3 FY24",
+   "level_stated": true,
+   "level_k": [
+    1330000,
+    1470000
+   ],
+   "prior_label": "Q3 FY23",
+   "prior_sales_k": 1537300,
+   "prior_source": "MV146",
+   "yoy_pct": [
+    -13.5,
+    -4.4
+   ],
+   "quote": "Net revenue is expected to be $1.400 billion +/- 5%",
+   "display": "-1% to +10% on Q2 FY24's $1,340.9M; for that quarter only, display only: 'GAAP gross margin is expected to be 45.6% - 48.0%', 'GAAP operating expenses are expected to be $666 million - $671 million', 'GAAP diluted loss per share is expected to be $(0.07) +/- $0.05 per share'"
+  },
+  {
+   "fy": 2024,
+   "published": "2023-12-01",
+   "source": "MV152",
+   "doc": "release of November 30, 2023",
+   "quarter": "Q4 FY24",
+   "level_stated": true,
+   "level_k": [
+    1349000,
+    1491000
+   ],
+   "prior_label": "Q4 FY23",
+   "prior_sales_k": 1418500,
+   "prior_source": "MV148",
+   "yoy_pct": [
+    -4.9,
+    5.1
+   ],
+   "quote": "Net revenue is expected to be $1.420 billion +/- 5%",
+   "display": "-5% to +5% on Q3 FY24's $1,418.6M; for that quarter only, display only: 'GAAP gross margin is expected to be 48.2% - 50.7%', 'GAAP operating expenses are expected to be approximately $680 million', 'GAAP diluted loss per share is expected to be $(0.03) +/- $0.05 per share'"
+  },
+  {
+   "fy": 2025,
+   "published": "2024-03-08",
+   "source": "MV153",
+   "doc": "release of March 7, 2024",
+   "quarter": "Q1 FY25",
+   "level_stated": true,
+   "level_k": [
+    1092500,
+    1207500
+   ],
+   "prior_label": "Q1 FY24",
+   "prior_sales_k": 1321700,
+   "prior_source": "MV150",
+   "yoy_pct": [
+    -17.3,
+    -8.6
+   ],
+   "quote": "Net revenue is expected to be $1.150 billion +/- 5%",
+   "display": "-23% to -15% on Q4 FY24's $1,426.5M; for that quarter only, display only: 'GAAP gross margin is expected to be 44.5% - 47.2%', 'GAAP operating expenses are expected to be approximately $676 million', 'GAAP diluted loss per share is expected to be $(0.23) +/- $0.05 per share'"
+  },
+  {
+   "fy": 2025,
+   "published": "2024-05-31",
+   "source": "MV156",
+   "doc": "release of May 30, 2024",
+   "quarter": "Q2 FY25",
+   "level_stated": true,
+   "level_k": [
+    1187500,
+    1312500
+   ],
+   "prior_label": "Q2 FY24",
+   "prior_sales_k": 1340900,
+   "prior_source": "MV151",
+   "yoy_pct": [
+    -11.4,
+    -2.1
+   ],
+   "quote": "Net revenue is expected to be $1.250 billion +/- 5%",
+   "display": "+2% to +13% on Q1 FY25's $1,160.9M; for that quarter only, display only: 'GAAP gross margin is expected to be approximately 46.2%', 'GAAP operating expenses are expected to be approximately $688 million', 'GAAP diluted loss per share is expected to be $(0.20) +/- $0.05 per share'"
+  },
+  {
+   "fy": 2025,
+   "published": "2024-08-30",
+   "source": "MV157",
+   "doc": "release of August 29, 2024",
+   "quarter": "Q3 FY25",
+   "level_stated": true,
+   "level_k": [
+    1377500,
+    1522500
+   ],
+   "prior_label": "Q3 FY24",
+   "prior_sales_k": 1418600,
+   "prior_source": "MV152",
+   "yoy_pct": [
+    -2.9,
+    7.3
+   ],
+   "quote": "Net revenue is expected to be $1.450 billion +/- 5%",
+   "display": "+8% to +20% on Q2 FY25's $1,272.9M; for that quarter only, display only: 'GAAP gross margin is expected to be approximately 47.2%', 'GAAP operating expenses are expected to be approximately $693 million', 'GAAP diluted loss per share is expected to be $(0.09) +/- $0.05 per share'"
+  },
+  {
+   "fy": 2025,
+   "published": "2024-12-04",
+   "source": "MV159",
+   "doc": "release of December 3, 2024",
+   "quarter": "Q4 FY25",
+   "level_stated": true,
+   "level_k": [
+    1710000,
+    1890000
+   ],
+   "prior_label": "Q4 FY24",
+   "prior_sales_k": 1426500,
+   "prior_source": "MV153",
+   "yoy_pct": [
+    19.9,
+    32.5
+   ],
+   "quote": "Net revenue is expected to be $1.800 billion +/- 5%",
+   "display": "+13% to +25% on Q3 FY25's $1,516.1M; for that quarter only, display only: 'GAAP gross margin is expected to be approximately 50%', 'GAAP operating expenses are expected to be approximately $710 million', 'GAAP diluted net income per share is expected to be $0.16 +/- $0.05 per share'"
+  },
+  {
+   "fy": 2026,
+   "published": "2025-03-06",
+   "source": "MV160",
+   "doc": "release of March 5, 2025",
+   "quarter": "Q1 FY26",
+   "level_stated": true,
+   "level_k": [
+    1781250,
+    1968750
+   ],
+   "prior_label": "Q1 FY25",
+   "prior_sales_k": 1160900,
+   "prior_source": "MV156",
+   "yoy_pct": [
+    53.4,
+    69.6
+   ],
+   "quote": "Net revenue is expected to be $1.875 billion +/- 5%",
+   "display": "-2% to +8% on Q4 FY25's $1,817.4M; for that quarter only, display only: 'GAAP gross margin is expected to be approximately 50.5%', 'GAAP operating expenses are expected to be approximately $712 million', 'GAAP diluted net income per share is expected to be $0.19 +/- $0.05 per share'"
+  },
+  {
+   "fy": 2026,
+   "published": "2025-05-07",
+   "source": "MV163",
+   "doc": "8-K of May 6, 2025",
+   "quarter": "Q1 FY26",
+   "level_stated": true,
+   "level_k": [
+    1837500,
+    1912500
+   ],
+   "prior_label": "Q1 FY25",
+   "prior_sales_k": 1160900,
+   "prior_source": "MV156",
+   "yoy_pct": [
+    58.3,
+    64.7
+   ],
+   "quote": "Net revenue is now expected to be approximately $1.875 billion, within a range of +/- 2%, compared to the prior range of +/- 5%",
+   "display": "+1% to +5% on Q4 FY25's $1,817.4M; given after the quarter ended"
+  },
+  {
+   "fy": 2026,
+   "published": "2025-05-30",
+   "source": "MV164",
+   "doc": "release of May 29, 2025",
+   "quarter": "Q2 FY26",
+   "level_stated": true,
+   "level_k": [
+    1900000,
+    2100000
+   ],
+   "prior_label": "Q2 FY25",
+   "prior_sales_k": 1272900,
+   "prior_source": "MV157",
+   "yoy_pct": [
+    49.3,
+    65.0
+   ],
+   "quote": "Net revenue is expected to be $2.000 billion +/- 5%",
+   "display": "+0% to +11% on Q1 FY26's $1,895.3M; for that quarter only, display only: 'GAAP gross margin is expected to be 50% to 51%', 'GAAP operating expenses are expected to be approximately $735 million', 'GAAP diluted net income per share is expected to be $0.21 +/- $0.05 per share'"
+  },
+  {
+   "fy": 2026,
+   "published": "2025-08-29",
+   "source": "MV166",
+   "doc": "release of August 28, 2025",
+   "quarter": "Q3 FY26",
+   "level_stated": true,
+   "level_k": [
+    1957000,
+    2163000
+   ],
+   "prior_label": "Q3 FY25",
+   "prior_sales_k": 1516100,
+   "prior_source": "MV159",
+   "yoy_pct": [
+    29.1,
+    42.7
+   ],
+   "quote": "Net revenue is expected to be $2.060 billion +/- 5%",
+   "display": "-2% to +8% on Q2 FY26's $2,006.1M; for that quarter only, display only: 'GAAP gross margin is expected to be 51.5% to 52.0%', 'GAAP operating expenses are expected to be approximately $719 million', 'GAAP diluted net income per share is expected to be $2.03 +/- $0.05 per share'; the year-ago quarter holds the automotive ethernet business, sold on August 14, 2025"
+  },
+  {
+   "fy": 2026,
+   "published": "2025-12-03",
+   "source": "MV168",
+   "doc": "release of December 2, 2025",
+   "quarter": "Q4 FY26",
+   "level_stated": true,
+   "level_k": [
+    2090000,
+    2310000
+   ],
+   "prior_label": "Q4 FY25",
+   "prior_sales_k": 1817400,
+   "prior_source": "MV160",
+   "yoy_pct": [
+    15.0,
+    27.1
+   ],
+   "quote": "Net revenue is expected to be $2.200 billion +/- 5%",
+   "display": "+1% to +11% on Q3 FY26's $2,074.5M; for that quarter only, display only: 'GAAP gross margin is expected to be 51.1% to 52.1%', 'GAAP operating expenses are expected to be approximately $741 million', 'GAAP diluted net income per share is expected to be $0.36 +/- $0.05 per share'; the year-ago quarter holds the automotive ethernet business, sold on August 14, 2025"
+  },
+  {
+   "fy": 2027,
+   "published": "2026-03-06",
+   "source": "MV171",
+   "doc": "release of March 5, 2026",
+   "quarter": "Q1 FY27",
+   "level_stated": true,
+   "level_k": [
+    2280000,
+    2520000
+   ],
+   "prior_label": "Q1 FY26",
+   "prior_sales_k": 1895300,
+   "prior_source": "MV164",
+   "yoy_pct": [
+    20.3,
+    33.0
+   ],
+   "quote": "Net revenue is expected to be $2.400 billion +/- 5%",
+   "display": "+3% to +14% on Q4 FY26's $2,218.7M; for that quarter only, display only: 'GAAP gross margin is expected to be 51.4% to 52.4%', 'GAAP operating expenses are expected to be approximately $872 million', 'GAAP diluted net income per share is expected to be $0.31 +/- $0.05 per share'; 'The financial outlook for the first quarter of fiscal 2027 includes expected results of Celestial AI and XConn Technologies', and the year-ago quarter holds the automotive ethernet business"
+  },
+  {
+   "fy": 2027,
+   "published": "2026-05-28",
+   "source": "MV174",
+   "doc": "release of May 27, 2026",
+   "quarter": "Q2 FY27",
+   "level_stated": true,
+   "level_k": [
+    2565000,
+    2835000
+   ],
+   "prior_label": "Q2 FY26",
+   "prior_sales_k": 2006100,
+   "prior_source": "MV166",
+   "yoy_pct": [
+    27.9,
+    41.3
+   ],
+   "quote": "Net revenue is expected to be $2.700 billion +/- 5%",
+   "display": "+6% to +17% on Q1 FY27's $2,417.8M; for that quarter only, display only: 'GAAP gross margin is expected to be 52.1% to 53.1%', 'GAAP operating expenses are expected to be approximately $960 million', 'GAAP diluted net income per share is expected to be $0.37 +/- $0.05 per share'"
+  },
+  {
+   "fy": 2027,
+   "published": "2026-08-28",
+   "source": "MV176",
+   "doc": "release of August 27, 2026",
+   "quarter": "Q3 FY27",
+   "level_stated": true,
+   "level_k": [
+    2992500,
+    3307500
+   ],
+   "prior_label": "Q3 FY26",
+   "prior_sales_k": 2074500,
+   "prior_source": "MV168",
+   "yoy_pct": [
+    44.3,
+    59.4
+   ],
+   "quote": "Net revenue is expected to be $3.150 billion +/- 5%",
+   "display": "+9% to +21% on Q2 FY27's $2,739.3M; for that quarter only, display only: 'GAAP gross margin is expected to be 52.9% to 53.9%', 'GAAP operating expenses are expected to be approximately $1.015 billion', 'GAAP diluted net income per share is expected to be $0.53 +/- $0.05 per share'"
+  },
+  {
+   "fy": 2027,
+   "published": "2026-11-02",
+   "source": "MV177",
+   "doc": "8-K of November 2, 2026",
+   "quarter": "Q3 FY27",
+   "level_stated": true,
+   "level_k": [
+    3087000,
+    3213000
+   ],
+   "prior_label": "Q3 FY26",
+   "prior_sales_k": 2074500,
+   "prior_source": "MV168",
+   "yoy_pct": [
+    48.8,
+    54.9
+   ],
+   "quote": "maintaining the midpoint of its prior guidance while narrowing the expected range to plus or minus 2%, compared with the original range of plus or minus 5%",
+   "display": "+13% to +17% on Q2 FY27's $2,739.3M; given after the quarter ended, 'preliminary revenue for the third quarter of fiscal 2027', on the midpoint of $3,150.0M in the release of August 27, 2026"
+  },
+  {
+   "fy": 2027,
+   "published": "2026-12-02",
+   "source": "MV178",
+   "doc": "release of December 1, 2026",
+   "quarter": "Q4 FY27",
+   "level_stated": true,
+   "level_k": [
+    3705000,
+    4095000
+   ],
+   "prior_label": "Q4 FY26",
+   "prior_sales_k": 2218700,
+   "prior_source": "MV171",
+   "yoy_pct": [
+    67.0,
+    84.6
+   ],
+   "quote": "Net revenue is expected to be $3.900 billion +/- 5%",
+   "display": "+17% to +30% on Q3 FY27's $3,155.2M; for that quarter only, display only: 'GAAP gross margin is expected to be 55.3% to 56.3%', 'GAAP operating expenses are expected to be approximately $1.126 billion', 'GAAP diluted net income per share is expected to be $0.89 +/- $0.09 per share'"
   }
  ],
  "notes": [
@@ -8576,6 +11235,72 @@
    "source": "MV139",
    "topic": "action",
    "text": "the company 'has completed its acquisition of Innovium, Inc.' (8-K of October 5, 2021)"
+  },
+  {
+   "published": "2022-05-31",
+   "source": "MV144",
+   "topic": "buyback",
+   "text": "'The Company resumed its stock repurchase program in the first quarter of fiscal 2023' (Q1 FY23 10-Q)"
+  },
+  {
+   "published": "2024-03-08",
+   "source": "MV154",
+   "topic": "buyback",
+   "text": "on March 7, 2024 the board 'has authorized a $3 billion addition to the balance of its existing stock repurchase program'"
+  },
+  {
+   "published": "2024-12-02",
+   "source": "MV158",
+   "topic": "action",
+   "text": "'a five-year, multi-generational agreement that includes collaboration across multiple AWS products and the use of AWS cloud infrastructure' (8-K of December 2, 2024)"
+  },
+  {
+   "published": "2025-04-08",
+   "source": "MV162",
+   "topic": "action",
+   "text": "an agreement to sell the automotive ethernet business to Infineon Technologies AG 'in an all-cash transaction valued at $2.5 billion'; 'This business in fiscal 2026 is expected to generate revenue in the range of $225-250 million' (8-K of April 7, 2025)"
+  },
+  {
+   "published": "2025-08-14",
+   "source": "MV165",
+   "topic": "action",
+   "text": "the company 'has completed the sale of its Automotive Ethernet business to Infineon Technologies AG' (8-K of August 14, 2025)"
+  },
+  {
+   "published": "2025-09-24",
+   "source": "MV167",
+   "topic": "buyback",
+   "text": "on September 24, 2025 the board 'has authorized a new $5 billion stock repurchase program', and the company entered 'into an accelerated share repurchase (ASR) agreement with a leading financial institution to repurchase $1 billion of its common stock'"
+  },
+  {
+   "published": "2025-12-03",
+   "source": "MV169",
+   "topic": "action",
+   "text": "an agreement to acquire Celestial AI Inc. for 'approximately $1.0 billion payable in cash and approximately 27.2 million shares', with as many shares again 'upon achievement of certain revenue-based performance milestones' (8-K of December 2, 2025)"
+  },
+  {
+   "published": "2026-02-02",
+   "source": "MV170",
+   "topic": "action",
+   "text": "the company 'has completed its previously announced acquisition of Celestial AI' (8-K/A of February 2, 2026)"
+  },
+  {
+   "published": "2026-04-01",
+   "source": "MV173",
+   "topic": "action",
+   "text": "on March 31, 2026 the company sold to NVIDIA Corporation 2,000,000 shares of convertible preferred stock 'for an aggregate purchase price of $2,000,000,000.00 in cash', 'initially convertible in the aggregate into a maximum of 21,778,000 shares' of common stock (8-K of March 31, 2026)"
+  },
+  {
+   "published": "2026-08-19",
+   "source": "MV175",
+   "topic": "action",
+   "text": "a commercial agreement with Google LLC on custom products, and a warrant for Google 'to purchase up to an aggregate of 58,970,907 shares of common stock', 'at an exercise price of $206.58 per share', most of which vests with Google's purchases (8-K of August 19, 2026)"
+  },
+  {
+   "published": "2026-11-02",
+   "source": "MV177",
+   "topic": "action",
+   "text": "an agreement to acquire Lumentum Holdings Inc. 'in an all-stock transaction': 'Lumentum stockholders will receive a fixed exchange ratio of 4.500 shares of Marvell common stock for each share of Lumentum common stock they own' (8-K of November 2, 2026)"
   }
  ],
  "dividends": [
@@ -8616,5 +11341,6 @@
  "price_basis": "closes as traded: the vendor's series with the factors of every split after the day undone; both splits in the P/E window precede every per-share figure used",
  "fiscal_calendar_2010_2013": "FY2010, FY2011 and FY2012 had 52 weeks, FY2013 53 (its fourth quarter 14; FY2012 10-K)",
  "fiscal_calendar_2014_2017": "FY2014 to FY2017 had 52 weeks each; 'The next 53-week year will be fiscal 2018' (FY2017 10-K)",
- "fiscal_calendar_2018_2021": "FY2018 had 53 weeks ('Fiscal 2018 is a 53-week year', FY2018 10-K), FY2019 to FY2021 52 each ('Fiscal 2021, fiscal 2020 and fiscal 2019 each had a 52-week period', FY2021 10-K)"
+ "fiscal_calendar_2018_2021": "FY2018 had 53 weeks ('Fiscal 2018 is a 53-week year', FY2018 10-K), FY2019 to FY2021 52 each ('Fiscal 2021, fiscal 2020 and fiscal 2019 each had a 52-week period', FY2021 10-K)",
+ "fiscal_calendar_2022_2026": "FY2024 had 53 weeks ('Fiscal 2024 had a 53-week period', FY2024 10-K); FY2022 and FY2023 ('Fiscal 2023 and fiscal 2022 each had a 52-week period', FY2024 10-K), FY2025 and FY2026 52 each ('Fiscal 2026 and fiscal 2025 each had a 52-week period', FY2026 10-K)"
 }
