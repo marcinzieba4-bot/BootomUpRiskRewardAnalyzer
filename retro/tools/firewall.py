@@ -1404,6 +1404,10 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <SU plant>
          # </SU plant>
          # <AIR plant>
+         "AIR": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.002, sales_pct=-99.0, ebit_margin=-50.0, ebit_margin_bp=-14900.0,
+                     book_b=0.001, book_pct=-99.0, deliv_pct=-99.0, fcf_margin=-50.0, fcf_margin_bp=-14900.0, ytd="PLANTED", eps_q=0.01, eps_q_prior=9.99, next_print="PLANTED",
+                     ebit_note="PLANTED", raw=dict(rev_m=2, rev_prior_m=200, ebit_m=-1, ebit_prior_m=198, book_m=1, book_prior_m=100, deliv=1, deliv_prior=100,
+                                                  ytd_rev_m=2, ytd_rev_prior_m=200, ytd_fcf_m=-1, ytd_fcf_prior_m=198, net_income_m=-99, net_income_prior_m=99)),
          # </AIR plant>
          # <RHM plant>
          # </RHM plant>
@@ -8917,6 +8921,30 @@ try:
     # <SU firewall block>
     # </SU firewall block>
     # <AIR firewall block>
+    if TICKER == "AIR":    # (retro/README.md, "AIR") a later Q4 print with absurd full-year actuals for the year after the latest one before CUTOFF; a later
+                           # vintage whose every figure and text is planted; a later outlook for every year guided before CUTOFF, the cutoff's year and the
+                           # next; a later dividend, dated note of each kind, event, split and distribution; every price from CUTOFF on times ten (cache link, README)
+        acts = dict(prev_fy_ebit_margin=-50.0, prev_fy_ebit_margin_note="PLANTED", prev_fy_sales_growth=-60.0, prev_fy_ebit_m=-999.0, prev_fy_ebit_prior_m=999.0,
+                    check_net_margin=-50.0, check_net_margin_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", cash_label="PLANTED", net_cash_b=999.0, fcf_b=999.0,
+                    groups=[["PLANTED", 1, -99]], groups_basis="PLANTED")
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max({int(y) for y in v0["revenue_eur_b"]} | {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}) + 1
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", q=4, fy=y0, fy_actual={"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "eps_source": last["source"], "revenue_eur_b": 0.01,
+                                                            "shares_m": 1.0, "normalization_note": "PLANTED", **acts})
+        f["prints"].append(q4)
+        v.update({k: "PLANTED" for k, x in v.items() if isinstance(x, str) and k not in ("published", "pe_window_start")})
+        v.update(sources=[last["source"]], pe_window_start="2098-01-01", dividend_annual=9.99, eps_excluded={}, **copy.deepcopy(acts))
+        for k, x in (("eps_normalized", 0.01), ("revenue_eur_b", 0.01), ("shares_m", 1.0)):
+            v[k] = {y: x for y in v0[k]}
+        f["guides"] = [g for g in f["guides"] if g["published"] != later]      # the generic plant's guides carry fields this builder refuses
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "translation": "PLANTED"})
+        for k in ("a400m", "a380"):
+            f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
+        for k in ("events", "splits", "distributions"):
+            f[k].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     # </AIR firewall block>
     # <RHM firewall block>
     # </RHM firewall block>

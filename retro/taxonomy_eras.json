@@ -3879,6 +3879,48 @@
     "note": "Moderna's COVID-19 vaccine candidate (MRNA); first in the Moderna filings downloaded for \"MRNA\" (2018-11 to 2021-12): the Q4 2019 release, 8-K 0001193125-20-049112, accepted 2020-02-26 07:13 ET (before the open); other issuers' filings not searched; no model of any ticker contains it"
    },
    {
+    "term": "Airbus Group",
+    "first_seen": "2013-07-31",
+    "approx": true,
+    "note": "the name EADS took on 2014-01-02, announced with the half-year 2013 results; first in a title of its CNMV index on 2013-12-11 (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "Airbus Helicopters",
+    "first_seen": "2013-07-31",
+    "approx": true,
+    "note": "the new name of Eurocopter, announced with the half-year 2013 results (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "Airbus Defence and Space",
+    "first_seen": "2013-07-31",
+    "approx": true,
+    "note": "the division formed of Cassidian, Astrium and Airbus Military, announced with the half-year 2013 results; first in a title of the CNMV index on 2014-09-16 (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "Airbus SE",
+    "first_seen": "2017-03-01",
+    "approx": true,
+    "note": "the name after the general meeting of April 2017; notice of the meeting in the CNMV index on 2017-03-01 (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "Cassidian",
+    "first_seen": "2010-09-01",
+    "approx": true,
+    "note": "the name EADS Defence & Security took in September 2010 (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "A320neo",
+    "first_seen": "2010-12-01",
+    "approx": true,
+    "note": "the re-engined A320 family, launched on 2010-12-01 (AIR); other issuers' filings not searched"
+   },
+   {
+    "term": "A330neo",
+    "first_seen": "2014-07-14",
+    "approx": true,
+    "note": "the re-engined A330, launched on 2014-07-14 (title in the CNMV index of that day) (AIR); other issuers' filings not searched"
+   },
+   {
     "term": "Moderna COVID-19 Vaccine",
     "first_seen": "2020-12-21",
     "approx": true,
