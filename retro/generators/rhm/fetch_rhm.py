@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""
+Download the Rheinmetall documents of the RHM series (2008-2009) into DIR and convert them to text (never committed).
+
+    python3 retro/generators/rhm/fetch_rhm.py DIR            # skips a file already there
+    python3 retro/generators/rhm/fetch_rhm.py --urls         # the document URLs, one per line
+
+The annual and quarterly reports are Rheinmetall's own PDFs on its investor-relations file host (irpages2.eqs.com, which redirects to
+ir-api.eqs.com); the ad hoc releases are pages of www.rheinmetall.com. Neither file host has a robots.txt (retro/README.md, "RHM"). A plain
+client name, no contact address. Each PDF becomes a .txt by `pdftotext -layout`, each page a one-line .txt.
+"""
+import concurrent.futures as cf
+import html
+import os
+import re
+import subprocess
+import sys
+
+F = "https://irpages2.eqs.com/download/companies/rheinmetall/"
+A, Q = F + "Annual%20Reports/", F + "Quarterly%20Reports/DE0007030009-"
+H = "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__"
+URLS = {"ar2002.pdf": A + "en_gf_rhag_2002.pdf", "ar2003.pdf": A + "rhag_gb2003_engl.pdf", "ar2004.pdf": A + "rhag_gb_2004_en.pdf",
+        "ar2006.pdf": A + "DE0007030009-JA-2006-EQ-E-00.pdf",
+        **{f"ar{y}.pdf": A + f"DE0007030009-JA-{y}-EQ-E-01.pdf" for y in (2005, 2007, 2008)},
+        "q3-2006.pdf": Q + "Q3-2006-EQ-E-00.pdf",
+        **{f"q{n}-{y}.pdf": Q + f"Q{n}-{y}-EQ-E-00.pdf" for y in (2007, 2008, 2009) for n in (1, 2, 3)},
+        "adhoc_1047875.html": H + "slump_in_call_orders_from_automotive_customers_downscales_rheinmetall_s_profit_forecast_by_some_10_/1047875",
+        "adhoc_1047872.html": H + "rheinmetall_resolves_capital_increase/1047872",
+        "adhoc_1047869.html": H + "rheinmetall_successfully_places_capital_increase/1047869"}
+
+
+def get(item):
+    name, url = item
+    p = os.path.join(sys.argv[1], name)
+    if not os.path.exists(p):
+        subprocess.run(["curl", "-sS", "-L", "--fail", "-m", "90", "-o", p, url], check=True)
+    t = os.path.splitext(p)[0] + ".txt"
+    if name.endswith(".pdf"):
+        assert open(p, "rb").read(4) == b"%PDF", (name, "not a PDF")
+        subprocess.run(["pdftotext", "-layout", p, t], check=True)
+    else:
+        x = re.sub(r"(?s)<(script|style).*?</\1>", "", open(p, encoding="utf-8").read())
+        x = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x)))
+        with open(t, "w", encoding="utf-8") as fh:
+            fh.write(x[x.index("siteLogo") + 9:] + "\n")
+    return name
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] == ["--urls"]:
+        print("\n".join(URLS.values()))
+    else:
+        os.makedirs(sys.argv[1], exist_ok=True)
+        with cf.ThreadPoolExecutor(4) as ex:
+            print(len(list(ex.map(get, URLS.items()))), "documents")

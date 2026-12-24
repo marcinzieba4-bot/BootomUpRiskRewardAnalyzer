@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RHM",
+ "company": "Rheinmetall Aktiengesellschaft",
+ "as_of": "2008-03-14",
+ "price_date": "2008-03-14",
+ "price": 45.01,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); defence and automotive signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Defence’s divisions as such are not directly dependent on the shape of the economy.' For Automotive, 'Growing globalization and enhanced market transparency might result in a dependence on individual customers, unexpected changes in demand structure, fiercer competition, and rising price pressure.' (Annual Report 2006); DURABLE: the report does not call Rheinmetall's own business cyclical (CYCLICAL needs the company's own word for it), so the kind is the label only; no disruption theme in the registry is live for a defence and automotive company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Defence’s divisions as such are not directly dependent on the shape of the economy.' For Automotive, 'Growing globalization and enhanced market transparency might result in a dependence on individual customers, unexpected changes in demand structure, fiercer competition, and rising price pressure.' (Annual Report 2006); DURABLE: the report does not call Rheinmetall's own business cyclical (CYCLICAL needs the company's own word for it), so the kind is the label only; no disruption theme in the registry is live for a defence and automotive company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.18x; +10% to EPP floor; model-vs-market gap +1.85; conservative 2yr +31%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.18,
+  "ratio_b_fmt": "0.18x",
+  "epp": 40.92,
+  "epp_gap_pct": 10.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.35,
+  "sca": 0.293,
+  "adj_composite": 3.643,
+  "market_composite": 1.79,
+  "adj_gap": 1.85,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 30.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.41,
+    "pe": 10.8,
+    "price": 37,
+    "desc": "EPS +0.0%/yr (worst year FY03-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.21,
+    "pe": 14.6,
+    "price": 61,
+    "desc": "EPS +11.1%/yr (FY07 sales outlook + margin + buyback); P/E at its 5.2-yr median"
+   },
+   "BULL": {
+    "eps": 5.38,
+    "pe": 16.6,
+    "price": 89,
+    "desc": "EPS +25.6%/yr (FY03-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.32,
+    "pe": 18.9,
+    "price": 119,
+    "desc": "EPS +36.2%/yr (best 2-yr run FY03-FY06, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.18,
+   "epp_gap_pct": 10.0,
+   "adj_gap": 1.85,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 10.0,
+   "adj_gap": 2.16,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.44,
+   "epp_gap_pct": 10.0,
+   "adj_gap": 1.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.15,
+   "epp_gap_pct": 10.0,
+   "adj_gap": 1.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 10.0,
+   "adj_gap": 1.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": 10.0,
+   "adj_gap": 2.15,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -12.0,
+   "adj_gap": 2.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.18,
+   "epp_gap_pct": 10.0,
+   "adj_gap": 2.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "RHM (retrospective, 2008-03-14) ◉ BUY — Ratio B 0.18x (17.8% downside to Bear €37 / +97.7% upside to Bull €89) | Adj composite 3.64 vs market 1.79: gap +1.85 [UNDERVALUED] | +10% above the EPP floor €41 (12x FY07E €3.41) | Conservative 2-yr case: +30.7% total (+15.4%/yr) | At 13.2x FY07E the 15% hurdle price €60 sits at or below the BASE case; Automotive EBIT +29.4%, Defence EBIT +79.2% in Q3 2007, forward revenues +10.2% (FY07 sales outlook); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "RM1",
+   "published": "2003-05-28",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2002",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/en_gf_rhag_2002.pdf",
+   "supports": "1998-2002 group sales and EBIT, 2001 and 2002 by sector (rule T); 2002's EPS and the gain on Heimann Systems"
+  },
+  {
+   "id": "RM2",
+   "published": "2004-05-12",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2003",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/rhag_gb2003_engl.pdf",
+   "supports": "2002 and 2003 by sector (rule T); 2003's one-off items; the ordinary share's highest and lowest price of 2003"
+  },
+  {
+   "id": "RM3",
+   "published": "2005-05-11",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2004",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/rhag_gb_2004_en.pdf",
+   "supports": "2003 and 2004 by sector (rule T); the number of shares of 2003 and 2004"
+  },
+  {
+   "id": "RM4",
+   "published": "2006-05-10",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2005",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2005-EQ-E-01.pdf",
+   "supports": "2004 and 2005 by sector (rule T); the one class of shares since June 2005"
+  },
+  {
+   "id": "RM5",
+   "published": "2007-03-22",
+   "release_time": "released 2007-03-21 (as the 3Q/2006 report says); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2006",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2006-EQ-E-00.pdf",
+   "supports": "the five-year table 2002-2006, the 2006 sectors, cash flow, taxes and proposed dividend"
+  },
+  {
+   "id": "RM7",
+   "published": "2007-08-09",
+   "release_time": "released 2007-08-08 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on H1/2007",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q2-2007-EQ-E-00.pdf",
+   "supports": "six months of 2007 and 2006, group and sectors"
+  },
+  {
+   "id": "RM6",
+   "published": "2007-05-08",
+   "release_time": "released 2007-05-07 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on Q1/2007",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q1-2007-EQ-E-00.pdf",
+   "supports": "three months of 2007 and 2006, group and sectors"
+  },
+  {
+   "id": "RM8",
+   "published": "2007-11-13",
+   "release_time": "released 2007-11-12 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on 3Q/2007",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2007-EQ-E-00.pdf",
+   "supports": "nine months of 2007 and 2006, group and sectors; the 2007 sales forecast"
+  },
+  {
+   "id": "W0",
+   "published": "2008-03-14",
+   "title": "Yahoo Finance daily prices, RHM.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/RHM.DE/history",
+   "supports": "close €45.01 as traded on AS_OF, 52-week range, realized vol, beta, the 5.2-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

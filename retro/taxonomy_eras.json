@@ -4776,6 +4776,18 @@
     "note": "Intel's foundry business (INTC 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the 8-K 0001193125-21-091374; not read beyond the search result; no model of any ticker dated before it contains it"
    },
    {
+    "term": "Rheinmetall MAN Military Vehicles",
+    "first_seen": "2010-01-01",
+    "approx": true,
+    "note": "Rheinmetall's joint venture with MAN (RHM 2008-2009); absent from the Annual Report 2008 and the reports on 2009's quarters, first in the Annual Report 2009 (released 2010-03-23), so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Rheinmetall Automotive AG",
+    "first_seen": "2016-01-01",
+    "approx": true,
+    "note": "the later name of the Automotive sector's company, Kolbenschmidt Pierburg AG in 2008-2009 (RHM 2008-2009); absent from the Annual Reports 2007-2013, present in the Annual Report 2016, the day of the change not looked up, so approx; no model of any ticker contains it"
+   },
+   {
     "term": "GLOBALFOUNDRIES",
     "first_seen": "2009-03-05",
     "note": "AMD's manufacturing joint venture with ATIC (formed as The Foundry Company); first in an AMD filing in its 8-K of 2009-03-05 (Items 1.01, 2.01, 3.02, accepted 15:33 ET, during the session), EDGAR full-text search under CIK 2488 (later hits: the Q1 2009 release of 2009-04-21); no model of any other ticker contains the word"
