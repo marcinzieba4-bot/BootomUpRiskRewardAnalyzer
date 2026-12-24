@@ -5941,3 +5941,24 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2019 kept would move 31 classes, 2025 without its items 21, a five-year window 38, like-with-like at the spin-off 5. Details: README, "MBG 2022-2026". FINDINGS.md closes with all years; it and outcome.json are hindsight.
   *Status 2026-12-24:* 988 weekly dates, 2008-01-04 to 2026-12-18, 3 refused (February 2014). CHEAP 716, FAIR 96, RICH 176.
 <!-- MBG notes end -->
+<!-- LRCX notes start -->
+  LRCX (in progress)
+<!-- LRCX notes end -->
+<!-- ORCL notes start -->
+  ORCL (in progress)
+<!-- ORCL notes end -->
+<!-- PANW notes start -->
+  PANW (in progress)
+<!-- PANW notes end -->
+<!-- SAP notes start -->
+  SAP (in progress)
+<!-- SAP notes end -->
+<!-- CSCO notes start -->
+  CSCO (in progress)
+<!-- CSCO notes end -->
+<!-- NOW notes start -->
+  NOW (in progress)
+<!-- NOW notes end -->
+<!-- INTU notes start -->
+  INTU (in progress)
+<!-- INTU notes end -->

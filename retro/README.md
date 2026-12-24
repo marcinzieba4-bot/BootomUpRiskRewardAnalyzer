@@ -109709,6 +109709,48 @@ used; the generator now checks each sheet's printed day.
 
 <!-- end of MBG -->
 
+## LRCX (Lam Research Corporation): the hundred-and-sixty-eighth ticker, in staging
+
+<!-- LRCX section: in progress -->
+
+<!-- end of LRCX -->
+
+## ORCL (Oracle Corporation): the hundred-and-sixty-ninth ticker, in staging
+
+<!-- ORCL section: in progress -->
+
+<!-- end of ORCL -->
+
+## PANW (Palo Alto Networks, Inc.): the hundred-and-seventieth ticker, in staging
+
+<!-- PANW section: in progress -->
+
+<!-- end of PANW -->
+
+## SAP (SAP AG, later SAP SE): the hundred-and-seventy-first ticker, in staging
+
+<!-- SAP section: in progress -->
+
+<!-- end of SAP -->
+
+## CSCO (Cisco Systems, Inc.): the hundred-and-seventy-second ticker, in staging
+
+<!-- CSCO section: in progress -->
+
+<!-- end of CSCO -->
+
+## NOW (ServiceNow, Inc.): the hundred-and-seventy-third ticker, in staging
+
+<!-- NOW section: in progress -->
+
+<!-- end of NOW -->
+
+## INTU (Intuit Inc.): the hundred-and-seventy-fourth ticker, in staging
+
+<!-- INTU section: in progress -->
+
+<!-- end of INTU -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.

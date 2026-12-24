@@ -211,6 +211,13 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 ORLY         # the ORLY series (O'Reilly Automotive, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 ADS          # the ADS series (adidas-Salomon AG) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 MBG          # the MBG series (DaimlerChrysler AG) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 LRCX         # the LRCX series (Lam Research Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 ORCL         # the ORCL series (Oracle Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2026-12-19 PANW         # the PANW series (Palo Alto Networks, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 SAP          # the SAP series (SAP AG) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 CSCO         # the CSCO series (Cisco Systems, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2022-01-01 NOW          # the NOW series (ServiceNow, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 INTU         # the INTU series (Intuit Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
     python3 retro/tools/firewall.py 2026-12-19 KHC          # KHC 2022-2026: also a planted organic guide, repurchase program and move of the listing
@@ -738,6 +745,13 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "ORLY": "staging/retrospective/ORLY",
           "ADS": "staging/retrospective/ADS",
           "MBG": "staging/retrospective/MBG",
+          "LRCX": "staging/retrospective/LRCX",
+          "ORCL": "staging/retrospective/ORCL",
+          "PANW": "staging/retrospective/PANW",
+          "SAP": "staging/retrospective/SAP",
+          "CSCO": "staging/retrospective/CSCO",
+          "NOW": "staging/retrospective/NOW",
+          "INTU": "staging/retrospective/INTU",
           "DHR": "staging/retrospective/DHR"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
@@ -1467,6 +1481,20 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                               trucks_ebit_m=[1, 99], cars_units=[1, 99], trucks_units=[1, 99], adjusted_growth=-99),
                      ros_name="PLANTED"),   # (MBG 2008-2009; ros_name 2018-2021)
          # </MBG plant>
+         # <LRCX plant>
+         # </LRCX plant>
+         # <ORCL plant>
+         # </ORCL plant>
+         # <PANW plant>
+         # </PANW plant>
+         # <SAP plant>
+         # </SAP plant>
+         # <CSCO plant>
+         # </CSCO plant>
+         # <NOW plant>
+         # </NOW plant>
+         # <INTU plant>
+         # </INTU plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
                      eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, shares_label="PLANTED", cash_b=99.0, debt_note="PLANTED",
@@ -1864,6 +1892,20 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <MBG guide plant>
                "MBG": dict(words="PLANTED", doc="PLANTED", revenue_b=0.01, revenue_growth=-99.0, revenue_quote="PLANTED"),   # (MBG 2008-2009)
                # </MBG guide plant>
+               # <LRCX guide plant>
+               # </LRCX guide plant>
+               # <ORCL guide plant>
+               # </ORCL guide plant>
+               # <PANW guide plant>
+               # </PANW guide plant>
+               # <SAP guide plant>
+               # </SAP guide plant>
+               # <CSCO guide plant>
+               # </CSCO guide plant>
+               # <NOW guide plant>
+               # </NOW guide plant>
+               # <INTU guide plant>
+               # </INTU guide plant>
                "DVN": dict(display="PLANTED", unused="PLANTED"),
                "COP": dict(display="PLANTED", unused="PLANTED", q=None),
                "ETR": dict(eps_lo=0.01, eps_hi=0.02, display="PLANTED", basis="PLANTED"),
@@ -9318,6 +9360,20 @@ try:
             f["distribution_notes"].append({"published": later, "source": last["source"], "sources": [last["source"]], "name": "Daimler Truck", "note": "PLANTED"})
             f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED", "listed_symbol": "PLANTED"})
     # </MBG firewall block>
+    # <LRCX firewall block>
+    # </LRCX firewall block>
+    # <ORCL firewall block>
+    # </ORCL firewall block>
+    # <PANW firewall block>
+    # </PANW firewall block>
+    # <SAP firewall block>
+    # </SAP firewall block>
+    # <CSCO firewall block>
+    # </CSCO firewall block>
+    # <NOW firewall block>
+    # </NOW firewall block>
+    # <INTU firewall block>
+    # </INTU firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
         json.dump(f, fh, indent=1)

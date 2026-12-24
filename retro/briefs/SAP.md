@@ -1,0 +1,57 @@
+Find newest code. Do retrospective analysis for SAP (SAP, Xetra, in euro), 2008-2009. Same rules as before.
+
+Notes from the coordinating session (session_01XUZFMiFRoC8r7xupCdm9cp). The owner asked there for "LRCX, ORCL, PANW, SAP, CSCO, NOW, INTU", split by years, at the same quality as the existing series (MU was named), to be merged into the repository; it starts the range sessions and merges their branches.
+
+BASE
+- The newest code is claude/wonderful-planck-lci8zu, checked out here: the collection branch claude/peaceful-feynman-bldrsl at 2a51a455e73 (165 stocks, merged and checked) plus reserved places for the seven new ones. Build on it. Don't merge other branches in and don't open a pull request; the coordinator merges.
+- The checkout is sparse: retro/, data/, scripts/, reports/, routines/ and staging/retrospective/SAP/. Read any other path with `git show HEAD:<path>`; don't widen the checkout.
+- Read CLAUDE.md, then in retro/README.md only the sections you need (it is over 10 MB; find lines with grep -n "^##* " and read by line range): "The one rule", "Retro method r2", "Adding dates (the per-year procedure)" including "A new ticker", then the method parts of the precedents below. Ticker notes are in retro/TICKERS.md, one paragraph per ticker; don't load that file whole either.
+
+TICKER
+- SAP is a new ticker, the hundred-and-seventy-first.
+- In this range the company is SAP AG, Xetra: SAP, in euros: no model of these years may print the later legal form; each model prints the name of its own date, from the filings. Prices: Yahoo SAP.DE, the primary listing in the reporting currency; the series starts on 1998-04-09 (the ten-year window runs from there while it is shorter). The New York line (SAP, ADS) is not needed.
+- Yahoo lists one factor for SAP.DE (2000-06-26, 3:1). It lists none for the bonus shares of December 2006 (four shares for one), but its closes before 2006-12-21 look already divided by four (39.60 on 2006-12-20, 40.25 on 2006-12-21): prove it against the price tables in the 20-Fs, record it as a split for per-share figures printed before it, and make sure highs, lows, closes and EPS of 1998 to 2006 agree. The company had preference and ordinary shares until 2001: find out from the filings which line Yahoo's early series follows.
+- SEC CIK 0001000184: forms 20-F and 6-K for the whole of 2008 to 2026 (the index runs from 1996-08 to 2026-10). SEC served edgar.py's generic client name on 2026-12-24 (data.sec.gov answered for this CIK). The SEC is the main source for every range. A 6-K may arrive after the release: the release's own date and hour count (the SNW, AZN, NOV and SIE rule). If a document is missing there, read the terms of the company's own site before you open anything on it: a ban on text and data mining or on use for AI closes it and every file it links (the SIE case).
+- The accounts moved from US GAAP to IFRS inside the window (the 20-F filed in April 2008 is a seam: read which years it restates): each year from the latest filing public on the date. The company prints IFRS and non-IFRS figures (the latter leave out purchase accounting and, later, share-based pay): decide the EPS basis by the existing rules before any model is built, and show the seam. The purchase of Business Objects closes in early 2008.
+- Software and software-related service revenue, its growth at constant currencies and the operating margin are published every quarter; the outlook gives them in ranges for the year. Dividends are paid once a year.
+- Source rules (RHO's, README "RHO"): read a host's robots.txt before fetching a document from it; use nothing from a site that closes itself to robots or reserves its content against AI training, nothing behind a human check, and work around no block. annualreports.com's hosted PDFs are closed to robots and not used. The company's own text on an official register or, failing that, on a reprint site counts (the OR reading); a news or analyst article is no source for a figure. List every document URL in the README and in the generator.
+- Release day and hour: before the close, after it, or unknown decides which trading day first sees the figures. Use the existing European rules (BMW, BAS, SGO).
+- Precedents for method encodings: SNW and SIE first (euros, own trading days, 20-F and 6-K dating, IFRS), BAS and BMW (Xetra, report dates), then MSFT, IBM and ADBE (software signals, constant currency). The root's sap_signal_model.py is a 2026 analysis and never an input. For set-ups: HAL, ENI and TGT (recent new tickers: fact sheet, generator, builder, engine template, firewall entries, controls). Their facts are not SAP's.
+- These notes come from a session that knows later years: treat them as pointers to check in the filings, never as a source for a model or a fact.
+- Look for guided figures in the filings themselves; a conference call that is not filed or published is not a source.
+- A guide of consolidated net income in currency sets current-FY EPS over the release's diluted shares (the KMI, OKE, TRGP, VMC and IBE rule; minorities not stated in the guide are not deducted, the VST rule). Guides in another form (EBIT, sales growth, cash flow) are text.
+- Prove early that Yahoo's series is the priced share for the whole window: compare closes with prices printed in the annual reports for each stretch, not only for the range. If that fails, or if the rules or missing documents would refuse more than about 30 dates that could be priced (a new listing's loss years aside), message me with the evidence before you settle for it, and go on by the rules meanwhile.
+- Never use another ticker's facts, outcomes or findings (CLAUDE.md, "Tickers are separate").
+- Use figures as published and the existing rules for distorted or loss years, one-offs and discontinued operations. If the rules leave too few usable years for a date, refuse it and say so.
+- Range: weekly dates from 2008-01-04 to 2009-12-31 on Xetra trading days. Later ranges (2010-2013, 2014-2017, 2018-2021, 2022-2026) come in later sessions, so leave the fact sheet and generator ready to extend.
+
+FILES (6 other sessions edit the shared files at the same time)
+- Your own: retro/facts/SAP.json, retro/generators/sap/, retro/build_sap.py, retro/templates/sap_engine.py.tmpl, staging/retrospective/SAP/.
+- retro/README.md: replace only the placeholder comment inside the "## SAP (" section, and extend that heading with the range. Keep the "<!-- end of SAP -->" line.
+- retro/TICKERS.md: replace only the line between the "SAP notes" markers: at most 11 lines, details in the README. Add nothing to CLAUDE.md.
+- retro/tools/firewall.py: the usage line and the OUTDIR entry for SAP are already there. Put your PLANT entry between the "<SAP plant>" and "</SAP plant>" comments, a GUIDE_PLANT entry (if the builder reads guides) between the "<SAP guide plant>" comments, and your `if TICKER == "SAP":` block between the "<SAP firewall block>" comments. Keep the comment lines, and touch nothing else in the file.
+- retro/taxonomy_eras.json: add your anachronism entries directly after the entry whose term is "Southeast Supply Enhancement" (not at the end of the list), and change nothing else. Every new term is scanned against all tickers, so check with `git grep -lF "<term>" HEAD -- 'staging/retrospective/*/20*/model.py'` that no earlier model holds it before its first_seen date.
+- Change no other ticker's text and no shared decision rule. If shared code seems wrong, message me first.
+- Don't commit staging/retrospective/index.json: run `git checkout -- staging/retrospective/index.json` before each commit and each firewall run. The coordinator rebuilds it. Don't commit downloaded filings or PDFs.
+
+RUNNING
+- `python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SAP/20*/ --no-index` takes many folders in one call; so does `outcome`. Cache the price files (SAP.DE, ^GSPC, SPY) with one single run and one single outcome before any parallel part: parallel first downloads corrupt retro/.cache.
+- Split long test runs into 3-4 parallel parts. Wait for them in the foreground, a few minutes at a time, and don't end your turn while one runs: a session that waits in the background looks idle and may be closed. One firewall run at a time, with no git command or other test beside it.
+- Use edgar.py's default generic client name; never put the owner's email in a request header. On HTTP 429 pause and retry.
+- The 2026 analyses in the repository (data/business_profiles.json; reports/; scripts/quality_classify.py's profiles; any signal model in the root) are never inputs.
+- Read filings in short, targeted excerpts and let scripts extract and assert the figures; don't print long filing tables.
+- Commit and push after each step (first facts, set-up, build, validation, README section, firewall result, then outcomes and findings). Use this session's own Claude-Session link in commit trailers.
+
+ALSO
+- Let each vintage's sentences and the engine template's comments (copied into every model) speak only for reports public on the date: no "from the later 10-K", no hint of a later restatement, sale, split or name. A sentence about a run of reports ends at the vintage's own year ("no 10-K to date", not "no 10-K of FY2006-FY2008" in a 2008 model), and a quotation names the report it comes from, not the newest fiscal-year label that a Q4 release moves on. 1,715 older models had to be corrected for this; leak_scan and forward_refs don't catch it, and the older templates you copy may still carry such sentences, so read a few models of each vintage by eye.
+- In the loop where a Q4 release extends the annual history, a year older than the vintage's ten years must stay out: test `a["fy"] > max(reported(h))`, not only "not in the history".
+- Only days to the last complete week are built, and validation outputs that change only in the "generated" day stamp are not committed.
+- Outcomes use completed closes only: a price cache written while the market is open holds an unfinished bar of that day. Drop it from the cache before scoring dates whose windows are still open.
+- Before the last commit, list the date folders that do not hold exactly the four files of the others, and explain or remove your own stray ones. Never run two firewall cutoffs in one checkout at the same time: they pollute the price cache.
+
+FINISHING
+- No one is watching live. Where a judgement call is needed, follow CLAUDE.md and the README, decide, and disclose it in the README section with the number of classes it moves. Stop only if the owner truly has to decide, and say why.
+- Run leak_scan with --show 9999 and read every hit. Compute outcomes only after the models, README section and firewall result are committed. Then write SERIES.md and FINDINGS.md (hindsight labels, never inputs).
+- When everything is committed and pushed, the LAST commit's subject must contain DONE in capitals ("SAP 2008-2009 DONE: ..."); use that word in no other subject. If you must stop early, push what you have with "DONE (stopped)" in the last subject and the reason in its body.
+- Then send the coordinating session (session_01XUZFMiFRoC8r7xupCdm9cp) one short message with send_message: branch, last commit, first and last date built, dates refused, class counts, checks passed or failed, whether all is pushed, and notes for the session that builds the next range.
+- End with a short summary of the same, plus the judgement calls that could carry hindsight.
