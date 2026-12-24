@@ -49,6 +49,8 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | RTX | 2018-2021 | session_01XUZFMj119m1NiYm688Ecdx | 12-24 03:27 | running |
 | ORLY | 2022-2026 | session_01XUZFMjXELbuj6aWQ6kTzCZ | 12-24 03:29 | running |
 | BA | 2022-2026 | session_01XUZFMmWMJof57fJcdGKQiB | 12-24 03:31 | running |
+| ETN | 2022-2026 | session_01XUZFMmqeQqSPbWc21CJbRL | 12-24 03:41 | running |
+| ADS | 2022-2026 | session_01XUZFMmjanemaizCLrkUumv | 12-24 03:41 | running |
 
 ## Decisions given to sessions
 
