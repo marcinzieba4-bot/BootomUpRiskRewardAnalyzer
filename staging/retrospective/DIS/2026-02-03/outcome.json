@@ -1,0 +1,30 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "DIS",
+ "as_of": "2026-02-03",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (DIS, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-08-03",
+   "price": 98.14,
+   "dividends": 0.75,
+   "total_return_pct": -5.1,
+   "benchmark_total_return_pct": 10.4,
+   "excess_pct": -15.5,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-12-24",
+   "price": 136.27
+  },
+  "low": {
+   "date": "2026-03-27",
+   "price": 92.42
+  },
+  "max_drawdown_pct": -16.0,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}
