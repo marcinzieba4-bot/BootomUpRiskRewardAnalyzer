@@ -47,7 +47,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | BIIB | 2018-2021 | session_01XUZFMiP7uBko8qxwfG1pLH | 12-25 19:33 | merged: 209 dates, CHEAP 207, RICH 2, all BUY (the 2021 guides are non-GAAP only, so FY20's GAAP $24.80 stands all 2021: last four quarters 30 classes, the non-GAAP range on the GAAP history 25, non-GAAP throughout 50, nearly all to RICH; FY2017 kept at 63.8% on the one-off test 2-5) |
 | FDX | 2022-2026 | session_01XUZFMmrWGPJpqGkedFEztf | 12-25 19:33 | running |
 | APA | 2022-2026 | session_01XUZFMkkvcxJHHrAXipUouc | 12-25 19:35 | running |
-| PNC | 2022-2026 | session_01XUZFMiztxWNNM4odbc39Wr | 12-25 19:37 | running |
+| PNC | 2022-2026 | session_01XUZFMiztxWNNM4odbc39Wr | 12-25 19:37 | merged, COMPLETE: 259 dates to 2026-12-18, CHEAP 150, FAIR 57, RICH 52; 990 in all, none refused (company EPS for 2020-2023: all four at GAAP 63 classes; 14 next-quarter revenue guides in numbers set BASE, the USB encoding: year guides only 25, no guides 31; 2026 with FirstBank in growth 37). Last date CHEAP / ACCUMULATE at $199.09 |
 | EBAY | 2022-2026 | session_01XUZFMkfuk851ADGioyN8Yr | 12-25 19:45 | running |
 | BIIB | 2022-2026 | session_01XUZFMhiREKB3SW4iA5NfAS | 12-25 20:03 | running |
 
