@@ -6221,7 +6221,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   GE (in progress)
 <!-- GE notes end -->
 <!-- DIS notes start -->
-  DIS (in progress)
+  DIS (The Walt Disney Company, NYSE: DIS, CIK 1001039), the hundred-and-eighty-first ticker, sits in `staging/retrospective/DIS` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data
+  batch on the HAL machinery (`build_dis.py`, `dis_engine.py.tmpl`, `retro/generators/dis/`). The fiscal year ends on the Saturday closest to 30 September (30 September to fiscal 2004). Yahoo's
+  10000:9865 factor of 2007-06-13 is the ABC Radio distribution: undone, so earlier days are as traded (152 quarterly highs and lows match the 10-Ks). EPS is diluted from continuing operations, the
+  company's own figure without one-offs where a filing prints it (2000-2002, 2006-2009); fiscal 2001 stays in at $0.63 ($0.11 reported). 2008 is $2.27, then $2.28 from the Q4 FY09 release. No guide in
+  numbers: the last full year's EPS stands and BASE takes the latest quarter's revenue growth. Signals: Media Networks, Parks and Resorts and total revenue, the segment margin and that margin after
+  corporate costs; rule T over fiscal 1998-2007. The 8-K of 2009-02-03 (Interactive Media) is a vintage that changes segments only. The dividend is declared once a year and enters from the 10-Q. DURABLE;
+  no theme in scope; seven later names join the anachronism list. CHEAP and BUY on all 105 dates: no encoding moves a class, a five-year window moves 16, a three-year one 52. Any DIS profile or
+  report in the repository is a 2026 analysis, never an input (retro/README.md, "DIS").
 <!-- DIS notes end -->
 <!-- AIG notes start -->
   AIG (in progress)

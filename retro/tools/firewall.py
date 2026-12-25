@@ -1604,6 +1604,11 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <GE plant>
          # </GE plant>
          # <DIS plant>
+         "DIS": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0, media_pct=-60.0,
+                     parks_pct=-60.0, seg_margin=1.0, seg_margin_bp=-999.0, op_margin=1.0, op_margin_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
+                     eps_gaap=0.01, eps_gaap_prior=9.99, items_note="PLANTED", segments_note="PLANTED", diluted_shares_m=1.0, net_debt_m=99999.0,
+                     net_debt_date="PLANTED", capex_note="PLANTED", outlook="PLANTED", buyback_quote="PLANTED", next_print="PLANTED",
+                     raw={k + s_: 1.0 for k in ("rev", "media", "parks", "seg", "corp") for s_ in ("_m", "_prior_m")}),
          # </DIS plant>
          # <AIG plant>
          # </AIG plant>
@@ -10081,6 +10086,23 @@ try:
     # <GE firewall block>
     # </GE firewall block>
     # <DIS firewall block>
+    if TICKER == "DIS":    # absurd full-year actuals and restatements of every year on the planted print, a later vintage whose every text and
+                           # figure the models quote is planted, a later dividend, event, guide, split, distribution and name (DIS 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        vt = dict(prev_fy_sales_growth=-60.0, prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99, tax_note="PLANTED",
+                  groups=[["PLANTED", 1, -99]], groups_basis="PLANTED")
+        last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "eps_reported": -9.99, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                             "sales_growth": -60.0, "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED",
+                             "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED"}
+        last.update(restates={y: {"eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0} for y in v0["eps_normalized"]}, restates_note="PLANTED")
+        v.update(vt, company="PLANTED", exchange="PLANTED", symbol="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED", fy_label="FY99",
+                 eps_detail={y: dict(d, basis="PLANTED") for y, d in v["eps_detail"].items()}, fiscal_year_ends={"2007": "2007-01-01"},
+                 revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
+        f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "quote": "PLANTED", "note": "PLANTED"})
+        f["guides"].append({"fy": y0 + 1, "published": later, "source": last["source"], "doc": "PLANTED", "display": "PLANTED"})
+        for k in ("events", "splits", "distributions"):
+            f[k].append({"published": later, "effective": later, "source": last["source"], "ratio": 7, "yahoo_numerator": 7, "yahoo_denominator": 1, "note": "PLANTED"})
     # </DIS firewall block>
     # <AIG firewall block>
     # </AIG firewall block>
