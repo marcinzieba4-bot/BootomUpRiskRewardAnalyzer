@@ -6233,7 +6233,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   MDT (in progress)
 <!-- MDT notes end -->
 <!-- CVS notes start -->
-  CVS (in progress)
+  CVS (CVS Caremark Corporation, NYSE: CVS, CIK 64803), the hundred-and-eighty-fifth ticker, sits in `staging/retrospective/CVS` (2008-01-04 to 2009-12-31, 105
+  dates, none refused). Its builder is `retro/build_cvs.py` (from TGT's), its sheet comes from `retro/generators/cvs/gen_cvs.py`. EPS is the company's comparable
+  figure where it publishes one (1997, 1998, 2000, 2001, 2004-2006), else GAAP from continuing operations; 'adjusted EPS' adds back amortization and is not used.
+  1997-2001 are halved for the split of June 2005. Only fiscal 2007 ($1.91-1.92) and, from 2009-08-04, fiscal 2009 ($2.41-2.46) have a filed GAAP range; 2008 and
+  early 2009 keep the last full year's EPS. No filing guides revenue, so BASE is the latest quarter's reported growth. Caremark (March 22, 2007) stays in it:
+  +56-82%/yr to 2008-07-25, and 27 to 29 of those 30 CHEAP dates change class without it. Signals are the LOW layout: the drugstores' same-store sales, the rest for the
+  whole company; the year-ago inventory comes from the release of a year earlier. The fiscal year ended on the Saturday nearest December 31 to 2007 and on December 31
+  from 2008. The 1997 and 1998 year ends are exceptions the FY1999 10-K dates itself. Details, sensitivities and notes for 2010-2013: retro/README.md, "CVS".
 <!-- CVS notes end -->
 <!-- USB notes start -->
   USB (in progress)
