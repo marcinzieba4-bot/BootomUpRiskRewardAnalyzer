@@ -6460,6 +6460,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   ($2.28 from the FY2014 10-K), $2.39, $2.85, $3.17. Q4 2014 is adjusted by an 8-K of 2015-02-17 (`restated`, its full year too). Q3 2014's revenue holds $836M of gains: growth +21.9%, then
   -17.8%, as published. The 2015-2017 goals are three-year rates in two cases, so text only (`goals`). Dividend $0.17, $0.19 (2016-07-21), $0.24 (2017-07-20). Four era themes read (`theme_notes`), watch
   list empty. RICH 202, FAIR 5, CHEAP 1; no reading tried moves more than 11. The next range starts on 2018-01-01: test FY2017, read EV and CRYPTO. Details: retro/README.md, "BNY 2014-2017".
+  *2018-2021:* 209 dates (2018-01-05 to 2021-12-31), none refused; `gen_bny_2018.py`, `sens_bny_2018.py`. The 10-Ks print yearly EPS at GAAP only, so the company's figure comes from its Q4 releases and stays: $4.21,
+  $4.02, $4.01; FY2017 is $3.72 GAAP, then $3.57 from the investor day slides (a vintage of 2018-03-08, `tenk_published`). GAAP from FY2013 would move 53 classes. Q4 2019's revenue holds $790M of net gains: growth +19.2%, then
+  -19.6%, as published. Outlook words of 2018 and 2021 are text (`goals`, ended by a `closed` entry). Dividend $0.28 (2018-07-19), $0.31 (2019-07-17), $0.34 (2021-07-15). CRYPTO on the watch list from 2020-10-23, EV read.
+  RICH 110, CHEAP 98, FAIR 1. The next range starts on 2022-01-03: the Q4 2021 release drops the three servicing fee lines. Details: retro/README.md, "BNY 2018-2021".
 <!-- BNY notes end -->
 <!-- PNC notes start -->
   PNC (The PNC Financial Services Group, Inc., NYSE: PNC, CIK 713676), the hundred-and-ninetieth ticker, sits in `staging/retrospective/PNC` (2008-01-04 to
