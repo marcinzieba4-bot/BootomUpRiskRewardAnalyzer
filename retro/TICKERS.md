@@ -6539,6 +6539,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (rollover rule). FY17's $11.92 stays in with the tax charge (63.8% on the one-off test) and sets BEAR at -29.6% a year. Aducanumab (stopped, revived, approved), TECFIDERA's generics and Nightstar are `company_actions` text from the first
   company filing: no 8-K announced the stop of March 2019 or the approval of June 2021. Constant-currency growth in percent is `cc_pct`. EV and CRYPTO do not apply. 207 CHEAP, 2 RICH, all BUY: the multiple (7-20x) against a 18-21x median.
   The 2021 calls rest on the $24.80: the last four quarters' EPS moves 30 classes, the non-GAAP range 25 to 50, nearly all to RICH. No variant moves a class from October 2018 to January 2021.
+  2022-2026 (259 dates, none refused; `gen_biib_2022.py`, sources BI96-BI130; README "BIIB 2022-2026"): all twenty releases guide non-GAAP EPS only, so the last full year's GAAP EPS stands each year: $10.40, $20.87, $7.97, $11.18, $8.79.
+  FY22 holds the Samsung Bioepis and building gains net of a $917M settlement (127.8% on the one-off test; its gains alone would fail it). Revenues in dollars for 2022, words from 2023 (the latest quarter at constant currency carries
+  forward), "flat" (0%) and "flat to increasing 1%" in the second half of 2025. Reata, ADUHELM, LEQEMBI and Apellis are `company_actions` text. GENAI and GLP1 do not apply. 163 RICH, 87 CHEAP, 9 FAIR; last date RICH, AVOID.
+  The class turns on each 10-K's day with the anchor year (2022, 2024 and 2026 RICH; 2023 and most of 2025 CHEAP): non-GAAP ranges as EPS move 168 classes, leaving FY22 out 57. BIIB is complete for 2008-2026.
 <!-- BIIB notes end -->
 <!-- APA notes start -->
   APA (Apache Corporation, NYSE: APA, CIK 6769), the hundred-and-ninety-third ticker, sits in `staging/retrospective/APA` (2008-01-04 to
