@@ -1,0 +1,156 @@
+
+════════════════════════════════════════════════════════════════════════
+  GD  ·  General Dynamics Corporation  ·  $254.83  ·  RETROSPECTIVE as of 2025-02-07
+  Signal: ◎ ACCUMULATE   Ratio B: 0.91x   Adj gap: -0.31  [MODESTLY OVERVALUED]
+  Point-in-time: 10 sources, latest published 2025-02-07; latest print Q4 2024 (Jan 29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E net sales, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Business group               FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace                 $    12.9  $  12.9  $  14.1      +0.0      +1.2
+    +30.5% net sales in FY24
+  Marine Systems            $    16.4  $  16.4  $  17.9      +0.0      +1.5
+    +15.1% net sales in FY24
+  Combat Systems            $    10.3  $  10.3  $  11.3      +0.0      +1.0
+    +8.8% net sales in FY24
+  Technologies              $    15.0  $  15.0  $  16.4      +0.0      +1.4
+    +1.6% net sales in FY24
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    54.6  $  54.6  $  59.7      +0.0      +5.1
+  FY2025E = FY24 $47.72B × (1 + 14.3%: no FY25 revenue guide in numbers, Q4 2024 growth, applied to the year); split pro rata to FY24 net sales by segment (FY2024 10-K)
+  Q4 2024 (Jan 29): net sales $13.34B +14.3%; backlog -3.2%; operating earnings +10.5%;
+  operating margin 10.67% (-37.0bp); diluted EPS $4.15 vs $3.64 (+14.0%)
+  Total backlog $90.6B at the quarter's end against $93.6B a year earlier (-3.2%), aerospace $19.7B against $20.5B; 47 finished aircraft delivered against 39; operating earnings $1,423M against $1,288M
+  FY25: no EPS guide in numbers yet; no company-wide revenue guide; sales growth expected by group (FY2024 10-K, display only): Aerospace about $12.7B, Marine Systems about $15B, Combat Systems about $9.1B, Technologies about $13.5B
+
+  FY2025E EPS check:  $54.6B × 9.5% pre-tax × (1−16.7%) ÷ 0.277B  =  $15.62  (FY2025E: no EPS guide in numbers, FY24's $13.63 stands)
+  FY2027E BEAR check: $54.6B × 9.5% ÷ 0.267B  =  $16.21  (scenario $11.49)
+  FY2027E BULL check: $59.7B × 9.9% ÷ 0.267B  =  $18.47  (scenario $18.38)
+  Every 1pp of pre-tax margin ≈ $1.64 EPS ≈ $29/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Total backlog growth               -18.0%   ≥-7.0%    ≥3.0%   ≥44.0%     -3.2%  ◦ BASE  ██░░
+  Net sales growth                    +5.0%   ≥11.0%   ≥17.0%   ≥28.0%    +14.3%  ◦ BASE  ██░░
+  Operating earnings growth          -30.0%   ≥-7.0%   ≥17.0%   ≥67.0%    +10.5%  ◦ BASE  ██░░
+  Diluted EPS growth                 -19.0%   ≥-3.0%   ≥14.0%   ≥23.0%    +14.0%  ▲ BULL  ███░
+  Operating margin change           -540.0bp  ≥-260.0bp  ≥30.0bp  ≥260.0bp   -37.0bp  ◦ BASE  ██░░
+  Disruption theme: none with dated evidence   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   2.62 / 4.00  (back-solved from $255 + 15% hurdle)
+  SCA adjustment:    +0.16  ·  EPP-distance adj +0.00  →  Adj composite 2.31  →  Gap -0.31  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 net sales +12.9%, total backlog -3.2%, operating earnings +13.0%; Q4 operating margin 10.67% (-37.0bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.7x FY25E vs a 17.5x 10-yr median (66th percentile of its own range)  (-0.27 × 25%  =  -0.068)
+    +  Growth vs own history: no FY25 revenue guide in numbers, Q4 2024 growth +14.3% vs a 2.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY24 year-end cash and equivalents $1.697B, FY24 operating cash flow $4.112B, dividend $5.68 a year, common stock purchased $1,501M in 2024 (FY2024 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Total backlog growth                 -3.2%    -18.0%  -14.8%  Orders stop replacing sales
+  Net sales growth                    +14.3%     +5.0%   -9.3%  Program volume and deliveries slow
+  Operating earnings growth           +10.5%    -30.0%  -40.5%  Business-jet profits fall
+  Diluted EPS growth                  +14.0%    -19.0%  -33.0%  Interest and tax lines take the gains
+  Operating margin change            -37.0bp  -540.0bp  -503.0bp  Program margins slip, mix turns
+  Disruption theme: none with dated evidence    +2.0/4    +1.0/4  -1.0/4  A filing says that AI replaces the IT…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$208  (model)  /  $161 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: Backlog growth went from -3.1% (Q3 2024) to -3.2% (Q4 2024);
+  the bear case needs orders to stop replacing sales (net sales +14.3% now) while
+  program margins slip. The 10-K names politics, changed
+  priorities and threats to national security as what
+  moves defense spending; a class action of October
+  2023 on the pay of naval architects, dismissed in April
+  2024, is on appeal (FY2024 10-K).
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $13.63  (FY2025E: no EPS guide in numbers, FY24's $13.63 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2015 14.1x, 2016 14.4x, 2017 17.6x, 2018 13.2x, 2019 12.8x, 2020 9.7x, 2021 12.6x, 2022 16.8x, 2023 17.0x, 2024 18.3x, 2025 18.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $191/share
+  Current $255 vs Updated EPP $191:  +34%  moderate distance to floor
+  Bear $161 vs Updated EPP $191:  -16%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Total backlog growth                        -7.0       -3.8   BASE floor (vs -3 now)
+  Net sales growth                            11.0       -3.3   BASE floor (vs +14 now)
+  Operating earnings growth                   -7.0      -17.5   BASE floor (vs +10 now)
+  Diluted EPS growth                          -3.0      -17.0   BASE floor (vs +14 now)
+  Operating margin change                   -260.0     -223.0   BASE floor (vs -37 now)
+  Disruption theme: none with dated evidence             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $13.63 × (1+14.1%)² = $17.75
+  At 17x P/E (conservative):  $302/share
+  + Cumul. dividends (2yr):  +$11.70/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $302  (▲47 from $255)
+  Conservative total return:  +23% over 2yr  = +12%/yr
+
+  At 18.7x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2027E EPS of $14.30,
+  i.e. 2.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $247.01  –  $316.90  (at 11th pct of range)
+  Annual dividend:      $5.68/share  (yield 2.2%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 0.50
+  1-sigma range (1yr):  $208  –  $301  ($255 ± 18%)
+  2-sigma range (1yr):  $162  –  $348
+  ────────────────────────────────────────────────────────────
+  Bear $161 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  A defense and business-jet maker with a 0.5 beta: the stock is +1% off its January
+  low while Backlog growth went from -3.1% (Q3 2024) to -3.2% (Q4 2024).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       11.49  14.0x  $    161    15.5%      7.2%    +8.3pp  EPS -8.2%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct
+  BASE       18.38  17.5x  $    322    54.1%     25.1%   +29.0pp  EPS +16.1%/yr (Q4 net sales + margin + buyback); P/E at its 10-yr median
+  BULL       18.38  19.5x  $    358    25.6%     56.9%   -31.3pp  EPS +16.1%/yr (FY15-FY24 CAGR); P/E holds its 75th pct
+  XBULL      18.38  20.5x  $    377     4.8%     10.7%    -5.9pp  EPS +16.1%/yr (best 2-yr run FY15-FY24); P/E at its 90th pct
+
+  Proxy EV (2yr): $309  /  Market EV: $337  /  Current: $255
+  Conservative EV (2yr, ④): $302 + $11.70 divs = $314 total value
+  Downside (→ Bear $161): 36.8%   Upside (→ Bull $358): 40.5%   Ratio B 0.91x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $255 the market needs $337 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.62 against a model
+  read of 2.31: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.91x     +34%    -0.31  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.65x     +34%    +0.18  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.52x     +34%    -1.18  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.78x     +34%    -0.15  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.06x     +34%    -0.65  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.91x     +34%    -0.01  FAIRLY VALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.91x     +10%    -0.31  MODESTLY OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.91x     +34%    +0.17  FAIRLY VALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2025 print (late April) — the next read on backlog (-3.2% now) and the outlook
+  (2) Operating margin — -37.0bp in Q4 2024: program execution and the business-jet mix, what must hold if volume does not
+  (3) A FY25 EPS guide in numbers — none yet
+  (4) Gulfstream orders and deliveries — aerospace backlog $19.7B at the end of Q4 2024
+  (5) Capital return at 19x — common stock purchased $1,501M and dividends $1,529M in the year (Q4 2024 release): management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $191  |  ADD below ~$274  |  TRIM above $358
+════════════════════════════════════════════════════════════════════════
+

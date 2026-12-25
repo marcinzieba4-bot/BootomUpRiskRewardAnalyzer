@@ -10,6 +10,7 @@ revenue figure $1B; each group guide's words change; each dividend becomes $9.99
 The 2010-2013 dates: --start 2010-01-01 --end 2013-12-31 --from 2009-10-01 --to 2013-12-31.
 The 2014-2017 dates: --start 2014-01-06 --end 2017-12-31 --from 2013-10-01 --to 2017-12-31.
 The 2018-2021 dates: --start 2018-01-01 --end 2021-12-31 --from 2017-10-01 --to 2021-12-31.
+The 2022-2026 dates: --start 2022-01-03 --end 2026-12-18 --from 2021-10-01 --to 2026-12-18 (an operating margin guide rises one point).
 """
 import argparse
 import contextlib
@@ -70,6 +71,8 @@ def bump_guide(x):
     x["eps_guide"] = [round(v + 0.1, 2) for v in x["eps_guide"]]
     if "rev_guide_usd_b" in x:
         x["rev_guide_usd_b"] = [v + 1 for v in x["rev_guide_usd_b"]]
+    if "op_margin_guide" in x:
+        x["op_margin_guide"] = [v + 1 for v in x["op_margin_guide"]]
 
 
 def bump_actual(p):

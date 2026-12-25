@@ -2356,7 +2356,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "PRU": dict(eps_lo=0.01, eps_hi=0.02, text="PLANTED"),   # (PRU 2008-2009)
                # </PRU guide plant>
                # <GD guide plant>
-               "GD": dict(rev_guide_usd_b=[0.1, 0.2], eps_guide=[0.01, 0.02], eps_words="PLANTED", rev_words="PLANTED", note="PLANTED"),
+               "GD": dict(rev_guide_usd_b=[0.1, 0.2], eps_guide=[0.01, 0.02], eps_words="PLANTED", rev_words="PLANTED", note="PLANTED", op_margin_guide=[90.0, 90.0], op_margin_words="PLANTED"),
                # </GD guide plant>
                # <BAX guide plant>
                "BAX": dict(eps_guide_note="PLANTED", eps_quote="PLANTED", rev_guide_cc=[-50, -40], rev_quote="PLANTED", q_guide_cc=[-50, -40],
@@ -11060,7 +11060,7 @@ try:
                              "groups_basis": "PLANTED"}
         v.update(vt, company="PLANTED", exchange="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED", fy_label="FY99", litigation="PLANTED",
                  kind="PLANTED", key_head="PLANTED",
-                 theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")},
+                 theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")},
                  pe_window_start="2099-01-01", prev_fy_op_margin_note="PLANTED", cash_b=99.0, cash_label="PLANTED", cash_words="PLANTED", ocf_b=99.0,
                  cash_return_text="PLANTED", revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
         for y in range(int(cutoff[:4]) - 1, int(cutoff[:4]) + 3):

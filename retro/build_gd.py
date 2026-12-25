@@ -40,15 +40,22 @@ revenue standard of 2017. CSRA, bought on 2018-04-03, is in net sales from the Q
 years states an EPS or revenue figure for the year ahead, so the last full year's EPS stands on every date. The four groups become five segments with the
 Q2 2018 release and four with the Q4 2020 one. EV and CRYPTO go live and are out of scope.
 
+2022-2026 (retro/README.md, "GD 2022-2026"): the last full year's EPS stands until the Q1 2026 10-Q, the first filing since July 2017 with an EPS range. The
+Q3 2026 10-Q states revenue, operating margin and EPS for the year: BASE then takes the revenue range against the last full year (the PFE rule) and method
+r2's guided margin step ('op_margin_guide', a margin stated as around is a number: the PH and LMT rules), which the margin signal shows. From FY2021 the 10-Ks
+hold three years, not five. GENAI's scope names IT services, one line of the Technologies segment: each vintage in force has its reading from the 10-K, and no
+filing speaks of a substitute, so no theme evidence is filed. GLP1 is out of scope.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first
-trading day after it. Every release was filed on a Wednesday, before the open or during the session; that of Q4 2016 on
-Friday 2017-01-27, before the open, so its week keeps that day.
+trading day after it. Every release was filed on a Wednesday, before the open or during the session; those of Q4 2016, Q3 2025 and Q3 2026 on
+Friday 2017-01-27, 2025-10-24 and 2026-10-30, before the open, so those weeks keep that day.
 
 Usage
   python3 retro/build_gd.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_gd.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_gd.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_gd.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
+  python3 retro/build_gd.py --weekly 2022-01-03 2026-12-18      # 259 dates, 2022-01-07 .. 2026-12-18
   python3 retro/build_gd.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GD/20*/ --no-index
 """
@@ -78,14 +85,16 @@ RULE_T_UNITS = {"backlog": 1, "sales": 1, "op_earnings": 1, "eps": 1, "op_margin
 RULE_T_RAW = {"backlog": "backlog_m", "sales": "sales_m", "op_earnings": "op_m", "eps": "eps"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "backlog_pct", "op_pct", "op_margin", "op_margin_bp",
               "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "next_print", "cash_return_text", "note", "fy_actual", "eps_reported", "eps_prior_reported"}
-GUIDE_KEYS = {"fy", "published", "source", "doc", "rev_guide_usd_b", "rev_words", "eps_guide", "eps_words", "note"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "rev_guide_usd_b", "rev_words", "eps_guide", "eps_words", "note", "op_margin_guide", "op_margin_words"}
 GROUP_KEYS = {"fy", "published", "source", "doc", "words", "quotes"}
 OFFSHORE_SCOPE = "offshore delivery taking share in Western consulting, systems integration and outsourcing"
 CLOUD_SCOPE = "public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing"
 LATER_SCOPES = {"ECOMMERCE": "e-commerce displacing physical retail, malls, grocery and distribution", "STREAMING": "streaming displacing linear television and pay-TV bundles",
                 "ENERGY_TRANSITION": "decarbonisation stranding oil, gas and coal reserves and refining",
                 "EV": "battery-electric vehicles displacing combustion engines, their parts suppliers and fuel retail",
-                "CRYPTO": "crypto assets displacing payment networks, banks and exchanges"}      # live from 2015 on; the taxonomy's scopes
+                "CRYPTO": "crypto assets displacing payment networks, banks and exchanges",
+                "GENAI": "generative AI substituting software seats, IT services, professional information, search and education content",
+                "GLP1": "GLP-1 obesity drugs reducing demand for snacks, beverages and sleep-apnea, diabetes and heart devices"}      # live from 2015 on; the taxonomy's scopes
 
 
 def eps_rng(lo, hi):
@@ -236,8 +245,13 @@ def build(as_of, facts, raw, spx, engine, out):
     if ggs:                                            # display only: the filings give the four groups and no total
         gg = ggs[-1]
         guide_text += f"; sales growth expected by group ({gg['doc']}, {'older than the EPS guide, ' if ge and ge['published'] > gg['published'] else ''}display only): " + ", ".join(f"{k} {v}" for k, v in gg["words"].items())
-    margin_guided = False                          # no margin guide in numbers for the company: no guided step
-    fy_margin_base = h["prev_fy_op_margin"]
+    gm = stated("op_margin_guide")                 # the company's operating margin for the year in numbers: method r2's guided step (first in 2026)
+    margin_guided = gm is not None
+    fy_margin_base = round(sum(gm["op_margin_guide"]) / 2, 3) if gm else h["prev_fy_op_margin"]
+    margin_comment = (f"True: the {fy_now} operating margin guide, {fy_margin_base:.2f}% against {h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%: method r2's guided step, which the signal uses too" if gm else
+                      "False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change")
+    if gm:
+        guide_text += f"; {gm['op_margin_words']} ({gm['doc']}), a step of {(fy_margin_base - h['prev_fy_op_margin']) * 100:+.0f}bp on {h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%"
 
     d_ = [d for d in facts["dividends"] if d["published"] <= as_of][-1]
     dividend, dividend_note, dividend_src = round(d_["quarterly"] * 4, 4), d_["note"], d_["source"]
@@ -286,6 +300,10 @@ def build(as_of, facts, raw, spx, engine, out):
         reading = f"{', '.join(named[:-1])} and {named[-1]}, none of them to defense systems, ships or business jets ({'; '.join(reads)})"
     theme_summary = reading + ", so no theme in scope has dated evidence"
     why = h["why"] + "; " + reading + ", so no disruption theme in scope is live"
+    if "GENAI" in live:                                # its scope names one line the group sells: read, and no filing gives evidence
+        sig_name, trigger = "Disruption theme: none with dated evidence", "A filing says that AI replaces the IT services it sells"
+        theme_summary = reading + ", so no live theme has dated evidence"
+        why = h["why"] + "; " + reading + ", so no disruption theme has dated evidence"
     cat3 = f"(3) {fy_now} EPS guide {eps_fig} ({ge['doc']}): the company's own read of the year" if ge else f"(3) A {fy_now} EPS guide in numbers — none yet"
     cat4 = (f"(4) {fy_now} revenues {rev_fig} ({gr['doc']}): the four groups in one number" if gr else
             f"(4) Gulfstream orders and deliveries — aerospace backlog ${latest['raw']['aero_backlog_m'] / 1000:.1f}B at the end of {latest['quarter']}")
@@ -372,7 +390,7 @@ CHECK_PRETAX_MARGIN = {h["prev_fy_pretax_margin"]}   # {h["prev_fy_pretax_margin
 TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
-MARGIN_SIGNAL_NAME = "Operating margin change"
+MARGIN_SIGNAL_NAME = "{"Guided operating margin step" if margin_guided else "Operating margin change"}"
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} guide ──
 LATEST          = {R({k: latest.get(k) for k in latest_keys})}
@@ -382,7 +400,7 @@ EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_kind}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = {margin_guided}   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
+MARGIN_GUIDED   = {margin_guided}   # {margin_comment}
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {fy_rev_b:.2f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
