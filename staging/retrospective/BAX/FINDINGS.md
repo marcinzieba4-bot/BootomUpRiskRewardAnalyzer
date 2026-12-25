@@ -289,3 +289,130 @@ All 209 dates have 1-, 2- and 3-year outcomes. "Call held" means for CHEAP that 
 - **Across the two ranges after the separation the errors have opposite signs.** RICH on a depressed anchor missed a rise in 2016; CHEAP on an inflated median missed a fall from 2019. Both come from one seam in the accounts. A hypothesis to test on other spin-offs, not a rule:
   until the window holds only days priced on the basis of the EPS, the class says more about the seam than about the share.
 - One stock, one restatement, one pandemic and one large purchase: hypotheses only. Overlapping weekly dates are far fewer than 209 independent cases.
+
+# BAX 2022-2026: hindsight findings (labels, never inputs)
+
+Written the same way, after the 259 models, the README part and the firewall result were committed and pushed. Tables: `python3 retro/generators/bax/findings_tables.py 2022,2023,2024,2025,2026`.
+Prices to 2026-12-24. 155 dates (to 2024-12-20) have a 2-year outcome, 103 a 3-year one, 207 a 1-year one. The windows of the others are still open. "Call held" means that a CHEAP date cleared the hurdle or beat SPY.
+
+**Summary. Every call failed.** All 155 scored dates were CHEAP and BUY; none cleared the hurdle, none beat SPY, and the best date gained 1.6%. The median date lost 35.7% and trailed SPY by 77.1 points; the best still trailed it by 32.9.
+All 155 landed in the BEAR scenario. Over three years the median of the 103 dates is -51.7%.
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2022-01-07 to 2022-12-30) | 52 | -41.5% | -52.6% to -24.6% | 0 | 0 | -40.7% | 0 |
+| latest print Q3 FY21 (2022-01-07 to 2022-02-11) | 6 | -51.8% | -52.6% to -50.7% | 0 | 0 | -53.0% | 0 |
+| latest print Q4 FY21 (2022-02-18 to 2022-04-22) | 10 | -44.2% | -48.3% to -40.4% | 0 | 0 | -48.4% | 0 |
+| latest print Q1 FY22 (2022-04-29 to 2022-07-22) | 13 | -46.0% | -52.4% to -39.5% | 0 | 0 | -43.2% | 0 |
+| latest print Q2 FY22 (2022-07-29 to 2022-10-21) | 13 | -30.2% | -36.9% to -25.2% | 0 | 0 | -34.6% | 0 |
+| latest print Q3 FY22 (2022-10-28 to 2022-12-30) | 10 | -35.0% | -39.5% to -24.6% | 0 | 0 | -28.5% | 0 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -62.3% to -45.5%
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2023-01-06 to 2023-12-29) | 52 | -29.4% | -46.5% to +1.6% | 0 | 0 | -20.2% | 0 |
+| latest print Q3 FY22 (2023-01-06 to 2023-02-03) | 5 | -27.1% | -34.2% to -22.5% | 0 | 0 | -20.9% | 0 |
+| latest print Q4 FY22 (2023-02-10 to 2023-04-21) | 11 | -11.7% | -32.4% to +1.6% | 0 | 0 | -11.9% | 0 |
+| latest print Q1 FY23 (2023-04-28 to 2023-07-21) | 13 | -29.1% | -39.6% to -20.0% | 0 | 0 | -26.1% | 0 |
+| latest print Q2 FY23 (2023-07-28 to 2023-10-27) | 14 | -34.6% | -44.4% to -22.2% | 0 | 0 | -19.1% | 0 |
+| latest print Q3 FY23 (2023-11-03 to 2023-12-29) | 9 | -44.7% | -46.5% to -40.3% | 0 | 0 | -23.5% | 0 |
+
+3y (51 dates with one): 0 of 52 cleared, 0 beat SPY; range -58.3% to -13.8%
+
+## 2024 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2024-01-05 to 2024-12-20) | 51 | -38.3% | -59.6% to -10.8% | 0 | 0 | -40.5% | 0 |
+| latest print Q3 FY23 (2024-01-05 to 2024-02-02) | 5 | -45.2% | -45.7% to -43.9% | 0 | 0 | -32.1% | 0 |
+| latest print Q4 FY23 (2024-02-09 to 2024-04-26) | 12 | -51.6% | -59.6% to -41.1% | 0 | 0 | -41.3% | 0 |
+| latest print Q1 FY24 (2024-05-03 to 2024-08-02) | 14 | -35.3% | -49.9% to -23.0% | 0 | 0 | -37.5% | 0 |
+| latest print Q2 FY24 (2024-08-07 to 2024-11-01) | 13 | -31.4% | -38.9% to -22.0% | 0 | 0 | -44.1% | 0 |
+| latest print Q3 FY24 (2024-11-08 to 2024-12-20) | 7 | -17.0% | -23.5% to -10.8% | 0 | 0 | -33.8% | 0 |
+
+3y: none yet
+
+## 2025 and 2026 (104 dates without a 2-year outcome)
+
+- One year on, the 52 dates of 2024-12-27 to 2025-12-19 returned a median of -26.6%. Eight of them beat SPY, all from 2025-10-31 on, when the share stood at about $18-20.
+- Six months on, 24 of the 25 dates of January to June 2026 beat SPY, with a median of +35.2%. It is too early to score them.
+- The last date, 2026-12-18, is CHEAP and BUY at $25.75.
+
+## What the labels suggest for 2022-2026 (hypotheses only)
+
+- **An old anchor made the failure certain to repeat, but was not its only cause.** The 89 dates on fiscal 2021's EPS returned a median of -35.8%, and the 66 dates on a range the company had just given -34.9%. The guided earnings were also too high: $2.91-3.01 in February 2022 became a
+  loss by October.
+- **The one-off rule removed every bad year from the model's sight.** Four years in a row were left out for impairments and other charges, so BEAR never got worse than -44.6% a year and the median multiple stayed at 39-42 times. For a hypothesis on other tickers: when the anchor is
+  more than two years old, or when three years in a row are out, the date may deserve "no verdict" rather than a class.
+- **Fiscal 2023 at $0.36 would have read RICH from February 2025.** Over one year 36 of the 44 dates from 2025-02-21 to 12-19 trailed SPY, so RICH would have looked right in 2025; over the first half of 2026 it would have looked wrong on 24 of 25. No case for changing the rule.
+- **The adjusted gap ranked nothing.** Above +1.5 (65 dates) a median of -41.5%, from +1.0 to +1.5 -31.4%, from +0.5 to +1.0 -41.1%, below +0.5 (13 dates) -29.1%.
+- **A price further under the floor was not safer.** All 91 dates more than 25% below it failed too, while the floor stood at 33-35 times an EPS that no longer existed.
+- **The company said it first.** The guided loss, the end of GAAP ranges and the dividend cuts are in the models as quotations and move no score.
+- One stock, one large purchase and its impairments: hypotheses only. Overlapping weekly dates are far fewer than 155 independent cases.
+
+# BAX across 2008-2026: hindsight (labels, never inputs)
+
+990 weekly dates, 2008-01-04 to 2026-12-18; 886 have a 2-year outcome. Numbers: `python3 retro/tools/all_years_summary.py BAX`; `--check` proves that the tables below match the archive.
+"The same call on every date" is the share that would be right if every scored date had carried that label.
+
+**Summary. The labels did worse than one label for all.** 211 of 886 calls were right (24%). CHEAP was right on 26% of its dates, while CHEAP on every date would have been right on 36%. RICH was right on 3 of 106. The share that was labelled RICH returned a median of +55.6%, the one labelled CHEAP +4.2%.
+
+## By label, by year, and by tier, panic floor and EPS
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 736 | 195 (26%) | 36% | +4.2% | -28.9 | 22% |
+| FAIR | 44 | 13 (30%) | 28% | +12.9% | -0.4 | 48% |
+| RICH | 106 | 3 (3%) | 64% | +55.6% | +26.9 | 96% |
+| All | 886 | 211 (24%) |  | +8.0% | -19.7 | 32% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 50.16-71.15 | 43/7/2 | -11.4% | -18.1 | 0 | 13 of 52 |
+| 2009 | 47.56-60.20 | 53/0/0 | +3.9% | -28.1 | 0 | 0 of 53 |
+| 2010 | 40.67-61.57 | 52/0/0 | +29.0% | +1.6 | 19 | 33 of 52 |
+| 2011 | 47.72-61.79 | 52/0/0 | +33.9% | -4.5 | 30 | 33 of 52 |
+| 2012 | 49.30-68.81 | 52/0/0 | +29.2% | -11.8 | 22 | 22 of 52 |
+| 2013 | 65.01-74.04 | 50/1/2 | +5.3% | -27.3 | 0 | 2 of 53 |
+| 2014 | 66.49-76.65 | 40/1/10 | +15.6% | +2.1 | 1 | 25 of 51 |
+| 2015 | 33.21-73.31 | 17/0/36 | +60.7% | +36.9 | 47 | 17 of 53 |
+| 2016 | 35.10-48.59 | 0/0/52 | +62.2% | +28.7 | 52 | 0 of 52 |
+| 2017 | 45.52-65.49 | 31/17/4 | +40.4% | +16.6 | 42 | 40 of 52 |
+| 2018 | 62.90-77.69 | 48/4/0 | +22.2% | +0.4 | 9 | 26 of 52 |
+| 2019 | 66.50-89.78 | 52/0/0 | +4.8% | -45.8 | 0 | 0 of 52 |
+| 2020 | 75.97-93.14 | 39/14/0 | -21.9% | -46.9 | 0 | 0 of 53 |
+| 2021 | 73.97-87.87 | 52/0/0 | -46.8% | -50.2 | 0 | 0 of 52 |
+| 2022 | 49.71-87.45 | 52/0/0 | -41.5% | -77.7 | 0 | 0 of 52 |
+| 2023 | 31.84-48.56 | 52/0/0 | -29.8% | -77.3 | 0 | 0 of 52 |
+| 2024 | 29.50-43.77 | 51/0/0 | -38.3% | -76.9 | 0 | 0 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 723 | +4.7% | -28.9 | 22% |
+| tier ACCUMULATE | 59 | -0.9% | -20.2 | 42% |
+| tier WATCHLIST | 16 | +16.6% | +5.3 | 81% |
+| tier AVOID | 88 | +58.8% | +30.5 | 99% |
+| price below the EPP floor | 509 | -1.7% | -42.1 | 18% |
+| price above the EPP floor | 377 | +20.7% | +1.1 | 51% |
+| CHEAP on the highest EPS of the history | 393 | +7.6% | -17.6 | 21% |
+| CHEAP on a lower EPS | 343 | -8.9% | -47.2 | 24% |
+| label holds in every robustness variant | 664 | +8.8% | -21.6 | 29% |
+| label changes in some variant | 222 | +6.3% | -11.4 | 43% |
+
+## What the whole series suggests (hypotheses only)
+
+- **Two eras.** Before the separation of July 2015 the labels were ordinary: a steady business at 11-20 times earnings, CHEAP nearly throughout, right in 2010-2012 and wrong when SPY rose faster. After it nearly every class follows a break in the accounts: RICH on one depressed year in 2015-2016
+  (the share rose about 60%), CHEAP on an inflated median from 2018, CHEAP on an ageing EPS from late 2022.
+- **From 2019-01-04 to 2024-12-20 not one of 312 calls was right.** The longest failure of the series has three causes one after the other: the median (to January 2021), a purchase paid for at the top (2021-2022) and an anchor that no longer described the company (from October 2022).
+- **The panic floor worked against the reader.** The 509 dates below it returned a median of -1.7% and 18% beat SPY; the 377 above it +20.7% and 51%. Below-floor dates did beat SPY in 2010-2012, 2015 and 2018, and never from 2019 on.
+- **Within a year the price ranked well, across years it did not.** A lower entry price went with a better return in 14 of 17 years, and the P/E percentile, the EPP gap and Ratio B had the right sign in 12 or 13. Across all dates the last three have the wrong sign, because the level of the multiple changed
+  with the accounts and not with the share. The proxy composite had the wrong sign in 11 of 17 years.
+- **Agreement among the robustness variants meant nothing.** Labels that held in every variant were right on 20% of dates, those that changed on 36%. The variants move the inputs around the anchor, not the anchor.
+- **For the live model, to be tested on other tickers first:** flag a date when its EPS anchor is more than two years old, when several years in a row are left out, or when the window mixes prices and earnings of different companies. In this series those flags would have covered most of the failures after 2015.
+  Whether they would also have removed good calls elsewhere is not known.
+- One stock over 19 years. Weekly dates overlap: 886 scored dates hold about eight separate two-year periods.
