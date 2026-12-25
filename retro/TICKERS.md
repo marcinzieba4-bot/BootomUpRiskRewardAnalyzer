@@ -6444,7 +6444,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   PNC (in progress)
 <!-- PNC notes end -->
 <!-- EBAY notes start -->
-  EBAY (in progress)
+  EBAY (eBay Inc., Nasdaq: EBAY, CIK 1065088), the hundred-and-ninety-first ticker, sits in `staging/retrospective/EBAY` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
+  full-data batch on the INTU machinery (`build_ebay.py`, `ebay_engine.py.tmpl`, `retro/generators/ebay/`). Listed 1998-09-24; calendar years. Prices as traded: Yahoo matches 157 of 160
+  quarterly highs and lows the 10-Ks print; splits 1999, 2000, 2003 and 2005; a later factor is undone. EPS is GAAP diluted before accounting changes. FY2007 is out ("ex-FY07") after the
+  $1.39 billion impairment of Skype's goodwill; 1997-2001 stay in at cents a share, so the ten-year median multiple is 63-84x. Current-FY EPS is the fiscal-year GAAP range's midpoint;
+  January 2008 runs on $0.20 (the range with the impairment), and 2009 on FY2008's $1.36 (no yearly range). BASE takes the next quarter's revenue range; the guided operating margin
+  steps like with like (impairment out). Signals: revenue, merchandise volume, gross margin, operating expenses, operating margin, by rule T over 1997-2006. No dividend,
+  DURABLE, empty watch list. CHEAP 102, RICH 3 (January 2008), BUY on all 105. The sale of Skype (November 2009) is text; test its gain in FY2009. README, "EBAY".
 <!-- EBAY notes end -->
 <!-- BIIB notes start -->
   BIIB (in progress)
