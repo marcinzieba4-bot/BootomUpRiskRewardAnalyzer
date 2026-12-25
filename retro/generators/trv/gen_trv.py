@@ -266,7 +266,7 @@ def main():
         for q in (act, comp[sid], sur):
             f.quote(q)
         assert "cyclical" not in f.flat.lower(), (sid, "the 10-K calls something cyclical: read it before DURABLE")
-        v = {"published": pub(sid), "sources": [sid], "company": "The Travelers Companies, Inc.", "exchange": "NYSE", "business_line": BL, "fy_label": lbl,
+        v = {"published": pub(sid), "sources": [sid, "TV5", "TV4"], "company": "The Travelers Companies, Inc.", "exchange": "NYSE", "business_line": BL, "fy_label": lbl,
              "eps_normalized": {str(yy): T[s]["eps"][yy] for yy, s in es.items()}, "eps_sources": {str(yy): s for yy, s in es.items()}, "eps_excluded": {},
              "eps_first_excluded": {"2004": ex04}, "normalization": base,
              "revenue_usd_b": {str(yy): round(T[s]["rev5"][yy] / 1000, 3) for yy, s in es.items()},
@@ -374,7 +374,7 @@ def main():
         cat = f.quote(re.search(r"Catastrophe losses of .*", cat).group(0).rstrip(" ;"))
         doc = f"Q{next(r[2] for r in RELEASES if r[0] == sid)} {next(r[1] for r in RELEASES if r[0] == sid)} release"
         guides.append({"fy": fy, "published": pub(sid), "source": sid, "doc": doc, "eps_guide_operating": [lo, hi],
-                       "eps_guide_operating_note": "operating income per diluted share, which also removes net realized investment gains and losses, so no field",
+                       "eps_guide_operating_note": "it also removes net realized investment gains and losses, so no field",
                        "quotes": [s, cat], "note": f"operating income of ${lo:.2f}-{hi:.2f} a diluted share ({doc}), assuming '{cat}' and no further prior year reserve development; no figure on the GAAP basis"})
         assert re.search(r"No (additional )?prior year reserve development, favorable or unfavorable", f.flat), (sid, "the reserve assumption")
         CHECK[f.file].append(re.search(r"No (additional )?prior year reserve development, favorable or unfavorable", f.flat).group(0))

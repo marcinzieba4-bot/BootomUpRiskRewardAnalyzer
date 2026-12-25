@@ -140,7 +140,9 @@
   {
    "published": "2007-02-26",
    "sources": [
-    "TV6"
+    "TV6",
+    "TV5",
+    "TV4"
    ],
    "company": "The Travelers Companies, Inc.",
    "exchange": "NYSE",
@@ -224,7 +226,9 @@
   {
    "published": "2008-02-22",
    "sources": [
-    "TV11"
+    "TV11",
+    "TV5",
+    "TV4"
    ],
    "company": "The Travelers Companies, Inc.",
    "exchange": "NYSE",
@@ -313,7 +317,9 @@
   {
    "published": "2009-02-19",
    "sources": [
-    "TV16"
+    "TV16",
+    "TV5",
+    "TV4"
    ],
    "company": "The Travelers Companies, Inc.",
    "exchange": "NYSE",
@@ -1106,7 +1112,7 @@
     5.8,
     6.05
    ],
-   "eps_guide_operating_note": "operating income per diluted share, which also removes net realized investment gains and losses, so no field",
+   "eps_guide_operating_note": "it also removes net realized investment gains and losses, so no field",
    "quotes": [
     "Travelers is increasing its 2007 operating income per diluted share guidance to a range of $5.80 to $6.05, compared to the previously announced range of $5.60 to $5.85.",
     "Catastrophe losses of $530 million pre-tax and $355 million after-tax, for the full year"
@@ -1122,7 +1128,7 @@
     6.52,
     6.62
    ],
-   "eps_guide_operating_note": "operating income per diluted share, which also removes net realized investment gains and losses, so no field",
+   "eps_guide_operating_note": "it also removes net realized investment gains and losses, so no field",
    "quotes": [
     "Travelers is increasing its full year 2007 operating income per diluted share guidance to a range of $6.52 to $6.62, compared to the previously announced range of $5.80 to $6.05.",
     "Catastrophe losses of $90 million pre-tax and $57 million after-tax, for the remainder of 2007"
@@ -1138,7 +1144,7 @@
     5.4,
     5.75
    ],
-   "eps_guide_operating_note": "operating income per diluted share, which also removes net realized investment gains and losses, so no field",
+   "eps_guide_operating_note": "it also removes net realized investment gains and losses, so no field",
    "quotes": [
     "Travelers expects 2008 operating income per diluted share in the range of $5.40 to $5.75.",
     "Catastrophe losses of $525 million pre-tax and $340 million after-tax, or $0.55 per diluted share"
@@ -1154,7 +1160,7 @@
     5.55,
     5.85
    ],
-   "eps_guide_operating_note": "operating income per diluted share, which also removes net realized investment gains and losses, so no field",
+   "eps_guide_operating_note": "it also removes net realized investment gains and losses, so no field",
    "quotes": [
     "Travelers is revising its full year 2008 operating income per diluted share to a range of $5.55 to $5.85, compared with the previously announced guidance range of $5.40 to $5.75.",
     "Catastrophe losses of $525 million pre-tax and $340 million after-tax, or $0.56 per diluted share, for the full year"
@@ -1170,7 +1176,7 @@
     5.55,
     5.85
    ],
-   "eps_guide_operating_note": "operating income per diluted share, which also removes net realized investment gains and losses, so no field",
+   "eps_guide_operating_note": "it also removes net realized investment gains and losses, so no field",
    "quotes": [
     "Travelers continues to expect its full year 2008 operating income per diluted share will be in a range of $5.55 to $5.85, unchanged from the previously announced guidance range.",
     "Catastrophe losses of $785 million pre-tax and $510 million after-tax, or $0.84 per diluted share, for the full year which incorporates actual experience of the first half of 2008 and the original estimates for the remainder of the year"
@@ -1186,7 +1192,7 @@
     4.9,
     5.1
    ],
-   "eps_guide_operating_note": "operating income per diluted share, which also removes net realized investment gains and losses, so no field",
+   "eps_guide_operating_note": "it also removes net realized investment gains and losses, so no field",
    "quotes": [
     "Travelers is revising its range of full year 2008 operating income per diluted share to a range of $4.90 to $5.10, compared with the previously announced guidance range of $5.55 to $5.85.",
     "Catastrophe losses of $1.585 billion pre-tax and $1.035 billion after-tax, or $1.70 per diluted share, for the full year which incorporates actual experience of the first nine months of 2008 and $60 million after-tax for the remainder of the year"
@@ -1202,7 +1208,7 @@
     4.5,
     4.9
    ],
-   "eps_guide_operating_note": "operating income per diluted share, which also removes net realized investment gains and losses, so no field",
+   "eps_guide_operating_note": "it also removes net realized investment gains and losses, so no field",
    "quotes": [
     "Travelers expects 2009 operating income per diluted share in the range of $4.50 to $4.90.",
     "Catastrophe losses of $552 million pre-tax and $360 million after-tax, or $0.62 per diluted share"
@@ -1218,7 +1224,7 @@
     4.5,
     4.9
    ],
-   "eps_guide_operating_note": "operating income per diluted share, which also removes net realized investment gains and losses, so no field",
+   "eps_guide_operating_note": "it also removes net realized investment gains and losses, so no field",
    "quotes": [
     "Travelers continues to expect that its full year 2009 operating income per diluted share will be in the range of $4.50 to $4.90, unchanged from the previously announced guidance range.",
     "Catastrophe losses of $552 million pre-tax and $360 million after-tax, or $0.62 per diluted share for the full year"
@@ -1234,7 +1240,7 @@
     4.8,
     5.05
    ],
-   "eps_guide_operating_note": "operating income per diluted share, which also removes net realized investment gains and losses, so no field",
+   "eps_guide_operating_note": "it also removes net realized investment gains and losses, so no field",
    "quotes": [
     "Travelers expects that its full year 2009 operating income per diluted share will be in the range of $4.80 to $5.05, as compared to the previously announced range of $4.55 to $4.95.",
     "Catastrophe losses of $630 million pre-tax and $410 million after-tax, or $0.73 per diluted share for the full year"
@@ -1250,7 +1256,7 @@
     5.3,
     5.5
    ],
-   "eps_guide_operating_note": "operating income per diluted share, which also removes net realized investment gains and losses, so no field",
+   "eps_guide_operating_note": "it also removes net realized investment gains and losses, so no field",
    "quotes": [
     "Travelers expects that its full year 2009 operating income per diluted share will be in the range of $5.30 to $5.50, as compared to the previously announced range of $4.80 to $5.05.",
     "Catastrophe losses of $570 million pre-tax and $370 million after-tax, or $0.65 per diluted share, for the full year which incorporates actual experience for the first nine months of 2009 and $129 million pre-tax and $83 million after-tax, or $0.15 per diluted share for the remainder of the year"
