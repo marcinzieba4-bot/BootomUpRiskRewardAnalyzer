@@ -11,30 +11,14 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
-| PRU |
-| 2008-2009 |
-| session_01XUZFMmbWMj78qHg6uHkHP1 |
-| GD |
-| 2008-2009 |
-| session_01XUZFMmKUTZ1ob3dGQAaW3n |
-| BAX |
-| 2008-2009 |
-| session_01XUZFMmautw5R6xiyrwEVPv |
-| GLW |
-| 2008-2009 |
-| session_01XUZFMjDYhvjmch6eaqpEke |
-| AMAT |
-| 2008-2009 |
-| session_01XUZFMjgB6w19oK4ycRXZYZ |
-| STT |
-| 2008-2009 |
-| session_01XUZFMis9sPZ3zUvUX22yyk |
-| TJX |
-| 2008-2009 |
-| session_01XUZFMi41TPgTEYRdikbZkK |
-| ALL |
-| 2008-2009 |
-| session_01XUZFMjD4gxDRPd3HVyqHVx |
+| PRU | 2008-2009 | session_01XUZFMmbWMj78qHg6uHkHP1 | 12-25 20:49 | running |
+| GD | 2008-2009 | session_01XUZFMmKUTZ1ob3dGQAaW3n | 12-25 20:49 | running |
+| BAX | 2008-2009 | session_01XUZFMmautw5R6xiyrwEVPv | 12-25 20:49 | running |
+| GLW | 2008-2009 | session_01XUZFMjDYhvjmch6eaqpEke | 12-25 20:49 | running |
+| AMAT | 2008-2009 | session_01XUZFMjgB6w19oK4ycRXZYZ | 12-25 20:49 | running |
+| STT | 2008-2009 | session_01XUZFMis9sPZ3zUvUX22yyk | 12-25 20:49 | running |
+| TJX | 2008-2009 | session_01XUZFMi41TPgTEYRdikbZkK | 12-25 20:49 | running |
+| ALL | 2008-2009 | session_01XUZFMjD4gxDRPd3HVyqHVx | 12-25 20:49 | merged: 105 dates, CHEAP 105, BUY 105 (FY2008 a loss and out, FY07's $7.77 stands for all of 2009: the label does not discriminate; a three-year P/E window 16 classes; FY2008 at the company's $3.22 6; operating income basis 4) |
 
 ## Decisions given to sessions
 
