@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  APA  ·  Apache Corporation  ·  $111.57  ·  RETROSPECTIVE as of 2012-02-24
+  Signal: ◉ BUY   Ratio B: 0.31x   Adj gap: +0.97  [UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2012-02-24; latest print Q4 2011 (Feb 16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenue, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2012E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oil                           $ 15.80  $15.80  $24.02    +0.00    +8.22
+    +48.5% revenue in FY10
+  Natural gas                   $  5.00  $ 5.00  $ 7.60    +0.00    +2.60
+    +20.8% revenue in FY10
+  Natural gas liquids           $  0.49  $ 0.49  $ 0.74    +0.00    +0.25
+    +141.4% revenue in FY10
+  Other revenues                $ -0.16  $-0.16  $-0.24    +0.00    -0.08
+    -322.0% revenue in FY10
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 21.13  $21.13  $32.12    +0.00   +10.99
+  FY2012E = FY11 $16.888B × (1 + 25.1%: the Q4 2011 revenue growth (no revenue guide), YoY, applied to the year (no FY12 revenue guide)); split pro rata to FY10 revenues by product (FY2010 10-K)
+  Q4 2011 (Feb 16): revenue $4.297B +25.1% YoY; production +4.2%; lease operating expense $9.43 a Boe (-1.0%);
+  pre-tax margin 45.17% (+824.6bp); EPS $2.98 vs $1.77 (+68.4%)
+  Revenue: revenues $4,297M vs $3,434M a year earlier; production 759.3 thousand Boe a day vs 728.7; lease operating expenses $659M, $9.43 a Boe vs $9.53; GAAP diluted EPS $2.98 vs $1.77; diluted shares 400M; shown only: the company's 'adjusted earnings' of $2.94 a diluted share vs $2.19, which leave out foreign currency effects on deferred taxes in both quarters
+  FY12 outlook (Q4 2011 release, 2012-02-16, display only): 'Based on our current capital program, we anticipate production will increase in the range of 7-13 percent in 2012.' — a volume, no input of method r2 (the XOM production rule); BASE takes Q4 2011 revenue growth; deals (2012-01-23, text only): pending, in no figure: 'it has agreed to acquire Cordillera Energy Partners III LLC' 'for $2.85 billion.'; Apache 'will issue an aggregate of 6,272,667 shares of common stock to the members of Cordillera Energy Partners III LLC at the closing of the acquisition.'
+
+  FY2012E EPS check:  $21.130B × 47.9% pre-tax × (1−43.4%) ÷ 0.400B  =  $14.34  (FY2012E: no EPS guide in numbers, FY11's $11.47 (GAAP) stands)
+  FY2014E BEAR check: $21.130B × 47.9% ÷ 0.424B  =  $13.52  (scenario $10.89)
+  FY2014E BULL check: $32.120B × 48.3% ÷ 0.424B  =  $20.72  (scenario $17.31)
+  Every 1pp of pre-tax margin ≈ $0.299 EPS ≈ $2.81/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production             -14.0%    ≥-1.0%    ≥12.0%    ≥32.0%     +4.2%  ◦ BASE  ██░░
+  Lease operating expense per Boe       +35.0%    ≤25.0%    ≤15.0%   ≤-11.0%     -1.0%  ▲ BULL  ███░
+  Revenue growth                        -70.0%   ≥-22.0%    ≥25.0%    ≥98.0%    +25.1%  ▲ BULL  ███░
+  EPS growth                            -99.0%   ≥-24.0%    ≥50.0%   ≥236.0%    +68.4%  ▲ BULL  ███░
+  Pre-tax margin change               -8960.0bp  ≥-4340.0bp  ≥280.0bp  ≥5470.0bp  +824.6bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   1.74 / 4.00  (back-solved from $111.57 + 15% hurdle)
+  SCA adjustment:    +0.06  ·  EPP-distance adj +0.00  →  Adj composite 2.71  →  Gap +0.97  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 production 273 MMBoe (+13.8%), lease operating expense $9.54 a Boe (+12.7%) (Q4 2011 release); Q4 $9.43 (-1.0% YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 9.7x FY12E vs a 9.4x 10-yr ex-FY08 ex-FY09 median (55th percentile of its own range)  (-0.08 × 25%  =  -0.020)
+    -  Growth vs own history: Q4 2011 revenue growth (no revenue guide) +25.1% vs a 27.3% 9-yr median  (-0.22 × 20%  =  -0.044)
+    +  Cash and short-term investments $0.295B, long-term debt $6.785B and short-term debt $0.431B (Q4 2011), FY11 free cash flow $2.760B (operating cash flow $9,953M less capital expenditures $7,193M, acquisitions apart (Q4 2011 release)), dividend $0.68 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Oil-equivalent production              +4.2%    -14.0%  -18.2%  Decline rates, asset sales, curtailments
+  Lease operating expense per Boe        -1.0%    +35.0%  +36.0%  Field services, power and currency
+  Revenue growth                        +25.1%    -70.0%  -95.1%  Oil and gas prices fall
+  EPS growth                            +68.4%    -99.0%  -167.4%  Write-downs and costs outrun prices
+  Pre-tax margin change               +824.6bp  -8960.0bp  -9784.6bp  Costs and write-downs outrun prices
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$112.49  (model)  /  $87.12 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: production went from +12.7% (Q3 2011) to +4.2% YoY (Q4 2011), revenue +25.1%;
+  the bear case needs unit costs (-1.0% a Boe now) rising faster than oil and gas
+  prices, with the pre-tax margin (+824.6bp now) giving way. An oil and gas producer's downturn shows up in commodity prices
+  first; the bear needs prices to stop covering costs, debt and drilling.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $11.47  (FY2012E: no EPS guide in numbers, FY11's $11.47 (GAAP) stands)
+  Min viable P/E at panic:          7x  [median of calendar-year P/E lows: 2002 12.3x, 2003 8.0x, 2004 7.4x, 2005 6.1x, 2006 7.5x, 2007 7.5x, 2010 9.8x, 2011 6.7x, 2012 8.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $80.29/share
+  Current $111.57 vs Updated EPP $80.29:  +39%  moderate distance to floor
+  Bear $87.12 vs Updated EPP $80.29:  +9%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Oil-equivalent production                     -1.0       -5.2   BASE floor (vs +4 now)
+  Lease operating expense per Boe               25.0      +26.0   BASE floor (vs -1 now)
+  Revenue growth                               -22.0      -47.1   BASE floor (vs +25 now)
+  EPS growth                                   -24.0      -92.4   BASE floor (vs +68 now)
+  Pre-tax margin change                      -4340.0    -5164.6   BASE floor (vs +825 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $11.47 × (1+20.1%)² = $16.55
+  At 9x P/E (conservative):  $148.94/share
+  + Cumul. dividends (2yr):  +$1.40/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $148.94  (▲37.37 from $111.57)
+  Conservative total return:  +35% over 2yr  = +17%/yr
+
+  At 9.7x the multiple is already near its 9x median, so the conservative
+  case is a growth question: breakeven at 9x needs FY2014E EPS of $12.24,
+  i.e. 3.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $73.04  –  $134.13  (at 63th pct of range)
+  Annual dividend:      $0.68/share  (yield 0.6%)
+  Realized vol:         38% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.45
+  1-sigma range (1yr):  $68.62  –  $154.52  ($111.57 ± 38%)
+  2-sigma range (1yr):  $25.66  –  $197.48
+  ────────────────────────────────────────────────────────────
+  Bear $87.12 requires:  ~0.6σ price move  (within normal vol range)
+  An oil and gas producer whose revenue follows prices: the stock is +46% off its October
+  low (52 weeks) while production went from +12.7% (Q3 2011) to +4.2% YoY (Q4 2011), revenue +25.1%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       10.89    8.0x  $  87.12     6.7%     33.7%   -27.0pp  EPS -2.6%/yr (worst year FY02-FY11 ex-FY08 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE       17.11    9.4x  $ 160.83    23.5%     49.5%   -26.0pp  EPS +22.1%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 median
+  BULL       17.31   11.0x  $ 190.41    58.7%     14.2%   +44.5pp  EPS +22.8%/yr (FY02-FY11 ex-FY08 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      32.12   13.8x  $ 443.26    11.1%      2.7%    +8.4pp  EPS +67.3%/yr (best 2-yr run FY02-FY11 ex-FY08 ex-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $204.56  /  Market EV: $147.73  /  Current: $111.57
+  Conservative EV (2yr, ④): $148.94 + $1.40 divs = $150.35 total value
+  Downside (→ Bear $87.12): 21.9%   Upside (→ Bull $190.41): 70.7%   Ratio B 0.31x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $111.57 the market needs $147.55 in two years —
+  at or below the BASE case. That is a market composite of 1.74 against a model
+  read of 2.71: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.31x     +39%    +0.97  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.15x     +39%    +1.22  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.56x     +39%    +0.62  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.26x     +39%    +1.03  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.37x     +39%    +0.90  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.31x     +39%    +1.27  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.31x      -3%    +1.17  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.31x     +39%    +1.14  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (around the start of May) — revenue against the Q4 2011 revenue growth (no revenue guide): +25.1% YoY
+  (2) Unit costs — lease operating expense -1.0% a Boe in Q4 2011: what must hold if prices do not
+  (3) The FY12 outlook — production growth, not revenue or EPS (Q4 2011 release): prices set revenue
+  (4) Volumes — production +4.2% in Q4 2011 against revenue +25.1%: the gap is realized oil and gas prices
+  (5) Capital structure at 10x — dividend raised to $0.17 a quarter; the release names no repurchase program
+  ◉ BUY  |  EPP floor $80.29  |  ADD below ~$136.71  |  TRIM above $190.41
+════════════════════════════════════════════════════════════════════════
+
