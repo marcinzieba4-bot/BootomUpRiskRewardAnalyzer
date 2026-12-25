@@ -10661,7 +10661,7 @@ try:
         v["why"] = "PLANTED"
         f["splits"] = [{"effective": later, "published": later, "ratio": 2, "source": p0["source"], "note": "PLANTED"}]
         # later outlook words on every period open before CUTOFF and after it, and a later company figure for a year
-        for per in [f"FY {y}" for y in range(2007, 2012)] + [f"Q{n} {y}" for n in (1, 2, 3, 4) for y in range(2007, 2012)]:
+        for per in [f"FY {y}" for y in range(2007, 2015)] + [f"Q{n} {y}" for n in (1, 2, 3, 4) for y in range(2007, 2015)]:
             f["outlook_words"].append({"published": later, "source": p0["source"], "period": per, "text": "PLANTED"})
         v["eps_company"] = {**v.get("eps_company", {}), "2098": "PLANTED"}
         v["cloud_note"] = "PLANTED"

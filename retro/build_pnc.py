@@ -25,19 +25,24 @@ built or scored):
     statement on a period replacing the one before; they set no input;
   - dividend: the latest declared quarterly rate, each from the first filing that states it ('dividends').
 The kind is DURABLE: the 10-Ks tie results to the economy but do not call the business cyclical (the JPM, WFC, USB and SCHW reading). No
-disruption theme in taxonomy_eras.json is live for a bank holding company before 2012-10-30 (CLOUD). The builder refuses any newly live theme,
+disruption theme in taxonomy_eras.json is live for a bank holding company before 2012-10-30 (CLOUD); from that date CLOUD is read on the 10-K in
+force ('cloud_note', the C and USB encoding). The company's figures for 2008-2010 (PNC 2010-2013, the same EPS rule) are its net income per share
+without the named items, printed on that basis before and after Global Investment Servicing went into discontinued operations (FY2009 10-K). The
+8-K of 2010-01-15 that revises the FY2008 statements is a vintage of its own; a 10-Q that reports nonperforming assets differently from the
+supplement restates the print from its date ('restated'). The builder refuses any newly live theme,
 and any event, guide, listing, company name, split or distribution, until its reading or encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. PNC released before the open, so a print's date is its release day and the weekly date is the next
-trading day. The figures come from the financial supplement filed the same day, in the spring and summer of 2009 after the close (public the
-next trading day): the builder refuses a date on which a source of the print is not public yet.
+trading day. The figures come from the financial supplement filed the same day, in the spring and summer of 2009, in October 2012 and in January
+2013 after the close (public the next trading day): the builder refuses a date on which a source of the print is not public yet.
 
 Output goes to staging/retrospective/PNC until the series is added to the archive (--out archive/retrospective/PNC).
 
 Usage
   python3 retro/build_pnc.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_pnc.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_pnc.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PNC/<AS_OF> [...]
 """
 import argparse
@@ -271,11 +276,19 @@ def build(as_of, facts, raw, spx, engine, out):
     cat4 = (f"(4) Nonperforming assets — {latest['npa_pct']:+.1f}% against loans {latest['loans_pct']:+.1f}% in {latest['quarter']} "
             f"({latest['npa_gap_pp']:+.1f}pp): problem loans outgrowing the book would show here first")
     why = h["why"]
-    # every theme live on AS_OF is read against PNC's own filings: OFFSHORE (from 2004) is scoped to IT services. A theme without a reading here
-    # is refused
+    # every theme live on AS_OF is read against PNC's own filings: OFFSHORE (from 2004) is scoped to IT services; CLOUD (from 2012-10-30) names no
+    # bank and is read on the 10-K in force (the C and USB 2010-2013 encoding). A theme without a reading here is refused
     themes = retro_tool.load_taxonomy()["themes"]
     readings = {"OFFSHORE": "OFFSHORE is scoped to IT services"}
-    unread = [k for k, t in themes.items() if t["live_from"] <= as_of and k not in readings]
+    live = sorted((k for k, t in themes.items() if t["live_from"] <= as_of), key=lambda k: themes[k]["live_from"])
+    if "CLOUD" in live:
+        assert h.get("cloud_note"), (as_of, "CLOUD is live: the vintage needs its cloud reading")
+        readings["CLOUD"] = (f"CLOUD, live from {themes['CLOUD']['live_from']}, is scoped to '{themes['CLOUD']['scope']}', which names no "
+                             f"bank, and {h['cloud_note']}")
+        old_scope = "(OFFSHORE is scoped to IT services)"
+        assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
+        why = why.replace(old_scope, "(" + "; ".join(readings[k] for k in live if k in readings) + ")")
+    unread = [k for k in live if k not in readings]
     if unread:
         sys.exit(f"{as_of}: the PNC builder has no reading of the live theme(s) {unread} on PNC's filings; decide one first")
 
