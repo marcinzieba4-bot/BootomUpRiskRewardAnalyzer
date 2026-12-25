@@ -1,0 +1,282 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DIS",
+ "company": "The Walt Disney Company",
+ "as_of": "2026-04-10",
+ "price_date": "2026-04-10",
+ "price": 99.17,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); media and parks signals",
+ "pit_profile": {
+  "kind": "DISRUPTION_EXPOSED",
+  "theme": "STREAMING",
+  "risk": 3,
+  "why": "DURABLE, the default for a company whose 10-K does not call its business cyclical, only the advertising patterns of its networks and services (FY2025 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in three segments: Entertainment, Sports and Experiences'. Its risk factors: 'Declines in U.S., global and regional economic conditions, such as recessions, other less severe slowdowns in economic activity and/or inflationary conditions typically adversely affect demand for our products and services and/or costs to operate our businesses, reducing our revenue and earnings'; 'Changes in technology, in consumer consumption patterns and in how entertainment products and services are created affect demand for, the revenue we can generate from and the cost of producing or distributing our entertainment offerings and our results of operations'. Re-filed under STREAMING (scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): the stock trades at 14.5x FY26E (8th percentile of its 10-yr ex-FY20 ex-FY23 range). The FY2025 10-K says 'These developments have impacted the business model for certain traditional forms of distribution, as evidenced by the industry-wide decline in ratings for broadcast and cable television, the reduction in demand for home entertainment sales of theatrical content, the development of alternative distribution channels for broadcast and cable programming and declines in subscriber levels for traditional cable channels', and the Q1 FY26 release says 'A decrease in subscription and affiliate fees attributable to fewer subscribers, the temporary suspension of carriage with an affiliate in the current quarter and the Star India Transaction, partially offset by higher effective rates'. The theme registry dates the market's pricing of streaming to 2015-08-04 (Disney lowers cable-network outlook on ESPN subscriber losses; media stocks sell off). Back to DURABLE when the multiple is above the 30th percentile and Sports revenue growth is -3% or more. The other live themes are outside the business (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2025 Form 10-K uses the word cloud once, of systems the company itself uses: 'We also use computer and cloud-based systems to deliver our products and services and operate our businesses'; ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2025 Form 10-K uses the word e-commerce once, in an officer's earlier career; ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2025 Form 10-K names climate change as a cause of bad weather and a subject of rules, and no reserves or refining; EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2025 Form 10-K does not name electric vehicles; CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2025 Form 10-K names neither cryptocurrency nor blockchain; GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', and the FY2025 Form 10-K names generative AI as a matter of rules, rights and competition for its content, none of the products in that scope: 'Technological developments, including developments in generative AI tools that can be used to create competing low-cost content and products, and changes in market structure, including consolidation of suppliers of resources and distribution channels, increase competition in these areas'; GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', and the FY2025 Form 10-K does not name these drugs)",
+  "theme_watch": [],
+  "evidence": [
+   "DI131",
+   "DI132"
+  ]
+ },
+ "classification": {
+  "quality_class": "STREAMING-FEAR BASKET",
+  "quality_label": "◎ STREAMING-FEAR BASKET",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DISRUPTION_EXPOSED",
+  "obsolescence_risk": 3,
+  "price_state": "CHEAP",
+  "quality_note": "DURABLE, the default for a company whose 10-K does not call its business cyclical, only the advertising patterns of its networks and services (FY2025 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in three segments: Entertainment, Sports and Experiences'. Its risk factors: 'Declines in U.S., global and regional economic conditions, such as recessions, other less severe slowdowns in economic activity and/or inflationary conditions typically adversely affect demand for our products and services and/or costs to operate our businesses, reducing our revenue and earnings'; 'Changes in technology, in consumer consumption patterns and in how entertainment products and services are created affect demand for, the revenue we can generate from and the cost of producing or distributing our entertainment offerings and our results of operations'. Re-filed under STREAMING (scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): the stock trades at 14.5x FY26E (8th percentile of its 10-yr ex-FY20 ex-FY23 range). The FY2025 10-K says 'These developments have impacted the business model for certain traditional forms of distribution, as evidenced by the industry-wide decline in ratings for broadcast and cable television, the reduction in demand for home entertainment sales of theatrical content, the development of alternative distribution channels for broadcast and cable programming and declines in subscriber levels for traditional cable channels', and the Q1 FY26 release says 'A decrease in subscription and affiliate fees attributable to fewer subscribers, the temporary suspension of carriage with an affiliate in the current quarter and the Star India Transaction, partially offset by higher effective rates'. The theme registry dates the market's pricing of streaming to 2015-08-04 (Disney lowers cable-network outlook on ESPN subscriber losses; media stocks sell off). Back to DURABLE when the multiple is above the 30th percentile and Sports revenue growth is -3% or more. The other live themes are outside the business (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2025 Form 10-K uses the word cloud once, of systems the company itself uses: 'We also use computer and cloud-based systems to deliver our products and services and operate our businesses'; ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2025 Form 10-K uses the word e-commerce once, in an officer's earlier career; ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2025 Form 10-K names climate change as a cause of bad weather and a subject of rules, and no reserves or refining; EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2025 Form 10-K does not name electric vehicles; CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2025 Form 10-K names neither cryptocurrency nor blockchain; GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', and the FY2025 Form 10-K names generative AI as a matter of rules, rights and competition for its content, none of the products in that scope: 'Technological developments, including developments in generative AI tools that can be used to create competing low-cost content and products, and changes in market structure, including consolidation of suppliers of resources and distribution channels, increase competition in these areas'; GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', and the FY2025 Form 10-K does not name these drugs). STREAMING-exposed franchise (obsolescence risk 3/5); price cheap; Ratio B 0.09x; -4% to EPP floor; model-vs-market gap +1.32; conservative 2yr +33%.",
+  "theme": "STREAMING"
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.09,
+  "ratio_b_fmt": "0.09x",
+  "epp": 102.75,
+  "epp_gap_pct": -3.5,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.15,
+  "sca": 0.286,
+  "adj_composite": 2.636,
+  "market_composite": 1.32,
+  "adj_gap": 1.32,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 32.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.36,
+    "pe": 14.7,
+    "price": 79,
+    "desc": "EPS -11.6%/yr (worst year FY16-FY25 ex-FY20 ex-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.42,
+    "pe": 18.7,
+    "price": 139,
+    "desc": "EPS +4.1%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr ex-FY20 ex-FY23 median"
+   },
+   "BULL": {
+    "eps": 7.42,
+    "pe": 45.2,
+    "price": 335,
+    "desc": "EPS +4.1%/yr (FY16-FY25 ex-FY20 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.65,
+    "pe": 151.5,
+    "price": 1613,
+    "desc": "EPS +24.7%/yr (best 2-yr run FY16-FY25 ex-FY20 ex-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -3.5,
+   "adj_gap": 1.32,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": -3.5,
+   "adj_gap": 1.42,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.58,
+   "epp_gap_pct": -3.5,
+   "adj_gap": 0.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -3.5,
+   "adj_gap": 1.36,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.1,
+   "epp_gap_pct": -3.5,
+   "adj_gap": 1.29,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -3.5,
+   "adj_gap": 1.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -19.6,
+   "adj_gap": 1.32,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -3.5,
+   "adj_gap": 1.42,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "DIS (retrospective, 2026-04-10) ◉ BUY — Ratio B 0.09x (20.3% downside to Bear $79 / +237.8% upside to Bull $335) | Adj composite 2.64 vs market 1.32: gap +1.32 [UNDERVALUED] | -3% above the EPP floor $103 (15x FY26E $6.85) | Conservative 2-yr case: +32.7% total (+16.4%/yr) | At 14.5x FY26E the 15% hurdle price $131 sits at or below the BASE case; Sports revenue +1.2% and Experiences revenue +6.3% in Q1 FY26, forward revenues +5.2% (no Q2 FY26 revenue guide, Q1 FY26 revenue as reported); streaming is a live disruption theme with a dated re-file: the stock trades at 14.5x FY26E (8th percentile of its 10-yr ex-FY20 ex-FY23 range).",
+ "sources": [
+  {
+   "id": "DI131",
+   "published": "2025-11-13",
+   "filed": "accepted 2025-11-13 06:44 ET, before the open",
+   "title": "The Walt Disney Company, FY2025 Form 10-K (accession 0001744489-25-000155)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000155/dis-20250927.htm",
+   "supports": "the FY2025 history vintage: 2023-2025; the business sentences"
+  },
+  {
+   "id": "DI125",
+   "published": "2024-11-14",
+   "filed": "accepted 2024-11-14 06:46 ET, before the open",
+   "title": "The Walt Disney Company, FY2024 Form 10-K (accession 0001744489-24-000276)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000276/dis-20240928.htm",
+   "supports": "the FY2024 history vintage: 2022-2024; the business sentences"
+  },
+  {
+   "id": "DI119",
+   "published": "2023-11-22",
+   "filed": "accepted 2023-11-21 17:04 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2023 Form 10-K (accession 0001744489-23-000216)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000216/dis-20230930.htm",
+   "supports": "the FY2023 history vintage: 2021-2023; the business sentences; no dividend in fiscal 2023"
+  },
+  {
+   "id": "DI113",
+   "published": "2022-11-30",
+   "filed": "accepted 2022-11-29 17:03 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2022 Form 10-K (accession 0001744489-22-000213)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000213/dis-20221001.htm",
+   "supports": "the FY2022 history vintage: 2020-2022; the business sentences; no dividend for fiscal 2022"
+  },
+  {
+   "id": "DI108",
+   "published": "2021-11-26",
+   "filed": "accepted 2021-11-24 16:34 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2021 Form 10-K (accession 0001744489-21-000220)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000220/dis-20211002.htm",
+   "supports": "the FY2021 history vintage: 2019-2021; the business sentences; no dividend in fiscal 2021"
+  },
+  {
+   "id": "DI101",
+   "published": "2020-11-27",
+   "filed": "accepted 2020-11-25 16:59 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2020 Form 10-K (accession 0001744489-20-000197)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448920000197/dis-20201003.htm",
+   "supports": "the FY2020 history vintage: 2016-2020; the business sentences; no dividend for fiscal 2020"
+  },
+  {
+   "id": "DI94",
+   "published": "2019-11-21",
+   "filed": "accepted 2019-11-20 17:18 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2019 Form 10-K (accession 0001744489-19-000225)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448919000225/fy2019q410k.htm",
+   "supports": "the FY2019 history vintage: 2015-2019; the business sentences"
+  },
+  {
+   "id": "DI93",
+   "published": "2019-11-08",
+   "filed": "accepted 2019-11-07 16:09 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2019 results (8-K) (accession 0001744489-19-000208)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448919000208/fy2019q48kcover.htm",
+   "supports": "the Q4 fiscal 2019 print and the fiscal 2019 figures"
+  },
+  {
+   "id": "DI86",
+   "published": "2018-11-23",
+   "filed": "accepted 2018-11-21 17:05 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2018 Form 10-K (accession 0001001039-18-000187)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103918000187/fy2018_q4x10k.htm",
+   "supports": "the FY2018 history vintage: 2014-2018; the business sentences"
+  },
+  {
+   "id": "DI85",
+   "published": "2018-11-09",
+   "filed": "accepted 2018-11-08 16:09 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2018 results (8-K) (accession 0001001039-18-000179)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103918000179/fy2018_q4x8kxcover.htm",
+   "supports": "the Q4 fiscal 2018 print and the fiscal 2018 figures"
+  },
+  {
+   "id": "DI78",
+   "published": "2017-11-10",
+   "filed": "accepted 2017-11-09 16:11 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2017 results (8-K) (accession 0001001039-17-000192)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103917000192/fy2017_q4x8kxcover.htm",
+   "supports": "the Q4 fiscal 2017 print and the fiscal 2017 figures"
+  },
+  {
+   "id": "DI130",
+   "published": "2025-11-13",
+   "filed": "accepted 2025-11-13 06:42 ET, before the open",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2025 results (8-K) (accession 0001744489-25-000154)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000154/dis-20251113.htm",
+   "supports": "the Q4 fiscal 2025 print and the fiscal 2025 figures"
+  },
+  {
+   "id": "DI132",
+   "published": "2026-02-02",
+   "filed": "accepted 2026-02-02 06:42 ET, before the open",
+   "title": "The Walt Disney Company, Q1 fiscal 2026 results (8-K) (accession 0001744489-26-000018)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000018/dis-20260202.htm",
+   "supports": "the Q1 fiscal 2026 print"
+  },
+  {
+   "id": "DI10",
+   "published": "2007-06-14",
+   "filed": "accepted 2007-06-13 16:01 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, completion of the ABC Radio merger (8-K) (accession 0001001039-07-000155)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103907000155/form8kjune13.htm",
+   "supports": "the distribution of the ABC Radio business"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-04-10",
+   "title": "Yahoo Finance daily prices, The Walt Disney Company common stock (NYSE: DIS) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DIS/history",
+   "supports": "close $99.17 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY20 ex-FY23 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
