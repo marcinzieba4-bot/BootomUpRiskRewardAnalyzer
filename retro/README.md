@@ -116077,7 +116077,7 @@ The hindsight results are in `staging/retrospective/ASML/FINDINGS.md`: hypothese
 
 <!-- end of ASML -->
 
-## GE (General Electric Company): the hundred-and-eightieth ticker, in staging, 2008-2013
+## GE (General Electric Company): the hundred-and-eightieth ticker, in staging, 2008-2017
 
 **General Electric Company, NYSE: GE** (CIK 40545), on every date. The series has its own fact sheet (`retro/facts/GE.json`), generator (`retro/generators/ge/gen_ge.py`), builder (`retro/build_ge.py`, the
 RTX 2008-2009 builder without its revenue guides) and engine (`retro/templates/ge_engine.py.tmpl`). The method is still r2. RTX, HON, MMM, HAL and C are precedents for encodings only: no fact, parameter, outcome or
@@ -116322,6 +116322,127 @@ later margin figure. `forward_refs`: 1, the October 2011 words on 2012. `selftex
 **For the next range (2014-2017).** Write `gen_ge_2014.py` on top of `gen_ge_2010.py`. Start with the Q4 2013 release (2014-01-17, before the open: the $0.22 dividend) and the FY2013 10-K (2014-02-27, accepted after the close), then move `STOP`.
 `ENERGY_TRANSITION`, `STREAMING` and `ECOMMERCE` need a reading, and the builder refuses them until then.
 A spin-off or split-off needs an encoding for `distributions`. Test every year for one-offs again.
+
+### GE 2014-2017: the exit from GE Capital, 2015 excluded, two EPS ranges on bases of their own, releases without sentences
+
+208 weekly dates, 2014-01-10 to 2017-12-29, none refused, on the same method, engine and thresholds. The fact sheet only gains facts (asserted), and the 314 models of 2008-2013 rebuild byte for byte.
+RTX, HAL, NKE and BMY are precedents for encodings only.
+
+```bash
+python3 -I retro/generators/ge/gen_ge_2014.py DIR         # runs gen_ge_2010.py and gen_ge.py first; the docstring lists the downloads
+python3 -I retro/tools/verbatim.py DIR/checklist.json     # 1282/1282
+python3 retro/build_ge.py --weekly 2014-01-06 2017-12-31  # 208 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GE/201[4-7]*/ --no-index
+python3 retro/generators/ge/controls_ge.py --start 2014-01-06 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31   # 72 controls: 0 change an earlier date
+python3 retro/generators/ge/sens_ge_2014.py SCRATCH       # the calls below, classified offline
+```
+
+**Filings read**, in scripted excerpts: the sixteen releases of Q4 2013 to Q3 2017, the FY2013 to FY2016 10-Ks, the two 8-Ks that restate the FY2014 report, and every other 8-K of the range by item. All 8-Ks, 10-Qs and 10-Ks were searched for EPS ranges,
+outlook words and dividends. The two 8-Ks of 2016-06-03 repeat the FY2015 report and the Q1 2016 10-Q with a note on guarantors; the figures used here are the same in the first (asserted), so neither is a vintage. **Not read:** the rest of the 10-Qs, the proxy
+statements, the tender-offer documents, and the outlook meetings and presentations (none was filed).
+
+**Prices.** From FY2014 the 10-Ks show their quarterly price ranges as a picture. The 36 monthly average prices GE paid for its own shares (10-Qs of 2014-2017) stand in: all lie inside that month's trading range within 1.2% (the widest is
+September 2016, 0.6% above the month's high, with an accelerated repurchase in it).
+
+**Dates.** Every release came before the open on the week's last trading day (Friday, or Thursday 2014-04-17 before Good Friday), so each dates its own week. Each 10-K was accepted after the close and counts from the next trading day.
+
+**Encodings (decided before any model of the range was built).**
+
+- **EPS** stays diluted EPS from continuing operations, as reported. The plan of 2015-04-10 to sell most of GE Capital moved its businesses to discontinued operations in steps, and each step restates past years:
+
+  | From | Filing | EPS of 2010-2014 |
+  |---|---|---|
+  | 2014-01-17 | Q4 2013 release (2012 $1.38, 2013 $1.47), then FY2013 10-K (02-28) | $1.15, 1.23, 1.38, 1.47 |
+  | 2015-01-23 | Q4 2014 release, then FY2014 10-K (03-02) | $1.15, 1.23, 1.38, 1.47, 1.51 |
+  | 2015-05-11 | 8-K of May 8 (Real Estate) | $1.31, 1.32, 1.31, 1.30, 1.41 |
+  | 2015-08-10 | 8-K of August 7 (most of commercial lending too) | $1.19, 1.09, 1.12, 1.16, 1.24 |
+  | 2016-01-22 | Q4 2015 release (2014 $0.94), then FY2015 10-K (02-29; the consumer businesses and Synchrony Financial too) | $1.19 (the August basis), 0.76, 0.82, 0.74, 0.94 |
+  | 2017-01-20 | Q4 2016 release, then FY2016 10-K (02-27) | the same, and 2016 $1.00 |
+
+  - A filing restates five years, so the older years keep the older basis. Revenues step from $128.6B (2010) to $110.1B (2011) in the last two rows, and 2009 stays at $1.00 and 2008 at $1.75 with the whole of GE Capital in them.
+- **2015 is excluded** (the method's rule on a distorted latest year, NKE FY2018). GE reported $0.17. Its 10-K puts the after-tax charges of the exit in continuing operations at $7.7 billion, $0.77 a share, so $0.17 is under half of the year without
+  them. On 2016-01-22 the Q3 2015 10-Q already gave $6.4 billion of them ($0.64). No filing prints a full-year figure without the charges alone: operating EPS ($0.35) keeps them, and "Industrial operating + Verticals" ($1.31) also leaves out part of the
+  pension cost and the rest of GE Capital. Its days leave the P/E window, its revenues and shares stay, and **2014's $0.94 stands for all of 2016.**
+- **No other year is excluded.** 2013's gains on NBCUniversal and its real estate were $0.15 against $1.47. In 2016 a $1.8 billion gain on Appliances and $3.6 billion of pre-tax restructuring stand beside $1.00.
+- **Current-year EPS: no filing gives a range of reported EPS.** Two ranges are on bases of their own, so they are shown and not used (`eps_other`; the BMY rule for a year with a non-GAAP guide only):
+
+  | Year | Range | Basis |
+  |---|---|---|
+  | 2015 | $1.10-1.20 (8-K of 2015-04-10) | the operating EPS of the industrial businesses alone |
+  | 2017 | $1.60-1.70 (FY2016 10-K, the Q1 and Q2 2017 releases) | "Industrial operating + Verticals EPS", before non-operating pension cost ($0.16-0.17) and the rest of GE Capital ($0.03-0.12). GE says it "cannot provide an equivalent GAAP EPS guidance range" |
+
+  So the last full year's EPS stands: $1.47, $1.51 (then $1.41 and $1.24 as restated), $0.94, $1.00. The Q3 2017 release prints no target, and the 10-Q after it only announces the update of 2017-11-13.
+- **BASE growth** is the latest quarter's revenue growth as reported. Q1 2015 (-12.5%) holds $3.2 billion of exit charges booked against revenues; the release's -3% without the exit impacts is shown.
+- **From the Q4 2014 results the exhibit GE files is its tables alone,** without a sentence on revenues, orders or the outlook. The notes say so; orders and backlog were text only, never a signal.
+- **A year-ago quarter moves** by up to 20% of revenues and 75% of the financial side against its own release while businesses leave continuing operations. Both years of a release are on one basis, so the growth rates are not affected. Industrial sales
+  never move by more than 1%.
+- **GECC becomes GE Capital** from the Q4 2015 release, after GECC was merged into GE in December 2015 (`fin_name`). The signal is the same column.
+- **The split-off of Synchrony Financial** (2015-11-17) was an exchange: holders who chose to gave 671.4 million GE shares for it. Nothing was distributed to the others, so it is no `distributions` entry. It enters through the share count and discontinued operations.
+- **Alstom** (bought in November 2015) and **Baker Hughes** (GE Oil & Gas for 62.5% of the combined company, 2017-07-03) enter through the quarters that hold them. BKR is a ticker of its own; none of its facts are used.
+- **Dividends,** each from the first GE filing with the figure: $0.22 (2014-01-17), $0.23 (2015-01-23), $0.24 (2017-01-20). **No GE filing of the range states the cut of November 2017,** so $0.24 stands to the end of the range (the section's rule since 2010; 0 classes).
+- **Kind DURABLE, risk 2.** The 10-Ks still use "cyclical" once, of the airline industry, a customer. From FY2015 GE calls itself "a global digital industrial company".
+- **Themes, all read and all out of scope.** CLOUD: no word of it to FY2014, then only in GE's own offerings. ECOMMERCE (from 2015-01-01) and STREAMING (2015-08-04): neither word appears in any of the four 10-Ks, and GE had sold NBCUniversal. ENERGY_TRANSITION
+  (2015-12-12) is scoped to reserves and refining; GE sells equipment to producers and utilities (the BKR and CAT reading). The FY2016 10-K says renewable energy "is increasingly able to compete with fossil fuels" of a market it sells wind turbines to; it is quoted in the "why".
+- **Adds nothing:** the debt, preferred stock, officer and bylaw 8-Ks; the Shinsei reserve of 2014-02-26 (discontinued operations); the 2017 target for industrial operating profit ($17.2 billion, shown as words).
+
+**Results: RICH 197, CHEAP 7, FAIR 4. AVOID 197, BUY 7, ACCUMULATE 3, WATCHLIST 1.** The robustness variants agree on 201 dates. RICH throughout to 2017-10-13.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median | Against the EPP floor | BASE | Ratio B | Classes |
+|---|---|---|---|---|---|---|---|---|---|
+| 2014-01-10 (1) | Q3 2013 | $1.39 | $27 | 19.4x (76) | 16.7x | +29% | -2.0% | 524 | 1 RICH |
+| 2014-01-17 to 04-11 (13) | Q4 2013 | $1.47 | $25-27 | 17.0-18.1x (56-65) | 16.4x | +21% to +29% | +3.3% | 3.74 to 6.02 | 13 RICH |
+| 2014-04-17 to 07-11 (13) | Q1 2014 | $1.47 | $26-27 | 18.0-18.5x (67-73) | 16.4x | +28% to +32% | -2.0% | 35.21 to inf | 13 RICH |
+| 2014-07-18 to 10-10 (13) | Q2 2014 | $1.47 | $24-26 | 16.5-18.0x (51-68) | 16.4x | +18% to +29% | +3.5% | 3.86 to 8.06 | 13 RICH |
+| 2014-10-17 to 2015-01-16 (14) | Q3 2014 | $1.47 | $24-27 | 16.0-18.4x (44-76) | 16.4x | +15% to +31% | +1.6% | 3.99 to 20.78 | 14 RICH |
+| 2015-01-23 to 04-10 (12) | Q4 2014 | $1.51 | $24-29 | 15.8-18.9x (40-86) | 16.3x | +13% to +35% | +4.5% | 2.93 to 45.94 | 12 RICH |
+| 2015-04-17 to 07-10 (13) | Q1 2015 | $1.51, then $1.41 | $26-28 | 17.7-19.6x (74-90) | 16.3x, then 17.1x | +24% to +31% | -12.0% | inf | 13 RICH |
+| 2015-07-17 to 10-09 (13) | Q2 2015 | $1.41, then $1.24 | $24-28 | 18.3-22.6x (67-98) | 17.1x, then 18.1x | +21% to +42% | +2.0% | 9.50 to inf | 13 RICH |
+| 2015-10-16 to 2016-01-15 (14) | Q3 2015 | $1.24 | $28-31 | 22.9-25.1x (96-100) | 18.1x | +43% to +68% | -0.8% | inf | 14 RICH |
+| 2016-01-22 to 04-15 (13) | Q4 2015 | $0.94 | $28-32 | 30.0-34.0x (96-100) | 17.7x to 19.6x | +79% to +109% | +1.8% | inf | 13 RICH |
+| 2016-04-22 to 07-15 (13) | Q1 2016 | $0.94 | $30-33 | 31.4-35.0x (90-98) | 19.6x to 20.5x | +75% to +94% | +6.5% | inf | 13 RICH |
+| 2016-07-22 to 10-14 (13) | Q2 2016 | $0.94 | $29-32 | 30.7-34.1x (83-97) | 20.6x to 21.6x | +62% to +90% | +15.0% | 4.07 to 14.46 | 13 RICH |
+| 2016-10-21 to 2017-01-13 (13) | Q3 2016 | $0.94 | $28-32 | 30.3-33.9x (81-97) | 21.7x to 23.1x | +59% to +79% | +4.8% | 43.64 to inf | 13 RICH |
+| 2017-01-20 to 04-13 (13) | Q4 2016 | $1.00 | $30-31 | 29.6-30.5x (79-85) | 23.2x to 23.8x | +48% to +53% | -1.1% | inf | 13 RICH |
+| 2017-04-21 to 07-14 (13) | Q1 2017 | $1.00 | $26-30 | 26.1-29.6x (57-78) | 23.8x to 24.4x | +31% to +48% | +0.6% | 7.77 to inf | 13 RICH |
+| 2017-07-21 to 10-13 (13) | Q2 2017 | $1.00 | $23-26 | 23.0-25.9x (41-55) | 24.4x to 24.7x | +15% to +30% | -10.5% | 18.61 to inf | 13 RICH |
+| 2017-10-20 to 12-29 (11) | Q3 2017 | $1.00 | $17-24 | 17.4-23.8x (29-45) | 24.7x | -3% to +19% | +15.7% | 0.62 to 1.31 | 4 FAIR, 7 CHEAP |
+
+- The multiple doubles between 2015 and 2016 although the price moves little: the earnings of the businesses for sale leave the history, while the market still pays for the cash they bring in. A P/E cannot see that cash.
+- BASE for the last eleven dates (+15.7%) is Baker Hughes's revenue, bought and not grown, against a P/E window lifted by the restated years. The CHEAP calls of November and December 2017 rest on both.
+- BEAR stays at -43%, the fall of 2009.
+
+How far each call moves the classes (`sens_ge_2014.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| 2017 at $1.65, the target on its own basis | 37 (RICH to CHEAP 26, to FAIR 7; FAIR to CHEAP 4), 2017-03-03 to 11-10 | 37 |
+| 2017 at $1.41, that target less GE's two estimates | 10 (toward CHEAP), 2017-05-26 to 11-10 | 10 |
+| 2015 in the history at $1.31 / $0.94 / $0.17 | 6 / 3 / 2 (all toward CHEAP) | 6 / 0 / 5 |
+| a five-year P/E window / a three-year one | 4 / 5 (toward CHEAP) | 4 / 5 |
+| the last four quarters' EPS, where they do not hold Q1 2015 | 4 (toward RICH) | 11 |
+| BASE flat / on the last full year's revenue growth | 4 / 3 (toward RICH) | 11 / 11 |
+| BEAR without the fall of 2009 | 2 (FAIR to CHEAP) | 0 |
+| 2015 at $1.15, the industrial businesses alone | 0 | 0 |
+| the 8-Ks of May and August 2015 not vintages; no restated year in the Q4 releases | 0 each | 0 each |
+| BASE without the exit impacts in Q1 2015; no change in the share count | 0 each | 0 each |
+| $0.12 a quarter from 2017-11-13 | 0 | 0 |
+| every data signal at BEAR / at XBULL | 1 / 3 | 0 / 0 |
+
+**Validation.** `retro_tool run` passes on all 208 dates. It warns of the year 2018 on nine, all read: the 10-Q's sentence on the update for investors ("2018 outlook"). Verbatim 1282/1282. The generator asserts that segments add to their totals, that the printed
+growth fits the figures, that each Q4 release's year equals the 10-K's, and that the 10-Ks hold the words the theme readings rest on. Controls: 72, none changes an earlier date, none inert. `leak_scan --show 9999`: 2 hits in 100,906 pairs, both the closing price
+$29.56. `forward_refs`: 0. `selftext`: 6 misses, the words "The FY". Models of each vintage were read by eye.
+
+@@FIREWALL@@
+
+**Judgement calls that could carry hindsight.** The session knew that GE cut its dividend, took a large insurance charge in January 2018 and lost most of its market value after this range.
+- The 2017 target not used, because it is not reported EPS (37 classes at $1.65). This keeps 2017 at RICH while the company guided to 65% more on its own measure. The rule is the one BMY and the other sheets with reported EPS follow, but the builder knew the target was missed.
+- 2015 excluded, so $0.94 for all of 2016 (at most 6 classes).
+- The dividend cut left out because no GE filing states it before January 2018 (0).
+- As-reported revenue growth with acquisitions in it (4 with BASE flat).
+- ENERGY_TRANSITION out of scope for a maker of gas turbines and oilfield equipment, and DURABLE (label only).
+
+**For the next range (2018-2021).** Write `gen_ge_2018.py` on top of `gen_ge_2014.py`. Start with the 8-K of 2018-01-16 (accepted after the close, counts 01-17), the Q4 2017 release (2018-01-24, before the open: a Wednesday, so the weekly rule must be checked) and
+the FY2017 10-K (2018-02-23, accepted after the close), then move `STOP`. Test 2017 first: the 10-K reports a loss. It also changes the basis of the EPS target. `YAHOO_FACTORS` holds a factor of 2019-02-26: a spin-off that needs an encoding for `distributions`.
 
 <!-- end of GE -->
 
