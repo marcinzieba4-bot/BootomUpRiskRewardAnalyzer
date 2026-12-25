@@ -120968,7 +120968,9 @@ Controls and checks (before any outcome):
 - **Price series:** Yahoo's quarterly highs and lows match the 10-Ks' tables of 2009-2012 (0.00%). 2013's table is in a 10-K after the range.
 - **By eye:** models of each vintage were read for sentences about later filings; none was found.
 - **Shared files:** `firewall.py` gains APA's plants for a later deal and for the cloud words.
-- **Firewall:** run after this section is committed; the result follows.
+- **Firewall** (run after the build and this section were committed and pushed, before any outcome): it passes at all 35 cutoffs (2010-01-04, the date of every source
+  of the range, 2012-10-30 for CLOUD and 2014-01-01: 105 to 314 dates each), 0 files changed and no planted text. The first ran in the checkout, the other 34 one at a time in
+  three copies of it. The controls above are the positive side: 56 altered facts reach the first date on or after their release.
 
 Seen in the build (method behaviour, not tuned): **CHEAP on 112 dates, RICH on 76, FAIR on 21;** tiers BUY 105, AVOID 61, WATCHLIST 23, ACCUMULATE 20. By
 year, RICH/CHEAP/FAIR: 11/29/12, 18/25/9, 0/52/0, 47/6/0. All eight robustness variants agree on 161 dates.
