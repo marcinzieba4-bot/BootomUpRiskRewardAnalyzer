@@ -6637,7 +6637,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 154, FAIR 161, RICH 675.
 <!-- TRV notes end -->
 <!-- PRU notes start -->
-  PRU (in progress)
+  PRU (Prudential Financial, Inc., NYSE: PRU, CIK 1137774), the hundred-and-ninety-sixth ticker, sits in `staging/retrospective/PRU` (2008-01-04 to 2009-12-31, 105 dates, none
+  refused), a full-data batch: `build_pru.py` (MET's builder), `pru_engine.py.tmpl` (MET's signal set, Prudential's own rule-T thresholds) and `retro/generators/pru/`. The priced Common Stock reflects
+  the Financial Services Businesses, so every line is their column of the combining statements; the Closed Block Business (Class B) is left out. EPS is diluted, from continuing operations, GAAP; adjusted
+  operating income and all 15 guides, which are on it, are text. A quarter, and the year's EPS, count from the 10-Q or 10-K, because the releases print adjusted revenues only (the AIG rule): 9 dates wait
+  and quote the release (`releases`). FY2001 (fourteen days of EPS) is out, so the history and window start in 2002; FY2008 is out as a loss. Anchors: FY06's $6.36 (8 dates), then FY07's $7.58 to the end
+  of 2009. Rule T has five values (2002-2006). DURABLE, no live theme. CHEAP and BUY on all 105; no call moves more than 3 classes. The dividend is annual (`annual`; controls in `controls_pru.py`), and no
+  filing read states the 2009 one, so $0.58 stands. Yahoo books no split. Next range: from 2010-01-04, test FY2009 for the brokerage joint venture gain (about $1.5 billion after tax, estimated on
+  2009-12-15) on its own report, and expect past EPS restated for participating securities. Details: `retro/README.md`, "PRU". SERIES.md and FINDINGS.md are hindsight.
 <!-- PRU notes end -->
 <!-- GD notes start -->
   GD (General Dynamics Corporation, NYSE: GD, CIK 40533), the hundred-and-ninety-seventh ticker, sits in `staging/retrospective/GD` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on

@@ -2605,6 +2605,24 @@
     "note": "the brand name of daclatasvir; first in a Bristol-Myers Squibb filing in its Q2 2014 earnings 8-K (accepted 2014-07-24 08:35 ET, before the open), EDGAR full-text search"
    },
    {
+    "term": "PGIM",
+    "first_seen": "2016-01-11",
+    "approx": true,
+    "note": "the investment management name Prudential Financial took later (PRU 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1137774 (from 2001 to 2016-01-12; 2 hits, all returned; searched 2026-12-25); an upper bound, so approx"
+   },
+   {
+    "term": "Assurance IQ",
+    "first_seen": "2019-09-05",
+    "approx": true,
+    "note": "a company Prudential Financial later agreed to buy (PRU 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1137774 (from 2001 to 2019; 11 hits, all returned; searched 2026-12-25); an upper bound, so approx"
+   },
+   {
+    "term": "Prismic Life",
+    "first_seen": "2023-09-07",
+    "approx": true,
+    "note": "a reinsurer Prudential Financial later helped to found (PRU 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1137774 (from 2001 to 2023; 4 hits, all returned; searched 2026-12-25); an upper bound, so approx"
+   },
+   {
     "term": "Empliciti",
     "first_seen": "2015-10-27",
     "note": "the brand name of elotuzumab; first in a Bristol-Myers Squibb filing in its Q3 2015 10-Q (accepted 2015-10-27 12:36 ET, during the session), EDGAR full-text search"
