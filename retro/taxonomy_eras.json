@@ -3309,6 +3309,26 @@
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 8-K of 2014-10-23 (ex.99), EDGAR full-text search"
    },
    {
+    "term": "Gorilla glass",
+    "first_seen": "2008-04-29",
+    "note": "a Corning product name; first in a filing under CIK 24741 in the 8-K of 2008-04-29 (as 'Gorilla™ glass')"
+   },
+   {
+    "term": "Gorilla™ glass",
+    "first_seen": "2008-04-29",
+    "note": "a Corning product name; first in a filing under CIK 24741 in the 8-K of 2008-04-29"
+   },
+   {
+    "term": "Axygen",
+    "first_seen": "2009-10-26",
+    "note": "a company Corning bought; first in a filing under CIK 24741 in the 8-K of 2009-10-26, EDGAR full-text search"
+   },
+   {
+    "term": "Samsung Corning Precision Materials",
+    "first_seen": "2010-07-28",
+    "note": "the later name of an affiliate of Corning; first in a filing under CIK 24741 in the 8-K of 2010-07-28, EDGAR full-text search"
+   },
+   {
     "term": "Glyxambi",
     "first_seen": "2015-02-20",
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 10-K of 2015-02-19, accepted 16:02 ET after the close, so from the next trading day, EDGAR full-text search"
