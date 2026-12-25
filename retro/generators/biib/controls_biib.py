@@ -12,7 +12,7 @@ each company action's text (from 2010); each revenue guide in dollars by $0.1B, 
 margin words and each print's name for the joint business line (from 2014).
 --part K/N runs every N-th control from the K-th (0-based), so that parts can run side by side.
 """
-import argparse, contextlib, copy, io, json, os, shutil, sys, tempfile
+import argparse, contextlib, copy, io, json, os, re, shutil, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
 RETRO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, RETRO)
@@ -24,6 +24,7 @@ ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
 ap.add_argument("--part", default="0/1")
+ap.add_argument("--only", default="", help="run the controls whose name matches this regular expression")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -68,8 +69,10 @@ for i, p in enumerate(facts0["prints"]):
 for i, v in enumerate(facts0["history_vintages"]):
     if a.frm <= v["published"] <= a.to and v["eps_normalized"]:
         y1 = max(v["eps_normalized"], key=int)
-        for what, k, x in ((f"{y1} EPS +$0.01", "eps_normalized", 0.01), (f"{y1} revenue +$0.5B", "revenue_usd_b", 0.5)):
-            CS.append((f"{v['fy_label']} vintage, {what}", v["published"], lambda f, i=i, k=k, y=y1, x=x: bump(f["history_vintages"][i][k], y, x)))
+        # a year that a dollar guide starts from is asserted equal to the guide's own base: the year before is raised instead
+        yr = str(int(y1) - 1) if any(gd.get("prior_fy") == int(y1) for gd in facts0["guides"]) else y1
+        for what, k, y, x in ((f"{y1} EPS +$0.01", "eps_normalized", y1, 0.01), (f"{yr} revenue +$0.5B", "revenue_usd_b", yr, 0.5)):
+            CS.append((f"{v['fy_label']} vintage, {what}", v["published"], lambda f, i=i, k=k, y=y, x=x: bump(f["history_vintages"][i][k], y, x)))
 for i, gd in enumerate(facts0["guides"]):
     if not a.frm <= gd["published"] <= a.to:
         continue
@@ -100,6 +103,7 @@ for i, v in enumerate(facts0["history_vintages"]):
 for i, p in enumerate(facts0["prints"]):
     if a.frm <= p["published"] <= a.to and "jv_name" in p:
         CS.append((f"{p['quarter']} print, the anti-CD20 line's name", p["published"], lambda f, i=i: f["prints"][i].update(jv_name="Anti-CONTROL")))
+CS = CS[:1] + [c for c in CS[1:] if re.search(a.only, c[0])]
 _k, _n = map(int, a.part.split("/"))
 CS = CS[:1] + CS[1:][_k::_n]
 
