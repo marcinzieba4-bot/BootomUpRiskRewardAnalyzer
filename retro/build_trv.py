@@ -16,7 +16,8 @@ or scored):
   - revenue: total revenues as the statement of income adds them, net realized investment gains and losses in, as reported;
   - EPS: GAAP diluted EPS from continuing operations, each year from the latest 10-K that reports it. The history and the P/E window start
     with FY2005: FY2004 is distorted by the merger's charges, and before 2004-04-01 the traded share was The St. Paul Companies' while the
-    10-Ks tabulate Travelers Property Casualty Corp.'s earnings (another company's share is not read: the BKR and FER rule);
+    10-Ks tabulate Travelers Property Casualty Corp.'s earnings (another company's share is not read: the BKR and FER rule). From the FY2015
+    10-K the history holds ten full years, and the window is the plain ten years ('pe_window_start' is null);
   - current-FY EPS: every release guides the year on operating income per diluted share, which also removes realized gains and losses, so the
     range feeds nothing ('eps_guide_operating', the guide line only: the CB rule) and the last full year's EPS stands (the rollover rule);
   - forward revenue growth: no guide, so the latest quarter's revenue growth stands in (the UNP rule); no margin guide, no step;
@@ -25,7 +26,7 @@ or scored):
 The kind is DURABLE, or CYCLICAL where the vintage 10-K calls the industry cyclical (label only). OFFSHORE, the only theme live in 2008-2009, is
 scoped to IT services, and CLOUD, live from 2012-10-30, is read on the vintage 10-K's words ('theme_reads'); the builder refuses events, name and
 listing changes, distributions, splits and any later live theme without a reading until their encoding is decided. Share repurchases and deals
-('capital') are text only: the latest of each that is public on AS_OF.
+('capital') are text only: the latest of each that is public on AS_OF. A recast of the segments is a vintage of its own day.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the
 first trading day after it. Output goes to staging/retrospective/TRV until the series is added to the archive.
@@ -34,6 +35,7 @@ Usage
   python3 retro/build_trv.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_trv.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_trv.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_trv.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TRV/<AS_OF>
 """
 import argparse
@@ -65,6 +67,8 @@ ENGINE_THRESHOLDS = {"npe": (-8, 2, 12, 52), "cr": (2200, 1140, 80, -2030), "nii
 YAHOO_FACTORS = {"1994-06-07": 2.0, "1998-05-12": 2.0}
 # a guide's fields; one the builder does not know is refused
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quotes", "note", "eps_guide_operating", "eps_guide_operating_note"}
+SHORT_HISTORY = ("Travelers' history starts with\n# FY2005, so it is short: a two-year history has one EPS change, and no two-year run.\n")
+FULL_HISTORY = "Travelers' history holds ten\n# years, so none of these bounds applies.\n"
 RULE_T_KEYS = {"npe": (1, False), "cr": (10, True), "nii": (1, False), "bvps": (1, False), "pretax_margin": (10, False)}
 
 
@@ -247,6 +251,11 @@ def build(as_of, facts, raw, spx, engine, out):
     window = [d for d in window if fy(d) not in excluded]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
+    # once the ten years no longer reach back to FY2005, the comments on a short history leave the model (text only)
+    window_from = "from the first year in the history" if h["pe_window_start"] else "the ten years to AS_OF"
+    if not h["pe_window_start"]:
+        assert engine.count(SHORT_HISTORY) == 1, "the engine's comment on the short history"
+        engine = engine.replace(SHORT_HISTORY, FULL_HISTORY)
     window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
@@ -346,7 +355,7 @@ REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
 PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below
 PE_NOW_PCTL     = {pe_now_pctl}    # share of those daily P/Es at or below the AS_OF one
-WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF ({len(window)} trading days; from the first year in the history)
+WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF ({len(window)} trading days; {window_from})
 YEARLY_MIN_PE   = {R(yearly)}   # (calendar year, lowest P/E, date)
 VOL_ANNUAL_PCT  = {vol:.3f}   # 1-yr realized, daily log returns
 VOL_BETA        = {beta:.2f}    # 1-yr beta vs S&P 500

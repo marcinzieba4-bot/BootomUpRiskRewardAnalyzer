@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  TRV  ·  The Travelers Companies, Inc.  ·  $105.99  ·  RETROSPECTIVE as of 2016-01-08
+  Signal: ✕ AVOID   Ratio B: 2.43x   Adj gap: -0.65  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2016-01-08; latest print Q3 2015 (2015-10-20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenue, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2015E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Business & International      $ 16.41  $16.41  $16.81    +0.00    +0.40
+    +8.9% net premiums earned in FY14
+  Bond & Specialty Insurance    $  2.35  $ 2.35  $ 2.40    +0.00    +0.05
+    +4.8% net premiums earned in FY14
+  Personal Insurance            $  8.06  $ 8.06  $ 8.25    +0.00    +0.19
+    -2.7% net premiums earned in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 26.82  $26.82  $27.46    +0.00    +0.64
+  FY2015E = FY14 $27.162B × (1 − 1.3%: the Q3 2015 revenue growth (no Q4 2015 guide), YoY, applied to the year (no FY15 revenue guide)); split pro rata to FY14 net premiums earned by segment (FY14 growth)
+  Q3 2015 (2015-10-20): total revenues $6.794B -1.3% YoY (+1.3% QoQ); net premiums earned +0.8% (written +2.6%); net investment income -14.6%;
+  combined ratio 86.9% (-310.0bp); pre-tax margin 19.24% (+96.9bp); book value per share +3.4%; EPS $2.97 vs $2.69
+  Revenue: total revenues $6,794M vs $6,886M a year earlier (-1.3%), net realized investment gains (losses) of $15M vs $40M in; net premiums earned $6,032M (+0.8%), net written premiums $6,191M (+2.6%), net investment income $614M (-14.6%); GAAP combined ratio 86.9% vs 90.0%, of which catastrophes +1.4 vs +1.4 points ($85M vs $83M pre-tax) and prior year reserve development -3.3 vs -1.9 points; quarter EPS $2.97 vs $2.69 (diluted); operating income per diluted share $2.93 vs $2.61, without net realized investment gains and losses (display only); 311.0M average diluted shares in the quarter; 304.2M shares outstanding vs 331.4M a year earlier; book value per share $79.00 vs $76.42
+  Q4 2015: no revenue, EPS or margin guide in numbers in any filing for FY15; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2015E EPS check:  $26.820B × 18.7% pre-tax × (1−27.5%) ÷ 0.311B  =  $11.72  (FY2015E: no EPS guide in numbers, FY14's $10.70 stands)
+  FY2017E BEAR check: $26.820B × 18.7% ÷ 0.260B  =  $14.00  (scenario $2.76)
+  FY2017E BULL check: $27.460B × 19.1% ÷ 0.260B  =  $14.64  (scenario $14.27)
+  Every 1pp of pre-tax margin ≈ $0.626 EPS ≈ $5.38/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net premiums earned growth             -8.0%     ≥2.0%    ≥12.0%    ≥52.0%     +0.8%  ⚠ BEAR  █░░░
+  Combined ratio (GAAP)               +2200.0bp  ≤1140.0bp   ≤80.0bp  ≤-2030.0bp  -310.0bp  ▲ BULL  ███░
+  Net investment income growth          -20.0%    ≥-8.0%     ≥5.0%    ≥42.0%    -14.6%  ⚠ BEAR  █░░░
+  Book value per share growth           -69.0%   ≥-27.0%    ≥15.0%    ≥18.0%     +3.4%  ◦ BASE  ██░░
+  Pre-tax margin change               -2700.0bp  ≥-1320.0bp   ≥60.0bp  ≥1650.0bp   +96.9bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   2.51 / 4.00  (back-solved from $105.99 + 15% hurdle)
+  SCA adjustment:    -0.04  ·  EPP-distance adj -0.10  →  Adj composite 1.86  →  Gap -0.65  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 total revenues +3.7%, net premiums earned +4.8%, combined ratio 89.0%; Q3 combined ratio 86.9% (-310bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 9.9x FY15E vs a 8.6x 10-yr median (75th percentile of its own range)  (-0.42 × 25%  =  -0.105)
+    -  Growth vs own history: Q3 2015 revenue growth (no Q4 2015 guide) -1.3% vs a 1.8% 9-yr median  (-0.31 × 20%  =  -0.062)
+    +  Book value $79.00 a share (+3.4% YoY) at the end of Q3 2015 (FY14 $77.08), dividend $2.44 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net premiums earned growth             +0.8%     -8.0%   -8.8%  Premiums shrink as prices soften or e…
+  Combined ratio (GAAP)               -310.0bp  +2200.0bp  +2510.0bp  Losses and expenses take more of prem…
+  Net investment income growth          -14.6%    -20.0%   -5.4%  Yields and invested assets fall
+  Book value per share growth            +3.4%    -69.0%  -72.4%  Investment marks and losses erode cap…
+  Pre-tax margin change                +96.9bp  -2700.0bp  -2796.9bp  Realized losses and claims outrun rev…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$48.91  (model)  /  $20.15 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: revenue went from -1.2% (Q2 2015) to -1.3% YoY (Q3 2015), +1.3% on the quarter before;
+  the bear case needs the combined ratio (-310.0bp YoY now) rising further
+  and book value (+3.4% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment marks show up in book value before they reach earnings.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $10.70  (FY2015E: no EPS guide in numbers, FY14's $10.70 stands)
+  Min viable P/E at panic:          7x  [median of calendar-year P/E lows: 2006 6.9x, 2007 7.1x, 2008 6.3x, 2009 5.3x, 2010 7.2x, 2011 13.9x, 2012 9.0x, 2013 7.5x, 2014 7.5x, 2015 9.0x, 2016 9.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $74.90/share
+  Current $105.99 vs Updated EPP $74.90:  +42%  ⚠ far above floor — large drawdown room
+  Bear $20.15 vs Updated EPP $74.90:  -73%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net premiums earned growth                     2.0       +1.2   BASE floor (vs +1 now)
+  Combined ratio (GAAP)                       1140.0    +1450.0   BASE floor (vs -310 now)
+  Net investment income growth                  -8.0       +6.6   BASE floor (vs -15 now)
+  Book value per share growth                  -27.0      -30.4   BASE floor (vs +3 now)
+  Pre-tax margin change                      -1320.0    -1416.9   BASE floor (vs +97 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $10.70 × (1+5.2%)² = $11.84
+  At 8x P/E (conservative):  $94.71/share
+  + Cumul. dividends (2yr):  +$5.03/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $94.71  (▼11.28 from $105.99)
+  Conservative total return:  -6% over 2yr  = -3%/yr
+
+  5.2% EPS growth is what is left once the premium multiple (9.9x)
+  mean-reverts to 8x. Breakeven at 8x needs FY2017E EPS of $12.62,
+  i.e. 8.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $95.21  –  $116.48  (at 51th pct of range)
+  Annual dividend:      $2.44/share  (yield 2.3%)
+  Realized vol:         18% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.90
+  1-sigma range (1yr):  $87.02  –  $124.96  ($105.99 ± 18%)
+  2-sigma range (1yr):  $68.05  –  $143.93
+  ────────────────────────────────────────────────────────────
+  Bear $20.15 requires:  ~4.5σ price move  (unusual — requires fundamental break)
+  An insurer whose earnings follow the underwriting cycle, catastrophes and markets: the stock is +10% off its June
+  low (52 weeks) while revenue went from -1.2% (Q2 2015) to -1.3% YoY (Q3 2015), +1.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.76    7.3x  $  20.15    17.6%      9.1%    +8.5pp  EPS -49.2%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE       12.29    8.6x  $ 105.69    61.5%     31.7%   +29.7pp  EPS +7.2%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       14.27    9.9x  $ 141.27    17.6%     49.8%   -32.2pp  EPS +15.5%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      31.02   11.8x  $ 366.04     3.3%      9.4%    -6.1pp  EPS +70.3%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $105.55  /  Market EV: $140.10  /  Current: $105.99
+  Conservative EV (2yr, ④): $94.71 + $5.03 divs = $99.73 total value
+  Downside (→ Bear $20.15): 81.0%   Upside (→ Bull $141.27): 33.3%   Ratio B 2.43x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $105.99 the market needs $140.17 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.51 against a model
+  read of 1.86: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.43x     +42%    -0.65  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.36x     +42%    -0.28  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     5.23x     +42%    -0.97  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.15x     +42%    -0.60  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.78x     +42%    -0.71  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.43x     +42%    -0.35  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.43x      -1%    -0.35  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.43x     +42%    -0.49  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2015 earnings (late January) — revenue against the Q3 2015 revenue growth (no Q4 2015 guide): -1.3% YoY
+  (2) Underwriting — the combined ratio was 86.9% in Q3 2015 (-310.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY15 guide — none in any filing: Travelers gives no earnings outlook in numbers for the year
+  (4) Book value — $79.00 a share at the end of Q3 2015 (+3.4% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 10x — dividend $2.44 a year, $0.61 a quarter ('The Board of Directors today declared a quarterly dividend of $0.61 per share, an increase of 11%.'); book value $79.00 a share at the end of Q3 2015; repurchases (Q3 2015 release): 'The Company repurchased 7.3 million shares during the third quarter and 21.5 million shares year-to-date at a total cost of $750 million and $2.223 billion, respectively, leaving $4.334 billion of remaining capacity'; deal (FY2014 10-K): 'In December 2014, the Company announced that its joint venture with JMalucelli in Brazil will acquire a majority interest in Cardinal Compañía de Seguros, a Colombian start-up surety provider.'
+  ✕ AVOID  |  EPP floor $74.90  |  ADD below ~$89.84  |  TRIM above $141.27
+════════════════════════════════════════════════════════════════════════
+
