@@ -118600,7 +118600,7 @@ whether a filing gives a GAAP EPS range; the fiscal year in which fiscal 2015's 
 
 <!-- end of MDT -->
 
-## CVS (CVS Caremark Corporation, later CVS Health Corporation): the hundred-and-eighty-fifth ticker, in staging, 2008-2021
+## CVS (CVS Caremark Corporation, later CVS Health Corporation): the hundred-and-eighty-fifth ticker, in staging, 2008-2026
 
 The CVS series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/CVS.json`), generator
 (`retro/generators/cvs/gen_cvs.py`), builder (`retro/build_cvs.py`, from TGT's) and engine (`retro/templates/cvs_engine.py.tmpl`, the LOW signal
@@ -118942,6 +118942,96 @@ Judgement calls that could carry hindsight:
 
 **For the next range (2022-2026).** Start on 2022-01-03 with the Q4 FY21 release and the FY2021 10-K (February 2022). The ten years then start at fiscal 2012, whose diluted shares are in the FY2014 10-K. The 2022 ranges of 2021-12-09 (EPS $7.04-7.24, total
 revenues $304.0-309.0 billion) are in the sheet. FY2021 takes the store and goodwill impairments: test it on its own release. The FY2020 10-K has no five-year table, so later vintages supply three years each. Load the sheet by its hash.
+
+### CVS 2022-2026: two distorted years out, one withdrawal, a guided loss, a recast vintage
+
+259 more dates (2022-01-07 to 2026-12-18), none refused. `gen_cvs_2022.py` loads the committed sheet, checks its hash and only appends. The builder gains three encodings (a guided loss, a notice that outlives a
+recast, the renamed cost line); the engine template is unchanged, and all 731 earlier models rebuild byte for byte. 2021-12-31 already covers the last week of 2021. This closes the series.
+
+```bash
+python3 -I retro/generators/cvs/gen_cvs_2022.py --filings <dir> --check     # the docstring lists the downloads
+python3 retro/build_cvs.py --weekly 2022-01-03 2026-12-18                   # 259 dates, 2022-01-07 .. 2026-12-18
+python3 retro/generators/cvs/controls_cvs.py 2022-01-01 2026-12-18
+python3 retro/generators/cvs/sens_cvs_2022.py <scratch>
+```
+
+Read: the FY2021 to FY2025 10-Ks, the recast of 2023-05-25, the 20 earnings releases, the investor-day releases of 2023-12-05 and 2025-12-09, and the 8-Ks on guidance (2022-01-11, 2023-01-09, 2024-10-18), the two purchases, Omnicare's
+Chapter 11 and the planned separation. The other 8-Ks were screened by item and exhibit, and the 10-Qs were searched for guidance words. 552 strings pass `verbatim.py`. Yahoo matches the closes of December 31 in all five 10-Ks to the
+cent. The first-year diluted shares come from the FY2014 to FY2018 10-Ks. Decided on 2026-12-25, before any outcome of these dates was computed:
+
+- **Fiscal 2022 and fiscal 2025 are out of the EPS history, as distorted years** (the AAPL FY2002 test on the PFE measure: after tax, a share). The generator computes the test from each Q4 release's own reconciliation: every listed item but
+  amortization, with the release's one tax line allocated pro rata. It refuses to run if the author's choice differs from the test. No filing publishes the figure 'without', and it enters no model.
+
+  | Fiscal year | GAAP EPS | Without its one-offs | Ratio | Largest items before tax |
+  |---|---|---|---|---|
+  | 2021 | $5.95 | $7.19 | 0.83 | store impairments $1,358M, goodwill $431M |
+  | **2022** | $3.14 | $7.67 | **0.41** | opioid litigation $5,803M, loss on assets held for sale $2,533M |
+  | 2023 | $6.47 | $7.60 | 0.85 | restructuring $507M, acquisition costs $487M |
+  | 2024 | $3.66 | $4.22 | 0.87 | restructuring $1,179M, a debt gain of $491M |
+  | **2025** | $1.39 | $5.28 | **0.26** | goodwill $5,725M, legacy litigation $1,220M, less a $1,928M tax benefit |
+
+  Adjusted EPS ($8.69 and $6.75) also adds back amortization, so no company figure leaves out only the one-offs. Each year leaves on its Q4 release and its own days leave the P/E window ("10-yr ex-FY18 ex-FY22 ex-FY25"). Every vintage keeps
+  at least seven of its ten years.
+- **EPS stays GAAP, one-offs in, and so do the ranges,** as in 2018. The range of November 2022 falls from $7.23-7.43 to $3.12-3.22 with the opioid and long-term care charges, and 14 dates trade on it at 27 to 32 times.
+- **"At least" figures are words** (the section's rule). Fiscal 2024 was guided at "at least" $7.06, then $5.64, so 2023's $6.47 stands from 2024-02-08 to 2024-08-02. In November 2026 "at least $6.98" is shown beside the standing $6.84-7.04.
+- **One withdrawal.** On 2024-10-18 "investors should no longer rely on the Company's previous guidance", so $4.95-5.20 is void and 2023's $6.47 stands again until the Q4 release. That release's estimate for the third quarter alone is no field.
+- **Two guided losses.** The ranges of 2025-10-29 ($(0.34) to $(0.24)) and 2025-12-09 ($(0.32) to $(0.22)) have no P/E, so 2024's $3.66 stands on 15 dates (the LLY 2008 rule). The year ended at $1.39, after a tax benefit in its fourth quarter.
+- **Revenue guides.** The $304.0-309.0 billion of 2021-12-09 sets BASE for 2022 (+4.1 to +5.8%, while the quarters grew 10 to 11%). The 8-K of 2023-01-09 gives the range then in force, $309-314 billion, and expects to exceed it: the last numeric range
+  is used, with those words. $351.5-357.3 billion for 2023 (2023-12-05) reaches nine dates. The later figures are all "at least" and stay words. All other dates take the latest quarter's growth.
+- **The recast of 2023-05-25 is a vintage of its own day.** It moves the segments (Pharmacy & Consumer Wellness, Health Services) and, for the insurance-contract standard adopted in 2023, consolidated figures: 2021's EPS $6.02 for $5.95 and the excluded
+  2022's $3.26 for $3.14. It speaks as of February 2023, so the two purchases' notices stay beside it.
+- **Signify Health (closed 2023-03-29) and Oak Street Health (2023-05-02) stay in growth, as published.** Each enters on its closing filing, in words. The agreements of September 2022 and February 2023 add nothing.
+- **The loss of a large pharmacy-benefit client** in January 2024 is in growth too: +11.9% becomes +3.7% and +2.6%.
+- **Gross profit** is total revenues less cost of products sold and benefit costs, which the releases call health care costs from the Q2 FY23 one. Premium deficiency reserves (from Q3 FY24) are inside it and stay in.
+- **Notices, words only:** the long-term care business's Chapter 11 filing (from 2025-09-23) and the intent to separate into two companies (2026-11-04, completion expected in the first half of 2028). Neither changes a figure.
+- **ECOMMERCE stays on the watch list,** in each 10-K's own section on retail competition: "internet companies (e.g., Amazon)", from the FY2023 10-K "online retailers (e.g., Amazon)". Nothing is re-filed.
+- **GENAI (live 2022-11-30), read: no event.** The 10-Ks speak of artificial intelligence as a tool the company invests in "to further automate, reduce cost and improve the experience". The FY2025 10-K adds its risks (security, regulation, failed integration). None
+  names a product or service that AI replaces.
+- **GLP1 (live 2023-08-08), read: no event.** The theme's scope is lower demand for snacks, drinks and devices. The 10-Ks name GLP-1 drugs as claims and drug mix, as a supply and pricing risk and as a weight-management service, never as lost demand.
+- **Dividends:** $0.605 a quarter (FY2022 10-K, 2023-02-08), $0.665 (2023-12-05), unchanged since.
+- **Adds nothing:** reaffirmations (2022-06-09 to 2025-04-08), Medicare star ratings, the opioid settlement with Florida (in the Q1 FY22 figures), the store and prescription-file purchases from Rite Aid, repurchase programs, debt offerings and tenders, officer and director 8-Ks.
+- **Anachronism list:** "pharmacy and consumer wellness" (2023-05-03).
+
+**Checks.** `run` passes on 259 of 259 dates; its warnings are the next year in dividend and guide words, and 2028 in the separation notice. `leak_scan --show 9999`: 1 hit, read, a 52-week low of $51.80 on 2026-01-16. `forward_refs`: 2, the payment year of a dividend and 2028, both
+stated by the company. `selftext`: 0 misses in 928 tokens. Controls: 63 altered facts, none changes an earlier date, 56 change the first weekly date on or after publication, 7 are inert (five full-year revenues of Q4 prints, replaced by the 10-K of the same morning; two
+early guides for the next year). Firewall: 0 files changed at 32 cutoffs (every source date of the range, 2022-01-01, 2022-11-30, 2023-08-08, 2026-12-19), with this range's new kinds of fact among the plants.
+
+Seen in the build (method behaviour, not tuned):
+- **143 dates CHEAP, 112 RICH, 4 FAIR; 143 BUY, 108 AVOID, 7 WATCHLIST, 1 ACCUMULATE.** CHEAP runs from 2022-02-10 to 2022-10-28 and from 2023-02-09 to 2025-02-07. RICH are most of January 2022, the 14 dates on the impaired 2022 range, and every date from 2025-02-13 but three (FAIR, March and April 2026).
+- **The switch of February 2025 has two causes** on one release: the current year's EPS goes from 2023's $6.47 to the 2025 guide of $4.71, and 2024's fall to $3.66 becomes the decade's worst year (-43.4%). The BEAR price drops from $65 to $16.
+- **The multiple** falls to 6.9x on 2024-12-20 ($44.36 on 2023's $6.47), the lowest of its window, and the price is below the EPP floor on 71 dates.
+- **BASE** is +10.3%/yr in January 2022, +4.5 to +10.8% to April 2024, +1.5 to +7.1% after.
+- **86 of the 259 dates change class in at least one robustness variant.**
+- **The last date, 2026-12-18:** $79.01, 11.4x the 2026 guide, RICH and AVOID.
+
+How far each call moves the classes (259 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| a five-year P/E window | 57 (51 away from CHEAP) | 43 |
+| every data signal at its BEAR value | 56 (50 from CHEAP to RICH) | 0 |
+| 2022 and 2025 both kept at GAAP | 52 (47 from RICH to FAIR) | 55 |
+| every year without the one-offs (adjusted EPS less the amortization after tax, worked out here), 2018, 2022 and 2025 in | 36 (both ways) | 35 |
+| every year on adjusted EPS, amortization added back, 2018, 2022 and 2025 in | 30 (26 away from RICH) | 28 |
+| only 2022 kept at GAAP | 29 (27 from RICH to FAIR) | 32 |
+| every quarter's growth at same-store sales, no revenue guide | 24 (away from RICH) | 21 |
+| the November 2022 range without the charges ($7.23-7.43 standing) | 14 (to CHEAP) | 14 |
+| only 2025 kept at GAAP | 10 (to FAIR) | 5 |
+| every data signal at its XBULL value | 8 (away from RICH) | 0 |
+| 2022 in at $8.00 and 2025 at $5.28, the test's own figures | 5 | 5 |
+| the "at least" revenue figures read as guides | 3 (to RICH) | 3 |
+| no share-count term | 2 (to FAIR) | 3 |
+| the "at least" EPS figures read as guides; the withdrawal of October 2024 not used; the guided losses not used ($3.84-3.94 standing) | 0 each | 0 each |
+| no revenue guide used; the two purchases' quarters at same-store sales; gross margin, or the operating margin of the charge quarters, not scored | 0 each | 0 each |
+| the recast not used; EPP floor at the 10th-percentile P/E; no ECOMMERCE watch | 0 each | 0 each |
+
+Judgement calls that could carry hindsight:
+- the ten-year P/E window (frozen rule; 57 classes);
+- 2022 and 2025 excluded by the distorted-year test rather than kept at GAAP (52 classes). The test, its measure and its threshold are older than this range;
+- GAAP ranges with their charges as the current year's EPS (14 classes in 2022-2023);
+- 2023's $6.47 standing through most of 2024 and 2024's $3.66 through the guided losses (no class);
+- the signal set of 2008, kept for a company whose largest changes of these years were the insurer's medical costs (at most 56 classes);
+- GENAI and GLP1 read as out of scope, ECOMMERCE not re-filed (no price state moves; the class label would). No press report was searched.
 
 <!-- end of CVS -->
 
