@@ -6724,6 +6724,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   cut to $0.87 by the 10-K ($34M more tax), FY2015 $1.12, FY2016 $1.54, FY2017 $3.17. The company's figure still leaves out amortization. FY2009, FY2012 and FY2013 stay gaps. Outlooks against the quarter before to August 2016 ("a couple" is two), in dollars from
   2016-11-18 (`level_stated`). Tokyo Electron, ended 2015-04-27, and three buyback programs are text; the segments of August 2016 enter the bridge with the FY2016 10-K. Dividend $0.10 throughout. No later theme applies; CYCLICAL on softer words.
   CHEAP 82, FAIR 33, RICH 93; BUY 48. FY2012 and FY2013 as reported move 129 classes, a two-year window 105, four quarters' EPS 104, BASE at most +20% 42. The variants are split on 115 dates.
+  2018-2021 (209 dates from 2018-01-05, none refused; `gen_amat_2018.py`): GAAP of each year, all past the one-off test: FY2018 $3.23 (76% of its EPS without the $1,112M of tax-law charges), FY2019 $2.86, FY2020 $3.92, FY2021 $6.40. A new revenue standard restates
+  FY2018 to $2.96 with the Q4 FY19 release (`restated`) and FY2017 to $3.25 with the FY2019 10-K; the fiscal 2019 outlooks are read against year-ago quarters on the old standard. The Q2 FY20 outlook is withdrawn on 2020-03-24 (`withdrawn`) and the Q2 FY20 release has
+  none: the latest quarter's growth stands in to 2020-08-07. Kokusai Electric (2019-07-01 to 2021-03-29, a $154M fee) and two buyback programs are text. Dividend $0.20, $0.21, $0.22, $0.24. EV and CRYPTO read, out of scope. The 10-Ks print no price ranges any more.
+  CHEAP 77 (all of 2018), FAIR 31, RICH 101 (all of 2021); BUY 101. Four quarters' EPS move 50 classes, the company's figures 46, BULL and XBULL at BASE's rate 45, FY2018 at $4.27 41, a two-year window 44. 2019 is the least certain year.
 <!-- AMAT notes end -->
 <!-- STT notes start -->
   STT (State Street Corporation, NYSE: STT, CIK 93751), the two-hundred-and-first ticker, sits in `staging/retrospective/STT` (2008-01-04 to 2009-12-31, 105 dates, none refused;
