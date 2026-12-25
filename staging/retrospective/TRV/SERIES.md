@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $158.19 | Travelers Q3 2021 results release and financial supplement | 2.15 | -0.57 | 3.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.4% | +15.5pp | +10.4% | ✗ |
 | 2021-12-23 | $154.65 | Travelers Q3 2021 results release and financial supplement | 2.15 | -0.51 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.1% | +21.7pp | +12.9% | ✗ |
 | 2021-12-31 | $156.43 | Travelers Q3 2021 results release and financial supplement | 2.15 | -0.55 | 2.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.6% | +23.8pp | +11.6% | ✗ |
+| 2022-01-07 | $166.24 | Travelers Q3 2021 results release and financial supplement | 2.15 | -0.69 | 4.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.7% | +17.5pp | +5.0% | ✗ |
+| 2022-01-14 | $163.21 | Travelers Q3 2021 results release and financial supplement | 2.15 | -0.66 | 3.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.5% | +19.1pp | +7.0% | ✗ |
+| 2022-01-21 | $162.61 | Travelers Q4 2021 results release and financial supplement | 2.15 | +0.17 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +34.8% | +21.7pp | +7.6% | ✗ |
+| 2022-01-28 | $166.82 | Travelers Q4 2021 results release and financial supplement | 2.15 | +0.11 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.3% | +18.1pp | +5.1% | ✗ |
+| 2022-02-04 | $171.90 | Travelers Q4 2021 results release and financial supplement | 2.15 | +0.05 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.4% | +16.3pp | +2.3% | ✗ |
+| 2022-02-11 | $171.76 | Travelers Q4 2021 results release and financial supplement | 2.15 | +0.05 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.3% | +12.6pp | +2.7% | ✓ |
+| 2022-02-18 | $170.63 | Travelers Q4 2021 results release and financial supplement | 2.15 | -0.20 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.9% | +13.9pp | +3.8% | ✓ |
+| 2022-02-25 | $173.44 | Travelers Q4 2021 results release and financial supplement | 2.15 | -0.25 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.8% | +12.8pp | +2.4% | ✓ |
+| 2022-03-04 | $173.40 | Travelers Q4 2021 results release and financial supplement | 2.15 | -0.25 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.7% | +9.2pp | +2.9% | ✓ |
+| 2022-03-11 | $173.73 | Travelers Q4 2021 results release and financial supplement | 2.15 | -0.25 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.5% | +5.7pp | +3.2% | ✓ |
+| 2022-03-18 | $180.31 | Travelers Q4 2021 results release and financial supplement | 2.15 | -0.37 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +27.4% | +9.0pp | +0.0% | ✗ |
+| 2022-03-25 | $187.75 | Travelers Q4 2021 results release and financial supplement | 2.15 | -0.63 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.2% | +6.5pp | -3.3% | ✗ |
+| 2022-04-01 | $185.25 | Travelers Q4 2021 results release and financial supplement | 2.15 | -0.57 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +27.3% | +9.1pp | -1.5% | ✗ |
+| 2022-04-08 | $184.86 | Travelers Q4 2021 results release and financial supplement | 2.15 | -0.56 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +28.9% | +10.1pp | -0.7% | ✗ |
+| 2022-04-14 | $184.24 | Travelers Q4 2021 results release and financial supplement | 2.15 | -0.54 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.2% | +4.5pp | +0.1% | ✗ |
+| 2022-04-20 | $177.71 | Travelers Q1 2022 results release and financial supplement | 2.20 | -0.35 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.8% | +10.5pp | +4.2% | ✗ |
+| 2022-04-29 | $171.06 | Travelers Q1 2022 results release and financial supplement | 2.20 | -0.22 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +29.0% | +2.0pp | +8.8% | ✓ |
+| 2022-05-06 | $171.64 | Travelers Q1 2022 results release and financial supplement | 2.20 | -0.23 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +30.3% | +1.5pp | +8.8% | ✓ |
+| 2022-05-13 | $172.78 | Travelers Q1 2022 results release and financial supplement | 2.20 | -0.25 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.8% | -3.1pp | +8.5% | ✓ |
+| 2022-05-20 | $168.24 | Travelers Q1 2022 results release and financial supplement | 2.20 | -0.17 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +32.7% | -6.7pp | +11.8% | ✓ |
+| 2022-05-27 | $177.83 | Travelers Q1 2022 results release and financial supplement | 2.20 | -0.35 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.3% | -6.4pp | +6.1% | ✓ |
+| 2022-06-03 | $174.19 | Travelers Q1 2022 results release and financial supplement | 2.20 | -0.29 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +25.2% | -6.6pp | +8.8% | ✓ |
+| 2022-06-10 | $169.30 | Travelers Q1 2022 results release and financial supplement | 2.20 | -0.18 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.4% | -10.4pp | +12.3% | ✓ |
+| 2022-06-17 | $161.88 | Travelers Q1 2022 results release and financial supplement | 2.20 | -0.03 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +33.4% | -19.3pp | +17.9% | ✗ |
+| 2022-06-24 | $166.72 | Travelers Q1 2022 results release and financial supplement | 2.20 | -0.12 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.3% | -11.2pp | +14.8% | ✓ |
+| 2022-07-01 | $171.18 | Travelers Q1 2022 results release and financial supplement | 2.20 | -0.21 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.2% | -23.4pp | +12.2% | ✗ |
+| 2022-07-08 | $169.00 | Travelers Q1 2022 results release and financial supplement | 2.20 | -0.17 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.5% | -20.8pp | +13.9% | ✗ |
+| 2022-07-15 | $156.18 | Travelers Q1 2022 results release and financial supplement | 2.20 | +0.11 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +41.7% | -7.6pp | +23.8% | ✓ |
+| 2022-07-22 | $156.42 | Travelers Q2 2022 results release and financial supplement | 1.85 | -0.29 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.3% | -7.4pp | +24.1% | ✓ |
+| 2022-07-29 | $158.70 | Travelers Q2 2022 results release and financial supplement | 1.85 | -0.35 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.7% | +4.3pp | +22.8% | ✓ |
+| 2022-08-05 | $158.96 | Travelers Q2 2022 results release and financial supplement | 1.85 | -0.35 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.2% | +7.8pp | +23.2% | ✓ |
+| 2022-08-12 | $171.56 | Travelers Q2 2022 results release and financial supplement | 1.85 | -0.62 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +26.8% | -1.2pp | +14.6% | ✓ |
+| 2022-08-19 | $172.64 | Travelers Q2 2022 results release and financial supplement | 1.85 | -0.64 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +31.4% | -4.4pp | +14.5% | ✓ |
+| 2022-08-26 | $166.84 | Travelers Q2 2022 results release and financial supplement | 1.85 | -0.53 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +38.2% | -3.4pp | +19.2% | ✗ |
+| 2022-09-02 | $162.70 | Travelers Q2 2022 results release and financial supplement | 1.85 | -0.43 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +45.0% | -2.1pp | +22.9% | ✓ |
+| 2022-09-09 | $164.15 | Travelers Q2 2022 results release and financial supplement | 1.85 | -0.48 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +51.1% | +13.4pp | +22.6% | ✓ |
+| 2022-09-16 | $162.33 | Travelers Q2 2022 results release and financial supplement | 1.85 | -0.43 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +54.1% | +5.1pp | +24.9% | ✓ |
+| 2022-09-23 | $155.48 | Travelers Q2 2022 results release and financial supplement | 1.85 | -0.26 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +59.1% | +0.6pp | +31.3% | ✓ |
+| 2022-09-30 | $153.20 | Travelers Q2 2022 results release and financial supplement | 1.85 | -0.21 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +58.0% | -6.4pp | +34.2% | ✓ |
+| 2022-10-07 | $156.88 | Travelers Q2 2022 results release and financial supplement | 1.85 | -0.31 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +49.1% | -11.1pp | +31.9% | ✓ |
+| 2022-10-14 | $163.30 | Travelers Q2 2022 results release and financial supplement | 1.85 | -0.45 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +51.9% | -15.2pp | +27.6% | ✗ |
+| 2022-10-20 | $170.87 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.38 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +60.0% | -3.7pp | +22.9% | ✓ |
+| 2022-10-28 | $181.96 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.60 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +43.1% | -9.7pp | +16.5% | ✗ |
+| 2022-11-04 | $183.06 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.73 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.0% | -18.0pp | +16.7% | ✗ |
+| 2022-11-11 | $181.73 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.59 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.5% | -7.1pp | +18.5% | ✗ |
+| 2022-11-18 | $184.56 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.76 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.6% | -5.3pp | +17.6% | ✗ |
+| 2022-11-25 | $188.91 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.85 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.5% | -9.4pp | +15.7% | ✗ |
+| 2022-12-02 | $189.54 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.86 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +43.2% | -8.4pp | +16.1% | ✗ |
+| 2022-12-09 | $185.65 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.78 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +39.5% | -17.7pp | +19.4% | ✗ |
+| 2022-12-16 | $182.80 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.72 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +39.1% | -22.2pp | +21.9% | ✗ |
+| 2022-12-23 | $189.48 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.86 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.6% | -27.2pp | +18.2% | ✓ |
+| 2022-12-30 | $187.49 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.82 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.2% | -25.1pp | +19.9% | ✗ |
+| 2023-01-06 | $193.87 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.94 | 2.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.9% | -28.0pp | +16.4% | ✓ |
+| 2023-01-13 | $193.92 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.94 | 2.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.5% | -24.8pp | +16.8% | ✓ |
+| 2023-01-20 | $185.33 | Travelers Q3 2022 results release and financial supplement | 2.05 | -0.77 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.6% | -20.8pp | +22.5% | ✗ |
+| 2023-01-25 | $190.74 | Travelers Q4 2022 results release and financial supplement | 1.85 | -1.49 | 6.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.0% | -24.2pp | +19.3% | ✓ |
+| 2023-02-03 | $182.76 | Travelers Q4 2022 results release and financial supplement | 1.85 | -1.39 | 4.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.3% | -10.0pp | +25.0% | ✗ |
+| 2023-02-10 | $186.75 | Travelers Q4 2022 results release and financial supplement | 1.85 | -1.44 | 5.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.1% | -17.5pp | +22.6% | ✗ |
+| 2023-02-17 | $185.75 | Travelers Q4 2022 results release and financial supplement | 1.85 | -1.71 | 5.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.6% | -20.4pp | +23.5% | ✗ |
+| 2023-02-24 | $185.33 | Travelers Q4 2022 results release and financial supplement | 1.85 | -1.70 | 5.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.3% | -15.8pp | +24.0% | ✗ |
+| 2023-03-03 | $183.59 | Travelers Q4 2022 results release and financial supplement | 1.85 | -1.67 | 4.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.5% | -1.3pp | +25.6% | ✗ |
+| 2023-03-10 | $175.68 | Travelers Q4 2022 results release and financial supplement | 1.85 | -1.51 | 3.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.7% | +1.9pp | +31.6% | ✗ |
+| 2023-03-17 | $165.03 | Travelers Q4 2022 results release and financial supplement | 1.85 | -1.25 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.6% | +17.1pp | +40.6% | ✗ |
+| 2023-03-24 | $164.91 | Travelers Q4 2022 results release and financial supplement | 1.85 | -1.25 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.3% | +13.7pp | +41.1% | ✗ |
+| 2023-03-31 | $171.41 | Travelers Q4 2022 results release and financial supplement | 1.85 | -1.40 | 2.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.5% | +18.4pp | +36.1% | ✗ |
+| 2023-04-06 | $171.27 | Travelers Q4 2022 results release and financial supplement | 1.85 | -1.40 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.2% | +19.4pp | +36.6% | ✗ |
+| 2023-04-14 | $168.37 | Travelers Q4 2022 results release and financial supplement | 1.85 | -1.33 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.9% | +19.8pp | +39.2% | ✗ |
+| 2023-04-20 | $179.26 | Travelers Q1 2023 results release and financial supplement | 2.00 | -1.27 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.3% | +16.1pp | +31.0% | ✗ |
+| 2023-04-28 | $181.14 | Travelers Q1 2023 results release and financial supplement | 2.00 | -1.31 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.0% | +13.2pp | +30.2% | ✗ |
+| 2023-05-05 | $182.30 | Travelers Q1 2023 results release and financial supplement | 2.00 | -1.34 | 2.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.3% | +11.3pp | +30.0% | ✗ |
+| 2023-05-12 | $182.09 | Travelers Q1 2023 results release and financial supplement | 2.00 | -1.33 | 2.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.7% | +6.7pp | +30.7% | ✗ |
+| 2023-05-19 | $183.72 | Travelers Q1 2023 results release and financial supplement | 2.00 | -1.37 | 3.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.9% | +8.5pp | +30.1% | ✗ |
+| 2023-05-26 | $172.29 | Travelers Q1 2023 results release and financial supplement | 2.00 | -1.06 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +62.1% | +20.9pp | +39.3% | ✗ |
+| 2023-06-02 | $175.13 | Travelers Q1 2023 results release and financial supplement | 2.00 | -1.16 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +62.5% | +20.7pp | +37.7% | ✗ |
+| 2023-06-09 | $175.60 | Travelers Q1 2023 results release and financial supplement | 2.00 | -1.17 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.6% | +13.9pp | +38.0% | ✗ |
+| 2023-06-16 | $176.75 | Travelers Q1 2023 results release and financial supplement | 2.00 | -1.19 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.7% | +14.8pp | +37.8% | ✗ |
+| 2023-06-23 | $173.72 | Travelers Q1 2023 results release and financial supplement | 2.00 | -1.11 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +58.8% | +17.1pp | +40.7% | ✗ |
+| 2023-06-30 | $173.66 | Travelers Q1 2023 results release and financial supplement | 2.00 | -1.11 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +58.8% | +16.3pp | +41.4% | ✗ |
+| 2023-07-07 | $171.65 | Travelers Q1 2023 results release and financial supplement | 2.00 | -1.04 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +55.7% | +11.0pp | +43.6% | ✗ |
+| 2023-07-14 | $165.95 | Travelers Q1 2023 results release and financial supplement | 2.00 | -0.83 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +58.9% | +16.8pp | +49.1% | ✗ |
+| 2023-07-21 | $172.82 | Travelers Q2 2023 results release and financial supplement | 2.00 | -1.06 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +57.1% | +15.0pp | +43.7% | ✗ |
+| 2023-07-28 | $173.26 | Travelers Q2 2023 results release and financial supplement | 2.00 | -1.06 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +51.9% | +9.5pp | +43.9% | ✗ |
+| 2023-08-04 | $168.65 | Travelers Q2 2023 results release and financial supplement | 2.00 | -0.90 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +60.9% | +16.5pp | +48.4% | ✗ |
+| 2023-08-11 | $166.86 | Travelers Q2 2023 results release and financial supplement | 2.00 | -0.81 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +63.3% | +17.5pp | +50.6% | ✗ |
+| 2023-08-18 | $162.47 | Travelers Q2 2023 results release and financial supplement | 2.00 | -0.62 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +68.2% | +17.6pp | +55.4% | ✗ |
+| 2023-08-25 | $161.64 | Travelers Q2 2023 results release and financial supplement | 2.00 | -0.60 | 1.60x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +73.6% | +24.4pp | +56.8% | ✗ |
+| 2023-09-01 | $162.30 | Travelers Q2 2023 results release and financial supplement | 2.00 | -0.61 | 1.62x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +72.4% | +26.3pp | +56.7% | ✗ |
+| 2023-09-08 | $159.89 | Travelers Q2 2023 results release and financial supplement | 2.00 | -0.54 | 1.53x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +76.2% | +27.5pp | +59.6% | ✗ |
+| 2023-09-15 | $164.80 | Travelers Q2 2023 results release and financial supplement | 2.00 | -0.68 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +72.8% | +20.9pp | +55.3% | ✗ |
+| 2023-09-22 | $167.84 | Travelers Q2 2023 results release and financial supplement | 2.00 | -0.83 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +69.5% | +11.3pp | +52.9% | ✗ |
+| 2023-09-29 | $163.31 | Travelers Q2 2023 results release and financial supplement | 2.00 | -0.62 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +74.5% | +15.9pp | +57.6% | ✗ |
+| 2023-10-06 | $162.95 | Travelers Q2 2023 results release and financial supplement | 2.00 | -0.60 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +78.7% | +19.0pp | +58.6% | ✗ |
+| 2023-10-13 | $164.21 | Travelers Q2 2023 results release and financial supplement | 2.00 | -0.63 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +69.8% | +12.8pp | +57.9% | ✗ |
+| 2023-10-19 | $163.94 | Travelers Q3 2023 results release and financial supplement | 2.35 | -0.04 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +64.9% | +5.8pp | +58.3% | ✓ |
+| 2023-10-27 | $160.68 | Travelers Q3 2023 results release and financial supplement | 2.35 | +0.05 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +73.5% | +3.1pp | +61.7% | ✓ |
+| 2023-11-03 | $168.41 | Travelers Q3 2023 results release and financial supplement | 2.35 | -0.16 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +63.9% | +3.4pp | +54.5% | ✓ |
+| 2023-11-10 | $169.96 | Travelers Q3 2023 results release and financial supplement | 2.35 | -0.21 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +71.1% | +13.2pp | +53.5% | ✓ |
+| 2023-11-17 | $171.82 | Travelers Q3 2023 results release and financial supplement | 2.35 | -0.25 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +70.5% | +19.6pp | +52.1% | ✗ |
+| 2023-11-24 | $177.54 | Travelers Q3 2023 results release and financial supplement | 2.35 | -0.43 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +68.5% | +18.5pp | +47.5% | ✗ |
+| 2023-12-01 | $181.98 | Travelers Q3 2023 results release and financial supplement | 2.35 | -0.67 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +64.2% | +13.0pp | +44.2% | ✗ |
+| 2023-12-08 | $181.26 | Travelers Q3 2023 results release and financial supplement | 2.35 | -0.64 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +58.5% | +6.8pp | +45.0% | ✗ |
+| 2023-12-15 | $182.81 | Travelers Q3 2023 results release and financial supplement | 2.35 | -0.71 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +63.6% | +15.9pp | +44.2% | ✗ |
+| 2023-12-22 | $185.80 | Travelers Q3 2023 results release and financial supplement | 2.35 | -0.82 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +61.5% | +13.9pp | +42.4% | ✗ |
+| 2023-12-29 | $190.49 | Travelers Q3 2023 results release and financial supplement | 2.35 | -0.98 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +57.7% | +10.0pp | +39.3% | ✗ |
+| 2024-01-05 | $193.07 | Travelers Q3 2023 results release and financial supplement | 2.35 | -1.06 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +53.4% | +3.4pp | +37.8% | ✗ |
+| 2024-01-12 | $195.56 | Travelers Q3 2023 results release and financial supplement | 2.35 | -1.14 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.8% | -1.1pp | +36.5% | ✗ |
+| 2024-01-19 | $211.67 | Travelers Q4 2023 results release and financial supplement | 2.85 | -0.69 | 3.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.3% | -15.0pp | +26.4% | ✓ |
+| 2024-01-26 | $211.43 | Travelers Q4 2023 results release and financial supplement | 2.85 | -0.68 | 3.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.3% | -7.8pp | +26.8% | ✗ |
+| 2024-02-02 | $214.82 | Travelers Q4 2023 results release and financial supplement | 2.85 | -0.78 | 3.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.9% | -6.7pp | +25.1% | ✗ |
+| 2024-02-09 | $214.50 | Travelers Q4 2023 results release and financial supplement | 2.85 | -0.77 | 3.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.5% | -0.8pp | +25.8% | ✗ |
+| 2024-02-16 | $217.53 | Travelers Q4 2023 results release and financial supplement | 2.85 | -0.89 | 3.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.2% | -0.2pp | +24.5% | ✗ |
+| 2024-02-23 | $220.96 | Travelers Q4 2023 results release and financial supplement | 2.85 | -0.90 | 4.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.1% | +4.9pp | +23.1% | ✗ |
+| 2024-03-01 | $218.82 | Travelers Q4 2023 results release and financial supplement | 2.85 | -0.89 | 4.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.9% | +8.4pp | +24.7% | ✗ |
+| 2024-03-08 | $218.45 | Travelers Q4 2023 results release and financial supplement | 2.85 | -0.81 | 4.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.7% | +9.5pp | +25.4% | ✗ |
+| 2024-03-15 | $220.93 | Travelers Q4 2023 results release and financial supplement | 2.85 | -0.89 | 4.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.8% | +8.4pp | +24.4% | ✗ |
+| 2024-03-22 | $224.45 | Travelers Q4 2023 results release and financial supplement | 2.85 | -0.90 | 4.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.0% | +8.8pp | +22.8% | ✗ |
+| 2024-03-28 | $230.14 | Travelers Q4 2023 results release and financial supplement | 2.85 | -0.92 | 5.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.7% | +3.7pp | +20.0% | ✗ |
+| 2024-04-05 | $230.89 | Travelers Q4 2023 results release and financial supplement | 2.85 | -0.90 | 6.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.1% | +1.7pp | +19.9% | ✗ |
+| 2024-04-12 | $221.10 | Travelers Q4 2023 results release and financial supplement | 2.85 | -0.85 | 4.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.3% | +2.5pp | +25.7% | ✗ |
+| 2024-04-18 | $210.42 | Travelers Q1 2024 results release and financial supplement | 2.70 | -0.62 | 2.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.0% | +2.0pp | +32.5% | ✗ |
+| 2024-04-26 | $213.45 | Travelers Q1 2024 results release and financial supplement | 2.70 | -0.70 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.9% | +2.5pp | +31.0% | ✗ |
+| 2024-05-03 | $213.85 | Travelers Q1 2024 results release and financial supplement | 2.70 | -0.71 | 2.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.5% | +2.7pp | +31.2% | ✗ |
+| 2024-05-10 | $218.50 | Travelers Q1 2024 results release and financial supplement | 2.70 | -0.84 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.3% | -4.1pp | +28.7% | ✗ |
+| 2024-05-17 | $219.71 | Travelers Q1 2024 results release and financial supplement | 2.70 | -0.87 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.3% | -2.0pp | +28.2% | ✗ |
+| 2024-05-24 | $213.33 | Travelers Q1 2024 results release and financial supplement | 2.70 | -0.66 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.7% | +4.1pp | +32.4% | ✗ |
+| 2024-05-31 | $215.70 | Travelers Q1 2024 results release and financial supplement | 2.70 | -0.73 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +39.3% | -6.9pp | +31.1% | ✗ |
+| 2024-06-07 | $212.95 | Travelers Q1 2024 results release and financial supplement | 2.70 | -0.65 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.4% | +5.6pp | +33.0% | ✗ |
+| 2024-06-14 | $205.85 | Travelers Q1 2024 results release and financial supplement | 2.70 | -0.45 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.2% | +12.8pp | +37.9% | ✗ |
+| 2024-06-21 | $209.80 | Travelers Q1 2024 results release and financial supplement | 2.70 | -0.56 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +50.9% | +11.1pp | +35.6% | ✗ |
+| 2024-06-28 | $203.34 | Travelers Q1 2024 results release and financial supplement | 2.70 | -0.36 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +65.3% | +28.7pp | +40.5% | ✗ |
+| 2024-07-05 | $201.87 | Travelers Q1 2024 results release and financial supplement | 2.70 | -0.28 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +73.9% | +37.0pp | +42.1% | ✗ |
+| 2024-07-12 | $211.60 | Travelers Q1 2024 results release and financial supplement | 2.70 | -0.59 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +64.3% | +26.9pp | +36.3% | ✗ |
+| 2024-07-19 | $203.48 | Travelers Q2 2024 results release and financial supplement | 2.50 | -0.76 | 2.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +85.7% | +47.6pp | +42.6% | ✗ |
+| 2024-07-26 | $213.85 | Travelers Q2 2024 results release and financial supplement | 2.50 | -0.99 | 3.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +85.2% | +46.8pp | +36.7% | ✗ |
+| 2024-08-02 | $214.53 | Travelers Q2 2024 results release and financial supplement | 2.50 | -1.01 | 3.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +78.6% | +35.7pp | +37.5% | ✗ |
+| 2024-08-09 | $212.48 | Travelers Q2 2024 results release and financial supplement | 2.50 | -0.96 | 3.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +85.0% | +37.2pp | +39.9% | ✗ |
+| 2024-08-16 | $216.57 | Travelers Q2 2024 results release and financial supplement | 2.50 | -1.06 | 3.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +75.1% | +32.4pp | +38.2% | ✗ |
+| 2024-08-23 | $221.82 | Travelers Q2 2024 results release and financial supplement | 2.50 | -1.20 | 4.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.9% | +29.0pp | +35.8% | ✗ |
+| 2024-08-30 | $228.07 | Travelers Q2 2024 results release and financial supplement | 2.50 | -1.30 | 6.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +66.0% | +27.0pp | +32.9% | ✗ |
+| 2024-09-06 | $234.46 | Travelers Q2 2024 results release and financial supplement | 2.50 | -1.30 | 8.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.3% | +16.0pp | +30.0% | ✗ |
+| 2024-09-13 | $237.83 | Travelers Q2 2024 results release and financial supplement | 2.50 | -1.27 | 9.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.5% | +22.9pp | +28.9% | ✗ |
+| 2024-09-20 | $238.53 | Travelers Q2 2024 results release and financial supplement | 2.50 | -1.27 | 9.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.8% | +24.2pp | +29.4% | ✗ |
+| 2024-09-27 | $236.11 | Travelers Q2 2024 results release and financial supplement | 2.50 | -1.27 | 8.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.6% | +20.0pp | +31.4% | ✗ |
+| 2024-10-04 | $236.21 | Travelers Q2 2024 results release and financial supplement | 2.50 | -1.27 | 8.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.4% | +19.5pp | +32.1% | ✗ |
+| 2024-10-11 | $236.58 | Travelers Q2 2024 results release and financial supplement | 2.50 | -1.27 | 8.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.7% | +22.8pp | +32.6% | ✗ |
+| 2024-10-18 | $265.45 | Travelers Q3 2024 results release and financial supplement | 2.80 | -1.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.1% | +17.0pp | +19.0% | ✗ |
+| 2024-10-25 | $250.50 | Travelers Q3 2024 results release and financial supplement | 2.80 | -0.97 | 20.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.6% | +28.8pp | +27.1% | ✗ |
+| 2024-11-01 | $245.64 | Travelers Q3 2024 results release and financial supplement | 2.80 | -0.97 | 13.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.0% | +30.0pp | +30.7% | ✗ |
+| 2024-11-08 | $256.89 | Travelers Q3 2024 results release and financial supplement | 2.80 | -0.97 | 73.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.3% | +31.9pp | +25.9% | ✗ |
+| 2024-11-15 | $260.82 | Travelers Q3 2024 results release and financial supplement | 2.80 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.1% | +26.7pp | +24.9% | ✗ |
+| 2024-11-22 | $262.47 | Travelers Q3 2024 results release and financial supplement | 2.80 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.3% | +34.9pp | +24.9% | ✗ |
+| 2024-11-29 | $266.04 | Travelers Q3 2024 results release and financial supplement | 2.80 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.5% | +33.1pp | +23.9% | ✗ |
+| 2024-12-06 | $261.15 | Travelers Q3 2024 results release and financial supplement | 2.80 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.6% | +37.3pp | +27.2% | ✗ |
+| 2024-12-13 | $246.30 | Travelers Q3 2024 results release and financial supplement | 2.80 | -0.97 | 13.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.9% | +38.7pp | +35.8% | ✗ |
+| 2024-12-20 | $240.76 | Travelers Q3 2024 results release and financial supplement | 2.80 | -0.95 | 8.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.8% | +36.1pp | +39.6% | ✗ |
+| 2024-12-27 | $241.41 | Travelers Q3 2024 results release and financial supplement | 2.80 | -0.97 | 8.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +39.8% | - |
+| 2025-01-03 | $242.29 | Travelers Q3 2024 results release and financial supplement | 2.80 | -0.97 | 9.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +39.6% | - |
+| 2025-01-10 | $232.43 | Travelers Q3 2024 results release and financial supplement | 2.80 | -0.97 | 5.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +46.0% | - |
+| 2025-01-17 | $239.52 | Travelers Q3 2024 results release and financial supplement | 2.80 | -0.97 | 8.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +42.3% | - |
+| 2025-01-23 | $241.51 | Travelers Q4 2024 results release and financial supplement | 2.50 | +0.83 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +41.6% | - |
+| 2025-01-31 | $245.18 | Travelers Q4 2024 results release and financial supplement | 2.50 | +0.79 | 0.89x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +40.0% | - |
+| 2025-02-07 | $245.19 | Travelers Q4 2024 results release and financial supplement | 2.50 | +0.79 | 0.89x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +40.5% | - |
+| 2025-02-14 | $238.30 | Travelers Q4 2024 results release and financial supplement | 2.50 | +0.85 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +45.0% | - |
+| 2025-02-21 | $240.03 | Travelers Q4 2024 results release and financial supplement | 2.50 | +0.83 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +44.3% | - |
+| 2025-02-28 | $258.49 | Travelers Q4 2024 results release and financial supplement | 2.50 | +0.55 | 1.08x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +34.4% | - |
+| 2025-03-07 | $257.70 | Travelers Q4 2024 results release and financial supplement | 2.50 | +0.56 | 1.07x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +35.1% | - |
+| 2025-03-14 | $260.91 | Travelers Q4 2024 results release and financial supplement | 2.50 | +0.52 | 1.12x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +33.9% | - |
+| 2025-03-21 | $256.70 | Travelers Q4 2024 results release and financial supplement | 2.50 | +0.58 | 1.06x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +36.6% | - |
+| 2025-03-28 | $261.79 | Travelers Q4 2024 results release and financial supplement | 2.50 | +0.51 | 1.13x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +34.6% | - |
+| 2025-04-04 | $242.26 | Travelers Q4 2024 results release and financial supplement | 2.50 | +0.81 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +46.0% | - |
+| 2025-04-11 | $245.13 | Travelers Q4 2024 results release and financial supplement | 2.50 | +0.77 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +44.9% | - |
+| 2025-04-17 | $255.86 | Travelers Q1 2025 results release and financial supplement | 2.15 | -0.08 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +39.4% | - |
+| 2025-04-25 | $259.16 | Travelers Q1 2025 results release and financial supplement | 2.15 | -0.12 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +38.3% | - |
+| 2025-05-02 | $267.41 | Travelers Q1 2025 results release and financial supplement | 2.15 | -0.23 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +34.6% | - |
+| 2025-05-09 | $269.75 | Travelers Q1 2025 results release and financial supplement | 2.15 | -0.26 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +34.1% | - |
+| 2025-05-16 | $273.63 | Travelers Q1 2025 results release and financial supplement | 2.15 | -0.32 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +33.0% | - |
+| 2025-05-23 | $271.04 | Travelers Q1 2025 results release and financial supplement | 2.15 | -0.28 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +35.0% | - |
+| 2025-05-30 | $275.70 | Travelers Q1 2025 results release and financial supplement | 2.15 | -0.34 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +33.4% | - |
+| 2025-06-06 | $273.69 | Travelers Q1 2025 results release and financial supplement | 2.15 | -0.31 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +35.3% | - |
+| 2025-06-13 | $263.47 | Travelers Q1 2025 results release and financial supplement | 2.15 | -0.16 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +41.5% | - |
+| 2025-06-20 | $264.98 | Travelers Q1 2025 results release and financial supplement | 2.15 | -0.18 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +41.5% | - |
+| 2025-06-27 | $263.31 | Travelers Q1 2025 results release and financial supplement | 2.15 | -0.16 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +43.2% | - |
+| 2025-07-03 | $264.13 | Travelers Q1 2025 results release and financial supplement | 2.15 | -0.17 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +43.3% | - |
+| 2025-07-11 | $254.48 | Travelers Q1 2025 results release and financial supplement | 2.15 | -0.03 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +49.4% | - |
+| 2025-07-18 | $265.97 | Travelers Q2 2025 results release and financial supplement | 2.80 | +0.60 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +43.6% | - |
+| 2025-07-25 | $261.05 | Travelers Q2 2025 results release and financial supplement | 2.80 | +0.67 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +46.4% | - |
+| 2025-08-01 | $258.32 | Travelers Q2 2025 results release and financial supplement | 2.80 | +0.72 | 1.22x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +47.9% | - |
+| 2025-08-08 | $264.87 | Travelers Q2 2025 results release and financial supplement | 2.80 | +0.62 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +44.3% | - |
+| 2025-08-15 | $265.59 | Travelers Q2 2025 results release and financial supplement | 2.80 | +0.61 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +44.1% | - |
+| 2025-08-22 | $276.29 | Travelers Q2 2025 results release and financial supplement | 2.80 | +0.46 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +38.9% | - |
+| 2025-08-29 | $271.51 | Travelers Q2 2025 results release and financial supplement | 2.80 | +0.53 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +41.6% | - |
+| 2025-09-05 | $275.22 | Travelers Q2 2025 results release and financial supplement | 2.80 | +0.47 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +40.1% | - |
+| 2025-09-12 | $278.93 | Travelers Q2 2025 results release and financial supplement | 2.80 | +0.42 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +38.6% | - |
+| 2025-09-19 | $277.00 | Travelers Q2 2025 results release and financial supplement | 2.80 | +0.45 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +39.8% | - |
+| 2025-09-26 | $277.76 | Travelers Q2 2025 results release and financial supplement | 2.80 | +0.44 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +40.0% | - |
+| 2025-10-03 | $284.56 | Travelers Q2 2025 results release and financial supplement | 2.80 | +0.33 | 1.81x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +37.5% | - |
+| 2025-10-10 | $270.12 | Travelers Q2 2025 results release and financial supplement | 2.80 | +0.56 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +45.8% | - |
+| 2025-10-17 | $262.01 | Travelers Q3 2025 results release and financial supplement | 2.65 | +0.34 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +50.9% | - |
+| 2025-10-24 | $269.89 | Travelers Q3 2025 results release and financial supplement | 2.65 | +0.23 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +46.5% | - |
+| 2025-10-31 | $268.62 | Travelers Q3 2025 results release and financial supplement | 2.65 | +0.25 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +47.1% | - |
+| 2025-11-07 | $279.81 | Travelers Q3 2025 results release and financial supplement | 2.65 | +0.06 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +40.9% | - |
+| 2025-11-14 | $287.29 | Travelers Q3 2025 results release and financial supplement | 2.65 | -0.07 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +36.9% | - |
+| 2025-11-21 | $290.07 | Travelers Q3 2025 results release and financial supplement | 2.65 | -0.11 | 2.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +35.4% | - |
+| 2025-11-28 | $292.86 | Travelers Q3 2025 results release and financial supplement | 2.65 | -0.14 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +33.4% | - |
+| 2025-12-05 | $280.89 | Travelers Q3 2025 results release and financial supplement | 2.65 | +0.05 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +37.4% | - |
+| 2025-12-12 | $285.31 | Travelers Q3 2025 results release and financial supplement | 2.65 | -0.03 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +32.8% | - |
+| 2025-12-19 | $292.92 | Travelers Q3 2025 results release and financial supplement | 2.65 | -0.14 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +30.7% | - |
+| 2025-12-26 | $292.12 | Travelers Q3 2025 results release and financial supplement | 2.65 | -0.12 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-02 | $285.19 | Travelers Q3 2025 results release and financial supplement | 2.65 | -0.03 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-09 | $281.96 | Travelers Q3 2025 results release and financial supplement | 2.65 | +0.03 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-16 | $269.42 | Travelers Q3 2025 results release and financial supplement | 2.65 | +0.25 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-01-22 | $278.48 | Travelers Q4 2025 results release and financial supplement | 2.80 | +1.11 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-30 | $284.51 | Travelers Q4 2025 results release and financial supplement | 2.80 | +1.06 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-02-06 | $301.49 | Travelers Q4 2025 results release and financial supplement | 2.80 | +0.84 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-02-13 | $294.21 | Travelers Q4 2025 results release and financial supplement | 2.80 | +0.94 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-02-20 | $304.93 | Travelers Q4 2025 results release and financial supplement | 2.80 | +0.80 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-02-27 | $308.64 | Travelers Q4 2025 results release and financial supplement | 2.80 | +0.76 | 0.94x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-06 | $306.31 | Travelers Q4 2025 results release and financial supplement | 2.80 | +0.79 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-13 | $302.49 | Travelers Q4 2025 results release and financial supplement | 2.80 | +0.83 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-20 | $296.60 | Travelers Q4 2025 results release and financial supplement | 2.80 | +0.91 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-27 | $285.27 | Travelers Q4 2025 results release and financial supplement | 2.80 | +1.05 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-02 | $293.99 | Travelers Q4 2025 results release and financial supplement | 2.80 | +0.94 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-10 | $297.26 | Travelers Q4 2025 results release and financial supplement | 2.80 | +0.90 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-17 | $300.81 | Travelers Q1 2026 results release and financial supplement | 2.60 | +0.53 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-04-24 | $302.73 | Travelers Q1 2026 results release and financial supplement | 2.60 | +0.52 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-05-01 | $304.72 | Travelers Q1 2026 results release and financial supplement | 2.60 | +0.50 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-05-08 | $298.04 | Travelers Q1 2026 results release and financial supplement | 2.60 | +0.58 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-15 | $299.76 | Travelers Q1 2026 results release and financial supplement | 2.60 | +0.55 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-05-22 | $306.46 | Travelers Q1 2026 results release and financial supplement | 2.60 | +0.48 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | - | - |
+| 2026-05-29 | $291.89 | Travelers Q1 2026 results release and financial supplement | 2.60 | +0.65 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-06-05 | $303.25 | Travelers Q1 2026 results release and financial supplement | 2.60 | +0.52 | 0.89x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-06-12 | $304.46 | Travelers Q1 2026 results release and financial supplement | 2.60 | +0.50 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-06-18 | $307.81 | Travelers Q1 2026 results release and financial supplement | 2.60 | +0.46 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | - | - |
+| 2026-06-26 | $327.37 | Travelers Q1 2026 results release and financial supplement | 2.60 | +0.31 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | - | - |
+| 2026-07-02 | $342.31 | Travelers Q1 2026 results release and financial supplement | 2.60 | +0.20 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-07-10 | $338.92 | Travelers Q1 2026 results release and financial supplement | 2.60 | +0.22 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-07-17 | $368.98 | Travelers Q2 2026 results release and financial supplement | 2.60 | -0.07 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-07-24 | $387.26 | Travelers Q2 2026 results release and financial supplement | 2.60 | -0.35 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-31 | $374.36 | Travelers Q2 2026 results release and financial supplement | 2.60 | -0.11 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-07 | $384.31 | Travelers Q2 2026 results release and financial supplement | 2.60 | -0.32 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-14 | $370.36 | Travelers Q2 2026 results release and financial supplement | 2.60 | -0.07 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-08-21 | $363.58 | Travelers Q2 2026 results release and financial supplement | 2.60 | +0.00 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-08-28 | $369.90 | Travelers Q2 2026 results release and financial supplement | 2.60 | -0.07 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-09-04 | $369.35 | Travelers Q2 2026 results release and financial supplement | 2.60 | -0.05 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-09-11 | $375.20 | Travelers Q2 2026 results release and financial supplement | 2.60 | -0.12 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-18 | $374.62 | Travelers Q2 2026 results release and financial supplement | 2.60 | -0.10 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-25 | $363.04 | Travelers Q2 2026 results release and financial supplement | 2.60 | +0.02 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-10-02 | $360.38 | Travelers Q2 2026 results release and financial supplement | 2.60 | +0.04 | 1.71x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-10-09 | $368.75 | Travelers Q2 2026 results release and financial supplement | 2.60 | -0.04 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-10-16 | $389.54 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.82 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $398.28 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.90 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $396.22 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.87 | 2.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $395.20 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.87 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $403.23 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.93 | 3.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $393.24 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.85 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $407.29 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.85 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $407.72 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.85 | 3.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $379.68 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.59 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $380.27 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.61 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
