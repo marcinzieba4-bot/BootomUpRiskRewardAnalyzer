@@ -6646,7 +6646,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BAX (in progress)
 <!-- BAX notes end -->
 <!-- GLW notes start -->
-  GLW (Corning Incorporated, NYSE: GLW, CIK 24741, hundred-and-ninety-ninth ticker): 2008-2009, 105 weekly dates (2008-01-04 to 2009-12-31), none refused. `gen_glw.py`, `build_glw.py`, own rule-T thresholds.
+  GLW (Corning Incorporated, NYSE: GLW, CIK 24741, hundred-and-ninety-ninth ticker): 2008-2013, 314 weekly dates (2008-01-04 to 2013-12-31), none refused. `gen_glw.py`, `gen_glw_2010.py`, `build_glw.py`, own rule-T thresholds.
   Closes as traded; the annual reports' 48 quarterly highs and lows of 2003-2008 equal Yahoo's to the cent. The split of 2000 precedes the P/E window (from 2006).
   EPS is GAAP diluted from continuing operations: the company's figure excluding special items also removes the asbestos settlement's quarterly change in value, which recurs (the PPG rule, same settlement).
   2005 ($0.38 against $0.86) is distorted and takes the losses of 2001-2004 with it; 2008 ($3.32 against $1.53, valuation allowances released) is distorted by benefits and out from 2009-01-28. History: $1.16 and $1.34.
@@ -6654,6 +6654,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Signals: the MU and TXN set. Glass volume, prices and equity earnings (half of net income) are display only. DURABLE: no 10-K says "cyclical". The 8-K of 2008-03-31 is a vintage for the segment lines.
   CHEAP 100, FAIR 2, RICH 3, BUY on all. At BASE's rate for BULL 38 classes move; the last four quarters' EPS moves 10; the company's EPS basis moves 5.
   Any GLW profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "GLW").
+  2010-2013 (209 dates): the asbestos change stays among the special items every year and the 2013 "core" figures also remove currency, so EPS stays GAAP: $1.28, $2.25, $1.77, $1.15. No year fails a one-off test.
+  The 8-K of 2013-04-05 restates 2010-2012 for pension accounting ($2.26, $1.78, $1.09): a vintage from 2013-04-08. No sales guide exists; 2013's growth less currency is that of core net sales (the yen alone).
+  Notes of topic `outlook` hold words on the quarter under way and the preliminary Q3 2013 figures. CLOUD read and out of scope. The Samsung agreements of 2013-10-22 are a note: not closed in the range.
+  CHEAP 171, FAIR 13, RICH 25 (all FAIR and RICH from 2013-04-12); BUY 170. The company's EPS basis moves 38 classes, the yen left in 11, 2008 at $1.53 16.
 <!-- GLW notes end -->
 <!-- AMAT notes start -->
   AMAT (in progress)
