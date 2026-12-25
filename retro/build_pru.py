@@ -23,8 +23,10 @@ was built or scored):
     guide is on it;
   - FY2001 (EPS for fourteen days) is out, so the history and the P/E window start with FY2002; FY2008 (a loss) is out from its 10-K: the
     last usable year's EPS stands, and the year's own days leave the P/E window;
+  - FY2009, with two one-off benefits, stays at GAAP until the 8-K of 2012-04-26 restates its income below them, and is out from that day; that
+    8-K is a vintage of its own; FY2012 stays at GAAP $0.91 ("PRU 2010-2013");
   - no filing guides total revenues or a margin: the latest quarter's total revenue growth stands in for the forward rate (the UNP rule);
-  - dividend: the latest declared annual amount, from the first filing that states it;
+  - dividend: the latest declared annual amount, from 2013 four times the quarterly one, each from the first filing that states it;
   - repurchases, the notes, the 2009 offering and the joint venture sale are text ('capital', the latest public).
 
 The builder refuses events, listings, company names, splits, distributions and every live theme but OFFSHORE until an encoding is
@@ -34,6 +36,7 @@ Friday (filed after Thursday's close) dates its own week and meets that day's cl
 Usage
   python3 retro/build_pru.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_pru.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_pru.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PRU/<AS_OF>
 """
 import argparse
