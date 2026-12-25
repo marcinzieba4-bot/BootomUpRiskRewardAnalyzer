@@ -123128,7 +123128,9 @@ Controls and checks (before any outcome):
 - **Price series:** no 10-K of the range prints quarterly prices, so Yahoo's are checked to 2017 only.
 - **By eye:** models of each vintage and on both sides of the Callon closing were read for sentences about later filings; none was found.
 - **Shared files:** `firewall.py` plants the GENAI and GLP1 readings.
-- **Firewall:** run after this section is committed and pushed, before any outcome; its result is added below when it has run.
+- **Firewall:** (run after the build and this section were committed and pushed, before any outcome): it passes at all 30 cutoffs (2022-01-03, the date of every source of the range, 2022-11-30 for GENAI,
+  2023-08-08 for GLP1 and 2026-12-19: 731 to 990 dates each), 0 files changed and no planted text. They ran in four copies of the checkout, one cutoff at a time in each. The controls above are the positive
+  side: 62 altered facts reach the first date on or after their release.
 
 Seen in the build (method behaviour, not tuned): **CHEAP on 179 dates, RICH on 72, FAIR on 8;** tiers BUY 177, AVOID 65, ACCUMULATE 12, WATCHLIST 5. By year, RICH/CHEAP/FAIR: 0/52/0, 0/47/5, 0/52/0, 21/28/3, 51/0/0. All
 eight robustness variants agree on 215 dates. **The last date, 2026-12-18: RICH, tier ACCUMULATE** ($40.28, 10.1x FY25's $3.99, 76th percentile, Ratio B 1.06).
