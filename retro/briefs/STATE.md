@@ -11,6 +11,30 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
+| PRU |
+| 2008-2009 |
+| session_01XUZFMmbWMj78qHg6uHkHP1 |
+| GD |
+| 2008-2009 |
+| session_01XUZFMmKUTZ1ob3dGQAaW3n |
+| BAX |
+| 2008-2009 |
+| session_01XUZFMmautw5R6xiyrwEVPv |
+| GLW |
+| 2008-2009 |
+| session_01XUZFMjDYhvjmch6eaqpEke |
+| AMAT |
+| 2008-2009 |
+| session_01XUZFMjgB6w19oK4ycRXZYZ |
+| STT |
+| 2008-2009 |
+| session_01XUZFMis9sPZ3zUvUX22yyk |
+| TJX |
+| 2008-2009 |
+| session_01XUZFMi41TPgTEYRdikbZkK |
+| ALL |
+| 2008-2009 |
+| session_01XUZFMjD4gxDRPd3HVyqHVx |
 
 ## Decisions given to sessions
 
