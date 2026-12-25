@@ -9,7 +9,7 @@ Each print's total revenues are raised by $10M (with every field derived from th
 joint business revenues by $10M; each Q4 print's full-year EPS by $0.10; each vintage's last year's EPS and revenue; each GAAP EPS range's ends by
 $0.10 and each revenue growth guide's by 1 point; each floor turned into a range at the floor, and each guide in words into a 1% growth figure;
 each company action's text (from 2010); each revenue guide in dollars by $0.1B, the change of name, the distribution's text, each vintage's
-margin words and each print's name for the joint business line (from 2014).
+margin words and each print's name for the joint business line (from 2014); a guide with a non-GAAP EPS range only has that text changed (2021).
 --part K/N runs every N-th control from the K-th (0-based), so that parts can run side by side.
 """
 import argparse, contextlib, copy, io, json, os, re, shutil, sys, tempfile
@@ -37,7 +37,7 @@ def revenue(p):
     r = p["raw"]
     r["rev_m"] = round(r["rev_m"] + 10, 3)
     m, m0 = r["pretax_m"] / r["rev_m"] * 100, r["pretax_prior_m"] / r["rev_prior_m"] * 100
-    p.update(sales_b=round(r["rev_m"] / 1000, 3), sales_pct=g(r["rev_m"], r["rev_prior_m"]), lc_pct=g(r["rev_m"] - (r["fx_m"] or 0), r["rev_prior_m"]),
+    p.update(sales_b=round(r["rev_m"] / 1000, 3), sales_pct=g(r["rev_m"], r["rev_prior_m"]), lc_pct=r["cc_pct"] if "cc_pct" in r else g(r["rev_m"] - (r["fx_m"] or 0), r["rev_prior_m"]),
              pretax_margin=round(m, 2), pretax_margin_bp=round((m - m0) * 100, 1), eps_q=round(p["eps_q"] + 0.01, 2))
 
 
@@ -79,6 +79,8 @@ for i, gd in enumerate(facts0["guides"]):
     lab = f"FY{gd['fy'] % 100:02d} guide of the {gd['doc']}"
     if "eps_guide" in gd:
         CS.append((f"{lab}, both EPS ends +$0.10", gd["published"], lambda f, i=i: f["guides"][i].update(eps_guide=[round(x + 0.1, 2) for x in f["guides"][i]["eps_guide"]])))
+    elif "eps_nongaap_only" in gd:
+        CS.append((f"{lab}, the non-GAAP range's text", gd["published"], lambda f, i=i: f["guides"][i].update(nongaap_quote="CONTROL")))
     else:
         CS.append((f"{lab}, the floor as a range", gd["published"], lambda f, i=i: f["guides"][i].update(eps_guide=[f["guides"][i]["eps_bound"]] * 2)))
     if "rev_guide_usd_b" in gd:

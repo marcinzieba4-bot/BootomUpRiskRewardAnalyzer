@@ -1,0 +1,161 @@
+
+════════════════════════════════════════════════════════════════════════
+  BIIB  ·  Biogen Inc.  ·  $292.25  ·  RETROSPECTIVE as of 2020-04-23
+  Signal: ◉ BUY   Ratio B: 0.15x   Adj gap: +0.44  [MODESTLY UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2020-04-23; latest print Q1 2020 (Apr 22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  TECFIDERA and VUMERITY    $     4.4  $   4.4  $   5.6      +0.0      +1.2
+    +3.8% revenues in FY19
+  Anti-CD20 programs        $     2.3  $   2.3  $   2.9      +0.0      +0.6
+    +15.7% revenues in FY19
+  AVONEX and PLEGRIDY       $     2.1  $   2.1  $   2.7      +0.0      +0.6
+    -11.1% revenues in FY19
+  SPINRAZA                  $     2.1  $   2.1  $   2.6      +0.0      +0.5
+    +21.6% revenues in FY19
+  TYSABRI                   $     1.9  $   1.9  $   2.4      +0.0      +0.5
+    +1.5% revenues in FY19
+  Biosimilars               $     0.7  $   0.7  $   0.9      +0.0      +0.2
+    +35.4% revenues in FY19
+  Other revenues            $     0.7  $   0.7  $   0.9      +0.0      +0.2
+    +20.8% revenues in FY19
+  FAMPYRA, FUMADERM, other  $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    -3.5% revenues in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    14.3  $  14.3  $  18.1      +0.0      +3.8
+  FY2020E = FY19 $14.38B × (1 − 1.5%: the FY20 revenue guide's midpoint on FY19's $14.378B as reported); split pro rata to FY19 revenues by product and source (FY2019 10-K)
+  Q1 2020 (Apr 22): revenues $3.53B +1.3%; products +8.4%; anti-CD20 programs +0.6%; product gross margin 84.36% (+682.2bp);
+  pre-tax margin 48.08% (-521.5bp); EPS $8.08 vs $7.15
+  Revenues by source: product revenues $2,904.6M +8.4% (TECFIDERA and VUMERITY $1,100.8M +10.2%, AVONEX and PLEGRIDY $466.0M -7.0%, TYSABRI $522.4M +13.5%, SPINRAZA $565.0M +9.0%, biosimilars $218.8M +25.5%), revenues from anti-CD20 therapeutic programs $520.4M +0.6% (RITUXAN and GAZYVA $358M, OCREVUS royalties $162M); total revenues +1.3% as reported (the release states no currency effect on the quarter in figures); GAAP diluted EPS $8.08 against $7.15; the company's non-GAAP $9.14 is shown only (it removes the amortization of acquired intangible assets, which recurs); 'Biogen estimates that its first quarter product revenues benefitted by approximately $100 million attributed to accelerated sales due to the COVID-19 pandemic, primarily in Europe.' 'Other revenues decreased 63% versus the prior year to $109 million primarily due to the sale of approximately $200 million of hemophilia inventory to Bioverativ Inc. in the first quarter of 2019.'; the distribution of Bioverativ: 'In the Separation, Biogen stockholders received one share of Bioverativ common stock for every two shares of Biogen common stock held at the close of business on January 17, 2017', so the price is without it from 2017-02-02, while earlier closes and FY16's figures hold it
+  FY20 guide (Q4 2019 release): 'GAAP diluted EPS is expected to be between $29.50 and $31.50.' (its midpoint sets the year's EPS); 'Revenue is expected to be approximately $14.0 billion to $14.3 billion.' (read as -2.6% to -0.5% on FY19's $14.378B as reported); 'Non-GAAP diluted EPS is expected to be between $31.50 and $33.50.' is shown only; 'This financial guidance assumes no generic competition in the U.S. for TECFIDERA in 2020 and no change to foreign exchange rates.'
+
+  FY2020E EPS check:  $14.3B × 49.6% pre-tax × (1−16.2%) ÷ 0.173B  =  $34.29  (FY2020E GAAP EPS, midpoint of the Q4 2019 release's $29.50-31.50)
+  FY2022E BEAR check: $14.3B × 49.6% ÷ 0.161B  =  $36.80  (scenario $15.12)
+  FY2022E BULL check: $18.1B × 50.0% ÷ 0.161B  =  $46.96  (scenario $48.38)
+  Every 1pp of pre-tax margin ≈ $0.69 EPS ≈ $14/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Product revenue growth            -371.0%    ≥9.0%  ≥388.0%  ≥1151.0%     +8.4%  ⚠ BEAR  █░░░
+  Anti-CD20 programs growth          -14.0%   ≥14.0%   ≥42.0%  ≥481.0%     +0.6%  ⚠ BEAR  █░░░
+  Total revenue growth               -29.0%   ≥10.0%   ≥48.0%  ≥226.0%     +1.3%  ⚠ BEAR  █░░░
+  Product gross margin change       -32160.0bp  ≥-15530.0bp  ≥1090.0bp  ≥12870.0bp  +682.2bp  ◦ BASE  ██░░
+  Pre-tax margin change             -38160.0bp  ≥-18690.0bp  ≥770.0bp  ≥13260.0bp  -521.5bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   1.36 / 4.00  (back-solved from $292 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.80  →  Gap +0.44  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenues +6.9% (products +4.5%, anti-CD20 programs +15.7%), TECFIDERA and VUMERITY 31% of revenues; Q1 product gross margin 84.36% (+682.2bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.6x FY20E vs a 19.7x 10-yr median (9th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: FY20 revenue guide on FY19's $14.378B as reported -2.6% to -0.5% vs a 9.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY19 year-end cash and marketable securities $5.88B, FY19 free cash flow $6.56B, no cash dividend; purchases of treasury stock $5,868.3M in 2019 (FY2019 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Product revenue growth               +8.4%   -371.0%  -379.4%  AVONEX share and price, TYSABRI uptake
+  Anti-CD20 programs growth            +0.6%    -14.0%  -14.6%  RITUXAN profit share, royalties abroad
+  Total revenue growth                 +1.3%    -29.0%  -30.3%  Royalties, partner revenue, currency
+  Product gross margin change       +682.2bp  -32160.0bp  -32842.2bp  Inventory write-downs, product mix
+  Pre-tax margin change             -521.5bp  -38160.0bp  -37638.5bp  Acquired research charges, R&D and SG&A
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$337  (model)  /  $153 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: product revenue growth went from +3.5% (Q4 2019) to +8.4% (Q1 2020);
+  the bear case needs product losses that the anti-CD20 programs (+0.6% now)
+  and the cost base no longer absorb. Its revenues depend on its products for multiple sclerosis, SPINRAZA and its share of the
+  anti-CD20 programs, by the company's own risk factors; the bear needs one of them to lose its place in treatment.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $30.50  (FY2020E GAAP EPS, midpoint of the Q4 2019 release's $29.50-31.50)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2010 11.7x, 2011 12.9x, 2012 19.7x, 2013 18.3x, 2014 22.1x, 2015 16.7x, 2016 13.3x, 2017 20.7x, 2018 11.9x, 2019 6.9x, 2020 8.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $396/share
+  Current $292 vs Updated EPP $396:  -26%  ✓ BELOW panic floor — deep-value zone
+  Bear $153 vs Updated EPP $396:  -61%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Product revenue growth                       9.0       +0.6   BASE floor (vs +8 now)
+  Anti-CD20 programs growth                   14.0      +13.4   BASE floor (vs +1 now)
+  Total revenue growth                        10.0       +8.7   BASE floor (vs +1 now)
+  Product gross margin change             -15530.0   -16212.2   BASE floor (vs +682 now)
+  Pre-tax margin change                   -18690.0   -18168.5   BASE floor (vs -522 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $30.50 × (1+0.0%)² = $30.50
+  At 19x P/E (conservative):  $580/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $580  (▲287 from $292)
+  Conservative total return:  +98% over 2yr  = +49%/yr
+
+  At 9.6x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2022E EPS of $15.38,
+  i.e. -29.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $215.78  –  $374.99  (at 48th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   47% annualized
+  Beta vs broad market: 0.85
+  1-sigma range (1yr):  $156  –  $429  ($292 ± 47%)
+  2-sigma range (1yr):  $19  –  $565
+  ────────────────────────────────────────────────────────────
+  Bear $153 requires:  ~1.0σ price move  (within normal vol range)
+  A biotechnology company with a 0.8 beta: the stock is +34% off its September
+  low while product revenue growth went from +3.5% (Q4 2019) to +8.4% (Q1 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       15.12  10.1x  $    153    57.2%     64.3%    -7.1pp  EPS -29.6%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE       31.69  19.7x  $    624    31.9%     26.6%    +5.3pp  EPS +1.9%/yr (FY20 revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL       48.38  25.2x  $  1,219     9.1%      7.6%    +1.5pp  EPS +25.9%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      80.40  27.2x  $  2,187     1.7%      1.4%    +0.3pp  EPS +62.4%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $436  /  Market EV: $389  /  Current: $292
+  Conservative EV (2yr, ④): $580 + $0.00 divs = $580 total value
+  Downside (→ Bear $153): 47.6%   Upside (→ Bull $1219): 317.1%   Ratio B 0.15x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $292 the market needs $387 in two years —
+  at or below the BASE case. That is a market composite of 1.36 against a model
+  read of 1.80: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.15x     -26%    +0.44  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.07x     -26%    +0.70  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.27x     -26%    +0.23  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.14x     -26%    +0.47  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.16x     -26%    +0.42  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.15x     -26%    +0.74  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.15x     -40%    +0.44  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.15x     -26%    +0.51  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2020 print (late July) — the next read on product revenues (+8.4% now) and the guide
+  (2) Product gross margin — +682.2bp in Q1 2020: the cost of sales in the product mix, what must hold if product growth does not
+  (3) The FY20 guide — GAAP diluted EPS is expected to be between $29.50 and $31.50 (Q4 2019 release)
+  (4) Pre-tax margin — 48.08% in Q1 2020 (-521.5bp): where research and development, payments to collaboration partners, impairments and gains or losses on equity investments land
+  (5) Capital return at 10x — no cash dividend; 'In the first quarter of 2020 Biogen repurchased approximately 7.3 million shares of the Company’s common stock for a total value of approximately $2,220 million.': management's own read of the multiple
+  ◉ BUY  |  EPP floor $396  |  ADD below ~$530  |  TRIM above $1,219
+════════════════════════════════════════════════════════════════════════
+
