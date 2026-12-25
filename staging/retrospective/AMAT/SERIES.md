@@ -526,3 +526,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $52.54 | Applied Materials, Inc., Q4 and full-year FY17 results | 2.55 | +1.19 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.9% | -5.6pp | -14.3% | ✗ |
 | 2017-12-22 | $52.06 | Applied Materials, Inc., Q4 and full-year FY17 results | 2.55 | +1.20 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.7% | -2.2pp | -12.4% | ✗ |
 | 2017-12-29 | $51.12 | Applied Materials, Inc., Q4 and full-year FY17 results | 2.55 | +1.23 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +22.7% | -2.3pp | -9.9% | ✗ |
+| 2018-01-05 | $54.60 | Applied Materials, Inc., Q4 and full-year FY17 results | 2.55 | +1.12 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.9% | -6.9pp | -14.8% | ✗ |
+| 2018-01-12 | $53.45 | Applied Materials, Inc., Q4 and full-year FY17 results | 2.55 | +1.15 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.9% | -3.2pp | -11.9% | ✗ |
+| 2018-01-19 | $57.40 | Applied Materials, Inc., Q4 and full-year FY17 results | 2.55 | +1.00 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +12.2% | -10.0pp | -17.0% | ✗ |
+| 2018-01-26 | $57.12 | Applied Materials, Inc., Q4 and full-year FY17 results | 2.55 | +1.01 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +11.2% | -7.2pp | -15.9% | ✗ |
+| 2018-02-02 | $50.68 | Applied Materials, Inc., Q4 and full-year FY17 results | 2.55 | +1.23 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.4% | -3.3pp | -4.4% | ✗ |
+| 2018-02-09 | $48.08 | Applied Materials, Inc., Q4 and full-year FY17 results | 2.55 | +1.30 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +31.5% | +0.4pp | +1.7% | ✓ |
+| 2018-02-16 | $55.03 | Applied Materials, Inc., Q1 FY18 results | 2.70 | +1.14 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.3% | -3.3pp | -10.2% | ✗ |
+| 2018-02-23 | $57.01 | Applied Materials, Inc., Q1 FY18 results | 2.70 | +1.06 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.6% | -9.7pp | -12.6% | ✗ |
+| 2018-03-02 | $58.03 | Applied Materials, Inc., Q1 FY18 results | 2.70 | +1.01 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +6.5% | -12.4pp | -13.4% | ✗ |
+| 2018-03-09 | $61.61 | Applied Materials, Inc., Q1 FY18 results | 2.70 | +0.89 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -12.8% | -15.0pp | -17.8% | ✗ |
+| 2018-03-16 | $59.44 | Applied Materials, Inc., Q1 FY18 results | 2.70 | +0.97 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -29.1% | -20.0pp | -14.4% | ✗ |
+| 2018-03-23 | $55.38 | Applied Materials, Inc., Q1 FY18 results | 2.70 | +1.13 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -24.5% | -15.2pp | -8.1% | ✗ |
+| 2018-03-29 | $55.61 | Applied Materials, Inc., Q1 FY18 results | 2.70 | +1.11 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -16.0% | -16.5pp | -8.3% | ✗ |
+| 2018-04-06 | $52.34 | Applied Materials, Inc., Q1 FY18 results | 2.70 | +1.33 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.7% | -14.9pp | -2.5% | ✗ |
+| 2018-04-13 | $56.07 | Applied Materials, Inc., Q1 FY18 results | 2.70 | +1.09 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.1% | -16.2pp | -8.7% | ✗ |
+| 2018-04-20 | $51.09 | Applied Materials, Inc., Q1 FY18 results | 2.70 | +1.36 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.3% | -7.4pp | +0.5% | ✗ |
+| 2018-04-27 | $49.40 | Applied Materials, Inc., Q1 FY18 results | 2.70 | +1.40 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.6% | -5.2pp | +4.2% | ✗ |
+| 2018-05-04 | $52.56 | Applied Materials, Inc., Q1 FY18 results | 2.70 | +1.30 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.4% | -17.1pp | -1.9% | ✗ |
+| 2018-05-11 | $54.84 | Applied Materials, Inc., Q1 FY18 results | 2.70 | +1.13 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.5% | -9.8pp | -5.6% | ✗ |
+| 2018-05-18 | $49.51 | Applied Materials, Inc., Q2 FY18 results | 2.70 | +1.29 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.1% | +0.3pp | +5.1% | ✓ |
+| 2018-05-25 | $50.85 | Applied Materials, Inc., Q2 FY18 results | 2.70 | +1.23 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.2% | -2.4pp | +2.9% | ✗ |
+| 2018-06-01 | $52.24 | Applied Materials, Inc., Q2 FY18 results | 2.70 | +1.18 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.8% | -5.9pp | +0.6% | ✗ |
+| 2018-06-08 | $51.15 | Applied Materials, Inc., Q2 FY18 results | 2.70 | +1.22 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.4% | +0.2pp | +3.5% | ✓ |
+| 2018-06-15 | $49.31 | Applied Materials, Inc., Q2 FY18 results | 2.70 | +1.28 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.1% | +4.7pp | +8.0% | ✓ |
+| 2018-06-22 | $47.96 | Applied Materials, Inc., Q2 FY18 results | 2.70 | +1.33 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +31.2% | +14.1pp | +11.7% | ✓ |
+| 2018-06-29 | $46.19 | Applied Materials, Inc., Q2 FY18 results | 2.70 | +1.39 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +31.5% | +15.1pp | +16.7% | ✓ |
+| 2018-07-06 | $46.13 | Applied Materials, Inc., Q2 FY18 results | 2.70 | +1.39 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +41.2% | +22.0pp | +17.4% | ✓ |
+| 2018-07-13 | $46.13 | Applied Materials, Inc., Q2 FY18 results | 2.70 | +1.38 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.9% | +20.3pp | +18.2% | ✓ |
+| 2018-07-20 | $46.76 | Applied Materials, Inc., Q2 FY18 results | 2.70 | +1.35 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.8% | +19.9pp | +17.3% | ✓ |
+| 2018-07-27 | $48.30 | Applied Materials, Inc., Q2 FY18 results | 2.70 | +1.31 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +33.9% | +15.1pp | +14.0% | ✓ |
+| 2018-08-03 | $48.84 | Applied Materials, Inc., Q2 FY18 results | 2.70 | +1.27 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.5% | +16.6pp | +13.3% | ✓ |
+| 2018-08-10 | $48.13 | Applied Materials, Inc., Q2 FY18 results | 2.70 | +1.30 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.0% | +16.6pp | +15.8% | ✓ |
+| 2018-08-17 | $43.77 | Applied Materials, Inc., Q3 FY18 results | 2.70 | +0.98 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +56.7% | +34.3pp | +28.1% | ✓ |
+| 2018-08-24 | $42.73 | Applied Materials, Inc., Q3 FY18 results | 2.70 | +1.04 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.1% | +30.0pp | +32.1% | ✓ |
+| 2018-08-31 | $43.02 | Applied Materials, Inc., Q3 FY18 results | 2.70 | +1.02 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.5% | +25.9pp | +31.9% | ✓ |
+| 2018-09-07 | $39.85 | Applied Materials, Inc., Q3 FY18 results | 2.70 | +1.18 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.2% | +34.2pp | +43.0% | ✓ |
+| 2018-09-14 | $39.10 | Applied Materials, Inc., Q3 FY18 results | 2.70 | +1.21 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.7% | +28.5pp | +45.9% | ✓ |
+| 2018-09-21 | $39.63 | Applied Materials, Inc., Q3 FY18 results | 2.70 | +1.19 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.9% | +33.1pp | +44.3% | ✓ |
+| 2018-09-28 | $38.65 | Applied Materials, Inc., Q3 FY18 results | 2.70 | +1.22 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.9% | +39.1pp | +48.3% | ✓ |
+| 2018-10-05 | $37.24 | Applied Materials, Inc., Q3 FY18 results | 2.70 | +1.30 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.2% | +45.3pp | +54.4% | ✓ |
+| 2018-10-12 | $33.69 | Applied Materials, Inc., Q3 FY18 results | 2.70 | +1.46 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +97.0% | +65.2pp | +71.4% | ✓ |
+| 2018-10-19 | $34.29 | Applied Materials, Inc., Q3 FY18 results | 2.70 | +1.43 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +85.9% | +58.0pp | +69.0% | ✓ |
+| 2018-10-26 | $32.36 | Applied Materials, Inc., Q3 FY18 results | 2.70 | +1.52 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +89.1% | +57.0pp | +79.6% | ✓ |
+| 2018-11-02 | $35.27 | Applied Materials, Inc., Q3 FY18 results | 2.70 | +1.38 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +75.8% | +50.3pp | +65.0% | ✓ |
+| 2018-11-09 | $34.28 | Applied Materials, Inc., Q3 FY18 results | 2.70 | +1.43 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +112.9% | +81.2pp | +70.4% | ✓ |
+| 2018-11-16 | $35.40 | Applied Materials, Inc., Q4 and full-year FY18 results | 1.85 | +0.40 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +115.1% | +78.6pp | +65.8% | ✓ |
+| 2018-11-23 | $35.05 | Applied Materials, Inc., Q4 and full-year FY18 results | 1.85 | +0.42 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +134.5% | +94.5pp | +68.5% | ✓ |
+| 2018-11-30 | $37.28 | Applied Materials, Inc., Q4 and full-year FY18 results | 1.85 | +0.28 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +125.8% | +90.4pp | +59.4% | ✓ |
+| 2018-12-07 | $33.64 | Applied Materials, Inc., Q4 and full-year FY18 results | 1.85 | +0.49 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +170.0% | +125.8pp | +78.5% | ✓ |
+| 2018-12-14 | $32.65 | Applied Materials, Inc., Q4 and full-year FY18 results | 1.85 | +0.56 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +176.3% | +132.0pp | +85.7% | ✓ |
+| 2018-12-21 | $30.31 | Applied Materials, Inc., Q4 and full-year FY18 results | 1.85 | +0.89 | -0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +190.7% | +133.2pp | +101.8% | ✓ |
+| 2018-12-28 | $32.38 | Applied Materials, Inc., Q4 and full-year FY18 results | 1.85 | +0.57 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +167.4% | +112.6pp | +90.1% | ✓ |
+| 2019-01-04 | $33.70 | Applied Materials, Inc., Q4 and full-year FY18 results | 1.85 | +0.49 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +162.8% | +112.2pp | +83.8% | ✓ |
+| 2019-01-11 | $34.78 | Applied Materials, Inc., Q4 and full-year FY18 results | 1.85 | +0.43 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +186.5% | +136.0pp | +79.9% | ✓ |
+| 2019-01-18 | $35.71 | Applied Materials, Inc., Q4 and full-year FY18 results | 1.85 | +0.37 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +193.6% | +148.3pp | +77.0% | ✓ |
+| 2019-01-25 | $39.19 | Applied Materials, Inc., Q4 and full-year FY18 results | 1.85 | +0.11 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +180.2% | +131.3pp | +63.5% | ✓ |
+| 2019-02-01 | $39.31 | Applied Materials, Inc., Q4 and full-year FY18 results | 1.85 | +0.10 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +161.8% | +118.3pp | +65.1% | ✓ |
+| 2019-02-08 | $39.78 | Applied Materials, Inc., Q4 and full-year FY18 results | 1.85 | +0.05 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +171.2% | +122.7pp | +65.2% | ✓ |
+| 2019-02-15 | $39.10 | Applied Materials, Inc., Q1 FY19 results | 1.85 | -0.12 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +202.8% | +157.2pp | +69.9% | ✓ |
+| 2019-02-22 | $39.43 | Applied Materials, Inc., Q1 FY19 results | 1.85 | -0.14 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +196.0% | +153.3pp | +71.0% | ✓ |
+| 2019-03-01 | $38.56 | Applied Materials, Inc., Q1 FY19 results | 1.85 | -0.10 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +221.5% | +178.5pp | +77.9% | ✓ |
+| 2019-03-08 | $37.74 | Applied Materials, Inc., Q1 FY19 results | 1.85 | -0.07 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +184.6% | +141.4pp | +84.6% | ✓ |
+| 2019-03-15 | $40.39 | Applied Materials, Inc., Q1 FY19 results | 1.85 | -0.17 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +188.7% | +144.2pp | +75.6% | ✓ |
+| 2019-03-22 | $39.86 | Applied Materials, Inc., Q1 FY19 results | 1.85 | -0.15 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +203.7% | +159.0pp | +81.7% | ✓ |
+| 2019-03-29 | $39.66 | Applied Materials, Inc., Q1 FY19 results | 1.85 | -0.15 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +221.3% | +177.2pp | +86.5% | ✓ |
+| 2019-04-05 | $43.04 | Applied Materials, Inc., Q1 FY19 results | 1.85 | -0.36 | 0.24x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +236.4% | +191.6pp | +75.6% | ✗ |
+| 2019-04-12 | $42.99 | Applied Materials, Inc., Q1 FY19 results | 1.85 | -0.37 | 0.24x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +218.0% | +172.2pp | +79.7% | ✗ |
+| 2019-04-18 | $43.95 | Applied Materials, Inc., Q1 FY19 results | 1.85 | -0.40 | 0.27x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +208.2% | +160.4pp | +79.0% | ✗ |
+| 2019-04-26 | $44.66 | Applied Materials, Inc., Q1 FY19 results | 1.85 | -0.42 | 0.29x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +211.3% | +165.1pp | +80.3% | ✗ |
+| 2019-05-03 | $43.96 | Applied Materials, Inc., Q1 FY19 results | 1.85 | -0.40 | 0.27x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +206.1% | +160.0pp | +86.9% | ✗ |
+| 2019-05-10 | $40.80 | Applied Materials, Inc., Q1 FY19 results | 1.85 | -0.29 | 0.18x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +209.8% | +160.8pp | +105.3% | ✗ |
+| 2019-05-17 | $42.70 | Applied Materials, Inc., Q2 FY19 results | 1.85 | -0.33 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +193.4% | +144.1pp | +99.3% | ✗ |
+| 2019-05-24 | $39.50 | Applied Materials, Inc., Q2 FY19 results | 1.85 | -0.13 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +244.5% | +192.3pp | +119.1% | ✓ |
+| 2019-05-31 | $38.69 | Applied Materials, Inc., Q2 FY19 results | 1.85 | -0.08 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +261.5% | +204.8pp | +127.1% | ✓ |
+| 2019-06-07 | $41.51 | Applied Materials, Inc., Q2 FY19 results | 1.85 | -0.30 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +239.0% | +188.3pp | +115.5% | ✗ |
+| 2019-06-14 | $41.23 | Applied Materials, Inc., Q2 FY19 results | 1.85 | -0.28 | 0.19x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +241.5% | +190.5pp | +120.8% | ✗ |
+| 2019-06-21 | $42.96 | Applied Materials, Inc., Q2 FY19 results | 1.85 | -0.35 | 0.24x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +213.8% | +166.8pp | +115.4% | ✗ |
+| 2019-06-28 | $44.91 | Applied Materials, Inc., Q2 FY19 results | 1.85 | -0.42 | 0.29x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +217.8% | +168.1pp | +109.4% | ✗ |
+| 2019-07-05 | $43.98 | Applied Materials, Inc., Q2 FY19 results | 1.85 | -0.39 | 0.27x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +218.1% | +169.0pp | +116.7% | ✗ |
+| 2019-07-12 | $46.51 | Applied Materials, Inc., Q2 FY19 results | 1.85 | -0.48 | 0.34x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +197.9% | +148.8pp | +108.0% | ✗ |
+| 2019-07-19 | $47.81 | Applied Materials, Inc., Q2 FY19 results | 1.85 | -0.51 | 0.39x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +172.7% | +125.9pp | +105.3% | ✗ |
+| 2019-07-26 | $50.74 | Applied Materials, Inc., Q2 FY19 results | 1.85 | -0.60 | 0.49x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +176.4% | +126.6pp | +96.3% | ✗ |
+| 2019-08-02 | $47.55 | Applied Materials, Inc., Q2 FY19 results | 1.85 | -0.50 | 0.37x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +202.3% | +148.9pp | +112.6% | ✗ |
+| 2019-08-09 | $47.15 | Applied Materials, Inc., Q2 FY19 results | 1.85 | -0.49 | 0.36x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +204.9% | +149.4pp | +117.7% | ✗ |
+| 2019-08-16 | $46.63 | Applied Materials, Inc., Q3 FY19 results | 2.00 | -0.22 | 0.34x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +186.2% | +127.5pp | +123.0% | ✗ |
+| 2019-08-23 | $45.12 | Applied Materials, Inc., Q3 FY19 results | 2.00 | -0.16 | 0.30x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +194.8% | +133.9pp | +133.2% | ✗ |
+| 2019-08-30 | $48.02 | Applied Materials, Inc., Q3 FY19 results | 2.00 | -0.27 | 0.39x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +187.0% | +128.5pp | +122.1% | ✗ |
+| 2019-09-06 | $50.10 | Applied Materials, Inc., Q3 FY19 results | 2.00 | -0.34 | 0.47x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +174.7% | +118.9pp | +115.5% | ✗ |
+| 2019-09-13 | $51.35 | Applied Materials, Inc., Q3 FY19 results | 2.00 | -0.39 | 0.52x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +175.0% | +122.9pp | +113.0% | ✗ |
+| 2019-09-20 | $50.96 | Applied Materials, Inc., Q3 FY19 results | 2.00 | -0.37 | 0.50x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +169.4% | +120.1pp | +117.9% | ✗ |
+| 2019-09-27 | $49.43 | Applied Materials, Inc., Q3 FY19 results | 2.00 | -0.32 | 0.44x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +192.4% | +138.7pp | +127.9% | ✗ |
+| 2019-10-04 | $50.88 | Applied Materials, Inc., Q3 FY19 results | 2.00 | -0.37 | 0.50x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +149.6% | +100.1pp | +124.1% | ✗ |
+| 2019-10-11 | $51.75 | Applied Materials, Inc., Q3 FY19 results | 2.00 | -0.40 | 0.54x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +149.8% | +99.3pp | +122.9% | ✗ |
+| 2019-10-18 | $51.68 | Applied Materials, Inc., Q3 FY19 results | 2.00 | -0.40 | 0.53x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +161.3% | +107.5pp | +125.7% | ✗ |
+| 2019-10-25 | $55.72 | Applied Materials, Inc., Q3 FY19 results | 2.00 | -0.53 | 0.73x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +146.8% | +92.0pp | +112.0% | ✗ |
+| 2019-11-01 | $55.46 | Applied Materials, Inc., Q3 FY19 results | 2.00 | -0.52 | 0.71x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +154.8% | +100.8pp | +115.7% | ✗ |
+| 2019-11-08 | $56.03 | Applied Materials, Inc., Q3 FY19 results | 2.00 | -0.54 | 0.74x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +176.2% | +120.7pp | +116.4% | ✗ |
+| 2019-11-15 | $62.06 | Applied Materials, Inc., Q4 and full-year FY19 results | 2.15 | -0.84 | 2.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +154.7% | +101.1pp | +98.1% | ✗ |
+| 2019-11-22 | $55.94 | Applied Materials, Inc., Q4 and full-year FY19 results | 2.15 | -0.44 | 1.61x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +166.6% | +112.6pp | +122.5% | ✗ |
+| 2019-11-29 | $57.90 | Applied Materials, Inc., Q4 and full-year FY19 results | 2.15 | -0.64 | 1.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +164.3% | +112.9pp | +116.8% | ✗ |
+| 2019-12-06 | $56.60 | Applied Materials, Inc., Q4 and full-year FY19 results | 2.15 | -0.48 | 1.70x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +163.6% | +114.3pp | +124.0% | ✗ |
+| 2019-12-13 | $59.87 | Applied Materials, Inc., Q4 and full-year FY19 results | 2.15 | -0.73 | 2.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +148.7% | +98.1pp | +113.9% | ✗ |
+| 2019-12-20 | $61.81 | Applied Materials, Inc., Q4 and full-year FY19 results | 2.15 | -0.81 | 2.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +137.5% | +92.1pp | +109.1% | ✗ |
+| 2019-12-27 | $61.17 | Applied Materials, Inc., Q4 and full-year FY19 results | 2.15 | -0.77 | 2.70x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +169.0% | +117.6pp | +113.1% | ✗ |
+| 2020-01-03 | $61.21 | Applied Materials, Inc., Q4 and full-year FY19 results | 2.15 | -0.78 | 2.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +164.2% | +112.5pp | +115.0% | ✗ |
+| 2020-01-10 | $61.47 | Applied Materials, Inc., Q4 and full-year FY19 results | 2.15 | -0.79 | 2.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +146.3% | +99.9pp | +116.1% | ✗ |
+| 2020-01-17 | $62.85 | Applied Materials, Inc., Q4 and full-year FY19 results | 2.15 | -0.85 | 3.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +168.6% | +125.2pp | +113.1% | ✗ |
+| 2020-01-24 | $62.00 | Applied Materials, Inc., Q4 and full-year FY19 results | 2.15 | -0.82 | 2.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +127.6% | +90.3pp | +116.9% | ✗ |
+| 2020-01-31 | $57.99 | Applied Materials, Inc., Q4 and full-year FY19 results | 2.15 | -0.62 | 1.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +131.5% | +90.6pp | +133.0% | ✗ |
+| 2020-02-07 | $61.71 | Applied Materials, Inc., Q4 and full-year FY19 results | 2.15 | -0.79 | 2.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +123.5% | +85.5pp | +120.1% | ✗ |
+| 2020-02-14 | $66.85 | Applied Materials, Inc., Q1 FY20 results | 2.85 | +0.18 | 1.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +100.0% | +66.5pp | +104.0% | ✗ |
+| 2020-02-21 | $64.27 | Applied Materials, Inc., Q1 FY20 results | 2.85 | +0.29 | 1.67x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +110.0% | +76.3pp | +112.7% | ✗ |
+| 2020-02-28 | $58.12 | Applied Materials, Inc., Q1 FY20 results | 2.85 | +0.53 | 1.13x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +134.1% | +82.8pp | +135.7% | ✗ |
+| 2020-03-06 | $57.79 | Applied Materials, Inc., Q1 FY20 results | 2.85 | +0.55 | 1.09x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +120.8% | +71.6pp | +137.6% | ✗ |
+| 2020-03-13 | $50.89 | Applied Materials, Inc., Q1 FY20 results | 2.85 | +1.04 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +146.6% | +86.4pp | +170.2% | ✓ |
+| 2020-03-20 | $37.99 | Applied Materials, Inc., Q1 FY20 results | 2.85 | +1.66 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +260.6% | +161.3pp | +262.6% | ✓ |
+| 2020-03-27 | $45.05 | Applied Materials, Inc., Q1 FY20 results | 2.85 | +0.94 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +208.3% | +125.2pp | +206.4% | ✓ |
+| 2020-04-03 | $42.28 | Applied Materials, Inc., Q1 FY20 results | 2.85 | +1.10 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +205.7% | +118.6pp | +226.6% | ✓ |
+| 2020-04-09 | $49.59 | Applied Materials, Inc., Q1 FY20 results | 2.85 | +0.66 | 0.99x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +145.6% | +80.6pp | +177.8% | ✓ |
+| 2020-04-17 | $53.20 | Applied Materials, Inc., Q1 FY20 results | 2.85 | +0.46 | 1.33x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +116.5% | +59.8pp | +158.4% | ✗ |
+| 2020-04-24 | $51.74 | Applied Materials, Inc., Q1 FY20 results | 2.85 | +0.53 | 1.18x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +121.6% | +67.0pp | +165.0% | ✓ |
+| 2020-05-01 | $46.89 | Applied Materials, Inc., Q1 FY20 results | 2.85 | +0.81 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +139.3% | +89.6pp | +191.4% | ✓ |
+| 2020-05-08 | $53.81 | Applied Materials, Inc., Q1 FY20 results | 2.85 | +0.43 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +112.5% | +67.9pp | +153.3% | ✗ |
+| 2020-05-15 | $52.04 | Applied Materials, Inc., Q2 FY20 results | 2.85 | +0.54 | 1.21x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +118.5% | +74.2pp | +161.4% | ✓ |
+| 2020-05-22 | $54.39 | Applied Materials, Inc., Q2 FY20 results | 2.85 | +0.43 | 1.46x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +98.7% | +63.0pp | +149.5% | ✗ |
+| 2020-05-29 | $56.18 | Applied Materials, Inc., Q2 FY20 results | 2.85 | +0.34 | 1.68x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +116.0% | +75.8pp | +140.7% | ✗ |
+| 2020-06-05 | $60.19 | Applied Materials, Inc., Q2 FY20 results | 2.85 | +0.05 | 2.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +94.1% | +62.0pp | +124.1% | ✗ |
+| 2020-06-12 | $56.55 | Applied Materials, Inc., Q2 FY20 results | 2.85 | +0.32 | 1.74x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +83.5% | +51.6pp | +137.6% | ✗ |
+| 2020-06-19 | $60.95 | Applied Materials, Inc., Q2 FY20 results | 2.85 | +0.03 | 2.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +50.5% | +28.2pp | +119.0% | ✗ |
+| 2020-06-26 | $58.38 | Applied Materials, Inc., Q2 FY20 results | 2.85 | +0.14 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +70.0% | +36.1pp | +127.6% | ✗ |
+| 2020-07-02 | $61.00 | Applied Materials, Inc., Q2 FY20 results | 2.85 | +0.02 | 2.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.5% | +18.7pp | +116.2% | ✗ |
+| 2020-07-10 | $62.59 | Applied Materials, Inc., Q2 FY20 results | 2.85 | -0.06 | 2.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +48.7% | +22.7pp | +109.6% | ✗ |
+| 2020-07-17 | $62.30 | Applied Materials, Inc., Q2 FY20 results | 2.85 | -0.03 | 2.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.7% | +31.3pp | +109.1% | ✗ |
+| 2020-07-24 | $60.62 | Applied Materials, Inc., Q2 FY20 results | 2.85 | +0.05 | 2.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +70.8% | +44.1pp | +113.8% | ✗ |
+| 2020-07-31 | $64.33 | Applied Materials, Inc., Q2 FY20 results | 2.85 | -0.11 | 3.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +67.7% | +37.9pp | +100.4% | ✗ |
+| 2020-08-07 | $63.57 | Applied Materials, Inc., Q2 FY20 results | 2.85 | -0.08 | 3.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +75.4% | +48.4pp | +101.7% | ✗ |
+| 2020-08-14 | $67.62 | Applied Materials, Inc., Q3 FY20 results | 2.85 | +0.17 | 1.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +66.0% | +35.8pp | +88.8% | ✗ |
+| 2020-08-21 | $62.27 | Applied Materials, Inc., Q3 FY20 results | 2.85 | +0.38 | 1.40x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +70.7% | +42.9pp | +104.3% | ✗ |
+| 2020-08-28 | $63.07 | Applied Materials, Inc., Q3 FY20 results | 2.85 | +0.35 | 1.47x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +59.7% | +40.8pp | +100.7% | ✗ |
+| 2020-09-04 | $60.96 | Applied Materials, Inc., Q3 FY20 results | 2.85 | +0.43 | 1.27x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +52.8% | +34.9pp | +106.3% | ✗ |
+| 2020-09-11 | $55.00 | Applied Materials, Inc., Q3 FY20 results | 2.85 | +0.83 | 0.89x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +79.0% | +53.8pp | +127.5% | ✓ |
+| 2020-09-18 | $56.15 | Applied Materials, Inc., Q3 FY20 results | 2.85 | +0.77 | 0.95x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +61.7% | +41.5pp | +121.0% | ✓ |
+| 2020-09-25 | $58.23 | Applied Materials, Inc., Q3 FY20 results | 2.85 | +0.56 | 1.08x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +48.1% | +32.5pp | +111.4% | ✗ |
+| 2020-10-02 | $58.21 | Applied Materials, Inc., Q3 FY20 results | 2.85 | +0.56 | 1.06x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +44.0% | +33.5pp | +109.8% | ✗ |
+| 2020-10-09 | $63.29 | Applied Materials, Inc., Q3 FY20 results | 2.85 | +0.36 | 1.45x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +33.5% | +25.5pp | +91.7% | ✗ |
+| 2020-10-16 | $63.00 | Applied Materials, Inc., Q3 FY20 results | 2.85 | +0.38 | 1.42x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +21.8% | +15.4pp | +90.9% | ✗ |
+| 2020-10-23 | $60.95 | Applied Materials, Inc., Q3 FY20 results | 2.85 | +0.46 | 1.23x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +38.4% | +26.7pp | +95.5% | ✗ |
+| 2020-10-30 | $59.23 | Applied Materials, Inc., Q3 FY20 results | 2.85 | +0.53 | 1.11x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +54.7% | +32.0pp | +99.6% | ✗ |
+| 2020-11-06 | $70.53 | Applied Materials, Inc., Q3 FY20 results | 2.85 | +0.09 | 2.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.7% | +21.9pp | +66.0% | ✗ |
+| 2020-11-13 | $72.81 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | +0.54 | 1.15x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +54.4% | +39.9pp | +59.3% | ✗ |
+| 2020-11-20 | $76.72 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | +0.41 | 1.38x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +38.7% | +23.9pp | +49.9% | ✗ |
+| 2020-11-27 | $82.66 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | +0.24 | 1.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +30.4% | +16.5pp | +38.4% | ✗ |
+| 2020-12-04 | $88.84 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | +0.04 | 2.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.3% | +9.1pp | +27.8% | ✗ |
+| 2020-12-11 | $88.30 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | +0.07 | 2.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.8% | +13.2pp | +27.5% | ✗ |
+| 2020-12-18 | $86.09 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | +0.15 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.9% | +16.9pp | +29.9% | ✗ |
+| 2020-12-24 | $85.33 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | +0.19 | 2.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.2% | +9.2pp | +30.1% | ✗ |
+| 2020-12-31 | $86.30 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | +0.16 | 2.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.1% | +9.6pp | +27.4% | ✗ |
+| 2021-01-08 | $95.56 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | -0.10 | 3.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.2% | +6.2pp | +13.7% | ✗ |
+| 2021-01-15 | $103.14 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | -0.23 | 7.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.5% | -0.7pp | +4.4% | ✓ |
+| 2021-01-22 | $106.33 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | -0.27 | 11.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.0% | -1.6pp | +0.8% | ✓ |
+| 2021-01-29 | $96.68 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | -0.11 | 3.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.4% | +5.5pp | +10.4% | ✗ |
+| 2021-02-05 | $100.71 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | -0.18 | 5.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.1% | +11.6pp | +5.6% | ✗ |
+| 2021-02-12 | $116.70 | Applied Materials, Inc., Q4 and full-year FY20 results | 2.85 | -0.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.0% | -7.0pp | -9.2% | ✓ |
+| 2021-02-19 | $119.46 | Applied Materials, Inc., Q1 FY21 results | 2.70 | -0.43 | 3.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.7% | -9.2pp | -11.7% | ✓ |
+| 2021-02-26 | $118.19 | Applied Materials, Inc., Q1 FY21 results | 2.70 | -0.38 | 2.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.1% | -11.5pp | -11.0% | ✓ |
+| 2021-03-05 | $113.45 | Applied Materials, Inc., Q1 FY21 results | 2.70 | -0.15 | 2.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.6% | -1.9pp | -7.5% | ✓ |
+| 2021-03-12 | $114.29 | Applied Materials, Inc., Q1 FY21 results | 2.70 | -0.18 | 2.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.8% | +0.9pp | -8.3% | ✗ |
+| 2021-03-19 | $114.86 | Applied Materials, Inc., Q1 FY21 results | 2.70 | -0.18 | 2.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.5% | +5.2pp | -8.9% | ✗ |
+| 2021-03-26 | $128.64 | Applied Materials, Inc., Q1 FY21 results | 2.70 | -0.57 | 4.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.5% | -8.6pp | -18.9% | ✓ |
+| 2021-04-01 | $141.52 | Applied Materials, Inc., Q1 FY21 results | 2.70 | -0.76 | 14.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -11.8% | -17.0pp | -26.5% | ✓ |
+| 2021-04-09 | $138.91 | Applied Materials, Inc., Q1 FY21 results | 2.70 | -0.71 | 10.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.2% | -18.6pp | -25.2% | ✓ |
+| 2021-04-16 | $133.73 | Applied Materials, Inc., Q1 FY21 results | 2.70 | -0.64 | 6.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.1% | -15.9pp | -22.3% | ✓ |
+| 2021-04-23 | $134.86 | Applied Materials, Inc., Q1 FY21 results | 2.70 | -0.65 | 6.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.4% | -16.2pp | -23.0% | ✓ |
+| 2021-04-30 | $132.71 | Applied Materials, Inc., Q1 FY21 results | 2.70 | -0.61 | 5.70x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -13.3% | -15.9pp | -21.7% | ✓ |
+| 2021-05-07 | $132.95 | Applied Materials, Inc., Q1 FY21 results | 2.70 | -0.61 | 5.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -11.2% | -11.9pp | -21.9% | ✓ |
+| 2021-05-14 | $124.83 | Applied Materials, Inc., Q1 FY21 results | 2.70 | -0.46 | 3.46x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.4% | -7.1pp | -16.7% | ✓ |
+| 2021-05-21 | $128.66 | Applied Materials, Inc., Q2 FY21 results | 2.85 | -0.40 | 5.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.2% | -3.6pp | -18.9% | ✓ |
+| 2021-05-28 | $138.13 | Applied Materials, Inc., Q2 FY21 results | 2.85 | -0.53 | 11.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.0% | -2.9pp | -24.3% | ✓ |
+| 2021-06-04 | $139.85 | Applied Materials, Inc., Q2 FY21 results | 2.85 | -0.54 | 12.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.2% | -6.4pp | -25.0% | ✓ |
+| 2021-06-11 | $136.82 | Applied Materials, Inc., Q2 FY21 results | 2.85 | -0.49 | 9.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.0% | -3.2pp | -23.0% | ✓ |
+| 2021-06-18 | $131.23 | Applied Materials, Inc., Q2 FY21 results | 2.85 | -0.41 | 5.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.5% | -1.5pp | -19.0% | ✓ |
+| 2021-06-25 | $136.19 | Applied Materials, Inc., Q2 FY21 results | 2.85 | -0.47 | 8.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.4% | -3.0pp | -21.4% | ✓ |
+| 2021-07-02 | $138.16 | Applied Materials, Inc., Q2 FY21 results | 2.85 | -0.49 | 9.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.1% | +1.0pp | -21.8% | ✗ |
+| 2021-07-09 | $134.90 | Applied Materials, Inc., Q2 FY21 results | 2.85 | -0.44 | 6.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.0% | +1.4pp | -19.3% | ✗ |
+| 2021-07-16 | $128.18 | Applied Materials, Inc., Q2 FY21 results | 2.85 | -0.33 | 4.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.0% | +5.9pp | -14.3% | ✗ |
+| 2021-07-23 | $138.43 | Applied Materials, Inc., Q2 FY21 results | 2.85 | -0.47 | 8.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.0% | -5.6pp | -20.0% | ✓ |
+| 2021-07-30 | $139.93 | Applied Materials, Inc., Q2 FY21 results | 2.85 | -0.47 | 10.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.1% | +3.0pp | -20.3% | ✗ |
+| 2021-08-06 | $142.65 | Applied Materials, Inc., Q2 FY21 results | 2.85 | -0.50 | 12.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.6% | -0.2pp | -21.3% | ✓ |
+| 2021-08-13 | $129.90 | Applied Materials, Inc., Q2 FY21 results | 2.85 | -0.33 | 4.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.5% | +5.7pp | -12.9% | ✗ |
+| 2021-08-20 | $127.20 | Applied Materials, Inc., Q3 FY21 results | 2.85 | -0.27 | 3.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.8% | +12.5pp | -10.6% | ✗ |
+| 2021-08-27 | $136.55 | Applied Materials, Inc., Q3 FY21 results | 2.85 | -0.40 | 6.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.3% | +6.8pp | -16.0% | ✗ |
+| 2021-09-03 | $135.83 | Applied Materials, Inc., Q3 FY21 results | 2.85 | -0.39 | 5.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.0% | +12.6pp | -14.7% | ✗ |
+| 2021-09-10 | $136.84 | Applied Materials, Inc., Q3 FY21 results | 2.85 | -0.40 | 6.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.4% | +6.6pp | -14.7% | ✗ |
+| 2021-09-17 | $140.80 | Applied Materials, Inc., Q3 FY21 results | 2.85 | -0.44 | 8.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.3% | -3.6pp | -16.4% | ✓ |
+| 2021-09-24 | $141.92 | Applied Materials, Inc., Q3 FY21 results | 2.85 | -0.45 | 9.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.5% | -2.3pp | -16.3% | ✓ |
+| 2021-10-01 | $129.13 | Applied Materials, Inc., Q3 FY21 results | 2.85 | -0.27 | 3.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.9% | +7.5pp | -7.2% | ✗ |
+| 2021-10-08 | $126.22 | Applied Materials, Inc., Q3 FY21 results | 2.85 | -0.21 | 3.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.9% | +11.9pp | -4.2% | ✗ |
+| 2021-10-15 | $131.59 | Applied Materials, Inc., Q3 FY21 results | 2.85 | -0.30 | 4.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.9% | +9.3pp | -7.2% | ✗ |
+| 2021-10-22 | $135.93 | Applied Materials, Inc., Q3 FY21 results | 2.85 | -0.35 | 5.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.3% | +4.5pp | -9.2% | ✗ |
+| 2021-10-29 | $136.65 | Applied Materials, Inc., Q3 FY21 results | 2.85 | -0.36 | 5.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.3% | +5.5pp | -9.0% | ✗ |
+| 2021-11-05 | $153.29 | Applied Materials, Inc., Q3 FY21 results | 2.85 | -0.55 | 49.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.4% | -2.9pp | -18.3% | ✓ |
+| 2021-11-12 | $156.82 | Applied Materials, Inc., Q3 FY21 results | 2.85 | -0.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.5% | +0.5pp | -19.6% | ✗ |
+| 2021-11-19 | $150.03 | Applied Materials, Inc., Q4 and full-year FY21 results | 2.85 | +0.31 | 1.19x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +0.5% | +1.6pp | -15.3% | ✗ |
+| 2021-11-26 | $143.29 | Applied Materials, Inc., Q4 and full-year FY21 results | 2.85 | +0.40 | 1.00x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +6.5% | +4.5pp | -10.9% | ✗ |
+| 2021-12-03 | $145.83 | Applied Materials, Inc., Q4 and full-year FY21 results | 2.85 | +0.37 | 1.07x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +5.5% | +1.4pp | -11.8% | ✗ |
+| 2021-12-10 | $152.73 | Applied Materials, Inc., Q4 and full-year FY21 results | 2.85 | +0.28 | 1.27x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -1.8% | -2.3pp | -15.3% | ✓ |
+| 2021-12-17 | $146.15 | Applied Materials, Inc., Q4 and full-year FY21 results | 2.85 | +0.37 | 1.06x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +12.3% | +7.5pp | -10.8% | ✗ |
+| 2021-12-23 | $155.49 | Applied Materials, Inc., Q4 and full-year FY21 results | 2.85 | +0.25 | 1.34x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +5.7% | +2.3pp | -15.4% | ✗ |
+| 2021-12-31 | $157.36 | Applied Materials, Inc., Q4 and full-year FY21 results | 2.85 | +0.22 | 1.40x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +4.4% | +1.6pp | -15.7% | ✗ |

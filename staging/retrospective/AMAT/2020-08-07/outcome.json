@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "AMAT",
+ "as_of": "2020-08-07",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (AMAT, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2021-02-05",
+   "price": 100.71,
+   "dividends": 0.44,
+   "total_return_pct": 59.1,
+   "benchmark_total_return_pct": 16.8,
+   "excess_pct": 42.4,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2021-08-06",
+   "price": 142.65,
+   "dividends": 0.9,
+   "total_return_pct": 125.8,
+   "benchmark_total_return_pct": 33.9,
+   "excess_pct": 91.9,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2022-08-05",
+   "price": 109.62,
+   "dividends": 1.88,
+   "total_return_pct": 75.4,
+   "benchmark_total_return_pct": 27.0,
+   "excess_pct": 48.4,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2023-08-07",
+   "price": 150.38,
+   "dividends": 2.98,
+   "total_return_pct": 141.2,
+   "benchmark_total_return_pct": 40.1,
+   "excess_pct": 101.1,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2022-01-14",
+   "price": 167.0
+  },
+  "low": {
+   "date": "2020-09-11",
+   "price": 55.0
+  },
+  "max_drawdown_pct": -48.5,
+  "return_to_avg_price_m12_m24_pct": 101.7
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ }
+}
