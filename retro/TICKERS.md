@@ -6745,6 +6745,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY2018 to $2.96 with the Q4 FY19 release (`restated`) and FY2017 to $3.25 with the FY2019 10-K; the fiscal 2019 outlooks are read against year-ago quarters on the old standard. The Q2 FY20 outlook is withdrawn on 2020-03-24 (`withdrawn`) and the Q2 FY20 release has
   none: the latest quarter's growth stands in to 2020-08-07. Kokusai Electric (2019-07-01 to 2021-03-29, a $154M fee) and two buyback programs are text. Dividend $0.20, $0.21, $0.22, $0.24. EV and CRYPTO read, out of scope. The 10-Ks print no price ranges any more.
   CHEAP 77 (all of 2018), FAIR 31, RICH 101 (all of 2021); BUY 101. Four quarters' EPS move 50 classes, the company's figures 46, BULL and XBULL at BASE's rate 45, FY2018 at $4.27 41, a two-year window 44. 2019 is the least certain year.
+  2022-2026 (259 dates from 2022-01-07, none refused; `gen_amat_2022.py`): GAAP of each year, all past the one-off test: FY2022 $7.44, FY2023 $8.11, FY2024 $8.61, FY2025 $8.66 (92% of its EPS without $1,090M of tax items and the investment gains), FY2026 $12.62. The gaps of
+  FY2012 and FY2013 leave in November 2022 and 2023. Every release prints an outlook in dollars, in a table from Q1 FY25's; the press release of 2022-10-12 revises Q4 FY22's for the export rules, the estimate of 2025-10-02 is text. Subpoenas, the $252.5M export settlement and
+  the stake in BE Semiconductor Industries are text. Dividend $0.26, $0.32, $0.40, $0.46, $0.53. GENAI and GLP1 read, out of scope: AI is a source of demand. "Net revenue", later "revenue", is net sales. CHEAP 61 (40 of them in 2022), FAIR 52, RICH 146; BUY 106.
+  BULL and XBULL at BASE's rate move 86 classes, a two-year window 83, the company's figures 58, four quarters' EPS 32. The last six dates are FAIR, tier BUY, only because the outlook's +58% runs uncapped in BASE: capped at +20% they are RICH.
 <!-- AMAT notes end -->
 <!-- STT notes start -->
   STT (State Street Corporation, NYSE: STT, CIK 93751), the two-hundred-and-first ticker, sits in `staging/retrospective/STT` (2008-01-04 to 2009-12-31, 105 dates, none refused;
