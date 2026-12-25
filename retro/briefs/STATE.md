@@ -26,7 +26,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | STT | 2010-2013 | session_01XUZFMiVGjScb5aifM2iL3B | 12-25 21:20 | running |
 | PRU | 2010-2013 | session_01XUZFMjYjsSgraUPNMBNWzi | 12-25 21:20 | running |
 | AMAT | 2010-2013 | session_01XUZFMkxnGSPuAjk535aBvA | 12-25 21:20 | running |
-| BAX | 2010-2013 | session_01XUZFMkPsqq8K37kmNaDZBD | 12-25 21:22 | running |
+| BAX | 2010-2013 | session_01XUZFMkPsqq8K37kmNaDZBD | 12-25 21:22 | merged: 209 dates, CHEAP 206, FAIR 1, RICH 2; BUY 208 (EPS without special items: reported EPS 11 classes; last full year's EPS as anchor 11; a 5-year P/E window 60, a 3-year one 116; the 2013 sales guides include the acquired dialysis company as published; no anachronism terms added, the acquired company's name among them) |
 | ALL | 2014-2017 | session_01XUZFMkRV5eH58hdA7Si75y | 12-25 21:29 | running |
 | GD | 2014-2017 | session_01XUZFMmbdosgc4aR4hJZ6Nb | 12-25 21:40 | running |
 | GLW | 2014-2017 | session_01XUZFMmvrhBnqnkB72rhoTV | 12-25 21:41 | running |
