@@ -3,8 +3,8 @@
 Patterns in `outcome.json` for the 990 TJX weekly dates from 2008-01-04 to 2026-12-18. They are **labels and hypotheses**: never feed them back into the method or the fact sheet, and never into another
 ticker's. The 2008-2009 batch was scored on 2026-12-25, after its build, validation outputs, README section and firewall result were committed and pushed (d5b11c7afe, a2bf1b529f). The one-line 2026 profile that
 `retro_tool outcome` copies into each `outcome.json` (`profile_drift`) was first seen there. The hurdle is 15% a year, +32.2% over two years. "Call held" is `call_check_2y`: CHEAP should clear the hurdle
-or beat SPY. The 2010-2013 batch was scored the same day, after its own were (255d021784, 8530d18139), and so were the 2014-2017 batch (a74295091b, 8577ec3f4b) the 2018-2021 batch (e14e6b78d9, 9aa1ee07b0) and the 2022-2026 batch (2f5a0c75d, f722d02c7). The year tables come from
-`retro/generators/tjx/findings_tables.py 2008,2009`, `2010,2011,2012,2013`, `2014,2015,2016,2017` `2018,2019,2020,2021` and `2022,2023,2024`; 2025 and 2026 have no two-year horizon yet.
+or beat SPY. The 2010-2013 batch was scored the same day, after its own were (255d021784, 8530d18139), and so were the 2014-2017 batch (a74295091b, 8577ec3f4b), the 2018-2021 batch (e14e6b78d9, 9aa1ee07b0) and the 2022-2026 batch (2f5a0c75d, f722d02c7). The year tables come from
+`retro/generators/tjx/findings_tables.py 2008,2009`, `2010,2011,2012,2013`, `2014,2015,2016,2017`, `2018,2019,2020,2021` and `2022,2023,2024`; 2025 and 2026 have no two-year horizon yet.
 
 ## 2008 (52 dates)
 
