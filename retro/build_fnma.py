@@ -21,7 +21,9 @@ was built or scored):
   - guided margin step: none; the margin signal uses the latest quarter's pre-tax margin change;
   - dividend: the latest declared quarterly rate, each from the first filing that states it (0 once ended);
   - notices (the conservatorship, the listing, Treasury's commitment): text from their own dates; no scored input reads them.
-The builder refuses guides, events, listings, company names, distributions and any later live theme until an encoding is decided.
+  - listing (2010-2013): the NYSE (FNM), over the counter from the effective date of the Form 25, the new symbol from the first filing that
+    states it ('listings', display only); CLOUD, live from 2012-10-30, is read on the 10-K in force ('cloud_note').
+The builder refuses guides, events, company names, distributions and any later live theme until an encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. A release public on a Friday before the close dates its own week (the UNP Good Friday rule).
@@ -30,6 +32,7 @@ Output goes to staging/retrospective/FNMA.
 
 Usage
   python3 retro/build_fnma.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_fnma.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/FNMA/<AS_OF>
 """
 import argparse
@@ -128,6 +131,28 @@ def as_restated(p, as_of):
     return q
 
 
+def engine_text(engine, latest, age):
+    """The engine's fixed words where the latest print makes them untrue: a credit-related income, credit costs or a delinquency rate that
+    fall, and an anchor that is the last full year. Words only: no number, threshold or rule changes."""
+    swaps = []
+    if latest["credit_cost"] < 0:
+        swaps += [("credit-related expenses {L['credit_cost']:.2f}% of revenue", "credit-related income {-L['credit_cost']:.2f}% of revenue"),
+                  ("credit-related expenses took {L['credit_cost']:.1f}% of revenue in {L['quarter']} ({L['credit_cost_bp']:+.1f}bp YoY): what must turn before earnings can",
+                   "a credit-related income of {-L['credit_cost']:.1f}% of revenue in {L['quarter']} ({L['credit_cost_bp']:+.1f}bp YoY): earnings lean on it")]
+    if latest["published"] >= "2010-01-01" and latest["credit_cost_bp"] < 0:
+        swaps.append(("bp of revenue now) rising further", "bp of revenue now) turning up"))
+    if latest["delinquency_pct"] < 0:
+        swaps += [("on a year ago) still climbing.", "on a year ago) climbing again."), ("Seriously delinquent loans keep rising", "Seriously delinquent loans rise again")]
+    if age == 1 and latest["published"] >= "2010-01-01":
+        swaps += [("median of a multiple on past profit: the market does\n  not expect the EPS in use to return.", "median of its own multiples: the market does\n"
+                   "  not pay for the EPS in use as it did before the loss years."),
+                  ("whether the profit returns to this share count is the question", "whether the profit reaches the common stock is the question")]
+    for a, b in swaps:
+        assert engine.count(a) == 1, (a, "the engine's words moved")
+        engine = engine.replace(a, b)
+    return engine
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
@@ -139,7 +164,7 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: a split after 1996 needs its encoding first")
     px = raw
     # no encoding is decided for these kinds of fact: refused once public
-    for kind in ("guides", "listings", "company_names", "events", "distributions"):
+    for kind in ("guides", "company_names", "events", "distributions"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the FNMA builder has no encoding for {kind}; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
@@ -158,7 +183,7 @@ def build(as_of, facts, raw, spx, engine, out):
     prints = [p for p in public if guide_fy(p) >= first_fy]
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
-    # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage (not needed in 2008-2009:
+    # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage (not needed in 2008-2013:
     # each 10-K is public on its Q4 release's day); a year at or before the vintage's latest never comes back
     h = {**h, "extended": ""}
     for p in prints:
@@ -214,6 +239,10 @@ def build(as_of, facts, raw, spx, engine, out):
     divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts.get("dividends", []) if d["published"] <= as_of]
     _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
     exchange, sym = h["exchange"], h["symbol"]
+    # a move of the listing after the vintage, from its effective date (display only)
+    moved = [x for x in facts.get("listings", []) if h["published"] < x["published"] <= as_of and x["effective"] <= as_of]
+    if moved:
+        exchange, sym = moved[-1]["exchange"], moved[-1]["symbol"]
     # ── notices: company events public on AS_OF, text only (the latest of each topic) ──
     notes = {}
     for x in facts.get("notices", []):
@@ -226,7 +255,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if age > 1:
         anchor += f"; FY{last_fy + 1}" + (f" to FY{cur_fy - 1} are loss years" if age > 2 else " is a loss year") + " and left out, so every multiple here is on past profit"
     caution = (f"EPS is FY{last_fy}'s, " + ("the last profitable year" if age > 1 else "the last full year")
-               + ("; in conservatorship" if any(x["topic"] == "conservatorship" for x in notes) else ""))
+               + ("; in conservatorship" if any(x["topic"] == "conservatorship" for x in notes) else "")
+               + ("; the company calls it not available to common stockholders" if any(x["topic"] == "earnings" for x in notes) else ""))
     notice_text = [anchor + "."] + [f"Notice of {x['published']}: {x['text']}" for x in notes]
 
     # ── market statistics, prices truncated at AS_OF ──
@@ -269,10 +299,16 @@ def build(as_of, facts, raw, spx, engine, out):
     cat4 = (f"(4) Serious delinquency rate — {latest['delinquency']:.2f}% of conventional single-family loans in {latest['quarter']} "
             f"({latest['delinquency_pct']:+.1f}% on the year-ago rate): credit losses follow it")
     why = h["why"]
-    # every theme live on AS_OF is read against the company's own filings: OFFSHORE (IT services) is out of scope for a mortgage guarantor,
-    # so the watch list is empty. A theme without a reading here is refused until a later range reads it on the filings.
+    # every theme live on AS_OF is read against the company's own filings: OFFSHORE (IT services) and CLOUD are out of scope for a mortgage
+    # guarantor, so the watch list is empty. A theme without a reading here is refused until a later range reads it on the filings.
     themes = retro_tool.load_taxonomy()["themes"]
-    unread = [k for k, t in themes.items() if t["live_from"] <= as_of and k != "OFFSHORE"]
+    live = [k for k, t in themes.items() if t["live_from"] <= as_of]
+    if "CLOUD" in live:
+        assert h.get("cloud_note"), (as_of, "CLOUD is live: the vintage needs its cloud reading")
+        a, cl = "(OFFSHORE is scoped to IT services)", themes["CLOUD"]
+        assert why.count(a) == 1, (as_of, "the why's theme scope moved")
+        why = why.replace(a, f"(OFFSHORE is scoped to IT services; CLOUD, live from {cl['live_from']}, is scoped to '{cl['scope']}', and {h['cloud_note']})")
+    unread = [k for k in live if k not in ("OFFSHORE", "CLOUD")]
     if unread:
         sys.exit(f"{as_of}: the FNMA builder has no reading of the live theme(s) {unread} on Fannie Mae's filings; decide one first")
 
@@ -287,7 +323,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + [dividend_src] + [x["source"] for x in notes])
+           + [public[i - 1]["source"]] + [dividend_src] + [x["source"] for x in notes]
+           + [y for x in moved for y in [x["source"]] + x["extra_sources"]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, FNMA (the common stock) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/FNMA/history",
@@ -305,6 +342,8 @@ def build(as_of, facts, raw, spx, engine, out):
     rev_text = (f"In detail: {latest['sales_note']}; {latest['credit_note']}; {latest['eps_note']}; {latest['shares_note']}"
                 + (f"; in the release's words: {latest['note']}" if latest.get("note") else ""))
     cash_return = f"dividend {dividend_note}; {latest['capital']}"
+    credit = lambda v: f"credit-related {'expenses' if v >= 0 else 'income'} {abs(v):.1f}% of revenue"
+    trades = f"the stock trades as {sym}" if " " not in sym else "the stock trades over the counter; no filing to date states its symbol"
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -319,7 +358,7 @@ Format: segment bridge → signal dashboard → bear anatomy → updated EPP →
 """
 
 # ── RETROSPECTIVE FRAME ───────────────────────────────────────────────────────
-TICKER      = "FNMA"   # the folder's name; on AS_OF the stock trades as {sym}
+TICKER      = "FNMA"   # the folder's name; on AS_OF {trades}
 COMPANY     = {R(company)}
 AS_OF       = "{as_of}"
 PRICE_DATE  = "{as_of}"
@@ -383,7 +422,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, credit-related expenses {h['prev_fy_credit_cost']:.1f}% of revenue; {latest['quarter'].split()[0]} credit-related expenses {latest['credit_cost']:.1f}% of revenue ({latest['credit_cost_bp']:+.0f}bp YoY)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, {credit(h['prev_fy_credit_cost'])}; {latest['quarter'].split()[0]} {credit(latest['credit_cost'])} ({latest['credit_cost_bp']:+.0f}bp YoY)")}
 BALANCE_TEXT    = {R(f"Balance sheet: {latest['capital']}, serious delinquency rate {latest['delinquency']:.2f}%, dividend ${dividend:.2f} a year")}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(cash_return)}
@@ -399,7 +438,7 @@ CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
-        fh.write(head + engine)
+        fh.write(head + engine_text(engine, latest, age))
     return tag, latest["quarter"], stage
 
 
@@ -407,7 +446,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("dates", nargs="*")
     ap.add_argument("--weekly", nargs=2, metavar=("START", "END"))
-    ap.add_argument("--out", default=OUT, help="output folder (default staging/retrospective/C)")
+    ap.add_argument("--out", default=OUT, help="output folder (default staging/retrospective/FNMA)")
     a = ap.parse_args()
     with open(FACTS, encoding="utf-8") as fh:
         facts = json.load(fh)

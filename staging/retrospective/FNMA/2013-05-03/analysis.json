@@ -1,0 +1,280 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "FNMA",
+ "company": "Fannie Mae (Federal National Mortgage Association)",
+ "as_of": "2013-05-03",
+ "price_date": "2013-05-03",
+ "price": 0.82,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, serious delinquency and pre-tax margin signals with Fannie Mae's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Fannie Mae is a government-sponsored enterprise (“GSE”) that was chartered by Congress in 1938. Our public mission is to support liquidity and stability in the secondary mortgage market, where existing mortgage-related assets are purchased and sold, and increase the supply of affordable housing.' 'our financial condition and results of operations depend almost entirely on conditions in a single sector of the U.S. economy, specifically, the U.S. housing market.' (FY2012 10-K); DURABLE, risk 2: the 10-K ties results to the housing market and the economy and does not call the business cyclical (the word is not in it), a cycle in the \"why\", not the 10-K's own label (the JPM, WFC, C and SCHW reading); no theme in taxonomy_eras.json is live for a mortgage guarantor on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2012 10-K never uses the word), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Fannie Mae is a government-sponsored enterprise (“GSE”) that was chartered by Congress in 1938. Our public mission is to support liquidity and stability in the secondary mortgage market, where existing mortgage-related assets are purchased and sold, and increase the supply of affordable housing.' 'our financial condition and results of operations depend almost entirely on conditions in a single sector of the U.S. economy, specifically, the U.S. housing market.' (FY2012 10-K); DURABLE, risk 2: the 10-K ties results to the housing market and the economy and does not call the business cyclical (the word is not in it), a cycle in the \"why\", not the 10-K's own label (the JPM, WFC, C and SCHW reading); no theme in taxonomy_eras.json is live for a mortgage guarantor on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2012 10-K never uses the word), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.21x; -51% to EPP floor; model-vs-market gap +2.42; conservative 2yr +219%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.21,
+  "ratio_b_fmt": "0.21x",
+  "epp": 1.68,
+  "epp_gap_pct": -51.2,
+  "epp_adj": 0.2,
+  "proxy_composite": 3.2,
+  "sca": 0.325,
+  "adj_composite": 3.725,
+  "market_composite": 1.31,
+  "adj_gap": 2.42,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 218.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.09,
+    "pe": 1.1,
+    "price": 0.1,
+    "desc": "EPS -38.9%/yr (worst year FY03-FY12 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.3,
+    "pe": 9.4,
+    "price": 2.82,
+    "desc": "EPS +12.0%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY11 median"
+   },
+   "BULL": {
+    "eps": 0.3,
+    "pe": 14.2,
+    "price": 4.26,
+    "desc": "EPS +12.0%/yr (FY03-FY12 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.3,
+    "pe": 15.3,
+    "price": 4.59,
+    "desc": "EPS +12.0%/yr (best 2-yr run FY03-FY12 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -51.2,
+   "adj_gap": 2.42,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 218.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": -51.2,
+   "adj_gap": 2.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 218.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.36,
+   "epp_gap_pct": -51.2,
+   "adj_gap": 1.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 218.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.2,
+   "epp_gap_pct": -51.2,
+   "adj_gap": 2.44,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 218.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.22,
+   "epp_gap_pct": -51.2,
+   "adj_gap": 2.41,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 218.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -51.2,
+   "adj_gap": 2.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 218.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -65.8,
+   "adj_gap": 2.42,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 218.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -51.2,
+   "adj_gap": 2.46,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 218.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "FNMA (retrospective, 2013-05-03) ◉ BUY — Ratio B 0.21x (87.8% downside to Bear $0.10 / +419.5% upside to Bull $4.26) | Adj composite 3.73 vs market 1.31: gap +2.42 [UNDERVALUED] | -51% above the EPP floor $1.68 (7x FY13E $0.24) | Conservative 2-yr case: +218.9% total (+109.5%/yr) | At 3.4x FY13E the 15% hurdle price $1.08 sits at or below the BASE case; revenue +30.1% YoY in Q4 2012, forward revenues +30.1% (Q4 2012 revenue growth (no Q1 2013 guide)); EPS is FY2012's, the last full year; in conservatorship; the company calls it not available to common stockholders; no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "FN59",
+   "published": "2013-04-02",
+   "filed": "accepted 2013-04-02 08:29 ET (before the open)",
+   "title": "Fannie Mae FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052213000065/fanniemae201210k.htm",
+   "supports": "the 2010-2012 statement of operations and EPS: the FY12 history vintage; the Q4 2012 serious delinquency rate and share count; the business and risk factor sentences"
+  },
+  {
+   "id": "FN12",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-27 08:05 ET (before the open)",
+   "title": "Fannie Mae FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000095013308000795/w48295e10vk.htm",
+   "supports": "selected financial data 2003-2007 and the 2005-2007 statement of operations: the FY07 history vintage; the Q4 2007 serious delinquency rate and share count"
+  },
+  {
+   "id": "FN22",
+   "published": "2009-02-27",
+   "filed": "accepted 2009-02-26 17:24 ET (after the close), so dated the next trading day",
+   "title": "Fannie Mae FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000095013309000487/w72716e10vk.htm",
+   "supports": "the 2006-2008 statement of operations and EPS: the FY08 history vintage; the Q4 2008 serious delinquency rate and share count"
+  },
+  {
+   "id": "FN50",
+   "published": "2012-02-29",
+   "filed": "accepted 2012-02-29 08:51 ET (before the open)",
+   "title": "Fannie Mae FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000119312512087297/d282546d10k.htm",
+   "supports": "the 2009-2011 statement of operations and EPS: the FY11 history vintage; the Q4 2011 serious delinquency rate and share count; the business and risk factor sentences"
+  },
+  {
+   "id": "FN5",
+   "published": "2007-05-02",
+   "filed": "accepted 2007-05-02 08:12 ET (before the open)",
+   "title": "Fannie Mae FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000095013307002009/w33365e10vk.htm",
+   "supports": "the 2003-2005 statement of income: 2003's revenue; the 2004 rule-T changes"
+  },
+  {
+   "id": "FN6",
+   "published": "2007-08-16",
+   "filed": "accepted 2007-08-16 08:30 ET (before the open)",
+   "title": "Fannie Mae FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000095013307003508/w36762e10vk.htm",
+   "supports": "selected financial data 2002-2006 and the 2004-2006 statement of income: the FY06 history vintage; the 2005-2006 rule-T changes; the business, risk factor and listing sentences"
+  },
+  {
+   "id": "FN32",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-02-26 16:48 ET (after the close), so dated the next trading day",
+   "title": "Fannie Mae FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000095012310018235/w77413e10vk.htm",
+   "supports": "the 2007-2009 statement of operations and EPS: the FY09 history vintage; the Q4 2009 serious delinquency rate and share count; the business and risk factor sentences"
+  },
+  {
+   "id": "FN42",
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-24 17:25 ET (after the close), so dated the next trading day",
+   "title": "Fannie Mae FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000095012311017972/w81665e10vk.htm",
+   "supports": "the 2008-2010 statement of operations and EPS: the FY10 history vintage; the Q4 2010 serious delinquency rate and share count; the business and risk factor sentences"
+  },
+  {
+   "id": "FN60",
+   "published": "2013-04-02",
+   "filed": "accepted 2013-04-02 08:38 ET (before the open)",
+   "title": "Fannie Mae Q4 2012 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052213000067/fanniemae201210kpressrelea.htm",
+   "supports": "Q4 2012 and FY2012 results"
+  },
+  {
+   "id": "FN53",
+   "published": "2012-05-09",
+   "filed": "accepted 2012-05-09 08:49 ET (before the open)",
+   "title": "Fannie Mae Q1 2012 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000119312512220461/d349020dex991.htm",
+   "supports": "Q1 2012 results against the quarter before and a year earlier"
+  },
+  {
+   "id": "FN58",
+   "published": "2012-11-08",
+   "filed": "accepted 2012-11-07 16:28 ET (after the close), so dated the next trading day",
+   "title": "Fannie Mae Q3 2012 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052212000143/fanniemaeq309302012pressre.htm",
+   "supports": "Q3 2012 results against the quarter before and a year earlier"
+  },
+  {
+   "id": "FN18",
+   "published": "2008-09-12",
+   "filed": "accepted 2008-09-11 17:07 ET (after the close), so dated the next trading day",
+   "title": "Fannie Mae 8-K of 2008-09-11: conservatorship, the senior preferred stock and the warrant",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000095013308003096/w67133e8vk.htm",
+   "supports": "the conservatorship; no common dividend; Treasury's senior preferred stock and warrant for 79.9% of the common stock"
+  },
+  {
+   "id": "FN38",
+   "published": "2010-08-06",
+   "filed": "accepted 2010-08-05 16:41 ET (after the close), so dated the next trading day",
+   "title": "Fannie Mae Q2 2010 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000095012310073427/w79360e10vq.htm",
+   "supports": "Q2 2010: the serious delinquency rates"
+  },
+  {
+   "id": "FN56",
+   "published": "2012-08-17",
+   "filed": "accepted 2012-08-17 08:37 ET (before the open)",
+   "title": "Fannie Mae 8-K of 2012-08-17: third amendment of the senior preferred stock purchase agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000119312512359930/d399489d8k.htm",
+   "supports": "the dividend on Treasury's senior preferred stock from 2013"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-05-03",
+   "title": "Yahoo Finance daily prices, FNMA (the common stock) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/FNMA/history",
+   "supports": "close $0.82 on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY11 P/E distribution from 2003-05-05"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2017 after 2013 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}
