@@ -17,14 +17,17 @@ The method r2 inputs (decided before any AMAT model was built; retro/README.md, 
     distorted by goodwill impairments and restructuring (reported EPS is 16% and 46% of EPS without the listed one-off items, after tax), and the
     company's figures for them also leave out amortization: each leaves only itself, so FY2011's $1.45 stands from November 2012 until the Q4 FY2014
     release (2014-11-14). FY2014 to FY2017 pass the one-off test and are GAAP: $0.90 ($0.87 from the 10-K, which raised the income taxes), $1.12,
-    $1.54 and $3.17,
+    $1.54 and $3.17. FY2018 to FY2021 pass it too: $3.23, $2.86, $3.92 and $6.40. FY2018 is $2.96 from the Q4 FY2019 release (2019-11-15), which
+    restates it for a new revenue standard ('restated' on the full-year actuals: a year takes the latest filing that reports it), and FY2017 $3.25
+    from the FY2019 10-K,
   - current-FY EPS: no filing guides a year's EPS, so the last full year's stands (the rollover rule); a guide for one quarter's EPS is display only,
   - forward growth: the next quarter's net sales where a filing gives it in numbers, against the year-ago quarter: the preliminary figure of
     2009-02-02 (the AMD rule for early results) and the change on the quarter before in the call transcript filed on 2009-11-12 (the AMD and MRVL
     rule). From 2010-02-18 every release prints an outlook, a change on the quarter before (from 2016-11-18 a range in dollars, the NVDA level rule);
     "approximately flat" is 0%, "up a couple of percentage points" is 2%, "up slightly" is words (the
     latest quarter's growth then stands in, the UNP rule, as on every other date). "More than 30 percent" for fiscal 2010 is one-sided: words. The
-    range for fiscal 2012's net sales sets the segment bridge's year only,
+    ranges for fiscal 2012's and 2018's net sales set the segment bridge's year only. A filing may withdraw a quarter's outlook ('withdrawn', the
+    LRCX and LOW encoding: the 8-K of 2020-03-23): it voids every earlier one for the quarter, and the latest quarter's growth stands in,
   - no margin guide: no guided step. Margins, costs and inventories are as reported: the company prints no margin without its one-off items,
   - each quarter is compared with the year-ago column of its own release; inventories with the year-ago release,
   - dividend: $0.06 a quarter to March 2010, then the latest rate a filing states ('dividends'). New orders, backlog, segments and regions are display only (the LRCX, ASML and TXN rule).
@@ -39,6 +42,7 @@ Usage
   python3 retro/build_amat.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_amat.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_amat.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
+  python3 retro/build_amat.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
   python3 retro/build_amat.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AMAT/20*/ --no-index
 """
@@ -66,7 +70,7 @@ ENGINE_THRESHOLDS = {"revenue": (-65, -31, 3, 88), "gross_margin": (-1250, -650,
 RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (1, True), "inventory_gap": (1, True),
                "op_margin": (10, False)}           # (rounding unit, lower is better)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "seq_stated", "seq_pct", "level_k", "prev_label", "prev_sales_k",
-              "prior_label", "prior_sales_k", "prior_source", "yoy_pct", "quote", "display", "words"}
+              "prior_label", "prior_sales_k", "prior_source", "yoy_pct", "quote", "display", "words", "withdrawn"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "period_end", "raw", "extra_sources", "sales_b", "sales_pct",
               "seq_pct", "gross_margin", "gross_margin_bp", "op_margin", "op_margin_bp", "opex_pct", "opex_gap_pp", "inventory_b", "inventory_pct",
               "inventory_gap_pp", "inventory_note", "eps_q", "eps_q_prior", "eps_note", "margin_note", "sales_note", "diluted_shares_m", "cash_text",
@@ -152,6 +156,9 @@ def check_guide(g):
     """A next-quarter guide of net sales as a dollar figure or range (the NVDA level rule), or as a change on the quarter before (the AMD and MRVL
     rule), each read against the year-ago quarter; or words, display only."""
     assert set(g) <= GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
+    if "withdrawn" in g:             # a statement that a quarter's outlook is withdrawn carries no number
+        assert set(g) == {"fy", "published", "source", "doc", "quarter", "withdrawn"}, g["doc"]
+        return
     if "words" in g:
         assert not set(g) & {"level_k", "yoy_pct"}, (g["doc"], "a words-only guide carries no number")
         return
@@ -230,6 +237,10 @@ def build(as_of, facts, raw, spx, engine, out):
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})',
                      eps_excluded={k: t for k, t in h["eps_excluded"].items() if int(k) > a["fy"] - 10})      # an excluded year older than the ten leaves too
+            for yy, x in a.get("restated", {}).items():      # an earlier year that the same release restates: the latest filing that reports it
+                assert set(x) == {"eps_normalized", "revenue_usd_b", "diluted_shares_m"} and all(yy in h[k] for k in x), (p["quarter"], yy)
+                for k in x:
+                    h[k] = {**h[k], yy: x[k]}
     latest = prints[-1]
     i = [p["quarter"] for p in public].index(latest["quarter"])
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
@@ -253,6 +264,9 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── forward growth: a filing's net sales figure for the quarter after the latest print, as growth on the year-ago quarter; with none in
     # numbers, the latest quarter's growth (the UNP rule) ──
     live_g = [g for g in guides if g["quarter"] == next_q]
+    off = max((i for i, g in enumerate(live_g) if "withdrawn" in g), default=None)      # a withdrawal voids every earlier outlook for the quarter
+    wd = live_g[off] if off is not None else None
+    live_g = live_g[off + 1:] if wd else live_g
     qg = [g for g in live_g if "yoy_pct" in g]
     words = [g for g in live_g if "words" in g]
     w = words[-1] if words else None
@@ -274,6 +288,14 @@ def build(as_of, facts, raw, spx, engine, out):
         cat3 = f"(3) The {next_q} guide — net sales {lvl} ({_range(fwd)} YoY), one quarter only"
         guide_ids = [g["source"], g["prior_source"]]
         fwd_note = "the next quarter's net sales as growth on the year-ago quarter" + (", from the change on the quarter before that the filing states" if sq else ", from the dollar figure the filing states")
+    elif wd:
+        fwd = [latest["sales_pct"]] * 2
+        fwd_label = f"{latest['quarter']} net sales growth ({next_q} outlook withdrawn)"
+        fwd_short, fwd_period = f"{latest['quarter'].split()[0]} net sales YoY", latest["quarter"]
+        guide_text = f"{next_q}: Applied '{wd['withdrawn']}' ({wd['doc']}); the latest quarter's net sales growth stands in (the UNP rule)" + tail
+        cat3 = f"(3) A {next_q} net sales guide — withdrawn by the {wd['doc']}"
+        guide_ids = [wd["source"]]
+        fwd_note = "the next quarter's outlook is withdrawn: the latest quarter's growth (the UNP rule)"
     else:
         fwd = [latest["sales_pct"]] * 2
         fwd_label = f"{latest['quarter']} net sales growth (no {next_q} net sales guide in numbers)"

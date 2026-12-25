@@ -5,10 +5,11 @@ range, and require that no model dated before the fact's publication changes; re
     python3 retro/generators/amat/controls_amat.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-06-01] [--to 2009-12-31]
     python3 retro/generators/amat/controls_amat.py --start 2009-10-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31     # 2010-2013
     python3 retro/generators/amat/controls_amat.py --start 2013-10-01 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31     # 2014-2017
+    python3 retro/generators/amat/controls_amat.py --start 2017-10-01 --end 2021-12-31 --from 2018-01-01 --to 2021-12-31     # 2018-2021
 
 A print's control raises its revenue by a tenth (the rates re-derived, as the builder checks them), its text control changes the sentence on sales;
-full-year actuals raise EPS $0.10 (an excluded year comes back at $0.50); each vintage's last-year EPS and net sales are raised; a guide's figures or
-words, each dividend rate and each note's text are changed. Four processes, under a minute.
+full-year actuals raise EPS $0.10 (an excluded year comes back at $0.50), as does a year that a release restates; each vintage's last-year EPS and net sales are raised; a guide's figures or
+words, each dividend rate and each note's text are changed. Four processes, under a minute for two years; --part splits a longer range.
 """
 import argparse
 import contextlib
@@ -31,6 +32,7 @@ ap.add_argument("--from", dest="frm", default="2007-06-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--part", default="1/1", help="1/3: every third control, for runs in parts")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -80,7 +82,9 @@ def bump_vintage(v):
 
 
 def bump_guide(g):
-    if "words" in g:
+    if "withdrawn" in g:
+        g["withdrawn"] = "CTRL"
+    elif "words" in g:
         g["words"] = "CTRL"
     elif g.get("seq_stated"):
         g["seq_pct"] = [x + 5 for x in g["seq_pct"]]
@@ -91,14 +95,23 @@ def bump_guide(g):
         g["yoy_pct"] = [round((x / g["prior_sales_k"] - 1) * 100 + 0.0, 1) for x in g["level_k"]]
 
 
+def bump_restated(p):
+    """The earlier year that a Q4 release restates."""
+    for x in p["fy_actual"]["restated"].values():
+        x["eps_normalized"] = round(x["eps_normalized"] + 0.1, 4)
+
+
 KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenue +10%", bump_print),
          "text": ("prints", lambda x: f"{x['quarter']} print, sentence on sales", lambda x: x.update(sales_note="CTRL")),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS and revenue up", bump_vintage),
          "guide": ("guides", lambda x: f"guide for {x['quarter']} ({x['doc']})", bump_guide),
          "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", bump_fy),
+         "restated": ("prints", lambda x: f"{x['quarter']} release, the year before restated +0.10", bump_restated),
          "dividend": ("dividends", lambda x: f"dividend rate of {x['published']}", lambda x: x.update(quarterly=x["quarterly"] + 0.5)),
          "note": ("notes", lambda x: f"note of {x['published']} ({x['topic']})", lambda x: x.update(text="CTRL"))}
-CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x)]
+CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "restated" or "restated" in x.get("fy_actual", {}))]
+_i, _n = map(int, a.part.split("/"))
+CS = CS[_i - 1::_n]
 
 
 def control(c):

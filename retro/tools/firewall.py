@@ -11142,7 +11142,8 @@ try:
     if TICKER == "AMAT":   # absurd full-year actuals on a later Q4 print for the year after the latest one public before CUTOFF and on one that excludes its own
                            # year; a later vintage whose every text and figure the models quote is planted, excluding a year; a later guide in dollars, one as a
                            # change on the quarter before and one in words for every quarter and year guided and for those after the latest print; a later note
-                           # on each topic; a later dividend, event, split and change of name (AMAT 2008-2009); a later range for a year and later theme readings (2010-2013)
+                           # on each topic; a later dividend, event, split and change of name (AMAT 2008-2009); a later range for a year and later theme readings (2010-2013);
+                           # a later withdrawal of every quarter's outlook and an earlier year restated by a later Q4 release (2018-2021)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         public_ = [p for p in f["prints"] if p["published"] < cutoff]
         y0 = max([int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]] + [p["fy_actual"]["fy"] for p in public_ if p.get("fy_actual")]) + 1
@@ -11151,6 +11152,7 @@ try:
         for y, extra in ((y0, {}), (2098, {"eps_normalized": None, "excluded_note": "PLANTED"})):
             q4 = copy.deepcopy(last)
             q4.update(quarter=f"Q4 FY{y % 100:02d}", fy=y, q=4, fy_actual={"fy": y, **fa, **extra})
+            q4["fy_actual"]["restated"] = {max(v0["eps_normalized"]): {"eps_normalized": 0.02, "revenue_usd_b": 0.02, "diluted_shares_m": 2.0}}
             f["prints"].append(q4)
         lp = max(public_, key=lambda p: p["published"])
         nxt_ = f"Q{lp['q'] % 4 + 1} FY{(lp['fy'] + (lp['q'] == 4)) % 100:02d}"
@@ -11164,6 +11166,7 @@ try:
                 num_ = {**base_, "prior_label": "PLANTED", "prior_sales_k": 1000, "prior_source": last["source"], "quote": "PLANTED", "display": "PLANTED"}
                 f["guides"].append({**num_, "level_stated": True, "level_k": [10, 20], "yoy_pct": [-99.0, -98.0]})
                 f["guides"].append({**num_, "seq_stated": True, "seq_pct": [-98.0, -97.0], "prev_label": "PLANTED", "prev_sales_k": 1000, "level_k": [20, 30], "yoy_pct": [-98.0, -97.0]})
+                f["guides"].append({**base_, "withdrawn": "PLANTED"})
         for t_ in ("buyback", "action"):
             f["notes"].append({"published": later, "source": last["source"], "topic": t_, "text": "PLANTED"})
         for k_ in ("events", "splits"):
