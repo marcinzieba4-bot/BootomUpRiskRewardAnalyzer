@@ -1620,7 +1620,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          "DIS": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0, media_pct=-60.0,
                      parks_pct=-60.0, seg_margin=1.0, seg_margin_bp=-999.0, op_margin=1.0, op_margin_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
                      eps_gaap=0.01, eps_gaap_prior=9.99, items_note="PLANTED", segments_note="PLANTED", diluted_shares_m=1.0, net_debt_m=99999.0,
-                     net_debt_date="PLANTED", net_debt_basis="PLANTED", capex_note="PLANTED", outlook="PLANTED", subscribers_quote="PLANTED", buyback_quote="", buyback_note="PLANTED", next_print="PLANTED",
+                     net_debt_date="PLANTED", net_debt_basis="PLANTED", capex_note="PLANTED", outlook="PLANTED", subscribers_quote="PLANTED", adjusted_guide="PLANTED", buyback_quote="", buyback_note="PLANTED", next_print="PLANTED",
                      raw={k + s_: 1.0 for k in ("rev", "media", "parks", "seg", "corp") for s_ in ("_m", "_prior_m")}),
          # </DIS plant>
          # <AIG plant>
@@ -10190,7 +10190,7 @@ try:
                              "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED"}
         last.update(restates={y: {"eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0} for y in v0["eps_normalized"]}, restates_note="PLANTED")
         v.update(vt, company="PLANTED", exchange="PLANTED", symbol="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED", fy_label="FY99", tenk="PLANTED",
-                 theme_readings={"CLOUD": "PLANTED", "ECOMMERCE": "PLANTED", "STREAMING": {"trend": "PLANTED", "own": "PLANTED"}, "ENERGY_TRANSITION": "PLANTED", "EV": "PLANTED", "CRYPTO": "PLANTED"},
+                 theme_readings={"CLOUD": "PLANTED", "ECOMMERCE": "PLANTED", "STREAMING": {"trend": "PLANTED", "own": "PLANTED"}, "ENERGY_TRANSITION": "PLANTED", "EV": "PLANTED", "CRYPTO": "PLANTED", "GENAI": "PLANTED", "GLP1": "PLANTED"},
                  eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"},
                  eps_detail={y: dict(d, basis="PLANTED") for y, d in v["eps_detail"].items()}, fiscal_year_ends={"2007": "2007-01-01"},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})

@@ -6252,6 +6252,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   so 2019 ($6.27, then $6.26) and 2021 ($1.11) are as reported and the loss year 2020 is excluded (the CMCSA and BMY rule; 26 classes at the company's figures). Segment 8-Ks are vintages (2019-01-18, 2021-02-02, 2021-04-05). The signals follow Linear Networks from Q1 FY21
   and the parks, experiences and products segment from Q1 FY19 (`lines` on a print). Growth is as published, 21st Century Fox included (43 classes). Dividend zero from 2020-05-06. STREAMING on the watch list, re-filed on 31 dates; EV and CRYPTO out of scope. RICH 121, CHEAP 59,
   FAIR 29; from 2021-11-12 the P/E on $1.11 is 132-144x, kept as the engine gives it. Build the range in one --weekly call. Outcomes, SERIES.md and FINDINGS.md are hindsight.
+  DIS 2022-2026 (2022-01-07 to 2026-12-18, 259 dates, none refused; `gen_dis_2022.py`, `sens_dis_2022.py`): EPS as reported 2022 $1.75, 2024 $2.72, 2025 $6.85, 2026 $5.63; fiscal 2023 ($1.29) is excluded by the one-off test, like 2020. The guides from Q1 FY24 are for the
+  company's adjusted EPS, which leaves out recurring amortization: display only (128 classes with them and the company's figures). Releases come before the open from 2024-05-07. The networks' signal reads Linear Networks plus Sports from Q4 FY23, Sports alone from Q1 FY26; the parks' signal Experiences.
+  Segment 8-Ks are vintages (2023-10-19, 2026-11-17). Dividend again from 2024-01-17. GENAI and GLP1 out of scope; STREAMING re-filed on 134 dates. RICH 201, CHEAP 58 (from 2025-11-14, when the $6.85 arrives): the EPS basis moves 112 classes, a five-year window 192, and the 53rd week carries the last
+  three dates. Four later names join the anachronism list. Outcomes, SERIES.md and FINDINGS.md are hindsight.
 <!-- DIS notes end -->
 <!-- AIG notes start -->
   AIG (American International Group, Inc., NYSE: AIG, CIK 5272), the hundred-and-eighty-second ticker, sits in `staging/retrospective/AIG`
