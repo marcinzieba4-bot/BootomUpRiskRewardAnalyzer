@@ -41,6 +41,10 @@ def build_all(facts):
 
 def alter(kind, i):
     f = copy.deepcopy(facts0)
+    if kind == "restated":                             # (2018-2021) the i-th restatement of a quarter by a later filing
+        rs = [r for p in f["prints"] for r in p.get("restated", [])][i]
+        rs["eps_q"] += 0.01
+        return f
     x = f[kind][i]
     if kind == "prints":
         x["eps_q"] += 0.01
@@ -60,7 +64,9 @@ def alter(kind, i):
     return f
 
 
-jobs = [(k, i) for k in ("prints", "history_vintages", "guides", "dividends", "capital", "distributions") for i in range(len(facts0[k])) if facts0[k][i]["published"] >= SINCE][PART - 1::PARTS]
+jobs = [(k, i) for k in ("prints", "history_vintages", "guides", "dividends", "capital", "distributions") for i in range(len(facts0[k])) if facts0[k][i]["published"] >= SINCE]
+RESTATED = [r for p in facts0["prints"] for r in p.get("restated", [])]
+jobs = (jobs + [("restated", i) for i, r in enumerate(RESTATED) if r["published"] >= SINCE])[PART - 1::PARTS]
 
 
 def job(j):
@@ -72,7 +78,7 @@ if __name__ == "__main__":
     with multiprocessing.get_context("fork").Pool(4) as pool:
         base, *rest = pool.map(job, [None] + jobs, chunksize=1)
     for (k, i), r in zip(jobs, rest):
-        pub = facts0[k][i]["published"]
+        pub = (RESTATED if k == "restated" else facts0[k])[i]["published"]
         ch = [d for d in dates if r[d] != base[d]]
         early = [d for d in ch if d < pub]
         first = min((d for d in dates if d >= pub), default=None)
