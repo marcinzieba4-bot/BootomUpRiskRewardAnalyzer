@@ -25,6 +25,10 @@ built or scored):
 FY2008, so FY07 stands as current-FY EPS until the Q4 2010 print, then FY10, FY11 and FY12, each kept at GAAP; the outlooks stay display only;
 acquisitions, share issues, sales and pending deals are dated records ('deals'), text only, until a print reports them; from CLOUD's live date
 (2012-10-30) the 'why' quotes the live themes' registered scopes and what the 10-K says of cloud (the DVN reading): none names a producer.
+2014-2017 (retro/README.md, "APA 2014-2017"; decided before any model of those years was built or scored): Argentina, then Australia are discontinued, so
+EPS is from continuing operations attributable to common stock; two 8-Ks that recast an annual report are vintages of their own (Argentina; the successful
+efforts method). FY2014, FY2015 and FY2016 are losses and FY2013 becomes one on the new method, gaps like the earlier ones; FY2012, restated, keeps its own
+filings' verdict. ECOMMERCE (2015-01-01) and STREAMING (2015-08-04) are read as out of scope, ENERGY_TRANSITION (2015-12-12) goes on the watch list.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
@@ -205,8 +209,9 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── current-FY EPS: no EPS guide in any filing of the period, so the last full year's EPS stands ──
     eps_now = eps_hist[last_fy]
     between = list(range(last_fy + 1, cur_fy))
-    assert between in ([], [2008], [2008, 2009]), (as_of, "an excluded year needs its reason in the label")
-    reason = {2008: "distorted by its write-down", 2009: "a loss after a write-down"}
+    reason = {2008: "distorted by its write-down", 2009: "a loss after a write-down", 2013: "a loss on the successful efforts method", 2014: "a loss after write-downs",
+              2015: "a loss after write-downs", 2016: "a loss"}
+    assert set(between) <= set(excluded) & set(reason), (as_of, "an excluded year needs its reason in the label")
     gap_text = " (" + "; ".join(f"FY{y % 100:02d} excluded: {reason[y]}" for y in between) + ")" if between else ""
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} (GAAP) stands" + gap_text
     # ── forward revenue growth: no revenue guide in any filing, so the latest quarter's revenue growth (the UNP rule) ──
@@ -281,15 +286,39 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
-    assert live_k in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
+    assert live_k and live_k == ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"][:len(live_k)], \
+        (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
     why = h["why"]
     if len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (the DVN reading)
         assert h.get("cloud_words"), (as_of, "CLOUD's reading states what the vintage's 10-K says of cloud")
-        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
-        why += ("; no disruption theme in the registry is live for an oil and gas producer on this date (of the live themes, "
-                f"{scopes}: none names an oil and gas producer, and {h['cloud_words']}), so the watch list is empty")
+        out_live = [x for x in live if x[1] != "ENERGY_TRANSITION"]
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(out_live))
+        words = ", ".join([h["cloud_words"]] + [h["theme_words"][k] for _, k, _ in out_live[2:]])   # each 10-K read for the themes live on AS_OF
+        if "ENERGY_TRANSITION" not in live_k:
+            why += ("; no disruption theme in the registry is live for an oil and gas producer on this date (of the live themes, "
+                    f"{scopes}: none names an oil and gas producer, and {words}), so the watch list is empty")
+        else:
+            why += f"; of the live disruption themes, {scopes}: none names an oil and gas producer, and {words}"
+    if "ENERGY_TRANSITION" in live_k:
+        # live from 2015-12-12 and scoped to oil, gas and coal reserves and refining; Apache's reserves are oil, gas and NGLs, and each 10-K says a
+        # change in greenhouse gas rules could hurt its results, so the theme goes on the watch list (the XOM and DVN rule: company-acknowledged,
+        # no market read; text and labels only, no factor pair)
+        et = retro_tool.load_taxonomy()["themes"]["ENERGY_TRANSITION"]
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage = "transition"
+        watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: Apache's own {h['cloud_words'].split()[1]} 10-K says '{h['transition_quote']}' The stock trades at "
+                             f"{close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated "
+                             "evidence shows the market pricing decarbonisation of Apache's oil and gas reserves specifically.")}]
+        sig_name = "Energy transition: oil, gas demand"
+        trigger = "Climate rules raise costs and cut demand"
+        theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
+        why += (f"; ENERGY_TRANSITION is live (from {et['live_from']}, scoped to '{et['scope']}'): Apache's reserves are oil, gas and NGLs and its "
+                "10-K says a change in greenhouse gas rules could hurt its results, which puts the theme on the watch list, company-acknowledged, with "
+                "no dated evidence that the market prices it for Apache")
     cat4 = (f"(4) Volumes — production {latest['boe_pct']:+.1f}% in {latest['quarter']} against revenue {latest['sales_pct']:+.1f}%: "
-            "the gap is realized oil and gas prices" + (" and the derivative line in revenues" if "deriv_m" in latest["raw"] else ""))
+            "the gap is realized oil and gas prices" + (" and the derivative line in revenues" if "deriv_m" in latest["raw"] else "")
+            + (" and the gains or losses on divestitures in revenues" if "divest_m" in latest["raw"] else ""))
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
