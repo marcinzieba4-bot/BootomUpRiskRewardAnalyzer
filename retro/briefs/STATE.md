@@ -49,6 +49,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | APA | 2022-2026 | session_01XUZFMkkvcxJHHrAXipUouc | 12-25 19:35 | running |
 | PNC | 2022-2026 | session_01XUZFMiztxWNNM4odbc39Wr | 12-25 19:37 | running |
 | EBAY | 2022-2026 | session_01XUZFMkfuk851ADGioyN8Yr | 12-25 19:45 | running |
+| BIIB | 2022-2026 | session_01XUZFMhiREKB3SW4iA5NfAS | 12-25 20:03 | running |
 
 ## Decisions given to sessions
 
