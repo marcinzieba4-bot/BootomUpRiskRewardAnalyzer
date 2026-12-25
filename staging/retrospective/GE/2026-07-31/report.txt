@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  GE  ·  General Electric Company, operating as GE Aerospace  ·  $360.07  ·  RETROSPECTIVE as of 2026-07-31
+  Signal: ◐ WATCHLIST   Ratio B: 1.55x   Adj gap: -0.99  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2026-07-31; latest print Q2 2026 (Jul 16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial Engines & Ser  $    42.2  $  42.2  $  35.2      +0.0      -7.0
+    +23.9% revenues in FY25
+  Defense & Propulsion Tec  $    13.4  $  13.4  $  11.2      +0.0      -2.2
+    +11.4% revenues in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    55.6  $  55.6  $  46.4      +0.0      -9.2
+  FY2026E = FY25 $45.85B × (1 + 21.1%: the Q2 2026 revenue growth (no FY26 guide), applied to the year); split pro rata to FY25 segment revenues (FY2025 10-K)
+  Q2 2026 (Jul 16): revenues $13.35B +21.1%; industrial sales +24.5%, Insurance revenues -18.0%;
+  segment profit on revenues 23.46% (-23.0bp); pre-tax margin 20.98% (-69.0bp); EPS $2.30 vs $1.87
+  Activity: revenues $13,349M vs $11,023M a year earlier ('Total revenue (GAAP) of $13.3B, +21%; adjusted revenue* $12.6B, +24%'); industrial sales (sales of equipment and services) $12,633M vs $10,150M, insurance revenues (the run-off business) $715M vs $872M; total segment profit $3,132M vs $2,611M, earnings from continuing operations before income taxes $2,801M vs $2,389M; 'Total orders of $16.5B, +17%'; cash and restricted cash $9.3B at June 30, 2026; EPS diluted, continuing operations, $2.30 vs $1.87
+  FY26 guide (Q4 2025 release, Q1 2026 release, Q2 2026 release): no range of reported EPS ($7.65-7.85 for 'Adjusted EPS', before Insurance, non-operating benefit costs or income, gains, separation costs and restructuring; the company gives no equivalent GAAP range, Q2 2026 release); no revenue guide in numbers; no margin guide for the whole company (a measure of its own: operating profit before Insurance and one-offs '$9.85B - $10.25B', Q4 2025 release); Q2 2026 release: 'Adjusted EPS* | $6.37 | $7.10 - $7.40 | $7.65 - $7.85' (a range on a basis of its own, not reported EPS)
+
+  FY2026E EPS check:  $55.6B × 21.8% pre-tax × (1−14.1%) ÷ 1.047B  =  $9.95  (FY2026E: no range of reported EPS, FY25's $8.05 stands)
+  FY2028E BEAR check: $55.6B × 21.8% ÷ 1.032B  =  $10.10  (scenario $8.05)
+  FY2028E BULL check: $46.4B × 22.2% ÷ 1.032B  =  $8.59  (scenario $11.95)
+  Every 1pp of pre-tax margin ≈ $0.46 EPS ≈ $14/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Industrial sales growth            -16.0%   ≥-4.0%    ≥8.0%   ≥17.0%    +24.5%  ★ XBULL  ████
+  Insurance revenue growth           -36.0%  ≥-12.0%   ≥13.0%   ≥23.0%    -18.0%  ⚠ BEAR  █░░░
+  Revenue growth                     -17.0%   ≥-3.0%   ≥11.0%   ≥19.0%    +21.1%  ★ XBULL  ████
+  Segment margin change             -200.0bp  ≥-90.0bp  ≥30.0bp  ≥180.0bp   -23.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -290.0bp  ≥-130.0bp  ≥20.0bp  ≥140.0bp   -69.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   3.49 / 4.00  (back-solved from $360 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.50  →  Gap -0.99  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenue +18.5%, segment profit on revenues 22.15%; Q2 segment profit on revenues 23.46% (-23bp YoY), industrial sales +24.5%, Insurance revenues -18.0%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 44.7x FY26E vs a 31.6x 10-yr ex-FY17 ex-FY18 ex-FY19 ex-FY20 ex-FY21 ex-FY22 ex-FY23 median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q2 2026 revenue growth (no FY26 guide) +21.1% vs a -2.7% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY25 cash from GE's operating activities $8.5B, dividend $1.88 a year, purchases of GE shares $7,551M in 2025  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Industrial sales growth             +24.5%    -16.0%  -40.5%  Customers defer equipment and services
+  Insurance revenue growth            -18.0%    -36.0%  -18.0%  Premiums and investment income shrink
+  Revenue growth                      +21.1%    -17.0%  -38.1%  Equipment and services turn together
+  Segment margin change              -23.0bp  -200.0bp  -177.0bp  Lower volume and higher costs
+  Pre-tax margin change              -69.0bp  -290.0bp  -221.0bp  Restructuring, separation costs, inte…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers this business
+
+  Bear composite:  1.00  →  Bear scenario price: ~$254  (model)  /  $197 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: Revenue growth went from +24.7% (Q1 2026) to +21.1% (Q2 2026);
+  the bear case needs industrial sales (+24.5% now) and Insurance revenues
+  (-18.0% now) to weaken together. Services on a large installed
+  engine fleet carry the base; departures, shop visits and supply chains move it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.05  (FY2026E: no range of reported EPS, FY25's $8.05 stands)
+  Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2016 38.2x, 2024 20.4x, 2025 20.7x, 2026 33.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $217/share
+  Current $360 vs Updated EPP $217:  +66%  ⚠ far above floor — large drawdown room
+  Bear $197 vs Updated EPP $217:  -9%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Industrial sales growth                     -4.0      -28.5   BASE floor (vs +24 now)
+  Insurance revenue growth                   -12.0       +6.0   BASE floor (vs -18 now)
+  Revenue growth                              -3.0      -24.1   BASE floor (vs +21 now)
+  Segment margin change                      -90.0      -67.0   BASE floor (vs -23 now)
+  Pre-tax margin change                     -130.0      -61.0   BASE floor (vs -69 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.05 × (1+19.8%)² = $11.56
+  At 31x P/E (conservative):  $358/share
+  + Cumul. dividends (2yr):  +$3.87/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $358  (▼2 from $360)
+  Conservative total return:  +1% over 2yr  = +0%/yr
+
+  19.8% EPS growth is what is left once the premium multiple (44.7x)
+  mean-reverts to 31x. Breakeven at 31x needs FY2028E EPS of $11.49,
+  i.e. 19.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $261.71  –  $382.97  (at 81th pct of range)
+  Annual dividend:      $1.88/share  (yield 0.5%)
+  Realized vol (1yr):   32% annualized
+  Beta vs broad market: 1.24
+  1-sigma range (1yr):  $244  –  $476  ($360 ± 32%)
+  2-sigma range (1yr):  $128  –  $592
+  ────────────────────────────────────────────────────────────
+  Bear $197 requires:  ~1.4σ price move  (within normal vol range)
+  An aerospace company with a 1.2 beta: the stock is +35% off its August
+  low while revenue growth went from +24.7% (Q1 2026) to +21.1% (Q2 2026).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        8.05  24.5x  $    197     9.3%      2.3%    +7.0pp  EPS +0.0%/yr (worst year FY16-FY25 ex-FY17 ex-FY18 ex-FY19 ex-FY20 ex-FY21 ex-FY22 ex-FY23, capped at 0%); P/E to its 10th pct
+  BASE       11.95  31.6x  $    378    32.4%      8.0%   +24.4pp  EPS +21.8%/yr (Q2 revenues YoY + margin + buyback); P/E at its 10-yr ex-FY17 ex-FY18 ex-FY19 ex-FY20 ex-FY21 ex-FY22 ex-FY23 median
+  BULL       11.95  38.9x  $    465    49.1%     27.8%   +21.3pp  EPS +21.8%/yr (FY16-FY25 ex-FY17 ex-FY18 ex-FY19 ex-FY20 ex-FY21 ex-FY22 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.95  42.2x  $    504     9.3%     61.9%   -52.6pp  EPS +21.8%/yr (no 2-yr run in FY16-FY25 ex-FY17 ex-FY18 ex-FY19 ex-FY20 ex-FY21 ex-FY22 ex-FY23: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $416  /  Market EV: $476  /  Current: $360
+  Conservative EV (2yr, ④): $358 + $3.87 divs = $362 total value
+  Downside (→ Bear $197): 45.3%   Upside (→ Bull $465): 29.1%   Ratio B 1.55x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $360 the market needs $476 in two years —
+  above the BULL case. That is a market composite of 3.49 against a model
+  read of 2.50: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.55x     +66%    -0.99  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     1.01x     +66%    -0.08  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)    10.04x     +66%    -1.27  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.32x     +66%    -0.76  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.86x     +66%    -1.30  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.55x     +66%    -0.69  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.55x     +49%    -0.99  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.55x     +66%    -0.20  MODESTLY OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October, as a year before) — the next read on industrial sales (+24.5% now) and Insurance revenues (-18.0% now)
+  (2) Margins — segment -23.0bp and pre-tax -69.0bp in Q2 2026: volume, costs, restructuring and separation charges
+  (3) A range of FY26 reported EPS — none in the filings to date; $7.65-7.85 for 'Adjusted EPS', before Insurance, non-operating benefit costs or income, gains, separation costs and restructuring; the company gives no equivalent GAAP range (Q2 2026 release)
+  (4) Orders and backlog, in the Q2 2026 release's words — 'Total orders of $16.5B, +17%'
+  (5) Capital return at 45x — purchases of GE shares $7,551M in 2025: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $217  |  ADD below ~$321  |  TRIM above $465
+════════════════════════════════════════════════════════════════════════
+

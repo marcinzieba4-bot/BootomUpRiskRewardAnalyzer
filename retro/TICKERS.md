@@ -6234,6 +6234,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   the 8-K of 2018-04-13 on the new revenue standard, $0.74 without Baker Hughes, $5.92 after the reverse split). Ranges for Adjusted EPS are shown (`eps_other`; `withdrawn` 2020-04-09): 72 classes if used. Five usable years remain in 2021.
   Wabtec (2019-02-26, Yahoo 104:100) is a distribution, undone for the days before. The 1-for-8 reverse split of 2021-08-02 is converted in the builder (`on_basis`). The Q2 and Q3 2021 statements come from the 10-Q (`detail_source`).
   Dividend $0.12 from the Q4 2017 release, $0.01 from 2018-10-30. EV and CRYPTO out of scope. CHEAP 201, RICH 5, FAIR 3.
+  2022-2026 (259 dates to 2026-12-18, none refused; `gen_ge_2022.py`, `sens_ge_2022.py`): 2021 and 2022 (loss, or distorted: $0.53, $0.97) and 2023 ($5.26 of gains on stakes in $7.98) are excluded, so 2016's $5.92 stands to 2025-01-17, then $6.09 and $8.05
+  as reported. Ranges for Adjusted EPS are shown, not used: 140 classes if used, 214 with 2021-2023 at Adjusted EPS. Two to four usable years. GE HealthCare (2023-01-04) and GE Vernova (2024-04-02) are distributions (99 classes if Yahoo's factors stay in).
+  Three 8-Ks that print years without a spun-off business are vintages (2023-02-15, 2023-04-25, 2024-04-11). `fin_name` Insurance: the run-off business is the financial side from the Q4 2021 release. `company_names`: "operating as GE Aerospace" from 2024-04-02.
+  CYCLICAL from the FY2023 10-K. GENAI and GLP1 out of scope. CHEAP 190, RICH 36, FAIR 33; the last date is RICH, WATCHLIST. SERIES.md, FINDINGS.md and outcomes are hindsight.
 <!-- GE notes end -->
 <!-- DIS notes start -->
   DIS (The Walt Disney Company, NYSE: DIS, CIK 1001039), the hundred-and-eighty-first ticker, sits in `staging/retrospective/DIS` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data

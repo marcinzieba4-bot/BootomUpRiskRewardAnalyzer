@@ -116077,7 +116077,7 @@ The hindsight results are in `staging/retrospective/ASML/FINDINGS.md`: hypothese
 
 <!-- end of ASML -->
 
-## GE (General Electric Company): the hundred-and-eightieth ticker, in staging, 2008-2021
+## GE (General Electric Company): the hundred-and-eightieth ticker, in staging, 2008-2026
 
 **General Electric Company, NYSE: GE** (CIK 40545), on every date. The series has its own fact sheet (`retro/facts/GE.json`), generator (`retro/generators/ge/gen_ge.py`), builder (`retro/build_ge.py`, the
 RTX 2008-2009 builder without its revenue guides) and engine (`retro/templates/ge_engine.py.tmpl`). The method is still r2. RTX, HON, MMM, HAL and C are precedents for encodings only: no fact, parameter, outcome or
@@ -116579,6 +116579,148 @@ Models of each vintage were read by eye.
 **For the next range (2022-2026).** Write `gen_ge_2022.py` on top of `gen_ge_2018.py`. Start with the Q4 2021 release (2022-01-25, before the open) and the FY2021 10-K (2022-02-11, accepted 08:33 ET, a Friday), then move `STOP`. Test 2021 first, and test each excluded year again: a later release or 10-K that
 restates one to a usable profit brings it back from its day. The statement of earnings may lose its GE Capital column, on which one signal rests. `on_basis` refuses a Q4 print across a split. `YAHOO_FACTORS` holds two more factors (2023-01-04, 2024-04-02): spin-offs that need `distributions`. GENAI and
 GLP1 need readings, and the company's name may change (`company_names` has no encoding).
+
+### GE 2022-2026: no usable year from 2017 to 2023, 2016 stands to January 2025, two spin-offs as distributions, insurance as the financial side, GE Aerospace, CYCLICAL from the FY2023 10-K
+
+259 weekly dates, 2022-01-07 to 2026-12-18, none refused, on the same method, engine and thresholds. The fact sheet only gains facts (asserted), and the 731 models of 2008-2021 rebuild byte for byte.
+HON, RTX, AVGO, BMY and ABT are precedents for encodings only. GE Vernova is a ticker of its own (GEV); none of its facts are used.
+
+```bash
+python3 -I retro/generators/ge/gen_ge_2022.py DIR         # runs the four earlier generators first; the docstring lists the downloads
+python3 -I retro/tools/verbatim.py DIR/checklist.json     # 2212/2212
+python3 retro/build_ge.py --weekly 2022-01-03 2026-12-18  # 259 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GE/202[2-6]*/ --no-index
+python3 retro/generators/ge/controls_ge.py --start 2022-01-03 --end 2026-12-18 --from 2022-01-01 --to 2026-12-18   # 124 controls: 0 change an earlier date
+python3 retro/generators/ge/sens_ge_2022.py SCRATCH       # the calls below, classified offline
+```
+
+**Filings read**, in scripted excerpts: the twenty releases of Q4 2021 to Q3 2026, the FY2021 to FY2025 10-Ks, the 10-Qs (statements, segments, share counts, dividends), the four 8-Ks that print a past period without a spun-off business, and every other 8-K of the
+range by item. All of them were searched for EPS ranges and dividends (asserted: no range outside the releases). **Not read:** the rest of the 10-Qs, the proxy statements, the exhibits of the separation agreements, and the investor days of March 2022, 2023 and 2024
+(no presentation was filed). `www.sec.gov` served every document to the generic client name.
+
+**Prices.** The 33 monthly average prices GE paid for its shares lie inside the month's trading range within 1.2%, and the June 30 market values of the five 10-Ks, over their share counts, come to 98.4-100.1% of the close as traded.
+
+**Dates.** Every release came before the open, from Tuesday to Thursday, so the week's date is the next trading day. The 10-Ks were accepted before the open: three on a Friday (2022-02-11, 2023-02-10, 2024-02-02), which count that day.
+The 8-Ks on the terms of the two spin-offs came after the close and count from 2022-12-01 and 2024-03-01.
+
+**Encodings (decided before any model of the range was built).**
+
+- **EPS** stays diluted EPS from continuing operations, as reported. **2021, 2022 and 2023 are excluded, each tested on every filing that prints it; 2024 ($6.09) and 2025 ($8.05) are used as reported:**
+
+  | Year | As reported (then restated) | GE's Adjusted EPS | Why |
+  |---|---|---|---|
+  | 2021 | $(3.25), then $(4.62) | $1.71 ($2.12 on the format before) | a loss: $5.55 of debt extinguishment costs |
+  | 2022 | $0.53, then $(1.11), $(1.00), $0.97 | $2.62, then $0.77, $1.92 | $0.53 is under half of the year without $2.72 of listed charges; a loss without GE HealthCare; $0.97 (FY2024 10-K) is again under half of the year without $1.34 of charges |
+  | 2023 | $7.98, then $8.33 | $2.81, then $2.95 | $5.26 of gains on the stakes in GE HealthCare and AerCap, more than the rest of the year (the mirror rule, AVGO FY2018) |
+  | 2024 | $6.09 | $4.60 | in: gains of $0.84 and charges of $0.74 |
+  | 2025 | $8.05 | $6.37 | in: gains of $0.24 |
+
+  - **Adjusted EPS is no figure without the one-offs alone** in any of these years: it also leaves out the non-operating benefit costs (an income from 2022 on, $0.04 to $1.14 a share) and the run-off insurance business ($0.04 to $0.82). Both recur. This is the section's reading since 2009.
+  - **2022 does not come back with the profit of the FY2024 10-K.** It was out as a distorted year first, and the restated $0.97 fails the same test, whichever charges and gains are netted. With $0.97 in the history, two-year growth to 2024 would be +151% a year in XBULL (69 classes).
+  - 2017 to 2020 stay out in every vintage: 2019 is $(0.98) and 2020 $5.46 without GECAS (with $10.22 a share of net gains, above all BioPharma), then $(6.16) without GE HealthCare. 2015 leaves with the Q4 2025 release.
+  - **So 2016's $5.92 is current-year EPS on 159 of the 259 dates,** to 2025-01-17, then $6.09 and, from 2026-01-23, $8.05. No filing restates 2016 without GECAS, GE HealthCare or GE Vernova. This is **the call that matters most here** (below).
+- **Usable years, of ten:** 5 to 2022-01-21, 4 from 01-26 (2012-2014, 2016), 3 from 2023-01-25, 2 from 2024-01-24 (2014, 2016), 2 from 2025-01-24 (2016, 2024), 3 from 2026-01-23. Method r2 needs one (the AVGO bounds rule), so no date is refused and there is no gate file. With no two
+  years in a row, BEAR is the 0% cap from 2023-01-25 on, and BULL and XBULL fall to BASE's rate.
+- **Vintages:**
+
+  | From | Filing | What moves |
+  |---|---|---|
+  | 2022-02-11 | FY2021 10-K, one-column statements, without GECAS | 2019-2021 |
+  | 2023-02-10 | FY2022 10-K | 2022 |
+  | 2023-02-15 | 8-K, furnished, in billions: 2022 without GE HealthCare | 2022, the segments |
+  | 2023-04-25 | 8-K recasting the FY2022 report, with the new insurance accounting | 2020-2022 |
+  | 2024-02-02 | FY2023 10-K | 2023 |
+  | 2024-04-11 | 8-K, furnished, in billions: 2023 without GE Vernova | 2023, two new segments |
+  | 2025-02-03 | FY2024 10-K | 2022-2024 |
+  | 2026-01-29 | FY2025 10-K | 2025 |
+
+  - The two furnished 8-Ks say that they restate nothing. They are vintages all the same, since they move a consolidated figure and the segments (0 classes). They print one year, so the year's growth in the text is from the filing that shows two. The 8-K of 2024-06-21 gives one quarter, Q1 2024, without GE Vernova: not used (0).
+  - Seams stay as published. Revenues step from $90.2B (2019) to $58.0B (2020) and from $56.5B (2021) to $29.1B (2022) in the last two vintages, so the median growth of the history is negative, which lifts the growth factor (to its cap on most dates from 2023).
+- **The financial side is the run-off insurance business** (`fin_name` Insurance). From the Q4 2021 release GE no longer prints a column for GE Capital. The statement of earnings prints two kinds of revenue: sales of equipment and services, and insurance revenues, what is left of GE Capital.
+  They are the two sides from there on, both years of each release on one basis. The thresholds stay. The engine's words on lending and credit are replaced for these dates. Left as not reported, the signal moves 3 classes.
+- **EPS ranges are for Adjusted EPS alone, shown and not used** (`eps_other`): $2.80-3.50 for 2022, then $2.40-2.80; $1.60-2.00 for 2023, raised three times to $2.55-2.65; $3.80-4.05 for 2024 to $4.20-4.35; $5.10-5.45 for 2025 to $6.00-6.20; $7.10-7.40 for 2026 to $8.00-8.10. GE says each
+  time that it cannot give an equivalent GAAP figure. The Q4 2023 release gives a figure for one quarter only.
+- **BASE growth** is the latest quarter's revenue growth as reported. Revenue guides are words ("high-single-digit range", "LDD") on GE's organic or adjusted measure.
+- **Margin words** are shown, no step: the ranges are for GE's own adjusted margin or operating profit (`margin_scope`).
+- **Statements.** Fourteen releases leave the statement of earnings to the 10-Q of the same morning (`detail_source`). The releases of Q4 2024, Q2 2025 and Q4 2025 print it without a share count, and the Q2 2025 10-Q came four days later: the count is derived from the earnings and the EPS they print
+  (within 1 million of the 10-K's year), and total segment profit is the sum of the two segments'.
+- **The two spin-offs are distributions** (the DIS, PFE, HON and Wabtec rule), undone for the days before, so the drops stay in the series: GE HealthCare on 2023-01-04, one share for three (Yahoo 1281:1000), GE Vernova on 2024-04-02, one for four (1253:1000). Both 8-Ks came before the open of
+  the day. The terms announced in November 2022 and February 2024 are quoted as words and change no figure. **Left in as splits, they would move 99 classes, all toward RICH;** with the EPS of the years before each spin-off divided by the same factors, 44. The factors fit the market: they imply $55.92 for a GE HealthCare
+  share and $141.63 for a GE Vernova share, which closed at $56.00 and $142.02 the day before. Scoring needs no correction.
+- **The name.** The 8-K of 2024-04-02 says "General Electric Company now operates as GE Aerospace"; the header and the title carry both from that day (`company_names`). The legal name, the symbol and the exchange stay.
+- **Dividends,** each from the first GE filing with the figure: $0.08, $0.28 (Q2 2024 release, 2024-07-23; the April release says only "a 250% increase"), $0.36 (2025-04-22), $0.47 (2026-04-21).
+- **Kind: DURABLE to 2024-01-24, CYCLICAL, risk 2, from the FY2023 10-K** (2024-02-02), on its own word (the HON rule): the majority of the Aerospace business "is directly tied to economic conditions in the commercial aviation sector, which is cyclical in nature". The next two 10-Ks repeat it of the company.
+  The FY2021 and FY2022 10-Ks say it of the airline industry, a customer. Label only.
+- **Themes, all read and out of scope.** GENAI (live 2022-11-30): no 10-K uses the word generative; the FY2021 10-K names artificial intelligence in GE's own health-care software, and from FY2023 it is a tool and a risk of cyberattacks. GLP1 (2023-08-08): no 10-K names the drugs, and GE HealthCare had left.
+  ENERGY_TRANSITION stays scoped to reserves and refining; the 10-Ks to FY2023 call the energy transition a market, the later ones do not use the words. No later name joins the anachronism list.
+- **Adds nothing:** the debt, preferred stock, officer, board, bylaw and pro forma 8-Ks, the newsletters of February and April 2022, GE HealthCare's preliminary results of 2023-01-10, the $15 billion buyback authorization of 2024-03-07, and the segment changes of January 2026 (the release gives unaudited 2025 estimates without a
+  year before). The Steam Power charge of 2022-02-10 and the agreement of 2026-09-08 to buy Consolidated Precision Products are quoted.
+
+**Results: CHEAP 190, RICH 36, FAIR 33. BUY 187, WATCHLIST 38, ACCUMULATE 26, AVOID 8.** CHEAP and BUY on every date to 2025-05-09. The robustness variants agree on 150 dates. **The last date, 2026-12-18, is RICH and WATCHLIST** at $339.44, 42.2 times $8.05.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median | Against the EPP floor | BASE | Ratio B | Classes |
+|---|---|---|---|---|---|---|---|---|---|
+| 2022-01-07 to 01-21 (3) | Q3 2021 | $5.92 | $96-103 | 16.3-17.4x (4-9) | 28.0x | -29% to -24% | +1.7% | 0.12 to 0.19 | 3 CHEAP |
+| 2022-01-26 to 04-22 (13) | Q4 2021 | $5.92 | $89-99 | 15.0-16.7x (0-2) | 29.1x | -40% to -33% | -1.4% | -0.21 to -0.14 | 13 CHEAP |
+| 2022-04-27 to 07-22 (13) | Q1 2022 | $5.92 | $63-79 | 10.6-13.3x (0-3) | 29.1x | -58% to -47% | +1.9% | -0.24 to -0.03 | 13 CHEAP |
+| 2022-07-27 to 10-21 (13) | Q2 2022 | $5.92 | $62-80 | 10.5-13.5x (0-7) | 29.1x | -58% to -46% | +4.3% | -0.03 to 0.06 | 13 CHEAP |
+| 2022-10-26 to 2023-01-20 (13) | Q3 2022 | $5.92 | $72-88 | 12.2-14.9x (6-15) | 29.1x | -51% to -40% | +4.9% | 0.06 to 0.17 | 13 CHEAP |
+| 2023-01-25 to 04-21 (13) | Q4 2022 | $5.92 | $81-100 | 13.6-16.8x (2-10) | 31.9x | -49% to -38% | +9.0% to +9.1% | -0.41 to 0.00 | 13 CHEAP |
+| 2023-04-26 to 07-21 (13) | Q1 2023 | $5.92 | $96-110 | 16.3-18.6x (9-17) | 29.1x to 31.9x | -40% to -33% | +16.1% | -0.01 to 0.06 | 13 CHEAP |
+| 2023-07-26 to 10-20 (13) | Q2 2023 | $5.92 | $106-115 | 17.9-19.5x (16-23) | 28.4x to 29.0x | -40% to -30% | +20.0% | 0.03 to 0.08 | 13 CHEAP |
+| 2023-10-25 to 2024-01-19 (13) | Q3 2023 | $5.92 | $109-130 | 18.4-21.9x (19-35) | 27.8x to 28.4x | -39% to -5% | +21.7% | 0.05 to 0.15 | 13 CHEAP |
+| 2024-01-24 to 04-19 (13) | Q4 2023 | $5.92 | $130-176 | 21.9-29.7x (3-50) | 29.5x to 30.4x | -12% to +19% | +17.0% | -0.15 to 0.11 | 13 CHEAP |
+| 2024-04-24 to 07-19 (13) | Q1 2024 | $5.92 | $156-167 | 26.3-28.3x (11-36) | 29.8x to 30.4x | +5% to +13% | +12.4% | 0.01 to 0.09 | 13 CHEAP |
+| 2024-07-24 to 10-18 (13) | Q2 2024 | $5.92 | $160-193 | 27.1-32.5x (18-50) | 30.4x to 32.5x | +8% to +29% | +5.5% | 0.05 to 0.46 | 13 CHEAP |
+| 2024-10-23 to 2025-01-17 (13) | Q3 2024 | $5.92 | $166-185 | 28.0-31.2x (28-46) | 32.3x to 32.8x | +4% to +20% | +7.4% | 0.09 to 0.30 | 13 CHEAP |
+| 2025-01-24 to 04-17 (13) | Q4 2024 | $6.09 | $167-208 | 27.4-34.2x (25-52) | 31.4x to 33.0x | +1% to +27% | +15.8% | 0.06 to 0.41 | 13 CHEAP |
+| 2025-04-23 to 07-11 (12) | Q1 2025 | $6.09 | $194-256 | 31.8-42.0x (48-87) | 32.6x to 33.6x | +18% to +55% | +12.4% | 0.31 to 1.68 | 9 RICH, 3 CHEAP |
+| 2025-07-18 to 10-17 (14) | Q2 2025 | $6.09 | $263-301 | 43.2-49.4x (96-100) | 33.8x to 38.1x | +60% to +83% | +22.7% | 0.94 to 1.77 | 10 FAIR, 4 RICH |
+| 2025-10-22 to 2026-01-16 (13) | Q3 2025 | $6.09 | $284-325 | 46.6-53.4x (92-100) | 38.2x to 39.0x | +65% to +92% | +25.3% | 1.05 to 2.12 | 7 FAIR, 4 RICH, 2 CHEAP |
+| 2026-01-23 to 04-17 (13) | Q4 2025 | $8.05 | $281-343 | 34.9-42.6x (56-96) | 31.6x | +27% to +52% | +18.3% | 0.50 to 1.36 | 7 CHEAP, 4 FAIR, 2 RICH |
+| 2026-04-22 to 07-10 (12) | Q1 2026 | $8.05 | $276-378 | 34.3-46.9x (56-100) | 31.6x | +27% to +74% | +25.4% | 0.36 to 1.56 | 5 CHEAP, 4 RICH, 3 FAIR |
+| 2026-07-17 to 10-16 (14) | Q2 2026 | $8.05 | $308-370 | 38.3-46.0x (73-99) | 31.6x | +42% to +70% | +21.8% | 0.72 to 1.82 | 7 RICH, 7 FAIR |
+| 2026-10-21 to 12-18 (9) | Q3 2026 | $8.05 | $296-346 | 36.8-43.0x (64-93) | 31.6x | +36% to +59% | +16.6% | 0.78 to 1.97 | 6 RICH, 2 FAIR, 1 CHEAP |
+
+- To January 2025 the class compares GE's price with what the whole company earned in 2016. The spin-offs took a fifth of the price each, and the EPS of 2016 did not follow, so the multiple looks lower than it is. On the last four quarters' EPS, or on GE's own ranges, many of these dates would be RICH (below).
+- BASE runs at 12-25% from 2023 because the latest quarter's growth is carried for two years, and the P/E window holds little more than 2014 and 2016, when the stock traded at about 26 to 45 times.
+- From May 2025 the stock is above nearly every multiple in its window, and the class turns with a few dollars of price: FAIR, RICH and CHEAP follow each other within weeks.
+
+How far each call moves the classes (`sens_ge_2022.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| 2021-2023 in the history at Adjusted EPS, no range used | 214 (145 CHEAP to RICH or FAIR; 63 toward CHEAP from 2025) | 219 |
+| a five-year P/E window / a three-year one | 174 each, all toward RICH | 167 each |
+| 2021-2025 at Adjusted EPS and its ranges as current-year EPS | 146 (77 out of CHEAP, 53 into it) | 178 |
+| the ranges for Adjusted EPS as current-year EPS, history unchanged | 140, all toward RICH | 160 |
+| Yahoo's two factors left in the prices | 99, all toward RICH, from 2024-04-05 | 123 |
+| 2022 back at $0.97 from the FY2024 10-K | 69, all to CHEAP, from 2025-05-16 | 72 |
+| BASE flat / on the last full year's revenue growth | 67 (toward RICH) / 28 | 85 / 43 |
+| the last four quarters' EPS where it is a profit | 64 (29 CHEAP to RICH, 35 toward CHEAP) | 73 |
+| 2023 in the history as reported ($7.98, $8.33) | 61, all toward RICH | 92 |
+| the factors left in, with the EPS of the years before divided by them | 44, all out of CHEAP | 59 |
+| no change in the share count in BASE | 7 | 17 |
+| the financial side not reported | 3 (RICH to FAIR) | 0 |
+| the furnished 8-Ks, or all three recasts, not vintages; Q1 2024 from the 8-K of 2024-06-21 | 0 each | 0 each |
+| every data signal at BEAR / at XBULL | 86 / 53 | 0 / 0 |
+
+**Validation.** `retro_tool run` passes on all 259 dates with no warning. Verbatim 2212/2212. The generator asserts that segments add to their totals, that printed growth fits the figures, that each Q4 release's year equals the 10-K's, that the furnished 8-K of 2023 agrees with the recast that followed, that no other filing holds
+an EPS range or an earlier dividend, and the words the readings rest on. Controls: 124, none changes an earlier date, none inert. `leak_scan --show 9999`: 41 hits in 148,869 pairs, all read: share counts converted for the reverse split that equal the next vintage's, and the common opening of a sentence on the EPS basis.
+`forward_refs`: 2, GE's own words on 2028 and on a closing in 2027. `selftext`: 16 misses, all read: "The FY", "GLP", three sums of two printed lines and $35.3 billion written in millions. Models of each vintage were read by eye.
+
+**Firewall** (one cutoff at a time, before any outcome). At all 37 cutoffs 0 files changed and 0 models hold planted text: 2022-01-03, 01-25, 02-10, 02-11, 04-26, 07-26, 10-25, 11-30, 12-01; 2023-01-04, 01-24, 02-10, 02-15, 04-25, 07-25, 08-08, 10-24; 2024-01-23, 02-02, 03-01, 04-02, 04-11, 04-23, 07-23, 10-22; 2025-01-23, 02-03, 04-22, 07-17, 10-21; 2026-01-22, 01-29, 04-21, 07-16, 09-08, 10-20, 12-19 (731 to 990 models before each).
+Every source date of the range is among them. GE's planted facts now include GENAI and GLP1 readings, a later name, header words and a distribution with its factor.
+
+**Judgement calls that could carry hindsight.** The session knew that GE's break-up succeeded and that the stock rose more than fourfold.
+- Adjusted EPS not used, for the excluded years or the current one (146 classes together). The rule is the section's since 2009, but the builder knew that it would read CHEAP through the whole rise.
+- 2023 excluded for gains on stakes (61), 2022 kept out at $0.97 (69): both by the method's test, and they pull in opposite directions.
+- 2016 kept as current-year EPS for a company that had since given away three fifths of its sales (2022: $76.6 billion with them, $29.1 billion without). Method r2 sets no limit on the age of an anchor; the calls on the ranges, the last four quarters and the spin-off factors measure it.
+- The spin-offs as distributions (99), as in every series before.
+- As-reported growth in BASE (67 with BASE flat).
+- Insurance as the heir of GE Capital's column (3), the furnished 8-Ks as vintages (0), CYCLICAL from the FY2023 10-K (label only).
+
+The hindsight results of all years are in `staging/retrospective/GE/FINDINGS.md`: hypotheses, never inputs. GE is complete to 2026-12-18. To extend it, encode the Q4 2026 release (late January 2027) and the FY2026 10-K, then move `STOP`; 2016 leaves the ten years with that release.
 
 <!-- end of GE -->
 
