@@ -11207,6 +11207,8 @@ try:
         for y_ in range(int(cutoff[:4]) - 1, int(cutoff[:4]) + 2):
             f["guides"].append({"published": later, "source": last["source"], "fy": y_, "rev_growth": [96.0, 96.0], "rev_mid": 96.0, "text": "PLANTED", "quotes": ["PLANTED"]})
             f["guides"].append({"published": later, "source": last["source"], "fy": y_, "components": True, "text": "PLANTED", "quotes": ["PLANTED"]})
+        # (STT 2018-2021) a later vintage's words on distributed ledgers, and a later recast vintage that reaches back for notices
+        v["crypto_quote"], v["notices_from"], v["recast_note"] = "PLANTED", "1990-01-01", "PLANTED"
     # </STT firewall block>
     # <TJX firewall block>
     if TICKER == "TJX":    # absurd full-year actuals on the planted print and on later Q4 prints for the years after the history public before
