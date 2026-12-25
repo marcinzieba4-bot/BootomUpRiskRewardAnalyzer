@@ -11059,7 +11059,8 @@ try:
                              "backlog_pct": -60.0, "op_growth": -60.0, "tax_rate": 0.99, "tax_note": "PLANTED", "groups": [["PLANTED", 1, -99]],
                              "groups_basis": "PLANTED"}
         v.update(vt, company="PLANTED", exchange="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED", fy_label="FY99", litigation="PLANTED",
-                 kind="PLANTED", key_head="PLANTED", theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
+                 kind="PLANTED", key_head="PLANTED",
+                 theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")},
                  pe_window_start="2099-01-01", prev_fy_op_margin_note="PLANTED", cash_b=99.0, cash_label="PLANTED", cash_words="PLANTED", ocf_b=99.0,
                  cash_return_text="PLANTED", revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
         for y in range(int(cutoff[:4]) - 1, int(cutoff[:4]) + 3):

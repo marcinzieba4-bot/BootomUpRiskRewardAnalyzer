@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GD",
+ "company": "General Dynamics Corporation",
+ "as_of": "2021-05-07",
+ "price_date": "2021-05-07",
+ "price": 194.82,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); defense and business-aviation signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Levels of U.S. defense spending are driven by threats to national security' (FY2020 10-K, Item 1A): the 10-K does not call its markets cyclical, so DURABLE (the LMT reading); 'In 2020, approximately 70% of our consolidated revenue was from the U.S. government' (Item 1A); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, ECOMMERCE (live from 2015-01-01) to e-commerce displacing physical retail, malls, grocery and distribution, STREAMING (live from 2015-08-04) to streaming displacing linear television and pay-TV bundles, ENERGY_TRANSITION (live from 2015-12-12) to decarbonisation stranding oil, gas and coal reserves and refining, EV (live from 2020-01-01) to battery-electric vehicles displacing combustion engines, their parts suppliers and fuel retail and CRYPTO (live from 2020-10-21) to crypto assets displacing payment networks, banks and exchanges, none of them to defense systems, ships or business jets (CLOUD: the Technologies segment’s services go mostly to government agencies, and the FY2020 10-K names the cloud eight times, as a service General Dynamics itself sells and as a reason its customers buy more; ECOMMERCE: not named in the FY2020 10-K; STREAMING: not named in the FY2020 10-K; ENERGY_TRANSITION: the FY2020 10-K names carbon three times, on the sustainable aviation fuel and the offset credits its jet services sell, and no climate or carbon rule; EV: not named in the FY2020 10-K; CRYPTO: not named in the FY2020 10-K), so no disruption theme in scope is live",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Levels of U.S. defense spending are driven by threats to national security' (FY2020 10-K, Item 1A): the 10-K does not call its markets cyclical, so DURABLE (the LMT reading); 'In 2020, approximately 70% of our consolidated revenue was from the U.S. government' (Item 1A); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, ECOMMERCE (live from 2015-01-01) to e-commerce displacing physical retail, malls, grocery and distribution, STREAMING (live from 2015-08-04) to streaming displacing linear television and pay-TV bundles, ENERGY_TRANSITION (live from 2015-12-12) to decarbonisation stranding oil, gas and coal reserves and refining, EV (live from 2020-01-01) to battery-electric vehicles displacing combustion engines, their parts suppliers and fuel retail and CRYPTO (live from 2020-10-21) to crypto assets displacing payment networks, banks and exchanges, none of them to defense systems, ships or business jets (CLOUD: the Technologies segment’s services go mostly to government agencies, and the FY2020 10-K names the cloud eight times, as a service General Dynamics itself sells and as a reason its customers buy more; ECOMMERCE: not named in the FY2020 10-K; STREAMING: not named in the FY2020 10-K; ENERGY_TRANSITION: the FY2020 10-K names carbon three times, on the sustainable aviation fuel and the offset credits its jet services sell, and no climate or carbon rule; EV: not named in the FY2020 10-K; CRYPTO: not named in the FY2020 10-K), so no disruption theme in scope is live. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.46x; +48% to EPP floor; model-vs-market gap -1.54; conservative 2yr -3%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.46,
+  "ratio_b_fmt": "3.46x",
+  "epp": 132.0,
+  "epp_gap_pct": 47.6,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.0,
+  "sca": 0.1,
+  "adj_composite": 2.0,
+  "market_composite": 3.54,
+  "adj_gap": -1.54,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -2.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 9.27,
+    "pe": 10.1,
+    "price": 94,
+    "desc": "EPS -8.2%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 13.32,
+    "pe": 14.9,
+    "price": 198,
+    "desc": "EPS +10.0%/yr (Q1 net sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 13.32,
+    "pe": 16.8,
+    "price": 224,
+    "desc": "EPS +10.0%/yr (FY11-FY20 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 14.54,
+    "pe": 19.4,
+    "price": 282,
+    "desc": "EPS +15.0%/yr (best 2-yr run FY11-FY20); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.46,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -1.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.3,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 33.28,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -1.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.73,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -1.4,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.68,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -1.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.46,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.46,
+   "epp_gap_pct": 18.1,
+   "adj_gap": -1.44,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.46,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -1.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "GD (retrospective, 2021-05-07) ✕ AVOID — Ratio B 3.46x (51.8% downside to Bear $94 / +15.0% upside to Bull $224) | Adj composite 2.00 vs market 3.54: gap -1.54 [OVERVALUED] | +48% above the EPP floor $132 (12x FY21E $11.00) | Conservative 2-yr case: -2.7% total (-1.3%/yr) | At 17.7x FY21E the 15% hurdle price $258 sits above the BULL case; backlog +4.5% in Q1 2021, forward revenues +7.3% (no FY21 revenue guide in numbers, Q1 2021 growth); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, ECOMMERCE (live from 2015-01-01) to e-commerce displacing physical retail, malls, grocery and distribution, STREAMING (live from 2015-08-04) to streaming displacing linear television and pay-TV bundles, ENERGY_TRANSITION (live from 2015-12-12) to decarbonisation stranding oil, gas and coal reserves and refining, EV (live from 2020-01-01) to battery-electric vehicles displacing combustion engines, their parts suppliers and fuel retail and CRYPTO (live from 2020-10-21) to crypto assets displacing payment networks, banks and exchanges, none of them to defense systems, ships or business jets (CLOUD: the Technologies segment’s services go mostly to government agencies, and the FY2020 10-K names the cloud eight times, as a service General Dynamics itself sells and as a reason its customers buy more; ECOMMERCE: not named in the FY2020 10-K; STREAMING: not named in the FY2020 10-K; ENERGY_TRANSITION: the FY2020 10-K names carbon three times, on the sustainable aviation fuel and the offset credits its jet services sell, and no climate or carbon rule; EV: not named in the FY2020 10-K; CRYPTO: not named in the FY2020 10-K), so no theme in scope has dated evidence.",
+ "sources": [
+  {
+   "id": "GD122",
+   "published": "2021-02-09",
+   "filed": "accepted 2021-02-09 11:51 ET, during the session",
+   "title": "General Dynamics Corporation, FY2020 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053321000010/0000040533-21-000010.txt",
+   "supports": "the FY2020 history vintage: 2016-2020; sales by segment expected for 2021 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD60",
+   "published": "2013-01-23",
+   "filed": "accepted 2013-01-23 10:34 ET, during the session",
+   "title": "General Dynamics Corporation, Q4 and full-year 2012 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312513020202/0001193125-13-020202.txt",
+   "supports": "the Q4 2012 print, the 2012 figures as reported and without the charges it lists, and the 2013 EPS guide"
+  },
+  {
+   "id": "GD85",
+   "published": "2016-02-08",
+   "filed": "accepted 2016-02-08 11:26 ET, during the session",
+   "title": "General Dynamics Corporation, FY2015 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053316000056/0000040533-16-000056.txt",
+   "supports": "the FY2015 history vintage: 2011-2015; sales by group expected for 2016 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD93",
+   "published": "2017-02-06",
+   "filed": "accepted 2017-02-06 09:42 ET, during the session",
+   "title": "General Dynamics Corporation, FY2016 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053317000006/0000040533-17-000006.txt",
+   "supports": "the FY2016 history vintage: 2012-2016; sales by group expected for 2017 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD100",
+   "published": "2018-01-24",
+   "filed": "accepted 2018-01-24 08:33 ET, before the open",
+   "title": "General Dynamics Corporation, Q4 and full-year 2017 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053318000003/0000040533-18-000003.txt",
+   "supports": "the Q4 2017 print and the 2017 figures, as reported and without the one-time charge from tax reform"
+  },
+  {
+   "id": "GD101",
+   "published": "2018-02-12",
+   "filed": "accepted 2018-02-12 10:10 ET, during the session",
+   "title": "General Dynamics Corporation, FY2017 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053318000008/0000040533-18-000008.txt",
+   "supports": "the FY2017 history vintage: 2013-2017, with 2015 and 2016 on the revenue standard of 2017; sales by group expected for 2018 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD109",
+   "published": "2019-02-13",
+   "filed": "accepted 2019-02-13 11:25 ET, during the session",
+   "title": "General Dynamics Corporation, FY2018 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053319000010/0000040533-19-000010.txt",
+   "supports": "the FY2018 history vintage: 2014-2018; sales by segment expected for 2019 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD115",
+   "published": "2020-02-11",
+   "filed": "accepted 2020-02-10 16:10 ET, after the close: dated the next trading day",
+   "title": "General Dynamics Corporation, FY2019 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053320000015/0000040533-20-000015.txt",
+   "supports": "the FY2019 history vintage: 2015-2019; sales by segment expected for 2020 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD121",
+   "published": "2021-01-27",
+   "filed": "accepted 2021-01-27 07:51 ET, before the open",
+   "title": "General Dynamics Corporation, Q4 and full-year 2020 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053321000004/0000040533-21-000004.txt",
+   "supports": "the Q4 2020 print, the first with four segments, and the 2020 figures"
+  },
+  {
+   "id": "GD123",
+   "published": "2021-04-28",
+   "filed": "accepted 2021-04-28 08:02 ET, before the open",
+   "title": "General Dynamics Corporation, Q1 2021 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053321000014/0000040533-21-000014.txt",
+   "supports": "the Q1 2021 print"
+  },
+  {
+   "id": "GD124",
+   "published": "2021-04-28",
+   "filed": "accepted 2021-04-28 10:55 ET, during the session",
+   "title": "General Dynamics Corporation, Q1 2021 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053321000016/0000040533-21-000016.txt",
+   "supports": "the $1.19 quarterly dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-05-07",
+   "title": "Yahoo Finance daily prices, GD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/GD/history",
+   "supports": "close $194.82 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

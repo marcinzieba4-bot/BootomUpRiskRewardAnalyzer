@@ -9,6 +9,7 @@ capital-return sentence; full-year actuals raise EPS $0.10; each vintage's last-
 revenue figure $1B; each group guide's words change; each dividend becomes $9.99. Four processes: about a minute.
 The 2010-2013 dates: --start 2010-01-01 --end 2013-12-31 --from 2009-10-01 --to 2013-12-31.
 The 2014-2017 dates: --start 2014-01-06 --end 2017-12-31 --from 2013-10-01 --to 2017-12-31.
+The 2018-2021 dates: --start 2018-01-01 --end 2021-12-31 --from 2017-10-01 --to 2021-12-31.
 """
 import argparse
 import contextlib

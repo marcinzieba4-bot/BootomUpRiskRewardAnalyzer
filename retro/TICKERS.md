@@ -6666,6 +6666,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   restates 2010-2013 for the axle business. Only the July releases of 2015-2017 state an EPS figure, so the last full year's EPS stands on 131 dates. The revenue standard of 2017 restates the year-ago quarters; the history
   keeps $9.08 and $9.87 until a 10-K restates them ($9.29 and $8.64 move no class). ECOMMERCE, STREAMING, ENERGY_TRANSITION and CLOUD are out of scope. RICH on all 208 dates, AVOID on 197 and WATCHLIST on 11: the P/E
   runs from 14x to 22x against a ten-year median near 12.3x. No reading tried moves a class except every signal at its best level (14, to FAIR); a three-year P/E window moves 46 tiers. The Tax Act is in no filing of the range.
+  2018-2021 (2018-01-05 to 2021-12-31, 209 more dates, none refused; `gen_gd_2018.py`): 2017 is $9.95, the company's figure without the charge from tax reform ($9.56 as reported); 2015 and 2016 are $9.29 and $8.64 from the FY2017 10-K.
+  No filing states an EPS figure ahead, so the last full year's EPS stands. CSRA, bought on 2018-04-03, is in the sales growth BASE takes for the prints of Q2 2018 to Q1 2019 (19.7% to 25.4%): without it 36 classes move, all from 2018-10-25
+  to 2019-07-19. Five segments from Q2 2018, four from Q4 2020. EV, CRYPTO and the earlier themes are out of scope. RICH 150, CHEAP 49, FAIR 10; AVOID 111, BUY 66, WATCHLIST and ACCUMULATE 16 each. RICH in 2018 and 2021 is Ratio B and
+  the gap (17-23x on most dates against a median of 12-15x), from May 2020 to January 2021 the gap alone, with BUY tiers. A five-year P/E window moves 66 classes, a three-year one 74, the last full year's sales growth for BASE 71.
 <!-- GD notes end -->
 <!-- BAX notes start -->
   BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 314 weekly dates 2008-01-04 to 2013-12-31, none refused). Method and checks: `retro/README.md`, "BAX".
