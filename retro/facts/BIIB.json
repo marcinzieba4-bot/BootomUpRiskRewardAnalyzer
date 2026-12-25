@@ -3,6 +3,7 @@
  "_doc_2010_2013": "Biogen Idec Inc. 2010-2013, appended by retro/generators/biib/gen_biib_2010.py (retro/README.md, 'BIIB 2010-2013'). The rules of 2008-2009 unchanged: GAAP diluted EPS from 2007, a floor or words set no field. company_actions are dated text, no input of any scenario.",
  "_doc_2014_2017": "Biogen Idec Inc. (Biogen Inc. from March 2015) 2014-2017, appended by retro/generators/biib/gen_biib_2014.py (retro/README.md, 'BIIB 2014-2017'). The rules of 2008-2013 unchanged: GAAP diluted EPS from 2007, the guided GAAP range's midpoint. A revenue guide in dollars is growth on the last full year's reported revenues. The Bioverativ distribution is a 'distributions' record.",
  "_doc_2018_2021": "Biogen Inc. 2018-2021, appended by retro/generators/biib/gen_biib_2018.py (retro/README.md, 'BIIB 2018-2021'). The rules of 2008-2017 unchanged: GAAP diluted EPS, the guided GAAP range's midpoint, a revenue guide in dollars as growth on the last full year's reported revenues. For 2021 the company guides non-GAAP EPS only ('eps_nongaap_only', shown), so FY2020's GAAP EPS stands.",
+ "_doc_2022_2026": "Biogen Inc. 2022-2026, appended by retro/generators/biib/gen_biib_2022.py (retro/README.md, 'BIIB 2022-2026'). The rules of 2008-2021 unchanged. Every guide of the range gives a non-GAAP EPS range only ('eps_nongaap_only', shown), so the last full year's GAAP EPS stands in each year. Revenues are guided in dollars for 2022, in words from 2023 (no figure) and as 'approximately flat' and 'flat to increasing 1%' in 2025.",
  "ticker": "BIIB",
  "sources": {
   "BI1": {
@@ -669,6 +670,251 @@
    "title": "Biogen Inc. 8-K of 2021-11-19 (Item 8.01: the European committee's opinion on TECFIDERA)",
    "url": "https://www.sec.gov/Archives/edgar/data/875045/000119312521334519/d514669d8k.htm",
    "supports": "the opinion in a case on a generic application of TECFIDERA"
+  },
+  "BI96": {
+   "published": "2022-02-04",
+   "filed": "2022-02-03 17:24 ET, after the close",
+   "title": "Biogen Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504522000007/biib-20211231.htm",
+   "supports": "statements of income, cash flows, product revenues, risk factors"
+  },
+  "BI97": {
+   "published": "2023-02-16",
+   "filed": "2023-02-15 16:24 ET, after the close",
+   "title": "Biogen Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504523000009/biib-20221231.htm",
+   "supports": "statements of income, cash flows, product revenues, risk factors"
+  },
+  "BI98": {
+   "published": "2024-02-14",
+   "filed": "2024-02-13 17:40 ET, after the close",
+   "title": "Biogen Inc. FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504524000009/biib-20231231.htm",
+   "supports": "statements of income, cash flows, product revenues, risk factors"
+  },
+  "BI99": {
+   "published": "2025-02-13",
+   "filed": "2025-02-12 17:28 ET, after the close",
+   "title": "Biogen Inc. FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504525000009/biib-20241231.htm",
+   "supports": "statements of income, cash flows, product revenues, risk factors"
+  },
+  "BI100": {
+   "published": "2026-02-06",
+   "filed": "2026-02-06 07:36 ET, before the open",
+   "title": "Biogen Inc. FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm",
+   "supports": "statements of income, cash flows, product revenues, risk factors"
+  },
+  "BI101": {
+   "published": "2022-02-03",
+   "filed": "2022-02-03 07:03 ET, before the open",
+   "title": "Biogen Inc. Q4 2021 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504522000003/exhibit991-q42021pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI102": {
+   "published": "2022-05-03",
+   "filed": "2022-05-03 07:11 ET, before the open",
+   "title": "Biogen Inc. Q1 2022 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504522000013/exhibit991-q12022pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI103": {
+   "published": "2022-07-20",
+   "filed": "2022-07-20 07:04 ET, before the open",
+   "title": "Biogen Inc. Q2 2022 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504522000020/exhibit991-q22022pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI104": {
+   "published": "2022-10-25",
+   "filed": "2022-10-25 07:08 ET, before the open",
+   "title": "Biogen Inc. Q3 2022 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504522000028/exhibit991-q32022pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI105": {
+   "published": "2023-02-15",
+   "filed": "2023-02-15 07:03 ET, before the open",
+   "title": "Biogen Inc. Q4 2022 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504523000005/exhibit991-q42022pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI106": {
+   "published": "2023-04-25",
+   "filed": "2023-04-25 07:02 ET, before the open",
+   "title": "Biogen Inc. Q1 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504523000012/exhibit991-q12023pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI107": {
+   "published": "2023-07-25",
+   "filed": "2023-07-25 07:03 ET, before the open",
+   "title": "Biogen Inc. Q2 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504523000027/exhibit991-q22023pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI108": {
+   "published": "2023-11-08",
+   "filed": "2023-11-08 07:02 ET, before the open",
+   "title": "Biogen Inc. Q3 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504523000035/exhibit991-q32023pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI109": {
+   "published": "2024-02-13",
+   "filed": "2024-02-13 07:07 ET, before the open",
+   "title": "Biogen Inc. Q4 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504524000004/exhibit991-q42023pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI110": {
+   "published": "2024-04-24",
+   "filed": "2024-04-24 07:02 ET, before the open",
+   "title": "Biogen Inc. Q1 2024 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504524000012/exhibit991-q12024pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI111": {
+   "published": "2024-08-01",
+   "filed": "2024-08-01 06:55 ET, before the open",
+   "title": "Biogen Inc. Q2 2024 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504524000022/exhibit991-q22024pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI112": {
+   "published": "2024-10-30",
+   "filed": "2024-10-30 06:55 ET, before the open",
+   "title": "Biogen Inc. Q3 2024 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504524000030/exhibit991-q32024pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI113": {
+   "published": "2025-02-12",
+   "filed": "2025-02-12 07:06 ET, before the open",
+   "title": "Biogen Inc. Q4 2024 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504525000004/exhibit991-q42024pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI114": {
+   "published": "2025-05-01",
+   "filed": "2025-05-01 06:52 ET, before the open",
+   "title": "Biogen Inc. Q1 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504525000014/exhibit991-q12025pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI115": {
+   "published": "2025-07-31",
+   "filed": "2025-07-31 06:13 ET, before the open",
+   "title": "Biogen Inc. Q2 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504525000035/exhibit991-q22025pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI116": {
+   "published": "2025-10-30",
+   "filed": "2025-10-30 06:13 ET, before the open",
+   "title": "Biogen Inc. Q3 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504525000047/exhibit991-q32025pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI117": {
+   "published": "2026-02-06",
+   "filed": "2026-02-06 06:55 ET, before the open",
+   "title": "Biogen Inc. Q4 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000011/exhibit991-q42025pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI118": {
+   "published": "2026-04-29",
+   "filed": "2026-04-29 06:05 ET, before the open",
+   "title": "Biogen Inc. Q1 2026 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000042/exhibit991-q12026pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI119": {
+   "published": "2026-07-29",
+   "filed": "2026-07-29 06:10 ET, before the open",
+   "title": "Biogen Inc. Q2 2026 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000073/exhibit991-q22026pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI120": {
+   "published": "2026-10-28",
+   "filed": "2026-10-28 06:07 ET, before the open",
+   "title": "Biogen Inc. Q3 2026 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  "BI121": {
+   "published": "2023-05-03",
+   "filed": "2023-05-03 09:02 ET, before the open",
+   "title": "Biogen Inc. 8-K of 2023-05-03 (Item 8.01: TECFIDERA's market protection in the European Union)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000119312523133476/d286559d8k.htm",
+   "supports": "the end of the protection period"
+  },
+  "BI122": {
+   "published": "2023-07-28",
+   "filed": "2023-07-28 07:11 ET, before the open",
+   "title": "Biogen Inc. 8-K of 2023-07-28 (Item 8.01, exhibit 99.1: the agreement to acquire Reata)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000119312523196808/d507671dex991.htm",
+   "supports": "the price a share and the enterprise value"
+  },
+  "BI123": {
+   "published": "2023-09-27",
+   "filed": "2023-09-26 17:25 ET, after the close",
+   "title": "Biogen Inc. 8-K of 2023-09-26 (Item 8.01, exhibit 99.1: the acquisition of Reata completed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000119312523242617/d487087dex991.htm",
+   "supports": "the completion and its expected effect on non-GAAP EPS"
+  },
+  "BI124": {
+   "published": "2025-07-08",
+   "filed": "2025-07-07 16:10 ET, after the close",
+   "title": "Biogen Inc. 8-K of 2025-07-07 (Item 2.02: acquired research expense of the second quarter)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504525000027/biib-20250707.htm",
+   "supports": "the charge and its effect on EPS"
+  },
+  "BI125": {
+   "published": "2025-10-15",
+   "filed": "2025-10-14 16:19 ET, after the close",
+   "title": "Biogen Inc. 8-K of 2025-10-14 (Item 2.02: acquired research expense of the third quarter)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504525000040/biib-20251014.htm",
+   "supports": "the charge and its effect on EPS"
+  },
+  "BI126": {
+   "published": "2026-01-14",
+   "filed": "2026-01-13 17:38 ET, after the close",
+   "title": "Biogen Inc. 8-K of 2026-01-13 (Item 2.02: acquired research expense of the fourth quarter)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000003/biib-20260113.htm",
+   "supports": "the charge and its effect on EPS"
+  },
+  "BI127": {
+   "published": "2026-04-01",
+   "filed": "2026-03-31 17:03 ET, after the close",
+   "title": "Biogen Inc. 8-K of 2026-03-31 (Item 1.01: the agreement to acquire Apellis)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000119312526134889/d14986d8k.htm",
+   "supports": "the offer and its price a share"
+  },
+  "BI128": {
+   "published": "2026-04-06",
+   "filed": "2026-04-06 06:31 ET, before the open",
+   "title": "Biogen Inc. 8-K of 2026-04-06 (Item 2.02: acquired research expense of the first quarter)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000039/biib-20260406.htm",
+   "supports": "the charge and its effect on EPS"
+  },
+  "BI129": {
+   "published": "2026-05-14",
+   "filed": "2026-05-14 08:31 ET, before the open",
+   "title": "Biogen Inc. 8-K of 2026-05-14 (Item 2.01, exhibit 99.1: the acquisition of Apellis completed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000119312526222908/d109852dex991.htm",
+   "supports": "the completion, the price and the two medicines"
+  },
+  "BI130": {
+   "published": "2026-07-02",
+   "filed": "2026-07-01 16:08 ET, after the close",
+   "title": "Biogen Inc. 8-K of 2026-07-01 (Item 2.02: acquired research expense of the second and third quarters)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000068/biib-20260701.htm",
+   "supports": "the charges and their effect on EPS"
   }
  },
  "history_vintages": [
@@ -2658,6 +2904,821 @@
    "pe_window_start": "2007-01-01",
    "eps_first_excluded": {},
    "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes the amortization of acquired intangible assets, which recurs, so it is shown only; FY11 $5.04, FY12 $5.76, FY13 $7.81, FY14 $12.37, FY15 $15.34, FY16 $16.93, FY17 $11.92, FY18 $21.58, FY19 $31.42, FY20 $24.80 (FY2020 10-K; FY11-FY15 from earlier 10-Ks)"
+  },
+  {
+   "published": "2022-02-04",
+   "sources": [
+    "BI96",
+    "BI51",
+    "BI73",
+    "BI74",
+    "BI75",
+    "BI76"
+   ],
+   "company": "Biogen Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY21",
+   "business_line": "biotechnology (TECFIDERA, VUMERITY, AVONEX, PLEGRIDY and TYSABRI for multiple sclerosis, SPINRAZA for spinal muscular atrophy, ADUHELM for Alzheimer's disease, biosimilars in Europe, financial rights in anti-CD20 therapeutic programs)",
+   "eps_gaap": {
+    "2019": 31.42,
+    "2020": 24.8,
+    "2021": 10.4
+   },
+   "eps_normalized": {
+    "2012": 5.76,
+    "2013": 7.81,
+    "2014": 12.37,
+    "2015": 15.34,
+    "2016": 16.93,
+    "2017": 11.92,
+    "2018": 21.58,
+    "2019": 31.42,
+    "2020": 24.8,
+    "2021": 10.4
+   },
+   "eps_published": {
+    "2012": "2022-02-04",
+    "2013": "2022-02-04",
+    "2014": "2022-02-04",
+    "2015": "2022-02-04",
+    "2016": "2022-02-04",
+    "2017": "2022-02-04",
+    "2018": "2022-02-04",
+    "2019": "2022-02-04",
+    "2020": "2022-02-04",
+    "2021": "2022-02-04"
+   },
+   "eps_sources": {
+    "2012": "BI51",
+    "2013": "BI73",
+    "2014": "BI74",
+    "2015": "BI75",
+    "2016": "BI76",
+    "2017": "BI76",
+    "2018": "BI76",
+    "2019": "BI96",
+    "2020": "BI96",
+    "2021": "BI96"
+   },
+   "revenue_usd_b": {
+    "2012": 5.516461,
+    "2013": 6.9322,
+    "2014": 9.7033,
+    "2015": 10.7638,
+    "2016": 11.4488,
+    "2017": 12.2739,
+    "2018": 13.4529,
+    "2019": 14.3779,
+    "2020": 13.4446,
+    "2021": 10.9817
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2012": 239.74,
+    "2013": 238.3,
+    "2014": 237.2,
+    "2015": 231.2,
+    "2016": 218.8,
+    "2017": 213.0,
+    "2018": 205.3,
+    "2019": 187.4,
+    "2020": 161.3,
+    "2021": 149.6
+   },
+   "shares_published": {
+    "2012": "2022-02-04",
+    "2013": "2022-02-04",
+    "2014": "2022-02-04",
+    "2015": "2022-02-04",
+    "2016": "2022-02-04",
+    "2017": "2022-02-04",
+    "2018": "2022-02-04",
+    "2019": "2022-02-04",
+    "2020": "2022-02-04",
+    "2021": "2022-02-04"
+   },
+   "shares_note": "diluted shares used in the per-share calculation, millions",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 15.89,
+   "prev_fy_pretax_margin_note": "FY21 income before taxes $1,745.2M / total revenues $10,981.7M (FY2021 10-K)",
+   "prev_fy_gross_margin": 76.15,
+   "prev_fy_sales_growth": -18.3,
+   "prev_fy_product_pct": -17.3,
+   "prev_fy_jv_pct": -16.1,
+   "tax_rate": 0.0301,
+   "tax_note": "FY21 income taxes $52.5M / pre-tax $1,745.2M (FY2021 10-K)",
+   "fcf_label": "FY21",
+   "fcf_b": 3.38,
+   "fcf_note": "net cash flow provided by operating activities $3,639.9M less purchases of property, plant and equipment $258.1M",
+   "cash_b": 4.69,
+   "cash_note": "cash, cash equivalents and marketable securities $4,694.5M at year-end",
+   "dividend_annual": 0.0,
+   "dividend_note": "'We have not paid cash dividends since our inception.' (FY2021 10-K)",
+   "cash_return_text": "no cash dividend; purchases of treasury stock $1,800.0M in 2021 (FY2021 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "TECFIDERA and VUMERITY",
+     2.3623,
+     -39.5
+    ],
+    [
+     "TYSABRI",
+     2.0631,
+     6.0
+    ],
+    [
+     "SPINRAZA",
+     1.9051,
+     -7.2
+    ],
+    [
+     "Anti-CD20 programs",
+     1.6585,
+     -16.1
+    ],
+    [
+     "AVONEX and PLEGRIDY",
+     1.5661,
+     -16.6
+    ],
+    [
+     "Biosimilars",
+     0.8311,
+     4.4
+    ],
+    [
+     "Other revenues",
+     0.4763,
+     -38.5
+    ],
+    [
+     "Other products",
+     0.1192,
+     3.4
+    ]
+   ],
+   "groups_basis": "FY21 revenues by product and source (FY2021 10-K)",
+   "why": "'Biogen is a global biopharmaceutical company focused on discovering, developing and delivering worldwide innovative therapies for people living with serious neurological and neurodegenerative diseases as well as related therapeutic adjacencies.' (FY2021 10-K, Item 1); its risk factors: 'A significant portion of our revenue is concentrated on sales of our products in increasingly competitive markets and in markets affected directly and indirectly by the COVID-19 pandemic.' and 'Sales of our products depend, to a significant extent, on adequate coverage, pricing and reimbursement from third-party payors, which are subject to increasing and intense pressure from political, social, competitive and other sources'; the 10-K nowhere calls the business cyclical",
+   "key_tail": "Its revenues depend on its products for multiple sclerosis, SPINRAZA and its share of the\n  anti-CD20 programs, by the company's own risk factors; the bear needs one of them to lose its place in treatment.",
+   "margin_tail": "where research and development, ADUHELM's inventory charges, impairments and gains or losses on equity investments land",
+   "pe_window_start": "2007-01-01",
+   "eps_first_excluded": {},
+   "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes the amortization of acquired intangible assets, which recurs, so it is shown only; FY12 $5.76, FY13 $7.81, FY14 $12.37, FY15 $15.34, FY16 $16.93, FY17 $11.92, FY18 $21.58, FY19 $31.42, FY20 $24.80, FY21 $10.40 (FY2021 10-K; FY12-FY18 from earlier 10-Ks)"
+  },
+  {
+   "published": "2023-02-16",
+   "sources": [
+    "BI97",
+    "BI73",
+    "BI74",
+    "BI75",
+    "BI76",
+    "BI96"
+   ],
+   "company": "Biogen Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY22",
+   "business_line": "biotechnology (TECFIDERA, VUMERITY, AVONEX, PLEGRIDY and TYSABRI for multiple sclerosis, SPINRAZA for spinal muscular atrophy, the LEQEMBI collaboration in Alzheimer's disease, biosimilars, financial rights in anti-CD20 therapeutic programs)",
+   "eps_gaap": {
+    "2020": 24.8,
+    "2021": 10.4,
+    "2022": 20.87
+   },
+   "eps_normalized": {
+    "2013": 7.81,
+    "2014": 12.37,
+    "2015": 15.34,
+    "2016": 16.93,
+    "2017": 11.92,
+    "2018": 21.58,
+    "2019": 31.42,
+    "2020": 24.8,
+    "2021": 10.4,
+    "2022": 20.87
+   },
+   "eps_published": {
+    "2013": "2023-02-16",
+    "2014": "2023-02-16",
+    "2015": "2023-02-16",
+    "2016": "2023-02-16",
+    "2017": "2023-02-16",
+    "2018": "2023-02-16",
+    "2019": "2023-02-16",
+    "2020": "2023-02-16",
+    "2021": "2023-02-16",
+    "2022": "2023-02-16"
+   },
+   "eps_sources": {
+    "2013": "BI73",
+    "2014": "BI74",
+    "2015": "BI75",
+    "2016": "BI76",
+    "2017": "BI76",
+    "2018": "BI76",
+    "2019": "BI96",
+    "2020": "BI97",
+    "2021": "BI97",
+    "2022": "BI97"
+   },
+   "revenue_usd_b": {
+    "2013": 6.9322,
+    "2014": 9.7033,
+    "2015": 10.7638,
+    "2016": 11.4488,
+    "2017": 12.2739,
+    "2018": 13.4529,
+    "2019": 14.3779,
+    "2020": 13.4446,
+    "2021": 10.9817,
+    "2022": 10.1734
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2013": 238.3,
+    "2014": 237.2,
+    "2015": 231.2,
+    "2016": 218.8,
+    "2017": 213.0,
+    "2018": 205.3,
+    "2019": 187.4,
+    "2020": 161.3,
+    "2021": 149.6,
+    "2022": 146.0
+   },
+   "shares_published": {
+    "2013": "2023-02-16",
+    "2014": "2023-02-16",
+    "2015": "2023-02-16",
+    "2016": "2023-02-16",
+    "2017": "2023-02-16",
+    "2018": "2023-02-16",
+    "2019": "2023-02-16",
+    "2020": "2023-02-16",
+    "2021": "2023-02-16",
+    "2022": "2023-02-16"
+   },
+   "shares_note": "diluted shares used in the per-share calculation, millions",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 35.31,
+   "prev_fy_pretax_margin_note": "FY22 income before taxes $3,591.8M / total revenues $10,173.4M (FY2022 10-K)",
+   "prev_fy_gross_margin": 71.48,
+   "prev_fy_sales_growth": -7.4,
+   "prev_fy_product_pct": -9.7,
+   "prev_fy_jv_pct": 2.5,
+   "tax_rate": 0.1762,
+   "tax_note": "FY22 income taxes $632.8M / pre-tax $3,591.8M (FY2022 10-K)",
+   "fcf_label": "FY22",
+   "fcf_b": 1.14,
+   "fcf_note": "net cash flow provided by operating activities $1,384.3M less purchases of property, plant and equipment $240.3M",
+   "cash_b": 5.6,
+   "cash_note": "cash, cash equivalents and marketable securities $5,598.5M at year-end",
+   "dividend_annual": 0.0,
+   "dividend_note": "'We have not paid cash dividends since our inception.' (FY2022 10-K)",
+   "cash_return_text": "no cash dividend; purchases of treasury stock $750.0M in 2022 (FY2022 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "TYSABRI",
+     2.0309,
+     -1.6
+    ],
+    [
+     "TECFIDERA and VUMERITY",
+     1.9973,
+     -15.5
+    ],
+    [
+     "SPINRAZA",
+     1.7935,
+     -5.9
+    ],
+    [
+     "Anti-CD20 programs",
+     1.7005,
+     2.5
+    ],
+    [
+     "AVONEX and PLEGRIDY",
+     1.3054,
+     -16.6
+    ],
+    [
+     "Biosimilars",
+     0.7511,
+     -9.6
+    ],
+    [
+     "Other revenues",
+     0.4851,
+     1.8
+    ],
+    [
+     "Other products",
+     0.1096,
+     -8.1
+    ]
+   ],
+   "groups_basis": "FY22 revenues by product and source (FY2022 10-K)",
+   "why": "'Biogen is a global biopharmaceutical company focused on discovering, developing and delivering innovative therapies for people living with serious and complex diseases worldwide.' (FY2022 10-K, Item 1); its risk factors: 'A significant portion of our revenue is concentrated on sales of our products in increasingly competitive markets.' and 'Sales of our products depend, to a significant extent, on adequate coverage, pricing and reimbursement from third-party payors, which are subject to increasing and intense pressure from political, social, competitive and other sources'; the 10-K nowhere calls the business cyclical",
+   "key_tail": "Its revenues depend on its products for multiple sclerosis, SPINRAZA and its share of the\n  anti-CD20 programs, by the company's own risk factors; the bear needs one of them to lose its place in treatment.",
+   "margin_tail": "where research and development, inventory charges, restructuring and gains or losses on equity investments land",
+   "pe_window_start": "2007-01-01",
+   "eps_first_excluded": {},
+   "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes the amortization of acquired intangible assets, which recurs, so it is shown only; FY13 $7.81, FY14 $12.37, FY15 $15.34, FY16 $16.93, FY17 $11.92, FY18 $21.58, FY19 $31.42, FY20 $24.80, FY21 $10.40, FY22 $20.87 (FY2022 10-K; FY13-FY19 from earlier 10-Ks)"
+  },
+  {
+   "published": "2024-02-14",
+   "sources": [
+    "BI98",
+    "BI74",
+    "BI75",
+    "BI76",
+    "BI96",
+    "BI97"
+   ],
+   "company": "Biogen Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY23",
+   "business_line": "biotechnology (TECFIDERA, VUMERITY, AVONEX, PLEGRIDY and TYSABRI for multiple sclerosis, SPINRAZA for spinal muscular atrophy, SKYCLARYS for Friedreich ataxia, the LEQEMBI collaboration in Alzheimer's disease, biosimilars, financial rights in anti-CD20 therapeutic programs)",
+   "eps_gaap": {
+    "2021": 10.4,
+    "2022": 20.87,
+    "2023": 7.97
+   },
+   "eps_normalized": {
+    "2014": 12.37,
+    "2015": 15.34,
+    "2016": 16.93,
+    "2017": 11.92,
+    "2018": 21.58,
+    "2019": 31.42,
+    "2020": 24.8,
+    "2021": 10.4,
+    "2022": 20.87,
+    "2023": 7.97
+   },
+   "eps_published": {
+    "2014": "2024-02-14",
+    "2015": "2024-02-14",
+    "2016": "2024-02-14",
+    "2017": "2024-02-14",
+    "2018": "2024-02-14",
+    "2019": "2024-02-14",
+    "2020": "2024-02-14",
+    "2021": "2024-02-14",
+    "2022": "2024-02-14",
+    "2023": "2024-02-14"
+   },
+   "eps_sources": {
+    "2014": "BI74",
+    "2015": "BI75",
+    "2016": "BI76",
+    "2017": "BI76",
+    "2018": "BI76",
+    "2019": "BI96",
+    "2020": "BI97",
+    "2021": "BI98",
+    "2022": "BI98",
+    "2023": "BI98"
+   },
+   "revenue_usd_b": {
+    "2014": 9.7033,
+    "2015": 10.7638,
+    "2016": 11.4488,
+    "2017": 12.2739,
+    "2018": 13.4529,
+    "2019": 14.3779,
+    "2020": 13.4446,
+    "2021": 10.9817,
+    "2022": 10.1734,
+    "2023": 9.8356
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2014": 237.2,
+    "2015": 231.2,
+    "2016": 218.8,
+    "2017": 213.0,
+    "2018": 205.3,
+    "2019": 187.4,
+    "2020": 161.3,
+    "2021": 149.6,
+    "2022": 146.0,
+    "2023": 145.6
+   },
+   "shares_published": {
+    "2014": "2024-02-14",
+    "2015": "2024-02-14",
+    "2016": "2024-02-14",
+    "2017": "2024-02-14",
+    "2018": "2024-02-14",
+    "2019": "2024-02-14",
+    "2020": "2024-02-14",
+    "2021": "2024-02-14",
+    "2022": "2024-02-14",
+    "2023": "2024-02-14"
+   },
+   "shares_note": "diluted shares used in the per-share calculation, millions",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 13.18,
+   "prev_fy_pretax_margin_note": "FY23 income before taxes $1,296.8M / total revenues $9,835.6M (FY2023 10-K)",
+   "prev_fy_gross_margin": 65.04,
+   "prev_fy_sales_growth": -3.3,
+   "prev_fy_product_pct": -9.3,
+   "prev_fy_jv_pct": -0.6,
+   "tax_rate": 0.1043,
+   "tax_note": "FY23 income taxes $135.3M / pre-tax $1,296.8M (FY2023 10-K)",
+   "fcf_label": "FY23",
+   "fcf_b": 1.27,
+   "fcf_note": "net cash flow provided by operating activities $1,547.2M less purchases of property, plant and equipment $277.0M",
+   "cash_b": 1.05,
+   "cash_note": "cash, cash equivalents and marketable securities $1,049.9M at year-end",
+   "dividend_annual": 0.0,
+   "dividend_note": "'We have not paid cash dividends since our inception.' (FY2023 10-K)",
+   "cash_return_text": "no cash dividend; no purchase of treasury stock in 2023 (FY2023 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "TYSABRI",
+     1.8769,
+     -7.6
+    ],
+    [
+     "SPINRAZA",
+     1.7412,
+     -2.9
+    ],
+    [
+     "Anti-CD20 programs",
+     1.6896,
+     -0.6
+    ],
+    [
+     "TECFIDERA and VUMERITY",
+     1.5888,
+     -20.5
+    ],
+    [
+     "AVONEX and PLEGRIDY",
+     1.1057,
+     -15.3
+    ],
+    [
+     "Other revenues",
+     0.8993,
+     85.4
+    ],
+    [
+     "Biosimilars",
+     0.77,
+     2.5
+    ],
+    [
+     "Other products",
+     0.1641,
+     49.7
+    ]
+   ],
+   "groups_basis": "FY23 revenues by product and source (FY2023 10-K)",
+   "why": "'Biogen is a global biopharmaceutical company focused on discovering, developing and delivering innovative therapies for people living with serious and complex diseases worldwide.' (FY2023 10-K, Item 1); its risk factors: 'A significant portion of our revenue is concentrated on sales of our products in increasingly competitive markets.' and 'Sales of our products depend, to a significant extent, on adequate coverage, pricing and reimbursement from third-party payors, which are subject to increasing and intense pressure from political, social, competitive and other sources'; the 10-K nowhere calls the business cyclical",
+   "key_tail": "Its revenues depend on its products for multiple sclerosis, SPINRAZA and its share of the\n  anti-CD20 programs, by the company's own risk factors; the bear needs one of them to lose its place in treatment.",
+   "margin_tail": "where research and development, restructuring, the costs of the Reata purchase and gains or losses on equity investments land",
+   "pe_window_start": "2007-01-01",
+   "eps_first_excluded": {},
+   "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes the amortization of acquired intangible assets, which recurs, so it is shown only; FY14 $12.37, FY15 $15.34, FY16 $16.93, FY17 $11.92, FY18 $21.58, FY19 $31.42, FY20 $24.80, FY21 $10.40, FY22 $20.87, FY23 $7.97 (FY2023 10-K; FY14-FY20 from earlier 10-Ks)"
+  },
+  {
+   "published": "2025-02-13",
+   "sources": [
+    "BI99",
+    "BI75",
+    "BI76",
+    "BI96",
+    "BI97",
+    "BI98"
+   ],
+   "company": "Biogen Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY24",
+   "business_line": "biotechnology (TECFIDERA, VUMERITY, AVONEX, PLEGRIDY and TYSABRI for multiple sclerosis, SPINRAZA for spinal muscular atrophy, SKYCLARYS for Friedreich ataxia, the LEQEMBI collaboration in Alzheimer's disease, biosimilars, financial rights in anti-CD20 therapeutic programs)",
+   "eps_gaap": {
+    "2022": 20.87,
+    "2023": 7.97,
+    "2024": 11.18
+   },
+   "eps_normalized": {
+    "2015": 15.34,
+    "2016": 16.93,
+    "2017": 11.92,
+    "2018": 21.58,
+    "2019": 31.42,
+    "2020": 24.8,
+    "2021": 10.4,
+    "2022": 20.87,
+    "2023": 7.97,
+    "2024": 11.18
+   },
+   "eps_published": {
+    "2015": "2025-02-13",
+    "2016": "2025-02-13",
+    "2017": "2025-02-13",
+    "2018": "2025-02-13",
+    "2019": "2025-02-13",
+    "2020": "2025-02-13",
+    "2021": "2025-02-13",
+    "2022": "2025-02-13",
+    "2023": "2025-02-13",
+    "2024": "2025-02-13"
+   },
+   "eps_sources": {
+    "2015": "BI75",
+    "2016": "BI76",
+    "2017": "BI76",
+    "2018": "BI76",
+    "2019": "BI96",
+    "2020": "BI97",
+    "2021": "BI98",
+    "2022": "BI99",
+    "2023": "BI99",
+    "2024": "BI99"
+   },
+   "revenue_usd_b": {
+    "2015": 10.7638,
+    "2016": 11.4488,
+    "2017": 12.2739,
+    "2018": 13.4529,
+    "2019": 14.3779,
+    "2020": 13.4446,
+    "2021": 10.9817,
+    "2022": 10.1734,
+    "2023": 9.8356,
+    "2024": 9.6759
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2015": 231.2,
+    "2016": 218.8,
+    "2017": 213.0,
+    "2018": 205.3,
+    "2019": 187.4,
+    "2020": 161.3,
+    "2021": 149.6,
+    "2022": 146.0,
+    "2023": 145.6,
+    "2024": 145.9
+   },
+   "shares_published": {
+    "2015": "2025-02-13",
+    "2016": "2025-02-13",
+    "2017": "2025-02-13",
+    "2018": "2025-02-13",
+    "2019": "2025-02-13",
+    "2020": "2025-02-13",
+    "2021": "2025-02-13",
+    "2022": "2025-02-13",
+    "2023": "2025-02-13",
+    "2024": "2025-02-13"
+   },
+   "shares_note": "diluted shares used in the per-share calculation, millions",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 19.7,
+   "prev_fy_pretax_margin_note": "FY24 income before taxes $1,906.0M / total revenues $9,675.9M (FY2024 10-K)",
+   "prev_fy_gross_margin": 67.97,
+   "prev_fy_sales_growth": -1.6,
+   "prev_fy_product_pct": -0.5,
+   "prev_fy_jv_pct": 3.6,
+   "tax_rate": 0.1437,
+   "tax_note": "FY24 income taxes $273.8M / pre-tax $1,906.0M (FY2024 10-K)",
+   "fcf_label": "FY24",
+   "fcf_b": 2.72,
+   "fcf_note": "net cash flow provided by operating activities $2,875.5M less purchases of property, plant and equipment $153.7M",
+   "cash_b": 2.38,
+   "cash_note": "cash and cash equivalents $2,375.0M at year-end",
+   "dividend_annual": 0.0,
+   "dividend_note": "'We have not paid cash dividends since our inception.' (FY2024 10-K)",
+   "cash_return_text": "no cash dividend; no purchase of treasury stock in 2024 (FY2024 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Anti-CD20 programs",
+     1.7499,
+     3.6
+    ],
+    [
+     "TYSABRI",
+     1.715,
+     -8.6
+    ],
+    [
+     "TECFIDERA and VUMERITY",
+     1.5951,
+     0.4
+    ],
+    [
+     "SPINRAZA",
+     1.5732,
+     -9.6
+    ],
+    [
+     "AVONEX and PLEGRIDY",
+     0.968,
+     -12.5
+    ],
+    [
+     "Biosimilars",
+     0.7931,
+     3.0
+    ],
+    [
+     "Other revenues",
+     0.7125,
+     -20.8
+    ],
+    [
+     "SKYCLARYS",
+     0.3825,
+     584.3
+    ],
+    [
+     "Other products",
+     0.1866,
+     72.5
+    ]
+   ],
+   "groups_basis": "FY24 revenues by product and source (FY2024 10-K)",
+   "why": "'Biogen is a global biopharmaceutical company focused on discovering, developing and delivering innovative therapies for people living with serious and complex diseases.' (FY2024 10-K, Item 1); its risk factors: 'A significant portion of our revenue is concentrated on sales of our products in increasingly competitive markets.' and 'Sales of our products depend, to a significant extent, on adequate coverage, pricing and reimbursement from third-party payors, which are subject to increasing and intense pressure from political, social, competitive and other sources'; the 10-K nowhere calls the business cyclical",
+   "key_tail": "Its revenues depend on its products for multiple sclerosis, SPINRAZA, SKYCLARYS and its share of the\n  anti-CD20 programs, by the company's own risk factors; the bear needs one of them to lose its place in treatment.",
+   "margin_tail": "where research and development, the step-up of the Reata inventory, amortization and gains or losses on equity investments land",
+   "pe_window_start": "2007-01-01",
+   "eps_first_excluded": {},
+   "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes the amortization of acquired intangible assets, which recurs, so it is shown only; FY15 $15.34, FY16 $16.93, FY17 $11.92, FY18 $21.58, FY19 $31.42, FY20 $24.80, FY21 $10.40, FY22 $20.87, FY23 $7.97, FY24 $11.18 (FY2024 10-K; FY15-FY21 from earlier 10-Ks)"
+  },
+  {
+   "published": "2026-02-06",
+   "sources": [
+    "BI100",
+    "BI76",
+    "BI96",
+    "BI97",
+    "BI98",
+    "BI99"
+   ],
+   "company": "Biogen Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY25",
+   "business_line": "biotechnology (TECFIDERA, VUMERITY, AVONEX, PLEGRIDY and TYSABRI for multiple sclerosis, SPINRAZA for spinal muscular atrophy, SKYCLARYS for Friedreich ataxia, the LEQEMBI collaboration in Alzheimer's disease, biosimilars, financial rights in anti-CD20 therapeutic programs)",
+   "eps_gaap": {
+    "2023": 7.97,
+    "2024": 11.18,
+    "2025": 8.79
+   },
+   "eps_normalized": {
+    "2016": 16.93,
+    "2017": 11.92,
+    "2018": 21.58,
+    "2019": 31.42,
+    "2020": 24.8,
+    "2021": 10.4,
+    "2022": 20.87,
+    "2023": 7.97,
+    "2024": 11.18,
+    "2025": 8.79
+   },
+   "eps_published": {
+    "2016": "2026-02-06",
+    "2017": "2026-02-06",
+    "2018": "2026-02-06",
+    "2019": "2026-02-06",
+    "2020": "2026-02-06",
+    "2021": "2026-02-06",
+    "2022": "2026-02-06",
+    "2023": "2026-02-06",
+    "2024": "2026-02-06",
+    "2025": "2026-02-06"
+   },
+   "eps_sources": {
+    "2016": "BI76",
+    "2017": "BI76",
+    "2018": "BI76",
+    "2019": "BI96",
+    "2020": "BI97",
+    "2021": "BI98",
+    "2022": "BI99",
+    "2023": "BI100",
+    "2024": "BI100",
+    "2025": "BI100"
+   },
+   "revenue_usd_b": {
+    "2016": 11.4488,
+    "2017": 12.2739,
+    "2018": 13.4529,
+    "2019": 14.3779,
+    "2020": 13.4446,
+    "2021": 10.9817,
+    "2022": 10.1734,
+    "2023": 9.8356,
+    "2024": 9.6759,
+    "2025": 9.8906
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2016": 218.8,
+    "2017": 213.0,
+    "2018": 205.3,
+    "2019": 187.4,
+    "2020": 161.3,
+    "2021": 149.6,
+    "2022": 146.0,
+    "2023": 145.6,
+    "2024": 145.9,
+    "2025": 147.1
+   },
+   "shares_published": {
+    "2016": "2026-02-06",
+    "2017": "2026-02-06",
+    "2018": "2026-02-06",
+    "2019": "2026-02-06",
+    "2020": "2026-02-06",
+    "2021": "2026-02-06",
+    "2022": "2026-02-06",
+    "2023": "2026-02-06",
+    "2024": "2026-02-06",
+    "2025": "2026-02-06"
+   },
+   "shares_note": "diluted shares used in the per-share calculation, millions",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 15.74,
+   "prev_fy_pretax_margin_note": "FY25 income before taxes $1,556.5M / total revenues $9,890.6M (FY2025 10-K)",
+   "prev_fy_gross_margin": 66.23,
+   "prev_fy_sales_growth": 2.2,
+   "prev_fy_product_pct": -1.3,
+   "prev_fy_jv_pct": 6.3,
+   "tax_rate": 0.1694,
+   "tax_note": "FY25 income taxes $263.6M / pre-tax $1,556.5M (FY2025 10-K)",
+   "fcf_label": "FY25",
+   "fcf_b": 2.05,
+   "fcf_note": "net cash flow provided by operating activities $2,204.6M less purchases of property, plant and equipment $153.8M",
+   "cash_b": 4.25,
+   "cash_note": "cash, cash equivalents and marketable securities $4,247.6M at year-end",
+   "dividend_annual": 0.0,
+   "dividend_note": "'We have not paid cash dividends since our inception.' (FY2025 10-K)",
+   "cash_return_text": "no cash dividend; no purchase of treasury stock in 2025 (FY2025 10-K)",
+   "groups": [
+    [
+     "Anti-CD20 programs",
+     1.8606,
+     6.3
+    ],
+    [
+     "TYSABRI",
+     1.6654,
+     -2.9
+    ],
+    [
+     "SPINRAZA",
+     1.5468,
+     -1.7
+    ],
+    [
+     "TECFIDERA and VUMERITY",
+     1.4265,
+     -10.6
+    ],
+    [
+     "AVONEX and PLEGRIDY",
+     0.9456,
+     -2.3
+    ],
+    [
+     "Other revenues",
+     0.7329,
+     12.3
+    ],
+    [
+     "Biosimilars",
+     0.7291,
+     -8.1
+    ],
+    [
+     "SKYCLARYS",
+     0.5205,
+     36.1
+    ],
+    [
+     "Other products",
+     0.2855,
+     53.0
+    ],
+    [
+     "Alzheimer's collaboration",
+     0.1777,
+     196.7
+    ]
+   ],
+   "groups_basis": "FY25 revenues by product and source (FY2025 10-K)",
+   "why": "'Biogen is a global biopharmaceutical company focused on discovering, developing and delivering innovative therapies for people living with serious and complex diseases.' (FY2025 10-K, Item 1); its risk factors: 'A significant portion of our revenue is concentrated on sales of our products in increasingly competitive markets.' and 'Sales of our products depend, to a significant extent, on the availability and extent of adequate coverage, pricing and reimbursement from government health administration authorities, private health insurers and other organizations, which are subject to increasing and intense pressure from political, social, competitive and other sources'; the 10-K nowhere calls the business cyclical",
+   "key_tail": "Its revenues depend on its products for multiple sclerosis, SPINRAZA, SKYCLARYS and its share of the\n  anti-CD20 programs, by the company's own risk factors; the bear needs one of them to lose its place in treatment.",
+   "margin_tail": "where research and development, acquired research, the step-up of the Reata inventory, amortization and litigation land",
+   "pe_window_start": "2007-01-01",
+   "eps_first_excluded": {},
+   "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes the amortization of acquired intangible assets, which recurs, so it is shown only; FY16 $16.93, FY17 $11.92, FY18 $21.58, FY19 $31.42, FY20 $24.80, FY21 $10.40, FY22 $20.87, FY23 $7.97, FY24 $11.18, FY25 $8.79 (FY2025 10-K; FY16-FY22 from earlier 10-Ks)"
   }
  ],
  "prints": [
@@ -6305,6 +7366,1440 @@
    "eps_note": "GAAP diluted EPS $2.22 against $4.46; the company's non-GAAP $4.77 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
    "note": "'The potential uptake of ADUHELM in the U.S. is delayed, but we continue to believe in its long-term potential.' 'ADUHELM™ revenue was $0.3 million.' 'Third quarter 2021 GAAP other expense was $503 million, primarily driven by unrealized losses on our strategic equity investments of $424 million.'",
    "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-03",
+   "source": "BI101",
+   "release": "Feb 3",
+   "release_time": "8-K accepted 2022-02-03 07:03 ET, before the open",
+   "period_end": "2021-12-31",
+   "raw": {
+    "rev_m": 2733.8,
+    "rev_prior_m": 2852.6,
+    "product_m": 2193.5,
+    "product_prior_m": 2301.6,
+    "cos_m": 660.1,
+    "cos_prior_m": 490.6,
+    "pretax_m": 405.0,
+    "pretax_prior_m": 352.9,
+    "jv_m": 414.1,
+    "jv_prior_m": 419.0,
+    "fx_m": null,
+    "diluted_shares_m": 147.5,
+    "cc_pct": -4.0
+   },
+   "sales_b": 2.734,
+   "sales_pct": -4.2,
+   "product_pct": -4.7,
+   "jv_pct": -1.2,
+   "mix_note": "product revenues $2,193.5M -4.7% (TECFIDERA and VUMERITY $611.4M -5.5%, AVONEX and PLEGRIDY $377.7M -17.2%, TYSABRI $512.7M +7.9%, SPINRAZA $440.7M -11.5%, biosimilars $220.9M +11.9%), revenues from anti-CD20 therapeutic programs $414.1M -1.2% (RITUXAN and GAZYVA $152.9M, OCREVUS royalties $261.2M)",
+   "gross_margin": 69.91,
+   "gross_margin_bp": -877.8,
+   "pretax_margin": 14.81,
+   "pretax_margin_bp": 244.3,
+   "eps_q": 2.5,
+   "eps_q_prior": 2.32,
+   "diluted_shares_m": 147.5,
+   "lc_pct": -4.0,
+   "lc_stated": true,
+   "lc_note": "total revenues -4.2% as reported, -4.0% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; 'Throughout 2021 Biogen repurchased approximately 6.0 million shares of the Company’s common stock for a total value of $1,800 million.'",
+   "next_print": "Q1 2022 print (late April)",
+   "eps_note": "GAAP diluted EPS $2.50 against $2.32; the company's non-GAAP $3.39 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'Fourth quarter 2021 GAAP and Non-GAAP cost of sales includes approximately $164 million in charges associated with inventory and purchase commitments in excess of forecasted demand related to ADUHELM.'",
+   "jv_name": "Anti-CD20 programs",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_gaap": 10.4,
+    "eps_normalized": 10.4,
+    "revenue_usd_b": 10.9817,
+    "diluted_shares_m": 149.6,
+    "pretax_margin": 15.89,
+    "pretax_margin_note": "FY21 income before taxes $1,745.2M / total revenues $10,981.7M (Q4 2021 release)",
+    "gross_margin": 76.15,
+    "sales_growth": -18.3,
+    "product_pct": -17.3,
+    "jv_pct": -16.1,
+    "groups": [
+     [
+      "TECFIDERA and VUMERITY",
+      2.3623,
+      -39.5
+     ],
+     [
+      "TYSABRI",
+      2.0631,
+      6.0
+     ],
+     [
+      "SPINRAZA",
+      1.9051,
+      -7.2
+     ],
+     [
+      "Anti-CD20 programs",
+      1.6585,
+      -16.1
+     ],
+     [
+      "AVONEX and PLEGRIDY",
+      1.5661,
+      -16.6
+     ],
+     [
+      "Biosimilars",
+      0.8311,
+      4.4
+     ],
+     [
+      "Other revenues",
+      0.4763,
+      -38.5
+     ],
+     [
+      "Other products",
+      0.1192,
+      3.4
+     ]
+    ],
+    "groups_basis": "FY21 revenues by product and source (Q4 2021 release)",
+    "tax_rate": 0.0301,
+    "tax_note": "FY21 income taxes $52.5M / pre-tax $1,745.2M",
+    "one_off_test": {
+     "net_income_m": 1556.1,
+     "one_offs_m": 1435.7,
+     "tax_items_m": 0.0,
+     "one_offs_after_tax_m": 1102.7,
+     "reported_over_without": 0.585,
+     "items": [
+      [
+       "impairment charges",
+       629.3
+      ],
+      [
+       "acquired in-process research and development",
+       18.0
+      ],
+      [
+       "(gain) loss on fair value remeasurement of contingent consideration",
+       -50.7
+      ],
+      [
+       "(gain) loss on equity security investments",
+       821.3
+      ],
+      [
+       "premium paid on debt exchange or early debt redemption",
+       9.5
+      ],
+      [
+       "other",
+       8.3
+      ]
+     ],
+     "distorted": false,
+     "wider_after_tax_m": 1447.6,
+     "wider_reported_over_without": 0.518,
+     "wider_note": "with $285M of payments to collaboration partners and $164M of ADUHELM inventory charges, which the company's own table leaves in, read as one-offs too"
+    },
+    "normalization_note": "FY21 $10.40 GAAP diluted EPS from the Q4 2021 release (its listed one-off items are $1,102.7M net after tax against net income of $1,556.1M, below the one-off test's line: kept; the company's non-GAAP $19.22 also removes the amortization of acquired intangible assets, which recurs: shown only)"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-05-03",
+   "source": "BI102",
+   "release": "May 3",
+   "release_time": "8-K accepted 2022-05-03 07:11 ET, before the open",
+   "period_end": "2022-03-31",
+   "raw": {
+    "rev_m": 2531.8,
+    "rev_prior_m": 2694.0,
+    "product_m": 2066.3,
+    "product_prior_m": 2211.7,
+    "cos_m": 753.9,
+    "cos_prior_m": 478.1,
+    "pretax_m": 347.4,
+    "pretax_prior_m": 467.0,
+    "jv_m": 399.4,
+    "jv_prior_m": 389.0,
+    "fx_m": null,
+    "diluted_shares_m": 147.6,
+    "cc_pct": -4.7
+   },
+   "sales_b": 2.532,
+   "sales_pct": -6.0,
+   "product_pct": -6.6,
+   "jv_pct": 2.7,
+   "mix_note": "product revenues $2,066.3M -6.6% (TECFIDERA and VUMERITY $537.9M -2.7%, AVONEX and PLEGRIDY $309.6M -22.7%, TYSABRI $520.8M +3.5%, SPINRAZA $472.5M -9.2%, biosimilars $194.3M -5.3%), revenues from anti-CD20 therapeutic programs $399.4M +2.7% (RITUXAN and GAZYVA $147.1M, OCREVUS royalties $252.3M)",
+   "gross_margin": 63.51,
+   "gross_margin_bp": -1486.9,
+   "pretax_margin": 13.72,
+   "pretax_margin_bp": -361.3,
+   "eps_q": 2.06,
+   "eps_q_prior": 2.69,
+   "diluted_shares_m": 147.6,
+   "lc_pct": -4.7,
+   "lc_stated": true,
+   "lc_note": "total revenues -6.0% as reported, -4.7% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; 'No shares were repurchased in the first quarter of 2022.'",
+   "next_print": "Q2 2022 print (late July)",
+   "eps_note": "GAAP diluted EPS $2.06 against $2.69; the company's non-GAAP $3.62 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'Non-GAAP diluted EPS $3.62; EPS negatively impacted by $0.76 due to ADUHELM inventory write-offs'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-20",
+   "source": "BI103",
+   "release": "Jul 20",
+   "release_time": "8-K accepted 2022-07-20 07:04 ET, before the open",
+   "period_end": "2022-06-30",
+   "raw": {
+    "rev_m": 2589.1,
+    "rev_prior_m": 2775.0,
+    "product_m": 2054.9,
+    "product_prior_m": 2236.0,
+    "cos_m": 484.0,
+    "cos_prior_m": 459.7,
+    "pretax_m": 1269.5,
+    "pretax_prior_m": 582.1,
+    "jv_m": 436.3,
+    "jv_prior_m": 440.0,
+    "fx_m": null,
+    "diluted_shares_m": 146.2,
+    "cc_pct": -5.0
+   },
+   "sales_b": 2.589,
+   "sales_pct": -6.7,
+   "product_pct": -8.1,
+   "jv_pct": -0.8,
+   "mix_note": "product revenues $2,054.9M -8.1% (TECFIDERA and VUMERITY $534.7M -7.6%, AVONEX and PLEGRIDY $350.2M -12.5%, TYSABRI $516.2M -1.5%, SPINRAZA $431.1M -13.7%, biosimilars $194.4M -4.0%), revenues from anti-CD20 therapeutic programs $436.3M -0.8% (RITUXAN and GAZYVA $144.4M, OCREVUS royalties $291.9M)",
+   "gross_margin": 76.45,
+   "gross_margin_bp": -299.4,
+   "pretax_margin": 49.03,
+   "pretax_margin_bp": 2805.6,
+   "eps_q": 7.24,
+   "eps_q_prior": 2.99,
+   "diluted_shares_m": 146.2,
+   "lc_pct": -5.0,
+   "lc_stated": true,
+   "lc_note": "total revenues -6.7% as reported, -5.0% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; 'In the second quarter of 2022 Biogen repurchased approximately 2.4 million shares of the Company's common stock for a total value of $500 million.'",
+   "next_print": "Q3 2022 print (late October)",
+   "eps_note": "GAAP diluted EPS $7.24 against $2.99; the company's non-GAAP $5.25 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'Second quarter GAAP other income was $429 million, primarily driven by an approximately $1.5 billion gain on the sale of our equity stake in the Samsung Bioepis Joint Venture, partially offset by net unrealized losses on strategic equity investments of $77 million, net interest expense of $53 million, and $900 million, plus estimated fees and expenses, related to an agreement in principle to resolve previously disclosed qui tam litigation relating to conduct prior to 2015.'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-25",
+   "source": "BI104",
+   "release": "Oct 25",
+   "release_time": "8-K accepted 2022-10-25 07:08 ET, before the open",
+   "period_end": "2022-09-30",
+   "raw": {
+    "rev_m": 2508.5,
+    "rev_prior_m": 2778.9,
+    "product_m": 1962.1,
+    "product_prior_m": 2205.7,
+    "cos_m": 469.5,
+    "cos_prior_m": 511.8,
+    "pretax_m": 1371.1,
+    "pretax_prior_m": 291.1,
+    "jv_m": 416.9,
+    "jv_prior_m": 415.4,
+    "fx_m": null,
+    "diluted_shares_m": 144.8,
+    "cc_pct": -7.7
+   },
+   "sales_b": 2.509,
+   "sales_pct": -9.7,
+   "product_pct": -11.0,
+   "jv_pct": 0.4,
+   "mix_note": "product revenues $1,962.1M -11.0% (TECFIDERA and VUMERITY $476.8M -23.0%, AVONEX and PLEGRIDY $336.0M -13.3%, TYSABRI $505.5M -3.3%, SPINRAZA $431.1M -2.9%, biosimilars $187.6M -7.5%), revenues from anti-CD20 therapeutic programs $416.9M +0.4% (RITUXAN and GAZYVA $135.8M, OCREVUS royalties $281.1M)",
+   "gross_margin": 76.07,
+   "gross_margin_bp": -72.5,
+   "pretax_margin": 54.66,
+   "pretax_margin_bp": 4418.3,
+   "eps_q": 7.84,
+   "eps_q_prior": 2.22,
+   "diluted_shares_m": 144.8,
+   "lc_pct": -7.7,
+   "lc_stated": true,
+   "lc_note": "total revenues -9.7% as reported, -7.7% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; 'In the third quarter of 2022 Biogen repurchased approximately 1.2 million shares of the Company's common stock for a total value of $250 million.'",
+   "next_print": "Q4 2022 print (early February)",
+   "eps_note": "GAAP diluted EPS $7.84 against $2.22; the company's non-GAAP $4.77 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'Third quarter GAAP gain of $504 million resulted from Biogen’s sale of its building at 125 Broadway as part of an initiative to optimize its office footprint in Cambridge, MA to align with reduced space requirements under hybrid work models.'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-15",
+   "source": "BI105",
+   "release": "Feb 15",
+   "release_time": "8-K accepted 2023-02-15 07:03 ET, before the open",
+   "period_end": "2022-12-31",
+   "raw": {
+    "rev_m": 2544.0,
+    "rev_prior_m": 2733.8,
+    "product_m": 1904.5,
+    "product_prior_m": 2193.5,
+    "cos_m": 570.9,
+    "cos_prior_m": 660.1,
+    "pretax_m": 603.8,
+    "pretax_prior_m": 405.0,
+    "jv_m": 447.9,
+    "jv_prior_m": 414.1,
+    "fx_m": null,
+    "diluted_shares_m": 145.2,
+    "cc_pct": -4.0
+   },
+   "sales_b": 2.544,
+   "sales_pct": -6.9,
+   "product_pct": -13.2,
+   "jv_pct": 8.2,
+   "mix_note": "product revenues $1,904.5M -13.2% (TECFIDERA and VUMERITY $447.9M -26.7%, AVONEX and PLEGRIDY $309.6M -18.0%, TYSABRI $488.4M -4.7%, SPINRAZA $458.8M +4.1%, biosimilars $174.8M -20.9%), revenues from anti-CD20 therapeutic programs $447.9M +8.2% (RITUXAN and GAZYVA $136.8M, OCREVUS royalties $311.1M)",
+   "gross_margin": 70.02,
+   "gross_margin_bp": 11.7,
+   "pretax_margin": 23.73,
+   "pretax_margin_bp": 892.0,
+   "eps_q": 3.79,
+   "eps_q_prior": 2.5,
+   "diluted_shares_m": 145.2,
+   "lc_pct": -4.0,
+   "lc_stated": true,
+   "lc_note": "total revenues -6.9% as reported, -4.0% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; 'Throughout 2022 Biogen repurchased approximately 3.6 million shares of the Company's common stock for a total value of $750 million.'",
+   "next_print": "Q1 2023 print (late April)",
+   "eps_note": "GAAP diluted EPS $3.79 against $2.50; the company's non-GAAP $4.05 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'In the fourth quarter of 2022, Biogen discontinued further development of vixotrigine (BIIB074) for the treatment of neuropathic pain, resulting in a GAAP impairment charge of approximately $120 million.' 'In addition, this decision resulted in a GAAP pre-tax gain of approximately $195 million due to an adjustment to the value of contingent consideration obligations related to vixotrigine.'",
+   "jv_name": "Anti-CD20 programs",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_gaap": 20.87,
+    "eps_normalized": 20.87,
+    "revenue_usd_b": 10.1734,
+    "diluted_shares_m": 146.0,
+    "pretax_margin": 35.31,
+    "pretax_margin_note": "FY22 income before taxes $3,591.8M / total revenues $10,173.4M (Q4 2022 release)",
+    "gross_margin": 71.48,
+    "sales_growth": -7.4,
+    "product_pct": -9.7,
+    "jv_pct": 2.5,
+    "groups": [
+     [
+      "TYSABRI",
+      2.0309,
+      -1.6
+     ],
+     [
+      "TECFIDERA and VUMERITY",
+      1.9973,
+      -15.5
+     ],
+     [
+      "SPINRAZA",
+      1.7935,
+      -5.9
+     ],
+     [
+      "Anti-CD20 programs",
+      1.7005,
+      2.5
+     ],
+     [
+      "AVONEX and PLEGRIDY",
+      1.3054,
+      -16.6
+     ],
+     [
+      "Biosimilars",
+      0.7511,
+      -9.6
+     ],
+     [
+      "Other revenues",
+      0.4851,
+      1.8
+     ],
+     [
+      "Other products",
+      0.1096,
+      -8.1
+     ]
+    ],
+    "groups_basis": "FY22 revenues by product and source (Q4 2022 release)",
+    "tax_rate": 0.1762,
+    "tax_note": "FY22 income taxes $632.8M / pre-tax $3,591.8M",
+    "one_off_test": {
+     "net_income_m": 3046.9,
+     "one_offs_m": -779.4,
+     "tax_items_m": 0.0,
+     "one_offs_after_tax_m": -662.8,
+     "reported_over_without": 1.278,
+     "items": [
+      [
+       "impairment charges",
+       119.6
+      ],
+      [
+       "restructuring charges",
+       131.1
+      ],
+      [
+       "(gain) loss on fair value remeasurement of contingent consideration",
+       -209.1
+      ],
+      [
+       "(gain) loss on equity security investments",
+       264.6
+      ],
+      [
+       "gain on sale of equity interest in Samsung Bioepis",
+       -1505.3
+      ],
+      [
+       "litigation settlement agreement and settled fees",
+       917.0
+      ],
+      [
+       "(gain) on sale of building",
+       -503.7
+      ],
+      [
+       "premium paid on debt exchange or early debt redemption",
+       2.2
+      ],
+      [
+       "other",
+       4.2
+      ]
+     ],
+     "distorted": false,
+     "gains_alone_after_tax_m": -1886.3,
+     "gains_alone_reported_over_without": 2.625,
+     "wider_note": "the year's gains alone, its one-off losses left in: more than double, so on that reading FY2022 would be out; the rule's earlier uses net the listed items"
+    },
+    "normalization_note": "FY22 $20.87 GAAP diluted EPS from the Q4 2022 release (its listed one-off items are a net gain of $662.8M after tax against net income of $3,046.9M, below the one-off test's line: kept; the company's non-GAAP $17.67 also removes the amortization of acquired intangible assets, which recurs: shown only)"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-25",
+   "source": "BI106",
+   "release": "Apr 25",
+   "release_time": "8-K accepted 2023-04-25 07:02 ET, before the open",
+   "period_end": "2023-03-31",
+   "raw": {
+    "rev_m": 2463.0,
+    "rev_prior_m": 2531.8,
+    "product_m": 1763.3,
+    "product_prior_m": 2066.3,
+    "cos_m": 662.8,
+    "cos_prior_m": 753.9,
+    "pretax_m": 438.3,
+    "pretax_prior_m": 347.4,
+    "jv_m": 399.5,
+    "jv_prior_m": 399.4,
+    "fx_m": null,
+    "diluted_shares_m": 145.2,
+    "cc_pct": -0.4
+   },
+   "sales_b": 2.463,
+   "sales_pct": -2.7,
+   "product_pct": -14.7,
+   "jv_pct": 0.0,
+   "mix_note": "product revenues $1,763.3M -14.7% (TECFIDERA and VUMERITY $382.7M -28.9%, AVONEX and PLEGRIDY $245.6M -20.7%, TYSABRI $472.8M -9.2%, SPINRAZA $443.3M -6.2%, biosimilars $192.4M -1.0%), revenues from anti-CD20 therapeutic programs $399.5M +0.0% (RITUXAN, GAZYVA and LUNSUMIO $112.5M, OCREVUS royalties $283.6M), the company's share of the LEQEMBI collaboration $(18.9)M",
+   "gross_margin": 62.41,
+   "gross_margin_bp": -110.3,
+   "pretax_margin": 17.8,
+   "pretax_margin_bp": 407.4,
+   "eps_q": 2.67,
+   "eps_q_prior": 2.06,
+   "diluted_shares_m": 145.2,
+   "lc_pct": -0.4,
+   "lc_stated": true,
+   "lc_note": "total revenues -2.7% as reported, -0.4% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; 'No shares of the Company’s common stock were repurchased in the first quarter of 2023.'",
+   "next_print": "Q2 2023 print (late July)",
+   "eps_note": "GAAP diluted EPS $2.67 against $2.06; the company's non-GAAP $3.40 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'First quarter 2023 GAAP and Non-GAAP cost of sales includes approximately $45 million of idle capacity charges.'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-25",
+   "source": "BI107",
+   "release": "Jul 25",
+   "release_time": "8-K accepted 2023-07-25 07:03 ET, before the open",
+   "period_end": "2023-06-30",
+   "raw": {
+    "rev_m": 2456.0,
+    "rev_prior_m": 2589.1,
+    "product_m": 1845.8,
+    "product_prior_m": 2054.9,
+    "cos_m": 592.7,
+    "cos_prior_m": 484.0,
+    "pretax_m": 708.1,
+    "pretax_prior_m": 1269.5,
+    "jv_m": 433.4,
+    "jv_prior_m": 436.3,
+    "fx_m": null,
+    "diluted_shares_m": 145.5,
+    "cc_pct": -3.4
+   },
+   "sales_b": 2.456,
+   "sales_pct": -5.1,
+   "product_pct": -10.2,
+   "jv_pct": -0.7,
+   "mix_note": "product revenues $1,845.8M -10.2% (TECFIDERA and VUMERITY $400.4M -25.1%, AVONEX and PLEGRIDY $302.4M -13.6%, TYSABRI $483.1M -6.4%, SPINRAZA $437.1M +1.4%, biosimilars $195.1M +0.4%), revenues from anti-CD20 therapeutic programs $433.4M -0.7% (RITUXAN, GAZYVA and LUNSUMIO $103.6M, OCREVUS royalties $325.5M), the company's share of the LEQEMBI collaboration $(20.7)M",
+   "gross_margin": 67.89,
+   "gross_margin_bp": -855.7,
+   "pretax_margin": 28.83,
+   "pretax_margin_bp": -2020.1,
+   "eps_q": 4.07,
+   "eps_q_prior": 7.24,
+   "diluted_shares_m": 145.5,
+   "lc_pct": -3.4,
+   "lc_stated": true,
+   "lc_note": "total revenues -5.1% as reported, -3.4% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; 'No shares of the Company’s common stock were repurchased in the second quarter of 2023.'",
+   "next_print": "Q3 2023 print (late October)",
+   "eps_note": "GAAP diluted EPS $4.07 against $7.24; the company's non-GAAP $4.02 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'Second quarter 2023 GAAP other income was $121 million, primarily driven by net unrealized gains on strategic equity investments of $107 million.'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-11-08",
+   "source": "BI108",
+   "release": "Nov 8",
+   "release_time": "8-K accepted 2023-11-08 07:02 ET, before the open",
+   "period_end": "2023-09-30",
+   "raw": {
+    "rev_m": 2530.3,
+    "rev_prior_m": 2508.5,
+    "product_m": 1805.2,
+    "product_prior_m": 1962.1,
+    "cos_m": 659.6,
+    "cos_prior_m": 469.5,
+    "pretax_m": -141.2,
+    "pretax_prior_m": 1371.1,
+    "jv_m": 420.9,
+    "jv_prior_m": 416.9,
+    "fx_m": null,
+    "diluted_shares_m": 144.8,
+    "cc_pct": 2.9
+   },
+   "sales_b": 2.53,
+   "sales_pct": 0.9,
+   "product_pct": -8.0,
+   "jv_pct": 1.0,
+   "mix_note": "product revenues $1,805.2M -8.0% (TECFIDERA and VUMERITY $405.0M -15.1%, AVONEX and PLEGRIDY $277.7M -17.4%, TYSABRI $456.3M -9.7%, SPINRAZA $448.2M +4.0%, biosimilars $194.3M +3.6%), revenues from anti-CD20 therapeutic programs $420.9M +1.0% (RITUXAN, GAZYVA and LUNSUMIO $98.9M, OCREVUS royalties $319.1M)",
+   "gross_margin": 63.46,
+   "gross_margin_bp": -1261.0,
+   "pretax_margin": -5.58,
+   "pretax_margin_bp": -6023.9,
+   "eps_q": -0.47,
+   "eps_q_prior": 7.84,
+   "diluted_shares_m": 144.8,
+   "lc_pct": 2.9,
+   "lc_stated": true,
+   "lc_note": "total revenues +0.9% as reported, +2.9% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; 'No shares of the Company’s common stock were repurchased in the third quarter of 2023.'",
+   "next_print": "Q4 2023 print (early February)",
+   "eps_note": "GAAP diluted EPS $(0.47) against $7.84; the company's non-GAAP $4.36 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'The increase in GAAP R&D and SG&A expense in the third quarter of 2023, as compared to the third quarter of 2022, of approximately $187 million and $225 million, respectively, was primarily due to acquisition related charges incurred in connection with our recent acquisition of Reata, including of stock-based compensation expense associated with the accelerated vesting of stock options previously granted to Reata employees.' 'Third quarter 2023 GAAP other expense was $300 million, primarily driven by net unrealized loss on strategic equity investments of $302 million.'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-02-13",
+   "source": "BI109",
+   "release": "Feb 13",
+   "release_time": "8-K accepted 2024-02-13 07:07 ET, before the open",
+   "period_end": "2023-12-31",
+   "raw": {
+    "rev_m": 2386.3,
+    "rev_prior_m": 2544.0,
+    "product_m": 1832.4,
+    "product_prior_m": 1904.5,
+    "cos_m": 618.3,
+    "cos_prior_m": 570.9,
+    "pretax_m": 291.6,
+    "pretax_prior_m": 603.8,
+    "jv_m": 435.8,
+    "jv_prior_m": 447.9,
+    "fx_m": null,
+    "diluted_shares_m": 145.7,
+    "cc_pct": -4.9
+   },
+   "sales_b": 2.386,
+   "sales_pct": -6.2,
+   "product_pct": -3.8,
+   "jv_pct": -2.7,
+   "mix_note": "product revenues $1,832.4M -3.8% (TECFIDERA and VUMERITY $400.7M -10.5%, AVONEX and PLEGRIDY $280.0M -9.6%, TYSABRI $464.7M -4.9%, SPINRAZA $412.6M -10.1%, SKYCLARYS $55.9M new, biosimilars $188.2M +7.7%), revenues from anti-CD20 therapeutic programs $435.8M -2.7% (RITUXAN, GAZYVA and LUNSUMIO $94.4M, OCREVUS royalties $338.0M)",
+   "gross_margin": 66.26,
+   "gross_margin_bp": -376.6,
+   "pretax_margin": 12.22,
+   "pretax_margin_bp": -1151.5,
+   "eps_q": 1.71,
+   "eps_q_prior": 3.79,
+   "diluted_shares_m": 145.7,
+   "lc_pct": -4.9,
+   "lc_stated": true,
+   "lc_note": "total revenues -6.2% as reported, -4.9% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; 'No shares of the Company’s common stock were repurchased in the fourth quarter of 2023.'",
+   "next_print": "Q1 2024 print (late April)",
+   "eps_note": "GAAP diluted EPS $1.71 against $3.79; the company's non-GAAP $2.95 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'GAAP and Non-GAAP diluted EPS negatively impacted by $0.35 related to previously disclosed closeout costs for ADUHELM'",
+   "jv_name": "Anti-CD20 programs",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_gaap": 7.97,
+    "eps_normalized": 7.97,
+    "revenue_usd_b": 9.8356,
+    "diluted_shares_m": 145.6,
+    "pretax_margin": 13.18,
+    "pretax_margin_note": "FY23 income before taxes $1,296.8M / total revenues $9,835.6M (Q4 2023 release)",
+    "gross_margin": 65.04,
+    "sales_growth": -3.3,
+    "product_pct": -9.3,
+    "jv_pct": -0.6,
+    "groups": [
+     [
+      "TYSABRI",
+      1.8769,
+      -7.6
+     ],
+     [
+      "SPINRAZA",
+      1.7412,
+      -2.9
+     ],
+     [
+      "Anti-CD20 programs",
+      1.6896,
+      -0.6
+     ],
+     [
+      "TECFIDERA and VUMERITY",
+      1.5888,
+      -20.5
+     ],
+     [
+      "AVONEX and PLEGRIDY",
+      1.1057,
+      -15.3
+     ],
+     [
+      "Other revenues",
+      0.8993,
+      85.4
+     ],
+     [
+      "Biosimilars",
+      0.77,
+      2.5
+     ],
+     [
+      "Other products",
+      0.1641,
+      49.7
+     ]
+    ],
+    "groups_basis": "FY23 revenues by product and source (Q4 2023 release)",
+    "tax_rate": 0.1043,
+    "tax_note": "FY23 income taxes $135.3M / pre-tax $1,296.8M",
+    "one_off_test": {
+     "net_income_m": 1161.1,
+     "one_offs_m": 1025.0,
+     "tax_items_m": 0.0,
+     "one_offs_after_tax_m": 818.3,
+     "reported_over_without": 0.587,
+     "items": [
+      [
+       "amortization of Reata inventory step-up",
+       31.5
+      ],
+      [
+       "acceleration of share-based compensation expense and related taxes",
+       393.4
+      ],
+      [
+       "acquisition-related transaction and integration costs",
+       35.0
+      ],
+      [
+       "restructuring charges and other cost saving initiatives",
+       247.7
+      ],
+      [
+       "(gain) loss on equity security investments",
+       274.2
+      ],
+      [
+       "(gain) loss on sale of equity interest in Samsung Bioepis and other investments",
+       15.2
+      ],
+      [
+       "other",
+       28.0
+      ]
+     ],
+     "distorted": false
+    },
+    "normalization_note": "FY23 $7.97 GAAP diluted EPS from the Q4 2023 release (its listed one-off items are $818.3M net after tax against net income of $1,161.1M, below the one-off test's line: kept; the company's non-GAAP $14.72 also removes the amortization of acquired intangible assets, which recurs: shown only)"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-24",
+   "source": "BI110",
+   "release": "Apr 24",
+   "release_time": "8-K accepted 2024-04-24 07:02 ET, before the open",
+   "period_end": "2024-03-31",
+   "raw": {
+    "rev_m": 2290.5,
+    "rev_prior_m": 2463.0,
+    "product_m": 1711.9,
+    "product_prior_m": 1763.3,
+    "cos_m": 542.2,
+    "cos_prior_m": 662.8,
+    "pretax_m": 464.8,
+    "pretax_prior_m": 438.3,
+    "jv_m": 394.0,
+    "jv_prior_m": 399.5,
+    "fx_m": null,
+    "diluted_shares_m": 145.9,
+    "cc_pct": -7.0
+   },
+   "sales_b": 2.291,
+   "sales_pct": -7.0,
+   "product_pct": -2.9,
+   "jv_pct": -1.4,
+   "mix_note": "product revenues $1,711.9M -2.9% (TECFIDERA and VUMERITY $381.8M -0.2%, AVONEX and PLEGRIDY $243.6M -0.8%, TYSABRI $431.3M -8.8%, SPINRAZA $341.3M -23.0%, SKYCLARYS $78.0M new, biosimilars $196.9M +2.3%), revenues from anti-CD20 therapeutic programs $394.0M -1.4% (RITUXAN, GAZYVA and LUNSUMIO $87.1M, OCREVUS royalties $302.7M)",
+   "gross_margin": 68.33,
+   "gross_margin_bp": 591.6,
+   "pretax_margin": 20.29,
+   "pretax_margin_bp": 249.7,
+   "eps_q": 2.7,
+   "eps_q_prior": 2.67,
+   "diluted_shares_m": 145.9,
+   "lc_pct": -7.0,
+   "lc_stated": true,
+   "lc_note": "total revenues -7.0% as reported, -7.0% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; 'No shares of the Company’s common stock were repurchased in the first quarter of 2024.'",
+   "next_print": "Q2 2024 print (late July)",
+   "eps_note": "GAAP diluted EPS $2.70 against $2.67; the company's non-GAAP $3.67 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'There were no idle capacity charges in the first quarter of 2024.' 'First quarter 2024 GAAP other expense was $94 million, primarily driven by net interest expense and net unrealized losses on strategic equity investments of $31 million.'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-08-01",
+   "source": "BI111",
+   "release": "Aug 1",
+   "release_time": "8-K accepted 2024-08-01 06:55 ET, before the open",
+   "period_end": "2024-06-30",
+   "raw": {
+    "rev_m": 2464.9,
+    "rev_prior_m": 2456.0,
+    "product_m": 1899.6,
+    "product_prior_m": 1845.8,
+    "cos_m": 546.0,
+    "cos_prior_m": 592.7,
+    "pretax_m": 698.7,
+    "pretax_prior_m": 708.1,
+    "jv_m": 444.5,
+    "jv_prior_m": 433.4,
+    "fx_m": null,
+    "diluted_shares_m": 145.9,
+    "cc_pct": 0.9
+   },
+   "sales_b": 2.465,
+   "sales_pct": 0.4,
+   "product_pct": 2.9,
+   "jv_pct": 2.6,
+   "mix_note": "product revenues $1,899.6M +2.9% (TECFIDERA and VUMERITY $418.0M +4.4%, AVONEX and PLEGRIDY $250.9M -17.0%, TYSABRI $462.2M -4.3%, SPINRAZA $429.1M -1.8%, SKYCLARYS $100.0M new, ZURZUVAE $14.9M new, biosimilars $198.1M +1.5%), revenues from anti-CD20 therapeutic programs $444.5M +2.6% (RITUXAN, GAZYVA and LUNSUMIO $103.4M, OCREVUS royalties $336.3M)",
+   "gross_margin": 71.26,
+   "gross_margin_bp": 336.8,
+   "pretax_margin": 28.35,
+   "pretax_margin_bp": -48.5,
+   "eps_q": 4.0,
+   "eps_q_prior": 4.07,
+   "diluted_shares_m": 145.9,
+   "lc_pct": 0.9,
+   "lc_stated": true,
+   "lc_note": "total revenues +0.4% as reported, +0.9% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; 'No shares of the Company’s common stock were repurchased in the second quarter of 2024.'",
+   "next_print": "Q3 2024 print (late October)",
+   "eps_note": "GAAP diluted EPS $4.00 against $4.07; the company's non-GAAP $5.28 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'GAAP and Non-GAAP diluted EPS includes $0.52/share benefit from sale of one of Biogen's two priority review vouchers (PRV)'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-30",
+   "source": "BI112",
+   "release": "Oct 30",
+   "release_time": "8-K accepted 2024-10-30 06:55 ET, before the open",
+   "period_end": "2024-09-30",
+   "raw": {
+    "rev_m": 2465.8,
+    "rev_prior_m": 2530.3,
+    "product_m": 1769.4,
+    "product_prior_m": 1805.2,
+    "cos_m": 638.7,
+    "cos_prior_m": 659.6,
+    "pretax_m": 451.0,
+    "pretax_prior_m": -141.2,
+    "jv_m": 446.2,
+    "jv_prior_m": 420.9,
+    "fx_m": null,
+    "diluted_shares_m": 146.1,
+    "cc_pct": -2.8
+   },
+   "sales_b": 2.466,
+   "sales_pct": -2.5,
+   "product_pct": -2.0,
+   "jv_pct": 6.0,
+   "mix_note": "product revenues $1,769.4M -2.0% (TECFIDERA and VUMERITY $390.9M -3.5%, AVONEX and PLEGRIDY $237.5M -14.5%, TYSABRI $406.1M -11.0%, SPINRAZA $381.4M -14.9%, SKYCLARYS $102.3M new, ZURZUVAE $22.0M new, biosimilars $196.6M +1.2%), revenues from anti-CD20 therapeutic programs $446.2M +6.0% (RITUXAN, GAZYVA and LUNSUMIO $94.8M, OCREVUS royalties $346.8M)",
+   "gross_margin": 63.9,
+   "gross_margin_bp": 44.2,
+   "pretax_margin": 18.29,
+   "pretax_margin_bp": 2387.1,
+   "eps_q": 2.66,
+   "eps_q_prior": -0.47,
+   "diluted_shares_m": 146.1,
+   "lc_pct": -2.8,
+   "lc_stated": true,
+   "lc_note": "total revenues -2.5% as reported, -2.8% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; 'No shares of the Company’s common stock were repurchased in the third quarter of 2024.'",
+   "next_print": "Q4 2024 print (early February)",
+   "eps_note": "GAAP diluted EPS $2.66 against $(0.47); the company's non-GAAP $4.08 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'In the third quarter 2024 as compared to the third quarter of 2023, the decrease in GAAP SG&A expense of approximately $200 million was primarily due to approximately $196 million of equity-based compensation expense recognized in 2023 related to the acquisition of Reata and cost-reduction measures realized in 2024 in connection with the Company's Fit for Growth initiative.'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-02-12",
+   "source": "BI113",
+   "release": "Feb 12",
+   "release_time": "8-K accepted 2025-02-12 07:06 ET, before the open",
+   "period_end": "2024-12-31",
+   "raw": {
+    "rev_m": 2454.7,
+    "rev_prior_m": 2386.3,
+    "product_m": 1832.6,
+    "product_prior_m": 1832.4,
+    "cos_m": 583.5,
+    "cos_prior_m": 618.3,
+    "pretax_m": 291.5,
+    "pretax_prior_m": 291.6,
+    "jv_m": 465.2,
+    "jv_prior_m": 435.8,
+    "fx_m": null,
+    "diluted_shares_m": 146.1,
+    "cc_pct": 2.4
+   },
+   "sales_b": 2.455,
+   "sales_pct": 2.9,
+   "product_pct": 0.0,
+   "jv_pct": 6.7,
+   "mix_note": "product revenues $1,832.6M +0.0% (TECFIDERA and VUMERITY $404.4M +0.9%, AVONEX and PLEGRIDY $236.0M -15.7%, TYSABRI $415.4M -10.6%, SPINRAZA $421.4M +2.1%, SKYCLARYS $102.2M +82.8%, ZURZUVAE $22.9M +1331.2%, biosimilars $201.5M +7.1%), revenues from anti-CD20 therapeutic programs $465.2M +6.7% (RITUXAN, GAZYVA and LUNSUMIO $106.7M, OCREVUS royalties $353.7M), the company's share of the LEQEMBI collaboration $26.7M against $1.6M",
+   "gross_margin": 68.16,
+   "gross_margin_bp": 190.3,
+   "pretax_margin": 11.88,
+   "pretax_margin_bp": -34.5,
+   "eps_q": 1.83,
+   "eps_q_prior": 1.71,
+   "diluted_shares_m": 146.1,
+   "lc_pct": 2.4,
+   "lc_stated": true,
+   "lc_note": "total revenues +2.9% as reported, +2.4% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; the release reports no share repurchase",
+   "next_print": "Q1 2025 print (late April)",
+   "eps_note": "GAAP diluted EPS $1.83 against $1.71; the company's non-GAAP $3.44 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'Fourth quarter 2024 GAAP other expense was approximately $150 million and includes approximately $78 million of net losses on strategic equity investments and approximately $42 million of net interest expense.'",
+   "jv_name": "Anti-CD20 programs",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_gaap": 11.18,
+    "eps_normalized": 11.18,
+    "revenue_usd_b": 9.6759,
+    "diluted_shares_m": 145.9,
+    "pretax_margin": 19.7,
+    "pretax_margin_note": "FY24 income before taxes $1,906.0M / total revenues $9,675.9M (Q4 2024 release)",
+    "gross_margin": 67.97,
+    "sales_growth": -1.6,
+    "product_pct": -0.5,
+    "jv_pct": 3.6,
+    "groups": [
+     [
+      "Anti-CD20 programs",
+      1.7499,
+      3.6
+     ],
+     [
+      "TYSABRI",
+      1.715,
+      -8.6
+     ],
+     [
+      "TECFIDERA and VUMERITY",
+      1.5951,
+      0.4
+     ],
+     [
+      "SPINRAZA",
+      1.5732,
+      -9.6
+     ],
+     [
+      "AVONEX and PLEGRIDY",
+      0.968,
+      -12.5
+     ],
+     [
+      "Biosimilars",
+      0.7931,
+      3.0
+     ],
+     [
+      "Other revenues",
+      0.7125,
+      -20.8
+     ],
+     [
+      "SKYCLARYS",
+      0.3825,
+      584.3
+     ],
+     [
+      "Other products",
+      0.1866,
+      72.5
+     ]
+    ],
+    "groups_basis": "FY24 revenues by product and source (Q4 2024 release)",
+    "tax_rate": 0.1437,
+    "tax_note": "FY24 income taxes $273.8M / pre-tax $1,906.0M",
+    "one_off_test": {
+     "net_income_m": 1632.2,
+     "one_offs_m": 568.3,
+     "tax_items_m": 0.0,
+     "one_offs_after_tax_m": 481.9,
+     "reported_over_without": 0.772,
+     "items": [
+      [
+       "amortization of Reata inventory fair value step-up",
+       220.7
+      ],
+      [
+       "acceleration of share-based compensation expense and related taxes",
+       56.4
+      ],
+      [
+       "impairment charges",
+       60.2
+      ],
+      [
+       "acquisition-related transaction and integration costs",
+       20.3
+      ],
+      [
+       "restructuring charges and other cost saving initiatives",
+       75.0
+      ],
+      [
+       "(gain) loss on fair value remeasurement of contingent consideration",
+       27.7
+      ],
+      [
+       "(gain) loss on equity security investments",
+       100.4
+      ],
+      [
+       "other",
+       7.6
+      ]
+     ],
+     "distorted": false
+    },
+    "normalization_note": "FY24 $11.18 GAAP diluted EPS from the Q4 2024 release (its listed one-off items are $481.9M net after tax against net income of $1,632.2M, below the one-off test's line: kept; the company's non-GAAP $16.47 also removes the amortization of acquired intangible assets, which recurs: shown only)"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-05-01",
+   "source": "BI114",
+   "release": "May 1",
+   "release_time": "8-K accepted 2025-05-01 06:52 ET, before the open",
+   "period_end": "2025-03-31",
+   "raw": {
+    "rev_m": 2431.0,
+    "rev_prior_m": 2290.5,
+    "product_m": 1726.5,
+    "product_prior_m": 1711.9,
+    "cos_m": 629.3,
+    "cos_prior_m": 542.2,
+    "pretax_m": 311.2,
+    "pretax_prior_m": 464.8,
+    "jv_m": 378.2,
+    "jv_prior_m": 394.0,
+    "fx_m": null,
+    "diluted_shares_m": 146.6,
+    "cc_pct": 7.6
+   },
+   "sales_b": 2.431,
+   "sales_pct": 6.1,
+   "product_pct": 0.9,
+   "jv_pct": -4.0,
+   "mix_note": "product revenues $1,726.5M +0.9% (TECFIDERA and VUMERITY $344.9M -9.7%, AVONEX and PLEGRIDY $226.3M -7.1%, TYSABRI $381.5M -11.5%, SPINRAZA $423.9M +24.2%, SKYCLARYS $123.9M +58.8%, ZURZUVAE $27.7M +123.4%, biosimilars $180.8M -8.2%), revenues from anti-CD20 therapeutic programs $378.2M -4.0% (RITUXAN, GAZYVA and LUNSUMIO $83.7M, OCREVUS royalties $288.8M), the company's share of the LEQEMBI collaboration $33.0M against $2.8M",
+   "gross_margin": 63.55,
+   "gross_margin_bp": -477.7,
+   "pretax_margin": 12.8,
+   "pretax_margin_bp": -749.1,
+   "eps_q": 1.64,
+   "eps_q_prior": 2.7,
+   "diluted_shares_m": 146.6,
+   "lc_pct": 7.6,
+   "lc_stated": true,
+   "lc_note": "total revenues +6.1% as reported, +7.6% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; the release reports no share repurchase",
+   "next_print": "Q2 2025 print (late July)",
+   "eps_note": "GAAP diluted EPS $1.64 against $2.70; the company's non-GAAP $3.02 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'First quarter 2025 GAAP and Non-GAAP diluted EPS reflects the ~($0.95) impact from a $165 million upfront transaction payment to Stoke related to the collaboration agreement for zorevunersen in Dravet syndrome.'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-31",
+   "source": "BI115",
+   "release": "Jul 31",
+   "release_time": "8-K accepted 2025-07-31 06:13 ET, before the open",
+   "period_end": "2025-06-30",
+   "raw": {
+    "rev_m": 2645.5,
+    "rev_prior_m": 2464.9,
+    "product_m": 1878.7,
+    "product_prior_m": 1899.6,
+    "cos_m": 605.0,
+    "cos_prior_m": 546.0,
+    "pretax_m": 744.0,
+    "pretax_prior_m": 698.7,
+    "jv_m": 467.3,
+    "jv_prior_m": 444.5,
+    "fx_m": null,
+    "diluted_shares_m": 146.7,
+    "cc_pct": 7.5
+   },
+   "sales_b": 2.646,
+   "sales_pct": 7.3,
+   "product_pct": -1.1,
+   "jv_pct": 5.1,
+   "mix_note": "product revenues $1,878.7M -1.1% (TECFIDERA and VUMERITY $405.9M -2.9%, AVONEX and PLEGRIDY $246.7M -1.7%, TYSABRI $454.6M -1.6%, SPINRAZA $392.7M -8.5%, SKYCLARYS $130.3M +30.3%, ZURZUVAE $46.4M +211.4%, biosimilars $181.7M -8.3%), revenues from anti-CD20 therapeutic programs $467.3M +5.1% (RITUXAN, GAZYVA and LUNSUMIO $107.7M, OCREVUS royalties $353.8M), the company's share of the LEQEMBI collaboration $54.9M against $11.8M",
+   "gross_margin": 67.8,
+   "gross_margin_bp": -346.0,
+   "pretax_margin": 28.12,
+   "pretax_margin_bp": -22.3,
+   "eps_q": 4.33,
+   "eps_q_prior": 4.0,
+   "diluted_shares_m": 146.7,
+   "lc_pct": 7.5,
+   "lc_stated": true,
+   "lc_note": "total revenues +7.3% as reported, +7.5% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; the release reports no share repurchase",
+   "next_print": "Q3 2025 print (late October)",
+   "eps_note": "GAAP diluted EPS $4.33 against $4.00; the company's non-GAAP $5.47 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'Second quarter 2025 GAAP and Non-GAAP diluted EPS reflects the approximately ($0.26) impact from $47 million of acquired IPR&D, upfront and milestone expense.'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-30",
+   "source": "BI116",
+   "release": "Oct 30",
+   "release_time": "8-K accepted 2025-10-30 06:13 ET, before the open",
+   "period_end": "2025-09-30",
+   "raw": {
+    "rev_m": 2534.7,
+    "rev_prior_m": 2465.8,
+    "product_m": 1846.9,
+    "product_prior_m": 1769.4,
+    "cos_m": 674.4,
+    "cos_prior_m": 638.7,
+    "pretax_m": 557.3,
+    "pretax_prior_m": 451.0,
+    "jv_m": 493.9,
+    "jv_prior_m": 446.2,
+    "fx_m": null,
+    "diluted_shares_m": 147.1,
+    "cc_pct": 1.9
+   },
+   "sales_b": 2.535,
+   "sales_pct": 2.8,
+   "product_pct": 4.4,
+   "jv_pct": 10.7,
+   "mix_note": "product revenues $1,846.9M +4.4% (TECFIDERA and VUMERITY $382.8M -2.1%, AVONEX and PLEGRIDY $246.9M +4.0%, TYSABRI $431.8M +6.3%, SPINRAZA $374.0M -1.9%, SKYCLARYS $132.9M +29.9%, ZURZUVAE $55.3M +151.4%, biosimilars $196.8M +0.1%), revenues from anti-CD20 therapeutic programs $493.9M +10.7% (RITUXAN, GAZYVA and LUNSUMIO $101.0M, OCREVUS royalties $386.4M), the company's share of the LEQEMBI collaboration $42.7M against $18.6M",
+   "gross_margin": 63.48,
+   "gross_margin_bp": -41.8,
+   "pretax_margin": 21.99,
+   "pretax_margin_bp": 369.7,
+   "eps_q": 3.17,
+   "eps_q_prior": 2.66,
+   "diluted_shares_m": 147.1,
+   "lc_pct": 1.9,
+   "lc_stated": true,
+   "lc_note": "total revenues +2.8% as reported, +1.9% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; the release reports no share repurchase",
+   "next_print": "Q4 2025 print (early February)",
+   "eps_note": "GAAP diluted EPS $3.17 against $2.66; the company's non-GAAP $4.81 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'The increase in third quarter 2025 GAAP cost of sales as a percentage of total revenue was driven primarily by a pre-tax charge related to a judgment on Genentech’s claim for past royalties and interest on sales of TYSABRI, partially offset by favorable product mix, particularly the year-over-year decrease in contract manufacturing revenue.'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-06",
+   "source": "BI117",
+   "release": "Feb 6",
+   "release_time": "8-K accepted 2026-02-06 06:55 ET, before the open",
+   "period_end": "2025-12-31",
+   "raw": {
+    "rev_m": 2279.4,
+    "rev_prior_m": 2454.7,
+    "product_m": 1667.3,
+    "product_prior_m": 1832.6,
+    "cos_m": 495.5,
+    "cos_prior_m": 583.5,
+    "pretax_m": -56.0,
+    "pretax_prior_m": 291.5,
+    "jv_m": 521.2,
+    "jv_prior_m": 465.2,
+    "fx_m": null,
+    "diluted_shares_m": 146.7,
+    "cc_pct": -7.2
+   },
+   "sales_b": 2.279,
+   "sales_pct": -7.1,
+   "product_pct": -9.0,
+   "jv_pct": 12.0,
+   "mix_note": "product revenues $1,667.3M -9.0% (TECFIDERA and VUMERITY $292.9M -27.6%, AVONEX and PLEGRIDY $225.7M -4.4%, TYSABRI $397.5M -4.3%, SPINRAZA $356.2M -15.5%, SKYCLARYS $133.4M +30.5%, ZURZUVAE $65.7M +186.9%, biosimilars $169.8M -15.7%), revenues from anti-CD20 therapeutic programs $521.2M +12.0% (RITUXAN, GAZYVA and LUNSUMIO $127.8M, OCREVUS royalties $385.9M), the company's share of the LEQEMBI collaboration $47.1M against $26.7M",
+   "gross_margin": 70.28,
+   "gross_margin_bp": 212.1,
+   "pretax_margin": -2.46,
+   "pretax_margin_bp": -1433.2,
+   "eps_q": -0.33,
+   "eps_q_prior": 1.83,
+   "diluted_shares_m": 146.7,
+   "lc_pct": -7.2,
+   "lc_stated": true,
+   "lc_note": "total revenues -7.1% as reported, -7.2% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; the release reports no share repurchase",
+   "next_print": "Q1 2026 print (late April)",
+   "eps_note": "GAAP diluted EPS $(0.33) against $1.83; the company's non-GAAP $1.99 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'Fourth quarter 2025 GAAP and Non-GAAP acquired IPR&D, upfront and milestone expense was approximately $222 million.' 'Fourth quarter 2025 GAAP other expense was approximately $154 million and includes approximately $131 million related to litigation matters.'",
+   "jv_name": "Anti-CD20 programs",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_gaap": 8.79,
+    "eps_normalized": 8.79,
+    "revenue_usd_b": 9.8906,
+    "diluted_shares_m": 147.1,
+    "pretax_margin": 15.74,
+    "pretax_margin_note": "FY25 income before taxes $1,556.5M / total revenues $9,890.6M (Q4 2025 release)",
+    "gross_margin": 66.23,
+    "sales_growth": 2.2,
+    "product_pct": -1.3,
+    "jv_pct": 6.3,
+    "groups": [
+     [
+      "Anti-CD20 programs",
+      1.8606,
+      6.3
+     ],
+     [
+      "TYSABRI",
+      1.6654,
+      -2.9
+     ],
+     [
+      "SPINRAZA",
+      1.5468,
+      -1.7
+     ],
+     [
+      "TECFIDERA and VUMERITY",
+      1.4265,
+      -10.6
+     ],
+     [
+      "AVONEX and PLEGRIDY",
+      0.9456,
+      -2.3
+     ],
+     [
+      "Other revenues",
+      0.7329,
+      12.3
+     ],
+     [
+      "Biosimilars",
+      0.7291,
+      -8.1
+     ],
+     [
+      "SKYCLARYS",
+      0.5205,
+      36.1
+     ],
+     [
+      "Other products",
+      0.2855,
+      53.0
+     ],
+     [
+      "Alzheimer's collaboration",
+      0.1777,
+      196.7
+     ]
+    ],
+    "groups_basis": "FY25 revenues by product and source (Q4 2025 release)",
+    "tax_rate": 0.1694,
+    "tax_note": "FY25 income taxes $263.6M / pre-tax $1,556.5M",
+    "one_off_test": {
+     "net_income_m": 1292.9,
+     "one_offs_m": 645.4,
+     "tax_items_m": -11.5,
+     "one_offs_after_tax_m": 553.9,
+     "reported_over_without": 0.7,
+     "items": [
+      [
+       "litigation matters",
+       235.8
+      ],
+      [
+       "amortization of Reata inventory fair value step-up",
+       234.2
+      ],
+      [
+       "impairment of acquired intangible assets",
+       7.9
+      ],
+      [
+       "impairment of right-of-use asset",
+       52.9
+      ],
+      [
+       "acquisition-related transaction and integration costs",
+       5.9
+      ],
+      [
+       "restructuring charges and other cost saving initiatives",
+       78.6
+      ],
+      [
+       "(gain) loss on fair value remeasurement of contingent consideration",
+       33.6
+      ],
+      [
+       "(gain) loss on equity security investments",
+       19.7
+      ],
+      [
+       "U.S. tax reform",
+       -11.5
+      ],
+      [
+       "other",
+       -23.2
+      ]
+     ],
+     "distorted": false,
+     "wider_after_tax_m": 967.1,
+     "wider_reported_over_without": 0.572,
+     "wider_note": "with the $471.8M of acquired research, upfront and milestone expense, which the company's own table leaves in, read as a one-off too"
+    },
+    "normalization_note": "FY25 $8.79 GAAP diluted EPS from the Q4 2025 release (its listed one-off items are $553.9M net after tax against net income of $1,292.9M, below the one-off test's line: kept; the company's non-GAAP $15.28 also removes the amortization of acquired intangible assets, which recurs: shown only)"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-29",
+   "source": "BI118",
+   "release": "Apr 29",
+   "release_time": "8-K accepted 2026-04-29 06:05 ET, before the open",
+   "period_end": "2026-03-31",
+   "raw": {
+    "rev_m": 2477.8,
+    "rev_prior_m": 2431.0,
+    "product_m": 1752.3,
+    "product_prior_m": 1726.5,
+    "cos_m": 661.0,
+    "cos_prior_m": 629.3,
+    "pretax_m": 377.7,
+    "pretax_prior_m": 311.2,
+    "jv_m": 419.1,
+    "jv_prior_m": 378.2,
+    "fx_m": null,
+    "diluted_shares_m": 148.4,
+    "cc_pct": -1.6
+   },
+   "sales_b": 2.478,
+   "sales_pct": 1.9,
+   "product_pct": 1.5,
+   "jv_pct": 10.8,
+   "mix_note": "product revenues $1,752.3M +1.5% (TECFIDERA and VUMERITY $288.5M -16.4%, AVONEX and PLEGRIDY $227.5M +0.5%, TYSABRI $441.5M +15.7%, SPINRAZA $374.0M -11.8%, SKYCLARYS $150.7M +21.6%, ZURZUVAE $55.4M +100.0%, biosimilars $182.2M +0.8%), revenues from anti-CD20 therapeutic programs $419.1M +10.8% (RITUXAN, GAZYVA and LUNSUMIO $94.7M, OCREVUS royalties $317.2M), the company's share of the LEQEMBI collaboration $59.5M against $33.0M",
+   "gross_margin": 62.28,
+   "gross_margin_bp": -127.2,
+   "pretax_margin": 15.24,
+   "pretax_margin_bp": 244.2,
+   "eps_q": 2.15,
+   "eps_q_prior": 1.64,
+   "diluted_shares_m": 148.4,
+   "lc_pct": -1.6,
+   "lc_stated": true,
+   "lc_note": "total revenues +1.9% as reported, -1.6% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; the release reports no share repurchase",
+   "next_print": "Q2 2026 print (late July)",
+   "eps_note": "GAAP diluted EPS $2.15 against $1.64; the company's non-GAAP $3.57 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'Contract manufacturing, royalty and other revenue benefitted from the acceleration of manufacturing activity in the first quarter.'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-29",
+   "source": "BI119",
+   "release": "Jul 29",
+   "release_time": "8-K accepted 2026-07-29 06:10 ET, before the open",
+   "period_end": "2026-06-30",
+   "raw": {
+    "rev_m": 2736.0,
+    "rev_prior_m": 2645.5,
+    "product_m": 1916.4,
+    "product_prior_m": 1878.7,
+    "cos_m": 776.9,
+    "cos_prior_m": 605.0,
+    "pretax_m": 132.4,
+    "pretax_prior_m": 744.0,
+    "jv_m": 513.5,
+    "jv_prior_m": 467.3,
+    "fx_m": null,
+    "diluted_shares_m": 148.7,
+    "cc_pct": 1.6
+   },
+   "sales_b": 2.736,
+   "sales_pct": 3.4,
+   "product_pct": 2.0,
+   "jv_pct": 9.9,
+   "mix_note": "product revenues $1,916.4M +2.0% (TECFIDERA and VUMERITY $287.4M -29.2%, AVONEX and PLEGRIDY $225.1M -8.8%, TYSABRI $450.8M -0.8%, SPINRAZA $401.9M +2.3%, SKYCLARYS $167.9M +28.9%, ZURZUVAE $70.8M +52.6%, SYFOVRE $97.4M new, EMPAVELI $30.4M new, biosimilars $152.8M -15.9%), revenues from anti-CD20 therapeutic programs $513.5M +9.9% (RITUXAN, GAZYVA and LUNSUMIO $125.7M, OCREVUS royalties $381.4M), the company's share of the LEQEMBI collaboration $63.7M against $54.9M",
+   "gross_margin": 59.46,
+   "gross_margin_bp": -833.6,
+   "pretax_margin": 4.84,
+   "pretax_margin_bp": -2328.4,
+   "eps_q": 0.66,
+   "eps_q_prior": 4.33,
+   "diluted_shares_m": 148.7,
+   "lc_pct": 1.6,
+   "lc_stated": true,
+   "lc_note": "total revenues +3.4% as reported, +1.6% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; the release reports no share repurchase",
+   "next_print": "Q3 2026 print (late October)",
+   "eps_note": "GAAP diluted EPS $0.66 against $4.33; the company's non-GAAP $3.60 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'Second quarter 2026 GAAP and Non-GAAP acquired IPR&D, upfront and milestone expense was $164 million.' '$97 million of revenue recognized by Biogen following the close of the Apellis acquisition on May 14, 2026'",
+   "jv_name": "Anti-CD20 programs"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-28",
+   "source": "BI120",
+   "release": "Oct 28",
+   "release_time": "8-K accepted 2026-10-28 06:07 ET, before the open",
+   "period_end": "2026-09-30",
+   "raw": {
+    "rev_m": 2804.1,
+    "rev_prior_m": 2534.7,
+    "product_m": 2088.7,
+    "product_prior_m": 1846.9,
+    "cos_m": 748.4,
+    "cos_prior_m": 674.4,
+    "pretax_m": -9.0,
+    "pretax_prior_m": 557.3,
+    "jv_m": 497.3,
+    "jv_prior_m": 493.9,
+    "fx_m": null,
+    "diluted_shares_m": 147.8,
+    "cc_pct": 10.2
+   },
+   "sales_b": 2.804,
+   "sales_pct": 10.6,
+   "product_pct": 13.1,
+   "jv_pct": 0.7,
+   "mix_note": "product revenues $2,088.7M +13.1% (TECFIDERA and VUMERITY $274.0M -28.4%, AVONEX and PLEGRIDY $208.2M -15.7%, TYSABRI $437.1M +1.2%, SPINRAZA $460.6M +23.2%, SKYCLARYS $178.2M +34.1%, ZURZUVAE $84.4M +52.6%, SYFOVRE $191.3M new, EMPAVELI $51.5M new, biosimilars $165.9M -15.7%), revenues from anti-CD20 therapeutic programs $497.3M +0.7% (RITUXAN, GAZYVA and LUNSUMIO $118.3M, OCREVUS royalties $369.9M), the company's share of the LEQEMBI collaboration $68.4M against $42.7M",
+   "gross_margin": 64.17,
+   "gross_margin_bp": 68.4,
+   "pretax_margin": -0.32,
+   "pretax_margin_bp": -2230.8,
+   "eps_q": -0.14,
+   "eps_q_prior": 3.17,
+   "diluted_shares_m": 147.8,
+   "lc_pct": 10.2,
+   "lc_stated": true,
+   "lc_note": "total revenues +10.6% as reported, +10.2% at constant currency (the release's own reconciliation)",
+   "cash_return_text": "no cash dividend; the release reports no share repurchase",
+   "next_print": "Q4 2026 print (early February)",
+   "eps_note": "GAAP diluted EPS $(0.14) against $3.17; the company's non-GAAP $2.62 is shown only (it removes the amortization of acquired intangible assets, which recurs)",
+   "note": "'GAAP diluted EPS of $(0.14) driven primarily by transaction-related charges; Non-GAAP diluted EPS of $2.62, reflecting $284 million of acquired IPR&D, upfront and milestone expense'",
+   "jv_name": "Anti-CD20 programs"
   }
  ],
  "guides": [
@@ -7046,6 +9541,324 @@
    "prior_revenue_m": 13444.6,
    "prior_source": "BI89",
    "scope_quote": "This financial guidance assumes minimal ADUHELM revenue in 2021, ramping thereafter."
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-03",
+   "source": "BI101",
+   "doc": "Q4 2021 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Biogen expects full year 2022 revenue to be between $9.7 billion and $10.0 billion.",
+   "nongaap_quote": "Biogen expects full year 2022 Non-GAAP diluted EPS to be between $14.25 and $16.00.",
+   "eps_nongaap_only": [
+    14.25,
+    16.0
+   ],
+   "rev_guide_usd_b": [
+    9.7,
+    10.0
+   ],
+   "prior_fy": 2021,
+   "prior_revenue_m": 10981.7,
+   "prior_source": "BI101",
+   "scope_quote": "This guidance assumes we will not have any write-offs of ADUHELM inventory in 2022, which is valued at approximately $225 million as of December 31, 2021."
+  },
+  {
+   "fy": 2022,
+   "published": "2022-05-03",
+   "source": "BI102",
+   "doc": "Q1 2022 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "$9.7 to $10.0 billion",
+   "nongaap_quote": "$14.25 to $16.00",
+   "eps_nongaap_only": [
+    14.25,
+    16.0
+   ],
+   "rev_guide_usd_b": [
+    9.7,
+    10.0
+   ],
+   "prior_fy": 2021,
+   "prior_revenue_m": 10981.7,
+   "prior_source": "BI101",
+   "scope_quote": "Biogen expects the decreased revenue from these high margin products as well as the ADUHELM inventory write-offs to reduce its gross margin percentage compared to 2021."
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-20",
+   "source": "BI103",
+   "doc": "Q2 2022 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "$9.9 to $10.1 billion",
+   "nongaap_quote": "$15.25 to $16.75",
+   "eps_nongaap_only": [
+    15.25,
+    16.75
+   ],
+   "rev_guide_usd_b": [
+    9.9,
+    10.1
+   ],
+   "prior_fy": 2021,
+   "prior_revenue_m": 10981.7,
+   "prior_source": "BI101",
+   "scope_quote": "This guidance assumes continued declines in RITUXAN revenue due to biosimilar competition, as well as continued erosion of TECFIDERA revenue in the U.S. due to generic entry."
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-25",
+   "source": "BI104",
+   "doc": "Q3 2022 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "$10.0 to $10.15 billion",
+   "nongaap_quote": "$16.50 to $17.15",
+   "eps_nongaap_only": [
+    16.5,
+    17.15
+   ],
+   "rev_guide_usd_b": [
+    10.0,
+    10.15
+   ],
+   "prior_fy": 2021,
+   "prior_revenue_m": 10981.7,
+   "prior_source": "BI101",
+   "scope_quote": "This guidance assumes continued declines in RITUXAN revenue due to biosimilar competition, as well as continued erosion of TECFIDERA® revenue due to generic entry."
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-15",
+   "source": "BI105",
+   "doc": "Q4 2022 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Mid-single digit percentage decline versus reported full year 2022",
+   "nongaap_quote": "$15.00 to $16.00",
+   "eps_nongaap_only": [
+    15.0,
+    16.0
+   ],
+   "scope_quote": "Biogen will record its share of net commercial profits and losses for LEQEMBI in the U.S. as a component of total revenue, which is expected to be a headwind to revenue in 2023."
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-25",
+   "source": "BI106",
+   "doc": "Q1 2023 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Mid-single digit percentage decline versus reported full year 2022",
+   "nongaap_quote": "$15.00 to $16.00",
+   "eps_nongaap_only": [
+    15.0,
+    16.0
+   ],
+   "scope_quote": "This financial guidance does not include any impact from potential acquisitions or large business development transactions or pending and future litigation, as all are hard to predict, or any impact of potential tax or healthcare reform."
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-25",
+   "source": "BI107",
+   "doc": "Q2 2023 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Mid-single digit percentage decline versus reported full year 2022",
+   "nongaap_quote": "$15.00 to $16.00",
+   "eps_nongaap_only": [
+    15.0,
+    16.0
+   ],
+   "scope_quote": "This financial guidance does not include any impact from potential acquisitions or large business development transactions or pending and future litigation, as all are hard to predict, or any impact of potential tax or healthcare reform."
+  },
+  {
+   "fy": 2023,
+   "published": "2023-11-08",
+   "source": "BI108",
+   "doc": "Q3 2023 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Low-single digit percentage decline versus reported full year 2022",
+   "nongaap_quote": "$14.50 to $15.00 Reflecting ~$0.75 of dilution from Reata acquisition which closed September 26, 2023",
+   "eps_nongaap_only": [
+    14.5,
+    15.0
+   ],
+   "scope_quote": "This financial guidance does not include any impact from potential acquisitions or large business development transactions or pending and future litigation, as all are hard to predict, or any impact of potential tax or healthcare reform."
+  },
+  {
+   "fy": 2024,
+   "published": "2024-02-13",
+   "source": "BI109",
+   "doc": "Q4 2023 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "total revenue is expected to decline by a low- to mid-single digit percentage",
+   "nongaap_quote": "$15.00 to $16.00",
+   "eps_nongaap_only": [
+    15.0,
+    16.0
+   ],
+   "scope_quote": "Biogen expects contract manufacturing revenue to be significantly lower in 2024 compared to 2023."
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-24",
+   "source": "BI110",
+   "doc": "Q1 2024 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "total revenue is expected to decline by a low- to mid-single digit percentage",
+   "nongaap_quote": "$15.00 to $16.00",
+   "eps_nongaap_only": [
+    15.0,
+    16.0
+   ],
+   "scope_quote": "This financial guidance does not include any impact from potential acquisitions or large business development transactions or pending and future litigation, as all are hard to predict, or any impact of potential tax or healthcare reform."
+  },
+  {
+   "fy": 2024,
+   "published": "2024-08-01",
+   "source": "BI111",
+   "doc": "Q2 2024 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Biogen now expects total revenue to decline by a low-single digit percentage (previously low to mid-single percentage)",
+   "nongaap_quote": "Non-GAAP EPS now expected to be between $15.75 and $16.25",
+   "eps_nongaap_only": [
+    15.75,
+    16.25
+   ],
+   "scope_quote": "Biogen expects to reinvest the proceeds from the sale of one of the Company's two priority review vouchers in growth initiatives in 2024."
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-30",
+   "source": "BI112",
+   "doc": "Q3 2024 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Biogen continues to expect total revenue to decline by a low-single digit percentage",
+   "nongaap_quote": "Non-GAAP diluted EPS now expected to be between $16.10 and $16.60",
+   "eps_nongaap_only": [
+    16.1,
+    16.6
+   ],
+   "scope_quote": "This financial guidance does not include any impact from potential acquisitions or business development transactions or pending and future litigation or any impact of potential tax or healthcare reform, as all are hard to predict."
+  },
+  {
+   "fy": 2025,
+   "published": "2025-02-12",
+   "source": "BI113",
+   "doc": "Q4 2024 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Total revenue is expected to decline by a mid-single digit percentage for 2025 compared to 2024",
+   "nongaap_quote": "$15.25 to $16.25",
+   "eps_nongaap_only": [
+    15.25,
+    16.25
+   ],
+   "scope_quote": "This financial guidance does not include any impact from potential acquisitions or business development transactions or pending and future litigation or any impact of potential tax or healthcare reform, as all are hard to predict."
+  },
+  {
+   "fy": 2025,
+   "published": "2025-05-01",
+   "source": "BI114",
+   "doc": "Q1 2025 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Biogen expects total revenue to decline by a mid-single digit percentage",
+   "nongaap_quote": "$14.50 to $15.50",
+   "eps_nongaap_only": [
+    14.5,
+    15.5
+   ],
+   "scope_quote": "This updated Non-GAAP diluted EPS guidance range reflects the ~($0.95) impact from a $165 million upfront transaction payment to Stoke related to the collaboration agreement for zorevunersen in Dravet syndrome, partially offset by a $0.20 benefit mainly from foreign exchange."
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-31",
+   "source": "BI115",
+   "doc": "Q2 2025 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Biogen expects total revenue to be approximately flat, at constant currency",
+   "nongaap_quote": "$15.50 to $16.00",
+   "eps_nongaap_only": [
+    15.5,
+    16.0
+   ],
+   "rev_growth_guide": [
+    0.0,
+    0.0
+   ],
+   "basis_note": "flat is read as 0%, the growth is at constant currency",
+   "scope_quote": "Biogen expects increased competitive pressures on the ex-U.S. MS business in the second half of 2025, particularly for TECFIDERA in Europe."
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-30",
+   "source": "BI116",
+   "doc": "Q3 2025 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Biogen now expects total revenue to be approximately flat to increasing 1%, at constant currency",
+   "nongaap_quote": "$14.50 to $15.00",
+   "eps_nongaap_only": [
+    14.5,
+    15.0
+   ],
+   "rev_growth_guide": [
+    0.0,
+    1.0
+   ],
+   "basis_note": "flat is read as 0%, the growth is at constant currency",
+   "scope_quote": "This updated Non-GAAP diluted EPS guidance range reflects a $0.25 EPS benefit from an expected stronger business outlook for the full year, partially offset by the expected ~($1.25) EPS impact from business development transactions expected to close in the fourth quarter of 2025."
+  },
+  {
+   "fy": 2026,
+   "published": "2026-02-06",
+   "source": "BI117",
+   "doc": "Q4 2025 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Total revenue is expected to decline by a mid-single digit percentage for 2026 as compared to 2025",
+   "nongaap_quote": "$15.25 to $16.25",
+   "eps_nongaap_only": [
+    15.25,
+    16.25
+   ],
+   "scope_quote": "Unless expressly stated above, this financial guidance does not include any acquired IPR&D, impact from potential acquisitions or business development transactions or pending and future litigation or any impact of potential healthcare reform, as all are hard to predict."
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-29",
+   "source": "BI118",
+   "doc": "Q1 2026 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Total revenue is expected to decline by a mid-single digit percentage for 2026 as compared to 2025",
+   "nongaap_quote": "$14.25 to $15.25",
+   "eps_nongaap_only": [
+    14.25,
+    15.25
+   ],
+   "scope_quote": "This updated guidance excludes the anticipated Apellis transaction."
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-29",
+   "source": "BI119",
+   "doc": "Q2 2026 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Full year total revenue is now expected to increase by a mid-single digit percentage for 2026 as compared to 2025",
+   "nongaap_quote": "$12.00 to $13.00",
+   "eps_nongaap_only": [
+    12.0,
+    13.0
+   ],
+   "scope_quote": "Expected dilution from the Apellis acquisition: ~($0.85)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-28",
+   "source": "BI120",
+   "doc": "Q3 2026 release",
+   "eps_quote": "Biogen does not provide guidance for GAAP reported financial measures (other than revenue)",
+   "rev_quote": "Full year total revenue is expected to increase by a mid-single digit percentage for 2026 as compared to 2025",
+   "nongaap_quote": "Biogen raises the lower end of the reported range to $12.20 to $13.00 from $12.00 to $13.00",
+   "eps_nongaap_only": [
+    12.2,
+    13.0
+   ],
+   "scope_quote": "Expected dilution from the Apellis acquisition: ~($0.55)"
   }
  ],
  "dividends": [],
@@ -7185,6 +9998,126 @@
    "source": "BI95",
    "name": "tecfidera_2021",
    "text": "the European committee's opinion in a case on a generic application of TECFIDERA (8-K of 2021-11-19): 'the CHMP concludes that the totality of the available data cannot establish that MEF exerts a clinically relevant therapeutic contribution within Fumaderm'"
+  },
+  {
+   "published": "2022-02-04",
+   "source": "BI96",
+   "name": "bioepis",
+   "text": "the sale of the stake in Samsung Bioepis, agreed and not closed (FY2021 10-K): 'In January 2022 we entered into an agreement to sell to Samsung Biologics our equity in Samsung Bioepis'; 'Under the terms of the proposed transaction, we would receive $1.0 billion in cash at closing and $1.3 billion to be deferred over two payments of $812.5 million due at the first anniversary and $437.5 million due at the second anniversary of the closing of the transaction'"
+  },
+  {
+   "published": "2022-05-03",
+   "source": "BI102",
+   "name": "bioepis",
+   "text": "the stake in Samsung Bioepis (Q1 2022 release): 'Company completes sale of equity stake in biosimilar joint venture in April for up to $2.3 billion'"
+  },
+  {
+   "published": "2022-05-03",
+   "source": "BI102",
+   "name": "aduhelm_2022",
+   "text": "ADUHELM and the cost programme (Q1 2022 release): 'As a result of the final national coverage determination for antibodies directed against amyloid, Biogen to substantially eliminate commercial infrastructure for ADUHELM; Biogen to also take additional cost-reduction measures'; 'This brings total expected annualized savings to approximately $1 billion, a portion of which will be reinvested in strategic initiatives over the coming years'"
+  },
+  {
+   "published": "2022-10-25",
+   "source": "BI104",
+   "name": "lecanemab",
+   "text": "lecanemab, the partner Eisai's Alzheimer's medicine (Q3 2022 release): 'Phase 3 study of lecanemab in early Alzheimer’s disease met the primary endpoint and all key secondary endpoints with highly statistically significant results'"
+  },
+  {
+   "published": "2023-02-16",
+   "source": "BI97",
+   "name": "lecanemab",
+   "text": "LEQEMBI (lecanemab, FY2022 10-K): 'In January 2023 we and Eisai announced that the FDA granted accelerated approval of LEQEMBI, an anti-amyloid antibody for the treatment of Alzheimer's disease'"
+  },
+  {
+   "published": "2023-05-03",
+   "source": "BI121",
+   "name": "tecfidera_2023",
+   "text": "TECFIDERA in the European Union (8-K of 2023-05-03): 'On May 3, 2023, the European Commission notified Biogen Inc. of its decision that the period of regulatory market protection for Tecfidera extends until February 2, 2025'"
+  },
+  {
+   "published": "2023-07-25",
+   "source": "BI107",
+   "name": "lecanemab",
+   "text": "LEQEMBI (Q2 2023 release): 'LEQEMBI launched in the U.S.'"
+  },
+  {
+   "published": "2023-07-25",
+   "source": "BI107",
+   "name": "fit_for_growth",
+   "text": "the cost programme (Q2 2023 release): 'New \"Fit for Growth\" program expected to generate approximately $1 billion in gross operating expense savings, approximately $300 million of which will be reinvested into product launches and R&D programs, resulting in approximately $700 million in net operating expense savings by 2025 - program includes net headcount reduction of approximately 1,000'"
+  },
+  {
+   "published": "2023-07-28",
+   "source": "BI122",
+   "name": "reata",
+   "text": "the purchase of Reata Pharmaceuticals, agreed and not closed (8-K of 2023-07-28): 'today announced the companies have entered into a definitive agreement under which Biogen has agreed to acquire Reata for $172.50 per share in cash, reflecting an enterprise value of approximately $7.3 billion'"
+  },
+  {
+   "published": "2023-09-27",
+   "source": "BI123",
+   "name": "reata",
+   "text": "the purchase of Reata Pharmaceuticals (8-K of 2023-09-26): 'As a result of the transaction, Biogen has now acquired SKYCLARYS® (omaveloxolone), as well as other clinical and preclinical pipeline programs'; 'The acquisition of Reata is expected to be slightly dilutive to Biogen’s Non-GAAP diluted Earnings Per Share (EPS) in 2023, roughly neutral in 2024, and significantly accretive beginning in 2025, inclusive of associated transaction costs'"
+  },
+  {
+   "published": "2023-11-08",
+   "source": "BI108",
+   "name": "zurzuvae",
+   "text": "ZURZUVAE (Q3 2023 release): 'ZURZUVAE approved in the U.S. for post-partum depression (PPD); expected to be commercially available by end of 2023'"
+  },
+  {
+   "published": "2024-02-14",
+   "source": "BI98",
+   "name": "aduhelm_2023",
+   "text": "the end of ADUHELM (FY2023 10-K): 'In November 2023 we notified Neurimmune of our decision to terminate our collaboration and license agreement with Neurimmune and to discontinue the development and commercialization of ADUHELM'"
+  },
+  {
+   "published": "2024-08-01",
+   "source": "BI111",
+   "name": "hibio",
+   "text": "the purchase of Human Immunology Biosciences (Q2 2024 release): 'Biogen completed the acquisition of Human Immunology Biosciences (HI-Bio), expanding its immunology portfolio and bolstering its late-stage pipeline with the addition of three potential phase 3 program starts'; 'Subsequent to the end of the quarter, Biogen utilized $1.15 billion of cash to acquire HI-Bio'"
+  },
+  {
+   "published": "2025-07-08",
+   "source": "BI124",
+   "name": "acquired_research",
+   "text": "the acquired research, upfront and milestone expense (8-K of 2025-07-07): 'Biogen Inc. (Biogen) expects that its GAAP and non-GAAP results for the second quarter of 2025 will include acquired in-process research and development, upfront and milestone expense of approximately $46 million on a pre-tax basis'"
+  },
+  {
+   "published": "2025-10-15",
+   "source": "BI125",
+   "name": "acquired_research",
+   "text": "the acquired research, upfront and milestone expense (8-K of 2025-10-14): 'Biogen Inc. (Biogen) expects that its GAAP and non-GAAP results for the third quarter of 2025 will include acquired in-process research and development, upfront and milestone expense of approximately $2 million on a pre-tax basis'"
+  },
+  {
+   "published": "2026-01-14",
+   "source": "BI126",
+   "name": "acquired_research",
+   "text": "the acquired research, upfront and milestone expense (8-K of 2026-01-13): 'Biogen Inc. (Biogen) expects that its GAAP and non-GAAP results for the fourth quarter of 2025 will include acquired in-process research and development, upfront and milestone expense of approximately $222 million on a pre-tax basis'"
+  },
+  {
+   "published": "2026-04-01",
+   "source": "BI127",
+   "name": "apellis",
+   "text": "the purchase of Apellis Pharmaceuticals, agreed and not closed (8-K of 2026-03-31): the offer is '$41.00 per share of Apellis Common Stock, net to the seller in cash, without interest' plus one contingent value right"
+  },
+  {
+   "published": "2026-04-06",
+   "source": "BI128",
+   "name": "acquired_research",
+   "text": "the acquired research, upfront and milestone expense (8-K of 2026-04-06): 'Biogen Inc. (Biogen) expects that its GAAP and non-GAAP results for the first quarter of 2026 will include acquired in-process research and development, upfront and milestone expense of approximately $34 million on a pre-tax basis'"
+  },
+  {
+   "published": "2026-05-14",
+   "source": "BI129",
+   "name": "apellis",
+   "text": "the purchase of Apellis Pharmaceuticals (8-K of 2026-05-14): 'The acquisition adds two best-in-class commercialized products, EMPAVELI® and SYFOVRE®, significantly bolstering Biogen’s near-term growth outlook and accelerating the Company’s expansion into nephrology'; 'Together, the products recorded $689 million in net product revenue in 2025'"
+  },
+  {
+   "published": "2026-07-02",
+   "source": "BI130",
+   "name": "acquired_research",
+   "text": "the acquired research, upfront and milestone expense (8-K of 2026-07-01): 'Biogen Inc. (Biogen) expects that its GAAP and non-GAAP results for the second quarter of 2026 will include acquired in-process research and development, upfront and milestone expense of approximately $164 million on a pre-tax basis'; 'Additionally, Biogen anticipates its GAAP and non-GAAP results for the third quarter of 2026 to include acquired in-process research and development, upfront and milestone expense ranging from approximately $290 million to $320 million relating to potential milestones and transactions that have not yet closed'"
   }
  ],
  "theme_readings": {
@@ -7193,7 +10126,9 @@
   "STREAMING": "names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the word 'streaming'",
   "ENERGY_TRANSITION": "names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the words 'climate change'",
   "EV": "names no biotechnology business in its scope, and no Biogen 10-K of FY2009-FY2018 contains the words 'electric vehicle'",
-  "CRYPTO": "names no biotechnology business in its scope, and no Biogen 10-K of FY2009-FY2019 contains the words 'cryptocurrency', 'bitcoin' or 'blockchain'"
+  "CRYPTO": "names no biotechnology business in its scope, and no Biogen 10-K of FY2009-FY2019 contains the words 'cryptocurrency', 'bitcoin' or 'blockchain'",
+  "GENAI": "names no biotechnology business in its scope, and no Biogen 10-K of FY2009-FY2021 contains the words 'generative AI'",
+  "GLP1": "names no neurology business in its scope, and no Biogen 10-K of FY2009-FY2022 contains the words 'GLP-1' or 'glucagon'"
  },
  "one_off_tests": {
   "2004": {
@@ -7727,6 +10662,225 @@
     ]
    ],
    "distorted": false
+  },
+  "2021": {
+   "net_income_m": 1556.1,
+   "one_offs_m": 1435.7,
+   "tax_items_m": 0.0,
+   "one_offs_after_tax_m": 1102.7,
+   "reported_over_without": 0.585,
+   "items": [
+    [
+     "impairment charges",
+     629.3
+    ],
+    [
+     "acquired in-process research and development",
+     18.0
+    ],
+    [
+     "(gain) loss on fair value remeasurement of contingent consideration",
+     -50.7
+    ],
+    [
+     "(gain) loss on equity security investments",
+     821.3
+    ],
+    [
+     "premium paid on debt exchange or early debt redemption",
+     9.5
+    ],
+    [
+     "other",
+     8.3
+    ]
+   ],
+   "distorted": false,
+   "wider_after_tax_m": 1447.6,
+   "wider_reported_over_without": 0.518,
+   "wider_note": "with $285M of payments to collaboration partners and $164M of ADUHELM inventory charges, which the company's own table leaves in, read as one-offs too"
+  },
+  "2022": {
+   "net_income_m": 3046.9,
+   "one_offs_m": -779.4,
+   "tax_items_m": 0.0,
+   "one_offs_after_tax_m": -662.8,
+   "reported_over_without": 1.278,
+   "items": [
+    [
+     "impairment charges",
+     119.6
+    ],
+    [
+     "restructuring charges",
+     131.1
+    ],
+    [
+     "(gain) loss on fair value remeasurement of contingent consideration",
+     -209.1
+    ],
+    [
+     "(gain) loss on equity security investments",
+     264.6
+    ],
+    [
+     "gain on sale of equity interest in Samsung Bioepis",
+     -1505.3
+    ],
+    [
+     "litigation settlement agreement and settled fees",
+     917.0
+    ],
+    [
+     "(gain) on sale of building",
+     -503.7
+    ],
+    [
+     "premium paid on debt exchange or early debt redemption",
+     2.2
+    ],
+    [
+     "other",
+     4.2
+    ]
+   ],
+   "distorted": false,
+   "gains_alone_after_tax_m": -1886.3,
+   "gains_alone_reported_over_without": 2.625,
+   "wider_note": "the year's gains alone, its one-off losses left in: more than double, so on that reading FY2022 would be out; the rule's earlier uses net the listed items"
+  },
+  "2023": {
+   "net_income_m": 1161.1,
+   "one_offs_m": 1025.0,
+   "tax_items_m": 0.0,
+   "one_offs_after_tax_m": 818.3,
+   "reported_over_without": 0.587,
+   "items": [
+    [
+     "amortization of Reata inventory step-up",
+     31.5
+    ],
+    [
+     "acceleration of share-based compensation expense and related taxes",
+     393.4
+    ],
+    [
+     "acquisition-related transaction and integration costs",
+     35.0
+    ],
+    [
+     "restructuring charges and other cost saving initiatives",
+     247.7
+    ],
+    [
+     "(gain) loss on equity security investments",
+     274.2
+    ],
+    [
+     "(gain) loss on sale of equity interest in Samsung Bioepis and other investments",
+     15.2
+    ],
+    [
+     "other",
+     28.0
+    ]
+   ],
+   "distorted": false
+  },
+  "2024": {
+   "net_income_m": 1632.2,
+   "one_offs_m": 568.3,
+   "tax_items_m": 0.0,
+   "one_offs_after_tax_m": 481.9,
+   "reported_over_without": 0.772,
+   "items": [
+    [
+     "amortization of Reata inventory fair value step-up",
+     220.7
+    ],
+    [
+     "acceleration of share-based compensation expense and related taxes",
+     56.4
+    ],
+    [
+     "impairment charges",
+     60.2
+    ],
+    [
+     "acquisition-related transaction and integration costs",
+     20.3
+    ],
+    [
+     "restructuring charges and other cost saving initiatives",
+     75.0
+    ],
+    [
+     "(gain) loss on fair value remeasurement of contingent consideration",
+     27.7
+    ],
+    [
+     "(gain) loss on equity security investments",
+     100.4
+    ],
+    [
+     "other",
+     7.6
+    ]
+   ],
+   "distorted": false
+  },
+  "2025": {
+   "net_income_m": 1292.9,
+   "one_offs_m": 645.4,
+   "tax_items_m": -11.5,
+   "one_offs_after_tax_m": 553.9,
+   "reported_over_without": 0.7,
+   "items": [
+    [
+     "litigation matters",
+     235.8
+    ],
+    [
+     "amortization of Reata inventory fair value step-up",
+     234.2
+    ],
+    [
+     "impairment of acquired intangible assets",
+     7.9
+    ],
+    [
+     "impairment of right-of-use asset",
+     52.9
+    ],
+    [
+     "acquisition-related transaction and integration costs",
+     5.9
+    ],
+    [
+     "restructuring charges and other cost saving initiatives",
+     78.6
+    ],
+    [
+     "(gain) loss on fair value remeasurement of contingent consideration",
+     33.6
+    ],
+    [
+     "(gain) loss on equity security investments",
+     19.7
+    ],
+    [
+     "U.S. tax reform",
+     -11.5
+    ],
+    [
+     "other",
+     -23.2
+    ]
+   ],
+   "distorted": false,
+   "wider_after_tax_m": 967.1,
+   "wider_reported_over_without": 0.572,
+   "wider_note": "with the $471.8M of acquired research, upfront and milestone expense, which the company's own table leaves in, read as a one-off too"
   }
  },
  "rule_t": {

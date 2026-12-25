@@ -251,6 +251,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 BIIB         # BIIB 2010-2013: also planted company actions and the CLOUD reading
     python3 retro/tools/firewall.py 2018-01-01 BIIB         # BIIB 2014-2017: also a planted name, distribution, dollar guide, margin words and theme readings
     python3 retro/tools/firewall.py 2022-01-01 BIIB         # BIIB 2018-2021: also a planted guide with a non-GAAP EPS range only, and the EV and CRYPTO readings
+    python3 retro/tools/firewall.py 2026-12-19 BIIB         # BIIB 2022-2026: also the GENAI and GLP1 readings, and a planted growth guide beside a non-GAAP EPS range
     python3 retro/tools/firewall.py 2009-01-01 APA          # the APA series (Apache Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 FDX          # the FDX series (FedEx Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 TRV          # the TRV series (The Travelers Companies, Inc.) in staging/retrospective
@@ -10771,8 +10772,8 @@ try:
         for n in {c["name"] for c in f.get("company_actions", [])} | {"planted"}:     # (BIIB 2010-2013) a later filing on each company action
             f.setdefault("company_actions", []).append({"published": later, "source": last["source"], "name": n, "text": "PLANTED", "margin_tail": "PLANTED"})
         for k, day in (("CLOUD", "2012-10-30"), ("ECOMMERCE", "2015-01-01"), ("STREAMING", "2015-08-04"), ("ENERGY_TRANSITION", "2015-12-12"),
-                       ("EV", "2020-01-01"), ("CRYPTO", "2020-10-21")):
-            if cutoff <= day:                            # (BIIB 2010-2013, 2014-2017, 2018-2021) a theme's reading, before the theme goes live
+                       ("EV", "2020-01-01"), ("CRYPTO", "2020-10-21"), ("GENAI", "2022-11-30"), ("GLP1", "2023-08-08")):
+            if cutoff <= day:                            # (BIIB 2010-2013, 2014-2017, 2018-2021, 2022-2026) a theme's reading, before the theme goes live
                 f.setdefault("theme_readings", {})[k] = "PLANTED"
         # (BIIB 2014-2017) a later change of name, a later distribution, a later revenue guide in dollars and the planted vintage's margin words
         f["company_names"].append({"published": later, "source": last["source"], "company": "PLANTED", "quote": "PLANTED", "note": "PLANTED"})
@@ -10787,6 +10788,8 @@ try:
         for y in (int(cutoff[:4]) - 1, int(cutoff[:4]), int(cutoff[:4]) + 1):     # (BIIB 2018-2021) a later guide with a non-GAAP EPS range only
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_quote": "PLANTED", "rev_quote": "PLANTED", "nongaap_quote": "PLANTED",
                                 "eps_nongaap_only": [0.1, 0.2], "rev_guide_usd_b": [0.1, 0.2], "prior_fy": y - 1, "prior_revenue_m": 1.0, "prior_source": last["source"], "scope_quote": "PLANTED"})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_quote": "PLANTED", "rev_quote": "PLANTED", "nongaap_quote": "PLANTED",
+                                "eps_nongaap_only": [0.1, 0.2], "rev_growth_guide": [-50, -40], "scope_quote": "PLANTED", "basis_note": "PLANTED"})     # (BIIB 2022-2026)
     # </BIIB firewall block>
     # <APA firewall block>
     if TICKER == "APA":    # absurd full-year actuals on two later Q4 prints, one excluding its year; a later vintage whose every text and figure
