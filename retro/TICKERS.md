@@ -6760,4 +6760,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY16's $4.67 (from 2017-02-02; all of 2017 is RICH on it). No year is restated; FY2008 stays out; FY2013 (net listed losses of $872M) and FY2016 (catastrophes above net income) stay at GAAP. EPS on operating income
   would move 88 to 115 classes, FY2013's items added back 64. SquareTrade, Lincoln Benefit Life's closing and the planned seven segments are text. DURABLE on 104 dates, where the FY2014 and FY2015 10-Ks do not say
   cyclical (label only). Four themes read out of scope. Next range: the Tax Act and the segment recast. Details: `retro/README.md`, "ALL 2014-2017".
+  **2018-2021** (209 dates to 2021-12-31, none refused; `gen_all_2018.py`): CHEAP 152, RICH 57. The class follows the EPS year in force without exception: FY17's $8.36 (from 2018-02-08), FY18's $5.96, $5.70 once restated,
+  FY19's $14.03 (from 2020-02-05) and FY20's $17.31. The 8-K of 2019-05-16 restates 2014-2018 for the pension change and is a vintage of its own; FY2008 leaves with FY2018's release; FY2017 stays at GAAP with its $506M Tax Act
+  benefit. The 2021 prints are continuing operations (life and annuities sold); no filing recasts a full year, so $17.31 stands, and pro formas are unused. National General stays in growth as published (0 classes). EPS on operating
+  income would move 74 classes, FY2018 taken out 52. DURABLE on 151 dates (label only). Six themes read out of scope. Next range: FY2021 and the recast of the annual years. Details: `retro/README.md`, "ALL 2018-2021".
 <!-- ALL notes end -->
