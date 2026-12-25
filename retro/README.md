@@ -117965,7 +117965,7 @@ Seen in the build (method behaviour, not tuned): **RICH 117, CHEAP 85, FAIR 7; t
 - **The class follows the EPS history more than the business.** 2018 is RICH and AVOID on all 52 dates, with BEAR still 2008 to 2009 (-39.8%/yr). The FY2018 10-K
   (2019-02-22) drops 2008, no year in the history falls any more, BEAR becomes 0% growth, and the stock turns CHEAP that day at the same price.
 - **From 2021-01-21 every date is RICH and AVOID:** FY2020's $3.06 replaces $4.16 as the anchor and gives BEAR a -26.4% year. The price is at the 87th
-  percentile of its own range or above.
+  percentile of its own range on the first of them and never under the 78th after.
 - **2020 is BUY on all 53 dates,** including the ones before the crash. The March 2020 models still rest on FY2019's $4.16: with no EPS guide, the lost
   earnings enter only through a print's revenue growth and signals, and through EPS in January 2021.
 - **Negative ratio B on 36 dates** (2020-03-06 to 2020-11-06): the price is under the BEAR price. It is infinite on 49 dates.
