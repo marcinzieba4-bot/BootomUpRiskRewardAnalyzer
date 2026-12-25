@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PRU",
+ "as_of": "2015-01-30",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (PRU, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2015-07-30",
+   "price": 89.67,
+   "dividends": 1.16,
+   "total_return_pct": 19.7,
+   "benchmark_total_return_pct": 6.7,
+   "excess_pct": 13.0,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2016-01-29",
+   "price": 70.08,
+   "dividends": 2.44,
+   "total_return_pct": -4.4,
+   "benchmark_total_return_pct": -0.8,
+   "excess_pct": -3.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2017-01-30",
+   "price": 105.57,
+   "dividends": 5.24,
+   "total_return_pct": 46.0,
+   "benchmark_total_return_pct": 18.5,
+   "excess_pct": 27.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2018-01-30",
+   "price": 121.39,
+   "dividends": 8.24,
+   "total_return_pct": 70.8,
+   "benchmark_total_return_pct": 48.1,
+   "excess_pct": 22.8,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2017-01-25",
+   "price": 107.36
+  },
+  "low": {
+   "date": "2016-02-11",
+   "price": 58.0
+  },
+  "max_drawdown_pct": -36.7,
+  "return_to_avg_price_m12_m24_pct": 7.8
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ }
+}

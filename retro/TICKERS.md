@@ -6648,6 +6648,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013: 209 dates to 2013-12-31, none refused; CHEAP 164, RICH 35, FAIR 10. FY2009 ($7.59) holds two one-off benefits ($1,661M): kept at GAAP until the supplement of 2012-04-26 (a vintage of its own, 2010 and 2011 as sums of
   quarters) restates its income below them, then out. FY2012 stays at $0.91, because its long-term care charge is a yearly assumption review: from 2013-02-26 every class rests on it (counted as a one-off: 32 classes). $32 billion of pension
   transfer premiums in Q4 2012 give BASE +358% on ten dates. Dividend four times the quarterly rate from 2013. CLOUD read: not in the 10-Ks. Next: test 2013 as a loss year on its own 10-K. Details: README, "PRU 2010-2013".
+  2014-2017: 208 dates to 2017-12-29, none refused; RICH 100, CHEAP 73, FAIR 35. FY2013 is out as a loss, so FY12's $1.01 stands to 2015-02-20 (RICH on all 59 dates), then $3.20, $12.17 and $9.71: the class follows
+  the anchor. The Class B Stock was bought back on 2015-01-02: EPS and every line are the whole company's from Q1 2015, with no recast. Adjusted operating income as the basis would move 197 classes, FY2012 out 95, FY2009
+  kept 46. The bull multiple of 26x in 2016-2017 comes from days in 2012 and 2014 at depressed EPS. No theme in scope. Next: test 2017 for the Tax Act on its own 10-K. Details: README, "PRU 2014-2017".
 <!-- PRU notes end -->
 <!-- GD notes start -->
   GD (General Dynamics Corporation, NYSE: GD, CIK 40533), the hundred-and-ninety-seventh ticker, sits in `staging/retrospective/GD` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on

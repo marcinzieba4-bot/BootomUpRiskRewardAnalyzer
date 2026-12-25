@@ -132,3 +132,87 @@ Tables: `python3 retro/generators/pru/findings_tables.py 2010,2011,2012,2013`.
 | latest print Q1 2013 (2013-05-07 to 2013-08-02) | 13 | +29.0% | +12.4% to +35.9% | 3 | 2 | +19.0% | 10 |
 | latest print Q2 2013 (2013-08-09 to 2013-11-01) | 13 | +5.1% | +1.4% to +18.5% | 0 | 0 | +7.0% | 13 |
 | latest print Q3 2013 (2013-11-08 to 2013-12-31) | 9 | +0.1% | -7.9% to +6.0% | 0 | 0 | -6.0% | 9 |
+
+# PRU 2014-2017: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It was written after the range's 208 models were built, validated, firewalled, committed and pushed (retro/README.md, "PRU 2014-2017"). The rules at the top of this file apply.
+Tables: `python3 retro/generators/pru/findings_tables.py 2014,2015,2016,2017`.
+
+## What happened
+
+- **The call held on 73 of 208 dates: RICH 43 of 100, CHEAP 30 of 73, FAIR 0 of 35.**
+- **RICH was right for ten months and then wrong for fifteen.** All 43 dates to 2014-10-31 returned -22% to +11% over two years. From 2014-11-07 to 2016-02-19 none of the 57 RICH dates held: +10% to +87%.
+- **CHEAP was right for six months and then wrong.** All 27 dates from 2016-02-23 to 2016-08-26 returned +34% to +78%. From 2016-09-02 to 2016-11-04 3 of 10 held. From 2016-11-08 none of 36 did: -20% to +17%.
+- **FAIR was wrong on both sides.** The eleven dates of 2015 and early 2016 returned +35% to +84%, the 24 of 2017 -17% to +1%. FAIR holds when the return stays within 15 points of SPY, and none did.
+- **The turning points are the anchor's, one year late.** The largest gains came while $3.20 was in force, just before the 10-K with $12.17. The losses came after the price had risen 72% under that $12.17.
+- The price landed in BASE on 92 dates, in BULL on 62, in XBULL on 39 and in BEAR on 15. All 39 XBULL landings are RICH dates on FY12's $1.01, an artefact of that anchor: its bull case is far below any price of the period.
+
+## Observations (hypotheses)
+
+1. **Price to book sorted the returns again; the class did not.** Below 0.8 times equity 32 of 43 dates cleared the hurdle, at 0.8-1.0 45 of 98, at 1.0 and above none of 67. Among the CHEAP dates the call held on 25 of 36 below 0.8,
+   on 5 of 17 at 0.8-0.9 and on none of 20 above.
+2. **The gap to the EPP floor sorted the CHEAP dates this time.** At 30% or more below the floor the call held on 30 of 36 dates, nearer to it or above on 0 of 37. That agrees with 2008-2009 and not with 2010-2013.
+3. **The highest signal scores came before the weak returns a third time.** Among CHEAP dates the call held on 30 of 45 with a proxy composite below 2.3, and on 0 of 28 above it.
+4. **A BUY that rests on a bull multiple from depressed years was worthless here.** All 45 dates on FY16's $9.71 carry BUY, with a 26x bull multiple out of 2012 and 2014. None held.
+5. **An anchor year far from the others marks a date to distrust, in either direction.** The long runs of wrong calls, RICH on $1.01 and $3.20 and CHEAP on
+   $12.17, all stood on a year far from the $9 to $10 of adjusted earnings the company reported each year from 2013 to 2016.
+6. **Few independent observations.** The 208 weeks hold about three episodes: the plateau of 2014 and 2015, the low of early 2016, and the high of 2017. Overlapping two-year windows make the counts look firmer than they are.
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-12-26) | 51 | -6.7% | -22.0% to +26.7% | 0 | 8 | -9.0% | 43 |
+| FY13E $0.91 (last full year, FY12) (2014-01-10 to 2014-02-21) | 7 | -16.1% | -22.0% to -11.5% | 0 | 0 | -2.8% | 7 |
+| FY14E $1.01 (last full year, FY12) (2014-02-28 to 2014-12-26) | 44 | -5.2% | -19.2% to +26.7% | 0 | 8 | -10.2% | 36 |
+| latest print Q3 2013 (2014-01-10 to 2014-02-21) | 7 | -16.1% | -22.0% to -11.5% | 0 | 0 | -2.8% | 7 |
+| latest print Q4 2013 (2014-02-28 to 2014-05-02) | 10 | -7.1% | -15.1% to +3.7% | 0 | 0 | -3.5% | 10 |
+| latest print Q1 2014 (2014-05-09 to 2014-08-01) | 13 | -9.5% | -19.2% to +2.8% | 0 | 0 | -11.4% | 13 |
+| latest print Q2 2014 (2014-08-08 to 2014-10-31) | 13 | -6.0% | -8.8% to +10.6% | 0 | 0 | -13.5% | 13 |
+| latest print Q3 2014 (2014-11-07 to 2014-12-26) | 8 | +23.6% | +10.1% to +26.7% | 0 | 8 | -10.0% | 0 |
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-31) | 43 | +34.7% | +20.4% to +53.3% | 30 | 43 | +12.2% | 0 |
+| class FAIR, legacy tier BUY (2015-02-24 to 2015-05-01) | 10 | +39.2% | +35.4% to +44.2% | 10 | 10 | +10.0% | 0 |
+| FY14E $1.01 (last full year, FY12) (2015-01-02 to 2015-02-20) | 8 | +43.1% | +21.3% to +46.0% | 6 | 8 | +3.9% | 0 |
+| FY15E $3.2 (last full year, FY14) (2015-02-24 to 2015-12-31) | 45 | +37.8% | +20.4% to +53.3% | 34 | 45 | +12.2% | 0 |
+| latest print Q3 2014 (2015-01-02 to 2015-02-20) | 8 | +43.1% | +21.3% to +46.0% | 6 | 8 | +3.9% | 0 |
+| latest print Q4 2014 (2015-02-24 to 2015-05-01) | 10 | +39.2% | +35.4% to +44.2% | 10 | 10 | +10.0% | 0 |
+| latest print Q1 2015 (2015-05-08 to 2015-07-31) | 13 | +30.8% | +20.4% to +34.4% | 4 | 13 | +9.0% | 0 |
+| latest print Q2 2015 (2015-08-07 to 2015-10-30) | 13 | +41.3% | +24.7% to +49.9% | 11 | 13 | +29.7% | 0 |
+| latest print Q3 2015 (2015-11-06 to 2015-12-31) | 9 | +41.3% | +33.0% to +53.3% | 9 | 9 | +26.8% | 0 |
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-01-29) | 4 | +86.2% | +68.9% to +87.2% | 4 | 4 | +56.2% | 0 |
+| class RICH, legacy tier WATCHLIST (2016-02-05 to 2016-02-19) | 2 | +78.4% | +75.2% to +78.4% | 2 | 2 | +68.0% | 0 |
+| class FAIR, legacy tier WATCHLIST (2016-02-12 to 2016-02-12) | 1 | +84.4% | +84.4% to +84.4% | 1 | 1 | +78.1% | 0 |
+| class CHEAP, legacy tier BUY (2016-02-23 to 2016-12-30) | 45 | +37.0% | -19.9% to +78.0% | 30 | 25 | +39.7% | 30 |
+| FY15E $3.2 (last full year, FY14) (2016-01-08 to 2016-02-19) | 7 | +84.4% | +68.9% to +87.2% | 7 | 7 | +56.3% | 0 |
+| FY16E $12.17 (last full year, FY15) (2016-02-23 to 2016-12-30) | 45 | +37.0% | -19.9% to +78.0% | 30 | 25 | +39.7% | 30 |
+| latest print Q3 2015 (2016-01-08 to 2016-02-19) | 7 | +84.4% | +68.9% to +87.2% | 7 | 7 | +56.3% | 0 |
+| latest print Q4 2015 (2016-02-23 to 2016-05-06) | 11 | +50.7% | +40.2% to +78.0% | 11 | 11 | +49.0% | 11 |
+| latest print Q1 2016 (2016-05-10 to 2016-08-05) | 13 | +38.9% | +33.5% to +45.2% | 13 | 12 | +43.0% | 13 |
+| latest print Q2 2016 (2016-08-09 to 2016-11-04) | 13 | +31.9% | +14.3% to +38.3% | 6 | 2 | +32.1% | 6 |
+| latest print Q3 2016 (2016-11-08 to 2016-12-30) | 8 | -4.5% | -19.9% to +16.5% | 0 | 0 | +1.8% | 0 |
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2017-01-06 to 2017-09-29) | 28 | -6.4% | -15.9% to +5.2% | 0 | 0 | -8.7% | 0 |
+| class FAIR, legacy tier BUY (2017-02-22 to 2017-12-29) | 24 | -10.3% | -16.5% to +1.1% | 0 | 0 | -14.8% | 0 |
+| FY16E $12.17 (last full year, FY15) (2017-01-06 to 2017-02-17) | 7 | -10.0% | -12.8% to -6.4% | 0 | 0 | -7.4% | 0 |
+| FY17E $9.71 (last full year, FY16) (2017-02-22 to 2017-12-29) | 45 | -8.1% | -16.5% to +5.2% | 0 | 0 | -12.0% | 0 |
+| latest print Q3 2016 (2017-01-06 to 2017-02-17) | 7 | -10.0% | -12.8% to -6.4% | 0 | 0 | -7.4% | 0 |
+| latest print Q4 2016 (2017-02-22 to 2017-05-05) | 11 | -6.5% | -9.8% to +5.2% | 0 | 0 | -10.6% | 0 |
+| latest print Q1 2017 (2017-05-09 to 2017-08-04) | 13 | -1.3% | -15.0% to +3.2% | 0 | 0 | -11.3% | 0 |
+| latest print Q2 2017 (2017-08-08 to 2017-11-03) | 13 | -11.5% | -16.5% to -5.5% | 0 | 0 | -11.9% | 0 |
+| latest print Q3 2017 (2017-11-07 to 2017-12-29) | 8 | -12.1% | -14.7% to -6.8% | 0 | 0 | -18.7% | 0 |
+
+Three years on, none of the 51 dates of 2014 cleared the hurdle, 4 of the 53 of 2015, 8 of the 52 of 2016 and none of the 52 of 2017.

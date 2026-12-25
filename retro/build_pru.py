@@ -25,6 +25,8 @@ was built or scored):
     last usable year's EPS stands, and the year's own days leave the P/E window;
   - FY2009, with two one-off benefits, stays at GAAP until the 8-K of 2012-04-26 restates its income below them, and is out from that day; that
     8-K is a vintage of its own; FY2012 stays at GAAP $0.91 ("PRU 2010-2013");
+  - FY2013 (a loss) is out from its 10-K, so FY2012's EPS stands until the FY2014 10-K; the Class B Stock was bought back on 2015-01-02: from the
+    first quarter of 2015 every line is the whole company's, and no earlier EPS is recast ("PRU 2014-2017");
   - no filing guides total revenues or a margin: the latest quarter's total revenue growth stands in for the forward rate (the UNP rule);
   - dividend: the latest declared annual amount, from 2013 four times the quarterly one, each from the first filing that states it;
   - repurchases, the notes, the 2009 offering and the joint venture sale are text ('capital', the latest public).
@@ -37,6 +39,7 @@ Usage
   python3 retro/build_pru.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_pru.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_pru.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_pru.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PRU/<AS_OF>
 """
 import argparse
@@ -245,6 +248,14 @@ def build(as_of, facts, raw, spx, engine, out):
     caps = [c for c in facts.get("capital", []) if c["published"] <= as_of]
     cap_text = f"; {caps[-1]['text']} ({caps[-1]['source']}, {caps[-1]['published']})" if caps else ""
 
+    # ── the share classes: once the filing that ends the Class B Stock is public, the engine's comments speak of the two businesses in the past ──
+    one_class = [x for x in facts.get("share_class", []) if x["published"] <= as_of]
+    for old, new in ((("which the Common Stock reflects.", "which the Common Stock reflected to the end of 2014."),
+                      ("the two businesses are reported apart from 2001 on", "the two businesses were reported apart from 2001 to 2014")) if one_class else ()):
+        assert engine.count(old) == 1, old
+        engine = engine.replace(old, new)
+    equity = "equity" if one_class and latest["fy"] >= 2015 else "attributed equity"
+
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
     close = px[as_of][2]
@@ -283,7 +294,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  falling markets show up in asset-based fees and in the marks first.")
     bv_yoy = f"{latest['bvps_pct']:+.1f}% YoY"
     theme_summary = "no disruption theme has dated evidence"
-    cat4 = (f"(4) Book value — attributed equity of ${latest['bvps_now']:.2f} a share at the end of {latest['quarter']} ({bv_yoy}): "
+    cat4 = (f"(4) Book value — {equity} of ${latest['bvps_now']:.2f} a share at the end of {latest['quarter']} ({bv_yoy}): "
             "investment marks reach capital here first")
     live = sorted((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of)
     cloud = [t for t in live if t[1] == "CLOUD"]
@@ -383,7 +394,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
 EPS_FIRST_EXCLUDED = {R(first_excl)}
 EPS_EXCLUDED  = {R({y: t for y, t in sorted(excluded.items())})}
-REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # total revenues of the Financial Services Businesses, USD bn
+REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # {h.get("revenue_basis", "total revenues of the Financial Services Businesses, USD bn")}
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {h["prev_fy_op_margin"]}   # pre-tax margin, {h["prev_fy_op_margin_note"]}

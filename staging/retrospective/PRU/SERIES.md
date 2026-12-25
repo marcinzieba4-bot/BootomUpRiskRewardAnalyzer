@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $91.33 | Prudential Financial Q3 2013 results release | 2.50 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.9% | -22.4pp | -8.7% | ✓ |
 | 2013-12-27 | $91.83 | Prudential Financial Q3 2013 results release | 2.50 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.1% | -21.3pp | -9.4% | ✓ |
 | 2013-12-31 | $92.22 | Prudential Financial Q3 2013 results release | 2.50 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.9% | -21.8pp | -9.8% | ✓ |
+| 2014-01-10 | $90.73 | Prudential Financial Q3 2013 results release | 2.50 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.4% | -23.0pp | -8.6% | ✓ |
+| 2014-01-17 | $90.23 | Prudential Financial Q3 2013 results release | 2.50 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.1% | -23.8pp | -8.3% | ✓ |
+| 2014-01-24 | $84.36 | Prudential Financial Q3 2013 results release | 2.50 | -1.24 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.7% | -22.7pp | -2.2% | ✓ |
+| 2014-01-31 | $84.39 | Prudential Financial Q3 2013 results release | 2.50 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.5% | -24.7pp | -2.4% | ✓ |
+| 2014-02-07 | $83.41 | Prudential Financial Q4 2013 results release | 2.50 | -1.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.1% | -25.2pp | -1.6% | ✓ |
+| 2014-02-14 | $84.99 | Prudential Financial Q4 2013 results release | 2.50 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.0% | -27.8pp | -3.8% | ✓ |
+| 2014-02-21 | $83.93 | Prudential Financial Q4 2013 results release | 2.50 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.4% | -25.2pp | -2.8% | ✓ |
+| 2014-02-28 | $84.58 | Prudential Financial Q4 2013 results release | 2.05 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.1% | -24.2pp | -3.9% | ✓ |
+| 2014-03-07 | $88.58 | Prudential Financial Q4 2013 results release | 2.05 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.2% | -24.0pp | -8.6% | ✓ |
+| 2014-03-14 | $83.73 | Prudential Financial Q4 2013 results release | 2.05 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.1% | -21.1pp | -3.5% | ✓ |
+| 2014-03-21 | $86.84 | Prudential Financial Q4 2013 results release | 2.05 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.6% | -23.0pp | -7.2% | ✓ |
+| 2014-03-28 | $83.59 | Prudential Financial Q4 2013 results release | 2.05 | -2.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.1% | -22.2pp | -3.7% | ✓ |
+| 2014-04-04 | $84.33 | Prudential Financial Q4 2013 results release | 2.05 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.6% | -23.7pp | -4.7% | ✓ |
+| 2014-04-11 | $77.61 | Prudential Financial Q4 2013 results release | 2.05 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.7% | -18.6pp | +3.3% | ✓ |
+| 2014-04-17 | $80.92 | Prudential Financial Q4 2013 results release | 2.05 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.2% | -16.1pp | -1.0% | ✓ |
+| 2014-04-25 | $80.68 | Prudential Financial Q4 2013 results release | 2.05 | -2.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.7% | -12.8pp | -0.8% | ✓ |
+| 2014-05-02 | $82.05 | Prudential Financial Q4 2013 results release | 2.05 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.7% | -13.3pp | -2.5% | ✓ |
+| 2014-05-09 | $83.75 | Prudential Financial Q1 2014 results release | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.0% | -17.9pp | -4.7% | ✓ |
+| 2014-05-16 | $79.60 | Prudential Financial Q1 2014 results release | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.4% | -12.9pp | +0.0% | ✓ |
+| 2014-05-23 | $81.72 | Prudential Financial Q1 2014 results release | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.5% | -11.6pp | -2.8% | ✓ |
+| 2014-05-30 | $82.16 | Prudential Financial Q1 2014 results release | 1.95 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.8% | -10.6pp | -3.4% | ✓ |
+| 2014-06-06 | $89.35 | Prudential Financial Q1 2014 results release | 1.95 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.0% | -20.4pp | -11.4% | ✓ |
+| 2014-06-13 | $88.14 | Prudential Financial Q1 2014 results release | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.4% | -23.1pp | -10.5% | ✓ |
+| 2014-06-20 | $91.10 | Prudential Financial Q1 2014 results release | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.2% | -24.6pp | -13.7% | ✓ |
+| 2014-06-27 | $88.99 | Prudential Financial Q1 2014 results release | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.2% | -25.5pp | -12.1% | ✓ |
+| 2014-07-03 | $91.51 | Prudential Financial Q1 2014 results release | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.0% | -27.2pp | -14.8% | ✓ |
+| 2014-07-11 | $89.72 | Prudential Financial Q1 2014 results release | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.4% | -27.3pp | -13.5% | ✓ |
+| 2014-07-18 | $90.74 | Prudential Financial Q1 2014 results release | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.5% | -25.2pp | -14.8% | ✓ |
+| 2014-07-25 | $88.92 | Prudential Financial Q1 2014 results release | 1.95 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.5% | -23.3pp | -13.3% | ✓ |
+| 2014-08-01 | $85.85 | Prudential Financial Q1 2014 results release | 1.95 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.0% | -24.1pp | -10.5% | ✓ |
+| 2014-08-08 | $87.52 | Prudential Financial Q2 2014 results release | 2.40 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.0% | -23.2pp | -12.6% | ✓ |
+| 2014-08-15 | $87.86 | Prudential Financial Q2 2014 results release | 2.40 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.1% | -23.3pp | -13.2% | ✓ |
+| 2014-08-22 | $88.65 | Prudential Financial Q2 2014 results release | 2.40 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.4% | -22.3pp | -14.2% | ✓ |
+| 2014-08-29 | $89.70 | Prudential Financial Q2 2014 results release | 2.40 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.7% | -19.6pp | -15.2% | ✓ |
+| 2014-09-05 | $89.24 | Prudential Financial Q2 2014 results release | 2.40 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.2% | -18.0pp | -14.8% | ✓ |
+| 2014-09-12 | $90.94 | Prudential Financial Q2 2014 results release | 2.40 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.7% | -19.6pp | -16.4% | ✓ |
+| 2014-09-19 | $93.16 | Prudential Financial Q2 2014 results release | 2.40 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.8% | -19.4pp | -18.3% | ✓ |
+| 2014-09-26 | $90.05 | Prudential Financial Q2 2014 results release | 2.40 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.1% | -18.7pp | -15.4% | ✓ |
+| 2014-10-03 | $87.04 | Prudential Financial Q2 2014 results release | 2.40 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.6% | -14.7pp | -12.4% | ✓ |
+| 2014-10-10 | $82.15 | Prudential Financial Q2 2014 results release | 2.40 | -1.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.6% | -8.3pp | -7.0% | ✓ |
+| 2014-10-17 | $81.06 | Prudential Financial Q2 2014 results release | 2.40 | -1.18 | 79.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.6% | -6.7pp | -5.6% | ✓ |
+| 2014-10-24 | $84.58 | Prudential Financial Q2 2014 results release | 2.40 | -1.24 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.8% | -8.9pp | -9.5% | ✓ |
+| 2014-10-31 | $88.54 | Prudential Financial Q2 2014 results release | 2.40 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.2% | -8.4pp | -13.5% | ✓ |
+| 2014-11-07 | $85.33 | Prudential Financial Q3 2014 results release | 2.15 | -1.83 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.1% | +1.1pp | -10.2% | ✗ |
+| 2014-11-14 | $83.98 | Prudential Financial Q3 2014 results release | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.6% | +13.4pp | -8.5% | ✗ |
+| 2014-11-21 | $84.58 | Prudential Financial Q3 2014 results release | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.1% | +14.4pp | -8.9% | ✗ |
+| 2014-11-28 | $84.98 | Prudential Financial Q3 2014 results release | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.1% | +12.6pp | -9.0% | ✗ |
+| 2014-12-05 | $88.34 | Prudential Financial Q3 2014 results release | 2.15 | -1.86 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.2% | +11.8pp | -12.2% | ✗ |
+| 2014-12-12 | $86.66 | Prudential Financial Q3 2014 results release | 2.15 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.7% | +9.8pp | -10.0% | ✗ |
+| 2014-12-19 | $89.80 | Prudential Financial Q3 2014 results release | 2.15 | -1.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.8% | +10.3pp | -12.6% | ✗ |
+| 2014-12-26 | $91.23 | Prudential Financial Q3 2014 results release | 2.15 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.2% | +9.7pp | -13.5% | ✗ |
+| 2015-01-02 | $90.11 | Prudential Financial Q3 2014 results release | 2.15 | -1.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.3% | +8.2pp | -12.1% | ✗ |
+| 2015-01-09 | $85.32 | Prudential Financial Q3 2014 results release | 2.15 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.9% | +13.7pp | -6.5% | ✗ |
+| 2015-01-16 | $81.00 | Prudential Financial Q3 2014 results release | 2.15 | -1.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.4% | +19.4pp | -0.8% | ✗ |
+| 2015-01-23 | $80.69 | Prudential Financial Q3 2014 results release | 2.15 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.0% | +21.4pp | +0.4% | ✗ |
+| 2015-01-30 | $75.88 | Prudential Financial Q3 2014 results release | 2.15 | -1.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.0% | +27.6pp | +7.8% | ✗ |
+| 2015-02-06 | $77.80 | Prudential Financial Q4 2014 results release | 2.15 | -1.64 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.1% | +27.5pp | +6.1% | ✗ |
+| 2015-02-13 | $80.33 | Prudential Financial Q4 2014 results release | 2.15 | -1.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.2% | +28.1pp | +3.9% | ✗ |
+| 2015-02-20 | $80.81 | Prudential Financial Q4 2014 results release | 2.15 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.2% | +28.8pp | +4.2% | ✗ |
+| 2015-02-24 | $81.53 | Prudential Financial Q4 2014 results release | 2.50 | +0.63 | 0.54x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +41.5% | +25.6pp | +4.0% | ✗ |
+| 2015-03-06 | $82.60 | Prudential Financial Q4 2014 results release | 2.50 | +0.61 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +41.9% | +23.1pp | +4.0% | ✗ |
+| 2015-03-13 | $81.14 | Prudential Financial Q4 2014 results release | 2.50 | +0.64 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +44.2% | +24.4pp | +6.8% | ✗ |
+| 2015-03-20 | $82.68 | Prudential Financial Q4 2014 results release | 2.50 | +0.62 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.5% | +21.8pp | +5.8% | ✗ |
+| 2015-03-27 | $79.14 | Prudential Financial Q4 2014 results release | 2.50 | +0.67 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.9% | +21.0pp | +11.2% | ✗ |
+| 2015-04-02 | $80.53 | Prudential Financial Q4 2014 results release | 2.50 | +0.66 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +39.2% | +20.7pp | +10.0% | ✗ |
+| 2015-04-10 | $80.34 | Prudential Financial Q4 2014 results release | 2.50 | +0.66 | 0.52x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.3% | +22.1pp | +11.2% | ✗ |
+| 2015-04-17 | $79.13 | Prudential Financial Q4 2014 results release | 2.50 | +0.68 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.6% | +21.6pp | +13.6% | ✗ |
+| 2015-04-24 | $80.79 | Prudential Financial Q4 2014 results release | 2.50 | +0.65 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +40.2% | +24.0pp | +11.9% | ✗ |
+| 2015-05-01 | $83.36 | Prudential Financial Q4 2014 results release | 2.50 | +0.60 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +35.4% | +17.9pp | +9.2% | ✗ |
+| 2015-05-08 | $85.58 | Prudential Financial Q1 2015 results release | 2.65 | +0.20 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.8% | +15.4pp | +7.1% | ✗ |
+| 2015-05-15 | $85.46 | Prudential Financial Q1 2015 results release | 2.65 | +0.20 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.1% | +14.8pp | +8.0% | ✗ |
+| 2015-05-22 | $85.12 | Prudential Financial Q1 2015 results release | 2.65 | +0.22 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.1% | +12.4pp | +9.0% | ✗ |
+| 2015-05-29 | $84.61 | Prudential Financial Q1 2015 results release | 2.65 | +0.22 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +30.8% | +12.1pp | +10.2% | ✗ |
+| 2015-06-05 | $88.24 | Prudential Financial Q1 2015 results release | 2.65 | +0.16 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.0% | +5.4pp | +6.3% | ✗ |
+| 2015-06-12 | $89.24 | Prudential Financial Q1 2015 results release | 2.65 | +0.15 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.7% | +7.6pp | +5.7% | ✗ |
+| 2015-06-19 | $89.29 | Prudential Financial Q1 2015 results release | 2.65 | +0.15 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.7% | +7.4pp | +6.5% | ✗ |
+| 2015-06-26 | $90.72 | Prudential Financial Q1 2015 results release | 2.65 | +0.14 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.4% | +0.2pp | +5.5% | ✗ |
+| 2015-07-02 | $88.17 | Prudential Financial Q1 2015 results release | 2.65 | +0.17 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.0% | +8.0pp | +9.3% | ✗ |
+| 2015-07-10 | $87.36 | Prudential Financial Q1 2015 results release | 2.65 | +0.19 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.8% | +12.7pp | +11.1% | ✗ |
+| 2015-07-17 | $88.76 | Prudential Financial Q1 2015 results release | 2.65 | +0.16 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.7% | +11.9pp | +10.2% | ✗ |
+| 2015-07-24 | $87.85 | Prudential Financial Q1 2015 results release | 2.65 | +0.18 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.0% | +11.0pp | +12.2% | ✗ |
+| 2015-07-31 | $88.36 | Prudential Financial Q1 2015 results release | 2.65 | +0.17 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.4% | +12.9pp | +12.3% | ✗ |
+| 2015-08-07 | $89.41 | Prudential Financial Q2 2015 results release | 2.50 | -0.38 | 13.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.2% | +7.6pp | +11.9% | ✗ |
+| 2015-08-14 | $90.10 | Prudential Financial Q2 2015 results release | 2.50 | -0.39 | 14.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.7% | +2.6pp | +11.7% | ✗ |
+| 2015-08-21 | $80.77 | Prudential Financial Q2 2015 results release | 2.50 | -0.21 | 5.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.3% | +4.9pp | +25.3% | ✗ |
+| 2015-08-28 | $81.20 | Prudential Financial Q2 2015 results release | 2.50 | -0.22 | 5.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.5% | +6.3pp | +25.2% | ✗ |
+| 2015-09-04 | $77.10 | Prudential Financial Q2 2015 results release | 2.50 | -0.15 | 4.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.2% | +7.9pp | +32.5% | ✗ |
+| 2015-09-11 | $78.99 | Prudential Financial Q2 2015 results release | 2.50 | -0.18 | 4.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.1% | +3.8pp | +29.7% | ✗ |
+| 2015-09-18 | $75.83 | Prudential Financial Q2 2015 results release | 2.50 | -0.13 | 3.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.9% | +11.4pp | +35.8% | ✗ |
+| 2015-09-25 | $77.25 | Prudential Financial Q2 2015 results release | 2.50 | -0.15 | 4.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.8% | +10.0pp | +33.9% | ✗ |
+| 2015-10-02 | $75.40 | Prudential Financial Q2 2015 results release | 2.50 | -0.12 | 3.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.9% | +15.8pp | +37.9% | ✗ |
+| 2015-10-09 | $78.08 | Prudential Financial Q2 2015 results release | 2.50 | -0.16 | 4.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.0% | +16.3pp | +33.8% | ✗ |
+| 2015-10-16 | $79.27 | Prudential Financial Q2 2015 results release | 2.50 | -0.18 | 4.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.2% | +15.1pp | +32.4% | ✗ |
+| 2015-10-23 | $82.48 | Prudential Financial Q2 2015 results release | 2.50 | -0.25 | 6.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.3% | +13.4pp | +27.8% | ✗ |
+| 2015-10-30 | $82.50 | Prudential Financial Q2 2015 results release | 2.50 | -0.25 | 6.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.2% | +14.3pp | +28.5% | ✗ |
+| 2015-11-06 | $87.69 | Prudential Financial Q3 2015 results release | 2.65 | -0.11 | 4.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.7% | +7.1pp | +21.5% | ✗ |
+| 2015-11-13 | $84.29 | Prudential Financial Q3 2015 results release | 2.65 | -0.04 | 3.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.8% | +5.8pp | +26.8% | ✗ |
+| 2015-11-20 | $86.53 | Prudential Financial Q3 2015 results release | 2.65 | -0.08 | 4.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.0% | +5.2pp | +23.8% | ✗ |
+| 2015-11-27 | $86.28 | Prudential Financial Q3 2015 results release | 2.65 | -0.08 | 4.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.6% | +5.1pp | +24.3% | ✗ |
+| 2015-12-04 | $86.72 | Prudential Financial Q3 2015 results release | 2.65 | -0.08 | 4.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.3% | +10.9pp | +24.0% | ✗ |
+| 2015-12-11 | $80.69 | Prudential Financial Q3 2015 results release | 2.65 | +0.04 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +51.3% | +14.8pp | +33.6% | ✗ |
+| 2015-12-18 | $79.55 | Prudential Financial Q3 2015 results release | 2.65 | +0.06 | 2.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +53.3% | +14.5pp | +35.7% | ✗ |
+| 2015-12-24 | $82.55 | Prudential Financial Q3 2015 results release | 2.65 | +0.00 | 3.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.7% | +13.1pp | +31.0% | ✗ |
+| 2015-12-31 | $81.41 | Prudential Financial Q3 2015 results release | 2.65 | +0.02 | 3.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +48.4% | +12.9pp | +33.0% | ✗ |
+| 2016-01-08 | $73.05 | Prudential Financial Q3 2015 results release | 2.65 | +0.35 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +68.9% | +21.3pp | +48.6% | ✗ |
+| 2016-01-15 | $70.17 | Prudential Financial Q3 2015 results release | 2.65 | +0.39 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +85.2% | +32.2pp | +55.1% | ✗ |
+| 2016-01-22 | $69.87 | Prudential Financial Q3 2015 results release | 2.65 | +0.40 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +86.2% | +33.0pp | +56.2% | ✗ |
+| 2016-01-29 | $70.08 | Prudential Financial Q3 2015 results release | 2.65 | +0.39 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +87.2% | +35.4pp | +56.3% | ✗ |
+| 2016-02-05 | $65.35 | Prudential Financial Q3 2015 results release | 2.65 | +0.47 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +78.4% | +33.0pp | +68.0% | ✗ |
+| 2016-02-12 | $61.64 | Prudential Financial Q4 2015 results release | 2.65 | +0.52 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +84.4% | +37.2pp | +78.1% | ✗ |
+| 2016-02-19 | $65.36 | Prudential Financial Q4 2015 results release | 2.65 | +0.47 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +75.2% | +28.1pp | +67.9% | ✗ |
+| 2016-02-23 | $64.59 | Prudential Financial Q4 2015 results release | 2.15 | +1.17 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +78.0% | +30.3pp | +69.9% | ✓ |
+| 2016-03-04 | $71.47 | Prudential Financial Q4 2015 results release | 2.15 | +1.12 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.1% | +17.2pp | +53.4% | ✓ |
+| 2016-03-11 | $73.55 | Prudential Financial Q4 2015 results release | 2.15 | +1.11 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.1% | +16.0pp | +49.0% | ✓ |
+| 2016-03-18 | $74.94 | Prudential Financial Q4 2015 results release | 2.15 | +1.10 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.0% | +14.2pp | +46.1% | ✓ |
+| 2016-03-24 | $70.76 | Prudential Financial Q4 2015 results release | 2.15 | +1.13 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.7% | +19.0pp | +54.8% | ✓ |
+| 2016-04-01 | $73.25 | Prudential Financial Q4 2015 results release | 2.15 | +1.11 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.6% | +17.8pp | +49.5% | ✓ |
+| 2016-04-08 | $70.17 | Prudential Financial Q4 2015 results release | 2.15 | +1.13 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.4% | +22.8pp | +55.9% | ✓ |
+| 2016-04-15 | $76.01 | Prudential Financial Q4 2015 results release | 2.15 | +1.09 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.1% | +13.0pp | +43.9% | ✓ |
+| 2016-04-22 | $79.58 | Prudential Financial Q4 2015 results release | 2.15 | +1.07 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.0% | +10.0pp | +37.5% | ✓ |
+| 2016-04-29 | $77.64 | Prudential Financial Q4 2015 results release | 2.15 | +1.08 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.3% | +12.6pp | +40.9% | ✓ |
+| 2016-05-06 | $76.05 | Prudential Financial Q1 2016 results release | 2.15 | +1.09 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.2% | +6.4pp | +43.7% | ✓ |
+| 2016-05-10 | $77.16 | Prudential Financial Q1 2016 results release | 1.95 | +0.89 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.5% | +3.5pp | +41.5% | ✓ |
+| 2016-05-20 | $77.67 | Prudential Financial Q1 2016 results release | 1.95 | +0.88 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.7% | +2.1pp | +40.4% | ✓ |
+| 2016-05-27 | $79.54 | Prudential Financial Q1 2016 results release | 1.95 | +0.87 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.5% | -0.4pp | +37.0% | ✓ |
+| 2016-06-03 | $76.12 | Prudential Financial Q1 2016 results release | 1.95 | +0.89 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.0% | +3.4pp | +43.0% | ✓ |
+| 2016-06-10 | $73.54 | Prudential Financial Q1 2016 results release | 1.95 | +0.91 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.2% | +8.3pp | +47.9% | ✓ |
+| 2016-06-17 | $72.19 | Prudential Financial Q1 2016 results release | 1.95 | +0.92 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.1% | +6.3pp | +50.4% | ✓ |
+| 2016-06-24 | $70.91 | Prudential Financial Q1 2016 results release | 1.95 | +0.93 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.8% | +4.9pp | +52.9% | ✓ |
+| 2016-07-01 | $71.00 | Prudential Financial Q1 2016 results release | 1.95 | +0.92 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.4% | +6.7pp | +52.3% | ✓ |
+| 2016-07-08 | $70.99 | Prudential Financial Q1 2016 results release | 1.95 | +0.92 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.3% | +8.3pp | +52.0% | ✓ |
+| 2016-07-15 | $75.11 | Prudential Financial Q1 2016 results release | 1.95 | +0.90 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.8% | +0.9pp | +43.3% | ✓ |
+| 2016-07-22 | $75.76 | Prudential Financial Q1 2016 results release | 1.95 | +0.89 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.9% | +0.8pp | +41.6% | ✓ |
+| 2016-07-29 | $75.29 | Prudential Financial Q1 2016 results release | 1.95 | +0.89 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.6% | +5.6pp | +42.1% | ✓ |
+| 2016-08-05 | $76.03 | Prudential Financial Q2 2016 results release | 1.95 | +0.89 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.9% | +4.6pp | +40.4% | ✓ |
+| 2016-08-09 | $77.48 | Prudential Financial Q2 2016 results release | 1.75 | +0.73 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.0% | +2.0pp | +37.6% | ✓ |
+| 2016-08-19 | $76.18 | Prudential Financial Q2 2016 results release | 1.75 | +0.73 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.9% | +2.1pp | +39.7% | ✓ |
+| 2016-08-26 | $77.57 | Prudential Financial Q2 2016 results release | 1.75 | +0.72 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.3% | -1.4pp | +37.1% | ✓ |
+| 2016-09-02 | $79.49 | Prudential Financial Q2 2016 results release | 1.75 | +0.71 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.7% | -5.7pp | +33.7% | ✗ |
+| 2016-09-09 | $79.18 | Prudential Financial Q2 2016 results release | 1.75 | +0.71 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.2% | -7.1pp | +34.2% | ✓ |
+| 2016-09-16 | $79.42 | Prudential Financial Q2 2016 results release | 1.75 | +0.71 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.8% | -6.5pp | +33.7% | ✓ |
+| 2016-09-23 | $80.34 | Prudential Financial Q2 2016 results release | 1.75 | +0.70 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.3% | -1.5pp | +32.1% | ✓ |
+| 2016-09-30 | $81.65 | Prudential Financial Q2 2016 results release | 1.75 | +0.70 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.9% | -7.0pp | +29.9% | ✗ |
+| 2016-10-07 | $84.53 | Prudential Financial Q2 2016 results release | 1.75 | +0.67 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.1% | -7.3pp | +25.4% | ✗ |
+| 2016-10-14 | $84.43 | Prudential Financial Q2 2016 results release | 1.75 | +0.67 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.4% | -10.7pp | +25.3% | ✗ |
+| 2016-10-21 | $83.15 | Prudential Financial Q2 2016 results release | 1.75 | +0.68 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.1% | -8.6pp | +27.0% | ✗ |
+| 2016-10-28 | $84.50 | Prudential Financial Q2 2016 results release | 1.75 | +0.66 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.3% | -15.2pp | +24.5% | ✗ |
+| 2016-11-04 | $85.79 | Prudential Financial Q3 2016 results release | 1.75 | +0.64 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.3% | -15.8pp | +22.2% | ✗ |
+| 2016-11-08 | $88.75 | Prudential Financial Q3 2016 results release | 2.50 | +1.67 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.5% | -19.1pp | +17.9% | ✗ |
+| 2016-11-18 | $99.15 | Prudential Financial Q3 2016 results release | 2.50 | +1.61 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.9% | -31.7pp | +5.1% | ✗ |
+| 2016-11-25 | $100.79 | Prudential Financial Q3 2016 results release | 2.50 | +1.59 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.5% | -27.7pp | +3.1% | ✗ |
+| 2016-12-02 | $101.73 | Prudential Financial Q3 2016 results release | 2.50 | +1.58 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.3% | -31.3pp | +1.8% | ✗ |
+| 2016-12-09 | $106.02 | Prudential Financial Q3 2016 results release | 2.50 | +1.55 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -12.8% | -33.5pp | -2.8% | ✗ |
+| 2016-12-16 | $105.77 | Prudential Financial Q3 2016 results release | 2.50 | +1.55 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -15.9% | -35.4pp | -3.2% | ✗ |
+| 2016-12-23 | $106.20 | Prudential Financial Q3 2016 results release | 2.50 | +1.55 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -19.9% | -30.9pp | -4.3% | ✗ |
+| 2016-12-30 | $104.06 | Prudential Financial Q3 2016 results release | 2.50 | +1.57 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -16.0% | -31.3pp | -2.9% | ✗ |
+| 2017-01-06 | $105.15 | Prudential Financial Q3 2016 results release | 2.50 | +1.35 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -12.8% | -28.3pp | -4.4% | ✗ |
+| 2017-01-13 | $105.23 | Prudential Financial Q3 2016 results release | 2.50 | +1.35 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -10.3% | -28.8pp | -5.1% | ✗ |
+| 2017-01-20 | $105.59 | Prudential Financial Q3 2016 results release | 2.50 | +1.34 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -6.4% | -28.3pp | -6.0% | ✗ |
+| 2017-01-27 | $106.59 | Prudential Financial Q3 2016 results release | 2.50 | +1.34 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -6.6% | -27.0pp | -7.4% | ✗ |
+| 2017-02-03 | $106.33 | Prudential Financial Q3 2016 results release | 2.50 | +1.34 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -6.4% | -28.4pp | -7.8% | ✗ |
+| 2017-02-10 | $108.75 | Prudential Financial Q4 2016 results release | 2.50 | +1.31 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -10.3% | -31.4pp | -10.1% | ✗ |
+| 2017-02-17 | $111.11 | Prudential Financial Q4 2016 results release | 2.50 | +1.29 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -10.0% | -32.2pp | -12.3% | ✗ |
+| 2017-02-22 | $110.50 | Prudential Financial Q4 2016 results release | 2.30 | +0.39 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -7.8% | -30.1pp | -12.0% | ✗ |
+| 2017-03-03 | $112.56 | Prudential Financial Q4 2016 results release | 2.30 | +0.35 | 0.69x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -8.1% | -29.9pp | -13.8% | ✗ |
+| 2017-03-10 | $111.06 | Prudential Financial Q4 2016 results release | 2.30 | +0.38 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -9.8% | -29.5pp | -12.9% | ✗ |
+| 2017-03-17 | $109.92 | Prudential Financial Q4 2016 results release | 2.30 | +0.39 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -6.5% | -29.4pp | -12.2% | ✗ |
+| 2017-03-24 | $105.44 | Prudential Financial Q4 2016 results release | 2.30 | +0.46 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -8.2% | -31.9pp | -8.7% | ✗ |
+| 2017-03-31 | $106.68 | Prudential Financial Q4 2016 results release | 2.30 | +0.44 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -7.5% | -31.6pp | -10.0% | ✗ |
+| 2017-04-07 | $105.86 | Prudential Financial Q4 2016 results release | 2.30 | +0.45 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -0.5% | -27.5pp | -9.4% | ✗ |
+| 2017-04-13 | $102.92 | Prudential Financial Q4 2016 results release | 2.30 | +0.50 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +5.2% | -23.9pp | -6.9% | ✗ |
+| 2017-04-21 | $105.65 | Prudential Financial Q4 2016 results release | 2.30 | +0.45 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +4.8% | -23.2pp | -9.4% | ✗ |
+| 2017-04-28 | $107.03 | Prudential Financial Q4 2016 results release | 2.30 | +0.43 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.5% | -24.0pp | -10.6% | ✗ |
+| 2017-05-05 | $108.73 | Prudential Financial Q1 2017 results release | 2.30 | +0.41 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +1.1% | -25.7pp | -12.0% | ✗ |
+| 2017-05-09 | $107.88 | Prudential Financial Q1 2017 results release | 2.00 | +0.15 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -0.2% | -24.1pp | -11.3% | ✗ |
+| 2017-05-19 | $103.99 | Prudential Financial Q1 2017 results release | 2.00 | +0.21 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +0.9% | -23.3pp | -8.0% | ✗ |
+| 2017-05-26 | $105.07 | Prudential Financial Q1 2017 results release | 2.00 | +0.20 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -0.2% | -21.4pp | -9.0% | ✗ |
+| 2017-06-02 | $106.42 | Prudential Financial Q1 2017 results release | 2.00 | +0.17 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -6.5% | -23.4pp | -10.2% | ✗ |
+| 2017-06-09 | $107.75 | Prudential Financial Q1 2017 results release | 2.00 | +0.15 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -1.1% | -23.5pp | -11.3% | ✗ |
+| 2017-06-16 | $107.71 | Prudential Financial Q1 2017 results release | 2.00 | +0.16 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -1.3% | -24.2pp | -11.3% | ✗ |
+| 2017-06-23 | $103.36 | Prudential Financial Q1 2017 results release | 2.00 | +0.23 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.2% | -21.9pp | -7.5% | ✗ |
+| 2017-06-30 | $108.14 | Prudential Financial Q1 2017 results release | 2.00 | +0.14 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -0.0% | -25.5pp | -11.5% | ✗ |
+| 2017-07-07 | $111.36 | Prudential Financial Q1 2017 results release | 2.00 | +0.09 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -1.4% | -28.9pp | -14.0% | ✗ |
+| 2017-07-14 | $111.41 | Prudential Financial Q1 2017 results release | 2.00 | +0.09 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -1.6% | -28.3pp | -13.9% | ✗ |
+| 2017-07-21 | $111.74 | Prudential Financial Q1 2017 results release | 2.00 | +0.08 | 0.69x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -3.2% | -27.8pp | -14.1% | ✗ |
+| 2017-07-28 | $113.20 | Prudential Financial Q1 2017 results release | 2.00 | +0.06 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -2.5% | -29.0pp | -15.1% | ✗ |
+| 2017-08-04 | $112.49 | Prudential Financial Q2 2017 results release | 2.00 | +0.07 | 0.69x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -15.0% | -37.4pp | -14.6% | ✗ |
+| 2017-08-08 | $111.48 | Prudential Financial Q2 2017 results release | 2.45 | +0.51 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -16.5% | -39.4pp | -14.1% | ✗ |
+| 2017-08-18 | $101.95 | Prudential Financial Q2 2017 results release | 2.45 | +0.68 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -13.3% | -36.6pp | -6.4% | ✗ |
+| 2017-08-25 | $102.82 | Prudential Financial Q2 2017 results release | 2.45 | +0.67 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -15.9% | -36.6pp | -7.5% | ✗ |
+| 2017-09-01 | $103.15 | Prudential Financial Q2 2017 results release | 2.45 | +0.66 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -15.2% | -37.4pp | -8.2% | ✗ |
+| 2017-09-08 | $98.91 | Prudential Financial Q2 2017 results release | 2.45 | +0.72 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -9.5% | -34.6pp | -4.6% | ✗ |
+| 2017-09-15 | $102.78 | Prudential Financial Q2 2017 results release | 2.45 | +0.66 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -5.5% | -29.9pp | -8.4% | ✗ |
+| 2017-09-22 | $105.00 | Prudential Financial Q2 2017 results release | 2.45 | +0.62 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -8.2% | -32.0pp | -10.6% | ✗ |
+| 2017-09-29 | $106.32 | Prudential Financial Q2 2017 results release | 2.45 | +0.59 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -8.3% | -30.0pp | -11.9% | ✗ |
+| 2017-10-06 | $109.65 | Prudential Financial Q2 2017 results release | 2.45 | +0.54 | 0.66x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -13.6% | -33.5pp | -14.9% | ✗ |
+| 2017-10-13 | $109.11 | Prudential Financial Q2 2017 results release | 2.45 | +0.54 | 0.66x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -11.3% | -31.6pp | -14.7% | ✗ |
+| 2017-10-20 | $110.78 | Prudential Financial Q2 2017 results release | 2.45 | +0.51 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -12.4% | -32.4pp | -16.2% | ✗ |
+| 2017-10-27 | $112.02 | Prudential Financial Q2 2017 results release | 2.45 | +0.49 | 0.69x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -11.5% | -32.6pp | -17.1% | ✗ |
+| 2017-11-03 | $111.84 | Prudential Financial Q3 2017 results release | 2.45 | +0.49 | 0.69x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -10.3% | -32.8pp | -17.0% | ✗ |
+| 2017-11-07 | $111.94 | Prudential Financial Q3 2017 results release | 2.35 | +0.42 | 0.69x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -11.4% | -34.6pp | -17.1% | ✗ |
+| 2017-11-17 | $110.25 | Prudential Financial Q3 2017 results release | 2.35 | +0.45 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -8.4% | -33.4pp | -15.9% | ✗ |
+| 2017-11-24 | $108.92 | Prudential Financial Q3 2017 results release | 2.35 | +0.48 | 0.66x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -6.8% | -30.2pp | -14.8% | ✗ |
+| 2017-12-01 | $115.40 | Prudential Financial Q3 2017 results release | 2.35 | +0.36 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -12.3% | -35.1pp | -19.6% | ✗ |
+| 2017-12-08 | $117.15 | Prudential Financial Q3 2017 results release | 2.35 | +0.34 | 0.74x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -14.7% | -37.3pp | -20.8% | ✗ |
+| 2017-12-15 | $115.73 | Prudential Financial Q3 2017 results release | 2.35 | +0.36 | 0.73x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -12.1% | -34.6pp | -19.6% | ✗ |
+| 2017-12-22 | $116.16 | Prudential Financial Q3 2017 results release | 2.35 | +0.35 | 0.73x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -12.1% | -36.0pp | -19.7% | ✗ |
+| 2017-12-29 | $114.98 | Prudential Financial Q3 2017 results release | 2.35 | +0.38 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -12.3% | -37.3pp | -18.7% | ✗ |
