@@ -182,7 +182,7 @@
    "filed": "accepted 2009-11-24 07:32 ET, before the open",
    "title": "Medtronic, Inc. 8-K (Item 2.02): Q2 FY10 earnings release, exhibit 99",
    "url": "https://www.sec.gov/Archives/edgar/data/64670/000095012309065420/0000950123-09-065420.txt",
-   "supports": "Q2 FY10 print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported and without the listed charges; the fiscal 2010 EPS range and constant currency revenue outlook"
+   "supports": "Q2 FY10 print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported and without the listed charges; the FY10 EPS range and constant currency revenue outlook"
   },
   "MD27": {
    "published": "2007-09-05",
@@ -355,7 +355,7 @@
    "cash_return_text": "21.7 million shares repurchased in fiscal 2007",
    "groups": [
     [
-     "Cardiac Rhythm Mgmt",
+     "Cardiac Rhythm",
      4.876,
      1.7
     ],
@@ -536,7 +536,7 @@
    "cash_return_text": "30.7 million shares repurchased in fiscal 2008",
    "groups": [
     [
-     "Cardiac Rhythm Disease Management",
+     "Cardiac Rhythm",
      4.963,
      1.8
     ],
@@ -713,7 +713,7 @@
    "cash_return_text": "16.5 million shares repurchased in fiscal 2009 and 60 million more authorized on June 18, 2009",
    "groups": [
     [
-     "Cardiac Rhythm Disease Management",
+     "Cardiac Rhythm",
      5.014,
      1.0
     ],

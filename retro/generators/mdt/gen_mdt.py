@@ -167,7 +167,7 @@ for q, (sid, acc) in REL.items():
     src(sid, acc, f"8-K (Item {'12' if ROWS[acc][0] < '2004-08-23' else '2.02'}): {q} earnings release, exhibit 99",
         "the year's net earnings per diluted share without the charges it lists" if int(sid[2:]) <= 16 else
         f"{q} print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported and without the listed charges" +
-        ("; the fiscal 2010 EPS range and constant currency revenue outlook" if q == "Q2 FY10" else "") +
+        ("; the FY10 EPS range and constant currency revenue outlook" if q == "Q2 FY10" else "") +
         ("; the dividend declared" if q == "Q1 FY10" else ""))
 QD = {"MD27": ("0000897101-07-001892", "10-Q of the quarter ended July 27, 2007"),
       "MD28": ("0000897101-08-001858", "10-Q of the quarter ended July 25, 2008")}
@@ -304,7 +304,7 @@ for fy in (2007, 2008, 2009):
     groups = []
     for s in SEGS[fy]:
         v, _ = row(D[fy], re.escape(s), r"^Net Sales$")
-        groups.append([s if s != "CRDM" else "Cardiac Rhythm Mgmt", round(v[0] / 1000, 4), pct1(v[1], v[0])])
+        groups.append(["Cardiac Rhythm" if s == "CRDM" or s.startswith("Cardiac Rhythm") else s, round(v[0] / 1000, 4), pct1(v[1], v[0])])
     assert abs(sum(g[1] for g in groups) - cur["sales"] / 1000) < 0.0025, (fy, groups)
     quote(K10[fy], WHY[fy]), quote(K10[fy], RISK), quote(D[fy], BUY[fy]), quote(D[fy], FXQ[fy][0])
     for t in (text(K10[fy])[0], text(D[fy])[0]):

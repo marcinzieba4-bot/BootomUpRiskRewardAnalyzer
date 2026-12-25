@@ -9699,6 +9699,60 @@
     "note": "a Nordic paint company (PPG 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 79879 (the 10-K 0000079879-18-000010); not read beyond the search result; no model of any other ticker found with it"
    },
    {
+    "term": "Medtronic plc",
+    "first_seen": "2014-06-16",
+    "approx": true,
+    "note": "the name of the Irish holding company (1,000 of 2,018 results returned) (MDT 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 64670 and 1613103; not read beyond the search result; in no fact sheet, builder or engine template of any ticker"
+   },
+   {
+    "term": "Symplicity",
+    "first_seen": "2011-03-09",
+    "approx": true,
+    "note": "a renal denervation system (MDT 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 64670 and 1613103; not read beyond the search result; in no fact sheet, builder or engine template of any ticker"
+   },
+   {
+    "term": "MiniMed 530G",
+    "first_seen": "2012-09-05",
+    "approx": true,
+    "note": "an insulin pump system (MDT 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 64670 and 1613103; not read beyond the search result; in no fact sheet, builder or engine template of any ticker"
+   },
+   {
+    "term": "MiniMed 670G",
+    "first_seen": "2016-05-31",
+    "approx": true,
+    "note": "an insulin pump system (MDT 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 64670 and 1613103; not read beyond the search result; in no fact sheet, builder or engine template of any ticker"
+   },
+   {
+    "term": "HeartWare",
+    "first_seen": "2016-06-27",
+    "approx": true,
+    "note": "a maker of heart pumps (MDT 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 64670 and 1613103; not read beyond the search result; in no fact sheet, builder or engine template of any ticker"
+   },
+   {
+    "term": "Mazor Robotics",
+    "first_seen": "2016-08-22",
+    "approx": true,
+    "note": "a maker of surgical robots (MDT 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 64670 and 1613103; not read beyond the search result; in no fact sheet, builder or engine template of any ticker"
+   },
+   {
+    "term": "Hugo RAS",
+    "first_seen": "2021-09-02",
+    "approx": true,
+    "note": "a surgical robot (MDT 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 64670 and 1613103; not read beyond the search result; in no fact sheet, builder or engine template of any ticker"
+   },
+   {
+    "term": "Simplera",
+    "first_seen": "2022-12-01",
+    "approx": true,
+    "note": "a glucose sensor (MDT 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 64670 and 1613103; not read beyond the search result; in no fact sheet, builder or engine template of any ticker"
+   },
+   {
+    "term": "PulseSelect",
+    "first_seen": "2023-05-25",
+    "approx": true,
+    "note": "an ablation system (MDT 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 64670 and 1613103; not read beyond the search result; in no fact sheet, builder or engine template of any ticker"
+   },
+   {
     "term": "Ennis-Flint",
     "first_seen": "2021-01-21",
     "approx": true,
