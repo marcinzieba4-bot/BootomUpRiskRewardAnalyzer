@@ -117019,7 +117019,7 @@ interest, gone from the FY14 range; the new parent of 2015 under CIK 1613103, wi
 
 <!-- end of MDT -->
 
-## CVS (CVS Caremark Corporation, later CVS Health Corporation): the hundred-and-eighty-fifth ticker, in staging, 2008-2013
+## CVS (CVS Caremark Corporation, later CVS Health Corporation): the hundred-and-eighty-fifth ticker, in staging, 2008-2017
 
 The CVS series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/CVS.json`), generator
 (`retro/generators/cvs/gen_cvs.py`), builder (`retro/build_cvs.py`, from TGT's) and engine (`retro/templates/cvs_engine.py.tmpl`, the LOW signal
@@ -117198,6 +117198,84 @@ Judgement calls that could carry hindsight:
 
 **For the next range (2014-2017).** Start at the Q4 FY13 release and the FY2013 10-K, both of 2014-02-11 and both before the open. The ten years then start at fiscal 2004, whose diluted shares are in the FY2006 10-K. The fiscal 2014
 GAAP range ($4.09-4.23) is already in the sheet. ECOMMERCE goes live on 2015-01-01 for physical retail and needs a reading from the 10-Ks' own words; the builder still refuses events.
+
+### CVS 2014-2017: ECOMMERCE on the watch list, two acquisitions in growth
+
+208 more dates (2014-01-10 to 2017-12-29), none refused; 2013-12-31 already covers the first ISO week of 2014. `gen_cvs_2014.py` loads the committed sheet, checks its hash and only appends. The
+builder gains the ECOMMERCE encoding; the engine is unchanged, and all 314 earlier models rebuild byte for byte.
+
+```bash
+python3 -I retro/generators/cvs/gen_cvs_2014.py --filings <dir> --check     # the docstring lists the downloads
+python3 retro/build_cvs.py --weekly 2014-01-06 2017-12-31                   # 208 dates, 2014-01-10 .. 2017-12-29
+python3 retro/generators/cvs/controls_cvs.py 2014-01-06 2017-12-31
+python3 retro/generators/cvs/sens_cvs_2014.py <scratch>
+```
+
+Read: the FY2013 to FY2016 10-Ks, the 16 earnings and 3 analyst-day releases of 2014-2017, and the 8-Ks on the name, the tobacco exit, Omnicare, Target and the insurer. The other 8-Ks were screened by item and
+title. The first-year diluted share counts come from the FY2006 to FY2009 10-Ks. 403 strings pass `verbatim.py`. Yahoo matches the 10-Ks' quarterly tables for 2013-2016 within a cent: the day's extremes
+to 2014, closing prices from the FY2015 10-K, which changes its table's basis. Decided on 2026-12-25, before any outcome of these dates was computed:
+
+- **EPS stays GAAP from continuing operations.** The company publishes its figure without one-offs only as 'adjusted EPS', which also adds back amortization. So these stay in: the $0.04 legal gain of 2013, the $0.27
+  loss on early extinguishment of debt of 2014 ($3.96), the acquisition costs and legal charge of 2015 ($4.62), and the $643 million debt loss and integration costs of 2016 ($4.91). None comes near half the year's
+  income; no year is excluded.
+- **Prescriptions counted at pick-up.** The Q4 FY13 release corrects when drugstore prescriptions become revenue, in every period it shows; the FY2013 10-K, filed the same morning, restates 2009-2012 (2012 EPS $3.02 for
+  $3.03). The year-ago inventories of Q1 to Q3 FY14 still come from the 2013 releases, before the correction; raising them by the year-end 2012 recast moves no class.
+- **Guides.** Every release gives the year's GAAP range. It follows the one-offs: fiscal 2014 falls to $3.93-3.96 with the debt loss, 2015 to $4.64-4.71, 2016 from $5.28-5.43 to $4.82-4.88 in four steps, as the company
+  adds integration costs only once booked. The next year's range from an analyst day or the Q3 FY16 release is recorded but inert until the Q4 release.
+- **No filing guides revenue in numbers,** so BASE keeps the latest quarter's growth, acquisitions in: Coram (January 16, 2014), Omnicare (August 18, 2015) and Target's pharmacies (December 16, 2015). Growth of
+  +10.3 to +18.9% in the last two's quarters is the call the 2016 classes lean on.
+- **The share-count term turns.** To the FY2015 vintage the ten years start before the 2007 merger and its shares read as dilution (3.0 to 4.2 points a year). From the FY2016 10-K (2017-02-10) they start with 2007, and the term is a
+  buyback of 2.7 points. BASE jumps with it, and the worst year stays 2010 (-2.4%).
+- **Name:** CVS Health Corporation from 2014-09-04 (the 8-K of September 3 came after the close). The retail segment is "Retail/LTC" from the Q3 FY15 release.
+- **ECOMMERCE on the watch list from 2015-01-02** (the WMT, HD and TGT encoding). The theme is live from 2015-01-01 and scoped to physical retail. Each 10-K's competition risk factor names online rivals: "Internet companies"
+  (FY2013 to FY2015), "on-line and other discount retailers" (FY2015, FY2016). It is company-acknowledged with no market read; the factor pair nets to zero, so only text changes. The registry's market-pricing event
+  (2017-06-16) names no drugstore chain and re-files nothing: DURABLE throughout.
+- **Other themes that go live,** no event: STREAMING (linear television) and ENERGY_TRANSITION (fossil energy) do not reach a pharmacy company, and CLOUD's scope still does not.
+- **Dividends,** each from the first filing read that states it: $0.35 a quarter (2014-12-16), $0.425 (2015-12-16), $0.50 (2016-12-15, given as $2.00 a year).
+- **Adds nothing:** the tobacco exit (February 5, 2014: about $0.17 a share a year, the guidance not affected), whose lost sales show in same-store sales from Q3 FY14; the Omnicare and Target agreements (adjusted EPS effects
+  only; the smaller 2015 buyback enters with the August guide); the 8-K/As of 2016-05-03 and 2016-11-08 (cash-flow guidance only); the agreement of December 3, 2017 to buy Aetna (no guided figure changes, closing expected in the
+  second half of 2018); the debt offerings and tenders. The Tax Act has no figure in a filing of the range.
+- **Anachronism list:** "Retail/LTC" (2015-10-30, the Q3 FY15 release).
+
+**Checks.** `run` passes on 208 of 208 dates; its only warnings are the next year's number in dividend and guide words the company had published. `leak_scan --show 9999`: 0 hits. `forward_refs`: 3, the payment years the dividend
+announcements state themselves. `selftext`: 0 misses in 552 tokens. Controls: 48 altered facts, none changes an earlier date, 40 change the first weekly date on or after publication, 8 are inert (four early guides for the next
+year; four full-year revenues of Q4 prints, which the 10-K replaces before the next weekly date or on it). Firewall: 0 files changed at 28 cutoffs (every source date of the range, 2014-01-01, 2015-01-01,
+2015-08-04, 2015-12-12, 2017-06-16, 2018-01-01).
+
+Seen in the build (method behaviour, not tuned):
+- **163 dates RICH, 41 CHEAP, 4 FAIR; 70 BUY, 63 AVOID, 38 ACCUMULATE, 37 WATCHLIST.** Every date of 2014 and 2015 is RICH; CHEAP dates run from 2016-02-10 to 2017-11-24.
+- **Class and tier part ways in 2017:** all 52 dates read BUY on the scenario prices, 28 of them RICH on the composite, because from May the signals are at or near BEAR (same-store sales -2.6 to -4.7%, revenue growth 3.0 to 4.5%).
+- **BASE** runs from +0.4 to +9.3%/yr in 2014-2015, +8.0 to +15.9% on the acquisition quarters, +14.4% on 2017-02-10 and +5.7 to +7.2% after. BULL is +11 to +16%, XBULL +20.3 to +20.6%.
+- **The multiple** peaks at 25.5x on 2015-01-23, on the 2014 guide cut by the debt loss, and falls to 13.8x on 2017-11-07. The price is above the EPP floor on every date.
+- **101 of the 208 dates change class in at least one robustness variant.**
+
+How far each call moves the classes (208 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| every data signal at its XBULL value | 108 (to CHEAP or FAIR) | 0 |
+| every quarter's growth at same-store sales | 45 (43 to RICH) | 9 |
+| every data signal at its BEAR value | 45 (to RICH) | 0 |
+| a five-year P/E window | 44 (42 to CHEAP) | 81 |
+| the six Omnicare and Target quarters' growth at same-store sales | 38 (to RICH) | 9 |
+| 2006-2017 on adjusted EPS, amortization added back | 25 (18 to CHEAP) | 21 |
+| 2012-2017 without the one-offs (adjusted EPS less the amortization after tax, worked out here) | 21 (14 to CHEAP) | 18 |
+| no share-count term | 15 (both ways) | 15 |
+| EPP floor at the 10th-percentile P/E | 15 (away from CHEAP) | 0 |
+| every year at reported EPS | 2 (to RICH) | 16 |
+| the four Coram quarters' growth at same-store sales | 0 | 0 |
+| the year-ago inventories of Q1 to Q3 FY14 on the recast basis | 0 | 0 |
+| no ECOMMERCE watch | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- Omnicare and Target in growth as published: 34 of the 41 CHEAP dates rest on it;
+- the ten-year P/E window (frozen rule; 44 classes);
+- GAAP with its one-offs, year and guide (21 classes against a worked-out figure without them, 25 against adjusted EPS);
+- the signal set of 2008, whose thresholds come from a drugstore chain of fiscal 1997-2006, now read on a company whose larger segment is pharmacy services;
+- ECOMMERCE company-acknowledged and not re-filed (no price state moves; the class label would). Press reports of 2017 on Amazon and pharmacy are not company filings and were not searched, so none is recorded.
+
+**For the next range (2018-2021).** Start at the Q4 FY17 release (8-K of 2018-02-08, before the open) and the FY2017 10-K (accepted 2018-02-14 after the close). A release of 2018-01-04 (items 2.02 and 7.01) comes first: check it for guidance. The ten years
+then start at fiscal 2008, whose diluted shares are in the FY2010 10-K. Fiscal 2017 may hold a Tax Act benefit: test it on the release. The new revenue standard and the pending purchase of Aetna follow; test each year for one-offs on its own release.
 
 <!-- end of CVS -->
 
