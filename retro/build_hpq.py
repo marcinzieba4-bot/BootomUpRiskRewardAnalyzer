@@ -55,6 +55,12 @@ Added for 2018-2021 (retro/README.md, "HPQ 2018-2021"; decided before any model 
     rule): the last full year's EPS stands until the next range in numbers;
   - EV and CRYPTO are out of scope from the day each goes live: they cover vehicles and payments.
 
+Added for 2022-2026 (retro/README.md, "HPQ 2022-2026"; decided before any model of the range was built; no earlier model changes):
+  - the 10-K/A of September 2023, which revises fiscal 2020-2022, is a history vintage from its own day;
+  - a release that guides a year on non-GAAP EPS only ('nongaap_only') is shown and is no field: the last full year's EPS stands (the ETR rule);
+  - GENAI and GLP1 are out of scope from the day each goes live: software, services and content; food and health. What the company's own 10-K
+    says of AI is quoted with that reading, whichever way it points.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. A release after the close is dated the next trading day; a print so dated on a Friday, the week's last
 trading day, meets that day's close (public before the open; the AVGO rule). Releases of 2011-05-17 and 2012-11-20 came before the open.
@@ -89,7 +95,8 @@ INV_NR = [('float(LATEST["inventory_gap_pp"])', "None"), ("inventories {L['inven
           ("{sval-sig[6]:>+9.1f}", "{_now(None if sig[6] is None else sval - sig[6], ''):>9}")]
 # themes that go live in the range and never cover the company: the registry's scope in a few words (each reading is in the README)
 OUT_OF_SCOPE = {"ECOMMERCE": "physical retail", "STREAMING": "television networks", "ENERGY_TRANSITION": "oil, gas and coal",
-                "EV": "combustion-engine vehicles and fuel retail", "CRYPTO": "payments networks and banks"}
+                "EV": "combustion-engine vehicles and fuel retail", "CRYPTO": "payments networks and banks",
+                "GENAI": "software seats, services hours and content that generative AI replaces", "GLP1": "food, drink and medical devices"}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"revenue": (-25, -7, 10, 29), "gross_margin": (-450, -230, -20, 90), "opex_gap": (20, 8, -4, -10),
                      "inventory_gap": (22, 7, -7, -24), "op_margin": (-320, -130, 60, 580)}
@@ -98,7 +105,7 @@ RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "quote", "kind", "prior_label", "prior_sales_m", "prior_source", "level_m",
               "reported_pct", "yoy_pct", "seq_pct", "seq_base_m", "seq_label", "fx_points", "fx_quote", "lc_stated_pct", "lc_quote", "display"}
 FY_GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_quote", "eps_range", "revenue_m", "revenue_pct", "revenue_quote", "scope", "refers_to",
-                 "eps_bound", "eps_loss_range", "withdrawn"}
+                 "eps_bound", "eps_loss_range", "withdrawn", "nongaap_only", "reason"}
 WEAR = "Hewlett-Packard's\n# history starts with FY2003, after the FY2002 loss, and is long enough for every line, so each is r2's."   # the engine's comment
 
 
@@ -177,7 +184,7 @@ def check_guide(g):
 
 def check_fy_guide(g):
     assert set(g) <= FY_GUIDE_KEYS, (g["doc"], "a fiscal-year guide field with no encoding yet; decide one first")
-    k = [k for k in ("eps_range", "eps_bound", "eps_loss_range", "withdrawn") if k in g]
+    k = [k for k in ("eps_range", "eps_bound", "eps_loss_range", "withdrawn", "nongaap_only") if k in g]
     assert len(k) == 1, (g["doc"], "one form of EPS guide")
     if k[0] in ("eps_range", "eps_loss_range"):
         assert 0 < g[k[0]][0] <= g[k[0]][1], g["doc"]
@@ -285,7 +292,8 @@ def build(as_of, facts, raw, spx, engine, out):
     next_q = f"Q{nq % 4 + 1} FY{(latest['fy'] + (1 if nq == 4 else 0)) % 100:02d}"
 
     # ── current-FY EPS: the midpoint of the latest GAAP EPS range for the fiscal year (the last numeric range stands) ──
-    fy_all = [g for g in fy_guides if g["fy"] == cur_fy]
+    fy_all = [g for g in fy_guides if g["fy"] == cur_fy and "nongaap_only" not in g]
+    ng_only = [g for g in fy_guides if g["fy"] == cur_fy and "nongaap_only" in g]     # (2022-2026) a non-GAAP range alone: shown, no field
     gone_at = max((i for i, g in enumerate(fy_all) if "withdrawn" in g), default=None)
     pulled = fy_all[gone_at] if gone_at is not None else None      # a withdrawal voids the ranges before it (the LOW and MAR rule)
     fy_all = fy_all[gone_at + 1:] if pulled else fy_all
@@ -307,6 +315,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if fyg and not guided_loss and fr is None:         # an EPS guide and no revenue guide (from the Q4 FY11 release on)
         fy_rev_b = fy_rev_label = None
         fy_text = f"{fy_now} ({fg['doc']}): '{fg['eps_quote']}'"
+        if cur_fy > 2021 and lastg["published"] < latest["published"]:
+            fy_text += f"; the {latest['quarter']} release gives no fiscal-year range, so this one stands"
         assert "eps_range" in lastg, as_of
     elif fyg and not guided_loss:
         last_rev = rev[last_rev_fy]
@@ -329,6 +339,9 @@ def build(as_of, facts, raw, spx, engine, out):
         if pulled and not fy_all:                      # the outlook withdrawn, and no later one
             eps_label = (f"{fy_e}: the {pulled['doc']} gives no outlook for the year and so withdraws the earlier range; FY{last_fy % 100:02d}'s {_usd(eps_now)} stands")
             fy_text = f"{fy_now} ({pulled['doc']}): '{pulled['eps_quote']}'"
+        elif ng_only and not fy_all:                     # only a non-GAAP range
+            eps_label = f"{fy_e}: the {ng_only[-1]['doc']} guides non-GAAP EPS only, so FY{last_fy % 100:02d}'s {_usd(eps_now)} stands"
+            fy_text = f"{fy_now} ({ng_only[-1]['doc']}): '{ng_only[-1]['eps_quote']}' '{ng_only[-1]['reason']}'; no GAAP range, so no field"
         if guided_loss:                                # a guided loss has no P/E: no numeric guide (the LLY and CRM rule)
             fr = None
             a_, b_ = lastg["eps_loss_range"]
@@ -386,6 +399,8 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_ids += [lastg["source"]]
     elif pulled and not fy_all:
         guide_ids += [pulled["source"]]
+    elif ng_only and not fy_all:
+        guide_ids += [ng_only[-1]["source"]]
     if fy_rev_b is None:
         fy_rev_b, fy_rev_label = rev[last_rev_fy] * (1 + sum(fwd) / 2 / 100), f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
 
@@ -454,6 +469,8 @@ def build(as_of, facts, raw, spx, engine, out):
         why = why.replace(old, "of the themes in taxonomy_eras.json that are live on this date none covers the business that stays after the separation, personal systems and "
                                "printing: OFFSHORE (IT services) and CLOUD (on-premise hardware, storage, databases and data-center outsourcing) covered businesses "
                                f"distributed to the shareholders on 2015-11-01{'; ' + never_text + ' never covered the company' if never else ''}")
+        if "GENAI" in never and "genai" in h:          # (2022-2026) the reading on the company's own words
+            why += f"; on GENAI {h['genai']}"
         watch, factors, stage = [], [], "no theme in scope"
         sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers personal computers and printers"
         theme_summary = "no theme in the registry covers personal computers and printers on this date; none has dated evidence"
@@ -492,6 +509,10 @@ def build(as_of, facts, raw, spx, engine, out):
         assert "before the open" in same_day[-1]["release_time"], (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
+    if any(g[2] is None for g in h["groups"]):         # (2022-2026) a segment without revenue in the prior-year column: no growth, and not a new one
+        a_ = "new in {GROUPS_BASIS.split()[0]}, no prior-year revenue"
+        assert engine.count(a_) == 1
+        engine = engine.replace(a_, "no revenue in the prior-year column of {GROUPS_BASIS.split()[0]}")
     names = public("company_names")                    # the name in force, whichever name the vintage's own document carries
     company = names[-1]["name"] if names else h["company"]
     business_line = sepu[-1]["business_line"] if apart else h["business_line"]
@@ -507,7 +528,8 @@ def build(as_of, facts, raw, spx, engine, out):
                     "url": "https://finance.yahoo.com/quote/HPQ/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
                                 f"distribution from {window[0]}"
-                                + (f"; days before {dists[-1]['effective']} hold Hewlett Packard Enterprise in the price" if dists else "")})
+                                + (f"; days before {dists[-1]['effective']} hold Hewlett Packard Enterprise in the price"
+                                   if dists and window[0] < dists[-1]["effective"] else "")})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
