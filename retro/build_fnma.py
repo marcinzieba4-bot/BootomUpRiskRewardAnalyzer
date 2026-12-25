@@ -235,7 +235,8 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label = f"{latest['quarter']} revenue growth (no {next_q} guide)"
     fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
     guide_text = (f"{next_q}: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in "
-                  "(the UNP rule); the releases' outlooks are on home prices and the credit loss ratio, which method r2 has no input for")
+                  "(the UNP rule); the " + ("releases' outlooks are on home prices and the credit loss ratio" if as_of < "2014-01-01" else
+                                            "company's outlooks are on home prices, credit losses and staying profitable") + ", which method r2 has no input for")
     cat3 = (f"(3) A {next_q} revenue guide — none: Fannie Mae gives no company-wide revenue, EPS or margin outlook in any filing; "
             "credit-related expenses and fair value losses are in each release")
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
@@ -263,6 +264,9 @@ def build(as_of, facts, raw, spx, engine, out):
     caution = (f"EPS is FY{last_fy}'s, " + ("the last profitable year" if age > 1 else "the last full year")
                + ("; in conservatorship" if any(x["topic"] == "conservatorship" for x in notes) else "")
                + ("; the company calls it not available to common stockholders" if any(x["topic"] == "earnings" for x in notes) else ""))
+    if as_of >= "2014-01-01":                      # the display-only EPS check starts from pre-tax income: say what lies between it and the EPS in use
+        anchor += (". The EPS checks below come before the dividends on Treasury's senior preferred stock, so they are far above the EPS in use"
+                   + (f"; {h['fy_label']}'s tax rate in them is negative, a tax benefit" if h["tax_rate"] < 0 else ""))
     notice_text = [anchor + "."] + [f"Notice of {x['published']}: {x['text']}" for x in notes]
 
     # ── market statistics, prices truncated at AS_OF ──

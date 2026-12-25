@@ -10363,6 +10363,7 @@ try:
         f.setdefault("listings", []).append({"published": later, "effective": "2000-01-03", "exchange": "PLANTED", "symbol": "PLANTED", "source": last["source"],
                                              "note": "PLANTED", "extra_sources": []})
         v["cloud_note"] = "PLANTED"
+        v["theme_notes"] = {t_: "PLANTED" for t_ in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}   # (FNMA 2014-2017) planted readings of the three themes
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ != "published"})
         v.update(kind="CYCLICAL", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_credit_cost=99.0, prev_fy_sales_growth=-99.0,
                  tax_rate=0.99, groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", anchor_shares_m=1.0,
