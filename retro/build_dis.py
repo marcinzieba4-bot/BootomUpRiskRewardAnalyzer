@@ -21,7 +21,11 @@ any DIS model was built; retro/README.md, "DIS"):
   - guided margin step: none; the margin signal uses the latest quarter's change,
   - the sentence quoted from each release is display only,
   - OFFSHORE (scoped to IT services) and CLOUD (live from 2012-10-30, scoped to on-premise hardware and data centers) are outside the business; the
-    10-Ks of fiscal 2011 to 2013 do not use the word cloud.
+    10-Ks of fiscal 2011 to 2013 do not use the word cloud. ECOMMERCE and ENERGY_TRANSITION are read as out of scope the same way,
+  - STREAMING (live from 2015-08-04) names this business, and the company's own filings say that its networks lose subscribers. It is on the watch
+    list while the multiple does not discount it, and re-filed as DISRUPTION_EXPOSED by the ACN rule: a P/E at or below the 30th percentile of its
+    own window, or Media Networks revenue growth under its signal's BASE mark. The factor pair nets to zero, so only text and labels move,
+  - the dividend is declared once a year to fiscal 2014 and for each half of the year after; the rate for a year is then twice the latest one.
 Any event, guide, change of name, split or later theme is refused until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a print in a print's week. Every
@@ -30,6 +34,7 @@ release was accepted minutes after the close and counts from the next trading da
 Usage
   python3 retro/build_dis.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_dis.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
+  python3 retro/build_dis.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_dis.py 2008-02-07
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DIS/20*/ --no-index
 """
@@ -60,7 +65,8 @@ RAW_KEYS = {k + s for k in ("rev", "media", "parks", "seg", "corp") for s in ("_
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "media_pct", "parks_pct",
               "seg_margin", "seg_margin_bp", "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_gaap", "eps_gaap_prior", "items_note",
               "segments_note", "diluted_shares_m", "net_debt_m", "net_debt_date", "net_debt_basis", "capex_note", "outlook", "buyback_quote", "buyback_note", "next_print",
-              "fy_actual", "restates", "restates_note"}
+              "fy_actual", "restates", "restates_note", "subscribers_quote"}
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]      # in the order they go live
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_reported", "revenue_usd_b", "diluted_shares_m", "sales_growth", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
 RESTATE_KEYS = ("eps_normalized", "revenue_usd_b", "diluted_shares_m")
@@ -231,12 +237,48 @@ def build(as_of, facts, raw, spx, engine, out):
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(yr, key=lambda d: px[d][2])
 
-    # ── era-dependent text: no disruption theme in scope for a media, parks and studio company; each theme that goes live needs the reading of
-    #    the latest 10-K ('theme_readings' of the vintage) ──
-    live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]) and all(k in h.get("theme_readings", {}) for _, k, _ in live[1:]), (as_of, "a live theme needs its reading of Disney's own filings first", live)
-    why = (f"{h['why']}. No disruption theme in the registry covers media, parks or studios on this date (OFFSHORE is scoped to '{live[0][2]}'"
-           + "".join(f"; {k} to '{scope}', and {h['theme_readings'][k]}" for _, k, scope in live[1:]) + ")")
+    # ── era-dependent text: each theme that goes live needs the reading of the latest 10-K ('theme_readings' of the vintage). STREAMING alone names
+    #    this business; the others are out of scope ──
+    themes = retro_tool.load_taxonomy()["themes"]
+    live = sorted((t["live_from"], k, t["scope"]) for k, t in themes.items() if t["live_from"] <= as_of)
+    ks = [k for _, k, _ in live]
+    assert ks == THEMES_READ[:len(ks)] and all(k in h.get("theme_readings", {}) for k in ks[1:]), (as_of, "a live theme needs its reading of Disney's own filings first", live)
+    scopes = (f"(OFFSHORE is scoped to '{live[0][2]}'"
+              + "".join(f"; {k} to '{scope}', and {h['theme_readings'][k]}" for _, k, scope in live[1:] if k != "STREAMING") + ")")
+    stage, kind, risk, theme_line, watch, evidence, factors = "none", "DURABLE", 2, "", [], [], []
+    sig_name, sig_trigger = "Disruption theme: none in scope", "No live theme covers media, parks or studios"
+    theme_summary = "no disruption theme has dated evidence"
+    key_tail = "By the 10-K, changes in the\\n  economy and in consumer tastes reach every segment."
+    if "STREAMING" not in ks:
+        why = f"{h['why']}. No disruption theme in the registry covers media, parks or studios on this date {scopes}"
+    else:
+        th, rd, ten_k = themes["STREAMING"], h["theme_readings"]["STREAMING"], h["tenk"]
+        ev = [x for x in th["pit_evidence"] if x["date"] <= as_of][-1]
+        floor = ENGINE_THRESHOLDS["media_rev"][1]
+        discounted, weak = pe_now_pctl <= 30, latest["media_pct"] < floor
+        pe_txt = f"{close / eps_now:.1f}x {fy_e_s} ({pe_now_pctl}{'th' if 10 <= pe_now_pctl % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(pe_now_pctl % 10, 'th')} percentile of its {window_label} range)"
+        bits = [f"the stock trades at {pe_txt}"] * discounted + [f"Media Networks revenue growth is {latest['media_pct']:+.1f}% in {latest['quarter']}"] * weak
+        own = (f"The {ten_k} says '{rd['trend'].rstrip('.')}', and the {latest['quarter']} release says '{latest['subscribers_quote'].rstrip('.')}'. "
+               f"The theme registry dates the market's pricing of streaming to {ev['date']} ({ev['event']}).")
+        others = f"The other live themes are outside the business {scopes}"
+        sig_name, sig_trigger = "Streaming: net effect on networks", "Pay-TV loses subscribers faster than rates rise"
+        key_tail = "By the 10-K, new distribution\\n  channels and falling subscriber levels reach the networks first." if "subscriber levels" in rd["trend"] else \
+                   "By the 10-K, new distribution\\n  channels for cable and broadcast programming reach the networks first."
+        factors = [(f"Own streaming, by the {ten_k}: '{rd['own'].rstrip('.')}'", 0.2, 0.10),
+                   (f"Streaming against pay-TV: the {latest['quarter']} release names 'a decline in subscribers'", -0.2, 0.10)]
+        if bits:
+            stage, kind, risk, evidence = "streaming, re-filed", "DISRUPTION_EXPOSED", 3, [h["sources"][0], latest["source"]]
+            theme_line = '    "theme": "STREAMING",\n'
+            why = (f"{h['why']}. Re-filed under STREAMING (scoped to '{th['scope']}'): {' and '.join(bits)}. {own} Back to DURABLE when the multiple is above the "
+                   f"30th percentile and Media Networks revenue growth is {floor}% or more. {others}")
+            theme_summary = f"streaming is a live disruption theme with a dated re-file: {' and '.join(bits)}"
+        else:
+            stage = "streaming, watch list"
+            why = f"{h['why']}. STREAMING, scoped to '{th['scope']}', is live and names the television networks: it is on the watch list. {others}"
+            watch = [{"theme": "STREAMING", "status": "live, company-acknowledged; not discounted",
+                      "reason": (f"{own} The stock trades at {pe_txt}, not at a discount to its own history. Re-file under DISRUPTION_EXPOSED (STREAMING) when the multiple falls to "
+                                 f"the 30th percentile or lower, or Media Networks revenue growth falls below {floor}%.")}]
+            theme_summary = f"streaming is live and company-acknowledged ({ten_k}), but the multiple does not discount it"
     r_ = latest["raw"]
     chg = "" if latest["eps_q"] == latest["eps_gaap"] else f"; EPS from continuing operations as reported {usd(latest['eps_gaap'])}"
     segments = (f"Segments: {latest['segments_note']}; corporate and unallocated shared expenses ${r_['corp_m']:,.0f}M vs ${r_['corp_prior_m']:,.0f}M; "
@@ -290,11 +332,11 @@ SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 
 # Durability as judged on AS_OF from the dated facts above.
 PIT_PROFILE = {{
-    "kind": "DURABLE",
-    "risk": 2,
+    "kind": "{kind}",
+{theme_line}    "risk": {risk},
     "why": {R(why)},
-    "theme_watch": [],
-    "evidence": [],
+    "theme_watch": {R(watch)},
+    "evidence": {R(evidence)},
 }}
 
 # ── FACTS: market (prices truncated at AS_OF, as traded on each day) ──────────
@@ -344,18 +386,18 @@ SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_grow
 BALANCE_TEXT    = {R(f"Net debt ${latest['net_debt_m'] / 1000:.2f}B at {latest['net_debt_date']} ({latest.get('net_debt_basis', "the company's net borrowings")}), dividend ${dividend:.2f} a year")}
 SEGMENT_TEXT    = {R(segments)}
 CAPITAL_RETURN  = {R(f"a dividend of ${dividend:.2f} a year; {bought}")}
-THEME_FACTORS   = []
-THEME_SIGNAL_NAME    = "Disruption theme: none in scope"
-THEME_SIGNAL_TRIGGER = "No live theme covers media, parks or studios"
-THEME_SUMMARY        = "no disruption theme has dated evidence"
-KEY_TRIGGER_TAIL     = "By the 10-K, changes in the\\n  economy and in consumer tastes reach every segment."
+THEME_FACTORS   = {R(factors)}
+THEME_SIGNAL_NAME    = "{sig_name}"
+THEME_SIGNAL_TRIGGER = "{sig_trigger}"
+THEME_SUMMARY        = {json.dumps(theme_summary, ensure_ascii=False)}
+KEY_TRIGGER_TAIL     = "{key_tail}"
 CATALYST_3      = {R(f"(3) A {fy_now} guide — none in numbers; the {latest['quarter']} release: '{latest['outlook'].strip('“”').rstrip(',.')}'")}
 CATALYST_4      = {R(f"(4) Investments in parks, resorts and other property — {latest['capex_note']}")}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
-    return tag, latest["quarter"], "none"
+    return tag, latest["quarter"], stage
 
 
 def main():

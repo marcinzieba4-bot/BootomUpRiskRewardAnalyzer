@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  DIS  ·  The Walt Disney Company  ·  $109.30  ·  RETROSPECTIVE as of 2017-01-27
+  Signal: ✕ AVOID   Ratio B: 2.74x   Adj gap: -1.68  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2017-01-27; latest print Q4 FY16 (2016-11-11)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Media Networks            $    23.0  $  23.0  $  25.5      +0.0      +2.5
+    +1.8% revenues in FY16
+  Parks and Resorts         $    16.5  $  16.5  $  18.2      +0.0      +1.7
+    +5.0% revenues in FY16
+  Studio Entertainment      $     9.2  $   9.2  $  10.1      +0.0      +0.9
+    +28.2% revenues in FY16
+  Consumer Products & Inte  $     5.4  $   5.4  $   5.9      +0.0      +0.5
+    -2.6% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    54.1  $  54.1  $  59.7      +0.0      +5.6
+  FY2017E = FY16 $55.63B × (1 − 2.7%: no Q1 FY17 revenue guide, Q4 FY16 revenue as reported, applied to the year); split pro rata to FY16 revenue by segment, $M (DI72)
+  Q4 FY16 (2016-11-11): total revenue $13.14B -2.7%; Media Networks -2.9%, Parks and Resorts +0.6%;
+  segment operating margin 24.17% (-198.8bp); after corporate costs 22.77% (-188.5bp); EPS $1.10 vs $1.20, continuing operations
+  Segments: Media Networks revenue -2.9%, operating income $1,672M vs $1,819M; Parks and Resorts revenue +0.6%, operating income $699M vs $738M; Studio Entertainment revenue +1.6%, operating income $381M vs $530M; Consumer Products & Interactive Media revenue -16.5%, operating income $424M vs $447M; corporate and unallocated shared expenses $183M vs $202M; items: EPS excludes restructuring and impairment charges and a favorable adjustment to the games charge, which net to nothing; the year-ago quarter's $0.25 of items is out, and that quarter had one week more
+  FY17: no EPS, revenue or margin guide in numbers (BASE takes Q4 FY16 revenue growth); the Q4 FY16 release, in words, display only: 'We remain confident that Disney will continue to deliver strong growth over the long-term as we further strengthen our brands and franchises, our technological capabilities, and our international presence'
+
+  FY2017E EPS check:  $54.1B × 26.7% pre-tax × (1−36.8%) ÷ 1.615B  =  $5.66  (FY2017E: no EPS guide in numbers, FY16's $5.72 stands, excluding certain items ($5.73 reported); the check's margin is FY16's as reported, items included)
+  FY2019E BEAR check: $54.1B × 26.7% ÷ 1.527B  =  $5.98  (scenario $3.64)
+  FY2019E BULL check: $59.7B × 27.1% ÷ 1.527B  =  $6.70  (scenario $7.29)
+  Every 1pp of pre-tax margin ≈ $0.21 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Media Networks revenue             -14.0%   ≥-3.0%    ≥9.0%   ≥23.0%     -2.9%  ◦ BASE  ██░░
+  Parks and Resorts revenue          -26.0%   ≥-8.0%   ≥10.0%   ≥21.0%     +0.6%  ◦ BASE  ██░░
+  Revenue growth                      -6.0%   ≥-1.0%    ≥5.0%   ≥14.0%     -2.7%  ⚠ BEAR  █░░░
+  Segment margin change             -970.0bp  ≥-480.0bp  ≥20.0bp  ≥320.0bp  -198.8bp  ◦ BASE  ██░░
+  Operating margin change           -970.0bp  ≥-480.0bp  ≥10.0bp  ≥330.0bp  -188.5bp  ◦ BASE  ██░░
+  Streaming: net effect on networks   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   3.33 / 4.00  (back-solved from $109 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.65  →  Gap -1.68  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 revenue +6.0%, Media Networks +1.8%, Parks and Resorts +5.0%, Studio Entertainment +28.2%, Consumer Products & Interactive Media -2.6%; Q4 segment operating margin 24.17% (-199bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 19.1x FY17E vs a 16.3x 10-yr median (86th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no Q1 FY17 revenue guide, Q4 FY16 revenue as reported -2.7% vs a 6.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Net debt $15.56B at October 1, 2016 (borrowings less cash and cash equivalents on the release's balance sheet), dividend $1.42 a year  (+0.30 × 15%  =  +0.045)
+    +  Own streaming, by the FY2016 10-K: 'a 15% interest in BAMTech, LLC (BAMTech), an entity which holds Major League Baseball’s streaming technology and content delivery businesses'  (+0.20 × 10%  =  +0.020)
+    -  Streaming against pay-TV: the Q4 FY16 release names 'a decline in subscribers'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Media Networks revenue               -2.9%    -14.0%  -11.1%  Advertising falls and ratings slip
+  Parks and Resorts revenue            +0.6%    -26.0%  -26.6%  Fewer guests, and each spends less
+  Revenue growth                       -2.7%     -6.0%   -3.3%  Films and consumer products weaken too
+  Segment margin change             -198.8bp  -970.0bp  -771.2bp  Programming and park costs are fixed
+  Operating margin change           -188.5bp  -970.0bp  -781.5bp  Corporate costs weigh as well
+  Streaming: net effect on networks    +2.0/4    +1.0/4  -1.0/4  Pay-TV loses subscribers faster than …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$63  (model)  /  $47 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: Media Networks revenue growth went from +2.4% (Q3 FY16) to -2.9% (Q4 FY16);
+  the bear case needs advertising and travel to fall far enough that Parks and Resorts revenue
+  (+0.6% now) and the operating margin (-188.5bp now) give way. By the 10-K, new distribution
+  channels and falling subscriber levels reach the networks first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.72  (FY2017E: no EPS guide in numbers, FY16's $5.72 stands, excluding certain items ($5.73 reported); the check's margin is FY16's as reported, items included)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2007 13.7x, 2008 10.3x, 2009 8.6x, 2010 13.0x, 2011 9.4x, 2012 12.5x, 2013 14.7x, 2014 15.9x, 2015 17.7x, 2016 15.5x, 2017 18.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $74/share
+  Current $109 vs Updated EPP $74:  +47%  ⚠ far above floor — large drawdown room
+  Bear $47 vs Updated EPP $74:  -37%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Media Networks revenue                      -3.0       -0.1   BASE floor (vs -3 now)
+  Parks and Resorts revenue                   -8.0       -8.6   BASE floor (vs +1 now)
+  Revenue growth                              -1.0       +1.7   BASE floor (vs -3 now)
+  Segment margin change                     -480.0     -281.2   BASE floor (vs -199 now)
+  Operating margin change                   -480.0     -291.5   BASE floor (vs -188 now)
+  Streaming: net effect on networks             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.72 × (1+0.0%)² = $5.72
+  At 16x P/E (conservative):  $92/share
+  + Cumul. dividends (2yr):  +$2.93/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $92  (▼18 from $109)
+  Conservative total return:  -14% over 2yr  = -7%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (19.1x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2019E EPS of $6.65,
+  i.e. 7.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $86.25  –  $109.49  (at 99th pct of range)
+  Annual dividend:      $1.42/share  (yield 1.3%)
+  Realized vol (1yr):   15% annualized
+  Beta vs broad market: 0.82
+  1-sigma range (1yr):  $93  –  $126  ($109 ± 15%)
+  2-sigma range (1yr):  $76  –  $143
+  ────────────────────────────────────────────────────────────
+  Bear $47 requires:  ~3.7σ price move  (unusual — requires fundamental break)
+  A media and parks company with a 0.8 beta: the stock is +23% off its February
+  low while Media Networks revenue growth went from +2.4% (Q3 FY16) to -2.9% (Q4 FY16).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.64  12.9x  $     47    26.1%      3.1%   +23.0pp  EPS -20.2%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        5.73  16.3x  $     93    55.2%     10.7%   +44.4pp  EPS +0.0%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        7.29  18.1x  $    132    15.8%     37.4%   -21.6pp  EPS +12.9%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.69  19.8x  $    172     3.0%     48.8%   -45.8pp  EPS +23.3%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $90  /  Market EV: $145  /  Current: $109
+  Conservative EV (2yr, ④): $92 + $2.93 divs = $94 total value
+  Downside (→ Bear $47): 57.0%   Upside (→ Bull $132): 20.8%   Ratio B 2.74x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $109 the market needs $145 in two years —
+  above the BULL case. That is a market composite of 3.33 against a model
+  read of 1.65: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.74x     +47%    -1.68  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.65x     +47%    -1.26  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     6.84x     +47%    -2.03  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.30x     +47%    -1.58  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.39x     +47%    -1.77  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.74x     +47%    -1.38  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.74x     +19%    -1.58  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.74x     +47%    -1.37  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY17 results (the next quarterly release) — the next read on Media Networks revenue (-2.9% now); no revenue or EPS guide to read it against
+  (2) Segment operating margin — -198.8bp in Q4 FY16: advertising, affiliate fees and guest spending against costs
+  (3) A FY17 guide — none in numbers; the Q4 FY16 release: 'We remain confident that Disney will continue to deliver strong growth over the long-term as we further strengthen our brands and franchises, our technological capabilities, and our international presence'
+  (4) Investments in parks, resorts and other property — $4,773M in the year against $4,265M a year earlier
+  (5) Capital return at 19x — a dividend of $1.42 a year; $7,499M of common stock repurchased in the year against $6,095M a year earlier: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $74  |  ADD below ~$79  |  TRIM above $132
+════════════════════════════════════════════════════════════════════════
+
