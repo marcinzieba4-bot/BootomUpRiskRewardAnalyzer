@@ -122046,7 +122046,9 @@ Checks (before any outcome):
   of printed figures, or figures and names of the earlier downloads.
 - **Controls:** 106, none changes an earlier date; 104 change dates from publication on, 2 are inert (the full-year revenue of the Q4 FY18 and Q4 FY20 releases, replaced by the 10-K before the first weekly date).
 - **Found by eye and fixed before the first commit:** the change in value of the Adevinta stake missing from the notes on two quarters, the sheet's own words printed as quotations, and "-0.0%".
-- **Firewall:** run after this section is committed; the result is added here.
+- **Firewall** (after the build and this section were committed, before any outcome): 0 files changed and no planted text at all 37 cutoffs above (522 to 731 dates each), on the first run, one cutoff at a time in each of
+  four checkout copies. Its EBAY block now also plants later EV and CRYPTO readings, a later dividend, trigger and basis note. Positive controls in memory: a print and guide moved to 2020-06-10 reach 2020-06-12 and leave
+  2020-06-05 byte-identical; the same pair citing a later source stops the builder.
 
 | Dates | Latest print | EPS | Price | P/E (percentile) | Median | EPP floor | BASE a year | Classes |
 |---|---|---|---|---|---|---|---|---|
