@@ -174,7 +174,7 @@ def build(as_of, facts, raw, spx, engine, out):
             y = str(a["fy"])
             if a["eps_normalized"] is None:           # a loss year: reported, but out of the EPS history
                 h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["excluded_note"]})
-            h.update(eps_excluded={yy: x for yy, x in h.get("eps_excluded", {}).items() if int(yy) > a["fy"] - 10})   # a year older than the ten leaves too
+            h.update(eps_excluded={yy: x for yy, x in h.get("eps_excluded", {}).items() if int(yy) >= a["fy"] - 9})   # a year older than the ten leaves too
             keep = lambda k, v: {yy: x for yy, x in {**h[k], **({y: v} if v is not None else {})}.items() if int(yy) > a["fy"] - 10}
             h.update(fy_label=a["fy_label"], eps_normalized=keep("eps_normalized", a["eps_normalized"]),
                      revenue_usd_b=keep("revenue_usd_b", a["revenue_usd_b"]), diluted_shares_m=keep("diluted_shares_m", a["diluted_shares_m"]),

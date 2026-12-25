@@ -11219,7 +11219,7 @@ try:
     # <ALL firewall block>
     if TICKER == "ALL":    # (the TRV block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print)
                            # before CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later dividend rate, a later
-                           # split, later capital notes, and a later vintage excluding a year with every text and figure planted (ALL 2008-2017)
+                           # split, later capital notes, and a later vintage excluding a year with every text and figure planted (ALL 2008-2021)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max(int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]) + 1
         fa = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
