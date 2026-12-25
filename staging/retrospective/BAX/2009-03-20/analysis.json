@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BAX",
+ "company": "Baxter International Inc.",
+ "as_of": "2009-03-20",
+ "price_date": "2009-03-20",
+ "price": 49.57,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); healthcare product signals with Baxter's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'As a global, diversified healthcare company, Baxter applies a unique combination of expertise in medical devices, pharmaceuticals and biotechnology to create products that advance patient care worldwide' (BX12); the risk factors name pricing: 'If reimbursement for our current or future products is reduced or modified, our business could suffer.'; the word cyclical does not occur in the FY2008 10-K.",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'As a global, diversified healthcare company, Baxter applies a unique combination of expertise in medical devices, pharmaceuticals and biotechnology to create products that advance patient care worldwide' (BX12); the risk factors name pricing: 'If reimbursement for our current or future products is reduced or modified, our business could suffer.'; the word cyclical does not occur in the FY2008 10-K.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.03x; -17% to EPP floor; model-vs-market gap +1.48; conservative 2yr +60%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.03,
+  "ratio_b_fmt": "0.03x",
+  "epp": 59.84,
+  "epp_gap_pct": -17.2,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.5,
+  "sca": 0.22,
+  "adj_composite": 2.92,
+  "market_composite": 1.44,
+  "adj_gap": 1.48,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 59.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.13,
+    "pe": 15.4,
+    "price": 48,
+    "desc": "EPS -8.5%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.21,
+    "pe": 19.4,
+    "price": 82,
+    "desc": "EPS +6.2%/yr (Q1 sales guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.59,
+    "pe": 23.2,
+    "price": 106,
+    "desc": "EPS +10.7%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.67,
+    "pe": 27.0,
+    "price": 153,
+    "desc": "EPS +23.1%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -17.2,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.07,
+   "epp_gap_pct": -17.2,
+   "adj_gap": 1.92,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": -17.2,
+   "adj_gap": 1.25,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -17.2,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -17.2,
+   "adj_gap": 1.43,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -17.2,
+   "adj_gap": 1.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -30.2,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -17.2,
+   "adj_gap": 1.66,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BAX (retrospective, 2009-03-20) ◉ BUY — Ratio B 0.03x (3.2% downside to Bear $48 / +113.8% upside to Bull $106) | Adj composite 2.92 vs market 1.44: gap +1.48 [UNDERVALUED] | -17% above the EPP floor $60 (16x FY09E $3.74) | Conservative 2-yr case: +59.8% total (+29.9%/yr) | At 13.3x FY09E the 15% hurdle price $66 sits at or below the BASE case; sales at constant rates +9.0% and EPS +19.7% (as reported) in Q4 FY08, forward revenues +7% (Q1 FY09 sales guide excluding currency); no theme in the registry is live for a healthcare products company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "BX5",
+   "published": "2002-03-13",
+   "filed": "filed 2002-03-13 (EDGAR gives the filing date only)",
+   "title": "Baxter International Inc. FY2001 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000095013102000882/0000950131-02-000882.txt",
+   "supports": "fiscal 1997 net sales; fiscal 1999 diluted shares; rule T: fiscal 2000; the 2001 split"
+  },
+  {
+   "id": "BX6",
+   "published": "2003-03-13",
+   "filed": "accepted 2003-03-12 17:06 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. FY2002 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000095013103001306/0000950131-03-001306.txt",
+   "supports": "fiscal 2000-2002 EPS without charges; fiscal 1998 net sales; fiscal 2000 diluted shares; rule T: fiscal 2001"
+  },
+  {
+   "id": "BX7",
+   "published": "2005-03-15",
+   "filed": "accepted 2005-03-14 16:47 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. FY2003 10-K/A (amendment no. 2), exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000119312505049548/0001193125-05-049548.txt",
+   "supports": "fiscal 1999 EPS and net sales; fiscal 2001 diluted shares; rule T: fiscal 2002"
+  },
+  {
+   "id": "BX8",
+   "published": "2005-03-16",
+   "filed": "accepted 2005-03-16 13:33 ET, during market hours",
+   "title": "Baxter International Inc. FY2004 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000119312505052405/0001193125-05-052405.txt",
+   "supports": "fiscal 2000 net sales; fiscal 2002 diluted shares; rule T: fiscal 2003"
+  },
+  {
+   "id": "BX9",
+   "published": "2006-03-08",
+   "filed": "accepted 2006-03-07 17:16 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. FY2005 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000095013706002686/0000950137-06-002686.txt",
+   "supports": "fiscal 2001 net sales; fiscal 2003 diluted shares; rule T: fiscal 2004"
+  },
+  {
+   "id": "BX10",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 21:33 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. FY2006 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000095013707002905/0000950137-07-002905.txt",
+   "supports": "history vintage fiscal 2006 (net sales, cost, shares, segments, cash flows); rule T: fiscal 2005-2006"
+  },
+  {
+   "id": "BX11",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-26 17:01 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. FY2007 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000095013708002771/0000950137-08-002771.txt",
+   "supports": "history vintage fiscal 2007"
+  },
+  {
+   "id": "BX12",
+   "published": "2009-02-20",
+   "filed": "accepted 2009-02-19 17:10 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. FY2008 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000095013709001173/0000950137-09-001173.txt",
+   "supports": "history vintage fiscal 2008"
+  },
+  {
+   "id": "BX13",
+   "published": "2005-01-27",
+   "filed": "accepted 2005-01-27 07:20 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 2.02): Q4 FY04 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000119312505012719/0001193125-05-012719.txt",
+   "supports": "the year's diluted EPS from continuing operations without the special charges it lists"
+  },
+  {
+   "id": "BX14",
+   "published": "2006-01-26",
+   "filed": "accepted 2006-01-26 07:05 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 2.02): Q4 FY05 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000127528706000388/0001275287-06-000388.txt",
+   "supports": "the year's diluted EPS from continuing operations without the special charges it lists"
+  },
+  {
+   "id": "BX15",
+   "published": "2007-01-25",
+   "filed": "accepted 2007-01-25 07:11 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 2.02): Q4 FY06 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000127528707000290/0001275287-07-000290.txt",
+   "supports": "the year's diluted EPS from continuing operations without the special charges it lists"
+  },
+  {
+   "id": "BX19",
+   "published": "2008-01-24",
+   "filed": "accepted 2008-01-24 07:22 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 2.02): Q4 FY07 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000095013408001012/0000950134-08-001012.txt",
+   "supports": "Q4 FY07 print: net sales, cost, growth at constant currency, BioScience sales, diluted EPS as reported and without special items; the guides for the next quarter and the year"
+  },
+  {
+   "id": "BX23",
+   "published": "2009-01-22",
+   "filed": "accepted 2009-01-22 07:17 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 2.02): Q4 FY08 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000095015209000459/0000950152-09-000459.txt",
+   "supports": "Q4 FY08 print: net sales, cost, growth at constant currency, BioScience sales, diluted EPS as reported and without special items; the guides for the next quarter and the year"
+  },
+  {
+   "id": "BX22",
+   "published": "2008-10-16",
+   "filed": "accepted 2008-10-16 07:15 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 2.02): Q3 FY08 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000095012308012896/0000950123-08-012896.txt",
+   "supports": "Q3 FY08 print: net sales, cost, growth at constant currency, BioScience sales, diluted EPS as reported and without special items; the guides for the next quarter and the year"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-03-20",
+   "title": "Yahoo Finance daily prices, Baxter International Inc. common stock (NYSE: BAX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BAX/history",
+   "supports": "close $49.57 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1999-03-22"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

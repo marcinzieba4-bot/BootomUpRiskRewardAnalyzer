@@ -3297,6 +3297,66 @@
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 8-K of 2008-01-29 (ex.99), EDGAR full-text search"
    },
    {
+    "term": "ApaTech",
+    "first_seen": "2010-04-22",
+    "note": "a maker of bone graft materials that Baxter bought; first in a filing under CIK 10456 in the 8-K of 2010-04-22 (ex.99.1), EDGAR full-text search"
+   },
+   {
+    "term": "Synovis",
+    "first_seen": "2011-12-13",
+    "note": "a surgical products company that Baxter bought; first in a filing under CIK 10456 in the 8-K of 2011-12-13 (8-K), EDGAR full-text search"
+   },
+   {
+    "term": "HyQvia",
+    "first_seen": "2013-04-18",
+    "note": "a Baxter product name; first in a filing under CIK 10456 in the 8-K of 2013-04-18 (ex.99.1), EDGAR full-text search"
+   },
+   {
+    "term": "RIXUBIS",
+    "first_seen": "2013-07-18",
+    "note": "a Baxter product name; first in a filing under CIK 10456 in the 8-K of 2013-07-18 (ex.99.1), EDGAR full-text search"
+   },
+   {
+    "term": "Hemopatch",
+    "first_seen": "2014-02-21",
+    "note": "a Baxter product name; first in a filing under CIK 10456 in the 10-K of 2014-02-21 (10-K), EDGAR full-text search"
+   },
+   {
+    "term": "Baxalta",
+    "first_seen": "2015-01-29",
+    "note": "the company Baxter formed from its BioScience business; first in a filing under CIK 10456 in the 8-K of 2015-01-29 (ex.99.1), EDGAR full-text search"
+   },
+   {
+    "term": "OBIZUR",
+    "first_seen": "2015-01-29",
+    "note": "a Baxter product name; first in a filing under CIK 10456 in the 8-K of 2015-01-29 (ex.99.1), EDGAR full-text search"
+   },
+   {
+    "term": "Spectrum IQ",
+    "first_seen": "2018-07-26",
+    "note": "a Baxter product name; first in a filing under CIK 10456 in the 8-K of 2018-07-26 (ex.99.1), EDGAR full-text search"
+   },
+   {
+    "term": "Myxredlin",
+    "first_seen": "2019-07-25",
+    "note": "a Baxter product name; first in a filing under CIK 10456 in the 8-K of 2019-07-25 (ex.99.1), EDGAR full-text search"
+   },
+   {
+    "term": "Novum IQ",
+    "first_seen": "2020-10-08",
+    "note": "a Baxter product name; first in a filing under CIK 10456 in the 8-K of 2020-10-08 (8-K), EDGAR full-text search"
+   },
+   {
+    "term": "Hillrom",
+    "first_seen": "2021-09-02",
+    "note": "Hill-Rom Holdings under its later brand; Baxter agreed to buy it; first in a filing under CIK 10456 in the 8-K of 2021-09-02 (8-K), EDGAR full-text search"
+   },
+   {
+    "term": "Vantive",
+    "first_seen": "2023-07-27",
+    "note": "the company Baxter formed from its kidney care business; first in a filing under CIK 10456 in the 8-K of 2023-07-27 (ex.99.1), EDGAR full-text search"
+   },
+   {
     "term": "Livalo",
     "first_seen": "2010-01-28",
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 8-K of 2010-01-28 (ex.99), EDGAR full-text search"
