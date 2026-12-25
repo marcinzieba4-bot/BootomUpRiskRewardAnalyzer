@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  TJX  ·  The TJX Companies, Inc.  ·  $68.18  ·  RETROSPECTIVE as of 2021-07-23
+  Signal: ◉ BUY   Ratio B: 0.11x   Adj gap: +2.30  [UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2021-07-23; latest print Q1 FY22 (May 19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E net sales, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Division                     FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Marmaxx                   $    44.3  $  44.3  $  47.6      +0.0      +3.3
+    -24.6% in FY21
+  HomeGoods                 $    13.9  $  13.9  $  15.0      +0.0      +1.1
+    -4.1% in FY21
+  TJX Canada                $     6.5  $   6.5  $   7.0      +0.0      +0.5
+    -29.7% in FY21
+  TJX International         $     8.8  $   8.8  $   9.5      +0.0      +0.7
+    -32.2% in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    73.5  $  73.5  $  79.1      +0.0      +5.6
+  FY2022E = FY21 $32.14B × (1 + 128.8%: Q1 FY22 net sales growth applied to the year (no FY22 sales guide in numbers)); split pro rata to FY21 divisions (FY2021 10-K)
+  Q1 FY22 (May 19): net sales $10.09B +128.8%; comparable store sales n/r; gross margin 28.07% (+2819.4bp);
+  operating margin 7.59% (+3752.3bp); EPS $0.44 vs $-0.74; inventory +3.4% (-125.4pp vs sales)
+  Divisions: Marmaxx $6.64B +146.1%, HomeGoods $2.14B +181.9%, TJX Canada $0.77B +101.7%, TJX International $0.54B -5.7%; comparable store sales not reported (stores closed for about 14% of the quarter; open-only comparable store sales +16% and net sales +9% against the first quarter of fiscal 2020); inventory $5.11B +3.4% year on year
+  FY22 guide: no FY22 EPS figure; 'the Company is not providing financial guidance at this time'; stores expected closed for about 3% of the second quarter (Q1 FY22 release; words, no figure)
+
+  FY2022E EPS check:  ($73.5B × 1.81% − $0.18B interest) × (1−-1.4%) ÷ 1.222B  =  $0.95  (FY2022E EPS, FY20's figure standing (no numeric guide; FY21 is excluded) $2.67)
+  FY2024E BEAR check: ($73.5B × 1.81% − interest) ÷ 1.156B  =  $1.01  (scenario $2.67)
+  FY2024E BULL check: ($79.1B × 2.21% − interest) ÷ 1.156B  =  $1.37  (scenario $14.31)
+  Every 1pp of operating margin ≈ $0.61 EPS ≈ $12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                 BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable store sales                -1.0%    ≥1.0%    ≥4.0%    ≥6.0%       n/r  ◦ BASE  ██░░
+  Gross margin change                 -170.0bp  ≥-80.0bp  ≥10.0bp  ≥190.0bp  +2819.4bp  ★ XBULL  ████
+  Net sales growth                      +5.0%    ≥7.0%    ≥9.0%   ≥14.0%   +128.8%  ★ XBULL  ████
+  Inventory growth less sales growth  +31.0pp  ≤15.0pp  ≤-2.0pp  ≤-12.0pp  -125.4pp  ★ XBULL  ████
+  Operating margin change             -160.0bp  ≥-90.0bp  ≥-10.0bp  ≥170.0bp  +3752.3bp  ★ XBULL  ████
+  E-commerce: net effect on store sales   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.30 / 4.00
+  Market composite:   1.00 / 4.00  (back-solved from $68 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 3.30  →  Gap +2.30  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net sales -23.0% (no comparable store sales figure), 4,572 stores; Q1 gross margin 28.07% (+2819.4bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 25.5x FY22E vs a 19.5x 10-yr ex-FY21 median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY22 sales guide in numbers, Q1 FY22 net sales +128.8% vs a 7.0% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash $8.78B at 2021-05-01, FY21 free cash flow $3.99B, dividend $1.04 a year, $0.2 billion of shares repurchased in fiscal 2021 before the program was suspended  (+0.30 × 15%  =  +0.045)
+    +  Online sales: about 3% of fiscal 2021 net sales — TJX sells online itself  (+0.20 × 10%  =  +0.020)
+    -  Online competition (FY2021 10-K): 'E-commerce may continue to increase, while our business is primarily in brick and mortar stores'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Comparable store sales                   n/r     -1.0%     n/r  Traffic and ticket fall together
+  Gross margin change                 +2819.4bp  -170.0bp  -2989.4bp  Markdowns and occupancy costs compres…
+  Net sales growth                     +128.8%     +5.0%  -123.8%  Comps fall and new stores add less
+  Inventory growth less sales growth  -125.4pp   +31.0pp  +156.4pp  Inventory outruns sales; markdowns fo…
+  Operating margin change             +3752.3bp  -160.0bp  -3912.3bp  Expense deleverage on falling comps
+  E-commerce: net effect on store sales    +2.0/4    +1.0/4  -1.0/4  Online rivals take share faster than …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$111  (model)  /  $43 (defined)
+  Bear probability (proxy model):  3.2%
+
+  KEY TRIGGER: comparable store sales went from n/r (Q4 FY21) to n/r (Q1 FY22);
+  the bear case needs a demand recession that gross margin (+2819.4bp now)
+  and expense control no longer cover. Consumer spending drives demand, by the company's own account; the
+  bear needs markdowns to rise and expenses to deleverage while comparable store sales fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.67  (FY2022E EPS, FY20's figure standing (no numeric guide; FY21 is excluded))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2011 12.7x, 2012 13.2x, 2013 15.4x, 2014 16.5x, 2015 19.2x, 2016 19.2x, 2017 16.6x, 2018 15.2x, 2019 18.0x, 2020 22.1x, 2021 23.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $43/share
+  Current $68 vs Updated EPP $43:  +60%  ⚠ far above floor — large drawdown room
+  Bear $43 vs Updated EPP $43:  +1%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Comparable store sales                         1.0        n/r   BASE floor (not reported now)
+  Gross margin change                          -80.0    -2899.4   BASE floor (vs +2819 now)
+  Net sales growth                               7.0     -121.8   BASE floor (vs +129 now)
+  Inventory growth less sales growth            15.0     +140.4   BASE floor (vs -125 now)
+  Operating margin change                      -90.0    -3842.3   BASE floor (vs +3752 now)
+  E-commerce: net effect on store sales             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.67 × (1+129.5%)² = $14.07
+  At 19x P/E (conservative):  $267/share
+  + Cumul. dividends (2yr):  +$2.14/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $267  (▲199 from $68)
+  Conservative total return:  +295% over 2yr  = +148%/yr
+
+  129.5% EPS growth is what is left once the premium multiple (25.5x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2024E EPS of $3.48,
+  i.e. 14.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $50.06  –  $74.65  (at 74th pct of range)
+  Annual dividend:      $1.04/share  (yield 1.5%)
+  Realized vol (1yr):   30% annualized
+  Beta vs broad market: 1.05
+  1-sigma range (1yr):  $47  –  $89  ($68 ± 30%)
+  2-sigma range (1yr):  $27  –  $110
+  ────────────────────────────────────────────────────────────
+  Bear $43 requires:  ~1.2σ price move  (within normal vol range)
+  An off-price retailer with a 1.1 beta: the stock is +34% off its October
+  low while comparable store sales went from n/r (Q4 FY21) to n/r (Q1 FY22).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.67  16.1x  $     43     3.2%     72.2%   -69.0pp  Flat EPS (worst year FY12-FY20, capped at 0%); P/E to its 10th pct
+  BASE       14.31  19.5x  $    279    11.2%     20.7%    -9.5pp  EPS +131.5%/yr (Q1 sales + margin + buyback); P/E at its 10-yr ex-FY21 median
+  BULL       14.31  21.3x  $    305    39.2%      5.9%   +33.3pp  EPS +131.5%/yr (FY12-FY20 CAGR); P/E holds its 75th pct
+  XBULL      14.31  22.4x  $    321    46.3%      1.1%   +45.2pp  EPS +131.5%/yr (best 2-yr run FY12-FY20); P/E at its 90th pct
+
+  Proxy EV (2yr): $301  /  Market EV: $111  /  Current: $68
+  Conservative EV (2yr, ④): $267 + $2.14 divs = $269 total value
+  Downside (→ Bear $43): 36.9%   Upside (→ Bull $305): 347.3%   Ratio B 0.11x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $68 the market needs $90 in two years —
+  at or below the BASE case. That is a market composite of 1.00 against a model
+  read of 3.30: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.11x     +60%    +2.30  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.08x     +60%    +2.30  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.13x     +60%    +2.20  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.10x     +60%    +2.30  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.11x     +60%    +2.30  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.11x     +60%    +2.60  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.11x     +34%    +2.40  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.11x     +60%    +2.30  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY22 print (mid-August) — the next read on comparable store sales (n/r now) and the guide
+  (2) Gross margin — +2819.4bp in Q1 FY22: markdowns and mix against price and sourcing, what must hold if comparable store sales do not
+  (3) A numeric FY22 EPS guide — none yet
+  (4) Operating margin — 7.59% in Q1 FY22 (+3752.3bp): where expense deleverage shows first
+  (5) Capital return at 26x — no shares repurchased in the quarter, a dividend of $0.26 declared: management's own read of the multiple
+  ◉ BUY  |  EPP floor $43  |  ADD below ~$237  |  TRIM above $305
+════════════════════════════════════════════════════════════════════════
+
