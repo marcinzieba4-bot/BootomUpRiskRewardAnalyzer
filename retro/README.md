@@ -125940,7 +125940,7 @@ repeating earlier years; segments adding to net sales; orders against the releas
 years. Controls: 80, none changes an earlier date, none inert. `leak_scan`: 0 hits in 103,049 pairs, positive control 209 of 209. `forward_refs`: 6, all in the filings' own words or terms (the year ahead in two quotations, fiscal 2012, the notes' maturities). `selftext`: 16 misses in 995 tokens: 13 are sums of cash and
 investments and one a figure rounded from thousands, the other two are inventories of 2009 releases that were not downloaded again. Models of each vintage were read by eye.
 
-**Firewall:** pending.
+**Firewall** (after the build was committed, before any outcome; one cutoff at a time in each of four checkout copies): 36 cutoffs, 0 files changed, 0 models with planted text (105 to 314 models). The planted sets gain a later range for a year's net sales and later theme readings.
 
 **Judgement calls that could carry hindsight.** The session knew the cycle of 2010-2013, both deals and what followed.
 - FY2012 and FY2013 left out rather than used at a reported, derived or non-GAAP figure (60, 60 and 47 classes); FY2013 at 46% on the after-tax test (8). The test and the measure were fixed on other tickers before.
