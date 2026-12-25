@@ -58,3 +58,99 @@ Three years: 9 of 53 cleared, 5 beat SPY; range +2.3% to +108.1%. One-year retur
 - Ask what the index offers at the same moment: the best GD dates were also the index's best.
 
 These are observations on one stock through one crash, with overlapping two-year windows (effectively two or three independent observations). They are not evidence for a rule.
+
+# GD 2010-2013 (hindsight)
+
+The 209 GD dates from 2010-01-08 to 2013-12-31. **Labels and hypotheses,** as above. Scored on 2026-12-25, only after the point-in-time build, the README part and the firewall result were committed and pushed (ac7cb42a7,
+f3db60410, 762632991). Every date has all its horizons. The tables come from `retro/generators/gd/findings_tables.py 2010,2011,2012,2013`.
+
+## 2010 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2010-01-08 to 2010-12-31) | 52 | +4.4% | -8.6% to +20.9% | 0 | 0 | +0.6% | 0 |
+| FY09E $6.17 (2010-01-08 to 2010-01-22) | 3 | +4.4% | +2.4% to +13.4% | 0 | 0 | -1.0% | 0 |
+| FY10E $6.45 (2010-01-28 to 2010-07-23) | 26 | +2.3% | -8.6% to +18.0% | 0 | 0 | -1.3% | 0 |
+| FY10E $6.62 (2010-07-29 to 2010-10-22) | 13 | +10.9% | +4.6% to +20.9% | 0 | 0 | +6.5% | 0 |
+| FY10E $6.72 (2010-10-28 to 2010-12-31) | 10 | +2.9% | +1.7% to +5.2% | 0 | 0 | -1.2% | 0 |
+| latest print Q3 2009 (2010-01-08 to 2010-01-22) | 3 | +4.4% | +2.4% to +13.4% | 0 | 0 | -1.0% | 0 |
+| latest print Q4 2009 (2010-01-28 to 2010-04-23) | 13 | +2.1% | -7.2% to +11.1% | 0 | 0 | -7.8% | 0 |
+| latest print Q1 2010 (2010-04-29 to 2010-07-23) | 13 | +2.3% | -8.6% to +18.0% | 0 | 0 | +2.6% | 0 |
+| latest print Q2 2010 (2010-07-29 to 2010-10-22) | 13 | +10.9% | +4.6% to +20.9% | 0 | 0 | +6.5% | 0 |
+| latest print Q3 2010 (2010-10-28 to 2010-12-31) | 10 | +2.9% | +1.7% to +5.2% | 0 | 0 | -1.2% | 0 |
+
+Three years: 1 of 52 cleared, 0 beat SPY; range -7.3% to +54.8%. One-year returns: -9.4% to +32.2%. Two-year return less SPY: -28.9 to -11.8 points. Deepest fall inside the two years: -29.2% to -28.7%.
+
+## 2011 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2011-01-07 to 2011-12-30) | 52 | +19.1% | -10.0% to +64.5% | 23 | 7 | -2.0% | 23 |
+| FY10E $6.72 (2011-01-07 to 2011-01-21) | 3 | +2.9% | +2.2% to +5.8% | 0 | 0 | -6.6% | 0 |
+| FY11E $7.05 (2011-01-27 to 2011-07-22) | 26 | +6.5% | -10.0% to +24.8% | 0 | 0 | -9.2% | 0 |
+| FY11E $7.17 (2011-07-28 to 2011-12-30) | 23 | +46.7% | +32.8% to +64.5% | 23 | 7 | +19.6% | 23 |
+| latest print Q3 2010 (2011-01-07 to 2011-01-21) | 3 | +2.9% | +2.2% to +5.8% | 0 | 0 | -6.6% | 0 |
+| latest print Q4 2010 (2011-01-27 to 2011-04-21) | 13 | -4.0% | -10.0% to +0.4% | 0 | 0 | -11.6% | 0 |
+| latest print Q1 2011 (2011-04-28 to 2011-07-22) | 13 | +13.1% | +6.5% to +24.8% | 0 | 0 | -5.3% | 0 |
+| latest print Q2 2011 (2011-07-28 to 2011-10-21) | 13 | +48.3% | +32.8% to +64.5% | 13 | 7 | +20.4% | 13 |
+| latest print Q3 2011 (2011-10-27 to 2011-12-30) | 10 | +46.4% | +39.0% to +56.8% | 10 | 0 | +19.6% | 10 |
+
+Three years: 40 of 52 cleared, 45 beat SPY; range +39.0% to +147.4%. One-year returns: -11.1% to +21.8%. Two-year return less SPY: -28.5 to +9.4 points. Deepest fall inside the two years: -28.7% to -16.4%.
+
+## 2012 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2012-01-06 to 2012-12-28) | 52 | +88.5% | +37.6% to +137.0% | 52 | 49 | +52.6% | 52 |
+| FY11E $7.17 (2012-01-06 to 2012-01-20) | 3 | +40.5% | +37.6% to +45.9% | 3 | 0 | +13.7% | 3 |
+| FY12E $6.94 (2012-01-26 to 2012-04-20) | 13 | +56.1% | +43.5% to +62.6% | 13 | 13 | +18.5% | 13 |
+| FY12E $7.15 (2012-04-26 to 2012-07-20) | 13 | +87.1% | +69.1% to +95.9% | 13 | 13 | +48.1% | 13 |
+| FY12E $7.05 (2012-07-26 to 2012-12-28) | 23 | +99.9% | +86.8% to +137.0% | 23 | 23 | +61.5% | 23 |
+| latest print Q3 2011 (2012-01-06 to 2012-01-20) | 3 | +40.5% | +37.6% to +45.9% | 3 | 0 | +13.7% | 3 |
+| latest print Q4 2011 (2012-01-26 to 2012-04-20) | 13 | +56.1% | +43.5% to +62.6% | 13 | 13 | +18.5% | 13 |
+| latest print Q1 2012 (2012-04-26 to 2012-07-20) | 13 | +87.1% | +69.1% to +95.9% | 13 | 13 | +48.1% | 13 |
+| latest print Q2 2012 (2012-07-26 to 2012-10-19) | 13 | +93.4% | +86.8% to +102.5% | 13 | 13 | +59.7% | 13 |
+| latest print Q3 2012 (2012-10-25 to 2012-12-28) | 10 | +122.9% | +102.8% to +137.0% | 10 | 10 | +73.1% | 10 |
+
+Three years: 52 of 52 cleared, 52 beat SPY; range +94.4% to +150.2%. One-year returns: -4.2% to +46.3%. Two-year return less SPY: -6.4 to +82.1 points. Deepest fall inside the two years: -16.4% to -10.1%.
+
+## 2013 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2013-01-04 to 2013-01-18) | 3 | +102.2% | +100.6% to +103.5% | 3 | 3 | +69.6% | 3 |
+| class RICH, legacy tier BUY (2013-01-24 to 2013-09-06) | 30 | +93.5% | +72.0% to +118.3% | 30 | 30 | +72.0% | 0 |
+| class FAIR, legacy tier BUY (2013-04-25 to 2013-04-25) | 1 | +89.0% | +89.0% to +89.0% | 1 | 1 | +75.2% | 0 |
+| class RICH, legacy tier ACCUMULATE (2013-08-02 to 2013-12-13) | 16 | +67.7% | +58.4% to +78.0% | 16 | 16 | +58.7% | 0 |
+| class RICH, legacy tier WATCHLIST (2013-12-20 to 2013-12-31) | 3 | +51.9% | +51.1% to +52.6% | 3 | 3 | +48.4% | 0 |
+| FY12E $7.05 (2013-01-04 to 2013-01-18) | 3 | +102.2% | +100.6% to +103.5% | 3 | 3 | +69.6% | 3 |
+| FY13E $6.65 (2013-01-24 to 2013-12-31) | 50 | +82.9% | +51.1% to +118.3% | 50 | 50 | +65.9% | 0 |
+| latest print Q3 2012 (2013-01-04 to 2013-01-18) | 3 | +102.2% | +100.6% to +103.5% | 3 | 3 | +69.6% | 3 |
+| latest print Q4 2012 (2013-01-24 to 2013-04-19) | 13 | +103.2% | +95.8% to +118.3% | 13 | 13 | +83.1% | 0 |
+| latest print Q1 2013 (2013-04-25 to 2013-07-19) | 13 | +88.1% | +82.0% to +96.8% | 13 | 13 | +69.4% | 0 |
+| latest print Q2 2013 (2013-07-25 to 2013-10-18) | 13 | +72.0% | +62.0% to +87.0% | 13 | 13 | +59.2% | 0 |
+| latest print Q3 2013 (2013-10-24 to 2013-12-31) | 11 | +64.1% | +51.1% to +76.4% | 11 | 11 | +55.3% | 0 |
+
+Three years: 53 of 53 cleared, 53 beat SPY; range +76.7% to +115.5%. One-year returns: +35.7% to +66.2%. Two-year return less SPY: +35.2 to +75.4 points. Deepest fall inside the two years: -11.9% to -9.0%.
+
+## What the labels of 2010-2013 suggest (hypotheses only)
+
+- **The class was right half the time when CHEAP and never when RICH.** CHEAP held on 78 of 159 dates (median two-year return +24.6%). All 49 RICH dates cleared the hurdle and beat SPY (median +82.1%, 53 points over SPY).
+  RICH here was the model's worst call: it left the stock in January 2013, before most of its rise.
+- **The RICH call came from one quarter.** The Q4 2012 sales fell 11.7%, and the frozen rule carried that forward as BASE growth. The next prints showed -2.3%, -0.1% and -1.7%. The legacy tier, which looks only at the bear and bull
+  prices, stayed at BUY on 30 of the 49 dates and at ACCUMULATE on 16, and those dates paid too.
+- **CHEAP needed time.** No date from January 2010 to July 2011 cleared two years' hurdle or beat SPY (0 of 81), at P/Es of 9 to 12. Every date from 2011-07-28 did clear it (128 of 128), and from 2012-01-26 every date beat SPY.
+  The same class at nearly the same multiple gave -10% and +137%.
+- **The distance to the panic floor did not order these dates,** unlike 2008-2009. At 25% or more under it 23 of 40 cleared; from 15% to 25% under it 0 of 49; at the floor or above it 77 of 77 from -5% up. The rank
+  correlation of the gap with the two-year return is +0.55 (it was -0.93 before).
+- **Weaker numbers came before better returns:** rank correlation of the proxy composite with the two-year return -0.60 (-0.68 among the CHEAP dates). The worst prints, those of 2012, came just before the best returns.
+- **The write-off was no sell signal.** From the Q4 2012 release on, with the $2.0B impairment and the loss, the 13 dates to April 2013 returned +96% to +118%.
+
+**What could be used from this, once tested elsewhere.**
+
+- When RICH rests on one quarter's sales growth and the P/E is still in its lower third, check it against the growth the company expects by group before acting: here that comparison would have taken 10 dates out of RICH.
+- When class and legacy tier disagree (RICH with BUY), treat it as "no call", not as a reason to sell.
+- A cheap defense stock with falling backlog can stay dead money for two years. The turn came with new lows in price (October 2011), not with better orders.
+- A kitchen-sink quarter under a new chief executive, with an EPS guide that still holds near the old level, deserves a second look rather than an exit.
+
+One stock, one rise of the whole market and of defense stocks, overlapping two-year windows: about two independent observations. Not evidence for a rule.
