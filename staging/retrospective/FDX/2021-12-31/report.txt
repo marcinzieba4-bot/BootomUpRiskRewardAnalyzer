@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  FDX  ·  FedEx Corporation  ·  $258.64  ·  RETROSPECTIVE as of 2021-12-31
+  Signal: ◎ ACCUMULATE   Ratio B: 0.80x   Adj gap: +0.99  [UNDERVALUED]
+  Point-in-time: 19 sources, latest published 2021-12-31; latest print Q2 FY22 (December 16, 2021)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  FedEx Express             $    48.1  $  48.1  $  55.8      +0.0      +7.7
+    +18.5% revenues in FY21
+  FedEx Ground              $    34.8  $  34.8  $  40.5      +0.0      +5.7
+    +34.1% revenues in FY21
+  FedEx Freight             $     8.9  $   8.9  $  10.4      +0.0      +1.5
+    +10.3% revenues in FY21
+  FedEx Services            $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    +45.5% revenues in FY21
+  Other and eliminations    $     4.0  $   4.0  $   4.7      +0.0      +0.7
+    -8.5% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    95.8  $  95.8  $ 111.4      +0.0     +15.6
+  FY2022E = FY21 $83.96B × (1 + 14.2%: no FY22 revenue guide in numbers, Q2 FY22 revenues as reported, applied to the year); split pro rata to FY21 segment revenues, other businesses and eliminations as one line (the Q4 FY21 release's table, 2021-06-25)
+  Q2 FY22 (December 16, 2021): revenue $23.47B +14.2%; U.S. domestic packages +2.7%, international export packages +7.6%;
+  U.S. domestic yield +11.2%; operating margin 7.14% (-22.0bp); EPS $4.83 vs $4.83
+  Activity: revenues $23,474M vs $20,563M a year earlier; U.S. domestic packages a day 13,659K vs 13,305K (FedEx Express 3,279K vs 3,304K, FedEx Ground, its economy packages included, 10,380K vs 10,001K, both years on the release's new count of operating days); International export packages (International Priority and Economy) a day 1,123K vs 1,044K; FedEx Express U.S. domestic revenue per package $19.51 vs $17.54; operating income $1,675M vs $1,513M, the release's figures without the listed items (reported $1,597M vs $1,465M); EPS diluted $4.83 vs $4.83 without the listed items, the release's own figures (reported $3.88 vs $4.55)
+  FY22: no revenue or margin guide in numbers (BASE takes Q2 FY22 revenue growth as reported); EPS $21.00 from the Q2 FY22 release: 'Earnings per diluted share of $20.50 to $21.50 before (i) the year-end MTM retirement plans accounting adjustment, and excluding (ii) estimated TNT Express integration expenses, (iii) estimated costs associated with business realignment activities'
+
+  FY2022E EPS check:  $95.8B × 7.4% pre-tax × (1−21.4%) ÷ 0.268B  =  $20.78  (FY2022E: the Q2 FY22 release's $20.50-21.50 a diluted share, midpoint = $21.00)
+  FY2024E BEAR check: $95.8B × 7.4% ÷ 0.258B  =  $21.59  (scenario $7.87)
+  FY2024E BULL check: $111.4B × 7.8% ÷ 0.258B  =  $26.46  (scenario $28.30)
+  Every 1pp of pre-tax margin ≈ $2.81 EPS ≈ $42/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. domestic package growth        -1.0%    ≥1.0%    ≥4.0%   ≥15.0%     +2.7%  ◦ BASE  ██░░
+  International export growth        -12.0%   ≥-2.0%    ≥8.0%   ≥15.0%     +7.6%  ◦ BASE  ██░░
+  Revenue growth                      +1.0%    ≥5.0%    ≥9.0%   ≥19.0%    +14.2%  ▲ BULL  ███░
+  U.S. domestic yield growth          -4.0%   ≥-1.0%    ≥2.0%    ≥7.0%    +11.2%  ★ XBULL  ████
+  Operating margin change           -280.0bp  ≥-120.0bp  ≥30.0bp  ≥280.0bp   -22.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.45 / 4.00
+  Market composite:   1.81 / 4.00  (back-solved from $259 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.00  →  Adj composite 2.80  →  Gap +0.99  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenues +21.3%; Q2 U.S. domestic packages +2.7%, operating margin 7.14% (-22bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 12.3x FY22E vs a 15.1x 10-yr median (12th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no FY22 revenue guide in numbers, Q2 FY22 revenues as reported +14.2% vs a 6.1% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY21 free cash flow $4.25B, dividend $3.00 a year, dividends paid $686M in FY21 (FY2021 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. domestic package growth         +2.7%     -1.0%   -3.7%  U.S. shipments fall with the economy
+  International export growth          +7.6%    -12.0%  -19.6%  Premium air volume falls with trade
+  Revenue growth                      +14.2%     +1.0%  -13.2%  Volume, fuel surcharges and pricing fall
+  U.S. domestic yield growth          +11.2%     -4.0%  -15.2%  Surcharges, weights and rates fall
+  Operating margin change            -22.0bp  -280.0bp  -258.0bp  Network costs outrun lower revenue
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$191  (model)  /  $94 (defined)
+  Bear probability (proxy model):  10.2%
+
+  KEY TRIGGER: U.S. domestic package growth went from +1.5% (Q1 FY22) to +2.7% (Q2 FY22);
+  the bear case needs international export (+7.6% now) and the yield
+  (+11.2% now) to give way as well. By the 10-K, missed volume projections
+  can leave too much capacity: the bear needs lower volume and lower yields together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $21.00  (FY2022E: the Q2 FY22 release's $20.50-21.50 a diluted share, midpoint = $21.00)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2012 12.8x, 2013 13.6x, 2014 15.6x, 2015 13.0x, 2016 11.4x, 2017 13.0x, 2018 9.8x, 2019 9.9x, 2020 7.1x, 2021 10.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $252/share
+  Current $259 vs Updated EPP $252:  +3%  moderate distance to floor
+  Bear $94 vs Updated EPP $252:  -63%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. domestic package growth                 1.0       -1.7   BASE floor (vs +3 now)
+  International export growth                 -2.0       -9.6   BASE floor (vs +8 now)
+  Revenue growth                               5.0       -9.2   BASE floor (vs +14 now)
+  U.S. domestic yield growth                  -1.0      -12.2   BASE floor (vs +11 now)
+  Operating margin change                   -120.0      -98.0   BASE floor (vs -22 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $21.00 × (1+14.1%)² = $27.33
+  At 15x P/E (conservative):  $410/share
+  + Cumul. dividends (2yr):  +$6.18/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $410  (▲151 from $259)
+  Conservative total return:  +61% over 2yr  = +30%/yr
+
+  At 12.3x the multiple is already near its 15x median, so the conservative
+  case is a growth question: breakeven at 15x needs FY2024E EPS of $16.83,
+  i.e. -10.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $216.34  –  $319.90  (at 41st pct of range)
+  Annual dividend:      $3.00/share  (yield 1.2%)
+  Realized vol (1yr):   27% annualized
+  Beta vs broad market: 0.93
+  1-sigma range (1yr):  $189  –  $328  ($259 ± 27%)
+  2-sigma range (1yr):  $120  –  $397
+  ────────────────────────────────────────────────────────────
+  Bear $94 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  A package and freight network whose volumes follow the economy with a 0.9 beta: the stock is +19% off its October
+  low while U.S. domestic package growth went from +1.5% (Q1 FY22) to +2.7% (Q2 FY22).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        7.87  12.0x  $     94    10.2%     28.7%   -18.5pp  EPS -38.8%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE       28.30  15.1x  $    427    35.5%     53.2%   -17.6pp  EPS +16.1%/yr (Q2 revenues + margin + buyback); P/E at its 10-yr median
+  BULL       28.30  16.4x  $    464    45.6%     15.2%   +30.4pp  EPS +16.1%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      32.17  18.8x  $    605     8.6%      2.9%    +5.7pp  EPS +23.8%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $425  /  Market EV: $342  /  Current: $259
+  Conservative EV (2yr, ④): $410 + $6.18 divs = $416 total value
+  Downside (→ Bear $94): 63.7%   Upside (→ Bull $464): 79.4%   Ratio B 0.80x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $259 the market needs $342 in two years —
+  at or below the BASE case. That is a market composite of 1.81 against a model
+  read of 2.80: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.80x      +3%    +0.99  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.55x      +3%    +1.12  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.01x      +3%    +0.83  UNDERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.74x      +3%    +1.03  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.87x      +3%    +0.95  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.80x      +3%    +1.29  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.80x     -18%    +1.19  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.80x      +3%    +1.10  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (March) — the next read on U.S. packages (+2.7% now) and international export (+7.6% now)
+  (2) Yield and margin — U.S. domestic yield +11.2%, operating margin -22.0bp in Q2 FY22: fuel surcharges against network costs
+  (3) The FY22 outlook — EPS $21.00 (the Q2 FY22 release's $20.50-21.50 a diluted share, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY21 cash provided by operating activities $10,135M less capital expenditures $5,884M (FY2021 10-K)
+  (5) Capital return at 12x — dividends paid $686M in FY21 (FY2021 10-K's statement of cash flows): management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $252  |  ADD below ~$363  |  TRIM above $464
+════════════════════════════════════════════════════════════════════════
+

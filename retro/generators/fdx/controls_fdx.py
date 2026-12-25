@@ -9,7 +9,9 @@ Each print's revenue is raised 10% with every derived field re-derived; each Q4 
 $0.01; each vintage's last-year EPS and revenue; each EPS range $0.10; each quarter guide's words; each dividend to $0.99 a quarter. The
 controls run in four processes. A range guided as growth is raised two points; an altered EPS of the year it grows from carries into the base.
 The defaults are 2008-2009; for 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31;
-for 2014-2017: --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31.
+for 2014-2017: --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31;
+for 2018-2021: --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31. From fiscal 2019 a revenue guide is raised two points and its margin one;
+a suspended EPS forecast is dropped to words; any other statement gets other words.
 """
 import argparse
 import contextlib
@@ -56,7 +58,7 @@ def bump_print(p):
 
 def apply(f, c):
     k, i = c
-    x = f[{"print": "prints", "q4": "prints", "prior": "prints", "vintage": "history_vintages", "guide": "eps_guides", "quarter": "quarter_guides", "div": "dividends"}[k]][i]
+    x = f[{"print": "prints", "q4": "prints", "prior": "prints", "vintage": "history_vintages", "guide": "eps_guides", "quarter": "quarter_guides", "div": "dividends", "other": "guides"}[k]][i]
     if k == "print":
         bump_print(x)
     elif k == "q4":
@@ -80,6 +82,11 @@ def apply(f, c):
             x["eps_guide"] = [v + 0.10 for v in x["eps_guide"]]
     elif k == "quarter":
         x["quote"] = "ALTERED"
+    elif k == "other":
+        if "rev_growth" in x:
+            x["rev_growth"], x["op_margin"] = [v + 2 for v in x["rev_growth"]], x["op_margin"] + 1
+        else:
+            x.update(quote="ALTERED", eps_status="words")
     else:
         x["quarterly"] = 0.99
 
@@ -109,7 +116,7 @@ for i, p in enumerate(facts0["prints"]):
             cs.append((f"{p['quarter']} print, its FY{p['fy'] % 100:02d} EPS +$0.01", p["published"], ("q4", i)))
             if "prior_eps" in p["fy_actual"]:
                 cs.append((f"{p['quarter']} print, its restated FY{p['fy'] % 100 - 1:02d} EPS +$0.01", p["published"], ("prior", i)))
-for key, name in (("history_vintages", "vintage"), ("eps_guides", "guide"), ("quarter_guides", "quarter"), ("dividends", "div")):
+for key, name in (("history_vintages", "vintage"), ("eps_guides", "guide"), ("quarter_guides", "quarter"), ("dividends", "div"), ("guides", "other")):
     for i, x in enumerate(facts0[key]):
         if inside(x):
             cs.append((f"{name} {x.get('fy_label', x.get('doc', ''))}".strip(), x["published"], (name, i)))

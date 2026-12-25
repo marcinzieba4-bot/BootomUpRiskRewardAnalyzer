@@ -526,3 +526,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $240.05 | FedEx Q1 FY18 results | 2.00 | -1.27 | 5.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -28.9% | -51.4pp | -30.4% | ✓ |
 | 2017-12-21 | $250.17 | FedEx Q2 FY18 results | 2.50 | -0.57 | 3.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.8% | -62.6pp | -33.3% | ✓ |
 | 2017-12-29 | $249.54 | FedEx Q2 FY18 results | 2.50 | -0.56 | 3.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.9% | -61.9pp | -33.2% | ✓ |
+| 2018-01-05 | $265.92 | FedEx Q2 FY18 results | 2.50 | -0.72 | 5.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.5% | -62.3pp | -37.3% | ✓ |
+| 2018-01-12 | $271.85 | FedEx Q2 FY18 results | 2.50 | -0.77 | 6.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.5% | -61.6pp | -38.8% | ✓ |
+| 2018-01-19 | $274.32 | FedEx Q2 FY18 results | 2.50 | -0.79 | 7.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.8% | -62.0pp | -39.5% | ✓ |
+| 2018-01-26 | $268.85 | FedEx Q2 FY18 results | 2.50 | -0.73 | 5.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.8% | -59.3pp | -38.3% | ✓ |
+| 2018-02-02 | $255.87 | FedEx Q2 FY18 results | 2.50 | -0.61 | 3.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.5% | -62.2pp | -35.4% | ✓ |
+| 2018-02-09 | $235.32 | FedEx Q2 FY18 results | 2.50 | -0.21 | 2.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -31.7% | -62.8pp | -30.1% | ✓ |
+| 2018-02-16 | $244.19 | FedEx Q2 FY18 results | 2.50 | -0.46 | 2.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.0% | -60.5pp | -32.8% | ✓ |
+| 2018-02-23 | $252.22 | FedEx Q2 FY18 results | 2.50 | -0.57 | 3.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.3% | -58.6pp | -35.1% | ✓ |
+| 2018-03-02 | $241.31 | FedEx Q2 FY18 results | 2.50 | -0.42 | 2.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.0% | -58.8pp | -32.5% | ✓ |
+| 2018-03-09 | $247.12 | FedEx Q2 FY18 results | 2.50 | -0.50 | 3.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -51.1% | -53.3pp | -34.4% | ✓ |
+| 2018-03-16 | $252.03 | FedEx Q2 FY18 results | 2.50 | -0.57 | 3.58x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -62.0% | -53.0pp | -36.3% | ✓ |
+| 2018-03-22 | $236.27 | FedEx Q3 FY18 results | 2.50 | +0.44 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -50.8% | -41.8pp | -32.6% | ✗ |
+| 2018-03-29 | $240.11 | FedEx Q3 FY18 results | 2.50 | +0.38 | 1.33x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -47.6% | -48.1pp | -34.1% | ✗ |
+| 2018-04-06 | $234.29 | FedEx Q3 FY18 results | 2.50 | +0.47 | 1.22x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -47.0% | -53.2pp | -33.2% | ✗ |
+| 2018-04-13 | $244.49 | FedEx Q3 FY18 results | 2.50 | +0.31 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -47.3% | -55.5pp | -36.5% | ✗ |
+| 2018-04-20 | $247.12 | FedEx Q3 FY18 results | 2.50 | +0.27 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -48.3% | -58.0pp | -37.7% | ✗ |
+| 2018-04-27 | $250.33 | FedEx Q3 FY18 results | 2.50 | +0.22 | 1.55x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -47.1% | -58.9pp | -39.0% | ✗ |
+| 2018-05-04 | $244.94 | FedEx Q3 FY18 results | 2.50 | +0.31 | 1.43x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -50.6% | -61.3pp | -38.2% | ✗ |
+| 2018-05-11 | $250.90 | FedEx Q3 FY18 results | 2.50 | +0.21 | 1.56x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -51.1% | -62.3pp | -40.2% | ✗ |
+| 2018-05-18 | $249.45 | FedEx Q3 FY18 results | 2.50 | +0.23 | 1.53x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -50.1% | -62.9pp | -40.3% | ✗ |
+| 2018-05-25 | $251.50 | FedEx Q3 FY18 results | 2.50 | +0.20 | 1.58x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -51.4% | -64.0pp | -41.1% | ✗ |
+| 2018-06-01 | $253.60 | FedEx Q3 FY18 results | 2.50 | +0.17 | 1.63x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -46.8% | -62.5pp | -41.8% | ✗ |
+| 2018-06-08 | $260.15 | FedEx Q3 FY18 results | 2.50 | +0.04 | 1.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -40.6% | -60.7pp | -43.4% | ✓ |
+| 2018-06-15 | $264.56 | FedEx Q3 FY18 results | 2.50 | -0.04 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -47.5% | -61.8pp | -44.5% | ✓ |
+| 2018-06-21 | $246.72 | FedEx Q4 FY18 results | 2.65 | +1.28 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -42.1% | -58.7pp | -40.8% | ✗ |
+| 2018-06-29 | $227.06 | FedEx Q4 FY18 results | 2.65 | +1.47 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -38.5% | -54.8pp | -35.9% | ✗ |
+| 2018-07-06 | $228.27 | FedEx Q4 FY18 results | 2.65 | +1.46 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -29.3% | -48.4pp | -36.3% | ✗ |
+| 2018-07-13 | $233.75 | FedEx Q4 FY18 results | 2.65 | +1.41 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -30.9% | -47.5pp | -37.8% | ✗ |
+| 2018-07-20 | $234.93 | FedEx Q4 FY18 results | 2.65 | +1.41 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -27.9% | -47.9pp | -38.1% | ✗ |
+| 2018-07-27 | $240.84 | FedEx Q4 FY18 results | 2.65 | +1.35 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -27.0% | -45.8pp | -39.7% | ✗ |
+| 2018-08-03 | $243.32 | FedEx Q4 FY18 results | 2.65 | +1.31 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -28.3% | -48.2pp | -40.3% | ✗ |
+| 2018-08-10 | $241.76 | FedEx Q4 FY18 results | 2.65 | +1.33 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -15.1% | -37.6pp | -39.8% | ✗ |
+| 2018-08-17 | $246.94 | FedEx Q4 FY18 results | 2.65 | +1.27 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.2% | -36.7pp | -40.7% | ✗ |
+| 2018-08-24 | $245.02 | FedEx Q4 FY18 results | 2.65 | +1.28 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.2% | -32.3pp | -39.8% | ✗ |
+| 2018-08-31 | $243.95 | FedEx Q4 FY18 results | 2.65 | +1.30 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.9% | -31.5pp | -39.1% | ✗ |
+| 2018-09-07 | $245.97 | FedEx 8-K: fiscal 2017 and 2018 results recast for new pension accounting rules | 2.65 | +1.28 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.0% | -28.9pp | -39.1% | ✗ |
+| 2018-09-14 | $255.44 | FedEx 8-K: fiscal 2017 and 2018 results recast for new pension accounting rules | 2.65 | +1.15 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.4% | -25.6pp | -40.9% | ✗ |
+| 2018-09-19 | $242.88 | FedEx Q1 FY19 results | 2.65 | +1.35 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.1% | -15.7pp | -37.3% | ✗ |
+| 2018-09-28 | $240.79 | FedEx Q1 FY19 results | 2.65 | +1.36 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.8% | -11.0pp | -35.8% | ✗ |
+| 2018-10-05 | $236.06 | FedEx Q1 FY19 results | 2.65 | +1.40 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.0% | -9.9pp | -33.6% | ✗ |
+| 2018-10-12 | $221.00 | FedEx Q1 FY19 results | 2.65 | +1.72 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.1% | -5.7pp | -27.9% | ✗ |
+| 2018-10-19 | $219.80 | FedEx Q1 FY19 results | 2.65 | +1.72 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.7% | +2.8pp | -26.3% | ✓ |
+| 2018-10-26 | $210.53 | FedEx Q1 FY19 results | 2.65 | +1.80 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +34.3% | +2.2pp | -21.9% | ✓ |
+| 2018-11-02 | $221.66 | FedEx Q1 FY19 results | 2.65 | +1.70 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +22.8% | -2.8pp | -24.8% | ✗ |
+| 2018-11-09 | $224.40 | FedEx Q1 FY19 results | 2.65 | +1.68 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.9% | -11.8pp | -24.8% | ✗ |
+| 2018-11-16 | $226.69 | FedEx Q1 FY19 results | 2.65 | +1.66 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.7% | -10.8pp | -24.6% | ✗ |
+| 2018-11-23 | $223.40 | FedEx Q1 FY19 results | 2.65 | +1.69 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.5% | -9.5pp | -22.3% | ✗ |
+| 2018-11-30 | $229.00 | FedEx Q1 FY19 results | 2.65 | +1.44 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.4% | -8.0pp | -23.3% | ✗ |
+| 2018-12-07 | $201.39 | FedEx Q1 FY19 results | 2.65 | +1.87 | -0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +49.8% | +5.5pp | -11.5% | ✓ |
+| 2018-12-14 | $184.11 | FedEx Q1 FY19 results | 2.65 | +1.94 | -0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.9% | +13.6pp | -1.7% | ✓ |
+| 2018-12-20 | $159.72 | FedEx Q2 FY19 results | 2.65 | +1.94 | -0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +75.8% | +21.3pp | +14.6% | ✓ |
+| 2018-12-28 | $158.98 | FedEx Q2 FY19 results | 2.65 | +1.94 | -0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +68.7% | +13.9pp | +16.6% | ✓ |
+| 2019-01-04 | $164.43 | FedEx Q2 FY19 results | 2.65 | +1.94 | -0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.1% | +6.5pp | +13.7% | ✓ |
+| 2019-01-11 | $170.99 | FedEx Q2 FY19 results | 2.65 | +2.06 | -0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +46.5% | -4.1pp | +10.4% | ✓ |
+| 2019-01-18 | $176.91 | FedEx Q2 FY19 results | 2.65 | +2.06 | -0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.7% | +0.5pp | +7.6% | ✓ |
+| 2019-01-25 | $175.36 | FedEx Q2 FY19 results | 2.65 | +2.06 | -0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.5% | -1.4pp | +9.6% | ✓ |
+| 2019-02-01 | $179.31 | FedEx Q2 FY19 results | 2.65 | +2.06 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.3% | -7.2pp | +8.2% | ✓ |
+| 2019-02-08 | $177.24 | FedEx Q2 FY19 results | 2.65 | +2.06 | -0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.2% | -0.4pp | +10.6% | ✓ |
+| 2019-02-15 | $179.30 | FedEx Q2 FY19 results | 2.65 | +2.06 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +49.6% | +3.9pp | +10.3% | ✓ |
+| 2019-02-22 | $180.49 | FedEx Q2 FY19 results | 2.65 | +2.06 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.0% | +1.3pp | +10.6% | ✓ |
+| 2019-03-01 | $182.80 | FedEx Q2 FY19 results | 2.65 | +1.89 | -0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +46.2% | +3.3pp | +10.4% | ✓ |
+| 2019-03-08 | $171.78 | FedEx Q2 FY19 results | 2.65 | +2.06 | -0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +49.3% | +6.1pp | +18.9% | ✓ |
+| 2019-03-15 | $177.98 | FedEx Q2 FY19 results | 2.65 | +2.06 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +52.9% | +8.4pp | +16.5% | ✓ |
+| 2019-03-21 | $178.99 | FedEx Q3 FY19 results | 2.05 | +1.26 | -0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +59.1% | +18.3pp | +17.5% | ✓ |
+| 2019-03-29 | $181.41 | FedEx Q3 FY19 results | 2.05 | +1.24 | 0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +56.8% | +12.7pp | +17.8% | ✓ |
+| 2019-04-05 | $189.90 | FedEx Q3 FY19 results | 2.05 | +0.96 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +51.0% | +6.3pp | +14.1% | ✓ |
+| 2019-04-12 | $196.95 | FedEx Q3 FY19 results | 2.05 | +1.09 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.3% | +4.5pp | +11.5% | ✓ |
+| 2019-04-18 | $198.15 | FedEx Q3 FY19 results | 2.05 | +1.08 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.8% | -0.0pp | +12.3% | ✓ |
+| 2019-04-26 | $184.04 | FedEx Q3 FY19 results | 2.05 | +1.21 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +52.7% | +6.5pp | +22.8% | ✓ |
+| 2019-05-03 | $188.06 | FedEx Q3 FY19 results | 2.05 | +1.16 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +64.7% | +18.6pp | +21.9% | ✓ |
+| 2019-05-10 | $178.00 | FedEx Q3 FY19 results | 2.05 | +1.25 | 0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +76.7% | +27.7pp | +31.0% | ✓ |
+| 2019-05-17 | $169.92 | FedEx Q3 FY19 results | 2.05 | +1.34 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +85.1% | +35.7pp | +39.4% | ✓ |
+| 2019-05-24 | $159.93 | FedEx Q3 FY19 results | 2.05 | +1.34 | -0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +98.2% | +46.0pp | +50.5% | ✓ |
+| 2019-05-31 | $154.28 | FedEx Q3 FY19 results | 2.05 | +1.34 | -0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +107.4% | +50.7pp | +57.9% | ✓ |
+| 2019-06-07 | $158.02 | FedEx Q3 FY19 results | 2.05 | +1.45 | -0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +95.3% | +44.5pp | +56.3% | ✓ |
+| 2019-06-14 | $164.55 | FedEx Q3 FY19 results | 2.05 | +1.45 | -0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +81.2% | +30.3pp | +52.0% | ✓ |
+| 2019-06-21 | $165.35 | FedEx Q3 FY19 results | 2.05 | +1.45 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +80.0% | +33.1pp | +53.1% | ✓ |
+| 2019-06-27 | $163.31 | FedEx Q4 FY19 results | 1.90 | +0.95 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +82.0% | +31.8pp | +56.9% | ✓ |
+| 2019-07-05 | $161.97 | FedEx Q4 FY19 results | 1.90 | +0.97 | -0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +88.1% | +39.0pp | +59.8% | ✓ |
+| 2019-07-12 | $167.47 | FedEx Q4 FY19 results | 1.90 | +0.89 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +82.1% | +33.0pp | +56.2% | ✓ |
+| 2019-07-19 | $167.13 | FedEx Q4 FY19 results | 1.90 | +0.89 | -0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +79.6% | +32.8pp | +58.1% | ✓ |
+| 2019-07-26 | $174.94 | FedEx Q4 FY19 results | 1.90 | +0.79 | 0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +73.1% | +23.3pp | +52.5% | ✓ |
+| 2019-08-02 | $163.73 | FedEx Q4 FY19 results | 1.90 | +0.94 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +71.9% | +18.5pp | +64.3% | ✓ |
+| 2019-08-09 | $162.13 | FedEx Q4 FY19 results | 1.90 | +0.95 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +71.4% | +16.0pp | +67.2% | ✓ |
+| 2019-08-16 | $156.00 | FedEx Q4 FY19 results | 1.90 | +1.02 | -0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +83.9% | +25.3pp | +74.7% | ✓ |
+| 2019-08-23 | $151.97 | FedEx Q4 FY19 results | 1.90 | +1.28 | -0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +79.1% | +18.1pp | +80.2% | ✓ |
+| 2019-08-30 | $158.61 | FedEx Q4 FY19 results | 1.90 | +0.98 | -0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.8% | +12.3pp | +73.2% | ✓ |
+| 2019-09-06 | $161.87 | FedEx Q4 FY19 results | 1.90 | +0.94 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.7% | +11.9pp | +70.3% | ✓ |
+| 2019-09-13 | $174.10 | FedEx Q4 FY19 results | 1.90 | +0.78 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.5% | +1.4pp | +58.6% | ✓ |
+| 2019-09-19 | $152.45 | FedEx Q1 FY20 results | 2.05 | +0.53 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +71.0% | +20.1pp | +81.4% | ✓ |
+| 2019-09-27 | $144.96 | FedEx Q1 FY20 results | 2.05 | +0.69 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +60.0% | +6.3pp | +90.5% | ✓ |
+| 2019-10-04 | $143.00 | FedEx Q1 FY20 results | 2.05 | +0.72 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +56.1% | +6.7pp | +92.7% | ✓ |
+| 2019-10-11 | $145.54 | FedEx Q1 FY20 results | 2.05 | +0.67 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.7% | +4.2pp | +88.7% | ✓ |
+| 2019-10-18 | $149.91 | FedEx Q1 FY20 results | 2.05 | +0.58 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +55.7% | +1.8pp | +82.5% | ✓ |
+| 2019-10-25 | $158.09 | FedEx Q1 FY20 results | 2.05 | +0.17 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +52.3% | -2.5pp | +72.5% | ✓ |
+| 2019-11-01 | $156.52 | FedEx Q1 FY20 results | 2.05 | +0.19 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.0% | +0.0pp | +73.8% | ✓ |
+| 2019-11-08 | $163.22 | FedEx Q1 FY20 results | 2.05 | +0.08 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +55.6% | +0.1pp | +66.3% | ✓ |
+| 2019-11-15 | $158.33 | FedEx Q1 FY20 results | 2.05 | +0.16 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +62.8% | +9.2pp | +71.2% | ✓ |
+| 2019-11-22 | $156.55 | FedEx Q1 FY20 results | 2.05 | +0.18 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +61.9% | +7.8pp | +72.7% | ✓ |
+| 2019-11-29 | $160.05 | FedEx Q1 FY20 results | 2.05 | +0.12 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.7% | +2.3pp | +68.5% | ✓ |
+| 2019-12-06 | $156.61 | FedEx Q1 FY20 results | 2.05 | +0.18 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +59.5% | +10.2pp | +71.5% | ✓ |
+| 2019-12-13 | $165.67 | FedEx Q1 FY20 results | 2.05 | +0.01 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.7% | -1.9pp | +61.5% | ✓ |
+| 2019-12-19 | $147.02 | FedEx Q2 FY20 results | 1.70 | -0.33 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +74.0% | +26.7pp | +81.5% | ✓ |
+| 2019-12-27 | $152.53 | FedEx Q2 FY20 results | 1.70 | -0.43 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +71.6% | +20.3pp | +74.7% | ✓ |
+| 2020-01-03 | $153.18 | FedEx Q2 FY20 results | 1.70 | -0.45 | 0.29x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +72.4% | +20.7pp | +73.9% | ✗ |
+| 2020-01-10 | $156.63 | FedEx Q2 FY20 results | 1.70 | -0.53 | 0.34x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +67.3% | +20.9pp | +70.2% | ✗ |
+| 2020-01-17 | $159.98 | FedEx Q2 FY20 results | 1.70 | -0.60 | 0.39x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +63.6% | +20.2pp | +66.8% | ✗ |
+| 2020-01-24 | $154.07 | FedEx Q2 FY20 results | 1.70 | -0.48 | 0.30x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +63.1% | +25.8pp | +73.1% | ✗ |
+| 2020-01-31 | $144.64 | FedEx Q2 FY20 results | 1.70 | -0.31 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +73.0% | +32.1pp | +84.4% | ✓ |
+| 2020-02-07 | $155.66 | FedEx Q2 FY20 results | 1.70 | -0.52 | 0.33x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +60.1% | +22.0pp | +71.3% | ✗ |
+| 2020-02-14 | $158.62 | FedEx Q2 FY20 results | 1.70 | -0.59 | 0.37x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +47.5% | +14.1pp | +67.9% | ✗ |
+| 2020-02-21 | $163.25 | FedEx Q2 FY20 results | 1.70 | -0.68 | 0.44x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +39.5% | +5.9pp | +62.8% | ✗ |
+| 2020-02-28 | $141.17 | FedEx Q2 FY20 results | 1.70 | -0.26 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +61.3% | +10.1pp | +87.8% | ✓ |
+| 2020-03-06 | $127.68 | FedEx Q2 FY20 results | 1.70 | +0.28 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.4% | +23.3pp | +107.1% | ✓ |
+| 2020-03-13 | $106.63 | FedEx Q2 FY20 results | 1.70 | +1.03 | -0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +105.2% | +45.0pp | +147.1% | ✓ |
+| 2020-03-19 | $111.68 | FedEx Q3 FY20 results | 1.90 | +1.06 | -0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +101.0% | +10.9pp | +135.0% | ✓ |
+| 2020-03-27 | $120.58 | FedEx Q3 FY20 results | 1.90 | +1.18 | -0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +92.5% | +9.4pp | +116.9% | ✓ |
+| 2020-04-03 | $109.22 | FedEx Q3 FY20 results | 1.90 | +1.17 | -0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +107.7% | +20.6pp | +138.6% | ✓ |
+| 2020-04-09 | $122.29 | FedEx Q3 FY20 results | 1.90 | +1.06 | -0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.4% | +4.4pp | +111.9% | ✓ |
+| 2020-04-17 | $124.85 | FedEx Q3 FY20 results | 1.90 | +1.06 | -0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.3% | +12.6pp | +106.4% | ✓ |
+| 2020-04-24 | $123.06 | FedEx Q3 FY20 results | 1.90 | +1.18 | -0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +71.3% | +16.7pp | +108.2% | ✓ |
+| 2020-05-01 | $118.20 | FedEx Q3 FY20 results | 1.90 | +1.06 | -0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.9% | +23.2pp | +115.3% | ✓ |
+| 2020-05-08 | $120.44 | FedEx Q3 FY20 results | 1.90 | +1.28 | -0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +79.2% | +34.6pp | +109.6% | ✓ |
+| 2020-05-15 | $107.52 | FedEx Q3 FY20 results | 1.90 | +1.18 | -0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +101.7% | +57.4pp | +133.0% | ✓ |
+| 2020-05-22 | $117.00 | FedEx Q3 FY20 results | 1.90 | +1.28 | -0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +76.5% | +40.8pp | +112.4% | ✓ |
+| 2020-05-29 | $130.56 | FedEx Q3 FY20 results | 1.90 | +1.28 | -0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.5% | +32.4pp | +88.8% | ✓ |
+| 2020-06-05 | $142.21 | FedEx Q3 FY20 results | 1.90 | +1.01 | -0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.7% | +25.6pp | +72.4% | ✓ |
+| 2020-06-12 | $132.72 | FedEx Q3 FY20 results | 1.90 | +1.28 | -0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +60.0% | +28.1pp | +83.5% | ✓ |
+| 2020-06-19 | $137.63 | FedEx Q3 FY20 results | 1.90 | +1.06 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +71.1% | +48.8pp | +76.0% | ✓ |
+| 2020-06-26 | $130.08 | FedEx Q3 FY20 results | 1.90 | +1.06 | -0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +91.7% | +57.8pp | +85.2% | ✓ |
+| 2020-07-02 | $155.48 | FedEx Q4 FY20 results | 1.75 | -1.42 | 3.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.7% | +21.9pp | +54.1% | ✗ |
+| 2020-07-10 | $158.59 | FedEx Q4 FY20 results | 1.75 | -1.49 | 4.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +49.2% | +23.2pp | +50.5% | ✗ |
+| 2020-07-17 | $165.98 | FedEx Q4 FY20 results | 1.75 | -1.74 | 5.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.9% | +11.6pp | +42.8% | ✗ |
+| 2020-07-24 | $165.04 | FedEx Q4 FY20 results | 1.75 | -1.72 | 5.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.4% | +14.7pp | +42.8% | ✗ |
+| 2020-07-31 | $168.40 | FedEx Q4 FY20 results | 1.75 | -1.78 | 6.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +42.0% | +12.3pp | +39.3% | ✗ |
+| 2020-08-07 | $183.53 | FedEx Q4 FY20 results | 1.75 | -2.01 | 40.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.3% | +4.3pp | +27.3% | ✗ |
+| 2020-08-14 | $208.60 | FedEx Q4 FY20 results | 1.75 | -2.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.5% | -16.7pp | +11.6% | ✓ |
+| 2020-08-21 | $210.49 | FedEx Q4 FY20 results | 1.75 | -2.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.0% | -14.8pp | +10.2% | ✓ |
+| 2020-08-28 | $221.90 | FedEx Q4 FY20 results | 1.75 | -2.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.1% | -17.8pp | +4.2% | ✓ |
+| 2020-09-04 | $226.12 | FedEx Q4 FY20 results | 1.75 | -2.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.8% | -22.7pp | +1.7% | ✓ |
+| 2020-09-11 | $232.79 | FedEx Q4 FY20 results | 1.75 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.4% | -32.5pp | -1.5% | ✓ |
+| 2020-09-17 | $244.08 | FedEx Q1 FY21 results | 2.95 | -1.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -31.3% | -50.1pp | -6.6% | ✓ |
+| 2020-09-25 | $250.17 | FedEx Q1 FY21 results | 2.95 | -1.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -37.7% | -53.2pp | -9.5% | ✓ |
+| 2020-10-02 | $255.20 | FedEx Q1 FY21 results | 2.95 | -1.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.2% | -49.8pp | -11.9% | ✓ |
+| 2020-10-09 | $271.55 | FedEx Q1 FY21 results | 2.95 | -1.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.7% | -48.7pp | -17.7% | ✓ |
+| 2020-10-16 | $283.87 | FedEx Q1 FY21 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.4% | -48.8pp | -21.7% | ✓ |
+| 2020-10-23 | $283.56 | FedEx Q1 FY21 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.6% | -55.3pp | -22.2% | ✓ |
+| 2020-10-30 | $259.47 | FedEx Q1 FY21 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.6% | -58.4pp | -15.6% | ✓ |
+| 2020-11-06 | $279.77 | FedEx Q1 FY21 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.6% | -52.5pp | -22.3% | ✓ |
+| 2020-11-13 | $271.91 | FedEx Q1 FY21 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.0% | -47.6pp | -20.7% | ✓ |
+| 2020-11-20 | $276.69 | FedEx Q1 FY21 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -34.5% | -49.3pp | -22.6% | ✓ |
+| 2020-11-27 | $287.41 | FedEx Q1 FY21 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.2% | -50.1pp | -25.9% | ✓ |
+| 2020-12-04 | $294.88 | FedEx Q1 FY21 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.2% | -49.5pp | -28.1% | ✓ |
+| 2020-12-11 | $289.47 | FedEx Q1 FY21 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.0% | -48.6pp | -27.3% | ✓ |
+| 2020-12-18 | $275.57 | FedEx Q2 FY21 results | 3.10 | -0.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.1% | -42.2pp | -24.1% | ✓ |
+| 2020-12-24 | $268.82 | FedEx Q2 FY21 results | 3.10 | -0.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -31.9% | -38.9pp | -22.7% | ✓ |
+| 2020-12-31 | $259.62 | FedEx Q2 FY21 results | 3.10 | -0.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -30.6% | -36.1pp | -20.5% | ✓ |
+| 2021-01-08 | $244.96 | FedEx Q2 FY21 results | 3.10 | -0.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.3% | -26.2pp | -16.4% | ✓ |
+| 2021-01-15 | $252.56 | FedEx Q2 FY21 results | 3.10 | -0.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -22.5% | -31.8pp | -19.5% | ✓ |
+| 2021-01-22 | $254.08 | FedEx Q2 FY21 results | 3.10 | -0.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -23.7% | -30.2pp | -20.3% | ✓ |
+| 2021-01-29 | $235.34 | FedEx Q2 FY21 results | 3.10 | -0.77 | 52.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.0% | -28.9pp | -14.5% | ✓ |
+| 2021-02-05 | $255.01 | FedEx Q2 FY21 results | 3.10 | -0.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -13.0% | -22.5pp | -21.4% | ✓ |
+| 2021-02-12 | $263.00 | FedEx Q2 FY21 results | 3.10 | -0.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.7% | -24.7pp | -24.0% | ✓ |
+| 2021-02-19 | $254.64 | FedEx Q2 FY21 results | 3.10 | -0.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.6% | -22.1pp | -21.7% | ✓ |
+| 2021-02-26 | $254.50 | FedEx Q2 FY21 results | 3.10 | -0.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.3% | -24.7pp | -21.7% | ✓ |
+| 2021-03-05 | $257.29 | FedEx Q2 FY21 results | 3.10 | -0.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.2% | -24.7pp | -22.7% | ✓ |
+| 2021-03-12 | $270.20 | FedEx Q2 FY21 results | 3.10 | -0.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -22.7% | -23.7pp | -26.4% | ✓ |
+| 2021-03-19 | $279.58 | FedEx Q3 FY21 results | 3.10 | +1.31 | 1.09x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -18.5% | -21.8pp | -29.0% | ✗ |
+| 2021-03-26 | $281.34 | FedEx Q3 FY21 results | 3.10 | +1.29 | 1.11x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -20.0% | -23.0pp | -29.5% | ✗ |
+| 2021-04-01 | $283.54 | FedEx Q3 FY21 results | 3.10 | +1.25 | 1.13x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -16.7% | -22.0pp | -30.1% | ✗ |
+| 2021-04-09 | $286.58 | FedEx Q3 FY21 results | 3.10 | +1.17 | 1.17x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -16.4% | -18.8pp | -30.7% | ✗ |
+| 2021-04-16 | $287.59 | FedEx Q3 FY21 results | 3.10 | +1.15 | 1.20x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -17.1% | -18.9pp | -30.8% | ✗ |
+| 2021-04-23 | $277.74 | FedEx Q3 FY21 results | 3.10 | +1.32 | 1.08x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -14.3% | -16.1pp | -28.1% | ✗ |
+| 2021-04-30 | $290.31 | FedEx Q3 FY21 results | 3.10 | +1.09 | 1.23x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -18.9% | -21.5pp | -31.1% | ✗ |
+| 2021-05-07 | $314.69 | FedEx Q3 FY21 results | 3.10 | +0.63 | 1.61x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -24.7% | -25.4pp | -36.3% | ✗ |
+| 2021-05-14 | $309.43 | FedEx Q3 FY21 results | 3.10 | +0.70 | 1.52x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -25.5% | -27.2pp | -35.1% | ✗ |
+| 2021-05-21 | $309.60 | FedEx Q3 FY21 results | 3.10 | +0.70 | 1.52x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -23.6% | -27.4pp | -35.0% | ✗ |
+| 2021-05-28 | $314.81 | FedEx Q3 FY21 results | 3.10 | +0.63 | 1.61x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -26.4% | -29.3pp | -35.9% | ✗ |
+| 2021-06-04 | $302.12 | FedEx Q3 FY21 results | 3.10 | +0.79 | 1.40x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -24.1% | -28.3pp | -33.3% | ✗ |
+| 2021-06-11 | $296.09 | FedEx Q3 FY21 results | 3.10 | +0.99 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -21.4% | -25.6pp | -31.9% | ✗ |
+| 2021-06-18 | $285.32 | FedEx Q3 FY21 results | 3.10 | +1.20 | 1.17x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -15.1% | -24.0pp | -29.2% | ✗ |
+| 2021-06-25 | $291.95 | FedEx Q4 FY21 results | 3.35 | +1.99 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.6% | -22.1pp | -30.9% | ✗ |
+| 2021-07-02 | $299.38 | FedEx Q4 FY21 results | 3.35 | +1.92 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.5% | -19.6pp | -32.5% | ✗ |
+| 2021-07-09 | $296.40 | FedEx Q4 FY21 results | 3.35 | +1.95 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.5% | -16.1pp | -31.7% | ✗ |
+| 2021-07-16 | $292.49 | FedEx Q4 FY21 results | 3.35 | +1.98 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.2% | -16.3pp | -30.5% | ✗ |
+| 2021-07-23 | $297.07 | FedEx Q4 FY21 results | 3.35 | +1.94 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.9% | -15.5pp | -31.4% | ✗ |
+| 2021-07-30 | $279.95 | FedEx Q4 FY21 results | 3.35 | +2.06 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.1% | -8.1pp | -26.9% | ✗ |
+| 2021-08-06 | $276.27 | FedEx Q4 FY21 results | 3.35 | +2.08 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.9% | -5.7pp | -25.7% | ✗ |
+| 2021-08-13 | $277.18 | FedEx Q4 FY21 results | 3.35 | +2.07 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.2% | -3.9pp | -25.7% | ✗ |
+| 2021-08-20 | $266.55 | FedEx Q4 FY21 results | 3.35 | +2.11 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.6% | +0.3pp | -22.5% | ✓ |
+| 2021-08-27 | $267.90 | FedEx Q4 FY21 results | 3.35 | +2.11 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.4% | -0.9pp | -22.6% | ✗ |
+| 2021-09-03 | $266.04 | FedEx Q4 FY21 results | 3.35 | +2.11 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.9% | -1.5pp | -21.7% | ✗ |
+| 2021-09-10 | $257.55 | FedEx Q4 FY21 results | 3.35 | +2.14 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.7% | -1.1pp | -18.8% | ✗ |
+| 2021-09-17 | $255.22 | FedEx Q4 FY21 results | 3.35 | +2.15 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.9% | -0.4pp | -17.6% | ✗ |
+| 2021-09-23 | $228.92 | FedEx Q1 FY22 results | 2.50 | +1.16 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.8% | +17.8pp | -7.3% | ✓ |
+| 2021-10-01 | $222.53 | FedEx Q1 FY22 results | 2.50 | +1.39 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +22.9% | +21.6pp | -3.6% | ✓ |
+| 2021-10-08 | $223.44 | FedEx Q1 FY22 results | 2.50 | +1.38 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.3% | +18.3pp | -3.1% | ✓ |
+| 2021-10-15 | $229.12 | FedEx Q1 FY22 results | 2.50 | +1.15 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.8% | +10.1pp | -4.6% | ✓ |
+| 2021-10-22 | $232.98 | FedEx Q1 FY22 results | 2.50 | +1.13 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.0% | +11.2pp | -5.4% | ✓ |
+| 2021-10-29 | $235.53 | FedEx Q1 FY22 results | 2.50 | +1.12 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.8% | +8.6pp | -5.8% | ✓ |
+| 2021-11-05 | $242.77 | FedEx Q1 FY22 results | 2.50 | +1.08 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +5.4% | +9.9pp | -7.9% | ✓ |
+| 2021-11-12 | $253.88 | FedEx Q1 FY22 results | 2.50 | +1.02 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.3% | +3.3pp | -11.3% | ✓ |
+| 2021-11-19 | $242.69 | FedEx Q1 FY22 results | 2.50 | +1.08 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.0% | +10.2pp | -6.5% | ✓ |
+| 2021-11-26 | $238.15 | FedEx Q1 FY22 results | 2.50 | +1.11 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.8% | +9.8pp | -4.2% | ✓ |
+| 2021-12-03 | $240.84 | FedEx Q1 FY22 results | 2.50 | +1.09 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.4% | +9.3pp | -4.6% | ✓ |
+| 2021-12-10 | $246.28 | FedEx Q1 FY22 results | 2.50 | +1.06 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.2% | +13.8pp | -6.0% | ✓ |
+| 2021-12-17 | $250.32 | FedEx Q2 FY22 results | 2.45 | +1.24 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.0% | +11.1pp | -6.7% | ✓ |
+| 2021-12-23 | $253.82 | FedEx Q2 FY22 results | 2.45 | +1.02 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.3% | -2.1pp | -7.3% | ✗ |
+| 2021-12-31 | $258.64 | FedEx Q2 FY22 results | 2.45 | +0.99 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.3% | -1.5pp | -8.5% | ✗ |

@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  FDX  ·  FedEx Corporation  ·  $210.49  ·  RETROSPECTIVE as of 2020-08-21
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.22  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2020-08-21; latest print Q4 FY20 (June 30, 2020)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  FedEx Express             $    34.6  $  34.6  $  39.3      +0.0      +4.7
+    -4.9% revenues in FY20
+  FedEx Ground              $    22.2  $  22.2  $  25.1      +0.0      +2.9
+    +10.8% revenues in FY20
+  FedEx Freight             $     6.9  $   6.9  $   7.9      +0.0      +1.0
+    -6.3% revenues in FY20
+  FedEx Services            $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    +0.0% revenues in FY20
+  Other and eliminations    $     3.8  $   3.8  $   4.3      +0.0      +0.5
+    -9.2% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    67.5  $  67.5  $  76.6      +0.0      +9.1
+  FY2021E = FY20 $69.22B × (1 − 2.5%: no FY21 revenue guide in numbers, Q4 FY20 revenues as reported, applied to the year); split pro rata to FY20 segment revenues, other businesses and eliminations as one line (the Q4 FY20 release's table, 2020-07-01)
+  Q4 FY20 (June 30, 2020): revenue $17.36B -2.5%; U.S. domestic packages +16.6%, international export packages -2.2%;
+  U.S. domestic yield -6.0%; operating margin 5.23% (-441.0bp); EPS $2.53 vs $5.01
+  Activity: revenues $17,358M vs $17,807M a year earlier; U.S. domestic packages a day 13,729K vs 11,773K (FedEx Express 2,666K vs 2,937K, FedEx Ground, its economy packages included, 11,063K vs 8,836K); International export packages (International Priority and Economy) a day 827K vs 846K; FedEx Express U.S. domestic revenue per package $17.55 vs $18.67; operating income $907M vs $1,716M, the release's figures without the listed items (reported $475M vs $1,316M); EPS diluted $2.53 vs $5.01 without the listed items, the release's own figures (reported $(1.28) vs $(7.56))
+  FY21: no revenue or margin guide in numbers (BASE takes Q4 FY20 revenue growth as reported); the Q4 FY20 release gives no EPS forecast for the year ('FedEx is not providing an earnings forecast for fiscal 2021 as the timing and pace of an economic recovery are uncertain'), so FY20's $9.50 stands
+
+  FY2021E EPS check:  $67.5B × 4.6% pre-tax × (1−21.3%) ÷ 0.261B  =  $9.32  (FY2021E: the Q4 FY20 release gives no EPS forecast for the year, FY20's $9.50 stands (the rollover rule))
+  FY2023E BEAR check: $67.5B × 4.6% ÷ 0.250B  =  $9.74  (scenario $3.56)
+  FY2023E BULL check: $76.6B × 5.0% ÷ 0.250B  =  $12.01  (scenario $11.01)
+  Every 1pp of pre-tax margin ≈ $2.04 EPS ≈ $32/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. domestic package growth        -1.0%    ≥1.0%    ≥4.0%   ≥15.0%    +16.6%  ★ XBULL  ████
+  International export growth        -12.0%   ≥-2.0%    ≥8.0%   ≥15.0%     -2.2%  ⚠ BEAR  █░░░
+  Revenue growth                      +1.0%    ≥5.0%    ≥9.0%   ≥19.0%     -2.5%  ⚠ BEAR  █░░░
+  U.S. domestic yield growth          -4.0%   ≥-1.0%    ≥2.0%    ≥7.0%     -6.0%  ⚠ BEAR  █░░░
+  Operating margin change           -280.0bp  ≥-120.0bp  ≥30.0bp  ≥280.0bp  -441.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.75 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $210 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.55  →  Gap -2.22  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenues -0.7%; Q4 U.S. domestic packages +16.6%, operating margin 5.23% (-441bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.2x FY21E vs a 15.5x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY21 revenue guide in numbers, Q4 FY20 revenues as reported -2.5% vs a 6.1% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY20 free cash flow $(0.77)B, dividend $2.60 a year, dividends paid $679M in FY20 (FY2020 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. domestic package growth        +16.6%     -1.0%  -17.6%  U.S. shipments fall with the economy
+  International export growth          -2.2%    -12.0%   -9.8%  Premium air volume falls with trade
+  Revenue growth                       -2.5%     +1.0%   +3.5%  Volume, fuel surcharges and pricing fall
+  U.S. domestic yield growth           -6.0%     -4.0%   +2.0%  Surcharges, weights and rates fall
+  Operating margin change           -441.0bp  -280.0bp  +161.0bp  Network costs outrun lower revenue
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$76  (model)  /  $44 (defined)
+  Bear probability (proxy model):  33.0%
+
+  KEY TRIGGER: U.S. domestic package growth went from +7.5% (Q3 FY20) to +16.6% (Q4 FY20);
+  the bear case needs international export (-2.2% now) and the yield
+  (-6.0% now) to give way as well. By the 10-K, missed volume projections
+  can leave too much capacity: the bear needs lower volume and lower yields together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $9.50  (FY2021E: the Q4 FY20 release gives no EPS forecast for the year, FY20's $9.50 stands (the rollover rule))
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2010 15.9x, 2011 9.9x, 2012 12.8x, 2013 13.6x, 2014 15.6x, 2015 13.0x, 2016 11.4x, 2017 13.0x, 2018 9.8x, 2019 9.9x, 2020 9.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $114/share
+  Current $210 vs Updated EPP $114:  +85%  ⚠ far above floor — large drawdown room
+  Bear $44 vs Updated EPP $114:  -61%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. domestic package growth                 1.0      -15.6   BASE floor (vs +17 now)
+  International export growth                 -2.0       +0.2   BASE floor (vs -2 now)
+  Revenue growth                               5.0       +7.5   BASE floor (vs -2 now)
+  U.S. domestic yield growth                  -1.0       +5.0   BASE floor (vs -6 now)
+  Operating margin change                   -120.0     +321.0   BASE floor (vs -441 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $9.50 × (1+0.0%)² = $9.50
+  At 15x P/E (conservative):  $142/share
+  + Cumul. dividends (2yr):  +$5.36/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $142  (▼68 from $210)
+  Conservative total return:  -30% over 2yr  = -15%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (22.2x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2023E EPS of $13.68,
+  i.e. 20.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $88.69  –  $212.94  (at 98th pct of range)
+  Annual dividend:      $2.60/share  (yield 1.2%)
+  Realized vol (1yr):   55% annualized
+  Beta vs broad market: 1.15
+  1-sigma range (1yr):  $96  –  $325  ($210 ± 55%)
+  2-sigma range (1yr):  $-19  –  $440
+  ────────────────────────────────────────────────────────────
+  Bear $44 requires:  ~1.4σ price move  (within normal vol range)
+  A package and freight network whose volumes follow the economy with a 1.1 beta: the stock is +133% off its March
+  low while U.S. domestic package growth went from +7.5% (Q3 FY20) to +16.6% (Q4 FY20).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.56  12.5x  $     44    33.0%      1.2%   +31.7pp  EPS -38.8%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        9.43  15.5x  $    146    50.0%      4.3%   +45.7pp  EPS -0.4%/yr (Q4 revenues + margin + buyback); P/E at its 10-yr median
+  BULL       11.01  17.1x  $    188    14.3%     15.0%    -0.7pp  EPS +7.6%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.55  19.2x  $    279     2.7%     79.5%   -76.8pp  EPS +23.8%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $122  /  Market EV: $257  /  Current: $210
+  Conservative EV (2yr, ④): $142 + $5.36 divs = $148 total value
+  Downside (→ Bear $44): 79.1%   Upside (→ Bull $188): -10.7%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $210 the market needs $278 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.55: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +85%    -2.22  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)   316.65x     +85%    -2.00  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +85%    -2.25  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +85%    -2.25  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +85%    -2.22  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +85%    -1.92  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +48%    -2.22  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +85%    -2.17  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (September) — the next read on U.S. packages (+16.6% now) and international export (-2.2% now)
+  (2) Yield and margin — U.S. domestic yield -6.0%, operating margin -441.0bp in Q4 FY20: fuel surcharges against network costs
+  (3) The FY21 outlook — the Q4 FY20 release gives no EPS forecast for the year, FY20's $9.50 stands
+  (4) Free cash flow — FY20 cash provided by operating activities $5,097M less capital expenditures $5,868M (FY2020 10-K)
+  (5) Capital return at 22x — dividends paid $679M in FY20 (FY2020 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $114  |  ADD below ~$124  |  TRIM above $188
+════════════════════════════════════════════════════════════════════════
+
