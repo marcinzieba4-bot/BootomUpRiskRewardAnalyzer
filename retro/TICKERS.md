@@ -6742,6 +6742,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (2017-04-26) it keeps it in, with no full year printed yet. 2014 has a revenue goal of 3-5% and no EPS goal: it is the forward growth. Later outlooks are components, so text. Q4 2014 is restated on 2015-02-23 (a legal
   accrual); the Q4 2015 release and the FY2015 10-K revise 2011-2014 for expenses wrongly invoiced ($3.77, $4.17, $4.43, $4.53). Dividend $0.30, $0.34, $0.38, $0.42. RICH 206, FAIR 2; GAAP in every year moves 14
   classes, a five-year window 2. The next range starts on 2018-01-01: test FY2017 on the new basis, look for the Tax Act's items and for goals in numbers, read EV and CRYPTO.
+  2018-2021 (209 dates, none refused; `gen_stt_2018.py`, `sens_stt_2018.py`): EPS is the company's own again from FY2017: $6.41 on the operating basis (it keeps the accretion in), $6.26 from the Q4 2018 release, then "excluding notable items"
+  $7.22 (later $7.21), $6.17, $6.70. The Q1 2019 release and the 8-K of 2019-05-02 are vintages of a change in accounting that revises 2014-2018 (`notices_from`); Q4 2019 is restated on 2020-02-21. No goal in numbers: component outlooks and
+  medium-term targets are text. The software company of 2018 is in growth as published (3 classes); the deal of 2021-09-07 is text. Dividend $0.47, $0.52, $0.57. EV out of scope, CRYPTO on the watch list. CHEAP 95, RICH 83, FAIR 31; GAAP moves
+  52 classes, the targets as goals 60, a five-year window 55. The next range starts on 2022-01-03: test FY2021, look for the 2021 deal's fate, read GENAI and GLP1.
 <!-- STT notes end -->
 <!-- TJX notes start -->
   TJX (The TJX Companies, Inc., NYSE: TJX, CIK 109198), the two-hundred-and-second ticker, sits in `staging/retrospective/TJX` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on the HD

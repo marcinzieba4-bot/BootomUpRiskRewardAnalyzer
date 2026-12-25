@@ -48,6 +48,15 @@ theme it has no reading for, and any event, listing, company name, split or dist
     ('revised' on its full year, 'restated' on Q3 2015);
   - ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on the 10-K in force ('theme_text', the USB encoding).
 
+2018-2021 (decided before any of those models was built; retro/README.md, "STT 2018-2021"):
+  - the operating basis printed for a full year from FY2017 on keeps the accretion in and leaves out one-off items alone, so FY2017 and the later
+    years are the company's own figures (from the Q4 2018 release 'excluding notable items'), each from the latest filing that prints one;
+  - a change in accounting revises 2014-2018: the Q1 2019 release and the 8-K of 2019-05-02 are vintages of their own days, with the notices of the
+    10-K before them ('notices_from');
+  - no goal for total revenue or EPS of a current year: components and goals for later years are text, and the two fallbacks stand;
+  - EV is read on the 10-K in force ('theme_text'); CRYPTO, live from 2020-10-21, names banks in its scope, and the 10-Ks name distributed ledger
+    technology ('crypto_quote'), so it goes on the watch list with no market read (the JPM and USB encoding).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings print, where it is the
 first trading day after it. Every release came before the open: of a Tuesday or a Wednesday, and
 of a Friday on 2013-01-18, 2013-04-19 and 2013-07-19 and on seven dates of 2014 and 2015, which meet their own day's close (the ACN Good Friday
@@ -284,7 +293,7 @@ def build(as_of, facts, raw, spx, engine, out):
     _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
     exchange = h["exchange"]
     cap = [c for c in facts.get("capital", []) if c["published"] <= as_of][-1:]     # the latest public capital action, text only
-    notices = [x for x in facts.get("notices", []) if h["published"] <= x["published"] <= as_of]     # charges, plans, deals: since the latest 10-K, text only
+    notices = [x for x in facts.get("notices", []) if h.get("notices_from", h["published"]) <= x["published"] <= as_of]     # charges, plans, deals: since the latest 10-K, text only
     t1 = [x for x in facts["tier1"] if x["published"] <= as_of][-1]                   # the tier 1 ratio of the latest filing that prints one, display only
 
     # ── market statistics, prices truncated at AS_OF ──
@@ -326,6 +335,8 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     cat4 = (f"(4) Servicing fees — {latest['fee_pct']:+.1f}% in {latest['quarter']} against revenue {latest['sales_pct']:+.1f}%: "
             "lost clients or repricing would show here first")
+    if any(g[0] == "Net interest income" for g in h["groups"]):                    # the line's name since the Q1 2017 release
+        key_tail = key_tail.replace("net interest revenue", "net interest income")
     themes = retro_tool.load_taxonomy()["themes"]
     readings = {"OFFSHORE"}                            # OFFSHORE is scoped to IT services
     why = h["why"]
@@ -340,6 +351,21 @@ def build(as_of, facts, raw, spx, engine, out):
                 readings.add(k)
         why = why.replace(old_scope, f"(OFFSHORE is scoped to IT services; CLOUD, live from {themes['CLOUD']['live_from']}, is scoped to '{themes['CLOUD']['scope']}', "
                                      f"which names no bank, and {h['cloud_note']}{later})")
+        if themes["CRYPTO"]["live_from"] <= as_of and h.get("crypto_quote"):       # its scope names banks: on the watch list, text only (the JPM and USB encoding)
+            readings.add("CRYPTO")
+            val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+            stage = "crypto"
+            watch = [{"theme": "CRYPTO", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: State Street's own {vintages[-1]['fy_label'].replace('FY', 'FY20')} 10-K says '{h['crypto_quote']}' The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. "
+                                 "Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market pricing a custodian's disintermediation for State Street specifically.")}]
+            sig_name = "Crypto: disintermediation of custody and servicing"
+            trigger = "Assets move to distributed ledgers that need no custodian faster than the company adapts its services"
+            theme_summary = "crypto is live and company-acknowledged; no dated evidence ties the multiple to it"
+            empty, tail = "no theme in taxonomy_eras.json is live for a custody bank and asset manager on these dates (", "), so the watch list is empty and these words stay here (the PEP obesity rule)"
+            assert why.count(empty) == 1 and why.count(tail) == 1, (as_of, "the vintage's why must hold the empty-watch-list sentence once")
+            why = why.replace(empty, "the themes live on these dates are read on its filings (").replace(
+                tail, f"; CRYPTO, live from {themes['CRYPTO']['live_from']}, is scoped to '{themes['CRYPTO']['scope']}', which names banks, so the 10-K's words on distributed ledgers put it on the watch list, "
+                      "company-acknowledged, with no dated evidence that the market prices it for State Street)")
     unread = [k for k, t in themes.items() if t["live_from"] <= as_of and k not in readings]
     if unread:
         sys.exit(f"{as_of}: the STT builder has no reading of the live theme(s) {unread} on the company's filings; decide one first")
@@ -385,6 +411,9 @@ def build(as_of, facts, raw, spx, engine, out):
     if no_goal and str(last_fy) not in h["eps_company"]:                           # the EPS in force is GAAP's
         swap["The margin is GAAP's; the EPS\n# used is on the company's operating basis, so the two differ by the one-off items and the change of year"] = (
             "The margin and\n# the EPS used are both GAAP's, so the two differ by the change of year")
+    elif no_goal and last_fy >= 2018:                                              # the company's figure is no longer called its operating basis
+        swap["used is on the company's operating basis, so the two differ by the one-off items and the change of year"] = (
+            "used is the company's own, excluding notable items, so the two differ by those items and the change of year")
     for a_, b_ in swap.items():
         assert engine.count(a_) == 1, a_
         engine = engine.replace(a_, b_)
