@@ -123146,7 +123146,8 @@ python3 retro/generators/trv/sens_trv_2018.py SCRATCH               # how far ea
 - FY2017 is $7.33, FY2018 $9.28, FY2019 $9.92 and FY2020 $10.52: GAAP net income per diluted share. No 10-K of the range restates a year's EPS or revenues.
 - **FY2017 is kept at GAAP.** The Tax Act's net charge is $129M, about 6% of the year's $2,056M of net income. Its catastrophes cost $1,267M after tax, 62% of net income, but they recur (the reading of FY2005 and FY2011).
 - FY2018 to FY2020 list no one-off near half of their income. The third quarter of 2020 holds a subrogation gain from the California wildfires, which the company estimated at about $400M before tax.
-- FY2011's $3.36 stays in every vintage. Its fall (-49.2%) is still BEAR and the rise out of it (+70.3% a year) still XBULL.
+- FY2011's $3.36 stays in every vintage and the rise out of it (+70.3% a year) is still XBULL. Its fall (-49.2%) is BEAR until the FY2020 10-K (2021-02-11), whose ten years no longer hold 2010; from then BEAR is
+  the fall of 2017 (-28.7%).
 - **The anchor falls once:** from $10.28 to $7.33 on 2018-01-24. The price then stands at 16-20x, and Ratio B is infinite on 23 dates to 2018-06-29.
 - **Q2 2020 was a loss,** $(0.16) a share. No full year is, so no year leaves the history.
 

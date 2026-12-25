@@ -208,6 +208,9 @@ def main():
         assert (plat in f.flat) == (y > 2021), (y, "the policyholders' cloud platforms")
         shared = f" and as a risk its policyholders share ('{f.quote(plat)}', Item 1A)" if y > 2021 else ""
         word = f"uses the word only for skills it hires for ('{f.quote(skill)}', Item 1A)" if y < 2023 else "does not contain the word"
+        behind = "including artificial intelligence, it will harm our ability to compete, decrease the value of our products to customers, and materially and adversely affect our business"
+        assert (g.norm(behind) in f.flat) == (y == 2025), (y, "the words on falling behind")
+        pace = f", and says that if it does not keep pace with changes in its industry, '{f.quote(behind)}' (Item 1A)" if y == 2025 else ""
         r = {"CLOUD": f"the FY{y} 10-K names it only as something the company buys and depends on ('{cl}', Item 1A){shared}, and '{outs}' (Item 1A) makes it a buyer of technology, "
                       "not a seller of what the theme displaces, so out of scope",
              "ECOMMERCE": f"the FY{y} 10-K {word}; '{dtc[y]}' (Item 1) is a sales channel of its own: the company sells insurance policies, not goods through stores, so out of scope",
@@ -217,7 +220,7 @@ def main():
                    "supplies and fuels none, so out of scope",
              "CRYPTO": f"the FY{y} 10-K names no cryptocurrency and no blockchain, and the company insures property and casualty risks: it runs no payments network, bank or exchange, so out of scope",
              "GENAI": f"the FY{y} 10-K names artificial intelligence as a tool of its own work and of its competitors' (its position could suffer 'if {aiq}', Item 1A)"
-                      + (", and generative AI only among new sources of liability claims" if y == 2024 else "") + ": what it sells is the cover of property and casualty risks, not software, services by the hour or information that such "
+                      + (", and generative AI only among new sources of liability claims" if y == 2024 else pace if y == 2025 else "") + ": what it sells is the cover of property and casualty risks, not software, services by the hour or information that such "
                       "models replace, so out of scope"}
         it = [f.flat.index(g.norm(z)) for z in ("Item 1A. RISK FACTORS", "Item 1B. UNRESOLVED STAFF COMMENTS", "Item 7. MANAGEMENT’S DISCUSSION", "ITEM 8. FINANCIAL STATEMENTS")]
         for z in (outs, cl, cars, aiq, *([skill] if y < 2023 else []), *([plat] if y > 2021 else [])):

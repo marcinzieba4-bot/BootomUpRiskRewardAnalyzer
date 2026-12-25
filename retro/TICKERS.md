@@ -6555,4 +6555,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   quarter, no year is one. The preliminary 8-K of 2020-07-14 adds nothing (1 class). EV and CRYPTO read, out of scope. RICH 175, FAIR 28, CHEAP 6 (all six from 2020-03-13 to 2020-05-15). BASE on premium growth would
   move 16 classes, FY2017 excluded 14, FY2011 excluded 10. A wrong item number in 107 models of 2015-2017 was corrected (text only). Next range: last print Q3 2021, anchor FY20 $10.52. FY2011 leaves with the
   FY2021 10-K, and with it BEAR's year, XBULL's run and the sentence on it in `normalization`. GENAI and GLP1 need `theme_reads`.
+  **2022-2026** (259 dates to 2026-12-18, none refused, 990 in all): no guide, no restated year. The 10-K has no Item 6 from FY2021, so it gives three years, and year-end book value is the Q4 release's. FY2023's $12.79 is
+  kept with its $211M tax benefit (7%); FY2017's fall is BEAR throughout. Corvus (first filing 2024-01-19) and the sale of the Canadian business (2025-05-28; closed 2026-01-02) are text; the sale stays in 2026's growth
+  (2 classes). GENAI and GLP1 read, out of scope. RICH 159, FAIR 67, CHEAP 33: the long CHEAP stretches start on the Q4 releases of 2025 and 2026. FY2017 excluded would move 29 classes, core income 24, BASE on premiums 23.
+  Last date: RICH, tier AVOID. Last print Q3 2026, anchor FY25 $27.43. The section across all years is in `FINDINGS.md`.
 <!-- TRV notes end -->
