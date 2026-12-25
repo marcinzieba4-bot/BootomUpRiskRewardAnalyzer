@@ -32,7 +32,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | GLW | 2014-2017 | session_01XUZFMmvrhBnqnkB72rhoTV | 12-25 21:41 | running |
 | BAX | 2014-2017 | session_01XUZFMk4dTQVWTWhc8AJ9Bz | 12-25 21:43 | running |
 | STT | 2014-2017 | session_01XUZFMmB9txkbARfEGQc7uz | 12-25 21:45 | running |
-| TJX | 2014-2017 | session_01XUZFMiEcvNDn1uLoxU5fxd | 12-25 21:48 | running |
+| TJX | 2014-2017 | session_01XUZFMiEcvNDn1uLoxU5fxd | 12-25 21:48 | merged: 208 dates, RICH 199, CHEAP 9; AVOID 129, WATCHLIST 32, ACCUMULATE 30, BUY 17 (P/E window of three years 123 classes, five years 65; last full year's EPS instead of the guide's midpoint 9; reported EPS throughout 3; the 53rd week left out 4; growth input 2-3; ECOMMERCE on the watch list from 2015-01-02 in each 10-K's words, 0) |
 | ALL | 2018-2021 | session_01XUZFMixohVpqMNKU4us3Tb | 12-25 21:50 | running |
 | AMAT | 2014-2017 | session_01XUZFMmcbbnBXeYQrcvXQMm | 12-25 21:52 | running |
 | PRU | 2014-2017 | session_01XUZFMn3puUuiKVXcecbLFf | 12-25 21:54 | running |
