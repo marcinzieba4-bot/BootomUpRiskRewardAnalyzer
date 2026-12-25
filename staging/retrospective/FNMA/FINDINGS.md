@@ -245,8 +245,8 @@ The median two-year return over all dates was -49.5%.
 2. **The class only looks inverted.** All 38 RICH dates that cleared the hurdle fall before February 2019, and so do the four FAIR ones. The 19 RICH dates after it lost 76% at the median. That is one price swing (about $1.1 at the end of 2018, up to $3.9 in
    2019, down to $0.35 in 2022) met by one change of anchor. It is no reason to buy what the model calls RICH.
 3. **The price split of 2014-2017 held on one side only.** At $3 or more, none of 25 dates cleared the hurdle over two years (none of 56 before). Below $2.50 it no longer helped by itself: 42 of 56 dates to February 2019 cleared, and 0 of 97 later ones.
-4. **Better business results went with worse returns.** From 2019 to 2021 revenue, net worth and credit costs all improved and the signals scored BULL to XBULL. The holder lost most of the money, because the liquidation preference took each
-   dollar of net worth.
+4. **Better business results did not reach the holder.** Net worth rose from $6.2B at the end of 2018 to $42.2B in September 2021, and the signal score rose from 1.8 in mid-2020 to 3.7 in August 2021 (of 4). No date between February 2019 and
+   December 2021 cleared the hurdle over two years. The liquidation preference took each dollar of net worth.
 5. **After the fall of June 2021 the low price needed three years.** The 28 dates after it returned -27% at the median over two years and +38% over three, with a range of -10% to +313%.
 
 **What to try on the live model** (test on other companies first; never by re-reading this batch):
