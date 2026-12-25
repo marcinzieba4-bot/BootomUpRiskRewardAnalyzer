@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  BAX  ·  Baxter International Inc.  ·  $62.91  ·  RETROSPECTIVE as of 2017-10-06
+  Signal: ◉ BUY   Ratio B: 0.68x   Adj gap: +0.00  [FAIRLY VALUED]
+  Point-in-time: 21 sources, latest published 2017-10-06; latest print Q2 FY17 (released July 26, 2017 before the open (webcast 7:30 a.m. CDT))
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Renal                     $     4.0  $   4.0  $   3.9      +0.0      -0.1
+    +1.7% revenues in FY2016
+  Hospital Products         $     6.6  $   6.6  $   6.4      +0.0      -0.2
+    +2.1% revenues in FY2016
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    10.6  $  10.6  $  10.3      +0.0      -0.3
+  FY2017E = FY16 $10.16B × (1 + 4.0%: midpoint of the year's guide excluding currency (Q2 FY17 release), applied to FY16 net sales); split pro rata to FY2016 net sales by segment
+  Q2 FY17 (released July 26, 2017 before the open (webcast 7:30 a.m. CDT)): net sales $2.60B +0.8%; +2.0% at constant rates, BioScience n/r;
+  gross margin 43.38% (+578.0bp); EPS $0.48 vs $2.19 (-78.1%), diluted EPS from continuing operations as reported; the year-ago quarter held the gain on the retained Baxalta shares; the release's adjusted $0.63 also leaves out the amortization of intangible assets
+  Activity: Q2 FY17 net sales +2% at constant rates, BioScience not reported since it was distributed, net sales +0.8% as reported
+  FY17 guide (Q2 FY17 release): EPS $1.85-1.95 (GAAP diluted EPS, the year's special items in), the company's adjusted $2.34-2.40 not used because it leaves out amortization too; sales growth +4% excluding currency for the year and +5% for Q3 FY17; no margin guide. The release adds: 'This guidance assumes the closure of the company’s proposed acquisition of Claris Injectables, to be complete by the end of July 2017'
+
+  FY2017E EPS check:  $10.6B × 48.8% pre-tax × (1−-0.2%) ÷ 0.555B  =  $9.33  (FY2017E: the Q2 FY17 release's $1.85-1.95 (GAAP diluted EPS, the year's special items in), midpoint = $1.90)
+  FY2019E BEAR check: $10.6B × 48.8% ÷ 0.534B  =  $9.70  (scenario $0.07)
+  FY2019E BULL check: $10.3B × 49.1% ÷ 0.534B  =  $9.51  (scenario $2.17)
+  Every 1pp of pre-tax margin ≈ $0.19 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth, constant rates        -8.0%    ≥2.0%   ≥11.0%   ≥16.0%     +2.0%  ◦ BASE  ██░░
+  EPS growth, as reported            -30.0%   ≥-8.0%   ≥13.0%   ≥20.0%    -78.1%  ⚠ BEAR  █░░░
+  Sales growth                        -2.0%    ≥4.0%    ≥9.0%   ≥13.0%     +0.8%  ⚠ BEAR  █░░░
+  Gross margin chg                  -680.0bp  ≥-320.0bp  ≥40.0bp  ≥410.0bp  +578.0bp  ★ XBULL  ████
+  BioScience growth, constant rates   -14.0%   ≥-1.0%   ≥11.0%   ≥22.0%       n/r  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   2.04 / 4.00  (back-solved from $63 + 15% hurdle)
+  SCA adjustment:    +0.19  ·  EPP-distance adj -0.10  →  Adj composite 2.04  →  Gap +0.00  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY16 net sales +2.0%, excluding currency +4.0%; Q2 FY17 constant rates +2%, gross margin 43.38% (+578bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 33.1x FY17E vs a 33.9x 10-yr ex-FY13 ex-FY16 median (49th percentile of its own range)  (+0.02 × 25%  =  +0.005)
+    +  Growth vs own history: Q3 FY17 sales guide excluding currency +5% vs a 2.0% 9-yr median  (+0.30 × 20%  =  +0.060)
+    +  FY16 free cash flow $0.91B (operating cash flow $1.624B less capital spending $0.719B), dividend $0.64 a year, 6.3 million shares repurchased for $287 million in cash in 2016, and 11.5 million received for Baxalta shares  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth, constant rates         +2.0%     -8.0%  -10.0%  Dialysis demand and hospital volumes …
+  EPS growth, as reported             -78.1%    -30.0%  +48.1%  Sales slow faster than costs are cut
+  Sales growth                         +0.8%     -2.0%   -2.8%  Slower volumes and a stronger dollar
+  Gross margin chg                  +578.0bp  -680.0bp  -1258.0bp  Product pricing and product charges
+  BioScience growth, constant rates       n/r    -14.0%     n/r  Not reported since the business was d…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers healt…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$28  (model)  /  $1 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: Sales growth at constant rates went from +5.0% (Q1 FY17) to +2.0% (Q2 FY17);
+  the bear case needs EPS (-78.1% now) and sales
+  (+0.8% now) to give way as well. The bear needs its dialysis products and
+  its hospital products (intravenous solutions, infusion pumps, nutrition, anesthetics) to slow at once.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.90  (FY2017E: the Q2 FY17 release's $1.85-1.95 (GAAP diluted EPS, the year's special items in), midpoint = $1.90)
+  Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 2007 19.8x, 2008 14.3x, 2009 12.2x, 2010 10.2x, 2011 62.7x, 2012 41.2x, 2014 80.1x, 2015 44.8x, 2017 23.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $44/share
+  Current $63 vs Updated EPP $44:  +44%  ⚠ far above floor — large drawdown room
+  Bear $1 vs Updated EPP $44:  -98%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth, constant rates                 2.0       +0.0   BASE floor (vs +2 now)
+  EPS growth, as reported                     -8.0      +70.1   BASE floor (vs -78 now)
+  Sales growth                                 4.0       +3.2   BASE floor (vs +1 now)
+  Gross margin chg                          -320.0     -898.0   BASE floor (vs +578 now)
+  BioScience growth, constant rates            -1.0        n/r   BASE floor (not reported now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.90 × (1+4.9%)² = $2.09
+  At 33x P/E (conservative):  $69/share
+  + Cumul. dividends (2yr):  +$1.32/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $69  (▲6 from $63)
+  Conservative total return:  +12% over 2yr  = +6%/yr
+
+  At 33.1x the multiple is already near its 33x median, so the conservative
+  case is a growth question: breakeven at 33x needs FY2019E EPS of $1.87,
+  i.e. -0.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $43.13  –  $64.75  (at 91st pct of range)
+  Annual dividend:      $0.64/share  (yield 1.0%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.63
+  1-sigma range (1yr):  $53  –  $73  ($63 ± 16%)
+  2-sigma range (1yr):  $43  –  $83
+  ────────────────────────────────────────────────────────────
+  Bear $1 requires:  ~6.2σ price move  (unusual — requires fundamental break)
+  A healthcare products company with a 0.6 beta: the stock is +44% off its December
+  low while Sales growth at constant rates went from +5.0% (Q1 FY17) to +2.0% (Q2 FY17).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.07  13.0x  $      1    20.2%     17.1%    +3.1pp  EPS -80.9%/yr (worst year FY07-FY15 ex-FY13, capped at 0%); P/E to its 10th pct
+  BASE        2.17  33.9x  $     74    59.6%     59.7%    -0.1pp  EPS +6.9%/yr (Q3 sales guide + margin + buyback); P/E at its 10-yr ex-FY13 ex-FY16 median
+  BULL        2.17  70.9x  $    154    17.1%     19.5%    -2.5pp  EPS +6.9%/yr (FY07-FY15 ex-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.59  89.2x  $    231     3.2%      3.7%    -0.5pp  EPS +16.7%/yr (best 2-yr run FY07-FY15 ex-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $78  /  Market EV: $83  /  Current: $63
+  Conservative EV (2yr, ④): $69 + $1.32 divs = $70 total value
+  Downside (→ Bear $1): 98.4%   Upside (→ Bull $154): 144.8%   Ratio B 0.68x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $63 the market needs $83 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.04 against a model
+  read of 2.04: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.68x     +44%    +0.00  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.47x     +44%    +0.51  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     5.58x     +44%    -0.85  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.64x     +44%    +0.03  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.72x     +44%    -0.05  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.68x     +44%    +0.30  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.68x     +27%    +0.10  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.68x     +44%    +0.12  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY17 print — the next read on sales at constant rates (+2.0% now)
+  (2) Margins — gross +578.0bp in Q2 FY17: pricing, mix, currency and product charges
+  (3) The FY17 outlook — EPS $1.85-1.95 (Q2 FY17 release, GAAP diluted EPS, the year's special items in)
+  (4) Q3 FY17 sales growth of +5% excluding currency (Q2 FY17 release)
+  (5) Capital return at 33x — 6.3 million shares repurchased for $287 million in cash in 2016, and 11.5 million received for Baxalta shares: management's own read of the multiple
+  ◉ BUY  |  EPP floor $44  |  ADD below ~$63  |  TRIM above $154
+════════════════════════════════════════════════════════════════════════
+
