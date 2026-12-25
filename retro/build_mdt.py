@@ -32,6 +32,7 @@ Usage
   python3 retro/build_mdt.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_mdt.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_mdt.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_mdt.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MDT/20*/ --no-index
 """
 import argparse
@@ -60,9 +61,9 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
               "crdm_pct", "gross_margin", "gross_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "rows",
               "next_print", "note", "fy_actual"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "eps_guide_note", "eps_quote", "eps_basis_quote", "rev_guide_cc", "rev_quote",
-              "rev_period", "eps_guide_amort", "rev_words", "rev_base_b", "rev_base_note"}
+              "rev_period", "eps_guide_amort", "rev_words", "rev_base_b", "rev_base_note", "no_guide", "update_words"}
 NAME_KEYS = {"published", "source", "name", "shares", "quote", "note"}
-DIVIDEND_KEYS = {"published", "source", "quarterly", "quote", "note"}
+DIVIDEND_KEYS = {"published", "source", "quarterly", "quote", "note", "fy"}
 LATER_FACTORS = {}                          # Yahoo's MDT series records no factor after 1999-09-27 (asserted on every date)
 
 
@@ -116,8 +117,8 @@ def check_print(p):
     gm = lambda c, n: round((n - c) / n * 100, 2)
     pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
     m, m0 = gm(r["cost_m"], r["rev_m"]), gm(r["cost_prior_m"], r["rev_prior_m"])
-    growth = lambda a, b: pct(a, b) if a > 0 else None                # no growth rate against a year-ago $0.00 (the F rule): n/r, BASE
-    assert r["eps_q_prior"] >= 0, (p["quarter"], "a year-ago loss needs its encoding first")
+    # no growth rate against a year-ago $0.00 (the F rule): n/r, BASE; against a year-ago loss, over the loss's absolute value (the CAT rule)
+    growth = lambda a, b: pct(a, b) if a > 0 else round((b - a) / abs(a) * 100 + 0.0, 1) if a < 0 else None
     want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "cc_pct": pct(r.get("comparable_prior_m", r["rev_prior_m"]), r["comparable_m"]),
             "crdm_pct": pct(r["crdm_prior_m"], r["crdm_m"]), "gross_margin": m, "gross_margin_bp": round((m - m0) * 100, 1),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "eps_pct": growth(r["eps_q_prior"], r["eps_q"]), "diluted_shares_m": r["dil_sh_m"]}
@@ -238,20 +239,27 @@ def build(as_of, facts, raw, spx, engine, out):
                                 ([f"EPS {gx['eps_guide_amort']} on a basis that also leaves out amortization (not used)"] if gx else []) +
                                 ([f"constant-currency revenue growth {pct_range(*gr['rev_guide_cc'])} for the {gr['rev_period']}"] if gr else []) +
                                 ["no margin guide"]))
+        none = [g for g in guides if "no_guide" in g]                        # (MDT 2018-2021) the release says that it gives no guidance
+        if none and not (ge or gx or gr):
+            guide_text = f"{fy_now}: no guide in numbers; the {none[-1]['doc']}: '{none[-1]['no_guide'].rstrip('.')}'"
     else:
         guide_text = f"{fy_now}: no guide in numbers in the filings read (the releases point to webcasts, which are not filed)"
     said = next((g for g in reversed(guides) if "rev_words" in g), None)     # an outlook restated in words leaves the last range in force (the ACN rule)
     if gr and said and said["published"] > gr["published"]:
         guide_text += f"; the {said['doc']} puts the revenue outlook in words, so the last range stands: '{said['rev_words'].rstrip('.')}'"
+    if guides and "update_words" in guides[-1]:                              # (MDT 2018-2021) an update that neither repeats nor withdraws the outlook
+        guide_text += f"; the {guides[-1]['doc']} neither repeats nor withdraws the outlook, which stands: '{guides[-1]['update_words'].rstrip('.')}'"
     guide_ids = [g["source"] for g in guides]
 
     # ── dividend: the latest quarterly rate a filing states as declared, times four (a 10-K, or a later 10-Q or release) ──
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
     divs = [d for d in facts["dividends"] if d["published"] <= as_of]
-    if divs and divs[-1]["published"] >= h["published"]:
+    # a rate declared for a year after the 10-K's own stands past that 10-K (MDT 2018-2021: $0.58 for fiscal 2021, declared before the FY2020 10-K)
+    newer = bool(divs) and (divs[-1]["published"] >= h["published"] or divs[-1].get("fy", 0) > int(tenk[2:]))
+    if newer:
         dividend = round(divs[-1]["quarterly"] * 4, 4)
         dividend_note = f"${divs[-1]['quarterly']:.3f} a quarter ({divs[-1]['source']}): '{divs[-1]['quote']}'"
-    div_ids = [divs[-1]["source"]] if divs and divs[-1]["published"] >= h["published"] else []
+    div_ids = [divs[-1]["source"]] if newer else []
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)

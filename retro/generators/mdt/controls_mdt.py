@@ -2,7 +2,7 @@
 """Controls for the MDT series (in memory; nothing on disk changes): alter one value of each dated fact, rebuild every weekly date, and require
 that no model dated before the fact's publication changes; say whether the first weekly date on or after it does ('inert' if none does).
 
-    python3 retro/generators/mdt/controls_mdt.py [START END]     # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31; 2014-01-06 2017-12-31
+    python3 retro/generators/mdt/controls_mdt.py [START END]     # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31; 2014-01-06 2017-12-31; 2018-01-01 2021-12-31
 """
 import contextlib
 import copy
