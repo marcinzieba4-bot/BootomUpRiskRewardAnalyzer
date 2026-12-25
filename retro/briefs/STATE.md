@@ -33,6 +33,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | PNC | 2014-2017 | session_01XUZFMmZdVn8JYANfLdcfMA | 12-25 18:43 | running |
 | FDX | 2014-2017 | session_01XUZFMhsf6kVNo8MniSuWPC | 12-25 18:46 | running |
 | BIIB | 2014-2017 | session_01XUZFMi6T3XD1VcPDkx3GvR | 12-25 18:48 | running |
+| EBAY | 2014-2017 | session_01XUZFMk1eNMaKKwkXQ5QLoz | 12-25 18:52 | running |
 
 ## Decisions given to sessions
 
