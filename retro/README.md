@@ -116762,6 +116762,10 @@ December 2018) lie inside Yahoo's range of the month and within 1.7% of its mean
 Controls: 87, none changes an earlier date, none inert. `leak_scan --show 9999`: 2 hits, both read: the builder's own sentence on the ten years, which the next 10-K vintage repeats word for word from facts already public; positive control 209 of 209. `forward_refs`: 1, the 10-K's quoted plan for "late 2019".
 `selftext`: 11 misses in 1,510 tokens: eight are the builder's own sums of income taxes and noncontrolling interests, three the word "Its".
 
+**Firewall** (after the build and this section were committed, before any outcome; the committed files in four separate copies, one cutoff at a time in each). 27 cutoffs: 2018-01-05, every source date of the range, the live dates of EV (2020-01-01) and CRYPTO (2020-10-21), and
+2022-01-01. At each, 0 files changed and 0 models hold planted text (522 models before the first, 731 before the last). The plant now also holds later names for the signals' two lines, a later excluded year and readings of EV and CRYPTO. Positive controls: a print and a vintage planted on 2020-06-16 reach 2020-06-19 and not
+2020-06-12, and a print whose source is dated after AS_OF is refused.
+
 **Judgement calls that could carry hindsight.** The session knew that parks closed and recovered, that streaming lost money for years, and that the stock peaked in 2021.
 - EPS as reported from fiscal 2019, with 2020 excluded (26 classes at the company's figures, 42 at derived ones). The rule is CMCSA's, but the choice of precedent was made by a session that knew the years.
 - Growth as published through the acquisition (43) and on unequal weeks (0).
