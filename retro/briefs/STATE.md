@@ -50,7 +50,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | DIS | 2022-2026 | session_01XUZFMj1asXDmUmdx9gmmeV | 12-25 14:55 | merged, complete to 2026-12-18 (990 dates): 259 dates, RICH 201, CHEAP 58, FAIR 0 (EPS as reported: company's figures 112 classes; FY2023 excluded on the one-off test like FY2020, kept 4-11; adjusted EPS guides display only; 53rd week kept as published 3; five-year P/E window 192) |
 | AIG | 2022-2026 | session_01XUZFMhkv3Nasqv1oAota7y | 12-25 14:59 | merged, complete to 2026-12-18 (990 dates): 259 dates, RICH 141, CHEAP 108, FAIR 10 (2021-2025 all kept; company's adjusted EPS not used 141-170 classes; 2018 kept out 107; 2021 with Corebridge at $11.95, no filing recasts it, pro forma $2.38 65; 2023 recast from the 8-K of 2024-06-24; kind CYCLICAL from the FY2023 10-K, label only) |
 | GE | 2022-2026 | session_01XUZFMhqQfm4TrJGX68kcgK | 12-25 15:07 | running |
-| CVS | 2022-2026 | session_01XUZFMjrnKKwXjWJ8YoNXwp | 12-25 15:10 | running |
+| CVS | 2022-2026 | session_01XUZFMjrnKKwXjWJ8YoNXwp | 12-25 15:10 | merged, complete to 2026-12-18 (990 dates): 259 dates, CHEAP 143, RICH 112, FAIR 4 (FY2022 and FY2025 excluded by the distorted-year test, ratios 0.41 and 0.26: kept at GAAP 52 classes; five-year P/E window 57; FY22 range with its charges 14; guided losses of Oct and Dec 2025 as no P/E 0) |
 
 ## Decisions given to sessions
 
