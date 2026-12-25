@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  AIG  ·  American International Group, Inc.  ·  $57.68  ·  RETROSPECTIVE as of 2008-01-11
+  Signal: ◉ BUY   Ratio B: 0.17x   Adj gap: +0.60  [UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2008-01-11; latest print Q3 2007 (2007-11-08)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2007E revenue, USD bn  →  FY2009E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2007E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Premiums                      $ 75.56  $75.56  $94.56    +0.00   +19.00
+    +5.5% in FY06
+  Net investment income         $ 25.80  $25.80  $32.28    +0.00    +6.48
+    +14.1% in FY06
+  Net realized capital gains    $  0.11  $ 0.11  $ 0.14    +0.00    +0.03
+    -68.9% in FY06
+  Other income                  $ 13.99  $13.99  $17.50    +0.00    +3.51
+    -15.3% in FY06
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $115.46  $115.46  $144.48    +0.00   +29.02
+  FY2007E = FY06 $113.194B × (1 + 2.0%: the Q3 2007 revenue growth (no Q4 2007 guide), YoY, applied to the year (no FY07 revenue guide)); split pro rata to FY06 total revenues by line (FY06 growth)
+  Q3 2007 (2007-11-08): total revenues $29.836B +2.0% YoY (-4.2% QoQ); premiums +4.5% (General Insurance written +5.3%); investment income -4.5%;
+  combined ratio 90.2% (+107.0bp); pre-tax margin 16.35% (-519.1bp); book value per share +10.3%; EPS $1.19 vs $1.61
+  Revenue: total revenues $29,836M vs $29,247M a year earlier (+2.0%; the 10-Q's statement of income), realized capital gains and losses and the unrealized market valuation losses on the AIGFP super senior credit default swap portfolio in; premiums and other considerations $19,733M (+4.5%), net investment income $6,172M (-4.5%); General Insurance net premiums written $11,823M (+5.3%), combined ratio 90.17 vs 89.10; quarter EPS $1.19 vs $1.61 (diluted); the company's adjusted figure $1.35 vs $1.53; pre-tax income (loss) $4,879M vs $6,301M; 2,589.0M average diluted shares in the quarter; book value per share $40.81 vs $36.99 a year earlier
+  Q4 2007: no revenue, EPS or margin guide in numbers in any filing for FY07; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2007E EPS check:  $115.460B × 19.2% pre-tax × (1−30.1%) ÷ 2.589B  =  $5.97  (FY2007E: no EPS guide in any filing, FY06's $5.35 stands)
+  FY2009E BEAR check: $115.460B × 19.2% ÷ 2.661B  =  $5.81  (scenario $2.58)
+  FY2009E BULL check: $144.480B × 19.6% ÷ 2.661B  =  $7.42  (scenario $6.96)
+  Every 1pp of pre-tax margin ≈ $0.312 EPS ≈ $6.36/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and other considerations      -1.0%     ≥5.0%    ≥11.0%    ≥24.0%     +4.5%  ⚠ BEAR  █░░░
+  Combined ratio, General Insurance   +1490.0bp  ≤760.0bp   ≤30.0bp  ≤-1560.0bp  +107.0bp  ◦ BASE  ██░░
+  Net investment income growth          -10.0%     ≥2.0%    ≥14.0%    ≥24.0%     -4.5%  ⚠ BEAR  █░░░
+  Book value per share growth            +3.0%     ≥8.0%    ≥13.0%    ≥21.0%    +10.3%  ◦ BASE  ██░░
+  Pre-tax margin change               -1240.0bp  ≥-590.0bp   ≥60.0bp  ≥520.0bp  -519.1bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   1.40 / 4.00  (back-solved from $57.68 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.00  →  Gap +0.60  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY06 total revenues +3.9%, premiums +5.5%, General Insurance combined ratio 89.1%; Q3 combined ratio 90.2% (+107bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.8x FY07E vs a 20.4x 10-yr median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q3 2007 revenue growth (no Q4 2007 guide) +2% vs a 11.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Book value $40.81 a share (+10.3% YoY) at the end of Q3 2007 (FY06 $39.09), dividend $0.80 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and other considerations      +4.5%     -1.0%   -5.5%  Premiums shrink as clients leave
+  Combined ratio, General Insurance   +107.0bp  +1490.0bp  +1383.0bp  Losses and expenses take more of prem…
+  Net investment income growth           -4.5%    -10.0%   -5.5%  Yields and invested assets fall
+  Book value per share growth           +10.3%     +3.0%   -7.3%  Investment marks and losses erode cap…
+  Pre-tax margin change               -519.1bp  -1240.0bp  -720.9bp  Realized and valuation losses outrun …
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$63.63  (model)  /  $32.25 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue went from +16.0% (Q2 2007) to +2.0% YoY (Q3 2007), -4.2% on the quarter before;
+  the bear case needs the General Insurance combined ratio (+107.0bp YoY now) rising further
+  and book value (+10.3% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment marks show up in book value before they reach earnings.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.35  (FY2007E: no EPS guide in any filing, FY06's $5.35 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 1998 18.5x, 1999 22.2x, 2000 23.7x, 2001 42.2x, 2002 23.5x, 2003 14.5x, 2004 14.4x, 2005 12.6x, 2006 10.8x, 2007 9.6x, 2008 10.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $74.90/share
+  Current $57.68 vs Updated EPP $74.90:  -23%  ✓ BELOW panic floor — deep-value zone
+  Bear $32.25 vs Updated EPP $74.90:  -57%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and other considerations              5.0       +0.5   BASE floor (vs +4 now)
+  Combined ratio, General Insurance            760.0     +653.0   BASE floor (vs +107 now)
+  Net investment income growth                   2.0       +6.5   BASE floor (vs -4 now)
+  Book value per share growth                    8.0       -2.3   BASE floor (vs +10 now)
+  Pre-tax margin change                       -590.0      -70.9   BASE floor (vs -519 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.35 × (1+0.0%)² = $5.35
+  At 20x P/E (conservative):  $107.00/share
+  + Cumul. dividends (2yr):  +$1.65/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $107.00  (▲49.32 from $57.68)
+  Conservative total return:  +88% over 2yr  = +44%/yr
+
+  At 10.8x the multiple is already near its 20x median, so the conservative
+  case is a growth question: breakeven at 20x needs FY2009E EPS of $2.80,
+  i.e. -27.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $50.86  –  $72.97  (at 31th pct of range)
+  Annual dividend:      $0.80/share  (yield 1.4%)
+  Realized vol:         25% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.14
+  1-sigma range (1yr):  $43.26  –  $72.10  ($57.68 ± 25%)
+  2-sigma range (1yr):  $28.84  –  $86.52
+  ────────────────────────────────────────────────────────────
+  Bear $32.25 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  An insurer and financial services group whose earnings follow underwriting, catastrophes and markets: the stock is +12% off its November
+  low (52 weeks) while revenue went from +16.0% (Q2 2007) to +2.0% YoY (Q3 2007), -4.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.58   12.5x  $  32.25    40.7%     61.2%   -20.5pp  EPS -30.6%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct
+  BASE        5.42   20.4x  $ 110.57    44.2%     28.9%   +15.3pp  EPS +0.6%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        6.96   30.0x  $ 208.80    12.7%      8.3%    +4.4pp  EPS +14.0%/yr (FY97-FY06 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.33   43.7x  $ 451.42     2.4%      1.6%    +0.8pp  EPS +39.0%/yr (best 2-yr run FY97-FY06, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $99.30  /  Market EV: $76.09  /  Current: $57.68
+  Conservative EV (2yr, ④): $107.00 + $1.65 divs = $108.65 total value
+  Downside (→ Bear $32.25): 44.1%   Upside (→ Bull $208.80): 262.0%   Ratio B 0.17x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $57.68 the market needs $76.28 in two years —
+  at or below the BASE case. That is a market composite of 1.40 against a model
+  read of 2.00: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.17x     -23%    +0.60  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.07x     -23%    +1.00  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.32x     -23%    +0.32  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.16x     -23%    +0.62  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.18x     -23%    +0.57  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.17x     -23%    +0.90  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.17x     -37%    +0.60  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.17x     -23%    +0.67  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2007 earnings (late February) — revenue against the Q3 2007 revenue growth (no Q4 2007 guide): +2% YoY
+  (2) Underwriting — the General Insurance combined ratio was 90.2% in Q3 2007 (+107.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY07 outlook — none in numbers in any filing: AIG gives no company-wide revenue, EPS or margin outlook; the realized and valuation losses are in each release
+  (4) Book value — $40.81 a share at the end of Q3 2007 (+10.3% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 11x — dividend $0.80 a year, $0.20 a quarter ('The quarterly dividend per common share, commencing with the dividend declared in May 2007 and payable on September 21, 2007, was $0.20.'); book value $40.81 a share at the end of Q3 2007
+  ◉ BUY  |  EPP floor $74.90  |  ADD below ~$93.98  |  TRIM above $208.80
+════════════════════════════════════════════════════════════════════════
+

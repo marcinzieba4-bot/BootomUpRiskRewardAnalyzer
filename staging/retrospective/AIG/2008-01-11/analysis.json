@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AIG",
+ "company": "American International Group, Inc.",
+ "as_of": "2008-01-11",
+ "price_date": "2008-01-11",
+ "price": 57.68,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premiums, combined ratio, investment income, book value and pre-tax margin signals (the CB set) with AIG's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'AIG’s primary activities include both General Insurance and Life Insurance & Retirement Services operations.' (FY2006 10-K, Item 1); 'The commercial property and casualty insurance industry has historically experienced cycles of price erosion followed by rate strengthening' as a result of catastrophe or other significant losses (Item 7): one line of one of four segments; the 10-K calls the airline industry of its aircraft lessor cyclical ('The airline industry is sensitive to changes in economic conditions and is cyclical and highly competitive.'), never AIG or its insurance business, so DURABLE (the JPM and C reading: a cycle in the why, not the company's own label; label only); no disruption theme in taxonomy_eras.json is live for an insurance and financial services group on this date (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'AIG’s primary activities include both General Insurance and Life Insurance & Retirement Services operations.' (FY2006 10-K, Item 1); 'The commercial property and casualty insurance industry has historically experienced cycles of price erosion followed by rate strengthening' as a result of catastrophe or other significant losses (Item 7): one line of one of four segments; the 10-K calls the airline industry of its aircraft lessor cyclical ('The airline industry is sensitive to changes in economic conditions and is cyclical and highly competitive.'), never AIG or its insurance business, so DURABLE (the JPM and C reading: a cycle in the why, not the company's own label; label only); no disruption theme in taxonomy_eras.json is live for an insurance and financial services group on this date (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.17x; -23% to EPP floor; model-vs-market gap +0.60; conservative 2yr +88%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.17,
+  "ratio_b_fmt": "0.17x",
+  "epp": 74.9,
+  "epp_gap_pct": -23.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.65,
+  "sca": 0.15,
+  "adj_composite": 2.0,
+  "market_composite": 1.4,
+  "adj_gap": 0.6,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 88.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.58,
+    "pe": 12.5,
+    "price": 32.25,
+    "desc": "EPS -30.6%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.42,
+    "pe": 20.4,
+    "price": 110.57,
+    "desc": "EPS +0.6%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.96,
+    "pe": 30.0,
+    "price": 208.8,
+    "desc": "EPS +14.0%/yr (FY97-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.33,
+    "pe": 43.7,
+    "price": 451.42,
+    "desc": "EPS +39.0%/yr (best 2-yr run FY97-FY06, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.17,
+   "epp_gap_pct": -23.0,
+   "adj_gap": 0.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -23.0,
+   "adj_gap": 1.0,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.32,
+   "epp_gap_pct": -23.0,
+   "adj_gap": 0.32,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -23.0,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -23.0,
+   "adj_gap": 0.57,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.17,
+   "epp_gap_pct": -23.0,
+   "adj_gap": 0.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.17,
+   "epp_gap_pct": -36.6,
+   "adj_gap": 0.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.17,
+   "epp_gap_pct": -23.0,
+   "adj_gap": 0.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "AIG (retrospective, 2008-01-11) ◉ BUY — Ratio B 0.17x (44.1% downside to Bear $32.25 / +262.0% upside to Bull $208.80) | Adj composite 2.00 vs market 1.40: gap +0.60 [UNDERVALUED] | -23% above the EPP floor $74.90 (14x FY07E $5.35) | Conservative 2-yr case: +88.4% total (+44.2%/yr) | At 10.8x FY07E the 15% hurdle price $76.28 sits at or below the BASE case; revenue +2.0% YoY in Q3 2007, forward revenues +2% (Q3 2007 revenue growth (no Q4 2007 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AG10",
+   "published": "2007-03-02",
+   "filed": "accepted 2007-03-01 16:02 ET, after the close: the next trading day",
+   "title": "AIG FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012307003026/0000950123-07-003026.txt",
+   "supports": "2002-2006 EPS and revenue, the 2004-2006 diluted share counts, the business; rule T 2002-2006"
+  },
+  {
+   "id": "AG3",
+   "published": "2000-03-30",
+   "filed": "filed 2000-03-30 (EDGAR gives the date only)",
+   "title": "AIG FY1999 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012300002999/0000950123-00-002999.txt",
+   "supports": "the 1997 diluted share count; rule T: book value per share 1998-1999"
+  },
+  {
+   "id": "AG4",
+   "published": "2001-04-02",
+   "filed": "filed 2001-04-02 (EDGAR gives the date only)",
+   "title": "AIG FY2000 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012301002952/0000950123-01-002952.txt",
+   "supports": "the 1998 diluted share count; rule T 1996-1997 and book value per share 1999-2000"
+  },
+  {
+   "id": "AG5",
+   "published": "2002-04-01",
+   "filed": "filed 2002-04-01 (EDGAR gives the date only)",
+   "title": "AIG FY2001 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012302003222/0000950123-02-003222.txt",
+   "supports": "1997 EPS and revenue; the 1999 diluted share count; rule T 1997-1998 and book value per share 2000-2001"
+  },
+  {
+   "id": "AG6",
+   "published": "2003-03-31",
+   "filed": "accepted 2003-03-31 08:50 ET, before the open",
+   "title": "AIG FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012303003570/0000950123-03-003570.txt",
+   "supports": "1998 EPS and revenue; rule T 1998-1999 and book value per share 2001-2002"
+  },
+  {
+   "id": "AG7",
+   "published": "2004-03-15",
+   "filed": "accepted 2004-03-15 11:31 ET, during the session",
+   "title": "AIG FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012304003302/0000950123-04-003302.txt",
+   "supports": "1999 EPS and revenue; rule T 1999-2000 and book value per share 2002-2003"
+  },
+  {
+   "id": "AG8",
+   "published": "2006-03-17",
+   "filed": "accepted 2006-03-16 16:10 ET, after the close: the next trading day",
+   "title": "AIG FY2004 10-K/A (2000-2004 restated)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012306003272/0000950123-06-003272.txt",
+   "supports": "2000 EPS and revenue and the 2000-2002 diluted share counts, restated; rule T 2000-2001 and book value per share 2003-2004"
+  },
+  {
+   "id": "AG9",
+   "published": "2006-03-17",
+   "filed": "accepted 2006-03-16 16:29 ET, after the close: the next trading day",
+   "title": "AIG FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012306003276/0000950123-06-003276.txt",
+   "supports": "2001 EPS and revenue, restated; the 2003 diluted share count; rule T 2001-2002 and book value per share 2004-2005"
+  },
+  {
+   "id": "AG11",
+   "published": "2007-08-09",
+   "filed": "accepted 2007-08-08 after the close: the next trading day",
+   "title": "AIG Q2 2007 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012307011092/0000950123-07-011092.txt",
+   "supports": "the Q2 2007 print"
+  },
+  {
+   "id": "AG12",
+   "published": "2007-08-09",
+   "filed": "accepted 2007-08-08 16:52 ET, after the close: the next trading day",
+   "title": "AIG Q2 2007 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012307011082/0000950123-07-011082.txt",
+   "supports": "the Q2 2007 statement of income; the $0.20 dividend"
+  },
+  {
+   "id": "AG13",
+   "published": "2007-11-08",
+   "filed": "accepted 2007-11-07 17:09 ET, after the close: the next trading day",
+   "title": "AIG Q3 2007 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012307015064/0000950123-07-015064.txt",
+   "supports": "the Q3 2007 print"
+  },
+  {
+   "id": "AG14",
+   "published": "2007-11-08",
+   "filed": "accepted 2007-11-07 16:56 ET, after the close: the next trading day",
+   "title": "AIG Q3 2007 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012307015058/0000950123-07-015058.txt",
+   "supports": "the Q3 2007 statement of income"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-01-11",
+   "title": "Yahoo Finance daily prices, AIG and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AIG/history",
+   "supports": "close $57.68 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-01-12"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
