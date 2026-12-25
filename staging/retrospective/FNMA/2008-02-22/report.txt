@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  FNMA  ·  Fannie Mae (Federal National Mortgage Association)  ·  $28.72  ·  RETROSPECTIVE as of 2008-02-22
+  Signal: ◉ BUY   Ratio B: 0.44x   Adj gap: +0.25  [MODESTLY UNDERVALUED]
+  Point-in-time: 11 sources, latest published 2008-02-22; latest print Q3 2007 (Nov 12)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2007E revenue, USD bn  →  FY2009E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2007E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $  5.96  $ 5.96  $ 7.18    +0.00    +1.22
+    -41.3% revenue in FY06
+  Guaranty fee income           $  3.69  $ 3.69  $ 4.44    +0.00    +0.75
+    +6.3% revenue in FY06
+  Fee and other income          $  0.76  $ 0.76  $ 0.91    +0.00    +0.15
+    -43.7% revenue in FY06
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 10.41  $10.41  $12.53    +0.00    +2.12
+  FY2007E = FY06 $11.785B × (1 − 11.7%: the Q3 2007 revenue growth (no Q4 2007 guide), YoY, applied to the year (no FY07 revenue guide)); split pro rata to FY06 net revenues by component (FY06 growth)
+  Q3 2007 (Nov 12): revenue $2.512B -11.7% YoY (-7.8% QoQ); serious delinquency rate 0.78% (+27.9% on the year-ago rate); administrative expenses -13.3%;
+  credit-related expenses 47.77% of revenue (+4084.9bp); pre-tax margin -78.98% (-3428.7bp); EPS $(1.56) vs $(0.79)
+  In detail: net revenues $2,512M vs $2,846M a year earlier, $2,725M the quarter before; credit-related expenses (provision for credit losses plus foreclosed property expense) $1,200M vs $197M; conventional single-family serious delinquency rate 0.78% vs 0.61% a year earlier; diluted EPS $(1.56) vs $(0.79), as the release prints it; diluted shares 974M; administrative expenses $660M vs $761M
+  Q4 2007: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the releases' outlooks are on home prices and the credit loss ratio, which method r2 has no input for
+  ! The EPS in use is FY2006's, earned on 972M diluted shares; the latest quarter's count is 974M and its EPS a loss.
+
+  FY2007E EPS check:  $10.410B × 35.8% pre-tax × (1−3.9%) ÷ 0.974B  =  $3.67  (FY2007E: no EPS guide in numbers, FY06's $3.64 stands)
+  FY2009E BEAR check: $10.410B × 35.8% ÷ 0.958B  =  $3.73  (scenario $1.36)
+  FY2009E BULL check: $12.530B × 36.1% ÷ 0.958B  =  $4.54  (scenario $3.75)
+  Every 1pp of pre-tax margin ≈ $0.103 EPS ≈ $1.53/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -71.0%   ≥-30.0%    ≥10.0%    ≥39.0%    -11.7%  ◦ BASE  ██░░
+  Credit cost (credit exp./revenue)   +820.0bp  ≤410.0bp    ≤0.0bp  ≤-270.0bp  +4084.9bp  ⚠ BEAR  █░░░
+  Admin expense growth less revenue   +142.0pp   ≤76.0pp   ≤10.0pp  ≤-27.0pp    -1.5pp  ▲ BULL  ███░
+  Serious delinquency rate change       +46.0%    ≤25.0%     ≤5.0%   ≤-18.0%    +27.9%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -6120.0bp  ≥-3190.0bp  ≥-270.0bp  ≥2190.0bp  -3428.7bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   1.75 / 4.00  (back-solved from $28.72 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.00  →  Gap +0.25  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY06 revenue -30.5%, credit-related expenses 6.6% of revenue; Q3 credit-related expenses 47.8% of revenue (+4085bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 7.9x FY07E vs a 14.9x 10-yr median (2nd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q3 2007 revenue growth (no Q4 2007 guide) -11.7% vs a 9.7% 8-yr median  (-0.50 × 20%  =  -0.100)
+    +  Balance sheet: core capital $41.7B at the end of Q3 2007, serious delinquency rate 0.78%, dividend $1.40 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    -11.7%    -71.0%  -59.3%  Net interest and guaranty fees shrink
+  Credit cost (credit exp./revenue)   +4084.9bp  +820.0bp  -3264.9bp  Provisions and foreclosures take revenue
+  Admin expense growth less revenue     -1.5pp  +142.0pp  +143.5pp  Expenses do not fall with revenue
+  Serious delinquency rate change       +27.9%    +46.0%  +18.1%  Seriously delinquent loans keep rising
+  Pre-tax margin change               -3428.7bp  -6120.0bp  -2691.3bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$22.74  (model)  /  $11.97 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue went from -4.3% (Q2 2007) to -11.7% YoY (Q3 2007), -7.8% on the quarter before;
+  the bear case needs credit costs (+4084.9bp of revenue now) rising further
+  and the serious delinquency rate (+27.9% on a year ago) still climbing. A credit downturn shows up in the serious delinquency rate and the provisions first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.64  (FY2007E: no EPS guide in numbers, FY06's $3.64 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 1998 17.4x, 1999 15.9x, 2000 11.3x, 2001 13.2x, 2002 15.6x, 2003 7.5x, 2004 12.8x, 2005 7.0x, 2006 12.7x, 2007 7.8x, 2008 7.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $43.68/share
+  Current $28.72 vs Updated EPP $43.68:  -34%  ✓ BELOW panic floor — deep-value zone
+  Bear $11.97 vs Updated EPP $43.68:  -73%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -30.0      -18.3   BASE floor (vs -12 now)
+  Credit cost (credit exp./revenue)            410.0    -3674.9   BASE floor (vs +4085 now)
+  Admin expense growth less revenue             76.0      +77.5   BASE floor (vs -2 now)
+  Serious delinquency rate change               25.0       -2.9   BASE floor (vs +28 now)
+  Pre-tax margin change                      -3190.0     +238.7   BASE floor (vs -3429 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.64 × (1+0.0%)² = $3.64
+  At 14x P/E (conservative):  $50.96/share
+  + Cumul. dividends (2yr):  +$2.88/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $50.96  (▲22.24 from $28.72)
+  Conservative total return:  +87% over 2yr  = +44%/yr
+
+  At 7.9x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2009E EPS of $1.85,
+  i.e. -28.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $26.38  –  $70.57  (at 5th pct of range)
+  Annual dividend:      $1.40/share  (yield 4.9%)
+  Realized vol:         61% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.91
+  1-sigma range (1yr):  $11.14  –  $46.30  ($28.72 ± 61%)
+  2-sigma range (1yr):  $-6.43  –  $63.87
+  ────────────────────────────────────────────────────────────
+  Bear $11.97 requires:  ~1.0σ price move  (within normal vol range)
+  A mortgage guarantor whose earnings follow credit and markets: the stock is +2% off its November
+  low (52 weeks) while revenue went from -4.3% (Q2 2007) to -11.7% YoY (Q3 2007), -7.8% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.36    8.8x  $  11.97    40.7%     33.0%    +7.7pp  EPS -38.9%/yr (worst year FY98-FY06, capped at 0%); P/E to its 10th pct
+  BASE        2.89   14.9x  $  43.06    44.2%     50.0%    -5.8pp  EPS -10.9%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        3.75   17.9x  $  67.12    12.7%     14.3%    -1.7pp  EPS +1.5%/yr (FY98-FY06 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.42   19.7x  $ 106.77     2.4%      2.7%    -0.3pp  EPS +22.0%/yr (best 2-yr run FY98-FY06, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $34.98  /  Market EV: $37.98  /  Current: $28.72
+  Conservative EV (2yr, ④): $50.96 + $2.88 divs = $53.84 total value
+  Downside (→ Bear $11.97): 58.3%   Upside (→ Bull $67.12): 133.7%   Ratio B 0.44x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $28.72 the market needs $37.98 in two years —
+  at or below the BASE case. That is a market composite of 1.75 against a model
+  read of 2.00: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.44x     -34%    +0.25  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.25x     -34%    +0.48  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.65x     -34%    -0.01  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.41x     -34%    +0.29  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.47x     -34%    +0.21  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.44x     -34%    +0.55  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.44x     -47%    +0.25  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.44x     -34%    +0.36  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2007 print (the quarter ends in December) — revenue against the Q3 2007 revenue growth (no Q4 2007 guide): -11.7% YoY
+  (2) Credit costs — credit-related expenses took 47.8% of revenue in Q3 2007 (+4084.9bp YoY): what must turn before earnings can
+  (3) A Q4 2007 revenue guide — none: Fannie Mae gives no company-wide revenue, EPS or margin outlook in any filing; credit-related expenses and fair value losses are in each release
+  (4) Serious delinquency rate — 0.78% of conventional single-family loans in Q3 2007 (+27.9% on the year-ago rate): credit losses follow it
+  (5) Capital at 8x — dividend $0.35 a quarter: 'today declared a first quarter dividend on the company’s common stock of thirty-five cents ($0.35) per share.' (8-K of 2008-01-25); core capital $41.7B at the end of Q3 2007
+  ◉ BUY  |  EPP floor $43.68  |  ADD below ~$36.60  |  TRIM above $67.12
+════════════════════════════════════════════════════════════════════════
+
