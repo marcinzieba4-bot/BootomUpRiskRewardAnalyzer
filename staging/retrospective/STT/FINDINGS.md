@@ -170,3 +170,101 @@ Deepest fall inside the two years: -19.9% to -16.1%.
 **What could be used from this, once tested elsewhere:** before acting on a CHEAP label, check the EPS under it. A label that rests on a year the company has already said it will not repeat was worth
 little (2010); the same label on a reported, falling-price anchor was worth a lot (2011-2012). When a class jumps on a results day while the price hardly moves, treat it as an accounting change until
 the one-offs are read. At a price 40% or more over its floor, this stock lagged the index. These are one stock's results over two years with overlapping windows, in a rising market, so they are weak evidence.
+
+# 2014-2017 (208 dates)
+
+Added on 2026-12-25 with the same rules, after the range's build, validation outputs, README section and firewall result were committed and pushed (4eebf9414, 36bf5f590, 2a16e9735). Every date has all four
+horizons. Tables: `retro/generators/stt/findings_tables.py 2014,2015,2016,2017`.
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-12-26) | 47 | -3.2% | -21.8% to +10.2% | 0 | 0 | -6.5% | 47 |
+| class FAIR, legacy tier WATCHLIST (2014-03-14 to 2014-04-11) | 2 | -6.9% | -7.3% to -6.9% | 0 | 0 | +8.9% | 0 |
+| class RICH, legacy tier WATCHLIST (2014-04-25 to 2014-05-16) | 2 | +0.3% | -1.5% to +0.3% | 0 | 0 | +7.5% | 2 |
+| FY13E $4.2 (2014-01-10 to 2014-01-17) | 2 | -18.4% | -21.8% to -18.4% | 0 | 0 | -0.0% | 2 |
+| FY14E $4.62 (2014-01-24 to 2014-12-26) | 49 | -3.0% | -20.6% to +10.2% | 0 | 0 | -5.5% | 47 |
+| latest print Q3 2013 (2014-01-10 to 2014-01-17) | 2 | -18.4% | -21.8% to -18.4% | 0 | 0 | -0.0% | 2 |
+| latest print Q4 2013 (2014-01-24 to 2014-04-17) | 13 | -11.8% | -16.9% to -5.2% | 0 | 0 | +5.2% | 11 |
+| latest print Q1 2014 (2014-04-25 to 2014-07-18) | 13 | -3.9% | -20.6% to +0.9% | 0 | 0 | +0.1% | 13 |
+| latest print Q2 2014 (2014-07-23 to 2014-10-17) | 13 | +0.3% | -13.4% to +9.5% | 0 | 0 | -11.3% | 13 |
+| latest print Q3 2014 (2014-10-24 to 2014-12-26) | 10 | +3.2% | -3.6% to +10.2% | 0 | 0 | -17.4% | 10 |
+
+3-year: none of 51 cleared the hurdle, 21 beat SPY; +13.8% to +52.0%. 1-year total returns: -17.2% to +25.1%. 2-year return less SPY: -29.7 to -3.5 points.
+Deepest fall inside the two years: -37.2% to -27.4%.
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-31) | 53 | +20.2% | +2.7% to +56.3% | 15 | 26 | -2.7% | 27 |
+| FY14E $4.62 (2015-01-02 to 2015-01-16) | 3 | +10.7% | +2.7% to +16.3% | 0 | 0 | -14.9% | 3 |
+| FY15E $4.69 (2015-01-23 to 2015-02-20) | 5 | +7.5% | +5.2% to +12.3% | 0 | 0 | -12.7% | 5 |
+| FY15E $4.57 (2015-02-27 to 2015-12-31) | 45 | +24.3% | +5.6% to +56.3% | 15 | 26 | +1.4% | 19 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-16) | 3 | +10.7% | +2.7% to +16.3% | 0 | 0 | -14.9% | 3 |
+| latest print Q4 2014 (2015-01-23 to 2015-04-17) | 13 | +10.1% | +5.2% to +13.1% | 0 | 0 | -7.9% | 13 |
+| latest print Q1 2015 (2015-04-24 to 2015-07-17) | 13 | +11.5% | +6.4% to +24.3% | 0 | 2 | -6.5% | 11 |
+| latest print Q2 2015 (2015-07-24 to 2015-10-16) | 13 | +35.9% | +22.8% to +48.2% | 7 | 13 | +13.7% | 0 |
+| latest print Q3 2015 (2015-10-23 to 2015-12-31) | 11 | +39.5% | +29.4% to +56.3% | 8 | 11 | +23.0% | 0 |
+
+3-year: 3 of 53 cleared the hurdle, 17 beat SPY; -4.0% to +61.0%. 1-year total returns: -28.7% to +23.9%. 2-year return less SPY: -11.1 to +19.8 points.
+Deepest fall inside the two years: -37.2% to -23.5%.
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2016-01-08 to 2016-07-08) | 9 | +93.9% | +75.1% to +119.2% | 9 | 9 | +66.0% | 0 |
+| class RICH, legacy tier AVOID (2016-02-19 to 2016-12-30) | 43 | +32.6% | -19.4% to +94.8% | 22 | 21 | +44.1% | 21 |
+| FY15E $4.57 (2016-01-08 to 2016-01-22) | 3 | +100.6% | +75.1% to +100.7% | 3 | 3 | +59.5% | 0 |
+| FY16E $4.47 (2016-01-28 to 2016-12-30) | 49 | +63.6% | -19.4% to +119.2% | 28 | 27 | +53.3% | 21 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-22) | 3 | +100.6% | +75.1% to +100.7% | 3 | 3 | +59.5% | 0 |
+| latest print Q4 2015 (2016-01-28 to 2016-04-22) | 13 | +86.1% | +66.1% to +119.2% | 13 | 13 | +59.8% | 0 |
+| latest print Q1 2016 (2016-04-28 to 2016-07-22) | 13 | +68.8% | +52.9% to +84.1% | 13 | 13 | +64.9% | 0 |
+| latest print Q2 2016 (2016-07-28 to 2016-10-21) | 13 | +27.8% | +7.5% to +37.8% | 2 | 1 | +39.6% | 11 |
+| latest print Q3 2016 (2016-10-27 to 2016-12-30) | 10 | -4.2% | -19.4% to +4.1% | 0 | 0 | +19.6% | 10 |
+
+3-year: none of 52 cleared the hurdle, none beat SPY; -20.5% to +46.9%. 1-year total returns: +19.6% to +73.6%. 2-year return less SPY: -35.8 to +62.7 points.
+Deepest fall inside the two years: -47.0% to -15.6%.
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | -17.5% | -42.7% to -0.7% | 0 | 0 | -18.9% | 52 |
+| FY16E $4.47 (2017-01-06 to 2017-01-20) | 3 | -15.1% | -18.0% to -5.5% | 0 | 0 | +9.6% | 3 |
+| FY17E $4.97 (2017-01-26 to 2017-12-29) | 49 | -21.0% | -42.7% to -0.7% | 0 | 0 | -22.3% | 49 |
+| latest print Q3 2016 (2017-01-06 to 2017-01-20) | 3 | -15.1% | -18.0% to -5.5% | 0 | 0 | +9.6% | 3 |
+| latest print Q4 2016 (2017-01-26 to 2017-04-21) | 13 | -6.5% | -13.0% to -0.7% | 0 | 0 | +6.2% | 13 |
+| latest print Q1 2017 (2017-04-27 to 2017-07-21) | 13 | -30.1% | -36.2% to -15.5% | 0 | 0 | -13.8% | 13 |
+| latest print Q2 2017 (2017-07-27 to 2017-10-20) | 13 | -37.7% | -42.7% to -31.2% | 0 | 0 | -28.4% | 13 |
+| latest print Q3 2017 (2017-10-24 to 2017-12-29) | 10 | -16.1% | -28.6% to -14.6% | 0 | 0 | -34.0% | 10 |
+
+3-year: none of 52 cleared the hurdle, none beat SPY; -32.5% to +11.3%. 1-year total returns: -36.8% to +46.9%. 2-year return less SPY: -65.2 to -20.9 points.
+Deepest fall inside the two years: -56.7% to -47.0%.
+
+## What the 2014-2017 labels suggest (hypotheses only)
+
+- **RICH on 206 of 208 dates, and it held on 149.** It held on all 49 RICH dates of 2014 and all 52 of 2017, but on only 27 of 53 in 2015 and 21 of 52 in 2016. The class never moved, so it could not
+  tell the good weeks from the bad ones.
+
+  | Price above the EPP floor | Dates | Median 2-yr return | Cleared the hurdle | Beat SPY | Call held |
+  |---|---|---|---|---|---|
+  | under 20% | 2 | +119.2% | 2 | 2 | 0 |
+  | 20-40% | 29 | +75.1% | 25 | 25 | 3 |
+  | 40-60% | 80 | +3.1% | 18 | 20 | 58 |
+  | 60-80% | 67 | +5.6% | 1 | 9 | 58 |
+  | 80% or more | 30 | -31.2% | 0 | 0 | 30 |
+
+- **The distance to the floor ranked the dates again** (rank correlation with the two-year return -0.63), as did the P/E (-0.64) and the price alone (-0.71). The adjusted gap hardly did (+0.23).
+- **The tier marked the best window, though the class did not.** Nine dates between 2016-01-08 and 2016-07-08 were RICH with tier WATCHLIST instead of AVOID: all nine cleared the hurdle and beat SPY (median +93.9%). In 2014 the
+  same pair meant nothing (two dates, about 0%).
+- **Every date under 13x earnings cleared the hurdle** (15 of 15, median +91.5%); no date at 17x or more did (58, median -16.7%). All 46 dates that cleared lie between 2015-09-04 and 2016-08-05.
+- **Why the model missed early 2016:** falling quarterly revenue was carried forward as the growth rate, BEAR was fixed at -26.7% a year by the 2008-2009 step, and the floor rested on the lows of the crisis.
+- **The best date was 2016-01-28** ($51.98, +119%, 63 points ahead of SPY), the day after the Q4 2015 release. The worst was 2017-08-25 ($93.47, -43%), at the 99th percentile of its own P/E.
+- **BULL was the scenario nearest to what happened on 95 dates,** BASE on 91, XBULL on 18, BEAR on 4.
+
+**What could be used from this, once tested elsewhere:** when a class has read RICH for years, look at the multiple inside it. For this stock, under 13x and within 40% of the floor was the time to buy even with revenue falling, and 17x
+or more was the time to be out. A move from AVOID to WATCHLIST at a low multiple may be worth a second look. These are one stock's results over two years with overlapping windows, and the good dates are one
+episode, so they are weak evidence.
