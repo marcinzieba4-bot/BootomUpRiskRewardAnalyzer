@@ -8,7 +8,8 @@ that changes nothing is 'inert').
 Each print's revenue is raised 10% with every derived field re-derived; each Q4 print's full-year EPS, and its restatement of the year before,
 $0.01; each vintage's last-year EPS and revenue; each EPS range $0.10; each quarter guide's words; each dividend to $0.99 a quarter. The
 controls run in four processes. A range guided as growth is raised two points; an altered EPS of the year it grows from carries into the base.
-The defaults are 2008-2009; for 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31.
+The defaults are 2008-2009; for 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31;
+for 2014-2017: --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31.
 """
 import argparse
 import contextlib
@@ -17,6 +18,7 @@ import io
 import json
 import multiprocessing as mp
 import os
+import re
 import sys
 import tempfile
 
@@ -29,6 +31,7 @@ ap.add_argument("--from", dest="frm", default="2007-06-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--only", help="a regular expression on the controls' names: run a part of them")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -68,7 +71,7 @@ def apply(f, c):
         # a restatement of that year by a later release states the figure it replaces
         for p in f["prints"]:
             b = p.get("fy_actual", {}).get("prior_eps")
-            if b and str(b["fy"]) == y:
+            if b and str(b["fy"]) == y and x is [v for v in f["history_vintages"] if v["published"] < p["published"]][-1]:     # (a recast between them replaces it)
                 b["was"] = x["eps_normalized"][y]
     elif k == "guide":
         if "eps_growth" in x:
@@ -110,6 +113,8 @@ for key, name in (("history_vintages", "vintage"), ("eps_guides", "guide"), ("qu
     for i, x in enumerate(facts0[key]):
         if inside(x):
             cs.append((f"{name} {x.get('fy_label', x.get('doc', ''))}".strip(), x["published"], (name, i)))
+if a.only:
+    cs = [c for c in cs if re.search(a.only, c[0])]
 
 
 def one(c):
