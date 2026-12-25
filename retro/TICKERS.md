@@ -6230,7 +6230,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   HPQ (in progress)
 <!-- HPQ notes end -->
 <!-- MDT notes start -->
-  MDT (in progress)
+  MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 105 weekly dates 2008-01-04 to 2009-12-31, none refused). Method and checks: `retro/README.md`, "MDT".
+  Fact sheet by `retro/generators/mdt/gen_mdt.py` (28 sources), builder and engine after SYK's. The fiscal year ends on the last Friday of April.
+  EPS is the company's figure without special, restructuring, litigation and in-process research charges, fiscal 1998 to 2009; reported EPS moves no class.
+  Only the release of 2009-11-24 gives an EPS range in numbers ($3.17-3.22, fiscal 2010); before it the last full year stands.
+  BASE is the latest quarter's constant-currency growth, then the 5-8% outlook of that release. Q1 FY10 has 14 weeks.
+  Signals: constant-currency growth, EPS, sales, gross margin, cardiac rhythm sales. All dates CHEAP and BUY; a three-year window moves 7.
+  Next range: the FY2010 10-K restates full years for convertible notes, so the basis of the history must be decided first.
+  SERIES.md and FINDINGS.md are hindsight only.
 <!-- MDT notes end -->
 <!-- CVS notes start -->
   CVS (in progress)
