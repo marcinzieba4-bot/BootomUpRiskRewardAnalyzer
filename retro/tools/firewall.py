@@ -11221,6 +11221,9 @@ try:
                  dividend_annual=99.0, dividend_note="PLANTED", cash_return_text="PLANTED", capital_quote="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", exchange="PLANTED", revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]},
                  diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
+        if v0.get("why_theme_tail"):                # a later 10-K's words on competition through e-commerce (TJX 2014-2017)
+            f["events"].append({"id": last["source"], "published": later, "theme": "ECOMMERCE", "kind": "ecommerce_company_acknowledged", "doc": "PLANTED", "risk_quote": "PLANTED",
+                                "risk_short": "PLANTED", "offering": "PLANTED", "offering_short": "PLANTED"})
     # </TJX firewall block>
     # <ALL firewall block>
     if TICKER == "ALL":    # (the TRV block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print)

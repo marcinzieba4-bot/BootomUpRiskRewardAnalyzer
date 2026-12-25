@@ -4,10 +4,11 @@ model dated before its publication changes, and whether the first weekly date on
 
     python3 retro/generators/tjx/controls_tjx.py                              # facts of 2007-2009
     python3 retro/generators/tjx/controls_tjx.py 2010-01-04 2013-12-31        # the range 2010-2013
+    python3 retro/generators/tjx/controls_tjx.py 2014-01-06 2017-12-31        # the range 2014-2017
 
 A print's control alters its comparable store sales and its quarter EPS (build_tjx.py's check_print re-derives every rate from the raw
 figures), a Q4 print's also its full-year revenue and its restated prior year; a vintage's its last year's EPS; a guide's its figure, its words and its next-quarter range; a dividend's its rate; a split's its ratio
-(it acts from the split's first trading day, not from its announcement).
+(it acts from the split's first trading day, not from its announcement); a theme event's its words (from the theme's live date).
 """
 import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -66,6 +67,9 @@ for i, d in enumerate(facts0["dividends"]):
 for i, x in enumerate(facts0.get("splits", [])):
     if inside(x):
         C.append((f"split effective {x['effective']}, its ratio", x["published"], lambda f, i=i: f["splits"][i].update(ratio=3)))
+for i, e in enumerate(facts0["events"]):
+    if inside(e):                                  # it acts from the theme's live date, not before (retro/taxonomy_eras.json)
+        C.append((f"{e['theme']} event of the {e['doc']}", e["published"], lambda f, i=i: f["events"][i].update(risk_short=f["events"][i]["risk_short"] + " CTRL")))
 base = build_all(facts0)
 
 

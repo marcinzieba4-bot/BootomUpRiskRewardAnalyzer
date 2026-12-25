@@ -126839,7 +126839,7 @@ may pass again from that filing. Look for a yearly goal in numbers: the builder 
 
 <!-- end of STT -->
 
-## TJX (The TJX Companies, Inc.): the two-hundred-and-second ticker, in staging, 2008-2013
+## TJX (The TJX Companies, Inc.): the two-hundred-and-second ticker, in staging, 2008-2017
 
 The TJX series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/TJX.json`), generator (`retro/generators/tjx/gen_tjx.py`), builder
 (`retro/build_tjx.py`, HD's with TJX's calendar) and engine (`retro/templates/tjx_engine.py.tmpl`, the LOW signal layout). The method is still r2. No fact, parameter, outcome or
@@ -127078,6 +127078,119 @@ Judgement calls that could carry hindsight:
 **For the next range (2014-2017).** Start with the week of 2014-01-06 and the Q4 FY14 release. Load this sheet in a third generator. Fiscal 2014 has 52 weeks against 53: check whether the release gives growth on equal weeks. Fiscal 2014's
 tax benefit needs the company's figure for the full year. ECOMMERCE goes live on 2015-01-01, and the builder refuses events until an encoding is decided. The split record stays; later releases are on the new basis. From the
 FY2014 10-K the vintage starts at 2005 and still takes 2005-2009 from older filings, most of them before the split (`eps_published`, `shares_published`).
+
+### TJX 2014-2017: ECOMMERCE on the watch list, two debt charges and a pension settlement, an Australian chain, a 53-week guide
+
+The second later range. Everything not named here follows the rules above.
+
+```bash
+python3 -I retro/generators/tjx/gen_tjx_2014.py --filings <dir> --check     # the docstring lists the downloads; earlier facts must hash to the 2008-2013 sheet
+python3 retro/build_tjx.py --weekly 2014-01-06 2017-12-31                   # 208 dates, 2014-01-10 .. 2017-12-29, none refused
+python3 retro/generators/tjx/controls_tjx.py 2014-01-06 2017-12-31
+python3 retro/generators/tjx/sens_tjx_2014.py <scratch>
+```
+
+`gen_tjx.py --check` and `gen_tjx_2010.py --check` report DIFFERS since this range was appended; the generator asserts that every earlier fact is unchanged (sha256 `391c705d...`).
+
+Read: the FY2014 to FY2017 10-Ks, the 16 earnings releases, every other 8-K of the range by item and text; the 10-Qs were searched for one-offs, dividends, the acquisition and theme words. No filing accepted after
+2017-12-31 was opened. 527 strings pass `verbatim.py`. Yahoo matches all 32 quarterly high and low readings of the four 10-Ks within two cents. Decided on 2026-12-25, before any outcome of these dates was computed:
+
+- **Release timing.** Nine of the 16 earnings 8-Ks were accepted during the session (09:39 to 10:04 ET), seven before the open. The weekly rule takes the next day for all. The 10-Ks count
+  from 2014-04-02, 2015-04-01, 2016-03-30 and 2017-03-28; the first three came after the close of the day before.
+- **EPS without one-offs, where the company gives the figure:**
+
+  | Fiscal year | Used | Reported | Left out |
+  |---|---|---|---|
+  | 2014 | $2.83 | $2.94 | a tax benefit in the third quarter |
+  | 2015 | $3.16 | $3.15 | a loss on early extinguishment of debt |
+  | 2016 | $3.33 | $3.33 | nothing |
+  | 2017 | $3.53 | $3.46 | a debt extinguishment charge and a pension settlement charge |
+
+  - Fiscal 2013 stays at $2.55. The Q4 FY14 release compares with $2.47, which removes the 53rd week, no one-off.
+  - No 10-K or Q4 release of the range restates a year (asserted for sales, EPS and shares). No year is a loss, distorted or excluded.
+- **Margins.** The two charges have lines of their own in the statement of income (`one_offs_k`). They are added back to the operating margin, as the releases' adjusted pre-tax margins do: Q2 FY15 and Q3 FY17, and the
+  year-ago side in Q2 FY16 and Q3 FY18.
+- **Guides are EPS ranges.** The range without one-offs is used where the release gives one:
+
+  | Fiscal year | EPS, by release | Basis |
+  |---|---|---|
+  | 2015 | $3.05-3.19, 3.05-3.17, 3.10-3.18, 3.09-3.13 | the last two without the debt charge |
+  | 2016 | $3.17-3.25, 3.21-3.27, 3.24-3.28, 3.26-3.28 | the last after $0.02-0.03 for the Australian purchase |
+  | 2017 | $3.29-3.38, 3.35-3.42, 3.39-3.43, 3.46-3.48 | the third before a possible pension charge, the last without both charges |
+  | 2018 | $3.80-3.89, 3.82-3.89, 3.89-3.93, 3.91-3.93 | includes about $0.11 from the 53rd week |
+
+  Total sales and margins are never guided in numbers, so BASE and the growth factor still take the latest quarter's net sales growth.
+- **The 53rd week.** The fiscal 2018 ranges keep it, as fiscal 2013's did; the company's $3.69-3.78 to $3.80-3.82 without it are not used. Q4 FY14 has 13 weeks against 14 (+1.1%). No filing gives its growth on equal
+  weeks, so it stays as reported and carries BASE from 2014-02-27 to 2014-05-16.
+- **A change in accounting.** Fiscal 2018 includes a tax benefit from the new rule for share-based compensation. The company sizes it but gives no EPS without it, so it stays in (the ACN FY17 rule).
+- **An acquisition in Australia.** Trade Secret (35 stores, about US$57 million) was announced on 2015-07-28 and bought on 2015-10-24. No 8-K reports it; its cost enters with the Q3 FY16 release. Sales and inventories
+  include it from then, without a figure for either, so growth stays as reported. TJX Europe becomes TJX International with the Q4 FY16 release. Models print no name of the chain.
+- **Comparable store sales** exclude 37 stores hit by hurricanes in Q3 FY18 (flat); the note says so.
+- **Dividends** change with the first release that shows the new rate as declared: $0.175 a quarter (2014-05-20), $0.21 (2015-05-19), $0.26 (2016-05-17), $0.3125 (2017-05-16). The Q3 FY18 release prints $0.31, a rounding of
+  the $0.3125 its two predecessors show.
+- **Themes.** ECOMMERCE goes live on 2015-01-01 and covers physical retail. The WMT and TGT encoding: each 10-K's own risk factor on competition ("including in stores, through catalogues or other media or over the Internet";
+  from FY2016 "through e-commerce, catalogues or other media") puts it on the watch list from the live date (157 dates from 2015-01-02), next to the 10-K's words on TJX's own online sales ("approximately 1% of total
+  sales"). The factor pair nets to zero and the theme signal stays at 2/4, so only text changes. The registry's pricing event of 2017-06-16 names no company: it is quoted and re-files nothing. The registry's
+  `hindsight_note` on this theme was not used. CLOUD stays unrecorded: the 10-Ks name cloud computing only among the company's own systems. STREAMING (television) and ENERGY_TRANSITION (oil, gas and coal) are out of
+  scope. DURABLE, risk 2, unchanged.
+- **Known gap.** The Q3 FY16 release "continues to expect" $3.26-3.28, but the last filed range was $3.24-3.28. The company must have raised it between August and November 2015 outside its filings, so $3.24-3.28 stands to
+  2015-11-13.
+- **Adds nothing:** trading plans, director, officer, voting and savings-plan 8-Ks, the change of chief executive (announced 2015-10-07), the note offerings of June 2014 and September 2016.
+- **The Tax Act** of December 2017 appears in no TJX filing of the range, so no model draws on it.
+- **Anachronism list:** no new term. The models print only names already listed or in use before.
+
+**Checks.** `run` passes on 208 of 208 dates (warnings: the current or next fiscal year's label). The 314 earlier models rebuild byte for byte. `leak_scan --show 9999`: 13 hits, all chance: a computed $28.77 billion of
+sales in 2014 equals a gross margin of 2016. `forward_refs`: 16, all fiscal-year labels of the releases' own repurchase plans. `selftext`: 6 misses, three sums computed here (pre-tax income plus net interest), each in a
+release and a 10-K. Controls: 80 altered facts, none changes an earlier date; 79 change the first weekly date on or after publication, and the FY2014 10-K's words on competition act from the theme's live date,
+as they must. Firewall: 0 files changed at 26 cutoffs: 2014-01-06, each source date of the range (16 releases, four
+10-Ks), the three theme dates, 2017-06-16 (the registry's pricing event) and 2018-01-01, with a planted ECOMMERCE event among the later facts.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 199, CHEAP 9, no FAIR; AVOID 129, WATCHLIST 32, ACCUMULATE 30, BUY 17.** Every date to 2017-06-16 is RICH. The nine CHEAP dates are 2017-06-23 to 2017-08-11 and 2017-11-15.
+- **The nine CHEAP dates are not robust.** They follow a fall from $77 in mid-May 2017 to $69-72 against a guide that includes the 53rd week, and seven other changes in the table below undo some or all of them.
+- **The multiple** runs from 16.9x (2014-07-25) to 24.5x (2016-08-12). The median of the ten years rises from 15.4x to 17.0x; the price is at the 55th percentile of its own range at the lowest. The EPP floor is
+  13x to 2017-06-23 and 14x after; the price is above it on every date.
+- **BASE growth** is between +4.9%/yr (from 2014-02-27) and +13.8%/yr. BEAR is flat throughout.
+- **All robustness variants agree** on 131 of 208 dates: 39 in 2014, 49 in 2015, 28 in 2016, 15 in 2017.
+
+How far each call moves the classes (208 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| a three-year P/E window | 123 (100 RICH to CHEAP, 23 to FAIR) | 184 |
+| every data signal at its XBULL value | 77 (all cheaper) | 0 |
+| a five-year P/E window | 65 (34 RICH to CHEAP, 31 to FAIR) | 127 |
+| the last full year's EPS as the anchor, not the guide's midpoint | 9 (every CHEAP to RICH) | 79 |
+| every data signal at its BEAR value | 9 (every CHEAP to RICH) | 0 |
+| EPP floor at the 10th-percentile P/E | 9 (all less cheap) | 0 |
+| no 53rd week (the fiscal 2018 guides less $0.11, fiscal 2013 at $2.47) | 4 (all less cheap) | 24 |
+| the 53rd week out of the fiscal 2018 guides alone | 4 (all less cheap) | 16 |
+| fiscal 2008 and 2009 at reported EPS | 4 (all cheaper) | 19 |
+| reported EPS throughout | 3 (all cheaper) | 30 |
+| the last full year's net sales growth as forward growth | 3 (all cheaper) | 0 |
+| the comparable store sales outlook as forward growth | 2 (all less cheap) | 0 |
+| fiscal 2014 with its tax benefit | 1 (less cheap) | 7 |
+| quarterly margins as reported, the charges in | 1 (cheaper) | 0 |
+| fiscal 2005 and 2006 at the older adjusted $1.25 and $1.29 | 0 | 15 |
+| the 53rd week out of fiscal 2013 alone | 0 | 8 |
+| scenario prices not rounded | 0 | 4 |
+| fiscal 2015 and 2017 with their charges, the guides too | 0 | 2 |
+| Q4 FY14's growth on equal weeks (+8.9%) | 0 | 0 |
+| inventory growth not reported for four quarters from the Australian purchase | 0 | 0 |
+| no ECOMMERCE on the watch list | 0 | 0 |
+
+The frozen ten-year window carries this range: it still holds the low multiples of 2008-2011, against which every later price looks dear.
+
+Judgement calls that could carry hindsight:
+- the frozen ten-year window, the only call that moves many classes here; its length was fixed long before TJX was built;
+- the 53rd week left in the fiscal 2018 ranges: it makes four of the nine CHEAP dates;
+- the debt and pension charges, and the 2014 tax benefit, as one-offs (the company's own figures);
+- ECOMMERCE on the watch list only, for a retailer whose builder knows how store sales fared since (text only: no class moves);
+- DURABLE (the class label only).
+
+**For the next range (2018-2021).** Start with the week of 2018-01-01 and the Q4 FY18 release. Load this sheet in a fourth generator. Fiscal 2018 ends on 2018-02-03 with 53 weeks: Q4 FY18 has 14 weeks against 13, and
+Q4 FY19 the reverse. Look in that release for what the Tax Act and the 53rd week each did to EPS, and use a full-year figure only if it removes one-offs alone. Fiscal 2008 leaves the history with fiscal 2018, fiscal 2009 with
+fiscal 2019; then no per-share figure from before the split of 2012 is left. The builder's one event kind is `ecommerce_company_acknowledged`; every 10-K needs one, or the theme drops out of the text.
 
 <!-- end of TJX -->
 
