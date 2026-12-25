@@ -6479,6 +6479,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   credit accounting). The company's 2006-2010 figures stay: the UNP trucking reading would move 63 classes (dearer), for 2006-2007 alone 79 (cheaper). Revenue guides in words only. Dividend $0.48, $0.51
   (2015-04-02), $0.55, $0.75 (2017-07-13). ECOMMERCE, STREAMING and ENERGY_TRANSITION read on the 10-K in force, out of scope. Slides from July 2016 are pictures, read by eye. RICH 135, FAIR 73, CHEAP 0.
   The next range starts on 2018-01-01: test FY2017 for the Tax Act benefit; read EV and CRYPTO.
+  **2018-2021** (209 dates, 2018-01-05 to 2021-12-31, `gen_pnc_1821.py`): 2017 at the company's $8.50 (GAAP $10.36), 2018-2020 GAAP ($10.71, $11.39 then $9.57, $6.36). The 8-K of 2020-08-04 recasts 2015-2019 without BlackRock and is a
+  vintage. First revenue guides in numbers, for the year (2020-04-15, 2020-07-15, 2021-07-14, `guides`): they set BASE until the year is reported. Dividend $0.95 (2018-07-13), $1.15, $1.25 (2021-07-14). BBVA USA is in from 2021-06-01. EV and CRYPTO
+  read, watch list empty. The UNP trucking reading would move 26 classes, for 2006-2007 alone none. RICH 153, CHEAP 36 (March to July 2020), FAIR 20. The next range starts on 2022-01-03: look for a company figure for 2021; the builder refuses
+  any guide but the year's total revenue; read GENAI and GLP1.
 <!-- PNC notes end -->
 <!-- EBAY notes start -->
   EBAY (eBay Inc., Nasdaq: EBAY, CIK 1065088), the hundred-and-ninety-first ticker, sits in `staging/retrospective/EBAY` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
