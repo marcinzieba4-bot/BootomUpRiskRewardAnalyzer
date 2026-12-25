@@ -1,9 +1,10 @@
 # GLW retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the 105 GLW weekly dates from 2008-01-04 to 2009-12-31 (Corning Incorporated, NYSE: GLW). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
+Patterns seen in `outcome.json` for the 314 GLW weekly dates from 2008-01-04 to 2013-12-31 (Corning Incorporated, NYSE: GLW). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
 The dates were scored only after the point-in-time build (b629e65b0d), its README section and sensitivities (58066a0793) and the firewall result (afadf33d5d) were committed and pushed; the outcomes were computed on 2026-12-25. Every date has a two-year and a three-year result.
 Total returns include dividends. The 15%/yr hurdle is 32.2% over two years. "Call held" means: a CHEAP call cleared the hurdle or beat the benchmark (SPY); a RICH call did neither. Medians of an even count take the upper middle value.
-The tables come from `python3 retro/generators/glw/findings_tables.py 2008,2009`.
+For 2010-2013 the same order held: build (47ff22a7b), sensitivities and firewall plant (2a9efe87d), README section and firewall result (2d76552c6), then the outcomes, on 2026-12-25.
+The tables come from `python3 retro/generators/glw/findings_tables.py 2008,2009` and `... 2010,2011,2012,2013`; the ranks of 2010-2013 from `findings_ranks_2010.py`.
 
 ## 2008 (52 dates)
 
@@ -54,3 +55,92 @@ The tables come from `python3 retro/generators/glw/findings_tables.py 2008,2009`
 - One stock through one crash and recovery: weekly entries overlap, so 105 dates hold far fewer independent observations, and any rule that favours a low price looks good on entries of late 2008.
 - Hypotheses to test on other tickers and periods, not to adopt: (1) with a P/E window under about four years, CHEAP says little unless the price is also under the EPP floor; (2) a history without a bad year makes BEAR too mild for a company with recent losses outside its window;
   (3) a FAIR or RICH call that rests on one quarter's growth is about the growth input and not the price.
+
+## 2010 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2010-01-08 to 2010-12-31) | 52 | -25.5% | -37.5% to -18.0% | 0 | 0 | -21.2% | 0 |
+| FY09E $1.34 (2010-01-08 to 2010-01-22) | 3 | -26.6% | -29.9% to -20.0% | 0 | 0 | -12.6% | 0 |
+| FY10E $1.28 (2010-01-27 to 2010-12-31) | 49 | -25.5% | -37.5% to -18.0% | 0 | 0 | -22.0% | 0 |
+| latest print Q3 FY09 (2010-01-08 to 2010-01-22) | 3 | -26.6% | -29.9% to -20.0% | 0 | 0 | -12.6% | 0 |
+| latest print Q4 FY09 (2010-01-27 to 2010-04-23) | 13 | -24.9% | -34.5% to -19.9% | 0 | 0 | -12.0% | 0 |
+| latest print Q1 FY10 (2010-04-29 to 2010-07-23) | 13 | -24.9% | -30.1% to -18.0% | 0 | 0 | -19.0% | 0 |
+| latest print Q2 FY10 (2010-07-29 to 2010-10-29) | 14 | -24.9% | -37.5% to -18.7% | 0 | 0 | -25.4% | 0 |
+| latest print Q3 FY10 (2010-11-02 to 2010-12-31) | 9 | -32.7% | -35.9% to -30.1% | 0 | 0 | -31.1% | 0 |
+
+- **CHEAP held on none of 52 dates.** Every entry lost 18% to 37.5% in two years and trailed SPY by 44 to 66 points. BUY stood on all of them.
+- **Two things made the calls.** BASE took one quarter's rebound for a year (+41% and +53% on the first half of the year), and the multiple looked low against a window of 2006 and 2007.
+- **The profit was at its high.** 2010's $2.25 was not reached again in the range. No date's inputs could show that glass prices would reset at the end of 2011.
+- Over three years none of the 52 cleared the hurdle or beat SPY (-33.5% to +1.0%).
+
+## 2011 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2011-01-07 to 2011-12-30) | 52 | -11.6% | -47.2% to +42.4% | 4 | 0 | -26.5% | 4 |
+| FY10E $1.28 (2011-01-07 to 2011-01-21) | 3 | -34.2% | -34.6% to -32.3% | 0 | 0 | -33.9% | 0 |
+| FY11E $2.25 (2011-01-26 to 2011-12-30) | 49 | -8.9% | -47.2% to +42.4% | 4 | 0 | -23.8% | 4 |
+| latest print Q3 FY10 (2011-01-07 to 2011-01-21) | 3 | -34.2% | -34.6% to -32.3% | 0 | 0 | -33.9% | 0 |
+| latest print Q4 FY10 (2011-01-26 to 2011-04-21) | 13 | -38.0% | -47.2% to -28.9% | 0 | 0 | -41.2% | 0 |
+| latest print Q1 FY11 (2011-04-28 to 2011-07-22) | 13 | -15.3% | -29.6% to -6.1% | 0 | 0 | -30.3% | 0 |
+| latest print Q2 FY11 (2011-07-28 to 2011-10-21) | 13 | +10.1% | -0.7% to +25.5% | 0 | 0 | -3.0% | 0 |
+| latest print Q3 FY11 (2011-10-27 to 2011-12-30) | 10 | +28.5% | +13.7% to +42.4% | 4 | 0 | +4.0% | 4 |
+
+- **CHEAP held on 4 of 52 dates,** the entries of 2011-12-02, 12-16, 12-23 and 12-30 at $13. None beat SPY.
+- **The worst entries follow the January release.** On 2011-01-26 the anchor went from $1.28 to $2.25 and the P/E halved. The 13 entries from there to 04-21, at 8.7 to 10.4 times, returned -29% to -47%, the worst of the range.
+- **The price ranked the year:** the P/E, the EPP gap and the entry price each rank the two-year return at -0.94, Ratio B at -0.87; the adjusted gap has the right sign (+0.87).
+- Over three years 11 of 52 cleared the hurdle and 2 beat SPY.
+
+## 2012 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2012-01-06 to 2012-12-28) | 52 | +68.8% | +30.7% to +102.8% | 51 | 48 | +40.0% | 51 |
+| FY11E $2.25 (2012-01-06 to 2012-01-20) | 3 | +35.1% | +33.8% to +36.4% | 3 | 0 | +5.7% | 3 |
+| FY12E $1.77 (2012-01-26 to 2012-12-28) | 49 | +69.7% | +30.7% to +102.8% | 48 | 48 | +44.6% | 48 |
+| latest print Q3 FY11 (2012-01-06 to 2012-01-20) | 3 | +35.1% | +33.8% to +36.4% | 3 | 0 | +5.7% | 3 |
+| latest print Q4 FY11 (2012-01-26 to 2012-04-20) | 13 | +49.3% | +30.7% to +65.2% | 12 | 12 | +14.4% | 12 |
+| latest print Q1 FY12 (2012-04-26 to 2012-07-20) | 13 | +70.9% | +50.1% to +84.1% | 13 | 13 | +34.5% | 13 |
+| latest print Q2 FY12 (2012-07-26 to 2012-10-19) | 13 | +74.4% | +37.1% to +102.8% | 13 | 13 | +51.1% | 13 |
+| latest print Q3 FY12 (2012-10-25 to 2012-12-28) | 10 | +86.1% | +62.0% to +94.5% | 10 | 10 | +62.9% | 10 |
+
+- **CHEAP held on 51 of 52 dates,** the one miss (2012-02-03, +30.7%) just under the hurdle. 48 also beat SPY. The stock stood at 6 to 8 times 2011's EPS while EPS was falling.
+- **The best entries came with the lowest prices:** the entry price ranks the return at -0.88, the P/E at -0.60.
+- **The proxy composite and BASE growth had the wrong sign** (-0.58 and -0.56): the best entries came after the weaker quarters.
+- Over three years 44 of 52 cleared the hurdle and 46 beat SPY.
+
+## 2013 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2013-01-04 to 2013-04-05) | 14 | +98.0% | +73.9% to +104.7% | 14 | 14 | +67.2% | 14 |
+| class FAIR, legacy tier ACCUMULATE (2013-04-12 to 2013-04-12) | 1 | +74.7% | +74.7% to +74.7% | 1 | 1 | +62.1% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2013-04-19 to 2013-04-19) | 1 | +81.3% | +81.3% to +81.3% | 1 | 1 | +68.2% | 1 |
+| class RICH, legacy tier AVOID (2013-04-25 to 2013-12-31) | 25 | +31.8% | +6.4% to +64.0% | 12 | 13 | +38.3% | 12 |
+| class FAIR, legacy tier WATCHLIST (2013-07-31 to 2013-10-18) | 12 | +25.7% | +18.3% to +28.5% | 0 | 6 | +42.8% | 12 |
+| FY12E $1.77 (2013-01-04 to 2013-01-25) | 4 | +98.0% | +87.0% to +101.3% | 4 | 4 | +68.4% | 4 |
+| FY13E $1.15 (2013-01-30 to 2013-04-05) | 10 | +101.4% | +73.9% to +104.7% | 10 | 10 | +67.2% | 10 |
+| FY13E $1.09 (2013-04-12 to 2013-12-31) | 39 | +26.6% | +6.4% to +81.3% | 14 | 21 | +41.5% | 25 |
+| latest print Q3 FY12 (2013-01-04 to 2013-01-25) | 4 | +98.0% | +87.0% to +101.3% | 4 | 4 | +68.4% | 4 |
+| latest print Q4 FY12 (2013-01-30 to 2013-04-19) | 12 | +95.5% | +73.9% to +104.7% | 12 | 12 | +67.2% | 11 |
+| latest print Q1 FY13 (2013-04-25 to 2013-07-26) | 14 | +42.5% | +27.3% to +64.0% | 12 | 13 | +43.3% | 1 |
+| latest print Q2 FY13 (2013-07-31 to 2013-10-25) | 13 | +25.7% | +6.4% to +28.5% | 0 | 6 | +42.4% | 13 |
+| latest print Q3 FY13 (2013-10-31 to 2013-12-31) | 10 | +13.9% | +8.3% to +19.3% | 0 | 0 | +20.6% | 10 |
+
+- **CHEAP held on all 15 dates,** to 2013-04-19 (+74% to +105%).
+- **RICH held on 12 of 25 dates.** The first 12, 2013-04-25 to 07-12, cleared the hurdle at +34% to +64%, and 07-19 just beat SPY: the call came from an anchor cut to $1.09 and one quarter of falling sales. The 12 from 2013-07-26 on returned +6% to +27% and held.
+- **FAIR held on 12 of its 13 dates.**
+- The entry price and the P/E rank the year at -0.87; the adjusted gap has the right sign (+0.59).
+- Over three years 27 of 53 cleared the hurdle and 50 beat SPY.
+
+## Across 2010-2013
+
+- **CHEAP carried little information in this range:** 171 dates, 70 held. The same call, with the same tier, stood before a loss of 47% and a gain of 105%.
+- **The entry price ranked everything** (-0.93 over the 209 dates). The model's own measures did so within a year and not across years: Ratio B has the wrong sign over the range (+0.22), and so has the adjusted gap (-0.33), because the anchor jumps from $1.28 to $2.25 and back to $1.09.
+- **The EPP floor split less than in 2008-2009.** At or under it: 46 dates, median +33.8%, 23 cleared the hurdle and 16 beat SPY. Above it: 163 dates, median +10.5%, 60 cleared and 67 beat. The 22 floor dates of 2011 came with an anchor of $2.25 that the next two years did not repeat.
+- **The scenarios landed nearest BEAR on 107 dates, BASE on 76 and BULL on 26.**
+- **The large encoding call would have turned every 2013 FAIR and RICH date into CHEAP:** the company's EPS excluding special items moves 38 classes. Those 38 dates returned +6% to +75%, and 13 of them cleared the hurdle.
+- One stock through one price reset in one product: weekly entries overlap, so 209 dates hold far fewer independent observations.
+- Hypotheses to test on other tickers and periods, not to adopt: (1) a P/E that halves because a record year enters the history is a warning and not a discount; (2) after a rebound quarter against a distorted year-ago base, BASE growth says nothing; (3) RICH from an anchor lowered by an accounting restatement
+  or a charge says more about the anchor than about the price.
