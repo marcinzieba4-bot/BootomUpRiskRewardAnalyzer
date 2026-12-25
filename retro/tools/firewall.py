@@ -10260,6 +10260,7 @@ try:
                              "tax_note": "PLANTED", "sales_growth": -60.0, "cc_growth": -60.0, "normalization_note": "PLANTED", "rows": ["PLANTED"]}
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "source", "fy_label")})
         v.update(fy_label="FY99", prev_fy_gross_margin=1.0, prev_fy_pretax_margin=-50.0, tax_rate=0.99, prev_fy_sales_growth=-60.0, prev_fy_cc_growth=-60.0,
+                 cloud_note="PLANTED",     # (MDT 2010-2013) the 10-K's CLOUD reading
                  dividend_annual=9.99, ocf_b=99.0, capex_b=99.0, fcf_b=99.0, groups=[["PLANTED", 1, -99]], pe_window_start="2099-01-01",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in [*v["diluted_shares_m"], "2099"]})

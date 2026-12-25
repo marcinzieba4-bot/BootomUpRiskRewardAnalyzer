@@ -6257,13 +6257,16 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   never an input (retro/README.md, "HPQ"). Outcomes and FINDINGS.md are hindsight only. A later range starts with the Q1 FY10 release (February 2010).
 <!-- HPQ notes end -->
 <!-- MDT notes start -->
-  MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 105 weekly dates 2008-01-04 to 2009-12-31, none refused). Method and checks: `retro/README.md`, "MDT".
+  MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 314 weekly dates 2008-01-04 to 2013-12-31, none refused). Method and checks: `retro/README.md`, "MDT".
   Fact sheet by `retro/generators/mdt/gen_mdt.py` (28 sources), builder and engine after SYK's. The fiscal year ends on the last Friday of April.
   EPS is the company's figure without special, restructuring, litigation and in-process research charges, fiscal 1998 to 2009; reported EPS moves no class.
   Only the release of 2009-11-24 gives an EPS range in numbers ($3.17-3.22, fiscal 2010); before it the last full year stands.
   BASE is the latest quarter's constant-currency growth, then the 5-8% outlook of that release. Q1 FY10 has 14 weeks.
   Signals: constant-currency growth, EPS, sales, gross margin, cardiac rhythm sales. All dates CHEAP and BUY; a three-year window moves 7.
-  Next range: the FY2010 10-K restates full years for convertible notes, so the basis of the history must be decided first.
+  2010-2013 (209 dates, `gen_mdt_2010.py`, 21 more sources): the company's EPS leaves the convertible-debt interest out in every release, so the basis stays.
+  An EPS range is in force on all but the 13 dates of 2011-05-25 to 08-19. The Q3 FY12 release recasts fiscal 2011 without Physio-Control: a vintage of its own day.
+  191 CHEAP, 2 FAIR, 16 RICH (from 2013-09-06), BUY throughout; a five-year window moves 83 classes, a three-year window 144.
+  Next range: check whether the company's EPS starts to leave out amortization, and the new parent of 2015 (CIK 1613103).
   SERIES.md and FINDINGS.md are hindsight only.
 <!-- MDT notes end -->
 <!-- CVS notes start -->

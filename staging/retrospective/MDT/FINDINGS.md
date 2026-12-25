@@ -51,3 +51,92 @@ include dividends. The hurdle of 15% a year is +32.2% over two years. "Call held
   multiple still fell.
 - **Scenario landing:** BEAR on all 105. The ten-year window's multiples of 23-64 times did not come back within two years.
 - One stock over two years tests when, not which. "A window full of growth-stock multiples calls a slowing company CHEAP for years" is a hypothesis to test on other tickers, not a rule.
+
+# MDT 2010-2013: hindsight findings (labels, never inputs)
+
+Written after the models, the README part and the firewall result of the range were committed and pushed. Tables: `python3 retro/generators/mdt/findings_tables.py 2010,2011,2012,2013`.
+All 209 dates have 1-, 2- and 3-year outcomes.
+
+**Summary.** 143 of the 191 CHEAP calls held over two years: 126 cleared the hurdle of +32.2%, 141 beat SPY and 124 did both. All 48 misses fall between 2010-01-08 and 2011-05-20. The two FAIR calls held. None of
+the 16 RICH calls did.
+
+### 2010 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2010-01-08 to 2010-12-31) | 52 | +7.9% | -13.0% to +38.0% | 7 | 11 | -1.9% | 13 |
+| FY10E $3.195 (2010-01-08 to 2010-02-19) | 7 | -4.1% | -11.2% to +0.9% | 0 | 0 | -14.3% | 0 |
+| FY10E $3.21 (2010-02-24 to 2010-05-21) | 13 | -8.3% | -13.0% to -1.9% | 0 | 0 | -16.2% | 0 |
+| FY11E $3.5 (2010-05-26 to 2010-08-20) | 13 | +7.9% | -1.0% to +24.7% | 0 | 0 | -1.9% | 0 |
+| FY11E $3.44 (2010-08-25 to 2010-11-19) | 13 | +30.1% | +23.6% to +38.0% | 6 | 7 | +12.9% | 9 |
+| FY11E $3.41 (2010-11-24 to 2010-12-31) | 6 | +23.9% | +15.8% to +32.3% | 1 | 4 | +10.0% | 4 |
+| latest print Q2 FY10 (2010-01-08 to 2010-02-19) | 7 | -4.1% | -11.2% to +0.9% | 0 | 0 | -14.3% | 0 |
+| latest print Q3 FY10 (2010-02-24 to 2010-05-21) | 13 | -8.3% | -13.0% to -1.9% | 0 | 0 | -16.2% | 0 |
+| latest print Q4 FY10 (2010-05-26 to 2010-08-20) | 13 | +7.9% | -1.0% to +24.7% | 0 | 0 | -1.9% | 0 |
+| latest print Q1 FY11 (2010-08-25 to 2010-11-19) | 13 | +30.1% | +23.6% to +38.0% | 6 | 7 | +12.9% | 9 |
+| latest print Q2 FY11 (2010-11-24 to 2010-12-31) | 6 | +23.9% | +15.8% to +32.3% | 1 | 4 | +10.0% | 4 |
+
+3y (52 dates with one): 25 of 52 cleared, 19 beat SPY; range -0.1% to +77.4%
+
+### 2011 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2011-01-07 to 2011-12-30) | 52 | +45.4% | +16.4% to +81.6% | 32 | 43 | +17.5% | 43 |
+| FY11E $3.41 (2011-01-07 to 2011-02-18) | 7 | +24.0% | +19.0% to +27.4% | 0 | 7 | +4.0% | 7 |
+| FY11E $3.39 (2011-02-23 to 2011-05-20) | 13 | +22.0% | +16.4% to +26.5% | 0 | 4 | +3.6% | 4 |
+| FY12E $3.37 (2011-05-25 to 2011-08-19) | 13 | +45.4% | +32.6% to +81.6% | 13 | 13 | +17.5% | 13 |
+| FY12E $3.465 (2011-08-24 to 2011-12-30) | 19 | +67.7% | +55.4% to +77.9% | 19 | 19 | +41.4% | 19 |
+| latest print Q2 FY11 (2011-01-07 to 2011-02-18) | 7 | +24.0% | +19.0% to +27.4% | 0 | 7 | +4.0% | 7 |
+| latest print Q3 FY11 (2011-02-23 to 2011-05-20) | 13 | +22.0% | +16.4% to +26.5% | 0 | 4 | +3.6% | 4 |
+| latest print Q4 FY11 (2011-05-25 to 2011-08-19) | 13 | +45.4% | +32.6% to +81.6% | 13 | 13 | +17.5% | 13 |
+| latest print Q1 FY12 (2011-08-24 to 2011-11-18) | 13 | +68.4% | +57.3% to +77.9% | 13 | 13 | +41.4% | 13 |
+| latest print Q2 FY12 (2011-11-23 to 2011-12-30) | 6 | +66.9% | +55.4% to +75.8% | 6 | 6 | +44.0% | 6 |
+
+3y (52 dates with one): 44 of 52 cleared, 50 beat SPY; range +43.6% to +124.2%
+
+### 2012 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2012-01-06 to 2012-12-28) | 52 | +62.5% | +41.4% to +85.5% | 52 | 52 | +44.9% | 52 |
+| FY12E $3.465 (2012-01-06 to 2012-02-17) | 7 | +50.4% | +41.4% to +58.8% | 7 | 7 | +32.6% | 7 |
+| FY12E $3.455 (2012-02-22 to 2012-05-18) | 13 | +61.4% | +53.7% to +69.2% | 13 | 13 | +43.4% | 13 |
+| FY13E $3.66 (2012-05-23 to 2012-12-28) | 32 | +68.8% | +50.6% to +85.5% | 32 | 32 | +46.4% | 32 |
+| latest print Q2 FY12 (2012-01-06 to 2012-02-17) | 7 | +50.4% | +41.4% to +58.8% | 7 | 7 | +32.6% | 7 |
+| latest print Q3 FY12 (2012-02-22 to 2012-05-18) | 13 | +61.4% | +53.7% to +69.2% | 13 | 13 | +43.4% | 13 |
+| latest print Q4 FY12 (2012-05-23 to 2012-08-17) | 13 | +68.9% | +59.8% to +75.9% | 13 | 13 | +50.6% | 13 |
+| latest print Q1 FY13 (2012-08-22 to 2012-11-16) | 13 | +59.9% | +50.6% to +73.2% | 13 | 13 | +43.7% | 13 |
+| latest print Q2 FY13 (2012-11-21 to 2012-12-28) | 6 | +81.6% | +74.8% to +85.5% | 6 | 6 | +48.9% | 6 |
+
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +58.6% to +121.8%
+
+### 2013 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2013-01-04 to 2013-08-30) | 35 | +59.8% | +41.1% to +81.2% | 35 | 35 | +39.0% | 35 |
+| class FAIR, legacy tier BUY (2013-09-06 to 2013-09-13) | 2 | +35.0% | +33.6% to +35.0% | 2 | 2 | +37.5% | 2 |
+| class RICH, legacy tier BUY (2013-09-20 to 2013-12-31) | 16 | +37.8% | +30.8% to +41.7% | 14 | 16 | +31.2% | 0 |
+| FY13E $3.66 (2013-01-04 to 2013-01-04) | 1 | +73.9% | +73.9% to +73.9% | 1 | 1 | +48.0% | 1 |
+| FY13E $3.68 (2013-01-11 to 2013-05-17) | 19 | +70.7% | +57.1% to +81.2% | 19 | 19 | +43.9% | 19 |
+| FY14E $3.825 (2013-05-22 to 2013-12-31) | 33 | +40.3% | +30.8% to +55.6% | 31 | 33 | +33.9% | 17 |
+| latest print Q2 FY13 (2013-01-04 to 2013-02-15) | 7 | +64.6% | +57.1% to +74.0% | 7 | 7 | +38.0% | 7 |
+| latest print Q3 FY13 (2013-02-20 to 2013-05-17) | 13 | +71.3% | +58.0% to +81.2% | 13 | 13 | +45.3% | 13 |
+| latest print Q4 FY13 (2013-05-22 to 2013-08-16) | 13 | +47.1% | +41.1% to +55.6% | 13 | 13 | +35.2% | 13 |
+| latest print Q1 FY14 (2013-08-21 to 2013-11-15) | 13 | +35.4% | +30.8% to +46.9% | 11 | 13 | +37.2% | 4 |
+| latest print Q2 FY14 (2013-11-20 to 2013-12-31) | 7 | +38.8% | +37.8% to +41.7% | 7 | 7 | +31.1% | 0 |
+
+3y (53 dates with one): 43 of 53 cleared, 53 beat SPY; range +31.2% to +86.4%
+
+### What the labels suggest (hypotheses only)
+
+- **CHEAP stopped being early in mid-2011.** Not one of the 20 dates to 2010-05-21 held; their median return was -8.1%, about 31 points behind SPY. From 2011-05-25 on, every CHEAP date held.
+- **The discount to the EPP floor did not rank the calls.** The 31 dates 50% or more under the floor held 13 times, with a median of +23.9%. The 35 dates above the floor, all in 2013, held every time, with a median of +59.8%.
+- **The adjusted gap pointed the wrong way again,** as in 2008-2009. The widest third of the CHEAP dates (a gap of 0.70 or more) held 25 of 63 times, the other two thirds 118 of 128.
+- **RICH was wrong 16 times out of 16.** From 2013-09-20 the stock returned +30.8% to +41.7% over two years and beat SPY each time. The class turned because the high multiples of 2003 left the ten-year window,
+  not because the business or the price changed much.
+- **The shorter windows would have done worse.** A five-year window calls 74 more dates RICH, from 2011-04-29 to 2013-09-13. They returned +16.4% to +85.5% (median +58.8%), and 70 of them beat SPY.
+- **Scenario landing:** BEAR on 95 dates and BASE on 114 (all of 2013 and all but one of 2012). No date reached BULL.
+- These dates overlap: 209 weekly two-year returns of one stock are a handful of independent observations. "The label works once the old multiples have mostly left the window" is a hypothesis to test on other tickers, not
+  a rule.
