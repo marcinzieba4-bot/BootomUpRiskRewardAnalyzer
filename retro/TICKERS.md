@@ -6287,7 +6287,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Q1-Q3 FY16. No theme in scope after the separation. Dividends $0.16, $0.176, $0.124, $0.1327, $0.1393. A later range starts with the Q1 FY18 release (February 2018), source ids from HQ111.
 <!-- HPQ notes end -->
 <!-- MDT notes start -->
-  MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 522 weekly dates 2008-01-04 to 2017-12-29, none refused). Method and checks: `retro/README.md`, "MDT".
+  MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 731 weekly dates 2008-01-04 to 2021-12-31, none refused). Method and checks: `retro/README.md`, "MDT".
   Fact sheet by `retro/generators/mdt/gen_mdt.py` (28 sources), builder and engine after SYK's. The fiscal year ends on the last Friday of April.
   EPS is the company's figure without special, restructuring, litigation and in-process research charges, fiscal 1998 to 2009; reported EPS moves no class.
   Only the release of 2009-11-24 gives an EPS range in numbers ($3.17-3.22, fiscal 2010); before it the last full year stands.
@@ -6299,6 +6299,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 (208 dates, `gen_mdt_2014.py`, 22 more sources; Medtronic plc, CIK 1613103, from 2015-01-27): from 2015-06-02 the company's EPS also leaves
   out amortization, so fiscal 2015 on is EPS as reported (2.41, 2.48, 2.89) and later EPS ranges are text only. The seam sets BEAR at -36.9%.
   RICH on all 208 (BUY 39, ACCUMULATE 6, WATCHLIST 10, AVOID 153); only every signal at XBULL moves a class (57). Next: the 2017 tax law in fiscal 2018.
+  2018-2021 (209 dates, `gen_mdt_2018.py`, 22 more sources, CIK 1613103 only): EPS as reported (2.27, 3.41, 3.54, 2.66); fiscal 2018 passes the one-off test
+  with its tax charge. No GAAP EPS range is filed. Fiscal 2021 has no guide, so BASE is the latest quarter (-24.8% to -1.0%). Growth on a year-ago loss is over its absolute value.
+  RICH and AVOID on all 209; a three-year window moves 2 classes. The ten-year median jumps from 16x to 24x in the week of 2019-05-03 (the seam of fiscal 2015).
+  Next: GENAI and GLP1 need readings (GLP1's scope names diabetes and cardio devices).
   SERIES.md and FINDINGS.md are hindsight only.
 <!-- MDT notes end -->
 <!-- CVS notes start -->

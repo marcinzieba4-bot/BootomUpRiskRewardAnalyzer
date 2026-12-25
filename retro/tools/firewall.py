@@ -2130,7 +2130,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <MDT guide plant>
                "MDT": dict(eps_guide_note="PLANTED", eps_quote="PLANTED", eps_basis_quote="PLANTED", rev_guide_cc=[-50, -40],
                            rev_quote="PLANTED", rev_period="PLANTED", eps_guide_amort="PLANTED", rev_words="PLANTED",   # (MDT 2014-2017)
-                           rev_base_b=0.01, rev_base_note="PLANTED"),
+                           rev_base_b=0.01, rev_base_note="PLANTED", no_guide="PLANTED", update_words="PLANTED"),   # (MDT 2018-2021)
                # </MDT guide plant>
                # <CVS guide plant>
                "CVS": dict(eps_guide_note="PLANTED", rev_guide_note="PLANTED", fy_words="PLANTED", rev_words="PLANTED", quotes=["PLANTED"],
@@ -10298,13 +10298,13 @@ try:
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "source", "fy_label")})
         v.update(fy_label="FY99", prev_fy_gross_margin=1.0, prev_fy_pretax_margin=-50.0, tax_rate=0.99, prev_fy_sales_growth=-60.0, prev_fy_cc_growth=-60.0,
                  cloud_note="PLANTED",     # (MDT 2010-2013) the 10-K's CLOUD reading
-                 theme_notes={k_: "PLANTED" for k_ in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}, key_tail="PLANTED",   # (MDT 2014-2017)
+                 theme_notes={k_: "PLANTED" for k_ in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}, key_tail="PLANTED",   # (MDT 2014-2021)
                  dividend_annual=9.99, ocf_b=99.0, capex_b=99.0, fcf_b=99.0, groups=[["PLANTED", 1, -99]], pe_window_start="2099-01-01",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in [*v["diluted_shares_m"], "2099"]})
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.01], **GUIDE_PLANT})
-        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED", "fy": 2099})
         f["events"].append({"published": later, "source": last["source"], "kind": "PLANTED", "text": "PLANTED"})
         f["listings"].append({"published": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED", "quote": "PLANTED"})
         f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED", "shares": "PLANTED", "quote": "PLANTED", "note": "PLANTED"})
