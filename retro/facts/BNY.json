@@ -683,6 +683,7 @@
    "eps_q": 0.59,
    "eps_q_prior": 0.52,
    "tier1": 8.1,
+   "diluted_shares_m": 766.018,
    "rows": {
     "fees": "Total securities servicing fees | 1,085 | 994 | 909 | 2,079 | 1,740",
     "am": "Asset and wealth management fees | 168 | 151 | 134 | 319 | 260",
@@ -695,7 +696,8 @@
     "eps": "Income from continuing operations | $ .59 | $ .57 | $ .52 | $ 1.16 | $ .98",
     "custody": "Assets under custody and administration (in trillions) | $ 14.9 | $ 13.8 | $ 12.0",
     "aum": "Assets under management (in billions) (d) | $ 153 | $ 142 | $ 127",
-    "tier1": "Tier I capital ratio (e) | 8.1% | (f) | 8.43% | 7.96%"
+    "tier1": "Tier I capital ratio (e) | 8.1% | (f) | 8.43% | 7.96%",
+    "shares": "Diluted | 766,018 | 763,083 | 764,713"
    },
    "release": "Jul 19",
    "period_end": "2007-06-30",
@@ -703,7 +705,7 @@
    "sales_note": "revenue (fee and other revenue plus net interest revenue) $2,032M vs $1,728M a year earlier, $1,902M the quarter before",
    "custody_note": "assets under custody and administration $14.9 trillion vs $12.0 trillion a year earlier; assets under management $153 billion; securities servicing fees $1,085M vs $909M",
    "eps_note": "diluted EPS from continuing operations $0.59 vs $0.52, GAAP",
-   "shares_note": "provision for credit losses $(15)M vs $(1)M; Tier 1 capital ratio 8.1%; noninterest expense $1,389M vs $1,138M",
+   "shares_note": "provision for credit losses $(15)M vs $(1)M; Tier 1 capital ratio 8.1%; diluted shares 766M; noninterest expense $1,389M vs $1,138M",
    "next_print": "Q3 2007 print (the quarter ends in September)",
    "note": "The Bank of New York alone, before the merger"
   },
@@ -741,6 +743,7 @@
    "eps_q": 0.56,
    "eps_q_prior": 0.41,
    "tier1": 9.1,
+   "diluted_shares_m": 1140.797,
    "rows": {
     "fees": "Total securities servicing fees | 1,460 | 1,085 | 842 | 3,539 | 2,582",
     "am": "Asset and wealth management fees | 854 | 168 | 133 | 1,173 | 393",
@@ -753,7 +756,8 @@
     "eps": "Income from continuing operations | .56 | .62 | .41 | 1.77 | 1.45",
     "custody": "Assets under custody and administration (in trillions) | 20.8 | 14.9 | 12.2",
     "aum": "Assets under management (in billions) | 1,106 | 153 | 131",
-    "tier1": "Tier I capital ratio (d) | 9.1% | (e) | 8.09% | 8.17%"
+    "tier1": "Tier I capital ratio (d) | 9.1% | (e) | 8.09% | 8.17%",
+    "shares": "Diluted | 1,140,797 | 722,661 | (a) | 723,272 | (a)"
    },
    "release": "Oct 18",
    "period_end": "2007-09-30",
@@ -761,7 +765,7 @@
    "sales_note": "revenue (fee and other revenue plus net interest revenue) $3,600M vs $1,614M a year earlier, $2,032M the quarter before",
    "custody_note": "assets under custody and administration $20.8 trillion vs $12.2 trillion a year earlier; assets under management $1,106 billion; securities servicing fees $1,460M vs $842M",
    "eps_note": "diluted EPS from continuing operations $0.56 vs $0.41, GAAP",
-   "shares_note": "provision for credit losses $0M vs $(4)M; Tier 1 capital ratio 9.1%; noninterest expense $2,706M vs $1,196M",
+   "shares_note": "provision for credit losses $0M vs $(4)M; Tier 1 capital ratio 9.1%; diluted shares 1,141M; noninterest expense $2,706M vs $1,196M",
    "next_print": "Q4 2007 print (the quarter ends in December)",
    "note": "the year-ago quarter is The Bank of New York alone, so growth rates carry the merger with Mellon Financial Corporation, as published; the release also prints pro forma combined growth, which no input uses ('Excluding merger and integration expense ($218 million) and intangible amortization ($131 million), noninterest expense on a pro forma combined basis increased 16% compared to the third quarter of 2006')"
   },
@@ -799,6 +803,7 @@
    "eps_q": 0.61,
    "eps_q_prior": 0.6,
    "tier1": 9.1,
+   "diluted_shares_m": 1147.759,
    "rows": {
     "fees": "Total securities servicing fees | 1,561 | 1,460 | 962 | 5,102 | 3,544",
     "am": "Asset and wealth management fees | 887 | 854 | 152 | 2,060 | 545",
@@ -811,7 +816,8 @@
     "eps": "Income from continuing operations before extraordinary (loss) | .61 | .56 | .60 | 2.38 | 2.04",
     "custody": "Assets under custody and administration (in trillions) | 23.1 | 22.7 | (f) | 15.1 | (f)",
     "aum": "Assets under management (in billions) | 1,121 | 1,106 | 190",
-    "tier1": "Tier I capital ratio | 9.10% | 9.12% | 8.19%"
+    "tier1": "Tier I capital ratio | 9.10% | 9.12% | 8.19%",
+    "shares": "Diluted | 1,147,759 | 1,140,797 | 715,079 | (b) | 936,145 | 722,369 | (b)"
    },
    "release": "Jan 17",
    "period_end": "2007-12-31",
@@ -819,7 +825,7 @@
    "sales_note": "revenue (fee and other revenue plus net interest revenue) $3,796M vs $1,892M a year earlier, $3,600M the quarter before",
    "custody_note": "assets under custody and administration $23.1 trillion vs $15.1 trillion a year earlier; assets under management $1,121 billion; securities servicing fees $1,561M vs $962M",
    "eps_note": "diluted EPS from continuing operations $0.61 vs $0.60, GAAP",
-   "shares_note": "provision for credit losses $20M vs $(15)M; Tier 1 capital ratio 9.1%; noninterest expense $2,749M vs $1,285M",
+   "shares_note": "provision for credit losses $20M vs $(15)M; Tier 1 capital ratio 9.1%; diluted shares 1,148M; noninterest expense $2,749M vs $1,285M",
    "next_print": "Q1 2008 print (the quarter ends in March)",
    "note": "the year-ago quarter is The Bank of New York alone, so growth rates carry the merger with Mellon Financial Corporation, as published ('The results of continuing operations for the fourth quarter of 2007 include 10 cents per share for the CDO write-down.')",
    "fy_actual": {
@@ -881,6 +887,7 @@
    "eps_q": 0.65,
    "eps_q_prior": 0.61,
    "tier1": 8.8,
+   "diluted_shares_m": 1147.906,
    "rows": {
     "fees": "Total securities servicing fees | 1,540 | 1,561 | 994",
     "am": "Asset and wealth management fees | 842 | 887 | 151",
@@ -893,7 +900,8 @@
     "eps": "Income from continuing operations | 0.65 | 0.61 | 0.61",
     "custody": "Assets under custody and administration (in trillions) | 23.1 | 23.1 | 15.9 | (f)",
     "aum": "Assets under management (in billions) | 1,105 | 1,121 | 142",
-    "tier1": "Tier I capital ratio | 8.80 | %(g) | 9.32% | 8.43%"
+    "tier1": "Tier I capital ratio | 8.80 | %(g) | 9.32% | 8.43%",
+    "shares": "Diluted | 1,147,906 | 1,148,176 | 719,976"
    },
    "release": "Apr 17",
    "period_end": "2008-03-31",
@@ -901,7 +909,7 @@
    "sales_note": "revenue (fee and other revenue plus net interest revenue) $3,745M vs $1,902M a year earlier, $3,796M the quarter before",
    "custody_note": "assets under custody and administration $23.1 trillion vs $15.9 trillion a year earlier; assets under management $1,105 billion; securities servicing fees $1,540M vs $994M",
    "eps_note": "diluted EPS from continuing operations $0.65 vs $0.61, GAAP",
-   "shares_note": "provision for credit losses $16M vs $(15)M; Tier 1 capital ratio 8.8%; noninterest expense $2,619M vs $1,272M",
+   "shares_note": "provision for credit losses $16M vs $(15)M; Tier 1 capital ratio 8.8%; diluted shares 1,148M; noninterest expense $2,619M vs $1,272M",
    "next_print": "Q2 2008 print (the quarter ends in June)",
    "note": "the year-ago quarter is The Bank of New York alone, so growth rates carry the merger with Mellon Financial Corporation, as published"
   },
@@ -939,6 +947,7 @@
    "eps_q": 0.26,
    "eps_q_prior": 0.62,
    "tier1": 9.13,
+   "diluted_shares_m": 1146.886,
    "rows": {
     "fees": "Total securities servicing fees | 1,582 | 1,540 | 1,085 | 3,122 | 2,079",
     "am": "Asset and wealth management fees | 844 | 842 | 168 | 1,686 | 319",
@@ -951,7 +960,8 @@
     "eps": "Income from continuing operations | 0.26 | 0.65 | 0.62 | 0.92 | 1.23",
     "custody": "Assets under custody and administration (in trillions) | 23.0 | 23.1 | 16.7 | (f)",
     "aum": "Assets under management (in billions) | 1,113 | 1,105 | 153",
-    "tier1": "Tier I capital ratio | 9.13 | %(g) | 8.76% | 8.09%"
+    "tier1": "Tier I capital ratio | 9.13 | %(g) | 8.76% | 8.09%",
+    "shares": "Diluted | 1,146,886 | 1,147,906 | 722,881"
    },
    "release": "Jul 17",
    "period_end": "2008-06-30",
@@ -959,7 +969,7 @@
    "sales_note": "revenue (fee and other revenue plus net interest revenue) $3,397M vs $2,032M a year earlier, $3,745M the quarter before",
    "custody_note": "assets under custody and administration $23.0 trillion vs $16.7 trillion a year earlier; assets under management $1,113 billion; securities servicing fees $1,582M vs $1,085M",
    "eps_note": "diluted EPS from continuing operations $0.26 vs $0.62, GAAP",
-   "shares_note": "provision for credit losses $25M vs $(15)M; Tier 1 capital ratio 9.1%; noninterest expense $2,758M vs $1,389M",
+   "shares_note": "provision for credit losses $25M vs $(15)M; Tier 1 capital ratio 9.1%; diluted shares 1,147M; noninterest expense $2,758M vs $1,389M",
    "next_print": "Q3 2008 print (the quarter ends in September)",
    "note": "the year-ago quarter is The Bank of New York alone, so growth rates carry the merger with Mellon Financial Corporation, as published"
   },
@@ -997,6 +1007,7 @@
    "eps_q": 0.26,
    "eps_q_prior": 0.56,
    "tier1": 9.33,
+   "diluted_shares_m": 1151.469,
    "rows": {
     "fees": "Total securities servicing fees | 1,542 | 1,578 | 1,460 | 4,662 | 3,539",
     "am": "Asset and wealth management fees | 792 | 844 | 854 | 2,478 | 1,173",
@@ -1009,7 +1020,8 @@
     "eps": "Income from continuing operations | 0.26 | 0.26 | 0.56 | 1.18 | 1.77",
     "custody": "Assets under custody and administration (in trillions) | 22.4 | 23.0 | 22.7",
     "aum": "Assets under management (in billions) | 1,067 | 1,113 | 1,106",
-    "tier1": "Tier I capital ratio | 9.33 | %(a) | 9.33% | 9.32%"
+    "tier1": "Tier I capital ratio | 9.33 | %(a) | 9.33% | 9.32%",
+    "shares": "Diluted | 1,151,469 | 1,146,886 | 1,141,145"
    },
    "release": "Oct 16",
    "period_end": "2008-09-30",
@@ -1017,7 +1029,7 @@
    "sales_note": "revenue (fee and other revenue plus net interest revenue) $3,626M vs $3,600M a year earlier, $3,393M the quarter before",
    "custody_note": "assets under custody and administration $22.4 trillion vs $22.7 trillion a year earlier; assets under management $1,067 billion; securities servicing fees $1,542M vs $1,460M",
    "eps_note": "diluted EPS from continuing operations $0.26 vs $0.56, GAAP",
-   "shares_note": "provision for credit losses $30M vs $0M; Tier 1 capital ratio 9.3%; noninterest expense $3,332M vs $2,706M",
+   "shares_note": "provision for credit losses $30M vs $0M; Tier 1 capital ratio 9.3%; diluted shares 1,151M; noninterest expense $3,332M vs $2,706M",
    "next_print": "Q4 2008 print (the quarter ends in December)",
    "note": "the first quarter against a year-ago quarter of the merged company"
   },
@@ -1055,6 +1067,7 @@
    "eps_q": 0.05,
    "eps_q_prior": 0.61,
    "tier1": 13.1,
+   "diluted_shares_m": 1150.753,
    "rows": {
     "fees": "Total securities servicing fees | 1,458 | 1,542 | 1,564 | 6,120 | 5,105",
     "am": "Asset and wealth management fees | 657 | 792 | 887 | 3,135 | 2,060",
@@ -1067,7 +1080,8 @@
     "eps": "Income from continuing operations | 0.05 | 0.26 | 0.61 | 1.22 | 2.38",
     "custody": "Assets under custody and administration (in trillions) | 20.2 | 22.4 | 23.1 | 20.2 | 23.1",
     "aum": "Assets under management (in billions) | 928 | 1,067 | 1,121 | 928 | 1,121",
-    "tier1": "Tier I capital ratio | 13.1 | % (a) | 9.3% | 9.3%"
+    "tier1": "Tier I capital ratio | 13.1 | % (a) | 9.3% | 9.3%",
+    "shares": "Diluted | 1,150,753 | 1,151,469 | 1,148,176 | 1,152,085 | 934,704"
    },
    "release": "Jan 20",
    "period_end": "2008-12-31",
@@ -1075,7 +1089,7 @@
    "sales_note": "revenue (fee and other revenue plus net interest revenue) $2,886M vs $3,799M a year earlier, $3,626M the quarter before",
    "custody_note": "assets under custody and administration $20.2 trillion vs $23.1 trillion a year earlier; assets under management $928 billion; securities servicing fees $1,458M vs $1,564M",
    "eps_note": "diluted EPS from continuing operations $0.05 vs $0.61, GAAP",
-   "shares_note": "provision for credit losses $60M vs $20M; Tier 1 capital ratio 13.1%; noninterest expense $2,875M vs $2,752M",
+   "shares_note": "provision for credit losses $60M vs $20M; Tier 1 capital ratio 13.1%; diluted shares 1,151M; noninterest expense $2,875M vs $2,752M",
    "next_print": "Q1 2009 print (the quarter ends in March)",
    "note": "securities write-downs are in revenue, as published ('$0.65 per share resulting from securities write-downs primarily due to credit market illiquidity' 'are expected to reduce earnings per share by approximately $0.16 per common share in 2009.')",
    "fy_actual": {
@@ -1137,6 +1151,7 @@
    "eps_q": 0.28,
    "eps_q_prior": 0.65,
    "tier1": 13.8,
+   "diluted_shares_m": 1152.487,
    "rows": {
     "fees": "Total securities servicing fees | 1,226 | 1,449 | 1,538",
     "am": "Asset and wealth management fees | 609 | 657 | 842",
@@ -1149,7 +1164,8 @@
     "eps": "Income from continuing operations | 0.28 | 0.05 | 0.65",
     "custody": "Assets under custody and administration (in trillions) | 19.5 | 20.2 | 23.1",
     "aum": "Assets under management (in billions) | 881 | 928 | 1,105",
-    "tier1": "Tier 1 capital ratio | 13.8 | % (a) | 13.3% | 8.8%"
+    "tier1": "Tier 1 capital ratio | 13.8 | % (a) | 13.3% | 8.8%",
+    "shares": "Diluted | 1,152,487 | 1,150,753 | 1,147,906"
    },
    "release": "Apr 21",
    "period_end": "2009-03-31",
@@ -1157,7 +1173,7 @@
    "sales_note": "revenue (fee and other revenue plus net interest revenue) $2,930M vs $3,747M a year earlier, $2,886M the quarter before",
    "custody_note": "assets under custody and administration $19.5 trillion vs $23.1 trillion a year earlier; assets under management $881 billion; securities servicing fees $1,226M vs $1,538M",
    "eps_note": "diluted EPS from continuing operations $0.28 vs $0.65, GAAP",
-   "shares_note": "provision for credit losses $80M vs $16M; Tier 1 capital ratio 13.8%; noninterest expense $2,342M vs $2,612M",
+   "shares_note": "provision for credit losses $80M vs $16M; Tier 1 capital ratio 13.8%; diluted shares 1,152M; noninterest expense $2,342M vs $2,612M",
    "next_print": "Q2 2009 print (the quarter ends in June)",
    "note": "securities losses are in revenue, as published ('reflects our commitment to build capital')"
   },
@@ -1195,6 +1211,7 @@
    "eps_q": 0.23,
    "eps_q_prior": 0.26,
    "tier1": 12.5,
+   "diluted_shares_m": 1174.466,
    "rows": {
     "fees": "Total securities servicing fees | 1,293 | 1,226 | 1,581 | 2,519 | 3,123",
     "am": "Asset and wealth management fees | 637 | 616 | 860 | 1,253 | 1,722",
@@ -1207,7 +1224,8 @@
     "eps": "Income from continuing operations | 0.23 | 0.31 | 0.26 | 0.54 | 0.91",
     "custody": "Assets under custody and administration at period end (in trillions) | 20.7 | 19.5 | 23.0 | 20.7 | 23.0",
     "aum": "Assets under management at period end (in billions) | 926 | 881 | 1,113 | 926 | 1,113",
-    "tier1": "Tier 1 capital ratio | 12.5% | 13.8 | % (b) | 9.3%"
+    "tier1": "Tier 1 capital ratio | 12.5% | 13.8 | % (b) | 9.3%",
+    "shares": "Diluted | 1,174,466 | 1,146,943 | 1,142,936 | 1,160,620 | 1,143,312"
    },
    "release": "Jul 22",
    "period_end": "2009-06-30",
@@ -1215,7 +1233,7 @@
    "sales_note": "revenue (fee and other revenue plus net interest revenue) $2,957M vs $3,377M a year earlier, $2,911M the quarter before",
    "custody_note": "assets under custody and administration $20.7 trillion vs $23.0 trillion a year earlier; assets under management $926 billion; securities servicing fees $1,293M vs $1,581M",
    "eps_note": "diluted EPS from continuing operations $0.23 vs $0.26, GAAP",
-   "shares_note": "provision for credit losses $61M vs $13M; Tier 1 capital ratio 12.5%; noninterest expense $2,383M vs $2,743M",
+   "shares_note": "provision for credit losses $61M vs $13M; Tier 1 capital ratio 12.5%; diluted shares 1,174M; noninterest expense $2,383M vs $2,743M",
    "next_print": "Q3 2009 print (the quarter ends in September)",
    "note": "securities losses are in revenue, as published; the prior periods are as this release prints them, with a business in discontinued operations"
   },
@@ -1253,6 +1271,7 @@
    "eps_q": -2.04,
    "eps_q_prior": 0.26,
    "tier1": 11.3,
+   "diluted_shares_m": 1197.414,
    "rows": {
     "fees": "Total securities servicing fees | 1,238 | 1,293 | 1,544 | 3,757 | 4,667",
     "am": "Asset and wealth management fees | 650 | 637 | 795 | 1,903 | 2,517",
@@ -1265,7 +1284,8 @@
     "eps": "Income (loss) from continuing operations | (2.04) | 0.23 | 0.26 | (1.54) | 1.16",
     "custody": "Assets under custody and administration(in trillions) | 22.1 | 20.7 | 22.4 | 22.1 | 22.4",
     "aum": "Assets under management (in billions) | 966 | 926 | 1,067 | 966 | 1,067",
-    "tier1": "Tier 1 capital ratio | 11.3% | 12.5% | 9.3%"
+    "tier1": "Tier 1 capital ratio | 11.3% | 12.5% | 9.3%",
+    "shares": "Diluted (e) | 1,197,414 | 1,174,466 | 1,147,586 | 1,171,675 | 1,148,402"
    },
    "release": "Oct 20",
    "period_end": "2009-09-30",
@@ -1273,7 +1293,7 @@
    "sales_note": "revenue (fee and other revenue plus net interest revenue) $(1,500)M vs $3,607M a year earlier, $2,957M the quarter before",
    "custody_note": "assets under custody and administration $22.1 trillion vs $22.4 trillion a year earlier; assets under management $966 billion; securities servicing fees $1,238M vs $1,544M",
    "eps_note": "diluted EPS from continuing operations $(2.04) vs $0.26, GAAP",
-   "shares_note": "provision for credit losses $147M vs $23M; Tier 1 capital ratio 11.3%; noninterest expense $2,318M vs $3,319M",
+   "shares_note": "provision for credit losses $147M vs $23M; Tier 1 capital ratio 11.3%; diluted shares 1,197M; noninterest expense $2,318M vs $3,319M",
    "next_print": "Q4 2009 print (the quarter ends in December)",
    "note": "the investment securities portfolio restructuring is in revenue, as published, and turns it negative: a pre-tax margin over negative revenue has no value (n/r, scored BASE), and revenue growth is below -100%; the $125-175 million is a component, not a guide ('CONTINUING EPS OF $0.54 (excluding investment securities portfolio restructuring and M&I expenses)' 'is expected to benefit net interest revenue by $125-$175 million in 2010')"
   }

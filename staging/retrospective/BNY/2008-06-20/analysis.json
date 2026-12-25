@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BNY",
+ "company": "The Bank of New York Mellon Corporation",
+ "as_of": "2008-06-20",
+ "price_date": "2008-06-20",
+ "price": 40.53,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, assets under custody, expense, securities servicing fee and pre-tax margin signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'The Bank of New York Mellon is a leading provider of financial services for institutions, corporations and high-net-worth individuals, providing superior asset and wealth management, asset servicing, issuer services, clearing and execution services, and treasury services' 'We are dependent on fee-based business for a substantial majority of our revenue and our fee-based revenues could be adversely affected by a slowing in capital market activity, significant declines in market values or negative trends in savings rates or in individual investment preferences.' 'Many businesses in which we operate are intensely competitive around the world.' (FY2007 10-K, business description and risk factors): DURABLE, risk 2: the 10-K ties results to markets and names intense competition, a cycle and a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); no theme in taxonomy_eras.json is live for a custody bank and asset manager on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'The Bank of New York Mellon is a leading provider of financial services for institutions, corporations and high-net-worth individuals, providing superior asset and wealth management, asset servicing, issuer services, clearing and execution services, and treasury services' 'We are dependent on fee-based business for a substantial majority of our revenue and our fee-based revenues could be adversely affected by a slowing in capital market activity, significant declines in market values or negative trends in savings rates or in individual investment preferences.' 'Many businesses in which we operate are intensely competitive around the world.' (FY2007 10-K, business description and risk factors): DURABLE, risk 2: the 10-K ties results to markets and names intense competition, a cycle and a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); no theme in taxonomy_eras.json is live for a custody bank and asset manager on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.15x; +2% to EPP floor; model-vs-market gap +2.35; conservative 2yr +338%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.15,
+  "ratio_b_fmt": "0.15x",
+  "epp": 39.6,
+  "epp_gap_pct": 2.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.1,
+  "sca": 0.35,
+  "adj_composite": 3.45,
+  "market_composite": 1.1,
+  "adj_gap": 2.35,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 338.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.77,
+    "pe": 16.1,
+    "price": 12.4,
+    "desc": "EPS -45.9%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.97,
+    "pe": 18.5,
+    "price": 184.45,
+    "desc": "EPS +94.3%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 9.97,
+    "pe": 22.9,
+    "price": 228.31,
+    "desc": "EPS +94.3%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.97,
+    "pe": 29.2,
+    "price": 291.12,
+    "desc": "EPS +94.3%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.15,
+   "epp_gap_pct": 2.3,
+   "adj_gap": 2.35,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 338.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 2.3,
+   "adj_gap": 2.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 338.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.2,
+   "epp_gap_pct": 2.3,
+   "adj_gap": 2.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 338.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.14,
+   "epp_gap_pct": 2.3,
+   "adj_gap": 2.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 338.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 2.3,
+   "adj_gap": 2.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 338.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.15,
+   "epp_gap_pct": 2.3,
+   "adj_gap": 2.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 338.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.15,
+   "epp_gap_pct": -14.7,
+   "adj_gap": 2.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 338.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.15,
+   "epp_gap_pct": 2.3,
+   "adj_gap": 2.35,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 338.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BK (retrospective, 2008-06-20) ◉ BUY — Ratio B 0.15x (69.4% downside to Bear $12.40 / +463.3% upside to Bull $228.31) | Adj composite 3.45 vs market 1.10: gap +2.35 [UNDERVALUED] | +2% above the EPP floor $39.60 (15x FY08E $2.64) | Conservative 2-yr case: +338.4% total (+169.2%/yr) | At 15.4x FY08E the 15% hurdle price $53.60 sits at or below the BASE case; revenue +96.9% YoY in Q1 2008, forward revenues +96.9% (Q1 2008 revenue growth (no Q2 2008 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BNY13",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-28 17:03 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation FY2007 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312508041952/dex131.htm",
+   "supports": "the financial summary (2003-2007), the statement of income: the FY07 history vintage; the price table; with the 10-K's risk factors and listing"
+  },
+  {
+   "id": "BNY3",
+   "published": "2001-03-29",
+   "filed": "accepted 2001-03-29 (EDGAR gives the date only; treated as before the open)",
+   "title": "The Bank of New York Company, Inc. FY2000 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/9626/000000962601000009/0008.txt",
+   "supports": "the statement of income (securities servicing fees, diluted shares, 1998-2000), the selected financial data (1996-2000), assets under custody (1998-2000): rule T and the history's older years"
+  },
+  {
+   "id": "BNY4",
+   "published": "2002-03-28",
+   "filed": "accepted 2002-03-28 (EDGAR gives the date only; treated as before the open)",
+   "title": "The Bank of New York Company, Inc. FY2001 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/9626/000000962602000017/r10kex13.txt",
+   "supports": "the statement of income (securities servicing fees, diluted shares, 1999-2001), the selected financial data (1997-2001): rule T and the history's older years"
+  },
+  {
+   "id": "BNY5",
+   "published": "2003-03-17",
+   "filed": "accepted 2003-03-14 19:51 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Company, Inc. FY2002 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/9626/000095013003002085/d10k.htm",
+   "supports": "the statement of income (securities servicing fees, diluted shares, 2000-2002), the selected financial data (1998-2002): rule T and the history's older years"
+  },
+  {
+   "id": "BNY6",
+   "published": "2004-03-10",
+   "filed": "accepted 2004-03-09 18:32 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Company, Inc. FY2003 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/9626/000119312504037461/d10k.htm",
+   "supports": "the statement of income (securities servicing fees, diluted shares, 2001-2003), the selected financial data (1999-2003), assets under custody (1999-2003): rule T and the history's older years"
+  },
+  {
+   "id": "BNY7",
+   "published": "2005-03-01",
+   "filed": "accepted 2005-03-01 11:31 ET (during market hours)",
+   "title": "The Bank of New York Company, Inc. FY2004 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/9626/000119312505039401/d10k.htm",
+   "supports": "the statement of income (securities servicing fees, diluted shares, 2002-2004), the selected financial data (2000-2004), assets under custody (2000-2004): rule T and the history's older years"
+  },
+  {
+   "id": "BNY8",
+   "published": "2006-03-01",
+   "filed": "accepted 2006-02-28 21:46 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Company, Inc. FY2005 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/9626/000119312506041777/d10k.htm",
+   "supports": "the statement of income (securities servicing fees, diluted shares, 2003-2005), the selected financial data (2001-2005), assets under custody (2001-2005): rule T and the history's older years"
+  },
+  {
+   "id": "BNY9",
+   "published": "2007-02-23",
+   "filed": "accepted 2007-02-23 13:22 ET (during market hours)",
+   "title": "The Bank of New York Company, Inc. FY2006 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/9626/000119312507038124/d10k.htm",
+   "supports": "the selected financial data (2002-2006), the statement of income, assets under custody: the FY06 history vintage; the 2002-2006 rule-T changes; the risk factors, the listing"
+  },
+  {
+   "id": "BNY12",
+   "published": "2008-01-18",
+   "filed": "accepted 2008-01-18 11:15 ET (during market hours)",
+   "title": "The Bank of New York Mellon Corporation Q4 2007 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312508008571/dex991.htm",
+   "supports": "Q4 2007 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS; FY2007 actuals"
+  },
+  {
+   "id": "BNY14",
+   "published": "2008-04-18",
+   "filed": "accepted 2008-04-18 13:10 ET (during market hours)",
+   "title": "The Bank of New York Mellon Corporation Q1 2008 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312508084561/dex991.htm",
+   "supports": "Q1 2008 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "BNY10",
+   "published": "2007-07-23",
+   "filed": "accepted 2007-07-20 16:12 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation Q2 2007 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312507158975/dex991.htm",
+   "supports": "Q2 2007 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS; the merger's exchange ratio; the dividend of 24 cents"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-06-20",
+   "title": "Yahoo Finance daily prices, The Bank of New York Mellon Corporation common stock (NYSE: BK) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BNY/history",
+   "supports": "close $40.53 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-06-22"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

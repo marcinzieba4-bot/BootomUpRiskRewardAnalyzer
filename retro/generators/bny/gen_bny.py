@@ -554,7 +554,7 @@ def notes(p):
         custody_note=(f"assets under custody and administration ${w['custody_t']:.1f} trillion vs ${w['custody_t_prior']:.1f} trillion a year earlier; "
                       f"assets under management ${w['aum_b']:,.0f} billion; securities servicing fees ${w['fees_m']:,.0f}M vs ${w['fees_m_prior']:,.0f}M"),
         eps_note=f"diluted EPS from continuing operations {usd(p['eps_q'])} vs {usd(p['eps_q_prior'])}, GAAP",
-        shares_note=(f"provision for credit losses {neg(w['provision_m'])} vs {neg(w['provision_m_prior'])}; Tier 1 capital ratio {p['tier1']:.1f}%; "
+        shares_note=(f"provision for credit losses {neg(w['provision_m'])} vs {neg(w['provision_m_prior'])}; Tier 1 capital ratio {p['tier1']:.1f}%; diluted shares {p['diluted_shares_m']:,.0f}M; "
                      f"noninterest expense ${w['expense_m']:,.0f}M vs ${w['expense_m_prior']:,.0f}M"))
 
 
@@ -570,6 +570,8 @@ for q, f in FREL.items():
     AUC_LAB = r"Assets under custody and administration ?(at period end )?\(in trillions\)"
     ra, va = row(f, AUC_LAB, 3, ih, ih + 60, exact=False)
     rm, vm = row(f, r"Assets under management (at period end )?\(in billions\)( \(d\))?", 3, ih, ih + 60, exact=False)
+    rd, vd = row(f, r"Diluted( \(e\))?(?= \|)", 3, ih, ih + 60, exact=False)      # average diluted shares of the quarter, thousands
+    assert vd[0] > 500000, (q, rd)
     it = [i for i, x in enumerate(lines(f)) if re.match(r"Tier (I|1) capital ratio", x)][0]
     rt = lines(f)[it]
     t1 = float(re.search(r"\| (\d+\.\d+)", rt).group(1))
@@ -586,7 +588,8 @@ for q, f in FREL.items():
     issued = f"{dl.group(1)[:3]} {dl.group(2)}"
     CHECK.setdefault(f, []).append(dl.group(0))
     p = dict(quarter=q, fy=fy, q=qn, published=pub, source=S[q], raw=raw, **derived(raw), eps_q=v["eps"][0], eps_q_prior=v["eps"][2], tier1=t1,
-             rows=dict({m: st[m][0] for m in st}, custody=ra, aum=rm, tier1=rt), release=issued, period_end=f"{fy}-{PE[qn]}",
+             diluted_shares_m=round(vd[0] / 1000, 3),
+             rows=dict({m: st[m][0] for m in st}, custody=ra, aum=rm, tier1=rt, shares=rd), release=issued, period_end=f"{fy}-{PE[qn]}",
              release_time=f"dated {issued}, {fy + (1 if qn == 4 else 0)}; filed with the 8-K {SRC[S[q]]['filed']}")
     p.update(notes(p))
     p["next_print"] = f"Q{qn % 4 + 1} {fy + (1 if qn == 4 else 0)} print (the quarter ends in {Q_END[qn % 4 + 1]})"
