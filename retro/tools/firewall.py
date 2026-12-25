@@ -10537,6 +10537,12 @@ try:
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         f["capital"].append({"published": later, "source": last["source"], "text": "PLANTED"})
         f["exchange_ratio"].update(ratio=9.99, quote="PLANTED")
+        # (BNY 2010-2013) a later notice, and a later restatement of every earlier print
+        f.setdefault("notices", []).append({"published": later, "source": last["source"], "text": "PLANTED"})
+        for p_ in f["prints"]:
+            if p_["published"] < cutoff:
+                p_["restated"] = p_.get("restated", []) + [{"published": later, "source": last["source"], "sales_pct": -60.0, "eps_q": 0.01, "note": "PLANTED",
+                                                            "sales_note": "PLANTED", "raw": {**p_["raw"], "revenue_m": 1}}]
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ != "published"})
         v.update(kind="CYCLICAL", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_sales_growth=-99.0, tax_rate=0.99,
                  groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", eps_excluded={"2098": "PLANTED"}, eps_company={"2098": "PLANTED"},
