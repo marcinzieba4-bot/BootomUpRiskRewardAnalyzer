@@ -116077,7 +116077,7 @@ The hindsight results are in `staging/retrospective/ASML/FINDINGS.md`: hypothese
 
 <!-- end of ASML -->
 
-## GE (General Electric Company): the hundred-and-eightieth ticker, in staging, 2008-2017
+## GE (General Electric Company): the hundred-and-eightieth ticker, in staging, 2008-2021
 
 **General Electric Company, NYSE: GE** (CIK 40545), on every date. The series has its own fact sheet (`retro/facts/GE.json`), generator (`retro/generators/ge/gen_ge.py`), builder (`retro/build_ge.py`, the
 RTX 2008-2009 builder without its revenue guides) and engine (`retro/templates/ge_engine.py.tmpl`). The method is still r2. RTX, HON, MMM, HAL and C are precedents for encodings only: no fact, parameter, outcome or
@@ -116445,6 +116445,140 @@ recasts, a header line and theme words.
 
 **For the next range (2018-2021).** Write `gen_ge_2018.py` on top of `gen_ge_2014.py`. Start with the 8-K of 2018-01-16 (accepted after the close, counts 01-17), the Q4 2017 release (2018-01-24, before the open: a Wednesday, so the weekly rule must be checked) and
 the FY2017 10-K (2018-02-23, accepted after the close), then move `STOP`. Test 2017 first: the 10-K reports a loss. It also changes the basis of the EPS target. `YAHOO_FACTORS` holds a factor of 2019-02-26: a spin-off that needs an encoding for `distributions`.
+
+### GE 2018-2021: four years without a usable figure, 2016 carries the range, a new revenue standard, the Wabtec distribution and a 1-for-8 reverse split
+
+209 weekly dates, 2018-01-05 to 2021-12-31, none refused, on the same method, engine and thresholds. The fact sheet only gains facts (asserted), and the 522 models of 2008-2017 rebuild byte for byte.
+BA, BMY, AVGO, DIS and RTX are precedents for encodings only.
+
+```bash
+python3 -I retro/generators/ge/gen_ge_2018.py DIR         # runs the three earlier generators first; the docstring lists the downloads
+python3 -I retro/tools/verbatim.py DIR/checklist.json     # 1716/1716
+python3 retro/build_ge.py --weekly 2018-01-01 2021-12-31  # 209 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GE/201[89]*/ staging/retrospective/GE/202[01]*/ --no-index
+python3 retro/generators/ge/controls_ge.py --start 2018-01-01 --end 2021-12-31 --from 2018-01-01 --to 2021-12-31   # 87 controls: 0 change an earlier date
+python3 retro/generators/ge/sens_ge_2018.py SCRATCH       # the calls below, classified offline
+```
+
+**Filings read**, in scripted excerpts: the sixteen releases of Q4 2017 to Q3 2021, the FY2017 to FY2020 10-Ks, the 8-K that restates 2016 and 2017, and every other 8-K of the range by item. All 8-Ks, 10-Qs and 10-Ks were searched for EPS ranges, outlook
+words, dividends and the split. **Not read:** the rest of the 10-Qs, the proxy statements, the tender-offer and merger documents, and the investor meetings of March 2019, 2020 and 2021 (no presentation was filed).
+
+**Prices.** The 11 monthly average prices GE paid for its shares in 2018 and early 2019 lie inside the month's trading range. The market values of June 30 that the FY2018 to FY2020 10-Ks print, over their share counts, come to 98% of the close (they leave out
+affiliates). Yahoo's closes give $7.57 on 2018-12-31 and $100.60 on 2021-08-02 as traded.
+
+**Dates.** Every release came before the open. Two came on a Friday (2018-04-20 and 2018-07-20) and date their own week; the other fourteen came from Tuesday to Thursday, so the week's date is the next trading day (the weekly rule).
+The FY2020 10-K was accepted at 10:24 ET on Friday 2021-02-12 and counts that day; the other three were accepted after the close.
+
+**Encodings (decided before any model of the range was built).**
+
+- **EPS** stays diluted EPS from continuing operations, as reported. **2017, 2018, 2019 and 2020 are excluded, each tested on its own Q4 release and 10-K:**
+
+  | Year | As reported (then restated) | GE's Adjusted EPS | Why it is out |
+  |---|---|---|---|
+  | 2017 | $(0.68), then $(0.99), $(1.00) | $1.05 on the 2017 basis, $1.00 from January 2019 | a loss: insurance reserves, impairments, tax reform |
+  | 2018 | $(2.43), then $(2.47) | $0.65, then $0.57 | a loss: $22.1 billion of goodwill impairments |
+  | 2019 | $(0.01) | $0.65 | a loss: goodwill, the insurance test |
+  | 2020 | $0.59 | $0.01 | net gains on businesses sold of $1.30 a share, above all BioPharma; a loss without the one-offs (the mirror rule, AVGO FY2018) |
+
+  - A loss year stays in only on a company figure without its one-offs. **Adjusted EPS is not that figure:** it also leaves out non-operating benefit costs, $0.18 to $0.26 a share every year. The section read "operating EPS" and "Industrial operating + Verticals"
+    the same way in 2009-2017, and BA 2019, BMY 2020 and BASF 2020 follow the same reading. No filing prints the year without its one-offs alone.
+  - 2015 stays out in every vintage ($0.17, $0.15, $(0.13)). 2016 stays in: $1.8 billion of gains and $3.6 billion of pre-tax restructuring do not come near half of it.
+  - **So 2016 is current-year EPS on all 209 dates:** $1.00, $0.85 from 2018-04-16, $0.74 from 2020-02-25, $5.92 after the reverse split. This is **the call that matters most here** (below).
+- **Usable years, of ten:** 9 to 2018-01-19, 8 from 2018-01-25, 7 from 2019-02-01, 6 from 2020-01-30, 5 from 2021-01-27 (2011-2014 and 2016). Method r2 needs one, so no date is refused and there is no gate file.
+- **Vintages:**
+
+  | From | Filing | EPS |
+  |---|---|---|
+  | 2018-02-26 | FY2017 10-K | 2013 $0.74, 2014 $0.94, 2016 $1.00 |
+  | 2018-04-16 | 8-K of April 13: the new revenue standard (ASC 606), pension presentation, LIFO to FIFO | 2016 $0.85 |
+  | 2019-02-27 | FY2018 10-K | 2014 $0.93, 2016 $0.85 |
+  | 2020-02-25 | FY2019 10-K, without Baker Hughes | 2016 $0.74 |
+  | 2021-02-12 | FY2020 10-K | no new usable figure |
+
+  - The FY2020 10-K has no five-year table, so its statement of earnings supplies 2018-2020 (the Item 6 rule). The Q4 2019 release prints 2018 without Baker Hughes: its revenues enter at once (`restates` on an excluded year).
+  - Seams stay as published: revenues step down 14% in 2011 (GE Capital's businesses) and 19% in 2015 (Baker Hughes). GECAS left from the Q1 2021 release; no filing of the range restates a full year without it. The fall from $1.19 (2010) to $0.76 (2011)
+    is a seam too, and sets BEAR from 2019-02-01 to 2021-01-22, after 2008 has left (6 classes).
+- **EPS ranges are for Adjusted EPS alone, shown and not used** (`eps_other`): $1.00-1.07 for 2018 (FY2017 10-K), $0.55-0.65 for 2019 (from the Q2 release), $0.50-0.60 for 2020, $0.15-0.25 for 2021, then $1.80-2.10 on the new shares.
+  GE gives no equivalent GAAP range. The range for 2020 ends with the 8-K of 2020-04-09 (`withdrawn`, the BA 2019 rule). The first range for 2019 ($0.50-0.60, March 2019) is in no filing before July; the Q1 release says only "2019 guidance remains unchanged".
+  No filing of late 2018 takes back the $1.00-1.07.
+- **BASE growth** is the latest quarter's revenue growth as reported, both years on the release's basis. No filing guides total revenues.
+- **Margin words** for the industrial segments' adjusted margin are shown (`margin_words`), no step.
+- **Q2 and Q3 2021:** the releases no longer hold the statement of earnings. The 10-Q of the same morning does (`detail_source`), with GE Industrial and GE Capital in their own table.
+- **The year-ago quarters move** by up to 21% of revenues when Baker Hughes leaves (Q3 2019) and 56% of the financial side when GECAS does (Q1 2021), in both years of a release.
+- **Wabtec (2019-02-26).** GE distributed its transportation business: 0.005371 of a Wabtec share for each GE share. Yahoo books 104:100. By the DIS, PFE and HON rule that is a distribution, no split: it is undone for the days before, and the drop stays in the series (7 classes if left in). Its 4.0% fits the closes of 2019-02-25: 0.005371 of $78.06 is $0.42 against GE's $10.82. Scoring needs no correction.
+- **The 1-for-8 reverse split** counts from 2021-08-02 (8-K of 2021-06-21). Models before it print the share as traded. From 2021-08-06 the builder converts every figure printed before it (EPS and dividends times 8, shares over 8); quoted words keep the
+  printed figure and say so.
+- **Dividends,** each from the first GE filing with the figure: $0.12 (Q4 2017 release), $0.01 (Q3 2018 10-Q, 2018-10-30, from the day the plan was public, as in 2009), $0.08 after the reverse split. **No filing of late 2017 states the cut of November 2017:** every filing between
+  2017-10-20 and 2018-01-24 was listed again (an 8-K and a prospectus on notes a week before it, an 8-K on an officer after it), so the earlier range stands.
+- **Other events.** The 8-K of 2018-01-16 announces a $6.2 billion after-tax insurance charge for Q4 2017: words, no range (0 classes). Baker Hughes left control on 2019-09-16 (header from 2019-09-20). The plans of June 2018, the BioPharma agreement and closing, the GECAS agreement and the plan of
+  2021-11-09 for three companies change no figure; the first and the last are quoted. **Adds nothing:** the debt, tender, auditor, officer and bylaw 8-Ks, the pro forma 8-Ks, the segment cash flows of 2019-03-14.
+- **Kind DURABLE, risk 2.** From FY2018 the 10-Ks also speak of "secular and cyclical pressures in our Power business". That is one segment, so the section's rule holds (label only).
+- **Themes, all read and out of scope.** ENERGY_TRANSITION is scoped to reserves and refining. The FY2017 and FY2018 10-Ks do name "reduced demand in our Power business as a result of increased market penetration by renewables", and the FY2020 10-K decarbonization, but of turbines GE sells, beside its own
+  wind turbines (the BKR and CAT reading). EV (from 2020-01-01) and CRYPTO (2020-10-21): no 10-K uses the words. No later name joins the anachronism list: GE Vernova, GE Aerospace and GE HealthCare Technologies are in it.
+
+**Results: CHEAP 201, RICH 5, FAIR 3. BUY 191, ACCUMULATE 17, WATCHLIST 1.** The robustness variants agree on 164 dates.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median | Against the EPP floor | BASE | Ratio B | Classes |
+|---|---|---|---|---|---|---|---|---|---|
+| 2018-01-05 to 01-19 (3) | Q3 2017 | $1.00 | $16-19 | 16.3-18.8x (26-32) | 24.7x | -10% to +4% | +15.7% | 0.54 to 0.73 | 3 CHEAP |
+| 2018-01-25 to 04-13 (12) | Q4 2017 | $1.00 | $13-16 | 13.1-16.2x (11-29) | 24.4x | -31% to -15% | -3.4% | 0.65 to 1.13 | 12 CHEAP |
+| 2018-04-20 to 07-13 (13) | Q1 2018 | $0.85 | $13-15 | 15.4-17.6x (25-36) | 24.4x | -19% to -7% | +8.3% | 0.57 to 0.78 | 13 CHEAP |
+| 2018-07-20 to 10-26 (15) | Q2 2018 | $0.85 | $11-13 | 13.3-15.5x (11-27) | 24.4x | -30% to -18% | +5.2% | 0.46 to 0.66 | 15 CHEAP |
+| 2018-10-31 to 2019-01-25 (13) | Q3 2018 | $0.85 | $7-10 | 8.2-11.9x (0-6) | 24.4x | -57% to -38% | -1.9% | 0.18 to 0.44 | 13 CHEAP |
+| 2019-02-01 to 04-26 (13) | Q4 2018 | $0.85 | $9-10 | 10.6-12.1x (1-6) | 25.8x | -47% to -40% | +7.5% | 0.18 to 0.25 | 13 CHEAP |
+| 2019-05-01 to 07-26 (13) | Q1 2019 | $0.85 | $9-11 | 11.1-12.4x (2-9) | 25.8x | -44% to -38% | +0.4% | 0.25 to 0.39 | 13 CHEAP |
+| 2019-08-01 to 10-25 (13) | Q2 2019 | $0.85 | $8-10 | 9.4-11.9x (0-5) | 25.8x | -53% to -41% | +1.1% | 0.21 to 0.36 | 13 CHEAP |
+| 2019-10-31 to 2020-01-24 (13) | Q3 2019 | $0.85 | $10-12 | 11.7-14.1x (7-24) | 25.8x | -41% to -30% | +2.1% | 0.33 to 0.50 | 13 CHEAP |
+| 2020-01-30 to 02-21 (4) | Q4 2019 | $0.85 | $12-13 | 14.4-15.1x (12-14) | 27.2x | -34% to -31% | +1.3% | 0.46 to 0.52 | 4 CHEAP |
+| 2020-02-28 to 04-24 (9) | Q4 2019 | $0.74 | $6-11 | 8.5-14.7x (0-11) | 27.2x | -62% to -33% | +1.3% | 0.13 to 0.52 | 9 CHEAP |
+| 2020-04-30 to 07-24 (13) | Q1 2020 | $0.74 | $5-8 | 7.4-10.6x (0-4) | 27.2x | -66% to -52% | -5.3% | 0.10 to 0.30 | 13 CHEAP |
+| 2020-07-30 to 10-23 (13) | Q2 2020 | $0.74 | $6-8 | 8.0-10.3x (0-10) | 27.2x | -64% to -53% | -21.9% | 0.14 to 0.37 | 13 CHEAP |
+| 2020-10-29 to 2021-01-22 (13) | Q3 2020 | $0.74 | $7-11 | 10.0-15.3x (10-15) | 27.2x | -55% to -30% | -14.6% | 0.35 to 0.96 | 5 CHEAP, 5 RICH, 3 FAIR |
+| 2021-01-27 to 04-23 (13) | Q4 2020 | $0.74 | $11-14 | 15.4-18.4x (1-5) | 28.0x | -33% to -20% | -14.2% | -0.21 to 0.06 | 13 CHEAP |
+| 2021-04-28 to 07-23 (13) | Q1 2021 | $0.74 | $13-14 | 17.0-19.0x (3-8) | 28.0x | -26% to -17% | -10.0% | 0.02 to 0.21 | 13 CHEAP |
+| 2021-07-28 (1) | Q2 2021 | $0.74 | $13-13 | 17.7-17.7x (6-6) | 28.0x | -23% | +11.0% | 0.13 | 1 CHEAP |
+| 2021-08-06 to 10-22 (12) | Q2 2021 | $5.92 | $100-106 | 16.9-17.9x (3-10) | 28.0x | -26% to -22% | +11.0% | 0.09 to 0.15 | 12 CHEAP |
+| 2021-10-27 to 12-31 (10) | Q3 2021 | $5.92 | $91-109 | 15.4-18.4x (2-16) | 28.0x | -36% to -20% | +1.7% | 0.06 to 0.25 | 10 CHEAP |
+
+- CHEAP here means cheap on 2016's earnings, against multiples of 2011-2014 and 2016 that the market paid for businesses since sold. From 2017 to 2020 GE earned less than that or lost money. The class cannot see it: the losses leave the history, and with them the evidence.
+- The RICH and FAIR dates of the winter of 2020-21 come from BASE at -14.6% on a price that had risen by half since October. They end when 2020 leaves the window and the P/E bands move up.
+- From 2021-01-27 the worst year in the history is only -9.8%, so BEAR sits near the price and ratio B is close to zero.
+
+How far each call moves the classes (`sens_ge_2018.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| 2017-2019 at Adjusted EPS less the benefit costs it leaves out ($0.82, $0.40, $0.39) | 135 (toward RICH) | 163 |
+| a three-year P/E window / a five-year one | 104 / 18, nearly all toward RICH, from 2019-10 | 120 / 32 |
+| 2017-2019 at Adjusted EPS and its ranges as current-year EPS; the same with 2020 at $0.01 | 72 each (toward RICH), 2019-11-08 to 2021-12-31 | 87 each |
+| the last four quarters' EPS where it is a profit | 57 (toward RICH) | 61 |
+| the ranges for Adjusted EPS as current-year EPS, history unchanged | 53 (toward RICH), 2020-01-30 to 2021-12-31 | 69 |
+| 2017-2019 in the history at Adjusted EPS, no range used | 42 (toward RICH) | 84 |
+| 2020 in the history at $0.59 | 28 (toward RICH), 2021 | 32 |
+| BASE on the last full year's revenue growth / flat | 13 / 10 | 31 / 32 |
+| 2016 at $1.00 throughout; no change in the share count | 8 each | 10; 9 |
+| Yahoo's Wabtec factor left in the prices | 7 | 0 |
+| BEAR without the seam of 2011; without it and the fall of 2009 | 6 each | 9; 18 |
+| the 8-K of April 13, 2018 not a vintage; $0.12 a quarter kept to January 2019 | 0 each | 1; 0 |
+| every data signal at BEAR / at XBULL | 12 / 8 | 0 / 0 |
+
+**Validation.** `retro_tool run` passes on all 209 dates with no warning. Verbatim 1716/1716. The generator asserts that segments add to their totals, that printed growth fits the figures, that each Q4 release's year equals the 10-K's, that the April 2018 8-K equals the FY2018 10-K for
+2016 and 2017, and that the 10-Ks hold the words the readings rest on. Controls: 87, none changes an earlier date, none inert. `leak_scan --show 9999`: 0 hits in 103,260 pairs. `forward_refs`: 1, GE's own words on a spin-off "in early 2023". `selftext`: 5 misses, the words "The FY".
+Models of each vintage were read by eye.
+
+**Firewall** (one cutoff at a time, before any outcome). At all 34 cutoffs 0 files changed and 0 models hold planted text: 2018-01-01, 01-17, 01-24, 02-26, 04-16, 04-20, 06-26, 07-20, 10-30; 2019-01-31, 02-26, 02-27, 04-30, 07-31, 09-20, 10-30; 2020-01-01, 01-29, 02-25, 04-09, 04-29,
+07-29, 10-21, 10-28; 2021-01-26, 02-12, 04-27, 06-21, 07-27, 08-02, 10-26, 11-05, 11-09; 2022-01-01 (522 to 731 models before each). GE's planted facts now include a later withdrawal and words for EV and CRYPTO.
+
+**Judgement calls that could carry hindsight.** The session knew the course of the stock, the pandemic, and that GE recovered after this range.
+- Adjusted EPS not used for the loss years or the current year (72 classes together). Both the section's rule and the precedents say so, and the builder knew the result would be CHEAP through a fall in 2018 and a recovery in 2021.
+- No refusal, although one year's earnings carry four years. Method r2 sets no limit on the age of an anchor.
+- 2020 excluded by the mirror test (28).
+- As-reported growth with sales and purchases of businesses in it (10 with BASE flat).
+- DURABLE beside "cyclical pressures in our Power business", and ENERGY_TRANSITION out of scope for a maker of gas and steam turbines (label only).
+
+**For the next range (2022-2026).** Write `gen_ge_2022.py` on top of `gen_ge_2018.py`. Start with the Q4 2021 release (2022-01-25, before the open) and the FY2021 10-K (2022-02-11, accepted 08:33 ET, a Friday), then move `STOP`. Test 2021 first, and test each excluded year again: a later release or 10-K that
+restates one to a usable profit brings it back from its day. The statement of earnings may lose its GE Capital column, on which one signal rests. `on_basis` refuses a Q4 print across a split. `YAHOO_FACTORS` holds two more factors (2023-01-04, 2024-04-02): spin-offs that need `distributions`. GENAI and
+GLP1 need readings, and the company's name may change (`company_names` has no encoding).
 
 <!-- end of GE -->
 
