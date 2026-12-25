@@ -116351,7 +116351,9 @@ The ten-year window is method r2 as written, and it carries the result: on a sho
 on net sales, cost, pre-tax earnings, tax, shares and reported EPS. `retro_tool run` passes on all 209 without a warning. Controls: 68, all live, none changes an earlier date. `leak_scan`: 0 hits in 71,950 pairs, positive
 control 209 of 209. `forward_refs`: 5, all a guided year inside a quotation of its own release. `selftext`: 0 misses in 483 tokens. One model of each vintage and of each extension was read by eye.
 
-**Firewall:** pending.
+**Firewall** (after the build and this section were committed and pushed, before any outcome; one cutoff at a time, `python3 retro/tools/firewall.py CUTOFF MDT`): at all 24 cutoffs 0 files
+changed and 0 models hold planted text. The cutoffs are 2010-01-04, the 21 source dates of the range, 2012-10-30 (CLOUD) and 2014-01-01, with 105 to 314 models before them. The planted vintage now also
+carries a planted cloud reading.
 
 **Regression.** Shared files gain only one planted field in MDT's firewall block; no shared code changes.
 
