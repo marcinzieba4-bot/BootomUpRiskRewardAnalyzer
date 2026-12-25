@@ -126514,7 +126514,7 @@ may pass again from that filing. Look for a yearly goal in numbers: the builder 
 
 <!-- end of STT -->
 
-## TJX (The TJX Companies, Inc.): the two-hundred-and-second ticker, in staging, 2008-2009
+## TJX (The TJX Companies, Inc.): the two-hundred-and-second ticker, in staging, 2008-2013
 
 The TJX series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/TJX.json`), generator (`retro/generators/tjx/gen_tjx.py`), builder
 (`retro/build_tjx.py`, HD's with TJX's calendar) and engine (`retro/templates/tjx_engine.py.tmpl`, the LOW signal layout). The method is still r2. No fact, parameter, outcome or
@@ -126646,6 +126646,113 @@ Judgement calls that could carry hindsight:
 January (`fiscal_year_end` in the builder), whether the Q4 release restates fiscal 2009, and whether adjusted figures again mix one-offs with currency effects. The Q4 FY10 quarter has 13 weeks against 14. Append
 prints, guides, dividends and vintages in a second generator that loads this sheet. A change of the share basis needs a `splits` record. The builder has no encoding yet for events; `withdrawn` and the margin guide
 are carried over from HD, unused.
+
+### TJX 2010-2013: a chain closed, a two-for-one split, a new year-end rule, a 53-week year
+
+The first later range. Everything not named here follows the 2008-2009 rules above.
+
+```bash
+python3 -I retro/generators/tjx/gen_tjx_2010.py --filings <dir> --check     # the docstring lists the downloads; earlier facts must hash to the 2008-2009 sheet
+python3 retro/build_tjx.py --weekly 2010-01-04 2013-12-31                   # 209 dates, 2010-01-08 .. 2013-12-31, none refused
+python3 retro/generators/tjx/controls_tjx.py 2010-01-04 2013-12-31
+python3 retro/generators/tjx/sens_tjx_2010.py <scratch>
+```
+
+`gen_tjx.py --check` compares with the sheet on disk and so reports DIFFERS since this range was appended; `--out <file>` still writes the 2008-2009 sheet, sha256 `85e6ff2b...`.
+
+Read: the FY2010 to FY2013 10-Ks, the 16 earnings releases and every other 8-K of the range by item and text; the 10-Qs were searched for outlook words, one-offs and themes. No filing accepted after 2013-12-31
+was opened. 576 strings pass `verbatim.py`. Yahoo matches all 32 quarterly high and low readings of the four 10-Ks within two cents, each on its own share basis. Decided on 2026-12-25, before any
+outcome of these dates was computed:
+
+- **Fiscal calendar.** The FY2010 10-K says the company changed its bylaws in fiscal 2010: the year ends "on the Saturday nearest to the last day of January", no longer on the last Saturday. The two rules part first in
+  fiscal 2013, which ended 2013-02-02 with 53 weeks. `fiscal_year_end` follows.
+- **Release timing.** Fourteen of the 16 earnings 8-Ks were accepted during the session (09:32 to 10:34 ET), two before the open. The weekly rule takes the next day for all. The 10-Ks count from 2010-03-30,
+  2011-03-30, 2012-03-28 and 2013-04-02; those of 2011 and 2012 came after the close.
+- **The split.** Two for one, announced in an 8-K accepted on 2012-01-05 after the close (so 2012-01-06), first traded on the new basis on 2012-02-03. The sheet's first `splits` record, by the UNP and NKE rule: from
+  2012-02-03 every per-share fact published before is halved, and no model before that day mentions the split. In the FY2012 and FY2013 vintages 2003-2007 and the adjusted 2008 and 2009 come from
+  filings before the split (`eps_published`).
+- **EPS without one-offs, where the company gives the figure:**
+
+  | Fiscal year | Used | Reported | Left out |
+  |---|---|---|---|
+  | 2010 | $2.84 | $2.84 | nothing |
+  | 2011 | $3.49, then $1.75 | $3.30, $1.65 | the A.J. Wright segment in Q4 (closing costs and its losses), the intrusion provision's reduction |
+  | 2012 | $1.99 | $1.93 | the end of the A.J. Wright closing, the conversion of its stores |
+  | 2013 | $2.55 | $2.55 | nothing |
+
+  - Fiscal 2009 stays at $2.01 and fiscal 2008 at $1.93. The Q4 FY10 release also gives $1.92 for 2009, and the Q4 FY13 release $2.47 for 2013: both remove the 53rd week, which is no one-off.
+  - No 10-K or Q4 release of the range restates a year (asserted, but for the split and its rounding). No year is a loss, distorted or excluded.
+- **A.J. Wright.** The closing enters with the 8-K of 2010-12-14, as words: the company's range without one-offs ($3.33-3.38) stands, and the note says the closing takes $0.27-0.30. It was not treated as a discontinued
+  operation, so its sales stay in the history and in the growth rates. Net sales growth is the reported figure in Q4 FY11 to Q1 FY13, with the closed stores in the year-ago quarter.
+- **Margins** come from the release's own table without the closing in Q4 FY11 and Q1 FY12, and for the year-ago quarter in Q4 FY12 and Q1 FY13 (the HD rule). They leave out the closed chain's net sales too.
+- **Guides are EPS ranges.** The range without one-offs is used where the release gives one:
+
+  | Fiscal year | EPS, by release | Basis |
+  |---|---|---|
+  | 2011 | $3.06-3.20, 3.21-3.32, 3.27-3.37, 3.33-3.38 | the last two without the intrusion provision's reduction |
+  | 2012 | $3.78-3.93, 3.81-3.93, 3.89-3.97, 3.93-3.97 | without the A.J. Wright closing and conversions |
+  | 2013 | $2.21-2.31, 2.27-2.37, 2.39-2.45, 2.45-2.48 | after the split; includes about $0.07 from the 53rd week |
+  | 2014 | $2.66-2.78, 2.70-2.78, 2.74-2.80, 2.80-2.83 | the last without a tax benefit of $0.11 |
+
+  Total sales and margins are never guided in numbers, so BASE and the growth factor still take the latest quarter's net sales growth.
+- **The extra week.** Q4 FY10 has 13 weeks against 14 (+10.4%) and Q4 FY13 14 against 13 (+15.1%). No filing gives the quarter's growth on equal weeks, so both stay as reported (the 2008-2009 rule). The +15.1% carries BASE
+  from 2013-02-28 to 2013-05-17.
+- **The stock-option seam** leaves the history with the Q4 FY11 release. BEAR is -2.2%/yr until 2011-02-18 and flat from 2011-02-24, because no year in the history has lower EPS than the one before.
+- **Left in:** charges the company names without a figure excluding them: $0.02 in Q4 FY12, $0.03 in Q3 FY13.
+- **Dividends** change with the first release that shows the new rate as declared: $0.15 a quarter (2010-05-18), $0.19 (2011-05-17), $0.095 after the split (2012-02-22), $0.115 (2012-05-15), $0.145 (2013-05-21).
+  The February releases only announce an intention.
+- **Themes.** CLOUD goes live on 2012-10-30. The FY2013 10-K names "cloud computing technologies" once, among service providers its own systems depend on: no threat to an off-price retailer, so nothing is recorded.
+  ECOMMERCE is not live before 2015. The 10-Ks name rivals that sell "over the internet", and TJX bought an online off-price retailer in December 2012; no model draws on it. DURABLE, risk 2, unchanged.
+- **Known gaps.** The company also changed its ranges in monthly sales releases, which it did not file (the August 2012 release raises "by $.01" a range no filing carries). The purchase of Sierra Trading Post (2012-12-21, about $200 million)
+  has no 8-K either: it enters with the Q4 FY13 release, inside Marmaxx.
+- **Adds nothing:** trading plans, director, officer, voting and savings-plan 8-Ks, and the note offering of May 2013.
+- **Anachronism list:** no new term.
+
+**Checks.** `run` passes on 209 of 209 dates (warnings: the current or next fiscal year's label). The 105 earlier models rebuild byte for byte. `leak_scan --show 9999`: 29 hits, all chance or arithmetic: $26.62 is
+a 52-week low that equals a later gross margin (5), and three share counts are the old ones doubled by the split, which the next 10-K then prints (24). `forward_refs`: 17, sixteen fiscal-year labels of the releases' own repurchase plans
+and the split's effective date in its record. `selftext`: 3, sums computed here. Controls: 80 altered facts, none changes an earlier date; 79 change the first weekly date on or after
+publication and the split's ratio acts from its first trading day, as it must. Firewall: 0 files changed at 26 cutoffs: 2010-01-04, each source date of the range (16 releases, four 10-Ks,
+the closing and split 8-Ks), 2012-02-03 (the split's first day), 2012-10-30 (CLOUD) and 2014-01-01.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 133, FAIR 40, RICH 36; BUY 123, ACCUMULATE 27, WATCHLIST 43, AVOID 16.** Every date to 2012-01-27 is CHEAP and BUY. 2012 changes class often, with none of its 52 dates robust. All dates from 2013-09-06 are RICH.
+- **The class falls from CHEAP to RICH on 2012-02-03, the split's first day.** The split is not the cause: without rounding scenario prices to whole dollars the class is the same. The price rose 2.5% that week and the adjusted gap moved from
+  -0.42 to -0.54, across both class limits (-0.45 and -0.50).
+- **The multiple** runs from 12.4x (2010-09-10) to 22.9x (2013-11-15), the 9th to 100th percentile of its own ten years. The EPP floor is 13x throughout; the price is below it on 18 dates between 2010-07-02 and 2011-06-24.
+- **BASE growth** is between +8.0%/yr and +19.1%/yr. Buyback gives about 4 points of it.
+- **All robustness variants agree** on 101 of 209 dates: all 52 in 2010, 34 in 2011, none in 2012, 15 in 2013.
+
+How far each call moves the classes (209 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| every data signal at its BEAR value | 121 | 0 |
+| a five-year P/E window | 88 (31 CHEAP to RICH, 19 CHEAP to FAIR, 38 FAIR to RICH) | 111 |
+| every data signal at its XBULL value | 45 | 0 |
+| fiscal 2013 without the 53rd week (guides less $0.07, then $2.47) | 17 (all less cheap) | 31 |
+| fiscal 2005 and 2006 at the older adjusted $1.25 and $1.29 | 16 (all cheaper) | 15 |
+| the A.J. Wright closing and conversion costs left in | 14 | 14 |
+| the comparable store sales outlook as forward growth | 11 (all less cheap) | 3 |
+| net sales growth without A.J. Wright in both years | 7 (all cheaper) | 0 |
+| EPP floor at the 10th-percentile P/E | 6 | 0 |
+| reported EPS throughout | 5 | 18 |
+| the 14-week quarters at 13/14 of their sales | 4 (all less cheap, 2013-04-12 to 2013-05-17) | 3 |
+| quarterly margins as reported | 1 | 0 |
+| scenario prices not rounded | 0 | 5 |
+| fiscal 2008 and 2009 at reported EPS | 0 | 2 |
+| the 2002 seam left out | 0 | 0 |
+| the 2014 guide with the tax benefit | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the closing of A.J. Wright as a one-off, its operating losses in the closing quarters included (the company's own figures);
+- the 53rd week left in fiscal 2013's EPS and in Q4 FY13's sales growth: it makes 17 and 4 dates cheaper than they would be without it;
+- fiscal 2005 and 2006 at reported EPS, kept from the range before: the older adjusted figures would make 16 dates cheaper;
+- the frozen ten-year window, whose low multiples of 2008-2010 a shorter window would weigh more;
+- DURABLE and no reading of online competition before 2015 (the class label only).
+
+**For the next range (2014-2017).** Start with the week of 2014-01-06 and the Q4 FY14 release. Load this sheet in a third generator. Fiscal 2014 has 52 weeks against 53: check whether the release gives growth on equal weeks. Fiscal 2014's
+tax benefit needs the company's figure for the full year. ECOMMERCE goes live on 2015-01-01, and the builder refuses events until an encoding is decided. The split record stays; later releases are on the new basis. From the
+FY2014 10-K the vintage starts at 2005 and still takes 2005-2009 from older filings, most of them before the split (`eps_published`, `shares_published`).
 
 <!-- end of TJX -->
 

@@ -9,7 +9,8 @@ off-price-retail signals in the LOW layout (retro/templates/tjx_engine.py.tmpl).
      of the share basis), so the close is the close as traded,
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
-TJX's fiscal year ends on the last Saturday in January and carries the name of the calendar year it ends in (fiscal 2008 ended 2008-01-26).
+TJX's fiscal year ends on the last Saturday in January, from fiscal 2010 on the Saturday nearest to its last day, and carries the name of the
+calendar year it ends in (fiscal 2008 ended 2008-01-26, fiscal 2013 on 2013-02-02).
 The method r2 inputs map as follows (retro/README.md, "TJX"):
   - current-FY EPS: the fiscal-year EPS guide from continuing operations, without one-offs where the company gives the range that way (a range
     that also removes currency effects is not used). No range for the year: the last full year's EPS stands,
@@ -25,8 +26,13 @@ the first trading day after it.
 
 Output goes to staging/retrospective/TJX until the series is added to the archive (--out archive/retrospective/TJX).
 
+A quarter for which the release gives margins without the one-offs in a table of its own takes both margins from that table; net sales growth
+stays as reported. A stock split ('splits', the UNP and NKE rule) restates every per-share fact from its first trading day on the new basis, and
+no model before that day mentions it.
+
 Usage
   python3 retro/build_tjx.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_tjx.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_tjx.py 2008-02-21
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TJX/<AS_OF>
 """
@@ -55,9 +61,11 @@ RULE_T_KEYS = {"comps": (1, False), "gross_margin": (10, False), "revenue": (1, 
 
 
 def fiscal_year_end(n):
-    """TJX's fiscal year n ends on the last Saturday in January of n."""
+    """TJX's fiscal year n ends on the last Saturday in January of n; from fiscal 2010 (the FY2010 10-K's bylaw change) on the Saturday
+    nearest to the last day of January. The two part first in fiscal 2013: 2013-02-02."""
     d = dt.date(n, 1, 31)
-    return d - dt.timedelta(days=(d.weekday() - 5) % 7)
+    back = d - dt.timedelta(days=(d.weekday() - 5) % 7)
+    return back + dt.timedelta(days=7) if n >= 2010 and (d - back).days > 3 else back
 
 
 def fiscal_year(day):
@@ -124,8 +132,13 @@ def check_print(p):
     r = p["raw"]
     for k, o in ((0, "op_k"), (1, "op_prior_k")):  # pre-tax income, net interest, the computer intrusion provision and an impairment set apart
         assert abs(r["pretax_k"][k] + r["interest_k"][k] + r["intrusion_k"][k] + r["impairment_k"][k] - r[o]) < 1e-6, (p["quarter"], o)
-    m, m0 = (1 - r["cogs_k"] / r["rev_k"]) * 100, (1 - r["cogs_prior_k"] / r["rev_prior_k"]) * 100
-    o, o0 = r["op_k"] / r["rev_k"] * 100, r["op_prior_k"] / r["rev_prior_k"] * 100
+    # a quarter with the release's own table without the one-offs takes its margins from there (net sales too), in millions
+    b = [{"rev": r["rev_k"], "cogs": r["cogs_k"], "op": r["op_k"]}, {"rev": r["rev_prior_k"], "cogs": r["cogs_prior_k"], "op": r["op_prior_k"]}]
+    for k, key in enumerate(("adjusted_m", "adjusted_m_prior")):
+        if key in r:
+            b[k] = {"rev": r[key]["net_sales"], "cogs": r[key]["cost_of_sales"], "op": r[key]["pretax"] + r[key]["interest"]}
+    m, m0 = ((1 - x["cogs"] / x["rev"]) * 100 for x in b)
+    o, o0 = (x["op"] / x["rev"] * 100 for x in b)
     sp = round((r["rev_k"] / r["rev_prior_k"] - 1) * 100, 1)
     want = {"sales_b": round(r["rev_k"] / 1e6, 3), "sales_pct": sp, "gross_margin": round(m, 2), "gross_margin_bp": round((m - m0) * 100, 1),
             "op_margin": round(o, 2), "op_margin_bp": round((o - o0) * 100, 1), "diluted_shares_m": r["diluted_shares_m"]}
@@ -154,7 +167,14 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
+    before_split = lambda pub: any(pub < s["effective"] <= as_of for s in facts.get("splits", []))
     facts, split_ids = on_basis(facts, as_of)
+    for d in facts["dividends"]:                   # the note quotes the filing's own dollars
+        if before_split(d["published"]):
+            d["note"] += "; before the split"
+    for p in facts["prints"]:
+        if before_split(p["published"]) and "eps_note" in p:
+            p["eps_note"] += " (before the split)"
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")

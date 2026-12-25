@@ -3,9 +3,11 @@
 model dated before its publication changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
     python3 retro/generators/tjx/controls_tjx.py                              # facts of 2007-2009
+    python3 retro/generators/tjx/controls_tjx.py 2010-01-04 2013-12-31        # the range 2010-2013
 
 A print's control alters its comparable store sales and its quarter EPS (build_tjx.py's check_print re-derives every rate from the raw
-figures), a Q4 print's also its full-year revenue and its restated prior year; a vintage's its last year's EPS; a guide's its figure, its words and its next-quarter range; a dividend's its rate.
+figures), a Q4 print's also its full-year revenue and its restated prior year; a vintage's its last year's EPS; a guide's its figure, its words and its next-quarter range; a dividend's its rate; a split's its ratio
+(it acts from the split's first trading day, not from its announcement).
 """
 import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -61,6 +63,9 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         C.append((f"dividend record of {d['published']} (${d['quarterly']} a quarter)", d["published"],
                   lambda f, i=i: f["dividends"][i].update(quarterly=f["dividends"][i]["quarterly"] + 0.01)))
+for i, x in enumerate(facts0.get("splits", [])):
+    if inside(x):
+        C.append((f"split effective {x['effective']}, its ratio", x["published"], lambda f, i=i: f["splits"][i].update(ratio=3)))
 base = build_all(facts0)
 
 

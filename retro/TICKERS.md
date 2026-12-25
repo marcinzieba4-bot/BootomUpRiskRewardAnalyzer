@@ -6719,6 +6719,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   1998-2007. BEAR rests on the stock option expense seam at 2002. Inventory growth is n/r from Q3 FY09 to Q2 FY10 (Bob's Stores sold). DURABLE; no theme in scope; five later names join the anachronism list.
   CHEAP 86, FAIR 6, RICH 13: a five-year window moves 16 classes, reported EPS 10. Outcomes, SERIES.md and FINDINGS.md are hindsight. Any TJX profile or report in the repository is a 2026 analysis, never an
   input (retro/README.md, "TJX").
+  2010-2013: 209 dates (2010-01-08 to 2013-12-31, none refused; `gen_tjx_2010.py`, `sens_tjx_2010.py`). The year ends on the Saturday nearest to 31 January from fiscal 2010 (fiscal 2013: 2013-02-02, 53 weeks). Two-for-one
+  split, first `splits` record: announced 2012-01-06, effective 2012-02-03. EPS and quarterly margins leave out the closing of A.J. Wright: 2011 $3.49 ($3.30), 2012 $1.99 ($1.93). The 53rd week stays in (2013 $2.55).
+  Guides are EPS ranges without one-offs; Q4 FY13's +15.1% on 14 weeks stands as reported. BEAR is flat from 2011-02-24. CHEAP 133, FAIR 40, RICH 36: a five-year window moves 88 classes, the 53rd week 17.
 <!-- TJX notes end -->
 <!-- ALL notes start -->
   ALL (The Allstate Corporation, NYSE: ALL, CIK 899051), the two-hundred-and-third ticker, sits in `staging/retrospective/ALL` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
