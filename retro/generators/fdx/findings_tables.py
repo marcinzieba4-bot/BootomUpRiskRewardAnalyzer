@@ -24,10 +24,10 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
         continue
     o = json.load(open(os.path.join(d, "outcome.json")))
     m = open(os.path.join(d, "model.py"), encoding="utf-8").read()
-    fye = re.search(r"^FY_E, FY_E_S, FY_H, FY_PREV = '(FY\d{4}E)'", m, re.M).group(1)
+    fye = re.search(r"^FY_E, FY_E_S, FY_H, FY_PREV = '([FC]Y\d{4}E)'", m, re.M).group(1)
     e_now = float(re.search(r"^EPP_TODAY_EPS\s+= ([\d.]+)", m, re.M).group(1))
     fy = f"{fye[:2]}{fye[4:]} ${e_now:.3g}"
-    lq = re.search(r"LATEST\s+= \{'quarter': '(Q\d FY\d\d)'", m).group(1)
+    lq = re.search(r"LATEST\s+= \{'quarter': '(Q\d (?:FY\d\d|\d{4}))'", m).group(1)
     h2, h3 = o["horizons"].get("2y"), o["horizons"].get("3y")
     if not h2 or o.get("within_2y") is None or o.get("call_check_2y") is None:
         pending.append(a["as_of"])
