@@ -3383,6 +3383,16 @@
     "note": "a maker of generic injectable drugs that Baxter bought; first in a filing under CIK 10456 in the 8-K of 2017-02-01 (ex.99.1), EDGAR full-text search; no model of another ticker holds it (BAX 2014-2017)"
    },
    {
+    "term": "Cheetah Medical",
+    "first_seen": "2019-10-24",
+    "note": "a maker of patient monitors that Baxter bought; the name is older than the deal; first in a filing under CIK 10456 in the 8-K of 2019-10-24 (ex.99.1), EDGAR full-text search; no fact sheet, builder, template or generator of another ticker holds it (BAX 2018-2021)"
+   },
+   {
+    "term": "Seprafilm",
+    "first_seen": "2020-01-13",
+    "note": "a surgical film that Baxter bought from Sanofi; the name is older than the deal; first in a filing under CIK 10456 in the 8-K of 2020-01-13 (ex.99.1), EDGAR full-text search; no fact sheet, builder, template or generator of another ticker holds it (BAX 2018-2021)"
+   },
+   {
     "term": "Livalo",
     "first_seen": "2010-01-28",
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 8-K of 2010-01-28 (ex.99), EDGAR full-text search"

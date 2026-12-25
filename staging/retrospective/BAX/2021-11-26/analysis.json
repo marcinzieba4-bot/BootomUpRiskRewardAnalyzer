@@ -1,0 +1,304 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BAX",
+ "company": "Baxter International Inc.",
+ "as_of": "2021-11-26",
+ "price_date": "2021-11-26",
+ "price": 76.29,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); healthcare product signals with Baxter's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Baxter International Inc., through its subsidiaries, provides a broad portfolio of essential healthcare products, including acute and chronic dialysis therapies; sterile intravenous (IV) solutions; infusion systems and devices; parenteral nutrition therapies; inhaled anesthetics; generic injectable pharmaceuticals; and surgical hemostat and sealant products' (BX83); the risk factors name pricing: 'If reimbursement or other payment for our current or future products is reduced or modified in the United States or in foreign countries'; the word cyclical does not occur in the FY2020 10-K; no disruption theme in the registry is live for a healthcare products company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names healthcare products), so the watch list is empty; the FY2020 10-K names cloud-based computing as a risk to the security of its data, not as a rival to its products; it has no word on electronic commerce; none on streaming; it names climate change only for the emissions of its own plants and transport; it does not name electric vehicles; nor cryptocurrency.",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Baxter International Inc., through its subsidiaries, provides a broad portfolio of essential healthcare products, including acute and chronic dialysis therapies; sterile intravenous (IV) solutions; infusion systems and devices; parenteral nutrition therapies; inhaled anesthetics; generic injectable pharmaceuticals; and surgical hemostat and sealant products' (BX83); the risk factors name pricing: 'If reimbursement or other payment for our current or future products is reduced or modified in the United States or in foreign countries'; the word cyclical does not occur in the FY2020 10-K; no disruption theme in the registry is live for a healthcare products company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names healthcare products), so the watch list is empty; the FY2020 10-K names cloud-based computing as a risk to the security of its data, not as a rival to its products; it has no word on electronic commerce; none on streaming; it names climate change only for the emissions of its own plants and transport; it does not name electric vehicles; nor cryptocurrency.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.31x; -33% to EPP floor; model-vs-market gap +1.52; conservative 2yr +79%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.31,
+  "ratio_b_fmt": "0.31x",
+  "epp": 113.6,
+  "epp_gap_pct": -32.8,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.55,
+  "sca": 0.286,
+  "adj_composite": 3.036,
+  "market_composite": 1.52,
+  "adj_gap": 1.52,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 79.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.87,
+    "pe": 26.0,
+    "price": 23,
+    "desc": "EPS -44.6%/yr (worst year FY11-FY20 ex-FY13 ex-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.17,
+    "pe": 44.4,
+    "price": 141,
+    "desc": "EPS +5.6%/yr (Q4 sales guide + margin + buyback); P/E at its 10-yr ex-FY13 ex-FY16 median"
+   },
+   "BULL": {
+    "eps": 3.57,
+    "pe": 70.2,
+    "price": 251,
+    "desc": "EPS +12.1%/yr (FY11-FY20 ex-FY13 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.79,
+    "pe": 89.4,
+    "price": 607,
+    "desc": "EPS +54.6%/yr (best 2-yr run FY11-FY20 ex-FY13 ex-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.31,
+   "epp_gap_pct": -32.8,
+   "adj_gap": 1.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.19,
+   "epp_gap_pct": -32.8,
+   "adj_gap": 1.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.67,
+   "epp_gap_pct": -32.8,
+   "adj_gap": 1.27,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.29,
+   "epp_gap_pct": -32.8,
+   "adj_gap": 1.54,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -32.8,
+   "adj_gap": 1.5,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.31,
+   "epp_gap_pct": -32.8,
+   "adj_gap": 1.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.31,
+   "epp_gap_pct": -37.5,
+   "adj_gap": 1.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.31,
+   "epp_gap_pct": -32.8,
+   "adj_gap": 1.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BAX (retrospective, 2021-11-26) ◉ BUY — Ratio B 0.31x (69.9% downside to Bear $23 / +229.0% upside to Bull $251) | Adj composite 3.04 vs market 1.52: gap +1.52 [UNDERVALUED] | -33% above the EPP floor $114 (40x FY21E $2.84) | Conservative 2-yr case: +79.0% total (+39.5%/yr) | At 26.9x FY21E the 15% hurdle price $101 sits at or below the BASE case; sales at constant rates +7.0% and EPS +29.0% (as reported) in Q3 FY21, forward revenues +4-5% (Q4 FY21 sales guide excluding currency); no theme in the registry is live for a healthcare products company on this date (CLOUD and OFFSHORE are scoped to IT, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV and CRYPTO to other industries).",
+ "sources": [
+  {
+   "id": "BX54",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-26 07:33 ET, before the open",
+   "title": "Baxter International Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000119312516479471/0001193125-16-479471.txt",
+   "supports": "history vintage fiscal 2015: net sales, cost, shares, EPS from continuing operations, segments, cash flows, dividend"
+  },
+  {
+   "id": "BX55",
+   "published": "2017-02-24",
+   "filed": "accepted 2017-02-23 17:01 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000156459017002240/0001564590-17-002240.txt",
+   "supports": "history vintage fiscal 2016: net sales, cost, shares, EPS from continuing operations, segments, cash flows, dividend"
+  },
+  {
+   "id": "BX80",
+   "published": "2018-02-23",
+   "filed": "accepted 2018-02-23 06:04 ET, before the open",
+   "title": "Baxter International Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000156459018002954/0001564590-18-002954.txt",
+   "supports": "history vintage fiscal 2017: net sales, cost, shares, EPS from continuing operations, sales by business, cash flows, dividend"
+  },
+  {
+   "id": "BX81",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-21 17:29 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000156459019003727/0001564590-19-003727.txt",
+   "supports": "history vintage fiscal 2018: net sales, cost, shares, EPS from continuing operations, sales by business, cash flows, dividend"
+  },
+  {
+   "id": "BX82",
+   "published": "2020-03-17",
+   "filed": "accepted 2020-03-17 07:12 ET, before the open",
+   "title": "Baxter International Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828020003693/0001628280-20-003693.txt",
+   "supports": "history vintage fiscal 2019: net sales, cost, shares, EPS from continuing operations, sales by business, cash flows, dividend; fiscal 2015 to 2018 restated"
+  },
+  {
+   "id": "BX83",
+   "published": "2021-02-11",
+   "filed": "accepted 2021-02-11 08:12 ET, before the open",
+   "title": "Baxter International Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828021001867/0001628280-21-001867.txt",
+   "supports": "history vintage fiscal 2020: net sales, cost, shares, EPS from continuing operations, sales by business, cash flows, dividend"
+  },
+  {
+   "id": "BX105",
+   "published": "2021-04-29",
+   "filed": "accepted 2021-04-29 07:36 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 8.01): fiscal 2020 recast for new product categories, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828021008034/0001628280-21-008034.txt",
+   "supports": "fiscal 2020 net sales by product category"
+  },
+  {
+   "id": "BX96",
+   "published": "2021-02-04",
+   "filed": "accepted 2021-02-04 07:18 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 2.02): Q4 FY20 earnings release, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828021001450/0001628280-21-001450.txt",
+   "supports": "Q4 FY20 print: net sales, cost, growth at constant currency, diluted EPS; the guides it gives"
+  },
+  {
+   "id": "BX97",
+   "published": "2021-04-29",
+   "filed": "accepted 2021-04-29 07:32 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 2.02): Q1 FY21 earnings release, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828021008032/0001628280-21-008032.txt",
+   "supports": "Q1 FY21 print: net sales, cost, growth at constant currency, diluted EPS; the guides it gives"
+  },
+  {
+   "id": "BX98",
+   "published": "2021-07-29",
+   "filed": "accepted 2021-07-29 07:23 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 2.02): Q2 FY21 earnings release, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828021014820/0001628280-21-014820.txt",
+   "supports": "Q2 FY21 print: net sales, cost, growth at constant currency, diluted EPS; the guides it gives"
+  },
+  {
+   "id": "BX99",
+   "published": "2021-10-28",
+   "filed": "accepted 2021-10-28 07:18 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 2.02): Q3 FY21 earnings release, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828021020690/0001628280-21-020690.txt",
+   "supports": "Q3 FY21 print: net sales, cost, growth at constant currency, diluted EPS; the guides it gives"
+  },
+  {
+   "id": "BX110",
+   "published": "2021-09-02",
+   "filed": "accepted 2021-09-02 07:10 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Items 1.01, 7.01, 8.01): agreement to buy Hillrom",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000119312521263688/0001193125-21-263688.txt",
+   "supports": "the agreement and its price"
+  },
+  {
+   "id": "BX5",
+   "published": "2002-03-13",
+   "filed": "filed 2002-03-13 (EDGAR gives the filing date only)",
+   "title": "Baxter International Inc. FY2001 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000095013102000882/0000950131-02-000882.txt",
+   "supports": "fiscal 1997 net sales; fiscal 1999 diluted shares; rule T: fiscal 2000; the 2001 split"
+  },
+  {
+   "id": "BX10",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 21:33 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. FY2006 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000095013707002905/0000950137-07-002905.txt",
+   "supports": "history vintage fiscal 2006 (net sales, cost, shares, segments, cash flows); rule T: fiscal 2005-2006"
+  },
+  {
+   "id": "BX103",
+   "published": "2021-07-29",
+   "filed": "accepted 2021-07-29 08:08 ET, before the open",
+   "title": "Baxter International Inc. 10-Q of Q2 FY21",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828021014825/0001628280-21-014825.txt",
+   "supports": "the quarterly dividend rate"
+  },
+  {
+   "id": "BX73",
+   "published": "2015-06-10",
+   "filed": "accepted 2015-06-10 09:00 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Items 5.02 and 8.01): the distribution approved",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000119312515218774/0001193125-15-218774.txt",
+   "supports": "ratio, record date and day of the distribution"
+  },
+  {
+   "id": "BX72",
+   "published": "2014-03-27",
+   "filed": "accepted 2014-03-27 07:33 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 8.01): plan to form two companies, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000119312514117497/0001193125-14-117497.txt",
+   "supports": "the planned separation; the business that keeps the name"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-11-26",
+   "title": "Yahoo Finance daily prices, Baxter International Inc. common stock (NYSE: BAX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BAX/history",
+   "supports": "close $76.29 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY13 ex-FY16 P/E distribution from 2011-11-28"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2022 after 2021 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}

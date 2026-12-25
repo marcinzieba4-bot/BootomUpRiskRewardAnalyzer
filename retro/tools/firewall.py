@@ -11106,6 +11106,10 @@ try:
         for eff in (later, "2012-01-03"):
             f.setdefault("distributions", []).append({"published": later, "source": last["source"], "effective": eff, "yahoo_factor": 10, "name": "PLANTED", "completed": later,
                                                       "business_line": "PLANTED", "business_source": last["source"], "stays": "PLANTED", "note": "PLANTED"})
+        v["theme_notes"].update(EV="PLANTED", CRYPTO="PLANTED")      # (BAX 2018-2021), and later company statements, a deal's among them; a later reason for no sales range
+        for t_ in ("deal", "PLANTED"):
+            f.setdefault("notices", []).append({"published": later, "source": last["source"], "topic": t_, "text": "PLANTED", "quote": "PLANTED"})
+        f["guides"].append({"fy": int(cutoff[:4]), "published": later, "source": last["source"], "doc": "PLANTED", "eps_unused": "PLANTED", "q_unused": "PLANTED", "q_quote": "PLANTED"})
     # </BAX firewall block>
     # <GLW firewall block>
     if TICKER == "GLW":    # absurd full-year actuals on a later Q4 print for the year after the latest one public before CUTOFF and on one that excludes its own

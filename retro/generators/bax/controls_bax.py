@@ -2,7 +2,7 @@
 """Controls for the BAX series (in memory; nothing on disk changes): alter one value of each dated fact, rebuild every weekly date, and require
 that no model dated before the fact's publication changes; say whether the first weekly date on or after it does ('inert' if none does).
 
-    python3 retro/generators/bax/controls_bax.py [START END]     # default 2008-01-01 2009-12-31; then 2010-01-04 2013-12-31, 2014-01-06 2017-12-31
+    python3 retro/generators/bax/controls_bax.py [START END]     # default 2008-01-01 2009-12-31; then 2010-01-04 2013-12-31, 2014-01-06 2017-12-31, 2018-01-01 2021-12-31
     python3 retro/generators/bax/controls_bax.py START END 1/3   # one part of the controls, to keep each run short
 """
 import contextlib
@@ -58,9 +58,14 @@ for i, g in enumerate(facts0["guides"]):
         CS.append((f"FY{g['fy']} EPS range of {g['doc']} +$0.10", g["published"], ("eps", i)))
     if "rev_guide_cc" in g:
         CS.append((f"FY{g['fy']} sales range of {g['doc']} +5 points", g["published"], ("rev", i)))
-    CS.append((f"{g['q_period']} sales range of {g['doc']} +5 points", g["published"], ("qrev", i)))
+    if "q_guide_cc" in g:
+        CS.append((f"{g['q_period']} sales range of {g['doc']} +5 points", g["published"], ("qrev", i)))
+    if "q_unused" in g:
+        CS.append((f"reason for no next-quarter sales range of {g['doc']}", g["published"], ("qwords", i)))
     if "eps_unused" in g:
         CS.append((f"FY{g['fy']} reason for no EPS range of {g['doc']}", g["published"], ("words", i)))
+for i, x in enumerate(facts0.get("notices", [])):
+    CS.append((f"the statement on {x['topic']}", x["published"], ("notice", i)))
 for i, x in enumerate(facts0.get("separation", [])):
     CS.append((f"the separation, {x['stage']}", x["published"], ("sep", i)))
 for i, x in enumerate(facts0.get("distributions", [])):      # in force from its day, not from its announcement
@@ -95,6 +100,10 @@ def alter(f, kind, i):
             x["revenue_usd_b"] += 0.5
     elif kind == "words":
         f["guides"][i]["eps_unused"] = "ALTERED"
+    elif kind == "qwords":
+        f["guides"][i]["q_quote"] = "ALTERED"
+    elif kind == "notice":
+        f["notices"][i]["quote"] = "ALTERED"
     elif kind == "sep":
         f["separation"][i]["quote"] = "ALTERED"
     elif kind == "dist":

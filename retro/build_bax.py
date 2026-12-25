@@ -36,14 +36,24 @@ Added for 2014-2017 (facts by retro/generators/bax/gen_bax_2014.py; no earlier m
   - BioScience growth is n/r once the business is a discontinued operation, and scores BASE (the OKE, WMB and COP rule);
   - a release after the close counts from the next trading day.
 
-OFFSHORE and, from 2012-10-30, CLOUD, the live themes, are scoped to IT; ECOMMERCE, STREAMING and ENERGY_TRANSITION, live in 2015, to other industries. Kind DURABLE, risk 2: no Baxter 10-K read calls the business cyclical
+Added for 2018-2021 (facts by retro/generators/bax/gen_bax_2018.py; no earlier model changes):
+  - a release that gives no sales range excluding currency for the next quarter in numbers (q_unused): the year's range in the same release, else
+    the latest quarter's own growth at constant rates (the r2 fallback and the LOW 2020 rule; words are not figures);
+  - the latest numeric EPS range for the year stands until a filing replaces it or says that no guidance is given (eps_unused);
+  - the preliminary results of October 2019 are a print without EPS: that signal is n/r and scores BASE; its year-ago figures come from the release of
+    that quarter;
+  - the restated fiscal 2015 to 2018 enter with the FY2019 10-K (2020-03-17), the only filing that gives their EPS; two 8-Ks that recast a fiscal year are
+    vintages of their own day (2018-08-24, 2021-04-29);
+  - 'notices' are company statements that change no field, quoted in the guide line: until the next vintage, or for a deal in its latest stage.
+
+OFFSHORE and, from 2012-10-30, CLOUD, the live themes, are scoped to IT; ECOMMERCE, STREAMING and ENERGY_TRANSITION, live in 2015, EV and CRYPTO, live in 2020, to other industries. Kind DURABLE, risk 2: no Baxter 10-K read calls the business cyclical
 (the MU, CAT and SYK rule). The builder refuses events, a change of name and any other live theme until an encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Output goes to staging/retrospective/BAX.
 
 Usage
-  python3 retro/build_bax.py --weekly 2008-01-01 2009-12-31      # then 2010-01-04 2013-12-31, 2014-01-06 2017-12-31
+  python3 retro/build_bax.py --weekly 2008-01-01 2009-12-31      # then 2010-01-04 2013-12-31, 2014-01-06 2017-12-31, 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BAX/20*/ --no-index
 """
 import argparse
@@ -72,7 +82,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
               "bio_cc_pct", "gross_margin", "gross_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "rows", "next_print",
               "note", "fy_actual", "restated"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "eps_guide_note", "eps_quote", "rev_guide_cc", "rev_quote", "q_guide_cc", "q_period",
-              "q_quote", "q_side_quote", "rev_side_quote", "eps_unused", "eps_guide_amort", "eps_amort_quote"}
+              "q_quote", "q_side_quote", "rev_side_quote", "eps_unused", "eps_guide_amort", "eps_amort_quote", "q_unused"}
+NOTICE_KEYS = {"published", "source", "topic", "text", "quote"}
 DIVIDEND_KEYS = {"published", "source", "quarterly", "quote", "note"}
 LATER_FACTORS = lambda as_of: int(as_of < "2015-07-01")   # the number of factors in Yahoo's series after AS_OF, each undone below (asserted on every date)
 # (BAX 2014-2017) the engine's words where a fact of the date changes them; the template itself, which every earlier model carries, is unchanged
@@ -90,6 +101,8 @@ ENGINE_AFTER = [   # the biopharmaceuticals business distributed
 ENGINE_NR = [      # ... and a discontinued operation in the latest print
     ('     "The business distributed on 2015-07-01"', '     "Not reported since the business was distributed"'),
     (" and BioScience ({_now(L['bio_cc_pct'], '%')} now)", "")]
+
+ENGINE_NOEPS = [("EPS {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])} \"", "EPS \"")]      # (BAX 2018-2021) preliminary results without an EPS
 
 
 fiscal_year = lambda day: int(day[:4])      # the fiscal year is the calendar year
@@ -146,7 +159,7 @@ def check_print(p):
     pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
     m, m0 = gm(r["cost_m"], r["rev_m"]), gm(r["cost_prior_m"], r["rev_prior_m"])
     # no growth rate against a year-ago $0.00 (the F rule): n/r, BASE; against a year-ago loss, over the loss's absolute value (the CAT rule)
-    growth = lambda a, b: pct(a, b) if a > 0 else round((b - a) / abs(a) * 100 + 0.0, 1) if a < 0 else None
+    growth = lambda a, b: None if a is None or b is None else pct(a, b) if a > 0 else round((b - a) / abs(a) * 100 + 0.0, 1) if a < 0 else None
     want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "cc_pct": r["cc_pct"],
             "bio_pct": pct(r["bio_prior_m"], r["bio_m"]) if r["bio_m"] is not None else None, "bio_cc_pct": r["bio_cc_pct"], "gross_margin": m, "gross_margin_bp": round((m - m0) * 100, 1),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "eps_pct": growth(r["eps_q_prior"], r["eps_q"]), "diluted_shares_m": r["dil_sh_m"]}
@@ -186,7 +199,10 @@ def build(as_of, facts, raw, spx, engine, out):
         check_print(p)
         check_print(as_restated(p, as_of))
     facts = {**facts, "prints": [as_restated(p, as_of) for p in facts["prints"]]}
+    noeps = {p["quarter"] for p in facts["prints"] if p["eps_q"] is None}      # (BAX 2018-2021) the shared split step divides every EPS: 0 stands in for it
+    facts = {**facts, "prints": [{**p, "eps_q": 0.0, "eps_q_prior": 0.0} if p["quarter"] in noeps else p for p in facts["prints"]]}
     facts, split_ids = on_basis(facts, as_of)
+    facts = {**facts, "prints": [{**p, "eps_q": None, "eps_q_prior": None} if p["quarter"] in noeps else p for p in facts["prints"]]}
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -252,8 +268,13 @@ def build(as_of, facts, raw, spx, engine, out):
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
     ge, gr = stated("eps_guide"), stated("rev_guide_cc")
     gq = next((g for g in reversed(guides) if g.get("q_period", "")[3:] == fy_now and g["source"] == latest["source"]), None)
-    unused = guides[-1].get("eps_unused") if guides else None
-    assert gq and (ge or unused), (as_of, "every release gives the next quarter's sales range, and an EPS range or the reason for none: a date without them needs an encoding")
+    gl = next((g for g in reversed(guides) if g["source"] == latest["source"]), None)      # what the latest release guides
+    unused = next((g for g in reversed(guides) if "eps_unused" in g), None)
+    if ge and unused and unused["published"] > ge["published"]:
+        sys.exit(f"{as_of}: an EPS range withdrawn during the year needs an encoding first")
+    unused = unused["eps_unused"] if unused and not ge else None
+    assert gl and (gq or gl.get("q_unused")) and (ge or unused), \
+        (as_of, "every release gives the next quarter's sales range or the reason for none, and an EPS range or the reason for none: a date without them needs an encoding")
     if ge:
         lo, hi = ge["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
@@ -266,28 +287,46 @@ def build(as_of, facts, raw, spx, engine, out):
     if held:
         when = f"distributed on {held['effective']}" if held["completed"] <= as_of else f"whose distribution was set for {held['effective']}"
         eps_label += f"; that EPS still holds {held['name']}, {when}, which the price no longer does"
-    fwd = list(gq["q_guide_cc"])                       # method r2 as written: the next quarter's sales growth range excluding currency
-    fwd_kind = f"{gq['q_period']} sales growth {pct_range(*fwd)} excluding currency ({gq['doc']}: '{gq['q_quote'].rstrip('.')}')"
-    fwd_label, fwd_short, fwd_period = f"{gq['q_period']} sales guide excluding currency", f"{gq['q_period'][:2]} sales guide", gq["q_period"]
+    if gq:                                             # method r2 as written: the next quarter's sales growth range excluding currency
+        fwd = list(gq["q_guide_cc"])
+        fwd_kind = f"{gq['q_period']} sales growth {pct_range(*fwd)} excluding currency ({gq['doc']}: '{gq['q_quote'].rstrip('.')}')"
+        fwd_label, fwd_short, fwd_period = f"{gq['q_period']} sales guide excluding currency", f"{gq['q_period'][:2]} sales guide", gq["q_period"]
+        fwd_words = f"{pct_range(*fwd)} for {gq['q_period']}"
+    elif "rev_guide_cc" in gl:                         # (BAX 2018-2021) r2's fallback: the year's range in the same release
+        fwd = list(gl["rev_guide_cc"])
+        fwd_kind = f"{fy_now} sales growth {pct_range(*fwd)} excluding currency, because {gl['q_unused']} ({gl['doc']}: '{gl['q_quote'].rstrip('.')}')"
+        fwd_label, fwd_short, fwd_period = f"{fy_now} sales guide excluding currency", f"{fy_now} sales guide", fy_now
+        fwd_words = f"no number for the next quarter ('{gl['q_quote'].rstrip('.')}'), so the year's range is carried forward"
+    else:                                              # no range in numbers at all: the latest quarter's own growth (the LOW 2020 rule)
+        fwd = [latest["cc_pct"]] * 2
+        fwd_kind = f"{latest['quarter']} sales growth {pct_range(*fwd)} at constant rates, because {gl['q_unused']} ({gl['doc']}: '{gl['q_quote'].rstrip('.')}')"
+        fwd_label, fwd_short, fwd_period = f"{latest['quarter']} sales growth at constant rates (no guide in numbers)", f"{latest['quarter'][:2]} sales growth, no guide,", latest["quarter"]
+        fwd_words = f"none for the next quarter in numbers, so {latest['quarter']}'s own {pct_range(*fwd)} is carried forward ('{gl['q_quote'].rstrip('.')}')"
     if gr and not held:
         fy_rev_label = f"midpoint of the year's guide excluding currency ({gr['doc']}), applied to {h['fy_label']} net sales"
         fy_rev_b = last_rev * (1 + sum(gr["rev_guide_cc"]) / 2 / 100)
     else:                                              # no guide for the year: the next quarter's growth stands in (display only)
-        fy_rev_label = (f"no sales guide for the year, so the {fwd_period} guide excluding currency ({gq['doc']}), applied to {h['fy_label']} net sales" +
+        fy_rev_label = ((f"no sales guide for the year, so the {fwd_period} guide excluding currency ({gq['doc']})" if gq else
+                         f"no sales guide in numbers for the year, so {fwd_period}'s growth at constant rates ({gl['doc']})") + f", applied to {h['fy_label']} net sales" +
                         (f" without {held['name']}" if held else ""))
         fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
     margin_guided, fy_margin_base = False, h["prev_fy_gross_margin"]       # no margin guide in numbers: no step
     year_words = f"sales growth {pct_range(*gr['rev_guide_cc'])} excluding currency for the year" if gr else "no sales range for the year"
     eps_words = f"EPS {eps_fig} ({ge['eps_guide_note']})" if ge else f"EPS: {unused}"
-    amort = guides[-1].get("eps_guide_amort")
+    amort = (ge or guides[-1]).get("eps_guide_amort")
     if amort:
         eps_words += f", the company's adjusted ${money(amort[0])}-{money(amort[1])} not used because it leaves out amortization too"
     guide_text = (f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in (ge or guides[-1], gr) if g))}): {eps_words}; {year_words} "
-                  f"and {pct_range(*fwd)} for {gq['q_period']}; no margin guide")
+                  f"and {fwd_words}; no margin guide")
     side = [g[k].rstrip(".") for g, k in ((gr, "rev_side_quote"), (gq, "q_side_quote")) if g and k in g]
     if side:                                           # the same guide without the divested or acquired business: words only (the ACN rule)
         guide_text += f". The release adds: '{'. '.join(side)}'"
     guide_ids = [g["source"] for g in guides]
+    notices = [n for n in facts.get("notices", []) if n["published"] <= as_of]      # (BAX 2018-2021) statements that change no field
+    assert all(set(n) <= NOTICE_KEYS for n in notices), (as_of, "a notice field with no encoding yet; decide one first")
+    for n in [n for n in notices if n["topic"] != "deal" and n["published"] > h["published"]] + [n for n in notices if n["topic"] == "deal"][-1:]:
+        guide_text += f". {n['text']} ({n['source']}): '{n['quote'].rstrip('.')}'"
+        guide_ids.append(n["source"])
     sep = [x for x in facts.get("separation", []) if x["published"] <= as_of]      # the separation, by its latest stage, until a 10-K restates the years
     if sep and max(rev) < 2015:
         guide_text += f". The separation ({sep[-1]['stage']}, {sep[-1]['source']}): '{sep[-1]['quote'].rstrip('.')}'"
@@ -332,7 +371,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: OFFSHORE and, from 2012-10-30, CLOUD are scoped to IT ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    read = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]          # by the day each goes live
+    read = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]          # by the day each goes live
     assert [k for _, k, _ in live] == read[:len(live)], (as_of, "a live theme needs its scope reading for BAX first", live)
     stage, watch, factors, why = "none", [], [], h["why"]
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers healthcare products"
@@ -351,14 +390,16 @@ def build(as_of, facts, raw, spx, engine, out):
                     "  its hospital products (intravenous solutions, infusion pumps, nutrition, anesthetics) to slow at once.")
         assert latest["bio_cc_pct"] is not None or h.get("without"), (as_of, "BioScience n/r before the history leaves the business out")
     for a, c, on in [(a, c, on) for rules, on in ((ENGINE_GAAP, "adj_eps" in latest["raw"]), (ENGINE_GAP, gone), (ENGINE_AFTER, dist),
-                                                  (ENGINE_NR, dist and latest["bio_cc_pct"] is None)) for a, c in rules]:
+                                                  (ENGINE_NR, dist and latest["bio_cc_pct"] is None), (ENGINE_NOEPS, latest["eps_q"] is None)) for a, c in rules]:
         if on:
             assert engine.count(a) == 1, (as_of, "an engine line to reword is gone", a)
             engine = engine.replace(a, c)
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
             f"(3) The {fy_now} outlook — no usable EPS range for the year; {kept} stands ({guides[-1]['doc']})")
-    cat4 = f"(4) {gq['q_period']} sales growth of {pct_range(*fwd)} excluding currency ({gq['doc']})"
+    cat4 = (f"(4) {gq['q_period']} sales growth of {pct_range(*fwd)} excluding currency ({gq['doc']})" if gq else
+            f"(4) {fy_now} sales growth of {pct_range(*fwd)} excluding currency ({gl['doc']})" if "rev_guide_cc" in gl else
+            f"(4) A sales guide in numbers: the {gl['doc']} gives none excluding currency")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print']})"
