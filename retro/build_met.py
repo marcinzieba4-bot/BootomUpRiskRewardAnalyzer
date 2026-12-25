@@ -30,6 +30,8 @@ was built or scored):
     keeps the business until a filing restates a year without it ("MET 2014-2017");
   - a quarter a later filing revises takes that filing's figures from its date ('restated', the BNY and PNC encoding): Q4 2017, for the
     reserve errors; a revised year is a vintage of its own ("MET 2018-2021");
+  - the insurance accounting standard of 2023: the supplement of 2023-04-17 restates 2022 and the FY2023 10-K 2021, a vintage each; the fourth
+    quarter of 2022 keeps its release, because no filing restates its year-ago quarter ("MET 2022-2026");
   - buybacks, the split-off, the 2008 offering and the 2009 capital statements are text ('capital', the latest public).
 
 The builder refuses events, listings, company names, splits, any other factor of Yahoo's and every live theme without a reading until an encoding is
@@ -42,6 +44,7 @@ Usage
   python3 retro/build_met.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_met.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_met.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_met.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MET/<AS_OF>
 """
 import argparse

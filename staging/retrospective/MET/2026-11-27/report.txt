@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  MET  ·  MetLife, Inc.  ·  $101.07  ·  RETROSPECTIVE as of 2026-11-27
+  Signal: ✕ AVOID   Ratio B: 5.39x   Adj gap: -0.64  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2026-11-27; latest print Q3 2026 (2026-11-05)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Premiums                      $ 58.84  $58.84  $62.03    +0.00    +3.19
+    +10.8% in FY25
+  Policy fees                   $  5.91  $ 5.91  $ 6.23    +0.00    +0.32
+    +0.6% in FY25
+  Net investment income         $ 26.66  $26.66  $28.11    +0.00    +1.45
+    +6.0% in FY25
+  Other revenues                $  3.34  $ 3.34  $ 3.52    +0.00    +0.18
+    +8.7% in FY25
+  Net investment gains (losses  $ -1.35  $-1.35  $-1.43    +0.00    -0.08
+    negative in FY25 or the year before, no growth rate
+  Net derivative gains (losses  $ -2.29  $-2.29  $-2.42    +0.00    -0.13
+    negative in FY25 or the year before, no growth rate
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 91.11  $91.11  $96.04    +0.00    +4.93
+  FY2026E = FY25 $77.084B × (1 + 18.2%: the Q3 2026 revenue growth (no Q4 2026 guide), YoY, applied to the year (no FY26 revenue guide)); split pro rata to FY25 total revenues by line (FY25 growth)
+  Q3 2026 (2026-11-05): total revenues $20.522B +18.2% YoY (+7.1% QoQ); premiums, fees and other +12.2% (premiums alone +12.0%); investment income +1.8%;
+  benefits 86.9% of premiums and policy fees (-95.3bp); pre-tax margin 14.62% (+764.9bp); book value per share -22.2%; EPS $3.67 vs $1.22
+  Revenue: total revenues $20,522M vs $17,361M a year earlier (+18.2%; the release's statement of operations), net investment gains (losses) of $(430)M vs $(325)M and net derivative gains (losses) of $698M vs $(929)M in; premiums, fees and other revenues $14,056M (+12.2%), premiums alone $11,818M (+12.0%); net investment income $6,198M (+1.8%); policyholder benefits and claims $11,474M, 86.9% of premiums and policy fees; quarter net income (loss) per diluted share $3.67 vs $1.22; the company's adjusted figure $2.78 vs $2.37; pre-tax income (loss) $3,000M vs $1,210M; 639.9M average diluted shares in the quarter; book value per share $30.73 vs $39.52 a year earlier ($59.41 vs $56.57 without accumulated other comprehensive income other than foreign currency translation adjustments); the ratio counts policyholder benefits and claims alone, in both columns
+  Q4 2026: no guide of total revenues or of a margin in any filing; the latest quarter's revenue growth stands in (the UNP rule). FY26: the outlook slides of 2026-02-04 give targets on adjusted earnings ('Double-digit adjusted EPS growth', 'Adjusted return on equity of 15-17%') and no figure for the year's net income or EPS: display only
+
+  FY2026E EPS check:  $91.110B × 6.0% pre-tax × (1−27.0%) ÷ 0.640B  =  $6.29  (FY2026E: no net income or GAAP EPS guide in any filing, FY25's $4.71 stands)
+  FY2028E BEAR check: $91.110B × 6.0% ÷ 0.569B  =  $7.07  (scenario $0.39)
+  FY2028E BULL check: $96.040B × 6.5% ÷ 0.569B  =  $7.95  (scenario $7.23)
+  Every 1pp of pre-tax margin ≈ $1.040 EPS ≈ $11.64/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums, fees and other revenues      -6.0%     ≥1.0%     ≥8.0%    ≥32.0%    +12.2%  ▲ BULL  ███░
+  Benefits to premiums and fees       +630.0bp  ≤240.0bp  ≤-140.0bp  ≤-530.0bp   -95.3bp  ◦ BASE  ██░░
+  Net investment income growth          -15.0%    ≥-4.0%     ≥7.0%    ≥21.0%     +1.8%  ◦ BASE  ██░░
+  Book value per share growth            -4.0%     ≥4.0%    ≥12.0%    ≥18.0%    -22.2%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -680.0bp  ≥-310.0bp   ≥60.0bp  ≥300.0bp  +764.9bp  ★ XBULL  ████
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   2.89 / 4.00  (back-solved from $101.07 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.25  →  Gap -0.64  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 total revenues +8.6%, premiums, fees and other revenues +9.7%, benefits 90.8% of premiums and policy fees; Q3 86.9% (-95bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.5x FY26E vs a 11.2x 10-yr median (90th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q3 2026 revenue growth (no Q4 2026 guide) +18.2% vs a 2.5% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Book value $30.73 a share (-22.2% YoY) at the end of Q3 2026 (FY25 $39.02), dividend $2.37 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums, fees and other revenues     +12.2%     -6.0%  -18.2%  Premiums and fees shrink
+  Benefits to premiums and fees        -95.3bp  +630.0bp  +725.3bp  Benefits take more of premiums and fees
+  Net investment income growth           +1.8%    -15.0%  -16.8%  Yields and invested assets fall
+  Book value per share growth           -22.2%     -4.0%  +18.2%  Investment marks and losses erode cap…
+  Pre-tax margin change               +764.9bp  -680.0bp  -1444.9bp  Investment losses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$28.92  (model)  /  $2.89 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: revenue went from +10.5% (Q2 2026) to +18.2% YoY (Q3 2026), +7.1% on the quarter before;
+  the bear case needs benefits to take still more of premiums and fees (-95.3bp YoY now)
+  and book value (-22.2% YoY) shrinking under losses and marks. Investment marks show up in book value before they reach earnings;
+  lower yields show up in net investment income first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.71  (FY2026E: no net income or GAAP EPS guide in any filing, FY25's $4.71 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2016 17.2x, 2017 10.3x, 2018 7.8x, 2019 6.7x, 2020 4.1x, 2021 6.0x, 2022 9.2x, 2023 27.1x, 2024 11.0x, 2025 14.5x, 2026 14.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $47.10/share
+  Current $101.07 vs Updated EPP $47.10:  +115%  ⚠ far above floor — large drawdown room
+  Bear $2.89 vs Updated EPP $47.10:  -94%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums, fees and other revenues              1.0      -11.2   BASE floor (vs +12 now)
+  Benefits to premiums and fees                240.0     +335.3   BASE floor (vs -95 now)
+  Net investment income growth                  -4.0       -5.8   BASE floor (vs +2 now)
+  Book value per share growth                    4.0      +26.2   BASE floor (vs -22 now)
+  Pre-tax margin change                       -310.0    -1074.9   BASE floor (vs +765 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.71 × (1+21.9%)² = $7.00
+  At 11x P/E (conservative):  $76.98/share
+  + Cumul. dividends (2yr):  +$4.88/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $76.98  (▼24.09 from $101.07)
+  Conservative total return:  -19% over 2yr  = -10%/yr
+
+  21.9% EPS growth is what is left once the premium multiple (21.5x)
+  mean-reverts to 11x. Breakeven at 11x needs FY2028E EPS of $8.74,
+  i.e. 36.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $67.33  –  $106.72  (at 86th pct of range)
+  Annual dividend:      $2.37/share  (yield 2.3%)
+  Realized vol:         24% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.65
+  1-sigma range (1yr):  $76.81  –  $125.33  ($101.07 ± 24%)
+  2-sigma range (1yr):  $52.56  –  $149.58
+  ────────────────────────────────────────────────────────────
+  Bear $2.89 requires:  ~4.0σ price move  (unusual — requires fundamental break)
+  A life insurer whose earnings follow underwriting, investment spreads and markets: the stock is +49% off its March
+  low (52 weeks) while revenue went from +10.5% (Q2 2026) to +18.2% YoY (Q3 2026), +7.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.39    7.4x  $   2.89    12.0%      4.9%    +7.1pp  EPS -71.3%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE        7.23   11.2x  $  80.98    42.0%     17.2%   +24.9pp  EPS +23.9%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        7.23   16.5x  $ 119.30    38.7%     59.9%   -21.2pp  EPS +23.9%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      12.26   21.8x  $ 267.27     7.3%     18.0%   -10.7pp  EPS +61.3%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $99.99  /  Market EV: $133.69  /  Current: $101.07
+  Conservative EV (2yr, ④): $76.98 + $4.88 divs = $81.86 total value
+  Downside (→ Bear $2.89): 97.1%   Upside (→ Bull $119.30): 18.0%   Ratio B 5.39x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $101.07 the market needs $133.67 in two years —
+  above the BULL case. That is a market composite of 2.89 against a model
+  read of 2.25: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       5.39x    +115%    -0.64  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.73x    +115%    +0.05  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +115%    -1.06  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.49x    +115%    -0.59  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          6.70x    +115%    -0.69  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             5.39x    +115%    -0.34  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 5.39x     +65%    -0.54  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    5.39x    +115%    -0.46  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2026 earnings (early February) — revenue against the Q3 2026 revenue growth (no Q4 2026 guide): +18.2% YoY
+  (2) Underwriting — benefits were 86.9% of premiums and policy fees in Q3 2026 (-95.3bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY26 outlook — adjusted earnings only, where any is given: MetLife says net investment gains and losses cannot be forecast reliably, and they decide net income
+  (4) Book value — $30.73 a share at the end of Q3 2026 (-22.2% YoY): investment marks reach capital here first
+  (5) Capital at 21x — dividend $2.37 a year, four times the quarterly $0.593 ('Dividends on common stock (declared per share of $0.593)'); book value $30.73 a share at the end of Q3 2026; the Board approved 'a new $3.0 billion authorization to repurchase its common stock' (ME211, 2026-08-06)
+  ✕ AVOID  |  EPP floor $47.10  |  ADD below ~$68.83  |  TRIM above $119.30
+════════════════════════════════════════════════════════════════════════
+

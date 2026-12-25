@@ -82,7 +82,7 @@ def from_year(f, y0, add=None):
 
 def ex_aoci(f):
     for p in f["prints"]:
-        row = next(r for r in p["rows"] if re.match("Book value per (diluted )?common share, excluding", r))
+        row = next(r for r in p["rows"] if re.match("Book value per (diluted )?common share, excluding|Adjusted book value per common share", r))
         a, b = [float(x) for x in re.findall(r"\d+\.\d\d", row)][:2]
         p["raw"]["bvps"], p["raw"]["bvps_prior"] = a, b
         p["bvps_pct"] = B.derived(p["raw"])["bvps_pct"]
