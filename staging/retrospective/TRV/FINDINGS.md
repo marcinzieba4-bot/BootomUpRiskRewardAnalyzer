@@ -17,10 +17,10 @@ engine or any rule of any ticker. Tables: `python3 retro/generators/trv/findings
 ## Observations (hypotheses)
 
 1. **The switch to RICH in April 2009 came from the anchor, not the price.** From the Q4 2008 print the EPS fell from $6.86 to $4.82 and the worst year from flat to -29.7%. On 2009-04-03 the stock cost
-   $42.61, less than on most CHEAP dates of early 2008. A catastrophe year as anchor marks an insurer rich just as its earnings recover.
+   $42.61, less than on every date of the first half of 2008. A catastrophe year as anchor marks an insurer rich just as its earnings recover.
 2. **The encoding of FY2004 matters most, and the reading used here did worse.** With FY2004 kept, 13 RICH dates turn CHEAP and 18 turn FAIR. That is a result known only now, so it is no
    reason to change the rule.
-3. **BULL and XBULL from a three-year history carried no information.** Scenarios of $150-350 made Ratio B about zero on every date of 2008. A minimum history length before the CAGR is used is
+3. **BULL and XBULL from a two- or three-year history carried no information.** Scenarios of $150-350 made Ratio B about zero on every date of 2008. A minimum history length before the CAGR is used is
    worth testing on other late starts.
 4. **The composite did not separate good dates from bad.** It was lowest (1.30) from October 2008 to January 2009, when returns were +29% to +52%, and highest (2.75) from
    October 2009, when they were +9% to +25%.
