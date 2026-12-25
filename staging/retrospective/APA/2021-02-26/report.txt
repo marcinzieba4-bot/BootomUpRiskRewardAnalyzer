@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  APA  ·  Apache Corporation  ·  $19.73  ·  RETROSPECTIVE as of 2021-02-26
+  Signal: ◉ BUY   Ratio B: 0.71x   Adj gap: +0.18  [FAIRLY VALUED]
+  Point-in-time: 21 sources, latest published 2021-02-26; latest print Q4 2020 (Feb 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oil                           $  2.25  $ 2.25  $ 1.67    +0.00    -0.58
+    -40.6% revenue in FY20
+  Natural gas                   $  0.43  $ 0.43  $ 0.32    +0.00    -0.11
+    -11.8% revenue in FY20
+  Natural gas liquids           $  0.24  $ 0.24  $ 0.18    +0.00    -0.06
+    -18.2% revenue in FY20
+  Other revenues                $  0.20  $ 0.20  $ 0.15    +0.00    -0.05
+    +13.9% revenue in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  3.12  $ 3.12  $ 2.32    +0.00    -0.80
+  FY2021E = FY20 $4.308B × (1 − 27.5%: the Q4 2020 revenue growth (no revenue guide), YoY, applied to the year (no FY21 revenue guide)); split pro rata to FY20 revenues by product (FY2020 10-K)
+  Q4 2020 (Feb 24): revenue $1.289B -27.5% YoY; production -15.7%; lease operating expense $7.12 a Boe (-7.0%);
+  pre-tax margin 5.43% (+17612.8bp); EPS $(0.04) vs $(7.89) (+99.5%)
+  Revenue: revenues $1,289M vs $1,778M a year earlier, with derivative instrument gains or losses of $39M vs $5M, gains or losses on divestitures of $8M vs $23M and sales of purchased oil and gas of $161M vs $104M in them; production 410.8 thousand Boe a day vs 487.2 (the noncontrolling interest's share of Egypt included); lease operating expenses $269M, $7.12 a Boe vs $7.65; GAAP diluted EPS $(0.04) vs $(7.89); diluted shares 378M; shown only: the company's 'adjusted earnings' of $(0.05) a diluted share vs $0.08, which leave out unrealized derivative results as well as one-offs
+  FY21 outlook (Q4 2020 release, 2021-02-25, display only): 'In 2021, Apache plans to invest $1.1 billion in upstream oil and gas capital, approximately $200 million for exploration and $900 million for production and development activities.' — a capital budget, no input of method r2; BASE takes Q4 2020 revenue growth; deals (2021-01-05, text only): no deal, but a planned reorganization: 'Upon its formation, APA Corporation, the new holding company, will replace Apache Corporation as the public company trading on the Nasdaq stock exchange.'
+
+  FY2021E EPS check:  $3.120B × -112.3% pre-tax × (1−-1.3%) ÷ 0.378B  =  $-9.40  (FY2021E: no EPS guide in numbers, FY12's $1.00 (GAAP) stands (FY13 excluded: a loss on the successful efforts method; FY14 excluded: a loss after write-downs; FY15 excluded: a loss after write-downs; FY16 excluded: a loss; FY17 excluded: distorted by one-off benefits; FY18 excluded: distorted by one-off charges; FY19 excluded: a loss after write-downs; FY20 excluded: a loss after write-downs))
+  FY2023E BEAR check: $3.120B × -112.3% ÷ 0.373B  =  $-9.52  (scenario $0.05)
+  FY2023E BULL check: $2.320B × -111.9% ÷ 0.373B  =  $-7.05  (scenario $0.53)
+  Every 1pp of pre-tax margin ≈ $0.084 EPS ≈ $2.45/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production             -14.0%    ≥-1.0%    ≥12.0%    ≥32.0%    -15.7%  ⚠ BEAR  █░░░
+  Lease operating expense per Boe       +35.0%    ≤25.0%    ≤15.0%   ≤-11.0%     -7.0%  ▲ BULL  ███░
+  Revenue growth                        -70.0%   ≥-22.0%    ≥25.0%    ≥98.0%    -27.5%  ⚠ BEAR  █░░░
+  EPS growth                            -99.0%   ≥-24.0%    ≥50.0%   ≥236.0%    +99.5%  ▲ BULL  ███░
+  Pre-tax margin change               -8960.0bp  ≥-4340.0bp  ≥280.0bp  ≥5470.0bp  +17612.8bp  ★ XBULL  ████
+  Energy transition: oil, gas demand    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   2.27 / 4.00  (back-solved from $19.73 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.45  →  Gap +0.18  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY20 production 161 MMBoe (-6.9%), lease operating expense $7.00 a Boe (-16.4%) (FY2020 10-K); Q4 $7.12 (-7.0% YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 19.7x FY21E vs a 29.3x 10-yr ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 median (11th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q4 2020 revenue growth (no revenue guide) -27.5% vs a -15.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and short-term investments $0.262B, long-term debt $8.770B and short-term debt $0.002B (Q4 2020), FY20 free cash flow $0.090B (operating cash flow $1,388M less additions to oil and gas property and to gathering, processing and transmission facilities $1,298M (FY2020 10-K)), dividend $0.10 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Oil-equivalent production             -15.7%    -14.0%   +1.7%  Decline rates, asset sales, curtailments
+  Lease operating expense per Boe        -7.0%    +35.0%  +42.0%  Field services, power and currency
+  Revenue growth                        -27.5%    -70.0%  -42.5%  Oil and gas prices fall
+  EPS growth                            +99.5%    -99.0%  -198.5%  Write-downs and costs outrun prices
+  Pre-tax margin change               +17612.8bp  -8960.0bp  -26572.8bp  Costs and write-downs outrun prices
+  Energy transition: oil, gas demand    +2.0/4    +1.0/4  -1.0/4  Climate rules raise costs and cut demand
+
+  Bear composite:  1.00  →  Bear scenario price: ~$7.24  (model)  /  $0.98 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: production went from -1.2% (Q3 2020) to -15.7% YoY (Q4 2020), revenue -27.5%;
+  the bear case needs unit costs (-7.0% a Boe now) rising faster than oil and gas
+  prices, with the pre-tax margin (+17612.8bp now) giving way. An oil and gas producer's downturn shows up in commodity prices
+  first; the bear needs prices to stop covering costs, debt and drilling.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.00  (FY2021E: no EPS guide in numbers, FY12's $1.00 (GAAP) stands (FY13 excluded: a loss on the successful efforts method; FY14 excluded: a loss after write-downs; FY15 excluded: a loss after write-downs; FY16 excluded: a loss; FY17 excluded: distorted by one-off benefits; FY18 excluded: distorted by one-off charges; FY19 excluded: a loss after write-downs; FY20 excluded: a loss after write-downs))
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2011 17.1x, 2012 75.1x, 2021 14.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $17.00/share
+  Current $19.73 vs Updated EPP $17.00:  +16%  moderate distance to floor
+  Bear $0.98 vs Updated EPP $17.00:  -94%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Oil-equivalent production                     -1.0      +14.7   BASE floor (vs -16 now)
+  Lease operating expense per Boe               25.0      +32.0   BASE floor (vs -7 now)
+  Revenue growth                               -22.0       +5.5   BASE floor (vs -28 now)
+  EPS growth                                   -24.0     -123.5   BASE floor (vs +100 now)
+  Pre-tax margin change                      -4340.0   -21952.8   BASE floor (vs +17613 now)
+  Energy transition: oil, gas demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.00 × (1+0.0%)² = $1.00
+  At 29x P/E (conservative):  $29.00/share
+  + Cumul. dividends (2yr):  +$0.21/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $29.00  (▲9.27 from $19.73)
+  Conservative total return:  +48% over 2yr  = +24%/yr
+
+  At 19.7x the multiple is already near its 29x median, so the conservative
+  case is a growth question: breakeven at 29x needs FY2023E EPS of $0.67,
+  i.e. -17.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $3.80  –  $26.96  (at 69th pct of range)
+  Annual dividend:      $0.10/share  (yield 0.5%)
+  Realized vol:         134% annualized (1-yr daily log returns)
+  Beta vs broad market: 2.13
+  1-sigma range (1yr):  $-6.73  –  $46.19  ($19.73 ± 134%)
+  2-sigma range (1yr):  $-33.19  –  $72.65
+  ────────────────────────────────────────────────────────────
+  Bear $0.98 requires:  ~0.7σ price move  (within normal vol range)
+  An oil and gas producer whose revenue follows prices: the stock is +391% off its April
+  low (52 weeks) while production went from -1.2% (Q3 2020) to -15.7% YoY (Q4 2020), revenue -27.5%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.05   19.6x  $   0.98    12.9%     13.5%    -0.5pp  EPS -77.7%/yr (worst year FY11-FY12, capped at 0%); P/E to its 10th pct
+  BASE        0.53   29.3x  $  15.53    45.2%     47.1%    -1.9pp  EPS -26.9%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 median
+  BULL        0.53   87.1x  $  46.16    35.2%     33.2%    +2.0pp  EPS -26.9%/yr (FY11-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.53   97.9x  $  51.89     6.6%      6.3%    +0.4pp  EPS -26.9%/yr (no 2-yr run in FY11-FY12: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $26.85  /  Market EV: $26.01  /  Current: $19.73
+  Conservative EV (2yr, ④): $29.00 + $0.21 divs = $29.21 total value
+  Downside (→ Bear $0.98): 95.0%   Upside (→ Bull $46.16): 134.0%   Ratio B 0.71x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $19.73 the market needs $26.09 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.27 against a model
+  read of 2.45: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.71x     +16%    +0.18  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.58x     +16%    +0.87  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +16%    -0.74  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.67x     +16%    +0.20  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.75x     +16%    +0.15  FAIRLY VALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.71x     +16%    +0.48  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.71x      -1%    +0.38  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.71x     +16%    +0.26  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (around the start of May) — revenue against the Q4 2020 revenue growth (no revenue guide): -27.5% YoY
+  (2) Unit costs — lease operating expense -7.0% a Boe in Q4 2020: what must hold if prices do not
+  (3) The FY21 outlook — capital spending, not revenue or EPS (Q4 2020 release): prices set revenue
+  (4) Volumes — production -15.7% in Q4 2020 against revenue -27.5%: the gap is realized oil and gas prices and the derivative line in revenues and the gains or losses on divestitures in revenues and sales of purchased oil and gas
+  (5) Capital structure at 20x — dividend $0.025 a quarter; repurchases: 'through December 31, 2020, had repurchased a total of 40 million shares at an average price of $79.18 per share.', the same total as two years before
+  ◉ BUY  |  EPP floor $17.00  |  ADD below ~$13.20  |  TRIM above $46.16
+════════════════════════════════════════════════════════════════════════
+

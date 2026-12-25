@@ -29,6 +29,10 @@ acquisitions, share issues, sales and pending deals are dated records ('deals'),
 EPS is from continuing operations attributable to common stock; two 8-Ks that recast an annual report are vintages of their own (Argentina; the successful
 efforts method). FY2014, FY2015 and FY2016 are losses and FY2013 becomes one on the new method, gaps like the earlier ones; FY2012, restated, keeps its own
 filings' verdict. ECOMMERCE (2015-01-01) and STREAMING (2015-08-04) are read as out of scope, ENERGY_TRANSITION (2015-12-12) goes on the watch list.
+2018-2021 (retro/README.md, "APA 2018-2021"; decided before any model of those years was built or scored): FY2017 (one-off benefits) and FY2018 (one-off
+charges) fail the one-off tests and FY2019 and FY2020 are losses, gaps like the earlier ones, so FY2012 stays the last usable year; the listing is Nasdaq
+alone from June 2020; the new parent's name, APA Corporation, applies from its filing (2021-03-02); EV (2020-01-01) and CRYPTO (2020-10-21) are read as
+out of scope.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
@@ -181,8 +185,8 @@ def build(as_of, facts, raw, spx, engine, out):
         for d in ("eps_excluded", "revenue_usd_b", "diluted_shares_m"):
             for k in [k for k in h[d] if int(k) <= a["fy"] - 10]:
                 del h[d][k]
-    if [n for n in facts.get("company_names", []) if n["published"] <= as_of]:
-        sys.exit(f"{as_of}: the APA builder has no encoding for a change of company name; decide one first")
+    renames = [n for n in facts.get("company_names", []) if n["published"] <= as_of and n["effective"] <= as_of]      # the ACN rule: from its filing date
+    assert {n["company"] for n in renames} <= {"APA Corporation"}, (as_of, "a change of company name needs its encoding first")
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
@@ -210,7 +214,8 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_now = eps_hist[last_fy]
     between = list(range(last_fy + 1, cur_fy))
     reason = {2008: "distorted by its write-down", 2009: "a loss after a write-down", 2013: "a loss on the successful efforts method", 2014: "a loss after write-downs",
-              2015: "a loss after write-downs", 2016: "a loss"}
+              2015: "a loss after write-downs", 2016: "a loss", 2017: "distorted by one-off benefits", 2018: "distorted by one-off charges",
+              2019: "a loss after write-downs", 2020: "a loss after write-downs"}
     assert set(between) <= set(excluded) & set(reason), (as_of, "an excluded year needs its reason in the label")
     gap_text = " (" + "; ".join(f"FY{y % 100:02d} excluded: {reason[y]}" for y in between) + ")" if between else ""
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} (GAAP) stands" + gap_text
@@ -245,7 +250,7 @@ def build(as_of, facts, raw, spx, engine, out):
     listing = [x for x in facts["listings"] if x["published"] <= as_of and x["effective"] <= as_of]
     assert listing, (as_of, "no listing in scope")
     exchange, listed = listing[-1]["exchange"], listing[-1]["symbol"]
-    listing_ids = [listing[-1]["source"]]
+    listing_ids = [listing[-1]["source"]] + [n["source"] for n in renames[-1:]]
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -286,9 +291,10 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
-    assert live_k and live_k == ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"][:len(live_k)], \
+    assert live_k and live_k == ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"][:len(live_k)], \
         (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
     why = h["why"]
+    short = "APA" if renames else "Apache"
     if len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (the DVN reading)
         assert h.get("cloud_words"), (as_of, "CLOUD's reading states what the vintage's 10-K says of cloud")
         out_live = [x for x in live if x[1] != "ENERGY_TRANSITION"]
@@ -309,16 +315,18 @@ def build(as_of, facts, raw, spx, engine, out):
         watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
                   "reason": (f"Live: Apache's own {h['cloud_words'].split()[1]} 10-K says '{h['transition_quote']}' The stock trades at "
                              f"{close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated "
-                             "evidence shows the market pricing decarbonisation of Apache's oil and gas reserves specifically.")}]
+                             f"evidence shows the market pricing decarbonisation of {short}'s oil and gas reserves specifically.")}]
         sig_name = "Energy transition: oil, gas demand"
         trigger = "Climate rules raise costs and cut demand"
         theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
-        why += (f"; ENERGY_TRANSITION is live (from {et['live_from']}, scoped to '{et['scope']}'): Apache's reserves are oil, gas and NGLs and its "
+        why += (f"; ENERGY_TRANSITION is live (from {et['live_from']}, scoped to '{et['scope']}'): {short}'s reserves are oil, gas and NGLs and {'its' if not renames else "Apache's"} "
                 "10-K says a change in greenhouse gas rules could hurt its results, which puts the theme on the watch list, company-acknowledged, with "
-                "no dated evidence that the market prices it for Apache")
+                f"no dated evidence that the market prices it for {short}")
     cat4 = (f"(4) Volumes — production {latest['boe_pct']:+.1f}% in {latest['quarter']} against revenue {latest['sales_pct']:+.1f}%: "
             "the gap is realized oil and gas prices" + (" and the derivative line in revenues" if "deriv_m" in latest["raw"] else "")
-            + (" and the gains or losses on divestitures in revenues" if "divest_m" in latest["raw"] else ""))
+            + (" and the gains or losses on divestitures in revenues" if "divest_m" in latest["raw"] else "")
+            + (" and sales of purchased oil and gas" if "purch_m" in latest["raw"] else "")
+            + (" and the loss on previously sold Gulf of Mexico properties" if "gom_m" in latest["raw"] else ""))
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
@@ -329,7 +337,7 @@ def build(as_of, facts, raw, spx, engine, out):
                                                                                          "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
-    company = h["company"]
+    company = renames[-1]["company"] if renames else h["company"]
     ids = (list(h["sources"]) + h.get("note_sources", []) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
            + [dividend_src] + listing_ids)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
