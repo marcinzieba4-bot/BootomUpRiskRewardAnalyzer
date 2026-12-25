@@ -226,6 +226,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 GE           # the GE series (General Electric Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 DIS          # the DIS series (The Walt Disney Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 AIG          # the AIG series (American International Group, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2014-01-01 AIG          # AIG 2010-2013: also a planted segment name and reading of CLOUD
     python3 retro/tools/firewall.py 2009-01-01 HPQ          # the HPQ series (Hewlett-Packard Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 MDT          # the MDT series (Medtronic, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 CVS          # the CVS series (CVS Caremark Corporation) in staging/retrospective
@@ -10209,6 +10210,9 @@ try:
                  prev_fy_combined_ratio=199.0, prev_fy_sales_growth=-99.0, prev_fy_npe_growth=-99.0, tax_rate=0.99, tax_note="PLANTED",
                  book_value_ps=0.01, groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED",
                  pe_window_start="1990-01-02", kind="CYCLICAL", margin_signal_name="PLANTED")
+        # AIG 2010-2013: a later name of the property and casualty line and a later reading of CLOUD
+        v.update(gi_name="PLANTED", cloud_note="PLANTED")
+        last["gi_name"] = q4["gi_name"] = "PLANTED"
     # </AIG firewall block>
     # <HPQ firewall block>
     if TICKER == "HPQ":    # absurd full-year actuals on a later Q4 print for the year after the latest one public before CUTOFF; a later guide in each

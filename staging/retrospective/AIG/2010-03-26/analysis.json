@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AIG",
+ "company": "American International Group, Inc.",
+ "as_of": "2010-03-26",
+ "price_date": "2010-03-26",
+ "price": 34.21,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premiums, combined ratio, investment income, book value and pre-tax margin signals (the CB set) with AIG's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "AIG 'is a holding company which, through its subsidiaries, is engaged primarily in a broad range of insurance and insurance-related activities in the United States and abroad.' (FY2009 10-K, Item 1); 'AIG has been significantly and adversely affected by the market turmoil in late 2008 and early 2009, and, despite the recovery in the markets in mid and late 2009, is subject to significant risks, as discussed below.' (Item 1A); 'After consideration, management believes that it will have adequate liquidity to finance and operate AIG's businesses and continue as a going concern for at least the next twelve months.' (Item 7); the FY2009 10-K calls the airline industry of its aircraft lessor cyclical ('The airline industry is sensitive to changes in economic conditions and is cyclical and highly competitive.'), never AIG or its insurance business, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for an insurance and financial services group on this date (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "AIG 'is a holding company which, through its subsidiaries, is engaged primarily in a broad range of insurance and insurance-related activities in the United States and abroad.' (FY2009 10-K, Item 1); 'AIG has been significantly and adversely affected by the market turmoil in late 2008 and early 2009, and, despite the recovery in the markets in mid and late 2009, is subject to significant risks, as discussed below.' (Item 1A); 'After consideration, management believes that it will have adequate liquidity to finance and operate AIG's businesses and continue as a going concern for at least the next twelve months.' (Item 7); the FY2009 10-K calls the airline industry of its aircraft lessor cyclical ('The airline industry is sensitive to changes in economic conditions and is cyclical and highly competitive.'), never AIG or its insurance business, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for an insurance and financial services group on this date (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.00x; -94% to EPP floor; model-vs-market gap +1.45; conservative 2yr +463090%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.0,
+  "ratio_b_fmt": "-0.00x",
+  "epp": 604.38,
+  "epp_gap_pct": -94.3,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.9,
+  "sca": 0.35,
+  "adj_composite": 2.45,
+  "market_composite": 1.0,
+  "adj_gap": 1.45,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 463090.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.57,
+    "pe": 12.9,
+    "price": 97.65,
+    "desc": "EPS -58.1%/yr (worst year FY00-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8363.88,
+    "pe": 19.8,
+    "price": 165604.82,
+    "desc": "EPS +1291.9%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 8363.88,
+    "pe": 33.2,
+    "price": 277680.82,
+    "desc": "EPS +1291.9%/yr (FY00-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8363.88,
+    "pe": 49.2,
+    "price": 411502.9,
+    "desc": "EPS +1291.9%/yr (best 2-yr run FY00-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -94.3,
+   "adj_gap": 1.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 463090.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -94.3,
+   "adj_gap": 1.35,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 463090.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -94.3,
+   "adj_gap": 1.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 463090.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -94.3,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 463090.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -94.3,
+   "adj_gap": 1.35,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 463090.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -94.3,
+   "adj_gap": 1.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 463090.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -95.3,
+   "adj_gap": 1.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 463090.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -94.3,
+   "adj_gap": 1.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 463090.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "AIG (retrospective, 2010-03-26) ◉ BUY — Ratio B -0.00x (-185.4% downside to Bear $97.65 / +811594.9% upside to Bull $277680.82) | Adj composite 2.45 vs market 1.00: gap +1.45 [UNDERVALUED] | -94% above the EPP floor $604.38 (14x FY10E $43.17) | Conservative 2-yr case: +463090.3% total (+231545.1%/yr) | At 0.8x FY10E the 15% hurdle price $45.24 sits at or below the BASE case; revenue n/r YoY in Q4 2009, forward revenues +1292.2% (Q4 2009 year-to-date revenue growth (no Q1 2010 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AG43",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-26 07:20 ET, before the open",
+   "title": "AIG FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746910001465/0001047469-10-001465.txt",
+   "supports": "2005-2009 EPS and revenue, the 2007-2009 diluted share counts, the business and the quarterly table"
+  },
+  {
+   "id": "AG8",
+   "published": "2006-03-17",
+   "filed": "accepted 2006-03-16 16:10 ET, after the close: the next trading day",
+   "title": "AIG FY2004 10-K/A (2000-2004 restated)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012306003272/0000950123-06-003272.txt",
+   "supports": "2000 EPS and revenue and the 2000-2002 diluted share counts, restated; rule T 2000-2001 and book value per share 2003-2004"
+  },
+  {
+   "id": "AG9",
+   "published": "2006-03-17",
+   "filed": "accepted 2006-03-16 16:29 ET, after the close: the next trading day",
+   "title": "AIG FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012306003276/0000950123-06-003276.txt",
+   "supports": "2001 EPS and revenue, restated; the 2003 diluted share count; rule T 2001-2002 and book value per share 2004-2005"
+  },
+  {
+   "id": "AG10",
+   "published": "2007-03-02",
+   "filed": "accepted 2007-03-01 16:02 ET, after the close: the next trading day",
+   "title": "AIG FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012307003026/0000950123-07-003026.txt",
+   "supports": "2002-2006 EPS and revenue, the 2004-2006 diluted share counts, the business; rule T 2002-2006"
+  },
+  {
+   "id": "AG16",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-28 17:29 ET, after the close: the next trading day",
+   "title": "AIG FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012308002280/0000950123-08-002280.txt",
+   "supports": "2003-2007 EPS and revenue, the 2005-2007 diluted share counts, the business and the quarterly table"
+  },
+  {
+   "id": "AG31",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-03-02 06:17 ET, before the open",
+   "title": "AIG FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012309003734/0000950123-09-003734.txt",
+   "supports": "2004-2008 EPS and revenue, the 2006-2008 diluted share counts, the business and the quarterly table"
+  },
+  {
+   "id": "AG44",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-26 07:39 ET, before the open",
+   "title": "AIG Q4 2009 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012310017499/0000950123-10-017499.txt",
+   "supports": "the Q4 2009 print"
+  },
+  {
+   "id": "AG40",
+   "published": "2009-11-06",
+   "filed": "accepted 2009-11-06 07:15 ET, before the open",
+   "title": "AIG Q3 2009 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012309058817/0000950123-09-058817.txt",
+   "supports": "the Q3 2009 print"
+  },
+  {
+   "id": "AG24",
+   "published": "2008-09-24",
+   "filed": "accepted 2008-09-23 17:00 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2008-09-23 (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012308011312/0000950123-08-011312.txt",
+   "supports": "the dividend suspension"
+  },
+  {
+   "id": "AG46",
+   "published": "2010-03-12",
+   "filed": "accepted 2010-03-11 17:25 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2010-03-11 (Item 1.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012310023679/0000950123-10-023679.txt",
+   "supports": "the agreement to sell ALICO to MetLife"
+  },
+  {
+   "id": "AG36",
+   "published": "2009-06-08",
+   "filed": "accepted 2009-06-05 16:42 ET, after the close: the next trading day",
+   "title": "AIG 2009 proxy statement (DEF 14A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000093041309003116/0000930413-09-003116.txt",
+   "supports": "the one-for-twenty reverse stock split"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-03-26",
+   "title": "Yahoo Finance daily prices, AIG and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AIG/history",
+   "supports": "close $34.21 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY08 ex-FY09 P/E distribution from 2000-03-27"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

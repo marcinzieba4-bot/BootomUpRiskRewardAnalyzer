@@ -295,6 +295,370 @@
    "title": "AIG 8-K of 2009-12-01 (Item 1.01)",
    "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012309067031/0000950123-09-067031.txt",
    "supports": "the closing of the AIA and ALICO transactions"
+  },
+  "AG43": {
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-26 07:20 ET, before the open",
+   "title": "AIG FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746910001465/0001047469-10-001465.txt",
+   "supports": "2005-2009 EPS and revenue, the 2007-2009 diluted share counts, the business and the quarterly table"
+  },
+  "AG44": {
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-26 07:39 ET, before the open",
+   "title": "AIG Q4 2009 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012310017499/0000950123-10-017499.txt",
+   "supports": "the Q4 2009 print"
+  },
+  "AG45": {
+   "published": "2010-03-05",
+   "filed": "accepted 2010-03-05 15:05 ET, during the session",
+   "title": "AIG 8-K of 2010-03-05 (Item 1.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012310021501/0000950123-10-021501.txt",
+   "supports": "the agreement to sell AIA to Prudential plc"
+  },
+  "AG46": {
+   "published": "2010-03-12",
+   "filed": "accepted 2010-03-11 17:25 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2010-03-11 (Item 1.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012310023679/0000950123-10-023679.txt",
+   "supports": "the agreement to sell ALICO to MetLife"
+  },
+  "AG47": {
+   "published": "2010-05-07",
+   "filed": "accepted 2010-05-07 07:14 ET, before the open",
+   "title": "AIG Q1 2010 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746910004918/0001047469-10-004918.txt",
+   "supports": "the Q1 2010 statement of income"
+  },
+  "AG48": {
+   "published": "2010-05-07",
+   "filed": "accepted 2010-05-07 07:31 ET, before the open",
+   "title": "AIG Q1 2010 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012310045988/0000950123-10-045988.txt",
+   "supports": "the Q1 2010 print"
+  },
+  "AG49": {
+   "published": "2010-06-03",
+   "filed": "accepted 2010-06-02 19:13 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2010-06-02 (Item 1.02)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012310055283/0000950123-10-055283.txt",
+   "supports": "the end of the AIA sale agreement"
+  },
+  "AG50": {
+   "published": "2010-08-06",
+   "filed": "accepted 2010-08-06 07:10 ET, before the open",
+   "title": "AIG Q2 2010 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746910007097/0001047469-10-007097.txt",
+   "supports": "the Q2 2010 statement of income"
+  },
+  "AG51": {
+   "published": "2010-08-06",
+   "filed": "accepted 2010-08-06 07:36 ET, before the open",
+   "title": "AIG Q2 2010 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012310073778/0000950123-10-073778.txt",
+   "supports": "the Q2 2010 print"
+  },
+  "AG52": {
+   "published": "2010-08-06",
+   "filed": "accepted 2010-08-06 08:01 ET, before the open",
+   "title": "AIG 8-K of 2010-08-06 (Item 8.01): the FY2009 10-K recast for ALICO",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746910007100/0001047469-10-007100.txt",
+   "supports": "2005-2009 EPS and revenue with ALICO in discontinued operations"
+  },
+  "AG53": {
+   "published": "2010-09-30",
+   "filed": "accepted 2010-09-30 07:11 ET, before the open",
+   "title": "AIG 8-K of 2010-09-30 (Item 1.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012310090261/0000950123-10-090261.txt",
+   "supports": "the agreement in principle to recapitalize AIG"
+  },
+  "AG54": {
+   "published": "2010-11-05",
+   "filed": "accepted 2010-11-04 17:29 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2010-11-04 (Item 2.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012310101056/0000950123-10-101056.txt",
+   "supports": "the AIA public offering and the ALICO sale"
+  },
+  "AG55": {
+   "published": "2010-11-05",
+   "filed": "accepted 2010-11-05 07:10 ET, before the open",
+   "title": "AIG Q3 2010 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746910009269/0001047469-10-009269.txt",
+   "supports": "the Q3 2010 statement of income"
+  },
+  "AG56": {
+   "published": "2010-11-05",
+   "filed": "accepted 2010-11-05 07:34 ET, before the open",
+   "title": "AIG Q3 2010 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012310101323/0000950123-10-101323.txt",
+   "supports": "the Q3 2010 print"
+  },
+  "AG57": {
+   "published": "2010-11-08",
+   "filed": "accepted 2010-11-05 16:25 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2010-11-05 (Item 8.01): the FY2009 10-K recast for ALICO, AGF, AIG Star and AIG Edison",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746910009326/0001047469-10-009326.txt",
+   "supports": "2005-2009 EPS and revenue with those businesses in discontinued operations"
+  },
+  "AG58": {
+   "published": "2010-12-08",
+   "filed": "accepted 2010-12-08 15:46 ET, during the session",
+   "title": "AIG 8-K of 2010-12-08 (Item 1.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012310111979/0000950123-10-111979.txt",
+   "supports": "the Master Transaction Agreement of the recapitalization"
+  },
+  "AG59": {
+   "published": "2011-01-07",
+   "filed": "accepted 2011-01-06 21:14 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2011-01-06 (Items 1.01, 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012311001181/0000950123-11-001181.txt",
+   "supports": "the warrants declared as a dividend"
+  },
+  "AG60": {
+   "published": "2011-01-18",
+   "filed": "accepted 2011-01-14 17:10 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2011-01-14 (Items 1.01, 3.02, 5.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012311003061/0000950123-11-003061.txt",
+   "supports": "the closing of the recapitalization"
+  },
+  "AG61": {
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-24 16:36 ET, after the close: the next trading day",
+   "title": "AIG FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746911001283/0001047469-11-001283.txt",
+   "supports": "2006-2010 EPS and revenue, the 2008-2010 diluted share counts, the business and the quarterly table"
+  },
+  "AG62": {
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-24 17:04 ET, after the close: the next trading day",
+   "title": "AIG Q4 2010 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012311017929/0000950123-11-017929.txt",
+   "supports": "the Q4 2010 print"
+  },
+  "AG63": {
+   "published": "2011-05-06",
+   "filed": "accepted 2011-05-05 17:07 ET, after the close: the next trading day",
+   "title": "AIG Q1 2011 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746911004647/0001047469-11-004647.txt",
+   "supports": "the Q1 2011 statement of income; the long-term aspirational goals"
+  },
+  "AG64": {
+   "published": "2011-05-06",
+   "filed": "accepted 2011-05-05 17:56 ET, after the close: the next trading day",
+   "title": "AIG Q1 2011 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012311045827/0000950123-11-045827.txt",
+   "supports": "the Q1 2011 print"
+  },
+  "AG65": {
+   "published": "2011-05-27",
+   "filed": "accepted 2011-05-27 12:35 ET, during the session",
+   "title": "AIG 8-K of 2011-05-27 (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012311054813/0000950123-11-054813.txt",
+   "supports": "the May 2011 common stock offering"
+  },
+  "AG66": {
+   "published": "2011-08-05",
+   "filed": "accepted 2011-08-04 16:14 ET, after the close: the next trading day",
+   "title": "AIG Q2 2011 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746911006953/0001047469-11-006953.txt",
+   "supports": "the Q2 2011 statement of operations"
+  },
+  "AG67": {
+   "published": "2011-08-05",
+   "filed": "accepted 2011-08-04 16:26 ET, after the close: the next trading day",
+   "title": "AIG Q2 2011 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012311072938/0000950123-11-072938.txt",
+   "supports": "the Q2 2011 print"
+  },
+  "AG68": {
+   "published": "2011-11-04",
+   "filed": "accepted 2011-11-03 16:24 ET, after the close: the next trading day",
+   "title": "AIG Q3 2011 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746911009000/0001047469-11-009000.txt",
+   "supports": "the Q3 2011 statement of operations"
+  },
+  "AG69": {
+   "published": "2011-11-04",
+   "filed": "accepted 2011-11-03 19:22 ET, after the close: the next trading day",
+   "title": "AIG Q3 2011 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012311094976/0000950123-11-094976.txt",
+   "supports": "the Q3 2011 print"
+  },
+  "AG70": {
+   "published": "2012-02-24",
+   "filed": "accepted 2012-02-23 16:07 ET, after the close: the next trading day",
+   "title": "AIG FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746912001369/0001047469-12-001369.txt",
+   "supports": "2007-2011 EPS and revenue, the 2009-2011 diluted share counts, the business and the quarterly table"
+  },
+  "AG71": {
+   "published": "2012-02-24",
+   "filed": "accepted 2012-02-23 16:46 ET, after the close: the next trading day",
+   "title": "AIG Q4 2011 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312512075458/0001193125-12-075458.txt",
+   "supports": "the Q4 2011 print"
+  },
+  "AG72": {
+   "published": "2012-03-13",
+   "filed": "accepted 2012-03-13 14:15 ET, during the session",
+   "title": "AIG 8-K of 2012-03-13 (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312512111718/0001193125-12-111718.txt",
+   "supports": "the Treasury Department's sale of March 2012"
+  },
+  "AG73": {
+   "published": "2012-05-04",
+   "filed": "accepted 2012-05-03 16:02 ET, after the close: the next trading day",
+   "title": "AIG Q1 2012 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746912005310/0001047469-12-005310.txt",
+   "supports": "the Q1 2012 statement of operations"
+  },
+  "AG74": {
+   "published": "2012-05-04",
+   "filed": "accepted 2012-05-03 16:03 ET, after the close: the next trading day",
+   "title": "AIG Q1 2012 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312512208391/0001193125-12-208391.txt",
+   "supports": "the Q1 2012 print"
+  },
+  "AG75": {
+   "published": "2012-05-04",
+   "filed": "accepted 2012-05-04 12:04 ET, during the session",
+   "title": "AIG 8-K of 2012-05-04 (Item 8.01): the FY2011 10-K recast for the acquisition cost standard",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746912005364/0001047469-12-005364.txt",
+   "supports": "2007-2011 EPS and revenue under the new standard"
+  },
+  "AG76": {
+   "published": "2012-05-10",
+   "filed": "accepted 2012-05-10 15:25 ET, during the session",
+   "title": "AIG 8-K of 2012-05-10 (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312512225240/0001193125-12-225240.txt",
+   "supports": "the Treasury Department's sale of May 2012"
+  },
+  "AG77": {
+   "published": "2012-08-03",
+   "filed": "accepted 2012-08-02 16:02 ET, after the close: the next trading day",
+   "title": "AIG Q2 2012 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746912007690/0001047469-12-007690.txt",
+   "supports": "the Q2 2012 statement of operations"
+  },
+  "AG78": {
+   "published": "2012-08-03",
+   "filed": "accepted 2012-08-02 16:03 ET, after the close: the next trading day",
+   "title": "AIG Q2 2012 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312512331803/0001193125-12-331803.txt",
+   "supports": "the Q2 2012 print"
+  },
+  "AG79": {
+   "published": "2012-08-09",
+   "filed": "accepted 2012-08-08 17:07 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2012-08-08 (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312512344306/0001193125-12-344306.txt",
+   "supports": "the Treasury Department's sale of August 2012"
+  },
+  "AG80": {
+   "published": "2012-09-17",
+   "filed": "accepted 2012-09-14 16:32 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2012-09-14 (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312512392620/0001193125-12-392620.txt",
+   "supports": "the Treasury Department's sale of September 2012"
+  },
+  "AG81": {
+   "published": "2012-11-02",
+   "filed": "accepted 2012-11-01 16:04 ET, after the close: the next trading day",
+   "title": "AIG Q3 2012 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746912009952/0001047469-12-009952.txt",
+   "supports": "the Q3 2012 statement of operations"
+  },
+  "AG82": {
+   "published": "2012-11-02",
+   "filed": "accepted 2012-11-01 16:03 ET, after the close: the next trading day",
+   "title": "AIG Q3 2012 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312512446488/0001193125-12-446488.txt",
+   "supports": "the Q3 2012 print"
+  },
+  "AG83": {
+   "published": "2012-12-10",
+   "filed": "accepted 2012-12-10 08:03 ET, before the open",
+   "title": "AIG 8-K of 2012-12-10 (Items 1.01, 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312512496126/0001193125-12-496126.txt",
+   "supports": "the agreement to sell 80.1% of ILFC"
+  },
+  "AG84": {
+   "published": "2012-12-14",
+   "filed": "accepted 2012-12-14 11:55 ET, during the session",
+   "title": "AIG 8-K of 2012-12-14 (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312512502847/0001193125-12-502847.txt",
+   "supports": "the Treasury Department's sale of December 2012"
+  },
+  "AG85": {
+   "published": "2013-02-22",
+   "filed": "accepted 2013-02-21 16:08 ET, after the close: the next trading day",
+   "title": "AIG FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746913001390/0001047469-13-001390.txt",
+   "supports": "2008-2012 EPS and revenue, the 2010-2012 diluted share counts, the business and the quarterly table"
+  },
+  "AG86": {
+   "published": "2013-02-22",
+   "filed": "accepted 2013-02-21 16:06 ET, after the close: the next trading day",
+   "title": "AIG Q4 2012 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312513069290/0001193125-13-069290.txt",
+   "supports": "the Q4 2012 print"
+  },
+  "AG87": {
+   "published": "2013-05-03",
+   "filed": "accepted 2013-05-02 16:06 ET, after the close: the next trading day",
+   "title": "AIG Q1 2013 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312513196027/0001193125-13-196027.txt",
+   "supports": "the Q1 2013 print"
+  },
+  "AG88": {
+   "published": "2013-05-03",
+   "filed": "accepted 2013-05-02 16:12 ET, after the close: the next trading day",
+   "title": "AIG Q1 2013 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746913005458/0001047469-13-005458.txt",
+   "supports": "the Q1 2013 statement of income"
+  },
+  "AG89": {
+   "published": "2013-08-02",
+   "filed": "accepted 2013-08-01 16:22 ET, after the close: the next trading day",
+   "title": "AIG press release of 2013-08-01 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312513315119/0001193125-13-315119.txt",
+   "supports": "the $0.10 dividend and the repurchase authorization"
+  },
+  "AG90": {
+   "published": "2013-08-02",
+   "filed": "accepted 2013-08-01 17:24 ET, after the close: the next trading day",
+   "title": "AIG Q2 2013 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312513315318/0001193125-13-315318.txt",
+   "supports": "the Q2 2013 print"
+  },
+  "AG91": {
+   "published": "2013-08-06",
+   "filed": "accepted 2013-08-05 16:15 ET, after the close: the next trading day",
+   "title": "AIG Q2 2013 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746913008075/0001047469-13-008075.txt",
+   "supports": "the Q2 2013 statement of income"
+  },
+  "AG92": {
+   "published": "2013-11-01",
+   "filed": "accepted 2013-10-31 16:05 ET, after the close: the next trading day",
+   "title": "AIG Q3 2013 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746913010141/0001047469-13-010141.txt",
+   "supports": "the Q3 2013 statement of income"
+  },
+  "AG93": {
+   "published": "2013-11-01",
+   "filed": "accepted 2013-10-31 16:06 ET, after the close: the next trading day",
+   "title": "AIG Q3 2013 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312513420837/0001193125-13-420837.txt",
+   "supports": "the Q3 2013 print"
+  },
+  "AG94": {
+   "published": "2013-12-16",
+   "filed": "accepted 2013-12-16 06:32 ET, before the open",
+   "title": "AIG 8-K of 2013-12-16 (Items 1.01, 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312513473821/0001193125-13-473821.txt",
+   "supports": "the agreement to sell ILFC to AerCap"
   }
  },
  "history_vintages": [
@@ -992,6 +1356,1298 @@
     "Other income | (537) | 17,207 | 12,998 | 15,546 | 12,068"
    ],
    "groups_basis": "FY08 total revenues by line (FY08 growth)"
+  },
+  {
+   "published": "2010-02-26",
+   "sources": [
+    "AG43"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY09",
+   "eps_normalized": {
+    "2000": 2.29,
+    "2001": 1.59,
+    "2002": 2.17,
+    "2003": 3.07,
+    "2004": 3.79,
+    "2005": 77.63,
+    "2006": 103.07,
+    "2007": 43.17
+   },
+   "eps_sources": {
+    "2000": "AG8",
+    "2001": "AG9",
+    "2002": "AG10",
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG43",
+    "2006": "AG43",
+    "2007": "AG43",
+    "2008": "AG43",
+    "2009": "AG43"
+   },
+   "eps_published": {
+    "2000": "2006-03-17",
+    "2001": "2006-03-17",
+    "2002": "2007-03-02",
+    "2003": "2008-02-29",
+    "2004": "2009-03-02",
+    "2005": "2010-02-26",
+    "2006": "2010-02-26",
+    "2007": "2010-02-26",
+    "2008": "2010-02-26",
+    "2009": "2010-02-26"
+   },
+   "eps_excluded": {
+    "2008": "a loss, $(737.12) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2009": "a loss, $(86.30) a share from continuing operations, and a loss on the company's adjusted figure too"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2000": 56.7,
+    "2001": 59.958,
+    "2002": 66.171,
+    "2003": 79.601,
+    "2004": 97.823,
+    "2005": 102.729,
+    "2006": 106.926,
+    "2007": 103.632,
+    "2008": 6.896,
+    "2009": 96.004
+   },
+   "revenue_sources": {
+    "2000": "AG8",
+    "2001": "AG9",
+    "2002": "AG10",
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG43",
+    "2006": "AG43",
+    "2007": "AG43",
+    "2008": "AG43",
+    "2009": "AG43"
+   },
+   "diluted_shares_m": {
+    "2000": 2638.0,
+    "2001": 2659.0,
+    "2002": 2643.0,
+    "2003": 2637.0,
+    "2004": 2637.0,
+    "2005": 2627.0,
+    "2006": 2623.0,
+    "2007": 129.901035,
+    "2008": 131.714245,
+    "2009": 135.324896
+   },
+   "shares_sources": {
+    "2000": "AG8",
+    "2001": "AG8",
+    "2002": "AG8",
+    "2003": "AG9",
+    "2004": "AG10",
+    "2005": "AG16",
+    "2006": "AG31",
+    "2007": "AG43",
+    "2008": "AG43",
+    "2009": "AG43"
+   },
+   "shares_published": {
+    "2000": "2006-03-17",
+    "2001": "2006-03-17",
+    "2002": "2006-03-17",
+    "2003": "2006-03-17",
+    "2004": "2007-03-02",
+    "2005": "2008-02-29",
+    "2006": "2009-03-02",
+    "2007": "2010-02-26",
+    "2008": "2010-02-26",
+    "2009": "2010-02-26"
+   },
+   "shares_rows": {
+    "2000": "Diluted | 2,638 | 2,638 | 2,638",
+    "2001": "Diluted | 2,659 | 2,659 | 2,659",
+    "2002": "Diluted | 2,643 | 2,643 | 2,643",
+    "2003": "Diluted | 2,627 | 2,637 | 2,637",
+    "2004": "Diluted | 2,623 | 2,627 | 2,637",
+    "2005": "Diluted | 2,598 | 2,623 | 2,627",
+    "2006": "Diluted | 2,634 | 2,598 | 2,623",
+    "2007": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2008": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2009": "Diluted | 135,324,896 | 131,714,245 | 129,901,035"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": -14.22,
+   "prev_fy_op_margin_note": "FY09 income (loss) from continuing operations before income taxes $-13,648M / total revenues $96,004M (AIG FY2009 10-K)",
+   "prev_fy_combined_ratio": 108.0,
+   "gi_name": "General Insurance",
+   "prev_fy_sales_growth": 1292.2,
+   "prev_fy_npe_growth": -17.6,
+   "tax_rate": 0.1376,
+   "tax_note": "FY09 income taxes $-1,878M on pre-tax $-13,648M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 96,004 | 6,896 | 103,632 | 106,926 | 102,729",
+    "Premiums and other considerations | 64,702 | 78,564 | 74,753 | 69,565 | 65,588",
+    "Net investment income | 25,239 | 11,433 | 30,051 | 27,612 | 24,480",
+    "Income (loss) from continuing operations before income tax expense (benefit) and cumulative effect of change in accounting principles(b)(e)(f) | (13,648) | (106,528) | 8,134 | 20,990 | 14,870",
+    "Income tax expense (benefit)(g) | (1,878) | (8,894) | 1,267 | 6,368 | 4,224",
+    "Income (loss) before cumulative effect of change in accounting principles | (86.30) | (737.12) | 43.17 | 103.07 | 77.63"
+   ],
+   "business_line": "insurance and financial services: General Insurance, Domestic and Foreign Life Insurance & Retirement Services, and Financial Services",
+   "kind": "DURABLE",
+   "why": "AIG 'is a holding company which, through its subsidiaries, is engaged primarily in a broad range of insurance and insurance-related activities in the United States and abroad.' (FY2009 10-K, Item 1); 'AIG has been significantly and adversely affected by the market turmoil in late 2008 and early 2009, and, despite the recovery in the markets in mid and late 2009, is subject to significant risks, as discussed below.' (Item 1A); 'After consideration, management believes that it will have adequate liquidity to finance and operate AIG's businesses and continue as a going concern for at least the next twelve months.' (Item 7); the FY2009 10-K calls the airline industry of its aircraft lessor cyclical ('The airline industry is sensitive to changes in economic conditions and is cyclical and highly competitive.'), never AIG or its insurance business, so DURABLE (label only)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2005-2009 with Nan Shan in discontinued operations, the FY2009 10-K; the years before 2005 as earlier 10-Ks report them, before any of these businesses was discontinued); the company's 'adjusted net income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY07 is kept at $43.17: the $11.5 billion unrealized market valuation loss on the super senior credit default swap portfolio is a mark on positions held, reported in both the third and the fourth quarter and inside the company's own adjusted net income of that year",
+   "book_value_ps": 516.94,
+   "groups": [
+    [
+     "Premiums",
+     64.702,
+     -17.6
+    ],
+    [
+     "Net investment income",
+     25.239,
+     120.8
+    ],
+    [
+     "Net realized capital gains",
+     -6.854,
+     null
+    ],
+    [
+     "AIGFP super senior CDS marks",
+     1.418,
+     null
+    ],
+    [
+     "Other income",
+     11.499,
+     null
+    ]
+   ],
+   "group_rows": [
+    "Premiums and other considerations | 64,702 | 78,564 | 74,753 | 69,565 | 65,588",
+    "Net investment income | 25,239 | 11,433 | 30,051 | 27,612 | 24,480",
+    "Net realized capital gains (losses) | (6,854) | (52,705) | (3,501) | 62 | 601",
+    "Unrealized market valuation gains (losses) on AIGFP super senior credit default swap portfolio | 1,418 | (28,602) | (11,472) | - | -",
+    "Other income | 11,499 | (1,794) | 13,801 | 9,687 | 12,060"
+   ],
+   "groups_basis": "FY09 total revenues by line (FY09 growth)",
+   "prev_fy_pretax_margin": -14.22,
+   "prev_fy_pretax_margin_note": "FY09 income (loss) from continuing operations before income taxes $-13,648M / total revenues $96,004M (AIG FY2009 10-K)"
+  },
+  {
+   "published": "2010-08-06",
+   "sources": [
+    "AG52"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY09",
+   "eps_normalized": {
+    "2000": 2.29,
+    "2001": 1.59,
+    "2002": 2.17,
+    "2003": 3.07,
+    "2004": 3.79,
+    "2005": 67.12,
+    "2006": 90.63,
+    "2007": 32.33
+   },
+   "eps_sources": {
+    "2000": "AG8",
+    "2001": "AG9",
+    "2002": "AG10",
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG52",
+    "2006": "AG52",
+    "2007": "AG52",
+    "2008": "AG52",
+    "2009": "AG52"
+   },
+   "eps_published": {
+    "2000": "2006-03-17",
+    "2001": "2006-03-17",
+    "2002": "2007-03-02",
+    "2003": "2008-02-29",
+    "2004": "2009-03-02",
+    "2005": "2010-08-06",
+    "2006": "2010-08-06",
+    "2007": "2010-08-06",
+    "2008": "2010-08-06",
+    "2009": "2010-08-06"
+   },
+   "eps_excluded": {
+    "2008": "a loss, $(724.75) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2009": "a loss, $(97.72) a share from continuing operations, and a loss on the company's adjusted figure too"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2000": 56.7,
+    "2001": 59.958,
+    "2002": 66.171,
+    "2003": 79.601,
+    "2004": 97.823,
+    "2005": 90.508,
+    "2006": 93.986,
+    "2007": 89.054,
+    "2008": -1.846,
+    "2009": 82.123
+   },
+   "revenue_sources": {
+    "2000": "AG8",
+    "2001": "AG9",
+    "2002": "AG10",
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG52",
+    "2006": "AG52",
+    "2007": "AG52",
+    "2008": "AG52",
+    "2009": "AG52"
+   },
+   "diluted_shares_m": {
+    "2000": 2638.0,
+    "2001": 2659.0,
+    "2002": 2643.0,
+    "2003": 2637.0,
+    "2004": 2637.0,
+    "2005": 2627.0,
+    "2006": 2623.0,
+    "2007": 129.901035,
+    "2008": 131.714245,
+    "2009": 135.324896
+   },
+   "shares_sources": {
+    "2000": "AG8",
+    "2001": "AG8",
+    "2002": "AG8",
+    "2003": "AG9",
+    "2004": "AG10",
+    "2005": "AG16",
+    "2006": "AG31",
+    "2007": "AG52",
+    "2008": "AG52",
+    "2009": "AG52"
+   },
+   "shares_published": {
+    "2000": "2006-03-17",
+    "2001": "2006-03-17",
+    "2002": "2006-03-17",
+    "2003": "2006-03-17",
+    "2004": "2007-03-02",
+    "2005": "2008-02-29",
+    "2006": "2009-03-02",
+    "2007": "2010-08-06",
+    "2008": "2010-08-06",
+    "2009": "2010-08-06"
+   },
+   "shares_rows": {
+    "2000": "Diluted | 2,638 | 2,638 | 2,638",
+    "2001": "Diluted | 2,659 | 2,659 | 2,659",
+    "2002": "Diluted | 2,643 | 2,643 | 2,643",
+    "2003": "Diluted | 2,627 | 2,637 | 2,637",
+    "2004": "Diluted | 2,623 | 2,627 | 2,637",
+    "2005": "Diluted | 2,598 | 2,623 | 2,627",
+    "2006": "Diluted | 2,634 | 2,598 | 2,623",
+    "2007": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2008": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2009": "Diluted | 135,324,896 | 131,714,245 | 129,901,035"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": -18.1,
+   "prev_fy_op_margin_note": "FY09 income (loss) from continuing operations before income taxes $-14,862M / total revenues $82,123M (AIG 8-K of 2010-08-06 (Item 8.01): the FY2009 10-K recast for ALICO)",
+   "prev_fy_combined_ratio": 108.0,
+   "gi_name": "General Insurance",
+   "prev_fy_sales_growth": null,
+   "prev_fy_npe_growth": -17.6,
+   "tax_rate": 0.1009,
+   "tax_note": "FY09 income taxes $-1,500M on pre-tax $-14,862M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 82,123 | (1,846) | 89,054 | 93,986 | 90,508",
+    "Premiums and other considerations | 54,767 | 66,460 | 64,629 | 60,940 | 57,803",
+    "Net investment income | 20,373 | 11,633 | 25,302 | 23,595 | 20,284",
+    "Income (loss) from continuing operations before income tax expense (benefit) and cumulative effect of change in accounting principles(b)(e)(f) | (14,862) | (105,302) | 5,929 | 18,290 | 12,684",
+    "Income tax expense (benefit)(g) | (1,500) | (9,256) | 521 | 5,394 | 3,484",
+    "Income (loss) before cumulative effect of change in accounting principles | (97.72) | (724.75) | 32.33 | 90.63 | 67.12"
+   ],
+   "business_line": "insurance and financial services: General Insurance, Domestic and Foreign Life Insurance & Retirement Services, and Financial Services",
+   "kind": "DURABLE",
+   "why": "AIG 'is a holding company which, through its subsidiaries, is engaged primarily in a broad range of insurance and insurance-related activities in the United States and abroad.' (FY2009 10-K, Item 1); 'AIG has been significantly and adversely affected by the market turmoil in late 2008 and early 2009, and, despite the recovery in the markets in mid and late 2009, is subject to significant risks, as discussed below.' (Item 1A); 'After consideration, management believes that it will have adequate liquidity to finance and operate AIG's businesses and continue as a going concern for at least the next twelve months.' (Item 7); the FY2009 10-K calls the airline industry of its aircraft lessor cyclical ('The airline industry is sensitive to changes in economic conditions and is cyclical and highly competitive.'), never AIG or its insurance business, so DURABLE (label only)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2005-2009 with ALICO and Nan Shan in discontinued operations, the 8-K of 2010-08-06; the years before 2005 as earlier 10-Ks report them, before any of these businesses was discontinued); the company's 'adjusted net income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY07 is kept at $32.33: the $11.5 billion unrealized market valuation loss on the super senior credit default swap portfolio is a mark on positions held, reported in both the third and the fourth quarter and inside the company's own adjusted net income of that year",
+   "book_value_ps": 516.94,
+   "groups": [
+    [
+     "Premiums",
+     54.767,
+     -17.6
+    ],
+    [
+     "Net investment income",
+     20.373,
+     75.1
+    ],
+    [
+     "Net realized capital gains",
+     -5.935,
+     null
+    ],
+    [
+     "AIGFP super senior CDS marks",
+     1.418,
+     null
+    ],
+    [
+     "Other income",
+     11.5,
+     null
+    ]
+   ],
+   "group_rows": [
+    "Premiums and other considerations | 54,767 | 66,460 | 64,629 | 60,940 | 57,803",
+    "Net investment income | 20,373 | 11,633 | 25,302 | 23,595 | 20,284",
+    "Net realized capital gains (losses) | (5,935) | (49,544) | (3,206) | (89) | 455",
+    "Unrealized market valuation gains (losses) on AIGFP super senior credit default swap portfolio | 1,418 | (28,602) | (11,472) | - | -",
+    "Other income | 11,500 | (1,793) | 13,801 | 9,540 | 11,966"
+   ],
+   "groups_basis": "FY09 total revenues by line (FY09 growth)",
+   "prev_fy_pretax_margin": -18.1,
+   "prev_fy_pretax_margin_note": "FY09 income (loss) from continuing operations before income taxes $-14,862M / total revenues $82,123M (AIG 8-K of 2010-08-06 (Item 8.01): the FY2009 10-K recast for ALICO)"
+  },
+  {
+   "published": "2010-11-08",
+   "sources": [
+    "AG57"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY09",
+   "eps_normalized": {
+    "2000": 2.29,
+    "2001": 1.59,
+    "2002": 2.17,
+    "2003": 3.07,
+    "2004": 3.79,
+    "2005": 57.36,
+    "2006": 80.76,
+    "2007": 26.18
+   },
+   "eps_sources": {
+    "2000": "AG8",
+    "2001": "AG9",
+    "2002": "AG10",
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG57",
+    "2006": "AG57",
+    "2007": "AG57",
+    "2008": "AG57",
+    "2009": "AG57"
+   },
+   "eps_published": {
+    "2000": "2006-03-17",
+    "2001": "2006-03-17",
+    "2002": "2007-03-02",
+    "2003": "2008-02-29",
+    "2004": "2009-03-02",
+    "2005": "2010-11-08",
+    "2006": "2010-11-08",
+    "2007": "2010-11-08",
+    "2008": "2010-11-08",
+    "2009": "2010-11-08"
+   },
+   "eps_excluded": {
+    "2008": "a loss, $(701.73) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2009": "a loss, $(89.72) a share from continuing operations, and a loss on the company's adjusted figure too"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2000": 56.7,
+    "2001": 59.958,
+    "2002": 66.171,
+    "2003": 79.601,
+    "2004": 97.823,
+    "2005": 83.042,
+    "2006": 86.42,
+    "2007": 81.807,
+    "2008": -6.575,
+    "2009": 75.648
+   },
+   "revenue_sources": {
+    "2000": "AG8",
+    "2001": "AG9",
+    "2002": "AG10",
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG57",
+    "2006": "AG57",
+    "2007": "AG57",
+    "2008": "AG57",
+    "2009": "AG57"
+   },
+   "diluted_shares_m": {
+    "2000": 2638.0,
+    "2001": 2659.0,
+    "2002": 2643.0,
+    "2003": 2637.0,
+    "2004": 2637.0,
+    "2005": 2627.0,
+    "2006": 2623.0,
+    "2007": 129.901035,
+    "2008": 131.714245,
+    "2009": 135.324896
+   },
+   "shares_sources": {
+    "2000": "AG8",
+    "2001": "AG8",
+    "2002": "AG8",
+    "2003": "AG9",
+    "2004": "AG10",
+    "2005": "AG16",
+    "2006": "AG31",
+    "2007": "AG57",
+    "2008": "AG57",
+    "2009": "AG57"
+   },
+   "shares_published": {
+    "2000": "2006-03-17",
+    "2001": "2006-03-17",
+    "2002": "2006-03-17",
+    "2003": "2006-03-17",
+    "2004": "2007-03-02",
+    "2005": "2008-02-29",
+    "2006": "2009-03-02",
+    "2007": "2010-11-08",
+    "2008": "2010-11-08",
+    "2009": "2010-11-08"
+   },
+   "shares_rows": {
+    "2000": "Diluted | 2,638 | 2,638 | 2,638",
+    "2001": "Diluted | 2,659 | 2,659 | 2,659",
+    "2002": "Diluted | 2,643 | 2,643 | 2,643",
+    "2003": "Diluted | 2,627 | 2,637 | 2,637",
+    "2004": "Diluted | 2,623 | 2,627 | 2,637",
+    "2005": "Diluted | 2,598 | 2,623 | 2,627",
+    "2006": "Diluted | 2,634 | 2,598 | 2,623",
+    "2007": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2008": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2009": "Diluted | 135,324,896 | 131,714,245 | 129,901,035"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": -18.2,
+   "prev_fy_op_margin_note": "FY09 income (loss) from continuing operations before income taxes $-13,770M / total revenues $75,648M (AIG 8-K of 2010-11-05 (Item 8.01): the FY2009 10-K recast for ALICO, AGF, AIG Star and AIG Edison)",
+   "prev_fy_combined_ratio": 108.0,
+   "gi_name": "General Insurance",
+   "prev_fy_sales_growth": null,
+   "prev_fy_npe_growth": -18.8,
+   "tax_rate": 0.1081,
+   "tax_note": "FY09 income taxes $-1,489M on pre-tax $-13,770M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 75,648 | (6,575) | 81,807 | 86,420 | 83,042",
+    "Premiums and other considerations | 51,239 | 63,137 | 61,581 | 57,861 | 54,538",
+    "Net investment income | 18,987 | 10,453 | 23,933 | 22,303 | 19,020",
+    "Income (loss) from continuing operations before income tax expense (benefit) and cumulative effect of change in accounting principles(b)(e)(f) | (13,770) | (102,695) | 4,734 | 16,309 | 10,717",
+    "Income tax expense (benefit)(g) | (1,489) | (9,683) | 125 | 4,708 | 2,799",
+    "Income (loss) before cumulative effect of change in accounting principles | (89.72) | (701.73) | 26.18 | 80.76 | 57.36"
+   ],
+   "business_line": "insurance and financial services: General Insurance, Domestic and Foreign Life Insurance & Retirement Services, and Financial Services",
+   "kind": "DURABLE",
+   "why": "AIG 'is a holding company which, through its subsidiaries, is engaged primarily in a broad range of insurance and insurance-related activities in the United States and abroad.' (FY2009 10-K, Item 1); 'AIG has been significantly and adversely affected by the market turmoil in late 2008 and early 2009, and, despite the recovery in the markets in mid and late 2009, is subject to significant risks, as discussed below.' (Item 1A); 'After consideration, management believes that it will have adequate liquidity to finance and operate AIG's businesses and continue as a going concern for at least the next twelve months.' (Item 7); the FY2009 10-K calls the airline industry of its aircraft lessor cyclical ('The airline industry is sensitive to changes in economic conditions and is cyclical and highly competitive.'), never AIG or its insurance business, so DURABLE (label only)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2005-2009 with ALICO, AGF, AIG Star, AIG Edison and Nan Shan in discontinued operations, the 8-K of 2010-11-05; the years before 2005 as earlier 10-Ks report them, before any of these businesses was discontinued); the company's 'adjusted net income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY07 is kept at $26.18: the $11.5 billion unrealized market valuation loss on the super senior credit default swap portfolio is a mark on positions held, reported in both the third and the fourth quarter and inside the company's own adjusted net income of that year",
+   "book_value_ps": 516.94,
+   "groups": [
+    [
+     "Premiums",
+     51.239,
+     -18.8
+    ],
+    [
+     "Net investment income",
+     18.987,
+     81.6
+    ],
+    [
+     "Net realized capital gains",
+     -5.21,
+     null
+    ],
+    [
+     "Capital Markets super senior CDS marks",
+     1.418,
+     null
+    ],
+    [
+     "Other income",
+     9.214,
+     null
+    ]
+   ],
+   "group_rows": [
+    "Premiums and other considerations | 51,239 | 63,137 | 61,581 | 57,861 | 54,538",
+    "Net investment income | 18,987 | 10,453 | 23,933 | 22,303 | 19,020",
+    "Net realized capital gains (losses) | (5,210) | (46,794) | (3,248) | (324) | 245",
+    "Unrealized market valuation gains (losses) on Capital Markets super senior credit default swap portfolio | 1,418 | (28,602) | (11,472) | - | -",
+    "Other income | 9,214 | (4,769) | 11,013 | 6,580 | 9,239"
+   ],
+   "groups_basis": "FY09 total revenues by line (FY09 growth)",
+   "prev_fy_pretax_margin": -18.2,
+   "prev_fy_pretax_margin_note": "FY09 income (loss) from continuing operations before income taxes $-13,770M / total revenues $75,648M (AIG 8-K of 2010-11-05 (Item 8.01): the FY2009 10-K recast for ALICO, AGF, AIG Star and AIG Edison)"
+  },
+  {
+   "published": "2011-02-25",
+   "sources": [
+    "AG61"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY10",
+   "eps_normalized": {
+    "2001": 1.59,
+    "2002": 2.17,
+    "2003": 3.07,
+    "2004": 3.79,
+    "2005": 57.36,
+    "2006": 80.76,
+    "2007": 26.18
+   },
+   "eps_sources": {
+    "2001": "AG9",
+    "2002": "AG10",
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG57",
+    "2006": "AG61",
+    "2007": "AG61",
+    "2008": "AG61",
+    "2009": "AG61",
+    "2010": "AG61"
+   },
+   "eps_published": {
+    "2001": "2006-03-17",
+    "2002": "2007-03-02",
+    "2003": "2008-02-29",
+    "2004": "2009-03-02",
+    "2005": "2010-11-08",
+    "2006": "2011-02-25",
+    "2007": "2011-02-25",
+    "2008": "2011-02-25",
+    "2009": "2011-02-25",
+    "2010": "2011-02-25"
+   },
+   "eps_excluded": {
+    "2008": "a loss, $(704.26) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2009": "a loss, $(93.69) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2010": "$14.75 a share from continuing operations with the $13.5 billion after-tax gain on sales of businesses, mostly the AIA public offering, in it, more than the year's income without it (a loss): a year distorted by a one-off benefit"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2001": 59.958,
+    "2002": 66.171,
+    "2003": 79.601,
+    "2004": 97.823,
+    "2005": 83.042,
+    "2006": 86.171,
+    "2007": 81.517,
+    "2008": -6.84,
+    "2009": 75.352,
+    "2010": 77.301
+   },
+   "revenue_sources": {
+    "2001": "AG9",
+    "2002": "AG10",
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG57",
+    "2006": "AG61",
+    "2007": "AG61",
+    "2008": "AG61",
+    "2009": "AG61",
+    "2010": "AG61"
+   },
+   "diluted_shares_m": {
+    "2001": 2659.0,
+    "2002": 2643.0,
+    "2003": 2637.0,
+    "2004": 2637.0,
+    "2005": 2627.0,
+    "2006": 2623.0,
+    "2007": 129.901035,
+    "2008": 131.714245,
+    "2009": 135.324896,
+    "2010": 136.64928
+   },
+   "shares_sources": {
+    "2001": "AG8",
+    "2002": "AG8",
+    "2003": "AG9",
+    "2004": "AG10",
+    "2005": "AG16",
+    "2006": "AG31",
+    "2007": "AG57",
+    "2008": "AG61",
+    "2009": "AG61",
+    "2010": "AG61"
+   },
+   "shares_published": {
+    "2001": "2006-03-17",
+    "2002": "2006-03-17",
+    "2003": "2006-03-17",
+    "2004": "2007-03-02",
+    "2005": "2008-02-29",
+    "2006": "2009-03-02",
+    "2007": "2010-11-08",
+    "2008": "2011-02-25",
+    "2009": "2011-02-25",
+    "2010": "2011-02-25"
+   },
+   "shares_rows": {
+    "2001": "Diluted | 2,659 | 2,659 | 2,659",
+    "2002": "Diluted | 2,643 | 2,643 | 2,643",
+    "2003": "Diluted | 2,627 | 2,637 | 2,637",
+    "2004": "Diluted | 2,623 | 2,627 | 2,637",
+    "2005": "Diluted | 2,598 | 2,623 | 2,627",
+    "2006": "Diluted | 2,634 | 2,598 | 2,623",
+    "2007": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2008": "Diluted | 136,649,280 | 135,324,896 | 131,714,245",
+    "2009": "Diluted | 136,649,280 | 135,324,896 | 131,714,245",
+    "2010": "Diluted | 136,649,280 | 135,324,896 | 131,714,245"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": 23.2,
+   "prev_fy_op_margin_note": "FY10 income (loss) from continuing operations before income taxes $17,936M / total revenues $77,301M (AIG FY2010 10-K)",
+   "prev_fy_combined_ratio": 116.8,
+   "gi_name": "Chartis",
+   "prev_fy_sales_growth": 2.6,
+   "prev_fy_npe_growth": -6.3,
+   "tax_rate": 0.3267,
+   "tax_note": "FY10 income taxes $5,859M on pre-tax $17,936M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 77,301 | 75,352 | (6,840) | 81,517 | 86,171",
+    "Premiums and other considerations | 48,029 | 51,239 | 63,137 | 61,581 | 57,861",
+    "Net investment income | 20,930 | 18,987 | 10,453 | 23,933 | 22,303",
+    "Income (loss) from continuing operations before income tax expense (benefit) and cumulative effect of change in accounting principles(b) | 17,936 | (14,307) | (103,029) | 4,734 | 16,309",
+    "Income tax expense (benefit) | 5,859 | (1,489) | (9,683) | 125 | 4,708",
+    "Income (loss) before cumulative effect of change in accounting principles | 14.75 | (93.69) | (704.26) | 26.18 | 80.76"
+   ],
+   "business_line": "insurance and financial services: Chartis (property and casualty), SunAmerica (life and retirement) and Financial Services",
+   "kind": "DURABLE",
+   "why": "AIG is 'a leading international insurance organization serving customers in more than 130 countries.' (FY2010 10-K, Item 1); 'We were significantly and adversely affected by the market turmoil in late 2008 and early 2009 and, despite the recovery in the markets in mid-2009 through 2010 and our recapitalization activities, are subject to significant risks, as discussed below.' (Item 1A); the FY2010 10-K calls the airline industry of its aircraft lessor cyclical ('The airline industry is sensitive to changes in economic conditions and is cyclical and highly competitive.'), never AIG or its insurance business, so DURABLE (label only)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2006-2010 from the FY2010 10-K and 2005 from the 8-K of 2010-11-05; the years before 2005 as earlier 10-Ks report them, before any of these businesses was discontinued); the company's 'after-tax operating income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY07 is kept at $26.18: the $11.5 billion unrealized market valuation loss on the super senior credit default swap portfolio is a mark on positions held, reported in both the third and the fourth quarter and inside the company's own adjusted net income of that year",
+   "book_value_ps": 607.41,
+   "groups": [
+    [
+     "Premiums",
+     48.029,
+     -6.3
+    ],
+    [
+     "Net investment income",
+     20.93,
+     10.2
+    ],
+    [
+     "Net realized capital losses",
+     -0.279,
+     null
+    ],
+    [
+     "Capital Markets super senior CDS marks",
+     0.598,
+     -57.8
+    ],
+    [
+     "Other income",
+     8.023,
+     -10.0
+    ]
+   ],
+   "group_rows": [
+    "Premiums and other considerations | 48,029 | 51,239 | 63,137 | 61,581 | 57,861",
+    "Net investment income | 20,930 | 18,987 | 10,453 | 23,933 | 22,303",
+    "Net realized capital losses | (279) | (5,210) | (46,794) | (3,248) | (324)",
+    "Unrealized market valuation gains (losses) on Capital Markets super senior credit default swap portfolio | 598 | 1,418 | (28,602) | (11,472) | -",
+    "Other income | 8,023 | 8,918 | (5,034) | 10,723 | 6,331"
+   ],
+   "groups_basis": "FY10 total revenues by line (FY10 growth)",
+   "prev_fy_pretax_margin": 23.2,
+   "prev_fy_pretax_margin_note": "FY10 income (loss) from continuing operations before income taxes $17,936M / total revenues $77,301M (AIG FY2010 10-K)"
+  },
+  {
+   "published": "2012-02-24",
+   "sources": [
+    "AG70"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY11",
+   "eps_normalized": {
+    "2002": 2.17,
+    "2003": 3.07,
+    "2004": 3.79,
+    "2005": 57.36,
+    "2006": 80.76,
+    "2007": 26.18
+   },
+   "eps_sources": {
+    "2002": "AG10",
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG57",
+    "2006": "AG61",
+    "2007": "AG70",
+    "2008": "AG70",
+    "2009": "AG70",
+    "2010": "AG70",
+    "2011": "AG70"
+   },
+   "eps_published": {
+    "2002": "2007-03-02",
+    "2003": "2008-02-29",
+    "2004": "2009-03-02",
+    "2005": "2010-11-08",
+    "2006": "2011-02-25",
+    "2007": "2012-02-24",
+    "2008": "2012-02-24",
+    "2009": "2012-02-24",
+    "2010": "2012-02-24",
+    "2011": "2012-02-24"
+   },
+   "eps_excluded": {
+    "2008": "a loss, $(704.26) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2009": "a loss, $(93.69) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2010": "$14.75 a share from continuing operations with the $13.5 billion after-tax gain on sales of businesses, mostly the AIA public offering, in it, more than the year's income without it (a loss): a year distorted by a one-off benefit",
+    "2011": "$8.60 a share from continuing operations with the $16.6 billion deferred tax valuation allowance release in it, more than all of the year's income: a year distorted by a one-off benefit"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2002": 66.171,
+    "2003": 79.601,
+    "2004": 97.823,
+    "2005": 83.042,
+    "2006": 86.171,
+    "2007": 81.517,
+    "2008": -6.667,
+    "2009": 75.447,
+    "2010": 77.526,
+    "2011": 64.237
+   },
+   "revenue_sources": {
+    "2002": "AG10",
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG57",
+    "2006": "AG61",
+    "2007": "AG70",
+    "2008": "AG70",
+    "2009": "AG70",
+    "2010": "AG70",
+    "2011": "AG70"
+   },
+   "diluted_shares_m": {
+    "2002": 2643.0,
+    "2003": 2637.0,
+    "2004": 2637.0,
+    "2005": 2627.0,
+    "2006": 2623.0,
+    "2007": 129.901035,
+    "2008": 131.714245,
+    "2009": 135.324896,
+    "2010": 136.64928,
+    "2011": 1799.458497
+   },
+   "shares_sources": {
+    "2002": "AG8",
+    "2003": "AG9",
+    "2004": "AG10",
+    "2005": "AG16",
+    "2006": "AG31",
+    "2007": "AG57",
+    "2008": "AG61",
+    "2009": "AG70",
+    "2010": "AG70",
+    "2011": "AG70"
+   },
+   "shares_published": {
+    "2002": "2006-03-17",
+    "2003": "2006-03-17",
+    "2004": "2007-03-02",
+    "2005": "2008-02-29",
+    "2006": "2009-03-02",
+    "2007": "2010-11-08",
+    "2008": "2011-02-25",
+    "2009": "2012-02-24",
+    "2010": "2012-02-24",
+    "2011": "2012-02-24"
+   },
+   "shares_rows": {
+    "2002": "Diluted | 2,643 | 2,643 | 2,643",
+    "2003": "Diluted | 2,627 | 2,637 | 2,637",
+    "2004": "Diluted | 2,623 | 2,627 | 2,637",
+    "2005": "Diluted | 2,598 | 2,623 | 2,627",
+    "2006": "Diluted | 2,634 | 2,598 | 2,623",
+    "2007": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2008": "Diluted | 136,649,280 | 135,324,896 | 131,714,245",
+    "2009": "Diluted | 1,799,458,497 | 136,649,280 | 135,324,896",
+    "2010": "Diluted | 1,799,458,497 | 136,649,280 | 135,324,896",
+    "2011": "Diluted | 1,799,458,497 | 136,649,280 | 135,324,896"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": -1.66,
+   "prev_fy_op_margin_note": "FY11 income (loss) from continuing operations before income taxes $-1,065M / total revenues $64,237M (AIG FY2011 10-K)",
+   "prev_fy_combined_ratio": 109.0,
+   "gi_name": "Chartis",
+   "prev_fy_sales_growth": -17.1,
+   "prev_fy_npe_growth": -13.2,
+   "tax_rate": 16.9352,
+   "tax_note": "FY11 income taxes $-18,036M on pre-tax $-1,065M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 64,237 | 77,526 | 75,447 | (6,667) | 81,517",
+    "Premiums | 38,990 | 45,319 | 48,583 | 60,147 | 58,575",
+    "Policy fees | 2,705 | 2,710 | 2,656 | 2,990 | 3,006",
+    "Net investment income | 14,755 | 20,934 | 18,992 | 10,453 | 23,933",
+    "Income (loss) from continuing operations before income tax expense (benefit) | (1,065) | 17,936 | (14,307) | (103,029) | 4,734",
+    "Income tax expense (benefit) | (18,036) | 5,859 | (1,489) | (9,683) | 125",
+    "Income (loss) from continuing operations | 8.60 | 14.75 | (93.69) | (704.26) | 26.18"
+   ],
+   "business_line": "insurance: Chartis (property and casualty), SunAmerica Financial Group (life and retirement) and Aircraft Leasing",
+   "kind": "DURABLE",
+   "why": "AIG is 'a leading international insurance organization serving customers in more than 130 countries.' (FY2011 10-K, Item 1); 'In addition, we continued to experience a challenging business environment, as well as volatile market conditions, throughout 2011. As a result, our businesses, consolidated results of operations, financial conditions and liquidity are subject to significant risks, as discussed below.' (Item 1A); the FY2011 10-K calls the airline industry of its aircraft lessor cyclical ('The airline industry is sensitive to changes in economic conditions and is cyclical and highly competitive.'), never AIG or its insurance business, so DURABLE (label only)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2007-2011 from the FY2011 10-K, 2006 from the FY2010 10-K and 2005 from the 8-K of 2010-11-05; the years before 2005 as earlier 10-Ks report them, before any of these businesses was discontinued); the company's 'after-tax operating income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY07 is kept at $26.18: the $11.5 billion unrealized market valuation loss on the super senior credit default swap portfolio is a mark on positions held, reported in both the third and the fourth quarter and inside the company's own adjusted net income of that year",
+   "book_value_ps": 55.33,
+   "groups": [
+    [
+     "Premiums",
+     38.99,
+     -14.0
+    ],
+    [
+     "Policy fees",
+     2.705,
+     -0.2
+    ],
+    [
+     "Net investment income",
+     14.755,
+     -29.5
+    ],
+    [
+     "Net realized capital gains",
+     0.521,
+     null
+    ],
+    [
+     "Aircraft leasing revenue",
+     4.508,
+     -5.1
+    ],
+    [
+     "Other income",
+     2.758,
+     -30.9
+    ]
+   ],
+   "group_rows": [
+    "Premiums | 38,990 | 45,319 | 48,583 | 60,147 | 58,575",
+    "Policy fees | 2,705 | 2,710 | 2,656 | 2,990 | 3,006",
+    "Net investment income | 14,755 | 20,934 | 18,992 | 10,453 | 23,933",
+    "Net realized capital gains (losses) | 521 | (175) | (5,210) | (46,794) | (3,248)",
+    "Aircraft leasing revenue | 4,508 | 4,749 | 4,967 | 4,830 | 4,431",
+    "Other income | 2,758 | 3,989 | 5,459 | (38,293) | (5,180)"
+   ],
+   "groups_basis": "FY11 total revenues by line (FY11 growth)",
+   "prev_fy_pretax_margin": -1.66,
+   "prev_fy_pretax_margin_note": "FY11 income (loss) from continuing operations before income taxes $-1,065M / total revenues $64,237M (AIG FY2011 10-K)",
+   "cloud_note": "the FY2011 10-K does not contain the word cloud"
+  },
+  {
+   "published": "2012-05-04",
+   "sources": [
+    "AG75"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY11",
+   "eps_normalized": {
+    "2002": 2.17,
+    "2003": 3.07,
+    "2004": 3.79,
+    "2005": 57.36,
+    "2006": 80.76,
+    "2007": 22.75
+   },
+   "eps_sources": {
+    "2002": "AG10",
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG57",
+    "2006": "AG61",
+    "2007": "AG75",
+    "2008": "AG75",
+    "2009": "AG75",
+    "2010": "AG75",
+    "2011": "AG75"
+   },
+   "eps_published": {
+    "2002": "2007-03-02",
+    "2003": "2008-02-29",
+    "2004": "2009-03-02",
+    "2005": "2010-11-08",
+    "2006": "2011-02-25",
+    "2007": "2012-05-04",
+    "2008": "2012-05-04",
+    "2009": "2012-05-04",
+    "2010": "2012-05-04",
+    "2011": "2012-05-04"
+   },
+   "eps_excluded": {
+    "2008": "a loss, $(720.80) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2009": "a loss, $(90.51) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2010": "$16.02 a share from continuing operations with the $13.5 billion after-tax gain on sales of businesses, mostly the AIA public offering, in it, more than the year's income without it (a loss): a year distorted by a one-off benefit",
+    "2011": "$9.65 a share from continuing operations with the $18.3 billion deferred tax valuation allowance release in it, more than all of the year's income: a year distorted by a one-off benefit"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2002": 66.171,
+    "2003": 79.601,
+    "2004": 97.823,
+    "2005": 83.042,
+    "2006": 86.171,
+    "2007": 81.516,
+    "2008": -6.669,
+    "2009": 75.447,
+    "2010": 77.537,
+    "2011": 64.257
+   },
+   "revenue_sources": {
+    "2002": "AG10",
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG57",
+    "2006": "AG61",
+    "2007": "AG75",
+    "2008": "AG75",
+    "2009": "AG75",
+    "2010": "AG75",
+    "2011": "AG75"
+   },
+   "diluted_shares_m": {
+    "2002": 2643.0,
+    "2003": 2637.0,
+    "2004": 2637.0,
+    "2005": 2627.0,
+    "2006": 2623.0,
+    "2007": 129.901035,
+    "2008": 131.714245,
+    "2009": 135.324896,
+    "2010": 136.64928,
+    "2011": 1799.458497
+   },
+   "shares_sources": {
+    "2002": "AG8",
+    "2003": "AG9",
+    "2004": "AG10",
+    "2005": "AG16",
+    "2006": "AG31",
+    "2007": "AG57",
+    "2008": "AG61",
+    "2009": "AG75",
+    "2010": "AG75",
+    "2011": "AG75"
+   },
+   "shares_published": {
+    "2002": "2006-03-17",
+    "2003": "2006-03-17",
+    "2004": "2007-03-02",
+    "2005": "2008-02-29",
+    "2006": "2009-03-02",
+    "2007": "2010-11-08",
+    "2008": "2011-02-25",
+    "2009": "2012-05-04",
+    "2010": "2012-05-04",
+    "2011": "2012-05-04"
+   },
+   "shares_rows": {
+    "2002": "Diluted | 2,643 | 2,643 | 2,643",
+    "2003": "Diluted | 2,627 | 2,637 | 2,637",
+    "2004": "Diluted | 2,623 | 2,627 | 2,637",
+    "2005": "Diluted | 2,598 | 2,623 | 2,627",
+    "2006": "Diluted | 2,634 | 2,598 | 2,623",
+    "2007": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2008": "Diluted | 136,649,280 | 135,324,896 | 131,714,245",
+    "2009": "Diluted | 1,799,458,497 | 136,649,280 | 135,324,896",
+    "2010": "Diluted | 1,799,458,497 | 136,649,280 | 135,324,896",
+    "2011": "Diluted | 1,799,458,497 | 136,649,280 | 135,324,896"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": -1.4,
+   "prev_fy_op_margin_note": "FY11 income (loss) from continuing operations before income taxes $-901M / total revenues $64,257M (AIG 8-K of 2012-05-04 (Item 8.01): the FY2011 10-K recast for the acquisition cost standard)",
+   "prev_fy_combined_ratio": 108.8,
+   "gi_name": "Chartis",
+   "prev_fy_sales_growth": -17.1,
+   "prev_fy_npe_growth": -13.2,
+   "tax_rate": 21.9356,
+   "tax_note": "FY11 income taxes $-19,764M on pre-tax $-901M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 64,257 | 77,537 | 75,447 | (6,669) | 81,516",
+    "Premiums | 38,990 | 45,319 | 48,583 | 60,147 | 58,575",
+    "Policy fees | 2,705 | 2,710 | 2,656 | 2,990 | 3,006",
+    "Net investment income | 14,755 | 20,934 | 18,992 | 10,453 | 23,933",
+    "Income (loss) from continuing operations before income tax expense (benefit) | (901) | 19,666 | (14,442) | (103,222) | 4,060",
+    "Income tax expense (benefit) | (19,764) | 6,736 | (2,055) | (7,699) | (104)",
+    "Income (loss) from continuing operations | 9.65 | 16.02 | (90.51) | (720.80) | 22.75"
+   ],
+   "business_line": "insurance: Chartis (property and casualty), SunAmerica Financial Group (life and retirement) and Aircraft Leasing",
+   "kind": "DURABLE",
+   "why": "AIG is 'a leading international insurance organization serving customers in more than 130 countries.' (FY2011 10-K, Item 1); 'In addition, we continued to experience a challenging business environment, as well as volatile market conditions, throughout 2011. As a result, our businesses, consolidated results of operations, financial conditions and liquidity are subject to significant risks, as discussed below.' (Item 1A); the FY2011 10-K calls the airline industry of its aircraft lessor cyclical ('The airline industry is sensitive to changes in economic conditions and is cyclical and highly competitive.'), never AIG or its insurance business, so DURABLE (label only)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2007-2011 under the acquisition cost standard adopted on January 1, 2012, the 8-K of 2012-05-04; 2006 from the FY2010 10-K and 2005 from the 8-K of 2010-11-05, under the old one; the years before 2005 as earlier 10-Ks report them, before any of these businesses was discontinued); the company's 'after-tax operating income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY07 is kept at $22.75: the $11.5 billion unrealized market valuation loss on the super senior credit default swap portfolio is a mark on positions held, reported in both the third and the fourth quarter and inside the company's own adjusted net income of that year",
+   "book_value_ps": 55.33,
+   "groups": [
+    [
+     "Premiums",
+     38.99,
+     -14.0
+    ],
+    [
+     "Policy fees",
+     2.705,
+     -0.2
+    ],
+    [
+     "Net investment income",
+     14.755,
+     -29.5
+    ],
+    [
+     "Net realized capital gains",
+     0.541,
+     null
+    ],
+    [
+     "Aircraft leasing revenue",
+     4.508,
+     -5.1
+    ],
+    [
+     "Other income",
+     2.758,
+     -30.9
+    ]
+   ],
+   "group_rows": [
+    "Premiums | 38,990 | 45,319 | 48,583 | 60,147 | 58,575",
+    "Policy fees | 2,705 | 2,710 | 2,656 | 2,990 | 3,006",
+    "Net investment income | 14,755 | 20,934 | 18,992 | 10,453 | 23,933",
+    "Net realized capital gains (losses) | 541 | (164) | (5,210) | (46,796) | (3,249)",
+    "Aircraft leasing revenue | 4,508 | 4,749 | 4,967 | 4,830 | 4,431",
+    "Other income | 2,758 | 3,989 | 5,459 | (38,293) | (5,180)"
+   ],
+   "groups_basis": "FY11 total revenues by line (FY11 growth)",
+   "prev_fy_pretax_margin": -1.4,
+   "prev_fy_pretax_margin_note": "FY11 income (loss) from continuing operations before income taxes $-901M / total revenues $64,257M (AIG 8-K of 2012-05-04 (Item 8.01): the FY2011 10-K recast for the acquisition cost standard)",
+   "cloud_note": "the FY2011 10-K does not contain the word cloud"
+  },
+  {
+   "published": "2013-02-22",
+   "sources": [
+    "AG85"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY12",
+   "eps_normalized": {
+    "2003": 3.07,
+    "2004": 3.79,
+    "2005": 57.36,
+    "2006": 80.76,
+    "2007": 22.75,
+    "2012": 4.44
+   },
+   "eps_sources": {
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG57",
+    "2006": "AG61",
+    "2007": "AG75",
+    "2008": "AG85",
+    "2009": "AG85",
+    "2010": "AG85",
+    "2011": "AG85",
+    "2012": "AG85"
+   },
+   "eps_published": {
+    "2003": "2008-02-29",
+    "2004": "2009-03-02",
+    "2005": "2010-11-08",
+    "2006": "2011-02-25",
+    "2007": "2012-05-04",
+    "2008": "2013-02-22",
+    "2009": "2013-02-22",
+    "2010": "2013-02-22",
+    "2011": "2013-02-22",
+    "2012": "2013-02-22"
+   },
+   "eps_excluded": {
+    "2008": "a loss, $(725.89) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2009": "a loss, $(98.52) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2010": "$16.50 a share from continuing operations with the $13.5 billion after-tax gain on sales of businesses, mostly the AIA public offering, in it, more than the year's income without it (a loss): a year distorted by a one-off benefit",
+    "2011": "$10.03 a share from continuing operations with the $18.3 billion deferred tax valuation allowance release in it, nearly all of the year's income: a year distorted by a one-off benefit"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2003": 79.601,
+    "2004": 97.823,
+    "2005": 83.042,
+    "2006": 86.171,
+    "2007": 81.516,
+    "2008": -11.777,
+    "2009": 70.173,
+    "2010": 72.829,
+    "2011": 59.812,
+    "2012": 65.656
+   },
+   "revenue_sources": {
+    "2003": "AG16",
+    "2004": "AG31",
+    "2005": "AG57",
+    "2006": "AG61",
+    "2007": "AG75",
+    "2008": "AG85",
+    "2009": "AG85",
+    "2010": "AG85",
+    "2011": "AG85",
+    "2012": "AG85"
+   },
+   "diluted_shares_m": {
+    "2003": 2637.0,
+    "2004": 2637.0,
+    "2005": 2627.0,
+    "2006": 2623.0,
+    "2007": 129.901035,
+    "2008": 131.714245,
+    "2009": 135.324896,
+    "2010": 136.64928,
+    "2011": 1799.458497,
+    "2012": 1687.226641
+   },
+   "shares_sources": {
+    "2003": "AG9",
+    "2004": "AG10",
+    "2005": "AG16",
+    "2006": "AG31",
+    "2007": "AG57",
+    "2008": "AG61",
+    "2009": "AG75",
+    "2010": "AG85",
+    "2011": "AG85",
+    "2012": "AG85"
+   },
+   "shares_published": {
+    "2003": "2006-03-17",
+    "2004": "2007-03-02",
+    "2005": "2008-02-29",
+    "2006": "2009-03-02",
+    "2007": "2010-11-08",
+    "2008": "2011-02-25",
+    "2009": "2012-05-04",
+    "2010": "2013-02-22",
+    "2011": "2013-02-22",
+    "2012": "2013-02-22"
+   },
+   "shares_rows": {
+    "2003": "Diluted | 2,627 | 2,637 | 2,637",
+    "2004": "Diluted | 2,623 | 2,627 | 2,637",
+    "2005": "Diluted | 2,598 | 2,623 | 2,627",
+    "2006": "Diluted | 2,634 | 2,598 | 2,623",
+    "2007": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2008": "Diluted | 136,649,280 | 135,324,896 | 131,714,245",
+    "2009": "Diluted | 1,799,458,497 | 136,649,280 | 135,324,896",
+    "2010": "Diluted | 1,687,226,641 | 1,799,458,497 | 136,649,280",
+    "2011": "Diluted | 1,687,226,641 | 1,799,458,497 | 136,649,280",
+    "2012": "Diluted | 1,687,226,641 | 1,799,458,497 | 136,649,280"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": 14.2,
+   "prev_fy_op_margin_note": "FY12 income (loss) from continuing operations before income taxes $9,322M / total revenues $65,656M (AIG FY2012 10-K)",
+   "prev_fy_combined_ratio": 108.6,
+   "gi_name": "AIG Property Casualty",
+   "prev_fy_sales_growth": 9.8,
+   "prev_fy_npe_growth": -2.1,
+   "tax_rate": 0.1684,
+   "tax_note": "FY12 income taxes $1,570M on pre-tax $9,322M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 65,656 | 59,812 | 72,829 | 70,173 | (11,777)",
+    "Premiums | 38,011 | 38,990 | 45,319 | 48,583 | 60,147",
+    "Policy fees | 2,791 | 2,705 | 2,710 | 2,656 | 2,990",
+    "Net investment income | 20,343 | 14,755 | 20,934 | 18,992 | 10,453",
+    "Income (loss) from continuing operations before income taxes(b) | 9,322 | 116 | 20,247 | (16,027) | (104,296)",
+    "Income taxes expense (benefit) | 1,570 | (19,424) | 6,993 | (2,551) | (8,097)",
+    "Income (loss) from continuing operations | 4.44 | 10.03 | 16.50 | (98.52) | (725.89)"
+   ],
+   "business_line": "insurance: AIG Property Casualty and AIG Life and Retirement",
+   "kind": "DURABLE",
+   "why": "AIG is 'a leading international insurance organization serving customers in more than 130 countries.' (FY2012 10-K, Note 1); 'Prior to the fourth quarter of 2012, we also presented Aircraft Leasing as a reportable segment, which included the results of ILFC.' (Note 3); the 10-K never calls AIG or its insurance business cyclical, so DURABLE (label only)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2008-2012 with International Lease Finance Corporation in discontinued operations, the FY2012 10-K; 2007 from the 8-K of 2012-05-04, 2006 from the FY2010 10-K and 2005 from the 8-K of 2010-11-05; the years before 2005 as earlier 10-Ks report them, before any of these businesses was discontinued); the company's 'after-tax operating income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY07 is kept at $22.75: the $11.5 billion unrealized market valuation loss on the super senior credit default swap portfolio is a mark on positions held, reported in both the third and the fourth quarter and inside the company's own adjusted net income of that year; FY12 is kept at $4.44: its $1.9 billion valuation allowance release is about a quarter of its $7.5 billion of income from continuing operations",
+   "book_value_ps": 66.38,
+   "groups": [
+    [
+     "Premiums",
+     38.011,
+     -2.5
+    ],
+    [
+     "Policy fees",
+     2.791,
+     3.2
+    ],
+    [
+     "Net investment income",
+     20.343,
+     37.9
+    ],
+    [
+     "Net realized capital gains",
+     0.929,
+     32.5
+    ],
+    [
+     "Other income",
+     3.582,
+     34.6
+    ]
+   ],
+   "group_rows": [
+    "Premiums | 38,011 | 38,990 | 45,319 | 48,583 | 60,147",
+    "Policy fees | 2,791 | 2,705 | 2,710 | 2,656 | 2,990",
+    "Net investment income | 20,343 | 14,755 | 20,934 | 18,992 | 10,453",
+    "Net realized capital gains (losses) | 929 | 701 | (716) | (3,787) | (50,426)",
+    "Other income | 3,582 | 2,661 | 4,582 | 3,729 | (34,941)"
+   ],
+   "groups_basis": "FY12 total revenues by line (FY12 growth)",
+   "prev_fy_pretax_margin": 14.2,
+   "prev_fy_pretax_margin_note": "FY12 income (loss) from continuing operations before income taxes $9,322M / total revenues $65,656M (AIG FY2012 10-K)",
+   "cloud_note": "the FY2012 10-K does not contain the word cloud"
   }
  ],
  "prints": [
@@ -1698,6 +3354,1199 @@
     ]
    },
    "note": "the release restates every per-share figure for the one-for-twenty reverse stock split; the year-ago quarter's $898M of total revenues, after its realized and valuation losses, is the base of the growth rate"
+  },
+  {
+   "quarter": "Q4 2009",
+   "fy": 2009,
+   "q": 4,
+   "published": "2010-02-26",
+   "source": "AG44",
+   "extra_sources": [
+    "AG43"
+   ],
+   "release": "2010-02-26",
+   "release_time": "accepted 2010-02-26 07:39 ET, before the open",
+   "raw": {
+    "revenue_m": 24362.0,
+    "revenue_prior_m": -23718.0,
+    "revenue_prev_q_m": 26049.0,
+    "npe_m": 15510.0,
+    "npe_prior_m": 16668.0,
+    "nii_m": 6178.0,
+    "nii_prior_m": -1946.0,
+    "pretax_m": -7602.0,
+    "pretax_prior_m": -59125.0,
+    "gi_npw_m": 6930.0,
+    "gi_npw_prior_m": 7088.0,
+    "gi_npe_m": 8030.0,
+    "gi_npe_prior_m": 8663.0,
+    "cr": 132.49,
+    "cr_prior": 120.75,
+    "bvps": 516.94,
+    "bvps_prior": 391.94,
+    "ytd_revenue_m": 96004.0,
+    "ytd_revenue_prior_m": 6896.0
+   },
+   "sales_b": 24.362,
+   "sales_pct": null,
+   "seq_pct": -6.5,
+   "npe_pct": -6.9,
+   "cr": 132.49,
+   "cr_bp": 1174.0,
+   "nii_pct": null,
+   "bvps_pct": 31.9,
+   "pretax_margin": -31.2,
+   "pretax_margin_bp": null,
+   "npw_pct": -2.2,
+   "gi_npe_pct": -7.3,
+   "ytd_sales_pct": 1292.2,
+   "bvps_now": 516.94,
+   "eps_q": -58.05,
+   "eps_q_prior": -454.01,
+   "op_eps_q": -53.23,
+   "op_eps_q_prior": -287.69,
+   "diluted_shares_m": 135.447,
+   "next_print": "Q1 2010 earnings (May)",
+   "sales_note": "total revenues $24,362M vs $(23,718)M a year earlier (no value over a negative base; the 10-K's quarterly table; premiums and investment income are the sum of the release's General Insurance, Domestic Life and Foreign Life lines, because the nine months reported before still hold Nan Shan), realized capital gains and losses and the fair value marks in; the year's $96,004M vs $6,896M (+1292.2%) stands in for the growth rate",
+   "npe_note": "premiums and policy fees $15,510M (-6.9%), net investment income $6,178M (no value over a negative base); General Insurance net premiums written $6,930M (-2.2%), combined ratio 132.5 vs 120.8",
+   "eps_note": "quarter EPS from continuing operations $(58.05) vs $(454.01) (diluted); the company's adjusted figure $(53.23) vs $(287.69); pre-tax income (loss) from continuing operations $(7,602)M vs $(59,125)M",
+   "shares_note": "135.4M average diluted shares in the quarter; book value per share $516.94 vs $391.94 a year earlier; pro forma for the government's equity investments $32.42 vs $18.03",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net Premiums Written | 6,930 | 7,088 | (2.2 | )% | 30,664 | 35,633 | (13.9 | )%",
+     "Net Premiums Earned | 8,030 | 8,663 | (7.3 | )% | 32,274 | 36,499 | (11.6)",
+     "Combined Ratio | 132.49 | 120.75 | 108.04 | 101.87",
+     "Book Value Per Share on AIG Shareholders’ Equity (e) (f) | 516.94 | 391.94 | 31.9%",
+     "Adjusted net loss | (7,211) | (38,498) | (53.23) | (287.69)",
+     "Pro forma Book Value Per Share on AIG Shareholders’ Equity (e) (g) | 32.42 | 18.03 | 79.8%"
+    ],
+    "statement": [
+     "Total revenues | 18,570 | 12,255 | 27,743 | 18,325 | 25,329 | 34 | 24,362 | (23,718)",
+     "Income (loss) from continuing operations before income taxes | (6,210) | (11,207) | 520 | (8,687) | (356) | (27,509) | (7,602) | (59,125)",
+     "Income (loss) from continuing operations | (39.16) | (61.41) | 1.44 | (40.81) | 0.77 | (167.40) | (58.05) | (454.01)",
+     "Diluted | 135,252,869 | 126,400,579 | 135,336,440 | 130,248,736 | 135,456,372 | 135,169,101 | 135,446,727 | 135,207,631",
+     "Net Premiums Earned | 8,030 | 8,663 | (7.3 | )% | 32,274 | 36,499 | (11.6)",
+     "Premiums and Other Considerations | 1,279 | 1,673 | (23.6 | )% | 5,327 | 7,644 | (30.3 | )%",
+     "Premiums and Other Considerations | 6,201 | 6,332 | (2.1) | 22,774 | 24,710 | (7.8)",
+     "Net Investment Income | 856 | 117 | — | 3,295 | 2,606 | 26.4",
+     "Net Investment Income | 2,663 | 1,490 | 78.7 | 9,553 | 9,134 | 4.6",
+     "Net Investment Income | 2,659 | (3,553) | — | 11,502 | 157 | —"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it; the year-ago quarter's total revenues and insurance investment income were negative, so a growth rate and a margin over them have no value (a ratio needs a positive base) and score BASE"
+  },
+  {
+   "quarter": "Q1 2010",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-05-07",
+   "source": "AG48",
+   "extra_sources": [
+    "AG47"
+   ],
+   "release": "2010-05-07",
+   "release_time": "accepted 2010-05-07 07:31 ET, before the open",
+   "raw": {
+    "revenue_m": 16330.0,
+    "revenue_prior_m": 13315.0,
+    "revenue_prev_q_m": 24362.0,
+    "npe_m": 10067.0,
+    "npe_prior_m": 12841.0,
+    "nii_m": 4836.0,
+    "nii_prior_m": 915.0,
+    "pretax_m": 835.0,
+    "pretax_prior_m": -6516.0,
+    "gi_npw_m": 7644.0,
+    "gi_npw_prior_m": 7727.0,
+    "gi_npe_m": 7641.0,
+    "gi_npe_prior_m": 8272.0,
+    "cr": 102.51,
+    "cr_prior": 96.68,
+    "bvps": 555.8,
+    "bvps_prior": 340.12
+   },
+   "sales_b": 16.33,
+   "sales_pct": 22.6,
+   "seq_pct": -33.0,
+   "npe_pct": -21.6,
+   "cr": 102.51,
+   "cr_bp": 583.0,
+   "nii_pct": 428.5,
+   "bvps_pct": 63.4,
+   "pretax_margin": 5.11,
+   "pretax_margin_bp": 5405.1,
+   "npw_pct": -1.1,
+   "gi_npe_pct": -7.6,
+   "bvps_now": 555.8,
+   "eps_q": 0.41,
+   "eps_q_prior": -40.29,
+   "op_eps_q": 1.21,
+   "op_eps_q_prior": -22.9,
+   "diluted_shares_m": 135.725,
+   "next_print": "Q2 2010 earnings (August)",
+   "sales_note": "total revenues $16,330M vs $13,315M a year earlier (+22.6%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,067M (-21.6%), net investment income $4,836M (+428.5%); Chartis net premiums written $7,644M (-1.1%), combined ratio 102.5 vs 96.7",
+   "eps_note": "quarter EPS from continuing operations $0.41 vs $(40.29) (diluted); the company's adjusted figure $1.21 vs $(22.90); pre-tax income (loss) from continuing operations $835M vs $(6,516)M",
+   "shares_note": "135.7M average diluted shares in the quarter; book value per share $555.80 vs $340.12 a year earlier; pro forma for the government's equity investments $36.92 vs $8.44",
+   "gi_name": "Chartis",
+   "rows": {
+    "release": [
+     "Net Premiums Written | 7,644 | 7,727 | (1.1)%",
+     "Net Premiums Earned | 7,641 | 8,272 | (7.6)",
+     "Combined Ratio | 102.51 | 96.68",
+     "Book Value Per Common Share on AIG Shareholders’ Equity (d) | 555.80 | 340.12 | 63.4%",
+     "Adjusted net income (loss) attributable to AIG | 809 | (2,086) | 1.21 | (22.90)",
+     "Pro forma Book Value Per Common Share on AIG Shareholders’ Equity (e) | 36.92 | 8.44 | 337.4%"
+    ],
+    "statement": [
+     "Premiums and other considerations | 10,067 | 12,841",
+     "Net investment income | 4,836 | 915",
+     "Total revenues | 16,330 | 13,315",
+     "Income (loss) from continuing operations before income tax benefit | 835 | (6,516)",
+     "Income (loss) from continuing operations | 0.41 | (40.29)",
+     "Diluted | 135,724,939 | 135,252,869"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q2 2010",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-08-06",
+   "source": "AG51",
+   "extra_sources": [
+    "AG50"
+   ],
+   "release": "2010-08-06",
+   "release_time": "accepted 2010-08-06 07:36 ET, before the open",
+   "raw": {
+    "revenue_m": 19982.0,
+    "revenue_prior_m": 23922.0,
+    "revenue_prev_q_m": 16330.0,
+    "npe_m": 12649.0,
+    "npe_prior_m": 14074.0,
+    "nii_m": 5386.0,
+    "nii_prior_m": 6858.0,
+    "pretax_m": 1603.0,
+    "pretax_prior_m": 171.0,
+    "gi_npw_m": 7792.0,
+    "gi_npw_prior_m": 7919.0,
+    "gi_npe_m": 7733.0,
+    "gi_npe_prior_m": 8017.0,
+    "cr": 102.0,
+    "cr_prior": 98.2,
+    "bvps": 558.56,
+    "bvps_prior": 430.69
+   },
+   "sales_b": 19.982,
+   "sales_pct": -16.5,
+   "seq_pct": 22.4,
+   "npe_pct": -10.1,
+   "cr": 102.0,
+   "cr_bp": 380.0,
+   "nii_pct": -21.5,
+   "bvps_pct": 29.7,
+   "pretax_margin": 8.02,
+   "pretax_margin_bp": 730.7,
+   "npw_pct": -1.6,
+   "gi_npe_pct": -3.5,
+   "bvps_now": 558.56,
+   "eps_q": 1.14,
+   "eps_q_prior": 0.47,
+   "op_eps_q": 1.99,
+   "op_eps_q_prior": 1.71,
+   "diluted_shares_m": 135.87,
+   "next_print": "Q3 2010 earnings (November)",
+   "sales_note": "total revenues $19,982M vs $23,922M a year earlier (-16.5%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $12,649M (-10.1%), net investment income $5,386M (-21.5%); Chartis net premiums written $7,792M (-1.6%), combined ratio 102.0 vs 98.2",
+   "eps_note": "quarter EPS from continuing operations $1.14 vs $0.47 (diluted); the company's adjusted figure $1.99 vs $1.71; pre-tax income (loss) from continuing operations $1,603M vs $171M",
+   "shares_note": "135.9M average diluted shares in the quarter; book value per share $558.56 vs $430.69 a year earlier; pro forma for the government's equity investments $45.63 vs $29.90",
+   "gi_name": "Chartis",
+   "rows": {
+    "release": [
+     "Net Premiums Written | 7,792 | 7,919 | (1.6 | )% | 15,436 | 15,652 | (1.4 | )%",
+     "Net Premiums Earned | 7,733 | 8,017 | (3.5) | 15,374 | 16,295 | (5.7)",
+     "Combined Ratio | 102.0 | 98.2 | 102.3 | 97.4",
+     "Book Value Per Common Share on AIG Shareholders’ Equity (e) | 558.56 | 430.69 | 29.7%",
+     "Adjusted net income attributable to AIG | 1,337 | 1,143 | 1.99 | 1.71",
+     "Pro forma Book Value Per Common Share on AIG Shareholders’ Equity (f) | 45.63 | 29.90 | 52.6%"
+    ],
+    "statement": [
+     "Premiums and other considerations | 12,649 | 14,074 | 25,075 | 29,118",
+     "Net investment income | 5,386 | 6,858 | 10,931 | 8,332",
+     "Total revenues | 19,982 | 23,922 | 39,893 | 40,023",
+     "Income (loss) from continuing operations before income tax expense (benefit) | 1,603 | 171 | 3,360 | (6,159)",
+     "Income (loss) from continuing operations | 1.14 | 0.47 | 3.44 | (39.89)",
+     "Diluted | 135,869,594 | 135,336,440 | 135,807,313 | 135,267,735"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q3 2010",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-11-05",
+   "source": "AG56",
+   "extra_sources": [
+    "AG55"
+   ],
+   "release": "2010-11-05",
+   "release_time": "accepted 2010-11-05 07:34 ET, before the open",
+   "raw": {
+    "revenue_m": 19091.0,
+    "revenue_prior_m": 19604.0,
+    "revenue_prev_q_m": 19982.0,
+    "npe_m": 12639.0,
+    "npe_prior_m": 11695.0,
+    "nii_m": 5231.0,
+    "nii_prior_m": 6409.0,
+    "pretax_m": 422.0,
+    "pretax_prior_m": -517.0,
+    "gi_npw_m": 8598.0,
+    "gi_npw_prior_m": 8072.0,
+    "gi_npe_m": 8597.0,
+    "gi_npe_prior_m": 7936.0,
+    "cr": 99.3,
+    "cr_prior": 105.2,
+    "bvps": 598.22,
+    "bvps_prior": 540.19
+   },
+   "sales_b": 19.091,
+   "sales_pct": -2.6,
+   "seq_pct": -4.5,
+   "npe_pct": 8.1,
+   "cr": 99.3,
+   "cr_bp": -590.0,
+   "nii_pct": -18.4,
+   "bvps_pct": 10.7,
+   "pretax_margin": 2.21,
+   "pretax_margin_bp": 484.8,
+   "npw_pct": 6.5,
+   "gi_npe_pct": 8.3,
+   "bvps_now": 598.22,
+   "eps_q": -3.97,
+   "eps_q_prior": 0.58,
+   "op_eps_q": -1.47,
+   "op_eps_q_prior": 2.42,
+   "diluted_shares_m": 135.879,
+   "next_print": "Q4 2010 earnings (late February)",
+   "sales_note": "total revenues $19,091M vs $19,604M a year earlier (-2.6%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $12,639M (+8.1%), net investment income $5,231M (-18.4%); Chartis net premiums written $8,598M (+6.5%), combined ratio 99.3 vs 105.2",
+   "eps_note": "quarter EPS from continuing operations $(3.97) vs $0.58 (diluted); the company's adjusted figure $(1.47) vs $2.42; pre-tax income (loss) from continuing operations $422M vs $(517)M",
+   "shares_note": "135.9M average diluted shares in the quarter; book value per share $598.22 vs $540.19 a year earlier; pro forma for the government's equity investments $48.24 vs $43.73",
+   "gi_name": "Chartis",
+   "rows": {
+    "release": [
+     "Net Premiums Written | 8,598 | 8,072 | 6.5% | 24,034 | 23,724 | 1.3%",
+     "Net Premiums Earned | 8,597 | 7,936 | 8.3 | 23,971 | 24,231 | (1.1)",
+     "Combined Ratio | 99.3 | 105.2 | 101.2 | 100.0",
+     "Book Value Per Common Share on AIG Shareholders’ Equity (e) | 598.22 | 540.19 | 10.7",
+     "Adjusted net income (loss) attributable to AIG | (200) | 1,623 | (1.47) | 2.42",
+     "Pro forma Book Value Per Common Share on AIG Shareholders’ Equity (f) | 48.24 | 43.73 | 10.3"
+    ],
+    "statement": [
+     "Premiums and other considerations | 12,639 | 11,695 | 35,931 | 39,052",
+     "Net investment income | 5,231 | 6,409 | 15,469 | 14,044",
+     "Total revenues | 19,091 | 19,604 | 55,614 | 56,786",
+     "(benefit) | 422 | (517) | 3,798 | (5,824)",
+     "Income (loss) from continuing operations | (3.97) | 0.58 | 1.63 | (32.06)",
+     "Diluted | 135,879,125 | 135,456,372 | 135,855,328 | 135,276,345"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q4 2010",
+   "fy": 2010,
+   "q": 4,
+   "published": "2011-02-25",
+   "source": "AG62",
+   "extra_sources": [
+    "AG61"
+   ],
+   "release": "2011-02-25",
+   "release_time": "accepted 2011-02-24 17:04 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 21083.0,
+    "revenue_prior_m": 18784.0,
+    "revenue_prev_q_m": 19091.0,
+    "npe_m": 12098.0,
+    "npe_prior_m": 12187.0,
+    "nii_m": 5461.0,
+    "nii_prior_m": 4943.0,
+    "pretax_m": 14488.0,
+    "pretax_prior_m": -8065.0,
+    "gi_npw_m": 7578.0,
+    "gi_npw_prior_m": 6929.0,
+    "gi_npe_m": 8550.0,
+    "gi_npe_prior_m": 8030.0,
+    "cr": 160.5,
+    "cr_prior": 132.5,
+    "bvps": 607.41,
+    "bvps_prior": 516.94
+   },
+   "sales_b": 21.083,
+   "sales_pct": 12.2,
+   "seq_pct": 10.4,
+   "npe_pct": -0.7,
+   "cr": 160.5,
+   "cr_bp": 2800.0,
+   "nii_pct": 10.5,
+   "bvps_pct": 17.5,
+   "pretax_margin": 68.72,
+   "pretax_margin_bp": 11165.4,
+   "npw_pct": 9.4,
+   "gi_npe_pct": 6.5,
+   "bvps_now": 607.41,
+   "eps_q": 13.6,
+   "eps_q_prior": -58.51,
+   "op_eps_q": -16.2,
+   "op_eps_q_prior": -9.88,
+   "diluted_shares_m": 138.448,
+   "next_print": "Q1 2011 earnings (May)",
+   "sales_note": "total revenues $21,083M vs $18,784M a year earlier (+12.2%; the 10-K: revenues and pre-tax income from its quarterly table, premiums and investment income the year less the nine months), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $12,098M (-0.7%), net investment income $5,461M (+10.5%); Chartis net premiums written $7,578M (+9.4%), combined ratio 160.5 vs 132.5",
+   "eps_note": "quarter EPS from continuing operations $13.60 vs $(58.51) (diluted); the company's after-tax operating figure $(16.20) vs $(9.88); pre-tax income (loss) from continuing operations $14,488M vs $(8,065)M",
+   "shares_note": "138.4M average diluted shares in the quarter; book value per share $607.41 vs $516.94 a year earlier; pro forma for the government's equity investments $46.80 vs $42.11",
+   "gi_name": "Chartis",
+   "rows": {
+    "release": [
+     "Net Premiums Written | 7,578 | 6,929 | 9.4% | 31,612 | 30,653 | 3.1%",
+     "Net Premiums Earned | 8,550 | 8,030 | 6.5 | 32,521 | 32,261 | 0.8",
+     "Combined Ratio | 160.5 | 132.5 | 116.8 | 108.0",
+     "Book Value Per Common Share on AIG Shareholders’ Equity (e) | 607.41 | 516.94 | 17.5",
+     "Adjusted Net Loss Attributable to AIG Common Shareholders | (16.20) | (9.88) | — | (6.57) | (15.30) | —",
+     "Pro forma Book Value Per Common Share on AIG Shareholders’ Equity (f) | 46.80 | 42.11 | 11.1"
+    ],
+    "statement": [
+     "Total revenues | 18,520 | 14,550 | 18,278 | 22,505 | 19,420 | 19,513 | 21,083 | 18,784",
+     "Income (loss) from continuing operations before income tax expense (benefit)* | 1,641 | (6,128) | 1,501 | 526 | 306 | (640) | 14,488 | (8,065)",
+     "Income (loss) from continuing operations | 2.16 | (40.60) | (0.25) | 0.70 | (4.95) | 0.39 | 13.60 | (58.51)",
+     "Diluted | 135,724,939 | 135,252,869 | 135,869,594 | 135,336,440 | 135,879,125 | 135,456,372 | 138,447,775 | 135,446,727",
+     "Premiums and other considerations | 12,639 | 11,695 | 35,931 | 39,052",
+     "Net investment income | 5,231 | 6,409 | 15,469 | 14,044"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q1 2011",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-05-06",
+   "source": "AG64",
+   "extra_sources": [
+    "AG63"
+   ],
+   "release": "2011-05-06",
+   "release_time": "accepted 2011-05-05 17:56 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 17436.0,
+    "revenue_prior_m": 18555.0,
+    "revenue_prev_q_m": 21083.0,
+    "npe_m": 10166.0,
+    "npe_prior_m": 11562.0,
+    "nii_m": 5569.0,
+    "nii_prior_m": 5200.0,
+    "pretax_m": -1380.0,
+    "pretax_prior_m": 1641.0,
+    "gi_npw_m": 9166.0,
+    "gi_npw_prior_m": 7644.0,
+    "gi_npe_m": 8651.0,
+    "gi_npe_prior_m": 7641.0,
+    "cr": 119.0,
+    "cr_prior": 102.5,
+    "bvps": 47.32,
+    "bvps_prior": 558.26
+   },
+   "sales_b": 17.436,
+   "sales_pct": -6.0,
+   "seq_pct": -17.3,
+   "npe_pct": -12.1,
+   "cr": 119.0,
+   "cr_bp": 1650.0,
+   "nii_pct": 7.1,
+   "bvps_pct": -91.5,
+   "pretax_margin": -7.91,
+   "pretax_margin_bp": -1675.9,
+   "npw_pct": 19.9,
+   "gi_npe_pct": 13.2,
+   "bvps_now": 47.32,
+   "eps_q": -1.41,
+   "eps_q_prior": 2.16,
+   "op_eps_q": 1.3,
+   "op_eps_q_prior": 0.95,
+   "diluted_shares_m": 1557.748,
+   "next_print": "Q2 2011 earnings (August)",
+   "sales_note": "total revenues $17,436M vs $18,555M a year earlier (-6.0%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,166M (-12.1%), net investment income $5,569M (+7.1%); Chartis net premiums written $9,166M (+19.9%), combined ratio 119.0 vs 102.5",
+   "eps_note": "quarter EPS from continuing operations $(1.41) vs $2.16 (diluted); the company's after-tax operating figure $1.30 vs $0.95; pre-tax income (loss) from continuing operations $(1,380)M vs $1,641M",
+   "shares_note": "1,557.7M average diluted shares in the quarter; book value per share $47.32 vs $558.26 a year earlier; pro forma for the January 2011 recapitalization $47.66 vs $45.18",
+   "gi_name": "Chartis",
+   "rows": {
+    "release": [
+     "Net Premiums Written | 9,166 | 7,644 | 19.9%",
+     "Net Premiums Earned | 8,651 | 7,641 | 13.2",
+     "Combined Ratio | 119.0 | 102.5",
+     "Book Value Per Common Share on AIG Shareholders’ Equity (d) | 47.32 | 558.26 | (91.5)",
+     "After-Tax Operating Income Attributable to AIG Common Shareholders | 1.30 | 0.95 | 36.8",
+     "Pro forma Book Value Per Common Share on AIG Shareholders’ Equity (e) | 47.66 | 45.18 | 5.5%"
+    ],
+    "statement": [
+     "Premiums | 9,482 | 10,914",
+     "Policy fees | 684 | 648",
+     "Net investment income | 5,569 | 5,200",
+     "Total revenues | 17,436 | 18,555",
+     "Income (loss) from continuing operations before income tax benefit | (1,380) | 1,641",
+     "Income (loss) from continuing operations | (1.41) | 2.16",
+     "Diluted | 1,557,748,353 | 135,724,939"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it; the year-ago book value per share counts the preferred stock exchanged for common stock in January 2011 over the shares outstanding before the exchange"
+  },
+  {
+   "quarter": "Q2 2011",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-08-05",
+   "source": "AG67",
+   "extra_sources": [
+    "AG66"
+   ],
+   "release": "2011-08-05",
+   "release_time": "accepted 2011-08-04 16:26 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 16676.0,
+    "revenue_prior_m": 18314.0,
+    "revenue_prev_q_m": 17436.0,
+    "npe_m": 10580.0,
+    "npe_prior_m": 11730.0,
+    "nii_m": 4464.0,
+    "nii_prior_m": 5041.0,
+    "pretax_m": 1806.0,
+    "pretax_prior_m": 1501.0,
+    "gi_npw_m": 9167.0,
+    "gi_npw_prior_m": 7792.0,
+    "gi_npe_m": 9033.0,
+    "gi_npe_prior_m": 7733.0,
+    "cr": 104.0,
+    "cr_prior": 102.0,
+    "bvps": 48.83,
+    "bvps_prior": 558.56
+   },
+   "sales_b": 16.676,
+   "sales_pct": -8.9,
+   "seq_pct": -4.4,
+   "npe_pct": -9.8,
+   "cr": 104.0,
+   "cr_bp": 200.0,
+   "nii_pct": -11.4,
+   "bvps_pct": -91.3,
+   "pretax_margin": 10.83,
+   "pretax_margin_bp": 263.4,
+   "npw_pct": 17.6,
+   "gi_npe_pct": 16.8,
+   "bvps_now": 48.83,
+   "eps_q": 1.03,
+   "eps_q_prior": -0.25,
+   "op_eps_q": 0.69,
+   "op_eps_q_prior": 1.18,
+   "diluted_shares_m": 1836.772,
+   "next_print": "Q3 2011 earnings (November)",
+   "sales_note": "total revenues $16,676M vs $18,314M a year earlier (-8.9%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,580M (-9.8%), net investment income $4,464M (-11.4%); Chartis net premiums written $9,167M (+17.6%), combined ratio 104.0 vs 102.0",
+   "eps_note": "quarter EPS from continuing operations $1.03 vs $(0.25) (diluted); the company's after-tax operating figure $0.69 vs $1.18; pre-tax income (loss) from continuing operations $1,806M vs $1,501M",
+   "shares_note": "1,836.8M average diluted shares in the quarter; book value per share $48.83 vs $558.56 a year earlier; pro forma for the January 2011 recapitalization $49.18 vs $45.25",
+   "gi_name": "Chartis",
+   "rows": {
+    "release": [
+     "Net Premiums Written | 9,167 | 7,792 | 17.6% | 18,333 | 15,436 | 18.8%",
+     "Net Premiums Earned | 9,033 | 7,733 | 16.8 | 17,684 | 15,374 | 15.0",
+     "Combined Ratio | 104.0 | 102.0 | 111.2 | 102.3",
+     "Book Value Per Common Share on AIG Shareholders’ Equity (c) | 48.83 | 558.56 | (91.3)",
+     "After-Tax Operating Income Attributable to AIG Common Shareholders | 0.69 | 1.18 | (41.5)% | 1.95 | 2.13 | (8.5)",
+     "Pro forma Book Value Per Common Share on AIG Shareholders’ Equity (d) | 49.18 | 45.25 | 8.7%"
+    ],
+    "statement": [
+     "Premiums | 9,898 | 11,073 | 19,380 | 21,987",
+     "Policy fees | 682 | 657 | 1,366 | 1,305",
+     "Net investment income | 4,464 | 5,041 | 10,033 | 10,241",
+     "Total revenues | 16,676 | 18,314 | 34,112 | 36,869",
+     "Income from continuing operations before income tax expense (benefit) | 1,806 | 1,501 | 426 | 3,142",
+     "Income (loss) from continuing operations | 1.03 | (0.25) | (0.18) | 2.11",
+     "Diluted | 1,836,771,513 | 135,813,034 | 1,698,001,301 | 135,807,313"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it; the year-ago book value per share counts the preferred stock exchanged for common stock in January 2011 over the shares outstanding before the exchange"
+  },
+  {
+   "quarter": "Q3 2011",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-11-04",
+   "source": "AG69",
+   "extra_sources": [
+    "AG68"
+   ],
+   "release": "2011-11-04",
+   "release_time": "accepted 2011-11-03 19:22 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 12716.0,
+    "revenue_prior_m": 19455.0,
+    "revenue_prev_q_m": 16676.0,
+    "npe_m": 10487.0,
+    "npe_prior_m": 12639.0,
+    "nii_m": 128.0,
+    "nii_prior_m": 5231.0,
+    "pretax_m": -4358.0,
+    "pretax_prior_m": 306.0,
+    "gi_npw_m": 8659.0,
+    "gi_npw_prior_m": 8598.0,
+    "gi_npe_m": 9043.0,
+    "gi_npe_prior_m": 8597.0,
+    "cr": 106.4,
+    "cr_prior": 99.3,
+    "bvps": 45.3,
+    "bvps_prior": 598.22
+   },
+   "sales_b": 12.716,
+   "sales_pct": -34.6,
+   "seq_pct": -23.7,
+   "npe_pct": -17.0,
+   "cr": 106.4,
+   "cr_bp": 710.0,
+   "nii_pct": -97.6,
+   "bvps_pct": -92.4,
+   "pretax_margin": -34.27,
+   "pretax_margin_bp": -3584.5,
+   "npw_pct": 0.7,
+   "gi_npe_pct": 5.2,
+   "bvps_now": 45.3,
+   "eps_q": -2.05,
+   "eps_q_prior": -4.95,
+   "op_eps_q": -1.6,
+   "op_eps_q_prior": -0.84,
+   "diluted_shares_m": 1899.501,
+   "next_print": "Q4 2011 earnings (late February)",
+   "sales_note": "total revenues $12,716M vs $19,455M a year earlier (-34.6%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,487M (-17.0%), net investment income $128M (-97.6%); Chartis net premiums written $8,659M (+0.7%), combined ratio 106.4 vs 99.3",
+   "eps_note": "quarter EPS from continuing operations $(2.05) vs $(4.95) (diluted); the company's after-tax operating figure $(1.60) vs $(0.84); pre-tax income (loss) from continuing operations $(4,358)M vs $306M",
+   "shares_note": "1,899.5M average diluted shares in the quarter; book value per share $45.30 vs $598.22 a year earlier",
+   "gi_name": "Chartis",
+   "rows": {
+    "release": [
+     "Net Premiums Written | 8,659 | 8,598 | 0.7% | 26,992 | 24,034 | 12.3%",
+     "Net Premiums Earned | 9,043 | 8,597 | 5.2 | 26,727 | 23,971 | 11.5",
+     "Combined Ratio | 106.4 | 99.3 | 109.6 | 101.2",
+     "Book Value Per Common Share on AIG Shareholders’ Equity (b) | 45.30 | 598.22 | (92.4)",
+     "After-Tax Operating Income (Loss) Attributable to AIG Common Shareholders | (1.60) | (0.84) | —% | 0.15 | 1.96 | (92.3)"
+    ],
+    "statement": [
+     "Premiums | 9,829 | 11,966 | 29,209 | 33,953",
+     "Policy fees | 658 | 673 | 2,024 | 1,978",
+     "Net investment income | 128 | 5,231 | 10,161 | 15,472",
+     "Total revenues | 12,716 | 19,455 | 46,828 | 56,324",
+     "Income (loss) from continuing operations before income tax expense (benefit) | (4,358) | 306 | (3,932) | 3,448",
+     "Income (loss) from continuing operations | (2.05) | (4.95) | (2.37) | 1.11",
+     "Diluted | 1,899,500,628 | 135,879,125 | 1,765,905,779 | 135,855,328"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it; the year-ago book value per share counts the preferred stock exchanged for common stock in January 2011 over the shares outstanding before the exchange"
+  },
+  {
+   "quarter": "Q4 2011",
+   "fy": 2011,
+   "q": 4,
+   "published": "2012-02-24",
+   "source": "AG71",
+   "extra_sources": [
+    "AG70"
+   ],
+   "release": "2012-02-24",
+   "release_time": "accepted 2012-02-23 16:46 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 17409.0,
+    "revenue_prior_m": 21202.0,
+    "revenue_prev_q_m": 12716.0,
+    "npe_m": 10462.0,
+    "npe_prior_m": 12098.0,
+    "nii_m": 4594.0,
+    "nii_prior_m": 5462.0,
+    "pretax_m": 2867.0,
+    "pretax_prior_m": 14488.0,
+    "gi_npw_m": 7848.0,
+    "gi_npw_prior_m": 7578.0,
+    "gi_npe_m": 8962.0,
+    "gi_npe_prior_m": 8550.0,
+    "cr": 107.3,
+    "cr_prior": 160.5,
+    "bvps": 55.33,
+    "bvps_prior": 46.8
+   },
+   "sales_b": 17.409,
+   "sales_pct": -17.9,
+   "seq_pct": 36.9,
+   "npe_pct": -13.5,
+   "cr": 107.3,
+   "cr_bp": -5320.0,
+   "nii_pct": -15.9,
+   "bvps_pct": 18.2,
+   "pretax_margin": 16.47,
+   "pretax_margin_bp": -5186.5,
+   "npw_pct": 3.6,
+   "gi_npe_pct": 4.8,
+   "bvps_now": 55.33,
+   "eps_q": 10.36,
+   "eps_q_prior": 13.6,
+   "op_eps_q": 0.82,
+   "op_eps_q_prior": -15.99,
+   "diluted_shares_m": 1898.845,
+   "next_print": "Q1 2012 earnings (May)",
+   "sales_note": "total revenues $17,409M vs $21,202M a year earlier (-17.9%; the 10-K: revenues and pre-tax income from its quarterly table, premiums and investment income the year less the nine months), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,462M (-13.5%), net investment income $4,594M (-15.9%); Chartis net premiums written $7,848M (+3.6%), combined ratio 107.3 vs 160.5",
+   "eps_note": "quarter EPS from continuing operations $10.36 vs $13.60 (diluted); the company's after-tax operating figure $0.82 vs $(15.99); pre-tax income (loss) from continuing operations $2,867M vs $14,488M",
+   "shares_note": "1,898.8M average diluted shares in the quarter; book value per share $55.33 vs $46.80 a year earlier",
+   "gi_name": "Chartis",
+   "rows": {
+    "release": [
+     "Net Premiums Written | 7,848 | 7,578 | 3.6% | 34,840 | 31,612 | 10.2%",
+     "Net Premiums Earned | 8,962 | 8,550 | 4.8 | 35,689 | 32,521 | 9.7",
+     "Combined Ratio | 107.3 | 160.5 | 109.0 | 116.8",
+     "Book Value Per Common Share on AIG Shareholders’ Equity (b) | 55.33 | 46.80 | 18.2%",
+     "After-Tax Operating Income (Loss) Attributable to AIG Common Shareholders | 0.82 | (15.99) | —% | 1.02 | (6.57) | —"
+    ],
+    "statement": [
+     "Total revenues | 17,436 | 18,555 | 16,676 | 18,314 | 12,716 | 19,455 | 17,409 | 21,202",
+     "Income (loss) from continuing operations before income tax expense (benefit) | (1,380) | 1,641 | 1,806 | 1,501 | (4,358) | 306 | 2,867 | 14,488",
+     "Income (loss) from continuing operations | (1.41) | 2.16 | 1.03 | (0.25) | (2.05) | (4.95) | 10.36 | 13.60",
+     "Diluted | 1,557,748,353 | 135,724,939 | 1,836,771,513 | 135,813,034 | 1,899,500,628 | 135,879,125 | 1,898,845,071 | 138,447,775",
+     "Premiums | 9,829 | 11,966 | 29,209 | 33,953",
+     "Policy fees | 658 | 673 | 2,024 | 1,978",
+     "Net investment income | 128 | 5,231 | 10,161 | 15,472"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it; the release's year-ago book value per share, $46.80, is the figure pro forma for the January 2011 recapitalization"
+  },
+  {
+   "quarter": "Q1 2012",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-05-04",
+   "source": "AG74",
+   "extra_sources": [
+    "AG73"
+   ],
+   "release": "2012-05-04",
+   "release_time": "accepted 2012-05-03 16:03 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 18443.0,
+    "revenue_prior_m": 17439.0,
+    "revenue_prev_q_m": 17409.0,
+    "npe_m": 10152.0,
+    "npe_prior_m": 10166.0,
+    "nii_m": 7105.0,
+    "nii_prior_m": 5569.0,
+    "pretax_m": 4584.0,
+    "pretax_prior_m": -1310.0,
+    "gi_npw_m": 8820.0,
+    "gi_npw_prior_m": 9166.0,
+    "gi_npe_m": 8688.0,
+    "gi_npe_prior_m": 8651.0,
+    "cr": 102.1,
+    "cr_prior": 118.6,
+    "bvps": 57.68,
+    "bvps_prior": 44.33
+   },
+   "sales_b": 18.443,
+   "sales_pct": 5.8,
+   "seq_pct": 5.9,
+   "npe_pct": -0.1,
+   "cr": 102.1,
+   "cr_bp": -1650.0,
+   "nii_pct": 27.6,
+   "bvps_pct": 30.1,
+   "pretax_margin": 24.85,
+   "pretax_margin_bp": 3236.7,
+   "npw_pct": -3.8,
+   "gi_npe_pct": 0.4,
+   "bvps_now": 57.68,
+   "eps_q": 1.7,
+   "eps_q_prior": -1.34,
+   "op_eps_q": 1.65,
+   "op_eps_q_prior": 1.34,
+   "diluted_shares_m": 1876.003,
+   "next_print": "Q2 2012 earnings (August)",
+   "sales_note": "total revenues $18,443M vs $17,439M a year earlier (+5.8%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,152M (-0.1%), net investment income $7,105M (+27.6%); Chartis net premiums written $8,820M (-3.8%), combined ratio 102.1 vs 118.6",
+   "eps_note": "quarter EPS from continuing operations $1.70 vs $(1.34) (diluted); the company's after-tax operating figure $1.65 vs $1.34; pre-tax income (loss) from continuing operations $4,584M vs $(1,310)M",
+   "shares_note": "1,876.0M average diluted shares in the quarter; book value per share $57.68 vs $44.33 a year earlier",
+   "gi_name": "Chartis",
+   "rows": {
+    "release": [
+     "Net Premiums Written | 8,820 | 9,166 | (3.7 | )%",
+     "Net Premiums Earned | 8,688 | 8,651 | 0.4",
+     "Combined Ratio | 102.1 | 118.6",
+     "Book Value Per Common Share on AIG Shareholders’ Equity (b) | 57.68 | 44.33 | 30.1%",
+     "After-Tax Operating Income Attributable to AIG Common Shareholders | 1.65 | 1.34 | 23.0"
+    ],
+    "statement": [
+     "Premiums | 9,461 | 9,482",
+     "Policy fees | 691 | 684",
+     "Net investment income | 7,105 | 5,569",
+     "Total revenues | 18,443 | 17,439",
+     "Income (loss) from continuing operations before income tax expense (benefit) | 4,584 | (1,310)",
+     "Income (loss) from continuing operations | 1.70 | (1.34)",
+     "Diluted | 1,876,002,775 | 1,557,748,353"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q2 2012",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-08-03",
+   "source": "AG78",
+   "extra_sources": [
+    "AG77"
+   ],
+   "release": "2012-08-03",
+   "release_time": "accepted 2012-08-02 16:03 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 17123.0,
+    "revenue_prior_m": 16680.0,
+    "revenue_prev_q_m": 18443.0,
+    "npe_m": 10293.0,
+    "npe_prior_m": 10580.0,
+    "nii_m": 4481.0,
+    "nii_prior_m": 4464.0,
+    "pretax_m": 1751.0,
+    "pretax_prior_m": 1794.0,
+    "gi_npw_m": 9095.0,
+    "gi_npw_prior_m": 9167.0,
+    "gi_npe_m": 8820.0,
+    "gi_npe_prior_m": 9033.0,
+    "cr": 102.4,
+    "cr_prior": 104.0,
+    "bvps": 60.58,
+    "bvps_prior": 45.97
+   },
+   "sales_b": 17.123,
+   "sales_pct": 2.7,
+   "seq_pct": -7.2,
+   "npe_pct": -2.7,
+   "cr": 102.4,
+   "cr_bp": -160.0,
+   "nii_pct": 0.4,
+   "bvps_pct": 31.8,
+   "pretax_margin": 10.23,
+   "pretax_margin_bp": -52.9,
+   "npw_pct": -0.8,
+   "gi_npe_pct": -2.4,
+   "bvps_now": 60.58,
+   "eps_q": 1.33,
+   "eps_q_prior": 1.03,
+   "op_eps_q": 1.06,
+   "op_eps_q_prior": 0.68,
+   "diluted_shares_m": 1756.714,
+   "next_print": "Q3 2012 earnings (November)",
+   "sales_note": "total revenues $17,123M vs $16,680M a year earlier (+2.7%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,293M (-2.7%), net investment income $4,481M (+0.4%); Chartis net premiums written $9,095M (-0.8%), combined ratio 102.4 vs 104.0",
+   "eps_note": "quarter EPS from continuing operations $1.33 vs $1.03 (diluted); the company's after-tax operating figure $1.06 vs $0.68; pre-tax income (loss) from continuing operations $1,751M vs $1,794M",
+   "shares_note": "1,756.7M average diluted shares in the quarter; book value per share $60.58 vs $45.97 a year earlier",
+   "gi_name": "Chartis",
+   "rows": {
+    "release": [
+     "Net Premiums Written | 9,095 | 9,167 | (0.8 | )% | 17,915 | 18,333 | (2.3 | )%",
+     "Net Premiums Earned | 8,820 | 9,033 | (2.4) | 17,508 | 17,684 | (1.0)",
+     "Combined Ratio | 102.4 | 104.0 | 102.3 | 111.1",
+     "Book Value Per Common Share on AIG Shareholders' Equity (b) | 60.58 | 45.97 | 31.8%",
+     "After-Tax Operating Income Attributable to AIG Common Shareholders | 1.06 | 0.68 | 56.7 | 2.73 | 1.96 | 39.1"
+    ],
+    "statement": [
+     "Premiums | 9,619 | 9,898 | 19,080 | 19,380",
+     "Policy fees | 674 | 682 | 1,365 | 1,366",
+     "Net investment income | 4,481 | 4,464 | 11,586 | 10,033",
+     "Total revenues | 17,123 | 16,680 | 35,566 | 34,119",
+     "Income from continuing operations before income tax expense (benefit) | 1,751 | 1,794 | 6,335 | 484",
+     "Income (loss) from continuing operations | 1.33 | 1.03 | 3.05 | (0.12)",
+     "Diluted | 1,756,714,475 | 1,836,771,513 | 1,816,358,625 | 1,698,001,301"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q3 2012",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-11-02",
+   "source": "AG82",
+   "extra_sources": [
+    "AG81"
+   ],
+   "release": "2012-11-02",
+   "release_time": "accepted 2012-11-01 16:03 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 17648.0,
+    "revenue_prior_m": 12719.0,
+    "revenue_prev_q_m": 17123.0,
+    "npe_m": 10194.0,
+    "npe_prior_m": 10487.0,
+    "nii_m": 4650.0,
+    "nii_prior_m": 128.0,
+    "pretax_m": 2595.0,
+    "pretax_prior_m": -4270.0,
+    "gi_npw_m": 8712.0,
+    "gi_npw_prior_m": 8659.0,
+    "gi_npe_m": 8752.0,
+    "gi_npe_prior_m": 9043.0,
+    "cr": 105.0,
+    "cr_prior": 105.9,
+    "bvps": 68.87,
+    "bvps_prior": 42.6
+   },
+   "sales_b": 17.648,
+   "sales_pct": 38.8,
+   "seq_pct": 3.1,
+   "npe_pct": -2.8,
+   "cr": 105.0,
+   "cr_bp": -90.0,
+   "nii_pct": 3532.8,
+   "bvps_pct": 61.7,
+   "pretax_margin": 14.7,
+   "pretax_margin_bp": 4827.6,
+   "npw_pct": 0.6,
+   "gi_npe_pct": -3.2,
+   "bvps_now": 68.87,
+   "eps_q": 1.13,
+   "eps_q_prior": -1.99,
+   "op_eps_q": 1.0,
+   "op_eps_q_prior": -1.58,
+   "diluted_shares_m": 1642.502,
+   "next_print": "Q4 2012 earnings (late February)",
+   "sales_note": "total revenues $17,648M vs $12,719M a year earlier (+38.8%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,194M (-2.8%), net investment income $4,650M (+3532.8%); AIG Property Casualty net premiums written $8,712M (+0.6%), combined ratio 105.0 vs 105.9",
+   "eps_note": "quarter EPS from continuing operations $1.13 vs $(1.99) (diluted); the company's after-tax operating figure $1.00 vs $(1.58); pre-tax income (loss) from continuing operations $2,595M vs $(4,270)M",
+   "shares_note": "1,642.5M average diluted shares in the quarter; book value per share $68.87 vs $42.60 a year earlier",
+   "gi_name": "AIG Property Casualty",
+   "rows": {
+    "release": [
+     "Net Premiums Written | 8,712 | 8,659 | 0.6% | 26,627 | 26,992 | (1.4 | )%",
+     "Net Premiums Earned | 8,752 | 9,043 | (3.2) | 26,260 | 26,727 | (1.7)",
+     "Combined Ratio | 105.0 | 105.9 | 103.2 | 109.3",
+     "Book Value Per Common Share on AIG Shareholders’ Equity (b) | 68.87 | 42.60 | 61.7%",
+     "After-tax operating income (loss) attributable to AIG common shareholders | 1.00 | (1.58) | — | 3.75 | 0.19 | —"
+    ],
+    "statement": [
+     "Premiums | 9,503 | 9,829 | 28,583 | 29,209",
+     "Policy fees | 691 | 658 | 2,056 | 2,024",
+     "Net investment income | 4,650 | 128 | 16,236 | 10,161",
+     "Total revenues | 17,648 | 12,719 | 53,214 | 46,838",
+     "Income (loss) from continuing operations before income taxes | 2,595 | (4,270) | 8,930 | (3,786)",
+     "Income (loss) from continuing operations | 1.13 | (1.99) | 4.21 | (2.25)",
+     "Diluted | 1,642,502,251 | 1,899,500,628 | 1,757,984,154 | 1,765,905,779"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q4 2012",
+   "fy": 2012,
+   "q": 4,
+   "published": "2013-02-22",
+   "source": "AG86",
+   "extra_sources": [
+    "AG85"
+   ],
+   "release": "2013-02-22",
+   "release_time": "accepted 2013-02-21 16:06 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 15854.0,
+    "revenue_prior_m": 16376.0,
+    "revenue_prev_q_m": 17648.0,
+    "npe_m": 10163.0,
+    "npe_prior_m": 10462.0,
+    "nii_m": 4107.0,
+    "nii_prior_m": 4594.0,
+    "pretax_m": 629.0,
+    "pretax_prior_m": 2771.0,
+    "gi_npw_m": 7809.0,
+    "gi_npw_prior_m": 7848.0,
+    "gi_npe_m": 8613.0,
+    "gi_npe_prior_m": 8962.0,
+    "cr": 125.1,
+    "cr_prior": 107.1,
+    "bvps": 66.38,
+    "bvps_prior": 53.53
+   },
+   "sales_b": 15.854,
+   "sales_pct": -3.2,
+   "seq_pct": -10.2,
+   "npe_pct": -2.9,
+   "cr": 125.1,
+   "cr_bp": 1800.0,
+   "nii_pct": -10.6,
+   "bvps_pct": 24.0,
+   "pretax_margin": 3.97,
+   "pretax_margin_bp": -1295.4,
+   "npw_pct": -0.5,
+   "gi_npe_pct": -3.9,
+   "bvps_now": 66.38,
+   "eps_q": 0.25,
+   "eps_q_prior": 11.26,
+   "op_eps_q": 0.2,
+   "op_eps_q_prior": 0.77,
+   "diluted_shares_m": 1476.458,
+   "next_print": "Q1 2013 earnings (May)",
+   "sales_note": "total revenues $15,854M vs $16,376M a year earlier (-3.2%; the 10-K: revenues and pre-tax income from its quarterly table, premiums and investment income the year less the nine months), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,163M (-2.9%), net investment income $4,107M (-10.6%); AIG Property Casualty net premiums written $7,809M (-0.5%), combined ratio 125.1 vs 107.1",
+   "eps_note": "quarter EPS from continuing operations $0.25 vs $11.26 (diluted); the company's after-tax operating figure $0.20 vs $0.77; pre-tax income (loss) from continuing operations $629M vs $2,771M",
+   "shares_note": "1,476.5M average diluted shares in the quarter; book value per share $66.38 vs $53.53 a year earlier",
+   "gi_name": "AIG Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 7,809 | 7,848 | (0.5 | )% | 34,436 | 34,840 | (1.2 | )%",
+     "Net premiums earned | 8,613 | 8,962 | (3.9) | 34,873 | 35,689 | (2.3)",
+     "Combined ratio | 125.1 | 107.1 | 108.6 | 108.8",
+     "Book value per share (b) | 66.38 | 53.53 | 24.0%",
+     "After-tax operating income attributable to AIG | 0.20 | 0.77 | (74.0) | 3.93 | 1.16 | 239.0"
+    ],
+    "statement": [
+     "Total revenues | 17,291 | 16,283 | 16,006 | 15,547 | 16,505 | 11,606 | 15,854 | 16,376",
+     "Income (loss) from continuing operations before income taxes | 4,466 | (1,428) | 1,669 | 1,711 | 2,558 | (2,938) | 629 | 2,771",
+     "Income (loss) from continuing operations | 1.68 | (1.42) | 1.23 | 0.98 | 1.11 | (1.55) | 0.25 | 11.26",
+     "Diluted | 1,876,002,775 | 1,557,863,729 | 1,756,714,475 | 1,836,771,513 | 1,642,502,251 | 1,899,500,628 | 1,476,457,586 | 1,898,845,071",
+     "Premiums | 9,503 | 9,829 | 28,583 | 29,209",
+     "Policy fees | 691 | 658 | 2,056 | 2,024",
+     "Net investment income | 4,650 | 128 | 16,236 | 10,161"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q1 2013",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-05-03",
+   "source": "AG87",
+   "extra_sources": [
+    "AG88"
+   ],
+   "release": "2013-05-03",
+   "release_time": "accepted 2013-05-02 16:06 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 15888.0,
+    "revenue_prior_m": 17497.0,
+    "revenue_prev_q_m": 15854.0,
+    "npe_m": 9987.0,
+    "npe_prior_m": 10054.0,
+    "nii_m": 4164.0,
+    "nii_prior_m": 7105.0,
+    "pretax_m": 2832.0,
+    "pretax_prior_m": 4466.0,
+    "gi_npw_m": 8437.0,
+    "gi_npw_prior_m": 8820.0,
+    "gi_npe_m": 8558.0,
+    "gi_npe_prior_m": 8688.0,
+    "cr": 97.3,
+    "cr_prior": 102.1,
+    "bvps": 67.41,
+    "bvps_prior": 57.68
+   },
+   "sales_b": 15.888,
+   "sales_pct": -9.2,
+   "seq_pct": 0.2,
+   "npe_pct": -0.7,
+   "cr": 97.3,
+   "cr_bp": -480.0,
+   "nii_pct": -41.4,
+   "bvps_pct": 16.9,
+   "pretax_margin": 17.82,
+   "pretax_margin_bp": -770.0,
+   "npw_pct": -4.3,
+   "gi_npe_pct": -1.5,
+   "bvps_now": 67.41,
+   "eps_q": 1.43,
+   "eps_q_prior": 1.68,
+   "op_eps_q": 1.34,
+   "op_eps_q_prior": 1.62,
+   "diluted_shares_m": 1476.679,
+   "next_print": "Q2 2013 earnings (August)",
+   "sales_note": "total revenues $15,888M vs $17,497M a year earlier (-9.2%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $9,987M (-0.7%), net investment income $4,164M (-41.4%); AIG Property Casualty net premiums written $8,437M (-4.3%), combined ratio 97.3 vs 102.1",
+   "eps_note": "quarter EPS from continuing operations $1.43 vs $1.68 (diluted); the company's after-tax operating figure $1.34 vs $1.62; pre-tax income (loss) from continuing operations $2,832M vs $4,466M",
+   "shares_note": "1,476.7M average diluted shares in the quarter; book value per share $67.41 vs $57.68 a year earlier",
+   "gi_name": "AIG Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 8,437 | 8,820 | (4.3 | )%",
+     "Net premiums earned | 8,558 | 8,688 | (1.5)",
+     "Combined ratio | 97.3 | 102.1",
+     "Book value per share (b) | 67.41 | 57.68 | 16.87",
+     "After - tax operating income attributable to AIG | 1.34 | 1.62 | (17.14)"
+    ],
+    "statement": [
+     "Premiums | 9,372 | 9,470",
+     "Policy fees | 615 | 584",
+     "Net investment income | 4,164 | 7,105",
+     "Total revenues | 15,888 | 17,497",
+     "Income from continuing operations before income tax expense | 2,832 | 4,466",
+     "Income from continuing operations | 1.43 | 1.68",
+     "Diluted | 1,476,678,931 | 1,876,002,775"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q2 2013",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-08-06",
+   "source": "AG90",
+   "extra_sources": [
+    "AG91"
+   ],
+   "release": "2013-08-02",
+   "release_time": "release accepted 2013-08-01 17:24 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2013-08-05 16:15 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 17315.0,
+    "revenue_prior_m": 16221.0,
+    "revenue_prev_q_m": 15888.0,
+    "npe_m": 9823.0,
+    "npe_prior_m": 10196.0,
+    "nii_m": 3844.0,
+    "nii_prior_m": 4481.0,
+    "pretax_m": 3147.0,
+    "pretax_prior_m": 1669.0,
+    "gi_npw_m": 9263.0,
+    "gi_npw_prior_m": 9095.0,
+    "gi_npe_m": 8347.0,
+    "gi_npe_prior_m": 8820.0,
+    "cr": 102.6,
+    "cr_prior": 102.4,
+    "bvps": 66.02,
+    "bvps_prior": 60.58
+   },
+   "sales_b": 17.315,
+   "sales_pct": 6.7,
+   "seq_pct": 9.0,
+   "npe_pct": -3.7,
+   "cr": 102.6,
+   "cr_bp": 20.0,
+   "nii_pct": -14.2,
+   "bvps_pct": 9.0,
+   "pretax_margin": 18.17,
+   "pretax_margin_bp": 788.6,
+   "npw_pct": 1.8,
+   "gi_npe_pct": -5.4,
+   "bvps_now": 66.02,
+   "eps_q": 1.82,
+   "eps_q_prior": 1.23,
+   "op_eps_q": 1.12,
+   "op_eps_q_prior": 0.96,
+   "diluted_shares_m": 1482.247,
+   "next_print": "Q3 2013 earnings (around the start of November)",
+   "sales_note": "total revenues $17,315M vs $16,221M a year earlier (+6.7%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $9,823M (-3.7%), net investment income $3,844M (-14.2%); AIG Property Casualty net premiums written $9,263M (+1.8%), combined ratio 102.6 vs 102.4",
+   "eps_note": "quarter EPS from continuing operations $1.82 vs $1.23 (diluted); the company's after-tax operating figure $1.12 vs $0.96; pre-tax income (loss) from continuing operations $3,147M vs $1,669M",
+   "shares_note": "1,482.2M average diluted shares in the quarter; book value per share $66.02 vs $60.58 a year earlier",
+   "gi_name": "AIG Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 9,263 | 9,095 | 1.8% | 17,700 | 17,915 | (1.2 | )%",
+     "Net premiums earned | 8,347 | 8,820 | (5.4) | 16,905 | 17,508 | (3.4)",
+     "Combined ratio | 102.6 | 102.4 | 100.0 | 102.3",
+     "Book value per share (b) | 66.02 | 60.58 | 9.0",
+     "After - tax operating income attributable to AIG | 1.12 | 0.96 | 16.7% | 2.46 | 2.60 | (5.4)"
+    ],
+    "statement": [
+     "Premiums | 9,200 | 9,629 | 18,572 | 19,099",
+     "Policy fees | 623 | 567 | 1,238 | 1,151",
+     "Net investment income | 3,844 | 4,481 | 8,008 | 11,586",
+     "Total revenues | 17,315 | 16,221 | 33,203 | 33,718",
+     "Income from continuing operations before income tax expense | 3,147 | 1,669 | 5,979 | 6,135",
+     "Income from continuing operations | 1.82 | 1.23 | 3.25 | 2.92",
+     "Diluted | 1,482,246,618 | 1,756,714,475 | 1,479,462,612 | 1,816,358,625"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it; the release of 2013-08-01 prints no consolidated revenues, so the quarter counts from its 10-Q"
+  },
+  {
+   "quarter": "Q3 2013",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-11-01",
+   "source": "AG93",
+   "extra_sources": [
+    "AG92"
+   ],
+   "release": "2013-11-01",
+   "release_time": "accepted 2013-10-31 16:06 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 14826.0,
+    "revenue_prior_m": 16722.0,
+    "revenue_prev_q_m": 17315.0,
+    "npe_m": 9997.0,
+    "npe_prior_m": 10092.0,
+    "nii_m": 3573.0,
+    "nii_prior_m": 4650.0,
+    "pretax_m": 1179.0,
+    "pretax_prior_m": 2558.0,
+    "gi_npw_m": 8660.0,
+    "gi_npw_prior_m": 8712.0,
+    "gi_npe_m": 8427.0,
+    "gi_npe_prior_m": 8752.0,
+    "cr": 101.6,
+    "cr_prior": 105.0,
+    "bvps": 67.1,
+    "bvps_prior": 68.87
+   },
+   "sales_b": 14.826,
+   "sales_pct": -11.3,
+   "seq_pct": -14.4,
+   "npe_pct": -0.9,
+   "cr": 101.6,
+   "cr_bp": -340.0,
+   "nii_pct": -23.2,
+   "bvps_pct": -2.6,
+   "pretax_margin": 7.95,
+   "pretax_margin_bp": -734.5,
+   "npw_pct": -0.6,
+   "gi_npe_pct": -3.7,
+   "bvps_now": 67.1,
+   "eps_q": 1.49,
+   "eps_q_prior": 1.11,
+   "op_eps_q": 0.96,
+   "op_eps_q_prior": 0.99,
+   "diluted_shares_m": 1485.323,
+   "next_print": "Q4 2013 earnings (February)",
+   "sales_note": "total revenues $14,826M vs $16,722M a year earlier (-11.3%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $9,997M (-0.9%), net investment income $3,573M (-23.2%); AIG Property Casualty net premiums written $8,660M (-0.6%), combined ratio 101.6 vs 105.0",
+   "eps_note": "quarter EPS from continuing operations $1.49 vs $1.11 (diluted); the company's after-tax operating figure $0.96 vs $0.99; pre-tax income (loss) from continuing operations $1,179M vs $2,558M",
+   "shares_note": "1,485.3M average diluted shares in the quarter; book value per share $67.10 vs $68.87 a year earlier",
+   "gi_name": "AIG Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 8,660 | 8,712 | (1 | )%",
+     "Net premiums earned | 8,427 | 8,752 | (4)",
+     "Combined ratio | 101.6 | 105.0 | (3.4)",
+     "Book value per common share (b) | 67.10 | 68.87 | (2.6)",
+     "After-tax operating income attributable to AIG per diluted share | 0.96 | 0.99 | (3.0 | )% | 3.41 | 3.61 | (5.5)"
+    ],
+    "statement": [
+     "Premiums | 9,352 | 9,512 | 27,924 | 28,611",
+     "Policy fees | 645 | 580 | 1,883 | 1,731",
+     "Net investment income | 3,573 | 4,650 | 11,581 | 16,236",
+     "Total revenues | 14,826 | 16,722 | 48,029 | 50,440",
+     "Income from continuing operations before income tax expense | 1,179 | 2,558 | 7,158 | 8,693",
+     "Income from continuing operations | 1.49 | 1.11 | 4.74 | 4.05",
+     "Diluted | 1,485,322,858 | 1,642,502,251 | 1,481,410,873 | 1,757,984,154"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it"
   }
  ],
  "guides": [],
@@ -1719,6 +4568,12 @@
    "quarterly": 0.0,
    "source": "AG24",
    "note": "none: 'its Board of Directors has determined that it will suspend the declaration of dividends on AIG’s common stock.'"
+  },
+  {
+   "published": "2013-08-02",
+   "quarterly": 0.1,
+   "source": "AG89",
+   "note": "$0.40 a year, $0.10 a quarter ('Declared a quarterly dividend of $0.10 per share on AIG common stock, par value $2.50 per share')"
   }
  ],
  "events": [],
@@ -1786,6 +4641,96 @@
    "published": "2009-12-01",
    "source": "AG42",
    "text": "the AIA and ALICO transactions closed: 'as of December 1, 2009, there was a $25 billion reduction in the outstanding balance of the FRBNY Facility'"
+  },
+  {
+   "published": "2010-03-05",
+   "source": "AG45",
+   "text": "an agreement of March 1, 2010 to sell AIA to Prudential plc 'for $35.5 billion, including $25 billion in cash'"
+  },
+  {
+   "published": "2010-03-12",
+   "source": "AG46",
+   "text": "an agreement of March 7, 2010 to sell ALICO to MetLife 'for approximately $15.5 billion, including $6.8 billion in cash and the remainder in equity securities of MetLife'"
+  },
+  {
+   "published": "2010-06-03",
+   "source": "AG49",
+   "text": "the agreement to sell AIA to Prudential plc ended on June 2, 2010 ('to terminate the agreement entered into by those parties on March 1, 2010'); the ALICO sale to MetLife is pending"
+  },
+  {
+   "published": "2010-09-30",
+   "source": "AG53",
+   "text": "an agreement in principle with the Treasury Department, the Federal Reserve Bank of New York and the AIG Credit Facility Trust 'for a series of integrated transactions (the “Recapitalization”) to recapitalize AIG, including the repayment of all amounts owed under the Credit Agreement'"
+  },
+  {
+   "published": "2010-11-05",
+   "source": "AG54",
+   "text": "on October 29, 2010 AIG 'completed an initial public offering of 8.08 billion ordinary shares of AIA Group Limited (AIA) for aggregate gross proceeds of approximately $20.51 billion'; the ALICO sale closed on November 1, 2010"
+  },
+  {
+   "published": "2010-12-08",
+   "source": "AG58",
+   "text": "the Master Transaction Agreement of December 8, 2010 'regarding a series of integrated transactions (the “Recapitalization”) to recapitalize AIG, including the repayment of all amounts owing under the Credit Agreement'"
+  },
+  {
+   "published": "2011-01-07",
+   "source": "AG59",
+   "text": "warrants declared as a dividend, conditional on the recapitalization: each holder of record on January 13, 2011 is to receive 'a number of Warrants equal to the number of shares held of record multiplied by 0.533933' warrants, each 'the right to purchase one share of AIG Common Stock at an initial exercise price of $45.00 per share'"
+  },
+  {
+   "published": "2011-01-18",
+   "source": "AG60",
+   "text": "the recapitalization closed on January 14, 2011: 'AIG issued 1,655,037,962 shares of AIG Common Stock'; 'the Treasury Department now holds approximately 92 percent of the outstanding shares of AIG Common Stock'"
+  },
+  {
+   "published": "2011-05-27",
+   "source": "AG65",
+   "text": "on May 27, 2011 AIG and the Treasury Department 'closed the sale of 300,000,000 shares of AIG common stock, par value $2.50 per share (“AIG Common Stock”), at an initial public offering price of $29.00 per share': 100,000,000 shares sold by AIG and 200,000,000 by the Treasury Department"
+  },
+  {
+   "published": "2012-03-13",
+   "source": "AG72",
+   "text": "on March 13, 2012 the Treasury Department sold '206,896,552 shares of common stock' at $29.00; 'AIG purchased 103,448,276 shares of AIG Common Stock in the Offering'"
+  },
+  {
+   "published": "2012-05-10",
+   "source": "AG76",
+   "text": "on May 10, 2012 the Treasury Department sold '188,524,589 shares of common stock' at $30.50; 'AIG purchased 65,573,770 shares of AIG Common Stock in the Offering'"
+  },
+  {
+   "published": "2012-08-09",
+   "source": "AG79",
+   "text": "on August 8, 2012 the Treasury Department sold '188,524,590 shares of common stock' at $30.50; 'AIG purchased 98,360,656 shares of AIG Common Stock in the Offering'"
+  },
+  {
+   "published": "2012-09-17",
+   "source": "AG80",
+   "text": "on September 14, 2012 the Treasury Department sold '636,923,075 shares of common stock' at $32.50; 'AIG purchased 153,846,153 shares of AIG Common Stock in the Offering'"
+  },
+  {
+   "published": "2012-12-10",
+   "source": "AG83",
+   "text": "an agreement of December 9, 2012 'for the sale of 80.1% of the common stock of International Lease Finance Corporation (“ILFC”)' to Jumbo Acquisition Limited"
+  },
+  {
+   "published": "2012-12-14",
+   "source": "AG84",
+   "text": "on December 14, 2012 the Treasury Department sold '234,169,156 shares of common stock' at $32.50"
+  },
+  {
+   "published": "2013-02-22",
+   "source": "AG86",
+   "text": "the Treasury Department's December 2012 offering of its remaining shares, 'marking the full repayment of America’s financial support of AIG'"
+  },
+  {
+   "published": "2013-08-02",
+   "source": "AG89",
+   "text": "the Board on August 1, 2013 'Authorized the repurchase of shares of AIG Common Stock with an aggregate purchase price of up to $1.0 billion'"
+  },
+  {
+   "published": "2013-12-16",
+   "source": "AG94",
+   "text": "an agreement of December 16, 2013 with AerCap 'for the sale of 100% of the common stock of International Lease Finance Corporation (“ILFC”) by Seller to Purchaser for $3.0 billion in cash'"
   }
  ],
  "rule_t": {
@@ -2514,5 +5459,24 @@
   "source": "AG13",
   "use": "display only (the CB rule: realized gains and losses recur)"
  },
- "price_basis": "Yahoo AIG, split-adjusted; the builder multiplies by the splits after AS_OF, so each close is the price as traded on its date"
+ "price_basis": "Yahoo AIG, split-adjusted; the builder multiplies by the splits after AS_OF, so each close is the price as traded on its date",
+ "warrant_dividend": {
+  "source": "AG59",
+  "published": "2011-01-07",
+  "ratio": 0.533933,
+  "exercise_price": 45.0,
+  "quote": "each holder of record of AIG Common Stock as of the Record Date will receive a number of Warrants equal to the number of shares held of record multiplied by 0.533933 (expected to be approximately 75 million Warrants in the aggregate).",
+  "ex_date": "the ex-dividend date (expected to be January 20, 2011)",
+  "use": "a distribution of warrants, not a dividend rate: 'capital' text only; the price series stays as traded, the fall of that day in it"
+ },
+ "long_term_goals": {
+  "source": "AG63",
+  "published": "2011-05-06",
+  "quotes": [
+   "to increase its ROE to 10 percent or more by the year ended December 31, 2015, from its 6.2 percent normalized ROE as of and for the year ended December 31, 2010; and",
+   "to achieve average annual percentage growth of its EPS in the mid-teens through the year ended December 31, 2015, from normalized EPS of $2.62 for the year ended December 31, 2010."
+  ],
+  "use": "goals to 2015 on a non-GAAP basis, no guide of the next year: not encoded",
+  "normalized_2010": "the $2.62 also removes reserve development, realized gains and losses and real estate impairments, which recur, and divides by the shares outstanding after the recapitalization: display only, like every adjusted figure here"
+ }
 }
