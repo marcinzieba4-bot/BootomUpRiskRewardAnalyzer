@@ -37,11 +37,17 @@ encoding ('eps_excluded' in a vintage, a Q4 print's 'fy_actual' with no EPS): it
 is measured only between years in the history, and the last full year in it stands where no guide does. A quarter for which the company states no comparable
 store sales (its stores were closed) has none here (n/r, scored at BASE); its open-only measure is words. A withdrawn guide is void from the withdrawal.
 
+From 2022 (retro/README.md, "TJX 2022-2026"): the releases guide the year's pretax profit margin in numbers. The guided step is that margin's change from the
+year before as the company states both, on the history's operating margin ('op_margin_guide_bp'), so BASE adds it and the margin signal reads it. A one-off without a line of its
+own that the release sizes in dollars is taken out of the operating margin ('one_offs_k'), and the gross margin is then the release's own figure without it
+('gross_margin_published', to a decimal). Comparable store sales of fiscal 2023 cover U.S. stores only, the company's one measure that year, and are labelled so.
+
 Usage
   python3 retro/build_tjx.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_tjx.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_tjx.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_tjx.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_tjx.py --weekly 2022-01-03 2026-12-18
   python3 retro/build_tjx.py 2008-02-21
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TJX/<AS_OF>
 """
@@ -147,6 +153,8 @@ def check_print(p):
         if key in r:
             b[k] = {"rev": r[key]["net_sales"], "cogs": r[key]["cost_of_sales"], "op": r[key]["pretax"] + r[key]["interest"]}
     m, m0 = ((1 - x["cogs"] / x["rev"]) * 100 for x in b)
+    if "gross_margin_published" in r:              # the release's own gross margins without a one-off that has no line of its own
+        m, m0 = r["gross_margin_published"]
     o, o0 = (x["op"] / x["rev"] * 100 for x in b)
     sp = round((r["rev_k"] / r["rev_prior_k"] - 1) * 100, 1)
     want = {"sales_b": round(r["rev_k"] / 1e6, 3), "sales_pct": sp, "gross_margin": round(m, 2), "gross_margin_bp": round((m - m0) * 100, 1),
@@ -228,7 +236,7 @@ def build(as_of, facts, raw, spx, engine, out):
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
                      prev_fy_op_margin=a["op_margin"], prev_fy_op_margin_note=a["op_margin_note"],
                      prev_fy_gross_margin=a["gross_margin"], prev_fy_sales_growth=a["sales_growth"],
-                     prev_fy_comps=a["comps_pct"], prev_fy_stores=a["stores"],
+                     prev_fy_comps=a["comps_pct"], prev_fy_comps_scope=a.get("comps_scope", ""), prev_fy_stores=a["stores"],
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      net_interest_b=a["net_interest_b"], net_interest_note=f'FY{y[2:]} interest, net ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
@@ -427,12 +435,13 @@ def build(as_of, facts, raw, spx, engine, out):
     inv_txt = f" {latest['inventory_pct']:+.1f}% year on year" if latest["inventory_pct"] is not None else ""
     inv_txt += f" ({latest['inventory_note']})" if latest.get("inventory_note") else ""
     volumes = (f"Divisions: {latest['volumes']}; {latest['comps_note']}; inventory ${latest['raw']['inv_m'] / 1000:.2f}B{inv_txt}{wk_txt}{eps_note}")
-    stores_txt, comps_fy = h["prev_fy_stores"], (f"comparable store sales {h['prev_fy_comps']:+.1f}%" if h["prev_fy_comps"] is not None
+    stores_txt, comps_fy = h["prev_fy_stores"], (f"{h.get('prev_fy_comps_scope', '') and h['prev_fy_comps_scope'] + ' '}comparable store sales {h['prev_fy_comps']:+.1f}%" if h["prev_fy_comps"] is not None
                                           else None)
-    if latest["comps_pct"] is None or prev[0] is None:   # the engine's comment speaks of a figure in every release: not from here on
+    if any(p["comps_pct"] is None for p in public):      # the engine's comment speaks of a figure in every release: not from here on
         note_ = "# comparable store sales in the text (every release states them)"
         assert engine.count(note_) == 1
-        engine = engine.replace(note_, "# comparable store sales in the text (n/r for a quarter in which stores were closed and no figure is given)")
+        engine = engine.replace(note_, "# comparable store sales in the text (" + (
+            "n/r for a quarter in which stores were closed and no figure is given)" if latest["comps_pct"] is None or prev[0] is None else "the last two releases state them)"))
     # a filing after the latest print may say that repurchases stopped (the 8-K of March 19, 2020)
     cash_text = next((g["cash_return_text"] for g in reversed(guides) if "cash_return_text" in g and g["published"] >= latest["published"]), latest["cash_return_text"])
     R = repr
