@@ -125794,7 +125794,7 @@ How far each call moves the classes (`sens_bax_2010.py`; no outcome consulted):
 
 | Call | Classes moved | Tiers moved |
 |---|---|---|
-| a three-year P/E window | 116 (96 to RICH, 20 to FAIR or from it, from 2011-03-04) | 105 |
+| a three-year P/E window | 116 (97 to RICH, 19 to FAIR, from 2011-03-04) | 105 |
 | a five-year P/E window | 60 (58 to RICH, 2 to FAIR, from 2012-10-05) | 68 |
 | every data signal at BEAR / at XBULL | 83 / 3 | 0 / 0 |
 | BASE at 0% on every date | 19 (2012-11-23 to 2013-09-20) | 2 |
@@ -125816,7 +125816,9 @@ business lines add to net sales, and that each Q4 release agrees with its 10-K o
 Q2 2009 release, replaced before the first date) inert; none changes an earlier date. `leak_scan`: 1 hit in 56,921 pairs, the close of 2010-10-29 ($50.93), which equals a later gross margin of 50.93%; positive control 209 of 209.
 `forward_refs`: 0. `selftext`: 0 misses in 522 tokens (source ids allowed). Models of each vintage were read by eye.
 
-**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time): @@FIREWALL@@
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time): at all 27 cutoffs 0 files changed and 0 models
+hold planted text. The cutoffs are 2010-01-04, the 24 source dates of the range, 2012-10-30 (CLOUD) and 2014-01-01, with 105 to 314 models before them, run in three separate copies, each its own git repository. The plant now also
+carries a cloud reading, a second quotation for the year's sales range, and a later 10-Q's figures for the last print before the cutoff.
 
 **Regression.** The shared files gain only fields in BAX's own firewall entries; no shared code changes.
 
