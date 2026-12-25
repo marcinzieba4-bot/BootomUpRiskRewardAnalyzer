@@ -116224,6 +116224,8 @@ prices times 10 from the cutoff. Positive checks: a yearly range, a quarter guid
 - The currency effect taken out of two guides and EDS left in (0 classes).
 - DURABLE rather than CYCLICAL (label only), the sentences quoted from the filings, and the parts not read.
 
+The hindsight results are in `staging/retrospective/HPQ/FINDINGS.md`: hypotheses, never inputs.
+
 **Extending to 2010 and later.** The next range starts with the Q1 FY10 release (February 2010) on the FY2009 vintage; `check_guide`, `check_fy_guide` and the `notes` list take new records as they are, and source ids go on from `HQ34`.
 The generator refuses filings after 2009-12-31 (`CUT`). The builder refuses a dividend change, a listing or name change, a new Yahoo factor, a year out of the history and any theme but OFFSHORE until each is encoded.
 The purchase of 3Com is agreed but not closed, and the FY10 guides leave it out. FY2010 will be compared with the restated quarters of fiscal 2009, printed at the end of the Q4 FY09 release (`restated_quarters`).
