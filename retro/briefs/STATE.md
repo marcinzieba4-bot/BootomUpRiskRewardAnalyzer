@@ -33,7 +33,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | CVS | 2014-2017 | session_01XUZFMjdUd7UfxzQfRmvQG1 | 12-25 13:46 | merged: 208 dates, RICH 163, CHEAP 41, FAIR 4 (Omnicare and Target kept in growth 38 classes and 34 of the 41 CHEAP dates; five-year window 44; EPS without one-offs 21, adjusted 25; share-count term 15) |
 | GE | 2014-2017 | session_01XUZFMnLUkmS4UNjpJipi1p | 12-25 13:46 | merged: 208 dates, RICH 197, CHEAP 7, FAIR 4 (the 2017 target of 1.60-1.70 is on the company's operating basis and not used: 37 classes at 1.65; FY2015 excluded for the GE Capital exit charges; no filing of the range states the November 2017 dividend cut, so 0.24 a quarter stands) |
 | DIS | 2014-2017 | session_01XUZFMhtFL1ZkViDSC3HeVu | 12-25 13:48 | merged: 208 dates, RICH 204, FAIR 4 (five-year window 42 classes, three-year 68, last four quarters 25); STREAMING in scope from the releases' own subscriber words, labels only |
-| HPQ | 2014-2017 | session_01XUZFMihLGy1ukE1VebMseC | 12-25 13:54 | running |
+| HPQ | 2014-2017 | session_01XUZFMihLGy1ukE1VebMseC | 12-25 13:54 | merged: 208 dates, CHEAP 117, FAIR 52, RICH 39 (the 2015 separation as a distribution, the ABT and COP rule: read as a split all 113 later dates turn RICH; linked bases, the MO encoding, 55; window without HPE 83; non-GAAP EPS 83) |
 | AIG | 2014-2017 | session_01XUZFMiD5enAksP8S4gRgYt | 12-25 13:57 | running |
 | USB | 2018-2021 | session_01XUZFMjxcp3pqnSMxmd4LyW | 12-25 14:05 | running |
 | FNMA | 2018-2021 | session_01XUZFMjxkVxHfXRNZ8KTvrz | 12-25 14:10 | running |
