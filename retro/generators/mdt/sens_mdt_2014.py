@@ -26,7 +26,7 @@ assert len(dates) == 208
 REP = {2013: 3.37, 2014: 3.02, 2015: 2.41, 2016: 2.48, 2017: 2.89}                     # the Q4 releases' figures as reported
 OWN = {2014: 4.04, 2015: 4.28, 2016: 4.37, 2017: 4.60}                                 # the company's figures without amortization too
 AMORT = {2015: .49, 2016: 1.03, 2017: 1.05}                                            # the amortization line of the same reconciliations
-Q_OWN = {"Q4 FY15": (1.16, 1.18), "Q1 FY16": (1.02, .99), "Q2 FY16": (1.03, 1.02), "Q3 FY16": (1.06, 1.06), "Q4 FY16": (1.27, 1.16), "Q1 FY17": (1.03, 1.02),
+Q_OWN = {"Q4 FY15": (1.16, 1.18), "Q1 FY16": (1.02, .99), "Q2 FY16": (1.03, 1.02), "Q3 FY16": (1.06, 1.07), "Q4 FY16": (1.27, 1.16), "Q1 FY17": (1.03, 1.02),
          "Q2 FY17": (1.12, 1.03), "Q3 FY17": (1.12, 1.06), "Q4 FY17": (1.33, 1.27), "Q1 FY18": (1.12, 1.03), "Q2 FY18": (1.07, 1.12)}
 NAMES = ["main", "the company's EPS without amortization from fiscal 2015, its ranges as guides", "fiscal 2015-2017 without listed charges, amortization in (derived)",
          "reported EPS throughout, no EPS range", "the fiscal 2015 range dropped at the Covidien closing", "the EPS ranges not used (the last full year stands)",

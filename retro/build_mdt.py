@@ -240,6 +240,9 @@ def build(as_of, facts, raw, spx, engine, out):
                                 ["no margin guide"]))
     else:
         guide_text = f"{fy_now}: no guide in numbers in the filings read (the releases point to webcasts, which are not filed)"
+    said = next((g for g in reversed(guides) if "rev_words" in g), None)     # an outlook restated in words leaves the last range in force (the ACN rule)
+    if gr and said and said["published"] > gr["published"]:
+        guide_text += f"; the {said['doc']} puts the revenue outlook in words, so the last range stands: '{said['rev_words'].rstrip('.')}'"
     guide_ids = [g["source"] for g in guides]
 
     # ── dividend: the latest quarterly rate a filing states as declared, times four (a 10-K, or a later 10-Q or release) ──

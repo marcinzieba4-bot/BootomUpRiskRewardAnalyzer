@@ -321,6 +321,8 @@
    "supports": "close $72.01 as traded on AS_OF (Yahoo's adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2006-12-04"
   }
  ],
- "warnings": [],
+ "warnings": [
+  "calendar year(s) 2017 after 2016 outside FY labels — make sure they are forecasts"
+ ],
  "generated": "2026-12-25"
 }
