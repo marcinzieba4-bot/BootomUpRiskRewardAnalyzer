@@ -49,3 +49,4 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 ## Decisions given to sessions
 
 - Queue after these eight: SPG, EOG, CME, GM, MSI, AMT; last and doubtful: Marathon Oil (delisted 2024), Freddie Mac (FNMA's limits).
+- OWNER: a quarter's growth against a closed or distorted year-ago quarter goes into BASE uncapped when no guide stands (TJX 2020-21: 26 RICH and 26 CHEAP dates; PRU Q4 2012: +358% then -80% a year on ten dates each). One rule across tickers would be a new method version.
