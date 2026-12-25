@@ -40,7 +40,7 @@ SOURCES = [
         "id": "TV4",
         "published": "2006-02-02",
         "filed": "accepted 2006-02-02 08:33 ET, before the open",
-        "title": "The St. Paul Travelers Companies Q4 2005 earnings release (8-K, exhibit 99.1)",
+        "title": "The St. Paul Travelers Companies Q4 2005 results release (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465906005488/0001104659-06-005488.txt",
         "supports": "the after-tax charges listed in the FY2005 result"
     },
@@ -48,7 +48,7 @@ SOURCES = [
         "id": "TV10",
         "published": "2008-01-29",
         "filed": "accepted 2008-01-29 07:40 ET, before the open",
-        "title": "Travelers Q4 2007 earnings release and financial supplement (8-K, exhibits 99.1 and 99.2)",
+        "title": "Travelers Q4 2007 results release and financial supplement (8-K, exhibits 99.1 and 99.2)",
         "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465908005266/0001104659-08-005266.txt",
         "supports": "the Q4 2007 print, full-year 2007 and the 2008 guidance"
     },
@@ -56,7 +56,7 @@ SOURCES = [
         "id": "TV12",
         "published": "2008-04-24",
         "filed": "accepted 2008-04-24 07:43 ET, before the open",
-        "title": "Travelers Q1 2008 earnings release and financial supplement (8-K, exhibits 99.1 and 99.2)",
+        "title": "Travelers Q1 2008 results release and financial supplement (8-K, exhibits 99.1 and 99.2)",
         "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465908026282/0001104659-08-026282.txt",
         "supports": "the Q1 2008 print and the 2008 guidance"
     },
