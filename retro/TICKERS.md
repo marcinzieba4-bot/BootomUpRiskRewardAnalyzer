@@ -6224,6 +6224,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   No revenue guide: BASE is the latest quarter's growth. Signals: industrial sales and GECS revenues (the two sides of the statements), total revenues, segment profit on revenues, pre-tax margin.
   Dividend $0.10 a quarter from 2009-03-02, the day the cut counts. DURABLE. Yahoo's four later factors are undone in the builder and never named in a model.
   CHEAP on all 105 dates and BUY on all 105, under the 10th percentile of a window that still holds 1999 to 2001.
+  2010-2013 (209 dates, none refused; `gen_ge_2010.py`, `sens_ge_2010.py`): no EPS or revenue guide in numbers, so the last full year's GAAP EPS stands ($1.03, $1.15, $1.23, $1.39). Each 10-K restates past years; the Q4 releases of
+  2010-2012 already restate the year before (`restates`). Four 8-Ks recast segments (`segment_recasts`: 2010-02-19, 2010-05-07, 2012-03-19, 2012-12-13). GECS is GECC from the Q1 2012 release (`fin_name`). NBC Universal leaves in 2011 (49% kept) and 2013.
+  Dividends enter from the first GE filing, often the next release. CLOUD out of scope; "airline industry is highly cyclical" is a customer, so DURABLE. RICH 166, CHEAP 36, FAIR 7; 2009's fall of 42% sets BEAR (56 classes without it).
 <!-- GE notes end -->
 <!-- DIS notes start -->
   DIS (The Walt Disney Company, NYSE: DIS, CIK 1001039), the hundred-and-eighty-first ticker, sits in `staging/retrospective/DIS` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data

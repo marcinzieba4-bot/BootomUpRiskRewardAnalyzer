@@ -1,0 +1,158 @@
+
+════════════════════════════════════════════════════════════════════════
+  GE  ·  General Electric Company  ·  $19.01  ·  RETROSPECTIVE as of 2012-05-11
+  Signal: ✕ AVOID   Ratio B: 2.00x   Adj gap: -0.89  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2012-05-11; latest print Q1 2012 (Apr 20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenues, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Energy Infrastructure     $    41.3  $  41.3  $  44.7      +0.0      +3.4
+    +16.5% revenues in FY11
+  Aviation                  $    17.8  $  17.8  $  19.3      +0.0      +1.5
+    +7.0% revenues in FY11
+  Healthcare                $    17.1  $  17.1  $  18.5      +0.0      +1.4
+    +7.0% revenues in FY11
+  Transportation            $     4.6  $   4.6  $   5.0      +0.0      +0.4
+    +45.0% revenues in FY11
+  Home & Business Solution  $     8.0  $   8.0  $   8.7      +0.0      +0.7
+    -2.1% revenues in FY11
+  GE Capital                $    46.4  $  46.4  $  50.2      +0.0      +3.8
+    -1.6% revenues in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   135.2  $ 135.2  $ 146.4      +0.0     +11.2
+  FY2012E = FY11 $147.30B × (1 − 8.2%: the Q1 2012 revenue growth (no FY12 guide), applied to the year); split pro rata to FY11 segment revenues (FY2011 10-K, GE Capital from the 8-K of March 16, 2012)
+  Q1 2012 (Apr 20): revenues $35.18B -8.2%; industrial sales +7.2%, GECC revenues -12.2%;
+  segment profit on revenues 14.39% (+193.0bp); pre-tax margin 11.16% (-824.0bp); EPS $0.31 vs $0.31
+  Activity: revenues $35,182M vs $38,329M a year earlier ('First-quarter revenues decreased 8% to $35.2 billion and were up 4% excluding NBCU revenues'); industrial sales $23,687M vs $22,102M, GECC revenues $11,442M vs $13,036M; GECC earnings from continuing operations $1,792M vs $1,790M, its provision for losses on financing receivables $863M vs $1,140M; total segment profit $5,061M vs $4,774M, earnings from continuing operations before income taxes $3,926M vs $7,434M; 'Record first quarter Infrastructure orders of $23.1 billion, up 20%; Equipment up 29%; Services up 11%'; cash and marketable securities $131.5B at March 31, 2012; EPS diluted, continuing operations, $0.31 vs $0.31
+  FY12 guide (Q3 2011 release, Q4 2011 release, Q1 2012 release): no EPS range in numbers ('double-digit operating EPS growth in 2012', a one-sided bound, Q3 2011 release); no revenue guide in numbers; no margin guide for the whole company (its industrial segments: 'we expect them to increase 50 basis points over the total year', Q1 2012 release); Q1 2012 release: 'is on track to deliver double-digit earnings growth in 2012 for both Industrial businesses and GE Capital' (words: no figure for the company)
+
+  FY2012E EPS check:  $135.2B × 13.6% pre-tax × (1−28.5%) ÷ 10.611B  =  $1.24  (FY2012E: no EPS range in numbers, FY11's $1.23 stands)
+  FY2014E BEAR check: $135.2B × 13.6% ÷ 10.746B  =  $1.23  (scenario $0.39)
+  FY2014E BULL check: $146.4B × 14.0% ÷ 10.746B  =  $1.37  (scenario $1.21)
+  Every 1pp of pre-tax margin ≈ $0.09 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Industrial sales growth            -16.0%   ≥-4.0%    ≥8.0%   ≥17.0%     +7.2%  ◦ BASE  ██░░
+  GECC revenue growth                -36.0%  ≥-12.0%   ≥13.0%   ≥23.0%    -12.2%  ⚠ BEAR  █░░░
+  Revenue growth                     -17.0%   ≥-3.0%   ≥11.0%   ≥19.0%     -8.2%  ⚠ BEAR  █░░░
+  Segment margin change             -200.0bp  ≥-90.0bp  ≥30.0bp  ≥180.0bp  +193.0bp  ★ XBULL  ████
+  Pre-tax margin change             -290.0bp  ≥-130.0bp  ≥20.0bp  ≥140.0bp  -824.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   2.82 / 4.00  (back-solved from $19 + 15% hurdle)
+  SCA adjustment:    +0.12  ·  EPP-distance adj +0.00  →  Adj composite 1.93  →  Gap -0.89  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 revenue -1.5%, segment profit on revenues 13.89%; Q1 segment profit on revenues 14.39% (+193bp YoY), industrial sales +7.2%, GECC revenues -12.2%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 15.5x FY12E vs a 17.9x 10-yr median (26th percentile of its own range)  (+0.40 × 25%  =  +0.100)
+    -  Growth vs own history: Q1 2012 revenue growth (no FY12 guide) -8.2% vs a 5.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY11 cash from GE's operating activities $12.1B, dividend $0.68 a year, net purchases of GE shares $1,456M in 2011  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Industrial sales growth              +7.2%    -16.0%  -23.2%  Customers defer equipment and services
+  GECC revenue growth                 -12.2%    -36.0%  -23.8%  Lending shrinks and asset gains stop
+  Revenue growth                       -8.2%    -17.0%   -8.8%  Industry and finance turn together
+  Segment margin change             +193.0bp  -200.0bp  -393.0bp  Credit losses and lower volume
+  Pre-tax margin change             -824.0bp  -290.0bp  +534.0bp  Loss provisions, restructuring, interest
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers this business
+
+  Bear composite:  1.00  →  Bear scenario price: ~$9  (model)  /  $5 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: Revenue growth went from -7.9% (Q4 2011) to -8.2% (Q1 2012);
+  the bear case needs industrial sales (+7.2% now) and GECC revenues
+  (-12.2% now) to weaken together. Long-term service agreements and
+  the equipment backlog carry the industrial base; the financial side swings with credit
+  losses, asset sales and its access to funding.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.23  (FY2012E: no EPS range in numbers, FY11's $1.23 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2002 16.4x, 2003 16.9x, 2004 19.6x, 2005 20.0x, 2006 17.4x, 2007 15.6x, 2008 7.3x, 2009 6.7x, 2010 12.2x, 2011 11.9x, 2012 14.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $18/share
+  Current $19 vs Updated EPP $18:  +3%  moderate distance to floor
+  Bear $5 vs Updated EPP $18:  -73%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Industrial sales growth                     -4.0      -11.2   BASE floor (vs +7 now)
+  GECC revenue growth                        -12.0       +0.2   BASE floor (vs -12 now)
+  Revenue growth                              -3.0       +5.2   BASE floor (vs -8 now)
+  Segment margin change                      -90.0     -283.0   BASE floor (vs +193 now)
+  Pre-tax margin change                     -130.0     +694.0   BASE floor (vs -824 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.23 × (1+0.0%)² = $1.23
+  At 17x P/E (conservative):  $21/share
+  + Cumul. dividends (2yr):  +$1.40/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $21  (▲2 from $19)
+  Conservative total return:  +17% over 2yr  = +9%/yr
+
+  At 15.5x the multiple carries no premium to its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2014E EPS of $1.04,
+  i.e. -8.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $14.02  –  $21.00  (at 71th pct of range)
+  Annual dividend:      $0.68/share  (yield 3.6%)
+  Realized vol (1yr):   29% annualized
+  Beta vs broad market: 1.12
+  1-sigma range (1yr):  $14  –  $25  ($19 ± 29%)
+  2-sigma range (1yr):  $8  –  $30
+  ────────────────────────────────────────────────────────────
+  Bear $5 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  A diversified industrial and financial company with a 1.1 beta: the stock is +29% off its October
+  low while revenue growth went from -7.9% (Q4 2011) to -8.2% (Q1 2012).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.39  13.2x  $      5    29.4%      5.1%   +24.3pp  EPS -43.8%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct
+  BASE        1.02  17.9x  $     18    52.7%     17.8%   +34.8pp  EPS -8.8%/yr (Q1 revenues YoY + margin + buyback); P/E at its 10-yr median
+  BULL        1.21  21.1x  $     26    15.1%     62.2%   -47.1pp  EPS -0.9%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.65  22.3x  $     37     2.9%     14.8%   -12.0pp  EPS +15.6%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $16  /  Market EV: $25  /  Current: $19
+  Conservative EV (2yr, ④): $21 + $1.40 divs = $22 total value
+  Downside (→ Bear $5): 73.7%   Upside (→ Bull $26): 36.8%   Ratio B 2.00x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $19 the market needs $25 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.82 against a model
+  read of 1.93: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.00x      +3%    -0.89  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.63x      +3%    -0.61  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     4.69x      +3%    -1.24  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.00x      +3%    -0.83  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.34x      +3%    -1.01  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.00x      +3%    -0.59  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.00x     -14%    -0.69  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.00x      +3%    -0.62  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (mid-July) — the next read on industrial sales (+7.2% now) and GECC revenues (-12.2% now)
+  (2) Margins — segment +193.0bp and pre-tax -824.0bp in Q1 2012: volume, credit losses and restructuring charges
+  (3) A FY12 EPS range in numbers — none in the filings to date
+  (4) Orders and backlog, in the Q1 2012 release's words — 'Record first quarter Infrastructure orders of $23.1 billion, up 20%; Equipment up 29%; Services up 11%'
+  (5) Capital return at 15x — net purchases of GE shares $1,456M in 2011: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $18  |  ADD below ~$15  |  TRIM above $26
+════════════════════════════════════════════════════════════════════════
+

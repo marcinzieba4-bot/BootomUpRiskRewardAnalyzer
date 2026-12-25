@@ -18,9 +18,13 @@ The method r2 inputs (decided before any GE model was built or scored; retro/REA
   - forward revenue growth: no filing guides a year's total revenues in numbers, so the latest quarter's growth stands in;
   - no margin guide in numbers, so no guided step; the margin signal uses the latest quarter's pre-tax margin change;
   - dividend: the latest quarterly rate from the first filing that states it in numbers, else the vintage's.
-The kind is DURABLE (the class label only): no 10-K calls the business as it stood on these dates cyclical. OFFSHORE is the one theme live
-on these dates and is scoped to IT services; the builder refuses events, a change of name, a distribution and any other live theme until an
-encoding is decided, and every date from STOP on until the filings after it are encoded.
+The kind is DURABLE (the class label only): no 10-K calls the business as it stood on these dates cyclical (from FY2009 the risk factors say so
+of the airline industry, a customer). OFFSHORE is scoped to IT services and CLOUD, live from 2012-10-30, to on-premise IT; the builder refuses
+events, a change of name, a distribution and any other live theme until an encoding is decided, and every date from STOP on until the filings
+after it are encoded.
+From 2010 (retro/README.md, "GE 2010-2013"): 'segment_recasts' print the last year on new segment lines, 'restates' the year before on a Q4
+release's basis, 'fin_name' the financial column's name (GECC from the Q1 2012 release), 'margin_words' a margin figure for part of the
+company, 'business_lines' the header after a sale has closed.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it; GE's releases come before the open on a Friday, and then the release day itself. A Q4 print's twelve months
@@ -28,6 +32,7 @@ extend the history from its release until the 10-K; a year that would make eleve
 
 Usage
   python3 retro/build_ge.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_ge.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_ge.py 2008-01-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GE/<AS_OF> --no-index
 """
@@ -55,10 +60,11 @@ ENGINE_THRESHOLDS = {"industrial": (-16, -4, 8, 17), "financial": (-36, -12, 13,
 RULE_T_KEYS = {"industrial": (1, False), "financial": (1, False), "revenue": (1, False), "seg_margin": (10, False), "pretax_margin": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct", "ind_pct",
               "fin_pct", "segm", "segm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "diluted_shares_m", "sales_note", "seg_note",
-              "margin_note", "eps_note", "orders_note", "cash_note", "next_print", "source_title", "fy_actual"}
+              "margin_note", "eps_note", "orders_note", "cash_note", "next_print", "source_title", "fy_actual", "fin_name"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "more_quotes", "eps_guide", "eps_guide_note", "eps_bound", "rev_guide_usd_b", "note"}
 YAHOO_FACTORS = {"2000-05-08": 3.0, "2019-02-26": 1.04, "2021-08-02": 0.125, "2023-01-04": 1.281, "2024-04-02": 1.253}   # every factor Yahoo books from 1998 on; a new one is refused
-STOP = "2010-01-22"     # the Q4 2009 release, the first filing after the range that is not encoded: no date from it on is built
+STOP = "2014-01-17"     # the Q4 2013 release, the first filing after the range that is not encoded: no date from it on is built
+GUIDE_OPTIONAL = {"margin_words"}   # a margin figure for the industrial segments alone (GE 2010-2013)
 
 
 def fiscal_year(day):
@@ -155,7 +161,7 @@ def build(as_of, facts, raw, spx, engine, out):
             assert f"{y}-12-31" == end, (y, end)
         check_basis(facts, v, as_of)
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) ^ GUIDE_KEYS)
+        assert set(g) - GUIDE_OPTIONAL == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) ^ GUIDE_KEYS)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
         check_print(p)
@@ -183,6 +189,18 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_sales_growth=a["sales_growth"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      groups=a["groups"], groups_basis=a["groups_basis"],
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+            for yy, r in a.get("restates", {}).items():    # the year before as the same release restates it
+                assert yy in h["eps_normalized"], (p["quarter"], yy)
+                for k in ("eps_normalized", "revenue_usd_b", "diluted_shares_m"):
+                    h[k] = {**h[k], yy: r[k]}
+    # a year printed again on new segment lines: they stand for it until a later year's figures replace it (display only)
+    cast = [r for r in facts.get("segment_recasts", []) if r["published"] <= as_of and r["fy"] == max(reported(h))]
+    if cast:
+        h.update(groups=cast[-1]["groups"], groups_basis=cast[-1]["groups_basis"], prev_fy_op_margin=cast[-1]["op_margin"],
+                 prev_fy_op_margin_note=cast[-1]["op_margin_note"])
+    lines = [x for x in facts.get("business_lines", []) if h["published"] < x["published"] <= as_of]
+    if lines:                                          # a sale closed since the vintage changes the header's line of businesses
+        h["business_line"] = lines[-1]["business_line"]
     ys = sorted(int(k) for k in h["eps_normalized"])
     if len(ys) > 10:   # the ten fiscal years to the latest one: a Q4 print's year that would make eleven drops the first
         keep = {str(y) for y in ys[-10:]}
@@ -225,16 +243,18 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_kind = f"no revenue guide in numbers: {latest['quarter']} revenue growth"
         fy_rev_b, fy_rev_label = last_rev * (1 + latest["sales_pct"] / 100), f"the {fwd_label}, applied to the year"
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]     # no filing gives a margin guide in numbers
+    mw = stated("margin_words")
+    no_margin = f"no margin guide for the whole company (its industrial segments: {mw['margin_words']}, {mw['doc']})" if mw else "no margin guide in numbers"
     if guides:
         bits = ([f"EPS ${eps_rng(*ge['eps_guide'])} ({ge['doc']}: {ge['eps_guide_note']})"] if ge else ["no EPS range in numbers" + (f" ('{bound['eps_bound']}', a one-sided bound, {bound['doc']})" if bound else "")]) + \
                ([f"revenue {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev:.2f}B; {gr['doc']})"]
                 if gr else ["no revenue guide in numbers"]) + \
-               ["no margin guide in numbers"] + \
+               [no_margin] + \
                [f"{g['doc']}: '{g['quote']}' ({g['note']})" for g in guides[-1:] if g.get("note")]
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
     else:
         guide_text = f"{fy_now}: no guide yet; the latest quarter's revenue growth stands in"
-    margin_comment = "False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change"
+    margin_comment = f"False: {no_margin}, so no guided step; the signal uses the latest quarter's change"
     cat3 = (f"(3) The {fy_now} EPS guide — ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" if ge
             else f"(3) A {fy_now} EPS range in numbers — none in the filings to date")
 
@@ -279,16 +299,19 @@ def build(as_of, facts, raw, spx, engine, out):
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(yr, key=lambda d: px[d][2])
 
-    # ── era-dependent text, from facts only: OFFSHORE, the one theme live on these dates, is scoped to IT services ──
+    # ── era-dependent text, from facts only: OFFSHORE is scoped to IT services and CLOUD (from 2012-10-30) to on-premise IT ──
     live = sorted((t["live_from"], k) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    assert [k for _, k in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for this company first", live)
+    live = [k for _, k in live]
+    assert live in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for this company first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live theme covers this business"
     theme_summary = "no theme in the registry is live for a diversified industrial and financial company on this date; none has dated evidence"
     key_tail = ("Long-term service agreements and\n  the equipment backlog carry the industrial base; the financial side swings with credit\n"
                 "  losses, asset sales and its access to funding.")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a diversified industrial and financial company on this "
-           "date (OFFSHORE is scoped to IT services), so the watch list is empty")
+           "date (OFFSHORE is scoped to IT services"
+           + (f" and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; {h['cloud_words']}" if "CLOUD" in live else "")
+           + "), so the watch list is empty")
     kind = h["kind"]
     cat4 = f"(4) Orders and backlog, in the {latest['quarter']} release's words — {latest['orders_note']}"
 
@@ -304,6 +327,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [public[i - 1]["source"]]
+           + [x["source"] for x in cast[-1:] + lines[-1:]]
            + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
@@ -317,10 +341,14 @@ def build(as_of, facts, raw, spx, engine, out):
     latest_keys = ("quarter", "release", "sales_b", "sales_pct", "ind_pct", "fin_pct", "segm", "segm_bp", "ptm", "ptm_bp", "eps_q",
                    "eps_q_prior")
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
+    fin_name = latest.get("fin_name", "GECS")          # the statements' financial column: GECC once GECS was merged into it
+    if fin_name != "GECS":
+        assert engine.count("GECS") == 5, "the engine's mentions of the financial side changed"
+        engine = engine.replace("GECS", fin_name)
     activity = (f"Activity: {latest['sales_note']}; {latest['seg_note']}; {latest['margin_note']}; {latest['orders_note']}; {latest['cash_note']}; "
                 f"EPS {latest['eps_note']}")
     franchise_q = (f"{latest['quarter'].split()[0]} segment profit on revenues {latest['segm']:.2f}% ({latest['segm_bp']:+.0f}bp YoY), "
-                   f"industrial sales {latest['ind_pct']:+.1f}%, GECS revenues {latest['fin_pct']:+.1f}%")
+                   f"industrial sales {latest['ind_pct']:+.1f}%, {fin_name} revenues {latest['fin_pct']:+.1f}%")
     LATEST = {k: latest.get(k) for k in latest_keys}
     R = repr
     head = f'''#!/usr/bin/env python3

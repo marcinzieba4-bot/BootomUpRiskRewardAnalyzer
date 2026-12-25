@@ -2,11 +2,13 @@
 """Controls for the GE series (in memory; nothing on disk changes): alter one value of each dated fact, rebuild every weekly date of the
 range, and require that no model dated before the fact's publication changes; report how many dates on or after it change ('inert': none).
 
+    python3 retro/generators/ge/controls_ge.py --start 2010-01-04 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31     # the second range
     python3 retro/generators/ge/controls_ge.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-06-01] [--to 2009-12-31]
 
 A print's control raises its revenues by a tenth (the rates re-derived, as the builder checks them), and another replaces its sentence on
 orders; full-year actuals and each vintage's last year raise EPS $0.01; each guide's EPS moves $0.10 and each guide in words has its note replaced; the
-dividend becomes $0.99. Four processes, under a minute.
+dividend becomes $0.99; from 2010 also each segment recast, the header after a sale, the margin words and each restated year. Four processes,
+about two minutes for four years.
 """
 import argparse
 import contextlib
@@ -81,6 +83,22 @@ for i, g in enumerate(facts0["guides"]):
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
+
+for i, r in enumerate(facts0.get("segment_recasts", [])):
+    if inside(r):
+        cs.append((f"segment recast of {r['published']} ({r['source']}), its first line doubled", r["published"],
+                   lambda f, i=i: f["segment_recasts"][i]["groups"][0].__setitem__(1, f["segment_recasts"][i]["groups"][0][1] * 2)))
+for i, b in enumerate(facts0.get("business_lines", [])):
+    if inside(b):
+        cs.append((f"header line of {b['published']}, replaced", b["published"], lambda f, i=i: f["business_lines"][i].update(business_line="CONTROL")))
+for i, g in enumerate(facts0["guides"]):
+    if inside(g) and g.get("margin_words"):
+        cs.append((f"FY{g['fy']} margin words of {g['published']}, replaced", g["published"], lambda f, i=i: f["guides"][i].update(margin_words="CONTROL")))
+for i, p in enumerate(facts0["prints"]):
+    if inside(p) and p.get("fy_actual", {}).get("restates"):
+        y = max(p["fy_actual"]["restates"])
+        cs.append((f"{p['quarter']} print, FY{y} as it restates it, EPS 9.99", p["published"],
+                   lambda f, i=i, y=y: f["prints"][i]["fy_actual"]["restates"][y].update(eps_normalized=9.99)))
 
 
 def one(k):
