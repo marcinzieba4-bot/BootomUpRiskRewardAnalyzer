@@ -121777,6 +121777,9 @@ Judgement calls that could carry hindsight:
 **Extending past 2013-12-31.** Start on 2014-01-06. The next filings are the Q3 FY14 release (March 2014) and the FY2014 10-K. Write a sibling generator on the sheet as it stands and assert its hash. The builder stops at a
 revenue or margin guide, an excluded year, a split, a name change, a growth guide on another base or a new live theme until its encoding is decided.
 
+**Firewall result** (2026-12-25, after the models, their outputs and this section were committed, before any outcome): all 26 cutoffs pass, 105 to 314 dates each, 0 files changed and no planted text: 2010-01-04, 2014-01-01,
+CLOUD's 2012-10-30 and every source date of the range. The planted later print also carries the two new print fields (the export line and the adjusted operating income).
+
 <!-- end of FDX -->
 
 ## TRV (The Travelers Companies, Inc.): the hundred-and-ninety-fifth ticker, in staging, 2008-2009
