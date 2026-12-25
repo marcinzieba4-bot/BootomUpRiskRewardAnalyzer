@@ -66,7 +66,7 @@ def facts_with(fn):
 
 def history(eps, y0):
     """The EPS history as given (year -> EPS, None to leave a year out) from y0, with the P/E window from its first day; sales and shares as the 10-Ks report them."""
-    REV = {"2004": (3.854, 1386.0), "2005": (4.579, 1535.0)}
+    REV = {"2003": (3.09, 1274.0), "2004": (3.854, 1386.0), "2005": (4.579, 1535.0)}
 
     def fn(f):
         for h in f["history_vintages"]:
@@ -85,7 +85,7 @@ def history(eps, y0):
 
 
 GAAP = {2004: None, 2005: 0.38, 2006: 1.16, 2007: 1.34, 2008: None}
-OWN = {2004: 0.45, 2005: 0.86, 2006: 1.12, 2007: 1.41, 2008: 1.53}          # excluding special items, as the Q4 releases of 2005 to 2008 print them
+OWN = {2003: 0.10, 2004: 0.45, 2005: 0.86, 2006: 1.12, 2007: 1.41, 2008: 1.53}          # excluding special items, as the Q4 releases of 2004 to 2008 print them (2002 is a loss on that basis too)
 # the last four quarters' EPS by the latest print: as reported, and excluding special items
 E4 = [0.41, 0.20, 0.30, 0.38, 0.45, 0.64, 2.01, 0.49, 0.16, 0.01, 0.39, 0.41]          # Q4 FY06 .. Q3 FY09
 A4 = [0.31, 0.28, 0.34, 0.38, 0.40, 0.44, 0.49, 0.46, 0.13, 0.10, 0.39, 0.42]
@@ -103,8 +103,8 @@ sig = lambda v: [(f'float(LATEST["{k}"]), {b}', f"{v if b == 'True' else -v}, {b
     ('None if LATEST["inventory_gap_pp"] is None else float(LATEST["inventory_gap_pp"]), False', f"{-v}, False"), ('else float(LATEST["op_margin_bp"]), True', f"else {v}, True")]
 V = [
     ("main", facts0, engine0, [], None),
-    ("the company's EPS excluding special items: 2004-2008, the window from 2004", facts_with(history(OWN, 2004)), engine0, [], None),
-    ("the same, with the EPS guide for 2007 ($1.38-1.40) as current-year EPS", facts_with(history(OWN, 2004)), engine0, GUIDE07, None),
+    ("the company's EPS excluding special items: 2003-2008, the window from 2003", facts_with(history(OWN, 2003)), engine0, [], None),
+    ("the same, with the EPS guide for 2007 ($1.38-1.40) as current-year EPS", facts_with(history(OWN, 2003)), engine0, GUIDE07, None),
     ("2005 kept at $0.38, the window from 2005", facts_with(history(GAAP, 2005)), engine0, [], None),
     ("2008 kept at $3.32", facts_with(history({**GAAP, 2008: 3.32}, 2006)), engine0, [], None),
     ("2008 at the company's $1.53", facts_with(history({**GAAP, 2008: 1.53}, 2006)), engine0, [], None),
