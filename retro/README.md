@@ -121341,6 +121341,8 @@ Judgement calls that could carry hindsight, made by a builder who knows what hap
 **To extend:** the week of 2026-12-21 is unfinished and not built; an 8-K of 2026-12-21 was not opened. FY25's $4.71 stands until the Q4 2026 release; test FY2026 there. The distribution leaves the window in August 2027.
 The builder still refuses events, listings, name changes, splits and any other factor of Yahoo's; a new vintage needs `cloud_note`, `theme_notes` and `without`.
 
+The hindsight results, with the section across all years, are in `staging/retrospective/MET/FINDINGS.md`: hypotheses, never inputs.
+
 <!-- end of MET -->
 
 ## BNY (The Bank of New York Mellon Corporation): the hundred-and-eighty-ninth ticker, in staging, 2008-2026
