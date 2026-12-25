@@ -80,7 +80,7 @@ SOURCES = [
         "id": "AG30",
         "published": "2009-03-02",
         "filed": "accepted 2009-03-02 06:29 ET, before the open",
-        "title": "AIG Q4 2008 earnings release (8-K, exhibit 99.1)",
+        "title": "AIG Q4 2008 results release (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012309003740/0000950123-09-003740.txt",
         "supports": "the Q4 2008 print"
     },
@@ -88,7 +88,7 @@ SOURCES = [
         "id": "AG34",
         "published": "2009-05-08",
         "filed": "accepted 2009-05-07 17:30 ET, after the close: the next trading day",
-        "title": "AIG Q1 2009 earnings release (8-K, exhibit 99.1)",
+        "title": "AIG Q1 2009 results release (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012309008290/0000950123-09-008290.txt",
         "supports": "the Q1 2009 print"
     },
@@ -104,7 +104,7 @@ SOURCES = [
         "id": "AG38",
         "published": "2009-08-07",
         "filed": "accepted 2009-08-07 07:27 ET, before the open",
-        "title": "AIG Q2 2009 earnings release (8-K, exhibit 99.1)",
+        "title": "AIG Q2 2009 results release (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012309031640/0000950123-09-031640.txt",
         "supports": "the Q2 2009 print"
     },

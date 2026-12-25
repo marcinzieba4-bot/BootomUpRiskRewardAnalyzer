@@ -116200,6 +116200,9 @@ A full-data batch: on 2026-12-25 `www.sec.gov` and `data.sec.gov` served `edgar.
 - **Anachronism list:** Maiden Lane III, AIG Credit Facility Trust and Chartis were added. None of the 12,161 models of all tickers dated before
   2009-08-07 holds one before its first date.
 
+- **One text correction after the outcomes were computed:** the source titles now say "results release" instead of "earnings release", because the `SERIES.md`
+  table finds the latest print by that word. All 105 models were rebuilt and re-validated. No class, tier or metric changed, and the firewall was run again.
+
 ### AIG 2008-2009: what the rules give
 
 **CHEAP 87, RICH 16, FAIR 2; legacy tier BUY 92, WATCHLIST 9, ACCUMULATE 4.**

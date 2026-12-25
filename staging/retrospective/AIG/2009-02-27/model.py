@@ -88,7 +88,7 @@ SOURCES = [
         "id": "AG15",
         "published": "2008-02-29",
         "filed": "accepted 2008-02-28 17:45 ET, after the close: the next trading day",
-        "title": "AIG Q4 2007 earnings release (8-K, exhibit 99.1)",
+        "title": "AIG Q4 2007 results release (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012308002282/0000950123-08-002282.txt",
         "supports": "the Q4 2007 print"
     },
@@ -96,7 +96,7 @@ SOURCES = [
         "id": "AG17",
         "published": "2008-05-09",
         "filed": "accepted 2008-05-08 16:17 ET, after the close: the next trading day",
-        "title": "AIG Q1 2008 earnings release (8-K, exhibit 99.1)",
+        "title": "AIG Q1 2008 results release (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012308005341/0000950123-08-005341.txt",
         "supports": "the Q1 2008 print"
     },
@@ -112,7 +112,7 @@ SOURCES = [
         "id": "AG20",
         "published": "2008-08-07",
         "filed": "accepted 2008-08-06 17:31 ET, after the close: the next trading day",
-        "title": "AIG Q2 2008 earnings release (8-K, exhibit 99.1)",
+        "title": "AIG Q2 2008 results release (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012308008953/0000950123-08-008953.txt",
         "supports": "the Q2 2008 print"
     },
@@ -128,7 +128,7 @@ SOURCES = [
         "id": "AG26",
         "published": "2008-11-10",
         "filed": "accepted 2008-11-10 06:22 ET, before the open",
-        "title": "AIG Q3 2008 earnings release (8-K, exhibit 99.1)",
+        "title": "AIG Q3 2008 results release (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012308014825/0000950123-08-014825.txt",
         "supports": "the Q3 2008 print"
     },
@@ -136,7 +136,7 @@ SOURCES = [
         "id": "AG27",
         "published": "2008-11-10",
         "filed": "accepted 2008-11-10 14:40 ET, during the session",
-        "title": "AIG Q3 2008 earnings release as amended (8-K/A, exhibit 99.1)",
+        "title": "AIG Q3 2008 results release as amended (8-K/A, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/5272/000095012308014905/0000950123-08-014905.txt",
         "supports": "the Q3 2008 financial highlights the first exhibit left out"
     },
