@@ -10271,6 +10271,8 @@ try:
             for form in ({"eps_bound": 99.0}, {"eps_loss_range": [98.0, 99.0]}):      # (HPQ 2010-2013) a bound and a guided loss
                 f["fy_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_quote": "PLANTED", **form})
             f["fy_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_quote": "PLANTED", "withdrawn": True})   # (HPQ 2018-2021)
+            f["fy_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_quote": "PLANTED", "nongaap_only": True,
+                                   "reason": "PLANTED"})   # (HPQ 2022-2026)
         # (HPQ 2010-2013) a later revision of the latest print, and a later Q4 print that takes its own year out of the EPS history
         f.setdefault("print_revisions", []).append({"published": later, "source": last["source"], "quarter": lp["quarter"], "eps_q": 0.01,
                                                     "eps_note": "PLANTED", "note": "PLANTED"})
@@ -10290,6 +10292,7 @@ try:
         nr_["raw"].update(inventory_prior_m=None)
         f["prints"].append(nr_)
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "pe_window_start")})
+        v.setdefault("genai", "PLANTED")                 # (HPQ 2022-2026) planted above where the vintage already holds it
         v.update(kind="CYCLICAL", offshore={"rivals": "PLANTED", "own": "PLANTED", "named": True},
                  cloud={"doc": "PLANTED", "risk": "PLANTED", "offering": "PLANTED"}, eps_excluded={"2096": "PLANTED"}, prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0,
                  prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0, tax_rate=0.99, fcf_b=-99.0, dividend_annual=9.99, groups=[["PLANTED", 1, -99]],
