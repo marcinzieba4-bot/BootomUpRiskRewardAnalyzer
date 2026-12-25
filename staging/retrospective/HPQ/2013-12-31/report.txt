@@ -1,0 +1,161 @@
+
+════════════════════════════════════════════════════════════════════════
+  HPQ  ·  Hewlett-Packard Company  ·  $27.98  ·  RETROSPECTIVE as of 2013-12-31
+  Signal: ◉ BUY   Ratio B: 0.49x   Adj gap: +0.82  [UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2013-12-31; latest print Q4 FY13 (Nov 26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Personal Systems              $ 30.39  $30.39  $32.78    +0.00    +2.39
+    -10.2% revenue in FY13
+  Enterprise Group              $ 26.71  $26.71  $28.80    +0.00    +2.09
+    -5.4% revenue in FY13
+  Printing                      $ 22.60  $22.60  $24.38    +0.00    +1.78
+    -2.6% revenue in FY13
+  Enterprise Services           $ 22.29  $22.29  $24.04    +0.00    +1.75
+    -8.2% revenue in FY13
+  Software                      $  3.71  $ 3.71  $ 4.00    +0.00    +0.29
+    -3.6% revenue in FY13
+  HP Financial Services         $  3.44  $ 3.44  $ 3.71    +0.00    +0.27
+    -5.0% revenue in FY13
+  Corporate Investments         $  0.02  $ 0.02  $ 0.02    +0.00    +0.00
+    -58.6% revenue in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $109.16  $109.16  $117.73    +0.00    +8.57
+  FY2014E = FY13 $112.298B × (1 − 2.8%: Q4 FY13 revenue growth (no Q1 FY14 guide), applied to the year (no FY14 revenue guide)); split pro rata to FY13 net revenue by segment before inter-segment eliminations (FY2013 10-K)
+  Q4 FY13 (Nov 26): revenue $29.131B -2.8% YoY (+7.0% QoQ); inventories -4.3%; R&D + SG&A -1.4%;
+  gross margin 22.98% (-121.4bp); operating margin 6.60% (+2825.7bp); EPS $0.73 vs $(3.49)
+  Revenue: net revenue $29,131M vs $29,959M a year earlier, $27,226M the quarter before; 'Fourth quarter net revenue of $29.1 billion was down 3% from the prior-year period and down 1% when adjusted for the effects of currency.'; inventory $6,046M (2013-10-31) vs $6,317M a year earlier (the release's prior year-end column); GAAP diluted EPS $0.73 vs $(3.49); diluted shares 1,940M
+  Q1 FY14: no revenue guide in numbers, so the latest quarter's revenue growth stands in (the UNP rule); FY14 (Q4 FY13 release): 'GAAP diluted net EPS to be in the range of $2.85 to $3.05'
+
+  FY2014E EPS check:  $109.160B × 5.8% pre-tax × (1−21.5%) ÷ 1.940B  =  $2.56  (FY2014E: GAAP EPS guide $2.85-$3.05, the midpoint (Q4 FY13 release))
+  FY2016E BEAR check: $109.160B × 5.8% ÷ 1.747B  =  $2.85  (scenario $1.50)
+  FY2016E BULL check: $117.730B × 6.2% ÷ 1.747B  =  $3.28  (scenario $3.54)
+  Every 1pp of pre-tax margin ≈ $0.442 EPS ≈ $6.28/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-7.0%    ≥10.0%    ≥29.0%     -2.8%  ◦ BASE  ██░░
+  Gross margin change                 -450.0bp  ≥-230.0bp  ≥-20.0bp   ≥90.0bp  -121.4bp  ◦ BASE  ██░░
+  Opex growth less revenue             +20.0pp    ≤8.0pp   ≤-4.0pp  ≤-10.0pp    +1.4pp  ◦ BASE  ██░░
+  Inventory growth less revenue        +22.0pp    ≤7.0pp   ≤-7.0pp  ≤-24.0pp    -1.5pp  ◦ BASE  ██░░
+  Operating margin change             -320.0bp  ≥-130.0bp   ≥60.0bp  ≥580.0bp  +2825.7bp  ★ XBULL  ████
+  Offshore: net effect on services      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   1.63 / 4.00  (back-solved from $27.98 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.45  →  Gap +0.82  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 net revenue -6.7%, gross margin 23.1%; Q4 gross margin 22.98% (-121bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.5x FY14E vs a 14.2x 10-yr ex-FY12 median (14th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q4 FY13 revenue growth (no Q1 FY14 guide) -2.8% vs a 5.7% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and cash equivalents $12.163B, debt $22.587B (Q4 FY13), FY13 free cash flow $8.409B (net cash provided by operating activities $11,608M less investment in property, plant and equipment $3,199M), dividend $0.5808 a year  (+0.30 × 15%  =  +0.045)
+    +  Own services delivery with skilled global resources  (+0.20 × 10%  =  +0.020)
+    -  Services competition from offshore and India-based companies  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -2.8%    -25.0%  -22.2%  Businesses and consumers cut spending…
+  Gross margin change                 -121.4bp  -450.0bp  -328.6bp  Price cuts, product mix and lower sup…
+  Opex growth less revenue              +1.4pp   +20.0pp  +18.6pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue         -1.5pp   +22.0pp  +23.5pp  Inventory builds ahead of demand: wri…
+  Operating margin change             +2825.7bp  -320.0bp  -3145.7bp  Operating leverage works in reverse
+  Offshore: net effect on services      +2.0/4    +1.0/4  -1.0/4  Offshore companies take services shar…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$24.51  (model)  /  $12.90 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: revenue went from -8.2% (Q3 FY13) to -2.8% YoY (Q4 FY13), +7.0% on the quarter before;
+  the bear case needs a downturn in gross margin (-121.4bp now)
+  and inventories (-1.5pp against revenue) giving way. Weaker IT and PC spending shows up in the next quarter's revenue and in
+  inventory first; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.95  (FY2014E: GAAP EPS guide $2.85-$3.05, the midpoint (Q4 FY13 release))
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2004 14.3x, 2005 12.9x, 2006 13.2x, 2007 14.4x, 2008 9.3x, 2009 8.1x, 2010 10.3x, 2011 6.7x, 2012 4.5x, 2013 5.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $26.55/share
+  Current $27.98 vs Updated EPP $26.55:  +5%  moderate distance to floor
+  Bear $12.90 vs Updated EPP $26.55:  -51%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -7.0       -4.2   BASE floor (vs -3 now)
+  Gross margin change                         -230.0     -108.6   BASE floor (vs -121 now)
+  Opex growth less revenue                       8.0       +6.6   BASE floor (vs +1 now)
+  Inventory growth less revenue                  7.0       +8.5   BASE floor (vs -2 now)
+  Operating margin change                     -130.0    -2955.7   BASE floor (vs +2826 now)
+  Offshore: net effect on services               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.95 × (1+0.3%)² = $2.97
+  At 14x P/E (conservative):  $41.56/share
+  + Cumul. dividends (2yr):  +$1.20/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $41.56  (▲13.58 from $27.98)
+  Conservative total return:  +53% over 2yr  = +26%/yr
+
+  At 9.5x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2016E EPS of $1.91,
+  i.e. -19.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $14.74  –  $28.70  (at 95th pct of range)
+  Annual dividend:      $0.58/share  (yield 2.1%)
+  Realized vol:         37% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.70
+  1-sigma range (1yr):  $17.52  –  $38.44  ($27.98 ± 37%)
+  2-sigma range (1yr):  $7.05  –  $48.91
+  ────────────────────────────────────────────────────────────
+  Bear $12.90 requires:  ~1.4σ price move  (within normal vol range)
+  A maker of computers and printers whose sales follow IT and consumer spending: the stock is +86% off its January
+  low (52 weeks) while revenue went from -8.2% (Q3 FY13) to -2.8% YoY (Q4 FY13), +7.0% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.50    8.6x  $  12.90    12.9%     42.3%   -29.4pp  EPS -28.7%/yr (worst year FY04-FY13 ex-FY12, capped at 0%); P/E to its 10th pct
+  BASE        3.09   14.2x  $  43.88    45.2%     43.0%    +2.2pp  EPS +2.3%/yr (Q4 FY13 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY12 median
+  BULL        3.54   16.6x  $  58.76    35.2%     12.3%   +22.9pp  EPS +9.6%/yr (FY04-FY13 ex-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.64   24.3x  $ 234.25     6.6%      2.3%    +4.3pp  EPS +80.8%/yr (best 2-yr run FY04-FY13 ex-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $57.76  /  Market EV: $37.04  /  Current: $27.98
+  Conservative EV (2yr, ④): $41.56 + $1.20 divs = $42.76 total value
+  Downside (→ Bear $12.90): 53.9%   Upside (→ Bull $58.76): 110.0%   Ratio B 0.49x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $27.98 the market needs $37.00 in two years —
+  at or below the BASE case. That is a market composite of 1.63 against a model
+  read of 2.45: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.49x      +5%    +0.82  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.19x      +5%    +1.07  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.75x      +5%    +0.50  MODESTLY UNDERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.45x      +5%    +0.85  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.53x      +5%    +0.79  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.49x      +5%    +1.12  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.49x     -21%    +1.02  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.49x      +5%    +0.91  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY14 print (February) — revenue against the Q4 FY13 revenue growth (no Q1 FY14 guide): -2.8% YoY
+  (2) Gross margin — -121.4bp in Q4 FY13: discounts, product mix and volume, what must hold if revenue does not
+  (3) Q1 FY14 revenue: no guide in numbers; FY2014E: GAAP EPS guide $2.85-$3.05, the midpoint (Q4 FY13 release)
+  (4) Inventory — -4.3% against revenue -2.8% in Q4 FY13 (-1.5pp): price cuts and write-downs follow if orders slow
+  (5) Capital structure at 9x — dividend $0.1452 a quarter (Q2 FY13 release); 'HP’s dividend payment of $0.1452 per share in the fourth quarter resulted in cash usage of $284 million. HP also utilized $479 million of cash during the quarter to repurchase approximately 21.5 million shares of common stock in the open market.' (Q4 FY13 release)
+  ◉ BUY  |  EPP floor $26.55  |  ADD below ~$37.30  |  TRIM above $58.76
+════════════════════════════════════════════════════════════════════════
+

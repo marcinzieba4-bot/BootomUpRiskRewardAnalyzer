@@ -1,0 +1,265 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HPQ",
+ "company": "Hewlett-Packard Company",
+ "as_of": "2013-01-18",
+ "price_date": "2013-01-18",
+ "price": 17.11,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); hardware signals with Hewlett-Packard's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'HP is a leading global provider of products, technologies, software, solutions and services to individual consumers, small- and medium-sized businesses (\"SMBs\") and large enterprises, including customers in the government, health and education sectors.' 'The markets for each of our business segments are characterized by vigorous competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Economic weakness and uncertainty have resulted, and may result in the future, in decreased revenue, gross margin, earnings or growth rates and in increased difficulty in managing inventory levels.' (FY2012 10-K); DURABLE: no Hewlett-Packard 10-K of FY2007-FY2012 calls its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json OFFSHORE and CLOUD are live on this date, and their scopes cover the services business and the servers and storage (watch list)",
+  "theme_watch": [
+   {
+    "theme": "OFFSHORE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the FY2012 10-K names offshore and India-based companies among the services competitors: 'systems integration firms such as Accenture Ltd. and offshore companies such as Fujitsu Limited and India-based competitors Wipro Limited, Infosys Limited and Tata Consultancy Services Ltd.'. Among its own advantages it names 'the combination of our expertise in infrastructure management with skilled global resources'. Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for Hewlett-Packard specifically."
+   },
+   {
+    "theme": "CLOUD",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live from 2012-10-30 and scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which covers Hewlett-Packard's servers, storage and outsourcing. Its own FY2012 10-K says 'growing demand for an increasing array of mobile computing devices and the development of cloud-based solutions may reduce demand for some of our existing hardware products.' At the same time it sells into the cloud itself: 'invest and expand into cloud computing, security, and information management and analytics'. Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market pricing cloud substitution for Hewlett-Packard specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'HP is a leading global provider of products, technologies, software, solutions and services to individual consumers, small- and medium-sized businesses (\"SMBs\") and large enterprises, including customers in the government, health and education sectors.' 'The markets for each of our business segments are characterized by vigorous competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Economic weakness and uncertainty have resulted, and may result in the future, in decreased revenue, gross margin, earnings or growth rates and in increased difficulty in managing inventory levels.' (FY2012 10-K); DURABLE: no Hewlett-Packard 10-K of FY2007-FY2012 calls its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json OFFSHORE and CLOUD are live on this date, and their scopes cover the services business and the servers and storage (watch list). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.12x; -22% to EPP floor; model-vs-market gap +1.42; conservative 2yr +86%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.12,
+  "ratio_b_fmt": "0.12x",
+  "epp": 22.0,
+  "epp_gap_pct": -22.2,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.4,
+  "sca": 0.15,
+  "adj_composite": 2.75,
+  "market_composite": 1.33,
+  "adj_gap": 1.42,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 86.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.12,
+    "pe": 10.9,
+    "price": 12.21,
+    "desc": "EPS -28.7%/yr (worst year FY03-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.13,
+    "pe": 14.9,
+    "price": 31.74,
+    "desc": "EPS -1.7%/yr (Q4 FY12 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY12 median"
+   },
+   "BULL": {
+    "eps": 3.11,
+    "pe": 18.9,
+    "price": 58.78,
+    "desc": "EPS +18.9%/yr (FY03-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.19,
+    "pe": 25.3,
+    "price": 181.91,
+    "desc": "EPS +80.8%/yr (best 2-yr run FY03-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.42,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 86.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 86.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.24,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 86.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.1,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 86.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.39,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 86.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 86.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -40.2,
+   "adj_gap": 1.42,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 86.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 86.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "HPQ (retrospective, 2013-01-18) ◉ BUY — Ratio B 0.12x (28.6% downside to Bear $12.21 / +243.5% upside to Bull $58.78) | Adj composite 2.75 vs market 1.33: gap +1.42 [UNDERVALUED] | -22% above the EPP floor $22.00 (10x FY13E $2.20) | Conservative 2-yr case: +86.4% total (+43.2%/yr) | At 7.8x FY13E the 15% hurdle price $22.63 sits at or below the BASE case; revenue -6.7% YoY in Q4 FY12, forward revenues -6.7% (Q4 FY12 revenue growth (no Q1 FY13 guide)); offshore competition and cloud are live and company-acknowledged; no dated evidence ties the multiple to either.",
+ "sources": [
+  {
+   "id": "HQ8",
+   "published": "2005-12-21",
+   "filed": "accepted 2005-12-20 18:43 ET, after the close: counts from 2005-12-21",
+   "title": "Hewlett-Packard FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746905028479/0001047469-05-028479.txt",
+   "supports": "FY2003 diluted shares; the items of FY2005; rule T: FY2002 net revenue, FY2004 against FY2003, FY2005 inventories"
+  },
+  {
+   "id": "HQ9",
+   "published": "2006-12-26",
+   "filed": "accepted 2006-12-22 16:55 ET, after the close: counts from 2006-12-26",
+   "title": "Hewlett-Packard FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746906015253/0001047469-06-015253.txt",
+   "supports": "the FY2002 loss (the latest 10-K that reports the year), FY2004 diluted shares; rule T: FY2003 net revenue, FY2005 against FY2004, FY2006 inventories"
+  },
+  {
+   "id": "HQ10",
+   "published": "2007-12-19",
+   "filed": "accepted 2007-12-18 17:28 ET, after the close: counts from 2007-12-19",
+   "title": "Hewlett-Packard FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746907010151/0001047469-07-010151.txt",
+   "supports": "history vintage FY2007 (selected data: FY2003-FY2007); the 'why'; rule T: FY2004-FY2007 net revenue, FY2006 and FY2007 against the year before"
+  },
+  {
+   "id": "HQ11",
+   "published": "2002-11-21",
+   "filed": "accepted 2002-11-20 17:29 ET, after the close: counts from 2002-11-21",
+   "title": "Hewlett-Packard Q4 fiscal 2002 results (8-K exhibit 99.1, November 2002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746902003825/0001047469-02-003825.txt",
+   "supports": "what the company's pro forma figures of fiscal 2002 leave out"
+  },
+  {
+   "id": "HQ26",
+   "published": "2008-12-18",
+   "filed": "accepted 2008-12-17 21:57 ET, after the close: counts from 2008-12-18",
+   "title": "Hewlett-Packard FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746908013240/0001047469-08-013240.txt",
+   "supports": "history vintage FY2008 (selected data: FY2004-FY2008); the 'why'"
+  },
+  {
+   "id": "HQ33",
+   "published": "2009-12-18",
+   "filed": "accepted 2009-12-17 17:23 ET, after the close: counts from 2009-12-18",
+   "title": "Hewlett-Packard FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746909010806/0001047469-09-010806.txt",
+   "supports": "history vintage FY2009 (selected data: FY2005-FY2009); the 'why'"
+  },
+  {
+   "id": "HQ47",
+   "published": "2010-12-16",
+   "filed": "accepted 2010-12-15 17:28 ET, after the close: counts from 2010-12-16",
+   "title": "Hewlett-Packard FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746910010444/0001047469-10-010444.txt",
+   "supports": "history vintage FY2010 (selected data: FY2006-FY2010); the 'why'"
+  },
+  {
+   "id": "HQ56",
+   "published": "2011-12-15",
+   "filed": "accepted 2011-12-14 17:26 ET, after the close: counts from 2011-12-15",
+   "title": "Hewlett-Packard FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746911010094/0001047469-11-010094.txt",
+   "supports": "history vintage FY2011 (selected data: FY2007-FY2011); the 'why'"
+  },
+  {
+   "id": "HQ63",
+   "published": "2012-11-20",
+   "filed": "accepted 2012-11-20 07:41 ET, before the open",
+   "title": "Hewlett-Packard Q4 fiscal 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721712000033/0000047217-12-000033.txt",
+   "supports": "the Q4 FY12 print, FY2012 and the FY2013 outlook"
+  },
+  {
+   "id": "HQ64",
+   "published": "2012-12-28",
+   "filed": "accepted 2012-12-27 16:55 ET, after the close: counts from 2012-12-28",
+   "title": "Hewlett-Packard FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746912011417/0001047469-12-011417.txt",
+   "supports": "history vintage FY2012 (selected data: FY2008-FY2012); the 'why'"
+  },
+  {
+   "id": "HQ61",
+   "published": "2012-08-23",
+   "filed": "accepted 2012-08-22 16:09 ET, after the close: counts from 2012-08-23",
+   "title": "Hewlett-Packard Q3 fiscal 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721712000025/0000047217-12-000025.txt",
+   "supports": "the Q3 FY12 print and the FY2012 outlook; the $0.132 quarterly dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-01-18",
+   "title": "Yahoo Finance daily prices, HPQ and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HPQ/history",
+   "supports": "close $17.11 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY12 P/E distribution from 2003-01-21"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

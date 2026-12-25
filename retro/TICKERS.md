@@ -6262,6 +6262,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   rule T over FY1998-FY2007. The Q4 FY09 release restates fiscal 2009's quarters (`restated_quarters`). DURABLE; OFFSHORE on the watch list, company-acknowledged. Seven later names join the
   anachronism list. CHEAP and BUY on all 105 dates; a three-year window moves 10 classes, the signals at BEAR 20, all from July 2009. Any HPQ profile or report in the repository is a 2026 analysis,
   never an input (retro/README.md, "HPQ"). Outcomes and FINDINGS.md are hindsight only. A later range starts with the Q1 FY10 release (February 2010).
+  2010-2013 (209 dates, none refused; `gen_hpq_2010.py`, `sens_hpq_2010.py`): CHEAP and BUY on all; a three-year window moves 38 classes, a five-year one 13, FY2012 as a fresh start 6, the signals at BEAR 4.
+  FY2012 ($(6.41), goodwill impairments) is out by itself and stays a gap: the $4.05 also removes amortization. 'At least $4.27' is a bound ($4.50 stands), a guided loss no guide (FY2011's $3.32 stands).
+  No revenue guide from November 2011: the latest quarter's growth stands in. The Q1 FY10 print is revised in March 2010 (`print_revisions`), fiscal 2012's segments recast on 2013-02-21 (a vintage). Dividends
+  $0.12, $0.132, $0.1452 from the release that states each. CLOUD on the watch list from 2012-11-02, company-acknowledged. A later range starts with the Q1 FY14 release (February 2014), source ids from HQ73.
 <!-- HPQ notes end -->
 <!-- MDT notes start -->
   MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 314 weekly dates 2008-01-04 to 2013-12-31, none refused). Method and checks: `retro/README.md`, "MDT".

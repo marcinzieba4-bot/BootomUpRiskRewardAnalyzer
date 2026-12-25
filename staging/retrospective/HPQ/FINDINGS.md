@@ -40,3 +40,44 @@ What the tables suggest (to test on other tickers and periods, never rules for t
 - **Three years were worse than two:** a median of -26.6%, 78pp behind SPY.
 
 The sample is one company over 24 months with overlapping windows, so the 105 rows are a handful of independent observations.
+
+## HPQ 2010-2013 (HINDSIGHT — hypotheses, never inputs)
+
+Computed on 2026-12-25 from `outcome.json`, after all 209 models were built, validated (point-in-time run, controls, leak, forward-reference and self-text scans) and firewalled at 42 cutoffs, and after the
+README part was committed. Every three-year window has closed. Tables: `python3 retro/generators/hpq/findings_tables_1013.py`. Rows name the latest print; excess is against SPY, in points. The company split in
+November 2015. Yahoo books that as a factor, so returns that cross it read as if the shares of the separated business had been turned into HPQ on the day (two-year windows of the last 9 dates, three-year windows from November 2012).
+
+| dates | n | median 1y excess | median 2y excess | median 2y total return | 2y beat SPY | cleared 2y hurdle | median to avg price m12-m24 | median 3y total return | median 3y excess | call_check hit | landings |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| all (CHEAP, BUY) | 209 | -32.9 | -36.6 | +3.9 | 74 | 66 | -13.3 | +29.4 | -17.6 | 78 | BEAR 121, BASE 88 |
+| 2010 | 52 | -39.4 | -81.8 | -53.6 | 0 | 0 | -42.5 | -43.9 | -99.2 | 0 | BEAR 52 |
+| 2011 | 52 | -48.2 | -59.1 | -27.5 | 0 | 0 | -48.1 | +1.1 | -56.2 | 0 | BEAR 52 |
+| 2012 | 52 | +5.1 | +26.8 | +76.9 | 37 | 40 | +41.6 | +61.1 | -0.6 | 40 | BEAR 11, BASE 41 |
+| 2013 | 53 | +33.3 | +7.3 | +31.1 | 37 | 26 | +49.0 | +32.6 | +1.8 | 38 | BEAR 6, BASE 47 |
+| Q4 FY09 to Q3 FY10 prints | 46 | -40.5 | -79.3 | -52.6 | 0 | 0 | -41.8 | -44.8 | -99.7 | 0 | BEAR 46 |
+| Q4 FY10 to Q2 FY11 (guides cut) | 38 | -43.5 | -69.3 | -46.4 | 0 | 0 | -52.9 | -17.8 | -64.2 | 0 | BEAR 38 |
+| Q3 FY11 to Q2 FY12 | 53 | -43.5 | -33.5 | +14.0 | 18 | 21 | -11.2 | +51.0 | -15.4 | 21 | BEAR 31, BASE 22 |
+| Q3 FY12: the guided loss, $3.32 stands | 13 | +30.2 | +102.3 | +140.6 | 13 | 13 | +111.4 | +97.0 | +53.5 | 13 | BASE 13 |
+| Q4 FY12 to Q1 FY13: FY2012 out | 26 | +45.8 | +76.2 | +116.5 | 26 | 26 | +92.2 | +37.1 | +4.8 | 26 | BASE 26 |
+| Q2 FY13 to Q4 FY13 | 33 | +28.5 | +1.0 | +25.7 | 17 | 6 | +38.3 | +31.1 | +1.8 | 18 | BEAR 6, BASE 27 |
+| 'at least $4.27', $4.50 stands | 13 | -47.7 | -58.7 | -27.7 | 0 | 0 | -48.4 | +0.3 | -56.6 | 0 | BEAR 13 |
+| price 40% or more under the floor | 39 | -29.6 | +6.6 | +56.7 | 20 | 20 | +25.5 | +63.0 | -9.3 | 20 | BEAR 19, BASE 20 |
+| price 15-40% under the floor | 94 | -38.8 | -34.4 | +10.8 | 36 | 32 | -13.2 | +40.0 | -17.4 | 39 | BEAR 54, BASE 40 |
+| price less than 15% under the floor, or above it | 76 | -25.5 | -66.9 | -40.8 | 18 | 14 | -33.9 | -38.3 | -93.7 | 19 | BEAR 48, BASE 28 |
+| fragile: a five-year window would leave CHEAP | 13 | +19.6 | -12.8 | +14.5 | 1 | 1 | +30.6 | +27.8 | -6.5 | 1 | BEAR 5, BASE 8 |
+
+2y total return, lowest and highest: 2010-11-24 -69.5% 2012-11-21 +221.8%
+
+What the tables suggest (to test on other tickers and periods, never rules for this archive):
+
+- **The same call failed for two years and then worked.** All 209 dates are CHEAP and BUY. None of the 115 dates before 2012-03-23 beat SPY over two years; 74 of the 94 from then on did, and 66 cleared the 15%/yr hurdle. The class cannot
+  tell the two halves apart.
+- **A discount to its own history was a poor timer.** In 2010 the shares stood at 9-14x against a 16x median and lost a median 54% over two years. In November 2012 they stood at 4-6x.
+- **Guides that were still being cut were the bad entries.** Dates on the Q4 FY10 to Q2 FY11 prints, at 7-11x a guide of $4.47-4.50, lost a median 46%; fiscal 2011 came in at $3.32 and fiscal 2012 at a loss. The 13 dates on which $4.50 stood against "at least $4.27"
+  all lagged SPY; reading the bound as a point changes no class.
+- **The dates around the impairments were the best.** The 13 dates of the guided loss returned a median +141% over two years and the 26 after it +117%, all ahead of SPY. The rules left the loss year out and kept a positive anchor, and that did not hurt the call; one episode, no evidence for the rule.
+- **Depth under the panic floor marked better entries on the median** (+57% at 40% or more under it, -41% near or above it), but half of the deepest dates still lagged SPY: the 2011 ones.
+- **The fragile dates were middling.** Of the 13 dates that a five-year window moves to FAIR, one beat SPY over two years.
+- **Landings are BEAR on 121 dates and BASE on 88,** never BULL or XBULL: the +80.8%/yr and +18.9-24.8%/yr rates measured from FY2003-FY2005 were never approached.
+
+The sample is one company over 48 months with overlapping windows: a decline and a recovery, so about two independent observations, not 209.
