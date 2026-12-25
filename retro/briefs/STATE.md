@@ -39,6 +39,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | FNMA | 2018-2021 | session_01XUZFMjxkVxHfXRNZ8KTvrz | 12-25 14:10 | running |
 | MDT | 2018-2021 | session_01XUZFMm99bRpHA5iWBZZYVG | 12-25 14:13 | running |
 | DIS | 2018-2021 | session_01XUZFMn1T25LUqS8i5QN6WV | 12-25 14:15 | running |
+| CVS | 2018-2021 | session_01XUZFMi8R7AvJQTWqDytzBg | 12-25 14:17 | running |
 
 ## Decisions given to sessions
 
