@@ -6435,6 +6435,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2008 net income range (8 dates), FY08's $4.54. A guided 2009 loss has no P/E. Yahoo's later factor is undone (the NOV and LMT rule); no model mentions it.
   DURABLE, no live theme. CHEAP 101, FAIR 4; net income per share instead would move 74 classes, operating earnings 42. The dividend is one annual amount
   (`annual`), so controls run from `controls_met.py`. Next range: test 2009 as a loss year on its own report. Details: `retro/README.md`, "MET".
+  2010-2013 (209 dates, none refused; `gen_met_2010.py`): FY2009 is out as a loss, FY2012 as distorted by a goodwill impairment (47 classes hang on it: all RICH if kept). Anchors: FY08's
+  $4.54, $3.35 from the 2010 net income range (9 dates), FY10's $2.99, FY11's $6.27, then $5.74 on the 2012 accounting for acquisition costs (vintages of 2012-04-19 and 2012-05-23) to the end
+  of 2013. From Q2 2012 a release prints operating lines and adjustments: GAAP lines are their sums, benefits come with policyholder dividends. The dividend is four times the quarterly
+  rate from 2013. CLOUD read, watch list empty. CHEAP 197, RICH 12. Next range: from 2014-01-06, test FY2013 on its Q4 release; add `theme_notes`. SERIES.md and FINDINGS.md are hindsight.
+  *Status 2026-12-25:* 314 weekly dates, 2008-01-04 to 2013-12-31.
 <!-- MET notes end -->
 <!-- BNY notes start -->
   BNY (The Bank of New York Mellon Corporation, NYSE: BK on these dates, CIK 1390777; The Bank of New York Company, CIK 9626, to 2007-07-01), the hundred-and-eighty-ninth
