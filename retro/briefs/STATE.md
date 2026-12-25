@@ -22,7 +22,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | APA | 2010-2013 | session_01XUZFMkSdJ9hVhJ2Uq6hGpX | 12-25 18:11 | merged: 209 dates, CHEAP 112, RICH 76, FAIR 21 (FY2012 passes the one-off test at 52% against the 50% line: all 47 dates from 2013-02-15 are RICH on it, CHEAP without it; GAAP rather than adjusted earnings 102 classes; BASE on revenue rather than production 85; FY2009 a loss, FY07's $8.39 stands to the Q4 2010 print 42) |
 | BNY | 2010-2013 | session_01XUZFMkPhSDdfowqX2YD67E | 12-25 18:15 | merged: 209 dates, CHEAP 158, RICH 34, FAIR 17 (FY2009 a loss, FY08's $1.47 stands for 52 dates; 2003-2008 at the company's figures without merger expense: GAAP 38 classes; Q3 2010 nine-month growth of +132.6% stands, 13 dates CHEAP for that alone) |
 | EBAY | 2010-2013 | session_01XUZFMjDNY3HUv56U68hofK | 12-25 18:17 | running |
-| PNC | 2010-2013 | session_01XUZFMk9cbpLn2rLp6VvcYH | 12-25 18:17 | running |
+| PNC | 2010-2013 | session_01XUZFMk9cbpLn2rLp6VvcYH | 12-25 18:17 | merged: 209 dates, CHEAP 108, RICH 84, FAIR 17 (the company's own EPS on net income kept for 2006-2010 after the servicing business moved to discontinued operations: the UNP trucking reading of JPM, BAC and USB 67 classes, all dearer; 2011 and 2012 at GAAP 62; National City in growth 15) |
 | TRV | 2010-2013 | session_01XUZFMk2SzUunpkCU1oCNb6 | 12-25 18:20 | merged: 209 dates, RICH 131, CHEAP 46, FAIR 32 (FY2011 kept with its catastrophe losses 14 classes; FY2005 excluded would move 75, FY2004 kept 69; GAAP EPS, not the operating guides 37-48) |
 | MET | 2010-2013 | session_01XUZFMhptfmYgC8vjFoMwmx | 12-25 18:20 | running |
 | BIIB | 2010-2013 | session_01XUZFMhw2WCTZ3r36SZJwcb | 12-25 18:22 | running |
