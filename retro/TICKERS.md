@@ -6275,6 +6275,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   so FY15's $1.65 anchors every date to 2020-02-21 and FY19's $3.69 the rest. The combined ratio is General Insurance's from the Q4 2017 report. Quarters count from the 10-Q or 10-K, often filed during market hours. The FY2017 vintage starts with
   2008's negative revenues: no revenue CAGR, a flat bridge (display only). The FY2020 10-K has no five-year or quarterly table. The Q3 2021 release prints the earlier year first. EV and CRYPTO are read, none live. RICH 160, CHEAP 31, FAIR 18:
   leaving FY2015 out moves 106 classes, letting any of FY2016-FY2018 in 66. Next range: the anchor is FY19's $3.69; the Q4 2021 release and FY2021 10-K are unread.
+  2022-2026 adds 259 dates (2022-01-07 to 2026-12-18, none refused; `gen_aig_2022.py`, `sens_aig_2022.py`). The anchor is FY21's $10.82, FY22's $13.01, FY23's $4.98, then without Corebridge (Life and Retirement) $3.74 from the recast 8-K
+  (2024-06-25), FY24's $4.07 and FY25's $5.43. No filing recasts 2021, so $11.95 stays in the history with Corebridge in it: BEAR about -70% a year (pro forma $2.38 unused, 65 classes). FY22 is kept with the Fortitude derivative gain.
+  CYCLICAL from the FY2023 10-K ("historically cyclical", the CB and PGR rule; label only). The Investor Day targets of 2025 are not encoded. GENAI and GLP1 are read, none live. RICH 141, CHEAP 108, FAIR 10; the company's adjusted figures
+  would move 141 to 170 classes. Last date: CHEAP, WATCHLIST. The series is complete to 2026-12-18.
 <!-- AIG notes end -->
 <!-- HPQ notes start -->
   HPQ (Hewlett-Packard Company, NYSE: HPQ, CIK 47217), the hundred-and-eighty-third ticker, sits in `staging/retrospective/HPQ` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
