@@ -121004,7 +121004,7 @@ The hindsight results are in `staging/retrospective/PNC/FINDINGS.md`: hypotheses
 
 <!-- end of PNC -->
 
-## EBAY (eBay Inc.): the hundred-and-ninety-first ticker, in staging, 2008-2009
+## EBAY (eBay Inc.): the hundred-and-ninety-first ticker, in staging, 2008-2013
 
 The EBAY series is built apart from every other ticker and shares only the machinery: its own fact sheet (`retro/facts/EBAY.json`, written by
 `retro/generators/ebay/gen_ebay.py` from the filings' converted rows), builder (`retro/build_ebay.py`, the INTU builder with a calendar year) and engine
@@ -121140,6 +121140,121 @@ theme but OFFSHORE (CLOUD is live from 2012-10-30), events, a dividend, a name c
 that follows an excluded year. The price factor Yahoo books after 2009 needs its own encoding when a range reaches it. Append in a second generator that loads this sheet and asserts it unchanged.
 
 The hindsight results are in `staging/retrospective/EBAY/FINDINGS.md`: hypotheses, never inputs.
+
+### EBAY 2010-2013: both Skype gains stay in, the yearly EPS ranges return, GSI Commerce joins
+
+209 weekly dates, 2010-01-08 to 2013-12-31, none refused; 314 with the first range. The method is still r2 and every 2008-2009 model rebuilds byte for byte.
+`retro/generators/ebay/gen_ebay_2010.py` takes the 2008-2009 sheet out of the committed one, checks its SHA-256, and appends. No fact, outcome or finding of
+another ticker, PYPL's included, and no 2026 analysis was opened. Decided on 2026-12-25, before any 2010-2013 model was built or any EBAY outcome read.
+
+```bash
+python3 retro/tools/edgar.py index 1065088 DIR
+python3 retro/tools/edgar.py fetch 1065088 DIR --from 2009-01-01 --to 2014-02-05 --forms 8-K 8-K/A 10-K 10-Q
+python3 -I retro/generators/ebay/gen_ebay_2010.py DIR          # appends to the sheet, writes DIR/checklist_ebay_2010.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_ebay_2010.json   # 796/796
+python3 retro/generators/ebay/price_check_ebay.py
+python3 retro/build_ebay.py --weekly 2010-01-04 2013-12-31    # 209 dates
+python3 retro/generators/ebay/controls_ebay.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31 --part 1/3    # 84 controls
+python3 retro/generators/ebay/sens_ebay_2010.py SCRATCH --part 1/4
+for c in 2010-01-04 2010-01-21 2010-02-18 2010-04-22 2010-07-22 2010-09-22 2010-10-21 2011-01-20 2011-01-31 2011-02-11 \
+         2011-03-28 2011-04-28 2011-06-20 2011-07-21 2011-10-20 2012-01-19 2012-01-31 2012-04-19 2012-07-19 2012-07-23 \
+         2012-10-18 2012-10-30 2013-01-17 2013-02-01 2013-04-18 2013-07-18 2013-10-17 2014-01-01; do python3 retro/tools/firewall.py $c EBAY; done
+```
+
+**Read:** the sixteen releases of Q4 FY09 to Q3 FY13 (statements, segment and operating tables, guidance, net income reconciliations); the five-year tables, segment, cash-flow
+and price tables and the opening, competition, demand, dividend and buyback passages of the FY2009-FY2012 10-Ks; the item text of the other 8-Ks with items 1.01, 2.01, 7.01 or 8.01.
+**Not read:** the 10-Qs (downloaded, unused), proxy statements, slide decks, conference calls and the investor day of 2013 (none filed). The FY2013 10-K was opened for its price
+table only. Source ids `EB26`-`EB50`.
+
+- **FY2009 and FY2011 are kept at GAAP: $1.83 and $2.46.** Both hold a Skype gain. The mirror test runs on every one-off line of the Q4 release's reconciliation, charges less benefits,
+  before tax (the PFE, NEM and MU reading). The rows for stock compensation, amortization and note accretion recur, so they are left out.
+
+  | Year | Listed one-off items | Net benefit | Net income without them | Reported / without |
+  |---|---|---|---|---|
+  | 2009 | Skype gain $1,407.5M; Joltid settlement $(343.2)M; restructuring $(38.2)M | $1,026.1M | $1,363.0M | 1.75 |
+  | 2011 | Skype stake gain $1,664.1M; gain on an acquisition $73.4M; restructuring credit $0.5M; loss on a divested business $(256.5)M; deal costs $(58.1)M | $1,423.4M | $1,806.0M | 1.79 |
+
+  **The gain alone, before tax, would exclude both** ($1,407.5M against $981.6M; $1,664.1M against $1,565.3M). No filing gives an EPS without only these items (the non-GAAP
+  $1.58 and $2.03 also drop stock compensation and amortization). Excluding either year, or both, moves 3 classes.
+- **What keeping them does:** 2010 against 2009 (-25.7%) is the decade's worst EPS year from the Q4 FY10 release on, so BEAR falls by that rate a year; and the days of 2009 and 2011 sit at low multiples.
+- **FY2007 stays out** ("ex-FY07") in every vintage. FY2010 ($1.36) and FY2012 ($1.99) have small items.
+- **Current-FY EPS: the fiscal-year GAAP range's midpoint, again in every release** from Q4 FY09 to Q2 FY13. 2010: $1.29-1.34, $1.23-1.28, $1.30-1.33. 2011: $1.56-1.61, $1.53-1.58,
+  $2.41-2.44, $2.42-2.48. 2012: $1.76-1.81, $1.91-1.96, $1.89-1.94, $1.95-1.99. 2013: $2.23-2.29, $2.21-2.26. The Q3 FY13 release guides the quarter only, so July's range stands.
+- **The July and October 2011 ranges hold the gain** and are used as published, like the October 2007 range with the impairment: 11-14x from 2011-07-22 to 2012-01-13. With April's range instead: 0 classes.
+- **A range updated between releases:** the 8-K of 2012-07-20 (after the close, so from 2012-07-23) lowers 2012 by $0.02 for a $3 billion debt offering (`updates`; first date 2012-07-27).
+- **An effect is not a range:** on 2011-03-28 the company expected GSI Commerce to cost $0.30-0.34 of 2011 GAAP EPS. Text only (0 classes if taken off).
+- **Forward growth: the next quarter's revenue range against the same quarter a year before, as printed** (the section's rule). For 2010 that quarter still holds Skype ($153.2M, $170.0M, $185.2M,
+  $112.0M), so the rule reads +3.9/+8.9%, +2.5/+4.9%, -4.8/-2.6% and +0.8/+5.0% where the company says +12-18%, +11-14% and +4-6% without Skype. Both are in the text; 0 classes.
+- **No operating margin row** in any 2010-2013 guidance table, so no guided step: the signal takes the quarter's change.
+- **Signals and thresholds unchanged.** Volume is still the sum with and without vehicles. The Joltid settlement stays in general and administrative expense, as printed: the expense
+  gap reads +48.9pp in Q4 FY09 and -25.6pp a year later (0 classes without it).
+- **Layouts:** columns run latest first from Q2 FY11; $ millions from the Q1 FY12 release and the FY2012 10-K, so growth rates from there rest on whole millions. Segment lines are summed from the
+  table by type (the table by segment ends with Q2 FY11). GSI is "Enterprise" from the Q2 FY13 release.
+- **Segments (display):** the FY2009 vintage's bridge leaves out Communications, sold in 2009. The four models of 2010-01-22 to 02-12 still carry the FY2008 10-K's three segments and business line.
+- **Notices end** when a later release overtakes them (`notice_ends`): Skype's closing with Q4 FY09, the 2011 outlook with Q4 FY10, the 2013 outlook of 2011-02-10 with Q4 FY12. From the first of
+  these days the gross margin signal's trigger no longer names calls.
+- **CLOUD (live 2012-10-30) is out of scope:** the FY2011 10-K uses the word once, for eBay's own "cloud-based commerce tools called X.commerce"; the FY2012 10-K not at all. No 10-K
+  says "cyclical" (asserted): DURABLE, risk 2, empty watch list.
+- **Release timing:** all sixteen on a Wednesday after the close. The 8-K/A of 2011-01-20 corrects one international volume figure that no model uses: nothing added.
+- **Prices:** of 224 quarterly highs and lows in fifteen 10-Ks, 197 match Yahoo's extreme to the cent and 23 its extreme close: the FY2011 and FY2012 10-Ks print closing prices. The 2013 table does too (8 of 8).
+- **Anachronism list:** no term added.
+
+Checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** 151 carry a year warning, all read: 2011 and 2013 in the two outlooks.
+- **Generator:** 796 of 796 strings; `--check` byte for byte. **Controls:** 84, all change dates from publication on, none an earlier date.
+- **Leak scan** (`--show 9999`): 3 hits in 96,361 pairs, read: a 52-week low of $20.53, and twice the FY2011 normalization sentence, which the Q4 FY11 release already supports. Positive
+  control 209 of 209. `forward_refs.py`: 2, both the 2013 of the outlook. `selftext.py`: 24 misses in 843 tokens, all sums or roundings of printed figures.
+- **Found by eye and fixed before the first commit:** ending the closing notice brought back the older notice that Skype's sale was only agreed; "$0.0M" for a segment that no longer exists.
+- **Firewall** (after the build and this section were committed, before any outcome): see the commit after this one.
+
+| Dates | Latest print | EPS | Price | P/E (percentile) | Median | EPP floor | BASE a year |
+|---|---|---|---|---|---|---|---|
+| 2010-01-08 to 01-15 (2) | Q3 FY09 | $1.36 | $22-24 | 16.5-17.3x (11-13) | 62-63x | 45x | +8.5% |
+| 2010-01-22 to 04-16 (13) | Q4 FY09 | $1.315 | $22-27 | 16.6-20.9x (14-22) | 59-62x | 45x | +4.7% |
+| 2010-04-23 to 07-16 (13) | Q1 FY10 | $1.315 | $19-25 | 14.6-18.7x (14-18) | 57-59x | 45x | +2.0% |
+| 2010-07-23 to 10-15 (13) | Q2 FY10 | $1.255 | $21-26 | 16.7-20.5x (15-26) | 54-56x | 45x | -5.4% |
+| 2010-10-22 to 2011-01-14 (13) | Q3 FY10 | $1.315 | $28-31 | 21.1-23.7x (28-32) | 52-54x | 45x, 39x, 34x | +1.2% |
+| 2011-01-21 to 04-21 (14) | Q4 FY10 | $1.585 | $30-35 | 18.9-21.8x (24-31) | 49-51x | 34x | +9.7% |
+| 2011-04-29 to 07-15 (12) | Q1 FY11 | $1.555 | $28-34 | 18.2-22.1x (23-34) | 47-49x | 34x | +15.5% |
+| 2011-07-22 to 10-14 (13) | Q2 FY11 | $2.425 | $27-34 | 11.2-13.9x (8-22) | 42-47x | 34x | +27.1% |
+| 2011-10-21 to 2012-01-13 (13) | Q3 FY11 | $2.45 | $28-33 | 11.5-13.6x (9-21) | 40-42x | 34x, 21x | +29.4% |
+| 2012-01-20 to 04-13 (13) | Q4 FY11 | $1.785 | $32-38 | 17.8-21.1x (33-42) | 36-40x | 23x | +20.5% |
+| 2012-04-20 to 07-13 (13) | Q1 FY12 | $1.935 | $38-43 | 19.8-22.1x (40-47) | 23-35x | 22x | +18.3% |
+| 2012-07-20 to 10-12 (13) | Q2 FY12 | $1.935, $1.915 | $44-50 | 23.0-26.1x (50-52) | 23x | 22x | +11.7% |
+| 2012-10-19 to 2013-01-11 (13) | Q3 FY12 | $1.97 | $47-54 | 24.0-27.3x (52-56) | 23x | 22x, 20x | +14.8% |
+| 2013-01-18 to 04-12 (13) | Q4 FY12 | $2.26 | $50-57 | 22.3-25.4x (49-58) | 23x | 19x, 18x | +12.9% |
+| 2013-04-19 to 07-12 (13) | Q1 FY13 | $2.26 | $51-57 | 22.6-25.2x (50-60) | 23x | 18x | +13.3% |
+| 2013-07-19 to 10-11 (13) | Q2 FY13 | $2.235 | $50-56 | 22.4-25.0x (49-61) | 23x | 18x | +14.6% |
+| 2013-10-18 to 12-31 (12) | Q3 FY13 | $2.235 | $50-55 | 22.5-24.6x (49-62) | 23x | 18x, 15x | +14.0% |
+
+- **CHEAP 206, FAIR 3** (2013-04-12, 2013-07-12, 2013-12-31); **BUY on all 209.** 132 CHEAP dates hold in every robustness variant; 60 turn RICH in one and 14 FAIR. The adj gap falls from about +1 in 2010-2011 to
+  about -0.2 in 2013, so it grades the dates where the class does not.
+- **Why.** The multiples of 2001-2006 (29-95x at their lows) stay in the ten years. As they leave, the median falls from 62x to 23x and the floor from 45x to 15x; by mid-2012 the price stands at its median.
+  BULL and XBULL still grow EPS by 22-53% and 52-129% a year at the 75th and 90th percentiles. **From 2012 the CHEAP label rests on the old multiples alone.**
+
+How far each call moves the classes (209 dates rebuilt with one encoding changed; no outcome consulted):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| **a three-year P/E window** | 190 (CHEAP to RICH 157, CHEAP to FAIR 30, FAIR to RICH 3) | 129 |
+| **a five-year P/E window** | 135 (CHEAP to RICH 118, CHEAP to FAIR 14, FAIR to RICH 3) | 113 |
+| **every data signal at its BEAR value** | 72 (CHEAP to RICH 58, CHEAP to FAIR 11, FAIR to RICH 3) | 0 |
+| history and window from 2003 | 12 (CHEAP to FAIR, 2012-06-22 to 12-28) | 0 |
+| FY2009 out, FY2011 out, or both; both at derived figures ($1.04, $1.38); FY2011 out with April's range kept | 3 (FAIR to CHEAP) each | 0 |
+| non-GAAP EPS from FY2006 with the non-GAAP ranges; every data signal at its XBULL value | 3 (FAIR to CHEAP) each | 0 |
+| April's 2011 range kept; the GSI effect taken off; the 8-K of July 2012 ignored; 2010 guides without Skype; the Joltid settlement out; BASE on the latest quarter's growth; no net buyback | 0 each | 0 |
+
+Judgement calls that could carry hindsight:
+- the first years' multiples kept, as before: the rules leave no choice, but a shorter window turns most dates from CHEAP to RICH;
+- the mirror test on net items rather than on the gain alone (3 classes): the precedents read it so, and both years are close calls;
+- the 2011 ranges used with the gain in them (0), and the 2010 growth read with Skype in the base (0);
+- the signal set, chosen by a builder who knows how eBay and PayPal went on, and thresholds from 1997-2006 that ordinary growth can no longer meet;
+- CLOUD read as out of scope, and DURABLE (the label only).
+
+For the next range (2014-2017): start with the Q4 FY13 release (8-K accepted 2014-01-22 16:22 ET) and the FY2013 10-K (2014-01-31 16:06 ET, so from 2014-02-03). The builder refuses, until an encoding is decided: a release whose quarter
+or year has no positive range where one is needed, any theme but OFFSHORE and CLOUD, a dividend, a distribution, events, a name change, and a split or price factor on or before the date that
+the sheet does not hold. 2004 is the first year of the ten with the FY2013 figures, and each January still drops a year of high multiples. Test every year for one-offs on net items, as here. Append with
+a third generator that checks this sheet's hash.
 
 <!-- end of EBAY -->
 
