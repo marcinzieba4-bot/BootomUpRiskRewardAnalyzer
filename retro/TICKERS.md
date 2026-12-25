@@ -6302,6 +6302,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013 (209 dates, none refused; `gen_cvs_2010.py` only appends, builder unchanged): GAAP ranges are filed for fiscal 2010 (from 2010-05-04) to 2014. July 2010 cuts only the adjusted
   range, so the GAAP one stands. One-offs stay in GAAP (2009 +$0.12, 2010 +$0.03, 2012 -$0.17); the FY2011 10-K restates 2007-2010 for TheraCom. 190 CHEAP, 14 RICH, 5 FAIR; a five-year P/E
   window moves 96, growth at same-store sales 70. January dates keep the old year's EPS until the Q4 release (five RICH dates in 2012). Next range: ECOMMERCE from 2015 needs a reading and an encoding.
+  2014-2017 (208 dates from 2014-01-10, none refused; `gen_cvs_2014.py` only appends): CVS Health Corporation from 2014-09-04. EPS stays GAAP with its one-offs (2014 $3.96, 2015 $4.62, 2016 $4.91); every release gives a GAAP range,
+  which falls as debt losses and integration costs are booked. Omnicare (2015-08-18) and Target's pharmacies (2015-12-16) stay in growth: 34 of the 41 CHEAP dates rest on them. The builder puts ECOMMERCE on the watch list from
+  2015-01-02 in the 10-Ks' own words (text only). 163 RICH, 41 CHEAP, 4 FAIR; all 52 dates of 2017 read BUY. From the FY2016 10-K the ten years start after the 2007 merger, so the share term turns to a buyback. The agreement to buy
+  Aetna (2017-12-03) adds nothing. Next range: the 8-K of 2018-01-04, the Q4 FY17 release (2018-02-08) and the FY2017 10-K (after the close of 2018-02-14); test fiscal 2017 for a Tax Act benefit.
   SERIES.md and FINDINGS.md are hindsight only.
 <!-- CVS notes end -->
 <!-- USB notes start -->

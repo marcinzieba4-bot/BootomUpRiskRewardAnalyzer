@@ -9734,6 +9734,11 @@
     "note": "A CVS biosimilar subsidiary (CVS 2008-2009); the earliest filing naming it in EDGAR full-text search under CIK 64803 (from 2001, searched 2026-12-25), so approx; no other ticker's fact sheet, builder or engine contains it"
    },
    {
+    "term": "Retail/LTC",
+    "first_seen": "2015-10-30",
+    "note": "The name CVS gives its retail segment after buying Omnicare (CVS 2014-2017); first in the Q3 2015 release under CIK 64803; no other ticker's fact sheet, builder or engine contains it"
+   },
+   {
     "term": "Kaycan",
     "first_seen": "2022-05-31",
     "approx": true,

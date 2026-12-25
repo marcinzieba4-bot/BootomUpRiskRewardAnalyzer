@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  CVS  ·  CVS Caremark Corporation  ·  $69.51  ·  RETROSPECTIVE as of 2014-01-10
+  Signal: ◐ WATCHLIST   Ratio B: 1.31x   Adj gap: -1.20  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2014-01-10; latest print Q3 FY13 (November 5)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E net revenues, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Retail pharmacy           $    60.5  $  60.5  $  85.0      +0.0     +24.5
+    +6.8% in FY12
+  Pharmacy services         $    69.8  $  69.8  $  98.1      +0.0     +28.3
+    +24.7% in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   130.3  $ 130.3  $ 183.1      +0.0     +52.8
+  FY2013E = FY12 $123.13B × (1 + 5.8%: Q3 FY13 net revenue growth applied to the year (no FY13 revenue guide in numbers)); split pro rata to FY12 segment net revenues before intersegment eliminations (FY2012 10-K)
+  Q3 FY13 (November 5): net revenues $31.97B +5.8%; same-store sales +3.6%; gross margin 18.88% (+19.6bp);
+  operating margin 6.76% (+75.9bp); EPS $1.03 vs $0.79; inventory +3.2% (-2.6pp vs revenues)
+  Segment revenues before eliminations: retail pharmacy $16.28B +5.0%, pharmacy services $19.48B +7.8%; inventory $10.82B +3.2% year on year; EPS with a gain of $0.04 from a legal settlement, also in the margins
+  FY13 guide: EPS $3.73-3.76 (GAAP, continuing operations; with the $0.04 gain from a legal settlement; Q3 FY13 release)
+
+  FY2013E EPS check:  ($130.3B × 5.87% − $0.56B interest) × (1−38.6%) ÷ 1.226B  =  $3.55  (FY2013E EPS, guide midpoint $3.75)
+  FY2015E BEAR check: ($130.3B × 5.87% − interest) ÷ 1.349B  =  $3.23  (scenario $3.57)
+  FY2015E BULL check: ($183.1B × 6.27% − interest) ÷ 1.349B  =  $4.97  (scenario $4.76)
+  Every 1pp of operating margin ≈ $0.65 EPS ≈ $10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Same-store sales                    +3.0%    ≥6.0%    ≥9.0%   ≥13.0%     +3.6%  ⚠ BEAR  █░░░
+  Gross margin change               -200.0bp  ≥-110.0bp  ≥-20.0bp  ≥70.0bp   +19.6bp  ▲ BULL  ███░
+  Net revenue growth                  +1.0%    ≥8.0%   ≥14.0%   ≥21.0%     +5.8%  ⚠ BEAR  █░░░
+  Inventory growth less rev. growth  +45.0pp  ≤21.0pp  ≤-3.0pp  ≤-16.0pp    -2.6pp  ◦ BASE  ██░░
+  Operating margin change           -310.0bp  ≥-150.0bp  ≥20.0bp  ≥60.0bp   +75.9bp  ★ XBULL  ████
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   3.19 / 4.00  (back-solved from $70 + 15% hurdle)
+  SCA adjustment:    -0.06  ·  EPP-distance adj -0.10  →  Adj composite 1.99  →  Gap -1.20  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 net revenues +15.0% on same-store sales +5.5%, 7,458 drugstores; Q3 gross margin 18.88% (+19.6bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.6x FY13E vs a 16.0x 10-yr median (71st percentile of its own range)  (-0.35 × 25%  =  -0.087)
+    -  Growth vs own history: no FY13 revenue guide in numbers, Q3 FY13 net revenues +5.8% vs a 15.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash $1.50B at 2013-09-30, FY12 free cash flow $4.64B, dividend $1.10 a year, $4.3 billion of shares repurchased in 2012; a $6.0 billion program authorized in September 2012  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Same-store sales                     +3.6%     +3.0%   -0.6%  Generics deflate, front store stalls
+  Gross margin change                +19.6bp  -200.0bp  -219.6bp  Payors cut reimbursement rates
+  Net revenue growth                   +5.8%     +1.0%   -4.8%  Clients leave, new stores add less
+  Inventory growth less rev. growth    -2.6pp   +45.0pp  +47.6pp  Inventory outruns sales; markdowns fo…
+  Operating margin change            +75.9bp  -310.0bp  -385.9bp  Expenses outgrow gross profit
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$51  (model)  /  $44 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: same-store sales went from +0.4% (Q2 FY13) to +3.6% (Q3 FY13);
+  the bear case needs reimbursement cuts that gross margin (+19.6bp now)
+  and expense control no longer absorb. Third-party payors press pharmacy reimbursement rates down, by the company's
+  own account; the bear needs them to fall faster than generics and purchasing scale lift the margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.75  (FY2013E EPS, guide midpoint)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2004 15.8x, 2005 16.0x, 2006 16.9x, 2007 16.0x, 2008 10.8x, 2009 9.4x, 2010 10.8x, 2011 12.4x, 2012 13.7x, 2013 13.3x, 2014 18.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $49/share
+  Current $70 vs Updated EPP $49:  +43%  ⚠ far above floor — large drawdown room
+  Bear $44 vs Updated EPP $49:  -10%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Same-store sales                             6.0       +2.4   BASE floor (vs +4 now)
+  Gross margin change                       -110.0     -129.6   BASE floor (vs +20 now)
+  Net revenue growth                           8.0       +2.2   BASE floor (vs +6 now)
+  Inventory growth less rev. growth            21.0      +23.6   BASE floor (vs -3 now)
+  Operating margin change                   -150.0     -225.9   BASE floor (vs +76 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.75 × (1+0.0%)² = $3.75
+  At 16x P/E (conservative):  $60/share
+  + Cumul. dividends (2yr):  +$2.27/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $60  (▼10 from $70)
+  Conservative total return:  -11% over 2yr  = -5%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (18.6x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2015E EPS of $4.20,
+  i.e. 5.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $50.21  –  $71.99  (at 89th pct of range)
+  Annual dividend:      $1.10/share  (yield 1.6%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.95
+  1-sigma range (1yr):  $58  –  $81  ($70 ± 16%)
+  2-sigma range (1yr):  $47  –  $92
+  ────────────────────────────────────────────────────────────
+  Bear $44 requires:  ~2.2σ price move  (unusual — requires fundamental break)
+  A drugstore chain and pharmacy benefit manager with a 0.9 beta: the stock is +38% off its February
+  low while same-store sales went from +0.4% (Q2 FY13) to +3.6% (Q3 FY13).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.57  12.4x  $     44    15.5%      3.8%   +11.7pp  EPS -2.4%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct
+  BASE        3.81  16.0x  $     61    54.1%     13.1%   +41.0pp  EPS +0.9%/yr (Q3 revenues + margin + buyback); P/E at its 10-yr median
+  BULL        4.76  18.8x  $     89    25.6%     45.7%   -20.2pp  EPS +12.7%/yr (FY03-FY12 CAGR); P/E holds its 75th pct
+  XBULL       5.45  20.3x  $    111     4.8%     37.4%   -32.6pp  EPS +20.6%/yr (best 2-yr run FY03-FY12); P/E at its 90th pct
+
+  Proxy EV (2yr): $68  /  Market EV: $92  /  Current: $70
+  Conservative EV (2yr, ④): $60 + $2.27 divs = $62 total value
+  Downside (→ Bear $44): 36.7%   Upside (→ Bull $89): 28.0%   Ratio B 1.31x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $70 the market needs $92 in two years —
+  above the BULL case. That is a market composite of 3.19 against a model
+  read of 1.99: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.31x     +43%    -1.20  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.71x     +43%    -0.70  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     4.24x     +43%    -1.60  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.05x     +43%    -1.08  OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.52x     +43%    -1.32  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.31x     +43%    -0.90  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.31x     +16%    -1.10  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.31x     +43%    -0.76  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY13 print (late January to February) — the next read on same-store sales (+3.6% now) and the guide
+  (2) Gross margin — +19.6bp in Q3 FY13: reimbursement and business mix against generics and purchasing, what must hold if same-store sales do not
+  (3) FY13 EPS guide $3.73-3.76 (Q3 FY13 release)
+  (4) Operating margin — 6.76% in Q3 FY13 (+75.9bp): where reimbursement pressure and integration costs show first
+  (5) Capital return at 19x — $2.3 billion of shares repurchased in the first nine months: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $49  |  ADD below ~$52  |  TRIM above $89
+════════════════════════════════════════════════════════════════════════
+
