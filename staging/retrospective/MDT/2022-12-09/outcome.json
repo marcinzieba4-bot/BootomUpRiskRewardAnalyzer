@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "MDT",
+ "as_of": "2022-12-09",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (MDT, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2023-06-09",
+   "price": 83.73,
+   "dividends": 1.36,
+   "total_return_pct": 8.3,
+   "benchmark_total_return_pct": 10.1,
+   "excess_pct": -1.9,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2023-12-08",
+   "price": 79.35,
+   "dividends": 2.74,
+   "total_return_pct": 4.5,
+   "benchmark_total_return_pct": 18.7,
+   "excess_pct": -14.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2024-12-09",
+   "price": 83.96,
+   "dividends": 5.52,
+   "total_return_pct": 13.9,
+   "benchmark_total_return_pct": 57.2,
+   "excess_pct": -43.3,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2025-12-09",
+   "price": 99.62,
+   "dividends": 8.34,
+   "total_return_pct": 37.4,
+   "benchmark_total_return_pct": 79.0,
+   "excess_pct": -41.6,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-10-23",
+   "price": 92.27
+  },
+  "low": {
+   "date": "2023-10-27",
+   "price": 69.43
+  },
+  "max_drawdown_pct": -24.0,
+  "return_to_avg_price_m12_m24_pct": 7.6
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": false
+ }
+}

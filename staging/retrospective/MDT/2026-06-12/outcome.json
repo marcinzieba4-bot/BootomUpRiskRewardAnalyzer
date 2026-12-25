@@ -1,0 +1,30 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "MDT",
+ "as_of": "2026-06-12",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (MDT, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-12-11",
+   "price": 91.3,
+   "dividends": 1.44,
+   "total_return_pct": 15.6,
+   "benchmark_total_return_pct": -4.4,
+   "excess_pct": 20.0,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-11-04",
+   "price": 104.96
+  },
+  "low": {
+   "date": "2026-06-17",
+   "price": 78.14
+  },
+  "max_drawdown_pct": -14.4,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}
