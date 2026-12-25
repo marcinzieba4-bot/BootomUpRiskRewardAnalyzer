@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "STT",
+ "as_of": "2009-12-31",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (STT, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2010-06-30",
+   "price": 33.82,
+   "dividends": 0.02,
+   "total_return_pct": -22.3,
+   "benchmark_total_return_pct": -6.5,
+   "excess_pct": -15.8,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2010-12-30",
+   "price": 46.27,
+   "dividends": 0.04,
+   "total_return_pct": 6.4,
+   "benchmark_total_return_pct": 14.8,
+   "excess_pct": -8.5,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2011-12-30",
+   "price": 40.31,
+   "dividends": 0.76,
+   "total_return_pct": -5.7,
+   "benchmark_total_return_pct": 17.0,
+   "excess_pct": -22.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2012-12-28",
+   "price": 46.05,
+   "dividends": 1.72,
+   "total_return_pct": 9.7,
+   "benchmark_total_return_pct": 32.8,
+   "excess_pct": -23.1,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2011-01-18",
+   "price": 50.06
+  },
+  "low": {
+   "date": "2011-10-03",
+   "price": 30.38
+  },
+  "max_drawdown_pct": -39.3,
+  "return_to_avg_price_m12_m24_pct": -4.4
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ }
+}
