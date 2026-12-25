@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PNC",
+ "as_of": "2020-05-08",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (PNC, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2020-11-06",
+   "price": 114.68,
+   "dividends": 2.3,
+   "total_return_pct": 11.4,
+   "benchmark_total_return_pct": 20.7,
+   "excess_pct": -9.3,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2021-05-07",
+   "price": 198.91,
+   "dividends": 4.6,
+   "total_return_pct": 93.8,
+   "benchmark_total_return_pct": 46.2,
+   "excess_pct": 47.5,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2022-05-06",
+   "price": 166.62,
+   "dividends": 9.85,
+   "total_return_pct": 68.0,
+   "benchmark_total_return_pct": 44.5,
+   "excess_pct": 23.5,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2023-05-08",
+   "price": 116.99,
+   "dividends": 15.85,
+   "total_return_pct": 26.5,
+   "benchmark_total_return_pct": 47.2,
+   "excess_pct": -20.8,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2022-01-13",
+   "price": 226.45
+  },
+  "low": {
+   "date": "2020-05-13",
+   "price": 96.79
+  },
+  "max_drawdown_pct": -26.7,
+  "return_to_avg_price_m12_m24_pct": 85.6
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}
