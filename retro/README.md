@@ -116137,7 +116137,7 @@ the year end keep the old year's EPS until the Q4 release (the ACN rollover rule
 - **Q4 FY09 growth (+4.5%) holds a 14th week.** The release gives no growth on equal weeks, so it stays as published (the TGT rule).
 - **Signals,** with HAL's layout and weights: Media Networks revenue, Parks and Resorts revenue, total revenue, the change in the margin of segment operating income, and the change in that margin after corporate and unallocated shared expenses.
   Each compares with the year-ago quarter in the same release. The two margins overlap; that is a limitation. Attendance, guest spending and hotel occupancy are not signals: the releases give them in words, and the 10-Ks' tables start with fiscal 2003.
-- **Quarter EPS** (display only) is the company's figure without items where the release prints one for the quarter. Q3 FY08 shows $0.66 as reported.
+- **Quarter EPS** (display only) is the company's figure without items where the release prints one for the quarter. Q3 FY08 ($0.66) and Q1 FY09 ($0.45) are as reported, a $0.04 gain in each.
 - **Rule T** over fiscal 1998-2007, the decade of the 10-K public on 2008-01-04, each change from the latest 10-K public that day that reports both years. Segment income is before amortization, restructuring and gains throughout.
 
   | Signal | Annual changes, fiscal 1998-2007 | BEAR / BASE / BULL / XBULL |
@@ -116195,7 +116195,7 @@ No encoding choice made for DIS moves a class. The ten-year window, a frozen rul
 
 **Validation.** Verbatim 473/473. The generator asserts that segments add to revenue and to segment income in every table, that each year-ago quarter's revenue is that quarter's own release's, that quarters add to the year, and that each year agrees between
 the release and the 10-K. `retro_tool run` passes on all 105 with no warning. Controls: 31, none changes an earlier date; two are inert (a superseded sentence, and fiscal 2007's release figure, which the 10-K had already replaced). `leak_scan --show 9999`: 0 hits; positive control 105
-of 105. `forward_refs`: 0. `selftext`: 5 misses in 581 tokens, all the builder's own sums of income taxes and minority interests ($3,051M, $2,975M).
+of 105. `forward_refs`: 0. `selftext`: 5 misses in 584 tokens, all the builder's own sums of income taxes and minority interests ($3,051M, $2,975M).
 
 <!-- firewall result -->
 

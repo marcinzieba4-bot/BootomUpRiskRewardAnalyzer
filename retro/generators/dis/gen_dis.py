@@ -350,10 +350,11 @@ EXCL = {"DI12": (0.42, 0.36, sec("DI12", "^EPS Reconciliation"), r"Diluted EPS e
         "DI25": (0.46, 0.44, sec("DI25", "^Diluted EPS as reported"), "Diluted EPS excluding certain items", 2)}
 ITEMS = {"DI11": "EPS from continuing operations as reported", "DI12": "EPS excludes a $0.02 benefit from prior-year tax matters", "DI14": "EPS excluding certain items; the year-ago quarter's gains on E! Entertainment and Us Weekly are out",
          "DI16": "EPS from continuing operations as reported", "DI17": "EPS from continuing operations as reported, $0.04 of gains and tax benefits in it: the release prints EPS excluding certain items for the nine months only ($1.83 against $1.50)",
-         "DI18": "EPS excludes a bad debt charge for a receivable from Lehman Brothers", "DI20": "no item is listed", "DI23": "EPS excludes $0.10 of restructuring and impairment charges",
+         "DI18": "EPS excludes a bad debt charge for a receivable from Lehman Brothers", "DI20": "EPS as reported, a $0.04 gain on the sale of an investment in two pay television services in Latin America in it: the release prints no EPS without it", "DI23": "EPS excludes $0.10 of restructuring and impairment charges",
          "DI24": "EPS excludes $0.01 of restructuring and impairment charges", "DI25": "EPS excludes a gain on the merger of Lifetime and A&E and restructuring and impairment charges; the quarter has one week more than the year-ago one"}
 QUOTES = {"DI12": ["EPS for the quarter also benefited by $0.02 per share from adjustments related to prior-year income tax matters."], "DI14": ["gains on sales of our interests in E! Entertainment and Us Weekly"],
           "DI17": ["Diluted EPS excluding certain items | 1.83 | 1.50", "Collectively, these items totaled $0.04 per share."], "DI18": ["a fourth quarter bad debt charge for a receivable from Lehman Brothers"],
+          "DI20": ["EPS for the current quarter included a gain on the sale of our investment in two pay television services in Latin America, which resulted in a benefit of $0.04 per share."],
           "DI23": ["Diluted earnings per share (EPS) for the second quarter were $0.33 including restructuring and impairment charges which had a $0.10 per share impact on EPS."],
           "DI24": ["EPS for the current quarter included $0.01 of restructuring and impairment charges"],
           "DI25": ["Fiscal 2009 results for the full year and fourth quarter include the benefit from one additional week of operations compared to the prior-year periods due to our fiscal period end.",
