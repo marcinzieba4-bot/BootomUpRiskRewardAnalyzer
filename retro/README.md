@@ -116197,7 +116197,9 @@ No encoding choice made for DIS moves a class. The ten-year window, a frozen rul
 the release and the 10-K. `retro_tool run` passes on all 105 with no warning. Controls: 31, none changes an earlier date; two are inert (a superseded sentence, and fiscal 2007's release figure, which the 10-K had already replaced). `leak_scan --show 9999`: 0 hits; positive control 105
 of 105. `forward_refs`: 0. `selftext`: 5 misses in 584 tokens, all the builder's own sums of income taxes and minority interests ($3,051M, $2,975M).
 
-<!-- firewall result -->
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). 2008-01-04 has no model before it. At the other 11 cutoffs 0 files changed and 0 models hold planted text: 5, 18, 30, 44, 46, 57, 70, 82,
+97, 100 and 105 models before 2008-02-06, 2008-05-07, 2008-07-31, 2008-11-07, 2008-11-21, 2009-02-04, 2009-05-06, 2009-07-31, 2009-11-13, 2009-12-02 and 2010-01-01. Positive controls: a print and a vintage planted on 2008-06-03 reach
+2008-06-06 and not 2008-05-30, and a print whose source is dated after AS_OF is refused.
 
 **Regression.** The shared files gain only DIS's entries; no shared code changes.
 
