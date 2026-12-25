@@ -116218,7 +116218,9 @@ text, and that each Q4 release agrees with its 10-K on net sales and shares. `re
 changes an earlier date. `leak_scan`: 0 hits in 15,459 pairs, positive control 105 of 105. `forward_refs`: 2, both the words "fiscal year 2010" in quotations from the release of 2009-11-24. `selftext`: 0 misses
 in 257 tokens. Models of each vintage were read by eye for sentences about later filings.
 
-**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time): MDT_FIREWALL_RESULT
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time): at all 12 cutoffs 0 files changed and 0 models
+hold planted text: 7, 20, 25, 33, 35, 46, 59, 72, 77, 86, 99 and 105 models before 2008-02-19, 05-20, 06-24, 08-19, 09-03, 11-18, 2009-02-17, 05-19, 06-23, 08-25, 11-24 and 2010-01-01.
+Positive controls (in memory): a print planted on 2008-07-01 reaches 2008-07-03 and not 2008-06-27, and one whose source is dated after AS_OF is refused.
 
 **Regression.** The shared files gain only MDT's entries; no shared code changes.
 
