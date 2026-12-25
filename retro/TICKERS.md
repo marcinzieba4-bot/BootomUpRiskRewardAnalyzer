@@ -6448,5 +6448,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FDX (in progress)
 <!-- FDX notes end -->
 <!-- TRV notes start -->
-  TRV (in progress)
+  TRV (The Travelers Companies, Inc., NYSE: TRV, CIK 86312), the hundred-and-ninety-fifth ticker, sits in `staging/retrospective/TRV` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
+  full-data batch: `build_trv.py` (PGR's insurer builder with CB's operating-basis guide), `trv_engine.py.tmpl` (CB's signal set, own rule-T thresholds over 2001-2006) and `retro/generators/trv/`.
+  Before the 2004 merger Yahoo's price is St. Paul's share while the 10-Ks tabulate Travelers Property Casualty's earnings, so no earlier price is read. FY2004 is out (merger charges of $1.07B after tax
+  over $867M of income), so history and window start with FY2005, which is kept narrowly. EPS is GAAP from continuing operations; operating income per share and every guide on it are display only.
+  A short history from a hurricane year makes BULL and XBULL extreme (+52.5% to +100% a year in 2008). DURABLE, no live theme. CHEAP 66, RICH 34, FAIR 5. FY2004 kept would move 36 classes, FY2005
+  excluded 33, the operating basis 20. Next range: the FY2009 10-K may restate full-year EPS; CLOUD needs a `theme_reads` entry from 2012-10-30. Details: `retro/README.md`, "TRV".
 <!-- TRV notes end -->
