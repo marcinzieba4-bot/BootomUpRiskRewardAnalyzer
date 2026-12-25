@@ -6643,7 +6643,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   GD (in progress)
 <!-- GD notes end -->
 <!-- BAX notes start -->
-  BAX (in progress)
+  BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 105 weekly dates 2008-01-04 to 2009-12-31, none refused). Method and checks: `retro/README.md`, "BAX".
+  Fact sheet by `retro/generators/bax/gen_bax.py` (27 sources), builder and engine after MDT's. The fiscal year is the calendar year.
+  EPS is the company's figure without the special items it lists, 1997 to 2008; the heparin recall stays in. Reported EPS moves 9 classes.
+  Every release gives an EPS range for the year (its midpoint is the current EPS) and a sales range excluding currency for the next quarter (BASE).
+  Signals: sales and BioScience growth at constant rates, EPS, sales, gross margin. One split (2001); a later Yahoo factor is undone in the builder.
+  96 CHEAP, 7 FAIR, 2 RICH, all of the last nine before 2008-10-10. A five-year window moves 37 classes, a three-year one 32.
+  Dividend increases enter with the 10-K that first states them (2008-02-27, 2009-02-20).
 <!-- BAX notes end -->
 <!-- GLW notes start -->
   GLW (in progress)
