@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Controls for the HPQ series (in memory; nothing on disk changes): retro/tools/controls.py's controls (each print's quarter EPS
 +0.01, each Q4 print's full-year revenue, each vintage's latest EPS +0.01) plus one per next-quarter
-guide (its growth +5 points), one per fiscal-year guide (its GAAP EPS range +0.01) and one per note. No model
-dated before a fact's publication may change.
+guide (its growth +5 points), one per fiscal-year guide (its GAAP EPS range, bound or loss range +0.01), one per note and print
+revision, and one per 10-K's cloud words. No model dated before a fact's publication may change.
 
     python3 retro/generators/hpq/controls_hpq.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31] [--part i/n]
 """
@@ -39,7 +39,11 @@ def guide_controls(facts, start, end):
 
     def year(f, i):
         g = f["fy_guides"][i]
-        g["eps_range"] = [round(x + 0.01, 4) for x in g["eps_range"]]
+        if "eps_bound" in g:
+            g["eps_bound"] = round(g["eps_bound"] + 0.01, 4)
+        else:
+            k = "eps_range" if "eps_range" in g else "eps_loss_range"
+            g[k] = [round(x + 0.01, 4) for x in g[k]]
 
     for i, g in enumerate(facts["guides"]):
         if start <= g["published"] <= end:
@@ -50,6 +54,12 @@ def guide_controls(facts, start, end):
     for i, n in enumerate(facts["notes"]):
         if start <= n["published"] <= end:
             out.append((f"note {i} of {n['published']}", n["published"], lambda f, i=i: f["notes"][i].update(text="CTRL")))
+    for i, x in enumerate(facts.get("print_revisions", [])):
+        if start <= x["published"] <= end:
+            out.append((f"revision of {x['published']}", x["published"], lambda f, i=i: f["print_revisions"][i].update(eps_q=0.01)))
+    for i, x in enumerate(facts["history_vintages"]):
+        if start <= x["published"] <= end and "cloud" in x:
+            out.append((f"cloud words of {x['published']}", x["published"], lambda f, i=i: f["history_vintages"][i]["cloud"].update(risk="CTRL")))
     return out
 
 

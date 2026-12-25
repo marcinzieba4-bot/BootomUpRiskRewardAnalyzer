@@ -10206,12 +10206,21 @@ try:
             for form in ({"revenue_m": [1.0, 2.0]}, {"revenue_pct": [-99.0, -98.0], "scope": "PLANTED"}):
                 f["fy_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_quote": "PLANTED",
                                        "eps_range": [98.0, 100.0], "revenue_quote": "PLANTED", **form})
+            for form in ({"eps_bound": 99.0}, {"eps_loss_range": [98.0, 99.0]}):      # (HPQ 2010-2013) a bound and a guided loss
+                f["fy_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_quote": "PLANTED", **form})
+        # (HPQ 2010-2013) a later revision of the latest print, and a later Q4 print that takes its own year out of the EPS history
+        f.setdefault("print_revisions", []).append({"published": later, "source": last["source"], "quarter": lp["quarter"], "eps_q": 0.01,
+                                                    "eps_note": "PLANTED", "note": "PLANTED"})
+        out_ = copy.deepcopy(q4)
+        out_["fy_actual"].update(eps_normalized=None, excluded_note="PLANTED")
+        f["prints"].append(out_)
         f["notes"].append({"published": later, "source": last["source"], "text": "PLANTED"})
         for k_ in ("events", "splits", "dividends", "listings"):
             f[k_].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "ratio": 7.0, "quarterly": 9.99,
                           "exchange": "PLANTED", "note": "PLANTED"})
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "pe_window_start")})
-        v.update(kind="CYCLICAL", offshore={"rivals": "PLANTED", "own": "PLANTED", "named": True}, prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0,
+        v.update(kind="CYCLICAL", offshore={"rivals": "PLANTED", "own": "PLANTED", "named": True},
+                 cloud={"doc": "PLANTED", "risk": "PLANTED", "offering": "PLANTED"}, eps_excluded={"2096": "PLANTED"}, prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0,
                  prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0, tax_rate=0.99, fcf_b=-99.0, dividend_annual=9.99, groups=[["PLANTED", 1, -99]],
                  pe_window_start="1990-01-02", eps_first_excluded={"2097": "PLANTED"},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
