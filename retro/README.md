@@ -116290,7 +116290,7 @@ For a set that should leave such dates out, filter on "in conservatorship" (all 
 supplements, the monthly summaries, the 10-Ks' notes beyond earnings per share, and the comment letters.
 
 Checks (before any outcome):
-- `retro_tool run` passes on all 209 dates. Its warnings on years after the as-of date are trading-day counts, quoted outlooks and the year 2017 in the third amendment.
+- `retro_tool run` passes on all 209 dates. Its warnings on years after the as-of date are trading-day counts, digits inside a revenue figure (19.2099), quoted outlooks and the year 2017 in the third amendment.
 - Controls: 22 facts and 8 texts altered one at a time; none changes an earlier date, none is inert. Leak scan: 1 hit in 81,057 pairs, read (a realized volatility of 1.163). Forward references 0; self-text 0 misses; verbatim 279/279.
 - Firewall: 22 cutoffs (every publication date in the range, 2010-01-04, 2012-10-30 and 2014-01-01): 0 files changed, no planted text.
 - The 105 models of 2008-2009 rebuild byte for byte. `sens_fnma.py` now reads the facts of its own range only, and gives the table above again.
