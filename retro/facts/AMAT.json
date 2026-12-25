@@ -261,6 +261,244 @@
    "title": "Applied Materials, Inc., Form 8-K of December 21, 2009 (accession 0001193125-09-256796)",
    "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312509256796/d8k.htm",
    "supports": "the merger with Semitool completed"
+  },
+  "AT38": {
+   "published": "2010-02-18",
+   "filed": "accepted 2010-02-17 16:05 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q1 FY10 results (8-K) (accession 0000950123-10-013712)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000095012310013712/f54975e8vk.htm",
+   "supports": "the Q1 FY10 print and the Q2 FY10 outlook; fiscal 2010 net sales in words"
+  },
+  "AT39": {
+   "published": "2010-03-10",
+   "filed": "accepted 2010-03-09 16:05 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q1 FY10 Form 10-Q (accession 0000950123-10-022556)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000095012310022556/f54450e10vq.htm",
+   "supports": "the dividend of $0.07 a quarter and the repurchase program of March 8, 2010; fiscal 2010 in words"
+  },
+  "AT40": {
+   "published": "2010-05-20",
+   "filed": "accepted 2010-05-19 16:05 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q2 FY10 results (8-K) (accession 0000950123-10-051246)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000095012310051246/f55883e8vk.htm",
+   "supports": "the Q2 FY10 print and the Q3 FY10 outlook; fiscal 2010 net sales in words"
+  },
+  "AT41": {
+   "published": "2010-07-21",
+   "filed": "accepted 2010-07-21 09:56 ET, before the close",
+   "title": "Applied Materials, Inc., Form 8-K of July 21, 2010 (accession 0001193125-10-162373)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312510162373/d8k.htm",
+   "supports": "the plan to restructure Energy and Environmental Solutions"
+  },
+  "AT42": {
+   "published": "2010-08-19",
+   "filed": "accepted 2010-08-18 16:06 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q3 FY10 results (8-K) (accession 0000950123-10-078847)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000095012310078847/f56697e8vk.htm",
+   "supports": "the Q3 FY10 print and the Q4 FY10 outlook"
+  },
+  "AT43": {
+   "published": "2010-11-18",
+   "filed": "accepted 2010-11-17 16:06 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q4 and full-year FY10 results (8-K) (accession 0000950123-10-106638)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000095012310106638/f57419e8vk.htm",
+   "supports": "the Q4 FY10 print, the FY2010 figures and the Q1 FY11 outlook"
+  },
+  "AT44": {
+   "published": "2010-11-30",
+   "filed": "accepted 2010-11-30 06:06 ET, before the open",
+   "title": "Applied Materials, Inc., Form 8-K of November 30, 2010 (accession 0001193125-10-270688)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312510270688/d8k.htm",
+   "supports": "the settlement with Samsung"
+  },
+  "AT45": {
+   "published": "2010-12-10",
+   "filed": "accepted 2010-12-10 14:19 ET, before the close",
+   "title": "Applied Materials, Inc., FY2010 Form 10-K (accession 0000950123-10-112754)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000095012310112754/f56996e10vk.htm",
+   "supports": "the FY2010 history vintage; the business, industry and dividend sentences"
+  },
+  "AT46": {
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-24 16:05 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q1 FY11 results (8-K) (accession 0000950123-11-017841)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000095012311017841/f58406e8vk.htm",
+   "supports": "the Q1 FY11 print and the Q2 FY11 outlook; fiscal 2011 in words"
+  },
+  "AT47": {
+   "published": "2011-05-04",
+   "filed": "accepted 2011-05-04 06:16 ET, before the open",
+   "title": "Applied Materials, Inc., Form 8-K of May 4, 2011 (accession 0000950123-11-044254)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000095012311044254/f59074e8vk.htm",
+   "supports": "the agreement to acquire Varian"
+  },
+  "AT48": {
+   "published": "2011-05-25",
+   "filed": "accepted 2011-05-24 16:05 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q2 FY11 results (8-K) (accession 0000950123-11-053513)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000095012311053513/f59290e8vk.htm",
+   "supports": "the Q2 FY11 print, the Q3 FY11 outlook and the dividend of $0.08 a quarter; fiscal 2011 in words"
+  },
+  "AT49": {
+   "published": "2011-06-10",
+   "filed": "accepted 2011-06-10 15:06 ET, before the close",
+   "title": "Applied Materials, Inc., Form 8-K of June 10, 2011 (accession 0001193125-11-162883)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312511162883/d8k.htm",
+   "supports": "the senior notes of June 8, 2011"
+  },
+  "AT50": {
+   "published": "2011-08-25",
+   "filed": "accepted 2011-08-24 16:07 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q3 FY11 results (8-K) (accession 0001193125-11-230959)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312511230959/d8k.htm",
+   "supports": "the Q3 FY11 print and the Q4 FY11 outlook"
+  },
+  "AT51": {
+   "published": "2011-09-09",
+   "filed": "accepted 2011-09-08 17:15 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Form 8-K of September 8, 2011 (accession 0001193125-11-243554)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312511243554/d8k.htm",
+   "supports": "the income tax refund"
+  },
+  "AT52": {
+   "published": "2011-11-10",
+   "filed": "accepted 2011-11-10 08:40 ET, before the open",
+   "title": "Applied Materials, Inc., Form 8-K of November 10, 2011 (accession 0001193125-11-305751)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312511305751/d252724d8k.htm",
+   "supports": "the acquisition of Varian completed"
+  },
+  "AT53": {
+   "published": "2011-11-17",
+   "filed": "accepted 2011-11-16 16:05 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q4 and full-year FY11 results (8-K) (accession 0001193125-11-314298)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312511314298/d256590d8k.htm",
+   "supports": "the Q4 FY11 print, the FY2011 figures and the Q1 FY12 outlook; fiscal 2012 in words"
+  },
+  "AT54": {
+   "published": "2011-12-07",
+   "filed": "accepted 2011-12-06 16:07 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., FY2011 Form 10-K (accession 0001193125-11-332050)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312511332050/d250870d10k.htm",
+   "supports": "the FY2011 history vintage; the business, industry and dividend sentences"
+  },
+  "AT55": {
+   "published": "2012-02-17",
+   "filed": "accepted 2012-02-16 16:07 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q1 FY12 results (8-K) (accession 0001193125-12-065326)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312512065326/d301054d8k.htm",
+   "supports": "the Q1 FY12 print and the Q2 FY12 outlook"
+  },
+  "AT56": {
+   "published": "2012-05-10",
+   "filed": "accepted 2012-05-10 06:09 ET, before the open",
+   "title": "Applied Materials, Inc., Form 8-K of May 10, 2012 (accession 0001193125-12-223528)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312512223528/d350598d8k.htm",
+   "supports": "the second plan to restructure Energy and Environmental Solutions"
+  },
+  "AT57": {
+   "published": "2012-05-18",
+   "filed": "accepted 2012-05-17 16:10 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q2 FY12 results (8-K) (accession 0001445305-12-001808)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000144530512001808/a8-kwrap.htm",
+   "supports": "the Q2 FY12 print, the Q3 FY12 outlook, the fiscal 2012 net sales range and the $3 billion repurchase program"
+  },
+  "AT58": {
+   "published": "2012-05-25",
+   "filed": "accepted 2012-05-24 16:25 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q2 FY12 Form 10-Q (accession 0001445305-12-001872)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000144530512001872/amat-042912x10qxdoc.htm",
+   "supports": "the dividend of $0.09 a quarter"
+  },
+  "AT59": {
+   "published": "2012-08-16",
+   "filed": "accepted 2012-08-15 16:13 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q3 FY12 results (8-K) (accession 0000006951-12-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695112000006/q312-8xkwrap.htm",
+   "supports": "the Q3 FY12 print and the Q4 FY12 outlook"
+  },
+  "AT60": {
+   "published": "2012-10-04",
+   "filed": "accepted 2012-10-03 17:01 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Form 8-K of October 3, 2012 (accession 0001193125-12-414019)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312512414019/d420288d8k.htm",
+   "supports": "the plan to realign the workforce"
+  },
+  "AT61": {
+   "published": "2012-11-16",
+   "filed": "accepted 2012-11-15 16:17 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q4 and full-year FY12 results (8-K) (accession 0000006951-12-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695112000014/q412-8xk.htm",
+   "supports": "the Q4 FY12 print, the FY2012 figures and the Q1 FY13 outlook"
+  },
+  "AT62": {
+   "published": "2012-12-06",
+   "filed": "accepted 2012-12-05 16:36 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., FY2012 Form 10-K (accession 0000006951-12-000018)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695112000018/amat10282012-10kdoc.htm",
+   "supports": "the FY2012 history vintage; the business, industry and dividend sentences"
+  },
+  "AT63": {
+   "published": "2013-02-14",
+   "filed": "accepted 2013-02-13 16:09 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q1 FY13 results (8-K) (accession 0000006951-13-000003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695113000003/q113earnings8-k.htm",
+   "supports": "the Q1 FY13 print and the Q2 FY13 outlook"
+  },
+  "AT64": {
+   "published": "2013-05-17",
+   "filed": "accepted 2013-05-16 16:07 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q2 FY13 results (8-K) (accession 0000006951-13-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695113000014/q213form8-kxearnings.htm",
+   "supports": "the Q2 FY13 print; Q3 FY13 in words"
+  },
+  "AT65": {
+   "published": "2013-05-24",
+   "filed": "accepted 2013-05-23 16:10 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q2 FY13 Form 10-Q (accession 0000006951-13-000017)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695113000017/amat-form10xqq22013.htm",
+   "supports": "the dividend of $0.10 a quarter"
+  },
+  "AT66": {
+   "published": "2013-08-16",
+   "filed": "accepted 2013-08-15 16:08 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q3 FY13 results (8-K) (accession 0000006951-13-000028)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695113000028/q313form8-kxearnings.htm",
+   "supports": "the Q3 FY13 print and the Q4 FY13 outlook"
+  },
+  "AT67": {
+   "published": "2013-08-16",
+   "filed": "accepted 2013-08-15 21:30 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Form 8-K of August 15, 2013 (accession 0000006951-13-000030)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695113000030/form8-k.htm",
+   "supports": "the change of chief executive"
+  },
+  "AT68": {
+   "published": "2013-09-25",
+   "filed": "accepted 2013-09-24 16:59 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Form 8-K of September 24, 2013 (accession 0001193125-13-376458)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312513376458/d602269d8k.htm",
+   "supports": "the agreement to combine with Tokyo Electron"
+  },
+  "AT69": {
+   "published": "2013-11-15",
+   "filed": "accepted 2013-11-14 16:13 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q4 and full-year FY13 results (8-K) (accession 0000006951-13-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695113000040/q4138-kearningsrelease.htm",
+   "supports": "the Q4 FY13 print, the FY2013 figures and the Q1 FY14 outlook"
+  },
+  "AT70": {
+   "published": "2013-12-05",
+   "filed": "accepted 2013-12-04 16:26 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., FY2013 Form 10-K (accession 0000006951-13-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695113000044/amat10272013-10kdoc.htm",
+   "supports": "the FY2013 history vintage; the business, industry and dividend sentences"
+  },
+  "AT71": {
+   "published": "2013-12-13",
+   "filed": "accepted 2013-12-12 21:55 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Form 8-K of December 12, 2013 (accession 0001445305-13-003194)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000144530513003194/form8-k1213.htm",
+   "supports": "the second request on the combination with Tokyo Electron"
   }
  },
  "rule_t": {
@@ -1547,6 +1785,569 @@
    "exchange": "Nasdaq",
    "symbol": "AMAT",
    "pe_window_start": null
+  },
+  {
+   "published": "2010-12-10",
+   "sources": [
+    "AT45",
+    "AT6",
+    "AT8",
+    "AT10",
+    "AT11",
+    "AT18",
+    "AT25",
+    "AT36",
+    "AT43"
+   ],
+   "fy_label": "FY10",
+   "kind": "CYCLICAL",
+   "why": "'Applied is the world’s largest semiconductor fabrication equipment supplier based on revenue'. CYCLICAL on its own words: its business is usually not seasonal, but 'it is highly cyclical, based on capital equipment investment by major semiconductor, flat panel display, solar PV and other manufacturers'; 'Each of Applied’s businesses is subject to highly cyclical industry conditions'. 'The industries in which Applied operates are highly competitive and characterized by rapid technological change' (FY2010 10-K)",
+   "eps_normalized": {
+    "2001": 0.46,
+    "2002": 0.2,
+    "2003": 0.13,
+    "2004": 0.85,
+    "2005": 0.73,
+    "2006": 0.97,
+    "2007": 1.2,
+    "2008": 0.7,
+    "2010": 0.7
+   },
+   "eps_sources": {
+    "2001": "AT10",
+    "2002": "AT6",
+    "2003": "AT8",
+    "2004": "AT8",
+    "2005": "AT18",
+    "2006": "AT25",
+    "2007": "AT36",
+    "2008": "AT45",
+    "2009": "AT45",
+    "2010": "AT45"
+   },
+   "eps_excluded": {
+    "2009": "a loss: $(0.23) a diluted share (FY2009 10-K); with $155.8M of restructuring charges and $84.5M of investment impairments added back before tax it is still a loss, and the company's own $0.03 also leaves out stock compensation and amortization, so no P/E; excluded as the latest year, it stays a gap after; the Q4 FY10 release restates the company's figure, with stock compensation back in, to $(0.05), a loss too"
+   },
+   "revenue_usd_b": {
+    "2001": 7.343248,
+    "2002": 5.062312,
+    "2003": 4.477291,
+    "2004": 8.013053,
+    "2005": 6.991823,
+    "2006": 9.167,
+    "2007": 9.735,
+    "2008": 8.12924,
+    "2009": 5.013607,
+    "2010": 9.548667
+   },
+   "revenue_sources": {
+    "2001": "AT10",
+    "2002": "AT11",
+    "2003": "AT18",
+    "2004": "AT25",
+    "2005": "AT36",
+    "2006": "AT45",
+    "2007": "AT45",
+    "2008": "AT45",
+    "2009": "AT45",
+    "2010": "AT45"
+   },
+   "diluted_shares_m": {
+    "2001": 1694.658,
+    "2002": 1701.557,
+    "2003": 1691.644,
+    "2004": 1721.645,
+    "2005": 1657.493,
+    "2006": 1565.072,
+    "2007": 1427.002,
+    "2008": 1374.507,
+    "2009": 1333.091,
+    "2010": 1348.804
+   },
+   "shares_sources": {
+    "2001": "AT10",
+    "2002": "AT6",
+    "2003": "AT8",
+    "2004": "AT8",
+    "2005": "AT18",
+    "2006": "AT25",
+    "2007": "AT36",
+    "2008": "AT45",
+    "2009": "AT45",
+    "2010": "AT45"
+   },
+   "fiscal_year_ends": {
+    "2010": "2010-10-31"
+   },
+   "normalization": "diluted EPS, each year from the latest filing that reports it: FY01 $0.46 (FY2005 10-K), FY02 $0.20 (Q4 FY03 release), FY03 $0.13 (Q4 FY04 release), FY04 $0.85 (Q4 FY04 release), FY05 $0.73 (FY2007 10-K), FY06 $0.97 (FY2008 10-K), FY07 $1.20 (FY2009 10-K), FY08 $0.70 (FY2010 10-K), FY10 $0.70 (FY2010 10-K); FY02, FY03, FY04 are the company's 'ongoing' figures without the special items it lists (GAAP FY02 $0.16; FY03 $(0.09), a loss; FY04 $0.78), the other years GAAP; FY2001 is before the $(0.16) effect of an accounting change; from FY06 the company's own figures also leave out the amortization of purchased intangible assets, so they are not used",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 14.49,
+   "prev_fy_op_margin_note": "FY10 income from operations $1,383.7M / net sales $9,548.7M (FY2010 10-K)",
+   "prev_fy_pretax_margin": 14.53,
+   "prev_fy_pretax_margin_note": "FY10 income before income taxes $1,387.0M / net sales $9,548.7M (FY2010 10-K)",
+   "prev_fy_gross_margin": 38.91,
+   "prev_fy_sales_growth": 90.5,
+   "tax_rate": 0.3238,
+   "tax_note": "FY10 income taxes $449.1M / pre-tax $1,387.0M (FY2010 10-K)",
+   "fcf_b": 1.5538,
+   "fcf_label": "FY10",
+   "fcf_note": "cash provided by operating activities $1,722.9M less capital expenditures $169.1M",
+   "dividend_annual": 0.28,
+   "dividend_note": "$0.07 a quarter: 'During fiscal 2010, Applied’s Board of Directors declared three quarterly cash dividends in the amount of $0.07 per share each and one quarterly cash dividend in the amount of $0.06 per share' (FY2010 10-K)",
+   "cash_return_text": "a dividend of $0.07 a quarter ('Applied currently anticipates that it will continue to pay cash dividends on a quarterly basis in the future', FY2010 10-K); on share repurchases: 'On March 8, 2010, Applied’s Board of Directors approved a new stock repurchase program authorizing up to $2.0 billion in repurchases over the next three years ending in March 2013' (FY2010 10-K)",
+   "business_line": "equipment, services and software to make semiconductor chips, flat panel displays and solar cells",
+   "groups": [
+    [
+     "Silicon Systems Group",
+     5.304028,
+     170.6
+    ],
+    [
+     "Applied Global Services",
+     1.864938,
+     33.5
+    ],
+    [
+     "Energy and Environmental Solutions",
+     1.480703,
+     28.2
+    ],
+    [
+     "Display",
+     0.898998,
+     79.2
+    ]
+   ],
+   "groups_basis": "FY10 net sales by segment (FY2010 10-K)",
+   "company": "Applied Materials, Inc.",
+   "exchange": "Nasdaq",
+   "symbol": "AMAT",
+   "pe_window_start": null
+  },
+  {
+   "published": "2011-12-07",
+   "sources": [
+    "AT54",
+    "AT6",
+    "AT8",
+    "AT11",
+    "AT18",
+    "AT25",
+    "AT36",
+    "AT43",
+    "AT45"
+   ],
+   "fy_label": "FY11",
+   "kind": "CYCLICAL",
+   "why": "'Applied is the world’s largest semiconductor fabrication equipment supplier based on revenue'. CYCLICAL on its own words: its business is usually not seasonal, but 'it is highly cyclical, based on capital equipment investment by major semiconductor, flat panel display, solar PV and other manufacturers'; 'Each of Applied’s businesses is subject to highly cyclical industry conditions'. 'The industries in which Applied operates are highly competitive and characterized by rapid technological change' (FY2011 10-K)",
+   "eps_normalized": {
+    "2002": 0.2,
+    "2003": 0.13,
+    "2004": 0.85,
+    "2005": 0.73,
+    "2006": 0.97,
+    "2007": 1.2,
+    "2008": 0.7,
+    "2010": 0.7,
+    "2011": 1.45
+   },
+   "eps_sources": {
+    "2002": "AT6",
+    "2003": "AT8",
+    "2004": "AT8",
+    "2005": "AT18",
+    "2006": "AT25",
+    "2007": "AT36",
+    "2008": "AT45",
+    "2009": "AT54",
+    "2010": "AT54",
+    "2011": "AT54"
+   },
+   "eps_excluded": {
+    "2009": "a loss: $(0.23) a diluted share (FY2009 10-K); with $155.8M of restructuring charges and $84.5M of investment impairments added back before tax it is still a loss, and the company's own $0.03 also leaves out stock compensation and amortization, so no P/E; excluded as the latest year, it stays a gap after; the Q4 FY10 release restates the company's figure, with stock compensation back in, to $(0.05), a loss too"
+   },
+   "revenue_usd_b": {
+    "2002": 5.062312,
+    "2003": 4.477291,
+    "2004": 8.013053,
+    "2005": 6.991823,
+    "2006": 9.167,
+    "2007": 9.735,
+    "2008": 8.129,
+    "2009": 5.014,
+    "2010": 9.549,
+    "2011": 10.517
+   },
+   "revenue_sources": {
+    "2002": "AT11",
+    "2003": "AT18",
+    "2004": "AT25",
+    "2005": "AT36",
+    "2006": "AT45",
+    "2007": "AT54",
+    "2008": "AT54",
+    "2009": "AT54",
+    "2010": "AT54",
+    "2011": "AT54"
+   },
+   "diluted_shares_m": {
+    "2002": 1701.557,
+    "2003": 1691.644,
+    "2004": 1721.645,
+    "2005": 1657.493,
+    "2006": 1565.072,
+    "2007": 1427.002,
+    "2008": 1374.507,
+    "2009": 1333.0,
+    "2010": 1349.0,
+    "2011": 1330.0
+   },
+   "shares_sources": {
+    "2002": "AT6",
+    "2003": "AT8",
+    "2004": "AT8",
+    "2005": "AT18",
+    "2006": "AT25",
+    "2007": "AT36",
+    "2008": "AT45",
+    "2009": "AT54",
+    "2010": "AT54",
+    "2011": "AT54"
+   },
+   "fiscal_year_ends": {
+    "2011": "2011-10-30"
+   },
+   "normalization": "diluted EPS, each year from the latest filing that reports it: FY02 $0.20 (Q4 FY03 release), FY03 $0.13 (Q4 FY04 release), FY04 $0.85 (Q4 FY04 release), FY05 $0.73 (FY2007 10-K), FY06 $0.97 (FY2008 10-K), FY07 $1.20 (FY2009 10-K), FY08 $0.70 (FY2010 10-K), FY10 $0.70 (FY2011 10-K), FY11 $1.45 (FY2011 10-K); FY02, FY03, FY04 are the company's 'ongoing' figures without the special items it lists (GAAP FY02 $0.16; FY03 $(0.09), a loss; FY04 $0.78), the other years GAAP; from FY06 the company's own figures also leave out the amortization of purchased intangible assets, so they are not used",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 22.8,
+   "prev_fy_op_margin_note": "FY11 income from operations $2,398M / net sales $10,517M (FY2011 10-K)",
+   "prev_fy_pretax_margin": 22.61,
+   "prev_fy_pretax_margin_note": "FY11 income before income taxes $2,378M / net sales $10,517M (FY2011 10-K)",
+   "prev_fy_gross_margin": 41.46,
+   "prev_fy_sales_growth": 10.1,
+   "tax_rate": 0.1901,
+   "tax_note": "FY11 income taxes $452M / pre-tax $2,378M (FY2011 10-K)",
+   "fcf_b": 2.217,
+   "fcf_label": "FY11",
+   "fcf_note": "cash provided by operating activities $2,426M less capital expenditures $209M",
+   "dividend_annual": 0.32,
+   "dividend_note": "$0.08 a quarter, declared on March 8, June 6 and September 13, 2011 (FY2011 10-K)",
+   "cash_return_text": "a dividend of $0.08 a quarter ('Applied currently anticipates that it will continue to pay cash dividends on a quarterly basis in the future', FY2011 10-K); on share repurchases: 'On March 8, 2010, Applied’s Board of Directors approved a new stock repurchase program authorizing up to $2.0 billion in repurchases over the next three years ending in March 2013' (FY2011 10-K)",
+   "business_line": "equipment, services and software to make semiconductor chips, flat panel displays and solar cells",
+   "groups": [
+    [
+     "Silicon Systems Group",
+     5.415,
+     2.1
+    ],
+    [
+     "Applied Global Services",
+     2.413,
+     29.4
+    ],
+    [
+     "Energy and Environmental Solutions",
+     1.99,
+     34.4
+    ],
+    [
+     "Display",
+     0.699,
+     -22.2
+    ]
+   ],
+   "groups_basis": "FY11 net sales by segment (FY2011 10-K)",
+   "company": "Applied Materials, Inc.",
+   "exchange": "Nasdaq",
+   "symbol": "AMAT",
+   "pe_window_start": null,
+   "theme_reads": {
+    "CLOUD": "is not read as Applied's: the FY2011 10-K does not contain the word"
+   }
+  },
+  {
+   "published": "2012-12-06",
+   "sources": [
+    "AT62",
+    "AT8",
+    "AT18",
+    "AT25",
+    "AT36",
+    "AT43",
+    "AT45",
+    "AT54",
+    "AT61"
+   ],
+   "fy_label": "FY12",
+   "kind": "CYCLICAL",
+   "why": "'Applied is one of the world’s largest semiconductor fabrication equipment suppliers based on revenue'. CYCLICAL on its own words: its business is usually not seasonal, but 'it is highly cyclical, based on capital equipment investment by major semiconductor, flat panel display, solar PV and other manufacturers'; 'Each of Applied’s businesses is subject to highly cyclical industry conditions'. 'The industries in which Applied operates are highly competitive and characterized by rapid technological change' (FY2012 10-K)",
+   "eps_normalized": {
+    "2003": 0.13,
+    "2004": 0.85,
+    "2005": 0.73,
+    "2006": 0.97,
+    "2007": 1.2,
+    "2008": 0.7,
+    "2010": 0.7,
+    "2011": 1.45
+   },
+   "eps_sources": {
+    "2003": "AT8",
+    "2004": "AT8",
+    "2005": "AT18",
+    "2006": "AT25",
+    "2007": "AT36",
+    "2008": "AT45",
+    "2009": "AT54",
+    "2010": "AT62",
+    "2011": "AT62",
+    "2012": "AT62"
+   },
+   "eps_excluded": {
+    "2009": "a loss: $(0.23) a diluted share (FY2009 10-K); with $155.8M of restructuring charges and $84.5M of investment impairments added back before tax it is still a loss, and the company's own $0.03 also leaves out stock compensation and amortization, so no P/E; excluded as the latest year, it stays a gap after; the Q4 FY10 release restates the company's figure, with stock compensation back in, to $(0.05), a loss too",
+    "2012": "distorted by one-off charges: $0.09 a diluted share as reported, about $0.54 without the items the Q4 FY12 release lists ($81M acquisition integration and deal costs, $421M impairment of goodwill, $168M restructuring charges and asset impairments, $17M impairment of strategic investments; less $22M of tax credits and settlements), after tax, so under half; the company's own $0.75 also leaves out the amortization of purchased intangible assets, so no figure stands in; excluded as the latest year, it stays a gap after"
+   },
+   "revenue_usd_b": {
+    "2003": 4.477291,
+    "2004": 8.013053,
+    "2005": 6.991823,
+    "2006": 9.167,
+    "2007": 9.735,
+    "2008": 8.129,
+    "2009": 5.014,
+    "2010": 9.549,
+    "2011": 10.517,
+    "2012": 8.719
+   },
+   "revenue_sources": {
+    "2003": "AT18",
+    "2004": "AT25",
+    "2005": "AT36",
+    "2006": "AT45",
+    "2007": "AT54",
+    "2008": "AT62",
+    "2009": "AT62",
+    "2010": "AT62",
+    "2011": "AT62",
+    "2012": "AT62"
+   },
+   "diluted_shares_m": {
+    "2003": 1691.644,
+    "2004": 1721.645,
+    "2005": 1657.493,
+    "2006": 1565.072,
+    "2007": 1427.002,
+    "2008": 1374.507,
+    "2009": 1333.0,
+    "2010": 1349.0,
+    "2011": 1330.0,
+    "2012": 1277.0
+   },
+   "shares_sources": {
+    "2003": "AT8",
+    "2004": "AT8",
+    "2005": "AT18",
+    "2006": "AT25",
+    "2007": "AT36",
+    "2008": "AT45",
+    "2009": "AT54",
+    "2010": "AT62",
+    "2011": "AT62",
+    "2012": "AT62"
+   },
+   "fiscal_year_ends": {
+    "2012": "2012-10-28"
+   },
+   "normalization": "diluted EPS, each year from the latest filing that reports it: FY03 $0.13 (Q4 FY04 release), FY04 $0.85 (Q4 FY04 release), FY05 $0.73 (FY2007 10-K), FY06 $0.97 (FY2008 10-K), FY07 $1.20 (FY2009 10-K), FY08 $0.70 (FY2010 10-K), FY10 $0.70 (FY2012 10-K), FY11 $1.45 (FY2012 10-K); FY03, FY04 are the company's 'ongoing' figures without the special items it lists (GAAP FY03 $(0.09), a loss; FY04 $0.78), the other years GAAP; from FY06 the company's own figures also leave out the amortization of purchased intangible assets, so they are not used",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 4.71,
+   "prev_fy_op_margin_note": "FY12 income from operations $411M / net sales $8,719M (FY2012 10-K)",
+   "prev_fy_pretax_margin": 3.62,
+   "prev_fy_pretax_margin_note": "FY12 income before income taxes $316M / net sales $8,719M (FY2012 10-K)",
+   "prev_fy_gross_margin": 38.0,
+   "prev_fy_sales_growth": -17.1,
+   "tax_rate": 0.6551,
+   "tax_note": "FY12 income taxes $207M / pre-tax $316M (FY2012 10-K)",
+   "fcf_b": 1.689,
+   "fcf_label": "FY12",
+   "fcf_note": "cash provided by operating activities $1,851M less capital expenditures $162M",
+   "dividend_annual": 0.36,
+   "dividend_note": "$0.09 a quarter: 'During fiscal 2012, Applied’s Board of Directors declared three quarterly cash dividends in the amount of $0.09 per share each and one quarterly cash dividend in the amount of $0.08 per share' (FY2012 10-K)",
+   "cash_return_text": "a dividend of $0.09 a quarter ('Applied currently anticipates that it will continue to pay cash dividends on a quarterly basis in the future', FY2012 10-K); on share repurchases: 'On March 5, 2012, Applied's Board of Directors approved a new stock repurchase program authorizing up to $3.0 billion in repurchases over the next three years ending in March 2015'; 'At October 28, 2012, $1.8 billion remains available for future stock repurchases under the new repurchase program' (FY2012 10-K)",
+   "business_line": "equipment, services and software to make semiconductor chips, flat panel displays and solar cells",
+   "groups": [
+    [
+     "Silicon Systems Group",
+     5.536,
+     2.2
+    ],
+    [
+     "Applied Global Services",
+     2.285,
+     -5.3
+    ],
+    [
+     "Display",
+     0.473,
+     -32.3
+    ],
+    [
+     "Energy and Environmental Solutions",
+     0.425,
+     -78.6
+    ]
+   ],
+   "groups_basis": "FY12 net sales by segment (FY2012 10-K)",
+   "company": "Applied Materials, Inc.",
+   "exchange": "Nasdaq",
+   "symbol": "AMAT",
+   "pe_window_start": null,
+   "theme_reads": {
+    "CLOUD": "is not read as Applied's: in a list of risks the FY2012 10-K names 'the adoption of cloud-based memory storage particularly for mobility products, and the associated inhibiting effect on NAND bit growth rates', a matter of how much memory its customers sell, and nothing in it displaces the equipment that Applied makes; it also names the cloud as a source of demand ('Mobility, connectivity and cloud computing trends drove the semiconductor industry spending')"
+   }
+  },
+  {
+   "published": "2013-12-05",
+   "sources": [
+    "AT70",
+    "AT8",
+    "AT18",
+    "AT25",
+    "AT36",
+    "AT43",
+    "AT45",
+    "AT54",
+    "AT61",
+    "AT62",
+    "AT69"
+   ],
+   "fy_label": "FY13",
+   "kind": "CYCLICAL",
+   "why": "Applied 'provides manufacturing equipment, services and software to the global semiconductor, flat panel display, solar photovoltaic (PV) and related industries'. CYCLICAL on its own words: its business is usually not seasonal, but 'it is highly cyclical, based on capital equipment investment by major semiconductor, flat panel display, solar PV and other manufacturers'; 'Each of Applied’s businesses is subject to highly cyclical industry conditions'. 'The industries in which Applied operates are highly competitive and characterized by rapid technological change' (FY2013 10-K)",
+   "eps_normalized": {
+    "2004": 0.85,
+    "2005": 0.73,
+    "2006": 0.97,
+    "2007": 1.2,
+    "2008": 0.7,
+    "2010": 0.7,
+    "2011": 1.45
+   },
+   "eps_sources": {
+    "2004": "AT8",
+    "2005": "AT18",
+    "2006": "AT25",
+    "2007": "AT36",
+    "2008": "AT45",
+    "2009": "AT54",
+    "2010": "AT62",
+    "2011": "AT70",
+    "2012": "AT70",
+    "2013": "AT70"
+   },
+   "eps_excluded": {
+    "2009": "a loss: $(0.23) a diluted share (FY2009 10-K); with $155.8M of restructuring charges and $84.5M of investment impairments added back before tax it is still a loss, and the company's own $0.03 also leaves out stock compensation and amortization, so no P/E; excluded as the latest year, it stays a gap after; the Q4 FY10 release restates the company's figure, with stock compensation back in, to $(0.05), a loss too",
+    "2012": "distorted by one-off charges: $0.09 a diluted share as reported, about $0.54 without the items the Q4 FY12 release lists ($81M acquisition integration and deal costs, $421M impairment of goodwill, $168M restructuring charges and asset impairments, $17M impairment of strategic investments; less $22M of tax credits and settlements), after tax, so under half; the company's own $0.75 also leaves out the amortization of purchased intangible assets, so no figure stands in; excluded as the latest year, it stays a gap after",
+    "2013": "distorted by one-off charges: $0.21 a diluted share as reported, about $0.45 without the items the Q4 FY13 release lists ($278M impairment of goodwill and intangible assets, $38M acquisition integration and deal costs, $24M certain items associated with announced business combination, $63M restructuring charges and asset impairments, $1M impairment (gain on sale) of strategic investments; less a $4M gain on sale of facility and $37M of tax credits and settlements), after tax, so under half; the company's own $0.59 also leaves out the amortization of purchased intangible assets, so no figure stands in; excluded as the latest year, it stays a gap after"
+   },
+   "revenue_usd_b": {
+    "2004": 8.013053,
+    "2005": 6.991823,
+    "2006": 9.167,
+    "2007": 9.735,
+    "2008": 8.129,
+    "2009": 5.014,
+    "2010": 9.549,
+    "2011": 10.517,
+    "2012": 8.719,
+    "2013": 7.509
+   },
+   "revenue_sources": {
+    "2004": "AT25",
+    "2005": "AT36",
+    "2006": "AT45",
+    "2007": "AT54",
+    "2008": "AT62",
+    "2009": "AT70",
+    "2010": "AT70",
+    "2011": "AT70",
+    "2012": "AT70",
+    "2013": "AT70"
+   },
+   "diluted_shares_m": {
+    "2004": 1721.645,
+    "2005": 1657.493,
+    "2006": 1565.072,
+    "2007": 1427.002,
+    "2008": 1374.507,
+    "2009": 1333.0,
+    "2010": 1349.0,
+    "2011": 1330.0,
+    "2012": 1277.0,
+    "2013": 1219.0
+   },
+   "shares_sources": {
+    "2004": "AT8",
+    "2005": "AT18",
+    "2006": "AT25",
+    "2007": "AT36",
+    "2008": "AT45",
+    "2009": "AT54",
+    "2010": "AT62",
+    "2011": "AT70",
+    "2012": "AT70",
+    "2013": "AT70"
+   },
+   "fiscal_year_ends": {
+    "2013": "2013-10-27"
+   },
+   "normalization": "diluted EPS, each year from the latest filing that reports it: FY04 $0.85 (Q4 FY04 release), FY05 $0.73 (FY2007 10-K), FY06 $0.97 (FY2008 10-K), FY07 $1.20 (FY2009 10-K), FY08 $0.70 (FY2010 10-K), FY10 $0.70 (FY2012 10-K), FY11 $1.45 (FY2013 10-K); FY04 is the company's 'ongoing' figure without the special items it lists (GAAP FY04 $0.78), the other years GAAP; from FY06 the company's own figures also leave out the amortization of purchased intangible assets, so they are not used",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 5.75,
+   "prev_fy_op_margin_note": "FY13 income from operations $432M / net sales $7,509M (FY2013 10-K)",
+   "prev_fy_pretax_margin": 4.66,
+   "prev_fy_pretax_margin_note": "FY13 income before income taxes $350M / net sales $7,509M (FY2013 10-K)",
+   "prev_fy_gross_margin": 39.83,
+   "prev_fy_sales_growth": -13.9,
+   "tax_rate": 0.2686,
+   "tax_note": "FY13 income taxes $94M / pre-tax $350M (FY2013 10-K)",
+   "fcf_b": 0.426,
+   "fcf_label": "FY13",
+   "fcf_note": "cash provided by operating activities $623M less capital expenditures $197M",
+   "dividend_annual": 0.4,
+   "dividend_note": "$0.10 a quarter: 'During fiscal 2013, Applied’s Board of Directors declared three quarterly cash dividends of $0.10 per share each and one quarterly cash dividend of $0.09 per share' (FY2013 10-K)",
+   "cash_return_text": "a dividend of $0.10 a quarter ('Applied currently anticipates that it will continue to pay cash dividends on a quarterly basis in the future', FY2013 10-K); on share repurchases: 'On March 5, 2012, Applied's Board of Directors approved a new stock repurchase program authorizing up to $3.0 billion in repurchases over the next three years ending in March 2015'; 'At October 27, 2013, $1.6 billion remains available for future stock repurchases under this repurchase program' (FY2013 10-K)",
+   "business_line": "equipment, services and software to make semiconductor chips, flat panel displays and solar cells",
+   "groups": [
+    [
+     "Silicon Systems Group",
+     4.775,
+     -13.7
+    ],
+    [
+     "Applied Global Services",
+     2.023,
+     -11.5
+    ],
+    [
+     "Display",
+     0.538,
+     13.7
+    ],
+    [
+     "Energy and Environmental Solutions",
+     0.173,
+     -59.3
+    ]
+   ],
+   "groups_basis": "FY13 net sales by segment (FY2013 10-K)",
+   "company": "Applied Materials, Inc.",
+   "exchange": "Nasdaq",
+   "symbol": "AMAT",
+   "pe_window_start": null,
+   "theme_reads": {
+    "CLOUD": "is not read as Applied's: in a list of risks the FY2013 10-K names 'the adoption of cloud-based memory storage particularly for mobility products, and the associated inhibiting effect on NAND bit growth rates', a matter of how much memory its customers sell, and nothing in it displaces the equipment that Applied makes"
+   }
   }
  ],
  "prints": [
@@ -2112,6 +2913,920 @@
     "tax_note": "FY09 income taxes $(180.5)M / pre-tax $(485.8)M (a benefit on a loss)",
     "excluded_note": "a loss: $(0.23) a diluted share as reported; with $155.8M of restructuring charges and $84.5M of investment impairments added back before tax it is still a loss, and the company's own $0.03 also leaves out stock compensation and amortization, so no P/E; excluded as the latest year, it stays a gap after"
    }
+  },
+  {
+   "quarter": "Q1 FY10",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-02-18",
+   "source": "AT38",
+   "release": "Feb 17",
+   "release_time": "after the close on Feb 17: 8-K accepted 2010-02-17 16:05 ET; public before the open of the next trading day",
+   "period_end": "2010-01-31",
+   "raw": {
+    "sales_k": 1848902,
+    "sales_prior_k": 1333396,
+    "sales_prev_q_k": 1526394,
+    "gross_profit_k": 711184,
+    "gross_profit_prior_k": 391576,
+    "op_income_k": 116343,
+    "op_income_prior_k": -196092,
+    "rd_k": 269003,
+    "rd_prior_k": 229540,
+    "sga_k": 221994,
+    "sga_prior_k": 225356,
+    "inventory_k": 1664269,
+    "inventory_prior_k": 2131092
+   },
+   "extra_sources": [
+    "AT27",
+    "AT33"
+   ],
+   "sales_b": 1.8489,
+   "sales_pct": 38.7,
+   "seq_pct": 21.1,
+   "gross_margin": 38.47,
+   "gross_margin_bp": 909.8,
+   "op_margin": 6.29,
+   "op_margin_bp": 2099.9,
+   "opex_pct": 7.9,
+   "opex_gap_pp": -30.7,
+   "inventory_b": 1.6643,
+   "inventory_pct": -21.9,
+   "inventory_gap_pp": -60.6,
+   "inventory_note": "inventories $1,664.3M against $2,131.1M a year earlier",
+   "eps_q": 0.06,
+   "eps_q_prior": -0.1,
+   "eps_note": "diluted EPS $0.06 under U.S. GAAP against $(0.10) a year earlier (the company's non-GAAP $0.13 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin after $103.8M of restructuring and asset impairment charges; the year-ago one after $132.8M of restructuring and asset impairment charges",
+   "sales_note": "$1,848.9M against $1,333.4M a year earlier and $1,526.4M the quarter before; the quarter has 14 weeks, the year-ago one 13",
+   "diluted_shares_m": 1349.567,
+   "cash_text": "cash and investments of $3,200.3M ($1,046.1M of it long-term)",
+   "debt_note": "debt $212.9M",
+   "activity_note": "new orders $1.97B against $1.47B the quarter before; the release gives no backlog",
+   "next_print": "Q2 FY10 print (the quarter ends in late April or early May)",
+   "outlook": "Applied enters its second quarter with considerable momentum, and we are off to an excellent start for the year."
+  },
+  {
+   "quarter": "Q2 FY10",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-05-20",
+   "source": "AT40",
+   "release": "May 19",
+   "release_time": "after the close on May 19: 8-K accepted 2010-05-19 16:05 ET; public before the open of the next trading day",
+   "period_end": "2010-05-02",
+   "raw": {
+    "sales_k": 2295540,
+    "sales_prior_k": 1020077,
+    "sales_prev_q_k": 1848902,
+    "gross_profit_k": 926892,
+    "gross_profit_prior_k": 155519,
+    "op_income_k": 385797,
+    "op_income_prior_k": -293283,
+    "rd_k": 305928,
+    "rd_prior_k": 236335,
+    "sga_k": 226199,
+    "sga_prior_k": 185758,
+    "inventory_k": 1690445,
+    "inventory_prior_k": 1901024
+   },
+   "extra_sources": [
+    "AT29",
+    "AT38"
+   ],
+   "sales_b": 2.2955,
+   "sales_pct": 125.0,
+   "seq_pct": 24.2,
+   "gross_margin": 40.38,
+   "gross_margin_bp": 2513.2,
+   "op_margin": 16.81,
+   "op_margin_bp": 4555.7,
+   "opex_pct": 26.1,
+   "opex_gap_pp": -99.0,
+   "inventory_b": 1.6904,
+   "inventory_pct": -11.1,
+   "inventory_gap_pp": -136.1,
+   "inventory_note": "inventories $1,690.4M against $1,901.0M a year earlier",
+   "eps_q": 0.2,
+   "eps_q_prior": -0.19,
+   "eps_note": "diluted EPS $0.20 under U.S. GAAP against $(0.19) a year earlier (the company's non-GAAP $0.22 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin after $9.0M of restructuring and asset impairment charges; the year-ago one after $26.7M of restructuring and asset impairment charges; the cost of sales takes in 'an $83 million inventory charge related to thin film solar manufacturing equipment'",
+   "sales_note": "$2,295.5M against $1,020.1M a year earlier and $1,848.9M the quarter before",
+   "diluted_shares_m": 1352.436,
+   "cash_text": "cash and investments of $3,565.1M ($1,230.2M of it long-term)",
+   "debt_note": "debt $206.7M",
+   "activity_note": "new orders $2.53B against $1.97B the quarter before; backlog $2.99B",
+   "next_print": "Q3 FY10 print (the quarter ends in late July or early August)",
+   "outlook": "Global demand for computing and consumer electronics is giving our customers the confidence to make significant capacity additions"
+  },
+  {
+   "quarter": "Q3 FY10",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-08-19",
+   "source": "AT42",
+   "release": "Aug 18",
+   "release_time": "after the close on Aug 18: 8-K accepted 2010-08-18 16:06 ET; public before the open of the next trading day",
+   "period_end": "2010-08-01",
+   "raw": {
+    "sales_k": 2517790,
+    "sales_prior_k": 1133740,
+    "sales_prev_q_k": 2295540,
+    "gross_profit_k": 860128,
+    "gross_profit_prior_k": 324874,
+    "op_income_k": 182651,
+    "op_income_prior_k": -77183,
+    "rd_k": 290398,
+    "rd_prior_k": 234052,
+    "sga_k": 251748,
+    "sga_prior_k": 168005,
+    "inventory_k": 1590052,
+    "inventory_prior_k": 1748507
+   },
+   "extra_sources": [
+    "AT31",
+    "AT40"
+   ],
+   "sales_b": 2.5178,
+   "sales_pct": 122.1,
+   "seq_pct": 9.7,
+   "gross_margin": 34.16,
+   "gross_margin_bp": 550.7,
+   "op_margin": 7.25,
+   "op_margin_bp": 1406.2,
+   "opex_pct": 34.8,
+   "opex_gap_pp": -87.2,
+   "inventory_b": 1.5901,
+   "inventory_pct": -9.1,
+   "inventory_gap_pp": -131.1,
+   "inventory_note": "inventories $1,590.1M against $1,748.5M a year earlier",
+   "eps_q": 0.09,
+   "eps_q_prior": -0.04,
+   "eps_note": "diluted EPS $0.09 under U.S. GAAP against $(0.04) a year earlier (the company's non-GAAP $0.17 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin after $135.3M of restructuring and asset impairment charges; the cost of sales takes in 'inventory-related charges of approximately $250 million' of the restructured solar business",
+   "sales_note": "$2,517.8M against $1,133.7M a year earlier and $2,295.5M the quarter before",
+   "diluted_shares_m": 1348.808,
+   "cash_text": "cash and investments of $3,627.7M ($1,279.5M of it long-term)",
+   "debt_note": "debt $206.3M",
+   "activity_note": "new orders $2.73B against $2.53B the quarter before; backlog $3.13B against $2.99B",
+   "next_print": "Q4 FY10 print (the quarter ends in late October)",
+   "outlook": "During the quarter, we took actions that focus our Energy and Environmental Solutions segment on our most promising opportunities in solar and advanced energy"
+  },
+  {
+   "quarter": "Q4 FY10",
+   "fy": 2010,
+   "q": 4,
+   "published": "2010-11-18",
+   "source": "AT43",
+   "release": "Nov 17",
+   "release_time": "after the close on Nov 17: 8-K accepted 2010-11-17 16:06 ET; public before the open of the next trading day",
+   "period_end": "2010-10-31",
+   "raw": {
+    "sales_k": 2886435,
+    "sales_prior_k": 1526394,
+    "sales_prev_q_k": 2517790,
+    "gross_profit_k": 1216798,
+    "gross_profit_prior_k": 558836,
+    "op_income_k": 698917,
+    "op_income_prior_k": 172942,
+    "rd_k": 278192,
+    "rd_prior_k": 234188,
+    "sga_k": 241907,
+    "sga_prior_k": 155399,
+    "inventory_k": 1547378,
+    "inventory_prior_k": 1627457
+   },
+   "extra_sources": [
+    "AT33",
+    "AT42"
+   ],
+   "sales_b": 2.8864,
+   "sales_pct": 89.1,
+   "seq_pct": 14.6,
+   "gross_margin": 42.16,
+   "gross_margin_bp": 554.4,
+   "op_margin": 24.21,
+   "op_margin_bp": 1288.4,
+   "opex_pct": 33.5,
+   "opex_gap_pp": -55.6,
+   "inventory_b": 1.5474,
+   "inventory_pct": -4.9,
+   "inventory_gap_pp": -94.0,
+   "inventory_note": "inventories $1,547.4M against $1,627.5M a year earlier",
+   "eps_q": 0.35,
+   "eps_q_prior": 0.1,
+   "eps_note": "diluted EPS $0.35 under U.S. GAAP against $0.10 a year earlier (the company's non-GAAP $0.36 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin after a $2.2M restructuring credit; the year-ago one after a $3.7M restructuring credit",
+   "sales_note": "$2,886.4M against $1,526.4M a year earlier and $2,517.8M the quarter before",
+   "diluted_shares_m": 1339.881,
+   "cash_text": "cash and investments of $3,891.9M ($1,307.3M of it long-term)",
+   "debt_note": "debt $205.5M",
+   "activity_note": "new orders $3.03B against $2.73B the quarter before; backlog $3.24B against $3.13B",
+   "next_print": "Q1 FY11 print (the quarter ends in late January)",
+   "outlook": "We are seeing strong momentum in our business as we enter 2011, fueled by accelerated innovation and market share gains.",
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 0.7,
+    "revenue_usd_b": 9.548667,
+    "diluted_shares_m": 1348.804,
+    "normalization_note": "FY10 GAAP $0.70 (Q4 FY10 release)",
+    "op_margin": 14.49,
+    "op_margin_note": "FY10 income from operations $1,383.7M / net sales $9,548.7M (Q4 FY10 release)",
+    "pretax_margin": 14.53,
+    "pretax_margin_note": "FY10 income before income taxes $1,387.0M / net sales $9,548.7M (Q4 FY10 release)",
+    "gross_margin": 38.91,
+    "sales_growth": 90.5,
+    "tax_rate": 0.3238,
+    "tax_note": "FY10 income taxes $449.1M / pre-tax $1,387.0M"
+   }
+  },
+  {
+   "quarter": "Q1 FY11",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-02-25",
+   "source": "AT46",
+   "release": "Feb 24",
+   "release_time": "after the close on Feb 24: 8-K accepted 2011-02-24 16:05 ET; public before the open of the next trading day",
+   "period_end": "2011-01-30",
+   "raw": {
+    "sales_k": 2686000,
+    "sales_prior_k": 1849000,
+    "sales_prev_q_k": 2886435,
+    "gross_profit_k": 1136000,
+    "gross_profit_prior_k": 711000,
+    "op_income_k": 674000,
+    "op_income_prior_k": 116000,
+    "rd_k": 270000,
+    "rd_prior_k": 269000,
+    "sga_k": 221000,
+    "sga_prior_k": 222000,
+    "inventory_k": 1647000,
+    "inventory_prior_k": 1664269
+   },
+   "extra_sources": [
+    "AT38",
+    "AT43"
+   ],
+   "sales_b": 2.686,
+   "sales_pct": 45.3,
+   "seq_pct": -6.9,
+   "gross_margin": 42.29,
+   "gross_margin_bp": 384.0,
+   "op_margin": 25.09,
+   "op_margin_bp": 1881.9,
+   "opex_pct": 0.0,
+   "opex_gap_pp": -45.3,
+   "inventory_b": 1.647,
+   "inventory_pct": -1.0,
+   "inventory_gap_pp": -46.3,
+   "inventory_note": "inventories $1,647M against $1,664.3M a year earlier",
+   "eps_q": 0.38,
+   "eps_q_prior": 0.06,
+   "eps_note": "diluted EPS $0.38 under U.S. GAAP against $0.06 a year earlier (the company's non-GAAP $0.36 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin after a $29M restructuring credit; the year-ago one after $104M of restructuring and asset impairment charges",
+   "sales_note": "$2,686M against $1,849M a year earlier and $2,886.4M the quarter before; the quarter has 13 weeks, the year-ago one 14",
+   "diluted_shares_m": 1335.0,
+   "cash_text": "cash and investments of $4,097M ($1,351M of it long-term)",
+   "debt_note": "debt $205M",
+   "activity_note": "new orders $2.97B against $3.03B the quarter before; backlog $3.54B against $3.24B",
+   "next_print": "Q2 FY11 print (the quarter ends in late April or early May)",
+   "outlook": "Applied’s solid first quarter was driven by continued strength in semiconductor systems and record profitability in solar"
+  },
+  {
+   "quarter": "Q2 FY11",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-05-25",
+   "source": "AT48",
+   "release": "May 24",
+   "release_time": "after the close on May 24: 8-K accepted 2011-05-24 16:05 ET; public before the open of the next trading day",
+   "period_end": "2011-05-01",
+   "raw": {
+    "sales_k": 2862000,
+    "sales_prior_k": 2296000,
+    "sales_prev_q_k": 2686000,
+    "gross_profit_k": 1189000,
+    "gross_profit_prior_k": 927000,
+    "op_income_k": 677000,
+    "op_income_prior_k": 386000,
+    "rd_k": 297000,
+    "rd_prior_k": 306000,
+    "sga_k": 219000,
+    "sga_prior_k": 226000,
+    "inventory_k": 1794000,
+    "inventory_prior_k": 1690445
+   },
+   "extra_sources": [
+    "AT40",
+    "AT46"
+   ],
+   "sales_b": 2.862,
+   "sales_pct": 24.7,
+   "seq_pct": 6.6,
+   "gross_margin": 41.54,
+   "gross_margin_bp": 117.0,
+   "op_margin": 23.65,
+   "op_margin_bp": 684.3,
+   "opex_pct": -3.0,
+   "opex_gap_pp": -27.7,
+   "inventory_b": 1.794,
+   "inventory_pct": 6.1,
+   "inventory_gap_pp": -18.5,
+   "inventory_note": "inventories $1,794M against $1,690.4M a year earlier",
+   "eps_q": 0.37,
+   "eps_q_prior": 0.2,
+   "eps_note": "diluted EPS $0.37 under U.S. GAAP against $0.20 a year earlier (the company's non-GAAP $0.38 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin after a $4M restructuring credit; the year-ago one after $9M of restructuring and asset impairment charges",
+   "sales_note": "$2,862M against $2,296M a year earlier and $2,686M the quarter before",
+   "diluted_shares_m": 1333.0,
+   "cash_text": "cash and investments of $4,577M ($1,269M of it long-term)",
+   "debt_note": "debt $205M",
+   "activity_note": "new orders $3.19B against $2.97B the quarter before; backlog $3.88B against $3.54B",
+   "next_print": "Q3 FY11 print (the quarter ends in late July or early August)",
+   "outlook": "Applied delivered one of the best quarters in the company’s history, including record net sales in our solar business"
+  },
+  {
+   "quarter": "Q3 FY11",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-08-25",
+   "source": "AT50",
+   "release": "Aug 24",
+   "release_time": "after the close on Aug 24: 8-K accepted 2011-08-24 16:07 ET; public before the open of the next trading day",
+   "period_end": "2011-07-31",
+   "raw": {
+    "sales_k": 2787000,
+    "sales_prior_k": 2518000,
+    "sales_prev_q_k": 2862000,
+    "gross_profit_k": 1184000,
+    "gross_profit_prior_k": 860000,
+    "op_income_k": 687000,
+    "op_income_prior_k": 183000,
+    "rd_k": 282000,
+    "rd_prior_k": 290000,
+    "sga_k": 240000,
+    "sga_prior_k": 252000,
+    "inventory_k": 1849000,
+    "inventory_prior_k": 1590052
+   },
+   "extra_sources": [
+    "AT42",
+    "AT48"
+   ],
+   "sales_b": 2.787,
+   "sales_pct": 10.7,
+   "seq_pct": -2.6,
+   "gross_margin": 42.48,
+   "gross_margin_bp": 832.9,
+   "op_margin": 24.65,
+   "op_margin_bp": 1738.2,
+   "opex_pct": -3.7,
+   "opex_gap_pp": -14.4,
+   "inventory_b": 1.849,
+   "inventory_pct": 16.3,
+   "inventory_gap_pp": 5.6,
+   "inventory_note": "inventories $1,849M against $1,590.1M a year earlier",
+   "eps_q": 0.36,
+   "eps_q_prior": 0.09,
+   "eps_note": "diluted EPS $0.36 under U.S. GAAP against $0.09 a year earlier (the company's non-GAAP $0.35 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin after $3M of restructuring and asset impairment charges and a $28M net gain on the sale of facilities; the year-ago one after $135M of restructuring and asset impairment charges",
+   "sales_note": "$2,787M against $2,518M a year earlier and $2,862M the quarter before",
+   "diluted_shares_m": 1330.0,
+   "cash_text": "cash and investments of $6,809M ($1,052M of it long-term)",
+   "debt_note": "debt $1,947M",
+   "activity_note": "new orders $2.39B against $3.19B the quarter before; backlog $3.24B against $3.88B",
+   "next_print": "Q4 FY11 print (the quarter ends in late October)",
+   "outlook": "we are seeing softness in our business resulting from the uncertain economic environment and overcapacity in solar."
+  },
+  {
+   "quarter": "Q4 FY11",
+   "fy": 2011,
+   "q": 4,
+   "published": "2011-11-17",
+   "source": "AT53",
+   "release": "Nov 16",
+   "release_time": "after the close on Nov 16: 8-K accepted 2011-11-16 16:05 ET; public before the open of the next trading day",
+   "period_end": "2011-10-30",
+   "raw": {
+    "sales_k": 2182000,
+    "sales_prior_k": 2886000,
+    "sales_prev_q_k": 2787000,
+    "gross_profit_k": 852000,
+    "gross_profit_prior_k": 1217000,
+    "op_income_k": 361000,
+    "op_income_prior_k": 699000,
+    "rd_k": 269000,
+    "rd_prior_k": 278000,
+    "sga_k": 222000,
+    "sga_prior_k": 242000,
+    "inventory_k": 1701000,
+    "inventory_prior_k": 1547378
+   },
+   "extra_sources": [
+    "AT43",
+    "AT50"
+   ],
+   "sales_b": 2.182,
+   "sales_pct": -24.4,
+   "seq_pct": -21.7,
+   "gross_margin": 39.05,
+   "gross_margin_bp": -312.2,
+   "op_margin": 16.54,
+   "op_margin_bp": -767.6,
+   "opex_pct": -5.6,
+   "opex_gap_pp": 18.8,
+   "inventory_b": 1.701,
+   "inventory_pct": 9.9,
+   "inventory_gap_pp": 34.3,
+   "inventory_note": "inventories $1,701M against $1,547.4M a year earlier",
+   "eps_q": 0.34,
+   "eps_q_prior": 0.35,
+   "eps_note": "diluted EPS $0.34 under U.S. GAAP against $0.35 a year earlier (the company's non-GAAP $0.21 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin with no restructuring charge; the year-ago one after a $2M restructuring credit",
+   "sales_note": "$2,182M against $2,886M a year earlier and $2,787M the quarter before",
+   "diluted_shares_m": 1321.0,
+   "cash_text": "cash and investments of $7,174M ($931M of it long-term)",
+   "debt_note": "debt $1,947M",
+   "activity_note": "new orders $1.59B against $2.39B the quarter before; backlog $2.39B against $3.24B",
+   "next_print": "Q1 FY12 print (the quarter ends in late January)",
+   "outlook": "Applied’s record year was driven by strength in our silicon business and our highest-ever revenue in solar and services",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 1.45,
+    "revenue_usd_b": 10.517,
+    "diluted_shares_m": 1330.0,
+    "normalization_note": "FY11 GAAP $1.45 (Q4 FY11 release)",
+    "op_margin": 22.8,
+    "op_margin_note": "FY11 income from operations $2,398M / net sales $10,517M (Q4 FY11 release)",
+    "pretax_margin": 22.61,
+    "pretax_margin_note": "FY11 income before income taxes $2,378M / net sales $10,517M (Q4 FY11 release)",
+    "gross_margin": 41.46,
+    "sales_growth": 10.1,
+    "tax_rate": 0.1901,
+    "tax_note": "FY11 income taxes $452M / pre-tax $2,378M"
+   }
+  },
+  {
+   "quarter": "Q1 FY12",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-02-17",
+   "source": "AT55",
+   "release": "Feb 16",
+   "release_time": "after the close on Feb 16: 8-K accepted 2012-02-16 16:07 ET; public before the open of the next trading day",
+   "period_end": "2012-01-29",
+   "raw": {
+    "sales_k": 2189000,
+    "sales_prior_k": 2686000,
+    "sales_prev_q_k": 2182000,
+    "gross_profit_k": 786000,
+    "gross_profit_prior_k": 1136000,
+    "op_income_k": 179000,
+    "op_income_prior_k": 674000,
+    "rd_k": 304000,
+    "rd_prior_k": 270000,
+    "sga_k": 303000,
+    "sga_prior_k": 221000,
+    "inventory_k": 1772000,
+    "inventory_prior_k": 1647000
+   },
+   "extra_sources": [
+    "AT46",
+    "AT53"
+   ],
+   "sales_b": 2.189,
+   "sales_pct": -18.5,
+   "seq_pct": 0.3,
+   "gross_margin": 35.91,
+   "gross_margin_bp": -638.7,
+   "op_margin": 8.18,
+   "op_margin_bp": -1691.6,
+   "opex_pct": 23.6,
+   "opex_gap_pp": 42.1,
+   "inventory_b": 1.772,
+   "inventory_pct": 7.6,
+   "inventory_gap_pp": 26.1,
+   "inventory_note": "inventories $1,772M against $1,647M a year earlier",
+   "eps_q": 0.09,
+   "eps_q_prior": 0.38,
+   "eps_note": "diluted EPS $0.09 under U.S. GAAP against $0.38 a year earlier (the company's non-GAAP $0.18 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin with no restructuring charge; the year-ago one after a $29M restructuring credit",
+   "sales_note": "$2,189M against $2,686M a year earlier and $2,182M the quarter before; the quarter includes Varian, bought on November 10, 2011, the year-ago one does not",
+   "diluted_shares_m": 1310.0,
+   "cash_text": "cash and investments of $2,952M ($955M of it long-term)",
+   "debt_note": "debt $1,949M",
+   "activity_note": "new orders $2.01B against $1.59B the quarter before; backlog $2.2B against $2.39B",
+   "next_print": "Q2 FY12 print (the quarter ends in late April or early May)",
+   "outlook": "Global demand for mobile devices is driving a third consecutive year of strong capital investment by semiconductor customers"
+  },
+  {
+   "quarter": "Q2 FY12",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-05-18",
+   "source": "AT57",
+   "release": "May 17",
+   "release_time": "after the close on May 17: 8-K accepted 2012-05-17 16:10 ET; public before the open of the next trading day",
+   "period_end": "2012-04-29",
+   "raw": {
+    "sales_k": 2541000,
+    "sales_prior_k": 2862000,
+    "sales_prev_q_k": 2189000,
+    "gross_profit_k": 1011000,
+    "gross_profit_prior_k": 1189000,
+    "op_income_k": 409000,
+    "op_income_prior_k": 677000,
+    "rd_k": 321000,
+    "rd_prior_k": 297000,
+    "sga_k": 281000,
+    "sga_prior_k": 219000,
+    "inventory_k": 1594000,
+    "inventory_prior_k": 1794000
+   },
+   "extra_sources": [
+    "AT48",
+    "AT55"
+   ],
+   "sales_b": 2.541,
+   "sales_pct": -11.2,
+   "seq_pct": 16.1,
+   "gross_margin": 39.79,
+   "gross_margin_bp": -175.7,
+   "op_margin": 16.1,
+   "op_margin_bp": -755.9,
+   "opex_pct": 16.7,
+   "opex_gap_pp": 27.9,
+   "inventory_b": 1.594,
+   "inventory_pct": -11.1,
+   "inventory_gap_pp": 0.1,
+   "inventory_note": "inventories $1,594M against $1,794M a year earlier",
+   "eps_q": 0.22,
+   "eps_q_prior": 0.37,
+   "eps_note": "diluted EPS $0.22 under U.S. GAAP against $0.37 a year earlier (the company's non-GAAP $0.27 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin with no restructuring charge; the year-ago one after a $4M restructuring credit",
+   "sales_note": "$2,541M against $2,862M a year earlier and $2,189M the quarter before; the quarter includes Varian, bought on November 10, 2011, the year-ago one does not",
+   "diluted_shares_m": 1301.0,
+   "cash_text": "cash and investments of $3,241M ($1,071M of it long-term)",
+   "debt_note": "debt $1,947M",
+   "activity_note": "new orders $2.77B against $2.01B the quarter before; backlog $2.37B against $2.2B",
+   "next_print": "Q3 FY12 print (the quarter ends in late July or early August)",
+   "outlook": "Our strong performance in the quarter was driven by growing global demand for mobile products such as smartphones and tablets"
+  },
+  {
+   "quarter": "Q3 FY12",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-08-16",
+   "source": "AT59",
+   "release": "Aug 15",
+   "release_time": "after the close on Aug 15: 8-K accepted 2012-08-15 16:13 ET; public before the open of the next trading day",
+   "period_end": "2012-07-29",
+   "raw": {
+    "sales_k": 2343000,
+    "sales_prior_k": 2787000,
+    "sales_prev_q_k": 2541000,
+    "gross_profit_k": 930000,
+    "gross_profit_prior_k": 1184000,
+    "op_income_k": 322000,
+    "op_income_prior_k": 687000,
+    "rd_k": 309000,
+    "rd_prior_k": 282000,
+    "sga_k": 255000,
+    "sga_prior_k": 240000,
+    "inventory_k": 1380000,
+    "inventory_prior_k": 1849000
+   },
+   "extra_sources": [
+    "AT50",
+    "AT57"
+   ],
+   "sales_b": 2.343,
+   "sales_pct": -15.9,
+   "seq_pct": -7.8,
+   "gross_margin": 39.69,
+   "gross_margin_bp": -279.0,
+   "op_margin": 13.74,
+   "op_margin_bp": -1090.7,
+   "opex_pct": 8.0,
+   "opex_gap_pp": 24.0,
+   "inventory_b": 1.38,
+   "inventory_pct": -25.4,
+   "inventory_gap_pp": -9.4,
+   "inventory_note": "inventories $1,380M against $1,849M a year earlier",
+   "eps_q": 0.17,
+   "eps_q_prior": 0.36,
+   "eps_note": "diluted EPS $0.17 under U.S. GAAP against $0.36 a year earlier (the company's non-GAAP $0.24 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin after $44M of restructuring and asset impairment charges; the year-ago one after $3M of restructuring and asset impairment charges and a $28M net gain on the sale of facilities",
+   "sales_note": "$2,343M against $2,787M a year earlier and $2,541M the quarter before; the quarter includes Varian, bought on November 10, 2011, the year-ago one does not",
+   "diluted_shares_m": 1268.0,
+   "cash_text": "cash and investments of $3,222M ($1,058M of it long-term)",
+   "debt_note": "debt $1,946M",
+   "activity_note": "new orders $1.80B against $2.77B the quarter before; backlog $1.82B against $2.37B",
+   "next_print": "Q4 FY12 print (the quarter ends in late October)",
+   "outlook": "We delivered solid financial performance in line with our outlook despite challenging industry conditions in semiconductor, display and solar"
+  },
+  {
+   "quarter": "Q4 FY12",
+   "fy": 2012,
+   "q": 4,
+   "published": "2012-11-16",
+   "source": "AT61",
+   "release": "Nov 15",
+   "release_time": "after the close on Nov 15: 8-K accepted 2012-11-15 16:17 ET; public before the open of the next trading day",
+   "period_end": "2012-10-28",
+   "raw": {
+    "sales_k": 1646000,
+    "sales_prior_k": 2182000,
+    "sales_prev_q_k": 2343000,
+    "gross_profit_k": 586000,
+    "gross_profit_prior_k": 852000,
+    "op_income_k": -499000,
+    "op_income_prior_k": 361000,
+    "rd_k": 303000,
+    "rd_prior_k": 269000,
+    "sga_k": 237000,
+    "sga_prior_k": 222000,
+    "inventory_k": 1272000,
+    "inventory_prior_k": 1701000
+   },
+   "extra_sources": [
+    "AT53",
+    "AT59"
+   ],
+   "sales_b": 1.646,
+   "sales_pct": -24.6,
+   "seq_pct": -29.7,
+   "gross_margin": 35.6,
+   "gross_margin_bp": -344.5,
+   "op_margin": -30.32,
+   "op_margin_bp": -4686.0,
+   "opex_pct": 10.0,
+   "opex_gap_pp": 34.5,
+   "inventory_b": 1.272,
+   "inventory_pct": -25.2,
+   "inventory_gap_pp": -0.7,
+   "inventory_note": "inventories $1,272M against $1,701M a year earlier",
+   "eps_q": -0.42,
+   "eps_q_prior": 0.34,
+   "eps_note": "diluted EPS $(0.42) under U.S. GAAP against $0.34 a year earlier (the company's non-GAAP $0.06 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin after a $421M impairment of goodwill and $124M of restructuring and asset impairment charges",
+   "sales_note": "$1,646M against $2,182M a year earlier and $2,343M the quarter before; the quarter includes Varian, bought on November 10, 2011, the year-ago one does not",
+   "diluted_shares_m": 1220.0,
+   "cash_text": "cash and investments of $2,992M ($1,055M of it long-term)",
+   "debt_note": "debt $1,946M",
+   "activity_note": "new orders $1.47B against $1.80B the quarter before; backlog $1.6B against $1.82B",
+   "next_print": "Q1 FY13 print (the quarter ends in late January)",
+   "outlook": "We see improving business conditions entering 2013, with orders projected to increase after bottoming in the fourth quarter",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": null,
+    "revenue_usd_b": 8.719,
+    "diluted_shares_m": 1277.0,
+    "normalization_note": "FY12 excluded: distorted by one-off charges (Q4 FY12 release)",
+    "op_margin": 4.71,
+    "op_margin_note": "FY12 income from operations $411M / net sales $8,719M (Q4 FY12 release)",
+    "pretax_margin": 3.62,
+    "pretax_margin_note": "FY12 income before income taxes $316M / net sales $8,719M (Q4 FY12 release)",
+    "gross_margin": 38.0,
+    "sales_growth": -17.1,
+    "tax_rate": 0.6551,
+    "tax_note": "FY12 income taxes $207M / pre-tax $316M",
+    "excluded_note": "distorted by one-off charges: $0.09 a diluted share as reported, about $0.54 without the items the Q4 FY12 release lists ($81M acquisition integration and deal costs, $421M impairment of goodwill, $168M restructuring charges and asset impairments, $17M impairment of strategic investments; less $22M of tax credits and settlements), after tax, so under half; the company's own $0.75 also leaves out the amortization of purchased intangible assets, so no figure stands in; excluded as the latest year, it stays a gap after"
+   }
+  },
+  {
+   "quarter": "Q1 FY13",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-02-14",
+   "source": "AT63",
+   "release": "Feb 13",
+   "release_time": "after the close on Feb 13: 8-K accepted 2013-02-13 16:09 ET; public before the open of the next trading day",
+   "period_end": "2013-01-27",
+   "raw": {
+    "sales_k": 1573000,
+    "sales_prior_k": 2189000,
+    "sales_prev_q_k": 1646000,
+    "gross_profit_k": 582000,
+    "gross_profit_prior_k": 786000,
+    "op_income_k": 39000,
+    "op_income_prior_k": 179000,
+    "rd_k": 304000,
+    "rd_prior_k": 304000,
+    "sga_k": 230000,
+    "sga_prior_k": 303000,
+    "inventory_k": 1278000,
+    "inventory_prior_k": 1772000
+   },
+   "extra_sources": [
+    "AT55",
+    "AT61"
+   ],
+   "sales_b": 1.573,
+   "sales_pct": -28.1,
+   "seq_pct": -4.4,
+   "gross_margin": 37.0,
+   "gross_margin_bp": 109.3,
+   "op_margin": 2.48,
+   "op_margin_bp": -569.8,
+   "opex_pct": -12.0,
+   "opex_gap_pp": 16.1,
+   "inventory_b": 1.278,
+   "inventory_pct": -27.9,
+   "inventory_gap_pp": 0.3,
+   "inventory_note": "inventories $1,278M against $1,772M a year earlier",
+   "eps_q": 0.03,
+   "eps_q_prior": 0.09,
+   "eps_note": "diluted EPS $0.03 under U.S. GAAP against $0.09 a year earlier (the company's non-GAAP $0.06 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin after $9M of restructuring and asset impairment charges",
+   "sales_note": "$1,573M against $2,189M a year earlier and $1,646M the quarter before",
+   "diluted_shares_m": 1212.0,
+   "cash_text": "cash and investments of $2,815M ($1,062M of it long-term)",
+   "debt_note": "debt $1,946M",
+   "activity_note": "new orders $2.11B against $1.47B the quarter before; backlog $2.11B against $1.6B",
+   "next_print": "Q2 FY13 print (the quarter ends in late April or early May)",
+   "outlook": "with our semiconductor orders up over 80 percent from the previous quarter, we are optimistic about the potential of our markets this year"
+  },
+  {
+   "quarter": "Q2 FY13",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-05-17",
+   "source": "AT64",
+   "release": "May 16",
+   "release_time": "after the close on May 16: 8-K accepted 2013-05-16 16:07 ET; public before the open of the next trading day",
+   "period_end": "2013-04-28",
+   "raw": {
+    "sales_k": 1973000,
+    "sales_prior_k": 2541000,
+    "sales_prev_q_k": 1573000,
+    "gross_profit_k": 808000,
+    "gross_profit_prior_k": 1011000,
+    "op_income_k": -68000,
+    "op_income_prior_k": 409000,
+    "rd_k": 344000,
+    "rd_prior_k": 321000,
+    "sga_k": 244000,
+    "sga_prior_k": 281000,
+    "inventory_k": 1318000,
+    "inventory_prior_k": 1594000
+   },
+   "extra_sources": [
+    "AT57",
+    "AT63"
+   ],
+   "sales_b": 1.973,
+   "sales_pct": -22.4,
+   "seq_pct": 25.4,
+   "gross_margin": 40.95,
+   "gross_margin_bp": 116.5,
+   "op_margin": -3.45,
+   "op_margin_bp": -1954.3,
+   "opex_pct": -2.3,
+   "opex_gap_pp": 20.0,
+   "inventory_b": 1.318,
+   "inventory_pct": -17.3,
+   "inventory_gap_pp": 5.0,
+   "inventory_note": "inventories $1,318M against $1,594M a year earlier",
+   "eps_q": -0.11,
+   "eps_q_prior": 0.22,
+   "eps_note": "diluted EPS $(0.11) under U.S. GAAP against $0.22 a year earlier (the company's non-GAAP $0.16 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin after a $278M impairment of goodwill and intangible assets and $10M of restructuring and asset impairment charges",
+   "sales_note": "$1,973M against $2,541M a year earlier and $1,573M the quarter before",
+   "diluted_shares_m": 1203.0,
+   "cash_text": "cash and investments of $2,850M ($1,080M of it long-term)",
+   "debt_note": "debt $1,946M",
+   "activity_note": "new orders $2.27B against $2.11B the quarter before; backlog $2.30B against $2.11B",
+   "next_print": "Q3 FY13 print (the quarter ends in late July or early August)",
+   "outlook": "We are seeing increasing pull from some of our largest strategic customers for our key enabling technologies."
+  },
+  {
+   "quarter": "Q3 FY13",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-08-16",
+   "source": "AT66",
+   "release": "Aug 15",
+   "release_time": "after the close on Aug 15: 8-K accepted 2013-08-15 16:08 ET; public before the open of the next trading day",
+   "period_end": "2013-07-28",
+   "raw": {
+    "sales_k": 1975000,
+    "sales_prior_k": 2343000,
+    "sales_prev_q_k": 1973000,
+    "gross_profit_k": 806000,
+    "gross_profit_prior_k": 930000,
+    "op_income_k": 250000,
+    "op_income_prior_k": 322000,
+    "rd_k": 334000,
+    "rd_prior_k": 309000,
+    "sga_k": 208000,
+    "sga_prior_k": 255000,
+    "inventory_k": 1358000,
+    "inventory_prior_k": 1380000
+   },
+   "extra_sources": [
+    "AT59",
+    "AT64"
+   ],
+   "sales_b": 1.975,
+   "sales_pct": -15.7,
+   "seq_pct": 0.1,
+   "gross_margin": 40.81,
+   "gross_margin_bp": 111.7,
+   "op_margin": 12.66,
+   "op_margin_bp": -108.5,
+   "opex_pct": -3.9,
+   "opex_gap_pp": 11.8,
+   "inventory_b": 1.358,
+   "inventory_pct": -1.6,
+   "inventory_gap_pp": 14.1,
+   "inventory_note": "inventories $1,358M against $1,380M a year earlier",
+   "eps_q": 0.14,
+   "eps_q_prior": 0.17,
+   "eps_note": "diluted EPS $0.14 under U.S. GAAP against $0.17 a year earlier (the company's non-GAAP $0.18 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin after $14M of restructuring and asset impairment charges; the year-ago one after $44M of restructuring and asset impairment charges",
+   "sales_note": "$1,975M against $2,343M a year earlier and $1,973M the quarter before",
+   "diluted_shares_m": 1220.0,
+   "cash_text": "cash and investments of $3,030M ($1,055M of it long-term)",
+   "debt_note": "debt $1,946M",
+   "activity_note": "new orders $2.00B against $2.27B the quarter before; backlog $2.29B against $2.30B",
+   "next_print": "Q4 FY13 print (the quarter ends in late October)",
+   "outlook": "Consumers’ appetite for mobile devices and larger TVs is driving healthy demand for our semiconductor and display equipment"
+  },
+  {
+   "quarter": "Q4 FY13",
+   "fy": 2013,
+   "q": 4,
+   "published": "2013-11-15",
+   "source": "AT69",
+   "release": "Nov 14",
+   "release_time": "after the close on Nov 14: 8-K accepted 2013-11-14 16:13 ET; public before the open of the next trading day",
+   "period_end": "2013-10-27",
+   "raw": {
+    "sales_k": 1988000,
+    "sales_prior_k": 1646000,
+    "sales_prev_q_k": 1975000,
+    "gross_profit_k": 795000,
+    "gross_profit_prior_k": 586000,
+    "op_income_k": 211000,
+    "op_income_prior_k": -499000,
+    "rd_k": 338000,
+    "rd_prior_k": 303000,
+    "sga_k": 216000,
+    "sga_prior_k": 237000,
+    "inventory_k": 1413000,
+    "inventory_prior_k": 1272000
+   },
+   "extra_sources": [
+    "AT61",
+    "AT66"
+   ],
+   "sales_b": 1.988,
+   "sales_pct": 20.8,
+   "seq_pct": 0.7,
+   "gross_margin": 39.99,
+   "gross_margin_bp": 438.8,
+   "op_margin": 10.61,
+   "op_margin_bp": 4093.0,
+   "opex_pct": 2.6,
+   "opex_gap_pp": -18.2,
+   "inventory_b": 1.413,
+   "inventory_pct": 11.1,
+   "inventory_gap_pp": -9.7,
+   "inventory_note": "inventories $1,413M against $1,272M a year earlier",
+   "eps_q": 0.15,
+   "eps_q_prior": -0.42,
+   "eps_note": "diluted EPS $0.15 under U.S. GAAP against $(0.42) a year earlier (the company's non-GAAP $0.19 also leaves out the amortization of purchased intangible assets, so it is not used)",
+   "margin_note": "margins as reported, operating margin after $30M of restructuring and asset impairment charges; the year-ago one after a $421M impairment of goodwill and $124M of restructuring and asset impairment charges",
+   "sales_note": "$1,988M against $1,646M a year earlier and $1,975M the quarter before",
+   "diluted_shares_m": 1222.0,
+   "cash_text": "cash and investments of $2,896M ($1,005M of it long-term)",
+   "debt_note": "debt $1,946M",
+   "activity_note": "new orders $2.09B against $2.00B the quarter before; backlog $2.37B against $2.29B",
+   "next_print": "Q1 FY14 print (the quarter ends in late January)",
+   "outlook": "we expect stronger investment by our semiconductor and display customers",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": null,
+    "revenue_usd_b": 7.509,
+    "diluted_shares_m": 1219.0,
+    "normalization_note": "FY13 excluded: distorted by one-off charges (Q4 FY13 release)",
+    "op_margin": 5.75,
+    "op_margin_note": "FY13 income from operations $432M / net sales $7,509M (Q4 FY13 release)",
+    "pretax_margin": 4.66,
+    "pretax_margin_note": "FY13 income before income taxes $350M / net sales $7,509M (Q4 FY13 release)",
+    "gross_margin": 39.83,
+    "sales_growth": -13.9,
+    "tax_rate": 0.2686,
+    "tax_note": "FY13 income taxes $94M / pre-tax $350M",
+    "excluded_note": "distorted by one-off charges: $0.21 a diluted share as reported, about $0.45 without the items the Q4 FY13 release lists ($278M impairment of goodwill and intangible assets, $38M acquisition integration and deal costs, $24M certain items associated with announced business combination, $63M restructuring charges and asset impairments, $1M impairment (gain on sale) of strategic investments; less a $4M gain on sale of facility and $37M of tax credits and settlements), after tax, so under half; the company's own $0.59 also leaves out the amortization of purchased intangible assets, so no figure stands in; excluded as the latest year, it stays a gap after"
+   }
   }
  ],
  "guides": [
@@ -2210,6 +3925,488 @@
    "doc": "FY2009 10-K",
    "quarter": "FY2010",
    "words": "anticipates that total net sales will increase more than 30 percent in fiscal 2010 as compared to fiscal 2009"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-02-18",
+   "source": "AT38",
+   "doc": "Q1 FY10 release",
+   "quarter": "Q2 FY10",
+   "seq_stated": true,
+   "seq_pct": [
+    15,
+    25
+   ],
+   "level_k": [
+    2126237,
+    2311128
+   ],
+   "prev_label": "Q1 FY10",
+   "prev_sales_k": 1848902,
+   "prior_label": "Q2 FY09",
+   "prior_sales_k": 1020077,
+   "prior_source": "AT29",
+   "yoy_pct": [
+    108.4,
+    126.6
+   ],
+   "quote": "For the second quarter of fiscal 2010, Applied expects quarter over quarter net sales growth of between 15 percent and 25 percent.",
+   "display": "non-GAAP EPS of $0.17 to $0.22 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-02-18",
+   "source": "AT38",
+   "doc": "Q1 FY10 release",
+   "quarter": "FY2010",
+   "words": "For fiscal 2010, Applied expects net sales to grow by more than 50 percent, an increase from the previous outlook of greater than 30 percent."
+  },
+  {
+   "fy": 2010,
+   "published": "2010-03-10",
+   "source": "AT39",
+   "doc": "Q1 FY10 10-Q",
+   "quarter": "FY2010",
+   "words": "Applied currently expects net sales in fiscal 2010 to be greater than net sales in fiscal 2009."
+  },
+  {
+   "fy": 2010,
+   "published": "2010-05-20",
+   "source": "AT40",
+   "doc": "Q2 FY10 release",
+   "quarter": "Q3 FY10",
+   "seq_stated": true,
+   "seq_pct": [
+    -2,
+    5
+   ],
+   "level_k": [
+    2249629,
+    2410317
+   ],
+   "prev_label": "Q2 FY10",
+   "prev_sales_k": 2295540,
+   "prior_label": "Q3 FY09",
+   "prior_sales_k": 1133740,
+   "prior_source": "AT31",
+   "yoy_pct": [
+    98.4,
+    112.6
+   ],
+   "quote": "For the third quarter of fiscal 2010, Applied expects net sales to be in the range of down two percent to up five percent quarter over quarter.",
+   "display": "non-GAAP EPS of $0.22 to $0.26 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-05-20",
+   "source": "AT40",
+   "doc": "Q2 FY10 release",
+   "quarter": "FY2010",
+   "words": "On March 30, 2010, Applied raised its fiscal year net sales outlook to growth of more than 60 percent over fiscal 2009."
+  },
+  {
+   "fy": 2010,
+   "published": "2010-08-19",
+   "source": "AT42",
+   "doc": "Q3 FY10 release",
+   "quarter": "Q4 FY10",
+   "seq_stated": true,
+   "seq_pct": [
+    0,
+    5
+   ],
+   "level_k": [
+    2517790,
+    2643680
+   ],
+   "prev_label": "Q3 FY10",
+   "prev_sales_k": 2517790,
+   "prior_label": "Q4 FY09",
+   "prior_sales_k": 1526394,
+   "prior_source": "AT33",
+   "yoy_pct": [
+    65.0,
+    73.2
+   ],
+   "quote": "For the fourth quarter of fiscal 2010, Applied expects net sales to be in the range of flat to up 5 percent quarter over quarter.",
+   "display": "non-GAAP EPS of $0.28 to $0.32 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2011,
+   "published": "2010-11-18",
+   "source": "AT43",
+   "doc": "Q4 FY10 release",
+   "quarter": "Q1 FY11",
+   "seq_stated": true,
+   "seq_pct": [
+    -15,
+    -8
+   ],
+   "level_k": [
+    2453470,
+    2655520
+   ],
+   "prev_label": "Q4 FY10",
+   "prev_sales_k": 2886435,
+   "prior_label": "Q1 FY10",
+   "prior_sales_k": 1848902,
+   "prior_source": "AT38",
+   "yoy_pct": [
+    32.7,
+    43.6
+   ],
+   "quote": "For the first quarter of fiscal 2011, Applied expects net sales to be down in the range of 8 percent to 15 percent quarter over quarter.",
+   "display": "non-GAAP EPS of $0.30 to $0.34 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-02-25",
+   "source": "AT46",
+   "doc": "Q1 FY11 release",
+   "quarter": "Q2 FY11",
+   "seq_stated": true,
+   "seq_pct": [
+    0,
+    5
+   ],
+   "level_k": [
+    2686000,
+    2820300
+   ],
+   "prev_label": "Q1 FY11",
+   "prev_sales_k": 2686000,
+   "prior_label": "Q2 FY10",
+   "prior_sales_k": 2295540,
+   "prior_source": "AT40",
+   "yoy_pct": [
+    17.0,
+    22.9
+   ],
+   "quote": "For the second quarter of fiscal 2011, Applied expects net sales to be in the range of flat to up 5 percent quarter over quarter.",
+   "display": "non-GAAP EPS of $0.34 to $0.38 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-02-25",
+   "source": "AT46",
+   "doc": "Q1 FY11 release",
+   "quarter": "FY2011",
+   "words": "Expects record net sales of more than $11 billion and non-GAAP EPS of more than $1.50 in fiscal 2011"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-05-25",
+   "source": "AT48",
+   "doc": "Q2 FY11 release",
+   "quarter": "Q3 FY11",
+   "seq_stated": true,
+   "seq_pct": [
+    -10,
+    -3
+   ],
+   "level_k": [
+    2575800,
+    2776140
+   ],
+   "prev_label": "Q2 FY11",
+   "prev_sales_k": 2862000,
+   "prior_label": "Q3 FY10",
+   "prior_sales_k": 2517790,
+   "prior_source": "AT42",
+   "yoy_pct": [
+    2.3,
+    10.3
+   ],
+   "quote": "For the third quarter of fiscal 2011, Applied expects net sales to be down in the range of 3 percent to 10 percent sequentially.",
+   "display": "non-GAAP EPS of $0.31 to $0.37 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-05-25",
+   "source": "AT48",
+   "doc": "Q2 FY11 release",
+   "quarter": "FY2011",
+   "words": "While near-term economic conditions have tempered our growth expectations, our outlook for the year remains strong"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-08-25",
+   "source": "AT50",
+   "doc": "Q3 FY11 release",
+   "quarter": "Q4 FY11",
+   "seq_stated": true,
+   "seq_pct": [
+    -30,
+    -15
+   ],
+   "level_k": [
+    1950900,
+    2368950
+   ],
+   "prev_label": "Q3 FY11",
+   "prev_sales_k": 2787000,
+   "prior_label": "Q4 FY10",
+   "prior_sales_k": 2886435,
+   "prior_source": "AT43",
+   "yoy_pct": [
+    -32.4,
+    -17.9
+   ],
+   "quote": "For the fourth quarter of fiscal 2011, Applied expects net sales to be down in the range of 15 percent to 30 percent sequentially.",
+   "display": "non-GAAP EPS of $0.16 to $0.24 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2012,
+   "published": "2011-11-17",
+   "source": "AT53",
+   "doc": "Q4 FY11 release",
+   "quarter": "Q1 FY12",
+   "seq_stated": true,
+   "seq_pct": [
+    -15,
+    -5
+   ],
+   "level_k": [
+    1854700,
+    2072900
+   ],
+   "prev_label": "Q4 FY11",
+   "prev_sales_k": 2182000,
+   "prior_label": "Q1 FY11",
+   "prior_sales_k": 2686000,
+   "prior_source": "AT46",
+   "yoy_pct": [
+    -30.9,
+    -22.8
+   ],
+   "quote": "Applied expects net sales to be down 5 percent to 15 percent sequentially.",
+   "display": "'including the impact of the recent acquisition of Varian Semiconductor Equipment'; non-GAAP EPS of $0.08 to $0.16 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2012,
+   "published": "2011-11-17",
+   "source": "AT53",
+   "doc": "Q4 FY11 release",
+   "quarter": "FY2012",
+   "words": "we expect the first half of fiscal 2012 to be impacted by the challenging economic environment"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-02-17",
+   "source": "AT55",
+   "doc": "Q1 FY12 release",
+   "quarter": "Q2 FY12",
+   "seq_stated": true,
+   "seq_pct": [
+    5,
+    15
+   ],
+   "level_k": [
+    2298450,
+    2517350
+   ],
+   "prev_label": "Q1 FY12",
+   "prev_sales_k": 2189000,
+   "prior_label": "Q2 FY11",
+   "prior_sales_k": 2862000,
+   "prior_source": "AT48",
+   "yoy_pct": [
+    -19.7,
+    -12.0
+   ],
+   "quote": "For the second quarter of fiscal 2012, Applied expects net sales to be up 5 percent to 15 percent sequentially.",
+   "display": "non-GAAP EPS of $0.20 to $0.28 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-05-18",
+   "source": "AT57",
+   "doc": "Q2 FY12 release",
+   "quarter": "Q3 FY12",
+   "seq_stated": true,
+   "seq_pct": [
+    -10,
+    0
+   ],
+   "level_k": [
+    2286900,
+    2541000
+   ],
+   "prev_label": "Q2 FY12",
+   "prev_sales_k": 2541000,
+   "prior_label": "Q3 FY11",
+   "prior_sales_k": 2787000,
+   "prior_source": "AT50",
+   "yoy_pct": [
+    -17.9,
+    -8.8
+   ],
+   "quote": "For the third quarter of fiscal 2012, Applied expects net sales to be flat to down 10 percent sequentially.",
+   "display": "non-GAAP EPS of $0.21 to $0.29 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-05-18",
+   "source": "AT57",
+   "doc": "Q2 FY12 release",
+   "quarter": "FY2012",
+   "level_stated": true,
+   "level_k": [
+    9100000,
+    9500000
+   ],
+   "prior_label": "FY11",
+   "prior_sales_k": 10517000,
+   "prior_source": "AT54",
+   "yoy_pct": [
+    -13.5,
+    -9.7
+   ],
+   "quote": "The company now expects net sales to be at the high end of the range of $9.1 billion to $9.5 billion",
+   "display": "'non-GAAP EPS to be at the high end of the range of $0.85 to $0.95', before charges for acquisitions of about $0.23 a share and with other adjustments left open, so no GAAP figure is derived; the release says that the ranges were first given on March 28, 2012"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-08-16",
+   "source": "AT59",
+   "doc": "Q3 FY12 release",
+   "quarter": "Q4 FY12",
+   "seq_stated": true,
+   "seq_pct": [
+    -40,
+    -25
+   ],
+   "level_k": [
+    1405800,
+    1757250
+   ],
+   "prev_label": "Q3 FY12",
+   "prev_sales_k": 2343000,
+   "prior_label": "Q4 FY11",
+   "prior_sales_k": 2182000,
+   "prior_source": "AT53",
+   "yoy_pct": [
+    -35.6,
+    -19.5
+   ],
+   "quote": "For the fourth quarter of fiscal 2012, Applied expects net sales to be 25 percent to 40 percent lower sequentially.",
+   "display": "non-GAAP EPS of $0.00 to $0.06 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2013,
+   "published": "2012-11-16",
+   "source": "AT61",
+   "doc": "Q4 FY12 release",
+   "quarter": "Q1 FY13",
+   "seq_stated": true,
+   "seq_pct": [
+    -15,
+    0
+   ],
+   "level_k": [
+    1399100,
+    1646000
+   ],
+   "prev_label": "Q4 FY12",
+   "prev_sales_k": 1646000,
+   "prior_label": "Q1 FY12",
+   "prior_sales_k": 2189000,
+   "prior_source": "AT55",
+   "yoy_pct": [
+    -36.1,
+    -24.8
+   ],
+   "quote": "For the first quarter of fiscal 2013, Applied expects net sales to be flat to down 15 percent sequentially.",
+   "display": "non-GAAP EPS of $0.00 to $0.06 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-02-14",
+   "source": "AT63",
+   "doc": "Q1 FY13 release",
+   "quarter": "Q2 FY13",
+   "seq_stated": true,
+   "seq_pct": [
+    15,
+    25
+   ],
+   "level_k": [
+    1808950,
+    1966250
+   ],
+   "prev_label": "Q1 FY13",
+   "prev_sales_k": 1573000,
+   "prior_label": "Q2 FY12",
+   "prior_sales_k": 2541000,
+   "prior_source": "AT57",
+   "yoy_pct": [
+    -28.8,
+    -22.6
+   ],
+   "quote": "For the second quarter of fiscal 2013, Applied expects net sales to be up 15 to 25 percent sequentially.",
+   "display": "non-GAAP EPS of $0.09 to $0.15 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-05-17",
+   "source": "AT64",
+   "doc": "Q2 FY13 release",
+   "quarter": "Q3 FY13",
+   "words": "For the third quarter of fiscal 2013, Applied expects net sales to be up slightly from the previous quarter."
+  },
+  {
+   "fy": 2013,
+   "published": "2013-08-16",
+   "source": "AT66",
+   "doc": "Q3 FY13 release",
+   "quarter": "Q4 FY13",
+   "seq_stated": true,
+   "seq_pct": [
+    0,
+    0
+   ],
+   "level_k": [
+    1975000,
+    1975000
+   ],
+   "prev_label": "Q3 FY13",
+   "prev_sales_k": 1975000,
+   "prior_label": "Q4 FY12",
+   "prior_sales_k": 1646000,
+   "prior_source": "AT61",
+   "yoy_pct": [
+    20.0,
+    20.0
+   ],
+   "quote": "For the fourth quarter of fiscal 2013, Applied expects net sales to be approximately flat as compared to the previous quarter.",
+   "display": "non-GAAP EPS of $0.16 to $0.20 for the quarter (without acquisition charges, so display only)"
+  },
+  {
+   "fy": 2014,
+   "published": "2013-11-15",
+   "source": "AT69",
+   "doc": "Q4 FY13 release",
+   "quarter": "Q1 FY14",
+   "seq_stated": true,
+   "seq_pct": [
+    3,
+    10
+   ],
+   "level_k": [
+    2047640,
+    2186800
+   ],
+   "prev_label": "Q4 FY13",
+   "prev_sales_k": 1988000,
+   "prior_label": "Q1 FY13",
+   "prior_sales_k": 1573000,
+   "prior_source": "AT63",
+   "yoy_pct": [
+    30.2,
+    39.0
+   ],
+   "quote": "For the first quarter of fiscal 2014, Applied expects net sales to be up 3 percent to 10 percent from the previous quarter.",
+   "display": "non-GAAP EPS of $0.20 to $0.24 for the quarter (without acquisition charges, so display only)"
   }
  ],
  "notes": [
@@ -2236,9 +4433,112 @@
    "source": "AT37",
    "topic": "action",
    "text": "on December 21, 2009 Semitool 'was merged with and into Acquisition Sub', a subsidiary of Applied, for $11.00 a share in cash"
+  },
+  {
+   "published": "2010-03-10",
+   "source": "AT39",
+   "topic": "buyback",
+   "text": "on March 8, 2010 the board 'approved a new stock repurchase program authorizing up to $2 billion in repurchases over the next three years ending in March 2013'"
+  },
+  {
+   "published": "2010-07-21",
+   "source": "AT41",
+   "topic": "action",
+   "text": "on July 21, 2010 it announced a plan to restructure Energy and Environmental Solutions 'in response to market conditions for thin film solar', and 'will discontinue sales to new customers of its SunFab™ fully-integrated lines', at a cost of 'approximately $375 million to $425 million, or $0.18 to $0.21 per share'"
+  },
+  {
+   "published": "2010-11-30",
+   "source": "AT44",
+   "topic": "action",
+   "text": "on November 29, 2010 it settled with Samsung over the alleged misuse of confidential information, and 'will provide volume-based rebates on purchases of semiconductor products by Samsung' for three years"
+  },
+  {
+   "published": "2011-05-04",
+   "source": "AT47",
+   "topic": "action",
+   "text": "on May 3, 2011 it agreed to buy Varian Semiconductor Equipment Associates for '$63 in cash' a share; 'Varian designs, manufactures, markets and services semiconductor processing equipment'"
+  },
+  {
+   "published": "2011-06-10",
+   "source": "AT49",
+   "topic": "action",
+   "text": "on June 8, 2011 it issued senior notes of 'aggregate principal amount of $1.75 billion', due 2016, 2021 and 2041"
+  },
+  {
+   "published": "2011-09-09",
+   "source": "AT51",
+   "topic": "action",
+   "text": "on September 8, 2011 it said that it expects 'a tax benefit of $177 million, or approximately $0.13 per diluted share' in the fourth quarter from an income tax refund"
+  },
+  {
+   "published": "2011-11-10",
+   "source": "AT52",
+   "topic": "action",
+   "text": "on November 10, 2011 it completed the purchase of Varian for 'approximately $4.2 billion, net of cash acquired'"
+  },
+  {
+   "published": "2012-05-10",
+   "source": "AT56",
+   "topic": "action",
+   "text": "on May 10, 2012 it announced a plan to restructure Energy and Environmental Solutions 'in light of challenging industry conditions affecting the solar photovoltaic (PV) and light-emitting diode (LED) equipment markets', at a cost of 'approximately $70 million to $100 million, or $0.04 to $0.06 per share'"
+  },
+  {
+   "published": "2012-05-18",
+   "source": "AT57",
+   "topic": "buyback",
+   "text": "in the quarter to April 2012 it 'established a new three-year $3 billion share repurchase program'"
+  },
+  {
+   "published": "2012-10-04",
+   "source": "AT60",
+   "topic": "action",
+   "text": "on October 3, 2012 it approved a plan that is 'expected to affect approximately 900 to 1,300 positions, or 6 percent to 9 percent of its global workforce', with charges 'in the range of $180 million to $230 million'"
+  },
+  {
+   "published": "2013-08-16",
+   "source": "AT67",
+   "topic": "action",
+   "text": "on August 15, 2013 it named Gary Dickerson, its president, as chief executive from September 1, 2013"
+  },
+  {
+   "published": "2013-09-25",
+   "source": "AT68",
+   "topic": "action",
+   "text": "on September 24, 2013 it agreed with Tokyo Electron on 'a strategic combination of their respective businesses' under a new Dutch holding company: one of its shares for each share of Applied, '3.25 HoldCo Ordinary Shares' for each of Tokyo Electron"
+  },
+  {
+   "published": "2013-12-13",
+   "source": "AT71",
+   "topic": "action",
+   "text": "on December 12, 2013 it received a second request from the U.S. Department of Justice on the combination with Tokyo Electron agreed on September 24, 2013, which it 'continues to expect' to close 'in mid to second half of 2014'"
   }
  ],
- "dividends": [],
+ "dividends": [
+  {
+   "published": "2010-03-10",
+   "source": "AT39",
+   "quarterly": 0.07,
+   "note": "$0.07 a quarter: 'On March 8, 2010, Applied’s Board of Directors approved an increase in the quarterly cash dividend to $0.07 per share' (Q1 FY10 10-Q)"
+  },
+  {
+   "published": "2011-05-25",
+   "source": "AT48",
+   "quarterly": 0.08,
+   "note": "$0.08 a quarter: 'we also raised our dividend by 14 percent to 8 cents per share' (Q2 FY11 release)"
+  },
+  {
+   "published": "2012-05-25",
+   "source": "AT58",
+   "quarterly": 0.09,
+   "note": "$0.09 a quarter, declared on March 5, 2012 (Q2 FY12 10-Q)"
+  },
+  {
+   "published": "2013-05-24",
+   "source": "AT65",
+   "quarterly": 0.1,
+   "note": "$0.10 a quarter: 'In March 2013, Applied's Board of Directors declared a quarterly cash dividend in the amount of $0.10 per share' (Q2 FY13 10-Q)"
+  }
+ ],
  "events": [],
  "company_names": [],
  "splits": [

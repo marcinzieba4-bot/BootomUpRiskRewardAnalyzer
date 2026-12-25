@@ -3532,6 +3532,16 @@
     "note": "an Applied Materials product name; first in a filing under CIK 6951 in the 10-K of 2016-12-15, EDGAR full-text search"
    },
    {
+    "term": "Endura Volta",
+    "first_seen": "2014-12-17",
+    "note": "an Applied Materials product name; first in a filing under CIK 6951 in the 10-K of 2014-12-17, EDGAR full-text search"
+   },
+   {
+    "term": "Display and Adjacent Markets",
+    "first_seen": "2016-08-18",
+    "note": "an Applied Materials segment name; first in a filing under CIK 6951 in the results 8-K of 2016-08-18, EDGAR full-text search"
+   },
+   {
     "term": "Baqsimi",
     "first_seen": "2019-07-30",
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 8-K of 2019-07-30 (ex.99), EDGAR full-text search"

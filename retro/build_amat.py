@@ -13,14 +13,18 @@ The method r2 inputs (decided before any AMAT model was built; retro/README.md, 
     listed one-off items only, that figure (the ACN and HAL rule): its 'ongoing' EPS of FY2002, FY2003 and FY2004 ($0.20, $0.13, $0.85). Its
     non-GAAP figures from FY2006 also leave out stock compensation and amortization, so those years are GAAP (the AVGO rule). FY2003, a loss
     under U.S. GAAP, is therefore a usable year and the history holds the full ten. FY2009 is a loss with its one-off items added back too:
-    it leaves only itself, so FY2008's $0.70 stands from the Q4 FY2009 release on,
+    it leaves only itself, so FY2008's $0.70 stands from the Q4 FY2009 release until FY2010's $0.70, then $1.45 (FY2011). FY2012 and FY2013 are
+    distorted by goodwill impairments and restructuring (reported EPS is 16% and 46% of EPS without the listed one-off items, after tax), and the
+    company's figures for them also leave out amortization: each leaves only itself, so FY2011's $1.45 stands from November 2012 on,
   - current-FY EPS: no filing guides a year's EPS, so the last full year's stands (the rollover rule); a guide for one quarter's EPS is display only,
   - forward growth: the next quarter's net sales where a filing gives it in numbers, against the year-ago quarter: the preliminary figure of
     2009-02-02 (the AMD rule for early results) and the change on the quarter before in the call transcript filed on 2009-11-12 (the AMD and MRVL
-    rule). On every other date the latest quarter's growth (the UNP rule). "More than 30 percent" for fiscal 2010 is one-sided: words,
+    rule). From 2010-02-18 every release prints an outlook, a change on the quarter before; "approximately flat" is 0%, "up slightly" is words (the
+    latest quarter's growth then stands in, the UNP rule, as on every other date). "More than 30 percent" for fiscal 2010 is one-sided: words. The
+    range for fiscal 2012's net sales sets the segment bridge's year only,
   - no margin guide: no guided step. Margins, costs and inventories are as reported: the company prints no margin without its one-off items,
   - each quarter is compared with the year-ago column of its own release; inventories with the year-ago release,
-  - dividend: $0.06 a quarter in each 10-K of this range. New orders, backlog, segments and regions are display only (the LRCX, ASML and TXN rule).
+  - dividend: $0.06 a quarter to March 2010, then the latest rate a filing states ('dividends'). New orders, backlog, segments and regions are display only (the LRCX, ASML and TXN rule).
 The kind is CYCLICAL on the 10-Ks' own 'it is cyclical'. OFFSHORE is scoped to IT services; a later theme needs its reading on the 10-K then
 current ('theme_reads'). Any event, change of name, print revision or split of the price data without a 'splits' record is refused until its
 encoding is decided.
@@ -30,6 +34,7 @@ release came after the close and is dated the next trading day; that of FY2009, 
 
 Usage
   python3 retro/build_amat.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+  python3 retro/build_amat.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_amat.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AMAT/20*/ --no-index
 """
@@ -157,6 +162,11 @@ def _range(v):
     return f"{lo:+g}%" if lo == hi else f"{lo:+g}% to {hi:+g}%"
 
 
+def _m(k):
+    """$ thousands in millions: whole ones where the filing prints millions."""
+    return f"${k / 1000:,.0f}M" if k % 1000 == 0 else f"${k / 1000:,.1f}M"
+
+
 def _usd_b(x):
     return f"${x:.3f}B" if x >= 0 else f"$({-x:.3f})B"
 
@@ -232,15 +242,22 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     if cur_fy > last_fy + 1:
-        eps_label += " (" + ", ".join(f"FY{y % 100:02d}" for y in range(last_fy + 1, cur_fy)) + " excluded, a loss)"
+        gap = range(last_fy + 1, cur_fy)
+        why_out = "a loss" if all(excluded[y].startswith("a loss") for y in gap) else "distorted by one-off charges"
+        assert why_out == "a loss" or all(excluded[y].startswith("distorted by one-off charges") for y in gap), (as_of, "excluded for different reasons")
+        eps_label += " (" + ", ".join(f"FY{y % 100:02d}" for y in gap) + f" excluded, {why_out})"
     # ── forward growth: a filing's net sales figure for the quarter after the latest print, as growth on the year-ago quarter; with none in
     # numbers, the latest quarter's growth (the UNP rule) ──
     live_g = [g for g in guides if g["quarter"] == next_q]
     qg = [g for g in live_g if "yoy_pct" in g]
     words = [g for g in live_g if "words" in g]
     w = words[-1] if words else None
-    year = next((g for g in reversed(guides) if g["quarter"] == f"FY{cur_fy}"), None)      # a report's words on the current fiscal year
-    tail = (f"; on fiscal {cur_fy}, display only ({year['doc']}): '{year['words']}'" if year else "") + "; no net sales, EPS or margin guide for the year in numbers"
+    year = next((g for g in reversed(guides) if g["quarter"] == f"FY{cur_fy}"), None)      # a report's words, or its range, on the current fiscal year
+    fyg = year if year and "yoy_pct" in year else None      # a range for the year sets the segment bridge's revenue; BASE keeps to the next quarter's guide
+    if fyg:
+        tail = f"; for fiscal {cur_fy} ({fyg['doc']}): '{fyg['quote']}', {_range(fyg['yoy_pct'])} on {fyg['prior_label']}, and {fyg['display']}; no margin guide"
+    else:
+        tail = (f"; on fiscal {cur_fy}, display only ({year['doc']}): '{year['words']}'" if year else "") + "; no net sales, EPS or margin guide for the year in numbers"
     if qg:
         g = qg[-1]
         fwd = list(g["yoy_pct"])
@@ -248,8 +265,8 @@ def build(as_of, facts, raw, spx, engine, out):
         one = g["level_k"][0] == g["level_k"][1]
         lvl = f"${g['level_k'][0] / 1000:,.0f}M" + ("" if one else f"-${g['level_k'][1] / 1000:,.0f}M")
         fwd_label, fwd_short, fwd_period = f"{next_q} net sales guide ({g['doc']})", f"{next_q} guide YoY", next_q
-        guide_text = (f"{next_q} outlook ({g['doc']}): '{g['quote']}'" + (f", that is {lvl} on {g['prev_label']}'s ${g['prev_sales_k'] / 1000:,.1f}M" if sq else "")
-                      + f", against {g['prior_label']}'s ${g['prior_sales_k'] / 1000:,.1f}M: {_range(fwd)} YoY; {g['display']}{tail}")
+        guide_text = (f"{next_q} outlook ({g['doc']}): '{g['quote']}'" + (f", that is {lvl} on {g['prev_label']}'s {_m(g['prev_sales_k'])}" if sq else "")
+                      + f", against {g['prior_label']}'s {_m(g['prior_sales_k'])}: {_range(fwd)} YoY; {g['display']}{tail}")
         cat3 = f"(3) The {next_q} guide — net sales {lvl} ({_range(fwd)} YoY), one quarter only"
         guide_ids = [g["source"], g["prior_source"]]
         fwd_note = "the next quarter's net sales as growth on the year-ago quarter" + (", from the change on the quarter before that the filing states" if sq else ", from the dollar figure the filing states")
@@ -263,6 +280,7 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_ids = [w["source"]] if w else []
         fwd_note = "no net sales guide in numbers in any filing for the next quarter: the latest quarter's growth (the UNP rule)"
     guide_ids += [year["source"]] if year else []
+    guide_ids += [fyg["prior_source"]] if fyg else []
 
     # the dividend: the latest rate a filing states, the 10-K's or a later 8-K's
     divs = [d for d in facts["dividends"] if h["published"] < d["published"] <= as_of]
@@ -345,6 +363,9 @@ def build(as_of, facts, raw, spx, engine, out):
     rev_text = "; ".join([f"Net sales: {latest['sales_note']}", latest["margin_note"], latest["inventory_note"], latest["eps_note"], latest["activity_note"]]
                          + [f"company action: {n['text']}" for n in notes if n["topic"] == "action"] + [f"the release: '{latest['outlook']}'"])
     R = repr
+    fy_rev = sum(fyg["level_k"]) / 2e6 if fyg else rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
+    fy_rev_label = (f"the midpoint of the {fy_now} net sales range of {_m(fyg['level_k'][0])}-{_m(fyg['level_k'][1])[1:]} ({fyg['doc']})" if fyg else
+                    f"the {fwd_label}, YoY, applied to the year (no {fy_now} net sales guide in numbers)")
     head = f'''#!/usr/bin/env python3
 """
 AMAT Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
@@ -417,8 +438,8 @@ GUIDE_TEXT      = {R(guide_text)}
 HISTORY_NOTE    = ""
 MARGIN_GUIDED   = False   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = PREV_FY_MARGIN
-FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fwd) / 2 / 100):.4f}
-FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year (no {fy_now} net sales guide in numbers)")}
+FY_REVENUE_B    = {fy_rev:.4f}
+FY_REVENUE_LABEL = {R(fy_rev_label)}
 SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
