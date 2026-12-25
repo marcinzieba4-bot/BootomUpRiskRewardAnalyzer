@@ -19,7 +19,7 @@ The method r2 inputs (decided before any AMAT model was built; retro/README.md, 
     release (2014-11-14). FY2014 to FY2017 pass the one-off test and are GAAP: $0.90 ($0.87 from the 10-K, which raised the income taxes), $1.12,
     $1.54 and $3.17. FY2018 to FY2021 pass it too: $3.23, $2.86, $3.92 and $6.40. FY2018 is $2.96 from the Q4 FY2019 release (2019-11-15), which
     restates it for a new revenue standard ('restated' on the full-year actuals: a year takes the latest filing that reports it), and FY2017 $3.25
-    from the FY2019 10-K,
+    from the FY2019 10-K. FY2022 to FY2026 pass it as well: $7.44, $8.11, $8.61, $8.66 and $12.62,
   - current-FY EPS: no filing guides a year's EPS, so the last full year's stands (the rollover rule); a guide for one quarter's EPS is display only,
   - forward growth: the next quarter's net sales where a filing gives it in numbers, against the year-ago quarter: the preliminary figure of
     2009-02-02 (the AMD rule for early results) and the change on the quarter before in the call transcript filed on 2009-11-12 (the AMD and MRVL
@@ -27,7 +27,8 @@ The method r2 inputs (decided before any AMAT model was built; retro/README.md, 
     "approximately flat" is 0%, "up a couple of percentage points" is 2%, "up slightly" is words (the
     latest quarter's growth then stands in, the UNP rule, as on every other date). "More than 30 percent" for fiscal 2010 is one-sided: words. The
     ranges for fiscal 2012's and 2018's net sales set the segment bridge's year only. A filing may withdraw a quarter's outlook ('withdrawn', the
-    LRCX and LOW encoding: the 8-K of 2020-03-23): it voids every earlier one for the quarter, and the latest quarter's growth stands in,
+    LRCX and LOW encoding: the 8-K of 2020-03-23): it voids every earlier one for the quarter, and the latest quarter's growth stands in. A filing
+    may revise it in numbers (the press release of 2022-10-12): the later range counts from its date,
   - no margin guide: no guided step. Margins, costs and inventories are as reported: the company prints no margin without its one-off items,
   - each quarter is compared with the year-ago column of its own release; inventories with the year-ago release,
   - dividend: $0.06 a quarter to March 2010, then the latest rate a filing states ('dividends'). New orders, backlog, segments and regions are display only (the LRCX, ASML and TXN rule).
@@ -43,6 +44,7 @@ Usage
   python3 retro/build_amat.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_amat.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_amat.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
+  python3 retro/build_amat.py --weekly 2022-01-03 2026-12-18      # 259 dates, 2022-01-07 .. 2026-12-18
   python3 retro/build_amat.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AMAT/20*/ --no-index
 """
