@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $36.69 | Corning Incorporated, Q3 2021 results | 3.00 | -0.46 | 6.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.0% | -15.9pp | -12.0% | ✓ |
 | 2021-12-23 | $36.75 | Corning Incorporated, Q3 2021 results | 3.00 | -0.47 | 6.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.8% | -15.2pp | -12.3% | ✓ |
 | 2021-12-31 | $37.23 | Corning Incorporated, Q3 2021 results | 3.00 | -0.49 | 7.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.3% | -15.1pp | -13.4% | ✓ |
+| 2022-01-07 | $37.97 | Corning Incorporated, Q3 2021 results | 3.00 | -0.43 | 8.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.7% | -16.9pp | -15.3% | ✓ |
+| 2022-01-14 | $37.09 | Corning Incorporated, Q3 2021 results | 3.00 | -0.36 | 6.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.6% | -16.9pp | -13.6% | ✓ |
+| 2022-01-21 | $35.06 | Corning Incorporated, Q3 2021 results | 3.00 | -0.22 | 4.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -6.9% | -20.0pp | -8.8% | ✓ |
+| 2022-01-27 | $40.56 | Corning Incorporated, Q4 and full-year 2021 results | 2.30 | -1.01 | 3.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.5% | -34.5pp | -21.5% | ✓ |
+| 2022-02-04 | $42.19 | Corning Incorporated, Q4 and full-year 2021 results | 2.30 | -1.15 | 4.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.3% | -31.4pp | -24.7% | ✓ |
+| 2022-02-11 | $41.87 | Corning Incorporated, Q4 and full-year 2021 results | 2.30 | -1.11 | 4.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.2% | -35.0pp | -24.2% | ✓ |
+| 2022-02-18 | $41.70 | Corning Incorporated, Q4 and full-year 2021 results | 2.30 | -1.09 | 4.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.2% | -36.2pp | -24.1% | ✓ |
+| 2022-02-25 | $41.10 | Corning Incorporated, Q4 and full-year 2021 results | 2.30 | -1.04 | 3.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.8% | -34.7pp | -23.1% | ✓ |
+| 2022-03-04 | $38.85 | Corning Incorporated, Q4 and full-year 2021 results | 2.30 | -0.84 | 2.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.4% | -29.9pp | -18.7% | ✓ |
+| 2022-03-11 | $36.44 | Corning Incorporated, Q4 and full-year 2021 results | 2.30 | -0.50 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -3.6% | -28.4pp | -13.4% | ✓ |
+| 2022-03-18 | $38.02 | Corning Incorporated, Q4 and full-year 2021 results | 2.30 | -0.74 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.2% | -27.5pp | -17.0% | ✓ |
+| 2022-03-25 | $38.37 | Corning Incorporated, Q4 and full-year 2021 results | 2.30 | -0.77 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.6% | -27.3pp | -17.8% | ✓ |
+| 2022-04-01 | $36.36 | Corning Incorporated, Q4 and full-year 2021 results | 2.30 | -0.47 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.1% | -22.3pp | -13.4% | ✓ |
+| 2022-04-08 | $34.09 | Corning Incorporated, Q4 and full-year 2021 results | 2.30 | -0.19 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +0.9% | -17.9pp | -7.7% | ✓ |
+| 2022-04-14 | $33.69 | Corning Incorporated, Q4 and full-year 2021 results | 2.30 | -0.06 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +0.0% | -19.7pp | -6.8% | ✗ |
+| 2022-04-22 | $33.80 | Corning Incorporated, Q4 and full-year 2021 results | 2.30 | -0.06 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -0.1% | -20.5pp | -7.2% | ✗ |
+| 2022-04-27 | $36.07 | Corning Incorporated, Q1 2022 results | 2.15 | -0.66 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.0% | -32.0pp | -13.1% | ✓ |
+| 2022-05-06 | $36.86 | Corning Incorporated, Q1 2022 results | 2.15 | -0.79 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.3% | -32.1pp | -14.9% | ✓ |
+| 2022-05-13 | $35.54 | Corning Incorporated, Q1 2022 results | 2.15 | -0.55 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.7% | -30.3pp | -11.6% | ✓ |
+| 2022-05-20 | $33.13 | Corning Incorporated, Q1 2022 results | 2.15 | -0.18 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +13.9% | -25.5pp | -4.9% | ✓ |
+| 2022-05-27 | $35.65 | Corning Incorporated, Q1 2022 results | 2.15 | -0.56 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.2% | -23.5pp | -11.4% | ✓ |
+| 2022-06-03 | $35.84 | Corning Incorporated, Q1 2022 results | 2.15 | -0.59 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.4% | -21.3pp | -11.6% | ✓ |
+| 2022-06-10 | $33.28 | Corning Incorporated, Q1 2022 results | 2.15 | -0.18 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +17.4% | -23.4pp | -4.5% | ✓ |
+| 2022-06-17 | $31.88 | Corning Incorporated, Q1 2022 results | 2.15 | -0.04 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +28.5% | -24.2pp | -0.0% | ✗ |
+| 2022-06-24 | $32.76 | Corning Incorporated, Q1 2022 results | 2.15 | -0.12 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +28.6% | -14.0pp | -2.4% | ✓ |
+| 2022-07-01 | $31.91 | Corning Incorporated, Q1 2022 results | 2.15 | -0.03 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +28.1% | -18.4pp | +0.4% | ✗ |
+| 2022-07-08 | $32.61 | Corning Incorporated, Q1 2022 results | 2.15 | -0.10 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.8% | -7.5pp | -1.5% | ✓ |
+| 2022-07-15 | $33.20 | Corning Incorporated, Q1 2022 results | 2.15 | -0.16 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +44.5% | -4.8pp | -2.6% | ✗ |
+| 2022-07-22 | $34.37 | Corning Incorporated, Q1 2022 results | 2.15 | -0.38 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.4% | -8.4pp | -5.3% | ✗ |
+| 2022-07-27 | $35.95 | Corning Incorporated, Q2 2022 results | 2.15 | -0.98 | 3.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.4% | -13.7pp | -9.0% | ✓ |
+| 2022-08-05 | $35.80 | Corning Incorporated, Q2 2022 results | 2.15 | -0.96 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.7% | -16.7pp | -8.2% | ✓ |
+| 2022-08-12 | $37.54 | Corning Incorporated, Q2 2022 results | 2.15 | -1.14 | 4.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.6% | -17.4pp | -12.2% | ✓ |
+| 2022-08-19 | $36.19 | Corning Incorporated, Q2 2022 results | 2.15 | -1.00 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.3% | -17.4pp | -8.4% | ✓ |
+| 2022-08-26 | $34.64 | Corning Incorporated, Q2 2022 results | 2.15 | -0.82 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.3% | -13.4pp | -3.8% | ✓ |
+| 2022-09-02 | $33.15 | Corning Incorporated, Q2 2022 results | 2.15 | -0.52 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.0% | -14.1pp | +1.0% | ✗ |
+| 2022-09-09 | $33.64 | Corning Incorporated, Q2 2022 results | 2.15 | -0.60 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.4% | -9.3pp | +0.0% | ✓ |
+| 2022-09-16 | $32.06 | Corning Incorporated, Q2 2022 results | 2.15 | -0.36 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.8% | -8.2pp | +5.6% | ✗ |
+| 2022-09-23 | $30.31 | Corning Incorporated, Q2 2022 results | 2.15 | -0.17 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +54.7% | -3.8pp | +12.6% | ✗ |
+| 2022-09-30 | $29.02 | Corning Incorporated, Q2 2022 results | 2.15 | -0.04 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +63.3% | -1.2pp | +18.6% | ✓ |
+| 2022-10-07 | $30.46 | Corning Incorporated, Q2 2022 results | 2.15 | -0.18 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +52.1% | -8.1pp | +13.9% | ✗ |
+| 2022-10-14 | $30.20 | Corning Incorporated, Q2 2022 results | 2.15 | -0.16 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +62.5% | -4.7pp | +16.1% | ✗ |
+| 2022-10-21 | $32.19 | Corning Incorporated, Q2 2022 results | 2.15 | -0.38 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +53.0% | -6.5pp | +10.0% | ✗ |
+| 2022-10-26 | $32.39 | Corning Incorporated, Q3 2022 results | 2.00 | -1.00 | 4.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.7% | -5.4pp | +10.3% | ✗ |
+| 2022-11-04 | $32.89 | Corning Incorporated, Q3 2022 results | 2.00 | -1.05 | 4.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.7% | -5.3pp | +10.2% | ✗ |
+| 2022-11-11 | $34.46 | Corning Incorporated, Q3 2022 results | 2.00 | -1.28 | 6.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.4% | -5.2pp | +6.4% | ✗ |
+| 2022-11-18 | $33.89 | Corning Incorporated, Q3 2022 results | 2.00 | -1.13 | 5.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.6% | -8.3pp | +9.2% | ✗ |
+| 2022-11-25 | $34.12 | Corning Incorporated, Q3 2022 results | 2.00 | -1.26 | 6.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.0% | -3.9pp | +9.5% | ✗ |
+| 2022-12-02 | $34.00 | Corning Incorporated, Q3 2022 results | 2.00 | -1.14 | 6.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.4% | -0.3pp | +11.0% | ✗ |
+| 2022-12-09 | $33.02 | Corning Incorporated, Q3 2022 results | 2.00 | -1.05 | 4.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.7% | -3.5pp | +15.5% | ✗ |
+| 2022-12-16 | $32.30 | Corning Incorporated, Q3 2022 results | 2.00 | -0.98 | 4.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.1% | -5.3pp | +19.2% | ✗ |
+| 2022-12-23 | $31.75 | Corning Incorporated, Q3 2022 results | 2.00 | -0.94 | 3.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.7% | -2.2pp | +22.4% | ✗ |
+| 2022-12-30 | $31.94 | Corning Incorporated, Q3 2022 results | 2.00 | -0.95 | 3.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.2% | -2.2pp | +22.5% | ✗ |
+| 2023-01-06 | $35.38 | Corning Incorporated, Q3 2022 results | 2.00 | -1.25 | 8.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.0% | -14.0pp | +11.3% | ✗ |
+| 2023-01-13 | $36.07 | Corning Incorporated, Q3 2022 results | 2.00 | -1.30 | 11.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.3% | -14.0pp | +10.0% | ✗ |
+| 2023-01-20 | $35.84 | Corning Incorporated, Q3 2022 results | 2.00 | -1.29 | 10.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.3% | -9.1pp | +11.6% | ✗ |
+| 2023-01-27 | $36.80 | Corning Incorporated, Q3 2022 results | 2.00 | -1.36 | 15.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.7% | -10.4pp | +9.9% | ✗ |
+| 2023-02-01 | $35.28 | Corning Incorporated, Q4 and full-year 2022 results | 2.00 | -1.14 | 2.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.0% | +4.1pp | +15.4% | ✗ |
+| 2023-02-10 | $35.25 | Corning Incorporated, Q4 and full-year 2022 results | 2.00 | -1.15 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.9% | +5.3pp | +17.0% | ✗ |
+| 2023-02-17 | $35.58 | Corning Incorporated, Q4 and full-year 2022 results | 2.00 | -1.19 | 3.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.0% | +0.9pp | +16.9% | ✗ |
+| 2023-02-24 | $34.31 | Corning Incorporated, Q4 and full-year 2022 results | 2.00 | -1.04 | 2.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.5% | +0.4pp | +22.3% | ✗ |
+| 2023-03-03 | $35.27 | Corning Incorporated, Q4 and full-year 2022 results | 2.00 | -1.15 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.2% | -4.7pp | +19.9% | ✗ |
+| 2023-03-10 | $33.26 | Corning Incorporated, Q4 and full-year 2022 results | 2.00 | -0.91 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.1% | -6.7pp | +27.9% | ✗ |
+| 2023-03-17 | $32.82 | Corning Incorporated, Q4 and full-year 2022 results | 2.00 | -0.84 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +49.6% | +1.1pp | +30.5% | ✗ |
+| 2023-03-24 | $32.85 | Corning Incorporated, Q4 and full-year 2022 results | 2.00 | -0.84 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +58.7% | +10.1pp | +31.3% | ✗ |
+| 2023-03-31 | $35.28 | Corning Incorporated, Q4 and full-year 2022 results | 2.00 | -1.15 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.3% | -2.8pp | +22.9% | ✗ |
+| 2023-04-06 | $34.10 | Corning Incorporated, Q4 and full-year 2022 results | 2.00 | -1.01 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.1% | -5.7pp | +27.8% | ✓ |
+| 2023-04-14 | $34.78 | Corning Incorporated, Q4 and full-year 2022 results | 2.00 | -1.10 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.1% | -8.0pp | +25.8% | ✓ |
+| 2023-04-21 | $33.60 | Corning Incorporated, Q4 and full-year 2022 results | 2.00 | -0.94 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.8% | -0.2pp | +30.9% | ✓ |
+| 2023-04-26 | $32.24 | Corning Incorporated, Q1 2023 results | 2.00 | -0.65 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.0% | +4.4pp | +37.1% | ✗ |
+| 2023-05-05 | $31.48 | Corning Incorporated, Q1 2023 results | 2.00 | -0.55 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +51.4% | +11.4pp | +41.2% | ✗ |
+| 2023-05-12 | $30.99 | Corning Incorporated, Q1 2023 results | 2.00 | -0.50 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +58.8% | +13.8pp | +44.2% | ✗ |
+| 2023-05-19 | $31.32 | Corning Incorporated, Q1 2023 results | 2.00 | -0.54 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +60.8% | +15.4pp | +43.5% | ✗ |
+| 2023-05-26 | $31.53 | Corning Incorporated, Q1 2023 results | 2.00 | -0.56 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +60.5% | +19.3pp | +43.2% | ✗ |
+| 2023-06-02 | $31.51 | Corning Incorporated, Q1 2023 results | 2.00 | -0.55 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +65.9% | +24.2pp | +44.1% | ✗ |
+| 2023-06-09 | $32.78 | Corning Incorporated, Q1 2023 results | 2.00 | -0.75 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +62.1% | +19.4pp | +39.3% | ✗ |
+| 2023-06-16 | $35.85 | Corning Incorporated, Q1 2023 results | 2.00 | -1.18 | 3.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.9% | +8.0pp | +28.1% | ✗ |
+| 2023-06-23 | $33.86 | Corning Incorporated, Q1 2023 results | 2.00 | -0.93 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +59.6% | +17.8pp | +36.2% | ✗ |
+| 2023-06-30 | $35.04 | Corning Incorporated, Q1 2023 results | 2.00 | -1.09 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.5% | +13.9pp | +32.3% | ✗ |
+| 2023-07-07 | $34.70 | Corning Incorporated, Q1 2023 results | 2.00 | -1.04 | 2.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +57.4% | +12.7pp | +34.3% | ✗ |
+| 2023-07-14 | $33.56 | Corning Incorporated, Q1 2023 results | 2.00 | -0.88 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +65.0% | +22.8pp | +39.3% | ✗ |
+| 2023-07-21 | $33.22 | Corning Incorporated, Q1 2023 results | 2.00 | -0.82 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +69.0% | +26.8pp | +41.2% | ✗ |
+| 2023-07-26 | $34.40 | Corning Incorporated, Q2 2023 results | 2.00 | -0.96 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +67.4% | +24.5pp | +36.9% | ✗ |
+| 2023-08-04 | $33.10 | Corning Incorporated, Q2 2023 results | 2.00 | -0.76 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +98.6% | +54.2pp | +43.8% | ✗ |
+| 2023-08-11 | $32.43 | Corning Incorporated, Q2 2023 results | 2.00 | -0.63 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +107.3% | +61.4pp | +48.3% | ✗ |
+| 2023-08-18 | $32.15 | Corning Incorporated, Q2 2023 results | 2.00 | -0.59 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +110.8% | +60.2pp | +51.2% | ✗ |
+| 2023-08-25 | $32.43 | Corning Incorporated, Q2 2023 results | 2.00 | -0.63 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +112.8% | +63.6pp | +51.4% | ✗ |
+| 2023-09-01 | $32.86 | Corning Incorporated, Q2 2023 results | 2.00 | -0.71 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +110.8% | +64.7pp | +50.8% | ✗ |
+| 2023-09-08 | $31.37 | Corning Incorporated, Q2 2023 results | 2.00 | -0.48 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +137.1% | +88.4pp | +59.7% | ✗ |
+| 2023-09-15 | $31.23 | Corning Incorporated, Q2 2023 results | 2.00 | -0.47 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +156.9% | +105.0pp | +62.6% | ✗ |
+| 2023-09-22 | $31.22 | Corning Incorporated, Q2 2023 results | 2.00 | -0.47 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +160.7% | +102.5pp | +64.9% | ✗ |
+| 2023-09-29 | $30.47 | Corning Incorporated, Q2 2023 results | 2.00 | -0.38 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +170.8% | +112.2pp | +71.2% | ✗ |
+| 2023-10-06 | $29.58 | Corning Incorporated, Q2 2023 results | 2.00 | -0.30 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +196.1% | +136.4pp | +79.0% | ✗ |
+| 2023-10-13 | $27.93 | Corning Incorporated, Q2 2023 results | 2.00 | -0.12 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +214.1% | +157.2pp | +92.4% | ✗ |
+| 2023-10-20 | $27.17 | Corning Incorporated, Q2 2023 results | 2.00 | +0.16 | 1.16x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +222.1% | +159.4pp | +100.7% | ✓ |
+| 2023-10-25 | $26.78 | Corning Incorporated, Q3 2023 results | 2.00 | +0.06 | 1.11x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +234.8% | +169.2pp | +106.1% | ✓ |
+| 2023-11-03 | $27.93 | Corning Incorporated, Q3 2023 results | 2.00 | -0.25 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +221.3% | +160.8pp | +101.0% | ✗ |
+| 2023-11-10 | $27.68 | Corning Incorporated, Q3 2023 results | 2.00 | -0.02 | 1.23x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +228.0% | +170.1pp | +105.6% | ✓ |
+| 2023-11-17 | $28.48 | Corning Incorporated, Q3 2023 results | 2.00 | -0.29 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +192.5% | +141.7pp | +102.4% | ✗ |
+| 2023-11-24 | $28.20 | Corning Incorporated, Q3 2023 results | 2.00 | -0.27 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +200.9% | +150.8pp | +106.8% | ✗ |
+| 2023-12-01 | $28.84 | Corning Incorporated, Q3 2023 results | 2.00 | -0.32 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +195.2% | +143.9pp | +104.1% | ✗ |
+| 2023-12-08 | $29.11 | Corning Incorporated, Q3 2023 results | 2.00 | -0.35 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +210.9% | +159.3pp | +104.7% | ✗ |
+| 2023-12-15 | $30.46 | Corning Incorporated, Q3 2023 results | 2.00 | -0.48 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +196.6% | +148.9pp | +98.5% | ✗ |
+| 2023-12-22 | $30.23 | Corning Incorporated, Q3 2023 results | 2.00 | -0.46 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +199.8% | +152.2pp | +102.6% | ✗ |
+| 2023-12-29 | $30.45 | Corning Incorporated, Q3 2023 results | 2.00 | -0.46 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +199.6% | +151.9pp | +103.3% | ✗ |
+| 2024-01-05 | $30.57 | Corning Incorporated, Q3 2023 results | 2.00 | -0.48 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +197.4% | +147.4pp | +104.7% | ✗ |
+| 2024-01-12 | $30.60 | Corning Incorporated, Q3 2023 results | 2.00 | -0.48 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +194.5% | +145.7pp | +106.9% | ✗ |
+| 2024-01-19 | $30.44 | Corning Incorporated, Q3 2023 results | 2.00 | -0.46 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +216.8% | +170.5pp | +110.5% | ✗ |
+| 2024-01-26 | $30.86 | Corning Incorporated, Q3 2023 results | 2.00 | -0.51 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +214.9% | +169.9pp | +110.1% | ✗ |
+| 2024-01-31 | $32.49 | Corning Incorporated, Q4 and full-year 2023 results | 2.20 | -0.56 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +224.7% | +178.4pp | +102.2% | ✗ |
+| 2024-02-09 | $32.04 | Corning Incorporated, Q4 and full-year 2023 results | 2.20 | -0.48 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +317.1% | +275.8pp | +109.8% | ✗ |
+| 2024-02-16 | $31.91 | Corning Incorporated, Q4 and full-year 2023 results | 2.20 | -0.44 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +325.3% | +285.9pp | +114.8% | ✗ |
+| 2024-02-23 | $32.69 | Corning Incorporated, Q4 and full-year 2023 results | 2.20 | -0.60 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +351.2% | +314.0pp | +114.6% | ✗ |
+| 2024-03-01 | $32.45 | Corning Incorporated, Q4 and full-year 2023 results | 2.20 | -0.55 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +370.3% | +333.8pp | +121.5% | ✗ |
+| 2024-03-08 | $32.71 | Corning Incorporated, Q4 and full-year 2023 results | 2.20 | -0.60 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +283.8% | +249.6pp | +125.6% | ✗ |
+| 2024-03-15 | $32.51 | Corning Incorporated, Q4 and full-year 2023 results | 2.20 | -0.56 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +304.1% | +271.7pp | +132.2% | ✗ |
+| 2024-03-22 | $32.57 | Corning Incorporated, Q4 and full-year 2023 results | 2.20 | -0.57 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +289.4% | +262.1pp | +136.8% | ✗ |
+| 2024-03-28 | $32.96 | Corning Incorporated, Q4 and full-year 2023 results | 2.20 | -0.63 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +321.9% | +297.9pp | +139.5% | ✗ |
+| 2024-04-05 | $32.54 | Corning Incorporated, Q4 and full-year 2023 results | 2.20 | -0.56 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +361.5% | +332.2pp | +147.7% | ✗ |
+| 2024-04-12 | $31.49 | Corning Incorporated, Q4 and full-year 2023 results | 2.20 | -0.37 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +450.9% | +415.1pp | +163.6% | ✗ |
+| 2024-04-19 | $31.27 | Corning Incorporated, Q4 and full-year 2023 results | 2.20 | -0.34 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +432.8% | +386.5pp | +173.1% | ✗ |
+| 2024-04-26 | $31.33 | Corning Incorporated, Q4 and full-year 2023 results | 2.20 | -0.34 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +468.6% | +425.2pp | +180.6% | ✗ |
+| 2024-05-01 | $33.48 | Corning Incorporated, Q1 2024 results | 2.20 | -0.31 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +379.4% | +332.5pp | +168.9% | ✗ |
+| 2024-05-10 | $34.17 | Corning Incorporated, Q1 2024 results | 2.20 | -0.40 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +453.6% | +409.2pp | +171.6% | ✗ |
+| 2024-05-17 | $35.35 | Corning Incorporated, Q1 2024 results | 2.20 | -0.64 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +448.9% | +406.6pp | +171.3% | ✗ |
+| 2024-05-24 | $36.28 | Corning Incorporated, Q1 2024 results | 2.20 | -0.79 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +441.0% | +397.5pp | +171.8% | ✗ |
+| 2024-05-31 | $37.26 | Corning Incorporated, Q1 2024 results | 2.20 | -0.93 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +392.2% | +346.0pp | +170.6% | ✗ |
+| 2024-06-07 | $36.93 | Corning Incorporated, Q1 2024 results | 2.20 | -0.88 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +386.9% | +346.1pp | +180.6% | ✗ |
+| 2024-06-14 | $37.25 | Corning Incorporated, Q1 2024 results | 2.20 | -0.92 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +387.1% | +347.7pp | +185.0% | ✗ |
+| 2024-06-21 | $40.05 | Corning Incorporated, Q1 2024 results | 2.20 | -1.29 | 3.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +392.3% | +352.4pp | +170.4% | ✗ |
+| 2024-06-28 | $38.85 | Corning Incorporated, Q1 2024 results | 2.20 | -1.13 | 3.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +474.7% | +438.1pp | +187.0% | ✗ |
+| 2024-07-05 | $38.44 | Corning Incorporated, Q1 2024 results | 2.20 | -1.09 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +417.8% | +380.8pp | +197.5% | ✗ |
+| 2024-07-12 | $45.62 | Corning Incorporated, Q1 2024 results | 2.20 | -1.63 | 4.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +323.3% | +285.9pp | +156.7% | ✗ |
+| 2024-07-19 | $44.31 | Corning Incorporated, Q1 2024 results | 2.20 | -1.61 | 3.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +254.0% | +215.9pp | +169.6% | ✗ |
+| 2024-07-26 | $42.85 | Corning Incorporated, Q1 2024 results | 2.20 | -1.58 | 3.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +247.5% | +209.0pp | +183.5% | ✗ |
+| 2024-07-31 | $40.01 | Corning Incorporated, Q2 2024 results | 2.00 | -0.48 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +243.6% | +206.2pp | +205.8% | ✗ |
+| 2024-08-09 | $38.45 | Corning Incorporated, Q2 2024 results | 2.00 | -0.30 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +336.7% | +288.9pp | +224.5% | ✗ |
+| 2024-08-16 | $40.20 | Corning Incorporated, Q2 2024 results | 2.00 | -0.51 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +318.5% | +275.8pp | +215.2% | ✗ |
+| 2024-08-23 | $41.94 | Corning Incorporated, Q2 2024 results | 2.00 | -1.04 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +262.6% | +223.8pp | +206.5% | ✗ |
+| 2024-08-30 | $41.85 | Corning Incorporated, Q2 2024 results | 2.00 | -1.00 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +260.7% | +221.6pp | +211.1% | ✗ |
+| 2024-09-06 | $40.64 | Corning Incorporated, Q2 2024 results | 2.00 | -0.56 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +285.2% | +239.9pp | +223.6% | ✗ |
+| 2024-09-13 | $42.50 | Corning Incorporated, Q2 2024 results | 2.00 | -1.13 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +296.8% | +258.2pp | +213.4% | ✗ |
+| 2024-09-20 | $44.50 | Corning Incorporated, Q2 2024 results | 2.00 | -1.52 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +242.4% | +205.8pp | +202.3% | ✗ |
+| 2024-09-27 | $44.87 | Corning Incorporated, Q2 2024 results | 2.00 | -1.61 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +254.3% | +216.7pp | +203.3% | ✗ |
+| 2024-10-04 | $44.88 | Corning Incorporated, Q2 2024 results | 2.00 | -1.60 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +270.8% | +233.9pp | +206.6% | ✗ |
+| 2024-10-11 | $46.46 | Corning Incorporated, Q2 2024 results | 2.00 | -1.80 | 3.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +242.1% | +205.2pp | +199.3% | ✗ |
+| 2024-10-18 | $46.66 | Corning Incorporated, Q2 2024 results | 2.00 | -1.93 | 3.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +187.7% | +154.6pp | +200.5% | ✗ |
+| 2024-10-25 | $46.25 | Corning Incorporated, Q2 2024 results | 2.00 | -1.77 | 3.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +172.3% | +138.5pp | +205.0% | ✗ |
+| 2024-10-30 | $48.04 | Corning Incorporated, Q3 2024 results | 2.20 | -0.91 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +161.3% | +128.5pp | +194.8% | ✗ |
+| 2024-11-08 | $48.72 | Corning Incorporated, Q3 2024 results | 2.20 | -1.03 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +122.4% | +97.0pp | +192.3% | ✗ |
+| 2024-11-15 | $46.49 | Corning Incorporated, Q3 2024 results | 2.20 | -0.53 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +150.2% | +118.9pp | +207.6% | ✗ |
+| 2024-11-22 | $48.52 | Corning Incorporated, Q3 2024 results | 2.20 | -0.97 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +99.1% | +80.8pp | +195.8% | ✗ |
+| 2024-11-29 | $48.67 | Corning Incorporated, Q3 2024 results | 2.20 | -1.00 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +120.5% | +97.2pp | +195.5% | ✗ |
+| 2024-12-06 | $49.56 | Corning Incorporated, Q3 2024 results | 2.20 | -1.14 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +132.4% | +110.2pp | +191.5% | ✗ |
+| 2024-12-13 | $48.15 | Corning Incorporated, Q3 2024 results | 2.20 | -0.89 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +116.2% | +97.1pp | +200.6% | ✗ |
+| 2024-12-20 | $47.31 | Corning Incorporated, Q3 2024 results | 2.20 | -0.69 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +140.7% | +115.0pp | +206.7% | ✗ |
+| 2024-12-27 | $47.78 | Corning Incorporated, Q3 2024 results | 2.20 | -0.78 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +204.3% | - |
+| 2025-01-03 | $47.50 | Corning Incorporated, Q3 2024 results | 2.20 | -0.61 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +208.1% | - |
+| 2025-01-10 | $47.12 | Corning Incorporated, Q3 2024 results | 2.20 | -0.45 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +213.1% | - |
+| 2025-01-17 | $49.84 | Corning Incorporated, Q3 2024 results | 2.20 | -1.14 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +198.5% | - |
+| 2025-01-24 | $54.25 | Corning Incorporated, Q3 2024 results | 2.20 | -1.55 | 3.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +175.9% | - |
+| 2025-01-30 | $49.99 | Corning Incorporated, Q4 and full-year 2024 results | 3.00 | -0.67 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +201.5% | - |
+| 2025-02-07 | $52.97 | Corning Incorporated, Q4 and full-year 2024 results | 3.00 | -0.77 | 3.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +186.1% | - |
+| 2025-02-14 | $52.54 | Corning Incorporated, Q4 and full-year 2024 results | 3.00 | -0.77 | 2.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +189.4% | - |
+| 2025-02-21 | $51.49 | Corning Incorporated, Q4 and full-year 2024 results | 3.00 | -0.67 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +196.0% | - |
+| 2025-02-28 | $50.15 | Corning Incorporated, Q4 and full-year 2024 results | 3.00 | -0.67 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +203.9% | - |
+| 2025-03-07 | $45.93 | Corning Incorporated, Q4 and full-year 2024 results | 3.00 | -0.02 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +232.4% | - |
+| 2025-03-14 | $46.75 | Corning Incorporated, Q4 and full-year 2024 results | 3.00 | -0.20 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +227.7% | - |
+| 2025-03-21 | $48.53 | Corning Incorporated, Q4 and full-year 2024 results | 3.00 | -0.63 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +217.0% | - |
+| 2025-03-28 | $45.86 | Corning Incorporated, Q4 and full-year 2024 results | 3.00 | +0.04 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +236.3% | - |
+| 2025-04-04 | $39.07 | Corning Incorporated, Q4 and full-year 2024 results | 3.00 | +1.29 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +295.6% | - |
+| 2025-04-11 | $41.26 | Corning Incorporated, Q4 and full-year 2024 results | 3.00 | +0.95 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +274.2% | - |
+| 2025-04-17 | $41.52 | Corning Incorporated, Q4 and full-year 2024 results | 3.00 | +0.92 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +270.9% | - |
+| 2025-04-25 | $44.18 | Corning Incorporated, Q4 and full-year 2024 results | 3.00 | +0.53 | 0.99x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +247.5% | - |
+| 2025-04-30 | $44.38 | Corning Incorporated, Q1 2025 results | 2.85 | -0.42 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +245.6% | - |
+| 2025-05-09 | $45.08 | Corning Incorporated, Q1 2025 results | 2.85 | -0.62 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +238.7% | - |
+| 2025-05-16 | $48.22 | Corning Incorporated, Q1 2025 results | 2.85 | -0.88 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +213.3% | - |
+| 2025-05-23 | $48.36 | Corning Incorporated, Q1 2025 results | 2.85 | -1.01 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +210.1% | - |
+| 2025-05-30 | $49.59 | Corning Incorporated, Q1 2025 results | 2.85 | -0.85 | 2.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +200.3% | - |
+| 2025-06-06 | $50.71 | Corning Incorporated, Q1 2025 results | 2.85 | -0.88 | 3.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +190.8% | - |
+| 2025-06-13 | $49.60 | Corning Incorporated, Q1 2025 results | 2.85 | -1.01 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +195.0% | - |
+| 2025-06-20 | $50.42 | Corning Incorporated, Q1 2025 results | 2.85 | -1.01 | 2.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +188.0% | - |
+| 2025-06-27 | $51.82 | Corning Incorporated, Q1 2025 results | 2.85 | -0.95 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +175.1% | - |
+| 2025-07-03 | $53.04 | Corning Incorporated, Q1 2025 results | 2.85 | -0.95 | 4.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +163.2% | - |
+| 2025-07-11 | $51.60 | Corning Incorporated, Q1 2025 results | 2.85 | -0.85 | 3.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +166.4% | - |
+| 2025-07-18 | $54.01 | Corning Incorporated, Q1 2025 results | 2.85 | -0.95 | 5.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +151.7% | - |
+| 2025-07-25 | $55.36 | Corning Incorporated, Q1 2025 results | 2.85 | -0.95 | 7.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +144.0% | - |
+| 2025-07-30 | $62.61 | Corning Incorporated, Q2 2025 results | 2.70 | -1.05 | 12.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +116.0% | - |
+| 2025-08-08 | $65.77 | Corning Incorporated, Q2 2025 results | 2.70 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +103.8% | - |
+| 2025-08-15 | $65.44 | Corning Incorporated, Q2 2025 results | 2.70 | -1.07 | 528.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +102.5% | - |
+| 2025-08-22 | $65.77 | Corning Incorporated, Q2 2025 results | 2.70 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +99.3% | - |
+| 2025-08-29 | $67.03 | Corning Incorporated, Q2 2025 results | 2.70 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +93.9% | - |
+| 2025-09-05 | $71.19 | Corning Incorporated, Q2 2025 results | 2.70 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +81.0% | - |
+| 2025-09-12 | $77.04 | Corning Incorporated, Q2 2025 results | 2.70 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +64.6% | - |
+| 2025-09-19 | $79.56 | Corning Incorporated, Q2 2025 results | 2.70 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +57.6% | - |
+| 2025-09-26 | $79.35 | Corning Incorporated, Q2 2025 results | 2.70 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +54.9% | - |
+| 2025-10-03 | $83.56 | Corning Incorporated, Q2 2025 results | 2.70 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +43.5% | - |
+| 2025-10-10 | $82.98 | Corning Incorporated, Q2 2025 results | 2.70 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +39.9% | - |
+| 2025-10-17 | $84.49 | Corning Incorporated, Q2 2025 results | 2.70 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +34.3% | - |
+| 2025-10-24 | $87.41 | Corning Incorporated, Q2 2025 results | 2.70 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +27.7% | - |
+| 2025-10-29 | $90.29 | Corning Incorporated, Q3 2025 results | 2.85 | -1.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.7% | - |
+| 2025-11-07 | $85.48 | Corning Incorporated, Q3 2025 results | 2.85 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +27.0% | - |
+| 2025-11-14 | $82.06 | Corning Incorporated, Q3 2025 results | 2.85 | -1.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +30.6% | - |
+| 2025-11-21 | $79.46 | Corning Incorporated, Q3 2025 results | 2.85 | -1.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +35.6% | - |
+| 2025-11-28 | $84.20 | Corning Incorporated, Q3 2025 results | 2.85 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.0% | - |
+| 2025-12-05 | $85.97 | Corning Incorporated, Q3 2025 results | 2.85 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +23.6% | - |
+| 2025-12-12 | $88.32 | Corning Incorporated, Q3 2025 results | 2.85 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.1% | - |
+| 2025-12-19 | $87.86 | Corning Incorporated, Q3 2025 results | 2.85 | -1.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +23.5% | - |
+| 2025-12-26 | $89.57 | Corning Incorporated, Q3 2025 results | 2.85 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $90.67 | Corning Incorporated, Q3 2025 results | 2.85 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $85.23 | Corning Incorporated, Q3 2025 results | 2.85 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $94.20 | Corning Incorporated, Q3 2025 results | 2.85 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $93.30 | Corning Incorporated, Q3 2025 results | 2.85 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-29 | $103.00 | Corning Incorporated, Q4 and full-year 2025 results | 2.65 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $122.16 | Corning Incorporated, Q4 and full-year 2025 results | 2.65 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $133.46 | Corning Incorporated, Q4 and full-year 2025 results | 2.65 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $139.51 | Corning Incorporated, Q4 and full-year 2025 results | 2.65 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $150.38 | Corning Incorporated, Q4 and full-year 2025 results | 2.65 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $123.29 | Corning Incorporated, Q4 and full-year 2025 results | 2.65 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $129.12 | Corning Incorporated, Q4 and full-year 2025 results | 2.65 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $124.58 | Corning Incorporated, Q4 and full-year 2025 results | 2.65 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $136.81 | Corning Incorporated, Q4 and full-year 2025 results | 2.65 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $147.92 | Corning Incorporated, Q4 and full-year 2025 results | 2.65 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $171.24 | Corning Incorporated, Q4 and full-year 2025 results | 2.65 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $164.38 | Corning Incorporated, Q4 and full-year 2025 results | 2.65 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $175.89 | Corning Incorporated, Q4 and full-year 2025 results | 2.65 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-29 | $151.90 | Corning Incorporated, Q1 2026 results | 2.85 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $186.94 | Corning Incorporated, Q1 2026 results | 2.85 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $191.81 | Corning Incorporated, Q1 2026 results | 2.85 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $194.05 | Corning Incorporated, Q1 2026 results | 2.85 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $181.16 | Corning Incorporated, Q1 2026 results | 2.85 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $177.58 | Corning Incorporated, Q1 2026 results | 2.85 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $179.20 | Corning Incorporated, Q1 2026 results | 2.85 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $194.92 | Corning Incorporated, Q1 2026 results | 2.85 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $221.05 | Corning Incorporated, Q1 2026 results | 2.85 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $196.79 | Corning Incorporated, Q1 2026 results | 2.85 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $190.89 | Corning Incorporated, Q1 2026 results | 2.85 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $154.61 | Corning Incorporated, Q1 2026 results | 2.85 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $146.65 | Corning Incorporated, Q1 2026 results | 2.85 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-29 | $124.05 | Corning Incorporated, Q2 2026 results | 2.35 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $165.68 | Corning Incorporated, Q2 2026 results | 2.35 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $165.99 | Corning Incorporated, Q2 2026 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $149.84 | Corning Incorporated, Q2 2026 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $148.98 | Corning Incorporated, Q2 2026 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $154.30 | Corning Incorporated, Q2 2026 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $166.40 | Corning Incorporated, Q2 2026 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $150.13 | Corning Incorporated, Q2 2026 results | 2.35 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $156.74 | Corning Incorporated, Q2 2026 results | 2.35 | -1.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $164.19 | Corning Incorporated, Q2 2026 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $156.68 | Corning Incorporated, Q2 2026 results | 2.35 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $132.00 | Corning Incorporated, Q2 2026 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $123.69 | Corning Incorporated, Q2 2026 results | 2.35 | -1.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-28 | $131.20 | Corning Incorporated, Q3 2026 results | 2.65 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $106.13 | Corning Incorporated, Q3 2026 results | 2.65 | -0.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $114.08 | Corning Incorporated, Q3 2026 results | 2.65 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $94.38 | Corning Incorporated, Q3 2026 results | 2.65 | -0.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $105.08 | Corning Incorporated, Q3 2026 results | 2.65 | -0.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $112.93 | Corning Incorporated, Q3 2026 results | 2.65 | -0.85 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $101.88 | Corning Incorporated, Q3 2026 results | 2.65 | -0.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $111.62 | Corning Incorporated, Q3 2026 results | 2.65 | -0.83 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

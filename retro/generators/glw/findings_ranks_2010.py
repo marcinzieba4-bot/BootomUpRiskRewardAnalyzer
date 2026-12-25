@@ -15,6 +15,8 @@ YEARS = (sys.argv[1] if len(sys.argv) > 1 else "2010,2011,2012,2013").split(",")
 R = []
 for f in sorted(glob.glob(os.path.join(REPO, "staging", "retrospective", "GLW", "20*", "outcome.json"))):
     a, o = json.load(open(f.replace("outcome.json", "analysis.json"))), json.load(open(f))
+    if a["as_of"][:4] not in YEARS or not o["horizons"].get("2y"):          # a window still open has no two-year return
+        continue
     m = open(f.replace("outcome.json", "model.py"), encoding="utf-8").read()
     x, h, e = a["metrics"], o["horizons"]["2y"], float(re.search(r"^EPP_TODAY_EPS\s+= ([\d.]+)", m, re.M)[1])
     if a["as_of"][:4] in YEARS:

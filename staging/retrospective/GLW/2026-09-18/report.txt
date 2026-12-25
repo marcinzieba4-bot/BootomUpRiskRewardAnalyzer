@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  GLW  ·  Corning Incorporated  ·  $150.13  ·  RETROSPECTIVE as of 2026-09-18
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.65  [OVERVALUED]
+  Point-in-time: 22 sources, latest published 2026-09-18; latest print Q2 FY26 (Jul 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Optical Communications        $  6.92  $ 6.92  $ 7.75    +0.00    +0.83
+    +34.7% revenue in FY25
+  Glass Innovations             $  6.52  $ 6.52  $ 7.30    +0.00    +0.78
+    +0.3% revenue in FY25
+  Automotive                    $  1.98  $ 1.98  $ 2.22    +0.00    +0.24
+    -2.8% revenue in FY25
+  Solar                         $  1.36  $ 1.36  $ 1.52    +0.00    +0.16
+    +42.3% revenue in FY25
+  Life Sciences and Emerging G  $  1.33  $ 1.33  $ 1.48    +0.00    +0.15
+    -0.8% revenue in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 18.11  $18.11  $20.27    +0.00    +2.16
+  FY2026E = FY25 $15.629B × (1 + 15.9%: the Q3 FY26 core sales guide (Q2 FY26 release), YoY, applied to the year (no FY26 revenue guide)); split pro rata to FY25 segment net sales at the company's constant exchange rates, recast (8-K of April 28, 2026)
+  Q2 FY26 (Jul 28): revenue $4.505B +16.6% YoY (+8.7% QoQ); inventories +11.1%; R&D + SG&A +14.7%;
+  gross margin 36.14% (+9.4bp); operating margin 15.49% (+65.7bp); EPS $0.64 vs $0.54
+  Revenue: $4,505M against $3,862M a year earlier and $4,144M the quarter before; margins as reported, special charges and credits included; inventories $3,426M against $3,084M a year earlier; diluted EPS $0.64 against $0.54 a year earlier; the company's core figure, which also leaves out an adjustment for hedged currency exposures and the hedges themselves, acquisition costs, restructuring and legal matters, is $0.78 against $0.60; 'Optical Communications grew sales 32% to $2.07 billion, including a 65% increase in Enterprise Networks, with Gen AI product sales growing significantly faster.'; 'Solar grew sales 90% and completed an extended maintenance shutdown and equipment upgrade at Corning’s solar wafer facility.'; company action: on May 6, 2026 the company sold NVIDIA, 'for an aggregate purchase price of $500 million', 'a warrant (the “Traditional Warrant”) to purchase up to 15 million shares of common stock of the Company, par value $0.50 per share (the “Common Stock”), at an exercise price of $180.00 per share' and a pre-funded warrant for up to 3 million shares, with a long-term supply partnership; company action: on September 11, 2026 the company agreed to sell common stock 'having an aggregate offering price of up to $2,000,000,000, from time to time, through an “at the market” equity offering program'; 'The company’s internal Springboard Plan is to grow sales to an annualized run rate of $20 billion by the end of 2026, $30 billion by the end of 2028, and $40 billion by the end of 2030.'; the release: 'We also expect an improving impact on earnings from Solar starting in Q3 as our ramp continues, building toward a revenue stream of more than $3 billion with strong profit and cash flow.'
+  Q3 FY26 outlook (Q2 FY26 release): 'In the third quarter, management expects core sales to grow approximately 16% year over year to a range of $4.9 billion to $5 billion' against Q3 FY25's core sales of $4.272B: +14.7% to +17% YoY; display only: 'core EPS to grow approximately 28% year over year to a range of $0.85 to $0.89'; no fiscal-year guide of reported figures
+
+  FY2026E EPS check:  $18.110B × 13.1% pre-tax with equity earnings × (1−15.1%) ÷ 0.875B  =  $2.31  (FY2026E: no guide of reported EPS, FY25's $1.83 stands)
+  FY2028E BEAR check: $18.110B × 13.1% ÷ 0.822B  =  $2.46  (scenario $1.64)
+  FY2028E BULL check: $20.270B × 13.5% ÷ 0.822B  =  $2.83  (scenario $2.59)
+  Every 1pp of that margin ≈ $0.176 EPS ≈ $5.06/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                       -110.0%   ≥-48.0%    ≥15.0%    ≥50.0%    +16.6%  ▲ BULL  ███░
+  Gross margin change                 -2560.0bp  ≥-1200.0bp  ≥160.0bp  ≥920.0bp    +9.4bp  ◦ BASE  ██░░
+  Opex growth less revenue             +43.0pp   ≤22.0pp    ≤0.0pp  ≤-19.0pp    -2.0pp  ▲ BULL  ███░
+  Inventory growth less revenue        +55.0pp   ≤25.0pp   ≤-6.0pp  ≤-18.0pp    -5.6pp  ◦ BASE  ██░░
+  Operating margin change             -22070.0bp  ≥-10910.0bp  ≥240.0bp  ≥6480.0bp   +65.7bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   3.80 / 4.00  (back-solved from $150.13 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.15  →  Gap -1.65  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenue +19.1%, gross margin 36.0%; Q2 gross margin 36.14% (+9bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 82.0x FY26E vs a 28.8x 8.7-yr ex-FY16 ex-FY17 ex-FY20 ex-FY23 ex-FY24 median (93rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q3 FY26 core sales guide (Q2 FY26 release) +14.7-17% vs a 4.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents of $2,504M, debt of $8,424M (Q2 FY26), FY25 free cash flow $1.413B (net cash provided by operating activities $2,695M less capital expenditures $1,282M), dividend $1.12 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +16.6%   -110.0%  -126.6%  Panel makers and carriers cut purchases
+  Gross margin change                   +9.4bp  -2560.0bp  -2569.4bp  Glass tanks run below capacity
+  Opex growth less revenue              -2.0pp   +43.0pp  +45.0pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue         -5.6pp   +55.0pp  +60.6pp  Inventory builds ahead of demand: tan…
+  Operating margin change              +65.7bp  -22070.0bp  -22135.7bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$49.27  (model)  /  $37.06 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: revenue went from +20.0% (Q1 FY26) to +16.6% YoY (Q2 FY26), +8.7% on the quarter before;
+  the bear case needs a downturn in gross margin (+9.4bp now)
+  and inventories (-5.6pp against revenue) giving way. A downturn shows up in glass
+  volume first, then in revenue; the bear needs it in gross margin as well, as tanks run below capacity.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.83  (FY2026E: no guide of reported EPS, FY25's $1.83 stands)
+  Min viable P/E at panic:          24x  [median of calendar-year P/E lows: 2018 23.3x, 2019 25.3x, 2021 27.3x, 2022 18.8x, 2025 21.3x, 2026 46.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $43.92/share
+  Current $150.13 vs Updated EPP $43.92:  +242%  ⚠ far above floor — large drawdown room
+  Bear $37.06 vs Updated EPP $43.92:  -16%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -48.0      -64.6   BASE floor (vs +17 now)
+  Gross margin change                        -1200.0    -1209.4   BASE floor (vs +9 now)
+  Opex growth less revenue                      22.0      +24.0   BASE floor (vs -2 now)
+  Inventory growth less revenue                 25.0      +30.6   BASE floor (vs -6 now)
+  Operating margin change                   -10910.0   -10975.7   BASE floor (vs +66 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.83 × (1+16.9%)² = $2.50
+  At 28x P/E (conservative):  $70.05/share
+  + Cumul. dividends (2yr):  +$2.31/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $70.05  (▼80.08 from $150.13)
+  Conservative total return:  -52% over 2yr  = -26%/yr
+
+  16.9% EPS growth is what is left once the premium multiple (82.0x)
+  mean-reverts to 28x. Breakeven at 28x needs FY2028E EPS of $5.28,
+  i.e. 69.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $77.05  –  $271.78  (at 38th pct of range)
+  Annual dividend:      $1.12/share  (yield 0.7%)
+  Realized vol:         72% annualized (1-yr daily log returns)
+  Beta vs broad market: 2.75
+  1-sigma range (1yr):  $41.89  –  $258.37  ($150.13 ± 72%)
+  2-sigma range (1yr):  $-66.36  –  $366.62
+  ────────────────────────────────────────────────────────────
+  Bear $37.06 requires:  ~1.0σ price move  (within normal vol range)
+  A maker of LCD glass, optical fiber and ceramic substrates: the stock is +92% off its November
+  low (52 weeks) while revenue went from +20.0% (Q1 FY26) to +16.6% YoY (Q2 FY26), +8.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.64   22.6x  $  37.06    12.0%      1.2%   +10.8pp  EPS -5.3%/yr (worst year FY18-FY25 ex-FY20 ex-FY23 ex-FY24, capped at 0%); P/E to its 10th pct
+  BASE        2.59   28.8x  $  74.59    42.0%      4.3%   +37.7pp  EPS +18.9%/yr (Q3 FY26 guide YoY + margin + buyback); P/E at its 8.7-yr ex-FY16 ex-FY17 ex-FY20 ex-FY23 ex-FY24 median
+  BULL        2.59   32.5x  $  84.17    38.7%     15.0%   +23.6pp  EPS +18.9%/yr (FY18-FY25 ex-FY20 ex-FY23 ex-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.59   71.0x  $ 183.89     7.3%     79.5%   -72.2pp  EPS +18.9%/yr (best 2-yr run FY18-FY25 ex-FY20 ex-FY23 ex-FY24, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $81.75  /  Market EV: $162.42  /  Current: $150.13
+  Conservative EV (2yr, ④): $70.05 + $2.31 divs = $72.36 total value
+  Downside (→ Bear $37.06): 75.3%   Upside (→ Bull $84.17): -43.9%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $150.13 the market needs $198.55 in two years —
+  above the BULL case. That is a market composite of 3.80 against a model
+  read of 2.15: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +242%    -1.65  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.20x    +242%    -0.80  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +242%    -1.62  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +242%    -1.78  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +242%    -1.62  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +242%    -1.35  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +204%    -1.65  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +242%    -1.65  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY26 print (October) — revenue against the Q3 FY26 core sales guide (Q2 FY26 release): +14.7-17% YoY
+  (2) Gross margin — +9.4bp in Q2 FY26: volume, mix and factory use, what must hold if revenue does not
+  (3) The Q3 FY26 guide — core sales $4.90B-$5.00B (+14.7% to +17% YoY), one quarter only
+  (4) Inventories — +11.1% against revenue +16.6% in Q2 FY26 (-5.6pp): tanks are idled if glass demand slows
+  (5) Capital structure at 82x — dividend of $0.28 a quarter: 'On February 11, 2026, Corning’s Board of Directors declared a quarterly dividend of $0.28 per share common stock' (FY2025 10-K); on share repurchases: 'In 2019, the Board authorized the repurchase of up to $5.0 billion of additional common stock', $2,973 million left at the end of 2025 (FY2025 10-K)
+  ✕ AVOID  |  EPP floor $43.92  |  ADD below ~$63.40  |  TRIM above $84.17
+════════════════════════════════════════════════════════════════════════
+

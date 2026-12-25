@@ -6709,7 +6709,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Hillrom, bought 2021-12-13, is quoted only: no print of the range holds its sales. EV and CRYPTO read and out of scope.
 <!-- BAX notes end -->
 <!-- GLW notes start -->
-  GLW (Corning Incorporated, NYSE: GLW, CIK 24741, hundred-and-ninety-ninth ticker): 2008-2021, 731 weekly dates (2008-01-04 to 2021-12-31), none refused. `gen_glw.py`, `gen_glw_2010.py`, `gen_glw_2014.py`, `build_glw.py`, own rule-T thresholds.
+  GLW (Corning Incorporated, NYSE: GLW, CIK 24741, hundred-and-ninety-ninth ticker): 2008-2026, 990 weekly dates (2008-01-04 to 2026-12-18), none refused. `gen_glw.py`, `gen_glw_2010.py`, `gen_glw_2014.py`, `build_glw.py`, own rule-T thresholds.
   Closes as traded; the annual reports' 48 quarterly highs and lows of 2003-2008 equal Yahoo's to the cent. The split of 2000 precedes the P/E window (from 2006).
   EPS is GAAP diluted from continuing operations: the company's figure excluding special items also removes the asbestos settlement's quarterly change in value, which recurs (the PPG rule, same settlement).
   2005 ($0.38 against $0.86) is distorted and takes the losses of 2001-2004 with it; 2008 ($3.32 against $1.53, valuation allowances released) is distorted by benefits and out from 2009-01-28. History: $1.16 and $1.34.
@@ -6728,6 +6728,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018 has a full-year sales guide ($11 billion, then $11.3 billion) and 2021 next-quarter guides, all of core sales, each read against core sales a year before (guide field `basis`). 2019 and 2020 have none: the latest quarter's growth less currency.
   RICH and AVOID on all 209, in all eight robustness variants. Bought sales, currency, the guides and the company's EPS move 0 to 2 classes; the last four quarters' core EPS moves 58, a five-year window 46, 2016 at $3.23 52.
   Samsung Display's preferred shares convert in April 2021 (Q2 EPS $(0.42)): 2021's one-off test must weigh it. EV and CRYPTO read and out of scope. The update of 2019-09-16 was never filed.
+  2022-2026 (259 dates, `gen_glw_2022.py`): GAAP $1.28, $1.54 and $1.83 (2021, 2022, 2025). 2023 ($0.68 against a core $1.70) and 2024 ($0.58 against $1.96) are out as distorted, every listed item counted: currency is the largest, and on the plain one-offs alone both would stay.
+  So $1.54 is the anchor from 2023-02-01 to 2026-01-23, up to 37 months old. Every release guides the next quarter's core sales in dollars, read against the year-ago quarter's; the 8-K of 2024-07-08 is a guide of its own. The company's yen rate moves from 107 to 120 in 2025, its base not recast.
+  The 8-Ks of 2025-04-29 and 2026-04-28 recast the segments: vintages for those lines alone. GENAI is a source of demand in the 10-Ks (data-center fiber), so out of scope; GLP1 out of scope. The Springboard plan, display price increases, NVIDIA's warrants and the stock program are text.
+  CHEAP 7, FAIR 26, RICH 226 (every date from 2025-05-09; RICH and AVOID on 2026-12-18). Keeping 2023 and 2024 moves 10 classes, the last four quarters' EPS 58, their core EPS 168, a five-year window 88, the company's EPS basis 35.
 <!-- GLW notes end -->
 <!-- AMAT notes start -->
   AMAT (Applied Materials, Inc., Nasdaq, CIK 6951, two-hundredth ticker) **2008-2009** (105 dates from 2008-01-04, none refused; `gen_amat.py`, `build_amat.py`, own rule-T thresholds). The fiscal year ends on the last Sunday of October.
