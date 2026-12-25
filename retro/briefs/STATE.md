@@ -48,7 +48,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | MDT | 2022-2026 | session_01XUZFMiGeiGBs375Hf9oFFa | 12-25 14:43 | merged, complete to 2026-12-18 (990 dates): 259 dates, RICH 168, CHEAP 66, FAIR 25 (EPS as reported: company's basis 71 classes; three/five-year P/E window 95/55; MiniMed left by a share exchange on 2026-10-15, no distribution record, as one 6; GLP1 on the watch list, words only) |
 | HPQ | 2022-2026 | session_01XUZFMix2ZawjfT14QQtpVm | 12-25 14:55 | merged, complete to 2026-12-18 (990 dates): 259 dates, RICH 160, CHEAP 61, FAIR 38 (GAAP EPS as before, not non-GAAP: 163 classes, the largest call; FY2021 and FY2018 kept, both out 92; 2015 separation encoding 67 as a split, none after 2025-06-13; 10-K/A of 2023-09-12 a vintage; selftext 63 misses not each traced by the session) |
 | DIS | 2022-2026 | session_01XUZFMj1asXDmUmdx9gmmeV | 12-25 14:55 | running |
-| AIG | 2022-2026 | session_01XUZFMhkv3Nasqv1oAota7y | 12-25 14:59 | running |
+| AIG | 2022-2026 | session_01XUZFMhkv3Nasqv1oAota7y | 12-25 14:59 | merged, complete to 2026-12-18 (990 dates): 259 dates, RICH 141, CHEAP 108, FAIR 10 (2021-2025 all kept; company's adjusted EPS not used 141-170 classes; 2018 kept out 107; 2021 with Corebridge at $11.95, no filing recasts it, pro forma $2.38 65; 2023 recast from the 8-K of 2024-06-24; kind CYCLICAL from the FY2023 10-K, label only) |
 | GE | 2022-2026 | session_01XUZFMhqQfm4TrJGX68kcgK | 12-25 15:07 | running |
 | CVS | 2022-2026 | session_01XUZFMjrnKKwXjWJ8YoNXwp | 12-25 15:10 | running |
 
