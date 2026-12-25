@@ -1602,6 +1602,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                                rd_k=100, rd_prior_k=100, sga_k=100, sga_prior_k=100, inventory_m=0.9, inventory_prior_m=0.1)),   # (ASML 2008-2009)
          # </ASML plant>
          # <GE plant>
+         "GE": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
+                    ind_pct=-60.0, fin_pct=-60.0, segm=-50.0, segm_bp=-999.0, ptm=-50.0, ptm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
+                    diluted_shares_m=1.0, sales_note="PLANTED", seg_note="PLANTED", margin_note="PLANTED", eps_note="PLANTED",
+                    orders_note="PLANTED", cash_note="PLANTED", next_print="PLANTED", source_title="PLANTED", rows={"PLANTED": "PLANTED"},
+                    raw=dict(rev_m=4, rev_prior_m=10, ind_m=4, ind_prior_m=10, fin_m=4, fin_prior_m=10, sp_m=-2, sp_prior_m=5, pti_m=-2,
+                             pti_prior_m=5, eps_q=0.01, eps_q_prior=9.99, dil_sh_m=1.0)),
          # </GE plant>
          # <DIS plant>
          # </DIS plant>
@@ -2061,6 +2067,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "ASML": dict(quarter="Q1 FY99", quote="PLANTED", display="PLANTED"),   # (ASML 2008-2009)
                # </ASML guide plant>
                # <GE guide plant>
+               "GE": dict(eps_bound="PLANTED", quote="PLANTED", note="PLANTED"),
                # </GE guide plant>
                # <DIS guide plant>
                # </DIS guide plant>
@@ -10079,6 +10086,32 @@ try:
                  revenue_eur_b={y: 0.01 for y in v["revenue_eur_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
     # </ASML firewall block>
     # <GE firewall block>
+    if TICKER == "GE":     # absurd full-year actuals on the planted print for the year after the latest vintage or Q4 print, a later vintage whose
+                           # every text and figure is planted, a later EPS range, point, bound and words for every guided year, a later dividend,
+                           # listing, name, split, distribution and event (GE 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        yt = dict(tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED")
+        last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                             "op_margin": -50.0, "op_margin_note": "PLANTED", "pretax_margin": -50.0, "pretax_margin_note": "PLANTED",
+                             "sales_growth": -60.0, "normalization_note": "PLANTED", **yt}
+        v.update(yt, company="PLANTED", exchange="PLANTED", symbol="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED",
+                 fy_label="FY99", doc="PLANTED", shares_note="PLANTED", prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED",
+                 check_pretax_margin=-50.0, check_pretax_note="PLANTED", prev_fy_sales_growth=-60.0, dividend_annual=9.99, dividend_note="PLANTED",
+                 cash_flow_b=99.0, cash_label="PLANTED", cash_note="PLANTED", cash_return_text="PLANTED", margin_signal_name="PLANTED",
+                 kind_text="PLANTED", pe_window_start="2099-01-01", kind="CYCLICAL", revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]},
+                 diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]}, eps_excluded={str(y0 + 1): "PLANTED"})
+        f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            for eps_, bound_ in (([0.01, 0.02], None), ([0.01, 0.01], "PLANTED"), (None, "PLANTED")):
+                f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "more_quotes": ["PLANTED"],
+                                    "eps_guide": eps_, "eps_guide_note": "PLANTED", "eps_bound": bound_, "rev_guide_usd_b": [0.01, 0.01], "note": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
+        f["listings"].append({"published": later, "effective": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED", "note": "PLANTED"})
+        f["company_names"].append({"published": later, "effective": later, "source": last["source"], "company": "PLANTED", "note": "PLANTED"})
+        f["splits"].append({"effective": later, "ratio": 0.01, "published": later, "source": last["source"], "note": "PLANTED"})
+        f["distributions"].append({"kind": "spin-off", "name": "PLANTED", "effective": later, "published": later, "source": last["source"], "note": "PLANTED"})
+        f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </GE firewall block>
     # <DIS firewall block>
     # </DIS firewall block>
