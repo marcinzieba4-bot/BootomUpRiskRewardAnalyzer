@@ -1,0 +1,161 @@
+
+════════════════════════════════════════════════════════════════════════
+  HPQ  ·  Hewlett-Packard Company  ·  $49.91  ·  RETROSPECTIVE as of 2009-11-13
+  Signal: ◉ BUY   Ratio B: 0.50x   Adj gap: +0.54  [UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2009-11-13; latest print Q3 FY09 (Aug 18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenue, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2009E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Personal Systems Group        $ 39.79  $39.79  $48.25    +0.00    +8.46
+    +16.2% revenue in FY08
+  Imaging and Printing Group    $ 27.64  $27.64  $33.53    +0.00    +5.89
+    +3.2% revenue in FY08
+  HP Services                   $ 21.07  $21.07  $25.55    +0.00    +4.48
+    +35.2% revenue in FY08
+  Enterprise Storage and Serve  $ 18.25  $18.25  $22.13    +0.00    +3.88
+    +4.1% revenue in FY08
+  HP Software                   $  2.85  $ 2.85  $ 3.46    +0.00    +0.61
+    +19.7% revenue in FY08
+  HP Financial Services         $  2.54  $ 2.54  $ 3.08    +0.00    +0.54
+    +15.5% revenue in FY08
+  Corporate Investments         $  0.91  $ 0.91  $ 1.10    +0.00    +0.19
+    +26.6% revenue in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $113.05  $113.05  $137.10    +0.00   +24.05
+  FY2009E = FY08 $118.364B × (1 − 4.5%: the FY09 revenue guide, -4.5% (Q3 FY09 release)); split pro rata to FY08 net revenue by segment before inter-segment eliminations (FY2008 10-K)
+  Q3 FY09 (Aug 18): revenue $27.451B -2.1% YoY (+0.4% QoQ); inventories -28.3%; R&D + SG&A -13.4%;
+  gross margin 23.73% (-65.0bp); operating margin 7.92% (-110.2bp); EPS $0.67 vs $0.80
+  Revenue: net revenue $27,451M vs $28,032M a year earlier, $27,351M the quarter before; 'HP today announced financial results for its third fiscal quarter ended July 31, 2009, with net revenue of $27.5 billion, down 2% from a year earlier and up 4% when adjusted for the effects of currency.'; inventory $5,850M (2009-07-31) vs $8,160M a year earlier (the year-ago quarter's release); GAAP diluted EPS $0.67 vs $0.80; diluted shares 2,436M; since that release: fiscal 2010 outlook: 'GAAP diluted earnings per share (EPS) in the range of $3.60 to $3.70' (8-K accepted 2009-09-24); 'In the fourth quarter, preliminary GAAP diluted earnings per share (EPS) were $0.99' (8-K accepted 2009-11-12); 'Full fiscal year 2010 GAAP diluted EPS is expected to be in the range of $3.65 to $3.75' (8-K accepted 2009-11-12)
+  Q4 FY09 preliminary revenue (8-K of 2009-11-12): 'HP today announced preliminary results for the fourth fiscal quarter 2009, with revenue of $30.8 billion'; $30,800M against Q4 FY08's $33,603M: -8.3% YoY; without currency as the same filing states it ('down 8% from a year earlier; down 5% when adjusted for the effects of currency'): -5%; FY09 (Q3 FY09 release): 'For the full year 2009, HP expects revenue and earnings to be in-line with the mid-point of the outlook range provided on May 19, 2009.'
+
+  FY2009E EPS check:  $113.050B × 8.8% pre-tax × (1−20.5%) ÷ 2.436B  =  $3.27  (FY2009E: $3.09, the mid-point of the Q2 FY09 release's GAAP EPS range, to which the Q3 FY09 release points)
+  FY2011E BEAR check: $113.050B × 8.8% ÷ 2.264B  =  $3.51  (scenario $1.57)
+  FY2011E BULL check: $137.100B × 9.2% ÷ 2.264B  =  $4.45  (scenario $5.33)
+  Every 1pp of pre-tax margin ≈ $0.369 EPS ≈ $5.98/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-7.0%    ≥10.0%    ≥29.0%     -2.1%  ◦ BASE  ██░░
+  Gross margin change                 -450.0bp  ≥-230.0bp  ≥-20.0bp   ≥90.0bp   -65.0bp  ◦ BASE  ██░░
+  Opex growth less revenue             +20.0pp    ≤8.0pp   ≤-4.0pp  ≤-10.0pp   -11.3pp  ★ XBULL  ████
+  Inventory growth less revenue        +22.0pp    ≤7.0pp   ≤-7.0pp  ≤-24.0pp   -26.2pp  ★ XBULL  ████
+  Operating margin change             -320.0bp  ≥-130.0bp   ≥60.0bp  ≥580.0bp  -110.2bp  ◦ BASE  ██░░
+  Offshore: net effect on services      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.60 / 4.00
+  Market composite:   2.08 / 4.00  (back-solved from $49.91 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj +0.00  →  Adj composite 2.62  →  Gap +0.54  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 net revenue +13.5%, gross margin 24.0%; Q3 gross margin 23.73% (-65bp YoY)  (+0.40 × 20%  =  +0.080)
+    ·  Multiple: 16.2x FY09E vs a 16.2x 7.0-yr median (50th percentile of its own range)  (+0.00 × 25%  =  +0.000)
+    -  Growth vs own history: Q4 FY09 preliminary revenue (8-K of 2009-11-12) -5% vs a 9.4% 5-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and short-term investments $13.587B, debt $17.180B (Q3 FY09), FY08 free cash flow $11.601B (net cash provided by operating activities $14,591M less investment in property, plant and equipment $2,990M), dividend $0.32 a year  (+0.30 × 15%  =  +0.045)
+    +  Own services delivery with skilled global resources  (+0.20 × 10%  =  +0.020)
+    -  Services competition from offshore and India-based companies  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -2.1%    -25.0%  -22.9%  Businesses and consumers cut spending…
+  Gross margin change                  -65.0bp  -450.0bp  -385.0bp  Price cuts, product mix and lower sup…
+  Opex growth less revenue             -11.3pp   +20.0pp  +31.3pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        -26.2pp   +22.0pp  +48.2pp  Inventory builds ahead of demand: wri…
+  Operating margin change             -110.2bp  -320.0bp  -209.8bp  Operating leverage works in reverse
+  Offshore: net effect on services      +2.0/4    +1.0/4  -1.0/4  Offshore companies take services shar…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$33.44  (model)  /  $19.15 (defined)
+  Bear probability (proxy model):  7.5%
+
+  KEY TRIGGER: revenue went from -3.2% (Q2 FY09) to -2.1% YoY (Q3 FY09), +0.4% on the quarter before;
+  the bear case needs a downturn in gross margin (-65.0bp now)
+  and inventories (-26.2pp against revenue) giving way. Weaker IT and PC spending shows up in the next quarter's revenue guide and in
+  inventory first; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.09  (FY2009E: $3.09, the mid-point of the Q2 FY09 release's GAAP EPS range, to which the Q3 FY09 release points)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2002 17.9x, 2003 18.1x, 2004 14.3x, 2005 12.9x, 2006 13.2x, 2007 14.4x, 2008 9.5x, 2009 8.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $40.17/share
+  Current $49.91 vs Updated EPP $40.17:  +24%  moderate distance to floor
+  Bear $19.15 vs Updated EPP $40.17:  -52%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -7.0       -4.9   BASE floor (vs -2 now)
+  Gross margin change                         -230.0     -165.0   BASE floor (vs -65 now)
+  Opex growth less revenue                       8.0      +19.3   BASE floor (vs -11 now)
+  Inventory growth less revenue                  7.0      +33.2   BASE floor (vs -26 now)
+  Operating margin change                     -130.0      -19.8   BASE floor (vs -110 now)
+  Offshore: net effect on services               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.09 × (1+0.0%)² = $3.09
+  At 16x P/E (conservative):  $49.44/share
+  + Cumul. dividends (2yr):  +$0.66/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $49.44  (▼0.47 from $49.91)
+  Conservative total return:  +0% over 2yr  = +0%/yr
+
+  At 16.2x the multiple is already near its 16x median, so the conservative
+  case is a growth question: breakeven at 16x needs FY2011E EPS of $3.08,
+  i.e. -0.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $25.39  –  $50.00  (at 100th pct of range)
+  Annual dividend:      $0.32/share  (yield 0.6%)
+  Realized vol:         40% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.84
+  1-sigma range (1yr):  $29.75  –  $70.07  ($49.91 ± 40%)
+  2-sigma range (1yr):  $9.58  –  $90.24
+  ────────────────────────────────────────────────────────────
+  Bear $19.15 requires:  ~1.5σ price move  (unusual — requires fundamental break)
+  A maker of computers and printers whose sales follow IT and consumer spending: the stock is +95% off its March
+  low (52 weeks) while revenue went from -3.2% (Q2 FY09) to -2.1% YoY (Q3 FY09), +0.4% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.57   12.2x  $  19.15     7.5%     16.5%    -9.0pp  EPS -28.7%/yr (worst year FY03-FY08, capped at 0%); P/E to its 10th pct
+  BASE        3.00   16.2x  $  48.60    26.3%     57.8%   -31.5pp  EPS -1.4%/yr (Q4 FY09 preliminary YoY + margin + buyback); P/E at its 7.0-yr median
+  BULL        5.33   21.0x  $ 111.93    55.7%     21.6%   +34.1pp  EPS +31.4%/yr (FY03-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.10   25.7x  $ 259.57    10.5%      4.1%    +6.4pp  EPS +80.8%/yr (best 2-yr run FY03-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $103.81  /  Market EV: $66.02  /  Current: $49.91
+  Conservative EV (2yr, ④): $49.44 + $0.66 divs = $50.10 total value
+  Downside (→ Bear $19.15): 61.6%   Upside (→ Bull $111.93): 124.3%   Ratio B 0.50x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $49.91 the market needs $66.01 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.08 against a model
+  read of 2.62: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.50x     +24%    +0.54  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.31x     +24%    +0.93  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.88x     +24%    +0.33  MODESTLY UNDERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.46x     +24%    +0.58  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.53x     +24%    +0.52  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.50x     +24%    +0.85  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.50x      +1%    +0.54  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.50x     +24%    +0.68  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY09 print (November) — revenue against the Q4 FY09 preliminary revenue (8-K of 2009-11-12): -5% YoY
+  (2) Gross margin — -65.0bp in Q3 FY09: discounts, product mix and volume, what must hold if revenue does not
+  (3) Q4 FY09 preliminary revenue: -5% YoY; FY2009E: $3.09, the mid-point of the Q2 FY09 release's GAAP EPS range, to which the Q3 FY09 release points
+  (4) Inventory — -28.3% against revenue -2.1% in Q3 FY09 (-26.2pp): price cuts and write-downs follow if orders slow
+  (5) Capital structure at 16x — dividend $0.08 a quarter (FY2008 10-K); 'HP’s dividend payment of $0.08 per share in the third quarter resulted in cash usage of $191 million. HP utilized $999 million of cash during the third quarter to repurchase approximately 28 million shares of common stock in the open market.' (Q3 FY09 release)
+  ◉ BUY  |  EPP floor $40.17  |  ADD below ~$41.31  |  TRIM above $111.93
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,161 @@
+
+════════════════════════════════════════════════════════════════════════
+  HPQ  ·  Hewlett-Packard Company  ·  $45.92  ·  RETROSPECTIVE as of 2008-03-14
+  Signal: ◉ BUY   Ratio B: 0.23x   Adj gap: +1.57  [UNDERVALUED]
+  Point-in-time: 9 sources, latest published 2008-03-14; latest print Q1 FY08 (Feb 19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenue, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2008E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Personal Systems Group        $ 39.18  $39.18  $46.81    +0.00    +7.63
+    +24.8% revenue in FY07
+  Imaging and Printing Group    $ 30.63  $30.63  $36.59    +0.00    +5.96
+    +6.3% revenue in FY07
+  Enterprise Storage and Serve  $ 20.20  $20.20  $24.13    +0.00    +3.93
+    +8.4% revenue in FY07
+  HP Services                   $ 17.91  $17.91  $21.40    +0.00    +3.49
+    +6.6% revenue in FY07
+  HP Financial Services         $  2.51  $ 2.51  $ 3.00    +0.00    +0.49
+    +12.4% revenue in FY07
+  HP Software                   $  2.50  $ 2.50  $ 2.99    +0.00    +0.49
+    +78.7% revenue in FY07
+  Corporate Investments         $  0.82  $ 0.82  $ 0.98    +0.00    +0.16
+    +34.6% revenue in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $113.75  $113.75  $135.90    +0.00   +22.15
+  FY2008E = FY07 $104.286B × (1 + 9.1%: the FY08 revenue guide, $113.5B-$114.0B (Q1 FY08 release)); split pro rata to FY07 net revenue by segment before inter-segment eliminations (FY2007 10-K)
+  Q1 FY08 (Feb 19): revenue $28.467B +13.5% YoY (+0.6% QoQ); inventories -5.3%; R&D + SG&A +9.4%;
+  gross margin 24.48% (+77.1bp); operating margin 9.18% (+183.1bp); EPS $0.80 vs $0.55
+  Revenue: net revenue $28,467M vs $25,082M a year earlier, $28,293M the quarter before; 'HP today announced financial results for its first fiscal quarter ended Jan. 31, 2008, with net revenue of $28.5 billion, up 13% from a year earlier and up 8% when adjusted for the effects of currency.'; inventory $7,938M (2008-01-31) vs $8,380M a year earlier (the year-ago quarter's release); GAAP diluted EPS $0.80 vs $0.55; diluted shares 2,655M
+  Q2 FY08 revenue guide (Q1 FY08 release): 'HP estimates Q2 FY08 revenue will be approximately $27.7 billion to $27.9 billion.'; $27,700M-$27,900M against Q2 FY07's $25,534M: +8.5% to +9.3% YoY; FY08 (Q1 FY08 release): 'FY08 GAAP diluted EPS is expected to be in the range of $3.26 to $3.30'; 'HP estimates FY08 revenue will be approximately $113.5 billion to $114.0 billion.'
+
+  FY2008E EPS check:  $113.750B × 8.8% pre-tax × (1−20.8%) ÷ 2.655B  =  $2.98  (FY2008E: GAAP EPS guide $3.26-$3.30, the midpoint (Q1 FY08 release))
+  FY2010E BEAR check: $113.750B × 8.8% ÷ 2.495B  =  $3.17  (scenario $1.67)
+  FY2010E BULL check: $135.900B × 9.2% ÷ 2.495B  =  $3.97  (scenario $5.89)
+  Every 1pp of pre-tax margin ≈ $0.339 EPS ≈ $6.24/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-7.0%    ≥10.0%    ≥29.0%    +13.5%  ▲ BULL  ███░
+  Gross margin change                 -450.0bp  ≥-230.0bp  ≥-20.0bp   ≥90.0bp   +77.1bp  ▲ BULL  ███░
+  Opex growth less revenue             +20.0pp    ≤8.0pp   ≤-4.0pp  ≤-10.0pp    -4.1pp  ▲ BULL  ███░
+  Inventory growth less revenue        +22.0pp    ≤7.0pp   ≤-7.0pp  ≤-24.0pp   -18.8pp  ▲ BULL  ███░
+  Operating margin change             -320.0bp  ≥-130.0bp   ≥60.0bp  ≥580.0bp  +183.1bp  ▲ BULL  ███░
+  Offshore: net effect on services      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   1.53 / 4.00  (back-solved from $45.92 + 15% hurdle)
+  SCA adjustment:    +0.25  ·  EPP-distance adj +0.00  →  Adj composite 3.10  →  Gap +1.57  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 net revenue +13.8%, gross margin 24.4%; Q1 gross margin 24.48% (+77bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.0x FY08E vs a 18.4x 5.4-yr median (6th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    ·  Growth vs own history: Q2 FY08 revenue guide (Q1 FY08 release) +8.5-9.3% vs a 8.9% 4-yr median  (-0.00 × 20%  =  -0.000)
+    +  Cash and short-term investments $9.976B, debt $7.311B (Q1 FY08), FY07 free cash flow $6.575B (net cash provided by operating activities $9,615M less investment in property, plant and equipment $3,040M), dividend $0.32 a year  (+0.30 × 15%  =  +0.045)
+    +  Own services delivery with skilled global resources  (+0.20 × 10%  =  +0.020)
+    -  Services competition from offshore companies  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +13.5%    -25.0%  -38.5%  Businesses and consumers cut spending…
+  Gross margin change                  +77.1bp  -450.0bp  -527.1bp  Price cuts, product mix and lower sup…
+  Opex growth less revenue              -4.1pp   +20.0pp  +24.1pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        -18.8pp   +22.0pp  +40.8pp  Inventory builds ahead of demand: wri…
+  Operating margin change             +183.1bp  -320.0bp  -503.1bp  Operating leverage works in reverse
+  Offshore: net effect on services      +2.0/4    +1.0/4  -1.0/4  Offshore companies take services shar…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$44.72  (model)  /  $24.21 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: revenue went from +15.2% (Q4 FY07) to +13.5% YoY (Q1 FY08), +0.6% on the quarter before;
+  the bear case needs a downturn in gross margin (+77.1bp now)
+  and inventories (-18.8pp against revenue) giving way. Weaker IT and PC spending shows up in the next quarter's revenue guide and in
+  inventory first; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.28  (FY2008E: GAAP EPS guide $3.26-$3.30, the midpoint (Q1 FY08 release))
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2002 17.9x, 2003 18.1x, 2004 14.3x, 2005 12.9x, 2006 13.2x, 2007 14.4x, 2008 12.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $45.92/share
+  Current $45.92 vs Updated EPP $45.92:  +0%  moderate distance to floor
+  Bear $24.21 vs Updated EPP $45.92:  -47%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -7.0      -20.5   BASE floor (vs +14 now)
+  Gross margin change                         -230.0     -307.1   BASE floor (vs +77 now)
+  Opex growth less revenue                       8.0      +12.1   BASE floor (vs -4 now)
+  Inventory growth less revenue                  7.0      +25.8   BASE floor (vs -19 now)
+  Operating margin change                     -130.0     -313.1   BASE floor (vs +183 now)
+  Offshore: net effect on services               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.28 × (1+10.0%)² = $3.97
+  At 18x P/E (conservative):  $71.38/share
+  + Cumul. dividends (2yr):  +$0.66/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $71.38  (▲25.46 from $45.92)
+  Conservative total return:  +57% over 2yr  = +28%/yr
+
+  At 14.0x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2010E EPS of $2.51,
+  i.e. -12.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $39.46  –  $53.48  (at 46th pct of range)
+  Annual dividend:      $0.32/share  (yield 0.7%)
+  Realized vol:         26% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.99
+  1-sigma range (1yr):  $33.84  –  $58.00  ($45.92 ± 26%)
+  2-sigma range (1yr):  $21.77  –  $70.07
+  ────────────────────────────────────────────────────────────
+  Bear $24.21 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  A maker of computers and printers whose sales follow IT and consumer spending: the stock is +16% off its March
+  low (52 weeks) while revenue went from +15.2% (Q4 FY07) to +13.5% YoY (Q1 FY08), +0.6% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.67   14.5x  $  24.21     5.0%     50.6%   -45.6pp  EPS -28.7%/yr (worst year FY03-FY07, capped at 0%); P/E to its 10th pct
+  BASE        4.11   18.4x  $  75.62    17.6%     36.9%   -19.3pp  EPS +12.0%/yr (Q2 FY08 guide YoY + margin + buyback); P/E at its 5.4-yr median
+  BULL        5.89   24.0x  $ 141.36    61.3%     10.6%   +50.7pp  EPS +34.0%/yr (FY03-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.72   26.6x  $ 285.15    16.1%      2.0%   +14.2pp  EPS +80.8%/yr (best 2-yr run FY03-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $147.15  /  Market EV: $60.73  /  Current: $45.92
+  Conservative EV (2yr, ④): $71.38 + $0.66 divs = $72.03 total value
+  Downside (→ Bear $24.21): 47.3%   Upside (→ Bull $141.36): 207.8%   Ratio B 0.23x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $45.92 the market needs $60.73 in two years —
+  at or below the BASE case. That is a market composite of 1.53 against a model
+  read of 3.10: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.23x      +0%    +1.57  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.18x      +0%    +1.73  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.37x      +0%    +1.38  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.21x      +0%    +1.60  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.25x      +0%    +1.54  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.23x      +0%    +1.87  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.23x     -18%    +1.77  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.23x      +0%    +1.65  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY08 print (May) — revenue against the Q2 FY08 revenue guide (Q1 FY08 release): +8.5-9.3% YoY
+  (2) Gross margin — +77.1bp in Q1 FY08: discounts, product mix and volume, what must hold if revenue does not
+  (3) Q2 FY08 revenue guide: +8.5% to +9.3% YoY; FY2008E: GAAP EPS guide $3.26-$3.30, the midpoint (Q1 FY08 release)
+  (4) Inventory — -5.3% against revenue +13.5% in Q1 FY08 (-18.8pp): price cuts and write-downs follow if orders slow
+  (5) Capital structure at 14x — dividend $0.08 a quarter (FY2007 10-K); 'HP’s dividend payment of $0.08 per share in the first quarter resulted in cash usage of $206 million. HP utilized $3.3 billion of cash during the first quarter to repurchase approximately 72 million shares of common stock from the open market.' (Q1 FY08 release)
+  ◉ BUY  |  EPP floor $45.92  |  ADD below ~$64.28  |  TRIM above $141.36
+════════════════════════════════════════════════════════════════════════
+

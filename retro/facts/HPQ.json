@@ -246,7 +246,7 @@
    "fy_label": "FY07",
    "tenk": "FY2007",
    "kind": "DURABLE",
-   "why": "'HP is a leading global provider of products, technologies, software, solutions and services to individual consumers, small- and medium-sized businesses (\"SMBs\") and large enterprises, including in the public and education sectors.' 'The markets for each of our business segments are characterized by vigorous competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Economic weakness and constrained IT spending has previously resulted, and may result in the future, in decreased revenue, gross margin, earnings or growth rates and problems with our ability to manage inventory levels and collect customer receivables.' (FY2007 10-K); DURABLE: the FY2007 10-K does not call its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json only OFFSHORE is live on these dates, and its scope covers the services business (watch list)",
+   "why": "'HP is a leading global provider of products, technologies, software, solutions and services to individual consumers, small- and medium-sized businesses (\"SMBs\") and large enterprises, including in the public and education sectors.' 'The markets for each of our business segments are characterized by vigorous competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Economic weakness and constrained IT spending has previously resulted, and may result in the future, in decreased revenue, gross margin, earnings or growth rates and problems with our ability to manage inventory levels and collect customer receivables.' (FY2007 10-K); DURABLE: the FY2007 10-K does not call its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json only OFFSHORE is live on this date, and its scope covers the services business (watch list)",
    "offshore": {
     "rivals": "systems integration firms such as Accenture Ltd., outsourcing firms such as Electronic Data Systems Corporation, and offshore companies",
     "own": "the combination of our expertise in infrastructure management with skilled global resources",
@@ -451,7 +451,7 @@
    "fy_label": "FY08",
    "tenk": "FY2008",
    "kind": "DURABLE",
-   "why": "'HP is a leading global provider of products, technologies, software, solutions and services to individual consumers, small- and medium-sized businesses (\"SMBs\") and large enterprises, including the public and education sectors.' 'The markets for each of our business segments are characterized by vigorous competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Economic weakness and constrained IT spending has resulted, and may result in the future, in decreased revenue, gross margin, earnings or growth rates and problems with our ability to manage inventory levels and collect customer receivables.' (FY2008 10-K); DURABLE: no Hewlett-Packard 10-K of FY2007-FY2008 calls its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json only OFFSHORE is live on these dates, and its scope covers the services business (watch list)",
+   "why": "'HP is a leading global provider of products, technologies, software, solutions and services to individual consumers, small- and medium-sized businesses (\"SMBs\") and large enterprises, including the public and education sectors.' 'The markets for each of our business segments are characterized by vigorous competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Economic weakness and constrained IT spending has resulted, and may result in the future, in decreased revenue, gross margin, earnings or growth rates and problems with our ability to manage inventory levels and collect customer receivables.' (FY2008 10-K); DURABLE: no Hewlett-Packard 10-K of FY2007-FY2008 calls its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json only OFFSHORE is live on this date, and its scope covers the services business (watch list)",
    "offshore": {
     "rivals": "systems integration firms such as Accenture Ltd. and offshore companies such as Fujitsu and India-based competitors Wipro Ltd, Infosys Technologies Ltd. and Tata Consultancy Services Ltd.",
     "own": "the combination of our expertise in infrastructure management with skilled global resources",
@@ -670,7 +670,7 @@
    "fy_label": "FY09",
    "tenk": "FY2009",
    "kind": "DURABLE",
-   "why": "'HP is a leading global provider of products, technologies, software, solutions and services to individual consumers, small- and medium-sized businesses (\"SMBs\") and large enterprises, including customers in the government, health and education sectors.' 'The markets for each of our business segments are characterized by vigorous competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Economic weakness and uncertainty have resulted, and may result in the future, in decreased revenue, gross margin, earnings or growth rates and difficulty managing inventory levels.' (FY2009 10-K); DURABLE: no Hewlett-Packard 10-K of FY2007-FY2009 calls its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json only OFFSHORE is live on these dates, and its scope covers the services business (watch list)",
+   "why": "'HP is a leading global provider of products, technologies, software, solutions and services to individual consumers, small- and medium-sized businesses (\"SMBs\") and large enterprises, including customers in the government, health and education sectors.' 'The markets for each of our business segments are characterized by vigorous competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Economic weakness and uncertainty have resulted, and may result in the future, in decreased revenue, gross margin, earnings or growth rates and difficulty managing inventory levels.' (FY2009 10-K); DURABLE: no Hewlett-Packard 10-K of FY2007-FY2009 calls its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json only OFFSHORE is live on this date, and its scope covers the services business (watch list)",
    "offshore": {
     "rivals": "systems integration firms such as Accenture Ltd. and offshore companies such as Fujitsu and India-based competitors Wipro Ltd, Infosys Technologies Ltd. and Tata Consultancy Services Ltd.",
     "own": "the combination of our expertise in infrastructure management with skilled global resources",
@@ -2266,7 +2266,7 @@
   {
    "published": "2008-05-13",
    "source": "HQ18",
-   "text": "'GAAP diluted earnings per share (EPS) were $0.80' (8-K accepted 2008-05-13)"
+   "text": "'In the second quarter, preliminary GAAP diluted earnings per share (EPS) were $0.80' (8-K accepted 2008-05-13)"
   },
   {
    "published": "2008-05-13",
@@ -2301,7 +2301,7 @@
   {
    "published": "2009-11-12",
    "source": "HQ31",
-   "text": "'preliminary GAAP diluted earnings per share (EPS) were $0.99' (8-K accepted 2009-11-12)"
+   "text": "'In the fourth quarter, preliminary GAAP diluted earnings per share (EPS) were $0.99' (8-K accepted 2009-11-12)"
   },
   {
    "published": "2009-11-12",

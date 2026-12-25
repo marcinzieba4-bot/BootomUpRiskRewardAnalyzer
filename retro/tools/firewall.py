@@ -1608,6 +1608,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <AIG plant>
          # </AIG plant>
          # <HPQ plant>
+         "HPQ": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01, sales_pct=-60.0,
+                     sales_cc_pct=-60, seq_pct=-60.0, gross_margin=1.0, gross_margin_bp=-999.0, op_margin=-50.0, op_margin_bp=-999.0, opex_pct=99.0,
+                     opex_gap_pp=99.0, inventory_b=99.0, inventory_pct=99.0, inventory_gap_pp=99.0, eps_q=0.01, eps_q_prior=9.99, diluted_shares_m=1.0,
+                     cash_b=99.0, ltd_b=99.0, debt_note="PLANTED", sales_note="PLANTED", inventory_note="PLANTED", eps_note="PLANTED",
+                     shares_note="PLANTED", next_print="PLANTED", cash_return_text="PLANTED", note="PLANTED",
+                     raw=dict(sales_m=1, sales_prior_m=99, sales_prev_q_m=99, gross_profit_m=1, gross_profit_prior_m=1, rd_m=99, rd_prior_m=1, sga_m=99,
+                              sga_prior_m=1, op_income_m=-99, op_income_prior_m=99, inventory_m=99, inventory_prior_m=1)),   # (HPQ 2008-2009)
          # </HPQ plant>
          # <MDT plant>
          # </MDT plant>
@@ -2067,6 +2074,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <AIG guide plant>
                # </AIG guide plant>
                # <HPQ guide plant>
+               "HPQ": dict(quarter="Q1 FY99", quote="PLANTED", display="PLANTED", eps_quote="PLANTED", revenue_quote="PLANTED"),   # (HPQ 2008-2009)
                # </HPQ guide plant>
                # <MDT guide plant>
                # </MDT guide plant>
@@ -10085,6 +10093,44 @@ try:
     # <AIG firewall block>
     # </AIG firewall block>
     # <HPQ firewall block>
+    if TICKER == "HPQ":    # absurd full-year actuals on a later Q4 print for the year after the latest one public before CUTOFF; a later guide in each
+                           # form for every quarter guided and for the quarter after the latest print; a later EPS range and revenue guide for every
+                           # year a model can price; a later note, event, split, dividend and listing; a later vintage whose every text and figure the
+                           # models quote is planted (HPQ 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        public_ = [p for p in f["prints"] if p["published"] < cutoff]
+        y0 = max([int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]] + [p["fy_actual"]["fy"] for p in public_ if p.get("fy_actual")]) + 1
+        q4 = copy.deepcopy(last)
+        q4.update(quarter=f"Q4 FY{y0 % 100:02d}", fy=y0, q=4, prev_restated={"quarter": "PLANTED", "sales_m": 1, "sales_prior_m": 99, "sales_pct": -99.0},
+                  fy_actual={"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                             "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED", "pretax_margin": -99.0,
+                             "pretax_margin_note": "PLANTED", "gross_margin": 1.0, "sales_growth": -99.0, "tax_rate": 0.99, "tax_note": "PLANTED"})
+        f["prints"].append(q4)
+        lp = max(public_, key=lambda p: p["published"])
+        nxt_ = f"Q{lp['q'] % 4 + 1} FY{(lp['fy'] + (lp['q'] == 4)) % 100:02d}"
+        for q in sorted({g["quarter"] for g in f["guides"] if g["published"] < cutoff} | {nxt_}):
+            base_ = {"fy": 2000 + int(q[-2:]), "published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "quote": "PLANTED",
+                     "display": "PLANTED", "prior_label": "PLANTED", "prior_sales_m": 1000.0, "prior_source": last["source"]}
+            for form in ({"kind": "level", "level_m": [10.0, 20.0], "reported_pct": [-99.0, -98.0], "yoy_pct": [-99.0, -98.0]},
+                         {"kind": "stated", "reported_pct": [-99.0, -98.0], "fx_points": [7.0, 8.0], "fx_quote": "PLANTED", "yoy_pct": [-91.5, -90.5]},
+                         {"kind": "sequential", "seq_pct": [-99.0, -98.0], "seq_base_m": 1000.0, "seq_label": "PLANTED", "level_m": [10.0, 20.0],
+                          "reported_pct": [-99.0, -98.0], "yoy_pct": [-99.0, -98.0]},
+                         {"kind": "preliminary", "level_m": [10.0, 10.0], "reported_pct": [-99.0, -99.0], "lc_stated_pct": -97, "lc_quote": "PLANTED",
+                          "yoy_pct": [-97.0, -97.0]}):
+                f["guides"].append({**base_, **form})
+        for y in range(y0 - 1, y0 + 3):
+            for form in ({"revenue_m": [1.0, 2.0]}, {"revenue_pct": [-99.0, -98.0], "scope": "PLANTED"}):
+                f["fy_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_quote": "PLANTED",
+                                       "eps_range": [98.0, 100.0], "revenue_quote": "PLANTED", **form})
+        f["notes"].append({"published": later, "source": last["source"], "text": "PLANTED"})
+        for k_ in ("events", "splits", "dividends", "listings"):
+            f[k_].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "ratio": 7.0, "quarterly": 9.99,
+                          "exchange": "PLANTED", "note": "PLANTED"})
+        v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "pe_window_start")})
+        v.update(kind="CYCLICAL", offshore={"rivals": "PLANTED", "own": "PLANTED", "named": True}, prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0,
+                 prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0, tax_rate=0.99, fcf_b=-99.0, dividend_annual=9.99, groups=[["PLANTED", 1, -99]],
+                 pe_window_start="1990-01-02", eps_first_excluded={"2097": "PLANTED"},
+                 revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
     # </HPQ firewall block>
     # <MDT firewall block>
     # </MDT firewall block>

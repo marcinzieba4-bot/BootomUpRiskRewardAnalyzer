@@ -6227,7 +6227,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   AIG (in progress)
 <!-- AIG notes end -->
 <!-- HPQ notes start -->
-  HPQ (in progress)
+  HPQ (Hewlett-Packard Company, NYSE: HPQ, CIK 47217), the hundred-and-eighty-third ticker, sits in `staging/retrospective/HPQ` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
+  full-data batch on the CSCO machinery (`build_hpq.py`, `hpq_engine.py.tmpl`, `retro/generators/hpq/`). The fiscal year ends on October 31; releases come after the close. Prices as traded, equal
+  to the ranges the 10-Ks print. EPS is GAAP diluted; the non-GAAP figures remove amortization. FY2002 is a loss and takes the years before it, so history starts with FY2003 and the window on
+  2002-11-01; FY2005 ($0.82) stays by $21M. Current-year EPS is the midpoint of the latest GAAP range; BASE is the next quarter's revenue guide, less the currency effect where the filing states it
+  (Q1 and Q2 FY09). Three preliminary-results 8-Ks are guides, not prints; the year they guide becomes current with the Q4 release. EDS (August 2008) is in the FY09 guides. Signals: the INTC and CSCO set,
+  rule T over FY1998-FY2007. The Q4 FY09 release restates fiscal 2009's quarters (`restated_quarters`). DURABLE; OFFSHORE on the watch list, company-acknowledged. Seven later names join the
+  anachronism list. CHEAP and BUY on all 105 dates; a three-year window moves 10 classes, the signals at BEAR 20, all from July 2009. Any HPQ profile or report in the repository is a 2026 analysis,
+  never an input (retro/README.md, "HPQ"). Outcomes and FINDINGS.md are hindsight only. A later range starts with the Q1 FY10 release (February 2010).
 <!-- HPQ notes end -->
 <!-- MDT notes start -->
   MDT (in progress)

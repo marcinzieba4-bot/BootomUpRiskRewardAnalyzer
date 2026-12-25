@@ -410,7 +410,7 @@ def vintage(key, fy):
     assert not re.search(r"(?i)cyclical", text(p)[0]), key          # the word is nowhere in the 10-K
     span = "the FY2007 10-K does not call" if fy == 2007 else f"no Hewlett-Packard 10-K of FY2007-FY{fy} calls"
     why = (f"'{q[0]}' '{q[1]}' '{q[2]}' (FY{fy} 10-K); DURABLE: {span} its own business cyclical (the MU, INTC and CSCO rule: the word "
-           "does not appear); of the themes in taxonomy_eras.json only OFFSHORE is live on these dates, and its scope covers "
+           "does not appear); of the themes in taxonomy_eras.json only OFFSHORE is live on this date, and its scope covers "
            "the services business (watch list)")
     d, prev = ST[key][fy], ST[key][fy - 1]
     ocf, rf = row(p, r"Net cash provided by operating activities", STMT, n=3)
@@ -769,7 +769,7 @@ for a, b in ((r"P0508", "Q208"), ("P1108", "Q408"), ("P1109", "Q409")):    # eac
 # ── notes: what an 8-K between two releases says (display only, until the next release) ───────────────────────────────────────────
 NOTES = []
 for key, t in [
-        ("P0508", "GAAP diluted earnings per share (EPS) were $0.80"),
+        ("P0508", "In the second quarter, preliminary GAAP diluted earnings per share (EPS) were $0.80"),
         ("EDS", "each outstanding share of EDS common stock (other than shares as to which appraisal right have been properly exercised) will be "
                 "converted into the right to receive $25.00, without interest."),
         ("EDSC", "HP today announced that it has completed its acquisition of Electronic Data Systems Corporation (EDS)"),
@@ -778,7 +778,7 @@ for key, t in [
         ("P1108", "In the fourth quarter, preliminary GAAP and non-GAAP diluted earnings per share (EPS) were $0.84 and $1.03, respectively."),
         ("P1108", "GAAP diluted EPS in the range of $3.38 to $3.53"),
         ("SAM", "GAAP diluted earnings per share (EPS) in the range of $3.60 to $3.70"),
-        ("P1109", "preliminary GAAP diluted earnings per share (EPS) were $0.99"),
+        ("P1109", "In the fourth quarter, preliminary GAAP diluted earnings per share (EPS) were $0.99"),
         ("P1109", "Full fiscal year 2010 GAAP diluted EPS is expected to be in the range of $3.65 to $3.75")]:
     sid, p, acc = E8[key]
     lead = {"$3.38": "fiscal 2009 outlook: ", "$3.60": "fiscal 2010 outlook: "}.get(next((k for k in ("$3.38", "$3.60") if k in t), ""), "")
