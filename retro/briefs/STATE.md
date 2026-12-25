@@ -18,7 +18,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | BIIB | 2008-2009 | session_01XUZFMjNu2QhRnxUY2Mu6rr | 12-25 17:53 | running |
 | APA | 2008-2009 | session_01XUZFMkrU1Kovpoq6ggWhDS | 12-25 17:53 | merged: 105 dates, RICH 50, CHEAP 37, FAIR 18 (FY2008 excluded as distorted by its write-down, FY07's $8.39 stands through 2009: 44 classes on the company's $11.22, 46 without the write-down; BASE on revenue growth, 54 on production growth; history from FY1999 13) |
 | FDX | 2008-2009 | session_01XUZFMhdYYBvM14q6fXp2Vp | 12-25 17:53 | running |
-| TRV | 2008-2009 | session_01XUZFMmJ7cBxLVJjZFoPGW1 | 12-25 17:53 | running |
+| TRV | 2008-2009 | session_01XUZFMmJ7cBxLVJjZFoPGW1 | 12-25 17:53 | merged: 105 dates, CHEAP 66, RICH 34, FAIR 5 (FY2004 excluded for merger charges, history and P/E window from FY2005: kept 36 classes, FY2005 out 33; GAAP continuing EPS, guides on operating income display only: operating basis 20; no price before 2004-04-01, Yahoo's is St. Paul's share) |
 | APA | 2010-2013 | session_01XUZFMkSdJ9hVhJ2Uq6hGpX | 12-25 18:11 | running |
 | BNY | 2010-2013 | session_01XUZFMkPhSDdfowqX2YD67E | 12-25 18:15 | running |
 | EBAY | 2010-2013 | session_01XUZFMjDNY3HUv56U68hofK | 12-25 18:17 | running |
