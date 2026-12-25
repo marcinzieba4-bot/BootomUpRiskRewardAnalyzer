@@ -117009,7 +117009,9 @@ release agrees with its 10-K on net sales, cost, pre-tax income, tax, shares and
 range starts; none changes an earlier date. `leak_scan`: 0 hits in 74,796 pairs, positive control 208 of 208. `forward_refs`: 12, all a guided year inside a quotation of its own release. `selftext`: 0 misses in 476 tokens.
 The texts of one or more models of each vintage were read by eye.
 
-**Firewall:** to be run after this commit.
+**Firewall** (after the build and this section were committed and pushed, before any outcome; one cutoff at a time, `python3 retro/tools/firewall.py CUTOFF MDT`): at all 27 cutoffs 0 files changed and 0
+models hold planted text. The cutoffs are 2014-01-06, the 22 source dates of the range, the live dates of ECOMMERCE, STREAMING and ENERGY_TRANSITION, and 2018-01-01, with 314 to 522 models before them. The plants now
+also carry a company name, theme readings, an EPS guide without amortization, an outlook base and division lines on a Q4 print.
 
 **Regression.** Shared files gain only planted fields in MDT's firewall block; no shared code changes.
 
