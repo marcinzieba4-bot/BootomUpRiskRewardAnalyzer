@@ -2,7 +2,7 @@
 """Controls for the MDT series (in memory; nothing on disk changes): alter one value of each dated fact, rebuild every weekly date, and require
 that no model dated before the fact's publication changes; say whether the first weekly date on or after it does ('inert' if none does).
 
-    python3 retro/generators/mdt/controls_mdt.py [START END]     # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31
+    python3 retro/generators/mdt/controls_mdt.py [START END]     # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31; 2014-01-06 2017-12-31
 """
 import contextlib
 import copy
@@ -33,7 +33,7 @@ def bump_print(p):
     gm = lambda c, n: round((n - c) / n * 100, 2)
     pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
     m, m0 = gm(r["cost_m"], r["rev_m"]), gm(r["cost_prior_m"], r["rev_prior_m"])
-    p.update(sales_b=round(r["rev_m"] / 1000, 4), sales_pct=pct(r["rev_prior_m"], r["rev_m"]), cc_pct=pct(r["rev_prior_m"], r["comparable_m"]),
+    p.update(sales_b=round(r["rev_m"] / 1000, 4), sales_pct=pct(r["rev_prior_m"], r["rev_m"]), cc_pct=pct(r.get("comparable_prior_m", r["rev_prior_m"]), r["comparable_m"]),
              gross_margin=m, gross_margin_bp=round((m - m0) * 100, 1))
 
 
@@ -46,11 +46,16 @@ for i, v in enumerate(facts0["history_vintages"]):
     CS.append((f"{v['fy_label']} vintage, last year's EPS +$0.01", v["published"], ("vint", i)))
     CS.append((f"{v['fy_label']} vintage, last year's net sales +$0.5B", v["published"], ("vrev", i)))
 for i, g in enumerate(facts0["guides"]):
-    CS.append((f"FY{g['fy']} EPS range of {g['doc']} +$0.10", g["published"], ("eps", i)))
+    if "eps_guide" in g:
+        CS.append((f"FY{g['fy']} EPS range of {g['doc']} +$0.10", g["published"], ("eps", i)))
+    if "eps_guide_amort" in g:
+        CS.append((f"FY{g['fy']} EPS range without amortization of {g['doc']}, its words", g["published"], ("amort", i)))
     if "rev_guide_cc" in g:
         CS.append((f"FY{g['fy']} revenue outlook of {g['doc']} +5 points", g["published"], ("rev", i)))
 for i, d in enumerate(facts0["dividends"]):
     CS.append((f"dividend of {d['published']} at $0.99", d["published"], ("div", i)))
+for i, n in enumerate(facts0["company_names"]):
+    CS.append((f"company name of {n['published']}", n["published"], ("name", i)))
 
 
 # facts of the range, and those of the 220 days before it that are still in force on its first dates
@@ -73,6 +78,10 @@ def alter(f, kind, i):
         f["guides"][i]["eps_guide"] = [x + 0.10 for x in f["guides"][i]["eps_guide"]]
     elif kind == "rev":
         f["guides"][i]["rev_guide_cc"] = [x + 5 for x in f["guides"][i]["rev_guide_cc"]]
+    elif kind == "amort":
+        f["guides"][i]["eps_guide_amort"] = "$9.99"
+    elif kind == "name":
+        f["company_names"][i]["name"] = "ALTERED"
     else:
         f["dividends"][i]["quarterly"] = 0.99
 

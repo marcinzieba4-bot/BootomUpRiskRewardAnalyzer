@@ -2,7 +2,7 @@
 """
 Build MDT retrospective models from the dated fact sheet (retro/facts/MDT.json).
 
-Medtronic, Inc., NYSE: MDT (CIK 64670). The SYK sibling for a medical device company: the same frozen rules (retro method r2), weekly
+Medtronic, Inc., NYSE: MDT (CIK 64670), and from 2015-01-27 its successor Medtronic plc (CIK 1613103). The SYK sibling for a medical device company: the same frozen rules (retro method r2), weekly
 dates and market statistics, with Medtronic's own signals and rule-T thresholds (retro/templates/mdt_engine.py.tmpl). For each as-of date
 the builder
   1. selects only the history vintage, prints, guides and dividends whose 'published' date is <= AS_OF,
@@ -13,15 +13,17 @@ the builder
 Fiscal year n ends on the last Friday of April of year n (on 30 April to fiscal 2000). The method r2 inputs map as follows (retro/README.md,
 "MDT"; decided before any MDT model was built or scored):
   - EPS: diluted EPS at the company's figure without the one-off charges each filing lists (the ACN rule, the SYK and BSX reading of
-    purchased in-process research and development), each year from the latest filing that prints it on that basis; no year is excluded;
-  - current-FY EPS: the midpoint of the year's EPS range where a filing gives one, else the last full year's EPS (the rollover rule);
+    purchased in-process research and development), each year from the latest filing that prints it on that basis; no year is excluded.
+    From the Q4 FY15 release that figure also leaves out amortization, which recurs, so fiscal 2015 on is EPS as reported (the SYK 2014 rule);
+  - current-FY EPS: the midpoint of the year's EPS range where a filing gives one, else the last full year's EPS (the rollover rule); a range
+    that also leaves out amortization (eps_guide_amort) is text only;
   - forward revenue growth: the constant-currency outlook where a filing gives one in numbers, else the latest quarter's
     constant-currency growth (the LLY and ABT rule);
   - guided margin step: none (no margin guide), so the margin signal is the latest quarter's gross margin change;
   - dividend: the latest quarterly rate a filing states as declared, times four.
 A Q4 print's full-year actuals extend the history from the release until the 10-K. The kind is DURABLE: no Medtronic 10-K read calls the
-business cyclical (the MU, CAT and SYK rule). The builder refuses events, a change of name and any live theme but OFFSHORE and CLOUD (both
-scoped to IT) until an encoding is decided. A release that recasts the last full year is a history vintage of its own day.
+business cyclical (the MU, CAT and SYK rule). The builder refuses events and any live theme without a reading in the vintage until an
+encoding is decided. A release that recasts the last full year is a history vintage of its own day.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Output goes to staging/retrospective/MDT.
@@ -29,6 +31,7 @@ the first trading day after it. Output goes to staging/retrospective/MDT.
 Usage
   python3 retro/build_mdt.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_mdt.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_mdt.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MDT/20*/ --no-index
 """
 import argparse
@@ -57,7 +60,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
               "crdm_pct", "gross_margin", "gross_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "rows",
               "next_print", "note", "fy_actual"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "eps_guide_note", "eps_quote", "eps_basis_quote", "rev_guide_cc", "rev_quote",
-              "rev_period"}
+              "rev_period", "eps_guide_amort", "rev_words", "rev_base_b", "rev_base_note"}
+NAME_KEYS = {"published", "source", "name", "shares", "quote", "note"}
 DIVIDEND_KEYS = {"published", "source", "quarterly", "quote", "note"}
 LATER_FACTORS = {}                          # Yahoo's MDT series records no factor after 1999-09-27 (asserted on every date)
 
@@ -112,11 +116,13 @@ def check_print(p):
     gm = lambda c, n: round((n - c) / n * 100, 2)
     pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
     m, m0 = gm(r["cost_m"], r["rev_m"]), gm(r["cost_prior_m"], r["rev_prior_m"])
-    want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "cc_pct": pct(r["rev_prior_m"], r["comparable_m"]),
+    growth = lambda a, b: pct(a, b) if a > 0 else None                # no growth rate against a year-ago $0.00 (the F rule): n/r, BASE
+    assert r["eps_q_prior"] >= 0, (p["quarter"], "a year-ago loss needs its encoding first")
+    want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "cc_pct": pct(r.get("comparable_prior_m", r["rev_prior_m"]), r["comparable_m"]),
             "crdm_pct": pct(r["crdm_prior_m"], r["crdm_m"]), "gross_margin": m, "gross_margin_bp": round((m - m0) * 100, 1),
-            "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "eps_pct": pct(r["eps_q_prior"], r["eps_q"]), "diluted_shares_m": r["dil_sh_m"]}
+            "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "eps_pct": growth(r["eps_q_prior"], r["eps_q"]), "diluted_shares_m": r["dil_sh_m"]}
     for k, v in want.items():
-        assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert p[k] == v or (None not in (p[k], v) and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -141,7 +147,8 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
         assert set(g) <= GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) - GUIDE_KEYS)
-    assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
+    named = [n for n in facts["company_names"] if n["published"] <= as_of]      # a new parent, from the filing that completes the change
+    assert all(set(n) <= NAME_KEYS for n in named), "a company name field with no encoding yet; decide one first"
     for d in [d for d in facts["dividends"] if d["published"] <= as_of]:
         assert set(d) <= DIVIDEND_KEYS, (d["source"], "a dividend field with no encoding yet; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
@@ -169,6 +176,7 @@ def build(as_of, facts, raw, spx, engine, out):
         if a and a["fy"] > max(reported(h)):          # the 10-K vintage, once out, wins; a year before the vintage's ten stays out
             y = str(a["fy"])
             h.update(eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]})
+            h.update({k: a[k] for k in ("groups", "groups_basis") if k in a})
             h.update(fy_label=a["fy_label"],                # added to the vintage's years (the ACN, CAT and NEE encoding)
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
@@ -196,11 +204,16 @@ def build(as_of, facts, raw, spx, engine, out):
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
     ge, gr = stated("eps_guide"), stated("rev_guide_cc")
+    gx = None if ge else stated("eps_guide_amort")     # the company's figure without amortization too: words in the texts, never a number used
     if ge:
         lo, hi = ge["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
         eps_fig = f"${money(lo)}-{money(hi)}"
         eps_label = f"{fy_e}: the {ge['doc']}'s {eps_fig} ({ge['eps_guide_note']}), midpoint = ${money(eps_now)}"
+    elif gx:
+        eps_now, eps_fig = eps_hist[last_fy], None
+        eps_label = (f"{fy_e}: no EPS guide on the basis of the history (the {gx['doc']}'s {gx['eps_guide_amort']} also leaves out amortization), "
+                     f"so FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
     else:
         eps_now, eps_fig = eps_hist[last_fy], None
         eps_label = f"{fy_e}: no EPS guide in numbers in the filings read, so FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
@@ -209,17 +222,20 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_kind = f"constant-currency revenue growth {pct_range(*fwd)} for the {gr['rev_period']} ({gr['doc']}; no next-quarter guide)"
         fwd_label, fwd_short, fwd_period = f"{gr['rev_period']} constant-currency outlook", f"{fy_now} cc outlook", fy_now
         fy_rev_label = f"constant-currency outlook midpoint, applied to {h['fy_label']} net sales"
+        if "rev_base_b" in gr:                         # the outlook's own base: the last year with the acquired business in every quarter
+            fy_rev_label = f"constant-currency outlook midpoint, applied to ${gr['rev_base_b']:.2f}B, {gr['rev_base_note']}"
     else:                                              # none: the latest quarter's constant-currency growth as published
         fwd = [latest["cc_pct"]] * 2
         fwd_kind = f"no {fy_now} sales guide in numbers: {latest['quarter']} constant-currency net sales growth"
         fwd_label = f"no {fy_now} sales guide in numbers, {latest['quarter']} constant-currency sales"
         fwd_short, fwd_period = f"{latest['quarter'][:2]} cc sales", latest["quarter"]
         fy_rev_label = f"{latest['quarter']} constant-currency growth, applied to the year"
-    fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
+    fy_rev_b = (gr or {}).get("rev_base_b", last_rev) * (1 + sum(fwd) / 2 / 100)
     margin_guided, fy_margin_base = False, h["prev_fy_gross_margin"]       # no margin guide: no step
     if guides:
         guide_text = (f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " +
                       "; ".join(([f"EPS {eps_fig} ({ge['eps_guide_note']})"] if ge else []) +
+                                ([f"EPS {gx['eps_guide_amort']} on a basis that also leaves out amortization (not used)"] if gx else []) +
                                 ([f"constant-currency revenue growth {pct_range(*gr['rev_guide_cc'])} for the {gr['rev_period']}"] if gr else []) +
                                 ["no margin guide"]))
     else:
@@ -264,20 +280,26 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: OFFSHORE, the one live theme, is scoped to IT services ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for MDT first", live)
+    notes = h.get("theme_notes", {})                   # (MDT 2014-2017) the 10-K's reading for each theme that went live after CLOUD
+    assert [k for _, k, _ in live[:2]] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for MDT first", live)
+    assert all(k in notes for _, k, _ in live[2:]), (as_of, "a live theme needs its scope reading for MDT first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers medical devices"
     theme_summary = "no theme in the registry is live for a medical device company on this date; none has dated evidence"
-    key_tail = ("Cardiac rhythm devices are the largest business;\n"
-                "  the bear needs them and the spinal, cardiovascular and neurological lines to slow at once.")
+    key_tail = h.get("key_tail") or ("Cardiac rhythm devices are the largest business;\n"
+                                     "  the bear needs them and the spinal, cardiovascular and neurological lines to slow at once.")
     why = h["why"]
     if len(live) > 1:    # (MDT 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the SYK and MMM wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why = why.rstrip(".") + (f"; no disruption theme in the registry is live for a medical device company on this date (of the live themes, "
-                                 f"{scopes}: none names medical devices), so the watch list is empty; {h['cloud_note']}.")
+                                 f"{scopes}: none names medical devices), so the watch list is empty; "
+                                 + ", ".join([h["cloud_note"]] + [notes[k] for _, k, _ in live[2:]]) + ".")
         theme_summary = "no theme in the registry is live for a medical device company on this date (CLOUD and OFFSHORE are scoped to IT)"
+        if len(live) > 2:
+            theme_summary = "no theme in the registry is live for a medical device company on this date (each live one is scoped to another industry)"
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
+            f"(3) A {fy_now} EPS guide with amortization in — none yet" if gx else
             f"(3) A {fy_now} EPS guide in a filing — none yet")
     cat4 = (f"(4) Constant-currency revenue outlook {pct_range(*gr['rev_guide_cc'])}, {gr['rev_period']} ({gr['doc']})" if gr else
             f"(4) A {fy_now} sales guide in numbers — none yet")
@@ -292,16 +314,18 @@ def build(as_of, facts, raw, spx, engine, out):
             (as_of, same_day[-1]["quarter"], "not public before AS_OF's open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
-    company = h["company"]
+    company, shares_word = h["company"], "common stock"
+    if named:
+        company, shares_word = named[-1]["name"], named[-1]["shares"]
     listing = [x for x in facts["listings"] if x["published"] <= as_of and x.get("effective", x["published"]) <= as_of]
     assert listing, (as_of, "no listing in scope")
     exchange, listed = listing[-1]["exchange"], listing[-1]["symbol"]
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + split_ids
-           + [listing[-1]["source"]] + div_ids)
+           + [listing[-1]["source"]] + [n["source"] for n in named[-1:]] + div_ids)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
-                    "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
+                    "title": f"Yahoo Finance daily prices, {company} {shares_word} ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF (Yahoo's adjusted close x{fx:g}), 52-week range, realized vol, "
                                 f"beta, the {window_label} P/E distribution from {window[0]}"})
