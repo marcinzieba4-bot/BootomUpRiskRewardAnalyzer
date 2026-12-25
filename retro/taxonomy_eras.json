@@ -9627,6 +9627,18 @@
     "note": "the Federal Reserve's 2009 bank stress test (USB 2008-2009); the date is the Treasury's Financial Stability Plan, before its first use in U.S. Bancorp's filings (8-K of 2009-05-07), so approx"
    },
    {
+    "term": "Durbin Amendment",
+    "first_seen": "2010-05-13",
+    "approx": true,
+    "note": "the debit interchange fee provision of the Dodd-Frank Act (USB 2010-2013); the date is the Senate's vote on it, before its first use in U.S. Bancorp's filings read (the slides of the 8-K of 2010-07-21), so approx"
+   },
+   {
+    "term": "Comprehensive Capital Analysis and Review",
+    "first_seen": "2011-03-18",
+    "approx": true,
+    "note": "the Federal Reserve's annual capital plan review (USB 2010-2013); the date is the Federal Reserve's announcement of its first results, before its first use in U.S. Bancorp's dividend releases (8-K of 2012-03-14), so approx"
+   },
+   {
     "term": "ChemCycling",
     "first_seen": "2019-02-26",
     "approx": true,

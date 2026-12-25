@@ -1,0 +1,247 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "USB",
+ "company": "U.S. Bancorp",
+ "as_of": "2013-08-30",
+ "price_date": "2013-08-30",
+ "price": 36.13,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with U.S. Bancorp's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'U.S. Bancorp is a multi-state financial services holding company headquartered in Minneapolis, Minnesota.' 'The commercial banking business is highly competitive.' 'Difficult business and economic conditions may continue to adversely affect the financial services industry'; 'The Company’s business activities and earnings are affected by general business conditions in the United States and abroad' (FY2012 10-K, business description and risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word is not in it (the JPM, WFC and SCHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2012 10-K and its annual report do not contain the word cloud), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'U.S. Bancorp is a multi-state financial services holding company headquartered in Minneapolis, Minnesota.' 'The commercial banking business is highly competitive.' 'Difficult business and economic conditions may continue to adversely affect the financial services industry'; 'The Company’s business activities and earnings are affected by general business conditions in the United States and abroad' (FY2012 10-K, business description and risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word is not in it (the JPM, WFC and SCHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2012 10-K and its annual report do not contain the word cloud), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.84x; +16% to EPP floor; model-vs-market gap -0.32; conservative 2yr -0%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.84,
+  "ratio_b_fmt": "2.84x",
+  "epp": 31.24,
+  "epp_gap_pct": 15.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.15,
+  "sca": 0.038,
+  "adj_composite": 2.188,
+  "market_composite": 2.51,
+  "adj_gap": -0.32,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -0.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.03,
+    "pe": 10.8,
+    "price": 11.12,
+    "desc": "EPS -39.8%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.72,
+    "pe": 12.9,
+    "price": 35.09,
+    "desc": "EPS -2.2%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.1,
+    "pe": 14.5,
+    "price": 44.95,
+    "desc": "EPS +4.4%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.2,
+    "pe": 19.7,
+    "price": 141.84,
+    "desc": "EPS +59.3%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.84,
+   "epp_gap_pct": 15.7,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.96,
+   "epp_gap_pct": 15.7,
+   "adj_gap": 0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -0.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 6.64,
+   "epp_gap_pct": 15.7,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.42,
+   "epp_gap_pct": 15.7,
+   "adj_gap": -0.26,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.39,
+   "epp_gap_pct": 15.7,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.84,
+   "epp_gap_pct": 15.7,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.84,
+   "epp_gap_pct": -9.1,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.84,
+   "epp_gap_pct": 15.7,
+   "adj_gap": -0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "USB (retrospective, 2013-08-30) ✕ AVOID — Ratio B 2.84x (69.2% downside to Bear $11.12 / +24.4% upside to Bull $44.95) | Adj composite 2.19 vs market 2.51: gap -0.32 [MODESTLY OVERVALUED] | +16% above the EPP floor $31.24 (11x FY13E $2.84) | Conservative 2-yr case: -0.4% total (-0.2%/yr) | At 12.7x FY13E the 15% hurdle price $47.78 sits above the BULL case; revenue -2.4% YoY in Q2 2013, forward revenues -2.4% (Q2 2013 revenue growth (no Q3 2013 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "USB43",
+   "published": "2013-02-22",
+   "filed": "accepted 2013-02-22 13:10 ET (during market hours)",
+   "title": "U.S. Bancorp FY2012 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312513071069/d445313dex13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2008-2012): the FY12 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB14",
+   "published": "2008-02-25",
+   "filed": "accepted 2008-02-25 15:13 ET (during market hours)",
+   "title": "U.S. Bancorp FY2007 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000095012408000806/c22668exv13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2003-2007): the FY07 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB19",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-03-02 15:28 ET (during market hours)",
+   "title": "U.S. Bancorp FY2008 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000095015209002057/c48687exv13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2004-2008): the FY08 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB25",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-02-26 16:05 ET (after the close), so dated the next trading day",
+   "title": "U.S. Bancorp FY2009 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000095012310018123/x55114exv13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2005-2009): the FY09 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB31",
+   "published": "2011-03-01",
+   "filed": "accepted 2011-02-28 17:14 ET (after the close), so dated the next trading day",
+   "title": "U.S. Bancorp FY2010 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000095012311019888/x59846exv13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2006-2010): the FY10 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB37",
+   "published": "2012-02-23",
+   "filed": "accepted 2012-02-23 15:31 ET (during market hours)",
+   "title": "U.S. Bancorp FY2011 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312512075125/d261300dex13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2007-2011): the FY11 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB42",
+   "published": "2013-01-16",
+   "filed": "accepted 2013-01-16 07:35 ET (before the open)",
+   "title": "U.S. Bancorp Q4 2012 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312513013874/d466775dex991.htm",
+   "supports": "Q4 2012 statement of income, loans, nonperforming assets, Tier 1 ratio and diluted EPS; FY2012 actuals"
+  },
+  {
+   "id": "USB44",
+   "published": "2013-04-16",
+   "filed": "accepted 2013-04-16 07:48 ET (before the open)",
+   "title": "U.S. Bancorp Q1 2013 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312513155921/d521060dex991.htm",
+   "supports": "Q1 2013 statement of income, loans, nonperforming assets, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "USB45",
+   "published": "2013-07-17",
+   "filed": "accepted 2013-07-17 07:46 ET (before the open)",
+   "title": "U.S. Bancorp Q2 2013 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312513292360/d567675dex991.htm",
+   "supports": "Q2 2013 statement of income, loans, nonperforming assets, Tier 1 ratio and diluted EPS; the dividend raised to $.230"
+  },
+  {
+   "id": "USB28",
+   "published": "2010-09-15",
+   "filed": "accepted 2010-09-15 08:43 ET (before the open)",
+   "title": "U.S. Bancorp 8-K (Item 7.01): slides of the investor conference of September 15, 2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000095012310086230/c60240exv99w1.htm",
+   "supports": "long-term growth expectations with no year attached; not a guide"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-08-30",
+   "title": "Yahoo Finance daily prices, USB and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/USB/history",
+   "supports": "close $36.13 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2003-09-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
