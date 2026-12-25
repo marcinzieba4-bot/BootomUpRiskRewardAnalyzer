@@ -125832,6 +125832,8 @@ carries a cloud reading, a second quotation for the year's sales range, and a la
 **Extending to 2014 and later.** Write a sibling that loads the sheet the same way. Watch for: whether the figure without special items starts to leave out amortization, which would need a new decision on the EPS basis; Gambro in the quarters
 and out of their year-ago quarters until September 2014; restated or discontinued operations and any distribution, each from its first filing; the themes live from 2015. `LATER_FACTORS` is still 1: lower it when a range passes the factor, and encode that event then.
 
+The hindsight results are in `staging/retrospective/BAX/FINDINGS.md`, second half: hypotheses, never inputs.
+
 <!-- end of BAX -->
 
 ## GLW (Corning Incorporated): the hundred-and-ninety-ninth ticker, in staging, 2008-2009
