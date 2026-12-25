@@ -297,11 +297,17 @@ def add_print(q, orders, backlog, quote):
     gm, gm0, om, om0 = m(me["gp"], me["sales"]), m(me["gp0"], me["sales0"]), m(me["oi"], me["sales"]), m(me["oi0"], me["sales0"])
     t = dt.datetime.fromisoformat(ACC[SRC[s][0]][1].replace("Z", "+00:00")).astimezone(ET)
     assert t.hour >= 16, (s, "not after the close")
+    # the release's own dateline: the day of the filing, but for that of FY2009, filed a day later with the transcript of its call
+    m_ = re.search(r"SANTA CLARA, Calif\., (\w+?)\.? (\d+), (20\d\d) —", load(s))
+    told = dt.datetime.strptime(f"{m_[1][:3]} {m_[2]} {m_[3]}", "%b %d %Y").date()
+    check(s, m_[0])
+    assert (t.date() - told).days == (1 if q == "Q4 FY09" else 0), (s, told, t)
     rs = me["rs"]
     charge = f"after {mil(rs)} of restructuring and asset impairment charges" if rs > 0 else f"after a {mil(-rs)} restructuring credit" if rs < 0 else "with no restructuring charge"
     PR.append({
-        "quarter": q, "fy": y, "q": n, "published": PUB[s], "source": s, "release": f"{t:%b} {t.day}",
-        "release_time": f"after the close on {t:%b} {t.day}: 8-K accepted {t:%Y-%m-%d %H:%M} ET; public before the open of the next trading day",
+        "quarter": q, "fy": y, "q": n, "published": PUB[s], "source": s, "release": f"{told:%b} {told.day}",
+        "release_time": (f"after the close on {t:%b} {t.day}: 8-K accepted {t:%Y-%m-%d %H:%M} ET; public before the open of the next trading day" if told == t.date() else
+                         f"announced on {told:%b} {told.day}; the 8-K with the release and the call transcript accepted {t:%Y-%m-%d %H:%M} ET, after the close: public before the open of the next trading day"),
         "period_end": END[q], "raw": raw, "extra_sources": [x for x in dict.fromkeys((old["source"], prev["source"])) if x != s],
         "sales_b": round(me["sales"] / 1e6, 4), "sales_pct": r1(pct(me["sales0"], me["sales"])), "seq_pct": r1(pct(prev["sales"], me["sales"])),
         "gross_margin": round(gm + 0.0, 2), "gross_margin_bp": r1((gm - gm0) * 100), "op_margin": round(om + 0.0, 2), "op_margin_bp": r1((om - om0) * 100),
@@ -547,7 +553,7 @@ GUIDES = [
     word("AT36", 2010, "FY2009 10-K", "FY2010", "anticipates that total net sales will increase more than 30 percent in fiscal 2010 as compared to fiscal 2009"),
 ]
 NOTES = [
-    {"published": PUB["AT19"], "source": "AT19", "topic": "action", "text": f"on January 31, 2008 it '{need('AT19', 'has completed its purchase of all of the outstanding shares of Baccini S.p.A.')}', an Italian maker of equipment for solar cells"},
+    {"published": PUB["AT19"], "source": "AT19", "topic": "action", "text": f"on January 31, 2008 it '{need('AT19', 'has completed its purchase of all of the outstanding shares of Baccini S.p.A.')}', a maker of equipment for solar cells"},
     {"published": PUB["AT21"], "source": "AT21", "topic": "action", "text": f"on March 4, 2008 it announced agreements to equip 'multiple solar factories' for one buyer: '{need('AT21', 'The aggregate purchase price for the equipment and related services (exclusive of post-warranty services) to be provided by Applied under the agreements is approximately US$1.9 billion')}'"},
     {"published": PUB["AT35"], "source": "AT35", "topic": "action", "text": f"on November 16, 2009 it agreed to buy Semitool, '{need('AT35', 'a leading supplier of electrochemical plating and wafer surface preparation equipment')}', at '{need('AT35', 'a price of $11.00 per share')}'"},
     {"published": PUB["AT37"], "source": "AT37", "topic": "action", "text": f"on December 21, 2009 Semitool '{need('AT37', 'was merged with and into Acquisition Sub')}', a subsidiary of Applied, for $11.00 a share in cash"}]

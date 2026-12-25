@@ -2049,8 +2049,8 @@
    "q": 4,
    "published": "2009-11-13",
    "source": "AT33",
-   "release": "Nov 12",
-   "release_time": "after the close on Nov 12: 8-K accepted 2009-11-12 17:03 ET; public before the open of the next trading day",
+   "release": "Nov 11",
+   "release_time": "announced on Nov 11; the 8-K with the release and the call transcript accepted 2009-11-12 17:03 ET, after the close: public before the open of the next trading day",
    "period_end": "2009-10-25",
    "raw": {
     "sales_k": 1526394,
@@ -2217,7 +2217,7 @@
    "published": "2008-01-31",
    "source": "AT19",
    "topic": "action",
-   "text": "on January 31, 2008 it 'has completed its purchase of all of the outstanding shares of Baccini S.p.A.', an Italian maker of equipment for solar cells"
+   "text": "on January 31, 2008 it 'has completed its purchase of all of the outstanding shares of Baccini S.p.A.', a maker of equipment for solar cells"
   },
   {
    "published": "2008-03-04",

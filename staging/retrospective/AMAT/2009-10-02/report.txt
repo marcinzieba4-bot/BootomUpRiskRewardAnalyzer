@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMAT  ·  Applied Materials, Inc.  ·  $12.68  ·  RETROSPECTIVE as of 2009-10-02
+  Signal: ◉ BUY   Ratio B: 0.43x   Adj gap: -0.11  [FAIRLY VALUED]
+  Point-in-time: 21 sources, latest published 2009-10-02; latest print Q3 FY09 (Aug 11)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenue, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2009E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Silicon                       $  2.46  $ 2.46  $ 2.72    +0.00    +0.26
+    -38.5% revenue in FY08
+  Applied Global Services       $  1.43  $ 1.43  $ 1.58    +0.00    +0.15
+    -1.0% revenue in FY08
+  Display                       $  0.60  $ 0.60  $ 0.66    +0.00    +0.06
+    +38.4% revenue in FY08
+  Energy and Environmental Sol  $  0.50  $ 0.50  $ 0.56    +0.00    +0.06
+    +397.0% revenue in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  4.99  $ 4.99  $ 5.52    +0.00    +0.53
+  FY2009E = FY08 $8.129B × (1 − 38.7%: the Q3 FY09 net sales growth (no Q4 FY09 net sales guide in numbers), YoY, applied to the year (no FY09 net sales guide in numbers)); split pro rata to FY08 net sales by segment (FY2008 10-K)
+  Q3 FY09 (Aug 11): revenue $1.134B -38.7% YoY (+11.1% QoQ); inventories -5.7%; R&D + SG&A -21.8%;
+  gross margin 28.66% (-1151.0bp); operating margin -6.81% (-1916.2bp); EPS $(0.04) vs $0.12
+  Net sales: $1,133.7M against $1,848.2M a year earlier and $1,020.1M the quarter before; margins as reported, operating margin with no restructuring charge; inventories $1,748.5M against $1,853.3M a year earlier; diluted EPS $(0.04) under U.S. GAAP against $0.12 a year earlier (the company's non-GAAP figure also leaves out stock compensation and amortization, so it is not used); new orders $1.07B against $649M the quarter before; backlog $2.95B against $3.16B; the release: 'In a difficult environment, Applied improved its operating performance and generated significant cash flow while making substantial investments in new technologies'
+  Q4 FY09: no net sales guide in numbers in any filing (an outlook given on a call alone is not a filing); in words, display only (Q3 FY09 10-Q): 'Applied currently anticipates that orders and net sales will increase in the fourth quarter of fiscal 2009 from the third quarter of fiscal 2009 but will be lower overall for the full fiscal year as compared to fiscal 2008.'; the latest quarter's net sales growth stands in (the UNP rule); on fiscal 2009, display only (Q2 FY09 10-Q): 'Applied currently expects that orders and net sales will be down overall in fiscal 2009.'; no net sales, EPS or margin guide for the year in numbers
+
+  FY2009E EPS check:  $4.990B × 17.3% pre-tax × (1−31.8%) ÷ 1.333B  =  $0.44  (FY2009E: no EPS guide in numbers, FY08's $0.70 stands)
+  FY2011E BEAR check: $4.990B × 17.3% ÷ 1.281B  =  $0.46  (scenario $0.10)
+  FY2011E BULL check: $5.520B × 17.7% ÷ 1.281B  =  $0.52  (scenario $0.78)
+  Every 1pp of pre-tax margin ≈ $0.026 EPS ≈ $0.64/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -65.0%   ≥-31.0%     ≥3.0%    ≥88.0%    -38.7%  ⚠ BEAR  █░░░
+  Gross margin change                 -1250.0bp  ≥-650.0bp  ≥-40.0bp  ≥1040.0bp  -1151.0bp  ⚠ BEAR  █░░░
+  Opex growth less revenue             +52.0pp   ≤25.0pp   ≤-3.0pp  ≤-66.0pp   +16.9pp  ◦ BASE  ██░░
+  Inventory growth less revenue        +44.0pp   ≤21.0pp   ≤-1.0pp  ≤-59.0pp   +33.0pp  ⚠ BEAR  █░░░
+  Operating margin change             -3210.0bp  ≥-1610.0bp    ≥0.0bp  ≥2900.0bp  -1916.2bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.30 / 4.00
+  Market composite:   1.56 / 4.00  (back-solved from $12.68 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 1.45  →  Gap -0.11  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY08 net sales -16.5%, gross margin 42.4%; Q3 gross margin 28.66% (-1151bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 18.1x FY09E vs a 25.1x 10-yr median (21st percentile of its own range)  (+0.48 × 25%  =  +0.120)
+    -  Growth vs own history: Q3 FY09 net sales growth (no Q4 FY09 net sales guide in numbers) -38.7% vs a -11.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and investments of $3,128.8M ($990.2M of it long-term), debt $202.4M (Q3 FY09), FY08 free cash flow $1.423B (cash provided by operating activities $1,710.5M less capital expenditures $287.9M), dividend $0.24 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        -38.7%    -65.0%  -26.3%  Chip, display and solar-cell makers c…
+  Gross margin change                 -1151.0bp  -1250.0bp  -99.0bp  Factory and field work run below capa…
+  Opex growth less revenue             +16.9pp   +52.0pp  +35.1pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        +33.0pp   +44.0pp  +11.0pp  Inventory builds ahead of demand: wri…
+  Operating margin change             -1916.2bp  -3210.0bp  -1293.8bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$9.76  (model)  /  $1.59 (defined)
+  Bear probability (proxy model):  68.8%
+
+  KEY TRIGGER: revenue went from -52.6% (Q2 FY09) to -38.7% YoY (Q3 FY09), +11.1% on the quarter before;
+  the bear case needs a downturn in gross margin (-1151.0bp now)
+  and inventories (+33.0pp against revenue) giving way. A downturn shows up in new orders and backlog
+  first, then in net sales; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.70  (FY2009E: no EPS guide in numbers, FY08's $0.70 stands)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 1999 18.3x, 2000 17.5x, 2001 29.9x, 2002 51.8x, 2003 24.4x, 2004 18.4x, 2005 16.5x, 2006 14.2x, 2007 14.5x, 2008 11.6x, 2009 11.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $11.90/share
+  Current $12.68 vs Updated EPP $11.90:  +7%  moderate distance to floor
+  Bear $1.59 vs Updated EPP $11.90:  -87%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -31.0       +7.7   BASE floor (vs -39 now)
+  Gross margin change                         -650.0     +501.0   BASE floor (vs -1151 now)
+  Opex growth less revenue                      25.0       +8.1   BASE floor (vs +17 now)
+  Inventory growth less revenue                 21.0      -12.0   BASE floor (vs +33 now)
+  Operating margin change                    -1610.0     +306.2   BASE floor (vs -1916 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.70 × (1+0.0%)² = $0.70
+  At 25x P/E (conservative):  $17.50/share
+  + Cumul. dividends (2yr):  +$0.49/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $17.50  (▲4.82 from $12.68)
+  Conservative total return:  +42% over 2yr  = +21%/yr
+
+  At 18.1x the multiple is below its 25x median, so the conservative
+  case is a growth question: breakeven at 25x needs FY2011E EPS of $0.49,
+  i.e. -16.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $7.80  –  $14.93  (at 68th pct of range)
+  Annual dividend:      $0.24/share  (yield 1.9%)
+  Realized vol:         62% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.08
+  1-sigma range (1yr):  $4.79  –  $20.57  ($12.68 ± 62%)
+  2-sigma range (1yr):  $-3.09  –  $28.45
+  ────────────────────────────────────────────────────────────
+  Bear $1.59 requires:  ~1.4σ price move  (within normal vol range)
+  A supplier of equipment to makers of chips, displays and solar cells, in cyclical markets: the stock is +56% off its November
+  low (52 weeks) while revenue went from -52.6% (Q2 FY09) to -38.7% YoY (Q3 FY09), +11.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.10   15.9x  $   1.59    68.8%     48.1%   +20.7pp  EPS -61.7%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct
+  BASE        0.28   25.1x  $   7.03    23.3%     38.7%   -15.4pp  EPS -36.7%/yr (Q3 net sales YoY + margin + buyback); P/E at its 10-yr median
+  BULL        0.78   49.2x  $  38.38     6.7%     11.1%    -4.4pp  EPS +5.3%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.93  110.9x  $ 435.84     1.3%      2.1%    -0.8pp  EPS +137.0%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $10.78  /  Market EV: $16.88  /  Current: $12.68
+  Conservative EV (2yr, ④): $17.50 + $0.49 divs = $17.99 total value
+  Downside (→ Bear $1.59): 87.5%   Upside (→ Bull $38.38): 202.7%   Ratio B 0.43x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $12.68 the market needs $16.77 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.56 against a model
+  read of 1.45: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.43x      +7%    -0.11  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.15x      +7%    +0.23  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.62x      +7%    -0.68  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.41x      +7%    -0.09  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.45x      +7%    -0.14  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.43x      +7%    +0.19  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.43x      -9%    +0.08  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.43x      +7%    -0.05  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY09 print (the quarter ends in late October) — revenue against the Q3 FY09 net sales growth (no Q4 FY09 net sales guide in numbers): -38.7% YoY
+  (2) Gross margin — -1151.0bp in Q3 FY09: volume, mix and factory use, what must hold if revenue does not
+  (3) A Q4 FY09 net sales guide — none in numbers in any filing; the Q3 FY09 10-Q in words: 'Applied currently anticipates that orders and net sales will increase in the fourth quarter of fiscal 2009 from the third quarter of fiscal 2009 but will be lower overall for the full fiscal year as compared to fiscal 2008.'
+  (4) Inventories — -5.7% against net sales -38.7% in Q3 FY09 (+33.0pp): write-downs follow if orders slow
+  (5) Capital structure at 18x — a dividend of $0.06 a quarter ('Applied currently anticipates that it will continue to pay cash dividends on a quarterly basis in the future', FY2008 10-K); on share repurchases: 'authorization for $2.3 billion of repurchases remained as of October 26, 2008'; 'In November 2008, Applied announced that it had temporarily suspended stock repurchases' (FY2008 10-K)
+  ◉ BUY  |  EPP floor $11.90  |  ADD below ~$5.98  |  TRIM above $38.38
+════════════════════════════════════════════════════════════════════════
+
