@@ -3357,6 +3357,21 @@
     "note": "the company Baxter formed from its kidney care business; first in a filing under CIK 10456 in the 8-K of 2023-07-27 (ex.99.1), EDGAR full-text search"
    },
    {
+    "term": "Gambro",
+    "first_seen": "2012-12-04",
+    "note": "a dialysis company that Baxter bought (closed 2013-09-06); the name is older than the deal; first in a filing under CIK 10456 in the 8-K of 2012-12-04; no model of another ticker holds it (BAX 2014-2017)"
+   },
+   {
+    "term": "BXLT",
+    "first_seen": "2015-06-09",
+    "note": "the symbol of the company Baxter formed from its BioScience business; first in a filing under CIK 10456 in a Form 3 of 2015-06-09, then the 8-K of 2015-06-10 (ex.99.1), EDGAR full-text search; no model of another ticker holds it (BAX 2014-2017)"
+   },
+   {
+    "term": "Claris Injectables",
+    "first_seen": "2017-02-01",
+    "note": "a maker of generic injectable drugs that Baxter bought; first in a filing under CIK 10456 in the 8-K of 2017-02-01 (ex.99.1), EDGAR full-text search; no model of another ticker holds it (BAX 2014-2017)"
+   },
+   {
     "term": "Livalo",
     "first_seen": "2010-01-28",
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 8-K of 2010-01-28 (ex.99), EDGAR full-text search"
