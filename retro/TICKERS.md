@@ -6224,7 +6224,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   DIS (in progress)
 <!-- DIS notes end -->
 <!-- AIG notes start -->
-  AIG (in progress)
+  AIG (American International Group, Inc., NYSE: AIG, CIK 5272), the hundred-and-eighty-second ticker, sits in `staging/retrospective/AIG`
+  (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch: `build_aig.py` (PGR's insurer builder with C's split handling),
+  `aig_engine.py.tmpl` (CB's signal set, AIG's own rule-T thresholds) and `retro/generators/aig/`. A print is the release plus the 10-Q or 10-K
+  filed with it, because the releases carry no consolidated revenues. EPS is GAAP before cumulative effects; "adjusted net income" is display only.
+  FY2007 is kept at $2.39 with the credit default swap marks in it (18 classes, the largest call); FY2008 is a loss and out. BASE is the quarter's total
+  revenue growth, uncapped (-229% to +2,801%; no class moves). Prices are as traded: Yahoo's 1:20 split of 2009-07-01 is undone before it, and earlier
+  per-share facts are x20 after it. The government's facility, preferred stock and stake are text (`capital`). DURABLE, no live theme. CHEAP 87, RICH 16, FAIR 2.
+  Next range: the Q4 2009 print needs `ytd_sales_pct` (a negative year-ago quarter), and the EPS line needs a decision first (discontinued operations,
+  the two-class method). Details: `retro/README.md`, "AIG".
 <!-- AIG notes end -->
 <!-- HPQ notes start -->
   HPQ (in progress)
