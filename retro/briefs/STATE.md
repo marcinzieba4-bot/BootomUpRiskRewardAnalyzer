@@ -30,6 +30,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | APA | 2014-2017 | session_01XUZFMn1Af5FRhi1Tsi7TKr | 12-25 18:38 | running |
 | BNY | 2014-2017 | session_01XUZFMiQobfkA2WqjNCDkd7 | 12-25 18:41 | running |
 | TRV | 2014-2017 | session_01XUZFMkamvnsS2997CrbrTg | 12-25 18:41 | running |
+| PNC | 2014-2017 | session_01XUZFMmZdVn8JYANfLdcfMA | 12-25 18:43 | running |
 
 ## Decisions given to sessions
 
