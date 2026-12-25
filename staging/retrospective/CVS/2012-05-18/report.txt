@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  CVS  ·  CVS Caremark Corporation  ·  $44.43  ·  RETROSPECTIVE as of 2012-05-18
+  Signal: ◉ BUY   Ratio B: 0.28x   Adj gap: +0.57  [UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2012-05-18; latest print Q1 FY12 (May 2)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E net revenues, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Retail pharmacy           $    64.6  $  64.6  $  89.9      +0.0     +25.3
+    +3.9% in FY11
+  Pharmacy services         $    63.8  $  63.8  $  88.8      +0.0     +25.0
+    +24.9% in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   128.4  $ 128.4  $ 178.7      +0.0     +50.3
+  FY2012E = FY11 $107.10B × (1 + 19.9%: Q1 FY12 net revenue growth applied to the year (no FY12 revenue guide in numbers)); split pro rata to FY11 segment net revenues before intersegment eliminations (FY2011 10-K)
+  Q1 FY12 (May 2): net revenues $30.80B +19.9%; same-store sales +8.4%; gross margin 16.60% (-185.3bp);
+  operating margin 4.56% (-52.0bp); EPS $0.59 vs $0.52; inventory +4.9% (-15.0pp vs revenues)
+  Segment revenues before eliminations: retail pharmacy $16.02B +9.9%, pharmacy services $18.30B +32.3%; inventory $10.68B +4.9% year on year; growth: Universal American's Medicare Part D business in from April 29, 2011; one day more for the leap year; EPS with about one cent from new accounting for prescription drug inventories
+  FY12 guide: EPS $3.01-3.11 (GAAP, continuing operations; Q1 FY12 release)
+
+  FY2012E EPS check:  ($128.4B × 5.91% − $0.58B interest) × (1−39.3%) ÷ 1.309B  =  $3.25  (FY2012E EPS, guide midpoint $3.06)
+  FY2014E BEAR check: ($128.4B × 5.91% − interest) ÷ 1.457B  =  $2.92  (scenario $2.92)
+  FY2014E BULL check: ($178.7B × 6.31% − interest) ÷ 1.457B  =  $4.46  (scenario $4.01)
+  Every 1pp of operating margin ≈ $0.60 EPS ≈ $10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Same-store sales                    +3.0%    ≥6.0%    ≥9.0%   ≥13.0%     +8.4%  ◦ BASE  ██░░
+  Gross margin change               -200.0bp  ≥-110.0bp  ≥-20.0bp  ≥70.0bp  -185.3bp  ⚠ BEAR  █░░░
+  Net revenue growth                  +1.0%    ≥8.0%   ≥14.0%   ≥21.0%    +19.9%  ▲ BULL  ███░
+  Inventory growth less rev. growth  +45.0pp  ≤21.0pp  ≤-3.0pp  ≤-16.0pp   -15.0pp  ▲ BULL  ███░
+  Operating margin change           -310.0bp  ≥-150.0bp  ≥20.0bp  ≥60.0bp   -52.0bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   1.80 / 4.00  (back-solved from $44 + 15% hurdle)
+  SCA adjustment:    +0.28  ·  EPP-distance adj +0.00  →  Adj composite 2.38  →  Gap +0.57  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 net revenues +11.8% on same-store sales +2.3%, 7,327 drugstores; Q1 gross margin 16.60% (-185.3bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.5x FY12E vs a 16.3x 10-yr median (38th percentile of its own range)  (+0.20 × 25%  =  +0.050)
+    +  Growth vs own history: no FY12 revenue guide in numbers, Q1 FY12 net revenues +19.9% vs a 14.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash $2.21B at 2012-03-31, FY11 free cash flow $3.98B, dividend $0.65 a year, $3.0 billion of shares repurchased in 2011; a $4.0 billion program authorized in August 2011  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Same-store sales                     +8.4%     +3.0%   -5.4%  Generics deflate, front store stalls
+  Gross margin change               -185.3bp  -200.0bp  -14.7bp  Payors cut reimbursement rates
+  Net revenue growth                  +19.9%     +1.0%  -18.9%  Clients leave, new stores add less
+  Inventory growth less rev. growth   -15.0pp   +45.0pp  +60.0pp  Inventory outruns sales; markdowns fo…
+  Operating margin change            -52.0bp  -310.0bp  -258.0bp  Expenses outgrow gross profit
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$45  (model)  /  $36 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: same-store sales went from +2.5% (Q4 FY11) to +8.4% (Q1 FY12);
+  the bear case needs reimbursement cuts that gross margin (-185.3bp now)
+  and expense control no longer absorb. Third-party payors press pharmacy reimbursement rates down, by the company's
+  own account; the bear needs them to fall faster than generics and purchasing scale lift the margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.06  (FY2012E EPS, guide midpoint)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2002 11.9x, 2003 10.7x, 2004 15.8x, 2005 16.0x, 2006 16.9x, 2007 16.0x, 2008 10.8x, 2009 9.4x, 2010 10.8x, 2011 12.4x, 2012 13.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $37/share
+  Current $44 vs Updated EPP $37:  +21%  moderate distance to floor
+  Bear $36 vs Updated EPP $37:  -2%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Same-store sales                             6.0       -2.4   BASE floor (vs +8 now)
+  Gross margin change                       -110.0      +75.3   BASE floor (vs -185 now)
+  Net revenue growth                           8.0      -11.9   BASE floor (vs +20 now)
+  Inventory growth less rev. growth            21.0      +36.0   BASE floor (vs -15 now)
+  Operating margin change                   -150.0      -98.0   BASE floor (vs -52 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.06 × (1+12.4%)² = $3.87
+  At 16x P/E (conservative):  $62/share
+  + Cumul. dividends (2yr):  +$1.34/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $62  (▲17 from $44)
+  Conservative total return:  +42% over 2yr  = +21%/yr
+
+  At 14.5x the multiple is already near its 16x median, so the conservative
+  case is a growth question: breakeven at 16x needs FY2014E EPS of $2.69,
+  i.e. -6.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $31.30  –  $46.22  (at 88th pct of range)
+  Annual dividend:      $0.65/share  (yield 1.5%)
+  Realized vol (1yr):   23% annualized
+  Beta vs broad market: 0.79
+  1-sigma range (1yr):  $34  –  $55  ($44 ± 23%)
+  2-sigma range (1yr):  $24  –  $65
+  ────────────────────────────────────────────────────────────
+  Bear $36 requires:  ~0.8σ price move  (within normal vol range)
+  A drugstore chain and pharmacy benefit manager with a 0.8 beta: the stock is +39% off its August
+  low while same-store sales went from +2.5% (Q4 FY11) to +8.4% (Q1 FY12).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.92  12.2x  $     36    16.3%     29.4%   -13.1pp  EPS -2.4%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct
+  BASE        4.01  16.3x  $     65    56.8%     52.7%    +4.1pp  EPS +14.4%/yr (Q1 revenues + margin + buyback); P/E at its 10-yr median
+  BULL        4.01  18.8x  $     75    22.7%     15.1%    +7.6pp  EPS +14.4%/yr (FY02-FY11 CAGR); P/E holds its 75th pct
+  XBULL       4.45  20.3x  $     90     4.3%      2.9%    +1.4pp  EPS +20.6%/yr (best 2-yr run FY02-FY11); P/E at its 90th pct
+
+  Proxy EV (2yr): $64  /  Market EV: $59  /  Current: $44
+  Conservative EV (2yr, ④): $62 + $1.34 divs = $63 total value
+  Downside (→ Bear $36): 19.0%   Upside (→ Bull $75): 68.8%   Ratio B 0.28x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $44 the market needs $59 in two years —
+  at or below the BASE case. That is a market composite of 1.80 against a model
+  read of 2.38: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.28x     +21%    +0.57  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.12x     +21%    +0.83  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.51x     +21%    +0.00  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.22x     +21%    +0.66  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.33x     +21%    +0.49  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.28x     +21%    +0.87  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.28x      -3%    +0.78  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.28x     +21%    +0.77  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY12 print (around the start of August) — the next read on same-store sales (+8.4% now) and the guide
+  (2) Gross margin — -185.3bp in Q1 FY12: reimbursement and business mix against generics and purchasing, what must hold if same-store sales do not
+  (3) FY12 EPS guide $3.01-3.11 (Q1 FY12 release)
+  (4) Operating margin — 4.56% in Q1 FY12 (-52.0bp): where reimbursement pressure and integration costs show first
+  (5) Capital return at 15x — $810 million of shares repurchased in the quarter: management's own read of the multiple
+  ◉ BUY  |  EPP floor $37  |  ADD below ~$55  |  TRIM above $75
+════════════════════════════════════════════════════════════════════════
+

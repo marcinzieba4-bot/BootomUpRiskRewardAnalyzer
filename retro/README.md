@@ -116907,7 +116907,7 @@ interest, gone from the FY14 range; the new parent of 2015 under CIK 1613103, wi
 
 <!-- end of MDT -->
 
-## CVS (CVS Caremark Corporation, later CVS Health Corporation): the hundred-and-eighty-fifth ticker, in staging, 2008-2009
+## CVS (CVS Caremark Corporation, later CVS Health Corporation): the hundred-and-eighty-fifth ticker, in staging, 2008-2013
 
 The CVS series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/CVS.json`), generator
 (`retro/generators/cvs/gen_cvs.py`), builder (`retro/build_cvs.py`, from TGT's) and engine (`retro/templates/cvs_engine.py.tmpl`, the LOW signal
@@ -117014,6 +117014,78 @@ Judgement calls that could carry hindsight:
 share count, 408.0M before the split, is in the FY2001 10-K. Append prints, guides, dividends and a vintage in a second generator that loads this sheet. FY2009 holds a $0.11 tax
 benefit that the company removes from its adjusted EPS only. The builder encodes fiscal-year EPS and revenue ranges, words and withdrawals, and has no encoding yet for
 next-quarter guides, margin guides or events.
+
+### CVS 2010-2013: later facts, same rules
+
+209 more dates (2010-01-08 to 2013-12-31), none refused. `gen_cvs_2010.py` loads the committed sheet, checks its hash and only appends. The builder and the engine are unchanged, and all 105
+earlier models rebuild byte for byte.
+
+```bash
+python3 -I retro/generators/cvs/gen_cvs_2010.py --filings <dir> --check     # the docstring lists the downloads
+python3 retro/build_cvs.py --weekly 2010-01-04 2013-12-31                   # 209 dates, 2010-01-08 .. 2013-12-31
+python3 retro/generators/cvs/controls_cvs.py 2010-01-01 2013-12-31
+python3 retro/generators/cvs/sens_cvs_2010.py <scratch>
+```
+
+Read: the FY2009 to FY2012 10-Ks and the 16 earnings and 3 analyst-day releases of 2010-2013. The other 8-Ks were screened by item and exhibit; the 10-Qs were
+searched for guidance words. The first-year diluted share counts come from the
+FY2002 to FY2005 10-Ks. 373 strings pass `verbatim.py`. Yahoo's quarterly highs and lows match the 10-Ks' tables for 2009-2012 to the cent. Decided on 2026-12-25, before any outcome of these dates was computed:
+
+- **EPS stays GAAP from continuing operations,** as the section's rule gives it: the company publishes its own figure only as 'adjusted EPS', which adds back amortization. So the one-offs stay in: tax
+  benefits of $0.12 in 2009 ($2.56) and $0.03 in 2010 ($2.50), and the $0.17 loss on early extinguishment of debt in 2012 ($3.03). None comes near half the year's income, and no year is excluded.
+- **TheraCom.** The Q3 FY11 release moves the business to discontinued operations. The quarters follow from that day; the full years follow from the FY2011 10-K (2012-02-17), which restates
+  2007-2010 (2009 $2.55, 2010 $2.49).
+- **Guides.** The year's GAAP range is now filed each year: fiscal 2010 from 2010-05-04 (before it 2009's EPS stands), then from every Q4 release. The July 2010 release cuts only the adjusted range (to
+  $2.68-2.73), so the GAAP $2.58-2.65 stands with the words beside it until $2.49-2.51 on 2010-11-03. The analyst-day ranges for the next year (December 2011, 2012 and 2013) are recorded but inert: the
+  rollover rule moves to the new year only at the Q4 release.
+- **No filing guides revenue in numbers,** so BASE keeps the latest quarter's growth. In 2010 it is negative after client terminations and lower Medicare Part D lives; from 2011 it holds new
+  contracts and, for four quarters, Universal American's Medicare Part D business (April 29, 2011). The acquisition stays in, as Caremark did.
+- **The share-count term.** Every window to the FY2012 vintage still starts before the 2007 merger, so its shares read as dilution of 4.5 to 6.3 points a year, although the company was buying back stock.
+- **Inventory accounting.** From January 1, 2012 prescription drug inventories in the drugstores are carried on a new method. The release puts it at about one cent in Q1 FY12; it stays in, with a note.
+- **Dividends,** each from the first filing read that states it: $0.0875 a quarter (FY2009 10-K, 2010-03-01), $0.125 (2011-02-03), $0.1625 (2011-12-20), $0.225 (2012-12-13), $0.275 (2013-12-18).
+- **Same-store sales** are the row 'Total', which the 2013 releases rename 'Total sales'.
+- **CLOUD** goes live on 2012-10-30. The FY2012 10-K does not mention cloud computing, and the theme's scope (hardware, databases, outsourcing) does not reach CVS: no event, DURABLE throughout.
+- **Adds nothing:** the debt offerings and tenders, the repurchase programs (shown in the vintages), the chief executive's succession, the SEC settlement in principle, the Coram agreement (November 2013) and the
+  generic sourcing agreement with Cardinal Health (December 2013), none of which changes a guided figure.
+- **Anachronism list:** no new term. The six CVS names listed in 2008-2009 all come after 2013.
+
+**Checks.** `run` passes on 209 of 209 dates; its only warnings are the next year's number in the three analyst-day guide and dividend titles. `leak_scan --show 9999`: 1 hit, read, a coincidence (the close of $31.25 on
+2010-10-08). `forward_refs`: 3, the payment years the dividend announcements state themselves. `selftext`: 1 miss in 478 tokens ('10-Ks'). Controls: 47 altered facts, none changes an earlier date, 44 change the
+first weekly date on or after publication, 3 are inert (the analyst-day guides). Firewall: 0 files changed at 26 cutoffs (every source date of the range, 2010-01-01, 2012-10-30, 2014-01-01).
+
+Seen in the build (method behaviour, not tuned):
+- **190 dates CHEAP, 14 RICH, 5 FAIR; 200 BUY, 6 ACCUMULATE, 3 WATCHLIST.** RICH are 2012-01-06 to 2012-02-03 and every date from 2013-11-06.
+- **The five RICH dates of early 2012 are a calendar effect.** The stock is priced on 2011's EPS until the Q4 release moves the base to 2012 (2012-02-09: CHEAP again at about the same price).
+- **BASE** follows the quarters: -9.7 to -4.6%/yr in 2010, +3.3 to +14.4% in 2011-2012, -5.0 to +0.9% in 2013. BULL (+11 to +14%) and XBULL (+20.6%) come from a decade that the merger lifted.
+- **104 of the 209 dates change class in at least one robustness variant.** The price is at or below the EPP floor on 45 dates.
+
+How far each call moves the classes (209 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| every data signal at its BEAR value | 155 (143 to RICH from CHEAP) | 0 |
+| a five-year P/E window | 96 (85 to RICH from CHEAP) | 75 |
+| every quarter's growth at same-store sales | 70 (57 to RICH from CHEAP) | 0 |
+| the four Medicare Part D acquisition quarters' growth at same-store sales | 29 (22 to RICH from CHEAP) | 0 |
+| every year at reported EPS | 24 (both ways) | 36 |
+| every data signal at its XBULL value | 19 (to CHEAP or FAIR) | 0 |
+| 2006-2013 on adjusted EPS, amortization added back | 9 (to CHEAP or FAIR) | 1 |
+| no share-count term | 8 (to CHEAP or FAIR) | 0 |
+| 2009 and 2010 without the tax benefits | 2 (to CHEAP) | 1 |
+| 2012 without the loss on debt ($3.20) | 2 (one each way) | 1 |
+| EPP floor at the 10th-percentile P/E | 1 (to RICH) | 0 |
+| fiscal 2010 GAAP EPS worked out from the July 2010 table ($2.49-2.54) | 0 | 0 |
+| the fiscal 2013 guide without the legal settlement | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the ten-year P/E window, which still holds the multiples of 2001-2007 (frozen rule; 96 classes);
+- acquired and newly contracted revenue in growth as published (29 classes for the acquisition quarters);
+- the comparable EPS of 2001-2006 carried on beside GAAP from 2007 (24 classes);
+- the GAAP guide left standing after the July 2010 cut (no class);
+- the signal set of 2008, chosen for a drugstore chain while pharmacy services grew to more than half of segment revenues.
+
+**For the next range (2014-2017).** Start at the Q4 FY13 release and the FY2013 10-K, both of 2014-02-11 and both before the open. The ten years then start at fiscal 2004, whose diluted shares are in the FY2006 10-K. The fiscal 2014
+GAAP range ($4.09-4.23) is already in the sheet. ECOMMERCE goes live on 2015-01-01 for physical retail and needs a reading from the 10-Ks' own words; the builder still refuses events.
 
 <!-- end of CVS -->
 

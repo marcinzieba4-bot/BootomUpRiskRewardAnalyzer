@@ -25,6 +25,7 @@ Output goes to staging/retrospective/CVS until the series is added to the archiv
 
 Usage
   python3 retro/build_cvs.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_cvs.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_cvs.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CVS/<AS_OF>
 """
