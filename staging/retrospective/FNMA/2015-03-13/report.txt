@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  FNMA  ·  Fannie Mae (Federal National Mortgage Association)  ·  $2.70  ·  RETROSPECTIVE as of 2015-03-13
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.93  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2015-03-13; latest print Q4 2014 (Feb 20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenue, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2015E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 15.61  $15.61  $17.15    +0.00    +1.54
+    -10.9% revenue in FY14
+  Fee and other income          $  4.60  $ 4.60  $ 5.06    +0.00    +0.46
+    +49.8% revenue in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 20.21  $20.21  $22.21    +0.00    +2.00
+  FY2015E = FY14 $25.855B × (1 − 21.8%: the Q4 2014 revenue growth (no Q1 2015 guide), YoY, applied to the year (no FY15 revenue guide)); split pro rata to FY14 net revenues by component (FY14 growth)
+  Q4 2014 (Feb 20): revenue $5.465B -21.8% YoY (-9.1% QoQ); serious delinquency rate 1.89% (-20.6% on the year-ago rate); administrative expenses +11.1%;
+  credit-related income 1.77% of revenue (+1371.1bp); pre-tax margin 38.98% (-7944.5bp); EPS $(0.11) vs $(0.13)
+  In detail: net revenues $5,465M vs $6,987M a year earlier, $6,010M the quarter before; credit-related expenses (provision for credit losses plus foreclosed property expense) an income of $97M vs an income of $1,082M; conventional single-family serious delinquency rate 1.89% vs 2.38% a year earlier; diluted EPS $(0.11) vs $(0.13), as the 10-K prints it, after the dividends on Treasury's senior preferred stock; diluted shares 5,762M (with the shares under Treasury's warrant); administrative expenses $702M vs $632M; in the release's words: 'the company expects its earnings in future years will be substantially lower than its earnings for 2014'
+  Q1 2015: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the company's outlooks are on home prices, credit losses and staying profitable, which method r2 has no input for
+  ! The EPS in use is FY2012's, earned on 5,893M diluted shares; the latest quarter's count is 5,762M and its EPS a loss; FY2013 to FY2014 are loss years and left out, so every multiple here is on past profit. The EPS checks below come before the dividends on Treasury's senior preferred stock, so they are far above the EPS in use.
+  ! Notice of 2008-09-12: 'The rights of holders of our common and preferred stock have been materially limited by the entry of Fannie Mae (formally, the Federal National Mortgage Association) into conservatorship on September 6, 2008.' 'The Senior Preferred Stock ranks prior to Fannie Mae common stock' 'The Warrant provides Treasury with the ability to purchase shares of Fannie Mae common stock equal to 79.9% of the total number of shares of Fannie Mae common stock outstanding on a fully diluted basis on the date of exercise' (8-K of 2008-09-11)
+  ! Notice of 2010-08-06: 'The last trading day for our listed securities on these exchanges was July 7, 2010, and since July 8, 2010, these securities have been quoted on the over-the-counter market.' (Q2 2010 10-Q)
+  ! Notice of 2012-08-17: the senior preferred stock's dividend changes: 'For each dividend period from January 1, 2013 through and including December 31, 2017, the dividend amount will be the amount, if any, by which our net worth as of the end of the immediately preceding fiscal quarter exceeds an applicable capital reserve amount.' 'For each dividend period thereafter, the dividend amount will be the amount of our net worth, if any, as of the end of the immediately preceding fiscal quarter.' (8-K of 2012-08-17)
+  ! Notice of 2013-04-02: of the $0.24 attributable to common stockholders for 2012 the company says 'such amounts are not available to common stockholders under the amended terms of the senior preferred stock purchase agreement' (FY2012 10-K)
+
+  FY2015E EPS check:  $20.210B × 81.8% pre-tax × (1−32.8%) ÷ 5.762B  =  $1.93  (FY2015E: no EPS guide in numbers, FY12's $0.24 stands (FY13, FY14 excluded))
+  FY2017E BEAR check: $20.210B × 81.8% ÷ 7.982B  =  $1.39  (scenario $0.09)
+  FY2017E BULL check: $22.210B × 82.2% ÷ 7.982B  =  $1.54  (scenario $0.10)
+  Every 1pp of pre-tax margin ≈ $0.024 EPS ≈ $0.21/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -71.0%   ≥-30.0%    ≥10.0%    ≥39.0%    -21.8%  ◦ BASE  ██░░
+  Credit cost (credit exp./revenue)   +820.0bp  ≤410.0bp    ≤0.0bp  ≤-270.0bp  +1371.1bp  ⚠ BEAR  █░░░
+  Admin expense growth less revenue   +142.0pp   ≤76.0pp   ≤10.0pp  ≤-27.0pp   +32.9pp  ◦ BASE  ██░░
+  Serious delinquency rate change       +46.0%    ≤25.0%     ≤5.0%   ≤-18.0%    -20.6%  ★ XBULL  ████
+  Pre-tax margin change               -6120.0bp  ≥-3190.0bp  ≥-270.0bp  ≥2190.0bp  -7944.5bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $2.70 + 15% hurdle)
+  SCA adjustment:    -0.03  ·  EPP-distance adj -0.10  →  Adj composite 1.82  →  Gap -1.93  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenue -1.8%, credit-related income 14.8% of revenue; Q4 credit-related income 1.8% of revenue (+1371bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 11.3x FY15E vs a 9.1x 10-yr ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY13 ex-FY14 median (64th percentile of its own range)  (-0.23 × 25%  =  -0.058)
+    -  Growth vs own history: Q4 2014 revenue growth (no Q1 2015 guide) -21.8% vs a 12.4% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Balance sheet: a net worth of $3.7B at the end of Q4 2014, of which $1.9B is due to Treasury as a dividend, serious delinquency rate 1.89%, dividend $0.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    -21.8%    -71.0%  -49.2%  Net interest and guaranty fees shrink
+  Credit cost (credit exp./revenue)   +1371.1bp  +820.0bp  -551.1bp  Provisions and foreclosures take revenue
+  Admin expense growth less revenue    +32.9pp  +142.0pp  +109.1pp  Expenses do not fall with revenue
+  Serious delinquency rate change       -20.6%    +46.0%  +66.6%  Seriously delinquent loans rise again
+  Pre-tax margin change               -7944.5bp  -6120.0bp  +1824.5bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$0.34  (model)  /  $0.10 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: revenue went from -5.0% (Q3 2014) to -21.8% YoY (Q4 2014), -9.1% on the quarter before;
+  the bear case needs credit costs (+1371.1bp of revenue now, still an income) rising further
+  and the serious delinquency rate (-20.6% on a year ago) climbing again. A credit downturn shows up in the serious delinquency rate and the provisions first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.24  (FY2015E: no EPS guide in numbers, FY12's $0.24 stands (FY13, FY14 excluded))
+  Min viable P/E at panic:          7x  [median of calendar-year P/E lows: 2005 7.0x, 2006 12.7x, 2012 0.8x, 2015 8.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $1.68/share
+  Current $2.70 vs Updated EPP $1.68:  +61%  ⚠ far above floor — large drawdown room
+  Bear $0.10 vs Updated EPP $1.68:  -94%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -30.0       -8.2   BASE floor (vs -22 now)
+  Credit cost (credit exp./revenue)            410.0     -961.1   BASE floor (vs +1371 now)
+  Admin expense growth less revenue             76.0      +43.1   BASE floor (vs +33 now)
+  Serious delinquency rate change               25.0      +45.6   BASE floor (vs -21 now)
+  Pre-tax margin change                      -3190.0    +4754.5   BASE floor (vs -7944 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.24 × (1+0.0%)² = $0.24
+  At 9x P/E (conservative):  $2.16/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $2.16  (▼0.54 from $2.70)
+  Conservative total return:  -20% over 2yr  = -10%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (11.3x)
+  mean-reverts to 9x. Breakeven at 9x needs FY2017E EPS of $0.30,
+  i.e. 11.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $0.01  –  $4.85  (at 56th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         83% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.50
+  1-sigma range (1yr):  $0.45  –  $4.95  ($2.70 ± 83%)
+  2-sigma range (1yr):  $-1.79  –  $7.19
+  ────────────────────────────────────────────────────────────
+  Bear $0.10 requires:  ~1.2σ price move  (within normal vol range)
+  A mortgage guarantor whose earnings follow credit and markets: the stock is +79% off its October
+  low (52 weeks) while revenue went from -5.0% (Q3 2014) to -21.8% YoY (Q4 2014), -9.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.09    1.1x  $   0.10    20.2%      1.2%   +18.9pp  EPS -38.9%/yr (worst year FY05-FY12 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY11, capped at 0%); P/E to its 10th pct
+  BASE        0.09    9.1x  $   0.82    59.6%      4.3%   +55.3pp  EPS -39.5%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY13 ex-FY14 median
+  BULL        0.10   13.7x  $   1.37    17.1%     15.0%    +2.1pp  EPS -36.8%/yr (FY05-FY12 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.10   15.3x  $   1.53     3.2%     79.5%   -76.2pp  EPS -36.8%/yr (no 2-yr run in FY05-FY12 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY11: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $0.79  /  Market EV: $1.46  /  Current: $2.70
+  Conservative EV (2yr, ④): $2.16 + $0.00 divs = $2.16 total value
+  Downside (→ Bear $0.10): 96.3%   Upside (→ Bull $1.37): -49.3%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $2.70 the market needs $3.57 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 1.82: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +61%    -1.93  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +61%    -1.95  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +61%    -1.95  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +61%    -1.93  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +61%    -1.93  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +61%    -1.63  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +13%    -1.83  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +61%    -1.95  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2015 print (the quarter ends in March) — revenue against the Q4 2014 revenue growth (no Q1 2015 guide): -21.8% YoY
+  (2) Credit costs — a credit-related income of 1.8% of revenue in Q4 2014 (+1371.1bp YoY): earnings lean on it
+  (3) A Q1 2015 revenue guide — none: Fannie Mae gives no company-wide revenue, EPS or margin outlook in any filing; credit-related expenses and fair value losses are in each release
+  (4) Serious delinquency rate — 1.89% of conventional single-family loans in Q4 2014 (-20.6% on the year-ago rate): credit losses follow it
+  (5) Capital at 11x — dividend none: 'FHFA announced on September 7, 2008 that Fannie Mae would not pay any dividends on the common stock or on any series of preferred stock.' (8-K of 2008-09-11); a net worth of $3.7B at the end of Q4 2014, of which $1.9B is due to Treasury as a dividend
+  ✕ AVOID  |  EPP floor $1.68  |  ADD below ~$0.70  |  TRIM above $1.37
+════════════════════════════════════════════════════════════════════════
+

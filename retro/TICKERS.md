@@ -6319,8 +6319,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   the 2010-2013 models do not quote (words only, no input). Details: "USB 2014-2017" in the README.
 <!-- USB notes end -->
 <!-- FNMA notes start -->
-  FNMA (Fannie Mae, Federal National Mortgage Association, NYSE: FNM on these dates, CIK 310522), the hundred-and-eighty-seventh ticker, sits in `staging/retrospective/FNMA` (2008-01-04 to 2013-12-31,
-  314 dates, none refused; first 2008-2009, 105 dates), on the C machinery (`build_fnma.py`, `fnma_engine.py.tmpl`, `retro/generators/fnma/`). All 105 dates are CHEAP and say little: FY2007 and FY2008 are losses, so FY2006's $3.64
+  FNMA (Fannie Mae, Federal National Mortgage Association, NYSE: FNM on these dates, CIK 310522), the hundred-and-eighty-seventh ticker, sits in `staging/retrospective/FNMA` (2008-01-04 to 2017-12-29,
+  522 dates, none refused; first 2008-2009, 105 dates), on the C machinery (`build_fnma.py`, `fnma_engine.py.tmpl`, `retro/generators/fnma/`). All 105 dates are CHEAP and say little: FY2007 and FY2008 are losses, so FY2006's $3.64
   stays the anchor while the stock trades under $2 in conservatorship (69 dates; filter on "in conservatorship"). No rule limits an anchor's age. EPS is GAAP diluted before extraordinary items; the
   history starts with 1998, the first year in a filing on EDGAR; 2001 stands as filed with the non-reliance notice of 2004. Revenue is the releases' net revenues. No guide in numbers: BASE takes the
   latest quarter's revenue growth. Signals: the bank set, with the single-family serious delinquency rate for problem loans. Prices match the 10-Ks' tables for 2002-2008; Yahoo's one split (1996) precedes
@@ -6330,4 +6330,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY2012's $0.24, which the 10-K calls "not available to common stockholders" (a notice; leaving FY2012 out moves 12 classes). NYSE: FNM to 2010-07-02, OTC from 2010-07-09, FNMA from the Q2 2010 release.
   2010 growth rates cross the consolidation of the trusts, as published. Credit costs turn into income from Q2 2012 (`engine_text` swaps words only). CLOUD read, watch list empty. The $50.6B tax benefit of
   Q1 2013 reaches no rule here: a later range tests FY2013 with it. That range starts on 2014-01-06.
+  2014-2017 (208 dates, none refused; `gen_fnma_1417.py`, `sens_fnma_1417.py`): 206 RICH, 1 CHEAP, 1 FAIR; they say little. Treasury's dividends leave the common stock a loss in FY2013 to FY2015, so FY2012's $0.24
+  anchors to 2017-02-10, then FY2016's $0.01 (P/E 226x to 415x, uncapped). FY2012 out moves 141 classes, EPS before Treasury's dividends 116. FY2013's tax benefit changes nothing: its EPS is a loss. The tax law's charge
+  is a notice from 2017-12-22. CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read (`theme_notes`), watch list empty. The next range starts on 2018-01-01 and tests FY2017's sign; EV and later themes are refused until read.
 <!-- FNMA notes end -->

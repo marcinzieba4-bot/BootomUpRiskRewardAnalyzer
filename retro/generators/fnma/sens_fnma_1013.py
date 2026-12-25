@@ -15,7 +15,9 @@ sys.path.insert(0, HERE)
 import sens_fnma as M  # noqa: E402
 
 M.dates = M.B.weekly_dates("2010-01-04", "2013-12-31", sorted(M.raw), M.sheet["prints"])
-facts0, engine0, START = M.sheet, M.engine0, "2010-01-01"
+# the facts to the end of 2013 alone: a later range extends the sheet (sens_fnma_1417.py)
+facts0 = {k: [x for x in v if x["published"] <= "2013-12-31"] if isinstance(v, list) else v for k, v in M.sheet.items()}
+engine0, START = M.engine0, "2010-01-01"
 new = lambda f, k: [x for x in f[k] if x["published"] >= START]
 V = {"main": (facts0, engine0)}
 
