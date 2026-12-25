@@ -20,7 +20,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | USB | 2008-2009 | session_01XUZFMhe72aKRpJD2ZJREoA | 12-25 12:52 | merged: 105 dates, CHEAP 48, FAIR 33, RICH 24 (company EPS for 1999-2002 instead of GAAP would move 43 classes); Yahoo's series is the Firstar line |
 | FNMA | 2008-2009 | session_01XUZFMj1Myj3VXNeg8E8vAA | 12-25 12:52 | merged: 105 dates, CHEAP 105 (FY2006's 3.64 anchors every date, 69 of them in conservatorship) |
 | FNMA | 2010-2013 | session_01XUZFMn6pEPPVZrHFN3j3t2 | 12-25 13:16 | running |
-| USB | 2010-2013 | session_01XUZFMj7MtNosBqerWUkPS9 | 12-25 13:18 | running |
+| USB | 2010-2013 | session_01XUZFMj7MtNosBqerWUkPS9 | 12-25 13:18 | merged: 209 dates, RICH 184, FAIR 19, CHEAP 6 (FY2008 and FY2009 excluded 82 classes, FY2009 alone 23, the 2010 slides' growth words as a guide 23, FY1999-2002 basis 13, FY2001 out 12) |
 | MDT | 2010-2013 | session_01XUZFMkyJ2JWk1f53ckrt11 | 12-25 13:18 | running |
 | HPQ | 2010-2013 | session_01XUZFMiL4MJ4Boz2AY8Eoat | 12-25 13:21 | running |
 | DIS | 2010-2013 | session_01XUZFMmDMMe8ZEFuh8o8ikq | 12-25 13:21 | running |
