@@ -44,10 +44,10 @@ file for the delisted share is the one thing missing. Until the owner supplies o
 
 ## Next in line (ranks 51-100 at some snapshot, not in the repository)
 
-- **Priced by Yahoo, not yet built:** Prudential, General Dynamics, Baxter, Corning, Applied Materials, State Street, Simon Property,
-  EOG, TJX, Allstate, CME, General Motors (from 2010), Motorola Solutions, American Tower; last and doubtful: Marathon Oil (to 2024),
+- **Priced by Yahoo, not yet built:** Simon Property, EOG, CME, General Motors (from 2010), Motorola Solutions, American Tower
+  (the two property trusts and EOG fit the earnings-multiple method poorly); last and doubtful: Marathon Oil (to 2024),
   Freddie Mac (FNMA's limits). Built on 2026-12-25 (below): MetLife, Bank of New York Mellon (folder BNY), PNC, eBay, Biogen, Apache (APA),
-  FedEx, Travelers.
+  FedEx, Travelers; then Prudential, General Dynamics, Baxter, Corning, Applied Materials, State Street, TJX, Allstate.
 - **No price series:** Sprint Nextel, News Corp / Twenty-First Century Fox, Walgreen, EMC, Anadarko, Anheuser-Busch,
   Yahoo!, Alcoa (the old company), Lehman Brothers, Washington Mutual, Transocean (old), Medco, XTO, Express Scripts,
   Allergan, Aetna, Viacom.
@@ -138,3 +138,48 @@ in each ticker's paragraph of `retro/TICKERS.md` and its section of `retro/READM
   picture decks were read by eye for PNC (2017, 2018, 2022, 2025-09-08); the APA 2014-2017 and EBAY 2014-2017 sessions saw one release each from just
   after their range and disclosed it (no fact cites it; no later date in either sheet); 'Versant' is an anachronism term of another ticker but also the name
   of an insurer MetLife bought in December 2020, so MET's models leave the name out: the term list has no ticker scope.
+
+## Built on 2026-12-25, third batch: PRU, GD, BAX, GLW, AMAT, STT, TJX, ALL
+
+Each has 990 weekly dates in `staging/retrospective/`, 2008-01-04 to 2026-12-18, none refused. Classes over all years:
+
+| Ticker | CHEAP | FAIR | RICH |
+|---|---|---|---|
+| PRU | 568 | 128 | 294 |
+| GD | 316 | 14 | 660 |
+| BAX | 840 | 44 | 106 |
+| GLW | 300 | 94 | 596 |
+| AMAT | 534 | 116 | 340 |
+| STT | 445 | 86 | 459 |
+| TJX | 325 | 89 | 576 |
+| ALL | 546 | 110 | 334 |
+
+Checked on the merged branch (5e160cda1c): every date rebuilds byte for byte, the point-in-time run changes nothing beside the day stamp, the all-years
+tables match, the firewall at each range's cutoff changes no file, and each new anachronism term is in no earlier model of any ticker. Some sessions
+added no term, judging that their models print no new name; that judgement was not re-checked. Method notes are in each ticker's paragraph of
+`retro/TICKERS.md` and its section of `retro/README.md`. The `FINDINGS.md` files and outcomes are hindsight, never inputs.
+
+### Open calls for the owner, third batch (each accepted under an existing rule; a change is a new method version and a full re-run)
+
+- 2026-12-25, age of the anchor year (open, for the owner): where later years are refused as losses or as distorted, an old year stays in force.
+  BAX: fiscal 2021 on 193 dates to 2026-12-18, almost five years old, CHEAP/BUY on all 259 dates of 2022-2026 while the price fell to $25.75.
+  ALL: FY2021 to 2025-01-31, 37 months. GLW: 2015 to 2019-01-25 and FY2022 to 2026-01-23, 37 months each. AMAT: the FY2011 anchor, 26-36 months,
+  in 2014. PRU: FY2012's $0.91 up to 26 months, FY2019 24 months. TJX: $2.67, 24 months. With APA and EBAY of the second batch.
+- 2026-12-25, uncapped growth from one quarter in BASE (open, for the owner): PRU 2012-13 (+358% on ten dates), 2021 (33 of 34 CHEAP dates) and
+  2024-11-01 to 2025-02-07 (+136%, 15 dates); TJX May 2020 to November 2022 (growth against quarters with closed stores, about 90 dates over two
+  ranges); AMAT's last six dates (FAIR/BUY at +58%, RICH capped at +20%).
+- 2026-12-25, a distribution in the ten-year window (open, for the owner): BAX from 2015-07-01 compares prices that held the distributed business
+  with restated EPS; in 2018-2021 one footing, or the distribution read as a split, moves 136 of 209 classes. With EBAY, MET and HPQ.
+- 2026-12-25, EPS basis of the financials (open, for the owner): STT changes basis twice (operating to FY2009, GAAP FY2010-16, the company's figure
+  from FY2017 with repositioning read as one-off in six years of eight; GAAP moves 52 and 60 classes in the last two ranges). PRU on adjusted
+  operating income moves 30, 197, 136 and 120 classes by range. ALL on adjusted net income 74 to 129. With MET of the second batch.
+- 2026-12-25, the one-off test's threshold (open, for the owner): near misses GLW FY2005 (44%), AMAT FY2013 (46%); PRU keeps FY2017 with its tax
+  benefit and FY2018 with its long-term care charge (28 and 88 classes); GLW FY2023-24 are out with constant currency counted among the listed
+  items, in on the plain one-offs (10 classes); BAX fiscal 2023, restated to a small profit, stays out (96 dates CHEAP to RICH if kept).
+- 2026-12-25, acquired or consolidated revenue in growth (open, for the owner): GLW 2014-2017 (52 classes), GD 2018-2021 (36, among them all 28
+  CHEAP dates of 2018-10 to 2019-07). The filings print pro forma growth.
+- 2026-12-25, the ten-year P/E window on steady growers (open, for the owner): GD is RICH on 660 dates, almost all from January 2013, GLW on every
+  date from 2016 to early 2025, TJX on most dates from 2014, as TRV was; a three-year window moves 20 to 123 classes by range.
+- 2026-12-25, 2008-2009 (note): 96% of this batch's dates are CHEAP; the class follows the market cycle there.
+- 2026-12-25, filings not made (note): GLW's updates of 2019-09-16, September 2022, March 2025 and May 2026 were never filed under its CIK; the
+  models know them from the next release.

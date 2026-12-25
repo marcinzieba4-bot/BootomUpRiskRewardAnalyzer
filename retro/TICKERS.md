@@ -6659,6 +6659,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   vintage of its own), CHEAP on all 105 dates to 2024-02-16, because FY2022 is out as a loss; then FY23's $6.74 and FY24's $7.50 (RICH 88, FAIR 15) and FY25's $9.99. Adjusted operating income as the basis would move 120 classes. BASE is uncapped on one
   quarter's revenues: at no growth 43 classes turn RICH, and 15 dates from November 2024 carry +136% a year. From 2023 the change in market risk benefits is counted with realized gains, and the change in estimates with policyholders' benefits. The suspension of sales
   in Japan (2026) is text only. No theme in scope. Next: test 2026 on its own 10-K. Details: README, "PRU 2022-2026".
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 568, FAIR 128, RICH 294.
 <!-- PRU notes end -->
 <!-- GD notes start -->
   GD (General Dynamics Corporation, NYSE: GD, CIK 40533), the hundred-and-ninety-seventh ticker, sits in `staging/retrospective/GD` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on
@@ -6685,6 +6686,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   revenue ($56.5-56.8B) and an operating margin around 10.5%, so BASE takes the range and the guided margin step. From FY2021 the 10-Ks print three years, not five; no year needs an adjustment, and 2012 leaves in January 2023. GENAI's scope names
   IT services (17-21% of sales): the 10-Ks name AI only as something the group sells or applies, so no evidence is filed (label only). RICH 253, CHEAP 3, FAIR 3 (all six early in 2025); AVOID 221, WATCHLIST 30, ACCUMULATE 6, BUY 2.
   Ratio B and the gap make 221 dates RICH, the gap alone 32. Every signal at its best level moves 41 classes, a three-year P/E window 20, the last four quarters' EPS 8, the sales expected by segment 5. SERIES.md and FINDINGS.md are hindsight.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 316, FAIR 14, RICH 660.
 <!-- GD notes end -->
 <!-- BAX notes start -->
   BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 990 weekly dates 2008-01-04 to 2026-12-18, none refused). Method and checks: `retro/README.md`, "BAX".
@@ -6712,6 +6714,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   A guided loss (October 2022) and adjusted-only ranges (from July 2023) leave the last full year standing. The pro forma $0.91 for 2021 without Kidney Care is not used (0 classes). A three-year window moves 70, a five-year one 29.
   BioPharma Solutions (2023) and Kidney Care (2025) were sold for cash: no factor; the label says while the anchor still holds one. Hillrom's sales stay in growth (0 classes).
   From fiscal 2025 growth excluding currency is the company's operational, then organic figure; from February 2026 no quarter is guided. GLP1 is on the watch list under the FY2023 10-K only (text).
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 840, FAIR 44, RICH 106.
 <!-- BAX notes end -->
 <!-- GLW notes start -->
   GLW (Corning Incorporated, NYSE: GLW, CIK 24741, hundred-and-ninety-ninth ticker): 2008-2026, 990 weekly dates (2008-01-04 to 2026-12-18), none refused. `gen_glw.py`, `gen_glw_2010.py`, `gen_glw_2014.py`, `build_glw.py`, own rule-T thresholds.
@@ -6737,6 +6740,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   So $1.54 is the anchor from 2023-02-01 to 2026-01-23, up to 37 months old. Every release guides the next quarter's core sales in dollars, read against the year-ago quarter's; the 8-K of 2024-07-08 is a guide of its own. The company's yen rate moves from 107 to 120 in 2025, its base not recast.
   The 8-Ks of 2025-04-29 and 2026-04-28 recast the segments: vintages for those lines alone. GENAI is a source of demand in the 10-Ks (data-center fiber), so out of scope; GLP1 out of scope. The Springboard plan, display price increases, NVIDIA's warrants and the stock program are text.
   CHEAP 7, FAIR 26, RICH 226 (every date from 2025-05-09; RICH and AVOID on 2026-12-18). Keeping 2023 and 2024 moves 10 classes, the last four quarters' EPS 58, their core EPS 168, a five-year window 88, the company's EPS basis 35.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 300, FAIR 94, RICH 596.
 <!-- GLW notes end -->
 <!-- AMAT notes start -->
   AMAT (Applied Materials, Inc., Nasdaq, CIK 6951, two-hundredth ticker) **2008-2009** (105 dates from 2008-01-04, none refused; `gen_amat.py`, `build_amat.py`, own rule-T thresholds). The fiscal year ends on the last Sunday of October.
@@ -6762,6 +6766,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY2012 and FY2013 leave in November 2022 and 2023. Every release prints an outlook in dollars, in a table from Q1 FY25's; the press release of 2022-10-12 revises Q4 FY22's for the export rules, the estimate of 2025-10-02 is text. Subpoenas, the $252.5M export settlement and
   the stake in BE Semiconductor Industries are text. Dividend $0.26, $0.32, $0.40, $0.46, $0.53. GENAI and GLP1 read, out of scope: AI is a source of demand. "Net revenue", later "revenue", is net sales. CHEAP 61 (40 of them in 2022), FAIR 52, RICH 146; BUY 106.
   BULL and XBULL at BASE's rate move 86 classes, a two-year window 83, the company's figures 58, four quarters' EPS 32. The last six dates are FAIR, tier BUY, only because the outlook's +58% runs uncapped in BASE: capped at +20% they are RICH.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 534, FAIR 116, RICH 340.
 <!-- AMAT notes end -->
 <!-- STT notes start -->
   STT (State Street Corporation, NYSE: STT, CIK 93751), the two-hundred-and-first ticker, sits in `staging/retrospective/STT` (2008-01-04 to 2009-12-31, 105 dates, none refused;
@@ -6788,6 +6793,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   section's rules; repositioning in six years of eight stays read as restructuring. The slides of 2022-03-09 move servicing fees of 2020-2021 (a vintage, no class). No goal in numbers: component outlooks and medium-term targets are text. The 2021 deal
   ended on 2022-11-30. Dividend $0.63, $0.69, $0.76, $0.84, $0.92, from the filing that declares it. GENAI and GLP1 out of scope, CRYPTO on the watch list. Q3 2023's loss on securities distorts growth twice (22 classes). CHEAP 124, RICH 121 (all of
   2026), FAIR 14; last date RICH, AVOID at 15.0x. GAAP moves 60 classes, a five-year window 104, the outlooks as goals 45. The series is complete; the section across all years closes FINDINGS.md.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 445, FAIR 86, RICH 459.
 <!-- STT notes end -->
 <!-- TJX notes start -->
   TJX (The TJX Companies, Inc., NYSE: TJX, CIK 109198), the two-hundred-and-second ticker, sits in `staging/retrospective/TJX` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on the HD
@@ -6812,6 +6818,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   ($4.87, a card-fee settlement); fiscal 2021 stays excluded. $2.67 ends on 2022-02-18. From 2022-05-18 the releases guide the pretax margin: its step from the year before enters BASE (`op_margin_guide_bp`). The fiscal 2027 ranges leave
   out tariff refunds; three quarters take the release's own adjusted gross margin (`gross_margin_published`). Fiscal 2023's comparable store sales are U.S. only. RICH 196, CHEAP 41, FAIR 22; the last date is RICH, WATCHLIST. The 26 CHEAP
   dates to 2022-08-12 rest on growth over closed stores, the 15 from 2023-08-17 on fiscal 2024's margin step and extra week. A three-year window moves 70 classes, fiscal 2021 kept 62, a five-year window 43, no margin step 33.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 325, FAIR 89, RICH 576.
 <!-- TJX notes end -->
 <!-- ALL notes start -->
   ALL (The Allstate Corporation, NYSE: ALL, CIK 899051), the two-hundred-and-third ticker, sits in `staging/retrospective/ALL` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
@@ -6837,4 +6844,5 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   continuing operations ($17.03 once restated) anchors 157 dates to 2025-01-31: read those multiples as a price against 2021. FY24's $16.99 follows (from 2025-02-06), then FY25's $38.06 (from 2026-02-05), kept at GAAP with $1,616M of gains
   on two benefits businesses. FY2023's adjusted $0.95 leaves out recurring investment losses (the FY2008 rule); taking it in would move 101 classes, EPS on adjusted net income 107 to 122, FY2024 out 42. No outlook in numbers. DURABLE
   throughout; eight themes read out of scope. Details: `retro/README.md`, "ALL 2022-2026".
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 546, FAIR 110, RICH 334.
 <!-- ALL notes end -->

@@ -47,5 +47,7 @@ touching either directory.
 
 - **MET, BNY, PNC, EBAY, BIIB, APA, FDX and TRV** have 990 weekly dates each (2008-01-04 to 2026-12-18; BIIB 985 from 2008-02-07) in staging: the second batch of [retro/HISTORICAL_UNIVERSE.md](retro/HISTORICAL_UNIVERSE.md), which lists the names still to build and the open calls. The folder BNY is Yahoo's symbol (BK in the models until June 2026). EBAY, MET, FDX and BIIB encode a distribution by the spin-off rule; Yahoo has no factor for BIIB's of 2017-02-01. Their `FINDINGS.md` files and outcomes are hindsight.
 
+- **PRU, GD, BAX, GLW, AMAT, STT, TJX and ALL** have 990 weekly dates each (2008-01-04 to 2026-12-18) in staging: the third batch of [retro/HISTORICAL_UNIVERSE.md](retro/HISTORICAL_UNIVERSE.md), which lists the names still to build and the open calls. BAX from July 2015 compares prices from before a distribution with restated EPS, and its 2022-2026 dates stand on fiscal 2021. STT's EPS basis changes at FY2010 and FY2017. Their `FINDINGS.md` files and outcomes are hindsight.
+
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
