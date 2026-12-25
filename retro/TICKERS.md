@@ -6661,13 +6661,17 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   20 classes, the growth expected by group 11, a five-year P/E window 59.
 <!-- GD notes end -->
 <!-- BAX notes start -->
-  BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 105 weekly dates 2008-01-04 to 2009-12-31, none refused). Method and checks: `retro/README.md`, "BAX".
+  BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 314 weekly dates 2008-01-04 to 2013-12-31, none refused). Method and checks: `retro/README.md`, "BAX".
   Fact sheet by `retro/generators/bax/gen_bax.py` (27 sources), builder and engine after MDT's. The fiscal year is the calendar year.
   EPS is the company's figure without the special items it lists, 1997 to 2008; the heparin recall stays in. Reported EPS moves 9 classes.
   Every release gives an EPS range for the year (its midpoint is the current EPS) and a sales range excluding currency for the next quarter (BASE).
   Signals: sales and BioScience growth at constant rates, EPS, sales, gross margin. One split (2001); a later Yahoo factor is undone in the builder.
   96 CHEAP, 7 FAIR, 2 RICH, all of the last nine before 2008-10-10. A five-year window moves 37 classes, a three-year one 32.
   Dividend increases enter with the 10-K that first states them (2008-02-27, 2009-02-20).
+  2010-2013 (`gen_bax_2010.py`, `BX28`-`BX51`): 209 dates, 206 CHEAP, 1 FAIR, 2 RICH (May and July 2013). The EPS basis holds; an optimization charge is removed every year (0 classes if kept).
+  Two quarters of 2010 take their own 10-Q's figures from its date: the infusion-pump recall in sales and cost (2010-05-11) and an impairment (2010-11-04).
+  The sales guides of July and October 2013 include Gambro, as published (0 classes without it). Charges stay in sales and margins. CLOUD: not named by the 10-Ks, no watch.
+  A three-year window moves 116 classes, a five-year one 60, reported EPS 11, last year's EPS 11.
 <!-- BAX notes end -->
 <!-- GLW notes start -->
   GLW (Corning Incorporated, NYSE: GLW, CIK 24741, hundred-and-ninety-ninth ticker): 2008-2013, 314 weekly dates (2008-01-04 to 2013-12-31), none refused. `gen_glw.py`, `gen_glw_2010.py`, `build_glw.py`, own rule-T thresholds.
