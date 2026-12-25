@@ -50,6 +50,15 @@ From 2018 (retro/README.md, "BNY 2018-2021"; no 2008-2017 model changes):
   - EV is read like the other era themes; CRYPTO, live from 2020-10-21, names banks in its scope: the 10-K's words on cryptocurrencies
     ('crypto_quote') put it on the watch list, with no factor and no market read (the USB encoding), so only text changes.
 
+From 2022 (retro/README.md, "BNY 2022-2026"; no 2008-2021 model changes):
+  - the releases print one line of investment services fees, treasury services in, and no line for asset, issuer and clearing services: the fee
+    signal reads that line, against the same line a year earlier ('fee_line' on the print), on the thresholds as they are;
+  - from 2026-01-13 the slides guide the year's total revenue in numbers ('guides'): method r2's full-year fallback, since no filing guides a
+    quarter. Guides of components, expenses, operating leverage and medium-term targets are text ('goals');
+  - the common stock's symbol changes from the first company filing that prints the new one ('symbols');
+  - Q4 2023 is restated twice ('restated'), and the revised supplement of 2024-03-26 is a vintage from its own day, as the investor day's was;
+  - GENAI and GLP1 are read on the 10-K in force like the other era themes whose scopes name no bank.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings print, where it is the
 first trading day after it. The company filed each release with an 8-K one day or more after it was issued, and a print counts from
 EDGAR's acceptance time. A print dated on a week's last trading day dates its own week and meets that day's close: it was accepted during
@@ -162,9 +171,12 @@ def build(as_of, facts, raw, spx, engine, out):
     chart = retro_tool.chart(SYMBOL)
     assert retro_tool.split_factor(chart, as_of) == 1.0, "a split after AS_OF needs an encoding ('splits')"
     px = raw
-    for kind in ("guides", "listings", "company_names", "events", "distributions", "splits"):
+    for kind in ("listings", "company_names", "events", "distributions", "splits"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the BNY builder has no encoding for {kind}; decide one first")
+    guides = [g for g in facts.get("guides", []) if g["published"] <= as_of]       # (from 2026) a year's total revenue in numbers
+    for g in guides:
+        assert g["kind"] == "fy_revenue" and len(g["growth"]) == 2, (as_of, "a guide of an unknown kind: decide its encoding first")
     for p in facts["prints"]:                          # a print public on AS_OF must match its raw figures
         if p["published"] <= as_of:
             check_print(p, as_of)
@@ -251,6 +263,19 @@ def build(as_of, facts, raw, spx, engine, out):
         assert cat3.count(a_) == 1
         cat3 = cat3.replace(a_, goals[0].get("cat3_words", "gives no company-wide revenue, EPS or margin outlook for a quarter or a year, only growth goals over three years"))
         no_guide = goals[0].get("no_guide", "no revenue guide for a quarter or a year in any filing")
+    fwd_comment = f"{no_guide}: the latest quarter's revenue growth (the UNP rule)"
+    fy_label = f"the {fwd_label}, YoY, applied to the year"
+    fg = [g for g in guides if g["fy"] == cur_fy][-1:]                               # the latest total revenue guide for the current year
+    if fg:                                             # no filing guides a quarter: method r2's full-year fallback
+        fg = fg[0]
+        fwd = [float(x) for x in fg["growth"]]
+        rng = f"+{fwd[0]:g}%" if fwd[0] == fwd[1] else f"+{fwd[0]:g}% to +{fwd[1]:g}%"
+        fwd_label, fwd_short, fwd_period = f"FY{cur_fy} revenue guide (no {next_q} guide)", f"FY{cur_fy} revenue guide", f"FY{cur_fy}"
+        guide_text = (f"{next_q}: no revenue guide for the quarter; the company guides {fg['basis']}, at {rng} for {cur_fy} ('{fg['quote']}', slides of {fg['published']}), and the "
+                      "full-year guide stands in (method r2's fallback); no EPS or margin guide in numbers for the quarter or the year" + "".join(f"; {x['text']}" for x in goals))
+        cat3 = (f"(3) A new FY{cur_fy} revenue guide — the last one is {rng} ({fg['published']}); the company guides no quarter, and no EPS or margin for the year")
+        fwd_comment = f"the full-year total revenue guide of {fg['published']} (no filing guides a quarter; method r2's fallback)"
+        fy_label = f"the FY{cur_fy} revenue guide of {fg['published']}, {rng}, applied to the last year's revenue"
     margin_guided = False                              # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -298,7 +323,8 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("A market downturn shows up in client assets and asset-based fees first;\n"
                 "  the bear needs it in net interest revenue and the securities book as well.")
     theme_summary = "no disruption theme has dated evidence"
-    cat4 = (f"(4) Securities servicing fees — {latest['fee_pct']:+.1f}% in {latest['quarter']} against revenue {'n/r' if ytd else format(latest['sales_pct'], '+.1f') + '%'}: "
+    fee_line = latest.get("fee_line", "Securities servicing fees")      # the line's name in the latest release (a renamed reporting line)
+    cat4 = (f"(4) {fee_line} — {latest['fee_pct']:+.1f}% in {latest['quarter']} against revenue {'n/r' if ytd else format(latest['sales_pct'], '+.1f') + '%'}: "
             "lost clients or repricing would show here first")
     themes = retro_tool.load_taxonomy()["themes"]
     readings = {"OFFSHORE"}                            # OFFSHORE is scoped to IT services
@@ -353,9 +379,11 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, " + ("public before the open)" if early else "public during the session)")
 
     company, symbol = h["company"], h["symbol"]
+    syms = [x for x in facts.get("symbols", []) if x["published"] <= as_of][-1:]     # a new trading symbol, from the first company filing that prints it
+    symbol = syms[0]["symbol"] if syms else symbol
     ids = (list(h["sources"]) + ([h["ratio_source"]] if h.get("ratio_source") else []) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
            + [public[i - 1]["source"], dividend_src] + [c["source"] for c in cap] + [x["source"] for x in notices]
-           + [x["source"] for x in goals])
+           + [x["source"] for x in goals] + ([fg["source"]] if fg else []) + [x["source"] for x in syms])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {symbol}) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/BNY/history",
@@ -387,6 +415,9 @@ def build(as_of, facts, raw, spx, engine, out):
                      "({L['seq_pct']:+.1f}% QoQ)": "({_now(L['seq_pct'], '%')} QoQ)"})
     if any(g[2] is None for g in h["groups"]):
         swap.update({"# a segment new that year:": "# a line negative in either year:", 'f"new in {GROUPS_BASIS.split()[0]}, no prior-year revenue"': 'f"no growth rate in {GROUPS_BASIS.split()[0]} (n/r)"'})
+    if fee_line != "Securities servicing fees":
+        swap.update({'("Securities servicing fees growth",': f'("{fee_line} growth",', "Servicing fees fall with volumes and values": "Fees fall with volumes and values",
+                     'print(f"  securities servicing fees {L': f'print(f"  {fee_line.lower()} {{L', "and securities servicing fees ({L": f"and {fee_line.lower()} ({{L"})
     for a_, b_ in swap.items():
         assert engine.count(a_) == 1, a_
         engine = engine.replace(a_, b_)
@@ -411,7 +442,7 @@ AS_OF       = "{as_of}"
 PRICE_DATE  = "{as_of}"
 METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs "
                "derived from dated facts by frozen rules (retro/README.md); revenue, assets under custody, expense, "
-               "securities servicing fee and pre-tax margin signals with the company's own rule-T thresholds")
+               "{fee_line.lower().removesuffix("s")} and pre-tax margin signals with the company's own rule-T thresholds")
 SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 
 # Durability as judged on AS_OF from the dated facts above.
@@ -458,16 +489,16 @@ LATEST          = {R({**{k: latest.get(k) for k in latest_keys}, "custody_t": la
 PREV_SALES      = {R(prev)}
 EPP_TODAY_EPS   = {round(eps_now, 6)}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # {no_guide}: the latest quarter's revenue growth (the UNP rule)
+FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_comment}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = {margin_guided}   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fwd) / 200):.4f}
-FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year")}
+FY_REVENUE_LABEL = {R(fy_label)}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}   # the latest 10-K's components
 GROUPS_BASIS    = {R(h["groups_basis"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%; {latest['quarter'].split()[0]} securities servicing fees {latest['fee_pct']:+.1f}%, assets under management ${latest['raw']['aum_b']:,.0f}B")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%; {latest['quarter'].split()[0]} {fee_line.lower()} {latest['fee_pct']:+.1f}%, assets under management ${latest['raw']['aum_b']:,.0f}B")}
 BALANCE_TEXT    = {R(f"Tier 1 capital ratio {latest['tier1']:.1f}% at the end of {latest['quarter']}, dividend ${dividend:.2f} a year")}
 SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 NEXT_PRINT      = {R(latest["next_print"])}

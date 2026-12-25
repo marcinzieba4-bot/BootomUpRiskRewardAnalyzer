@@ -1,0 +1,39 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BNY",
+ "as_of": "2025-07-16",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (BNY, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-01-16",
+   "price": 121.33,
+   "dividends": 1.06,
+   "total_return_pct": 28.2,
+   "benchmark_total_return_pct": 11.4,
+   "excess_pct": 16.8,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2026-07-16",
+   "price": 160.86,
+   "dividends": 2.22,
+   "total_return_pct": 70.8,
+   "benchmark_total_return_pct": 21.5,
+   "excess_pct": 49.3,
+   "hurdle_pct": 15.0
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-09-04",
+   "price": 164.84
+  },
+  "low": {
+   "date": "2025-07-17",
+   "price": 97.92
+  },
+  "max_drawdown_pct": -19.4,
+  "return_to_avg_price_m12_m24_pct": 58.3
+ }
+}

@@ -10640,6 +10640,11 @@ try:
                  groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", eps_excluded={"2098": "PLANTED"}, eps_company={"2098": "PLANTED"},
                  theme_notes={"ECOMMERCE": "PLANTED"}, crypto_quote="PLANTED", crypto_own_quote="PLANTED", tenk_published="1990-01-02",
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
+        # (BNY 2022-2026) a later total revenue guide for the cutoff's year and the next, a later trading symbol, a later reading of GENAI and GLP1
+        for y_ in (int(cutoff[:4]) - 1, int(cutoff[:4]), int(cutoff[:4]) + 1):
+            f["guides"].append({"published": later, "source": last["source"], "kind": "fy_revenue", "fy": y_, "growth": [98.0, 99.0], "quote": "PLANTED", "basis": "PLANTED"})
+        f.setdefault("symbols", []).append({"published": later, "source": last["source"], "symbol": "PLANTED", "quote": "PLANTED"})
+        v["theme_notes"].update(GENAI="PLANTED", GLP1="PLANTED")
     # </BNY firewall block>
     # <PNC firewall block>
     if TICKER == "PNC":    # (the USB block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before

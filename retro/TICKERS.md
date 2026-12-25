@@ -6468,6 +6468,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $4.02, $4.01; FY2017 is $3.72 GAAP, then $3.57 from the investor day slides (a vintage of 2018-03-08, `tenk_published`). GAAP from FY2013 would move 53 classes. Q4 2019's revenue holds $790M of net gains: growth +19.2%, then
   -19.6%, as published. Outlook words of 2018 and 2021 are text (`goals`, ended by a `closed` entry). Dividend $0.28 (2018-07-19), $0.31 (2019-07-17), $0.34 (2021-07-15). CRYPTO on the watch list from 2020-10-23, EV read.
   RICH 110, CHEAP 98, FAIR 1. The next range starts on 2022-01-03: the Q4 2021 release drops the three servicing fee lines. Details: retro/README.md, "BNY 2018-2021".
+  *2022-2026:* 259 dates (2022-01-07 to 2026-12-18), none refused; `gen_bny_2022.py`, `sens_bny_2022.py`. EPS is the company's figure without notable items, which the 10-Ks print again: $4.14 (GAAP), $4.24 from the
+  FY2022 10-K, then $4.59, $5.05 ($5.07 from the FY2024 10-K), $6.03, $7.50; GAAP from FY2013 would move 80 classes. The fee signal reads one line of investment services fees (`fee_line`). Total revenue is guided for 2026
+  (`guides`: +5%, then +10-11%), so BASE takes it from 2026-01-13; outlooks of components are text. The supplement of 2024-03-26 is a vintage, Q4 2023 is `restated` twice. The symbol is BNY from the 8-K of 2026-06-12
+  (`symbols`). CRYPTO on the watch list, GENAI and GLP1 read. RICH 140, CHEAP 111, FAIR 8; the last date is RICH and AVOID at 18.7x. To extend: test FY2026 on its Q4 release; a 2027 guide needs its own `guides` entry, else
+  the UNP rule returns. Details: retro/README.md, "BNY 2022-2026".
 <!-- BNY notes end -->
 <!-- PNC notes start -->
   PNC (The PNC Financial Services Group, Inc., NYSE: PNC, CIK 713676), the hundred-and-ninetieth ticker, sits in `staging/retrospective/PNC` (2008-01-04 to
