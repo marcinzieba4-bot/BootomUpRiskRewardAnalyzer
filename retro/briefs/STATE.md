@@ -41,7 +41,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | PNC | 2018-2021 | session_01XUZFMmevFhpksne8WiKgfA | 12-25 19:06 | merged: 209 dates, RICH 153, CHEAP 36, FAIR 20 (2017 at the company's $8.50, not GAAP $10.36: 31 classes; 2006-2010 company figures: the UNP trucking reading 26, for 2006-2007 alone 0, the last such figure leaves on 2021-02-26; the BlackRock recast 8-K of 2020-08-04 as a vintage 13; three revenue guides in numbers set BASE, the USB encoding 2) |
 | FDX | 2018-2021 | session_01XUZFMiMNjA7gXJxjtZp7dZ | 12-25 19:08 | merged: 209 dates, CHEAP 135, FAIR 19, RICH 55 (FY2018-21 at the company's figures: 43 classes at GAAP, 69 with every year at GAAP, 19 with TNT integration costs left in; FY2017 at $12.09 from 2018-06-20 5) |
 | TRV | 2022-2026 | session_01XUZFMhyudvjx3RkwxJZ9ks | 12-25 19:19 | running |
-| EBAY | 2018-2021 | session_01XUZFMhxLst6Mw37w936RFQ | 12-25 19:20 | running |
+| EBAY | 2018-2021 | session_01XUZFMhxLst6Mw37w936RFQ | 12-25 19:20 | merged: 209 dates, CHEAP 113, RICH 64, FAIR 32, tier BUY or ACCUMULATE on 205 (PayPal as a distribution: 133 classes if a split; GAAP over non-GAAP 91; FY2018 kept 49, a close call in the FY2020 10-K at $1,048M of benefits against $1,080M; FY2017 out for the Tax Act 38; dollar ranges 29; no 2021 EPS range 19) |
 | MET | 2018-2021 | session_01XUZFMketymhJ1nZZiDUdBP | 12-25 19:26 | running |
 | BNY | 2022-2026 | session_01XUZFMjUQfhTmdJtq2b3aH7 | 12-25 19:29 | running |
 | BIIB | 2018-2021 | session_01XUZFMiP7uBko8qxwfG1pLH | 12-25 19:33 | running |
