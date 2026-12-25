@@ -121592,7 +121592,7 @@ CRYPTO (2020-10-21; its scope names banks) and any restated quarter under the ne
 
 <!-- end of PNC -->
 
-## EBAY (eBay Inc.): the hundred-and-ninety-first ticker, in staging, 2008-2013
+## EBAY (eBay Inc.): the hundred-and-ninety-first ticker, in staging, 2008-2017
 
 The EBAY series is built apart from every other ticker and shares only the machinery: its own fact sheet (`retro/facts/EBAY.json`, written by
 `retro/generators/ebay/gen_ebay.py` from the filings' converted rows), builder (`retro/build_ebay.py`, the INTU builder with a calendar year) and engine
@@ -121846,6 +121846,142 @@ For the next range (2014-2017): start with the Q4 FY13 release (8-K accepted 201
 or year has no positive range where one is needed, any theme but OFFSHORE and CLOUD, a dividend, a distribution, events, a name change, and a split or price factor on or before the date that
 the sheet does not hold. 2004 is the first year of the ten with the FY2013 figures, and each January still drops a year of high multiples. Test every year for one-offs on net items, as here. Append with
 a third generator that checks this sheet's hash.
+
+### EBAY 2014-2017: PayPal distributed, FY2014 and FY2016 out for their tax items, FY2011 out once restated
+
+208 weekly dates, 2014-01-10 to 2017-12-29, none refused; 522 with the first two ranges. The method is still r2 and all 314 earlier models rebuild byte for byte.
+`retro/generators/ebay/gen_ebay_2014.py` takes the 2008-2013 sheet out of the committed one, checks its SHA-256, and appends `EB51`-`EB77`. No fact, outcome or finding
+of another ticker, PYPL's included, and no 2026 analysis was opened. Decided on 2026-12-25, before any 2014-2017 class was seen or any EBAY outcome read.
+
+```bash
+python3 retro/tools/edgar.py index 1065088 DIR
+python3 retro/tools/edgar.py fetch 1065088 DIR --from 2013-10-01 --to 2018-02-06 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/ebay/gen_ebay_2014.py DIR          # appends to the sheet, writes DIR/checklist_ebay_2014.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_ebay_2014.json   # 831/831
+python3 retro/generators/ebay/price_check_ebay.py
+python3 retro/build_ebay.py --weekly 2014-01-06 2017-12-31    # 208 dates
+python3 retro/generators/ebay/controls_ebay.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31 --part 1/4    # 90 controls
+python3 retro/generators/ebay/sens_ebay_2014.py SCRATCH --part 1/4
+for c in 2014-01-06 2014-01-23 2014-02-03 2014-04-30 2014-07-17 2014-07-21 2014-10-06 2014-10-16 2015-01-01 2015-01-22 2015-02-06 2015-04-23 2015-06-30 \
+         2015-07-16 2015-07-20 2015-07-21 2015-08-04 2015-08-17 2015-10-22 2015-12-12 2016-01-28 2016-02-02 2016-04-27 2016-07-21 2016-10-20 2016-11-04 \
+         2017-01-26 2017-02-07 2017-04-20 2017-07-21 2017-10-19 2018-01-01; do python3 retro/tools/firewall.py $c EBAY; done
+```
+
+**Read:** the sixteen releases of Q4 FY13 to Q3 FY17 (statements, revenue and operating tables, outlook, reconciliations); the five-year, segment, cash-flow and price tables and the opening, competition,
+demand, dividend and buyback passages of the FY2013-FY2016 10-Ks; the item text of every other 8-K with items 1.01, 2.01, 7.01 or 8.01, with the exhibits quoted; the statements without PayPal of 2015-08-14.
+**Not read:** the 10-Qs (searched for the sale of the enterprise unit only), the PayPal information statement, the investor decks of 2015-06-08 (searched for a 2015 figure: none found), proxies and calls. The
+Q4 FY17 release (2018-01-31) was opened for its outlook lines by a first scan of the folder; nothing of it is used.
+
+- **The distribution is a distribution, not a split** (the SO, HON, ABT, COP and HPQ rule). One PayPal share for each eBay share, at 11:59 p.m. on 2015-07-17 (8-Ks of 2015-06-30 and 2015-07-20). Yahoo books
+  2376:1000 on 2015-07-20; it is undone for the days before, so every price is as traded: $66.29 on 2015-07-17, $28.57 on 2015-07-20, as the FY2015 10-K prints them. The drop stays in the volatility, the
+  beta and the 52-week range for a year.
+- **The history keeps PayPal until a 10-K restates it.** Three stretches:
+
+  | Dates | Price | Current EPS | History and window |
+  |---|---|---|---|
+  | 2015-07-24 to 2016-01-22 (27) | without PayPal | without: $1.425, then $1.59 | with it |
+  | 2016-01-29 (1) | without | FY16 guide, $1.575 | FY15 without it, the years before with it |
+  | 2016-02-05 to 2017-12-29 (100) | without | without | FY11 on from continuing operations, FY10 and earlier with it; days before 2015-07-20 priced with it |
+
+- **One date falls between: 2015-07-17.** The release of the day before guides 2015 for eBay ($1.40-1.45) and PayPal apart, and the share still held both. The guide for eBay alone counts from the distribution (`from`); until then
+  April's $2.17-2.32 for the whole company stands, and growth is the quarter's reported +6.7%. eBay's range alone, or the two added, moves 0 classes.
+- **FY2014 is out from the Q4 FY14 release** ("ex-FY14"; the AAPL FY2002 test): GAAP $(0.03), a $41M net loss after $3,085M of listed charges, $3,039M of them a tax charge on foreign earnings of prior years. The 8-K of
+  2015-02-05 corrects the year to a $46M profit, $0.04, from 2015-02-06. The rule that brings a restated loss year back is for years out as a loss; this one is out by the one-off test, which $46M fails as clearly. From
+  continuing operations (FY2015 10-K) it is $(0.69).
+- **The 2014 ranges hold that charge and are used as published:** $0.04-0.09 from 2014-04-30, the section's rule since October 2007. **The 38 dates to 2015-01-16 therefore run on $0.065 at 738-879x**, all RICH. With January's $2.40-2.45, 24 of them change.
+- **FY2016 is out from the Q4 FY16 release** ("ex-FY16"; the mirror test, the AVGO FY2018 rule): GAAP $6.37 holds $5,988M of listed benefits (a $4,603M tax benefit on stepped-up intangibles, $1,369M of investment gains)
+  against $1,297M of income without them. No filing gives an EPS without only these items.
+- **FY2011 leaves with the FY2015 10-K** ("ex-FY11"; the ABT 2012 rule: a restated year is tested again on its new basis). Its $1,423M of net gains passed against $1,806M in 2012; from continuing operations the
+  year is $2.11 and the income without them $1,353M, so it fails. The two items the 10-K's own note names give the same verdict alone. FY2012 ($1.47), FY2013 ($1.58, $1.57 in the FY2016 10-K) and FY2015 ($1.60) pass.
+- **Current-FY EPS: the GAAP range's midpoint,** from continuing operations from July 2015. 2014: $2.425, $0.065. 2015: $2.245, $1.425, $1.59. 2016: $1.575, $1.625, $2.27, $2.37. 2017: $1.30, $1.975, $1.70, $1.875. The Q3 FY14 and Q1 FY16 releases
+  give no yearly EPS, so the range before stands. The ranges of October and November 2016 hold the gain on MercadoLibre shares (`updates`: the 8-K of 2016-11-03 counts from Friday 2016-11-04 and meets that close).
+- **Forward growth: the next quarter's dollar range against the year-ago quarter,** read from the sentences where the table has no revenue row. The Q2 FY15 release has none, so the year's currency-neutral 3-5% stands in (r2's fallback)
+  to 2015-10-16. From October 2015 the company also gives currency-neutral growth, up to 5 points higher; the dollar range stays (15 classes).
+- **No operating margin row,** so no guided step. **Signals and thresholds unchanged.** Volume is printed without vehicles alone from Q1 FY14: both sides of each rate are on one basis.
+- **The second quarter of 2015 again:** the 8-K of 2015-08-14 gives it without PayPal, so from 2015-08-17 the signals take those figures (`print_recasts`; 0 classes). The same field carries Q4 FY14's corrected EPS, $0.82 for $0.75.
+- **The 8-K of 2014-07-18 is a vintage of its own day** (from 2014-07-21): fiscal 2013 on new segments, the consolidated figures unchanged. It moves the bridge only.
+- **The bridge after the distribution** shows the Marketplaces segment on its own 2014 revenue until the FY2015 10-K (display).
+- **The enterprise unit** is in discontinued operations from the Q2 FY15 release; its sale (closed 2015-11-02) is quoted from the FY2015 10-K, the first filing read that states it.
+- **Themes, all out of scope:** CLOUD (the FY2014 10-K for tools eBay sells, the FY2015 10-K in an accounting note, the others not at all), ECOMMERCE (live 2015-01-01; it displaces shops, and eBay is itself an online
+  marketplace), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12; no 10-K has the words). None says "cyclical" (asserted): DURABLE, risk 2, empty watch list.
+- **Release timing:** fifteen after the close, that of 2015-07-16 before the open. The Q2 FY17 release (Thursday 2017-07-20, after the close) counts from the Friday and meets its close (the AVGO and HPQ rule).
+- **Adds nothing:** the Icahn agreements, the cyberattack release of May 2014, note offerings, the credit agreement, by-laws, officers, the 10-K/A of 2016-02-22 (one exhibit), the 8-K of 2017-04-20 (confirms the printed range).
+- **The Tax Act** (signed 2017-12-22) has no eBay filing before the end of the range: it enters nothing here.
+- **Prices:** of 292 quarterly highs and lows in nineteen 10-Ks, 197 match Yahoo's extreme to the cent and 90 its extreme close. All four new tables print closing prices, 2015's third quarter in two parts.
+- **Anachronism list:** no term added.
+
+Checks (before any outcome):
+- **`retro_tool run` passes on all 208 dates.** 63 carry a year warning, all read: the 2015 outlook of January 2014 (49), a share count of 1.2040 billion (13) and a count of 2,016 trading days (1).
+- **Generator:** 831 of 831 strings; `--check` byte for byte. **Controls:** 90, all change dates from publication (or the effective day) on, none an earlier date.
+- **Leak scan** (`--show 9999`): 26 hits in 99,278 pairs, read: 25 are "Q1 FY15 guide YoY" and "Q2 FY15 guide YoY", which contain the later label "FY15 guide YoY"; one is a price of $23.81. Positive control 208 of 208.
+  `forward_refs.py`: 3, the 2015 outlook twice and the distribution's own day in a fact dated four days before it. `selftext.py`: 30 misses in 948 tokens, all sums of printed figures, or figures in the earlier download.
+- **Found by eye and fixed before the first commit:** a note on "the same release" that outlived it, and words saying that no 10-K restates the early years.
+- **Firewall** (after the build and this section were committed, before any outcome): 0 files changed and no planted text at all 32 cutoffs above (314 to 522 dates each), on the first run, one cutoff at a time in
+  each of four checkout copies. Its EBAY block now also plants later recasts of every public print, two later distributions and later growth-only guides. Positive controls in memory: a print and guide moved to
+  2016-09-01 reach 2016-09-02 and leave 2016-08-26 byte-identical; the same pair citing a later source stops the builder.
+
+| Dates | Latest print | EPS | Price | P/E (percentile) | Median | EPP floor | BASE a year | Classes |
+|---|---|---|---|---|---|---|---|---|
+| 2014-01-10 to 01-17 (2) | Q3 FY13 | $2.235 | $52-53 | 23.3-23.8x (54-58) | 23x | 18x | +14.0% | CHEAP 2 |
+| 2014-01-24 to 04-25 (14) | Q4 FY13 | $2.425 | $53-59 | 21.9-24.4x (48-60) | 22-23x | 18x | +12.5% | CHEAP 13, FAIR 1 |
+| 2014-05-01 to 07-11 (11) | Q1 FY14 | $0.065 | $49-52 | 754.5-800.3x (95-96) | 23x | 18x | +13.3% | RICH 11 |
+| 2014-07-18 to 10-10 (13) | Q2 FY14 | $0.065 | $51-56 | 792.0-853.8x (94-99) | 23x | 18x | +12.3% | RICH 13 |
+| 2014-10-17 to 01-16 (14) | Q3 FY14 | $0.065 | $48-57 | 737.7-879.1x (91-99) | 23x | 18x | +8.7% | RICH 14 |
+| 2015-01-23 to 04-17 (13) | Q4 FY14 | $2.245 | $53-60 | 23.6-26.7x (60-77) | 21x | 15x | +4.5, +4.4% | RICH 13 |
+| 2015-04-24 to 07-10 (12) | Q1 FY15 | $2.245 | $59-63 | 26.2-28.2x (78-81) | 21x | 15x | +3.1% | RICH 12 |
+| 2015-07-17 to 10-16 (14) | Q2 FY15 | $2.245, $1.425 | $24-66 | 17.1-29.5x (36-82) | 20-21x | 15x | +7.8, +5.1% | RICH 5, CHEAP 7, FAIR 2 |
+| 2015-10-23 to 01-22 (14) | Q3 FY15 | $1.59 | $25-29 | 15.9-18.5x (32-46) | 19-20x | 15x, 14x | +0.1% | FAIR 6, RICH 5, CHEAP 3 |
+| 2016-01-29 to 04-22 (13) | Q4 FY15 | $1.575 | $22-25 | 14.3-16.0x (18-29) | 19-22x | 14x | +2.4% | CHEAP 13 |
+| 2016-04-28 to 07-15 (12) | Q1 FY16 | $1.575 | $23-26 | 14.7-16.7x (19-33) | 21-22x | 14x | +4.3% | CHEAP 12 |
+| 2016-07-22 to 10-14 (13) | Q2 FY16 | $1.625 | $30-33 | 18.8-20.2x (45-51) | 20-21x | 14x | +5.3% | CHEAP 8, FAIR 5 |
+| 2016-10-21 to 01-20 (14) | Q3 FY16 | $2.27, $2.37 | $28-31 | 11.8-13.1x (19-28) | 18-20x | 14x, 13x | +4.4% | CHEAP 14 |
+| 2017-01-27 to 04-13 (12) | Q4 FY16 | $1.30 | $32-34 | 24.7-26.4x (62-64) | 21-22x | 15x | +4.5% | RICH 12 |
+| 2017-04-21 to 07-14 (13) | Q1 FY17 | $1.975 | $32-37 | 16.3-18.8x (27-48) | 20x | 15x | +5.2% | CHEAP 12, RICH 1 |
+| 2017-07-21 to 10-13 (13) | Q2 FY17 | $1.70 | $35-39 | 20.4-22.8x (50-63) | 20x | 15x | +9.0% | RICH 10, FAIR 3 |
+| 2017-10-20 to 12-29 (11) | Q3 FY17 | $1.875 | $35-38 | 18.8-20.5x (45-55) | 20x | 15x | +10.6% | CHEAP 11 |
+
+- **RICH 96, CHEAP 95, FAIR 17; BUY 100, AVOID 74, ACCUMULATE 32, WATCHLIST 2.** Three things set the class more than the business does:
+  the tax charge inside the 2014 ranges (38 RICH dates), GAAP ranges that swing with tax and investment items ($1.30, then $1.975, in 2017), and the window's days with PayPal.
+- **Read every class from August 2015 with care.** Those window days pair prices that held both companies with EPS that, from February 2016, holds one, so their multiples are too high. With the factor read as a split 96 of the 128 later classes turn RICH.
+
+How far each call moves the classes (208 dates rebuilt with one encoding changed; no outcome consulted):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| non-GAAP EPS from FY2006 with the non-GAAP ranges | 105, both ways | 147 |
+| **the distribution read as a split** (Yahoo's factor kept) | 96 (CHEAP to RICH 80, FAIR to RICH 16, from 2015-08-21) | 117 |
+| **the P/E window from the distribution on** | 94 (CHEAP to RICH 77, FAIR to RICH 16, CHEAP to FAIR 1) | 115 |
+| every data signal at its BEAR value / at XBULL | 78 / 44 | 0 / 0 |
+| one footing: from the FY2015 10-K on, window days of FY2011-FY2015 priced without PayPal | 76 (CHEAP to RICH 64, FAIR to RICH 8, CHEAP to FAIR 4) | 89 |
+| a five-year P/E window | 47, both ways | 47 |
+| a three-year P/E window | 46, both ways | 62 |
+| linked bases (the MO encoding: each window day on the EPS of what the share then held) | 44 (CHEAP to RICH 29, FAIR to RICH 11, CHEAP to FAIR 4) | 58 |
+| FY2014 kept at $0.04 under the FY2014 10-K | 30 | 25 |
+| history and window from FY2011 once restated (no seam) | 28 (RICH to CHEAP 15, FAIR to CHEAP 8, RICH to FAIR 5) | 28 |
+| **January's 2014 range kept** (the charge out of the current year) | 24 (RICH to CHEAP 20, RICH to FAIR 4) | 38 |
+| FY2011 kept at $2.11 on the restated basis | 19 (CHEAP to RICH 12, CHEAP to FAIR 4, FAIR to RICH 3) | 23 |
+| FY2014 at a derived $2.44, $1.74 without PayPal | 17 | 8 |
+| currency-neutral growth guides after the distribution | 15 | 14 |
+| the restated years unused until the FY2016 10-K | 14 | 17 |
+| BASE on the latest quarter's growth; no net buyback | 14; 13 | 8; 11 |
+| FY2016 kept at $6.37; at a derived $1.13 | 11; 6 | 19; 16 |
+| the ranges of October and November 2016 without the share-sale gain | 3 | 0 |
+| eBay's guide alone on 2015-07-17, or the two added; the 8-K of August 2015 ignored | 0 each | 0 |
+
+Judgement calls that could carry hindsight. The session knew that PayPal later rose far more than eBay, and that eBay's own shares recovered by 2017:
+- **the distribution as a distribution** (96 classes): the rule of every earlier spin-off and named in the brief, but it makes most dates after it CHEAP;
+- the 2014 range used with the tax charge in it (24), which follows the section's rule of 2007 and gives multiples of about 800x;
+- FY2011 tested again on the restated basis (19): a close call, $1,423M against $1,353M;
+- GAAP rather than non-GAAP figures (105), as since 2008; the dollar range rather than currency-neutral growth (15);
+- April's range on 2015-07-17 (0), the August 2015 figures in the signals (0), and all themes read as out of scope (the label only).
+
+**For scoring.** Yahoo's 2376:1000 acts in `retro_tool.py outcome` as a split: a return across 2015-07-20 is that of a holder who put the value of the PayPal shares back into eBay on that day. No shared code was changed.
+
+For the next range (2018-2021): start with the Q4 FY17 release (8-K accepted 2018-01-31 17:21 ET) and the FY2017 10-K (2018-02-05 08:57 ET). Test FY2017 for its tax items. With FY2017 the ten years are 2008-2017, of which 2008-2010
+are still on the basis with PayPal and FY2011, FY2014 and FY2016 are out. The builder refuses, until an encoding is decided: a theme after ENERGY_TRANSITION, a dividend, a second distribution or Yahoo factor, events, a name change, and a year without an EPS range after an excluded one.
+Append with a fourth generator that checks this sheet's hash.
+
+The hindsight results are in `staging/retrospective/EBAY/FINDINGS.md`: hypotheses, never inputs.
 
 <!-- end of EBAY -->
 

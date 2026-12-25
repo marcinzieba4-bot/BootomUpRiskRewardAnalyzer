@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  EBAY  ·  eBay Inc.  ·  $35.62  ·  RETROSPECTIVE as of 2017-08-04
+  Signal: ◎ ACCUMULATE   Ratio B: 0.85x   Adj gap: -0.52  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2017-08-04; latest print Q2 FY17 (EB76, released after the close of 2017-07-20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2017E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Marketplace                   $  7.59  $ 7.59  $ 7.86    +0.00    +0.27
+    +0.9% revenue in FY16
+  StubHub                       $  0.98  $ 0.98  $ 1.02    +0.00    +0.04
+    +29.2% revenue in FY16
+  Classifieds                   $  0.83  $ 0.83  $ 0.86    +0.00    +0.03
+    +12.5% revenue in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  9.40  $ 9.40  $ 9.74    +0.00    +0.34
+  FY2017E = FY16 $8.979B × (1 + 4.7%: FY17 revenue guide ($9,300-9,500M, Q2 FY17 release, 2017-07-20)); split pro rata to FY16 net revenues by platform (EB74)
+  Q2 FY17 (EB76, released after the close of 2017-07-20): revenue $2.328B +4.4% YoY (+5.0% QoQ); GMV $21.467B +3.0%; S&M + product development + G&A +6.8%;
+  gross margin 75.90% (-199.0bp); operating margin 20.53% (-327.9bp); EPS $0.02 vs $0.38
+  Revenue: $2,328.0M against $2,230.0M; Marketplace $1,873.0M (+4%), StubHub $227.0M (+1%), Classifieds $219.0M (+6%); gross merchandise volume $21,467M against $20,850M (Marketplace $20,457M, StubHub $1,010M); active buyers 171M against 164M; GAAP diluted EPS from continuing operations $0.02 against $0.38; 1,091.0M diluted shares
+  Q3 FY17 outlook: Q3 FY17 net revenues $2,350-2,390M ('The company expects net revenue between $2.35 billion and $2.39 billion, representing Organic FX-Neutral growth of 6% - 8%') against Q3 FY16's $2,217.0M: +6% to +7.8% YoY; quarter EPS $0.30-0.32 GAAP, $0.46-0.48 non-GAAP (display only); FY17 guide (Q2 FY17 release, 2017-07-20): GAAP diluted EPS $1.65-1.75 (the row 'Diluted EPS from continuing operations | $1.65 - $1.75 | $1.98 - $2.03'; $1.98-2.03 non-GAAP, display only); net revenues $9,300-9,500M ('The company expects net revenue between $9.3 billion and $9.5 billion, representing Organic FX-Neutral growth of 6% - 8%'; the segment bridge only); no guided margin step
+
+  FY2017E EPS check:  $9.400B × 25.4% pre-tax × (1−42.5%) ÷ 1.091B  =  $1.26  (FY2017E EPS, guide midpoint (GAAP $1.65-1.75, Q2 FY17 release, 2017-07-20))
+  FY2019E BEAR check: $9.400B × 25.4% ÷ 1.046B  =  $1.31  (scenario $0.94)
+  FY2019E BULL check: $9.740B × 25.8% ÷ 1.046B  =  $1.38  (scenario $2.02)
+  Every 1pp of pre-tax margin ≈ $0.050 EPS ≈ $1.01/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -10.0%    ≥29.0%    ≥68.0%   ≥161.0%     +4.4%  ⚠ BEAR  █░░░
+  Gross merchandise volume growth       -29.0%    ≥18.0%    ≥66.0%  ≥1257.0%     +3.0%  ⚠ BEAR  █░░░
+  Gross margin change                 -1450.0bp  ≥-690.0bp   ≥60.0bp  ≥410.0bp  -199.0bp  ◦ BASE  ██░░
+  Opex growth less revenue             +82.0pp   ≤37.0pp   ≤-7.0pp  ≤-27.0pp    +2.4pp  ◦ BASE  ██░░
+  Operating margin change             -3420.0bp  ≥-1630.0bp  ≥160.0bp  ≥1060.0bp  -327.9bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   2.27 / 4.00  (back-solved from $35.62 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 1.75  →  Gap -0.52  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 net revenues +4.5%, gross margin 77.7%; Q2 merchandise volume +3.0% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.0x FY17E vs a 20.4x 9.6-yr ex-FY07 ex-FY11 ex-FY14 ex-FY16 median (54th percentile of its own range)  (-0.07 × 25%  =  -0.018)
+    +  Growth vs own history: Q3 FY17 revenue guide (Q2 FY17 release, 2017-07-20) +6-7.8% vs a 4.9% 9-yr median  (+0.20 × 20%  =  +0.040)
+    +  Cash, cash equivalents and investments $13.771B (Q2 FY17), short-term debt $2,215.0M and long-term debt $9,251.0M, FY16 free cash flow $2.201B (cash from continuing operations $2,827.0M less purchases of property and equipment $626.0M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                     +4.4%    -10.0%  -14.4%  Transaction fees and marketing servic…
+  Gross merchandise volume growth        +3.0%    -29.0%  -32.0%  Sellers and buyers trade elsewhere
+  Gross margin change                 -199.0bp  -1450.0bp  -1251.0bp  Lower-margin platforms outgrow the ma…
+  Opex growth less revenue              +2.4pp   +82.0pp  +79.6pp  Marketing, R&D and G&A outgrow revenue
+  Operating margin change             -327.9bp  -3420.0bp  -3092.1bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$20.25  (model)  /  $9.68 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: revenue went from +3.7% (Q1 FY17) to +4.4% YoY (Q2 FY17), +5.0% on the quarter before;
+  the bear case needs merchandise volume (+3.0% YoY now) and the operating
+  margin (-327.9bp now) giving way. A slowdown shows up in the next quarter's revenue guide first, then in
+  merchandise volume and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.70  (FY2017E EPS, guide midpoint (GAAP $1.65-1.75, Q2 FY17 release, 2017-07-20))
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2008 8.2x, 2009 5.6x, 2010 14.2x, 2012 20.5x, 2013 31.1x, 2015 15.0x, 2017 17.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $25.50/share
+  Current $35.62 vs Updated EPP $25.50:  +40%  moderate distance to floor
+  Bear $9.68 vs Updated EPP $25.50:  -62%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                            29.0      +24.6   BASE floor (vs +4 now)
+  Gross merchandise volume growth               18.0      +15.0   BASE floor (vs +3 now)
+  Gross margin change                         -690.0     -491.0   BASE floor (vs -199 now)
+  Opex growth less revenue                      37.0      +34.6   BASE floor (vs +2 now)
+  Operating margin change                    -1630.0    -1302.1   BASE floor (vs -328 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.70 × (1+7.0%)² = $1.95
+  At 20x P/E (conservative):  $38.91/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $38.91  (▲3.29 from $35.62)
+  Conservative total return:  +9% over 2yr  = +5%/yr
+
+  At 21.0x the multiple is already near its 20x median, so the conservative
+  case is a growth question: breakeven at 20x needs FY2019E EPS of $1.78,
+  i.e. 2.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $27.28  –  $37.48  (at 82th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         22% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.05
+  1-sigma range (1yr):  $27.78  –  $43.46  ($35.62 ± 22%)
+  2-sigma range (1yr):  $19.95  –  $51.29
+  ────────────────────────────────────────────────────────────
+  Bear $9.68 requires:  ~3.3σ price move  (unusual — requires fundamental break)
+  An online marketplace, read year on year: the stock is +30% off its December
+  low (52 weeks) while revenue went from +3.7% (Q1 FY17) to +4.4% YoY (Q2 FY17), +5.0% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.94   10.3x  $   9.68    44.8%     13.5%   +31.3pp  EPS -25.7%/yr (worst year FY08-FY15 ex-FY11 ex-FY14, capped at 0%); P/E to its 10th pct
+  BASE        2.02   20.4x  $  41.21    41.2%     47.1%    -5.9pp  EPS +9.0%/yr (Q3 FY17 guide YoY + margin + buyback); P/E at its 9.6-yr ex-FY07 ex-FY11 ex-FY14 ex-FY16 median
+  BULL        2.02   32.8x  $  66.26    11.8%     33.2%   -21.4pp  EPS +9.0%/yr (FY08-FY15 ex-FY11 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.02   35.3x  $  71.31     2.2%      6.3%    -4.0pp  EPS +9.0%/yr (best 2-yr run FY08-FY15 ex-FY11 ex-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $30.72  /  Market EV: $47.15  /  Current: $35.62
+  Conservative EV (2yr, ④): $38.91 + $0.00 divs = $38.91 total value
+  Downside (→ Bear $9.68): 72.8%   Upside (→ Bull $66.26): 86.0%   Ratio B 0.85x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $35.62 the market needs $47.11 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.27 against a model
+  read of 1.75: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.85x     +40%    -0.52  OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.57x     +40%    +0.09  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     4.89x     +40%    -1.39  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.79x     +40%    -0.46  MODESTLY OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          0.92x     +40%    -0.57  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.85x     +40%    -0.22  MODESTLY OVERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.85x     +16%    -0.52  OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.85x     +40%    -0.35  MODESTLY OVERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY17 release, for the quarter ending September 30, 2017 — revenue against the Q3 FY17 revenue guide (Q2 FY17 release, 2017-07-20): +6-7.8% YoY
+  (2) Gross merchandise volume — +3.0% YoY in Q2 FY17: what users trade on the marketplaces, the base of the fees
+  (3) The FY17 EPS guide — $1.65-1.75 GAAP (Q2 FY17 release, 2017-07-20)
+  (4) Operating expenses — marketing, product development, G&A and transaction losses +6.8% against revenue +4.4% in Q2 FY17 (+2.4pp)
+  (5) Capital structure at 21x — FY16 stock repurchases $2,943.0M; no dividend ('We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.', FY2016 10-K); 'In June 2015, our Board authorized an additional $1 billion stock repurchase program and in July 2016, our Board authorized an additional $2.5 billion stock repurchase program.'
+  ◎ ACCUMULATE  |  EPP floor $25.50  |  ADD below ~$35.03  |  TRIM above $66.26
+════════════════════════════════════════════════════════════════════════
+

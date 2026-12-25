@@ -1,10 +1,10 @@
-# EBAY retrospective, 2008-2013: findings (HINDSIGHT)
+# EBAY retrospective, 2008-2017: findings (HINDSIGHT)
 
 Everything below is computed from `outcome.json` (market data after each date). These are hypotheses for the live model, never inputs: no rule,
 parameter or encoding of the EBAY series (or any other ticker's) changes because of them (retro/README.md, "The one rule", point 3). The outcomes
 were computed after every model was built, validated, committed and firewall-tested.
 
-The first part covers 2008-2009, the second ("2010-2013") the 209 dates after it.
+The first part covers 2008-2009, the second ("2010-2013") the 209 dates after it, the third ("2014-2017") the next 208.
 
 ## The numbers
 
@@ -109,3 +109,66 @@ Rank correlation with the two-year return (and against SPY): adj gap +0.82 (+0.7
 
 Four years of one stock are about two independent two-year windows. The checks worth making across tickers: does a CHEAP label with an adj gap under 0.50 do worse than one above it, and does CHEAP
 at or above the stock's own median multiple do worse than CHEAP below it?
+
+# 2014-2017
+
+Hindsight again: computed after the 208 models, their README section and the firewall result were committed. The price data books the PayPal distribution of 2015-07-17 as a factor on the share, so a return
+across it is that of a holder who put the PayPal shares' value back into eBay that day, not of one who kept both. eBay paid its first dividends in 2019; they are in the total returns. All windows are complete.
+
+## The numbers, 2014-2017
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 95 | +20.9 | +1.3 | +10.4 | -10.2 | +37.9 | -1.2 | +22.4 | -25.6 | 38/95 |
+| FAIR | 17 | +7.8 | -3.0 | +15.9 | -7.4 | +26.1 | -24.5 | +19.2 | -25.6 | 12/17 |
+| RICH | 96 | +11.1 | +4.6 | +26.6 | +11.9 | +58.0 | +21.5 | +16.8 | -25.6 | 32/96 |
+| 2014 H1 | 25 | +6.3 | -8.6 | +7.2 | -5.5 | +47.6 | +12.2 | +15.4 | -25.6 | 8/25 |
+| 2014 H2 | 26 | +21.5 | +17.6 | +32.8 | +19.7 | +61.9 | +31.1 | +17.4 | -25.6 | 0/26 |
+| 2015 H1 | 26 | -2.3 | -1.7 | +35.4 | +17.0 | +65.5 | +29.5 | +19.3 | -25.6 | 0/26 |
+| 2015 H2 | 27 | +8.0 | -1.8 | +32.9 | +3.9 | +19.7 | -25.8 | +21.2 | -25.6 | 20/27 |
+| 2016 H1 | 25 | +40.6 | +21.9 | +63.5 | +26.1 | +53.2 | +7.1 | +54.7 | -16.7 | 25/25 |
+| 2016 H2 | 27 | +23.8 | +3.8 | +6.1 | -26.4 | +26.7 | -19.0 | +23.3 | -29.1 | 3/27 |
+| 2017 H1 | 26 | +19.4 | +0.7 | +9.2 | -14.6 | +16.8 | -19.2 | +2.6 | -43.4 | 12/26 |
+| 2017 H2 | 26 | -14.6 | -23.9 | +3.4 | -18.5 | +45.4 | +1.3 | -3.2 | -43.4 | 14/26 |
+| all | 208 | +14.4 | +1.7 | +21.8 | +0.8 | +44.6 | +6.4 | +18.4 | -25.6 | 82/208 |
+
+2-year scenario landing by class: CHEAP BASE 82, CHEAP BEAR 12, CHEAP BULL 1, FAIR BASE 17, RICH BASE 32, RICH BULL 26, RICH XBULL 38.
+
+| grouping | range | 2y total % | 2y vs SPY | dates ahead of SPY at 2y |
+|---|---|---|---|---|
+| adj gap, highest third (69 dates) | -0.30 to 0.45 | +10.4 | -9.3 | 29/69 |
+| adj gap, middle third (70 dates) | -1.20 to -0.30 | +15.9 | -7.8 | 25/70 |
+| adj gap, lowest third (69 dates) | -2.60 to -1.20 | +29.4 | +13.1 | 53/69 |
+| premium over the EPP floor, %, highest third (69 dates) | 69.00 to 4783.80 | +31.3 | +13.2 | 55/69 |
+| premium over the EPP floor, %, middle third (70 dates) | 22.50 to 68.60 | +7.2 | -13.0 | 16/70 |
+| premium over the EPP floor, %, lowest third (69 dates) | -15.80 to 22.00 | +36.5 | +1.9 | 36/69 |
+
+Rank correlation with the two-year return (and against SPY): adj gap -0.10 (-0.24), premium over the floor +0.01 (+0.17), Ratio B +0.15 (+0.26), price -0.20 (+0.05).
+
+| class and period | dates | 2y total % | 2y vs SPY | dates ahead of SPY at 2y | call hit 2y |
+|---|---|---|---|---|---|
+| CHEAP, January to April 2014 | 15 | +4.8 | -8.5 | 3/15 | 3/15 |
+| RICH, on the 2014 ranges with the tax charge | 38 | +26.1 | +14.6 | 34/38 | 4/38 |
+| RICH, January to July 17, 2015 | 26 | +35.4 | +16.6 | 26/26 | 0/26 |
+| CHEAP, after the distribution, 2015 | 7 | +49.2 | +15.3 | 7/7 | 7/7 |
+| RICH, after the distribution, 2015 | 9 | +26.5 | -0.5 | 4/9 | 5/9 |
+| CHEAP, 2016 | 47 | +52.5 | +17.9 | 26/47 | 28/47 |
+| RICH, 2017 | 23 | +8.4 | -15.0 | 0/23 | 23/23 |
+| CHEAP, 2017 | 26 | +2.5 | -17.6 | 0/26 | 0/26 |
+
+## What 2014-2017 suggests (hypotheses)
+
+- **The classes were worse than none.** 82 of 208 calls met their test. RICH beat the market by a median 11.9 points over two years and CHEAP fell 10.2 behind it; AVOID did best of the tiers (+13.9 points), BUY worst (-10.9).
+- **A one-off inside a guided year makes the class meaningless.** The 38 dates on $0.065 were RICH at about 800x and wrong on 34. On January's range 24 of them would have changed class. The rules exclude such a year once it is reported,
+  but not while it is guided: the clearest question this range raises for a later method version.
+- **Before the split of the company RICH was wrong 26 times out of 26.** The earnings measure held separation costs, and the model has no way to see value in taking a business apart.
+- **After it CHEAP was right for a year, then not.** All 25 calls of the first half of 2016 met their test, and 23 beat the market (median +26.1 points over two years); of the 27 in the second half three were right. The label did not change between them.
+- **In 2017 the class followed the GAAP range, not the stock.** At $32-37 the same share was RICH on $1.30, CHEAP on $1.975 and RICH again on $1.70. All 52 dates of the year fell behind the market over two years, so RICH was right
+  and CHEAP wrong each time, which says nothing about telling them apart.
+- **The adj gap lost its value again.** It ranked nothing in 2008-2009 (+0.10), a lot in 2010-2013 (+0.82) and slightly the wrong way here (-0.10). The threshold of 0.50 that worked in 2010-2012 was never reached in these years.
+- **Read as a split, the distribution would have turned all 80 CHEAP dates after it RICH,** and so been wrong in the first half of 2016 and mostly right from then on. No case for either encoding follows.
+
+## Not concluded
+
+Four years of one stock are about two independent two-year windows, and two events, the tax charge and the separation, fill most of them. The check worth making across tickers: do dates whose guided year holds a listed one-off larger than its
+income do worse as calls than the rest?

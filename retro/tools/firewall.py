@@ -10679,6 +10679,7 @@ try:
     # </PNC firewall block>
     # <EBAY firewall block>
     if TICKER == "EBAY":   # a later guide for every quarter and fiscal year guided before CUTOFF with absurd values, then a still later loss range for
+                           # (2014-2017: also a later recast of every public print, and two later distributions, one of them with an early effective day)
                            # every guided year; absurd full-year actuals on the planted print for the year after the latest vintage or Q4 print before
                            # CUTOFF; a later notice that overtakes every public one; a later event, split and company name; a later vintage excluding
                            # a year, with every text and figure the models quote planted
@@ -10687,7 +10688,13 @@ try:
                                 "prior_label": "PLANTED", "quarter_note": "PLANTED", "eps_q_gaap": [-2.0, -1.0], "eps_q_non_gaap": [-2.0, -1.0],
                                 "rev_guide_m": [1.0, 2.0], "rev_quote": "PLANTED", "op_margin_guide_pct": -99.0, "margin_row": "PLANTED",
                                 "margin_like_pct": -99.0, "eps_guide": [0.01, 0.02], "eps_row": "PLANTED", "eps_guide_note": "PLANTED",
-                                "eps_non_gaap": [-2.0, -1.0]})
+                                "eps_non_gaap": [-2.0, -1.0], "fwd_label": "PLANTED", "fwd_short": "PLANTED", "fwd_period": "PLANTED", "rev_growth_pct": [-99.0, -98.0]})
+        for p in [p for p in f["prints"] if p["published"] < cutoff]:
+            f.setdefault("print_recasts", []).append({"quarter": p["quarter"], "published": later, "source": last["source"], "prev_sales_pct": -99.0, "fields": {
+                k: "PLANTED" if isinstance(x, str) else -99.0 for k, x in p.items() if k not in ("quarter", "q", "fy", "published", "source", "raw", "fy_actual")}})
+        for eff in (later, "2008-01-02"):
+            f["distributions"].append({"published": later, "effective": eff, "source": last["source"], "completed": {"published": later, "source": last["source"]}, "name": "PLANTED",
+                                       "words": "PLANTED", "business_line": "PLANTED", "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED"})
         for y in sorted({g["fy"] for g in f["guides"]} | {2099}):
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(), "source": last["source"],
                                 "doc": "PLANTED", "eps_guide": [-2.0, -1.0], "eps_row": "PLANTED", "eps_guide_note": "PLANTED"})
@@ -10695,7 +10702,7 @@ try:
             f["notices"].append({"id": n["id"], "published": later, "source": last["source"], "until": "end", "text": "PLANTED"})
         for n in [n for n in f["notices"] if n["published"] < cutoff]:
             f.setdefault("notice_ends", []).append({"id": n["id"], "published": later, "source": last["source"], "reason": "PLANTED"})
-        v["theme_reads"] = {"CLOUD": "PLANTED"}
+        v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
         f["events"].append({"published": later, "source": last["source"], "theme": "PLANTED", "kind": "PLANTED", "doc": "PLANTED"})
         f["company_names"].append({"published": later, "name": "PLANTED", "source": last["source"]})
         f["splits"].append({"published": later, "source": last["source"], "effective": later, "ratio": 7, "label": "PLANTED"})

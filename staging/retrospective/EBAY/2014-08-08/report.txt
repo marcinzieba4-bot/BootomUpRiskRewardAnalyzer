@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  EBAY  ·  eBay Inc.  ·  $54.09  ·  RETROSPECTIVE as of 2014-08-08
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.55  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2014-08-08; latest print Q2 FY14 (EB54, released after the close of 2014-07-16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Marketplaces                  $  9.35  $ 9.35  $13.32    +0.00    +3.97
+    +12.0% revenue in FY13
+  Payments                      $  7.48  $ 7.48  $10.65    +0.00    +3.17
+    +18.9% revenue in FY13
+  Enterprise                    $  1.32  $ 1.32  $ 1.87    +0.00    +0.55
+    +4.0% revenue in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 18.15  $18.15  $25.84    +0.00    +7.69
+  FY2014E = FY13 $16.047B × (1 + 13.1%: FY14 revenue guide ($18,000-18,300M, Q2 FY14 release, 2014-07-16)); split pro rata to FY13 net revenues by segment as managed from 2014 (EB55: 'Consolidated financial results remain the same as previously reported.')
+  Q2 FY14 (EB54, released after the close of 2014-07-16): revenue $4.366B +12.6% YoY (+2.4% QoQ); GMV $20.485B +12.1%; S&M + product development + G&A +14.9%;
+  gross margin 68.12% (-64.7bp); operating margin 18.19% (-115.9bp); EPS $0.53 vs $0.49
+  Revenue: $4,366.0M against $3,877.0M; Marketplaces $2,174.0M (+9%), Payments $1,946.0M (+20%), Enterprise $267.0M (+3%); gross merchandise volume $20,485M against $18,276M (without vehicles in both years); net total payment volume $55,046M against $42,813M (+29%); active buyers 148.9M against 130.8M; GAAP diluted EPS $0.53 against $0.49; 1,267.0M diluted shares
+  Q3 FY14 outlook: Q3 FY14 net revenues $4,300-4,400M ('The company expects net revenues in the range of $4,300 - $4,400 million') against Q3 FY13's $3,892.0M: +10.5% to +13.1% YoY; quarter EPS $0.51-0.53 GAAP, $0.65-0.67 non-GAAP (display only); FY14 guide (Q2 FY14 release, 2014-07-16): GAAP diluted EPS $0.04-0.09 (the row 'Diluted EPS | $0.04 - $0.09 | $2.95 - $3.00'; $2.95-3.00 non-GAAP, display only); the range holds the first quarter's tax charge of about $3.0 billion on foreign earnings of prior years; the January range, before it, was $2.40-2.45; net revenues $18,000-18,300M ('The company expects net revenues in the range of $18,000 - $18,300 million'; the segment bridge only); no guided margin step; the release of January 22, 2014 looks to 2015 ('eBay now expects net revenues in the range of $20,500 - $21,500 million with non-GAAP earnings per diluted share growth of greater than 10%.'), so it sets no field of the current year
+
+  FY2014E EPS check:  $18.150B × 21.6% pre-tax × (1−17.6%) ÷ 1.267B  =  $2.55  (FY2014E EPS, guide midpoint (GAAP $0.04-0.09, Q2 FY14 release, 2014-07-16))
+  FY2016E BEAR check: $18.150B × 21.6% ÷ 1.256B  =  $2.57  (scenario $0.04)
+  FY2016E BULL check: $25.840B × 22.0% ÷ 1.256B  =  $3.73  (scenario $0.09)
+  Every 1pp of pre-tax margin ≈ $0.118 EPS ≈ $2.68/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -10.0%    ≥29.0%    ≥68.0%   ≥161.0%    +12.6%  ⚠ BEAR  █░░░
+  Gross merchandise volume growth       -29.0%    ≥18.0%    ≥66.0%  ≥1257.0%    +12.1%  ⚠ BEAR  █░░░
+  Gross margin change                 -1450.0bp  ≥-690.0bp   ≥60.0bp  ≥410.0bp   -64.7bp  ◦ BASE  ██░░
+  Opex growth less revenue             +82.0pp   ≤37.0pp   ≤-7.0pp  ≤-27.0pp    +2.3pp  ◦ BASE  ██░░
+  Operating margin change             -3420.0bp  ≥-1630.0bp  ≥160.0bp  ≥1060.0bp  -115.9bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $54.09 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.30  →  Adj composite 1.20  →  Gap -2.55  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 net revenues +14.0%, gross margin 68.6%; Q2 merchandise volume +12.1% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 832.2x FY14E vs a 22.7x 10-yr ex-FY07 median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q3 FY14 revenue guide (Q2 FY14 release, 2014-07-16) +10.5-13.1% vs a 20.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and investments $13.586B (Q2 FY14), short-term debt $1,203.0M and long-term debt $4,118.0M, FY13 free cash flow $3.745B (cash from operations $4,995.0M less purchases of property and equipment $1,250.0M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    +12.6%    -10.0%  -22.6%  Fees and payment revenue slow together
+  Gross merchandise volume growth       +12.1%    -29.0%  -41.1%  Sellers and buyers trade elsewhere
+  Gross margin change                  -64.7bp  -1450.0bp  -1385.3bp  Payments outgrow marketplaces
+  Opex growth less revenue              +2.3pp   +82.0pp  +79.7pp  Marketing, R&D and G&A outgrow revenue
+  Operating margin change             -115.9bp  -3420.0bp  -3304.1bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$1.04  (model)  /  $0.47 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: revenue went from +13.7% (Q1 FY14) to +12.6% YoY (Q2 FY14), +2.4% on the quarter before;
+  the bear case needs merchandise volume (+12.1% YoY now) and the operating
+  margin (-115.9bp now) giving way. A slowdown shows up in the next quarter's revenue guide first, then in
+  merchandise volume and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.07  (FY2014E EPS, guide midpoint (GAAP $0.04-0.09, Q2 FY14 release, 2014-07-16))
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2004 64.0x, 2005 39.9x, 2006 29.1x, 2008 8.2x, 2009 5.6x, 2010 14.2x, 2011 11.0x, 2012 15.2x, 2013 22.4x, 2014 742.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $1.17/share
+  Current $54.09 vs Updated EPP $1.17:  +4523%  ⚠ far above floor — large drawdown room
+  Bear $0.47 vs Updated EPP $1.17:  -60%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                            29.0      +16.4   BASE floor (vs +13 now)
+  Gross merchandise volume growth               18.0       +5.9   BASE floor (vs +12 now)
+  Gross margin change                         -690.0     -625.3   BASE floor (vs -65 now)
+  Opex growth less revenue                      37.0      +34.7   BASE floor (vs +2 now)
+  Operating margin change                    -1630.0    -1514.1   BASE floor (vs -116 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.07 × (1+10.3%)² = $0.08
+  At 22x P/E (conservative):  $1.74/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $1.74  (▼52.35 from $54.09)
+  Conservative total return:  -97% over 2yr  = -48%/yr
+
+  10.3% EPS growth is what is left once the premium multiple (832.2x)
+  mean-reverts to 22x. Breakeven at 22x needs FY2016E EPS of $2.46,
+  i.e. 515.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $48.06  –  $59.70  (at 52th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         21% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.99
+  1-sigma range (1yr):  $42.62  –  $65.56  ($54.09 ± 21%)
+  2-sigma range (1yr):  $31.16  –  $77.02
+  ────────────────────────────────────────────────────────────
+  Bear $0.47 requires:  ~4.7σ price move  (unusual — requires fundamental break)
+  An online marketplace, read year on year: the stock is +12% off its June
+  low (52 weeks) while revenue went from +13.7% (Q1 FY14) to +12.6% YoY (Q2 FY14), +2.4% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.04   11.7x  $   0.47    44.8%      1.2%   +43.5pp  EPS -25.7%/yr (worst year FY04-FY13 ex-FY07, capped at 0%); P/E to its 10th pct
+  BASE        0.08   22.7x  $   1.82    41.2%      4.3%   +36.9pp  EPS +12.3%/yr (Q3 FY14 guide YoY + margin + buyback); P/E at its 10-yr ex-FY07 median
+  BULL        0.09   43.1x  $   3.88    11.8%     15.0%    -3.2pp  EPS +16.1%/yr (FY04-FY13 ex-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.11   79.0x  $   8.69     2.2%     79.5%   -77.2pp  EPS +31.2%/yr (best 2-yr run FY04-FY13 ex-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1.61  /  Market EV: $7.57  /  Current: $54.09
+  Conservative EV (2yr, ④): $1.74 + $0.00 divs = $1.74 total value
+  Downside (→ Bear $0.47): 99.1%   Upside (→ Bull $3.88): -92.8%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $54.09 the market needs $71.53 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 1.20: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx   +4523%    -2.55  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx   +4523%    -2.39  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx   +4523%    -2.55  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx   +4523%    -2.55  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx   +4523%    -2.55  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx   +4523%    -2.25  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx   +3863%    -2.55  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx   +4523%    -2.55  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY14 release, for the quarter ending September 30, 2014 — revenue against the Q3 FY14 revenue guide (Q2 FY14 release, 2014-07-16): +10.5-13.1% YoY
+  (2) Gross merchandise volume — +12.1% YoY in Q2 FY14: what users trade on the marketplaces, the base of the fees
+  (3) The FY14 EPS guide — $0.04-0.09 GAAP (Q2 FY14 release, 2014-07-16)
+  (4) Operating expenses — marketing, product development, G&A and transaction losses +14.9% against revenue +12.6% in Q2 FY14 (+2.3pp)
+  (5) Capital structure at 832x — FY13 stock repurchases $1,343.0M; no dividend ('We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.', FY2013 10-K); 'In addition, in January 2014, our board of directors authorized an additional $5 billion stock repurchase program.'
+  ✕ AVOID  |  EPP floor $1.17  |  ADD below ~$1.55  |  TRIM above $3.88
+════════════════════════════════════════════════════════════════════════
+

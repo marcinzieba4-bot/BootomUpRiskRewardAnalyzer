@@ -6492,6 +6492,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   benefits, are under the income without them; the gain alone would exclude both (3 classes). Yearly GAAP EPS ranges return from the Q4 FY09 release; the July and October 2011 ranges
   hold the gain, and the 8-K of 2012-07-20 updates 2012. 2010's growth is read with Skype in the year-ago quarter. GSI joins on 2011-06-17. CLOUD out of scope. CHEAP 206, FAIR 3, BUY on
   all 209, and the first years' multiples decide it: a five-year P/E window moves 135 classes. README, "EBAY 2010-2013". SERIES.md and FINDINGS.md are hindsight only.
+  2014-2017 (208 dates, none refused; `gen_ebay_2014.py`): PayPal's distribution of 2015-07-17 is a distribution, not a split (96 classes); FY2011 on is from continuing operations from
+  2016-02-02, with FY2010 and earlier as first reported. Out by the one-off test: FY2014 (tax charge), FY2016 (tax benefit) and, once restated, FY2011. The 2014 ranges hold the charge and
+  are used as published ($0.065, about 800x, 38 RICH dates). Growth is the next quarter's dollar range; eBay's yearly 3-5% stands in from the distribution to October 2015. A quarter given again in a later 8-K is
+  `print_recasts`; a guide that counts from a later day has `from`. ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope. RICH 96, CHEAP 95, FAIR 17: most classes from August 2015
+  on follow the separation and the tax items, not the business. README, "EBAY 2014-2017".
 <!-- EBAY notes end -->
 <!-- BIIB notes start -->
   BIIB (Biogen Idec Inc., the former IDEC Pharmaceuticals; Nasdaq; CIK 875045; staging, 100 weekly dates 2008-02-07 to 2009-12-31, 2008-01-04 to 2008-02-01 refused).
