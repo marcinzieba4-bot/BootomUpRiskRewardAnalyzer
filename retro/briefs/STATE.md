@@ -36,7 +36,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | HPQ | 2014-2017 | session_01XUZFMihLGy1ukE1VebMseC | 12-25 13:54 | merged: 208 dates, CHEAP 117, FAIR 52, RICH 39 (the 2015 separation as a distribution, the ABT and COP rule: read as a split all 113 later dates turn RICH; linked bases, the MO encoding, 55; window without HPE 83; non-GAAP EPS 83) |
 | AIG | 2014-2017 | session_01XUZFMiD5enAksP8S4gRgYt | 12-25 13:57 | merged: 208 dates, RICH 180, CHEAP 28 (2011 share exchange as a yearly trend in BASE 43 classes, 67 measured from 2011; operating EPS unused 28; FY2010-11 excluded 28; FY2016 out as a loss) |
 | USB | 2018-2021 | session_01XUZFMjxcp3pqnSMxmd4LyW | 12-25 14:05 | merged: 209 dates, RICH 117, CHEAP 85, FAIR 7 (FY2017 EPS the company's $3.42 without notable items 2 classes; FY2020 reserve build kept 5; FY2008-09 kept 24; 2019 expectations as BASE 15) |
-| FNMA | 2018-2021 | session_01XUZFMjxkVxHfXRNZ8KTvrz | 12-25 14:10 | running |
+| FNMA | 2018-2021 | session_01XUZFMjxkVxHfXRNZ8KTvrz | 12-25 14:10 | merged: 209 dates, RICH 73, FAIR 63, CHEAP 73 (anchors of $0.01, $0.57, $0.03 as filed; FY2020 $0.00 out as no P/E 45 classes; FY2018 $0.57 kept 72; the class follows the anchor, all dates in conservatorship) |
 | MDT | 2018-2021 | session_01XUZFMm99bRpHA5iWBZZYVG | 12-25 14:13 | running |
 | DIS | 2018-2021 | session_01XUZFMn1T25LUqS8i5QN6WV | 12-25 14:15 | running |
 | CVS | 2018-2021 | session_01XUZFMi8R7AvJQTWqDytzBg | 12-25 14:17 | running |
