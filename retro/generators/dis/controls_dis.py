@@ -29,6 +29,7 @@ ap.add_argument("--from", dest="frm", default="2007-07-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--kinds", nargs="*", help="only these kinds of control (default: all)")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -58,12 +59,22 @@ def bump_print(p):
         p.update({k + "_margin": round(a_, 2), k + "_margin_bp": round((a_ - b_) * 100 + 0.0, 1)})
 
 
+def bump_name(p):
+    p["lines"] = {**p["lines"], "parks": "CTRL"}
+
+
+def bump_excluded(p):
+    p["fy_actual"]["excluded_note"] = "CTRL"
+
+
 def bump_restated(p):
     p["restates"][max(p["restates"])]["eps_normalized"] += 0.5
 
 
 def bump_fy(p):
     p["fy_actual"]["eps_normalized"] += 0.1
+    if "basis_note" in p["fy_actual"]:               # a year as reported: the two are one figure
+        p["fy_actual"]["eps_reported"] = p["fy_actual"]["eps_normalized"]
 
 
 def bump_vintage(v):
@@ -80,9 +91,11 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenue +10%", bu
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS and revenue up", bump_vintage),
          "restated": ("prints", lambda x: f"{x['quarter']} print, a restated year's figure up", bump_restated),
          "dividend": ("dividends", lambda x: f"dividend of {x['published']}", lambda x: x.update(annual=9.99)),
+         "lines": ("prints", lambda x: f"{x['quarter']} print, the parks line's name", bump_name),
+         "excluded": ("prints", lambda x: f"{x['quarter']} print, the excluded year's reason", bump_excluded),
          "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", bump_fy)}
-CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "restated" or "restates" in x)
-      and (k != "subs" or "subscribers_quote" in x) and (k != "theme" or "STREAMING" in x.get("theme_readings", {}))]
+CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or x.get("fy_actual", {}).get("eps_normalized")) and (k != "lines" or "lines" in x) and (k != "excluded" or "excluded_note" in x.get("fy_actual", {})) and (k != "restated" or "restates" in x)
+      and (k != "subs" or "subscribers_quote" in x) and (k != "theme" or "STREAMING" in x.get("theme_readings", {})) and (not a.kinds or k in a.kinds)]
 
 
 def control(c):
