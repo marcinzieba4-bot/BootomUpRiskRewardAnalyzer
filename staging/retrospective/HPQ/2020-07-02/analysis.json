@@ -1,0 +1,321 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HPQ",
+ "company": "HP Inc.",
+ "as_of": "2020-07-02",
+ "price_date": "2020-07-02",
+ "price": 17.07,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); hardware signals with Hewlett-Packard's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'HP is a leading global provider of personal computing and other access devices, imaging and printing products, and related technologies, solutions and services.' 'The markets for each of our key business segments are characterized by strong competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Recent economic weakness and uncertainty in various markets throughout the world have resulted, and may result in the future, in decreased net revenue, gross margin, earnings or growth rates and in increased expenses and difficulty in managing inventory levels.' (FY2019 10-K); DURABLE: no 10-K of the company of FY2007-FY2019 calls its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json that are live on this date none covers the business that stays after the separation, personal systems and printing: OFFSHORE (IT services) and CLOUD (on-premise hardware, storage, databases and data-center outsourcing) covered businesses distributed to the shareholders on 2015-11-01; ECOMMERCE (physical retail), STREAMING (television networks), ENERGY_TRANSITION (oil, gas and coal), EV (combustion-engine vehicles and fuel retail) never covered the company",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'HP is a leading global provider of personal computing and other access devices, imaging and printing products, and related technologies, solutions and services.' 'The markets for each of our key business segments are characterized by strong competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Recent economic weakness and uncertainty in various markets throughout the world have resulted, and may result in the future, in decreased net revenue, gross margin, earnings or growth rates and in increased expenses and difficulty in managing inventory levels.' (FY2019 10-K); DURABLE: no 10-K of the company of FY2007-FY2019 calls its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json that are live on this date none covers the business that stays after the separation, personal systems and printing: OFFSHORE (IT services) and CLOUD (on-premise hardware, storage, databases and data-center outsourcing) covered businesses distributed to the shareholders on 2015-11-01; ECOMMERCE (physical retail), STREAMING (television networks), ENERGY_TRANSITION (oil, gas and coal), EV (combustion-engine vehicles and fuel retail) never covered the company. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.80x; +18% to EPP floor; model-vs-market gap +0.17; conservative 2yr +66%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.8,
+  "ratio_b_fmt": "0.80x",
+  "epp": 14.49,
+  "epp_gap_pct": 17.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.85,
+  "sca": 0.152,
+  "adj_composite": 2.002,
+  "market_composite": 1.83,
+  "adj_gap": 0.17,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 66.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.23,
+    "pe": 7.3,
+    "price": 1.68,
+    "desc": "EPS -66.4%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.82,
+    "pe": 13.0,
+    "price": 23.66,
+    "desc": "EPS -6.2%/yr (Q2 FY20 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.82,
+    "pe": 20.0,
+    "price": 36.4,
+    "desc": "EPS -6.2%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.41,
+    "pe": 28.4,
+    "price": 125.24,
+    "desc": "EPS +46.0%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.8,
+   "epp_gap_pct": 17.8,
+   "adj_gap": 0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.43,
+   "epp_gap_pct": 17.8,
+   "adj_gap": 0.49,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.35,
+   "epp_gap_pct": 17.8,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 66.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 17.8,
+   "adj_gap": 0.21,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.85,
+   "epp_gap_pct": 17.8,
+   "adj_gap": 0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.8,
+   "epp_gap_pct": 17.8,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.8,
+   "epp_gap_pct": -17.5,
+   "adj_gap": 0.37,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.8,
+   "epp_gap_pct": 17.8,
+   "adj_gap": 0.27,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "HPQ (retrospective, 2020-07-02) ◎ ACCUMULATE — Ratio B 0.80x (90.2% downside to Bear $1.68 / +113.2% upside to Bull $36.40) | Adj composite 2.00 vs market 1.83: gap +0.17 [FAIRLY VALUED] | +18% above the EPP floor $14.49 (7x FY20E $2.07) | Conservative 2-yr case: +66.2% total (+33.1%/yr) | At 8.2x FY20E the 15% hurdle price $22.58 sits at or below the BASE case; revenue -11.2% YoY in Q2 FY20, forward revenues -11.2% (Q2 FY20 revenue growth (no Q3 FY20 guide)); no theme in the registry covers personal computers and printers on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "HQ64",
+   "published": "2012-12-28",
+   "filed": "accepted 2012-12-27 16:55 ET, after the close: counts from 2012-12-28",
+   "title": "Hewlett-Packard FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746912011417/0001047469-12-011417.txt",
+   "supports": "history vintage FY2012 (selected data: FY2008-FY2012); the 'why'"
+  },
+  {
+   "id": "HQ72",
+   "published": "2013-12-30",
+   "filed": "accepted 2013-12-27 21:39 ET, after the close: counts from 2013-12-30",
+   "title": "Hewlett-Packard FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746913011417/0001047469-13-011417.txt",
+   "supports": "history vintage FY2013 (selected data: FY2009-FY2013); the 'why'"
+  },
+  {
+   "id": "HQ81",
+   "published": "2014-12-18",
+   "filed": "accepted 2014-12-17 19:07 ET, after the close: counts from 2014-12-18",
+   "title": "Hewlett-Packard FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746914009977/0001047469-14-009977.txt",
+   "supports": "history vintage FY2014 (selected data: FY2010-FY2014); the 'why'"
+  },
+  {
+   "id": "HQ96",
+   "published": "2016-04-28",
+   "filed": "accepted 2016-04-27 16:44 ET, after the close: counts from 2016-04-28",
+   "title": "HP Inc. FY2015 10-K items with Hewlett Packard Enterprise as discontinued operations (8-K exhibits 99.1-99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000110465916114711/0001104659-16-114711.txt",
+   "supports": "history vintage: FY2011-FY2015 from continuing operations"
+  },
+  {
+   "id": "HQ103",
+   "published": "2016-12-16",
+   "filed": "accepted 2016-12-15 16:44 ET, after the close: counts from 2016-12-16",
+   "title": "HP Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721716000093/0000047217-16-000093.txt",
+   "supports": "history vintage FY2016 (selected data: FY2012-FY2016); the 'why'"
+  },
+  {
+   "id": "HQ110",
+   "published": "2017-12-15",
+   "filed": "accepted 2017-12-14 16:27 ET, after the close: counts from 2017-12-15",
+   "title": "HP Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721717000043/0000047217-17-000043.txt",
+   "supports": "history vintage FY2017 (selected data: FY2013-FY2017); the 'why'"
+  },
+  {
+   "id": "HQ116",
+   "published": "2018-11-30",
+   "filed": "accepted 2018-11-29 16:23 ET, after the close: counts from 2018-11-30",
+   "title": "HP Inc. Q4 fiscal 2018 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721718000048/0000047217-18-000048.txt",
+   "supports": "the Q4 FY18 print, FY2018 and the FY2019 outlook"
+  },
+  {
+   "id": "HQ117",
+   "published": "2018-12-14",
+   "filed": "accepted 2018-12-13 16:07 ET, after the close: counts from 2018-12-14",
+   "title": "HP Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721718000052/0000047217-18-000052.txt",
+   "supports": "history vintage FY2018 (selected data: FY2014-FY2018); the 'why'"
+  },
+  {
+   "id": "HQ123",
+   "published": "2019-11-27",
+   "filed": "accepted 2019-11-26 16:10 ET, after the close: counts from 2019-11-27",
+   "title": "HP Inc. Q4 fiscal 2019 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721719000061/0000047217-19-000061.txt",
+   "supports": "the Q4 FY19 print, FY2019 and the FY2020 outlook"
+  },
+  {
+   "id": "HQ124",
+   "published": "2019-12-13",
+   "filed": "accepted 2019-12-12 16:26 ET, after the close: counts from 2019-12-13",
+   "title": "HP Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721719000071/0000047217-19-000071.txt",
+   "supports": "history vintage FY2019 (selected data: FY2015-FY2019); the 'why'; the proposal of Xerox (display)"
+  },
+  {
+   "id": "HQ127",
+   "published": "2020-02-25",
+   "filed": "accepted 2020-02-24 16:28 ET, after the close: counts from 2020-02-25",
+   "title": "HP Inc. Q1 fiscal 2020 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721720000004/0000047217-20-000004.txt",
+   "supports": "the Q1 FY20 print and the FY2020 outlook"
+  },
+  {
+   "id": "HQ118",
+   "published": "2019-02-28",
+   "filed": "accepted 2019-02-27 16:11 ET, after the close: counts from 2019-02-28",
+   "title": "HP Inc. Q1 fiscal 2019 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721719000011/0000047217-19-000011.txt",
+   "supports": "the Q1 FY19 print and the FY2019 outlook"
+  },
+  {
+   "id": "HQ128",
+   "published": "2020-02-25",
+   "filed": "accepted 2020-02-24 17:18 ET, after the close: counts from 2020-02-25",
+   "title": "HP Inc. 8-K on its strategic and financial value creation plan",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000114036120003924/0001140361-20-003924.txt",
+   "supports": "the repurchase authorization and the fiscal 2022 target (display)"
+  },
+  {
+   "id": "HQ133",
+   "published": "2020-05-28",
+   "filed": "accepted 2020-05-27 16:07 ET, after the close: counts from 2020-05-28",
+   "title": "HP Inc. Q2 fiscal 2020 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721720000012/0000047217-20-000012.txt",
+   "supports": "the Q2 FY20 print; no outlook for FY2020"
+  },
+  {
+   "id": "HQ119",
+   "published": "2019-05-24",
+   "filed": "accepted 2019-05-23 16:12 ET, after the close: counts from 2019-05-24",
+   "title": "HP Inc. Q2 fiscal 2019 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721719000025/0000047217-19-000025.txt",
+   "supports": "the Q2 FY19 print and the FY2019 outlook"
+  },
+  {
+   "id": "HQ121",
+   "published": "2019-10-04",
+   "filed": "accepted 2019-10-03 19:11 ET, after the close: counts from 2019-10-04",
+   "title": "HP Inc. 8-K of October 2019: fiscal 2020 outlook, dividend and restructuring plan",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721719000052/0000047217-19-000052.txt",
+   "supports": "the FY2020 outlook; the $0.1762 quarterly dividend"
+  },
+  {
+   "id": "HQ134",
+   "published": "2020-06-29",
+   "filed": "accepted 2020-06-26 16:13 ET, after the close: counts from 2020-06-29",
+   "title": "HP Inc. 8-K on the end of its shareholder rights plan",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000114036120014890/0001140361-20-014890.txt",
+   "supports": "the end of the rights (display)"
+  },
+  {
+   "id": "HQ90",
+   "published": "2015-10-01",
+   "filed": "accepted 2015-10-01 07:59 ET, before the open",
+   "title": "Hewlett-Packard 8-K on the terms of the separation",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000119312515334592/0001193125-15-334592.txt",
+   "supports": "the terms: one share for each share"
+  },
+  {
+   "id": "HQ91",
+   "published": "2015-11-06",
+   "filed": "accepted 2015-11-05 16:34 ET, after the close: counts from 2015-11-06",
+   "title": "HP Inc. 8-K on the completion of the separation",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000119312515368382/0001193125-15-368382.txt",
+   "supports": "the completion; the new name; the business that stays"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-07-02",
+   "title": "Yahoo Finance daily prices, HPQ and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HPQ/history",
+   "supports": "close $17.07 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2010-07-06; days before 2015-11-02 hold Hewlett Packard Enterprise in the price"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2022 after 2020 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}

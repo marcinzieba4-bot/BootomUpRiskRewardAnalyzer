@@ -10263,6 +10263,7 @@ try:
                                        "eps_range": [98.0, 100.0], "revenue_quote": "PLANTED", **form})
             for form in ({"eps_bound": 99.0}, {"eps_loss_range": [98.0, 99.0]}):      # (HPQ 2010-2013) a bound and a guided loss
                 f["fy_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_quote": "PLANTED", **form})
+            f["fy_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_quote": "PLANTED", "withdrawn": True})   # (HPQ 2018-2021)
         # (HPQ 2010-2013) a later revision of the latest print, and a later Q4 print that takes its own year out of the EPS history
         f.setdefault("print_revisions", []).append({"published": later, "source": last["source"], "quarter": lp["quarter"], "eps_q": 0.01,
                                                     "eps_note": "PLANTED", "note": "PLANTED"})

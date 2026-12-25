@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  HPQ  ·  HP Inc.  ·  $31.82  ·  RETROSPECTIVE as of 2021-11-12
+  Signal: ◉ BUY   Ratio B: 0.45x   Adj gap: +0.84  [UNDERVALUED]
+  Point-in-time: 20 sources, latest published 2021-11-12; latest print Q3 FY21 (Aug 26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Personal Systems              $ 41.73  $41.73  $40.49    +0.00    -1.24
+    +0.8% revenue in FY20
+  Printing                      $ 18.88  $18.88  $18.31    +0.00    -0.57
+    -12.1% revenue in FY20
+  Corporate Investments         $  0.00  $ 0.00  $ 0.00    +0.00    +0.00
+    +0.0% revenue in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 60.61  $60.61  $58.80    +0.00    -1.81
+  FY2021E = FY20 $56.639B × (1 + 7.0%: Q3 FY21 revenue growth (no Q4 FY21 guide), applied to the year (no FY21 revenue guide)); split pro rata to FY20 net revenue by segment before inter-segment eliminations (FY2020 10-K)
+  Q3 FY21 (Aug 26): revenue $15.289B +7.0% YoY (-3.7% QoQ); inventories +38.5%; R&D + SG&A +24.4%;
+  gross margin 22.16% (+541.8bp); operating margin 9.03% (+358.3bp); EPS $0.92 vs $0.52
+  Revenue: net revenue $15,289M vs $14,294M a year earlier, $15,877M the quarter before; 'announced fiscal 2021 third quarter net revenue of $15.3 billion, up 7.0% (up 4.1% in constant currency) from the prior-year period'; inventory $8,165M (2021-07-31) vs $5,896M a year earlier (the year-ago quarter's release); GAAP diluted EPS $0.92 vs $0.52; diluted shares 1,199M; since that release: fiscal 2022 outlook: 'GAAP diluted net EPS to be in the range of $3.86 to $4.06' (8-K accepted 2021-10-20)
+  Q4 FY21: no revenue guide in numbers, so the latest quarter's revenue growth stands in (the UNP rule); FY21 (Q3 FY21 release): 'For fiscal 2021, HP estimates GAAP diluted net EPS to be in the range of $3.56 to $3.62'
+
+  FY2021E EPS check:  $60.610B × 5.7% pre-tax × (1−12.0%) ÷ 1.199B  =  $2.54  (FY2021E: GAAP EPS guide $3.56-$3.62, the midpoint (Q3 FY21 release))
+  FY2023E BEAR check: $60.610B × 5.7% ÷ 1.091B  =  $2.79  (scenario $1.45)
+  FY2023E BULL check: $58.800B × 6.1% ÷ 1.091B  =  $2.89  (scenario $4.47)
+  Every 1pp of pre-tax margin ≈ $0.445 EPS ≈ $4.76/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-7.0%    ≥10.0%    ≥29.0%     +7.0%  ◦ BASE  ██░░
+  Gross margin change                 -450.0bp  ≥-230.0bp  ≥-20.0bp   ≥90.0bp  +541.8bp  ★ XBULL  ████
+  Opex growth less revenue             +20.0pp    ≤8.0pp   ≤-4.0pp  ≤-10.0pp   +17.5pp  ⚠ BEAR  █░░░
+  Inventory growth less revenue        +22.0pp    ≤7.0pp   ≤-7.0pp  ≤-24.0pp   +31.5pp  ⚠ BEAR  █░░░
+  Operating margin change             -320.0bp  ≥-130.0bp   ≥60.0bp  ≥580.0bp  +358.3bp  ▲ BULL  ███░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.25 / 4.00
+  Market composite:   1.72 / 4.00  (back-solved from $31.82 + 15% hurdle)
+  SCA adjustment:    +0.31  ·  EPP-distance adj +0.00  →  Adj composite 2.56  →  Gap +0.84  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 net revenue -3.6%, gross margin 18.4%; Q3 gross margin 22.16% (+542bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 8.9x FY21E vs a 10.7x 10-yr median (30th percentile of its own range)  (+0.33 × 25%  =  +0.083)
+    +  Growth vs own history: Q3 FY21 revenue growth (no Q4 FY21 guide) +7% vs a -3.6% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $3.439B, debt $7.112B (Q3 FY21), FY20 free cash flow $3.736B (net cash provided by operating activities $4,316M less investment in property, plant and equipment $580M), dividend $1.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +7.0%    -25.0%  -32.0%  Businesses and consumers cut spending…
+  Gross margin change                 +541.8bp  -450.0bp  -991.8bp  Price cuts, product mix and lower sup…
+  Opex growth less revenue             +17.5pp   +20.0pp  +2.5pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        +31.5pp   +22.0pp  -9.5pp  Inventory builds ahead of demand: wri…
+  Operating margin change             +358.3bp  -320.0bp  -678.3bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers perso…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$24.03  (model)  /  $10.44 (defined)
+  Bear probability (proxy model):  13.8%
+
+  KEY TRIGGER: revenue went from +27.3% (Q2 FY21) to +7.0% YoY (Q3 FY21), -3.7% on the quarter before;
+  the bear case needs a downturn in gross margin (+541.8bp now)
+  and inventories (+31.5pp against revenue) giving way. Weaker PC and printing demand shows up in the next quarter's revenue and in
+  inventory first; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.59  (FY2021E: GAAP EPS guide $3.56-$3.62, the midpoint (Q3 FY21 release))
+  Min viable P/E at panic:          7x  [median of calendar-year P/E lows: 2011 27.9x, 2012 9.3x, 2013 11.9x, 2014 17.8x, 2015 7.5x, 2016 5.9x, 2017 6.4x, 2018 6.1x, 2019 7.7x, 2020 5.1x, 2021 6.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $25.13/share
+  Current $31.82 vs Updated EPP $25.13:  +27%  moderate distance to floor
+  Bear $10.44 vs Updated EPP $25.13:  -58%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -7.0      -14.0   BASE floor (vs +7 now)
+  Gross margin change                         -230.0     -771.8   BASE floor (vs +542 now)
+  Opex growth less revenue                       8.0       -9.5   BASE floor (vs +18 now)
+  Inventory growth less revenue                  7.0      -24.5   BASE floor (vs +32 now)
+  Operating margin change                     -130.0     -488.3   BASE floor (vs +358 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.59 × (1+9.6%)² = $4.31
+  At 10x P/E (conservative):  $43.12/share
+  + Cumul. dividends (2yr):  +$2.06/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $43.12  (▲11.30 from $31.82)
+  Conservative total return:  +42% over 2yr  = +21%/yr
+
+  At 8.9x the multiple is already near its 10x median, so the conservative
+  case is a growth question: breakeven at 10x needs FY2023E EPS of $2.98,
+  i.e. -9.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $19.03  –  $36.00  (at 75th pct of range)
+  Annual dividend:      $1.00/share  (yield 3.1%)
+  Realized vol:         29% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.23
+  1-sigma range (1yr):  $22.46  –  $41.18  ($31.82 ± 29%)
+  2-sigma range (1yr):  $13.11  –  $50.53
+  ────────────────────────────────────────────────────────────
+  Bear $10.44 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A maker of computers and printers whose sales follow IT and consumer spending: the stock is +62% off its November
+  low (52 weeks) while revenue went from +27.3% (Q2 FY21) to +7.0% YoY (Q3 FY21), -3.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.45    7.2x  $  10.44    13.8%     35.2%   -21.4pp  EPS -36.5%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        4.47   10.7x  $  47.83    48.3%     48.3%    -0.0pp  EPS +11.6%/yr (Q3 FY21 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        4.47   17.7x  $  79.12    31.8%     13.8%   +18.0pp  EPS +11.6%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.65   22.1x  $ 169.07     6.0%      2.6%    +3.4pp  EPS +46.0%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $59.91  /  Market EV: $42.17  /  Current: $31.82
+  Conservative EV (2yr, ④): $43.12 + $2.06 divs = $45.18 total value
+  Downside (→ Bear $10.44): 67.2%   Upside (→ Bull $79.12): 148.6%   Ratio B 0.45x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $31.82 the market needs $42.08 in two years —
+  at or below the BASE case. That is a market composite of 1.72 against a model
+  read of 2.56: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.45x     +27%    +0.84  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.29x     +27%    +1.17  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.39x     +27%    +0.34  MODESTLY UNDERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.42x     +27%    +0.87  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.48x     +27%    +0.81  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.45x     +27%    +1.14  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.45x     -11%    +1.04  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.45x     +27%    +0.93  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY21 print (November) — revenue against the Q3 FY21 revenue growth (no Q4 FY21 guide): +7% YoY
+  (2) Gross margin — +541.8bp in Q3 FY21: discounts, product mix and volume, what must hold if revenue does not
+  (3) Q4 FY21 revenue: no guide in numbers; FY2021E: GAAP EPS guide $3.56-$3.62, the midpoint (Q3 FY21 release)
+  (4) Inventory — +38.5% against revenue +7.0% in Q3 FY21 (+31.5pp): price cuts and write-downs follow if orders slow
+  (5) Capital structure at 9x — dividend $0.25 a quarter (8-K of 2021-10-20); 'HP’s dividend payment of $0.1938 per share in the third quarter resulted in cash usage of $230 million. HP also utilized $1.5 billion of cash during the quarter to repurchase approximately 50 million shares of common stock in the open market.' (Q3 FY21 release)
+  ◉ BUY  |  EPP floor $25.13  |  ADD below ~$40.66  |  TRIM above $79.12
+════════════════════════════════════════════════════════════════════════
+

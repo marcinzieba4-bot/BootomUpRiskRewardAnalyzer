@@ -50,6 +50,11 @@ Added for 2014-2017 (retro/README.md, "HPQ 2014-2017"; decided before any model 
     ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope from the day each goes live;
   - inventory growth is n/r and scores BASE (the OKE, WMB and COP rule) where no release prints the year-ago balance on the same basis.
 
+Added for 2018-2021 (retro/README.md, "HPQ 2018-2021"; decided before any model of the range was built; no earlier model changes):
+  - a release that says it gives no outlook for a year already guided withdraws the earlier ranges of that year ('withdrawn'; the LOW and MAR
+    rule): the last full year's EPS stands until the next range in numbers;
+  - EV and CRYPTO are out of scope from the day each goes live: they cover vehicles and payments.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. A release after the close is dated the next trading day; a print so dated on a Friday, the week's last
 trading day, meets that day's close (public before the open; the AVGO rule). Releases of 2011-05-17 and 2012-11-20 came before the open.
@@ -83,7 +88,8 @@ INV_NR = [('float(LATEST["inventory_gap_pp"])', "None"), ("inventories {L['inven
           ('f"BASE floor (vs {s[6]:+.0f} now)"', 'f"BASE floor (vs {_now(s[6], s[1])} now)"'),
           ("{sval-sig[6]:>+9.1f}", "{_now(None if sig[6] is None else sval - sig[6], ''):>9}")]
 # themes that go live in the range and never cover the company: the registry's scope in a few words (each reading is in the README)
-OUT_OF_SCOPE = {"ECOMMERCE": "physical retail", "STREAMING": "television networks", "ENERGY_TRANSITION": "oil, gas and coal"}
+OUT_OF_SCOPE = {"ECOMMERCE": "physical retail", "STREAMING": "television networks", "ENERGY_TRANSITION": "oil, gas and coal",
+                "EV": "combustion-engine vehicles and fuel retail", "CRYPTO": "payments networks and banks"}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"revenue": (-25, -7, 10, 29), "gross_margin": (-450, -230, -20, 90), "opex_gap": (20, 8, -4, -10),
                      "inventory_gap": (22, 7, -7, -24), "op_margin": (-320, -130, 60, 580)}
@@ -92,7 +98,7 @@ RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "quote", "kind", "prior_label", "prior_sales_m", "prior_source", "level_m",
               "reported_pct", "yoy_pct", "seq_pct", "seq_base_m", "seq_label", "fx_points", "fx_quote", "lc_stated_pct", "lc_quote", "display"}
 FY_GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_quote", "eps_range", "revenue_m", "revenue_pct", "revenue_quote", "scope", "refers_to",
-                 "eps_bound", "eps_loss_range"}
+                 "eps_bound", "eps_loss_range", "withdrawn"}
 WEAR = "Hewlett-Packard's\n# history starts with FY2003, after the FY2002 loss, and is long enough for every line, so each is r2's."   # the engine's comment
 
 
@@ -171,9 +177,9 @@ def check_guide(g):
 
 def check_fy_guide(g):
     assert set(g) <= FY_GUIDE_KEYS, (g["doc"], "a fiscal-year guide field with no encoding yet; decide one first")
-    k = [k for k in ("eps_range", "eps_bound", "eps_loss_range") if k in g]
+    k = [k for k in ("eps_range", "eps_bound", "eps_loss_range", "withdrawn") if k in g]
     assert len(k) == 1, (g["doc"], "one form of EPS guide")
-    if k[0] != "eps_bound":
+    if k[0] in ("eps_range", "eps_loss_range"):
         assert 0 < g[k[0]][0] <= g[k[0]][1], g["doc"]
 
 
@@ -280,6 +286,9 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── current-FY EPS: the midpoint of the latest GAAP EPS range for the fiscal year (the last numeric range stands) ──
     fy_all = [g for g in fy_guides if g["fy"] == cur_fy]
+    gone_at = max((i for i, g in enumerate(fy_all) if "withdrawn" in g), default=None)
+    pulled = fy_all[gone_at] if gone_at is not None else None      # a withdrawal voids the ranges before it (the LOW and MAR rule)
+    fy_all = fy_all[gone_at + 1:] if pulled else fy_all
     fyg = [g for g in fy_all if "eps_range" in g]      # a bound is no field: the last numeric range stands
     lastg = fy_all[-1] if fy_all else None
     guided_loss = lastg is not None and "eps_loss_range" in lastg
@@ -317,6 +326,9 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s {_usd(eps_now)} stands"
         fy_rev_b = fy_rev_label = None
         fy_text = f"no {fy_now} guide in numbers"
+        if pulled and not fy_all:                      # the outlook withdrawn, and no later one
+            eps_label = (f"{fy_e}: the {pulled['doc']} gives no outlook for the year and so withdraws the earlier range; FY{last_fy % 100:02d}'s {_usd(eps_now)} stands")
+            fy_text = f"{fy_now} ({pulled['doc']}): '{pulled['eps_quote']}'"
         if guided_loss:                                # a guided loss has no P/E: no numeric guide (the LLY and CRM rule)
             fr = None
             a_, b_ = lastg["eps_loss_range"]
@@ -372,6 +384,8 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_ids += [fg["source"], lastg["source"]] + ([fr["source"]] if fr else []) + [x["source"] for x in fyg if x["doc"] == fg.get("refers_to")]
     elif guided_loss:
         guide_ids += [lastg["source"]]
+    elif pulled and not fy_all:
+        guide_ids += [pulled["source"]]
     if fy_rev_b is None:
         fy_rev_b, fy_rev_label = rev[last_rev_fy] * (1 + sum(fwd) / 2 / 100), f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
 

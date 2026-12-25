@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  HPQ  ·  HP Inc.  ·  $23.34  ·  RETROSPECTIVE as of 2018-08-03
+  Signal: ◉ BUY   Ratio B: 0.39x   Adj gap: +1.45  [UNDERVALUED]
+  Point-in-time: 18 sources, latest published 2018-08-03; latest print Q2 FY18 (May 29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Personal Systems              $ 37.65  $37.65  $31.37    +0.00    -6.28
+    +11.3% revenue in FY17
+  Printing                      $ 21.21  $21.21  $17.67    +0.00    -3.54
+    +3.0% revenue in FY17
+  Corporate Investments         $  0.01  $ 0.01  $ 0.01    +0.00    +0.00
+    +14.3% revenue in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 58.87  $58.87  $49.05    +0.00    -9.82
+  FY2018E = FY17 $52.056B × (1 + 13.1%: Q2 FY18 revenue growth (no Q3 FY18 guide), applied to the year (no FY18 revenue guide)); split pro rata to FY17 net revenue by segment before inter-segment eliminations (FY2017 10-K)
+  Q2 FY18 (May 29): revenue $14.003B +13.1% YoY (-3.5% QoQ); inventories +16.8%; R&D + SG&A +15.1%;
+  gross margin 19.30% (+5.5bp); operating margin 6.88% (+27.9bp); EPS $0.64 vs $0.33
+  Revenue: net revenue $14,003M vs $12,385M a year earlier, $14,517M the quarter before; 'announced Fiscal 2018 second quarter net revenue of $14.0 billion, up 13% (up 10% in constant currency) from the prior-year period'; inventory $5,557M (2018-04-30) vs $4,756M a year earlier (the year-ago quarter's release); GAAP diluted EPS $0.64 vs $0.33; diluted shares 1,646M; the restructuring plan amended: 'The Company anticipates incurring an additional approximately $150 million to $200 million in restructuring and other charges'; since that release: 'authorized an additional $4.0 billion for future repurchases of its outstanding shares of common stock.' (8-K accepted 2018-06-20)
+  Q3 FY18: no revenue guide in numbers, so the latest quarter's revenue growth stands in (the UNP rule); FY18 (Q2 FY18 release): 'For Fiscal 2018, HP raises estimates for GAAP diluted net EPS to be in the range of $2.75 to $2.82'
+
+  FY2018E EPS check:  $58.870B × 6.3% pre-tax × (1−22.9%) ÷ 1.646B  =  $1.73  (FY2018E: GAAP EPS guide $2.75-$2.82, the midpoint (Q2 FY18 release))
+  FY2020E BEAR check: $58.870B × 6.3% ÷ 1.496B  =  $1.91  (scenario $0.31)
+  FY2020E BULL check: $49.050B × 6.7% ÷ 1.496B  =  $1.69  (scenario $3.86)
+  Every 1pp of pre-tax margin ≈ $0.276 EPS ≈ $3.92/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-7.0%    ≥10.0%    ≥29.0%    +13.1%  ▲ BULL  ███░
+  Gross margin change                 -450.0bp  ≥-230.0bp  ≥-20.0bp   ≥90.0bp    +5.5bp  ▲ BULL  ███░
+  Opex growth less revenue             +20.0pp    ≤8.0pp   ≤-4.0pp  ≤-10.0pp    +2.0pp  ◦ BASE  ██░░
+  Inventory growth less revenue        +22.0pp    ≤7.0pp   ≤-7.0pp  ≤-24.0pp    +3.8pp  ◦ BASE  ██░░
+  Operating margin change             -320.0bp  ≥-130.0bp   ≥60.0bp  ≥580.0bp   +27.9bp  ◦ BASE  ██░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.40 / 4.00
+  Market composite:   1.50 / 4.00  (back-solved from $23.34 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 2.95  →  Gap +1.45  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 net revenue +7.9%, gross margin 18.4%; Q2 gross margin 19.30% (+6bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 8.4x FY18E vs a 14.2x 10-yr median (11th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q2 FY18 revenue growth (no Q3 FY18 guide) +13.1% vs a -6.3% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $4.247B, debt $6.111B (Q2 FY18), FY17 free cash flow $3.275B (net cash provided by operating activities $3,677M less investment in property, plant and equipment $402M), dividend $0.5572 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +13.1%    -25.0%  -38.1%  Businesses and consumers cut spending…
+  Gross margin change                   +5.5bp  -450.0bp  -455.5bp  Price cuts, product mix and lower sup…
+  Opex growth less revenue              +2.0pp   +20.0pp  +18.0pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue         +3.8pp   +22.0pp  +18.2pp  Inventory builds ahead of demand: wri…
+  Operating margin change              +27.9bp  -320.0bp  -347.9bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers perso…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$19.29  (model)  /  $2.57 (defined)
+  Bear probability (proxy model):  11.1%
+
+  KEY TRIGGER: revenue went from +14.5% (Q1 FY18) to +13.1% YoY (Q2 FY18), -3.5% on the quarter before;
+  the bear case needs a downturn in gross margin (+5.5bp now)
+  and inventories (+3.8pp against revenue) giving way. Weaker PC and printing demand shows up in the next quarter's revenue and in
+  inventory first; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.79  (FY2018E: GAAP EPS guide $2.75-$2.82, the midpoint (Q2 FY18 release))
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2008 9.3x, 2009 8.1x, 2010 10.3x, 2011 17.9x, 2012 9.3x, 2013 11.9x, 2014 17.8x, 2015 7.5x, 2016 5.9x, 2017 7.4x, 2018 7.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $25.07/share
+  Current $23.34 vs Updated EPP $25.07:  -7%  ✓ BELOW panic floor — deep-value zone
+  Bear $2.57 vs Updated EPP $25.07:  -90%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -7.0      -20.1   BASE floor (vs +13 now)
+  Gross margin change                         -230.0     -235.5   BASE floor (vs +6 now)
+  Opex growth less revenue                       8.0       +6.0   BASE floor (vs +2 now)
+  Inventory growth less revenue                  7.0       +3.2   BASE floor (vs +4 now)
+  Operating margin change                     -130.0     -157.9   BASE floor (vs +28 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.79 × (1+15.8%)² = $3.73
+  At 14x P/E (conservative):  $52.26/share
+  + Cumul. dividends (2yr):  +$1.15/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $52.26  (▲28.92 from $23.34)
+  Conservative total return:  +129% over 2yr  = +64%/yr
+
+  At 8.4x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2020E EPS of $1.59,
+  i.e. -24.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $18.36  –  $24.75  (at 78th pct of range)
+  Annual dividend:      $0.56/share  (yield 2.4%)
+  Realized vol:         24% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.35
+  1-sigma range (1yr):  $17.86  –  $28.82  ($23.34 ± 24%)
+  2-sigma range (1yr):  $12.37  –  $34.31
+  ────────────────────────────────────────────────────────────
+  Bear $2.57 requires:  ~3.8σ price move  (unusual — requires fundamental break)
+  A maker of computers and printers whose sales follow IT and consumer spending: the stock is +26% off its August
+  low (52 weeks) while revenue went from +14.5% (Q1 FY18) to +13.1% YoY (Q2 FY18), -3.5% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.31    8.3x  $   2.57    11.1%     53.1%   -42.0pp  EPS -66.4%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct
+  BASE        3.86   14.2x  $  54.81    38.8%     35.0%    +3.8pp  EPS +17.8%/yr (Q2 FY18 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        3.86   20.0x  $  77.20    42.1%     10.0%   +32.1pp  EPS +17.8%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.73   28.4x  $ 134.33     8.0%      1.9%    +6.1pp  EPS +30.4%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $64.77  /  Market EV: $30.83  /  Current: $23.34
+  Conservative EV (2yr, ④): $52.26 + $1.15 divs = $53.41 total value
+  Downside (→ Bear $2.57): 89.0%   Upside (→ Bull $77.20): 230.8%   Ratio B 0.39x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $23.34 the market needs $30.87 in two years —
+  at or below the BASE case. That is a market composite of 1.50 against a model
+  read of 2.95: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.39x      -7%    +1.45  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.23x      -7%    +1.64  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.67x      -7%    +1.25  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.37x      -7%    +1.47  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.40x      -7%    +1.43  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.39x      -7%    +1.75  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.39x     -30%    +1.45  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.39x      -7%    +1.50  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY18 print (August) — revenue against the Q2 FY18 revenue growth (no Q3 FY18 guide): +13.1% YoY
+  (2) Gross margin — +5.5bp in Q2 FY18: discounts, product mix and volume, what must hold if revenue does not
+  (3) Q3 FY18 revenue: no guide in numbers; FY2018E: GAAP EPS guide $2.75-$2.82, the midpoint (Q2 FY18 release)
+  (4) Inventory — +16.8% against revenue +13.1% in Q2 FY18 (+3.8pp): price cuts and write-downs follow if orders slow
+  (5) Capital structure at 8x — dividend $0.1393 a quarter (8-K of 2017-10-12); 'HP’s dividend payment of $0.1393 per share in the second quarter resulted in cash usage of $0.2 billion. HP also utilized $0.8 billion of cash during the quarter to repurchase approximately 35.4 million shares of common stock in the open market.' (Q2 FY18 release)
+  ◉ BUY  |  EPP floor $25.07  |  ADD below ~$46.59  |  TRIM above $77.20
+════════════════════════════════════════════════════════════════════════
+
