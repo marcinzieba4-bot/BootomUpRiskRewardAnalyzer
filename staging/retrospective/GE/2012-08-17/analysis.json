@@ -1,0 +1,286 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GE",
+ "company": "General Electric Company",
+ "as_of": "2012-08-17",
+ "price_date": "2012-08-17",
+ "price": 21.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); industrial and financial services signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are one of the largest and most diversified technology and financial services corporations in the world.' 'They are also affected by local economic environments, including inflation, recession, currency volatility and actual or anticipated default on sovereign debt.' (FY2011 10-K). The FY2011 10-K calls the airline industry, a customer, 'highly cyclical' but not the business itself, so DURABLE (the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for a diversified industrial and financial company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are one of the largest and most diversified technology and financial services corporations in the world.' 'They are also affected by local economic environments, including inflation, recession, currency volatility and actual or anticipated default on sovereign debt.' (FY2011 10-K). The FY2011 10-K calls the airline industry, a customer, 'highly cyclical' but not the business itself, so DURABLE (the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for a diversified industrial and financial company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.67x; +14% to EPP floor; model-vs-market gap -0.57; conservative 2yr +6%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.67,
+  "ratio_b_fmt": "2.67x",
+  "epp": 18.45,
+  "epp_gap_pct": 13.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": 0.079,
+  "adj_composite": 2.429,
+  "market_composite": 3.0,
+  "adj_gap": -0.57,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 6.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.39,
+    "pe": 13.2,
+    "price": 5,
+    "desc": "EPS -43.8%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.28,
+    "pe": 17.6,
+    "price": 23,
+    "desc": "EPS +1.9%/yr (Q2 revenues YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.28,
+    "pe": 20.9,
+    "price": 27,
+    "desc": "EPS +1.9%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.65,
+    "pe": 22.2,
+    "price": 37,
+    "desc": "EPS +15.6%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.67,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.14,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 8.0,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.29,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.2,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.67,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.67,
+   "epp_gap_pct": -5.1,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.67,
+   "epp_gap_pct": 13.8,
+   "adj_gap": -0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "GE (retrospective, 2012-08-17) ✕ AVOID — Ratio B 2.67x (76.2% downside to Bear $5 / +28.6% upside to Bull $27) | Adj composite 2.43 vs market 3.00: gap -0.57 [OVERVALUED] | +14% against the EPP floor $18 (15x FY12E $1.23) | Conservative 2-yr case: +6.2% total (+3.1%/yr) | At 17.1x FY12E the 15% hurdle price $28 sits above the BULL case; industrial sales +9.5% and GECC revenues -7.9% in Q2 2012, forward revenues +2.5% (Q2 2012 revenue growth (no FY12 guide)); no theme in the registry is live for a diversified industrial and financial company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "GE43",
+   "published": "2012-02-27",
+   "filed": "accepted 2012-02-24 16:29 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2011 Form 10-K (accession 0000040545-12-000016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054512000016/ge10k.htm",
+   "supports": "the FY2011 history vintage: 2007-2011; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE38",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-25 16:33 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2010 Form 10-K (accession 0001193125-11-047479)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000119312511047479/d10k.htm",
+   "supports": "the FY2010 history vintage: 2006-2010; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE30",
+   "published": "2010-02-22",
+   "filed": "accepted 2010-02-19 17:16 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2009 Form 10-K (accession 0000040545-10-000010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054510000010/frm10k.htm",
+   "supports": "the FY2009 history vintage: 2005-2009; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE23",
+   "published": "2009-02-18",
+   "filed": "accepted 2009-02-18 06:35 ET, before the open",
+   "title": "General Electric Company, FY2008 Form 10-K (accession 0000040545-09-000012)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054509000012/frm10k.htm",
+   "supports": "the FY2008 history vintage: 2004-2008; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE20",
+   "published": "2008-10-08",
+   "filed": "accepted 2008-10-08 09:36 ET, before the close",
+   "title": "General Electric Company, 2007 annual report recast for the July 2008 reorganization and discontinued operations (8-K exhibit 99) (accession 0000040545-08-000051)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054508000051/frm8koct02.htm",
+   "supports": "the recast FY2007 history vintage: 2003-2007; the five new segments"
+  },
+  {
+   "id": "GE13",
+   "published": "2008-01-18",
+   "filed": "accepted 2008-01-18 06:37 ET, before the open",
+   "title": "General Electric Company, adjusted statements of earnings for 2002-2006 (8-K, item 8.01) (accession 0000040545-08-000003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054508000003/frm8kadj.htm",
+   "supports": "2002-2006 revenues and diluted EPS as adjusted"
+  },
+  {
+   "id": "GE9",
+   "published": "2007-02-27",
+   "filed": "accepted 2007-02-27 09:11 ET, before the open",
+   "title": "General Electric Company, FY2006 Form 10-K (annual report, exhibit 13) (accession 0000040545-07-000017)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054507000017/frm10k.htm",
+   "supports": "2002 revenues and diluted EPS; 2004-2006 diluted shares; the 2006 segments; rule T's 2005-2006 changes (statement of earnings) and 2003-2006 changes (segments)"
+  },
+  {
+   "id": "GE8",
+   "published": "2007-01-19",
+   "filed": "accepted 2007-01-19 06:39 ET, before the open",
+   "title": "General Electric Company, FY2005 Form 10-K/A (accession 0000040545-07-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054507000007/f10ka.htm",
+   "supports": "2001 revenues and diluted EPS; 2003 diluted shares; rule T's 2004 changes (statement of earnings) and 2002 change (segments)"
+  },
+  {
+   "id": "GE7",
+   "published": "2005-05-06",
+   "filed": "accepted 2005-05-06 09:00 ET, before the open",
+   "title": "General Electric Company, FY2004 Form 10-K/A (accession 0000040545-05-000032)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054505000032/frm10ka.htm",
+   "supports": "2000 revenues and diluted EPS; 2002 diluted shares; rule T's 2003 changes (statement of earnings) and 2001 change (segments)"
+  },
+  {
+   "id": "GE42",
+   "published": "2012-01-20",
+   "filed": "accepted 2012-01-20 07:37 ET, before the open",
+   "title": "General Electric Company, Q4 and full-year 2011 results (8-K exhibit 99) (accession 0000040554-12-000008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004055412000008/ge8kearning4q11.htm",
+   "supports": "the Q4 2011 print, the 2011 figures, the 2012 framework's words and the $0.17 quarterly dividend"
+  },
+  {
+   "id": "GE45",
+   "published": "2012-04-20",
+   "filed": "accepted 2012-04-20 07:43 ET, before the open",
+   "title": "General Electric Company, Q1 2012 results (8-K exhibit 99) (accession 0000040545-12-000023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054512000023/ge8k2012earnings.htm",
+   "supports": "the Q1 2012 print"
+  },
+  {
+   "id": "GE46",
+   "published": "2012-07-20",
+   "filed": "accepted 2012-07-20 07:31 ET, before the open",
+   "title": "General Electric Company, Q2 2012 results (8-K exhibit 99) (accession 0000040545-12-000061)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054512000061/ge8k7202012.htm",
+   "supports": "the Q2 2012 print"
+  },
+  {
+   "id": "GE41",
+   "published": "2011-10-21",
+   "filed": "accepted 2011-10-21 07:09 ET, before the open",
+   "title": "General Electric Company, Q3 2011 results (8-K exhibit 99) (accession 0000040554-11-000148)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004055411000148/ge8kearnings3q11.htm",
+   "supports": "the Q3 2011 print and the first words on 2012"
+  },
+  {
+   "id": "GE44",
+   "published": "2012-03-19",
+   "filed": "accepted 2012-03-16 17:21 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, GE Capital after the merger of GECS into GECC (8-K exhibit 99) (accession 0000040545-12-000019)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054512000019/form8k.htm",
+   "supports": "GE Capital's 2011 revenues and segment profit with the run-off insurance operations"
+  },
+  {
+   "id": "GE12",
+   "published": "2007-10-12",
+   "filed": "accepted 2007-10-12 07:48 ET, before the open",
+   "title": "General Electric Company, Q3 2007 results (8-K exhibit 99) (accession 0000040545-07-000048)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054507000048/frm8k_earn.htm",
+   "supports": "the Q3 2007 print, the 2007 EPS guide and the $.28 quarterly dividend; the NYSE symbol GE"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-08-17",
+   "title": "Yahoo Finance daily prices, General Electric Company common stock (NYSE: GE) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com",
+   "supports": "close $21.00 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2002-08-19, on the share basis after the 3-for-1 split of 2000"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

@@ -10165,6 +10165,36 @@
     "note": "The company's later name for its aviation business, then for itself; earliest hit of an EDGAR full-text search under CIK 40545 (approximate); no GE model contains it"
    },
    {
+    "term": "Avio Aero",
+    "first_seen": "2013-10-18",
+    "approx": true,
+    "note": "The aviation business GE bought from Avio S.p.A., under its later name; earliest hit of an EDGAR full-text search under CIK 40545 (approximate); no GE model contains it before"
+   },
+   {
+    "term": "GE Renewable Energy",
+    "first_seen": "2016-02-26",
+    "approx": true,
+    "note": "A later General Electric business; earliest hit of an EDGAR full-text search under CIK 40545 (approximate); no GE model contains it before"
+   },
+   {
+    "term": "Current, powered by GE",
+    "first_seen": "2016-02-26",
+    "approx": true,
+    "note": "A later General Electric energy-services business; earliest hit of an EDGAR full-text search under CIK 40545 (approximate); no GE model contains it before"
+   },
+   {
+    "term": "GE Additive",
+    "first_seen": "2017-03-08",
+    "approx": true,
+    "note": "General Electric's 3D-printing business; earliest hit of an EDGAR full-text search under CIK 40545 (approximate); no GE model contains it before"
+   },
+   {
+    "term": "GE HealthCare Technologies",
+    "first_seen": "2022-11-23",
+    "approx": true,
+    "note": "The company General Electric spun off from its healthcare business; earliest hit of an EDGAR full-text search under CIK 40545 (approximate); no GE model contains it before"
+   },
+   {
     "term": "Solitude Pipeline",
     "first_seen": "2026-11-05",
     "approx": true,
