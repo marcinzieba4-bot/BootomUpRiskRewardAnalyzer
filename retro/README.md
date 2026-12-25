@@ -125259,6 +125259,54 @@ The hindsight results are in `staging/retrospective/TRV/FINDINGS.md`: hypotheses
 
 <!-- end of TRV -->
 
+## PRU (Prudential Financial, Inc.): the hundred-and-ninety-sixth ticker, in staging
+
+<!-- PRU section: in progress -->
+
+<!-- end of PRU -->
+
+## GD (General Dynamics Corporation): the hundred-and-ninety-seventh ticker, in staging
+
+<!-- GD section: in progress -->
+
+<!-- end of GD -->
+
+## BAX (Baxter International Inc.): the hundred-and-ninety-eighth ticker, in staging
+
+<!-- BAX section: in progress -->
+
+<!-- end of BAX -->
+
+## GLW (Corning Incorporated): the hundred-and-ninety-ninth ticker, in staging
+
+<!-- GLW section: in progress -->
+
+<!-- end of GLW -->
+
+## AMAT (Applied Materials, Inc.): the two-hundredth ticker, in staging
+
+<!-- AMAT section: in progress -->
+
+<!-- end of AMAT -->
+
+## STT (State Street Corporation): the two-hundred-and-first ticker, in staging
+
+<!-- STT section: in progress -->
+
+<!-- end of STT -->
+
+## TJX (The TJX Companies, Inc.): the two-hundred-and-second ticker, in staging
+
+<!-- TJX section: in progress -->
+
+<!-- end of TJX -->
+
+## ALL (The Allstate Corporation): the two-hundred-and-third ticker, in staging
+
+<!-- ALL section: in progress -->
+
+<!-- end of ALL -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.

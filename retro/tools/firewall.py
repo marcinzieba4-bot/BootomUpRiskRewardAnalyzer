@@ -258,6 +258,14 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 FDX          # the FDX series (FedEx Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 TRV          # the TRV series (The Travelers Companies, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 TRV          # TRV 2014-2017: also readings of the themes live from 2015
+    python3 retro/tools/firewall.py 2009-01-01 PRU          # the PRU series (Prudential Financial, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 GD           # the GD series (General Dynamics Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 BAX          # the BAX series (Baxter International Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 GLW          # the GLW series (Corning Incorporated) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 AMAT         # the AMAT series (Applied Materials, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 STT          # the STT series (State Street Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 TJX          # the TJX series (The TJX Companies, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 ALL          # the ALL series (The Allstate Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
     python3 retro/tools/firewall.py 2026-12-19 KHC          # KHC 2022-2026: also a planted organic guide, repurchase program and move of the listing
@@ -813,6 +821,14 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "APA": "staging/retrospective/APA",
           "FDX": "staging/retrospective/FDX",
           "TRV": "staging/retrospective/TRV",
+          "PRU": "staging/retrospective/PRU",
+          "GD": "staging/retrospective/GD",
+          "BAX": "staging/retrospective/BAX",
+          "GLW": "staging/retrospective/GLW",
+          "AMAT": "staging/retrospective/AMAT",
+          "STT": "staging/retrospective/STT",
+          "TJX": "staging/retrospective/TJX",
+          "ALL": "staging/retrospective/ALL",
           "DHR": "staging/retrospective/DHR"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
@@ -1775,6 +1791,22 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                               cr=199.0, cr_prior=1.0, bvps=0.01, bvps_prior=99.0, pretax_m=-99, pretax_prior_m=99, npw_m=1,
                               npw_prior_m=99)),
          # </TRV plant>
+         # <PRU plant>
+         # </PRU plant>
+         # <GD plant>
+         # </GD plant>
+         # <BAX plant>
+         # </BAX plant>
+         # <GLW plant>
+         # </GLW plant>
+         # <AMAT plant>
+         # </AMAT plant>
+         # <STT plant>
+         # </STT plant>
+         # <TJX plant>
+         # </TJX plant>
+         # <ALL plant>
+         # </ALL plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
                      eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, shares_label="PLANTED", cash_b=99.0, debt_note="PLANTED",
@@ -2265,6 +2297,22 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <TRV guide plant>
                "TRV": dict(eps_guide_operating=[0.01, 0.02], eps_guide_operating_note="PLANTED", quotes=["PLANTED"], note="PLANTED"),
                # </TRV guide plant>
+               # <PRU guide plant>
+               # </PRU guide plant>
+               # <GD guide plant>
+               # </GD guide plant>
+               # <BAX guide plant>
+               # </BAX guide plant>
+               # <GLW guide plant>
+               # </GLW guide plant>
+               # <AMAT guide plant>
+               # </AMAT guide plant>
+               # <STT guide plant>
+               # </STT guide plant>
+               # <TJX guide plant>
+               # </TJX guide plant>
+               # <ALL guide plant>
+               # </ALL guide plant>
                "DVN": dict(display="PLANTED", unused="PLANTED"),
                "COP": dict(display="PLANTED", unused="PLANTED", q=None),
                "ETR": dict(eps_lo=0.01, eps_hi=0.02, display="PLANTED", basis="PLANTED"),
@@ -10902,6 +10950,22 @@ try:
         v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
         f.setdefault("capital", []).extend({"published": later, "source": last["source"], "kind": k, "text": "PLANTED"} for k in ("buyback", "deal"))
     # </TRV firewall block>
+    # <PRU firewall block>
+    # </PRU firewall block>
+    # <GD firewall block>
+    # </GD firewall block>
+    # <BAX firewall block>
+    # </BAX firewall block>
+    # <GLW firewall block>
+    # </GLW firewall block>
+    # <AMAT firewall block>
+    # </AMAT firewall block>
+    # <STT firewall block>
+    # </STT firewall block>
+    # <TJX firewall block>
+    # </TJX firewall block>
+    # <ALL firewall block>
+    # </ALL firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
         json.dump(f, fh, indent=1)

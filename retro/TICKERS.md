@@ -6636,3 +6636,27 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Last date: RICH, tier AVOID. Last print Q3 2026, anchor FY25 $27.43. The section across all years is in `FINDINGS.md`.
   *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 154, FAIR 161, RICH 675.
 <!-- TRV notes end -->
+<!-- PRU notes start -->
+  PRU (in progress)
+<!-- PRU notes end -->
+<!-- GD notes start -->
+  GD (in progress)
+<!-- GD notes end -->
+<!-- BAX notes start -->
+  BAX (in progress)
+<!-- BAX notes end -->
+<!-- GLW notes start -->
+  GLW (in progress)
+<!-- GLW notes end -->
+<!-- AMAT notes start -->
+  AMAT (in progress)
+<!-- AMAT notes end -->
+<!-- STT notes start -->
+  STT (in progress)
+<!-- STT notes end -->
+<!-- TJX notes start -->
+  TJX (in progress)
+<!-- TJX notes end -->
+<!-- ALL notes start -->
+  ALL (in progress)
+<!-- ALL notes end -->
