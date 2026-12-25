@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  ALL  ·  The Allstate Corporation  ·  $193.56  ·  RETROSPECTIVE as of 2024-12-20
+  Signal: ◎ ACCUMULATE   Ratio B: 1.07x   Adj gap: +1.31  [UNDERVALUED]
+  Point-in-time: 20 sources, latest published 2024-12-20; latest print Q3 2024 (2024-10-31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Property-Liability            $ 59.53  $59.53  $65.91    +0.00    +6.38
+    +11.3% total revenues in FY23
+  Protection Services           $  3.02  $ 3.02  $ 3.35    +0.00    +0.33
+    +12.7% total revenues in FY23
+  Allstate Health and Benefits  $  2.73  $ 2.73  $ 3.02    +0.00    +0.29
+    +5.3% total revenues in FY23
+  Corporate and Other           $  0.21  $ 0.21  $ 0.23    +0.00    +0.02
+    +4.0% total revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 65.49  $65.49  $72.51    +0.00    +7.02
+  FY2024E = FY23 $57.094B × (1 + 14.7%: the Q3 2024 revenue growth (no Q4 2024 guide), YoY, applied to the year (no FY24 revenue guide)); split pro rata to FY23 total revenues by segment, Protection Services without intersegment revenues (FY23 growth)
+  Q3 2024 (2024-10-31): total revenues $16.627B +14.7% YoY (+5.8% QoQ); premiums and contract charges +11.4% (property-liability written +10.5%); net investment income +13.6%;
+  combined ratio 96.4% (-700.0bp); pre-tax margin 8.53% (+867.3bp); book value per share +47.2%; EPS $4.33 vs $(0.16)
+  Revenue: total revenues $16,627M vs $14,497M a year earlier (+14.7%), net gains (losses) on investments and derivatives of $243M vs $(86)M in; insurance premiums and contract charges $14,820M (+11.4%), of which property and casualty premiums earned $14,333M vs $12,839M and accident and health premiums and contract charges $487M vs $463M; property-liability premiums written $14,707M (+10.5%), net investment income $783M (+13.6%); Property-Liability combined ratio 96.4% vs 103.4%, of which catastrophes +12.4 vs +9.6 points ($1,703M vs $1,181M pre-tax) and prior year non-catastrophe reserve reestimates +0.4 vs +1.4 points; underlying combined ratio 83.2% vs 91.9%; quarter EPS $4.33 vs $(0.16) (diluted); adjusted net income per diluted share $3.91 vs $0.81, without net gains and losses on investments (display only); 268.0M average diluted shares in the quarter vs 261.8M a year earlier; book value per share $70.35 vs $47.79; rate increases: 'Allstate brand auto rate increases result in an annualized total brand premium impact of 2.9% in the quarter and 6.3% through the first nine months of 2024'
+  Q4 2024: no revenue, EPS or margin guide in numbers in any filing for FY24; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2024E EPS check:  $65.490B × -0.6% pre-tax × (1−38.8%) ÷ 0.268B  =  $-0.91  (FY2024E: no EPS guide in any filing, FY21's $17.03 stands)
+  FY2026E BEAR check: $65.490B × -0.6% ÷ 0.238B  =  $-1.03  (scenario $6.33)
+  FY2026E BULL check: $72.510B × -0.2% ÷ 0.238B  =  $-0.39  (scenario $24.75)
+  Every 1pp of pre-tax margin ≈ $1.496 EPS ≈ $14.51/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and contract charges          -2.0%     ≥1.0%     ≥4.0%    ≥11.0%    +11.4%  ★ XBULL  ████
+  Property-Liability combined ratio   +2000.0bp  ≤940.0bp  ≤-120.0bp  ≤-1880.0bp  -700.0bp  ▲ BULL  ███░
+  Net investment income growth           -3.0%     ≥1.0%     ≥5.0%    ≥13.0%    +13.6%  ★ XBULL  ████
+  Book value per share growth           -15.0%    ≥-2.0%    ≥11.0%    ≥21.0%    +47.2%  ★ XBULL  ████
+  Pre-tax margin change               -1590.0bp  ≥-760.0bp   ≥70.0bp  ≥1420.0bp  +867.3bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.35 / 4.00
+  Market composite:   2.11 / 4.00  (back-solved from $193.56 + 15% hurdle)
+  SCA adjustment:    +0.18  ·  EPP-distance adj -0.10  →  Adj composite 3.42  →  Gap +1.31  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 total revenues +11.1%, premiums and contract charges +10.0%, Property-Liability combined ratio 104.5%; Q3 combined ratio 96.4% (-700bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 11.4x FY24E vs a 9.7x 10-yr ex-FY22 ex-FY23 median (62nd percentile of its own range)  (-0.20 × 25%  =  -0.050)
+    +  Growth vs own history: Q3 2024 revenue growth (no Q4 2024 guide) +14.7% vs a 2.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Book value $70.35 a share (+47.2% YoY) at the end of Q3 2024 (FY23 $59.39), dividend $3.68 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and contract charges         +11.4%     -2.0%  -13.4%  Premiums shrink as policies in force …
+  Property-Liability combined ratio   -700.0bp  +2000.0bp  +2700.0bp  Losses and expenses take more of prem…
+  Net investment income growth          +13.6%     -3.0%  -16.6%  Yields and invested assets fall
+  Book value per share growth           +47.2%    -15.0%  -62.2%  Investment marks and losses erode cap…
+  Pre-tax margin change               +867.3bp  -1590.0bp  -2457.3bp  Realized losses and claims outrun rev…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$107.66  (model)  /  $39.88 (defined)
+  Bear probability (proxy model):  3.0%
+
+  KEY TRIGGER: revenue went from +12.4% (Q2 2024) to +14.7% YoY (Q3 2024), +5.8% on the quarter before;
+  the bear case needs the combined ratio (-700.0bp YoY now) rising further
+  and book value (+47.2% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment losses show up in book value and, once realized, in revenues.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $17.03  (FY2024E: no EPS guide in any filing, FY21's $17.03 stands)
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 2014 14.9x, 2015 10.8x, 2016 12.9x, 2017 7.8x, 2018 13.6x, 2019 6.4x, 2020 4.3x, 2021 6.1x, 2024 8.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $136.24/share
+  Current $193.56 vs Updated EPP $136.24:  +42%  ⚠ far above floor — large drawdown room
+  Bear $39.88 vs Updated EPP $136.24:  -71%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and contract charges                  1.0      -10.4   BASE floor (vs +11 now)
+  Property-Liability combined ratio            940.0    +1640.0   BASE floor (vs -700 now)
+  Net investment income growth                   1.0      -12.6   BASE floor (vs +14 now)
+  Book value per share growth                   -2.0      -49.2   BASE floor (vs +47 now)
+  Pre-tax margin change                       -760.0    -1627.3   BASE floor (vs +867 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $17.03 × (1+18.6%)² = $23.94
+  At 9x P/E (conservative):  $215.44/share
+  + Cumul. dividends (2yr):  +$7.58/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $215.44  (▲21.88 from $193.56)
+  Conservative total return:  +15% over 2yr  = +8%/yr
+
+  18.6% EPS growth is what is left once the premium multiple (11.4x)
+  mean-reverts to 9x. Breakeven at 9x needs FY2026E EPS of $20.66,
+  i.e. 10.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $134.17  –  $209.88  (at 78th pct of range)
+  Annual dividend:      $3.68/share  (yield 1.9%)
+  Realized vol:         21% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.21
+  1-sigma range (1yr):  $153.11  –  $234.01  ($193.56 ± 21%)
+  2-sigma range (1yr):  $112.65  –  $274.47
+  ────────────────────────────────────────────────────────────
+  Bear $39.88 requires:  ~3.8σ price move  (unusual — requires fundamental break)
+  An insurer whose earnings follow the underwriting cycle, catastrophes and markets: the stock is +43% off its December
+  low (52 weeks) while revenue went from +12.4% (Q2 2024) to +14.7% YoY (Q3 2024), +5.8% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        6.33    6.3x  $  39.88     3.0%     16.1%   -13.1pp  EPS -39.0%/yr (worst year FY14-FY21, capped at 0%); P/E to its 10th pct
+  BASE       24.75    9.7x  $ 240.07    10.4%     56.2%   -45.9pp  EPS +20.6%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY22 ex-FY23 median
+  BULL       24.75   13.6x  $ 336.60    36.2%     23.3%   +12.9pp  EPS +20.6%/yr (FY14-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      50.31   16.3x  $ 820.05    50.5%      4.4%   +46.1pp  EPS +71.9%/yr (best 2-yr run FY14-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $561.87  /  Market EV: $255.73  /  Current: $193.56
+  Conservative EV (2yr, ④): $215.44 + $7.58 divs = $223.02 total value
+  Downside (→ Bear $39.88): 79.4%   Upside (→ Bull $336.60): 73.9%   Ratio B 1.07x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $193.56 the market needs $255.98 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.11 against a model
+  read of 3.42: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.07x     +42%    +1.31  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.69x     +42%    +1.72  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     3.40x     +42%    +0.84  UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.00x     +42%    +1.36  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.16x     +42%    +1.26  UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.07x     +42%    +1.62  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.07x      +3%    +1.42  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.07x     +42%    +1.48  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2024 earnings (early February) — revenue against the Q3 2024 revenue growth (no Q4 2024 guide): +14.7% YoY
+  (2) Underwriting — the combined ratio was 96.4% in Q3 2024 (-700.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY24 outlook — none in any filing
+  (4) Book value — $70.35 a share at the end of Q3 2024 (+47.2% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 11x — dividend $3.68 a year, $0.92 a quarter ('On February 23, 2024, we declared a common shareholder dividend of $0.92 payable on April 1, 2024.' Q1 2024 10-Q); book value $70.35 a share at the end of Q3 2024; 'On March 31, 2024, our $5.00 billion share repurchase authorization expired with $472 million remaining' (Q1 2024 10-Q); 'announced a definitive agreement to sell the Employer Voluntary Benefits business to StanCorp Financial Group, Inc., (The Standard) for $2.0 billion' (release of 2024-08-13); 'given improved financial market conditions and the success of Allstate’s efforts to maintain strong capital and liquidity positions, we have elected not to participate' (release of 2009-05-19); 'As a result of these actions, Allstate expects to incur a restructuring charge totaling approximately $290 million, pre-tax, with approximately $210 million to $220 million, pre-tax, to be recognized during the third quarter of 2020, $50 million to $60 million, pre-tax, to be recognized in the fourth quarter of 2020 and any remaining charges to be recognized in the first half of 2021' (release of 2020-09-30)
+  ◎ ACCUMULATE  |  EPP floor $136.24  |  ADD below ~$204.06  |  TRIM above $336.60
+════════════════════════════════════════════════════════════════════════
+
