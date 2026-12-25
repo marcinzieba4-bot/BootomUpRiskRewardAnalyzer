@@ -1,0 +1,255 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AIG",
+ "company": "American International Group, Inc.",
+ "as_of": "2025-03-28",
+ "price_date": "2025-03-28",
+ "price": 83.62,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premiums, combined ratio, investment income, book value and pre-tax margin signals (the CB set) with AIG's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'AIG has three reportable segments: North America Commercial, International Commercial and Global Personal.' (FY2024 10-K, Note 1); 'the property and casualty insurance markets are historically cyclical and experience periods of relatively strong premium rates followed by periods of increased competition that push premium rates down' (Item 1A), so CYCLICAL (label only); no disruption theme in taxonomy_eras.json is live for an insurance and financial services group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2024 10-K does not contain the word cloud; ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2024 10-K does not mention e-commerce; STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2024 10-K does not mention streaming; ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2024 10-K says 'climate change presents significant financial implications for us in areas such as underwriting, claims and investments', and not of stranded reserves; EV, live from 2020-01-01, to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2024 10-K does not mention electric vehicles; CRYPTO, live from 2020-10-21, to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2024 10-K does not mention cryptocurrencies; GENAI, live from 2022-11-30, to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', and the FY2024 10-K names generative artificial intelligence as AIG's own tool ('Responsibly scale the use of generative artificial intelligence (AI)') and a risk in use, not as a substitute for insurance; GLP1, live from 2023-08-08, to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', and the FY2024 10-K does not mention obesity drugs), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'AIG has three reportable segments: North America Commercial, International Commercial and Global Personal.' (FY2024 10-K, Note 1); 'the property and casualty insurance markets are historically cyclical and experience periods of relatively strong premium rates followed by periods of increased competition that push premium rates down' (Item 1A), so CYCLICAL (label only); no disruption theme in taxonomy_eras.json is live for an insurance and financial services group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2024 10-K does not contain the word cloud; ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2024 10-K does not mention e-commerce; STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2024 10-K does not mention streaming; ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2024 10-K says 'climate change presents significant financial implications for us in areas such as underwriting, claims and investments', and not of stranded reserves; EV, live from 2020-01-01, to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2024 10-K does not mention electric vehicles; CRYPTO, live from 2020-10-21, to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2024 10-K does not mention cryptocurrencies; GENAI, live from 2022-11-30, to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', and the FY2024 10-K names generative artificial intelligence as AIG's own tool ('Responsibly scale the use of generative artificial intelligence (AI)') and a risk in use, not as a substitute for insurance; GLP1, live from 2023-08-08, to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', and the FY2024 10-K does not mention obesity drugs), so the watch list is empty and these words stay here (the PEP obesity rule). cyclical (obsolescence risk 2/5); price rich; Ratio B 4.03x; +58% to EPP floor; model-vs-market gap -0.08; conservative 2yr +9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 4.03,
+  "ratio_b_fmt": "4.03x",
+  "epp": 52.91,
+  "epp_gap_pct": 58.0,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.25,
+  "sca": 0.1,
+  "adj_composite": 2.25,
+  "market_composite": 2.33,
+  "adj_gap": -0.08,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 9.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.38,
+    "pe": 4.4,
+    "price": 1.67,
+    "desc": "EPS -69.6%/yr (worst year FY15-FY24 ex-FY16 ex-FY17 ex-FY18 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.68,
+    "pe": 16.0,
+    "price": 90.88,
+    "desc": "EPS +18.2%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY17 ex-FY18 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 5.68,
+    "pe": 18.3,
+    "price": 103.94,
+    "desc": "EPS +18.2%/yr (FY15-FY24 ex-FY16 ex-FY17 ex-FY18 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 13.18,
+    "pe": 35.2,
+    "price": 463.94,
+    "desc": "EPS +80.0%/yr (best 2-yr run FY15-FY24 ex-FY16 ex-FY17 ex-FY18 ex-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 4.03,
+   "epp_gap_pct": 58.0,
+   "adj_gap": -0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.67,
+   "epp_gap_pct": 58.0,
+   "adj_gap": 0.34,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 9.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 11.31,
+   "epp_gap_pct": 58.0,
+   "adj_gap": -0.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.49,
+   "epp_gap_pct": 58.0,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.76,
+   "epp_gap_pct": 58.0,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 4.03,
+   "epp_gap_pct": 58.0,
+   "adj_gap": 0.22,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 4.03,
+   "epp_gap_pct": 28.4,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 4.03,
+   "epp_gap_pct": 58.0,
+   "adj_gap": 0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "AIG (retrospective, 2025-03-28) ✕ AVOID — Ratio B 4.03x (98.0% downside to Bear $1.67 / +24.3% upside to Bull $103.94) | Adj composite 2.25 vs market 2.33: gap -0.08 [FAIRLY VALUED] | +58% above the EPP floor $52.91 (13x FY25E $4.07) | Conservative 2-yr case: +9.1% total (+4.5%/yr) | At 20.5x FY25E the 15% hurdle price $110.59 sits above the BULL case; revenue +10.0% YoY in Q4 2024, forward revenues +10% (Q4 2024 revenue growth (no Q1 2025 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AG209",
+   "published": "2025-02-14",
+   "filed": "accepted 2025-02-13 16:49 ET, after the close: the next trading day",
+   "title": "AIG FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527225000012/0000005272-25-000012.txt",
+   "supports": "2022-2024 EPS, revenue and diluted share counts, and the business"
+  },
+  {
+   "id": "AG138",
+   "published": "2018-02-20",
+   "filed": "accepted 2018-02-16 16:45 ET, after the close: the next trading day",
+   "title": "AIG FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527218000022/0000005272-18-000022.txt",
+   "supports": "2013-2017 EPS and revenue, the 2015-2017 diluted share counts, the business and the quarterly table"
+  },
+  {
+   "id": "AG149",
+   "published": "2019-02-15",
+   "filed": "accepted 2019-02-15 13:22 ET, during market hours",
+   "title": "AIG FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527219000023/0000005272-19-000023.txt",
+   "supports": "2014-2018 EPS and revenue, the 2016-2018 diluted share counts, the business and the quarterly table"
+  },
+  {
+   "id": "AG159",
+   "published": "2020-02-24",
+   "filed": "accepted 2020-02-21 16:26 ET, after the close: the next trading day",
+   "title": "AIG FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465920023889/0001104659-20-023889.txt",
+   "supports": "2015-2019 EPS and revenue, the 2017-2019 diluted share counts, the business and the quarterly table"
+  },
+  {
+   "id": "AG170",
+   "published": "2021-02-22",
+   "filed": "accepted 2021-02-19 16:05 ET, after the close: the next trading day",
+   "title": "AIG FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465921025742/0001104659-21-025742.txt",
+   "supports": "2018-2020 EPS, revenue and diluted share counts, and the business"
+  },
+  {
+   "id": "AG180",
+   "published": "2022-02-17",
+   "filed": "accepted 2022-02-17 15:27 ET, during market hours",
+   "title": "AIG FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465922024701/0001104659-22-024701.txt",
+   "supports": "2019-2021 EPS, revenue and diluted share counts, and the business"
+  },
+  {
+   "id": "AG189",
+   "published": "2023-02-17",
+   "filed": "accepted 2023-02-17 13:24 ET, during market hours",
+   "title": "AIG FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527223000007/0000005272-23-000007.txt",
+   "supports": "2020-2022 EPS, revenue and diluted share counts, and the business"
+  },
+  {
+   "id": "AG198",
+   "published": "2024-02-14",
+   "filed": "accepted 2024-02-14 15:48 ET, during market hours",
+   "title": "AIG FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527224000023/0000005272-24-000023.txt",
+   "supports": "2021-2023 EPS, revenue and diluted share counts, and the business"
+  },
+  {
+   "id": "AG208",
+   "published": "2025-02-12",
+   "filed": "accepted 2025-02-11 16:19 ET, after the close: the next trading day",
+   "title": "AIG Q4 2024 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527225000004/0000005272-25-000004.txt",
+   "supports": "the Q4 2024 insurance figures, EPS, one-off items and book value; the closing of the Nippon Life sale"
+  },
+  {
+   "id": "AG206",
+   "published": "2024-11-05",
+   "filed": "accepted 2024-11-04 16:23 ET, after the close: the next trading day",
+   "title": "AIG Q3 2024 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527224000121/0000005272-24-000121.txt",
+   "supports": "the Q3 2024 insurance figures and book value"
+  },
+  {
+   "id": "AG199",
+   "published": "2024-05-02",
+   "filed": "accepted 2024-05-01 16:23 ET, after the close: the next trading day",
+   "title": "AIG Q1 2024 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527224000047/0000005272-24-000047.txt",
+   "supports": "the Q1 2024 insurance figures and book value; the $0.40 dividend and the repurchase authorization"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-03-28",
+   "title": "Yahoo Finance daily prices, AIG and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AIG/history",
+   "supports": "close $83.62 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 ex-FY17 ex-FY18 ex-FY20 P/E distribution from 2015-03-30"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
