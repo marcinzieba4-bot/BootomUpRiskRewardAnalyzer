@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "HPQ",
+ "as_of": "2010-06-04",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (HPQ, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2010-12-03",
+   "price": 43.03,
+   "dividends": 0.16,
+   "total_return_pct": -6.2,
+   "benchmark_total_return_pct": 16.1,
+   "excess_pct": -22.3,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2011-06-03",
+   "price": 36.11,
+   "dividends": 0.32,
+   "total_return_pct": -20.9,
+   "benchmark_total_return_pct": 24.3,
+   "excess_pct": -45.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2012-06-04",
+   "price": 21.06,
+   "dividends": 0.8,
+   "total_return_pct": -52.5,
+   "benchmark_total_return_pct": 24.6,
+   "excess_pct": -77.1,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2013-06-04",
+   "price": 24.62,
+   "dividends": 1.33,
+   "total_return_pct": -43.7,
+   "benchmark_total_return_pct": 60.8,
+   "excess_pct": -104.4,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2011-02-16",
+   "price": 48.99
+  },
+  "low": {
+   "date": "2012-06-04",
+   "price": 21.06
+  },
+  "max_drawdown_pct": -57.0,
+  "return_to_avg_price_m12_m24_pct": -40.6
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ }
+}
