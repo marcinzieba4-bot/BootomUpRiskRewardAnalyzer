@@ -120926,8 +120926,8 @@ Checks, before any outcome:
 
 Seen in the build (method behaviour, not tuned): **CHEAP 158, RICH 34, FAIR 17; tier BUY 83, ACCUMULATE 52, WATCHLIST 39, AVOID 35.**
 - **2010** moves with the price between FAIR and CHEAP on the $1.47 anchor and 8% to 11% of BASE growth, until the 13 dates above.
-- **2011 and 2012 are CHEAP on every date.** The anchor rises to $2.11, then $2.03, and the price stays under the floor ($31.65, then $30.45) on almost every date.
-- **From 2013-05-17 mostly RICH:** the price passes the $30.45 floor's neighbourhood and nears its 10-year median multiple, while BASE growth is between -6% and +5%.
+- **2011 and 2012 are CHEAP on every date.** The anchor rises to $2.11, then $2.03, and the price stays under the floor ($31.65, then $30.45) on 101 of the 104 dates.
+- **From 2013-05-17 mostly RICH:** the price reaches the $30.45 floor and the multiple its 10-year median by year-end, while BASE growth is between -6% and +5%.
 
 How far each call moves the classes (`sens_bny_2010.py`; no outcome consulted):
 - 2006-2008 at GAAP from the FY2009 10-K: **38 classes** (32 of them dearer), 37 tiers; GAAP in every vintage, 2003 too: 46 and 56;
