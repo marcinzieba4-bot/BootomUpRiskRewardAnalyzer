@@ -23,6 +23,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | BNY | 2010-2013 | session_01XUZFMkPhSDdfowqX2YD67E | 12-25 18:15 | running |
 | EBAY | 2010-2013 | session_01XUZFMjDNY3HUv56U68hofK | 12-25 18:17 | running |
 | PNC | 2010-2013 | session_01XUZFMk9cbpLn2rLp6VvcYH | 12-25 18:17 | running |
+| TRV | 2010-2013 | session_01XUZFMk2SzUunpkCU1oCNb6 | 12-25 18:20 | running |
 
 ## Decisions given to sessions
 
