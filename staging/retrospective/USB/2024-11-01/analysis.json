@@ -1,0 +1,351 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "USB",
+ "company": "U.S. Bancorp",
+ "as_of": "2024-11-01",
+ "price_date": "2024-11-01",
+ "price": 47.84,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with U.S. Bancorp's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'The financial services industry is highly competitive.' 'Deterioration in business and economic conditions could adversely affect the Company’s lending business and the value of loans and debt securities it holds'; 'The Company’s business activities and earnings are affected by general business conditions in the United States and abroad'; it names 'innovative ways that customers can make payments or manage their accounts, such as through the use of mobile payments, digital wallets or digital currencies.' (FY2023 10-K, business description and risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word stands in it only as 'countercyclical', of a regulatory capital buffer (the JPM, WFC and SCHW reading); the themes live on these dates are read on its filings (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2023 10-K names cloud services only as something third parties supply to it ('Third parties provide key components of the Company’s business infrastructure, such as internet connections, cloud services, network access'); ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': its words on technology are of competition for banking products ('technology has lowered barriers to entry and made it possible for non-banks to offer products and services, such as loans and payment services, that traditionally were banking products', FY2023 10-K), not of physical retail, so it is out of scope; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': no FY2023 10-K words name streaming, so it is out of scope; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the FY2023 10-K says its performance and customers 'could be materially adversely affected by the impacts related to climate change': a credit and operating matter, not reserves of its own, so it is out of scope; EV, live from 2020-01-01, is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': no FY2023 10-K words name electric vehicles; leased vehicles are a lender's collateral and residual value, so it is out of scope; CRYPTO, live from 2020-10-21, is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': on the watch list (below); GENAI, live from 2022-11-30, is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': the FY2023 10-K names it among the technologies the bank adapts to ('The adoption and rapid growth of new technologies, including generative artificial intelligence, cryptocurrencies and blockchain and other distributed ledger technologies, have required the Company to invest resources to adapt its systems, products and services'): a cost and a competitive field, not a substitute for deposits, loans or payments, so it is out of scope; GLP1, live from 2023-08-08, is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': no FY2023 10-K words name weight-loss drugs, and a bank sells none of the scope's products, so it is out of scope); CRYPTO is scoped to banks, so the digital currency words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for U.S. Bancorp",
+  "theme_watch": [
+   {
+    "theme": "CRYPTO",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: U.S. Bancorp's own FY2023 10-K names 'innovative ways that customers can make payments or manage their accounts, such as through the use of mobile payments, digital wallets or digital currencies.' The stock trades at 11.1x FY24E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market pricing crypto disintermediation of U.S. Bancorp's deposits and payments specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'The financial services industry is highly competitive.' 'Deterioration in business and economic conditions could adversely affect the Company’s lending business and the value of loans and debt securities it holds'; 'The Company’s business activities and earnings are affected by general business conditions in the United States and abroad'; it names 'innovative ways that customers can make payments or manage their accounts, such as through the use of mobile payments, digital wallets or digital currencies.' (FY2023 10-K, business description and risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word stands in it only as 'countercyclical', of a regulatory capital buffer (the JPM, WFC and SCHW reading); the themes live on these dates are read on its filings (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2023 10-K names cloud services only as something third parties supply to it ('Third parties provide key components of the Company’s business infrastructure, such as internet connections, cloud services, network access'); ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': its words on technology are of competition for banking products ('technology has lowered barriers to entry and made it possible for non-banks to offer products and services, such as loans and payment services, that traditionally were banking products', FY2023 10-K), not of physical retail, so it is out of scope; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': no FY2023 10-K words name streaming, so it is out of scope; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the FY2023 10-K says its performance and customers 'could be materially adversely affected by the impacts related to climate change': a credit and operating matter, not reserves of its own, so it is out of scope; EV, live from 2020-01-01, is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': no FY2023 10-K words name electric vehicles; leased vehicles are a lender's collateral and residual value, so it is out of scope; CRYPTO, live from 2020-10-21, is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': on the watch list (below); GENAI, live from 2022-11-30, is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': the FY2023 10-K names it among the technologies the bank adapts to ('The adoption and rapid growth of new technologies, including generative artificial intelligence, cryptocurrencies and blockchain and other distributed ledger technologies, have required the Company to invest resources to adapt its systems, products and services'): a cost and a competitive field, not a substitute for deposits, loans or payments, so it is out of scope; GLP1, live from 2023-08-08, is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': no FY2023 10-K words name weight-loss drugs, and a bank sells none of the scope's products, so it is out of scope); CRYPTO is scoped to banks, so the digital currency words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for U.S. Bancorp. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.66x; +11% to EPP floor; model-vs-market gap -0.85; conservative 2yr +17%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.66,
+  "ratio_b_fmt": "1.66x",
+  "epp": 43.1,
+  "epp_gap_pct": 11.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.8,
+  "sca": 0.113,
+  "adj_composite": 1.913,
+  "market_composite": 2.76,
+  "adj_gap": -0.85,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 16.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.33,
+    "pe": 9.3,
+    "price": 21.67,
+    "desc": "EPS -26.4%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.26,
+    "pe": 12.4,
+    "price": 52.82,
+    "desc": "EPS -0.6%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.64,
+    "pe": 13.7,
+    "price": 63.57,
+    "desc": "EPS +3.8%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.27,
+    "pe": 15.1,
+    "price": 94.68,
+    "desc": "EPS +20.6%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.66,
+   "epp_gap_pct": 11.0,
+   "adj_gap": -0.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 11.0,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 16.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.94,
+   "epp_gap_pct": 11.0,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.45,
+   "epp_gap_pct": 11.0,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.94,
+   "epp_gap_pct": 11.0,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.66,
+   "epp_gap_pct": 11.0,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.66,
+   "epp_gap_pct": -14.6,
+   "adj_gap": -0.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.66,
+   "epp_gap_pct": 11.0,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "USB (retrospective, 2024-11-01) ◐ WATCHLIST — Ratio B 1.66x (54.7% downside to Bear $21.67 / +32.9% upside to Bull $63.57) | Adj composite 1.91 vs market 2.76: gap -0.85 [OVERVALUED] | +11% above the EPP floor $43.10 (10x FY24E $4.31) | Conservative 2-yr case: +16.7% total (+8.4%/yr) | At 11.1x FY24E the 15% hurdle price $63.27 sits between the BASE and BULL cases; revenue -2.4% YoY in Q3 2024, forward revenues -2.4% (Q3 2024 revenue growth (no Q4 2024 guide)); crypto is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "USB110",
+   "published": "2024-02-21",
+   "filed": "accepted 2024-02-20 17:10 ET (after the close), so dated the next trading day",
+   "title": "U.S. Bancorp FY2023 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610424000018/usb-20231231_d2.htm",
+   "supports": "the selected financial data, the statement of income (2021-2023) and nonperforming assets: the FY23 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB68",
+   "published": "2018-01-17",
+   "filed": "accepted 2018-01-17 06:50 ET (before the open)",
+   "title": "U.S. Bancorp Q4 2017 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312518011701/d454601dex991.htm",
+   "supports": "Q4 2017 statement of income, loans, nonperforming assets, Tier 1 ratio and diluted EPS; FY2017 actuals; FY2017 EPS excluding notable items"
+  },
+  {
+   "id": "USB74",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-21 18:03 ET (after the close), so dated the next trading day",
+   "title": "U.S. Bancorp FY2018 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312519047201/d584906dex13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2014-2018): the FY18 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB80",
+   "published": "2020-02-21",
+   "filed": "accepted 2020-02-20 16:58 ET (after the close), so dated the next trading day",
+   "title": "U.S. Bancorp FY2019 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312520043622/d597518dex13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2015-2019): the FY19 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB85",
+   "published": "2021-02-24",
+   "filed": "accepted 2021-02-23 17:13 ET (after the close), so dated the next trading day",
+   "title": "U.S. Bancorp FY2020 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312521052547/d14650dex13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2016-2020): the FY20 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB92",
+   "published": "2022-02-23",
+   "filed": "accepted 2022-02-22 17:14 ET (after the close), so dated the next trading day",
+   "title": "U.S. Bancorp FY2021 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312522048709/d256232dex13.htm",
+   "supports": "the selected financial data, the statement of income (2019-2021) and nonperforming assets: the FY21 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB100",
+   "published": "2023-01-25",
+   "filed": "accepted 2023-01-25 06:53 ET (before the open)",
+   "title": "U.S. Bancorp Q4 2022 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312523014710/d408122dex991.htm",
+   "supports": "Q4 2022 statement of income, loans, nonperforming assets, Tier 1 ratio and diluted EPS; FY2022 actuals; FY2022 EPS excluding notable items"
+  },
+  {
+   "id": "USB102",
+   "published": "2023-02-27",
+   "filed": "accepted 2023-02-27 15:41 ET (during market hours)",
+   "title": "U.S. Bancorp FY2022 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312523050691/d410791dex13.htm",
+   "supports": "the selected financial data, the statement of income (2020-2022) and nonperforming assets: the FY22 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB109",
+   "published": "2024-01-17",
+   "filed": "accepted 2024-01-17 06:54 ET (before the open)",
+   "title": "U.S. Bancorp Q4 2023 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610424000007/q42023earningsrelease.htm",
+   "supports": "Q4 2023 statement of income, loans, nonperforming assets, Tier 1 ratio and diluted EPS; FY2023 actuals; FY2023 EPS excluding notable items; the dividend raised to $.49"
+  },
+  {
+   "id": "USB112",
+   "published": "2024-04-17",
+   "filed": "accepted 2024-04-17 06:49 ET (before the open)",
+   "title": "U.S. Bancorp Q1 2024 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610424000033/earningsrelease1q24.htm",
+   "supports": "Q1 2024 statement of income, loans, nonperforming assets, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "USB114",
+   "published": "2024-07-17",
+   "filed": "accepted 2024-07-17 06:47 ET (before the open)",
+   "title": "U.S. Bancorp Q2 2024 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610424000048/a2q24earningsrelease.htm",
+   "supports": "Q2 2024 statement of income, loans, nonperforming assets, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "USB118",
+   "published": "2024-10-16",
+   "filed": "accepted 2024-10-16 06:48 ET (before the open)",
+   "title": "U.S. Bancorp Q3 2024 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610424000062/a3q24earningsrelease.htm",
+   "supports": "Q3 2024 statement of income, loans, nonperforming assets, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "USB116",
+   "published": "2024-09-12",
+   "filed": "accepted 2024-09-12 06:01 ET (before the open)",
+   "title": "U.S. Bancorp 8-K (Item 8.01): press release on dividends and a share repurchase program",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312524217446/d874914dex991.htm",
+   "supports": "the dividend raised to $0.50"
+  },
+  {
+   "id": "USB28",
+   "published": "2010-09-15",
+   "filed": "accepted 2010-09-15 08:43 ET (before the open)",
+   "title": "U.S. Bancorp 8-K (Item 7.01): slides of the investor conference of September 15, 2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000095012310086230/c60240exv99w1.htm",
+   "supports": "long-term growth expectations with no year attached; not a guide"
+  },
+  {
+   "id": "USB61",
+   "published": "2016-09-15",
+   "filed": "accepted 2016-09-15 06:47 ET (before the open)",
+   "title": "U.S. Bancorp 8-K (Item 7.01): slides of the investor day of September 15, 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516710298/d234258dex991.htm",
+   "supports": "revised long-term growth expectations with no year attached, not a guide; the quarterly dividend raised to $0.28"
+  },
+  {
+   "id": "USB77",
+   "published": "2019-09-12",
+   "filed": "accepted 2019-09-12 06:25 ET (before the open)",
+   "title": "U.S. Bancorp 8-K (Item 7.01): slides of the investor day of September 12, 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312519243364/d800877dex991.htm",
+   "supports": "revised long-term growth expectations with no year of their own, not a guide"
+  },
+  {
+   "id": "USB87",
+   "published": "2021-04-22",
+   "filed": "accepted 2021-04-21 16:48 ET (after the close), so dated the next trading day",
+   "title": "U.S. Bancorp 8-K (Item 7.01): clarification of statements at the 2021 annual meeting",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312521124903/d176517d8k.htm",
+   "supports": "the long-term growth expectations restated, no year"
+  },
+  {
+   "id": "USB89",
+   "published": "2021-09-21",
+   "filed": "accepted 2021-09-21 06:31 ET (before the open)",
+   "title": "U.S. Bancorp 8-K (Item 7.01): press release on the agreement to acquire MUFG Union Bank",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000110465921117620/tm2128006d1_ex99-1.htm",
+   "supports": "the agreement, its price and the company's expectations of it: no figure of a reported or current year"
+  },
+  {
+   "id": "USB94",
+   "published": "2022-05-16",
+   "filed": "accepted 2022-05-16 07:00 ET (before the open)",
+   "title": "U.S. Bancorp 8-K (Item 8.01): expected closing of the MUFG Union Bank acquisition",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312522150841/d329362d8k.htm",
+   "supports": "the closing moved to the second half of 2022"
+  },
+  {
+   "id": "USB99",
+   "published": "2022-12-02",
+   "filed": "accepted 2022-12-01 17:06 ET (after the close), so dated the next trading day",
+   "title": "U.S. Bancorp 8-K (Item 2.01): completion of the acquisition of MUFG Union Bank",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312522296642/d766593d8k.htm",
+   "supports": "the closing of the acquisition"
+  },
+  {
+   "id": "USB117",
+   "published": "2024-09-12",
+   "filed": "accepted 2024-09-12 06:16 ET (before the open)",
+   "title": "U.S. Bancorp 8-K (Item 7.01): slides of the investor day of September 12, 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312524217564/d875032dex991.htm",
+   "supports": "medium-term targets for 2026 and 2027 without a revenue or EPS figure, not a guide"
+  },
+  {
+   "id": "USB119",
+   "published": "2024-10-16",
+   "filed": "accepted 2024-10-16 06:48 ET (before the open)",
+   "title": "U.S. Bancorp Q3 2024 earnings conference call slides (8-K exhibit 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610424000062/a3q24earningscallpresent.htm",
+   "supports": "the outlook slide: the company's guidance as printed"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-11-01",
+   "title": "Yahoo Finance daily prices, USB and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/USB/history",
+   "supports": "close $47.84 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2014-11-03"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2026, 2027 after 2024 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}

@@ -9657,6 +9657,18 @@
     "note": "U.S. Bancorp's agreement to buy MUFG Union Bank's core regional franchise (USB 2018-2021); the date is its announcement (press release of the 8-K of 2021-09-21)"
    },
    {
+    "term": "purchase of MUFG Union Bank closed",
+    "first_seen": "2022-12-01",
+    "approx": false,
+    "note": "the closing of U.S. Bancorp's purchase of MUFG Union Bank (USB 2022-2026); the date is the closing, stated by the 8-K accepted that evening"
+   },
+   {
+    "term": "agreement to acquire BTIG",
+    "first_seen": "2026-01-13",
+    "approx": false,
+    "note": "U.S. Bancorp's agreement to buy BTIG (USB 2022-2026); the date is its announcement (press release of the 8-K of 2026-01-13)"
+   },
+   {
     "term": "ChemCycling",
     "first_seen": "2019-02-26",
     "approx": true,

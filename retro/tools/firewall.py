@@ -234,6 +234,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 USB          # its 2010-2013 dates (cutoffs at each kind of fact of the range and at CLOUD's live date)
     python3 retro/tools/firewall.py 2018-01-01 USB          # its 2014-2017 dates (and at the live dates of ECOMMERCE, STREAMING and ENERGY_TRANSITION)
     python3 retro/tools/firewall.py 2022-01-01 USB          # its 2018-2021 dates (and at the live dates of EV and CRYPTO)
+    python3 retro/tools/firewall.py 2026-12-19 USB          # its 2022-2026 dates (and at the live dates of GENAI and GLP1)
     python3 retro/tools/firewall.py 2009-01-01 FNMA         # the FNMA series (Federal National Mortgage Association (Fannie Mae)) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 FNMA         # FNMA 2010-2013: also a planted move of the listing and a planted reading of CLOUD
     python3 retro/tools/firewall.py 2022-01-01 FNMA         # FNMA 2018-2021: also planted readings of EV and CRYPTO
@@ -10382,6 +10383,16 @@ try:
         v["theme_text"]["EV"] = "PLANTED"
         v["crypto_quote"] = "PLANTED"
         v["eps_company"] = {**v.get("eps_company", {}), "2098": "PLANTED"}
+        # (USB 2022-2026) its readings of GENAI and GLP1, later total revenue guides for every quarter and year already guided (and the ones
+        # after CUTOFF), and a later component outlook
+        v["theme_text"].update(GENAI="PLANTED", GLP1="PLANTED")
+        y1 = int(cutoff[:4])
+        for y in range(y1 - 1, y1 + 2):
+            g = dict(published=later, source=p0["source"], given_with="PLANTED", fy=y, growth=[-99.0, -99.0], raw=dict(guide_m=[1.0, 1.0], base_m=100.0),
+                     quote="PLANTED", note="PLANTED", base_source=p0["source"])
+            f["guides"] += [{**g, "kind": "fy_revenue", "period": f"FY{y}"}] + [{**g, "kind": "q_revenue", "period": f"Q{n} {y}"} for n in (1, 2, 3, 4)]
+            f.setdefault("component_outlooks", []).append(dict(published=later, source=p0["source"], given_with="PLANTED", fy=y, quote="PLANTED",
+                                                               text="PLANTED"))
     # </USB firewall block>
     # <FNMA firewall block>
     if TICKER == "FNMA":   # (FNMA 2008-2009, the C block) absurd full-year actuals on the planted print for the year after the latest vintage

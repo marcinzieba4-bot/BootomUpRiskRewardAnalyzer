@@ -36,6 +36,12 @@ excluding notable items ('eps_company', the ACN rule; USB 2018-2021). The builde
 refuses guides, listings, company names, splits and distributions until their encodings are. Long-term growth expectations with no year
 attached ('outlook_words': the investor conference of 2010-09-15, the investor days of 2016-09-15 and 2019-09-12) are quoted from their date
 and set no input, as is the agreement of 2021-09-21 to acquire MUFG Union Bank.
+From 2022 (USB 2022-2026, the same rules): FY2022, FY2023 and FY2024 are the company's figures excluding notable items. The slides of the
+releases guide total net revenue in numbers ('guides'): the next quarter from July 2022 to October 2023, the year from January 2025. The
+next quarter's guide sets the forward revenue growth, else the current year's (method r2's full-year fallback), else the latest quarter's
+revenue growth (the UNP rule). A guide in dollars or against the quarter before is growth over the year-ago base on the same basis, re-derived here
+from its raw figures. Guides of components only ('component_outlooks', 2024) are quoted and set no input. GENAI and GLP1 are read on the 10-K in
+force ('theme_text').
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. U.S. Bancorp released before the open, so a print's date is its release day and the weekly date is
@@ -49,6 +55,7 @@ Usage
   python3 retro/build_usb.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_usb.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_usb.py --weekly 2018-01-02 2021-12-31
+  python3 retro/build_usb.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/USB/<AS_OF> [...]
 """
 import argparse
@@ -155,9 +162,14 @@ def build(as_of, facts, raw, spx, engine, out):
     chart = retro_tool.chart(SYMBOL)
     assert retro_tool.split_factor(chart, as_of) == 1.0, "a split after AS_OF needs an encoding ('splits')"
     px = raw
-    # no filing guides revenue, EPS or a margin in numbers, and none states a listing change, a change of company name or a
-    # distribution: the builder refuses any such fact, and any event, until its encoding is decided
-    for kind in ("guides", "listings", "company_names", "events", "distributions", "splits"):
+    # no filing guides EPS or a margin in numbers, and none states a listing change, a change of company name or a
+    # distribution: the builder refuses any such fact, and any event, until its encoding is decided. Total revenue is guided from
+    # 2022-07-15 (USB 2022-2026): for the next quarter ('q_revenue') or the year ('fy_revenue')
+    guides = [g for g in facts.get("guides", []) if g["published"] <= as_of]
+    for g in guides:
+        assert g["kind"] in ("q_revenue", "fy_revenue"), (as_of, g["kind"], "a guide of an unknown kind")
+        assert g["growth"] == [round((x / g["raw"]["base_m"] - 1) * 100 + 0.0, 1) for x in g["raw"]["guide_m"]], (as_of, g["period"])
+    for kind in ("listings", "company_names", "events", "distributions", "splits"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the USB builder has no encoding for {kind}; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
@@ -228,6 +240,42 @@ def build(as_of, facts, raw, spx, engine, out):
                   "(the UNP rule); the releases give credit outlooks in words, which method r2 has no input for")
     cat3 = (f"(3) A {next_q} revenue guide — none: U.S. Bancorp gives no company-wide revenue, EPS or margin outlook in any filing; "
             "net charge-offs and the provision against them are in each release")
+    # (USB 2022-2026) a total revenue guide in numbers: the next quarter's, else the current year's (method r2's fallback), else the above
+    qgs = [g for g in guides if g["kind"] == "q_revenue" and g["period"] == next_q]
+    fgs = [g for g in guides if g["kind"] == "fy_revenue" and g["fy"] == cur_fy]
+    comps = [c for c in facts.get("component_outlooks", []) if c["published"] <= as_of and c["fy"] == cur_fy]
+    fy_mid, fy_label = sum(fwd) / 2, f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)"
+    fwd_comment = "no revenue guide in any filing: the latest quarter's revenue growth (the UNP rule)"
+    guide_src = []
+    rng = lambda g: f"{g[0]:+.1f}%" if g[0] == g[1] else f"{g[0]:+.1f}% to {g[1]:+.1f}%"
+    if fgs:
+        fg = fgs[-1]
+        fy_mid = sum(fg["growth"]) / 2
+        fy_label = f"the {fy_now} revenue guide of {fg['published']}, {rng(fg['growth'])}"
+        guide_src += [fg["source"]] + ([fg["base_source"]] if fg.get("base_source") else [])
+    if qgs or fgs:
+        g = (qgs or fgs)[-1]
+        guide_src += [g["source"]] + ([g["base_source"]] if g.get("base_source") else [])
+        fwd = list(g["growth"])
+        if qgs:
+            fwd_label, fwd_short, fwd_period = f"{next_q} revenue guide", f"Q{nq % 4 + 1} revenue guide", next_q
+            guide_text = f"{g['note']} ('{g['quote']}', slides of {g['published']})" + (f"; {fgs[-1]['note']}" if fgs else "")
+            fwd_comment = "the next quarter's total revenue guide, over the year-ago quarter"
+        else:
+            fwd_label, fwd_short, fwd_period = f"{fy_now} revenue guide (no {next_q} total)", f"{fy_now} revenue guide", fy_now
+            guide_text = (f"{next_q}: no total revenue guide for the quarter; {g['note']} ('{g['quote']}', slides of {g['published']}); the full-year "
+                          "guide stands in (method r2's fallback)")
+            fwd_comment = "the full-year total revenue guide (no next-quarter total)"
+        guide_text += "; no EPS or pre-tax margin guide in numbers"
+        cat3 = (f"(3) {next_q} revenue against the {fwd_short} ({rng(fwd)}); net charge-offs and the provision against them are in each release")
+    elif guides:                                   # guided before, and nothing in force for the quarter or the year
+        guide_text = (f"{next_q}: no total revenue guide in numbers for the quarter or for {fy_now}; "
+                      + (f"the company guides components only ({comps[-1]['text']}), which set no input; " if comps else "")
+                      + "the latest quarter's revenue growth stands in (the UNP rule); no EPS or pre-tax margin guide in numbers")
+        cat3 = (f"(3) A {next_q} total revenue guide — none in numbers; net charge-offs and the provision against them are in each release")
+        fwd_comment = "no total revenue guide in force: the latest quarter's revenue growth (the UNP rule)"
+        if comps:
+            guide_src.append(comps[-1]["source"])
     # (USB 2010-2013) growth expectations without a year are an ambition, not a guide: quoted from their date, no input
     words = [w for w in facts.get("outlook_words", []) if w["published"] <= as_of]
     if words:
@@ -337,7 +385,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + [w["source"] for w in words])
+           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + [w["source"] for w in words]
+           + guide_src)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, USB and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/USB/history",
@@ -423,13 +472,13 @@ LATEST          = {R({k: latest.get(k) for k in latest_keys})}
 PREV_SALES      = {R(prev)}
 EPP_TODAY_EPS   = {round(eps_now, 6)}   # {eps_label_short}
 EPS_LABEL       = {R(eps_label_short)}
-FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide in any filing: the latest quarter's revenue growth (the UNP rule)
+FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_comment}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = {margin_guided}   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = {fy_margin_base}
-FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fwd) / 2 / 100):.4f}
-FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)")}
+FY_REVENUE_B    = {rev[max(rev)] * (1 + fy_mid / 100):.4f}
+FY_REVENUE_LABEL = {R(fy_label)}
 SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}

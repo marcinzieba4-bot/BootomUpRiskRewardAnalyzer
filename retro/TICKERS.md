@@ -6346,6 +6346,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (GAAP $3.51), the first year a release prints one; FY2018-FY2020 GAAP, the 2020 reserve build kept as recurring cost. The class turns on the EPS history: CHEAP once 2008 leaves
   it (2019-02-22), RICH and AVOID from 2021-01-21 on FY2020's $3.06. Q4 2018 restates FY2017 revenue. Dividend $0.37 (2018-07-18), $0.42 (2019-07-17), $0.46 (2021-10-14). The 2019
   expectations (revenue 5-7%) and the MUFG Union Bank agreement (2021-09-21) are quoted, no input. CRYPTO on the watch list from 2020-10-21, EV out of scope. Details: "USB 2018-2021".
+  2022-2026 (2022-01-07 to 2026-12-18, 259 dates, none refused; `gen_usb_2226.py`): CHEAP 125, RICH 93, FAIR 41; the last date is FAIR, WATCHLIST. FY2022 $4.45, FY2023 $4.31 and FY2024 $3.98 are
+  the company's figures without notable items (GAAP would move 51 classes); FY2021 and FY2025 GAAP. The release slides guide total revenue in numbers, the first of the series (`guides`): the next quarter
+  from 2022-07-15 to 2023-10-18, the year from 2025-01-16; components (2024) set no input. MUFG Union Bank (closed 2022-12-01) lifts BASE to +31%/yr in early 2023; BTIG is in from Q2 2026. BEAR is 2019 to
+  2020 throughout. Dividend $0.48 (2022-10-14), $0.49 (2024-01-17), $0.50 (2024-09-12), $0.52 (2025-10-16), $0.54 (2026-10-15). GENAI and GLP1 out of scope, CRYPTO on the watch list. Details: "USB 2022-2026".
 <!-- USB notes end -->
 <!-- FNMA notes start -->
   FNMA (Fannie Mae, Federal National Mortgage Association, NYSE: FNM on these dates, CIK 310522), the hundred-and-eighty-seventh ticker, sits in `staging/retrospective/FNMA` (2008-01-04 to 2021-12-31,
