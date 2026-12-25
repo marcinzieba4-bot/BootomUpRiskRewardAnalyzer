@@ -122491,7 +122491,9 @@ Checks (before any outcome):
   `selftext.py`: 54 misses in 1,074 tokens, read: sums of printed figures, figures of the earlier downloads, "Classifieds" and the theme's own name.
 - **Controls:** 103, none changes an earlier date; 98 change dates from publication on, 5 are inert (each Q4 release's full-year revenue, replaced by the 10-K before the first weekly date).
 - **Found by eye and fixed before the first commit:** a notice of February 2026 that spoke of ranges "to April", and the PayPal comment above.
-- **Firewall:** FIREWALL_RESULT
+- **Firewall** (after the build and this section were committed, before any outcome): 0 files changed and no planted text at all 39 cutoffs above (731 to 990 dates each), on the first run, one cutoff at a time in each of four
+  checkout copies, the price cache unchanged. Its EBAY block now also plants later GENAI and GLP1 readings. Positive controls in memory: a print and guide planted at 2023-09-06 reach 2023-09-08 and leave 2023-09-01 byte-identical; the same pair
+  citing a later source stops the builder.
 
 | Dates | Latest print | EPS | Price | P/E (percentile) | Median | EPP floor | BASE a year | Classes |
 |---|---|---|---|---|---|---|---|---|
