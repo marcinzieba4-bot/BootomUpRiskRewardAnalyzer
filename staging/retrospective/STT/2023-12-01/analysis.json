@@ -1,0 +1,309 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "STT",
+ "company": "State Street Corporation",
+ "as_of": "2023-12-01",
+ "price_date": "2023-12-01",
+ "price": 73.92,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, assets under custody, expense, servicing fee and pre-tax margin signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'... We provide a broad range of financial products and services to institutional investors worldwide, with $36.74 trillion of AUC/A and $3.48 trillion of AUM as of December 31, 2022.' 'A 10% increase or decrease in worldwide equity valuations, on a weighted average basis, over the relevant periods for which our management fees are calculated, would result in a corresponding change in our total management fee revenues, on average and over multiple quarters, of approximately 5% ...' 'We operate in a highly competitive environment in all areas of our business globally.' (FY2022 10-K, business description and MD&A): DURABLE, risk 2: the 10-K ties results to markets and names a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); the themes live on these dates are read on its filings (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2022 10-K does not name the cloud; ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the FY2022 10-K names no electronic commerce, and no retailer among the company's risks: its business serves institutional investors; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2022 10-K names neither streaming nor television; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the FY2022 10-K names climate change as weather and rules that could reach the company and its clients ('Climate change may increase the frequency and severity of major weather events and the ongoing transition to a low carbon economy may drive regulatory and business model change'), not as a risk to energy reserves; EV, live from 2020-01-01, is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the FY2022 10-K names no electric vehicle; GENAI, live from 2022-11-30, is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': the scope names no custodian; the FY2022 10-K names artificial intelligence only as models the company runs itself ('We also use artificial intelligence and machine learning models to automate or enhance certain business processes.'); GLP1, live from 2023-08-08, is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': the FY2022 10-K names no such drug and no client industry that depends on one; CRYPTO, live from 2020-10-21, is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', which names banks, so the 10-K's words on distributed ledgers put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for State Street)",
+  "theme_watch": [
+   {
+    "theme": "CRYPTO",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: State Street's own FY2022 10-K says 'financial institutions are investing significantly in evaluating new technologies, such as distributed ledger technology (“Blockchain\"), and developing potentially industry-changing products, services and standards.' The stock trades at 10.0x FY23E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market pricing a custodian's disintermediation for State Street specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'... We provide a broad range of financial products and services to institutional investors worldwide, with $36.74 trillion of AUC/A and $3.48 trillion of AUM as of December 31, 2022.' 'A 10% increase or decrease in worldwide equity valuations, on a weighted average basis, over the relevant periods for which our management fees are calculated, would result in a corresponding change in our total management fee revenues, on average and over multiple quarters, of approximately 5% ...' 'We operate in a highly competitive environment in all areas of our business globally.' (FY2022 10-K, business description and MD&A): DURABLE, risk 2: the 10-K ties results to markets and names a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); the themes live on these dates are read on its filings (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2022 10-K does not name the cloud; ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the FY2022 10-K names no electronic commerce, and no retailer among the company's risks: its business serves institutional investors; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2022 10-K names neither streaming nor television; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the FY2022 10-K names climate change as weather and rules that could reach the company and its clients ('Climate change may increase the frequency and severity of major weather events and the ongoing transition to a low carbon economy may drive regulatory and business model change'), not as a risk to energy reserves; EV, live from 2020-01-01, is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the FY2022 10-K names no electric vehicle; GENAI, live from 2022-11-30, is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': the scope names no custodian; the FY2022 10-K names artificial intelligence only as models the company runs itself ('We also use artificial intelligence and machine learning models to automate or enhance certain business processes.'); GLP1, live from 2023-08-08, is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': the FY2022 10-K names no such drug and no client industry that depends on one; CRYPTO, live from 2020-10-21, is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', which names banks, so the 10-K's words on distributed ledgers put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for State Street). durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.51x; +11% to EPP floor; model-vs-market gap -0.56; conservative 2yr +28%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.51,
+  "ratio_b_fmt": "0.51x",
+  "epp": 66.69,
+  "epp_gap_pct": 10.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.65,
+  "sca": 0.133,
+  "adj_composite": 1.782,
+  "market_composite": 2.34,
+  "adj_gap": -0.56,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 28.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.43,
+    "pe": 9.1,
+    "price": 49.41,
+    "desc": "EPS -14.4%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.44,
+    "pe": 12.0,
+    "price": 77.28,
+    "desc": "EPS -6.8%/yr (Q3 2023 revenue growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 8.31,
+    "pe": 14.7,
+    "price": 122.16,
+    "desc": "EPS +5.9%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.77,
+    "pe": 16.3,
+    "price": 175.55,
+    "desc": "EPS +20.6%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.51,
+   "epp_gap_pct": 10.8,
+   "adj_gap": -0.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.31,
+   "epp_gap_pct": 10.8,
+   "adj_gap": -0.2,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 10.8,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 28.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.44,
+   "epp_gap_pct": 10.8,
+   "adj_gap": -0.5,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.58,
+   "epp_gap_pct": 10.8,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.51,
+   "epp_gap_pct": 10.8,
+   "adj_gap": -0.26,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.51,
+   "epp_gap_pct": -16.9,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.51,
+   "epp_gap_pct": 10.8,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "STT (retrospective, 2023-12-01) ◉ BUY — Ratio B 0.51x (33.2% downside to Bear $49.41 / +65.3% upside to Bull $122.16) | Adj composite 1.78 vs market 2.34: gap -0.56 [OVERVALUED] | +11% above the EPP floor $66.69 (9x FY23E $7.41) | Conservative 2-yr case: +28.0% total (+14.0%/yr) | At 10.0x FY23E the 15% hurdle price $97.76 sits between the BASE and BULL cases; revenue -9.1% YoY in Q3 2023, forward revenues -9.1% (Q3 2023 revenue growth (no Q4 2023 guide)); crypto is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "STT156",
+   "published": "2023-02-16",
+   "filed": "accepted 2023-02-16 08:09 ET (before the open)",
+   "title": "State Street Corporation FY2022 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375123000489/stt-20221231.htm",
+   "supports": "the statement of income (2020-2022): the FY22 history vintage; the risk factors, the listing"
+  },
+  {
+   "id": "STT93",
+   "published": "2016-02-19",
+   "filed": "accepted 2016-02-19 08:16 ET (before the open)",
+   "title": "State Street Corporation FY2015 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375116000446/stt-20151231_10k.htm",
+   "supports": "the statement of income (2013-2015) and the selected data (2011-2015), revised: the FY15 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT102",
+   "published": "2017-02-17",
+   "filed": "accepted 2017-02-16 17:33 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2016 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375117000249/stt-20161231_10k.htm",
+   "supports": "the statement of income (2014-2016): the FY16 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT110",
+   "published": "2018-02-26",
+   "filed": "accepted 2018-02-26 08:24 ET (before the open)",
+   "title": "State Street Corporation FY2017 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375118000308/stt-20171231_10k.htm",
+   "supports": "the statement of income (2015-2017): the FY17 history vintage; the risk factors, the listing"
+  },
+  {
+   "id": "STT119",
+   "published": "2019-01-18",
+   "filed": "accepted 2019-01-18 10:04 ET (during market hours)",
+   "title": "State Street Corporation Q4 2018 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375119000005/exhibit991-4q18earningspre.htm",
+   "supports": "Q4 2018 statement of income, assets under custody, diluted EPS; FY2018 actuals at GAAP and excluding notable items; FY2017 excluding notable items"
+  },
+  {
+   "id": "STT123",
+   "published": "2019-05-02",
+   "filed": "accepted 2019-05-02 10:47 ET (during market hours)",
+   "title": "State Street Corporation 8-K of 2019-05-02 (exhibits 99.1 and 99.2): the FY2018 10-K's financial statements after a change in accounting",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375119000390/exhibit9922018form10-kitem.htm",
+   "supports": "the revised statement of income (2016-2018), selected data (2014-2018) and quarters"
+  },
+  {
+   "id": "STT128",
+   "published": "2020-01-17",
+   "filed": "accepted 2020-01-17 07:26 ET (before the open)",
+   "title": "State Street Corporation Q4 2019 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375120000006/exhibit991-4q19earning.htm",
+   "supports": "Q4 2019 statement of income, assets under custody, diluted EPS; FY2019 actuals at GAAP and excluding notable items; the 2020 outlook"
+  },
+  {
+   "id": "STT131",
+   "published": "2020-02-21",
+   "filed": "accepted 2020-02-20 17:13 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2019 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375120000684/stt-2019123110xk.htm",
+   "supports": "the statement of income (2017-2019): the FY19 history vintage; the risk factors, the listing"
+  },
+  {
+   "id": "STT137",
+   "published": "2021-01-19",
+   "filed": "accepted 2021-01-19 07:27 ET (before the open)",
+   "title": "State Street Corporation Q4 2020 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375121000015/exhibit991-4q20earningspre.htm",
+   "supports": "Q4 2020 statement of income, assets under custody, diluted EPS; FY2020 actuals at GAAP and excluding notable items; the 2021 outlook"
+  },
+  {
+   "id": "STT138",
+   "published": "2021-02-19",
+   "filed": "accepted 2021-02-19 07:09 ET (before the open)",
+   "title": "State Street Corporation FY2020 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375121000476/stt-20201231.htm",
+   "supports": "the statement of income (2018-2020): the FY20 history vintage; the risk factors, the listing"
+  },
+  {
+   "id": "STT145",
+   "published": "2022-01-19",
+   "filed": "accepted 2022-01-19 07:27 ET (before the open)",
+   "title": "State Street Corporation Q4 2021 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375122000013/exhibit991-4q21earningspre.htm",
+   "supports": "Q4 2021 statement of income, assets under custody, diluted EPS; FY2021 actuals at GAAP and excluding notable items; the 2022 outlook"
+  },
+  {
+   "id": "STT146",
+   "published": "2022-02-18",
+   "filed": "accepted 2022-02-17 16:38 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2021 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375122000424/stt-20211231.htm",
+   "supports": "the statement of income (2019-2021): the FY21 history vintage; the risk factors, the listing"
+  },
+  {
+   "id": "STT155",
+   "published": "2023-01-20",
+   "filed": "accepted 2023-01-20 07:32 ET (before the open)",
+   "title": "State Street Corporation Q4 2022 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375123000016/exhibit991-4q22earningspre.htm",
+   "supports": "Q4 2022 statement of income, assets under custody, diluted EPS; FY2022 actuals at GAAP and excluding notable items; the 2023 outlook; a share purchase programme"
+  },
+  {
+   "id": "STT157",
+   "published": "2023-04-17",
+   "filed": "accepted 2023-04-17 07:36 ET (before the open)",
+   "title": "State Street Corporation Q1 2023 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375123000550/exhibit991-1q23earningspre.htm",
+   "supports": "Q1 2023 statement of income, assets under custody, diluted EPS"
+  },
+  {
+   "id": "STT158",
+   "published": "2023-07-14",
+   "filed": "accepted 2023-07-14 07:30 ET (before the open)",
+   "title": "State Street Corporation Q2 2023 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375123000639/exhibit991-2q23earningspre.htm",
+   "supports": "Q2 2023 statement of income, assets under custody, diluted EPS"
+  },
+  {
+   "id": "STT160",
+   "published": "2023-10-18",
+   "filed": "accepted 2023-10-18 07:30 ET (before the open)",
+   "title": "State Street Corporation Q3 2023 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375123000690/exhibit991-3q23earningspre.htm",
+   "supports": "Q3 2023 statement of income, assets under custody, diluted EPS; the loss on securities sold"
+  },
+  {
+   "id": "STT159",
+   "published": "2023-07-28",
+   "filed": "accepted 2023-07-28 07:34 ET (before the open)",
+   "title": "State Street Corporation Q2 2023 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375123000642/stt-20230630.htm",
+   "supports": "the dividend of $.69 declared"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-12-01",
+   "title": "Yahoo Finance daily prices, State Street Corporation common stock (NYSE: STT) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/STT/history",
+   "supports": "close $73.92 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2013-12-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

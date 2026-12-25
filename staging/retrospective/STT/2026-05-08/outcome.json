@@ -1,0 +1,30 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "STT",
+ "as_of": "2026-05-08",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (STT, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-11-06",
+   "price": 165.56,
+   "dividends": 1.76,
+   "total_return_pct": 11.9,
+   "benchmark_total_return_pct": 0.2,
+   "excess_pct": 11.7,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-09-04",
+   "price": 194.26
+  },
+  "low": {
+   "date": "2026-12-15",
+   "price": 149.22
+  },
+  "max_drawdown_pct": -23.2,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}

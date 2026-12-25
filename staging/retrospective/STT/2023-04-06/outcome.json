@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "STT",
+ "as_of": "2023-04-06",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (STT, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2023-10-06",
+   "price": 65.17,
+   "dividends": 1.32,
+   "total_return_pct": -12.7,
+   "benchmark_total_return_pct": 5.8,
+   "excess_pct": -18.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2024-04-05",
+   "price": 75.8,
+   "dividends": 2.7,
+   "total_return_pct": 3.1,
+   "benchmark_total_return_pct": 28.3,
+   "excess_pct": -25.3,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2025-04-04",
+   "price": 76.25,
+   "dividends": 5.67,
+   "total_return_pct": 7.6,
+   "benchmark_total_return_pct": 26.9,
+   "excess_pct": -19.3,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2026-04-06",
+   "price": 130.2,
+   "dividends": 8.95,
+   "total_return_pct": 82.7,
+   "benchmark_total_return_pct": 66.2,
+   "excess_pct": 16.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2025-01-30",
+   "price": 102.23
+  },
+  "low": {
+   "date": "2023-10-27",
+   "price": 62.93
+  },
+  "max_drawdown_pct": -25.4,
+  "return_to_avg_price_m12_m24_pct": 14.1
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ }
+}

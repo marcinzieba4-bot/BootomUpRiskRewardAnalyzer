@@ -6767,6 +6767,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $7.22 (later $7.21), $6.17, $6.70. The Q1 2019 release and the 8-K of 2019-05-02 are vintages of a change in accounting that revises 2014-2018 (`notices_from`); Q4 2019 is restated on 2020-02-21. No goal in numbers: component outlooks and
   medium-term targets are text. The software company of 2018 is in growth as published (3 classes); the deal of 2021-09-07 is text. Dividend $0.47, $0.52, $0.57. EV out of scope, CRYPTO on the watch list. CHEAP 95, RICH 83, FAIR 31; GAAP moves
   52 classes, the targets as goals 60, a five-year window 55. The next range starts on 2022-01-03: test FY2021, look for the 2021 deal's fate, read GENAI and GLP1.
+  2022-2026 (259 dates from 2022-01-07 to 2026-12-18, none refused; `gen_stt_2022.py`, `sens_stt_2022.py`): EPS excluding notable items every year: $7.44, $7.41, $7.66, $8.67, $10.30 (GAAP $7.19, $7.19, $5.58, $8.21, $9.40), each item a one-off by the
+  section's rules; repositioning in six years of eight stays read as restructuring. The slides of 2022-03-09 move servicing fees of 2020-2021 (a vintage, no class). No goal in numbers: component outlooks and medium-term targets are text. The 2021 deal
+  ended on 2022-11-30. Dividend $0.63, $0.69, $0.76, $0.84, $0.92, from the filing that declares it. GENAI and GLP1 out of scope, CRYPTO on the watch list. Q3 2023's loss on securities distorts growth twice (22 classes). CHEAP 124, RICH 121 (all of
+  2026), FAIR 14; last date RICH, AVOID at 15.0x. GAAP moves 60 classes, a five-year window 104, the outlooks as goals 45. The series is complete; the section across all years closes FINDINGS.md.
 <!-- STT notes end -->
 <!-- TJX notes start -->
   TJX (The TJX Companies, Inc., NYSE: TJX, CIK 109198), the two-hundred-and-second ticker, sits in `staging/retrospective/TJX` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on the HD

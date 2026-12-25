@@ -57,6 +57,14 @@ theme it has no reading for, and any event, listing, company name, split or dist
   - EV is read on the 10-K in force ('theme_text'); CRYPTO, live from 2020-10-21, names banks in its scope, and the 10-Ks name distributed ledger
     technology ('crypto_quote'), so it goes on the watch list with no market read (the JPM and USB encoding).
 
+2022-2026 (decided before any of those models was built; retro/README.md, "STT 2022-2026"):
+  - FY2021-FY2025 are the company's own EPS excluding notable items, each year's items tested as one-offs on its own Q4 release;
+  - from the FY2021 10-K on there are no five-year data: each 10-K gives three years, the older ones keep the latest filing that prints them;
+  - a change of presentation moves servicing fees of 2020 and 2021: the slides of 2022-03-09, which print both years again, are a vintage of their
+    own day ('notices_from') and restate Q4 2021's servicing fees; no total moves;
+  - a dividend named as a plan "subject to approval by the Board" is not yet a rate: the 10-Q that declares it is;
+  - no goal for total revenue or EPS of a current year: the two fallbacks stand. GENAI and GLP1 are read on the 10-K in force ('theme_text').
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings print, where it is the
 first trading day after it. Every release came before the open: of a Tuesday or a Wednesday, and
 of a Friday on 2013-01-18, 2013-04-19 and 2013-07-19 and on seven dates of 2014 and 2015, which meet their own day's close (the ACN Good Friday

@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  STT  ·  State Street Corporation  ·  $77.32  ·  RETROSPECTIVE as of 2024-03-28
+  Signal: ◉ BUY   Ratio B: 0.57x   Adj gap: -0.58  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2024-03-28; latest print Q4 2023 (Jan 19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Servicing fees                $  4.75  $ 4.75  $ 4.89    +0.00    +0.14
+    -3.2% revenue in FY23
+  Net interest income           $  2.66  $ 2.66  $ 2.74    +0.00    +0.08
+    +8.5% revenue in FY23
+  Management fees               $  1.81  $ 1.81  $ 1.86    +0.00    +0.05
+    -3.2% revenue in FY23
+  Foreign exchange trading ser  $  1.22  $ 1.22  $ 1.26    +0.00    +0.04
+    -8.1% revenue in FY23
+  Software and processing fees  $  0.67  $ 0.67  $ 0.69    +0.00    +0.02
+    -11.3% revenue in FY23
+  Securities finance            $  0.41  $ 0.41  $ 0.42    +0.00    +0.01
+    +2.4% revenue in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 11.52  $11.52  $11.86    +0.00    +0.34
+  FY2024E = FY23 $11.945B × (1 − 3.5%: Q4 2023's revenue growth, applied to the last year's revenue); split pro rata to FY23 revenue by component (FY23 growth)
+  Q4 2023 (Jan 19): revenue $3.043B -3.5% YoY (+13.1% QoQ); assets under custody $30.6 trillion +12.4%; total expenses +25.1%;
+  servicing fees +0.7%; pre-tax margin 6.61% (-2157.2bp); EPS $0.55 vs $1.91
+  Revenue: total revenue $3,043M vs $3,155M a year earlier, $2,691M the quarter before; assets under custody $30.61 trillion vs $27.24 trillion a year earlier; assets under management $4.13 trillion; servicing fees $1,212M vs $1,203M, management fees $479M vs $457M; diluted EPS from continuing operations $0.55 vs $1.91, GAAP; diluted shares 310M; total expenses $2,822M vs $2,256M; as published, the special assessment and repositioning costs in ('FDIC special assessment of $387 million, reflected in Other expenses' 'Net repositioning charges of $203 million'); the company's EPS excluding notable items is $2.04; 'the FDIC adopted a final rule on November 16, 2023 to implement a special assessment to recover the cost associated with protecting' (FY2023 10-K)
+  Q1 2024: no revenue, EPS or margin guide for the quarter and no usable goal for 2024 in numbers in any filing; FY23's EPS stands (the rollover rule) and Q4 2023's revenue growth stands in (the UNP rule); its outlook: 'Deliver full-year fee revenue growth of ~3-4%': components of revenue, no goal for the total, so no guide is derived (conference slides)
+
+  FY2024E EPS check:  $11.520B × 19.4% pre-tax × (1−16.1%) ÷ 0.310B  =  $6.04  (GAAP margin; FY2024E: no usable EPS goal in numbers, so FY23's $7.66 stands (the rollover rule))
+  FY2026E BEAR check: $11.520B × 19.4% ÷ 0.291B  =  $6.44  (scenario $5.61)
+  FY2026E BULL check: $11.860B × 19.8% ÷ 0.291B  =  $6.77  (scenario $8.62)
+  Every 1pp of pre-tax margin ≈ $0.312 EPS ≈ $3.68/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         -4.0%     ≥5.0%    ≥13.0%    ≥25.0%     -3.5%  ⚠ BEAR  █░░░
+  Assets under custody growth           -13.0%    ≥-1.0%    ≥12.0%    ≥52.0%    +12.4%  ▲ BULL  ███░
+  Expense growth less revenue          +40.0pp   ≤20.0pp   ≤-1.0pp  ≤-17.0pp   +28.6pp  ⚠ BEAR  █░░░
+  Servicing fees growth                  -1.0%     ≥7.0%    ≥15.0%    ≥27.0%     +0.7%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -2420.0bp  ≥-1190.0bp   ≥50.0bp  ≥1110.0bp  -2157.2bp  ⚠ BEAR  █░░░
+  Crypto: disintermediation of custody and servicing    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.55 / 4.00
+  Market composite:   2.29 / 4.00  (back-solved from $77.32 + 15% hurdle)
+  SCA adjustment:    +0.16  ·  EPP-distance adj +0.00  →  Adj composite 1.71  →  Gap -0.58  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenue -1.7%; Q4 servicing fees +0.7%, assets under management $4.13T  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.1x FY24E vs a 11.8x 10-yr median (28th percentile of its own range)  (+0.37 × 25%  =  +0.092)
+    -  Growth vs own history: Q4 2023 revenue growth (no Q1 2024 guide) -3.5% vs a -0.5% 9-yr median  (-0.30 × 20%  =  -0.060)
+    +  Tier 1 capital ratio 13.4% at December 31, 2023, dividend $2.76 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -3.5%     -4.0%   -0.5%  Markets, spreads and fee revenue fall
+  Assets under custody growth           +12.4%    -13.0%  -25.4%  Client assets shrink with markets and…
+  Expense growth less revenue          +28.6pp   +40.0pp  +11.4pp  Expenses do not fall with revenue
+  Servicing fees growth                  +0.7%     -1.0%   -1.7%  Servicing fees fall with volumes and …
+  Pre-tax margin change               -2157.2bp  -2420.0bp  -262.8bp  Expenses and one-off charges outrun r…
+  Crypto: disintermediation of custody and servicing    +2.0/4    +1.0/4  -1.0/4  Assets move to distributed ledgers th…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$64.44  (model)  /  $50.49 (defined)
+  Bear probability (proxy model):  48.9%
+
+  KEY TRIGGER: revenue went from -9.1% (Q3 2023) to -3.5% YoY (Q4 2023), +13.1% on the quarter before;
+  the bear case needs assets under custody (+12.4% YoY now) shrinking further
+  and servicing fees (+0.7% YoY) falling with them. A market downturn shows up in client assets and asset-based fees first;
+  the bear needs it in net interest income and the securities book as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.66  (FY2024E: no usable EPS goal in numbers, so FY23's $7.66 stands (the rollover rule))
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2014 14.0x, 2015 14.5x, 2016 10.2x, 2017 12.1x, 2018 8.3x, 2019 7.9x, 2020 6.4x, 2021 9.4x, 2022 8.1x, 2023 8.2x, 2024 9.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $68.94/share
+  Current $77.32 vs Updated EPP $68.94:  +12%  moderate distance to floor
+  Bear $50.49 vs Updated EPP $68.94:  -27%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 5.0       +8.5   BASE floor (vs -4 now)
+  Assets under custody growth                   -1.0      -13.4   BASE floor (vs +12 now)
+  Expense growth less revenue                   20.0       -8.6   BASE floor (vs +29 now)
+  Servicing fees growth                          7.0       +6.3   BASE floor (vs +1 now)
+  Pre-tax margin change                      -1190.0     +967.2   BASE floor (vs -2157 now)
+  Crypto: disintermediation of custody and servicing             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.66 × (1+0.0%)² = $7.66
+  At 11x P/E (conservative):  $84.26/share
+  + Cumul. dividends (2yr):  +$5.69/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $84.26  (▲6.94 from $77.32)
+  Conservative total return:  +16% over 2yr  = +8%/yr
+
+  At 10.1x the multiple is already near its 11x median, so the conservative
+  case is a growth question: breakeven at 11x needs FY2026E EPS of $6.51,
+  i.e. -7.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $62.78  –  $81.37  (at 78th pct of range)
+  Annual dividend:      $2.76/share  (yield 3.6%)
+  Realized vol:         27% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.01
+  1-sigma range (1yr):  $56.37  –  $98.27  ($77.32 ± 27%)
+  2-sigma range (1yr):  $35.41  –  $119.23
+  ────────────────────────────────────────────────────────────
+  Bear $50.49 requires:  ~1.3σ price move  (within normal vol range)
+  A custody bank whose earnings follow markets and client assets: the stock is +23% off its October
+  low (52 weeks) while revenue went from -9.1% (Q3 2023) to -3.5% YoY (Q4 2023), +13.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        5.61    9.0x  $  50.49    48.9%     13.1%   +35.8pp  EPS -14.4%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        7.61   11.8x  $  89.80    38.1%     45.8%    -7.7pp  EPS -0.3%/yr (Q4 2023 revenue growth + margin + buyback); P/E at its 10-yr median
+  BULL        8.62   14.4x  $ 124.13    10.9%     34.5%   -23.6pp  EPS +6.1%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.13   16.1x  $ 179.19     2.1%      6.5%    -4.5pp  EPS +20.6%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $76.16  /  Market EV: $102.32  /  Current: $77.32
+  Conservative EV (2yr, ④): $84.26 + $5.69 divs = $89.95 total value
+  Downside (→ Bear $50.49): 34.7%   Upside (→ Bull $124.13): 60.5%   Ratio B 0.57x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $77.32 the market needs $102.26 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.29 against a model
+  read of 1.71: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.57x     +12%    -0.58  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.35x     +12%    -0.12  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.17x     +12%    -1.08  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.50x     +12%    -0.50  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.66x     +12%    -0.65  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.57x     +12%    -0.28  MODESTLY OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.57x     -16%    -0.38  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.57x     +12%    -0.35  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2024 print (the quarter ends in March) — revenue against the Q4 2023 revenue growth (no Q1 2024 guide): -3.5% YoY
+  (2) Client assets — $30.6 trillion under custody at the end of Q4 2023 (+12.4% YoY): asset-based fees follow them
+  (3) A 2024 goal in numbers for total revenue or EPS: none is public (the company reports at GAAP and prints a year's EPS excluding notable items once the year is over); FY23's EPS of $7.66 stands in
+  (4) Servicing fees — +0.7% in Q4 2023 against revenue -3.5%: lost clients or repricing would show here first
+  (5) Capital at 10x — dividend $0.69 a quarter (Q2 2023 10-Q: 'In July 2023, we declared third quarter common stock dividends of $0.69 per share'); tier 1 capital ratio 13.4% at December 31, 2023; 'it will redeem (i) all 7,500 of its outstanding shares of non-cumulative perpetual preferred stock, Series D' 'all 2,500 of its remaining outstanding shares of non-cumulative perpetual preferred stock, Series F' (8-K, 2024-02-09)
+  ◉ BUY  |  EPP floor $68.94  |  ADD below ~$76.33  |  TRIM above $124.13
+════════════════════════════════════════════════════════════════════════
+

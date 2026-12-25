@@ -371,3 +371,175 @@ horizons. Tables: `retro/generators/stt/findings_tables.py 2018,2019,2020,2021`.
 **What could be used from this, once tested elsewhere:** buy under the floor and under about 9x earnings, stand aside above 13x or 20% over the floor, and treat a RICH class with a BUY tier as no signal. The first CHEAP reading in a falling
 market was several months early, so buying in steps rather than at once is worth testing (it was not tested here). These are one stock's results over two years with overlapping windows, and most good dates fall in two episodes
 (May to November 2019, March and April 2020), so they are weak evidence. The class also rests on the choice of EPS: at GAAP 52 dates read differently.
+
+# 2022-2026 (259 dates)
+
+Added on 2026-12-25 with the same rules, after the range's build, validation outputs, README section and firewall result were committed and pushed (66e46ece9, b0747203f, a79a6691e). Only completed closes are used, the last
+of 2026-12-24. **155 dates have a two-year result** (to 2024-12-20) and 103 a three-year one; 52 have only one year (to 2025-12-19) and 52 have none. Tables: `retro/generators/stt/findings_tables.py 2022,2023,2024`.
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2022-01-07 to 2022-01-14) | 2 | -18.1% | -21.4% to -18.1% | 0 | 0 | -27.2% | 2 |
+| class FAIR, legacy tier WATCHLIST (2022-01-20 to 2022-01-28) | 2 | -14.1% | -14.4% to -14.1% | 0 | 0 | -21.5% | 0 |
+| class RICH, legacy tier WATCHLIST (2022-02-04 to 2022-02-11) | 2 | -20.6% | -21.5% to -20.6% | 0 | 0 | -26.0% | 2 |
+| class FAIR, legacy tier ACCUMULATE (2022-02-18 to 2022-03-25) | 4 | -11.4% | -17.0% to -10.9% | 0 | 0 | -19.6% | 0 |
+| class CHEAP, legacy tier BUY (2022-03-04 to 2022-11-18) | 34 | +24.4% | -4.4% to +57.7% | 7 | 0 | +6.2% | 7 |
+| class RICH, legacy tier BUY (2022-08-12 to 2022-12-30) | 8 | +33.1% | +10.5% to +36.7% | 6 | 0 | +3.0% | 2 |
+| FY21E $6.7 (2022-01-07 to 2022-01-14) | 2 | -18.1% | -21.4% to -18.1% | 0 | 0 | -27.2% | 2 |
+| FY22E $7.44 (2022-01-20 to 2022-12-30) | 50 | +22.0% | -21.5% to +57.7% | 13 | 0 | +3.1% | 11 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-14) | 2 | -18.1% | -21.4% to -18.1% | 0 | 0 | -27.2% | 2 |
+| latest print Q4 2021 (2022-01-20 to 2022-04-08) | 12 | -11.4% | -21.5% to -1.8% | 0 | 0 | -19.6% | 2 |
+| latest print Q1 2022 (2022-04-14 to 2022-07-08) | 13 | +17.9% | +6.8% to +24.8% | 0 | 0 | +6.7% | 0 |
+| latest print Q2 2022 (2022-07-15 to 2022-10-14) | 14 | +30.0% | +10.5% to +57.7% | 5 | 0 | +6.5% | 6 |
+| latest print Q3 2022 (2022-10-19 to 2022-12-30) | 11 | +33.1% | +25.9% to +50.0% | 8 | 0 | +3.3% | 3 |
+
+3-year: 32 of 52 cleared the hurdle, 21 beat SPY; -0.8% to +103.4%. 1-year total returns: -18.3% to +23.4%. 2-year return less SPY: -38.2 to -8.0 points.
+Deepest fall inside the two years: -42.3% to -33.1%.
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2023-01-06 to 2023-12-29) | 7 | +73.8% | +20.5% to +77.3% | 5 | 5 | +35.1% | 2 |
+| class CHEAP, legacy tier ACCUMULATE (2023-01-20 to 2023-01-20) | 1 | +22.4% | +22.4% to +22.4% | 0 | 0 | -2.1% | 0 |
+| class RICH, legacy tier WATCHLIST (2023-01-27 to 2023-03-03) | 5 | +13.8% | +11.9% to +16.6% | 0 | 0 | -8.3% | 5 |
+| class FAIR, legacy tier ACCUMULATE (2023-02-24 to 2023-02-24) | 1 | +19.4% | +19.4% to +19.4% | 0 | 0 | -2.4% | 0 |
+| class CHEAP, legacy tier BUY (2023-03-10 to 2023-11-24) | 38 | +58.0% | +7.6% to +95.4% | 31 | 28 | +31.3% | 31 |
+| FY22E $7.44 (2023-01-06 to 2023-01-13) | 2 | +28.9% | +20.5% to +28.9% | 0 | 0 | +1.4% | 2 |
+| FY23E $7.41 (2023-01-20 to 2023-12-29) | 50 | +56.9% | +7.6% to +95.4% | 36 | 33 | +30.0% | 36 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-13) | 2 | +28.9% | +20.5% to +28.9% | 0 | 0 | +1.4% | 2 |
+| latest print Q4 2022 (2023-01-20 to 2023-04-14) | 13 | +15.6% | +7.6% to +37.3% | 1 | 0 | -2.1% | 6 |
+| latest print Q1 2023 (2023-04-18 to 2023-07-07) | 12 | +48.6% | +16.1% to +56.4% | 10 | 8 | +24.6% | 10 |
+| latest print Q2 2023 (2023-07-14 to 2023-10-13) | 14 | +72.2% | +56.9% to +88.5% | 14 | 14 | +38.2% | 14 |
+| latest print Q3 2023 (2023-10-19 to 2023-12-29) | 11 | +76.8% | +67.8% to +95.4% | 11 | 11 | +45.3% | 6 |
+
+3-year (51 dates so far): 48 cleared the hurdle, 41 beat SPY; +48.6% to +199.2%. 1-year total returns: -18.5% to +48.1%. 2-year return less SPY: -39.7 to +29.9 points.
+Deepest fall inside the two years: -33.1% to -21.4%.
+
+## 2024 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2024-01-05 to 2024-04-05) | 6 | +77.9% | +65.5% to +81.9% | 6 | 6 | +45.8% | 0 |
+| class FAIR, legacy tier BUY (2024-01-26 to 2024-01-26) | 1 | +78.0% | +78.0% to +78.0% | 1 | 1 | +42.7% | 0 |
+| class CHEAP, legacy tier BUY (2024-02-02 to 2024-11-22) | 28 | +103.4% | +66.1% to +145.2% | 28 | 28 | +61.1% | 28 |
+| class RICH, legacy tier ACCUMULATE (2024-07-17 to 2024-09-13) | 6 | +130.3% | +121.3% to +140.9% | 6 | 6 | +65.5% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2024-08-02 to 2024-12-20) | 5 | +72.5% | +60.9% to +135.5% | 5 | 5 | +59.2% | 5 |
+| class FAIR, legacy tier ACCUMULATE (2024-08-16 to 2024-08-16) | 1 | +144.1% | +144.1% to +144.1% | 1 | 1 | +69.5% | 0 |
+| class RICH, legacy tier WATCHLIST (2024-09-20 to 2024-10-11) | 4 | +112.9% | +102.1% to +113.9% | 4 | 4 | +65.9% | 0 |
+| FY23E $7.41 (2024-01-05 to 2024-01-12) | 2 | +81.9% | +77.9% to +81.9% | 2 | 2 | +38.6% | 0 |
+| FY24E $7.66 (2024-01-19 to 2024-12-20) | 49 | +103.4% | +60.9% to +145.2% | 49 | 49 | +60.7% | 33 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-12) | 2 | +81.9% | +77.9% to +81.9% | 2 | 2 | +38.6% | 0 |
+| latest print Q4 2023 (2024-01-19 to 2024-04-05) | 12 | +78.2% | +65.5% to +92.7% | 12 | 12 | +48.8% | 7 |
+| latest print Q1 2024 (2024-04-12 to 2024-07-12) | 14 | +114.2% | +92.2% to +145.2% | 14 | 14 | +62.3% | 14 |
+| latest print Q2 2024 (2024-07-17 to 2024-10-11) | 13 | +129.3% | +102.1% to +144.3% | 13 | 13 | +65.9% | 2 |
+| latest print Q3 2024 (2024-10-16 to 2024-12-20) | 10 | +81.6% | +60.9% to +93.0% | 10 | 10 | +61.1% | 10 |
+
+No three-year result yet. 1-year total returns: +4.5% to +53.8%. 2-year return less SPY: +27.8 to +105.9 points. Deepest fall inside the two years: -26.3% on every date.
+
+## 2025 and 2026 (104 dates with no two-year result yet, the last of 2024 among them)
+
+One year on, the 52 dates from 2024-12-27 to 2025-12-19 all rose and all beat SPY: 17 CHEAP dates by +38.6% at the median and 29 RICH dates by +60.7% (calendar 2025). The 51 dates of 2026 are all RICH and open. An open window is no result: the
+RICH calls of 2025 and 2026 can still be right or wrong.
+
+## What the 2022-2024 labels suggest (hypotheses only)
+
+- **CHEAP did well, RICH and FAIR did not.** After the first months of 2022 the stock rose through every window, so any call to stay out was wrong.
+
+  | Class | Dates | Median 2-yr return | Cleared the hurdle | Beat SPY | Call held |
+  |---|---|---|---|---|---|
+  | CHEAP | 106 | +57.3% | 71 | 61 | 71 |
+  | FAIR | 9 | -11.4% | 2 | 2 | 0 |
+  | RICH | 40 | +66.7% | 27 | 21 | 13 |
+
+- **RICH dates returned more than CHEAP ones at the median.** 27 of the 40 were RICH with tier BUY or ACCUMULATE: the P/E was low and the class came from slow or shrinking quarterly revenue alone. Those 27 returned +73.8% at the median
+  and 23 cleared the hurdle. The 21 RICH dates with shrinking revenue returned +65.5%. The UNP rule, which carries one quarter's growth two years forward, misread this company at its turning points.
+- **The distance to the floor ranked the dates inside 2022 (-0.79) and 2023 (-0.69), hardly in 2024 (-0.21), and not at all across the three years (+0.02):** later dates did better at any price.
+- **Three phases.** The 14 dates to 2022-04-08, at 10.8x to 15.5x, lost 13.4% at the median and none cleared. The 53 from there to 2023-04-14 gained 24.4%, 14 cleared and none beat SPY. The 64 from October 2023 on gained 88.7%, and all of them cleared the
+  hurdle and beat SPY.
+- **The loss on securities in Q3 2023 made two errors that happened to cost differently:** as a bad quarter it turned dates RICH before the best returns; as a low base a year later it turned dates CHEAP, and those held (10 of 10).
+- **The best date was 2024-06-14** ($70.91, +145.2%, 106 points ahead of SPY). The worst was 2022-02-11 ($99.17, -21.5%).
+- **BASE was the scenario nearest to what happened on 64 dates,** BULL on 41, BEAR on 27, XBULL on 23.
+
+**What could be used from this, once tested elsewhere:** when the class says RICH but the tier says BUY or ACCUMULATE at a multiple under the stock's own median, look at why. If one weak quarter is the only reason, the warning was worth little here. In
+2018-2021 the same pair had been no signal at all. These are one stock's results, with overlapping windows and one long rise, so they are weak evidence.
+
+# Across 2008-2026 (990 dates)
+
+Written on 2026-12-25 when the last range was scored. Tables: `python3 retro/tools/all_years_summary.py STT --tables`; `--check` proves they match the archive. 886 dates have a two-year result (to 2024-12-20). "The same call on every date" is the share
+that would have been right had the label been given on all 886.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 427 | 204 (48%) | 39% | +28.4% | -12.7 | 39% |
+| FAIR | 81 | 26 (32%) | 32% | +26.7% | -10.3 | 33% |
+| RICH | 378 | 268 (71%) | 60% | +5.8% | -13.6 | 26% |
+| All | 886 | 498 (56%) |  | +16.3% | -12.9 | 33% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 31.78-83.97 | 53/0/0 | -41.7% | -30.6 | 2 | 2 of 53 |
+| 2009 | 17.07-55.17 | 52/0/0 | -2.2% | -32.8 | 15 | 15 of 52 |
+| 2010 | 32.81-47.22 | 52/0/0 | +6.6% | -17.8 | 1 | 1 of 52 |
+| 2011 | 30.94-49.99 | 21/18/13 | +60.0% | +25.9 | 38 | 25 of 52 |
+| 2012 | 39.06-46.41 | 48/4/0 | +71.5% | +23.9 | 52 | 48 of 52 |
+| 2013 | 49.39-73.39 | 0/17/36 | +19.1% | -12.0 | 13 | 50 of 53 |
+| 2014 | 63.19-79.90 | 0/2/49 | -3.2% | -16.1 | 0 | 49 of 51 |
+| 2015 | 64.73-80.64 | 0/0/53 | +20.2% | -0.6 | 15 | 27 of 53 |
+| 2016 | 51.98-80.53 | 0/0/52 | +65.3% | +29.9 | 31 | 21 of 52 |
+| 2017 | 76.58-99.26 | 0/0/52 | -17.8% | -43.1 | 0 | 52 of 52 |
+| 2018 | 60.17-112.71 | 5/13/34 | -23.4% | -43.3 | 0 | 34 of 52 |
+| 2019 | 49.96-80.12 | 48/0/4 | +40.7% | -8.2 | 30 | 34 of 52 |
+| 2020 | 46.67-82.56 | 36/2/15 | +19.2% | -10.4 | 10 | 21 of 53 |
+| 2021 | 70.00-99.07 | 6/16/30 | -11.8% | -15.1 | 3 | 35 of 52 |
+| 2022 | 60.81-103.77 | 34/6/12 | +21.9% | -20.7 | 13 | 13 of 52 |
+| 2023 | 62.93-92.58 | 39/1/12 | +54.6% | +10.4 | 36 | 38 of 52 |
+| 2024 | 70.91-100.46 | 33/2/16 | +102.1% | +59.1 | 51 | 33 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 424 | +26.9% | -13.4 | 37% |
+| tier ACCUMULATE | 68 | +52.3% | +11.1 | 66% |
+| tier WATCHLIST | 117 | +25.1% | -8.8 | 38% |
+| tier AVOID | 277 | -0.7% | -16.6 | 17% |
+| price below the EPP floor | 288 | +24.4% | -14.2 | 36% |
+| price above the EPP floor | 598 | +12.8% | -12.5 | 32% |
+| CHEAP on the highest EPS of the history | 177 | +25.1% | -17.6 | 31% |
+| CHEAP on a lower EPS | 250 | +30.6% | -7.9 | 45% |
+| label holds in every robustness variant | 541 | +10.2% | -14.9 | 27% |
+| label changes in some variant | 345 | +28.7% | -7.9 | 43% |
+
+**What the whole record says**
+
+- **The calls were right on 56% of dates, but the stock lost to the index.** It returned +16.3% over two years at the median, 12.9 points behind SPY, and beat it on a third of dates. Any rule that only decides when to own State Street starts from
+  that handicap.
+- **RICH was the more useful label:** right on 71% of its dates, against 60% for the same call on every date. CHEAP: 48% against 39%. FAIR told nothing (32% against 32%).
+- **AVOID carried the RICH result.** RICH with AVOID (277 dates in nine years) returned -0.7% at the median and beat SPY on 17%. RICH with any other tier (101 dates) returned +25.9% and beat SPY on 52%.
+- **Buying cheap worked by the calendar, not by the label.** CHEAP failed in 2008-2010 (18 of 157 calls held) and held in 2012, 2019, 2023 and 2024. In 2008-2010 the floor was built on operating EPS from before the crisis, with lows of 13-19x.
+- **Price and P/E ranked the dates inside 16 of 17 years** (all but 2014), and the distance to the floor did the same. The adjusted gap managed 10 of 17, and the proxy composite pointed the wrong way in 11. For this company the growth side of the
+  model subtracted.
+
+  | P/E on the EPS in use | Dates | Years | Median 2-yr return | Cleared the hurdle | Beat SPY |
+  |---|---|---|---|---|---|
+  | under 8x | 42 | 5 | +57.2% | 81% | 57% |
+  | 8-10x | 171 | 9 | +31.0% | 48% | 36% |
+  | 10-12x | 216 | 13 | +22.5% | 43% | 44% |
+  | 12-14x | 159 | 12 | +11.9% | 43% | 39% |
+  | 14-16x | 158 | 10 | +3.6% | 21% | 28% |
+  | 16x or more | 140 | 7 | -4.4% | 1% | 6% |
+
+- **A label that holds in every robustness variant was no safer** (56% right, against 57% for labels that change).
+- **The EPS basis matters as much as any rule.** GAAP to FY2016 and the company's figure from FY2017 set the floor, the anchor and the best two-year run. In 2018-2021 and 2022-2026 GAAP would have moved 52 and 60 classes, all towards RICH.
+
+**What could be used, once tested on other custody banks and asset managers:**
+1. **Treat 16x or more as a reason to stay out:** 1 of 140 dates cleared the hurdle, in seven different years. It is the strongest line in the record.
+2. **Under 8x to 10x, buy in steps.** The odds were good, but 2008 and the autumn of 2018 show that a low multiple on last year's EPS can be months or years early.
+3. **Take RICH seriously only when the tier says AVOID.** RICH with a BUY tier was close to a coin toss.
+4. **Compare with the index first.** Even at 8-10x the stock beat SPY on only 36% of dates.
+
+**Where the last date stands (2026-12-18, $154.68):** RICH, AVOID, 15.0x the $10.30 of FY2025. In the past, 14-16x returned +3.6% over two years at the median. The EPS in use is a year old, though, and the company earned $10.17 excluding notable items in the first nine
+months of 2026. On the last four quarters ($13.15) the multiple is 11.8x, a level that did much better. The Q4 2026 release in January settles which reading applies.
+
+**Limits.** The windows overlap: 886 weekly dates hold about eight separate two-year periods of one stock. Every threshold above was read off the results it describes. None of it is an input to any model.
