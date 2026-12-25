@@ -116995,7 +116995,9 @@ close. `retro_tool run` passes on all 259; its warnings are 13 dates whose text 
 2026-11-17 replaces the 10-K of that day. `leak_scan --show 9999`: 2 hits, both read: the builder's sentence on the ten years, which the next 10-K vintage repeats word for word from facts already public; positive control 259 of 259. `forward_refs`: 3, all plans the filings of the day state (2023 as the centenary, fiscal 2027
 twice). `selftext`: 15 misses in 1,789 tokens: eight are the builder's own sums of income taxes and noncontrolling interests, seven the "Tax Act" of a note carried over from fiscal 2018, whose filing was not downloaded for this range.
 
-**Firewall:** to be run after this section is committed.
+**Firewall** (after the build and this section were committed, before any outcome; the committed files in four separate copies, one cutoff at a time in each). 28 cutoffs: 2022-01-07, every source date of the range (among them 2022-11-30, the live date of GENAI), the live date of GLP1 (2023-08-08) and 2026-12-19. At each, 0
+files changed and 0 models hold planted text (731 models before the first, 990 before the last). The plant now also holds an adjusted EPS guide and readings of GENAI and GLP1. Positive controls: a print, its guide and a vintage planted on 2024-06-11 reach 2024-06-14 and not 2024-06-07, and a print whose source is dated after AS_OF is
+refused.
 
 **Judgement calls that could carry hindsight.** The session knew that streaming turned profitable, that Hulu and the dividend came back, and roughly where the stock traded.
 - EPS as reported (112 classes at the company's figures), and the guides on the adjusted basis kept as text (128 with them). The rule dates from fiscal 2019, but it is what makes 2022 to 2025 RICH.
