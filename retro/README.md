@@ -116235,6 +116235,8 @@ Positive controls (in memory): a print planted on 2008-07-01 reaches 2008-07-03 
 restate full years for the convertible notes, which needs a decision on the basis of the history; fiscal 2010 with 53 weeks; the business lines, regrouped more than once; the seam where
 option expense starts in fiscal 2007; the themes that go live from 2012; and the new parent company of 2015, whose filings sit under another CIK (1613103).
 
+The hindsight results are in `staging/retrospective/MDT/FINDINGS.md`: hypotheses, never inputs.
+
 <!-- end of MDT -->
 
 ## CVS (CVS Caremark Corporation, later CVS Health Corporation): the hundred-and-eighty-fifth ticker, in staging
