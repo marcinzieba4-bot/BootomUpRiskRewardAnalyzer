@@ -1,0 +1,165 @@
+
+════════════════════════════════════════════════════════════════════════
+  MDT  ·  Medtronic plc  ·  $89.20  ·  RETROSPECTIVE as of 2017-06-23
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.40  [OVERVALUED]
+  Point-in-time: 23 sources, latest published 2017-06-23; latest print Q4 FY17 (released May 25, 2017 before the open (webcast 8:00 a.m. ET))
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenues, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Cardiac Rhythm            $     5.9  $   5.9  $   7.0      +0.0      +1.1
+    +4.2% revenues in FY2016
+  Coronary & Structural He  $     3.3  $   3.3  $   4.0      +0.0      +0.7
+    +1.8% revenues in FY2016
+  Aortic & Peripheral Vasc  $     1.8  $   1.8  $   2.1      +0.0      +0.3
+    +51.9% revenues in FY2016
+  Surgical Solutions        $     5.7  $   5.7  $   6.8      +0.0      +1.1
+    +307.2% revenues in FY2016
+  Patient Monitoring & Rec  $     4.6  $   4.6  $   5.5      +0.0      +0.9
+    +292.9% revenues in FY2016
+  Spine                     $     3.1  $   3.1  $   3.8      +0.0      +0.7
+    -1.6% revenues in FY2016
+  Neuromodulation           $     2.1  $   2.1  $   2.5      +0.0      +0.4
+    -2.6% revenues in FY2016
+  Surgical Technologies     $     1.9  $   1.9  $   2.3      +0.0      +0.4
+    +6.1% revenues in FY2016
+  Neurovascular             $     0.6  $   0.6  $   0.8      +0.0      +0.2
+    +344.7% revenues in FY2016
+  Diabetes                  $     2.0  $   2.0  $   2.4      +0.0      +0.4
+    +5.8% revenues in FY2016
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    31.0  $  31.0  $  37.2      +0.0      +6.2
+  FY2018E = FY17 $29.71B × (1 + 4.5%: constant-currency outlook midpoint, applied to FY17 net sales); split pro rata to FY2016 net sales by division
+  Q4 FY17 (released May 25, 2017 before the open (webcast 8:00 a.m. ET)): net sales $7.92B +4.6%; constant currency +5.1%, cardiac rhythm +3.5% as reported;
+  gross margin 69.23% (+46.0bp); EPS $0.84 vs $0.78 (+7.7%), diluted EPS as reported, charges in (the company's $1.33 also leaves out the amortization of intangible assets, which recurs)
+  Activity: Q4 FY17 constant-currency net sales +5.1%, cardiac rhythm +3.5%, net sales +4.6% as reported
+  FY18 guide (Q4 FY17 release): EPS growth of 9 to 10 percent on a basis that also leaves out amortization (not used); constant-currency revenue growth +4-5% for the full year FY18; no margin guide
+
+  FY2018E EPS check:  $31.0B × 15.5% pre-tax × (1−12.6%) ÷ 1.381B  =  $3.04  (FY2018E: no EPS guide on the basis of the history (the Q4 FY17 release's growth of 9 to 10 percent also leaves out amortization), so FY17's $2.89 stands)
+  FY2020E BEAR check: $31.0B × 15.5% ÷ 1.430B  =  $2.94  (scenario $1.15)
+  FY2020E BULL check: $37.2B × 15.9% ÷ 1.430B  =  $3.61  (scenario $3.05)
+  Every 1pp of pre-tax margin ≈ $0.20 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Constant-currency sales growth      -1.0%    ≥7.0%   ≥15.0%   ≥24.0%     +5.1%  ⚠ BEAR  █░░░
+  EPS growth (without charges)        +2.0%    ≥9.0%   ≥16.0%   ≥23.0%     +7.7%  ⚠ BEAR  █░░░
+  Sales growth                        +3.0%    ≥9.0%   ≥15.0%   ≥24.0%     +4.6%  ⚠ BEAR  █░░░
+  Gross margin chg                  -150.0bp  ≥-80.0bp  ≥-20.0bp  ≥110.0bp   +46.0bp  ▲ BULL  ███░
+  Cardiac rhythm sales growth         -8.0%    ≥2.0%   ≥12.0%   ≥23.0%     +3.5%  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $89 + 15% hurdle)
+  SCA adjustment:    -0.03  ·  EPP-distance adj -0.20  →  Adj composite 1.37  →  Gap -2.40  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 net sales +3.0%, constant currency +3.2%; Q4 FY17 constant currency +5.1%, gross margin 69.23% (+46bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 30.9x FY18E vs a 14.5x 10-yr median (94th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: full year FY18 constant-currency outlook +4-5% vs a 5.8% 10-yr median  (-0.13 × 20%  =  -0.026)
+    +  FY16 free cash flow $4.17B (operating cash flow $5.218B less capital spending $1.046B), dividend $1.72 a year, 38 million shares repurchased in fiscal 2016  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Constant-currency sales growth       +5.1%     -1.0%   -6.1%  Implant volumes and new products slow
+  EPS growth (without charges)         +7.7%     +2.0%   -5.7%  Sales slow faster than costs are cut
+  Sales growth                         +4.6%     +3.0%   -1.6%  Slower volumes and a stronger dollar
+  Gross margin chg                   +46.0bp  -150.0bp  -196.0bp  Pricing pressure and mix erode margins
+  Cardiac rhythm sales growth          +3.5%     -8.0%  -11.5%  Defibrillator demand and share slip
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers medic…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$24  (model)  /  $12 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: Constant-currency sales growth went from +5.6% (Q3 FY17) to +5.1% (Q4 FY17);
+  the bear case needs EPS (+7.7% now) and sales
+  (+4.6% now) to give way as well. Cardiac rhythm devices are the largest line of the four groups;
+  the bear needs them and the surgical, spinal and vascular lines to slow at once.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.89  (FY2018E: no EPS guide on the basis of the history (the Q4 FY17 release's growth of 9 to 10 percent also leaves out amortization), so FY17's $2.89 stands)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2007 17.4x, 2008 9.8x, 2009 8.3x, 2010 9.3x, 2011 8.8x, 2012 9.6x, 2013 11.2x, 2014 14.0x, 2015 26.0x, 2016 24.6x, 2017 24.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $32/share
+  Current $89 vs Updated EPP $32:  +181%  ⚠ far above floor — large drawdown room
+  Bear $12 vs Updated EPP $32:  -62%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Constant-currency sales growth               7.0       +1.9   BASE floor (vs +5 now)
+  EPS growth (without charges)                 9.0       +1.3   BASE floor (vs +8 now)
+  Sales growth                                 9.0       +4.4   BASE floor (vs +5 now)
+  Gross margin chg                           -80.0     -126.0   BASE floor (vs +46 now)
+  Cardiac rhythm sales growth                  2.0       -1.5   BASE floor (vs +4 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.89 × (1+0.7%)² = $2.93
+  At 14x P/E (conservative):  $41/share
+  + Cumul. dividends (2yr):  +$3.54/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $41  (▼48 from $89)
+  Conservative total return:  -50% over 2yr  = -25%/yr
+
+  0.7% EPS growth is what is left once the premium multiple (30.9x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2020E EPS of $6.12,
+  i.e. 45.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $69.35  –  $89.59  (at 98th pct of range)
+  Annual dividend:      $1.72/share  (yield 1.9%)
+  Realized vol (1yr):   17% annualized
+  Beta vs broad market: 0.77
+  1-sigma range (1yr):  $74  –  $104  ($89 ± 17%)
+  2-sigma range (1yr):  $59  –  $119
+  ────────────────────────────────────────────────────────────
+  Bear $12 requires:  ~5.2σ price move  (unusual — requires fundamental break)
+  A medical device company with a 0.8 beta: the stock is +26% off its January
+  low while Constant-currency sales growth went from +5.6% (Q3 FY17) to +5.1% (Q4 FY17).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.15  10.3x  $     12    44.8%      1.2%   +43.5pp  EPS -36.9%/yr (worst year FY07-FY17, capped at 0%); P/E to its 10th pct
+  BASE        3.05  14.5x  $     44    41.2%      4.3%   +36.9pp  EPS +2.7%/yr (FY18 cc outlook + margin + buyback); P/E at its 10-yr median
+  BULL        3.05  26.8x  $     82    11.8%     15.0%    -3.2pp  EPS +2.7%/yr (FY07-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.58  30.4x  $    109     2.2%     79.5%   -77.2pp  EPS +11.3%/yr (best 2-yr run FY07-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $36  /  Market EV: $101  /  Current: $89
+  Conservative EV (2yr, ④): $41 + $3.54 divs = $45 total value
+  Downside (→ Bear $12): 86.5%   Upside (→ Bull $82): -8.1%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $89 the market needs $118 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.37: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +181%    -2.40  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    20.05x    +181%    -2.40  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +181%    -2.40  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +181%    -2.43  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +181%    -2.56  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +181%    -2.10  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +120%    -2.40  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +181%    -2.40  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY18 print — the next read on constant-currency sales (+5.1% now) and cardiac rhythm (+3.5% now)
+  (2) Margins — gross +46.0bp in Q4 FY17: pricing, mix and currency
+  (3) A FY18 EPS guide with amortization in — none yet
+  (4) Constant-currency revenue outlook +4-5%, full year FY18 (Q4 FY17 release)
+  (5) Capital return at 31x — 38 million shares repurchased in fiscal 2016: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $32  |  ADD below ~$37  |  TRIM above $82
+════════════════════════════════════════════════════════════════════════
+

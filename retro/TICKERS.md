@@ -6272,7 +6272,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $0.12, $0.132, $0.1452 from the release that states each. CLOUD on the watch list from 2012-11-02, company-acknowledged. A later range starts with the Q1 FY14 release (February 2014), source ids from HQ73.
 <!-- HPQ notes end -->
 <!-- MDT notes start -->
-  MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 314 weekly dates 2008-01-04 to 2013-12-31, none refused). Method and checks: `retro/README.md`, "MDT".
+  MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 522 weekly dates 2008-01-04 to 2017-12-29, none refused). Method and checks: `retro/README.md`, "MDT".
   Fact sheet by `retro/generators/mdt/gen_mdt.py` (28 sources), builder and engine after SYK's. The fiscal year ends on the last Friday of April.
   EPS is the company's figure without special, restructuring, litigation and in-process research charges, fiscal 1998 to 2009; reported EPS moves no class.
   Only the release of 2009-11-24 gives an EPS range in numbers ($3.17-3.22, fiscal 2010); before it the last full year stands.
@@ -6281,7 +6281,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013 (209 dates, `gen_mdt_2010.py`, 21 more sources): the company's EPS leaves the convertible-debt interest out in every release, so the basis stays.
   An EPS range is in force on all but the 13 dates of 2011-05-25 to 08-19. The Q3 FY12 release recasts fiscal 2011 without Physio-Control: a vintage of its own day.
   191 CHEAP, 2 FAIR, 16 RICH (from 2013-09-06), BUY throughout; a five-year window moves 83 classes, a three-year window 144.
-  Next range: check whether the company's EPS starts to leave out amortization, and the new parent of 2015 (CIK 1613103).
+  2014-2017 (208 dates, `gen_mdt_2014.py`, 22 more sources; Medtronic plc, CIK 1613103, from 2015-01-27): from 2015-06-02 the company's EPS also leaves
+  out amortization, so fiscal 2015 on is EPS as reported (2.41, 2.48, 2.89) and later EPS ranges are text only. The seam sets BEAR at -36.9%.
+  RICH on all 208 (BUY 39, ACCUMULATE 6, WATCHLIST 10, AVOID 153); only every signal at XBULL moves a class (57). Next: the 2017 tax law in fiscal 2018.
   SERIES.md and FINDINGS.md are hindsight only.
 <!-- MDT notes end -->
 <!-- CVS notes start -->
