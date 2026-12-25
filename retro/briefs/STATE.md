@@ -25,7 +25,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | PNC | 2010-2013 | session_01XUZFMk9cbpLn2rLp6VvcYH | 12-25 18:17 | merged: 209 dates, CHEAP 108, RICH 84, FAIR 17 (the company's own EPS on net income kept for 2006-2010 after the servicing business moved to discontinued operations: the UNP trucking reading of JPM, BAC and USB 67 classes, all dearer; 2011 and 2012 at GAAP 62; National City in growth 15) |
 | TRV | 2010-2013 | session_01XUZFMk2SzUunpkCU1oCNb6 | 12-25 18:20 | merged: 209 dates, RICH 131, CHEAP 46, FAIR 32 (FY2011 kept with its catastrophe losses 14 classes; FY2005 excluded would move 75, FY2004 kept 69; GAAP EPS, not the operating guides 37-48) |
 | MET | 2010-2013 | session_01XUZFMhptfmYgC8vjFoMwmx | 12-25 18:20 | running |
-| BIIB | 2010-2013 | session_01XUZFMhw2WCTZ3r36SZJwcb | 12-25 18:22 | running |
+| BIIB | 2010-2013 | session_01XUZFMhw2WCTZ3r36SZJwcb | 12-25 18:22 | merged: 209 dates, RICH 151 (every date from 2011-04-15), CHEAP 55, FAIR 3; GATE.md added for the five refused 2008 dates (2004-2006 out by the one-off test, 2005 at 49.8%: keeping one or more of them moves 140-154 of 209 classes, all cheaper; EPS floors as text 27) |
 | FDX | 2010-2013 | session_01XUZFMjNv1sEZPwBry7xDJr | 12-25 18:22 | merged: 209 dates, CHEAP 97, FAIR 46, RICH 66 (EPS at the company's figures without one-offs for FY2011-13: at GAAP 5 classes, FY2008-09 at GAAP 22, every year at GAAP 53; EPS ranges without the announced items 29) |
 | APA | 2014-2017 | session_01XUZFMn1Af5FRhi1Tsi7TKr | 12-25 18:38 | running |
 | BNY | 2014-2017 | session_01XUZFMiQobfkA2WqjNCDkd7 | 12-25 18:41 | running |
