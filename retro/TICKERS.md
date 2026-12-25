@@ -6651,6 +6651,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017: 208 dates to 2017-12-29, none refused; RICH 100, CHEAP 73, FAIR 35. FY2013 is out as a loss, so FY12's $1.01 stands to 2015-02-20 (RICH on all 59 dates), then $3.20, $12.17 and $9.71: the class follows
   the anchor. The Class B Stock was bought back on 2015-01-02: EPS and every line are the whole company's from Q1 2015, with no recast. Adjusted operating income as the basis would move 197 classes, FY2012 out 95, FY2009
   kept 46. The bull multiple of 26x in 2016-2017 comes from days in 2012 and 2014 at depressed EPS. No theme in scope. Next: test 2017 for the Tax Act on its own 10-K. Details: README, "PRU 2014-2017".
+  2018-2021: 209 dates to 2021-12-31, none refused; CHEAP 106, FAIR 55, RICH 48. FY2017 stays at $17.86, because its Tax Act benefit ($2,880M) is less than the $4,983M earned without it: CHEAP on all 52 dates it anchors. FY2020 is out as a
+  loss, so FY19's $10.11 stands to the end, 24 months old: kept at about $1.07 (without the loss on the Korean sale) it would turn 40 of the last 45 classes RICH. Adjusted operating income as the basis would move 136 classes. 33 of the 34 CHEAP
+  dates of 2021 rest on BASE at +28% to +43% a year, from revenues against the quarters of the pandemic. The 2019 guide ($12.50-13.00) was read on the slide's image: its text holds only the range of an alternative scenario. No guide for 2020 or
+  2021. No theme in scope. Next: test 2021 on its own 10-K, and FY2020 again if it is restated. Details: README, "PRU 2018-2021".
 <!-- PRU notes end -->
 <!-- GD notes start -->
   GD (General Dynamics Corporation, NYSE: GD, CIK 40533), the hundred-and-ninety-seventh ticker, sits in `staging/retrospective/GD` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on

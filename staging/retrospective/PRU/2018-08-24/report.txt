@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  PRU  ·  Prudential Financial, Inc.  ·  $98.54  ·  RETROSPECTIVE as of 2018-08-24
+  Signal: ◉ BUY   Ratio B: 0.18x   Adj gap: +0.51  [UNDERVALUED]
+  Point-in-time: 16 sources, latest published 2018-08-24; latest print Q2 2018 (2018-08-06)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Premiums                      $ 34.98  $34.98  $43.60    +0.00    +8.62
+    +3.6% in FY17
+  Policy charges and fees       $  5.78  $ 5.78  $ 7.20    +0.00    +1.42
+    -10.2% in FY17
+  Net investment income         $ 17.91  $17.91  $22.33    +0.00    +4.42
+    +5.9% in FY17
+  Asset mgmt fees and other     $  5.92  $ 5.92  $ 7.37    +0.00    +1.45
+    +29.4% in FY17
+  Realized investment gains     $  0.47  $ 0.47  $ 0.59    +0.00    +0.12
+    -80.3% in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 65.06  $65.06  $81.09    +0.00   +16.03
+  FY2018E = FY17 $59.689B × (1 + 9.0%: the Q2 2018 revenue growth (no Q3 2018 guide), YoY, applied to the year (no FY18 revenue guide)); split pro rata to FY17 total revenues by line (FY17 growth)
+  Q2 2018 (2018-08-06): total revenues $14.655B +9.0% YoY (+6.5% QoQ); premiums and policy charges -1.5% (premiums alone -10.7%); investment income +0.2%;
+  benefits 106.7% of premiums and policy charges (+1464.9bp); pre-tax margin 1.71% (-281.8bp); book value per share +1.7%; EPS $0.46 vs $1.12
+  Revenue: total revenues $14,655M vs $13,441M a year earlier (+9.0%; the whole company, the 10-Q's statement of operations), realized investment gains (losses) of $685M vs $(1,092)M in; premiums and policy charges $8,918M (-1.5%), premiums alone $7,438M (-10.7%); net investment income $4,096M (+0.2%); asset management fees and other income $956M vs $1,393M; policyholders' benefits $9,512M, 106.7% of premiums and policy charges; quarter net income (loss) per diluted share of Common Stock $0.46 vs $1.12, with no discontinued operations; on the company's adjusted operating basis $3.01 vs $2.09; pre-tax income (loss) from continuing operations $250M vs $608M; 428.0M average diluted shares in the quarter; equity per diluted share $113.59 vs $111.73 a year earlier ($86.43 vs $74.34 without accumulated other comprehensive income)
+  Q3 2018: no guide of total revenues or of a margin in any filing; the latest quarter's revenue growth stands in (the UNP rule). FY18: the 8-K of 2017-12-14 guides 2018 on adjusted operating income only ('the Company will achieve Common Stock earnings per share in the range of $11.20 to $11.70 for 2018, based on after-tax adjusted operating income'), a figure without realized investment gains and losses: display only; the release of 2018-02-07 keeps no range of its own and lowers the tax rate behind it ('Prudential now expects the 2018 effective tax rate on adjusted operating income to be approximately 22%, as compared to the 26% expectation provided on December 14, 2017')
+
+  FY2018E EPS check:  $65.060B × 10.9% pre-tax × (1−-22.2%) ÷ 0.428B  =  $20.19  (FY2018E: no net income or GAAP EPS guide in any filing, FY17's $17.86 stands)
+  FY2020E BEAR check: $65.060B × 10.9% ÷ 0.429B  =  $20.12  (scenario $0.37)
+  FY2020E BULL check: $81.090B × 11.3% ÷ 0.429B  =  $26.00  (scenario $25.41)
+  Every 1pp of pre-tax margin ≈ $1.857 EPS ≈ $15.41/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and policy charges           -10.0%    ≥-2.0%     ≥5.0%    ≥14.0%     -1.5%  ◦ BASE  ██░░
+  Benefits to premiums and charges    +620.0bp  ≤240.0bp  ≤-140.0bp  ≤-260.0bp  +1464.9bp  ⚠ BEAR  █░░░
+  Net investment income growth          -13.0%    ≥-3.0%     ≥7.0%    ≥19.0%     +0.2%  ◦ BASE  ██░░
+  Book value per share growth            +1.0%     ≥4.0%     ≥6.0%     ≥9.0%     +1.7%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -350.0bp   ≥10.0bp  ≥360.0bp  ≥450.0bp  -281.8bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.50 / 4.00
+  Market composite:   1.34 / 4.00  (back-solved from $98.54 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.85  →  Gap +0.51  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 total revenues +1.5%, premiums and policy charges +1.4%, benefits 90.4% of premiums and policy charges; Q2 106.7% (+1465bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 5.5x FY18E vs a 8.3x 8.6-yr ex-FY08 ex-FY09 ex-FY13 median (2nd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q2 2018 revenue growth (no Q3 2018 guide) +9% vs a 13.9% 9-yr median  (-0.49 × 20%  =  -0.098)
+    +  Book value $113.59 a share (+1.7% YoY) at the end of Q2 2018 (FY17 $125.24), dividend $3.60 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and policy charges            -1.5%    -10.0%   -8.5%  Premiums and policy charges shrink
+  Benefits to premiums and charges    +1464.9bp  +620.0bp  -844.9bp  Benefits take more of premiums
+  Net investment income growth           +0.2%    -13.0%  -13.2%  Yields and invested assets fall
+  Book value per share growth            +1.7%     +1.0%   -0.7%  Investment marks and losses erode cap…
+  Pre-tax margin change               -281.8bp  -350.0bp  -68.2bp  Investment losses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$107.31  (model)  /  $2.18 (defined)
+  Bear probability (proxy model):  53.1%
+
+  KEY TRIGGER: revenue went from +0.6% (Q1 2018) to +9.0% YoY (Q2 2018), +6.5% on the quarter before;
+  the bear case needs benefits to take still more of premiums and charges (+1464.9bp YoY now)
+  and book value (+1.7% YoY) shrinking under losses and marks. Investment marks show up in book value before they reach earnings;
+  falling markets show up in asset-based fees and in the marks first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $17.86  (FY2018E: no net income or GAAP EPS guide in any filing, FY17's $17.86 stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2010 9.0x, 2011 6.2x, 2012 44.3x, 2014 24.3x, 2015 6.1x, 2016 6.0x, 2017 5.5x, 2018 5.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $107.16/share
+  Current $98.54 vs Updated EPP $107.16:  -8%  ✓ BELOW panic floor — deep-value zone
+  Bear $2.18 vs Updated EPP $107.16:  -98%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and policy charges                   -2.0       -0.5   BASE floor (vs -2 now)
+  Benefits to premiums and charges             240.0    -1224.9   BASE floor (vs +1465 now)
+  Net investment income growth                  -3.0       -3.2   BASE floor (vs +0 now)
+  Book value per share growth                    4.0       +2.3   BASE floor (vs +2 now)
+  Pre-tax margin change                         10.0     +291.8   BASE floor (vs -282 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $17.86 × (1+6.8%)² = $20.39
+  At 8x P/E (conservative):  $163.09/share
+  + Cumul. dividends (2yr):  +$7.42/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $163.09  (▲64.55 from $98.54)
+  Conservative total return:  +73% over 2yr  = +37%/yr
+
+  At 5.5x the multiple is already near its 8x median, so the conservative
+  case is a growth question: breakeven at 8x needs FY2020E EPS of $11.39,
+  i.e. -20.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $92.05  –  $127.14  (at 18th pct of range)
+  Annual dividend:      $3.60/share  (yield 3.7%)
+  Realized vol:         22% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.29
+  1-sigma range (1yr):  $76.47  –  $120.61  ($98.54 ± 22%)
+  2-sigma range (1yr):  $54.39  –  $142.69
+  ────────────────────────────────────────────────────────────
+  Bear $2.18 requires:  ~4.4σ price move  (unusual — requires fundamental break)
+  A life insurer whose earnings follow underwriting, investment spreads, asset-based fees and markets: the stock is +6% off its June
+  low (52 weeks) while revenue went from +0.6% (Q1 2018) to +9.0% YoY (Q2 2018), +6.5% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.37    5.9x  $   2.18    53.1%     65.9%   -12.8pp  EPS -85.7%/yr (worst year FY10-FY17 ex-FY13, capped at 0%); P/E to its 10th pct
+  BASE       21.16    8.3x  $ 175.63    35.0%     25.5%    +9.5pp  EPS +8.8%/yr (Q2 revenue YoY + margin + buyback); P/E at its 8.6-yr ex-FY08 ex-FY09 ex-FY13 median
+  BULL       25.41   25.3x  $ 642.87    10.0%      7.3%    +2.7pp  EPS +19.3%/yr (FY10-FY17 ex-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      56.59   49.3x  $2,789.89     1.9%      1.4%    +0.5pp  EPS +78.0%/yr (best 2-yr run FY10-FY17 ex-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $179.91  /  Market EV: $131.53  /  Current: $98.54
+  Conservative EV (2yr, ④): $163.09 + $7.42 divs = $170.51 total value
+  Downside (→ Bear $2.18): 97.8%   Upside (→ Bull $642.87): 552.4%   Ratio B 0.18x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $98.54 the market needs $130.32 in two years —
+  at or below the BASE case. That is a market composite of 1.34 against a model
+  read of 1.85: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.18x      -8%    +0.51  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.08x      -8%    +0.63  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.86x      -8%    +0.16  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.17x      -8%    +0.53  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.18x      -8%    +0.50  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.18x      -8%    +0.81  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.18x     -39%    +0.51  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.18x      -8%    +0.55  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2018 earnings (early November) — revenue against the Q2 2018 revenue growth (no Q3 2018 guide): +9% YoY
+  (2) Underwriting — benefits were 106.7% of premiums and policy charges in Q2 2018 (+1464.9bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY18 outlook — adjusted operating income only, where any is given: Prudential says it does not predict realized investment gains and losses, and they decide net income
+  (4) Book value — equity of $113.59 a share at the end of Q2 2018 (+1.7% YoY): investment marks reach capital here first
+  (5) Capital at 6x — dividend $3.60 a year, four times the quarterly $0.90 ('Today the Company announced the declaration of a quarterly dividend of $0.90 per share of Common Stock'); book value $113.59 a share at the end of Q2 2018; the Board 'has authorized the repurchase of up to $1.5 billion of its outstanding Common Stock during the period from January 1, 2018 through December 31, 2018.' (PR138, 2017-12-14)
+  ◉ BUY  |  EPP floor $107.16  |  ADD below ~$149.29  |  TRIM above $642.87
+════════════════════════════════════════════════════════════════════════
+
