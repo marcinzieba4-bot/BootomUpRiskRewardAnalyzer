@@ -6658,5 +6658,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   TJX (in progress)
 <!-- TJX notes end -->
 <!-- ALL notes start -->
-  ALL (in progress)
+  ALL (The Allstate Corporation, NYSE: ALL, CIK 899051), the two-hundred-and-third ticker, sits in `staging/retrospective/ALL` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
+  full-data batch: `build_all.py` (TRV's insurer builder without its merger rules), `all_engine.py.tmpl` (the insurer signal set, own rule-T thresholds over 1997-2006) and
+  `retro/generators/all/`. The FY1998-FY2002 annual reports are appendices of the proxy statements. EPS is GAAP diluted before accounting changes; operating income per share is display only. No
+  EPS guide exists: the outlook is a combined ratio range (text). FY2005, the hurricane year, is kept at $2.64. FY2008, a loss of $(3.07), is out from 2009-01-29, so FY07's $7.77 anchors all of
+  2009: read the 1.9-4.1x multiples of that year as a price against 2007's earnings. Releases come after the close; the Q1 2009 one dates its own Friday. CYCLICAL (label), no live theme. CHEAP 105,
+  BUY 105. FY2008 at the company's $3.22 would move 6 classes, a three-year P/E window 16, every signal at either extreme 0. Next range: the FY2009 10-K may restate full-year EPS for the
+  share-count rule; CLOUD needs a `theme_reads` entry from 2012-10-30. Details: `retro/README.md`, "ALL".
 <!-- ALL notes end -->
