@@ -125601,7 +125601,7 @@ The company's own adjusted figures for 2012 to 2016 are $6.40, $9.67, $9.21, $10
 **What the rules give.** RICH 100, CHEAP 73, FAIR 35. Legacy tiers BUY 107, AVOID 98, WATCHLIST 3.
 
 - **A caution on the BUYs of 2016 and 2017.** The bull multiple is about 26x and the best case about 51x. Both are percentiles of the share's own P/E, and they come from days in 2012 and 2014 divided by $1.01 and $3.20. The share did
-  not trade at 26 times normal earnings. In 2017 the price is above the BASE scenario on most dates, and the tier rests on that bull multiple.
+  not trade at 26 times normal earnings. From 2017-02-22 the price is above the BASE scenario on all 45 dates, and the tier rests on that bull multiple.
 
 How many of the 208 classes each call moves (`sens_pru_2014.py`, no outcome read):
 
