@@ -1,0 +1,30 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "APA",
+ "as_of": "2026-04-17",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (APA, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-10-16",
+   "price": 49.15,
+   "dividends": 0.5,
+   "total_return_pct": 38.9,
+   "benchmark_total_return_pct": 8.0,
+   "excess_pct": 30.9,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-10-30",
+   "price": 52.82
+  },
+  "low": {
+   "date": "2026-07-01",
+   "price": 31.87
+  },
+  "max_drawdown_pct": -28.0,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}
