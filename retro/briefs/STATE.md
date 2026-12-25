@@ -35,7 +35,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | BIIB | 2014-2017 | session_01XUZFMi6T3XD1VcPDkx3GvR | 12-25 18:48 | running |
 | EBAY | 2014-2017 | session_01XUZFMk1eNMaKKwkXQ5QLoz | 12-25 18:52 | running |
 | MET | 2014-2017 | session_01XUZFMkrdvCDzfUHTMkyyBG | 12-25 18:52 | running |
-| TRV | 2018-2021 | session_01XUZFMn9FpxwK7xEJG9RSnk | 12-25 18:58 | running |
+| TRV | 2018-2021 | session_01XUZFMn9FpxwK7xEJG9RSnk | 12-25 18:58 | merged: 209 dates, RICH 175, FAIR 28, CHEAP 6 (BASE on premium growth rather than revenue 16 classes; FY2017 excluded 14; FY2011 excluded 10; core income rather than GAAP 3). One correction to 2014-2017: a quoted sentence cited to Item 1 stands in Item 7, text only in 107 models, 0 classes |
 | APA | 2018-2021 | session_01XUZFMjGQMxLejU5LastoSQ | 12-25 19:01 | running |
 | BNY | 2018-2021 | session_01XUZFMjAinuP3DxiitFsSpB | 12-25 19:03 | running |
 | PNC | 2018-2021 | session_01XUZFMmevFhpksne8WiKgfA | 12-25 19:06 | running |
