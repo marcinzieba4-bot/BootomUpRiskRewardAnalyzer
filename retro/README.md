@@ -127029,7 +127029,9 @@ of which 147 are live and 11 inert (records replaced before the first weekly dat
 
 **Prices.** Yahoo's closes equal the three cover-page closes that the 10-Ks still print, and the average repurchase prices of 2021 and 2022 fit those years' ranges. The series holds no factor after 2015-07-01.
 
-FIREWALL_TEXT
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time per copy): at all 38 cutoffs 0 files changed and 0 models hold planted text. The cutoffs are 2022-01-03, the 34 source dates of the range, the live dates of
+GENAI and GLP1, and 2026-12-19, with 731 to 990 models before them, run in four separate copies, each its own git repository. The plants now also carry the two theme readings, a later sale of each business (with an early effective day) and a later basis of the growth ranges.
+Positive controls (in memory): a print and guide moved to 2026-10-13 reach 2026-10-16 and not 2026-10-09; one whose source is dated after AS_OF is refused.
 
 **Regression.** Shared files gain only BAX's entries: planted fields in its firewall block. No shared code changes.
 
