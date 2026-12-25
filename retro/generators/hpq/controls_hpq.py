@@ -2,7 +2,7 @@
 """Controls for the HPQ series (in memory; nothing on disk changes): retro/tools/controls.py's controls (each print's quarter EPS
 +0.01, each Q4 print's full-year revenue, each vintage's latest EPS +0.01) plus one per next-quarter
 guide (its growth +5 points), one per fiscal-year guide (its GAAP EPS range, bound or loss range +0.01), one per note and print
-revision, and one per 10-K's cloud words. No model dated before a fact's publication may change.
+revision, one per 10-K's cloud words, one per separation text, one for the company's new name and one for the distribution's factor. No model dated before a fact's publication may change.
 
     python3 retro/generators/hpq/controls_hpq.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31] [--part i/n]
 """
@@ -60,6 +60,15 @@ def guide_controls(facts, start, end):
     for i, x in enumerate(facts["history_vintages"]):
         if start <= x["published"] <= end and "cloud" in x:
             out.append((f"cloud words of {x['published']}", x["published"], lambda f, i=i: f["history_vintages"][i]["cloud"].update(risk="CTRL")))
+    for i, x in enumerate(facts.get("separation_updates", [])):
+        if start <= x["published"] <= end:
+            out.append((f"separation text of {x['published']}", x["published"], lambda f, i=i: f["separation_updates"][i].update(text="CTRL")))
+    for i, x in enumerate(facts.get("company_names", [])):
+        if start <= x["published"] <= end:
+            out.append((f"company name of {x['published']}", x["published"], lambda f, i=i: f["company_names"][i].update(name="CTRL")))
+    for i, x in enumerate(facts.get("distributions", [])):
+        if start <= x["published"] <= end:
+            out.append((f"distribution of {x['effective']}, its factor", x["published"], lambda f, i=i: f["distributions"][i].update(yahoo_factor=[3000.0, 1000.0])))
     return out
 
 

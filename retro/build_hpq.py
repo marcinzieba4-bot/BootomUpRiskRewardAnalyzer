@@ -39,6 +39,17 @@ Added for 2010-2013 (retro/README.md, "HPQ 2010-2013"; decided before any model 
   - CLOUD, live from 2012-10-30, is in scope (servers and storage) and company-acknowledged: watch list, no factor (the IBM encoding);
   - an 8-K that recasts the segments is a history vintage from its own day.
 
+Added for 2014-2017 (retro/README.md, "HPQ 2014-2017"; decided before any model of the range was built; no earlier model changes):
+  - the distribution of Hewlett Packard Enterprise (one share for each share, 2015-11-01) is a 'distributions' record: Yahoo's 2202:1000 of
+    2015-11-02 is no split, so it is undone for the days before that day and every price stays as traded (the SO, HON, ABT and COP rule); the
+    drop stays in the series and no per-share fact is restated;
+  - the history keeps the enterprise businesses until a filing restates it: the 8-K of 2016-04-27 (a vintage) gives FY2011-FY2015 from continuing
+    operations; FY2010 and earlier stay with them, a seam as published. FY2012 returns to the history there, at a profit;
+  - 'company_names' and the business line change with the 8-K that reports the completion; 'separation_updates' are quoted until the recast;
+  - OFFSHORE and CLOUD are scoped to services, servers and storage: once those are distributed no live theme covers the company, and
+    ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope from the day each goes live;
+  - inventory growth is n/r and scores BASE (the OKE, WMB and COP rule) where no release prints the year-ago balance on the same basis.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. A release after the close is dated the next trading day; a print so dated on a Friday, the week's last
 trading day, meets that day's close (public before the open; the AVGO rule). Releases of 2011-05-17 and 2012-11-20 came before the open.
@@ -66,6 +77,13 @@ ENGINE = os.path.join(HERE, "templates", "hpq_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "HPQ")
 # Yahoo's split factors up to the range, all before the P/E window and every per-share figure read; another one needs its encoding
 YAHOO_SPLITS = {"1995-04-17", "1996-07-16", "2000-10-30"}
+# the engine's lines that print the inventory signal, reworded where it is n/r (no rule or number changes)
+INV_NR = [('float(LATEST["inventory_gap_pp"])', "None"), ("inventories {L['inventory_pct']:+.1f}%;", "inventories n/r;"),
+          ("({L['inventory_gap_pp']:+.1f}pp against revenue)", "(growth n/r)"), ("{_now(bv - cv, u):>6}", "{_now(None if cv is None else bv - cv, u):>6}"),
+          ('f"BASE floor (vs {s[6]:+.0f} now)"', 'f"BASE floor (vs {_now(s[6], s[1])} now)"'),
+          ("{sval-sig[6]:>+9.1f}", "{_now(None if sig[6] is None else sval - sig[6], ''):>9}")]
+# themes that go live in the range and never cover the company: the registry's scope in a few words (each reading is in the README)
+OUT_OF_SCOPE = {"ECOMMERCE": "physical retail", "STREAMING": "television networks", "ENERGY_TRANSITION": "oil, gas and coal"}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"revenue": (-25, -7, 10, 29), "gross_margin": (-450, -230, -20, 90), "opex_gap": (20, 8, -4, -10),
                      "inventory_gap": (22, 7, -7, -24), "op_margin": (-320, -130, 60, 580)}
@@ -124,10 +142,12 @@ def check_print(p):
     gm, gm0 = r["gross_profit_m"] / r["sales_m"] * 100, r["gross_profit_prior_m"] / r["sales_prior_m"] * 100
     om, om0 = r["op_income_m"] / r["sales_m"] * 100, r["op_income_prior_m"] / r["sales_prior_m"] * 100
     ox, ox0 = r["rd_m"] + r["sga_m"], r["rd_prior_m"] + r["sga_prior_m"]
-    sg, ig = pct(r["sales_prior_m"], r["sales_m"]), pct(r["inventory_prior_m"], r["inventory_m"])
+    sg = pct(r["sales_prior_m"], r["sales_m"])
+    ig = pct(r["inventory_prior_m"], r["inventory_m"]) if r["inventory_prior_m"] is not None else None
     want = dict(sales_pct=r1(sg), seq_pct=r1(pct(r["sales_prev_q_m"], r["sales_m"])), gross_margin=round(gm + 0.0, 2),
                 gross_margin_bp=r1((gm - gm0) * 100), op_margin=round(om + 0.0, 2), op_margin_bp=r1((om - om0) * 100),
-                opex_pct=r1(pct(ox0, ox)), opex_gap_pp=r1(pct(ox0, ox) - sg), inventory_pct=r1(ig), inventory_gap_pp=r1(ig - sg))
+                opex_pct=r1(pct(ox0, ox)), opex_gap_pp=r1(pct(ox0, ox) - sg), inventory_pct=None if ig is None else r1(ig),
+                inventory_gap_pp=None if ig is None else r1(ig - sg))
     for k, v in want.items():
         assert p[k] == v, (p["quarter"], k, p[k], v)
     b = p.get("prev_restated")
@@ -187,12 +207,14 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of} is not a trading day")
     chart = retro_tool.chart("HPQ")
     fx = retro_tool.split_factor(chart, as_of)         # Yahoo's close times the factors it books after AS_OF: the price as traded
-    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
+    public = lambda key: [x for x in facts.get(key, []) if x["published"] <= as_of]
+    dists = [x for x in public("distributions") if x["effective"] <= as_of]      # a distribution Yahoo books as a split: undone for the days before it
+    undo = lambda d: math.prod(x["yahoo_factor"][0] / x["yahoo_factor"][1] for x in dists if d < x["effective"])
+    px = {d: tuple(v * fx * undo(d) for v in hlc) for d, hlc in raw.items()}
     booked = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat()
               for v in chart.get("events", {}).get("splits", {}).values()}
-    assert {d for d in booked if d <= as_of} == YAHOO_SPLITS, (as_of, "a Yahoo factor with no encoding yet; decide one first")
-    public = lambda key: [x for x in facts.get(key, []) if x["published"] <= as_of]
-    for key in ("splits", "company_names", "listings"):
+    assert {d for d in booked if d <= as_of} == YAHOO_SPLITS | {x["effective"] for x in dists}, (as_of, "a Yahoo factor with no encoding yet; decide one first")
+    for key in ("splits", "listings"):
         if public(key):
             sys.exit(f"{as_of}: the HPQ builder has no encoding for '{key}' yet; decide one first")
     events = public("events")
@@ -245,7 +267,7 @@ def build(as_of, facts, raw, spx, engine, out):
     before = all_prints[i - 1]                         # the quarter before, as the latest release restates it if it does
     b = latest.get("prev_restated")
     assert not b or b["quarter"] == before["quarter"], as_of
-    prev = (b["sales_pct"] if b else before["sales_pct"], before["quarter"])
+    prev = (b["sales_pct"] if b else before["sales_pct"], before["quarter"] + (f", {latest['prev_basis_note']}" if "prev_basis_note" in latest else ""))
     cur_fy = max(reported(h)) + 1
     last_fy = max(eps_hist)                            # the last full year in the history: cur_fy - 1 unless that year is out of it
     excluded = {int(k): v for k, v in h["eps_excluded"].items()}
@@ -302,6 +324,14 @@ def build(as_of, facts, raw, spx, engine, out):
                          f"{_usd(eps_now)} stands")
             fy_text = f"{fy_now} ({lastg['doc']}): '{lastg['eps_quote']}'"
     eps_label += "".join(f" (FY{y % 100:02d} is out of the EPS history)" for y in left_out)
+    # (2014-2017) the separation: what is in the price, the guide and the history on this date
+    sepu = public("separation_updates")
+    apart = bool(dists)                                # the shares trade without the enterprise businesses
+    recast = h.get("basis") == "continuing operations"
+    if apart:
+        assert sepu and sepu[-1]["stage"] == "completed" and public("company_names"), (as_of, "a distribution without its completion or the new name")
+        if cur_fy < 2016:
+            eps_label += "; that guide still holds the enterprise businesses distributed on 2015-11-01, which the price no longer does"
 
     # ── forward revenue growth: the latest numeric guide for the quarter after the latest print, against the year-ago quarter ──
     live = [g for g in guides if g["quarter"] == next_q]
@@ -389,8 +419,10 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: OFFSHORE is the one live theme, and its scope covers the services business ──
     live_themes = sorted(k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
+    never = [k for k in OUT_OF_SCOPE if k in live_themes]          # live, and out of scope throughout
+    live_themes = [k for k in live_themes if k not in never]
     assert live_themes in (["OFFSHORE"], ["CLOUD", "OFFSHORE"]), (as_of, "a live theme needs its scope reading for Hewlett-Packard first", live_themes)
-    off = h["offshore"]
+    off = h.get("offshore") if not apart else {"named": False, "rivals": "", "own": ""}
     who = "offshore and India-based companies" if off["named"] else "offshore companies"
     watch = [{"theme": "OFFSHORE", "status": "live, company-acknowledged; no market read",
               "reason": (f"Live: the {tenk} 10-K names {who} among the services competitors: '{off['rivals']}'. Among its own advantages it "
@@ -401,7 +433,17 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "offshore competition is live and company-acknowledged; no dated evidence ties the multiple to it"
     stage = "company-acknowledged"
     why = h["why"]
-    if "CLOUD" in live_themes:                         # (2010-2013) in scope and company-acknowledged (the IBM encoding): watch list, no factor
+    never_text = ", ".join(f"{k} ({OUT_OF_SCOPE[k]})" for k in never)
+    if apart:                                          # the services, servers and storage left with the distribution: no live theme covers what stays
+        old = "of the themes in taxonomy_eras.json only OFFSHORE is live on this date, and its scope covers the services business (watch list)"
+        assert why.count(old) == 1, as_of
+        why = why.replace(old, "of the themes in taxonomy_eras.json that are live on this date none covers the business that stays after the separation, personal systems and "
+                               "printing: OFFSHORE (IT services) and CLOUD (on-premise hardware, storage, databases and data-center outsourcing) covered businesses "
+                               f"distributed to the shareholders on 2015-11-01{'; ' + never_text + ' never covered the company' if never else ''}")
+        watch, factors, stage = [], [], "no theme in scope"
+        sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers personal computers and printers"
+        theme_summary = "no theme in the registry covers personal computers and printers on this date; none has dated evidence"
+    elif "CLOUD" in live_themes:                         # (2010-2013) in scope and company-acknowledged (the IBM encoding): watch list, no factor
         cl, th = h["cloud"], retro_tool.load_taxonomy()["themes"]["CLOUD"]
         watch.append({"theme": "CLOUD", "status": "live, company-acknowledged; no market read",
                       "reason": (f"Live from {th['live_from']} and scoped to '{th['scope']}', which covers Hewlett-Packard's servers, storage and "
@@ -412,11 +454,21 @@ def build(as_of, facts, raw, spx, engine, out):
         assert why.count(old) == 1, as_of
         why = why.replace(old, "OFFSHORE and CLOUD are live on this date, and their scopes cover the services business and the servers and storage (watch list)")
         theme_summary = ("offshore competition and cloud are live and company-acknowledged; no dated evidence ties the multiple to either")
+        if never:
+            why += f"; also live, their scopes outside the company's businesses: {never_text}"
+    demand = "Weaker PC and printing demand" if apart else "Weaker IT and PC spending"
     key_tail = (("Weaker IT and PC spending shows up in the next quarter's revenue guide and in\n" if live else
                  "Weaker IT and PC spending shows up in the next quarter's revenue and in\n") +
-                "  inventory first; the bear needs it in gross margin as well.")
-    cat4 = (f"(4) Inventory — {latest['inventory_pct']:+.1f}% against revenue {latest['sales_pct']:+.1f}% in {latest['quarter']} "
-            f"({latest['inventory_gap_pp']:+.1f}pp): price cuts and write-downs follow if orders slow")
+                "  inventory first; the bear needs it in gross margin as well.").replace("Weaker IT and PC spending", demand)
+    if latest["inventory_gap_pp"] is None:             # n/r: the signal scores BASE; only the engine's wording changes
+        cat4 = (f"(4) Inventory — ${latest['inventory_b']:.3f}B in {latest['quarter']}, its growth not reported on the same basis: price cuts and write-downs "
+                "follow if orders slow")
+        for a_, b_ in INV_NR:
+            assert engine.count(a_) == 1, a_
+            engine = engine.replace(a_, b_)
+    else:
+        cat4 = (f"(4) Inventory — {latest['inventory_pct']:+.1f}% against revenue {latest['sales_pct']:+.1f}% in {latest['quarter']} "
+                f"({latest['inventory_gap_pp']:+.1f}pp): price cuts and write-downs follow if orders slow")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
@@ -426,14 +478,22 @@ def build(as_of, facts, raw, spx, engine, out):
         assert "before the open" in same_day[-1]["release_time"], (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
-    company = h["company"]
+    names = public("company_names")                    # the name in force, whichever name the vintage's own document carries
+    company = names[-1]["name"] if names else h["company"]
+    business_line = sepu[-1]["business_line"] if apart else h["business_line"]
+    sep_text = sepu[-1]["text"] if sepu and not recast else ""
+    if apart and not recast:
+        sep_text += ("; the annual history" + ("" if latest.get("basis") == "continuing operations" else " and the latest print") + " still hold"
+                     + ("s" if latest.get("basis") == "continuing operations" else "") + " the distributed businesses")
+    groups_basis = h["groups_basis"] + (", the segments distributed on 2015-11-01 included" if apart and not recast else "")
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])] + [before["source"]] + guide_ids
-           + [n["source"] for n in notes])
+           + [n["source"] for n in notes] + ([sepu[-1]["source"]] if sep_text else []) + [x["source"] for x in dists] + [x["source"] for x in names])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, HPQ and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/HPQ/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
-                                f"distribution from {window[0]}"})
+                                f"distribution from {window[0]}"
+                                + (f"; days before {dists[-1]['effective']} hold Hewlett Packard Enterprise in the price" if dists else "")})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
@@ -451,6 +511,7 @@ def build(as_of, facts, raw, spx, engine, out):
         first_excl = first_excl[:-len(tail)] + "so the history starts with FY2003; the ten-year P/E window starts later"
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['inventory_note']}; {latest['eps_note']}; {latest['shares_note']}"
                 + (f"; {latest['note']}" if latest.get("note") else "")
+                + (f"; {sep_text}" if sep_text else "")
                 + (f"; since that release: {'; '.join(n['text'] for n in notes)}" if notes else ""))
     cash_return = f"dividend ${cents(dividend / 4)} a quarter ({dividend_doc}); {latest['cash_return_text']}"
     R = repr
@@ -458,7 +519,7 @@ def build(as_of, facts, raw, spx, engine, out):
 """
 HPQ Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
 ──────────────────────────────────────────────────────────────────────
-{company} (NYSE: HPQ)  ·  {h["business_line"]}
+{company} (NYSE: HPQ)  ·  {business_line}
 Generated by retro/build_hpq.py from retro/facts/HPQ.json: the constants below are the facts public on
 AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
 
@@ -529,7 +590,7 @@ FY_REVENUE_B    = {fy_rev_b:.4f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
 SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
-GROUPS_BASIS    = {R(h["groups_basis"])}
+GROUPS_BASIS    = {R(groups_basis)}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net revenue {h['prev_fy_sales_growth']:+.1f}%, gross margin {h['prev_fy_gross_margin']:.1f}%; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.0f}bp YoY)")}
 BALANCE_TEXT    = {R(f"{latest.get('cash_label', 'Cash and short-term investments')} ${latest['cash_b']:.3f}B, {latest['debt_note']} ({latest['quarter']}), {h['fcf_label']} free cash flow {_usd_b(h['fcf_b'])} ({h['fcf_note']}), dividend ${cents(dividend)} a year")}
@@ -565,7 +626,7 @@ def main():
         dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["prints"])
     for d in sorted(set(dates)):
         tag, q, stage = build(d, facts, raw, spx, engine, os.path.abspath(a.out))
-        print(f"{d}  {tag:<45}  latest print {q:<8}  OFFSHORE: {stage}")
+        print(f"{d}  {tag:<45}  latest print {q:<8}  themes: {stage}")
 
 
 if __name__ == "__main__":

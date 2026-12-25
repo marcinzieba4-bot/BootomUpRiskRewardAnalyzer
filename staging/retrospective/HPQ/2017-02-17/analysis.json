@@ -1,0 +1,273 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HPQ",
+ "company": "HP Inc.",
+ "as_of": "2017-02-17",
+ "price_date": "2017-02-17",
+ "price": 15.95,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); hardware signals with Hewlett-Packard's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a leading global provider of personal computing and other access devices, imaging and printing products, and related technologies, solutions and services.' 'The markets for each of our key business segments are characterized by strong competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Recent economic weakness and uncertainty in various markets throughout the world have resulted, and may result in the future, in decreased net revenue, gross margin, earnings or growth rates and in increased expenses and difficulty in managing inventory levels.' (FY2016 10-K); DURABLE: no 10-K of the company of FY2007-FY2016 calls its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json that are live on this date none covers the business that stays after the separation, personal systems and printing: OFFSHORE (IT services) and CLOUD (on-premise hardware, storage, databases and data-center outsourcing) covered businesses distributed to the shareholders on 2015-11-01; ECOMMERCE (physical retail), STREAMING (television networks), ENERGY_TRANSITION (oil, gas and coal) never covered the company",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are a leading global provider of personal computing and other access devices, imaging and printing products, and related technologies, solutions and services.' 'The markets for each of our key business segments are characterized by strong competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Recent economic weakness and uncertainty in various markets throughout the world have resulted, and may result in the future, in decreased net revenue, gross margin, earnings or growth rates and in increased expenses and difficulty in managing inventory levels.' (FY2016 10-K); DURABLE: no 10-K of the company of FY2007-FY2016 calls its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json that are live on this date none covers the business that stays after the separation, personal systems and printing: OFFSHORE (IT services) and CLOUD (on-premise hardware, storage, databases and data-center outsourcing) covered businesses distributed to the shareholders on 2015-11-01; ECOMMERCE (physical retail), STREAMING (television networks), ENERGY_TRANSITION (oil, gas and coal) never covered the company. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.76x; +17% to EPP floor; model-vs-market gap +0.74; conservative 2yr +65%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.76,
+  "ratio_b_fmt": "0.76x",
+  "epp": 13.68,
+  "epp_gap_pct": 16.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.15,
+  "sca": 0.35,
+  "adj_composite": 2.5,
+  "market_composite": 1.76,
+  "adj_gap": 0.74,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 64.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.17,
+    "pe": 9.5,
+    "price": 1.62,
+    "desc": "EPS -66.4%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.74,
+    "pe": 15.4,
+    "price": 26.8,
+    "desc": "EPS +7.1%/yr (Q4 FY16 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.74,
+    "pe": 20.0,
+    "price": 34.8,
+    "desc": "EPS +7.1%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.58,
+    "pe": 28.4,
+    "price": 73.27,
+    "desc": "EPS +30.4%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 16.6,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 64.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 16.6,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 64.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.34,
+   "epp_gap_pct": 16.6,
+   "adj_gap": 0.35,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 64.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 16.6,
+   "adj_gap": 0.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 64.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.81,
+   "epp_gap_pct": 16.6,
+   "adj_gap": 0.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 64.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 16.6,
+   "adj_gap": 1.04,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 64.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.76,
+   "epp_gap_pct": -12.6,
+   "adj_gap": 0.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 64.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 16.6,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 64.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "HPQ (retrospective, 2017-02-17) ◎ ACCUMULATE — Ratio B 0.76x (89.8% downside to Bear $1.62 / +118.2% upside to Bull $34.80) | Adj composite 2.50 vs market 1.76: gap +0.74 [UNDERVALUED] | +17% above the EPP floor $13.68 (9x FY17E $1.52) | Conservative 2-yr case: +64.6% total (+32.3%/yr) | At 10.5x FY17E the 15% hurdle price $21.09 sits at or below the BASE case; revenue +2.0% YoY in Q4 FY16, forward revenues +2% (Q4 FY16 revenue growth (no Q1 FY17 guide)); no theme in the registry covers personal computers and printers on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "HQ33",
+   "published": "2009-12-18",
+   "filed": "accepted 2009-12-17 17:23 ET, after the close: counts from 2009-12-18",
+   "title": "Hewlett-Packard FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746909010806/0001047469-09-010806.txt",
+   "supports": "history vintage FY2009 (selected data: FY2005-FY2009); the 'why'"
+  },
+  {
+   "id": "HQ47",
+   "published": "2010-12-16",
+   "filed": "accepted 2010-12-15 17:28 ET, after the close: counts from 2010-12-16",
+   "title": "Hewlett-Packard FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746910010444/0001047469-10-010444.txt",
+   "supports": "history vintage FY2010 (selected data: FY2006-FY2010); the 'why'"
+  },
+  {
+   "id": "HQ56",
+   "published": "2011-12-15",
+   "filed": "accepted 2011-12-14 17:26 ET, after the close: counts from 2011-12-15",
+   "title": "Hewlett-Packard FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746911010094/0001047469-11-010094.txt",
+   "supports": "history vintage FY2011 (selected data: FY2007-FY2011); the 'why'"
+  },
+  {
+   "id": "HQ64",
+   "published": "2012-12-28",
+   "filed": "accepted 2012-12-27 16:55 ET, after the close: counts from 2012-12-28",
+   "title": "Hewlett-Packard FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746912011417/0001047469-12-011417.txt",
+   "supports": "history vintage FY2012 (selected data: FY2008-FY2012); the 'why'"
+  },
+  {
+   "id": "HQ72",
+   "published": "2013-12-30",
+   "filed": "accepted 2013-12-27 21:39 ET, after the close: counts from 2013-12-30",
+   "title": "Hewlett-Packard FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746913011417/0001047469-13-011417.txt",
+   "supports": "history vintage FY2013 (selected data: FY2009-FY2013); the 'why'"
+  },
+  {
+   "id": "HQ81",
+   "published": "2014-12-18",
+   "filed": "accepted 2014-12-17 19:07 ET, after the close: counts from 2014-12-18",
+   "title": "Hewlett-Packard FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000104746914009977/0001047469-14-009977.txt",
+   "supports": "history vintage FY2014 (selected data: FY2010-FY2014); the 'why'"
+  },
+  {
+   "id": "HQ96",
+   "published": "2016-04-28",
+   "filed": "accepted 2016-04-27 16:44 ET, after the close: counts from 2016-04-28",
+   "title": "HP Inc. FY2015 10-K items with Hewlett Packard Enterprise as discontinued operations (8-K exhibits 99.1-99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000110465916114711/0001104659-16-114711.txt",
+   "supports": "history vintage: FY2011-FY2015 from continuing operations"
+  },
+  {
+   "id": "HQ103",
+   "published": "2016-12-16",
+   "filed": "accepted 2016-12-15 16:44 ET, after the close: counts from 2016-12-16",
+   "title": "HP Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721716000093/0000047217-16-000093.txt",
+   "supports": "history vintage FY2016 (selected data: FY2012-FY2016); the 'why'"
+  },
+  {
+   "id": "HQ102",
+   "published": "2016-11-23",
+   "filed": "accepted 2016-11-22 16:35 ET, after the close: counts from 2016-11-23",
+   "title": "HP Inc. Q4 fiscal 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721716000086/0000047217-16-000086.txt",
+   "supports": "the Q4 FY16 print, FY2016 and the FY2017 outlook"
+  },
+  {
+   "id": "HQ99",
+   "published": "2016-08-25",
+   "filed": "accepted 2016-08-24 16:10 ET, after the close: counts from 2016-08-25",
+   "title": "HP Inc. Q3 fiscal 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721716000078/0000047217-16-000078.txt",
+   "supports": "the Q3 FY16 print and the FY2016 outlook"
+  },
+  {
+   "id": "HQ101",
+   "published": "2016-10-14",
+   "filed": "accepted 2016-10-13 16:34 ET, after the close: counts from 2016-10-14",
+   "title": "HP Inc. 8-K of October 2016: fiscal 2017 outlook, dividend and restructuring plan",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000110465916150081/0001104659-16-150081.txt",
+   "supports": "the FY2017 outlook; the $0.1327 quarterly dividend"
+  },
+  {
+   "id": "HQ90",
+   "published": "2015-10-01",
+   "filed": "accepted 2015-10-01 07:59 ET, before the open",
+   "title": "Hewlett-Packard 8-K on the terms of the separation",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000119312515334592/0001193125-15-334592.txt",
+   "supports": "the terms: one share for each share"
+  },
+  {
+   "id": "HQ91",
+   "published": "2015-11-06",
+   "filed": "accepted 2015-11-05 16:34 ET, after the close: counts from 2015-11-06",
+   "title": "HP Inc. 8-K on the completion of the separation",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000119312515368382/0001193125-15-368382.txt",
+   "supports": "the completion; the new name; the business that stays"
+  },
+  {
+   "id": "Y0",
+   "published": "2017-02-17",
+   "title": "Yahoo Finance daily prices, HPQ and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HPQ/history",
+   "supports": "close $15.95 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2007-02-20; days before 2015-11-02 hold Hewlett Packard Enterprise in the price"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2028 after 2017 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}
