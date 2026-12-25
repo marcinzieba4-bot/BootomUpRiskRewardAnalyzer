@@ -22,7 +22,9 @@ The method r2 inputs (decided before any GLW model was built; retro/README.md, "
   - dividend: the latest quarterly rate a filing states as declared,
   - the 8-K of April 5, 2013, which restates 2010-2012 for a change in pension accounting, is a vintage of its own (the MSFT and DHR recast rule) that
     keeps the notes since the 10-K; preliminary figures of a quarter and outlooks in words are notes, not prints or guides (the UNP and SHW rule),
-  - from 2013 the 10-Q's growth of 'core net sales', which leave out the yen's change alone, is that quarter's growth less currency.
+  - from 2013 the 10-Q's growth of 'core net sales', which leave out the yen's change alone (from 2014 the won's as well), is that quarter's growth less
+    currency; for a fourth quarter, which has no 10-Q, the release's, from the release's day ('stated_in'),
+  - 2016 is distorted by one-off benefits (the mirror test, the gain on the Dow Corning exchange): from its Q4 release it is out like 2008.
 The kind is DURABLE, the default: no 10-K in the sheet calls the business cyclical. OFFSHORE is scoped to IT services; a later theme needs its
 reading on the 10-K then current ('theme_reads'). Any event, change of name, or split inside the window is refused until its encoding is decided.
 The exchange is the vintage's, or that of a move of the listing in 'exchanges' from the day it takes effect.
@@ -33,6 +35,7 @@ release of the sheet came before the open and is dated that day; the week's date
 Usage
   python3 retro/build_glw.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_glw.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
+  python3 retro/build_glw.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_glw.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GLW/20*/ --no-index
 """
@@ -64,7 +67,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "seq_pct", "gross_margin", "gross_margin_bp", "op_margin", "op_margin_bp", "opex_pct", "opex_gap_pp", "inventory_b", "inventory_pct",
               "inventory_gap_pp", "inventory_note", "eps_q", "eps_gaap", "eps_q_prior", "eps_note", "margin_note", "sales_note",
               "diluted_shares_m", "shares_note", "cash_text", "debt_note", "activity_note", "next_print", "cash_return_text", "note", "outlook", "fy_actual"}
-FX_KEYS = {"published", "source", "doc", "quarter", "fx_m", "sales_pct_ex_fx", "quote"}
+FX_KEYS = {"published", "source", "doc", "quarter", "fx_m", "sales_pct_ex_fx", "quote", "stated_in"}      # stated_in: a filing other than the 10-Q (a fourth quarter's release)
 NOTE_KEYS = {"published", "source", "topic", "text", "later_that_day"}      # later_that_day: filed after the 10-K of the same day
 
 
@@ -238,7 +241,7 @@ def build(as_of, facts, raw, spx, engine, out):
         less = " less currency" if fx_ else ""
         fwd_label, fwd_short, fwd_period = f"{latest['quarter']} revenue growth{less} (no {next_q} revenue guide)", f"{latest['quarter'].split()[0]} revenue YoY{less}", latest["quarter"]
         guide_text = (f"{next_q}: no revenue guide in numbers in the filings; the latest quarter's revenue growth stands in (the UNP rule)"
-                      + (f", {latest['sales_pct']:+.1f}% as reported and {fwd[0]:+.1f}% less the currency effect the 10-Q states: '{fx_[-1]['quote']}' ({fx_[-1]['doc']})" if fx_ else "") + "; no fiscal-year guide of reported figures")
+                      + (f", {latest['sales_pct']:+.1f}% as reported and {fwd[0]:+.1f}% less the currency effect the {fx_[-1].get('stated_in', '10-Q')} states: '{fx_[-1]['quote']}' ({fx_[-1]['doc']})" if fx_ else "") + "; no fiscal-year guide of reported figures")
         cat3 = f"(3) A {next_q} revenue guide — none in numbers so far"
         guide_ids = [x["source"] for x in fx_[-1:]]
 
@@ -396,7 +399,7 @@ LATEST          = {R({k: latest.get(k) for k in latest_keys})}
 PREV_SALES      = {R(prev)}
 EPP_TODAY_EPS   = {round(eps_now, 6)}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # {"the next-quarter revenue guide as growth on the year-ago quarter (the NVDA level rule)" if qg else "no revenue guide in numbers for the next quarter: the latest quarter's revenue growth (the UNP rule), less currency once its 10-Q states the effect"}
+FWD_GUIDE       = {R(tuple(fwd))}   # {"the next-quarter revenue guide as growth on the year-ago quarter (the NVDA level rule)" if qg else "no revenue guide in numbers for the next quarter: the latest quarter's revenue growth (the UNP rule), less currency once its 10-Q states the effect" if not fx_ or 'stated_in' not in fx_[-1] else "no revenue guide in numbers for the next quarter: the latest quarter's revenue growth (the UNP rule), less the currency effect its release states"}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 HISTORY_NOTE    = {R(history_note)}   # what a later filing says of the figures above, until the next 10-K

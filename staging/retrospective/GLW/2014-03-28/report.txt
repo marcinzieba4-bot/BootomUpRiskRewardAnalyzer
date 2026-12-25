@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  GLW  ·  Corning Incorporated  ·  $20.61  ·  RETROSPECTIVE as of 2014-03-28
+  Signal: ✕ AVOID   Ratio B: 8.61x   Adj gap: -1.08  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2014-03-28; latest print Q4 FY13 (Jan 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Display Technologies          $  2.49  $ 2.49  $ 2.81    +0.00    +0.32
+    -12.5% revenue in FY13
+  Optical Communications        $  2.28  $ 2.28  $ 2.56    +0.00    +0.28
+    +9.2% revenue in FY13
+  Specialty Materials           $  1.15  $ 1.15  $ 1.29    +0.00    +0.14
+    -13.1% revenue in FY13
+  Environmental Technologies    $  0.90  $ 0.90  $ 1.01    +0.00    +0.11
+    -4.7% revenue in FY13
+  Life Sciences                 $  0.83  $ 0.83  $ 0.94    +0.00    +0.11
+    +29.5% revenue in FY13
+  All other                     $  0.01  $ 0.01  $ 0.01    +0.00    +0.00
+    +33.3% revenue in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  7.66  $ 7.66  $ 8.62    +0.00    +0.96
+  FY2014E = FY13 $7.819B × (1 − 2.0%: the Q4 FY13 revenue growth less currency (no Q1 FY14 revenue guide), YoY, applied to the year (no FY14 revenue guide)); split pro rata to FY13 net sales by segment (FY2013 10-K)
+  Q4 FY13 (Jan 28): revenue $1.956B -8.9% YoY (-5.4% QoQ); inventories +20.8%; R&D + SG&A -12.9%;
+  gross margin 39.37% (+218.1bp); operating margin 9.41% (+572.6bp); EPS $0.30 vs $0.10
+  Revenue: $1,956M against $2,146M a year earlier and $2,067M the quarter before; margins as reported, special charges and credits included; operating income excludes the equity earnings of affiliated companies, $70M against $93M a year earlier; inventories $1,270M against $1,051M a year earlier; diluted EPS $0.30 against $0.10 a year earlier; the company's core figure, which also leaves out currency, the results of a polysilicon business and the asbestos settlement's change in value, is $0.29 against $0.28; 'Display Technologies segment core sales were $665 million*, a 5% decline from sales of $699 million* for the year-ago period.'; 'Total LCD glass volume was at record levels, improving 4% over the year-ago period.'; 'To better reflect the strategic focus of the business, Corning has changed the segment name to Optical Communications.'; the release: 'Corning anticipates that glass volume in its Display Technologies segment will be down slightly sequentially, in line with normal seasonality.'
+  Q1 FY14: no revenue guide in numbers in the filings; the latest quarter's revenue growth stands in (the UNP rule), -8.9% as reported and -2.0% less the currency effect the release states: 'Core sales were $2 billion*, a 2% decline from the comparable period last year.' (Q4 FY13 release: core net sales of $2,005M against $2,045M, both without the yen's change); no fiscal-year guide of reported figures
+
+  FY2014E EPS check:  $7.660B × 31.6% pre-tax with equity earnings × (1−20.7%) ÷ 1.424B  =  $1.35  (FY2014E: no guide of reported EPS, FY13's $1.34 stands)
+  FY2016E BEAR check: $7.660B × 31.6% ÷ 1.389B  =  $1.38  (scenario $0.50)
+  FY2016E BULL check: $8.620B × 32.0% ÷ 1.389B  =  $1.58  (scenario $1.40)
+  Every 1pp of that margin ≈ $0.043 EPS ≈ $0.51/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                       -110.0%   ≥-48.0%    ≥15.0%    ≥50.0%     -8.9%  ◦ BASE  ██░░
+  Gross margin change                 -2560.0bp  ≥-1200.0bp  ≥160.0bp  ≥920.0bp  +218.1bp  ▲ BULL  ███░
+  Opex growth less revenue             +43.0pp   ≤22.0pp    ≤0.0pp  ≤-19.0pp    -4.0pp  ▲ BULL  ███░
+  Inventory growth less revenue        +55.0pp   ≤25.0pp   ≤-6.0pp  ≤-18.0pp   +29.7pp  ⚠ BEAR  █░░░
+  Operating margin change             -22070.0bp  ≥-10910.0bp  ≥240.0bp  ≥6480.0bp  +572.6bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   3.29 / 4.00  (back-solved from $20.61 + 15% hurdle)
+  SCA adjustment:    -0.04  ·  EPP-distance adj -0.10  →  Adj composite 2.21  →  Gap -1.08  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenue -2.4%, gross margin 42.5%; Q4 gross margin 39.37% (+218bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.4x FY14E vs a 11.9x 8.2-yr ex-FY08 median (73rd percentile of its own range)  (-0.38 × 25%  =  -0.095)
+    -  Growth vs own history: Q4 FY13 revenue growth less currency (no Q1 FY14 revenue guide) -2% vs a 1.5% 7-yr median  (-0.35 × 20%  =  -0.070)
+    +  Cash and short-term investments of $5,235M, debt of $3,293M (Q4 FY13), FY13 free cash flow $1.768B (net cash provided by operating activities $2,787M less capital expenditures $1,019M), dividend $0.40 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -8.9%   -110.0%  -101.1%  Panel makers and carriers cut purchases
+  Gross margin change                 +218.1bp  -2560.0bp  -2778.1bp  Glass tanks run below capacity
+  Opex growth less revenue              -4.0pp   +43.0pp  +47.0pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        +29.7pp   +55.0pp  +25.3pp  Inventory builds ahead of demand: tan…
+  Operating margin change             +572.6bp  -22070.0bp  -22642.6bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$7.88  (model)  /  $4.00 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: revenue went from +1.4% (Q3 FY13) to -8.9% YoY (Q4 FY13), -5.4% on the quarter before;
+  the bear case needs a downturn in gross margin (+218.1bp now)
+  and inventories (+29.7pp against revenue) giving way. A downturn shows up in glass
+  volume first, then in revenue; the bear needs it in gross margin as well, as tanks run below capacity.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.34  (FY2014E: no guide of reported EPS, FY13's $1.34 stands)
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2006 15.4x, 2007 13.8x, 2009 7.2x, 2010 6.9x, 2011 6.7x, 2012 10.0x, 2013 8.8x, 2014 12.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $12.06/share
+  Current $20.61 vs Updated EPP $12.06:  +71%  ⚠ far above floor — large drawdown room
+  Bear $4.00 vs Updated EPP $12.06:  -67%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -48.0      -39.1   BASE floor (vs -9 now)
+  Gross margin change                        -1200.0    -1418.1   BASE floor (vs +218 now)
+  Opex growth less revenue                      22.0      +26.0   BASE floor (vs -4 now)
+  Inventory growth less revenue                 25.0       -4.7   BASE floor (vs +30 now)
+  Operating margin change                   -10910.0   -11482.6   BASE floor (vs +573 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.34 × (1+0.0%)² = $1.34
+  At 11x P/E (conservative):  $14.74/share
+  + Cumul. dividends (2yr):  +$0.82/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $14.74  (▼5.87 from $20.61)
+  Conservative total return:  -24% over 2yr  = -12%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (15.4x)
+  mean-reverts to 11x. Breakeven at 11x needs FY2016E EPS of $1.80,
+  i.e. 15.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $12.64  –  $20.75  (at 98th pct of range)
+  Annual dividend:      $0.40/share  (yield 1.9%)
+  Realized vol:         26% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.19
+  1-sigma range (1yr):  $15.21  –  $26.01  ($20.61 ± 26%)
+  2-sigma range (1yr):  $9.81  –  $31.41
+  ────────────────────────────────────────────────────────────
+  Bear $4.00 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  A maker of LCD glass, optical fiber and ceramic substrates: the stock is +61% off its April
+  low (52 weeks) while revenue went from +1.4% (Q3 FY13) to -8.9% YoY (Q4 FY13), -5.4% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.50    8.0x  $   4.00    12.0%      3.3%    +8.8pp  EPS -38.8%/yr (worst year FY06-FY13 ex-FY08, capped at 0%); P/E to its 10th pct
+  BASE        1.32   11.9x  $  15.71    42.0%     11.4%   +30.6pp  EPS -0.8%/yr (Q4 revenue YoY less currency + margin + buyback); P/E at its 8.2-yr ex-FY08 median
+  BULL        1.40   16.1x  $  22.54    38.7%     39.8%    -1.2pp  EPS +2.1%/yr (FY06-FY13 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.88   19.1x  $  35.91     7.3%     45.5%   -38.2pp  EPS +18.4%/yr (best 2-yr run FY06-FY13 ex-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $18.42  /  Market EV: $27.24  /  Current: $20.61
+  Conservative EV (2yr, ④): $14.74 + $0.82 divs = $15.56 total value
+  Downside (→ Bear $4.00): 80.6%   Upside (→ Bull $22.54): 9.4%   Ratio B 8.61x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $20.61 the market needs $27.26 in two years —
+  above the BULL case. That is a market composite of 3.29 against a model
+  read of 2.21: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       8.61x     +71%    -1.08  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.60x     +71%    -0.56  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +71%    -1.56  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          6.32x     +71%    -1.02  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         13.28x     +71%    -1.14  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             8.61x     +71%    -0.78  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 8.61x     +28%    -0.98  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    8.61x     +71%    -0.89  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY14 print (April) — revenue against the Q4 FY13 revenue growth less currency (no Q1 FY14 revenue guide): -2% YoY
+  (2) Gross margin — +218.1bp in Q4 FY13: volume, mix and factory use, what must hold if revenue does not
+  (3) A Q1 FY14 revenue guide — none in numbers so far
+  (4) Inventories — +20.8% against revenue -8.9% in Q4 FY13 (+29.7pp): tanks are idled if glass demand slows
+  (5) Capital structure at 15x — dividend of $0.10 a quarter: 'increasing Corning’s quarterly dividend from $0.09 per share to $0.10 per share of common stock.' (FY2013 10-K); on share repurchases: 'On April 24, 2013, we publicly announced authorization to repurchase up to $2 billion of our common stock by December 31, 2014.', $684 million left at the end of 2013 (FY2013 10-K); on March 4, 2014: 'Corning has agreed to repurchase in total $1.25 billion of its common stock from Citibank, N.A.' (an accelerated repurchase under the $2 billion program announced in October 2013)
+  ✕ AVOID  |  EPP floor $12.06  |  ADD below ~$13.35  |  TRIM above $22.54
+════════════════════════════════════════════════════════════════════════
+
