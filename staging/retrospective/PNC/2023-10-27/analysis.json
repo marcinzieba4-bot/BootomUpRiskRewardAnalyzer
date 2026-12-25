@@ -1,0 +1,324 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PNC",
+ "company": "The PNC Financial Services Group, Inc.",
+ "as_of": "2023-10-27",
+ "price_date": "2023-10-27",
+ "price": 111.24,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with PNC's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Headquartered in Pittsburgh, Pennsylvania, we are one of the largest diversified financial institutions in the U.S.' 'We operate in a highly competitive environment'; 'Our businesses, financial results and balance sheet values are affected by business and economic conditions' (FY2022 10-K, business description and risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word stands in it only inside 'countercyclical capital buffer' (the JPM, WFC, USB and SCHW reading); the themes live on these dates are read on its filings (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2022 10-K uses the word of technology banks adopt ('Examples include expanded use of cloud computing, artificial intelligence and machine learning'); ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': its words on technology are of competition among financial firms ('The use of technology is critical to our ability to maintain or enhance the competitiveness of our businesses', FY2022 10-K) and it does not name e-commerce, so it is out of scope; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2022 10-K does not contain the word, so it is out of scope; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': its words on climate change are of rules, preferences and lending decisions ('PNC and its customers will need to respond to new laws and regulations as well as consumer and business preferences as a result.', FY2022 10-K), not of reserves or refining of its own, so it is out of scope; EV, live from 2020-01-01, is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the FY2022 10-K does not name electric vehicles, so it is out of scope; CRYPTO, live from 2020-10-21, is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': on the watch list (below); GENAI, live from 2022-11-30, is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': the FY2022 10-K does not name generative AI, only artificial intelligence as a technology banks adopt ('Examples include expanded use of cloud computing, artificial intelligence and machine learning'), so it is out of scope; GLP1, live from 2023-08-08, is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': the FY2022 10-K names neither these drugs nor obesity, so it is out of scope); CRYPTO is scoped to banks, so the digital and crypto currency words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for PNC",
+  "theme_watch": [
+   {
+    "theme": "CRYPTO",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: PNC's own FY2022 10-K says 'Emerging financial technologies, including with respect to payment services and systems, lending, digital wallets, non-fungible tokens and digital currencies and cryptocurrencies, may affect our customers’ needs and expectations for products and services.' The stock trades at 8.0x FY23E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market pricing crypto disintermediation of PNC's deposits and payments specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Headquartered in Pittsburgh, Pennsylvania, we are one of the largest diversified financial institutions in the U.S.' 'We operate in a highly competitive environment'; 'Our businesses, financial results and balance sheet values are affected by business and economic conditions' (FY2022 10-K, business description and risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word stands in it only inside 'countercyclical capital buffer' (the JPM, WFC, USB and SCHW reading); the themes live on these dates are read on its filings (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2022 10-K uses the word of technology banks adopt ('Examples include expanded use of cloud computing, artificial intelligence and machine learning'); ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': its words on technology are of competition among financial firms ('The use of technology is critical to our ability to maintain or enhance the competitiveness of our businesses', FY2022 10-K) and it does not name e-commerce, so it is out of scope; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2022 10-K does not contain the word, so it is out of scope; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': its words on climate change are of rules, preferences and lending decisions ('PNC and its customers will need to respond to new laws and regulations as well as consumer and business preferences as a result.', FY2022 10-K), not of reserves or refining of its own, so it is out of scope; EV, live from 2020-01-01, is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the FY2022 10-K does not name electric vehicles, so it is out of scope; CRYPTO, live from 2020-10-21, is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': on the watch list (below); GENAI, live from 2022-11-30, is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': the FY2022 10-K does not name generative AI, only artificial intelligence as a technology banks adopt ('Examples include expanded use of cloud computing, artificial intelligence and machine learning'), so it is out of scope; GLP1, live from 2023-08-08, is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': the FY2022 10-K names neither these drugs nor obesity, so it is out of scope); CRYPTO is scoped to banks, so the digital and crypto currency words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for PNC. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.33x; -34% to EPP floor; model-vs-market gap +1.05; conservative 2yr +98%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.33,
+  "ratio_b_fmt": "0.33x",
+  "epp": 167.52,
+  "epp_gap_pct": -33.6,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.15,
+  "sca": 0.214,
+  "adj_composite": 2.564,
+  "market_composite": 1.51,
+  "adj_gap": 1.05,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 98.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.19,
+    "pe": 10.8,
+    "price": 66.85,
+    "desc": "EPS -33.4%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 15.43,
+    "pe": 14.0,
+    "price": 216.02,
+    "desc": "EPS +5.1%/yr (FY23 revenue guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 16.09,
+    "pe": 15.3,
+    "price": 246.18,
+    "desc": "EPS +7.4%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 30.59,
+    "pe": 16.9,
+    "price": 516.97,
+    "desc": "EPS +48.0%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -33.6,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": -33.6,
+   "adj_gap": 1.17,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.48,
+   "epp_gap_pct": -33.6,
+   "adj_gap": 0.89,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.3,
+   "epp_gap_pct": -33.6,
+   "adj_gap": 1.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.36,
+   "epp_gap_pct": -33.6,
+   "adj_gap": 1.02,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -33.6,
+   "adj_gap": 1.35,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -46.9,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -33.6,
+   "adj_gap": 1.14,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "PNC (retrospective, 2023-10-27) ◉ BUY — Ratio B 0.33x (39.9% downside to Bear $66.85 / +121.3% upside to Bull $246.18) | Adj composite 2.56 vs market 1.51: gap +1.05 [UNDERVALUED] | -34% above the EPP floor $167.52 (12x FY23E $13.96) | Conservative 2-yr case: +98.3% total (+49.2%/yr) | At 8.0x FY23E the 15% hurdle price $147.11 sits at or below the BASE case; revenue -5.7% YoY in Q3 2023, forward revenues +2-2.5% (FY23 revenue guide (no Q4 2023 total)); crypto is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "PNC209",
+   "published": "2023-02-23",
+   "filed": "accepted 2023-02-22 16:06 ET (after the close), so dated the next trading day",
+   "title": "The PNC Financial Services Group, Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367623000020/pnc-20221231.htm",
+   "supports": "the statements (2020-2022): the FY22 history vintage; business, competition and risk factors"
+  },
+  {
+   "id": "PNC116",
+   "published": "2016-02-29",
+   "filed": "accepted 2016-02-26 18:10 ET (after the close), so dated the next trading day",
+   "title": "The PNC Financial Services Group, Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312516482577/d100758d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2011-2015): the FY15 history vintage; business, competition and risk factors; outlook words for 2016"
+  },
+  {
+   "id": "PNC128",
+   "published": "2017-03-01",
+   "filed": "accepted 2017-02-28 16:56 ET (after the close), so dated the next trading day",
+   "title": "The PNC Financial Services Group, Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312517062524/d300732d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2012-2016): the FY16 history vintage; business, competition and risk factors; outlook words for 2017"
+  },
+  {
+   "id": "PNC139",
+   "published": "2018-01-12",
+   "filed": "accepted 2018-01-12 06:55 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q4 2017 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367618000014/a4q17financialhighlightsan.htm",
+   "supports": "Q4 2017 diluted EPS, Tier 1 ratio, the company's comments; 2017 EPS excluding tax legislation and significant items"
+  },
+  {
+   "id": "PNC142",
+   "published": "2018-03-01",
+   "filed": "accepted 2018-02-28 17:20 ET (after the close), so dated the next trading day",
+   "title": "The PNC Financial Services Group, Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367618000032/pnc-12312017x10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2013-2017): the FY17 history vintage; business, competition and risk factors; outlook words for 2018"
+  },
+  {
+   "id": "PNC156",
+   "published": "2019-03-01",
+   "filed": "accepted 2019-03-01 09:19 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367619000015/pnc201810k.htm",
+   "supports": "the selected financial data and nonperforming assets (2014-2018): the FY18 history vintage; business, competition and risk factors; outlook words for 2019"
+  },
+  {
+   "id": "PNC177",
+   "published": "2020-08-04",
+   "filed": "accepted 2020-08-04 12:07 ET (during market hours)",
+   "title": "The PNC Financial Services Group, Inc. 8-K (Item 8.01) of August 4, 2020: the FY2019 10-K's financial data recast",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367620000117/exhibit991.htm",
+   "supports": "2015-2019 with the investment in BlackRock in discontinued operations: selected financial data (exhibit 99.1), statements (99.3)"
+  },
+  {
+   "id": "PNC183",
+   "published": "2021-02-26",
+   "filed": "accepted 2021-02-26 13:29 ET (during market hours)",
+   "title": "The PNC Financial Services Group, Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367621000025/pnc-20201231.htm",
+   "supports": "the selected financial data and nonperforming assets (2016-2020): the FY20 history vintage; business, competition and risk factors; outlook words for 2021"
+  },
+  {
+   "id": "PNC193",
+   "published": "2022-01-18",
+   "filed": "accepted 2022-01-18 06:54 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q4 2021 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367622000005/q42021financialhighlightsa.htm",
+   "supports": "Q4 2021 diluted EPS, Tier 1 ratio, the company's comments; 2021 and 2020 EPS excluding integration costs"
+  },
+  {
+   "id": "PNC196",
+   "published": "2022-02-28",
+   "filed": "accepted 2022-02-25 17:17 ET (after the close), so dated the next trading day",
+   "title": "The PNC Financial Services Group, Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367622000019/pnc-20211231.htm",
+   "supports": "the statements (2019-2021): the FY21 history vintage; business, competition and risk factors; outlook words for 2022"
+  },
+  {
+   "id": "PNC206",
+   "published": "2023-01-18",
+   "filed": "accepted 2023-01-18 06:38 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q4 2022 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367623000005/q42022financialhighlightsa.htm",
+   "supports": "Q4 2022 diluted EPS, Tier 1 ratio, the company's comments; 2022 and 2021 EPS excluding integration costs"
+  },
+  {
+   "id": "PNC207",
+   "published": "2023-01-18",
+   "filed": "accepted 2023-01-18 06:38 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q4 2022 financial supplement (8-K exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367623000005/q42022financialsupplement.htm",
+   "supports": "Q4 2022 income statement, loans and nonperforming assets, five quarters; full-year actuals"
+  },
+  {
+   "id": "PNC210",
+   "published": "2023-04-14",
+   "filed": "accepted 2023-04-14 06:45 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q1 2023 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367623000029/q12023financialhighlightsa.htm",
+   "supports": "Q1 2023 diluted EPS, Tier 1 ratio, the company's comments"
+  },
+  {
+   "id": "PNC211",
+   "published": "2023-04-14",
+   "filed": "accepted 2023-04-14 06:45 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q1 2023 financial supplement (8-K exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367623000029/q12023financialsupplement.htm",
+   "supports": "Q1 2023 income statement, loans and nonperforming assets, five quarters"
+  },
+  {
+   "id": "PNC213",
+   "published": "2023-07-18",
+   "filed": "accepted 2023-07-18 06:41 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q2 2023 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367623000050/q22023financialhighlightsa.htm",
+   "supports": "Q2 2023 diluted EPS, Tier 1 ratio, the company's comments; the quarterly dividend raised to $1.55"
+  },
+  {
+   "id": "PNC214",
+   "published": "2023-07-18",
+   "filed": "accepted 2023-07-18 06:41 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q2 2023 financial supplement (8-K exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367623000050/q22023financialsupplement.htm",
+   "supports": "Q2 2023 income statement, loans and nonperforming assets, five quarters"
+  },
+  {
+   "id": "PNC216",
+   "published": "2023-10-13",
+   "filed": "accepted 2023-10-13 06:55 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q3 2023 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367623000069/q32023financialhighlight.htm",
+   "supports": "Q3 2023 diluted EPS, Tier 1 ratio, the company's comments"
+  },
+  {
+   "id": "PNC217",
+   "published": "2023-10-13",
+   "filed": "accepted 2023-10-13 06:55 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q3 2023 financial supplement (8-K exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367623000069/q32023financialsupplement.htm",
+   "supports": "Q3 2023 income statement, loans and nonperforming assets, five quarters"
+  },
+  {
+   "id": "PNC215",
+   "published": "2023-07-18",
+   "filed": "accepted 2023-07-18 12:54 ET (during market hours)",
+   "title": "The PNC Financial Services Group, Inc. slides of the Q2 2023 earnings call (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367623000052/a2q23earningsslides_8k.htm",
+   "supports": "outlook for total revenue: the next quarter's and the year's, where given"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-10-27",
+   "title": "Yahoo Finance daily prices, PNC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PNC/history",
+   "supports": "close $111.24 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2013-10-28"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
