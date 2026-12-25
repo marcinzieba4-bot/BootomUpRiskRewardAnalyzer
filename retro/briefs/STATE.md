@@ -50,6 +50,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | DIS | 2022-2026 | session_01XUZFMj1asXDmUmdx9gmmeV | 12-25 14:55 | running |
 | AIG | 2022-2026 | session_01XUZFMhkv3Nasqv1oAota7y | 12-25 14:59 | running |
 | GE | 2022-2026 | session_01XUZFMhqQfm4TrJGX68kcgK | 12-25 15:07 | running |
+| CVS | 2022-2026 | session_01XUZFMjrnKKwXjWJ8YoNXwp | 12-25 15:10 | running |
 
 ## Decisions given to sessions
 
