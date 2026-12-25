@@ -6666,7 +6666,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   AMAT (in progress)
 <!-- AMAT notes end -->
 <!-- STT notes start -->
-  STT (in progress)
+  STT (State Street Corporation, NYSE: STT, CIK 93751), the two-hundred-and-first ticker, sits in `staging/retrospective/STT` (2008-01-04 to 2009-12-31, 105 dates, none refused;
+  `gen_stt.py`, `build_stt.py`, `sens_stt.py`). Yahoo's series is the priced share: 217 printed prices match, every close among them. EPS is the company's operating basis, which leaves out one-off
+  items alone in this range: $4.57 for FY2007 (GAAP $3.45), $5.21 then $5.61 for FY2008 (GAAP $3.89, $4.30). The 10-Ks print GAAP only, so the releases' figures stay. The yearly goals for operating revenue and EPS growth
+  are guides in numbers on that basis: ranges converted on the base they name, "flat" is 0%, words leave the last range; from 2009-10-20 $4.13-4.17. Signals are GAAP as published (revenue, assets under
+  custody, expense gap, servicing fees, margin). Two quarters are restated (`restated`): Q4 2008 by the 8-K of 2009-02-05, Q3 2009 by its 10-Q of 2009-11-06 (a $250M legal provision after the
+  release). The $3.7B extraordinary loss of May 2009 is outside the EPS line. Dividend $0.22, $0.23, $0.24, then $0.01 (2009-02-05). DURABLE, no live theme. CHEAP and BUY on all 105 dates: the price is under
+  the EPP floor on 92, and no reading tried moves a class. The next range starts on 2010-01-04: test FY2009 and what the operating basis does with the conduits' discount accretion, read CLOUD. Details:
+  retro/README.md, "STT". SERIES.md and FINDINGS.md are hindsight only.
 <!-- STT notes end -->
 <!-- TJX notes start -->
   TJX (The TJX Companies, Inc., NYSE: TJX, CIK 109198), the two-hundred-and-second ticker, sits in `staging/retrospective/TJX` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on the HD
