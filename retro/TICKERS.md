@@ -6687,7 +6687,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Ratio B and the gap make 221 dates RICH, the gap alone 32. Every signal at its best level moves 41 classes, a three-year P/E window 20, the last four quarters' EPS 8, the sales expected by segment 5. SERIES.md and FINDINGS.md are hindsight.
 <!-- GD notes end -->
 <!-- BAX notes start -->
-  BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 731 weekly dates 2008-01-04 to 2021-12-31, none refused). Method and checks: `retro/README.md`, "BAX".
+  BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 990 weekly dates 2008-01-04 to 2026-12-18, none refused). Method and checks: `retro/README.md`, "BAX".
   Fact sheet by `retro/generators/bax/gen_bax.py` (27 sources), builder and engine after MDT's. The fiscal year is the calendar year.
   EPS is the company's figure without the special items it lists, 1997 to 2008; the heparin recall stays in. Reported EPS moves 9 classes.
   Every release gives an EPS range for the year (its midpoint is the current EPS) and a sales range excluding currency for the next quarter (BASE).
@@ -6707,6 +6707,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Q3 FY19 is a print without EPS (n/r). With no sales range in numbers (April, July and October 2020) BASE takes the latest quarter's growth; in February 2021 the year's range. `notices` hold statements that change no field.
   Classes still follow the accounts: the median of 47-50x comes from 2011-2015 days priced with the distributed business (136 classes on one footing, all before February 2021). 2015 passes the one-off test narrowly once restated (6 classes).
   Hillrom, bought 2021-12-13, is quoted only: no print of the range holds its sales. EV and CRYPTO read and out of scope.
+  2022-2026 (`gen_bax_2022.py`, `BX112`-`BX147`): 259 dates, all CHEAP and BUY. EPS as reported: $2.53 for 2021 ($2.01 from the FY2023 10-K), then losses for 2022, 2023, 2024 and 2025, all out. GAAP ranges end in April 2023.
+  So fiscal 2021 anchors 193 dates, $2.01 from 2024-02-09 to the end, almost five years old by then. Fiscal 2023, restated to $0.36 without Kidney Care in February 2025, fails the one-off test: kept in, 96 dates turn RICH.
+  A guided loss (October 2022) and adjusted-only ranges (from July 2023) leave the last full year standing. The pro forma $0.91 for 2021 without Kidney Care is not used (0 classes). A three-year window moves 70, a five-year one 29.
+  BioPharma Solutions (2023) and Kidney Care (2025) were sold for cash: no factor; the label says while the anchor still holds one. Hillrom's sales stay in growth (0 classes).
+  From fiscal 2025 growth excluding currency is the company's operational, then organic figure; from February 2026 no quarter is guided. GLP1 is on the watch list under the FY2023 10-K only (text).
 <!-- BAX notes end -->
 <!-- GLW notes start -->
   GLW (Corning Incorporated, NYSE: GLW, CIK 24741, hundred-and-ninety-ninth ticker): 2008-2026, 990 weekly dates (2008-01-04 to 2026-12-18), none refused. `gen_glw.py`, `gen_glw_2010.py`, `gen_glw_2014.py`, `build_glw.py`, own rule-T thresholds.

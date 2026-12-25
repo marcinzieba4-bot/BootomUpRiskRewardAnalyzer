@@ -46,6 +46,17 @@ Added for 2018-2021 (facts by retro/generators/bax/gen_bax_2018.py; no earlier m
     vintages of their own day (2018-08-24, 2021-04-29);
   - 'notices' are company statements that change no field, quoted in the guide line: until the next vintage, or for a deal in its latest stage.
 
+Added for 2022-2026 (facts by retro/generators/bax/gen_bax_2022.py; no earlier model changes):
+  - a GAAP EPS range that a later release of the year replaces by a guided loss, or by a range without special items and amortization only, no longer
+    stands: the last full year in the history does (the LLY 2008 and CRM rule for a guided loss, the PFE 2016 rule for GAAP guidance that ends);
+  - fiscal 2022 to 2025 are losses as reported and out of the history and the P/E window; fiscal 2023, restated to $0.36 a share without the kidney
+    business, fails the one-off test and stays out;
+  - businesses sold for cash ('sold') are no distribution and no Yahoo factor; the EPS label says so while the year that stands still holds one (not in 'anchor_without');
+  - from the Q1 FY25 release growth excluding currency is the company's operational, from fiscal 2026 its organic figure ('basis_note'), the only ones
+    it prints; from the Q4 FY25 release no quarter is guided, so BASE takes the year's range (the r2 fallback);
+  - GENAI (live 2022-11-30) is scoped to other industries; GLP1 (2023-08-08) is in scope and on the watch list only while the latest 10-K names drugs
+    that cut demand through weight loss (the PEP GLP1 rule; text only).
+
 OFFSHORE and, from 2012-10-30, CLOUD, the live themes, are scoped to IT; ECOMMERCE, STREAMING and ENERGY_TRANSITION, live in 2015, EV and CRYPTO, live in 2020, to other industries. Kind DURABLE, risk 2: no Baxter 10-K read calls the business cyclical
 (the MU, CAT and SYK rule). The builder refuses events, a change of name and any other live theme until an encoding is decided.
 
@@ -53,7 +64,7 @@ Weekly dates (--weekly START END): one per ISO week, the week's last trading day
 the first trading day after it. Output goes to staging/retrospective/BAX.
 
 Usage
-  python3 retro/build_bax.py --weekly 2008-01-01 2009-12-31      # then 2010-01-04 2013-12-31, 2014-01-06 2017-12-31, 2018-01-01 2021-12-31
+  python3 retro/build_bax.py --weekly 2008-01-01 2009-12-31      # then 2010-01-04 2013-12-31, 2014-01-06 2017-12-31, 2018-01-01 2021-12-31, 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BAX/20*/ --no-index
 """
 import argparse
@@ -82,7 +93,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
               "bio_cc_pct", "gross_margin", "gross_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "rows", "next_print",
               "note", "fy_actual", "restated"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "eps_guide_note", "eps_quote", "rev_guide_cc", "rev_quote", "q_guide_cc", "q_period",
-              "q_quote", "q_side_quote", "rev_side_quote", "eps_unused", "eps_guide_amort", "eps_amort_quote", "q_unused"}
+              "q_quote", "q_side_quote", "rev_side_quote", "eps_unused", "eps_guide_amort", "eps_amort_quote", "q_unused", "basis_note"}
 NOTICE_KEYS = {"published", "source", "topic", "text", "quote"}
 DIVIDEND_KEYS = {"published", "source", "quarterly", "quote", "note"}
 LATER_FACTORS = lambda as_of: int(as_of < "2015-07-01")   # the number of factors in Yahoo's series after AS_OF, each undone below (asserted on every date)
@@ -94,6 +105,7 @@ ENGINE_GAAP = [    # the quarter's EPS as reported: the company's own figure als
 ENGINE_GAP = [     # a year out of the history
     ("Baxter's history holds ten years with no year excluded\n# (retro/README.md, \"BAX\"), so every rule is measured; each line is r2's.",
      "Baxter's history has a year or two excluded\n# (retro/README.md, \"BAX\"), and every rule is still measured; each line is r2's.")]
+ENGINE_GAPS = [(ENGINE_GAP[0][0], ENGINE_GAP[0][1].replace("a year or two excluded", "several years excluded"))]      # (BAX 2022-2026)
 ENGINE_AFTER = [   # the biopharmaceuticals business distributed
     ('"Plasma demand and hospital volumes slow"', '"Dialysis demand and hospital volumes slow"'),
     ('"Plasma pricing and product charges"', '"Product pricing and product charges"'),
@@ -102,7 +114,11 @@ ENGINE_NR = [      # ... and a discontinued operation in the latest print
     ('     "The business distributed on 2015-07-01"', '     "Not reported since the business was distributed"'),
     (" and BioScience ({_now(L['bio_cc_pct'], '%')} now)", "")]
 
+ENGINE_SOLD = [('"Dialysis demand and hospital volumes slow"', '"Hospital volumes and equipment orders slow"')]      # (BAX 2022-2026) a 10-K without the kidney business
 ENGINE_NOEPS = [("EPS {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])} \"", "EPS \"")]      # (BAX 2018-2021) preliminary results without an EPS
+
+
+KIDNEY_LINE = "Dialysis"                    # (BAX 2022-2026) the business line of a 10-K that still holds the kidney business
 
 
 fiscal_year = lambda day: int(day[:4])      # the fiscal year is the calendar year
@@ -270,8 +286,8 @@ def build(as_of, facts, raw, spx, engine, out):
     gq = next((g for g in reversed(guides) if g.get("q_period", "")[3:] == fy_now and g["source"] == latest["source"]), None)
     gl = next((g for g in reversed(guides) if g["source"] == latest["source"]), None)      # what the latest release guides
     unused = next((g for g in reversed(guides) if "eps_unused" in g), None)
-    if ge and unused and unused["published"] > ge["published"]:
-        sys.exit(f"{as_of}: an EPS range withdrawn during the year needs an encoding first")
+    if ge and unused and unused["published"] > ge["published"]:      # (BAX 2022-2026) a guided loss, or no GAAP range any more: the earlier range no longer stands
+        ge = None
     unused = unused["eps_unused"] if unused and not ge else None
     assert gl and (gq or gl.get("q_unused")) and (ge or unused), \
         (as_of, "every release gives the next quarter's sales range or the reason for none, and an EPS range or the reason for none: a date without them needs an encoding")
@@ -284,6 +300,8 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         kept = f"FY{last_fy % 100:02d}'s ${money(eps_now)}"
         eps_label = f"{fy_e}: {kept} stands, because {unused} ({guides[-1]['doc']})"
+        for x in [x for x in facts.get("sold", []) if x["published"] <= as_of and x["name"] not in h.get("anchor_without", [])]:      # (BAX 2022-2026) sold for cash since that year
+            eps_label += f"; that EPS still holds {x['name']}, sold for cash on {x['effective']}"
     if held:
         when = f"distributed on {held['effective']}" if held["completed"] <= as_of else f"whose distribution was set for {held['effective']}"
         eps_label += f"; that EPS still holds {held['name']}, {when}, which the price no longer does"
@@ -318,6 +336,9 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_words += f", the company's adjusted ${money(amort[0])}-{money(amort[1])} not used because it leaves out amortization too"
     guide_text = (f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in (ge or guides[-1], gr) if g))}): {eps_words}; {year_words} "
                   f"and {fwd_words}; no margin guide")
+    basis = next((g["basis_note"] for g in (gq, gr) if g and g["source"] == gl["source"] and "basis_note" in g), None)
+    if basis:                                          # (BAX 2022-2026)
+        guide_text += f". The growth ranges are {basis}"
     side = [g[k].rstrip(".") for g, k in ((gr, "rev_side_quote"), (gq, "q_side_quote")) if g and k in g]
     if side:                                           # the same guide without the divested or acquired business: words only (the ACN rule)
         guide_text += f". The release adds: '{'. '.join(side)}'"
@@ -371,26 +392,53 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: OFFSHORE and, from 2012-10-30, CLOUD are scoped to IT ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    read = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]          # by the day each goes live
+    read = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]          # by the day each goes live
     assert [k for _, k, _ in live] == read[:len(live)], (as_of, "a live theme needs its scope reading for BAX first", live)
     stage, watch, factors, why = "none", [], [], h["why"]
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers healthcare products"
     theme_summary = "no theme in the registry is live for a healthcare products company on this date; none has dated evidence"
-    if len(live) > 1:                                  # (BAX 2010-2013) every live theme with its registered scope (the SYK, MMM and MDT wording)
+    if len(live) > 1 and live[-1][1] != "GLP1":        # (BAX 2010-2013) every live theme with its registered scope (the SYK, MMM and MDT wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why = why.rstrip(".") + (f"; no disruption theme in the registry is live for a healthcare products company on this date (of the live themes, {scopes}: "
                                  f"none names healthcare products), so the watch list is empty; "
                                  f"{h['cloud_note'] if 'cloud_note' in h else '; '.join(h['theme_notes'][k] for _, k, _ in live[1:])}.")
         theme_summary = "no theme in the registry is live for a healthcare products company on this date (CLOUD and OFFSHORE are scoped to IT" + (
             f", {' and '.join(', '.join(k for _, k, _ in live[2:]).rsplit(', ', 1))} to other industries)" if len(live) > 2 else ")")
+    if live[-1][1] == "GLP1":                          # (BAX 2022-2026) in scope for a maker of cardiology, respiratory and dialysis devices; on the watch list only while a 10-K names such drugs
+        lf, _, sc = live[-1]
+        rest = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{x}'" for i, (_, k, x) in enumerate(live[:-1]))
+        why = (h["why"].rstrip(".") + f"; of the live themes, {rest}: none names healthcare products; " + "; ".join(h["theme_notes"][k] for _, k, _ in live[1:-1]) +
+               f"; GLP1 (live from {lf}) is scoped to '{sc}': read as in scope, as Baxter sells cardiology and respiratory devices{' and dialysis products' if KIDNEY_LINE in h['business_line'] else ''}; ")
+        ack = h.get("glp1_acknowledged")
+        if ack:
+            word = "a premium to" if pe_now_pctl >= 70 else "a discount to" if pe_now_pctl <= 30 else "near the middle of"
+            stage = "glp1"
+            watch = [{"theme": "GLP1", "status": "live, company-acknowledged; no market read",
+                      "reason": f"The {ack['doc']}: '{ack['quote']}'. The stock trades at {close / eps_now:.1f}x {fy_e_s}, {word} its own history. Re-file as DISRUPTION_EXPOSED (GLP1) only "
+                                "if dated evidence shows the market pricing fewer dialysis patients because of these drugs."}]
+            why += (f"the {ack['doc']} names drugs that slow kidney disease, 'including through weight loss', as a risk to demand, without a figure, so GLP1 is on the watch list, "
+                    "company-acknowledged with no market read (the PEP GLP1 rule; text only).")
+            sig_name, trigger = "GLP-1: dialysis risk in the 10-K", "Weight-loss drugs cut the number of dialysis patients"
+            theme_summary = "GLP1 is on the watch list (the 10-K names drugs that cut kidney disease through weight loss as a risk, without a figure); every other live theme is scoped to another industry"
+        else:
+            why += f"{h['glp1_note']}, so GLP1 stays off the watch list, which is empty (the PEP GLP1 rule)."
+            sig_name, trigger = "GLP-1: in scope, off the list", "A company filing names lower demand because of weight-loss drugs"
+            theme_summary = "GLP1 is in scope, but the 10-K names no such drug, so the watch list is empty; every other live theme is scoped to another industry"
     key_tail = ("BioScience is the largest business;\n"
                 "  the bear needs its plasma and recombinant proteins and the hospital and dialysis lines to slow at once.")
     if dist:                                           # (BAX 2014-2017) the business that stayed
         key_tail = ("The bear needs its dialysis products and\n"
                     "  its hospital products (intravenous solutions, infusion pumps, nutrition, anesthetics) to slow at once.")
+        if "anchor_without" in h and KIDNEY_LINE not in h["business_line"]:      # (BAX 2022-2026) the 10-K after the sale of the kidney business
+            key_tail = ("The bear needs its hospital products (intravenous solutions,\n"
+                        "  infusion pumps, nutrition, drugs) and its beds and monitors to slow at once.")
+        elif "anchor_without" in h:
+            key_tail = ("The bear needs its dialysis products, its hospital products\n"
+                        "  (intravenous solutions, infusion pumps, nutrition, drugs) and its beds and monitors to slow at once.")
         assert latest["bio_cc_pct"] is not None or h.get("without"), (as_of, "BioScience n/r before the history leaves the business out")
-    for a, c, on in [(a, c, on) for rules, on in ((ENGINE_GAAP, "adj_eps" in latest["raw"]), (ENGINE_GAP, gone), (ENGINE_AFTER, dist),
-                                                  (ENGINE_NR, dist and latest["bio_cc_pct"] is None), (ENGINE_NOEPS, latest["eps_q"] is None)) for a, c in rules]:
+    for a, c, on in [(a, c, on) for rules, on in ((ENGINE_GAAP, "adj_eps" in latest["raw"]), (ENGINE_GAP, 0 < len(gone) < 3), (ENGINE_GAPS, len(gone) > 2), (ENGINE_AFTER, dist),
+                                                  (ENGINE_NR, dist and latest["bio_cc_pct"] is None), (ENGINE_NOEPS, latest["eps_q"] is None),
+                                                  (ENGINE_SOLD, "anchor_without" in h and KIDNEY_LINE not in h["business_line"])) for a, c in rules]:
         if on:
             assert engine.count(a) == 1, (as_of, "an engine line to reword is gone", a)
             engine = engine.replace(a, c)

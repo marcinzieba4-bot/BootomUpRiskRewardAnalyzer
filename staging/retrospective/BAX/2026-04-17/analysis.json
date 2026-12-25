@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BAX",
+ "company": "Baxter International Inc.",
+ "as_of": "2026-04-17",
+ "price_date": "2026-04-17",
+ "price": 18.71,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); healthcare product signals with Baxter's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Baxter International Inc., through our subsidiaries, provides a broad portfolio of essential healthcare products, including sterile intravenous (IV) solutions; infusion systems and devices; parenteral nutrition therapies; inhaled anesthetics; generic injectable pharmaceuticals; surgical hemostat and sealant products; advanced surgical equipment; smart bed systems; patient monitoring and diagnostic technologies; and respiratory health devices' (BX116); the risk factors name pricing: 'If reimbursement or other payment for our current or future products is reduced or modified in the U.S. or in foreign countries'; the word cyclical does not occur in the FY2025 10-K; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names healthcare products; the FY2025 10-K names cloud-based computing as a risk to the security of its data, not as a rival to its products; it has no word on electronic commerce; none on streaming; it names climate change only as a risk to its own operations and costs; it does not name electric vehicles; nor cryptocurrency; it names artificial intelligence only as something its own products and operations use; GLP1 (live from 2023-08-08) is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': read as in scope, as Baxter sells cardiology and respiratory devices; the FY2025 10-K names no such drug, and the dialysis business is a discontinued operation in it, so GLP1 stays off the watch list, which is empty (the PEP GLP1 rule).",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Baxter International Inc., through our subsidiaries, provides a broad portfolio of essential healthcare products, including sterile intravenous (IV) solutions; infusion systems and devices; parenteral nutrition therapies; inhaled anesthetics; generic injectable pharmaceuticals; surgical hemostat and sealant products; advanced surgical equipment; smart bed systems; patient monitoring and diagnostic technologies; and respiratory health devices' (BX116); the risk factors name pricing: 'If reimbursement or other payment for our current or future products is reduced or modified in the U.S. or in foreign countries'; the word cyclical does not occur in the FY2025 10-K; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names healthcare products; the FY2025 10-K names cloud-based computing as a risk to the security of its data, not as a rival to its products; it has no word on electronic commerce; none on streaming; it names climate change only as a risk to its own operations and costs; it does not name electric vehicles; nor cryptocurrency; it names artificial intelligence only as something its own products and operations use; GLP1 (live from 2023-08-08) is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': read as in scope, as Baxter sells cardiology and respiratory devices; the FY2025 10-K names no such drug, and the dialysis business is a discontinued operation in it, so GLP1 stays off the watch list, which is empty (the PEP GLP1 rule).. durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.03x; -72% to EPP floor; model-vs-market gap +0.82; conservative 2yr +330%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.03,
+  "ratio_b_fmt": "-0.03x",
+  "epp": 66.33,
+  "epp_gap_pct": -71.8,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.65,
+  "sca": 0.19,
+  "adj_composite": 2.04,
+  "market_composite": 1.22,
+  "adj_gap": 0.82,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 330.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.93,
+    "pe": 23.4,
+    "price": 22,
+    "desc": "EPS -32.0%/yr (worst year FY17-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.04,
+    "pe": 40.0,
+    "price": 82,
+    "desc": "EPS +0.8%/yr (FY26 sales guide + margin + buyback); P/E at its 9.3-yr ex-FY16 ex-FY22 ex-FY23 ex-FY24 ex-FY25 median"
+   },
+   "BULL": {
+    "eps": 2.72,
+    "pe": 43.1,
+    "price": 117,
+    "desc": "EPS +16.3%/yr (FY17-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.53,
+    "pe": 54.3,
+    "price": 192,
+    "desc": "EPS +32.5%/yr (best 2-yr run FY17-FY21, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -71.8,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 330.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.1,
+   "epp_gap_pct": -71.8,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 330.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.1,
+   "epp_gap_pct": -71.8,
+   "adj_gap": 0.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 330.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -71.8,
+   "adj_gap": 0.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 330.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -71.8,
+   "adj_gap": 1.04,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 330.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -71.8,
+   "adj_gap": 1.12,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 330.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -74.1,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 330.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -71.8,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 330.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BAX (retrospective, 2026-04-17) ◉ BUY — Ratio B -0.03x (-17.6% downside to Bear $22 / +525.3% upside to Bull $117) | Adj composite 2.04 vs market 1.22: gap +0.82 [UNDERVALUED] | -72% above the EPP floor $66 (33x FY26E $2.01) | Conservative 2-yr case: +330.2% total (+165.1%/yr) | At 9.3x FY26E the 15% hurdle price $25 sits at or below the BASE case; sales at constant rates +3.0% and EPS -111.6% (as reported) in Q4 FY25, forward revenues +0% (FY26 sales guide excluding currency); GLP1 is in scope, but the 10-K names no such drug, so the watch list is empty; every other live theme is scoped to another industry.",
+ "sources": [
+  {
+   "id": "BX83",
+   "published": "2021-02-11",
+   "filed": "accepted 2021-02-11 08:12 ET, before the open",
+   "title": "Baxter International Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828021001867/0001628280-21-001867.txt",
+   "supports": "history vintage fiscal 2020: net sales, cost, shares, EPS from continuing operations, sales by business, cash flows, dividend"
+  },
+  {
+   "id": "BX112",
+   "published": "2022-02-23",
+   "filed": "accepted 2022-02-23 08:33 ET, before the open",
+   "title": "Baxter International Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828022003432/0001628280-22-003432.txt",
+   "supports": "history vintage fiscal 2021: net sales, cost, shares, EPS from continuing operations, sales by business, cash flows, dividend"
+  },
+  {
+   "id": "BX113",
+   "published": "2023-02-09",
+   "filed": "accepted 2023-02-09 07:24 ET, before the open",
+   "title": "Baxter International Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828023002864/0001628280-23-002864.txt",
+   "supports": "history vintage fiscal 2022: net sales, cost, shares, EPS from continuing operations, sales by business, cash flows, dividend"
+  },
+  {
+   "id": "BX114",
+   "published": "2024-02-09",
+   "filed": "accepted 2024-02-08 17:29 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828024003932/0001628280-24-003932.txt",
+   "supports": "history vintage fiscal 2023: net sales, cost, shares, EPS from continuing operations, sales by business, cash flows, dividend; fiscal 2021 and 2022 without BioPharma Solutions"
+  },
+  {
+   "id": "BX115",
+   "published": "2025-02-24",
+   "filed": "accepted 2025-02-21 17:15 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828025007201/0001628280-25-007201.txt",
+   "supports": "history vintage fiscal 2024: net sales, cost, shares, EPS from continuing operations, sales by business, cash flows, dividend; fiscal 2022 and 2023 without Kidney Care"
+  },
+  {
+   "id": "BX116",
+   "published": "2026-02-13",
+   "filed": "accepted 2026-02-12 16:46 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828026007733/0001628280-26-007733.txt",
+   "supports": "history vintage fiscal 2025: net sales, cost, shares, EPS from continuing operations, sales by business, cash flows, dividend"
+  },
+  {
+   "id": "BX129",
+   "published": "2025-02-20",
+   "filed": "accepted 2025-02-20 07:18 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 2.02): Q4 FY24 earnings release, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828025006558/0001628280-25-006558.txt",
+   "supports": "Q4 FY24 print: net sales, cost, growth excluding currency, diluted EPS; the guides it gives"
+  },
+  {
+   "id": "BX133",
+   "published": "2026-02-12",
+   "filed": "accepted 2026-02-12 07:17 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 2.02): Q4 FY25 earnings release, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828026007474/0001628280-26-007474.txt",
+   "supports": "Q4 FY25 print: net sales, cost, growth excluding currency, diluted EPS; the guides it gives; the quarterly dividend rate (Item 8.01)"
+  },
+  {
+   "id": "BX132",
+   "published": "2025-10-30",
+   "filed": "accepted 2025-10-30 07:17 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 2.02): Q3 FY25 earnings release, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828025047311/0001628280-25-047311.txt",
+   "supports": "Q3 FY25 print: net sales, cost, growth excluding currency, diluted EPS; the guides it gives"
+  },
+  {
+   "id": "BX146",
+   "published": "2025-02-07",
+   "filed": "accepted 2025-02-06 16:48 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. 8-K/A (Items 7.01 and 9.01): Kidney Care sold, price and pro forma statements",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828025004275/0001628280-25-004275.txt",
+   "supports": "the price; the pro forma statements are not used"
+  },
+  {
+   "id": "BX5",
+   "published": "2002-03-13",
+   "filed": "filed 2002-03-13 (EDGAR gives the filing date only)",
+   "title": "Baxter International Inc. FY2001 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000095013102000882/0000950131-02-000882.txt",
+   "supports": "fiscal 1997 net sales; fiscal 1999 diluted shares; rule T: fiscal 2000; the 2001 split"
+  },
+  {
+   "id": "BX10",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 21:33 ET (after the close), so dated the next trading day",
+   "title": "Baxter International Inc. FY2006 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000095013707002905/0000950137-07-002905.txt",
+   "supports": "history vintage fiscal 2006 (net sales, cost, shares, segments, cash flows); rule T: fiscal 2005-2006"
+  },
+  {
+   "id": "BX73",
+   "published": "2015-06-10",
+   "filed": "accepted 2015-06-10 09:00 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Items 5.02 and 8.01): the distribution approved",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000119312515218774/0001193125-15-218774.txt",
+   "supports": "ratio, record date and day of the distribution"
+  },
+  {
+   "id": "BX72",
+   "published": "2014-03-27",
+   "filed": "accepted 2014-03-27 07:33 ET, before the open",
+   "title": "Baxter International Inc. 8-K (Item 8.01): plan to form two companies, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/10456/000119312514117497/0001193125-14-117497.txt",
+   "supports": "the planned separation; the business that keeps the name"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-04-17",
+   "title": "Yahoo Finance daily prices, Baxter International Inc. common stock (NYSE: BAX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BAX/history",
+   "supports": "close $18.71 as traded on AS_OF, 52-week range, realized vol, beta, the 9.3-yr ex-FY16 ex-FY22 ex-FY23 ex-FY24 ex-FY25 P/E distribution from 2017-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
