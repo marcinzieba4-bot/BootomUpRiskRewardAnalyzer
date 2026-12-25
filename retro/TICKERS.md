@@ -6439,7 +6439,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $4.54, $3.35 from the 2010 net income range (9 dates), FY10's $2.99, FY11's $6.27, then $5.74 on the 2012 accounting for acquisition costs (vintages of 2012-04-19 and 2012-05-23) to the end
   of 2013. From Q2 2012 a release prints operating lines and adjustments: GAAP lines are their sums, benefits come with policyholder dividends. The dividend is four times the quarterly
   rate from 2013. CLOUD read, watch list empty. CHEAP 197, RICH 12. Next range: from 2014-01-06, test FY2013 on its Q4 release; add `theme_notes`. SERIES.md and FINDINGS.md are hindsight.
-  *Status 2026-12-25:* 314 weekly dates, 2008-01-04 to 2013-12-31.
+  2014-2017 (208 dates, none refused; `gen_met_2014.py`): anchors FY11's $5.74 (5 dates), FY13's $2.91 (52), $5.42 (51), $4.57 (52), FY16's $0.63 (39), then $3.04 without Brighthouse Financial (9). FY2016
+  passes the one-off test by a small margin ($636M of one-offs against $697M; 13 classes hang on it). The distribution of 2017-08-04 is a `distributions` record, Yahoo's 1122:1000 undone (0 classes as a split);
+  2016 is restated by the supplement of 2017-11-01, 2012-2016 by the 8-K of 2017-11-20, which brings FY2012 back at $1.36. No EPS guide in numbers; ECOMMERCE, STREAMING, ENERGY_TRANSITION read, watch list
+  empty. RICH 144, CHEAP 56, FAIR 8. Next range: from 2018-01-01, test FY2017 on its Q4 release (separation losses, Tax Act); a new vintage needs `theme_notes`, `cloud_note` and `without`.
+  *Status 2026-12-25:* 522 weekly dates, 2008-01-04 to 2017-12-29.
 <!-- MET notes end -->
 <!-- BNY notes start -->
   BNY (The Bank of New York Mellon Corporation, NYSE: BK on these dates, CIK 1390777; The Bank of New York Company, CIK 9626, to 2007-07-01), the hundred-and-eighty-ninth
