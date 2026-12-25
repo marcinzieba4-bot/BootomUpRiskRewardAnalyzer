@@ -395,12 +395,13 @@ def vint(sid, whyq, stores, capital, repo, repo_sid, seg, op_note, division):
     b = [num(c.strip()) for c in pr.split("|")[1:]]
     assert abs(a[0] + a[1] + a[2] - a[3]) < 0.15 and abs(a[3] - t["rev"][y]) < 0.15 and abs(b[3] - t["rev"][y0]) < 0.15, (seg, pr)
     ph = 0 if sid == F08 else 1                    # the FY2008 10-K names the pharmacy services segment first
+    quote(K[sid], "generally not seasonal in nature")
     whytxt = "; ".join(f"'{quote(K[sid], s)}'" for s in whyq)
     return {"published": SOURCES[sid]["published"], "sources": list(dict.fromkeys([sid] + [s for s in reversed(ORDER) if s in {*o["eps_sources"].values(), *o["revenue_sources"].values(),
                                                                                                          *o["shares_sources"].values()}])),
             "company": OLD if last == 2006 else NAME, "exchange": "NYSE", "fy_label": fl,
             "why": f"CVS: {whytxt} (the {k10}'s own words): drugstores {'with a pharmacy benefit manager' if last == 2006 else 'and a pharmacy benefit manager'}, whose sales are mostly "
-                   "prescriptions paid by third parties, so demand is steady and the pressure is on reimbursement; no disruption theme is live for it",
+                   "prescriptions paid by third parties and, by its own account, 'generally not seasonal in nature'; the pressure is on reimbursement; no disruption theme is live for it",
             "fiscal_year_ends": {**(END99 if sid != F08 else {"1999": "2000-01-01"}), **ENDS[sid]}, **o, "normalization": norm(last), "pe_window_start": None, "margin_signal_name": "Operating margin change",
             "prev_fy_op_margin": round((t["op"][y] + ex) / t["rev"][y] * 100, 2), "prev_fy_op_margin_note": f"{fl} operating profit {op_note.format(op=t['op'][y])} / net revenues ${t['rev'][y]:,.1f}M ({k10})",
             "prev_fy_gross_margin": round(t["gp"][y] / t["rev"][y] * 100, 2), "prev_fy_sales_growth": pct1(t["rev"][y0], t["rev"][y]), "prev_fy_comps": SAME[sid][y],
@@ -416,7 +417,7 @@ def vint(sid, whyq, stores, capital, repo, repo_sid, seg, op_note, division):
 COMP = "The retail drugstore business is highly competitive."
 BL = "CVS/pharmacy drugstores and the Caremark pharmacy benefit management business"
 V = [vint(F06, ["CVS Corporation (“CVS” or the “Company”) is a leader in the retail drugstore industry in the United States with net revenues of $43.8 billion in 2006.", COMP],
-          ("6,202 stores", "Total stores (end of year) | 6,202 | 5,471 | 5,375"), "no share repurchases in 2006", "Net cash provided by operating activities | 1,742.4 | 1,612.1 | 914.2", F06,
+          ("6,202 stores", "Total stores (end of year) | 6,202 | 5,471 | 5,375"), "no share repurchase in the FY06 cash flow statement", "Dividends paid | (140.9) | (131.6) | (119.8)", F06,
           "Net revenues | 40,285.6 | 3,683.7 | (155.5) | 43,813.8", "${op:,.1f}M less the $40.2M the company removes as the SAB 108 adjustments", BL),
      vint(F07, ["is the largest provider of prescriptions and related healthcare services in the United States", COMP],
           ("6,245 drugstores", "our retail pharmacy business included 6,245 retail drugstores"), "$5.4 billion of shares repurchased in 2007 under the $5.0 billion program of May 2007 and a tender offer",

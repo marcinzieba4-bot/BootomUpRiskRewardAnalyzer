@@ -878,7 +878,7 @@
    "company": "CVS Corporation",
    "exchange": "NYSE",
    "fy_label": "FY06",
-   "why": "CVS: 'CVS Corporation (“CVS” or the “Company”) is a leader in the retail drugstore industry in the United States with net revenues of $43.8 billion in 2006.'; 'The retail drugstore business is highly competitive.' (the FY2006 10-K's own words): drugstores with a pharmacy benefit manager, whose sales are mostly prescriptions paid by third parties, so demand is steady and the pressure is on reimbursement; no disruption theme is live for it",
+   "why": "CVS: 'CVS Corporation (“CVS” or the “Company”) is a leader in the retail drugstore industry in the United States with net revenues of $43.8 billion in 2006.'; 'The retail drugstore business is highly competitive.' (the FY2006 10-K's own words): drugstores with a pharmacy benefit manager, whose sales are mostly prescriptions paid by third parties and, by its own account, 'generally not seasonal in nature'; the pressure is on reimbursement; no disruption theme is live for it",
    "fiscal_year_ends": {
     "1997": "1997-12-27",
     "1998": "1998-12-26",
@@ -982,8 +982,8 @@
    "fcf_label": "FY06",
    "fcf_note": "net cash provided by operating activities $1,742.4M less additions to property and equipment $1,768.9M, before sale-leaseback proceeds",
    "cash_b": 0.531,
-   "cash_return_text": "no share repurchases in 2006",
-   "capital_quote": "Net cash provided by operating activities | 1,742.4 | 1,612.1 | 914.2",
+   "cash_return_text": "no share repurchase in the FY06 cash flow statement",
+   "capital_quote": "Dividends paid | (140.9) | (131.6) | (119.8)",
    "business_line": "CVS/pharmacy drugstores and the Caremark pharmacy benefit management business",
    "groups": [
     [
@@ -1015,7 +1015,7 @@
    "company": "CVS Caremark Corporation",
    "exchange": "NYSE",
    "fy_label": "FY07",
-   "why": "CVS: 'is the largest provider of prescriptions and related healthcare services in the United States'; 'The retail drugstore business is highly competitive.' (the FY2007 10-K's own words): drugstores and a pharmacy benefit manager, whose sales are mostly prescriptions paid by third parties, so demand is steady and the pressure is on reimbursement; no disruption theme is live for it",
+   "why": "CVS: 'is the largest provider of prescriptions and related healthcare services in the United States'; 'The retail drugstore business is highly competitive.' (the FY2007 10-K's own words): drugstores and a pharmacy benefit manager, whose sales are mostly prescriptions paid by third parties and, by its own account, 'generally not seasonal in nature'; the pressure is on reimbursement; no disruption theme is live for it",
    "fiscal_year_ends": {
     "1997": "1997-12-27",
     "1998": "1998-12-26",
@@ -1152,7 +1152,7 @@
    "company": "CVS Caremark Corporation",
    "exchange": "NYSE",
    "fy_label": "FY08",
-   "why": "CVS: 'is the largest provider of prescriptions and related health care services in the United States'; 'The retail drugstore business is highly competitive.' (the FY2008 10-K's own words): drugstores and a pharmacy benefit manager, whose sales are mostly prescriptions paid by third parties, so demand is steady and the pressure is on reimbursement; no disruption theme is live for it",
+   "why": "CVS: 'is the largest provider of prescriptions and related health care services in the United States'; 'The retail drugstore business is highly competitive.' (the FY2008 10-K's own words): drugstores and a pharmacy benefit manager, whose sales are mostly prescriptions paid by third parties and, by its own account, 'generally not seasonal in nature'; the pressure is on reimbursement; no disruption theme is live for it",
    "fiscal_year_ends": {
     "1999": "2000-01-01",
     "2008": "2008-12-31"
