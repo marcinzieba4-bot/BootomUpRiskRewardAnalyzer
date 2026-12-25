@@ -23,7 +23,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | USB | 2010-2013 | session_01XUZFMj7MtNosBqerWUkPS9 | 12-25 13:18 | merged: 209 dates, RICH 184, FAIR 19, CHEAP 6 (FY2008 and FY2009 excluded 82 classes, FY2009 alone 23, the 2010 slides' growth words as a guide 23, FY1999-2002 basis 13, FY2001 out 12) |
 | MDT | 2010-2013 | session_01XUZFMkyJ2JWk1f53ckrt11 | 12-25 13:18 | merged: 209 dates, CHEAP 191, FAIR 2, RICH 16, all BUY (five-year window 83 classes, three-year 144; convertible interest kept in 5; reported EPS 3) |
 | HPQ | 2010-2013 | session_01XUZFMiL4MJ4Boz2AY8Eoat | 12-25 13:21 | running |
-| DIS | 2010-2013 | session_01XUZFMmDMMe8ZEFuh8o8ikq | 12-25 13:21 | running |
+| DIS | 2010-2013 | session_01XUZFMmDMMe8ZEFuh8o8ikq | 12-25 13:21 | merged: 209 dates, CHEAP 132, FAIR 42, RICH 35 (five-year window 163 classes, three-year 165, last four quarters 33, every year as reported 22); corrected the buyback sentence in 48 models of 2009 (display only, 0 classes, outcomes untouched) |
 | CVS | 2010-2013 | session_01XUZFMjB7s3FvMay9NnJUfy | 12-25 13:21 | merged: 209 dates, CHEAP 190, RICH 14, FAIR 5 (five-year window 96 classes, growth at same-store sales 70, reported EPS for 2001-2006 24, adjusted EPS 9) |
 | GE | 2010-2013 | session_01XUZFMhiddTLqgnifEnM8QC | 12-25 13:21 | merged: 209 dates, RICH 166, CHEAP 36, FAIR 7 (FY2009's 42% EPS fall as BEAR 56 classes, five/three-year window 42/43, BASE flat 28, last four quarters 24) |
 | AIG | 2010-2013 | session_01XUZFMj7ZnXmkQhjQ1uLXoP | 12-25 13:31 | running |
