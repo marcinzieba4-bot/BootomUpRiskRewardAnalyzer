@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $53.77 | Allstate Q3 2013 results release | 2.20 | +0.10 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +18.4% | +3.8pp | +23.0% | ✓ |
 | 2013-12-27 | $53.65 | Allstate Q3 2013 results release | 2.20 | +0.10 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +22.0% | +5.8pp | +23.0% | ✓ |
 | 2013-12-31 | $54.54 | Allstate Q3 2013 results release | 2.20 | +0.08 | 0.97x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +19.4% | +3.6pp | +20.9% | ✓ |
+| 2014-01-10 | $54.09 | Allstate Q3 2013 results release | 2.20 | +0.09 | 0.95x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +11.9% | +3.4pp | +21.4% | ✓ |
+| 2014-01-17 | $52.90 | Allstate Q3 2013 results release | 2.20 | +0.13 | 0.91x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +14.3% | +7.6pp | +23.7% | ✓ |
+| 2014-01-24 | $50.62 | Allstate Q3 2013 results release | 2.20 | +0.31 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +20.2% | +9.2pp | +28.9% | ✓ |
+| 2014-01-31 | $51.20 | Allstate Q3 2013 results release | 2.20 | +0.29 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +22.9% | +9.7pp | +27.0% | ✓ |
+| 2014-02-07 | $52.76 | Allstate Q4 2013 results release | 2.40 | +0.45 | 0.87x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +24.5% | +15.4pp | +22.8% | ✗ |
+| 2014-02-14 | $52.96 | Allstate Q4 2013 results release | 2.40 | +0.44 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +25.1% | +19.3pp | +22.1% | ✗ |
+| 2014-02-21 | $53.86 | Allstate Q4 2013 results release | 2.40 | +0.42 | 0.91x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +23.1% | +14.4pp | +19.8% | ✓ |
+| 2014-02-28 | $54.26 | Allstate Q4 2013 results release | 2.40 | +0.30 | 0.93x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.9% | +13.9pp | +18.7% | ✓ |
+| 2014-03-07 | $55.71 | Allstate Q4 2013 results release | 2.40 | +0.27 | 0.99x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +21.0% | +10.2pp | +15.4% | ✓ |
+| 2014-03-14 | $55.13 | Allstate Q4 2013 results release | 2.40 | +0.28 | 0.97x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.1% | +8.1pp | +16.5% | ✓ |
+| 2014-03-21 | $56.06 | Allstate Q4 2013 results release | 2.40 | +0.26 | 1.01x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.5% | +9.1pp | +14.4% | ✓ |
+| 2014-03-28 | $55.80 | Allstate Q4 2013 results release | 2.40 | +0.27 | 0.99x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.0% | +10.0pp | +14.8% | ✓ |
+| 2014-04-04 | $56.41 | Allstate Q4 2013 results release | 2.40 | +0.26 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.1% | +9.0pp | +13.4% | ✓ |
+| 2014-04-11 | $55.29 | Allstate Q4 2013 results release | 2.40 | +0.29 | 0.97x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.1% | +8.1pp | +15.5% | ✓ |
+| 2014-04-17 | $55.77 | Allstate Q4 2013 results release | 2.40 | +0.27 | 0.99x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.7% | +7.8pp | +14.4% | ✓ |
+| 2014-04-25 | $56.11 | Allstate Q4 2013 results release | 2.40 | +0.27 | 1.01x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +21.2% | +4.7pp | +13.5% | ✓ |
+| 2014-05-02 | $57.18 | Allstate Q4 2013 results release | 2.40 | +0.25 | 1.06x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.5% | +3.5pp | +11.2% | ✓ |
+| 2014-05-08 | $57.98 | Allstate Q1 2014 results release | 2.05 | -0.14 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +19.8% | +5.8pp | +9.6% | ✓ |
+| 2014-05-16 | $57.74 | Allstate Q1 2014 results release | 2.05 | -0.12 | 1.10x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +21.1% | +6.7pp | +10.1% | ✓ |
+| 2014-05-23 | $58.38 | Allstate Q1 2014 results release | 2.05 | -0.14 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +18.6% | +6.5pp | +8.9% | ✓ |
+| 2014-05-30 | $58.26 | Allstate Q1 2014 results release | 2.05 | -0.12 | 1.12x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +19.8% | +6.4pp | +9.1% | ✓ |
+| 2014-06-06 | $59.32 | Allstate Q1 2014 results release | 2.05 | -0.15 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +18.1% | +5.7pp | +7.1% | ✓ |
+| 2014-06-13 | $59.01 | Allstate Q1 2014 results release | 2.05 | -0.15 | 1.16x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +17.4% | +5.8pp | +7.7% | ✓ |
+| 2014-06-20 | $58.82 | Allstate Q1 2014 results release | 2.05 | -0.03 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +17.3% | +6.9pp | +8.1% | ✓ |
+| 2014-06-27 | $58.69 | Allstate Q1 2014 results release | 2.05 | -0.03 | 1.14x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +16.7% | +10.5pp | +8.3% | ✓ |
+| 2014-07-03 | $58.97 | Allstate Q1 2014 results release | 2.05 | -0.03 | 1.16x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +22.1% | +11.9pp | +7.9% | ✓ |
+| 2014-07-11 | $58.20 | Allstate Q1 2014 results release | 2.05 | -0.02 | 1.12x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +24.3% | +11.5pp | +9.5% | ✓ |
+| 2014-07-18 | $58.06 | Allstate Q1 2014 results release | 2.05 | -0.01 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +23.6% | +9.9pp | +9.8% | ✓ |
+| 2014-07-25 | $57.94 | Allstate Q1 2014 results release | 2.05 | -0.00 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +23.6% | +9.8pp | +10.1% | ✓ |
+| 2014-08-01 | $58.14 | Allstate Q2 2014 results release | 2.15 | +0.03 | 1.21x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +21.8% | +4.7pp | +9.7% | ✓ |
+| 2014-08-08 | $59.67 | Allstate Q2 2014 results release | 2.15 | -0.01 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +20.0% | +2.8pp | +7.0% | ✓ |
+| 2014-08-15 | $60.69 | Allstate Q2 2014 results release | 2.15 | -0.13 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +18.3% | +2.1pp | +5.4% | ✓ |
+| 2014-08-22 | $61.22 | Allstate Q2 2014 results release | 2.15 | -0.15 | 1.40x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +16.4% | +2.5pp | +4.7% | ✓ |
+| 2014-08-29 | $61.49 | Allstate Q2 2014 results release | 2.15 | -0.15 | 1.41x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +15.8% | +2.8pp | +4.6% | ✓ |
+| 2014-09-05 | $61.35 | Allstate Q2 2014 results release | 2.15 | -0.14 | 1.40x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +16.4% | +3.7pp | +5.2% | ✓ |
+| 2014-09-12 | $61.00 | Allstate Q2 2014 results release | 2.15 | -0.14 | 1.38x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +16.3% | +3.4pp | +6.1% | ✓ |
+| 2014-09-19 | $62.20 | Allstate Q2 2014 results release | 2.15 | -0.16 | 1.46x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +12.4% | +1.8pp | +4.3% | ✓ |
+| 2014-09-26 | $61.41 | Allstate Q2 2014 results release | 2.15 | -0.14 | 1.41x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +15.4% | +2.8pp | +6.0% | ✓ |
+| 2014-10-03 | $61.73 | Allstate Q2 2014 results release | 2.15 | -0.14 | 1.43x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +14.8% | +0.7pp | +5.8% | ✓ |
+| 2014-10-10 | $61.16 | Allstate Q2 2014 results release | 2.15 | -0.13 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +16.0% | -1.9pp | +7.0% | ✓ |
+| 2014-10-17 | $60.64 | Allstate Q2 2014 results release | 2.15 | -0.11 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +18.4% | +1.2pp | +8.2% | ✓ |
+| 2014-10-24 | $62.57 | Allstate Q2 2014 results release | 2.15 | -0.16 | 1.49x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +12.2% | -1.6pp | +5.1% | ✓ |
+| 2014-10-31 | $64.85 | Allstate Q3 2014 results release | 2.15 | -0.03 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +7.9% | -1.7pp | +1.6% | ✓ |
+| 2014-11-07 | $66.25 | Allstate Q3 2014 results release | 2.15 | -0.05 | 1.38x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +4.6% | -4.4pp | -0.4% | ✓ |
+| 2014-11-14 | $66.58 | Allstate Q3 2014 results release | 2.15 | -0.06 | 1.40x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +9.9% | -0.4pp | -0.8% | ✓ |
+| 2014-11-21 | $67.40 | Allstate Q3 2014 results release | 2.15 | -0.07 | 1.45x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +10.8% | +0.1pp | -1.7% | ✓ |
+| 2014-11-28 | $68.15 | Allstate Q3 2014 results release | 2.15 | -0.08 | 1.50x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +9.4% | -1.1pp | -2.6% | ✓ |
+| 2014-12-05 | $68.68 | Allstate Q3 2014 results release | 2.15 | -0.09 | 1.54x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +6.1% | -4.2pp | -3.1% | ✓ |
+| 2014-12-12 | $67.42 | Allstate Q3 2014 results release | 2.15 | -0.06 | 1.45x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +11.7% | -5.1pp | -1.1% | ✓ |
+| 2014-12-19 | $69.89 | Allstate Q3 2014 results release | 2.15 | -0.11 | 1.62x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +10.0% | -3.4pp | -4.2% | ✓ |
+| 2014-12-26 | $70.93 | Allstate Q3 2014 results release | 2.15 | -0.13 | 1.70x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +8.7% | -3.8pp | -5.4% | ✓ |
+| 2015-01-02 | $70.12 | Allstate Q3 2014 results release | 2.15 | -0.11 | 1.64x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +9.3% | -3.8pp | -4.0% | ✓ |
+| 2015-01-09 | $70.42 | Allstate Q3 2014 results release | 2.15 | -0.12 | 1.66x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +7.4% | -7.8pp | -4.0% | ✓ |
+| 2015-01-16 | $70.84 | Allstate Q3 2014 results release | 2.15 | -0.13 | 1.72x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +7.9% | -9.1pp | -4.2% | ✓ |
+| 2015-01-23 | $71.43 | Allstate Q3 2014 results release | 2.15 | -0.15 | 1.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +7.3% | -7.3pp | -4.6% | ✓ |
+| 2015-01-30 | $69.79 | Allstate Q3 2014 results release | 2.15 | -0.11 | 1.67x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +12.0% | -6.5pp | -1.9% | ✓ |
+| 2015-02-06 | $70.93 | Allstate Q4 2014 results release | 1.85 | -0.29 | 0.54x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.6% | -2.0pp | -3.0% | ✓ |
+| 2015-02-13 | $71.46 | Allstate Q4 2014 results release | 1.85 | -0.29 | 0.55x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.9% | -0.2pp | -3.3% | ✓ |
+| 2015-02-20 | $71.60 | Allstate Q4 2014 results release | 1.85 | -0.30 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.9% | +0.4pp | -3.1% | ✓ |
+| 2015-02-27 | $70.60 | Allstate Q4 2014 results release | 1.85 | -0.27 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.9% | +2.2pp | -1.3% | ✓ |
+| 2015-03-06 | $69.14 | Allstate Q4 2014 results release | 1.85 | -0.14 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +21.4% | +2.6pp | +1.3% | ✓ |
+| 2015-03-13 | $69.56 | Allstate Q4 2014 results release | 1.85 | -0.16 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +21.8% | +2.0pp | +1.1% | ✓ |
+| 2015-03-20 | $71.46 | Allstate Q4 2014 results release | 1.85 | -0.30 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.9% | +2.2pp | -1.1% | ✓ |
+| 2015-03-27 | $70.05 | Allstate Q4 2014 results release | 1.85 | -0.16 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.5% | +1.6pp | +1.3% | ✓ |
+| 2015-04-02 | $71.45 | Allstate Q4 2014 results release | 1.85 | -0.30 | 0.57x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.7% | -0.8pp | -0.4% | ✓ |
+| 2015-04-10 | $72.03 | Allstate Q4 2014 results release | 1.85 | -0.31 | 0.58x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +16.5% | +0.3pp | -0.7% | ✓ |
+| 2015-04-17 | $70.87 | Allstate Q4 2014 results release | 1.85 | -0.29 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.7% | +1.6pp | +1.3% | ✓ |
+| 2015-04-24 | $70.95 | Allstate Q4 2014 results release | 1.85 | -0.30 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.7% | +1.4pp | +1.5% | ✓ |
+| 2015-05-01 | $69.95 | Allstate Q4 2014 results release | 1.85 | -0.16 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.2% | +2.7pp | +3.4% | ✓ |
+| 2015-05-07 | $67.72 | Allstate Q1 2015 results release | 2.00 | +0.18 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.0% | +11.0pp | +7.3% | ✓ |
+| 2015-05-15 | $67.60 | Allstate Q1 2015 results release | 2.00 | +0.18 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.9% | +11.6pp | +8.1% | ✓ |
+| 2015-05-22 | $67.60 | Allstate Q1 2015 results release | 2.00 | +0.18 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +29.3% | +12.7pp | +8.6% | ✓ |
+| 2015-05-29 | $67.32 | Allstate Q1 2015 results release | 2.00 | +0.19 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.9% | +13.2pp | +9.5% | ✓ |
+| 2015-06-05 | $66.48 | Allstate Q1 2015 results release | 2.00 | +0.22 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.3% | +13.8pp | +11.4% | ✓ |
+| 2015-06-12 | $67.37 | Allstate Q1 2015 results release | 2.00 | +0.17 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.5% | +14.4pp | +10.5% | ✓ |
+| 2015-06-19 | $66.45 | Allstate Q1 2015 results release | 2.00 | +0.21 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +38.6% | +18.2pp | +12.7% | ✓ |
+| 2015-06-26 | $65.83 | Allstate Q1 2015 results release | 2.00 | +0.24 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +38.4% | +18.1pp | +14.4% | ✓ |
+| 2015-07-02 | $64.99 | Allstate Q1 2015 results release | 2.00 | +0.26 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +40.2% | +19.2pp | +16.4% | ✓ |
+| 2015-07-10 | $66.19 | Allstate Q1 2015 results release | 2.00 | +0.21 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +38.3% | +17.1pp | +14.9% | ✓ |
+| 2015-07-17 | $67.59 | Allstate Q1 2015 results release | 2.00 | +0.14 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.9% | +15.1pp | +13.0% | ✓ |
+| 2015-07-24 | $68.32 | Allstate Q1 2015 results release | 2.00 | +0.12 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +35.3% | +12.3pp | +12.4% | ✓ |
+| 2015-07-31 | $68.95 | Allstate Q1 2015 results release | 2.00 | +0.09 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +35.1% | +13.5pp | +11.9% | ✓ |
+| 2015-08-05 | $62.50 | Allstate Q2 2015 results release | 2.05 | +0.33 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +55.0% | +32.9pp | +24.3% | ✓ |
+| 2015-08-14 | $63.86 | Allstate Q2 2015 results release | 2.05 | +0.27 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +52.0% | +30.0pp | +22.5% | ✓ |
+| 2015-08-21 | $61.25 | Allstate Q2 2015 results release | 2.05 | +0.37 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +55.7% | +28.4pp | +28.5% | ✓ |
+| 2015-08-28 | $58.63 | Allstate Q2 2015 results release | 2.05 | +0.45 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +58.6% | +31.4pp | +35.0% | ✓ |
+| 2015-09-04 | $57.04 | Allstate Q2 2015 results release | 2.05 | +0.50 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +62.2% | +28.8pp | +39.5% | ✓ |
+| 2015-09-11 | $58.14 | Allstate Q2 2015 results release | 2.05 | +0.47 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +61.6% | +30.4pp | +37.4% | ✓ |
+| 2015-09-18 | $57.57 | Allstate Q2 2015 results release | 2.05 | +0.49 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +61.9% | +29.4pp | +39.6% | ✓ |
+| 2015-09-25 | $58.99 | Allstate Q2 2015 results release | 2.05 | +0.43 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +59.0% | +25.1pp | +37.0% | ✓ |
+| 2015-10-02 | $59.15 | Allstate Q2 2015 results release | 2.05 | +0.41 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +60.8% | +26.7pp | +37.4% | ✓ |
+| 2015-10-09 | $60.44 | Allstate Q2 2015 results release | 2.05 | +0.37 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +58.7% | +28.0pp | +35.3% | ✓ |
+| 2015-10-16 | $61.20 | Allstate Q2 2015 results release | 2.05 | +0.34 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +55.5% | +25.4pp | +34.3% | ✓ |
+| 2015-10-23 | $61.68 | Allstate Q2 2015 results release | 2.05 | +0.32 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +55.2% | +27.3pp | +34.1% | ✓ |
+| 2015-10-30 | $61.88 | Allstate Q2 2015 results release | 2.05 | +0.30 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +56.4% | +28.5pp | +34.5% | ✓ |
+| 2015-11-04 | $62.89 | Allstate Q3 2015 results release | 2.05 | +0.23 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +59.9% | +32.7pp | +33.1% | ✓ |
+| 2015-11-13 | $62.41 | Allstate Q3 2015 results release | 2.05 | +0.24 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +63.7% | +31.6pp | +35.2% | ✓ |
+| 2015-11-20 | $63.34 | Allstate Q3 2015 results release | 2.05 | +0.19 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +62.7% | +34.9pp | +34.1% | ✓ |
+| 2015-11-27 | $62.84 | Allstate Q3 2015 results release | 2.05 | +0.22 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +62.1% | +33.5pp | +35.9% | ✓ |
+| 2015-12-04 | $64.49 | Allstate Q3 2015 results release | 2.05 | +0.14 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +65.0% | +34.6pp | +33.4% | ✓ |
+| 2015-12-11 | $61.47 | Allstate Q3 2015 results release | 2.05 | +0.28 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +71.1% | +34.6pp | +41.0% | ✓ |
+| 2015-12-18 | $61.33 | Allstate Q3 2015 results release | 2.05 | +0.28 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +74.4% | +35.6pp | +42.3% | ✓ |
+| 2015-12-24 | $63.14 | Allstate Q3 2015 results release | 2.05 | +0.19 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +69.3% | +34.7pp | +39.0% | ✓ |
+| 2015-12-31 | $62.09 | Allstate Q3 2015 results release | 2.05 | +0.24 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +73.2% | +37.7pp | +42.1% | ✓ |
+| 2016-01-08 | $58.23 | Allstate Q3 2015 results release | 2.05 | +0.41 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +78.9% | +31.3pp | +52.4% | ✓ |
+| 2016-01-15 | $58.13 | Allstate Q3 2015 results release | 2.05 | +0.42 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +80.5% | +27.5pp | +53.5% | ✓ |
+| 2016-01-22 | $58.53 | Allstate Q3 2015 results release | 2.05 | +0.39 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +83.2% | +29.9pp | +53.4% | ✓ |
+| 2016-01-29 | $60.60 | Allstate Q3 2015 results release | 2.05 | +0.32 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +66.4% | +14.6pp | +48.9% | ✓ |
+| 2016-02-05 | $63.37 | Allstate Q4 2015 results release | 2.05 | -0.36 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +54.4% | +9.0pp | +43.1% | ✓ |
+| 2016-02-12 | $63.91 | Allstate Q4 2015 results release | 2.05 | -0.37 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +46.3% | -0.8pp | +42.4% | ✓ |
+| 2016-02-19 | $64.00 | Allstate Q4 2015 results release | 2.05 | -0.37 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +52.9% | +5.8pp | +42.6% | ✓ |
+| 2016-02-26 | $64.32 | Allstate Q4 2015 results release | 2.05 | -0.38 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +52.7% | +5.5pp | +42.2% | ✓ |
+| 2016-03-04 | $65.38 | Allstate Q4 2015 results release | 2.05 | -0.40 | 1.60x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.6% | +5.7pp | +40.2% | ✗ |
+| 2016-03-11 | $65.52 | Allstate Q4 2015 results release | 2.05 | -0.40 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.0% | +8.9pp | +40.3% | ✗ |
+| 2016-03-18 | $67.23 | Allstate Q4 2015 results release | 2.05 | -0.45 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.4% | +10.7pp | +37.1% | ✗ |
+| 2016-03-24 | $66.19 | Allstate Q4 2015 results release | 2.05 | -0.41 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.8% | +12.1pp | +39.7% | ✗ |
+| 2016-04-01 | $68.23 | Allstate Q4 2015 results release | 2.05 | -0.46 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.2% | +11.5pp | +35.9% | ✗ |
+| 2016-04-08 | $66.84 | Allstate Q4 2015 results release | 2.05 | -0.43 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.9% | +16.3pp | +39.2% | ✗ |
+| 2016-04-15 | $66.60 | Allstate Q4 2015 results release | 2.05 | -0.42 | 1.73x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.1% | +17.0pp | +40.0% | ✗ |
+| 2016-04-22 | $65.74 | Allstate Q4 2015 results release | 2.05 | -0.40 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +54.0% | +21.9pp | +42.4% | ✗ |
+| 2016-04-29 | $65.05 | Allstate Q4 2015 results release | 2.05 | -0.38 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +55.4% | +21.7pp | +44.4% | ✗ |
+| 2016-05-06 | $67.10 | Allstate Q1 2016 results release | 1.90 | -0.59 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.2% | +11.4pp | +40.4% | ✗ |
+| 2016-05-13 | $67.38 | Allstate Q1 2016 results release | 1.90 | -0.59 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.4% | +9.5pp | +40.1% | ✗ |
+| 2016-05-20 | $67.15 | Allstate Q1 2016 results release | 1.90 | -0.58 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.7% | +9.1pp | +40.9% | ✗ |
+| 2016-05-27 | $67.68 | Allstate Q1 2016 results release | 1.90 | -0.60 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.4% | +11.4pp | +40.1% | ✗ |
+| 2016-06-03 | $67.43 | Allstate Q1 2016 results release | 1.90 | -0.59 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +43.7% | +9.2pp | +40.8% | ✗ |
+| 2016-06-10 | $67.46 | Allstate Q1 2016 results release | 1.90 | -0.59 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +43.4% | +6.6pp | +41.0% | ✗ |
+| 2016-06-17 | $66.42 | Allstate Q1 2016 results release | 1.90 | -0.55 | 1.71x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +45.8% | +7.0pp | +43.3% | ✗ |
+| 2016-06-24 | $66.26 | Allstate Q1 2016 results release | 1.90 | -0.55 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +43.8% | +3.9pp | +43.8% | ✗ |
+| 2016-07-01 | $69.56 | Allstate Q1 2016 results release | 1.90 | -0.64 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.6% | +1.8pp | +37.0% | ✗ |
+| 2016-07-08 | $69.66 | Allstate Q1 2016 results release | 1.90 | -0.64 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.7% | +2.7pp | +36.9% | ✗ |
+| 2016-07-15 | $69.49 | Allstate Q1 2016 results release | 1.90 | -0.64 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +38.0% | +4.0pp | +37.4% | ✗ |
+| 2016-07-22 | $69.20 | Allstate Q1 2016 results release | 1.90 | -0.63 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +39.4% | +6.3pp | +38.1% | ✗ |
+| 2016-07-29 | $68.33 | Allstate Q1 2016 results release | 1.90 | -0.60 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +43.0% | +9.0pp | +40.0% | ✗ |
+| 2016-08-05 | $68.84 | Allstate Q2 2016 results release | 1.85 | -0.54 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +46.9% | +12.5pp | +39.0% | ✗ |
+| 2016-08-12 | $69.13 | Allstate Q2 2016 results release | 1.85 | -0.56 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +47.1% | +13.1pp | +38.6% | ✗ |
+| 2016-08-19 | $69.17 | Allstate Q2 2016 results release | 1.85 | -0.56 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +49.0% | +14.2pp | +38.6% | ✗ |
+| 2016-08-26 | $68.32 | Allstate Q2 2016 results release | 1.85 | -0.53 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +50.2% | +13.4pp | +40.6% | ✗ |
+| 2016-09-02 | $68.95 | Allstate Q2 2016 results release | 1.85 | -0.54 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +50.5% | +13.2pp | +39.6% | ✗ |
+| 2016-09-09 | $67.96 | Allstate Q2 2016 results release | 1.85 | -0.51 | 1.52x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +51.9% | +12.6pp | +41.9% | ✗ |
+| 2016-09-16 | $67.41 | Allstate Q2 2016 results release | 1.85 | -0.49 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +53.1% | +12.8pp | +43.3% | ✓ |
+| 2016-09-23 | $68.49 | Allstate Q2 2016 results release | 1.85 | -0.53 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +53.3% | +13.6pp | +41.4% | ✗ |
+| 2016-09-30 | $69.18 | Allstate Q2 2016 results release | 1.85 | -0.55 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +47.3% | +8.3pp | +40.2% | ✗ |
+| 2016-10-07 | $68.43 | Allstate Q2 2016 results release | 1.85 | -0.51 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +50.2% | +11.8pp | +41.9% | ✗ |
+| 2016-10-14 | $69.33 | Allstate Q2 2016 results release | 1.85 | -0.54 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +39.0% | +4.9pp | +40.2% | ✗ |
+| 2016-10-21 | $67.55 | Allstate Q2 2016 results release | 1.85 | -0.48 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +48.8% | +15.1pp | +44.0% | ✗ |
+| 2016-10-28 | $67.53 | Allstate Q2 2016 results release | 1.85 | -0.48 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +41.4% | +12.0pp | +44.0% | ✓ |
+| 2016-11-04 | $66.72 | Allstate Q3 2016 results release | 1.85 | -0.43 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +39.0% | +3.9pp | +45.7% | ✓ |
+| 2016-11-11 | $69.64 | Allstate Q3 2016 results release | 1.85 | -0.53 | 1.67x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +39.2% | +6.3pp | +39.4% | ✗ |
+| 2016-11-18 | $72.02 | Allstate Q3 2016 results release | 1.85 | -0.60 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.7% | -1.1pp | +34.5% | ✓ |
+| 2016-11-25 | $72.38 | Allstate Q3 2016 results release | 1.85 | -0.61 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.6% | +2.4pp | +33.6% | ✗ |
+| 2016-12-02 | $70.61 | Allstate Q3 2016 results release | 1.85 | -0.55 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.0% | +1.1pp | +36.6% | ✗ |
+| 2016-12-09 | $72.47 | Allstate Q3 2016 results release | 1.85 | -0.61 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.2% | -0.5pp | +32.7% | ✓ |
+| 2016-12-16 | $74.11 | Allstate Q3 2016 results release | 1.85 | -0.65 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.5% | -8.0pp | +29.1% | ✓ |
+| 2016-12-23 | $74.58 | Allstate Q3 2016 results release | 1.85 | -0.66 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.5% | +0.5pp | +27.7% | ✗ |
+| 2016-12-30 | $74.12 | Allstate Q3 2016 results release | 1.85 | -0.65 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.1% | -0.1pp | +28.0% | ✓ |
+| 2017-01-06 | $74.15 | Allstate Q3 2016 results release | 1.85 | -0.65 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.0% | +0.5pp | +27.5% | ✗ |
+| 2017-01-13 | $73.89 | Allstate Q3 2016 results release | 1.85 | -0.64 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.4% | -1.0pp | +27.4% | ✓ |
+| 2017-01-20 | $74.54 | Allstate Q3 2016 results release | 1.85 | -0.66 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.4% | -2.5pp | +25.9% | ✓ |
+| 2017-01-27 | $75.59 | Allstate Q3 2016 results release | 1.85 | -0.68 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.4% | -2.0pp | +23.8% | ✓ |
+| 2017-02-03 | $77.48 | Allstate Q4 2016 results release | 2.50 | -0.02 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.9% | -3.2pp | +20.5% | ✓ |
+| 2017-02-10 | $78.88 | Allstate Q4 2016 results release | 2.50 | -0.06 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.4% | +0.3pp | +18.2% | ✗ |
+| 2017-02-17 | $80.44 | Allstate Q4 2016 results release | 2.50 | -0.11 | 3.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +21.5% | -0.7pp | +15.9% | ✓ |
+| 2017-02-24 | $80.91 | Allstate Q4 2016 results release | 2.50 | -0.12 | 3.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +20.5% | -1.6pp | +15.3% | ✓ |
+| 2017-03-03 | $81.86 | Allstate Q4 2016 results release | 2.50 | -0.15 | 3.58x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +20.3% | -1.5pp | +14.0% | ✓ |
+| 2017-03-10 | $82.05 | Allstate Q4 2016 results release | 2.50 | -0.15 | 3.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +17.9% | -1.7pp | +13.7% | ✓ |
+| 2017-03-17 | $82.85 | Allstate Q4 2016 results release | 2.50 | -0.17 | 3.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +18.6% | -4.3pp | +12.6% | ✓ |
+| 2017-03-24 | $80.99 | Allstate Q4 2016 results release | 2.50 | -0.11 | 3.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +20.5% | -3.2pp | +15.1% | ✓ |
+| 2017-03-31 | $81.49 | Allstate Q4 2016 results release | 2.50 | -0.11 | 3.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +19.8% | -4.3pp | +14.4% | ✓ |
+| 2017-04-07 | $81.11 | Allstate Q4 2016 results release | 2.50 | -0.10 | 3.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +23.0% | -4.0pp | +14.9% | ✓ |
+| 2017-04-13 | $80.58 | Allstate Q4 2016 results release | 2.50 | -0.07 | 2.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +24.7% | -4.5pp | +15.7% | ✓ |
+| 2017-04-21 | $79.73 | Allstate Q4 2016 results release | 2.50 | -0.04 | 2.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +25.6% | -2.3pp | +16.9% | ✓ |
+| 2017-04-28 | $81.29 | Allstate Q4 2016 results release | 2.50 | -0.10 | 3.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +24.1% | -3.4pp | +14.6% | ✓ |
+| 2017-05-04 | $85.57 | Allstate Q1 2017 results release | 2.35 | -0.50 | 4.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.2% | -8.1pp | +8.9% | ✓ |
+| 2017-05-12 | $84.13 | Allstate Q1 2017 results release | 2.35 | -0.45 | 3.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.7% | -6.1pp | +10.8% | ✓ |
+| 2017-05-19 | $84.13 | Allstate Q1 2017 results release | 2.35 | -0.45 | 3.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.8% | -6.4pp | +10.8% | ✓ |
+| 2017-05-26 | $86.50 | Allstate Q1 2017 results release | 2.35 | -0.52 | 4.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.4% | -5.8pp | +7.8% | ✓ |
+| 2017-06-02 | $86.67 | Allstate Q1 2017 results release | 2.35 | -0.52 | 4.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.3% | -2.5pp | +7.6% | ✓ |
+| 2017-06-09 | $87.37 | Allstate Q1 2017 results release | 2.35 | -0.53 | 4.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.4% | -2.9pp | +6.9% | ✓ |
+| 2017-06-16 | $89.82 | Allstate Q1 2017 results release | 2.35 | -0.58 | 6.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.7% | -5.2pp | +4.1% | ✓ |
+| 2017-06-23 | $88.08 | Allstate Q1 2017 results release | 2.35 | -0.55 | 5.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.0% | -6.2pp | +6.4% | ✓ |
+| 2017-06-30 | $88.44 | Allstate Q1 2017 results release | 2.35 | -0.55 | 5.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.0% | -6.4pp | +6.2% | ✓ |
+| 2017-07-07 | $89.19 | Allstate Q1 2017 results release | 2.35 | -0.56 | 5.61x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.2% | -6.4pp | +5.5% | ✓ |
+| 2017-07-14 | $89.05 | Allstate Q1 2017 results release | 2.35 | -0.55 | 5.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.7% | -5.9pp | +5.9% | ✓ |
+| 2017-07-21 | $89.16 | Allstate Q1 2017 results release | 2.35 | -0.56 | 5.59x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.8% | -6.8pp | +6.0% | ✓ |
+| 2017-07-28 | $90.50 | Allstate Q1 2017 results release | 2.35 | -0.58 | 6.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.7% | -8.8pp | +4.6% | ✓ |
+| 2017-08-03 | $93.93 | Allstate Q2 2017 results release | 2.65 | -0.39 | 17.74x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.1% | -7.6pp | +0.9% | ✓ |
+| 2017-08-11 | $93.95 | Allstate Q2 2017 results release | 2.65 | -0.38 | 17.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.6% | -9.1pp | +1.0% | ✓ |
+| 2017-08-18 | $92.92 | Allstate Q2 2017 results release | 2.65 | -0.37 | 12.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.9% | -8.3pp | +2.2% | ✓ |
+| 2017-08-25 | $92.02 | Allstate Q2 2017 results release | 2.65 | -0.35 | 10.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.7% | -6.0pp | +3.3% | ✓ |
+| 2017-09-01 | $89.78 | Allstate Q2 2017 results release | 2.65 | -0.32 | 7.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.2% | -4.0pp | +5.9% | ✓ |
+| 2017-09-08 | $89.61 | Allstate Q2 2017 results release | 2.65 | -0.31 | 7.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.7% | -3.4pp | +6.2% | ✓ |
+| 2017-09-15 | $90.88 | Allstate Q2 2017 results release | 2.65 | -0.33 | 8.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.5% | -4.0pp | +4.9% | ✓ |
+| 2017-09-22 | $90.53 | Allstate Q2 2017 results release | 2.65 | -0.33 | 8.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.3% | -0.5pp | +5.4% | ✓ |
+| 2017-09-29 | $91.91 | Allstate Q2 2017 results release | 2.65 | -0.34 | 10.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.4% | -0.4pp | +4.0% | ✓ |
+| 2017-10-06 | $93.29 | Allstate Q2 2017 results release | 2.65 | -0.36 | 11.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.2% | +0.4pp | +2.6% | ✗ |
+| 2017-10-13 | $92.34 | Allstate Q2 2017 results release | 2.65 | -0.35 | 10.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.9% | +0.6pp | +3.9% | ✗ |
+| 2017-10-20 | $92.97 | Allstate Q2 2017 results release | 2.65 | -0.35 | 11.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.6% | +0.6pp | +3.5% | ✗ |
+| 2017-10-27 | $93.73 | Allstate Q2 2017 results release | 2.65 | -0.36 | 12.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.4% | -2.7pp | +3.0% | ✓ |
+| 2017-11-03 | $97.84 | Allstate Q3 2017 results release | 2.30 | -0.76 | 45.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.0% | -10.5pp | -1.1% | ✓ |
+| 2017-11-10 | $99.12 | Allstate Q3 2017 results release | 2.30 | -0.78 | 84.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.9% | -10.9pp | -2.1% | ✓ |
+| 2017-11-17 | $100.17 | Allstate Q3 2017 results release | 2.30 | -0.79 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.6% | -10.4pp | -2.7% | ✓ |
+| 2017-11-24 | $99.08 | Allstate Q3 2017 results release | 2.30 | -0.77 | 80.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.8% | -8.7pp | -1.2% | ✓ |
+| 2017-12-01 | $103.10 | Allstate Q3 2017 results release | 2.30 | -0.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.7% | -11.1pp | -4.7% | ✓ |
+| 2017-12-08 | $102.50 | Allstate Q3 2017 results release | 2.30 | -0.81 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.1% | -10.4pp | -3.7% | ✓ |
+| 2017-12-15 | $103.97 | Allstate Q3 2017 results release | 2.30 | -0.83 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.2% | -13.3pp | -4.5% | ✓ |
+| 2017-12-22 | $104.11 | Allstate Q3 2017 results release | 2.30 | -0.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.9% | -13.0pp | -4.1% | ✓ |
+| 2017-12-29 | $104.71 | Allstate Q3 2017 results release | 2.30 | -0.83 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.5% | -14.5pp | -4.1% | ✓ |

@@ -6735,4 +6735,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $1.51 and FY12's $4.68 (from 2013-02-07). FY2008 stays out; the catastrophe years stay in at GAAP. The 8-K of 2012-05-02 restates 2007-2011 for the acquisition-cost rule and is a vintage of its own.
   EPS on operating income would move 115 to 129 classes, the catastrophe years taken out 204. Esurance, Lincoln Benefit Life and the pension charge are text (`capital`, new kind `charge`). CLOUD is read
   out of scope. Next range: test FY2013's one-offs on its own release; ECOMMERCE, STREAMING and ENERGY_TRANSITION need readings. Details: `retro/README.md`, "ALL 2010-2013".
+  **2014-2017** (208 dates to 2017-12-29, none refused; `gen_all_2014.py`): RICH 91, FAIR 72, CHEAP 45. The class follows the EPS year in force: FY13's $4.81 (from 2014-02-06), FY14's $6.27, FY15's $5.05 and
+  FY16's $4.67 (from 2017-02-02; all of 2017 is RICH on it). No year is restated; FY2008 stays out; FY2013 (net listed losses of $872M) and FY2016 (catastrophes above net income) stay at GAAP. EPS on operating income
+  would move 88 to 115 classes, FY2013's items added back 64. SquareTrade, Lincoln Benefit Life's closing and the planned seven segments are text. DURABLE on 104 dates, where the FY2014 and FY2015 10-Ks do not say
+  cyclical (label only). Four themes read out of scope. Next range: the Tax Act and the segment recast. Details: `retro/README.md`, "ALL 2014-2017".
 <!-- ALL notes end -->
