@@ -6449,6 +6449,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (44-46 classes). BASE runs on the quarter's revenue growth (54 classes on production). Production targets and the 2008 budget are display only.
   Signals: production, lease operating expense per Boe, revenue, EPS, pre-tax margin. Yahoo's three factors all precede the range and its series
   matches the 10-Ks' price tables of 1999-2008. Later ranges: see the end of the README section. `FINDINGS.md` and outcomes are hindsight.
+  2010-2013 (209 dates, none refused; `gen_apa_2010.py`, `sens_apa_2010.py`): FY2009 is a loss and excluded, so FY07 stands until the Q4 2010 print; FY2010 to
+  FY2012 stay at GAAP. FY2012's $4.92 passes the one-off test at 52% (the line is half), and all 47 dates from 2013-02-15 rest on it: RICH, CHEAP without the
+  year. Acquisitions, share issues and sales are `deals`, text only. CLOUD is out of scope; DURABLE stays. Q2 2010's release counts from 2010-07-21.
 <!-- APA notes end -->
 <!-- FDX notes start -->
   FDX (in progress)
