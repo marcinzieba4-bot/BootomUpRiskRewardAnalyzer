@@ -505,6 +505,232 @@
    "title": "eBay Q3 FY17 earnings release (8-K exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508817000048/0001065088-17-000048.txt",
    "supports": "the Q3 FY17 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB78": {
+   "published": "2018-02-01",
+   "filed": "accepted 2018-01-31 17:21 ET (after the close); public before the open of 2018-02-01",
+   "title": "eBay Q4 FY17 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q4 FY17 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508818000004/0001065088-18-000004.txt"
+  },
+  "EB79": {
+   "published": "2018-02-05",
+   "filed": "accepted 2018-02-05 08:57 ET (before the open)",
+   "title": "eBay Inc. 10-K for fiscal 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508818000009/0001065088-18-000009.txt"
+  },
+  "EB80": {
+   "published": "2018-04-26",
+   "filed": "accepted 2018-04-25 16:20 ET (after the close); public before the open of 2018-04-26",
+   "title": "eBay Q1 FY18 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q1 FY18 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508818000017/0001065088-18-000017.txt"
+  },
+  "EB81": {
+   "published": "2018-07-19",
+   "filed": "accepted 2018-07-18 16:19 ET (after the close); public before the open of 2018-07-19",
+   "title": "eBay Q2 FY18 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q2 FY18 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508818000030/0001065088-18-000030.txt"
+  },
+  "EB82": {
+   "published": "2018-10-31",
+   "filed": "accepted 2018-10-30 17:18 ET (after the close); public before the open of 2018-10-31",
+   "title": "eBay Q3 FY18 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q3 FY18 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508818000042/0001065088-18-000042.txt"
+  },
+  "EB83": {
+   "published": "2019-01-30",
+   "filed": "accepted 2019-01-29 16:22 ET (after the close); public before the open of 2019-01-30",
+   "title": "eBay Q4 FY18 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q4 FY18 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508819000003/0001065088-19-000003.txt"
+  },
+  "EB84": {
+   "published": "2019-01-31",
+   "filed": "accepted 2019-01-30 17:31 ET (after the close); public before the open of 2019-01-31",
+   "title": "eBay Inc. 10-K for fiscal 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508819000006/0001065088-19-000006.txt"
+  },
+  "EB85": {
+   "published": "2019-03-01",
+   "filed": "accepted 2019-03-01 08:04 ET (before the open)",
+   "title": "eBay press release of March 1, 2019: an operating review and a strategic review of the portfolio (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508819000012/0001065088-19-000012.txt"
+  },
+  "EB86": {
+   "published": "2019-04-24",
+   "filed": "accepted 2019-04-23 16:19 ET (after the close); public before the open of 2019-04-24",
+   "title": "eBay Q1 FY19 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q1 FY19 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508819000017/0001065088-19-000017.txt"
+  },
+  "EB87": {
+   "published": "2019-07-18",
+   "filed": "accepted 2019-07-17 16:16 ET (after the close); public before the open of 2019-07-18",
+   "title": "eBay Q2 FY19 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q2 FY19 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508819000033/0001065088-19-000033.txt"
+  },
+  "EB88": {
+   "published": "2019-10-24",
+   "filed": "accepted 2019-10-23 16:17 ET (after the close); public before the open of 2019-10-24",
+   "title": "eBay Q3 FY19 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q3 FY19 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508819000041/0001065088-19-000041.txt"
+  },
+  "EB89": {
+   "published": "2019-11-26",
+   "filed": "accepted 2019-11-25 17:04 ET (after the close); public before the open of 2019-11-26",
+   "title": "eBay 8-K of November 25, 2019: the agreement to sell StubHub (item 1.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312519300004/0001193125-19-300004.txt"
+  },
+  "EB90": {
+   "published": "2020-01-29",
+   "filed": "accepted 2020-01-28 16:16 ET (after the close); public before the open of 2020-01-29",
+   "title": "eBay Q4 FY19 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q4 FY19 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508820000003/0001065088-20-000003.txt"
+  },
+  "EB91": {
+   "published": "2020-02-03",
+   "filed": "accepted 2020-01-31 16:53 ET (after the close); public before the open of 2020-02-03",
+   "title": "eBay Inc. 10-K for fiscal 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508820000006/0001065088-20-000006.txt"
+  },
+  "EB92": {
+   "published": "2020-02-14",
+   "filed": "accepted 2020-02-13 17:26 ET (after the close); public before the open of 2020-02-14",
+   "title": "eBay guidance update of February 13, 2020: 2020 without StubHub (8-K exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508820000009/0001065088-20-000009.txt"
+  },
+  "EB93": {
+   "published": "2020-02-14",
+   "filed": "accepted 2020-02-13 17:27 ET (after the close); public before the open of 2020-02-14",
+   "title": "eBay 8-K of February 13, 2020: the sale of StubHub completed (item 2.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508820000010/0001065088-20-000010.txt"
+  },
+  "EB94": {
+   "published": "2020-04-09",
+   "filed": "accepted 2020-04-08 16:32 ET (after the close); public before the open of 2020-04-09",
+   "title": "eBay statements of the eight quarters of 2018 and 2019 without StubHub (8-K of April 8, 2020, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508820000013/0001065088-20-000013.txt"
+  },
+  "EB95": {
+   "published": "2020-04-30",
+   "filed": "accepted 2020-04-29 16:23 ET (after the close); public before the open of 2020-04-30",
+   "title": "eBay Q1 FY20 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q1 FY20 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508820000015/0001065088-20-000015.txt"
+  },
+  "EB96": {
+   "published": "2020-06-04",
+   "filed": "accepted 2020-06-04 09:02 ET (before the open)",
+   "title": "eBay press release of June 4, 2020: the second-quarter ranges raised (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508820000024/0001065088-20-000024.txt"
+  },
+  "EB97": {
+   "published": "2020-07-21",
+   "filed": "accepted 2020-07-21 08:14 ET (before the open)",
+   "title": "eBay 8-K of July 21, 2020: the agreement to transfer Classifieds to Adevinta (item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000155278120000426/0001552781-20-000426.txt"
+  },
+  "EB98": {
+   "published": "2020-07-29",
+   "filed": "accepted 2020-07-28 16:19 ET (after the close); public before the open of 2020-07-29",
+   "title": "eBay Q2 FY20 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q2 FY20 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508820000027/0001065088-20-000027.txt"
+  },
+  "EB99": {
+   "published": "2020-10-02",
+   "filed": "accepted 2020-10-01 16:33 ET (after the close); public before the open of 2020-10-02",
+   "title": "eBay statements of the six quarters to June 30, 2020 without StubHub and Classifieds (8-K of October 1, 2020, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508820000032/0001065088-20-000032.txt"
+  },
+  "EB100": {
+   "published": "2020-10-29",
+   "filed": "accepted 2020-10-28 16:07 ET (after the close); public before the open of 2020-10-29",
+   "title": "eBay Q3 FY20 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q3 FY20 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508820000035/0001065088-20-000035.txt"
+  },
+  "EB101": {
+   "published": "2021-02-04",
+   "filed": "accepted 2021-02-03 16:08 ET (after the close); public before the open of 2021-02-04",
+   "title": "eBay Q4 FY20 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q4 FY20 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508821000004/0001065088-21-000004.txt"
+  },
+  "EB102": {
+   "published": "2021-02-05",
+   "filed": "accepted 2021-02-04 16:15 ET (after the close); public before the open of 2021-02-05",
+   "title": "eBay Inc. 10-K for fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508821000006/0001065088-21-000006.txt"
+  },
+  "EB103": {
+   "published": "2021-04-29",
+   "filed": "accepted 2021-04-28 16:08 ET (after the close); public before the open of 2021-04-29",
+   "title": "eBay Q1 FY21 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q1 FY21 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508821000009/0001065088-21-000009.txt"
+  },
+  "EB104": {
+   "published": "2021-06-24",
+   "filed": "accepted 2021-06-24 06:01 ET (before the open)",
+   "title": "eBay 8-K of June 24, 2021: the agreement to sell 80.01% of eBay Korea (item 1.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000155278121000547/0001552781-21-000547.txt"
+  },
+  "EB105": {
+   "published": "2021-06-25",
+   "filed": "accepted 2021-06-25 06:00 ET (before the open)",
+   "title": "eBay 8-K of June 25, 2021: the transfer of Classifieds to Adevinta completed (item 2.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000155278121000551/0001552781-21-000551.txt"
+  },
+  "EB106": {
+   "published": "2021-07-14",
+   "filed": "accepted 2021-07-13 16:05 ET (after the close); public before the open of 2021-07-14",
+   "title": "eBay statements of the nine quarters to March 31, 2021 without eBay Korea (8-K of July 13, 2021, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508821000021/0001065088-21-000021.txt"
+  },
+  "EB107": {
+   "published": "2021-07-14",
+   "filed": "accepted 2021-07-14 07:55 ET (before the open)",
+   "title": "eBay 8-K of July 14, 2021: the agreement to sell a part of the Adevinta shares (item 1.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000155278121000586/0001552781-21-000586.txt"
+  },
+  "EB108": {
+   "published": "2021-08-12",
+   "filed": "accepted 2021-08-11 16:07 ET (after the close); public before the open of 2021-08-12",
+   "title": "eBay Q2 FY21 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q2 FY21 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508821000027/0001065088-21-000027.txt"
+  },
+  "EB109": {
+   "published": "2021-10-28",
+   "filed": "accepted 2021-10-27 16:11 ET (after the close); public before the open of 2021-10-28",
+   "title": "eBay Q3 FY21 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q3 FY21 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508821000037/0001065088-21-000037.txt"
+  },
+  "EB110": {
+   "published": "2021-11-15",
+   "filed": "accepted 2021-11-15 08:00 ET (before the open)",
+   "title": "eBay 8-K of November 15, 2021: the sale of 80.01% of eBay Korea completed (items 7.01 and 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000155278121000815/0001552781-21-000815.txt"
+  },
+  "EB111": {
+   "published": "2021-11-19",
+   "filed": "accepted 2021-11-18 16:19 ET (after the close); public before the open of 2021-11-19",
+   "title": "eBay 8-K of November 18, 2021: the sale of a part of the Adevinta shares completed (item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000155278121000821/0001552781-21-000821.txt"
+  },
+  "EB112": {
+   "published": "2021-12-16",
+   "filed": "accepted 2021-12-15 16:59 ET (after the close); public before the open of 2021-12-16",
+   "title": "eBay press release of December 15, 2021: merchandise volume redefined, with past quarters (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508821000043/0001065088-21-000043.txt"
   }
  },
  "splits": [
@@ -2033,6 +2259,954 @@
     "ECOMMERCE": "eBay is itself an online marketplace (the FY2016 10-K: its users can 'find, buy, sell and pay for similar items through a variety of competing online, mobile and offline channels')",
     "STREAMING": "the FY2016 10-K does not use the word streaming",
     "ENERGY_TRANSITION": "the FY2016 10-K does not use the words oil, gas or coal"
+   }
+  },
+  {
+   "published": "2018-02-05",
+   "published_note": "FY2017 10-K",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY17",
+   "business_line": "online marketplaces, tickets (StubHub) and classifieds",
+   "sources": [
+    "EB79",
+    "EB74",
+    "EB68",
+    "EB60",
+    "EB52",
+    "EB47"
+   ],
+   "eps_normalized": {
+    "2008": 1.36,
+    "2009": 1.83,
+    "2010": 1.36,
+    "2012": 1.47,
+    "2013": 1.57,
+    "2015": 1.6
+   },
+   "eps_published": {
+    "2008": "2013-02-01",
+    "2009": "2014-02-03",
+    "2010": "2015-02-06",
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2015": "2018-02-05"
+   },
+   "revenue_usd_b": {
+    "2008": 8.541,
+    "2009": 8.727,
+    "2010": 9.156,
+    "2011": 6.612,
+    "2012": 7.371,
+    "2013": 8.257,
+    "2014": 8.79,
+    "2015": 8.592,
+    "2016": 8.979,
+    "2017": 9.567
+   },
+   "diluted_shares_m": {
+    "2008": 1313.0,
+    "2009": 1305.0,
+    "2010": 1327.0,
+    "2011": 1313.0,
+    "2012": 1313.0,
+    "2013": 1313.0,
+    "2014": 1251.0,
+    "2015": 1220.0,
+    "2016": 1144.0,
+    "2017": 1064.0
+   },
+   "shares_published": {
+    "2008": "2013-02-01",
+    "2009": "2014-02-03",
+    "2010": "2015-02-06",
+    "2011": "2016-02-02",
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2014": "2018-02-05",
+    "2015": "2018-02-05",
+    "2016": "2018-02-05",
+    "2017": "2018-02-05"
+   },
+   "normalization": "GAAP diluted EPS to the cent as printed, each year from the latest 10-K that reports it: from continuing operations, without PayPal and the enterprise unit, from FY11 on; as the earlier 10-Ks print them, with PayPal, for the years before; FY09 $1.83 holds the gain on the sale of Skype and related items ($1,407.5M of gains), the settlement with Joltid ($343.2M of charges): all listed one-off items net to $1,026.1M of gains before tax against $1,363.0M of net income without them, so the one-off test keeps the year; FY2011 is left out on the continuing basis (GAAP $2.11): its listed one-off items net to $1,423.4M of gains before tax, the sale of the Skype stake the largest, more than the $1,352.6M of income without them (the one-off test); FY2014 is left out: GAAP $(0.69) from continuing operations, a loss after a tax charge of about $3.0B on foreign earnings of prior years (the one-off test); FY2016 is left out: GAAP $6.37 from continuing operations holds listed one-off benefits of $5,988.0M, a tax benefit of $4,603.0M and gains on investments of $1,369.0M the largest, more than the $1,297.0M of income without them (the one-off test); FY2017 is left out: GAAP $(0.95) from continuing operations, a loss after listed one-off charges, less benefits, of $2,697.0M, the tax charge of the Tax Cuts and Jobs Act ($3,142.0M) the largest (the one-off test)",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 23.68,
+   "prev_fy_op_margin_note": "$2,265.0M of $9,567.0M (FY2017 10-K)",
+   "prev_fy_op_margin_like": 23.68,
+   "prev_fy_pretax_margin": 22.5,
+   "prev_fy_pretax_margin_note": "income before income taxes $2,276.0M from continuing operations without $123.0M of net gains on investments, a warrant and the sale of a business",
+   "prev_fy_gross_margin": 76.77,
+   "prev_fy_sales_growth": 6.5,
+   "tax_rate": 0.216,
+   "tax_note": "provision $3,288.0M without $2,823.0M of one-off tax charges, less benefits, over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplace",
+     7.642,
+     5.5
+    ],
+    [
+     "StubHub",
+     1.01,
+     7.8
+    ],
+    [
+     "Classifieds",
+     0.897,
+     13.4
+    ]
+   ],
+   "groups_basis": "FY17 net revenues by platform (EB79)",
+   "fcf_label": "FY17",
+   "fcf_b": 2.48,
+   "fcf_note": "cash from continuing operations $3,146.0M less purchases of property and equipment $666.0M, FY2017 10-K",
+   "cash_return_text": "FY17 stock repurchases $2,746.0M; no dividend paid in the year; 'To date, we have not paid cash dividends on our stock.' (FY2017 10-K); 'In January 2018, our board of directors authorized an additional $6.0 billion stock repurchase program, with no expiration from the date of authorization.'",
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'To date, we have not paid cash dividends on our stock.' (FY2017 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2017 10-K describes its trade so: 'eBay Inc. is a global commerce leader, which includes our Marketplace, StubHub and Classifieds platforms.'; rivals: 'We encounter vigorous competition in our business from numerous sources.'; demand: 'Our operations and performance depend significantly on global and regional economic conditions.'; the word cyclical is not in that 10-K",
+   "theme_reads": {
+    "CLOUD": "the FY2017 10-K does not use the word cloud",
+    "ECOMMERCE": "eBay is itself an online marketplace (the FY2017 10-K: its users can 'find, buy, sell and pay for similar items through a variety of competing online, mobile and offline channels')",
+    "STREAMING": "the FY2017 10-K does not use the word streaming",
+    "ENERGY_TRANSITION": "the FY2017 10-K does not use the words oil, gas or coal"
+   },
+   "eps_excluded": {
+    "2011": {
+     "gaap": 2.11,
+     "reason": "the one-off test on the restated basis",
+     "net_benefits_k": 1423397.0,
+     "net_income_k": 2776000.0
+    },
+    "2014": {
+     "gaap": -0.69,
+     "reason": "the one-off test",
+     "tax_charge_k": 3039000,
+     "net_income_k": -865000.0
+    },
+    "2016": {
+     "gaap": 6.37,
+     "reason": "the one-off test",
+     "net_benefits_k": 5988000.0,
+     "net_income_k": 7285000.0
+    },
+    "2017": {
+     "gaap": -0.95,
+     "reason": "the one-off test",
+     "net_charges_k": 2697000.0,
+     "net_income_k": -1012000.0
+    }
+   }
+  },
+  {
+   "published": "2019-01-31",
+   "published_note": "FY2018 10-K",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY18",
+   "business_line": "online marketplaces, tickets (StubHub) and classifieds",
+   "sources": [
+    "EB84",
+    "EB79",
+    "EB74",
+    "EB68",
+    "EB60",
+    "EB52"
+   ],
+   "eps_normalized": {
+    "2009": 1.83,
+    "2010": 1.36,
+    "2012": 1.47,
+    "2013": 1.57,
+    "2015": 1.6,
+    "2018": 2.55
+   },
+   "eps_published": {
+    "2009": "2014-02-03",
+    "2010": "2015-02-06",
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2015": "2019-01-31",
+    "2018": "2019-01-31"
+   },
+   "revenue_usd_b": {
+    "2009": 8.727,
+    "2010": 9.156,
+    "2011": 6.612,
+    "2012": 7.371,
+    "2013": 8.257,
+    "2014": 8.79,
+    "2015": 8.592,
+    "2016": 9.298,
+    "2017": 9.927,
+    "2018": 10.746
+   },
+   "diluted_shares_m": {
+    "2009": 1305.0,
+    "2010": 1327.0,
+    "2011": 1313.0,
+    "2012": 1313.0,
+    "2013": 1313.0,
+    "2014": 1251.0,
+    "2015": 1220.0,
+    "2016": 1144.0,
+    "2017": 1064.0,
+    "2018": 991.0
+   },
+   "shares_published": {
+    "2009": "2014-02-03",
+    "2010": "2015-02-06",
+    "2011": "2016-02-02",
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2014": "2019-01-31",
+    "2015": "2019-01-31",
+    "2016": "2019-01-31",
+    "2017": "2019-01-31",
+    "2018": "2019-01-31"
+   },
+   "normalization": "GAAP diluted EPS to the cent as printed, each year from the latest 10-K that reports it: from continuing operations, without PayPal and the enterprise unit, from FY11 on; as the earlier 10-Ks print them, with PayPal, for the years before; revenue of 2016 and 2017 on the revenue standard adopted in 2018, 2015 and earlier not; FY09 $1.83 holds the gain on the sale of Skype and related items ($1,407.5M of gains), the settlement with Joltid ($343.2M of charges): all listed one-off items net to $1,026.1M of gains before tax against $1,363.0M of net income without them, so the one-off test keeps the year; FY2011 is left out on the continuing basis (GAAP $2.11): its listed one-off items net to $1,423.4M of gains before tax, the sale of the Skype stake the largest, more than the $1,352.6M of income without them (the one-off test); FY2014 is left out: GAAP $(0.69) from continuing operations, a loss after a tax charge of about $3.0B on foreign earnings of prior years (the one-off test); FY2016 is left out: GAAP $6.37 from continuing operations holds listed one-off benefits of $5,988.0M, a tax benefit of $4,603.0M and gains on investments of $1,369.0M the largest, more than the $1,297.0M of income without them (the one-off test); FY2017 is left out: GAAP $(0.95) from continuing operations, a loss after listed one-off charges, less benefits, of $2,697.0M, the tax charge of the Tax Cuts and Jobs Act ($3,142.0M) the largest (the one-off test)",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 20.68,
+   "prev_fy_op_margin_note": "$2,222.0M of $10,746.0M (FY2018 10-K)",
+   "prev_fy_op_margin_like": 20.68,
+   "prev_fy_pretax_margin": 19.12,
+   "prev_fy_pretax_margin_note": "income before income taxes $2,718.0M from continuing operations without $663.0M of net gains on investments, a warrant and the sale of a business",
+   "prev_fy_gross_margin": 77.83,
+   "prev_fy_sales_growth": 8.3,
+   "tax_rate": 0.3221,
+   "tax_note": "provision $190.0M before $472.0M of one-off tax benefits over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplace",
+     8.641,
+     8.0
+    ],
+    [
+     "StubHub",
+     1.068,
+     5.6
+    ],
+    [
+     "Classifieds",
+     1.022,
+     13.9
+    ]
+   ],
+   "groups_basis": "FY18 net revenues by platform (EB84)",
+   "fcf_label": "FY18",
+   "fcf_b": 2.01,
+   "fcf_note": "cash from continuing operations $2,661.0M less purchases of property and equipment $651.0M, FY2018 10-K",
+   "cash_return_text": "FY18 stock repurchases $4,502.0M; no dividend paid in the year; 'In January 2019, our Board of Directors initiated a quarterly cash dividend of $0.14 per share of common stock to be paid on or about March 20, 2019 to shareholders of record as of March 1, 2019.' (FY2018 10-K); 'In January 2019, our Board authorized an additional $4.0 billion stock repurchase program, with no expiration from the date of authorization.'",
+   "dividend_annual": 0.56,
+   "dividend_note": "four times the quarterly rate: 'In January 2019, our Board of Directors initiated a quarterly cash dividend of $0.14 per share of common stock to be paid on or about March 20, 2019 to shareholders of record as of March 1, 2019.' (FY2018 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2018 10-K describes its trade so: 'eBay Inc. is a global commerce leader, which includes our Marketplace, StubHub and Classifieds platforms.'; rivals: 'We encounter vigorous competition in our business from numerous sources.'; demand: 'Our operations and performance depend significantly on global and regional economic conditions.'; the word cyclical is not in that 10-K",
+   "theme_reads": {
+    "CLOUD": "the FY2018 10-K uses the word cloud in an accounting note alone ('accounting for implementation, set-up, and other upfront costs incurred in a cloud computing arrangement that is hosted by the vendor')",
+    "ECOMMERCE": "eBay is itself an online marketplace (the FY2018 10-K: its users can 'list, buy, sell and pay for similar items through a variety of competing online, mobile and offline channels')",
+    "STREAMING": "the FY2018 10-K does not use the word streaming",
+    "ENERGY_TRANSITION": "the FY2018 10-K does not use the words oil, gas or coal",
+    "EV": "the FY2018 10-K does not use the words electric vehicle"
+   },
+   "eps_excluded": {
+    "2011": {
+     "gaap": 2.11,
+     "reason": "the one-off test on the restated basis",
+     "net_benefits_k": 1423397.0,
+     "net_income_k": 2776000.0
+    },
+    "2014": {
+     "gaap": -0.69,
+     "reason": "the one-off test",
+     "tax_charge_k": 3039000,
+     "net_income_k": -865000.0
+    },
+    "2016": {
+     "gaap": 6.37,
+     "reason": "the one-off test",
+     "net_benefits_k": 5988000.0,
+     "net_income_k": 7285000.0
+    },
+    "2017": {
+     "gaap": -0.95,
+     "reason": "the one-off test",
+     "net_charges_k": 2697000.0,
+     "net_income_k": -1013000.0
+    }
+   }
+  },
+  {
+   "published": "2020-02-03",
+   "published_note": "FY2019 10-K",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY19",
+   "business_line": "online marketplaces, tickets (StubHub) and classifieds",
+   "sources": [
+    "EB91",
+    "EB84",
+    "EB79",
+    "EB74",
+    "EB68",
+    "EB60"
+   ],
+   "eps_normalized": {
+    "2010": 1.36,
+    "2012": 1.47,
+    "2013": 1.57,
+    "2015": 1.6,
+    "2018": 2.55,
+    "2019": 2.1
+   },
+   "eps_published": {
+    "2010": "2015-02-06",
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2015": "2020-02-03",
+    "2018": "2020-02-03",
+    "2019": "2020-02-03"
+   },
+   "revenue_usd_b": {
+    "2010": 9.156,
+    "2011": 6.612,
+    "2012": 7.371,
+    "2013": 8.257,
+    "2014": 8.79,
+    "2015": 8.592,
+    "2016": 9.298,
+    "2017": 9.927,
+    "2018": 10.746,
+    "2019": 10.8
+   },
+   "diluted_shares_m": {
+    "2010": 1327.0,
+    "2011": 1313.0,
+    "2012": 1313.0,
+    "2013": 1313.0,
+    "2014": 1251.0,
+    "2015": 1220.0,
+    "2016": 1144.0,
+    "2017": 1064.0,
+    "2018": 991.0,
+    "2019": 856.0
+   },
+   "shares_published": {
+    "2010": "2015-02-06",
+    "2011": "2016-02-02",
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2014": "2019-01-31",
+    "2015": "2020-02-03",
+    "2016": "2020-02-03",
+    "2017": "2020-02-03",
+    "2018": "2020-02-03",
+    "2019": "2020-02-03"
+   },
+   "normalization": "GAAP diluted EPS to the cent as printed, each year from the latest 10-K that reports it: from continuing operations, without PayPal and the enterprise unit, from FY11 on; as the earlier 10-Ks print them, with PayPal, for the years before; revenue of 2016 and 2017 on the revenue standard adopted in 2018, 2015 and earlier not; FY2011 is left out on the continuing basis (GAAP $2.11): its listed one-off items net to $1,423.4M of gains before tax, the sale of the Skype stake the largest, more than the $1,352.6M of income without them (the one-off test); FY2014 is left out: GAAP $(0.69) from continuing operations, a loss after a tax charge of about $3.0B on foreign earnings of prior years (the one-off test); FY2016 is left out: GAAP $6.37 from continuing operations holds listed one-off benefits of $5,988.0M, a tax benefit of $4,603.0M and gains on investments of $1,369.0M the largest, more than the $1,297.0M of income without them (the one-off test); FY2017 is left out: GAAP $(0.95) from continuing operations, a loss after listed one-off charges, less benefits, of $2,697.0M, the tax charge of the Tax Cuts and Jobs Act ($3,142.0M) the largest (the one-off test)",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 21.49,
+   "prev_fy_op_margin_note": "$2,321.0M of $10,800.0M (FY2019 10-K)",
+   "prev_fy_op_margin_like": 21.49,
+   "prev_fy_pretax_margin": 19.69,
+   "prev_fy_pretax_margin_note": "income before income taxes $2,207.0M from continuing operations without $81.0M of net gains on investments, a warrant and the sale of a business",
+   "prev_fy_gross_margin": 76.78,
+   "prev_fy_sales_growth": 0.5,
+   "tax_rate": 0.1952,
+   "tax_note": "provision $415.0M over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplace",
+     8.638,
+     0.0
+    ],
+    [
+     "StubHub",
+     1.121,
+     3.5
+    ],
+    [
+     "Classifieds",
+     1.061,
+     3.8
+    ]
+   ],
+   "groups_basis": "FY19 net revenues by segment (EB91)",
+   "fcf_label": "FY19",
+   "fcf_b": 2.56,
+   "fcf_note": "cash from continuing operations $3,114.0M less purchases of property and equipment $554.0M, FY2019 10-K",
+   "cash_return_text": "FY19 stock repurchases $4,973.0M and dividends $473.0M; 'In January 2020, we declared a quarterly cash dividend of $0.16 per share of common stock to be paid on March 20, 2020 to stockholders of record as of March 2, 2020.' (FY2019 10-K); 'In January 2020, our Board authorized an additional $5.0 billion stock repurchase program, with no expiration from the date of authorization.'",
+   "dividend_annual": 0.64,
+   "dividend_note": "four times the quarterly rate: 'In January 2020, we declared a quarterly cash dividend of $0.16 per share of common stock to be paid on March 20, 2020 to stockholders of record as of March 2, 2020.' (FY2019 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2019 10-K describes its trade so: 'eBay Inc. is a global commerce leader, which includes our Marketplace, StubHub and Classifieds platforms.'; rivals: 'We encounter vigorous competition in our business from numerous sources.'; demand: 'Our operations and performance depend significantly on global and regional economic conditions.'; the word cyclical is not in that 10-K",
+   "theme_reads": {
+    "CLOUD": "the FY2019 10-K uses the word cloud in an accounting note alone ('accounting for implementation, set-up, and other upfront costs incurred in a cloud computing arrangement that is hosted by the vendor')",
+    "ECOMMERCE": "eBay is itself an online marketplace (the FY2019 10-K: its users can 'list, sell, buy, and pay for similar items through a variety of competing online, mobile and offline channels')",
+    "STREAMING": "the FY2019 10-K does not use the word streaming",
+    "ENERGY_TRANSITION": "the FY2019 10-K does not use the words oil, gas or coal",
+    "EV": "the FY2019 10-K does not use the words electric vehicle",
+    "CRYPTO": "the FY2019 10-K does not use the words cryptocurrency, bitcoin or blockchain; of payments it says 'Since we began intermediating payments in 2018, we processed over $2.0 billion in payments for nearly 25,000 sellers through December 31, 2019.'"
+   },
+   "eps_excluded": {
+    "2011": {
+     "gaap": 2.11,
+     "reason": "the one-off test on the restated basis",
+     "net_benefits_k": 1423397.0,
+     "net_income_k": 2776000.0
+    },
+    "2014": {
+     "gaap": -0.69,
+     "reason": "the one-off test",
+     "tax_charge_k": 3039000,
+     "net_income_k": -865000.0
+    },
+    "2016": {
+     "gaap": 6.37,
+     "reason": "the one-off test",
+     "net_benefits_k": 5988000.0,
+     "net_income_k": 7285000.0
+    },
+    "2017": {
+     "gaap": -0.95,
+     "reason": "the one-off test",
+     "net_charges_k": 2697000.0,
+     "net_income_k": -1013000.0
+    }
+   }
+  },
+  {
+   "published": "2020-04-09",
+   "published_note": "8-K of April 8, 2020 (2018 and 2019 without StubHub)",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY19",
+   "business_line": "online marketplaces and classifieds; StubHub in discontinued operations",
+   "sources": [
+    "EB94",
+    "EB91",
+    "EB84",
+    "EB79",
+    "EB74",
+    "EB68",
+    "EB60"
+   ],
+   "eps_normalized": {
+    "2010": 1.36,
+    "2012": 1.47,
+    "2013": 1.57,
+    "2015": 1.6,
+    "2018": 2.47,
+    "2019": 2.02
+   },
+   "eps_published": {
+    "2010": "2015-02-06",
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2015": "2020-02-03",
+    "2018": "2020-04-09",
+    "2019": "2020-04-09"
+   },
+   "revenue_usd_b": {
+    "2010": 9.156,
+    "2011": 6.612,
+    "2012": 7.371,
+    "2013": 8.257,
+    "2014": 8.79,
+    "2015": 8.592,
+    "2016": 9.298,
+    "2017": 9.927,
+    "2018": 9.663,
+    "2019": 9.679
+   },
+   "diluted_shares_m": {
+    "2010": 1327.0,
+    "2011": 1313.0,
+    "2012": 1313.0,
+    "2013": 1313.0,
+    "2014": 1251.0,
+    "2015": 1220.0,
+    "2016": 1144.0,
+    "2017": 1064.0,
+    "2018": 991.0,
+    "2019": 856.0
+   },
+   "shares_published": {
+    "2010": "2015-02-06",
+    "2011": "2016-02-02",
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2014": "2019-01-31",
+    "2015": "2020-02-03",
+    "2016": "2020-02-03",
+    "2017": "2020-02-03",
+    "2018": "2020-04-09",
+    "2019": "2020-04-09"
+   },
+   "normalization": "GAAP diluted EPS to the cent as printed, each year from the latest 10-K that reports it, FY18 and FY19 from the 8-K of April 8, 2020, without StubHub (the year the sum of the 8-K's four quarters, its EPS that income over the year's printed diluted shares): from continuing operations, without PayPal and the enterprise unit, from FY11 on; as the earlier 10-Ks print them, with PayPal, for the years before; revenue of 2016 and 2017 on the revenue standard adopted in 2018, 2015 and earlier not; FY2011 is left out on the continuing basis (GAAP $2.11): its listed one-off items net to $1,423.4M of gains before tax, the sale of the Skype stake the largest, more than the $1,352.6M of income without them (the one-off test); FY2014 is left out: GAAP $(0.69) from continuing operations, a loss after a tax charge of about $3.0B on foreign earnings of prior years (the one-off test); FY2016 is left out: GAAP $6.37 from continuing operations holds listed one-off benefits of $5,988.0M, a tax benefit of $4,603.0M and gains on investments of $1,369.0M the largest, more than the $1,297.0M of income without them (the one-off test); FY2017 is left out: GAAP $(0.95) from continuing operations, a loss after listed one-off charges, less benefits, of $2,697.0M, the tax charge of the Tax Cuts and Jobs Act ($3,142.0M) the largest (the one-off test)",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 23.27,
+   "prev_fy_op_margin_note": "$2,252.0M of $9,679.0M (sums of the 8-K of April 8, 2020)",
+   "prev_fy_op_margin_like": 23.27,
+   "prev_fy_pretax_margin": 21.25,
+   "prev_fy_pretax_margin_note": "income before income taxes $2,138.0M from continuing operations without $81.0M of net gains on investments, a warrant and the sale of a business",
+   "prev_fy_gross_margin": 77.08,
+   "prev_fy_sales_growth": 0.2,
+   "tax_rate": 0.1969,
+   "tax_note": "provision $405.0M over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplace",
+     8.638,
+     0.0
+    ],
+    [
+     "Classifieds",
+     1.061,
+     3.8
+    ]
+   ],
+   "groups_basis": "FY19 net revenues by segment without StubHub (EB91, before eliminations)",
+   "fcf_label": "FY19",
+   "fcf_b": 2.56,
+   "fcf_note": "cash from continuing operations $3,114.0M less purchases of property and equipment $554.0M, FY2019 10-K",
+   "cash_return_text": "FY19 stock repurchases $4,973.0M and dividends $473.0M; 'In January 2020, we declared a quarterly cash dividend of $0.16 per share of common stock to be paid on March 20, 2020 to stockholders of record as of March 2, 2020.' (FY2019 10-K); 'In January 2020, our Board authorized an additional $5.0 billion stock repurchase program, with no expiration from the date of authorization.'",
+   "dividend_annual": 0.64,
+   "dividend_note": "four times the quarterly rate: 'In January 2020, we declared a quarterly cash dividend of $0.16 per share of common stock to be paid on March 20, 2020 to stockholders of record as of March 2, 2020.' (FY2019 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2019 10-K describes its trade so: 'eBay Inc. is a global commerce leader, which includes our Marketplace, StubHub and Classifieds platforms.'; rivals: 'We encounter vigorous competition in our business from numerous sources.'; demand: 'Our operations and performance depend significantly on global and regional economic conditions.'; the word cyclical is not in that 10-K",
+   "theme_reads": {
+    "CLOUD": "the FY2019 10-K uses the word cloud in an accounting note alone ('accounting for implementation, set-up, and other upfront costs incurred in a cloud computing arrangement that is hosted by the vendor')",
+    "ECOMMERCE": "eBay is itself an online marketplace (the FY2019 10-K: its users can 'list, sell, buy, and pay for similar items through a variety of competing online, mobile and offline channels')",
+    "STREAMING": "the FY2019 10-K does not use the word streaming",
+    "ENERGY_TRANSITION": "the FY2019 10-K does not use the words oil, gas or coal",
+    "EV": "the FY2019 10-K does not use the words electric vehicle",
+    "CRYPTO": "the FY2019 10-K does not use the words cryptocurrency, bitcoin or blockchain; of payments it says 'Since we began intermediating payments in 2018, we processed over $2.0 billion in payments for nearly 25,000 sellers through December 31, 2019.'"
+   },
+   "eps_excluded": {
+    "2011": {
+     "gaap": 2.11,
+     "reason": "the one-off test on the restated basis",
+     "net_benefits_k": 1423397.0,
+     "net_income_k": 2776000.0
+    },
+    "2014": {
+     "gaap": -0.69,
+     "reason": "the one-off test",
+     "tax_charge_k": 3039000,
+     "net_income_k": -865000.0
+    },
+    "2016": {
+     "gaap": 6.37,
+     "reason": "the one-off test",
+     "net_benefits_k": 5988000.0,
+     "net_income_k": 7285000.0
+    },
+    "2017": {
+     "gaap": -0.95,
+     "reason": "the one-off test",
+     "net_charges_k": 2697000.0,
+     "net_income_k": -1013000.0
+    }
+   }
+  },
+  {
+   "published": "2020-10-02",
+   "published_note": "8-K of October 1, 2020 (2019 without StubHub and Classifieds)",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY19",
+   "business_line": "an online marketplace; StubHub and Classifieds in discontinued operations",
+   "sources": [
+    "EB99",
+    "EB94",
+    "EB91",
+    "EB84",
+    "EB79",
+    "EB74",
+    "EB68",
+    "EB60"
+   ],
+   "eps_normalized": {
+    "2010": 1.36,
+    "2012": 1.47,
+    "2013": 1.57,
+    "2015": 1.6,
+    "2018": 2.47,
+    "2019": 1.77
+   },
+   "eps_published": {
+    "2010": "2015-02-06",
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2015": "2020-02-03",
+    "2018": "2020-04-09",
+    "2019": "2020-10-02"
+   },
+   "revenue_usd_b": {
+    "2010": 9.156,
+    "2011": 6.612,
+    "2012": 7.371,
+    "2013": 8.257,
+    "2014": 8.79,
+    "2015": 8.592,
+    "2016": 9.298,
+    "2017": 9.927,
+    "2018": 9.663,
+    "2019": 8.636
+   },
+   "diluted_shares_m": {
+    "2010": 1327.0,
+    "2011": 1313.0,
+    "2012": 1313.0,
+    "2013": 1313.0,
+    "2014": 1251.0,
+    "2015": 1220.0,
+    "2016": 1144.0,
+    "2017": 1064.0,
+    "2018": 991.0,
+    "2019": 856.0
+   },
+   "shares_published": {
+    "2010": "2015-02-06",
+    "2011": "2016-02-02",
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2014": "2019-01-31",
+    "2015": "2020-02-03",
+    "2016": "2020-02-03",
+    "2017": "2020-02-03",
+    "2018": "2020-04-09",
+    "2019": "2020-10-02"
+   },
+   "normalization": "GAAP diluted EPS to the cent as printed, each year from the latest 10-K that reports it, FY19 from the 8-K of October 1, 2020, without StubHub and Classifieds (the year the sum of the 8-K's four quarters, its EPS that income over the year's printed diluted shares), FY18 from the 8-K of April 8, 2020, without StubHub: from continuing operations, without PayPal and the enterprise unit, from FY11 on; as the earlier 10-Ks print them, with PayPal, for the years before; revenue of 2016 and 2017 on the revenue standard adopted in 2018, 2015 and earlier not; FY2011 is left out on the continuing basis (GAAP $2.11): its listed one-off items net to $1,423.4M of gains before tax, the sale of the Skype stake the largest, more than the $1,352.6M of income without them (the one-off test); FY2014 is left out: GAAP $(0.69) from continuing operations, a loss after a tax charge of about $3.0B on foreign earnings of prior years (the one-off test); FY2016 is left out: GAAP $6.37 from continuing operations holds listed one-off benefits of $5,988.0M, a tax benefit of $4,603.0M and gains on investments of $1,369.0M the largest, more than the $1,297.0M of income without them (the one-off test); FY2017 is left out: GAAP $(0.95) from continuing operations, a loss after listed one-off charges, less benefits, of $2,697.0M, the tax charge of the Tax Cuts and Jobs Act ($3,142.0M) the largest (the one-off test)",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 21.55,
+   "prev_fy_op_margin_note": "$1,861.0M of $8,636.0M (sums of the 8-K of October 1, 2020)",
+   "prev_fy_op_margin_like": 21.55,
+   "prev_fy_pretax_margin": 19.31,
+   "prev_fy_pretax_margin_note": "income before income taxes $1,749.0M from continuing operations without $81.0M of net gains on investments, a warrant and the sale of a business",
+   "prev_fy_gross_margin": 75.27,
+   "prev_fy_sales_growth": 0.2,
+   "tax_rate": 0.1397,
+   "tax_note": "provision $233.0M over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplace",
+     8.636,
+     null
+    ]
+   ],
+   "groups_basis": "FY19 net revenues without StubHub and Classifieds (EB99, the sum of the four quarters)",
+   "fcf_label": "FY19",
+   "fcf_b": 2.56,
+   "fcf_note": "cash from continuing operations $3,114.0M less purchases of property and equipment $554.0M, FY2019 10-K",
+   "cash_return_text": "FY19 stock repurchases $4,973.0M and dividends $473.0M; 'In January 2020, we declared a quarterly cash dividend of $0.16 per share of common stock to be paid on March 20, 2020 to stockholders of record as of March 2, 2020.' (FY2019 10-K); 'In January 2020, our Board authorized an additional $5.0 billion stock repurchase program, with no expiration from the date of authorization.'",
+   "dividend_annual": 0.64,
+   "dividend_note": "four times the quarterly rate: 'In January 2020, we declared a quarterly cash dividend of $0.16 per share of common stock to be paid on March 20, 2020 to stockholders of record as of March 2, 2020.' (FY2019 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2019 10-K describes its trade so: 'eBay Inc. is a global commerce leader, which includes our Marketplace, StubHub and Classifieds platforms.'; rivals: 'We encounter vigorous competition in our business from numerous sources.'; demand: 'Our operations and performance depend significantly on global and regional economic conditions.'; the word cyclical is not in that 10-K",
+   "theme_reads": {
+    "CLOUD": "the FY2019 10-K uses the word cloud in an accounting note alone ('accounting for implementation, set-up, and other upfront costs incurred in a cloud computing arrangement that is hosted by the vendor')",
+    "ECOMMERCE": "eBay is itself an online marketplace (the FY2019 10-K: its users can 'list, sell, buy, and pay for similar items through a variety of competing online, mobile and offline channels')",
+    "STREAMING": "the FY2019 10-K does not use the word streaming",
+    "ENERGY_TRANSITION": "the FY2019 10-K does not use the words oil, gas or coal",
+    "EV": "the FY2019 10-K does not use the words electric vehicle",
+    "CRYPTO": "the FY2019 10-K does not use the words cryptocurrency, bitcoin or blockchain; of payments it says 'Since we began intermediating payments in 2018, we processed over $2.0 billion in payments for nearly 25,000 sellers through December 31, 2019.'"
+   },
+   "eps_excluded": {
+    "2011": {
+     "gaap": 2.11,
+     "reason": "the one-off test on the restated basis",
+     "net_benefits_k": 1423397.0,
+     "net_income_k": 2776000.0
+    },
+    "2014": {
+     "gaap": -0.69,
+     "reason": "the one-off test",
+     "tax_charge_k": 3039000,
+     "net_income_k": -865000.0
+    },
+    "2016": {
+     "gaap": 6.37,
+     "reason": "the one-off test",
+     "net_benefits_k": 5988000.0,
+     "net_income_k": 7285000.0
+    },
+    "2017": {
+     "gaap": -0.95,
+     "reason": "the one-off test",
+     "net_charges_k": 2697000.0,
+     "net_income_k": -1013000.0
+    }
+   }
+  },
+  {
+   "published": "2021-02-05",
+   "published_note": "FY2020 10-K",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY20",
+   "business_line": "an online marketplace",
+   "sources": [
+    "EB102",
+    "EB91",
+    "EB84",
+    "EB79",
+    "EB74",
+    "EB68"
+   ],
+   "eps_normalized": {
+    "2012": 1.47,
+    "2013": 1.57,
+    "2015": 1.6,
+    "2018": 2.15,
+    "2019": 1.77,
+    "2020": 3.54
+   },
+   "eps_published": {
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2015": "2020-02-03",
+    "2018": "2021-02-05",
+    "2019": "2021-02-05",
+    "2020": "2021-02-05"
+   },
+   "revenue_usd_b": {
+    "2011": 6.612,
+    "2012": 7.371,
+    "2013": 8.257,
+    "2014": 8.79,
+    "2015": 8.592,
+    "2016": 7.568,
+    "2017": 8.009,
+    "2018": 8.65,
+    "2019": 8.636,
+    "2020": 10.271
+   },
+   "diluted_shares_m": {
+    "2011": 1313.0,
+    "2012": 1313.0,
+    "2013": 1313.0,
+    "2014": 1251.0,
+    "2015": 1220.0,
+    "2016": 1144.0,
+    "2017": 1064.0,
+    "2018": 991.0,
+    "2019": 856.0,
+    "2020": 718.0
+   },
+   "shares_published": {
+    "2011": "2016-02-02",
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2014": "2019-01-31",
+    "2015": "2020-02-03",
+    "2016": "2021-02-05",
+    "2017": "2021-02-05",
+    "2018": "2021-02-05",
+    "2019": "2021-02-05",
+    "2020": "2021-02-05"
+   },
+   "normalization": "GAAP diluted EPS to the cent as printed, each year from the latest 10-K that reports it: from continuing operations: FY16 on without StubHub and Classifieds, FY12, FY13 and FY15 with both, all without PayPal and the enterprise unit; revenue of 2016 on on the revenue standard adopted in 2018; FY2011 is left out on the continuing basis (GAAP $2.11): its listed one-off items net to $1,423.4M of gains before tax, the sale of the Skype stake the largest, more than the $1,352.6M of income without them (the one-off test); FY2014 is left out: GAAP $(0.69) from continuing operations, a loss after a tax charge of about $3.0B on foreign earnings of prior years (the one-off test); FY2016 is left out: GAAP $6.17 from continuing operations without StubHub and Classifieds ($6.37 as first reported) holds listed one-off benefits of $5,988.0M, a tax benefit of $4,603.0M and gains on investments of $1,369.0M the largest, more than the $1,068.0M of income without them (the one-off test); FY2017 is left out: GAAP $(1.88) from continuing operations without StubHub and Classifieds, a loss after listed one-off charges, less benefits, of $2,697.0M, the tax charge of the Tax Cuts and Jobs Act ($3,142.0M) the largest (the one-off test)",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 26.39,
+   "prev_fy_op_margin_note": "$2,711.0M of $10,271.0M (FY2020 10-K)",
+   "prev_fy_op_margin_like": 26.39,
+   "prev_fy_pretax_margin": 23.5,
+   "prev_fy_pretax_margin_note": "income before income taxes $3,420.0M from continuing operations without $1,006.0M of net gains on investments, a warrant and the sale of a business",
+   "prev_fy_gross_margin": 75.92,
+   "prev_fy_sales_growth": 18.9,
+   "tax_rate": 0.3637,
+   "tax_note": "provision $878.0M over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplace",
+     10.271,
+     18.9
+    ]
+   ],
+   "groups_basis": "FY20 net revenues, one segment (EB102)",
+   "fcf_label": "FY20",
+   "fcf_b": 2.652,
+   "fcf_note": "cash from continuing operations $3,146.0M less purchases of property and equipment $494.0M, FY2020 10-K",
+   "cash_return_text": "FY20 stock repurchases $5,137.0M and dividends $447.0M; 'In February 2021, we declared a quarterly cash dividend of $0.18 per share of common stock to be paid on March 19, 2021 to stockholders of record as of March 1, 2021.' (FY2020 10-K); 'In February 2021, our Board authorized an additional $4.0 billion stock repurchase program, with no expiration from the date of authorization.'",
+   "dividend_annual": 0.72,
+   "dividend_note": "four times the quarterly rate: 'In February 2021, we declared a quarterly cash dividend of $0.18 per share of common stock to be paid on March 19, 2021 to stockholders of record as of March 1, 2021.' (FY2020 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2020 10-K describes its trade so: 'eBay Inc. is a global commerce leader through our Marketplace platforms which connect millions of buyers and sellers in more than 190 markets around the world.'; rivals: 'We encounter vigorous competition in our business from numerous sources.'; demand: 'macroeconomic conditions, such as the ongoing COVID-19 pandemic, may also contribute to fluctuations in revenues and margins'; the word cyclical is not in that 10-K",
+   "theme_reads": {
+    "CLOUD": "the FY2020 10-K uses the word cloud in an accounting note alone ('accounting for implementation, set-up, and other upfront costs incurred in a cloud computing arrangement that is hosted by the vendor')",
+    "ECOMMERCE": "eBay is itself an online marketplace (the FY2020 10-K: its users can 'list, sell, buy, and pay for similar items through a variety of competing online, mobile and offline channels')",
+    "STREAMING": "the FY2020 10-K does not use the word streaming",
+    "ENERGY_TRANSITION": "the FY2020 10-K does not use the words oil, gas or coal",
+    "EV": "the FY2020 10-K does not use the words electric vehicle",
+    "CRYPTO": "the FY2020 10-K does not use the words cryptocurrency, bitcoin or blockchain; of payments it says 'eBay’s managed payments has continued to expand and scale globally following the expiration of the PayPal Operating Agreement in July 2020'"
+   },
+   "gm_trigger": "Payment processing costs outgrow fees",
+   "eps_excluded": {
+    "2011": {
+     "gaap": 2.11,
+     "reason": "the one-off test on the restated basis",
+     "net_benefits_k": 1423397.0,
+     "net_income_k": 2776000.0
+    },
+    "2014": {
+     "gaap": -0.69,
+     "reason": "the one-off test",
+     "tax_charge_k": 3039000,
+     "net_income_k": -865000.0
+    },
+    "2016": {
+     "gaap": 6.17,
+     "reason": "the one-off test",
+     "net_benefits_k": 5988000.0,
+     "net_income_k": 7056000.0
+    },
+    "2017": {
+     "gaap": -1.88,
+     "reason": "the one-off test",
+     "net_charges_k": 2697000.0,
+     "net_income_k": -1997000.0
+    }
+   }
+  },
+  {
+   "published": "2021-07-14",
+   "published_note": "8-K of July 13, 2021 (2019 and 2020 without eBay Korea)",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY20",
+   "business_line": "an online marketplace; eBay Korea in discontinued operations",
+   "sources": [
+    "EB106",
+    "EB102",
+    "EB91",
+    "EB84",
+    "EB79",
+    "EB74",
+    "EB68"
+   ],
+   "eps_normalized": {
+    "2012": 1.47,
+    "2013": 1.57,
+    "2015": 1.6,
+    "2018": 2.15,
+    "2019": 1.67,
+    "2020": 3.46
+   },
+   "eps_published": {
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2015": "2020-02-03",
+    "2018": "2021-02-05",
+    "2019": "2021-07-14",
+    "2020": "2021-07-14"
+   },
+   "revenue_usd_b": {
+    "2011": 6.612,
+    "2012": 7.371,
+    "2013": 8.257,
+    "2014": 8.79,
+    "2015": 8.592,
+    "2016": 7.568,
+    "2017": 8.009,
+    "2018": 8.65,
+    "2019": 7.429,
+    "2020": 8.894
+   },
+   "diluted_shares_m": {
+    "2011": 1313.0,
+    "2012": 1313.0,
+    "2013": 1313.0,
+    "2014": 1251.0,
+    "2015": 1220.0,
+    "2016": 1144.0,
+    "2017": 1064.0,
+    "2018": 991.0,
+    "2019": 856.0,
+    "2020": 718.0
+   },
+   "shares_published": {
+    "2011": "2016-02-02",
+    "2012": "2017-02-07",
+    "2013": "2018-02-05",
+    "2014": "2019-01-31",
+    "2015": "2020-02-03",
+    "2016": "2021-02-05",
+    "2017": "2021-02-05",
+    "2018": "2021-02-05",
+    "2019": "2021-07-14",
+    "2020": "2021-07-14"
+   },
+   "normalization": "GAAP diluted EPS to the cent as printed, each year from the latest 10-K that reports it, FY19 and FY20 from the 8-K of July 13, 2021, without eBay Korea too (the year the sum of the 8-K's four quarters, its EPS that income over the year's printed diluted shares): from continuing operations: FY16 on without StubHub and Classifieds, FY12, FY13 and FY15 with both, all without PayPal and the enterprise unit; revenue of 2016 on on the revenue standard adopted in 2018; FY2011 is left out on the continuing basis (GAAP $2.11): its listed one-off items net to $1,423.4M of gains before tax, the sale of the Skype stake the largest, more than the $1,352.6M of income without them (the one-off test); FY2014 is left out: GAAP $(0.69) from continuing operations, a loss after a tax charge of about $3.0B on foreign earnings of prior years (the one-off test); FY2016 is left out: GAAP $6.17 from continuing operations without StubHub and Classifieds ($6.37 as first reported) holds listed one-off benefits of $5,988.0M, a tax benefit of $4,603.0M and gains on investments of $1,369.0M the largest, more than the $1,068.0M of income without them (the one-off test); FY2017 is left out: GAAP $(1.88) from continuing operations without StubHub and Classifieds, a loss after listed one-off charges, less benefits, of $2,697.0M, the tax charge of the Tax Cuts and Jobs Act ($3,142.0M) the largest (the one-off test)",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 29.64,
+   "prev_fy_op_margin_note": "$2,636.0M of $8,894.0M (sums of the 8-K of July 13, 2021)",
+   "prev_fy_op_margin_like": 29.64,
+   "prev_fy_pretax_margin": 26.3,
+   "prev_fy_pretax_margin_note": "income before income taxes $3,345.0M from continuing operations without $1,006.0M of net gains on investments, a warrant and the sale of a business",
+   "prev_fy_gross_margin": 79.8,
+   "prev_fy_sales_growth": 19.7,
+   "tax_rate": 0.3668,
+   "tax_note": "provision $858.0M over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplace",
+     8.894,
+     19.7
+    ]
+   ],
+   "groups_basis": "FY20 net revenues without eBay Korea (EB106, the sum of the four quarters)",
+   "fcf_label": "FY20",
+   "fcf_b": 2.652,
+   "fcf_note": "cash from continuing operations $3,146.0M less purchases of property and equipment $494.0M, FY2020 10-K",
+   "cash_return_text": "FY20 stock repurchases $5,137.0M and dividends $447.0M; 'In February 2021, we declared a quarterly cash dividend of $0.18 per share of common stock to be paid on March 19, 2021 to stockholders of record as of March 1, 2021.' (FY2020 10-K); 'In February 2021, our Board authorized an additional $4.0 billion stock repurchase program, with no expiration from the date of authorization.'",
+   "dividend_annual": 0.72,
+   "dividend_note": "four times the quarterly rate: 'In February 2021, we declared a quarterly cash dividend of $0.18 per share of common stock to be paid on March 19, 2021 to stockholders of record as of March 1, 2021.' (FY2020 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2020 10-K describes its trade so: 'eBay Inc. is a global commerce leader through our Marketplace platforms which connect millions of buyers and sellers in more than 190 markets around the world.'; rivals: 'We encounter vigorous competition in our business from numerous sources.'; demand: 'macroeconomic conditions, such as the ongoing COVID-19 pandemic, may also contribute to fluctuations in revenues and margins'; the word cyclical is not in that 10-K",
+   "theme_reads": {
+    "CLOUD": "the FY2020 10-K uses the word cloud in an accounting note alone ('accounting for implementation, set-up, and other upfront costs incurred in a cloud computing arrangement that is hosted by the vendor')",
+    "ECOMMERCE": "eBay is itself an online marketplace (the FY2020 10-K: its users can 'list, sell, buy, and pay for similar items through a variety of competing online, mobile and offline channels')",
+    "STREAMING": "the FY2020 10-K does not use the word streaming",
+    "ENERGY_TRANSITION": "the FY2020 10-K does not use the words oil, gas or coal",
+    "EV": "the FY2020 10-K does not use the words electric vehicle",
+    "CRYPTO": "the FY2020 10-K does not use the words cryptocurrency, bitcoin or blockchain; of payments it says 'eBay’s managed payments has continued to expand and scale globally following the expiration of the PayPal Operating Agreement in July 2020'"
+   },
+   "gm_trigger": "Payment processing costs outgrow fees",
+   "eps_excluded": {
+    "2011": {
+     "gaap": 2.11,
+     "reason": "the one-off test on the restated basis",
+     "net_benefits_k": 1423397.0,
+     "net_income_k": 2776000.0
+    },
+    "2014": {
+     "gaap": -0.69,
+     "reason": "the one-off test",
+     "tax_charge_k": 3039000,
+     "net_income_k": -865000.0
+    },
+    "2016": {
+     "gaap": 6.17,
+     "reason": "the one-off test",
+     "net_benefits_k": 5988000.0,
+     "net_income_k": 7056000.0
+    },
+    "2017": {
+     "gaap": -1.88,
+     "reason": "the one-off test",
+     "net_charges_k": 2697000.0,
+     "net_income_k": -1997000.0
+    }
    }
   }
  ],
@@ -4016,6 +5190,787 @@
    "shares_note": "1,078.0M diluted shares",
    "note": "net income holds $167.0M of gains on investments and the sale of a business",
    "next_print": "Q4 FY17 release, for the quarter ending December 31, 2017"
+  },
+  {
+   "quarter": "Q4 FY17",
+   "q": 4,
+   "fy": 2017,
+   "published": "2018-02-01",
+   "source": "EB78",
+   "release": "EB78, released after the close of 2018-01-31",
+   "raw": {
+    "sales_k": 2613000.0,
+    "sales_prior_k": 2395000.0,
+    "sales_prev_q_k": 2409000.0,
+    "gross_profit_k": 2023000.0,
+    "gross_profit_prior_k": 1856000.0,
+    "op_income_k": 663000.0,
+    "op_income_prior_k": 638000.0,
+    "opex_k": 1350000.0,
+    "opex_prior_k": 1208000.0,
+    "gmv_m": 24425.0,
+    "gmv_prior_m": 22275.0
+   },
+   "sales_b": 2.613,
+   "sales_pct": 9.1,
+   "seq_pct": 8.5,
+   "gmv_b": 24.425,
+   "gmv_pct": 9.7,
+   "gross_margin": 77.42,
+   "gross_margin_bp": -7.4,
+   "op_margin": 25.37,
+   "op_margin_bp": -126.6,
+   "opex_pct": 11.8,
+   "opex_gap_pp": 2.7,
+   "eps_q": -2.51,
+   "eps_q_prior": 5.31,
+   "diluted_shares_m": 1035.0,
+   "cash_b": 12.194,
+   "debt_note": "short-term debt $781.0M and long-term debt $9,234.0M",
+   "sales_note": "$2,613.0M against $2,395.0M; Marketplace $2,062.0M (+8%), StubHub $306.0M (+12%), Classifieds $244.0M (+21%)",
+   "gmv_note": "gross merchandise volume $24,425M against $22,275M (Marketplace $22,993M, StubHub $1,432M); active buyers 170M against 162M",
+   "eps_note": "GAAP diluted EPS from continuing operations $(2.51) against $5.31",
+   "shares_note": "1,035.0M diluted shares (a loss: the basic count)",
+   "note": "net income holds $60.0M of losses on investments and the sale of a business, before tax; net income holds $3,142.0M of tax charge from the US tax reform ('$3.1 billion tax charge attributable to the enactment of the Tax Cuts and Jobs Act')",
+   "next_print": "Q1 FY18 release, for the quarter ending March 31, 2018",
+   "fy_actual": {
+    "fy": 2017,
+    "fy_label": "FY17",
+    "eps_normalized": null,
+    "revenue_usd_b": 9.567,
+    "diluted_shares_m": 1064.0,
+    "normalization_note": "FY17 is left out: GAAP $(0.95) from continuing operations, a loss after listed one-off charges, less benefits, of $2,697.0M, the tax charge of the Tax Cuts and Jobs Act ($3,142.0M) the largest (the one-off test) (Q4 FY17 release)",
+    "op_margin": 23.68,
+    "op_margin_note": "$2,265.0M of $9,567.0M (Q4 FY17 release)",
+    "op_margin_like": 23.68,
+    "pretax_margin": 22.5,
+    "pretax_margin_note": "income before income taxes $2,276.0M from continuing operations without $123.0M of net gains on investments, a warrant and the sale of a business",
+    "gross_margin": 76.77,
+    "sales_growth": 6.5,
+    "tax_rate": 0.216,
+    "tax_note": "provision $3,288.0M without $2,823.0M of one-off tax charges, less benefits, over the same pre-tax income",
+    "eps_gaap": -0.95
+   }
+  },
+  {
+   "quarter": "Q1 FY18",
+   "q": 1,
+   "fy": 2018,
+   "published": "2018-04-26",
+   "source": "EB80",
+   "release": "EB80, released after the close of 2018-04-25",
+   "raw": {
+    "sales_k": 2580000.0,
+    "sales_prior_k": 2303000.0,
+    "sales_prev_q_k": 2707000.0,
+    "gross_profit_k": 2021000.0,
+    "gross_profit_prior_k": 1789000.0,
+    "op_income_k": 579000.0,
+    "op_income_prior_k": 547000.0,
+    "opex_k": 1432000.0,
+    "opex_prior_k": 1233000.0,
+    "gmv_m": 23591.0,
+    "gmv_prior_m": 20897.0
+   },
+   "sales_b": 2.58,
+   "sales_pct": 12.0,
+   "seq_pct": -4.7,
+   "gmv_b": 23.591,
+   "gmv_pct": 12.9,
+   "gross_margin": 78.33,
+   "gross_margin_bp": 65.2,
+   "op_margin": 22.44,
+   "op_margin_bp": -131.0,
+   "opex_pct": 16.1,
+   "opex_gap_pp": 4.1,
+   "eps_q": 0.4,
+   "eps_q_prior": 0.94,
+   "diluted_shares_m": 1029.0,
+   "cash_b": 10.725,
+   "debt_note": "short-term debt $20.0M and long-term debt $9,208.0M",
+   "sales_note": "$2,580.0M against $2,303.0M; Marketplace $2,102.0M (+11%), StubHub $231.0M (+12%), Classifieds $246.0M (+24%)",
+   "gmv_note": "gross merchandise volume $23,591M against $20,897M (Marketplace $22,547M, StubHub $1,044M); active buyers 171M against 165M",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.40 against $0.94",
+   "shares_note": "1,029.0M diluted shares",
+   "note": "revenue is on the standard adopted in 2018 in both years",
+   "next_print": "Q2 FY18 release, for the quarter ending June 30, 2018"
+  },
+  {
+   "quarter": "Q2 FY18",
+   "q": 2,
+   "fy": 2018,
+   "published": "2018-07-19",
+   "source": "EB81",
+   "release": "EB81, released after the close of 2018-07-18",
+   "raw": {
+    "sales_k": 2640000.0,
+    "sales_prior_k": 2419000.0,
+    "sales_prev_q_k": 2580000.0,
+    "gross_profit_k": 2043000.0,
+    "gross_profit_prior_k": 1859000.0,
+    "op_income_k": 406000.0,
+    "op_income_prior_k": 480000.0,
+    "opex_k": 1624000.0,
+    "opex_prior_k": 1370000.0,
+    "gmv_m": 23629.0,
+    "gmv_prior_m": 21401.0
+   },
+   "sales_b": 2.64,
+   "sales_pct": 9.1,
+   "seq_pct": 2.3,
+   "gmv_b": 23.629,
+   "gmv_pct": 10.4,
+   "gross_margin": 77.39,
+   "gross_margin_bp": 53.6,
+   "op_margin": 15.38,
+   "op_margin_bp": -446.4,
+   "opex_pct": 18.5,
+   "opex_gap_pp": 9.4,
+   "eps_q": 0.64,
+   "eps_q_prior": 0.03,
+   "diluted_shares_m": 1004.0,
+   "cash_b": 9.425,
+   "debt_note": "short-term debt $3.0M and long-term debt $9,201.0M",
+   "sales_note": "$2,640.0M against $2,419.0M; Marketplace $2,135.0M (+9%), StubHub $240.0M (+5%), Classifieds $259.0M (+18%)",
+   "gmv_note": "gross merchandise volume $23,629M against $21,401M (Marketplace $22,569M, StubHub $1,060M); active buyers 175M against 167M",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.64 against $0.03",
+   "shares_note": "1,004.0M diluted shares",
+   "note": "revenue is on the standard adopted in 2018 in both years; net income holds $246.0M of gains on investments and the sale of a business and $106.0M of gains on a warrant, before tax; operating income holds $84.0M of other significant charges",
+   "next_print": "Q3 FY18 release, for the quarter ending September 30, 2018"
+  },
+  {
+   "quarter": "Q3 FY18",
+   "q": 3,
+   "fy": 2018,
+   "published": "2018-10-31",
+   "source": "EB82",
+   "release": "EB82, released after the close of 2018-10-30",
+   "raw": {
+    "sales_k": 2649000.0,
+    "sales_prior_k": 2498000.0,
+    "sales_prev_q_k": 2640000.0,
+    "gross_profit_k": 2041000.0,
+    "gross_profit_prior_k": 1941000.0,
+    "op_income_k": 556000.0,
+    "op_income_prior_k": 574000.0,
+    "opex_k": 1472000.0,
+    "opex_prior_k": 1357000.0,
+    "gmv_m": 22719.0,
+    "gmv_prior_m": 21680.0
+   },
+   "sales_b": 2.649,
+   "sales_pct": 6.0,
+   "seq_pct": 0.3,
+   "gmv_b": 22.719,
+   "gmv_pct": 4.8,
+   "gross_margin": 77.05,
+   "gross_margin_bp": -65.4,
+   "op_margin": 20.99,
+   "op_margin_bp": -198.9,
+   "opex_pct": 8.5,
+   "opex_gap_pp": 2.4,
+   "eps_q": 0.73,
+   "eps_q_prior": 0.48,
+   "diluted_shares_m": 983.0,
+   "cash_b": 9.114,
+   "debt_note": "short-term debt $1,546.0M and long-term debt $7,661.0M",
+   "sales_note": "$2,649.0M against $2,498.0M; Marketplace $2,104.0M (+6%), StubHub $286.0M (+6%), Classifieds $254.0M (+8%)",
+   "gmv_note": "gross merchandise volume $22,719M against $21,680M (Marketplace $21,482M, StubHub $1,237M); active buyers 177M against 168M",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.73 against $0.48",
+   "shares_note": "983.0M diluted shares",
+   "note": "revenue is on the standard adopted in 2018 in both years; net income holds $313.0M of gains on investments and the sale of a business and $126.0M of gains on a warrant, before tax; operating income holds $2.0M of other significant charges",
+   "next_print": "Q4 FY18 release, for the quarter ending December 31, 2018"
+  },
+  {
+   "quarter": "Q4 FY18",
+   "q": 4,
+   "fy": 2018,
+   "published": "2019-01-30",
+   "source": "EB83",
+   "release": "EB83, released after the close of 2019-01-29",
+   "raw": {
+    "sales_k": 2877000.0,
+    "sales_prior_k": 2707000.0,
+    "sales_prev_q_k": 2649000.0,
+    "gross_profit_k": 2259000.0,
+    "gross_profit_prior_k": 2117000.0,
+    "op_income_k": 681000.0,
+    "op_income_prior_k": 663000.0,
+    "opex_k": 1565000.0,
+    "opex_prior_k": 1444000.0,
+    "gmv_m": 24641.0,
+    "gmv_prior_m": 24425.0
+   },
+   "sales_b": 2.877,
+   "sales_pct": 6.3,
+   "seq_pct": 8.6,
+   "gmv_b": 24.641,
+   "gmv_pct": 0.9,
+   "gross_margin": 78.52,
+   "gross_margin_bp": 31.5,
+   "op_margin": 23.67,
+   "op_margin_bp": -82.2,
+   "opex_pct": 8.4,
+   "opex_gap_pp": 2.1,
+   "eps_q": 0.8,
+   "eps_q_prior": -2.51,
+   "diluted_shares_m": 950.0,
+   "cash_b": 8.693,
+   "debt_note": "short-term debt $1,546.0M and long-term debt $7,685.0M",
+   "sales_note": "$2,877.0M against $2,707.0M; Marketplace $2,300.0M (+7%), StubHub $311.0M (+2%), Classifieds $263.0M (+8%)",
+   "gmv_note": "gross merchandise volume $24,641M against $24,425M (Marketplace $23,231M, StubHub $1,410M); active buyers 179M against 170M",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.80 against $(2.51)",
+   "shares_note": "950.0M diluted shares",
+   "note": "revenue is on the standard adopted in 2018 in both years; net income holds $128.0M of losses on a warrant, before tax; net income holds $463.0M of tax benefit from the US tax reform; operating income holds $1.0M of other significant charges",
+   "next_print": "Q1 FY19 release, for the quarter ending March 31, 2019",
+   "dividend_annual": 0.56,
+   "dividend_note": "four times the quarterly rate: 'Initiation of a quarterly dividend of $0.14 per share' (Q4 FY18 release)",
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_normalized": 2.55,
+    "revenue_usd_b": 10.746,
+    "diluted_shares_m": 991.0,
+    "normalization_note": "FY18 $2.55 (as reported in the Q4 FY18 release)",
+    "op_margin": 20.68,
+    "op_margin_note": "$2,222.0M of $10,746.0M (Q4 FY18 release)",
+    "op_margin_like": 20.68,
+    "pretax_margin": 19.12,
+    "pretax_margin_note": "income before income taxes $2,718.0M from continuing operations without $663.0M of net gains on investments, a warrant and the sale of a business",
+    "gross_margin": 77.83,
+    "sales_growth": 8.3,
+    "tax_rate": 0.3221,
+    "tax_note": "provision $190.0M before $472.0M of one-off tax benefits over the same pre-tax income"
+   }
+  },
+  {
+   "quarter": "Q1 FY19",
+   "q": 1,
+   "fy": 2019,
+   "published": "2019-04-24",
+   "source": "EB86",
+   "release": "EB86, released after the close of 2019-04-23",
+   "raw": {
+    "sales_k": 2643000.0,
+    "sales_prior_k": 2580000.0,
+    "sales_prev_q_k": 2877000.0,
+    "gross_profit_k": 2042000.0,
+    "gross_profit_prior_k": 2021000.0,
+    "op_income_k": 609000.0,
+    "op_income_prior_k": 579000.0,
+    "opex_k": 1420000.0,
+    "opex_prior_k": 1432000.0,
+    "gmv_m": 22589.0,
+    "gmv_prior_m": 23591.0
+   },
+   "sales_b": 2.643,
+   "sales_pct": 2.4,
+   "seq_pct": -8.1,
+   "gmv_b": 22.589,
+   "gmv_pct": -4.2,
+   "gross_margin": 77.26,
+   "gross_margin_bp": -107.3,
+   "op_margin": 23.04,
+   "op_margin_bp": 60.0,
+   "opex_pct": -0.8,
+   "opex_gap_pp": -3.3,
+   "eps_q": 0.57,
+   "eps_q_prior": 0.4,
+   "diluted_shares_m": 908.0,
+   "cash_b": 7.41,
+   "debt_note": "short-term debt $1,550.0M and long-term debt $7,700.0M",
+   "sales_note": "$2,643.0M against $2,580.0M; Marketplace $2,162.0M (+3%), StubHub $230.0M (-1%), Classifieds $256.0M (+4%)",
+   "gmv_note": "gross merchandise volume $22,589M against $23,591M (Marketplace $21,571M, StubHub $1,018M); active buyers 180M against 171M",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.57 against $0.40",
+   "shares_note": "908.0M diluted shares",
+   "note": "net income holds $113.0M of gains on a warrant, before tax; operating income holds $38.0M of other significant charges",
+   "next_print": "Q2 FY19 release, for the quarter ending June 30, 2019",
+   "dividend_annual": 0.56,
+   "dividend_note": "four times the quarterly rate: 'eBay's Board of Directors has declared a cash dividend of $0.14 per share' (Q1 FY19 release)"
+  },
+  {
+   "quarter": "Q2 FY19",
+   "q": 2,
+   "fy": 2019,
+   "published": "2019-07-18",
+   "source": "EB87",
+   "release": "EB87, released after the close of 2019-07-17",
+   "raw": {
+    "sales_k": 2687000.0,
+    "sales_prior_k": 2640000.0,
+    "sales_prev_q_k": 2643000.0,
+    "gross_profit_k": 2057000.0,
+    "gross_profit_prior_k": 2043000.0,
+    "op_income_k": 561000.0,
+    "op_income_prior_k": 406000.0,
+    "opex_k": 1484000.0,
+    "opex_prior_k": 1624000.0,
+    "gmv_m": 22601.0,
+    "gmv_prior_m": 23629.0
+   },
+   "sales_b": 2.687,
+   "sales_pct": 1.8,
+   "seq_pct": 1.7,
+   "gmv_b": 22.601,
+   "gmv_pct": -4.4,
+   "gross_margin": 76.55,
+   "gross_margin_bp": -83.3,
+   "op_margin": 20.88,
+   "op_margin_bp": 550.0,
+   "opex_pct": -8.6,
+   "opex_gap_pp": -10.4,
+   "eps_q": 0.46,
+   "eps_q_prior": 0.64,
+   "diluted_shares_m": 867.0,
+   "cash_b": 6.413,
+   "debt_note": "short-term debt $2,063.0M and long-term debt $7,243.0M",
+   "sales_note": "$2,687.0M against $2,640.0M; Marketplace $2,157.0M (+1%), StubHub $264.0M (+7%), Classifieds $271.0M (+5%)",
+   "gmv_note": "gross merchandise volume $22,601M against $23,629M (Marketplace $21,484M, StubHub $1,117M); active buyers 182M against 175M",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.46 against $0.64",
+   "shares_note": "867.0M diluted shares",
+   "note": "net income holds $8.0M of losses on a warrant, before tax; operating income holds $3.0M of other significant charges",
+   "next_print": "Q3 FY19 release, for the quarter ending September 30, 2019",
+   "dividend_annual": 0.56,
+   "dividend_note": "four times the quarterly rate: 'eBay's Board of Directors has declared a cash dividend of $0.14 per share' (Q2 FY19 release)"
+  },
+  {
+   "quarter": "Q3 FY19",
+   "q": 3,
+   "fy": 2019,
+   "published": "2019-10-24",
+   "source": "EB88",
+   "release": "EB88, released after the close of 2019-10-23",
+   "raw": {
+    "sales_k": 2649000.0,
+    "sales_prior_k": 2649000.0,
+    "sales_prev_q_k": 2687000.0,
+    "gross_profit_k": 2022000.0,
+    "gross_profit_prior_k": 2041000.0,
+    "op_income_k": 532000.0,
+    "op_income_prior_k": 556000.0,
+    "opex_k": 1478000.0,
+    "opex_prior_k": 1472000.0,
+    "gmv_m": 21721.0,
+    "gmv_prior_m": 22719.0
+   },
+   "sales_b": 2.649,
+   "sales_pct": 0.0,
+   "seq_pct": -1.4,
+   "gmv_b": 21.721,
+   "gmv_pct": -4.4,
+   "gross_margin": 76.33,
+   "gross_margin_bp": -71.7,
+   "op_margin": 20.08,
+   "op_margin_bp": -90.6,
+   "opex_pct": 0.4,
+   "opex_gap_pp": 0.4,
+   "eps_q": 0.37,
+   "eps_q_prior": 0.73,
+   "diluted_shares_m": 837.0,
+   "cash_b": 4.532,
+   "debt_note": "short-term debt $518.0M and long-term debt $7,235.0M",
+   "sales_note": "$2,649.0M against $2,649.0M; Marketplace $2,083.0M (-1%), StubHub $306.0M (+5%), Classifieds $265.0M (+4%)",
+   "gmv_note": "gross merchandise volume $21,721M against $22,719M (Marketplace $20,489M, StubHub $1,232M); active buyers 183M against 177M",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.37 against $0.73",
+   "shares_note": "837.0M diluted shares",
+   "note": "net income holds $52.0M of losses on investments and the sale of a business and $49.0M of losses on a warrant, before tax; operating income holds $41.0M of other significant charges",
+   "next_print": "Q4 FY19 release, for the quarter ending December 31, 2019",
+   "dividend_annual": 0.56,
+   "dividend_note": "four times the quarterly rate: 'eBay's Board of Directors has declared a cash dividend of $0.14 per share' (Q3 FY19 release)"
+  },
+  {
+   "quarter": "Q4 FY19",
+   "q": 4,
+   "fy": 2019,
+   "published": "2020-01-29",
+   "source": "EB90",
+   "release": "EB90, released after the close of 2020-01-28",
+   "raw": {
+    "sales_k": 2821000.0,
+    "sales_prior_k": 2877000.0,
+    "sales_prev_q_k": 2649000.0,
+    "gross_profit_k": 2171000.0,
+    "gross_profit_prior_k": 2259000.0,
+    "op_income_k": 619000.0,
+    "op_income_prior_k": 681000.0,
+    "opex_k": 1541000.0,
+    "opex_prior_k": 1565000.0,
+    "gmv_m": 23299.0,
+    "gmv_prior_m": 24641.0
+   },
+   "sales_b": 2.821,
+   "sales_pct": -1.9,
+   "seq_pct": 6.5,
+   "gmv_b": 23.299,
+   "gmv_pct": -5.4,
+   "gross_margin": 76.96,
+   "gross_margin_bp": -156.1,
+   "op_margin": 21.94,
+   "op_margin_bp": -172.8,
+   "opex_pct": -1.5,
+   "opex_gap_pp": 0.4,
+   "eps_q": 0.69,
+   "eps_q_prior": 0.8,
+   "diluted_shares_m": 812.0,
+   "cash_b": 4.141,
+   "debt_note": "short-term debt $1,022.0M and long-term debt $6,738.0M",
+   "sales_note": "$2,821.0M against $2,877.0M; Marketplace $2,236.0M (-3%), StubHub $321.0M (+2%), Classifieds $269.0M (+2%)",
+   "gmv_note": "gross merchandise volume $23,299M against $24,641M (Marketplace $21,966M, StubHub $1,333M); active buyers 183M against 179M",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.69 against $0.80",
+   "shares_note": "812.0M diluted shares",
+   "note": "net income holds $77.0M of gains on a warrant, before tax; operating income holds $63.0M of other significant charges",
+   "next_print": "Q1 FY20 release, for the quarter ending March 31, 2020",
+   "dividend_annual": 0.64,
+   "dividend_note": "four times the quarterly rate: 'eBay's Board of Directors has declared a cash dividend of $0.16 per share' (Q4 FY19 release)",
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_normalized": 2.1,
+    "revenue_usd_b": 10.8,
+    "diluted_shares_m": 856.0,
+    "normalization_note": "FY19 $2.10 (as reported in the Q4 FY19 release)",
+    "op_margin": 21.49,
+    "op_margin_note": "$2,321.0M of $10,800.0M (Q4 FY19 release)",
+    "op_margin_like": 21.49,
+    "pretax_margin": 19.69,
+    "pretax_margin_note": "income before income taxes $2,207.0M from continuing operations without $81.0M of net gains on investments, a warrant and the sale of a business",
+    "gross_margin": 76.78,
+    "sales_growth": 0.5,
+    "tax_rate": 0.1952,
+    "tax_note": "provision $415.0M over the same pre-tax income"
+   }
+  },
+  {
+   "quarter": "Q1 FY20",
+   "q": 1,
+   "fy": 2020,
+   "published": "2020-04-30",
+   "source": "EB95",
+   "release": "EB95, released after the close of 2020-04-29",
+   "raw": {
+    "sales_k": 2374000.0,
+    "sales_prior_k": 2413000.0,
+    "sales_prev_q_k": 2500000.0,
+    "gross_profit_k": 1848000.0,
+    "gross_profit_prior_k": 1874000.0,
+    "op_income_k": 629000.0,
+    "op_income_prior_k": 593000.0,
+    "opex_k": 1210000.0,
+    "opex_prior_k": 1270000.0,
+    "gmv_m": 21259.0,
+    "gmv_prior_m": 21571.0
+   },
+   "sales_b": 2.374,
+   "sales_pct": -1.6,
+   "seq_pct": -5.0,
+   "gmv_b": 21.259,
+   "gmv_pct": -1.4,
+   "gross_margin": 77.84,
+   "gross_margin_bp": 18.1,
+   "op_margin": 26.5,
+   "op_margin_bp": 192.0,
+   "opex_pct": -4.7,
+   "opex_gap_pp": -3.1,
+   "eps_q": 0.64,
+   "eps_q_prior": 0.57,
+   "diluted_shares_m": 757.0,
+   "cash_b": 5.507,
+   "debt_note": "short-term debt $1,015.0M and long-term debt $7,724.0M",
+   "sales_note": "$2,374.0M against $2,413.0M; Marketplace $2,130.0M (-1%), Classifieds $248.0M (-3%)",
+   "gmv_note": "gross merchandise volume $21,259M against $21,571M (U.S. $7,631M, International $13,628M); active buyers 174M against 171M",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.64 against $0.57",
+   "shares_note": "757.0M diluted shares",
+   "note": "StubHub, sold on February 13, 2020, is in discontinued operations in both years; net income holds $37.0M of gains on investments and the sale of a business and $12.0M of gains on a warrant, before tax; operating income holds $8.0M of other significant charges",
+   "next_print": "Q2 FY20 release, for the quarter ending June 30, 2020",
+   "dividend_annual": 0.64,
+   "dividend_note": "four times the quarterly rate: 'eBay's Board of Directors has declared a cash dividend of $0.16 per share' (Q1 FY20 release)"
+  },
+  {
+   "quarter": "Q2 FY20",
+   "q": 2,
+   "fy": 2020,
+   "published": "2020-07-29",
+   "source": "EB98",
+   "release": "EB98, released after the close of 2020-07-28",
+   "raw": {
+    "sales_k": 2865000.0,
+    "sales_prior_k": 2423000.0,
+    "sales_prev_q_k": 2374000.0,
+    "gross_profit_k": 2267000.0,
+    "gross_profit_prior_k": 1870000.0,
+    "op_income_k": 821000.0,
+    "op_income_prior_k": 558000.0,
+    "opex_k": 1437000.0,
+    "opex_prior_k": 1302000.0,
+    "gmv_m": 27135.0,
+    "gmv_prior_m": 21484.0
+   },
+   "sales_b": 2.865,
+   "sales_pct": 18.2,
+   "seq_pct": 20.7,
+   "gmv_b": 27.135,
+   "gmv_pct": 26.3,
+   "gross_margin": 79.13,
+   "gross_margin_bp": 195.0,
+   "op_margin": 28.66,
+   "op_margin_bp": 562.7,
+   "opex_pct": 10.4,
+   "opex_gap_pp": -7.9,
+   "eps_q": 1.04,
+   "eps_q_prior": 0.46,
+   "diluted_shares_m": 711.0,
+   "cash_b": 6.135,
+   "debt_note": "short-term debt $516.0M and long-term debt $8,161.0M",
+   "sales_note": "$2,865.0M against $2,423.0M; Marketplace $2,668.0M (+24%), Classifieds $201.0M (-26%)",
+   "gmv_note": "gross merchandise volume $27,135M against $21,484M (U.S. $10,489M, International $16,646M); active buyers 182M against 173M",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.04 against $0.46",
+   "shares_note": "711.0M diluted shares",
+   "note": "StubHub is in discontinued operations in both years; net income holds $40.0M of losses on investments and the sale of a business and $293.0M of gains on a warrant, before tax; operating income holds $33.0M of other significant charges",
+   "next_print": "Q3 FY20 release, for the quarter ending September 30, 2020",
+   "dividend_annual": 0.64,
+   "dividend_note": "four times the quarterly rate: 'eBay's Board of Directors has declared a cash dividend of $0.16 per share' (Q2 FY20 release)"
+  },
+  {
+   "quarter": "Q3 FY20",
+   "q": 3,
+   "fy": 2020,
+   "published": "2020-10-29",
+   "source": "EB100",
+   "release": "EB100, released after the close of 2020-10-28",
+   "raw": {
+    "sales_k": 2606000.0,
+    "sales_prior_k": 2083000.0,
+    "sales_prev_q_k": 2668000.0,
+    "gross_profit_k": 1950000.0,
+    "gross_profit_prior_k": 1553000.0,
+    "op_income_k": 679000.0,
+    "op_income_prior_k": 408000.0,
+    "opex_k": 1265000.0,
+    "opex_prior_k": 1138000.0,
+    "gmv_m": 25049.0,
+    "gmv_prior_m": 20489.0
+   },
+   "sales_b": 2.606,
+   "sales_pct": 25.1,
+   "seq_pct": -2.3,
+   "gmv_b": 25.049,
+   "gmv_pct": 22.3,
+   "gross_margin": 74.83,
+   "gross_margin_bp": 27.1,
+   "op_margin": 26.06,
+   "op_margin_bp": 646.8,
+   "opex_pct": 11.2,
+   "opex_gap_pp": -13.9,
+   "eps_q": 0.88,
+   "eps_q_prior": 0.25,
+   "diluted_shares_m": 708.0,
+   "cash_b": 4.323,
+   "debt_note": "short-term debt $17.0M and long-term debt $7,738.0M",
+   "sales_note": "$2,606.0M against $2,083.0M; transaction revenues $2,355.0M (+29%), marketing services and other $251.0M (-1%)",
+   "gmv_note": "gross merchandise volume $25,049M against $20,489M (U.S. $9,790M, International $15,259M); active buyers 183M against 174M",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.88 against $0.25",
+   "shares_note": "708.0M diluted shares",
+   "note": "StubHub and Classifieds are in discontinued operations in both years; net income holds $191.0M of gains on a warrant, before tax",
+   "next_print": "Q4 FY20 release, for the quarter ending December 31, 2020",
+   "dividend_annual": 0.64,
+   "dividend_note": "four times the quarterly rate: 'eBay's Board of Directors has declared a cash dividend of $0.16 per share' (Q3 FY20 release)"
+  },
+  {
+   "quarter": "Q4 FY20",
+   "q": 4,
+   "fy": 2020,
+   "published": "2021-02-04",
+   "source": "EB101",
+   "release": "EB101, released after the close of 2021-02-03",
+   "raw": {
+    "sales_k": 2868000.0,
+    "sales_prior_k": 2236000.0,
+    "sales_prev_q_k": 2606000.0,
+    "gross_profit_k": 2126000.0,
+    "gross_profit_prior_k": 1680000.0,
+    "op_income_k": 677000.0,
+    "op_income_prior_k": 478000.0,
+    "opex_k": 1442000.0,
+    "opex_prior_k": 1195000.0,
+    "gmv_m": 26558.0,
+    "gmv_prior_m": 21966.0
+   },
+   "sales_b": 2.868,
+   "sales_pct": 28.3,
+   "seq_pct": 10.1,
+   "gmv_b": 26.558,
+   "gmv_pct": 20.9,
+   "gross_margin": 74.13,
+   "gross_margin_bp": -100.6,
+   "op_margin": 23.61,
+   "op_margin_bp": 222.8,
+   "opex_pct": 20.7,
+   "opex_gap_pp": -7.6,
+   "eps_q": 1.12,
+   "eps_q_prior": 0.58,
+   "diluted_shares_m": 697.0,
+   "cash_b": 4.659,
+   "debt_note": "short-term debt $18.0M and long-term debt $7,745.0M",
+   "sales_note": "$2,868.0M against $2,236.0M; transaction revenues $2,598.0M (+31%), marketing services and other $270.0M (+4%)",
+   "gmv_note": "gross merchandise volume $26,558M against $21,966M (U.S. $9,624M, International $16,934M); active buyers 185M against 174M",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.12 against $0.58",
+   "shares_note": "697.0M diluted shares",
+   "note": "StubHub and Classifieds are in discontinued operations in both years; net income holds $239.0M of gains on investments and the sale of a business and $274.0M of gains on a warrant, before tax",
+   "next_print": "Q1 FY21 release, for the quarter ending March 31, 2021",
+   "dividend_annual": 0.72,
+   "dividend_note": "four times the quarterly rate: 'eBay's Board of Directors has declared a cash dividend of $0.18 per share' (Q4 FY20 release)",
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_normalized": 3.54,
+    "revenue_usd_b": 10.271,
+    "diluted_shares_m": 718.0,
+    "normalization_note": "FY20 $3.54, without StubHub and Classifieds (as reported in the Q4 FY20 release)",
+    "op_margin": 26.39,
+    "op_margin_note": "$2,711.0M of $10,271.0M (Q4 FY20 release)",
+    "op_margin_like": 26.39,
+    "pretax_margin": 23.5,
+    "pretax_margin_note": "income before income taxes $3,420.0M from continuing operations without $1,006.0M of net gains on investments, a warrant and the sale of a business",
+    "gross_margin": 75.92,
+    "sales_growth": 18.9,
+    "tax_rate": 0.3637,
+    "tax_note": "provision $878.0M over the same pre-tax income"
+   }
+  },
+  {
+   "quarter": "Q1 FY21",
+   "q": 1,
+   "fy": 2021,
+   "published": "2021-04-29",
+   "source": "EB103",
+   "release": "EB103, released after the close of 2021-04-28",
+   "raw": {
+    "sales_k": 3023000.0,
+    "sales_prior_k": 2129000.0,
+    "sales_prev_q_k": 2868000.0,
+    "gross_profit_k": 2200000.0,
+    "gross_profit_prior_k": 1627000.0,
+    "op_income_k": 842000.0,
+    "op_income_prior_k": 565000.0,
+    "opex_k": 1351000.0,
+    "opex_prior_k": 1055000.0,
+    "gmv_m": 27460.0,
+    "gmv_prior_m": 21259.0
+   },
+   "sales_b": 3.023,
+   "sales_pct": 42.0,
+   "seq_pct": 5.4,
+   "gmv_b": 27.46,
+   "gmv_pct": 29.2,
+   "gross_margin": 72.78,
+   "gross_margin_bp": -364.5,
+   "op_margin": 27.85,
+   "op_margin_bp": 131.5,
+   "opex_pct": 28.1,
+   "opex_gap_pp": -13.9,
+   "eps_q": 0.82,
+   "eps_q_prior": 0.57,
+   "diluted_shares_m": 693.0,
+   "cash_b": 4.426,
+   "debt_note": "short-term debt $1,172.0M and long-term debt $5,855.0M",
+   "sales_note": "$3,023.0M against $2,129.0M; transaction revenues $2,732.0M (+44%), marketing services and other $291.0M (+27%)",
+   "gmv_note": "gross merchandise volume $27,460M against $21,259M (U.S. $10,393M, International $17,067M); active buyers 187M against 174M",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.82 against $0.57",
+   "shares_note": "693.0M diluted shares",
+   "note": "StubHub and Classifieds are in discontinued operations in both years; net income holds $36.0M of losses on a warrant, before tax; operating income holds $41.0M of other significant charges",
+   "next_print": "Q2 FY21 release, for the quarter ending June 30, 2021",
+   "dividend_annual": 0.72,
+   "dividend_note": "four times the quarterly rate: 'eBay's Board of Directors has declared a cash dividend of $0.18 per share' (Q1 FY21 release)"
+  },
+  {
+   "quarter": "Q2 FY21",
+   "q": 2,
+   "fy": 2021,
+   "published": "2021-08-12",
+   "source": "EB108",
+   "release": "EB108, released after the close of 2021-08-11",
+   "raw": {
+    "sales_k": 2668000.0,
+    "sales_prior_k": 2337000.0,
+    "sales_prev_q_k": 2638000.0,
+    "gross_profit_k": 1996000.0,
+    "gross_profit_prior_k": 1920000.0,
+    "op_income_k": 732000.0,
+    "op_income_prior_k": 764000.0,
+    "opex_k": 1262000.0,
+    "opex_prior_k": 1149000.0,
+    "gmv_m": 22107.0,
+    "gmv_prior_m": 23653.0
+   },
+   "sales_b": 2.668,
+   "sales_pct": 14.2,
+   "seq_pct": 1.1,
+   "gmv_b": 22.107,
+   "gmv_pct": -6.5,
+   "gross_margin": 74.81,
+   "gross_margin_bp": -734.4,
+   "op_margin": 27.44,
+   "op_margin_bp": -525.5,
+   "opex_pct": 9.8,
+   "opex_gap_pp": -4.3,
+   "eps_q": 0.43,
+   "eps_q_prior": 0.97,
+   "diluted_shares_m": 685.0,
+   "cash_b": 8.189,
+   "debt_note": "short-term debt $761.0M and long-term debt $8,331.0M",
+   "sales_note": "$2,668.0M against $2,337.0M; transaction revenues $2,496.0M (+14%), marketing services and other $172.0M (+13%)",
+   "gmv_note": "gross merchandise volume $22,107M against $23,653M (U.S. $9,964M, International $12,143M); active buyers 159M against 161M",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.43 against $0.97",
+   "shares_note": "685.0M diluted shares",
+   "note": "Classifieds and eBay Korea are in discontinued operations in both years; net income holds $41.0M of gains on investments and the sale of a business and $108.0M of gains on a warrant and $422.0M of losses on the stake in Adevinta, before tax; operating income holds $2.0M of other significant charges; the stake in Adevinta, $10,354.0M, is not in the cash and investments figure",
+   "next_print": "Q3 FY21 release, for the quarter ending September 30, 2021",
+   "dividend_annual": 0.72,
+   "dividend_note": "four times the quarterly rate: 'eBay's Board of Directors has declared a cash dividend of $0.18 per share' (Q2 FY21 release)"
+  },
+  {
+   "quarter": "Q3 FY21",
+   "q": 3,
+   "fy": 2021,
+   "published": "2021-10-28",
+   "source": "EB109",
+   "release": "EB109, released after the close of 2021-10-27",
+   "raw": {
+    "sales_k": 2501000.0,
+    "sales_prior_k": 2258000.0,
+    "sales_prev_q_k": 2668000.0,
+    "gross_profit_k": 1823000.0,
+    "gross_profit_prior_k": 1780000.0,
+    "op_income_k": 662000.0,
+    "op_income_prior_k": 662000.0,
+    "opex_k": 1161000.0,
+    "opex_prior_k": 1112000.0,
+    "gmv_m": 19453.0,
+    "gmv_prior_m": 21674.0
+   },
+   "sales_b": 2.501,
+   "sales_pct": 10.8,
+   "seq_pct": -6.3,
+   "gmv_b": 19.453,
+   "gmv_pct": -10.2,
+   "gross_margin": 72.89,
+   "gross_margin_bp": -594.0,
+   "op_margin": 26.47,
+   "op_margin_bp": -284.9,
+   "opex_pct": 4.4,
+   "opex_gap_pp": -6.4,
+   "eps_q": 0.43,
+   "eps_q_prior": 0.86,
+   "diluted_shares_m": 658.0,
+   "cash_b": 6.215,
+   "debt_note": "short-term debt $1,355.0M and long-term debt $7,727.0M",
+   "sales_note": "$2,501.0M against $2,258.0M; transaction revenues $2,350.0M (+12%), marketing services and other $151.0M (-6%)",
+   "gmv_note": "gross merchandise volume $19,453M against $21,674M (U.S. $8,968M, International $10,485M); active buyers 154M against 163M",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.43 against $0.86",
+   "shares_note": "658.0M diluted shares",
+   "note": "Classifieds and eBay Korea are in discontinued operations in both years; net income holds $595.0M of gains on investments and the sale of a business and $311.0M of gains on a warrant and $1,075.0M of losses on the stake in Adevinta, before tax; the stake in Adevinta, $9,279.0M, is not in the cash and investments figure",
+   "next_print": "Q4 FY21 release, for the quarter ending December 31, 2021",
+   "dividend_annual": 0.72,
+   "dividend_note": "four times the quarterly rate: 'eBay's Board of Directors has declared a cash dividend of $0.18 per share' (Q3 FY21 release)"
   }
  ],
  "guides": [
@@ -5726,6 +7681,663 @@
     1.99,
     2.01
    ]
+  },
+  {
+   "fy": 2018,
+   "published": "2018-02-01",
+   "source": "EB78",
+   "doc": "Q4 FY17 release, 2018-01-31",
+   "quarter": "Q1 FY18",
+   "level_m": [
+    2570.0,
+    2610.0
+   ],
+   "prior_label": "Q1 FY17",
+   "prior_sales_m": 2303.0,
+   "yoy_pct": [
+    11.6,
+    13.3
+   ],
+   "quote": "The company expects net revenue between $2.57 billion and $2.61 billion, representing FX-Neutral growth of 7% - 9%",
+   "eps_q_gaap": [
+    0.37,
+    0.41
+   ],
+   "eps_q_non_gaap": [
+    0.52,
+    0.54
+   ],
+   "basis_note": "the range and the year-ago figure are both on the revenue standard of 2018 (exhibit A of the release: Q1 FY17 at $2,303.0M, $2,217.0M as first reported)",
+   "rev_guide_m": [
+    10900.0,
+    11100.0
+   ],
+   "rev_quote": "The company expects net revenue between $10.9 billion and $11.1 billion, representing FX-Neutral growth of 7% - 9%",
+   "eps_guide": [
+    1.65,
+    1.75
+   ],
+   "eps_row": "Diluted EPS from continuing operations | $1.65 - $1.75 | $2.25 - $2.30",
+   "eps_non_gaap": [
+    2.25,
+    2.3
+   ]
+  },
+  {
+   "fy": 2018,
+   "published": "2018-04-26",
+   "source": "EB80",
+   "doc": "Q1 FY18 release, 2018-04-25",
+   "quarter": "Q2 FY18",
+   "level_m": [
+    2640.0,
+    2680.0
+   ],
+   "prior_label": "Q2 FY17",
+   "prior_sales_m": 2419.0,
+   "yoy_pct": [
+    9.1,
+    10.8
+   ],
+   "quote": "The company expects net revenue between $2.64 billion and $2.68 billion, representing FX-Neutral growth of 6% - 8%",
+   "eps_q_gaap": [
+    0.33,
+    0.37
+   ],
+   "eps_q_non_gaap": [
+    0.5,
+    0.52
+   ],
+   "rev_guide_m": [
+    10900.0,
+    11100.0
+   ],
+   "rev_quote": "The company expects net revenue between $10.9 billion and $11.1 billion, representing FX-Neutral growth of 7% - 9%",
+   "eps_guide": [
+    1.65,
+    1.75
+   ],
+   "eps_row": "Diluted EPS from continuing operations | $1.65 - $1.75 | $2.25 - $2.30",
+   "eps_non_gaap": [
+    2.25,
+    2.3
+   ]
+  },
+  {
+   "fy": 2018,
+   "published": "2018-07-19",
+   "source": "EB81",
+   "doc": "Q2 FY18 release, 2018-07-18",
+   "quarter": "Q3 FY18",
+   "level_m": [
+    2640.0,
+    2690.0
+   ],
+   "prior_label": "Q3 FY17",
+   "prior_sales_m": 2498.0,
+   "yoy_pct": [
+    5.7,
+    7.7
+   ],
+   "quote": "The company expects net revenue between $2.64 billion and $2.69 billion, representing Organic FX-Neutral growth of 5% - 7%",
+   "eps_q_gaap": [
+    0.37,
+    0.41
+   ],
+   "eps_q_non_gaap": [
+    0.54,
+    0.56
+   ],
+   "rev_guide_m": [
+    10750.0,
+    10850.0
+   ],
+   "rev_quote": "The company now expects net revenue between $10.75 billion and $10.85 billion, representing Organic FX-Neutral growth of 6% - 7%",
+   "eps_guide": [
+    1.91,
+    2.01
+   ],
+   "eps_row": "Diluted EPS from continuing operations | $1.91 - $2.01 | $2.28 - $2.32",
+   "eps_non_gaap": [
+    2.28,
+    2.32
+   ]
+  },
+  {
+   "fy": 2018,
+   "published": "2018-10-31",
+   "source": "EB82",
+   "doc": "Q3 FY18 release, 2018-10-30",
+   "quarter": "Q4 FY18",
+   "level_m": [
+    2850.0,
+    2890.0
+   ],
+   "prior_label": "Q4 FY17",
+   "prior_sales_m": 2707.0,
+   "yoy_pct": [
+    5.3,
+    6.8
+   ],
+   "quote": "The company expects net revenue between $2.85 billion and $2.89 billion, representing Organic FX-Neutral growth of 4% - 5%",
+   "eps_q_gaap": [
+    0.87,
+    0.92
+   ],
+   "eps_q_non_gaap": [
+    0.67,
+    0.69
+   ],
+   "rev_guide_m": [
+    10720.0,
+    10760.0
+   ],
+   "rev_quote": "The company now expects net revenue between $10.72 billion and $10.76 billion, representing Organic FX-Neutral growth of approximately 6%",
+   "eps_guide": [
+    2.62,
+    2.67
+   ],
+   "eps_row": "Diluted EPS from continuing operations | $2.62 - $2.67 | $2.29 - $2.31",
+   "eps_non_gaap": [
+    2.29,
+    2.31
+   ],
+   "eps_guide_note": "the range holds a tax benefit the company lists apart ('a $389 million benefit resulting from an adjustment to the deferred income tax effects of the Tax Cut and Jobs Act')"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-01-30",
+   "source": "EB83",
+   "doc": "Q4 FY18 release, 2019-01-29",
+   "quarter": "Q1 FY19",
+   "level_m": [
+    2550.0,
+    2600.0
+   ],
+   "prior_label": "Q1 FY18",
+   "prior_sales_m": 2580.0,
+   "yoy_pct": [
+    -1.2,
+    0.8
+   ],
+   "quote": "The company expects net revenue between $2.55 billion and $2.60 billion, representing Organic FX-Neutral growth of 0% - 2%",
+   "eps_q_gaap": [
+    0.4,
+    0.44
+   ],
+   "eps_q_non_gaap": [
+    0.62,
+    0.64
+   ],
+   "rev_guide_m": [
+    10700.0,
+    10900.0
+   ],
+   "rev_quote": "The company expects net revenue between $10.7 billion and $10.9 billion, representing Organic FX-Neutral growth of 1% - 3%",
+   "eps_guide": [
+    1.83,
+    1.93
+   ],
+   "eps_row": "Diluted EPS from continuing operations | $1.83 - $1.93 | $2.62 - $2.68",
+   "eps_non_gaap": [
+    2.62,
+    2.68
+   ]
+  },
+  {
+   "fy": 2019,
+   "published": "2019-04-24",
+   "source": "EB86",
+   "doc": "Q1 FY19 release, 2019-04-23",
+   "quarter": "Q2 FY19",
+   "level_m": [
+    2640.0,
+    2690.0
+   ],
+   "prior_label": "Q2 FY18",
+   "prior_sales_m": 2640.0,
+   "yoy_pct": [
+    0.0,
+    1.9
+   ],
+   "quote": "The company expects net revenue between $2.64 billion and $2.69 billion, representing Organic FX-Neutral growth of 2% - 4%",
+   "eps_q_gaap": [
+    0.41,
+    0.45
+   ],
+   "eps_q_non_gaap": [
+    0.61,
+    0.63
+   ],
+   "rev_guide_m": [
+    10830.0,
+    10930.0
+   ],
+   "rev_quote": "The company expects net revenue between $10.83 billion and $10.93 billion, representing Organic FX-Neutral growth of 2% - 3%",
+   "eps_guide": [
+    1.94,
+    2.04
+   ],
+   "eps_row": "Diluted EPS from continuing operations | $1.94 - $2.04 | $2.64 - $2.70",
+   "eps_non_gaap": [
+    2.64,
+    2.7
+   ]
+  },
+  {
+   "fy": 2019,
+   "published": "2019-07-18",
+   "source": "EB87",
+   "doc": "Q2 FY19 release, 2019-07-17",
+   "quarter": "Q3 FY19",
+   "level_m": [
+    2610.0,
+    2660.0
+   ],
+   "prior_label": "Q3 FY18",
+   "prior_sales_m": 2649.0,
+   "yoy_pct": [
+    -1.5,
+    0.4
+   ],
+   "quote": "The company expects net revenue between $2.61 billion and $2.66 billion, representing Organic FX-Neutral growth of 1% - 3%",
+   "eps_q_gaap": [
+    0.4,
+    0.44
+   ],
+   "eps_q_non_gaap": [
+    0.62,
+    0.65
+   ],
+   "rev_guide_m": [
+    10750.0,
+    10830.0
+   ],
+   "rev_quote": "The company expects net revenue between $10.75 billion and $10.83 billion, representing Organic FX-Neutral growth of 2% - 3%",
+   "eps_guide": [
+    1.97,
+    2.07
+   ],
+   "eps_row": "Diluted EPS from continuing operations | $1.97 - $2.07 | $2.70 - $2.75",
+   "eps_non_gaap": [
+    2.7,
+    2.75
+   ]
+  },
+  {
+   "fy": 2019,
+   "published": "2019-10-24",
+   "source": "EB88",
+   "doc": "Q3 FY19 release, 2019-10-23",
+   "quarter": "Q4 FY19",
+   "level_m": [
+    2770.0,
+    2820.0
+   ],
+   "prior_label": "Q4 FY18",
+   "prior_sales_m": 2877.0,
+   "yoy_pct": [
+    -3.7,
+    -2.0
+   ],
+   "quote": "The company expects net revenue between $2.77 billion and $2.82 billion, representing Organic FX-Neutral growth of (1)% - 1%",
+   "eps_q_gaap": [
+    0.55,
+    0.6
+   ],
+   "eps_q_non_gaap": [
+    0.73,
+    0.76
+   ],
+   "rev_guide_m": [
+    10750.0,
+    10800.0
+   ],
+   "rev_quote": "The company expects net revenue between $10.75 billion and $10.80 billion, representing Organic FX-Neutral growth of 2% - 3%",
+   "eps_guide": [
+    1.97,
+    2.02
+   ],
+   "eps_row": "Diluted EPS from continuing operations | $1.97 - $2.02 | $2.75 - $2.78",
+   "eps_non_gaap": [
+    2.75,
+    2.78
+   ]
+  },
+  {
+   "fy": 2020,
+   "published": "2020-01-29",
+   "source": "EB90",
+   "doc": "Q4 FY19 release, 2020-01-28",
+   "quarter": "Q1 FY20",
+   "level_m": [
+    2550.0,
+    2600.0
+   ],
+   "prior_label": "Q1 FY19",
+   "prior_sales_m": 2643.0,
+   "yoy_pct": [
+    -3.5,
+    -1.6
+   ],
+   "quote": "The company expects net revenue between $2.55 billion and $2.60 billion, representing Organic FX-Neutral growth of (1)% - 1%",
+   "eps_q_gaap": [
+    0.5,
+    0.53
+   ],
+   "eps_q_non_gaap": [
+    0.7,
+    0.73
+   ],
+   "rev_guide_m": [
+    10720.0,
+    10920.0
+   ],
+   "rev_quote": "The company expects net revenue between $10.72 billion and $10.92 billion, representing Organic FX-Neutral growth of 1% - 3%",
+   "eps_guide": [
+    2.18,
+    2.28
+   ],
+   "eps_row": "Diluted EPS from continuing operations | $2.18 - $2.28 | $2.95 - $3.05",
+   "eps_non_gaap": [
+    2.95,
+    3.05
+   ]
+  },
+  {
+   "fy": 2020,
+   "published": "2020-02-14",
+   "source": "EB92",
+   "doc": "8-K of 2020-02-13",
+   "updates": "EB90",
+   "quarter": "Q1 FY20",
+   "level_m": [
+    2310.0,
+    2360.0
+   ],
+   "prior_label": "Q1 FY19",
+   "prior_sales_m": 2413.0,
+   "yoy_pct": [
+    -4.3,
+    -2.2
+   ],
+   "quote": "Net Revenue $2.31 - $2.36 $2.31 - $2.36",
+   "eps_q_gaap": [
+    0.54,
+    0.57
+   ],
+   "eps_q_non_gaap": [
+    0.72,
+    0.75
+   ],
+   "basis_note": "both sides are without StubHub: the year-ago figure is $2,643.0M less StubHub's $230.0M, two rows of the Q4 FY19 release",
+   "rev_guide_m": [
+    9560.0,
+    9760.0
+   ],
+   "rev_quote": "Net Revenue $9.56 - $9.76 $9.56 - $9.76",
+   "eps_guide": [
+    2.2,
+    2.3
+   ],
+   "eps_row": "Diluted EPS from continuing operations $2.20 - $2.30",
+   "eps_non_gaap": [
+    3.0,
+    3.1
+   ],
+   "eps_guide_note": "updated for the sale of StubHub and larger share repurchases; the January range was $2.18-2.28"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-04-30",
+   "source": "EB95",
+   "doc": "Q1 FY20 release, 2020-04-29",
+   "quarter": "Q2 FY20",
+   "level_m": [
+    2380.0,
+    2480.0
+   ],
+   "prior_label": "Q2 FY19",
+   "prior_sales_m": 2423.0,
+   "yoy_pct": [
+    -1.8,
+    2.4
+   ],
+   "quote": "The company expects net revenue between $2.38 billion and $2.48 billion, representing Organic FX-Neutral growth of 2% - 6%",
+   "eps_q_gaap": [
+    0.5,
+    0.57
+   ],
+   "eps_q_non_gaap": [
+    0.73,
+    0.8
+   ],
+   "rev_guide_m": [
+    9560.0,
+    9760.0
+   ],
+   "rev_quote": "The company expects net revenue between $9.56 billion and $9.76 billion, representing Organic FX-Neutral growth of 1% - 3%",
+   "eps_guide": [
+    2.2,
+    2.3
+   ],
+   "eps_row": "Diluted EPS from continuing operations | $2.20 - $2.30 | $3.00 - $3.10",
+   "eps_non_gaap": [
+    3.0,
+    3.1
+   ]
+  },
+  {
+   "fy": 2020,
+   "published": "2020-06-04",
+   "source": "EB96",
+   "doc": "8-K of 2020-06-04",
+   "updates": "EB95",
+   "quarter": "Q2 FY20",
+   "level_m": [
+    2750.0,
+    2800.0
+   ],
+   "prior_label": "Q2 FY19",
+   "prior_sales_m": 2423.0,
+   "yoy_pct": [
+    13.5,
+    15.6
+   ],
+   "quote": "Net Revenue | $2.75 - $2.80 | $2.75 - $2.80",
+   "eps_q_gaap": [
+    0.7,
+    0.74
+   ],
+   "eps_q_non_gaap": [
+    1.02,
+    1.06
+   ],
+   "quarter_note": "its business is performing significantly better than expectations shared in its earnings release on April 29, 2020"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-07-29",
+   "source": "EB98",
+   "doc": "Q2 FY20 release, 2020-07-28",
+   "quarter": "Q3 FY20",
+   "level_m": [
+    2640.0,
+    2710.0
+   ],
+   "prior_label": "Q3 FY19",
+   "prior_sales_m": 2343.0,
+   "yoy_pct": [
+    12.7,
+    15.7
+   ],
+   "quote": "The company expects net revenue between $2.64 billion and $2.71 billion, representing Organic FX-Neutral growth of 14% - 17%",
+   "eps_q_gaap": [
+    0.58,
+    0.64
+   ],
+   "eps_q_non_gaap": [
+    0.81,
+    0.87
+   ],
+   "rev_guide_m": [
+    10560.0,
+    10750.0
+   ],
+   "rev_quote": "The company expects net revenue between $10.56 billion and $10.75 billion, representing Organic FX-Neutral growth of 12% - 14%",
+   "eps_guide": [
+    2.85,
+    3.0
+   ],
+   "eps_row": "Diluted EPS from continuing operations | $2.85 - $3.00 | $3.47 - $3.59",
+   "eps_non_gaap": [
+    3.47,
+    3.59
+   ]
+  },
+  {
+   "fy": 2020,
+   "published": "2020-10-29",
+   "source": "EB100",
+   "doc": "Q3 FY20 release, 2020-10-28",
+   "quarter": "Q4 FY20",
+   "level_m": [
+    2640.0,
+    2710.0
+   ],
+   "prior_label": "Q4 FY19",
+   "prior_sales_m": 2236.0,
+   "yoy_pct": [
+    18.1,
+    21.2
+   ],
+   "quote": "Net Revenue | $2.64 - $2.71 | $2.64 - $2.71",
+   "eps_q_gaap": [
+    0.58,
+    0.64
+   ],
+   "eps_q_non_gaap": [
+    0.78,
+    0.84
+   ],
+   "rev_guide_m": [
+    10040.0,
+    10110.0
+   ],
+   "rev_quote": "Net Revenue | $10.04 - $10.11 | $10.04 - $10.11",
+   "eps_guide": [
+    3.0,
+    3.06
+   ],
+   "eps_row": "Diluted EPS from continuing operations | $3.00 - $3.06 | $3.34 - $3.40",
+   "eps_non_gaap": [
+    3.34,
+    3.4
+   ]
+  },
+  {
+   "fy": 2021,
+   "published": "2021-02-04",
+   "source": "EB101",
+   "doc": "Q4 FY20 release, 2021-02-03",
+   "quarter": "Q1 FY21",
+   "level_m": [
+    2940.0,
+    2990.0
+   ],
+   "prior_label": "Q1 FY20",
+   "prior_sales_m": 2129.0,
+   "yoy_pct": [
+    38.1,
+    40.4
+   ],
+   "quote": "Net Revenue | $2.94 - $2.99 | $2.94 - $2.99",
+   "eps_q_gaap": [
+    0.81,
+    0.86
+   ],
+   "eps_q_non_gaap": [
+    1.03,
+    1.08
+   ]
+  },
+  {
+   "fy": 2021,
+   "published": "2021-04-29",
+   "source": "EB103",
+   "doc": "Q1 FY21 release, 2021-04-28",
+   "quarter": "Q2 FY21",
+   "level_m": [
+    2980.0,
+    3030.0
+   ],
+   "prior_label": "Q2 FY20",
+   "prior_sales_m": 2668.0,
+   "yoy_pct": [
+    11.7,
+    13.6
+   ],
+   "quote": "Net Revenue | $2.98 - $3.03 | $2.98 - $3.03",
+   "eps_q_gaap": [
+    0.67,
+    0.72
+   ],
+   "eps_q_non_gaap": [
+    0.91,
+    0.96
+   ]
+  },
+  {
+   "fy": 2021,
+   "published": "2021-08-12",
+   "source": "EB108",
+   "doc": "Q2 FY21 release, 2021-08-11",
+   "quarter": "Q3 FY21",
+   "level_m": [
+    2420.0,
+    2470.0
+   ],
+   "prior_label": "Q3 FY20",
+   "prior_sales_m": 2258.0,
+   "yoy_pct": [
+    7.2,
+    9.4
+   ],
+   "quote": "Net Revenue | $2.42 - $2.47 | $2.42 - $2.47",
+   "eps_q_gaap": [
+    0.64,
+    0.68
+   ],
+   "eps_q_non_gaap": [
+    0.86,
+    0.9
+   ]
+  },
+  {
+   "fy": 2021,
+   "published": "2021-10-28",
+   "source": "EB109",
+   "doc": "Q3 FY21 release, 2021-10-27",
+   "quarter": "Q4 FY21",
+   "level_m": [
+    2570.0,
+    2620.0
+   ],
+   "prior_label": "Q4 FY20",
+   "prior_sales_m": 2478.0,
+   "yoy_pct": [
+    3.7,
+    5.7
+   ],
+   "quote": "Net Revenue | $2.57 - $2.62 | $2.57 - $2.62",
+   "eps_q_gaap": [
+    0.72,
+    0.76
+   ],
+   "eps_q_non_gaap": [
+    0.97,
+    1.01
+   ]
   }
  ],
  "notices": [
@@ -5819,6 +8431,83 @@
    "source": "EB64",
    "until": "end",
    "text": "PayPal has left the share ('At 11:59 p.m., New York City time, on July 17, 2015, eBay effected the Distribution and completed the separation of PayPal from eBay.'); the annual history here is as the FY2014 10-K printed it, with PayPal and the enterprise unit"
+  },
+  {
+   "id": "review",
+   "published": "2019-03-01",
+   "source": "EB85",
+   "until": "stub_deal",
+   "text": "on March 1, 2019 the company said that it 'has initiated a strategic review of its asset portfolio, including but not limited to StubHub and eBay Classifieds Group'"
+  },
+  {
+   "id": "stub_deal",
+   "published": "2019-11-26",
+   "source": "EB89",
+   "until": "stub_done",
+   "text": "StubHub is to be sold (agreement of November 24, 2019: 'Purchaser will pay a purchase price of $4.05 billion in cash, subject to certain adjustments specified therein'); the ranges hold it"
+  },
+  {
+   "id": "stub_done",
+   "published": "2020-02-14",
+   "source": "EB93",
+   "until": "end",
+   "text": "on February 13, 2020 eBay 'completed the previously announced sale of its StubHub business' for $4.05 billion in cash; the annual history and the latest quarter here still hold StubHub, the 2020 ranges do not"
+  },
+  {
+   "id": "class_deal",
+   "published": "2020-07-21",
+   "source": "EB97",
+   "until": "class_done",
+   "text": "Classifieds is to leave (agreement of July 20, 2020, 'pursuant to which eBay will transfer its Classifieds business to Adevinta in exchange for $2.5 billion in cash and 540 million Adevinta shares')"
+  },
+  {
+   "id": "korea_deal",
+   "published": "2021-06-24",
+   "source": "EB104",
+   "until": "korea_done",
+   "text": "eBay Korea is to be sold (press release of June 24, 2021: 80.01% of it, to E-mart Inc. of Korea)"
+  },
+  {
+   "id": "class_done",
+   "published": "2021-06-25",
+   "source": "EB105",
+   "until": "next print",
+   "text": "on June 25, 2021 Classifieds went to Adevinta ASA 'in exchange for (a) $2.5 billion in cash, subject to certain adjustments specified therein for indebtedness and cash, and (b) 540 million Adevinta shares'"
+  },
+  {
+   "id": "adev_deal",
+   "published": "2021-07-14",
+   "source": "EB107",
+   "until": "adev_done",
+   "text": "a part of the Adevinta shares is to be sold (agreement of July 14, 2021: 'Purchaser will acquire 124,944,185 Class A shares of Adevinta ASA (“Adevinta”) currently held by Seller for approximately €1.9 billion')"
+  },
+  {
+   "id": "korea_done",
+   "published": "2021-11-15",
+   "source": "EB110",
+   "until": "next print",
+   "text": "on November 14, 2021 eBay 'completed the previously announced sale of 80.01% of its ownership stake in eBay Korea LLC'"
+  },
+  {
+   "id": "adev_done",
+   "published": "2021-11-19",
+   "source": "EB111",
+   "until": "next print",
+   "text": "on November 18, 2021 a subsidiary 'completed the previously announced sale of 134,743,728 Class A shares of Adevinta ASA'"
+  },
+  {
+   "id": "oct_basis",
+   "published": "2020-10-02",
+   "source": "EB99",
+   "until": "next print",
+   "text": "past quarters are without Classifieds from this 8-K on, and the ranges of July 28, 2020 still hold it"
+  },
+  {
+   "id": "jul_basis",
+   "published": "2021-07-14",
+   "source": "EB106",
+   "until": "next print",
+   "text": "past quarters are without eBay Korea from this 8-K on, and the range of April 28, 2021 and its year-ago quarter still hold it"
   }
  ],
  "events": [],
@@ -6737,6 +9426,158 @@
    "net_income_without_k": 1990000.0,
    "kept": true,
    "verdict": "kept"
+  },
+  "2017": {
+   "source": "EB78",
+   "published": "2018-02-01",
+   "items_k": {
+    "other significant items": -3000.0,
+    "gains or losses on investments and the sale of a business": -123000.0,
+    "the effects of the US tax reform": 3142000.0,
+    "the step-up of intangible assets": -695000.0,
+    "its foreign exchange effect": 376000.0
+   },
+   "net_items_k": 2697000.0,
+   "net_income_k": -1012000.0,
+   "net_income_without_k": 1685000.0,
+   "kept": false,
+   "verdict": "left out: a loss after listed charges that exceed it"
+  },
+  "2018": {
+   "source": "EB83",
+   "published": "2019-01-30",
+   "items_k": {
+    "other significant items": 87000.0,
+    "gains or losses on investments and the sale of a business": -559000.0,
+    "the change in value of a warrant": -104000.0,
+    "the effects of the US tax reform": -463000.0,
+    "the step-up of intangible assets": -9000.0
+   },
+   "net_items_k": -1048000.0,
+   "net_income_k": 2528000.0,
+   "net_income_without_k": 1480000.0,
+   "kept": true,
+   "verdict": "kept: every listed one-off item, charges less benefits, before tax"
+  },
+  "2019": {
+   "source": "EB90",
+   "published": "2020-01-29",
+   "items_k": {
+    "other significant items": 145000.0,
+    "gains or losses on investments and the sale of a business": 52000.0,
+    "the change in value of a warrant": -133000.0,
+    "the step-up of intangible assets": 199000.0
+   },
+   "net_items_k": 263000.0,
+   "net_income_k": 1792000.0,
+   "net_income_without_k": 2055000.0,
+   "kept": true,
+   "verdict": "kept: every listed one-off item, charges less benefits, before tax"
+  },
+  "2020": {
+   "source": "EB101",
+   "published": "2021-02-04",
+   "items_k": {
+    "other significant items": 39000.0,
+    "gains or losses on investments and the sale of a business": -236000.0,
+    "the change in value of a warrant": -770000.0
+   },
+   "net_items_k": -967000.0,
+   "net_income_k": 2542000.0,
+   "net_income_without_k": 1575000.0,
+   "kept": true,
+   "verdict": "kept: every listed one-off item, charges less benefits, before tax"
+  },
+  "2018_without_stubhub": {
+   "source": "EB94",
+   "published": "2020-04-09",
+   "items_k": {
+    "other significant items": 87000.0,
+    "gains or losses on investments and the sale of a business": -559000.0,
+    "the change in value of a warrant": -104000.0,
+    "the effects of the US tax reform": -463000.0,
+    "the step-up of intangible assets": -9000.0
+   },
+   "net_items_k": -1048000.0,
+   "net_income_k": 2450000.0,
+   "net_income_without_k": 1402000.0,
+   "kept": true,
+   "verdict": "kept on the restated basis"
+  },
+  "2019_without_stubhub": {
+   "source": "EB94",
+   "published": "2020-04-09",
+   "items_k": {
+    "other significant items": 145000.0,
+    "gains or losses on investments and the sale of a business": 52000.0,
+    "the change in value of a warrant": -133000.0,
+    "the step-up of intangible assets": 199000.0
+   },
+   "net_items_k": 263000.0,
+   "net_income_k": 1733000.0,
+   "net_income_without_k": 1996000.0,
+   "kept": true,
+   "verdict": "kept on the restated basis"
+  },
+  "2019_without_classifieds": {
+   "source": "EB99",
+   "published": "2020-10-02",
+   "items_k": {
+    "other significant items": 145000.0,
+    "gains or losses on investments and the sale of a business": 52000.0,
+    "the change in value of a warrant": -133000.0,
+    "the step-up of intangible assets": 199000.0
+   },
+   "net_items_k": 263000.0,
+   "net_income_k": 1516000.0,
+   "net_income_without_k": 1779000.0,
+   "kept": true,
+   "verdict": "kept on the restated basis"
+  },
+  "2018_fy2020_10k": {
+   "source": "EB102",
+   "published": "2021-02-05",
+   "items_k": {
+    "other significant items": 87000.0,
+    "gains or losses on investments and the sale of a business": -559000.0,
+    "the change in value of a warrant": -104000.0,
+    "the effects of the US tax reform": -463000.0,
+    "the step-up of intangible assets": -9000.0
+   },
+   "net_items_k": -1048000.0,
+   "net_income_k": 2128000.0,
+   "net_income_without_k": 1080000.0,
+   "kept": true,
+   "verdict": "kept on the restated basis"
+  },
+  "2019_without_korea": {
+   "source": "EB106",
+   "published": "2021-07-14",
+   "items_k": {
+    "other significant items": 145000.0,
+    "gains or losses on investments and the sale of a business": 52000.0,
+    "the change in value of a warrant": -133000.0,
+    "the step-up of intangible assets": 199000.0
+   },
+   "net_items_k": 263000.0,
+   "net_income_k": 1433000.0,
+   "net_income_without_k": 1696000.0,
+   "kept": true,
+   "verdict": "kept on the restated basis"
+  },
+  "2020_without_korea": {
+   "source": "EB106",
+   "published": "2021-07-14",
+   "items_k": {
+    "other significant items": 39000.0,
+    "gains or losses on investments and the sale of a business": -236000.0,
+    "the change in value of a warrant": -770000.0
+   },
+   "net_items_k": -967000.0,
+   "net_income_k": 2487000.0,
+   "net_income_without_k": 1520000.0,
+   "kept": true,
+   "verdict": "kept on the restated basis"
   }
  },
  "printed_prices": {
@@ -7418,6 +10259,43 @@
      24.0
     ]
    }
+  },
+  "EB79": {
+   "filed": "2018-02-05",
+   "quarters": {
+    "2017Q1": [
+     34.28,
+     29.76
+    ],
+    "2017Q2": [
+     36.14,
+     32.05
+    ],
+    "2017Q3": [
+     38.59,
+     34.03
+    ],
+    "2017Q4": [
+     38.99,
+     34.38
+    ],
+    "2016Q1": [
+     26.65,
+     22.01
+    ],
+    "2016Q2": [
+     25.43,
+     22.72
+    ],
+    "2016Q3": [
+     32.9,
+     23.76
+    ],
+    "2016Q4": [
+     32.56,
+     27.39
+    ]
+   }
   }
  },
  "notice_ends": [
@@ -7450,6 +10328,12 @@
    "published": "2016-02-02",
    "source": "EB68",
    "reason": "the 10-K restates 2011 to 2015 without PayPal"
+  },
+  {
+   "id": "stub_done",
+   "published": "2020-04-09",
+   "source": "EB94",
+   "reason": "the 8-K gives 2018, 2019 and the latest quarter without StubHub"
   }
  ],
  "print_recasts": [
@@ -7500,6 +10384,155 @@
     "eps_note": "GAAP diluted EPS from continuing operations $0.35 against $0.36 on the same basis",
     "gmv_note": "gross merchandise volume $20,061M against $20,485M (without vehicles in both years); active buyers 157M against 149M",
     "note": "PayPal, distributed on July 17, 2015, and the enterprise unit are in discontinued operations in both years; operating income holds separation costs"
+   }
+  },
+  {
+   "quarter": "Q4 FY19",
+   "published": "2020-04-09",
+   "source": "EB94",
+   "prev_sales_pct": -0.6,
+   "fields": {
+    "release": "EB94, the quarter again without StubHub, 8-K of 2020-04-08 (first released after the close of 2020-01-28, EB90)",
+    "raw": {
+     "sales_k": 2500000.0,
+     "sales_prior_k": 2563000.0,
+     "sales_prev_q_k": 2343000.0,
+     "gross_profit_k": 1925000.0,
+     "gross_profit_prior_k": 2012000.0,
+     "op_income_k": 589000.0,
+     "op_income_prior_k": 607000.0,
+     "opex_k": 1327000.0,
+     "opex_prior_k": 1395000.0,
+     "gmv_m": 21966.0,
+     "gmv_prior_m": 23231.0
+    },
+    "sales_b": 2.5,
+    "sales_pct": -2.5,
+    "seq_pct": 6.7,
+    "gmv_b": 21.966,
+    "gmv_pct": -5.4,
+    "gross_margin": 77.0,
+    "gross_margin_bp": -150.2,
+    "op_margin": 23.56,
+    "op_margin_bp": -12.3,
+    "opex_pct": -4.9,
+    "opex_gap_pp": -2.4,
+    "eps_q": 0.65,
+    "eps_q_prior": 0.75,
+    "sales_note": "$2,500.0M against $2,563.0M without StubHub",
+    "eps_note": "GAAP diluted EPS from continuing operations $0.65 against $0.75 on the same basis",
+    "gmv_note": "gross merchandise volume of the Marketplace platforms alone $21,966M against $23,231M (a row of the Q4 FY19 release); active buyers 183M against 179M",
+    "note": "the statements of both years are without StubHub; net income holds $77.0M of gains on a warrant, before tax; operating income holds $63.0M of other significant charges"
+   }
+  },
+  {
+   "quarter": "Q2 FY20",
+   "published": "2020-10-02",
+   "source": "EB99",
+   "prev_sales_pct": -1.5,
+   "fields": {
+    "release": "EB99, the quarter again without StubHub and Classifieds, 8-K of 2020-10-01 (first released after the close of 2020-07-28, EB98)",
+    "raw": {
+     "sales_k": 2668000.0,
+     "sales_prior_k": 2156000.0,
+     "sales_prev_q_k": 2129000.0,
+     "gross_profit_k": 2095000.0,
+     "gross_profit_prior_k": 1624000.0,
+     "op_income_k": 790000.0,
+     "op_income_prior_k": 464000.0,
+     "opex_k": 1298000.0,
+     "opex_prior_k": 1153000.0,
+     "gmv_m": 27135.0,
+     "gmv_prior_m": 21484.0
+    },
+    "sales_b": 2.668,
+    "sales_pct": 23.7,
+    "seq_pct": 25.3,
+    "gmv_b": 27.135,
+    "gmv_pct": 26.3,
+    "gross_margin": 78.52,
+    "gross_margin_bp": 319.9,
+    "op_margin": 29.61,
+    "op_margin_bp": 808.9,
+    "opex_pct": 12.6,
+    "opex_gap_pp": -11.2,
+    "eps_q": 1.0,
+    "eps_q_prior": 0.43,
+    "sales_note": "$2,668.0M against $2,156.0M without StubHub and Classifieds",
+    "eps_note": "GAAP diluted EPS from continuing operations $1.00 against $0.43 on the same basis",
+    "gmv_note": "gross merchandise volume $27,135M against $21,484M (U.S. $10,489M, International $16,646M); active buyers 182M against 173M",
+    "note": "the statements of both years are without StubHub and Classifieds; net income holds $40.0M of losses on investments and the sale of a business and $293.0M of gains on a warrant, before tax; operating income holds $33.0M of other significant charges"
+   }
+  },
+  {
+   "quarter": "Q1 FY21",
+   "published": "2021-07-14",
+   "source": "EB106",
+   "prev_sales_pct": 30.1,
+   "fields": {
+    "release": "EB106, the quarter again without StubHub, Classifieds and eBay Korea, 8-K of 2021-07-13 (first released after the close of 2021-04-28, EB103)",
+    "raw": {
+     "sales_k": 2638000.0,
+     "sales_prior_k": 1821000.0,
+     "sales_prev_q_k": 2478000.0,
+     "gross_profit_k": 2032000.0,
+     "gross_profit_prior_k": 1467000.0,
+     "op_income_k": 841000.0,
+     "op_income_prior_k": 549000.0,
+     "opex_k": 1184000.0,
+     "opex_prior_k": 911000.0,
+     "gmv_m": 27460.0,
+     "gmv_prior_m": 21259.0
+    },
+    "sales_b": 2.638,
+    "sales_pct": 44.9,
+    "seq_pct": 6.5,
+    "gmv_b": 27.46,
+    "gmv_pct": 29.2,
+    "gross_margin": 77.03,
+    "gross_margin_bp": -353.2,
+    "op_margin": 31.88,
+    "op_margin_bp": 173.2,
+    "opex_pct": 30.0,
+    "opex_gap_pp": -14.9,
+    "eps_q": 0.82,
+    "eps_q_prior": 0.56,
+    "sales_note": "$2,638.0M against $1,821.0M without StubHub, Classifieds and eBay Korea",
+    "eps_note": "GAAP diluted EPS from continuing operations $0.82 against $0.56 on the same basis",
+    "gmv_note": "gross merchandise volume $27,460M against $21,259M (U.S. $10,393M, International $17,067M); active buyers 187M against 174M; volume still with eBay Korea: the 8-K gives none without it",
+    "note": "the statements of both years are without StubHub, Classifieds and eBay Korea; net income holds $36.0M of losses on a warrant, before tax; operating income holds $41.0M of other significant charges"
+   }
+  },
+  {
+   "quarter": "Q3 FY21",
+   "published": "2021-12-16",
+   "source": "EB112",
+   "fields": {
+    "raw": {
+     "sales_k": 2501000.0,
+     "sales_prior_k": 2258000.0,
+     "sales_prev_q_k": 2668000.0,
+     "gross_profit_k": 1823000.0,
+     "gross_profit_prior_k": 1780000.0,
+     "op_income_k": 662000.0,
+     "op_income_prior_k": 662000.0,
+     "opex_k": 1161000.0,
+     "opex_prior_k": 1112000.0,
+     "gmv_m": 19925.0,
+     "gmv_prior_m": 22098.0
+    },
+    "sales_b": 2.501,
+    "sales_pct": 10.8,
+    "seq_pct": -6.3,
+    "gmv_b": 19.925,
+    "gmv_pct": -9.8,
+    "gross_margin": 72.89,
+    "gross_margin_bp": -594.0,
+    "op_margin": 26.47,
+    "op_margin_bp": -284.9,
+    "opex_pct": 4.4,
+    "opex_gap_pp": -6.4,
+    "gmv_note": "gross merchandise volume $19,925M against $22,098M as redefined on December 15, 2021 ('The Company has updated its definition of GMV to include all paid transactions on its platforms inclusive of shipping fees and taxes.'); $19,453M against $21,674M as first reported; active buyers 154M against 163M"
    }
   }
  ]

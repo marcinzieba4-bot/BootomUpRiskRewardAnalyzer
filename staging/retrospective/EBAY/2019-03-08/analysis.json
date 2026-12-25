@@ -1,0 +1,260 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EBAY",
+ "company": "eBay Inc.",
+ "as_of": "2019-03-08",
+ "price_date": "2019-03-08",
+ "price": 35.89,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); marketplace signals with eBay's rule-T thresholds; calendar fiscal years",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the FY2018 10-K describes its trade so: 'eBay Inc. is a global commerce leader, which includes our Marketplace, StubHub and Classifieds platforms.'; rivals: 'We encounter vigorous competition in our business from numerous sources.'; demand: 'Our operations and performance depend significantly on global and regional economic conditions.'; the word cyclical is not in that 10-K; no live disruption theme covers an online marketplace on this date: OFFSHORE is scoped to IT services, which eBay does not sell, and CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2018 10-K uses the word cloud in an accounting note alone ('accounting for implementation, set-up, and other upfront costs incurred in a cloud computing arrangement that is hosted by the vendor'); ECOMMERCE (live from 2015-01-01) is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and eBay is itself an online marketplace (the FY2018 10-K: its users can 'list, buy, sell and pay for similar items through a variety of competing online, mobile and offline channels'); STREAMING (live from 2015-08-04) is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2018 10-K does not use the word streaming; ENERGY_TRANSITION (live from 2015-12-12) is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2018 10-K does not use the words oil, gas or coal, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "the FY2018 10-K describes its trade so: 'eBay Inc. is a global commerce leader, which includes our Marketplace, StubHub and Classifieds platforms.'; rivals: 'We encounter vigorous competition in our business from numerous sources.'; demand: 'Our operations and performance depend significantly on global and regional economic conditions.'; the word cyclical is not in that 10-K; no live disruption theme covers an online marketplace on this date: OFFSHORE is scoped to IT services, which eBay does not sell, and CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2018 10-K uses the word cloud in an accounting note alone ('accounting for implementation, set-up, and other upfront costs incurred in a cloud computing arrangement that is hosted by the vendor'); ECOMMERCE (live from 2015-01-01) is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and eBay is itself an online marketplace (the FY2018 10-K: its users can 'list, buy, sell and pay for similar items through a variety of competing online, mobile and offline channels'); STREAMING (live from 2015-08-04) is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2018 10-K does not use the word streaming; ENERGY_TRANSITION (live from 2015-12-12) is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2018 10-K does not use the words oil, gas or coal, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.77x; +27% to EPP floor; model-vs-market gap -0.72; conservative 2yr -1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.77,
+  "ratio_b_fmt": "0.77x",
+  "epp": 28.2,
+  "epp_gap_pct": 27.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.6,
+  "sca": 0.02,
+  "adj_composite": 1.62,
+  "market_composite": 2.34,
+  "adj_gap": -0.72,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -0.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.04,
+    "pe": 11.7,
+    "price": 12.17,
+    "desc": "EPS -25.7%/yr (worst year FY09-FY18 ex-FY11 ex-FY14 ex-FY16 ex-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.99,
+    "pe": 18.3,
+    "price": 36.42,
+    "desc": "EPS +2.9%/yr (Q1 FY19 guide YoY + margin + buyback); P/E at its 10-yr ex-FY11 ex-FY14 ex-FY16 ex-FY17 median"
+   },
+   "BULL": {
+    "eps": 2.02,
+    "pe": 33.1,
+    "price": 66.86,
+    "desc": "EPS +3.8%/yr (FY09-FY18 ex-FY11 ex-FY14 ex-FY16 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.03,
+    "pe": 35.4,
+    "price": 71.86,
+    "desc": "EPS +4.0%/yr (best 2-yr run FY09-FY18 ex-FY11 ex-FY14 ex-FY16 ex-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 27.3,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -0.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 27.3,
+   "adj_gap": -0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 23.99,
+   "epp_gap_pct": 27.3,
+   "adj_gap": -1.61,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.71,
+   "epp_gap_pct": 27.3,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.83,
+   "epp_gap_pct": 27.3,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -0.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 27.3,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -0.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 6.1,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -0.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 27.3,
+   "adj_gap": -0.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -0.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "EBAY (retrospective, 2019-03-08) ◎ ACCUMULATE — Ratio B 0.77x (66.1% downside to Bear $12.17 / +86.3% upside to Bull $66.86) | Adj composite 1.62 vs market 2.34: gap -0.72 [OVERVALUED] | +27% above the EPP floor $28.20 (15x FY19E $1.88) | Conservative 2-yr case: -0.8% total (-0.4%/yr) | At 19.1x FY19E the 15% hurdle price $47.46 sits between the BASE and BULL cases; revenue +6.3% YoY in Q4 FY18, forward revenues -1.2% to +0.8% (Q1 FY19 revenue guide (Q4 FY18 release, 2019-01-29)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EB84",
+   "published": "2019-01-31",
+   "filed": "accepted 2019-01-30 17:31 ET (after the close); public before the open of 2019-01-31",
+   "title": "eBay Inc. 10-K for fiscal 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508819000006/0001065088-19-000006.txt"
+  },
+  {
+   "id": "EB79",
+   "published": "2018-02-05",
+   "filed": "accepted 2018-02-05 08:57 ET (before the open)",
+   "title": "eBay Inc. 10-K for fiscal 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508818000009/0001065088-18-000009.txt"
+  },
+  {
+   "id": "EB74",
+   "published": "2017-02-07",
+   "filed": "accepted 2017-02-06 17:09 ET (after the close); public before the open of 2017-02-07",
+   "title": "eBay Inc. 10-K for fiscal 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508817000007/0001065088-17-000007.txt"
+  },
+  {
+   "id": "EB68",
+   "published": "2016-02-02",
+   "filed": "accepted 2016-02-01 17:30 ET (after the close); public before the open of 2016-02-02",
+   "title": "eBay Inc. 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508816000265/0001065088-16-000265.txt"
+  },
+  {
+   "id": "EB60",
+   "published": "2015-02-06",
+   "filed": "accepted 2015-02-05 19:54 ET (after the close); public before the open of 2015-02-06",
+   "title": "eBay Inc. 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508815000054/0001065088-15-000054.txt"
+  },
+  {
+   "id": "EB52",
+   "published": "2014-02-03",
+   "filed": "accepted 2014-01-31 16:06 ET (after the close); public before the open of 2014-02-03",
+   "title": "eBay Inc. 10-K for fiscal 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508814000010/0001065088-14-000010.txt"
+  },
+  {
+   "id": "EB83",
+   "published": "2019-01-30",
+   "filed": "accepted 2019-01-29 16:22 ET (after the close); public before the open of 2019-01-30",
+   "title": "eBay Q4 FY18 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q4 FY18 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508819000003/0001065088-19-000003.txt"
+  },
+  {
+   "id": "EB82",
+   "published": "2018-10-31",
+   "filed": "accepted 2018-10-30 17:18 ET (after the close); public before the open of 2018-10-31",
+   "title": "eBay Q3 FY18 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q3 FY18 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508818000042/0001065088-18-000042.txt"
+  },
+  {
+   "id": "EB85",
+   "published": "2019-03-01",
+   "filed": "accepted 2019-03-01 08:04 ET (before the open)",
+   "title": "eBay press release of March 1, 2019: an operating review and a strategic review of the portfolio (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508819000012/0001065088-19-000012.txt"
+  },
+  {
+   "id": "EB6",
+   "published": "2004-03-08",
+   "filed": "accepted 2004-03-05 19:41 ET (after the close); public before the open of 2004-03-08",
+   "title": "eBay Inc. 10-K for fiscal 2003",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161804000676/0000891618-04-000676.txt"
+  },
+  {
+   "id": "EB7",
+   "published": "2005-02-28",
+   "filed": "accepted 2005-02-28 06:02 ET (before the open)",
+   "title": "eBay Inc. 10-K for fiscal 2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013405003827/0000950134-05-003827.txt"
+  },
+  {
+   "id": "EB62",
+   "published": "2015-06-30",
+   "filed": "accepted 2015-06-30 08:36 ET (before the open)",
+   "title": "eBay press release of June 26, 2015: the terms of the PayPal distribution (8-K exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312515240245/0001193125-15-240245.txt"
+  },
+  {
+   "id": "EB64",
+   "published": "2015-07-21",
+   "filed": "accepted 2015-07-20 17:24 ET (after the close); public before the open of 2015-07-21",
+   "title": "eBay 8-K of July 20, 2015: the distribution of PayPal completed (item 2.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312515257121/0001193125-15-257121.txt"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-03-08",
+   "title": "Yahoo Finance daily prices, EBAY and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EBAY/history",
+   "supports": "close $35.89 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY11 ex-FY14 ex-FY16 ex-FY17 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

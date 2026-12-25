@@ -41,6 +41,12 @@ Added for 2014-2017 (facts by retro/generators/ebay/gen_ebay_2014.py; no earlier
   - a reported quarter given again in a later 8-K takes the new figures from that day (print_recasts);
   - ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on the vintage 10-K's own words and out of scope;
   - a release after Thursday's close counts from the Friday and meets that day's close (2017-07-21, the AVGO and HPQ rule).
+Added for 2018-2021 (facts by retro/generators/ebay/gen_ebay_2018.py; no earlier model changes):
+  - FY2017 is out from its Q4 release (the one-off test: the charge of the Tax Act); FY2018, FY2019 and FY2020 are kept;
+  - an 8-K that gives past quarters again without a business that leaves is a vintage of its own day: its years are the sums of its quarters;
+  - dividend: the latest declared quarterly rate, four times, from the latest print that states one (dividend_annual), else the vintage;
+  - EV and CRYPTO are read on the vintage 10-K's own words and out of scope;
+  - the 2021 releases guide one quarter alone, so FY2020's EPS stands (the rule of 2009).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. eBay released on Wednesdays after the close, so a print counts from the Thursday and meets the Friday close.
@@ -51,6 +57,7 @@ Usage
   python3 retro/build_ebay.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_ebay.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_ebay.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_ebay.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/EBAY/<AS_OF>
 """
 import argparse
@@ -83,7 +90,8 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_m", "prior_l
               "op_margin_guide_pct", "margin_row", "margin_charge_k", "margin_like_pct",      # the fiscal-year GAAP operating margin row
               "eps_guide", "eps_row", "eps_guide_note", "eps_non_gaap",  # the fiscal-year GAAP EPS range
               "updates",                                                 # the source id of the release whose ranges a later 8-K updates
-              "from", "fwd_label", "fwd_short", "fwd_period", "rev_growth_pct"}  # a guide without a dollar range; the day it counts from
+              "from", "fwd_label", "fwd_short", "fwd_period", "rev_growth_pct",  # a guide without a dollar range; the day it counts from
+              "basis_note"}                                              # the sheet's own words on the basis of a range and its year-ago quarter
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"rev": (-10, 29, 68, 161), "gmv": (-29, 18, 66, 1257), "gross_margin": (-1450, -690, 60, 410),
                      "opex_gap": (82, 37, -7, -27), "op_margin": (-3420, -1630, 160, 1060)}
@@ -302,7 +310,7 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_label, fwd_short, fwd_period = g["fwd_label"], g["fwd_short"], g.get("fwd_period", next_q)
     q_text = g["quote"] if g["level_m"] is None else (f"{next_q} net revenues ${g['level_m'][0]:,.0f}-{g['level_m'][1]:,.0f}M ('{g['quote']}') against {g['prior_label']}'s "
               f"${g['prior_sales_m']:,.1f}M: {_range(fwd)} YoY; quarter EPS ${_eps_rng(g['eps_q_gaap'])} GAAP, ${_eps_rng(g['eps_q_non_gaap'])} non-GAAP (display only)"
-              + (f"; '{g['quarter_note']}'" if g.get("quarter_note") else ""))
+              + (f"; {g['basis_note']}" if g.get("basis_note") else "") + (f"; '{g['quarter_note']}'" if g.get("quarter_note") else ""))
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     last_rev = rev[max(rev)]
     fy_prev = f"FY{max(rev) % 100:02d}"
@@ -349,6 +357,9 @@ def build(as_of, facts, raw, spx, engine, out):
         for a_, b_ in (("Payments outgrow marketplaces", "Lower-margin platforms outgrow the marketplace"), ("Fees and payment revenue slow together", "Transaction fees and marketing services slow together")):
             assert engine.count(a_) == 1
             engine = engine.replace(a_, b_)
+    if h.get("gm_trigger"):         # the marketplace is alone, and its 10-K names what moves its cost of revenue
+        assert engine.count("Lower-margin platforms outgrow the marketplace") == 1
+        engine = engine.replace("Lower-margin platforms outgrow the marketplace", h["gm_trigger"])
     notices = [x for x in pub_n if x["id"] not in ended and (x["until"] == "end" or (x["until"] == "next print" and latest["published"] <= x["published"])
                                     or (x["until"] not in ("end", "next print") and x["until"] not in {n["id"] for n in pub_n}))]
     guide_text = f"{next_q} outlook: {q_text}; {year_text}{margin_bit}" + "".join(f"; {x['text']}" for x in notices)
@@ -356,7 +367,8 @@ def build(as_of, facts, raw, spx, engine, out):
             f"(3) A numeric {fy_now} EPS range — none in a filing to date")
     guide_ids = [g["source"]] + [x["source"] for x in (ge, gr, gw, gm) if x] + [x["source"] for x in notices]
 
-    dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
+    dv = next((p for p in reversed(prints) if p.get("dividend_annual") is not None), h)      # the latest declared rate: the latest print that states one, else the vintage
+    dividend, dividend_note = dv["dividend_annual"], dv["dividend_note"]
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -388,7 +400,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: no disruption theme is live for an online marketplace on AS_OF ──
     live = sorted(k for k, t in TAXO["themes"].items() if t["live_from"] <= as_of)
-    more = [k for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION") if k in live]
+    more = [k for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO") if k in live]
     assert live in (["OFFSHORE"], ["CLOUD", "OFFSHORE"], sorted(["CLOUD", "OFFSHORE"] + more)), (as_of, live, "a theme with no encoding is live: decide its encoding first")
     stage = "none"
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
@@ -506,7 +518,7 @@ GROUPS          = {R([tuple(g) for g in groups])}
 GROUPS_BASIS    = {R(groups_basis)}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net revenues {h['prev_fy_sales_growth']:+.1f}%, gross margin {h['prev_fy_gross_margin']:.1f}%; {latest['quarter'].split()[0]} merchandise volume {latest['gmv_pct']:+.1f}% YoY")}
-BALANCE_TEXT    = {R(f"Cash, cash equivalents and investments ${latest['cash_b']:.3f}B ({latest['quarter']}), {latest['debt_note']}, {h['fcf_label']} free cash flow ${h['fcf_b']:.3f}B ({h['fcf_note']}), no dividend")}
+BALANCE_TEXT    = {R(f"Cash, cash equivalents and investments ${latest['cash_b']:.3f}B ({latest['quarter']}), {latest['debt_note']}, {h['fcf_label']} free cash flow ${h['fcf_b']:.3f}B ({h['fcf_note']}), " + (f"a dividend of ${dividend:.2f} a year" if dividend else "no dividend"))}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
 THEME_FACTORS   = []
