@@ -9240,6 +9240,18 @@
     "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 32 hits, all returned; searched 2026-12-22); an upper bound, so approx"
    },
    {
+    "term": "Temporary Liquidity Guarantee Program",
+    "first_seen": "2008-10-14",
+    "approx": true,
+    "note": "the FDIC's guarantee of bank debt and deposits (BNY 2008-2009); the date is the FDIC's announcement as The Bank of New York Mellon Corporation's 8-K of 2008-10-17 gives it, so approx"
+   },
+   {
+    "term": "Troubled Asset Relief Program",
+    "first_seen": "2008-10-03",
+    "approx": true,
+    "note": "the program TARP abbreviates (BNY 2008-2009); the date is the one TARP carries in this list, before the name's first use in The Bank of New York Mellon Corporation's filings (8-K of 2008-10-30), so approx"
+   },
+   {
     "term": "Wegovy",
     "first_seen": "2021-06-07",
     "approx": true,

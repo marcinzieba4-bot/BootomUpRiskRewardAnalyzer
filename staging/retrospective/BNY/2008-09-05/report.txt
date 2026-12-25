@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  BK  ·  The Bank of New York Mellon Corporation  ·  $36.34  ·  RETROSPECTIVE as of 2008-09-05
+  Signal: ◉ BUY   Ratio B: 0.19x   Adj gap: +2.33  [UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2008-09-05; latest print Q2 2008 (Jul 17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenue, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2008E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Securities servicing fees     $  8.53  $ 8.53  $10.84    +0.00    +2.31
+    +44.0% revenue in FY07
+  Net interest revenue          $  3.85  $ 3.85  $ 4.89    +0.00    +1.04
+    +53.4% revenue in FY07
+  Asset and wealth management   $  3.44  $ 3.44  $ 4.38    +0.00    +0.94
+    +278.0% revenue in FY07
+  Other fee revenue, securitie  $  3.12  $ 3.12  $ 3.97    +0.00    +0.85
+    +49.5% revenue in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 18.94  $18.94  $24.08    +0.00    +5.14
+  FY2008E = FY07 $11.331B × (1 + 67.2%: the Q2 2008 revenue growth (no Q3 2008 guide), YoY, applied to the year); split pro rata to FY07 revenue by component (FY07 growth)
+  Q2 2008 (Jul 17): revenue $3.397B +67.2% YoY (-9.3% QoQ); assets under custody and administration $23.0 trillion +37.7%; noninterest expense +98.6%;
+  securities servicing fees +45.8%; pre-tax margin 18.07% (-1430.7bp); EPS $0.26 vs $0.62
+  Revenue: revenue (fee and other revenue plus net interest revenue) $3,397M vs $2,032M a year earlier, $3,745M the quarter before; assets under custody and administration $23.0 trillion vs $16.7 trillion a year earlier; assets under management $1,113 billion; securities servicing fees $1,582M vs $1,085M; diluted EPS from continuing operations $0.26 vs $0.62, GAAP; provision for credit losses $25M vs $(15)M; Tier 1 capital ratio 9.1%; diluted shares 1,147M; noninterest expense $2,758M vs $1,389M; the year-ago quarter is The Bank of New York alone, so growth rates carry the merger with Mellon Financial Corporation, as published
+  Q3 2008: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the merger's synergy targets and the effects of single items are components, which method r2 has no input for
+
+  FY2008E EPS check:  $18.940B × 28.5% pre-tax × (1−30.9%) ÷ 1.147B  =  $3.25  (FY2008E: no EPS guide in numbers, FY07's $2.64 stands)
+  FY2010E BEAR check: $18.940B × 28.5% ÷ 1.208B  =  $3.08  (scenario $0.77)
+  FY2010E BULL check: $24.080B × 28.9% ÷ 1.208B  =  $3.97  (scenario $7.15)
+  Every 1pp of pre-tax margin ≈ $0.114 EPS ≈ $2.09/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-8.0%     ≥8.0%    ≥32.0%    +67.2%  ★ XBULL  ████
+  Assets under custody growth           -20.0%    ≥-1.0%    ≥17.0%    ≥31.0%    +37.7%  ★ XBULL  ████
+  Expense growth less revenue          +43.0pp   ≤24.0pp    ≤4.0pp  ≤-23.0pp   +31.4pp  ⚠ BEAR  █░░░
+  Securities servicing fees growth       -8.0%     ≥6.0%    ≥20.0%    ≥33.0%    +45.8%  ★ XBULL  ████
+  Pre-tax margin change               -2300.0bp  ≥-1070.0bp  ≥160.0bp  ≥660.0bp  -1430.7bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.80 / 4.00
+  Market composite:   1.02 / 4.00  (back-solved from $36.34 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.35  →  Gap +2.33  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 revenue +65.7%; Q2 securities servicing fees +45.8%, assets under management $1,113B  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 13.8x FY08E vs a 18.3x 10-yr median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q2 2008 revenue growth (no Q3 2008 guide) +67.2% vs a 12.9% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Tier 1 capital ratio 9.1% at the end of Q2 2008, dividend $0.96 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +67.2%    -25.0%  -92.2%  Markets, spreads and fee revenue fall
+  Assets under custody growth           +37.7%    -20.0%  -57.7%  Client assets shrink with markets and…
+  Expense growth less revenue          +31.4pp   +43.0pp  +11.6pp  Noninterest expense does not fall wit…
+  Securities servicing fees growth      +45.8%     -8.0%  -53.8%  Servicing fees fall with volumes and …
+  Pre-tax margin change               -1430.7bp  -2300.0bp  -869.3bp  Expenses and write-downs outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$47.98  (model)  /  $12.24 (defined)
+  Bear probability (proxy model):  5.2%
+
+  KEY TRIGGER: revenue went from +96.9% (Q1 2008) to +67.2% YoY (Q2 2008), -9.3% on the quarter before;
+  the bear case needs assets under custody (+37.7% YoY now) shrinking further
+  and securities servicing fees (+45.8% YoY) falling with them. A market downturn shows up in client assets and asset-based fees first;
+  the bear needs it in net interest revenue and the securities book as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.64  (FY2008E: no EPS guide in numbers, FY07's $2.64 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 1998 16.8x, 1999 14.2x, 2000 16.1x, 2001 16.9x, 2002 21.3x, 2003 14.6x, 2004 17.1x, 2005 15.7x, 2006 15.4x, 2007 15.0x, 2008 12.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $39.60/share
+  Current $36.34 vs Updated EPP $39.60:  -8%  ✓ BELOW panic floor — deep-value zone
+  Bear $12.24 vs Updated EPP $39.60:  -69%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -8.0      -75.2   BASE floor (vs +67 now)
+  Assets under custody growth                   -1.0      -38.7   BASE floor (vs +38 now)
+  Expense growth less revenue                   24.0       -7.4   BASE floor (vs +31 now)
+  Securities servicing fees growth               6.0      -39.8   BASE floor (vs +46 now)
+  Pre-tax margin change                      -1070.0     +360.7   BASE floor (vs -1431 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.64 × (1+62.6%)² = $6.98
+  At 18x P/E (conservative):  $125.62/share
+  + Cumul. dividends (2yr):  +$1.98/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $125.62  (▲89.28 from $36.34)
+  Conservative total return:  +251% over 2yr  = +126%/yr
+
+  At 13.8x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2010E EPS of $1.91,
+  i.e. -15.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $32.90  –  $50.26  (at 20th pct of range)
+  Annual dividend:      $0.96/share  (yield 2.6%)
+  Realized vol:         45% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.62
+  1-sigma range (1yr):  $20.02  –  $52.66  ($36.34 ± 45%)
+  2-sigma range (1yr):  $3.71  –  $68.97
+  ────────────────────────────────────────────────────────────
+  Bear $12.24 requires:  ~1.5σ price move  (within normal vol range)
+  A custody bank whose earnings follow markets and client assets: the stock is +10% off its July
+  low (52 weeks) while revenue went from +96.9% (Q1 2008) to +67.2% YoY (Q2 2008), -9.3% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.77   15.9x  $  12.24     5.2%     72.2%   -67.1pp  EPS -45.9%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        7.15   18.3x  $ 130.84    18.0%     20.7%    -2.7pp  EPS +64.6%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        7.15   22.9x  $ 163.73    62.8%      5.9%   +56.9pp  EPS +64.6%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.15   29.2x  $ 208.78    14.0%      1.1%   +12.9pp  EPS +64.6%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $156.31  /  Market EV: $47.98  /  Current: $36.34
+  Conservative EV (2yr, ④): $125.62 + $1.98 divs = $127.60 total value
+  Downside (→ Bear $12.24): 66.3%   Upside (→ Bull $163.73): 350.6%   Ratio B 0.19x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $36.34 the market needs $48.06 in two years —
+  at or below the BASE case. That is a market composite of 1.02 against a model
+  read of 3.35: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.19x      -8%    +2.33  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.14x      -8%    +2.35  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.26x      -8%    +2.03  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.18x      -8%    +2.25  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.20x      -8%    +2.08  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.19x      -8%    +2.63  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.19x     -24%    +2.33  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.19x      -8%    +2.35  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2008 print (the quarter ends in September) — revenue against the Q2 2008 revenue growth (no Q3 2008 guide): +67.2% YoY
+  (2) Client assets — $23.0 trillion under custody and administration at the end of Q2 2008 (+37.7% YoY): asset-based fees follow them
+  (3) A Q3 2008 revenue guide — none: the company gives no company-wide revenue, EPS or margin outlook in numbers in any filing; fees, net interest revenue and securities losses are in each release
+  (4) Securities servicing fees — +45.8% in Q2 2008 against revenue +67.2%: lost clients or repricing would show here first
+  (5) Capital at 14x — dividend $0.24 a quarter: 'On July 10, 2007, The Bank of New York Mellon declared a quarterly common stock dividend of 24 cents per share.' (Q2 2007 release); Tier 1 capital ratio 9.1% at the end of Q2 2008
+  ◉ BUY  |  EPP floor $39.60  |  ADD below ~$111.21  |  TRIM above $163.73
+════════════════════════════════════════════════════════════════════════
+
