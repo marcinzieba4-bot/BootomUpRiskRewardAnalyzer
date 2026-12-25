@@ -416,7 +416,7 @@ WHAT = {"core": "excluding one-time gains and the cost of certain strategic init
         "a06": "excluding the gain on the BlackRock/MLIM transaction, its integration costs and the losses on repositioning the securities and mortgage loan portfolios",
         "a07": "excluding the BlackRock LTIP effect, the Visa indemnification and integration costs",
         "a06b": "excluding the BlackRock/MLIM gain, integration costs, the two repositioning losses and the BlackRock LTIP effect",
-        "a08": "excluding integration costs, the conforming provision for National City included",
+        "a08": "excluding integration costs and the conforming provision for credit losses for National City",
         "a07b": "excluding integration costs"}
 # year -> [(source key, published, the company's figure, GAAP on the same basis, what it leaves out, row)], in order of publication
 COMPANY = {1999: [("K00", 3.72, 3.94, "core", C99)], 2006: [("Q4 2006", 5.06, 8.73, "a06", r06), ("Q4 2007", 5.08, 8.73, "a06b", r07)],

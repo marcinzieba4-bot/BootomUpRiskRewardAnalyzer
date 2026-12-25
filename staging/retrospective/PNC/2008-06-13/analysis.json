@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PNC",
+ "company": "The PNC Financial Services Group, Inc.",
+ "as_of": "2008-06-13",
+ "price_date": "2008-06-13",
+ "price": 59.51,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with PNC's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are one of the largest diversified financial services companies in the United States based on assets, with businesses engaged in retail banking, corporate and institutional banking, asset management and global fund processing services.' 'We operate in a highly competitive environment'; 'A sustained weakness or weakening in business and economic conditions generally or specifically in the principal markets in which we do business could adversely affect our business and operating results.' (FY2007 10-K, business description and risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word is not in it (the JPM, WFC, USB and SCHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are one of the largest diversified financial services companies in the United States based on assets, with businesses engaged in retail banking, corporate and institutional banking, asset management and global fund processing services.' 'We operate in a highly competitive environment'; 'A sustained weakness or weakening in business and economic conditions generally or specifically in the principal markets in which we do business could adversely affect our business and operating results.' (FY2007 10-K, business description and risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word is not in it (the JPM, WFC, USB and SCHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.54x; +7% to EPP floor; model-vs-market gap +0.54; conservative 2yr +42%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.54,
+  "ratio_b_fmt": "0.54x",
+  "epp": 55.55,
+  "epp_gap_pct": 7.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.2,
+  "sca": 0.35,
+  "adj_composite": 2.55,
+  "market_composite": 2.01,
+  "adj_gap": 0.54,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 42.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.81,
+    "pe": 11.3,
+    "price": 43.05,
+    "desc": "EPS -13.1%/yr (worst year FY98-FY07 ex-FY01, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.31,
+    "pe": 13.4,
+    "price": 84.55,
+    "desc": "EPS +11.8%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY01 median"
+   },
+   "BULL": {
+    "eps": 6.31,
+    "pe": 14.3,
+    "price": 90.23,
+    "desc": "EPS +11.8%/yr (FY98-FY07 ex-FY01 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.31,
+    "pe": 15.0,
+    "price": 94.65,
+    "desc": "EPS +11.8%/yr (best 2-yr run FY98-FY07 ex-FY01, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 7.1,
+   "adj_gap": 0.54,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 7.1,
+   "adj_gap": 0.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.81,
+   "epp_gap_pct": 7.1,
+   "adj_gap": 0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 42.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.45,
+   "epp_gap_pct": 7.1,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.63,
+   "epp_gap_pct": 7.1,
+   "adj_gap": 0.31,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 7.1,
+   "adj_gap": 0.84,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.54,
+   "epp_gap_pct": -15.8,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 7.1,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 42.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "PNC (retrospective, 2008-06-13) ◉ BUY — Ratio B 0.54x (27.7% downside to Bear $43.05 / +51.6% upside to Bull $90.23) | Adj composite 2.55 vs market 2.01: gap +0.54 [UNDERVALUED] | +7% above the EPP floor $55.55 (11x FY08E $5.05) | Conservative 2-yr case: +42.0% total (+21.0%/yr) | At 11.8x FY08E the 15% hurdle price $78.70 sits at or below the BASE case; revenue +12.8% YoY in Q1 2008, forward revenues +12.8% (Q1 2008 revenue growth (no Q2 2008 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PNC21",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-29 14:33 ET (during market hours)",
+   "title": "The PNC Financial Services Group, Inc. FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312508043429/d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2003-2007): the FY07 history vintage; business, competition and risk factors; outlook words for 2008"
+  },
+  {
+   "id": "PNC2",
+   "published": "2001-03-12",
+   "filed": "accepted 2001-03-12 (EDGAR gives the date only; treated as before the open)",
+   "title": "The PNC Financial Services Group, Inc. FY2000 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000095012801000481/j8606301ex13.txt",
+   "supports": "the selected financial data and nonperforming assets (1996-2000): the 1996-1997 changes for rule T; the 1998 diluted shares; the company's core earnings per share for 1999 on continuing operations"
+  },
+  {
+   "id": "PNC3",
+   "published": "2002-03-29",
+   "filed": "accepted 2002-03-29 (EDGAR gives the date only; treated as before the open)",
+   "title": "The PNC Financial Services Group, Inc. FY2001 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000095012802000329/j9348001ex13.txt",
+   "supports": "the selected financial data and nonperforming assets (1997-2001): the 1997-1998 changes for rule T, the 1997 EPS and revenue; the 1999 diluted shares"
+  },
+  {
+   "id": "PNC4",
+   "published": "2003-03-14",
+   "filed": "accepted 2003-03-13 16:01 ET (after the close), so dated the next trading day",
+   "title": "The PNC Financial Services Group, Inc. FY2002 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000095012803000346/j9925001exv13.txt",
+   "supports": "the selected financial data and nonperforming assets (1998-2002): the 1998-1999 changes for rule T, the 1998 EPS and revenue; the 2000 diluted shares"
+  },
+  {
+   "id": "PNC5",
+   "published": "2004-03-12",
+   "filed": "accepted 2004-03-12 14:38 ET (during market hours)",
+   "title": "The PNC Financial Services Group, Inc. FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312504040348/d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (1999-2003): the 1999-2000 changes for rule T, the 1999 EPS and revenue; the 2001 diluted shares"
+  },
+  {
+   "id": "PNC6",
+   "published": "2005-03-16",
+   "filed": "accepted 2005-03-16 11:13 ET (during market hours)",
+   "title": "The PNC Financial Services Group, Inc. FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312505052209/d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2000-2004): the 2000-2001 changes for rule T, the 2000 EPS and revenue; the 2002 diluted shares"
+  },
+  {
+   "id": "PNC7",
+   "published": "2006-03-15",
+   "filed": "accepted 2006-03-15 11:46 ET (during market hours)",
+   "title": "The PNC Financial Services Group, Inc. FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312506054637/d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2001-2005): the 2001-2002 changes for rule T, the 2001 EPS and revenue; the 2003 diluted shares"
+  },
+  {
+   "id": "PNC10",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-03-01 12:07 ET (during market hours)",
+   "title": "The PNC Financial Services Group, Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312507043840/d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2002-2006): the FY06 history vintage; the 2002-2006 rule-T changes; Items 1, 1A and 5"
+  },
+  {
+   "id": "PNC19",
+   "published": "2008-01-17",
+   "filed": "accepted 2008-01-17 07:50 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q4 2007 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312508007715/dex991.htm",
+   "supports": "Q4 2007 diluted EPS, Tier 1 ratio, the company's comments; the company's adjusted EPS for 2007 and the year before"
+  },
+  {
+   "id": "PNC20",
+   "published": "2008-01-17",
+   "filed": "accepted 2008-01-17 11:48 ET (during market hours)",
+   "title": "The PNC Financial Services Group, Inc. Q4 2007 financial supplement (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312508007827/dex991.htm",
+   "supports": "Q4 2007 income statement, loans and nonperforming assets, five quarters; full-year actuals"
+  },
+  {
+   "id": "PNC22",
+   "published": "2008-04-17",
+   "filed": "accepted 2008-04-17 07:44 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q1 2008 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312508083194/dex991.htm",
+   "supports": "Q1 2008 diluted EPS, Tier 1 ratio, the company's comments"
+  },
+  {
+   "id": "PNC23",
+   "published": "2008-04-17",
+   "filed": "accepted 2008-04-17 12:20 ET (during market hours)",
+   "title": "The PNC Financial Services Group, Inc. Q1 2008 financial supplement (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312508083405/dex991.htm",
+   "supports": "Q1 2008 income statement, loans and nonperforming assets, five quarters"
+  },
+  {
+   "id": "PNC24",
+   "published": "2008-05-12",
+   "filed": "accepted 2008-05-12 10:40 ET (during market hours)",
+   "title": "The PNC Financial Services Group, Inc. 10-Q for the quarter ended March 31, 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312508110916/d10q.htm",
+   "supports": "outlook words for 2008 revenue"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-06-13",
+   "title": "Yahoo Finance daily prices, PNC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PNC/history",
+   "supports": "close $59.51 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY01 P/E distribution from 1998-06-15"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

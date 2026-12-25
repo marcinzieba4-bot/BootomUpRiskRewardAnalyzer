@@ -689,7 +689,7 @@
     "1999": "$3.72 excluding one-time gains and the cost of certain strategic initiatives (GAAP $3.94)",
     "2006": "$5.08 excluding the BlackRock/MLIM gain, integration costs, the two repositioning losses and the BlackRock LTIP effect (GAAP $8.73)",
     "2007": "$4.65 excluding integration costs (GAAP $4.35)",
-    "2008": "$3.68 excluding integration costs, the conforming provision for National City included (GAAP $2.46)"
+    "2008": "$3.68 excluding integration costs and the conforming provision for credit losses for National City (GAAP $2.46)"
    },
    "revenue_usd_b": {
     "1999": 4.804,
@@ -796,7 +796,7 @@
     "Net income, as adjusted | 1,304 | 3.68 | 1,566 | 4.65",
     "Net income, as adjusted | 1,304 | 3.68 | 1,566 | 4.65"
    ],
-   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, each year from the latest filing that reports it; 1999 at the company's $3.72 excluding one-time gains and the cost of certain strategic initiatives (GAAP $3.94); 2006 at the company's $5.08 excluding the BlackRock/MLIM gain, integration costs, the two repositioning losses and the BlackRock LTIP effect (GAAP $8.73); 2007 at the company's $4.65 excluding integration costs (GAAP $4.35); 2008 at the company's $3.68 excluding integration costs, the conforming provision for National City included (GAAP $2.46); 2001 excluded: a distorted year: the charges for strategic initiatives took $768M after tax ($2.65 a share), more than the year's $377M of income from continuing operations (GAAP $1.26), and no filing prints a figure without them alone (the FY2002 10-K's $4.23 also leaves out goodwill amortization); the other years GAAP; the provision for credit losses is a bank's recurring cost, not a one-off item, unless the company's own figure leaves it out"
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, each year from the latest filing that reports it; 1999 at the company's $3.72 excluding one-time gains and the cost of certain strategic initiatives (GAAP $3.94); 2006 at the company's $5.08 excluding the BlackRock/MLIM gain, integration costs, the two repositioning losses and the BlackRock LTIP effect (GAAP $8.73); 2007 at the company's $4.65 excluding integration costs (GAAP $4.35); 2008 at the company's $3.68 excluding integration costs and the conforming provision for credit losses for National City (GAAP $2.46); 2001 excluded: a distorted year: the charges for strategic initiatives took $768M after tax ($2.65 a share), more than the year's $377M of income from continuing operations (GAAP $1.26), and no filing prints a figure without them alone (the FY2002 10-K's $4.23 also leaves out goodwill amortization); the other years GAAP; the provision for credit losses is a bank's recurring cost, not a one-off item, unless the company's own figure leaves it out"
   }
  ],
  "prints": [
@@ -1455,7 +1455,7 @@
     "eps_normalized": 3.68,
     "revenue_usd_b": 7.19,
     "diluted_shares_m": 347.0,
-    "normalization_note": "FY08 at the company's $3.68 excluding integration costs, the conforming provision for National City included (GAAP $2.46; Q4 2008 release)",
+    "normalization_note": "FY08 at the company's $3.68 excluding integration costs and the conforming provision for credit losses for National City (GAAP $2.46; Q4 2008 release)",
     "op_margin": 17.29,
     "op_margin_note": "FY08 income before income taxes $1,243M / revenue $7,190M, as reported (Q4 2008 supplement)",
     "pretax_margin": 17.29,
