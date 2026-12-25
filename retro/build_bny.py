@@ -28,6 +28,15 @@ or scored):
 The kind is DURABLE. No disruption theme in taxonomy_eras.json is live for a custody bank before 2012-10-30: the builder refuses any live
 theme it has no reading for, and any guide, event, listing, company name, split or distribution until its encoding is decided.
 
+From 2010 (retro/README.md, "BNY 2010-2013"; no 2008-2009 model changes):
+  - revenue holds the income of consolidated investment management funds, a line of its own from Q1 2010, as published;
+  - FY2009 is a loss with no company figure without one-off items, so it is excluded, its days out of the P/E window, and FY08's EPS stands
+    until the Q4 2010 print (the MU, NEM and C rule);
+  - a growth rate against a negative quarter has no value (Q3 2010, and the sequential rate of Q4 2009); where the quarter's year-on-year
+    revenue growth has none, BASE takes the same report's year to date ('ytd_sales_pct', the AIG rule);
+  - a quarter its own 10-Q restates takes the 10-Q's figures from its date ('restated', the JPM encoding);
+  - deals, litigation and tax filings are text ('notices': those since the latest 10-K); CLOUD, live from 2012-10-30, is read on the 10-K in force.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings print, where it is the
 first trading day after it. The company filed each release with an 8-K one day or more after it was issued, and a print counts from
 EDGAR's acceptance time. A print dated on a week's last trading day dates its own week and meets that day's close: it was accepted during
@@ -78,6 +87,11 @@ def rule_t_value(k, r):
     return round((o1 / a1 - o0 / a0) * 10000 + 0.0, 1)
 
 
+def neg_m(x):
+    """A $ million figure as the filings print it: a negative one in parentheses."""
+    return f"${x:,.0f}M" if x >= 0 else f"$({-x:,.0f})M"
+
+
 def rule_t(rt):
     """Re-derive every annual value and the thresholds; the fact sheet must agree with both."""
     out = {}
@@ -96,22 +110,37 @@ def rule_t(rt):
 
 def derived(r):
     """A print's growth rates, margins and gaps from its raw published figures. A ratio needs a positive base: over negative revenue a
-    margin has no value (None)."""
-    r1, r2 = (lambda x: round(x + 0.0, 1)), (lambda x: round(x + 0.0, 2))
-    pct = lambda a, b: (b / a - 1) * 100
+    margin, and against a negative figure a growth rate, has no value (None)."""
+    r1, r2 = (lambda x: None if x is None else round(x + 0.0, 1)), (lambda x: round(x + 0.0, 2))
+    pct = lambda a, b: (b / a - 1) * 100 if a > 0 else None
     g = lambda m: pct(r[f"{m}_prior"], r[m])
+    gap = lambda a, b: None if b is None else a - b
     pm = lambda i, v: i / v * 100 if v > 0 else None
     m1, m0 = pm(r["pretax_m"], r["revenue_m"]), pm(r["pretax_m_prior"], r["revenue_m_prior"])
     return dict(sales_b=round(r["revenue_m"] / 1000, 3), sales_pct=r1(g("revenue_m")), seq_pct=r1(pct(r["revenue_prev_q_m"], r["revenue_m"])),
-                custody_pct=r1(g("custody_t")), expense_pct=r1(g("expense_m")), expense_gap_pp=r1(g("expense_m") - g("revenue_m")),
-                fee_pct=r1(g("fees_m")), pretax_margin=None if m1 is None else r2(m1), pretax_margin_bp=None if m1 is None else r1((m1 - m0) * 100))
+                custody_pct=r1(g("custody_t")), expense_pct=r1(g("expense_m")), expense_gap_pp=r1(gap(g("expense_m"), g("revenue_m"))),
+                fee_pct=r1(g("fees_m")), pretax_margin=None if m1 is None else r2(m1), pretax_margin_bp=None if None in (m1, m0) else r1((m1 - m0) * 100))
 
 
-def check_print(p):
-    """Re-derive a print's rates from its raw figures; they must match the fact sheet. Every comparison needs positive year-ago revenue."""
-    assert p["raw"]["revenue_m_prior"] > 0 and p["raw"]["revenue_prev_q_m"] > 0, (p["quarter"], "a negative base needs an encoding (the AIG year-to-date rule)")
-    for k, v in derived(p["raw"]).items():
-        assert p[k] == v, (p["quarter"], k, p[k], v)
+def check_print(p, as_of="9999"):
+    """Re-derive a print's rates (and its restatement's, once public) from its raw figures; they must match the fact sheet. A quarter whose
+    revenue growth has no value needs the same report's year-to-date growth."""
+    for x in [p] + [r for r in p.get("restated", []) if r["published"] <= as_of]:
+        for k, v in derived(x["raw"]).items():
+            assert x[k] == v, (p["quarter"], k, x[k], v)
+        if x["sales_pct"] is None:
+            r = x["raw"]
+            assert r["ytd_revenue_m_prior"] > 0 and p["ytd_sales_pct"] == round((r["ytd_revenue_m"] / r["ytd_revenue_m_prior"] - 1) * 100 + 0.0, 1), p["quarter"]
+
+
+def as_restated(p, as_of):
+    """A print with its restatements applied, in order, once each is public (a quarter from the latest filing that reports it)."""
+    q = p
+    for rs in p.get("restated", []):
+        if rs["published"] <= as_of:
+            q = {**q, **{k: v for k, v in rs.items() if k not in ("published", "source", "rows")}}
+            q["extra_sources"] = list(q.get("extra_sources", [])) + [rs["source"]]
+    return q
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -125,7 +154,7 @@ def build(as_of, facts, raw, spx, engine, out):
             sys.exit(f"{as_of}: the BNY builder has no encoding for {kind}; decide one first")
     for p in facts["prints"]:                          # a print public on AS_OF must match its raw figures
         if p["published"] <= as_of:
-            check_print(p)
+            check_print(p, as_of)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -136,7 +165,7 @@ def build(as_of, facts, raw, spx, engine, out):
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
-    public = [p for p in facts["prints"] if p["published"] <= as_of]
+    public = [as_restated(p, as_of) for p in facts["prints"] if p["published"] <= as_of]
     prints = [p for p in public if guide_fy(p) >= first_fy]
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
@@ -178,16 +207,24 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + "".join(
         f" (FY{y % 100:02d} is excluded: {excluded[y]})" for y in range(last_fy + 1, cur_fy))
     # ── forward revenue growth: no revenue guide in any filing, so the latest quarter's revenue growth (the UNP rule) ──
-    fwd = [latest["sales_pct"]] * 2
-    fwd_label = f"{latest['quarter']} revenue growth (no {next_q} guide)"
-    fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
-    guide_text = (f"{next_q}: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in "
-                  "(the UNP rule); the merger's synergy targets and the effects of single items are components, which method r2 has no input for")
-    if latest["sales_pct"] < -100:
+    # a quarter whose growth has no value (negative revenue a year earlier) takes the same report's year to date (the AIG rule)
+    ytd = latest["sales_pct"] is None
+    modern = latest["published"] >= "2010-01-01"       # the later range's wording; the 2008-2009 texts stay as they were built
+    fwd = [latest["ytd_sales_pct"] if ytd else latest["sales_pct"]] * 2
+    basis = "year-to-date revenue growth" if ytd else "revenue growth"
+    fwd_label = f"{latest['quarter']} {basis} (no {next_q} guide)"
+    fwd_short, fwd_period = f"{latest['quarter'].split()[0]} {'year-to-date ' if ytd else ''}revenue YoY", latest["quarter"]
+    guide_text = (f"{next_q}: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's {basis} stands in "
+                  + ("(the UNP rule); the expected effects of single items are components, which method r2 has no input for" if modern else
+                     "(the UNP rule); the merger's synergy targets and the effects of single items are components, which method r2 has no input for"))
+    if ytd:
+        guide_text += (f". The quarter's own growth has no value, because revenue was {neg_m(latest['raw']['revenue_m_prior'])} a year earlier; the nine months it stands "
+                       "for compare with that quarter too, so the BASE line carries a rebound from securities losses, not a pace of growth (the AIG rule: no cap)")
+    elif latest["sales_pct"] < -100:
         guide_text += (". Revenue turned negative: the two-year formula squares a negative growth factor, so the positive scenario EPS of the "
                        "BASE line has no economic meaning (the MS rule: no cap)")
     cat3 = (f"(3) A {next_q} revenue guide — none: the company gives no company-wide revenue, EPS or margin outlook in numbers in any filing; "
-            "fees, net interest revenue and securities losses are in each release")
+            "fees, net interest revenue and securities " + ("gains and losses" if modern else "losses") + " are in each release")
     margin_guided = False                              # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -196,6 +233,7 @@ def build(as_of, facts, raw, spx, engine, out):
     _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
     exchange = h["exchange"]
     cap = [c for c in facts.get("capital", []) if c["published"] <= as_of][-1:]     # the latest public capital action, text only
+    notices = [x for x in facts.get("notices", []) if h["published"] <= x["published"] <= as_of]     # deals, litigation, tax: since the latest 10-K, text only
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -234,10 +272,17 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("A market downturn shows up in client assets and asset-based fees first;\n"
                 "  the bear needs it in net interest revenue and the securities book as well.")
     theme_summary = "no disruption theme has dated evidence"
-    cat4 = (f"(4) Securities servicing fees — {latest['fee_pct']:+.1f}% in {latest['quarter']} against revenue {latest['sales_pct']:+.1f}%: "
+    cat4 = (f"(4) Securities servicing fees — {latest['fee_pct']:+.1f}% in {latest['quarter']} against revenue {'n/r' if ytd else format(latest['sales_pct'], '+.1f') + '%'}: "
             "lost clients or repricing would show here first")
     themes = retro_tool.load_taxonomy()["themes"]
     readings = {"OFFSHORE"}                            # OFFSHORE is scoped to IT services
+    why = h["why"]
+    if "CLOUD" in themes and themes["CLOUD"]["live_from"] <= as_of and h.get("cloud_note"):      # read on the 10-K in force (the USB encoding)
+        readings.add("CLOUD")
+        old_scope = "(OFFSHORE is scoped to IT services)"
+        assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
+        why = why.replace(old_scope, f"(OFFSHORE is scoped to IT services; CLOUD, live from {themes['CLOUD']['live_from']}, is scoped to '{themes['CLOUD']['scope']}', "
+                                     f"which names no bank, and {h['cloud_note']})")
     unread = [k for k, t in themes.items() if t["live_from"] <= as_of and k not in readings]
     if unread:
         sys.exit(f"{as_of}: the BNY builder has no reading of the live theme(s) {unread} on the company's filings; decide one first")
@@ -254,8 +299,8 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, " + ("public before the open)" if early else "public during the session)")
 
     company, symbol = h["company"], h["symbol"]
-    ids = (list(h["sources"]) + ([h["ratio_source"]] if h.get("ratio_source") else []) + [p["source"] for p in prints]
-           + [public[i - 1]["source"], dividend_src] + [c["source"] for c in cap])
+    ids = (list(h["sources"]) + ([h["ratio_source"]] if h.get("ratio_source") else []) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
+           + [public[i - 1]["source"], dividend_src] + [c["source"] for c in cap] + [x["source"] for x in notices])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {symbol}) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/BNY/history",
@@ -270,9 +315,26 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['custody_note']}; {latest['eps_note']}; {latest['shares_note']}"
-                + (f"; {latest['note']}" if latest.get("note") else ""))
+                + (f"; {latest['note']}" if latest.get("note") else "")
+                + "".join(f"; {x['text']}" for x in notices))
     cash_return = (f"dividend {dividend_note}; Tier 1 capital ratio {latest['tier1']:.1f}% at the end of {latest['quarter']}"
                    + "".join(f"; {c['text']}" for c in cap))
+    # display strings of the engine only (no rule, threshold or weight), replaced only where one applies
+    swap = {}
+    if excluded:
+        swap["(no year is excluded), long enough"] = "(" + ", ".join(f"FY{y % 100:02d}" for y in sorted(excluded)) + " is excluded, a gap), long enough"
+    if latest["sales_pct"] is None or prev[0] is None:
+        swap.update({"{PREV_SALES[0]:+.1f}%": "{_now(PREV_SALES[0], '%')}", "to {L['sales_pct']:+.1f}% YoY": "to {_now(L['sales_pct'], '%')} YoY",
+                     "B {L['sales_pct']:+.1f}% YoY": "B {_now(L['sales_pct'], '%')} YoY",
+                     'f"revenue {L[\'sales_pct\']:+.1f}% YoY in': 'f"revenue {_now(L[\'sales_pct\'], \'%\')} YoY in'})
+    if latest["seq_pct"] is None:
+        swap.update({"{L['seq_pct']:+.1f}% on the quarter before": "{_now(L['seq_pct'], '%')} on the quarter before",
+                     "({L['seq_pct']:+.1f}% QoQ)": "({_now(L['seq_pct'], '%')} QoQ)"})
+    if any(g[2] is None for g in h["groups"]):
+        swap.update({"# a segment new that year:": "# a line negative in either year:", 'f"new in {GROUPS_BASIS.split()[0]}, no prior-year revenue"': 'f"no growth rate in {GROUPS_BASIS.split()[0]} (n/r)"'})
+    for a_, b_ in swap.items():
+        assert engine.count(a_) == 1, a_
+        engine = engine.replace(a_, b_)
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -301,7 +363,7 @@ SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 PIT_PROFILE = {{
     "kind": {R(h["kind"])},
     "risk": 2,
-    "why": {R(h["why"])},
+    "why": {R(why)},
     "theme_watch": {R(watch)},
     "evidence": [],
 }}

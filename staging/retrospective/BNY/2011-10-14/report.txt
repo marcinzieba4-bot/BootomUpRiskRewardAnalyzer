@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  BK  ·  The Bank of New York Mellon Corporation  ·  $18.97  ·  RETROSPECTIVE as of 2011-10-14
+  Signal: ◉ BUY   Ratio B: 0.30x   Adj gap: +1.60  [UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2011-10-14; latest print Q2 2011 (Jul 19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E revenue, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2011E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Securities servicing fees     $  6.40  $ 6.40  $ 7.94    +0.00    +1.54
+    +11.1% revenue in FY10
+  Net interest revenue          $  3.37  $ 3.37  $ 4.18    +0.00    +0.81
+    +0.3% revenue in FY10
+  Asset and wealth management   $  3.30  $ 3.30  $ 4.10    +0.00    +0.80
+    +7.1% revenue in FY10
+  Other fee revenue, securitie  $  2.91  $ 2.91  $ 3.62    +0.00    +0.71
+    no growth rate in FY10 (n/r)
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 15.98  $15.98  $19.84    +0.00    +3.86
+  FY2011E = FY10 $13.875B × (1 + 15.2%: the Q2 2011 revenue growth (no Q3 2011 guide), YoY, applied to the year); split pro rata to FY10 revenue by component (FY10 growth)
+  Q2 2011 (Jul 19): revenue $3.850B +15.2% YoY (+5.6% QoQ); assets under custody and administration $26.3 trillion +20.6%; noninterest expense +21.6%;
+  securities servicing fees +29.2%; pre-tax margin 26.86% (-324.5bp); EPS $0.59 vs $0.55
+  Revenue: revenue (fee and other revenue, income of consolidated investment management funds and net interest revenue) $3,850M vs $3,342M a year earlier, $3,646M the quarter before; assets under custody and administration $26.3 trillion vs $21.8 trillion a year earlier; assets under management $1,274 billion; securities servicing fees $1,637M vs $1,267M; diluted EPS from continuing operations $0.59 vs $0.55, GAAP; provision for credit losses $0M vs $20M; Tier 1 capital ratio 14.1%; diluted shares 1,234M; noninterest expense $2,816M vs $2,316M; securities servicing fees are the sum of asset, issuer and clearing services, the three lines of the total the releases printed before; the acquisitions of July and August 2010 are in growth, as published ('partially offset by higher money market fee waivers'); currency pricing litigation: 'In January 2011, the Virginia Attorney General filed a Notice of Intervention in a lawsuit filed in Virginia Circuit Court, Fairfax County by a private party under the Virginia Fraud Against Taxpayers Act. The plaintiff in that action alleges that BNY Mellon improperly charged and reported prices for foreign exchange transactions in connection with custody services BNY Mellon provides to certain Virginia pension funds.' (FY2010 10-K); 'Announced agreement to sell our Shareowner Services business.' (Q2 2011 Quarterly Earnings Review); 'issued a press release outlining expense reduction plans impacting approximately 1,500 positions or approximately 3 percent of the company’s global workforce of 48,900.' (8-K, 2011-08-10)
+  Q3 2011: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the expected effects of single items are components, which method r2 has no input for
+
+  FY2011E EPS check:  $15.980B × 26.6% pre-tax × (1−28.3%) ÷ 1.234B  =  $2.47  (FY2011E: no EPS guide in numbers, FY10's $2.11 stands)
+  FY2013E BEAR check: $15.980B × 26.6% ÷ 1.385B  =  $2.20  (scenario $0.62)
+  FY2013E BULL check: $19.840B × 27.0% ÷ 1.385B  =  $2.77  (scenario $2.52)
+  Every 1pp of pre-tax margin ≈ $0.093 EPS ≈ $1.64/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-8.0%     ≥8.0%    ≥32.0%    +15.2%  ▲ BULL  ███░
+  Assets under custody growth           -20.0%    ≥-1.0%    ≥17.0%    ≥31.0%    +20.6%  ▲ BULL  ███░
+  Expense growth less revenue          +43.0pp   ≤24.0pp    ≤4.0pp  ≤-23.0pp    +6.4pp  ◦ BASE  ██░░
+  Securities servicing fees growth       -8.0%     ≥6.0%    ≥20.0%    ≥33.0%    +29.2%  ▲ BULL  ███░
+  Pre-tax margin change               -2300.0bp  ≥-1070.0bp  ≥160.0bp  ≥660.0bp  -324.5bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   1.43 / 4.00  (back-solved from $18.97 + 15% hurdle)
+  SCA adjustment:    +0.28  ·  EPP-distance adj +0.20  →  Adj composite 3.03  →  Gap +1.60  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 revenue +81.3%; Q2 securities servicing fees +29.2%, assets under management $1,274B  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.0x FY11E vs a 17.7x 10-yr ex-FY09 median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q2 2011 revenue growth (no Q3 2011 guide) +15.2% vs a 13.7% 9-yr median  (+0.15 × 20%  =  +0.030)
+    +  Tier 1 capital ratio 14.1% at the end of Q2 2011, dividend $0.52 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +15.2%    -25.0%  -40.2%  Markets, spreads and fee revenue fall
+  Assets under custody growth           +20.6%    -20.0%  -40.6%  Client assets shrink with markets and…
+  Expense growth less revenue           +6.4pp   +43.0pp  +36.6pp  Noninterest expense does not fall wit…
+  Securities servicing fees growth      +29.2%     -8.0%  -37.2%  Servicing fees fall with volumes and …
+  Pre-tax margin change               -324.5bp  -2300.0bp  -1975.5bp  Expenses and write-downs outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$19.50  (model)  /  $8.06 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: revenue went from +8.5% (Q1 2011) to +15.2% YoY (Q2 2011), +5.6% on the quarter before;
+  the bear case needs assets under custody (+20.6% YoY now) shrinking further
+  and securities servicing fees (+29.2% YoY) falling with them. A market downturn shows up in client assets and asset-based fees first;
+  the bear needs it in net interest revenue and the securities book as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.11  (FY2011E: no EPS guide in numbers, FY10's $2.11 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2001 18.6x, 2002 21.3x, 2003 14.6x, 2004 17.1x, 2005 15.7x, 2006 15.4x, 2007 15.0x, 2008 15.4x, 2010 11.5x, 2011 8.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $31.65/share
+  Current $18.97 vs Updated EPP $31.65:  -40%  ✓ BELOW panic floor — deep-value zone
+  Bear $8.06 vs Updated EPP $31.65:  -75%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -8.0      -23.2   BASE floor (vs +15 now)
+  Assets under custody growth                   -1.0      -21.6   BASE floor (vs +21 now)
+  Expense growth less revenue                   24.0      +17.6   BASE floor (vs +6 now)
+  Securities servicing fees growth               6.0      -23.2   BASE floor (vs +29 now)
+  Pre-tax margin change                      -1070.0     -745.5   BASE floor (vs -324 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.11 × (1+7.2%)² = $2.43
+  At 17x P/E (conservative):  $41.25/share
+  + Cumul. dividends (2yr):  +$1.07/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $41.25  (▲22.28 from $18.97)
+  Conservative total return:  +123% over 2yr  = +62%/yr
+
+  At 9.0x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2013E EPS of $1.05,
+  i.e. -29.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $17.10  –  $32.50  (at 12th pct of range)
+  Annual dividend:      $0.52/share  (yield 2.7%)
+  Realized vol:         33% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.27
+  1-sigma range (1yr):  $12.73  –  $25.21  ($18.97 ± 33%)
+  2-sigma range (1yr):  $6.49  –  $31.45
+  ────────────────────────────────────────────────────────────
+  Bear $8.06 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  A custody bank whose earnings follow markets and client assets: the stock is +7% off its October
+  low (52 weeks) while revenue went from +8.5% (Q1 2011) to +15.2% YoY (Q2 2011), +5.6% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.62   13.0x  $   8.06     8.4%     58.8%   -50.4pp  EPS -45.9%/yr (worst year FY01-FY10 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE        2.52   17.7x  $  44.60    29.3%     30.7%    -1.4pp  EPS +9.2%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 median
+  BULL        2.52   21.8x  $  54.94    52.4%      8.8%   +43.6pp  EPS +9.2%/yr (FY01-FY10 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.47   30.4x  $ 105.49     9.9%      1.7%    +8.2pp  EPS +28.3%/yr (best 2-yr run FY01-FY10 ex-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $52.99  /  Market EV: $25.03  /  Current: $18.97
+  Conservative EV (2yr, ④): $41.25 + $1.07 divs = $42.32 total value
+  Downside (→ Bear $8.06): 57.5%   Upside (→ Bull $54.94): 189.6%   Ratio B 0.30x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $18.97 the market needs $25.09 in two years —
+  at or below the BASE case. That is a market composite of 1.43 against a model
+  read of 3.03: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.30x     -40%    +1.60  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.16x     -40%    +1.77  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.45x     -40%    +1.49  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.28x     -40%    +1.62  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.32x     -40%    +1.58  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.30x     -40%    +1.90  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.30x     -50%    +1.60  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.30x     -40%    +1.66  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2011 print (the quarter ends in September) — revenue against the Q2 2011 revenue growth (no Q3 2011 guide): +15.2% YoY
+  (2) Client assets — $26.3 trillion under custody and administration at the end of Q2 2011 (+20.6% YoY): asset-based fees follow them
+  (3) A Q3 2011 revenue guide — none: the company gives no company-wide revenue, EPS or margin outlook in numbers in any filing; fees, net interest revenue and securities gains and losses are in each release
+  (4) Securities servicing fees — +29.2% in Q2 2011 against revenue +15.2%: lost clients or repricing would show here first
+  (5) Capital at 9x — dividend $0.13 a quarter: 'its Board of Directors authorized an increase in the quarterly dividend from the current nine cents per share of the Company’s common stock, par value $0.01 per share (the “Common Stock”) to 13 cents per share of Common Stock' (8-K of 2011-03-22); Tier 1 capital ratio 14.1% at the end of Q2 2011; 'approved an increase to the current share repurchase program authorization, that brings the total number of shares of Common Stock available for repurchase to 46.8 million.' (8-K, 2011-03-23)
+  ◉ BUY  |  EPP floor $31.65  |  ADD below ~$37.91  |  TRIM above $54.94
+════════════════════════════════════════════════════════════════════════
+
