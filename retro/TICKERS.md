@@ -6720,6 +6720,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   after tax) and out: $1.45 stands from November 2011 to the end. From fiscal 2010 the company's figure keeps stock pay in but still leaves out amortization, so it stays unused. Every release prints a next-quarter outlook against the quarter before
   (`seq_stated`; "approximately flat" is 0%, "up slightly" words); fiscal 2012's $9.1-9.5 billion sets the segment bridge only. Dividend $0.07 to $0.10, each from the first filing with the rate. Varian and Tokyo Electron are text. CLOUD out of scope.
   CHEAP on all 209, BUY 197. FY2012 and FY2013 at any figure move 47 to 60 classes, a two-year window 85, one quarter's outlook none.
+  2014-2017 (208 dates from 2014-01-10, none refused; `gen_amat_2014.py`): $1.45 stands on the first 44, when it is 26 to 36 months old: CHEAP, and RICH at reported EPS, without one-offs or on four quarters. Then GAAP of each year, all past the one-off test: FY2014 $0.90,
+  cut to $0.87 by the 10-K ($34M more tax), FY2015 $1.12, FY2016 $1.54, FY2017 $3.17. The company's figure still leaves out amortization. FY2009, FY2012 and FY2013 stay gaps. Outlooks against the quarter before to August 2016 ("a couple" is two), in dollars from
+  2016-11-18 (`level_stated`). Tokyo Electron, ended 2015-04-27, and three buyback programs are text; the segments of August 2016 enter the bridge with the FY2016 10-K. Dividend $0.10 throughout. No later theme applies; CYCLICAL on softer words.
+  CHEAP 82, FAIR 33, RICH 93; BUY 48. FY2012 and FY2013 as reported move 129 classes, a two-year window 105, four quarters' EPS 104, BASE at most +20% 42. The variants are split on 115 dates.
 <!-- AMAT notes end -->
 <!-- STT notes start -->
   STT (State Street Corporation, NYSE: STT, CIK 93751), the two-hundred-and-first ticker, sits in `staging/retrospective/STT` (2008-01-04 to 2009-12-31, 105 dates, none refused;

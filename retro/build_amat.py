@@ -15,11 +15,14 @@ The method r2 inputs (decided before any AMAT model was built; retro/README.md, 
     under U.S. GAAP, is therefore a usable year and the history holds the full ten. FY2009 is a loss with its one-off items added back too:
     it leaves only itself, so FY2008's $0.70 stands from the Q4 FY2009 release until FY2010's $0.70, then $1.45 (FY2011). FY2012 and FY2013 are
     distorted by goodwill impairments and restructuring (reported EPS is 16% and 46% of EPS without the listed one-off items, after tax), and the
-    company's figures for them also leave out amortization: each leaves only itself, so FY2011's $1.45 stands from November 2012 on,
+    company's figures for them also leave out amortization: each leaves only itself, so FY2011's $1.45 stands from November 2012 until the Q4 FY2014
+    release (2014-11-14). FY2014 to FY2017 pass the one-off test and are GAAP: $0.90 ($0.87 from the 10-K, which raised the income taxes), $1.12,
+    $1.54 and $3.17,
   - current-FY EPS: no filing guides a year's EPS, so the last full year's stands (the rollover rule); a guide for one quarter's EPS is display only,
   - forward growth: the next quarter's net sales where a filing gives it in numbers, against the year-ago quarter: the preliminary figure of
     2009-02-02 (the AMD rule for early results) and the change on the quarter before in the call transcript filed on 2009-11-12 (the AMD and MRVL
-    rule). From 2010-02-18 every release prints an outlook, a change on the quarter before; "approximately flat" is 0%, "up slightly" is words (the
+    rule). From 2010-02-18 every release prints an outlook, a change on the quarter before (from 2016-11-18 a range in dollars, the NVDA level rule);
+    "approximately flat" is 0%, "up a couple of percentage points" is 2%, "up slightly" is words (the
     latest quarter's growth then stands in, the UNP rule, as on every other date). "More than 30 percent" for fiscal 2010 is one-sided: words. The
     range for fiscal 2012's net sales sets the segment bridge's year only,
   - no margin guide: no guided step. Margins, costs and inventories are as reported: the company prints no margin without its one-off items,
@@ -35,6 +38,7 @@ release came after the close and is dated the next trading day; that of FY2009, 
 Usage
   python3 retro/build_amat.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_amat.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
+  python3 retro/build_amat.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_amat.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AMAT/20*/ --no-index
 """

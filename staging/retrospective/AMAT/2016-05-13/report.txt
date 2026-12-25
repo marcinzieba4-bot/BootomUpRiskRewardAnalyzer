@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMAT  ·  Applied Materials, Inc.  ·  $19.61  ·  RETROSPECTIVE as of 2016-05-13
+  Signal: ✕ AVOID   Ratio B: 2.78x   Adj gap: -0.98  [OVERVALUED]
+  Point-in-time: 20 sources, latest published 2016-05-13; latest print Q1 FY16 (Feb 18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenue, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2016E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Silicon Systems               $  6.10  $ 6.10  $ 6.17    +0.00    +0.07
+    +2.6% revenue in FY15
+  Applied Global Services       $  2.51  $ 2.51  $ 2.54    +0.00    +0.03
+    +15.0% revenue in FY15
+  Display                       $  0.77  $ 0.77  $ 0.78    +0.00    +0.01
+    +26.8% revenue in FY15
+  Energy and Environmental Sol  $  0.21  $ 0.21  $ 0.21    +0.00    +0.00
+    -23.7% revenue in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  9.59  $ 9.59  $ 9.70    +0.00    +0.11
+  FY2016E = FY15 $9.659B × (1 − 0.7%: the Q2 FY16 net sales guide (Q1 FY16 release), YoY, applied to the year (no FY16 net sales guide in numbers)); split pro rata to FY15 net sales by segment (FY2015 10-K)
+  Q1 FY16 (Feb 18): revenue $2.257B -4.3% YoY (-4.7% QoQ); inventories +11.8%; R&D + SG&A -2.9%;
+  gross margin 40.58% (-6.8bp); operating margin 15.68% (-373.0bp); EPS $0.25 vs $0.28
+  Net sales: $2,257M against $2,359M a year earlier and $2,368M the quarter before; the quarter has 14 weeks (October 26, 2015 to January 31, 2016), the year-ago one 13; margins as reported; the operating margin is after the items that the reconciliation lists beside the amortization of purchased intangible assets (reversals related to restructuring, net $(1)M), the year-ago one after acquisition integration costs $1M, gain on derivatives associated with terminated business combination, net $(78)M, certain items associated with terminated business combination $20M; inventories $1,835M against $1,641M a year earlier; diluted EPS $0.25 under U.S. GAAP against $0.28 a year earlier (the company's non-GAAP $0.26 also leaves out the amortization of purchased intangible assets, so it is not used); new orders $2.27B against $2.42B the quarter before; backlog $3.11B against $3.14B; the release: 'we see strong demand for our semiconductor, display and service businesses'
+  Q2 FY16 outlook (Q1 FY16 release): 'For the second quarter of fiscal 2016, Applied expects net sales to be up 5 percent to 10 percent sequentially.', that is $2,370M-$2,483M on Q1 FY16's $2,257M, against Q2 FY15's $2,442M: -3% to +1.7% YoY; non-GAAP EPS of $0.30 to $0.34 for the quarter (without acquisition charges, so display only); on fiscal 2016, display only (Q1 FY16 release): 'We are maintaining a positive outlook for 2016'; no net sales, EPS or margin guide for the year in numbers
+
+  FY2016E EPS check:  $9.590B × 16.5% pre-tax × (1−13.8%) ÷ 1.154B  =  $1.18  (FY2016E: no EPS guide in numbers, FY15's $1.12 stands)
+  FY2018E BEAR check: $9.590B × 16.5% ÷ 1.091B  =  $1.25  (scenario $0.38)
+  FY2018E BULL check: $9.700B × 16.9% ÷ 1.091B  =  $1.30  (scenario $1.17)
+  Every 1pp of pre-tax margin ≈ $0.072 EPS ≈ $1.27/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -65.0%   ≥-31.0%     ≥3.0%    ≥88.0%     -4.3%  ◦ BASE  ██░░
+  Gross margin change                 -1250.0bp  ≥-650.0bp  ≥-40.0bp  ≥1040.0bp    -6.8bp  ▲ BULL  ███░
+  Opex growth less revenue             +52.0pp   ≤25.0pp   ≤-3.0pp  ≤-66.0pp    +1.4pp  ◦ BASE  ██░░
+  Inventory growth less revenue        +44.0pp   ≤21.0pp   ≤-1.0pp  ≤-59.0pp   +16.1pp  ◦ BASE  ██░░
+  Operating margin change             -3210.0bp  ≥-1610.0bp    ≥0.0bp  ≥2900.0bp  -373.0bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   3.22 / 4.00  (back-solved from $19.61 + 15% hurdle)
+  SCA adjustment:    +0.04  ·  EPP-distance adj +0.00  →  Adj composite 2.24  →  Gap -0.98  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 net sales +6.5%, gross margin 40.9%; Q1 gross margin 40.58% (-7bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 17.5x FY16E vs a 17.8x 10-yr ex-FY09 ex-FY12 ex-FY13 median (47th percentile of its own range)  (+0.05 × 25%  =  +0.013)
+    -  Growth vs own history: Q2 FY16 net sales guide (Q1 FY16 release) -3% to +1.7% vs a 6.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and investments of $4,112M ($996M of it long-term), debt $3,343M (Q1 FY16), FY15 free cash flow $0.948B (cash provided by operating activities $1,163M less capital expenditures $215M), dividend $0.40 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -4.3%    -65.0%  -60.7%  Chip, display and solar-cell makers c…
+  Gross margin change                   -6.8bp  -1250.0bp  -1243.2bp  Factory and field work run below capa…
+  Opex growth less revenue              +1.4pp   +52.0pp  +50.6pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        +16.1pp   +44.0pp  +27.9pp  Inventory builds ahead of demand: wri…
+  Operating margin change             -373.0bp  -3210.0bp  -2837.0bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$8.95  (model)  /  $3.88 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: revenue went from +4.6% (Q4 FY15) to -4.3% YoY (Q1 FY16), -4.7% on the quarter before;
+  the bear case needs a downturn in gross margin (-6.8bp now)
+  and inventories (+16.1pp against revenue) giving way. A downturn shows up in new orders and backlog
+  first, then in net sales; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.12  (FY2016E: no EPS guide in numbers, FY15's $1.12 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2006 14.2x, 2007 14.5x, 2008 16.2x, 2009 17.0x, 2010 8.5x, 2011 6.8x, 2013 19.0x, 2014 18.8x, 2015 12.8x, 2016 14.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $15.68/share
+  Current $19.61 vs Updated EPP $15.68:  +25%  moderate distance to floor
+  Bear $3.88 vs Updated EPP $15.68:  -75%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -31.0      -26.7   BASE floor (vs -4 now)
+  Gross margin change                         -650.0     -643.2   BASE floor (vs -7 now)
+  Opex growth less revenue                      25.0      +23.6   BASE floor (vs +1 now)
+  Inventory growth less revenue                 21.0       +4.9   BASE floor (vs +16 now)
+  Operating margin change                    -1610.0    -1237.0   BASE floor (vs -373 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.12 × (1+0.1%)² = $1.12
+  At 17x P/E (conservative):  $19.08/share
+  + Cumul. dividends (2yr):  +$0.82/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $19.08  (▼0.53 from $19.61)
+  Conservative total return:  +1% over 2yr  = +1%/yr
+
+  At 17.5x the multiple is near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2018E EPS of $1.11,
+  i.e. -0.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $14.25  –  $21.67  (at 72th pct of range)
+  Annual dividend:      $0.40/share  (yield 2.0%)
+  Realized vol:         28% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.15
+  1-sigma range (1yr):  $14.18  –  $25.04  ($19.61 ± 28%)
+  2-sigma range (1yr):  $8.75  –  $30.47
+  ────────────────────────────────────────────────────────────
+  Bear $3.88 requires:  ~2.9σ price move  (unusual — requires fundamental break)
+  A supplier of equipment to makers of chips, displays and solar cells, in cyclical markets: the stock is +36% off its September
+  low (52 weeks) while revenue went from +4.6% (Q4 FY15) to -4.3% YoY (Q1 FY16), -4.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.38   10.2x  $   3.88    14.7%      3.6%   +11.1pp  EPS -41.7%/yr (worst year FY06-FY15 ex-FY09 ex-FY12 ex-FY13, capped at 0%); P/E to its 10th pct
+  BASE        1.17   17.8x  $  20.83    51.3%     12.6%   +38.7pp  EPS +2.1%/yr (Q2 FY16 guide YoY + margin + buyback); P/E at its 10-yr ex-FY09 ex-FY12 ex-FY13 median
+  BULL        1.17   21.6x  $  25.27    28.6%     44.0%   -15.4pp  EPS +2.1%/yr (FY06-FY15 ex-FY09 ex-FY12 ex-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.17   25.9x  $  30.30     5.4%     39.8%   -34.4pp  EPS +2.1%/yr (best 2-yr run FY06-FY15 ex-FY09 ex-FY12 ex-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $20.12  /  Market EV: $25.94  /  Current: $19.61
+  Conservative EV (2yr, ④): $19.08 + $0.82 divs = $19.90 total value
+  Downside (→ Bear $3.88): 80.2%   Upside (→ Bull $25.27): 28.9%   Ratio B 2.78x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $19.61 the market needs $25.93 in two years —
+  above the BULL case. That is a market composite of 3.22 against a model
+  read of 2.24: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.78x     +25%    -0.98  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.28x     +25%    -0.14  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    13.36x     +25%    -1.53  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.43x     +25%    -0.84  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.23x     +25%    -1.11  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.78x     +25%    -0.68  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.78x      +3%    -0.98  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.78x     +25%    -0.47  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY16 print (the quarter ends in late April or early May) — revenue against the Q2 FY16 net sales guide (Q1 FY16 release): -3% to +1.7% YoY
+  (2) Gross margin — -6.8bp in Q1 FY16: volume, mix and factory use, what must hold if revenue does not
+  (3) The Q2 FY16 guide — net sales $2,370M-$2,483M (-3% to +1.7% YoY), one quarter only
+  (4) Inventories — +11.8% against net sales -4.3% in Q1 FY16 (+16.1pp): write-downs follow if orders slow
+  (5) Capital structure at 18x — a dividend of $0.10 a quarter ('Applied currently anticipates that cash dividends will continue to be paid on a quarterly basis', FY2015 10-K); on share repurchases: 'On April 26, 2015, Applied's Board of Directors approved a common stock repurchase program authorizing up to $3.0 billion in repurchases over the three years ending April 2018'; 'At October 25, 2015, $1.7 billion remained available for future stock repurchases under this repurchase program' (FY2015 10-K)
+  ✕ AVOID  |  EPP floor $15.68  |  ADD below ~$17.71  |  TRIM above $25.27
+════════════════════════════════════════════════════════════════════════
+
