@@ -1,0 +1,30 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PNC",
+ "as_of": "2026-03-06",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (PNC, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-09-04",
+   "price": 245.6,
+   "dividends": 3.7,
+   "total_return_pct": 20.9,
+   "benchmark_total_return_pct": 15.1,
+   "excess_pct": 5.9,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-08-14",
+   "price": 256.97
+  },
+  "low": {
+   "date": "2026-12-15",
+   "price": 190.41
+  },
+  "max_drawdown_pct": -25.9,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}

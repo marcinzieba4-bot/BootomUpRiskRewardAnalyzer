@@ -1,0 +1,20 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PNC",
+ "as_of": "2026-09-11",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (PNC, benchmark SPY)",
+ "horizons": {},
+ "within_2y": {
+  "high": {
+   "date": "2026-09-14",
+   "price": 242.72
+  },
+  "low": {
+   "date": "2026-12-15",
+   "price": 190.41
+  },
+  "max_drawdown_pct": -22.0,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}
