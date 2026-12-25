@@ -41,6 +41,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | DIS | 2018-2021 | session_01XUZFMn1T25LUqS8i5QN6WV | 12-25 14:15 | running |
 | CVS | 2018-2021 | session_01XUZFMi8R7AvJQTWqDytzBg | 12-25 14:17 | running |
 | GE | 2018-2021 | session_01XUZFMjZuoykyzb58nGN4Cz | 12-25 14:20 | running |
+| HPQ | 2018-2021 | session_01XUZFMkWWCq1rQkosKa4WAr | 12-25 14:24 | running |
 
 ## Decisions given to sessions
 
