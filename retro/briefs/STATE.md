@@ -17,7 +17,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | GLW | 2008-2009 | session_01XUZFMjDYhvjmch6eaqpEke | 12-25 20:49 | merged: 105 dates, CHEAP 100, FAIR 2, RICH 3, BUY 105 (GAAP EPS: the company's figure also removes the asbestos-settlement change, 5 classes; FY2005 out at 44% of the one-off test, 53% on another reading, 5; FY2008 out by the mirror test, 5-10; history is 2006-2007 only, $1.34 the anchor to the end of 2009) |
 | AMAT | 2008-2009 | session_01XUZFMjgB6w19oK4ycRXZYZ | 12-25 20:49 | running |
 | STT | 2008-2009 | session_01XUZFMis9sPZ3zUvUX22yyk | 12-25 20:49 | running |
-| TJX | 2008-2009 | session_01XUZFMi41TPgTEYRdikbZkK | 12-25 20:49 | running |
+| TJX | 2008-2009 | session_01XUZFMi41TPgTEYRdikbZkK | 12-25 20:49 | merged: 105 dates, CHEAP 86, FAIR 6, RICH 13; BUY 89, ACCUMULATE 9, WATCHLIST 7 (the fiscal year ends on the last Saturday of January, as the 10-Ks say; the 2002 option-expense seam sets BEAR; only comparable sales are guided, so BASE takes the latest quarter's growth) |
 | ALL | 2008-2009 | session_01XUZFMjD4gxDRPd3HVyqHVx | 12-25 20:49 | merged: 105 dates, CHEAP 105, BUY 105 (FY2008 a loss and out, FY07's $7.77 stands for all of 2009: the label does not discriminate; a three-year P/E window 16 classes; FY2008 at the company's $3.22 6; operating income basis 4) |
 | ALL | 2010-2013 | session_01XUZFMmeDpwi4tMT9WRTBuB | 12-25 21:11 | running |
 | GLW | 2010-2013 | session_01XUZFMnLq6dNrBmZ3fHwzWm | 12-25 21:13 | running |
