@@ -3,10 +3,11 @@
 model dated before its publication changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
     python3 retro/generators/apa/controls_apa.py                              # 2008-2009
+    python3 retro/generators/apa/controls_apa.py 2010-01-01 2013-12-31
 
 A print's control alters its production and re-derives its rate and the cost per Boe (build_apa.py's check_print re-derives every rate from the raw
-figures; the FCX encoding), a Q4 print's also its full-year revenue; a vintage's last-year revenue, an outlook's quoted text and a
-dividend record's rate are altered as they stand.
+figures; the FCX encoding), a Q4 print's also its full-year revenue; a vintage's last-year revenue, an outlook's quoted text, a
+deal record's text (from 2010) and a dividend record's rate are altered as they stand.
 """
 import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -62,6 +63,9 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         C.append((f"dividend record of {d['published']} (${d['quarterly']} a quarter)", d["published"],
                   lambda f, i=i: f["dividends"][i].update(quarterly=f["dividends"][i]["quarterly"] + 0.01)))
+for i, d in enumerate(facts0.get("deals", [])):
+    if inside(d):
+        C.append((f"deal record of {d['published']} ({d['status']}, {d['source']})", d["published"], lambda f, i=i: f["deals"][i].update(text=f["deals"][i]["text"] + " CTRL")))
 base = build_all(facts0)
 
 

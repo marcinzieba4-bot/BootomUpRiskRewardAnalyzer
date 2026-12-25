@@ -21,6 +21,10 @@ built or scored):
   - guided margin step: none (no margin guide); the margin signal uses the latest quarter's pre-tax margin change;
   - dividend: the regular quarterly rate from dated records; the special dividend of 2008 is text;
   - themes: none in the registry is live for an oil and gas producer on these dates; the builder refuses a date with another live theme.
+2010-2013 (retro/README.md, "APA 2010-2013"; decided before any model of those years was built or scored): FY2009 is a loss, a second gap beside
+FY2008, so FY07 stands as current-FY EPS until the Q4 2010 print, then FY10, FY11 and FY12, each kept at GAAP; the outlooks stay display only;
+acquisitions, share issues, sales and pending deals are dated records ('deals'), text only, until a print reports them; from CLOUD's live date
+(2012-10-30) the 'why' quotes the live themes' registered scopes and what the 10-K says of cloud (the DVN reading): none names a producer.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
@@ -201,8 +205,9 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── current-FY EPS: no EPS guide in any filing of the period, so the last full year's EPS stands ──
     eps_now = eps_hist[last_fy]
     between = list(range(last_fy + 1, cur_fy))
-    gap_text = " (" + "; ".join(f"FY{y % 100:02d} excluded: distorted by its write-down" for y in between) + ")" if between else ""
-    assert between in ([], [2008]), (as_of, "an excluded year needs its reason in the label")
+    assert between in ([], [2008], [2008, 2009]), (as_of, "an excluded year needs its reason in the label")
+    reason = {2008: "distorted by its write-down", 2009: "a loss after a write-down"}
+    gap_text = " (" + "; ".join(f"FY{y % 100:02d} excluded: {reason[y]}" for y in between) + ")" if between else ""
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} (GAAP) stands" + gap_text
     # ── forward revenue growth: no revenue guide in any filing, so the latest quarter's revenue growth (the UNP rule) ──
     fwd = [latest["sales_pct"]] * 2
@@ -220,6 +225,10 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = (f"{fy_now}: no outlook in numbers in scope; no filing public on AS_OF guides revenue, EPS or a margin (BASE takes {latest['quarter']} "
                       "revenue growth)")
         cat3 = f"(3) A {fy_now} outlook — none in numbers in scope yet: prices set revenue"
+    deals = [x for x in facts.get("deals", []) if x["published"] <= as_of]     # acquisitions, share issues, sales, pending deals: text only
+    if deals:
+        guide_text += f"; deals ({deals[-1]['published']}, text only): {deals[-1]['text']}"
+        guide_ids.append(deals[-1]["source"])
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_margin"]
 
@@ -272,10 +281,15 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
-    assert live_k == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
+    assert live_k in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
     why = h["why"]
+    if len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (the DVN reading)
+        assert h.get("cloud_words"), (as_of, "CLOUD's reading states what the vintage's 10-K says of cloud")
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += ("; no disruption theme in the registry is live for an oil and gas producer on this date (of the live themes, "
+                f"{scopes}: none names an oil and gas producer, and {h['cloud_words']}), so the watch list is empty")
     cat4 = (f"(4) Volumes — production {latest['boe_pct']:+.1f}% in {latest['quarter']} against revenue {latest['sales_pct']:+.1f}%: "
-            "the gap is realized oil and gas prices")
+            "the gap is realized oil and gas prices" + (" and the derivative line in revenues" if "deriv_m" in latest["raw"] else ""))
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
@@ -306,6 +320,7 @@ def build(as_of, facts, raw, spx, engine, out):
                            if int(y) > max(reported(h)) - 10)
     rev_text = (f"Revenue: {latest['rev_note']}; {latest['boe_note']}; {latest['loe_note']}; {latest['eps_note']}; {latest['shares_label']} "
                 f"{latest['diluted_shares_m']:,.0f}M" + (f"; shown only: {latest['adj_note']}" if latest.get("adj_note") else ""))
+    fcf = f"${h['fcf_b']:.3f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.3f})B"
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -385,7 +400,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} production {h['prev_fy_boe']:,.0f} MMBoe ({h['prev_fy_boe_pct']:+.1f}%), lease operating expense ${h['prev_fy_loe']:.2f} a Boe ({h['prev_fy_loe_pct']:+.1f}%) ({h['franchise_source']}); {latest['quarter'].split()[0]} ${latest['loe_boe']:.2f} ({latest['loe_pct']:+.1f}% YoY)")}
-BALANCE_TEXT    = {R(f"Cash and short-term investments ${latest['cash_b']:.3f}B, {latest['debt_note']} ({latest['quarter']}), {h['fcf_label']} free cash flow ${h['fcf_b']:.3f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year")}
+BALANCE_TEXT    = {R(f"Cash and short-term investments ${latest['cash_b']:.3f}B, {latest['debt_note']} ({latest['quarter']}), {h['fcf_label']} free cash flow {fcf} ({h['fcf_note']}), dividend ${dividend:.2f} a year")}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(div["capital"])}
 THEME_FACTORS   = {R(factors)}
