@@ -1,0 +1,260 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EBAY",
+ "company": "eBay Inc.",
+ "as_of": "2023-09-08",
+ "price_date": "2023-09-08",
+ "price": 43.43,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); marketplace signals with eBay's rule-T thresholds; calendar fiscal years",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the FY2022 10-K describes its trade so: 'eBay is a global commerce leader through our Marketplace platforms which connect millions of buyers and sellers in more than 190 markets around the world.'; rivals: 'We encounter vigorous competition in our business from numerous sources.'; demand: 'macroeconomic conditions, including the impact of COVID-19, disrupted seasonal patterns in net revenues'; the word cyclical is not in that 10-K; no live disruption theme covers an online marketplace on this date: OFFSHORE is scoped to IT services, which eBay does not sell, and CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2022 10-K does not use the word cloud; ECOMMERCE (live from 2015-01-01) is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and eBay is itself an online marketplace (the FY2022 10-K: its users can 'list, sell, buy, and pay for similar items through a variety of competing online, mobile and offline channels'); STREAMING (live from 2015-08-04) is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2022 10-K does not use the word streaming; ENERGY_TRANSITION (live from 2015-12-12) is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2022 10-K does not use the words oil or coal; EV (live from 2020-01-01) is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2022 10-K does not use the words electric vehicle; CRYPTO (live from 2020-10-21) is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2022 10-K does not use the words cryptocurrency, bitcoin or blockchain; GENAI (live from 2022-11-30) is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', and the FY2022 10-K names artificial intelligence as a tool alone ('Through technologies like artificial intelligence, we are anticipating the needs of buyers, sellers and developers'); GLP1 (live from 2023-08-08) is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', and the FY2022 10-K does not use the words GLP-1 or obesity, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "the FY2022 10-K describes its trade so: 'eBay is a global commerce leader through our Marketplace platforms which connect millions of buyers and sellers in more than 190 markets around the world.'; rivals: 'We encounter vigorous competition in our business from numerous sources.'; demand: 'macroeconomic conditions, including the impact of COVID-19, disrupted seasonal patterns in net revenues'; the word cyclical is not in that 10-K; no live disruption theme covers an online marketplace on this date: OFFSHORE is scoped to IT services, which eBay does not sell, and CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2022 10-K does not use the word cloud; ECOMMERCE (live from 2015-01-01) is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and eBay is itself an online marketplace (the FY2022 10-K: its users can 'list, sell, buy, and pay for similar items through a variety of competing online, mobile and offline channels'); STREAMING (live from 2015-08-04) is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2022 10-K does not use the word streaming; ENERGY_TRANSITION (live from 2015-12-12) is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2022 10-K does not use the words oil or coal; EV (live from 2020-01-01) is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2022 10-K does not use the words electric vehicle; CRYPTO (live from 2020-10-21) is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2022 10-K does not use the words cryptocurrency, bitcoin or blockchain; GENAI (live from 2022-11-30) is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', and the FY2022 10-K names artificial intelligence as a tool alone ('Through technologies like artificial intelligence, we are anticipating the needs of buyers, sellers and developers'); GLP1 (live from 2023-08-08) is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', and the FY2022 10-K does not use the words GLP-1 or obesity, so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.29x; -3% to EPP floor; model-vs-market gap +0.50; conservative 2yr +76%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.29,
+  "ratio_b_fmt": "0.29x",
+  "epp": 44.98,
+  "epp_gap_pct": -3.4,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.6,
+  "sca": 0.226,
+  "adj_composite": 2.026,
+  "market_composite": 1.53,
+  "adj_gap": 0.5,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 76.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.11,
+    "pe": 12.5,
+    "price": 26.38,
+    "desc": "EPS -21.9%/yr (worst year FY13-FY20 ex-FY14 ex-FY16 ex-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.55,
+    "pe": 17.6,
+    "price": 80.08,
+    "desc": "EPS +14.6%/yr (Q3 FY23 guide YoY + margin + buyback); P/E at its 10-yr ex-FY14 ex-FY16 ex-FY17 ex-FY21 ex-FY22 median"
+   },
+   "BULL": {
+    "eps": 4.55,
+    "pe": 22.6,
+    "price": 102.83,
+    "desc": "EPS +14.6%/yr (FY13-FY20 ex-FY14 ex-FY16 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.57,
+    "pe": 34.8,
+    "price": 193.84,
+    "desc": "EPS +26.9%/yr (best 2-yr run FY13-FY20 ex-FY14 ex-FY16 ex-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.29,
+   "epp_gap_pct": -3.4,
+   "adj_gap": 0.5,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -3.4,
+   "adj_gap": 0.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.56,
+   "epp_gap_pct": -3.4,
+   "adj_gap": 0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.26,
+   "epp_gap_pct": -3.4,
+   "adj_gap": 0.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.32,
+   "epp_gap_pct": -3.4,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.29,
+   "epp_gap_pct": -3.4,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.29,
+   "epp_gap_pct": -21.5,
+   "adj_gap": 0.5,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.29,
+   "epp_gap_pct": -3.4,
+   "adj_gap": 0.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "EBAY (retrospective, 2023-09-08) ◉ BUY — Ratio B 0.29x (39.3% downside to Bear $26.38 / +136.8% upside to Bull $102.83) | Adj composite 2.03 vs market 1.53: gap +0.50 [MODESTLY UNDERVALUED] | -3% above the EPP floor $44.98 (13x FY23E $3.46) | Conservative 2-yr case: +76.5% total (+38.3%/yr) | At 12.6x FY23E the 15% hurdle price $57.44 sits at or below the BASE case; revenue +4.9% YoY in Q2 FY23, forward revenues +3.4-5.9% (Q3 FY23 revenue guide (Q2 FY23 release, 2023-07-26)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EB120",
+   "published": "2023-02-24",
+   "filed": "accepted 2023-02-23 16:13 ET (after the close); public before the open of 2023-02-24",
+   "title": "eBay Inc. 10-K for fiscal 2022",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508823000006/0001065088-23-000006.txt"
+  },
+  {
+   "id": "EB114",
+   "published": "2022-02-25",
+   "filed": "accepted 2022-02-24 16:21 ET (after the close); public before the open of 2022-02-25",
+   "title": "eBay Inc. 10-K for fiscal 2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508822000006/0001065088-22-000006.txt"
+  },
+  {
+   "id": "EB102",
+   "published": "2021-02-05",
+   "filed": "accepted 2021-02-04 16:15 ET (after the close); public before the open of 2021-02-05",
+   "title": "eBay Inc. 10-K for fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508821000006/0001065088-21-000006.txt"
+  },
+  {
+   "id": "EB91",
+   "published": "2020-02-03",
+   "filed": "accepted 2020-01-31 16:53 ET (after the close); public before the open of 2020-02-03",
+   "title": "eBay Inc. 10-K for fiscal 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508820000006/0001065088-20-000006.txt"
+  },
+  {
+   "id": "EB84",
+   "published": "2019-01-31",
+   "filed": "accepted 2019-01-30 17:31 ET (after the close); public before the open of 2019-01-31",
+   "title": "eBay Inc. 10-K for fiscal 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508819000006/0001065088-19-000006.txt"
+  },
+  {
+   "id": "EB79",
+   "published": "2018-02-05",
+   "filed": "accepted 2018-02-05 08:57 ET (before the open)",
+   "title": "eBay Inc. 10-K for fiscal 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508818000009/0001065088-18-000009.txt"
+  },
+  {
+   "id": "EB119",
+   "published": "2023-02-23",
+   "filed": "accepted 2023-02-22 16:14 ET (after the close); public before the open of 2023-02-23",
+   "title": "eBay Q4 FY22 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q4 FY22 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508823000004/0001065088-23-000004.txt"
+  },
+  {
+   "id": "EB121",
+   "published": "2023-04-27",
+   "filed": "accepted 2023-04-26 16:07 ET (after the close); public before the open of 2023-04-27",
+   "title": "eBay Q1 FY23 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q1 FY23 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000162828023013226/0001628280-23-013226.txt"
+  },
+  {
+   "id": "EB122",
+   "published": "2023-07-27",
+   "filed": "accepted 2023-07-26 16:07 ET (after the close); public before the open of 2023-07-27",
+   "title": "eBay Q2 FY23 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q2 FY23 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508823000018/0001065088-23-000018.txt"
+  },
+  {
+   "id": "EB6",
+   "published": "2004-03-08",
+   "filed": "accepted 2004-03-05 19:41 ET (after the close); public before the open of 2004-03-08",
+   "title": "eBay Inc. 10-K for fiscal 2003",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161804000676/0000891618-04-000676.txt"
+  },
+  {
+   "id": "EB7",
+   "published": "2005-02-28",
+   "filed": "accepted 2005-02-28 06:02 ET (before the open)",
+   "title": "eBay Inc. 10-K for fiscal 2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013405003827/0000950134-05-003827.txt"
+  },
+  {
+   "id": "EB62",
+   "published": "2015-06-30",
+   "filed": "accepted 2015-06-30 08:36 ET (before the open)",
+   "title": "eBay press release of June 26, 2015: the terms of the PayPal distribution (8-K exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312515240245/0001193125-15-240245.txt"
+  },
+  {
+   "id": "EB64",
+   "published": "2015-07-21",
+   "filed": "accepted 2015-07-20 17:24 ET (after the close); public before the open of 2015-07-21",
+   "title": "eBay 8-K of July 20, 2015: the distribution of PayPal completed (item 2.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312515257121/0001193125-15-257121.txt"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-09-08",
+   "title": "Yahoo Finance daily prices, EBAY and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EBAY/history",
+   "supports": "close $43.43 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY14 ex-FY16 ex-FY17 ex-FY21 ex-FY22 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

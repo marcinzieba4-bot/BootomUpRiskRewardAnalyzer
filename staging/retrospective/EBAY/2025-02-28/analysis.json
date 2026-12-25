@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EBAY",
+ "company": "eBay Inc.",
+ "as_of": "2025-02-28",
+ "price_date": "2025-02-28",
+ "price": 64.74,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); marketplace signals with eBay's rule-T thresholds; calendar fiscal years",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the FY2024 10-K describes its trade so: 'eBay Inc. is a global commerce leader that connects people and builds communities to create economic opportunity for all.'; rivals: 'We encounter vigorous competition in our business from numerous sources.'; demand: 'We expect volume on our Marketplace platforms to trend with general consumer buying patterns.'; the word cyclical is not in that 10-K; no live disruption theme covers an online marketplace on this date: OFFSHORE is scoped to IT services, which eBay does not sell, and CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2024 10-K does not use the word cloud; ECOMMERCE (live from 2015-01-01) is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and eBay is itself an online marketplace (the FY2024 10-K: its users can 'list, sell, buy, and pay for similar items through a variety of competing online, mobile and offline channels'); STREAMING (live from 2015-08-04) is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2024 10-K does not use the word streaming; ENERGY_TRANSITION (live from 2015-12-12) is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2024 10-K does not use the words oil or coal; EV (live from 2020-01-01) is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2024 10-K does not use the words electric vehicle; CRYPTO (live from 2020-10-21) is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2024 10-K does not use the words cryptocurrency, bitcoin or blockchain, and names crypto assets in an accounting note alone ('disclosure requirements for certain crypto assets'); GENAI (live from 2022-11-30) is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', and the FY2024 10-K names generative AI as a tool, and as a new way for shoppers to search that may send it less traffic ('If current and future AI technologies do not send referrals to eBay at the rate of traditional search engines for any reason, the amount of buyer and seller traffic using our platforms could decrease'); GLP1 (live from 2023-08-08) is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', and the FY2024 10-K does not use the words GLP-1 or obesity, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "the FY2024 10-K describes its trade so: 'eBay Inc. is a global commerce leader that connects people and builds communities to create economic opportunity for all.'; rivals: 'We encounter vigorous competition in our business from numerous sources.'; demand: 'We expect volume on our Marketplace platforms to trend with general consumer buying patterns.'; the word cyclical is not in that 10-K; no live disruption theme covers an online marketplace on this date: OFFSHORE is scoped to IT services, which eBay does not sell, and CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2024 10-K does not use the word cloud; ECOMMERCE (live from 2015-01-01) is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and eBay is itself an online marketplace (the FY2024 10-K: its users can 'list, sell, buy, and pay for similar items through a variety of competing online, mobile and offline channels'); STREAMING (live from 2015-08-04) is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2024 10-K does not use the word streaming; ENERGY_TRANSITION (live from 2015-12-12) is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2024 10-K does not use the words oil or coal; EV (live from 2020-01-01) is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2024 10-K does not use the words electric vehicle; CRYPTO (live from 2020-10-21) is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2024 10-K does not use the words cryptocurrency, bitcoin or blockchain, and names crypto assets in an accounting note alone ('disclosure requirements for certain crypto assets'); GENAI (live from 2022-11-30) is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', and the FY2024 10-K names generative AI as a tool, and as a new way for shoppers to search that may send it less traffic ('If current and future AI technologies do not send referrals to eBay at the rate of traditional search engines for any reason, the amount of buyer and seller traffic using our platforms could decrease'); GLP1 (live from 2023-08-08) is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', and the FY2024 10-K does not use the words GLP-1 or obesity, so the watch list is empty. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.02x; +26% to EPP floor; model-vs-market gap -0.38; conservative 2yr +17%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 1.02,
+  "ratio_b_fmt": "1.02x",
+  "epp": 51.35,
+  "epp_gap_pct": 26.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.9,
+  "sca": 0.054,
+  "adj_composite": 1.954,
+  "market_composite": 2.33,
+  "adj_gap": -0.38,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 17.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.41,
+    "pe": 11.8,
+    "price": 28.44,
+    "desc": "EPS -21.9%/yr (worst year FY15-FY24 ex-FY16 ex-FY17 ex-FY21 ex-FY22 ex-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.76,
+    "pe": 16.5,
+    "price": 78.54,
+    "desc": "EPS +9.8%/yr (Q1 FY25 guide YoY + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY17 ex-FY21 ex-FY22 ex-FY23 median"
+   },
+   "BULL": {
+    "eps": 4.83,
+    "pe": 20.8,
+    "price": 100.46,
+    "desc": "EPS +10.6%/yr (FY15-FY24 ex-FY16 ex-FY17 ex-FY21 ex-FY22 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.36,
+    "pe": 24.0,
+    "price": 152.64,
+    "desc": "EPS +26.9%/yr (best 2-yr run FY15-FY24 ex-FY16 ex-FY17 ex-FY21 ex-FY22 ex-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 26.1,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 17.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 26.1,
+   "adj_gap": 0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 17.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.64,
+   "epp_gap_pct": 26.1,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 17.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.91,
+   "epp_gap_pct": 26.1,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 17.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 26.1,
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 17.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 26.1,
+   "adj_gap": -0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 17.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 2.4,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 17.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 26.1,
+   "adj_gap": -0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 17.1,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "EBAY (retrospective, 2025-02-28) ◎ ACCUMULATE — Ratio B 1.02x (56.1% downside to Bear $28.44 / +55.2% upside to Bull $100.46) | Adj composite 1.95 vs market 2.33: gap -0.38 [MODESTLY OVERVALUED] | +26% above the EPP floor $51.35 (13x FY25E $3.95) | Conservative 2-yr case: +17.1% total (+8.6%/yr) | At 16.4x FY25E the 15% hurdle price $85.62 sits between the BASE and BULL cases; revenue +0.7% YoY in Q4 FY24, forward revenues -1.4% to +0.2% (Q1 FY25 revenue guide (Q4 FY24 release, 2025-02-26)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EB136",
+   "published": "2025-02-28",
+   "filed": "accepted 2025-02-27 16:06 ET (after the close); public before the open of 2025-02-28",
+   "title": "eBay Inc. 10-K for fiscal 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508825000037/0001065088-25-000037.txt"
+  },
+  {
+   "id": "EB127",
+   "published": "2024-02-29",
+   "filed": "accepted 2024-02-28 16:05 ET (after the close); public before the open of 2024-02-29",
+   "title": "eBay Inc. 10-K for fiscal 2023",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508824000036/0001065088-24-000036.txt"
+  },
+  {
+   "id": "EB120",
+   "published": "2023-02-24",
+   "filed": "accepted 2023-02-23 16:13 ET (after the close); public before the open of 2023-02-24",
+   "title": "eBay Inc. 10-K for fiscal 2022",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508823000006/0001065088-23-000006.txt"
+  },
+  {
+   "id": "EB114",
+   "published": "2022-02-25",
+   "filed": "accepted 2022-02-24 16:21 ET (after the close); public before the open of 2022-02-25",
+   "title": "eBay Inc. 10-K for fiscal 2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508822000006/0001065088-22-000006.txt"
+  },
+  {
+   "id": "EB102",
+   "published": "2021-02-05",
+   "filed": "accepted 2021-02-04 16:15 ET (after the close); public before the open of 2021-02-05",
+   "title": "eBay Inc. 10-K for fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508821000006/0001065088-21-000006.txt"
+  },
+  {
+   "id": "EB91",
+   "published": "2020-02-03",
+   "filed": "accepted 2020-01-31 16:53 ET (after the close); public before the open of 2020-02-03",
+   "title": "eBay Inc. 10-K for fiscal 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508820000006/0001065088-20-000006.txt"
+  },
+  {
+   "id": "EB135",
+   "published": "2025-02-27",
+   "filed": "accepted 2025-02-26 16:06 ET (after the close); public before the open of 2025-02-27",
+   "title": "eBay Q4 FY24 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q4 FY24 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508825000034/0001065088-25-000034.txt"
+  },
+  {
+   "id": "EB132",
+   "published": "2024-10-31",
+   "filed": "accepted 2024-10-30 16:07 ET (after the close); public before the open of 2024-10-31",
+   "title": "eBay Q3 FY24 earnings release (8-K exhibit 99.1)",
+   "supports": "the Q3 FY24 statement of income, balance sheet, operating data and guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508824000196/0001065088-24-000196.txt"
+  },
+  {
+   "id": "EB6",
+   "published": "2004-03-08",
+   "filed": "accepted 2004-03-05 19:41 ET (after the close); public before the open of 2004-03-08",
+   "title": "eBay Inc. 10-K for fiscal 2003",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161804000676/0000891618-04-000676.txt"
+  },
+  {
+   "id": "EB7",
+   "published": "2005-02-28",
+   "filed": "accepted 2005-02-28 06:02 ET (before the open)",
+   "title": "eBay Inc. 10-K for fiscal 2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013405003827/0000950134-05-003827.txt"
+  },
+  {
+   "id": "EB62",
+   "published": "2015-06-30",
+   "filed": "accepted 2015-06-30 08:36 ET (before the open)",
+   "title": "eBay press release of June 26, 2015: the terms of the PayPal distribution (8-K exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312515240245/0001193125-15-240245.txt"
+  },
+  {
+   "id": "EB64",
+   "published": "2015-07-21",
+   "filed": "accepted 2015-07-20 17:24 ET (after the close); public before the open of 2015-07-21",
+   "title": "eBay 8-K of July 20, 2015: the distribution of PayPal completed (item 2.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312515257121/0001193125-15-257121.txt"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-02-28",
+   "title": "Yahoo Finance daily prices, EBAY and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EBAY/history",
+   "supports": "close $64.74 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 ex-FY17 ex-FY21 ex-FY22 ex-FY23 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

@@ -47,6 +47,11 @@ Added for 2018-2021 (facts by retro/generators/ebay/gen_ebay_2018.py; no earlier
   - dividend: the latest declared quarterly rate, four times, from the latest print that states one (dividend_annual), else the vintage;
   - EV and CRYPTO are read on the vintage 10-K's own words and out of scope;
   - the 2021 releases guide one quarter alone, so FY2020's EPS stands (the rule of 2009).
+Added for 2022-2026 (facts by retro/generators/ebay/gen_ebay_2022.py; no earlier model changes):
+  - FY2021, FY2022 and FY2023 are out from their Q4 releases (the one-off test: the stakes and warrants of the businesses sold, marked to market);
+  - a guided loss has no P/E (the LLY 2008, CRM 2012 and CVS 2025 rule): read as no EPS range, so the last year in the history stands;
+  - with no EPS range and the last year out, the last year still in the history stands, however old (the FCX 2015-2017 and GE 2022-2024 rule);
+  - GENAI and GLP1 are read on the vintage 10-K's own words and out of scope (the BKNG and AMZN reading).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. eBay released on Wednesdays after the close, so a print counts from the Thursday and meets the Friday close.
@@ -58,6 +63,7 @@ Usage
   python3 retro/build_ebay.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_ebay.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_ebay.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_ebay.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/EBAY/<AS_OF>
 """
 import argparse
@@ -292,13 +298,21 @@ def build(as_of, facts, raw, spx, engine, out):
     stated = lambda k: next((g for g in reversed(fy_guides) if g.get(k) is not None), None)
     ge, gr, gm = stated("eps_guide"), stated("rev_guide_m"), stated("op_margin_guide_pct")
     gw = None if gr else stated("rev_growth_pct")            # the year's revenue as growth alone (display)
+    gl = ge if ge and sum(ge["eps_guide"]) <= 0 else None    # a guided loss has no P/E: read as no EPS range
+    if gl:
+        ge = None
+    gone = ", ".join(f"FY{y % 100:02d}" for y in range(last_fy + 1, cur_fy))         # the years after the last one in the history, all left out
     if ge:
         eps_now = round(sum(ge["eps_guide"]) / 2, 6)
         assert eps_now > 0, (as_of, "no positive GAAP EPS range: decide the encoding first")
         eps_label = f"{fy_e} EPS, guide midpoint (GAAP ${_eps_rng(ge['eps_guide'])}, {ge['doc']})"
         eps_long = eps_label + (f"; {ge['eps_guide_note']}" if ge.get("eps_guide_note") else "")
+    elif gl or gone:        # a guided loss, or no range and the last year left out: the last year in the history stands
+        assert all(y in h["excluded"] for y in range(last_fy + 1, cur_fy)), (as_of, "a year missing from the history that is not left out by a rule")
+        eps_now = eps_hist[last_fy]
+        eps_long = eps_label = (f"{fy_e}: " + (f"the {fy_now} EPS range is a loss (GAAP ${_eps_rng(gl['eps_guide'])}, {gl['doc']}) and gives no P/E" if gl else f"no {fy_now} EPS range in a filing to date")
+                                + f", so FY{last_fy % 100:02d}'s ${money(eps_now)} stands, the last year in the history" + (f" ({gone} left out)" if gone else ""))
     else:       # no fiscal-year range in a filing: the last full year's EPS stands (the rollover rule)
-        assert last_fy == cur_fy - 1, (as_of, "no EPS range and an excluded last year: decide the encoding first")
         eps_now = eps_hist[last_fy]
         eps_long = eps_label = f"{fy_e}: no {fy_now} EPS range in a filing to date, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     # ── forward revenue growth: the range for the quarter after the latest print, as growth on the same quarter a year before ──
@@ -320,9 +334,11 @@ def build(as_of, facts, raw, spx, engine, out):
     if gr:      # the fiscal-year revenue range: the segment bridge only (display)
         fy_rev_b = sum(gr["rev_guide_m"]) / 2 / 1000
         fy_rev_label = f"{fy_now} revenue guide (${gr['rev_guide_m'][0]:,.0f}-{gr['rev_guide_m'][1]:,.0f}M, {gr['doc']})"
-        year_text = (f"{fy_now} guide ({ge['doc']}): GAAP diluted EPS ${_eps_rng(ge['eps_guide'])} ({'the row' if ' | ' in ge['eps_row'] else 'the words'} '{ge['eps_row']}'; ${_eps_rng(ge['eps_non_gaap'])} non-GAAP, display only)"
-                     + (f"; {ge['eps_guide_note']}" if ge.get("eps_guide_note") else "")
-                     + f"; net revenues ${gr['rev_guide_m'][0]:,.0f}-{gr['rev_guide_m'][1]:,.0f}M ('{gr['rev_quote']}'; {'' if gr['doc'] == ge['doc'] else gr['doc'] + '; '}the segment bridge only)")
+        ey = ge or gl
+        year_text = (f"{fy_now} guide ({ey['doc']}): GAAP diluted EPS ${_eps_rng(ey['eps_guide'])} ({'the row' if ' | ' in ey['eps_row'] else 'the words'} '{ey['eps_row']}'; ${_eps_rng(ey['eps_non_gaap'])} non-GAAP, display only)"
+                     + (f"; a loss gives no P/E, so FY{last_fy % 100:02d}'s EPS stands" if gl else "")
+                     + (f"; {ey['eps_guide_note']}" if ey.get("eps_guide_note") else "")
+                     + f"; net revenues ${gr['rev_guide_m'][0]:,.0f}-{gr['rev_guide_m'][1]:,.0f}M ('{gr['rev_quote']}'; {'' if gr['doc'] == ey['doc'] else gr['doc'] + '; '}the segment bridge only)")
     elif gw:    # after the distribution, before a year's dollar range: growth on the segment that stayed
         base = sum(x[1] for x in groups)
         fy_rev_b = base * (1 + sum(gw["rev_growth_pct"]) / 2 / 100)
@@ -364,8 +380,9 @@ def build(as_of, facts, raw, spx, engine, out):
                                     or (x["until"] not in ("end", "next print") and x["until"] not in {n["id"] for n in pub_n}))]
     guide_text = f"{next_q} outlook: {q_text}; {year_text}{margin_bit}" + "".join(f"; {x['text']}" for x in notices)
     cat3 = (f"(3) The {fy_now} EPS guide — ${_eps_rng(ge['eps_guide'])} GAAP ({ge['doc']})" if ge else
+            f"(3) A {fy_now} EPS range above zero — the latest is a loss, ${_eps_rng(gl['eps_guide'])} GAAP ({gl['doc']})" if gl else
             f"(3) A numeric {fy_now} EPS range — none in a filing to date")
-    guide_ids = [g["source"]] + [x["source"] for x in (ge, gr, gw, gm) if x] + [x["source"] for x in notices]
+    guide_ids = [g["source"]] + [x["source"] for x in (ge or gl, gr, gw, gm) if x] + [x["source"] for x in notices]
 
     dv = next((p for p in reversed(prints) if p.get("dividend_annual") is not None), h)      # the latest declared rate: the latest print that states one, else the vintage
     dividend, dividend_note = dv["dividend_annual"], dv["dividend_note"]
@@ -400,7 +417,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: no disruption theme is live for an online marketplace on AS_OF ──
     live = sorted(k for k, t in TAXO["themes"].items() if t["live_from"] <= as_of)
-    more = [k for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO") if k in live]
+    more = [k for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1") if k in live]
     assert live in (["OFFSHORE"], ["CLOUD", "OFFSHORE"], sorted(["CLOUD", "OFFSHORE"] + more)), (as_of, live, "a theme with no encoding is live: decide its encoding first")
     stage = "none"
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
@@ -478,7 +495,7 @@ PIT_PROFILE = {{
 CURRENT_PRICE   = {close:.2f}   # USD, {exchange} close {as_of}, as traded
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
-PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below{f"; the days before {dist['effective']} are priced as traded, with {dist['name']}" if dist else ""}
+PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below{f"; the days before {dist['effective']} are priced as traded, with {dist['name']}" if dist and window[0] < dist['effective'] else ""}
 PE_NOW_PCTL     = {pe_now_pctl}    # share of those daily P/Es at or below the AS_OF one
 WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF ({len(window)} trading days)
 YEARLY_MIN_PE   = {R(yearly)}   # (calendar year, lowest P/E, date)

@@ -6526,6 +6526,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (2020-04-09), Classifieds (2020-10-02) and eBay Korea (2021-07-14): vintages whose years are the sums of their quarters. The 2021 releases guide one quarter alone, so FY2020's $3.54, then $3.46, stands. Dividend from 2019: four
   times the declared quarter (`dividend_annual` on a print). The Adevinta stake is in the price and in no input. EV and CRYPTO out of scope. CHEAP 113, RICH 64, FAIR 32; the window's days with PayPal still set the level
   (133 classes with the distribution read as a split). README, "EBAY 2018-2021".
+  2022-2026 (259 dates, none refused; `gen_ebay_2022.py`): FY2021, FY2022 and FY2023 are out by the one-off test: the stake in Adevinta and other investments, marked to market, run through continuing income. The GAAP ranges of
+  May to November 2022 are losses: a guided loss has no P/E, so FY2020's $3.46, the last year in the history, stands on 121 dates to October 2024 (no limit in the rules: FCX, GE). From 2023 a year's range comes with the third quarter alone.
+  GENAI and GLP1 out of scope, the 10-Ks' AI words quoted; Depop, the job cuts and GameStop's rejected proposal are text. CHEAP 139 (to August 2024), RICH 107 (every date from May 2025), FAIR 13; last date RICH, AVOID. FY2020 out would move
+  121 classes, PayPal as a split 57. README, "EBAY 2022-2026".
 <!-- EBAY notes end -->
 <!-- BIIB notes start -->
   BIIB (Biogen Idec Inc., the former IDEC Pharmaceuticals; Nasdaq; CIK 875045; staging, 100 weekly dates 2008-02-07 to 2009-12-31, 2008-01-04 to 2008-02-01 refused).

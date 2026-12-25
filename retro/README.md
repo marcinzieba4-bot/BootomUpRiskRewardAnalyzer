@@ -122208,7 +122208,7 @@ The hindsight results, with the section across all years, are in `staging/retros
 
 <!-- end of PNC -->
 
-## EBAY (eBay Inc.): the hundred-and-ninety-first ticker, in staging, 2008-2021
+## EBAY (eBay Inc.): the hundred-and-ninety-first ticker, in staging, 2008-2026
 
 The EBAY series is built apart from every other ticker and shares only the machinery: its own fact sheet (`retro/facts/EBAY.json`, written by
 `retro/generators/ebay/gen_ebay.py` from the filings' converted rows), builder (`retro/build_ebay.py`, the INTU builder with a calendar year) and engine
@@ -122726,6 +122726,132 @@ Judgement calls that could carry hindsight. The session knew that eBay's shares 
 For the next range (2022-2026): start with the Q4 FY21 release and the FY2021 10-K. Test FY2021: the Adevinta stake, the warrant and the investments all run through continuing income. With FY2021 the ten years are 2012-2021 (the last year with PayPal in its EPS is
 already gone), and FY2014, FY2016 and FY2017 are out. If the 2022 releases give no yearly range and FY2021 is excluded, the builder refuses ("no EPS range and an excluded last year"): decide the encoding first. It also refuses a theme after CRYPTO (GENAI is live from
 2022-11-30, GLP1 from 2023-08-08), events, a name change, and a second distribution or Yahoo factor. A print's `dividend_annual` carries the declared rate. Append with a fifth generator that checks this sheet's hash.
+
+The hindsight results are in `staging/retrospective/EBAY/FINDINGS.md`: hypotheses, never inputs.
+
+### EBAY 2022-2026: three years out for the stakes marked to market, a guided loss, FY2020's EPS standing to October 2024, Depop, GameStop rejected
+
+259 weekly dates, 2022-01-07 to 2026-12-18, none refused; 990 in all, with no gate file. The method is still r2 and all 731 earlier models rebuild byte for byte.
+`retro/generators/ebay/gen_ebay_2022.py` takes the 2008-2021 sheet out of the committed one, checks its SHA-256, and appends `EB113`-`EB147`. No fact, outcome or finding of another ticker,
+PYPL's included, and no 2026 analysis was opened. Other tickers' sections were read for encodings alone. Decided on 2026-12-25, before any 2022-2026 class was seen or any EBAY outcome read.
+
+```bash
+python3 retro/tools/edgar.py index 1065088 DIR
+python3 retro/tools/edgar.py fetch 1065088 DIR --from 2022-01-01 --to 2026-12-18 --forms 8-K 8-K/A 10-K 10-K/A 10-Q 10-Q/A
+python3 -I retro/generators/ebay/gen_ebay_2022.py DIR          # appends to the sheet, writes DIR/checklist_ebay_2022.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_ebay_2022.json   # 1079/1079
+python3 retro/build_ebay.py --weekly 2022-01-03 2026-12-18    # 259 dates
+python3 retro/generators/ebay/controls_ebay.py --from 2022-01-01 --to 2026-12-31 --start 2022-01-03 --end 2026-12-18 --part 1/3    # 103 controls
+python3 retro/generators/ebay/sens_ebay_2022.py SCRATCH --part 1/4
+for c in 2022-01-03 2022-02-24 2022-02-25 2022-05-05 2022-08-04 2022-11-03 2022-11-30 2023-02-08 2023-02-23 2023-02-24 2023-04-27 2023-07-27 2023-08-08 2023-11-08 2023-11-21 \
+         2024-01-24 2024-02-28 2024-02-29 2024-05-02 2024-05-13 2024-05-29 2024-08-01 2024-10-31 2024-11-26 2024-12-17 2025-02-27 2025-02-28 2025-05-01 \
+         2025-07-31 2025-10-30 2026-02-19 2026-02-20 2026-04-30 2026-05-06 2026-05-12 2026-08-06 2026-10-22 2026-10-29 2026-12-19; do python3 retro/tools/firewall.py $c EBAY; done
+```
+
+**Read:** the twenty releases of Q4 FY21 to Q3 FY26 (statements, revenue and operating tables, outlook, reconciliations); the statements of income and cash flow and the opening, competition, demand, dividend, buyback, cost-of-revenue
+and AI passages of the FY2021-FY2025 10-Ks; the item text of the other 8-Ks with items 1.01, 2.01, 2.05, 7.01 or 8.01, with the exhibits quoted. **Not read:** the 10-Qs (but for the note on the software standard in two of 2026), the 10-K/As (each adds the
+accounts of Adevinta; their opening words only), the pro forma statements of 2024-06-04, the offer documents, proxies, slide decks and calls.
+
+- **FY2021, FY2022 and FY2023 are out, each from its own Q4 release** (the AAPL FY2002 test and its mirror). The stakes taken for Classifieds, eBay Korea and the payments contract are marked to market through continuing income:
+
+  | Year | GAAP EPS, income | Listed one-off items, net | Of it the stake in Adevinta | Income without them | |
+  |---|---|---|---|---|---|
+  | 2021 | $0.38, $252M | $2,328M of charges | $3,070M loss | $2,580M | out: under half |
+  | 2022 | $(2.28), $(1,274)M | $3,854M of charges | $2,691M loss | $2,580M | out: a loss after charges that exceed it |
+  | 2023 | $5.21, $2,775M | $1,623M of benefits | $1,782M gain | $1,152M | out: the mirror test |
+  | 2024 | $3.95, $1,981M | $11M of charges | $156M loss | $1,992M | kept |
+  | 2025 | $4.26, $1,996M | $112M of charges | - | $2,108M | kept |
+
+  The items are every line of the releases' two reconciliations but stock compensation, amortization and tax. The stake alone gives the same verdict in 2021, 2022 and 2023. The company's non-GAAP EPS ($4.02, $4.11, $4.24) also leaves out stock compensation, so
+  FY2022 is no year of loss on the company's own figure, and none of the three is used. FY2019 ($1.68 in the FY2021 10-K) and FY2020 are tested again on that 10-K's figures and stay.
+- **A guided loss has no P/E** (the LLY 2008, CRM 2012, HPQ 2012 and CVS 2025 rule). From May 2022 the year's GAAP range is $(0.25)-(0.05), then $(1.98)-(1.83), then $(2.74)-(2.68). It is read as no EPS range, so the last year in the history stands.
+- **So FY2020's $3.46 is the current EPS on 121 of the 259 dates:** 7 before the Q4 FY21 release, 42 through the guided losses of 2022, 37 in 2023 and 35 in 2024. The rules set no limit on how long the last usable year stands (the FCX 2015-2017 and GE 2022-2024 rule). The builder used to refuse such a date
+  because no encoding had been chosen; with this one no date is refused. The share count fell from 718M to 501M meanwhile, which the figure does not show.
+- **Current-FY EPS otherwise:** the GAAP range's midpoint. 2022: $3.25 (February to April). From 2023 a year's range comes with the third quarter alone: $4.555 (2023), $3.545 (2024), $4.115 (2025), $4.285 (2026). FY2024's $3.95 and FY2025's $4.26 stand from February to October of the year after.
+- **The range of November 2023 holds the Adevinta gains** ($1,331M before tax in nine months) and is used as published, the section's rule since October 2007 (0 classes with $3.46 instead).
+- **Usable years, of ten:** 6, 5 from 2023-02-24, 4 from 2024-02-29, 5 from 2025-02-28 (2015, 2018-2020, 2024; then 2018-2020, 2024, 2025). Growth is measured between years in the history only. BEAR is 2019 against 2018, -21.9%.
+- **Vintages: the five 10-Ks,** each on its day of publication (all filed after the close). They print three years; a year they no longer print keeps its last filing. So FY2018 stays with eBay Korea ($2.15, $8,650M), and FY2012, FY2013 and FY2015 with StubHub and Classifieds too, until they leave.
+- **The software cost standard of 2026** (ASU 2025-06, adopted on 2026-01-01 for every period): the 2026 releases restate each year-ago quarter (Q1 FY25's income is $501M, $505M before), and the signals take them as printed. No filing in the range gives a year again, so FY2025's $4.26 stands. The 2026 ranges are on the new standard.
+- **Forward growth: the next quarter's dollar range against the year-ago quarter,** as before. The ranges of August and October 2026 hold Depop (bought on 2026-07-30), the year-ago quarters do not. With the company's currency-neutral growth instead: 1 class.
+- **Volume** is on the definition of December 2021 in both years of every release. Revenue by type ends with the Q3 FY22 release.
+- **Dividend: four times the latest declared quarter:** $0.88 (2022), $1.00, $1.08, $1.16, $1.24 (2026).
+- **The tax rate of the display check** is the company's non-GAAP rate for the three years left out, whose own provision follows the items.
+- **Text only:** the cuts of about 500, 1,000 and 9% of jobs (2023-02-08, 2024-01-24, 2026-10-22; the last two also say that the quarter will beat or meet the top of its range, without a figure), the offer for Adevinta, its amendment, the sale and the later sale of part of the new shares, $3.0 billion more for
+  buybacks (2024-12-17), Depop's agreement and closing, and **GameStop's unsolicited proposal** (2026-05-06) and its rejection (2026-05-12). A non-binding proposal that the board rejects is no agreed deal, so the kind stays DURABLE.
+  The stake in Adevinta ($5.4 billion at the end of 2021, $4.5 billion at the end of 2023) is in the price and in no input, as before.
+- **Themes, all out of scope,** each read on the 10-K in force: GENAI (live 2022-11-30) and GLP1 (2023-08-08) join. **GENAI's registered scope names no marketplace** (the AMZN, BKNG, WMT and COST reading). eBay's words harden, and the models quote them: a tool (FY2021-FY2023), then a new way to search that may send it
+  less traffic (FY2024), then rivals: "AI-powered tools (such as agents and chatbots)" (FY2025). CLOUD: eBay's own computing (FY2025). None of the 10-Ks says "cyclical" (asserted): DURABLE, risk 2, empty watch list.
+- **Gross margin trigger:** each 10-K's first reason for the higher cost of revenue: payment processing (FY2021, FY2022), international shipping (FY2023), promoted listings and indirect taxes (FY2024), shipping (FY2025).
+- **Release timing:** all twenty after the close. **Adds nothing:** note offerings, the credit agreement, officers, directors, by-laws, votes, the correction of 2025-10-31 (a slip of the tongue on volume).
+- **Prices:** no split and no factor in the range. The 10-Ks print no price table, so nothing new to compare. **Anachronism list:** no term added.
+- **A comment dropped:** the P/E window's note on days priced with PayPal ends when the window no longer holds one (from 2025-07-18).
+
+Checks (before any outcome):
+- **`retro_tool run` passes on all 259 dates,** without a warning. **Generator:** 1,079 of 1,079 strings; `--check` byte for byte. **Leak scan** (`--show 9999`): 1 hit in 128,827 pairs, read: a 52-week low of $72.33. Positive control 259 of 259. `forward_refs.py`: 0.
+  `selftext.py`: 54 misses in 1,074 tokens, read: sums of printed figures, figures of the earlier downloads, "Classifieds" and the theme's own name.
+- **Controls:** 103, none changes an earlier date; 98 change dates from publication on, 5 are inert (each Q4 release's full-year revenue, replaced by the 10-K before the first weekly date).
+- **Found by eye and fixed before the first commit:** a notice of February 2026 that spoke of ranges "to April", and the PayPal comment above.
+- **Firewall** (after the build and this section were committed, before any outcome): 0 files changed and no planted text at all 39 cutoffs above (731 to 990 dates each), on the first run, one cutoff at a time in each of four
+  checkout copies, the price cache unchanged. Its EBAY block now also plants later GENAI and GLP1 readings. Positive controls in memory: a print and guide planted at 2023-09-06 reach 2023-09-08 and leave 2023-09-01 byte-identical; the same pair
+  citing a later source stops the builder.
+
+| Dates | Latest print | EPS | Price | P/E (percentile) | Median | EPP floor | BASE a year | Classes |
+|---|---|---|---|---|---|---|---|---|
+| 2022-01-07 to 02-18 (7) | Q3 FY21 | $3.46 | $55-66 | 16.0-19.2x (20-41) | 21x | 16x, 15x | +11.6% | CHEAP 7 |
+| 2022-02-25 to 04-29 (10) | Q4 FY21 | $3.25 | $50-58 | 15.4-17.8x (18-35) | 21-22x | 16x, 15x | +0.9% | CHEAP 10 |
+| 2022-05-06 to 07-29 (13) | Q1 FY22 | $3.46 | $42-49 | 12.2-14.1x (6-15) | 20-21x | 15x | -3.1% | CHEAP 13 |
+| 2022-08-05 to 10-28 (13) | Q2 FY22 | $3.46 | $37-49 | 10.6-14.3x (4-17) | 18-20x | 15x | +1.1% | CHEAP 13 |
+| 2022-11-04 to 2023-02-17 (16) | Q3 FY22 | $3.46 | $40-51 | 11.6-14.6x (8-26) | 18x | 15x, 12x | +2.0% | CHEAP 16 |
+| 2023-02-24 to 04-21 (9) | Q4 FY22 | $3.46 | $42-46 | 12.2-13.3x (7-11) | 18-19x | 13x | +9.9% | CHEAP 9 |
+| 2023-04-28 to 07-21 (13) | Q1 FY23 | $3.46 | $43-48 | 12.5-14.0x (10-23) | 18x | 13x | +13.4% | CHEAP 13 |
+| 2023-07-28 to 11-03 (15) | Q2 FY23 | $3.46 | $38-45 | 11.0-13.0x (6-17) | 17-18x | 13x | +14.6% | CHEAP 15 |
+| 2023-11-09 to 2024-02-23 (16) | Q3 FY23 | $4.555 | $40-44 | 8.8-9.7x (2-15) | 16-17x | 13x, 10x | +9.6% | CHEAP 16 |
+| 2024-02-29 to 04-26 (9) | Q4 FY23 | $3.46 | $47-53 | 13.7-15.3x (18-30) | 18x | 12x | +10.3% | CHEAP 9 |
+| 2024-05-03 to 07-26 (13) | Q1 FY24 | $3.46 | $50-54 | 14.3-15.7x (22-37) | 17-18x | 12x | +8.9% | CHEAP 13 |
+| 2024-08-02 to 10-25 (13) | Q2 FY24 | $3.46 | $56-66 | 16.0-19.2x (42-66) | 17x | 12x | +11.1% | CHEAP 3, RICH 10 |
+| 2024-11-01 to 2025-02-21 (17) | Q3 FY24 | $3.545 | $58-70 | 16.4-19.7x (44-71) | 17-18x | 13x, 12x | +9.9% | CHEAP 2, FAIR 8, RICH 7 |
+| 2025-02-28 to 04-25 (9) | Q4 FY24 | $3.95 | $62-71 | 15.8-17.9x (40-64) | 16x | 13x | +9.8% | FAIR 5, RICH 4 |
+| 2025-05-02 to 07-25 (13) | Q1 FY25 | $3.95 | $69-81 | 17.4-20.6x (60-81) | 16x | 13x | +12.4% | RICH 13 |
+| 2025-08-01 to 10-24 (13) | Q2 FY25 | $3.95 | $89-101 | 22.4-25.5x (87-100) | 16-17x | 13x | +15.8% | RICH 13 |
+| 2025-10-31 to 2026-02-13 (16) | Q3 FY25 | $4.115 | $81-94 | 19.6-22.7x (71-91) | 16x | 13x | +21.3% | RICH 16 |
+| 2026-02-20 to 04-24 (10) | Q4 FY25 | $4.26 | $88-105 | 20.7-24.6x (75-100) | 16x | 13x | +27.5% | RICH 10 |
+| 2026-05-01 to 07-31 (14) | Q1 FY26 | $4.26 | $104-117 | 24.4-27.5x (98-100) | 16-17x | 13x | +20.3% | RICH 14 |
+| 2026-08-07 to 10-23 (12) | Q2 FY26 | $4.26 | $103-121 | 24.2-28.5x (93-100) | 17x | 13x | +20.2% | RICH 12 |
+| 2026-10-30 to 12-18 (8) | Q3 FY26 | $4.285 | $101-122 | 23.6-28.5x (85-100) | 17-18x | 13x | +18.9% | RICH 8 |
+
+BASE is that of the first date of each row.
+
+- **CHEAP 139, RICH 107, FAIR 13; BUY 138, AVOID 62, WATCHLIST 33, ACCUMULATE 26.** One long CHEAP run to August 2024, a mixed half-year, then RICH on every date from 2025-05-02. On the last date, 2026-12-18: **RICH, AVOID** at 23.6x $4.285, the 85th percentile.
+- **The first run rests on an old EPS.** To October 2024 the price is read against 2020's $3.46, a year with $967M of net one-off gains of its own, and against a window that still holds days of 2012-2015 priced with PayPal. As those days leave, the 75th percentile falls from 33x to 20x by April 2025.
+- **BASE of +12% to +28% a year from May 2025** is one quarter's range carried forward plus a net buyback of about 10% a year. The RICH label holds against it, because BEAR (22% a year down, the change from 2018 to 2019) sits far below the price.
+
+How far each call moves the classes (259 dates rebuilt with one encoding changed; no outcome consulted):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| **FY2021 kept at $0.38** (it then stands for 2022, and multiples pass 100x) | 150 (CHEAP to RICH 104, RICH to FAIR 31, four other ways 15) | 140 |
+| **FY2020 out too** (FY2019's $1.68 stands) | 121 (CHEAP to RICH 111) | 148 |
+| a three-year P/E window; a five-year one | 108 (CHEAP to RICH 84, FAIR to RICH 13, CHEAP to FAIR 11); 51 | 156; 77 |
+| every data signal at its XBULL value / at BEAR | 62 / 53 | 0 / 0 |
+| **the distribution of PayPal read as a split** (Yahoo's factor kept); one footing for the days before it | 57 each (CHEAP to RICH 36, FAIR to RICH 12, CHEAP to FAIR 9) | 73 each |
+| **non-GAAP EPS from FY2011 with the non-GAAP ranges** | 52, both ways | 87 |
+| the P/E window from the distribution on | 40 | 52 |
+| **FY2021, FY2022 and FY2023 at derived figures** ($3.89, $4.59, $2.16) | 38 (CHEAP to RICH 26, FAIR to RICH 11, CHEAP to FAIR 1) | 83 |
+| FY2023 kept at $5.21 | 25, both ways | 55 |
+| history and window from FY2018 | 18 | 22 |
+| no net buyback; BASE on the latest quarter's growth | 13; 4 | 22; 7 |
+| four times the guided quarter's EPS wherever no yearly range above zero is in force | 8 | 18 |
+| currency-neutral growth guides | 1 | 5 |
+| the guided losses dropped (February 2022's $3.15-3.35 stands); the November 2023 range unused | 0 each | 0 each |
+
+Judgement calls that could carry hindsight. The session knew that eBay's shares fell in 2022, moved sideways to early 2024 and more than doubled by 2026:
+- **FY2020's $3.46 standing for most of 2022-2024** instead of a refusal: the precedents decide it, and other stand-ins for the current year move few classes (8 with four times the quarter, 0 with the last range above zero), but the year itself matters (121 with FY2020 out);
+- the three years left out rather than derived (38);
+- **the distribution of PayPal as a distribution** (57), kept from the ranges before, and GAAP rather than non-GAAP figures (52);
+- GENAI out of scope although the FY2025 10-K names AI tools as rivals (the label only);
+- the GameStop proposal as text, not a special situation (the label only).
+
+This is the last range: it ends with the last complete week. To go on, start with the Q4 FY26 release and the FY2026 10-K, which should give 2024 and 2025 again on the software standard of 2026. The builder refuses a theme after GLP1, events, a name change, and a second distribution or Yahoo factor.
 
 The hindsight results are in `staging/retrospective/EBAY/FINDINGS.md`: hypotheses, never inputs.
 
