@@ -125295,9 +125295,137 @@ The hindsight results are in `staging/retrospective/TRV/FINDINGS.md`: hypotheses
 
 <!-- end of STT -->
 
-## TJX (The TJX Companies, Inc.): the two-hundred-and-second ticker, in staging
+## TJX (The TJX Companies, Inc.): the two-hundred-and-second ticker, in staging, 2008-2009
 
-<!-- TJX section: in progress -->
+The TJX series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/TJX.json`), generator (`retro/generators/tjx/gen_tjx.py`), builder
+(`retro/build_tjx.py`, HD's with TJX's calendar) and engine (`retro/templates/tjx_engine.py.tmpl`, the LOW signal layout). The method is still r2. No fact, parameter, outcome or
+finding of another ticker enters a TJX model, and neither does any 2026 analysis in the repository. Output: `staging/retrospective/TJX/`.
+
+```bash
+python3 -I retro/generators/tjx/gen_tjx.py --filings <dir> --check          # the docstring lists the downloads
+python3 retro/build_tjx.py --weekly 2008-01-01 2009-12-31                   # 105 dates, 2008-01-04 .. 2009-12-31, none refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TJX/20*/ --no-index
+python3 retro/generators/tjx/controls_tjx.py                                # one altered value per dated fact
+python3 retro/generators/tjx/sens_tjx.py <scratch>                          # how far each call moves the classes
+for c in 2008-02-20 2008-03-26 2008-05-13 2008-08-12 2008-11-12 2009-01-01 2009-02-25 2009-04-01 2009-05-19 2009-08-18 2009-11-17 2010-01-01; do python3 retro/tools/firewall.py $c TJX; done
+```
+
+Read: the 10-Ks of fiscal 1998 to 2009 (exhibit 13 to fiscal 2003) and the 8-Ks and 10-Qs of June 2006 to December 2009 (screened by item and exhibit; the earnings releases read). No filing
+accepted after 2009-12-31 was opened. `www.sec.gov` served every document to the generic client name. Figures come from labelled rows by script; 463 strings pass `verbatim.py`. Decided on
+2026-12-25, before any TJX outcome was computed:
+
+- **Fiscal calendar.** The year ends "on the last Saturday in January" (the 10-Ks of the three vintages) and carries the year it ends in: fiscal 2008 ended 2008-01-26. It is not the Saturday nearest
+  31 January: fiscal 2003 ended 2003-01-25. Fiscal 1998, 2004 and 2009 had 53 weeks. Days past the year end keep the old year's EPS until the Q4 release (the ACN rollover rule).
+- **Prices and splits.** The twelve 10-Ks print quarterly highs and lows for fiscal 1997-2009. Yahoo, brought to each filing's share basis, matches 92 of the 96 quarter readings within two cents. The
+  other four are two quarters, each printed twice: Q3 of fiscal 2006 (Yahoo's high 37 cents above) and Q3 of fiscal 2007 (its low 10 cents below). Fiscal 1998 comes from the fiscal 2002 10-K, filed
+  before the two-for-one split of May 2002, so the generator halves its EPS and doubles its shares. No split record is needed. Models say "as traded" and no more.
+- **Release timing.** Nine of the ten earnings 8-Ks were accepted between 09:19 and 10:00 ET, the Q3 FY09 one at 06:21. The weekly rule takes the next day in any case. The Q3 FY09
+  release is dated November 11, 2008, but its 8-K came on November 12: the filing date counts. The 10-Ks count from 2007-03-29, 2008-03-26 and 2009-04-01.
+- **EPS from continuing operations, without one-offs where the company gives the figure:**
+
+  | Fiscal year | Used | Reported | Left out |
+  |---|---|---|---|
+  | 2005 | $1.25 | $1.21 | the lease accounting charge |
+  | 2006 | $1.29 | $1.41 | two tax benefits, executive resignations, e-commerce exit, hurricanes |
+  | 2008 | $1.91, then $1.93 | $1.66, then $1.68 | the computer intrusion charge |
+  | 2009 | $2.01 | $2.08 | the intrusion reserve's release, tax-related adjustments |
+
+  - From the FY2009 10-K, 2005 and 2006 stand at the reported $1.23 and $1.45: that filing takes Bob's Stores out, and the company's adjusted figures for the two years include it (the TGT rule).
+  - The company also gives $1.97 for 2009 and $1.92 for 2008. Those remove currency effects and the 53rd week, which are no one-offs, so they are not used.
+  - No year is excluded.
+- **History: each year from the latest 10-K that reports it.** Two seams stay as published. From 2002 the figures include stock option expense; 2001 and earlier do not. That makes 2002's $0.91 lower than
+  2001's $0.93 and **sets BEAR (-2.2%/yr) on every date**. Without it BEAR would be flat. The other seam is Bob's Stores (net sales $310M in fiscal 2008), sold on 2008-08-19: it leaves the history
+  from 2005 with the FY2009 10-K. The Q4 FY09 release already restates fiscal 2008 (`restates`, the PFE and HD encoding).
+- **Guides are EPS ranges, used as printed:**
+
+  | Fiscal year | From | EPS | Basis |
+  |---|---|---|---|
+  | 2008 | 2007-11-13 | $1.86-1.88 | without the intrusion charges ($1.58-1.60 with them) |
+  | 2009 | 2008-02-20, maintained 2008-05-13 | $2.20-2.25 | includes $0.09 from the 53rd week |
+  | 2009 | 2008-08-12 | $2.26-2.31 | the same |
+  | 2009 | 2008-11-12 | $2.07-2.11 | reported; the adjusted $2.11-2.15 removes currency effects |
+  | 2010 | 2009-02-25 | none | "will not provide specific sales and earnings guidance": fiscal 2009's $2.01 stands |
+  | 2010 | 2009-08-18 | $2.26-2.38 | |
+  | 2010 | 2009-11-17 | $2.55-2.61 | |
+
+  - The next quarter's EPS range is text.
+  - **Total sales are never guided,** only comparable store sales. These are words here (the TGT rule), so BASE and the growth factor take the latest quarter's net sales growth.
+  - No margin guide in numbers, so no margin step.
+- **Known gap.** The Q4 FY09 release mentions a "previous estimate of $.50 to $.51" for that quarter's adjusted EPS. No filing read carries it, so the company must have given it after November 2008
+  in a release it did not file. Neither it nor the monthly sales releases (none is filed) are used, so $2.09 stands to 2009-02-20.
+- **Margins.** The gross margin is after buying and occupancy costs. The operating margin is pre-tax income plus net interest, without the computer intrusion provision (its own line) and, in Q2 FY09, without the $16
+  million Bob's Stores impairment, which the release's adjusted margin also leaves out. The $5 million after-tax impairment of Q4 FY08 stays in: the company's adjusted figures keep it.
+- **The extra week.** Q4 FY09 has 14 weeks and no filing gives 13-week sales, so its growth stays as reported (-0.2%). Its comparable store sales are on 13 weeks.
+- **Comparable store sales are the headline figures.** They include currency effects to Q3 FY09 (-1%; +1% without) and are in constant currency from Q4 FY09.
+- **Inventory growth is not reported (n/r) from Q3 FY09 to Q2 FY10:** the year-ago balance includes Bob's Stores and no filing gives it without (the HD rule). The signal then scores BASE. At the sale the
+  chain held $56 million of inventory, about 2% of the total.
+- **Divisions** are display only. Bob's Stores stays in the fiscal 2008 split until the FY2009 10-K, and the segment names follow each filing (Winners and T.K. Maxx become Canada and Europe).
+- **Dividends:** $0.09 a quarter, $0.11 from the Q1 FY09 release, $0.12 from the Q1 FY10 release.
+- **Thresholds by rule T** over fiscal 1998-2007, each change from the latest 10-K published by 2008-01-04 that reports both years:
+
+  | Signal | Fiscal 1998-2007 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | comparable store sales | 6, 5, 5, 2, 3, 3, 1, 5, 2, 4 % | -1 / 1 / 4 / 6 % |
+  | gross margin change | 89.3, 187.9, 13.9, -23.5, -81.1, 7.0, 17.2, -43.6, -33.4, 63.2 bp | -170 / -80 / 10 / 190 bp |
+  | net sales growth | 8.9, 9.0, 10.7, 8.9, 11.8, 11.9, 9.6, 13.6, 7.4, 9.1 % | 5 / 7 / 9 / 14 % |
+  | inventory less sales | 3.4, -9.3, -7.0, 9.3, -11.5, -4.6, 14.6, 7.5, -6.8, 0.1 pp | 31 / 15 / -2 / -12 pp |
+  | operating margin change | 109.7, 174.9, 91.5, -52.4, -86.7, -36.3, 18.2, -59.8, -53.5, 74.8 bp | -160 / -90 / -10 / 170 bp |
+
+  Growth in 1998 and 1999 is the company's 52-week figure, 2004 and 2005 leave out the extra week's "approximately $200 million", and the margins of 2005 and 2006 leave out the $30.7M lease charge. The median
+  operating margin change is negative, so an unchanged margin already scores BULL.
+- **Durability: DURABLE, risk 2** (the LOW, TGT and HD precedent), on the 10-Ks' own words. No theme in `taxonomy_eras.json` is live for an off-price retailer before 2015, so the watch list is empty and the builder
+  refuses events.
+- **Adds nothing:** the executives' trading plans, director, officer and bylaw 8-Ks, the note offerings of April and July 2009, the card-network settlement agreements of 2007 and 2008.
+- **Anachronism list:** five names (Sierra Trading Post, tkmaxx.com, TJX International, Brands for Less, Grupo Axo), each dated by EDGAR full-text search under TJX's CIK. All built models of every ticker in the
+  repository were searched for them (175,971 distinct model files, fetched first): none holds any.
+
+**Checks.** `run` passes on 105 of 105 dates; its warnings are the company's own fiscal-year labels ("planned in fiscal 2009"). `leak_scan --show 9999`: 0 hits. `forward_refs`: 8, all the current fiscal year's label in the
+release's own plan for share repurchases. `selftext`: 3 misses, all sums computed here (pre-tax income plus net interest). Controls: 47 altered facts, none changes an earlier date, 44 change the first weekly date on or
+after publication; the three inert ones are the August 2007 guide, superseded before 2008. Firewall: 0 files changed at all twelve cutoffs above, with the planted facts, prices and vintage on disk.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP on 86 dates, FAIR on 6, RICH on 13.** Every date to 2009-03-27 is CHEAP and BUY. RICH shows from 2009-04-09 to 2009-05-15, from 2009-07-17 to 2009-08-14, on 2009-10-23 and on 2009-11-13. Tiers: BUY 89, ACCUMULATE 9,
+  WATCHLIST 7.
+- **The RICH dates of July and August 2009 rest on missing guidance.** With no fiscal 2010 range, $2.01 stands for six months while the price rises from $22 to $36. The August release brings a range ($2.32 at its
+  midpoint) and better signals, and the class turns from RICH to CHEAP in one step. November's release ($2.58) does it again.
+- **The multiple** runs from 9.3x (2009-01-30) to 18.0x (2009-07-31), the 2nd to 72nd percentile of its own range. The EPP floor is 13x on every date; the price is below it on 24, every date from 2008-10-10 to 2009-03-20.
+- **BASE growth** is +10.2%/yr, +11.8%, +10.3% and +11.2% to November 2008, then +6.3%, +3.9%, +5.3%, +8.3% and +14.3%. Buyback adds about 4 points: it is the larger half of BASE from November 2008 to August 2009.
+- **All robustness variants agree on 69 of 105 dates.** From 2009-04-03 only 10 of 40 do.
+
+How far each call moves the classes (105 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| every data signal at its BEAR value | 43 (37 CHEAP to RICH or FAIR) | 0 |
+| every data signal at its XBULL value | 19 (13 to CHEAP) | 0 |
+| a five-year P/E window | 16 (15 to RICH) | 12 |
+| reported EPS throughout, the one-offs in | 10 | 9 |
+| EPP floor at the 10th-percentile P/E | 9 | 0 |
+| fiscal 2009 without the 53rd week's nine cents | 6 | 7 |
+| no seam at 2002, BEAR flat | 4 (FAIR to CHEAP) | 5 |
+| fiscal 2005 and 2006 at the older $1.25 and $1.29 from the FY2009 10-K too | 4 | 2 |
+| inventory growth as the releases show it | 4 | 0 |
+| the comparable store sales outlook as forward growth | 2 (FAIR to RICH) | 0 |
+| fiscal 2005 and 2006 at reported EPS before that | 1 | 0 |
+| fiscal 2008 not restated by the Q4 FY09 release | 0 | 0 |
+| fiscal 2009 on the adjusted $2.11-2.15 | 0 | 0 |
+| Q3 FY09 comparable store sales without currency | 0 | 0 |
+| operating margins with the intrusion provision in | 0 | 0 |
+
+No single encoding choice made for TJX moves more than 10 classes. The frozen ten-year window and the signals carry more.
+
+Judgement calls that could carry hindsight:
+- the signal set and rule T, chosen by a builder who knows how off-price retail fared in the recession;
+- leaving out the computer intrusion provision as a one-off in 2008 and its release in 2009 (the company's own figures);
+- the reported $2.07-2.11 for fiscal 2009, and $2.01 kept through August 2009 when the company gave no range;
+- the 2002 seam, which sets BEAR, and reported EPS for 2005 and 2006 after the recast;
+- four quarters of inventory growth read as not reported;
+- DURABLE rather than CYCLICAL (the class label only).
+
+**For the next range (2010-2013).** Start at the Q4 FY10 release and the FY2010 10-K. With it the ten years start at fiscal 2001 and the 2002 seam stays in. Check first whether the year-end rule is still the last Saturday in
+January (`fiscal_year_end` in the builder), whether the Q4 release restates fiscal 2009, and whether adjusted figures again mix one-offs with currency effects. The Q4 FY10 quarter has 13 weeks against 14. Append
+prints, guides, dividends and vintages in a second generator that loads this sheet. A change of the share basis needs a `splits` record. The builder has no encoding yet for events; `withdrawn` and the margin guide
+are carried over from HD, unused.
 
 <!-- end of TJX -->
 
