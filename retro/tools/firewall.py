@@ -1606,6 +1606,14 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <DIS plant>
          # </DIS plant>
          # <AIG plant>
+         "AIG": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
+                     seq_pct=-60.0, npe_pct=-60.0, npw_pct=-60.0, gi_npe_pct=-60.0, cr=199.0, cr_bp=9999.0, nii_pct=-60.0, bvps_pct=-60.0,
+                     bvps_now=0.01, pretax_margin=-50.0, pretax_margin_bp=-9999.0, eps_q=0.01, eps_q_prior=9.99, op_eps_q=0.01,
+                     op_eps_q_prior=9.99, diluted_shares_m=1.0, sales_note="PLANTED", npe_note="PLANTED", eps_note="PLANTED",
+                     shares_note="PLANTED", next_print="PLANTED", note="PLANTED", extra_sources=["PLANTED"],
+                     raw=dict(revenue_m=1, revenue_prior_m=99, revenue_prev_q_m=99, npe_m=1, npe_prior_m=99, nii_m=1, nii_prior_m=99,
+                              cr=199.0, cr_prior=1.0, bvps=0.01, bvps_prior=99.0, pretax_m=-99, pretax_prior_m=99, gi_npw_m=1,
+                              gi_npw_prior_m=99, gi_npe_m=1, gi_npe_prior_m=99)),
          # </AIG plant>
          # <HPQ plant>
          # </HPQ plant>
@@ -10083,6 +10091,32 @@ try:
     # <DIS firewall block>
     # </DIS firewall block>
     # <AIG firewall block>
+    if TICKER == "AIG":    # (the PGR block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print)
+                           # before CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later dividend rate, a later
+                           # capital transaction, a later split, and a later vintage excluding a year with planted texts, figures, share
+                           # counts and their publication dates, groups and kind (AIG 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max(int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]) + 1
+        fa = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+              "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED", "pretax_margin": -99.0,
+              "pretax_margin_note": "PLANTED", "combined_ratio": 199.0, "sales_growth": -99.0, "npe_growth": -99.0, "tax_rate": 0.99,
+              "tax_note": "PLANTED", "book_value_ps": 0.01}
+        last["fy_actual"] = fa
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", fy=2098, q=4, published=later)
+        q4["fy_actual"] = {**fa, "fy": 2098, "fy_label": "FY98", "eps_normalized": None, "excluded_note": "PLANTED"}
+        f["prints"].append(q4)
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
+        f["capital"].append({"published": later, "source": last["source"], "text": "PLANTED"})
+        f["splits"].append({"effective": later, "published": later, "ratio": 7.0, "source": last["source"], "note": "PLANTED"})
+        v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
+        v["diluted_shares_m"] = {y: 1.0 for y in v["diluted_shares_m"]}
+        v["shares_published"] = {y: "1990-01-02" for y in v["shares_published"]}
+        v.update(normalization="PLANTED", business_line="PLANTED", why="PLANTED", prev_fy_op_margin=-99.0,
+                 prev_fy_op_margin_note="PLANTED", prev_fy_pretax_margin=-99.0, prev_fy_pretax_margin_note="PLANTED",
+                 prev_fy_combined_ratio=199.0, prev_fy_sales_growth=-99.0, prev_fy_npe_growth=-99.0, tax_rate=0.99, tax_note="PLANTED",
+                 book_value_ps=0.01, groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED",
+                 pe_window_start="1990-01-02", kind="CYCLICAL", margin_signal_name="PLANTED")
     # </AIG firewall block>
     # <HPQ firewall block>
     # </HPQ firewall block>

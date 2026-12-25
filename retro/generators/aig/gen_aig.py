@@ -577,7 +577,7 @@ def main():
          "note": "the three-for-two split of 2000; Yahoo's split date 2000-07-31; the FY1999 10-K's 1997 diluted share count, published before it, is multiplied by 1.5"},
         {"effective": "2009-07-01", "ratio": 0.05, "source": "AG36", "published": pub("AG36"),
          "note": "the one-for-twenty reverse split ('" + F["AG36"].quote("to effect a reverse stock split of the outstanding AIG Common Stock at a ratio of one-for-twenty") +
-                 "', 2009 proxy statement; effective June 30, 2009 in the Q2 2009 release); Yahoo's split date 2009-07-01, the first split-adjusted trading day; per-share facts published before it are multiplied by 20 and share counts divided by 20"},
+                 "', 2009 proxy statement), effective from Yahoo's split date, the first split-adjusted trading day; per-share facts published before it are multiplied by 20 and share counts divided by 20"},
     ]
     C = lambda sid, text, *qs: {"published": pub(sid), "source": sid, "text": text.format(*["'" + F[sid].quote(q) + "'" for q in qs])}
     capital = [
