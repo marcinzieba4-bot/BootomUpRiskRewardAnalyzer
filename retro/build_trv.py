@@ -22,8 +22,10 @@ or scored):
   - forward revenue growth: no guide, so the latest quarter's revenue growth stands in (the UNP rule); no margin guide, no step;
   - diluted shares: each year from the latest 10-K that reports it, as published (no split inside the window);
   - dividend: four times the latest quarterly rate, each from the first filing that states it.
-The kind is DURABLE (label only). OFFSHORE, the only theme live in 2008-2009, is scoped to IT services; the builder refuses events, name and
-listing changes, distributions, splits and any later live theme without a reading ('theme_reads') until their encoding is decided.
+The kind is DURABLE, or CYCLICAL where the vintage 10-K calls the industry cyclical (label only). OFFSHORE, the only theme live in 2008-2009, is
+scoped to IT services, and CLOUD, live from 2012-10-30, is read on the vintage 10-K's words ('theme_reads'); the builder refuses events, name and
+listing changes, distributions, splits and any later live theme without a reading until their encoding is decided. Share repurchases and deals
+('capital') are text only: the latest of each that is public on AS_OF.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the
 first trading day after it. Output goes to staging/retrospective/TRV until the series is added to the archive.
@@ -31,6 +33,7 @@ first trading day after it. Output goes to staging/retrospective/TRV until the s
 Usage
   python3 retro/build_trv.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_trv.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_trv.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TRV/<AS_OF>
 """
 import argparse
@@ -212,13 +215,18 @@ def build(as_of, facts, raw, spx, engine, out):
                   "rule)") if go else (
         f"{next_q}: no revenue, EPS or margin guide in numbers in any filing for {fy_now}; the latest quarter's revenue growth stands in "
         "(the UNP rule)")
-    cat3 = f"(3) The {fy_now} guide — " + (go["note"] if go else f"none in any filing: {short} gives no outlook in numbers for the year")
+    cat3 = f"(3) The {fy_now} guide — " + (go["note"] if go else f"none in any filing: {short} gives no earnings outlook in numbers for the year")
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_op_margin"]
 
     # ── dividend: four times the latest quarterly rate, each from the first filing that states it ──
     divs = [(d["published"], round(d["quarterly"] * 4, 4), d["note"], d["source"]) for d in facts.get("dividends", []) if d["published"] <= as_of]
     _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
+
+    # ── capital: the latest repurchases and the latest deal public on AS_OF (text only: no number of them enters a rule) ──
+    caps = [c for c in facts.get("capital", []) if c["published"] <= as_of]
+    assert {c["kind"] for c in caps} <= {"buyback", "deal"}, (as_of, "a capital note of an unknown kind")
+    caps = [[c for c in caps if c["kind"] == k][-1] for k in ("buyback", "deal") if any(c["kind"] == k for c in caps)]
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -280,7 +288,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     ids = (list(h["sources"]) + sorted(set(h["eps_sources"].values()) | set(h["shares_sources"].values()), key=lambda x: int(x[2:]))
            + [p["source"] for p in prints] + [g["source"] for g in guides]
-           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []))
+           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + [c["source"] for c in caps])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     served = f"{listed} (served under {SYMBOL})" if listed != SYMBOL else listed
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {served} and S&P 500, truncated at AS_OF",
@@ -297,7 +305,7 @@ def build(as_of, facts, raw, spx, engine, out):
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['npe_note']}; {latest['eps_note']}; {latest['shares_note']}"
                 + (f"; {latest['note']}" if latest.get("note") else ""))
-    cash_return = f"dividend {dividend_note}; book value ${latest['bvps_now']:.2f} a share at the end of {latest['quarter']}"
+    cash_return = f"dividend {dividend_note}; book value ${latest['bvps_now']:.2f} a share at the end of {latest['quarter']}" + "".join(f"; {c['text']}" for c in caps)
     R = repr
     head = f'''#!/usr/bin/env python3
 """

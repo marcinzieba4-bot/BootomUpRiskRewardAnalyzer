@@ -1,0 +1,247 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TRV",
+ "company": "The Travelers Companies, Inc.",
+ "as_of": "2011-08-19",
+ "price_date": "2011-08-19",
+ "price": 49.46,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); net premiums earned, combined ratio, investment income, book value and pre-tax margin signals (the CB set) with Travelers' rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "the company 'is a holding company principally engaged, through its subsidiaries, in providing a wide range of commercial and personal property and casualty insurance products and services to businesses, government units, associations and individuals.' (FY2010 10-K, Item 1); 'The property and casualty insurance industry is highly competitive, and we believe that it will remain highly competitive for the foreseeable future.' 'The property and casualty insurance industry has historically been cyclical, with periods characterized by intense price competition and less restrictive underwriting standards followed by periods of higher premium rates and more selective underwriting standards.' (Item 1A): the company's own industry, called cyclical in the 10-K's own words, so CYCLICAL (label only); no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not insurance), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "the company 'is a holding company principally engaged, through its subsidiaries, in providing a wide range of commercial and personal property and casualty insurance products and services to businesses, government units, associations and individuals.' (FY2010 10-K, Item 1); 'The property and casualty insurance industry is highly competitive, and we believe that it will remain highly competitive for the foreseeable future.' 'The property and casualty insurance industry has historically been cyclical, with periods characterized by intense price competition and less restrictive underwriting standards followed by periods of higher premium rates and more selective underwriting standards.' (Item 1A): the company's own industry, called cyclical in the 10-K's own words, so CYCLICAL (label only); no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not insurance), so the watch list is empty and these words stay here (the PEP obesity rule). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.73x; +7% to EPP floor; model-vs-market gap -0.04; conservative 2yr +35%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.73,
+  "ratio_b_fmt": "0.73x",
+  "epp": 46.34,
+  "epp_gap_pct": 6.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.65,
+  "sca": 0.277,
+  "adj_composite": 1.927,
+  "market_composite": 1.97,
+  "adj_gap": -0.04,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 35.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.26,
+    "pe": 7.1,
+    "price": 23.15,
+    "desc": "EPS -29.8%/yr (worst year FY05-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.23,
+    "pe": 8.0,
+    "price": 65.84,
+    "desc": "EPS +11.5%/yr (Q2 revenue YoY + margin + buyback); P/E at its 6.6-yr median"
+   },
+   "BULL": {
+    "eps": 9.17,
+    "pe": 9.3,
+    "price": 85.28,
+    "desc": "EPS +17.7%/yr (FY05-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 15.48,
+    "pe": 13.0,
+    "price": 201.24,
+    "desc": "EPS +52.9%/yr (best 2-yr run FY05-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 6.7,
+   "adj_gap": -0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 6.7,
+   "adj_gap": 0.27,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.2,
+   "epp_gap_pct": 6.7,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 35.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.67,
+   "epp_gap_pct": 6.7,
+   "adj_gap": 0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.81,
+   "epp_gap_pct": 6.7,
+   "adj_gap": -0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 35.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 6.7,
+   "adj_gap": 0.26,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.73,
+   "epp_gap_pct": -25.3,
+   "adj_gap": 0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 6.7,
+   "adj_gap": 0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "TRV (retrospective, 2011-08-19) ◉ BUY — Ratio B 0.73x (53.2% downside to Bear $23.15 / +72.4% upside to Bull $85.28) | Adj composite 1.93 vs market 1.97: gap -0.04 [FAIRLY VALUED] | +7% above the EPP floor $46.34 (7x FY11E $6.62) | Conservative 2-yr case: +35.3% total (+17.6%/yr) | At 7.5x FY11E the 15% hurdle price $65.41 sits at or below the BASE case; revenue +3.4% YoY in Q2 2011, forward revenues +3.4% (Q2 2011 revenue growth (no Q3 2011 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "TV27",
+   "published": "2011-02-17",
+   "filed": "accepted 2011-02-17 06:47 ET, before the open",
+   "title": "Travelers FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746911001001/0001047469-11-001001.txt",
+   "supports": "2006-2010 EPS and revenue, 2008-2010 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV5",
+   "published": "2006-02-28",
+   "filed": "accepted 2006-02-27 17:38 ET, after the close: the next trading day",
+   "title": "The St. Paul Travelers Companies FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465906012299/0001104659-06-012299.txt",
+   "supports": "the 2004 merger-related charges; rule T 2003-2004 and book value per share 2001-2002"
+  },
+  {
+   "id": "TV4",
+   "published": "2006-02-02",
+   "filed": "accepted 2006-02-02 08:33 ET, before the open",
+   "title": "The St. Paul Travelers Companies Q4 2005 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465906005488/0001104659-06-005488.txt",
+   "supports": "the after-tax charges listed in the FY2005 result"
+  },
+  {
+   "id": "TV11",
+   "published": "2008-02-22",
+   "filed": "accepted 2008-02-21 17:26 ET, after the close: the next trading day",
+   "title": "Travelers FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746908001551/0001047469-08-001551.txt",
+   "supports": "2005-2007 EPS, revenue and diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV16",
+   "published": "2009-02-19",
+   "filed": "accepted 2009-02-19 15:09 ET, during the session",
+   "title": "Travelers FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746909001591/0001047469-09-001591.txt",
+   "supports": "2005-2008 EPS and revenue, 2006-2008 diluted shares, the business and its segments; the $0.30 dividend"
+  },
+  {
+   "id": "TV21",
+   "published": "2010-02-18",
+   "filed": "accepted 2010-02-18 06:26 ET, before the open",
+   "title": "Travelers FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746910000972/0001047469-10-000972.txt",
+   "supports": "2005-2009 EPS and revenue, 2007-2009 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV26",
+   "published": "2011-01-25",
+   "filed": "accepted 2011-01-25 06:39 ET, before the open",
+   "title": "Travelers Q4 2010 results release and financial supplement (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465911002747/0001104659-11-002747.txt",
+   "supports": "the Q4 2010 print, full-year 2010 and the repurchase authorization"
+  },
+  {
+   "id": "TV28",
+   "published": "2011-04-21",
+   "filed": "accepted 2011-04-21 06:39 ET, before the open",
+   "title": "Travelers Q1 2011 results release and financial supplement (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465911021489/0001104659-11-021489.txt",
+   "supports": "the Q1 2011 print, the $0.41 dividend and the repurchases"
+  },
+  {
+   "id": "TV29",
+   "published": "2011-07-21",
+   "filed": "accepted 2011-07-21 06:41 ET, before the open",
+   "title": "Travelers Q2 2011 results release and financial supplement (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465911040029/0001104659-11-040029.txt",
+   "supports": "the Q2 2011 print and the repurchases"
+  },
+  {
+   "id": "TV30",
+   "published": "2011-07-21",
+   "filed": "accepted 2011-07-21 06:50 ET, before the open",
+   "title": "Travelers Q2 2011 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465911040031/0001104659-11-040031.txt",
+   "supports": "the closing of the J. Malucelli investment"
+  },
+  {
+   "id": "Y0",
+   "published": "2011-08-19",
+   "title": "Yahoo Finance daily prices, TRV and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TRV/history",
+   "supports": "close $49.46 as traded on AS_OF, 52-week range, realized vol, beta, the 6.6-yr P/E distribution from 2005-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
