@@ -39,6 +39,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | GD | 2018-2021 | session_01XUZFMhgJiwPw1u7VeuxhFS | 12-25 22:01 | running |
 | TJX | 2018-2021 | session_01XUZFMmZaH8Cx3PdQvwDrWi | 12-25 22:07 | running |
 | STT | 2018-2021 | session_01XUZFMi8WpTSik4qRHKJcdJ | 12-25 22:12 | running |
+| GLW | 2018-2021 | session_01XUZFMkztGLscEzAZg38Zqc | 12-25 22:14 | running |
 
 ## Decisions given to sessions
 
