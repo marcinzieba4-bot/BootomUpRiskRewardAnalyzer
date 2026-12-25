@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  MET  ·  MetLife, Inc.  ·  $54.77  ·  RETROSPECTIVE as of 2018-01-26
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.03  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2018-01-26; latest print Q3 2017 (2017-11-02)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2017E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Premiums                      $ 37.83  $37.83  $40.08    +0.00    +2.25
+    +2.2% in FY16
+  Policy fees                   $  5.58  $ 5.58  $ 5.91    +0.00    +0.33
+    -1.6% in FY16
+  Net investment income         $ 17.08  $17.08  $18.09    +0.00    +1.01
+    +3.4% in FY16
+  Other revenues                $  1.71  $ 1.71  $ 1.82    +0.00    +0.11
+    -12.6% in FY16
+  Net investment gains (losses  $  0.31  $ 0.31  $ 0.33    +0.00    +0.02
+    -52.8% in FY16
+  Net derivative gains (losses  $ -0.89  $-0.89  $-0.94    +0.00    -0.05
+    negative in FY16 or the year before, no growth rate
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 61.62  $61.62  $65.29    +0.00    +3.67
+  FY2017E = FY16 $60.590B × (1 + 1.7%: the Q3 2017 revenue growth (no Q4 2017 guide), YoY, applied to the year (no FY17 revenue guide)); split pro rata to FY16 total revenues by line (FY16 growth)
+  Q3 2017 (2017-11-02): total revenues $16.104B +1.7% YoY (+5.4% QoQ); premiums, fees and other +9.3% (premiums alone +10.5%); investment income -6.8%;
+  benefits 86.5% of premiums and policy fees (+54.2bp); pre-tax margin 3.11% (-420.9bp); book value per share n/r; EPS $(0.08) vs $0.51
+  Revenue: total revenues $16,104M vs $15,833M a year earlier (+1.7%; the release's statement of operations), net investment gains (losses) of $(606)M vs $231M and net derivative gains (losses) of $(190)M vs $(543)M in; premiums, fees and other revenues $12,605M (+9.3%), premiums alone $10,876M (+10.5%); net investment income $4,295M (-6.8%); policyholder benefits and claims $10,645M, 86.5% of premiums and policy fees; quarter net income (loss) per diluted share $(0.08) vs $0.51; the company's operating figure $1.09 vs $1.22; pre-tax income (loss) from continuing operations $501M vs $1,159M; 1,071.5M average diluted shares in the quarter; book value per share $51.83 vs $69.35 a year earlier ($40.96 vs $53.40 without accumulated other comprehensive income other than foreign currency translation adjustments), the year-ago figures with Brighthouse Financial, so no growth rate; Brighthouse Financial, distributed on August 4, 2017, is in discontinued operations in both columns, and the change on the quarter before is on the same basis, from the supplement; since the Q2 2016 release the statement printed is the GAAP one: the ratio counts policyholder benefits and claims alone, in both columns
+  Q4 2017: no guide of total revenues or of a margin in any filing; the latest quarter's revenue growth stands in (the UNP rule). FY17: the outlook slides of 2016-12-15 speak of operating earnings and of growth and margins by segment for 2017 to 2019, with no figure for the year's net income or EPS: display only
+
+  FY2017E EPS check:  $61.620B × 6.8% pre-tax × (1−16.1%) ÷ 1.071B  =  $3.30  (FY2017E: no net income or GAAP EPS guide in any filing, FY16's $3.04 stands)
+  FY2019E BEAR check: $61.620B × 6.8% ÷ 1.161B  =  $3.04  (scenario $0.17)
+  FY2019E BULL check: $65.290B × 7.2% ÷ 1.161B  =  $3.41  (scenario $2.90)
+  Every 1pp of pre-tax margin ≈ $0.483 EPS ≈ $7.00/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums, fees and other revenues      -6.0%     ≥1.0%     ≥8.0%    ≥32.0%     +9.3%  ▲ BULL  ███░
+  Benefits to premiums and fees       +630.0bp  ≤240.0bp  ≤-140.0bp  ≤-530.0bp   +54.2bp  ◦ BASE  ██░░
+  Net investment income growth          -15.0%    ≥-4.0%     ≥7.0%    ≥21.0%     -6.8%  ⚠ BEAR  █░░░
+  Book value per share growth            -4.0%     ≥4.0%    ≥12.0%    ≥18.0%       n/r  ◦ BASE  ██░░
+  Pre-tax margin change               -680.0bp  ≥-310.0bp   ≥60.0bp  ≥300.0bp  -420.9bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.90 / 4.00
+  Market composite:   2.86 / 4.00  (back-solved from $54.77 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj -0.10  →  Adj composite 1.83  →  Gap -1.03  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 total revenues -1.2%, premiums, fees and other revenues +1.1%, benefits 85.1% of premiums and policy fees; Q3 86.5% (+54bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.0x FY17E vs a 14.5x 10-yr ex-FY09 median (81st percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q3 2017 revenue growth (no Q4 2017 guide) +1.7% vs a -0.0% 9-yr median  (+0.17 × 20%  =  +0.034)
+    +  Book value $51.83 a share (no change on the year before: that figure held Brighthouse Financial) at the end of Q3 2017 (FY16 $59.56), dividend $1.60 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums, fees and other revenues      +9.3%     -6.0%  -15.3%  Premiums and fees shrink
+  Benefits to premiums and fees        +54.2bp  +630.0bp  +575.8bp  Benefits take more of premiums and fees
+  Net investment income growth           -6.8%    -15.0%   -8.2%  Yields and invested assets fall
+  Book value per share growth              n/r     -4.0%     n/r  Investment marks and losses erode cap…
+  Pre-tax margin change               -420.9bp  -680.0bp  -259.1bp  Investment losses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$14.94  (model)  /  $1.33 (defined)
+  Bear probability (proxy model):  23.0%
+
+  KEY TRIGGER: revenue went from +13.1% (Q2 2017) to +1.7% YoY (Q3 2017), +5.4% on the quarter before;
+  the bear case needs benefits to take still more of premiums and fees (+54.2bp YoY now)
+  and book value (n/r YoY) shrinking under losses and marks. Investment marks show up in book value before they reach earnings;
+  lower yields show up in net investment income first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.04  (FY2017E: no net income or GAAP EPS guide in any filing, FY16's $3.04 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2008 3.7x, 2010 12.0x, 2011 4.6x, 2012 20.5x, 2013 13.6x, 2014 11.2x, 2015 13.5x, 2016 11.6x, 2017 15.4x, 2018 16.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $36.48/share
+  Current $54.77 vs Updated EPP $36.48:  +50%  ⚠ far above floor — large drawdown room
+  Bear $1.33 vs Updated EPP $36.48:  -96%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums, fees and other revenues              1.0       -8.3   BASE floor (vs +9 now)
+  Benefits to premiums and fees                240.0     +185.8   BASE floor (vs +54 now)
+  Net investment income growth                  -4.0       +2.8   BASE floor (vs -7 now)
+  Book value per share growth                    4.0        n/r   BASE floor (vs n/r now)
+  Pre-tax margin change                       -310.0     +110.9   BASE floor (vs -421 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.04 × (1+0.0%)² = $3.04
+  At 14x P/E (conservative):  $42.56/share
+  + Cumul. dividends (2yr):  +$3.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $42.56  (▼12.21 from $54.77)
+  Conservative total return:  -16% over 2yr  = -8%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (18.0x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2019E EPS of $3.68,
+  i.e. 10.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $46.39  –  $56.58  (at 82th pct of range)
+  Annual dividend:      $1.60/share  (yield 2.9%)
+  Realized vol:         21% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.29
+  1-sigma range (1yr):  $43.27  –  $66.27  ($54.77 ± 21%)
+  2-sigma range (1yr):  $31.77  –  $77.77
+  ────────────────────────────────────────────────────────────
+  Bear $1.33 requires:  ~4.6σ price move  (unusual — requires fundamental break)
+  A life insurer whose earnings follow underwriting, investment spreads and markets: the stock is +17% off its August
+  low (52 weeks) while revenue went from +13.1% (Q2 2017) to +1.7% YoY (Q3 2017), +5.4% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.17    7.8x  $   1.33    23.0%      5.0%   +18.0pp  EPS -76.3%/yr (worst year FY07-FY16 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE        2.90   14.5x  $  42.05    57.5%     17.5%   +40.0pp  EPS -2.4%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 median
+  BULL        2.90   17.3x  $  50.17    16.5%     60.9%   -44.5pp  EPS -2.4%/yr (FY07-FY16 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.39   21.9x  $ 205.64     3.1%     16.6%   -13.5pp  EPS +75.7%/yr (best 2-yr run FY07-FY16 ex-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $39.12  /  Market EV: $72.13  /  Current: $54.77
+  Conservative EV (2yr, ④): $42.56 + $3.30 divs = $45.86 total value
+  Downside (→ Bear $1.33): 97.6%   Upside (→ Bull $50.17): -8.4%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $54.77 the market needs $72.43 in two years —
+  above the BULL case. That is a market composite of 2.86 against a model
+  read of 1.83: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +50%    -1.03  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     6.02x     +50%    -0.66  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +50%    -1.22  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +50%    -1.00  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +50%    -1.06  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +50%    -0.73  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +20%    -0.93  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +50%    -0.94  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2017 earnings (early February) — revenue against the Q3 2017 revenue growth (no Q4 2017 guide): +1.7% YoY
+  (2) Underwriting — benefits were 86.5% of premiums and policy fees in Q3 2017 (+54.2bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY17 outlook — operating earnings only, where any is given: MetLife says net investment gains and losses cannot be forecast reliably, and they decide net income
+  (4) Book value — $51.83 a share at the end of Q3 2017 (no change on the year before: that figure held Brighthouse Financial): investment marks reach capital here first
+  (5) Capital at 18x — dividend $1.60 a year, four times the quarterly $0.40 ('declared a fourth quarter 2017 common stock dividend of $0.40 per share'); book value $51.83 a share at the end of Q3 2017; the court case on the company's designation as systemically important has ended with 'the court of appeals decision to dismiss the Financial Stability Oversight Council’s appeal' (ME124, 2018-01-26)
+  ✕ AVOID  |  EPP floor $36.48  |  ADD below ~$35.74  |  TRIM above $50.17
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,280 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MET",
+ "company": "MetLife, Inc.",
+ "as_of": "2019-06-07",
+ "price_date": "2019-06-07",
+ "price": 48.33,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premiums and fees, benefit ratio, investment income, book value and pre-tax margin signals with MetLife's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'MetLife is one of the world’s leading financial services companies, providing insurance, annuities, employee benefits and asset management.' (FY2018 10-K); 'The life insurance industry remains highly competitive.' (Item 7); the filing calls neither the company nor its business cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance and employee benefits group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2018 10-K mentions cloud computing only in an accounting standard on its costs; ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2018 10-K names e-commerce only as one of the company's own distribution channels and as a risk to businesses it invests in; STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2018 10-K has no word on it: insurance is no television network; ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2018 10-K names climate rules and changes in energy technology only as a risk to its investments: the company owns no reserves or refineries), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'MetLife is one of the world’s leading financial services companies, providing insurance, annuities, employee benefits and asset management.' (FY2018 10-K); 'The life insurance industry remains highly competitive.' (Item 7); the filing calls neither the company nor its business cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance and employee benefits group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2018 10-K mentions cloud computing only in an accounting standard on its costs; ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2018 10-K names e-commerce only as one of the company's own distribution channels and as a risk to businesses it invests in; STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2018 10-K has no word on it: insurance is no television network; ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2018 10-K names climate rules and changes in energy technology only as a risk to its investments: the company owns no reserves or refineries), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 1.20x; -10% to EPP floor; model-vs-market gap +1.01; conservative 2yr +55%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.2,
+  "ratio_b_fmt": "1.20x",
+  "epp": 54.01,
+  "epp_gap_pct": -10.5,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.3,
+  "sca": 0.33,
+  "adj_composite": 2.83,
+  "market_composite": 1.82,
+  "adj_gap": 1.01,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 55.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.28,
+    "pe": 8.1,
+    "price": 2.27,
+    "desc": "EPS -76.3%/yr (worst year FY10-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.7,
+    "pe": 13.3,
+    "price": 75.81,
+    "desc": "EPS +7.7%/yr (Q1 revenue YoY + margin + buyback); P/E at its 9.4-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 5.7,
+    "pe": 15.2,
+    "price": 86.64,
+    "desc": "EPS +7.7%/yr (FY10-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 15.16,
+    "pe": 21.6,
+    "price": 327.46,
+    "desc": "EPS +75.7%/yr (best 2-yr run FY10-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.2,
+   "epp_gap_pct": -10.5,
+   "adj_gap": 1.01,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": -10.5,
+   "adj_gap": 1.2,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.69,
+   "epp_gap_pct": -10.5,
+   "adj_gap": 0.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.12,
+   "epp_gap_pct": -10.5,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.29,
+   "epp_gap_pct": -10.5,
+   "adj_gap": 0.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.2,
+   "epp_gap_pct": -10.5,
+   "adj_gap": 1.31,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.2,
+   "epp_gap_pct": -29.7,
+   "adj_gap": 1.01,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.2,
+   "epp_gap_pct": -10.5,
+   "adj_gap": 1.1,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "MET (retrospective, 2019-06-07) ◐ WATCHLIST — Ratio B 1.20x (95.3% downside to Bear $2.27 / +79.3% upside to Bull $86.64) | Adj composite 2.83 vs market 1.82: gap +1.01 [UNDERVALUED] | -11% above the EPP floor $54.01 (11x FY19E $4.91) | Conservative 2-yr case: +55.2% total (+27.6%/yr) | At 9.8x FY19E the 15% hurdle price $63.92 sits at or below the BASE case; revenue +10.1% YoY in Q1 2019, forward revenues +10.1% (Q1 2019 revenue growth (no Q2 2019 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "ME138",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-21 18:02 ET, after the close: the next trading day",
+   "title": "MetLife FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921919000008/0001099219-19-000008.txt",
+   "supports": "2014-2018 EPS and revenue, the 2016-2018 diluted share counts, the business; the first quarter 2019 dividend"
+  },
+  {
+   "id": "ME61",
+   "published": "2012-05-23",
+   "filed": "accepted 2012-05-22 21:31 ET, after the close: the next trading day",
+   "title": "MetLife 8-K of 2012-05-22 (Item 8.01, exhibit 99.1: the FY2011 10-K revised)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312512243946/0001193125-12-243946.txt",
+   "supports": "2007-2011 EPS and revenue on the new accounting for acquisition costs"
+  },
+  {
+   "id": "ME70",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-26 21:13 ET, after the close: the next trading day",
+   "title": "MetLife FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312513077792/0001193125-13-077792.txt",
+   "supports": "2008-2012 EPS and revenue, the 2010-2012 diluted share counts, the business; the first quarterly dividend"
+  },
+  {
+   "id": "ME78",
+   "published": "2014-02-27",
+   "filed": "accepted 2014-02-26 20:38 ET, after the close: the next trading day",
+   "title": "MetLife FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000093783414000011/0000937834-14-000011.txt",
+   "supports": "2009-2013 EPS and revenue, the 2011-2013 diluted share counts, the business; the first quarter 2014 dividend"
+  },
+  {
+   "id": "ME89",
+   "published": "2015-02-27",
+   "filed": "accepted 2015-02-26 19:20 ET, after the close: the next trading day",
+   "title": "MetLife FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000093783415000009/0000937834-15-000009.txt",
+   "supports": "2010-2014 EPS and revenue, the 2012-2014 diluted share counts, the business; the first quarter 2015 dividend"
+  },
+  {
+   "id": "ME99",
+   "published": "2016-02-25",
+   "filed": "accepted 2016-02-24 21:18 ET, after the close: the next trading day",
+   "title": "MetLife FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000093783416000077/0000937834-16-000077.txt",
+   "supports": "2011-2015 EPS and revenue, the 2013-2015 diluted share counts, the business; the first quarter 2016 dividend"
+  },
+  {
+   "id": "ME120",
+   "published": "2017-11-20",
+   "filed": "accepted 2017-11-20 06:20 ET, before the open",
+   "title": "MetLife 8-K of 2017-11-20 (Item 8.01, exhibit 99.1: the FY2016 10-K revised)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000093783417000036/0000937834-17-000036.txt",
+   "supports": "2012-2016 EPS and revenue without the separated business"
+  },
+  {
+   "id": "ME127",
+   "published": "2018-03-02",
+   "filed": "accepted 2018-03-01 16:22 ET, after the close: the next trading day",
+   "title": "MetLife FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000093783418000005/0000937834-18-000005.txt",
+   "supports": "2013-2017 EPS and revenue, revised, the 2015-2017 diluted share counts, the business; the fourth quarter of 2017 revised; the first quarter 2018 dividend"
+  },
+  {
+   "id": "ME136",
+   "published": "2018-12-14",
+   "filed": "accepted 2018-12-13 17:04 ET, after the close: the next trading day",
+   "title": "MetLife outlook slides of 2018-12-13 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312518348929/0001193125-18-348929.txt",
+   "supports": "the 2019 to 2021 outlook, by segment (display only)"
+  },
+  {
+   "id": "ME137",
+   "published": "2019-02-07",
+   "filed": "accepted 2019-02-06 16:29 ET, after the close: the next trading day",
+   "title": "MetLife Q4 2018 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921919000004/0001099219-19-000004.txt",
+   "supports": "the Q4 2018 print and the 2018 year"
+  },
+  {
+   "id": "ME139",
+   "published": "2019-05-02",
+   "filed": "accepted 2019-05-01 16:28 ET, after the close: the next trading day",
+   "title": "MetLife Q1 2019 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921919000023/0001099219-19-000023.txt",
+   "supports": "the Q1 2019 print"
+  },
+  {
+   "id": "ME114",
+   "published": "2017-08-07",
+   "filed": "accepted 2017-08-07 08:16 ET, before the open",
+   "title": "MetLife release of 2017-08-07 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312517249328/0001193125-17-249328.txt",
+   "supports": "the spin-off completed"
+  },
+  {
+   "id": "ME140",
+   "published": "2019-05-08",
+   "filed": "accepted 2019-05-07 20:39 ET, after the close: the next trading day",
+   "title": "MetLife Q1 2019 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921919000028/0001099219-19-000028.txt",
+   "supports": "the second quarter 2019 dividend"
+  },
+  {
+   "id": "ME135",
+   "published": "2018-11-02",
+   "filed": "accepted 2018-11-01 16:26 ET, after the close: the next trading day",
+   "title": "MetLife release of 2018-11-01 (8-K, exhibit 99.4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000093783418000045/0000937834-18-000045.txt",
+   "supports": "the $2 billion repurchase authorization of 2018"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-06-07",
+   "title": "Yahoo Finance daily prices, MET and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MET/history",
+   "supports": "close $48.33 as traded on AS_OF, 52-week range, realized vol, beta, the 9.4-yr ex-FY09 P/E distribution from 2010-01-04"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2021 after 2019 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}
