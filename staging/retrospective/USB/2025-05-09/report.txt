@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  USB  ·  U.S. Bancorp  ·  $42.02  ·  RETROSPECTIVE as of 2025-05-09
+  Signal: ◐ WATCHLIST   Ratio B: 1.24x   Adj gap: +0.14  [FAIRLY VALUED]
+  Point-in-time: 22 sources, latest published 2025-05-09; latest print Q1 2025 (Apr 16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenue, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2025E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 16.94  $16.94  $18.16    +0.00    +1.22
+    -6.4% revenue in FY24
+  Noninterest income            $ 11.49  $11.49  $12.32    +0.00    +0.83
+    +4.0% revenue in FY24
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 28.43  $28.43  $30.48    +0.00    +2.05
+  FY2025E = FY24 $27.335B × (1 + 4.0%: the FY25 revenue guide of 2025-04-16, +3.0% to +5.0%); split pro rata to FY24 revenue by component (net interest income, noninterest income; FY24 growth)
+  Q1 2025 (Apr 16): revenue $6.928B +3.6% YoY (-0.7% QoQ); nonperforming assets -3.3% (loans +1.9%); noninterest expense -5.1%;
+  provision 7.75% of revenue (-52.1bp); pre-tax margin 31.16% (+613.7bp); EPS $1.03 vs $0.78
+  Revenue: revenue (net interest income plus noninterest income) $6,928M vs $6,685M a year earlier, $6,979M the quarter before; provision for credit losses $537M vs $553M; nonperforming assets $1,727M vs $1,786M a year earlier; loans $381,819M vs $374,588M; diluted EPS $1.03 vs $0.78, GAAP; diluted shares 1,560M; Tier 1 capital ratio 12.4%; noninterest expense $4,232M vs $4,459M; the year-ago quarter holds notable items ('The first quarter of 2024 included notable items of $199 million or ($0.12) per diluted common share.')
+  Q2 2025: no total revenue guide for the quarter; 2025 total net revenue up 3% to 5% on 2024's $27.6 billion, excluding securities losses ('Total net revenue +3% to 5% vs. FY 2024 of $27.6B1,4', slides of 2025-04-16); the full-year guide stands in (method r2's fallback); no EPS or pre-tax margin guide in numbers; the investor conference of 2010-09-15 showed long-term growth expectations (total revenue 7-8%, EPS 8-10% a year) with no year attached: an ambition, not a guide, so they set no input; the investor day of 2016-09-15 showed revised long-term expectations (revenue 6-8%, EPS 8-10% a year, both as at the investor day of 2013) with no year attached: again no guide and no input; the investor day of 2019-09-12 lowered the long-term expectations (revenue 5-7%, EPS 7-10%), growth rates 'by end of 3 year time frame' that name no quarter's or year's figure: again no guide and no input; the 8-K of 2021-04-21 restates them (EPS 7% to 10%) as goals 'under normalized economic conditions'; on 2021-09-21 U.S. Bancorp agreed to acquire MUFG Union Bank for about $8 billion, 'expected to close in the first half of 2022': a pending purchase changes no reported year's figure and gives no figure for the current year, so it sets no input; the 8-K of 2022-05-16 moves the expected closing to the second half of 2022; the purchase of MUFG Union Bank closed on 2022-12-01; it enters the figures as the releases report it; the investor day of 2024-09-12 set medium-term targets for 2026 and 2027 (returns, fee income growth, efficiency) without a total revenue or EPS figure: no guide and no input
+
+  FY2025E EPS check:  $28.430B × 28.9% pre-tax × (1−20.0%) ÷ 1.560B  =  $4.22  (FY2025E: no EPS guide in numbers, FY24's $3.98 stands)
+  FY2027E BEAR check: $28.430B × 28.9% ÷ 1.516B  =  $4.34  (scenario $2.15)
+  FY2027E BULL check: $30.480B × 29.3% ÷ 1.516B  =  $4.72  (scenario $4.42)
+  Every 1pp of pre-tax margin ≈ $0.146 EPS ≈ $1.79/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         -3.0%     ≥1.0%     ≥6.0%    ≥13.0%     +3.6%  ◦ BASE  ██░░
+  Credit cost (provision/revenue)     +2990.0bp  ≤1460.0bp  ≤-60.0bp  ≤-1170.0bp   -52.1bp  ◦ BASE  ██░░
+  Expense growth less revenue          +28.0pp   ≤13.0pp   ≤-3.0pp  ≤-16.0pp    -8.7pp  ▲ BULL  ███░
+  Nonperforming assets less loans      +87.0pp   ≤39.0pp   ≤-9.0pp  ≤-42.0pp    -5.2pp  ◦ BASE  ██░░
+  Pre-tax margin change               -4340.0bp  ≥-2040.0bp  ≥270.0bp  ≥1980.0bp  +613.7bp  ▲ BULL  ███░
+  Crypto: disintermediation of deposits and payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   2.42 / 4.00  (back-solved from $42.02 + 15% hurdle)
+  SCA adjustment:    +0.26  ·  EPP-distance adj +0.00  →  Adj composite 2.56  →  Gap +0.14  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY24 revenue -2.4%, provision 8.2% of revenue; Q1 provision 7.8% of revenue (-52bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.6x FY25E vs a 12.3x 10-yr median (20th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: FY25 revenue guide (no Q2 2025 total) +3-5% vs a 3.5% 9-yr median  (+0.05 × 20%  =  +0.010)
+    +  Tier 1 capital ratio 12.4%, nonperforming assets $1.727B (-3.3% YoY) at the end of Q1 2025, dividend $2.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +3.6%     -3.0%   -6.6%  Markets and fee revenue fall with the…
+  Credit cost (provision/revenue)      -52.1bp  +2990.0bp  +3042.1bp  Loan losses and reserve builds take m…
+  Expense growth less revenue           -8.7pp   +28.0pp  +36.7pp  Noninterest expense does not fall wit…
+  Nonperforming assets less loans       -5.2pp   +87.0pp  +92.2pp  Problem assets grow faster than the l…
+  Pre-tax margin change               +613.7bp  -4340.0bp  -4953.7bp  Credit costs and expenses outrun revenue
+  Crypto: disintermediation of deposits and payments    +2.0/4    +1.0/4  -1.0/4  Payments and deposits move to digital…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$30.66  (model)  /  $20.64 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: revenue went from +3.7% (Q4 2024) to +3.6% YoY (Q1 2025), -0.7% on the quarter before;
+  the bear case needs credit costs (-52.1bp of revenue now) rising further
+  and nonperforming assets (-5.2pp against loans) outgrowing the loan book. A credit downturn shows up in nonperforming assets and the provision first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.98  (FY2025E: no EPS guide in numbers, FY24's $3.98 stands)
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2015 12.6x, 2016 11.6x, 2017 14.5x, 2018 10.6x, 2019 11.0x, 2020 9.5x, 2021 8.4x, 2022 8.7x, 2023 6.7x, 2024 9.7x, 2025 9.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $35.82/share
+  Current $42.02 vs Updated EPP $35.82:  +17%  moderate distance to floor
+  Bear $20.64 vs Updated EPP $35.82:  -42%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 1.0       -2.6   BASE floor (vs +4 now)
+  Credit cost (provision/revenue)             1460.0    +1512.1   BASE floor (vs -52 now)
+  Expense growth less revenue                   13.0      +21.7   BASE floor (vs -9 now)
+  Nonperforming assets less loans               39.0      +44.2   BASE floor (vs -5 now)
+  Pre-tax margin change                      -2040.0    -2653.7   BASE floor (vs +614 now)
+  Crypto: disintermediation of deposits and payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.98 × (1+3.4%)² = $4.26
+  At 12x P/E (conservative):  $51.08/share
+  + Cumul. dividends (2yr):  +$4.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $51.08  (▲9.06 from $42.02)
+  Conservative total return:  +31% over 2yr  = +16%/yr
+
+  At 10.6x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2027E EPS of $3.16,
+  i.e. -10.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $35.18  –  $53.98  (at 36th pct of range)
+  Annual dividend:      $2.00/share  (yield 4.8%)
+  Realized vol:         30% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.03
+  1-sigma range (1yr):  $29.62  –  $54.42  ($42.02 ± 30%)
+  2-sigma range (1yr):  $17.23  –  $66.81
+  ────────────────────────────────────────────────────────────
+  Bear $20.64 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  A bank whose earnings follow credit and markets: the stock is +15% off its April
+  low (52 weeks) while revenue went from +3.7% (Q4 2024) to +3.6% YoY (Q1 2025), -0.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.15    9.6x  $  20.64    12.9%     10.7%    +2.2pp  EPS -26.4%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct
+  BASE        4.42   12.3x  $  54.37    45.2%     37.5%    +7.7pp  EPS +5.4%/yr (FY25 revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL        4.42   13.4x  $  59.23    35.2%     43.6%    -8.3pp  EPS +5.4%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.79   15.1x  $  87.43     6.6%      8.2%    -1.6pp  EPS +20.6%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $53.91  /  Market EV: $55.58  /  Current: $42.02
+  Conservative EV (2yr, ④): $51.08 + $4.12 divs = $55.20 total value
+  Downside (→ Bear $20.64): 50.9%   Upside (→ Bull $59.23): 41.0%   Ratio B 1.24x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $42.02 the market needs $55.57 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.42 against a model
+  read of 2.56: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.24x     +17%    +0.14  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.75x     +17%    +0.58  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     1.96x     +17%    -0.32  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.09x     +17%    +0.26  MODESTLY UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.42x     +17%    +0.02  FAIRLY VALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.24x     +17%    +0.44  MODESTLY UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.24x     -12%    +0.34  MODESTLY UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.24x     +17%    +0.51  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2025 print (the quarter ends in June) — revenue against the FY25 revenue guide (no Q2 2025 total): +3-5% YoY
+  (2) Credit costs — the provision took 7.8% of revenue in Q1 2025 (-52.1bp YoY): what must turn before earnings can
+  (3) Q2 2025 revenue against the FY25 revenue guide (+3.0% to +5.0%); net charge-offs and the provision against them are in each release
+  (4) Nonperforming assets — -3.3% against loans +1.9% in Q1 2025 (-5.2pp): problem loans outgrowing the book would show here first
+  (5) Capital at 11x — dividend $0.50 a quarter: 'It also declared a regular quarterly dividend of $0.50 per common share, payable October 15, 2024' (8-K of 2024-09-12); Tier 1 capital ratio 12.4% at the end of Q1 2025
+  ◐ WATCHLIST  |  EPP floor $35.82  |  ADD below ~$46.21  |  TRIM above $59.23
+════════════════════════════════════════════════════════════════════════
+
