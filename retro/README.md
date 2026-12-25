@@ -126614,7 +126614,7 @@ All robustness variants give one price state on 176 dates, two on 12 and three o
 **What decides the class, stretch by stretch.** It is still the accounts more than the share.
 
 - **January 2018, FAIR:** the last four dates of the 2017 pattern, a multiple between two groups of window days and equal to its own median.
-- **February 2018 to March 2020, CHEAP:** the new year's range lifts the anchor from $1.89 to $2.3-2.9, so the multiple falls to 22-33x. The median jumps to 47x at the same time, because half of the window's days are those of 2011-2015: prices with the
+- **February 2018 to March 2020, CHEAP:** the new year's range lifts the anchor from $1.89 to $2.3-2.9, so the multiple falls to 22-33x. The median jumps to 47x at the same time, because close to half of the window's days are those of 2011-2015: prices with the
   distributed business, to July 2015, over restated EPS without it ($0.46 to $1.19), at 41 to over 100 times. A fall of the multiple under that median says little about the share.
 - **March to July 2020, mostly FAIR:** the anchor is fiscal 2019's $1.93, with the pension charge in it, so 41-48x stands near the median of 50x.
 - **July 2020 to January 2021, CHEAP:** a 2020 range is back, 32-36x against 50x; the median is still the one above.
@@ -126650,7 +126650,11 @@ each year-ago figure is that quarter's own release except where recast (cost of 
 of which 107 are live and 5 inert (the Q2 2017 release, replaced before the first date, and the Q4 FY19 release's full-year EPS, replaced by the 10-K of the same morning); none changes an earlier date. `leak_scan`: 0 hits in 59,991 pairs, positive control 209 of 209.
 `forward_refs`: 0. `selftext`: 10 misses in 772 tokens, all method words (source ids, "10-Ks", "The FY2019 10-K"). Models of each vintage were read by eye.
 
-**Prices.** Yahoo's closes equal the FY2017 10-K's eight quarterly highs and lows and the four cover-page closes to the cent. The ten printed monthly average repurchase prices lie inside their months' ranges.
+**Prices.** Yahoo's closes equal the FY2017 10-K's eight quarterly highs and lows and the four cover-page closes to the cent. The eight printed monthly average repurchase prices lie inside their months' ranges.
+
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time per copy): at all 32 cutoffs 0 files changed and 0 models hold planted text. The cutoffs are 2018-01-01, the 28 source dates of the range, the live dates of
+EV and CRYPTO, and 2022-01-01, with 522 to 731 models before them, run in four separate copies, each its own git repository. The plants now also carry the two theme readings, later company statements (a deal's among them) and a later reason for no sales range.
+Positive controls (in memory): a print and guide moved to 2021-10-12 reach 2021-10-15 and not 2021-10-08; one whose source is dated after AS_OF is refused.
 
 **Regression.** Shared files gain only BAX's entries: planted fields in its firewall block and two names in the taxonomy. No shared code changes; the shared split step cannot take a quarter without EPS, so BAX's builder passes it a zero and restores the gap.
 
