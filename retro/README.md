@@ -122162,6 +122162,9 @@ Judgement calls that could carry hindsight:
 **Extending past 2017-12-31.** Start on 2018-01-01 (the first week ends on 2018-01-05). The next filings are the Q3 FY18 release (March 2018) and the FY2018 10-K. The builder stops at a revenue or margin guide, an excluded
 year, a split, a name change or a new live theme. A later filing that prints fiscal 2017 without its one-off items alone would replace the $11.07 from its own day (`prior_eps`).
 
+**Firewall result** (2026-12-25, after the models, their outputs and this section were committed and pushed, before any outcome): all 26 cutoffs pass, 314 to 522 dates each, 0 files changed and no planted text:
+2014-01-06, 2018-01-01, the live dates of ECOMMERCE, STREAMING and ENERGY_TRANSITION, and every source date of the range, one at a time in each of four copies of the checkout.
+
 <!-- end of FDX -->
 
 ## TRV (The Travelers Companies, Inc.): the hundred-and-ninety-fifth ticker, in staging, 2008-2013
