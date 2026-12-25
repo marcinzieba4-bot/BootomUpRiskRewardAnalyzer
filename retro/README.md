@@ -117611,7 +117611,9 @@ sales, that the listed items lead from reported to adjusted net income, and that
 calendar years 2021 and 2022, which are fiscal years in the dividend quotations and outlooks. Controls: 65, 63 live; the two inert ones are Q1 FY18 guides replaced before the range starts; none changes an earlier date. `leak_scan`: 0 hits in 72,259 pairs,
 positive control 209 of 209. `forward_refs`: 13, all a guided or dividend year of its own release. `selftext`: 0 misses in 449 tokens. The texts of one or more models of each vintage were read by eye.
 
-**Firewall:** runs after the build and this section are committed and pushed; the result is added here before any outcome.
+**Firewall** (after the build and this section were committed and pushed, before any outcome; one cutoff at a time, `python3 retro/tools/firewall.py CUTOFF MDT`): at all 26 cutoffs 0 files changed and 0
+models hold planted text. The cutoffs are 2018-01-01, the 22 source dates of the range, the live dates of EV and CRYPTO, and 2022-01-01, with 522 to 731 models before them. The plants now also carry the EV and CRYPTO readings,
+a release's words that it gives no guidance, an update's words and a dividend for a later year.
 
 **Regression.** Shared files gain only planted fields in MDT's firewall block; no shared code changes.
 
