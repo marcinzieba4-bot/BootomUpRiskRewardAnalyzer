@@ -22,16 +22,17 @@ scored):
   - signals: sales growth at constant rates, growth of EPS without special items, sales growth, the gross margin change and BioScience sales
     growth at constant rates, thresholds by rule T over fiscal 1997-2006 (check_print and rule_t re-derive every value);
   - a Q4 release's full-year actuals extend the history until the 10-K;
+  - a quarter its own 10-Q reports differently from the release takes the 10-Q's figures from that filing's date (Q1 and Q3 of 2010);
   - dividend: the latest quarterly rate a filing states as declared, times four.
 
-OFFSHORE, the one theme live on these dates, is scoped to IT services. Kind DURABLE, risk 2: no Baxter 10-K read calls the business cyclical
+OFFSHORE and, from 2012-10-30, CLOUD, the live themes, are scoped to IT. Kind DURABLE, risk 2: no Baxter 10-K read calls the business cyclical
 (the MU, CAT and SYK rule). The builder refuses events, a change of name and any other live theme until an encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Output goes to staging/retrospective/BAX.
 
 Usage
-  python3 retro/build_bax.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_bax.py --weekly 2008-01-01 2009-12-31      # then 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BAX/20*/ --no-index
 """
 import argparse
@@ -58,9 +59,9 @@ ENGINE_THRESHOLDS = {"cc": (-8, 2, 11, 16), "eps": (-30, -8, 13, 20), "sales": (
 RULE_T_KEYS = {"cc": (1, False), "eps": (1, False), "sales": (1, False), "gross_margin": (10, False), "bio_cc": (1, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "release", "raw", "sales_b", "sales_pct", "cc_pct", "bio_pct",
               "bio_cc_pct", "gross_margin", "gross_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "rows", "next_print",
-              "note", "fy_actual"}
+              "note", "fy_actual", "restated"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "eps_guide_note", "eps_quote", "rev_guide_cc", "rev_quote", "q_guide_cc", "q_period",
-              "q_quote", "q_side_quote"}
+              "q_quote", "q_side_quote", "rev_side_quote"}
 DIVIDEND_KEYS = {"published", "source", "quarterly", "quote", "note"}
 LATER_FACTORS = 1                           # the number of factors in Yahoo's series after AS_OF, each undone below (asserted on every date)
 
@@ -104,9 +105,16 @@ def rule_t(rt):
     return out
 
 
+def as_restated(p, as_of):
+    """A print with the figures its own 10-Q reports differently from the release, once that 10-Q is public (the GOOG and JPM encoding)."""
+    for x in [x for x in p.get("restated", []) if x["published"] <= as_of]:
+        p = {**p, **{k: v for k, v in x.items() if k not in ("published", "source", "rows")}, "restated_by": p.get("restated_by", []) + [x["source"]]}
+    return {k: v for k, v in p.items() if k != "restated"}
+
+
 def check_print(p):
     """Re-derive a print's growth rates and margins from its raw published figures (they must match the fact sheet)."""
-    assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
+    assert set(p) <= PRINT_KEYS | {"restated_by"}, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
     r = p["raw"]
     gm = lambda c, n: round((n - c) / n * 100, 2)
     pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
@@ -143,6 +151,8 @@ def build(as_of, facts, raw, spx, engine, out):
         assert set(d) <= DIVIDEND_KEYS, (d["source"], "a dividend field with no encoding yet; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
         check_print(p)
+        check_print(as_restated(p, as_of))
+    facts = {**facts, "prints": [as_restated(p, as_of) for p in facts["prints"]]}
     facts, split_ids = on_basis(facts, as_of)
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -209,8 +219,9 @@ def build(as_of, facts, raw, spx, engine, out):
     margin_guided, fy_margin_base = False, h["prev_fy_gross_margin"]       # no margin guide in numbers: no step
     guide_text = (f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in (ge, gr)))}): EPS {eps_fig} ({ge['eps_guide_note']}); sales growth "
                   f"{pct_range(*gr['rev_guide_cc'])} excluding currency for the year and {pct_range(*fwd)} for {gq['q_period']}; no margin guide")
-    if "q_side_quote" in gq:                           # the same guide without the divested business: words only (the ACN rule)
-        guide_text += f". The release adds: '{gq['q_side_quote'].rstrip('.')}'"
+    side = [g[k].rstrip(".") for g, k in ((gr, "rev_side_quote"), (gq, "q_side_quote")) if k in g]
+    if side:                                           # the same guide without the divested or acquired business: words only (the ACN rule)
+        guide_text += f". The release adds: '{'. '.join(side)}'"
     guide_ids = [g["source"] for g in guides]
 
     # ── dividend: the latest quarterly rate a filing states as declared, times four (a 10-K, or a later 10-Q or release) ──
@@ -250,12 +261,17 @@ def build(as_of, facts, raw, spx, engine, out):
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(yr, key=lambda d: px[d][2])
 
-    # ── era-dependent text, from facts only: OFFSHORE, the one live theme, is scoped to IT services ──
-    live = [k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of]
-    assert live == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for BAX first", live)
+    # ── era-dependent text, from facts only: OFFSHORE and, from 2012-10-30, CLOUD are scoped to IT ──
+    live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for BAX first", live)
     stage, watch, factors, why = "none", [], [], h["why"]
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers healthcare products"
     theme_summary = "no theme in the registry is live for a healthcare products company on this date; none has dated evidence"
+    if len(live) > 1:                                  # (BAX 2010-2013) every live theme with its registered scope (the SYK, MMM and MDT wording)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why = why.rstrip(".") + (f"; no disruption theme in the registry is live for a healthcare products company on this date (of the live themes, {scopes}: "
+                                 f"none names healthcare products), so the watch list is empty; {h['cloud_note']}.")
+        theme_summary = "no theme in the registry is live for a healthcare products company on this date (CLOUD and OFFSHORE are scoped to IT)"
     key_tail = ("BioScience is the largest business;\n"
                 "  the bear needs its plasma and recombinant proteins and the hospital and dialysis lines to slow at once.")
     kind, pit_risk = "DURABLE", 2
@@ -278,7 +294,7 @@ def build(as_of, facts, raw, spx, engine, out):
     exchange, listed = listing[-1]["exchange"], listing[-1]["symbol"]
     groups = [tuple(g) for g in h["groups"]]
     business_line, groups_basis = h["business_line"], h["groups_basis"]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + split_ids
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + [x for p in prints for x in p.get("restated_by", [])] + guide_ids + split_ids
            + [listing[-1]["source"]] + div_ids)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
