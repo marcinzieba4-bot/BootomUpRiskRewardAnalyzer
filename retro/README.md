@@ -120794,7 +120794,7 @@ model was built or any EBAY outcome computed:
   2,688x, which puts the ten-year median at 63-84x and the EPP floor at 51-56x once FY2007 leaves (94x before).
 - **Current-FY EPS: the fiscal-year GAAP range's midpoint** from the release's guidance table: FY2008 $1.27-1.31, $1.35-1.40, $1.37-1.42, $1.32-1.34. **FY2009 has no range in any
   filing** (the 2009 releases guide one quarter), so FY2008's $1.36 stands from the Q4 FY08 release (the BKNG FY2009 rule).
-- **January 2008 (three dates) runs on $0.20:** the October 2007 range, $0.19-0.21, holds the impairment and is used as published (no r2 rule excludes a guided year: the MRK, CVS and
+- **January 2008 (three dates) runs on $0.20:** the October 2007 range, $0.19-0.21, holds the impairment and is used as published (no r2 rule excludes a guided year: the LLY, CVS and
   PFE reading). It gives 142-157x, and with it the only RICH classes of the range.
 - **Forward growth: the next quarter's revenue range against the same quarter a year before,** both from one release: +22.1% to +25.0% (Q4 FY07), +13.1/+15.9, +14.5/+17.2,
   +11.2/+13.8, -7.4/-0.5, -17.9/-6.5, -15.7/-6.6, -3.2/+1.5, +8.1/+13.0% (Q4 FY09).
