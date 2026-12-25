@@ -22,7 +22,8 @@ was built or scored):
   - dividend: the latest declared quarterly rate, each from the first filing that states it (0 once ended);
   - notices (the conservatorship, the listing, Treasury's commitment): text from their own dates; no scored input reads them.
   - listing (2010-2013): the NYSE (FNM), over the counter from the effective date of the Form 25, the new symbol from the first filing that
-    states it ('listings', display only); CLOUD, live from 2012-10-30, is read on the 10-K in force ('cloud_note').
+    states it ('listings', display only); CLOUD, live from 2012-10-30, is read on the 10-K in force ('cloud_note');
+  - ECOMMERCE, STREAMING and ENERGY_TRANSITION (2014-2017) are read on the 10-K in force from each theme's first day ('theme_notes').
 The builder refuses guides, events, company names, distributions and any later live theme until an encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
@@ -33,6 +34,7 @@ Output goes to staging/retrospective/FNMA.
 Usage
   python3 retro/build_fnma.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_fnma.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_fnma.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/FNMA/<AS_OF>
 """
 import argparse
@@ -143,6 +145,10 @@ def engine_text(engine, latest, age):
         swaps.append(("bp of revenue now) rising further", "bp of revenue now) turning up"))
     if latest["delinquency_pct"] < 0:
         swaps += [("on a year ago) still climbing.", "on a year ago) climbing again."), ("Seriously delinquent loans keep rising", "Seriously delinquent loans rise again")]
+    if latest["published"] >= "2014-01-01" and latest["credit_cost"] >= 0 and latest["pretax_margin"] > 0:   # an expense inside a pre-tax profit
+        swaps.append(("bp YoY): what must turn before earnings can", "bp YoY): the pre-tax profit carries them"))
+    if latest["credit_cost"] < 0 and latest["credit_cost_bp"] > 0 and latest["published"] >= "2014-01-01":   # an income that shrinks
+        swaps.append(("bp of revenue now) rising further", "bp of revenue now, still an income) rising further"))
     if age == 1 and latest["published"] >= "2010-01-01":
         swaps += [("median of a multiple on past profit: the market does\n  not expect the EPS in use to return.", "median of its own multiples: the market does\n"
                    "  not pay for the EPS in use as it did before the loss years."),
@@ -183,7 +189,7 @@ def build(as_of, facts, raw, spx, engine, out):
     prints = [p for p in public if guide_fy(p) >= first_fy]
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
-    # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage (not needed in 2008-2013:
+    # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage (not needed in 2008-2017:
     # each 10-K is public on its Q4 release's day); a year at or before the vintage's latest never comes back
     h = {**h, "extended": ""}
     for p in prints:
@@ -251,7 +257,7 @@ def build(as_of, facts, raw, spx, engine, out):
     notes = sorted(notes.values(), key=lambda x: x["published"])
     age = cur_fy - last_fy
     anchor = (f"The EPS in use is FY{last_fy}'s, earned on {h['anchor_shares_m']:,.0f}M diluted shares; the latest quarter's count is "
-              f"{latest['diluted_shares_m']:,.0f}M and its EPS {'a loss' if latest['eps_q'] < 0 else 'positive'}")
+              f"{latest['diluted_shares_m']:,.0f}M and its EPS {'a loss' if latest['eps_q'] < 0 else 'positive' if latest['eps_q'] > 0 else '$0.00'}")
     if age > 1:
         anchor += f"; FY{last_fy + 1}" + (f" to FY{cur_fy - 1} are loss years" if age > 2 else " is a loss year") + " and left out, so every multiple here is on past profit"
     caution = (f"EPS is FY{last_fy}'s, " + ("the last profitable year" if age > 1 else "the last full year")
@@ -308,7 +314,14 @@ def build(as_of, facts, raw, spx, engine, out):
         a, cl = "(OFFSHORE is scoped to IT services)", themes["CLOUD"]
         assert why.count(a) == 1, (as_of, "the why's theme scope moved")
         why = why.replace(a, f"(OFFSHORE is scoped to IT services; CLOUD, live from {cl['live_from']}, is scoped to '{cl['scope']}', and {h['cloud_note']})")
-    unread = [k for k in live if k not in ("OFFSHORE", "CLOUD")]
+    # ECOMMERCE, STREAMING and ENERGY_TRANSITION (2014-2017): each read on the 10-K in force, from the theme's own first day
+    notes_t = h.get("theme_notes", {})
+    for k in (k for k in live if k not in ("OFFSHORE", "CLOUD") and k in notes_t):
+        a, t = f"and {h['cloud_note']}" if k == "ECOMMERCE" else tail_, themes[k]
+        assert why.count(a) == 1, (as_of, k, "the why's theme scope moved")
+        tail_ = f"; {k}, live from {t['live_from']}, is scoped to '{t['scope']}', and {notes_t[k]}"
+        why = why.replace(a, a + tail_)
+    unread = [k for k in live if k not in ("OFFSHORE", "CLOUD") and k not in notes_t]
     if unread:
         sys.exit(f"{as_of}: the FNMA builder has no reading of the live theme(s) {unread} on Fannie Mae's filings; decide one first")
 
