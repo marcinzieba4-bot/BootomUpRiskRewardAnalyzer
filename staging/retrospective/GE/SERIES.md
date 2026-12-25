@@ -526,3 +526,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $17.82 | General Electric Company, Q3 2017 results | 2.05 | +0.85 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -30.9% | -53.4pp | -43.9% | ✗ |
 | 2017-12-22 | $17.50 | General Electric Company, Q3 2017 results | 2.05 | +0.87 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -31.4% | -55.3pp | -42.4% | ✗ |
 | 2017-12-29 | $17.45 | General Electric Company, Q3 2017 results | 2.05 | +0.87 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -31.0% | -56.0pp | -41.8% | ✗ |
+| 2018-01-05 | $18.54 | General Electric Company, Q3 2017 results | 2.05 | +0.60 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -30.6% | -52.5pp | -44.9% | ✗ |
+| 2018-01-12 | $18.76 | General Electric Company, Q3 2017 results | 2.05 | +0.59 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -33.1% | -54.2pp | -45.1% | ✗ |
+| 2018-01-19 | $16.26 | General Electric Company, Q3 2017 results | 2.05 | +0.96 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -21.9% | -44.1pp | -36.3% | ✗ |
+| 2018-01-25 | $16.18 | General Electric Company, Q4 and full-year 2017 results | 1.35 | -0.44 | 1.13x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -22.2% | -42.0pp | -35.7% | ✗ |
+| 2018-02-02 | $15.64 | General Electric Company, Q4 and full-year 2017 results | 1.35 | -0.31 | 1.02x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -14.6% | -35.3pp | -33.0% | ✗ |
+| 2018-02-09 | $14.94 | General Electric Company, Q4 and full-year 2017 results | 1.35 | -0.22 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -7.9% | -39.1pp | -29.5% | ✗ |
+| 2018-02-16 | $15.05 | General Electric Company, Q4 and full-year 2017 results | 1.35 | -0.23 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -8.6% | -36.1pp | -29.6% | ✗ |
+| 2018-02-23 | $14.49 | General Electric Company, Q4 and full-year 2017 results | 1.35 | -0.17 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -10.1% | -35.4pp | -26.5% | ✗ |
+| 2018-03-02 | $14.12 | General Electric Company, Q4 and full-year 2017 results | 1.35 | -0.12 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -15.4% | -34.2pp | -24.5% | ✗ |
+| 2018-03-09 | $14.94 | General Electric Company, Q4 and full-year 2017 results | 1.35 | -0.23 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -40.8% | -43.0pp | -28.6% | ✗ |
+| 2018-03-16 | $14.31 | General Electric Company, Q4 and full-year 2017 results | 1.35 | -0.15 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -49.5% | -40.5pp | -25.8% | ✗ |
+| 2018-03-23 | $13.07 | General Electric Company, Q4 and full-year 2017 results | 1.35 | -0.03 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -49.1% | -39.7pp | -19.3% | ✗ |
+| 2018-03-29 | $13.48 | General Electric Company, Q4 and full-year 2017 results | 1.35 | -0.06 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -39.0% | -39.5pp | -22.0% | ✗ |
+| 2018-04-06 | $13.06 | General Electric Company, Q4 and full-year 2017 results | 1.35 | -0.02 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -40.1% | -46.3pp | -20.1% | ✗ |
+| 2018-04-13 | $13.49 | General Electric Company, Q4 and full-year 2017 results | 1.35 | -0.06 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -43.6% | -51.8pp | -22.8% | ✗ |
+| 2018-04-20 | $14.54 | General Electric Company, Q1 2018 results | 2.15 | +0.84 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -51.4% | -61.1pp | -28.8% | ✗ |
+| 2018-04-27 | $14.38 | General Electric Company, Q1 2018 results | 2.15 | +0.85 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -51.4% | -63.2pp | -28.4% | ✗ |
+| 2018-05-04 | $14.10 | General Electric Company, Q1 2018 results | 2.15 | +0.89 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -52.1% | -62.8pp | -27.5% | ✗ |
+| 2018-05-11 | $14.60 | General Electric Company, Q1 2018 results | 2.15 | +0.83 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -53.8% | -65.1pp | -30.6% | ✗ |
+| 2018-05-18 | $14.97 | General Electric Company, Q1 2018 results | 2.15 | +0.79 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -54.4% | -67.2pp | -32.9% | ✗ |
+| 2018-05-25 | $14.63 | General Electric Company, Q1 2018 results | 2.15 | +0.83 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -52.4% | -65.0pp | -31.7% | ✗ |
+| 2018-06-01 | $14.10 | General Electric Company, Q1 2018 results | 2.15 | +0.89 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -48.0% | -63.7pp | -29.5% | ✗ |
+| 2018-06-08 | $13.93 | General Electric Company, Q1 2018 results | 2.15 | +0.91 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -34.7% | -54.8pp | -29.0% | ✗ |
+| 2018-06-15 | $13.30 | General Electric Company, Q1 2018 results | 2.15 | +0.98 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -42.0% | -56.3pp | -26.0% | ✗ |
+| 2018-06-22 | $13.05 | General Electric Company, Q1 2018 results | 2.15 | +1.00 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -42.5% | -59.6pp | -25.1% | ✗ |
+| 2018-06-29 | $13.61 | General Electric Company, results of the strategic review | 2.15 | +0.94 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -46.6% | -63.0pp | -28.8% | ✗ |
+| 2018-07-06 | $13.85 | General Electric Company, results of the strategic review | 2.15 | +0.92 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -46.0% | -65.2pp | -30.4% | ✗ |
+| 2018-07-13 | $13.89 | General Electric Company, results of the strategic review | 2.15 | +0.91 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -48.4% | -65.0pp | -31.2% | ✗ |
+| 2018-07-20 | $13.12 | General Electric Company, Q2 2018 results | 2.00 | +0.77 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -44.1% | -64.0pp | -27.6% | ✗ |
+| 2018-07-27 | $13.06 | General Electric Company, Q2 2018 results | 2.00 | +0.77 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -45.1% | -63.9pp | -27.8% | ✗ |
+| 2018-08-03 | $13.14 | General Electric Company, Q2 2018 results | 2.00 | +0.77 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -50.2% | -70.0pp | -28.9% | ✗ |
+| 2018-08-10 | $12.77 | General Electric Company, Q2 2018 results | 2.00 | +0.80 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -44.2% | -66.6pp | -27.3% | ✗ |
+| 2018-08-17 | $12.30 | General Electric Company, Q2 2018 results | 2.00 | +0.85 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -43.7% | -66.2pp | -24.9% | ✗ |
+| 2018-08-24 | $12.50 | General Electric Company, Q2 2018 results | 2.00 | +0.83 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -43.3% | -66.4pp | -26.4% | ✗ |
+| 2018-08-31 | $12.94 | General Electric Company, Q2 2018 results | 2.00 | +0.78 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -45.4% | -70.0pp | -29.1% | ✗ |
+| 2018-09-07 | $12.40 | General Electric Company, Q2 2018 results | 2.00 | +0.84 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -44.6% | -67.6pp | -26.4% | ✗ |
+| 2018-09-14 | $12.68 | General Electric Company, Q2 2018 results | 2.00 | +0.80 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -49.0% | -69.2pp | -28.5% | ✗ |
+| 2018-09-21 | $12.17 | General Electric Company, Q2 2018 results | 2.00 | +0.87 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -45.1% | -60.9pp | -26.0% | ✗ |
+| 2018-09-28 | $11.29 | General Electric Company, Q2 2018 results | 2.00 | +0.94 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -42.2% | -60.9pp | -20.8% | ✗ |
+| 2018-10-05 | $13.18 | General Electric Company, Q2 2018 results | 2.00 | +0.75 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -48.8% | -70.7pp | -32.5% | ✗ |
+| 2018-10-12 | $12.32 | General Electric Company, Q2 2018 results | 2.00 | +0.84 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -41.7% | -73.4pp | -28.1% | ✗ |
+| 2018-10-19 | $12.56 | General Electric Company, Q2 2018 results | 2.00 | +0.82 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -39.0% | -66.8pp | -29.8% | ✗ |
+| 2018-10-26 | $11.30 | General Electric Company, Q2 2018 results | 2.00 | +0.94 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -31.3% | -63.5pp | -22.3% | ✗ |
+| 2018-10-31 | $10.10 | General Electric Company, Q3 2018 results | 1.35 | +0.14 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -22.8% | -47.6pp | -13.3% | ✗ |
+| 2018-11-09 | $8.58 | General Electric Company, Q3 2018 results | 1.35 | +0.28 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.7% | -25.0pp | +1.1% | ✗ |
+| 2018-11-16 | $8.02 | General Electric Company, Q3 2018 results | 1.35 | +0.33 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.1% | -11.4pp | +7.5% | ✗ |
+| 2018-11-23 | $7.57 | General Electric Company, Q3 2018 results | 1.35 | +0.38 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.4% | -0.6pp | +13.5% | ✓ |
+| 2018-11-30 | $7.50 | General Electric Company, Q3 2018 results | 1.35 | +0.38 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.3% | +6.9pp | +14.3% | ✓ |
+| 2018-12-07 | $7.01 | General Electric Company, Q3 2018 results | 1.35 | +0.43 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.3% | +18.0pp | +22.2% | ✓ |
+| 2018-12-14 | $7.10 | General Electric Company, Q3 2018 results | 1.35 | +0.42 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.8% | +15.5pp | +20.6% | ✓ |
+| 2018-12-21 | $7.15 | General Electric Company, Q3 2018 results | 1.35 | +0.42 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.8% | +0.3pp | +19.7% | ✓ |
+| 2018-12-28 | $7.51 | General Electric Company, Q3 2018 results | 1.35 | +0.38 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.5% | -6.3pp | +13.9% | ✓ |
+| 2019-01-04 | $8.23 | General Electric Company, Q3 2018 results | 1.35 | +0.31 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.3% | -17.3pp | +3.7% | ✓ |
+| 2019-01-11 | $8.94 | General Electric Company, Q3 2018 results | 1.35 | +0.24 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.1% | -16.5pp | -4.7% | ✓ |
+| 2019-01-18 | $9.06 | General Electric Company, Q3 2018 results | 1.35 | +0.23 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.0% | -14.3pp | -6.2% | ✗ |
+| 2019-01-25 | $9.16 | General Electric Company, Q3 2018 results | 1.35 | +0.22 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.7% | -23.2pp | -7.1% | ✗ |
+| 2019-02-01 | $10.19 | General Electric Company, Q4 and full-year 2018 results | 3.00 | +2.14 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.4% | -33.1pp | -16.8% | ✗ |
+| 2019-02-08 | $9.81 | General Electric Company, Q4 and full-year 2018 results | 3.00 | +2.17 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.9% | -24.6pp | -13.8% | ✗ |
+| 2019-02-15 | $10.09 | General Electric Company, Q4 and full-year 2018 results | 3.00 | +2.14 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.7% | -23.9pp | -16.6% | ✗ |
+| 2019-02-22 | $10.17 | General Electric Company, Q4 and full-year 2018 results | 3.00 | +2.14 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.6% | -14.1pp | -17.2% | ✗ |
+| 2019-03-01 | $10.27 | General Electric Company, Q4 and full-year 2018 results | 3.00 | +2.13 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.4% | -14.5pp | -20.8% | ✗ |
+| 2019-03-08 | $9.58 | General Electric Company, Q4 and full-year 2018 results | 3.00 | +2.18 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.7% | +5.5pp | -14.5% | ✓ |
+| 2019-03-15 | $9.96 | General Electric Company, Q4 and full-year 2018 results | 3.00 | +2.15 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.8% | -9.7pp | -16.8% | ✓ |
+| 2019-03-22 | $9.98 | General Electric Company, Q4 and full-year 2018 results | 3.00 | +2.15 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.4% | -12.3pp | -15.6% | ✓ |
+| 2019-03-29 | $9.99 | General Electric Company, Q4 and full-year 2018 results | 3.00 | +2.15 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.4% | -13.7pp | -14.6% | ✗ |
+| 2019-04-05 | $10.01 | General Electric Company, Q4 and full-year 2018 results | 3.00 | +2.15 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.3% | -9.5pp | -13.8% | ✓ |
+| 2019-04-12 | $9.00 | General Electric Company, Q4 and full-year 2018 results | 3.00 | +2.23 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.9% | +6.1pp | -2.8% | ✓ |
+| 2019-04-18 | $9.35 | General Electric Company, Q4 and full-year 2018 results | 3.00 | +2.20 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.1% | -3.7pp | -5.2% | ✓ |
+| 2019-04-26 | $9.57 | General Electric Company, Q4 and full-year 2018 results | 3.00 | +2.18 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.6% | -3.6pp | -5.7% | ✓ |
+| 2019-05-01 | $10.10 | General Electric Company, Q1 2019 results | 2.45 | +1.37 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.7% | -16.2pp | -9.5% | ✗ |
+| 2019-05-10 | $10.13 | General Electric Company, Q1 2019 results | 2.45 | +1.37 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.6% | -16.4pp | -8.2% | ✓ |
+| 2019-05-17 | $10.00 | General Electric Company, Q1 2019 results | 2.45 | +1.38 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.3% | -17.0pp | -5.6% | ✓ |
+| 2019-05-24 | $9.45 | General Electric Company, Q1 2019 results | 2.45 | +1.43 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.3% | -11.9pp | +1.3% | ✓ |
+| 2019-05-31 | $9.44 | General Electric Company, Q1 2019 results | 2.45 | +1.43 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.8% | -6.9pp | +2.6% | ✓ |
+| 2019-06-07 | $9.98 | General Electric Company, Q1 2019 results | 2.45 | +1.38 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.2% | -10.5pp | -1.7% | ✓ |
+| 2019-06-14 | $10.23 | General Electric Company, Q1 2019 results | 2.45 | +1.36 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.5% | -18.5pp | -2.9% | ✓ |
+| 2019-06-21 | $10.48 | General Electric Company, Q1 2019 results | 2.45 | +1.31 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.6% | -20.4pp | -4.1% | ✗ |
+| 2019-06-28 | $10.50 | General Electric Company, Q1 2019 results | 2.45 | +1.31 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.5% | -26.2pp | -3.1% | ✗ |
+| 2019-07-05 | $10.50 | General Electric Company, Q1 2019 results | 2.45 | +1.31 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.0% | -21.1pp | -2.1% | ✗ |
+| 2019-07-12 | $10.37 | General Electric Company, Q1 2019 results | 2.45 | +1.32 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.2% | -21.9pp | +0.3% | ✗ |
+| 2019-07-19 | $10.04 | General Electric Company, Q1 2019 results | 2.45 | +1.34 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.3% | -26.5pp | +4.7% | ✗ |
+| 2019-07-26 | $10.51 | General Electric Company, Q1 2019 results | 2.45 | +1.31 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.7% | -26.1pp | +1.2% | ✗ |
+| 2019-08-01 | $10.08 | General Electric Company, Q2 2019 results | 1.70 | +0.61 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.3% | -23.3pp | +6.7% | ✗ |
+| 2019-08-09 | $9.15 | General Electric Company, Q2 2019 results | 1.70 | +0.69 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.6% | -12.9pp | +19.0% | ✓ |
+| 2019-08-16 | $8.79 | General Electric Company, Q2 2019 results | 1.70 | +0.72 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.9% | -10.8pp | +25.4% | ✓ |
+| 2019-08-23 | $7.97 | General Electric Company, Q2 2019 results | 1.70 | +0.79 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.4% | -1.6pp | +39.8% | ✓ |
+| 2019-08-30 | $8.25 | General Electric Company, Q2 2019 results | 1.70 | +0.76 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.3% | +1.8pp | +36.7% | ✓ |
+| 2019-09-06 | $8.71 | General Electric Company, Q2 2019 results | 1.70 | +0.72 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.2% | -4.6pp | +30.9% | ✓ |
+| 2019-09-13 | $9.34 | General Electric Company, Q2 2019 results | 1.70 | +0.67 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.6% | -11.5pp | +23.3% | ✓ |
+| 2019-09-20 | $9.37 | General Electric Company, Q2 2019 results | 1.70 | +0.67 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.9% | -15.4pp | +24.2% | ✓ |
+| 2019-09-27 | $9.04 | General Electric Company, Q2 2019 results | 1.70 | +0.70 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.6% | -7.1pp | +30.1% | ✓ |
+| 2019-10-04 | $8.57 | General Electric Company, Q2 2019 results | 1.70 | +0.74 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.9% | +4.5pp | +38.9% | ✓ |
+| 2019-10-11 | $8.80 | General Electric Company, Q2 2019 results | 1.70 | +0.72 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.8% | -1.8pp | +36.7% | ✓ |
+| 2019-10-18 | $8.96 | General Electric Company, Q2 2019 results | 1.70 | +0.70 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.1% | -7.7pp | +35.6% | ✓ |
+| 2019-10-25 | $9.00 | General Electric Company, Q2 2019 results | 1.70 | +0.70 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.1% | -7.7pp | +36.3% | ✓ |
+| 2019-10-31 | $9.98 | General Electric Company, Q3 2019 results | 2.10 | +1.07 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.2% | -23.0pp | +24.0% | ✓ |
+| 2019-11-08 | $11.52 | General Electric Company, Q3 2019 results | 2.10 | +0.95 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.3% | -37.1pp | +8.4% | ✗ |
+| 2019-11-15 | $11.52 | General Electric Company, Q3 2019 results | 2.10 | +0.95 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.4% | -37.1pp | +9.2% | ✗ |
+| 2019-11-22 | $11.55 | General Electric Company, Q3 2019 results | 2.10 | +0.94 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.0% | -44.0pp | +9.4% | ✗ |
+| 2019-11-29 | $11.27 | General Electric Company, Q3 2019 results | 2.10 | +0.96 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.8% | -41.6pp | +12.5% | ✗ |
+| 2019-12-06 | $11.10 | General Electric Company, Q3 2019 results | 2.10 | +0.98 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.8% | -40.5pp | +14.4% | ✗ |
+| 2019-12-13 | $11.34 | General Electric Company, Q3 2019 results | 2.10 | +0.96 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.4% | -47.2pp | +12.2% | ✗ |
+| 2019-12-20 | $11.03 | General Electric Company, Q3 2019 results | 2.10 | +0.98 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.7% | -42.7pp | +15.4% | ✗ |
+| 2019-12-27 | $11.18 | General Electric Company, Q3 2019 results | 2.10 | +0.97 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.5% | -44.8pp | +14.0% | ✗ |
+| 2020-01-03 | $11.97 | General Electric Company, Q3 2019 results | 2.10 | +0.89 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.2% | -50.5pp | +6.6% | ✗ |
+| 2020-01-10 | $11.67 | General Electric Company, Q3 2019 results | 2.10 | +0.92 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.2% | -39.2pp | +9.6% | ✗ |
+| 2020-01-17 | $11.81 | General Electric Company, Q3 2019 results | 2.10 | +0.90 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.9% | -33.6pp | +8.5% | ✗ |
+| 2020-01-24 | $11.71 | General Electric Company, Q3 2019 results | 2.10 | +0.92 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.1% | -33.1pp | +9.6% | ✗ |
+| 2020-01-30 | $12.73 | General Electric Company, Q4 and full-year 2019 results | 2.40 | +1.21 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.9% | -47.3pp | +0.9% | ✗ |
+| 2020-02-07 | $12.83 | General Electric Company, Q4 and full-year 2019 results | 2.40 | +1.20 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -2.0% | -40.1pp | +0.2% | ✗ |
+| 2020-02-14 | $12.83 | General Electric Company, Q4 and full-year 2019 results | 2.40 | +1.20 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -5.3% | -38.7pp | +0.3% | ✗ |
+| 2020-02-21 | $12.25 | General Electric Company, Q4 and full-year 2019 results | 2.40 | +1.25 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.8% | -38.4pp | +5.2% | ✗ |
+| 2020-02-28 | $10.88 | General Electric Company, Q4 and full-year 2019 results | 2.40 | +1.25 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.5% | -40.8pp | +18.2% | ✗ |
+| 2020-03-06 | $9.40 | General Electric Company, Q4 and full-year 2019 results | 2.40 | +1.38 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.3% | -29.8pp | +36.5% | ✗ |
+| 2020-03-13 | $7.85 | General Electric Company, Q4 and full-year 2019 results | 2.40 | +1.52 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.0% | -12.2pp | +63.0% | ✓ |
+| 2020-03-20 | $6.52 | General Electric Company, Q4 and full-year 2019 results | 2.40 | +1.87 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +84.5% | -14.8pp | +95.7% | ✓ |
+| 2020-03-27 | $7.62 | General Electric Company, Q4 and full-year 2019 results | 2.40 | +1.54 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.3% | -27.8pp | +67.2% | ✓ |
+| 2020-04-03 | $6.73 | General Electric Company, Q4 and full-year 2019 results | 2.40 | +1.87 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.0% | -14.1pp | +88.9% | ✓ |
+| 2020-04-09 | $7.14 | General Electric Company, Q4 and full-year 2019 results | 2.40 | +1.59 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.2% | -6.7pp | +77.4% | ✓ |
+| 2020-04-17 | $6.84 | General Electric Company, Q4 and full-year 2019 results | 2.40 | +1.85 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +67.2% | +10.5pp | +84.6% | ✓ |
+| 2020-04-24 | $6.26 | General Electric Company, Q4 and full-year 2019 results | 2.40 | +1.87 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.1% | +24.6pp | +101.1% | ✓ |
+| 2020-04-30 | $6.80 | General Electric Company, Q1 2020 results | 1.60 | +0.63 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.2% | -7.5pp | +84.2% | ✓ |
+| 2020-05-08 | $6.29 | General Electric Company, Q1 2020 results | 1.60 | +0.69 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.7% | +12.2pp | +98.0% | ✓ |
+| 2020-05-15 | $5.49 | General Electric Company, Q1 2020 results | 1.60 | +0.95 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +72.3% | +28.0pp | +125.5% | ✓ |
+| 2020-05-22 | $6.41 | General Electric Company, Q1 2020 results | 1.60 | +0.68 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.0% | +12.3pp | +92.0% | ✓ |
+| 2020-05-29 | $6.57 | General Electric Company, Q1 2020 results | 1.60 | +0.66 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.1% | +10.9pp | +86.0% | ✓ |
+| 2020-06-05 | $7.88 | General Electric Company, Q1 2020 results | 1.60 | +0.51 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.1% | -9.0pp | +54.2% | ✗ |
+| 2020-06-12 | $7.25 | General Electric Company, Q1 2020 results | 1.60 | +0.58 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.9% | -8.0pp | +66.5% | ✗ |
+| 2020-06-19 | $7.15 | General Electric Company, Q1 2020 results | 1.60 | +0.59 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.5% | -5.8pp | +67.4% | ✗ |
+| 2020-06-26 | $6.48 | General Electric Company, Q1 2020 results | 1.60 | +0.67 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.5% | -3.4pp | +83.5% | ✗ |
+| 2020-07-02 | $6.82 | General Electric Company, Q1 2020 results | 1.60 | +0.63 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.6% | -8.2pp | +72.8% | ✗ |
+| 2020-07-10 | $6.69 | General Electric Company, Q1 2020 results | 1.60 | +0.64 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.4% | -6.7pp | +74.9% | ✗ |
+| 2020-07-17 | $7.07 | General Electric Company, Q1 2020 results | 1.60 | +0.60 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.3% | -11.0pp | +64.1% | ✗ |
+| 2020-07-24 | $6.86 | General Electric Company, Q1 2020 results | 1.60 | +0.62 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.4% | -1.3pp | +67.9% | ✗ |
+| 2020-07-30 | $6.26 | General Electric Company, Q2 2020 results | 1.15 | +0.08 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.9% | +18.1pp | +82.7% | ✓ |
+| 2020-08-07 | $6.40 | General Electric Company, Q2 2020 results | 1.15 | +0.06 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.5% | +19.4pp | +77.6% | ✓ |
+| 2020-08-14 | $6.66 | General Electric Company, Q2 2020 results | 1.15 | +0.02 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.2% | +21.0pp | +69.6% | ✓ |
+| 2020-08-21 | $6.31 | General Electric Company, Q2 2020 results | 1.15 | +0.07 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.2% | +27.5pp | +78.2% | ✓ |
+| 2020-08-28 | $6.61 | General Electric Company, Q2 2020 results | 1.15 | +0.03 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +43.6% | +24.6pp | +69.0% | ✓ |
+| 2020-09-04 | $6.42 | General Electric Company, Q2 2020 results | 1.15 | +0.06 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.3% | +24.4pp | +72.8% | ✓ |
+| 2020-09-11 | $5.95 | General Electric Company, Q2 2020 results | 1.15 | +0.13 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.9% | +31.7pp | +85.5% | ✓ |
+| 2020-09-18 | $6.88 | General Electric Company, Q2 2020 results | 1.15 | -0.01 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.8% | +1.6pp | +59.3% | ✓ |
+| 2020-09-25 | $6.11 | General Electric Company, Q2 2020 results | 1.15 | +0.10 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.2% | +17.7pp | +77.9% | ✓ |
+| 2020-10-02 | $6.39 | General Electric Company, Q2 2020 results | 1.15 | +0.06 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.4% | +11.8pp | +68.5% | ✓ |
+| 2020-10-09 | $6.84 | General Electric Company, Q2 2020 results | 1.15 | -0.01 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.2% | +11.1pp | +56.0% | ✓ |
+| 2020-10-16 | $7.29 | General Electric Company, Q2 2020 results | 1.15 | -0.12 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.0% | +10.6pp | +45.1% | ✓ |
+| 2020-10-23 | $7.63 | General Electric Company, Q2 2020 results | 1.15 | -0.17 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.3% | +8.7pp | +37.5% | ✓ |
+| 2020-10-29 | $7.37 | General Electric Company, Q3 2020 results | 1.15 | -0.02 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.9% | +12.5pp | +41.4% | ✓ |
+| 2020-11-06 | $8.09 | General Electric Company, Q3 2020 results | 1.15 | -0.11 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.3% | +15.4pp | +27.9% | ✓ |
+| 2020-11-13 | $9.25 | General Electric Company, Q3 2020 results | 1.15 | -0.25 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +17.5% | +2.9pp | +11.2% | ✓ |
+| 2020-11-20 | $9.76 | General Electric Company, Q3 2020 results | 1.15 | -0.31 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +10.3% | -4.5pp | +5.0% | ✗ |
+| 2020-11-27 | $10.40 | General Electric Company, Q3 2020 results | 1.15 | -0.41 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +6.7% | -7.2pp | -1.7% | ✗ |
+| 2020-12-04 | $10.88 | General Electric Company, Q3 2020 results | 1.15 | -0.50 | 0.86x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +0.6% | -12.7pp | -6.3% | ✓ |
+| 2020-12-11 | $11.16 | General Electric Company, Q3 2020 results | 1.15 | -0.56 | 0.92x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -8.1% | -18.6pp | -8.9% | ✓ |
+| 2020-12-18 | $10.81 | General Electric Company, Q3 2020 results | 1.15 | -0.48 | 0.85x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -9.5% | -16.5pp | -6.2% | ✗ |
+| 2020-12-24 | $10.65 | General Electric Company, Q3 2020 results | 1.15 | -0.46 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -3.3% | -10.3pp | -5.0% | ✓ |
+| 2020-12-31 | $10.80 | General Electric Company, Q3 2020 results | 1.15 | -0.48 | 0.85x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -2.3% | -7.8pp | -6.6% | ✓ |
+| 2021-01-08 | $11.34 | General Electric Company, Q3 2020 results | 1.15 | -0.60 | 0.96x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +2.3% | -2.7pp | -11.3% | ✓ |
+| 2021-01-15 | $11.33 | General Electric Company, Q3 2020 results | 1.15 | -0.60 | 0.96x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +14.1% | +4.8pp | -11.3% | ✗ |
+| 2021-01-22 | $11.11 | General Electric Company, Q3 2020 results | 1.15 | -0.55 | 0.91x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +12.7% | +6.1pp | -9.6% | ✗ |
+| 2021-01-27 | $11.38 | General Electric Company, Q4 and full-year 2020 results | 1.60 | +0.69 | -0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.8% | +6.2pp | -11.4% | ✓ |
+| 2021-02-05 | $11.40 | General Electric Company, Q4 and full-year 2020 results | 1.60 | +0.68 | -0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.8% | +6.4pp | -11.4% | ✓ |
+| 2021-02-12 | $11.73 | General Electric Company, Q4 and full-year 2020 results | 1.60 | +0.38 | -0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.7% | +4.7pp | -13.8% | ✓ |
+| 2021-02-19 | $12.02 | General Electric Company, Q4 and full-year 2020 results | 1.60 | +0.28 | -0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.3% | +3.8pp | -15.7% | ✓ |
+| 2021-02-26 | $12.54 | General Electric Company, Q4 and full-year 2020 results | 1.60 | +0.07 | -0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.3% | -0.1pp | -19.0% | ✗ |
+| 2021-03-05 | $13.60 | General Electric Company, Q4 and full-year 2020 results | 1.60 | -0.20 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +2.2% | -6.3pp | -25.0% | ✗ |
+| 2021-03-12 | $12.58 | General Electric Company, Q4 and full-year 2020 results | 1.60 | +0.05 | -0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.5% | +15.5pp | -18.4% | ✓ |
+| 2021-03-19 | $13.22 | General Electric Company, Q4 and full-year 2020 results | 1.60 | -0.14 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +10.0% | +6.7pp | -22.0% | ✓ |
+| 2021-03-26 | $12.99 | General Electric Company, Q4 and full-year 2020 results | 1.60 | -0.09 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +13.3% | +10.2pp | -20.2% | ✓ |
+| 2021-04-01 | $13.28 | General Electric Company, Q4 and full-year 2020 results | 1.60 | -0.15 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +15.9% | +10.6pp | -21.4% | ✓ |
+| 2021-04-09 | $13.60 | General Electric Company, Q4 and full-year 2020 results | 1.60 | -0.20 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +10.8% | +8.4pp | -22.8% | ✓ |
+| 2021-04-16 | $13.39 | General Electric Company, Q4 and full-year 2020 results | 1.60 | -0.17 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +14.8% | +13.0pp | -21.0% | ✓ |
+| 2021-04-23 | $13.55 | General Electric Company, Q4 and full-year 2020 results | 1.60 | -0.20 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.2% | +16.4pp | -21.3% | ✓ |
+| 2021-04-28 | $13.20 | General Electric Company, Q1 2021 results | 1.35 | -0.11 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.7% | +18.1pp | -18.4% | ✓ |
+| 2021-05-07 | $13.30 | General Electric Company, Q1 2021 results | 1.35 | -0.15 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +21.3% | +20.6pp | -18.0% | ✓ |
+| 2021-05-14 | $13.26 | General Electric Company, Q1 2021 results | 1.35 | -0.19 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.9% | +18.2pp | -16.7% | ✓ |
+| 2021-05-21 | $13.23 | General Electric Company, Q1 2021 results | 1.35 | -0.18 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +26.8% | +23.0pp | -15.5% | ✓ |
+| 2021-05-28 | $14.06 | General Electric Company, Q1 2021 results | 1.35 | -0.41 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +17.6% | +14.7pp | -19.5% | ✓ |
+| 2021-06-04 | $13.96 | General Electric Company, Q1 2021 results | 1.35 | -0.39 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +21.9% | +17.8pp | -18.1% | ✓ |
+| 2021-06-11 | $13.69 | General Electric Company, Q1 2021 results | 1.35 | -0.33 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +24.9% | +20.7pp | -15.4% | ✓ |
+| 2021-06-18 | $12.78 | General Electric Company, Q1 2021 results | 1.35 | -0.06 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +33.8% | +24.9pp | -8.0% | ✓ |
+| 2021-06-25 | $13.16 | General Electric Company, Q1 2021 results | 1.35 | -0.16 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +26.8% | +22.3pp | -9.6% | ✓ |
+| 2021-07-02 | $13.36 | General Electric Company, Q1 2021 results | 1.35 | -0.23 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +32.2% | +27.1pp | -9.7% | ✓ |
+| 2021-07-09 | $13.16 | General Electric Company, Q1 2021 results | 1.35 | -0.21 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +32.3% | +28.7pp | -7.1% | ✓ |
+| 2021-07-16 | $12.55 | General Electric Company, Q1 2021 results | 1.35 | -0.06 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +41.4% | +34.3pp | -1.0% | ✓ |
+| 2021-07-23 | $12.71 | General Electric Company, Q1 2021 results | 1.35 | -0.10 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.7% | +34.0pp | -0.8% | ✓ |
+| 2021-07-28 | $13.13 | General Electric Company, Q2 2021 results | 2.80 | +1.92 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.2% | +33.2pp | -2.6% | ✓ |
+| 2021-08-06 | $104.52 | General Electric Company, Q2 2021 results | 2.80 | +1.94 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.2% | +35.4pp | -0.7% | ✓ |
+| 2021-08-13 | $104.92 | General Electric Company, Q2 2021 results | 2.80 | +1.94 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.6% | +37.8pp | +0.2% | ✓ |
+| 2021-08-20 | $100.05 | General Electric Company, Q2 2021 results | 2.80 | +2.00 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +43.8% | +42.5pp | +6.4% | ✓ |
+| 2021-08-27 | $106.09 | General Electric Company, Q2 2021 results | 2.80 | +1.92 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.8% | +35.3pp | +1.6% | ✓ |
+| 2021-09-03 | $104.75 | General Electric Company, Q2 2021 results | 2.80 | +1.93 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.4% | +38.0pp | +4.3% | ✓ |
+| 2021-09-10 | $102.00 | General Electric Company, Q2 2021 results | 2.80 | +1.96 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.0% | +38.1pp | +8.2% | ✓ |
+| 2021-09-17 | $100.47 | General Electric Company, Q2 2021 results | 2.80 | +1.98 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.9% | +44.6pp | +11.4% | ✓ |
+| 2021-09-24 | $103.80 | General Electric Company, Q2 2021 results | 2.80 | +1.94 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.9% | +38.1pp | +9.4% | ✓ |
+| 2021-10-01 | $105.82 | General Electric Company, Q2 2021 results | 2.80 | +1.92 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.5% | +33.1pp | +8.8% | ✓ |
+| 2021-10-08 | $104.72 | General Electric Company, Q2 2021 results | 2.80 | +1.93 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.0% | +36.0pp | +11.3% | ✓ |
+| 2021-10-15 | $104.41 | General Electric Company, Q2 2021 results | 2.80 | +1.93 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.9% | +35.3pp | +13.1% | ✓ |
+| 2021-10-22 | $104.05 | General Electric Company, Q2 2021 results | 2.80 | +1.93 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.3% | +35.5pp | +14.8% | ✓ |
+| 2021-10-27 | $103.85 | General Electric Company, Q3 2021 results | 2.45 | +1.35 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.9% | +38.6pp | +16.1% | ✓ |
+| 2021-11-05 | $108.74 | General Electric Company, Q3 2021 results | 2.45 | +1.26 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.0% | +33.5pp | +12.2% | ✓ |
+| 2021-11-12 | $107.59 | General Electric Company, Q3 2021 results | 2.45 | +1.28 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.9% | +40.9pp | +14.5% | ✓ |
+| 2021-11-19 | $99.96 | General Electric Company, Q3 2021 results | 2.45 | +1.41 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.4% | +55.6pp | +24.5% | ✓ |
+| 2021-11-26 | $97.84 | General Electric Company, Q3 2021 results | 2.45 | +1.44 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.8% | +55.8pp | +28.3% | ✓ |
+| 2021-12-03 | $92.77 | General Electric Company, Q3 2021 results | 2.45 | +1.53 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +69.9% | +65.9pp | +36.8% | ✓ |
+| 2021-12-10 | $96.95 | General Electric Company, Q3 2021 results | 2.45 | +1.46 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.1% | +59.6pp | +32.3% | ✓ |
+| 2021-12-17 | $91.45 | General Electric Company, Q3 2021 results | 2.45 | +1.55 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.4% | +68.5pp | +41.9% | ✓ |
+| 2021-12-23 | $94.00 | General Electric Company, Q3 2021 results | 2.45 | +1.51 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.3% | +69.9pp | +39.8% | ✓ |
+| 2021-12-31 | $94.47 | General Electric Company, Q3 2021 results | 2.45 | +1.49 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.8% | +71.0pp | +40.5% | ✓ |

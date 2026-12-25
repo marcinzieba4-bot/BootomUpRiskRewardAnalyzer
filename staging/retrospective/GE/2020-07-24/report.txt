@@ -1,0 +1,156 @@
+
+════════════════════════════════════════════════════════════════════════
+  GE  ·  General Electric Company  ·  $6.86  ·  RETROSPECTIVE as of 2020-07-24
+  Signal: ◉ BUY   Ratio B: 0.20x   Adj gap: +0.62  [UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2020-07-24; latest print Q1 2020 (Apr 29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Power                     $    17.2  $  17.2  $  16.0      +0.0      -1.2
+    -15.9% revenues in FY19
+  Renewable Energy          $    14.1  $  14.1  $  13.2      +0.0      -0.9
+    +7.3% revenues in FY19
+  Aviation                  $    30.3  $  30.3  $  28.3      +0.0      -2.0
+    +7.6% revenues in FY19
+  Healthcare                $    18.4  $  18.4  $  17.2      +0.0      -1.2
+    +0.8% revenues in FY19
+  Capital                   $     8.1  $   8.1  $   7.5      +0.0      -0.6
+    -8.5% revenues in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    88.1  $  88.1  $  82.2      +0.0      -5.9
+  FY2020E = FY19 $95.21B × (1 − 7.6%: the Q1 2020 revenue growth (no FY20 guide), applied to the year); split pro rata to FY19 segment revenues (FY2019 10-K)
+  Q1 2020 (Apr 29): revenues $20.52B -7.6%; industrial sales -7.3%, GE Capital revenues -13.7%;
+  segment profit on revenues 7.02% (-424.0bp); pre-tax margin 31.55% (+2650.0bp); EPS $0.72 vs $0.10
+  Activity: revenues $20,524M vs $22,202M a year earlier ('Total revenues (GAAP) $20.5B, (8)%'); industrial sales $18,845M vs $20,324M, GE Capital revenues $1,923M vs $2,227M; GE Capital earnings from continuing operations $(30)M vs $135M; total segment profit $1,441M vs $2,500M, earnings from continuing operations before income taxes $6,475M vs $1,122M; 'Total orders $19.5B, (5)%; organic orders (3)%'; cash, restricted cash and marketable securities $89.6B at March 31, 2020; EPS diluted, continuing operations, $0.72 vs $0.10
+  FY20 guide (Q4 2019 release, 8-K of April 9, 2020, Q1 2020 release): no EPS range in numbers; no revenue guide in numbers; no margin guide in numbers; Q1 2020 release: 'As a result, on April 9, 2020, GE withdrew its guidance for 2020' (no range stands)
+
+  FY2020E EPS check:  $88.1B × 1.2% pre-tax × (1−63.2%) ÷ 8.749B  =  $0.04  (FY2020E: no EPS range in numbers, FY16's $0.74 stands (FY17 is excluded) (FY18 is excluded) (FY19 is excluded))
+  FY2022E BEAR check: $88.1B × 1.2% ÷ 8.356B  =  $0.05  (scenario $0.30)
+  FY2022E BULL check: $82.2B × 1.6% ÷ 8.356B  =  $0.06  (scenario $0.66)
+  Every 1pp of pre-tax margin ≈ $0.04 EPS ≈ $1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Industrial sales growth            -16.0%   ≥-4.0%    ≥8.0%   ≥17.0%     -7.3%  ⚠ BEAR  █░░░
+  GE Capital revenue growth          -36.0%  ≥-12.0%   ≥13.0%   ≥23.0%    -13.7%  ⚠ BEAR  █░░░
+  Revenue growth                     -17.0%   ≥-3.0%   ≥11.0%   ≥19.0%     -7.6%  ⚠ BEAR  █░░░
+  Segment margin change             -200.0bp  ≥-90.0bp  ≥30.0bp  ≥180.0bp  -424.0bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -290.0bp  ≥-130.0bp  ≥20.0bp  ≥140.0bp  +2650.0bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   1.33 / 4.00  (back-solved from $7 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.95  →  Gap +0.62  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenue -1.9%, segment profit on revenues 10.40%; Q1 segment profit on revenues 7.02% (-424bp YoY), industrial sales -7.3%, GE Capital revenues -13.7%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.3x FY20E vs a 27.2x 10-yr ex-FY15 ex-FY17 ex-FY18 ex-FY19 median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q1 2020 revenue growth (no FY20 guide) -7.6% vs a -1.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY19 cash from GE's operating activities $4.6B, dividend $0.04 a year, net dispositions of GE shares $29M in 2019  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Industrial sales growth              -7.3%    -16.0%   -8.7%  Customers defer equipment and services
+  GE Capital revenue growth           -13.7%    -36.0%  -22.3%  Lending shrinks and asset gains stop
+  Revenue growth                       -7.6%    -17.0%   -9.4%  Industry and finance turn together
+  Segment margin change             -424.0bp  -200.0bp  +224.0bp  Credit losses and lower volume
+  Pre-tax margin change             +2650.0bp  -290.0bp  -2940.0bp  Loss provisions, restructuring, interest
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers this business
+
+  Bear composite:  1.00  →  Bear scenario price: ~$8  (model)  /  $4 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: Revenue growth went from -1.0% (Q4 2019) to -7.6% (Q1 2020);
+  the bear case needs industrial sales (-7.3% now) and GE Capital revenues
+  (-13.7% now) to weaken together. Long-term service agreements and
+  the equipment backlog carry the industrial base; the financial side swings with credit
+  losses, asset sales and its access to funding.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.74  (FY2020E: no EPS range in numbers, FY16's $0.74 stands (FY17 is excluded) (FY18 is excluded) (FY19 is excluded))
+  Min viable P/E at panic:          22x  [median of calendar-year P/E lows: 2010 12.2x, 2011 19.3x, 2012 22.1x, 2013 28.2x, 2014 25.8x, 2016 37.1x, 2020 7.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $16/share
+  Current $7 vs Updated EPP $16:  -58%  ✓ BELOW panic floor — deep-value zone
+  Bear $4 vs Updated EPP $16:  -75%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Industrial sales growth                     -4.0       +3.3   BASE floor (vs -7 now)
+  GE Capital revenue growth                  -12.0       +1.7   BASE floor (vs -14 now)
+  Revenue growth                              -3.0       +4.6   BASE floor (vs -8 now)
+  Segment margin change                      -90.0     +334.0   BASE floor (vs -424 now)
+  Pre-tax margin change                     -130.0    -2780.0   BASE floor (vs +2650 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.74 × (1+0.0%)² = $0.74
+  At 27x P/E (conservative):  $20/share
+  + Cumul. dividends (2yr):  +$0.08/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $20  (▲13 from $7)
+  Conservative total return:  +192% over 2yr  = +96%/yr
+
+  At 9.3x the multiple carries no premium to its 27x median, so the conservative
+  case is a growth question: breakeven at 27x needs FY2022E EPS of $0.25,
+  i.e. -41.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $5.48  –  $13.26  (at 18th pct of range)
+  Annual dividend:      $0.04/share  (yield 0.6%)
+  Realized vol (1yr):   62% annualized
+  Beta vs broad market: 1.32
+  1-sigma range (1yr):  $3  –  $11  ($7 ± 62%)
+  2-sigma range (1yr):  $-2  –  $15
+  ────────────────────────────────────────────────────────────
+  Bear $4 requires:  ~0.7σ price move  (within normal vol range)
+  A diversified industrial and financial company with a 1.3 beta: the stock is +25% off its May
+  low while revenue growth went from -1.0% (Q4 2019) to -7.6% (Q1 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.30  13.6x  $      4    44.8%     66.6%   -21.8pp  EPS -36.1%/yr (worst year FY10-FY16 ex-FY15, capped at 0%); P/E to its 10th pct
+  BASE        0.66  27.2x  $     18    41.2%     24.9%   +16.3pp  EPS -5.3%/yr (Q1 revenues YoY + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY17 ex-FY18 ex-FY19 median
+  BULL        0.66  31.9x  $     21    11.8%      7.1%    +4.7pp  EPS -5.3%/yr (FY10-FY16 ex-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.84  40.6x  $     34     2.2%      1.3%    +0.9pp  EPS +6.5%/yr (best 2-yr run FY10-FY16 ex-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $12  /  Market EV: $9  /  Current: $7
+  Conservative EV (2yr, ④): $20 + $0.08 divs = $20 total value
+  Downside (→ Bear $4): 41.7%   Upside (→ Bull $21): 206.1%   Ratio B 0.20x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $7 the market needs $9 in two years —
+  at or below the BASE case. That is a market composite of 1.33 against a model
+  read of 1.95: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.20x     -58%    +0.62  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.01x     -58%    +0.95  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.35x     -58%    +0.46  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.19x     -58%    +0.63  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.22x     -58%    +0.59  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.20x     -58%    +0.92  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.20x     -63%    +0.62  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.20x     -58%    +0.69  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July, as a year before) — the next read on industrial sales (-7.3% now) and GE Capital revenues (-13.7% now)
+  (2) Margins — segment -424.0bp and pre-tax +2650.0bp in Q1 2020: volume, credit losses and restructuring charges
+  (3) A FY20 EPS range in numbers — none stands since the withdrawal (8-K of April 9, 2020)
+  (4) Orders and backlog, in the Q1 2020 release's words — 'Total orders $19.5B, (5)%; organic orders (3)%'
+  (5) Capital return at 9x — net dispositions of GE shares $29M in 2019: management's own read of the multiple
+  ◉ BUY  |  EPP floor $16  |  ADD below ~$15  |  TRIM above $21
+════════════════════════════════════════════════════════════════════════
+

@@ -10166,13 +10166,14 @@ try:
                 f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "more_quotes": ["PLANTED"],
                                     "eps_guide": eps_, "eps_guide_note": "PLANTED", "eps_bound": bound_, "rev_guide_usd_b": [0.01, 0.01], "note": "PLANTED",
                                     "eps_other": "PLANTED", "margin_words": "PLANTED"})
+            f["guides"].append({**f["guides"][-1], "eps_guide": None, "eps_other": None, "margin_words": None, "rev_guide_usd_b": None, "withdrawn": True})      # a later withdrawal (GE 2018-2021)
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         # a later segment recast of every year, a later header line, later theme words and a planted reason for an excluded year (GE 2014-2017)
         for y in range(y0 - 1, y0 + 3):
             f["segment_recasts"].append({"published": later, "source": last["source"], "fy": y, "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED",
                                          "op_margin": -50.0, "op_margin_note": "PLANTED", "note": "PLANTED"})
         f["business_lines"].append({"published": later, "source": last["source"], "business_line": "PLANTED", "note": "PLANTED"})
-        v.update(cloud_words="PLANTED", theme_words={t: "PLANTED" for t in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})
+        v.update(cloud_words="PLANTED", theme_words={t: "PLANTED" for t in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")})      # EV, CRYPTO: GE 2018-2021
         f["listings"].append({"published": later, "effective": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED", "note": "PLANTED"})
         f["company_names"].append({"published": later, "effective": later, "source": last["source"], "company": "PLANTED", "note": "PLANTED"})
         f["splits"].append({"effective": later, "ratio": 0.01, "published": later, "source": last["source"], "note": "PLANTED"})

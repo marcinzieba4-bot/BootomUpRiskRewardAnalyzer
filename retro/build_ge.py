@@ -28,6 +28,11 @@ company, 'business_lines' the header after a sale has closed.
 From 2014 (retro/README.md, "GE 2014-2017"): 'eps_excluded' and a Q4 release's 'excluded_note' take a distorted year out of the EPS history
 and the P/E window (its revenues and shares stay), 'eps_other' shows an EPS range on a basis of its own, and 'theme_words' holds each
 report's words behind the reading of the themes that go live from 2015, all out of scope.
+From 2018 (retro/README.md, "GE 2018-2021"): four loss or distorted years in a row are excluded and 2016 stands; 'restates' on an excluded year
+moves its revenues and shares; a guide marked 'withdrawn' voids the ranges before it; 'detail_source' names the 10-Q that holds a release's
+statement of earnings. Yahoo books the transportation spin-off of 2019-02-26 as a split of 104:100: it is undone for the days before (the DIS
+and PFE rule), so the drop stays in the series. The 1-for-8 reverse split of 2021-08-02 is a split: from that day every figure printed before
+it is converted here (EPS and dividends times 8, shares over 8), and quoted words keep the figures as printed.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it; GE's releases come before the open on a Friday, and then the release day itself. A Q4 print's twelve months
@@ -37,6 +42,7 @@ Usage
   python3 retro/build_ge.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_ge.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_ge.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_ge.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_ge.py 2008-01-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GE/<AS_OF> --no-index
 """
@@ -64,14 +70,15 @@ ENGINE_THRESHOLDS = {"industrial": (-16, -4, 8, 17), "financial": (-36, -12, 13,
 RULE_T_KEYS = {"industrial": (1, False), "financial": (1, False), "revenue": (1, False), "seg_margin": (10, False), "pretax_margin": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct", "ind_pct",
               "fin_pct", "segm", "segm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "diluted_shares_m", "sales_note", "seg_note",
-              "margin_note", "eps_note", "orders_note", "cash_note", "next_print", "source_title", "fy_actual", "fin_name"}
+              "margin_note", "eps_note", "orders_note", "cash_note", "next_print", "source_title", "fy_actual", "fin_name", "detail_source"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "more_quotes", "eps_guide", "eps_guide_note", "eps_bound", "rev_guide_usd_b", "note"}
 YAHOO_FACTORS = {"2000-05-08": 3.0, "2019-02-26": 1.04, "2021-08-02": 0.125, "2023-01-04": 1.281, "2024-04-02": 1.253}   # every factor Yahoo books from 1998 on; a new one is refused
-STOP = "2018-01-17"     # the day the 8-K of January 16, 2018 counts, the first filing after the range that is not encoded: no date from it on is built
-GUIDE_OPTIONAL = {"margin_words", "eps_other"}   # a margin figure for the industrial segments alone (GE 2010-2013); an EPS range on a basis of its own (GE 2014-2017)
-THEMES = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]      # in the order they go live; each read, none in scope
+STOP = "2022-01-25"     # the day of the Q4 2021 release, the first filing after the range that is not encoded: no date from it on is built
+GUIDE_OPTIONAL = {"margin_words", "eps_other", "withdrawn"}   # a margin figure for the industrial segments alone (GE 2010-2013); an EPS range on a basis of its own (GE 2014-2017)
+THEMES = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]      # in the order they go live; each read, none in scope
 THEME_SCOPE = {"ECOMMERCE": "physical retail, malls, grocery and distribution", "STREAMING": "linear television networks and pay-TV bundles",
-               "ENERGY_TRANSITION": "oil, gas and coal reserves and refining"}
+               "ENERGY_TRANSITION": "oil, gas and coal reserves and refining", "EV": "combustion powertrains, auto parts and fuel retail",
+               "CRYPTO": "payment networks, banks, exchanges and remittance"}
 
 
 def fiscal_year(day):
@@ -142,6 +149,35 @@ def check_print(p):
         assert p[k] == v or (v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
 
 
+def on_basis(facts, as_of):
+    """The vintages, prints and dividends public on AS_OF, on its share basis: a split that took effect after a record was published and by AS_OF
+    converts its per-share figures and share counts (the records keep them as printed). Returns them and the words for quoted figures."""
+    f = lambda day: math.prod(s["ratio"] for s in facts["splits"] if day < s["effective"] <= as_of)
+    note = lambda q: "" if q == 1 else " (as printed, on the shares before the 1-for-8 reverse split)"
+    vs, ps, ds = [], [], []
+    for v in facts["history_vintages"]:
+        if v["published"] <= as_of:
+            q = f(v["published"])
+            if q != 1:
+                v = {**v, "eps_normalized": {y: round(e / q, 4) for y, e in v["eps_normalized"].items()}, "diluted_shares_m": {y: round(n * q, 1) for y, n in v["diluted_shares_m"].items()},
+                     "eps_detail": {y: {**d, "divided_by": d["divided_by"] * q} for y, d in v["eps_detail"].items()}, "shares_detail": {y: {**d, "times": d["times"] * q} for y, d in v["shares_detail"].items()},
+                     "dividend_annual": round(v["dividend_annual"] / q, 4), "dividend_note": v["dividend_note"] + note(q), "eps_excluded": {y: t + note(q) for y, t in v["eps_excluded"].items()},
+                     "normalization": v["normalization"] + note(q), "shares_note": v["shares_note"] + "; on the shares after the 1-for-8 reverse split of 2021"}
+            vs.append(v)
+    for p in facts["prints"]:
+        if p["published"] <= as_of:
+            q = f(p["published"])
+            if q != 1:                                 # (a Q4 print that extends a history across a split has no encoding yet)
+                assert not (p.get("fy_actual") and vs[-1]["published"] < p["published"]), (p["quarter"], "full-year actuals across a split")
+                p = {**p, "eps_q": round(p["eps_q"] / q, 4) + 0.0, "eps_q_prior": round(p["eps_q_prior"] / q, 4) + 0.0, "diluted_shares_m": p["diluted_shares_m"] * q, "eps_note": p["eps_note"] + note(q)}
+            ps.append(p)
+    for d in facts["dividends"]:
+        if d["published"] <= as_of:
+            q = f(d["published"])
+            ds.append(d if q == 1 else {**d, "quarterly": round(d["quarterly"] / q, 4), "note": d["note"] + note(q)})
+    return vs, ps, ds, lambda day: note(f(day))
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
@@ -155,12 +191,17 @@ def build(as_of, facts, raw, spx, engine, out):
                                                                                             "encoded ones")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factors: the price as traded
-    for kind in ("events", "company_names", "distributions"):
+    dist = [x for x in facts["distributions"] if x["published"] <= as_of]
+    for x in dist:                                                   # a spin-off Yahoo books as a split: undone for the days before it
+        q = x["yahoo_numerator"] / x["yahoo_denominator"]
+        assert x["effective"] <= as_of and round(yahoo.pop(x["effective"]), 4) == round(q, 4), (as_of, "the distribution must match the price data")
+        px = {d: tuple(v * q for v in hlc) if d < x["effective"] else hlc for d, hlc in px.items()}
+    for kind in ("events", "company_names"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the GE builder has no encoding for {kind}; decide one first")
     assert {x["effective"]: x["ratio"] for x in facts["splits"] if x["effective"] <= as_of} == \
         {d: f for d, f in yahoo.items() if "1998-01-01" < d <= as_of}, (as_of, "the split records differ from Yahoo's")
-    vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
+    vintages, public, dividends, printed = on_basis(facts, as_of)
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     for v in vintages:                                 # the fiscal calendar the vintages state must match the rule
@@ -172,7 +213,6 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
         check_print(p)
-    public = [p for p in facts["prints"] if p["published"] <= as_of]
     h = vintages[-1]                                   # latest annual history public on AS_OF
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
@@ -199,9 +239,14 @@ def build(as_of, facts, raw, spx, engine, out):
                      groups=a["groups"], groups_basis=a["groups_basis"],
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
             for yy, r in a.get("restates", {}).items():    # the year before as the same release restates it
-                assert yy in h["eps_normalized"], (p["quarter"], yy)
+                if r["eps_normalized"] is None:            # an excluded year: its revenues, shares and reason
+                    assert yy in h["eps_excluded"] and yy not in h["eps_normalized"], (p["quarter"], yy)
+                    h["eps_excluded"] = {**h["eps_excluded"], yy: r["excluded_note"]}
+                else:
+                    assert yy in h["eps_normalized"], (p["quarter"], yy)
                 for k in ("eps_normalized", "revenue_usd_b", "diluted_shares_m"):
-                    h[k] = {**h[k], yy: r[k]}
+                    if r[k] is not None:
+                        h[k] = {**h[k], yy: r[k]}
     # a year printed again on new segment lines: they stand for it until a later year's figures replace it (display only)
     cast = [r for r in facts.get("segment_recasts", []) if r["published"] <= as_of and r["fy"] == max(reported(h))]
     if cast:
@@ -231,8 +276,10 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── guides for the current fiscal year: each field from the latest guide public on AS_OF that states it ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
-    stated = lambda k: next((g for g in reversed(guides) if g.get(k) is not None), None)
+    wd = max((n for n, g in enumerate(guides) if g.get("withdrawn")), default=None)      # a withdrawal voids every range before it
+    stated = lambda k: next((g for g in reversed(guides[(wd or 0):]) if g.get(k) is not None), None)
     ge, gr, bound, other = stated("eps_guide"), stated("rev_guide_usd_b"), stated("eps_bound"), stated("eps_other")
+    other = other and {**other, "eps_other": other["eps_other"] + printed(other["published"])}
     none_ = "no range of reported EPS" if other else "no EPS range in numbers"
     ex_cur = [y for y in range(last_fy + 1, cur_fy)]      # the last full year itself is excluded: the one before it stands (method r2, NKE FY2018)
     assert all(y in excluded for y in ex_cur), (as_of, ex_cur)
@@ -270,10 +317,11 @@ def build(as_of, facts, raw, spx, engine, out):
     margin_comment = f"False: {no_margin}, so no guided step; the signal uses the latest quarter's change"
     cat3 = (f"(3) The {fy_now} EPS guide — ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" if ge
             else f"(3) A range of {fy_now} reported EPS — none in the filings to date; {other['eps_other']} ({other['doc']})" if other
+            else f"(3) A {fy_now} EPS range in numbers — none stands since the withdrawal ({guides[wd]['doc']})" if wd is not None
             else f"(3) A {fy_now} EPS range in numbers — none in the filings to date")
 
     # ── dividend: the latest declared quarterly rate ──
-    divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
+    divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in dividends]
     divs.append((h["published"], h["dividend_annual"], h["dividend_note"], None))
     _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
 
@@ -342,7 +390,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [public[i - 1]["source"]]
-           + [x["source"] for x in cast[-1:] + lines[-1:]]
+           + [x["source"] for x in cast[-1:] + lines[-1:]] + [x["detail_source"] for x in (latest,) if "detail_source" in x]
+           + [x["source"] for x in dist + facts["splits"] if "2010-01-01" < x["effective"] <= as_of]
            + [p["fy_actual"]["excluded_source"] for p in prints if "excluded_source" in p.get("fy_actual", {}) and p["published"] > h["published"]]
            + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
@@ -351,6 +400,10 @@ def build(as_of, facts, raw, spx, engine, out):
                     "url": "https://finance.yahoo.com",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
                                 f"distribution from {window[0]}, on the share basis after the 3-for-1 split of 2000"})
+    if dist:
+        sources[-1]["supports"] += "; the days before the Wabtec distribution of 2019-02-26 are as traded"
+    if any(x["effective"] == "2021-08-02" <= as_of for x in facts["splits"]):
+        sources[-1]["supports"] = sources[-1]["supports"].replace("the 3-for-1 split of 2000", "the 1-for-8 reverse split of 2021")
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
@@ -445,7 +498,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, segment profit on revenues {h['prev_fy_op_margin']:.2f}%; {franchise_q}")}
-BALANCE_TEXT    = {R(f"{h['cash_label']} cash from GE's operating activities ${h['cash_flow_b']:.1f}B, dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
+BALANCE_TEXT    = {R(f"{h['cash_label']} cash from GE's operating activities {'$' + format(h['cash_flow_b'], '.1f') + 'B' if h['cash_flow_b'] >= 0 else '$(' + format(-h['cash_flow_b'], '.1f') + ')B'}, dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
 ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
 THEME_FACTORS   = {R(factors)}

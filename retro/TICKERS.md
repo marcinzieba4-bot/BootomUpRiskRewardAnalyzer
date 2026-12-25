@@ -6230,6 +6230,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 (208 dates, none refused; `gen_ge_2014.py`, `sens_ge_2014.py`): the exit from GE Capital restates past years five times; the 8-Ks of 2015-05-08 and 2015-08-07 are vintages. FY2015 ($0.17 with $7.7 billion of exit charges) is excluded, so
   2014's $0.94 stands for 2016. EPS ranges on other bases (`eps_other`: $1.10-1.20 for 2015, $1.60-1.70 for 2017) are shown, not used: 37 classes at $1.65. From Q4 2014 the releases filed are tables alone. GECC is GE Capital from the Q4 2015 release.
   Synchrony Financial left by exchange, no distribution. No GE filing of the range states the dividend cut of November 2017: $0.24 stands. ECOMMERCE, STREAMING, ENERGY_TRANSITION read, out of scope. RICH 197, CHEAP 7, FAIR 4 (CHEAP from November 2017).
+  2018-2021 (209 dates, none refused; `gen_ge_2018.py`, `sens_ge_2018.py`): 2017-2019 are losses and 2020 a profit only through BioPharma; Adjusted EPS also leaves out benefit costs that recur, so all four years are excluded and 2016 stands ($1.00, $0.85 from
+  the 8-K of 2018-04-13 on the new revenue standard, $0.74 without Baker Hughes, $5.92 after the reverse split). Ranges for Adjusted EPS are shown (`eps_other`; `withdrawn` 2020-04-09): 72 classes if used. Five usable years remain in 2021.
+  Wabtec (2019-02-26, Yahoo 104:100) is a distribution, undone for the days before. The 1-for-8 reverse split of 2021-08-02 is converted in the builder (`on_basis`). The Q2 and Q3 2021 statements come from the 10-Q (`detail_source`).
+  Dividend $0.12 from the Q4 2017 release, $0.01 from 2018-10-30. EV and CRYPTO out of scope. CHEAP 201, RICH 5, FAIR 3.
 <!-- GE notes end -->
 <!-- DIS notes start -->
   DIS (The Walt Disney Company, NYSE: DIS, CIK 1001039), the hundred-and-eighty-first ticker, sits in `staging/retrospective/DIS` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data
