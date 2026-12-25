@@ -33,6 +33,8 @@ a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
+_chart = B.retro_tool.chart(B.SYMBOL)
+B.retro_tool.chart = lambda symbol: _chart if symbol == B.SYMBOL else sys.exit(f"unexpected symbol {symbol}")   # read once: the builder only reads it
 # the archive's own dates: 2008 and 2009 were built as separate ranges (2008-12-31 is in, 2009-01-02 is not)
 dates = sorted(d for r in ((a.start, min(a.end, "2008-12-31")), (max(a.start, "2009-01-05"), min(a.end, "2009-12-31")), (max(a.start, "2010-01-04"), a.end)) if r[0] <= r[1]
                for d in B.weekly_dates(*r, sorted(raw), facts0["prints"]))

@@ -6712,4 +6712,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2009: read the 1.9-4.1x multiples of that year as a price against 2007's earnings. Releases come after the close; the Q1 2009 one dates its own Friday. CYCLICAL (label), no live theme. CHEAP 105,
   BUY 105. FY2008 at the company's $3.22 would move 6 classes, a three-year P/E window 16, every signal at either extreme 0. Next range: the FY2009 10-K may restate full-year EPS for the
   share-count rule; CLOUD needs a `theme_reads` entry from 2012-10-30. Details: `retro/README.md`, "ALL".
+  **2010-2013** (209 dates to 2013-12-31, none refused; `gen_all_2010.py`): RICH 156, CHEAP 35, FAIR 18. The class follows the EPS year in force: FY09's $1.58 (from 2010-02-11), FY10's $1.71, FY11's
+  $1.51 and FY12's $4.68 (from 2013-02-07). FY2008 stays out; the catastrophe years stay in at GAAP. The 8-K of 2012-05-02 restates 2007-2011 for the acquisition-cost rule and is a vintage of its own.
+  EPS on operating income would move 115 to 129 classes, the catastrophe years taken out 204. Esurance, Lincoln Benefit Life and the pension charge are text (`capital`, new kind `charge`). CLOUD is read
+  out of scope. Next range: test FY2013's one-offs on its own release; ECOMMERCE, STREAMING and ENERGY_TRANSITION need readings. Details: `retro/README.md`, "ALL 2010-2013".
 <!-- ALL notes end -->

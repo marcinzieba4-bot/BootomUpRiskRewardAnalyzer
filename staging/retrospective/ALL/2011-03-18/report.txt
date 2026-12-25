@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ALL  ·  The Allstate Corporation  ·  $31.15  ·  RETROSPECTIVE as of 2011-03-18
+  Signal: ✕ AVOID   Ratio B: 7.19x   Adj gap: -1.04  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2011-03-18; latest print Q4 2010 (2011-02-10)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E revenue, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2011E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Property-Liability            $ 26.93  $26.93  $27.44    +0.00    +0.51
+    -1.9% total revenues in FY10
+  Allstate Financial            $  4.52  $ 4.52  $ 4.61    +0.00    +0.09
+    -1.9% total revenues in FY10
+  Corporate and Other           $  0.07  $ 0.07  $ 0.07    +0.00    +0.00
+    +4.4% total revenues in FY10
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 31.52  $31.52  $32.12    +0.00    +0.60
+  FY2011E = FY10 $31.400B × (1 + 0.4%: the Q4 2010 revenue growth (no Q1 2011 guide), YoY, applied to the year (no FY11 revenue guide)); split pro rata to FY10 total revenues by segment (FY10 growth)
+  Q4 2010 (2011-02-10): total revenues $8.087B +0.4% YoY (+2.3% QoQ); premiums and contract charges -0.6% (property-liability written -0.6%); net investment income -7.2%;
+  combined ratio 100.8% (+760.0bp); pre-tax margin 4.49% (-411.1bp); book value per share +14.5%; EPS $0.55 vs $0.96
+  Revenue: total revenues $8,087M vs $8,058M a year earlier (+0.4%), realized capital gains (losses) of $116M vs $(33)M in; insurance premiums and contract charges $6,973M (-0.6%), of which property-liability premiums earned $6,442M vs $6,517M; property-liability premiums written $6,242M (-0.6%), net investment income $998M (-7.2%); Property-Liability combined ratio 100.8% vs 93.2%, of which catastrophes +8.3 vs +5.0 points ($537M vs $328M pre-tax) and prior year reserve reestimates +0.1 vs -0.4 points; quarter EPS $0.55 vs $0.96 (diluted); operating income per diluted share $0.50 vs $1.09, without realized capital gains and losses (display only); 542.0M average diluted shares in the quarter vs 542.1M a year earlier; book value per share $35.32 vs $30.84
+  FY11 outlook: Property-Liability combined ratio of 88.0-91.0% (Q4 2010 release; a ratio without catastrophes and reserve reestimates, no EPS, so no field); no revenue, EPS or margin guide in numbers in any filing for FY11; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2011E EPS check:  $31.520B × 3.6% pre-tax × (1−17.6%) ÷ 0.542B  =  $1.72  (FY2011E: no EPS guide in any filing, FY10's $1.71 stands)
+  FY2013E BEAR check: $31.520B × 3.6% ÷ 0.507B  =  $1.84  (scenario $0.52)
+  FY2013E BULL check: $32.120B × 4.0% ÷ 0.507B  =  $2.08  (scenario $1.84)
+  Every 1pp of pre-tax margin ≈ $0.479 EPS ≈ $7.67/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and contract charges          -2.0%     ≥1.0%     ≥4.0%    ≥11.0%     -0.6%  ⚠ BEAR  █░░░
+  Property-Liability combined ratio   +2000.0bp  ≤940.0bp  ≤-120.0bp  ≤-1880.0bp  +760.0bp  ◦ BASE  ██░░
+  Net investment income growth           -3.0%     ≥1.0%     ≥5.0%    ≥13.0%     -7.2%  ⚠ BEAR  █░░░
+  Book value per share growth           -15.0%    ≥-2.0%    ≥11.0%    ≥21.0%    +14.5%  ▲ BULL  ███░
+  Pre-tax margin change               -1590.0bp  ≥-760.0bp   ≥70.0bp  ≥1420.0bp  -411.1bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   2.76 / 4.00  (back-solved from $31.15 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj -0.10  →  Adj composite 1.72  →  Gap -1.04  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 total revenues -1.9%, premiums and contract charges -0.1%, Property-Liability combined ratio 98.1%; Q4 combined ratio 100.8% (+760bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.2x FY11E vs a 16.0x 10-yr ex-FY08 median (65th percentile of its own range)  (-0.25 × 25%  =  -0.062)
+    -  Growth vs own history: Q4 2010 revenue growth (no Q1 2011 guide) +0.4% vs a 2.7% 9-yr median  (-0.23 × 20%  =  -0.046)
+    +  Book value $35.32 a share (+14.5% YoY) at the end of Q4 2010 (FY10 $35.32), dividend $0.80 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and contract charges          -0.6%     -2.0%   -1.4%  Premiums shrink as policies in force …
+  Property-Liability combined ratio   +760.0bp  +2000.0bp  +1240.0bp  Losses and expenses take more of prem…
+  Net investment income growth           -7.2%     -3.0%   +4.2%  Yields and invested assets fall
+  Book value per share growth           +14.5%    -15.0%  -29.5%  Investment marks and losses erode cap…
+  Pre-tax margin change               -411.1bp  -1590.0bp  -1178.9bp  Realized losses and claims outrun rev…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$12.05  (model)  /  $3.74 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: revenue went from +4.3% (Q3 2010) to +0.4% YoY (Q4 2010), +2.3% on the quarter before;
+  the bear case needs the combined ratio (+760.0bp YoY now) rising further
+  and book value (+14.5% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment losses show up in book value and, once realized, in revenues.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.71  (FY2011E: no EPS guide in any filing, FY10's $1.71 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2001 19.3x, 2002 15.3x, 2003 8.0x, 2004 8.9x, 2005 18.7x, 2006 6.4x, 2007 6.3x, 2009 8.9x, 2010 15.9x, 2011 17.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $20.52/share
+  Current $31.15 vs Updated EPP $20.52:  +52%  ⚠ far above floor — large drawdown room
+  Bear $3.74 vs Updated EPP $20.52:  -82%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and contract charges                  1.0       +1.6   BASE floor (vs -1 now)
+  Property-Liability combined ratio            940.0     +180.0   BASE floor (vs +760 now)
+  Net investment income growth                   1.0       +8.2   BASE floor (vs -7 now)
+  Book value per share growth                   -2.0      -16.5   BASE floor (vs +14 now)
+  Pre-tax margin change                       -760.0     -348.9   BASE floor (vs -411 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.71 × (1+1.6%)² = $1.77
+  At 16x P/E (conservative):  $28.27/share
+  + Cumul. dividends (2yr):  +$1.65/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $28.27  (▼2.88 from $31.15)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  1.6% EPS growth is what is left once the premium multiple (18.2x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2013E EPS of $1.84,
+  i.e. 3.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $26.86  –  $35.51  (at 50th pct of range)
+  Annual dividend:      $0.80/share  (yield 2.6%)
+  Realized vol:         26% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.12
+  1-sigma range (1yr):  $23.08  –  $39.22  ($31.15 ± 26%)
+  2-sigma range (1yr):  $15.01  –  $47.29
+  ────────────────────────────────────────────────────────────
+  Bear $3.74 requires:  ~3.4σ price move  (unusual — requires fundamental break)
+  An insurer whose earnings follow the underwriting cycle, catastrophes and markets: the stock is +14% off its August
+  low (52 weeks) while revenue went from +4.3% (Q3 2010) to +0.4% YoY (Q4 2010), +2.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.52    7.2x  $   3.74    29.4%      5.2%   +24.1pp  EPS -44.7%/yr (worst year FY01-FY10 ex-FY08, capped at 0%); P/E to its 10th pct
+  BASE        1.84   16.0x  $  29.44    52.7%     18.3%   +34.3pp  EPS +3.6%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median
+  BULL        1.84   19.0x  $  34.96    15.1%     63.9%   -48.9pp  EPS +3.6%/yr (FY01-FY10 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.01   21.1x  $ 105.71     2.9%     12.5%    -9.6pp  EPS +71.1%/yr (best 2-yr run FY01-FY10 ex-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $24.89  /  Market EV: $41.14  /  Current: $31.15
+  Conservative EV (2yr, ④): $28.27 + $1.65 divs = $29.92 total value
+  Downside (→ Bear $3.74): 88.0%   Upside (→ Bull $34.96): 12.2%   Ratio B 7.19x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $31.15 the market needs $41.20 in two years —
+  above the BULL case. That is a market composite of 2.76 against a model
+  read of 1.72: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       7.19x     +52%    -1.04  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.44x     +52%    -0.66  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +52%    -1.26  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          5.60x     +52%    -0.97  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          9.94x     +52%    -1.09  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             7.19x     +52%    -0.74  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 7.19x     +21%    -0.94  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    7.19x     +52%    -0.83  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2011 earnings (late April or early May) — revenue against the Q4 2010 revenue growth (no Q1 2011 guide): +0.4% YoY
+  (2) Underwriting — the combined ratio was 100.8% in Q4 2010 (+760.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY11 outlook — 'Management’s priority is to maintain the profitability of the auto business and improve homeowners profitability, which results in an outlook for the 2011 underlying combined ratio of 88 to 91' (Q4 2010 release); no figure per share
+  (4) Book value — $35.32 a share at the end of Q4 2010 (+14.5% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 18x — dividend $0.80 a year, $0.20 a quarter ('On February 25, 2009, we announced that our shareholder dividend was being revised to $.20.' FY2008 10-K); book value $35.32 a share at the end of Q4 2010; 'In November we commenced a $1 billion share repurchase program and acquired 5.2 million of our outstanding shares for $160 million by the end of the year' (Q4 2010 release); 'The three months and six months ended June 30, 2008 includes $49 million in unearned premiums related to the acquisition of Partnership Marketing Group' (Q2 2008 release); 'given improved financial market conditions and the success of Allstate’s efforts to maintain strong capital and liquidity positions, we have elected not to participate' (release of 2009-05-19)
+  ✕ AVOID  |  EPP floor $20.52  |  ADD below ~$25.02  |  TRIM above $34.96
+════════════════════════════════════════════════════════════════════════
+

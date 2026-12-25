@@ -16,14 +16,14 @@ or scored):
   - revenue: total revenues as the statement of operations adds them, realized capital gains and losses in, as reported;
   - EPS: GAAP diluted EPS before the cumulative effect of a change in accounting principle, each year from the latest filing that reports
     it; the ten fiscal years to the latest one, a Q4 release's year included. FY2008 is a loss and is excluded from its own release on; its
-    days leave the P/E window;
+    days leave the P/E window. The 8-K of 2012-05-02 restates 2007 to 2011 (acquisition costs) and is a vintage from its own day;
   - current-FY EPS: no EPS guide in any filing (the outlook is a combined ratio range, text only), so the last full year's EPS stands;
   - forward revenue growth: no guide, so the latest quarter's revenue growth stands in (the UNP rule); no margin guide, no step;
   - diluted shares: each year from the latest filing that reports it (the filings restate the years before the 1998 split);
   - dividend: four times the latest quarterly rate, each from the first filing that states it.
-The kind is CYCLICAL where the vintage 10-K calls the property and casualty market cyclical (label only). OFFSHORE, the only theme live in
-2008-2009, is scoped to IT services; the builder refuses events, name and listing changes, distributions, splits and any later live theme
-without a reading ('theme_reads') until their encoding is decided. Repurchases, deals and the Treasury program ('capital') are text only.
+The kind is CYCLICAL where the vintage 10-K calls the property and casualty market cyclical (label only). OFFSHORE, the only theme live
+until 2012-10-29, is scoped to IT services, and CLOUD is read on the 10-K's own words ('theme_reads'); the builder refuses events, name and listing changes, distributions, splits and any later live theme
+without a reading ('theme_reads') until their encoding is decided. Repurchases, deals, the Treasury program and announced charges ('capital') are text only.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a results release, where it is the
 first trading day after it. Output goes to staging/retrospective/ALL until the series is added to the archive.
@@ -31,6 +31,7 @@ first trading day after it. Output goes to staging/retrospective/ALL until the s
 Usage
   python3 retro/build_all.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_all.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_all.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ALL/<AS_OF>
 """
 import argparse
@@ -215,10 +216,10 @@ def build(as_of, facts, raw, spx, engine, out):
     divs = [(d["published"], round(d["quarterly"] * 4, 4), d["note"], d["source"]) for d in facts.get("dividends", []) if d["published"] <= as_of]
     _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
 
-    # ── capital: the latest repurchase note, deal and Treasury program note public on AS_OF (text only: no number of them enters a rule) ──
+    # ── capital: the latest repurchase note, deal, Treasury program note and announced charge public on AS_OF (text only: no number of them enters a rule) ──
     caps = [c for c in facts.get("capital", []) if c["published"] <= as_of]
-    assert {c["kind"] for c in caps} <= {"buyback", "deal", "treasury"}, (as_of, "a capital note of an unknown kind")
-    caps = [[c for c in caps if c["kind"] == k][-1] for k in ("buyback", "deal", "treasury") if any(c["kind"] == k for c in caps)]
+    assert {c["kind"] for c in caps} <= {"buyback", "deal", "treasury", "charge"}, (as_of, "a capital note of an unknown kind")
+    caps = [[c for c in caps if c["kind"] == k][-1] for k in ("buyback", "deal", "treasury", "charge") if any(c["kind"] == k for c in caps)]
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
