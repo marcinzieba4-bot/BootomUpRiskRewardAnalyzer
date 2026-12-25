@@ -116077,9 +116077,139 @@ The hindsight results are in `staging/retrospective/ASML/FINDINGS.md`: hypothese
 
 <!-- end of ASML -->
 
-## GE (General Electric Company): the hundred-and-eightieth ticker, in staging
+## GE (General Electric Company): the hundred-and-eightieth ticker, in staging, 2008-2009
 
-<!-- GE section: in progress -->
+**General Electric Company, NYSE: GE** (CIK 40545), on every date. The series has its own fact sheet (`retro/facts/GE.json`), generator (`retro/generators/ge/gen_ge.py`), builder (`retro/build_ge.py`, the
+RTX 2008-2009 builder without its revenue guides) and engine (`retro/templates/ge_engine.py.tmpl`). The method is still r2. RTX, HON, MMM, HAL and C are precedents for encodings only: no fact, parameter, outcome or
+finding of another ticker enters a model, nor any 2026 analysis in the repository. The owner asked for 2008-2009, "same rules as before". Output: `staging/retrospective/GE/`.
+
+```bash
+python3 -I retro/generators/ge/gen_ge.py DIR              # -> retro/facts/GE.json, DIR/checklist.json (the docstring lists the downloads)
+python3 -I retro/tools/verbatim.py DIR/checklist.json     # 402/402
+python3 retro/build_ge.py --weekly 2008-01-01 2009-12-31  # 105 dates, 2008-01-04 .. 2009-12-31, none refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GE/20*/ --no-index
+python3 retro/generators/ge/controls_ge.py                # 40 controls: 0 change an earlier date
+python3 retro/generators/ge/sens_ge.py SCRATCH            # the calls below, classified offline
+for c in 2008-01-04 2008-01-18 2008-02-20 2008-04-11 2008-07-11 2008-09-25 2008-10-01 2008-10-08 2008-10-10 2009-01-23 2009-02-18 2009-03-02 2009-04-17 2009-07-17 2009-10-16 2010-01-01; do
+  python3 retro/tools/firewall.py $c GE; done             # one at a time
+```
+
+**Filings read**, in scripted excerpts: the FY1998 to FY2008 10-Ks, with the 10-K/As of FY2004 and FY2005 (statement of earnings, five-year selected data, segment summary, share counts; the business and risk-factor
+sentences of the last three); the ten earnings releases of Q2 2007 to Q3 2009; the three 8-Ks that restate past years. Every other 8-K of June 2007 to December 2009 was read by item, and the 10-Qs and the prospectus supplements
+of November 2007 to March 2009 were searched for guided figures: only the 8-K of 2008-09-25 changes a guide.
+**Not read:** the rest of the 10-Qs, the proxy statements, and the outlook and GE Capital meetings of December 2007, December 2008 and March 2009 (none was filed). `www.sec.gov` served every document to the generic client name.
+
+**Prices.** Yahoo's GE series is adjusted for the 3-for-1 split of 2000 and for four factors booked years after this range. The builder multiplies those four back, which gives the close as traded ($37.07 on 2007-12-31,
+$16.20 on 2008-12-31). The annual reports print each year's or quarter's high and low: **all 3,021 comparisons of a daily close with the printed range, 1997 to 2008, fall inside it**, and the 96 quarterly highs and lows of
+2002-2008 agree within 1.2%. Yahoo's dividends carry the same four factors ($0.28, $0.31 and $0.10 once undone), so its closes and dividends are on one basis for scoring.
+
+**Dates.** Every release was accepted before the open **on a Friday**, so the week's date is the release day itself (the HON and NEE rule). The 8-K on the dividend was accepted at 16:01 ET on Friday 2009-02-27 and counts from 03-02.
+The recast 8-K of 2008-10-08 was accepted at 09:36 ET and counts that day. Before May 2002 EDGAR gives only the filing date.
+
+**Encodings (decided before any GE model was built).**
+
+- **EPS** is diluted EPS from continuing operations before accounting changes, as reported, each year from the latest filing public on the date. **GE revised past years in 8-Ks as well as in its 10-Ks**, so there are five vintages:
+
+  | From | Filing | EPS |
+  |---|---|---|
+  | 2007-10-12 | 8-K, item 8.01, adjusting 2003-2006 | 1997-2006: $0.82, 0.93, 1.07, 1.27, 1.26, 1.46, 1.32, 1.49, 1.63, 1.86 |
+  | 2008-01-18 | 8-K, item 8.01, adjusting 2002-2006 | 2002-2006: $1.34, 1.34, 1.50, 1.64, 1.86; 2007 $2.20 from the Q4 release of the same morning |
+  | 2008-02-20 | FY2007 10-K | 2003 $1.32 |
+  | 2008-10-08 | 8-K recasting the FY2007 report for five new segments and more discontinued operations | 2003-2007: $1.31, 1.49, 1.63, 1.86, 2.20 |
+  | 2009-02-18 | FY2008 10-K | 2008 $1.78 (from the Q4 release on 2009-01-23) |
+
+  - **2003 in the first vintage is $1.32, not the printed $1.26** (two dates). The 8-K's $1.26 is after the $0.06 cumulative effect of accounting changes: only so do its three lines add to net earnings of $1.54. Its earnings
+    from continuing operations over the year's diluted shares give $1.32. No class moves either way.
+  - No year is excluded: none is a loss, and none has listed one-off items near half its income.
+  - The seams stay as published. The years to 2000 include the insurance businesses that later filings moved out, so revenues step from $130.4B (2000) to $107.1B (2001).
+- **Current-year EPS** is the midpoint of the latest range in a filing:
+
+  | Year | EPS guide |
+  |---|---|
+  | 2007 | $2.19-2.22 (Q3 2007 release) |
+  | 2008 | "at least $2.42" (2008-01-18), $2.20-2.30 (04-11, again 07-11), $1.95-2.10 (8-K of 09-25), "on track ... adjusted for dilution" (10-10) |
+  | 2009 | none for the company |
+
+  - **"At least $2.42" is a one-sided bound and gives no figure** (the UNH, PEP and CAT rule), so FY07's $2.20 stands to 04-04.
+  - The October 2008 release gives no new range and no effect of the new shares, so $1.95-2.10 stands to January 2009.
+  - **From 2009-01-23 FY08's $1.78 stands all year.** The 2009 framework is segment earnings alone (Infrastructure and Media up 0-5%, about $5 billion in Capital Finance), before corporate items, interest and taxes. The last
+    four quarters had fallen to $1.10 by October 2009, so the 2009 multiples are understated. That is the rollover rule at work, and it is **the call that matters most here** (below).
+- **BASE growth.** No filing guides total revenues in numbers ("organic revenue growth of 2-3 times GDP" is words), so the latest quarter's growth stands in throughout (the UNP rule), with the change in the share count.
+- **No margin guide in numbers,** so no margin step.
+- **Signals,** with the HON weights. The statements print an industrial side and a financial side on the same lines from 1996 on, while the segments changed several times, so the pair is the two sides: industrial sales (GE's sales of
+  goods and services) and the revenues of General Electric Capital Services (0.20 each); then total revenues, total segment profit on revenues and the pre-tax margin (0.15 each); the theme slot at 2/4. Orders, backlog and the
+  financial side's loss provisions are text: orders and delinquencies have no ten-year run in the 10-Ks to set thresholds from. In 2009 pre-tax earnings are before noncontrolling interests, in both years of each release.
+- **Rule T** over 1997-2006, each change from the latest 10-K public on 2008-01-04 whose table shows both years:
+
+  | Signal | Annual changes | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | industrial sales | 6.14, 5.3, 7.95, 14.67, 6.6, 7.79, -3.92, 16.71, 9.99, 9.6 % | -16 / -4 / 8 / 17 % |
+  | GECS revenues | 22.06, 21.95, 14.49, 18.71, -11.82, -0.27, 10.25, 22.75, 9.2, 10.51 % | -36 / -12 / 13 / 23 % |
+  | total revenues | 14.73, 10.6, 11.11, 16.32, -3.03, 4.58, 1.83, 19.02, 10.18, 10.43 % | -17 / -3 / 11 / 19 % |
+  | segment margin change | -34.5, 12.9, 55.2, 31.4, 183.2, 54.8, -80.2, -87.3, 126.4, 28.3 bp | -200 / -90 / 30 / 180 bp |
+  | pre-tax margin change | -134.1, 110.8, 54.0, 25.1, 144.1, -129.6, 72.2, -93.7, 22.6, -27.2 bp | -290 / -130 / 20 / 140 bp |
+
+- **Dividends,** each from the first filing that states it: $0.28 a quarter, $0.31 (Q4 2007 release), $0.10 from 2009-03-02. The Board's plan of 2009-02-27 took effect in the second half of the year; the rate is used from the day it was
+  public, because the models look two years ahead. In September 2008 the same plan had been $0.31 "through 2009".
+- **Kind DURABLE, risk 2** (the MMM, ETN and EMR rule). The FY2006 10-K uses "cyclical" once, for Plastics, sold in August 2007; the FY2007 and FY2008 10-Ks do not use the word. The kind changes the label only. OFFSHORE, the one live
+  theme, is scoped to IT services; the builder refuses any other, and every date from 2010-01-22 (the Q4 2009 release) until the later filings are encoded.
+- **Anachronisms:** Predix, Synchrony Financial, GE Digital and GE Aerospace, each from its earliest EDGAR full-text hit under CIK 40545. No fact sheet, builder or template holds one before its date (PYPL's sheet names Synchrony
+  Financial, which was public before PYPL's first date). The models of other tickers were not searched: this checkout fetches them one by one.
+
+**Results: CHEAP on all 105 dates, BUY on all 105.** All eight robustness variants agree on every date.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median | Against the EPP floor | BASE | Ratio B |
+|---|---|---|---|---|---|---|---|---|
+| 2008-01-04 to 01-11 (2) | Q3 2007 | $2.205 | $35-36 | 16.0-16.3x (1-2) | 22.4x | -16% to -14% | +11.9% | 0.06 to 0.07 |
+| 2008-01-18 to 04-04 (12) | Q4 2007 | $2.2 | $32-38 | 14.6-17.1x (0-8) | 22.3x to 22.4x | -23% to -10% | +17.4% | -0.07 to 0.01 |
+| 2008-04-11 to 07-03 (13) | Q1 2008 | $2.25 | $26-33 | 11.7-14.8x (0-1) | 22.1x to 22.2x | -39% to -22% | +7.5% | -0.17 to -0.08 |
+| 2008-07-11 to 09-19 (11) | Q2 2008 | $2.25 | $27-30 | 11.8-13.2x (0-2) | 21.9x to 22.0x | -38% to -30% | +10.4% | -0.15 to -0.12 |
+| 2008-09-26 to 10-03 (2) | Q2 2008 | $2.025 | $22-25 | 10.7-12.5x (0-0) | 21.9x | -44% to -34% | +10.4% | -0.20 to -0.14 |
+| 2008-10-10 to 2009-01-16 (15) | Q3 2008 | $2.025 | $14-22 | 6.9-10.6x (0-1) | 21.9x to 22.0x | -64% to -44% | +10.9% | -0.27 to -0.19 |
+| 2009-01-23 to 04-09 (12) | Q4 2008 | $1.78 | $7-12 | 4.0-6.8x (0-2) | 21.7x to 21.8x | -77% to -60% | -4.9% | -0.21 to -0.15 |
+| 2009-04-17 to 07-10 (13) | Q1 2009 | $1.78 | $11-15 | 6.1-8.2x (1-4) | 21.5x to 21.7x | -64% to -52% | -9.1% | -0.15 to -0.10 |
+| 2009-07-17 to 10-09 (13) | Q2 2009 | $1.78 | $12-16 | 6.5-9.3x (2-8) | 21.1x to 21.4x | -62% to -46% | -16.9% | -0.14 to 0.06 |
+| 2009-10-16 to 12-31 (12) | Q3 2009 | $1.78 | $14-16 | 8.0-9.1x (6-9) | 20.9x to 21.1x | -53% to -46% | -20.0% | 0.04 to 0.16 |
+
+- The multiple is under the 10th percentile of its own ten years on every date, because the window still holds 1999 to 2001, when the stock traded at 24 to 50 times earnings.
+- From 2008 the BEAR price lies above the market price on most dates, so ratio B is negative: no downside even in the bear case. A series that says BUY from $36 to $6.66 and back shows what the rules do not see: a financial side whose
+  funding was in question. The signals saw it (at least four of the five data signals at BEAR from 2009-01-23), but they cannot outweigh a multiple at the bottom of its range.
+
+How far each call moves the classes (`sens_ge.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| a three-year P/E window / a five-year one | 13 (CHEAP to RICH, 2009-09-18 to 12-31) / 0 | 0 / 0 |
+| 2009 on the last four quarters' EPS ($1.61, $1.33, $1.10) instead of $1.78 | 12 (CHEAP to RICH, 2009-10-16 to 12-31) | 0 |
+| $1.39 for 2009, computed from the framework with 2008's other lines | 0 | 0 |
+| $2.42 for early 2008; $2.00 from October 2008 ("~$20 billion" over the diluted shares); no EPS guide at all | 0 each | 0 each |
+| the 8-K of 2008-10-08 not a vintage; 2003 at $1.26; the history from 2001 | 0 each | 0 each |
+| BASE flat in 2009; BASE on the last full year's revenue growth; no change in the share count | 0 each | 0 each |
+| $0.31 a quarter kept to July 2009 | 0 | 0 |
+| every data signal at BEAR / at XBULL | 0 / 0 | 0 / 0 |
+
+**Validation.** `retro_tool run` passes on all 105 dates with no warning. Verbatim 402/402. The generator asserts that segments add to their totals, that each growth rate the releases put in words fits the figures, that each year-ago quarter
+stays within 3% of that quarter's own release (adjustments and disposals), and that each Q4 release's year equals the 10-K's. Controls: 40, none changes an earlier date, 1 inert (the superseded Q2 2007 release). `leak_scan --show 9999`: 3 hits in
+25,250 pairs, all read: two closing prices ($12.03, $11.75) that equal a later quarter's margin figure. `forward_refs`: 0 in 59 facts. `selftext`: 6 misses, all read: the words "The FY" and one tax amount the sheet derives and says so. No year after
+AS_OF appears in a model or report. Models of each vintage were read by eye.
+
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). At all 16 cutoffs above 0 files changed and 0 models hold planted text: 0, 2, 7, 14, 27, 38, 39, 40, 40, 55, 59, 61, 67, 80, 93 and 105
+models before each. Positive controls: a print planted on 2008-06-03 reaches 2008-06-06 and not 2008-05-30, and the same print citing a source dated after AS_OF is refused.
+
+**Regression.** The shared files gain only GE's entries; no shared code changes.
+
+**Judgement calls that could carry hindsight.** The session knew that the financial side nearly lost its funding, that 2009 earnings fell to about $1, and that the stock bottomed in March 2009.
+- FY08's $1.78 kept through 2009 (12 classes on the last four quarters' EPS). The rule was applied as written although the builder knew it was too high.
+- The two sides as the signal pair (0 classes at either extreme).
+- "At least $2.42" as a bound and the October 2008 words as no new range (0).
+- The dividend cut used from its announcement, four months before it took effect (0).
+- $1.32 for 2003 in the first vintage (0), and DURABLE for a company with two fifths of its 2007 segment profit from lending (label only).
+
+**For the next range (2010-2013).** Append to `SRC`, `PRINTS`, `GUIDES` and the vintages, in a second generator that loads this sheet or in this one. Start with the Q4 2009 release (2010-01-22, 07:44 ET) and the FY2009 10-K (2010-02-19,
+accepted after the close), then move `STOP`. Watch for: 2008 restated for participating securities and noncontrolling interests; 8-Ks that recast past years between 10-Ks; the segments; NBC Universal's sale (agreed 2009-12-03); dividends
+raised again; the P/E window losing 1999-2002, which moves the median most. `YAHOO_FACTORS` holds the four later factors.
+
+The hindsight results are in `staging/retrospective/GE/FINDINGS.md`: hypotheses, never inputs.
 
 <!-- end of GE -->
 

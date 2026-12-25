@@ -10141,6 +10141,30 @@
     "note": "The producer Devon merged with in 2026, Cabot Oil & Gas until EDGAR's change of name of 2021-09-29 (CIK 858470, submissions index); Devon's first filing read that names it is its 8-K of 2026-02-02 (DVN 2022-2026); no DVN model before 2026-02-06 contains it"
    },
    {
+    "term": "Predix",
+    "first_seen": "2014-03-05",
+    "approx": true,
+    "note": "General Electric's industrial software platform; earliest hit of an EDGAR full-text search under CIK 40545 (approximate); no GE model contains it"
+   },
+   {
+    "term": "Synchrony Financial",
+    "first_seen": "2014-07-18",
+    "approx": true,
+    "note": "The retail finance company General Electric listed in 2014; earliest hit of an EDGAR full-text search under CIK 40545 (approximate); no GE model contains it"
+   },
+   {
+    "term": "GE Digital",
+    "first_seen": "2016-03-14",
+    "approx": true,
+    "note": "General Electric's software business; earliest hit of an EDGAR full-text search under CIK 40545 (approximate); no GE model contains it"
+   },
+   {
+    "term": "GE Aerospace",
+    "first_seen": "2022-07-26",
+    "approx": true,
+    "note": "The company's later name for its aviation business, then for itself; earliest hit of an EDGAR full-text search under CIK 40545 (approximate); no GE model contains it"
+   },
+   {
     "term": "Solitude Pipeline",
     "first_seen": "2026-11-05",
     "approx": true,
