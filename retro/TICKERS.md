@@ -6447,7 +6447,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   release revises 2016, the FY2017 10-K 2013-2017 (a vintage each), and Q4 2017 is `restated` from 2018-03-02 and 2018-04-02. FY2017 is kept with its tax benefits (37 classes hang on it). Book value growth is n/r to
   Q2 2018. No EPS guide; the property and casualty sale of 2021 restates nothing. EV and CRYPTO read, watch list empty. CHEAP 176, RICH 24, FAIR 9; read as a split, the distribution of 2017 would move 55.
   Next range: from 2022-01-03, test FY2021 on its Q4 release (a $1.4 billion sale gain); a 10-K now gives three years of figures.
-  *Status 2026-12-25:* 731 weekly dates, 2008-01-04 to 2021-12-31.
+  2022-2026 (259 dates, none refused; `gen_met_2022.py`): anchors FY20's $5.68 (4 dates), FY21's $7.31 (52), FY22's $2.91 (11), then $6.30 on the insurance accounting standard of 2023 (41), FY23's $1.81 (53), FY24's $5.94 (52),
+  FY25's $4.71 (46). The standard is two vintages: 2022 from the supplement of 2023-04-17 (37 classes hang on it), 2021 from the FY2023 10-K; Q4 2022 keeps its release. FY2023 is kept at GAAP: $982M of losses on
+  a reinsured block against $1,380M of income (36 classes if left out). No EPS guide in numbers. GENAI and GLP1 read, watch list empty. RICH 157, CHEAP 78, FAIR 24; the last date is RICH and AVOID at 19.0x.
+  To extend: from 2026-12-21, test FY2026 on its Q4 release; the 2017 distribution leaves the window in August 2027. Details: retro/README.md, "MET 2022-2026".
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18.
 <!-- MET notes end -->
 <!-- BNY notes start -->
   BNY (The Bank of New York Mellon Corporation, NYSE: BK on these dates, CIK 1390777; The Bank of New York Company, CIK 9626, to 2007-07-01), the hundred-and-eighty-ninth
