@@ -16,7 +16,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | AIG | 2008-2009 | session_01XUZFMmEHfecEvckzoJVsnk | 12-25 12:52 | running |
 | HPQ | 2008-2009 | session_01XUZFMmUCL8FCgM3omdtsW7 | 12-25 12:52 | merged: 105 dates, CHEAP 105, all BUY (GAAP EPS, history from FY2003 after the FY2002 loss; signals at BEAR 20 classes, three-year window 10, FY2005 out 2) |
 | MDT | 2008-2009 | session_01XUZFMks1z8ZvHWRZ1EWs72 | 12-25 12:52 | merged: 105 dates, CHEAP 105, all BUY (EPS without special charges; reported EPS moves no class) |
-| CVS | 2008-2009 | session_01XUZFMiLVQ7WwmB575rz3NB | 12-25 12:52 | running |
+| CVS | 2008-2009 | session_01XUZFMiLVQ7WwmB575rz3NB | 12-25 12:52 | merged: 105 dates, CHEAP 103, FAIR 2 (Caremark kept in reported growth: 27-29 of the first 30 dates would change class without it, mostly to RICH) |
 | USB | 2008-2009 | session_01XUZFMhe72aKRpJD2ZJREoA | 12-25 12:52 | merged: 105 dates, CHEAP 48, FAIR 33, RICH 24 (company EPS for 1999-2002 instead of GAAP would move 43 classes); Yahoo's series is the Firstar line |
 | FNMA | 2008-2009 | session_01XUZFMj1Myj3VXNeg8E8vAA | 12-25 12:52 | merged: 105 dates, CHEAP 105 (FY2006's 3.64 anchors every date, 69 of them in conservatorship) |
 | FNMA | 2010-2013 | session_01XUZFMn6pEPPVZrHFN3j3t2 | 12-25 13:16 | running |
