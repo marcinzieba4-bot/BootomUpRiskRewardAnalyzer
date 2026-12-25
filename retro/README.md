@@ -116706,8 +116706,8 @@ searched by keyword for a guide, a dividend and a recast; all 10-Qs for dividend
 - **Weeks.** Fiscal 2020 has 53 weeks, the extra one in its fourth quarter. Q4 FY20 (-23.1%) and Q4 FY21 (+26.0%) stand as published (the TGT rule); on equal weeks they are -28.6% and +35.7%.
 - **Dividend:** twice the latest half-year's: $1.68 (2018-02-07) and $1.76 (2019-02-06). It is zero from 2020-05-06, when the 10-Q says none is declared for the first half of fiscal 2020, and to the end of the range.
 - **No guide in numbers.** The estimates of what COVID-19 cost, and of about $1 billion of safety costs in fiscal 2021, are text.
-- **STREAMING** keeps the rule of 2014-2017. Every release names fewer subscribers, and the 10-Ks say the trend "has impacted the business model". Watch list on 178 dates; re-filed on 31: January 2018 (Media Networks -3.4%), 2018-12-21 and 2019-02-08 (P/E at the 30th percentile or lower), March and April 2020 (the same),
-  May to August 2021 (Linear Networks -4.0%) and from 2021-11-12 (-4.5%). Labels only.
+- **STREAMING** keeps the rule of 2014-2017. Every release names fewer subscribers, and the 10-Ks say the trend "has impacted the business model". Watch list on 178 dates; re-filed on 31: January 2018 (Media Networks -3.4%), 2018-12-21, 2019-03-22 and 2020-03-20 to 2020-04-03 (P/E at the 30th percentile or lower),
+  2021-05-14 to 2021-08-06 (Linear Networks -4.0%) and from 2021-11-12 (-4.5%). Labels only.
 - **Other themes out of scope.** No 10-K uses the words cyclical, cloud, carbon, blockchain, or names electric vehicles or cryptocurrency. The FY2021 10-K uses e-commerce once, of its own stores, and climate change and greenhouse gases once each, of travel weather and its own goals.
 - **Anachronisms:** five names join the list (Parks, Experiences & Consumer Products; Parks, Experiences and Products; TFCF; Disney Wish; Disney Genie). No filing of the range prints Disney+ or ESPN+ before the dates already listed. The other tickers' models were not searched.
 
