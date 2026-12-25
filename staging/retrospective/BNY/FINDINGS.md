@@ -1,6 +1,6 @@
 # BNY retrospective findings (hindsight)
 
-The first part covers 2008-2009, the parts headed "2010-2013" and "2014-2017" the next ranges. Patterns seen in `outcome.json` for the 105 BNY weekly dates from 2008-01-04 to 2009-12-31 (The Bank of New York Mellon Corporation, NYSE: BK). They are
+The first part covers 2008-2009, the parts headed "2010-2013", "2014-2017" and "2018-2021" the next ranges. Patterns seen in `outcome.json` for the 105 BNY weekly dates from 2008-01-04 to 2009-12-31 (The Bank of New York Mellon Corporation, NYSE: BK). They are
 **labels and hypotheses**: never feed them back into the method or the fact sheet, and never into another ticker's. The batch was scored only after its
 point-in-time build, validation outputs, README section and firewall result were committed and pushed (e69682036, 3bdb90723, b95182b7d), on 2026-12-25. Every date has its
 6-month, 1-, 2- and 3-year horizons, dividends included. The 15%/yr hurdle is +32.2% over two years. "Call held" is `call_check_2y`: CHEAP should clear the
@@ -242,3 +242,102 @@ Deepest fall inside the two years: -29.9% to -23.8%.
 
 **What could be used from this, once tested elsewhere:** when a class sits at RICH for years, the P/E percentile and the distance to the floor still carry information inside it. A RICH reading at the 80th percentile or
 above was a reason to stay out; a RICH reading below the median multiple was not.
+
+# 2018-2021 (209 dates, 2018-01-05 to 2021-12-31)
+
+Scored only after the range's build, validation outputs, README part and firewall result were committed and pushed (cd0779ec9, 286fd4210), on 2026-12-25. Every date has its 6-month, 1-, 2- and
+3-year horizons, dividends included. The tables come from `retro/generators/bny/findings_tables.py 2018,2019,2020,2021`. Labels and hypotheses only.
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-06-22) | 19 | -27.6% | -42.8% to -4.3% | 0 | 0 | -18.6% | 19 |
+| class RICH, legacy tier WATCHLIST (2018-03-02 to 2018-11-30) | 16 | -25.8% | -31.9% to -19.0% | 0 | 0 | -20.3% | 16 |
+| class RICH, legacy tier ACCUMULATE (2018-03-23 to 2018-12-14) | 11 | -21.0% | -41.3% to -13.2% | 0 | 0 | -18.0% | 11 |
+| class RICH, legacy tier BUY (2018-10-19 to 2018-12-28) | 4 | -10.4% | -20.5% to -6.0% | 0 | 0 | -15.5% | 4 |
+| class CHEAP, legacy tier BUY (2018-10-26 to 2018-12-21) | 2 | -1.8% | -14.0% to -1.8% | 0 | 0 | -11.7% | 0 |
+| FY17E $3.17 (2018-01-05 to 2018-01-12) | 2 | -4.3% | -9.7% to -4.3% | 0 | 0 | -13.0% | 2 |
+| FY18E $3.72 (2018-01-19 to 2018-03-02) | 7 | -16.1% | -21.9% to -8.4% | 0 | 0 | -15.7% | 7 |
+| FY18E $3.57 (2018-03-09 to 2018-12-28) | 43 | -25.8% | -42.8% to -1.8% | 0 | 0 | -20.0% | 41 |
+| latest print Q3 2017 (2018-01-05 to 2018-01-12) | 2 | -4.3% | -9.7% to -4.3% | 0 | 0 | -13.0% | 2 |
+| latest print Q4 2017 (2018-01-19 to 2018-04-13) | 13 | -21.9% | -42.8% to -8.4% | 0 | 0 | -15.7% | 13 |
+| latest print Q1 2018 (2018-04-20 to 2018-07-13) | 13 | -28.4% | -36.6% to -22.3% | 0 | 0 | -22.1% | 13 |
+| latest print Q2 2018 (2018-07-20 to 2018-10-12) | 13 | -26.2% | -31.9% to -18.1% | 0 | 0 | -20.3% | 13 |
+| latest print Q3 2018 (2018-10-19 to 2018-12-28) | 11 | -14.3% | -20.5% to -1.8% | 0 | 0 | -18.3% | 9 |
+
+3-year: none of 52 cleared the hurdle, none beat SPY; -22.5% to +38.0%. 1-year total returns: -21.5% to +16.1%. 2-year return less SPY: -60.8 to -26.1 points.
+Deepest fall inside the two years: -52.4% to -29.6%.
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2019-01-04 to 2019-12-27) | 9 | +5.5% | -7.9% to +21.3% | 0 | 0 | -18.2% | 9 |
+| class CHEAP, legacy tier BUY (2019-01-17 to 2019-11-29) | 42 | +20.1% | -18.7% to +37.9% | 6 | 0 | -4.8% | 6 |
+| class FAIR, legacy tier BUY (2019-12-06 to 2019-12-06) | 1 | +16.8% | +16.8% to +16.8% | 0 | 0 | +0.3% | 0 |
+| FY18E $3.57 (2019-01-04 to 2019-01-11) | 2 | -0.2% | -7.9% to -0.2% | 0 | 0 | -20.2% | 2 |
+| FY19E $4.21 (2019-01-17 to 2019-12-27) | 50 | +17.1% | -18.7% to +37.9% | 6 | 0 | -4.8% | 13 |
+| latest print Q3 2018 (2019-01-04 to 2019-01-11) | 2 | -0.2% | -7.9% to -0.2% | 0 | 0 | -20.2% | 2 |
+| latest print Q4 2018 (2019-01-17 to 2019-04-12) | 13 | -7.5% | -18.7% to -0.9% | 0 | 0 | -27.1% | 0 |
+| latest print Q1 2019 (2019-04-18 to 2019-07-12) | 13 | +20.1% | +0.2% to +27.8% | 0 | 0 | -6.8% | 4 |
+| latest print Q2 2019 (2019-07-18 to 2019-10-11) | 13 | +25.6% | +10.8% to +37.9% | 3 | 0 | +3.1% | 3 |
+| latest print Q3 2019 (2019-10-17 to 2019-12-27) | 11 | +24.5% | +16.6% to +34.5% | 3 | 0 | +0.8% | 6 |
+
+3-year: none of 52 cleared the hurdle, none beat SPY; -6.0% to +38.9%. 1-year total returns: -40.0% to +7.6%. 2-year return less SPY: -67.5 to -18.3 points.
+Deepest fall inside the two years: -49.1% to -46.6%.
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2020-01-03 to 2020-01-10) | 2 | +29.3% | +21.4% to +29.3% | 0 | 0 | +1.6% | 2 |
+| class CHEAP, legacy tier BUY (2020-01-17 to 2020-12-31) | 51 | +28.2% | +8.0% to +88.8% | 15 | 20 | +38.3% | 34 |
+| FY19E $4.21 (2020-01-03 to 2020-01-10) | 2 | +29.3% | +21.4% to +29.3% | 0 | 0 | +1.6% | 2 |
+| FY20E $4.02 (2020-01-17 to 2020-12-31) | 51 | +28.2% | +8.0% to +88.8% | 15 | 20 | +38.3% | 34 |
+| latest print Q3 2019 (2020-01-03 to 2020-01-10) | 2 | +29.3% | +21.4% to +29.3% | 0 | 0 | +1.6% | 2 |
+| latest print Q4 2019 (2020-01-17 to 2020-04-09) | 13 | +39.6% | +30.9% to +88.8% | 12 | 1 | +34.3% | 12 |
+| latest print Q1 2020 (2020-04-17 to 2020-07-10) | 13 | +27.2% | +11.5% to +43.7% | 3 | 0 | +44.8% | 3 |
+| latest print Q2 2020 (2020-07-16 to 2020-10-09) | 13 | +25.3% | +11.8% to +31.5% | 0 | 7 | +42.8% | 7 |
+| latest print Q3 2020 (2020-10-16 to 2020-12-31) | 12 | +17.9% | +8.0% to +31.1% | 0 | 12 | +24.9% | 12 |
+
+3-year: 1 of 53 cleared the hurdle, 11 beat SPY; -0.0% to +62.7%. 1-year total returns: -13.1% to +76.1%. 2-year return less SPY: -32.9 to +18.1 points.
+Deepest fall inside the two years: -46.6% to -21.7%.
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2021-01-08 to 2021-04-16) | 3 | +13.1% | +6.7% to +13.6% | 0 | 3 | +1.2% | 3 |
+| class RICH, legacy tier BUY (2021-01-21 to 2021-06-18) | 14 | +20.2% | -4.1% to +32.7% | 1 | 8 | +0.1% | 6 |
+| class RICH, legacy tier ACCUMULATE (2021-04-30 to 2021-09-17) | 7 | -6.2% | -10.4% to -4.3% | 0 | 0 | -11.4% | 7 |
+| class RICH, legacy tier WATCHLIST (2021-05-07 to 2021-12-03) | 15 | -11.5% | -17.0% to -5.8% | 0 | 0 | -15.1% | 15 |
+| class RICH, legacy tier AVOID (2021-08-27 to 2021-12-31) | 13 | -17.3% | -24.8% to -5.0% | 0 | 0 | -21.6% | 13 |
+| FY20E $4.02 (2021-01-08 to 2021-01-15) | 2 | +13.6% | +13.1% to +13.6% | 0 | 2 | +3.6% | 2 |
+| FY21E $4.01 (2021-01-21 to 2021-12-31) | 50 | -7.6% | -24.8% to +32.7% | 1 | 9 | -13.7% | 42 |
+| latest print Q3 2020 (2021-01-08 to 2021-01-15) | 2 | +13.6% | +13.1% to +13.6% | 0 | 2 | +3.6% | 2 |
+| latest print Q4 2020 (2021-01-21 to 2021-04-09) | 12 | +23.8% | -4.1% to +32.7% | 1 | 8 | +6.7% | 4 |
+| latest print Q1 2021 (2021-04-16 to 2021-07-09) | 13 | -8.9% | -17.0% to +6.7% | 0 | 1 | -13.3% | 13 |
+| latest print Q2 2021 (2021-07-16 to 2021-10-15) | 14 | -9.2% | -22.8% to -4.3% | 0 | 0 | -15.5% | 14 |
+| latest print Q3 2021 (2021-10-20 to 2021-12-31) | 11 | -11.3% | -24.8% to -5.0% | 0 | 0 | -21.7% | 11 |
+
+3-year: 1 of 52 cleared the hurdle, 32 beat SPY; +19.5% to +56.0%. 1-year total returns: -32.9% to +51.8%. 2-year return less SPY: -22.5 to +22.2 points.
+Deepest fall inside the two years: -41.4% to -41.4%.
+
+## What the 2018-2021 labels suggest (hypotheses only)
+
+- **RICH was right: 102 of 110 dates held,** with a median two-year return of -14%. All 50 of 2018 held (median -24%, no date ahead of SPY). The 8 misses all fall between 2021-01-21 and 2021-03-12.
+- **CHEAP earned money but seldom beat the market.** 43 of 98 held: the median was +22%, 21 cleared the hurdle and 23 beat SPY. The 42 CHEAP dates of 2019 returned a median +20% and none beat SPY (median 31 points
+  behind). In 2020 the median was +28% and 34 of 51 held.
+- **The multiple and the floor ranked very well,** about as the floor did in 2010-2013 (-0.86). Rank correlation with the two-year return: percentile of its own P/E -0.88, distance above the floor -0.87 (-0.45 and -0.42 with the return
+  less SPY). At the 80th percentile or above (22 dates) the median was -25% and none was positive. At the 20th or below (87 dates) it was +26% and every one was positive. All 60 dates under the floor were positive too.
+- **The tier separated what RICH did not.** RICH with BUY (29 dates) returned a median +5% and was positive on 18; RICH with any other tier (81 dates) was never positive.
+- **The growth input misled when one quarter held a single sale.** The +19.2% of Q4 2019 changed no class. The 12 dates of early 2021 on the -19.6% of Q4 2020 were all RICH at a price
+  near the floor: median +24%, 8 of them ahead of SPY. On the company's growth without notable items 6 of the 12 would have been CHEAP, so the gain explains half of that error, and it was visible on the day (the texts name it).
+- **The proxy composite again ranked nothing** (-0.09).
+- **Best date:** 2020-03-20 ($29.07, +89%), CHEAP and BUY, 28% under the floor at the lowest multiple of ten years, and still 10 points behind SPY. **Worst:** 2018-03-16 ($55.00, -43%), RICH and AVOID, 40% above the
+  floor. Its two years end in the crash of March 2020.
+- **One shock dominates.** The two-year windows of March 2018 to early 2019 end in the crash or its first year, and most of those of 2020 start in it or after it. The 209 dates are a handful of independent observations.
+
+**What could be used from this, once tested elsewhere:** for this stock the P/E percentile and the distance to the floor said more than the class. Two habits follow as hypotheses: read a RICH beside a BUY as "wait", not as
+"sell", and before trusting a class that rests on one quarter's growth, check whether that quarter or the year-ago one holds a sale. For excess return the evidence is weak: a cheap BNY rose, but the index mostly rose more.
