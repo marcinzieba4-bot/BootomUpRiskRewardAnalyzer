@@ -121205,7 +121205,10 @@ Checks (before any outcome):
 - **Leak scan** (`--show 9999`): 3 hits in 96,361 pairs, read: a 52-week low of $20.53, and twice the FY2011 normalization sentence, which the Q4 FY11 release already supports. Positive
   control 209 of 209. `forward_refs.py`: 2, both the 2013 of the outlook. `selftext.py`: 24 misses in 843 tokens, all sums or roundings of printed figures.
 - **Found by eye and fixed before the first commit:** ending the closing notice brought back the older notice that Skype's sale was only agreed; "$0.0M" for a segment that no longer exists.
-- **Firewall** (after the build and this section were committed, before any outcome): see the commit after this one.
+- **Firewall** (after the build and this section were committed, before any outcome): 0 files changed and no planted text at all 28 cutoffs above (105 to 314 dates each), on the first run, one
+  cutoff at a time in each of four checkout copies. Its EBAY block now also plants later notice ends and a later cloud reading. Positive controls in memory: a print and guide moved to
+  2012-08-01 reach 2012-08-03 and leave 2012-07-27 byte-identical; the same pair citing a later source stops the builder.
+- **The first generator alone:** `gen_ebay.py` writes the 2008-2009 sheet only (its `--check` now reports a difference); run `gen_ebay_2010.py` after it.
 
 | Dates | Latest print | EPS | Price | P/E (percentile) | Median | EPP floor | BASE a year |
 |---|---|---|---|---|---|---|---|
