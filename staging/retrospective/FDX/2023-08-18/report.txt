@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  FDX  ·  FedEx Corporation  ·  $262.65  ·  RETROSPECTIVE as of 2023-08-18
+  Signal: ✕ AVOID   Ratio B: 2.52x   Adj gap: -1.13  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2023-08-18; latest print Q4 FY23 (June 20, 2023)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  FedEx Express             $    38.4  $  38.4  $  44.7      +0.0      +6.3
+    -6.7% revenues in FY23
+  FedEx Ground              $    30.1  $  30.1  $  35.1      +0.0      +5.0
+    +0.8% revenues in FY23
+  FedEx Freight             $     8.7  $   8.7  $  10.1      +0.0      +1.4
+    +1.0% revenues in FY23
+  FedEx Services            $     0.3  $   0.3  $   0.3      +0.0      +0.0
+    +19.0% revenues in FY23
+  Other and eliminations    $     3.6  $   3.6  $   4.2      +0.0      +0.6
+    -15.1% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    81.1  $  81.1  $  94.4      +0.0     +13.3
+  FY2024E = FY23 $90.16B × (1 − 10.1%: no FY24 revenue guide in numbers, Q4 FY23 revenues as reported, applied to the year); split pro rata to FY23 segment revenues, other businesses and eliminations as one line (the Q4 FY23 release's table, 2023-06-21)
+  Q4 FY23 (June 20, 2023): revenue $21.93B -10.1%; U.S. domestic packages -7.1%, international export packages -3.7%;
+  U.S. domestic yield +2.6%; operating margin 8.06% (-110.0bp); EPS $4.94 vs $6.87
+  Activity: revenues $21,930M vs $24,394M a year earlier; U.S. domestic packages a day 11,476K vs 12,353K (FedEx Express 2,678K vs 2,993K, FedEx Ground, its economy packages included, 8,798K vs 9,360K); International export packages (International Priority and Economy) a day 980K vs 1,018K; FedEx Express U.S. domestic revenue per package $22.65 vs $22.08; operating income $1,767M vs $2,234M, the release's figures without the listed items (reported $1,503M vs $1,924M); EPS diluted $4.94 vs $6.87 without the listed items, the release's own figures (reported $6.05 vs $2.13)
+  FY24: no revenue or margin guide in numbers (the Q4 FY23 release says 'Flat to low-single-digit-percent revenue growth year over year'; BASE takes Q4 FY23 revenue growth as reported); EPS $17.50 from the Q4 FY23 release: 'Earnings per diluted share of $15.00 to $17.00 before the MTM retirement plans accounting adjustments and $16.50 to $18.50 after also excluding costs related to business optimization initiatives'
+
+  FY2024E EPS check:  $81.1B × 5.7% pre-tax × (1−25.8%) ÷ 0.254B  =  $13.60  (FY2024E: the Q4 FY23 release's $16.50-18.50 a diluted share, midpoint = $17.50)
+  FY2026E BEAR check: $81.1B × 5.7% ÷ 0.243B  =  $14.20  (scenario $6.56)
+  FY2026E BULL check: $94.4B × 6.1% ÷ 0.243B  =  $17.68  (scenario $20.68)
+  Every 1pp of pre-tax margin ≈ $2.37 EPS ≈ $36/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. domestic package growth        -1.0%    ≥1.0%    ≥4.0%   ≥15.0%     -7.1%  ⚠ BEAR  █░░░
+  International export growth        -12.0%   ≥-2.0%    ≥8.0%   ≥15.0%     -3.7%  ⚠ BEAR  █░░░
+  Revenue growth                      +1.0%    ≥5.0%    ≥9.0%   ≥19.0%    -10.1%  ⚠ BEAR  █░░░
+  U.S. domestic yield growth          -4.0%   ≥-1.0%    ≥2.0%    ≥7.0%     +2.6%  ▲ BULL  ███░
+  Operating margin change           -280.0bp  ≥-120.0bp  ≥30.0bp  ≥280.0bp  -110.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   2.75 / 4.00  (back-solved from $263 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj +0.00  →  Adj composite 1.62  →  Gap -1.13  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenues -3.6%; Q4 U.S. domestic packages -7.1%, operating margin 8.06% (-110bp)  (+0.40 × 20%  =  +0.080)
+    ·  Multiple: 15.0x FY24E vs a 15.0x 10-yr median (50th percentile of its own range)  (+0.00 × 25%  =  +0.000)
+    -  Growth vs own history: no FY24 revenue guide in numbers, Q4 FY23 revenues as reported -10.1% vs a 6.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY23 free cash flow $2.67B, dividend $5.04 a year, dividends paid $1,177M in FY23 (FY2023 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. domestic package growth         -7.1%     -1.0%   +6.1%  U.S. shipments fall with the economy
+  International export growth          -3.7%    -12.0%   -8.3%  Premium air volume falls with trade
+  Revenue growth                      -10.1%     +1.0%  +11.1%  Volume, fuel surcharges and pricing fall
+  U.S. domestic yield growth           +2.6%     -4.0%   -6.6%  Surcharges, weights and rates fall
+  Operating margin change           -110.0bp  -280.0bp  -170.0bp  Network costs outrun lower revenue
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$128  (model)  /  $75 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: U.S. domestic package growth went from -11.5% (Q3 FY23) to -7.1% (Q4 FY23);
+  the bear case needs international export (-3.7% now) and the yield
+  (+2.6% now) to give way as well. By the 10-K, missed volume projections
+  can leave too much capacity: the bear needs lower volume and lower yields together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $17.50  (FY2024E: the Q4 FY23 release's $16.50-18.50 a diluted share, midpoint = $17.50)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2013 15.2x, 2014 15.6x, 2015 13.0x, 2016 11.4x, 2017 13.0x, 2018 9.8x, 2019 9.9x, 2020 7.1x, 2021 10.6x, 2022 9.6x, 2023 11.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $192/share
+  Current $263 vs Updated EPP $192:  +36%  moderate distance to floor
+  Bear $75 vs Updated EPP $192:  -61%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. domestic package growth                 1.0       +8.1   BASE floor (vs -7 now)
+  International export growth                 -2.0       +1.7   BASE floor (vs -4 now)
+  Revenue growth                               5.0      +15.1   BASE floor (vs -10 now)
+  U.S. domestic yield growth                  -1.0       -3.6   BASE floor (vs +3 now)
+  Operating margin change                   -120.0      -10.0   BASE floor (vs -110 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $17.50 × (1+0.0%)² = $17.50
+  At 15x P/E (conservative):  $262/share
+  + Cumul. dividends (2yr):  +$10.38/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $262  (▼0 from $263)
+  Conservative total return:  +4% over 2yr  = +2%/yr
+
+  At 15.0x the multiple is already near its 15x median, so the conservative
+  case is a growth question: breakeven at 15x needs FY2026E EPS of $16.82,
+  i.e. -2.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $141.92  –  $270.95  (at 94th pct of range)
+  Annual dividend:      $5.04/share  (yield 1.9%)
+  Realized vol (1yr):   38% annualized
+  Beta vs broad market: 1.00
+  1-sigma range (1yr):  $164  –  $361  ($263 ± 38%)
+  2-sigma range (1yr):  $65  –  $460
+  ────────────────────────────────────────────────────────────
+  Bear $75 requires:  ~1.9σ price move  (unusual — requires fundamental break)
+  A package and freight network whose volumes follow the economy with a 1.0 beta: the stock is +84% off its September
+  low while U.S. domestic package growth went from -11.5% (Q3 FY23) to -7.1% (Q4 FY23).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        6.56  11.4x  $     75    44.8%      5.3%   +39.5pp  EPS -38.8%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE       14.83  15.0x  $    222    41.2%     18.4%   +22.8pp  EPS -8.0%/yr (Q4 revenues + margin + buyback); P/E at its 10-yr median
+  BULL       20.68  16.3x  $    337    11.8%     64.2%   -52.4pp  EPS +8.7%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      37.97  18.8x  $    714     2.2%     12.1%    -9.9pp  EPS +47.3%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $181  /  Market EV: $348  /  Current: $263
+  Conservative EV (2yr, ④): $262 + $10.38 divs = $273 total value
+  Downside (→ Bear $75): 71.4%   Upside (→ Bull $337): 28.3%   Ratio B 2.52x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $263 the market needs $347 in two years —
+  above the BULL case. That is a market composite of 2.75 against a model
+  read of 1.62: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.52x     +36%    -1.13  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.39x     +36%    -0.87  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     4.11x     +36%    -1.34  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.20x     +36%    -1.05  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.95x     +36%    -1.19  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.52x     +36%    -0.83  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.52x      +7%    -1.13  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.52x     +36%    -0.92  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (September) — the next read on U.S. packages (-7.1% now) and international export (-3.7% now)
+  (2) Yield and margin — U.S. domestic yield +2.6%, operating margin -110.0bp in Q4 FY23: fuel surcharges against network costs
+  (3) The FY24 outlook — EPS $17.50 (the Q4 FY23 release's $16.50-18.50 a diluted share, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY23 cash provided by operating activities $8,848M less capital expenditures $6,174M (FY2023 10-K)
+  (5) Capital return at 15x — dividends paid $1,177M in FY23 (FY2023 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $192  |  ADD below ~$189  |  TRIM above $337
+════════════════════════════════════════════════════════════════════════
+

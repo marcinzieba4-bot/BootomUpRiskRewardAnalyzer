@@ -41,6 +41,17 @@ From fiscal 2018's third-quarter release on (retro/README.md, "FDX 2018-2021"):
   - the recast 8-K of September 6, 2018 (pension presentation rules) is a vintage: operating income moves, EPS does not;
   - the Q4 FY18 release prints fiscal 2017 without its one-off items alone, so $12.09 replaces the reported figure from its day ('prior_eps');
   - EV and CRYPTO are read as out of scope; the 'why' carries the 10-K's own words on electric vehicles ('ev_quote', text only).
+From fiscal 2022's third-quarter release on (retro/README.md, "FDX 2022-2026"):
+  - revenue growth guided in numbers without a margin guide is BASE's growth: the next quarter's ('period', method r2's first choice) until that quarter is reported, else the
+    fiscal year's; "approximately flat" is 0 percent; words ('rev_words') give no figure and leave the year's last one standing (the ACN rule);
+  - a withdrawn EPS forecast ('withdrawn') voids the year's earlier ranges as a suspension does;
+  - the yield signal keeps its scope when FedEx Express and FedEx Ground become one segment: U.S. priority and deferred packages, weighted by volume;
+  - FedEx Freight is distributed on June 1, 2026 ('distributions', the ABT, COP and HPQ rule): Yahoo's factor is undone for the days before, so every price stays as traded;
+    the history holds the freight business until a filing takes it out;
+  - from June 1, 2026 the fiscal year ends on December 31. The Q4 FY26 release guides calendar 2026 ('guides_calendar', 'calendar' guides): that is the current year from its
+    release, for the days from June 1, 2026. The recast 8-K of July 21, 2026 is a vintage from its own day whose last two years are calendar 2024 and 2025 ('calendar_from');
+    the months between the last fiscal and the first calendar year keep the EPS of the reported year they fell in ('transition_eps');
+  - GENAI and GLP1 are read as out of scope; the 'why' carries the 10-K's own words on artificial intelligence ('ai_quote', text only).
 The kind is CYCLICAL: each 10-K's risk factors say "The transportation industry is highly cyclical and especially susceptible to trends in
 economic activity" (the CB rule). No disruption theme in taxonomy_eras.json covers package delivery on these dates (OFFSHORE is scoped to IT
 services, CLOUD to hardware, storage, databases and data-center outsourcing), so the builder refuses events, and any other live theme, until an encoding is decided.
@@ -78,14 +89,15 @@ ENGINE_THRESHOLDS = {"dom": (-1, 1, 4, 15), "ip": (-12, -2, 8, 15), "revenue": (
 RULE_T_UNIT = {"dom": 1, "ip": 1, "revenue": 1, "yield": 1, "op_margin": 10}      # every signal is higher-is-better
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct", "dom_pct", "ip_pct", "yield_pct",
               "opm", "opm_bp", "eps_q", "eps_q_prior", "diluted_shares_m", "sales_note", "dom_note", "ip_note", "yield_note", "margin_note", "eps_note",
-              "next_print", "source_title", "fy_actual", "ip_line", "oi_own"}
+              "next_print", "source_title", "fy_actual", "ip_line", "oi_own", "us_lines", "calendar", "guides_calendar", "next_label"}
 RAW_KEYS = {"rev_m", "rev_prior_m", "express_k", "express_prior_k", "ground_k", "ground_prior_k", "ip_k", "ip_prior_k", "yield_usd", "yield_prior_usd", "oi_m",
             "oi_prior_m", "eps_q", "eps_q_prior", "dil_sh_m"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "revenue_usd_b", "diluted_shares_m", "sales_growth", "margin", "margin_note", "pretax_margin", "pretax_note",
                   "tax_rate", "tax_note", "note"}
 PRIOR_EPS_KEYS = {"fy", "eps", "was", "note"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide"}
-OTHER_GUIDE_KEYS = ({"rev_growth", "op_margin", "op_margin_base", "margin_quote"}, {"eps_status"})      # (FDX 2018-2021) a revenue and margin guide; a statement on EPS
+OTHER_GUIDE_KEYS = ({"rev_growth", "op_margin", "op_margin_base", "margin_quote"}, {"eps_status"},      # (FDX 2018-2021) a revenue and margin guide; a statement on EPS
+                    {"rev_growth"}, {"rev_growth", "calendar"}, {"rev_growth", "period"}, {"rev_growth", "period", "rev_basis"}, {"rev_words"})   # (FDX 2022-2026) revenue alone
 GROWTH_KEYS = {"eps_growth", "eps_growth_base"}      # a range guided as growth (percent) on the last full year's EPS
 
 
@@ -173,6 +185,11 @@ def build(as_of, facts, raw, spx, engine, out):
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
     yahoo = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
              for v in chart.get("events", {}).get("splits", {}).values()}
+    dists = [x for x in facts.get("distributions", []) if x["published"] <= as_of and x["effective"] <= as_of]
+    for x in dists:        # (FDX 2022-2026) a distribution Yahoo books as a split: undone for the days before it, so every price stays as traded
+        k = x["yahoo_factor"][0] / x["yahoo_factor"][1]
+        assert abs(yahoo.pop(x["effective"]) - k) < 1e-9, (as_of, "the distribution's date and factor must match the price data")
+        px = {d: tuple(v * k for v in hlc) if d < x["effective"] else hlc for d, hlc in px.items()}
     in_window = {d: r for d, r in yahoo.items() if minus_years(as_of, 10) < d <= as_of}
     known = {s["effective"]: s["ratio"] for s in facts["splits"] if s["effective"] <= as_of}
     assert all(known.get(d) == r for d, r in in_window.items()), (as_of, "a split or distribution in the price data needs its encoding first")
@@ -182,9 +199,9 @@ def build(as_of, facts, raw, spx, engine, out):
         check_print(p)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
-        assert set(g) in (GUIDE_KEYS, GUIDE_KEYS | GROWTH_KEYS) and 0 < g["eps_guide"][0] <= g["eps_guide"][1], (g["doc"], "a guide field with no encoding yet; decide one first")
+        assert set(g) - {"calendar"} in (GUIDE_KEYS, GUIDE_KEYS | GROWTH_KEYS) and 0 < g["eps_guide"][0] <= g["eps_guide"][1], (g["doc"], "a guide field with no encoding yet; decide one first")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
-        assert set(g) - {"fy", "published", "source", "doc", "quote"} in OTHER_GUIDE_KEYS and g.get("eps_status", "words") in ("words", "suspended", "none"), (g["doc"], "a guide field with no encoding yet; decide one first")
+        assert set(g) - {"fy", "published", "source", "doc", "quote"} in OTHER_GUIDE_KEYS and g.get("eps_status", "words") in ("words", "suspended", "withdrawn", "none"), (g["doc"], "a guide field with no encoding yet; decide one first")
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     facts = copy.deepcopy(facts)
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
@@ -192,7 +209,7 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     for v in vintages:                                 # the fiscal calendar the vintages state must match the rule
         for y, end in v["fiscal_year_ends"].items():
-            assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
+            assert (f"{y}-12-31" if int(y) >= v.get("calendar_from", 9999) else fiscal_year_end(int(y)).isoformat()) == end, (y, end)
         assert not v["eps_excluded"] and v["pe_window_start"] is None, "an excluded year or a later window start needs its encoding first"
     h = vintages[-1]                                   # latest annual history public on AS_OF
     reported = lambda h: {int(k) for k in h["eps_normalized"]}
@@ -201,7 +218,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # a Q4 print's full-year actuals extend the annual history from its release until the 10-K vintage (the NEM 2022-2026 encoding)
     for p in [p for p in public if p.get("fy_actual")]:
         a = p["fy_actual"]
-        if a["fy"] <= max(reported(h)):               # the 10-K vintage, once out, wins; a year older than its ten stays out
+        if a["fy"] <= max(reported(h)) or "calendar_from" in h:   # the 10-K vintage, once out, wins; a year older than its ten stays out; no May year follows a calendar one
             continue
         y = str(a["fy"])
         if "prior_eps" in a:                          # the year before, as the Q4 release restates it, from the release's date
@@ -226,9 +243,14 @@ def build(as_of, facts, raw, spx, engine, out):
         notes = [n for n in notes if n[0] is not None]
     normalization = h["normalization"] + ": " + "; ".join(n[1] for n in notes)
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
-    prints = [p for p in public if guide_fy(p) >= first_fy]
+    recast_cal = "calendar_from" in h                  # (FDX 2022-2026) the history ends with calendar years: the current one is the guided calendar year
+    cal = any(p.get("guides_calendar") for p in public)      # from the Q4 FY26 release the company guides a calendar year
+    prints = [p for p in public if guide_fy(p) >= first_fy and (not recast_cal or p.get("calendar") or p.get("guides_calendar"))]
+    assert not any(p.get("calendar") and p["q"] == 4 for p in public), (as_of, "a calendar year's Q4 print needs its encoding first")
+    if cal and not recast_cal:
+        prints = [p for p in public if p.get("calendar") or p.get("guides_calendar")]
     for p in prints:                                   # a Q4 print in scope: its year is in the history (vintage or fy_actual)
-        assert p["q"] != 4 or p["fy"] in reported(h), (as_of, p["quarter"], "a Q4 print ahead of its 10-K needs full-year actuals")
+        assert p["q"] != 4 or p["fy"] in reported(h) or recast_cal, (as_of, p["quarter"], "a Q4 print ahead of its 10-K needs full-year actuals")
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the FDX builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
@@ -243,16 +265,29 @@ def build(as_of, facts, raw, spx, engine, out):
     last_fy = max(eps_hist)
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     nq = latest["q"]
-    next_q = f"Q{nq % 4 + 1} FY{(latest['fy'] + (1 if nq == 4 else 0)) % 100:02d}"
+    next_q = latest.get("next_label") or f"Q{nq % 4 + 1} FY{(latest['fy'] + (1 if nq == 4 else 0)) % 100:02d}"
+    lab = lambda y: f"calendar {y}" if y >= h.get("calendar_from", 9999) else f"FY{y % 100:02d}"
+    guide_year = cur_fy                                # the year the filings' guides name
+    if cal:                                            # the slot after the last fiscal year is the guided calendar year (until the recast, FY26 is that slot's neighbour)
+        guide_year = max(p["guides_calendar"] for p in public if p.get("guides_calendar"))
+        assert cur_fy == guide_year + (0 if recast_cal else 1), (as_of, "calendar year")
+        fy_e, fy_e_s, fy_h, fy_now = f"CY{guide_year}E", f"CY{guide_year % 100:02d}E", f"CY{guide_year + 2}E", f"calendar {guide_year}"
+    ours = lambda g: g["fy"] == guide_year and bool(g.get("calendar")) == cal
+    apart = bool(dists)                                # the price no longer holds the distributed business
 
     # ── current-FY EPS: the latest fiscal-year EPS range for the year (midpoint), else the last full year ──
-    egs = [g for g in facts["eps_guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
-    sts = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy and "eps_status" in g]
-    void = max((g["published"] for g in sts if g["eps_status"] == "suspended"), default="")
+    egs = [g for g in facts["eps_guides"] if g["published"] <= as_of and ours(g)]
+    sts = [g for g in facts["guides"] if g["published"] <= as_of and ours(g) and "eps_status" in g]
+    void = max((g["published"] for g in sts if g["eps_status"] in ("suspended", "withdrawn")), default="")
     egs = [g for g in egs if g["published"] > void]     # a suspended forecast: no earlier field of the year stands (the LOW and HON rule)
-    mgs = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy and "rev_growth" in g and g["published"] > void]
+    mgs = [g for g in facts["guides"] if g["published"] <= as_of and ours(g) and "op_margin" in g and g["published"] > void]
+    # (FDX 2022-2026) revenue growth guided alone: the next quarter's until that quarter is reported (a withdrawn yearly forecast does not touch it), else the year's
+    rq = [g for g in facts["guides"] if g["published"] <= as_of and ours(g) and "period" in g and not any(p["quarter"] == g["period"] for p in public)]
+    ry = [g for g in facts["guides"] if g["published"] <= as_of and ours(g) and "rev_growth" in g and "op_margin" not in g and "period" not in g and g["published"] > void]
+    rw = [g for g in facts["guides"] if g["published"] <= as_of and ours(g) and "rev_words" in g and g["published"] > void]
+    rg = (rq or ry or [None])[-1]
     st = sts[-1] if sts and not egs else None           # shown only while no range in numbers is in force
-    qgs = [g for g in facts["quarter_guides"] if g["published"] <= as_of and g["fy"] == cur_fy and (not egs or g["published"] > egs[-1]["published"])]
+    qgs = [g for g in facts["quarter_guides"] if g["published"] <= as_of and ours(g) and (not egs or g["published"] > egs[-1]["published"])]
     q_txt = f"; the {qgs[-1]['doc']} guides one quarter only: '{qgs[-1]['quote'].rstrip(',')}'" if qgs else ""
     guide_ids = [g["source"] for g in egs[-1:] + qgs[-1:]]
     if egs:
@@ -264,23 +299,42 @@ def build(as_of, facts, raw, spx, engine, out):
             (g0, g1), base = eg["eps_growth"], eg["eps_growth_base"]
             assert base == eps_hist[last_fy] and [round(base * (1 + x / 100), 3) for x in (g0, g1)] == [lo, hi], (as_of, "a growth guide on another base needs its encoding first")
             eps_now = round(base * (1 + (g0 + g1) / 200), 3)
-            how = f"the {eg['doc']}'s EPS growth of {g0:g}-{g1:g}% on FY{last_fy % 100:02d}'s ${money(base)}, midpoint"
+            how = f"the {eg['doc']}'s EPS growth of {g0:g}-{g1:g}% on {lab(last_fy)}'s ${money(base)}, midpoint"
         eps_label = f"{fy_e}: {how} = ${money(eps_now)}" + ("; the year's last range stands" if qgs else "")
         eps_txt = f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote'].rstrip(',')}'" + (q_txt + ", so the year's last range stands" if qgs else "")
     else:
         eg = None
         eps_now = eps_hist[last_fy]
-        eps_label = f"{fy_e}: no fiscal-year EPS range so far, FY{last_fy % 100:02d}'s ${money(eps_now)} stands (the rollover rule)"
-        eps_txt = f"no fiscal-year EPS range so far, FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + q_txt
+        eps_label = f"{fy_e}: no fiscal-year EPS range so far, {lab(last_fy)}'s ${money(eps_now)} stands (the rollover rule)"
+        eps_txt = f"no fiscal-year EPS range so far, {lab(last_fy)}'s ${money(eps_now)} stands" + q_txt
         if st:
-            how = {"words": "the {} guides the year's EPS in words only", "suspended": "the {} suspends the year's EPS forecast", "none": "the {} gives no EPS forecast for the year"}[st["eps_status"]].format(st["doc"])
-            eps_label = f"{fy_e}: {how}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands (the rollover rule)"
-            eps_txt = f"{how} ('{st['quote']}'), so FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + q_txt
+            how = {"words": "the {} guides the year's EPS in words only", "suspended": "the {} suspends the year's EPS forecast", "withdrawn": "the {} withdraws the year's EPS forecast", "none": "the {} gives no EPS forecast for the year"}[st["eps_status"]].format(st["doc"])
+            eps_label = f"{fy_e}: {how}, {lab(last_fy)}'s ${money(eps_now)} stands (the rollover rule)"
+            eps_txt = f"{how} ('{st['quote']}'), so {lab(last_fy)}'s ${money(eps_now)} stands" + q_txt
             guide_ids.append(st["source"])
+    if apart and not cal:                               # the ABT, COP and HPQ reading: the price is without the business, the year's EPS still with it
+        eps_label += f"; it still holds {dists[-1]['of']}, which the price no longer does since {dists[-1]['effective']}"
+    elif cal and not recast_cal:
+        eps_label += f"; from continuing operations, without {dists[-1]['of']}, which the history to FY{last_fy % 100:02d} still holds"
     fwd = [latest["sales_pct"]] * 2
     fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide in numbers, {latest['quarter']} revenues as reported", f"{latest['quarter'][:2]} revenues", latest["quarter"])
     guide_text = f"{fy_now}: no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth as reported); {eps_txt}"
     margin_guided, prev_margin, prev_margin_note, fy_margin = False, h["prev_fy_op_margin"], h["prev_fy_op_margin_note"], h["prev_fy_op_margin"]
+    rev_note = ""
+    if rg:                 # (FDX 2022-2026) revenue growth guided in numbers, without a margin guide: BASE's growth; no guided margin step
+        fwd = list(rg["rev_growth"])
+        of = f"{rg['period']}" if "period" in rg else fy_now
+        fwd_label, fwd_short, fwd_period = f"{of} revenue growth guide ({rg['doc']})", f"{of} revenue guide", of
+        later = [g for g in rw if g["published"] > rg["published"]]
+        span = f"{fwd[0]:g}%" if fwd[0] == fwd[1] else f"{fwd[0]:g}% to {fwd[1]:g}%"
+        rev_note = f"revenue growth of {span} for {of} ('{rg['quote']}'" + (f", {rg['rev_basis']}" if "rev_basis" in rg else "") + f"; {rg['doc']})"
+        if later:
+            rev_note += f"; the {later[-1]['doc']} puts it in words only ('{later[-1]['quote']}'), so the last figure stands"
+        guide_text = f"{fy_now}: {rev_note}; no margin guide in numbers, so no guided step; {eps_txt}"
+        guide_ids += [rg["source"]] + [g["source"] for g in later[-1:]]
+    elif rw:
+        guide_text = guide_text.replace("no revenue or margin guide in numbers (", f"no revenue or margin guide in numbers (the {rw[-1]['doc']} says '{rw[-1]['quote']}'; ")
+        guide_ids.append(rw[-1]["source"])
     if mgs:                # (FDX 2018-2021) the year's revenue growth and operating margin guided in numbers: BASE's growth and method r2's guided step
         g = mgs[-1]
         fwd, margin_guided, fy_margin, prev_margin = list(g["rev_growth"]), True, g["op_margin"], g["op_margin_base"]
@@ -315,6 +369,11 @@ def build(as_of, facts, raw, spx, engine, out):
     beta = (sum((x - ma) * (y - mm) for x, y in zip(ra, rm)) / len(ra)) / (sum((y - mm) ** 2 for y in rm) / len(rm))
     eps = {**eps_hist, cur_fy: eps_now}                # + current-FY EPS, for the P/E series
     fy = lambda d: min(fiscal_year(d), cur_fy)         # a day past the last guided year keeps that year's EPS
+    if recast_cal:                                     # calendar years from 'calendar_from'; the months before it that no calendar year covers keep the EPS of their reported year
+        t = h["transition_eps"]
+        assert t["from"] == (fiscal_year_end(h["calendar_from"] - 1) + dt.timedelta(days=1)).isoformat() and t["to"] == f"{h['calendar_from'] - 1}-12-31", "transition months"
+        eps["transition"] = t["eps"]
+        fy = lambda d: fiscal_year(d) if d < t["from"] else "transition" if d <= t["to"] else min(int(d[:4]), cur_fy)
     window = [d for d in days if d > minus_years(as_of, 10)]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
@@ -334,7 +393,7 @@ def build(as_of, facts, raw, spx, engine, out):
     live = [k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of]
     late = [(k, w) for k, w in (("ECOMMERCE", "ECOMMERCE to the retail it displaces"), ("STREAMING", "STREAMING to pay television"),
                                 ("ENERGY_TRANSITION", "ENERGY_TRANSITION to oil, gas and coal")) if k in live]
-    newer = [k for k in ("EV", "CRYPTO") if k in live]    # (FDX 2018-2021) read as out of scope: FedEx buys vehicles and moves parcels
+    newer = [k for k in ("EV", "CRYPTO", "GENAI", "GLP1") if k in live]    # (FDX 2018-2021, 2022-2026) read as out of scope: FedEx buys vehicles and moves parcels
     assert sorted(live) in ([], ["OFFSHORE"], ["CLOUD", "OFFSHORE"]) or (late and sorted(live) == sorted(["CLOUD", "OFFSHORE"] + [k for k, _ in late] + newer)), (as_of, "a live theme needs its scope reading for FDX first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers package delivery"
@@ -350,14 +409,21 @@ def build(as_of, facts, raw, spx, engine, out):
             why += f"; its risk factors add that '{h['shipper_quote']}' (competition in delivery, outside that scope)"
     if newer:
         assert len(late) == 3 and h.get("ev_quote"), (as_of, "EV words")
-        words = [("EV", "EV to combustion powertrains, auto parts and fuel retail"), ("CRYPTO", "CRYPTO to payments, banks and exchanges")]
+        words = [("EV", "EV to combustion powertrains, auto parts and fuel retail"), ("CRYPTO", "CRYPTO to payments, banks and exchanges"),
+                 ("GENAI", "GENAI to software, services, search and content"), ("GLP1", "GLP1 to food, drinks and devices")]
         theme_summary = theme_summary.replace("); e-commerce", ", " + ", ".join(w for k, w in words if k in newer) + "); e-commerce")
         why += f"; EV's scope is out as well: the company buys such vehicles ('{h['ev_quote']}')" + ("; the 10-K names no crypto asset" if "CRYPTO" in newer else "")
+        if "GENAI" in newer:
+            why += f"; GENAI's scope is out: the 10-K names artificial intelligence as a tool or a matter of keeping up ('{h['ai_quote'].rstrip('.')}'), not as a substitute for carrying parcels"
+        if "GLP1" in newer:
+            why += "; the 10-K names no GLP-1 drug"
     key_tail = ("By the 10-K, missed volume projections\n  can leave too much capacity: the bear needs lower volume and lower yields together.")
     cat3 = (f"(3) The {fy_now} outlook — EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
-            f"(3) The {fy_now} outlook — " + (how if st else "no fiscal-year EPS range so far") + f", FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
+            f"(3) The {fy_now} outlook — " + (how if st else "no fiscal-year EPS range so far") + f", {lab(last_fy)}'s ${money(eps_now)} stands")
     if margin_guided:
         cat3 = cat3.replace("no revenue or margin guide in numbers", f"revenue growth of {fwd[0]:g}% and an operating margin of {fy_margin:g}% ({mgs[-1]['doc']})")
+    if rg:
+        cat3 = cat3.replace("no revenue or margin guide in numbers", f"revenue growth guide {fwd[0]:g}%" + (f" to {fwd[1]:g}%" if fwd[0] != fwd[1] else "") + f" for {fwd_period} ({rg['doc']}), no margin guide in numbers")
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -369,12 +435,12 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company = h["company"]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + ([dividend_src] if dividend_src else [])
+    ids = (list(h["sources"]) + [x["source"] for x in dists] + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + ([dividend_src] if dividend_src else [])
            + [listing[-1]["source"]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {company} ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
-                    "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E distribution from {window[0]}"})
+                    "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E distribution from {window[0]}" + "".join(f" (days before {x['effective']} as traded, with {x['of']})" for x in dists)})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
@@ -395,6 +461,16 @@ def build(as_of, facts, raw, spx, engine, out):
         engine = engine.replace("International Priority packages {", "international export packages {").replace("International Priority ({", "international export ({")
         engine = engine.replace("International Priority {", "international export {")
         assert engine.count("International Priority") == 1, "an International Priority label the export line needs its own words for"
+    if latest.get("us_lines"):        # (FDX 2022-2026) one Federal Express segment: one U.S. total; the yield keeps the scope of the former FedEx Express line
+        for a, b in (("U.S. domestic packages a day at FedEx Express and FedEx Ground together,", "U.S. domestic packages a day (one total since FedEx Express and FedEx Ground became one segment),"),
+                     ("U.S. domestic revenue per package at FedEx Express (its operating statistics);", "U.S. domestic revenue per priority and deferred package, weighted by volume (the former FedEx Express line);"),
+                     ("(both package networks)", "(all services)")):
+            assert engine.count(a) == 1, a
+            engine = engine.replace(a, b)
+    if recast_cal:
+        a = '_SPAN             = f"FY{_FY[0] % 100:02d}-FY{_FY[-1] % 100:02d}"'
+        assert engine.count(a) == 1
+        engine = engine.replace(a, '_SPAN             = f"FY{_FY[0] % 100:02d}-CY{_FY[-1] % 100:02d}"')
     if any(p.get("oi_own") for p in public):
         a = "# reported, one-off charges in (no release prints operating income without them)"
         assert engine.count(a) == 1
@@ -407,7 +483,7 @@ def build(as_of, facts, raw, spx, engine, out):
 """
 {listed} Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
 ──────────────────────────────────────────────────────────────────────
-{company} ({exchange}: {listed})  ·  {h["business_line"]}
+{company} ({exchange}: {listed})  ·  {dists[-1]["business_line"] if dists else h["business_line"]}
 Generated by retro/build_fdx.py from retro/facts/FDX.json: the constants below are the facts public on
 AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
 
@@ -469,13 +545,13 @@ LATEST          = {"{" + ", ".join(f"{k!r}: {num_lit(v, as_of)}" for k, v in LAT
 PREV_SEG        = {R(prev_seg)}   # the previous print's U.S. domestic package growth
 EPP_TODAY_EPS   = {eps_now}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # {"the fiscal-year revenue growth guide" if margin_guided else "no revenue guide in numbers: the latest quarter's revenue growth as reported"}
+FWD_GUIDE       = {R(tuple(fwd))}   # {"the fiscal-year revenue growth guide" if margin_guided else f"the {fwd_period} revenue growth guide" if rg else "no revenue guide in numbers: the latest quarter's revenue growth as reported"}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = {margin_guided}   # {"a fiscal-year operating margin guide: the guided step from PREV_FY_MARGIN; the signal uses it" if margin_guided else "no margin guide, so no guided step; the signal uses the latest quarter's change"}
 FY_MARGIN_BASE  = {fy_margin}
 FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fwd) / 2 / 100):.2f}
-FY_REVENUE_LABEL = {R(f"{fwd_label}, applied to the year")}
+FY_REVENUE_LABEL = {R(f"{fwd_label}, applied to the year" + (f"; the base is FY{last_fy % 100:02d} revenues, {dists[-1]['of']} still in them" if cal and not recast_cal else ""))}
 SHARES_DIL_B    = {shares_lit(round(latest["diluted_shares_m"] / 1000, 4))}   # diluted shares, bn (the print's weighted average)
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}

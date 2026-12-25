@@ -11,7 +11,8 @@ controls run in four processes. A range guided as growth is raised two points; a
 The defaults are 2008-2009; for 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31;
 for 2014-2017: --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31;
 for 2018-2021: --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31. From fiscal 2019 a revenue guide is raised two points and its margin one;
-a suspended EPS forecast is dropped to words; any other statement gets other words.
+a suspended EPS forecast is dropped to words; any other statement gets other words. For 2022-2026: --from 2022-01-01 --to 2026-12-18 --start 2022-01-03 --end 2026-12-18.
+A revenue guide without a margin is raised two points; words about revenue get other words; the last fiscal year's months of a calendar recast get another EPS.
 """
 import argparse
 import contextlib
@@ -58,7 +59,7 @@ def bump_print(p):
 
 def apply(f, c):
     k, i = c
-    x = f[{"print": "prints", "q4": "prints", "prior": "prints", "vintage": "history_vintages", "guide": "eps_guides", "quarter": "quarter_guides", "div": "dividends", "other": "guides"}[k]][i]
+    x = f[{"print": "prints", "q4": "prints", "prior": "prints", "vintage": "history_vintages", "transition": "history_vintages", "guide": "eps_guides", "quarter": "quarter_guides", "div": "dividends", "other": "guides"}[k]][i]
     if k == "print":
         bump_print(x)
     elif k == "q4":
@@ -75,6 +76,8 @@ def apply(f, c):
             b = p.get("fy_actual", {}).get("prior_eps")
             if b and str(b["fy"]) == y and x is [v for v in f["history_vintages"] if v["published"] < p["published"]][-1]:     # (a recast between them replaces it)
                 b["was"] = x["eps_normalized"][y]
+    elif k == "transition":
+        x["transition_eps"]["eps"] += 1.0
     elif k == "guide":
         if "eps_growth" in x:
             x["eps_growth"] = [v + 2 for v in x["eps_growth"]]
@@ -84,7 +87,11 @@ def apply(f, c):
         x["quote"] = "ALTERED"
     elif k == "other":
         if "rev_growth" in x:
-            x["rev_growth"], x["op_margin"] = [v + 2 for v in x["rev_growth"]], x["op_margin"] + 1
+            x["rev_growth"] = [v + 2 for v in x["rev_growth"]]
+            if "op_margin" in x:
+                x["op_margin"] += 1
+        elif "rev_words" in x:
+            x["quote"] = "ALTERED"
         else:
             x.update(quote="ALTERED", eps_status="words")
     else:
@@ -120,6 +127,8 @@ for key, name in (("history_vintages", "vintage"), ("eps_guides", "guide"), ("qu
     for i, x in enumerate(facts0[key]):
         if inside(x):
             cs.append((f"{name} {x.get('fy_label', x.get('doc', ''))}".strip(), x["published"], (name, i)))
+            if "transition_eps" in x:
+                cs.append((f"transition EPS of {x['fy_label']}", x["published"], ("transition", i)))
 if a.only:
     cs = [c for c in cs if re.search(a.only, c[0])]
 

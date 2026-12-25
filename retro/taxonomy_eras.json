@@ -9780,6 +9780,36 @@
     "note": "FedEx's contractual cross-border e-commerce service (FDX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 10 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
    },
    {
+    "term": "Network 2.0",
+    "first_seen": "2022-09-22",
+    "approx": true,
+    "note": "FedEx's plan to merge its two pickup and delivery networks (FDX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 66 hits; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or built model of any ticker contains it earlier"
+   },
+   {
+    "term": "FedEx Sustainability Insights",
+    "first_seen": "2023-07-17",
+    "approx": true,
+    "note": "FedEx's emissions data service (FDX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 6 hits; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or built model of any ticker contains it earlier"
+   },
+   {
+    "term": "FedEx Easy Returns",
+    "first_seen": "2025-07-21",
+    "approx": true,
+    "note": "FedEx's box-free returns service (FDX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 4 hits; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or built model of any ticker contains it earlier"
+   },
+   {
+    "term": "FDXF",
+    "first_seen": "2025-09-18",
+    "approx": true,
+    "note": "the symbol of the separated freight company (FDX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 13 hits; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or built model of any ticker contains it earlier"
+   },
+   {
+    "term": "FedEx Freight Holding",
+    "first_seen": "2026-01-16",
+    "approx": true,
+    "note": "the legal name of the separated freight company (FDX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 45 hits; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or built model of any ticker contains it earlier"
+   },
+   {
     "term": "KEVZARA",
     "first_seen": "2017-02-01",
     "approx": true,
