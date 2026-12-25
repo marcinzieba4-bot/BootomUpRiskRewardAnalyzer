@@ -6451,7 +6451,6 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY25's $4.71 (46). The standard is two vintages: 2022 from the supplement of 2023-04-17 (37 classes hang on it), 2021 from the FY2023 10-K; Q4 2022 keeps its release. FY2023 is kept at GAAP: $982M of losses on
   a reinsured block against $1,380M of income (36 classes if left out). No EPS guide in numbers. GENAI and GLP1 read, watch list empty. RICH 157, CHEAP 78, FAIR 24; the last date is RICH and AVOID at 19.0x.
   To extend: from 2026-12-21, test FY2026 on its Q4 release; the 2017 distribution leaves the window in August 2027. Details: retro/README.md, "MET 2022-2026".
-  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18.
   *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 608, FAIR 45, RICH 337.
 <!-- MET notes end -->
 <!-- BNY notes start -->
