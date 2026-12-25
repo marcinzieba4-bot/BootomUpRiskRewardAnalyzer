@@ -1,0 +1,261 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CVS",
+ "company": "CVS Health Corporation",
+ "as_of": "2025-05-09",
+ "price_date": "2025-05-09",
+ "price": 66.97,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); drugstore and pharmacy-benefit signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "CVS: 'is a leading health solutions company building a world of health around every consumer it serves and connecting care so that it works for people wherever they are'; 'The retail pharmacy business is highly competitive.' (the FY2024 10-K's own words): drugstores, a pharmacy benefit manager and long-term care pharmacies, since November 28, 2018 the health insurer Aetna, and since 2023 the care-delivery companies Signify Health and Oak Street Health; most pharmacy and consumer wellness revenues, by its own account, 'generally are not seasonal in nature'; the pressure is on reimbursement; ECOMMERCE is live (from 2015-01-01) and its section on retail competition puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for the company",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the company's own FY2024 10-K says 'In the areas it serves, the Company competes with other drugstore chains (e.g., Walgreens and Rite Aid), supermarkets, discount retailers (e.g., Walmart), independent pharmacies, restrictive pharmacy networks, online retailers (e.g., Amazon), membership clubs, infusion pharmacies, as well as mail order dispensing pharmacies.' At the same time the pharmacy and consumer wellness segment runs its own 'online retail pharmacy websites'. The stock trades at 15.5x FY25E: near its own median. The theme registry dates the market's pricing of e-commerce to 2017-06-16 (Amazon agrees to buy Whole Foods; grocers and food retailers sell off the same day), evidence that names no drugstore chain. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of the company's store sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "CVS: 'is a leading health solutions company building a world of health around every consumer it serves and connecting care so that it works for people wherever they are'; 'The retail pharmacy business is highly competitive.' (the FY2024 10-K's own words): drugstores, a pharmacy benefit manager and long-term care pharmacies, since November 28, 2018 the health insurer Aetna, and since 2023 the care-delivery companies Signify Health and Oak Street Health; most pharmacy and consumer wellness revenues, by its own account, 'generally are not seasonal in nature'; the pressure is on reimbursement; ECOMMERCE is live (from 2015-01-01) and its section on retail competition puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for the company. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.99x; +55% to EPP floor; model-vs-market gap -0.23; conservative 2yr -1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.99,
+  "ratio_b_fmt": "3.99x",
+  "epp": 43.3,
+  "epp_gap_pct": 54.7,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.95,
+  "sca": 0.016,
+  "adj_composite": 2.866,
+  "market_composite": 3.1,
+  "adj_gap": -0.23,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -1.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.39,
+    "pe": 10.8,
+    "price": 15,
+    "desc": "EPS -43.4%/yr (worst year FY15-FY24 ex-FY18 ex-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.84,
+    "pe": 13.1,
+    "price": 63,
+    "desc": "EPS +5.7%/yr (Q1 revenues + margin + buyback); P/E at its 10-yr ex-FY18 ex-FY22 median"
+   },
+   "BULL": {
+    "eps": 4.84,
+    "pe": 16.5,
+    "price": 80,
+    "desc": "EPS +5.7%/yr (FY15-FY24 ex-FY18 ex-FY22 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.05,
+    "pe": 20.7,
+    "price": 125,
+    "desc": "EPS +18.2%/yr (best 2-yr run FY15-FY24 ex-FY18 ex-FY22); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.99,
+   "epp_gap_pct": 54.7,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.54,
+   "epp_gap_pct": 54.7,
+   "adj_gap": 0.42,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -1.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 54.7,
+   "adj_gap": -0.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.46,
+   "epp_gap_pct": 54.7,
+   "adj_gap": -0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 5.18,
+   "epp_gap_pct": 54.7,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.99,
+   "epp_gap_pct": 54.7,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.99,
+   "epp_gap_pct": 19.0,
+   "adj_gap": -0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.99,
+   "epp_gap_pct": 54.7,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "CVS (retrospective, 2025-05-09) ✕ AVOID — Ratio B 3.99x (77.6% downside to Bear $15 / +19.5% upside to Bull $80) | Adj composite 2.87 vs market 3.10: gap -0.23 [MODESTLY OVERVALUED] | +55% above the EPP floor $43 (10x FY25E $4.33) | Conservative 2-yr case: -1.4% total (-0.7%/yr) | At 15.5x FY25E the 15% hurdle price $89 sits above the BULL case; same-store sales +14.2% in Q1 FY25, forward revenue +7% (no FY25 revenue guide in numbers, Q1 FY25 total revenues); e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "CV132",
+   "published": "2025-02-12",
+   "filed": "accepted 2025-02-12 06:47 ET, before the open",
+   "title": "CVS Health Corporation FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480325000007/0000064803-25-000007.txt",
+   "supports": "history vintage FY2024 (2022-2024); the 'why'; its section on retail competition"
+  },
+  {
+   "id": "CV126",
+   "published": "2024-02-07",
+   "filed": "accepted 2024-02-07 06:52 ET, before the open",
+   "title": "CVS Health Corporation FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480324000007/0000064803-24-000007.txt",
+   "supports": "history vintage FY2023 (2021-2023); the 'why'; its section on retail competition"
+  },
+  {
+   "id": "CV119",
+   "published": "2023-05-25",
+   "filed": "accepted 2023-05-25 06:30 ET, before the open",
+   "title": "CVS Health Corporation 8-K of May 25, 2023 recasting the FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480323000021/0000064803-23-000021.txt",
+   "supports": "2020-2022 for the segments of 2023 and the new accounting standard for long-duration insurance contracts"
+  },
+  {
+   "id": "CV108",
+   "published": "2022-02-09",
+   "filed": "accepted 2022-02-09 06:37 ET, before the open",
+   "title": "CVS Health Corporation FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480322000008/0000064803-22-000008.txt",
+   "supports": "history vintage FY2021 (2019-2021); the 'why'; its section on retail competition"
+  },
+  {
+   "id": "CV99",
+   "published": "2021-02-16",
+   "filed": "accepted 2021-02-16 06:47 ET, before the open",
+   "title": "CVS Health Corporation FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480321000011/0000064803-21-000011.txt",
+   "supports": "history vintage FY2020 (2018-2020); the 'why'; its section on retail competition"
+  },
+  {
+   "id": "CV93",
+   "published": "2020-02-18",
+   "filed": "accepted 2020-02-18 06:26 ET, before the open",
+   "title": "CVS Health Corporation FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480320000007/0000064803-20-000007.txt",
+   "supports": "history vintage FY2019 (2015-2019); the 'why'; its section on retail competition"
+  },
+  {
+   "id": "CV81",
+   "published": "2018-02-15",
+   "filed": "accepted 2018-02-14 17:30 ET, after the close: counts from 2018-02-15",
+   "title": "CVS Health Corporation FY2017 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000155837018000707/0001558370-18-000707.txt",
+   "supports": "history vintage FY2017 (2013-2017); the 'why'; its competition risk factor; the quarterly closing prices of 2017"
+  },
+  {
+   "id": "CV131",
+   "published": "2025-02-12",
+   "filed": "accepted 2025-02-12 06:32 ET, before the open",
+   "title": "CVS Health Corporation Q4 FY24 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480325000006/0000064803-25-000006.txt",
+   "supports": "Q4 FY24: total revenues, cost of products sold, health care costs, operating income, same-store sales, inventories, diluted EPS, the full year, the fiscal-year EPS guide"
+  },
+  {
+   "id": "CV133",
+   "published": "2025-05-01",
+   "filed": "accepted 2025-05-01 06:32 ET, before the open",
+   "title": "CVS Health Corporation Q1 FY25 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480325000012/0000064803-25-000012.txt",
+   "supports": "Q1 FY25: total revenues, cost of products sold, health care costs, operating income, same-store sales, inventories, diluted EPS, the fiscal-year EPS guide"
+  },
+  {
+   "id": "CV9",
+   "published": "2006-03-15",
+   "filed": "accepted 2006-03-14 16:38 ET, after the close: counts from 2006-03-15",
+   "title": "CVS Corporation FY2005 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312506053756/0001193125-06-053756.txt",
+   "supports": "2001 net sales; the two-for-one stock split of June 2005; rule T: 2002 against 2001, 2003 same-store sales; year-end 2004 and 2005 inventories"
+  },
+  {
+   "id": "CV127",
+   "published": "2024-05-01",
+   "filed": "accepted 2024-05-01 06:32 ET, before the open",
+   "title": "CVS Health Corporation Q1 FY24 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480324000015/0000064803-24-000015.txt",
+   "supports": "Q1 FY24: total revenues, cost of products sold, health care costs, operating income, same-store sales, inventories, diluted EPS, the fiscal-year EPS guide"
+  },
+  {
+   "id": "CV0",
+   "published": "2025-05-09",
+   "title": "Yahoo Finance daily prices, CVS and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CVS/history",
+   "supports": "close $66.97 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY18 ex-FY22 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

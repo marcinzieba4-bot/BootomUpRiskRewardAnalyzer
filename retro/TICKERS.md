@@ -6356,6 +6356,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   billion tax benefit. GAAP ranges carry the impairments: the 28 dates on 2018's $1.40-1.50 are RICH (22 change without the impairment). Aetna (closed 2018-11-28) stays in growth and moves no class. From the Q4 FY18 release there are
   total revenues and no gross profit: it is worked out as revenues less cost of products sold and benefit costs. First revenue guides: 2018 in percent, 2019 in dollars; "at least" for 2021 is words. The recast of 2019-08-08 moves display
   lines only. 172 CHEAP, 37 RICH; a five-year window moves 57. Next range: Q4 FY21 release and FY2021 10-K (February 2022), test 2021's impairments; the 2022 ranges of 2021-12-09 are in the sheet.
+  2022-2026 (259 dates from 2022-01-07 to 2026-12-18, none refused; `gen_cvs_2022.py` only appends; the series is closed): fiscal 2022 ($3.14 after opioid and long-term care charges) and 2025 ($1.39 after a $5.7 billion goodwill
+  impairment) fail the distorted-year test, computed in the generator from each Q4 release, and leave the EPS history (52 classes if kept). "At least" guides are words, the release of 2024-10-18 withdraws, and a guided loss (2025-10-29)
+  has no P/E: 2023's $6.47 stands for most of 2024 and 2024's $3.66 for 15 dates. The recast of 2023-05-25 is a vintage of its own day. Signify Health and Oak Street Health stay in growth (no class). GENAI and GLP1 are read as out of scope;
+  ECOMMERCE stays on the watch list. The separation announced on 2026-11-04 is a notice in words. 143 CHEAP, 112 RICH, 4 FAIR; a five-year window moves 57; the last date is RICH and AVOID.
   SERIES.md and FINDINGS.md are hindsight only.
 <!-- CVS notes end -->
 <!-- USB notes start -->
