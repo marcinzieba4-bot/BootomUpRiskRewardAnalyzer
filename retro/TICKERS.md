@@ -6245,6 +6245,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   per-share facts are x20 after it. The government's facility, preferred stock and stake are text (`capital`). DURABLE, no live theme. CHEAP 87, RICH 16, FAIR 2.
   Next range: the Q4 2009 print needs `ytd_sales_pct` (a negative year-ago quarter), and the EPS line needs a decision first (discontinued operations,
   the two-class method). Details: `retro/README.md`, "AIG".
+  2010-2013 adds 209 dates (2010-01-08 to 2013-12-31, none refused; `gen_aig_2010.py`, `sens_aig_2010.py`). EPS is the continuing operations line. 2008 and 2009 are losses;
+  2010 (the AIA gain) and 2011 (the tax allowance release) are out by the mirror test, so FY07's EPS ($47.80 down to $22.75 through three recasts) anchors every date to 2013-02-15 and FY12's
+  $4.44 the rest: CHEAP 163, then RICH 46, a change of anchor, not of price. AIG's own normalized or operating figures would move 41 to 52 classes (not used, the CB rule). Q2 2013 counts from
+  its 10-Q. The January 2011 warrants are text; Yahoo books them as an $8.70 dividend, a scoring matter. CLOUD read on the 10-Ks. Next range: the anchor is FY12's $4.44; FY2013's 10-K is unread.
 <!-- AIG notes end -->
 <!-- HPQ notes start -->
   HPQ (Hewlett-Packard Company, NYSE: HPQ, CIK 47217), the hundred-and-eighty-third ticker, sits in `staging/retrospective/HPQ` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
