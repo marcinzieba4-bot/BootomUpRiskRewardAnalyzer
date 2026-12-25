@@ -5,6 +5,7 @@
     python3 retro/generators/fnma/findings_tables.py 2010,2011,2012,2013
     python3 retro/generators/fnma/findings_tables.py 2014,2015,2016,2017
     python3 retro/generators/fnma/findings_tables.py 2018,2019,2020,2021
+    python3 retro/generators/fnma/findings_tables.py 2022,2023,2024,2025,2026
 
 Run it only after the models, README section and firewall result are committed. Nothing it prints may feed a fact sheet, a builder or a rule.
 """
@@ -37,6 +38,11 @@ if "2018" in sys.argv[1]:
               ("FY2018's $0.57", "2019-02-14", "2020-02-12"), ("FY2019's $0.03, to the FY2020 10-K", "2020-02-13", "2021-02-11"),
               ("FY2019's $0.03, after it", "2021-02-12", "2021-12-31"), ("all RICH", "2018-01-01", "2021-12-31"), ("all FAIR", "2018-01-01", "2021-12-31"),
               ("all CHEAP", "2018-01-01", "2021-12-31"), ("all", "2018-01-01", "2021-12-31")]
+if "2022" in sys.argv[1]:
+    GROUPS = [("FY2019's $0.03", "2022-01-03", "2022-02-14"), ("FY2021's $0.01, to the FY2022 10-K", "2022-02-15", "2023-02-13"),
+              ("FY2021's $0.01, 2023 while CHEAP", "2023-02-14", "2023-12-15"), ("the turn to RICH, and 2024", "2023-12-22", "2024-12-31"),
+              ("2025", "2025-01-01", "2025-12-31"), ("all RICH", "2022-01-03", "2026-12-18"), ("all FAIR", "2022-01-03", "2026-12-18"),
+              ("all CHEAP", "2022-01-03", "2026-12-18"), ("all", "2022-01-03", "2026-12-18")]
 for h in ("1y", "2y", "3y"):
     print(f"\n{h}\n| Dates | Number | Median return | Range | Cleared 15%/yr | Beat SPY |\n|---|---|---|---|---|---|")
     for n, a, b in GROUPS:

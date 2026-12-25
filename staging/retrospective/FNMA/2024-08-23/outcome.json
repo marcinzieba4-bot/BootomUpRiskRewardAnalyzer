@@ -1,0 +1,53 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "FNMA",
+ "as_of": "2024-08-23",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (FNMA, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2025-02-21",
+   "price": 7.3,
+   "dividends": 0,
+   "total_return_pct": 470.3,
+   "benchmark_total_return_pct": 7.4,
+   "excess_pct": 462.9,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2025-08-22",
+   "price": 11.05,
+   "dividends": 0,
+   "total_return_pct": 763.3,
+   "benchmark_total_return_pct": 16.1,
+   "excess_pct": 747.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2026-08-21",
+   "price": 6.29,
+   "dividends": 0,
+   "total_return_pct": 391.4,
+   "benchmark_total_return_pct": 38.8,
+   "excess_pct": 352.6,
+   "hurdle_pct": 32.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2025-09-11",
+   "price": 15.31
+  },
+  "low": {
+   "date": "2024-09-12",
+   "price": 1.1
+  },
+  "max_drawdown_pct": -69.8,
+  "return_to_avg_price_m12_m24_pct": 582.3
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ }
+}

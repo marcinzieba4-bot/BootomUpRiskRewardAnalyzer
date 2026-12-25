@@ -1,0 +1,158 @@
+
+════════════════════════════════════════════════════════════════════════
+  FNMA  ·  Fannie Mae (Federal National Mortgage Association)  ·  $1.55  ·  RETROSPECTIVE as of 2024-05-31
+  Signal: ✕ AVOID   Ratio B: 8.61x   Adj gap: +1.43  [UNDERVALUED]
+  Point-in-time: 19 sources, latest published 2024-05-31; latest print Q1 2024 (Apr 30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 29.81  $29.81  $30.59    +0.00    +0.78
+    -2.2% revenue in FY23
+  Fee and other income          $  0.28  $ 0.28  $ 0.29    +0.00    +0.01
+    -11.9% revenue in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 30.09  $30.09  $30.88    +0.00    +0.79
+  FY2024E = FY23 $29.048B × (1 + 3.6%: the Q1 2024 revenue growth (no Q2 2024 guide), YoY, applied to the year (no FY24 revenue guide)); split pro rata to FY23 net revenues by component (FY23 growth)
+  Q1 2024 (Apr 30): revenue $7.095B +3.6% YoY (-9.0% QoQ); serious delinquency rate 0.51% (-13.6% on the year-ago rate); administrative expenses +7.0%;
+  credit-related income 2.54% of revenue (-446.4bp); pre-tax margin 76.58% (+678.4bp); EPS $0.00 vs $0.00
+  In detail: net revenues $7,095M vs $6,849M a year earlier, $7,798M the quarter before; credit-related expenses (provision for credit losses) an income of $180M vs $132M; conventional single-family serious delinquency rate 0.51% vs 0.59% a year earlier; diluted EPS $0.00 vs $0.00, as the release prints it, after the amounts attributable to Treasury's senior preferred stock; diluted shares 5,867M (with the shares under Treasury's warrant); administrative expenses $929M vs $868M; in the release's words: 'The benefit for credit losses in the first quarter of 2024 reflects a $335 million single-family benefit for credit losses, partially offset by a $155 million multifamily provision for credit losses.'
+  Q2 2024: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the company's outlooks are on home prices and the housing and mortgage markets, which method r2 has no input for
+  ! The EPS in use is FY2021's, earned on 5,893M diluted shares; the latest quarter's count is 5,867M and its EPS $0.00; FY2022 and FY2023 each printed $0.00 a share, which has no P/E, and are left out, so every multiple here is on past profit. The EPS checks below come before the amounts attributable to Treasury's senior preferred stock, so they are far above the EPS in use.
+  ! Notice of 2008-09-12: 'The rights of holders of our common and preferred stock have been materially limited by the entry of Fannie Mae (formally, the Federal National Mortgage Association) into conservatorship on September 6, 2008.' 'The Senior Preferred Stock ranks prior to Fannie Mae common stock' 'The Warrant provides Treasury with the ability to purchase shares of Fannie Mae common stock equal to 79.9% of the total number of shares of Fannie Mae common stock outstanding on a fully diluted basis on the date of exercise' (8-K of 2008-09-11)
+  ! Notice of 2010-08-06: 'The last trading day for our listed securities on these exchanges was July 7, 2010, and since July 8, 2010, these securities have been quoted on the over-the-counter market.' (Q2 2010 10-Q)
+  ! Notice of 2018-05-03: the tax law of December 2017 cost $9.9 billion in the fourth quarter of 2017; the first quarter of 2018 reflects 'its receipt of $3.7 billion from Treasury during the quarter pursuant to its senior preferred stock purchase agreement with Treasury to eliminate the company’s net worth deficit as of December 31, 2017.' (Q1 2018 release)
+  ! Notice of 2021-01-21: a letter agreement with Treasury of 2021-01-14 raises the applicable capital reserve amount 'from $25 billion to the amount of adjusted total capital necessary for us to meet the capital requirements and buffers set forth in the final enterprise capital rule published by FHFA in the Federal Register on December 17, 2020'; through the capital reserve end date 'the liquidation preference of the senior preferred stock will be increased by an amount equal to the increase in our net worth, if any, during the immediately prior fiscal quarter.' (8-K of 2021-01-20)
+  ! Notice of 2021-09-20: a letter agreement with Treasury of 2021-09-14 suspends four limits on what the company may buy: 'These suspended provisions were new business restrictions contained in the January 14, 2021 letter agreement to the SPSPA.' (8-K of 2021-09-20)
+  ! Notice of 2023-10-31: the third quarter of 2023 holds '$491 million of expense attributable to a jury verdict and an award of prejudgment interest for Fannie Mae preferred shareholders in two cases consolidated for trial in the U.S. District Court for the District of Columbia.' (Q3 2023 10-Q)
+  ! Notice of 2024-02-15: on the terms of Treasury's senior preferred stock the company says 'no amounts would be available to distribute as dividends to common or preferred stockholders (other than to Treasury as the holder of the senior preferred stock).' (FY2023 10-K); its statement of operations attributes $0.00 a share for 2023 to them. 'The aggregate liquidation preference of the senior preferred stock was $195.2 billion as of December 31, 2023'
+  ! Notice of 2024-02-15: against the regulator's capital framework, which does not bind it in conservatorship, at the end of 2023 'we had a $243 billion shortfall of our available capital (deficit) to our required risk-based adjusted total capital level (including buffers).' (FY2023 10-K)
+
+  FY2024E EPS check:  $30.090B × 75.6% pre-tax × (1−20.7%) ÷ 5.867B  =  $3.07  (FY2024E: no EPS guide in numbers, FY21's $0.01 stands (FY22, FY23 excluded))
+  FY2026E BEAR check: $30.090B × 75.6% ÷ 5.896B  =  $3.06  (scenario $0.00)
+  FY2026E BULL check: $30.880B × 76.0% ÷ 5.896B  =  $3.16  (scenario $0.01)
+  Every 1pp of pre-tax margin ≈ $0.041 EPS ≈ $4.23/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -71.0%   ≥-30.0%    ≥10.0%    ≥39.0%     +3.6%  ◦ BASE  ██░░
+  Credit cost (credit exp./revenue)   +820.0bp  ≤410.0bp    ≤0.0bp  ≤-270.0bp  -446.4bp  ★ XBULL  ████
+  Admin expense growth less revenue   +142.0pp   ≤76.0pp   ≤10.0pp  ≤-27.0pp    +3.4pp  ▲ BULL  ███░
+  Serious delinquency rate change       +46.0%    ≤25.0%     ≤5.0%   ≤-18.0%    -13.6%  ▲ BULL  ███░
+  Pre-tax margin change               -6120.0bp  ≥-3190.0bp  ≥-270.0bp  ≥2190.0bp  +678.4bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   1.35 / 4.00  (back-solved from $1.55 + 15% hurdle)
+  SCA adjustment:    +0.13  ·  EPP-distance adj -0.20  →  Adj composite 2.78  →  Gap +1.43  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenue -2.3%, credit-related income 5.8% of revenue; Q1 credit-related income 2.5% of revenue (-446bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 155.0x FY24E vs a 104.0x 8.4-yr ex-FY14 ex-FY15 ex-FY17 ex-FY20 ex-FY22 ex-FY23 median (69th percentile of its own range)  (-0.32 × 25%  =  -0.080)
+    +  Growth vs own history: Q1 2024 revenue growth (no Q2 2024 guide) +3.6% vs a -0.7% 9-yr median  (+0.43 × 20%  =  +0.086)
+    +  Balance sheet: a net worth of $82.0B at the end of Q1 2024, retained until it meets the capital rule's requirements, serious delinquency rate 0.51%, dividend $0.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                     +3.6%    -71.0%  -74.6%  Net interest and guaranty fees shrink
+  Credit cost (credit exp./revenue)   -446.4bp  +820.0bp  +1266.4bp  Provisions and foreclosures take revenue
+  Admin expense growth less revenue     +3.4pp  +142.0pp  +138.6pp  Expenses do not fall with revenue
+  Serious delinquency rate change       -13.6%    +46.0%  +59.6%  Seriously delinquent loans rise again
+  Pre-tax margin change               +678.4bp  -6120.0bp  -6798.4bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$1.64  (model)  /  $0.00 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: revenue went from +9.3% (Q4 2023) to +3.6% YoY (Q1 2024), -9.0% on the quarter before;
+  the bear case needs credit costs (-446.4bp of revenue now) turning up
+  and the serious delinquency rate (-13.6% on a year ago) climbing again. A credit downturn shows up in the serious delinquency rate and the provisions first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.01  (FY2024E: no EPS guide in numbers, FY21's $0.01 stands (FY22, FY23 excluded))
+  Min viable P/E at panic:          71x  [median of calendar-year P/E lows: 2016 110.0x, 2018 1.9x, 2019 36.7x, 2021 71.0x, 2024 96.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $0.71/share
+  Current $1.55 vs Updated EPP $0.71:  +118%  ⚠ far above floor — large drawdown room
+  Bear $0.00 vs Updated EPP $0.71:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -30.0      -33.6   BASE floor (vs +4 now)
+  Credit cost (credit exp./revenue)            410.0     +856.4   BASE floor (vs -446 now)
+  Admin expense growth less revenue             76.0      +72.6   BASE floor (vs +3 now)
+  Serious delinquency rate change               25.0      +38.6   BASE floor (vs -14 now)
+  Pre-tax margin change                      -3190.0    -3868.4   BASE floor (vs +678 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.01 × (1+1.4%)² = $0.01
+  At 104x P/E (conservative):  $1.07/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $1.07  (▼0.48 from $1.55)
+  Conservative total return:  -31% over 2yr  = -16%/yr
+
+  1.4% EPS growth is what is left once the premium multiple (155.0x)
+  mean-reverts to 104x. Breakeven at 104x needs FY2026E EPS of $0.01,
+  i.e. 22.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $0.43  –  $1.99  (at 72th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         94% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.02
+  1-sigma range (1yr):  $0.10  –  $3.00  ($1.55 ± 94%)
+  2-sigma range (1yr):  $-1.35  –  $4.45
+  ────────────────────────────────────────────────────────────
+  Bear $0.00 requires:  ~1.1σ price move  (within normal vol range)
+  A mortgage guarantor whose earnings follow credit and markets: the stock is +260% off its June
+  low (52 weeks) while revenue went from +9.3% (Q4 2023) to +3.6% YoY (Q1 2024), -9.0% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.00    2.6x  $   0.00     5.0%     65.1%   -60.1pp  EPS -94.7%/yr (worst year FY16-FY21 ex-FY17 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        0.01  104.0x  $   1.04    17.6%     26.0%    -8.5pp  EPS +3.4%/yr (Q1 revenue YoY + margin + buyback); P/E at its 8.4-yr ex-FY14 ex-FY15 ex-FY17 ex-FY20 ex-FY22 ex-FY23 median
+  BULL        0.01  173.0x  $   1.73    61.3%      7.5%   +53.8pp  EPS +3.4%/yr (FY16-FY21 ex-FY17 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.57  207.0x  $ 117.99    16.1%      1.4%   +14.7pp  EPS +655.0%/yr (best 2-yr run FY16-FY21 ex-FY17 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $20.30  /  Market EV: $2.06  /  Current: $1.55
+  Conservative EV (2yr, ④): $1.07 + $0.00 divs = $1.07 total value
+  Downside (→ Bear $0.00): 100.0%   Upside (→ Bull $1.73): 11.6%   Ratio B 8.61x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $1.55 the market needs $2.05 in two years —
+  above the BULL case. That is a market composite of 1.35 against a model
+  read of 2.78: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       8.61x    +118%    +1.43  UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.98x    +118%    +1.56  UNDERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +118%    +1.33  UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          6.74x    +118%    +1.45  UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         11.92x    +118%    +1.42  UNDERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             8.61x    +118%    +1.73  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 8.61x    +109%    +1.43  UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    8.61x    +118%    +1.47  UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2024 print (the quarter ends in June) — revenue against the Q1 2024 revenue growth (no Q2 2024 guide): +3.6% YoY
+  (2) Credit costs — a credit-related income of 2.5% of revenue in Q1 2024 (-446.4bp YoY): earnings lean on it
+  (3) A Q2 2024 revenue guide — none: Fannie Mae gives no company-wide revenue, EPS or margin outlook in numbers in any filing; credit-related expenses and fair value losses are in each release
+  (4) Serious delinquency rate — 0.51% of conventional single-family loans in Q1 2024 (-13.6% on the year-ago rate): credit losses follow it
+  (5) Capital at 155x — dividend none: 'FHFA announced on September 7, 2008 that Fannie Mae would not pay any dividends on the common stock or on any series of preferred stock.' (8-K of 2008-09-11); a net worth of $82.0B at the end of Q1 2024, retained until it meets the capital rule's requirements
+  ✕ AVOID  |  EPP floor $0.71  |  ADD below ~$0.88  |  TRIM above $1.73
+════════════════════════════════════════════════════════════════════════
+
