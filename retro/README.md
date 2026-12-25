@@ -116432,7 +116432,9 @@ How far each call moves the classes (`sens_ge_2014.py`; no outcome consulted):
 growth fits the figures, that each Q4 release's year equals the 10-K's, and that the 10-Ks hold the words the theme readings rest on. Controls: 72, none changes an earlier date, none inert. `leak_scan --show 9999`: 2 hits in 100,906 pairs, both the closing price
 $29.56. `forward_refs`: 0. `selftext`: 6 misses, the words "The FY". Models of each vintage were read by eye.
 
-@@FIREWALL@@
+**Firewall** (one cutoff at a time, before any outcome). At all 34 cutoffs 0 files changed and 0 models hold planted text: 2014-01-06, 01-17, 02-28, 04-17, 07-18, 10-17; 2015-01-01, 01-23, 03-02, 04-10, 04-17, 05-11, 07-17, 08-04, 08-10, 10-16, 11-02,
+11-24, 12-12; 2016-01-22, 02-29, 04-22, 07-22, 10-21; 2017-01-20, 02-27, 03-22, 04-21, 06-13, 07-03, 07-21, 10-20, 10-31; 2018-01-01 (314 to 522 models before each). GE's planted facts now include an EPS range on its own basis, margin words, segment
+recasts, a header line and theme words.
 
 **Judgement calls that could carry hindsight.** The session knew that GE cut its dividend, took a large insurance charge in January 2018 and lost most of its market value after this range.
 - The 2017 target not used, because it is not reported EPS (37 classes at $1.65). This keeps 2017 at RICH while the company guided to 65% more on its own measure. The rule is the one BMY and the other sheets with reported EPS follow, but the builder knew the target was missed.
