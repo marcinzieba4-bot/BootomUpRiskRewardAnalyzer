@@ -31,8 +31,10 @@ From 2010 (retro/README.md, "AIG 2010-2013"): EPS is the line from continuing op
 own; 2010 and 2011 are excluded as years distorted by one-off benefits; the insurer's property and casualty line takes the name its report
 uses ('gi_name'); a growth rate without a value reads "n/r"; the warrants of January 2011 are 'capital' text; CLOUD, live from 2012-10-30,
 is read on the 10-K in force ('cloud_note').
+From 2014 (retro/README.md, "AIG 2014-2017"): each later theme is read the same way ('theme_notes'); a quarter whose release prints no
+consolidated revenues counts from its 10-Q or 10-K; the property and casualty line is the Commercial Insurance segment's from Q4 2014.
 
-The builder refuses guides, events, listings, company names, distributions and every live theme but OFFSHORE and CLOUD until an encoding
+The builder refuses guides, events, listings, company names, distributions and every live theme without a reading until an encoding
 is decided. The weekly date is the last trading day of the week, or in a print's week the first trading day after it; a print dated on a
 Friday (filed after Thursday's close or before Friday's open) dates its own week and meets that day's close.
 
@@ -40,6 +42,7 @@ Usage
   python3 retro/build_aig.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_aig.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_aig.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_aig.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AIG/<AS_OF>
 """
 import argparse
@@ -210,7 +213,7 @@ def build(as_of, facts, raw, spx, engine, out):
     h = {**h, "extended": ""}
     for p in prints:
         a = p.get("fy_actual")
-        if a and a["fy"] not in reported(h):          # the 10-K vintage, once out, wins
+        if a and a["fy"] > max(reported(h)):          # the 10-K vintage, once out, wins; a year older than its ten years stays out
             y = str(a["fy"])
             if a["eps_normalized"] is None:           # a loss year: reported, but out of the EPS history
                 h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["excluded_note"]})
@@ -308,11 +311,13 @@ def build(as_of, facts, raw, spx, engine, out):
             "investment marks and reserve charges reach capital here first")
     live = sorted((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of)
     cloud = [t for t in live if t[1] == "CLOUD"]
-    if [k for _, k, _ in live] != ["OFFSHORE"] + ["CLOUD"] * len(cloud) or (cloud and not h.get("cloud_note")):
+    later = [t for t in live if t[1] not in ("OFFSHORE", "CLOUD")]
+    if live[0][1] != "OFFSHORE" or (cloud and not h.get("cloud_note")) or [t for t in later if t[1] not in h.get("theme_notes", {})]:
         # a later range reads each new live theme on the 10-K in force first
-        sys.exit(f"{as_of}: the AIG builder has no reading of the live theme(s) {[k for _, k, _ in live if k != 'OFFSHORE']}; decide one first")
+        sys.exit(f"{as_of}: the AIG builder has no reading of the live theme(s) {[k for _, k, _ in live if k not in h.get('theme_notes', {}) and k != 'OFFSHORE']}; decide one first")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an insurance and financial services group on this date "
            "(OFFSHORE is scoped to IT services" + "".join(f"; CLOUD, live from {d_}, to '{scope}', and {h['cloud_note']}" for d_, _, scope in cloud)
+           + "".join(f"; {k}, live from {d_}, to '{scope}', and {h['theme_notes'][k]}" for d_, k, scope in later)
            + "), so the watch list is empty and these words stay here (the PEP obesity rule)")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]

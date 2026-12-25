@@ -659,6 +659,293 @@
    "title": "AIG 8-K of 2013-12-16 (Items 1.01, 8.01)",
    "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312513473821/0001193125-13-473821.txt",
    "supports": "the agreement to sell ILFC to AerCap"
+  },
+  "AG95": {
+   "published": "2014-02-14",
+   "filed": "accepted 2014-02-13 16:04 ET, after the close: the next trading day",
+   "title": "AIG Q4 2013 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312514051043/0001193125-14-051043.txt",
+   "supports": "the Q4 2013 General Insurance figures, EPS, one-off items and book value"
+  },
+  "AG96": {
+   "published": "2014-02-14",
+   "filed": "accepted 2014-02-13 17:08 ET, after the close: the next trading day",
+   "title": "AIG press release of 2014-02-13 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312514051411/0001193125-14-051411.txt",
+   "supports": "the $0.125 dividend and the repurchase authorization"
+  },
+  "AG97": {
+   "published": "2014-02-21",
+   "filed": "accepted 2014-02-20 16:11 ET, after the close: the next trading day",
+   "title": "AIG FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746914001096/0001047469-14-001096.txt",
+   "supports": "2009-2013 EPS and revenue, the 2011-2013 diluted share counts, the business and the quarterly table"
+  },
+  "AG98": {
+   "published": "2014-05-06",
+   "filed": "accepted 2014-05-05 16:02 ET, after the close: the next trading day",
+   "title": "AIG Q1 2014 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527214000007/0000005272-14-000007.txt",
+   "supports": "the Q1 2014 statement of income"
+  },
+  "AG99": {
+   "published": "2014-05-06",
+   "filed": "accepted 2014-05-05 16:10 ET, after the close: the next trading day",
+   "title": "AIG Q1 2014 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312514182428/0001193125-14-182428.txt",
+   "supports": "the Q1 2014 print"
+  },
+  "AG100": {
+   "published": "2014-05-15",
+   "filed": "accepted 2014-05-14 17:16 ET, after the close: the next trading day",
+   "title": "AIG press release of 2014-05-14 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312514199289/0001193125-14-199289.txt",
+   "supports": "the closing of the ILFC sale"
+  },
+  "AG101": {
+   "published": "2014-06-06",
+   "filed": "accepted 2014-06-06 08:34 ET, before the open",
+   "title": "AIG press release of 2014-06-05 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312514227901/0001193125-14-227901.txt",
+   "supports": "the June 2014 repurchase authorization"
+  },
+  "AG102": {
+   "published": "2014-08-05",
+   "filed": "accepted 2014-08-04 16:04 ET, after the close: the next trading day",
+   "title": "AIG Q2 2014 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527214000010/0000005272-14-000010.txt",
+   "supports": "the Q2 2014 statement of income"
+  },
+  "AG103": {
+   "published": "2014-08-05",
+   "filed": "accepted 2014-08-04 16:10 ET, after the close: the next trading day",
+   "title": "AIG Q2 2014 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312514293471/0001193125-14-293471.txt",
+   "supports": "the Q2 2014 print"
+  },
+  "AG104": {
+   "published": "2014-11-04",
+   "filed": "accepted 2014-11-03 16:06 ET, after the close: the next trading day",
+   "title": "AIG Q3 2014 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527214000013/0000005272-14-000013.txt",
+   "supports": "the Q3 2014 statement of income"
+  },
+  "AG105": {
+   "published": "2014-11-04",
+   "filed": "accepted 2014-11-03 16:14 ET, after the close: the next trading day",
+   "title": "AIG Q3 2014 results release (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312514394070/0001193125-14-394070.txt",
+   "supports": "the Q3 2014 print and the repurchase authorization"
+  },
+  "AG106": {
+   "published": "2015-02-13",
+   "filed": "accepted 2015-02-12 16:12 ET, after the close: the next trading day",
+   "title": "AIG Q4 2014 results release (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312515046735/0001193125-15-046735.txt",
+   "supports": "the Q4 2014 insurance figures, EPS, one-off items and book value; the repurchase authorization"
+  },
+  "AG107": {
+   "published": "2015-02-23",
+   "filed": "accepted 2015-02-20 17:07 ET, after the close: the next trading day",
+   "title": "AIG FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527215000002/0000005272-15-000002.txt",
+   "supports": "2010-2014 EPS and revenue, the 2012-2014 diluted share counts, the business and the quarterly table"
+  },
+  "AG108": {
+   "published": "2015-05-01",
+   "filed": "accepted 2015-04-30 16:13 ET, after the close: the next trading day",
+   "title": "AIG Q1 2015 results release (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312515161887/0001193125-15-161887.txt",
+   "supports": "the Q1 2015 insurance figures and book value; the repurchase authorization"
+  },
+  "AG109": {
+   "published": "2015-05-05",
+   "filed": "accepted 2015-05-04 16:02 ET, after the close: the next trading day",
+   "title": "AIG Q1 2015 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527215000006/0000005272-15-000006.txt",
+   "supports": "the Q1 2015 statement of income"
+  },
+  "AG110": {
+   "published": "2015-06-04",
+   "filed": "accepted 2015-06-04 08:01 ET, before the open",
+   "title": "AIG press release of 2015-06-03 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312515212622/0001193125-15-212622.txt",
+   "supports": "the sale of the AerCap shares"
+  },
+  "AG111": {
+   "published": "2015-08-04",
+   "filed": "accepted 2015-08-03 16:10 ET, after the close: the next trading day",
+   "title": "AIG Q2 2015 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527215000009/0000005272-15-000009.txt",
+   "supports": "the Q2 2015 statement of income"
+  },
+  "AG112": {
+   "published": "2015-08-04",
+   "filed": "accepted 2015-08-03 16:17 ET, after the close: the next trading day",
+   "title": "AIG Q2 2015 results release (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312515274857/0001193125-15-274857.txt",
+   "supports": "the Q2 2015 print, the $0.28 dividend and the repurchase authorization"
+  },
+  "AG113": {
+   "published": "2015-11-03",
+   "filed": "accepted 2015-11-02 16:23 ET, after the close: the next trading day",
+   "title": "AIG Q3 2015 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527215000018/0000005272-15-000018.txt",
+   "supports": "the Q3 2015 statement of income"
+  },
+  "AG114": {
+   "published": "2015-11-03",
+   "filed": "accepted 2015-11-02 16:24 ET, after the close: the next trading day",
+   "title": "AIG Q3 2015 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312515362365/0001193125-15-362365.txt",
+   "supports": "the Q3 2015 print"
+  },
+  "AG115": {
+   "published": "2015-12-17",
+   "filed": "accepted 2015-12-16 17:13 ET, after the close: the next trading day",
+   "title": "AIG press release of 2015-12-16 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312515405000/0001193125-15-405000.txt",
+   "supports": "the December 2015 repurchase authorization"
+  },
+  "AG116": {
+   "published": "2016-01-26",
+   "filed": "accepted 2016-01-26 07:14 ET, before the open",
+   "title": "AIG strategy update of 2016-01-26 (8-K, exhibits 99.1 and 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312516437433/0001193125-16-437433.txt",
+   "supports": "the capital return commitment to 2017 and the reserve charge"
+  },
+  "AG117": {
+   "published": "2016-02-12",
+   "filed": "accepted 2016-02-11 16:24 ET, after the close: the next trading day",
+   "title": "AIG Q4 2015 results release (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312516459857/0001193125-16-459857.txt",
+   "supports": "the Q4 2015 insurance figures, EPS, one-off items and book value; the $0.32 dividend"
+  },
+  "AG118": {
+   "published": "2016-02-22",
+   "filed": "accepted 2016-02-19 17:15 ET, after the close: the next trading day",
+   "title": "AIG FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527216000035/0000005272-16-000035.txt",
+   "supports": "2011-2015 EPS and revenue, the 2013-2015 diluted share counts, the business and the quarterly table"
+  },
+  "AG119": {
+   "published": "2016-05-03",
+   "filed": "accepted 2016-05-02 16:20 ET, after the close: the next trading day",
+   "title": "AIG Q1 2016 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527216000041/0000005272-16-000041.txt",
+   "supports": "the Q1 2016 statement of income"
+  },
+  "AG120": {
+   "published": "2016-05-03",
+   "filed": "accepted 2016-05-02 16:21 ET, after the close: the next trading day",
+   "title": "AIG Q1 2016 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312516572639/0001193125-16-572639.txt",
+   "supports": "the Q1 2016 print"
+  },
+  "AG121": {
+   "published": "2016-08-03",
+   "filed": "accepted 2016-08-02 16:22 ET, after the close: the next trading day",
+   "title": "AIG Q2 2016 results release (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312516668375/0001193125-16-668375.txt",
+   "supports": "the Q2 2016 print and the repurchase authorization"
+  },
+  "AG122": {
+   "published": "2016-08-03",
+   "filed": "accepted 2016-08-02 16:24 ET, after the close: the next trading day",
+   "title": "AIG Q2 2016 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527216000046/0000005272-16-000046.txt",
+   "supports": "the Q2 2016 statement of income"
+  },
+  "AG123": {
+   "published": "2016-08-16",
+   "filed": "accepted 2016-08-16 07:28 ET, before the open",
+   "title": "AIG 8-K of 2016-08-16 (Item 1.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312516682511/0001193125-16-682511.txt",
+   "supports": "the agreement to sell United Guaranty"
+  },
+  "AG124": {
+   "published": "2016-11-03",
+   "filed": "accepted 2016-11-02 16:23 ET, after the close: the next trading day",
+   "title": "AIG Q3 2016 results release (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312516757096/0001193125-16-757096.txt",
+   "supports": "the Q3 2016 insurance figures and book value; the repurchase authorization"
+  },
+  "AG125": {
+   "published": "2016-11-04",
+   "filed": "accepted 2016-11-03 16:37 ET, after the close: the next trading day",
+   "title": "AIG Q3 2016 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527216000052/0000005272-16-000052.txt",
+   "supports": "the Q3 2016 statement of income"
+  },
+  "AG126": {
+   "published": "2017-01-03",
+   "filed": "accepted 2017-01-03 08:13 ET, before the open",
+   "title": "AIG press release of 2017-01-03 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312517000334/0001193125-17-000334.txt",
+   "supports": "the closing of the United Guaranty sale"
+  },
+  "AG127": {
+   "published": "2017-01-20",
+   "filed": "accepted 2017-01-20 08:07 ET, before the open",
+   "title": "AIG press release of 2017-01-20 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312517013683/0001193125-17-013683.txt",
+   "supports": "the reinsurance agreement with National Indemnity"
+  },
+  "AG128": {
+   "published": "2017-02-15",
+   "filed": "accepted 2017-02-14 16:28 ET, after the close: the next trading day",
+   "title": "AIG Q4 2016 results release (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312517043498/0001193125-17-043498.txt",
+   "supports": "the Q4 2016 insurance figures, EPS and book value; the repurchase authorization"
+  },
+  "AG129": {
+   "published": "2017-02-24",
+   "filed": "accepted 2017-02-23 16:09 ET, after the close: the next trading day",
+   "title": "AIG FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527217000017/0000005272-17-000017.txt",
+   "supports": "2012-2016 EPS and revenue, the 2014-2016 diluted share counts, the business and the quarterly table"
+  },
+  "AG130": {
+   "published": "2017-05-04",
+   "filed": "accepted 2017-05-03 16:23 ET, after the close: the next trading day",
+   "title": "AIG Q1 2017 results release (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312517156268/0001193125-17-156268.txt",
+   "supports": "the Q1 2017 insurance figures and book value; the repurchase authorization"
+  },
+  "AG131": {
+   "published": "2017-05-05",
+   "filed": "accepted 2017-05-04 16:23 ET, after the close: the next trading day",
+   "title": "AIG Q1 2017 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527217000024/0000005272-17-000024.txt",
+   "supports": "the Q1 2017 statement of income"
+  },
+  "AG132": {
+   "published": "2017-08-03",
+   "filed": "accepted 2017-08-02 16:31 ET, after the close: the next trading day",
+   "title": "AIG Q2 2017 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312517245867/0001193125-17-245867.txt",
+   "supports": "the Q2 2017 insurance figures and book value"
+  },
+  "AG133": {
+   "published": "2017-08-04",
+   "filed": "accepted 2017-08-03 16:09 ET, after the close: the next trading day",
+   "title": "AIG Q2 2017 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527217000031/0000005272-17-000031.txt",
+   "supports": "the Q2 2017 statement of income"
+  },
+  "AG134": {
+   "published": "2017-11-03",
+   "filed": "accepted 2017-11-02 16:23 ET, after the close: the next trading day",
+   "title": "AIG Q3 2017 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312517331048/0001193125-17-331048.txt",
+   "supports": "the Q3 2017 insurance figures and book value"
+  },
+  "AG135": {
+   "published": "2017-11-06",
+   "filed": "accepted 2017-11-03 16:05 ET, after the close: the next trading day",
+   "title": "AIG Q3 2017 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527217000044/0000005272-17-000044.txt",
+   "supports": "the Q3 2017 statement of income"
   }
  },
  "history_vintages": [
@@ -2648,6 +2935,774 @@
    "prev_fy_pretax_margin": 14.2,
    "prev_fy_pretax_margin_note": "FY12 income (loss) from continuing operations before income taxes $9,322M / total revenues $65,656M (AIG FY2012 10-K)",
    "cloud_note": "the FY2012 10-K does not contain the word cloud"
+  },
+  {
+   "published": "2014-02-21",
+   "sources": [
+    "AG97"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY13",
+   "eps_normalized": {
+    "2004": 3.79,
+    "2005": 57.36,
+    "2006": 80.76,
+    "2007": 22.75,
+    "2012": 2.04,
+    "2013": 6.08
+   },
+   "eps_sources": {
+    "2004": "AG31",
+    "2005": "AG57",
+    "2006": "AG61",
+    "2007": "AG75",
+    "2008": "AG85",
+    "2009": "AG97",
+    "2010": "AG97",
+    "2011": "AG97",
+    "2012": "AG97",
+    "2013": "AG97"
+   },
+   "eps_published": {
+    "2004": "2009-03-02",
+    "2005": "2010-11-08",
+    "2006": "2011-02-25",
+    "2007": "2012-05-04",
+    "2008": "2013-02-22",
+    "2009": "2014-02-21",
+    "2010": "2014-02-21",
+    "2011": "2014-02-21",
+    "2012": "2014-02-21",
+    "2013": "2014-02-21"
+   },
+   "eps_excluded": {
+    "2008": "a loss, $(725.89) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2009": "a loss, $(90.50) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2010": "$16.02 a share from continuing operations with the $13.5 billion after-tax gain on sales of businesses, mostly the AIA public offering, in it, more than the year's income without it (a loss): a year distorted by a one-off benefit",
+    "2011": "$9.65 a share from continuing operations with the $18.3 billion deferred tax valuation allowance release in it, more than all of the year's income attributable to AIG: a year distorted by a one-off benefit"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2004": 97.823,
+    "2005": 83.042,
+    "2006": 86.171,
+    "2007": 81.516,
+    "2008": -11.777,
+    "2009": 76.181,
+    "2010": 78.286,
+    "2011": 65.105,
+    "2012": 71.021,
+    "2013": 68.678
+   },
+   "revenue_sources": {
+    "2004": "AG31",
+    "2005": "AG57",
+    "2006": "AG61",
+    "2007": "AG75",
+    "2008": "AG85",
+    "2009": "AG97",
+    "2010": "AG97",
+    "2011": "AG97",
+    "2012": "AG97",
+    "2013": "AG97"
+   },
+   "diluted_shares_m": {
+    "2004": 2637.0,
+    "2005": 2627.0,
+    "2006": 2623.0,
+    "2007": 129.901035,
+    "2008": 131.714245,
+    "2009": 135.324896,
+    "2010": 136.64928,
+    "2011": 1799.458497,
+    "2012": 1687.226641,
+    "2013": 1481.206797
+   },
+   "shares_sources": {
+    "2004": "AG10",
+    "2005": "AG16",
+    "2006": "AG31",
+    "2007": "AG57",
+    "2008": "AG61",
+    "2009": "AG75",
+    "2010": "AG85",
+    "2011": "AG97",
+    "2012": "AG97",
+    "2013": "AG97"
+   },
+   "shares_published": {
+    "2004": "2007-03-02",
+    "2005": "2008-02-29",
+    "2006": "2009-03-02",
+    "2007": "2010-11-08",
+    "2008": "2011-02-25",
+    "2009": "2012-05-04",
+    "2010": "2013-02-22",
+    "2011": "2014-02-21",
+    "2012": "2014-02-21",
+    "2013": "2014-02-21"
+   },
+   "shares_rows": {
+    "2004": "Diluted | 2,623 | 2,627 | 2,637",
+    "2005": "Diluted | 2,598 | 2,623 | 2,627",
+    "2006": "Diluted | 2,634 | 2,598 | 2,623",
+    "2007": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2008": "Diluted | 136,649,280 | 135,324,896 | 131,714,245",
+    "2009": "Diluted | 1,799,458,497 | 136,649,280 | 135,324,896",
+    "2010": "Diluted | 1,687,226,641 | 1,799,458,497 | 136,649,280",
+    "2011": "Diluted | 1,481,206,797 | 1,687,226,641 | 1,799,458,497",
+    "2012": "Diluted | 1,481,206,797 | 1,687,226,641 | 1,799,458,497",
+    "2013": "Diluted | 1,481,206,797 | 1,687,226,641 | 1,799,458,497"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": 13.64,
+   "prev_fy_op_margin_note": "FY13 income (loss) from continuing operations before income taxes $9,368M / total revenues $68,678M (AIG FY2013 10-K)",
+   "prev_fy_combined_ratio": 101.3,
+   "gi_name": "AIG Property Casualty",
+   "prev_fy_sales_growth": -3.3,
+   "prev_fy_npe_growth": -1.3,
+   "tax_rate": 0.0384,
+   "tax_note": "FY13 income taxes $360M on pre-tax $9,368M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 68,678 | 71,021 | 65,105 | 78,286 | 76,181",
+    "Premiums | 37,350 | 38,047 | 39,026 | 45,352 | 48,613",
+    "Policy fees | 2,535 | 2,349 | 2,309 | 2,418 | 2,329",
+    "Net investment income | 15,810 | 20,343 | 14,755 | 20,934 | 18,992",
+    "Income (loss) from continuing operations before income taxes(b) | 9,368 | 2,891 | (901) | 19,666 | (14,442)",
+    "Income tax expense (benefit) | 360 | (808) | (19,764) | 6,736 | (2,055)",
+    "Income (loss) from continuing operations | 6.08 | 2.04 | 9.65 | 16.02 | (90.50)"
+   ],
+   "business_line": "insurance: AIG Property Casualty and AIG Life and Retirement",
+   "kind": "DURABLE",
+   "why": "AIG is 'a leading international insurance organization serving customers in more than 130 countries.' (FY2013 10-K, Note 1); 'We report the results of our operations through two reportable segments: AIG Property Casualty and AIG Life and Retirement.' (Item 7); the 10-K never calls AIG or its insurance business cyclical, so DURABLE (label only)",
+   "book_value_ps": 68.62,
+   "groups": [
+    [
+     "Premiums",
+     37.35,
+     -1.8
+    ],
+    [
+     "Policy fees",
+     2.535,
+     7.9
+    ],
+    [
+     "Net investment income",
+     15.81,
+     -22.3
+    ],
+    [
+     "Net realized capital gains",
+     1.744,
+     87.5
+    ],
+    [
+     "Aircraft leasing revenue",
+     4.42,
+     -1.9
+    ],
+    [
+     "Other income",
+     6.819,
+     40.7
+    ]
+   ],
+   "group_rows": [
+    "Premiums | 37,350 | 38,047 | 39,026 | 45,352 | 48,613",
+    "Policy fees | 2,535 | 2,349 | 2,309 | 2,418 | 2,329",
+    "Net investment income | 15,810 | 20,343 | 14,755 | 20,934 | 18,992",
+    "Net realized capital gains (losses) | 1,744 | 930 | 691 | (847) | (3,706)",
+    "Aircraft leasing revenue | 4,420 | 4,504 | 4,508 | 4,749 | 4,967",
+    "Other income | 6,819 | 4,848 | 3,816 | 5,680 | 4,986"
+   ],
+   "groups_basis": "FY13 total revenues by line (FY13 growth)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2009-2013 with International Lease Finance Corporation back in continuing operations, the FY2013 10-K; 2008 from the FY2012 10-K; 2007 from the 8-K of 2012-05-04, 2006 from the FY2010 10-K and 2005 from the 8-K of 2010-11-05; the year before 2005 as an earlier 10-K reports it); the company's 'after-tax operating income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY07 is kept at $22.75: the $11.5 billion unrealized market valuation loss on the super senior credit default swap portfolio is a mark on positions held, reported in both the third and the fourth quarter and inside the company's own adjusted net income of that year; FY12 is kept at $2.04: the after-tax loss of $4.0 billion on businesses sold or to be sold, mostly ILFC, is above the year's $3.4 billion of income, but the year's listed one-off items net of the $1.9 billion valuation allowance release are $3.0 billion, under it; FY13 is kept at $6.08: its listed one-off items, the $3.2 billion valuation allowance release among them, add $2.4 billion net to $9.0 billion of income",
+   "cloud_note": "the FY2013 10-K does not contain the word cloud",
+   "theme_notes": {
+    "ECOMMERCE": "the FY2013 10-K does not mention e-commerce"
+   },
+   "prev_fy_pretax_margin": 13.64,
+   "prev_fy_pretax_margin_note": "FY13 income (loss) from continuing operations before income taxes $9,368M / total revenues $68,678M (AIG FY2013 10-K)"
+  },
+  {
+   "published": "2015-02-23",
+   "sources": [
+    "AG107"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY14",
+   "eps_normalized": {
+    "2005": 57.36,
+    "2006": 80.76,
+    "2007": 22.75,
+    "2012": 2.04,
+    "2013": 6.08,
+    "2014": 5.24
+   },
+   "eps_sources": {
+    "2005": "AG57",
+    "2006": "AG61",
+    "2007": "AG75",
+    "2008": "AG85",
+    "2009": "AG97",
+    "2010": "AG107",
+    "2011": "AG107",
+    "2012": "AG107",
+    "2013": "AG107",
+    "2014": "AG107"
+   },
+   "eps_published": {
+    "2005": "2010-11-08",
+    "2006": "2011-02-25",
+    "2007": "2012-05-04",
+    "2008": "2013-02-22",
+    "2009": "2014-02-21",
+    "2010": "2015-02-23",
+    "2011": "2015-02-23",
+    "2012": "2015-02-23",
+    "2013": "2015-02-23",
+    "2014": "2015-02-23"
+   },
+   "eps_excluded": {
+    "2008": "a loss, $(725.89) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2009": "a loss, $(90.50) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2010": "$16.02 a share from continuing operations with the $13.5 billion after-tax gain on sales of businesses, mostly the AIA public offering, in it, more than the year's income without it (a loss): a year distorted by a one-off benefit",
+    "2011": "$9.65 a share from continuing operations with the $18.3 billion deferred tax valuation allowance release in it, more than all of the year's income attributable to AIG: a year distorted by a one-off benefit"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2005": 83.042,
+    "2006": 86.171,
+    "2007": 81.516,
+    "2008": -11.777,
+    "2009": 76.181,
+    "2010": 78.326,
+    "2011": 65.15,
+    "2012": 71.214,
+    "2013": 68.874,
+    "2014": 64.406
+   },
+   "revenue_sources": {
+    "2005": "AG57",
+    "2006": "AG61",
+    "2007": "AG75",
+    "2008": "AG85",
+    "2009": "AG97",
+    "2010": "AG107",
+    "2011": "AG107",
+    "2012": "AG107",
+    "2013": "AG107",
+    "2014": "AG107"
+   },
+   "diluted_shares_m": {
+    "2005": 2627.0,
+    "2006": 2623.0,
+    "2007": 129.901035,
+    "2008": 131.714245,
+    "2009": 135.324896,
+    "2010": 136.64928,
+    "2011": 1799.458497,
+    "2012": 1687.226641,
+    "2013": 1481.206797,
+    "2014": 1447.553652
+   },
+   "shares_sources": {
+    "2005": "AG16",
+    "2006": "AG31",
+    "2007": "AG57",
+    "2008": "AG61",
+    "2009": "AG75",
+    "2010": "AG85",
+    "2011": "AG97",
+    "2012": "AG107",
+    "2013": "AG107",
+    "2014": "AG107"
+   },
+   "shares_published": {
+    "2005": "2008-02-29",
+    "2006": "2009-03-02",
+    "2007": "2010-11-08",
+    "2008": "2011-02-25",
+    "2009": "2012-05-04",
+    "2010": "2013-02-22",
+    "2011": "2014-02-21",
+    "2012": "2015-02-23",
+    "2013": "2015-02-23",
+    "2014": "2015-02-23"
+   },
+   "shares_rows": {
+    "2005": "Diluted | 2,598 | 2,623 | 2,627",
+    "2006": "Diluted | 2,634 | 2,598 | 2,623",
+    "2007": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2008": "Diluted | 136,649,280 | 135,324,896 | 131,714,245",
+    "2009": "Diluted | 1,799,458,497 | 136,649,280 | 135,324,896",
+    "2010": "Diluted | 1,687,226,641 | 1,799,458,497 | 136,649,280",
+    "2011": "Diluted | 1,481,206,797 | 1,687,226,641 | 1,799,458,497",
+    "2012": "Diluted | 1,447,553,652 | 1,481,206,797 | 1,687,226,641",
+    "2013": "Diluted | 1,447,553,652 | 1,481,206,797 | 1,687,226,641",
+    "2014": "Diluted | 1,447,553,652 | 1,481,206,797 | 1,687,226,641"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": 16.3,
+   "prev_fy_op_margin_note": "FY14 income (loss) from continuing operations before income taxes $10,501M / total revenues $64,406M (AIG FY2014 10-K)",
+   "prev_fy_combined_ratio": 100.2,
+   "gi_name": "Commercial Insurance Property Casualty",
+   "prev_fy_sales_growth": -6.5,
+   "prev_fy_npe_growth": 0.1,
+   "tax_rate": 0.2787,
+   "tax_note": "FY14 income taxes $2,927M on pre-tax $10,501M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 64,406 | 68,874 | 71,214 | 65,150 | 78,326",
+    "Premiums | 37,254 | 37,499 | 38,189 | 39,026 | 45,352",
+    "Policy fees | 2,615 | 2,340 | 2,192 | 2,197 | 2,334",
+    "Net investment income | 16,079 | 15,810 | 20,343 | 14,755 | 20,934",
+    "Income (loss) from continuing operations before income taxes (a) | 10,501 | 9,368 | 2,891 | (901) | 19,666",
+    "Income tax expense (benefit) | 2,927 | 360 | (808) | (19,764) | 6,736",
+    "Income from continuing operations | 5.24 | 6.08 | 2.04 | 9.65 | 16.02"
+   ],
+   "business_line": "insurance: Commercial Insurance and Consumer Insurance",
+   "kind": "DURABLE",
+   "why": "AIG is 'a leading global insurance organization serving customers in more than 100 countries and jurisdictions.' (FY2014 10-K, Note 1); 'The new operating structure includes two reportable segments, Commercial Insurance and Consumer Insurance, and a Corporate and Other category.' (Item 7); the 10-K never calls AIG or its insurance business cyclical, so DURABLE (label only)",
+   "book_value_ps": 77.69,
+   "groups": [
+    [
+     "Premiums",
+     37.254,
+     -0.7
+    ],
+    [
+     "Policy fees",
+     2.615,
+     11.8
+    ],
+    [
+     "Net investment income",
+     16.079,
+     1.7
+    ],
+    [
+     "Net realized capital gains",
+     0.739,
+     -61.9
+    ],
+    [
+     "Aircraft leasing revenue",
+     1.602,
+     -63.8
+    ],
+    [
+     "Other income",
+     6.117,
+     -10.9
+    ]
+   ],
+   "group_rows": [
+    "Premiums | 37,254 | 37,499 | 38,189 | 39,026 | 45,352",
+    "Policy fees | 2,615 | 2,340 | 2,192 | 2,197 | 2,334",
+    "Net investment income | 16,079 | 15,810 | 20,343 | 14,755 | 20,934",
+    "Net realized capital gains (losses) | 739 | 1,939 | 1,087 | 803 | (763)",
+    "Aircraft leasing revenue | 1,602 | 4,420 | 4,504 | 4,508 | 4,749",
+    "Other income | 6,117 | 6,866 | 4,899 | 3,861 | 5,720"
+   ],
+   "groups_basis": "FY14 total revenues by line (FY14 growth)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2010-2014 with International Lease Finance Corporation back in continuing operations to its sale, the FY2014 10-K; 2009 from the FY2013 10-K, 2008 from the FY2012 10-K; 2007 from the 8-K of 2012-05-04, 2006 from the FY2010 10-K and 2005 from the 8-K of 2010-11-05); the company's 'after-tax operating income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY07 is kept at $22.75: the $11.5 billion unrealized market valuation loss on the super senior credit default swap portfolio is a mark on positions held, reported in both the third and the fourth quarter and inside the company's own adjusted net income of that year; FY12 is kept at $2.04: the after-tax loss of $4.0 billion on businesses sold or to be sold, mostly ILFC, is above the year's $3.4 billion of income, but the year's listed one-off items net of the $1.9 billion valuation allowance release are $3.0 billion, under it; FY13 is kept at $6.08: its listed one-off items, the $3.2 billion valuation allowance release among them, add $2.4 billion net to $9.0 billion of income; FY14 is kept at $5.24: the after-tax gain on the ILFC sale ($1.5 billion) and the losses on debt repurchases ($1.5 billion) offset each other",
+   "cloud_note": "the FY2014 10-K does not contain the word cloud",
+   "theme_notes": {
+    "ECOMMERCE": "the FY2014 10-K does not mention e-commerce",
+    "STREAMING": "the FY2014 10-K does not mention streaming",
+    "ENERGY_TRANSITION": "the FY2014 10-K speaks of climate change as a risk 'with implications for the insurance industry in areas such as catastrophe risk perception, pricing and modeling assumptions.', not of stranded reserves"
+   },
+   "prev_fy_pretax_margin": 16.3,
+   "prev_fy_pretax_margin_note": "FY14 income (loss) from continuing operations before income taxes $10,501M / total revenues $64,406M (AIG FY2014 10-K)"
+  },
+  {
+   "published": "2016-02-22",
+   "sources": [
+    "AG118"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY15",
+   "eps_normalized": {
+    "2006": 80.76,
+    "2007": 22.75,
+    "2012": 2.04,
+    "2013": 6.08,
+    "2014": 5.24,
+    "2015": 1.65
+   },
+   "eps_sources": {
+    "2006": "AG61",
+    "2007": "AG75",
+    "2008": "AG85",
+    "2009": "AG97",
+    "2010": "AG107",
+    "2011": "AG118",
+    "2012": "AG118",
+    "2013": "AG118",
+    "2014": "AG118",
+    "2015": "AG118"
+   },
+   "eps_published": {
+    "2006": "2011-02-25",
+    "2007": "2012-05-04",
+    "2008": "2013-02-22",
+    "2009": "2014-02-21",
+    "2010": "2015-02-23",
+    "2011": "2016-02-22",
+    "2012": "2016-02-22",
+    "2013": "2016-02-22",
+    "2014": "2016-02-22",
+    "2015": "2016-02-22"
+   },
+   "eps_excluded": {
+    "2008": "a loss, $(725.89) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2009": "a loss, $(90.50) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2010": "$16.02 a share from continuing operations with the $13.5 billion after-tax gain on sales of businesses, mostly the AIA public offering, in it, more than the year's income without it (a loss): a year distorted by a one-off benefit",
+    "2011": "$9.65 a share from continuing operations with the $18.3 billion deferred tax valuation allowance release in it, more than all of the year's income attributable to AIG: a year distorted by a one-off benefit"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2006": 86.171,
+    "2007": 81.516,
+    "2008": -11.777,
+    "2009": 76.181,
+    "2010": 78.326,
+    "2011": 65.15,
+    "2012": 71.214,
+    "2013": 68.874,
+    "2014": 64.406,
+    "2015": 58.327
+   },
+   "revenue_sources": {
+    "2006": "AG61",
+    "2007": "AG75",
+    "2008": "AG85",
+    "2009": "AG97",
+    "2010": "AG107",
+    "2011": "AG118",
+    "2012": "AG118",
+    "2013": "AG118",
+    "2014": "AG118",
+    "2015": "AG118"
+   },
+   "diluted_shares_m": {
+    "2006": 2623.0,
+    "2007": 129.901035,
+    "2008": 131.714245,
+    "2009": 135.324896,
+    "2010": 136.64928,
+    "2011": 1799.458497,
+    "2012": 1687.226641,
+    "2013": 1481.206797,
+    "2014": 1447.553652,
+    "2015": 1334.464883
+   },
+   "shares_sources": {
+    "2006": "AG31",
+    "2007": "AG57",
+    "2008": "AG61",
+    "2009": "AG75",
+    "2010": "AG85",
+    "2011": "AG97",
+    "2012": "AG107",
+    "2013": "AG118",
+    "2014": "AG118",
+    "2015": "AG118"
+   },
+   "shares_published": {
+    "2006": "2009-03-02",
+    "2007": "2010-11-08",
+    "2008": "2011-02-25",
+    "2009": "2012-05-04",
+    "2010": "2013-02-22",
+    "2011": "2014-02-21",
+    "2012": "2015-02-23",
+    "2013": "2016-02-22",
+    "2014": "2016-02-22",
+    "2015": "2016-02-22"
+   },
+   "shares_rows": {
+    "2006": "Diluted | 2,634 | 2,598 | 2,623",
+    "2007": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2008": "Diluted | 136,649,280 | 135,324,896 | 131,714,245",
+    "2009": "Diluted | 1,799,458,497 | 136,649,280 | 135,324,896",
+    "2010": "Diluted | 1,687,226,641 | 1,799,458,497 | 136,649,280",
+    "2011": "Diluted | 1,481,206,797 | 1,687,226,641 | 1,799,458,497",
+    "2012": "Diluted | 1,447,553,652 | 1,481,206,797 | 1,687,226,641",
+    "2013": "Diluted | 1,334,464,883 | 1,447,553,652 | 1,481,206,797",
+    "2014": "Diluted | 1,334,464,883 | 1,447,553,652 | 1,481,206,797",
+    "2015": "Diluted | 1,334,464,883 | 1,447,553,652 | 1,481,206,797"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": 5.63,
+   "prev_fy_op_margin_note": "FY15 income (loss) from continuing operations before income taxes $3,281M / total revenues $58,327M (AIG FY2015 10-K)",
+   "prev_fy_combined_ratio": 115.0,
+   "gi_name": "Commercial Insurance Property Casualty",
+   "prev_fy_sales_growth": -9.4,
+   "prev_fy_npe_growth": -1.2,
+   "tax_rate": 0.3228,
+   "tax_note": "FY15 income taxes $1,059M on pre-tax $3,281M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 58,327 | 64,406 | 68,874 | 71,214 | 65,150",
+    "Premiums | 36,655 | 37,254 | 37,499 | 38,189 | 39,026",
+    "Policy fees | 2,755 | 2,615 | 2,340 | 2,192 | 2,197",
+    "Net investment income | 14,053 | 16,079 | 15,810 | 20,343 | 14,755",
+    "Income (loss) from continuing operations before income taxes | 3,281 | 10,501 | 9,368 | 2,891 | (901)",
+    "Income tax expense (benefit) | 1,059 | 2,927 | 360 | (808) | (19,764)",
+    "Income from continuing operations | 1.65 | 5.24 | 6.08 | 2.04 | 9.65"
+   ],
+   "business_line": "insurance: Commercial Insurance and Consumer Insurance",
+   "kind": "DURABLE",
+   "why": "AIG is 'a leading global insurance organization serving customers in more than 100 countries and jurisdictions.' (FY2015 10-K, Note 1); 'We report the results of our operations through two reportable segments: Commercial Insurance and Consumer Insurance.' (Item 7); 'in the fourth quarter of 2015, we recorded a net charge of $3.6 billion to strengthen our Non-Life Insurance Companies' loss reserves' (Item 1A); the 10-K never calls AIG or its insurance business cyclical, so DURABLE (label only)",
+   "book_value_ps": 75.1,
+   "groups": [
+    [
+     "Premiums",
+     36.655,
+     -1.6
+    ],
+    [
+     "Policy fees",
+     2.755,
+     5.4
+    ],
+    [
+     "Net investment income",
+     14.053,
+     -12.6
+    ],
+    [
+     "Net realized capital gains",
+     0.776,
+     5.0
+    ],
+    [
+     "Other income",
+     4.088,
+     -33.2
+    ]
+   ],
+   "group_rows": [
+    "Premiums | 36,655 | 37,254 | 37,499 | 38,189 | 39,026",
+    "Policy fees | 2,755 | 2,615 | 2,340 | 2,192 | 2,197",
+    "Net investment income | 14,053 | 16,079 | 15,810 | 20,343 | 14,755",
+    "Net realized capital gains | 776 | 739 | 1,939 | 1,087 | 803",
+    "Aircraft leasing revenue | - | 1,602 | 4,420 | 4,504 | 4,508",
+    "Other income | 4,088 | 6,117 | 6,866 | 4,899 | 3,861"
+   ],
+   "groups_basis": "FY15 total revenues by line (FY15 growth)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2011-2015 from the FY2015 10-K, 2010 from the FY2014 10-K, 2009 from the FY2013 10-K, 2008 from the FY2012 10-K; 2007 from the 8-K of 2012-05-04 and 2006 from the FY2010 10-K); the company's 'after-tax operating income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY07 is kept at $22.75: the $11.5 billion unrealized market valuation loss on the super senior credit default swap portfolio is a mark on positions held, reported in both the third and the fourth quarter and inside the company's own adjusted net income of that year; FY12 is kept at $2.04: the after-tax loss of $4.0 billion on businesses sold or to be sold, mostly ILFC, is above the year's $3.4 billion of income, but the year's listed one-off items net of the $1.9 billion valuation allowance release are $3.0 billion, under it; FY13 is kept at $6.08: its listed one-off items, the $3.2 billion valuation allowance release among them, add $2.4 billion net to $9.0 billion of income; FY14 is kept at $5.24: the after-tax gain on the ILFC sale ($1.5 billion) and the losses on debt repurchases ($1.5 billion) offset each other; FY15 is kept at $1.65: its listed one-off items are $1.2 billion after tax against $2.2 billion of income; the $3.6 billion pre-tax reserve charge of the fourth quarter is prior year development, which recurs and which the company leaves inside its own operating figure",
+   "cloud_note": "the FY2015 10-K names cloud computing only in an accounting standard on software fees",
+   "theme_notes": {
+    "ECOMMERCE": "the FY2015 10-K does not mention e-commerce",
+    "STREAMING": "the FY2015 10-K does not mention streaming",
+    "ENERGY_TRANSITION": "the FY2015 10-K speaks of climate change as a risk 'with implications for the insurance industry in areas such as catastrophe risk perception, pricing and modeling assumptions.', not of stranded reserves"
+   },
+   "prev_fy_pretax_margin": 5.63,
+   "prev_fy_pretax_margin_note": "FY15 income (loss) from continuing operations before income taxes $3,281M / total revenues $58,327M (AIG FY2015 10-K)"
+  },
+  {
+   "published": "2017-02-24",
+   "sources": [
+    "AG129"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY16",
+   "eps_normalized": {
+    "2007": 22.75,
+    "2012": 2.04,
+    "2013": 6.08,
+    "2014": 5.24,
+    "2015": 1.65
+   },
+   "eps_sources": {
+    "2007": "AG75",
+    "2008": "AG85",
+    "2009": "AG97",
+    "2010": "AG107",
+    "2011": "AG118",
+    "2012": "AG129",
+    "2013": "AG129",
+    "2014": "AG129",
+    "2015": "AG129",
+    "2016": "AG129"
+   },
+   "eps_published": {
+    "2007": "2012-05-04",
+    "2008": "2013-02-22",
+    "2009": "2014-02-21",
+    "2010": "2015-02-23",
+    "2011": "2016-02-22",
+    "2012": "2017-02-24",
+    "2013": "2017-02-24",
+    "2014": "2017-02-24",
+    "2015": "2017-02-24",
+    "2016": "2017-02-24"
+   },
+   "eps_excluded": {
+    "2008": "a loss, $(725.89) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2009": "a loss, $(90.50) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2010": "$16.02 a share from continuing operations with the $13.5 billion after-tax gain on sales of businesses, mostly the AIA public offering, in it, more than the year's income without it (a loss): a year distorted by a one-off benefit",
+    "2011": "$9.65 a share from continuing operations with the $18.3 billion deferred tax valuation allowance release in it, more than all of the year's income attributable to AIG: a year distorted by a one-off benefit",
+    "2016": "a loss, $(0.70) a share from continuing operations; the company's after-tax operating figure of $0.36 also removes realized capital losses and hedging effects, which recur, so no company figure leaves out only one-offs"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2007": 81.516,
+    "2008": -11.777,
+    "2009": 76.181,
+    "2010": 78.326,
+    "2011": 65.15,
+    "2012": 71.214,
+    "2013": 68.874,
+    "2014": 64.406,
+    "2015": 58.327,
+    "2016": 52.367
+   },
+   "revenue_sources": {
+    "2007": "AG75",
+    "2008": "AG85",
+    "2009": "AG97",
+    "2010": "AG107",
+    "2011": "AG118",
+    "2012": "AG129",
+    "2013": "AG129",
+    "2014": "AG129",
+    "2015": "AG129",
+    "2016": "AG129"
+   },
+   "diluted_shares_m": {
+    "2007": 129.901035,
+    "2008": 131.714245,
+    "2009": 135.324896,
+    "2010": 136.64928,
+    "2011": 1799.458497,
+    "2012": 1687.226641,
+    "2013": 1481.206797,
+    "2014": 1447.553652,
+    "2015": 1334.464883,
+    "2016": 1091.085131
+   },
+   "shares_sources": {
+    "2007": "AG57",
+    "2008": "AG61",
+    "2009": "AG75",
+    "2010": "AG85",
+    "2011": "AG97",
+    "2012": "AG107",
+    "2013": "AG118",
+    "2014": "AG129",
+    "2015": "AG129",
+    "2016": "AG129"
+   },
+   "shares_published": {
+    "2007": "2010-11-08",
+    "2008": "2011-02-25",
+    "2009": "2012-05-04",
+    "2010": "2013-02-22",
+    "2011": "2014-02-21",
+    "2012": "2015-02-23",
+    "2013": "2016-02-22",
+    "2014": "2017-02-24",
+    "2015": "2017-02-24",
+    "2016": "2017-02-24"
+   },
+   "shares_rows": {
+    "2007": "Diluted | 135,324,896 | 131,714,245 | 129,901,035",
+    "2008": "Diluted | 136,649,280 | 135,324,896 | 131,714,245",
+    "2009": "Diluted | 1,799,458,497 | 136,649,280 | 135,324,896",
+    "2010": "Diluted | 1,687,226,641 | 1,799,458,497 | 136,649,280",
+    "2011": "Diluted | 1,481,206,797 | 1,687,226,641 | 1,799,458,497",
+    "2012": "Diluted | 1,447,553,652 | 1,481,206,797 | 1,687,226,641",
+    "2013": "Diluted | 1,334,464,883 | 1,447,553,652 | 1,481,206,797",
+    "2014": "Diluted | 1,091,085,131 | 1,334,464,883 | 1,447,553,652",
+    "2015": "Diluted | 1,091,085,131 | 1,334,464,883 | 1,447,553,652",
+    "2016": "Diluted | 1,091,085,131 | 1,334,464,883 | 1,447,553,652"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": -0.14,
+   "prev_fy_op_margin_note": "FY16 income (loss) from continuing operations before income taxes $(74)M / total revenues $52,367M (AIG FY2016 10-K)",
+   "prev_fy_combined_ratio": 133.1,
+   "gi_name": "Commercial Insurance",
+   "prev_fy_sales_growth": -10.2,
+   "prev_fy_npe_growth": -5.8,
+   "tax_rate": -2.5,
+   "tax_note": "FY16 income taxes $185M on pre-tax $(74)M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 52,367 | 58,327 | 64,406 | 68,874 | 71,214",
+    "Premiums | 34,393 | 36,655 | 37,254 | 37,499 | 38,189",
+    "Policy fees | 2,732 | 2,755 | 2,615 | 2,340 | 2,192",
+    "Net investment income | 14,065 | 14,053 | 16,079 | 15,810 | 20,343",
+    "Income (loss) from continuing operations before income taxes | (74) | 3,281 | 10,501 | 9,368 | 2,891",
+    "Income tax expense (benefit) | 185 | 1,059 | 2,927 | 360 | (808)",
+    "Income (loss) from continuing operations | (0.70) | 1.65 | 5.24 | 6.08 | 2.04"
+   ],
+   "business_line": "insurance: Commercial Insurance and Consumer Insurance",
+   "kind": "DURABLE",
+   "why": "AIG is 'a leading global insurance organization serving customers in more than 80 countries and jurisdictions.' (FY2016 10-K, Note 1); 'in the fourth quarters of 2016 and 2015, we recorded net charges of $5.6 billion and $3.6 billion, respectively, to strengthen' its loss reserves (Item 1A); the 10-K never calls AIG or its insurance business cyclical, so DURABLE (label only)",
+   "book_value_ps": 76.66,
+   "groups": [
+    [
+     "Premiums",
+     34.393,
+     -6.2
+    ],
+    [
+     "Policy fees",
+     2.732,
+     -0.8
+    ],
+    [
+     "Net investment income",
+     14.065,
+     0.1
+    ],
+    [
+     "Net realized capital gains",
+     -1.944,
+     null
+    ],
+    [
+     "Other income",
+     3.121,
+     -23.7
+    ]
+   ],
+   "group_rows": [
+    "Premiums | 34,393 | 36,655 | 37,254 | 37,499 | 38,189",
+    "Policy fees | 2,732 | 2,755 | 2,615 | 2,340 | 2,192",
+    "Net investment income | 14,065 | 14,053 | 16,079 | 15,810 | 20,343",
+    "Net realized capital gains (losses) | (1,944) | 776 | 739 | 1,939 | 1,087",
+    "Aircraft leasing revenue | - | - | 1,602 | 4,420 | 4,504",
+    "Other income | 3,121 | 4,088 | 6,117 | 6,866 | 4,899"
+   ],
+   "groups_basis": "FY16 total revenues by line (FY16 growth)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2012-2016 from the FY2016 10-K, 2011 from the FY2015 10-K, 2010 from the FY2014 10-K, 2009 from the FY2013 10-K, 2008 from the FY2012 10-K; 2007 from the 8-K of 2012-05-04); the company's 'after-tax operating income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY07 is kept at $22.75: the $11.5 billion unrealized market valuation loss on the super senior credit default swap portfolio is a mark on positions held, reported in both the third and the fourth quarter and inside the company's own adjusted net income of that year; FY12 is kept at $2.04: the after-tax loss of $4.0 billion on businesses sold or to be sold, mostly ILFC, is above the year's $3.4 billion of income, but the year's listed one-off items net of the $1.9 billion valuation allowance release are $3.0 billion, under it; FY13 is kept at $6.08: its listed one-off items, the $3.2 billion valuation allowance release among them, add $2.4 billion net to $9.0 billion of income; FY14 is kept at $5.24: the after-tax gain on the ILFC sale ($1.5 billion) and the losses on debt repurchases ($1.5 billion) offset each other; FY15 is kept at $1.65: its listed one-off items are $1.2 billion after tax against $2.2 billion of income; the $3.6 billion pre-tax reserve charge of the fourth quarter is prior year development, which recurs and which the company leaves inside its own operating figure",
+   "cloud_note": "the FY2016 10-K names cloud computing only in an accounting standard on software fees",
+   "theme_notes": {
+    "ECOMMERCE": "the FY2016 10-K does not mention e-commerce",
+    "STREAMING": "the FY2016 10-K does not mention streaming",
+    "ENERGY_TRANSITION": "the FY2016 10-K speaks of climate change as a risk 'with implications for the insurance industry in areas such as catastrophe risk perception, pricing and modeling assumptions.', not of stranded reserves"
+   },
+   "prev_fy_pretax_margin": -0.14,
+   "prev_fy_pretax_margin_note": "FY16 income (loss) from continuing operations before income taxes $(74)M / total revenues $52,367M (AIG FY2016 10-K)"
   }
  ],
  "prints": [
@@ -4547,6 +5602,1195 @@
     ]
    },
    "note": "each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q4 2013",
+   "fy": 2013,
+   "q": 4,
+   "published": "2014-02-21",
+   "source": "AG95",
+   "extra_sources": [
+    "AG97"
+   ],
+   "release": "2014-02-14",
+   "release_time": "release accepted 2014-02-13 16:04 ET, after the close: the next trading day; its 10-K, the first filing with the quarter's consolidated revenues, accepted 2014-02-20 16:11 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 17346.0,
+    "revenue_prior_m": 17169.0,
+    "revenue_prev_q_m": 14826.0,
+    "npe_m": 10078.0,
+    "npe_prior_m": 10054.0,
+    "nii_m": 4229.0,
+    "nii_prior_m": 4107.0,
+    "pretax_m": 2150.0,
+    "pretax_prior_m": -6039.0,
+    "gi_npw_m": 8028.0,
+    "gi_npw_prior_m": 7809.0,
+    "gi_npe_m": 8621.0,
+    "gi_npe_prior_m": 8613.0,
+    "cr": 103.8,
+    "cr_prior": 125.1,
+    "bvps": 68.62,
+    "bvps_prior": 66.38
+   },
+   "sales_b": 17.346,
+   "sales_pct": 1.0,
+   "seq_pct": 17.0,
+   "npe_pct": 0.2,
+   "cr": 103.8,
+   "cr_bp": -2130.0,
+   "nii_pct": 3.0,
+   "bvps_pct": 3.4,
+   "pretax_margin": 12.39,
+   "pretax_margin_bp": 4756.9,
+   "npw_pct": 2.8,
+   "gi_npe_pct": 0.1,
+   "bvps_now": 68.62,
+   "eps_q": 1.33,
+   "eps_q_prior": -2.68,
+   "op_eps_q": 1.15,
+   "op_eps_q_prior": 0.2,
+   "diluted_shares_m": 1480.654,
+   "next_print": "Q1 2014 earnings (May)",
+   "sales_note": "total revenues $17,346M vs $17,169M a year earlier (+1.0%; the 10-K: revenues and pre-tax income from its quarterly table, premiums and investment income the year less the nine months), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,078M (+0.2%), net investment income $4,229M (+3.0%); AIG Property Casualty net premiums written $8,028M (+2.8%), combined ratio 103.8 vs 125.1",
+   "eps_note": "quarter EPS from continuing operations $1.33 vs $(2.68) (diluted); the company's after-tax operating figure $1.15 vs $0.20; pre-tax income (loss) from continuing operations $2,150M vs $(6,039)M",
+   "shares_note": "1,480.7M average diluted shares in the quarter; book value per share $68.62 vs $66.38 a year earlier",
+   "gi_name": "AIG Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 8,028 | 7,809 | 3%",
+     "Net premiums earned | 8,621 | 8,613 | —",
+     "Combined ratio | 103.8 | 125.1 | (21.3)",
+     "Book value per common share (b) | 68.62 | 66.38 | 3.4",
+     "After-tax operating income attributable to AIG per diluted share | 1.15 | 0.20 | 475.0% | 4.56 | 3.93 | 16.0"
+    ],
+    "statement": [
+     "Total revenues | 16,962 | 18,649 | 18,426 | 17,338 | 15,944 | 17,865 | 17,346 | 17,169",
+     "Income (loss) from continuing operations before income taxes | 2,875 | 4,584 | 3,165 | 1,751 | 1,178 | 2,595 | 2,150 | (6,039)",
+     "Income (loss) from continuing operations | 1.44 | 1.70 | 1.83 | 1.33 | 1.47 | 1.13 | 1.33 | (2.68)",
+     "Diluted | 1,476,678,931 | 1,876,002,775 | 1,482,246,618 | 1,756,714,475 | 1,485,322,858 | 1,642,502,251 | 1,480,654,482 | 1,476,457,586",
+     "Premiums | 9,352 | 9,512 | 27,924 | 28,611",
+     "Policy fees | 645 | 580 | 1,883 | 1,731",
+     "Net investment income | 3,573 | 4,650 | 11,581 | 16,236"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2014-02-13 prints no consolidated revenues, so the quarter counts from its 10-K; this report has the aircraft lessor back in continuing operations, the nine months and the quarter before were printed without it"
+  },
+  {
+   "quarter": "Q1 2014",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-05-06",
+   "source": "AG99",
+   "extra_sources": [
+    "AG98"
+   ],
+   "release": "2014-05-06",
+   "release_time": "accepted 2014-05-05 16:10 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 16112.0,
+    "revenue_prior_m": 16962.0,
+    "revenue_prev_q_m": 17346.0,
+    "npe_m": 9730.0,
+    "npe_prior_m": 9987.0,
+    "nii_m": 4196.0,
+    "nii_prior_m": 4164.0,
+    "pretax_m": 2273.0,
+    "pretax_prior_m": 2875.0,
+    "gi_npw_m": 8334.0,
+    "gi_npw_prior_m": 8437.0,
+    "gi_npe_m": 8230.0,
+    "gi_npe_prior_m": 8558.0,
+    "cr": 101.2,
+    "cr_prior": 97.3,
+    "bvps": 71.77,
+    "bvps_prior": 67.41
+   },
+   "sales_b": 16.112,
+   "sales_pct": -5.0,
+   "seq_pct": -7.1,
+   "npe_pct": -2.6,
+   "cr": 101.2,
+   "cr_bp": 390.0,
+   "nii_pct": 0.8,
+   "bvps_pct": 6.5,
+   "pretax_margin": 14.11,
+   "pretax_margin_bp": -284.2,
+   "npw_pct": -1.2,
+   "gi_npe_pct": -3.8,
+   "bvps_now": 71.77,
+   "eps_q": 1.12,
+   "eps_q_prior": 1.44,
+   "op_eps_q": 1.21,
+   "op_eps_q_prior": 1.34,
+   "diluted_shares_m": 1472.511,
+   "next_print": "Q2 2014 earnings (August)",
+   "sales_note": "total revenues $16,112M vs $16,962M a year earlier (-5.0%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $9,730M (-2.6%), net investment income $4,196M (+0.8%); AIG Property Casualty net premiums written $8,334M (-1.2%), combined ratio 101.2 vs 97.3",
+   "eps_note": "quarter EPS from continuing operations $1.12 vs $1.44 (diluted); the company's after-tax operating figure $1.21 vs $1.34; pre-tax income (loss) from continuing operations $2,273M vs $2,875M",
+   "shares_note": "1,472.5M average diluted shares in the quarter; book value per share $71.77 vs $67.41 a year earlier",
+   "gi_name": "AIG Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 8,334 | 8,437 | (1 | )%",
+     "Net premiums earned | 8,230 | 8,558 | (4)",
+     "Combined ratio | 101.2 | 97.3 | 3.9",
+     "Book value per common share (a) | 71.77 | 67.41 | 6.5",
+     "After-tax operating income attributable to AIG per diluted share | 1.21 | 1.34 | (9.7)"
+    ],
+    "statement": [
+     "Premiums | 9,038 | 9,372",
+     "Policy fees | 692 | 615",
+     "Net investment income | 4,196 | 4,164",
+     "Total revenues | 16,112 | 16,962",
+     "Income from continuing operations before income tax expense | 2,273 | 2,875",
+     "Income from continuing operations | 1.12 | 1.44",
+     "Diluted | 1,472,510,813 | 1,476,678,931"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q2 2014",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-08-05",
+   "source": "AG103",
+   "extra_sources": [
+    "AG102"
+   ],
+   "release": "2014-08-05",
+   "release_time": "accepted 2014-08-04 16:10 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 16105.0,
+    "revenue_prior_m": 18426.0,
+    "revenue_prev_q_m": 16112.0,
+    "npe_m": 10159.0,
+    "npe_prior_m": 9823.0,
+    "nii_m": 3884.0,
+    "nii_prior_m": 3844.0,
+    "pretax_m": 4480.0,
+    "pretax_prior_m": 3165.0,
+    "gi_npw_m": 9213.0,
+    "gi_npw_prior_m": 9263.0,
+    "gi_npe_m": 8531.0,
+    "gi_npe_prior_m": 8347.0,
+    "cr": 98.8,
+    "cr_prior": 102.6,
+    "bvps": 75.71,
+    "bvps_prior": 66.02
+   },
+   "sales_b": 16.105,
+   "sales_pct": -12.6,
+   "seq_pct": -0.0,
+   "npe_pct": 3.4,
+   "cr": 98.8,
+   "cr_bp": -380.0,
+   "nii_pct": 1.0,
+   "bvps_pct": 14.7,
+   "pretax_margin": 27.82,
+   "pretax_margin_bp": 1064.1,
+   "npw_pct": -0.5,
+   "gi_npe_pct": 2.2,
+   "bvps_now": 75.71,
+   "eps_q": 2.08,
+   "eps_q_prior": 1.83,
+   "op_eps_q": 1.25,
+   "op_eps_q_prior": 1.12,
+   "diluted_shares_m": 1464.676,
+   "next_print": "Q3 2014 earnings (early November)",
+   "sales_note": "total revenues $16,105M vs $18,426M a year earlier (-12.6%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,159M (+3.4%), net investment income $3,884M (+1.0%); AIG Property Casualty net premiums written $9,213M (-0.5%), combined ratio 98.8 vs 102.6",
+   "eps_note": "quarter EPS from continuing operations $2.08 vs $1.83 (diluted); the company's after-tax operating figure $1.25 vs $1.12; pre-tax income (loss) from continuing operations $4,480M vs $3,165M",
+   "shares_note": "1,464.7M average diluted shares in the quarter; book value per share $75.71 vs $66.02 a year earlier",
+   "gi_name": "AIG Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 9,213 | 9,263 | (1 | )%",
+     "Net premiums earned | 8,531 | 8,347 | 2",
+     "Combined ratio | 98.8 | 102.6 | (3.8)",
+     "Book value per common share (a) | 75.71 | 66.02 | 14.7",
+     "After-tax operating income attributable to AIG per diluted share | 1.25 | 1.12 | 11.6% | 2.46 | 2.46 | —"
+    ],
+    "statement": [
+     "Premiums | 9,458 | 9,200 | 18,496 | 18,572",
+     "Policy fees | 701 | 623 | 1,393 | 1,238",
+     "Net investment income | 3,884 | 3,844 | 8,080 | 8,008",
+     "Total revenues | 16,105 | 18,426 | 32,217 | 35,388",
+     "Income from continuing operations before income tax expense | 4,480 | 3,165 | 6,753 | 6,040",
+     "Income from continuing operations | 2.08 | 1.83 | 3.20 | 3.27",
+     "Diluted | 1,464,676,330 | 1,482,246,618 | 1,468,364,283 | 1,479,462,612"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the aircraft lessor's revenues end with its sale on May 14, 2014"
+  },
+  {
+   "quarter": "Q3 2014",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-11-04",
+   "source": "AG105",
+   "extra_sources": [
+    "AG104"
+   ],
+   "release": "2014-11-04",
+   "release_time": "accepted 2014-11-03 16:14 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 16654.0,
+    "revenue_prior_m": 15944.0,
+    "revenue_prev_q_m": 16105.0,
+    "npe_m": 10196.0,
+    "npe_prior_m": 9997.0,
+    "nii_m": 4028.0,
+    "nii_prior_m": 3573.0,
+    "pretax_m": 3019.0,
+    "pretax_prior_m": 1178.0,
+    "gi_npw_m": 8953.0,
+    "gi_npw_prior_m": 8660.0,
+    "gi_npe_m": 8630.0,
+    "gi_npe_prior_m": 8427.0,
+    "cr": 102.0,
+    "cr_prior": 101.6,
+    "bvps": 77.35,
+    "bvps_prior": 67.1
+   },
+   "sales_b": 16.654,
+   "sales_pct": 4.5,
+   "seq_pct": 3.4,
+   "npe_pct": 2.0,
+   "cr": 102.0,
+   "cr_bp": 40.0,
+   "nii_pct": 12.7,
+   "bvps_pct": 15.3,
+   "pretax_margin": 18.13,
+   "pretax_margin_bp": 1073.9,
+   "npw_pct": 3.4,
+   "gi_npe_pct": 2.4,
+   "bvps_now": 77.35,
+   "eps_q": 1.52,
+   "eps_q_prior": 1.47,
+   "op_eps_q": 1.21,
+   "op_eps_q_prior": 0.96,
+   "diluted_shares_m": 1442.068,
+   "next_print": "Q4 2014 earnings (February)",
+   "sales_note": "total revenues $16,654M vs $15,944M a year earlier (+4.5%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,196M (+2.0%), net investment income $4,028M (+12.7%); AIG Property Casualty net premiums written $8,953M (+3.4%), combined ratio 102.0 vs 101.6",
+   "eps_note": "quarter EPS from continuing operations $1.52 vs $1.47 (diluted); the company's after-tax operating figure $1.21 vs $0.96; pre-tax income (loss) from continuing operations $3,019M vs $1,178M",
+   "shares_note": "1,442.1M average diluted shares in the quarter; book value per share $77.35 vs $67.10 a year earlier",
+   "gi_name": "AIG Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 8,953 | 8,660 | 3%",
+     "Net premiums earned | 8,630 | 8,427 | 2",
+     "Combined ratio | 102.0 | 101.6 | 0.4",
+     "Book value per common share (a) | 77.35 | 67.10 | 15.3",
+     "After-tax operating income attributable to AIG per diluted share | 1.21 | 0.96 | 26.0% | 3.67 | 3.41 | 7.6"
+    ],
+    "statement": [
+     "Premiums | 9,453 | 9,352 | 27,949 | 27,924",
+     "Policy fees | 743 | 645 | 2,136 | 1,883",
+     "Net investment income | 4,028 | 3,573 | 12,108 | 11,581",
+     "Total revenues | 16,654 | 15,944 | 48,871 | 51,332",
+     "Income from continuing operations before income tax expense | 3,019 | 1,178 | 9,772 | 7,218",
+     "Income from continuing operations | 1.52 | 1.47 | 4.72 | 4.75",
+     "Diluted | 1,442,067,842 | 1,485,322,858 | 1,459,483,233 | 1,481,410,873"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q4 2014",
+   "fy": 2014,
+   "q": 4,
+   "published": "2015-02-23",
+   "source": "AG106",
+   "extra_sources": [
+    "AG107"
+   ],
+   "release": "2015-02-13",
+   "release_time": "release accepted 2015-02-12 16:12 ET, after the close: the next trading day; its 10-K, the first filing with the quarter's consolidated revenues, accepted 2015-02-20 17:07 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 15410.0,
+    "revenue_prior_m": 17400.0,
+    "revenue_prev_q_m": 16654.0,
+    "npe_m": 9784.0,
+    "npe_prior_m": 10032.0,
+    "nii_m": 3971.0,
+    "nii_prior_m": 4229.0,
+    "pretax_m": 729.0,
+    "pretax_prior_m": 2150.0,
+    "gi_npw_m": 4692.0,
+    "gi_npw_prior_m": 4851.0,
+    "gi_npe_m": 5207.0,
+    "gi_npe_prior_m": 5305.0,
+    "cr": 103.4,
+    "cr_prior": 108.7,
+    "bvps": 77.69,
+    "bvps_prior": 68.62
+   },
+   "sales_b": 15.41,
+   "sales_pct": -11.4,
+   "seq_pct": -7.5,
+   "npe_pct": -2.5,
+   "cr": 103.4,
+   "cr_bp": -530.0,
+   "nii_pct": -6.1,
+   "bvps_pct": 13.2,
+   "pretax_margin": 4.73,
+   "pretax_margin_bp": -762.6,
+   "npw_pct": -3.3,
+   "gi_npe_pct": -1.8,
+   "bvps_now": 77.69,
+   "eps_q": 0.49,
+   "eps_q_prior": 1.33,
+   "op_eps_q": 0.97,
+   "op_eps_q_prior": 1.13,
+   "diluted_shares_m": 1412.162,
+   "next_print": "Q1 2015 earnings (May)",
+   "sales_note": "total revenues $15,410M vs $17,400M a year earlier (-11.4%; the 10-K: revenues and pre-tax income from its quarterly table, premiums and investment income the year less the nine months), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $9,784M (-2.5%), net investment income $3,971M (-6.1%); Commercial Insurance Property Casualty net premiums written $4,692M (-3.3%), combined ratio 103.4 vs 108.7",
+   "eps_note": "quarter EPS from continuing operations $0.49 vs $1.33 (diluted); the company's after-tax operating figure $0.97 vs $1.13; pre-tax income (loss) from continuing operations $729M vs $2,150M",
+   "shares_note": "1,412.2M average diluted shares in the quarter; book value per share $77.69 vs $68.62 a year earlier",
+   "gi_name": "Commercial Insurance Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 4,692 | 4,851 | (3 | )%",
+     "Net premiums earned | 5,207 | 5,305 | (2)",
+     "Combined ratio | 103.4 | 108.7 | (5.3 | ) pts",
+     "Book value per common share (d) | 77.69 | 68.62 | 13.2",
+     "After-tax operating income attributable to AIG per diluted share | 0.97 | 1.13 | (14.2 | )% | 4.58 | 4.49 | 2.0"
+    ],
+    "statement": [
+     "Total revenues | 16,163 | 17,008 | 16,136 | 18,485 | 16,697 | 15,981 | 15,410 | 17,400",
+     "operations before income taxes | 2,273 | 2,875 | 4,480 | 3,165 | 3,019 | 1,178 | 729 | 2,150",
+     "operations | 1.12 | 1.44 | 2.08 | 1.83 | 1.52 | 1.47 | 0.49 | 1.33",
+     "Diluted | 1,472,510,813 | 1,476,678,931 | 1,464,676,330 | 1,482,246,618 | 1,442,067,842 | 1,485,322,858 | 1,412,162,456 | 1,480,654,482",
+     "Premiums | 9,453 | 9,352 | 27,949 | 27,924",
+     "Policy fees | 743 | 645 | 2,136 | 1,883",
+     "Net investment income | 4,028 | 3,573 | 12,108 | 11,581"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2015-02-12 prints no consolidated revenues, so the quarter counts from its 10-K; the combined ratio is that of the Commercial Insurance segment's property casualty business from this report on, because the former property and casualty total is no longer published"
+  },
+  {
+   "quarter": "Q1 2015",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-05-05",
+   "source": "AG108",
+   "extra_sources": [
+    "AG109"
+   ],
+   "release": "2015-05-01",
+   "release_time": "release accepted 2015-04-30 16:13 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2015-05-04 16:02 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 15975.0,
+    "revenue_prior_m": 16163.0,
+    "revenue_prev_q_m": 15410.0,
+    "npe_m": 9499.0,
+    "npe_prior_m": 9706.0,
+    "nii_m": 3838.0,
+    "nii_prior_m": 4196.0,
+    "pretax_m": 3776.0,
+    "pretax_prior_m": 2273.0,
+    "gi_npw_m": 5047.0,
+    "gi_npw_prior_m": 5006.0,
+    "gi_npe_m": 4931.0,
+    "gi_npe_prior_m": 5052.0,
+    "cr": 97.1,
+    "cr_prior": 98.9,
+    "bvps": 80.16,
+    "bvps_prior": 71.77
+   },
+   "sales_b": 15.975,
+   "sales_pct": -1.2,
+   "seq_pct": 3.7,
+   "npe_pct": -2.1,
+   "cr": 97.1,
+   "cr_bp": -180.0,
+   "nii_pct": -8.5,
+   "bvps_pct": 11.7,
+   "pretax_margin": 23.64,
+   "pretax_margin_bp": 957.4,
+   "npw_pct": 0.8,
+   "gi_npe_pct": -2.4,
+   "bvps_now": 80.16,
+   "eps_q": 1.78,
+   "eps_q_prior": 1.12,
+   "op_eps_q": 1.22,
+   "op_eps_q_prior": 1.18,
+   "diluted_shares_m": 1386.264,
+   "next_print": "Q2 2015 earnings (August)",
+   "sales_note": "total revenues $15,975M vs $16,163M a year earlier (-1.2%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $9,499M (-2.1%), net investment income $3,838M (-8.5%); Commercial Insurance Property Casualty net premiums written $5,047M (+0.8%), combined ratio 97.1 vs 98.9",
+   "eps_note": "quarter EPS from continuing operations $1.78 vs $1.12 (diluted); the company's after-tax operating figure $1.22 vs $1.18; pre-tax income (loss) from continuing operations $3,776M vs $2,273M",
+   "shares_note": "1,386.3M average diluted shares in the quarter; book value per share $80.16 vs $71.77 a year earlier",
+   "gi_name": "Commercial Insurance Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 5,047 | 5,006 | 1%",
+     "Net premiums earned | 4,931 | 5,052 | (2)",
+     "Combined ratio | 97.1 | 98.9 | (1.8)",
+     "Book value per common share (d) | 80.16 | 71.77 | 11.7",
+     "After-tax operating income attributable to AIG per diluted share | 1.22 | 1.18 | 3.4"
+    ],
+    "statement": [
+     "Premiums | 8,822 | 9,075",
+     "Policy fees | 677 | 631",
+     "Net investment income | 3,838 | 4,196",
+     "Total revenues | 15,975 | 16,163",
+     "Income from continuing operations before income tax expense | 3,776 | 2,273",
+     "Income from continuing operations | 1.78 | 1.12",
+     "Diluted | 1,386,263,549 | 1,472,510,813"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2015-04-30 prints no consolidated revenues, so the quarter counts from its 10-Q"
+  },
+  {
+   "quarter": "Q2 2015",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-08-04",
+   "source": "AG112",
+   "extra_sources": [
+    "AG111"
+   ],
+   "release": "2015-08-04",
+   "release_time": "accepted 2015-08-03 16:17 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 15699.0,
+    "revenue_prior_m": 16136.0,
+    "revenue_prev_q_m": 15975.0,
+    "npe_m": 10233.0,
+    "npe_prior_m": 10125.0,
+    "nii_m": 3826.0,
+    "nii_prior_m": 3884.0,
+    "pretax_m": 2552.0,
+    "pretax_prior_m": 4480.0,
+    "gi_npw_m": 5583.0,
+    "gi_npw_prior_m": 5813.0,
+    "gi_npe_m": 5102.0,
+    "gi_npe_prior_m": 5269.0,
+    "cr": 98.8,
+    "cr_prior": 96.5,
+    "bvps": 79.74,
+    "bvps_prior": 75.71
+   },
+   "sales_b": 15.699,
+   "sales_pct": -2.7,
+   "seq_pct": -1.7,
+   "npe_pct": 1.1,
+   "cr": 98.8,
+   "cr_bp": 230.0,
+   "nii_pct": -1.5,
+   "bvps_pct": 5.3,
+   "pretax_margin": 16.26,
+   "pretax_margin_bp": -1150.8,
+   "npw_pct": -4.0,
+   "gi_npe_pct": -3.2,
+   "bvps_now": 79.74,
+   "eps_q": 1.31,
+   "eps_q_prior": 2.08,
+   "op_eps_q": 1.39,
+   "op_eps_q_prior": 1.23,
+   "diluted_shares_m": 1365.39,
+   "next_print": "Q3 2015 earnings (early November)",
+   "sales_note": "total revenues $15,699M vs $16,136M a year earlier (-2.7%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,233M (+1.1%), net investment income $3,826M (-1.5%); Commercial Insurance Property Casualty net premiums written $5,583M (-4.0%), combined ratio 98.8 vs 96.5",
+   "eps_note": "quarter EPS from continuing operations $1.31 vs $2.08 (diluted); the company's after-tax operating figure $1.39 vs $1.23; pre-tax income (loss) from continuing operations $2,552M vs $4,480M",
+   "shares_note": "1,365.4M average diluted shares in the quarter; book value per share $79.74 vs $75.71 a year earlier",
+   "gi_name": "Commercial Insurance Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 5,583 | 5,813 | (4 | )%",
+     "Net premiums earned | 5,102 | 5,269 | (3)",
+     "Combined ratio | 98.8 | 96.5 | 2.3",
+     "Book value per common share (d) | 79.74 | 75.71 | 5.3",
+     "After-tax operating income attributable to AIG per diluted share | 1.39 | 1.23 | 13.0% | 2.60 | 2.41 | 7.9"
+    ],
+    "statement": [
+     "Premiums | 9,545 | 9,485 | 18,367 | 18,560",
+     "Policy fees | 688 | 640 | 1,365 | 1,271",
+     "Net investment income | 3,826 | 3,884 | 7,664 | 8,080",
+     "Total revenues | 15,699 | 16,136 | 31,674 | 32,299",
+     "Income from continuing operations before income tax expense | 2,552 | 4,480 | 6,328 | 6,753",
+     "Income from continuing operations | 1.31 | 2.08 | 3.09 | 3.20",
+     "Diluted | 1,365,390,431 | 1,464,676,330 | 1,376,325,971 | 1,468,364,283"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q3 2015",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-11-03",
+   "source": "AG114",
+   "extra_sources": [
+    "AG113"
+   ],
+   "release": "2015-11-03",
+   "release_time": "accepted 2015-11-02 16:24 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 12822.0,
+    "revenue_prior_m": 16697.0,
+    "revenue_prev_q_m": 15699.0,
+    "npe_m": 9563.0,
+    "npe_prior_m": 10163.0,
+    "nii_m": 3206.0,
+    "nii_prior_m": 4028.0,
+    "pretax_m": -115.0,
+    "pretax_prior_m": 3019.0,
+    "gi_npw_m": 5202.0,
+    "gi_npw_prior_m": 5509.0,
+    "gi_npe_m": 5005.0,
+    "gi_npe_prior_m": 5357.0,
+    "cr": 102.7,
+    "cr_prior": 102.1,
+    "bvps": 79.4,
+    "bvps_prior": 77.35
+   },
+   "sales_b": 12.822,
+   "sales_pct": -23.2,
+   "seq_pct": -18.3,
+   "npe_pct": -5.9,
+   "cr": 102.7,
+   "cr_bp": 60.0,
+   "nii_pct": -20.4,
+   "bvps_pct": 2.7,
+   "pretax_margin": -0.9,
+   "pretax_margin_bp": -1897.8,
+   "npw_pct": -5.6,
+   "gi_npe_pct": -6.6,
+   "bvps_now": 79.4,
+   "eps_q": -0.17,
+   "eps_q_prior": 1.52,
+   "op_eps_q": 0.52,
+   "op_eps_q_prior": 1.19,
+   "diluted_shares_m": 1279.073,
+   "next_print": "Q4 2015 earnings (February)",
+   "sales_note": "total revenues $12,822M vs $16,697M a year earlier (-23.2%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $9,563M (-5.9%), net investment income $3,206M (-20.4%); Commercial Insurance Property Casualty net premiums written $5,202M (-5.6%), combined ratio 102.7 vs 102.1",
+   "eps_note": "quarter EPS from continuing operations $(0.17) vs $1.52 (diluted); the company's after-tax operating figure $0.52 vs $1.19; pre-tax income (loss) from continuing operations $(115)M vs $3,019M",
+   "shares_note": "1,279.1M average diluted shares in the quarter; book value per share $79.40 vs $77.35 a year earlier",
+   "gi_name": "Commercial Insurance Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 5,202 | 5,509 | (6 | )%",
+     "Net premiums earned | 5,005 | 5,357 | (7)",
+     "Combined ratio | 102.7 | 102.1 | 0.6",
+     "Book value per common share (f) | 79.40 | 77.35 | 2.7",
+     "After-tax operating income attributable to AIG per diluted share (a) | 0.52 | 1.19 | (56.3 | )% | 3.15 | 3.60 | (12.5)"
+    ],
+    "statement": [
+     "Premiums | 8,862 | 9,486 | 27,229 | 28,046",
+     "Policy fees | 701 | 677 | 2,066 | 1,948",
+     "Net investment income | 3,206 | 4,028 | 10,870 | 12,108",
+     "Total revenues | 12,822 | 16,697 | 44,496 | 48,996",
+     "Income (loss) from continuing operations before income tax expense | (115) | 3,019 | 6,213 | 9,772",
+     "Income (loss) from continuing operations | (0.17) | 1.52 | 2.97 | 4.72",
+     "Diluted | 1,279,072,748 | 1,442,067,842 | 1,357,108,784 | 1,459,483,233"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q4 2015",
+   "fy": 2015,
+   "q": 4,
+   "published": "2016-02-22",
+   "source": "AG117",
+   "extra_sources": [
+    "AG118"
+   ],
+   "release": "2016-02-12",
+   "release_time": "release accepted 2016-02-11 16:24 ET, after the close: the next trading day; its 10-K, the first filing with the quarter's consolidated revenues, accepted 2016-02-19 17:15 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 13831.0,
+    "revenue_prior_m": 15410.0,
+    "revenue_prev_q_m": 12822.0,
+    "npe_m": 10115.0,
+    "npe_prior_m": 9875.0,
+    "nii_m": 3183.0,
+    "nii_prior_m": 3971.0,
+    "pretax_m": -2932.0,
+    "pretax_prior_m": 729.0,
+    "gi_npw_m": 4604.0,
+    "gi_npw_prior_m": 4692.0,
+    "gi_npe_m": 4991.0,
+    "gi_npe_prior_m": 5207.0,
+    "cr": 161.5,
+    "cr_prior": 103.4,
+    "bvps": 75.1,
+    "bvps_prior": 77.69
+   },
+   "sales_b": 13.831,
+   "sales_pct": -10.2,
+   "seq_pct": 7.9,
+   "npe_pct": 2.4,
+   "cr": 161.5,
+   "cr_bp": 5810.0,
+   "nii_pct": -19.8,
+   "bvps_pct": -3.3,
+   "pretax_margin": -21.2,
+   "pretax_margin_bp": -2592.9,
+   "npw_pct": -1.9,
+   "gi_npe_pct": -4.1,
+   "bvps_now": 75.1,
+   "eps_q": -1.5,
+   "eps_q_prior": 0.49,
+   "op_eps_q": -1.1,
+   "op_eps_q_prior": 0.97,
+   "diluted_shares_m": 1226.881,
+   "next_print": "Q1 2016 earnings (May)",
+   "sales_note": "total revenues $13,831M vs $15,410M a year earlier (-10.2%; the 10-K: revenues and pre-tax income from its quarterly table, premiums and investment income the year less the nine months), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $10,115M (+2.4%), net investment income $3,183M (-19.8%); Commercial Insurance Property Casualty net premiums written $4,604M (-1.9%), combined ratio 161.5 vs 103.4",
+   "eps_note": "quarter EPS from continuing operations $(1.50) vs $0.49 (diluted); the company's after-tax operating figure $(1.10) vs $0.97; pre-tax income (loss) from continuing operations $(2,932)M vs $729M",
+   "shares_note": "1,226.9M average diluted shares in the quarter; book value per share $75.10 vs $77.69 a year earlier",
+   "gi_name": "Commercial Insurance Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 4,604 | 4,692 | (2 | )%",
+     "Net premiums earned | 4,991 | 5,207 | (4)",
+     "Combined ratio | 161.5 | 103.4 | 58.1",
+     "Book value per common share (f) | 75.10 | 77.69 | (3.3)",
+     "After-tax operating income attributable to AIG per diluted share (a) | (1.10) | 0.97 | NM% | 2.19 | 4.58 | (52.2)"
+    ],
+    "statement": [
+     "Total revenues | 15,975 | 16,163 | 15,699 | 16,136 | 12,822 | 16,697 | 13,831 | 15,410",
+     "operations before income taxes* | 3,776 | 2,273 | 2,552 | 4,480 | (115) | 3,019 | (2,932) | 729",
+     "operations | 1.78 | 1.12 | 1.31 | 2.08 | (0.17) | 1.52 | (1.50) | 0.49",
+     "Diluted | 1,386,263,549 | 1,472,510,813 | 1,365,390,431 | 1,464,676,330 | 1,279,072,748 | 1,442,067,842 | 1,226,880,632 | 1,412,162,456",
+     "Premiums | 8,862 | 9,486 | 27,229 | 28,046",
+     "Policy fees | 701 | 677 | 2,066 | 1,948",
+     "Net investment income | 3,206 | 4,028 | 10,870 | 12,108"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2016-02-11 prints no consolidated revenues, so the quarter counts from its 10-K"
+  },
+  {
+   "quarter": "Q1 2016",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-05-03",
+   "source": "AG120",
+   "extra_sources": [
+    "AG119"
+   ],
+   "release": "2016-05-03",
+   "release_time": "accepted 2016-05-02 16:21 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 11779.0,
+    "revenue_prior_m": 15975.0,
+    "revenue_prev_q_m": 13831.0,
+    "npe_m": 9493.0,
+    "npe_prior_m": 9499.0,
+    "nii_m": 3013.0,
+    "nii_prior_m": 3838.0,
+    "pretax_m": -214.0,
+    "pretax_prior_m": 3776.0,
+    "gi_npw_m": 4307.0,
+    "gi_npw_prior_m": 5047.0,
+    "gi_npe_m": 4701.0,
+    "gi_npe_prior_m": 4931.0,
+    "cr": 96.9,
+    "cr_prior": 97.1,
+    "bvps": 78.28,
+    "bvps_prior": 80.16
+   },
+   "sales_b": 11.779,
+   "sales_pct": -26.3,
+   "seq_pct": -14.8,
+   "npe_pct": -0.1,
+   "cr": 96.9,
+   "cr_bp": -20.0,
+   "nii_pct": -21.5,
+   "bvps_pct": -2.3,
+   "pretax_margin": -1.82,
+   "pretax_margin_bp": -2545.4,
+   "npw_pct": -14.7,
+   "gi_npe_pct": -4.7,
+   "bvps_now": 78.28,
+   "eps_q": -0.12,
+   "eps_q_prior": 1.78,
+   "op_eps_q": 0.65,
+   "op_eps_q_prior": 1.22,
+   "diluted_shares_m": 1156.548,
+   "next_print": "Q2 2016 earnings (August)",
+   "sales_note": "total revenues $11,779M vs $15,975M a year earlier (-26.3%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $9,493M (-0.1%), net investment income $3,013M (-21.5%); Commercial Insurance Property Casualty net premiums written $4,307M (-14.7%), combined ratio 96.9 vs 97.1",
+   "eps_note": "quarter EPS from continuing operations $(0.12) vs $1.78 (diluted); the company's after-tax operating figure $0.65 vs $1.22; pre-tax income (loss) from continuing operations $(214)M vs $3,776M",
+   "shares_note": "1,156.5M average diluted shares in the quarter; book value per share $78.28 vs $80.16 a year earlier",
+   "gi_name": "Commercial Insurance Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 4,307 | 5,047 | (15 | )%",
+     "Net premiums earned | 4,701 | 4,931 | (5)",
+     "Combined ratio | 96.9 | 97.1 | (0.2)",
+     "Book value per common share (f) | 78.28 | 80.16 | (2.3)",
+     "After-tax operating income attributable to AIG per diluted share (a) | 0.65 | 1.22 | (46.7)"
+    ],
+    "statement": [
+     "Premiums | 8,806 | 8,822",
+     "Policy fees | 687 | 677",
+     "Net investment income | 3,013 | 3,838",
+     "Total revenues | 11,779 | 15,975",
+     "Income (loss) from continuing operations before income tax expense (benefit) | (214) | 3,776",
+     "Income (loss) from continuing operations | (0.12) | 1.78",
+     "Diluted | 1,156,548,459 | 1,386,263,549"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it"
+  },
+  {
+   "quarter": "Q2 2016",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-08-03",
+   "source": "AG121",
+   "extra_sources": [
+    "AG122"
+   ],
+   "release": "2016-08-03",
+   "release_time": "accepted 2016-08-02 16:22 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 14724.0,
+    "revenue_prior_m": 15699.0,
+    "revenue_prev_q_m": 11779.0,
+    "npe_m": 9447.0,
+    "npe_prior_m": 10233.0,
+    "nii_m": 3683.0,
+    "nii_prior_m": 3826.0,
+    "pretax_m": 2858.0,
+    "pretax_prior_m": 2552.0,
+    "gi_npw_m": 4424.0,
+    "gi_npw_prior_m": 5583.0,
+    "gi_npe_m": 4649.0,
+    "gi_npe_prior_m": 5102.0,
+    "cr": 102.1,
+    "cr_prior": 98.8,
+    "bvps": 83.08,
+    "bvps_prior": 79.74
+   },
+   "sales_b": 14.724,
+   "sales_pct": -6.2,
+   "seq_pct": 25.0,
+   "npe_pct": -7.7,
+   "cr": 102.1,
+   "cr_bp": 330.0,
+   "nii_pct": -3.7,
+   "bvps_pct": 4.2,
+   "pretax_margin": 19.41,
+   "pretax_margin_bp": 315.5,
+   "npw_pct": -20.8,
+   "gi_npe_pct": -8.9,
+   "bvps_now": 83.08,
+   "eps_q": 1.69,
+   "eps_q_prior": 1.31,
+   "op_eps_q": 0.98,
+   "op_eps_q_prior": 1.39,
+   "diluted_shares_m": 1140.046,
+   "next_print": "Q3 2016 earnings (early November)",
+   "sales_note": "total revenues $14,724M vs $15,699M a year earlier (-6.2%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $9,447M (-7.7%), net investment income $3,683M (-3.7%); Commercial Insurance Property Casualty net premiums written $4,424M (-20.8%), combined ratio 102.1 vs 98.8",
+   "eps_note": "quarter EPS from continuing operations $1.69 vs $1.31 (diluted); the company's after-tax operating figure $0.98 vs $1.39; pre-tax income (loss) from continuing operations $2,858M vs $2,552M",
+   "shares_note": "1,140.0M average diluted shares in the quarter; book value per share $83.08 vs $79.74 a year earlier",
+   "gi_name": "Commercial Insurance Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 4,424 | 5,583 | (21 | )%",
+     "Net premiums earned | 4,649 | 5,102 | (9)",
+     "Combined ratio | 102.1 | 98.8 | 3.3",
+     "Book value per common share | 83.08 | 78.28 | 6% | 75.10 | 11%",
+     "After-tax operating income attributable to AIG per diluted share | 0.98 | 1.39 | (29.5 | )% | 1.62 | 2.60 | (37.7 | )%"
+    ],
+    "statement": [
+     "Premiums | 8,751 | 9,545 | 17,557 | 18,367",
+     "Policy fees | 696 | 688 | 1,383 | 1,365",
+     "Net investment income | 3,683 | 3,826 | 6,696 | 7,664",
+     "Total revenues | 14,724 | 15,699 | 26,503 | 31,674",
+     "Income from continuing operations before income tax expense | 2,858 | 2,552 | 2,644 | 6,328",
+     "Income from continuing operations | 1.69 | 1.31 | 1.54 | 3.09",
+     "Diluted | 1,140,045,973 | 1,365,390,431 | 1,163,089,748 | 1,376,325,971"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release compares book value per share with the quarter before; the year-ago figure is the one the Q2 2015 release gave"
+  },
+  {
+   "quarter": "Q3 2016",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-11-04",
+   "source": "AG124",
+   "extra_sources": [
+    "AG125"
+   ],
+   "release": "2016-11-03",
+   "release_time": "release accepted 2016-11-02 16:23 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2016-11-03 16:37 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 12854.0,
+    "revenue_prior_m": 12822.0,
+    "revenue_prev_q_m": 14724.0,
+    "npe_m": 9227.0,
+    "npe_prior_m": 9563.0,
+    "nii_m": 3783.0,
+    "nii_prior_m": 3206.0,
+    "pretax_m": 737.0,
+    "pretax_prior_m": -115.0,
+    "gi_npw_m": 4357.0,
+    "gi_npw_prior_m": 5275.0,
+    "gi_npe_m": 4495.0,
+    "gi_npe_prior_m": 5040.0,
+    "cr": 105.3,
+    "cr_prior": 102.3,
+    "bvps": 85.02,
+    "bvps_prior": 79.4
+   },
+   "sales_b": 12.854,
+   "sales_pct": 0.2,
+   "seq_pct": -12.7,
+   "npe_pct": -3.5,
+   "cr": 105.3,
+   "cr_bp": 300.0,
+   "nii_pct": 18.0,
+   "bvps_pct": 7.1,
+   "pretax_margin": 5.73,
+   "pretax_margin_bp": 663.1,
+   "npw_pct": -17.4,
+   "gi_npe_pct": -10.8,
+   "bvps_now": 85.02,
+   "eps_q": 0.42,
+   "eps_q_prior": -0.17,
+   "op_eps_q": 1.0,
+   "op_eps_q_prior": 0.52,
+   "diluted_shares_m": 1102.401,
+   "next_print": "Q4 2016 earnings (February)",
+   "sales_note": "total revenues $12,854M vs $12,822M a year earlier (+0.2%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $9,227M (-3.5%), net investment income $3,783M (+18.0%); Commercial Insurance Property Casualty net premiums written $4,357M (-17.4%), combined ratio 105.3 vs 102.3",
+   "eps_note": "quarter EPS from continuing operations $0.42 vs $(0.17) (diluted); the company's after-tax operating figure $1.00 vs $0.52; pre-tax income (loss) from continuing operations $737M vs $(115)M",
+   "shares_note": "1,102.4M average diluted shares in the quarter; book value per share $85.02 vs $79.40 a year earlier",
+   "gi_name": "Commercial Insurance Property Casualty",
+   "rows": {
+    "release": [
+     "Net premiums written | 4,357 | 5,275 | (17 | )%",
+     "Net premiums earned | 4,495 | 5,040 | (11)",
+     "Combined ratio | 105.3 | 102.3 | 3.0",
+     "Book value per common share | 85.02 | 83.08 | 2% | 75.10 | 13%",
+     "After-tax operating income attributable to AIG per diluted share (a) | 1.00 | 0.52 | 92.3% | 2.61 | 3.15 | (17.1 | )%"
+    ],
+    "statement": [
+     "Premiums | 8,581 | 8,862 | 26,138 | 27,229",
+     "Policy fees | 646 | 701 | 2,029 | 2,066",
+     "Net investment income | 3,783 | 3,206 | 10,479 | 10,870",
+     "Total revenues | 12,854 | 12,822 | 39,357 | 44,496",
+     "Income (loss) from continuing operations before income tax expense | 737 | (115) | 3,381 | 6,213",
+     "Income (loss) from continuing operations | 0.42 | (0.17) | 1.97 | 2.97",
+     "Diluted | 1,102,400,770 | 1,279,072,748 | 1,142,700,207 | 1,357,108,784"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2016-11-02 prints no consolidated revenues, so the quarter counts from its 10-Q; the release compares book value per share with the quarter before; the year-ago figure is the one the Q3 2015 release gave"
+  },
+  {
+   "quarter": "Q4 2016",
+   "fy": 2016,
+   "q": 4,
+   "published": "2017-02-24",
+   "source": "AG128",
+   "extra_sources": [
+    "AG129"
+   ],
+   "release": "2017-02-15",
+   "release_time": "release accepted 2017-02-14 16:28 ET, after the close: the next trading day; its 10-K, the first filing with the quarter's consolidated revenues, accepted 2017-02-23 16:09 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 13010.0,
+    "revenue_prior_m": 13831.0,
+    "revenue_prev_q_m": 12854.0,
+    "npe_m": 8958.0,
+    "npe_prior_m": 10115.0,
+    "nii_m": 3586.0,
+    "nii_prior_m": 3183.0,
+    "pretax_m": -3455.0,
+    "pretax_prior_m": -2932.0,
+    "gi_npw_m": 3702.0,
+    "gi_npw_prior_m": 4639.0,
+    "gi_npe_m": 4157.0,
+    "gi_npe_prior_m": 4588.0,
+    "cr": 241.6,
+    "cr_prior": 163.3,
+    "bvps": 76.66,
+    "bvps_prior": 75.1
+   },
+   "sales_b": 13.01,
+   "sales_pct": -5.9,
+   "seq_pct": 1.2,
+   "npe_pct": -11.4,
+   "cr": 241.6,
+   "cr_bp": 7830.0,
+   "nii_pct": 12.7,
+   "bvps_pct": 2.1,
+   "pretax_margin": -26.56,
+   "pretax_margin_bp": -535.8,
+   "npw_pct": -20.2,
+   "gi_npe_pct": -9.4,
+   "bvps_now": 76.66,
+   "eps_q": -2.93,
+   "eps_q_prior": -1.5,
+   "op_eps_q": -2.72,
+   "op_eps_q_prior": -1.07,
+   "diluted_shares_m": 1023.887,
+   "next_print": "Q1 2017 earnings (May)",
+   "sales_note": "total revenues $13,010M vs $13,831M a year earlier (-5.9%; the 10-K: revenues and pre-tax income from its quarterly table, premiums and investment income the year less the nine months), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,958M (-11.4%), net investment income $3,586M (+12.7%); Commercial Insurance net premiums written $3,702M (-20.2%), combined ratio 241.6 vs 163.3",
+   "eps_note": "quarter EPS from continuing operations $(2.93) vs $(1.50) (diluted); the company's after-tax operating figure $(2.72) vs $(1.07); pre-tax income (loss) from continuing operations $(3,455)M vs $(2,932)M",
+   "shares_note": "1,023.9M average diluted shares in the quarter; book value per share $76.66 vs $75.10 a year earlier",
+   "gi_name": "Commercial Insurance",
+   "rows": {
+    "release": [
+     "Total Commercial Insurance | 3,702 | 211.5 | 30.1 | 241.6 | (5,023)",
+     "Total Commercial Insurance | 4,639 | 133.1 | 30.2 | 163.3 | (2,426)",
+     "Premiums | 18,100 | 19,715 | 20,407 | (8)% | (3)%",
+     "Net premiums earned | 4,495 | 5,040 | (11) | 13,943 | 15,127 | (8)",
+     "Combined ratio | 241.6 | 163.3",
+     "Book value per common share (e) | 76.66 | 85.02 | (9.8 | )% | 75.10 | 2.1%",
+     "After-tax operating income attributable to AIG per diluted share (a) | (2.72) | (1.07) | (154.2 | )% | 0.36 | 2.15 | (83.3 | )%"
+    ],
+    "statement": [
+     "Total revenues | 11,779 | 15,975 | 14,724 | 15,699 | 12,854 | 12,822 | 13,010 | 13,831",
+     "operations before income taxes* | (214) | 3,776 | 2,858 | 2,552 | 737 | (115) | (3,455) | (2,932)",
+     "operations | (0.12) | 1.78 | 1.69 | 1.31 | 0.42 | (0.17) | (2.93) | (1.50)",
+     "Diluted | 1,156,548,459 | 1,386,263,549 | 1,140,045,973 | 1,365,390,431 | 1,102,400,770 | 1,279,072,748 | 1,023,886,592 | 1,226,880,632",
+     "Premiums | 8,581 | 8,862 | 26,138 | 27,229",
+     "Policy fees | 646 | 701 | 2,029 | 2,066",
+     "Net investment income | 3,783 | 3,206 | 10,479 | 10,870"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2017-02-14 prints no consolidated revenues, so the quarter counts from its 10-K; the segment's line covers all of Commercial Insurance from this report on; its earned premiums (a record, not shown) are the year less the nine months, whose line covered property casualty only; the release compares book value per share with the quarter before; the year-ago figure is the one the Q4 2015 release gave"
+  },
+  {
+   "quarter": "Q1 2017",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-05-05",
+   "source": "AG130",
+   "extra_sources": [
+    "AG131"
+   ],
+   "release": "2017-05-04",
+   "release_time": "release accepted 2017-05-03 16:23 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2017-05-04 16:23 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 12632.0,
+    "revenue_prior_m": 11779.0,
+    "revenue_prev_q_m": 13010.0,
+    "npe_m": 8506.0,
+    "npe_prior_m": 9493.0,
+    "nii_m": 3686.0,
+    "nii_prior_m": 3013.0,
+    "pretax_m": 1727.0,
+    "pretax_prior_m": -214.0,
+    "gi_npw_m": 3629.0,
+    "gi_npw_prior_m": 4375.0,
+    "gi_npe_m": 3752.0,
+    "gi_npe_prior_m": 4745.0,
+    "cr": 102.2,
+    "cr_prior": 97.7,
+    "bvps": 78.59,
+    "bvps_prior": 78.28
+   },
+   "sales_b": 12.632,
+   "sales_pct": 7.2,
+   "seq_pct": -2.9,
+   "npe_pct": -10.4,
+   "cr": 102.2,
+   "cr_bp": 450.0,
+   "nii_pct": 22.3,
+   "bvps_pct": 0.4,
+   "pretax_margin": 13.67,
+   "pretax_margin_bp": 1548.8,
+   "npw_pct": -17.1,
+   "gi_npe_pct": -20.9,
+   "bvps_now": 78.59,
+   "eps_q": 1.18,
+   "eps_q_prior": -0.12,
+   "op_eps_q": 1.36,
+   "op_eps_q_prior": 0.64,
+   "diluted_shares_m": 1005.315,
+   "next_print": "Q2 2017 earnings (August)",
+   "sales_note": "total revenues $12,632M vs $11,779M a year earlier (+7.2%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,506M (-10.4%), net investment income $3,686M (+22.3%); Commercial Insurance net premiums written $3,629M (-17.1%), combined ratio 102.2 vs 97.7",
+   "eps_note": "quarter EPS from continuing operations $1.18 vs $(0.12) (diluted); the company's after-tax operating figure $1.36 vs $0.64; pre-tax income (loss) from continuing operations $1,727M vs $(214)M",
+   "shares_note": "1,005.3M average diluted shares in the quarter; book value per share $78.59 vs $78.28 a year earlier",
+   "gi_name": "Commercial Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 3,629 | 4,375 | (17 | )%",
+     "Net premiums earned | 2,157 | 2,834 | (24)",
+     "Net premiums earned | 1,595 | 1,911 | (17)",
+     "Combined ratio | 102.2 | 97.7 | 4.5",
+     "Book value per common share (e) | 78.59 | 76.66 | 2.5% | 75.10 | 4.6%",
+     "After-tax operating income attributable to AIG per diluted share (a) | 1.36 | 0.64 | 112.5%"
+    ],
+    "statement": [
+     "Premiums | 7,782 | 8,806",
+     "Policy fees | 724 | 687",
+     "Net investment income | 3,686 | 3,013",
+     "Total revenues | 12,632 | 11,779",
+     "Income (loss) from continuing operations before income tax expense (benefit) | 1,727 | (214)",
+     "Income (loss) from continuing operations | 1.18 | (0.12)",
+     "Diluted | 1,005,315,030 | 1,156,548,459"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2017-05-03 prints no consolidated revenues, so the quarter counts from its 10-Q; the release compares book value per share with the quarter before; the year-ago figure is the one the Q1 2016 release gave"
+  },
+  {
+   "quarter": "Q2 2017",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-08-04",
+   "source": "AG132",
+   "extra_sources": [
+    "AG133"
+   ],
+   "release": "2017-08-03",
+   "release_time": "release accepted 2017-08-02 16:31 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2017-08-03 16:09 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 12502.0,
+    "revenue_prior_m": 14724.0,
+    "revenue_prev_q_m": 12632.0,
+    "npe_m": 8339.0,
+    "npe_prior_m": 9447.0,
+    "nii_m": 3613.0,
+    "nii_prior_m": 3683.0,
+    "pretax_m": 1667.0,
+    "pretax_prior_m": 2858.0,
+    "gi_npw_m": 3826.0,
+    "gi_npw_prior_m": 4497.0,
+    "gi_npe_m": 3719.0,
+    "gi_npe_prior_m": 4688.0,
+    "cr": 102.7,
+    "cr_prior": 98.3,
+    "bvps": 81.62,
+    "bvps_prior": 83.08
+   },
+   "sales_b": 12.502,
+   "sales_pct": -15.1,
+   "seq_pct": -1.0,
+   "npe_pct": -11.7,
+   "cr": 102.7,
+   "cr_bp": 440.0,
+   "nii_pct": -1.9,
+   "bvps_pct": -1.8,
+   "pretax_margin": 13.33,
+   "pretax_margin_bp": -607.7,
+   "npw_pct": -14.9,
+   "gi_npe_pct": -20.7,
+   "bvps_now": 81.62,
+   "eps_q": 1.18,
+   "eps_q_prior": 1.69,
+   "op_eps_q": 1.53,
+   "op_eps_q_prior": 1.15,
+   "diluted_shares_m": 948.249,
+   "next_print": "Q3 2017 earnings (early November)",
+   "sales_note": "total revenues $12,502M vs $14,724M a year earlier (-15.1%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,339M (-11.7%), net investment income $3,613M (-1.9%); Commercial Insurance net premiums written $3,826M (-14.9%), combined ratio 102.7 vs 98.3",
+   "eps_note": "quarter EPS from continuing operations $1.18 vs $1.69 (diluted); the company's after-tax operating figure $1.53 vs $1.15; pre-tax income (loss) from continuing operations $1,667M vs $2,858M",
+   "shares_note": "948.2M average diluted shares in the quarter; book value per share $81.62 vs $83.08 a year earlier",
+   "gi_name": "Commercial Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 3,826 | 4,497 | (15 | )%",
+     "Net premiums earned | 2,110 | 2,726 | (23) | 4,267 | 5,560 | (23)",
+     "Net premiums earned | 1,609 | 1,962 | (18) | 3,204 | 3,873 | (17)",
+     "Combined ratio | 102.7 | 98.3 | 4.4",
+     "Book value per common share | 81.62 | 83.08",
+     "After-tax operating income attributable to AIG per diluted share (a) | 1.53 | 1.15 | 33.0% | 2.88 | 1.79 | 60.9%"
+    ],
+    "statement": [
+     "Premiums | 7,614 | 8,751 | 15,396 | 17,557",
+     "Policy fees | 725 | 696 | 1,449 | 1,383",
+     "Net investment income | 3,613 | 3,683 | 7,299 | 6,696",
+     "Total revenues | 12,502 | 14,724 | 25,134 | 26,503",
+     "Income from continuing operations before income tax expense | 1,667 | 2,858 | 3,394 | 2,644",
+     "Income from continuing operations | 1.18 | 1.69 | 2.36 | 1.54",
+     "Diluted | 948,248,771 | 1,140,045,973 | 976,627,652 | 1,163,089,748"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2017-08-02 prints no consolidated revenues, so the quarter counts from its 10-Q"
+  },
+  {
+   "quarter": "Q3 2017",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-11-06",
+   "source": "AG134",
+   "extra_sources": [
+    "AG135"
+   ],
+   "release": "2017-11-03",
+   "release_time": "release accepted 2017-11-02 16:23 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2017-11-03 16:05 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 11751.0,
+    "revenue_prior_m": 12854.0,
+    "revenue_prev_q_m": 12502.0,
+    "npe_m": 8791.0,
+    "npe_prior_m": 9227.0,
+    "nii_m": 3416.0,
+    "nii_prior_m": 3783.0,
+    "pretax_m": -2803.0,
+    "pretax_prior_m": 737.0,
+    "gi_npw_m": 3770.0,
+    "gi_npw_prior_m": 4354.0,
+    "gi_npe_m": 3815.0,
+    "gi_npe_prior_m": 4475.0,
+    "cr": 195.4,
+    "cr_prior": 105.8,
+    "bvps": 80.62,
+    "bvps_prior": 85.02
+   },
+   "sales_b": 11.751,
+   "sales_pct": -8.6,
+   "seq_pct": -6.0,
+   "npe_pct": -4.7,
+   "cr": 195.4,
+   "cr_bp": 8960.0,
+   "nii_pct": -9.7,
+   "bvps_pct": -5.2,
+   "pretax_margin": -23.85,
+   "pretax_margin_bp": -2958.7,
+   "npw_pct": -13.4,
+   "gi_npe_pct": -14.7,
+   "bvps_now": 80.62,
+   "eps_q": -1.91,
+   "eps_q_prior": 0.42,
+   "op_eps_q": -1.22,
+   "op_eps_q_prior": 1.01,
+   "diluted_shares_m": 908.667,
+   "next_print": "Q4 2017 earnings (February)",
+   "sales_note": "total revenues $11,751M vs $12,854M a year earlier (-8.6%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,791M (-4.7%), net investment income $3,416M (-9.7%); Commercial Insurance net premiums written $3,770M (-13.4%), combined ratio 195.4 vs 105.8",
+   "eps_note": "quarter EPS from continuing operations $(1.91) vs $0.42 (diluted); the company's after-tax operating figure $(1.22) vs $1.01; pre-tax income (loss) from continuing operations $(2,803)M vs $737M",
+   "shares_note": "908.7M average diluted shares in the quarter; book value per share $80.62 vs $85.02 a year earlier",
+   "gi_name": "Commercial Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 3,770 | 4,354 | (13 | )%",
+     "Net premiums earned | 2,245 | 2,610 | (14) | 6,512 | 8,170 | (20)",
+     "Net premiums earned | 1,570 | 1,865 | (16) | 4,774 | 5,738 | (17)",
+     "Combined ratio | 195.4 | 105.8 | 89.6",
+     "Book value per common share | 80.62 | 85.02",
+     "After-tax operating income (loss) attributable to AIG per diluted share (a) | (1.22) | 1.01 | NM% | 1.77 | 2.79 | (36.6 | )%"
+    ],
+    "statement": [
+     "Premiums | 8,063 | 8,581 | 23,459 | 26,138",
+     "Policy fees | 728 | 646 | 2,177 | 2,029",
+     "Net investment income | 3,416 | 3,783 | 10,715 | 10,479",
+     "Total revenues | 11,751 | 12,854 | 36,885 | 39,357",
+     "income tax expense (benefit) | (2,803) | 737 | 591 | 3,381",
+     "Income (loss) from continuing operations | (1.91) | 0.42 | 0.59 | 1.97",
+     "Diluted | 908,667,044 | 1,102,400,770 | 961,295,946 | 1,142,700,207"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2017-11-02 prints no consolidated revenues, so the quarter counts from its 10-Q"
   }
  ],
  "guides": [],
@@ -4574,6 +6818,24 @@
    "quarterly": 0.1,
    "source": "AG89",
    "note": "$0.40 a year, $0.10 a quarter ('Declared a quarterly dividend of $0.10 per share on AIG common stock, par value $2.50 per share')"
+  },
+  {
+   "published": "2014-02-14",
+   "quarterly": 0.125,
+   "source": "AG96",
+   "note": "$0.50 a year, $0.125 a quarter ('Declared a dividend of $0.125 per share on AIG common stock, par value $2.50 per share (AIG Common Stock), an increase of $0.025.')"
+  },
+  {
+   "published": "2015-08-04",
+   "quarterly": 0.28,
+   "source": "AG112",
+   "note": "$1.12 a year, $0.28 a quarter ('Declared a 124 percent increase in the quarterly dividend to $0.28 per share on AIG Common Stock')"
+  },
+  {
+   "published": "2016-02-12",
+   "quarterly": 0.32,
+   "source": "AG117",
+   "note": "$1.28 a year, $0.32 a quarter ('Declared a 14 percent increase in the quarterly dividend to $0.32 per share on AIG Common Stock')"
   }
  ],
  "events": [],
@@ -4731,6 +6993,96 @@
    "published": "2013-12-16",
    "source": "AG94",
    "text": "an agreement of December 16, 2013 with AerCap 'for the sale of 100% of the common stock of International Lease Finance Corporation (“ILFC”) by Seller to Purchaser for $3.0 billion in cash'"
+  },
+  {
+   "published": "2014-02-14",
+   "source": "AG96",
+   "text": "the Board on February 13, 2014 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $1.0 billion'"
+  },
+  {
+   "published": "2014-05-15",
+   "source": "AG100",
+   "text": "on May 14, 2014 AIG completed the sale of International Lease Finance Corporation to AerCap 'in exchange for consideration of $3.0 billion of cash and 97,560,976 newly issued AerCap common shares'"
+  },
+  {
+   "published": "2014-06-06",
+   "source": "AG101",
+   "text": "the Board on June 5, 2014 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $2.00 billion'"
+  },
+  {
+   "published": "2014-11-04",
+   "source": "AG105",
+   "text": "the Board on November 3, 2014 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $1.5 billion'"
+  },
+  {
+   "published": "2015-02-13",
+   "source": "AG106",
+   "text": "the Board on February 12, 2015 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $2.5 billion'"
+  },
+  {
+   "published": "2015-05-01",
+   "source": "AG108",
+   "text": "the Board on April 30, 2015 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $3.5 billion'"
+  },
+  {
+   "published": "2015-06-04",
+   "source": "AG110",
+   "text": "on June 3, 2015 AIG 'priced the sale of a total of 86,883,274 ordinary shares of AerCap Holdings N.V.'"
+  },
+  {
+   "published": "2015-08-04",
+   "source": "AG112",
+   "text": "the Board on August 3, 2015 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $5.0 billion'"
+  },
+  {
+   "published": "2015-12-17",
+   "source": "AG115",
+   "text": "the Board on December 16, 2015 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $3.0 billion'"
+  },
+  {
+   "published": "2016-01-26",
+   "source": "AG116",
+   "text": "on January 26, 2016 'The Board of Directors has committed to return at least $25 billion of capital to shareholders over the next two years', and AIG set out 'an initial public offering of United Guaranty Corporation (UGC) in mid-2016 to sell up to 19.9% of the outstanding shares'"
+  },
+  {
+   "published": "2016-02-12",
+   "source": "AG117",
+   "text": "the Board on February 11, 2016 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $5.0 billion'"
+  },
+  {
+   "published": "2016-08-03",
+   "source": "AG121",
+   "text": "the Board on August 2, 2016 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $3.0 billion'"
+  },
+  {
+   "published": "2016-08-16",
+   "source": "AG123",
+   "text": "an agreement of August 15, 2016 'to sell its 100 percent interest (the “Transaction”) in United Guaranty Corporation (“UGC”)' to Arch Capital Group; 'Total consideration for the Transaction is $3.4 billion'"
+  },
+  {
+   "published": "2016-11-03",
+   "source": "AG124",
+   "text": "the Board on November 2, 2016 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $3.0 billion'"
+  },
+  {
+   "published": "2017-01-03",
+   "source": "AG126",
+   "text": "on December 31, 2016 AIG 'successfully completed the sale of United Guaranty Corporation (UGC) to Arch Capital Group Limited'"
+  },
+  {
+   "published": "2017-01-20",
+   "source": "AG127",
+   "text": "AIG has 'entered into a binding term sheet for an adverse development reinsurance agreement, effective January 1, 2016, with National Indemnity Company (NICO), a subsidiary of Berkshire Hathaway Inc.', for '$9.8 billion payable in full by June 30, 2017'"
+  },
+  {
+   "published": "2017-02-15",
+   "source": "AG128",
+   "text": "the Board on February 14, 2017 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $3.5 billion'"
+  },
+  {
+   "published": "2017-05-04",
+   "source": "AG130",
+   "text": "the Board on May 3, 2017 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $2.5 billion'"
   }
  ],
  "rule_t": {
@@ -5478,5 +7830,14 @@
   ],
   "use": "goals to 2015 on a non-GAAP basis, no guide of the next year: not encoded",
   "normalized_2010": "the $2.62 also removes reserve development, realized gains and losses and real estate impairments, which recur, and divides by the shares outstanding after the recapitalization: display only, like every adjusted figure here"
+ },
+ "targets_2016": {
+  "source": "AG116",
+  "published": "2016-01-26",
+  "quotes": [
+   "a consolidated ROE target of ~9% by 2017, reflecting 10.3% to 10.7% in the operating portfolio.",
+   "Reducing $1.6 Billion in Expenses within Two Years"
+  ],
+  "use": "targets to 2017 for the return on equity, expenses and an accident year loss ratio, none for EPS or revenue: not a guide, not encoded"
  }
 }

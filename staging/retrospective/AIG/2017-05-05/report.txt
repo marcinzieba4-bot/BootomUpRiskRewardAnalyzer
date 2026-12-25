@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  AIG  ·  American International Group, Inc.  ·  $62.71  ·  RETROSPECTIVE as of 2017-05-05
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.90  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2017-05-05; latest print Q1 2017 (2017-05-04)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2017E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Premiums                      $ 36.87  $36.87  $33.42    +0.00    -3.45
+    -6.2% in FY16
+  Policy fees                   $  2.93  $ 2.93  $ 2.65    +0.00    -0.28
+    -0.8% in FY16
+  Net investment income         $ 15.08  $15.08  $13.67    +0.00    -1.41
+    +0.1% in FY16
+  Net realized capital gains    $ -2.08  $-2.08  $-1.89    +0.00    +0.19
+    negative in FY16 or the year before, no growth rate
+  Other income                  $  3.35  $ 3.35  $ 3.03    +0.00    -0.32
+    -23.7% in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 56.15  $56.15  $50.88    +0.00    -5.27
+  FY2017E = FY16 $52.367B × (1 + 7.2%: the Q1 2017 revenue growth (no Q2 2017 guide), YoY, applied to the year (no FY17 revenue guide)); split pro rata to FY16 total revenues by line (FY16 growth)
+  Q1 2017 (2017-05-04): total revenues $12.632B +7.2% YoY (-2.9% QoQ); premiums -10.4% (Commercial Insurance written -17.1%); investment income +22.3%;
+  combined ratio 102.2% (+450.0bp); pre-tax margin 13.67% (+1548.8bp); book value per share +0.4%; EPS $1.18 vs $(0.12)
+  Revenue: total revenues $12,632M vs $11,779M a year earlier (+7.2%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in; premiums and policy fees $8,506M (-10.4%), net investment income $3,686M (+22.3%); Commercial Insurance net premiums written $3,629M (-17.1%), combined ratio 102.2 vs 97.7; quarter EPS from continuing operations $1.18 vs $(0.12) (diluted); the company's after-tax operating figure $1.36 vs $0.64; pre-tax income (loss) from continuing operations $1,727M vs $(214)M; 1,005.3M average diluted shares in the quarter; book value per share $78.59 vs $78.28 a year earlier; each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2017-05-03 prints no consolidated revenues, so the quarter counts from its 10-Q; the release compares book value per share with the quarter before; the year-ago figure is the one the Q1 2016 release gave
+  Q2 2017: no revenue, EPS or margin guide in numbers in any filing for FY17; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2017E EPS check:  $56.150B × -0.1% pre-tax × (1−-250.0%) ÷ 1.005B  =  $-0.27  (FY2017E: no EPS guide in any filing, FY15's $1.65 stands, FY16 excluded)
+  FY2019E BEAR check: $56.150B × -0.1% ÷ 1.473B  =  $-0.19  (scenario $0.16)
+  FY2019E BULL check: $50.880B × 0.3% ÷ 1.473B  =  $0.31  (scenario $1.22)
+  Every 1pp of pre-tax margin ≈ $1.955 EPS ≈ $30.50/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and other considerations      -1.0%     ≥5.0%    ≥11.0%    ≥24.0%    -10.4%  ⚠ BEAR  █░░░
+  Combined ratio, Commercial Insurance  +1490.0bp  ≤760.0bp   ≤30.0bp  ≤-1560.0bp  +450.0bp  ◦ BASE  ██░░
+  Net investment income growth          -10.0%     ≥2.0%    ≥14.0%    ≥24.0%    +22.3%  ▲ BULL  ███░
+  Book value per share growth            +3.0%     ≥8.0%    ≥13.0%    ≥21.0%     +0.4%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -1240.0bp  ≥-590.0bp   ≥60.0bp  ≥520.0bp  +1548.8bp  ★ XBULL  ████
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   3.00 / 4.00  (back-solved from $62.71 + 15% hurdle)
+  SCA adjustment:    +0.11  ·  EPP-distance adj -0.10  →  Adj composite 2.10  →  Gap -0.90  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 total revenues -10.2%, premiums -5.8%, Commercial Insurance combined ratio 133.1%; Q1 combined ratio 102.2% (+450bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 38.0x FY17E vs a 15.6x 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY16 median (79th percentile of its own range)  (-0.48 × 25%  =  -0.120)
+    +  Growth vs own history: Q1 2017 revenue growth (no Q2 2017 guide) +7.2% vs a -9.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Book value $78.59 a share (+0.4% YoY) at the end of Q1 2017 (FY16 $76.66), dividend $1.28 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and other considerations     -10.4%     -1.0%   +9.4%  Premiums shrink as clients leave
+  Combined ratio, Commercial Insurance  +450.0bp  +1490.0bp  +1040.0bp  Losses and expenses take more of prem…
+  Net investment income growth          +22.3%    -10.0%  -32.3%  Yields and invested assets fall
+  Book value per share growth            +0.4%     +3.0%   +2.6%  Investment marks and losses erode cap…
+  Pre-tax margin change               +1548.8bp  -1240.0bp  -2788.8bp  Realized and valuation losses outrun …
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$10.06  (model)  /  $1.20 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: revenue went from -5.9% (Q4 2016) to +7.2% YoY (Q1 2017), -2.9% on the quarter before;
+  the bear case needs the Commercial Insurance combined ratio (+450.0bp YoY now) rising further
+  and book value (+0.4% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment marks show up in book value before they reach earnings.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.65  (FY2017E: no EPS guide in any filing, FY15's $1.65 stands, FY16 excluded)
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2007 45.1x, 2012 11.5x, 2013 5.7x, 2014 8.9x, 2015 29.6x, 2017 35.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $33.00/share
+  Current $62.71 vs Updated EPP $33.00:  +90%  ⚠ far above floor — large drawdown room
+  Bear $1.20 vs Updated EPP $33.00:  -96%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and other considerations              5.0      +15.4   BASE floor (vs -10 now)
+  Combined ratio, Commercial Insurance           760.0     +310.0   BASE floor (vs +450 now)
+  Net investment income growth                   2.0      -20.3   BASE floor (vs +22 now)
+  Book value per share growth                    8.0       +7.6   BASE floor (vs +0 now)
+  Pre-tax margin change                       -590.0    -2138.8   BASE floor (vs +1549 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.65 × (1+0.0%)² = $1.65
+  At 15x P/E (conservative):  $24.75/share
+  + Cumul. dividends (2yr):  +$2.64/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $24.75  (▼37.96 from $62.71)
+  Conservative total return:  -56% over 2yr  = -28%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (38.0x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2019E EPS of $4.00,
+  i.e. 55.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $48.41  –  $67.47  (at 75th pct of range)
+  Annual dividend:      $1.28/share  (yield 2.0%)
+  Realized vol:         21% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.29
+  1-sigma range (1yr):  $49.35  –  $76.07  ($62.71 ± 21%)
+  2-sigma range (1yr):  $36.00  –  $89.42
+  ────────────────────────────────────────────────────────────
+  Bear $1.20 requires:  ~4.6σ price move  (unusual — requires fundamental break)
+  An insurer and financial services group whose earnings follow underwriting, catastrophes and markets: the stock is +29% off its June
+  low (52 weeks) while revenue went from -5.9% (Q4 2016) to +7.2% YoY (Q1 2017), -2.9% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.16    7.5x  $   1.20    16.3%      4.6%   +11.7pp  EPS -68.5%/yr (worst year FY07-FY15 ex-FY08 ex-FY09 ex-FY10 ex-FY11, capped at 0%); P/E to its 10th pct
+  BASE        1.22   15.6x  $  19.03    56.8%     15.9%   +40.9pp  EPS -13.9%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY16 median
+  BULL        1.22   37.1x  $  45.26    22.7%     55.5%   -32.8pp  EPS -13.9%/yr (FY07-FY15 ex-FY08 ex-FY09 ex-FY10 ex-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.24   54.1x  $ 229.38     4.3%     24.1%   -19.8pp  EPS +60.3%/yr (best 2-yr run FY07-FY15 ex-FY08 ex-FY09 ex-FY10 ex-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $31.10  /  Market EV: $83.46  /  Current: $62.71
+  Conservative EV (2yr, ④): $24.75 + $2.64 divs = $27.39 total value
+  Downside (→ Bear $1.20): 98.1%   Upside (→ Bull $45.26): -27.8%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $62.71 the market needs $82.93 in two years —
+  above the BULL case. That is a market composite of 3.00 against a model
+  read of 2.10: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +90%    -0.90  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    18.59x     +90%    -0.62  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +90%    -1.21  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +90%    -0.87  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +90%    -0.92  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +90%    -0.60  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +65%    -0.90  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +90%    -0.83  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2017 earnings (August) — revenue against the Q1 2017 revenue growth (no Q2 2017 guide): +7.2% YoY
+  (2) Underwriting — the Commercial Insurance combined ratio was 102.2% in Q1 2017 (+450.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY17 outlook — none in numbers in any filing: AIG gives no company-wide revenue, EPS or margin outlook; the realized and valuation losses are in each release
+  (4) Book value — $78.59 a share at the end of Q1 2017 (+0.4% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 38x — dividend $1.28 a year, $0.32 a quarter ('Declared a 14 percent increase in the quarterly dividend to $0.32 per share on AIG Common Stock'); book value $78.59 a share at the end of Q1 2017; the Board on May 3, 2017 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $2.5 billion' (AG130, 2017-05-04)
+  ✕ AVOID  |  EPP floor $33.00  |  ADD below ~$16.18  |  TRIM above $45.26
+════════════════════════════════════════════════════════════════════════
+
