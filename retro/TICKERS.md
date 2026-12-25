@@ -6646,7 +6646,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BAX (in progress)
 <!-- BAX notes end -->
 <!-- GLW notes start -->
-  GLW (in progress)
+  GLW (Corning Incorporated, NYSE: GLW, CIK 24741, hundred-and-ninety-ninth ticker): 2008-2009, 105 weekly dates (2008-01-04 to 2009-12-31), none refused. `gen_glw.py`, `build_glw.py`, own rule-T thresholds.
+  Closes as traded; the annual reports' 48 quarterly highs and lows of 2003-2008 equal Yahoo's to the cent. The split of 2000 precedes the P/E window (from 2006).
+  EPS is GAAP diluted from continuing operations: the company's figure excluding special items also removes the asbestos settlement's quarterly change in value, which recurs (the PPG rule, same settlement).
+  2005 ($0.38 against $0.86) is distorted and takes the losses of 2001-2004 with it; 2008 ($3.32 against $1.53, valuation allowances released) is distorted by benefits and out from 2009-01-28. History: $1.16 and $1.34.
+  $1.34 is the anchor to the end of 2009. Guides: the next quarter's sales in dollars to October 2008 (year-ago level); in 2009 none, so the latest quarter's growth, less currency from its 10-Q's day.
+  Signals: the MU and TXN set. Glass volume, prices and equity earnings (half of net income) are display only. DURABLE: no 10-K says "cyclical". The 8-K of 2008-03-31 is a vintage for the segment lines.
+  CHEAP 100, FAIR 2, RICH 3, BUY on all. At BASE's rate for BULL 38 classes move; the last four quarters' EPS moves 10; the company's EPS basis moves 5.
+  Any GLW profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "GLW").
 <!-- GLW notes end -->
 <!-- AMAT notes start -->
   AMAT (in progress)

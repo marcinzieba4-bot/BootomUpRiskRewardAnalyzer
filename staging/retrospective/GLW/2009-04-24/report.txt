@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  GLW  ·  Corning Incorporated  ·  $15.33  ·  RETROSPECTIVE as of 2009-04-24
+  Signal: ◉ BUY   Ratio B: 0.10x   Adj gap: -0.22  [MODESTLY OVERVALUED]
+  Point-in-time: 8 sources, latest published 2009-04-24; latest print Q4 FY08 (Jan 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenue, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2009E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Display Technologies          $  1.87  $ 1.87  $ 2.15    +0.00    +0.28
+    +4.2% revenue in FY08
+  Telecommunications            $  1.23  $ 1.23  $ 1.42    +0.00    +0.19
+    +1.1% revenue in FY08
+  Environmental Technologies    $  0.49  $ 0.49  $ 0.56    +0.00    +0.07
+    -6.1% revenue in FY08
+  Specialty Materials           $  0.25  $ 0.25  $ 0.29    +0.00    +0.04
+    -1.8% revenue in FY08
+  Life Sciences                 $  0.22  $ 0.22  $ 0.26    +0.00    +0.04
+    +6.9% revenue in FY08
+  All other                     $  0.01  $ 0.01  $ 0.01    +0.00    +0.00
+    -40.7% revenue in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  4.07  $ 4.07  $ 4.69    +0.00    +0.62
+  FY2009E = FY08 $5.948B × (1 − 31.5%: the Q4 FY08 revenue growth (no Q1 FY09 revenue guide), YoY, applied to the year (no FY09 revenue guide)); split pro rata to FY08 net sales by segment (FY2008 10-K)
+  Q4 FY08 (Jan 27): revenue $1.084B -31.5% YoY (-30.3% QoQ); inventories +26.5%; R&D + SG&A -19.0%;
+  gross margin 28.32% (-1953.0bp); operating margin -2.12% (-2304.5bp); EPS $0.16 vs $0.45
+  Revenue: $1,084M against $1,582M a year earlier and $1,555M the quarter before; margins as reported, special charges and credits included; operating income excludes the equity earnings of affiliated companies, $282M against $267M a year earlier; inventories $798M against $631M a year earlier; diluted EPS $0.16 against $0.45 a year earlier; the company's figure excluding special items, which also leaves out the asbestos settlement's change in value, is $0.13; 'Sales in the Display Technologies segment were $390 million, down 44% sequentially and 50% year over year.'; 'Display Technologies’ combined LCD glass volume, including Corning’s wholly owned business and Samsung Corning Precision Glass Co., Ltd. (SCP), was down 35% sequentially and 28% year over year.'; 'Planned corporate-wide restructuring actions will result in first-quarter charges in the range of $115 million to $165 million pretax'; the release: 'As a result, sales, gross margin and net income will be sequentially lower.'
+  Q1 FY09: no revenue guide in numbers in the filings; the latest quarter's revenue growth stands in (the UNP rule); no fiscal-year guide of reported figures
+
+  FY2009E EPS check:  $4.070B × 47.9% pre-tax with equity earnings × (1−7.1%) ÷ 1.559B  =  $1.16  (FY2009E: no guide of reported EPS, FY07's $1.34 stands (FY08 excluded, distorted by one-off items))
+  FY2011E BEAR check: $4.070B × 47.9% ÷ 1.549B  =  $1.17  (scenario $1.34)
+  FY2011E BULL check: $4.690B × 48.3% ÷ 1.549B  =  $1.36  (scenario $1.79)
+  Every 1pp of that margin ≈ $0.024 EPS ≈ $0.44/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                       -110.0%   ≥-48.0%    ≥15.0%    ≥50.0%    -31.5%  ◦ BASE  ██░░
+  Gross margin change                 -2560.0bp  ≥-1200.0bp  ≥160.0bp  ≥920.0bp  -1953.0bp  ⚠ BEAR  █░░░
+  Opex growth less revenue             +43.0pp   ≤22.0pp    ≤0.0pp  ≤-19.0pp   +12.5pp  ◦ BASE  ██░░
+  Inventory growth less revenue        +55.0pp   ≤25.0pp   ≤-6.0pp  ≤-18.0pp   +57.9pp  ⚠ BEAR  █░░░
+  Operating margin change             -22070.0bp  ≥-10910.0bp  ≥240.0bp  ≥6480.0bp  -2304.5bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   2.22 / 4.00  (back-solved from $15.33 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.00  →  Gap -0.22  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 revenue +1.5%, gross margin 46.0%; Q4 gross margin 28.32% (-1953bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 11.4x FY09E vs a 18.0x 3.3-yr ex-FY08 median (13th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q4 FY08 revenue growth (no Q1 FY09 revenue guide) -31.5% vs a 7.4% 2-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and short-term investments of $2,816M, debt of $1,605M (Q4 FY08), FY08 free cash flow $0.207B (net cash provided by operating activities $2,128M less capital expenditures $1,921M), dividend $0.20 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        -31.5%   -110.0%  -78.5%  Panel makers and carriers cut purchases
+  Gross margin change                 -1953.0bp  -2560.0bp  -607.0bp  Glass tanks run below capacity
+  Opex growth less revenue             +12.5pp   +43.0pp  +30.5pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        +57.9pp   +55.0pp  -2.9pp  Inventory builds ahead of demand: tan…
+  Operating margin change             -2304.5bp  -22070.0bp  -19765.5bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$14.45  (model)  /  $13.27 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue went from +0.1% (Q3 FY08) to -31.5% YoY (Q4 FY08), -30.3% on the quarter before;
+  the bear case needs a downturn in gross margin (-1953.0bp now)
+  and inventories (+57.9pp against revenue) giving way. A downturn shows up in glass
+  volume first, then in revenue; the bear needs it in gross margin as well, as tanks run below capacity.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.34  (FY2009E: no guide of reported EPS, FY07's $1.34 stands (FY08 excluded, distorted by one-off items))
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2006 15.4x, 2007 13.8x, 2009 6.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $17.42/share
+  Current $15.33 vs Updated EPP $17.42:  -12%  ✓ BELOW panic floor — deep-value zone
+  Bear $13.27 vs Updated EPP $17.42:  -24%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -48.0      -16.5   BASE floor (vs -32 now)
+  Gross margin change                        -1200.0     +753.0   BASE floor (vs -1953 now)
+  Opex growth less revenue                      22.0       +9.5   BASE floor (vs +12 now)
+  Inventory growth less revenue                 25.0      -32.9   BASE floor (vs +58 now)
+  Operating margin change                   -10910.0    -8605.5   BASE floor (vs -2304 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.34 × (1+0.0%)² = $1.34
+  At 18x P/E (conservative):  $24.12/share
+  + Cumul. dividends (2yr):  +$0.41/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $24.12  (▲8.79 from $15.33)
+  Conservative total return:  +60% over 2yr  = +30%/yr
+
+  At 11.4x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2011E EPS of $0.83,
+  i.e. -21.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $7.36  –  $28.07  (at 38th pct of range)
+  Annual dividend:      $0.20/share  (yield 1.3%)
+  Realized vol:         66% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.04
+  1-sigma range (1yr):  $5.29  –  $25.37  ($15.33 ± 66%)
+  2-sigma range (1yr):  $-4.75  –  $35.41
+  ────────────────────────────────────────────────────────────
+  Bear $13.27 requires:  ~0.2σ price move  (within normal vol range)
+  A maker of LCD glass, optical fiber and ceramic substrates: the stock is +96% off its November
+  low (52 weeks) while revenue went from +0.1% (Q3 FY08) to -31.5% YoY (Q4 FY08), -30.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.34    9.9x  $  13.27    40.7%     14.4%   +26.3pp  EPS +0.0%/yr (worst year FY06-FY07, capped at 0%); P/E to its 10th pct
+  BASE        0.63   18.0x  $  11.34    44.2%     50.1%    -5.9pp  EPS -31.2%/yr (Q4 revenue YoY + margin + buyback); P/E at its 3.3-yr ex-FY08 median
+  BULL        1.79   19.6x  $  35.08    12.7%     29.9%   -17.2pp  EPS +15.5%/yr (FY06-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.79   21.5x  $  38.48     2.4%      5.6%    -3.3pp  EPS +15.5%/yr (no 2-yr run in FY06-FY07: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $15.78  /  Market EV: $20.25  /  Current: $15.33
+  Conservative EV (2yr, ④): $24.12 + $0.41 divs = $24.53 total value
+  Downside (→ Bear $13.27): 13.4%   Upside (→ Bull $35.08): 128.8%   Ratio B 0.10x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $15.33 the market needs $20.27 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.22 against a model
+  read of 2.00: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.10x     -12%    -0.22  MODESTLY OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.29x     -12%    +0.31  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.28x     -12%    -0.33  MODESTLY OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.08x     -12%    -0.19  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.13x     -12%    -0.26  MODESTLY OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.10x     -12%    +0.08  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.10x     -28%    -0.22  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.10x     -12%    -0.12  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY09 print (April) — revenue against the Q4 FY08 revenue growth (no Q1 FY09 revenue guide): -31.5% YoY
+  (2) Gross margin — -1953.0bp in Q4 FY08: volume, mix and factory use, what must hold if revenue does not
+  (3) A Q1 FY09 revenue guide — none in numbers so far
+  (4) Inventories — +26.5% against revenue -31.5% in Q4 FY08 (+57.9pp): tanks are idled if glass demand slows
+  (5) Capital structure at 11x — dividend of $0.05 a quarter: 'Between July 1, 2007 and December 31, 2008, Corning paid a quarterly cash dividend of $0.05 per share on the Company’s common stock.' (FY2008 10-K); on share repurchases: 'on July 30, 2008 we announced authorization to repurchase up to an additional $1 billion of our common stock by December 31, 2009', $625 million left at the end of 2008 (FY2008 10-K)
+  ◉ BUY  |  EPP floor $17.42  |  ADD below ~$9.64  |  TRIM above $35.08
+════════════════════════════════════════════════════════════════════════
+

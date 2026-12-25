@@ -1,0 +1,256 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GLW",
+ "company": "Corning Incorporated",
+ "as_of": "2008-10-03",
+ "price_date": "2008-10-03",
+ "price": 14.81,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); technology-hardware signals with Corning's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Corning is a global, technology-based corporation that operates in four reportable business segments: Display Technologies, Telecommunications, Environmental Technologies and Life Sciences.' 'Corning, including Samsung Corning Precision, is the largest worldwide producer of glass substrates for active matrix LCD displays.' 'Corning is the largest producer of optical fiber and cable products, but faces significant competition due to continued excess capacity in the market place, price pressure and new product innovations.' 'Corning’s ten largest customers account for about 50% of our sales.' 'For the year ended December 31, 2007, we recognized $942 million of equity earnings, of which $927 million came from our two largest investments: Dow Corning Corporation (which makes silicone products) and Samsung Corning Precision (which makes liquid crystal display glass).' (FY2007 10-K). The 10-K does not call its business cyclical, so the kind is the default (the MU, CAT and PPG rule). No disruption theme in the registry covers a maker of LCD glass, optical fiber and ceramic substrates on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Corning is a global, technology-based corporation that operates in four reportable business segments: Display Technologies, Telecommunications, Environmental Technologies and Life Sciences.' 'Corning, including Samsung Corning Precision, is the largest worldwide producer of glass substrates for active matrix LCD displays.' 'Corning is the largest producer of optical fiber and cable products, but faces significant competition due to continued excess capacity in the market place, price pressure and new product innovations.' 'Corning’s ten largest customers account for about 50% of our sales.' 'For the year ended December 31, 2007, we recognized $942 million of equity earnings, of which $927 million came from our two largest investments: Dow Corning Corporation (which makes silicone products) and Samsung Corning Precision (which makes liquid crystal display glass).' (FY2007 10-K). The 10-K does not call its business cyclical, so the kind is the default (the MU, CAT and PPG rule). No disruption theme in the registry covers a maker of LCD glass, optical fiber and ceramic substrates on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.29x; -15% to EPP floor; model-vs-market gap +1.98; conservative 2yr +86%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.29,
+  "ratio_b_fmt": "-0.29x",
+  "epp": 17.42,
+  "epp_gap_pct": -15.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.85,
+  "sca": 0.154,
+  "adj_composite": 3.204,
+  "market_composite": 1.22,
+  "adj_gap": 1.98,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 85.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.34,
+    "pe": 15.5,
+    "price": 20.77,
+    "desc": "EPS +0.0%/yr (worst year FY06-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.56,
+    "pe": 18.1,
+    "price": 28.24,
+    "desc": "EPS +7.9%/yr (Q3 FY08 guide YoY + margin + buyback); P/E at its 2.7-yr median"
+   },
+   "BULL": {
+    "eps": 1.79,
+    "pe": 19.7,
+    "price": 35.26,
+    "desc": "EPS +15.5%/yr (FY06-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.79,
+    "pe": 21.4,
+    "price": 38.31,
+    "desc": "EPS +15.5%/yr (no 2-yr run in FY06-FY07: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.29,
+   "epp_gap_pct": -15.0,
+   "adj_gap": 1.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 85.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.34,
+   "epp_gap_pct": -15.0,
+   "adj_gap": 2.2,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 85.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": -0.27,
+   "epp_gap_pct": -15.0,
+   "adj_gap": 1.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 85.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.31,
+   "epp_gap_pct": -15.0,
+   "adj_gap": 2.2,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 85.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.28,
+   "epp_gap_pct": -15.0,
+   "adj_gap": 1.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 85.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.29,
+   "epp_gap_pct": -15.0,
+   "adj_gap": 2.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 85.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.29,
+   "epp_gap_pct": -30.9,
+   "adj_gap": 1.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 85.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.29,
+   "epp_gap_pct": -15.0,
+   "adj_gap": 1.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 85.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "GLW (retrospective, 2008-10-03) ◉ BUY — Ratio B -0.29x (-40.2% downside to Bear $20.77 / +138.1% upside to Bull $35.26) | Adj composite 3.20 vs market 1.22: gap +1.98 [UNDERVALUED] | -15% above the EPP floor $17.42 (13x FY08E $1.34) | Conservative 2-yr case: +85.6% total (+42.8%/yr) | At 11.1x FY08E the 15% hurdle price $19.59 sits at or below the BASE case; revenue +19.3% YoY in Q2 FY08, forward revenues +6.2-10.8% (Q3 FY08 revenue guide (Q2 FY08 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "GL21",
+   "published": "2008-04-01",
+   "filed": "accepted 2008-03-31 16:51 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, Form 8-K of March 31, 2008 (accession 0000024741-08-000154)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474108000154/mar318k.htm",
+   "supports": "2006 and 2007 by segment under the reporting structure of January 1, 2008"
+  },
+  {
+   "id": "GL20",
+   "published": "2008-02-15",
+   "filed": "accepted 2008-02-14 21:08 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2007 Form 10-K (accession 0001193125-08-031868)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000119312508031868/d10k.htm",
+   "supports": "the 2007 history vintage"
+  },
+  {
+   "id": "GL13",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 16:04 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2006 Form 10-K (accession 0001206774-07-000512)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677407000512/corning_10k.htm",
+   "supports": "the 2006 history vintage; rule T: 2005-2006; the losses of 2002-2004"
+  },
+  {
+   "id": "GL12",
+   "published": "2007-01-24",
+   "filed": "accepted 2007-01-24 06:45 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2006 results (8-K) (accession 0000024741-07-000082)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474107000082/ye068k.txt",
+   "supports": "Q4 2006 sales, the year-ago base of the Q4 2007 guides; the special items of 2005 and 2006"
+  },
+  {
+   "id": "GL9",
+   "published": "2006-05-10",
+   "filed": "accepted 2006-05-09 16:37 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2005 Form 10-K/A, restated (accession 0000024741-06-000223)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474106000223/ka0510k.txt",
+   "supports": "rule T: 2004 sales, costs and operating income, 2005 inventories; the loss of 2001"
+  },
+  {
+   "id": "GL19",
+   "published": "2008-01-28",
+   "filed": "accepted 2008-01-28 07:43 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2007 results (8-K) (accession 0000024741-08-000047)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474108000047/q4078k.htm",
+   "supports": "the Q4 2007 print, the 2007 figures and the Q1 2008 outlook"
+  },
+  {
+   "id": "GL17",
+   "published": "2007-10-24",
+   "filed": "accepted 2007-10-24 07:03 ET, before the open",
+   "title": "Corning Incorporated, Q3 2007 results (8-K) (accession 0000024741-07-000429)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474107000429/q38k.htm",
+   "supports": "the Q3 2007 print and the Q4 2007 outlook"
+  },
+  {
+   "id": "GL22",
+   "published": "2008-04-29",
+   "filed": "accepted 2008-04-29 06:50 ET, before the open",
+   "title": "Corning Incorporated, Q1 2008 results (8-K) (accession 0000024741-08-000180)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474108000180/q1088k.htm",
+   "supports": "the Q1 2008 print and the Q2 2008 outlook"
+  },
+  {
+   "id": "GL14",
+   "published": "2007-04-25",
+   "filed": "accepted 2007-04-25 06:55 ET, before the open",
+   "title": "Corning Incorporated, Q1 2007 results (8-K) (accession 0000024741-07-000256)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474107000256/q1078k.htm",
+   "supports": "Q1 2007 sales, the year-ago base of the Q1 2008 guide"
+  },
+  {
+   "id": "GL23",
+   "published": "2008-07-30",
+   "filed": "accepted 2008-07-30 07:19 ET, before the open",
+   "title": "Corning Incorporated, Q2 2008 results (8-K) (accession 0000024741-08-000246)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474108000246/q2088k.htm",
+   "supports": "the Q2 2008 print, the Q3 2008 outlook and a further $1 billion of repurchases authorized"
+  },
+  {
+   "id": "GL16",
+   "published": "2007-07-25",
+   "filed": "accepted 2007-07-25 06:57 ET, before the open",
+   "title": "Corning Incorporated, Q2 2007 results (8-K) (accession 0000024741-07-000347)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474107000347/q28k.htm",
+   "supports": "the Q2 2007 print"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-10-03",
+   "title": "Yahoo Finance daily prices, GLW and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/GLW/history",
+   "supports": "close $14.81 as traded on AS_OF, 52-week range, realized vol, beta, the 2.7-yr P/E distribution from 2006-01-03"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2009 after 2008 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}
