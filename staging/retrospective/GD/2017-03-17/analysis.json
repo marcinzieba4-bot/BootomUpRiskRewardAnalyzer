@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GD",
+ "company": "General Dynamics Corporation",
+ "as_of": "2017-03-17",
+ "price_date": "2017-03-17",
+ "price": 193.27,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); defense and business-aviation signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Levels of U.S. defense spending are driven by threats to national security' (FY2016 10-K, Item 1A): the 10-K does not call its markets cyclical, so DURABLE (the LMT reading); '60 percent of our consolidated revenue in 2016 was from the U.S. government' (Item 1A); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, ECOMMERCE (live from 2015-01-01) to e-commerce displacing physical retail, malls, grocery and distribution, STREAMING (live from 2015-08-04) to streaming displacing linear television and pay-TV bundles and ENERGY_TRANSITION (live from 2015-12-12) to decarbonisation stranding oil, gas and coal reserves and refining, none of them to defense systems, ships or business jets (CLOUD: the group’s information-technology services go mostly to government agencies, and the FY2016 10-K names the cloud three times, as a service General Dynamics itself offers and as a demand its security products meet; ECOMMERCE: the FY2016 10-K does not name it; STREAMING: the FY2016 10-K does not name it; ENERGY_TRANSITION: the FY2016 10-K names no climate or carbon rule; it names stricter emission limits as a chance for its shipyards), so no disruption theme in scope is live",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Levels of U.S. defense spending are driven by threats to national security' (FY2016 10-K, Item 1A): the 10-K does not call its markets cyclical, so DURABLE (the LMT reading); '60 percent of our consolidated revenue in 2016 was from the U.S. government' (Item 1A); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, ECOMMERCE (live from 2015-01-01) to e-commerce displacing physical retail, malls, grocery and distribution, STREAMING (live from 2015-08-04) to streaming displacing linear television and pay-TV bundles and ENERGY_TRANSITION (live from 2015-12-12) to decarbonisation stranding oil, gas and coal reserves and refining, none of them to defense systems, ships or business jets (CLOUD: the group’s information-technology services go mostly to government agencies, and the FY2016 10-K names the cloud three times, as a service General Dynamics itself offers and as a demand its security products meet; ECOMMERCE: the FY2016 10-K does not name it; STREAMING: the FY2016 10-K does not name it; ENERGY_TRANSITION: the FY2016 10-K names no climate or carbon rule; it names stricter emission limits as a chance for its shipyards), so no disruption theme in scope is live. durable franchise (obsolescence risk 2/5); price rich; +118% to EPP floor; model-vs-market gap -2.12; conservative 2yr -27%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 88.83,
+  "epp_gap_pct": 117.6,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.75,
+  "sca": 0.1,
+  "adj_composite": 1.65,
+  "market_composite": 3.77,
+  "adj_gap": -2.12,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -27.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 8.96,
+    "pe": 9.2,
+    "price": 82,
+    "desc": "EPS -4.7%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.62,
+    "pe": 12.3,
+    "price": 143,
+    "desc": "EPS +8.5%/yr (Q4 net sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 11.62,
+    "pe": 15.2,
+    "price": 177,
+    "desc": "EPS +8.5%/yr (FY07-FY16 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 12.75,
+    "pe": 16.2,
+    "price": 207,
+    "desc": "EPS +13.6%/yr (best 2-yr run FY07-FY16); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 117.6,
+   "adj_gap": -2.12,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 117.6,
+   "adj_gap": -2.12,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 117.6,
+   "adj_gap": -2.12,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 117.6,
+   "adj_gap": -2.28,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 117.6,
+   "adj_gap": -2.12,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 117.6,
+   "adj_gap": -1.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 63.2,
+   "adj_gap": -2.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 117.6,
+   "adj_gap": -2.12,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "GD (retrospective, 2017-03-17) ✕ AVOID — Ratio B infx (57.6% downside to Bear $82 / +-8.4% upside to Bull $177) | Adj composite 1.65 vs market 3.77: gap -2.12 [OVERVALUED] | +118% above the EPP floor $89 (9x FY17E $9.87) | Conservative 2-yr case: -27.3% total (-13.6%/yr) | At 19.6x FY17E the 15% hurdle price $256 sits above the BULL case; backlog -9.6% in Q4 2016, forward revenues +5.4% (no FY17 revenue guide in numbers, Q4 2016 growth); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, ECOMMERCE (live from 2015-01-01) to e-commerce displacing physical retail, malls, grocery and distribution, STREAMING (live from 2015-08-04) to streaming displacing linear television and pay-TV bundles and ENERGY_TRANSITION (live from 2015-12-12) to decarbonisation stranding oil, gas and coal reserves and refining, none of them to defense systems, ships or business jets (CLOUD: the group’s information-technology services go mostly to government agencies, and the FY2016 10-K names the cloud three times, as a service General Dynamics itself offers and as a demand its security products meet; ECOMMERCE: the FY2016 10-K does not name it; STREAMING: the FY2016 10-K does not name it; ENERGY_TRANSITION: the FY2016 10-K names no climate or carbon rule; it names stricter emission limits as a chance for its shipyards), so no theme in scope has dated evidence.",
+ "sources": [
+  {
+   "id": "GD93",
+   "published": "2017-02-06",
+   "filed": "accepted 2017-02-06 09:42 ET, during the session",
+   "title": "General Dynamics Corporation, FY2016 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053317000006/0000040533-17-000006.txt",
+   "supports": "the FY2016 history vintage: 2012-2016; sales by group expected for 2017 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD53",
+   "published": "2012-02-17",
+   "filed": "accepted 2012-02-17 08:32 ET, before the open",
+   "title": "General Dynamics Corporation, FY2011 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312512066385/0001193125-12-066385.txt",
+   "supports": "the FY2011 history vintage: 2007-2011; sales by group expected for 2012 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD60",
+   "published": "2013-01-23",
+   "filed": "accepted 2013-01-23 10:34 ET, during the session",
+   "title": "General Dynamics Corporation, Q4 and full-year 2012 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312513020202/0001193125-13-020202.txt",
+   "supports": "the Q4 2012 print, the 2012 figures as reported and without the charges it lists, and the 2013 EPS guide"
+  },
+  {
+   "id": "GD61",
+   "published": "2013-02-08",
+   "filed": "accepted 2013-02-08 09:16 ET, before the open",
+   "title": "General Dynamics Corporation, FY2012 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053313000005/0000040533-13-000005.txt",
+   "supports": "the FY2012 history vintage: 2008-2012; sales growth by group expected for 2013 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD69",
+   "published": "2014-02-07",
+   "filed": "accepted 2014-02-07 09:05 ET, before the open",
+   "title": "General Dynamics Corporation, FY2013 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053314000002/0000040533-14-000002.txt",
+   "supports": "the FY2013 history vintage: 2009-2013; sales by group expected for 2014 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD77",
+   "published": "2015-02-09",
+   "filed": "accepted 2015-02-09 12:08 ET, during the session",
+   "title": "General Dynamics Corporation, FY2014 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053315000009/0000040533-15-000009.txt",
+   "supports": "the FY2014 history vintage: 2010-2014; sales by group expected for 2015 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD85",
+   "published": "2016-02-08",
+   "filed": "accepted 2016-02-08 11:26 ET, during the session",
+   "title": "General Dynamics Corporation, FY2015 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053316000056/0000040533-16-000056.txt",
+   "supports": "the FY2015 history vintage: 2011-2015; sales by group expected for 2016 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD92",
+   "published": "2017-01-27",
+   "filed": "accepted 2017-01-27 08:35 ET, before the open",
+   "title": "General Dynamics Corporation, Q4 and full-year 2016 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053317000002/0000040533-17-000002.txt",
+   "supports": "the Q4 2016 print and the 2016 figures, also restated for the revenue standard adopted on January 1, 2017 (text only)"
+  },
+  {
+   "id": "GD86",
+   "published": "2016-04-27",
+   "filed": "accepted 2016-04-27 08:36 ET, before the open",
+   "title": "General Dynamics Corporation, Q1 2016 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053316000063/0000040533-16-000063.txt",
+   "supports": "the Q1 2016 print and the $0.76 quarterly dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2017-03-17",
+   "title": "Yahoo Finance daily prices, GD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/GD/history",
+   "supports": "close $193.27 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
