@@ -7606,6 +7606,36 @@
     "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-14-029026; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
    },
    {
+    "term": "Sierra Trading Post",
+    "first_seen": "2013-02-27",
+    "approx": true,
+    "note": "a retailer TJX bought in December 2012 (TJX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 109198 (from 2001; searched 2026-12-25), 0001157523-13-001070; a release or an announcement can precede the filing, so an upper bound and approx; no fact sheet, builder, template or model of any ticker contains it"
+   },
+   {
+    "term": "tkmaxx.com",
+    "first_seen": "2014-02-26",
+    "approx": true,
+    "note": "TJX's online store in Europe (TJX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 109198 (from 2001; searched 2026-12-25), 0001157523-14-000807; a release or an announcement can precede the filing, so an upper bound and approx; no fact sheet, builder, template or model of any ticker contains it"
+   },
+   {
+    "term": "TJX International",
+    "first_seen": "2016-02-24",
+    "approx": true,
+    "note": "TJX's segment name for Europe and Australia (TJX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 109198 (from 2001; searched 2026-12-25), 0001157523-16-004715; a release or an announcement can precede the filing, so an upper bound and approx; no fact sheet, builder, template or model of any ticker contains it"
+   },
+   {
+    "term": "Brands for Less",
+    "first_seen": "2024-08-21",
+    "approx": true,
+    "note": "a retailer TJX invested in (TJX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 109198 (from 2001; searched 2026-12-25), 0000109198-24-000044; a release or an announcement can precede the filing, so an upper bound and approx; no fact sheet, builder, template or model of any ticker contains it"
+   },
+   {
+    "term": "Grupo Axo",
+    "first_seen": "2024-08-30",
+    "approx": true,
+    "note": "TJX's joint-venture partner in Mexico (TJX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 109198 (from 2001; searched 2026-12-25), 0000109198-24-000048; a release or an announcement can precede the filing, so an upper bound and approx; no fact sheet, builder, template or model of any ticker contains it"
+   },
+   {
     "term": "Mekinist",
     "first_seen": "2014-04-22",
     "approx": true,

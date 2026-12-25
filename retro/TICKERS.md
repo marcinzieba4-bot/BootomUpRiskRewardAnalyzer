@@ -6669,7 +6669,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   STT (in progress)
 <!-- STT notes end -->
 <!-- TJX notes start -->
-  TJX (in progress)
+  TJX (The TJX Companies, Inc., NYSE: TJX, CIK 109198), the two-hundred-and-second ticker, sits in `staging/retrospective/TJX` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on the HD
+  machinery (`build_tjx.py`, `tjx_engine.py.tmpl`, `retro/generators/tjx/`). The fiscal year ends on the last Saturday in January and carries that year's number (fiscal 2008 ended 2008-01-26). Prices are as traded by
+  the existing split rule; 92 of 96 quarterly high and low readings in the 10-Ks match. EPS is from continuing operations, at the company's figure without one-offs where it prints one: 2008 $1.91, then $1.93 without
+  Bob's Stores (reported $1.66, $1.68); 2009 $2.01 ($2.08). Figures that also remove currency effects are not used. Current EPS is the midpoint of the fiscal-year range; none for fiscal 2010 before 2009-08-18, so
+  $2.01 stands. Total sales are never guided: BASE takes the latest quarter's net sales growth. Signals: comparable store sales, gross margin, net sales, inventory less sales, operating margin; rule T over fiscal
+  1998-2007. BEAR rests on the stock option expense seam at 2002. Inventory growth is n/r from Q3 FY09 to Q2 FY10 (Bob's Stores sold). DURABLE; no theme in scope; five later names join the anachronism list.
+  CHEAP 86, FAIR 6, RICH 13: a five-year window moves 16 classes, reported EPS 10. Outcomes, SERIES.md and FINDINGS.md are hindsight. Any TJX profile or report in the repository is a 2026 analysis, never an
+  input (retro/README.md, "TJX").
 <!-- TJX notes end -->
 <!-- ALL notes start -->
   ALL (The Allstate Corporation, NYSE: ALL, CIK 899051), the two-hundred-and-third ticker, sits in `staging/retrospective/ALL` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
