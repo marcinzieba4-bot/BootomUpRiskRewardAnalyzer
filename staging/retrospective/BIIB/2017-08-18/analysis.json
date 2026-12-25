@@ -1,0 +1,247 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BIIB",
+ "company": "Biogen Inc.",
+ "as_of": "2017-08-18",
+ "price_date": "2017-08-18",
+ "price": 281.77,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biotechnology signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Biogen is a global biopharmaceutical company focused on discovering, developing, manufacturing and delivering therapies to people living with serious neurological, rare and autoimmune diseases.' (FY2016 10-K, Item 1); its risk factors: 'Further, following the completion of the spin-off of our hemophilia business, our revenues will be further reliant and concentrated on sales of our MS products in an increasingly competitive market, and revenue from sales of our product for spinal muscular atrophy.' and 'Sales of our products depend, to a significant extent, on adequate coverage, pricing and reimbursement from third-party payors, which are subject to increasing and intense pressure from political, social, competitive and other sources'; the 10-K nowhere calls the business cyclical; no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': CLOUD names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2011 contains the word 'cloud'; ECOMMERCE names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2013 contains the word 'e-commerce'; STREAMING names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the word 'streaming'; ENERGY_TRANSITION names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the words 'climate change'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Biogen is a global biopharmaceutical company focused on discovering, developing, manufacturing and delivering therapies to people living with serious neurological, rare and autoimmune diseases.' (FY2016 10-K, Item 1); its risk factors: 'Further, following the completion of the spin-off of our hemophilia business, our revenues will be further reliant and concentrated on sales of our MS products in an increasingly competitive market, and revenue from sales of our product for spinal muscular atrophy.' and 'Sales of our products depend, to a significant extent, on adequate coverage, pricing and reimbursement from third-party payors, which are subject to increasing and intense pressure from political, social, competitive and other sources'; the 10-K nowhere calls the business cyclical; no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': CLOUD names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2011 contains the word 'cloud'; ECOMMERCE names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2013 contains the word 'e-commerce'; STREAMING names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the word 'streaming'; ENERGY_TRANSITION names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the words 'climate change'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.09x; +16% to EPP floor; model-vs-market gap -0.04; conservative 2yr +27%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.09,
+  "ratio_b_fmt": "0.09x",
+  "epp": 242.9,
+  "epp_gap_pct": 16.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.45,
+  "sca": 0.105,
+  "adj_composite": 1.555,
+  "market_composite": 1.59,
+  "adj_gap": -0.04,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 26.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 17.35,
+    "pe": 14.1,
+    "price": 245,
+    "desc": "EPS +0.0%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 19.52,
+    "pe": 19.7,
+    "price": 385,
+    "desc": "EPS +6.1%/yr (FY17 revenue guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 27.92,
+    "pe": 25.3,
+    "price": 706,
+    "desc": "EPS +26.9%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 37.26,
+    "pe": 27.8,
+    "price": 1036,
+    "desc": "EPS +46.5%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.09,
+   "epp_gap_pct": 16.0,
+   "adj_gap": -0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": 16.0,
+   "adj_gap": 0.25,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": 16.0,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 16.0,
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 16.0,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": 16.0,
+   "adj_gap": 0.26,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -4.5,
+   "adj_gap": 0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.09,
+   "epp_gap_pct": 16.0,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "BIIB (retrospective, 2017-08-18) ◉ BUY — Ratio B 0.09x (13.0% downside to Bear $245 / +150.6% upside to Bull $706) | Adj composite 1.55 vs market 1.59: gap -0.04 [FAIRLY VALUED] | +16% above the EPP floor $243 (14x FY17E $17.35) | Conservative 2-yr case: +26.7% total (+13.4%/yr) | At 16.2x FY17E the 15% hurdle price $373 sits at or below the BASE case; product revenues +7.0% in Q2 2017, forward revenues +0.4-3.1% (FY17 revenue guide on FY16's $11.449B as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BI51",
+   "published": "2017-02-03",
+   "filed": "2017-02-02 16:24 ET, after the close",
+   "title": "Biogen Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504517000009/biib-20161231x10k.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI23",
+   "published": "2010-02-10",
+   "filed": "2010-02-09 17:21 ET, after the close",
+   "title": "Biogen Idec Inc. FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000095012310010528/b77985e10vk.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI26",
+   "published": "2013-02-05",
+   "filed": "2013-02-05 06:42 ET, before the open",
+   "title": "Biogen Idec Inc. FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504513000006/biib-20121231x10k.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI48",
+   "published": "2014-02-07",
+   "filed": "2014-02-06 17:28 ET, after the close",
+   "title": "Biogen Idec Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504514000004/biib-20131231x10k.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI49",
+   "published": "2015-02-05",
+   "filed": "2015-02-04 16:39 ET, after the close",
+   "title": "Biogen Idec Inc. FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504515000005/biib-20141231x10k.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI50",
+   "published": "2016-02-04",
+   "filed": "2016-02-03 16:25 ET, after the close",
+   "title": "Biogen Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504516000042/biib-20151231x10k.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI64",
+   "published": "2017-01-26",
+   "filed": "2017-01-26 06:34 ET, before the open",
+   "title": "Biogen Inc. Q4 2016 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504517000003/q42016pressrelease.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  {
+   "id": "BI65",
+   "published": "2017-04-25",
+   "filed": "2017-04-25 07:38 ET, before the open",
+   "title": "Biogen Inc. Q1 2017 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504517000014/q12017pressrelease.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues"
+  },
+  {
+   "id": "BI66",
+   "published": "2017-07-25",
+   "filed": "2017-07-25 07:02 ET, before the open",
+   "title": "Biogen Inc. Q2 2017 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504517000022/q22017pressrelease.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  {
+   "id": "BI72",
+   "published": "2017-02-02",
+   "filed": "2017-02-02 07:46 ET, before the open",
+   "title": "Biogen Inc. 8-K of 2017-02-02 (Items 1.01, 2.01 and 8.01: Bioverativ separated)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504517000007/a8-kbioverativspinxoff.htm",
+   "supports": "the distribution, its ratio and its date"
+  },
+  {
+   "id": "W0",
+   "published": "2017-08-18",
+   "title": "Yahoo Finance daily prices, BIIB and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BIIB/history",
+   "supports": "close $281.77 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

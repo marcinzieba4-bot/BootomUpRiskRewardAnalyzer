@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 Each print's total revenues are raised by $10M (with every field derived from them) and its quarter EPS by $0.01; its product revenues and its
 joint business revenues by $10M; each Q4 print's full-year EPS by $0.10; each vintage's last year's EPS and revenue; each GAAP EPS range's ends by
 $0.10 and each revenue growth guide's by 1 point; each floor turned into a range at the floor, and each guide in words into a 1% growth figure;
-each company action's text (from 2010).
+each company action's text (from 2010); each revenue guide in dollars by $0.1B, the change of name, the distribution's text, each vintage's
+margin words and each print's name for the joint business line (from 2014).
 --part K/N runs every N-th control from the K-th (0-based), so that parts can run side by side.
 """
 import argparse, contextlib, copy, io, json, os, shutil, sys, tempfile
@@ -77,13 +78,28 @@ for i, gd in enumerate(facts0["guides"]):
         CS.append((f"{lab}, both EPS ends +$0.10", gd["published"], lambda f, i=i: f["guides"][i].update(eps_guide=[round(x + 0.1, 2) for x in f["guides"][i]["eps_guide"]])))
     else:
         CS.append((f"{lab}, the floor as a range", gd["published"], lambda f, i=i: f["guides"][i].update(eps_guide=[f["guides"][i]["eps_bound"]] * 2)))
-    if "rev_growth_guide" in gd:
+    if "rev_guide_usd_b" in gd:
+        CS.append((f"{lab}, both revenue ends +$0.1B", gd["published"], lambda f, i=i: f["guides"][i].update(rev_guide_usd_b=[round(x + 0.1, 1) for x in f["guides"][i]["rev_guide_usd_b"]])))
+    elif "rev_growth_guide" in gd:
         CS.append((f"{lab}, both growth ends +1pp", gd["published"], lambda f, i=i: f["guides"][i].update(rev_growth_guide=[x + 1 for x in f["guides"][i]["rev_growth_guide"]])))
     else:
         CS.append((f"{lab}, the words as 1% growth", gd["published"], lambda f, i=i: f["guides"][i].update(rev_growth_guide=[1, 1])))
 for i, c in enumerate(facts0.get("company_actions", [])):
     if a.frm <= c["published"] <= a.to:
         CS.append((f"company action {c['name']}, its text", c["published"], lambda f, i=i: f["company_actions"][i].update(text="CONTROL")))
+for i, c in enumerate(facts0.get("company_names", [])):       # the later vintages carry the new name themselves
+    if a.frm <= c["published"] <= a.to:
+        CS.append((f"the change of name to {c['company']}", c["published"],
+                   lambda f, i=i: (f["company_names"][i].update(company="CONTROL"), [v.update(company="CONTROL") for v in f["history_vintages"] if v["published"] >= f["company_names"][i]["published"]])))
+for i, c in enumerate(facts0.get("distributions", [])):
+    if a.frm <= c["published"] <= a.to:
+        CS.append((f"the distribution of {c['name']}, its text", c["published"], lambda f, i=i: f["distributions"][i].update(quote="CONTROL")))
+for i, v in enumerate(facts0["history_vintages"]):
+    if a.frm <= v["published"] <= a.to and "margin_tail" in v:
+        CS.append((f"{v['fy_label']} vintage, its margin words", v["published"], lambda f, i=i: f["history_vintages"][i].update(margin_tail="CONTROL")))
+for i, p in enumerate(facts0["prints"]):
+    if a.frm <= p["published"] <= a.to and "jv_name" in p:
+        CS.append((f"{p['quarter']} print, the anti-CD20 line's name", p["published"], lambda f, i=i: f["prints"][i].update(jv_name="Anti-CONTROL")))
 _k, _n = map(int, a.part.split("/"))
 CS = CS[:1] + CS[1:][_k::_n]
 
