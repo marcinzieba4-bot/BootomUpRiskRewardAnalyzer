@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $72.40 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.17 | 4.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.3% | +37.7pp | +48.5% | ✗ |
 | 2013-12-27 | $74.35 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.23 | 5.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.8% | +29.5pp | +44.9% | ✗ |
 | 2013-12-31 | $76.40 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.31 | 7.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.5% | +26.6pp | +41.1% | ✗ |
+| 2014-01-10 | $75.39 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.27 | 6.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.0% | +26.4pp | +43.3% | ✗ |
+| 2014-01-17 | $73.98 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.23 | 5.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.3% | +23.7pp | +46.1% | ✗ |
+| 2014-01-24 | $72.72 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.19 | 4.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.7% | +25.7pp | +48.7% | ✗ |
+| 2014-01-31 | $72.61 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.19 | 4.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.4% | +22.2pp | +48.9% | ✗ |
+| 2014-02-07 | $75.67 | The Walt Disney Company, Q1 fiscal 2014 results | 2.75 | -0.67 | 6.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.4% | +18.3pp | +42.8% | ✗ |
+| 2014-02-14 | $79.23 | The Walt Disney Company, Q1 fiscal 2014 results | 2.75 | -0.80 | 13.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.2% | +12.4pp | +36.1% | ✗ |
+| 2014-02-21 | $80.13 | The Walt Disney Company, Q1 fiscal 2014 results | 2.75 | -0.84 | 18.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.7% | +12.9pp | +34.4% | ✗ |
+| 2014-02-28 | $80.81 | The Walt Disney Company, Q1 fiscal 2014 results | 2.75 | -0.87 | 24.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.1% | +12.0pp | +33.0% | ✗ |
+| 2014-03-07 | $82.21 | The Walt Disney Company, Q1 fiscal 2014 results | 2.75 | -0.93 | 68.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.0% | +13.1pp | +30.5% | ✗ |
+| 2014-03-14 | $80.07 | The Walt Disney Company, Q1 fiscal 2014 results | 2.75 | -0.84 | 17.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.6% | +12.5pp | +33.9% | ✗ |
+| 2014-03-21 | $80.35 | The Walt Disney Company, Q1 fiscal 2014 results | 2.75 | -0.85 | 19.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.7% | +11.3pp | +33.2% | ✗ |
+| 2014-03-28 | $78.99 | The Walt Disney Company, Q1 fiscal 2014 results | 2.75 | -0.79 | 12.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.4% | +13.3pp | +35.3% | ✗ |
+| 2014-04-04 | $80.43 | The Walt Disney Company, Q1 fiscal 2014 results | 2.75 | -0.85 | 20.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.8% | +10.7pp | +32.7% | ✗ |
+| 2014-04-11 | $77.01 | The Walt Disney Company, Q1 fiscal 2014 results | 2.75 | -0.72 | 8.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.3% | +11.3pp | +38.3% | ✗ |
+| 2014-04-17 | $79.99 | The Walt Disney Company, Q1 fiscal 2014 results | 2.75 | -0.83 | 17.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.4% | +10.5pp | +33.0% | ✗ |
+| 2014-04-25 | $78.23 | The Walt Disney Company, Q1 fiscal 2014 results | 2.75 | -0.76 | 10.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.9% | +20.5pp | +35.9% | ✗ |
+| 2014-05-02 | $80.31 | The Walt Disney Company, Q1 fiscal 2014 results | 2.75 | -0.84 | 19.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.1% | +18.1pp | +32.2% | ✗ |
+| 2014-05-08 | $81.60 | The Walt Disney Company, Q2 fiscal 2014 results | 2.75 | -0.85 | 38.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.4% | +18.4pp | +30.0% | ✗ |
+| 2014-05-16 | $80.39 | The Walt Disney Company, Q2 fiscal 2014 results | 2.75 | -0.78 | 20.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.0% | +13.6pp | +31.8% | ✗ |
+| 2014-05-23 | $83.32 | The Walt Disney Company, Q2 fiscal 2014 results | 2.75 | -0.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | +9.9pp | +26.9% | ✗ |
+| 2014-05-30 | $84.01 | The Walt Disney Company, Q2 fiscal 2014 results | 2.75 | -0.91 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.4% | +9.0pp | +25.6% | ✗ |
+| 2014-06-06 | $84.61 | The Walt Disney Company, Q2 fiscal 2014 results | 2.75 | -0.94 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.7% | +7.3pp | +24.5% | ✗ |
+| 2014-06-13 | $82.80 | The Walt Disney Company, Q2 fiscal 2014 results | 2.75 | -0.86 | 274.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.9% | +9.2pp | +26.9% | ✗ |
+| 2014-06-20 | $82.82 | The Walt Disney Company, Q2 fiscal 2014 results | 2.75 | -0.86 | 304.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.3% | +12.9pp | +26.6% | ✗ |
+| 2014-06-27 | $85.30 | The Walt Disney Company, Q2 fiscal 2014 results | 2.75 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.6% | +7.4pp | +22.5% | ✗ |
+| 2014-07-03 | $86.84 | The Walt Disney Company, Q2 fiscal 2014 results | 2.75 | -1.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.8% | +5.6pp | +20.0% | ✗ |
+| 2014-07-11 | $86.89 | The Walt Disney Company, Q2 fiscal 2014 results | 2.75 | -1.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.8% | +6.0pp | +19.5% | ✗ |
+| 2014-07-18 | $85.81 | The Walt Disney Company, Q2 fiscal 2014 results | 2.75 | -1.24 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.5% | +6.8pp | +20.6% | ✗ |
+| 2014-07-25 | $86.23 | The Walt Disney Company, Q2 fiscal 2014 results | 2.75 | -1.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.7% | +2.9pp | +19.5% | ✗ |
+| 2014-08-01 | $85.38 | The Walt Disney Company, Q2 fiscal 2014 results | 2.75 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.7% | -1.4pp | +20.2% | ✓ |
+| 2014-08-07 | $85.51 | The Walt Disney Company, Q3 fiscal 2014 results | 2.45 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.8% | -2.8pp | +19.6% | ✓ |
+| 2014-08-15 | $89.28 | The Walt Disney Company, Q3 fiscal 2014 results | 2.45 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.4% | -3.9pp | +14.3% | ✓ |
+| 2014-08-22 | $90.49 | The Walt Disney Company, Q3 fiscal 2014 results | 2.45 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.5% | -4.4pp | +12.6% | ✓ |
+| 2014-08-29 | $89.88 | The Walt Disney Company, Q3 fiscal 2014 results | 2.45 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.1% | -3.8pp | +13.3% | ✓ |
+| 2014-09-05 | $90.94 | The Walt Disney Company, Q3 fiscal 2014 results | 2.45 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.4% | -5.4pp | +11.8% | ✓ |
+| 2014-09-12 | $89.67 | The Walt Disney Company, Q3 fiscal 2014 results | 2.45 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.0% | -4.8pp | +13.2% | ✓ |
+| 2014-09-19 | $90.49 | The Walt Disney Company, Q3 fiscal 2014 results | 2.45 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.9% | -4.7pp | +11.9% | ✓ |
+| 2014-09-26 | $88.74 | The Walt Disney Company, Q3 fiscal 2014 results | 2.45 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.3% | -5.3pp | +14.0% | ✓ |
+| 2014-10-03 | $88.45 | The Walt Disney Company, Q3 fiscal 2014 results | 2.45 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.2% | -5.9pp | +14.1% | ✓ |
+| 2014-10-10 | $86.27 | The Walt Disney Company, Q3 fiscal 2014 results | 2.45 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.0% | -7.0pp | +16.7% | ✓ |
+| 2014-10-17 | $83.83 | The Walt Disney Company, Q3 fiscal 2014 results | 2.45 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.2% | -5.0pp | +19.8% | ✓ |
+| 2014-10-24 | $88.61 | The Walt Disney Company, Q3 fiscal 2014 results | 2.45 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.0% | -4.7pp | +12.9% | ✓ |
+| 2014-10-31 | $91.38 | The Walt Disney Company, Q3 fiscal 2014 results | 2.45 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.2% | -3.4pp | +9.0% | ✓ |
+| 2014-11-07 | $90.00 | The Walt Disney Company, Q4 and full-year fiscal 2014 results | 2.45 | -0.96 | 3.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.5% | -0.5pp | +10.2% | ✓ |
+| 2014-11-14 | $90.80 | The Walt Disney Company, Q4 and full-year fiscal 2014 results | 2.45 | -0.99 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.4% | +1.2pp | +8.8% | ✗ |
+| 2014-11-21 | $88.96 | The Walt Disney Company, Q4 and full-year fiscal 2014 results | 2.45 | -0.92 | 3.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.4% | +2.7pp | +10.6% | ✗ |
+| 2014-11-28 | $92.51 | The Walt Disney Company, Q4 and full-year fiscal 2014 results | 2.45 | -1.05 | 4.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.5% | -0.1pp | +6.0% | ✓ |
+| 2014-12-05 | $93.76 | The Walt Disney Company, Q4 and full-year fiscal 2014 results | 2.45 | -1.09 | 4.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.1% | -0.3pp | +4.3% | ✓ |
+| 2014-12-12 | $91.49 | The Walt Disney Company, Q4 and full-year fiscal 2014 results | 2.45 | -1.01 | 3.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.9% | -0.0pp | +6.7% | ✗ |
+| 2014-12-19 | $92.89 | The Walt Disney Company, Q4 and full-year fiscal 2014 results | 2.45 | -1.06 | 4.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.4% | +3.0pp | +5.0% | ✗ |
+| 2014-12-26 | $95.03 | The Walt Disney Company, Q4 and full-year fiscal 2014 results | 2.45 | -1.14 | 5.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.7% | +1.2pp | +2.6% | ✗ |
+| 2015-01-02 | $93.75 | The Walt Disney Company, Q4 and full-year fiscal 2014 results | 2.45 | -1.09 | 4.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.2% | +1.2pp | +4.0% | ✗ |
+| 2015-01-09 | $94.25 | The Walt Disney Company, Q4 and full-year fiscal 2014 results | 2.45 | -1.11 | 5.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.0% | +2.8pp | +3.6% | ✗ |
+| 2015-01-16 | $95.18 | The Walt Disney Company, Q4 and full-year fiscal 2014 results | 2.45 | -1.14 | 5.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.5% | -0.4pp | +2.7% | ✓ |
+| 2015-01-23 | $94.72 | The Walt Disney Company, Q4 and full-year fiscal 2014 results | 2.45 | -1.12 | 5.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.1% | +1.5pp | +3.5% | ✗ |
+| 2015-01-30 | $90.96 | The Walt Disney Company, Q4 and full-year fiscal 2014 results | 2.45 | -0.99 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.1% | +6.6pp | +8.0% | ✗ |
+| 2015-02-05 | $102.64 | The Walt Disney Company, Q1 fiscal 2015 results | 2.65 | -1.33 | 20.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.2% | -5.3pp | -4.0% | ✓ |
+| 2015-02-13 | $104.17 | The Walt Disney Company, Q1 fiscal 2015 results | 2.65 | -1.33 | 37.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.0% | -7.1pp | -5.0% | ✓ |
+| 2015-02-20 | $104.55 | The Walt Disney Company, Q1 fiscal 2015 results | 2.65 | -1.33 | 47.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.0% | -7.4pp | -5.1% | ✓ |
+| 2015-02-27 | $104.08 | The Walt Disney Company, Q1 fiscal 2015 results | 2.65 | -1.33 | 35.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.7% | -8.1pp | -4.4% | ✓ |
+| 2015-03-06 | $103.82 | The Walt Disney Company, Q1 fiscal 2015 results | 2.65 | -1.33 | 31.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.4% | -9.4pp | -3.9% | ✓ |
+| 2015-03-13 | $106.44 | The Walt Disney Company, Q1 fiscal 2015 results | 2.65 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.5% | -12.3pp | -6.0% | ✓ |
+| 2015-03-20 | $108.43 | The Walt Disney Company, Q1 fiscal 2015 results | 2.65 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.6% | -10.1pp | -7.5% | ✓ |
+| 2015-03-27 | $105.48 | The Walt Disney Company, Q1 fiscal 2015 results | 2.65 | -1.33 | 135.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.3% | -8.6pp | -4.7% | ✓ |
+| 2015-04-02 | $106.00 | The Walt Disney Company, Q1 fiscal 2015 results | 2.65 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.7% | -8.8pp | -4.9% | ✓ |
+| 2015-04-10 | $106.95 | The Walt Disney Company, Q1 fiscal 2015 results | 2.65 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.8% | -8.5pp | -5.4% | ✓ |
+| 2015-04-17 | $106.69 | The Walt Disney Company, Q1 fiscal 2015 results | 2.65 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.3% | -7.7pp | -5.0% | ✓ |
+| 2015-04-24 | $109.53 | The Walt Disney Company, Q1 fiscal 2015 results | 2.65 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.4% | -9.8pp | -7.2% | ✓ |
+| 2015-05-01 | $110.52 | The Walt Disney Company, Q1 fiscal 2015 results | 2.65 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.4% | -11.1pp | -7.8% | ✓ |
+| 2015-05-06 | $109.72 | The Walt Disney Company, Q2 fiscal 2015 results | 2.35 | -1.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.7% | -14.8pp | -7.1% | ✓ |
+| 2015-05-15 | $110.30 | The Walt Disney Company, Q2 fiscal 2015 results | 2.35 | -1.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.5% | -15.7pp | -7.4% | ✓ |
+| 2015-05-22 | $110.26 | The Walt Disney Company, Q2 fiscal 2015 results | 2.35 | -1.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.2% | -16.4pp | -7.2% | ✓ |
+| 2015-05-29 | $110.37 | The Walt Disney Company, Q2 fiscal 2015 results | 2.35 | -1.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.8% | -17.9pp | -7.2% | ✓ |
+| 2015-06-05 | $110.30 | The Walt Disney Company, Q2 fiscal 2015 results | 2.35 | -1.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.8% | -21.4pp | -7.0% | ✓ |
+| 2015-06-12 | $109.95 | The Walt Disney Company, Q2 fiscal 2015 results | 2.35 | -1.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.0% | -20.1pp | -6.6% | ✓ |
+| 2015-06-19 | $112.62 | The Walt Disney Company, Q2 fiscal 2015 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.9% | -24.2pp | -8.6% | ✓ |
+| 2015-06-26 | $114.99 | The Walt Disney Company, Q2 fiscal 2015 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.7% | -25.9pp | -10.4% | ✓ |
+| 2015-07-02 | $114.97 | The Walt Disney Company, Q2 fiscal 2015 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.7% | -26.6pp | -10.3% | ✓ |
+| 2015-07-10 | $116.44 | The Walt Disney Company, Q2 fiscal 2015 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.5% | -29.6pp | -11.3% | ✓ |
+| 2015-07-17 | $118.86 | The Walt Disney Company, Q2 fiscal 2015 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.3% | -29.1pp | -13.0% | ✓ |
+| 2015-07-24 | $118.91 | The Walt Disney Company, Q2 fiscal 2015 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.5% | -30.5pp | -12.9% | ✓ |
+| 2015-07-31 | $120.00 | The Walt Disney Company, Q2 fiscal 2015 results | 2.35 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.9% | -27.5pp | -13.5% | ✓ |
+| 2015-08-06 | $108.55 | The Walt Disney Company, Q3 fiscal 2015 results | 2.45 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.0% | -21.1pp | -4.2% | ✓ |
+| 2015-08-14 | $107.16 | The Walt Disney Company, Q3 fiscal 2015 results | 2.45 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.6% | -24.6pp | -2.8% | ✓ |
+| 2015-08-21 | $98.84 | The Walt Disney Company, Q3 fiscal 2015 results | 2.45 | -1.33 | 8.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.4% | -22.0pp | +5.5% | ✓ |
+| 2015-08-28 | $102.48 | The Walt Disney Company, Q3 fiscal 2015 results | 2.45 | -1.43 | 19.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.0% | -24.3pp | +1.8% | ✓ |
+| 2015-09-04 | $100.97 | The Walt Disney Company, Q3 fiscal 2015 results | 2.45 | -1.43 | 13.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.5% | -29.9pp | +3.5% | ✓ |
+| 2015-09-11 | $104.48 | The Walt Disney Company, Q3 fiscal 2015 results | 2.45 | -1.43 | 45.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.2% | -35.5pp | +0.1% | ✓ |
+| 2015-09-18 | $102.84 | The Walt Disney Company, Q3 fiscal 2015 results | 2.45 | -1.43 | 21.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.7% | -34.2pp | +1.8% | ✓ |
+| 2015-09-25 | $100.30 | The Walt Disney Company, Q3 fiscal 2015 results | 2.45 | -1.37 | 11.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.2% | -31.6pp | +4.5% | ✓ |
+| 2015-10-02 | $103.00 | The Walt Disney Company, Q3 fiscal 2015 results | 2.45 | -1.45 | 22.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.2% | -34.3pp | +1.9% | ✓ |
+| 2015-10-09 | $105.56 | The Walt Disney Company, Q3 fiscal 2015 results | 2.45 | -1.45 | 160.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.9% | -33.6pp | -0.4% | ✓ |
+| 2015-10-16 | $108.24 | The Walt Disney Company, Q3 fiscal 2015 results | 2.45 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.6% | -36.7pp | -2.8% | ✓ |
+| 2015-10-23 | $113.09 | The Walt Disney Company, Q3 fiscal 2015 results | 2.45 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.1% | -37.9pp | -6.8% | ✓ |
+| 2015-10-30 | $113.74 | The Walt Disney Company, Q3 fiscal 2015 results | 2.45 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.2% | -39.1pp | -7.3% | ✓ |
+| 2015-11-06 | $115.67 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | -0.65 | 11.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.4% | -38.0pp | -8.7% | ✓ |
+| 2015-11-13 | $114.84 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | -0.65 | 10.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.2% | -38.3pp | -7.9% | ✓ |
+| 2015-11-20 | $120.07 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | -0.65 | 40.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.9% | -39.7pp | -11.9% | ✓ |
+| 2015-11-27 | $115.13 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | -0.65 | 9.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.1% | -36.7pp | -8.0% | ✓ |
+| 2015-12-04 | $114.24 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | -0.67 | 8.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.9% | -31.3pp | -7.2% | ✓ |
+| 2015-12-11 | $108.04 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | -0.48 | 4.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.8% | -34.7pp | -1.8% | ✓ |
+| 2015-12-18 | $107.72 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | -0.47 | 4.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.0% | -32.8pp | -1.4% | ✓ |
+| 2015-12-24 | $105.86 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | -0.39 | 3.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.6% | -29.0pp | +0.4% | ✓ |
+| 2015-12-31 | $105.08 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | -0.36 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.3% | -30.2pp | +1.2% | ✓ |
+| 2016-01-08 | $99.25 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | -0.13 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.0% | -33.6pp | +7.2% | ✓ |
+| 2016-01-15 | $93.90 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | +0.13 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +23.1% | -29.9pp | +13.4% | ✓ |
+| 2016-01-22 | $96.90 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | -0.04 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.9% | -35.4pp | +10.0% | ✓ |
+| 2016-01-29 | $95.82 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | +0.02 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +19.7% | -32.1pp | +11.3% | ✓ |
+| 2016-02-05 | $93.90 | The Walt Disney Company, Q4 and full-year fiscal 2015 results | 3.15 | +0.16 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.8% | -30.6pp | +13.5% | ✗ |
+| 2016-02-11 | $90.31 | The Walt Disney Company, Q1 fiscal 2016 results | 2.45 | +0.06 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +17.6% | -30.5pp | +17.9% | ✗ |
+| 2016-02-19 | $95.01 | The Walt Disney Company, Q1 fiscal 2016 results | 2.45 | -0.39 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +15.4% | -31.7pp | +11.9% | ✗ |
+| 2016-02-26 | $95.31 | The Walt Disney Company, Q1 fiscal 2016 results | 2.45 | -0.42 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +18.5% | -28.8pp | +11.5% | ✗ |
+| 2016-03-04 | $98.48 | The Walt Disney Company, Q1 fiscal 2016 results | 2.45 | -0.63 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +7.7% | -31.2pp | +7.8% | ✓ |
+| 2016-03-11 | $97.94 | The Walt Disney Company, Q1 fiscal 2016 results | 2.45 | -0.60 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +10.1% | -32.0pp | +8.3% | ✓ |
+| 2016-03-18 | $99.20 | The Walt Disney Company, Q1 fiscal 2016 results | 2.45 | -0.66 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.8% | -31.9pp | +6.7% | ✓ |
+| 2016-03-24 | $97.22 | The Walt Disney Company, Q1 fiscal 2016 results | 2.45 | -0.56 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +4.6% | -27.1pp | +8.7% | ✓ |
+| 2016-04-01 | $99.07 | The Walt Disney Company, Q1 fiscal 2016 results | 2.45 | -0.66 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.5% | -27.2pp | +6.4% | ✓ |
+| 2016-04-08 | $96.42 | The Walt Disney Company, Q1 fiscal 2016 results | 2.45 | -0.50 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +7.3% | -24.3pp | +9.1% | ✓ |
+| 2016-04-15 | $98.59 | The Walt Disney Company, Q1 fiscal 2016 results | 2.45 | -0.63 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +4.9% | -27.2pp | +6.4% | ✓ |
+| 2016-04-22 | $103.77 | The Walt Disney Company, Q1 fiscal 2016 results | 2.45 | -0.87 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.4% | -32.5pp | +0.9% | ✓ |
+| 2016-04-29 | $103.26 | The Walt Disney Company, Q1 fiscal 2016 results | 2.45 | -0.85 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.9% | -34.6pp | +1.1% | ✓ |
+| 2016-05-06 | $105.54 | The Walt Disney Company, Q1 fiscal 2016 results | 2.45 | -0.93 | 2.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.2% | -35.1pp | -1.4% | ✓ |
+| 2016-05-12 | $101.71 | The Walt Disney Company, Q2 fiscal 2016 results | 2.30 | -1.18 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.4% | -33.2pp | +2.2% | ✓ |
+| 2016-05-20 | $99.78 | The Walt Disney Company, Q2 fiscal 2016 results | 2.30 | -1.11 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.3% | -29.3pp | +4.1% | ✓ |
+| 2016-05-27 | $100.29 | The Walt Disney Company, Q2 fiscal 2016 results | 2.30 | -1.13 | 2.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.0% | -28.9pp | +3.5% | ✓ |
+| 2016-06-03 | $98.75 | The Walt Disney Company, Q2 fiscal 2016 results | 2.30 | -1.07 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.8% | -30.8pp | +5.0% | ✓ |
+| 2016-06-10 | $97.34 | The Walt Disney Company, Q2 fiscal 2016 results | 2.30 | -1.01 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.0% | -26.9pp | +6.4% | ✓ |
+| 2016-06-17 | $99.00 | The Walt Disney Company, Q2 fiscal 2016 results | 2.30 | -1.08 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.1% | -25.7pp | +4.6% | ✓ |
+| 2016-06-24 | $95.72 | The Walt Disney Company, Q2 fiscal 2016 results | 2.30 | -0.93 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.3% | -25.5pp | +8.2% | ✓ |
+| 2016-07-01 | $98.03 | The Walt Disney Company, Q2 fiscal 2016 results | 2.30 | -1.04 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.1% | -23.7pp | +5.7% | ✓ |
+| 2016-07-08 | $99.62 | The Walt Disney Company, Q2 fiscal 2016 results | 2.30 | -1.10 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.4% | -25.6pp | +4.0% | ✓ |
+| 2016-07-15 | $99.80 | The Walt Disney Company, Q2 fiscal 2016 results | 2.30 | -1.11 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.5% | -20.5pp | +3.9% | ✓ |
+| 2016-07-22 | $97.71 | The Walt Disney Company, Q2 fiscal 2016 results | 2.30 | -1.03 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.4% | -15.7pp | +6.2% | ✓ |
+| 2016-07-29 | $95.95 | The Walt Disney Company, Q2 fiscal 2016 results | 2.30 | -0.94 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.8% | -13.3pp | +8.2% | ✓ |
+| 2016-08-05 | $95.83 | The Walt Disney Company, Q2 fiscal 2016 results | 2.30 | -0.94 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.4% | -11.9pp | +8.4% | ✓ |
+| 2016-08-11 | $97.77 | The Walt Disney Company, Q3 fiscal 2016 results | 2.15 | -1.05 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.6% | -15.3pp | +6.5% | ✓ |
+| 2016-08-19 | $96.39 | The Walt Disney Company, Q3 fiscal 2016 results | 2.15 | -0.98 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.1% | -14.8pp | +8.2% | ✓ |
+| 2016-08-26 | $95.21 | The Walt Disney Company, Q3 fiscal 2016 results | 2.15 | -0.91 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.0% | -15.7pp | +9.8% | ✓ |
+| 2016-09-02 | $94.42 | The Walt Disney Company, Q3 fiscal 2016 results | 2.15 | -0.86 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.1% | -15.2pp | +10.9% | ✓ |
+| 2016-09-09 | $92.42 | The Walt Disney Company, Q3 fiscal 2016 results | 2.15 | -0.62 | 1.60x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +23.6% | -15.7pp | +13.5% | ✓ |
+| 2016-09-16 | $92.56 | The Walt Disney Company, Q3 fiscal 2016 results | 2.15 | -0.64 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +21.5% | -18.8pp | +13.6% | ✓ |
+| 2016-09-23 | $93.27 | The Walt Disney Company, Q3 fiscal 2016 results | 2.15 | -0.69 | 1.67x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +21.8% | -17.9pp | +13.0% | ✓ |
+| 2016-09-30 | $92.86 | The Walt Disney Company, Q3 fiscal 2016 results | 2.15 | -0.67 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +29.4% | -9.5pp | +13.8% | ✓ |
+| 2016-10-07 | $92.49 | The Walt Disney Company, Q3 fiscal 2016 results | 2.15 | -0.62 | 1.60x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +27.6% | -10.8pp | +14.6% | ✓ |
+| 2016-10-14 | $91.30 | The Walt Disney Company, Q3 fiscal 2016 results | 2.15 | -0.53 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +26.9% | -7.2pp | +16.5% | ✓ |
+| 2016-10-21 | $93.03 | The Walt Disney Company, Q3 fiscal 2016 results | 2.15 | -0.68 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +31.3% | -2.4pp | +14.7% | ✓ |
+| 2016-10-28 | $93.85 | The Walt Disney Company, Q3 fiscal 2016 results | 2.15 | -0.82 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.1% | -5.4pp | +14.0% | ✓ |
+| 2016-11-04 | $92.45 | The Walt Disney Company, Q3 fiscal 2016 results | 2.15 | -0.62 | 1.60x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +28.1% | -7.0pp | +16.1% | ✓ |
+| 2016-11-11 | $97.68 | The Walt Disney Company, Q4 and full-year fiscal 2016 results | 1.85 | -1.11 | 1.52x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.1% | -8.8pp | +10.2% | ✓ |
+| 2016-11-18 | $98.24 | The Walt Disney Company, Q4 and full-year fiscal 2016 results | 1.85 | -1.15 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.6% | -8.2pp | +9.8% | ✓ |
+| 2016-11-25 | $98.82 | The Walt Disney Company, Q4 and full-year fiscal 2016 results | 1.85 | -1.18 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.7% | -6.6pp | +9.3% | ✓ |
+| 2016-12-02 | $98.50 | The Walt Disney Company, Q4 and full-year fiscal 2016 results | 1.85 | -1.17 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.5% | -9.4pp | +9.9% | ✓ |
+| 2016-12-09 | $104.86 | The Walt Disney Company, Q4 and full-year fiscal 2016 results | 1.85 | -1.55 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.0% | -10.7pp | +3.4% | ✓ |
+| 2016-12-16 | $103.91 | The Walt Disney Company, Q4 and full-year fiscal 2016 results | 1.85 | -1.41 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.2% | -8.3pp | +4.4% | ✓ |
+| 2016-12-23 | $105.15 | The Walt Disney Company, Q4 and full-year fiscal 2016 results | 1.85 | -1.56 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.3% | -8.7pp | +3.1% | ✓ |
+| 2016-12-30 | $104.22 | The Walt Disney Company, Q4 and full-year fiscal 2016 results | 1.85 | -1.52 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.2% | -9.1pp | +4.0% | ✓ |
+| 2017-01-06 | $108.98 | The Walt Disney Company, Q4 and full-year fiscal 2016 results | 1.85 | -1.67 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.6% | -11.8pp | -0.6% | ✓ |
+| 2017-01-13 | $108.06 | The Walt Disney Company, Q4 and full-year fiscal 2016 results | 1.85 | -1.64 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.3% | -11.1pp | +0.3% | ✓ |
+| 2017-01-20 | $107.66 | The Walt Disney Company, Q4 and full-year fiscal 2016 results | 1.85 | -1.63 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.2% | -15.6pp | +0.7% | ✓ |
+| 2017-01-27 | $109.30 | The Walt Disney Company, Q4 and full-year fiscal 2016 results | 1.85 | -1.68 | 2.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.7% | -15.7pp | -0.9% | ✓ |
+| 2017-02-03 | $110.30 | The Walt Disney Company, Q4 and full-year fiscal 2016 results | 1.85 | -1.71 | 2.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.9% | -18.1pp | -1.7% | ✓ |
+| 2017-02-09 | $109.49 | The Walt Disney Company, Q1 fiscal 2017 results | 1.85 | -1.68 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.9% | -16.7pp | -0.9% | ✓ |
+| 2017-02-17 | $110.06 | The Walt Disney Company, Q1 fiscal 2017 results | 1.85 | -1.70 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.3% | -16.9pp | -1.3% | ✓ |
+| 2017-02-24 | $110.32 | The Walt Disney Company, Q1 fiscal 2017 results | 1.85 | -1.71 | 2.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.5% | -14.6pp | -1.4% | ✓ |
+| 2017-03-03 | $111.24 | The Walt Disney Company, Q1 fiscal 2017 results | 1.85 | -1.73 | 3.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.5% | -16.3pp | -2.1% | ✓ |
+| 2017-03-10 | $110.92 | The Walt Disney Company, Q1 fiscal 2017 results | 1.85 | -1.72 | 3.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.6% | -14.0pp | -1.6% | ✓ |
+| 2017-03-17 | $111.76 | The Walt Disney Company, Q1 fiscal 2017 results | 1.85 | -1.75 | 3.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.9% | -17.1pp | -2.1% | ✓ |
+| 2017-03-24 | $112.14 | The Walt Disney Company, Q1 fiscal 2017 results | 1.85 | -1.76 | 3.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.5% | -24.2pp | -2.3% | ✓ |
+| 2017-03-31 | $113.39 | The Walt Disney Company, Q1 fiscal 2017 results | 1.85 | -1.79 | 3.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.9% | -23.2pp | -3.2% | ✓ |
+| 2017-04-07 | $112.58 | The Walt Disney Company, Q1 fiscal 2017 results | 1.85 | -1.77 | 3.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.1% | -21.9pp | -2.3% | ✓ |
+| 2017-04-13 | $113.20 | The Walt Disney Company, Q1 fiscal 2017 results | 1.85 | -1.79 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.8% | -11.3pp | -2.5% | ✓ |
+| 2017-04-21 | $114.44 | The Walt Disney Company, Q1 fiscal 2017 results | 1.85 | -1.82 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.7% | -9.3pp | -3.1% | ✓ |
+| 2017-04-28 | $115.60 | The Walt Disney Company, Q1 fiscal 2017 results | 1.85 | -1.86 | 3.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.9% | -3.6pp | -3.5% | ✓ |
+| 2017-05-05 | $111.99 | The Walt Disney Company, Q1 fiscal 2017 results | 1.85 | -1.75 | 3.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.9% | -4.0pp | +0.3% | ✓ |
+| 2017-05-11 | $109.58 | The Walt Disney Company, Q2 fiscal 2017 results | 2.30 | -1.17 | 2.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.4% | +0.8pp | +3.1% | ✗ |
+| 2017-05-19 | $107.52 | The Walt Disney Company, Q2 fiscal 2017 results | 2.30 | -1.10 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.7% | +4.5pp | +5.6% | ✗ |
+| 2017-05-26 | $108.41 | The Walt Disney Company, Q2 fiscal 2017 results | 2.30 | -1.13 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.6% | +4.4pp | +5.3% | ✗ |
+| 2017-06-02 | $107.18 | The Walt Disney Company, Q2 fiscal 2017 results | 2.30 | -1.09 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.3% | +9.4pp | +7.0% | ✗ |
+| 2017-06-09 | $105.62 | The Walt Disney Company, Q2 fiscal 2017 results | 2.30 | -1.04 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.9% | +11.5pp | +9.2% | ✗ |
+| 2017-06-16 | $105.51 | The Walt Disney Company, Q2 fiscal 2017 results | 2.30 | -1.03 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.4% | +14.5pp | +9.9% | ✗ |
+| 2017-06-23 | $104.36 | The Walt Disney Company, Q2 fiscal 2017 results | 2.30 | -0.97 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.6% | +12.4pp | +11.8% | ✗ |
+| 2017-06-30 | $106.25 | The Walt Disney Company, Q2 fiscal 2017 results | 2.30 | -1.06 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.6% | +9.1pp | +10.5% | ✗ |
+| 2017-07-07 | $103.32 | The Walt Disney Company, Q2 fiscal 2017 results | 2.30 | -0.82 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.2% | +13.7pp | +14.2% | ✗ |
+| 2017-07-14 | $105.09 | The Walt Disney Company, Q2 fiscal 2017 results | 2.30 | -1.01 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.1% | +14.5pp | +12.9% | ✗ |
+| 2017-07-21 | $107.09 | The Walt Disney Company, Q2 fiscal 2017 results | 2.30 | -1.09 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.8% | +9.2pp | +11.4% | ✗ |
+| 2017-07-28 | $109.96 | The Walt Disney Company, Q2 fiscal 2017 results | 2.30 | -1.18 | 2.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.7% | +8.2pp | +9.1% | ✗ |
+| 2017-08-04 | $107.69 | The Walt Disney Company, Q2 fiscal 2017 results | 2.30 | -1.11 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | +12.3pp | +11.9% | ✗ |
+| 2017-08-10 | $101.35 | The Walt Disney Company, Q3 fiscal 2017 results | 2.20 | -0.89 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +40.1% | +16.2pp | +19.4% | ✗ |
+| 2017-08-18 | $100.70 | The Walt Disney Company, Q3 fiscal 2017 results | 2.20 | -0.86 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +37.7% | +14.4pp | +20.6% | ✗ |
+| 2017-08-25 | $102.41 | The Walt Disney Company, Q3 fiscal 2017 results | 2.20 | -0.94 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.9% | +11.2pp | +19.1% | ✗ |
+| 2017-09-01 | $101.50 | The Walt Disney Company, Q3 fiscal 2017 results | 2.20 | -0.90 | 1.73x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +38.6% | +16.4pp | +20.6% | ✗ |
+| 2017-09-08 | $97.07 | The Walt Disney Company, Q3 fiscal 2017 results | 2.20 | -0.65 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +47.3% | +22.2pp | +26.6% | ✗ |
+| 2017-09-15 | $98.52 | The Walt Disney Company, Q3 fiscal 2017 results | 2.20 | -0.75 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +43.6% | +19.1pp | +25.2% | ✗ |
+| 2017-09-22 | $98.60 | The Walt Disney Company, Q3 fiscal 2017 results | 2.20 | -0.75 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +37.6% | +13.8pp | +25.6% | ✗ |
+| 2017-09-29 | $98.57 | The Walt Disney Company, Q3 fiscal 2017 results | 2.20 | -0.75 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +35.3% | +13.6pp | +26.0% | ✗ |
+| 2017-10-06 | $100.07 | The Walt Disney Company, Q3 fiscal 2017 results | 2.20 | -0.83 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +33.6% | +13.8pp | +24.4% | ✗ |
+| 2017-10-13 | $97.38 | The Walt Disney Company, Q3 fiscal 2017 results | 2.20 | -0.67 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +37.1% | +16.7pp | +28.2% | ✗ |
+| 2017-10-20 | $99.40 | The Walt Disney Company, Q3 fiscal 2017 results | 2.20 | -0.79 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +35.1% | +15.2pp | +25.8% | ✗ |
+| 2017-10-27 | $98.31 | The Walt Disney Company, Q3 fiscal 2017 results | 2.20 | -0.73 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +36.6% | +15.5pp | +27.6% | ✗ |
+| 2017-11-03 | $98.64 | The Walt Disney Company, Q3 fiscal 2017 results | 2.20 | -0.75 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +38.1% | +15.6pp | +27.5% | ✗ |
+| 2017-11-10 | $104.78 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.77 | 2.49x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +34.9% | +11.2pp | +20.3% | ✗ |
+| 2017-11-17 | $103.44 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.62 | 2.30x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +43.2% | +18.2pp | +22.4% | ✗ |
+| 2017-11-24 | $102.64 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.58 | 2.19x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +47.8% | +24.4pp | +23.9% | ✗ |
+| 2017-12-01 | $105.25 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.79 | 2.56x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +47.3% | +24.5pp | +21.5% | ✗ |
+| 2017-12-08 | $104.23 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.75 | 2.41x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +44.2% | +21.6pp | +23.3% | ✗ |
+| 2017-12-15 | $111.27 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.87 | 3.62x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +34.7% | +12.2pp | +16.1% | ✗ |
+| 2017-12-22 | $108.67 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.79 | 3.03x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +38.4% | +14.5pp | +19.6% | ✗ |
+| 2017-12-29 | $107.51 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.76 | 2.82x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +38.8% | +13.8pp | +21.5% | ✗ |
