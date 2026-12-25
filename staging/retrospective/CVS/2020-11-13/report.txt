@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  CVS  ·  CVS Health Corporation  ·  $71.00  ·  RETROSPECTIVE as of 2020-11-13
+  Signal: ◉ BUY   Ratio B: 0.15x   Adj gap: -0.01  [FAIRLY VALUED]
+  Point-in-time: 15 sources, latest published 2020-11-13; latest print Q3 FY20 (November 6)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E total revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Retail/LTC                $    77.3  $  77.3  $  96.3      +0.0     +19.0
+    +3.1% in FY19
+  Pharmacy services         $   126.3  $ 126.3  $ 157.3      +0.0     +31.0
+    +5.0% in FY19
+  Health care benefits      $    62.1  $  62.1  $  77.4      +0.0     +15.3
+    +676.7% in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   265.7  $ 265.7  $ 331.0      +0.0     +65.3
+  FY2020E = FY19 $256.78B × (1 + 3.5%: Q3 FY20 total revenue growth applied to the year (no FY20 revenue guide in numbers)); split pro rata to FY19 segment total revenues before intersegment eliminations (FY2019 10-K)
+  Q3 FY20 (November 6): total revenues $67.06B +3.5%; same-store sales +5.7%; gross margin 17.48% (-30.2bp);
+  operating margin 4.85% (+32.7bp); EPS $0.93 vs $1.17; inventory +9.0% (+5.5pp vs revenues)
+  Segment revenues before eliminations: retail and long-term care $22.73B +5.9%, pharmacy services $35.71B -0.9%, health care benefits $18.70B +8.8%; inventory $17.48B +9.0% year on year; medical benefit ratio 84.0% vs 83.3%; EPS with a $766 million loss on early extinguishment of debt and a $271 million gain on the sale of a business before tax
+  FY20 guide: EPS $5.60-5.70 (GAAP, continuing operations; Q3 FY20 release)
+
+  FY2020E EPS check:  ($265.7B × 4.67% − $3.04B interest) × (1−26.3%) ÷ 1.315B  =  $5.25  (FY2020E EPS, guide midpoint $5.65)
+  FY2022E BEAR check: ($265.7B × 4.67% − interest) ÷ 1.299B  =  $5.32  (scenario $5.65)
+  FY2022E BULL check: ($331.0B × 5.07% − interest) ÷ 1.299B  =  $7.80  (scenario $6.62)
+  Every 1pp of operating margin ≈ $1.49 EPS ≈ $22/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Same-store sales                    +3.0%    ≥6.0%    ≥9.0%   ≥13.0%     +5.7%  ⚠ BEAR  █░░░
+  Gross margin change               -200.0bp  ≥-110.0bp  ≥-20.0bp  ≥70.0bp   -30.2bp  ◦ BASE  ██░░
+  Total revenue growth                +1.0%    ≥8.0%   ≥14.0%   ≥21.0%     +3.5%  ⚠ BEAR  █░░░
+  Inventory growth less rev. growth  +45.0pp  ≤21.0pp  ≤-3.0pp  ≤-16.0pp    +5.5pp  ◦ BASE  ██░░
+  Operating margin change           -310.0bp  ≥-150.0bp  ≥20.0bp  ≥60.0bp   +32.7bp  ▲ BULL  ███░
+  E-commerce: net effect on store sales   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   1.94 / 4.00  (back-solved from $71 + 15% hurdle)
+  SCA adjustment:    +0.12  ·  EPP-distance adj +0.00  →  Adj composite 1.93  →  Gap -0.01  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY19 total revenues +32.0% on same-store sales +3.7%, approximately 9,900 retail locations; Q3 gross margin 17.48% (-30.2bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 12.6x FY20E vs a 14.9x 10-yr ex-FY18 median (26th percentile of its own range)  (+0.40 × 25%  =  +0.100)
+    -  Growth vs own history: no FY20 revenue guide in numbers, Q3 FY20 total revenues +3.5% vs a 10.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash $9.26B at 2020-09-30, FY19 free cash flow $10.39B, dividend $2.00 a year, no shares repurchased in 2019  (+0.30 × 15%  =  +0.045)
+    +  Online offer: online pharmacy beside the stores  (+0.20 × 10%  =  +0.020)
+    -  Online competition (FY2019 10-K): 'internet companies' among the competitors  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Same-store sales                     +5.7%     +3.0%   -2.7%  Generics deflate, front store stalls
+  Gross margin change                -30.2bp  -200.0bp  -169.8bp  Payors cut reimbursement rates
+  Total revenue growth                 +3.5%     +1.0%   -2.5%  Clients leave, new stores add less
+  Inventory growth less rev. growth    +5.5pp   +45.0pp  +39.5pp  Inventory outruns sales; markdowns fo…
+  Operating margin change            +32.7bp  -310.0bp  -342.7bp  Expenses outgrow gross profit
+  E-commerce: net effect on store sales    +2.0/4    +1.0/4  -1.0/4  Online rivals take front-store sales …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$74  (model)  /  $63 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: same-store sales went from +2.4% (Q2 FY20) to +5.7% (Q3 FY20);
+  the bear case needs reimbursement cuts that gross margin (-30.2bp now)
+  and expense control no longer absorb. Third-party payors press pharmacy reimbursement rates down, by the company's
+  own account; the bear needs them to fall faster than generics and purchasing scale lift the margin.
+  The insurer's benefit costs count in the same gross margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.65  (FY2020E EPS, guide midpoint)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2010 11.9x, 2011 12.4x, 2012 13.7x, 2013 13.2x, 2014 16.5x, 2015 19.8x, 2016 15.0x, 2017 10.4x, 2019 10.3x, 2020 9.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $68/share
+  Current $71 vs Updated EPP $68:  +5%  moderate distance to floor
+  Bear $63 vs Updated EPP $68:  -7%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Same-store sales                             6.0       +0.3   BASE floor (vs +6 now)
+  Gross margin change                       -110.0      -79.8   BASE floor (vs -30 now)
+  Total revenue growth                         8.0       +4.5   BASE floor (vs +4 now)
+  Inventory growth less rev. growth            21.0      +15.5   BASE floor (vs +6 now)
+  Operating margin change                   -150.0     -182.7   BASE floor (vs +33 now)
+  E-commerce: net effect on store sales             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.65 × (1+2.1%)² = $5.89
+  At 14x P/E (conservative):  $82/share
+  + Cumul. dividends (2yr):  +$4.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $82  (▲11 from $71)
+  Conservative total return:  +22% over 2yr  = +11%/yr
+
+  At 12.6x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2022E EPS of $4.78,
+  i.e. -8.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $52.04  –  $77.03  (at 76th pct of range)
+  Annual dividend:      $2.00/share  (yield 2.8%)
+  Realized vol (1yr):   38% annualized
+  Beta vs broad market: 0.81
+  1-sigma range (1yr):  $44  –  $98  ($71 ± 38%)
+  2-sigma range (1yr):  $17  –  $125
+  ────────────────────────────────────────────────────────────
+  Bear $63 requires:  ~0.3σ price move  (within normal vol range)
+  A drugstore chain and pharmacy benefit manager with a 0.8 beta: the stock is +36% off its March
+  low while same-store sales went from +2.4% (Q2 FY20) to +5.7% (Q3 FY20).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.65  11.1x  $     63    29.4%     20.7%    +8.7pp  Flat EPS (worst year FY10-FY19 ex-FY18, capped at 0%); P/E to its 10th pct
+  BASE        6.12  14.9x  $     91    52.7%     59.2%    -6.5pp  EPS +4.1%/yr (Q3 revenues + margin + buyback); P/E at its 10-yr ex-FY18 median
+  BULL        6.62  19.1x  $    126    15.1%     16.9%    -1.9pp  EPS +8.2%/yr (FY10-FY19 ex-FY18 CAGR); P/E holds its 75th pct
+  XBULL       8.18  21.5x  $    176     2.9%      3.2%    -0.4pp  EPS +20.3%/yr (best 2-yr run FY10-FY19 ex-FY18); P/E at its 90th pct
+
+  Proxy EV (2yr): $90  /  Market EV: $94  /  Current: $71
+  Conservative EV (2yr, ④): $82 + $4.12 divs = $87 total value
+  Downside (→ Bear $63): 11.3%   Upside (→ Bull $126): 77.5%   Ratio B 0.15x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $71 the market needs $94 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.94 against a model
+  read of 1.93: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.15x      +5%    -0.01  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.00x      +5%    +0.49  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.39x      +5%    -0.59  OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.10x      +5%    +0.10  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.19x      +5%    -0.14  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.15x      +5%    +0.29  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.15x     -16%    +0.19  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.15x      +5%    +0.29  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY20 print (February) — the next read on same-store sales (+5.7% now) and the guide
+  (2) Gross margin — -30.2bp in Q3 FY20: reimbursement and business mix against generics and purchasing, what must hold if same-store sales do not
+  (3) FY20 EPS guide $5.60-5.70 (Q3 FY20 release)
+  (4) Operating margin — 4.85% in Q3 FY20 (+32.7bp): where reimbursement pressure and integration costs show first
+  (5) Capital return at 13x — no shares repurchased in the first nine months: management's own read of the multiple
+  ◉ BUY  |  EPP floor $68  |  ADD below ~$77  |  TRIM above $126
+════════════════════════════════════════════════════════════════════════
+
