@@ -7,6 +7,7 @@ fact that changes nothing is 'inert').
     python3 retro/generators/ebay/controls_ebay.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31 --part 1/4
     python3 retro/generators/ebay/controls_ebay.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31 --part 1/4
     python3 retro/generators/ebay/controls_ebay.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31 --part 1/4
+    python3 retro/generators/ebay/controls_ebay.py --from 2022-01-01 --to 2026-12-31 --start 2022-01-03 --end 2026-12-18 --part 1/4
 
 Each print's merchandise volume is raised by $500M (its raw figure, the derived fields re-derived) and its quarter EPS by $0.01, each Q4 print's
 full-year revenue by $0.5B, each vintage's last EPS by $0.01 and its last revenue by $0.5B, each next-quarter revenue range by $50M (re-derived),

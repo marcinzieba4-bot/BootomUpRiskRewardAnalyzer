@@ -293,7 +293,9 @@ def words(fy):
                  ECOMMERCE=f"eBay is itself an online marketplace ({k}: its users can '{ONLINE[fy]}')", STREAMING=f"{k} does not use the word streaming",
                  ENERGY_TRANSITION=f"{k} does not use the words oil or coal", EV=f"{k} does not use the words electric vehicle",
                  CRYPTO=f"{k} does not use the words cryptocurrency, bitcoin or blockchain" + (f", and names crypto assets in an accounting note alone ('{CRY}')" if fy >= 2023 else ""),
-                 GENAI=f"{k} {AIQ[fy][0]} (" + "; ".join(f"'{x}'" for x in AIQ[fy][1]) + ")", GLP1=f"{k} does not use the words GLP-1 or obesity")
+                 GENAI=f"{k} {AIQ[fy][0]} (" + "; ".join(f"'{x}'" for x in AIQ[fy][1]) + ")")
+    if fy > 2021:                   # the theme goes live after the fiscal 2022 10-K has replaced this one
+        reads["GLP1"] = f"{k} does not use the words GLP-1 or obesity"
     return dict(fcf_label=f"FY{fy % 100:02d}", fcf_b=round((cf + cx) / 1e6, 4), fcf_note=f"cash from continuing operations {M(cf)} less purchases of property and equipment {M(-cx)}, FY{fy} 10-K",
                 cash_return_text=f"FY{fy % 100:02d} stock repurchases {M(-rp)} and dividends {M(-dv)}; '{dq}' (FY{fy} 10-K); '{BUY[fy]}'",
                 dividend_annual=da, dividend_note=f"four times the quarterly rate: '{dq}' (FY{fy} 10-K)", kind="DURABLE",

@@ -3541,8 +3541,7 @@
     "ENERGY_TRANSITION": "the FY2021 10-K does not use the words oil or coal",
     "EV": "the FY2021 10-K does not use the words electric vehicle",
     "CRYPTO": "the FY2021 10-K does not use the words cryptocurrency, bitcoin or blockchain",
-    "GENAI": "the FY2021 10-K names artificial intelligence as a tool alone ('Through technologies like artificial intelligence, we are anticipating the needs of buyers, sellers and developers')",
-    "GLP1": "the FY2021 10-K does not use the words GLP-1 or obesity"
+    "GENAI": "the FY2021 10-K names artificial intelligence as a tool alone ('Through technologies like artificial intelligence, we are anticipating the needs of buyers, sellers and developers')"
    },
    "gm_trigger": "Payment processing costs outgrow fees",
    "eps_excluded": {
