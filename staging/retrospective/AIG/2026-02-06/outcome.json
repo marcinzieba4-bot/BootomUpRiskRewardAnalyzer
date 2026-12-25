@@ -1,0 +1,30 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "AIG",
+ "as_of": "2026-02-06",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (AIG, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-08-06",
+   "price": 79.97,
+   "dividends": 0.95,
+   "total_return_pct": 5.5,
+   "benchmark_total_return_pct": 11.8,
+   "excess_pct": -6.3,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-10-22",
+   "price": 83.03
+  },
+  "low": {
+   "date": "2026-06-03",
+   "price": 72.55
+  },
+  "max_drawdown_pct": -12.3,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}

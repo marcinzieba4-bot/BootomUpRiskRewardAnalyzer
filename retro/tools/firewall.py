@@ -10239,6 +10239,8 @@ try:
         last["gi_name"] = q4["gi_name"] = "PLANTED"
         # AIG 2014-2017: a later reading of every other theme
         v["theme_notes"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
+        # AIG 2022-2026: a recast year's missing growth rates and, since CYCLICAL is in use, a kind no vintage has
+        v.update(prev_fy_growth_note="PLANTED", kind="STRUCTURAL")
     # </AIG firewall block>
     # <HPQ firewall block>
     if TICKER == "HPQ":    # absurd full-year actuals on a later Q4 print for the year after the latest one public before CUTOFF; a later guide in each

@@ -10118,6 +10118,24 @@
     "note": "The Blackstone entity that bought 9.9% of AIG's Life and Retirement business (AIG 2018-2021); the 8-K of 2021-07-14; approx"
    },
    {
+    "term": "Corebridge Financial",
+    "first_seen": "2022-03-29",
+    "approx": true,
+    "note": "The new name of AIG's Life and Retirement holding company (AIG 2022-2026); the earliest filing under CIK 5272 read for AIG that names it, the 8-K of 2022-03-29; approx"
+   },
+   {
+    "term": "AIG Next",
+    "first_seen": "2024-02-14",
+    "approx": true,
+    "note": "AIG's cost programme (AIG 2022-2026); the earliest filing under CIK 5272 read for AIG that names it, the FY2023 10-K of 2024-02-14; approx"
+   },
+   {
+    "term": "Syndicate 2479",
+    "first_seen": "2026-02-10",
+    "approx": true,
+    "note": "AIG's Lloyd's syndicate with Blackstone and Amwins (AIG 2022-2026); the earliest filing under CIK 5272 read for AIG that names it, the Q4 2025 results release of 2026-02-10; approx"
+   },
+   {
     "term": "Geoservices",
     "first_seen": "2010-04-23",
     "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-10-090649, accepted 2010-04-23 06:55 ET"

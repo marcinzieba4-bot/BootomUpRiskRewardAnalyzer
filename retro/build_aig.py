@@ -36,6 +36,9 @@ consolidated revenues counts from its 10-Q or 10-K; the property and casualty li
 From 2018 (retro/README.md, "AIG 2018-2021"): FY2017, FY2018 and FY2020 are excluded as years distorted by one-off charges; the property and
 casualty line is General Insurance; a 10-Q or 10-K accepted during market hours is public before that day's close; a history that starts
 with 2008's negative revenues has no revenue CAGR, so the segment bridge's bull is flat (display only).
+From 2022 (retro/README.md, "AIG 2022-2026"): Corebridge (Life and Retirement) is in discontinued operations from the 8-K that recasts
+2023, a vintage of its own; it prints no year before beside it, so that vintage's growth rates read "n/r" ('prev_fy_growth_note'); the kind
+is CYCLICAL from the FY2023 10-K on (label only).
 
 The builder refuses guides, events, listings, company names, distributions and every live theme without a reading until an encoding
 is decided. The weekly date is the last trading day of the week, or in a print's week the first trading day after it; a print dated on a
@@ -47,6 +50,7 @@ Usage
   python3 retro/build_aig.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_aig.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_aig.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_aig.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AIG/<AS_OF>
 """
 import argparse
@@ -376,7 +380,8 @@ def build(as_of, facts, raw, spx, engine, out):
     for old, new_ in swap.items():
         assert engine.count(old) == 1, old
         engine = engine.replace(old, new_)
-    fy_growth = f"{h['prev_fy_sales_growth']:+.1f}%" if h["prev_fy_sales_growth"] is not None else "n/r (the year before was negative)"
+    fy_growth = f"{h['prev_fy_sales_growth']:+.1f}%" if h["prev_fy_sales_growth"] is not None else h.get("prev_fy_growth_note", "n/r (the year before was negative)")
+    npe_growth = f"{h['prev_fy_npe_growth']:+.1f}%" if h["prev_fy_npe_growth"] is not None else "n/r"
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -456,7 +461,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} total revenues {fy_growth}, premiums {h['prev_fy_npe_growth']:+.1f}%, {fy_gi} combined ratio {h['prev_fy_combined_ratio']:.1f}%; {latest['quarter'].split()[0]} combined ratio {latest['cr']:.1f}% ({latest['cr_bp']:+.0f}bp YoY)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} total revenues {fy_growth}, premiums {npe_growth}, {fy_gi} combined ratio {h['prev_fy_combined_ratio']:.1f}%; {latest['quarter'].split()[0]} combined ratio {latest['cr']:.1f}% ({latest['cr_bp']:+.0f}bp YoY)")}
 BALANCE_TEXT    = {R(f"Book value ${latest['bvps_now']:,.2f} a share ({latest['bvps_pct']:+.1f}% YoY) at the end of {latest['quarter']} ({h['fy_label']} ${h['book_value_ps']:,.2f}), dividend ${dividend:.2f} a year")}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(cash_return)}

@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  AIG  ·  American International Group, Inc.  ·  $75.33  ·  RETROSPECTIVE as of 2026-09-18
+  Signal: ✕ AVOID   Ratio B: 2.67x   Adj gap: -0.11  [FAIRLY VALUED]
+  Point-in-time: 14 sources, latest published 2026-09-18; latest print Q2 2026 (2026-08-07)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Premiums                      $ 23.73  $23.73  $20.44    +0.00    -3.29
+    +0.9% in FY25
+  Net investment income         $  4.21  $ 4.21  $ 3.63    +0.00    -0.58
+    -0.9% in FY25
+  Net realized losses           $ -1.20  $-1.20  $-1.03    +0.00    +0.17
+    negative in FY25 or the year before, no growth rate
+  Other income                  $  0.01  $ 0.01  $ 0.01    +0.00    +0.00
+    +57.1% in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 26.75  $26.75  $23.05    +0.00    -3.70
+  FY2026E = FY25 $26.775B × (1 − 0.1%: the Q2 2026 revenue growth (no Q3 2026 guide), YoY, applied to the year (no FY26 revenue guide)); split pro rata to FY25 total revenues by line (FY25 growth)
+  Q2 2026 (2026-08-07): total revenues $7.085B -0.1% YoY (+6.5% QoQ); premiums +5.9% (General Insurance written +9.2%); investment income -23.1%;
+  combined ratio 89.0% (-30.0bp); pre-tax margin 17.84% (-393.4bp); book value per share +4.4%; EPS $1.78 vs $1.98
+  Revenue: total revenues $7,085M vs $7,091M a year earlier (-0.1%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in; premiums $6,221M (+5.9%), net investment income $1,127M (-23.1%); General Insurance net premiums written $7,516M (+9.2%), combined ratio 89.0 vs 89.3; quarter EPS $1.78 vs $1.98 (diluted); the company's adjusted after-tax figure $2.00 vs $1.81; pre-tax income (loss) $1,264M vs $1,544M; 533.6M average diluted shares in the quarter; book value per share $77.39 vs $74.14 a year earlier; each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2026-08-06 prints no consolidated revenues, so the quarter counts from its 10-Q
+  Q3 2026: no revenue, EPS or margin guide in numbers in any filing for FY26; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2026E EPS check:  $26.750B × 14.5% pre-tax × (1−20.2%) ÷ 0.534B  =  $5.80  (FY2026E: no EPS guide in any filing, FY25's $5.43 stands)
+  FY2028E BEAR check: $26.750B × 14.5% ÷ 0.457B  =  $6.77  (scenario $0.50)
+  FY2028E BULL check: $23.050B × 14.9% ÷ 0.457B  =  $6.00  (scenario $6.26)
+  Every 1pp of pre-tax margin ≈ $0.400 EPS ≈ $5.88/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and other considerations      -1.0%     ≥5.0%    ≥11.0%    ≥24.0%     +5.9%  ◦ BASE  ██░░
+  Combined ratio, General Insurance   +1490.0bp  ≤760.0bp   ≤30.0bp  ≤-1560.0bp   -30.0bp  ▲ BULL  ███░
+  Net investment income growth          -10.0%     ≥2.0%    ≥14.0%    ≥24.0%    -23.1%  ⚠ BEAR  █░░░
+  Book value per share growth            +3.0%     ≥8.0%    ≥13.0%    ≥21.0%     +4.4%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -1240.0bp  ≥-590.0bp   ≥60.0bp  ≥520.0bp  -393.4bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.90 / 4.00
+  Market composite:   2.31 / 4.00  (back-solved from $75.33 + 15% hurdle)
+  SCA adjustment:    +0.30  ·  EPP-distance adj +0.00  →  Adj composite 2.20  →  Gap -0.11  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY25 total revenues -1.7%, premiums +0.9%, General Insurance combined ratio 90.1%; Q2 combined ratio 89.0% (-30bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 13.9x FY26E vs a 14.7x 7.7-yr ex-FY16 ex-FY17 ex-FY18 ex-FY20 median (29th percentile of its own range)  (+0.35 × 25%  =  +0.087)
+    +  Growth vs own history: Q2 2026 revenue growth (no Q3 2026 guide) -0.1% vs a -4.3% 9-yr median  (+0.42 × 20%  =  +0.084)
+    +  Book value $77.39 a share (+4.4% YoY) at the end of Q2 2026 (FY25 $76.44), dividend $2.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and other considerations      +5.9%     -1.0%   -6.9%  Premiums shrink as clients leave
+  Combined ratio, General Insurance    -30.0bp  +1490.0bp  +1520.0bp  Losses and expenses take more of prem…
+  Net investment income growth          -23.1%    -10.0%  +13.1%  Yields and invested assets fall
+  Book value per share growth            +4.4%     +3.0%   -1.4%  Investment marks and losses erode cap…
+  Pre-tax margin change               -393.4bp  -1240.0bp  -846.6bp  Realized and valuation losses outrun …
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$30.31  (model)  /  $2.25 (defined)
+  Bear probability (proxy model):  23.0%
+
+  KEY TRIGGER: revenue went from -2.0% (Q1 2026) to -0.1% YoY (Q2 2026), +6.5% on the quarter before;
+  the bear case needs the General Insurance combined ratio (-30.0bp YoY now) rising further
+  and book value (+4.4% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment marks show up in book value before they reach earnings.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.43  (FY2026E: no EPS guide in any filing, FY25's $5.43 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2019 10.5x, 2021 3.1x, 2022 13.1x, 2023 12.6x, 2024 16.4x, 2025 13.0x, 2026 13.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $70.59/share
+  Current $75.33 vs Updated EPP $70.59:  +7%  moderate distance to floor
+  Bear $2.25 vs Updated EPP $70.59:  -97%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and other considerations              5.0       -0.9   BASE floor (vs +6 now)
+  Combined ratio, General Insurance            760.0     +790.0   BASE floor (vs -30 now)
+  Net investment income growth                   2.0      +25.1   BASE floor (vs -23 now)
+  Book value per share growth                    8.0       +3.6   BASE floor (vs +4 now)
+  Pre-tax margin change                       -590.0     -196.6   BASE floor (vs -393 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.43 × (1+5.4%)² = $6.03
+  At 14x P/E (conservative):  $84.41/share
+  + Cumul. dividends (2yr):  +$4.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $84.41  (▲9.08 from $75.33)
+  Conservative total return:  +18% over 2yr  = +9%/yr
+
+  At 13.9x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2028E EPS of $5.09,
+  i.e. -3.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $71.25  –  $87.29  (at 25th pct of range)
+  Annual dividend:      $2.00/share  (yield 2.7%)
+  Realized vol:         24% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.06
+  1-sigma range (1yr):  $57.18  –  $93.48  ($75.33 ± 24%)
+  2-sigma range (1yr):  $39.02  –  $111.64
+  ────────────────────────────────────────────────────────────
+  Bear $2.25 requires:  ~4.0σ price move  (unusual — requires fundamental break)
+  An insurer and financial services group whose earnings follow underwriting, catastrophes and markets: the stock is +5% off its January
+  low (52 weeks) while revenue went from -2.0% (Q1 2026) to -0.1% YoY (Q2 2026), +6.5% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.50    4.5x  $   2.25    23.0%     12.8%   +10.2pp  EPS -69.6%/yr (worst year FY19-FY25 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        6.26   14.7x  $  92.02    57.5%     44.6%   +12.9pp  EPS +7.4%/yr (Q2 revenue YoY + margin + buyback); P/E at its 7.7-yr ex-FY16 ex-FY17 ex-FY18 ex-FY20 median
+  BULL        6.26   16.4x  $ 102.66    16.5%     35.9%   -19.4pp  EPS +7.4%/yr (FY19-FY25 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      17.58   18.0x  $ 316.44     3.1%      6.8%    -3.7pp  EPS +80.0%/yr (best 2-yr run FY19-FY25 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $80.13  /  Market EV: $99.59  /  Current: $75.33
+  Conservative EV (2yr, ④): $84.41 + $4.12 divs = $88.53 total value
+  Downside (→ Bear $2.25): 97.0%   Upside (→ Bull $102.66): 36.3%   Ratio B 2.67x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $75.33 the market needs $99.62 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.31 against a model
+  read of 2.20: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.67x      +7%    -0.11  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.83x      +7%    +0.11  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)     4.39x      +7%    -0.30  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.40x      +7%    -0.05  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.01x      +7%    -0.17  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.67x      +7%    +0.19  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.67x     -13%    +0.09  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.67x      +7%    +0.06  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2026 earnings (early November) — revenue against the Q2 2026 revenue growth (no Q3 2026 guide): -0.1% YoY
+  (2) Underwriting — the General Insurance combined ratio was 89.0% in Q2 2026 (-30.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY26 outlook — none in numbers in any filing: AIG gives no company-wide revenue, EPS or margin outlook; the realized and valuation losses are in each release
+  (4) Book value — $77.39 a share at the end of Q2 2026 (+4.4% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 14x — dividend $2.00 a year, $0.50 a quarter ('On April 30, 2026, the AIG Board of Directors declared a quarterly cash dividend on AIG common stock of $0.50 per share, representing an 11% increase from prior quarterly dividends.'); book value $77.39 a share at the end of Q2 2026; 'On May 7, AIG sold its remaining interest in Corebridge Financial, Inc. (Corebridge) for aggregate proceeds of approximately $710 million' (AG221, 2026-08-07)
+  ✕ AVOID  |  EPP floor $70.59  |  ADD below ~$78.22  |  TRIM above $102.66
+════════════════════════════════════════════════════════════════════════
+

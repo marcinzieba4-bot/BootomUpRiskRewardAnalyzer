@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "AIG",
+ "as_of": "2022-07-29",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (AIG, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2023-01-27",
+   "price": 63.33,
+   "dividends": 0.64,
+   "total_return_pct": 23.6,
+   "benchmark_total_return_pct": -0.7,
+   "excess_pct": 24.3,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2023-07-28",
+   "price": 60.16,
+   "dividends": 1.32,
+   "total_return_pct": 18.8,
+   "benchmark_total_return_pct": 12.5,
+   "excess_pct": 6.3,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2024-07-29",
+   "price": 77.98,
+   "dividends": 2.8,
+   "total_return_pct": 56.0,
+   "benchmark_total_return_pct": 35.5,
+   "excess_pct": 20.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2025-07-29",
+   "price": 78.92,
+   "dividends": 4.45,
+   "total_return_pct": 61.0,
+   "benchmark_total_return_pct": 59.2,
+   "excess_pct": 1.9,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-05-17",
+   "price": 80.54
+  },
+  "low": {
+   "date": "2023-03-23",
+   "price": 47.16
+  },
+  "max_drawdown_pct": -26.9,
+  "return_to_avg_price_m12_m24_pct": 33.5
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}
