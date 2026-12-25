@@ -8,10 +8,11 @@ after it changes (a fact that changes nothing is 'inert').
 Each print's total revenues are raised by $10M (with every field derived from them) and its quarter EPS by $0.01; its product revenues and its
 joint business revenues by $10M; each Q4 print's full-year EPS by $0.10; each vintage's last year's EPS and revenue; each GAAP EPS range's ends by
 $0.10 and each revenue growth guide's by 1 point; each floor turned into a range at the floor, and each guide in words into a 1% growth figure;
-each company action's text (from 2010).
+each company action's text (from 2010); each revenue guide in dollars by $0.1B, the change of name, the distribution's text, each vintage's
+margin words and each print's name for the joint business line (from 2014).
 --part K/N runs every N-th control from the K-th (0-based), so that parts can run side by side.
 """
-import argparse, contextlib, copy, io, json, os, shutil, sys, tempfile
+import argparse, contextlib, copy, io, json, os, re, shutil, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
 RETRO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, RETRO)
@@ -23,6 +24,7 @@ ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
 ap.add_argument("--part", default="0/1")
+ap.add_argument("--only", default="", help="run the controls whose name matches this regular expression")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -67,8 +69,10 @@ for i, p in enumerate(facts0["prints"]):
 for i, v in enumerate(facts0["history_vintages"]):
     if a.frm <= v["published"] <= a.to and v["eps_normalized"]:
         y1 = max(v["eps_normalized"], key=int)
-        for what, k, x in ((f"{y1} EPS +$0.01", "eps_normalized", 0.01), (f"{y1} revenue +$0.5B", "revenue_usd_b", 0.5)):
-            CS.append((f"{v['fy_label']} vintage, {what}", v["published"], lambda f, i=i, k=k, y=y1, x=x: bump(f["history_vintages"][i][k], y, x)))
+        # a year that a dollar guide starts from is asserted equal to the guide's own base: the year before is raised instead
+        yr = str(int(y1) - 1) if any(gd.get("prior_fy") == int(y1) for gd in facts0["guides"]) else y1
+        for what, k, y, x in ((f"{y1} EPS +$0.01", "eps_normalized", y1, 0.01), (f"{yr} revenue +$0.5B", "revenue_usd_b", yr, 0.5)):
+            CS.append((f"{v['fy_label']} vintage, {what}", v["published"], lambda f, i=i, k=k, y=y, x=x: bump(f["history_vintages"][i][k], y, x)))
 for i, gd in enumerate(facts0["guides"]):
     if not a.frm <= gd["published"] <= a.to:
         continue
@@ -77,13 +81,29 @@ for i, gd in enumerate(facts0["guides"]):
         CS.append((f"{lab}, both EPS ends +$0.10", gd["published"], lambda f, i=i: f["guides"][i].update(eps_guide=[round(x + 0.1, 2) for x in f["guides"][i]["eps_guide"]])))
     else:
         CS.append((f"{lab}, the floor as a range", gd["published"], lambda f, i=i: f["guides"][i].update(eps_guide=[f["guides"][i]["eps_bound"]] * 2)))
-    if "rev_growth_guide" in gd:
+    if "rev_guide_usd_b" in gd:
+        CS.append((f"{lab}, both revenue ends +$0.1B", gd["published"], lambda f, i=i: f["guides"][i].update(rev_guide_usd_b=[round(x + 0.1, 1) for x in f["guides"][i]["rev_guide_usd_b"]])))
+    elif "rev_growth_guide" in gd:
         CS.append((f"{lab}, both growth ends +1pp", gd["published"], lambda f, i=i: f["guides"][i].update(rev_growth_guide=[x + 1 for x in f["guides"][i]["rev_growth_guide"]])))
     else:
         CS.append((f"{lab}, the words as 1% growth", gd["published"], lambda f, i=i: f["guides"][i].update(rev_growth_guide=[1, 1])))
 for i, c in enumerate(facts0.get("company_actions", [])):
     if a.frm <= c["published"] <= a.to:
         CS.append((f"company action {c['name']}, its text", c["published"], lambda f, i=i: f["company_actions"][i].update(text="CONTROL")))
+for i, c in enumerate(facts0.get("company_names", [])):       # the later vintages carry the new name themselves
+    if a.frm <= c["published"] <= a.to:
+        CS.append((f"the change of name to {c['company']}", c["published"],
+                   lambda f, i=i: (f["company_names"][i].update(company="CONTROL"), [v.update(company="CONTROL") for v in f["history_vintages"] if v["published"] >= f["company_names"][i]["published"]])))
+for i, c in enumerate(facts0.get("distributions", [])):
+    if a.frm <= c["published"] <= a.to:
+        CS.append((f"the distribution of {c['name']}, its text", c["published"], lambda f, i=i: f["distributions"][i].update(quote="CONTROL")))
+for i, v in enumerate(facts0["history_vintages"]):
+    if a.frm <= v["published"] <= a.to and "margin_tail" in v:
+        CS.append((f"{v['fy_label']} vintage, its margin words", v["published"], lambda f, i=i: f["history_vintages"][i].update(margin_tail="CONTROL")))
+for i, p in enumerate(facts0["prints"]):
+    if a.frm <= p["published"] <= a.to and "jv_name" in p:
+        CS.append((f"{p['quarter']} print, the anti-CD20 line's name", p["published"], lambda f, i=i: f["prints"][i].update(jv_name="Anti-CONTROL")))
+CS = CS[:1] + [c for c in CS[1:] if re.search(a.only, c[0])]
 _k, _n = map(int, a.part.split("/"))
 CS = CS[:1] + CS[1:][_k::_n]
 

@@ -24,11 +24,17 @@ From 2010 (retro/README.md, "BIIB 2010-2013"): the same encodings. A company act
 an agreement, a purchase) is dated text, in scope from its first filing to the next 10-K, and moves no figure; CLOUD, live from 2012-10-30, has its
 reading in the fact sheet's `theme_readings`.
 
+From 2014 (retro/README.md, "BIIB 2014-2017"): every guide is a GAAP EPS range; a revenue guide in dollars (from 2016) is read as growth on the last
+full year's reported revenues. The change of name (`company_names`) counts from its 8-K; the joint business line takes its new name ('jv_name') from
+the first print that uses it; the distribution of Bioverativ is a `distributions` record (Yahoo books no factor, so nothing is undone: prices as
+traded, the drop in the series, the history as each filing reports it). ECOMMERCE, STREAMING and ENERGY_TRANSITION have readings.
+
 Output goes to staging/retrospective/BIIB until the series is added to the archive (--out archive/retrospective/BIIB).
 
 Usage
   python3 retro/build_biib.py --weekly 2008-01-01 2009-12-31      # 5 refused (2008-01-04 .. 2008-02-01), 100 built (2008-02-07 .. 2009-12-31)
   python3 retro/build_biib.py --weekly 2010-01-04 2013-12-31      # 209 built (2010-01-08 .. 2013-12-31)
+  python3 retro/build_biib.py --weekly 2014-01-06 2017-12-31      # 208 built (2014-01-10 .. 2017-12-29)
   python3 retro/build_biib.py --gate-md                           # rewrite staging/retrospective/BIIB/GATE.md (every range)
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BIIB/<AS_OF> --no-index
 """
@@ -53,7 +59,7 @@ FACTS = os.path.join(HERE, "facts", "BIIB.json")
 ENGINE = os.path.join(HERE, "templates", "biib_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "BIIB")
 SYMBOL = "BIIB"
-RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-04", "2013-12-31")]         # the ranges built, for --gate-md
+RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-04", "2013-12-31"), ("2014-01-06", "2017-12-31")]         # the ranges built, for --gate-md
 # the engine's comment on a short history, and what is true of it once the history holds three years (every rule can then be measured)
 SHORT_NOTE = "# (retro/README.md, \"BIIB\": the history starts with FY2007, so most of these bounds are in use)."
 LONG_NOTE = "# (retro/README.md, \"BIIB\": the history starts with FY2007 and holds three years or more here, so no bound is in use)."
@@ -159,13 +165,15 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for a biotechnology company in 2008-2013 (OFFSHORE is scoped to IT services; CLOUD,
-    # from 2012-10-30, to other businesses: the fact sheet's theme_readings); the builder refuses events until a theme encoding is decided
+    # no disruption theme in taxonomy_eras.json is live for a biotechnology company in 2008-2017 (OFFSHORE is scoped to IT services; CLOUD,
+    # ECOMMERCE, STREAMING and ENERGY_TRANSITION to other businesses: the fact sheet's theme_readings); the builder refuses events until a theme encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the BIIB builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
-    if [c for c in facts.get("company_names", []) if c["published"] <= as_of]:
-        sys.exit(f"{as_of}: the BIIB builder has no encoding for a change of company name; decide one first")
+    renamed = [c for c in facts.get("company_names", []) if c["published"] <= as_of][-1:]      # (2015) the name counts from its own filing
+    dists = [x for x in facts.get("distributions", []) if x["published"] <= as_of and x["effective"] <= as_of]
+    for x in dists:                                    # (2017) Yahoo books nothing for it: closes are the prices as traded on both sides of the day
+        assert not any(min(x["effective"], x["published"]) <= d <= as_of for d in yahoo), (as_of, "a factor near a distribution needs its encoding first")
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
@@ -208,11 +216,12 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── the guides for the current year, latest first: the last GAAP EPS range (its midpoint) and the last revenue growth figure; a floor or
     #    words give no field, so what stood before them stands: the last figure for the year, else the last full year's EPS (the rollover
     #    rule) and the latest quarter's total revenue growth ──
-    KNOWN = {"fy", "published", "source", "doc", "eps_quote", "rev_quote", "nongaap_quote", "eps_guide", "eps_bound", "rev_growth_guide"}
+    KNOWN = {"fy", "published", "source", "doc", "eps_quote", "rev_quote", "nongaap_quote", "eps_guide", "eps_bound", "rev_growth_guide",
+             "rev_guide_usd_b", "prior_fy", "prior_revenue_m", "prior_source", "scope_quote", "basis_note"}
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     assert all(set(g) <= KNOWN for g in guides), (as_of, "a guide field with no encoding yet")
     eps_g = next((g for g in reversed(guides) if "eps_guide" in g), None)
-    rev_g = next((g for g in reversed(guides) if "rev_growth_guide" in g), None)
+    rev_g = next((g for g in reversed(guides) if "rev_growth_guide" in g or "rev_guide_usd_b" in g), None)
     now_g = guides[-1] if guides else None
     gap_text = "".join(f" (FY{y % 100:02d} is excluded: a distorted year)" for y in range(last_fy + 1, cur_fy))
     q2 = latest["quarter"][:2]
@@ -229,12 +238,22 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = f"{fy_e}: no EPS range in any filing" + (", a floor only" if now_g else "") + f", FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + gap_text
         eps_used = f"a floor sets no EPS, so FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     if rev_g:
-        fwd = [float(x) for x in rev_g["rev_growth_guide"]]
+        dollars = rev_g.get("rev_guide_usd_b")         # (2016 on) a range in dollars: growth on the last full year's reported revenues
+        if dollars:
+            assert "rev_growth_guide" not in rev_g and rev_g["prior_fy"] == cur_fy - 1 and abs(rev_g["prior_revenue_m"] / 1000 - last_rev) < 1e-4, (as_of, "the guide's base year")
+            fwd = [round((x * 1000 / rev_g["prior_revenue_m"] - 1) * 100, 1) for x in dollars]
+        else:
+            fwd = [float(x) for x in rev_g["rev_growth_guide"]]
         g_now = sum(fwd) / 2
         fwd_label, fwd_short, fwd_period = f"{fy_now} revenue growth guide", f"{fy_now} revenue guide", fy_now
         fwd_kind = f"'{rev_g['rev_quote']}' ({rev_g['doc']})" + (f"; the {now_g['doc']} restates it in words, '{now_g['rev_quote']}', so the last figure stands" if now_g is not rev_g else "")
         fy_rev_label = f"the {fy_now} revenue growth guide's midpoint" if fwd[0] != fwd[1] else f"the {fy_now} revenue growth guide"
-        rev_used = f"the last figure, '{rev_g['rev_quote']}' ({rev_g['doc']}), stands" if now_g is not rev_g else "the growth used"
+        if dollars:
+            base = f"FY{rev_g['prior_fy'] % 100:02d}'s ${rev_g['prior_revenue_m'] / 1000:.3f}B as reported"
+            fwd_label = f"{fy_now} revenue guide on {base}"
+            fwd_kind += f"; {fwd[0]:+.1f}% to {fwd[1]:+.1f}% on {base} ({rev_g['prior_source']})" + (f"; {rev_g['basis_note']}" if rev_g.get("basis_note") else "")
+            fy_rev_label = f"the {fy_now} revenue guide's midpoint on {base}"
+        rev_used = f"the last figure, '{rev_g['rev_quote']}' ({rev_g['doc']}), stands" if now_g is not rev_g else f"read as {fwd[0]:+.1f}% to {fwd[1]:+.1f}% on {base}" if dollars else "the growth used"
     else:
         g_now = latest["lc_pct"]
         basis = "ex-exchange" if latest["lc_stated"] else "as reported"
@@ -246,6 +265,7 @@ def build(as_of, facts, raw, spx, engine, out):
         rev_used = f"words set no figure, so {latest['quarter']} revenue growth carries forward"
     fy_rev_b = last_rev * (1 + g_now / 100)
     guide_text = (f"{fy_now} guide ({now_g['doc']}): '{now_g['eps_quote']}' ({eps_used}); '{now_g['rev_quote']}' ({rev_used}); '{now_g['nongaap_quote']}' is shown only"
+                  + (f"; '{now_g['scope_quote']}'" if now_g.get("scope_quote") else "") + (f"; {now_g['basis_note']}" if now_g.get("basis_note") else "")
                   if now_g else f"{fy_now}: no EPS or revenue guide in any filing")
     margin_guided = False                          # no pre-tax margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_pretax_margin"]
@@ -304,6 +324,9 @@ def build(as_of, facts, raw, spx, engine, out):
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "where acquired research charges, amortization and the TYSABRI profit share land")
 
+    if h.get("margin_tail"):                          # (2014 on) the vintage's own words
+        cat4 = cat4[:cat4.index("where acquired research charges")] + h["margin_tail"]
+
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
     same_day = [p for p in prints if p["published"] == as_of]
@@ -323,13 +346,25 @@ def build(as_of, facts, raw, spx, engine, out):
         if "margin_tail" in c:
             assert cat4.count("where acquired research charges") == 1
             cat4 = cat4[:cat4.index("where acquired research charges")] + c["margin_tail"]
+    # ── (2016 on) the joint business line under its new name, from the first print that uses it ──
+    jv_name = latest.get("jv_name", "RITUXAN joint business")
+    if "jv_name" in latest:
+        for old, new in (('("RITUXAN joint business growth"', f'("{jv_name} growth"'), ('f"RITUXAN joint business {', f'f"{jv_name.replace("Anti", "anti")} {{'),
+                         ("product losses that the RITUXAN joint business (", f"product losses that the {jv_name.replace('Anti', 'anti')} ("),
+                         ("# unconsolidated joint business (the RITUXAN profit share) and", "# anti-CD20 therapeutic programs (the RITUXAN profit share) and")):
+            assert engine.count(old) == 1, old
+            engine = engine.replace(old, new)
+        assert "RITUXAN joint business" not in engine and "Anti" in jv_name
     if len(eps_hist) >= 3:
         assert engine.count(SHORT_NOTE) == 1
         engine = engine.replace(SHORT_NOTE, LONG_NOTE)
 
-    company, exchange = h["company"], h["exchange"]
+    company, exchange, name_src = h["company"], h["exchange"], []
+    if renamed and h["published"] < renamed[0]["published"]:
+        company, name_src = renamed[0]["company"], [renamed[0]["source"]]
+    assert not renamed or company == renamed[0]["company"], (as_of, "the vintage's company name")
     groups = [tuple(g) for g in h["groups"]]
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [c["source"] for c in acts.values()] + ([dividend_src] if dividend_src else []) + [s["source"] for s in facts["splits"] if window[0] < s["effective"] <= as_of]
+    ids = list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [c["source"] for c in acts.values()] + name_src + [x["source"] for x in dists] + ([dividend_src] if dividend_src else []) + [s["source"] for s in facts["splits"] if window[0] < s["effective"] <= as_of]
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, BIIB and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/BIIB/history",
@@ -344,6 +379,8 @@ def build(as_of, facts, raw, spx, engine, out):
     volumes = (f"Revenues by source: {latest['mix_note']}; {latest['lc_note']}; {latest['eps_note']}"
                + (f"; {latest['note']}" if latest.get("note") else "")
                + "".join(f"; {c['text']}" for c in acts.values())
+               + "".join(f"; the distribution of {x['name']}: '{x['quote'].rstrip('.')}', so the price is without it from {x['effective']}, while earlier closes and FY{int(x['effective'][2:4]) - 1:02d}'s "
+                         "figures hold it" for x in dists)
                + "".join(f"; per-share figures quoted from this release are as printed, before the {s['ratio']}-for-1 split effective {s['effective']}"
                          for s in facts["splits"] if latest["published"] < s["effective"] <= as_of))
     excl_text = "".join(f"; FY{y % 100:02d} excluded: {t}" for y, t in sorted(excluded.items())) + \
@@ -425,7 +462,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} {sw} {h['prev_fy_sales_growth']:+.1f}% (products {pv(h['prev_fy_product_pct'])}, RITUXAN joint business {pv(h['prev_fy_jv_pct'])}), {lead_name} {lead:.0f}% of {gw_basis}; {latest['quarter'].split()[0]} product gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} {sw} {h['prev_fy_sales_growth']:+.1f}% (products {pv(h['prev_fy_product_pct'])}, {jv_name if "jv_name" not in latest else "anti-CD20 programs"} {pv(h['prev_fy_jv_pct'])}), {lead_name} {lead:.0f}% of {gw_basis}; {latest['quarter'].split()[0]} product gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
 BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end cash and marketable securities ${h['cash_b']:.2f}B, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B, {h['cash_return_text']}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(latest["cash_return_text"])}

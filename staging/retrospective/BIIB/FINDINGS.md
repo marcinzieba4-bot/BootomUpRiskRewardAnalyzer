@@ -1,6 +1,6 @@
 # BIIB retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the BIIB weekly dates: first the 100 from 2008-02-07 to 2009-12-31, then [2010-2013](#2010-2013-209-dates-2010-01-08-to-2013-12-31). They are **labels and hypotheses**: never feed them back into
+Patterns seen in `outcome.json` for the BIIB weekly dates: first the 100 from 2008-02-07 to 2009-12-31, then [2010-2013](#2010-2013-209-dates-2010-01-08-to-2013-12-31) and [2014-2017](#2014-2017-208-dates-2014-01-10-to-2017-12-29). They are **labels and hypotheses**: never feed them back into
 the method or the fact sheet. The batch was scored only after its point-in-time build, validation outputs, README section and firewall result were committed and
 pushed (fee40bbc1c), on 2026-12-25. Every date has its 6-month, 1-, 2- and 3-year horizons; the latest ends in December 2012. No split or dividend falls in these
 windows. The 15%/yr hurdle is +32.2% over two years. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the benchmark (SPY). The five
@@ -154,3 +154,107 @@ horizons; the latest ends in December 2016. No split or dividend falls in these 
 - Growth signals set against a merger decade read normal growth as BEAR; on this stock that cost calls.
 
 One stock over four years, with overlapping two-year windows and one long rise: these are two or three independent observations, not 209.
+
+# 2014-2017 (208 dates, 2014-01-10 to 2017-12-29)
+
+Scored on 2026-12-25, only after the range's build, validation outputs, firewall result and README part were committed and pushed (38c7eb9e3). Every date has its 6-month, 1-, 2- and 3-year
+horizons; the latest ends in December 2020. Tables from `retro/generators/biib/findings_tables.py 2014,2015,2016,2017`.
+
+**A known gap in these returns:** the Bioverativ share distributed on 2017-02-01 (one for two) is not in Yahoo's data, so every window that crosses 2017-02-02 is too low: the two-year ones of the 104 dates from 2015-02-06 to 2017-01-27. BIIB closed at $281.69
+the day before and $264.23 the day after, $17.46 less, which is 4 to 8 points of return on these dates (a rough size: it holds that day's market move too). With it, about six more CHEAP dates would hold. The picture below does not change.
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-03-21) | 11 | -18.0% | -24.7% to -6.3% | 0 | 0 | +4.0% | 11 |
+| class RICH, legacy tier WATCHLIST (2014-03-28 to 2014-07-18) | 11 | -14.4% | -29.4% to -7.6% | 0 | 0 | -6.3% | 11 |
+| class RICH, legacy tier ACCUMULATE (2014-04-11 to 2014-04-11) | 1 | -3.2% | -3.2% to -3.2% | 0 | 0 | +15.7% | 1 |
+| class FAIR, legacy tier ACCUMULATE (2014-04-24 to 2014-05-23) | 5 | -5.7% | -11.6% to -3.0% | 0 | 0 | +5.5% | 0 |
+| class FAIR, legacy tier BUY (2014-07-24 to 2014-12-26) | 16 | -7.8% | -22.7% to -3.2% | 0 | 0 | -16.8% | 0 |
+| class CHEAP, legacy tier BUY (2014-10-17 to 2014-11-28) | 7 | -4.9% | -11.7% to +5.3% | 0 | 0 | -9.0% | 0 |
+| FY13E $7.6 (2014-01-10 to 2014-01-24) | 3 | -8.1% | -11.4% to -6.3% | 0 | 0 | +17.5% | 3 |
+| FY14E $9.84 (2014-01-30 to 2014-04-17) | 12 | -16.4% | -24.7% to -3.2% | 0 | 0 | +8.1% | 12 |
+| FY14E $9.9 (2014-04-24 to 2014-07-18) | 13 | -11.6% | -29.4% to -3.0% | 0 | 0 | -6.2% | 8 |
+| FY14E $11.4 (2014-07-24 to 2014-10-17) | 13 | -6.8% | -14.6% to -3.2% | 0 | 0 | -16.0% | 0 |
+| FY14E $12.1 (2014-10-23 to 2014-12-26) | 10 | -8.0% | -22.7% to +5.3% | 0 | 0 | -12.9% | 0 |
+| latest print Q3 2013 (2014-01-10 to 2014-01-24) | 3 | -8.1% | -11.4% to -6.3% | 0 | 0 | +17.5% | 3 |
+| latest print Q4 2013 (2014-01-30 to 2014-04-17) | 12 | -16.4% | -24.7% to -3.2% | 0 | 0 | +8.1% | 12 |
+| latest print Q1 2014 (2014-04-24 to 2014-07-18) | 13 | -11.6% | -29.4% to -3.0% | 0 | 0 | -6.2% | 8 |
+| latest print Q2 2014 (2014-07-24 to 2014-10-17) | 13 | -6.8% | -14.6% to -3.2% | 0 | 0 | -16.0% | 0 |
+| latest print Q3 2014 (2014-10-23 to 2014-12-26) | 10 | -8.0% | -22.7% to +5.3% | 0 | 0 | -12.9% | 0 |
+
+3y (51 dates with one): 0 of 51 cleared, 0 beat SPY; range -22.8% to +12.3%
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier BUY (2015-01-02 to 2015-07-17) | 17 | -31.1% | -37.3% to -12.7% | 0 | 0 | -29.3% | 0 |
+| class CHEAP, legacy tier BUY (2015-01-30 to 2015-12-31) | 31 | +4.0% | -33.9% to +23.2% | 0 | 0 | -4.6% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2015-03-06 to 2015-04-17) | 4 | -34.7% | -36.7% to -29.2% | 0 | 0 | -32.3% | 0 |
+| class RICH, legacy tier WATCHLIST (2015-03-20 to 2015-03-20) | 1 | -42.3% | -42.3% to -42.3% | 0 | 0 | -40.3% | 1 |
+| FY14E $12.1 (2015-01-02 to 2015-01-23) | 4 | -17.1% | -22.8% to -12.7% | 0 | 0 | -18.1% | 0 |
+| FY15E $15.7 (2015-01-30 to 2015-07-17) | 25 | -32.9% | -42.3% to -28.8% | 0 | 0 | -29.5% | 1 |
+| FY15E $14.5 (2015-07-24 to 2015-10-16) | 13 | +1.1% | -9.8% to +23.2% | 0 | 0 | -6.0% | 0 |
+| FY15E $14.8 (2015-10-22 to 2015-12-31) | 11 | +8.7% | +4.0% to +22.1% | 0 | 0 | -1.1% | 0 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-23) | 4 | -17.1% | -22.8% to -12.7% | 0 | 0 | -18.1% | 0 |
+| latest print Q4 2014 (2015-01-30 to 2015-04-17) | 12 | -29.2% | -42.3% to -28.8% | 0 | 0 | -31.1% | 1 |
+| latest print Q1 2015 (2015-04-24 to 2015-07-17) | 13 | -32.9% | -37.3% to -29.5% | 0 | 0 | -28.5% | 0 |
+| latest print Q2 2015 (2015-07-24 to 2015-10-16) | 13 | +1.1% | -9.8% to +23.2% | 0 | 0 | -6.0% | 0 |
+| latest print Q3 2015 (2015-10-22 to 2015-12-31) | 11 | +8.7% | +4.0% to +22.1% | 0 | 0 | -1.1% | 0 |
+
+3y (53 dates with one): 0 of 53 cleared, 0 beat SPY; range -41.2% to +28.0%
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2016-01-08 to 2016-12-30) | 52 | +10.5% | -7.0% to +42.3% | 3 | 1 | +9.3% | 3 |
+| FY15E $14.8 (2016-01-08 to 2016-01-22) | 3 | +22.9% | +17.5% to +29.3% | 0 | 0 | +7.1% | 0 |
+| FY16E $17 (2016-01-28 to 2016-07-15) | 25 | +9.6% | -7.0% to +42.3% | 3 | 1 | +13.6% | 3 |
+| FY16E $18.2 (2016-07-22 to 2016-12-30) | 24 | +10.5% | -2.4% to +24.6% | 0 | 0 | +5.6% | 0 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-22) | 3 | +22.9% | +17.5% to +29.3% | 0 | 0 | +7.1% | 0 |
+| latest print Q4 2015 (2016-01-28 to 2016-04-15) | 12 | +10.1% | -4.9% to +38.3% | 1 | 0 | +14.0% | 1 |
+| latest print Q1 2016 (2016-04-22 to 2016-07-15) | 13 | +7.8% | -7.0% to +42.3% | 2 | 1 | +13.6% | 2 |
+| latest print Q2 2016 (2016-07-22 to 2016-10-21) | 14 | +11.9% | +8.9% to +24.6% | 0 | 0 | +2.8% | 0 |
+| latest print Q3 2016 (2016-10-27 to 2016-12-30) | 10 | +4.9% | -2.4% to +12.9% | 0 | 0 | +9.3% | 0 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -29.9% to +29.9%
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2017-01-06 to 2017-12-29) | 48 | -10.1% | -31.5% to +25.0% | 0 | 2 | +8.2% | 2 |
+| class FAIR, legacy tier BUY (2017-09-08 to 2017-09-08) | 1 | -31.2% | -31.2% to -31.2% | 0 | 0 | -14.0% | 0 |
+| class RICH, legacy tier BUY (2017-10-06 to 2017-10-20) | 3 | -33.9% | -34.9% to -31.6% | 0 | 0 | -20.2% | 3 |
+| FY16E $18.2 (2017-01-06 to 2017-01-20) | 3 | +17.0% | +7.9% to +20.2% | 0 | 0 | +9.9% | 0 |
+| FY17E $18.4 (2017-01-27 to 2017-07-21) | 26 | -11.2% | -21.1% to +25.0% | 0 | 2 | +14.7% | 2 |
+| FY17E $17.4 (2017-07-26 to 2017-12-29) | 23 | -16.9% | -34.9% to -3.2% | 0 | 0 | -14.4% | 3 |
+| latest print Q3 2016 (2017-01-06 to 2017-01-20) | 3 | +17.0% | +7.9% to +20.2% | 0 | 0 | +9.9% | 0 |
+| latest print Q4 2016 (2017-01-27 to 2017-04-21) | 13 | +12.2% | -21.1% to +25.0% | 0 | 2 | +14.3% | 2 |
+| latest print Q1 2017 (2017-04-26 to 2017-07-21) | 13 | -13.8% | -18.3% to -8.3% | 0 | 0 | +17.7% | 0 |
+| latest print Q2 2017 (2017-07-26 to 2017-10-20) | 13 | -26.3% | -34.9% to -16.0% | 0 | 0 | -12.5% | 3 |
+| latest print Q3 2017 (2017-10-25 to 2017-12-29) | 10 | -5.8% | -10.1% to -3.2% | 0 | 0 | -15.6% | 0 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -24.4% to +25.5%
+
+## What 2014-2017 shows
+
+- **CHEAP failed on 133 of its 138 dates.** The median two-year return after a CHEAP call was +3.5% (from -34% to +42%); 3 dates cleared the hurdle and 3 beat SPY. It is the reverse of 2010-2013, where RICH failed on 138 of 151.
+- **RICH held on all 27 dates** (median -20%), but so would RICH on almost any date: only 3 of the 208 cleared the hurdle and 129 lost money. The order was right even so: CHEAP +3.5%, FAIR -17%, RICH -20%.
+- **The multiple fell while EPS grew.** GAAP EPS went from $7.81 (2013) to $16.93 (2016) and the share from about $300 to $319 over the range. 160 dates landed in the BEAR band, 48 in BASE and none above it.
+- **The CHEAP calls rested on the BULL case**: 27% or more EPS growth a year, the decade's rate, at the 75th percentile of the stock's own multiples. The company was guiding to 2% to 19%. Rule R1 has no way to say that growth has slowed.
+- **The tier was no better here.** BUY stood on 175 dates and cleared the hurdle on 3. Ratio B ranked the two-year return at -0.55, the adjusted gap at +0.63, the price at -0.66: they order the dates, but their level was far too kind.
+- **The guide cut of 2015-07-24 was not the bottom for the call.** The 13 dates after it returned -10% to +23% over two years, none cleared the hurdle.
+- **The excluded years again decided part of the labels** (53 to 66 classes, all to the cheaper side). This time the change would have scored worse, as it would have scored better in 2010-2013: the exclusion has no systematic effect on the hit rate.
+
+## Hypotheses from 2014-2017 to test on other tickers or periods (not rules)
+
+- When the guided EPS growth is far below the decade's EPS CAGR, a CHEAP class may only say that the past was better.
+- A class from the stock's own multiples works as a ranking inside a period and fails as a level when the multiple is on a long slide: 2010-2013 and 2014-2017 are the two halves of one round trip (14x to 40x and back).
+- CHEAP and BUY on every date for two years may be a warning that the model's upper cases are stale, not a stronger signal.
+- Growth that leans on one medicine (TECFIDERA) may deserve a check of its own quarterly path before the decade's rate is carried forward.
+
+One stock over four years, with overlapping two-year windows and one long de-rating: these are two or three independent observations, not 208.

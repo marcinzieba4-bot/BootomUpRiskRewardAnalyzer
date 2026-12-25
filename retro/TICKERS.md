@@ -6518,6 +6518,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013 (209 dates, none refused; `gen_biib_2010.py`, sources BI23-BI47; README "BIIB 2010-2013"): floors to the end of 2011, so the last full year's EPS stands; GAAP ranges
   from 2012, revenue growth figures in 2013. Company actions (restructuring, TYSABRI purchase) are dated text (`company_actions`), no input. CLOUD does not apply. GATE.md: `--gate-md`.
   55 CHEAP, 3 FAIR, 151 RICH (every date from 2011-04-15). Keeping 2004-2006 in the history would move 140 to 154 classes, nearly all to CHEAP: read the variants before using the calls.
+  2014-2017 (208 dates, none refused; `gen_biib_2014.py`, sources BI48-BI72; README "BIIB 2014-2017"): every guide is a GAAP EPS range (its midpoint); revenue guides in dollars from 2016 read as growth on the last
+  year's reported revenues. Biogen Inc. from 2015-03-30. Bioverativ (hemophilia, distributed 2017-02-01) is a `distributions` record: Yahoo books nothing for it, closes as traded, the history never restated, the 2017 guides
+  as reported (like for like: 4 classes). The anti-CD20 line takes its name from Q1 2016. ECOMMERCE, STREAMING and ENERGY_TRANSITION do not apply; the Tax Act enters nothing. 138 CHEAP, 43 FAIR, 27 RICH; CHEAP from
+  2015-07-24 to 2017-09-01 on a BULL case of 27% EPS growth a year. Leaving out 2004-2006 moves 53 to 66 classes, none after 2015-07-17. Build in one --weekly range: a cut inside a week leaves a stray date.
 <!-- BIIB notes end -->
 <!-- APA notes start -->
   APA (Apache Corporation, NYSE: APA, CIK 6769), the hundred-and-ninety-third ticker, sits in `staging/retrospective/APA` (2008-01-04 to
