@@ -118232,7 +118232,9 @@ dividend quotation or outlook. Controls: 105, 103 live; the two inert ones are Q
 growth of 105.6% happens to match; positive control 259 of 259. `forward_refs`: 13, all a guided or dividend year of its own release. `selftext`: 1 miss in 614 tokens, fiscal 2018's net income of $3,104 million, whose release of
 2018 is not in this download. Models of each vintage were read by eye.
 
-**Firewall:** to run after this section is committed.
+**Firewall** (after the build and this section were committed and pushed, before any outcome; one cutoff at a time, `python3 retro/tools/firewall.py CUTOFF MDT`): at all 34 cutoffs 0 files changed and 0
+models hold planted text. The cutoffs are 2022-01-01, the 30 source dates of the range, the live dates of GENAI and GLP1, and 2026-12-19, with 731 to 990 models before them. The plants now also carry the GENAI and GLP1 readings, a
+new name for the largest line and a later state of each business sold or separated.
 
 **Regression.** Shared files gain only planted fields in MDT's firewall block; no shared code changes.
 
