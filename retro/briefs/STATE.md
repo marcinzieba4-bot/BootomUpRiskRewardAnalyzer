@@ -26,6 +26,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | TRV | 2010-2013 | session_01XUZFMk2SzUunpkCU1oCNb6 | 12-25 18:20 | running |
 | MET | 2010-2013 | session_01XUZFMhptfmYgC8vjFoMwmx | 12-25 18:20 | running |
 | BIIB | 2010-2013 | session_01XUZFMhw2WCTZ3r36SZJwcb | 12-25 18:22 | running |
+| FDX | 2010-2013 | session_01XUZFMjNv1sEZPwBry7xDJr | 12-25 18:22 | running |
 
 ## Decisions given to sessions
 
