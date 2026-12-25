@@ -29,13 +29,15 @@ disruption theme in taxonomy_eras.json is live for a bank holding company before
 force ('cloud_note', the C and USB encoding). The company's figures for 2008-2010 (PNC 2010-2013, the same EPS rule) are its net income per share
 without the named items, printed on that basis before and after Global Investment Servicing went into discontinued operations (FY2009 10-K). The
 8-K of 2010-01-15 that revises the FY2008 statements is a vintage of its own; a 10-Q that reports nonperforming assets differently from the
-supplement restates the print from its date ('restated'). The builder refuses any newly live theme,
+supplement restates the print from its date ('restated'). In 2014-2017 every year is GAAP: no release prints an EPS without named items (the
+company's figures for 2006-2010 stay); the Q4 2014 release restates 2013 for the 2014 change in the accounting for low income housing tax credits
+('restates'); ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on the 10-K in force ('theme_text'). The builder refuses any newly live theme,
 and any event, guide, listing, company name, split or distribution, until its reading or encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. PNC released before the open, so a print's date is its release day and the weekly date is the next
 trading day. The figures come from the financial supplement filed the same day, in the spring and summer of 2009, in October 2012 and in January
-2013 after the close (public the next trading day): the builder refuses a date on which a source of the print is not public yet.
+2013 after the close (public the next trading day), from January 2014 during market hours: the builder refuses a date on which a source of the print is not public yet.
 
 Output goes to staging/retrospective/PNC until the series is added to the archive (--out archive/retrospective/PNC).
 
@@ -43,6 +45,7 @@ Usage
   python3 retro/build_pnc.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_pnc.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_pnc.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_pnc.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PNC/<AS_OF> [...]
 """
 import argparse
@@ -285,6 +288,11 @@ def build(as_of, facts, raw, spx, engine, out):
         assert h.get("cloud_note"), (as_of, "CLOUD is live: the vintage needs its cloud reading")
         readings["CLOUD"] = (f"CLOUD, live from {themes['CLOUD']['live_from']}, is scoped to '{themes['CLOUD']['scope']}', which names no "
                              f"bank, and {h['cloud_note']}")
+        # (PNC 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, read on the 10-K in force ('theme_text', the USB and WFC
+        # encoding), all out of scope, so the watch list stays empty
+        for k, t in h.get("theme_text", {}).items():
+            if k in live:
+                readings[k] = f"{k}, live from {themes[k]['live_from']}, is scoped to '{themes[k]['scope']}': {t}"
         old_scope = "(OFFSHORE is scoped to IT services)"
         assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
         why = why.replace(old_scope, "(" + "; ".join(readings[k] for k in live if k in readings) + ")")
