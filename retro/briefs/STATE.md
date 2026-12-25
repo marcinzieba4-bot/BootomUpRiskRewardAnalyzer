@@ -46,6 +46,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | BAX | 2018-2021 | session_01XUZFMn1V1GtrVWV3neaBSn | 12-25 22:29 | running |
 | AMAT | 2018-2021 | session_01XUZFMk7MumoQ7eKHQkJnQp | 12-25 22:29 | running |
 | TJX | 2022-2026 | session_01XUZFMmNJNbnTx75hRKgASi | 12-25 22:36 | running |
+| STT | 2022-2026 | session_01XUZFMhfZ6AE7W8FoGWeYgj | 12-25 22:39 | running |
 
 ## Decisions given to sessions
 
