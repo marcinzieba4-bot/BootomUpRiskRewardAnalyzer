@@ -530,7 +530,7 @@ V = [vint(2007, ["We are the leading off-price retailer of apparel and home fash
      vint(2008, ["We are the leading off-price retailer of apparel and home fashions in the United States and worldwide.", W1, W2], "$950 million of shares repurchased in fiscal 2008",
           "During fiscal 2008, we repurchased 33.3 million shares of our stock at a cost of $950 million.", ("2,563", "We ended the fiscal year with 2,563 stores in operation."),
           (4, "Consolidated same store sales increased 4% in fiscal 2008 over the prior year."), {"2006": "2006-01-28", "2007": "2007-01-27", "2008": "2008-01-26"}),
-     vint(2009, ["(TJX) is the leading off-price apparel and home fashions retailer in the United States and worldwide.", W1,
+     vint(2009, ["the leading off-price apparel and home fashions retailer in the United States and worldwide.", W1,
                  "General economic and other factors adversely affect consumer spending, which could adversely affect our sales and operating results."], "$741 million of shares repurchased in fiscal 2009",
           "During fiscal 2009, we repurchased 24.0 million shares of our common stock at a cost of $741 million.", ("2,652", "Total | 2,652 | 2,529 | 2,430 | 2,346 | 2,192"),
           (1, "Same store sales on a 52-week basis for fiscal 2009 increased 1% over the prior year."), {"2007": "2007-01-27", "2008": "2008-01-26", "2009": "2009-01-31"})]

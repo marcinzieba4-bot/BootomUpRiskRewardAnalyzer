@@ -1,0 +1,232 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TJX",
+ "company": "The TJX Companies, Inc.",
+ "as_of": "2008-06-20",
+ "price_date": "2008-06-20",
+ "price": 32.47,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); off-price-retail signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "TJX: 'We are the leading off-price retailer of apparel and home fashions in the United States and worldwide.'; 'The retail apparel and home fashion business is highly competitive.'; 'Consumer spending is adversely affected by general economic and other factors, which are beyond our control, and could adversely affect our sales and operating results.' (the FY2008 10-K's own words): an off-price retailer of apparel and home fashions whose demand follows consumer spending by its own account; no disruption theme is live for it",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "TJX: 'We are the leading off-price retailer of apparel and home fashions in the United States and worldwide.'; 'The retail apparel and home fashion business is highly competitive.'; 'Consumer spending is adversely affected by general economic and other factors, which are beyond our control, and could adversely affect our sales and operating results.' (the FY2008 10-K's own words): an off-price retailer of apparel and home fashions whose demand follows consumer spending by its own account; no disruption theme is live for it. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.16x; +12% to EPP floor; model-vs-market gap +0.39; conservative 2yr +39%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.16,
+  "ratio_b_fmt": "0.16x",
+  "epp": 28.93,
+  "epp_gap_pct": 12.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.162,
+  "adj_composite": 2.162,
+  "market_composite": 1.77,
+  "adj_gap": 0.39,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 39.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.13,
+    "pe": 13.6,
+    "price": 29,
+    "desc": "EPS -2.2%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.7,
+    "pe": 17.4,
+    "price": 47,
+    "desc": "EPS +10.3%/yr (Q1 sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.83,
+    "pe": 19.1,
+    "price": 54,
+    "desc": "EPS +12.7%/yr (FY99-FY08 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.29,
+    "pe": 20.3,
+    "price": 67,
+    "desc": "EPS +21.7%/yr (best 2-yr run FY99-FY08); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 12.3,
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": 12.3,
+   "adj_gap": 0.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 12.3,
+   "adj_gap": -0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.1,
+   "epp_gap_pct": 12.3,
+   "adj_gap": 0.46,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 12.3,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 12.3,
+   "adj_gap": 0.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -8.8,
+   "adj_gap": 0.59,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 12.3,
+   "adj_gap": 0.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "TJX (retrospective, 2008-06-20) ◉ BUY — Ratio B 0.16x (10.7% downside to Bear $29 / +66.3% upside to Bull $54) | Adj composite 2.16 vs market 1.77: gap +0.39 [MODESTLY UNDERVALUED] | +12% above the EPP floor $29 (13x FY09E $2.23) | Conservative 2-yr case: +39.3% total (+19.7%/yr) | At 14.6x FY09E the 15% hurdle price $43 sits at or below the BASE case; comparable store sales +3.0% in Q1 FY09, forward sales +6.2% (no FY09 sales guide in numbers, Q1 FY09 net sales); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "TJX10",
+   "published": "2008-03-26",
+   "filed": "accepted 2008-03-25 21:45 ET, after the close: counts from 2008-03-26",
+   "title": "The TJX Companies, Inc. FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000095013508001961/0000950135-08-001961.txt",
+   "supports": "history vintage fiscal 2008 (2004-2008); the 'why'; the dividend"
+  },
+  {
+   "id": "TJX9",
+   "published": "2007-03-29",
+   "filed": "accepted 2007-03-28 17:21 ET, after the close: counts from 2007-03-29",
+   "title": "The TJX Companies, Inc. FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000095013507001906/0000950135-07-001906.txt",
+   "supports": "history vintage fiscal 2007 (2003-2007); diluted EPS as adjusted, 2005 and 2006; rule T: 2006 and 2007; the 'why'; the dividend"
+  },
+  {
+   "id": "TJX8",
+   "published": "2006-03-30",
+   "filed": "accepted 2006-03-29 17:08 ET, after the close: counts from 2006-03-30",
+   "title": "The TJX Companies, Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000095013506001903/0000950135-06-001903.txt",
+   "supports": "fiscal 2002 net sales, diluted EPS and shares; rule T: 2005 against 2004"
+  },
+  {
+   "id": "TJX7",
+   "published": "2005-03-31",
+   "filed": "accepted 2005-03-30 17:07 ET, after the close: counts from 2005-03-31",
+   "title": "The TJX Companies, Inc. FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000095013505001752/0000950135-05-001752.txt",
+   "supports": "fiscal 2001 net sales, diluted EPS and shares; rule T: 2004 against 2003; the sales of fiscal 2004's 53rd week"
+  },
+  {
+   "id": "TJX6",
+   "published": "2004-04-01",
+   "filed": "accepted 2004-03-31 16:51 ET, after the close: counts from 2004-04-01",
+   "title": "The TJX Companies, Inc. FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000095013504001661/0000950135-04-001661.txt",
+   "supports": "fiscal 2000 net sales, diluted EPS and shares; rule T: 2003 against 2002"
+  },
+  {
+   "id": "TJX5",
+   "published": "2003-04-25",
+   "filed": "accepted 2003-04-25 13:30 ET, during the session",
+   "title": "The TJX Companies, Inc. FY2003 10-K, Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000095013503002594/0000950135-03-002594.txt",
+   "supports": "fiscal 1999 net sales, diluted EPS and shares; the two-for-one split of May 2002; rule T: 2002 against 2001"
+  },
+  {
+   "id": "TJX14",
+   "published": "2008-02-20",
+   "filed": "accepted 2008-02-20 09:37 ET, during the session",
+   "title": "The TJX Companies, Inc. Q4 FY08 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000115752308001560/0001157523-08-001560.txt",
+   "supports": "Q4 FY08: net sales, cost of sales, pre-tax income, comparable store sales, divisional sales, inventories, diluted EPS, the outlook, the full year"
+  },
+  {
+   "id": "TJX15",
+   "published": "2008-05-13",
+   "filed": "accepted 2008-05-13 10:00 ET, during the session",
+   "title": "The TJX Companies, Inc. Q1 FY09 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000115752308004221/0001157523-08-004221.txt",
+   "supports": "Q1 FY09: net sales, cost of sales, pre-tax income, comparable store sales, divisional sales, inventories, diluted EPS, the outlook"
+  },
+  {
+   "id": "TJXP",
+   "published": "2008-06-20",
+   "title": "Yahoo Finance daily prices, TJX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TJX/history",
+   "supports": "close $32.47 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2009 after 2008 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}
