@@ -122897,6 +122897,9 @@ Judgement calls that could carry hindsight:
 **Extending past 2021-12-31.** Start on 2022-01-03 (the first week ends on 2022-01-07). The next filings are the Q3 FY22 release (March 2022) and the FY2022 10-K. The builder stops at a new guide field, an excluded year, a split, a
 name change or a new live theme (GENAI, GLP1).
 
+**Firewall result** (2026-12-25, after the models and their outputs were committed and pushed, before any outcome): all 25 cutoffs pass, 522 to 731 dates each, 0 files changed and no planted text: 2018-01-01,
+2022-01-01, the live dates of EV and CRYPTO, and every source date of the range, one at a time in each of four copies of the checkout. The plant gains a later revenue and margin guide and a later suspension for every year.
+
 <!-- end of FDX -->
 
 ## TRV (The Travelers Companies, Inc.): the hundred-and-ninety-fifth ticker, in staging, 2008-2017
