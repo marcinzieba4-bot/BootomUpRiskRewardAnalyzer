@@ -1,0 +1,253 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EBAY",
+ "company": "eBay Inc.",
+ "as_of": "2015-02-06",
+ "price_date": "2015-02-06",
+ "price": 54.5,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); marketplace signals with eBay's rule-T thresholds; calendar fiscal years",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the FY2014 10-K describes its trade so: 'We enable commerce through three reportable segments: Marketplaces, Payments and Enterprise.'; rivals: 'We encounter vigorous competition in our businesses from numerous sources.'; demand: 'Our operations and performance depend significantly on global and regional economic conditions.'; the word cyclical is not in that 10-K; no live disruption theme covers an online marketplace on this date: OFFSHORE is scoped to IT services, which eBay does not sell, and CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2014 10-K uses the word cloud for tools eBay itself offers ('In 2015, eBay Enterprise will launch its Commerce Marketing Platform, a suite of cloud-based marketing solutions'); ECOMMERCE (live from 2015-01-01) is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and eBay is itself an online marketplace (the FY2014 10-K: its users can 'find, buy, sell and pay for similar items through a variety of competing online, mobile and offline channels'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "the FY2014 10-K describes its trade so: 'We enable commerce through three reportable segments: Marketplaces, Payments and Enterprise.'; rivals: 'We encounter vigorous competition in our businesses from numerous sources.'; demand: 'Our operations and performance depend significantly on global and regional economic conditions.'; the word cyclical is not in that 10-K; no live disruption theme covers an online marketplace on this date: OFFSHORE is scoped to IT services, which eBay does not sell, and CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2014 10-K uses the word cloud for tools eBay itself offers ('In 2015, eBay Enterprise will launch its Commerce Marketing Platform, a suite of cloud-based marketing solutions'); ECOMMERCE (live from 2015-01-01) is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and eBay is itself an online marketplace (the FY2014 10-K: its users can 'find, buy, sell and pay for similar items through a variety of competing online, mobile and offline channels'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.93x; +62% to EPP floor; model-vs-market gap -1.04; conservative 2yr -14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.93,
+  "ratio_b_fmt": "1.93x",
+  "epp": 33.68,
+  "epp_gap_pct": 61.8,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.6,
+  "sca": -0.042,
+  "adj_composite": 1.458,
+  "market_composite": 2.5,
+  "adj_gap": -1.04,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -13.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.24,
+    "pe": 11.5,
+    "price": 14.26,
+    "desc": "EPS -25.7%/yr (worst year FY05-FY13 ex-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.45,
+    "pe": 20.7,
+    "price": 50.72,
+    "desc": "EPS +4.4%/yr (Q1 FY15 guide YoY + margin + buyback); P/E at its 10-yr ex-FY07 ex-FY14 median"
+   },
+   "BULL": {
+    "eps": 2.9,
+    "pe": 26.0,
+    "price": 75.4,
+    "desc": "EPS +13.7%/yr (FY05-FY13 ex-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.86,
+    "pe": 48.5,
+    "price": 187.21,
+    "desc": "EPS +31.2%/yr (best 2-yr run FY05-FY13 ex-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.93,
+   "epp_gap_pct": 61.8,
+   "adj_gap": -1.04,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.44,
+   "epp_gap_pct": 61.8,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -13.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 7.82,
+   "epp_gap_pct": 61.8,
+   "adj_gap": -1.79,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.72,
+   "epp_gap_pct": 61.8,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.18,
+   "epp_gap_pct": 61.8,
+   "adj_gap": -1.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.93,
+   "epp_gap_pct": 61.8,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.93,
+   "epp_gap_pct": 34.9,
+   "adj_gap": -0.94,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.93,
+   "epp_gap_pct": 61.8,
+   "adj_gap": -0.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "EBAY (retrospective, 2015-02-06) ✕ AVOID — Ratio B 1.93x (73.8% downside to Bear $14.26 / +38.3% upside to Bull $75.40) | Adj composite 1.46 vs market 2.50: gap -1.04 [OVERVALUED] | +62% above the EPP floor $33.68 (15x FY15E $2.25) | Conservative 2-yr case: -13.7% total (-6.8%/yr) | At 24.3x FY15E the 15% hurdle price $72.08 sits between the BASE and BULL cases; revenue +8.6% YoY in Q4 FY14, forward revenues +2.1-4.4% (Q1 FY15 revenue guide (Q4 FY14 release, 2015-01-21)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EB60",
+   "published": "2015-02-06",
+   "filed": "accepted 2015-02-05 19:54 ET (after the close); public before the open of 2015-02-06",
+   "title": "eBay Inc. 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508815000054/0001065088-15-000054.txt"
+  },
+  {
+   "id": "EB52",
+   "published": "2014-02-03",
+   "filed": "accepted 2014-01-31 16:06 ET (after the close); public before the open of 2014-02-03",
+   "title": "eBay Inc. 10-K for fiscal 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508814000010/0001065088-14-000010.txt"
+  },
+  {
+   "id": "EB47",
+   "published": "2013-02-01",
+   "filed": "accepted 2013-01-31 20:09 ET (after the close); public before the open of 2013-02-01",
+   "title": "eBay Inc. 10-K for fiscal 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508813000004/0001065088-13-000004.txt"
+  },
+  {
+   "id": "EB41",
+   "published": "2012-01-31",
+   "filed": "accepted 2012-01-30 20:50 ET (after the close); public before the open of 2012-01-31",
+   "title": "eBay Inc. 10-K for fiscal 2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508812000006/0001065088-12-000006.txt"
+  },
+  {
+   "id": "EB33",
+   "published": "2011-01-31",
+   "filed": "accepted 2011-01-28 17:31 ET (after the close); public before the open of 2011-01-31",
+   "title": "eBay Inc. 10-K for fiscal 2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508811000003/0001065088-11-000003.txt"
+  },
+  {
+   "id": "EB27",
+   "published": "2010-02-18",
+   "filed": "accepted 2010-02-17 17:20 ET (after the close); public before the open of 2010-02-18",
+   "title": "eBay Inc. 10-K for fiscal 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312510033324/0001193125-10-033324.txt"
+  },
+  {
+   "id": "EB58",
+   "published": "2015-01-22",
+   "filed": "accepted 2015-01-21 16:26 ET (after the close); public before the open of 2015-01-22",
+   "title": "eBay Q4 FY14 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508815000017/0001065088-15-000017.txt",
+   "supports": "the Q4 FY14 statement of income, balance sheet, operating data and guidance"
+  },
+  {
+   "id": "EB59",
+   "published": "2015-02-06",
+   "filed": "accepted 2015-02-05 19:42 ET (after the close); public before the open of 2015-02-06",
+   "title": "eBay 8-K of February 5, 2015: the fourth quarter and full year 2014 adjusted (item 2.02)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508815000052/0001065088-15-000052.txt"
+  },
+  {
+   "id": "EB57",
+   "published": "2014-10-16",
+   "filed": "accepted 2014-10-15 16:16 ET (after the close); public before the open of 2014-10-16",
+   "title": "eBay Q3 FY14 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508814000154/0001065088-14-000154.txt",
+   "supports": "the Q3 FY14 statement of income, balance sheet, operating data and guidance"
+  },
+  {
+   "id": "EB56",
+   "published": "2014-10-06",
+   "filed": "accepted 2014-10-03 17:12 ET (after the close); public before the open of 2014-10-06",
+   "title": "eBay 8-K of October 3, 2014: the board approves a plan to separate PayPal (item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089882214000400/0000898822-14-000400.txt"
+  },
+  {
+   "id": "EB6",
+   "published": "2004-03-08",
+   "filed": "accepted 2004-03-05 19:41 ET (after the close); public before the open of 2004-03-08",
+   "title": "eBay Inc. 10-K for fiscal 2003",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161804000676/0000891618-04-000676.txt"
+  },
+  {
+   "id": "EB7",
+   "published": "2005-02-28",
+   "filed": "accepted 2005-02-28 06:02 ET (before the open)",
+   "title": "eBay Inc. 10-K for fiscal 2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013405003827/0000950134-05-003827.txt"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-02-06",
+   "title": "Yahoo Finance daily prices, EBAY and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EBAY/history",
+   "supports": "close $54.50 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY07 ex-FY14 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
