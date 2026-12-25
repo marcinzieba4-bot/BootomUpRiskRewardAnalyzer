@@ -125308,6 +125308,7 @@ python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospe
 python3 retro/generators/tjx/controls_tjx.py                                # one altered value per dated fact
 python3 retro/generators/tjx/sens_tjx.py <scratch>                          # how far each call moves the classes
 for c in 2008-02-20 2008-03-26 2008-05-13 2008-08-12 2008-11-12 2009-01-01 2009-02-25 2009-04-01 2009-05-19 2009-08-18 2009-11-17 2010-01-01; do python3 retro/tools/firewall.py $c TJX; done
+# after the lines above are committed: 'retro_tool.py outcome' on the same folders, 'series TJX' (labels: staging/retrospective/TJX/FINDINGS.md)
 ```
 
 Read: the 10-Ks of fiscal 1998 to 2009 (exhibit 13 to fiscal 2003) and the 8-Ks and 10-Qs of June 2006 to December 2009 (screened by item and exhibit; the earnings releases read). No filing
