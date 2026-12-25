@@ -32,6 +32,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | FNMA | 2014-2017 | session_01XUZFMitG6jxHEXQrhKwrpa | 12-25 13:42 | running |
 | CVS | 2014-2017 | session_01XUZFMjdUd7UfxzQfRmvQG1 | 12-25 13:46 | running |
 | GE | 2014-2017 | session_01XUZFMnLUkmS4UNjpJipi1p | 12-25 13:46 | running |
+| DIS | 2014-2017 | session_01XUZFMhtFL1ZkViDSC3HeVu | 12-25 13:48 | running |
 
 ## Decisions given to sessions
 
