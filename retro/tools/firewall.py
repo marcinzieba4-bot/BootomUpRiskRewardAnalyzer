@@ -10618,9 +10618,15 @@ try:
             if p_["published"] < cutoff:
                 p_["restated"] = p_.get("restated", []) + [{"published": later, "source": last["source"], "sales_pct": -60.0, "eps_q": 0.01, "note": "PLANTED",
                                                             "sales_note": "PLANTED", "raw": {**p_["raw"], "revenue_m": 1}}]
+        # (BNY 2014-2017) later growth goals and later readings of the era themes; the earlier prints' restatement carries a full year too
+        f.setdefault("goals", []).append({"published": later, "source": last["source"], "text": "PLANTED"})
+        for p_ in f["prints"]:
+            if p_["published"] < cutoff and p_.get("fy_actual"):
+                p_["restated"][-1]["fy_actual"] = {**fa, "fy": p_["fy"], "fy_label": p_["fy_actual"]["fy_label"]}
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ != "published"})
         v.update(kind="CYCLICAL", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_sales_growth=-99.0, tax_rate=0.99,
                  groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", eps_excluded={"2098": "PLANTED"}, eps_company={"2098": "PLANTED"},
+                 theme_notes={"ECOMMERCE": "PLANTED"},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
     # </BNY firewall block>
     # <PNC firewall block>
