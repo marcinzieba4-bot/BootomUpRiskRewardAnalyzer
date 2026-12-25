@@ -20,19 +20,27 @@ start with 2007, and a date before the Q4 2007 print has no year in the history:
     figure for the year stands, else the latest quarter's total revenue growth,
   - guided margin step: none (the margin outlooks are on non-GAAP expense lines); the margin signal takes the latest quarter's pre-tax margin change.
 
+From 2010 (retro/README.md, "BIIB 2010-2013"): the same encodings. A company action announced between two 10-Ks ('company_actions': a restructuring,
+an agreement, a purchase) is dated text, in scope from its first filing to the next 10-K, and moves no figure; CLOUD, live from 2012-10-30, has its
+reading in the fact sheet's `theme_readings`.
+
 Output goes to staging/retrospective/BIIB until the series is added to the archive (--out archive/retrospective/BIIB).
 
 Usage
   python3 retro/build_biib.py --weekly 2008-01-01 2009-12-31      # 5 refused (2008-01-04 .. 2008-02-01), 100 built (2008-02-07 .. 2009-12-31)
+  python3 retro/build_biib.py --weekly 2010-01-04 2013-12-31      # 209 built (2010-01-08 .. 2013-12-31)
+  python3 retro/build_biib.py --gate-md                           # rewrite staging/retrospective/BIIB/GATE.md (every range)
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BIIB/<AS_OF> --no-index
 """
 import argparse
+import contextlib
 import copy
 import datetime as dt
 import json
 import math
 import os
 import sys
+import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
@@ -45,6 +53,10 @@ FACTS = os.path.join(HERE, "facts", "BIIB.json")
 ENGINE = os.path.join(HERE, "templates", "biib_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "BIIB")
 SYMBOL = "BIIB"
+RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-04", "2013-12-31")]         # the ranges built, for --gate-md
+# the engine's comment on a short history, and what is true of it once the history holds three years (every rule can then be measured)
+SHORT_NOTE = "# (retro/README.md, \"BIIB\": the history starts with FY2007, so most of these bounds are in use)."
+LONG_NOTE = "# (retro/README.md, \"BIIB\": the history starts with FY2007 and holds three years or more here, so no bound is in use)."
 # Yahoo's split factors on BIIB; the builder refuses a date on or after a factor that has no split record
 YAHOO_FACTORS = {"1999-12-21": 2.0, "2001-01-18": 3.0}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
@@ -147,8 +159,8 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for a biotechnology company in 2008-2009 (OFFSHORE is scoped to IT services); the
-    # builder refuses events until a theme encoding is decided
+    # no disruption theme in taxonomy_eras.json is live for a biotechnology company in 2008-2013 (OFFSHORE is scoped to IT services; CLOUD,
+    # from 2012-10-30, to other businesses: the fact sheet's theme_readings); the builder refuses events until a theme encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the BIIB builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
@@ -300,9 +312,24 @@ def build(as_of, facts, raw, spx, engine, out):
         assert "before the open" in rt or "before the close" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the close")
         tag = f"(day of the {same_day[-1]['quarter']} release, public before the open)"
 
+    # ── (2010-2013) company actions public since the latest 10-K, the latest filing on each: text only ──
+    ACTION_KEYS = {"published", "source", "name", "text", "margin_tail"}
+    acts = {}
+    for c in facts.get("company_actions", []):
+        assert set(c) <= ACTION_KEYS, (as_of, "a company action field with no encoding yet")
+        if h["published"] <= c["published"] <= as_of:
+            acts[c["name"]] = c
+    for c in acts.values():
+        if "margin_tail" in c:
+            assert cat4.count("where acquired research charges") == 1
+            cat4 = cat4[:cat4.index("where acquired research charges")] + c["margin_tail"]
+    if len(eps_hist) >= 3:
+        assert engine.count(SHORT_NOTE) == 1
+        engine = engine.replace(SHORT_NOTE, LONG_NOTE)
+
     company, exchange = h["company"], h["exchange"]
     groups = [tuple(g) for g in h["groups"]]
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + ([dividend_src] if dividend_src else []) + [s["source"] for s in facts["splits"] if window[0] < s["effective"] <= as_of]
+    ids = list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [c["source"] for c in acts.values()] + ([dividend_src] if dividend_src else []) + [s["source"] for s in facts["splits"] if window[0] < s["effective"] <= as_of]
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, BIIB and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/BIIB/history",
@@ -316,6 +343,7 @@ def build(as_of, facts, raw, spx, engine, out):
     pv = lambda v, u="%": "n/r" if v is None else f"{v:+.1f}{u}"
     volumes = (f"Revenues by source: {latest['mix_note']}; {latest['lc_note']}; {latest['eps_note']}"
                + (f"; {latest['note']}" if latest.get("note") else "")
+               + "".join(f"; {c['text']}" for c in acts.values())
                + "".join(f"; per-share figures quoted from this release are as printed, before the {s['ratio']}-for-1 split effective {s['effective']}"
                          for s in facts["splits"] if latest["published"] < s["effective"] <= as_of))
     excl_text = "".join(f"; FY{y % 100:02d} excluded: {t}" for y, t in sorted(excluded.items())) + \
@@ -415,17 +443,44 @@ CATALYST_4      = {R(cat4)}
     return tag, latest["quarter"], stage
 
 
+def write_gate_md(facts, raw, spx, engine, path):
+    """GATE.md: for every weekly date of each range, that its model is built, or why the rules leave no usable year."""
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("# BIIB: the buildability gate\n\nGenerated by `retro/build_biib.py --gate-md` (retro/README.md, \"BIIB\"). Each weekly date (each ISO "
+                 "week's last trading day; in an earnings week, the first trading day after the release) and the reason method r2 cannot build it, or that it "
+                 "passes the gate (its model is in this folder).\n\n```\n")
+        for start, end in RANGES:
+            dates, n = weekly_dates(start, end, sorted(raw), facts["prints"]), 0
+            for d in dates:
+                try:
+                    with tempfile.TemporaryDirectory() as tmp, contextlib.redirect_stdout(None):
+                        build(d, facts, raw, spx, engine, tmp)
+                    n += 1
+                    fh.write(f"{d}  passes the gate (built)\n")
+                except Refused:
+                    v = [v for v in facts["history_vintages"] if v["published"] <= d][-1]
+                    usd = lambda x: f"${x:.2f}" if x >= 0 else f"$({-x:.2f})"
+                    why = ", ".join(f"{y} {usd(v['eps_gaap'][y])} ({'a loss' if t.startswith('a loss') else 'fails the one-off test'})" for y, t in sorted(v["eps_first_excluded"].items()))
+                    fh.write(f"{d}  not built: no usable year of EPS in the {v['fy_label'].replace('FY', 'FY20')} 10-K ({v['sources'][0]}, {v['published']}): {why}; no Q4 2007 print yet\n")
+            fh.write(f"{len(dates)} dates: {n} pass the gate, {len(dates) - n} refused\n")
+        fh.write("```\n")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("dates", nargs="*")
     ap.add_argument("--weekly", nargs=2, metavar=("START", "END"))
     ap.add_argument("--out", default=OUT, help="output folder (default staging/retrospective/BIIB)")
+    ap.add_argument("--gate-md", action="store_true", help="write GATE.md: the gate's result on every weekly date of each range")
     a = ap.parse_args()
     with open(FACTS, encoding="utf-8") as fh:
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
     raw, spx = load_series("BIIB"), load_series("^GSPC")
+    if a.gate_md:
+        write_gate_md(facts, raw, spx, engine, os.path.join(os.path.abspath(a.out), "GATE.md"))
+        return
     dates = list(a.dates)
     if a.weekly:
         dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["prints"])

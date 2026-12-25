@@ -246,6 +246,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 PNC          # the PNC series (The PNC Financial Services Group, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 EBAY         # the EBAY series (eBay Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 BIIB         # the BIIB series (Biogen Idec Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2014-01-01 BIIB         # BIIB 2010-2013: also planted company actions and the CLOUD reading
     python3 retro/tools/firewall.py 2009-01-01 APA          # the APA series (Apache Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 FDX          # the FDX series (FedEx Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 TRV          # the TRV series (The Travelers Companies, Inc.) in staging/retrospective
@@ -10722,6 +10723,10 @@ try:
         for y in (int(cutoff[:4]) - 1, int(cutoff[:4]), int(cutoff[:4]) + 1):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.1, 0.2], **GUIDE_PLANT})
         f["splits"].append({"effective": later, "published": later, "ratio": 9.0, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
+        for n in {c["name"] for c in f.get("company_actions", [])} | {"planted"}:     # (BIIB 2010-2013) a later filing on each company action
+            f.setdefault("company_actions", []).append({"published": later, "source": last["source"], "name": n, "text": "PLANTED", "margin_tail": "PLANTED"})
+        if cutoff <= "2012-10-30":                       # (BIIB 2010-2013) the CLOUD reading, before the theme goes live
+            f.setdefault("theme_readings", {})["CLOUD"] = "PLANTED"
     # </BIIB firewall block>
     # <APA firewall block>
     if TICKER == "APA":    # absurd full-year actuals on two later Q4 prints, one excluding its year; a later vintage whose every text and figure

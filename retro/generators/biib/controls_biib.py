@@ -7,7 +7,8 @@ after it changes (a fact that changes nothing is 'inert').
 
 Each print's total revenues are raised by $10M (with every field derived from them) and its quarter EPS by $0.01; its product revenues and its
 joint business revenues by $10M; each Q4 print's full-year EPS by $0.10; each vintage's last year's EPS and revenue; each GAAP EPS range's ends by
-$0.10 and each revenue growth guide's by 1 point; each floor turned into a range at the floor, and each guide in words into a 1% growth figure.
+$0.10 and each revenue growth guide's by 1 point; each floor turned into a range at the floor, and each guide in words into a 1% growth figure;
+each company action's text (from 2010).
 --part K/N runs every N-th control from the K-th (0-based), so that parts can run side by side.
 """
 import argparse, contextlib, copy, io, json, os, shutil, sys, tempfile
@@ -80,6 +81,9 @@ for i, gd in enumerate(facts0["guides"]):
         CS.append((f"{lab}, both growth ends +1pp", gd["published"], lambda f, i=i: f["guides"][i].update(rev_growth_guide=[x + 1 for x in f["guides"][i]["rev_growth_guide"]])))
     else:
         CS.append((f"{lab}, the words as 1% growth", gd["published"], lambda f, i=i: f["guides"][i].update(rev_growth_guide=[1, 1])))
+for i, c in enumerate(facts0.get("company_actions", [])):
+    if a.frm <= c["published"] <= a.to:
+        CS.append((f"company action {c['name']}, its text", c["published"], lambda f, i=i: f["company_actions"][i].update(text="CONTROL")))
 _k, _n = map(int, a.part.split("/"))
 CS = CS[:1] + CS[1:][_k::_n]
 
