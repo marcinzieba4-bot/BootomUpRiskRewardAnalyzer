@@ -243,6 +243,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-12-19 FNMA         # FNMA 2022-2026: also planted readings of GENAI and GLP1
     python3 retro/tools/firewall.py 2009-01-01 MET          # the MET series (MetLife, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 MET          # MET 2010-2013: also a planted reading of CLOUD
+    python3 retro/tools/firewall.py 2018-01-01 MET          # MET 2014-2017: also a later distribution and readings of the themes of 2015
     python3 retro/tools/firewall.py 2009-01-01 BNY          # the BNY series (The Bank of New York Mellon Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 PNC          # the PNC series (The PNC Financial Services Group, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 EBAY         # the EBAY series (eBay Inc.) in staging/retrospective
@@ -10595,7 +10596,11 @@ try:
                  prev_fy_pfo_growth=-99.0, tax_rate=0.99, book_value_ps=0.01, groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02",
                  eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2000": "PLANTED"},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]},
-                 cloud_note="PLANTED")          # the CLOUD reading (MET 2010-2013)
+                 cloud_note="PLANTED",          # the CLOUD reading (MET 2010-2013)
+                 theme_notes={k_: "PLANTED" for k_ in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}, without="PLANTED")    # (MET 2014-2017)
+        # (MET 2014-2017) a distribution announced later that took effect long before
+        f["distributions"].append({"published": later, "source": last["source"], "effective": "2006-01-03", "yahoo_factor": [9, 1], "name": "PLANTED",
+                                   "distributed": "2006-01-02", "text": "PLANTED"})
     # </MET firewall block>
     # <BNY firewall block>
     if TICKER == "BNY":    # (the USB block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
