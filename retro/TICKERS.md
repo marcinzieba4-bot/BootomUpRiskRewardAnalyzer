@@ -6758,6 +6758,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017: 208 dates (2014-01-10 to 2017-12-29, none refused; `gen_tjx_2014.py`, `sens_tjx_2014.py`). EPS without one-offs: 2014 $2.83 ($2.94, a tax benefit), 2015 $3.16 ($3.15), 2017 $3.53 ($3.46, a debt charge and
   a pension settlement); 2016 $3.33. The charges' own lines are added back to the operating margin (`one_offs_k`). The fiscal 2018 guide keeps its 53rd week ($0.11). ECOMMERCE is on the watch list from 2015-01-02 in each
   10-K's words (the WMT and TGT encoding; text only). RICH 199, CHEAP 9 (2017-06-23 to 2017-08-11, 2017-11-15; not robust): a three-year P/E window moves 123 classes, a five-year one 65, the anchor 9, the 53rd week 4.
+  2018-2021: 209 dates (2018-01-05 to 2021-12-31, none refused; `gen_tjx_2018.py`, `sens_tjx_2018.py`). EPS: 2018 $4.04 as reported (the company's $3.85 also drops the 53rd week), 2019 $2.45 ($2.43, a pension charge), 2020 $2.67;
+  fiscal 2021 ($0.07, a debt charge larger than its net income, no figure without it) is excluded. Second two-for-one split: named 2018-09-17, effective 2018-11-07. The fiscal 2021 guide is withdrawn from 2020-03-20, so $2.67 stands
+  on 94 dates to the end. No dividend from 2020-03-27 to 2021-02-24. Comparable store sales n/r from Q1 FY21. RICH 132, CHEAP 56, FAIR 21. BASE takes the latest quarter's sales growth, -52.5% to +128.8% around the closures: the
+  26 CHEAP dates from 2021-05-20 to 2021-11-12 rest on it alone. A five-year window moves 47 classes, the anchor 41, the guides without the tax cut 39.
 <!-- TJX notes end -->
 <!-- ALL notes start -->
   ALL (The Allstate Corporation, NYSE: ALL, CIK 899051), the two-hundred-and-third ticker, sits in `staging/retrospective/ALL` (2008-01-04 to 2009-12-31, 105 dates, none refused), a

@@ -1,0 +1,286 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TJX",
+ "company": "The TJX Companies, Inc.",
+ "as_of": "2020-07-17",
+ "price_date": "2020-07-17",
+ "price": 52.91,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); off-price-retail signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "TJX: 'the leading off-price apparel and home fashions retailer in the United States and worldwide.'; 'The retail apparel and home fashion business is highly competitive.'; 'These conditions and factors could adversely affect discretionary consumer spending' (the FY2020 10-K's own words): an off-price retailer of apparel and home fashions whose demand follows consumer spending by its own account; ECOMMERCE is live (from 2015-01-01) and its risk factor on competition puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for TJX",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: TJX's own FY2020 10-K says 'We compete with local, regional, national and international retailers that sell apparel, home fashions and other merchandise that we sell, including retailers that operate through stores, e-commerce, catalogues and/or other media or channels.' At the same time it sells online itself: 'Net sales from our e-commerce businesses combined amounted to approximately 2% of total sales'. The stock trades at 19.8x FY21E — near its own median. The theme registry dates the market's pricing of e-commerce to 2017-06-16 (Amazon agrees to buy Whole Foods; grocers and food retailers sell off the same day), evidence that names no company. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of TJX's store sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "TJX: 'the leading off-price apparel and home fashions retailer in the United States and worldwide.'; 'The retail apparel and home fashion business is highly competitive.'; 'These conditions and factors could adversely affect discretionary consumer spending' (the FY2020 10-K's own words): an off-price retailer of apparel and home fashions whose demand follows consumer spending by its own account; ECOMMERCE is live (from 2015-01-01) and its risk factor on competition puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for TJX. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.93x; +32% to EPP floor; model-vs-market gap -1.97; conservative 2yr -4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.93,
+  "ratio_b_fmt": "0.93x",
+  "epp": 40.05,
+  "epp_gap_pct": 32.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.35,
+  "sca": -0.03,
+  "adj_composite": 1.32,
+  "market_composite": 3.29,
+  "adj_gap": -1.97,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -4.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.67,
+    "pe": 13.4,
+    "price": 36,
+    "desc": "Flat EPS (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.69,
+    "pe": 19.0,
+    "price": 13,
+    "desc": "EPS -49.3%/yr (Q1 sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.42,
+    "pe": 20.8,
+    "price": 71,
+    "desc": "EPS +13.2%/yr (FY11-FY20 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.89,
+    "pe": 22.0,
+    "price": 86,
+    "desc": "EPS +20.7%/yr (best 2-yr run FY11-FY20); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.93,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -1.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -1.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.56,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.79,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -1.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.11,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -2.06,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.93,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.93,
+   "epp_gap_pct": 10.1,
+   "adj_gap": -1.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.93,
+   "epp_gap_pct": 32.1,
+   "adj_gap": -1.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -4.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TJX (retrospective, 2020-07-17) ◎ ACCUMULATE — Ratio B 0.93x (32.0% downside to Bear $36 / +34.2% upside to Bull $71) | Adj composite 1.32 vs market 3.29: gap -1.97 [OVERVALUED] | +32% above the EPP floor $40 (15x FY21E $2.67) | Conservative 2-yr case: -4.1% total (-2.1%/yr) | At 19.8x FY21E the 15% hurdle price $70 sits between the BASE and BULL cases; comparable store sales n/r in Q1 FY21, forward sales -52.5% (no FY21 sales guide in numbers, Q1 FY21 net sales); e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "TJX77",
+   "published": "2020-03-27",
+   "filed": "accepted 2020-03-27 12:02 ET, during the session",
+   "title": "The TJX Companies, Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919820000004/0000109198-20-000004.txt",
+   "supports": "history vintage fiscal 2020 (2016-2020); the 'why'; competition through e-commerce; no dividend for the first quarter"
+  },
+  {
+   "id": "TJX70",
+   "published": "2019-02-27",
+   "filed": "accepted 2019-02-27 09:14 ET, before the open",
+   "title": "The TJX Companies, Inc. Q4 FY19 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000115752319000465/0001157523-19-000465.txt",
+   "supports": "Q4 FY19: net sales, cost of sales, pre-tax income, comparable store sales, divisional sales, inventories, diluted EPS, the outlook, the full year"
+  },
+  {
+   "id": "TJX60",
+   "published": "2017-03-28",
+   "filed": "accepted 2017-03-28 15:26 ET, during the session",
+   "title": "The TJX Companies, Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000119312517099642/0001193125-17-099642.txt",
+   "supports": "history vintage fiscal 2017 (2013-2017); the 'why'; competition through e-commerce; the dividend"
+  },
+  {
+   "id": "TJX59",
+   "published": "2017-02-22",
+   "filed": "accepted 2017-02-22 08:55 ET, before the open",
+   "title": "The TJX Companies, Inc. Q4 FY17 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000115752317000570/0001157523-17-000570.txt",
+   "supports": "Q4 FY17: net sales, cost of sales, pre-tax income, comparable store sales, divisional sales, inventories, diluted EPS, the outlook, the full year"
+  },
+  {
+   "id": "TJX49",
+   "published": "2015-02-25",
+   "filed": "accepted 2015-02-25 09:14 ET, before the open",
+   "title": "The TJX Companies, Inc. Q4 FY15 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000115752315000697/0001157523-15-000697.txt",
+   "supports": "Q4 FY15: net sales, cost of sales, pre-tax income, comparable store sales, divisional sales, inventories, diluted EPS, the outlook, the full year"
+  },
+  {
+   "id": "TJX45",
+   "published": "2014-04-02",
+   "filed": "accepted 2014-04-01 16:15 ET, after the close: counts from 2014-04-02",
+   "title": "The TJX Companies, Inc. FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000119312514125980/0001193125-14-125980.txt",
+   "supports": "history vintage fiscal 2014 (2010-2014; 2012 as adjusted); the 'why'; competition over the internet; the dividend"
+  },
+  {
+   "id": "TJX44",
+   "published": "2014-02-26",
+   "filed": "accepted 2014-02-26 09:59 ET, during the session",
+   "title": "The TJX Companies, Inc. Q4 FY14 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000115752314000807/0001157523-14-000807.txt",
+   "supports": "Q4 FY14: net sales, cost of sales, pre-tax income, comparable store sales, divisional sales, inventories, diluted EPS, the outlook, the full year"
+  },
+  {
+   "id": "TJX40",
+   "published": "2013-04-02",
+   "filed": "accepted 2013-04-02 15:52 ET, during the session",
+   "title": "The TJX Companies, Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000119312513138497/0001193125-13-138497.txt",
+   "supports": "history vintage fiscal 2013 (2009-2013; 2011 and 2012 as adjusted); the 'why'; the dividend"
+  },
+  {
+   "id": "TJX75",
+   "published": "2020-02-26",
+   "filed": "accepted 2020-02-26 08:29 ET, before the open",
+   "title": "The TJX Companies, Inc. Q4 FY20 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000115752320000267/0001157523-20-000267.txt",
+   "supports": "Q4 FY20: net sales, cost of sales, pre-tax income, comparable store sales, divisional sales, inventories, diluted EPS, the outlook, the full year"
+  },
+  {
+   "id": "TJX79",
+   "published": "2020-05-21",
+   "filed": "accepted 2020-05-21 08:53 ET, before the open",
+   "title": "The TJX Companies, Inc. Q1 FY21 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000115752320000793/0001157523-20-000793.txt",
+   "supports": "Q1 FY21: net sales, cost of sales, pre-tax income, comparable store sales, divisional sales, inventories, diluted EPS, the outlook"
+  },
+  {
+   "id": "TJX76",
+   "published": "2020-03-20",
+   "filed": "accepted 2020-03-19 17:23 ET, after the close: counts from 2020-03-20",
+   "title": "The TJX Companies, Inc. 8-K, Item 7.01 (press release, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000115752320000399/0001157523-20-000399.txt",
+   "supports": "stores closed for two weeks; the guides for the first quarter and fiscal 2021 withdrawn; share repurchases suspended"
+  },
+  {
+   "id": "TJX78",
+   "published": "2020-04-07",
+   "filed": "accepted 2020-04-07 12:51 ET, during the session",
+   "title": "The TJX Companies, Inc. 8-K, Item 7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000119312520100237/0001193125-20-100237.txt",
+   "supports": "the closing of the stores extended; temporary furloughs from April 12, 2020"
+  },
+  {
+   "id": "TJX35",
+   "published": "2012-01-06",
+   "filed": "accepted 2012-01-05 17:18 ET, after the close: counts from 2012-01-06",
+   "title": "The TJX Companies, Inc. 8-K, Item 8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000119312512003734/0001193125-12-003734.txt",
+   "supports": "the two-for-one stock split"
+  },
+  {
+   "id": "TJX68",
+   "published": "2018-09-17",
+   "filed": "accepted 2018-09-17 15:44 ET, during the session",
+   "title": "The TJX Companies, Inc. preliminary proxy statement (PRE 14A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000119312518275205/0001193125-18-275205.txt",
+   "supports": "the plan for a two-for-one stock split"
+  },
+  {
+   "id": "TJXP",
+   "published": "2020-07-17",
+   "title": "Yahoo Finance daily prices, TJX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TJX/history",
+   "supports": "close $52.91 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2021 after 2020 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}

@@ -5,6 +5,7 @@ model dated before its publication changes, and whether the first weekly date on
     python3 retro/generators/tjx/controls_tjx.py                              # facts of 2007-2009
     python3 retro/generators/tjx/controls_tjx.py 2010-01-04 2013-12-31        # the range 2010-2013
     python3 retro/generators/tjx/controls_tjx.py 2014-01-06 2017-12-31        # the range 2014-2017
+    python3 retro/generators/tjx/controls_tjx.py 2018-01-01 2021-12-31        # the range 2018-2021
 
 A print's control alters its comparable store sales and its quarter EPS (build_tjx.py's check_print re-derives every rate from the raw
 figures), a Q4 print's also its full-year revenue and its restated prior year; a vintage's its last year's EPS; a guide's its figure, its words and its next-quarter range; a dividend's its rate; a split's its ratio
@@ -39,7 +40,7 @@ inside = lambda x: START <= x["published"] <= END   # noqa: E731
 for i, p in enumerate(facts0["prints"]):
     if inside(p):
         C.append((f"{p['quarter']} print, its comparable store sales and EPS", p["published"],
-                  lambda f, i=i: f["prints"][i].update(comps_pct=f["prints"][i]["comps_pct"] + 0.1, eps_q=f["prints"][i]["eps_q"] + 0.01)))
+                  lambda f, i=i: f["prints"][i].update(comps_pct=(f["prints"][i]["comps_pct"] or 0) + 0.1, eps_q=f["prints"][i]["eps_q"] + 0.01)))
         if p.get("fy_actual"):
             if p.get("restates"):
                 C.append((f"{p['quarter']} restatement of the year before", p["published"],
@@ -58,6 +59,8 @@ for i, g in enumerate(facts0["guides"]):
                   lambda f, i=i, k=k: f["guides"][i].update({k: f["guides"][i][k] + " CTRL" if isinstance(f["guides"][i][k], str) else [x + 0.1 for x in f["guides"][i][k]]})))
         if "rev_words" in g:
             C.append((f"FY{g['fy']} guide of {g['published']} ({g['doc']}, rev_words)", g["published"], lambda f, i=i: f["guides"][i].update(rev_words=f["guides"][i]["rev_words"] + " CTRL")))
+        if "withdrawn" in g:
+            C.append((f"FY{g['fy']} guide of {g['published']}, its withdrawal", g["published"], lambda f, i=i: f["guides"][i].pop("withdrawn")))
         if "q_eps_guide" in g:
             C.append((f"{g['q_eps_guide']['quarter']} EPS range of {g['published']}", g["published"], lambda f, i=i: f["guides"][i]["q_eps_guide"].update(range=[0.01, 0.02])))
 for i, d in enumerate(facts0["dividends"]):

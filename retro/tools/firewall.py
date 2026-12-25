@@ -11250,6 +11250,14 @@ try:
         if v0.get("why_theme_tail"):                # a later 10-K's words on competition through e-commerce (TJX 2014-2017)
             f["events"].append({"id": last["source"], "published": later, "theme": "ECOMMERCE", "kind": "ecommerce_company_acknowledged", "doc": "PLANTED", "risk_quote": "PLANTED",
                                 "risk_short": "PLANTED", "offering": "PLANTED", "offering_short": "PLANTED"})
+            # a later withdrawal of each guide, with its own words on repurchases; a later Q4 print and vintage excluding a year (TJX 2018-2021)
+            for y in (max(rep_y), max(rep_y) + 1, max(rep_y) + 2):
+                f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "withdrawn": ["eps_guide", "rev_words", "q_eps_guide"],
+                                    "withdrawn_quote": "PLANTED", "fy_words": "PLANTED", "cash_return_text": "PLANTED"})
+            q4 = copy.deepcopy(last)
+            q4.update(quarter="Q4 FY98", fy=2098, q=4, fy_actual={"fy": 2098, **fya, "eps_normalized": None, "excluded_note": "PLANTED"})
+            f["prints"].append(q4)
+            v["eps_excluded"] = {**v.get("eps_excluded", {}), str(max(rep_y)): "PLANTED"}
     # </TJX firewall block>
     # <ALL firewall block>
     if TICKER == "ALL":    # (the TRV block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print)

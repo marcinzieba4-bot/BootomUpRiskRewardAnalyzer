@@ -127540,7 +127540,7 @@ FY2017 10-K drops 2007. Net interest revenue is called net interest income from 
 
 <!-- end of STT -->
 
-## TJX (The TJX Companies, Inc.): the two-hundred-and-second ticker, in staging, 2008-2017
+## TJX (The TJX Companies, Inc.): the two-hundred-and-second ticker, in staging, 2008-2021
 
 The TJX series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/TJX.json`), generator (`retro/generators/tjx/gen_tjx.py`), builder
 (`retro/build_tjx.py`, HD's with TJX's calendar) and engine (`retro/templates/tjx_engine.py.tmpl`, the LOW signal layout). The method is still r2. No fact, parameter, outcome or
@@ -127892,6 +127892,130 @@ Judgement calls that could carry hindsight:
 **For the next range (2018-2021).** Start with the week of 2018-01-01 and the Q4 FY18 release. Load this sheet in a fourth generator. Fiscal 2018 ends on 2018-02-03 with 53 weeks: Q4 FY18 has 14 weeks against 13, and
 Q4 FY19 the reverse. Look in that release for what the Tax Act and the 53rd week each did to EPS, and use a full-year figure only if it removes one-offs alone. Fiscal 2008 leaves the history with fiscal 2018, fiscal 2009 with
 fiscal 2019; then no per-share figure from before the split of 2012 is left. The builder's one event kind is `ecommerce_company_acknowledged`; every 10-K needs one, or the theme drops out of the text.
+
+### TJX 2018-2021: the Tax Act, a second split, a withdrawn guide, a year refused, a rebound that carries BASE
+
+The third later range. Everything not named here follows the rules above.
+
+```bash
+python3 -I retro/generators/tjx/gen_tjx_2018.py --filings <dir> --check     # the docstring lists the downloads; earlier facts must hash to the 2008-2017 sheet
+python3 retro/build_tjx.py --weekly 2018-01-01 2021-12-31                   # 209 dates, 2018-01-05 .. 2021-12-31, none refused
+python3 retro/generators/tjx/controls_tjx.py 2018-01-01 2021-12-31
+python3 retro/generators/tjx/sens_tjx_2018.py <scratch>
+```
+
+The three earlier generators' `--check` report DIFFERS since this range was appended; this one asserts that every earlier fact is unchanged (sha256 `c5ca8b14...`).
+
+Read: the FY2018 to FY2021 10-Ks, the 16 earnings releases, every other 8-K of the range by item and text, and the preliminary proxy statement of September 2018; the 10-Qs were searched for dividends and the split. No filing
+accepted after 2021-12-31 was opened. 514 strings pass `verbatim.py`. Yahoo matches all eight quarterly high and low readings of the FY2018 10-K within two cents; the later 10-Ks print no such table. Decided on 2026-12-25,
+before any outcome of these dates was computed:
+
+- **Release timing.** All 16 earnings 8-Ks were accepted before the open. The weekly rule takes the next day for all. The 10-Ks count from 2018-04-04, 2019-04-03, 2020-03-27 (accepted during the session, a Friday) and
+  2021-03-31. The 8-K of 2020-03-19 came after the close and counts from 2020-03-20.
+- **EPS without one-offs, where the company gives a figure that removes one-offs alone** (in the shares of each filing):
+
+  | Fiscal year | Used | Reported | The company's adjusted figure |
+  |---|---|---|---|
+  | 2018 | $4.04 | $4.04 | $3.85: leaves out the Tax Act items and an impairment, but the 53rd week too, which is no one-off: not used |
+  | 2019 | $2.45 | $2.43 | $2.45 leaves out a pension settlement charge alone: used; $2.11 leaves out the lower tax rate too: not used |
+  | 2020 | $2.67 | $2.67 | none |
+  | 2021 | refused | $0.07 | none |
+
+  - The $4.04 of fiscal 2018 holds a net tax benefit of $0.17 and an impairment of $0.10. The release sizes both, but no filing prints the $3.97 they would leave.
+  - No 10-K or Q4 release of the range restates a year (asserted, but for the split and its rounding).
+- **Fiscal 2021 is refused as a year.** Stores were closed for about 24% of it. It is no loss: $0.07 reported. The company sizes one item, a debt extinguishment charge of $0.19 a share ($229 million after tax against $90 million of
+  net income), and prints no EPS without it. The charge is larger than the net income and $0.07 is under half of the $0.26 without it, so the r2 test for a distorted year with no published figure excludes it (the NKE FY2018
+  encoding, `eps_excluded`). Its net sales and share count stay in the history, its days leave the P/E window ("10-yr ex-FY21"), and EPS growth is measured only between the other years.
+- **The anchor is then old.** Fiscal 2020's $2.67 stands on 94 dates, from 2020-03-20 to the end of the range. First the guide of fiscal 2021 ($2.77-2.83) was withdrawn; then fiscal 2021 was refused, and no guide was given for
+  fiscal 2022. At the end the figure is 22 months old, for a year that ended 23 months before.
+- **Guides are EPS ranges**, used as printed:
+
+  | Fiscal year | EPS, by release | Basis |
+  |---|---|---|
+  | 2019 | $4.73-4.83, 4.75-4.83, 4.83-4.88, then $2.41-2.43 after the split | with the lower tax rate; the last with the $0.02 pension charge |
+  | 2020 | $2.55-2.60, 2.56-2.61, 2.56-2.61, 2.61-2.63 | |
+  | 2021 | $2.77-2.83, withdrawn from 2020-03-20 | |
+  | 2022 | none | "is not providing financial guidance at this time" in every release |
+
+  - The lower tax rate is lasting, so the ranges without it ($4.00-4.08 to $2.08-2.09) are not used.
+  - A withdrawal (`withdrawn`, HD's encoding, first used here) voids the year's range, the comparable store sales outlook and the next quarter's range.
+- **The split.** Two for one. The first filing that names it is the preliminary proxy statement of 2018-09-17, which calls the plan "recently announced"; no 8-K reports that announcement. First trading day on the new basis:
+  2018-11-07. The sheet's second `splits` record; no model before that day mentions it.
+- **Dividends:** $0.39 a quarter (2018-05-22), $0.195 after the split, $0.23 (2019-05-21), none from the FY2020 10-K ("we do not intend to declare a dividend for the first quarter of fiscal 2021", 2020-03-27), $0.26 from the
+  Q4 FY21 release (2021-02-24), the first filing that shows it as declared (the plan of 2020-11-18 was to declare it in December; no filing
+  of that month reports it).
+- **Comparable store sales are not reported (n/r) from Q1 FY21,** the last seven releases. The company says its own definition "is not applicable" and gives an open-only measure: -3%, -5%, -3%, then +16%, +20%, +14% against
+  fiscal 2020. That counts only the days a store was open, and later spans two years, so it is words here and the signal scores BASE.
+- **Margins.** The goodwill impairment of Q4 FY18, the pension charge of Q3 FY19 and the debt charges of Q4 FY21 and Q2 FY22 have lines of their own and are added back (`one_offs_k`), on the year-ago side too. The inventory
+  write-down of Q1 FY21 (about $500 million) and the bonuses of Q4 FY18 have none and stay in.
+- **The latest quarter's growth carries BASE, and here it breaks.** With no sales guide, the frozen rule takes the latest quarter's net sales growth as it stands: -52.5%, -31.8%, -3.2% and -10.3% in fiscal 2021, then +128.8%,
+  +81.1% and +23.9% against quarters with closed stores. BASE EPS growth runs from -49.3%/yr to +131.5%/yr. Nothing is capped or tuned; the table below sizes it.
+- **Themes.** ECOMMERCE stays on the watch list in each 10-K's words. The FY2021 10-K goes further: "E-commerce may continue to increase, while our business is primarily in brick and mortar stores." It says nothing of how the
+  market prices TJX, so nothing is re-filed. EV (live 2020-01-01: cars, parts and fuel) and CRYPTO (2020-10-21: payments and banks) are out of scope; no 10-K of the range names electric vehicles, cryptocurrencies or streaming.
+  DURABLE, risk 2, unchanged.
+- **Adds nothing:** trading plans, director, officer, bylaw and voting 8-Ks, the note offerings of April and November 2020, the tender offer, the redemptions and the credit lines, the 25% stake in a Russian retailer (November 2019,
+  $225 million, equity method).
+- **Anachronism list:** no new term. The models print no name that first appears in a filing of these years.
+
+**Checks.** `run` passes on 209 of 209 dates (warnings: fiscal-year labels). The 522 earlier models rebuild byte for byte. `leak_scan --show 9999`: 42 hits, two share counts that the split doubles here and the FY2019 10-K prints
+later. `forward_refs`: 13, the repurchase plans' own fiscal years, the withdrawn guide's year and the split's effective date in its record. `selftext`: 7 misses, sums computed here and the next print's month. Controls: 70 altered
+facts, none changes an earlier date; 69 change the first weekly date on or after publication, and the split acts from its first trading day, as it must. Firewall: 0 files changed at 28 cutoffs: 2018-01-01, each source date of
+the range, the split's first day, both theme dates and 2022-01-01, with a planted withdrawal and a planted excluded year among the later facts.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 132, CHEAP 56, FAIR 21; AVOID 61, WATCHLIST 63, ACCUMULATE 29, BUY 56.** By year: 2018 21 / 19 / 12, 2019 44 / 1 / 7, 2020 41 / 10 / 2, 2021 26 / 26 / 0.
+- **CHEAP comes in three groups.** 2018-03-01 to 2019-01-04 (20 dates, with gaps), on a guide lifted by the tax cut and growth of 12-16%; 2020-03-13 to 2020-05-15 (10), the fall of March 2020; and 2021-05-20 to 2021-11-12 (26).
+- **The 26 of 2021 are an artefact.** The price is at 24x to 28x, the 92nd percentile or higher of its own range, and the model still reads BUY, because BASE carries +131.5% and then +83.8% a year forward. On 2021-05-20 its
+  conservative case returns +300% in two years. Every other reading of growth tried turns most or all of them RICH.
+- **The mirror in 2020:** from 2020-05-22 to 2020-11-13 BASE falls by 49% and 29% a year, below BEAR, which is flat. All 26 dates are RICH although Ratio B is as low as BUY on some.
+- **The price test that binds** for RICH is the gap of the composite (-0.5 or lower) on 121 of 132 dates, alone on 70 (2018-01-05, 2019-08-21, 2020-06-26). Ratio B alone makes 11, all from 2018-08-22 to 2018-11-09 (2018-10-05).
+  Ratio B, the gap and the conservative return meet on 26, from 2020-11-19 to 2021-05-14. For CHEAP, Ratio B and the gap both pass on 49 of 56 (2018-03-01, 2021-05-20); Ratio B alone makes seven (2018-12-07). Only on 2020-03-20
+  is the price below the EPP floor.
+- **The multiple** runs from 14.0x (2020-03-20) to 28.4x (2021-12-31). The median of the window rises from 17.2x to 19.8x, the EPP floor from 15x to 17x. BEAR is flat throughout.
+- **All robustness variants agree** on 137 of 209 dates: 8 in 2018, 38 in 2019, 46 in 2020, 45 in 2021. In 2021 that is no comfort: no variant changes the growth input.
+
+How far each call moves the classes (209 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| every data signal at its XBULL value | 89 (all cheaper) | 0 |
+| every data signal at its BEAR value | 62 (all less cheap) | 0 |
+| a three-year P/E window | 51 (all cheaper) | 127 |
+| a five-year P/E window | 47 (all cheaper) | 127 |
+| the last full year's EPS as the anchor, not the guide's midpoint | 41 (all less cheap) | 71 |
+| the fiscal 2019 guides without the lower tax rate | 39 (all less cheap) | 41 |
+| fiscal 2022's growth against fiscal 2020, a year's rate (+4.3%, +11.1%, +9.5%) | 26 (every CHEAP of 2021 to RICH) | 32 |
+| the same, with the signals against fiscal 2020 too | 26 (the same) | 32 |
+| the last full year's net sales growth as forward growth | 26 (the same) | 32 |
+| fiscal 2021 kept, at $0.07 | 26 (the same) | 32 |
+| fiscal 2021 kept, at $0.26 without the debt charge | 26 (the same) | 32 |
+| fiscal 2022's growth against fiscal 2020 as it stands (+8.7%, +23.5%, +19.9%) | 22 (14 CHEAP to RICH, 8 to FAIR) | 30 |
+| the comparable store sales outlook as forward growth, while there is one | 12 (FAIR to RICH) | 0 |
+| EPP floor at the 10th-percentile P/E | 7 (CHEAP to FAIR) | 0 |
+| reported EPS throughout | 5 (FAIR to RICH) | 15 |
+| Q4 FY18 and Q4 FY19 with the 14-week quarter at 13 weeks | 3 (RICH to FAIR) | 0 |
+| fiscal 2018 at $3.97, its one-offs taken out | 1 (2018-10-26) | 5 |
+| fiscal 2018 at the company's $3.85 | 1 (the same) | 6 |
+| no 53rd week (the fiscal 2018 guides and fiscal 2018 less $0.11, fiscal 2013 at $2.47) | 1 (the same) | 8 |
+| scenario prices not rounded | 1 (the same) | 4 |
+| open-only comparable store sales as the signal | 1 (2021-11-26, RICH to FAIR) | 0 |
+| fiscal 2019 at the reported $2.43 | 0 | 1 |
+| fiscal 2021's days kept in the P/E window at $2.67 | 0 | 1 |
+| quarterly margins as reported, the charges in | 0 | 0 |
+| no ECOMMERCE on the watch list | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- keeping the growth rule through the closures, which makes the 26 CHEAP dates of 2021 and shapes the 26 RICH dates of mid-2020; the rule is older than the case, but the builder knows how both readings ended;
+- fiscal 2021 refused, and $2.67 as the anchor for 94 dates: the builder knows that earnings came back;
+- the lower tax rate as lasting, the reported fiscal 2019 ranges (39 classes);
+- fiscal 2018 at $4.04 rather than a figure computed from the release's own sizes (one class);
+- comparable store sales as not reported for seven quarters rather than the open-only measure (one class);
+- the frozen ten-year window; DURABLE and ECOMMERCE on the watch list only (text only).
+
+**For the next range (2022-2026).** Start with the week of 2022-01-03 and the Q4 FY22 release, in a fifth generator. Test fiscal 2022 on its own release: it holds a debt charge of $0.15 in the second quarter, and the
+nine-month EPS was $1.92 with it. Look for a figure without the charge alone, and for a guide for fiscal 2023, which ends the $2.67 anchor either way. Q4 FY22's growth is against a quarter with about 13% of store days closed.
+Watch for a return of comparable store sales and what they are measured against: a figure against fiscal 2020 is no yearly change. The equity stake in a Russian retailer is on the balance sheet. Fiscal 2024 should have 53 weeks
+by the year-end rule. Fiscal 2021 stays out of the EPS history until it leaves the ten years with fiscal 2031.
 
 <!-- end of TJX -->
 

@@ -526,3 +526,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $74.17 | The TJX Companies, Inc. Q3 FY18 results | 1.85 | -0.69 | 0.88x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +67.2% | +44.7pp | +44.3% | ✗ |
 | 2017-12-22 | $76.25 | The TJX Companies, Inc. Q3 FY18 results | 1.85 | -0.81 | 1.02x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +61.6% | +37.7pp | +41.2% | ✗ |
 | 2017-12-29 | $76.46 | The TJX Companies, Inc. Q3 FY18 results | 1.85 | -0.82 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +63.4% | +38.4pp | +41.6% | ✗ |
+| 2018-01-05 | $77.15 | The TJX Companies, Inc. Q3 FY18 results | 1.85 | -0.85 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.0% | +41.1pp | +41.0% | ✗ |
+| 2018-01-12 | $78.28 | The TJX Companies, Inc. Q3 FY18 results | 1.85 | -0.94 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.4% | +42.4pp | +39.7% | ✗ |
+| 2018-01-19 | $78.89 | The TJX Companies, Inc. Q3 FY18 results | 1.85 | -0.99 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.0% | +40.8pp | +39.4% | ✗ |
+| 2018-01-26 | $80.51 | The TJX Companies, Inc. Q3 FY18 results | 1.85 | -1.08 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.0% | +37.6pp | +37.1% | ✗ |
+| 2018-02-02 | $78.47 | The TJX Companies, Inc. Q3 FY18 results | 1.85 | -0.95 | 1.19x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.6% | +33.9pp | +41.2% | ✗ |
+| 2018-02-09 | $75.64 | The TJX Companies, Inc. Q3 FY18 results | 1.85 | -0.77 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +66.6% | +35.5pp | +47.2% | ✗ |
+| 2018-02-16 | $77.88 | The TJX Companies, Inc. Q3 FY18 results | 1.85 | -0.91 | 1.14x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.1% | +39.6pp | +43.6% | ✗ |
+| 2018-02-23 | $77.96 | The TJX Companies, Inc. Q3 FY18 results | 1.85 | -0.92 | 1.14x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +66.8% | +41.5pp | +44.0% | ✗ |
+| 2018-03-01 | $82.84 | The TJX Companies, Inc. Q4 FY18 results | 2.50 | +0.78 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +48.5% | +33.8pp | +36.0% | ✓ |
+| 2018-03-09 | $82.67 | The TJX Companies, Inc. Q4 FY18 results | 2.50 | +0.79 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.5% | +40.3pp | +36.7% | ✓ |
+| 2018-03-16 | $81.41 | The TJX Companies, Inc. Q4 FY18 results | 2.50 | +0.84 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +5.0% | +14.0pp | +38.8% | ✓ |
+| 2018-03-23 | $79.88 | The TJX Companies, Inc. Q4 FY18 results | 2.50 | +0.91 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -3.7% | +5.6pp | +40.9% | ✓ |
+| 2018-03-29 | $81.56 | The TJX Companies, Inc. Q4 FY18 results | 2.50 | +0.84 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.9% | +18.4pp | +37.7% | ✓ |
+| 2018-04-06 | $83.44 | The TJX Companies, Inc. Q4 FY18 results | 2.50 | +0.75 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +14.6% | +8.4pp | +34.1% | ✓ |
+| 2018-04-13 | $81.26 | The TJX Companies, Inc. Q4 FY18 results | 2.50 | +0.86 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.0% | +13.8pp | +37.4% | ✓ |
+| 2018-04-20 | $82.48 | The TJX Companies, Inc. Q4 FY18 results | 2.50 | +0.82 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.0% | +10.2pp | +35.1% | ✓ |
+| 2018-04-27 | $86.50 | The TJX Companies, Inc. Q4 FY18 results | 2.50 | +0.58 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +14.5% | +2.7pp | +28.4% | ✓ |
+| 2018-05-04 | $82.83 | The TJX Companies, Inc. Q4 FY18 results | 2.50 | +0.80 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.3% | +8.5pp | +33.9% | ✓ |
+| 2018-05-11 | $84.07 | The TJX Companies, Inc. Q4 FY18 results | 2.50 | +0.74 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.1% | +7.8pp | +31.6% | ✓ |
+| 2018-05-18 | $84.79 | The TJX Companies, Inc. Q4 FY18 results | 2.50 | +0.70 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.9% | +8.1pp | +30.2% | ✓ |
+| 2018-05-23 | $87.89 | The TJX Companies, Inc. Q1 FY19 results | 2.30 | +0.12 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +25.0% | +12.9pp | +25.6% | ✓ |
+| 2018-06-01 | $90.42 | The TJX Companies, Inc. Q1 FY19 results | 2.30 | -0.01 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +21.3% | +5.6pp | +22.3% | ✓ |
+| 2018-06-08 | $94.94 | The TJX Companies, Inc. Q1 FY19 results | 2.30 | -0.24 | 1.08x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +24.1% | +4.0pp | +16.6% | ✓ |
+| 2018-06-15 | $95.17 | The TJX Companies, Inc. Q1 FY19 results | 2.30 | -0.26 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +13.7% | -0.6pp | +16.4% | ✓ |
+| 2018-06-22 | $95.08 | The TJX Companies, Inc. Q1 FY19 results | 2.30 | -0.25 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +14.3% | -2.8pp | +16.5% | ✓ |
+| 2018-06-29 | $95.18 | The TJX Companies, Inc. Q1 FY19 results | 2.30 | -0.25 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +9.8% | -6.5pp | +16.3% | ✓ |
+| 2018-07-06 | $95.55 | The TJX Companies, Inc. Q1 FY19 results | 2.30 | -0.28 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +13.3% | -5.8pp | +15.8% | ✓ |
+| 2018-07-13 | $95.33 | The TJX Companies, Inc. Q1 FY19 results | 2.30 | -0.27 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +8.8% | -7.8pp | +15.9% | ✓ |
+| 2018-07-20 | $97.07 | The TJX Companies, Inc. Q1 FY19 results | 2.30 | -0.35 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +9.7% | -10.2pp | +13.7% | ✓ |
+| 2018-07-27 | $96.55 | The TJX Companies, Inc. Q1 FY19 results | 2.30 | -0.31 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +11.0% | -7.8pp | +14.2% | ✓ |
+| 2018-08-03 | $97.59 | The TJX Companies, Inc. Q1 FY19 results | 2.30 | -0.38 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +9.4% | -10.4pp | +12.9% | ✓ |
+| 2018-08-10 | $100.70 | The TJX Companies, Inc. Q1 FY19 results | 2.30 | -0.63 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +15.2% | -7.2pp | +9.5% | ✓ |
+| 2018-08-17 | $100.35 | The TJX Companies, Inc. Q1 FY19 results | 2.30 | -0.52 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +21.0% | -1.4pp | +10.1% | ✓ |
+| 2018-08-22 | $105.76 | The TJX Companies, Inc. Q2 FY19 results | 2.75 | -0.31 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +0.2% | -22.3pp | +4.5% | ✓ |
+| 2018-08-31 | $109.97 | The TJX Companies, Inc. Q2 FY19 results | 2.75 | -0.44 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.6% | -22.0pp | +0.5% | ✓ |
+| 2018-09-07 | $109.93 | The TJX Companies, Inc. Q2 FY19 results | 2.75 | -0.44 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.8% | -20.2pp | +0.6% | ✓ |
+| 2018-09-14 | $108.77 | The TJX Companies, Inc. Q2 FY19 results | 2.75 | -0.41 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.4% | -15.8pp | +1.6% | ✓ |
+| 2018-09-21 | $109.71 | The TJX Companies, Inc. Q2 FY19 results | 2.75 | -0.43 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.1% | -14.7pp | +0.7% | ✓ |
+| 2018-09-28 | $112.02 | The TJX Companies, Inc. Q2 FY19 results | 2.75 | -0.49 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.6% | -17.2pp | -1.4% | ✓ |
+| 2018-10-05 | $110.30 | The TJX Companies, Inc. Q2 FY19 results | 2.75 | -0.43 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.7% | -15.3pp | +0.2% | ✓ |
+| 2018-10-12 | $109.44 | The TJX Companies, Inc. Q2 FY19 results | 2.75 | -0.40 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.3% | -23.4pp | +1.0% | ✓ |
+| 2018-10-19 | $107.26 | The TJX Companies, Inc. Q2 FY19 results | 2.75 | -0.34 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +5.2% | -22.6pp | +2.9% | ✓ |
+| 2018-10-26 | $106.54 | The TJX Companies, Inc. Q2 FY19 results | 2.75 | -0.30 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +5.7% | -26.4pp | +3.5% | ✗ |
+| 2018-11-02 | $109.49 | The TJX Companies, Inc. Q2 FY19 results | 2.75 | -0.40 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -3.1% | -28.6pp | +0.5% | ✓ |
+| 2018-11-09 | $55.64 | The TJX Companies, Inc. Q2 FY19 results | 2.75 | -0.44 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.8% | -19.9pp | -1.3% | ✓ |
+| 2018-11-16 | $51.49 | The TJX Companies, Inc. Q2 FY19 results | 2.75 | -0.15 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +20.8% | -15.7pp | +6.8% | ✗ |
+| 2018-11-21 | $46.16 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | +0.11 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +33.9% | -4.4pp | +19.1% | ✓ |
+| 2018-11-30 | $48.85 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | -0.16 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.3% | -3.1pp | +12.7% | ✓ |
+| 2018-12-07 | $45.29 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | +0.19 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +47.9% | +3.7pp | +21.8% | ✓ |
+| 2018-12-14 | $45.22 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | +0.20 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +47.0% | +2.7pp | +22.2% | ✓ |
+| 2018-12-21 | $41.93 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | +0.56 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +63.0% | +5.5pp | +32.2% | ✓ |
+| 2018-12-28 | $43.81 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | +0.35 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +58.7% | +3.9pp | +26.7% | ✓ |
+| 2019-01-04 | $45.40 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | +0.18 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +49.6% | -1.0pp | +22.5% | ✓ |
+| 2019-01-11 | $47.46 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | -0.01 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +46.4% | -4.2pp | +17.5% | ✓ |
+| 2019-01-18 | $49.16 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | -0.19 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +41.5% | -3.7pp | +13.6% | ✓ |
+| 2019-01-25 | $48.87 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | -0.17 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +36.7% | -12.2pp | +14.5% | ✓ |
+| 2019-02-01 | $48.90 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | -0.17 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.3% | -10.2pp | +14.6% | ✓ |
+| 2019-02-08 | $48.94 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | -0.17 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +45.2% | -3.3pp | +14.8% | ✓ |
+| 2019-02-15 | $50.23 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | -0.33 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +37.7% | -7.9pp | +11.9% | ✓ |
+| 2019-02-22 | $50.35 | The TJX Companies, Inc. Q3 FY19 results | 2.35 | -0.33 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +40.5% | -2.2pp | +11.9% | ✓ |
+| 2019-02-28 | $51.29 | The TJX Companies, Inc. Q4 FY19 results | 2.25 | -0.90 | 1.15x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +31.0% | -9.6pp | +10.0% | ✓ |
+| 2019-03-08 | $50.72 | The TJX Companies, Inc. Q4 FY19 results | 2.25 | -0.83 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +30.8% | -12.4pp | +11.5% | ✓ |
+| 2019-03-15 | $51.77 | The TJX Companies, Inc. Q4 FY19 results | 2.25 | -0.96 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +33.7% | -10.8pp | +9.7% | ✗ |
+| 2019-03-22 | $52.34 | The TJX Companies, Inc. Q4 FY19 results | 2.25 | -1.02 | 1.30x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.3% | -15.3pp | +9.5% | ✓ |
+| 2019-03-29 | $53.21 | The TJX Companies, Inc. Q4 FY19 results | 2.25 | -1.08 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.4% | -18.8pp | +8.5% | ✓ |
+| 2019-04-05 | $54.11 | The TJX Companies, Inc. Q4 FY19 results | 2.25 | -1.26 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.4% | -17.3pp | +7.4% | ✓ |
+| 2019-04-12 | $53.97 | The TJX Companies, Inc. Q4 FY19 results | 2.25 | -1.15 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.0% | -14.8pp | +8.4% | ✓ |
+| 2019-04-18 | $55.12 | The TJX Companies, Inc. Q4 FY19 results | 2.25 | -1.35 | 1.59x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.1% | -18.7pp | +6.8% | ✓ |
+| 2019-04-26 | $55.06 | The TJX Companies, Inc. Q4 FY19 results | 2.25 | -1.35 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.0% | -18.2pp | +7.8% | ✓ |
+| 2019-05-03 | $54.03 | The TJX Companies, Inc. Q4 FY19 results | 2.25 | -1.16 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.6% | -10.5pp | +10.7% | ✗ |
+| 2019-05-10 | $54.24 | The TJX Companies, Inc. Q4 FY19 results | 2.25 | -1.27 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.7% | -12.3pp | +11.1% | ✗ |
+| 2019-05-17 | $53.04 | The TJX Companies, Inc. Q4 FY19 results | 2.25 | -1.06 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.0% | -11.3pp | +14.6% | ✗ |
+| 2019-05-22 | $51.72 | The TJX Companies, Inc. Q1 FY20 results | 1.90 | -1.06 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.0% | -17.3pp | +18.1% | ✓ |
+| 2019-05-31 | $50.29 | The TJX Companies, Inc. Q1 FY20 results | 1.90 | -0.81 | 0.92x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +36.7% | -20.0pp | +21.9% | ✗ |
+| 2019-06-07 | $51.92 | The TJX Companies, Inc. Q1 FY20 results | 1.90 | -1.09 | 1.11x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.1% | -22.6pp | +18.5% | ✓ |
+| 2019-06-14 | $53.34 | The TJX Companies, Inc. Q1 FY20 results | 1.90 | -1.26 | 1.30x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.4% | -26.6pp | +15.7% | ✓ |
+| 2019-06-21 | $52.93 | The TJX Companies, Inc. Q1 FY20 results | 1.90 | -1.21 | 1.24x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.9% | -22.1pp | +17.0% | ✓ |
+| 2019-06-28 | $52.88 | The TJX Companies, Inc. Q1 FY20 results | 1.90 | -1.20 | 1.23x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.0% | -21.7pp | +17.7% | ✓ |
+| 2019-07-05 | $54.43 | The TJX Companies, Inc. Q1 FY20 results | 1.90 | -1.47 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.6% | -21.5pp | +14.8% | ✓ |
+| 2019-07-12 | $56.69 | The TJX Companies, Inc. Q1 FY20 results | 1.90 | -1.68 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.5% | -26.7pp | +10.9% | ✓ |
+| 2019-07-19 | $54.64 | The TJX Companies, Inc. Q1 FY20 results | 1.90 | -1.49 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.2% | -25.6pp | +15.6% | ✓ |
+| 2019-07-26 | $55.76 | The TJX Companies, Inc. Q1 FY20 results | 1.90 | -1.59 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.4% | -24.4pp | +13.8% | ✓ |
+| 2019-08-02 | $52.36 | The TJX Companies, Inc. Q1 FY20 results | 1.90 | -1.09 | 1.10x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.1% | -21.3pp | +21.8% | ✓ |
+| 2019-08-09 | $52.96 | The TJX Companies, Inc. Q1 FY20 results | 1.90 | -1.17 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.4% | -23.0pp | +21.0% | ✗ |
+| 2019-08-16 | $51.39 | The TJX Companies, Inc. Q1 FY20 results | 1.90 | -0.93 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +39.3% | -19.3pp | +25.2% | ✗ |
+| 2019-08-21 | $53.50 | The TJX Companies, Inc. Q2 FY20 results | 1.85 | -1.35 | 1.24x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.7% | -14.8pp | +20.9% | ✗ |
+| 2019-08-30 | $54.97 | The TJX Companies, Inc. Q2 FY20 results | 1.85 | -1.60 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.7% | -23.8pp | +18.4% | ✗ |
+| 2019-09-06 | $56.14 | The TJX Companies, Inc. Q2 FY20 results | 1.85 | -1.71 | 1.67x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.8% | -27.0pp | +16.5% | ✓ |
+| 2019-09-13 | $56.58 | The TJX Companies, Inc. Q2 FY20 results | 1.85 | -1.75 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.6% | -28.5pp | +16.0% | ✓ |
+| 2019-09-20 | $54.81 | The TJX Companies, Inc. Q2 FY20 results | 1.85 | -1.58 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.4% | -21.0pp | +20.3% | ✓ |
+| 2019-09-27 | $54.83 | The TJX Companies, Inc. Q2 FY20 results | 1.85 | -1.58 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.0% | -21.7pp | +20.8% | ✓ |
+| 2019-10-04 | $55.29 | The TJX Companies, Inc. Q2 FY20 results | 1.85 | -1.62 | 1.52x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.4% | -28.1pp | +20.3% | ✓ |
+| 2019-10-11 | $58.57 | The TJX Companies, Inc. Q2 FY20 results | 1.85 | -1.95 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.7% | -40.8pp | +13.8% | ✓ |
+| 2019-10-18 | $60.36 | The TJX Companies, Inc. Q2 FY20 results | 1.85 | -2.07 | 2.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.1% | -44.7pp | +10.6% | ✓ |
+| 2019-10-25 | $59.10 | The TJX Companies, Inc. Q2 FY20 results | 1.85 | -2.02 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.5% | -42.3pp | +13.2% | ✓ |
+| 2019-11-01 | $58.01 | The TJX Companies, Inc. Q2 FY20 results | 1.85 | -1.89 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.0% | -36.9pp | +15.8% | ✓ |
+| 2019-11-08 | $59.23 | The TJX Companies, Inc. Q2 FY20 results | 1.85 | -2.03 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.1% | -35.4pp | +14.0% | ✓ |
+| 2019-11-15 | $59.82 | The TJX Companies, Inc. Q2 FY20 results | 1.85 | -2.07 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.0% | -35.6pp | +13.1% | ✓ |
+| 2019-11-20 | $59.32 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.71 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.9% | -32.7pp | +14.4% | ✓ |
+| 2019-11-29 | $61.13 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.87 | 2.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.7% | -33.7pp | +11.2% | ✓ |
+| 2019-12-06 | $59.84 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.78 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.5% | -25.8pp | +13.8% | ✓ |
+| 2019-12-13 | $60.37 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.87 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.2% | -27.4pp | +13.0% | ✓ |
+| 2019-12-20 | $59.98 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.79 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.0% | -22.5pp | +14.0% | ✓ |
+| 2019-12-27 | $60.85 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.87 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.2% | -27.2pp | +12.5% | ✓ |
+| 2020-01-03 | $61.24 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.87 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.4% | -26.3pp | +12.1% | ✓ |
+| 2020-01-10 | $62.34 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.87 | 3.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.3% | -28.1pp | +10.3% | ✓ |
+| 2020-01-17 | $62.68 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.87 | 3.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.6% | -27.8pp | +9.8% | ✓ |
+| 2020-01-24 | $61.19 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.87 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.9% | -22.3pp | +12.5% | ✓ |
+| 2020-01-31 | $59.04 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.60 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.1% | -17.9pp | +16.7% | ✓ |
+| 2020-02-07 | $61.38 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.87 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.1% | -23.0pp | +12.4% | ✓ |
+| 2020-02-14 | $63.38 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.87 | 3.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.3% | -24.1pp | +8.9% | ✓ |
+| 2020-02-21 | $63.31 | The TJX Companies, Inc. Q3 FY20 results | 2.05 | -1.87 | 3.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.5% | -27.1pp | +9.0% | ✓ |
+| 2020-02-27 | $60.12 | The TJX Companies, Inc. Q4 FY20 results | 3.05 | -0.23 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.2% | -37.7pp | +14.7% | ✗ |
+| 2020-03-06 | $58.56 | The TJX Companies, Inc. Q4 FY20 results | 3.05 | -0.05 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +9.0% | -40.1pp | +17.8% | ✗ |
+| 2020-03-13 | $51.57 | The TJX Companies, Inc. Q4 FY20 results | 3.05 | +0.89 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +21.6% | -38.6pp | +33.5% | ✗ |
+| 2020-03-20 | $37.37 | The TJX Companies, Inc. Q4 FY20 results | 3.05 | +2.06 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +70.6% | -28.7pp | +84.0% | ✓ |
+| 2020-03-27 | $46.80 | The TJX Companies, Inc. Q4 FY20 results | 3.05 | +1.18 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.7% | -49.4pp | +46.7% | ✓ |
+| 2020-04-03 | $40.96 | The TJX Companies, Inc. Q4 FY20 results | 3.05 | +1.68 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.8% | -35.2pp | +67.4% | ✓ |
+| 2020-04-09 | $48.81 | The TJX Companies, Inc. Q4 FY20 results | 3.05 | +0.92 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.8% | -36.2pp | +40.2% | ✗ |
+| 2020-04-17 | $49.73 | The TJX Companies, Inc. Q4 FY20 results | 3.05 | +0.82 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.7% | -28.0pp | +37.4% | ✗ |
+| 2020-04-24 | $46.05 | The TJX Companies, Inc. Q4 FY20 results | 3.05 | +1.30 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.0% | -15.6pp | +48.2% | ✓ |
+| 2020-05-01 | $48.25 | The TJX Companies, Inc. Q4 FY20 results | 3.05 | +0.99 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +29.7% | -20.0pp | +41.1% | ✗ |
+| 2020-05-08 | $48.51 | The TJX Companies, Inc. Q4 FY20 results | 3.05 | +0.96 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +27.2% | -17.3pp | +40.0% | ✗ |
+| 2020-05-15 | $47.17 | The TJX Companies, Inc. Q4 FY20 results | 3.05 | +1.13 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.6% | -19.7pp | +43.3% | ✗ |
+| 2020-05-22 | $53.41 | The TJX Companies, Inc. Q1 FY21 results | 1.35 | -2.00 | 1.05x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.3% | -24.4pp | +26.2% | ✓ |
+| 2020-05-29 | $52.76 | The TJX Companies, Inc. Q1 FY21 results | 1.35 | -1.96 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.4% | -14.7pp | +27.5% | ✓ |
+| 2020-06-05 | $57.26 | The TJX Companies, Inc. Q1 FY21 results | 1.35 | -2.38 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.1% | -21.0pp | +17.4% | ✓ |
+| 2020-06-12 | $52.46 | The TJX Companies, Inc. Q1 FY21 results | 1.35 | -1.93 | 0.89x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.4% | -16.4pp | +28.0% | ✓ |
+| 2020-06-19 | $52.64 | The TJX Companies, Inc. Q1 FY21 results | 1.35 | -1.94 | 0.91x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.6% | -11.7pp | +27.3% | ✓ |
+| 2020-06-26 | $49.54 | The TJX Companies, Inc. Q1 FY21 results | 1.35 | -1.70 | 0.63x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.8% | -9.0pp | +35.0% | ✓ |
+| 2020-07-02 | $51.75 | The TJX Companies, Inc. Q1 FY21 results | 1.35 | -1.87 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.4% | -14.4pp | +28.8% | ✓ |
+| 2020-07-10 | $51.07 | The TJX Companies, Inc. Q1 FY21 results | 1.35 | -1.82 | 0.76x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.5% | -7.5pp | +30.2% | ✓ |
+| 2020-07-17 | $52.91 | The TJX Companies, Inc. Q1 FY21 results | 1.35 | -1.97 | 0.93x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.5% | -5.8pp | +25.4% | ✓ |
+| 2020-07-24 | $52.89 | The TJX Companies, Inc. Q1 FY21 results | 1.35 | -1.97 | 0.93x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.6% | -3.2pp | +25.3% | ✓ |
+| 2020-07-31 | $51.99 | The TJX Companies, Inc. Q1 FY21 results | 1.35 | -1.90 | 0.84x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.7% | -9.0pp | +27.2% | ✓ |
+| 2020-08-07 | $55.45 | The TJX Companies, Inc. Q1 FY21 results | 1.35 | -2.15 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.2% | -10.9pp | +19.0% | ✓ |
+| 2020-08-14 | $57.87 | The TJX Companies, Inc. Q1 FY21 results | 1.35 | -2.42 | 1.67x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.4% | -13.8pp | +13.8% | ✓ |
+| 2020-08-20 | $51.65 | The TJX Companies, Inc. Q2 FY21 results | 1.50 | -1.63 | 0.81x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.2% | +4.0pp | +27.3% | ✗ |
+| 2020-08-28 | $55.09 | The TJX Companies, Inc. Q2 FY21 results | 1.50 | -1.92 | 1.14x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.6% | -1.3pp | +19.0% | ✓ |
+| 2020-09-04 | $55.18 | The TJX Companies, Inc. Q2 FY21 results | 1.50 | -1.92 | 1.15x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.5% | +0.7pp | +18.5% | ✗ |
+| 2020-09-11 | $54.15 | The TJX Companies, Inc. Q2 FY21 results | 1.50 | -1.84 | 1.02x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.5% | +1.3pp | +20.6% | ✗ |
+| 2020-09-18 | $56.02 | The TJX Companies, Inc. Q2 FY21 results | 1.50 | -1.99 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.8% | -1.4pp | +16.4% | ✓ |
+| 2020-09-25 | $53.18 | The TJX Companies, Inc. Q2 FY21 results | 1.50 | -1.76 | 0.91x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.8% | +3.2pp | +22.4% | ✗ |
+| 2020-10-02 | $57.63 | The TJX Companies, Inc. Q2 FY21 results | 1.50 | -2.20 | 1.54x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.1% | +0.5pp | +12.7% | ✗ |
+| 2020-10-09 | $58.19 | The TJX Companies, Inc. Q2 FY21 results | 1.50 | -2.24 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.2% | +6.2pp | +11.6% | ✗ |
+| 2020-10-16 | $56.65 | The TJX Companies, Inc. Q2 FY21 results | 1.50 | -2.13 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.5% | +9.1pp | +14.6% | ✗ |
+| 2020-10-23 | $57.02 | The TJX Companies, Inc. Q2 FY21 results | 1.50 | -2.16 | 1.36x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.9% | +10.2pp | +14.0% | ✗ |
+| 2020-10-30 | $50.80 | The TJX Companies, Inc. Q2 FY21 results | 1.50 | -1.54 | 0.63x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.4% | +23.7pp | +28.1% | ✗ |
+| 2020-11-06 | $53.94 | The TJX Companies, Inc. Q2 FY21 results | 1.50 | -1.82 | 0.93x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.5% | +24.6pp | +20.8% | ✗ |
+| 2020-11-13 | $59.63 | The TJX Companies, Inc. Q2 FY21 results | 1.50 | -2.34 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.6% | +13.0pp | +9.4% | ✗ |
+| 2020-11-19 | $61.56 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.58 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.5% | +16.5pp | +6.1% | ✗ |
+| 2020-11-27 | $63.22 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.62 | 3.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.6% | +17.7pp | +3.6% | ✗ |
+| 2020-12-04 | $66.63 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.62 | 6.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.6% | +10.4pp | -1.4% | ✗ |
+| 2020-12-11 | $66.06 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.65 | 5.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.5% | +10.9pp | -0.4% | ✗ |
+| 2020-12-18 | $67.70 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.65 | 8.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.9% | +10.8pp | -2.7% | ✗ |
+| 2020-12-24 | $66.98 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.65 | 5.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.0% | +14.9pp | -1.4% | ✗ |
+| 2020-12-31 | $68.29 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.65 | 7.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.8% | +14.3pp | -3.2% | ✗ |
+| 2021-01-08 | $70.22 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.65 | 16.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.9% | +16.0pp | -5.9% | ✗ |
+| 2021-01-15 | $68.46 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.62 | 7.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.3% | +13.0pp | -3.2% | ✗ |
+| 2021-01-22 | $66.91 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.62 | 5.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | +15.6pp | -0.7% | ✗ |
+| 2021-01-29 | $64.04 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.62 | 2.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.3% | +18.4pp | +4.2% | ✗ |
+| 2021-02-05 | $68.33 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.62 | 7.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.0% | +11.6pp | -2.1% | ✗ |
+| 2021-02-12 | $68.00 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.62 | 6.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.3% | +14.3pp | -1.3% | ✗ |
+| 2021-02-19 | $67.69 | The TJX Companies, Inc. Q3 FY21 results | 2.35 | -1.62 | 6.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.2% | +13.7pp | -0.5% | ✗ |
+| 2021-02-25 | $67.68 | The TJX Companies, Inc. Q4 FY21 results | 1.70 | -2.27 | 8.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.3% | +10.5pp | -0.2% | ✗ |
+| 2021-03-05 | $62.72 | The TJX Companies, Inc. Q4 FY21 results | 1.70 | -2.27 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.8% | +19.3pp | +8.1% | ✗ |
+| 2021-03-12 | $66.84 | The TJX Companies, Inc. Q4 FY21 results | 1.70 | -2.27 | 5.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.5% | +13.5pp | +1.9% | ✗ |
+| 2021-03-19 | $66.61 | The TJX Companies, Inc. Q4 FY21 results | 1.70 | -2.27 | 4.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.1% | +11.9pp | +2.7% | ✗ |
+| 2021-03-26 | $66.04 | The TJX Companies, Inc. Q4 FY21 results | 1.70 | -2.27 | 4.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.7% | +13.7pp | +4.0% | ✗ |
+| 2021-04-01 | $65.98 | The TJX Companies, Inc. Q4 FY21 results | 1.70 | -2.30 | 3.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | +16.9pp | +4.5% | ✗ |
+| 2021-04-09 | $69.45 | The TJX Companies, Inc. Q4 FY21 results | 1.70 | -2.30 | 10.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.6% | +13.2pp | -0.3% | ✗ |
+| 2021-04-16 | $69.99 | The TJX Companies, Inc. Q4 FY21 results | 1.70 | -2.30 | 13.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.5% | +11.7pp | -0.6% | ✗ |
+| 2021-04-23 | $70.39 | The TJX Companies, Inc. Q4 FY21 results | 1.70 | -2.30 | 17.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.6% | +12.7pp | -0.8% | ✗ |
+| 2021-04-30 | $71.00 | The TJX Companies, Inc. Q4 FY21 results | 1.70 | -2.30 | 29.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.1% | +11.5pp | -1.2% | ✗ |
+| 2021-05-07 | $73.78 | The TJX Companies, Inc. Q4 FY21 results | 1.70 | -2.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.4% | +8.7pp | -4.5% | ✗ |
+| 2021-05-14 | $72.43 | The TJX Companies, Inc. Q4 FY21 results | 1.70 | -2.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.2% | +10.5pp | -2.1% | ✗ |
+| 2021-05-20 | $67.37 | The TJX Companies, Inc. Q1 FY22 results | 3.30 | +2.30 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.2% | +17.4pp | +5.8% | ✓ |
+| 2021-05-28 | $67.54 | The TJX Companies, Inc. Q1 FY22 results | 3.30 | +2.30 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.4% | +14.5pp | +6.0% | ✓ |
+| 2021-06-04 | $65.64 | The TJX Companies, Inc. Q1 FY22 results | 3.30 | +2.30 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.5% | +18.3pp | +9.4% | ✓ |
+| 2021-06-11 | $65.76 | The TJX Companies, Inc. Q1 FY22 results | 3.30 | +2.30 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.2% | +20.0pp | +9.8% | ✓ |
+| 2021-06-18 | $63.37 | The TJX Companies, Inc. Q1 FY22 results | 3.30 | +2.20 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.8% | +22.9pp | +14.6% | ✓ |
+| 2021-06-25 | $67.53 | The TJX Companies, Inc. Q1 FY22 results | 3.30 | +2.20 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.9% | +20.4pp | +8.1% | ✓ |
+| 2021-07-02 | $68.25 | The TJX Companies, Inc. Q1 FY22 results | 3.30 | +2.30 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.6% | +22.5pp | +7.7% | ✓ |
+| 2021-07-09 | $68.36 | The TJX Companies, Inc. Q1 FY22 results | 3.30 | +2.30 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.3% | +20.8pp | +8.2% | ✓ |
+| 2021-07-16 | $67.41 | The TJX Companies, Inc. Q1 FY22 results | 3.30 | +2.30 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.4% | +22.3pp | +10.4% | ✓ |
+| 2021-07-23 | $68.18 | The TJX Companies, Inc. Q1 FY22 results | 3.30 | +2.30 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.9% | +23.3pp | +9.9% | ✓ |
+| 2021-07-30 | $68.81 | The TJX Companies, Inc. Q1 FY22 results | 3.30 | +2.30 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.5% | +22.5pp | +9.6% | ✓ |
+| 2021-08-06 | $69.31 | The TJX Companies, Inc. Q1 FY22 results | 3.30 | +2.30 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.6% | +22.8pp | +9.5% | ✓ |
+| 2021-08-13 | $70.49 | The TJX Companies, Inc. Q1 FY22 results | 3.30 | +2.30 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.2% | +22.5pp | +8.3% | ✓ |
+| 2021-08-19 | $73.59 | The TJX Companies, Inc. Q2 FY22 results | 3.30 | +1.90 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.9% | +22.8pp | +4.3% | ✓ |
+| 2021-08-27 | $73.64 | The TJX Companies, Inc. Q2 FY22 results | 3.30 | +1.90 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.8% | +23.3pp | +4.9% | ✓ |
+| 2021-09-03 | $71.07 | The TJX Companies, Inc. Q2 FY22 results | 3.30 | +1.93 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.7% | +31.3pp | +9.5% | ✓ |
+| 2021-09-10 | $68.87 | The TJX Companies, Inc. Q2 FY22 results | 3.30 | +1.96 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.2% | +33.4pp | +13.6% | ✓ |
+| 2021-09-17 | $70.41 | The TJX Companies, Inc. Q2 FY22 results | 3.30 | +1.94 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.6% | +31.3pp | +11.9% | ✓ |
+| 2021-09-24 | $71.10 | The TJX Companies, Inc. Q2 FY22 results | 3.30 | +1.93 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.7% | +28.9pp | +11.6% | ✓ |
+| 2021-10-01 | $66.61 | The TJX Companies, Inc. Q2 FY22 results | 3.30 | +1.99 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.0% | +35.6pp | +19.9% | ✓ |
+| 2021-10-08 | $64.74 | The TJX Companies, Inc. Q2 FY22 results | 3.30 | +2.01 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.4% | +39.5pp | +24.1% | ✓ |
+| 2021-10-15 | $64.35 | The TJX Companies, Inc. Q2 FY22 results | 3.30 | +2.02 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.4% | +41.7pp | +25.6% | ✓ |
+| 2021-10-22 | $64.16 | The TJX Companies, Inc. Q2 FY22 results | 3.30 | +2.02 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.6% | +46.8pp | +26.7% | ✓ |
+| 2021-10-29 | $65.49 | The TJX Companies, Inc. Q2 FY22 results | 3.30 | +2.01 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.7% | +44.6pp | +24.7% | ✓ |
+| 2021-11-05 | $71.20 | The TJX Companies, Inc. Q2 FY22 results | 3.30 | +1.93 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.1% | +35.6pp | +15.2% | ✓ |
+| 2021-11-12 | $68.80 | The TJX Companies, Inc. Q2 FY22 results | 3.30 | +1.96 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.1% | +39.1pp | +19.7% | ✓ |
+| 2021-11-18 | $73.10 | The TJX Companies, Inc. Q3 FY22 results | 2.45 | -1.32 | 1.54x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.9% | +26.2pp | +13.1% | ✗ |
+| 2021-11-26 | $69.36 | The TJX Companies, Inc. Q3 FY22 results | 2.45 | -0.74 | 1.12x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +33.2% | +31.3pp | +19.4% | ✗ |
+| 2021-12-03 | $70.69 | The TJX Companies, Inc. Q3 FY22 results | 2.45 | -0.92 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +29.4% | +25.4pp | +17.4% | ✗ |
+| 2021-12-10 | $74.73 | The TJX Companies, Inc. Q3 FY22 results | 2.45 | -1.32 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.5% | +22.1pp | +11.3% | ✗ |
+| 2021-12-17 | $74.02 | The TJX Companies, Inc. Q3 FY22 results | 2.45 | -1.26 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +23.9% | +19.1pp | +12.7% | ✗ |
+| 2021-12-23 | $73.75 | The TJX Companies, Inc. Q3 FY22 results | 2.45 | -1.21 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +27.8% | +24.4pp | +13.4% | ✗ |
+| 2021-12-31 | $75.92 | The TJX Companies, Inc. Q3 FY22 results | 2.45 | -1.32 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.8% | +24.0pp | +10.5% | ✗ |
