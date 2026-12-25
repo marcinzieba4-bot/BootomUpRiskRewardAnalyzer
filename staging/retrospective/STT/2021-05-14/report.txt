@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  STT  ·  State Street Corporation  ·  $86.75  ·  RETROSPECTIVE as of 2021-05-14
+  Signal: ◐ WATCHLIST   Ratio B: 1.44x   Adj gap: -1.04  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2021-05-14; latest print Q1 2021 (Apr 16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Servicing fees                $  4.97  $ 4.97  $ 5.20    +0.00    +0.23
+    +1.8% revenue in FY20
+  Net interest income           $  2.12  $ 2.12  $ 2.21    +0.00    +0.09
+    -14.3% revenue in FY20
+  Management fees               $  1.81  $ 1.81  $ 1.89    +0.00    +0.08
+    +3.1% revenue in FY20
+  Foreign exchange trading ser  $  1.31  $ 1.31  $ 1.37    +0.00    +0.06
+    +28.8% revenue in FY20
+  Software and processing fees  $  0.71  $ 0.71  $ 0.74    +0.00    +0.03
+    -3.4% revenue in FY20
+  Securities finance            $  0.34  $ 0.34  $ 0.36    +0.00    +0.02
+    -24.4% revenue in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 11.26  $11.26  $11.77    +0.00    +0.51
+  FY2021E = FY20 $11.703B × (1 − 3.8%: Q1 2021's revenue growth, applied to the last year's revenue); split pro rata to FY20 revenue by component (FY20 growth)
+  Q1 2021 (Apr 16): revenue $2.950B -3.8% YoY (+1.1% QoQ); assets under custody $30.1 trillion +26.5%; total expenses +3.4%;
+  servicing fees +6.5%; pre-tax margin 21.25% (-399.9bp); EPS $1.37 vs $1.62
+  Revenue: total revenue $2,950M vs $3,065M a year earlier, $2,917M the quarter before; assets under custody $30.13 trillion vs $23.81 trillion a year earlier; assets under management $3.59 trillion; servicing fees $1,371M vs $1,287M, management fees $493M vs $464M; diluted EPS from continuing operations $1.37 vs $1.62, GAAP; diluted shares 356M; total expenses $2,332M vs $2,255M; as published; fees waived on money market funds lower management fees ('higher money market fee waivers'); the company's EPS excluding notable items is $1.47; 'We are subject to various legal proceedings relating to the manner in which we have invoiced certain expenses, and the outcome of such proceedings could materially adversely affect our results of operations' 'The COVID-19 Pandemic Continues to Create Significant Risks and Uncertainties for Our Business.' (FY2020 10-K, risk factors and legal proceedings); 'higher money market fee waivers' (Q1 2021 release); 'entering into a Deferred Prosecution Agreement (the “DPA”) and paying $115 million in penalty.' 'The term of the DPA is two years from date of entry' (8-K, 2021-05-14)
+  Q2 2021: no revenue, EPS or margin guide for the quarter and no usable goal for 2021 in numbers in any filing; FY20's EPS stands (the rollover rule) and Q1 2021's revenue growth stands in (the UNP rule); its outlook: fee revenue 'Flat to up 2% YoY' and net interest income 'Down (14-17)%': components of revenue, no goal for the total, so no guide is derived (slides of the Q4 2020 release)
+
+  FY2021E EPS check:  $11.260B × 24.8% pre-tax × (1−16.5%) ÷ 0.356B  =  $6.55  (GAAP margin; FY2021E: no usable EPS goal in numbers, so FY20's $6.70 stands (the rollover rule))
+  FY2023E BEAR check: $11.260B × 24.8% ÷ 0.330B  =  $7.06  (scenario $4.91)
+  FY2023E BULL check: $11.770B × 25.2% ÷ 0.330B  =  $7.50  (scenario $7.61)
+  Every 1pp of pre-tax margin ≈ $0.264 EPS ≈ $3.33/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         -4.0%     ≥5.0%    ≥13.0%    ≥25.0%     -3.8%  ⚠ BEAR  █░░░
+  Assets under custody growth           -13.0%    ≥-1.0%    ≥12.0%    ≥52.0%    +26.5%  ▲ BULL  ███░
+  Expense growth less revenue          +40.0pp   ≤20.0pp   ≤-1.0pp  ≤-17.0pp    +7.2pp  ◦ BASE  ██░░
+  Servicing fees growth                  -1.0%     ≥7.0%    ≥15.0%    ≥27.0%     +6.5%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -2420.0bp  ≥-1190.0bp   ≥50.0bp  ≥1110.0bp  -399.9bp  ◦ BASE  ██░░
+  Crypto: disintermediation of custody and servicing    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   2.91 / 4.00  (back-solved from $86.75 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj +0.00  →  Adj composite 1.87  →  Gap -1.04  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenue -0.5%; Q1 servicing fees +6.5%, assets under management $3.59T  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 12.9x FY21E vs a 12.6x 10-yr median (55th percentile of its own range)  (-0.08 × 25%  =  -0.020)
+    -  Growth vs own history: Q1 2021 revenue growth (no Q2 2021 guide) -3.8% vs a 0.6% 9-yr median  (-0.44 × 20%  =  -0.088)
+    +  Tier 1 capital ratio 12.4% at March 31, 2021, dividend $2.08 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -3.8%     -4.0%   -0.2%  Markets, spreads and fee revenue fall
+  Assets under custody growth           +26.5%    -13.0%  -39.5%  Client assets shrink with markets and…
+  Expense growth less revenue           +7.2pp   +40.0pp  +32.8pp  Expenses do not fall with revenue
+  Servicing fees growth                  +6.5%     -1.0%   -7.5%  Servicing fees fall with volumes and …
+  Pre-tax margin change               -399.9bp  -2420.0bp  -2020.1bp  Expenses and one-off charges outrun r…
+  Crypto: disintermediation of custody and servicing    +2.0/4    +1.0/4  -1.0/4  Assets move to distributed ledgers th…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$59.38  (model)  /  $46.15 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: revenue went from -4.3% (Q4 2020) to -3.8% YoY (Q1 2021), +1.1% on the quarter before;
+  the bear case needs assets under custody (+26.5% YoY now) shrinking further
+  and servicing fees (+6.5% YoY) falling with them. A market downturn shows up in client assets and asset-based fees first;
+  the bear needs it in net interest income and the securities book as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.70  (FY2021E: no usable EPS goal in numbers, so FY20's $6.70 stands (the rollover rule))
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2011 8.1x, 2012 9.3x, 2013 10.8x, 2014 14.0x, 2015 14.5x, 2016 10.2x, 2017 12.1x, 2018 8.3x, 2019 7.9x, 2020 6.4x, 2021 10.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $67.00/share
+  Current $86.75 vs Updated EPP $67.00:  +29%  moderate distance to floor
+  Bear $46.15 vs Updated EPP $67.00:  -31%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 5.0       +8.8   BASE floor (vs -4 now)
+  Assets under custody growth                   -1.0      -27.5   BASE floor (vs +26 now)
+  Expense growth less revenue                   20.0      +12.8   BASE floor (vs +7 now)
+  Servicing fees growth                          7.0       +0.5   BASE floor (vs +6 now)
+  Pre-tax margin change                      -1190.0     -790.1   BASE floor (vs -400 now)
+  Crypto: disintermediation of custody and servicing             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.70 × (1+0.0%)² = $6.70
+  At 12x P/E (conservative):  $80.40/share
+  + Cumul. dividends (2yr):  +$4.28/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $80.40  (▼6.35 from $86.75)
+  Conservative total return:  -2% over 2yr  = -1%/yr
+
+  At 12.9x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2023E EPS of $6.87,
+  i.e. 1.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $53.39  –  $89.28  (at 93th pct of range)
+  Annual dividend:      $2.08/share  (yield 2.4%)
+  Realized vol:         40% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.28
+  1-sigma range (1yr):  $52.05  –  $121.45  ($86.75 ± 40%)
+  2-sigma range (1yr):  $17.35  –  $156.15
+  ────────────────────────────────────────────────────────────
+  Bear $46.15 requires:  ~1.2σ price move  (within normal vol range)
+  A custody bank whose earnings follow markets and client assets: the stock is +59% off its May
+  low (52 weeks) while revenue went from -4.3% (Q4 2020) to -3.8% YoY (Q1 2021), +1.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        4.91    9.4x  $  46.15    26.1%      4.9%   +21.2pp  EPS -14.4%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        6.69   12.6x  $  84.29    55.2%     16.9%   +38.2pp  EPS -0.1%/yr (Q1 2021 revenue growth + margin + buyback); P/E at its 10-yr median
+  BULL        7.61   15.1x  $ 114.91    15.8%     59.2%   -43.3pp  EPS +6.6%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.74   16.3x  $ 158.76     3.0%     19.0%   -16.1pp  EPS +20.6%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $81.41  /  Market EV: $114.73  /  Current: $86.75
+  Conservative EV (2yr, ④): $80.40 + $4.28 divs = $84.68 total value
+  Downside (→ Bear $46.15): 46.8%   Upside (→ Bull $114.91): 32.5%   Ratio B 1.44x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $86.75 the market needs $114.73 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.91 against a model
+  read of 1.87: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.44x     +29%    -1.04  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.93x     +29%    -0.63  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     4.71x     +29%    -1.42  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.24x     +29%    -0.90  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.70x     +29%    -1.15  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.44x     +29%    -0.74  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.44x      -0%    -0.84  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.44x     +29%    -0.69  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2021 print (the quarter ends in June) — revenue against the Q1 2021 revenue growth (no Q2 2021 guide): -3.8% YoY
+  (2) Client assets — $30.1 trillion under custody at the end of Q1 2021 (+26.5% YoY): asset-based fees follow them
+  (3) A 2021 goal in numbers for total revenue or EPS: none is public (the company reports at GAAP and prints a year's EPS excluding notable items once the year is over); FY20's EPS of $6.70 stands in
+  (4) Servicing fees — +6.5% in Q1 2021 against revenue -3.8%: lost clients or repricing would show here first
+  (5) Capital at 13x — dividend $0.52 a quarter (Q3 2019 release: 'Declared 3Q19 quarterly common share dividend of $0.52 per share'); tier 1 capital ratio 12.4% at March 31, 2021; 'In January 2021, State Street's Board authorized common share repurchases up to $475 million' (Q4 2020 release)
+  ◐ WATCHLIST  |  EPP floor $67.00  |  ADD below ~$71.65  |  TRIM above $114.91
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,284 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "STT",
+ "company": "State Street Corporation",
+ "as_of": "2021-05-14",
+ "price_date": "2021-05-14",
+ "price": 86.75,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, assets under custody, expense, servicing fee and pre-tax margin signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'... we provide a broad range of financial products and services to institutional investors worldwide, with $38.79 trillion of AUC/A and $3.47 trillion of AUM as of December 31, 2020.' 'A 10% increase or decrease in worldwide equity valuations, on a weighted average basis, over the relevant periods for which our management fees are calculated, would result in a corresponding change in our total management fee revenues, on average and over multiple quarters, of approximately 5% ...' 'We operate in a highly competitive environment in all areas of our business globally.' (FY2020 10-K, business description and MD&A): DURABLE, risk 2: the 10-K ties results to markets and names a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); the themes live on these dates are read on its filings (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2020 10-K names the cloud only in an accounting standard ('Customer's Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement'); ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the FY2020 10-K names no electronic commerce, and no retailer among the company's risks: its business serves institutional investors; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2020 10-K names neither streaming nor television; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the FY2020 10-K names climate change as weather and rules that could reach the company and its clients ('Climate change may increase the frequency and severity of major weather events and could adversely affect our business operations.'), not as a risk to energy reserves; EV, live from 2020-01-01, is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the FY2020 10-K names no electric vehicle; vehicles stand only behind securities it holds; CRYPTO, live from 2020-10-21, is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', which names banks, so the 10-K's words on distributed ledgers put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for State Street)",
+  "theme_watch": [
+   {
+    "theme": "CRYPTO",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: State Street's own FY2020 10-K says 'financial institutions are investing significantly in evaluating new technologies, such as distributed ledger technology (“Blockchain\"), and developing potentially industry-changing products, services and standards.' The stock trades at 12.9x FY21E — near its own median. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market pricing a custodian's disintermediation for State Street specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'... we provide a broad range of financial products and services to institutional investors worldwide, with $38.79 trillion of AUC/A and $3.47 trillion of AUM as of December 31, 2020.' 'A 10% increase or decrease in worldwide equity valuations, on a weighted average basis, over the relevant periods for which our management fees are calculated, would result in a corresponding change in our total management fee revenues, on average and over multiple quarters, of approximately 5% ...' 'We operate in a highly competitive environment in all areas of our business globally.' (FY2020 10-K, business description and MD&A): DURABLE, risk 2: the 10-K ties results to markets and names a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); the themes live on these dates are read on its filings (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2020 10-K names the cloud only in an accounting standard ('Customer's Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement'); ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the FY2020 10-K names no electronic commerce, and no retailer among the company's risks: its business serves institutional investors; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2020 10-K names neither streaming nor television; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the FY2020 10-K names climate change as weather and rules that could reach the company and its clients ('Climate change may increase the frequency and severity of major weather events and could adversely affect our business operations.'), not as a risk to energy reserves; EV, live from 2020-01-01, is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the FY2020 10-K names no electric vehicle; vehicles stand only behind securities it holds; CRYPTO, live from 2020-10-21, is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', which names banks, so the 10-K's words on distributed ledgers put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for State Street). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.44x; +30% to EPP floor; model-vs-market gap -1.04; conservative 2yr -2%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.44,
+  "ratio_b_fmt": "1.44x",
+  "epp": 67.0,
+  "epp_gap_pct": 29.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.85,
+  "sca": 0.017,
+  "adj_composite": 1.867,
+  "market_composite": 2.91,
+  "adj_gap": -1.04,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -2.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.91,
+    "pe": 9.4,
+    "price": 46.15,
+    "desc": "EPS -14.4%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.69,
+    "pe": 12.6,
+    "price": 84.29,
+    "desc": "EPS -0.1%/yr (Q1 2021 revenue growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.61,
+    "pe": 15.1,
+    "price": 114.91,
+    "desc": "EPS +6.6%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.74,
+    "pe": 16.3,
+    "price": 158.76,
+    "desc": "EPS +20.6%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.44,
+   "epp_gap_pct": 29.5,
+   "adj_gap": -1.04,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.93,
+   "epp_gap_pct": 29.5,
+   "adj_gap": -0.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 4.71,
+   "epp_gap_pct": 29.5,
+   "adj_gap": -1.42,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 29.5,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.7,
+   "epp_gap_pct": 29.5,
+   "adj_gap": -1.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.44,
+   "epp_gap_pct": 29.5,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.44,
+   "epp_gap_pct": -0.4,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.44,
+   "epp_gap_pct": 29.5,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "STT (retrospective, 2021-05-14) ◐ WATCHLIST — Ratio B 1.44x (46.8% downside to Bear $46.15 / +32.5% upside to Bull $114.91) | Adj composite 1.87 vs market 2.91: gap -1.04 [OVERVALUED] | +29% above the EPP floor $67.00 (10x FY21E $6.70) | Conservative 2-yr case: -2.4% total (-1.2%/yr) | At 12.9x FY21E the 15% hurdle price $114.73 sits between the BASE and BULL cases; revenue -3.8% YoY in Q1 2021, forward revenues -3.8% (Q1 2021 revenue growth (no Q2 2021 guide)); crypto is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "STT138",
+   "published": "2021-02-19",
+   "filed": "accepted 2021-02-19 07:09 ET (before the open)",
+   "title": "State Street Corporation FY2020 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375121000476/stt-20201231.htm",
+   "supports": "the statement of income (2018-2020): the FY20 history vintage; the risk factors, the listing"
+  },
+  {
+   "id": "STT72",
+   "published": "2014-02-24",
+   "filed": "accepted 2014-02-21 17:08 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2013 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375114000040/stt-20131231_10k.htm",
+   "supports": "the statement of income (2011-2013): the FY13 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT83",
+   "published": "2015-02-23",
+   "filed": "accepted 2015-02-20 17:25 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2014 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375115000042/stt-20141231_10k.htm",
+   "supports": "the statement of income (2012-2014): the FY14 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT93",
+   "published": "2016-02-19",
+   "filed": "accepted 2016-02-19 08:16 ET (before the open)",
+   "title": "State Street Corporation FY2015 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375116000446/stt-20151231_10k.htm",
+   "supports": "the statement of income (2013-2015) and the selected data (2011-2015), revised: the FY15 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT102",
+   "published": "2017-02-17",
+   "filed": "accepted 2017-02-16 17:33 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2016 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375117000249/stt-20161231_10k.htm",
+   "supports": "the statement of income (2014-2016): the FY16 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT110",
+   "published": "2018-02-26",
+   "filed": "accepted 2018-02-26 08:24 ET (before the open)",
+   "title": "State Street Corporation FY2017 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375118000308/stt-20171231_10k.htm",
+   "supports": "the statement of income (2015-2017): the FY17 history vintage; the risk factors, the listing"
+  },
+  {
+   "id": "STT119",
+   "published": "2019-01-18",
+   "filed": "accepted 2019-01-18 10:04 ET (during market hours)",
+   "title": "State Street Corporation Q4 2018 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375119000005/exhibit991-4q18earningspre.htm",
+   "supports": "Q4 2018 statement of income, assets under custody, diluted EPS; FY2018 actuals at GAAP and excluding notable items; FY2017 excluding notable items"
+  },
+  {
+   "id": "STT123",
+   "published": "2019-05-02",
+   "filed": "accepted 2019-05-02 10:47 ET (during market hours)",
+   "title": "State Street Corporation 8-K of 2019-05-02 (exhibits 99.1 and 99.2): the FY2018 10-K's financial statements after a change in accounting",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375119000390/exhibit9922018form10-kitem.htm",
+   "supports": "the revised statement of income (2016-2018), selected data (2014-2018) and quarters"
+  },
+  {
+   "id": "STT128",
+   "published": "2020-01-17",
+   "filed": "accepted 2020-01-17 07:26 ET (before the open)",
+   "title": "State Street Corporation Q4 2019 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375120000006/exhibit991-4q19earning.htm",
+   "supports": "Q4 2019 statement of income, assets under custody, diluted EPS; FY2019 actuals at GAAP and excluding notable items; the 2020 outlook"
+  },
+  {
+   "id": "STT131",
+   "published": "2020-02-21",
+   "filed": "accepted 2020-02-20 17:13 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2019 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375120000684/stt-2019123110xk.htm",
+   "supports": "the statement of income (2017-2019): the FY19 history vintage; the risk factors, the listing"
+  },
+  {
+   "id": "STT137",
+   "published": "2021-01-19",
+   "filed": "accepted 2021-01-19 07:27 ET (before the open)",
+   "title": "State Street Corporation Q4 2020 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375121000015/exhibit991-4q20earningspre.htm",
+   "supports": "Q4 2020 statement of income, assets under custody, diluted EPS; FY2020 actuals at GAAP and excluding notable items; the 2021 outlook"
+  },
+  {
+   "id": "STT139",
+   "published": "2021-04-16",
+   "filed": "accepted 2021-04-16 07:27 ET (before the open)",
+   "title": "State Street Corporation Q1 2021 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375121000534/exhibit991-1q21earningspre.htm",
+   "supports": "Q1 2021 statement of income, assets under custody, diluted EPS"
+  },
+  {
+   "id": "STT126",
+   "published": "2019-10-18",
+   "filed": "accepted 2019-10-18 07:47 ET (before the open)",
+   "title": "State Street Corporation Q3 2019 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375119000588/exhibit991-3q19earning.htm",
+   "supports": "Q3 2019 statement of income, assets under custody, diluted EPS; the dividend of $.52; the fourth-quarter outlook"
+  },
+  {
+   "id": "STT140",
+   "published": "2021-05-14",
+   "filed": "accepted 2021-05-14 06:38 ET (before the open)",
+   "title": "State Street Corporation 8-K (Item 8.01): a deferred prosecution agreement on the invoiced expenses",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375121000546/stt-20210513.htm",
+   "supports": "the penalty of $115 million and the term"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-05-14",
+   "title": "Yahoo Finance daily prices, State Street Corporation common stock (NYSE: STT) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/STT/history",
+   "supports": "close $86.75 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2011-05-16"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
