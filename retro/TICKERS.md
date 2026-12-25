@@ -6312,6 +6312,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   8-10%) name no year: quoted from that day, no input. Dividend $0.125 (2011-03-21), $0.195 (2012-03-14), $0.23 (2013-07-17, when declared; March 2013
   only expects it). CLOUD read as out of scope from 2012-10-30; the builder refuses the 2015 themes until each is read. Details: "USB 2010-2013" in
   the README. SERIES.md and FINDINGS.md are hindsight only.
+  2014-2017 (2014-01-10 to 2017-12-29, 208 dates, none refused; `gen_usb_1417.py`): GAAP every year; RICH and AVOID on every date, also without FY2008 and
+  FY2009 and with every signal at BEAR or XBULL; the 6-8% long-term expectation as BASE would move 3 classes. Dividend $0.245 (2014-07-16), $0.255
+  (2015-07-15), $0.28 (2016-09-15), $0.30 (2017-10-18), each when a filing first states it as declared. ECOMMERCE, STREAMING and ENERGY_TRANSITION read as
+  out of scope (`theme_text`). The Tax Act is in no model. The investor day of 2013-09-12 lowered the long-term expectations on a picture slide that
+  the 2010-2013 models do not quote (words only, no input). Details: "USB 2014-2017" in the README.
 <!-- USB notes end -->
 <!-- FNMA notes start -->
   FNMA (Fannie Mae, Federal National Mortgage Association, NYSE: FNM on these dates, CIK 310522), the hundred-and-eighty-seventh ticker, sits in `staging/retrospective/FNMA` (2008-01-04 to 2013-12-31,

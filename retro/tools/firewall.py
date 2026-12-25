@@ -232,6 +232,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 CVS          # the CVS series (CVS Caremark Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 USB          # the USB series (U.S. Bancorp) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 USB          # its 2010-2013 dates (cutoffs at each kind of fact of the range and at CLOUD's live date)
+    python3 retro/tools/firewall.py 2018-01-01 USB          # its 2014-2017 dates (and at the live dates of ECOMMERCE, STREAMING and ENERGY_TRANSITION)
     python3 retro/tools/firewall.py 2009-01-01 FNMA         # the FNMA series (Federal National Mortgage Association (Fannie Mae)) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 FNMA         # FNMA 2010-2013: also a planted move of the listing and a planted reading of CLOUD
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
@@ -10350,6 +10351,8 @@ try:
         v["cloud_note"] = "PLANTED"
         f["outlook_words"] = list(f.get("outlook_words", [])) + [
             {"published": later, "source": p0["source"], "quote": "PLANTED", "text": "PLANTED"}]
+        # (USB 2014-2017) a later vintage's readings of the themes live from 2015
+        v["theme_text"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
     # </USB firewall block>
     # <FNMA firewall block>
     if TICKER == "FNMA":   # (FNMA 2008-2009, the C block) absurd full-year actuals on the planted print for the year after the latest vintage
