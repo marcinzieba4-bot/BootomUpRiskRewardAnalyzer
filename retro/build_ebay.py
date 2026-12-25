@@ -176,10 +176,10 @@ def build(as_of, facts, raw, spx, engine, out):
     fx = retro_tool.split_factor(chart, as_of)
     yahoo_splits = sorted(dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat()
                           for v in chart.get("events", {}).get("splits", {}).values())
-    assert all(s["effective"] in yahoo_splits for s in facts.get("splits", [])), "a split's effective date must match the price data"
+    encoded = [s["effective"] for s in facts["splits"] if s["effective"] <= as_of]
+    assert all(d in yahoo_splits for d in encoded), "a split's effective date must match the price data"
     # a split in the price data after the last one the fact sheet encodes, on or before AS_OF, needs its encoding first
-    last_enc = max(s["effective"] for s in facts["splits"])
-    if any(last_enc < d <= as_of for d in yahoo_splits):
+    if any(max(encoded) < d <= as_of for d in yahoo_splits):
         sys.exit(f"{as_of}: the price data has a split the fact sheet does not encode; encode it first")
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
     for kind in ("events", "distributions", "company_names", "dividends"):
@@ -296,7 +296,7 @@ def build(as_of, facts, raw, spx, engine, out):
     guide_text = f"{next_q} outlook: {q_text}; {year_text}{margin_bit}" + "".join(f"; {x['text']}" for x in notices)
     cat3 = (f"(3) The {fy_now} EPS guide — ${_eps_rng(ge['eps_guide'])} GAAP ({ge['doc']})" if ge else
             f"(3) A numeric {fy_now} EPS range — none in a filing to date")
-    guide_ids = [g["source"]] + [x["source"] for x in ((ge, gr, gm) if ge else ())] + [x["source"] for x in notices]
+    guide_ids = [g["source"]] + [x["source"] for x in (ge, gr, gm) if x] + [x["source"] for x in notices]
 
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
 

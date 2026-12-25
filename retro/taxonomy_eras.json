@@ -9336,6 +9336,36 @@
     "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-15-001505; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
    },
    {
+    "term": "eBay Buyer Protection",
+    "first_seen": "2010-02-17",
+    "approx": true,
+    "note": "a later eBay marketplace program (EBAY 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1065088 (from 2001; every hit returned, 14; searched 2026-12-25), 0001193125-10-033324; an upper bound and approx; no fact sheet, builder, template or generator of any ticker contains it"
+   },
+   {
+    "term": "PayPal Here",
+    "first_seen": "2012-04-18",
+    "approx": true,
+    "note": "a later PayPal card reader (EBAY 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1065088 (from 2001; every hit returned, 29; searched 2026-12-25), 0001065088-12-000035; an upper bound and approx; no fact sheet, builder, template or generator of any ticker contains it"
+   },
+   {
+    "term": "eBay Enterprise",
+    "first_seen": "2013-07-17",
+    "approx": true,
+    "note": "a later eBay segment name (EBAY 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1065088 (from 2001; every hit returned, 53; searched 2026-12-25), 0001065088-13-000114; an upper bound and approx; no fact sheet, builder, template or generator of any ticker contains it"
+   },
+   {
+    "term": "eBay Refurbished",
+    "first_seen": "2022-02-23",
+    "approx": true,
+    "note": "a later eBay marketplace program (EBAY 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1065088 (from 2001; every hit returned, 14; searched 2026-12-25), 0001065088-22-000003; an upper bound and approx; no fact sheet, builder, template or generator of any ticker contains it"
+   },
+   {
+    "term": "TCGplayer",
+    "first_seen": "2022-11-02",
+    "approx": true,
+    "note": "a later eBay acquisition (EBAY 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1065088 (from 2001; every hit returned, 24; searched 2026-12-25), 0001065088-22-000027; an upper bound and approx; no fact sheet, builder, template or generator of any ticker contains it"
+   },
+   {
     "term": "Bevespi",
     "first_seen": "2016-04-26",
     "approx": true,

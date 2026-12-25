@@ -325,7 +325,7 @@ for y in range(1997, 2009):
     bad = c > net and net < 0.5 * (net + c)
     assert bad == (y == 2007), (y, c, net)
     ONE_OFF[str(y)] = dict(source=KID[src], charges_k=ch, net_income_k=net, kept=not bad,
-                           verdict="the AAPL FY2002 test: the listed one-off item exceeds the year's net income" if bad else "kept")
+                           verdict="the one-off test: the listed one-off item exceeds the year's net income" if bad else "kept")
 IMP = FIVE[2007][2007]["gw"]
 assert FIVE[2007][2007]["net"] == 348251 and IMP == 1390938
 Q_EFFECT = quote(K[2007], "The goodwill impairment charge related to Skype of $1.4 billion reduced our diluted earnings per share by $1.01.")
@@ -392,8 +392,8 @@ for fy in (2006, 2007, 2008):
     w = {k: quote(p, v) for k, v in WORDS[fy].items()}
     ex_note = ""
     if out:
-        ex_note = (f"; FY2007 is left out: GAAP $0.25 after a {M(IMP)} impairment of the goodwill of Skype, more than the year's {M(FIVE[2007][2007]['net'])} of net income (the AAPL "
-                   f"FY2002 test). The FY2007 10-K gives the charge's effect ('{Q_EFFECT}'), not an EPS without it, and none is derived (the NKE FY2018 rule); the "
+        ex_note = (f"; FY2007 is left out: GAAP $0.25 after a {M(IMP)} impairment of the goodwill of Skype, more than the year's {M(FIVE[2007][2007]['net'])} of net income (the one-off "
+                   f"test). The FY2007 10-K gives the charge's effect ('{Q_EFFECT}'), not an EPS without it, and none is derived; the "
                    "non-GAAP $1.53 also leaves out stock-based compensation and amortization")
     v = dict(published=KPUB[fy], published_note=f"FY{fy} 10-K", fiscal_year="the calendar year", company="eBay Inc.", exchange="Nasdaq", fy_label=f"FY{fy % 100:02d}",
              business_line="online marketplaces, payments (PayPal) and communications (Skype)",
@@ -421,7 +421,7 @@ for fy in (2006, 2007, 2008):
              why=(f"the FY{fy} 10-K opens 'Our purpose is ...', and describes its trade so: '{w['business']}'".replace("opens 'Our purpose is ...', and ", "")
                   + f"; rivals: '{w['rivals']}'; demand: '{w['cycle']}'; the word cyclical is not in that 10-K"))
     if out:
-        v["eps_excluded"] = {"2007": dict(gaap=0.25, reason="the AAPL FY2002 test", impairment_k=IMP, net_income_k=FIVE[2007][2007]["net"])}
+        v["eps_excluded"] = {"2007": dict(gaap=0.25, reason="the one-off test", impairment_k=IMP, net_income_k=FIVE[2007][2007]["net"])}
     VINT.append(v)
 
 # ── the quarterly prints ──────────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -509,8 +509,8 @@ for q, (sid, acc, pub, at) in REL.items():
         if fy == 2007:
             assert fe == 0.25 and B["gw"] == IMP
             fa.update(eps_normalized=None, eps_gaap=fe,
-                      excluded_note=(f"FY2007 is left out: GAAP $0.25 after a {M(IMP)} impairment of the goodwill of Skype, more than the year's {M(B['net'])} of net income (the AAPL "
-                                     "FY2002 test); the release gives no EPS without that charge alone, and its non-GAAP $1.53 also leaves out stock-based compensation and amortization"))
+                      excluded_note=(f"FY2007 is left out: GAAP $0.25 after a {M(IMP)} impairment of the goodwill of Skype, more than the year's {M(B['net'])} of net income (the one-off "
+                                     "test); the release gives no EPS without that charge alone, and its non-GAAP $1.53 also leaves out stock-based compensation and amortization"))
             fa["normalization_note"] = fa["excluded_note"]
             assert row(p, "Non-GAAP", 4)[1][3] == 1.53
         else:
