@@ -120745,9 +120745,141 @@ Judgement calls that could carry hindsight, made by a builder who knows the outc
 
 <!-- end of PNC -->
 
-## EBAY (eBay Inc.): the hundred-and-ninety-first ticker, in staging
+## EBAY (eBay Inc.): the hundred-and-ninety-first ticker, in staging, 2008-2009
 
-<!-- EBAY section: in progress -->
+The EBAY series is built apart from every other ticker and shares only the machinery: its own fact sheet (`retro/facts/EBAY.json`, written by
+`retro/generators/ebay/gen_ebay.py` from the filings' converted rows), builder (`retro/build_ebay.py`, the INTU builder with a calendar year) and engine
+(`retro/templates/ebay_engine.py.tmpl`, the INTU engine with eBay's signals and rule-T thresholds). The method is still r2. No fact, parameter, outcome or
+finding of another ticker enters an EBAY model, PYPL's included, and no 2026 analysis was opened. eBay came from the S&P 500 fund's list
+([HISTORICAL_UNIVERSE.md](HISTORICAL_UNIVERSE.md)); no weight or rank of it enters a model. 105 weekly dates, 2008-01-04 to 2009-12-31, none refused.
+
+```bash
+python3 retro/tools/edgar.py index 1065088 DIR
+python3 retro/tools/edgar.py fetch 1065088 DIR --from 1998-09-01 --to 2007-03-01 --forms 10-K 10-K405 10-K/A 424B4
+python3 retro/tools/edgar.py fetch 1065088 DIR --from 2006-06-01 --to 2009-12-31 --forms 8-K 8-K/A
+python3 retro/tools/edgar.py fetch 1065088 DIR --from 2007-03-02 --to 2009-12-31 --forms 10-K 10-Q 10-Q/A
+python3 -I retro/generators/ebay/gen_ebay.py DIR              # writes the sheet and DIR/checklist_ebay.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_ebay.json     # 590/590
+python3 retro/generators/ebay/price_check_ebay.py              # Yahoo against the prices the 10-Ks print
+python3 retro/build_ebay.py --weekly 2008-01-01 2009-12-31    # 105 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/EBAY/20*/ --no-index
+python3 retro/generators/ebay/controls_ebay.py --part 1/4      # 48 controls in four parts
+python3 retro/generators/ebay/sens_ebay.py SCRATCH             # the calls below
+for c in 2008-01-11 2008-01-24 2008-02-29 2008-04-17 2008-07-17 2008-10-06 2008-10-16 2009-01-22 2009-02-20 2009-03-12 2009-04-23 \
+         2009-07-23 2009-09-02 2009-10-22 2009-11-20 2010-01-01; do python3 retro/tools/firewall.py $c EBAY; done
+# after the lines above are committed: 'retro_tool.py outcome' on the same folders, 'series EBAY' (labels: staging/retrospective/EBAY/FINDINGS.md)
+```
+
+A full-data batch: on 2026-12-25 SEC served `edgar.py`'s generic client name. **Read:** the five-year tables, price tables, operating data and segment tables of
+the FY1998-FY2008 10-Ks; the opening, competition, dividend, buyback and operating-margin passages of the FY2006-FY2008 10-Ks; the earnings releases of Q2 FY07 to
+Q3 FY09 (statements, operating data, guidance tables); the item text of 16 other 8-Ks of 2007-2009. **Not read:** the 10-Qs (downloaded, unused),
+the proxy statements, the prospectuses, the slide decks and the conference calls (not filed). Source ids are `EB1`-`EB25`. Decided on 2026-12-25, before any EBAY
+model was built or any EBAY outcome computed:
+
+- **Company and prices.** eBay Inc., Nasdaq: EBAY, on every date; calendar fiscal years. One factor Yahoo books after this range is undone by the existing rule
+  (NOV, AZN, LMT, NFLX), and no model or fact mentions it. **The series is the priced share for the whole window:** of the 160 quarterly highs and lows
+  printed in eleven 10-Ks (1998-2008), each on its own share basis, 157 match to the cent. The exceptions are two lows: Q3 2001 ($41.50 in the FY2001 10-K, corrected to
+  Yahoo's $40.48 in the next one) and Q1 2003 ($33.75 and, after the split, $16.88, against Yahoo's $32.03). The FY2009 10-K, opened for its price table only, matches for 2009 too.
+- **Splits.** 1999-03-02 (3:1), 2000-05-25, 2003-08-29 and 2005-02-17 (2:1 each). Only the last two touch a fact: each year's EPS is divided by the splits after the filing it
+  comes from. The share counts of overlapping 10-Ks prove every ratio (asserted).
+- **Release timing.** All ten releases came on a Wednesday after the close (16:22-17:00 ET), so a print counts from the Thursday and first meets the Friday close. The FY2007
+  and FY2008 10-Ks were accepted in the evening (counting from 2008-02-29 and 2009-02-20). The 8-K/A of 2009-01-21 only adds a page left out of the Q4 FY08 release.
+- **EPS: GAAP diluted, before the cumulative effect of accounting changes,** each year from the latest 10-K that reports it, to the cent as printed: $0.01 (1997), $0.0075,
+  $0.01, $0.04, $0.08, $0.21, $0.34, $0.57, $0.78, $0.79 (2006), $1.36 (2008). The company's non-GAAP EPS ($1.05, $1.53, $1.71 for 2006-2008) also removes stock-based
+  compensation and amortization, which recur, so it is shown only (the AVGO, PFE, V, NFLX and MRNA rule).
+- **FY2007 is excluded, as the latest year and then a gap** (the AAPL FY2002 test and the NKE FY2018 rule): GAAP $0.25 after a $1,390.9M impairment of Skype's goodwill against
+  $348.3M of net income. The FY2007 10-K says the charge "reduced our diluted earnings per share by $1.01": an effect, not an EPS without it, so none is derived. From the Q4 FY07
+  release only that year and its own days leave ("ex-FY07"); its revenue and shares stay. No other year from 1997 to 2008 comes near the test.
+- **The first years stay in.** 1997-2001 were profitable (cents a share), so no rule removes them (the GOOG and AMZN reading). **They set the multiple:** 1998-2000 trade at 161x to
+  2,688x, which puts the ten-year median at 63-84x and the EPP floor at 51-56x once FY2007 leaves (94x before).
+- **Current-FY EPS: the fiscal-year GAAP range's midpoint** from the release's guidance table: FY2008 $1.27-1.31, $1.35-1.40, $1.37-1.42, $1.32-1.34. **FY2009 has no range in any
+  filing** (the 2009 releases guide one quarter), so FY2008's $1.36 stands from the Q4 FY08 release (the BKNG FY2009 rule).
+- **January 2008 (three dates) runs on $0.20:** the October 2007 range, $0.19-0.21, holds the impairment and is used as published (no r2 rule excludes a guided year: the MRK, CVS and
+  PFE reading). It gives 142-157x, and with it the only RICH classes of the range.
+- **Forward growth: the next quarter's revenue range against the same quarter a year before,** both from one release: +22.1% to +25.0% (Q4 FY07), +13.1/+15.9, +14.5/+17.2,
+  +11.2/+13.8, -7.4/-0.5, -17.9/-6.5, -15.7/-6.6, -3.2/+1.5, +8.1/+13.0% (Q4 FY09).
+- **Guided margin step: the table's GAAP "Operating margin" row, like with like** (the ETN rule). FY2008's 24-25% steps from FY2007's 26.12% before the impairment, not from
+  the reported 7.99%. FY2007's 7% is read as 25.24% with the charge added back on the guided revenue, against FY2006's 23.84%. The arithmetic is
+  one row of the statement; the 10-K gives the same picture ("8% ... goodwill impairment ... represented 18% of net revenues"). As reported, the step would be +67% and -241% a year.
+  The 2009 releases have no row, so no step.
+- **Signals:** net revenue growth (0.20), gross merchandise volume growth (0.20), gross margin change (0.15), growth of the recurring operating expenses less revenue (0.15),
+  operating margin change or guided step (0.15), the theme slot at 2/4. Volume is the one operating figure printed for the whole decade. Payment volume starts with PayPal's purchase
+  in 2002 and active users in 2001, so they, the take rate and the segment lines are text. From January 2009 volume is printed without vehicles, with vehicles beside it: the sum
+  continues the old line (it equals the old figure on every overlapping quarter). The expense line leaves out amortization, restructuring and impairments.
+- **Thresholds by rule T over 1997-2006,** the decade of the FY2006 10-K, start-up years in (the GOOG, NFLX and AMZN reading):
+
+  | Signal | 1997-2006 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | net revenue growth | 29.08, 108.19, 160.92, 91.98, 73.57, 62.13, 78.33, 51.09, 39.16, 31.13 % | -10 / 29 / 68 / 161 % |
+  | merchandise volume growth | 1257.14, 684.21, 276.51, 93.30, 71.87, 59.55, 59.93, 43.69, 29.65, 18.45 % | -29 / 18 / 66 / 1257 % |
+  | gross margin change | 91.1, 162.8, -694.0, 350.1, 412.1, 38.8, -160.1, 43.5, 81.1, -308.2 bp | -1450 / -690 / 60 / 410 bp |
+  | opex growth less revenue | -7.01, 37.49, 31.31, -11.38, -26.93, -17.95, -8.65, -7.83, 2.09, 11.82 pp | 82 / 37 / -7 / -27 pp |
+  | operating margin change | 410.0, -931.0, -1632.2, 961.2, 1064.2, 1042.1, -11.1, 331.7, -71.1, -783.3 bp | -3420 / -1630 / 160 / 1060 bp |
+
+  Growth never fell below 29% (revenue) and 18% (volume) in that decade, so volume scores BEAR on every date and revenue from the Q4 FY07 print on, and the margin lines are very wide.
+- **Durability: DURABLE, risk 2.** None of the three 10-Ks uses "cyclical" (asserted). OFFSHORE, the one theme live, is scoped to IT services. The watch list is empty.
+- **Dividend:** none. The segment bridge and EPS check are display only (FY2007's pre-tax margin without the impairment).
+- **Text only:** the words of 2008-10-06 on the third quarter ("low end" of revenue, above the EPS range), the outlook of 2009-03-11 for 2011, the agreement to sell Skype (2009-09-01) and its closing
+  (2009-11-19). The Q4 FY09 range leaves out the gain and assumes a mid-quarter closing. **Adds nothing:** the 8-K of 2008-09-05 (guidance unchanged), Bill Me Later's
+  expected dilution, the litigation with Joltid, credit agreements, bylaws, officers and meetings.
+- **Anachronism list:** eBay Buyer Protection, PayPal Here, eBay Enterprise, eBay Refurbished and TCGplayer, dated by EDGAR full-text search. This is a partial clone, where a `git grep` over
+  every model fetches them one by one, so every fact sheet, builder, template and generator was searched instead (the INTU and AMZN way): none holds a term.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 105 dates.** 51 carry a year warning, all read: "January 2009" (the end of the buyback program), 2011 (the March 2009 outlook), and a count of 2,097 trading days.
+- **Generator:** 590 strings checked word for word (590/590); `--check` regenerates the sheet byte for byte.
+- **Controls:** 48, none changes an earlier date; 43 change dates on or after publication, 5 are inert (all of the Q2 FY07 release, superseded before 2008-01-04).
+- **Leak scan** (`--show 9999`): 1 hit in 20,458 pairs, read: 2,170 trading days in a comment. Positive control 105 of 105. `forward_refs.py`: 2, both the 2011 of the March 2009 outlook.
+  `selftext.py`: 7 misses in 439 tokens, none a leak: the sheet's own "The FY", a rounding of $2,881,995 thousand, and four sums of volume with and without vehicles.
+- **A leftover removed:** the first build quoted the rule names of other tickers in the note on FY2007 ("NKE FY2018"), a later year in 2008 models. The words are gone; no figure changed.
+- **Regression:** no shared code changed (the firewall's EBAY entries and the five names only).
+<!-- firewall line -->
+
+Seen in the build (method behaviour, not tuned):
+
+| Dates | Latest print | EPS | Price | P/E (percentile) | EPP floor | BASE a year |
+|---|---|---|---|---|---|---|
+| 2008-01-04 to 01-18 (3) | Q3 FY07 | $0.20 | $28-31 | 142-157x (56-59) | 94x | +21.2% |
+| 2008-01-25 to 04-11 (12) | Q4 FY07 | $1.29 | $26-33 | 20.0-25.5x (0-3) | 56x | +1.5% |
+| 2008-04-18 to 07-11 (13) | Q1 FY08 | $1.375 | $27-32 | 19.5-23.1x (1-3) | 56x | +7.2% |
+| 2008-07-18 to 10-10 (13) | Q2 FY08 | $1.395 | $17-26 | 12.0-18.9x (0-1) | 56x | +3.8% |
+| 2008-10-17 to 2009-01-16 (14) | Q3 FY08 | $1.33 | $12-15 | 9.0-11.5x (0-2) | 56x, 53x | -17.0% |
+| 2009-01-23 to 04-17 (13) | Q4 FY08 | $1.36 | $10-15 | 7.7-11.0x (0-5) | 53x | -14.2% |
+| 2009-04-24 to 07-17 (13) | Q1 FY09 | $1.36 | $16-19 | 12.0-13.6x (6-9) | 53x | -13.2% |
+| 2009-07-24 to 10-16 (13) | Q2 FY09 | $1.36 | $21-24 | 15.6-18.0x (9-13) | 53x | -2.9% |
+| 2009-10-23 to 12-31 (11) | Q3 FY09 | $1.36 | $22-24 | 16.4-17.6x (10-14) | 53x, 51x | +8.5% |
+
+- **CHEAP 102, RICH 3; BUY on all 105 dates.** The three RICH dates fall to FAIR in some robustness variants; the 102 CHEAP dates are 8 of 8. **A series with one class cannot separate good dates from bad ones**, and the
+  adj gap (0.73-1.05 on the CHEAP dates) hardly grades them either.
+- **Why.** The scenario multiples are the first years': BEAR is flat EPS at the window's 10th percentile, $55 a share against a price of $27 in January 2008. So Ratio B is about zero or below, and the
+  price is 54-86% under the floor. BULL (+73-79% a year at the 75th percentile) and XBULL (+183%) give prices of hundreds to thousands of dollars: arithmetic of the rules on cents, not forecasts.
+
+How far each call moves the classes (105 dates rebuilt with one encoding changed; no outcome consulted):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| **a three-year P/E window** | 21 (CHEAP to FAIR, 2009-08-07 to 12-31) | 0 |
+| the October 2007 range less the charge (July's $1.08-1.12), or unused ($0.79 stands) | 3 (RICH to CHEAP) | 0 |
+| non-GAAP EPS from FY2006 with the non-GAAP ranges | 3 (RICH to CHEAP) | 0 |
+| no net buyback in BASE; every data signal at its XBULL value | 3 (RICH to FAIR) each | 0 |
+| BASE on the latest quarter's revenue growth | 2 (RICH to FAIR) | 0 |
+| history and window from 2002, or from 2003; a five-year P/E window | 0 | 3 each |
+| FY2007 kept at $0.25, or at a derived $1.26; EPS of 1997-2001 unrounded; history and window from 2001; the margin step as reported, or none; every data signal at its BEAR value | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the first years kept, with multiples in the hundreds: the rules leave no choice, but they decide the picture (a three-year window moves 21 classes);
+- the October 2007 range used with the impairment in it (3 classes), and FY2007 left out rather than derived (0);
+- the margin step read like with like by the session's own arithmetic (0);
+- the signal set, chosen by a builder who knows how eBay, PayPal and Skype went on (3 classes at most);
+- FY2008's $1.36 standing through 2009 for want of a range, and DURABLE rather than CYCLICAL (the label only);
+- the parts of the filings listed as not read.
+
+For the next range (2010-2013): start with the Q4 FY09 release (8-K accepted 2010-01-20 16:31 ET) and the FY2009 10-K (2010-02-17 17:20 ET). Put FY2009 to the mirror test: the gain on the sale of Skype against the year's income
+without it. FY1999 leaves the ten years with FY2009, and each January drops one of the thin years, so the multiples will fall quickly. Check whether the releases of 2010 guide the year again. The builder refuses, until an encoding is decided: any
+theme but OFFSHORE (CLOUD is live from 2012-10-30), events, a dividend, a name change, a split after the first print, a release without a next-quarter range, and a year without an EPS range
+that follows an excluded year. The price factor Yahoo books after 2009 needs its own encoding when a range reaches it. Append in a second generator that loads this sheet and asserts it unchanged.
+
+The hindsight results are in `staging/retrospective/EBAY/FINDINGS.md`: hypotheses, never inputs.
 
 <!-- end of EBAY -->
 
