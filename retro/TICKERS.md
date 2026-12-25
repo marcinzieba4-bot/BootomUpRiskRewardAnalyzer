@@ -6439,7 +6439,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   EBAY (in progress)
 <!-- EBAY notes end -->
 <!-- BIIB notes start -->
-  BIIB (in progress)
+  BIIB (Biogen Idec Inc., the former IDEC Pharmaceuticals; Nasdaq; CIK 875045; staging, 100 weekly dates 2008-02-07 to 2009-12-31, 2008-01-04 to 2008-02-01 refused).
+  Method and checks: `retro/README.md`, "BIIB". Fact sheet by `retro/generators/biib/gen_biib.py` (22 sources), builder and engine after GILD's.
+  EPS is GAAP diluted; the company's non-GAAP EPS removes amortization and option expense, which recur. 2003 is a loss and 2004-2006 fail the one-off test
+  (2005 narrowly), so the history and the P/E window start with 2007 and the first five dates have no year to anchor on.
+  Current-year EPS is the last GAAP range's midpoint ($2.305, then $2.38 for 2008); a floor ("above $2.80") sets nothing, so FY08's $2.65 stands all 2009.
+  BASE is the last revenue growth figure (15-20%, then 20%), in 2009 the latest quarter's reported growth. No dividend, no theme.
+  Signals: product revenues, RITUXAN joint business revenues, total revenues, product gross margin, pre-tax margin; the 2003 merger makes the bands very wide.
+  99 dates CHEAP, one RICH (2008-07-23), all BUY; every variant that keeps an earlier year reads the same but for that date.
 <!-- BIIB notes end -->
 <!-- APA notes start -->
   APA (in progress)
