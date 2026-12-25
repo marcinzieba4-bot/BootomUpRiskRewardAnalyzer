@@ -19,14 +19,17 @@ any DIS model was built; retro/README.md, "DIS"):
   - current-FY EPS: the last full year's (the rollover rule): no filing guides EPS, revenue or a margin in numbers,
   - forward revenue growth: the latest quarter's total revenue growth, as reported (the UNP, XOM and HAL rule), an extra week included,
   - guided margin step: none; the margin signal uses the latest quarter's change,
-  - the sentence quoted from each release is display only.
-Any event, guide, change of name, split or live theme beyond the OFFSHORE one (scoped to IT services) is refused until its encoding is decided.
+  - the sentence quoted from each release is display only,
+  - OFFSHORE (scoped to IT services) and CLOUD (live from 2012-10-30, scoped to on-premise hardware and data centers) are outside the business; the
+    10-Ks of fiscal 2011 to 2013 do not use the word cloud.
+Any event, guide, change of name, split or later theme is refused until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a print in a print's week. Every
 release was accepted minutes after the close and counts from the next trading day; when that is a Friday, the week keeps that Friday, with the print in it.
 
 Usage
   python3 retro/build_dis.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+  python3 retro/build_dis.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_dis.py 2008-02-07
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DIS/20*/ --no-index
 """
@@ -56,7 +59,7 @@ RULE_T_UNITS = {"media_rev": 1, "parks_rev": 1, "revenue": 1, "seg_margin": 10, 
 RAW_KEYS = {k + s for k in ("rev", "media", "parks", "seg", "corp") for s in ("_m", "_prior_m")}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "media_pct", "parks_pct",
               "seg_margin", "seg_margin_bp", "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_gaap", "eps_gaap_prior", "items_note",
-              "segments_note", "diluted_shares_m", "net_debt_m", "net_debt_date", "capex_note", "outlook", "buyback_quote", "buyback_note", "next_print",
+              "segments_note", "diluted_shares_m", "net_debt_m", "net_debt_date", "net_debt_basis", "capex_note", "outlook", "buyback_quote", "buyback_note", "next_print",
               "fy_actual", "restates", "restates_note"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_reported", "revenue_usd_b", "diluted_shares_m", "sales_growth", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
@@ -164,6 +167,8 @@ def build(as_of, facts, raw, spx, engine, out):
                 d = {**h[k], y: a[k]}
                 h[k] = {yy: d[yy] for yy in sorted(d, key=int) if int(yy) > a["fy"] - 10}
             company[y] = a["eps_reported"]
+            for yy in [n for n in h["eps_detail"] if n not in h["eps_normalized"]]:      # a year that leaves the ten leaves the comment too
+                h["normalization"] = re.sub(rf"\b{yy} \$[\d.]+ \(\$[\d.]+ reported\)(, |(?=;|$))", "", h["normalization"])
             h.update(fy_label=a["fy_label"], prev_fy_sales_growth=a["sales_growth"], prev_fy_pretax_margin=a["pretax_margin"],
                      prev_fy_pretax_margin_note=a["pretax_margin_note"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      groups=a["groups"], groups_basis=a["groups_basis"],
@@ -226,10 +231,12 @@ def build(as_of, facts, raw, spx, engine, out):
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(yr, key=lambda d: px[d][2])
 
-    # ── era-dependent text: no disruption theme in scope for a media, parks and studio company ──
+    # ── era-dependent text: no disruption theme in scope for a media, parks and studio company; each theme that goes live needs the reading of
+    #    the latest 10-K ('theme_readings' of the vintage) ──
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its reading of Disney's own filings first", live)
-    why = f"{h['why']}. No disruption theme in the registry covers media, parks or studios on this date (OFFSHORE is scoped to '{live[0][2]}')"
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]) and all(k in h.get("theme_readings", {}) for _, k, _ in live[1:]), (as_of, "a live theme needs its reading of Disney's own filings first", live)
+    why = (f"{h['why']}. No disruption theme in the registry covers media, parks or studios on this date (OFFSHORE is scoped to '{live[0][2]}'"
+           + "".join(f"; {k} to '{scope}', and {h['theme_readings'][k]}" for _, k, scope in live[1:]) + ")")
     r_ = latest["raw"]
     chg = "" if latest["eps_q"] == latest["eps_gaap"] else f"; EPS from continuing operations as reported {usd(latest['eps_gaap'])}"
     segments = (f"Segments: {latest['segments_note']}; corporate and unallocated shared expenses ${r_['corp_m']:,.0f}M vs ${r_['corp_prior_m']:,.0f}M; "
@@ -334,7 +341,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, " + ", ".join(f"{n} {g:+.1f}%" for n, _, g in h["groups"]) + f"; {latest['quarter'].split()[0]} segment operating margin {latest['seg_margin']:.2f}% ({latest['seg_margin_bp']:+.0f}bp)")}
-BALANCE_TEXT    = {R(f"Net debt ${latest['net_debt_m'] / 1000:.2f}B at {latest['net_debt_date']} (the company's net borrowings), dividend ${dividend:.2f} a year")}
+BALANCE_TEXT    = {R(f"Net debt ${latest['net_debt_m'] / 1000:.2f}B at {latest['net_debt_date']} ({latest.get('net_debt_basis', "the company's net borrowings")}), dividend ${dividend:.2f} a year")}
 SEGMENT_TEXT    = {R(segments)}
 CAPITAL_RETURN  = {R(f"a dividend of ${dividend:.2f} a year; {bought}")}
 THEME_FACTORS   = []

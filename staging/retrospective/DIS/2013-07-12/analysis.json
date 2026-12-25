@@ -1,0 +1,311 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DIS",
+ "company": "The Walt Disney Company",
+ "as_of": "2013-07-12",
+ "price_date": "2013-07-12",
+ "price": 66.98,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); media and parks signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE, the default for a company whose 10-K does not call its business cyclical (FY2012 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in five business segments: Media Networks, Parks and Resorts, Studio Entertainment, Consumer Products and Interactive'. Its risk factors: 'A decline in economic activity in the U.S. and other regions of the world in which we do business can adversely affect demand for any of our businesses, thus reducing our revenue and earnings'; 'Changes in technology and in consumer consumption patterns may affect demand for our entertainment products or the cost of producing or distributing products'. No disruption theme in the registry covers media, parks or studios on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2012 Form 10-K does not use the word cloud)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "DURABLE, the default for a company whose 10-K does not call its business cyclical (FY2012 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in five business segments: Media Networks, Parks and Resorts, Studio Entertainment, Consumer Products and Interactive'. Its risk factors: 'A decline in economic activity in the U.S. and other regions of the world in which we do business can adversely affect demand for any of our businesses, thus reducing our revenue and earnings'; 'Changes in technology and in consumer consumption patterns may affect demand for our entertainment products or the cost of producing or distributing products'. No disruption theme in the registry covers media, parks or studios on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2012 Form 10-K does not use the word cloud). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.10x; +68% to EPP floor; model-vs-market gap +0.09; conservative 2yr -10%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.1,
+  "ratio_b_fmt": "2.10x",
+  "epp": 39.91,
+  "epp_gap_pct": 67.8,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.95,
+  "sca": 0.086,
+  "adj_composite": 2.936,
+  "market_composite": 2.85,
+  "adj_gap": 0.09,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -10.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.96,
+    "pe": 12.9,
+    "price": 25,
+    "desc": "EPS -20.2%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.79,
+    "pe": 16.5,
+    "price": 63,
+    "desc": "EPS +11.0%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.43,
+    "pe": 19.6,
+    "price": 87,
+    "desc": "EPS +20.1%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.19,
+    "pe": 22.9,
+    "price": 142,
+    "desc": "EPS +42.0%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.1,
+   "epp_gap_pct": 67.8,
+   "adj_gap": 0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 67.8,
+   "adj_gap": 0.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -10.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 7.31,
+   "epp_gap_pct": 67.8,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.86,
+   "epp_gap_pct": 67.8,
+   "adj_gap": 0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.47,
+   "epp_gap_pct": 67.8,
+   "adj_gap": -0.0,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.1,
+   "epp_gap_pct": 67.8,
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.1,
+   "epp_gap_pct": 36.4,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.1,
+   "epp_gap_pct": 67.8,
+   "adj_gap": 0.36,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "DIS (retrospective, 2013-07-12) ✕ AVOID — Ratio B 2.10x (62.7% downside to Bear $25 / +29.9% upside to Bull $87) | Adj composite 2.94 vs market 2.85: gap +0.09 [FAIRLY VALUED] | +68% above the EPP floor $40 (13x FY13E $3.07) | Conservative 2-yr case: -10.5% total (-5.3%/yr) | At 21.8x FY13E the 15% hurdle price $89 sits above the BULL case; Media Networks revenue +5.6% and Parks and Resorts revenue +13.9% in Q2 FY13, forward revenues +9.6% (no Q3 FY13 revenue guide, Q2 FY13 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "DI46",
+   "published": "2012-11-23",
+   "filed": "accepted 2012-11-21 17:19 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2012 Form 10-K (accession 0001193125-12-479027)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312512479027/d405160d10k.htm",
+   "supports": "the FY2012 history vintage: 2008-2012; the business sentences"
+  },
+  {
+   "id": "DI45",
+   "published": "2012-11-09",
+   "filed": "accepted 2012-11-08 16:19 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2012 results (8-K) (accession 0001193125-12-460480)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312512460480/d434658d8k.htm",
+   "supports": "the Q4 fiscal 2012 print and the fiscal 2012 figures"
+  },
+  {
+   "id": "DI40",
+   "published": "2011-11-25",
+   "filed": "accepted 2011-11-23 17:05 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2011 Form 10-K (accession 0001193125-11-321340)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312511321340/d232174d10k.htm",
+   "supports": "the FY2011 history vintage: 2007-2011; the business sentences"
+  },
+  {
+   "id": "DI39",
+   "published": "2011-11-11",
+   "filed": "accepted 2011-11-10 16:28 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2011 results (8-K) (accession 0001193125-11-307001)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312511307001/d253675d8k.htm",
+   "supports": "the Q4 fiscal 2011 print and the fiscal 2011 figures"
+  },
+  {
+   "id": "DI34",
+   "published": "2010-11-26",
+   "filed": "accepted 2010-11-24 17:14 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2010 Form 10-K (accession 0001193125-10-268910)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312510268910/d10k.htm",
+   "supports": "the FY2010 history vintage: 2006-2010; the business sentences"
+  },
+  {
+   "id": "DI33",
+   "published": "2010-11-15",
+   "filed": "accepted 2010-11-12 16:44 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2010 results (8-K) (accession 0001193125-10-258967)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312510258967/d8k.htm",
+   "supports": "the Q4 fiscal 2010 print and the fiscal 2010 figures"
+  },
+  {
+   "id": "DI26",
+   "published": "2009-12-02",
+   "filed": "accepted 2009-12-02 14:36 ET, before the close",
+   "title": "The Walt Disney Company, FY2009 Form 10-K (accession 0001193125-09-245848)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312509245848/d10k.htm",
+   "supports": "the FY2009 history vintage: 2005-2009; the business sentences"
+  },
+  {
+   "id": "DI25",
+   "published": "2009-11-13",
+   "filed": "accepted 2009-11-12 16:14 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2009 results (8-K) (accession 0001193125-09-232806)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312509232806/d8k.htm",
+   "supports": "the Q4 fiscal 2009 print and the fiscal 2009 figures; 2008 EPS excluding certain items as restated"
+  },
+  {
+   "id": "DI19",
+   "published": "2008-11-21",
+   "filed": "accepted 2008-11-20 17:22 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2008 Form 10-K (accession 0001193125-08-240242)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312508240242/d10k.htm",
+   "supports": "the FY2008 history vintage: 2004-2008; the business sentences"
+  },
+  {
+   "id": "DI18",
+   "published": "2008-11-07",
+   "filed": "accepted 2008-11-06 16:10 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2008 results (8-K) (accession 0001193125-08-227930)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312508227930/d8k.htm",
+   "supports": "the Q4 fiscal 2008 print and the fiscal 2008 figures"
+  },
+  {
+   "id": "DI13",
+   "published": "2007-11-23",
+   "filed": "accepted 2007-11-21 16:54 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2007 Form 10-K (accession 0001193125-07-252227)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312507252227/d10k.htm",
+   "supports": "the FY2007 history vintage: 2003-2007; rule T's 2006 and 2007 changes; the business sentences; the $0.31 dividend"
+  },
+  {
+   "id": "DI12",
+   "published": "2007-11-09",
+   "filed": "accepted 2007-11-08 16:09 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2007 results (8-K) (accession 0001193125-07-240323)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312507240323/d8k.htm",
+   "supports": "the Q4 fiscal 2007 print; 2006 and 2007 EPS excluding certain items"
+  },
+  {
+   "id": "DI9",
+   "published": "2006-11-24",
+   "filed": "accepted 2006-11-22 17:14 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2006 Form 10-K (accession 0001193125-06-241109)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312506241109/d10k.htm",
+   "supports": "2002 revenue and EPS, 2004 diluted shares; rule T's 2005 changes"
+  },
+  {
+   "id": "DI8",
+   "published": "2005-12-07",
+   "filed": "accepted 2005-12-07 12:49 ET, before the close",
+   "title": "The Walt Disney Company, FY2005 Form 10-K (accession 0000950148-05-000128)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000095014805000128/v14978e10vk.htm",
+   "supports": "2001 revenue and EPS, 2003 diluted shares; the fiscal calendar; rule T's 2004 changes"
+  },
+  {
+   "id": "DI47",
+   "published": "2013-02-06",
+   "filed": "accepted 2013-02-05 16:20 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q1 fiscal 2013 results (8-K) (accession 0001001039-13-000017)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103913000017/fy2013_q1x8kxcover.htm",
+   "supports": "the Q1 fiscal 2013 print"
+  },
+  {
+   "id": "DI49",
+   "published": "2013-05-08",
+   "filed": "accepted 2013-05-07 16:17 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q2 fiscal 2013 results (8-K) (accession 0001001039-13-000079)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103913000079/fy2013_q2x8kxcover.htm",
+   "supports": "the Q2 fiscal 2013 print"
+  },
+  {
+   "id": "DI48",
+   "published": "2013-02-06",
+   "filed": "accepted 2013-02-05 17:03 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q1 fiscal 2013 Form 10-Q (accession 0001001039-13-000019)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103913000019/fy2013_q1x10qxdoc.htm",
+   "supports": "the $0.75 dividend for fiscal 2012"
+  },
+  {
+   "id": "DI10",
+   "published": "2007-06-14",
+   "filed": "accepted 2007-06-13 16:01 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, completion of the ABC Radio merger (8-K) (accession 0001001039-07-000155)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103907000155/form8kjune13.htm",
+   "supports": "the distribution of the ABC Radio business"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-07-12",
+   "title": "Yahoo Finance daily prices, The Walt Disney Company common stock (NYSE: DIS) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DIS/history",
+   "supports": "close $66.98 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

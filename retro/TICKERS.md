@@ -6234,6 +6234,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   corporate costs; rule T over fiscal 1998-2007. The 8-K of 2009-02-03 (Interactive Media) is a vintage that changes segments only. The dividend is declared once a year and enters from the 10-Q. DURABLE;
   no theme in scope; seven later names join the anachronism list. CHEAP and BUY on all 105 dates: no encoding moves a class, a five-year window moves 16, a three-year one 52. Any DIS profile or
   report in the repository is a 2026 analysis, never an input (retro/README.md, "DIS").
+  DIS 2010-2013 (2010-01-08 to 2013-12-31, 209 dates, none refused; `gen_dis_2010.py`, `sens_dis_2010.py`): EPS without items 2010 $2.07, 2011 $2.54, 2012 $3.07, 2013 $3.39. Still no guide in numbers; the Lucasfilm
+  papers give dilution in words only. The Q4 FY10 8-K came a day after the release and counts from 2010-11-15; Q4 FY10 (-1.3%) has one week fewer and stays as published. The recast 8-K of 2010-02-18 moves nothing.
+  Net debt is computed from the balance sheet from Q2 FY13. CLOUD is out of scope (the 10-Ks do not use the word); nine later names join the anachronism list. CHEAP 132, FAIR 42, RICH 35: a five-year window moves
+  163, fiscal 2001 11 to 14. The 48 models from 2009-02-05 had a wrong sentence on repurchases, corrected in text only. Outcomes, SERIES.md and FINDINGS.md are hindsight.
 <!-- DIS notes end -->
 <!-- AIG notes start -->
   AIG (in progress)
