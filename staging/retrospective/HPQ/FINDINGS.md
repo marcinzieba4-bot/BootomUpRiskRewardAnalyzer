@@ -178,3 +178,113 @@ What the tables suggest (to test on other tickers and periods, never rules for t
 - **Landings** are BASE on 121 dates, BEAR on 70 and BULL on 18.
 
 The sample is one company over 48 months with overlapping windows, one tax reform and one pandemic: about two or three independent observations, not 209.
+
+## HPQ 2022-2026 (HINDSIGHT — hypotheses, never inputs)
+
+Computed on 2026-12-25 from `outcome.json`, after all 259 models were built, validated (point-in-time run, controls, leak, forward-reference and self-text scans) and firewalled at 35 cutoffs, and after the
+README part was committed. Prices run to the close of 2026-12-24, so windows are still open: one year is closed to 2025-12-19 (207 dates), two years to 2024-12-20 (155) and three years to 2023-12-22 (103). Each row says how many of its
+dates each column holds. Tables: `python3 retro/generators/hpq/findings_tables_2226.py`. Excess is against SPY, in points.
+
+| dates | n (1y / 2y / 3y closed) | median 1y total return | median 1y excess | median 2y excess | median 2y total return | 2y beat SPY | cleared 2y hurdle | median to avg price m12-m24 | median 3y total return | median 3y excess | call_check hit | landings |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| all | 259 (207 / 155 / 103) | -0.4 | -14.9 | -42.1 | -8.8 | 0 | 13 | -9.3 | -8.4 | -72.2 | 97 | BEAR 19, BASE 126, BULL 10 |
+| CHEAP | 61 (45 / 45 / 45) | -8.9 | -12.6 | -27.0 | +3.9 | 0 | 9 | -14.7 | -9.5 | -64.1 | 9 | BEAR 19, BASE 26 |
+| FAIR | 38 (29 / 18 / 15) | +21.6 | -2.0 | -49.5 | +5.2 | 0 | 0 | +5.2 | +17.5 | -54.5 | 0 | BASE 18 |
+| RICH | 160 (133 / 92 / 43) | +3.0 | -18.1 | -51.1 | -11.9 | 0 | 4 | -9.8 | -12.5 | -90.0 | 88 | BASE 82, BULL 10 |
+| tier BUY | 48 (46 / 46 / 46) | -10.6 | -12.9 | -27.5 | +3.8 | 0 | 9 | -14.9 | -9.6 | -64.2 | 9 | BEAR 19, BASE 27 |
+| tier ACCUMULATE | 24 (9 / 6 / 6) | +42.1 | +4.3 | -46.5 | +13.7 | 0 | 0 | +13.1 | +33.1 | -51.5 | 0 | BASE 6 |
+| tier WATCHLIST | 46 (38 / 30 / 27) | +17.4 | -9.1 | -51.0 | +1.7 | 0 | 3 | +7.7 | -2.3 | -82.7 | 16 | BASE 26, BULL 4 |
+| tier AVOID | 141 (114 / 73 / 24) | -2.2 | -22.4 | -52.4 | -13.9 | 0 | 1 | -18.3 | -16.1 | -91.5 | 72 | BASE 67, BULL 6 |
+| 2022 | 52 (52 / 52 / 52) | -5.3 | -12.1 | -26.0 | +8.4 | 0 | 13 | -11.1 | -7.6 | -66.6 | 11 | BEAR 19, BASE 28, BULL 5 |
+| 2023 | 52 (52 / 52 / 51) | +14.8 | -11.6 | -46.4 | -1.9 | 0 | 0 | +10.3 | -10.1 | -82.8 | 38 | BASE 48, BULL 4 |
+| 2024 | 52 (52 / 51 / 0) | -18.9 | -35.4 | -60.3 | -20.2 | 0 | 0 | -29.9 | - | - | 48 | BASE 50, BULL 1 |
+| 2025 | 52 (51 / 0 / 0) | +3.9 | -18.1 | - | - | 0 | 0 | - | - | - | 0 | - |
+| 2026 | 51 (0 / 0 / 0) | - | - | - | - | 0 | 0 | - | - | - | 0 | - |
+| CHEAP in 2022 | 45 (45 / 45 / 45) | -8.9 | -12.6 | -27.0 | +3.9 | 0 | 9 | -14.7 | -9.5 | -64.1 | 9 | BEAR 19, BASE 26 |
+| CHEAP from 2026 | 16 (0 / 0 / 0) | - | - | - | - | 0 | 0 | - | - | - | 0 | - |
+| RICH on the fiscal 2023 guide (2022-11-25 to 2023-05-26) | 27 (27 / 27 / 27) | +6.3 | -21.1 | -34.8 | +16.2 | 0 | 4 | +14.8 | -19.6 | -94.9 | 23 | BASE 18, BULL 9 |
+| Q2 and Q3 FY24 prints (2024-05-31 to 11-22) | 26 (26 / 26 / 0) | -23.8 | -40.3 | -49.0 | -13.4 | 0 | 0 | -33.8 | - | - | 26 | BASE 25, BULL 1 |
+| price up to 25% above the floor | 51 (31 / 26 / 26) | +0.8 | -13.3 | -21.2 | +24.2 | 0 | 9 | +9.4 | +10.1 | -68.8 | 9 | BEAR 1, BASE 25 |
+| price over 60% above the floor | 75 (57 / 52 / 24) | -2.9 | -26.2 | -42.0 | -5.8 | 0 | 2 | -29.2 | -20.2 | -97.8 | 50 | BASE 44, BULL 8 |
+| on the non-GAAP ranges: CHEAP | 175 (140 / 112 / 96) | +3.8 | -12.8 | -37.8 | -2.7 | 0 | 13 | -0.8 | -8.4 | -70.5 | 54 | BEAR 19, BASE 84, BULL 9 |
+| on the non-GAAP ranges: FAIR | 49 (34 / 16 / 6) | +5.7 | -13.7 | -59.6 | -15.6 | 0 | 0 | -19.1 | -1.8 | -78.3 | 16 | BASE 15, BULL 1 |
+| on the non-GAAP ranges: RICH | 35 (33 / 27 / 1) | -26.0 | -40.8 | -48.3 | -13.2 | 0 | 0 | -33.7 | -11.1 | -94.9 | 27 | BASE 27 |
+
+2y total return, lowest and highest: 2024-03-22 -31.5% 2022-10-14 +55.6%
+dates that beat SPY over two years: 0 | cleared the hurdle: 13 2022-09-01 to 2022-12-23
+
+What the tables suggest (to test on other tickers and periods, never rules for this archive):
+
+- **No scored date beat SPY over two years.** 0 of 155, a median 42 points behind on a median total return of -9%. Every class did badly, so a RICH label could hardly be wrong and a CHEAP one could hardly be right.
+- **RICH held, partly for that reason.** 88 of 92 scored RICH dates missed both the hurdle and SPY. RICH dates also lost more than CHEAP ones over two years (median -12% against +4%), so the order was right as well.
+- **CHEAP failed in 2022.** 9 of 45 dates cleared the hurdle, all from September to November 2022, and none beat SPY. The class rested on GAAP guides of $3.51-3.97; the next range was $2.42. Peak-demand guides made the share look cheap, as in 2021.
+- **The cut in the guide came with the better entries.** The 27 RICH dates on the first fiscal 2023 range returned a median +16% over two years, more than the 45 CHEAP dates before them. Still 35 points behind SPY.
+- **The clearest warning was mid-2024.** At 12-14x, the 78th to 92nd percentile, all 26 dates lost to SPY by a median 49 points, with a median total return of -13%.
+- **A price near the floor marked the better entries again.** Up to 25% above the floor: a median +24% over two years on 26 scored dates. More than 60% above it: -6% on 52. Neither group beat SPY.
+- **GAAP or non-GAAP: the outcomes lean to GAAP here.** On the company's non-GAAP ranges 112 scored dates would be CHEAP; 13 cleared the hurdle and none beat SPY. That is one period in which everything lagged, not evidence for the basis.
+- **CHEAP came back in January 2026, too late to score.** The 16 dates from 2026-01-23 to 05-15 have closed six-month windows only: a median +65%, all ahead of SPY. The two-year windows close in 2028.
+- **Landings** on the scored dates are BASE on 126, BEAR on 19 and BULL on 10.
+
+The sample is one company with overlapping windows, one inventory correction after the pandemic and a strong index: about two independent observations, not 155.
+
+## HPQ across 2008-2026 (HINDSIGHT — hypotheses, never inputs)
+
+990 weekly dates, 2008-01-04 to 2026-12-18, none refused. 886 have a closed two-year window (to 2024-12-20) and 834 a three-year one. Numbers and tables: `python3 retro/tools/all_years_summary.py HPQ` (`--check` proves the tables below).
+A call is right as `retro_tool.py` scores it: CHEAP clears 15% a year or beats SPY, RICH does neither, FAIR lands within 15 points of SPY. "The same call on every date" is what the label would score without any selection.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 657 | 297 (45%) | 41% | +12.6% | -11.8 | 41% |
+| FAIR | 98 | 24 (24%) | 21% | +9.3% | -18.5 | 33% |
+| RICH | 131 | 95 (73%) | 59% | -4.2% | -38.8 | 24% |
+| All | 886 | 416 (47%) |  | +9.4% | -18.8 | 38% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 30.46-49.13 | 52/0/0 | +10.1% | +16.2 | 2 | 35 of 52 |
+| 2009 | 26.98-52.87 | 53/0/0 | -5.4% | -48.4 | 9 | 9 of 53 |
+| 2010 | 38.00-53.90 | 52/0/0 | -53.6% | -81.8 | 0 | 0 of 52 |
+| 2011 | 22.32-48.67 | 52/0/0 | -27.5% | -59.1 | 0 | 0 of 52 |
+| 2012 | 11.94-29.59 | 52/0/0 | +76.9% | +26.8 | 40 | 40 of 52 |
+| 2013 | 15.14-28.19 | 53/0/0 | +31.1% | +7.3 | 26 | 38 of 53 |
+| 2014 | 27.70-40.70 | 24/20/7 | -10.5% | -23.2 | 0 | 10 of 51 |
+| 2015 | 11.51-40.67 | 17/4/32 | +35.4% | +15.9 | 30 | 9 of 53 |
+| 2016 | 9.42-15.87 | 52/0/0 | +80.2% | +45.8 | 52 | 52 of 52 |
+| 2017 | 14.73-22.02 | 24/28/0 | +11.7% | -12.4 | 8 | 21 of 52 |
+| 2018 | 19.65-25.83 | 52/0/0 | -17.4% | -36.5 | 0 | 0 of 52 |
+| 2019 | 16.24-23.74 | 52/0/0 | +64.0% | +11.7 | 44 | 44 of 52 |
+| 2020 | 13.95-24.59 | 32/21/0 | +81.9% | +45.3 | 48 | 35 of 53 |
+| 2021 | 24.34-37.67 | 45/7/0 | +2.9% | +0.2 | 0 | 26 of 52 |
+| 2022 | 24.92-39.89 | 45/1/6 | +8.4% | -26.0 | 13 | 11 of 52 |
+| 2023 | 25.70-32.79 | 0/14/38 | -1.9% | -46.4 | 0 | 38 of 52 |
+| 2024 | 27.81-38.13 | 0/3/48 | -20.2% | -60.3 | 0 | 48 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 584 | +8.6% | -17.6 | 38% |
+| tier ACCUMULATE | 129 | +32.1% | +10.9 | 56% |
+| tier WATCHLIST | 77 | -0.3% | -23.6 | 27% |
+| tier AVOID | 96 | -9.9% | -43.8 | 17% |
+| price below the EPP floor | 350 | +20.2% | -13.7 | 45% |
+| price above the EPP floor | 536 | +4.9% | -20.1 | 33% |
+| CHEAP on the highest EPS of the history | 188 | -12.9% | -40.6 | 28% |
+| CHEAP on a lower EPS | 469 | +28.1% | -5.2 | 46% |
+| label holds in every robustness variant | 519 | +9.8% | -17.8 | 41% |
+| label changes in some variant | 367 | +9.1% | -19.1 | 33% |
+
+What the whole series suggests:
+
+- **The model as a whole did not beat a coin on HPQ.** 416 of 886 calls were right (47%). CHEAP was right on 45% of its dates, against 41% for calling every date CHEAP: a small edge, on a label that covers three quarters of the dates.
+- **RICH and AVOID carried the information.** RICH was right on 73% of 131 dates, against 59% for calling every date RICH; AVOID dates trailed SPY by a median 44 points and 17% beat it. Both are a story of periods: all 32 RICH dates of 2015 were wrong,
+  before the separation, and all 86 of 2023 and 2024 were right.
+- **CHEAP on a record EPS was the trap.** Where the EPS in use was the highest of the history (188 dates, all in 2008-2011 and 2021) the median two-year return was -13% and 28% beat SPY. On a lower EPS (469 dates) it was +28% and 46%.
+  This is the most useful split of the series, and the one to test on other cyclical hardware makers.
+- **ACCUMULATE did better than BUY:** a median +32% over two years on 129 dates, against +9% on 584. 77 of the 129 fall in 2017 and 2020, so this may be the period rather than the tier.
+- **The plain signals ranked better than the built ones.** Within the year, a lower entry price went with a higher two-year return in 14 of 17 years, a lower P/E percentile and Ratio B in 13. The proxy composite pointed the wrong way in 10 of 17: the better
+  the quarterly signals looked, the lower the return that followed. Over all dates the entry price ranks at -0.75, but that compares prices from before and after the separation.
+- **A price under the panic floor** returned a median +20% against +5% above it, but failed for whole years (2009-2011 and 2018: 153 dates, none beat SPY).
+- **The results come in blocks of years.** 2009-2011, 2014, 2018 and 2022-2024 have not one date ahead of SPY; on every date of 2016 and 2020 HPQ was ahead.
+- **Robust labels were right more often** (53% against 39%), with almost the same median return.
+
+Limits: one company, chosen because it was once among the largest holdings of the index; overlapping windows; two companies in the price until November 2015 and a P/E window that mixes both bases until October 2025; returns across the separation
+read as if the distributed shares had been turned into HPQ on the day; and an index that rose strongly in most windows. About eight to ten independent two-year observations, not 886.

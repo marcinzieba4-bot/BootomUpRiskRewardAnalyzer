@@ -1,0 +1,30 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "HPQ",
+ "as_of": "2026-06-18",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (HPQ, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-12-18",
+   "price": 29.85,
+   "dividends": 0.61,
+   "total_return_pct": 29.6,
+   "benchmark_total_return_pct": -2.0,
+   "excess_pct": 31.6,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-09-11",
+   "price": 35.48
+  },
+  "low": {
+   "date": "2026-07-02",
+   "price": 21.93
+  },
+  "max_drawdown_pct": -22.9,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}
