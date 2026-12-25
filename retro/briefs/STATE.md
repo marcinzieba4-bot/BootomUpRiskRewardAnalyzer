@@ -27,7 +27,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | CVS | 2010-2013 | session_01XUZFMjB7s3FvMay9NnJUfy | 12-25 13:21 | merged: 209 dates, CHEAP 190, RICH 14, FAIR 5 (five-year window 96 classes, growth at same-store sales 70, reported EPS for 2001-2006 24, adjusted EPS 9) |
 | GE | 2010-2013 | session_01XUZFMhiddTLqgnifEnM8QC | 12-25 13:21 | merged: 209 dates, RICH 166, CHEAP 36, FAIR 7 (FY2009's 42% EPS fall as BEAR 56 classes, five/three-year window 42/43, BASE flat 28, last four quarters 24) |
 | AIG | 2010-2013 | session_01XUZFMj7ZnXmkQhjQ1uLXoP | 12-25 13:31 | merged: 209 dates, CHEAP 163, RICH 46 (FY2007's 22.75 anchors 163 dates until the FY2012 10-K brings 4.44; the company's normalized 2010 EPS would move 41 classes, operating EPS 52, a flat share count 36) |
-| USB | 2014-2017 | session_01XUZFMi8YoGTcK7LCjNEzjx | 12-25 13:37 | running |
+| USB | 2014-2017 | session_01XUZFMi8YoGTcK7LCjNEzjx | 12-25 13:37 | merged: 208 dates, RICH 208, all AVOID (no encoding choice moves more than 3 classes); the 2013 investor-day slide (6-8% growth, a picture) is missing from the words of the models of 2013-09-13 to 2016-09-09: text only, left as is |
 | MDT | 2014-2017 | session_01XUZFMjg4AEwtYAusS148L5 | 12-25 13:41 | running |
 | FNMA | 2014-2017 | session_01XUZFMitG6jxHEXQrhKwrpa | 12-25 13:42 | running |
 | CVS | 2014-2017 | session_01XUZFMjdUd7UfxzQfRmvQG1 | 12-25 13:46 | running |
