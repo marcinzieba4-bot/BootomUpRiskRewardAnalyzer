@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "CVS",
+ "as_of": "2019-07-26",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (CVS, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2020-01-24",
+   "price": 71.43,
+   "dividends": 1.0,
+   "total_return_pct": 30.4,
+   "benchmark_total_return_pct": 9.8,
+   "excess_pct": 20.6,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2020-07-24",
+   "price": 63.34,
+   "dividends": 2.0,
+   "total_return_pct": 17.6,
+   "benchmark_total_return_pct": 8.1,
+   "excess_pct": 9.5,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2021-07-26",
+   "price": 82.87,
+   "dividends": 4.0,
+   "total_return_pct": 56.4,
+   "benchmark_total_return_pct": 49.8,
+   "excess_pct": 6.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2022-07-26",
+   "price": 95.31,
+   "dividends": 6.15,
+   "total_return_pct": 82.7,
+   "benchmark_total_return_pct": 35.2,
+   "excess_pct": 47.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2021-05-21",
+   "price": 89.81
+  },
+  "low": {
+   "date": "2020-03-16",
+   "price": 52.3
+  },
+  "max_drawdown_pct": -31.7,
+  "return_to_avg_price_m12_m24_pct": 29.0
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}
