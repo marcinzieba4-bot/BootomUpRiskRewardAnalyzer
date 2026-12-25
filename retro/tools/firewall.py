@@ -1851,7 +1851,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                     margin_note="PLANTED", diluted_shares_m=1.0, cash_b=99.0, next_print="PLANTED", cash_return_text="PLANTED",
                     period_end="PLANTED", growth_note="PLANTED", growth_quote="PLANTED", rows=["PLANTED"], quotes=["PLANTED"],
                     raw=dict(rev_k=2, rev_prior_k=99, cogs_k=1, cogs_prior_k=98, pretax_k=[-9, 98], interest_k=[0, 0], intrusion_k=[0, 0], impairment_k=[0, 0],
-                             op_k=-9, op_prior_k=98, inv_m=99, inv_prior_m=1, diluted_shares_m=1), dividend_q=99.0, eps_reported=[0.01, 9.99],
+                             op_k=-9, op_prior_k=98, inv_m=99, inv_prior_m=1, diluted_shares_m=1, gross_margin_published=[1.0, 99.0]), dividend_q=99.0, eps_reported=[0.01, 9.99],
                     extra_sources=["PLANTED"]),
          # </TJX plant>
          # <ALL plant>
@@ -11241,7 +11241,7 @@ try:
         rep_y = {int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
         fya = {"fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
                "op_margin": -50.0, "op_margin_note": "PLANTED", "gross_margin": 1.0, "sales_growth": -60.0, "comps_pct": -60.0, "stores": "PLANTED",
-               "tax_rate": 0.99, "tax_note": "PLANTED", "net_interest_b": 99.0}
+               "tax_rate": 0.99, "tax_note": "PLANTED", "net_interest_b": 99.0, "comps_scope": "PLANTED"}   # comps_scope: TJX 2022-2026
         last["fy_actual"] = {"fy": 2099, **fya}
         for y in (max(rep_y) + 1, max(rep_y) + 2):
             q4 = copy.deepcopy(last)
@@ -11252,7 +11252,7 @@ try:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.1, 0.2],
                                 "rev_guide": [-40, -30], "q_eps_guide": {"quarter": last["quarter"], "range": [0.01, 0.02]}, **GUIDE_PLANT})
         v.update(business_line="PLANTED", normalization="PLANTED", margin_signal_name="PLANTED", pe_window_start="2099-01-01", prev_fy_op_margin=-50.0,
-                 prev_fy_op_margin_note="PLANTED", prev_fy_gross_margin=1.0, prev_fy_sales_growth=-60.0, prev_fy_comps=-60.0, prev_fy_stores="PLANTED",
+                 prev_fy_op_margin_note="PLANTED", prev_fy_gross_margin=1.0, prev_fy_sales_growth=-60.0, prev_fy_comps=-60.0, prev_fy_comps_scope="PLANTED", prev_fy_stores="PLANTED",
                  tax_rate=0.99, tax_note="PLANTED", net_interest_b=99.0, net_interest_note="PLANTED", fcf_b=99.0, fcf_note="PLANTED", fcf_label="PLANTED",
                  dividend_annual=99.0, dividend_note="PLANTED", cash_return_text="PLANTED", capital_quote="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", exchange="PLANTED", revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]},
