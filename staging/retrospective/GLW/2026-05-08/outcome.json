@@ -1,0 +1,30 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "GLW",
+ "as_of": "2026-05-08",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (GLW, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-11-06",
+   "price": 106.13,
+   "dividends": 0.56,
+   "total_return_pct": -42.9,
+   "benchmark_total_return_pct": 0.2,
+   "excess_pct": -43.1,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-06-29",
+   "price": 255.69
+  },
+  "low": {
+   "date": "2026-11-20",
+   "price": 94.38
+  },
+  "max_drawdown_pct": -63.1,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}
