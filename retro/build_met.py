@@ -22,7 +22,9 @@ was built or scored):
   - a guide of net income per share in numbers is the current year's EPS (its midpoint, as published); a guided loss has no P/E and
     drops any earlier range, so the last full year's EPS stands (the rollover rule), as it does with no guide;
   - no filing guides total revenues or a margin: the latest quarter's total revenue growth stands in for the forward rate (the UNP rule);
-  - dividend: the latest declared annual amount, each from the first filing that states it ('dividends');
+  - FY2009 (a loss) and FY2012 (distorted by a goodwill impairment) are out of the history, each from its Q4 release ('excluded_note',
+    'eps_excluded'): the last usable year's EPS stands, and the year's own days leave the P/E window ("MET 2010-2013");
+  - dividend: the latest declared annual amount, from 2013 four times the quarterly one, each from the first filing that states it;
   - buybacks, the split-off, the 2008 offering and the 2009 capital statements are text ('capital', the latest public).
 
 The builder refuses events, listings, company names, distributions, splits and every live theme without a reading until an encoding is
@@ -32,6 +34,7 @@ Friday (filed after Thursday's close) dates its own week and meets that day's cl
 Usage
   python3 retro/build_met.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_met.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_met.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MET/<AS_OF>
 """
 import argparse
