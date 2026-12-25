@@ -2203,5 +2203,5 @@
    }
   }
  },
- "price_basis": "Yahoo's GD series is on the share basis after the 2-for-1 split of 2006-03-27, its last by 2009-12-31, so on every date built the close is the price as traded; the per-share figures printed before it are halved. The quarterly high and low prices of the 10-Ks for 1996-1999 and 2001-2008 (144 comparisons) agree with it within 1.0%"
+ "price_basis": "Yahoo's GD series is on the share basis after the 2-for-1 split of 2006-03-27, its last by 2009-12-31, so on every date built the close is the price as traded; the per-share figures printed before it are halved. The quarterly high and low prices of the 10-Ks for 1996-2008 (160 comparisons) agree with it within 1.0%"
 }

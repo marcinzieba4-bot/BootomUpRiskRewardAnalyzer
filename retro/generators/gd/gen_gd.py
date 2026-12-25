@@ -218,6 +218,17 @@ for sid, last in (("GD5", 2002), ("GD6", 2003), ("GD7", 2004), ("GD8", 2005), ("
     hi, lo = row(sid, "High", 8, r"^Market price range", -1), row(sid, "Low", 8, r"^Market price range", -1)
     for i in range(8):
         compare(last - i // 4, 4 - i % 4, hi[i], lo[i], f_(sid), sid)
+load("GD4")
+i, y, seen = max(i for i, l in enumerate(ROWS["GD4"]) if "QUARTERLY DATA" in l), None, 0
+for l in ROWS["GD4"][i:i + 20]:         # this table has one quarter to a row
+    y = int(l) if re.fullmatch(r"\s*20\d\d\s*", l) else y
+    m = re.match(r"([1-4])(?:st|nd|rd|th) Quarter \|", l)
+    if m:
+        c = l.split(" | ")
+        compare(y, int(m[1]), num(c[-3]), num(c[-2]), 2, "GD4")
+        need("GD4", l)
+        seen += 1
+assert seen == 8, ("GD4", seen)
 print(f"price check: {checked} figures, largest difference {worst[0] * 100:.2f}% ({worst[1]})")
 
 # ── the 10-Ks' five-year tables ──
@@ -564,7 +575,7 @@ facts = {
     "ticker": "GD", "sources": SOURCES, "history_vintages": vintages, "prints": prints, "guides": guides, "group_guides": group_guides, "dividends": dividends,
     "events": [], "company_names": [], "splits": [], "rule_t": RT,
     "price_basis": f"Yahoo's GD series is on the share basis after the 2-for-1 split of 2006-03-27, its last by 2009-12-31, so on every date built the close is the price as traded; the per-share figures printed "
-                   f"before it are halved. The quarterly high and low prices of the 10-Ks for 1996-1999 and 2001-2008 ({checked} comparisons) agree with it within {math.ceil(worst[0] * 1000) / 10:.1f}%"}
+                   f"before it are halved. The quarterly high and low prices of the 10-Ks for 1996-2008 ({checked} comparisons) agree with it within {math.ceil(worst[0] * 1000) / 10:.1f}%"}
 new = json.dumps(facts, ensure_ascii=False, indent=1) + "\n"
 if "--check" in sys.argv:
     same = open(OUT, encoding="utf-8").read() == new
