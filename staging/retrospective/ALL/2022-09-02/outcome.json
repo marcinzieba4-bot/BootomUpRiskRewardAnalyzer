@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "ALL",
+ "as_of": "2022-09-02",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (ALL, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2023-03-02",
+   "price": 126.28,
+   "dividends": 1.74,
+   "total_return_pct": 5.4,
+   "benchmark_total_return_pct": 2.3,
+   "excess_pct": 3.1,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2023-09-01",
+   "price": 110.56,
+   "dividends": 3.52,
+   "total_return_pct": -6.1,
+   "benchmark_total_return_pct": 16.7,
+   "excess_pct": -22.8,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2024-08-30",
+   "price": 188.94,
+   "dividends": 7.17,
+   "total_return_pct": 61.4,
+   "benchmark_total_return_pct": 47.1,
+   "excess_pct": 14.3,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2025-09-02",
+   "price": 203.34,
+   "dividends": 11.09,
+   "total_return_pct": 76.5,
+   "benchmark_total_return_pct": 68.5,
+   "excess_pct": 8.0,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-08-30",
+   "price": 188.94
+  },
+  "low": {
+   "date": "2023-07-14",
+   "price": 101.18
+  },
+  "max_drawdown_pct": -28.4,
+  "return_to_avg_price_m12_m24_pct": 25.3
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}
