@@ -28,10 +28,11 @@ model was built or scored):
     2008 release);
   - dividend: the latest declared quarterly rate, each from the first filing that states it ('dividends').
 The kind is DURABLE: the 10-Ks tie results to the economy but do not call the business cyclical (the JPM, USB and SCHW reading). No
-disruption theme in taxonomy_eras.json is live for a bank holding company in 2008-2013: from its live date (2012-10-30) CLOUD is read on
-the 10-K in force ('cloud_note', the C encoding). The builder refuses events and any newly live theme until a reading is decided, and it
+disruption theme in taxonomy_eras.json is live for a bank holding company in 2008-2017: from its live date (2012-10-30) CLOUD is read on
+the 10-K in force ('cloud_note', the C encoding), as ECOMMERCE, STREAMING and ENERGY_TRANSITION are from 2015 ('theme_text', the
+WFC encoding). The builder refuses events and any newly live theme until a reading is decided, and it
 refuses guides, listings, company names, splits and distributions until their encodings are. Long-term growth expectations with no year
-attached ('outlook_words': the investor conference of 2010-09-15) are quoted from their date and set no input.
+attached ('outlook_words': the investor conference of 2010-09-15, the investor day of 2016-09-15) are quoted from their date and set no input.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. U.S. Bancorp released before the open, so a print's date is its release day and the weekly date is
@@ -43,6 +44,7 @@ Usage
   python3 retro/build_usb.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_usb.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_usb.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_usb.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/USB/<AS_OF> [...]
 """
 import argparse
@@ -285,6 +287,11 @@ def build(as_of, facts, raw, spx, engine, out):
                              f"bank, and {h['cloud_note']}")
         old_scope = "(OFFSHORE is scoped to IT services)"
         assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
+        # (USB 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, read on the 10-K in force ('theme_text', the WFC
+        # encoding), all out of scope, so the watch list stays empty
+        for k, t in h.get("theme_text", {}).items():
+            if k in live:
+                readings[k] = f"{k}, live from {themes[k]['live_from']}, is scoped to '{themes[k]['scope']}': {t}"
         why = why.replace(old_scope, "(" + "; ".join(readings[k] for k in sorted(live, key=lambda k: themes[k]["live_from"]) if k in readings) + ")")
     unread = [k for k in live if k not in readings]
     if unread:

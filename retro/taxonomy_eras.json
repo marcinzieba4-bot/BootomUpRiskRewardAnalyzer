@@ -9639,6 +9639,18 @@
     "note": "the Federal Reserve's annual capital plan review (USB 2010-2013); the date is the Federal Reserve's announcement of its first results, before its first use in U.S. Bancorp's dividend releases (8-K of 2012-03-14), so approx"
    },
    {
+    "term": "FHA DOJ settlement",
+    "first_seen": "2014-06-30",
+    "approx": true,
+    "note": "U.S. Bancorp's settlement with the Department of Justice over FHA mortgage loans (USB 2014-2017); the date is its announcement (8-K of 2014-06-30), before the name's first use in the filings read (the Q2 2014 release, 2014-07-16), so approx"
+   },
+   {
+    "term": "student loan market adjustment",
+    "first_seen": "2015-09-17",
+    "approx": true,
+    "note": "U.S. Bancorp's write-down of student loans returned to its portfolio (USB 2014-2017); the date is the first filing that announces it (slides of the 8-K of 2015-09-17), before the name's use in the Q3 2015 release (2015-10-15), so approx"
+   },
+   {
     "term": "ChemCycling",
     "first_seen": "2019-02-26",
     "approx": true,

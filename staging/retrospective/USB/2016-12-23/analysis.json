@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "USB",
+ "company": "U.S. Bancorp",
+ "as_of": "2016-12-23",
+ "price_date": "2016-12-23",
+ "price": 52.2,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with U.S. Bancorp's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'U.S. Bancorp is a multi-state financial services holding company headquartered in Minneapolis, Minnesota.' 'The commercial banking business is highly competitive.' 'Deterioration in business and economic conditions could adversely affect the financial services industry'; 'The Company’s business activities and earnings are affected by general business conditions in the United States and abroad' (FY2015 10-K, business description and risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word stands in it only as 'countercyclical', of a regulatory capital buffer (the JPM, WFC and SCHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2015 10-K and its annual report do not contain the word cloud; ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': its words on technology are of competition for banking products ('technology has lowered barriers to entry and made it possible for non-banks to offer products and services that traditionally were banking products', FY2015 10-K), not of physical retail, so it is out of scope; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': no FY2015 10-K words name streaming, so it is out of scope; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': its words are of loans to energy borrowers and of energy prices ('At December 31, 2015, approximately $3.2 billion of the commercial loans outstanding were to customers in energy-related businesses, compared with $3.1 billion at December 31, 2014. The decline in energy prices over the past year has resulted in deterioration of a portion of these loans', FY2015 10-K), not of reserves of its own; it names climate change as a risk of borrowers and of natural disasters ('or by regulation, such as regulation related to climate change'), so it is out of scope), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'U.S. Bancorp is a multi-state financial services holding company headquartered in Minneapolis, Minnesota.' 'The commercial banking business is highly competitive.' 'Deterioration in business and economic conditions could adversely affect the financial services industry'; 'The Company’s business activities and earnings are affected by general business conditions in the United States and abroad' (FY2015 10-K, business description and risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word stands in it only as 'countercyclical', of a regulatory capital buffer (the JPM, WFC and SCHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2015 10-K and its annual report do not contain the word cloud; ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': its words on technology are of competition for banking products ('technology has lowered barriers to entry and made it possible for non-banks to offer products and services that traditionally were banking products', FY2015 10-K), not of physical retail, so it is out of scope; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': no FY2015 10-K words name streaming, so it is out of scope; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': its words are of loans to energy borrowers and of energy prices ('At December 31, 2015, approximately $3.2 billion of the commercial loans outstanding were to customers in energy-related businesses, compared with $3.1 billion at December 31, 2014. The decline in energy prices over the past year has resulted in deterioration of a portion of these loans', FY2015 10-K), not of reserves of its own; it names climate change as a risk of borrowers and of natural disasters ('or by regulation, such as regulation related to climate change'), so it is out of scope), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; +38% to EPP floor; model-vs-market gap -0.90; conservative 2yr -12%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 37.92,
+  "epp_gap_pct": 37.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.016,
+  "adj_composite": 2.016,
+  "market_composite": 2.92,
+  "adj_gap": -0.9,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -12.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.15,
+    "pe": 10.8,
+    "price": 12.42,
+    "desc": "EPS -39.8%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.48,
+    "pe": 13.5,
+    "price": 46.98,
+    "desc": "EPS +5.0%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.48,
+    "pe": 14.6,
+    "price": 50.81,
+    "desc": "EPS +5.0%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.01,
+    "pe": 19.7,
+    "price": 157.8,
+    "desc": "EPS +59.3%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.35,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -1.13,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 281.43,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 10.1,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "USB (retrospective, 2016-12-23) ✕ AVOID — Ratio B infx (76.2% downside to Bear $12.42 / -2.7% upside to Bull $50.81) | Adj composite 2.02 vs market 2.92: gap -0.90 [OVERVALUED] | +38% above the EPP floor $37.92 (12x FY16E $3.16) | Conservative 2-yr case: -12.1% total (-6.1%/yr) | At 16.5x FY16E the 15% hurdle price $69.03 sits above the BULL case; revenue +4.8% YoY in Q3 2016, forward revenues +4.8% (Q3 2016 revenue growth (no Q4 2016 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "USB58",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-25 17:16 ET (after the close), so dated the next trading day",
+   "title": "U.S. Bancorp FY2015 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516478568/d69262dex13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2011-2015): the FY15 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB31",
+   "published": "2011-03-01",
+   "filed": "accepted 2011-02-28 17:14 ET (after the close), so dated the next trading day",
+   "title": "U.S. Bancorp FY2010 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000095012311019888/x59846exv13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2006-2010): the FY10 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB37",
+   "published": "2012-02-23",
+   "filed": "accepted 2012-02-23 15:31 ET (during market hours)",
+   "title": "U.S. Bancorp FY2011 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312512075125/d261300dex13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2007-2011): the FY11 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB43",
+   "published": "2013-02-22",
+   "filed": "accepted 2013-02-22 13:10 ET (during market hours)",
+   "title": "U.S. Bancorp FY2012 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312513071069/d445313dex13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2008-2012): the FY12 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB48",
+   "published": "2014-02-21",
+   "filed": "accepted 2014-02-21 14:41 ET (during market hours)",
+   "title": "U.S. Bancorp FY2013 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312514062530/d633758dex13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2009-2013): the FY13 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB53",
+   "published": "2015-02-27",
+   "filed": "accepted 2015-02-27 13:57 ET (during market hours)",
+   "title": "U.S. Bancorp FY2014 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312515068728/d826004dex13.htm",
+   "supports": "the selected financial data, the five-year summaries and nonperforming assets (2010-2014): the FY14 history vintage; general business description, competition and risk factors"
+  },
+  {
+   "id": "USB57",
+   "published": "2016-01-15",
+   "filed": "accepted 2016-01-15 06:50 ET (before the open)",
+   "title": "U.S. Bancorp Q4 2015 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516430404/d122322dex991.htm",
+   "supports": "Q4 2015 statement of income, loans, nonperforming assets, Tier 1 ratio and diluted EPS; FY2015 actuals"
+  },
+  {
+   "id": "USB59",
+   "published": "2016-04-20",
+   "filed": "accepted 2016-04-20 06:59 ET (before the open)",
+   "title": "U.S. Bancorp Q1 2016 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516547176/d183918dex991.htm",
+   "supports": "Q1 2016 statement of income, loans, nonperforming assets, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "USB60",
+   "published": "2016-07-15",
+   "filed": "accepted 2016-07-15 06:51 ET (before the open)",
+   "title": "U.S. Bancorp Q2 2016 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516648802/d216788dex991.htm",
+   "supports": "Q2 2016 statement of income, loans, nonperforming assets, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "USB62",
+   "published": "2016-10-19",
+   "filed": "accepted 2016-10-19 06:54 ET (before the open)",
+   "title": "U.S. Bancorp Q3 2016 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516741208/d87859dex991.htm",
+   "supports": "Q3 2016 statement of income, loans, nonperforming assets, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "USB61",
+   "published": "2016-09-15",
+   "filed": "accepted 2016-09-15 06:47 ET (before the open)",
+   "title": "U.S. Bancorp 8-K (Item 7.01): slides of the investor day of September 15, 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516710298/d234258dex991.htm",
+   "supports": "revised long-term growth expectations with no year attached, not a guide; the quarterly dividend raised to $0.28"
+  },
+  {
+   "id": "USB28",
+   "published": "2010-09-15",
+   "filed": "accepted 2010-09-15 08:43 ET (before the open)",
+   "title": "U.S. Bancorp 8-K (Item 7.01): slides of the investor conference of September 15, 2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000095012310086230/c60240exv99w1.htm",
+   "supports": "long-term growth expectations with no year attached; not a guide"
+  },
+  {
+   "id": "Y0",
+   "published": "2016-12-23",
+   "title": "Yahoo Finance daily prices, USB and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/USB/history",
+   "supports": "close $52.20 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2006-12-26"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
