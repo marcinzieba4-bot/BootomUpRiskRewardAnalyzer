@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  MET  ·  MetLife, Inc.  ·  $51.02  ·  RETROSPECTIVE as of 2015-01-09
+  Signal: ✕ AVOID   Ratio B: 6.44x   Adj gap: -0.77  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2015-01-09; latest print Q3 2014 (2014-10-30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Premiums                      $ 43.48  $43.48  $50.57    +0.00    +7.09
+    -0.8% in FY13
+  Policy fees                   $ 10.91  $10.91  $12.69    +0.00    +1.78
+    +10.5% in FY13
+  Net investment income         $ 25.66  $25.66  $29.84    +0.00    +4.18
+    +1.1% in FY13
+  Other revenues                $  2.22  $ 2.22  $ 2.58    +0.00    +0.36
+    +0.7% in FY13
+  Net investment gains (losses  $  0.19  $ 0.19  $ 0.22    +0.00    +0.03
+    negative in FY13 or the year before, no growth rate
+  Net derivative gains (losses  $ -3.74  $-3.74  $-4.35    +0.00    -0.61
+    negative in FY13 or the year before, no growth rate
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 78.72  $78.72  $91.55    +0.00   +12.83
+  FY2014E = FY13 $68.199B × (1 + 15.4%: the Q3 2014 revenue growth (no Q4 2014 guide), YoY, applied to the year (no FY14 revenue guide)); split pro rata to FY13 total revenues by line (FY13 growth)
+  Q3 2014 (2014-10-30): total revenues $18.846B +15.4% YoY (+3.2% QoQ); premiums, fees and other +7.6% (premiums alone +6.7%); investment income +7.6%;
+  benefits 80.0% of premiums and policy fees (-537.8bp); pre-tax margin 15.66% (+969.0bp); book value per share +16.9%; EPS $1.81 vs $0.84
+  Revenue: total revenues $18,846M vs $16,337M a year earlier (+15.4%; the release's reconciliation to GAAP), net investment gains (losses) of $109M vs $(85)M and net derivative gains (losses) of $478M vs $(546)M in; premiums, fees and other revenues $12,849M (+7.6%), premiums alone $9,703M (+6.7%); net investment income $5,410M (+7.6%); policyholder benefits and claims and policyholder dividends $9,859M, 80.0% of premiums and policy fees; quarter net income (loss) per diluted share $1.81 vs $0.84; the company's operating figure $1.60 vs $1.34; pre-tax income (loss) from continuing operations $2,952M vs $976M; 1,141.0M average diluted shares in the quarter; book value per share $61.44 vs $52.54 a year earlier ($49.69 vs $46.54 without accumulated other comprehensive income other than foreign currency translation adjustments); the statement prints operating lines and their adjustments (each line here is their sum) and policyholder benefits only together with policyholder dividends: the ratio counts both, in both columns
+  Q4 2014: no guide of total revenues or of a margin in any filing; the latest quarter's revenue growth stands in (the UNP rule). FY14: the outlook slides of 2013-12-12 speak of operating earnings and of growth and margins by segment for 2014 to 2016, with no figure for the year's net income or EPS: display only
+
+  FY2014E EPS check:  $78.720B × 5.9% pre-tax × (1−16.3%) ÷ 1.141B  =  $3.43  (FY2014E: no net income or GAAP EPS guide in any filing, FY13's $2.91 stands)
+  FY2016E BEAR check: $78.720B × 5.9% ÷ 1.240B  =  $3.16  (scenario $2.36)
+  FY2016E BULL check: $91.550B × 6.3% ÷ 1.240B  =  $3.92  (scenario $3.60)
+  Every 1pp of pre-tax margin ≈ $0.577 EPS ≈ $7.79/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums, fees and other revenues      -6.0%     ≥1.0%     ≥8.0%    ≥32.0%     +7.6%  ◦ BASE  ██░░
+  Benefits to premiums and fees       +630.0bp  ≤240.0bp  ≤-140.0bp  ≤-530.0bp  -537.8bp  ★ XBULL  ████
+  Net investment income growth          -15.0%    ≥-4.0%     ≥7.0%    ≥21.0%     +7.6%  ▲ BULL  ███░
+  Book value per share growth            -4.0%     ≥4.0%    ≥12.0%    ≥18.0%    +16.9%  ▲ BULL  ███░
+  Pre-tax margin change               -680.0bp  ≥-310.0bp   ≥60.0bp  ≥300.0bp  +969.0bp  ★ XBULL  ████
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.00 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $51.02 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 3.00  →  Gap -0.77  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 total revenues +0.1%, premiums, fees and other revenues +1.3%, benefits 80.9% of premiums and policy fees; Q3 80.0% (-538bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.5x FY14E vs a 13.5x 10-yr ex-FY09 ex-FY12 median (89th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q3 2014 revenue growth (no Q4 2014 guide) +15.4% vs a 8.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Book value $61.44 a share (+16.9% YoY) at the end of Q3 2014 (FY13 $53.04), dividend $1.40 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums, fees and other revenues      +7.6%     -6.0%  -13.6%  Premiums and fees shrink
+  Benefits to premiums and fees       -537.8bp  +630.0bp  +1167.8bp  Benefits take more of premiums and fees
+  Net investment income growth           +7.6%    -15.0%  -22.6%  Yields and invested assets fall
+  Book value per share growth           +16.9%     -4.0%  -20.9%  Investment marks and losses erode cap…
+  Pre-tax margin change               +969.0bp  -680.0bp  -1649.0bp  Investment losses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$27.10  (model)  /  $17.94 (defined)
+  Bear probability (proxy model):  4.6%
+
+  KEY TRIGGER: revenue went from +16.2% (Q2 2014) to +15.4% YoY (Q3 2014), +3.2% on the quarter before;
+  the bear case needs benefits to take still more of premiums and fees (-537.8bp YoY now)
+  and book value (+16.9% YoY) shrinking under losses and marks. Investment marks show up in book value before they reach earnings;
+  lower yields show up in net investment income first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.91  (FY2014E: no net income or GAAP EPS guide in any filing, FY13's $2.91 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2005 9.9x, 2006 13.4x, 2007 12.0x, 2008 3.7x, 2010 12.0x, 2011 4.6x, 2013 11.9x, 2014 16.2x, 2015 17.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $34.92/share
+  Current $51.02 vs Updated EPP $34.92:  +46%  ⚠ far above floor — large drawdown room
+  Bear $17.94 vs Updated EPP $34.92:  -49%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums, fees and other revenues              1.0       -6.6   BASE floor (vs +8 now)
+  Benefits to premiums and fees                240.0     +777.8   BASE floor (vs -538 now)
+  Net investment income growth                  -4.0      -11.6   BASE floor (vs +8 now)
+  Book value per share growth                    4.0      -12.9   BASE floor (vs +17 now)
+  Pre-tax margin change                       -310.0    -1279.0   BASE floor (vs +969 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.91 × (1+9.1%)² = $3.47
+  At 13x P/E (conservative):  $45.07/share
+  + Cumul. dividends (2yr):  +$2.88/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $45.07  (▼5.95 from $51.02)
+  Conservative total return:  -6% over 2yr  = -3%/yr
+
+  9.1% EPS growth is what is left once the premium multiple (17.5x)
+  mean-reverts to 13x. Breakeven at 13x needs FY2016E EPS of $3.70,
+  i.e. 12.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $46.15  –  $57.57  (at 43th pct of range)
+  Annual dividend:      $1.40/share  (yield 2.7%)
+  Realized vol:         22% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.52
+  1-sigma range (1yr):  $39.90  –  $62.14  ($51.02 ± 22%)
+  2-sigma range (1yr):  $28.78  –  $73.26
+  ────────────────────────────────────────────────────────────
+  Bear $17.94 requires:  ~3.0σ price move  (unusual — requires fundamental break)
+  A life insurer whose earnings follow underwriting, investment spreads and markets: the stock is +8% off its February
+  low (52 weeks) while revenue went from +16.2% (Q2 2014) to +15.4% YoY (Q3 2014), +3.2% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.36    7.6x  $  17.94     4.6%      1.2%    +3.3pp  EPS -10.0%/yr (worst year FY04-FY13 ex-FY09 ex-FY12, capped at 0%); P/E to its 10th pct
+  BASE        3.60   13.5x  $  48.60    15.9%      4.3%   +11.6pp  EPS +11.1%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 ex-FY12 median
+  BULL        3.60   15.6x  $  56.16    55.5%     15.0%   +40.4pp  EPS +11.1%/yr (FY04-FY13 ex-FY09 ex-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.76   17.8x  $  66.93    24.1%     79.5%   -55.4pp  EPS +13.6%/yr (best 2-yr run FY04-FY13 ex-FY09 ex-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $55.81  /  Market EV: $63.92  /  Current: $51.02
+  Conservative EV (2yr, ④): $45.07 + $2.88 divs = $47.95 total value
+  Downside (→ Bear $17.94): 64.8%   Upside (→ Bull $56.16): 10.1%   Ratio B 6.44x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $51.02 the market needs $67.47 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 3.00: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       6.44x     +46%    -0.77  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.70x     +46%    -0.37  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +46%    -0.77  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.76x     +46%    -0.80  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          9.69x     +46%    -0.77  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             6.44x     +46%    -0.47  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 6.44x     +17%    -0.67  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    6.44x     +46%    -0.52  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2014 earnings (mid-February) — revenue against the Q3 2014 revenue growth (no Q4 2014 guide): +15.4% YoY
+  (2) Underwriting — benefits were 80.0% of premiums and policy fees in Q3 2014 (-537.8bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY14 outlook — operating earnings only, where any is given: MetLife says net investment gains and losses cannot be forecast reliably, and they decide net income
+  (4) Book value — $61.44 a share at the end of Q3 2014 (+16.9% YoY): investment marks reach capital here first
+  (5) Capital at 18x — dividend $1.40 a year, four times the quarterly $0.35 ('declared a second quarter 2014 common stock dividend of $0.35 per share'); book value $61.44 a share at the end of Q3 2014; the company was notified 'that it has been designated a non-bank systemically important financial institution (SIFI)' (ME87, 2014-12-19)
+  ✕ AVOID  |  EPP floor $34.92  |  ADD below ~$41.31  |  TRIM above $56.16
+════════════════════════════════════════════════════════════════════════
+

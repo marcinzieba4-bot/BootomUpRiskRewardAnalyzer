@@ -25,9 +25,12 @@ was built or scored):
   - FY2009 (a loss) and FY2012 (distorted by a goodwill impairment) are out of the history, each from its Q4 release ('excluded_note',
     'eps_excluded'): the last usable year's EPS stands, and the year's own days leave the P/E window ("MET 2010-2013");
   - dividend: the latest declared annual amount, from 2013 four times the quarterly one, each from the first filing that states it;
+  - the distribution of Brighthouse Financial (2017-08-04, after the close) is a 'distributions' record: Yahoo's 1122:1000 of 2017-08-07 is no
+    split, so it is undone for the days before that day and every price stays as traded (the SO, HON, ABT, COP and HPQ rule); the history
+    keeps the business until a filing restates a year without it ("MET 2014-2017");
   - buybacks, the split-off, the 2008 offering and the 2009 capital statements are text ('capital', the latest public).
 
-The builder refuses events, listings, company names, distributions, splits and every live theme without a reading until an encoding is
+The builder refuses events, listings, company names, splits, any other factor of Yahoo's and every live theme without a reading until an encoding is
 decided. The weekly date is the last trading day of the week, or in a print's week the first trading day after it; a print dated on a
 Friday (filed after Thursday's close) dates its own week and meets that day's close.
 
@@ -35,6 +38,7 @@ Usage
   python3 retro/build_met.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_met.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_met.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_met.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MET/<AS_OF>
 """
 import argparse
@@ -132,15 +136,18 @@ def build(as_of, facts, raw, spx, engine, out):
     off = chart["meta"]["gmtoffset"]
     yahoo = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
              for v in chart.get("events", {}).get("splits", {}).values()}
-    # a factor of Yahoo's on or before AS_OF: refuse the date (a later range must encode it first)
-    if [d for d in yahoo if d <= as_of]:
-        sys.exit(f"{as_of}: Yahoo's factor of {min(yahoo)} is not encoded; encode it first")
+    # a factor of Yahoo's on or before AS_OF is a distribution on record, or the date is refused (a later range must encode it first)
+    dists = [x for x in facts.get("distributions", []) if x["published"] <= as_of and x["effective"] <= as_of]
+    if {d: v for d, v in yahoo.items() if d <= as_of} != {x["effective"]: x["yahoo_factor"][0] / x["yahoo_factor"][1] for x in dists}:
+        sys.exit(f"{as_of}: a factor in Yahoo's series ({sorted(yahoo)}) or a distribution is not encoded; encode it first")
     # every price of the window as traded: Yahoo's adjusted series times the factors after AS_OF
     fx = retro_tool.split_factor(chart, as_of)
-    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
-    # no filing states an event of a live theme, a change of company name or listing, or a distribution: the builder
-    # refuses any such fact until its encoding is decided
-    for kind in ("events", "company_names", "listings", "distributions", "splits"):
+    # and, after a distribution, times the factor Yahoo books for it on the days before it
+    undo = lambda d: math.prod(x["yahoo_factor"][0] / x["yahoo_factor"][1] for x in dists if d < x["effective"])
+    px = {d: tuple(v * fx * undo(d) for v in hlc) for d, hlc in raw.items()}
+    # no filing states an event of a live theme or a change of company name or listing: the builder refuses any such fact until
+    # its encoding is decided
+    for kind in ("events", "company_names", "listings", "splits"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the MET builder has no encoding for {kind}; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
@@ -216,6 +223,11 @@ def build(as_of, facts, raw, spx, engine, out):
         why_none = "the guided loss has no P/E" if guides and guides[-1].get("loss") else "no net income or GAAP EPS guide in any filing"
         eps_label = f"{fy_e}: {why_none}; {stands}{gone_y}"
         eps_label_short = f"{fy_e}: {why_none}, {stands}" + "".join(f", FY{y % 100:02d} excluded" for y in range(last_fy + 1, cur_fy))
+    # (2014-2017) between a distribution and the first filing that restates a year without the business, the EPS holds what the price does not
+    for x in dists:
+        if h.get("without") != x["name"]:
+            eps_label += f"; that EPS still holds {x['name']}, distributed on {x['distributed']}, which the price no longer does"
+            eps_label_short += f" (with {x['name']}, no longer in the price)"
     fwd = [latest["sales_pct"]] * 2
     basis = "revenue growth"
     fwd_label = f"{latest['quarter']} {basis} (no {next_q} guide)"
@@ -273,8 +285,10 @@ def build(as_of, facts, raw, spx, engine, out):
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
     key_tail = ("Investment marks show up in book value before they reach earnings;\n"
                 "  lower yields show up in net investment income first.")
+    # book value per share has no growth rate where the year-ago figure holds a business distributed since
+    bv_yoy = f"{latest['bvps_pct']:+.1f}% YoY" if latest["bvps_pct"] is not None else f"no change on the year before: that figure held {dists[-1]['name']}"
     theme_summary = "no disruption theme has dated evidence"
-    cat4 = (f"(4) Book value — ${latest['bvps_now']:.2f} a share at the end of {latest['quarter']} ({latest['bvps_pct']:+.1f}% YoY): "
+    cat4 = (f"(4) Book value — ${latest['bvps_now']:.2f} a share at the end of {latest['quarter']} ({bv_yoy}): "
             "investment marks reach capital here first")
     live = sorted((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of)
     cloud = [t for t in live if t[1] == "CLOUD"]
@@ -301,7 +315,7 @@ def build(as_of, facts, raw, spx, engine, out):
     ids = (list(h["sources"]) + sorted(set(h["eps_sources"].values()) | set(h["shares_sources"].values()), key=lambda x: int(x[2:]))
            + [g["source"] for g in guides[-1:]] + ([guide["source"]] if guide else [])
            + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + ([caps[-1]["source"]] if caps else []))
+           + [public[i - 1]["source"]] + [x["source"] for x in dists] + ([dividend_src] if dividend_src else []) + ([caps[-1]["source"]] if caps else []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     served = f"{listed} (served under {SYMBOL})" if listed != SYMBOL else listed
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {served} and S&P 500, truncated at AS_OF",
@@ -319,6 +333,11 @@ def build(as_of, facts, raw, spx, engine, out):
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['pfo_note']}; {latest['eps_note']}; {latest['shares_note']}"
                 + (f"; {latest['note']}" if latest.get("note") else ""))
     cash_return = f"dividend {dividend_note}; book value ${latest['bvps_now']:,.2f} a share at the end of {latest['quarter']}{cap_text}"
+    if latest["bvps_pct"] is None:                     # the engine's two lines on it print n/r
+        for a_, b_ in (("book value per share {L['bvps_pct']:+.1f}%;", "book value per share {_now(L['bvps_pct'], '%')};"),
+                       ("book value ({L['bvps_pct']:+.1f}% YoY)", "book value ({_now(L['bvps_pct'], '%')} YoY)")):
+            assert engine.count(a_) == 1, a_
+            engine = engine.replace(a_, b_)
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -399,7 +418,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} total revenues {h['prev_fy_sales_growth']:+.1f}%, premiums, fees and other revenues {h['prev_fy_pfo_growth']:+.1f}%, benefits {h['prev_fy_benefit_ratio']:.1f}% of premiums and policy fees; {latest['quarter'].split()[0]} {latest['ben']:.1f}% ({latest['ben_bp']:+.0f}bp YoY)")}
-BALANCE_TEXT    = {R(f"Book value ${latest['bvps_now']:,.2f} a share ({latest['bvps_pct']:+.1f}% YoY) at the end of {latest['quarter']} ({h['fy_label']} ${h['book_value_ps']:,.2f}), dividend ${dividend:.2f} a year")}
+BALANCE_TEXT    = {R(f"Book value ${latest['bvps_now']:,.2f} a share ({bv_yoy}) at the end of {latest['quarter']} ({h['fy_label']} ${h['book_value_ps']:,.2f}), dividend ${dividend:.2f} a year")}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(cash_return)}
 THEME_FACTORS   = {R(factors)}
