@@ -14,7 +14,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | PRU | 2008-2009 | session_01XUZFMmbWMj78qHg6uHkHP1 | 12-25 20:49 | running |
 | GD | 2008-2009 | session_01XUZFMmKUTZ1ob3dGQAaW3n | 12-25 20:49 | running |
 | BAX | 2008-2009 | session_01XUZFMmautw5R6xiyrwEVPv | 12-25 20:49 | running |
-| GLW | 2008-2009 | session_01XUZFMjDYhvjmch6eaqpEke | 12-25 20:49 | running |
+| GLW | 2008-2009 | session_01XUZFMjDYhvjmch6eaqpEke | 12-25 20:49 | merged: 105 dates, CHEAP 100, FAIR 2, RICH 3, BUY 105 (GAAP EPS: the company's figure also removes the asbestos-settlement change, 5 classes; FY2005 out at 44% of the one-off test, 53% on another reading, 5; FY2008 out by the mirror test, 5-10; history is 2006-2007 only, $1.34 the anchor to the end of 2009) |
 | AMAT | 2008-2009 | session_01XUZFMjgB6w19oK4ycRXZYZ | 12-25 20:49 | running |
 | STT | 2008-2009 | session_01XUZFMis9sPZ3zUvUX22yyk | 12-25 20:49 | running |
 | TJX | 2008-2009 | session_01XUZFMi41TPgTEYRdikbZkK | 12-25 20:49 | running |
