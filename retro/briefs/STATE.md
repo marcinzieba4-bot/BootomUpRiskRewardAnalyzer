@@ -42,6 +42,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | FDX | 2018-2021 | session_01XUZFMiMNjA7gXJxjtZp7dZ | 12-25 19:08 | running |
 | TRV | 2022-2026 | session_01XUZFMhyudvjx3RkwxJZ9ks | 12-25 19:19 | running |
 | EBAY | 2018-2021 | session_01XUZFMhxLst6Mw37w936RFQ | 12-25 19:20 | running |
+| MET | 2018-2021 | session_01XUZFMketymhJ1nZZiDUdBP | 12-25 19:26 | running |
 
 ## Decisions given to sessions
 
