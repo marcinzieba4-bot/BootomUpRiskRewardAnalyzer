@@ -6238,6 +6238,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   as reported. Ranges for Adjusted EPS are shown, not used: 140 classes if used, 214 with 2021-2023 at Adjusted EPS. Two to four usable years. GE HealthCare (2023-01-04) and GE Vernova (2024-04-02) are distributions (99 classes if Yahoo's factors stay in).
   Three 8-Ks that print years without a spun-off business are vintages (2023-02-15, 2023-04-25, 2024-04-11). `fin_name` Insurance: the run-off business is the financial side from the Q4 2021 release. `company_names`: "operating as GE Aerospace" from 2024-04-02.
   CYCLICAL from the FY2023 10-K. GENAI and GLP1 out of scope. CHEAP 190, RICH 36, FAIR 33; the last date is RICH, WATCHLIST. SERIES.md, FINDINGS.md and outcomes are hindsight.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 539, FAIR 47, RICH 404.
 <!-- GE notes end -->
 <!-- DIS notes start -->
   DIS (The Walt Disney Company, NYSE: DIS, CIK 1001039), the hundred-and-eighty-first ticker, sits in `staging/retrospective/DIS` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data
@@ -6264,6 +6265,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   company's adjusted EPS, which leaves out recurring amortization: display only (128 classes with them and the company's figures). Releases come before the open from 2024-05-07. The networks' signal reads Linear Networks plus Sports from Q4 FY23, Sports alone from Q1 FY26; the parks' signal Experiences.
   Segment 8-Ks are vintages (2023-10-19, 2026-11-17). Dividend again from 2024-01-17. GENAI and GLP1 out of scope; STREAMING re-filed on 134 dates. RICH 201, CHEAP 58 (from 2025-11-14, when the $6.85 arrives): the EPS basis moves 112 classes, a five-year window 192, and the 53rd week carries the last
   three dates. Four later names join the anachronism list. Outcomes, SERIES.md and FINDINGS.md are hindsight.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 354, FAIR 75, RICH 561.
 <!-- DIS notes end -->
 <!-- AIG notes start -->
   AIG (American International Group, Inc., NYSE: AIG, CIK 5272), the hundred-and-eighty-second ticker, sits in `staging/retrospective/AIG`
@@ -6291,6 +6293,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (2024-06-25), FY24's $4.07 and FY25's $5.43. No filing recasts 2021, so $11.95 stays in the history with Corebridge in it: BEAR about -70% a year (pro forma $2.38 unused, 65 classes). FY22 is kept with the Fortitude derivative gain.
   CYCLICAL from the FY2023 10-K ("historically cyclical", the CB and PGR rule; label only). The Investor Day targets of 2025 are not encoded. GENAI and GLP1 are read, none live. RICH 141, CHEAP 108, FAIR 10; the company's adjusted figures
   would move 141 to 170 classes. Last date: CHEAP, WATCHLIST. The series is complete to 2026-12-18.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 417, FAIR 30, RICH 543.
 <!-- AIG notes end -->
 <!-- HPQ notes start -->
   HPQ (Hewlett-Packard Company, NYSE: HPQ, CIK 47217), the hundred-and-eighty-third ticker, sits in `staging/retrospective/HPQ` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
@@ -6317,6 +6320,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   vintage from 2023-09-12. GAAP ranges set EPS; the company's non-GAAP ones would move 163 classes. The Q4 FY26 release guides fiscal 2027 on non-GAAP EPS only (`nongaap_only`, no field), so FY2026's $2.62 stands. The Q3 FY25 release has
   no yearly range, so $2.47 stands. The separation leaves the window at the end of October 2025: 67 classes still move if Yahoo's factor is kept, none after 2025-06-13. FY2021's Oracle proceeds set BEAR (43 classes without the year).
   GENAI and GLP1 out of scope, the 10-Ks' own words on AI quoted. Poly and tariffs stay in the figures. Dividends $0.2625, $0.2756, $0.2894, $0.30, $0.31. Outcomes and FINDINGS.md are hindsight only.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 673, FAIR 118, RICH 199.
 <!-- HPQ notes end -->
 <!-- MDT notes start -->
   MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 990 weekly dates 2008-01-04 to 2026-12-18, none refused). Method and checks: `retro/README.md`, "MDT".
@@ -6339,6 +6343,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   The seam of fiscal 2015 leaves with the FY2024 10-K (BEAR -36.9% to -24.9%). The MiniMed split-off (2026-10-15) was a share exchange: no `distributions` record, words only.
   GENAI is out of scope; GLP1 is in scope and on the watch list from the FY2024 10-K, which names the makers of these drugs as competitors (text only).
   SERIES.md and FINDINGS.md are hindsight only.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 362, FAIR 27, RICH 601.
 <!-- MDT notes end -->
 <!-- CVS notes start -->
   CVS (CVS Caremark Corporation, NYSE: CVS, CIK 64803), the hundred-and-eighty-fifth ticker, sits in `staging/retrospective/CVS` (2008-01-04 to 2009-12-31, 105
@@ -6365,6 +6370,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   has no P/E: 2023's $6.47 stands for most of 2024 and 2024's $3.66 for 15 dates. The recast of 2023-05-25 is a vintage of its own day. Signify Health and Oak Street Health stay in growth (no class). GENAI and GLP1 are read as out of scope;
   ECOMMERCE stays on the watch list. The separation announced on 2026-11-04 is a notice in words. 143 CHEAP, 112 RICH, 4 FAIR; a five-year window moves 57; the last date is RICH and AVOID.
   SERIES.md and FINDINGS.md are hindsight only.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 649, FAIR 15, RICH 326.
 <!-- CVS notes end -->
 <!-- USB notes start -->
   USB (U.S. Bancorp, NYSE: USB, CIK 36104), the hundred-and-eighty-sixth ticker, sits in `staging/retrospective/USB` (2008-01-04 to 2009-12-31,
@@ -6393,6 +6399,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   the company's figures without notable items (GAAP would move 51 classes); FY2021 and FY2025 GAAP. The release slides guide total revenue in numbers, the first of the series (`guides`): the next quarter
   from 2022-07-15 to 2023-10-18, the year from 2025-01-16; components (2024) set no input. MUFG Union Bank (closed 2022-12-01) lifts BASE to +31%/yr in early 2023; BTIG is in from Q2 2026. BEAR is 2019 to
   2020 throughout. Dividend $0.48 (2022-10-14), $0.49 (2024-01-17), $0.50 (2024-09-12), $0.52 (2025-10-16), $0.54 (2026-10-15). GENAI and GLP1 out of scope, CRYPTO on the watch list. Details: "USB 2022-2026".
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 264, FAIR 100, RICH 626.
 <!-- USB notes end -->
 <!-- FNMA notes start -->
   FNMA (Fannie Mae, Federal National Mortgage Association, NYSE: FNM on these dates, CIK 310522), the hundred-and-eighty-seventh ticker, sits in `staging/retrospective/FNMA` (2008-01-04 to 2026-12-18,
@@ -6417,4 +6424,5 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   to FY2025 print $0.00 (no P/E, the F rule; kept unrounded, 53 classes move). CHEAP under about $0.86, RICH from 2023-12-22. The 2026 quarters print $0.01, $0.03 and $0.18: other comprehensive losses lower Treasury's part, no
   payment (a notice); the FY2026 10-K would replace the anchor. Credit costs are the provision alone from the Q4 2022 print, administrative expenses lose a row from Q4 2024. The letter agreement of 2025-01-02, the capital shortfall
   and the jury verdict of 2023 are notices. GENAI and GLP1 read, watch list empty. No offering or relisting in any filing. This is the last range (retro/README.md, "FNMA 2022-2026").
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 478, FAIR 67, RICH 445.
 <!-- FNMA notes end -->

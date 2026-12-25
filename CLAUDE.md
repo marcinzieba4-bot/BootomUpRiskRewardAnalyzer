@@ -43,5 +43,7 @@ touching either directory.
   The three FINDINGS.md files, their table generator and outcomes are hindsight only.
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
+- **GE, DIS, AIG, HPQ, MDT, CVS, USB and FNMA** have 990 weekly dates each (2008-01-04 to 2026-12-18) in staging: names the history needs that today's list lacked. See [retro/HISTORICAL_UNIVERSE.md](retro/HISTORICAL_UNIVERSE.md) for the rule (top 50 of the S&P 500 fund's holdings at five dates), the names still blocked for want of prices, the next in line and the open calls. FNMA's classes follow a near-zero EPS anchor in conservatorship; HPQ's from November 2015 follow the separation's encoding. Their `FINDINGS.md` files and outcomes are hindsight.
+
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
