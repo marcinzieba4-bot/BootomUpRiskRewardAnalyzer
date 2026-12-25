@@ -11190,6 +11190,17 @@ try:
         v.update(kind="CYCLICAL", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_sales_growth=-99.0, tax_rate=0.99,
                  groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", eps_excluded={"2098": "PLANTED"}, eps_company={"2098": "PLANTED"},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
+        # (STT 2014-2017) a later vintage's readings of the live themes and of CLOUD; later full years that revise every year before them; a later
+        # change of the operating basis; later goals for revenue alone and later component outlooks
+        v["cloud_note"] = "PLANTED"
+        v["theme_text"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
+        rev_ = {y: {"eps_normalized": 0.02, "revenue_usd_b": 0.02} for y in v0["eps_normalized"]}
+        for a_ in [last["fy_actual"], q4["fy_actual"]] + [r_["fy_actual"] for p in f["prints"] for r_ in p.get("restated", []) if r_["published"] == later and "fy_actual" in r_]:
+            a_.update(revised=rev_, revised_note="PLANTED")
+        f.setdefault("operating_basis", []).append({"published": later, "source": last["source"], "fy": 2098, "quote": "PLANTED", "text": "PLANTED"})
+        for y_ in range(int(cutoff[:4]) - 1, int(cutoff[:4]) + 2):
+            f["guides"].append({"published": later, "source": last["source"], "fy": y_, "rev_growth": [96.0, 96.0], "rev_mid": 96.0, "text": "PLANTED", "quotes": ["PLANTED"]})
+            f["guides"].append({"published": later, "source": last["source"], "fy": y_, "components": True, "text": "PLANTED", "quotes": ["PLANTED"]})
     # </STT firewall block>
     # <TJX firewall block>
     if TICKER == "TJX":    # absurd full-year actuals on the planted print and on later Q4 prints for the years after the history public before
