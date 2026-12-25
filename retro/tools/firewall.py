@@ -10295,6 +10295,7 @@ try:
                  diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
         f["events"].append({"id": last["source"], "published": later, "theme": "ECOMMERCE", "kind": "PLANTED", "doc": "PLANTED"})
         f["splits"].append({"published": later, "effective": later, "ratio": 99, "source": last["source"], "note": "PLANTED"})
+        f["company_names"].append({"published": later, "name": "PLANTED", "source": last["source"]})     # a later name (CVS 2014-2017)
     # </CVS firewall block>
     # <USB firewall block>
     if TICKER == "USB":    # (the WFC block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before

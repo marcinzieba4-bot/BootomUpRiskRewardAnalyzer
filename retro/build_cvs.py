@@ -18,6 +18,10 @@ map as follows (retro/README.md, "CVS"):
 Net revenues of both segments after eliminations are the revenue line of the history, the growth signal and the forward growth. A monthly
 sales release is not a print: one that states earnings guidance is a dated guide.
 
+From 2015 (retro/README.md, "CVS 2014-2017"): ECOMMERCE, live from 2015-01-01 and scoped to physical retail, joins the watch list in the words of
+the latest 10-K's competition risk factor ('events', kind ecommerce_company_acknowledged, the WMT, HD and TGT encoding): a factor pair that nets to
+zero, no signal.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it.
 
@@ -26,6 +30,7 @@ Output goes to staging/retrospective/CVS until the series is added to the archiv
 Usage
   python3 retro/build_cvs.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_cvs.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_cvs.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_cvs.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CVS/<AS_OF>
 """
@@ -143,11 +148,14 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(int(k) for k in h["eps_normalized"]) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for a drugstore chain or a pharmacy benefit manager before 2015 (ECOMMERCE, scoped to
-    # physical retail, from 2015-01-01), so the sheet holds no theme events; any event kind needs its encoding decided first
+    # no disruption theme in taxonomy_eras.json is live for a drugstore chain or a pharmacy benefit manager before 2015. ECOMMERCE, scoped to
+    # physical retail, is live from 2015-01-01: a 10-K's competition risk factor that names online rivals (ecommerce_company_acknowledged) puts it
+    # on the watch list from that date, its wording replaced by the next 10-K's. Any other event kind needs its encoding decided first
     events = [e for e in facts["events"] if e["published"] <= as_of and (h["published"] <= e["published"] or "doc" not in e)]
-    if events:
+    if any(e["kind"] != "ecommerce_company_acknowledged" for e in events):
         sys.exit(f"{as_of}: the CVS builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
+    themes = retro_tool.load_taxonomy()["themes"]
+    events = [e for e in events if themes[e["theme"]]["live_from"] <= as_of]      # a theme counts only from its live date
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
@@ -265,6 +273,30 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  own account; the bear needs them to fall faster than generics and purchasing scale lift the margin.")
     theme_summary = "no disruption theme has dated evidence"
     why = h["why"]
+    if h.get("why_theme_tail"):                    # from the FY2013 vintage the theme clause follows the theme's status on AS_OF
+        why += "; no disruption theme is live for it"
+    for e in events[-1:]:
+        # the latest 10-K's risk factor puts ECOMMERCE on the watch list (company-acknowledged, no market read). The factor pair nets to zero and
+        # the theme signal stays at 2/4, so only text changes. The registry's market-pricing event (2017-06-16) names no company, so it is quoted
+        # from its date and re-files nothing (the LOW, WMT and PEP reading); re-filing needs dated evidence of market pricing for CVS
+        mp = [x for x in themes[e["theme"]]["pit_evidence"] if x["date"] <= as_of]
+        mp_txt = (f" The theme registry dates the market's pricing of e-commerce to {mp[-1]['date']} ({mp[-1]['event']}), evidence that "
+                  "names no drugstore chain." if mp else "")
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage = "ecommerce"
+        watch = [{"theme": "ECOMMERCE", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: the company's own {e['doc']} says '{e['risk_quote']}' At the same time {e['offering']}. "
+                             f"The stock trades at {close / eps_now:.1f}x {fy_e_s}: {val_word}.{mp_txt} Re-file as DISRUPTION_EXPOSED "
+                             "(ECOMMERCE) only if dated evidence shows the market pricing online substitution of the company's store sales "
+                             "specifically.")}]
+        factors = [(f"Online offer: {e['offering_short']}", 0.2, 0.10),
+                   (f"Online competition ({e['doc']}): {e['risk_short']}", -0.2, 0.10)]
+        sig_name = "E-commerce: net effect on store sales"
+        trigger = "Online rivals take front-store sales and scripts"
+        theme_summary = "e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it"
+        assert h.get("why_theme_tail"), "a vintage before FY2013 states that no theme is live"
+        why = h["why"] + ("; ECOMMERCE is live (from 2015-01-01) and its competition risk factor puts it on the watch list: "
+                          "company-acknowledged, with no dated evidence that the market prices it for the company")
     cat3 = (f"(3) {fy_now} EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (" and the words since" if gw else "") if ge else
             f"(3) A numeric {fy_now} EPS guide again — the {wd['doc']} withdrew it" if wd else f"(3) A numeric {fy_now} EPS guide — none yet")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp): "
