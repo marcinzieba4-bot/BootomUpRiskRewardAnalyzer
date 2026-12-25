@@ -21,7 +21,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | ALL | 2008-2009 | session_01XUZFMjD4gxDRPd3HVyqHVx | 12-25 20:49 | merged: 105 dates, CHEAP 105, BUY 105 (FY2008 a loss and out, FY07's $7.77 stands for all of 2009: the label does not discriminate; a three-year P/E window 16 classes; FY2008 at the company's $3.22 6; operating income basis 4) |
 | ALL | 2010-2013 | session_01XUZFMmeDpwi4tMT9WRTBuB | 12-25 21:11 | merged: 209 dates, RICH 156, CHEAP 35, FAIR 18; AVOID 140 (the class follows the EPS year in force: catastrophe years FY09-FY11 at about $1.50-1.70 give RICH, FY12 $4.68 from 2013-02-07 CHEAP; catastrophe years kept as recurring: all out instead moves 204 of 209; GAAP rather than operating EPS 115-129; FY2008 at the company's $3.21 20; no anachronism terms added) |
 | GLW | 2010-2013 | session_01XUZFMnLq6dNrBmZ3fHwzWm | 12-25 21:13 | running |
-| GD | 2010-2013 | session_01XUZFMkvbJQzEgcG9XtXF9h | 12-25 21:15 | running |
+| GD | 2010-2013 | session_01XUZFMkvbJQzEgcG9XtXF9h | 12-25 21:15 | merged: 209 dates, CHEAP 159, RICH 49 (all from 2013-01-24), FAIR 1; BUY 190 (2012 a loss as reported, in at the release's $6.48 without its charges: out instead 20 classes; BASE is the latest quarter's sales growth, Q4 2012 -11.7% causes the switch to RICH: group growth summed 11; P/E window of 5 / 3 years 59 / 118; DURABLE from the FY2009 10-K, label only) |
 | TJX | 2010-2013 | session_01XUZFMhagPvCk1SRkyjeXMa | 12-25 21:17 | running |
 | STT | 2010-2013 | session_01XUZFMiVGjScb5aifM2iL3B | 12-25 21:20 | running |
 | PRU | 2010-2013 | session_01XUZFMjYjsSgraUPNMBNWzi | 12-25 21:20 | running |
