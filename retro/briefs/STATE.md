@@ -23,7 +23,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | BNY | 2010-2013 | session_01XUZFMkPhSDdfowqX2YD67E | 12-25 18:15 | merged: 209 dates, CHEAP 158, RICH 34, FAIR 17 (FY2009 a loss, FY08's $1.47 stands for 52 dates; 2003-2008 at the company's figures without merger expense: GAAP 38 classes; Q3 2010 nine-month growth of +132.6% stands, 13 dates CHEAP for that alone) |
 | EBAY | 2010-2013 | session_01XUZFMjDNY3HUv56U68hofK | 12-25 18:17 | running |
 | PNC | 2010-2013 | session_01XUZFMk9cbpLn2rLp6VvcYH | 12-25 18:17 | running |
-| TRV | 2010-2013 | session_01XUZFMk2SzUunpkCU1oCNb6 | 12-25 18:20 | running |
+| TRV | 2010-2013 | session_01XUZFMk2SzUunpkCU1oCNb6 | 12-25 18:20 | merged: 209 dates, RICH 131, CHEAP 46, FAIR 32 (FY2011 kept with its catastrophe losses 14 classes; FY2005 excluded would move 75, FY2004 kept 69; GAAP EPS, not the operating guides 37-48) |
 | MET | 2010-2013 | session_01XUZFMhptfmYgC8vjFoMwmx | 12-25 18:20 | running |
 | BIIB | 2010-2013 | session_01XUZFMhw2WCTZ3r36SZJwcb | 12-25 18:22 | running |
 | FDX | 2010-2013 | session_01XUZFMjNv1sEZPwBry7xDJr | 12-25 18:22 | running |
