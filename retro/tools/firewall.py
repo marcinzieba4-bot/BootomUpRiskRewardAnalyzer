@@ -235,6 +235,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2018-01-01 USB          # its 2014-2017 dates (and at the live dates of ECOMMERCE, STREAMING and ENERGY_TRANSITION)
     python3 retro/tools/firewall.py 2009-01-01 FNMA         # the FNMA series (Federal National Mortgage Association (Fannie Mae)) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 FNMA         # FNMA 2010-2013: also a planted move of the listing and a planted reading of CLOUD
+    python3 retro/tools/firewall.py 2022-01-01 FNMA         # FNMA 2018-2021: also planted readings of EV and CRYPTO
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
     python3 retro/tools/firewall.py 2026-12-19 KHC          # KHC 2022-2026: also a planted organic guide, repurchase program and move of the listing
