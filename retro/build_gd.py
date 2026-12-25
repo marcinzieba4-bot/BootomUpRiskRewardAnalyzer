@@ -20,14 +20,20 @@ The method r2 inputs (decided before any GD model was built; retro/README.md, "G
   - guided margin step: none (margins are guided by group only); the signal uses the latest quarter's operating margin change.
 Signals, with LMT's weights: total backlog at the quarter's end against the year-ago quarter's end, net sales, operating earnings, diluted EPS and the
 operating margin, each against the year-ago quarter as the same release prints it.
-The kind is CYCLICAL, on the 10-K's own word for defense spending (label only). OFFSHORE is the only theme live to 2009 and is scoped to IT services. The
-builder refuses a date on which another theme is live, and any event, later split or change of name, until its encoding is decided.
+The kind is CYCLICAL, on the 10-K's own word for defense spending, to the FY2008 10-K; the 10-Ks for FY2009 to FY2012 do not use the word, so DURABLE
+from 2010-02-19 (label only). OFFSHORE is scoped to IT services and CLOUD, live from 2012-10-30, to on-premise computing: each vintage in force then has its
+reading. The builder refuses a date on which another theme is live, and any event, later split or change of name, until its encoding is decided.
+
+2010-2013 (retro/README.md, "GD 2010-2013"): 2012 is a loss as reported ($(0.94)), and the Q4 2012 release publishes $6.48 without the charges it lists, so
+the history and that quarter's EPS, operating earnings and margin use the company's figures ('margin_rev_m': the revenue its margin stands on); net sales
+stay as reported. The Q4 2011 release guides no EPS, so 2011's $6.94 stands until the Q1 2012 release.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first
 trading day after it. Every release was filed on a Wednesday, before the open or during the session.
 
 Usage
   python3 retro/build_gd.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+  python3 retro/build_gd.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_gd.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GD/20*/ --no-index
 """
@@ -56,10 +62,11 @@ ENGINE_THRESHOLDS = {"backlog": (-18, -7, 3, 44), "sales": (5, 11, 17, 28), "op_
 RULE_T_UNITS = {"backlog": 1, "sales": 1, "op_earnings": 1, "eps": 1, "op_margin": 10}
 RULE_T_RAW = {"backlog": "backlog_m", "sales": "sales_m", "op_earnings": "op_m", "eps": "eps"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "backlog_pct", "op_pct", "op_margin", "op_margin_bp",
-              "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "next_print", "cash_return_text", "note", "fy_actual"}
+              "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "next_print", "cash_return_text", "note", "fy_actual", "eps_reported"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "rev_guide_usd_b", "rev_words", "eps_guide", "eps_words", "note"}
 GROUP_KEYS = {"fy", "published", "source", "doc", "words", "quotes"}
 OFFSHORE_SCOPE = "offshore delivery taking share in Western consulting, systems integration and outsourcing"
+CLOUD_SCOPE = "public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing"
 
 
 def eps_rng(lo, hi):
@@ -98,7 +105,7 @@ def check_print(p):
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
     r = p["raw"]
     pct = lambda a, b: round((b / a - 1) * 100, 1)
-    m, m0 = r["op_m"] / r["rev_m"] * 100, r["op_prior_m"] / r["rev_prior_m"] * 100
+    m, m0 = r["op_m"] / r.get("margin_rev_m", r["rev_m"]) * 100, r["op_prior_m"] / r["rev_prior_m"] * 100
     e, e0 = p["eps_q"], p["eps_q_prior"]
     assert e0 > 0 and r["op_prior_m"] > 0, (p["quarter"], "a loss a year earlier needs its encoding first")
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "backlog_pct": pct(r["backlog_prior_m"], r["backlog_m"]),
@@ -107,6 +114,8 @@ def check_print(p):
             "diluted_shares_m": r["diluted_shares_m"]}
     for k, v in want.items():
         assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+    assert ("eps_reported" in p) == ("margin_rev_m" in r) == ("op_reported_m" in r) and ("eps_reported" not in p or p.get("note")), \
+        (p["quarter"], "a print on the company's figures keeps the reported ones and says so")
     assert (p["q"] == 4) == ("fy_actual" in p), (p["quarter"], "a Q4 print, and only one, has full-year actuals")
 
 
@@ -141,8 +150,8 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     themes = retro_tool.load_taxonomy()["themes"]
     live = sorted(k for k, t in themes.items() if t["live_from"] <= as_of)
-    if live != ["OFFSHORE"]:
-        sys.exit(f"{as_of}: themes {live} are live and the GD builder reads OFFSHORE only; decide the others first")
+    if live not in (["OFFSHORE"], ["CLOUD", "OFFSHORE"]):
+        sys.exit(f"{as_of}: themes {live} are live and the GD builder reads OFFSHORE and CLOUD only; decide the others first")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
     h = {**h, "extended": ""}
     for p in prints:
@@ -242,8 +251,12 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in scope for a defense and business-aviation company ──
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live theme covers defense or aircraft"
-    key_tail = "The 10-K calls defense spending\n  cyclical; " + h["litigation"]
+    kind = h.get("kind", "CYCLICAL")
+    key_tail = h.get("key_head", "The 10-K calls defense spending\n  cyclical; ") + h["litigation"]
     reading = f"OFFSHORE (live from {themes['OFFSHORE']['live_from']}) is scoped to {OFFSHORE_SCOPE}, not to defense systems, ships or business jets"
+    if "CLOUD" in live:
+        reading = (f"OFFSHORE (live from {themes['OFFSHORE']['live_from']}) is scoped to {OFFSHORE_SCOPE}, and CLOUD (live from {themes['CLOUD']['live_from']}) to {CLOUD_SCOPE}, "
+                   f"neither to defense systems, ships or business jets ({h['theme_reads']['CLOUD']})")
     theme_summary = reading + ", so no theme in scope has dated evidence"
     why = h["why"] + "; " + reading + ", so no disruption theme in scope is live"
     cat3 = f"(3) {fy_now} EPS guide {eps_fig} ({ge['doc']}): the company's own read of the year" if ge else f"(3) A {fy_now} EPS guide in numbers — none yet"
@@ -300,7 +313,7 @@ SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 
 # Durability as judged on AS_OF from the dated facts above.
 PIT_PROFILE = {{
-    "kind": "CYCLICAL",
+    "kind": {json.dumps(kind)},
     "risk": 2,
     "why": {R(why)},
     "theme_watch": {R(watch)},
