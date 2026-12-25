@@ -230,6 +230,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 HPQ          # the HPQ series (Hewlett-Packard Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 MDT          # the MDT series (Medtronic, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 CVS          # the CVS series (CVS Caremark Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2026-12-19 CVS          # its 2022-2026 dates (cutoffs at each print, vintage, recast, guide, notice, dividend and live theme)
     python3 retro/tools/firewall.py 2009-01-01 USB          # the USB series (U.S. Bancorp) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 USB          # its 2010-2013 dates (cutoffs at each kind of fact of the range and at CLOUD's live date)
     python3 retro/tools/firewall.py 2018-01-01 USB          # its 2014-2017 dates (and at the live dates of ECOMMERCE, STREAMING and ENERGY_TRANSITION)
@@ -10348,6 +10349,9 @@ try:
         v.update(eps_excluded={str(max(rep_y)): "PLANTED"}, base_published=later)                          # an excluded year, a notice and a dollar guide (CVS 2018-2021)
         f.setdefault("notices", []).append({"published": later, "text": "PLANTED", "line_tail": "PLANTED", "source": last["source"]})
         f["guides"].append({"fy": max(rep_y) + 1, "published": later, "source": last["source"], "doc": "PLANTED", "rev_guide_usd_b": [0.1, 0.2], "rev_guide_note": "PLANTED", "quotes": ["PLANTED"]})
+        last.update(care_line="PLANTED", revenue_line="PLANTED", mbr="PLANTED")                            # a renamed cost line and a still later loss range (CVS 2022-2026)
+        for y in (max(rep_y) + 1, max(rep_y) + 2):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [-9.9, -8.8], "eps_guide_note": "PLANTED", "quotes": ["PLANTED"]})
     # </CVS firewall block>
     # <USB firewall block>
     if TICKER == "USB":    # (the WFC block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before

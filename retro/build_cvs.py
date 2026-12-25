@@ -26,6 +26,9 @@ From 2018 (retro/README.md, "CVS 2018-2021"): fiscal 2018, a loss, stays out of 
 the BMY and NKE FY2018 encoding); a filed revenue growth guide, or a dollar guide read as growth on the last full year's revenues, sets the
 forward growth; a 'notice' of the insurer's purchase stands until the next vintage; from the Q4 FY18 print the revenue line is total revenues.
 
+From 2022 (retro/README.md, "CVS 2022-2026"): fiscal 2022 and 2025, distorted years, stay out of the EPS history the same way; a guided loss has no
+P/E, so the last full year's EPS stands (the LLY 2008 rule); a notice outlives a recast that speaks as of an earlier 10-K ('base_published').
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it.
 
@@ -36,6 +39,7 @@ Usage
   python3 retro/build_cvs.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_cvs.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_cvs.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_cvs.py --weekly 2022-01-03 2026-12-18
   python3 retro/build_cvs.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CVS/<AS_OF>
 """
@@ -127,14 +131,14 @@ def check_print(p):
         assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
 
 
-def total_revenue_engine(engine):
+def total_revenue_engine(engine, care="benefit costs"):
     """The engine's words for a statement of operations that shows total revenues, cost of products sold and benefit costs and no gross profit
     (from the Q4 FY18 release). Words only: no rule, number or signal changes."""
     for a, b, n in (("Net revenue growth", "Total revenue growth", 1), ("net revenues are both segments after", "total revenues are all segments after", 1),
                     ("gross and operating margins are on net revenues;", "gross margin is total revenues less cost of\n# products sold and benefit costs; both margins are on total revenues;", 1)):
         assert engine.count(a) == n, a
         engine = engine.replace(a, b)
-    return engine.replace("net revenues", "total revenues")
+    return engine.replace("net revenues", "total revenues").replace("products sold and benefit costs", f"products sold and {care}")
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -233,12 +237,16 @@ def build(as_of, facts, raw, spx, engine, out):
     if grw and gr and grw["published"] < gr["published"]:
         grw = None
     last_fy = f"FY{max(eps_hist) % 100:02d}"
+    loss = ge if ge and sum(ge["eps_guide"]) <= 0 else None      # a guided loss has no P/E: the last full year's EPS stands (the LLY 2008 rule)
+    if loss:
+        ge = None
+        loss_rng = " to ".join(f"$({-x:.2f})" for x in loss["eps_guide"])
     if ge:                                   # a figure stands until a later figure replaces it; later words are shown beside it
         eps_now = round(sum(ge["eps_guide"]) / 2, 3)
         eps_label = f"{fy_e} EPS, guide {'midpoint' if ge['eps_guide'][0] != ge['eps_guide'][1] else 'figure'}"
     else:                                    # no numeric EPS guide: the last full year's EPS stands (rollover rule)
         eps_now = eps_hist[max(eps_hist)]
-        eps_label = f"{fy_e} EPS, {last_fy}'s figure standing (" + (f"the {wd['doc']} withdrew the guide)" if wd else "no numeric guide)")
+        eps_label = f"{fy_e} EPS, {last_fy}'s figure standing (" + ("the guide is a loss)" if loss else f"the {wd['doc']} withdrew the guide)" if wd else "no numeric guide)")
     if gr:                                   # no next-quarter guide in numbers: the fiscal-year revenue growth guide
         fwd, fwd_label, fwd_short, fwd_period = gr["rev_guide"], f"{fy_now} revenue growth guide", f"{fy_now} guide", fy_now
         fwd_kind = "fiscal-year revenue growth guide (no next-quarter guide in numbers)"
@@ -251,6 +259,7 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_rev_label = (f"{fy_now} revenue growth guide" if gr else f"{latest['quarter']} {noun[:-1]} growth applied to the year (no {fy_now} revenue guide in numbers)")
     if guides:
         bits = [f"EPS ${eps_rng(*ge['eps_guide'])} ({ge['eps_guide_note']}; {ge['doc']})" if ge else
+                f"EPS {loss_rng} ({loss['eps_guide_note']}; {loss['doc']}): a loss has no P/E, so {last_fy}'s figure stands" if loss else
                 f"no {fy_now} EPS figure: '{wd['withdrawn_quote']}' ({wd['doc']})" if wd else f"no {fy_now} EPS figure"]
         if gr:
             bits.append(f"revenues {pct_range(*gr['rev_guide'])} ({gr['rev_guide_note']}; {gr['doc']})")
@@ -307,7 +316,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  own account; the bear needs them to fall faster than generics and purchasing scale lift the margin.")
     theme_summary = "no disruption theme has dated evidence"
     why = h["why"]
-    notices = [n for n in facts.get("notices", []) if h["published"] < n["published"] <= as_of]      # until the next vintage speaks for it
+    notices = [n for n in facts.get("notices", []) if h.get("base_published", h["published"]) < n["published"] <= as_of]      # until the next vintage speaks for it
     for n in notices:
         why += "; " + n["text"]
     why0 = why
@@ -336,9 +345,11 @@ def build(as_of, facts, raw, spx, engine, out):
         why = why0 + ("; ECOMMERCE is live (from 2015-01-01) and its " + e.get("where", "competition risk factor") + " puts it on the watch list: "
                           "company-acknowledged, with no dated evidence that the market prices it for the company")
     if noun == "total revenues":                 # the insurer's costs count in the gross margin
-        key_tail += "\n  The insurer's benefit costs count in the same gross margin."
-        engine = total_revenue_engine(engine)
+        care = latest.get("care_line", "benefit costs")
+        key_tail += f"\n  The insurer's {care} count in the same gross margin."
+        engine = total_revenue_engine(engine, care)
     cat3 = (f"(3) {fy_now} EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (" and the words since" if gw else "") if ge else
+            f"(3) A positive {fy_now} EPS guide again — the {loss['doc']} puts it at {loss_rng}" if loss else
             f"(3) A numeric {fy_now} EPS guide again — the {wd['doc']} withdrew it" if wd else f"(3) A numeric {fy_now} EPS guide — none yet")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp): "
             "where reimbursement pressure and integration costs show first")

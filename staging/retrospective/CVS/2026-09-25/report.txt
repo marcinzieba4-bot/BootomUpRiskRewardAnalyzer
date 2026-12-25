@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  CVS  ·  CVS Health Corporation  ·  $89.13  ·  RETROSPECTIVE as of 2026-09-25
+  Signal: ✕ AVOID   Ratio B: 2.98x   Adj gap: -0.75  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2026-09-25; latest print Q2 FY26 (August 5)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E total revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmacy & consumer well  $   127.1  $ 127.1  $ 152.4      +0.0     +25.3
+    +11.9% in FY25
+  Health services           $   173.6  $ 173.6  $ 208.2      +0.0     +34.6
+    +9.7% in FY25
+  Health care benefits      $   130.7  $ 130.7  $ 156.7      +0.0     +26.0
+    +9.7% in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   431.4  $ 431.4  $ 517.3      +0.0     +85.9
+  FY2026E = FY25 $402.07B × (1 + 7.3%: Q2 FY26 total revenue growth applied to the year (no FY26 revenue guide in numbers)); split pro rata to FY25 segment total revenues before intersegment eliminations (FY2025 10-K)
+  Q2 FY26 (August 5): total revenues $106.10B +7.3%; same-store sales +2.6%; gross margin 14.84% (+110.2bp);
+  operating margin 4.43% (+202.6bp); EPS $2.31 vs $0.80; inventory +1.0% (-6.3pp vs revenues)
+  Segment revenues before eliminations: pharmacy and consumer wellness $33.82B +0.7%, health services $51.80B +11.5%, health care benefits $37.54B +3.5%; inventory $17.62B +1.0% year on year; medical benefit ratio 87.4% vs 89.9%; EPS against a year-ago quarter with $833 million of litigation charges before tax
+  FY26 guide: EPS $6.84-7.04 (GAAP; Q2 FY26 release); revenues: at least $414.0 billion in total (Q2 FY26 release; words, no range)
+
+  FY2026E EPS check:  ($431.4B × 1.16% − $3.12B interest) × (1−19.1%) ÷ 1.287B  =  $1.19  (FY2026E EPS, guide midpoint $6.94)
+  FY2028E BEAR check: ($431.4B × 1.16% − interest) ÷ 1.334B  =  $1.14  (scenario $2.22)
+  FY2028E BULL check: ($517.3B × 1.56% − interest) ÷ 1.334B  =  $3.00  (scenario $7.72)
+  Every 1pp of operating margin ≈ $2.71 EPS ≈ $34/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Same-store sales                    +3.0%    ≥6.0%    ≥9.0%   ≥13.0%     +2.6%  ⚠ BEAR  █░░░
+  Gross margin change               -200.0bp  ≥-110.0bp  ≥-20.0bp  ≥70.0bp  +110.2bp  ★ XBULL  ████
+  Total revenue growth                +1.0%    ≥8.0%   ≥14.0%   ≥21.0%     +7.3%  ⚠ BEAR  █░░░
+  Inventory growth less rev. growth  +45.0pp  ≤21.0pp  ≤-3.0pp  ≤-16.0pp    -6.3pp  ▲ BULL  ███░
+  Operating margin change           -310.0bp  ≥-150.0bp  ≥20.0bp  ≥60.0bp  +202.6bp  ★ XBULL  ████
+  E-commerce: net effect on store sales   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   3.33 / 4.00  (back-solved from $89 + 15% hurdle)
+  SCA adjustment:    +0.08  ·  EPP-distance adj +0.00  →  Adj composite 2.58  →  Gap -0.75  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 total revenues +7.8% on same-store sales +15.0%, approximately 9,000 retail locations; Q2 gross margin 14.84% (+110.2bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 12.8x FY26E vs a 12.4x 10-yr ex-FY18 ex-FY22 ex-FY25 median (59th percentile of its own range)  (-0.15 × 25%  =  -0.037)
+    -  Growth vs own history: no FY26 revenue guide in numbers, Q2 FY26 total revenues +7.3% vs a 7.8% 9-yr median  (-0.05 × 20%  =  -0.010)
+    +  Cash $11.33B at 2026-06-30, FY25 free cash flow $7.81B, dividend $2.66 a year, no shares repurchased in 2025  (+0.30 × 15%  =  +0.045)
+    +  Online offer: online pharmacy beside the stores  (+0.20 × 10%  =  +0.020)
+    -  Online competition (FY2025 10-K): 'online retailers (e.g., Amazon)' among the competitors  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Same-store sales                     +2.6%     +3.0%   +0.4%  Generics deflate, front store stalls
+  Gross margin change               +110.2bp  -200.0bp  -310.2bp  Payors cut reimbursement rates
+  Total revenue growth                 +7.3%     +1.0%   -6.3%  Clients leave, new stores add less
+  Inventory growth less rev. growth    -6.3pp   +45.0pp  +51.3pp  Inventory outruns sales; markdowns fo…
+  Operating margin change           +202.6bp  -310.0bp  -512.6bp  Expenses outgrow gross profit
+  E-commerce: net effect on store sales    +2.0/4    +1.0/4  -1.0/4  Online rivals take front-store sales …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$45  (model)  /  $24 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: same-store sales went from +2.8% (Q1 FY26) to +2.6% (Q2 FY26);
+  the bear case needs reimbursement cuts that gross margin (+110.2bp now)
+  and expense control no longer absorb. Third-party payors press pharmacy reimbursement rates down, by the company's
+  own account; the bear needs them to fall faster than generics and purchasing scale lift the margin.
+  The insurer's health care costs count in the same gross margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.94  (FY2026E EPS, guide midpoint)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2016 15.0x, 2017 10.4x, 2019 10.3x, 2020 9.6x, 2021 11.3x, 2023 10.1x, 2024 12.0x, 2026 10.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $69/share
+  Current $89 vs Updated EPP $69:  +28%  moderate distance to floor
+  Bear $24 vs Updated EPP $69:  -65%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Same-store sales                             6.0       +3.4   BASE floor (vs +3 now)
+  Gross margin change                       -110.0     -220.2   BASE floor (vs +110 now)
+  Total revenue growth                         8.0       +0.7   BASE floor (vs +7 now)
+  Inventory growth less rev. growth            21.0      +27.3   BASE floor (vs -6 now)
+  Operating margin change                   -150.0     -352.6   BASE floor (vs +203 now)
+  E-commerce: net effect on store sales             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.94 × (1+3.5%)² = $7.43
+  At 12x P/E (conservative):  $89/share
+  + Cumul. dividends (2yr):  +$5.48/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $89  (▲0 from $89)
+  Conservative total return:  +6% over 2yr  = +3%/yr
+
+  At 12.8x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2028E EPS of $6.97,
+  i.e. 0.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $69.51  –  $110.68  (at 48th pct of range)
+  Annual dividend:      $2.66/share  (yield 3.0%)
+  Realized vol (1yr):   32% annualized
+  Beta vs broad market: 0.15
+  1-sigma range (1yr):  $61  –  $117  ($89 ± 32%)
+  2-sigma range (1yr):  $33  –  $145
+  ────────────────────────────────────────────────────────────
+  Bear $24 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A drugstore chain and pharmacy benefit manager with a 0.1 beta: the stock is +27% off its March
+  low while same-store sales went from +2.8% (Q1 FY26) to +2.6% (Q2 FY26).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.22  10.7x  $     24     9.3%      3.1%    +6.2pp  EPS -43.4%/yr (worst year FY16-FY24 ex-FY18 ex-FY22, capped at 0%); P/E to its 10th pct
+  BASE        7.72  12.4x  $     96    32.4%     10.7%   +21.6pp  EPS +5.5%/yr (Q2 revenues + margin + buyback); P/E at its 10-yr ex-FY18 ex-FY22 ex-FY25 median
+  BULL        7.72  14.4x  $    111    49.1%     37.4%   +11.7pp  EPS +5.5%/yr (FY16-FY24 ex-FY18 ex-FY22 CAGR); P/E holds its 75th pct
+  XBULL       8.22  16.3x  $    134     9.3%     48.8%   -39.6pp  EPS +8.9%/yr (best 2-yr run FY16-FY24 ex-FY18 ex-FY22); P/E at its 90th pct
+
+  Proxy EV (2yr): $100  /  Market EV: $118  /  Current: $89
+  Conservative EV (2yr, ④): $89 + $5.48 divs = $95 total value
+  Downside (→ Bear $24): 73.1%   Upside (→ Bull $111): 24.5%   Ratio B 2.98x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $89 the market needs $118 in two years —
+  above the BULL case. That is a market composite of 3.33 against a model
+  read of 2.58: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.98x     +28%    -0.75  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.74x     +28%    +0.05  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     9.63x     +28%    -1.19  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.52x     +28%    -0.60  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.50x     +28%    -0.88  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.98x     +28%    -0.45  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.98x      -1%    -0.55  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.98x     +28%    -0.28  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY26 print (around the start of November) — the next read on same-store sales (+2.6% now) and the guide
+  (2) Gross margin — +110.2bp in Q2 FY26: reimbursement and business mix against generics and purchasing, what must hold if same-store sales do not
+  (3) FY26 EPS guide $6.84-7.04 (Q2 FY26 release)
+  (4) Operating margin — 4.43% in Q2 FY26 (+202.6bp): where reimbursement pressure and integration costs show first
+  (5) Capital return at 13x — no shares repurchased in the first half: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $69  |  ADD below ~$82  |  TRIM above $111
+════════════════════════════════════════════════════════════════════════
+

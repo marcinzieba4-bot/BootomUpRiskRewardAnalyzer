@@ -9761,6 +9761,11 @@
     "first_seen": "2018-11-28",
     "note": "How the CVS models name the insurer CVS bought (CVS 2018-2021); the closing 8-K of November 28, 2018 under CIK 64803; no other ticker's fact sheet, builder or engine contains the phrase"
   },
+  {
+    "term": "pharmacy and consumer wellness",
+    "first_seen": "2023-05-03",
+    "note": "The segment CVS formed from its drugstores in 2023, as the CVS models write it (CVS 2022-2026); the Q1 2023 release under CIK 64803; no other ticker's fact sheet, builder or engine contains the phrase"
+  },
    {
     "term": "Kaycan",
     "first_seen": "2022-05-31",
