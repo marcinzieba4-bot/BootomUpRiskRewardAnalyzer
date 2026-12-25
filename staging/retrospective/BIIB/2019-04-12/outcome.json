@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BIIB",
+ "as_of": "2019-04-12",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (BIIB, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2019-10-11",
+   "price": 223.21,
+   "dividends": 0,
+   "total_return_pct": -4.8,
+   "benchmark_total_return_pct": 3.1,
+   "excess_pct": -7.9,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2020-04-09",
+   "price": 321.05,
+   "dividends": 0,
+   "total_return_pct": 36.9,
+   "benchmark_total_return_pct": -2.1,
+   "excess_pct": 39.0,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2021-04-12",
+   "price": 262.8,
+   "dividends": 0,
+   "total_return_pct": 12.1,
+   "benchmark_total_return_pct": 45.8,
+   "excess_pct": -33.7,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2022-04-12",
+   "price": 208.06,
+   "dividends": 0,
+   "total_return_pct": -11.3,
+   "benchmark_total_return_pct": 57.0,
+   "excess_pct": -68.2,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2020-11-04",
+   "price": 355.63
+  },
+  "low": {
+   "date": "2019-09-03",
+   "price": 217.44
+  },
+  "max_drawdown_pct": -33.6,
+  "return_to_avg_price_m12_m24_pct": 17.7
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ }
+}
