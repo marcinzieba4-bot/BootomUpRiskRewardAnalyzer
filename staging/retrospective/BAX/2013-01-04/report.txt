@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  BAX  ·  Baxter International Inc.  ·  $68.43  ·  RETROSPECTIVE as of 2013-01-04
+  Signal: ◉ BUY   Ratio B: 0.72x   Adj gap: -0.26  [MODESTLY OVERVALUED]
+  Point-in-time: 23 sources, latest published 2013-01-04; latest print Q3 FY12 (released October 18, 2012 before the open (webcast 7:30 a.m. CDT))
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenues, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  BioScience                $     6.3  $   6.3  $   7.1      +0.0      +0.8
+    +7.3% revenues in FY2011
+  Medical Products          $     8.2  $   8.2  $   9.2      +0.0      +1.0
+    +9.0% revenues in FY2011
+  Transition services       $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    -21.7% revenues in FY2011
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    14.5  $  14.5  $  16.3      +0.0      +1.8
+  FY2012E = FY11 $13.89B × (1 + 4.5%: midpoint of the year's guide excluding currency (Q3 FY12 release), applied to FY11 net sales); split pro rata to FY2011 net sales by segment
+  Q3 FY12 (released October 18, 2012 before the open (webcast 7:30 a.m. CDT)): net sales $3.48B -0.1%; +5.0% at constant rates, BioScience +5.0%;
+  gross margin 52.06% (+115.0bp); EPS $1.14 vs $1.09 (+4.6%), adjusted diluted EPS, without a business development charge ($1.06 as reported)
+  Activity: Q3 FY12 net sales +5% at constant rates, BioScience +5% (+0.3% as reported), net sales -0.1% as reported
+  FY12 guide (Q3 FY12 release): EPS $4.51-4.54 (diluted EPS without special items); sales growth +4-5% excluding currency for the year and +5-6% for Q4 FY12; no margin guide
+
+  FY2012E EPS check:  $14.5B × 20.2% pre-tax × (1−19.7%) ÷ 0.552B  =  $4.27  (FY2012E: the Q3 FY12 release's $4.51-4.54 (diluted EPS without special items), midpoint = $4.525)
+  FY2014E BEAR check: $14.5B × 20.2% ÷ 0.543B  =  $4.34  (scenario $3.79)
+  FY2014E BULL check: $16.3B × 20.6% ÷ 0.543B  =  $4.97  (scenario $5.37)
+  Every 1pp of pre-tax margin ≈ $0.21 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth, constant rates        -8.0%    ≥2.0%   ≥11.0%   ≥16.0%     +5.0%  ◦ BASE  ██░░
+  EPS growth (ex special items)      -30.0%   ≥-8.0%   ≥13.0%   ≥20.0%     +4.6%  ◦ BASE  ██░░
+  Sales growth                        -2.0%    ≥4.0%    ≥9.0%   ≥13.0%     -0.1%  ⚠ BEAR  █░░░
+  Gross margin chg                  -680.0bp  ≥-320.0bp  ≥40.0bp  ≥410.0bp  +115.0bp  ▲ BULL  ███░
+  BioScience growth, constant rates   -14.0%   ≥-1.0%   ≥11.0%   ≥22.0%     +5.0%  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   2.39 / 4.00  (back-solved from $68 + 15% hurdle)
+  SCA adjustment:    +0.13  ·  EPP-distance adj +0.00  →  Adj composite 2.13  →  Gap -0.26  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 net sales +8.2%, excluding currency +6.2%; Q3 FY12 constant rates +5%, gross margin 52.06% (+115bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 15.1x FY12E vs a 16.3x 10-yr median (43rd percentile of its own range)  (+0.12 × 25%  =  +0.030)
+    -  Growth vs own history: Q4 FY12 sales guide excluding currency +5-6% vs a 6.8% 9-yr median  (-0.13 × 20%  =  -0.026)
+    +  FY11 free cash flow $1.86B (operating cash flow $2.817B less capital spending $0.960B), dividend $1.80 a year, 30 million shares repurchased for $1.6 billion in 2011  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth, constant rates         +5.0%     -8.0%  -13.0%  Plasma demand and hospital volumes slow
+  EPS growth (ex special items)        +4.6%    -30.0%  -34.6%  Sales slow faster than costs are cut
+  Sales growth                         -0.1%     -2.0%   -1.9%  Slower volumes and a stronger dollar
+  Gross margin chg                  +115.0bp  -680.0bp  -795.0bp  Plasma pricing and product charges
+  BioScience growth, constant rates     +5.0%    -14.0%  -19.0%  Plasma protein supply outruns demand
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers healt…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$57  (model)  /  $45 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: Sales growth at constant rates went from +4.0% (Q2 FY12) to +5.0% (Q3 FY12);
+  the bear case needs EPS (+4.6% now) and sales
+  (-0.1% now) to give way as well. BioScience is the largest business;
+  the bear needs its plasma and recombinant proteins and the hospital and dialysis lines to slow at once.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.53  (FY2012E: the Q3 FY12 release's $4.51-4.54 (diluted EPS without special items), midpoint = $4.525)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2003 10.1x, 2004 17.0x, 2005 17.4x, 2006 15.9x, 2007 16.6x, 2008 14.3x, 2009 12.2x, 2010 10.2x, 2011 11.1x, 2012 10.8x, 2013 15.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $63/share
+  Current $68 vs Updated EPP $63:  +8%  moderate distance to floor
+  Bear $45 vs Updated EPP $63:  -29%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth, constant rates                 2.0       -3.0   BASE floor (vs +5 now)
+  EPS growth (ex special items)               -8.0      -12.6   BASE floor (vs +5 now)
+  Sales growth                                 4.0       +4.1   BASE floor (vs -0 now)
+  Gross margin chg                          -320.0     -435.0   BASE floor (vs +115 now)
+  BioScience growth, constant rates            -1.0       -6.0   BASE floor (vs +5 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.53 × (1+4.3%)² = $4.93
+  At 16x P/E (conservative):  $79/share
+  + Cumul. dividends (2yr):  +$3.71/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $79  (▲10 from $68)
+  Conservative total return:  +21% over 2yr  = +10%/yr
+
+  At 15.1x the multiple is already near its 16x median, so the conservative
+  case is a growth question: breakeven at 16x needs FY2014E EPS of $4.05,
+  i.e. -5.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $48.98  –  $68.91  (at 98th pct of range)
+  Annual dividend:      $1.80/share  (yield 2.6%)
+  Realized vol (1yr):   17% annualized
+  Beta vs broad market: 0.74
+  1-sigma range (1yr):  $57  –  $80  ($68 ± 17%)
+  2-sigma range (1yr):  $45  –  $92
+  ────────────────────────────────────────────────────────────
+  Bear $45 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  A healthcare products company with a 0.7 beta: the stock is +40% off its June
+  low while Sales growth at constant rates went from +4.0% (Q2 FY12) to +5.0% (Q3 FY12).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.79  12.0x  $     45    17.6%     11.3%    +6.3pp  EPS -8.5%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct
+  BASE        5.12  16.3x  $     83    61.5%     39.4%   +22.0pp  EPS +6.3%/yr (Q4 sales guide + margin + buyback); P/E at its 10-yr median
+  BULL        5.37  18.8x  $    101    17.6%     41.4%   -23.8pp  EPS +8.9%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.86  20.3x  $    139     3.3%      7.8%    -4.5pp  EPS +23.1%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $81  /  Market EV: $91  /  Current: $68
+  Conservative EV (2yr, ④): $79 + $3.71 divs = $83 total value
+  Downside (→ Bear $45): 34.2%   Upside (→ Bull $101): 47.6%   Ratio B 0.72x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $68 the market needs $90 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.39 against a model
+  read of 2.13: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.72x      +8%    -0.26  MODESTLY OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.45x      +8%    +0.19  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.30x      +8%    -0.79  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.60x      +8%    -0.15  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.83x      +8%    -0.35  MODESTLY OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.72x      +8%    +0.04  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.72x     -11%    -0.06  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.72x      +8%    +0.05  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY12 print — the next read on sales at constant rates (+5.0% now) and BioScience (+5.0% now)
+  (2) Margins — gross +115.0bp in Q3 FY12: pricing, mix, currency and product charges
+  (3) The FY12 outlook — EPS $4.51-4.54 (Q3 FY12 release, diluted EPS without special items)
+  (4) Q4 FY12 sales growth of +5-6% excluding currency (Q3 FY12 release)
+  (5) Capital return at 15x — 30 million shares repurchased for $1.6 billion in 2011: management's own read of the multiple
+  ◉ BUY  |  EPP floor $63  |  ADD below ~$71  |  TRIM above $101
+════════════════════════════════════════════════════════════════════════
+

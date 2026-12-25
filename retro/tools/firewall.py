@@ -2359,7 +2359,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # </GD guide plant>
                # <BAX guide plant>
                "BAX": dict(eps_guide_note="PLANTED", eps_quote="PLANTED", rev_guide_cc=[-50, -40], rev_quote="PLANTED", q_guide_cc=[-50, -40],
-                           q_quote="PLANTED", q_side_quote="PLANTED"),
+                           q_quote="PLANTED", q_side_quote="PLANTED", rev_side_quote="PLANTED"),
                # </BAX guide plant>
                # <GLW guide plant>
                "GLW": dict(doc="PLANTED", quarter="Q2 FY99", level_stated=True, level_m=[10, 20], prior_label="PLANTED", prior_sales_m=1000, prior_source="GL1",
@@ -11075,6 +11075,7 @@ try:
                              "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED PLANTED"}
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "source", "fy_label")})
         v.update(fy_label="FY99", prev_fy_gross_margin=1.0, prev_fy_pretax_margin=-50.0, tax_rate=0.99, prev_fy_sales_growth=-60.0, prev_fy_cc_growth=-60.0,
+                 cloud_note="PLANTED",     # (BAX 2010-2013) the 10-K's CLOUD reading, and below a later 10-Q's figures for the last print before the cutoff
                  dividend_annual=9.99, ocf_b=99.0, capex_b=99.0, fcf_b=99.0, groups=[["PLANTED", 1, -99]], pe_window_start="2099-01-01",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in [*v["diluted_shares_m"], "2099"]})
@@ -11082,6 +11083,9 @@ try:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.01],
                                 "q_period": f"Q1 FY{y % 100:02d}", **GUIDE_PLANT})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})
+        prev = max((x for x in f["prints"] if x["published"] < cutoff), key=lambda x: x["published"])
+        prev.setdefault("restated", []).append({**{k_: last[k_] for k_ in last if k_ not in ("quarter", "fy", "q", "release", "release_time", "next_print", "fy_actual")},
+                                                "published": later, "source": last["source"]})
         f["events"].append({"published": later, "source": last["source"], "kind": "PLANTED", "text": "PLANTED"})
         f["listings"].append({"published": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED", "quote": "PLANTED"})
     # </BAX firewall block>

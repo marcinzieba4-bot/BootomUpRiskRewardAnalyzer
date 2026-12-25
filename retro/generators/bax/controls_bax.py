@@ -2,7 +2,7 @@
 """Controls for the BAX series (in memory; nothing on disk changes): alter one value of each dated fact, rebuild every weekly date, and require
 that no model dated before the fact's publication changes; say whether the first weekly date on or after it does ('inert' if none does).
 
-    python3 retro/generators/bax/controls_bax.py [START END]     # default 2008-01-01 2009-12-31
+    python3 retro/generators/bax/controls_bax.py [START END]     # default 2008-01-01 2009-12-31; then 2010-01-04 2013-12-31
 """
 import contextlib
 import copy
@@ -27,7 +27,7 @@ raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
 dates = B.weekly_dates(START, END, sorted(raw), facts0["prints"])
 
 
-def bump_print(p):
+def bump_print(p):                 # a print, or the figures its own 10-Q reports in their place
     r = p["raw"]
     r["rev_m"] *= 1.1
     gm = lambda c, n: round((n - c) / n * 100, 2)
@@ -43,6 +43,8 @@ for i, p in enumerate(facts0["prints"]):
     CS.append((f"{p['quarter']} print, growth at constant rates +3 points", p["published"], ("cc", i)))
     if "fy_actual" in p:
         CS.append((f"{p['quarter']} print, full-year EPS +$0.01", p["published"], ("fy", i)))
+    for j, x in enumerate(p.get("restated", [])):
+        CS.append((f"{p['quarter']} as its 10-Q reports it, net sales +10%", x["published"], ("rest", (i, j))))
 for i, v in enumerate(facts0["history_vintages"]):
     CS.append((f"{v['fy_label']} vintage, last year's EPS +$0.01", v["published"], ("vint", i)))
     CS.append((f"{v['fy_label']} vintage, last year's net sales +$0.5B", v["published"], ("vrev", i)))
@@ -66,6 +68,8 @@ B.retro_tool.chart = functools.lru_cache(None)(B.retro_tool.chart)
 def alter(f, kind, i):
     if kind == "print":
         bump_print(f["prints"][i])
+    elif kind == "rest":
+        bump_print(f["prints"][i[0]]["restated"][i[1]])
     elif kind == "cc":
         for k in ("cc_pct", "bio_cc_pct"):
             f["prints"][i][k] = f["prints"][i]["raw"][k] = f["prints"][i][k] + 3
