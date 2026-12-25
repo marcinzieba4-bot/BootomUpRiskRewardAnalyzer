@@ -6445,7 +6445,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   APA (in progress)
 <!-- APA notes end -->
 <!-- FDX notes start -->
-  FDX (in progress)
+  FDX (FedEx Corporation, NYSE: FDX, CIK 1048911), the hundred-and-ninety-fourth ticker, sits in `staging/retrospective/FDX` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on the UPS
+  machinery (`build_fdx.py`, `fdx_engine.py.tmpl`, `retro/generators/fdx/`). The fiscal year ends on May 31. Prices are as traded by the existing split rule; 60 quarterly high and low pairs of the
+  10-Ks match. EPS is the company's own figure without one-off items where a filing prints it (1998-99, 2004, 2006-09): 2007 is $6.48, then $6.67 from the Q4 FY08 release; 2008 $5.83 (GAAP $3.60); 2009
+  $3.76 (GAAP $0.31). Current EPS is the midpoint of the latest fiscal-year range; a third-quarter release guides one quarter only, so the year's range stands; fiscal 2010 has none before 2009-12-17.
+  BASE takes the latest quarter's revenue growth. Signals: U.S. domestic packages (Express plus Ground), International Priority packages, revenue, U.S. domestic yield, operating margin as reported; rule T
+  over fiscal 1998-2007. CYCLICAL; no theme in scope; eight later names join the anachronism list. CHEAP 61, FAIR 4, RICH 40 (every date from 2009-04-03): fiscal 2008-09 at GAAP moves 22 classes, a
+  three-year window 14. Outcomes, SERIES.md and FINDINGS.md are hindsight. Any FDX profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "FDX").
 <!-- FDX notes end -->
 <!-- TRV notes start -->
   TRV (in progress)
