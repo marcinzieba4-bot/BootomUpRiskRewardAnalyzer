@@ -1,0 +1,288 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ALL",
+ "company": "The Allstate Corporation",
+ "as_of": "2018-12-07",
+ "price_date": "2018-12-07",
+ "price": 83.81,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premiums, combined ratio, investment income, book value and pre-tax margin signals (the insurer set) with Allstate's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Allstate is primarily engaged in the property and casualty insurance business and the sale of life and accident and health insurance products in the United States and Canada.' (FY2017 10-K, Item 1); 'The property and casualty market historically has been cyclical with periods characterized by relatively high levels of price competition, less restrictive underwriting standards and relatively low premium rates, followed by periods of relatively lower levels of competition, more selective underwriting standards and relatively high premium rates.' (Item 1A), so CYCLICAL (label only); no disruption theme in taxonomy_eras.json is live for a property and casualty and life insurer on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names insurance), so the watch list is empty and these words stay here (the PEP obesity rule); CLOUD read on the company's own words: the FY2017 10-K does not contain the word; 'Allstate’s seven reportable segments use shared services, including human resources, investment, finance, information technology and legal services, provided by Allstate Insurance Company and other affiliates.' (Item 1) makes the company a user of technology, not a seller of what the theme displaces, so out of scope; ECOMMERCE read on the company's own words: the FY2017 10-K contains neither 'e-commerce' nor the name of an online retailer, and the company runs no stores, malls or distribution of goods, so out of scope; STREAMING read on the company's own words: the FY2017 10-K contains neither 'streaming' nor 'cord-cutting', and the company owns no television network or pay-TV service, so out of scope; ENERGY_TRANSITION read on the company's own words: the FY2017 10-K does not mention carbon or fossil fuels; its climate sentence is about weather losses, 'Climate change, solar flares, eruption of volcanoes, El Niño, La Niña and other events to the extent any one of these produces changes in weather patterns may increase the frequency and severity of weather events and natural catastrophes' (Item 1A), and the company owns no oil, gas or coal reserves or refineries, so out of scope",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Allstate is primarily engaged in the property and casualty insurance business and the sale of life and accident and health insurance products in the United States and Canada.' (FY2017 10-K, Item 1); 'The property and casualty market historically has been cyclical with periods characterized by relatively high levels of price competition, less restrictive underwriting standards and relatively low premium rates, followed by periods of relatively lower levels of competition, more selective underwriting standards and relatively high premium rates.' (Item 1A), so CYCLICAL (label only); no disruption theme in taxonomy_eras.json is live for a property and casualty and life insurer on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names insurance), so the watch list is empty and these words stay here (the PEP obesity rule); CLOUD read on the company's own words: the FY2017 10-K does not contain the word; 'Allstate’s seven reportable segments use shared services, including human resources, investment, finance, information technology and legal services, provided by Allstate Insurance Company and other affiliates.' (Item 1) makes the company a user of technology, not a seller of what the theme displaces, so out of scope; ECOMMERCE read on the company's own words: the FY2017 10-K contains neither 'e-commerce' nor the name of an online retailer, and the company runs no stores, malls or distribution of goods, so out of scope; STREAMING read on the company's own words: the FY2017 10-K contains neither 'streaming' nor 'cord-cutting', and the company owns no television network or pay-TV service, so out of scope; ENERGY_TRANSITION read on the company's own words: the FY2017 10-K does not mention carbon or fossil fuels; its climate sentence is about weather losses, 'Climate change, solar flares, eruption of volcanoes, El Niño, La Niña and other events to the extent any one of these produces changes in weather patterns may increase the frequency and severity of weather events and natural catastrophes' (Item 1A), and the company owns no oil, gas or coal reserves or refineries, so out of scope. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.32x; +11% to EPP floor; model-vs-market gap +0.70; conservative 2yr +45%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.32,
+  "ratio_b_fmt": "0.32x",
+  "epp": 75.24,
+  "epp_gap_pct": 11.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.05,
+  "sca": 0.296,
+  "adj_composite": 2.346,
+  "market_composite": 1.65,
+  "adj_gap": 0.7,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 45.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.42,
+    "pe": 8.6,
+    "price": 46.61,
+    "desc": "EPS -19.5%/yr (worst year FY09-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.18,
+    "pe": 12.0,
+    "price": 122.16,
+    "desc": "EPS +10.3%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median"
+   },
+   "BULL": {
+    "eps": 12.56,
+    "pe": 16.0,
+    "price": 200.96,
+    "desc": "EPS +22.6%/yr (FY09-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 26.81,
+    "pe": 18.7,
+    "price": 501.35,
+    "desc": "EPS +79.1%/yr (best 2-yr run FY09-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.32,
+   "epp_gap_pct": 11.4,
+   "adj_gap": 0.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.2,
+   "epp_gap_pct": 11.4,
+   "adj_gap": 0.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.66,
+   "epp_gap_pct": 11.4,
+   "adj_gap": 0.34,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.29,
+   "epp_gap_pct": 11.4,
+   "adj_gap": 0.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 11.4,
+   "adj_gap": 0.66,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.32,
+   "epp_gap_pct": 11.4,
+   "adj_gap": 1.0,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.32,
+   "epp_gap_pct": -16.5,
+   "adj_gap": 0.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.32,
+   "epp_gap_pct": 11.4,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "ALL (retrospective, 2018-12-07) ◉ BUY — Ratio B 0.32x (44.4% downside to Bear $46.61 / +139.8% upside to Bull $200.96) | Adj composite 2.35 vs market 1.65: gap +0.70 [UNDERVALUED] | +11% above the EPP floor $75.24 (9x FY18E $8.36) | Conservative 2-yr case: +45.0% total (+22.5%/yr) | At 10.0x FY18E the 15% hurdle price $110.84 sits at or below the BASE case; revenue +5.8% YoY in Q3 2018, forward revenues +5.8% (Q3 2018 revenue growth (no Q4 2018 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AL76",
+   "published": "2018-02-27",
+   "filed": "accepted 2018-02-26 17:10 ET, after the close: the next trading day",
+   "title": "Allstate FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905118000007/0000899051-18-000007.txt",
+   "supports": "2013-2017 EPS and revenue, 2015-2017 diluted shares, the business and its seven segments"
+  },
+  {
+   "id": "AL52",
+   "published": "2014-02-06",
+   "filed": "accepted 2014-02-05 16:15 ET, after the close: the next trading day",
+   "title": "Allstate Q4 2013 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000110465914006771/0001104659-14-006771.txt",
+   "supports": "the Q4 2013 print, full-year 2013, the 2014 outlook, the repurchases and the settlement charge"
+  },
+  {
+   "id": "AL75",
+   "published": "2018-02-08",
+   "filed": "accepted 2018-02-07 16:15 ET, after the close: the next trading day",
+   "title": "Allstate Q4 2017 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905118000003/0000899051-18-000003.txt",
+   "supports": "the Q4 2017 print, full-year 2017, the 2018 outlook, the $0.46 dividend and the repurchases"
+  },
+  {
+   "id": "AL46",
+   "published": "2013-02-20",
+   "filed": "accepted 2013-02-20 09:42 ET, during the session",
+   "title": "Allstate FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000104746913001288/0001047469-13-001288.txt",
+   "supports": "2008-2012 EPS and revenue, 2010-2012 diluted shares, the business and its segments"
+  },
+  {
+   "id": "AL33",
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-24 16:50 ET, after the close: the next trading day",
+   "title": "Allstate FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000104746911001286/0001047469-11-001286.txt",
+   "supports": "2006-2010 EPS and revenue, 2008-2010 diluted shares, the business and its segments"
+  },
+  {
+   "id": "AL42",
+   "published": "2012-05-03",
+   "filed": "accepted 2012-05-02 16:18 ET, after the close: the next trading day",
+   "title": "Allstate 8-K revising items of the 2011 annual report (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000104746912005254/0001047469-12-005254.txt",
+   "supports": "2007-2011 EPS and 2009-2011 pre-tax income restated for the acquisition-cost guidance"
+  },
+  {
+   "id": "AL53",
+   "published": "2014-02-20",
+   "filed": "accepted 2014-02-20 12:59 ET, during the session",
+   "title": "Allstate FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000104746914001083/0001047469-14-001083.txt",
+   "supports": "2009-2013 EPS and revenue, 2011-2013 diluted shares, the business and its segments, the $0.28 dividend and the $2.5 billion repurchase program"
+  },
+  {
+   "id": "AL59",
+   "published": "2015-02-19",
+   "filed": "accepted 2015-02-19 09:41 ET, during the session",
+   "title": "Allstate FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000104746915000935/0001047469-15-000935.txt",
+   "supports": "2010-2014 EPS and revenue, 2012-2014 diluted shares, the business and its segments, the wording on competition"
+  },
+  {
+   "id": "AL64",
+   "published": "2016-02-19",
+   "filed": "accepted 2016-02-19 14:04 ET, during the session",
+   "title": "Allstate FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905116000040/0000899051-16-000040.txt",
+   "supports": "2011-2015 EPS and revenue, 2013-2015 diluted shares, the business and its segments, the $0.33 dividend"
+  },
+  {
+   "id": "AL71",
+   "published": "2017-02-17",
+   "filed": "accepted 2017-02-17 14:43 ET, during the session",
+   "title": "Allstate FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905117000005/0000899051-17-000005.txt",
+   "supports": "2012-2016 EPS and revenue, 2014-2016 diluted shares, the business and its segments, the $0.37 dividend"
+  },
+  {
+   "id": "AL77",
+   "published": "2018-05-02",
+   "filed": "accepted 2018-05-01 16:46 ET, after the close: the next trading day",
+   "title": "Allstate Q1 2018 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905118000016/0000899051-18-000016.txt",
+   "supports": "the Q1 2018 print, the 2018 outlook and the repurchases"
+  },
+  {
+   "id": "AL78",
+   "published": "2018-08-02",
+   "filed": "accepted 2018-08-01 16:16 ET, after the close: the next trading day",
+   "title": "Allstate Q2 2018 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905118000043/0000899051-18-000043.txt",
+   "supports": "the Q2 2018 print, the 2018 outlook and the repurchases"
+  },
+  {
+   "id": "AL81",
+   "published": "2018-11-01",
+   "filed": "accepted 2018-10-31 16:15 ET, after the close: the next trading day",
+   "title": "Allstate Q3 2018 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905118000055/0000899051-18-000055.txt",
+   "supports": "the Q3 2018 print, the 2018 outlook and the new repurchase program"
+  },
+  {
+   "id": "AL80",
+   "published": "2018-10-05",
+   "filed": "accepted 2018-10-05 12:30 ET, during the session",
+   "title": "Allstate news release on InfoArmor (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000110465918060710/0001104659-18-060710.txt",
+   "supports": "the closed acquisition (text)"
+  },
+  {
+   "id": "AL24",
+   "published": "2009-05-20",
+   "filed": "accepted 2009-05-19 16:37 ET, after the close: the next trading day",
+   "title": "Allstate news release: quarterly dividend, no participation in the Capital Purchase Program (8-K, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000110465909033614/0001104659-09-033614.txt",
+   "supports": "the decision not to participate (text)"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-12-07",
+   "title": "Yahoo Finance daily prices, ALL and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ALL/history",
+   "supports": "close $83.81 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY08 P/E distribution from 2009-01-02"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2020 after 2018 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}

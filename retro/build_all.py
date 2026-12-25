@@ -16,7 +16,10 @@ or scored):
   - revenue: total revenues as the statement of operations adds them, realized capital gains and losses in, as reported;
   - EPS: GAAP diluted EPS before the cumulative effect of a change in accounting principle, each year from the latest filing that reports
     it; the ten fiscal years to the latest one, a Q4 release's year included. FY2008 is a loss and is excluded from its own release on; its
-    days leave the P/E window. The 8-K of 2012-05-02 restates 2007 to 2011 (acquisition costs) and is a vintage from its own day;
+    days leave the P/E window. The 8-K of 2012-05-02 restates 2007 to 2011 (acquisition costs) and the 8-K of 2019-05-16 restates 2014 to
+    2018 (pension remeasurement); each is a vintage from its own day;
+  - from the Q1 2021 release a print takes continuing operations (the life and annuity businesses are discontinued); no filing to the end of
+    2021 recasts a full year, so the annual history stays as reported;
   - current-FY EPS: no EPS guide in any filing (the outlook is a combined ratio range, text only), so the last full year's EPS stands;
   - forward revenue growth: no guide, so the latest quarter's revenue growth stands in (the UNP rule); no margin guide, no step;
   - diluted shares: each year from the latest filing that reports it (the filings restate the years before the 1998 split);
@@ -33,6 +36,7 @@ Usage
   python3 retro/build_all.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_all.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_all.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_all.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ALL/<AS_OF>
 """
 import argparse
@@ -170,6 +174,7 @@ def build(as_of, facts, raw, spx, engine, out):
             y = str(a["fy"])
             if a["eps_normalized"] is None:           # a loss year: reported, but out of the EPS history
                 h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["excluded_note"]})
+            h.update(eps_excluded={yy: x for yy, x in h.get("eps_excluded", {}).items() if int(yy) > a["fy"] - 10})   # a year older than the ten leaves too
             keep = lambda k, v: {yy: x for yy, x in {**h[k], **({y: v} if v is not None else {})}.items() if int(yy) > a["fy"] - 10}
             h.update(fy_label=a["fy_label"], eps_normalized=keep("eps_normalized", a["eps_normalized"]),
                      revenue_usd_b=keep("revenue_usd_b", a["revenue_usd_b"]), diluted_shares_m=keep("diluted_shares_m", a["diluted_shares_m"]),

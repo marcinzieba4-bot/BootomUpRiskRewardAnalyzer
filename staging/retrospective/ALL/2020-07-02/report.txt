@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  ALL  ·  The Allstate Corporation  ·  $94.09  ·  RETROSPECTIVE as of 2020-07-02
+  Signal: ◉ BUY   Ratio B: 0.22x   Adj gap: +0.96  [UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2020-07-02; latest print Q1 2020 (2020-05-06)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Property-Liability            $ 35.38  $35.38  $38.27    +0.00    +2.89
+    +11.8% total revenues in FY19
+  Service Businesses            $  1.37  $ 1.37  $ 1.48    +0.00    +0.11
+    +25.0% total revenues in FY19
+  Allstate Life                 $  1.82  $ 1.82  $ 1.97    +0.00    +0.15
+    +3.0% total revenues in FY19
+  Allstate Benefits             $  1.14  $ 1.14  $ 1.23    +0.00    +0.09
+    +3.1% total revenues in FY19
+  Allstate Annuities            $  1.17  $ 1.17  $ 1.27    +0.00    +0.10
+    +35.0% total revenues in FY19
+  Corporate and Other           $  0.09  $ 0.09  $ 0.09    +0.00    +0.00
+    +184.8% total revenues in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 40.97  $40.97  $44.31    +0.00    +3.34
+  FY2020E = FY19 $44.675B × (1 − 8.3%: the Q1 2020 revenue growth (no Q2 2020 guide), YoY, applied to the year (no FY20 revenue guide)); split pro rata to FY19 total revenues by segment, Service Businesses without intersegment revenues (FY19 growth)
+  Q1 2020 (2020-05-06): total revenues $10.076B -8.3% YoY (-12.2% QoQ); premiums and contract charges +4.5% (property-liability written +3.2%); net investment income -35.0%;
+  combined ratio 84.9% (-690.0bp); pre-tax margin 6.56% (-818.1bp); book value per share +9.6%; EPS $1.59 vs $3.74
+  Revenue: total revenues $10,076M vs $10,990M a year earlier (-8.3%), realized capital gains (losses) of $(462)M vs $662M in; insurance premiums and contract charges $9,852M (+4.5%), of which property and casualty premiums earned $9,235M vs $8,802M and life premiums and contract charges $617M vs $628M; property-liability premiums written $8,592M (+3.2%), net investment income $421M (-35.0%); Property-Liability combined ratio 84.9% vs 91.8%, of which catastrophes +2.4 vs +8.0 points ($211M vs $680M pre-tax) and prior year non-catastrophe reserve reestimates +0.3 vs -0.4 points; quarter EPS $1.59 vs $3.74 (diluted); adjusted net income per diluted share $3.54 vs $2.30, without realized capital gains and losses (display only); 322.4M average diluted shares in the quarter vs 337.5M a year earlier; book value per share $69.67 vs $63.59; the quarter's costs include a premium refund for the pandemic: 'Shelter-in-Place Payback expense | 210 | —'
+  Q2 2020: no revenue, EPS or margin guide in numbers in any filing for FY20; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2020E EPS check:  $40.970B × 13.6% pre-tax × (1−20.4%) ÷ 0.322B  =  $13.79  (FY2020E: no EPS guide in any filing, FY19's $14.03 stands)
+  FY2022E BEAR check: $40.970B × 13.6% ÷ 0.288B  =  $15.46  (scenario $5.21)
+  FY2022E BULL check: $44.310B × 14.0% ÷ 0.288B  =  $17.21  (scenario $22.48)
+  Every 1pp of pre-tax margin ≈ $1.012 EPS ≈ $12.04/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and contract charges          -2.0%     ≥1.0%     ≥4.0%    ≥11.0%     +4.5%  ▲ BULL  ███░
+  Property-Liability combined ratio   +2000.0bp  ≤940.0bp  ≤-120.0bp  ≤-1880.0bp  -690.0bp  ▲ BULL  ███░
+  Net investment income growth           -3.0%     ≥1.0%     ≥5.0%    ≥13.0%    -35.0%  ⚠ BEAR  █░░░
+  Book value per share growth           -15.0%    ≥-2.0%    ≥11.0%    ≥21.0%     +9.6%  ◦ BASE  ██░░
+  Pre-tax margin change               -1590.0bp  ≥-760.0bp   ≥70.0bp  ≥1420.0bp  -818.1bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   1.49 / 4.00  (back-solved from $94.09 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.45  →  Gap +0.96  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 total revenues +12.2%, premiums and contract charges +5.7%, Property-Liability combined ratio 92.0%; Q1 combined ratio 84.9% (-690bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 6.7x FY20E vs a 11.9x 10-yr median (4th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q1 2020 revenue growth (no Q2 2020 guide) -8.3% vs a 3.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Book value $69.67 a share (+9.6% YoY) at the end of Q1 2020 (FY19 $73.12), dividend $2.16 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and contract charges          +4.5%     -2.0%   -6.5%  Premiums shrink as policies in force …
+  Property-Liability combined ratio   -690.0bp  +2000.0bp  +2690.0bp  Losses and expenses take more of prem…
+  Net investment income growth          -35.0%     -3.0%  +32.0%  Yields and invested assets fall
+  Book value per share growth            +9.6%    -15.0%  -24.6%  Investment marks and losses erode cap…
+  Pre-tax margin change               -818.1bp  -1590.0bp  -771.9bp  Realized losses and claims outrun rev…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$89.18  (model)  /  $36.99 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: revenue went from +21.0% (Q4 2019) to -8.3% YoY (Q1 2020), -12.2% on the quarter before;
+  the bear case needs the combined ratio (-690.0bp YoY now) rising further
+  and book value (+9.6% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment losses show up in book value and, once realized, in revenues.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $14.03  (FY2020E: no EPS guide in any filing, FY19's $14.03 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2010 16.2x, 2011 15.1x, 2012 5.9x, 2013 8.6x, 2014 10.5x, 2015 10.8x, 2016 12.9x, 2017 7.8x, 2018 13.6x, 2019 5.7x, 2020 5.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $140.30/share
+  Current $94.09 vs Updated EPP $140.30:  -33%  ✓ BELOW panic floor — deep-value zone
+  Bear $36.99 vs Updated EPP $140.30:  -74%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and contract charges                  1.0       -3.5   BASE floor (vs +4 now)
+  Property-Liability combined ratio            940.0    +1630.0   BASE floor (vs -690 now)
+  Net investment income growth                   1.0      +36.0   BASE floor (vs -35 now)
+  Book value per share growth                   -2.0      -11.6   BASE floor (vs +10 now)
+  Pre-tax margin change                       -760.0      +58.1   BASE floor (vs -818 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $14.03 × (1+0.0%)² = $14.03
+  At 11x P/E (conservative):  $154.33/share
+  + Cumul. dividends (2yr):  +$4.45/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $154.33  (▲60.24 from $94.09)
+  Conservative total return:  +69% over 2yr  = +34%/yr
+
+  At 6.7x the multiple is already near its 11x median, so the conservative
+  case is a growth question: breakeven at 11x needs FY2022E EPS of $8.15,
+  i.e. -23.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $64.13  –  $125.92  (at 48th pct of range)
+  Annual dividend:      $2.16/share  (yield 2.3%)
+  Realized vol:         42% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.06
+  1-sigma range (1yr):  $54.38  –  $133.80  ($94.09 ± 42%)
+  2-sigma range (1yr):  $14.68  –  $173.50
+  ────────────────────────────────────────────────────────────
+  Bear $36.99 requires:  ~1.4σ price move  (within normal vol range)
+  An insurer whose earnings follow the underwriting cycle, catastrophes and markets: the stock is +28% off its March
+  low (52 weeks) while revenue went from +21.0% (Q4 2019) to -8.3% YoY (Q1 2020), -12.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        5.21    7.1x  $  36.99    16.3%     53.9%   -37.7pp  EPS -39.0%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE       13.27   11.9x  $ 157.91    56.8%     34.4%   +22.4pp  EPS -2.7%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       22.48   15.6x  $ 350.69    22.7%      9.8%   +12.8pp  EPS +26.6%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      44.99   17.8x  $ 800.82     4.3%      1.9%    +2.4pp  EPS +79.1%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $209.56  /  Market EV: $123.66  /  Current: $94.09
+  Conservative EV (2yr, ④): $154.33 + $4.45 divs = $158.78 total value
+  Downside (→ Bear $36.99): 60.7%   Upside (→ Bull $350.69): 272.7%   Ratio B 0.22x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $94.09 the market needs $124.43 in two years —
+  at or below the BASE case. That is a market composite of 1.49 against a model
+  read of 2.45: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.22x     -33%    +0.96  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.16x     -33%    +1.12  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.34x     -33%    +0.72  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.21x     -33%    +0.98  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.24x     -33%    +0.93  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.22x     -33%    +1.26  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.22x     -48%    +0.96  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.22x     -33%    +1.02  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2020 earnings (late July or early August) — revenue against the Q1 2020 revenue growth (no Q2 2020 guide): -8.3% YoY
+  (2) Underwriting — the combined ratio was 84.9% in Q1 2020 (-690.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY20 outlook — none in any filing
+  (4) Book value — $69.67 a share at the end of Q1 2020 (+9.6% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 7x — dividend $2.16 a year, $0.54 a quarter ('On February 20, 2020, we declared a common shareholder dividend of $0.54, payable on April 1, 2020.' FY2019 10-K); book value $69.67 a share at the end of Q1 2020; 'In the first quarter we generated strong returns on capital and plan to continue share repurchases under the current $3 billion program, which is expected to be completed by the end of 2021' (Q1 2020 release); 'has closed its acquisition of InfoArmor Inc., a leading provider of employee identity protection coverage' (release of 2018-10-05); 'given improved financial market conditions and the success of Allstate’s efforts to maintain strong capital and liquidity positions, we have elected not to participate' (release of 2009-05-19); '2013 included previously announced settlement charges of $103 million, after-tax, related to the level of lump sum pension benefit payments made to retiring employees (“settlement charges”) in the quarter' (Q4 2013 release)
+  ◉ BUY  |  EPP floor $140.30  |  ADD below ~$134.22  |  TRIM above $350.69
+════════════════════════════════════════════════════════════════════════
+
