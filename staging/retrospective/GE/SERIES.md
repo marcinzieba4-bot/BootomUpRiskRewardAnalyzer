@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $91.45 | General Electric Company, Q3 2021 results | 2.45 | +1.55 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.4% | +68.5pp | +41.9% | ✓ |
 | 2021-12-23 | $94.00 | General Electric Company, Q3 2021 results | 2.45 | +1.51 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.3% | +69.9pp | +39.8% | ✓ |
 | 2021-12-31 | $94.47 | General Electric Company, Q3 2021 results | 2.45 | +1.49 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.8% | +71.0pp | +40.5% | ✓ |
+| 2022-01-07 | $101.40 | General Electric Company, Q3 2021 results | 2.45 | +1.38 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.3% | +57.1pp | +32.0% | ✓ |
+| 2022-01-14 | $103.16 | General Electric Company, Q3 2021 results | 2.45 | +1.35 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +61.9% | +56.5pp | +31.0% | ✓ |
+| 2022-01-21 | $96.30 | General Electric Company, Q3 2021 results | 2.45 | +1.46 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.4% | +60.3pp | +41.4% | ✓ |
+| 2022-01-26 | $89.32 | General Electric Company, Q4 and full-year 2021 results | 1.85 | +1.27 | -0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +89.0% | +73.5pp | +53.7% | ✓ |
+| 2022-02-04 | $99.01 | General Electric Company, Q4 and full-year 2021 results | 1.85 | +1.27 | -0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +77.4% | +64.3pp | +40.2% | ✓ |
+| 2022-02-11 | $96.83 | General Electric Company, Q4 and full-year 2021 results | 1.85 | +1.28 | -0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +85.0% | +68.3pp | +44.8% | ✓ |
+| 2022-02-18 | $92.69 | General Electric Company, Q4 and full-year 2021 results | 1.85 | +1.28 | -0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +106.9% | +88.9pp | +53.0% | ✓ |
+| 2022-02-25 | $96.37 | General Electric Company, Q4 and full-year 2021 results | 1.85 | +1.28 | -0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +104.6% | +85.6pp | +48.6% | ✓ |
+| 2022-03-04 | $89.14 | General Electric Company, Q4 and full-year 2021 results | 1.85 | +1.28 | -0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +132.2% | +110.7pp | +63.0% | ✓ |
+| 2022-03-11 | $92.28 | General Electric Company, Q4 and full-year 2021 results | 1.85 | +1.28 | -0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +131.9% | +107.1pp | +59.5% | ✓ |
+| 2022-03-18 | $95.59 | General Electric Company, Q4 and full-year 2021 results | 1.85 | +1.06 | -0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +128.4% | +110.0pp | +56.1% | ✓ |
+| 2022-03-25 | $94.02 | General Electric Company, Q4 and full-year 2021 results | 1.85 | +1.06 | -0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +137.1% | +119.3pp | +60.9% | ✓ |
+| 2022-04-01 | $92.49 | General Electric Company, Q4 and full-year 2021 results | 1.85 | +1.06 | -0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +143.6% | +125.4pp | +65.5% | ✓ |
+| 2022-04-08 | $89.74 | General Electric Company, Q4 and full-year 2021 results | 1.85 | +1.06 | -0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +180.7% | +161.8pp | +73.1% | ✓ |
+| 2022-04-14 | $90.83 | General Electric Company, Q4 and full-year 2021 results | 1.85 | +1.06 | -0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +174.5% | +154.8pp | +73.4% | ✓ |
+| 2022-04-22 | $89.07 | General Electric Company, Q4 and full-year 2021 results | 1.85 | +1.28 | -0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +171.9% | +151.5pp | +79.9% | ✓ |
+| 2022-04-27 | $78.21 | General Electric Company, Q1 2022 results | 2.00 | +1.49 | -0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +234.6% | +209.6pp | +107.6% | ✓ |
+| 2022-05-06 | $78.23 | General Electric Company, Q1 2022 results | 2.00 | +1.38 | -0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +246.0% | +217.3pp | +111.6% | ✓ |
+| 2022-05-13 | $75.05 | General Electric Company, Q1 2022 results | 2.00 | +1.38 | -0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +242.6% | +209.6pp | +124.2% | ✓ |
+| 2022-05-20 | $75.25 | General Electric Company, Q1 2022 results | 2.00 | +1.38 | -0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +241.2% | +201.8pp | +127.0% | ✓ |
+| 2022-05-27 | $78.76 | General Electric Company, Q1 2022 results | 2.00 | +1.27 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +242.4% | +211.7pp | +119.7% | ✓ |
+| 2022-06-03 | $76.97 | General Electric Company, Q1 2022 results | 2.00 | +1.27 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +238.1% | +206.4pp | +128.1% | ✓ |
+| 2022-06-10 | $71.23 | General Electric Company, Q1 2022 results | 2.00 | +1.49 | -0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +268.5% | +227.7pp | +149.9% | ✓ |
+| 2022-06-17 | $66.00 | General Electric Company, Q1 2022 results | 2.00 | +1.49 | -0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +298.6% | +245.9pp | +173.3% | ✓ |
+| 2022-06-24 | $67.08 | General Electric Company, Q1 2022 results | 2.00 | +1.49 | -0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +285.8% | +243.2pp | +172.0% | ✓ |
+| 2022-07-01 | $63.54 | General Electric Company, Q1 2022 results | 2.00 | +1.27 | -0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +303.2% | +256.6pp | +190.9% | ✓ |
+| 2022-07-08 | $63.25 | General Electric Company, Q1 2022 results | 2.00 | +1.27 | -0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +316.6% | +270.3pp | +195.3% | ✓ |
+| 2022-07-15 | $62.86 | General Electric Company, Q1 2022 results | 2.00 | +1.38 | -0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +309.8% | +260.5pp | +200.9% | ✓ |
+| 2022-07-22 | $68.19 | General Electric Company, Q1 2022 results | 2.00 | +1.38 | -0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +285.3% | +241.5pp | +180.7% | ✓ |
+| 2022-07-27 | $71.58 | General Electric Company, Q2 2022 results | 2.60 | +2.04 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +282.8% | +243.7pp | +170.1% | ✓ |
+| 2022-08-05 | $74.36 | General Electric Company, Q2 2022 results | 2.60 | +2.14 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +243.8% | +215.4pp | +163.9% | ✓ |
+| 2022-08-12 | $79.93 | General Electric Company, Q2 2022 results | 2.60 | +2.14 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +236.9% | +208.9pp | +148.5% | ✓ |
+| 2022-08-19 | $77.72 | General Electric Company, Q2 2022 results | 2.60 | +2.04 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +254.9% | +219.2pp | +158.8% | ✓ |
+| 2022-08-26 | $75.27 | General Electric Company, Q2 2022 results | 2.60 | +2.04 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +267.1% | +225.4pp | +170.7% | ✓ |
+| 2022-09-02 | $72.43 | General Electric Company, Q2 2022 results | 2.60 | +1.92 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +289.0% | +241.9pp | +184.5% | ✓ |
+| 2022-09-09 | $74.04 | General Electric Company, Q2 2022 results | 2.60 | +1.92 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +260.4% | +222.8pp | +181.2% | ✓ |
+| 2022-09-16 | $66.39 | General Electric Company, Q2 2022 results | 2.60 | +2.14 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +340.9% | +291.8pp | +217.5% | ✓ |
+| 2022-09-23 | $64.55 | General Electric Company, Q2 2022 results | 2.60 | +2.04 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +371.4% | +312.9pp | +231.2% | ✓ |
+| 2022-09-30 | $61.91 | General Electric Company, Q2 2022 results | 2.60 | +2.14 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +391.9% | +327.5pp | +250.4% | ✓ |
+| 2022-10-07 | $64.56 | General Electric Company, Q2 2022 results | 2.60 | +2.14 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +365.2% | +304.9pp | +241.0% | ✓ |
+| 2022-10-14 | $67.57 | General Electric Company, Q2 2022 results | 2.60 | +2.04 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +360.3% | +293.1pp | +230.5% | ✓ |
+| 2022-10-21 | $72.82 | General Electric Company, Q2 2022 results | 2.60 | +2.04 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +330.6% | +271.1pp | +211.4% | ✓ |
+| 2022-10-26 | $75.46 | General Electric Company, Q3 2022 results | 1.50 | +0.95 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +283.4% | +228.3pp | +203.6% | ✓ |
+| 2022-11-04 | $81.07 | General Electric Company, Q3 2022 results | 1.50 | +0.74 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +242.3% | +187.3pp | +186.7% | ✓ |
+| 2022-11-11 | $86.31 | General Electric Company, Q3 2022 results | 1.50 | +0.68 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +245.4% | +191.7pp | +172.6% | ✓ |
+| 2022-11-18 | $85.48 | General Electric Company, Q3 2022 results | 1.50 | +0.69 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +235.5% | +183.6pp | +178.5% | ✓ |
+| 2022-11-25 | $88.14 | General Electric Company, Q3 2022 results | 1.50 | +0.66 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +230.3% | +178.4pp | +172.7% | ✓ |
+| 2022-12-02 | $86.88 | General Electric Company, Q3 2022 results | 1.50 | +0.67 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +235.5% | +183.8pp | +179.6% | ✓ |
+| 2022-12-09 | $81.45 | General Electric Company, Q3 2022 results | 1.50 | +0.74 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +239.9% | +182.7pp | +201.4% | ✓ |
+| 2022-12-16 | $77.65 | General Electric Company, Q3 2022 results | 1.50 | +0.79 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +245.0% | +183.6pp | +219.1% | ✓ |
+| 2022-12-23 | $81.79 | General Electric Company, Q3 2022 results | 1.50 | +0.73 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +233.8% | +175.0pp | +205.5% | ✓ |
+| 2022-12-30 | $83.79 | General Electric Company, Q3 2022 results | 1.50 | +0.71 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +224.6% | +167.3pp | +200.3% | ✓ |
+| 2023-01-06 | $71.94 | General Electric Company, Q3 2022 results | 1.50 | +1.05 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +202.8% | +145.8pp | +175.0% | ✓ |
+| 2023-01-13 | $80.20 | General Electric Company, Q3 2022 results | 1.50 | +0.75 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +170.2% | +120.9pp | +148.7% | ✓ |
+| 2023-01-20 | $77.68 | General Electric Company, Q3 2022 results | 1.50 | +0.78 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +197.2% | +142.8pp | +158.8% | ✓ |
+| 2023-01-25 | $80.79 | General Electric Company, Q4 and full-year 2022 results | 2.45 | +1.90 | -0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +207.3% | +152.0pp | +151.0% | ✓ |
+| 2023-02-03 | $81.96 | General Electric Company, Q4 and full-year 2022 results | 2.45 | +1.90 | -0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +214.1% | +165.9pp | +150.9% | ✓ |
+| 2023-02-10 | $81.29 | General Electric Company, Q4 and full-year 2022 results | 2.45 | +1.90 | -0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +218.4% | +166.9pp | +155.9% | ✓ |
+| 2023-02-17 | $83.04 | General Electric Company, Q4 and full-year 2022 results | 2.45 | +1.96 | -0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +216.3% | +163.3pp | +153.0% | ✓ |
+| 2023-02-24 | $83.55 | General Electric Company, Q4 and full-year 2022 results | 2.45 | +1.96 | -0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +200.1% | +145.9pp | +153.7% | ✓ |
+| 2023-03-03 | $86.38 | General Electric Company, Q4 and full-year 2022 results | 2.45 | +1.96 | -0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +195.0% | +147.1pp | +147.7% | ✓ |
+| 2023-03-10 | $91.00 | General Electric Company, Q4 and full-year 2022 results | 2.45 | +1.96 | -0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +166.8% | +118.0pp | +137.0% | ✓ |
+| 2023-03-17 | $90.29 | General Electric Company, Q4 and full-year 2022 results | 2.45 | +1.96 | -0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +182.7% | +134.1pp | +140.5% | ✓ |
+| 2023-03-24 | $91.37 | General Electric Company, Q4 and full-year 2022 results | 2.45 | +1.78 | -0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +190.6% | +142.0pp | +139.5% | ✓ |
+| 2023-03-31 | $95.60 | General Electric Company, Q4 and full-year 2022 results | 2.45 | +1.78 | -0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +164.2% | +125.0pp | +130.3% | ✓ |
+| 2023-04-06 | $93.60 | General Electric Company, Q4 and full-year 2022 results | 2.45 | +1.96 | -0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +125.5% | +98.7pp | +136.5% | ✓ |
+| 2023-04-14 | $95.44 | General Electric Company, Q4 and full-year 2022 results | 2.45 | +1.96 | -0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +146.4% | +112.3pp | +132.5% | ✓ |
+| 2023-04-21 | $99.51 | General Electric Company, Q4 and full-year 2022 results | 2.45 | +1.96 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +126.7% | +98.6pp | +123.7% | ✓ |
+| 2023-04-26 | $96.21 | General Electric Company, Q1 2023 results | 2.95 | +2.50 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +160.6% | +121.0pp | +132.2% | ✓ |
+| 2023-05-05 | $100.24 | General Electric Company, Q1 2023 results | 2.95 | +2.50 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +163.3% | +123.3pp | +124.0% | ✓ |
+| 2023-05-12 | $98.80 | General Electric Company, Q1 2023 results | 2.95 | +2.50 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +179.8% | +134.8pp | +128.5% | ✓ |
+| 2023-05-19 | $104.26 | General Electric Company, Q1 2023 results | 2.95 | +2.50 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +184.8% | +139.4pp | +118.1% | ✓ |
+| 2023-05-26 | $102.74 | General Electric Company, Q1 2023 results | 2.95 | +2.50 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +185.9% | +144.8pp | +122.8% | ✓ |
+| 2023-06-02 | $105.80 | General Electric Company, Q1 2023 results | 2.95 | +2.40 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +195.1% | +153.3pp | +118.2% | ✓ |
+| 2023-06-09 | $106.30 | General Electric Company, Q1 2023 results | 2.95 | +2.50 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +198.3% | +155.6pp | +119.3% | ✓ |
+| 2023-06-16 | $106.29 | General Electric Company, Q1 2023 results | 2.95 | +2.50 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +180.8% | +140.9pp | +121.2% | ✓ |
+| 2023-06-23 | $103.78 | General Electric Company, Q1 2023 results | 2.95 | +2.50 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +201.2% | +159.4pp | +128.0% | ✓ |
+| 2023-06-30 | $109.85 | General Electric Company, Q1 2023 results | 2.95 | +2.24 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +195.5% | +153.0pp | +117.5% | ✓ |
+| 2023-07-07 | $108.27 | General Electric Company, Q1 2023 results | 2.95 | +2.24 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +190.1% | +145.4pp | +122.3% | ✓ |
+| 2023-07-14 | $110.28 | General Electric Company, Q1 2023 results | 2.95 | +2.21 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +200.3% | +158.1pp | +120.3% | ✓ |
+| 2023-07-21 | $110.33 | General Electric Company, Q1 2023 results | 2.95 | +2.21 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +200.8% | +158.6pp | +122.6% | ✓ |
+| 2023-07-26 | $114.72 | General Electric Company, Q2 2023 results | 3.00 | +2.25 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +198.8% | +155.8pp | +115.9% | ✓ |
+| 2023-08-04 | $113.06 | General Electric Company, Q2 2023 results | 3.00 | +2.27 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +208.3% | +163.9pp | +121.7% | ✓ |
+| 2023-08-11 | $114.60 | General Electric Company, Q2 2023 results | 3.00 | +2.25 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +203.0% | +157.2pp | +121.2% | ✓ |
+| 2023-08-18 | $111.79 | General Electric Company, Q2 2023 results | 3.00 | +2.28 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +203.1% | +152.5pp | +129.0% | ✓ |
+| 2023-08-25 | $111.97 | General Electric Company, Q2 2023 results | 3.00 | +2.28 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +200.6% | +151.3pp | +130.8% | ✓ |
+| 2023-09-01 | $114.24 | General Electric Company, Q2 2023 results | 3.00 | +2.25 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +204.0% | +157.9pp | +128.2% | ✓ |
+| 2023-09-08 | $111.72 | General Electric Company, Q2 2023 results | 3.00 | +2.28 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +211.8% | +163.0pp | +135.7% | ✓ |
+| 2023-09-15 | $115.49 | General Electric Company, Q2 2023 results | 3.00 | +2.23 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +213.3% | +161.4pp | +130.4% | ✓ |
+| 2023-09-22 | $111.25 | General Electric Company, Q2 2023 results | 3.00 | +2.29 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +241.3% | +183.0pp | +141.7% | ✓ |
+| 2023-09-29 | $110.55 | General Electric Company, Q2 2023 results | 3.00 | +2.29 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +235.4% | +176.8pp | +145.8% | ✓ |
+| 2023-10-06 | $111.47 | General Electric Company, Q2 2023 results | 3.00 | +2.28 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +237.8% | +178.1pp | +146.3% | ✓ |
+| 2023-10-13 | $109.38 | General Electric Company, Q2 2023 results | 3.00 | +2.55 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +243.4% | +186.5pp | +153.5% | ✓ |
+| 2023-10-20 | $106.08 | General Electric Company, Q2 2023 results | 3.00 | +2.55 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +260.2% | +197.4pp | +164.0% | ✓ |
+| 2023-10-25 | $111.20 | General Electric Company, Q3 2023 results | 3.70 | +3.25 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +245.0% | +179.3pp | +154.2% | ✓ |
+| 2023-11-03 | $108.92 | General Electric Company, Q3 2023 results | 3.70 | +3.25 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +257.6% | +197.2pp | +163.1% | ✓ |
+| 2023-11-10 | $115.27 | General Electric Company, Q3 2023 results | 3.70 | +2.93 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +241.5% | +183.6pp | +151.4% | ✓ |
+| 2023-11-17 | $119.93 | General Electric Company, Q3 2023 results | 3.70 | +2.87 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +215.9% | +165.1pp | +144.2% | ✓ |
+| 2023-11-24 | $119.97 | General Electric Company, Q3 2023 results | 3.70 | +2.87 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +209.5% | +159.5pp | +146.5% | ✓ |
+| 2023-12-01 | $122.50 | General Electric Company, Q3 2023 results | 3.70 | +2.83 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +197.4% | +146.1pp | +143.3% | ✓ |
+| 2023-12-08 | $120.59 | General Electric Company, Q3 2023 results | 3.70 | +2.85 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +200.8% | +149.1pp | +149.4% | ✓ |
+| 2023-12-15 | $123.23 | General Electric Company, Q3 2023 results | 3.70 | +2.82 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +208.3% | +160.7pp | +146.6% | ✓ |
+| 2023-12-22 | $126.69 | General Electric Company, Q3 2023 results | 3.70 | +2.79 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +213.5% | +165.9pp | +142.6% | ✓ |
+| 2023-12-29 | $127.63 | General Electric Company, Q3 2023 results | 3.70 | +2.78 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +208.4% | +160.7pp | +143.0% | ✓ |
+| 2024-01-05 | $126.29 | General Electric Company, Q3 2023 results | 3.70 | +2.79 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +224.3% | +174.3pp | +148.0% | ✓ |
+| 2024-01-12 | $129.79 | General Electric Company, Q3 2023 results | 3.70 | +2.75 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +215.4% | +166.6pp | +143.9% | ✓ |
+| 2024-01-19 | $129.81 | General Electric Company, Q3 2023 results | 3.70 | +2.74 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +216.3% | +170.0pp | +146.3% | ✓ |
+| 2024-01-24 | $129.93 | General Electric Company, Q4 and full-year 2023 results | 2.85 | +2.18 | -0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +185.9% | +140.9pp | +147.8% | ✓ |
+| 2024-02-02 | $136.54 | General Electric Company, Q4 and full-year 2023 results | 2.85 | +2.18 | -0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +185.6% | +142.1pp | +137.8% | ✓ |
+| 2024-02-09 | $139.28 | General Electric Company, Q4 and full-year 2023 results | 2.85 | +2.18 | -0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +187.3% | +145.9pp | +135.1% | ✓ |
+| 2024-02-16 | $149.16 | General Electric Company, Q4 and full-year 2023 results | 2.85 | +1.84 | -0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +167.1% | +127.8pp | +121.1% | ✓ |
+| 2024-02-23 | $153.33 | General Electric Company, Q4 and full-year 2023 results | 2.85 | +1.76 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +179.1% | +141.9pp | +117.0% | ✓ |
+| 2024-03-01 | $158.65 | General Electric Company, Q4 and full-year 2023 results | 2.85 | +1.67 | 0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +172.3% | +135.8pp | +111.7% | ✓ |
+| 2024-03-08 | $167.96 | General Electric Company, Q4 and full-year 2023 results | 2.85 | +1.46 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +143.0% | +108.8pp | +102.0% | ✓ |
+| 2024-03-15 | $168.89 | General Electric Company, Q4 and full-year 2023 results | 2.85 | +1.44 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +124.6% | +92.2pp | +102.7% | ✓ |
+| 2024-03-22 | $175.15 | General Electric Company, Q4 and full-year 2023 results | 2.85 | +1.30 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +107.3% | +80.1pp | +96.8% | ✓ |
+| 2024-03-28 | $175.53 | General Electric Company, Q4 and full-year 2023 results | 2.85 | +1.33 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +104.0% | +80.0pp | +97.5% | ✓ |
+| 2024-04-05 | $156.30 | General Electric Company, Q4 and full-year 2023 results | 2.85 | +1.72 | 0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +81.8% | +52.5pp | +78.2% | ✓ |
+| 2024-04-12 | $154.63 | General Electric Company, Q4 and full-year 2023 results | 2.85 | +1.75 | -0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +101.2% | +65.3pp | +81.7% | ✓ |
+| 2024-04-19 | $148.06 | General Electric Company, Q4 and full-year 2023 results | 2.85 | +1.82 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +107.3% | +60.9pp | +91.2% | ✓ |
+| 2024-04-24 | $159.19 | General Electric Company, Q1 2024 results | 2.35 | +1.04 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +80.5% | +36.4pp | +78.8% | ✓ |
+| 2024-05-03 | $164.11 | General Electric Company, Q1 2024 results | 2.35 | +0.90 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +76.3% | +32.5pp | +74.7% | ✓ |
+| 2024-05-10 | $163.38 | General Electric Company, Q1 2024 results | 2.35 | +0.93 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +83.6% | +39.1pp | +76.5% | ✓ |
+| 2024-05-17 | $159.89 | General Electric Company, Q1 2024 results | 2.35 | +1.01 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +77.8% | +35.4pp | +81.2% | ✓ |
+| 2024-05-24 | $167.33 | General Electric Company, Q1 2024 results | 2.35 | +0.78 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +82.6% | +39.0pp | +73.9% | ✓ |
+| 2024-05-31 | $165.14 | General Electric Company, Q1 2024 results | 2.35 | +0.86 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +97.7% | +51.5pp | +76.9% | ✓ |
+| 2024-06-07 | $161.92 | General Electric Company, Q1 2024 results | 2.35 | +0.97 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +104.3% | +63.4pp | +81.3% | ✓ |
+| 2024-06-14 | $155.88 | General Electric Company, Q1 2024 results | 2.35 | +1.08 | 0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +116.9% | +77.5pp | +89.5% | ✓ |
+| 2024-06-21 | $164.24 | General Electric Company, Q1 2024 results | 2.35 | +0.91 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +119.4% | +79.6pp | +80.9% | ✓ |
+| 2024-06-28 | $158.97 | General Electric Company, Q1 2024 results | 2.35 | +1.05 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +133.8% | +97.2pp | +88.4% | ✓ |
+| 2024-07-05 | $160.50 | General Electric Company, Q1 2024 results | 2.35 | +1.02 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +136.9% | +100.0pp | +87.8% | ✓ |
+| 2024-07-12 | $159.01 | General Electric Company, Q1 2024 results | 2.35 | +1.05 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +127.8% | +90.4pp | +91.0% | ✓ |
+| 2024-07-19 | $159.13 | General Electric Company, Q1 2024 results | 2.35 | +1.05 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +121.1% | +83.0pp | +92.0% | ✓ |
+| 2024-07-24 | $162.30 | General Electric Company, Q2 2024 results | 2.15 | +0.34 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +119.8% | +80.5pp | +89.1% | ✓ |
+| 2024-08-02 | $160.28 | General Electric Company, Q2 2024 results | 2.15 | +0.41 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +126.5% | +83.5pp | +92.7% | ✓ |
+| 2024-08-09 | $167.13 | General Electric Company, Q2 2024 results | 2.15 | +0.17 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +123.2% | +75.4pp | +86.0% | ✓ |
+| 2024-08-16 | $169.42 | General Electric Company, Q2 2024 results | 2.15 | +0.10 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +119.2% | +76.5pp | +84.6% | ✓ |
+| 2024-08-23 | $171.22 | General Electric Company, Q2 2024 results | 2.15 | +0.07 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +105.2% | +66.3pp | +83.7% | ✓ |
+| 2024-08-30 | $174.62 | General Electric Company, Q2 2024 results | 2.15 | -0.01 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +97.9% | +58.8pp | +81.0% | ✓ |
+| 2024-09-06 | $161.23 | General Electric Company, Q2 2024 results | 2.15 | +0.38 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +110.9% | +65.7pp | +96.6% | ✓ |
+| 2024-09-13 | $178.28 | General Electric Company, Q2 2024 results | 2.15 | -0.08 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +83.2% | +44.6pp | +78.3% | ✓ |
+| 2024-09-20 | $187.43 | General Electric Company, Q2 2024 results | 2.15 | -0.23 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +69.2% | +32.6pp | +69.8% | ✓ |
+| 2024-09-27 | $185.38 | General Electric Company, Q2 2024 results | 2.15 | -0.17 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +77.9% | +40.3pp | +71.9% | ✓ |
+| 2024-10-04 | $187.08 | General Electric Company, Q2 2024 results | 2.15 | -0.21 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +66.9% | +30.0pp | +70.5% | ✓ |
+| 2024-10-11 | $191.16 | General Electric Company, Q2 2024 results | 2.15 | -0.31 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +62.9% | +26.0pp | +67.0% | ✓ |
+| 2024-10-18 | $192.61 | General Electric Company, Q2 2024 results | 2.15 | -0.35 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +64.6% | +31.5pp | +65.8% | ✓ |
+| 2024-10-23 | $181.69 | General Electric Company, Q3 2024 results | 2.45 | +0.39 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +58.9% | +24.9pp | +75.7% | ✓ |
+| 2024-11-01 | $171.70 | General Electric Company, Q3 2024 results | 2.45 | +0.65 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +77.6% | +42.7pp | +85.8% | ✓ |
+| 2024-11-08 | $184.81 | General Electric Company, Q3 2024 results | 2.45 | +0.31 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +76.6% | +51.2pp | +72.8% | ✓ |
+| 2024-11-15 | $176.93 | General Electric Company, Q3 2024 results | 2.45 | +0.50 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +89.3% | +58.0pp | +80.8% | ✓ |
+| 2024-11-22 | $181.15 | General Electric Company, Q3 2024 results | 2.45 | +0.40 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +72.6% | +54.3pp | +76.9% | ✓ |
+| 2024-11-29 | $182.16 | General Electric Company, Q3 2024 results | 2.45 | +0.38 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +79.6% | +56.2pp | +76.1% | ✓ |
+| 2024-12-06 | $175.58 | General Electric Company, Q3 2024 results | 2.45 | +0.55 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +93.6% | +71.4pp | +83.3% | ✓ |
+| 2024-12-13 | $166.01 | General Electric Company, Q3 2024 results | 2.45 | +0.87 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +110.4% | +91.2pp | +94.4% | ✓ |
+| 2024-12-20 | $168.37 | General Electric Company, Q3 2024 results | 2.45 | +0.80 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +103.5% | +77.8pp | +92.1% | ✓ |
+| 2024-12-27 | $170.08 | General Electric Company, Q3 2024 results | 2.45 | +0.73 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +90.5% | - |
+| 2025-01-03 | $171.96 | General Electric Company, Q3 2024 results | 2.45 | +0.63 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +88.5% | - |
+| 2025-01-10 | $171.69 | General Electric Company, Q3 2024 results | 2.45 | +0.65 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +88.8% | - |
+| 2025-01-17 | $182.85 | General Electric Company, Q3 2024 results | 2.45 | +0.33 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +77.3% | - |
+| 2025-01-24 | $196.75 | General Electric Company, Q4 and full-year 2024 results | 2.95 | +1.10 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +65.0% | - |
+| 2025-01-31 | $203.57 | General Electric Company, Q4 and full-year 2024 results | 2.95 | +0.98 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +59.7% | - |
+| 2025-02-07 | $205.28 | General Electric Company, Q4 and full-year 2024 results | 2.95 | +0.97 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +58.6% | - |
+| 2025-02-14 | $208.27 | General Electric Company, Q4 and full-year 2024 results | 2.95 | +0.91 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +56.4% | - |
+| 2025-02-21 | $199.83 | General Electric Company, Q4 and full-year 2024 results | 2.95 | +1.14 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +62.9% | - |
+| 2025-02-28 | $206.98 | General Electric Company, Q4 and full-year 2024 results | 2.95 | +0.98 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +57.1% | - |
+| 2025-03-07 | $193.85 | General Electric Company, Q4 and full-year 2024 results | 2.95 | +1.26 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +67.6% | - |
+| 2025-03-14 | $197.11 | General Electric Company, Q4 and full-year 2024 results | 2.95 | +1.19 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +65.0% | - |
+| 2025-03-21 | $204.13 | General Electric Company, Q4 and full-year 2024 results | 2.95 | +1.03 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +59.7% | - |
+| 2025-03-28 | $199.88 | General Electric Company, Q4 and full-year 2024 results | 2.95 | +1.17 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +63.5% | - |
+| 2025-04-04 | $166.81 | General Electric Company, Q4 and full-year 2024 results | 2.95 | +1.75 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +96.5% | - |
+| 2025-04-11 | $181.67 | General Electric Company, Q4 and full-year 2024 results | 2.95 | +1.49 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +80.9% | - |
+| 2025-04-17 | $181.79 | General Electric Company, Q4 and full-year 2024 results | 2.95 | +1.48 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +81.1% | - |
+| 2025-04-23 | $193.68 | General Electric Company, Q1 2025 results | 2.65 | +0.73 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +70.4% | - |
+| 2025-05-02 | $207.70 | General Electric Company, Q1 2025 results | 2.65 | +0.43 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +59.7% | - |
+| 2025-05-09 | $214.96 | General Electric Company, Q1 2025 results | 2.65 | +0.28 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +54.9% | - |
+| 2025-05-16 | $231.78 | General Electric Company, Q1 2025 results | 2.65 | -0.55 | 0.91x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | - | - | +44.2% | - |
+| 2025-05-23 | $232.79 | General Electric Company, Q1 2025 results | 2.65 | -0.60 | 0.93x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | +44.1% | - |
+| 2025-05-30 | $245.91 | General Electric Company, Q1 2025 results | 2.65 | -1.07 | 1.31x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +36.6% | - |
+| 2025-06-06 | $255.63 | General Electric Company, Q1 2025 results | 2.65 | -1.11 | 1.68x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +31.6% | - |
+| 2025-06-13 | $236.60 | General Electric Company, Q1 2025 results | 2.65 | -0.78 | 1.02x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | +42.3% | - |
+| 2025-06-20 | $239.37 | General Electric Company, Q1 2025 results | 2.65 | -0.96 | 1.09x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | +40.5% | - |
+| 2025-06-27 | $254.51 | General Electric Company, Q1 2025 results | 2.65 | -1.11 | 1.63x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +31.7% | - |
+| 2025-07-03 | $246.88 | General Electric Company, Q1 2025 results | 2.65 | -1.08 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +35.2% | - |
+| 2025-07-11 | $255.42 | General Electric Company, Q1 2025 results | 2.65 | -1.11 | 1.67x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +30.2% | - |
+| 2025-07-18 | $263.27 | General Electric Company, Q2 2025 results | 3.15 | +0.47 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | +26.0% | - |
+| 2025-07-25 | $271.59 | General Electric Company, Q2 2025 results | 3.15 | +0.10 | 1.09x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +21.9% | - |
+| 2025-08-01 | $269.38 | General Electric Company, Q2 2025 results | 3.15 | +0.25 | 1.05x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | +22.4% | - |
+| 2025-08-08 | $275.01 | General Electric Company, Q2 2025 results | 3.15 | -0.02 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +19.1% | - |
+| 2025-08-15 | $267.85 | General Electric Company, Q2 2025 results | 3.15 | +0.42 | 1.00x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | +21.5% | - |
+| 2025-08-22 | $266.53 | General Electric Company, Q2 2025 results | 3.15 | +0.46 | 0.96x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | +21.3% | - |
+| 2025-08-29 | $275.20 | General Electric Company, Q2 2025 results | 3.15 | +0.05 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +17.0% | - |
+| 2025-09-05 | $279.23 | General Electric Company, Q2 2025 results | 3.15 | -0.10 | 1.21x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +15.1% | - |
+| 2025-09-12 | $281.69 | General Electric Company, Q2 2025 results | 3.15 | -0.15 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +14.0% | - |
+| 2025-09-19 | $301.14 | General Electric Company, Q2 2025 results | 3.15 | -0.62 | 1.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | +6.8% | - |
+| 2025-09-26 | $294.98 | General Electric Company, Q2 2025 results | 3.15 | -0.75 | 1.57x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | +9.0% | - |
+| 2025-10-03 | $297.00 | General Electric Company, Q2 2025 results | 3.15 | -0.70 | 1.63x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | +8.5% | - |
+| 2025-10-10 | $291.49 | General Electric Company, Q2 2025 results | 3.15 | -0.42 | 1.47x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +11.1% | - |
+| 2025-10-17 | $300.14 | General Electric Company, Q2 2025 results | 3.15 | -0.78 | 1.71x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | +8.3% | - |
+| 2025-10-22 | $297.89 | General Electric Company, Q3 2025 results | 3.30 | +0.07 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +9.9% | - |
+| 2025-10-31 | $308.95 | General Electric Company, Q3 2025 results | 3.30 | -0.31 | 1.64x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +7.5% | - |
+| 2025-11-07 | $307.27 | General Electric Company, Q3 2025 results | 3.30 | -0.21 | 1.57x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +8.7% | - |
+| 2025-11-14 | $304.82 | General Electric Company, Q3 2025 results | 3.30 | -0.08 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +9.4% | - |
+| 2025-11-21 | $287.44 | General Electric Company, Q3 2025 results | 3.30 | +0.65 | 1.11x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | +16.9% | - |
+| 2025-11-28 | $298.45 | General Electric Company, Q3 2025 results | 3.30 | +0.20 | 1.34x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +13.7% | - |
+| 2025-12-05 | $283.94 | General Electric Company, Q3 2025 results | 3.30 | +0.74 | 1.05x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +19.9% | - |
+| 2025-12-12 | $299.81 | General Electric Company, Q3 2025 results | 3.30 | +0.20 | 1.37x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +13.9% | - |
+| 2025-12-19 | $307.21 | General Electric Company, Q3 2025 results | 3.30 | -0.02 | 1.55x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +15.0% | - |
+| 2025-12-26 | $315.14 | General Electric Company, Q3 2025 results | 3.30 | -0.14 | 1.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-01-02 | $320.75 | General Electric Company, Q3 2025 results | 3.30 | -0.26 | 1.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-01-09 | $321.59 | General Electric Company, Q3 2025 results | 3.30 | -0.20 | 1.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-01-16 | $325.12 | General Electric Company, Q3 2025 results | 3.30 | -0.25 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-23 | $293.87 | General Electric Company, Q4 and full-year 2025 results | 2.55 | +0.33 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-01-30 | $306.79 | General Electric Company, Q4 and full-year 2025 results | 2.55 | +0.14 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-02-06 | $321.00 | General Electric Company, Q4 and full-year 2025 results | 2.55 | -0.28 | 0.96x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-02-13 | $315.41 | General Electric Company, Q4 and full-year 2025 results | 2.55 | -0.00 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-02-20 | $343.22 | General Electric Company, Q4 and full-year 2025 results | 2.55 | -0.99 | 1.36x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-02-27 | $342.26 | General Electric Company, Q4 and full-year 2025 results | 2.55 | -0.95 | 1.32x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-03-06 | $323.11 | General Electric Company, Q4 and full-year 2025 results | 2.55 | -0.33 | 0.98x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-03-13 | $299.69 | General Electric Company, Q4 and full-year 2025 results | 2.55 | +0.25 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-20 | $286.79 | General Electric Company, Q4 and full-year 2025 results | 2.55 | +0.41 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-27 | $282.81 | General Electric Company, Q4 and full-year 2025 results | 2.55 | +0.47 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-02 | $281.16 | General Electric Company, Q4 and full-year 2025 results | 2.55 | +0.49 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-10 | $308.35 | General Electric Company, Q4 and full-year 2025 results | 2.55 | -0.01 | 0.81x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-04-17 | $304.13 | General Electric Company, Q4 and full-year 2025 results | 2.55 | +0.15 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-04-22 | $276.29 | General Electric Company, Q1 2026 results | 2.35 | +0.71 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-01 | $286.51 | General Electric Company, Q1 2026 results | 2.35 | +0.60 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-08 | $297.15 | General Electric Company, Q1 2026 results | 2.35 | +0.43 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-15 | $281.53 | General Electric Company, Q1 2026 results | 2.35 | +0.65 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-22 | $302.84 | General Electric Company, Q1 2026 results | 2.35 | +0.33 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-29 | $323.76 | General Electric Company, Q1 2026 results | 2.35 | -0.06 | 0.75x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-06-05 | $328.00 | General Electric Company, Q1 2026 results | 2.35 | -0.10 | 0.79x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-06-12 | $335.30 | General Electric Company, Q1 2026 results | 2.35 | -0.18 | 0.87x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-06-18 | $357.64 | General Electric Company, Q1 2026 results | 2.35 | -0.62 | 1.19x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-06-26 | $369.00 | General Electric Company, Q1 2026 results | 2.35 | -0.88 | 1.39x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-07-02 | $377.52 | General Electric Company, Q1 2026 results | 2.35 | -1.05 | 1.56x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-07-10 | $359.27 | General Electric Company, Q1 2026 results | 2.35 | -0.66 | 1.21x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-07-17 | $348.83 | General Electric Company, Q2 2026 results | 2.50 | -0.74 | 1.31x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-07-24 | $353.73 | General Electric Company, Q2 2026 results | 2.50 | -0.85 | 1.41x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-07-31 | $360.07 | General Electric Company, Q2 2026 results | 2.50 | -0.99 | 1.55x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-08-07 | $370.08 | General Electric Company, Q2 2026 results | 2.50 | -1.30 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-14 | $368.38 | General Electric Company, Q2 2026 results | 2.50 | -1.21 | 1.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-21 | $348.37 | General Electric Company, Q2 2026 results | 2.50 | -0.73 | 1.30x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-08-28 | $342.58 | General Electric Company, Q2 2026 results | 2.50 | -0.58 | 1.19x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-09-04 | $337.12 | General Electric Company, Q2 2026 results | 2.50 | -0.43 | 1.10x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-09-11 | $323.66 | General Electric Company, Q2 2026 results | 2.50 | -0.12 | 0.90x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-09-18 | $314.27 | General Electric Company, Q2 2026 results | 2.50 | +0.02 | 0.78x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | - | - |
+| 2026-09-25 | $327.09 | General Electric Company, Q2 2026 results | 2.50 | -0.16 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-10-02 | $309.56 | General Electric Company, Q2 2026 results | 2.50 | +0.08 | 0.73x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | - | - |
+| 2026-10-09 | $308.20 | General Electric Company, Q2 2026 results | 2.50 | +0.09 | 0.72x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | - | - |
+| 2026-10-16 | $313.83 | General Electric Company, Q2 2026 results | 2.50 | +0.00 | 0.79x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | - | - |
+| 2026-10-21 | $295.88 | General Electric Company, Q3 2026 results | 2.70 | +0.25 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-10-30 | $301.80 | General Electric Company, Q3 2026 results | 2.70 | +0.10 | 0.89x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-11-06 | $323.24 | General Electric Company, Q3 2026 results | 2.70 | -0.63 | 1.28x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-11-13 | $331.81 | General Electric Company, Q3 2026 results | 2.70 | -0.83 | 1.49x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-11-20 | $309.62 | General Electric Company, Q3 2026 results | 2.70 | -0.27 | 1.00x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-11-27 | $323.94 | General Electric Company, Q3 2026 results | 2.70 | -0.65 | 1.29x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-12-04 | $336.82 | General Electric Company, Q3 2026 results | 2.70 | -0.99 | 1.64x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-11 | $346.19 | General Electric Company, Q3 2026 results | 2.70 | -1.07 | 1.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $339.44 | General Electric Company, Q3 2026 results | 2.70 | -1.07 | 1.73x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
