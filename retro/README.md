@@ -117568,7 +117568,7 @@ The release of 2020-04-21 was accepted that evening and counts from 2020-04-22. 
   2020-10-23) are read as out of scope. Climate change is absent from three and in risk factors of the FY2021 10-K. The watch list stays empty.
 - **Anachronisms:** no term added.
 
-**Results.** RICH and AVOID on all 209.
+**Results.** RICH and AVOID on all 209, with all eight robustness variants RICH on 208 and seven on 2020-03-20.
 
 | Dates | Print | EPS | Price | P/E (percentile) | Median | EPP floor | BASE |
 |---|---|---|---|---|---|---|---|
