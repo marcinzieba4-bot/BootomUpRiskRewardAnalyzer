@@ -6426,3 +6426,27 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   and the jury verdict of 2023 are notices. GENAI and GLP1 read, watch list empty. No offering or relisting in any filing. This is the last range (retro/README.md, "FNMA 2022-2026").
   *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 478, FAIR 67, RICH 445.
 <!-- FNMA notes end -->
+<!-- MET notes start -->
+  MET (in progress)
+<!-- MET notes end -->
+<!-- BNY notes start -->
+  BNY (in progress)
+<!-- BNY notes end -->
+<!-- PNC notes start -->
+  PNC (in progress)
+<!-- PNC notes end -->
+<!-- EBAY notes start -->
+  EBAY (in progress)
+<!-- EBAY notes end -->
+<!-- BIIB notes start -->
+  BIIB (in progress)
+<!-- BIIB notes end -->
+<!-- APA notes start -->
+  APA (in progress)
+<!-- APA notes end -->
+<!-- FDX notes start -->
+  FDX (in progress)
+<!-- FDX notes end -->
+<!-- TRV notes start -->
+  TRV (in progress)
+<!-- TRV notes end -->

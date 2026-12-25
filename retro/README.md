@@ -120727,6 +120727,54 @@ Judgement calls that could carry hindsight, made by a builder who knows the outc
 
 <!-- end of FNMA -->
 
+## MET (MetLife, Inc.): the hundred-and-eighty-eighth ticker, in staging
+
+<!-- MET section: in progress -->
+
+<!-- end of MET -->
+
+## BNY (The Bank of New York Mellon Corporation): the hundred-and-eighty-ninth ticker, in staging
+
+<!-- BNY section: in progress -->
+
+<!-- end of BNY -->
+
+## PNC (The PNC Financial Services Group, Inc.): the hundred-and-ninetieth ticker, in staging
+
+<!-- PNC section: in progress -->
+
+<!-- end of PNC -->
+
+## EBAY (eBay Inc.): the hundred-and-ninety-first ticker, in staging
+
+<!-- EBAY section: in progress -->
+
+<!-- end of EBAY -->
+
+## BIIB (Biogen Idec Inc., later Biogen Inc.): the hundred-and-ninety-second ticker, in staging
+
+<!-- BIIB section: in progress -->
+
+<!-- end of BIIB -->
+
+## APA (Apache Corporation, later APA Corporation): the hundred-and-ninety-third ticker, in staging
+
+<!-- APA section: in progress -->
+
+<!-- end of APA -->
+
+## FDX (FedEx Corporation): the hundred-and-ninety-fourth ticker, in staging
+
+<!-- FDX section: in progress -->
+
+<!-- end of FDX -->
+
+## TRV (The Travelers Companies, Inc.): the hundred-and-ninety-fifth ticker, in staging
+
+<!-- TRV section: in progress -->
+
+<!-- end of TRV -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.

@@ -241,6 +241,14 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 FNMA         # FNMA 2010-2013: also a planted move of the listing and a planted reading of CLOUD
     python3 retro/tools/firewall.py 2022-01-01 FNMA         # FNMA 2018-2021: also planted readings of EV and CRYPTO
     python3 retro/tools/firewall.py 2026-12-19 FNMA         # FNMA 2022-2026: also planted readings of GENAI and GLP1
+    python3 retro/tools/firewall.py 2009-01-01 MET          # the MET series (MetLife, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 BNY          # the BNY series (The Bank of New York Mellon Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 PNC          # the PNC series (The PNC Financial Services Group, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 EBAY         # the EBAY series (eBay Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 BIIB         # the BIIB series (Biogen Idec Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 APA          # the APA series (Apache Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 FDX          # the FDX series (FedEx Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 TRV          # the TRV series (The Travelers Companies, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
     python3 retro/tools/firewall.py 2026-12-19 KHC          # KHC 2022-2026: also a planted organic guide, repurchase program and move of the listing
@@ -788,6 +796,14 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "CVS": "staging/retrospective/CVS",
           "USB": "staging/retrospective/USB",
           "FNMA": "staging/retrospective/FNMA",
+          "MET": "staging/retrospective/MET",
+          "BNY": "staging/retrospective/BNY",
+          "PNC": "staging/retrospective/PNC",
+          "EBAY": "staging/retrospective/EBAY",
+          "BIIB": "staging/retrospective/BIIB",
+          "APA": "staging/retrospective/APA",
+          "FDX": "staging/retrospective/FDX",
+          "TRV": "staging/retrospective/TRV",
           "DHR": "staging/retrospective/DHR"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
@@ -1678,6 +1694,22 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                       raw=dict(revenue_m=1, revenue_prior_m=99, revenue_prev_q_m=99, credit_m=99, credit_prior_m=1, admin_m=99,
                                admin_prior_m=1, pretax_m=-99, pretax_prior_m=99, delinquency=99, delinquency_prior=1)),   # (FNMA 2008-2009)
          # </FNMA plant>
+         # <MET plant>
+         # </MET plant>
+         # <BNY plant>
+         # </BNY plant>
+         # <PNC plant>
+         # </PNC plant>
+         # <EBAY plant>
+         # </EBAY plant>
+         # <BIIB plant>
+         # </BIIB plant>
+         # <APA plant>
+         # </APA plant>
+         # <FDX plant>
+         # </FDX plant>
+         # <TRV plant>
+         # </TRV plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
                      eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, shares_label="PLANTED", cash_b=99.0, debt_note="PLANTED",
@@ -2144,6 +2176,22 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # </USB guide plant>
                # <FNMA guide plant>
                # </FNMA guide plant>
+               # <MET guide plant>
+               # </MET guide plant>
+               # <BNY guide plant>
+               # </BNY guide plant>
+               # <PNC guide plant>
+               # </PNC guide plant>
+               # <EBAY guide plant>
+               # </EBAY guide plant>
+               # <BIIB guide plant>
+               # </BIIB guide plant>
+               # <APA guide plant>
+               # </APA guide plant>
+               # <FDX guide plant>
+               # </FDX guide plant>
+               # <TRV guide plant>
+               # </TRV guide plant>
                "DVN": dict(display="PLANTED", unused="PLANTED"),
                "COP": dict(display="PLANTED", unused="PLANTED", q=None),
                "ETR": dict(eps_lo=0.01, eps_hi=0.02, display="PLANTED", basis="PLANTED"),
@@ -10455,6 +10503,22 @@ try:
                  eps_excluded={**v["eps_excluded"], "2097": "PLANTED", "2098": "PLANTED"},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
     # </FNMA firewall block>
+    # <MET firewall block>
+    # </MET firewall block>
+    # <BNY firewall block>
+    # </BNY firewall block>
+    # <PNC firewall block>
+    # </PNC firewall block>
+    # <EBAY firewall block>
+    # </EBAY firewall block>
+    # <BIIB firewall block>
+    # </BIIB firewall block>
+    # <APA firewall block>
+    # </APA firewall block>
+    # <FDX firewall block>
+    # </FDX firewall block>
+    # <TRV firewall block>
+    # </TRV firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
         json.dump(f, fh, indent=1)
