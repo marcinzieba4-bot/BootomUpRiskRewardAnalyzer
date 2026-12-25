@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BIIB",
+ "as_of": "2015-04-24",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (BIIB, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2015-10-23",
+   "price": 276.99,
+   "dividends": 0,
+   "total_return_pct": -31.0,
+   "benchmark_total_return_pct": -1.0,
+   "excess_pct": -30.1,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2016-04-22",
+   "price": 282.7,
+   "dividends": 0,
+   "total_return_pct": -29.6,
+   "benchmark_total_return_pct": 0.8,
+   "excess_pct": -30.4,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2017-04-24",
+   "price": 276.86,
+   "dividends": 0,
+   "total_return_pct": -31.1,
+   "benchmark_total_return_pct": 16.2,
+   "excess_pct": -47.3,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2018-04-24",
+   "price": 262.15,
+   "dividends": 0,
+   "total_return_pct": -34.7,
+   "benchmark_total_return_pct": 30.7,
+   "excess_pct": -65.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2015-06-22",
+   "price": 417.57
+  },
+  "low": {
+   "date": "2016-06-27",
+   "price": 224.6
+  },
+  "max_drawdown_pct": -46.2,
+  "return_to_avg_price_m12_m24_pct": -29.1
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": false
+ }
+}
