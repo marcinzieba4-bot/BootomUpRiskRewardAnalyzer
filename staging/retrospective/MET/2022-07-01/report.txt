@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  MET  ·  MetLife, Inc.  ·  $63.68  ·  RETROSPECTIVE as of 2022-07-01
+  Signal: ◉ BUY   Ratio B: 0.31x   Adj gap: +0.59  [UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2022-07-01; latest print Q1 2022 (2022-05-05)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Premiums                      $ 42.51  $42.51  $43.96    +0.00    +1.45
+    -0.1% in FY21
+  Policy fees                   $  5.83  $ 5.83  $ 6.02    +0.00    +0.19
+    +2.7% in FY21
+  Net investment income         $ 21.65  $21.65  $22.39    +0.00    +0.74
+    +25.0% in FY21
+  Other revenues                $  2.65  $ 2.65  $ 2.74    +0.00    +0.09
+    +41.6% in FY21
+  Net investment gains (losses  $  1.55  $ 1.55  $ 1.60    +0.00    +0.05
+    negative in FY21 or the year before, no growth rate
+  Net derivative gains (losses  $ -2.25  $-2.25  $-2.33    +0.00    -0.08
+    negative in FY21 or the year before, no growth rate
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 71.94  $71.94  $74.38    +0.00    +2.44
+  FY2022E = FY21 $71.080B × (1 + 1.2%: the Q1 2022 revenue growth (no Q2 2022 guide), YoY, applied to the year (no FY22 revenue guide)); split pro rata to FY21 total revenues by line (FY21 growth)
+  Q1 2022 (2022-05-05): total revenues $15.756B +1.2% YoY (-21.6% QoQ); premiums, fees and other +4.0% (premiums alone +4.3%); investment income -19.4%;
+  benefits 91.8% of premiums and policy fees (+202.7bp); pre-tax margin 4.54% (+266.8bp); book value per share -12.2%; EPS $0.73 vs $0.33
+  Revenue: total revenues $15,756M vs $15,562M a year earlier (+1.2%; the release's statement of operations), net investment gains (losses) of $(518)M vs $134M and net derivative gains (losses) of $(859)M vs $(2,235)M in; premiums, fees and other revenues $12,849M (+4.0%), premiums alone $10,771M (+4.3%); net investment income $4,284M (-19.4%); policyholder benefits and claims $11,193M, 91.8% of premiums and policy fees; quarter net income (loss) per diluted share $0.73 vs $0.33; the company's adjusted figure $2.08 vs $2.20; pre-tax income (loss) $715M vs $291M; 830.5M average diluted shares in the quarter; book value per share $61.55 vs $70.08 a year earlier ($57.12 vs $53.16 without accumulated other comprehensive income other than foreign currency translation adjustments); the ratio counts policyholder benefits and claims alone, in both columns
+  Q2 2022: no guide of total revenues or of a margin in any filing; the latest quarter's revenue growth stands in (the UNP rule). FY22: the outlook slides of 2022-02-02 give targets on adjusted earnings ('Adjusted return on equity of 12-14%') and no figure for the year's net income or EPS: display only
+
+  FY2022E EPS check:  $71.940B × 11.4% pre-tax × (1−19.1%) ÷ 0.831B  =  $8.01  (FY2022E: no net income or GAAP EPS guide in any filing, FY21's $7.31 stands)
+  FY2024E BEAR check: $71.940B × 11.4% ÷ 0.791B  =  $8.41  (scenario $4.90)
+  FY2024E BULL check: $74.380B × 11.8% ÷ 0.791B  =  $9.00  (scenario $10.62)
+  Every 1pp of pre-tax margin ≈ $0.701 EPS ≈ $8.13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums, fees and other revenues      -6.0%     ≥1.0%     ≥8.0%    ≥32.0%     +4.0%  ◦ BASE  ██░░
+  Benefits to premiums and fees       +630.0bp  ≤240.0bp  ≤-140.0bp  ≤-530.0bp  +202.7bp  ◦ BASE  ██░░
+  Net investment income growth          -15.0%    ≥-4.0%     ≥7.0%    ≥21.0%    -19.4%  ⚠ BEAR  █░░░
+  Book value per share growth            -4.0%     ≥4.0%    ≥12.0%    ≥18.0%    -12.2%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -680.0bp  ≥-310.0bp   ≥60.0bp  ≥300.0bp  +266.8bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   1.65 / 4.00  (back-solved from $63.68 + 15% hurdle)
+  SCA adjustment:    +0.19  ·  EPP-distance adj +0.20  →  Adj composite 2.24  →  Gap +0.59  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 total revenues +4.8%, premiums, fees and other revenues +1.8%, benefits 92.0% of premiums and policy fees; Q1 91.8% (+203bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 8.7x FY22E vs a 11.6x 10-yr median (28th percentile of its own range)  (+0.37 × 25%  =  +0.092)
+    -  Growth vs own history: Q1 2022 revenue growth (no Q2 2022 guide) +1.2% vs a 2.5% 9-yr median  (-0.13 × 20%  =  -0.026)
+    +  Book value $61.55 a share (-12.2% YoY) at the end of Q1 2022 (FY21 $77.12), dividend $1.92 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums, fees and other revenues      +4.0%     -6.0%  -10.0%  Premiums and fees shrink
+  Benefits to premiums and fees       +202.7bp  +630.0bp  +427.3bp  Benefits take more of premiums and fees
+  Net investment income growth          -19.4%    -15.0%   +4.4%  Yields and invested assets fall
+  Book value per share growth           -12.2%     -4.0%   +8.2%  Investment marks and losses erode cap…
+  Pre-tax margin change               +266.8bp  -680.0bp  -946.8bp  Investment losses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$58.63  (model)  /  $36.26 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: revenue went from +3.5% (Q4 2021) to +1.2% YoY (Q1 2022), -21.6% on the quarter before;
+  the bear case needs benefits to take still more of premiums and fees (+202.7bp YoY now)
+  and book value (-12.2% YoY) shrinking under losses and marks. Investment marks show up in book value before they reach earnings;
+  lower yields show up in net investment income first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.31  (FY2022E: no net income or GAAP EPS guide in any filing, FY21's $7.31 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2012 21.1x, 2013 13.6x, 2014 11.2x, 2015 13.4x, 2016 11.2x, 2017 10.3x, 2018 7.8x, 2019 6.7x, 2020 4.1x, 2021 6.3x, 2022 8.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $73.10/share
+  Current $63.68 vs Updated EPP $73.10:  -13%  ✓ BELOW panic floor — deep-value zone
+  Bear $36.26 vs Updated EPP $73.10:  -50%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums, fees and other revenues              1.0       -3.0   BASE floor (vs +4 now)
+  Benefits to premiums and fees                240.0      +37.3   BASE floor (vs +203 now)
+  Net investment income growth                  -4.0      +15.4   BASE floor (vs -19 now)
+  Book value per share growth                    4.0      +16.2   BASE floor (vs -12 now)
+  Pre-tax margin change                       -310.0     -576.8   BASE floor (vs +267 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.31 × (1+1.6%)² = $7.55
+  At 11x P/E (conservative):  $83.01/share
+  + Cumul. dividends (2yr):  +$3.96/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $83.01  (▲19.33 from $63.68)
+  Conservative total return:  +37% over 2yr  = +18%/yr
+
+  At 8.7x the multiple is already near its 11x median, so the conservative
+  case is a growth question: breakeven at 11x needs FY2024E EPS of $5.43,
+  i.e. -13.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $55.21  –  $73.18  (at 47th pct of range)
+  Annual dividend:      $1.92/share  (yield 3.0%)
+  Realized vol:         26% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.88
+  1-sigma range (1yr):  $46.87  –  $80.49  ($63.68 ± 26%)
+  2-sigma range (1yr):  $30.06  –  $97.30
+  ────────────────────────────────────────────────────────────
+  Bear $36.26 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  A life insurer whose earnings follow underwriting, investment spreads and markets: the stock is +14% off its July
+  low (52 weeks) while revenue went from +3.5% (Q4 2021) to +1.2% YoY (Q1 2022), -21.6% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        4.90    7.4x  $  36.26    26.1%     40.7%   -14.6pp  EPS -18.1%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE        7.85   11.6x  $  91.06    55.2%     44.2%   +10.9pp  EPS +3.6%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       10.62   14.3x  $ 151.87    15.8%     12.7%    +3.1pp  EPS +20.5%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      22.57   18.1x  $ 408.52     3.0%      2.4%    +0.6pp  EPS +75.7%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $95.87  /  Market EV: $84.06  /  Current: $63.68
+  Conservative EV (2yr, ④): $83.01 + $3.96 divs = $86.97 total value
+  Downside (→ Bear $36.26): 43.1%   Upside (→ Bull $151.87): 138.5%   Ratio B 0.31x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $63.68 the market needs $84.22 in two years —
+  at or below the BASE case. That is a market composite of 1.65 against a model
+  read of 2.24: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.31x     -13%    +0.59  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.18x     -13%    +0.83  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.52x     -13%    +0.15  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.28x     -13%    +0.63  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.34x     -13%    +0.55  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.31x     -13%    +0.89  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.31x     -33%    +0.59  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.31x     -13%    +0.70  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2022 earnings (start of August) — revenue against the Q1 2022 revenue growth (no Q2 2022 guide): +1.2% YoY
+  (2) Underwriting — benefits were 91.8% of premiums and policy fees in Q1 2022 (+202.7bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY22 outlook — adjusted earnings only, where any is given: MetLife says net investment gains and losses cannot be forecast reliably, and they decide net income
+  (4) Book value — $61.55 a share at the end of Q1 2022 (-12.2% YoY): investment marks reach capital here first
+  (5) Capital at 9x — dividend $1.92 a year, four times the quarterly $0.48 ('Dividends on common stock (declared per share of $0.480)'); book value $61.55 a share at the end of Q1 2022; the Board approved 'a new $3 billion authorization to repurchase its common stock' (ME168, 2022-05-05)
+  ◉ BUY  |  EPP floor $73.10  |  ADD below ~$77.40  |  TRIM above $151.87
+════════════════════════════════════════════════════════════════════════
+

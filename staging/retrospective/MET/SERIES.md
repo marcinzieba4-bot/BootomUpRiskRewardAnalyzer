@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $60.25 | MetLife Q3 2021 results release | 1.90 | +0.15 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.8% | +12.0pp | +3.2% | ✓ |
 | 2021-12-23 | $61.78 | MetLife Q3 2021 results release | 1.90 | +0.10 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +13.1% | +9.7pp | +0.5% | ✓ |
 | 2021-12-31 | $62.49 | MetLife Q3 2021 results release | 1.90 | +0.07 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +12.3% | +9.5pp | -0.8% | ✓ |
+| 2022-01-07 | $67.26 | MetLife Q3 2021 results release | 1.90 | -0.09 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.5% | +5.3pp | -8.0% | ✗ |
+| 2022-01-14 | $68.37 | MetLife Q3 2021 results release | 1.90 | -0.12 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.6% | +1.2pp | -9.6% | ✗ |
+| 2022-01-21 | $65.61 | MetLife Q3 2021 results release | 1.90 | -0.04 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.2% | -1.9pp | -5.8% | ✓ |
+| 2022-01-28 | $66.06 | MetLife Q3 2021 results release | 1.90 | -0.06 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.4% | +0.2pp | -6.5% | ✗ |
+| 2022-02-04 | $68.99 | MetLife Q4 2021 results release | 1.75 | +0.27 | 1.30x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +1.4% | -11.6pp | -10.6% | ✗ |
+| 2022-02-11 | $71.03 | MetLife Q4 2021 results release | 1.75 | +0.20 | 1.39x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +0.8% | -16.0pp | -13.2% | ✗ |
+| 2022-02-18 | $69.55 | MetLife Q4 2021 results release | 1.75 | +0.45 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.7% | -13.3pp | -11.5% | ✗ |
+| 2022-02-25 | $68.56 | MetLife Q4 2021 results release | 1.75 | +0.47 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.1% | -11.9pp | -10.3% | ✗ |
+| 2022-03-04 | $63.98 | MetLife Q4 2021 results release | 1.75 | +0.59 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.6% | -5.9pp | -3.9% | ✗ |
+| 2022-03-11 | $64.20 | MetLife Q4 2021 results release | 1.75 | +0.58 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.1% | -6.7pp | -4.1% | ✗ |
+| 2022-03-18 | $68.45 | MetLife Q4 2021 results release | 1.75 | +0.46 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.0% | -6.4pp | -9.6% | ✗ |
+| 2022-03-25 | $71.29 | MetLife Q4 2021 results release | 1.75 | +0.38 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.3% | -9.5pp | -12.7% | ✗ |
+| 2022-04-01 | $70.50 | MetLife Q4 2021 results release | 1.75 | +0.41 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.3% | -7.9pp | -11.3% | ✗ |
+| 2022-04-08 | $70.61 | MetLife Q4 2021 results release | 1.75 | +0.40 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.3% | -8.6pp | -11.0% | ✗ |
+| 2022-04-14 | $70.64 | MetLife Q4 2021 results release | 1.75 | +0.39 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.1% | -14.6pp | -10.8% | ✗ |
+| 2022-04-22 | $69.56 | MetLife Q4 2021 results release | 1.75 | +0.43 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.3% | -11.1pp | -9.1% | ✗ |
+| 2022-04-29 | $65.68 | MetLife Q4 2021 results release | 1.75 | +0.53 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.4% | -11.6pp | -3.4% | ✗ |
+| 2022-05-06 | $67.54 | MetLife Q1 2022 results release | 1.85 | +0.49 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.3% | -16.5pp | -5.7% | ✗ |
+| 2022-05-13 | $63.42 | MetLife Q1 2022 results release | 1.85 | +0.61 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.7% | -12.3pp | +1.1% | ✗ |
+| 2022-05-20 | $62.05 | MetLife Q1 2022 results release | 1.85 | +0.64 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.1% | -15.3pp | +4.1% | ✗ |
+| 2022-05-27 | $67.72 | MetLife Q1 2022 results release | 1.85 | +0.49 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.2% | -17.5pp | -4.1% | ✗ |
+| 2022-06-03 | $66.19 | MetLife Q1 2022 results release | 1.85 | +0.52 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.1% | -17.6pp | -1.4% | ✗ |
+| 2022-06-10 | $63.47 | MetLife Q1 2022 results release | 1.85 | +0.60 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.2% | -23.6pp | +3.4% | ✗ |
+| 2022-06-17 | $60.87 | MetLife Q1 2022 results release | 1.85 | +0.67 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.8% | -32.0pp | +8.3% | ✗ |
+| 2022-06-24 | $64.22 | MetLife Q1 2022 results release | 1.85 | +0.58 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.7% | -23.8pp | +3.0% | ✗ |
+| 2022-07-01 | $63.68 | MetLife Q1 2022 results release | 1.85 | +0.59 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.2% | -30.3pp | +4.4% | ✗ |
+| 2022-07-08 | $62.63 | MetLife Q1 2022 results release | 1.85 | +0.61 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.4% | -28.9pp | +6.5% | ✗ |
+| 2022-07-15 | $59.03 | MetLife Q1 2022 results release | 1.85 | +0.70 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.1% | -16.2pp | +13.4% | ✓ |
+| 2022-07-22 | $60.85 | MetLife Q1 2022 results release | 1.85 | +0.66 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.4% | -13.3pp | +10.5% | ✗ |
+| 2022-07-29 | $63.25 | MetLife Q1 2022 results release | 1.85 | +0.59 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.9% | -9.6pp | +6.7% | ✗ |
+| 2022-08-05 | $63.30 | MetLife Q2 2022 results release | 1.75 | +0.10 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.9% | -14.5pp | +7.0% | ✗ |
+| 2022-08-12 | $67.81 | MetLife Q2 2022 results release | 1.75 | -0.04 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.2% | -18.8pp | +0.1% | ✗ |
+| 2022-08-19 | $67.39 | MetLife Q2 2022 results release | 1.75 | -0.03 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.9% | -20.8pp | +1.0% | ✗ |
+| 2022-08-26 | $65.68 | MetLife Q2 2022 results release | 1.75 | +0.02 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.1% | -21.5pp | +3.9% | ✗ |
+| 2022-09-02 | $65.06 | MetLife Q2 2022 results release | 1.75 | +0.02 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.5% | -21.6pp | +5.3% | ✗ |
+| 2022-09-09 | $67.64 | MetLife Q2 2022 results release | 1.75 | -0.04 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.8% | -19.9pp | +1.6% | ✗ |
+| 2022-09-16 | $65.08 | MetLife Q2 2022 results release | 1.75 | +0.02 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.3% | -23.7pp | +6.0% | ✗ |
+| 2022-09-23 | $61.86 | MetLife Q2 2022 results release | 1.75 | +0.14 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.4% | -20.1pp | +12.0% | ✓ |
+| 2022-09-30 | $60.78 | MetLife Q2 2022 results release | 1.75 | +0.18 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.6% | -21.9pp | +14.5% | ✓ |
+| 2022-10-07 | $63.25 | MetLife Q2 2022 results release | 1.75 | +0.05 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.8% | -22.4pp | +10.7% | ✓ |
+| 2022-10-14 | $65.12 | MetLife Q2 2022 results release | 1.75 | -0.00 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.3% | -28.9pp | +8.2% | ✓ |
+| 2022-10-21 | $68.06 | MetLife Q2 2022 results release | 1.75 | -0.09 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.8% | -28.8pp | +4.2% | ✗ |
+| 2022-10-28 | $73.14 | MetLife Q2 2022 results release | 1.75 | -0.39 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.3% | -33.5pp | -2.3% | ✗ |
+| 2022-11-04 | $74.11 | MetLife Q3 2022 results release | 1.75 | +0.46 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.6% | -43.4pp | -3.1% | ✗ |
+| 2022-11-11 | $74.49 | MetLife Q3 2022 results release | 1.75 | +0.45 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.4% | -38.2pp | -3.0% | ✗ |
+| 2022-11-18 | $75.50 | MetLife Q3 2022 results release | 1.75 | +0.44 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.0% | -35.9pp | -3.7% | ✗ |
+| 2022-11-25 | $76.95 | MetLife Q3 2022 results release | 1.75 | +0.41 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.0% | -32.9pp | -5.0% | ✗ |
+| 2022-12-02 | $76.91 | MetLife Q3 2022 results release | 1.75 | +0.41 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.4% | -33.2pp | -4.4% | ✗ |
+| 2022-12-09 | $72.19 | MetLife Q3 2022 results release | 1.75 | +0.67 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.8% | -37.4pp | +2.4% | ✗ |
+| 2022-12-16 | $71.47 | MetLife Q3 2022 results release | 1.75 | +0.68 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.7% | -39.7pp | +3.9% | ✗ |
+| 2022-12-23 | $72.27 | MetLife Q3 2022 results release | 1.75 | +0.65 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.9% | -40.0pp | +3.1% | ✗ |
+| 2022-12-30 | $72.37 | MetLife Q3 2022 results release | 1.75 | +0.65 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.5% | -38.9pp | +3.4% | ✗ |
+| 2023-01-06 | $73.58 | MetLife Q3 2022 results release | 1.75 | +0.43 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.2% | -39.8pp | +2.0% | ✗ |
+| 2023-01-13 | $71.92 | MetLife Q3 2022 results release | 1.75 | +0.45 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.8% | -29.6pp | +4.6% | ✗ |
+| 2023-01-20 | $70.19 | MetLife Q3 2022 results release | 1.75 | +0.49 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.6% | -24.8pp | +7.6% | ✗ |
+| 2023-01-27 | $72.04 | MetLife Q3 2022 results release | 1.75 | +0.45 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.6% | -24.6pp | +5.3% | ✗ |
+| 2023-02-03 | $69.79 | MetLife Q4 2022 results release | 2.20 | -1.24 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.5% | -19.8pp | +9.2% | ✓ |
+| 2023-02-10 | $71.40 | MetLife Q4 2022 results release | 2.20 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.3% | -29.3pp | +7.2% | ✓ |
+| 2023-02-17 | $72.54 | MetLife Q4 2022 results release | 2.20 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.5% | -34.6pp | +5.9% | ✓ |
+| 2023-02-24 | $71.84 | MetLife Q4 2022 results release | 2.20 | -1.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.0% | -35.1pp | +7.3% | ✓ |
+| 2023-03-03 | $70.33 | MetLife Q4 2022 results release | 2.20 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | -19.9pp | +10.0% | ✓ |
+| 2023-03-10 | $62.38 | MetLife Q4 2022 results release | 2.20 | -1.64 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.8% | -15.1pp | +24.3% | ✗ |
+| 2023-03-17 | $54.87 | MetLife Q4 2022 results release | 2.20 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.5% | +8.9pp | +41.6% | ✗ |
+| 2023-03-24 | $54.35 | MetLife Q4 2022 results release | 2.20 | -1.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.7% | +14.2pp | +43.4% | ✗ |
+| 2023-03-31 | $57.94 | MetLife Q4 2022 results release | 2.20 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.1% | +5.0pp | +34.7% | ✗ |
+| 2023-04-06 | $59.07 | MetLife Q4 2022 results release | 2.20 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.1% | -2.7pp | +32.3% | ✓ |
+| 2023-04-14 | $60.62 | MetLife Q4 2022 results release | 2.20 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.4% | -6.7pp | +28.8% | ✓ |
+| 2023-04-21 | $60.17 | MetLife Q4 2022 results release | 2.20 | -0.13 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.1% | -4.0pp | +29.9% | ✗ |
+| 2023-04-28 | $61.33 | MetLife Q4 2022 results release | 2.20 | -0.18 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.8% | -5.0pp | +27.6% | ✗ |
+| 2023-05-05 | $54.66 | MetLife Q1 2023 results release | 1.85 | +0.30 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.4% | +9.5pp | +43.3% | ✓ |
+| 2023-05-12 | $50.22 | MetLife Q1 2023 results release | 1.85 | +0.50 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +69.2% | +24.1pp | +56.2% | ✓ |
+| 2023-05-19 | $51.58 | MetLife Q1 2023 results release | 1.85 | +0.44 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +65.1% | +19.7pp | +52.4% | ✓ |
+| 2023-05-26 | $51.81 | MetLife Q1 2023 results release | 1.85 | +0.42 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.3% | +16.2pp | +52.0% | ✓ |
+| 2023-06-02 | $52.97 | MetLife Q1 2023 results release | 1.85 | +0.36 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.7% | +14.9pp | +48.9% | ✓ |
+| 2023-06-09 | $53.87 | MetLife Q1 2023 results release | 1.85 | +0.31 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.8% | +13.1pp | +46.7% | ✓ |
+| 2023-06-16 | $55.50 | MetLife Q1 2023 results release | 1.85 | +0.20 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.0% | +9.1pp | +42.7% | ✓ |
+| 2023-06-23 | $53.33 | MetLife Q1 2023 results release | 1.85 | +0.32 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.4% | +15.6pp | +48.8% | ✓ |
+| 2023-06-30 | $56.53 | MetLife Q1 2023 results release | 1.85 | +0.14 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.9% | +7.3pp | +40.7% | ✓ |
+| 2023-07-07 | $57.61 | MetLife Q1 2023 results release | 1.85 | -0.12 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +44.9% | +0.2pp | +38.3% | ✓ |
+| 2023-07-14 | $58.16 | MetLife Q1 2023 results release | 1.85 | -0.17 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +41.3% | -0.8pp | +37.3% | ✓ |
+| 2023-07-21 | $61.20 | MetLife Q1 2023 results release | 1.85 | -0.31 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.8% | -10.4pp | +30.5% | ✗ |
+| 2023-07-28 | $62.56 | MetLife Q1 2023 results release | 1.85 | -0.37 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +31.0% | -11.4pp | +27.7% | ✗ |
+| 2023-08-04 | $63.53 | MetLife Q2 2023 results release | 1.80 | -0.15 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +24.6% | -19.8pp | +25.8% | ✗ |
+| 2023-08-11 | $63.65 | MetLife Q2 2023 results release | 1.80 | -0.16 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +25.1% | -20.7pp | +25.8% | ✗ |
+| 2023-08-18 | $62.26 | MetLife Q2 2023 results release | 1.80 | -0.10 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +31.9% | -18.7pp | +28.8% | ✗ |
+| 2023-08-25 | $62.41 | MetLife Q2 2023 results release | 1.80 | -0.12 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +36.5% | -12.7pp | +28.7% | ✓ |
+| 2023-09-01 | $64.30 | MetLife Q2 2023 results release | 1.80 | -0.21 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +33.3% | -12.8pp | +25.0% | ✓ |
+| 2023-09-08 | $63.31 | MetLife Q2 2023 results release | 1.80 | -0.16 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +32.6% | -16.2pp | +27.1% | ✓ |
+| 2023-09-15 | $65.65 | MetLife Q2 2023 results release | 1.80 | -0.30 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.2% | -22.7pp | +22.7% | ✗ |
+| 2023-09-22 | $64.42 | MetLife Q2 2023 results release | 1.80 | -0.24 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +32.5% | -25.8pp | +25.0% | ✗ |
+| 2023-09-29 | $62.91 | MetLife Q2 2023 results release | 1.80 | -0.17 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +37.4% | -21.2pp | +28.0% | ✓ |
+| 2023-10-06 | $61.32 | MetLife Q2 2023 results release | 1.80 | -0.08 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +41.4% | -18.3pp | +31.3% | ✓ |
+| 2023-10-13 | $62.06 | MetLife Q2 2023 results release | 1.80 | -0.12 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +37.2% | -19.7pp | +29.7% | ✓ |
+| 2023-10-20 | $60.12 | MetLife Q2 2023 results release | 1.80 | -0.00 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +38.2% | -24.6pp | +33.7% | ✓ |
+| 2023-10-27 | $58.29 | MetLife Q2 2023 results release | 1.80 | +0.10 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.8% | -27.5pp | +37.7% | ✓ |
+| 2023-11-03 | $61.76 | MetLife Q3 2023 results release | 2.35 | -0.19 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +35.3% | -25.2pp | +29.9% | ✓ |
+| 2023-11-10 | $60.49 | MetLife Q3 2023 results release | 2.35 | -0.16 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +34.9% | -23.0pp | +32.5% | ✓ |
+| 2023-11-17 | $62.55 | MetLife Q3 2023 results release | 2.35 | -0.23 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +27.8% | -23.0pp | +28.0% | ✗ |
+| 2023-11-24 | $63.55 | MetLife Q3 2023 results release | 2.35 | -0.27 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +25.2% | -24.8pp | +25.7% | ✗ |
+| 2023-12-01 | $63.76 | MetLife Q3 2023 results release | 2.35 | -0.28 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +26.6% | -24.7pp | +25.0% | ✗ |
+| 2023-12-08 | $64.09 | MetLife Q3 2023 results release | 2.35 | -0.29 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +28.7% | -22.9pp | +24.1% | ✗ |
+| 2023-12-15 | $66.36 | MetLife Q3 2023 results release | 2.35 | -0.37 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.1% | -16.6pp | +19.8% | ✗ |
+| 2023-12-22 | $65.86 | MetLife Q3 2023 results release | 2.35 | -0.36 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +30.2% | -17.4pp | +20.8% | ✗ |
+| 2023-12-29 | $66.13 | MetLife Q3 2023 results release | 2.35 | -0.38 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.6% | -20.1pp | +20.3% | ✗ |
+| 2024-01-05 | $68.92 | MetLife Q3 2023 results release | 2.35 | -0.54 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +25.0% | -25.0pp | +15.3% | ✓ |
+| 2024-01-12 | $68.83 | MetLife Q3 2023 results release | 2.35 | -0.53 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +20.2% | -28.7pp | +15.4% | ✓ |
+| 2024-01-19 | $68.89 | MetLife Q3 2023 results release | 2.35 | -0.54 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +17.8% | -28.5pp | +15.1% | ✓ |
+| 2024-01-26 | $70.88 | MetLife Q3 2023 results release | 2.35 | -0.62 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +15.1% | -30.0pp | +11.7% | ✓ |
+| 2024-02-02 | $65.95 | MetLife Q4 2023 results release | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.7% | -15.8pp | +19.8% | ✓ |
+| 2024-02-09 | $67.50 | MetLife Q4 2023 results release | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.6% | -21.7pp | +16.8% | ✓ |
+| 2024-02-16 | $68.77 | MetLife Q4 2023 results release | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.9% | -20.5pp | +14.5% | ✓ |
+| 2024-02-23 | $69.33 | MetLife Q4 2023 results release | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.9% | -22.2pp | +13.5% | ✓ |
+| 2024-03-01 | $69.73 | MetLife Q4 2023 results release | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.7% | -26.8pp | +12.6% | ✓ |
+| 2024-03-08 | $70.92 | MetLife Q4 2023 results release | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.6% | -26.6pp | +10.4% | ✓ |
+| 2024-03-15 | $72.39 | MetLife Q4 2023 results release | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.0% | -32.4pp | +7.9% | ✓ |
+| 2024-03-22 | $72.63 | MetLife Q4 2023 results release | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.5% | -26.7pp | +7.2% | ✓ |
+| 2024-03-28 | $74.11 | MetLife Q4 2023 results release | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.6% | -26.6pp | +4.7% | ✓ |
+| 2024-04-05 | $73.60 | MetLife Q4 2023 results release | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.1% | -27.2pp | +5.2% | ✓ |
+| 2024-04-12 | $70.14 | MetLife Q4 2023 results release | 2.20 | -1.93 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.7% | -24.2pp | +10.5% | ✓ |
+| 2024-04-19 | $71.11 | MetLife Q4 2023 results release | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.1% | -30.3pp | +9.1% | ✓ |
+| 2024-04-26 | $70.42 | MetLife Q4 2023 results release | 2.20 | -1.93 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.7% | -26.7pp | +10.2% | ✓ |
+| 2024-05-03 | $70.52 | MetLife Q1 2024 results release | 2.50 | -1.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.1% | -23.7pp | +10.2% | ✓ |
+| 2024-05-10 | $72.73 | MetLife Q1 2024 results release | 2.50 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.7% | -31.7pp | +6.9% | ✓ |
+| 2024-05-17 | $74.22 | MetLife Q1 2024 results release | 2.50 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.6% | -28.8pp | +4.7% | ✓ |
+| 2024-05-24 | $72.54 | MetLife Q1 2024 results release | 2.50 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | -21.5pp | +7.2% | ✓ |
+| 2024-05-31 | $72.37 | MetLife Q1 2024 results release | 2.50 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.5% | -25.7pp | +7.5% | ✓ |
+| 2024-06-07 | $70.05 | MetLife Q1 2024 results release | 2.50 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.0% | -13.8pp | +11.2% | ✓ |
+| 2024-06-14 | $68.55 | MetLife Q1 2024 results release | 2.50 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.2% | -3.2pp | +13.9% | ✗ |
+| 2024-06-21 | $71.27 | MetLife Q1 2024 results release | 2.50 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.4% | -13.4pp | +9.7% | ✓ |
+| 2024-06-28 | $70.19 | MetLife Q1 2024 results release | 2.50 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.9% | -7.8pp | +11.6% | ✓ |
+| 2024-07-05 | $69.50 | MetLife Q1 2024 results release | 2.50 | -1.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.1% | -0.9pp | +12.8% | ✗ |
+| 2024-07-12 | $73.39 | MetLife Q1 2024 results release | 2.50 | -1.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.0% | -6.4pp | +7.2% | ✓ |
+| 2024-07-19 | $74.78 | MetLife Q1 2024 results release | 2.50 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.7% | -6.3pp | +5.6% | ✓ |
+| 2024-07-26 | $76.00 | MetLife Q1 2024 results release | 2.50 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.7% | -7.7pp | +4.3% | ✓ |
+| 2024-08-02 | $70.56 | MetLife Q2 2024 results release | 2.15 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.6% | -0.3pp | +13.0% | ✗ |
+| 2024-08-09 | $70.13 | MetLife Q2 2024 results release | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.9% | -1.9pp | +14.3% | ✗ |
+| 2024-08-16 | $73.05 | MetLife Q2 2024 results release | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.9% | -2.8pp | +10.3% | ✗ |
+| 2024-08-23 | $74.34 | MetLife Q2 2024 results release | 2.15 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.0% | -5.8pp | +8.8% | ✗ |
+| 2024-08-30 | $77.48 | MetLife Q2 2024 results release | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.4% | -8.7pp | +4.8% | ✓ |
+| 2024-09-06 | $74.08 | MetLife Q2 2024 results release | 2.15 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.9% | -7.3pp | +10.0% | ✗ |
+| 2024-09-13 | $76.19 | MetLife Q2 2024 results release | 2.15 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.5% | -5.1pp | +7.3% | ✗ |
+| 2024-09-20 | $80.85 | MetLife Q2 2024 results release | 2.15 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.6% | -11.0pp | +1.6% | ✓ |
+| 2024-09-27 | $82.48 | MetLife Q2 2024 results release | 2.15 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.0% | -13.6pp | -0.0% | ✓ |
+| 2024-10-04 | $84.04 | MetLife Q2 2024 results release | 2.15 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.8% | -19.1pp | -1.6% | ✓ |
+| 2024-10-11 | $85.51 | MetLife Q2 2024 results release | 2.15 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.3% | -16.6pp | -2.9% | ✓ |
+| 2024-10-18 | $85.32 | MetLife Q2 2024 results release | 2.15 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.4% | -9.7pp | -2.2% | ✓ |
+| 2024-10-25 | $82.39 | MetLife Q2 2024 results release | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.5% | -8.3pp | +1.8% | ✓ |
+| 2024-11-01 | $78.43 | MetLife Q3 2024 results release | 2.55 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.3% | -1.6pp | +7.5% | ✗ |
+| 2024-11-08 | $81.02 | MetLife Q3 2024 results release | 2.55 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.0% | +1.6pp | +4.6% | ✗ |
+| 2024-11-15 | $83.33 | MetLife Q3 2024 results release | 2.55 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.7% | -2.6pp | +2.3% | ✓ |
+| 2024-11-22 | $86.59 | MetLife Q3 2024 results release | 2.55 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.8% | -2.5pp | -1.0% | ✓ |
+| 2024-11-29 | $88.23 | MetLife Q3 2024 results release | 2.55 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.8% | -3.6pp | -2.4% | ✓ |
+| 2024-12-06 | $85.22 | MetLife Q3 2024 results release | 2.55 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.2% | -0.0pp | +1.6% | ✗ |
+| 2024-12-13 | $82.99 | MetLife Q3 2024 results release | 2.55 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.4% | -6.7pp | +4.7% | ✓ |
+| 2024-12-20 | $81.36 | MetLife Q3 2024 results release | 2.55 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.4% | -10.2pp | +6.9% | ✓ |
+| 2024-12-27 | $82.25 | MetLife Q3 2024 results release | 2.55 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +5.9% | - |
+| 2025-01-03 | $82.21 | MetLife Q3 2024 results release | 2.55 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +6.1% | - |
+| 2025-01-10 | $80.25 | MetLife Q3 2024 results release | 2.55 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.9% | - |
+| 2025-01-17 | $86.78 | MetLife Q3 2024 results release | 2.55 | -1.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +0.9% | - |
+| 2025-01-24 | $86.03 | MetLife Q3 2024 results release | 2.55 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +2.1% | - |
+| 2025-01-31 | $86.51 | MetLife Q3 2024 results release | 2.55 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.7% | - |
+| 2025-02-07 | $83.92 | MetLife Q4 2024 results release | 2.00 | -1.29 | 15.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +5.2% | - |
+| 2025-02-14 | $81.70 | MetLife Q4 2024 results release | 2.00 | -1.12 | 10.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.3% | - |
+| 2025-02-21 | $81.01 | MetLife Q4 2024 results release | 2.00 | -1.08 | 6.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.5% | - |
+| 2025-02-28 | $86.18 | MetLife Q4 2024 results release | 2.00 | -1.32 | 11.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +3.3% | - |
+| 2025-03-07 | $82.25 | MetLife Q4 2024 results release | 2.00 | -1.12 | 7.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.7% | - |
+| 2025-03-14 | $80.41 | MetLife Q4 2024 results release | 2.00 | -1.07 | 5.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +11.8% | - |
+| 2025-03-21 | $82.36 | MetLife Q4 2024 results release | 2.00 | -1.12 | 7.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.9% | - |
+| 2025-03-28 | $79.23 | MetLife Q4 2024 results release | 2.00 | -1.03 | 5.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +14.9% | - |
+| 2025-04-04 | $69.07 | MetLife Q4 2024 results release | 2.00 | -0.63 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +32.5% | - |
+| 2025-04-11 | $71.40 | MetLife Q4 2024 results release | 2.00 | -0.76 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +28.9% | - |
+| 2025-04-17 | $72.55 | MetLife Q4 2024 results release | 2.00 | -0.81 | 3.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +27.4% | - |
+| 2025-04-25 | $75.19 | MetLife Q4 2024 results release | 2.00 | -0.92 | 4.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +23.5% | - |
+| 2025-05-02 | $77.81 | MetLife Q1 2025 results release | 2.05 | -0.23 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +19.9% | - |
+| 2025-05-09 | $77.85 | MetLife Q1 2025 results release | 2.05 | -0.23 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +20.4% | - |
+| 2025-05-16 | $80.83 | MetLife Q1 2025 results release | 2.05 | -0.33 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +16.6% | - |
+| 2025-05-23 | $77.21 | MetLife Q1 2025 results release | 2.05 | -0.21 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +22.6% | - |
+| 2025-05-30 | $78.58 | MetLife Q1 2025 results release | 2.05 | -0.25 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +20.9% | - |
+| 2025-06-06 | $79.93 | MetLife Q1 2025 results release | 2.05 | -0.29 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +19.4% | - |
+| 2025-06-13 | $77.35 | MetLife Q1 2025 results release | 2.05 | -0.21 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +23.8% | - |
+| 2025-06-20 | $79.21 | MetLife Q1 2025 results release | 2.05 | -0.28 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +21.2% | - |
+| 2025-06-27 | $80.37 | MetLife Q1 2025 results release | 2.05 | -0.33 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +19.9% | - |
+| 2025-07-03 | $80.65 | MetLife Q1 2025 results release | 2.05 | -0.34 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +19.9% | - |
+| 2025-07-11 | $77.70 | MetLife Q1 2025 results release | 2.05 | -0.23 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +24.8% | - |
+| 2025-07-18 | $77.15 | MetLife Q1 2025 results release | 2.05 | -0.22 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +25.9% | - |
+| 2025-07-25 | $78.56 | MetLife Q1 2025 results release | 2.05 | -0.26 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +23.9% | - |
+| 2025-08-01 | $74.01 | MetLife Q1 2025 results release | 2.05 | -0.10 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +31.5% | - |
+| 2025-08-08 | $76.27 | MetLife Q2 2025 results release | 1.95 | -1.04 | 4.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +27.6% | - |
+| 2025-08-15 | $77.33 | MetLife Q2 2025 results release | 1.95 | -1.08 | 5.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +25.9% | - |
+| 2025-08-22 | $81.49 | MetLife Q2 2025 results release | 1.95 | -1.19 | 7.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.6% | - |
+| 2025-08-29 | $81.36 | MetLife Q2 2025 results release | 1.95 | -1.19 | 7.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.9% | - |
+| 2025-09-05 | $79.51 | MetLife Q2 2025 results release | 1.95 | -1.14 | 6.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +22.8% | - |
+| 2025-09-12 | $80.82 | MetLife Q2 2025 results release | 1.95 | -1.18 | 7.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +20.9% | - |
+| 2025-09-19 | $79.16 | MetLife Q2 2025 results release | 1.95 | -1.13 | 6.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +23.4% | - |
+| 2025-09-26 | $81.62 | MetLife Q2 2025 results release | 1.95 | -1.20 | 8.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.8% | - |
+| 2025-10-03 | $82.37 | MetLife Q2 2025 results release | 1.95 | -1.23 | 8.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.0% | - |
+| 2025-10-10 | $79.77 | MetLife Q2 2025 results release | 1.95 | -1.15 | 6.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.9% | - |
+| 2025-10-17 | $78.46 | MetLife Q2 2025 results release | 1.95 | -1.11 | 5.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +24.7% | - |
+| 2025-10-24 | $78.68 | MetLife Q2 2025 results release | 1.95 | -1.13 | 6.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +23.9% | - |
+| 2025-10-31 | $79.82 | MetLife Q2 2025 results release | 1.95 | -1.15 | 7.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.7% | - |
+| 2025-11-07 | $76.15 | MetLife Q3 2025 results release | 1.65 | -1.39 | 5.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.9% | - |
+| 2025-11-14 | $78.64 | MetLife Q3 2025 results release | 1.65 | -1.46 | 6.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.5% | - |
+| 2025-11-21 | $75.07 | MetLife Q3 2025 results release | 1.65 | -1.35 | 4.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.3% | - |
+| 2025-11-28 | $76.56 | MetLife Q3 2025 results release | 1.65 | -1.40 | 5.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.5% | - |
+| 2025-12-05 | $78.66 | MetLife Q3 2025 results release | 1.65 | -1.46 | 6.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +16.2% | - |
+| 2025-12-12 | $82.16 | MetLife Q3 2025 results release | 1.65 | -1.57 | 10.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.4% | - |
+| 2025-12-19 | $81.57 | MetLife Q3 2025 results release | 1.65 | -1.55 | 9.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +11.7% | - |
+| 2025-12-26 | $80.30 | MetLife Q3 2025 results release | 1.65 | -1.51 | 7.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $80.32 | MetLife Q3 2025 results release | 1.65 | -1.51 | 8.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $79.41 | MetLife Q3 2025 results release | 1.65 | -1.49 | 7.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $76.77 | MetLife Q3 2025 results release | 1.65 | -1.41 | 5.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $75.81 | MetLife Q3 2025 results release | 1.65 | -1.39 | 5.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $78.88 | MetLife Q3 2025 results release | 1.65 | -1.47 | 6.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $76.38 | MetLife Q4 2025 results release | 2.30 | -0.03 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-02-13 | $77.31 | MetLife Q4 2025 results release | 2.30 | -0.06 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-02-20 | $79.10 | MetLife Q4 2025 results release | 2.30 | -0.09 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-02-27 | $72.07 | MetLife Q4 2025 results release | 2.30 | +0.11 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-03-06 | $71.83 | MetLife Q4 2025 results release | 2.30 | +0.11 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-03-13 | $67.97 | MetLife Q4 2025 results release | 2.30 | +0.24 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-03-20 | $68.56 | MetLife Q4 2025 results release | 2.30 | +0.23 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-03-27 | $67.70 | MetLife Q4 2025 results release | 2.30 | +0.26 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-04-02 | $70.72 | MetLife Q4 2025 results release | 2.30 | +0.15 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-04-10 | $73.88 | MetLife Q4 2025 results release | 2.30 | +0.07 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-04-17 | $78.08 | MetLife Q4 2025 results release | 2.30 | -0.04 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-04-24 | $77.70 | MetLife Q4 2025 results release | 2.30 | -0.03 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-05-01 | $80.23 | MetLife Q4 2025 results release | 2.30 | -0.09 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-05-08 | $78.08 | MetLife Q1 2026 results release | 2.50 | -0.52 | 17.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $79.78 | MetLife Q1 2026 results release | 2.50 | -0.55 | 29.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $84.06 | MetLife Q1 2026 results release | 2.50 | -0.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $82.69 | MetLife Q1 2026 results release | 2.50 | -0.59 | 306.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $84.49 | MetLife Q1 2026 results release | 2.50 | -0.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $88.84 | MetLife Q1 2026 results release | 2.50 | -0.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $85.58 | MetLife Q1 2026 results release | 2.50 | -0.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $85.95 | MetLife Q1 2026 results release | 2.50 | -0.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $90.06 | MetLife Q1 2026 results release | 2.50 | -0.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $91.65 | MetLife Q1 2026 results release | 2.50 | -0.66 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $94.00 | MetLife Q1 2026 results release | 2.50 | -0.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $94.83 | MetLife Q1 2026 results release | 2.50 | -0.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $96.13 | MetLife Q1 2026 results release | 2.50 | -0.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $97.77 | MetLife Q2 2026 results release | 2.15 | -0.95 | 23.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $97.66 | MetLife Q2 2026 results release | 2.15 | -0.95 | 23.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $94.34 | MetLife Q2 2026 results release | 2.15 | -0.90 | 11.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $96.51 | MetLife Q2 2026 results release | 2.15 | -0.93 | 15.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $97.62 | MetLife Q2 2026 results release | 2.15 | -0.94 | 17.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $97.14 | MetLife Q2 2026 results release | 2.15 | -0.93 | 16.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $97.04 | MetLife Q2 2026 results release | 2.15 | -0.93 | 15.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $97.70 | MetLife Q2 2026 results release | 2.15 | -0.94 | 15.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $94.43 | MetLife Q2 2026 results release | 2.15 | -0.89 | 9.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $98.33 | MetLife Q2 2026 results release | 2.15 | -0.94 | 15.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $100.76 | MetLife Q2 2026 results release | 2.15 | -0.96 | 27.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $98.82 | MetLife Q2 2026 results release | 2.15 | -0.93 | 17.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $100.02 | MetLife Q2 2026 results release | 2.15 | -0.94 | 19.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $98.27 | MetLife Q3 2026 results release | 2.35 | -0.59 | 4.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $102.65 | MetLife Q3 2026 results release | 2.35 | -0.66 | 5.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $95.67 | MetLife Q3 2026 results release | 2.35 | -0.54 | 3.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $101.07 | MetLife Q3 2026 results release | 2.35 | -0.64 | 5.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $99.53 | MetLife Q3 2026 results release | 2.35 | -0.61 | 4.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $88.72 | MetLife Q3 2026 results release | 2.35 | -0.27 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $89.32 | MetLife Q3 2026 results release | 2.35 | -0.29 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

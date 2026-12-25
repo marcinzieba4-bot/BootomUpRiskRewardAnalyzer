@@ -1,0 +1,30 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "MET",
+ "as_of": "2026-01-23",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (MET, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-07-23",
+   "price": 92.54,
+   "dividends": 1.16,
+   "total_return_pct": 23.6,
+   "benchmark_total_return_pct": 7.6,
+   "excess_pct": 16.0,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-10-22",
+   "price": 103.57
+  },
+  "low": {
+   "date": "2026-03-27",
+   "price": 67.7
+  },
+  "max_drawdown_pct": -17.7,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}
