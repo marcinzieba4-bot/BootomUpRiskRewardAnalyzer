@@ -205,7 +205,7 @@ def build(as_of, facts, raw, spx, engine, out):
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
     # (2018-2021) the year-end book value beside the history is the one a restatement of that year's fourth quarter gives, once public
     for p in public:
-        if p.get("restated") and p["q"] == 4 and f"FY{p['fy'] % 100:02d}" == h["fy_label"]:
+        if any(r["published"] <= as_of for r in p.get("restated", [])) and p["q"] == 4 and f"FY{p['fy'] % 100:02d}" == h["fy_label"]:
             h["book_value_ps"] = p["bvps_now"]
     latest = prints[-1]
     # the previous quarter is the print published just before the latest one (in or out of the history's scope)
