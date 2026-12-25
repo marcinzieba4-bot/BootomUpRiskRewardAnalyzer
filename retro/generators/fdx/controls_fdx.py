@@ -7,7 +7,8 @@ that changes nothing is 'inert').
 
 Each print's revenue is raised 10% with every derived field re-derived; each Q4 print's full-year EPS, and its restatement of the year before,
 $0.01; each vintage's last-year EPS and revenue; each EPS range $0.10; each quarter guide's words; each dividend to $0.99 a quarter. The
-controls run in four processes.
+controls run in four processes. A range guided as growth is raised two points; an altered EPS of the year it grows from carries into the base.
+The defaults are 2008-2009; for 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31.
 """
 import argparse
 import contextlib
@@ -61,7 +62,8 @@ def apply(f, c):
         x["fy_actual"]["prior_eps"]["eps"] += 0.01
     elif k == "vintage":
         y = max(x["eps_normalized"])
-        x["eps_normalized"][y] += 0.01
+        # the EPS a growth guide of an earlier release rests on must stay equal to it: the year before is altered instead
+        x["eps_normalized"][str(int(y) - 1) if any("eps_growth" in g and g["fy"] == int(y) + 1 for g in f["eps_guides"]) else y] += 0.01
         x["revenue_usd_b"][y] += 0.5
         # a restatement of that year by a later release states the figure it replaces
         for p in f["prints"]:
@@ -69,11 +71,30 @@ def apply(f, c):
             if b and str(b["fy"]) == y:
                 b["was"] = x["eps_normalized"][y]
     elif k == "guide":
-        x["eps_guide"] = [v + 0.10 for v in x["eps_guide"]]
+        if "eps_growth" in x:
+            x["eps_growth"] = [v + 2 for v in x["eps_growth"]]
+        else:
+            x["eps_guide"] = [v + 0.10 for v in x["eps_guide"]]
     elif k == "quarter":
         x["quote"] = "ALTERED"
     else:
         x["quarterly"] = 0.99
+
+
+def rebase(f):
+    """A range guided as growth keeps the altered EPS of the year it grows from (the builder refuses any other base)."""
+    for g in f["eps_guides"]:
+        if "eps_growth" in g:
+            y = str(g["fy"] - 1)
+            base = [v["eps_normalized"][y] for v in f["history_vintages"] if y in v["eps_normalized"]] + [p["fy_actual"]["eps"] for p in f["prints"] if p.get("fy_actual", {}).get("fy") == g["fy"] - 1]
+            new = next((b for b in base if b != g["eps_growth_base"]), g["eps_growth_base"])
+            for v in f["history_vintages"]:
+                if y in v["eps_normalized"]:
+                    v["eps_normalized"][y] = new
+            for p in f["prints"]:
+                if p.get("fy_actual", {}).get("fy") == g["fy"] - 1:
+                    p["fy_actual"]["eps"] = new
+            g["eps_growth_base"], g["eps_guide"] = new, [round(new * (1 + x / 100), 3) for x in g["eps_growth"]]
 
 
 inside = lambda x: a.frm <= x["published"] <= a.to
@@ -94,6 +115,7 @@ for key, name in (("history_vintages", "vintage"), ("eps_guides", "guide"), ("qu
 def one(c):
     f = copy.deepcopy(facts0)
     apply(f, c[2])
+    rebase(f)
     return build_all(f)
 
 

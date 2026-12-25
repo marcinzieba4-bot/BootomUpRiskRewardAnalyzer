@@ -1752,7 +1752,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          "FDX": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.004, sales_pct=-60.0, dom_pct=-60.0,
                      ip_pct=-60.0, yield_pct=-60.0, opm=-50.0, opm_bp=-10000.0, eps_q=0.01, eps_q_prior=9.99, diluted_shares_m=1.0,
                      sales_note="PLANTED", dom_note="PLANTED", ip_note="PLANTED", yield_note="PLANTED", margin_note="PLANTED",
-                     eps_note="PLANTED", next_print="PLANTED", source_title="PLANTED", rows={"PLANTED": "PLANTED"},
+                     eps_note="PLANTED", next_print="PLANTED", source_title="PLANTED", rows={"PLANTED": "PLANTED"}, ip_line="PLANTED", oi_own=True,
                      raw=dict(rev_m=4, rev_prior_m=10, express_k=2, express_prior_k=5, ground_k=2, ground_prior_k=5, ip_k=4, ip_prior_k=10,
                               yield_usd=4, yield_prior_usd=10, oi_m=-2, oi_prior_m=5, eps_q=0.01, eps_q_prior=9.99, dil_sh_m=1.0)),
          # </FDX plant>
