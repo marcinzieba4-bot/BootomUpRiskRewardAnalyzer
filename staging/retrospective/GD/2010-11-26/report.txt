@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  GD  ·  General Dynamics Corporation  ·  $67.12  ·  RETROSPECTIVE as of 2010-11-26
+  Signal: ◉ BUY   Ratio B: 0.09x   Adj gap: +0.96  [UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2010-11-26; latest print Q3 2010 (Oct 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2010E net sales, USD bn  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Business group               FY2010E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace                 $     5.4  $   5.4  $   6.9      +0.0      +1.5
+    -6.2% net sales in FY09
+  Combat Systems            $    10.0  $  10.0  $  12.9      +0.0      +2.9
+    +17.7% net sales in FY09
+  Marine Systems            $     6.6  $   6.6  $   8.5      +0.0      +1.9
+    +14.5% net sales in FY09
+  Information Systems and   $    11.2  $  11.2  $  14.5      +0.0      +3.3
+    +7.6% net sales in FY09
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    33.2  $  33.2  $  42.8      +0.0      +9.6
+  FY2010E = FY09 $31.98B × (1 + 3.8%: no FY10 revenue guide in numbers, Q3 2010 growth, applied to the year); split pro rata to FY09 net sales by group (FY2009 10-K)
+  Q3 2010 (Oct 27): net sales $8.01B +3.8%; backlog -6.7%; operating earnings +10.5%;
+  operating margin 12.06% (+73.6bp); diluted EPS $1.70 vs $1.48 (+14.9%)
+  Total backlog $61.8B at the quarter's end against $66.2B a year earlier (-6.7%), aerospace $17.6B against $19.3B; 23 green aircraft delivered against 17; operating earnings $966M against $874M
+  FY10 EPS guide $6.70-6.75 (Q3 2010 release); no company-wide revenue guide; sales growth expected by group (Q3 2010 10-Q, display only): Aerospace up mid single digits, Combat Systems about $9B, Marine Systems close to 5%, Information Systems and Technology about 8-8.5%
+
+  FY2010E EPS check:  $33.2B × 11.0% pre-tax × (1−31.5%) ÷ 0.383B  =  $6.53  (FY2010E EPS, guide midpoint (Q3 2010 release))
+  FY2012E BEAR check: $33.2B × 11.0% ÷ 0.379B  =  $6.58  (scenario $6.35)
+  FY2012E BULL check: $42.8B × 11.4% ÷ 0.379B  =  $8.80  (scenario $8.63)
+  Every 1pp of pre-tax margin ≈ $0.59 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Total backlog growth               -18.0%   ≥-7.0%    ≥3.0%   ≥44.0%     -6.7%  ◦ BASE  ██░░
+  Net sales growth                    +5.0%   ≥11.0%   ≥17.0%   ≥28.0%     +3.8%  ⚠ BEAR  █░░░
+  Operating earnings growth          -30.0%   ≥-7.0%   ≥17.0%   ≥67.0%    +10.5%  ◦ BASE  ██░░
+  Diluted EPS growth                 -19.0%   ≥-3.0%   ≥14.0%   ≥23.0%    +14.9%  ▲ BULL  ███░
+  Operating margin change           -540.0bp  ≥-260.0bp  ≥30.0bp  ≥260.0bp   +73.6bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   1.49 / 4.00  (back-solved from $67 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.45  →  Gap +0.96  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY09 net sales +9.2%, total backlog -11.6%, operating earnings +0.6%; Q3 operating margin 12.06% (+73.6bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.0x FY10E vs a 15.5x 10-yr median (14th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY10 revenue guide in numbers, Q3 2010 growth +3.8% vs a 13.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY09 year-end cash and equivalents $2.263B, FY09 operating cash flow $2.855B, dividend $1.68 a year, common stock purchased $209M in 2009 (FY2009 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Total backlog growth                 -6.7%    -18.0%  -11.3%  Orders stop replacing sales
+  Net sales growth                     +3.8%     +5.0%   +1.2%  Program volume and deliveries slow
+  Operating earnings growth           +10.5%    -30.0%  -40.5%  Business-jet profits fall
+  Diluted EPS growth                  +14.9%    -19.0%  -33.9%  Interest and tax lines take the gains
+  Operating margin change            +73.6bp  -540.0bp  -613.6bp  Program margins slip, mix turns
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers defense or aircraft
+
+  Bear composite:  1.00  →  Bear scenario price: ~$77  (model)  /  $60 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: Backlog growth went from -7.5% (Q2 2010) to -6.7% (Q3 2010);
+  the bear case needs orders to stop replacing sales (net sales +3.8% now) while
+  program margins slip. The 10-K ties defense spending
+  to threats to national security; should it finally lose the A-12
+  contract litigation, the FY2009 10-K puts its after-tax cash cost at about $715M.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.72  (FY2010E EPS, guide midpoint (Q3 2010 release))
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2000 17.2x, 2001 13.5x, 2002 15.1x, 2003 10.9x, 2004 14.5x, 2005 13.8x, 2006 13.5x, 2007 14.5x, 2008 7.8x, 2009 5.9x, 2010 8.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $87/share
+  Current $67 vs Updated EPP $87:  -23%  ✓ BELOW panic floor — deep-value zone
+  Bear $60 vs Updated EPP $87:  -31%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Total backlog growth                        -7.0       -0.3   BASE floor (vs -7 now)
+  Net sales growth                            11.0       +7.2   BASE floor (vs +4 now)
+  Operating earnings growth                   -7.0      -17.5   BASE floor (vs +10 now)
+  Diluted EPS growth                          -3.0      -17.9   BASE floor (vs +15 now)
+  Operating margin change                   -260.0     -333.6   BASE floor (vs +74 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.72 × (1+2.2%)² = $7.03
+  At 15x P/E (conservative):  $105/share
+  + Cumul. dividends (2yr):  +$3.46/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $105  (▲38 from $67)
+  Conservative total return:  +62% over 2yr  = +31%/yr
+
+  At 10.0x the multiple is already near its 15x median, so the conservative
+  case is a growth question: breakeven at 15x needs FY2012E EPS of $4.24,
+  i.e. -20.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $55.46  –  $79.00  (at 50th pct of range)
+  Annual dividend:      $1.68/share  (yield 2.5%)
+  Realized vol (1yr):   24% annualized
+  Beta vs broad market: 1.11
+  1-sigma range (1yr):  $51  –  $83  ($67 ± 24%)
+  2-sigma range (1yr):  $34  –  $100
+  ────────────────────────────────────────────────────────────
+  Bear $60 requires:  ~0.4σ price move  (within normal vol range)
+  A defense and business-jet maker with a 1.1 beta: the stock is +20% off its August
+  low while Backlog growth went from -7.5% (Q2 2010) to -6.7% (Q3 2010).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        6.35   9.4x  $     60    16.3%     53.9%   -37.7pp  EPS -2.8%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct
+  BASE        7.30  15.5x  $    113    56.8%     34.4%   +22.4pp  EPS +4.2%/yr (Q3 net sales + margin + buyback); P/E at its 10-yr median
+  BULL        8.63  16.8x  $    145    22.7%      9.8%   +12.8pp  EPS +13.3%/yr (FY00-FY09 CAGR); P/E holds its 75th pct
+  XBULL      10.03  18.0x  $    181     4.3%      1.9%    +2.4pp  EPS +22.1%/yr (best 2-yr run FY00-FY09); P/E at its 90th pct
+
+  Proxy EV (2yr): $115  /  Market EV: $89  /  Current: $67
+  Conservative EV (2yr, ④): $105 + $3.46 divs = $109 total value
+  Downside (→ Bear $60): 10.6%   Upside (→ Bull $145): 116.0%   Ratio B 0.09x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $67 the market needs $89 in two years —
+  at or below the BASE case. That is a market composite of 1.49 against a model
+  read of 2.45: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.09x     -23%    +0.96  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.19x     -23%    +1.23  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.17x     -23%    +0.74  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.07x     -23%    +1.01  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.12x     -23%    +0.91  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.09x     -23%    +1.26  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.09x     -38%    +0.96  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.09x     -23%    +1.11  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2010 print (late January) — the next read on backlog (-6.7% now) and the outlook
+  (2) Operating margin — +73.6bp in Q3 2010: program execution and the business-jet mix, what must hold if volume does not
+  (3) FY10 EPS guide $6.70-6.75 (Q3 2010 release): the company's own read of the year
+  (4) Gulfstream orders and deliveries — aerospace backlog $17.6B at the end of Q3 2010
+  (5) Capital return at 10x — common stock purchased $726M and dividends $471M in the first nine months (Q3 2010 release): management's own read of the multiple
+  ◉ BUY  |  EPP floor $87  |  ADD below ~$96  |  TRIM above $145
+════════════════════════════════════════════════════════════════════════
+
