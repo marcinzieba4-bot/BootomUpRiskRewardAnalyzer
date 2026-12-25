@@ -1,0 +1,30 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "GD",
+ "as_of": "2026-06-18",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (GD, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-12-18",
+   "price": 367.42,
+   "dividends": 3.18,
+   "total_return_pct": 5.9,
+   "benchmark_total_return_pct": -2.0,
+   "excess_pct": 7.9,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-08-10",
+   "price": 395.97
+  },
+  "low": {
+   "date": "2026-10-07",
+   "price": 326.63
+  },
+  "max_drawdown_pct": -17.5,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}
