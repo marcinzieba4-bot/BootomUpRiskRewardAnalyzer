@@ -45,5 +45,7 @@ touching either directory.
 
 - **GE, DIS, AIG, HPQ, MDT, CVS, USB and FNMA** have 990 weekly dates each (2008-01-04 to 2026-12-18) in staging: names the history needs that today's list lacked. See [retro/HISTORICAL_UNIVERSE.md](retro/HISTORICAL_UNIVERSE.md) for the rule (top 50 of the S&P 500 fund's holdings at five dates), the names still blocked for want of prices, the next in line and the open calls. FNMA's classes follow a near-zero EPS anchor in conservatorship; HPQ's from November 2015 follow the separation's encoding. Their `FINDINGS.md` files and outcomes are hindsight.
 
+- **MET, BNY, PNC, EBAY, BIIB, APA, FDX and TRV** have 990 weekly dates each (2008-01-04 to 2026-12-18; BIIB 985 from 2008-02-07) in staging: the second batch of [retro/HISTORICAL_UNIVERSE.md](retro/HISTORICAL_UNIVERSE.md), which lists the names still to build and the open calls. The folder BNY is Yahoo's symbol (BK in the models until June 2026). EBAY, MET, FDX and BIIB encode a distribution by the spin-off rule; Yahoo has no factor for BIIB's of 2017-02-01. Their `FINDINGS.md` files and outcomes are hindsight.
+
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

@@ -6452,6 +6452,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   a reinsured block against $1,380M of income (36 classes if left out). No EPS guide in numbers. GENAI and GLP1 read, watch list empty. RICH 157, CHEAP 78, FAIR 24; the last date is RICH and AVOID at 19.0x.
   To extend: from 2026-12-21, test FY2026 on its Q4 release; the 2017 distribution leaves the window in August 2027. Details: retro/README.md, "MET 2022-2026".
   *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 608, FAIR 45, RICH 337.
 <!-- MET notes end -->
 <!-- BNY notes start -->
   BNY (The Bank of New York Mellon Corporation, NYSE: BK on these dates, CIK 1390777; The Bank of New York Company, CIK 9626, to 2007-07-01), the hundred-and-eighty-ninth
@@ -6481,6 +6482,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (`guides`: +5%, then +10-11%), so BASE takes it from 2026-01-13; outlooks of components are text. The supplement of 2024-03-26 is a vintage, Q4 2023 is `restated` twice. The symbol is BNY from the 8-K of 2026-06-12
   (`symbols`). CRYPTO on the watch list, GENAI and GLP1 read. RICH 140, CHEAP 111, FAIR 8; the last date is RICH and AVOID at 18.7x. To extend: test FY2026 on its Q4 release; a 2027 guide needs its own `guides` entry, else
   the UNP rule returns. Details: retro/README.md, "BNY 2022-2026".
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 423, FAIR 32, RICH 535.
 <!-- BNY notes end -->
 <!-- PNC notes start -->
   PNC (The PNC Financial Services Group, Inc., NYSE: PNC, CIK 713676), the hundred-and-ninetieth ticker, sits in `staging/retrospective/PNC` (2008-01-04 to
@@ -6508,6 +6510,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   against the quarter before: read over the year-ago quarter it sets BASE, else the year's guide does (`guides`, `q_revenue`). Dividend $1.50 (2022-04-14), $1.55, $1.60, $1.70, $2.00 (2026-07-15). FirstBank is in from Q1 2026. CRYPTO is on the watch list from
   2022-03-04 (text only); GENAI and GLP1 out of scope. GAAP for 2020-2023 would move 63 classes, 2020 left out 55. CHEAP 150 (every date from April 2022 to mid-July 2024), FAIR 57, RICH 52; the last date is CHEAP, ACCUMULATE. Decks of July and October 2022 read by eye.
   All ranges are built (990 dates); FINDINGS.md closes with the section across all years. Hindsight only.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 361, FAIR 176, RICH 453.
 <!-- PNC notes end -->
 <!-- EBAY notes start -->
   EBAY (eBay Inc., Nasdaq: EBAY, CIK 1065088), the hundred-and-ninety-first ticker, sits in `staging/retrospective/EBAY` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
@@ -6534,6 +6537,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   May to November 2022 are losses: a guided loss has no P/E, so FY2020's $3.46, the last year in the history, stands on 121 dates to October 2024 (no limit in the rules: FCX, GE). From 2023 a year's range comes with the third quarter alone.
   GENAI and GLP1 out of scope, the 10-Ks' AI words quoted; Depop, the job cuts and GameStop's rejected proposal are text. CHEAP 139 (to August 2024), RICH 107 (every date from May 2025), FAIR 13; last date RICH, AVOID. FY2020 out would move
   121 classes, PayPal as a split 57. README, "EBAY 2022-2026".
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 655, FAIR 65, RICH 270.
 <!-- EBAY notes end -->
 <!-- BIIB notes start -->
   BIIB (Biogen Idec Inc., the former IDEC Pharmaceuticals; Nasdaq; CIK 875045; staging, 100 weekly dates 2008-02-07 to 2009-12-31, 2008-01-04 to 2008-02-01 refused).
@@ -6559,6 +6563,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY22 holds the Samsung Bioepis and building gains net of a $917M settlement (127.8% on the one-off test; its gains alone would fail it). Revenues in dollars for 2022, words from 2023 (the latest quarter at constant currency carries
   forward), "flat" (0%) and "flat to increasing 1%" in the second half of 2025. Reata, ADUHELM, LEQEMBI and Apellis are `company_actions` text. GENAI and GLP1 do not apply. 163 RICH, 87 CHEAP, 9 FAIR; last date RICH, AVOID.
   The class turns on each 10-K's day with the anchor year (2022, 2024 and 2026 RICH; 2023 and most of 2025 CHEAP): non-GAAP ranges as EPS move 168 classes, leaving FY22 out 57. BIIB is complete for 2008-2026.
+  *Status 2026-12-25:* 985 weekly dates, 2008-02-07 to 2026-12-18; 5 refused (2008-01-04 to 2008-02-01, GATE.md). CHEAP 586, FAIR 55, RICH 344.
 <!-- BIIB notes end -->
 <!-- APA notes start -->
   APA (Apache Corporation, NYSE: APA, CIK 6769), the hundred-and-ninety-third ticker, sits in `staging/retrospective/APA` (2008-01-04 to
@@ -6581,6 +6586,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $3.99), so the last full year is the anchor again; FY2023 passes by a hair (1.985 times the year without its benefits, the line is twice): out, 10 classes move and the last date goes from RICH to FAIR. Altus Midstream leaves the
   figures on 2022-02-22, Callon enters them in Q2 2024 (BASE takes its revenue, not its shares: 23 classes). The FY2024 10-K came after its release, which carries the year on 2025-02-28. GENAI and GLP1 are out of scope.
   CHEAP 179, RICH 72 (every date from 2025-08-08), FAIR 8; the last date is RICH, ACCUMULATE. BASE on production moves 67 classes.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 472, FAIR 83, RICH 435.
 <!-- APA notes end -->
 <!-- FDX notes start -->
   FDX (FedEx Corporation, NYSE: FDX, CIK 1048911), the hundred-and-ninety-fourth ticker, sits in `staging/retrospective/FDX` (2008-01-04 to 2026-12-18, 990 dates, none refused), a full-data batch on the UPS
@@ -6605,6 +6611,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   from 2022-09-16. Revenue guided alone sets BASE ("approximately flat" is 0%). After the 2024 segment merger the yield stays on priority and deferred packages. FedEx Freight leaves on 2026-06-01 as a distribution (no class against the
   split reading); the June 2026 release guides calendar 2026, and the recast 8-K of 2026-07-21 is a vintage with calendar 2024-25 ($12.18, $14.83) from continuing operations. GENAI and GLP1 are out of scope.
   CHEAP 54, FAIR 24, RICH 181 (RICH, AVOID on the last date): the range's years at GAAP move 16 classes, every year at GAAP 177, the recurring cost programmes 28, a window from the spin-off on 16.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 395, FAIR 156, RICH 439.
 <!-- FDX notes end -->
 <!-- TRV notes start -->
   TRV (The Travelers Companies, Inc., NYSE: TRV, CIK 86312), the hundred-and-ninety-fifth ticker, sits in `staging/retrospective/TRV` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
@@ -6628,4 +6635,5 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   kept with its $211M tax benefit (7%); FY2017's fall is BEAR throughout. Corvus (first filing 2024-01-19) and the sale of the Canadian business (2025-05-28; closed 2026-01-02) are text; the sale stays in 2026's growth
   (2 classes). GENAI and GLP1 read, out of scope. RICH 159, FAIR 67, CHEAP 33: the long CHEAP stretches start on the Q4 releases of 2025 and 2026. FY2017 excluded would move 29 classes, core income 24, BASE on premiums 23.
   Last date: RICH, tier AVOID. Last print Q3 2026, anchor FY25 $27.43. The section across all years is in `FINDINGS.md`.
+  *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 154, FAIR 161, RICH 675.
 <!-- TRV notes end -->

@@ -44,9 +44,10 @@ file for the delisted share is the one thing missing. Until the owner supplies o
 
 ## Next in line (ranks 51-100 at some snapshot, not in the repository)
 
-- **Priced by Yahoo:** MetLife, Bank of New York Mellon, eBay, Biogen, American Tower, Apache (APA), Prudential, Travelers,
-  PNC, General Dynamics, FedEx, Baxter, Corning, Applied Materials, Marathon Oil (to 2024), State Street, Simon Property,
-  EOG, TJX, Allstate, CME, General Motors (from 2010), Motorola Solutions, Freddie Mac.
+- **Priced by Yahoo, not yet built:** Prudential, General Dynamics, Baxter, Corning, Applied Materials, State Street, Simon Property,
+  EOG, TJX, Allstate, CME, General Motors (from 2010), Motorola Solutions, American Tower; last and doubtful: Marathon Oil (to 2024),
+  Freddie Mac (FNMA's limits). Built on 2026-12-25 (below): MetLife, Bank of New York Mellon (folder BNY), PNC, eBay, Biogen, Apache (APA),
+  FedEx, Travelers.
 - **No price series:** Sprint Nextel, News Corp / Twenty-First Century Fox, Walgreen, EMC, Anadarko, Anheuser-Busch,
   Yahoo!, Alcoa (the old company), Lehman Brothers, Washington Mutual, Transocean (old), Medco, XTO, Express Scripts,
   Allergan, Aetna, Viacom.
@@ -89,3 +90,51 @@ ticker's paragraph of `retro/TICKERS.md` and its section of `retro/README.md`. T
 - Small items: USB's revenue guides have no field in `controls.py` (it skips them; the session tested them with a script it did not commit);
   HPQ 2022-2026 has 63 selftext misses its session read but did not trace one by one; the USB term dates "Durbin Amendment" and "CCAR" rest on the
   session's own knowledge; FNMA's nine months of 2026 print $0.21, so the FY2026 10-K would probably replace the one-cent anchor.
+
+## Built on 2026-12-25, second batch: MET, BNY, PNC, EBAY, BIIB, APA, FDX, TRV
+
+Each has 990 weekly dates in `staging/retrospective/`, 2008-01-04 to 2026-12-18, none refused; BIIB has 985 from 2008-02-07 (five dates of
+January 2008 are refused for want of usable years, `GATE.md`). The folder BNY is Yahoo's symbol; its models print BK until 2026-06-18. Classes over all years:
+
+| Ticker | CHEAP | FAIR | RICH |
+|---|---|---|---|
+| MET | 608 | 45 | 337 |
+| BNY | 423 | 32 | 535 |
+| PNC | 361 | 176 | 453 |
+| EBAY | 655 | 65 | 270 |
+| BIIB | 586 | 55 | 344 |
+| APA | 472 | 83 | 435 |
+| FDX | 395 | 156 | 439 |
+| TRV | 154 | 161 | 675 |
+
+Checked on the merged branch (906bddd90b): every date rebuilds byte for byte, the point-in-time run changes nothing beside the day stamp, the all-years
+tables match, the firewall at each range's cutoff changes no file, and each new anachronism term is in no earlier model of any ticker. Method notes are
+in each ticker's paragraph of `retro/TICKERS.md` and its section of `retro/README.md`. The `FINDINGS.md` files and outcomes are hindsight, never inputs.
+
+### Open calls for the owner, second batch (each accepted under an existing rule; a change is a new method version and a full re-run)
+
+- 2026-12-25, APA FY2012 (open, for the owner): $1,790M of listed one-offs against $1,925M of income leaves 52% of the year, the line is 50%; all 47 dates from 2013-02-15 are RICH on it and CHEAP without it. With BIIB FY2005 (49.8%, out) the second near call at the one-off test's threshold in this batch.
+- 2026-12-25, PNC 2006-2010 EPS (open, for the owner; the session asked for a check): the company's figures on net income stay after the FY2009 10-K moved the servicing business to discontinued operations, because the company printed 2008 and 2009 unchanged after that day. JPM, BAC and USB follow the UNP trucking rule there (restated GAAP from continuing operations; 2006 then leaves by the mirror test): 67 classes, all dearer; for 2006 and 2007 alone, which no later document reprints, 11. Decided before any class was seen; merged as built, but it is not the peers' treatment.
+- 2026-12-25, BIIB 2004-2006 (open, for the owner): the three years are out by the one-off test, 2005 at 49.8% against the 50% line, so the history starts in 2007. In 2010-2013 keeping one or more of them moves 140-154 of 209 classes, all cheaper. Kept as the frozen rule. Also: the haemophilia distribution of early 2017 has no Yahoo factor or dividend, a scoring matter for windows that cross it.
+- 2026-12-25, MET FY2012 (open, for the owner; the session asked for a look): reported EPS is 47% of EPS without the goodwill impairment and tax benefit, under the 50% line, so the year is out as distorted; kept, 47 classes go CHEAP to RICH. Third call within three points of the one-off test's line in this batch (APA FY2012 52% in, BIIB FY2005 49.8% out).
+- 2026-12-25, APA 2014-2017 (open, for the owner; the session asked for a look): (1) the recast 8-K of 2016-08-05 (successful efforts) restates FY2012 to $1.00 and makes FY2013 a loss; FY2012 becomes the anchor of the last 74 dates at 39-67x. No filing lists one-offs on the new basis, so the year's earlier narrow pass (52%) stands; the old item list against the new income fails at 21%, FY11's $4.48 would stand and 45 classes go to CHEAP, all from 2017-02-24. The printed $1.00 against $1.24 implied by its own table: 6. (2) Disclosed by the session: its download held filings of January to March 2018 and it saw the Q4 2017 release's adjusted-earnings table while locating rows; nothing cites it, and my leak scan finds 0 hits and no 2018 date in the fact sheet.
+- 2026-12-25, PNC 2006-2010 EPS, continued: in 2014-2017 the UNP trucking reading moves 63 of 208 classes for all five years (all FAIR to RICH) and 79 for 2006-2007 alone (all cheaper): the two readings pull in opposite directions. Merged basis kept.
+- 2026-12-25, EBAY 2014-2017 (open, for the owner): (1) the PayPal distribution of 2015-07-17 is encoded by the spin-off rule and decides every class from August 2015: 96 of 208 classes if Yahoo's 2376:1000 is read as a split, 94 with a P/E window starting after it, 76 with FY2011-FY2015 priced without PayPal. Scoring (retro_tool.py outcome) treats the factor as a split, so returns across 2015-07-20 put PayPal's value back into eBay, as for HPQ. (2) The 2014 GAAP ranges hold the $3,039M tax charge and are used as published: $0.065, 738-879x, 38 RICH dates. (3) GAAP over non-GAAP: 105. (4) Disclosed by the session: its first scan printed the outlook lines of the Q4 FY17 release (2018-01-31); nothing of it is used, and the fact sheet holds no 2018 date (my check).
+- 2026-12-25, MET 2014-2017 (open, for the owner): (1) FY2016 is kept at $0.63 (listed one-offs $636M after tax against $697M of income: 52%), giving 74-89x and 39 RICH dates; a $257M charge for modeling improvements is not counted as a one-off because it sits in the yearly assumption-review line, and counting it would exclude the year (13 classes). Fourth call within three points of the one-off test's line in this batch. (2) Scoring: retro_tool.py outcome treats Yahoo's 1122:1000 of 2017-08-07 (Brighthouse) as a split, so the distributed value goes back into MET; two-year windows cross it from August 2015, three-year ones from August 2014. Same matter as EBAY/PayPal and HPQ.
+- 2026-12-25, BIIB scoring (open, for the owner): the Bioverativ distribution (8-K 0000875045-17-000007, accepted 2017-02-02 07:46 ET; one share for every two Biogen shares, distributed 2017-02-01) has no Yahoo factor or dividend and Yahoo has no BIVV series, so its value is not established (BIIB closed $281.69 on 02-01 and $264.23 on 02-02, the day's market move included). Every return window crossing 2017-02-02 is too low: 104 two-year windows (2015-02-06 to 2017-01-27) by about 4 to 8 points, about 6 more CHEAP calls would hold; three-year windows of earlier dates too. Outcomes are labels; no shared code changed.
+- 2026-12-25, APA 2018-2021 (open, for the owner): every one of the 209 dates is anchored on FY2012's restated $1.00, six to nine years old, because FY2013-16, FY2019 and FY2020 are losses, FY2017 fails the mirror test ($1,251M of benefits in $1,304M of income) and FY2018 the one-off test ($721M of charges against $40M). Usable years per vintage fall from 4 to 2 and nothing is refused. Sensitivities: FY2011's $4.48 as the anchor 73 classes; FY2017 and/or FY2018 kept 37 to 138; a five-year window 94; BASE on production 68. All robustness variants agree on only 79 of 209 dates. The stale-anchor case of this batch, as FNMA and AIG in the first.
+- 2026-12-25, BIIB scoring, continued: the FY2017 10-K adjusts its Q1 2017 prices for the Bioverativ distribution; its low of $254.15 against the traded low of $271.43 on 2017-01-25 implies a factor of about 0.9363 (the 2018-2021 session's inference, not stated in the filing). No outcome window of 2018-2021 crosses 2017-02-02.
+- 2026-12-25, APA 2022-2026 (open, for the owner): FY2023 passes the mirror test by a hair: income is 1.985 times the year without its net one-off benefits, the line is 2. With the unrealized derivative line counted it is 2.042 and out; counted gross it is also out. If out: 10 classes and 29 tiers move and the last date (2026-12-18) goes from RICH to FAIR. Also: Callon's revenue is in BASE from Q2 2024 but its shares are not (the DVN and Coterra flaw): 23 classes on revenue a diluted share. FINDINGS.md says CHEAP began to clear the hurdle from May 2024; one date in March (2024-03-28) did too, the tables are right.
+- 2026-12-25, EBAY 2022-2026 (open, for the owner): FY2021, FY2022 and FY2023 are out (marks on the Adevinta stake and other investments) and the 2022 GAAP ranges are guided losses, so FY2020's $3.46 is the anchor on 121 dates to October 2024, up to four years old (the FCX and GE precedent: no limit). FY2020 out too: 121 classes; FY2021 kept at $0.38: 150; a three-year window 108. A stale-anchor case like APA 2018-2021.
+- 2026-12-25, FDX scoring (for the owner): retro_tool.py outcome multiplies closes after 2026-06-01 by Yahoo's 1.241 for earlier as-of dates, crediting the freight shares as if swapped for FDX shares that day. Here the factor fits the distribution's value (FDXF's when-issued close of $160.37 on 2026-05-29, half a share, implies 1.242), so the credit looks right, unlike BIIB (no factor at all). Of the 29 dates whose two years cross the day the median return is +40% with it and +13% without; 2 of 27 RICH calls hold with it, 24 without. So for spin-offs the split-style credit is the better scoring where Yahoo's factor exists (HPQ, EBAY, MET, FDX); BIIB alone lacks one.
+- 2026-12-25, BIIB 2022-2026 (open, for the owner): every release guides non-GAAP EPS only, so the rollover rule keeps the last full year's GAAP EPS ($10.40, $20.87, $7.97, $11.18, $8.79) and the class flips with the anchor year on each 10-K's day: 2022, 2024 and 2026 RICH, 2023 and most of 2025 CHEAP. The non-GAAP ranges on the GAAP history would move 168 of 259 classes, EPS without listed one-offs 104. FY2022 is kept (listed items net to a $662.8M gain, 127.8% on the test); its gains alone, losses left in, would fail the mirror test (262%): 57.
+- Patterns across the eight (hindsight about the method, hypotheses only): (1) years within a few points of the one-off test's line decide about 300 dates
+  (APA FY2012 52% in, BIIB FY2005 49.8% out, MET FY2012 47% out, MET FY2016 52% in, EBAY FY2018 and APA FY2023 on the mirror side); (2) a stale anchor
+  year sets the class where later years are losses or excluded (APA 2016-2021 on a restated FY2012, EBAY mid-2022 to October 2024 on FY2020);
+  (3) how the ten-year window treats a distribution decides EBAY from August 2015 and MET in 2018-2021; (4) growth as reported includes acquired revenue
+  (PNC 2009, FDX FY2017, APA 2024) and one-off gains (BNY Q3 2014, Q4 2019); (5) the reported-or-company EPS basis is the largest call for BIIB 2022-2026,
+  MET, EBAY and BNY; (6) PNC keeps the company's figures for 2006-2010 where JPM, BAC and USB take restated GAAP: the one inconsistency between peers.
+- Small items: several sessions searched new anachronism terms only in fact sheets and builders (the coordinator searched all models each time);
+  picture decks were read by eye for PNC (2017, 2018, 2022, 2025-09-08); the APA 2014-2017 and EBAY 2014-2017 sessions saw one release each from just
+  after their range and disclosed it (no fact cites it; no later date in either sheet); 'Versant' is an anachronism term of another ticker but also the name
+  of an insurer MetLife bought in December 2020, so MET's models leave the name out: the term list has no ticker scope.
