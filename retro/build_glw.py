@@ -24,7 +24,12 @@ The method r2 inputs (decided before any GLW model was built; retro/README.md, "
     keeps the notes since the 10-K; preliminary figures of a quarter and outlooks in words are notes, not prints or guides (the UNP and SHW rule),
   - from 2013 the 10-Q's growth of 'core net sales', which leave out the yen's change alone (from 2014 the won's as well), is that quarter's growth less
     currency; for a fourth quarter, which has no 10-Q, the release's, from the release's day ('stated_in'),
-  - 2016 is distorted by one-off benefits (the mirror test, the gain on the Dow Corning exchange): from its Q4 release it is out like 2008.
+  - 2016 is distorted by one-off benefits (the mirror test, the gain on the Dow Corning exchange): from its Q4 release it is out like 2008,
+  - 2017 (a loss on the Tax Act's charges, a profit without them) and 2020 (reported EPS under half of that without the listed items) are distorted by
+    one-off charges (the AAPL FY2002 test): each is out from its Q4 release,
+  - with no next-quarter guide, a full-year guide of the company's sales in numbers is the forward growth (the frozen table's fallback): in 2018, on the
+    core basis (constant exchange rates), against core sales of 2017 at the same rates. A next-quarter guide of core sales (2021) is read
+    against core sales of the year-ago quarter ('basis').
 The kind is DURABLE, the default: no 10-K in the sheet calls the business cyclical. OFFSHORE is scoped to IT services; a later theme needs its
 reading on the 10-K then current ('theme_reads'). Any event, change of name, or split inside the window is refused until its encoding is decided.
 The exchange is the vintage's, or that of a move of the listing in 'exchanges' from the day it takes effect.
@@ -36,6 +41,7 @@ Usage
   python3 retro/build_glw.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_glw.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_glw.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
+  python3 retro/build_glw.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
   python3 retro/build_glw.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GLW/20*/ --no-index
 """
@@ -62,7 +68,8 @@ ENGINE_THRESHOLDS = {"revenue": (-110, -48, 15, 50), "gross_margin": (-2560, -12
                      "inventory_gap": (55, 25, -6, -18), "op_margin": (-22070, -10910, 240, 6480)}
 RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (1, True), "inventory_gap": (1, True),
                "op_margin": (10, False)}           # (rounding unit, lower is better)
-GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "level_m", "prior_label", "prior_sales_m", "prior_source", "yoy_pct", "quote", "display"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "level_m", "prior_label", "prior_sales_m", "prior_source", "yoy_pct", "quote", "display",
+              "basis"}      # basis: the company's own measure the guide is given in (core sales: constant exchange rates), read against the same measure a year before; quarter "FY18": a full-year guide
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "period_end", "raw", "extra_sources", "sales_b", "sales_pct",
               "seq_pct", "gross_margin", "gross_margin_bp", "op_margin", "op_margin_bp", "opex_pct", "opex_gap_pp", "inventory_b", "inventory_pct",
               "inventory_gap_pp", "inventory_note", "eps_q", "eps_gaap", "eps_q_prior", "eps_note", "margin_note", "sales_note",
@@ -140,7 +147,7 @@ def check_print(p):
 
 
 def check_guide(g):
-    """A next-quarter revenue guide as a dollar range, read against the year-ago quarter (the NVDA level rule)."""
+    """A next-quarter or full-year revenue guide as a dollar range, read against the year-ago quarter or year (the NVDA level rule)."""
     assert set(g) <= GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
     assert g.get("level_stated") and g["level_m"][0] <= g["level_m"][1], (g["doc"], "a numeric guide must be a stated dollar range")
     assert [round((x / g["prior_sales_m"] - 1) * 100 + 0.0, 1) for x in g["level_m"]] == g["yoy_pct"], (g["doc"], "yoy")
@@ -224,16 +231,29 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── forward revenue growth: the latest filed dollar range for the quarter after the latest print, as growth on the year-ago quarter (the NVDA
     # level rule); with none in scope, the latest quarter's revenue growth (the UNP rule), less the currency effect its 10-Q states ──
     assert all(set(x) <= FX_KEYS for x in facts["fx_effects"] if x["published"] <= as_of), (as_of, "a currency effect with no encoding yet")
+    # with no next-quarter guide, a full-year one (the frozen table's fallback, 2018)
     qg = [g for g in guides if g["quarter"] == next_q]
-    if qg:
+    yg = [] if qg else [g for g in guides if g["quarter"] == fy_now]
+    prior_ = lambda g: f"{g['prior_label']}'s {g['basis'] + ' of ' if g.get('basis') else ''}${g['prior_sales_m'] / 1000:,.3f}B"
+    if yg:
+        g = yg[-1]
+        fwd, fx_ = list(g["yoy_pct"]), []
+        lvl = "-".join(f"${x / 1000:,.2f}B" for x in dict.fromkeys(g["level_m"]))
+        fwd_label, fwd_short, fwd_period = f"{fy_now} {g.get('basis', 'revenue')} guide ({g['doc']})", f"{fy_now} sales guide YoY", fy_now
+        was_ = [x for x in yg if x["level_m"] != g["level_m"]]
+        first = f" (the {was_[-1]['doc']} had '{was_[-1]['quote']}')" if was_ else ""
+        guide_text = (f"{fy_now} outlook ({g['doc']}): '{g['quote']}'{first} against {prior_(g)}: {_range(fwd)} YoY; display only: {g['display']}; no {next_q} guide of the company's sales")
+        cat3 = f"(3) The {fy_now} sales guide — {lvl} ({_range(fwd)} YoY)"
+        guide_ids = [x["source"] for x in (was_[-1:] + [g])] + [g["prior_source"]]
+    elif qg:
         g = qg[-1]
         fwd = list(g["yoy_pct"])
         lvl = "-".join(f"${x / 1000:,.2f}B" for x in dict.fromkeys(g["level_m"]))      # one figure when a filing gives the quarter's revenue before its release (2018-07-18)
-        fwd_label, fwd_short, fwd_period = f"{next_q} revenue guide ({g['doc']})", f"{next_q} guide YoY", next_q
+        fwd_label, fwd_short, fwd_period = f"{next_q} {g.get('basis', 'revenue')} guide ({g['doc']})", f"{next_q} guide YoY", next_q
         first = f" (the {qg[0]['doc']} had '{qg[0]['quote']}')" if len(qg) > 1 else ""
-        guide_text = (f"{next_q} outlook ({g['doc']}): '{g['quote']}'{first} against {g['prior_label']}'s ${g['prior_sales_m'] / 1000:,.3f}B: "
+        guide_text = (f"{next_q} outlook ({g['doc']}): '{g['quote']}'{first} against {prior_(g)}: "
                       f"{_range(fwd)} YoY; display only: {g['display']}; no fiscal-year guide of reported figures")
-        cat3 = f"(3) The {next_q} guide — revenue {lvl} ({_range(fwd)} YoY), one quarter only"
+        cat3 = f"(3) The {next_q} guide — {g.get('basis', 'revenue')} {lvl} ({_range(fwd)} YoY), one quarter only"
         guide_ids = [x["source"] for x in ([qg[0], g] if len(qg) > 1 else [g])] + [g["prior_source"]]
     else:
         fx_ = [x for x in facts["fx_effects"] if x["quarter"] == latest["quarter"] and x["published"] <= as_of]      # what the quarter's 10-Q states of currency
@@ -399,14 +419,14 @@ LATEST          = {R({k: latest.get(k) for k in latest_keys})}
 PREV_SALES      = {R(prev)}
 EPP_TODAY_EPS   = {round(eps_now, 6)}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # {"the next-quarter revenue guide as growth on the year-ago quarter (the NVDA level rule)" if qg else "no revenue guide in numbers for the next quarter: the latest quarter's revenue growth (the UNP rule), less currency once its 10-Q states the effect" if not fx_ or 'stated_in' not in fx_[-1] else "no revenue guide in numbers for the next quarter: the latest quarter's revenue growth (the UNP rule), less the currency effect its release states"}
+FWD_GUIDE       = {R(tuple(fwd))}   # {f"the full-year sales guide as growth on {yg[-1]['prior_label']}, both at the company's constant exchange rates (no next-quarter guide)" if yg else "the next-quarter revenue guide as growth on the year-ago quarter (the NVDA level rule)" if qg else "no revenue guide in numbers for the next quarter: the latest quarter's revenue growth (the UNP rule), less currency once its 10-Q states the effect" if not fx_ or 'stated_in' not in fx_[-1] else "no revenue guide in numbers for the next quarter: the latest quarter's revenue growth (the UNP rule), less the currency effect its release states"}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 HISTORY_NOTE    = {R(history_note)}   # what a later filing says of the figures above, until the next 10-K
 MARGIN_GUIDED   = False   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = PREV_FY_MARGIN
 FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fwd) / 2 / 100):.4f}
-FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)")}
+FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to {h['fy_label']}'s net sales" if yg else f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)")}
 SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}{"   # " + latest["shares_note"] if latest["shares_note"] else ""}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
