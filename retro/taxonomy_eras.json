@@ -9594,6 +9594,18 @@
     "note": "Vertex's brand name for elexacaftor, tezacaftor and ivacaftor (VRTX 2014-2021); first in Vertex's 8-K of 2019-10-21 among the filings downloaded for that batch, so approx"
    },
    {
+    "term": "Dominion of Canada General Insurance",
+    "first_seen": "2013-06-10",
+    "approx": true,
+    "note": "Travelers' Canadian acquisition (TRV); the earliest EDGAR full-text search hit under CIK 86312 is the 8-K of 2013-06-10"
+   },
+   {
+    "term": "Simply Business",
+    "first_seen": "2017-04-20",
+    "approx": true,
+    "note": "Travelers' acquisition of Simply Business (TRV); the earliest EDGAR full-text search hit under CIK 86312 is the Q1 2017 release and 10-Q of 2017-04-20"
+   },
+   {
     "term": "KAFTRIO",
     "first_seen": "2020-07-31",
     "approx": true,

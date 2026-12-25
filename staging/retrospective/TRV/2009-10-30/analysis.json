@@ -1,0 +1,231 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TRV",
+ "company": "The Travelers Companies, Inc.",
+ "as_of": "2009-10-30",
+ "price_date": "2009-10-30",
+ "price": 49.79,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); net premiums earned, combined ratio, investment income, book value and pre-tax margin signals (the CB set) with Travelers' rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the company 'is a holding company principally engaged, through its subsidiaries, in providing a wide range of commercial and personal property and casualty insurance products and services to businesses, government units, associations and individuals.' (FY2008 10-K, Item 1); 'The property and casualty insurance industry is highly competitive, and we believe that it will remain highly competitive for the foreseeable future.' (Item 1A); the 10-K never calls the company or its industry cyclical ('frequency of losses in surety correlates with economic cycles as the primary cause of surety loss is the inability to perform financially.' is one line of business), so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not insurance), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "the company 'is a holding company principally engaged, through its subsidiaries, in providing a wide range of commercial and personal property and casualty insurance products and services to businesses, government units, associations and individuals.' (FY2008 10-K, Item 1); 'The property and casualty insurance industry is highly competitive, and we believe that it will remain highly competitive for the foreseeable future.' (Item 1A); the 10-K never calls the company or its industry cyclical ('frequency of losses in surety correlates with economic cycles as the primary cause of surety loss is the inability to perform financially.' is one line of business), so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not insurance), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.68x; +48% to EPP floor; model-vs-market gap +0.16; conservative 2yr -7%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.68,
+  "ratio_b_fmt": "1.68x",
+  "epp": 33.74,
+  "epp_gap_pct": 47.6,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.75,
+  "sca": 0.018,
+  "adj_composite": 2.667,
+  "market_composite": 2.51,
+  "adj_gap": 0.16,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -6.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.38,
+    "pe": 7.4,
+    "price": 17.61,
+    "desc": "EPS -29.7%/yr (worst year FY05-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.67,
+    "pe": 8.6,
+    "price": 48.76,
+    "desc": "EPS +8.5%/yr (Q3 revenue YoY + margin + buyback); P/E at its 4.8-yr median"
+   },
+   "BULL": {
+    "eps": 6.69,
+    "pe": 10.3,
+    "price": 68.91,
+    "desc": "EPS +17.8%/yr (FY05-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 11.21,
+    "pe": 13.7,
+    "price": 153.58,
+    "desc": "EPS +52.5%/yr (best 2-yr run FY05-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.68,
+   "epp_gap_pct": 47.6,
+   "adj_gap": 0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -6.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 47.6,
+   "adj_gap": 0.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -6.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 4.22,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -6.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 47.6,
+   "adj_gap": 0.22,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -6.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.92,
+   "epp_gap_pct": 47.6,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -6.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.68,
+   "epp_gap_pct": 47.6,
+   "adj_gap": 0.46,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -6.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.68,
+   "epp_gap_pct": 3.3,
+   "adj_gap": 0.26,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -6.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.68,
+   "epp_gap_pct": 47.6,
+   "adj_gap": 0.33,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -6.7,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "TRV (retrospective, 2009-10-30) ◐ WATCHLIST — Ratio B 1.68x (64.6% downside to Bear $17.61 / +38.4% upside to Bull $68.91) | Adj composite 2.67 vs market 2.51: gap +0.16 [FAIRLY VALUED] | +48% above the EPP floor $33.74 (7x FY09E $4.82) | Conservative 2-yr case: -6.7% total (-3.4%/yr) | At 10.3x FY09E the 15% hurdle price $65.85 sits between the BASE and BULL cases; revenue +3.0% YoY in Q3 2009, forward revenues +3% (Q3 2009 revenue growth (no Q4 2009 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "TV16",
+   "published": "2009-02-19",
+   "filed": "accepted 2009-02-19 15:09 ET, during the session",
+   "title": "Travelers FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746909001591/0001047469-09-001591.txt",
+   "supports": "2005-2008 EPS and revenue, 2006-2008 diluted shares, the business and its segments; the $0.30 dividend"
+  },
+  {
+   "id": "TV5",
+   "published": "2006-02-28",
+   "filed": "accepted 2006-02-27 17:38 ET, after the close: the next trading day",
+   "title": "The St. Paul Travelers Companies FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465906012299/0001104659-06-012299.txt",
+   "supports": "the 2004 merger-related charges; rule T 2003-2004 and book value per share 2001-2002"
+  },
+  {
+   "id": "TV4",
+   "published": "2006-02-02",
+   "filed": "accepted 2006-02-02 08:33 ET, before the open",
+   "title": "The St. Paul Travelers Companies Q4 2005 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465906005488/0001104659-06-005488.txt",
+   "supports": "the after-tax charges listed in the FY2005 result"
+  },
+  {
+   "id": "TV11",
+   "published": "2008-02-22",
+   "filed": "accepted 2008-02-21 17:26 ET, after the close: the next trading day",
+   "title": "Travelers FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746908001551/0001047469-08-001551.txt",
+   "supports": "2005-2007 EPS, revenue and diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV15",
+   "published": "2009-01-27",
+   "filed": "accepted 2009-01-27 07:01 ET, before the open",
+   "title": "Travelers Q4 2008 results release and financial supplement (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465909004216/0001104659-09-004216.txt",
+   "supports": "the Q4 2008 print, full-year 2008 and the 2009 guidance"
+  },
+  {
+   "id": "TV17",
+   "published": "2009-04-30",
+   "filed": "accepted 2009-04-30 06:56 ET, before the open",
+   "title": "Travelers Q1 2009 results release and financial supplement (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465909027253/0001104659-09-027253.txt",
+   "supports": "the Q1 2009 print and the 2009 guidance"
+  },
+  {
+   "id": "TV18",
+   "published": "2009-07-30",
+   "filed": "accepted 2009-07-30 07:06 ET, before the open",
+   "title": "Travelers Q2 2009 results release and financial supplement (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465909045738/0001104659-09-045738.txt",
+   "supports": "the Q2 2009 print and the 2009 guidance"
+  },
+  {
+   "id": "TV19",
+   "published": "2009-10-22",
+   "filed": "accepted 2009-10-22 06:48 ET, before the open",
+   "title": "Travelers Q3 2009 results release and financial supplement (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465909059857/0001104659-09-059857.txt",
+   "supports": "the Q3 2009 print, the 2009 guidance and the $0.33 dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-10-30",
+   "title": "Yahoo Finance daily prices, TRV and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TRV/history",
+   "supports": "close $49.79 as traded on AS_OF, 52-week range, realized vol, beta, the 4.8-yr P/E distribution from 2005-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
