@@ -187,7 +187,7 @@ def main():
                            f"; '{dtc[y]}' (Item 1) is a sales channel of its own: the company sells insurance policies, not goods through stores, so out of scope")}
         if y > 2013:
             r["STREAMING"] = f"the FY{y} 10-K does not contain the word, and the company has no television business, so out of scope"
-            r["ENERGY_TRANSITION"] = (f"the FY{y} 10-K speaks of customers' costs ('{carbon}', Item 1): the company insures businesses and owns no reserves or refineries of its own to strand, so out of scope")
+            r["ENERGY_TRANSITION"] = (f"the FY{y} 10-K speaks of customers' costs ('{carbon}', Item 7): the company insures businesses and owns no reserves or refineries of its own to strand, so out of scope")
         return r
 
     def groups(sid, y, biz, tail=""):

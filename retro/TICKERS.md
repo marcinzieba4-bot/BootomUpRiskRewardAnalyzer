@@ -6551,4 +6551,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   recast the segments (2014-09-10, 2017-06-20), each a vintage of its own day. The FY2016 10-K restates 2012-2015 revenues by $12-16M. "Core income" replaces "operating income" from Q1 2017 (display only). DURABLE; four
   themes read, none in scope. RICH 176 (every date from 2014-10-22), FAIR 29, CHEAP 3. FY2004 kept would move 46 classes, FY2005 excluded 21, FY2011 excluded 11. XBULL is the run out of 2011 (+70.3% a year).
   Next range: last print Q3 2017, anchor FY16 $10.28; the FY2017 results and the Tax Act's effect are unread. EV and CRYPTO need `theme_reads`.
+  **2018-2021** (209 dates, none refused, 731 in all): no guide, no restated year, no new deal. FY2017's $7.33 is kept at GAAP: the Tax Act's $129M is 6% of its income, and its catastrophes recur. Q2 2020 was a loss
+  quarter, no year is one. The preliminary 8-K of 2020-07-14 adds nothing (1 class). EV and CRYPTO read, out of scope. RICH 175, FAIR 28, CHEAP 6 (all six from 2020-03-13 to 2020-05-15). BASE on premium growth would
+  move 16 classes, FY2017 excluded 14, FY2011 excluded 10. A wrong item number in 107 models of 2015-2017 was corrected (text only). Next range: last print Q3 2021, anchor FY20 $10.52. FY2011 leaves with the
+  FY2021 10-K, and with it BEAR's year, XBULL's run and the sentence on it in `normalization`. GENAI and GLP1 need `theme_reads`.
 <!-- TRV notes end -->
