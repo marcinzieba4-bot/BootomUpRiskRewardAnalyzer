@@ -6427,7 +6427,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 478, FAIR 67, RICH 445.
 <!-- FNMA notes end -->
 <!-- MET notes start -->
-  MET (in progress)
+  MET (MetLife, Inc., NYSE: MET, CIK 1099219), the hundred-and-eighty-eighth ticker, sits in `staging/retrospective/MET` (2008-01-04 to 2009-12-31,
+  105 dates, none refused), a full-data batch: `build_met.py` (AIG's insurer builder with guides), `met_engine.py.tmpl` (CB's signal set with a benefit
+  ratio for the combined ratio, MetLife's own rule-T thresholds) and `retro/generators/met/`. A print is the release alone: it carries the GAAP statement.
+  EPS is diluted, from continuing operations, GAAP; operating earnings and the guides on them are text. FY2000 (part-year) and FY2001 (distorted) are out, so
+  the history and the P/E window start in 2002. Anchors: FY06's $3.85, FY07's $5.43/$5.44 ($5.22 without the reinsurer from 2008-11-14), $5.06 from the
+  2008 net income range (8 dates), FY08's $4.54. A guided 2009 loss has no P/E. Yahoo's later factor is undone (the NOV and LMT rule); no model mentions it.
+  DURABLE, no live theme. CHEAP 101, FAIR 4; net income per share instead would move 74 classes, operating earnings 42. The dividend is one annual amount
+  (`annual`), so controls run from `controls_met.py`. Next range: test 2009 as a loss year on its own report. Details: `retro/README.md`, "MET".
 <!-- MET notes end -->
 <!-- BNY notes start -->
   BNY (The Bank of New York Mellon Corporation, NYSE: BK on these dates, CIK 1390777; The Bank of New York Company, CIK 9626, to 2007-07-01), the hundred-and-eighty-ninth
