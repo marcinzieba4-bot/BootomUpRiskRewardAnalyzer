@@ -116436,7 +116436,8 @@ release's; that the quarters add to the year in all five; that each year agrees 
 Q1 FY09 without its gain ($0.41), which that quarter's own release did not ($0.45). `retro_tool run` passes on all 209 with no warning. All 105 earlier models rebuild byte for byte. Controls: 44, none changes an earlier date, none inert.
 `leak_scan --show 9999`: 0 hits; positive control 209 of 209. `forward_refs`: 0. `selftext`: 2 misses in 771 tokens, both the builder's own sum of income taxes and noncontrolling interests ($3,236M).
 
-FIREWALLLINE
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). 23 cutoffs: 2010-01-08, every source date of the range, 2012-10-30 (CLOUD) and 2014-01-01. At each, 0 files changed and 0 models hold planted text
+(105 models before the first, 314 before the last). Positive controls: a print and a vintage planted on 2012-10-10 reach 2012-10-12 and not 2012-10-05, and a print whose source is dated after AS_OF is refused.
 
 **Judgement calls that could carry hindsight.** The session knew that the stock re-rated after 2011, that Marvel and Lucasfilm paid off, and that pay television shrank from 2015.
 - The ten-year window with the multiples of 2000 to 2003 (163 classes at five years).
