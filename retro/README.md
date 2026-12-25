@@ -117579,7 +117579,8 @@ each lies inside the month's range. `retro_tool run` passes on all 209; its warn
 `forward_refs`: 10, the filings' own fiscal years in their outlooks. `selftext`: 18 misses in 916 tokens: the computed $3,057M and $4,290M, net earnings of 2010-2014 and year-ago inventories that are in the earlier downloads, and
 the name of a form. Models of each vintage, dividend and kind of guide were read by eye.
 
-@@FIREWALL@@
+**Firewall** (after the models were committed, before any outcome; one cutoff at a time in each of four copies of the checkout). At all 36 cutoffs 0 files changed and 0 models hold planted text, 522 to 731 models each. The
+plants now also cover a later withdrawal for every year. The controls are the positive check.
 
 **Judgement calls that could carry hindsight.** The session knew that the Xerox offer failed, that PC demand rose with the pandemic, that HP's shares doubled from March 2020, and how the later years went.
 - **The distribution as a distribution** and the seam kept as published (107 to 187 classes on the other readings), inherited, in the direction in which the share then went.
