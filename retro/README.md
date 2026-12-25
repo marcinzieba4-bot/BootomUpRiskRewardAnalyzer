@@ -122364,7 +122364,9 @@ Controls and checks (before any outcome):
 - **Price series:** Yahoo's quarterly closing highs and lows match the FY2017 10-K's table of 2017 (0.00%), the last 10-K to print one.
 - **By eye:** models of each vintage and of each change of dividend, listing and name were read for sentences about later filings; none was found.
 - **Shared files:** `firewall.py` plants the EV and CRYPTO readings.
-- **Firewall:** run after the build and this section are committed and pushed, before any outcome; the result is added here.
+- **Firewall:** (run after the build and this section were committed and pushed, before any outcome): it passes at all 34 cutoffs (2018-01-01, the date of every source of the range, 2020-01-01 for EV,
+  2020-06-18 for the listing, 2020-10-21 for CRYPTO and 2022-01-01: 522 to 731 dates each), 0 files changed and no planted text. They ran in four copies of the checkout, one cutoff at a time in each. The
+  controls above are the positive side: 48 altered facts reach the first date on or after their release.
 
 Seen in the build (method behaviour, not tuned): **CHEAP on 135 dates, RICH on 53, FAIR on 21;** tiers BUY 141, AVOID 33, ACCUMULATE 20, WATCHLIST 15. By year, RICH/CHEAP/FAIR: 20/23/9, 11/30/11, 22/31/0, 0/51/1. All
 eight robustness variants agree on only 79 dates.
