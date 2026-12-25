@@ -121741,7 +121741,9 @@ Checks (before any outcome):
 - **Leak scan** (`--show 9999`): 26 hits in 99,278 pairs, read: 25 are "Q1 FY15 guide YoY" and "Q2 FY15 guide YoY", which contain the later label "FY15 guide YoY"; one is a price of $23.81. Positive control 208 of 208.
   `forward_refs.py`: 3, the 2015 outlook twice and the distribution's own day in a fact dated four days before it. `selftext.py`: 30 misses in 948 tokens, all sums of printed figures, or figures in the earlier download.
 - **Found by eye and fixed before the first commit:** a note on "the same release" that outlived it, and words saying that no 10-K restates the early years.
-- **Firewall:** see the line added after the run, at the 32 cutoffs above.
+- **Firewall** (after the build and this section were committed, before any outcome): 0 files changed and no planted text at all 32 cutoffs above (314 to 522 dates each), on the first run, one cutoff at a time in
+  each of four checkout copies. Its EBAY block now also plants later recasts of every public print, two later distributions and later growth-only guides. Positive controls in memory: a print and guide moved to
+  2016-09-01 reach 2016-09-02 and leave 2016-08-26 byte-identical; the same pair citing a later source stops the builder.
 
 | Dates | Latest print | EPS | Price | P/E (percentile) | Median | EPP floor | BASE a year | Classes |
 |---|---|---|---|---|---|---|---|---|
