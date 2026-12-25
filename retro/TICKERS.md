@@ -6218,7 +6218,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 223, FAIR 131, RICH 636.
 <!-- ASML notes end -->
 <!-- GE notes start -->
-  GE (in progress)
+  GE (General Electric Company, CIK 40545), the hundred-and-eightieth ticker, in staging: README section "GE", `gen_ge.py`, `build_ge.py`, `ge_engine.py.tmpl`, `controls_ge.py`, `sens_ge.py`.
+  2008-2009 (105 dates, none refused): diluted EPS from continuing operations before accounting changes, from five vintages: the 8-Ks of 2007-10-12, 2008-01-18 and 2008-10-08 restate past years beside the two 10-Ks.
+  Every release came before the open on a Friday and dates its own week. "At least $2.42" for 2008 is a bound; 2009 has no company guide, so FY08's $1.78 stands all year (12 classes on the last four quarters' EPS).
+  No revenue guide: BASE is the latest quarter's growth. Signals: industrial sales and GECS revenues (the two sides of the statements), total revenues, segment profit on revenues, pre-tax margin.
+  Dividend $0.10 a quarter from 2009-03-02, the day the cut counts. DURABLE. Yahoo's four later factors are undone in the builder and never named in a model.
+  CHEAP on all 105 dates and BUY on all 105, under the 10th percentile of a window that still holds 1999 to 2001.
 <!-- GE notes end -->
 <!-- DIS notes start -->
   DIS (in progress)
