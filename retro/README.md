@@ -116077,7 +116077,7 @@ The hindsight results are in `staging/retrospective/ASML/FINDINGS.md`: hypothese
 
 <!-- end of ASML -->
 
-## GE (General Electric Company): the hundred-and-eightieth ticker, in staging, 2008-2009
+## GE (General Electric Company): the hundred-and-eightieth ticker, in staging, 2008-2013
 
 **General Electric Company, NYSE: GE** (CIK 40545), on every date. The series has its own fact sheet (`retro/facts/GE.json`), generator (`retro/generators/ge/gen_ge.py`), builder (`retro/build_ge.py`, the
 RTX 2008-2009 builder without its revenue guides) and engine (`retro/templates/ge_engine.py.tmpl`). The method is still r2. RTX, HON, MMM, HAL and C are precedents for encodings only: no fact, parameter, outcome or
@@ -116210,6 +116210,118 @@ accepted after the close), then move `STOP`. Watch for: 2008 restated for partic
 raised again; the P/E window losing 1999-2002, which moves the median most. `YAHOO_FACTORS` holds the four later factors.
 
 The hindsight results are in `staging/retrospective/GE/FINDINGS.md`: hypotheses, never inputs.
+
+### GE 2010-2013: no guide in numbers, each 10-K a restatement, four recast 8-Ks, GECS becomes GECC, the media business sold in two steps, CLOUD out of scope
+
+209 weekly dates, 2010-01-08 to 2013-12-31, none refused, on the same method, engine and thresholds. The fact sheet only gains facts (asserted), and the 105 models of 2008-2009 rebuild byte for byte.
+RTX and HON are precedents for encodings only.
+
+```bash
+python3 -I retro/generators/ge/gen_ge_2010.py DIR         # runs gen_ge.py first; the docstring lists the downloads
+python3 -I retro/tools/verbatim.py DIR/checklist.json     # 870/870
+python3 retro/build_ge.py --weekly 2010-01-04 2013-12-31  # 209 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GE/201*/ --no-index
+python3 retro/generators/ge/controls_ge.py --start 2010-01-04 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31   # 72 controls: 0 change an earlier date
+python3 retro/generators/ge/sens_ge_2010.py SCRATCH       # the calls below, classified offline
+```
+
+**Filings read**, in scripted excerpts: the sixteen releases of Q4 2009 to Q3 2013, the FY2009 to FY2012 10-Ks, the recast 8-Ks, and every other 8-K of the range by item. All 10-Qs were searched for guided figures and dividends.
+**Not read:** the rest of the 10-Qs, the proxy statements, and the outlook meetings (none was filed). The FY2013 10-K serves one check of prices and is no source.
+
+**Prices.** All 2,517 comparisons of a daily close of 2008-2013 with the quarterly ranges the 10-Ks print fall inside them, and the 80 quarterly highs and lows agree within 1.2%.
+
+**Dates.** Every release came before the open on the week's last trading day (Friday, or Thursday 2011-04-21 before Good Friday), so each dates its own week. Each 10-K was accepted after the close and counts from the next trading day.
+
+**Encodings (decided before any model of the range was built).**
+
+- **EPS** stays diluted EPS from continuing operations, as reported. Each 10-K restates past years for discontinued operations. The Q4 releases of 2010, 2011 and 2012 already print the year before on the new basis, which stands
+  until the 10-K (`restates`, the RTX rule):
+
+  | From | Filing | EPS |
+  |---|---|---|
+  | 2010-01-22 | Q4 2009 release, then FY2009 10-K (02-22) | 2009 $1.03 |
+  | 2011-01-21 | Q4 2010 release, then FY2010 10-K (02-28) | 2009 $1.00, 2010 $1.15; from the 10-K 2006 $1.85, 2007 $2.19 |
+  | 2012-01-20 | Q4 2011 release, then FY2011 10-K (02-27) | 2010 $1.14, 2011 $1.23; from the 10-K 2007 $2.18, 2008 $1.76, 2009 $0.99 |
+  | 2013-01-18 | Q4 2012 release, then FY2012 10-K (02-27) | 2011 $1.24, 2012 $1.39; from the 10-K 2008 $1.75, 2010 $1.15 |
+
+  - **No year is excluded.** None is a loss and none has listed one-off items near half its income: 2009 has $2.2 billion of restructuring and other charges against $11.2 billion earned, and 2011 the $0.08 of the preferred stock
+    redemption against $1.23. The company's "operating EPS" leaves out part of the pension cost, not one-offs. It prints 2011 without the redemption only on that basis ($1.37), so GAAP stands.
+- **Current-year EPS: no filing gives a range or a figure in any of the four years,** only words ("framework ... about flat with 2009", "double-digit earnings growth"). So the last full year's EPS stands: $1.03, $1.15, $1.23, $1.39.
+  "Double-digit EPS growth" for 2012 is a one-sided bound.
+- **BASE growth** is the latest quarter's revenue growth as reported, NBC Universal included until it left.
+- **Margin.** The 2012 and 2013 releases plan 50 and 70 basis points more margin in the industrial segments. That is not the company's margin, so there is no guided step; the words are shown (`margin_words`).
+- **Segments.** Three reorganizations, four 8-Ks: 2010-02-19 and 2010-05-07 (2009 on the lines of January 2010), 2012-03-19 (GE Capital with the run-off insurance) and 2012-12-13 (2011 on eight lines). None moves EPS, and
+  revenues move only in the December one, by $12M, as in the 2012 releases. They change the bridge and the text on last year's margin (`segment_recasts`), and stand until a later year's figures replace them. The FY2009 10-K, filed hours after the first, still
+  prints the old lines. 2011's $20,454M of segment profit is derived: the 10-K's total with the 8-K's GE Capital.
+- **GECS becomes GECC.** From the Q1 2012 release the financial column is General Electric Capital Corporation, into which GECS was merged in February 2012, in both years of each release. The signal is the same column under its new name (`fin_name`).
+- **The media business** left in two steps. From 2011-01-31 (the 8-K on the closing) the header names 49% of NBCUniversal. The 2011 quarters compare with 2010 quarters that hold its sales, and segment profit leaves it out of both
+  years. The remaining 49% was sold on 2013-03-19 and moves no input except through the Q1 2013 figures. The gains stay in the pre-tax margin: +1,159bp in Q1 2011, -824bp a year later.
+- **Dividends,** each from the first GE filing with the figure: $0.12 (Q2 2010 10-Q, 2010-08-02), $0.14 (2011-01-21), $0.15 (2011-04-21), $0.17 (2012-01-20), $0.19 (2013-01-18). GE announced four of the five up to six weeks earlier in releases it did
+  not file. The increase of December 2013 is first in a filing after the range.
+- **Kind DURABLE, risk 2.** From FY2009 the risk factors say "the airline industry is highly cyclical". That is said of a customer, not of GE's business, so the section's rule holds (label only).
+- **CLOUD,** live from 2012-10-30, is out of scope: neither the FY2011 nor the FY2012 10-K uses the word (asserted), and GE sells no on-premise computing. OFFSHORE stays out.
+- **Anachronisms added:** Avio Aero, GE Renewable Energy, "Current, powered by GE", GE Additive, GE HealthCare Technologies. No fact sheet, builder or template held one; the models of other tickers were not searched.
+
+**Results: RICH 166, CHEAP 36, FAIR 7. AVOID 159, WATCHLIST 42, ACCUMULATE 6, BUY 2.** The eight robustness variants agree on 95 dates. RICH throughout from 2011-12-23.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median | Against the EPP floor | BASE | Ratio B | Classes |
+|---|---|---|---|---|---|---|---|---|---|
+| 2010-01-08 to 01-15 (2) | Q3 2009 | $1.78 | $16-17 | 9.2-9.3x (10-11) | 20.9x | -42% | -20.1% | 0.18 | 2 CHEAP |
+| 2010-01-22 to 04-09 (12) | Q4 2009 | $1.03 | $16-19 | 15.1-18.0x (11-31) | 20.6x to 20.9x | -6% to +12% | -10.9% | 1.42 to 3.02 | 12 RICH |
+| 2010-04-16 to 07-09 (13) | Q1 2010 | $1.03 | $14-19 | 13.5-18.5x (8-37) | 20.2x to 20.6x | -16% to +16% | -5.4% | 1.09 to 3.58 | 8 RICH, 5 CHEAP |
+| 2010-07-16 to 10-08 (13) | Q2 2010 | $1.03 | $15-17 | 14.1-16.6x (10-24) | 19.6x to 20.2x | -12% to +4% | -4.9% | 1.28 to 2.48 | 7 RICH, 6 CHEAP |
+| 2010-10-15 to 2011-01-14 (14) | Q3 2010 | $1.03 | $16-19 | 15.3-18.3x (14-41) | 19.1x to 19.6x | -4% to +14% | -5.7% | 1.74 to 4.35 | 13 RICH, 1 CHEAP |
+| 2011-01-21 to 04-15 (13) | Q4 2010 | $1.15 | $19-21 | 16.7-18.6x (29-46) | 19.0x to 19.1x | +5% to +17% | +0.1% | 2.35 to 4.62 | 13 RICH |
+| 2011-04-21 to 07-15 (13) | Q1 2011 | $1.15 | $18-20 | 15.6-17.8x (20-38) | 18.7x to 18.9x | -2% to +11% | +5.5% | 1.29 to 2.05 | 7 FAIR, 4 RICH, 2 CHEAP |
+| 2011-07-22 to 10-14 (13) | Q2 2011 | $1.15 | $15-19 | 13.1-16.6x (8-29) | 18.4x to 18.6x | -18% to +3% | -4.2% | 1.02 to 2.36 | 11 CHEAP, 2 RICH |
+| 2011-10-21 to 2012-01-13 (13) | Q3 2011 | $1.15 | $15-19 | 12.8-16.4x (7-32) | 18.3x to 18.4x | -20% to +2% | -0.7% | 1.04 to 2.68 | 9 CHEAP, 4 RICH |
+| 2012-01-20 to 04-13 (13) | Q4 2011 | $1.23 | $19-20 | 15.3-16.4x (25-36) | 18.0x to 18.2x | +2% to +9% | -8.5% | 1.95 to 2.62 | 13 RICH |
+| 2012-04-20 to 07-13 (13) | Q1 2012 | $1.23 | $19-21 | 15.1-16.9x (23-43) | 17.7x to 17.9x | +0% to +13% | -8.8% | 1.98 to 3.81 | 13 RICH |
+| 2012-07-20 to 10-12 (13) | Q2 2012 | $1.23 | $20-23 | 16.2-18.8x (35-63) | 17.5x to 17.7x | +8% to +25% | +1.9% | 2.09 to 4.67 | 13 RICH |
+| 2012-10-19 to 2013-01-11 (13) | Q3 2012 | $1.23 | $20-22 | 16.4-17.9x (39-53) | 17.4x to 17.6x | +9% to +19% | +2.2% | 2.21 to 3.43 | 13 RICH |
+| 2013-01-18 to 04-12 (13) | Q4 2012 | $1.39 | $22-24 | 15.9-17.1x (37-51) | 16.9x to 17.1x | +6% to +14% | +3.1% | 1.79 to 2.46 | 13 RICH |
+| 2013-04-19 to 07-12 (13) | Q1 2013 | $1.39 | $22-24 | 15.6-17.2x (35-54) | 16.8x to 16.9x | +4% to +14% | -0.7% | 2.17 to 3.47 | 13 RICH |
+| 2013-07-19 to 10-11 (13) | Q2 2013 | $1.39 | $23-25 | 16.6-17.8x (49-60) | 16.7x to 16.8x | +11% to +19% | -4.0% | 3.53 to 7.08 | 13 RICH |
+| 2013-10-18 to 12-31 (12) | Q3 2013 | $1.39 | $26-28 | 18.4-20.2x (67-79) | 16.7x | +23% to +44% | -2.0% | 13.48 to inf | 12 RICH |
+
+- The class turns on 2010-01-22, when 2009's $1.03 replaces 2008's $1.78 and the multiple goes from 9 to 16 times earnings on a price that hardly moves.
+- From that day the worst year in the history is 2009 (-42%), so BEAR cuts EPS by two thirds over two years and ratio B is high at most prices. With shrinking revenues in BASE, "RICH" below the stock's own median multiple is the frozen rules' reading of a company
+  that is getting smaller on purpose.
+
+How far each call moves the classes (`sens_ge_2010.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| BEAR without the fall of 2009 (the next worst year) | 56 (RICH to FAIR 40, to CHEAP 16) | 132 |
+| a five-year P/E window / a three-year one | 42 / 43, nearly all CHEAP to RICH, to 2011-12-16 | 48 / 48 |
+| BASE flat instead of the latest quarter's growth | 28 | 22 |
+| the last four quarters' EPS instead of the last full year's | 24 | 29 |
+| 2012 at $1.35, a tenth above 2011 ("double-digit") | 21 (all toward CHEAP) | 24 |
+| BASE without NBC Universal, Q2 2011 to Q1 2012, as the releases state it | 17 (all toward CHEAP) | 39 |
+| 2011 without the $0.08 of the preferred redemption | 12 (all toward CHEAP) | 12 |
+| BASE on the last full year's revenue growth | 9 | 9 |
+| no change in the share count in BASE | 3 | 3 |
+| the industrial segments' margin step as the company's | 2 | 3 |
+| no restated year in the Q4 releases; no segment recast | 0 each | 0 each |
+| every data signal at BEAR / at XBULL | 41 / 28 | 0 / 0 |
+
+**Validation.** `retro_tool run` passes on all 209 dates. It warns of later years on 24, all read: "the first words on 2012" in a source line of October 2011, and the digits of a revenue figure (142.2014). Verbatim 870/870. The generator asserts that
+segments add to their totals, that the growth the releases state fits the figures, that each Q4 release's year equals the 10-K's, and that a year-ago quarter stays within 4.5% of its own release (segment profit moves up to 17% in 2011, when NBC
+Universal left the segments). Controls: 72, none changes an earlier date, 1 inert (words on 2012 superseded before that year began). `leak_scan --show 9999`: 60 hits in 111,070 pairs, all read: closing prices and 52-week lows equal to a
+later margin figure. `forward_refs`: 1, the October 2011 words on 2012. `selftext`: 5 misses: "The FY" four times and the derived $20,454M. Models of each vintage were read by eye.
+
+**Firewall** (one cutoff at a time, before any outcome). At all 23 cutoffs 0 files changed and 0 models hold planted text: 2010-01-04, 01-22, 02-19, 02-22, 05-07, 08-02, 10-15; 2011-01-21, 01-31, 02-28, 04-21, 10-21; 2012-01-20, 02-27, 03-19,
+04-20, 10-30, 12-13; 2013-01-18, 02-27, 04-19, 10-18; 2014-01-01 (105 to 314 models before each).
+
+**Judgement calls that could carry hindsight.** The session knew the later course of the stock and of GE Capital.
+- FY2009 kept as a normal year, though it sets BEAR for the whole range (56 classes). It is neither a loss nor distorted by the method's test.
+- As-reported revenue growth through the media sale (17 classes) and GAAP 2011 with the redemption in it (12). Both choices lean toward RICH; both follow the section's rules.
+- "Double-digit" as a bound, not a figure (21).
+- The industrial margin plans left out (2), DURABLE beside a "highly cyclical" customer industry (label only), CLOUD out of scope (label only).
+
+**For the next range (2014-2017).** Write `gen_ge_2014.py` on top of `gen_ge_2010.py`. Start with the Q4 2013 release (2014-01-17, before the open: the $0.22 dividend) and the FY2013 10-K (2014-02-27, accepted after the close), then move `STOP`.
+`ENERGY_TRANSITION`, `STREAMING` and `ECOMMERCE` need a reading, and the builder refuses them until then.
+A spin-off or split-off needs an encoding for `distributions`. Test every year for one-offs again.
 
 <!-- end of GE -->
 
