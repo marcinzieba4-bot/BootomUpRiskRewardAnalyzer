@@ -19,6 +19,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | APA | 2008-2009 | session_01XUZFMkrU1Kovpoq6ggWhDS | 12-25 17:53 | merged: 105 dates, RICH 50, CHEAP 37, FAIR 18 (FY2008 excluded as distorted by its write-down, FY07's $8.39 stands through 2009: 44 classes on the company's $11.22, 46 without the write-down; BASE on revenue growth, 54 on production growth; history from FY1999 13) |
 | FDX | 2008-2009 | session_01XUZFMhdYYBvM14q6fXp2Vp | 12-25 17:53 | running |
 | TRV | 2008-2009 | session_01XUZFMmJ7cBxLVJjZFoPGW1 | 12-25 17:53 | running |
+| APA | 2010-2013 | session_01XUZFMkSdJ9hVhJ2Uq6hGpX | 12-25 18:11 | running |
 
 ## Decisions given to sessions
 
