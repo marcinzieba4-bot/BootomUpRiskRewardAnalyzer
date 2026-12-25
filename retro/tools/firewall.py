@@ -260,6 +260,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2018-01-01 TRV          # TRV 2014-2017: also readings of the themes live from 2015
     python3 retro/tools/firewall.py 2009-01-01 PRU          # the PRU series (Prudential Financial, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 PRU          # its 2010-2013 dates (cutoffs at each kind of fact of the range and at the CLOUD date)
+    python3 retro/tools/firewall.py 2018-01-01 PRU          # its 2014-2017 dates (cutoffs at every fact date of the range and at the three theme dates)
     python3 retro/tools/firewall.py 2009-01-01 GD           # the GD series (General Dynamics Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 BAX          # the BAX series (Baxter International Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 GLW          # the GLW series (Corning Incorporated) in staging/retrospective
@@ -11046,6 +11047,8 @@ try:
                  eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2001": "PLANTED"},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]},
                  cloud_note="PLANTED")          # the CLOUD reading (PRU 2010-2013)
+        v.update(revenue_basis="PLANTED", theme_notes={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})      # (PRU 2014-2017)
+        f.setdefault("share_class", []).append({"published": later, "source": last["source"], "text": "PLANTED"})
     # </PRU firewall block>
     # <GD firewall block>
     if TICKER == "GD":     # absurd full-year actuals on the planted print, a later vintage whose every text and figure the models quote is planted (a

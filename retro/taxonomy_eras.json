@@ -2623,6 +2623,12 @@
     "note": "a reinsurer Prudential Financial later helped to found (PRU 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1137774 (from 2001 to 2023; 4 hits, all returned; searched 2026-12-25); an upper bound, so approx"
    },
    {
+    "term": "AFP Habitat",
+    "first_seen": "2014-10-28",
+    "approx": true,
+    "note": "a Chilean pension manager in which Prudential Financial agreed to buy an interest (PRU 2014-2017); the day its 8-K (0001193125-14-385391) was accepted; an upper bound, so approx"
+   },
+   {
     "term": "Empliciti",
     "first_seen": "2015-10-27",
     "note": "the brand name of elotuzumab; first in a Bristol-Myers Squibb filing in its Q3 2015 10-Q (accepted 2015-10-27 12:36 ET, during the session), EDGAR full-text search"
