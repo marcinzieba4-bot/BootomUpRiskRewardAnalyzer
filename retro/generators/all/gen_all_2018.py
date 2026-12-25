@@ -121,7 +121,7 @@ CAPITAL = [
     ("AL102", "buyback", "Q2 2021 release", "The new $5 billion share repurchase program, which is expected to be completed by March 31, 2023, represents 13% of current market capitalization and will be initiated in the third quarter upon completion of the prior $3 billion program."),
     ("AL103", "deal", "release of 2021-10-01", "has obtained all required regulatory approvals and closed the sale of Allstate Life Insurance Company of New York (ALNY) to Wilton Re for approximately $400 million."),
     ("AL104", "deal", "release of 2021-11-01", "has closed the sale of Allstate Life Insurance Company (ALIC) and certain subsidiaries to entities managed by Blackstone for total proceeds of $4 billion"),
-    ("AL105", "buyback", "Q3 2021 release", "This included executing a $750 million accelerated share repurchase program as part of the current $5 billion authorization."),
+    ("AL105", "buyback", "Q3 2021 release", "Through a combination of dividends and share repurchases, Allstate returned nearly $1.5 billion to shareholders in the third quarter. This included executing a $750 million accelerated share repurchase program as part of the current $5 billion authorization."),
 ]
 TAX17 = "2017 results include a tax legislation benefit of $506 million related to the Tax Cuts and Jobs Act of 2017, primarily due to the revaluation of Allstate’s deferred tax assets and liabilities."
 GW17 = "The creation of new segments for financial reporting led to goodwill impairment of $125 million related to goodwill that was reallocated to the new Allstate Annuities segment, as previously disclosed."

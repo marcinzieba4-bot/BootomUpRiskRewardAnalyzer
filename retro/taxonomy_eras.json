@@ -7832,6 +7832,30 @@
     "note": "an identity-protection company Allstate agreed to buy in 2018 (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 899051 (from 2001; searched 2026-12-25); no fact sheet, builder or template of any ticker contains it, nor does any of the 95,258 models of all tickers dated before 2018-08-27"
    },
    {
+    "term": "National General",
+    "first_seen": "2020-07-08",
+    "approx": true,
+    "note": "a personal-lines insurer Allstate agreed to buy in July 2020 (NOT 2008-2009); the day of the first of Allstate's filings (CIK 899051) read for 2018-2021 that names it as such; an upper bound, as the name itself can be older; no fact sheet, builder or template of any other ticker contains it, nor does any model of any ticker dated before that day (all 115,359 fetched and searched)"
+   },
+   {
+    "term": "SafeAuto",
+    "first_seen": "2021-06-01",
+    "approx": true,
+    "note": "a non-standard auto insurer Allstate agreed to buy in June 2021 (NOT 2008-2009); the day of the first of Allstate's filings (CIK 899051) read for 2018-2021 that names it as such; an upper bound, as the name itself can be older; no fact sheet, builder or template of any other ticker contains it, nor does any model of any ticker dated before that day (all 124,073 fetched and searched)"
+   },
+   {
+    "term": "Shelter-in-Place Payback",
+    "first_seen": "2020-04-06",
+    "approx": true,
+    "note": "Allstate's premium refund to auto customers in the pandemic (NOT 2008-2009); the day of the first of Allstate's filings (CIK 899051) read for 2018-2021 that names it as such; an upper bound, as the name itself can be older; no fact sheet, builder or template of any other ticker contains it, nor does any model of any ticker dated before that day (all 112,967 fetched and searched)"
+   },
+   {
+    "term": "Wilton Re",
+    "first_seen": "2021-03-29",
+    "approx": true,
+    "note": "the reinsurer that agreed to buy Allstate Life Insurance Company of New York in March 2021 (NOT 2008-2009); the day of the first of Allstate's filings (CIK 899051) read for 2018-2021 that names it as such; an upper bound, as the name itself can be older; no fact sheet, builder or template of any other ticker contains it, nor does any model of any ticker dated before that day (all 122,390 fetched and searched)"
+   },
+   {
     "term": "Lutathera",
     "first_seen": "2017-10-30",
     "approx": true,
