@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BIIB",
+ "company": "Biogen Idec Inc.",
+ "as_of": "2013-07-26",
+ "price_date": "2013-07-26",
+ "price": 223.23,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biotechnology signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Biogen Idec is a global biotechnology company focused on discovering, developing, manufacturing and marketing therapies for the treatment of multiple sclerosis (MS) and other autoimmune disorders, neurodegenerative diseases and hemophilia.' (FY2012 10-K, Item 1); its risk factors: 'Our current and future revenues depend upon continued sales of our three principal products, AVONEX, TYSABRI and RITUXAN, which represented substantially all of our total revenues during 2012.' and 'We depend, to a significant extent, on reimbursement from third party payors and a reduction in the extent of reimbursement could reduce our product sales and revenue'; the 10-K nowhere calls the business cyclical; no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': CLOUD names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2011 contains the word 'cloud'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Biogen Idec is a global biotechnology company focused on discovering, developing, manufacturing and marketing therapies for the treatment of multiple sclerosis (MS) and other autoimmune disorders, neurodegenerative diseases and hemophilia.' (FY2012 10-K, Item 1); its risk factors: 'Our current and future revenues depend upon continued sales of our three principal products, AVONEX, TYSABRI and RITUXAN, which represented substantially all of our total revenues during 2012.' and 'We depend, to a significant extent, on reimbursement from third party payors and a reduction in the extent of reimbursement could reduce our product sales and revenue'; the 10-K nowhere calls the business cyclical; no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': CLOUD names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2011 contains the word 'cloud'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.67x; +115% to EPP floor; model-vs-market gap -1.36; conservative 2yr +6%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.67,
+  "ratio_b_fmt": "1.67x",
+  "epp": 103.67,
+  "epp_gap_pct": 115.3,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.8,
+  "sca": 0.1,
+  "adj_composite": 1.7,
+  "market_composite": 3.06,
+  "adj_gap": -1.36,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 6.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.41,
+    "pe": 13.8,
+    "price": 102,
+    "desc": "EPS +0.0%/yr (worst year FY07-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 12.22,
+    "pe": 20.3,
+    "price": 248,
+    "desc": "EPS +28.5%/yr (FY13 revenue guide + margin + buyback); P/E at its 6.6-yr median"
+   },
+   "BULL": {
+    "eps": 12.22,
+    "pe": 24.2,
+    "price": 296,
+    "desc": "EPS +28.5%/yr (FY07-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 12.47,
+    "pe": 28.1,
+    "price": 350,
+    "desc": "EPS +29.7%/yr (best 2-yr run FY07-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.67,
+   "epp_gap_pct": 115.3,
+   "adj_gap": -1.36,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 6.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.95,
+   "epp_gap_pct": 115.3,
+   "adj_gap": -0.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 6.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 5.02,
+   "epp_gap_pct": 115.3,
+   "adj_gap": -2.05,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.45,
+   "epp_gap_pct": 115.3,
+   "adj_gap": -1.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 6.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.95,
+   "epp_gap_pct": 115.3,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.67,
+   "epp_gap_pct": 115.3,
+   "adj_gap": -1.06,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 6.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.67,
+   "epp_gap_pct": 77.3,
+   "adj_gap": -1.26,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 6.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.67,
+   "epp_gap_pct": 115.3,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 6.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "BIIB (retrospective, 2013-07-26) ◐ WATCHLIST — Ratio B 1.67x (54.3% downside to Bear $102 / +32.6% upside to Bull $296) | Adj composite 1.70 vs market 3.06: gap -1.36 [OVERVALUED] | +115% above the EPP floor $104 (14x FY13E $7.41) | Conservative 2-yr case: +6.1% total (+3.0%/yr) | At 30.1x FY13E the 15% hurdle price $295 sits between the BASE and BULL cases; product revenues +28.7% in Q2 2013, forward revenues +22-23% (FY13 revenue growth guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BI26",
+   "published": "2013-02-05",
+   "filed": "2013-02-05 06:42 ET, before the open",
+   "title": "Biogen Idec Inc. FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504513000006/biib-20121231x10k.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI8",
+   "published": "2007-02-22",
+   "filed": "2007-02-21 17:10 ET, after the close",
+   "title": "Biogen Idec Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000095013507000981/b63632bie10vk.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI11",
+   "published": "2006-02-16",
+   "filed": "2006-02-15 16:51 ET, after the close",
+   "title": "Biogen Idec Inc. Q4 2005 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000095013506000870/b59183biexv99w1.htm",
+   "supports": "the 2005 and 2004 reconciliations: the one-off items listed"
+  },
+  {
+   "id": "BI12",
+   "published": "2007-02-15",
+   "filed": "2007-02-15 08:12 ET, before the open",
+   "title": "Biogen Idec Inc. Q4 2006 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000095013507000895/b64194biexv99w1.htm",
+   "supports": "the 2006 reconciliation: the one-off items listed"
+  },
+  {
+   "id": "BI39",
+   "published": "2013-01-28",
+   "filed": "2013-01-28 06:47 ET, before the open",
+   "title": "Biogen Idec Inc. Q4 2012 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504513000003/a2013earningspressrelease.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  {
+   "id": "BI40",
+   "published": "2013-04-25",
+   "filed": "2013-04-25 07:26 ET, before the open",
+   "title": "Biogen Idec Inc. Q1 2013 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504513000016/q12013pressrelease.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  {
+   "id": "BI41",
+   "published": "2013-07-25",
+   "filed": "2013-07-25 07:21 ET, before the open",
+   "title": "Biogen Idec Inc. Q2 2013 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504513000025/q22013pressrelease.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  {
+   "id": "BI47",
+   "published": "2013-04-03",
+   "filed": "2013-04-02 16:54 ET, after the close",
+   "title": "Biogen Idec Inc. 8-K of 2013-04-02 (Items 1.02 and 2.01: the TYSABRI purchase completed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504513000014/form8-kxcloveracquisitionc.htm",
+   "supports": "the closing and the end of the collaboration agreement"
+  },
+  {
+   "id": "W0",
+   "published": "2013-07-26",
+   "title": "Yahoo Finance daily prices, BIIB and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BIIB/history",
+   "supports": "close $223.23 as traded on AS_OF, 52-week range, realized vol, beta, the 6.6-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

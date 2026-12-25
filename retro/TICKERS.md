@@ -6485,6 +6485,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BASE is the last revenue growth figure (15-20%, then 20%), in 2009 the latest quarter's reported growth. No dividend, no theme.
   Signals: product revenues, RITUXAN joint business revenues, total revenues, product gross margin, pre-tax margin; the 2003 merger makes the bands very wide.
   99 dates CHEAP, one RICH (2008-07-23), all BUY; every variant that keeps an earlier year reads the same but for that date.
+  2010-2013 (209 dates, none refused; `gen_biib_2010.py`, sources BI23-BI47; README "BIIB 2010-2013"): floors to the end of 2011, so the last full year's EPS stands; GAAP ranges
+  from 2012, revenue growth figures in 2013. Company actions (restructuring, TYSABRI purchase) are dated text (`company_actions`), no input. CLOUD does not apply. GATE.md: `--gate-md`.
+  55 CHEAP, 3 FAIR, 151 RICH (every date from 2011-04-15). Keeping 2004-2006 in the history would move 140 to 154 classes, nearly all to CHEAP: read the variants before using the calls.
 <!-- BIIB notes end -->
 <!-- APA notes start -->
   APA (Apache Corporation, NYSE: APA, CIK 6769), the hundred-and-ninety-third ticker, sits in `staging/retrospective/APA` (2008-01-04 to
