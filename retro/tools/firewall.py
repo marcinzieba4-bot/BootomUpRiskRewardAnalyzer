@@ -1749,6 +1749,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                                                 days_prior=100, boe_mm=4.0, boe_prior_mm=10.0, loe_m=4000, loe_prior_m=10)),
          # </APA plant>
          # <FDX plant>
+         "FDX": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.004, sales_pct=-60.0, dom_pct=-60.0,
+                     ip_pct=-60.0, yield_pct=-60.0, opm=-50.0, opm_bp=-10000.0, eps_q=0.01, eps_q_prior=9.99, diluted_shares_m=1.0,
+                     sales_note="PLANTED", dom_note="PLANTED", ip_note="PLANTED", yield_note="PLANTED", margin_note="PLANTED",
+                     eps_note="PLANTED", next_print="PLANTED", source_title="PLANTED", rows={"PLANTED": "PLANTED"},
+                     raw=dict(rev_m=4, rev_prior_m=10, express_k=2, express_prior_k=5, ground_k=2, ground_prior_k=5, ip_k=4, ip_prior_k=10,
+                              yield_usd=4, yield_prior_usd=10, oi_m=-2, oi_prior_m=5, eps_q=0.01, eps_q_prior=9.99, dil_sh_m=1.0)),
          # </FDX plant>
          # <TRV plant>
          "TRV": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
@@ -10751,6 +10757,30 @@ try:
             f[k].append({"published": later, "effective": later, "ratio": 10, "yahoo_factor": 10, "source": last["source"], "note": "PLANTED"})
     # </APA firewall block>
     # <FDX firewall block>
+    if TICKER == "FDX":    # a later vintage whose every text and figure the models quote is planted, a later EPS range and a later quarter guide
+                           # for every year guided before CUTOFF and for the cutoff's year and the next two, a later Q4 print with absurd
+                           # full-year actuals and an absurd restatement of the year before it, and a later listing (FDX 2008-2009)
+        v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "kind")})
+        v.update(kind="DURABLE", prev_fy_op_margin=-50.0, check_pretax_margin=-50.0, tax_rate=0.99, prev_fy_sales_growth=-60.0,
+                 dividend_annual=9.99, fcf_b=99.0, groups=[["PLANTED", 1, -99]], eps_notes=[[None, "PLANTED"]],
+                 eps_normalized={y: 0.01 for y in v["eps_normalized"]}, revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]},
+                 diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
+        years = {g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]) + k_ for k_ in (0, 1, 2)}
+        for y in sorted(years):
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
+                                    "quote": "PLANTED"})
+            f["quarter_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff]) + 1
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 FY99", fy=y0, q=4)
+        q4["fy_actual"] = {"fy": y0, "fy_label": "FY99", "eps": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "sales_growth": -99.0,
+                           "margin": -99.0, "margin_note": "PLANTED", "pretax_margin": -99.0, "pretax_note": "PLANTED", "tax_rate": 0.99,
+                           "tax_note": "PLANTED", "note": "PLANTED",
+                           "prior_eps": {"fy": y0 - 1, "eps": 0.01, "was": 0.0, "note": "PLANTED"}}
+        f["prints"].append(q4)
+        f["listings"].append({"symbol": "PLANTED", "exchange": "PLANTED", "published": later, "effective": later, "source": last["source"],
+                              "note": "PLANTED"})
     # </FDX firewall block>
     # <TRV firewall block>
     if TICKER == "TRV":    # (the PGR block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print)
