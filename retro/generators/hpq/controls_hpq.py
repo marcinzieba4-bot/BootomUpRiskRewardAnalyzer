@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Controls for the HPQ series (in memory; nothing on disk changes): retro/tools/controls.py's controls (each print's quarter EPS
 +0.01, each Q4 print's full-year revenue, each vintage's latest EPS +0.01) plus one per next-quarter
-guide (its growth +5 points), one per fiscal-year guide (its GAAP EPS range, bound or loss range +0.01), one per note and print
+guide (its growth +5 points), one per fiscal-year guide (its GAAP EPS range, bound or loss range +0.01; a withdrawal is
+taken out), one per note and print
 revision, one per 10-K's cloud words, one per separation text, one for the company's new name and one for the distribution's factor. No model dated before a fact's publication may change.
 
     python3 retro/generators/hpq/controls_hpq.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31] [--part i/n]
@@ -39,7 +40,9 @@ def guide_controls(facts, start, end):
 
     def year(f, i):
         g = f["fy_guides"][i]
-        if "eps_bound" in g:
+        if "withdrawn" in g:           # the withdrawal taken out: the last range would stand
+            f["fy_guides"].pop(i)
+        elif "eps_bound" in g:
             g["eps_bound"] = round(g["eps_bound"] + 0.01, 4)
         else:
             k = "eps_range" if "eps_range" in g else "eps_loss_range"
