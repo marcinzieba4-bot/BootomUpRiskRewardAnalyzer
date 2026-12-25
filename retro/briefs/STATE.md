@@ -37,6 +37,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | AIG | 2014-2017 | session_01XUZFMiD5enAksP8S4gRgYt | 12-25 13:57 | running |
 | USB | 2018-2021 | session_01XUZFMjxcp3pqnSMxmd4LyW | 12-25 14:05 | running |
 | FNMA | 2018-2021 | session_01XUZFMjxkVxHfXRNZ8KTvrz | 12-25 14:10 | running |
+| MDT | 2018-2021 | session_01XUZFMm99bRpHA5iWBZZYVG | 12-25 14:13 | running |
 
 ## Decisions given to sessions
 
