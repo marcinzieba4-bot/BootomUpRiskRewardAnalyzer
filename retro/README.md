@@ -116201,7 +116201,8 @@ A full-data batch: on 2026-12-25 `www.sec.gov` and `data.sec.gov` served `edgar.
   2009-08-07 holds one before its first date.
 
 - **One text correction after the outcomes were computed:** the source titles now say "results release" instead of "earnings release", because the `SERIES.md`
-  table finds the latest print by that word. All 105 models were rebuilt and re-validated. No class, tier or metric changed, and the firewall was run again.
+  table finds the latest print by that word. All 105 models were rebuilt and re-validated. No class, tier or metric changed. The scans, the controls and the 21 firewall cutoffs were
+  run again with the same result.
 
 ### AIG 2008-2009: what the rules give
 
