@@ -2,7 +2,7 @@
 """Controls for MET: alter one value of each dated fact, rebuild every weekly date in memory, and require that no model dated before the
 fact's publication changes (retro/tools/controls.py covers quarterly dividends only; MetLife declares one a year and has capital notes).
 
-    python3 retro/generators/met/controls_met.py 2008-01-01 2009-12-31
+    python3 retro/generators/met/controls_met.py 2008-01-01 2008-12-31 2009-01-05 2009-12-31     # the ranges the series was built in
 """
 import contextlib
 import copy
@@ -17,11 +17,11 @@ import tempfile
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 import build_met as B  # noqa: E402
 
-START, END = sys.argv[1:3]
+RANGES = list(zip(sys.argv[1::2], sys.argv[2::2]))
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
-dates = B.weekly_dates(START, END, sorted(raw), facts0["prints"])
+dates = [d for r in RANGES for d in B.weekly_dates(*r, sorted(raw), facts0["prints"])]
 
 
 def build_all(facts):

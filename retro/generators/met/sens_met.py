@@ -25,7 +25,8 @@ OUT = sys.argv[1]
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine0 = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
-dates = B.weekly_dates("2008-01-01", "2009-12-31", sorted(raw), facts0["prints"])
+# the two ranges the series was built in: it has 2008-12-31 and no 2009-01-02
+dates = [d for r in (("2008-01-01", "2008-12-31"), ("2009-01-05", "2009-12-31")) for d in B.weekly_dates(*r, sorted(raw), facts0["prints"])]
 assert len(dates) == 105
 tax = T.load_taxonomy()
 

@@ -120742,7 +120742,7 @@ python3 -I retro/tools/verbatim.py DIR/checklist_met.json           # 296/296
 python3 retro/build_met.py --weekly 2008-01-01 2008-12-31           # 53 dates, 2008-01-04 .. 2008-12-31
 python3 retro/build_met.py --weekly 2009-01-05 2009-12-31           # 52 dates, 2009-01-09 .. 2009-12-31
 python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MET/20*/ --no-index
-python3 retro/generators/met/controls_met.py 2008-01-01 2009-12-31  # controls (one annual dividend, capital notes)
+python3 retro/generators/met/controls_met.py 2008-01-01 2008-12-31 2009-01-05 2009-12-31   # controls (annual dividend, capital notes)
 python3 retro/generators/met/sens_met.py SCRATCH                    # how far each call moves the classes (no outcome read)
 ```
 
