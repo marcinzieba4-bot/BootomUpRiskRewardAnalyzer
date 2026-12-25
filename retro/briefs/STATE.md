@@ -38,7 +38,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | USB | 2018-2021 | session_01XUZFMjxcp3pqnSMxmd4LyW | 12-25 14:05 | merged: 209 dates, RICH 117, CHEAP 85, FAIR 7 (FY2017 EPS the company's $3.42 without notable items 2 classes; FY2020 reserve build kept 5; FY2008-09 kept 24; 2019 expectations as BASE 15) |
 | FNMA | 2018-2021 | session_01XUZFMjxkVxHfXRNZ8KTvrz | 12-25 14:10 | merged: 209 dates, RICH 73, FAIR 63, CHEAP 73 (anchors of $0.01, $0.57, $0.03 as filed; FY2020 $0.00 out as no P/E 45 classes; FY2018 $0.57 kept 72; the class follows the anchor, all dates in conservatorship) |
 | MDT | 2018-2021 | session_01XUZFMm99bRpHA5iWBZZYVG | 12-25 14:13 | merged: 209 dates, RICH 209 (EPS as reported; company's own EPS basis 0 classes, 12 tiers; FY18 kept with the tax charge 0; three/five-year P/E window 2/1 classes) |
-| DIS | 2018-2021 | session_01XUZFMn1T25LUqS8i5QN6WV | 12-25 14:15 | running |
+| DIS | 2018-2021 | session_01XUZFMn1T25LUqS8i5QN6WV | 12-25 14:15 | merged: 209 dates, RICH 121, CHEAP 59, FAIR 29 (EPS as reported from FY2019 since the company's figure also strips recurring amortization, the CMCSA rule: company's figures 26 classes; FY2020 out as a loss, kept at $2.02 13; growth as published through the 21CF deal 43) |
 | CVS | 2018-2021 | session_01XUZFMi8R7AvJQTWqDytzBg | 12-25 14:17 | running |
 | GE | 2018-2021 | session_01XUZFMjZuoykyzb58nGN4Cz | 12-25 14:20 | running |
 | HPQ | 2018-2021 | session_01XUZFMkWWCq1rQkosKa4WAr | 12-25 14:24 | merged: 209 dates, CHEAP 181, FAIR 28 (the 2015 separation encoding: read as a split 187 classes move, window after it 161; FY2018 $3.26 kept on the net tax test, out on the gross figure 22; withdrawn FY2020 guide encoded 0) |
