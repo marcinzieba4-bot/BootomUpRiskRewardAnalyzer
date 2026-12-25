@@ -5,8 +5,8 @@ range, and require that no model dated before the fact's publication changes; re
     python3 retro/generators/dis/controls_dis.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-07-01] [--to 2009-12-31]
 
 A print's control raises total and Media Networks revenue by a tenth of the total (the rates re-derived, as the builder checks them), its text
-control changes the quoted sentence; full-year actuals raise EPS $0.10; the restatement raises its year's EPS; each vintage's last-year EPS and
-revenue are raised; each dividend becomes $9.99. Four processes, under a minute.
+control changes the quoted sentence, another the sentence on subscribers; full-year actuals raise EPS $0.10; the restatement raises its year's EPS; each vintage's last-year EPS and
+revenue are raised; each reading of STREAMING is replaced; each dividend becomes $9.99. Four processes, under a minute.
 """
 import argparse
 import contextlib
@@ -75,11 +75,14 @@ def bump_vintage(v):
 
 KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenue +10%", bump_print),
          "text": ("prints", lambda x: f"{x['quarter']} print, quoted sentence", lambda x: x.update(outlook="CTRL")),
+         "subs": ("prints", lambda x: f"{x['quarter']} print, sentence on subscribers", lambda x: x.update(subscribers_quote="CTRL")),
+         "theme": ("history_vintages", lambda x: f"{x['fy_label']} vintage, STREAMING reading", lambda x: x["theme_readings"].update(STREAMING={"trend": "CTRL", "own": "CTRL"})),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS and revenue up", bump_vintage),
          "restated": ("prints", lambda x: f"{x['quarter']} print, a restated year's figure up", bump_restated),
          "dividend": ("dividends", lambda x: f"dividend of {x['published']}", lambda x: x.update(annual=9.99)),
          "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", bump_fy)}
-CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "restated" or "restates" in x)]
+CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "restated" or "restates" in x)
+      and (k != "subs" or "subscribers_quote" in x) and (k != "theme" or "STREAMING" in x.get("theme_readings", {}))]
 
 
 def control(c):
