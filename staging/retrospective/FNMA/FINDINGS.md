@@ -124,3 +124,64 @@ Tables: `python3 retro/generators/fnma/findings_tables.py 2010,2011,2012,2013`. 
 
 One stock, 209 overlapping windows and one jump in 2013 that sits in most of them. The returns start from prices of $0.20 to $0.50, where a few cents of spread is a large cost that the outcomes leave out. Nothing here says that
 a stock in conservatorship is worth buying.
+
+# FNMA 2014-2017: hindsight findings
+
+**HINDSIGHT,** under the same rule as above: hypotheses, never inputs. The models, README part and firewall result of this range were committed and pushed before any of its outcomes was computed.
+Tables: `python3 retro/generators/fnma/findings_tables.py 2014,2015,2016,2017`. Every date has its full three years.
+
+**RICH was mostly right, but it said the same thing almost every week.** 179 of 206 RICH dates missed 15% a year over two years, and 27 cleared it. The median two-year return over all dates was -4.7%. The single CHEAP date (2016-01-15,
+$1.26) returned +70.6%.
+
+## Returns by stage
+
+**One year**
+
+| Dates | Number | Median return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| FY2012's $0.24, to the FY2013 loss (2014-01-06 to 2014-02-20) | 6 | -27.6% | -31.0% to -10.1% | 0 | 0 |
+| FY2013 loss known (2014-02-21 to 2015-02-19) | 52 | -33.6% | -52.7% to +30.2% | 3 | 4 |
+| FY2014 loss known (2015-02-20 to 2016-02-18) | 52 | -21.0% | -51.9% to +224.6% | 14 | 14 |
+| FY2015 loss known (2016-02-19 to 2017-02-16) | 52 | +40.5% | -55.2% to +196.4% | 34 | 31 |
+| FY2016's $0.01 (2017-02-17 to 2017-12-31) | 46 | -44.8% | -59.6% to -36.5% | 0 | 0 |
+| all (2014-01-06 to 2017-12-31) | 208 | -28.5% | -59.6% to +224.6% | 51 | 49 |
+
+**Two years**
+
+| Dates | Number | Median return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| FY2012's $0.24, to the FY2013 loss (2014-01-06 to 2014-02-20) | 6 | -54.8% | -60.1% to -47.1% | 0 | 0 |
+| FY2013 loss known (2014-02-21 to 2015-02-19) | 52 | -49.0% | -67.5% to +91.7% | 11 | 14 |
+| FY2014 loss known (2015-02-20 to 2016-02-18) | 52 | +17.8% | -15.6% to +70.6% | 16 | 15 |
+| FY2015 loss known (2016-02-19 to 2017-02-16) | 52 | -25.9% | -72.3% to +27.9% | 0 | 0 |
+| FY2016's $0.01 (2017-02-17 to 2017-12-31) | 46 | +7.7% | -34.7% to +39.6% | 2 | 6 |
+| all (2014-01-06 to 2017-12-31) | 208 | -4.7% | -72.3% to +91.7% | 29 | 35 |
+
+**Three years**
+
+| Dates | Number | Median return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| FY2012's $0.24, to the FY2013 loss (2014-01-06 to 2014-02-20) | 6 | +32.8% | +21.5% to +40.2% | 0 | 3 |
+| FY2013 loss known (2014-02-21 to 2015-02-19) | 52 | -27.1% | -47.8% to +67.2% | 2 | 4 |
+| FY2014 loss known (2015-02-20 to 2016-02-18) | 52 | -38.2% | -51.4% to +96.2% | 4 | 5 |
+| FY2015 loss known (2016-02-19 to 2017-02-16) | 52 | +39.9% | -29.8% to +129.9% | 19 | 24 |
+| FY2016's $0.01 (2017-02-17 to 2017-12-31) | 46 | -21.9% | -41.9% to +11.7% | 0 | 0 |
+| all (2014-01-06 to 2017-12-31) | 208 | -21.5% | -51.4% to +129.9% | 25 | 36 |
+
+## What stands out (hypotheses)
+
+1. **RICH was a constant, as CHEAP was before it.** Of all 208 dates 86% missed the hurdle over two years, and 87% of the RICH ones did. The label adds almost nothing to the base rate.
+2. **The price level sorted the dates better than the class.** At $3 or more, none of 56 dates cleared the hurdle over two years (median -53%). Below $2.50, 25 of 98 did. The price is the only input that moved much in this range.
+3. **The few cheaper weeks came at the low.** The one CHEAP and one FAIR date (January and February 2016, $1.26 and $1.30) returned +70.6% and +43.8% over two years, and the five WATCHLIST dates +2.9% to +70.6%.
+   Both classes come from one episode, so this is an anecdote.
+4. **Record profits did nothing for the holder.** The company earned $84B in 2013 and $11B to $14B a year after it. The EPS after Treasury's dividend was the honest figure: valuing the stock on net income would have made 106 more dates
+   CHEAP, in 2014 to April 2016.
+
+**What to try on the live model** (test on other companies first; never by re-reading this batch):
+- value a common stock on the income left after senior claims, as filed, and never on total net income;
+- show "no read" when the anchor EPS is a few cents, because rounding and one item then decide the multiple;
+- for a stock whose earnings belong to someone else, watch the price against its own multi-year range and the terms of the senior claim, and treat the class as unavailable.
+
+## Not concluded
+
+One stock, 208 overlapping windows and about three price swings ($6 to $1.3, to $5, to $1), which followed news that no input of the model reads. The split at $3 was seen after the fact, so it is not a rule.

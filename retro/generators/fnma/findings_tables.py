@@ -3,6 +3,7 @@
 
     python3 retro/generators/fnma/findings_tables.py 2008,2009
     python3 retro/generators/fnma/findings_tables.py 2010,2011,2012,2013
+    python3 retro/generators/fnma/findings_tables.py 2014,2015,2016,2017
 
 Run it only after the models, README section and firewall result are committed. Nothing it prints may feed a fact sheet, a builder or a rule.
 """
@@ -26,6 +27,10 @@ if "2010" in sys.argv[1]:
     GROUPS = [("on the NYSE", "2010-01-04", "2010-07-02"), ("over the counter, to the third amendment", "2010-07-09", "2012-08-16"),
               ("third amendment, to the FY2012 10-K", "2012-08-17", "2013-04-01"), ("FY2012's $0.24, CHEAP", "2013-04-02", "2013-12-31"),
               ("FY2012's $0.24, RICH", "2013-04-02", "2013-12-31"), ("all", "2010-01-04", "2013-12-31")]
+if "2014" in sys.argv[1]:
+    GROUPS = [("FY2012's $0.24, to the FY2013 loss", "2014-01-06", "2014-02-20"), ("FY2013 loss known", "2014-02-21", "2015-02-19"),
+              ("FY2014 loss known", "2015-02-20", "2016-02-18"), ("FY2015 loss known", "2016-02-19", "2017-02-16"),
+              ("FY2016's $0.01", "2017-02-17", "2017-12-31"), ("all", "2014-01-06", "2017-12-31")]
 for h in ("1y", "2y", "3y"):
     print(f"\n{h}\n| Dates | Number | Median return | Range | Cleared 15%/yr | Beat SPY |\n|---|---|---|---|---|---|")
     for n, a, b in GROUPS:
