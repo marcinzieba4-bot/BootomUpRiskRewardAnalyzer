@@ -555,6 +555,209 @@
    "title": "The Walt Disney Company, FY2017 Form 10-K (accession 0001001039-17-000198)",
    "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103917000198/fy2017_q4x10k.htm",
    "supports": "the FY2017 history vintage: 2013-2017; the business sentences"
+  },
+  "DI80": {
+   "published": "2018-02-07",
+   "filed": "accepted 2018-02-06 16:12 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q1 fiscal 2018 results (8-K) (accession 0001001039-18-000032)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103918000032/fy2018_q1x8kxcover.htm",
+   "supports": "the Q1 fiscal 2018 print"
+  },
+  "DI81": {
+   "published": "2018-02-07",
+   "filed": "accepted 2018-02-06 17:31 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q1 fiscal 2018 Form 10-Q (accession 0001628280-18-001147)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000162828018001147/fy2018_q1x10qxdoc.htm",
+   "supports": "the $0.84 dividend for the second half of fiscal 2017"
+  },
+  "DI82": {
+   "published": "2018-05-09",
+   "filed": "accepted 2018-05-08 16:12 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q2 fiscal 2018 results (8-K) (accession 0001001039-18-000077)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103918000077/fy2018_q2x8kxcover.htm",
+   "supports": "the Q2 fiscal 2018 print"
+  },
+  "DI83": {
+   "published": "2018-08-08",
+   "filed": "accepted 2018-08-07 16:09 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q3 fiscal 2018 results (8-K) (accession 0001001039-18-000133)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103918000133/fy2018_q3x8kxcover.htm",
+   "supports": "the Q3 fiscal 2018 print"
+  },
+  "DI84": {
+   "published": "2018-08-08",
+   "filed": "accepted 2018-08-07 17:08 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q3 fiscal 2018 Form 10-Q (accession 0001001039-18-000134)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103918000134/fy2018_q3x10qxdoc.htm",
+   "supports": "the $0.84 dividend for the first half of fiscal 2018"
+  },
+  "DI85": {
+   "published": "2018-11-09",
+   "filed": "accepted 2018-11-08 16:09 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2018 results (8-K) (accession 0001001039-18-000179)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103918000179/fy2018_q4x8kxcover.htm",
+   "supports": "the Q4 fiscal 2018 print and the fiscal 2018 figures"
+  },
+  "DI86": {
+   "published": "2018-11-23",
+   "filed": "accepted 2018-11-21 17:05 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2018 Form 10-K (accession 0001001039-18-000187)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103918000187/fy2018_q4x10k.htm",
+   "supports": "the FY2018 history vintage: 2014-2018; the business sentences"
+  },
+  "DI87": {
+   "published": "2019-01-18",
+   "filed": "accepted 2019-01-18 13:01 ET, before the close",
+   "title": "The Walt Disney Company, segment reporting changes (8-K) (accession 0001001039-19-000053)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103919000053/fy2019_q2x8kxreportingxcha.htm",
+   "supports": "fiscal 2018 and 2017 revenue by the segments reported from fiscal 2019"
+  },
+  "DI88": {
+   "published": "2019-02-06",
+   "filed": "accepted 2019-02-05 16:11 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q1 fiscal 2019 results (8-K) (accession 0001001039-19-000060)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103919000060/fy2019_q1x8kxcover.htm",
+   "supports": "the Q1 fiscal 2019 print"
+  },
+  "DI89": {
+   "published": "2019-02-06",
+   "filed": "accepted 2019-02-05 17:02 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q1 fiscal 2019 Form 10-Q (accession 0001001039-19-000062)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103919000062/fy2019q110qdoc.htm",
+   "supports": "the $0.88 dividend for the second half of fiscal 2018"
+  },
+  "DI90": {
+   "published": "2019-05-09",
+   "filed": "accepted 2019-05-08 16:13 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q2 fiscal 2019 results (8-K) (accession 0001744489-19-000097)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448919000097/fy2019_q2x8kxcover.htm",
+   "supports": "the Q2 fiscal 2019 print"
+  },
+  "DI91": {
+   "published": "2019-08-07",
+   "filed": "accepted 2019-08-06 16:08 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q3 fiscal 2019 results (8-K) (accession 0001744489-19-000163)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448919000163/fy2019q38kcover.htm",
+   "supports": "the Q3 fiscal 2019 print"
+  },
+  "DI92": {
+   "published": "2019-08-07",
+   "filed": "accepted 2019-08-06 17:23 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q3 fiscal 2019 Form 10-Q (accession 0001744489-19-000167)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448919000167/fy2019q310qdoc.htm",
+   "supports": "the $0.88 dividend for the first half of fiscal 2019"
+  },
+  "DI93": {
+   "published": "2019-11-08",
+   "filed": "accepted 2019-11-07 16:09 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2019 results (8-K) (accession 0001744489-19-000208)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448919000208/fy2019q48kcover.htm",
+   "supports": "the Q4 fiscal 2019 print and the fiscal 2019 figures"
+  },
+  "DI94": {
+   "published": "2019-11-21",
+   "filed": "accepted 2019-11-20 17:18 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2019 Form 10-K (accession 0001744489-19-000225)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448919000225/fy2019q410k.htm",
+   "supports": "the FY2019 history vintage: 2015-2019; the business sentences"
+  },
+  "DI95": {
+   "published": "2020-02-05",
+   "filed": "accepted 2020-02-04 16:08 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q1 fiscal 2020 results (8-K) (accession 0001744489-20-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448920000044/dis-20200204.htm",
+   "supports": "the Q1 fiscal 2020 print"
+  },
+  "DI96": {
+   "published": "2020-02-05",
+   "filed": "accepted 2020-02-04 17:02 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q1 fiscal 2020 Form 10-Q (accession 0001744489-20-000046)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448920000046/dis-20191228.htm",
+   "supports": "the $0.88 dividend for the second half of fiscal 2019"
+  },
+  "DI97": {
+   "published": "2020-05-06",
+   "filed": "accepted 2020-05-05 16:07 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q2 fiscal 2020 results (8-K) (accession 0001744489-20-000101)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448920000101/dis-20200505.htm",
+   "supports": "the Q2 fiscal 2020 print"
+  },
+  "DI98": {
+   "published": "2020-05-06",
+   "filed": "accepted 2020-05-05 16:20 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q2 fiscal 2020 Form 10-Q (accession 0001744489-20-000102)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448920000102/dis-20200328.htm",
+   "supports": "no dividend for the first half of fiscal 2020"
+  },
+  "DI99": {
+   "published": "2020-08-05",
+   "filed": "accepted 2020-08-04 16:12 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q3 fiscal 2020 results (8-K) (accession 0001744489-20-000149)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448920000149/dis-20200804.htm",
+   "supports": "the Q3 fiscal 2020 print"
+  },
+  "DI100": {
+   "published": "2020-11-13",
+   "filed": "accepted 2020-11-12 16:06 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2020 results (8-K) (accession 0001744489-20-000189)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448920000189/dis-20201112.htm",
+   "supports": "the Q4 fiscal 2020 print and the fiscal 2020 figures; fiscal 2019 as restated"
+  },
+  "DI101": {
+   "published": "2020-11-27",
+   "filed": "accepted 2020-11-25 16:59 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2020 Form 10-K (accession 0001744489-20-000197)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448920000197/dis-20201003.htm",
+   "supports": "the FY2020 history vintage: 2016-2020; the business sentences; no dividend for fiscal 2020"
+  },
+  "DI102": {
+   "published": "2021-02-02",
+   "filed": "accepted 2021-02-01 17:15 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, segment reporting changes (8-K) (accession 0001744489-21-000031)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000031/dis-20210201.htm",
+   "supports": "fiscal 2020 revenue by the segments reported from fiscal 2021"
+  },
+  "DI103": {
+   "published": "2021-02-12",
+   "filed": "accepted 2021-02-11 16:08 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q1 fiscal 2021 results (8-K) (accession 0001744489-21-000045)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000045/dis-20210211.htm",
+   "supports": "the Q1 fiscal 2021 print"
+  },
+  "DI104": {
+   "published": "2021-04-05",
+   "filed": "accepted 2021-04-01 16:35 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, updates to the FY2020 Form 10-K for the segments reported from fiscal 2021 (8-K) (accession 0001744489-21-000074)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000074/dis-20210401.htm",
+   "supports": "fiscal 2020 and 2019 revenue by the new segments"
+  },
+  "DI105": {
+   "published": "2021-05-14",
+   "filed": "accepted 2021-05-13 16:08 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q2 fiscal 2021 results (8-K) (accession 0001744489-21-000105)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000105/dis-20210513.htm",
+   "supports": "the Q2 fiscal 2021 print"
+  },
+  "DI106": {
+   "published": "2021-08-13",
+   "filed": "accepted 2021-08-12 16:07 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q3 fiscal 2021 results (8-K) (accession 0001744489-21-000179)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000179/dis-20210812.htm",
+   "supports": "the Q3 fiscal 2021 print"
+  },
+  "DI107": {
+   "published": "2021-11-11",
+   "filed": "accepted 2021-11-10 16:08 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2021 results (8-K) (accession 0001744489-21-000214)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000214/dis-20211110.htm",
+   "supports": "the Q4 fiscal 2021 print and the fiscal 2021 figures"
+  },
+  "DI108": {
+   "published": "2021-11-26",
+   "filed": "accepted 2021-11-24 16:34 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2021 Form 10-K (accession 0001744489-21-000220)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000220/dis-20211002.htm",
+   "supports": "the FY2021 history vintage: 2019-2021; the business sentences; no dividend in fiscal 2021"
   }
  },
  "rule_t": {
@@ -3999,6 +4202,1685 @@
     "ENERGY_TRANSITION": "the FY2017 Form 10-K names neither climate change nor carbon"
    },
    "why": "DURABLE, the default for a company whose 10-K does not call its business cyclical (FY2017 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in four business segments: Media Networks, Parks and Resorts, Studio Entertainment, and Consumer Products & Interactive Media'. Its risk factors: 'A decline in economic activity in the U.S. and other regions of the world in which we do business can adversely affect demand for any of our businesses, thus reducing our revenue and earnings'; 'Changes in technology and in consumer consumption patterns may affect demand for our entertainment products, the revenue we can generate from these products or the cost of producing or distributing products'"
+  },
+  {
+   "published": "2018-11-23",
+   "doc": "FY2018 Form 10-K",
+   "tenk": "FY2018 10-K",
+   "sources": [
+    "DI86",
+    "DI85",
+    "DI79",
+    "DI78",
+    "DI72",
+    "DI71",
+    "DI65",
+    "DI64",
+    "DI58",
+    "DI57",
+    "DI52",
+    "DI51",
+    "DI46",
+    "DI45",
+    "DI40",
+    "DI39",
+    "DI33"
+   ],
+   "fy_label": "FY18",
+   "company": "The Walt Disney Company",
+   "exchange": "NYSE",
+   "symbol": "DIS",
+   "business_line": "entertainment (Media Networks, Parks and Resorts, Studio Entertainment, Consumer Products & Interactive Media)",
+   "eps_normalized": {
+    "2009": 1.82,
+    "2010": 2.07,
+    "2011": 2.54,
+    "2012": 3.07,
+    "2013": 3.39,
+    "2014": 4.32,
+    "2015": 5.15,
+    "2016": 5.72,
+    "2017": 5.7,
+    "2018": 7.08
+   },
+   "revenue_usd_b": {
+    "2009": 36.149,
+    "2010": 38.063,
+    "2011": 40.893,
+    "2012": 42.278,
+    "2013": 45.041,
+    "2014": 48.813,
+    "2015": 52.465,
+    "2016": 55.632,
+    "2017": 55.137,
+    "2018": 59.434
+   },
+   "diluted_shares_m": {
+    "2009": 1875.0,
+    "2010": 1948.0,
+    "2011": 1909.0,
+    "2012": 1818.0,
+    "2013": 1813.0,
+    "2014": 1759.0,
+    "2015": 1709.0,
+    "2016": 1639.0,
+    "2017": 1578.0,
+    "2018": 1507.0
+   },
+   "eps_detail": {
+    "2009": {
+     "printed": 1.82,
+     "source": "DI33",
+     "gaap": 1.76,
+     "gaap_source": "DI52",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2010": {
+     "printed": 2.07,
+     "source": "DI39",
+     "gaap": 2.03,
+     "gaap_source": "DI58",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2011": {
+     "printed": 2.54,
+     "source": "DI45",
+     "gaap": 2.52,
+     "gaap_source": "DI65",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2012": {
+     "printed": 3.07,
+     "source": "DI51",
+     "gaap": 3.13,
+     "gaap_source": "DI72",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2013": {
+     "printed": 3.39,
+     "source": "DI57",
+     "gaap": 3.38,
+     "gaap_source": "DI79",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2014": {
+     "printed": 4.32,
+     "source": "DI64",
+     "gaap": 4.26,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2015": {
+     "printed": 5.15,
+     "source": "DI71",
+     "gaap": 4.9,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2016": {
+     "printed": 5.72,
+     "source": "DI78",
+     "gaap": 5.73,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2017": {
+     "printed": 5.7,
+     "source": "DI85",
+     "gaap": 5.69,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2018": {
+     "printed": 7.08,
+     "source": "DI85",
+     "gaap": 8.36,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    }
+   },
+   "shares_detail": {
+    "2009": {
+     "printed_m": 1875.0,
+     "source": "DI40"
+    },
+    "2010": {
+     "printed_m": 1948.0,
+     "source": "DI46"
+    },
+    "2011": {
+     "printed_m": 1909.0,
+     "source": "DI52"
+    },
+    "2012": {
+     "printed_m": 1818.0,
+     "source": "DI58"
+    },
+    "2013": {
+     "printed_m": 1813.0,
+     "source": "DI65"
+    },
+    "2014": {
+     "printed_m": 1759.0,
+     "source": "DI72"
+    },
+    "2015": {
+     "printed_m": 1709.0,
+     "source": "DI79"
+    },
+    "2016": {
+     "printed_m": 1639.0,
+     "source": "DI86"
+    },
+    "2017": {
+     "printed_m": 1578.0,
+     "source": "DI86"
+    },
+    "2018": {
+     "printed_m": 1507.0,
+     "source": "DI86"
+    }
+   },
+   "normalization": "diluted EPS from continuing operations before accounting changes, each year from the newest filing that reports it; the company's own figure without one-off items where a filing prints it: 2009 $1.82 ($1.76 reported), 2010 $2.07 ($2.03 reported), 2011 $2.54 ($2.52 reported), 2012 $3.07 ($3.13 reported), 2013 $3.39 ($3.38 reported), 2014 $4.32 ($4.26 reported), 2015 $5.15 ($4.90 reported), 2016 $5.72 ($5.73 reported), 2017 $5.70 ($5.69 reported), 2018 $7.08 ($8.36 reported)",
+   "one_off_test": {},
+   "fiscal_year_ends": {
+    "2004": "2004-09-30",
+    "2005": "2005-10-01",
+    "2006": "2006-09-30",
+    "2007": "2007-09-29",
+    "2008": "2008-09-27",
+    "2009": "2009-10-03",
+    "2010": "2010-10-02",
+    "2011": "2011-10-01",
+    "2012": "2012-09-29",
+    "2013": "2013-09-28",
+    "2014": "2014-09-27",
+    "2015": "2015-10-03",
+    "2016": "2016-10-01",
+    "2017": "2017-09-30",
+    "2018": "2018-09-29"
+   },
+   "prev_fy_sales_growth": 7.8,
+   "prev_fy_pretax_margin": 24.78,
+   "prev_fy_pretax_margin_note": "income before income taxes and noncontrolling interests, $14,729M on $59,434M of revenue, as reported",
+   "tax_rate": 0.1447,
+   "tax_note": "income taxes and noncontrolling interests, $2,131M on the same income (DI86)",
+   "groups": [
+    [
+     "Media Networks",
+     24500.0,
+     4.2
+    ],
+    [
+     "Parks and Resorts",
+     20296.0,
+     10.2
+    ],
+    [
+     "Studio Entertainment",
+     9987.0,
+     19.2
+    ],
+    [
+     "Consumer Products & Interactive Media",
+     4651.0,
+     -3.8
+    ]
+   ],
+   "groups_basis": "FY18 revenue by segment, $M (DI86)",
+   "theme_readings": {
+    "CLOUD": "the FY2018 Form 10-K does not use the word cloud",
+    "ECOMMERCE": "the FY2018 Form 10-K does not use the word e-commerce",
+    "STREAMING": {
+     "trend": "This trend has impacted the business model for certain traditional forms of distribution, as evidenced by the industry-wide decline in ratings for broadcast television, the reduction in demand for home entertainment sales of theatrical content, the development of alternative distribution channels for broadcast and cable programming and declines in subscriber levels for traditional cable channels, including for a number of our networks.",
+     "own": "The Company is developing a new direct-to-consumer (DTC) service, Disney+, that is scheduled to launch in the U.S. in late 2019."
+    },
+    "ENERGY_TRANSITION": "the FY2018 Form 10-K names neither climate change nor carbon",
+    "EV": "the FY2018 Form 10-K does not name electric vehicles",
+    "CRYPTO": "the FY2018 Form 10-K names neither cryptocurrency nor blockchain"
+   },
+   "why": "DURABLE, the default for a company whose 10-K does not call its business cyclical (FY2018 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in four business segments: Media Networks, Parks and Resorts, Studio Entertainment, and Consumer Products & Interactive Media'. Its risk factors: 'A decline in economic activity in the U.S. and other regions of the world in which we do business can adversely affect demand for any of our businesses, thus reducing our revenue and earnings'; 'Changes in technology and in consumer consumption patterns may affect demand for our entertainment products, the revenue we can generate from these products or the cost of producing or distributing products'"
+  },
+  {
+   "published": "2019-01-18",
+   "doc": "segment reporting changes (8-K)",
+   "tenk": "FY2018 10-K",
+   "sources": [
+    "DI87",
+    "DI86",
+    "DI85",
+    "DI79",
+    "DI78",
+    "DI72",
+    "DI71",
+    "DI65",
+    "DI64",
+    "DI58",
+    "DI57",
+    "DI52",
+    "DI51",
+    "DI46",
+    "DI45",
+    "DI40",
+    "DI39",
+    "DI33"
+   ],
+   "fy_label": "FY18",
+   "company": "The Walt Disney Company",
+   "exchange": "NYSE",
+   "symbol": "DIS",
+   "business_line": "entertainment (Media Networks, Parks, Experiences & Consumer Products, Studio Entertainment, Direct-to-Consumer & International)",
+   "eps_normalized": {
+    "2009": 1.82,
+    "2010": 2.07,
+    "2011": 2.54,
+    "2012": 3.07,
+    "2013": 3.39,
+    "2014": 4.32,
+    "2015": 5.15,
+    "2016": 5.72,
+    "2017": 5.7,
+    "2018": 7.08
+   },
+   "revenue_usd_b": {
+    "2009": 36.149,
+    "2010": 38.063,
+    "2011": 40.893,
+    "2012": 42.278,
+    "2013": 45.041,
+    "2014": 48.813,
+    "2015": 52.465,
+    "2016": 55.632,
+    "2017": 55.137,
+    "2018": 59.434
+   },
+   "diluted_shares_m": {
+    "2009": 1875.0,
+    "2010": 1948.0,
+    "2011": 1909.0,
+    "2012": 1818.0,
+    "2013": 1813.0,
+    "2014": 1759.0,
+    "2015": 1709.0,
+    "2016": 1639.0,
+    "2017": 1578.0,
+    "2018": 1507.0
+   },
+   "eps_detail": {
+    "2009": {
+     "printed": 1.82,
+     "source": "DI33",
+     "gaap": 1.76,
+     "gaap_source": "DI52",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2010": {
+     "printed": 2.07,
+     "source": "DI39",
+     "gaap": 2.03,
+     "gaap_source": "DI58",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2011": {
+     "printed": 2.54,
+     "source": "DI45",
+     "gaap": 2.52,
+     "gaap_source": "DI65",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2012": {
+     "printed": 3.07,
+     "source": "DI51",
+     "gaap": 3.13,
+     "gaap_source": "DI72",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2013": {
+     "printed": 3.39,
+     "source": "DI57",
+     "gaap": 3.38,
+     "gaap_source": "DI79",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2014": {
+     "printed": 4.32,
+     "source": "DI64",
+     "gaap": 4.26,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2015": {
+     "printed": 5.15,
+     "source": "DI71",
+     "gaap": 4.9,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2016": {
+     "printed": 5.72,
+     "source": "DI78",
+     "gaap": 5.73,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2017": {
+     "printed": 5.7,
+     "source": "DI85",
+     "gaap": 5.69,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2018": {
+     "printed": 7.08,
+     "source": "DI85",
+     "gaap": 8.36,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    }
+   },
+   "shares_detail": {
+    "2009": {
+     "printed_m": 1875.0,
+     "source": "DI40"
+    },
+    "2010": {
+     "printed_m": 1948.0,
+     "source": "DI46"
+    },
+    "2011": {
+     "printed_m": 1909.0,
+     "source": "DI52"
+    },
+    "2012": {
+     "printed_m": 1818.0,
+     "source": "DI58"
+    },
+    "2013": {
+     "printed_m": 1813.0,
+     "source": "DI65"
+    },
+    "2014": {
+     "printed_m": 1759.0,
+     "source": "DI72"
+    },
+    "2015": {
+     "printed_m": 1709.0,
+     "source": "DI79"
+    },
+    "2016": {
+     "printed_m": 1639.0,
+     "source": "DI86"
+    },
+    "2017": {
+     "printed_m": 1578.0,
+     "source": "DI86"
+    },
+    "2018": {
+     "printed_m": 1507.0,
+     "source": "DI86"
+    }
+   },
+   "normalization": "diluted EPS from continuing operations before accounting changes, each year from the newest filing that reports it; the company's own figure without one-off items where a filing prints it: 2009 $1.82 ($1.76 reported), 2010 $2.07 ($2.03 reported), 2011 $2.54 ($2.52 reported), 2012 $3.07 ($3.13 reported), 2013 $3.39 ($3.38 reported), 2014 $4.32 ($4.26 reported), 2015 $5.15 ($4.90 reported), 2016 $5.72 ($5.73 reported), 2017 $5.70 ($5.69 reported), 2018 $7.08 ($8.36 reported)",
+   "one_off_test": {},
+   "fiscal_year_ends": {
+    "2004": "2004-09-30",
+    "2005": "2005-10-01",
+    "2006": "2006-09-30",
+    "2007": "2007-09-29",
+    "2008": "2008-09-27",
+    "2009": "2009-10-03",
+    "2010": "2010-10-02",
+    "2011": "2011-10-01",
+    "2012": "2012-09-29",
+    "2013": "2013-09-28",
+    "2014": "2014-09-27",
+    "2015": "2015-10-03",
+    "2016": "2016-10-01",
+    "2017": "2017-09-30",
+    "2018": "2018-09-29"
+   },
+   "prev_fy_sales_growth": 7.8,
+   "prev_fy_pretax_margin": 24.78,
+   "prev_fy_pretax_margin_note": "income before income taxes and noncontrolling interests, $14,729M on $59,434M of revenue, as reported",
+   "tax_rate": 0.1447,
+   "tax_note": "income taxes and noncontrolling interests, $2,131M on the same income (DI86)",
+   "groups": [
+    [
+     "Media Networks",
+     21922.0,
+     2.9
+    ],
+    [
+     "Parks, Experiences & Consumer Products",
+     24701.0,
+     7.3
+    ],
+    [
+     "Studio Entertainment",
+     10065.0,
+     20.5
+    ],
+    [
+     "Direct-to-Consumer & International",
+     3414.0,
+     11.0
+    ]
+   ],
+   "groups_basis": "FY18 revenue by segment, before eliminations, $M (DI87)",
+   "theme_readings": {
+    "CLOUD": "the FY2018 Form 10-K does not use the word cloud",
+    "ECOMMERCE": "the FY2018 Form 10-K does not use the word e-commerce",
+    "STREAMING": {
+     "trend": "This trend has impacted the business model for certain traditional forms of distribution, as evidenced by the industry-wide decline in ratings for broadcast television, the reduction in demand for home entertainment sales of theatrical content, the development of alternative distribution channels for broadcast and cable programming and declines in subscriber levels for traditional cable channels, including for a number of our networks.",
+     "own": "The Company is developing a new direct-to-consumer (DTC) service, Disney+, that is scheduled to launch in the U.S. in late 2019."
+    },
+    "ENERGY_TRANSITION": "the FY2018 Form 10-K names neither climate change nor carbon",
+    "EV": "the FY2018 Form 10-K does not name electric vehicles",
+    "CRYPTO": "the FY2018 Form 10-K names neither cryptocurrency nor blockchain"
+   },
+   "why": "DURABLE, the default for a company whose 10-K does not call its business cyclical (FY2018 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in four business segments: Media Networks, Parks and Resorts, Studio Entertainment, and Consumer Products & Interactive Media'. Its risk factors: 'A decline in economic activity in the U.S. and other regions of the world in which we do business can adversely affect demand for any of our businesses, thus reducing our revenue and earnings'; 'Changes in technology and in consumer consumption patterns may affect demand for our entertainment products, the revenue we can generate from these products or the cost of producing or distributing products'. An 8-K then recast its segments: Media Networks; Parks, Experiences & Consumer Products; Studio Entertainment; Direct-to-Consumer & International"
+  },
+  {
+   "published": "2019-11-21",
+   "doc": "FY2019 Form 10-K",
+   "tenk": "FY2019 10-K",
+   "sources": [
+    "DI94",
+    "DI93",
+    "DI86",
+    "DI85",
+    "DI79",
+    "DI78",
+    "DI72",
+    "DI71",
+    "DI65",
+    "DI64",
+    "DI58",
+    "DI57",
+    "DI52",
+    "DI51",
+    "DI46",
+    "DI45",
+    "DI39"
+   ],
+   "fy_label": "FY19",
+   "company": "The Walt Disney Company",
+   "exchange": "NYSE",
+   "symbol": "DIS",
+   "business_line": "entertainment (Media Networks, Parks, Experiences and Products, Studio Entertainment, Direct-to-Consumer & International)",
+   "eps_normalized": {
+    "2010": 2.07,
+    "2011": 2.54,
+    "2012": 3.07,
+    "2013": 3.39,
+    "2014": 4.32,
+    "2015": 5.15,
+    "2016": 5.72,
+    "2017": 5.7,
+    "2018": 7.08,
+    "2019": 6.27
+   },
+   "revenue_usd_b": {
+    "2010": 38.063,
+    "2011": 40.893,
+    "2012": 42.278,
+    "2013": 45.041,
+    "2014": 48.813,
+    "2015": 52.465,
+    "2016": 55.632,
+    "2017": 55.137,
+    "2018": 59.434,
+    "2019": 69.57
+   },
+   "diluted_shares_m": {
+    "2010": 1948.0,
+    "2011": 1909.0,
+    "2012": 1818.0,
+    "2013": 1813.0,
+    "2014": 1759.0,
+    "2015": 1709.0,
+    "2016": 1639.0,
+    "2017": 1578.0,
+    "2018": 1507.0,
+    "2019": 1666.0
+   },
+   "eps_detail": {
+    "2010": {
+     "printed": 2.07,
+     "source": "DI39",
+     "gaap": 2.03,
+     "gaap_source": "DI58",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2011": {
+     "printed": 2.54,
+     "source": "DI45",
+     "gaap": 2.52,
+     "gaap_source": "DI65",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2012": {
+     "printed": 3.07,
+     "source": "DI51",
+     "gaap": 3.13,
+     "gaap_source": "DI72",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2013": {
+     "printed": 3.39,
+     "source": "DI57",
+     "gaap": 3.38,
+     "gaap_source": "DI79",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2014": {
+     "printed": 4.32,
+     "source": "DI64",
+     "gaap": 4.26,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2015": {
+     "printed": 5.15,
+     "source": "DI71",
+     "gaap": 4.9,
+     "gaap_source": "DI94",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2016": {
+     "printed": 5.72,
+     "source": "DI78",
+     "gaap": 5.73,
+     "gaap_source": "DI94",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2017": {
+     "printed": 5.7,
+     "source": "DI85",
+     "gaap": 5.69,
+     "gaap_source": "DI94",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2018": {
+     "printed": 7.08,
+     "source": "DI93",
+     "gaap": 8.36,
+     "gaap_source": "DI94",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2019": {
+     "printed": 6.27,
+     "source": "DI94",
+     "gaap": 6.27,
+     "gaap_source": "DI94",
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2010": {
+     "printed_m": 1948.0,
+     "source": "DI46"
+    },
+    "2011": {
+     "printed_m": 1909.0,
+     "source": "DI52"
+    },
+    "2012": {
+     "printed_m": 1818.0,
+     "source": "DI58"
+    },
+    "2013": {
+     "printed_m": 1813.0,
+     "source": "DI65"
+    },
+    "2014": {
+     "printed_m": 1759.0,
+     "source": "DI72"
+    },
+    "2015": {
+     "printed_m": 1709.0,
+     "source": "DI79"
+    },
+    "2016": {
+     "printed_m": 1639.0,
+     "source": "DI86"
+    },
+    "2017": {
+     "printed_m": 1578.0,
+     "source": "DI94"
+    },
+    "2018": {
+     "printed_m": 1507.0,
+     "source": "DI94"
+    },
+    "2019": {
+     "printed_m": 1666.0,
+     "source": "DI94"
+    }
+   },
+   "normalization": "diluted EPS from continuing operations before accounting changes, each year from the newest filing that reports it; the company's own figure without one-off items where a filing prints it: 2010 $2.07 ($2.03 reported), 2011 $2.54 ($2.52 reported), 2012 $3.07 ($3.13 reported), 2013 $3.39 ($3.38 reported), 2014 $4.32 ($4.26 reported), 2015 $5.15 ($4.90 reported), 2016 $5.72 ($5.73 reported), 2017 $5.70 ($5.69 reported), 2018 $7.08 ($8.36 reported); 2019 as reported, because the company's figure from fiscal 2019 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs",
+   "one_off_test": {
+    "2019": {
+     "source": "DI93",
+     "items_per_share": 1.23,
+     "note": "the release's per-share lines, the amortization of acquired assets aside: Other income, net $(2.01), One-time impact from the Tax Act $(0.02), Restructuring and impairment charges $0.55, Impairment of equity investments $0.25 (a charge positive)"
+    }
+   },
+   "fiscal_year_ends": {
+    "2004": "2004-09-30",
+    "2005": "2005-10-01",
+    "2006": "2006-09-30",
+    "2007": "2007-09-29",
+    "2008": "2008-09-27",
+    "2009": "2009-10-03",
+    "2010": "2010-10-02",
+    "2011": "2011-10-01",
+    "2012": "2012-09-29",
+    "2013": "2013-09-28",
+    "2014": "2014-09-27",
+    "2015": "2015-10-03",
+    "2016": "2016-10-01",
+    "2017": "2017-09-30",
+    "2018": "2018-09-29",
+    "2019": "2019-09-28"
+   },
+   "prev_fy_sales_growth": 17.1,
+   "prev_fy_pretax_margin": 20.04,
+   "prev_fy_pretax_margin_note": "income from continuing operations before income taxes and noncontrolling interests, $13,944M on $69,570M of revenue, as reported",
+   "tax_rate": 0.2512,
+   "tax_note": "income taxes and noncontrolling interests, $3,503M on the same income (DI94)",
+   "groups": [
+    [
+     "Media Networks",
+     24827.0,
+     13.3
+    ],
+    [
+     "Parks, Experiences and Products",
+     26225.0,
+     6.2
+    ],
+    [
+     "Studio Entertainment",
+     11127.0,
+     10.6
+    ],
+    [
+     "Direct-to-Consumer & International",
+     9349.0,
+     173.8
+    ]
+   ],
+   "groups_basis": "FY19 revenue by segment, before eliminations, $M (DI94)",
+   "theme_readings": {
+    "CLOUD": "the FY2019 Form 10-K does not use the word cloud",
+    "ECOMMERCE": "the FY2019 Form 10-K does not use the word e-commerce",
+    "STREAMING": {
+     "trend": "This trend has impacted the business model for certain traditional forms of distribution, as evidenced by the industry-wide decline in ratings for broadcast television, the reduction in demand for home entertainment sales of theatrical content, the development of alternative distribution channels for broadcast and cable programming and declines in subscriber levels for traditional cable channels, including for a number of our networks.",
+     "own": "In November 2019, the Company launched Disney+, a subscription based direct-to-consumer video streaming service with Disney, Pixar, Marvel, Star Wars and National Geographic branded programming."
+    },
+    "ENERGY_TRANSITION": "the FY2019 Form 10-K names neither climate change nor carbon",
+    "EV": "the FY2019 Form 10-K does not name electric vehicles",
+    "CRYPTO": "the FY2019 Form 10-K names neither cryptocurrency nor blockchain"
+   },
+   "why": "DURABLE, the default for a company whose 10-K does not call its business cyclical (FY2019 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in four business segments: Media Networks; Parks, Experiences and Products; Studio Entertainment; and Direct-to-Consumer & International (DTCI)'. Its risk factors: 'A decline in economic activity in the U.S. and other regions of the world in which we do business can adversely affect demand for any of our businesses, thus reducing our revenue and earnings'; 'Changes in technology and in consumer consumption patterns may affect demand for our entertainment products, the revenue we can generate from these products or the cost of producing or distributing products'"
+  },
+  {
+   "published": "2020-11-27",
+   "doc": "FY2020 Form 10-K",
+   "tenk": "FY2020 10-K",
+   "sources": [
+    "DI101",
+    "DI94",
+    "DI93",
+    "DI86",
+    "DI85",
+    "DI79",
+    "DI78",
+    "DI72",
+    "DI71",
+    "DI65",
+    "DI64",
+    "DI58",
+    "DI57",
+    "DI52",
+    "DI51",
+    "DI45"
+   ],
+   "fy_label": "FY20",
+   "company": "The Walt Disney Company",
+   "exchange": "NYSE",
+   "symbol": "DIS",
+   "business_line": "entertainment (Media Networks, Parks, Experiences and Products, Studio Entertainment, Direct-to-Consumer & International)",
+   "eps_normalized": {
+    "2011": 2.54,
+    "2012": 3.07,
+    "2013": 3.39,
+    "2014": 4.32,
+    "2015": 5.15,
+    "2016": 5.72,
+    "2017": 5.7,
+    "2018": 7.08,
+    "2019": 6.26
+   },
+   "revenue_usd_b": {
+    "2011": 40.893,
+    "2012": 42.278,
+    "2013": 45.041,
+    "2014": 48.813,
+    "2015": 52.465,
+    "2016": 55.632,
+    "2017": 55.137,
+    "2018": 59.434,
+    "2019": 69.607,
+    "2020": 65.388
+   },
+   "diluted_shares_m": {
+    "2011": 1909.0,
+    "2012": 1818.0,
+    "2013": 1813.0,
+    "2014": 1759.0,
+    "2015": 1709.0,
+    "2016": 1639.0,
+    "2017": 1578.0,
+    "2018": 1507.0,
+    "2019": 1666.0,
+    "2020": 1808.0
+   },
+   "eps_detail": {
+    "2011": {
+     "printed": 2.54,
+     "source": "DI45",
+     "gaap": 2.52,
+     "gaap_source": "DI65",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2012": {
+     "printed": 3.07,
+     "source": "DI51",
+     "gaap": 3.13,
+     "gaap_source": "DI72",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2013": {
+     "printed": 3.39,
+     "source": "DI57",
+     "gaap": 3.38,
+     "gaap_source": "DI79",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2014": {
+     "printed": 4.32,
+     "source": "DI64",
+     "gaap": 4.26,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2015": {
+     "printed": 5.15,
+     "source": "DI71",
+     "gaap": 4.9,
+     "gaap_source": "DI94",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2016": {
+     "printed": 5.72,
+     "source": "DI78",
+     "gaap": 5.73,
+     "gaap_source": "DI101",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2017": {
+     "printed": 5.7,
+     "source": "DI85",
+     "gaap": 5.69,
+     "gaap_source": "DI101",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2018": {
+     "printed": 7.08,
+     "source": "DI93",
+     "gaap": 8.36,
+     "gaap_source": "DI101",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2019": {
+     "printed": 6.26,
+     "source": "DI101",
+     "gaap": 6.26,
+     "gaap_source": "DI101",
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2011": {
+     "printed_m": 1909.0,
+     "source": "DI52"
+    },
+    "2012": {
+     "printed_m": 1818.0,
+     "source": "DI58"
+    },
+    "2013": {
+     "printed_m": 1813.0,
+     "source": "DI65"
+    },
+    "2014": {
+     "printed_m": 1759.0,
+     "source": "DI72"
+    },
+    "2015": {
+     "printed_m": 1709.0,
+     "source": "DI79"
+    },
+    "2016": {
+     "printed_m": 1639.0,
+     "source": "DI86"
+    },
+    "2017": {
+     "printed_m": 1578.0,
+     "source": "DI94"
+    },
+    "2018": {
+     "printed_m": 1507.0,
+     "source": "DI101"
+    },
+    "2019": {
+     "printed_m": 1666.0,
+     "source": "DI101"
+    },
+    "2020": {
+     "printed_m": 1808.0,
+     "source": "DI101"
+    }
+   },
+   "eps_excluded": {
+    "2020": "a loss from continuing operations as reported, $(1.57) a share, and no figure excludes one-offs alone (the company's $2.02 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs)"
+   },
+   "normalization": "diluted EPS from continuing operations before accounting changes, each year from the newest filing that reports it; the company's own figure without one-off items where a filing prints it: 2011 $2.54 ($2.52 reported), 2012 $3.07 ($3.13 reported), 2013 $3.39 ($3.38 reported), 2014 $4.32 ($4.26 reported), 2015 $5.15 ($4.90 reported), 2016 $5.72 ($5.73 reported), 2017 $5.70 ($5.69 reported), 2018 $7.08 ($8.36 reported); 2019 as reported, because the company's figure from fiscal 2019 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs; 2020 is excluded: a loss from continuing operations as reported, $(1.57) a share, and no figure excludes one-offs alone (the company's $2.02 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs)",
+   "one_off_test": {
+    "2019": {
+     "source": "DI93",
+     "items_per_share": 1.23,
+     "note": "the release's per-share lines, the amortization of acquired assets aside: Other income, net $(2.01), One-time impact from the Tax Act $(0.02), Restructuring and impairment charges $0.55, Impairment of equity investments $0.25 (a charge positive)"
+    },
+    "2020": {
+     "source": "DI100",
+     "items_per_share": -2.42,
+     "note": "the release's per-share lines, the amortization of acquired assets aside: Restructuring and impairment charges $2.86, Other income, net $(0.44) (a charge positive)"
+    }
+   },
+   "fiscal_year_ends": {
+    "2004": "2004-09-30",
+    "2005": "2005-10-01",
+    "2006": "2006-09-30",
+    "2007": "2007-09-29",
+    "2008": "2008-09-27",
+    "2009": "2009-10-03",
+    "2010": "2010-10-02",
+    "2011": "2011-10-01",
+    "2012": "2012-09-29",
+    "2013": "2013-09-28",
+    "2014": "2014-09-27",
+    "2015": "2015-10-03",
+    "2016": "2016-10-01",
+    "2017": "2017-09-30",
+    "2018": "2018-09-29",
+    "2019": "2019-09-28",
+    "2020": "2020-10-03"
+   },
+   "prev_fy_sales_growth": -6.1,
+   "prev_fy_pretax_margin": -2.67,
+   "prev_fy_pretax_margin_note": "income (loss) from continuing operations before income taxes and noncontrolling interests, $(1,743M) on $65,388M of revenue, as reported",
+   "tax_rate": -0.6248,
+   "tax_note": "income taxes and noncontrolling interests, $1,089M on the same loss, which they add to (DI101)",
+   "groups": [
+    [
+     "Media Networks",
+     28393.0,
+     14.4
+    ],
+    [
+     "Parks, Experiences and Products",
+     16502.0,
+     -37.1
+    ],
+    [
+     "Studio Entertainment",
+     9636.0,
+     -13.4
+    ],
+    [
+     "Direct-to-Consumer & International",
+     16967.0,
+     80.8
+    ]
+   ],
+   "groups_basis": "FY20 revenue by segment, before eliminations, $M (DI101)",
+   "theme_readings": {
+    "CLOUD": "the FY2020 Form 10-K does not use the word cloud",
+    "ECOMMERCE": "the FY2020 Form 10-K does not use the word e-commerce",
+    "STREAMING": {
+     "trend": "This trend has impacted the business model for certain traditional forms of distribution, as evidenced by the industry-wide decline in ratings for broadcast television, the reduction in demand for home entertainment sales of theatrical content, the development of alternative distribution channels for broadcast and cable programming and declines in subscriber levels for traditional cable channels, including for a number of our networks.",
+     "own": "In November 2019, the Company launched Disney+, a subscription-based DTC video streaming service with Disney, Pixar, Marvel, Star Wars and National Geographic branded content in the U.S. and four other countries and has expanded to select Western European countries in the Spring of 2020."
+    },
+    "ENERGY_TRANSITION": "the FY2020 Form 10-K names neither climate change nor carbon",
+    "EV": "the FY2020 Form 10-K does not name electric vehicles",
+    "CRYPTO": "the FY2020 Form 10-K names neither cryptocurrency nor blockchain"
+   },
+   "why": "DURABLE, the default for a company whose 10-K does not call its business cyclical (FY2020 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in the following business segments: Media Networks; Parks, Experiences and Products; Studio Entertainment; and Direct-to-Consumer & International (DTCI)'. Its risk factors: 'A decline in economic activity in the U.S. and other regions of the world in which we do business can adversely affect demand for any of our businesses, thus reducing our revenue and earnings'; 'Changes in technology and in consumer consumption patterns may affect demand for our entertainment products, the revenue we can generate from these products or the cost of producing or distributing products'"
+  },
+  {
+   "published": "2021-02-02",
+   "doc": "segment reporting changes (8-K)",
+   "tenk": "FY2020 10-K",
+   "sources": [
+    "DI102",
+    "DI101",
+    "DI94",
+    "DI93",
+    "DI86",
+    "DI85",
+    "DI79",
+    "DI78",
+    "DI72",
+    "DI71",
+    "DI65",
+    "DI64",
+    "DI58",
+    "DI57",
+    "DI52",
+    "DI51",
+    "DI45"
+   ],
+   "fy_label": "FY20",
+   "company": "The Walt Disney Company",
+   "exchange": "NYSE",
+   "symbol": "DIS",
+   "business_line": "entertainment (Disney Media and Entertainment Distribution, Disney Parks, Experiences and Products)",
+   "eps_normalized": {
+    "2011": 2.54,
+    "2012": 3.07,
+    "2013": 3.39,
+    "2014": 4.32,
+    "2015": 5.15,
+    "2016": 5.72,
+    "2017": 5.7,
+    "2018": 7.08,
+    "2019": 6.26
+   },
+   "revenue_usd_b": {
+    "2011": 40.893,
+    "2012": 42.278,
+    "2013": 45.041,
+    "2014": 48.813,
+    "2015": 52.465,
+    "2016": 55.632,
+    "2017": 55.137,
+    "2018": 59.434,
+    "2019": 69.607,
+    "2020": 65.388
+   },
+   "diluted_shares_m": {
+    "2011": 1909.0,
+    "2012": 1818.0,
+    "2013": 1813.0,
+    "2014": 1759.0,
+    "2015": 1709.0,
+    "2016": 1639.0,
+    "2017": 1578.0,
+    "2018": 1507.0,
+    "2019": 1666.0,
+    "2020": 1808.0
+   },
+   "eps_detail": {
+    "2011": {
+     "printed": 2.54,
+     "source": "DI45",
+     "gaap": 2.52,
+     "gaap_source": "DI65",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2012": {
+     "printed": 3.07,
+     "source": "DI51",
+     "gaap": 3.13,
+     "gaap_source": "DI72",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2013": {
+     "printed": 3.39,
+     "source": "DI57",
+     "gaap": 3.38,
+     "gaap_source": "DI79",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2014": {
+     "printed": 4.32,
+     "source": "DI64",
+     "gaap": 4.26,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2015": {
+     "printed": 5.15,
+     "source": "DI71",
+     "gaap": 4.9,
+     "gaap_source": "DI94",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2016": {
+     "printed": 5.72,
+     "source": "DI78",
+     "gaap": 5.73,
+     "gaap_source": "DI101",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2017": {
+     "printed": 5.7,
+     "source": "DI85",
+     "gaap": 5.69,
+     "gaap_source": "DI101",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2018": {
+     "printed": 7.08,
+     "source": "DI93",
+     "gaap": 8.36,
+     "gaap_source": "DI101",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2019": {
+     "printed": 6.26,
+     "source": "DI101",
+     "gaap": 6.26,
+     "gaap_source": "DI101",
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2011": {
+     "printed_m": 1909.0,
+     "source": "DI52"
+    },
+    "2012": {
+     "printed_m": 1818.0,
+     "source": "DI58"
+    },
+    "2013": {
+     "printed_m": 1813.0,
+     "source": "DI65"
+    },
+    "2014": {
+     "printed_m": 1759.0,
+     "source": "DI72"
+    },
+    "2015": {
+     "printed_m": 1709.0,
+     "source": "DI79"
+    },
+    "2016": {
+     "printed_m": 1639.0,
+     "source": "DI86"
+    },
+    "2017": {
+     "printed_m": 1578.0,
+     "source": "DI94"
+    },
+    "2018": {
+     "printed_m": 1507.0,
+     "source": "DI101"
+    },
+    "2019": {
+     "printed_m": 1666.0,
+     "source": "DI101"
+    },
+    "2020": {
+     "printed_m": 1808.0,
+     "source": "DI101"
+    }
+   },
+   "eps_excluded": {
+    "2020": "a loss from continuing operations as reported, $(1.57) a share, and no figure excludes one-offs alone (the company's $2.02 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs)"
+   },
+   "normalization": "diluted EPS from continuing operations before accounting changes, each year from the newest filing that reports it; the company's own figure without one-off items where a filing prints it: 2011 $2.54 ($2.52 reported), 2012 $3.07 ($3.13 reported), 2013 $3.39 ($3.38 reported), 2014 $4.32 ($4.26 reported), 2015 $5.15 ($4.90 reported), 2016 $5.72 ($5.73 reported), 2017 $5.70 ($5.69 reported), 2018 $7.08 ($8.36 reported); 2019 as reported, because the company's figure from fiscal 2019 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs; 2020 is excluded: a loss from continuing operations as reported, $(1.57) a share, and no figure excludes one-offs alone (the company's $2.02 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs)",
+   "one_off_test": {
+    "2019": {
+     "source": "DI93",
+     "items_per_share": 1.23,
+     "note": "the release's per-share lines, the amortization of acquired assets aside: Other income, net $(2.01), One-time impact from the Tax Act $(0.02), Restructuring and impairment charges $0.55, Impairment of equity investments $0.25 (a charge positive)"
+    },
+    "2020": {
+     "source": "DI100",
+     "items_per_share": -2.42,
+     "note": "the release's per-share lines, the amortization of acquired assets aside: Restructuring and impairment charges $2.86, Other income, net $(0.44) (a charge positive)"
+    }
+   },
+   "fiscal_year_ends": {
+    "2004": "2004-09-30",
+    "2005": "2005-10-01",
+    "2006": "2006-09-30",
+    "2007": "2007-09-29",
+    "2008": "2008-09-27",
+    "2009": "2009-10-03",
+    "2010": "2010-10-02",
+    "2011": "2011-10-01",
+    "2012": "2012-09-29",
+    "2013": "2013-09-28",
+    "2014": "2014-09-27",
+    "2015": "2015-10-03",
+    "2016": "2016-10-01",
+    "2017": "2017-09-30",
+    "2018": "2018-09-29",
+    "2019": "2019-09-28",
+    "2020": "2020-10-03"
+   },
+   "prev_fy_sales_growth": -6.1,
+   "prev_fy_pretax_margin": -2.67,
+   "prev_fy_pretax_margin_note": "income (loss) from continuing operations before income taxes and noncontrolling interests, $(1,743M) on $65,388M of revenue, as reported",
+   "tax_rate": -0.6248,
+   "tax_note": "income taxes and noncontrolling interests, $1,089M on the same loss, which they add to (DI101)",
+   "groups": [
+    [
+     "Disney Media and Entertainment Distribution",
+     48350.0,
+     null
+    ],
+    [
+     "Disney Parks, Experiences and Products",
+     17038.0,
+     null
+    ]
+   ],
+   "groups_basis": "FY20 revenue by segment, $M (DI102)",
+   "theme_readings": {
+    "CLOUD": "the FY2020 Form 10-K does not use the word cloud",
+    "ECOMMERCE": "the FY2020 Form 10-K does not use the word e-commerce",
+    "STREAMING": {
+     "trend": "This trend has impacted the business model for certain traditional forms of distribution, as evidenced by the industry-wide decline in ratings for broadcast television, the reduction in demand for home entertainment sales of theatrical content, the development of alternative distribution channels for broadcast and cable programming and declines in subscriber levels for traditional cable channels, including for a number of our networks.",
+     "own": "In November 2019, the Company launched Disney+, a subscription-based DTC video streaming service with Disney, Pixar, Marvel, Star Wars and National Geographic branded content in the U.S. and four other countries and has expanded to select Western European countries in the Spring of 2020."
+    },
+    "ENERGY_TRANSITION": "the FY2020 Form 10-K names neither climate change nor carbon",
+    "EV": "the FY2020 Form 10-K does not name electric vehicles",
+    "CRYPTO": "the FY2020 Form 10-K names neither cryptocurrency nor blockchain"
+   },
+   "why": "DURABLE, the default for a company whose 10-K does not call its business cyclical (FY2020 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in the following business segments: Media Networks; Parks, Experiences and Products; Studio Entertainment; and Direct-to-Consumer & International (DTCI)'. Its risk factors: 'A decline in economic activity in the U.S. and other regions of the world in which we do business can adversely affect demand for any of our businesses, thus reducing our revenue and earnings'; 'Changes in technology and in consumer consumption patterns may affect demand for our entertainment products, the revenue we can generate from these products or the cost of producing or distributing products'. An 8-K then recast its segments: Disney Media and Entertainment Distribution; Disney Parks, Experiences and Products"
+  },
+  {
+   "published": "2021-04-05",
+   "doc": "updates to the FY2020 Form 10-K for the segments reported from fiscal 2021 (8-K)",
+   "tenk": "FY2020 10-K",
+   "sources": [
+    "DI104",
+    "DI101",
+    "DI94",
+    "DI93",
+    "DI86",
+    "DI85",
+    "DI79",
+    "DI78",
+    "DI72",
+    "DI71",
+    "DI65",
+    "DI64",
+    "DI58",
+    "DI57",
+    "DI52",
+    "DI51",
+    "DI45"
+   ],
+   "fy_label": "FY20",
+   "company": "The Walt Disney Company",
+   "exchange": "NYSE",
+   "symbol": "DIS",
+   "business_line": "entertainment (Disney Media and Entertainment Distribution, Disney Parks, Experiences and Products)",
+   "eps_normalized": {
+    "2011": 2.54,
+    "2012": 3.07,
+    "2013": 3.39,
+    "2014": 4.32,
+    "2015": 5.15,
+    "2016": 5.72,
+    "2017": 5.7,
+    "2018": 7.08,
+    "2019": 6.26
+   },
+   "revenue_usd_b": {
+    "2011": 40.893,
+    "2012": 42.278,
+    "2013": 45.041,
+    "2014": 48.813,
+    "2015": 52.465,
+    "2016": 55.632,
+    "2017": 55.137,
+    "2018": 59.434,
+    "2019": 69.607,
+    "2020": 65.388
+   },
+   "diluted_shares_m": {
+    "2011": 1909.0,
+    "2012": 1818.0,
+    "2013": 1813.0,
+    "2014": 1759.0,
+    "2015": 1709.0,
+    "2016": 1639.0,
+    "2017": 1578.0,
+    "2018": 1507.0,
+    "2019": 1666.0,
+    "2020": 1808.0
+   },
+   "eps_detail": {
+    "2011": {
+     "printed": 2.54,
+     "source": "DI45",
+     "gaap": 2.52,
+     "gaap_source": "DI65",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2012": {
+     "printed": 3.07,
+     "source": "DI51",
+     "gaap": 3.13,
+     "gaap_source": "DI72",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2013": {
+     "printed": 3.39,
+     "source": "DI57",
+     "gaap": 3.38,
+     "gaap_source": "DI79",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2014": {
+     "printed": 4.32,
+     "source": "DI64",
+     "gaap": 4.26,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2015": {
+     "printed": 5.15,
+     "source": "DI71",
+     "gaap": 4.9,
+     "gaap_source": "DI94",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2016": {
+     "printed": 5.72,
+     "source": "DI78",
+     "gaap": 5.73,
+     "gaap_source": "DI101",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2017": {
+     "printed": 5.7,
+     "source": "DI85",
+     "gaap": 5.69,
+     "gaap_source": "DI101",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2018": {
+     "printed": 7.08,
+     "source": "DI93",
+     "gaap": 8.36,
+     "gaap_source": "DI101",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2019": {
+     "printed": 6.26,
+     "source": "DI101",
+     "gaap": 6.26,
+     "gaap_source": "DI101",
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2011": {
+     "printed_m": 1909.0,
+     "source": "DI52"
+    },
+    "2012": {
+     "printed_m": 1818.0,
+     "source": "DI58"
+    },
+    "2013": {
+     "printed_m": 1813.0,
+     "source": "DI65"
+    },
+    "2014": {
+     "printed_m": 1759.0,
+     "source": "DI72"
+    },
+    "2015": {
+     "printed_m": 1709.0,
+     "source": "DI79"
+    },
+    "2016": {
+     "printed_m": 1639.0,
+     "source": "DI86"
+    },
+    "2017": {
+     "printed_m": 1578.0,
+     "source": "DI94"
+    },
+    "2018": {
+     "printed_m": 1507.0,
+     "source": "DI101"
+    },
+    "2019": {
+     "printed_m": 1666.0,
+     "source": "DI101"
+    },
+    "2020": {
+     "printed_m": 1808.0,
+     "source": "DI101"
+    }
+   },
+   "eps_excluded": {
+    "2020": "a loss from continuing operations as reported, $(1.57) a share, and no figure excludes one-offs alone (the company's $2.02 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs)"
+   },
+   "normalization": "diluted EPS from continuing operations before accounting changes, each year from the newest filing that reports it; the company's own figure without one-off items where a filing prints it: 2011 $2.54 ($2.52 reported), 2012 $3.07 ($3.13 reported), 2013 $3.39 ($3.38 reported), 2014 $4.32 ($4.26 reported), 2015 $5.15 ($4.90 reported), 2016 $5.72 ($5.73 reported), 2017 $5.70 ($5.69 reported), 2018 $7.08 ($8.36 reported); 2019 as reported, because the company's figure from fiscal 2019 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs; 2020 is excluded: a loss from continuing operations as reported, $(1.57) a share, and no figure excludes one-offs alone (the company's $2.02 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs)",
+   "one_off_test": {
+    "2019": {
+     "source": "DI93",
+     "items_per_share": 1.23,
+     "note": "the release's per-share lines, the amortization of acquired assets aside: Other income, net $(2.01), One-time impact from the Tax Act $(0.02), Restructuring and impairment charges $0.55, Impairment of equity investments $0.25 (a charge positive)"
+    },
+    "2020": {
+     "source": "DI100",
+     "items_per_share": -2.42,
+     "note": "the release's per-share lines, the amortization of acquired assets aside: Restructuring and impairment charges $2.86, Other income, net $(0.44) (a charge positive)"
+    }
+   },
+   "fiscal_year_ends": {
+    "2004": "2004-09-30",
+    "2005": "2005-10-01",
+    "2006": "2006-09-30",
+    "2007": "2007-09-29",
+    "2008": "2008-09-27",
+    "2009": "2009-10-03",
+    "2010": "2010-10-02",
+    "2011": "2011-10-01",
+    "2012": "2012-09-29",
+    "2013": "2013-09-28",
+    "2014": "2014-09-27",
+    "2015": "2015-10-03",
+    "2016": "2016-10-01",
+    "2017": "2017-09-30",
+    "2018": "2018-09-29",
+    "2019": "2019-09-28",
+    "2020": "2020-10-03"
+   },
+   "prev_fy_sales_growth": -6.1,
+   "prev_fy_pretax_margin": -2.67,
+   "prev_fy_pretax_margin_note": "income (loss) from continuing operations before income taxes and noncontrolling interests, $(1,743M) on $65,388M of revenue, as reported",
+   "tax_rate": -0.6248,
+   "tax_note": "income taxes and noncontrolling interests, $1,089M on the same loss, which they add to (DI101)",
+   "groups": [
+    [
+     "Disney Media and Entertainment Distribution",
+     48350.0,
+     12.9
+    ],
+    [
+     "Disney Parks, Experiences and Products",
+     17038.0,
+     -36.4
+    ]
+   ],
+   "groups_basis": "FY20 revenue by segment, $M (DI104)",
+   "theme_readings": {
+    "CLOUD": "the FY2020 Form 10-K does not use the word cloud",
+    "ECOMMERCE": "the FY2020 Form 10-K does not use the word e-commerce",
+    "STREAMING": {
+     "trend": "This trend has impacted the business model for certain traditional forms of distribution, as evidenced by the industry-wide decline in ratings for broadcast television, the reduction in demand for home entertainment sales of theatrical content, the development of alternative distribution channels for broadcast and cable programming and declines in subscriber levels for traditional cable channels, including for a number of our networks.",
+     "own": "In November 2019, the Company launched Disney+, a subscription-based DTC video streaming service with Disney, Pixar, Marvel, Star Wars and National Geographic branded content in the U.S. and four other countries and has expanded to select Western European countries in the Spring of 2020."
+    },
+    "ENERGY_TRANSITION": "the FY2020 Form 10-K names neither climate change nor carbon",
+    "EV": "the FY2020 Form 10-K does not name electric vehicles",
+    "CRYPTO": "the FY2020 Form 10-K names neither cryptocurrency nor blockchain"
+   },
+   "why": "DURABLE, the default for a company whose 10-K does not call its business cyclical (FY2020 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in the following business segments: Media Networks; Parks, Experiences and Products; Studio Entertainment; and Direct-to-Consumer & International (DTCI)'. Its risk factors: 'A decline in economic activity in the U.S. and other regions of the world in which we do business can adversely affect demand for any of our businesses, thus reducing our revenue and earnings'; 'Changes in technology and in consumer consumption patterns may affect demand for our entertainment products, the revenue we can generate from these products or the cost of producing or distributing products'. An 8-K then recast its segments: Disney Media and Entertainment Distribution; Disney Parks, Experiences and Products"
+  },
+  {
+   "published": "2021-11-26",
+   "doc": "FY2021 Form 10-K",
+   "tenk": "FY2021 10-K",
+   "sources": [
+    "DI108",
+    "DI101",
+    "DI94",
+    "DI93",
+    "DI86",
+    "DI85",
+    "DI79",
+    "DI78",
+    "DI72",
+    "DI71",
+    "DI65",
+    "DI64",
+    "DI58",
+    "DI57",
+    "DI51"
+   ],
+   "fy_label": "FY21",
+   "company": "The Walt Disney Company",
+   "exchange": "NYSE",
+   "symbol": "DIS",
+   "business_line": "entertainment (Disney Media and Entertainment Distribution, Disney Parks, Experiences and Products)",
+   "eps_normalized": {
+    "2012": 3.07,
+    "2013": 3.39,
+    "2014": 4.32,
+    "2015": 5.15,
+    "2016": 5.72,
+    "2017": 5.7,
+    "2018": 7.08,
+    "2019": 6.26,
+    "2021": 1.11
+   },
+   "revenue_usd_b": {
+    "2012": 42.278,
+    "2013": 45.041,
+    "2014": 48.813,
+    "2015": 52.465,
+    "2016": 55.632,
+    "2017": 55.137,
+    "2018": 59.434,
+    "2019": 69.607,
+    "2020": 65.388,
+    "2021": 67.418
+   },
+   "diluted_shares_m": {
+    "2012": 1818.0,
+    "2013": 1813.0,
+    "2014": 1759.0,
+    "2015": 1709.0,
+    "2016": 1639.0,
+    "2017": 1578.0,
+    "2018": 1507.0,
+    "2019": 1666.0,
+    "2020": 1808.0,
+    "2021": 1828.0
+   },
+   "eps_detail": {
+    "2012": {
+     "printed": 3.07,
+     "source": "DI51",
+     "gaap": 3.13,
+     "gaap_source": "DI72",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2013": {
+     "printed": 3.39,
+     "source": "DI57",
+     "gaap": 3.38,
+     "gaap_source": "DI79",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2014": {
+     "printed": 4.32,
+     "source": "DI64",
+     "gaap": 4.26,
+     "gaap_source": "DI86",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2015": {
+     "printed": 5.15,
+     "source": "DI71",
+     "gaap": 4.9,
+     "gaap_source": "DI94",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2016": {
+     "printed": 5.72,
+     "source": "DI78",
+     "gaap": 5.73,
+     "gaap_source": "DI101",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2017": {
+     "printed": 5.7,
+     "source": "DI85",
+     "gaap": 5.69,
+     "gaap_source": "DI101",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2018": {
+     "printed": 7.08,
+     "source": "DI93",
+     "gaap": 8.36,
+     "gaap_source": "DI101",
+     "basis": "excluding certain items, as the company lists them"
+    },
+    "2019": {
+     "printed": 6.26,
+     "source": "DI108",
+     "gaap": 6.26,
+     "gaap_source": "DI108",
+     "basis": "GAAP"
+    },
+    "2021": {
+     "printed": 1.11,
+     "source": "DI108",
+     "gaap": 1.11,
+     "gaap_source": "DI108",
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2012": {
+     "printed_m": 1818.0,
+     "source": "DI58"
+    },
+    "2013": {
+     "printed_m": 1813.0,
+     "source": "DI65"
+    },
+    "2014": {
+     "printed_m": 1759.0,
+     "source": "DI72"
+    },
+    "2015": {
+     "printed_m": 1709.0,
+     "source": "DI79"
+    },
+    "2016": {
+     "printed_m": 1639.0,
+     "source": "DI86"
+    },
+    "2017": {
+     "printed_m": 1578.0,
+     "source": "DI94"
+    },
+    "2018": {
+     "printed_m": 1507.0,
+     "source": "DI101"
+    },
+    "2019": {
+     "printed_m": 1666.0,
+     "source": "DI108"
+    },
+    "2020": {
+     "printed_m": 1808.0,
+     "source": "DI108"
+    },
+    "2021": {
+     "printed_m": 1828.0,
+     "source": "DI108"
+    }
+   },
+   "eps_excluded": {
+    "2020": "a loss from continuing operations as reported, $(1.57) a share, and no figure excludes one-offs alone (the company's $2.02 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs)"
+   },
+   "normalization": "diluted EPS from continuing operations before accounting changes, each year from the newest filing that reports it; the company's own figure without one-off items where a filing prints it: 2012 $3.07 ($3.13 reported), 2013 $3.39 ($3.38 reported), 2014 $4.32 ($4.26 reported), 2015 $5.15 ($4.90 reported), 2016 $5.72 ($5.73 reported), 2017 $5.70 ($5.69 reported), 2018 $7.08 ($8.36 reported); 2019 and 2021 as reported, because the company's figure from fiscal 2019 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs; 2020 is excluded: a loss from continuing operations as reported, $(1.57) a share, and no figure excludes one-offs alone (the company's $2.02 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs)",
+   "one_off_test": {
+    "2019": {
+     "source": "DI93",
+     "items_per_share": 1.23,
+     "note": "the release's per-share lines, the amortization of acquired assets aside: Other income, net $(2.01), One-time impact from the Tax Act $(0.02), Restructuring and impairment charges $0.55, Impairment of equity investments $0.25 (a charge positive)"
+    },
+    "2020": {
+     "source": "DI100",
+     "items_per_share": -2.42,
+     "note": "the release's per-share lines, the amortization of acquired assets aside: Restructuring and impairment charges $2.86, Other income, net $(0.44) (a charge positive)"
+    },
+    "2021": {
+     "source": "DI107",
+     "items_per_share": -0.19,
+     "note": "the release's per-share lines, the amortization of acquired assets aside: Other (income) expense, net $(0.08), Restructuring and impairment charges $0.27 (a charge positive)"
+    }
+   },
+   "fiscal_year_ends": {
+    "2004": "2004-09-30",
+    "2005": "2005-10-01",
+    "2006": "2006-09-30",
+    "2007": "2007-09-29",
+    "2008": "2008-09-27",
+    "2009": "2009-10-03",
+    "2010": "2010-10-02",
+    "2011": "2011-10-01",
+    "2012": "2012-09-29",
+    "2013": "2013-09-28",
+    "2014": "2014-09-27",
+    "2015": "2015-10-03",
+    "2016": "2016-10-01",
+    "2017": "2017-09-30",
+    "2018": "2018-09-29",
+    "2019": "2019-09-28",
+    "2020": "2020-10-03",
+    "2021": "2021-10-02"
+   },
+   "prev_fy_sales_growth": 3.1,
+   "prev_fy_pretax_margin": 3.8,
+   "prev_fy_pretax_margin_note": "income from continuing operations before income taxes and noncontrolling interests, $2,561M on $67,418M of revenue, as reported",
+   "tax_rate": 0.2097,
+   "tax_note": "income taxes and noncontrolling interests, $537M on the same income (DI108)",
+   "groups": [
+    [
+     "Disney Media and Entertainment Distribution",
+     50866.0,
+     5.2
+    ],
+    [
+     "Disney Parks, Experiences and Products",
+     16552.0,
+     -2.9
+    ]
+   ],
+   "groups_basis": "FY21 revenue by segment, $M (DI108)",
+   "theme_readings": {
+    "CLOUD": "the FY2021 Form 10-K does not use the word cloud",
+    "ECOMMERCE": "the FY2021 Form 10-K uses the word e-commerce once, of its own stores: 'During 2021, the Company announced plans to focus on its e-commerce business and significantly reduced its brick-and-mortar footprint in North America and Europe'",
+    "STREAMING": {
+     "trend": "This trend has impacted the business model for certain traditional forms of distribution, as evidenced by the industry-wide decline in ratings for broadcast television, the reduction in demand for home entertainment sales of theatrical content, the development of alternative distribution channels for broadcast and cable programming and declines in subscriber levels for traditional cable channels, including for a number of our networks.",
+     "own": "Disney+ is a subscription based DTC video streaming service with Disney, Pixar, Marvel, Star Wars and National Geographic branded programming, which are all top level selections or “tiles” within the Disney+ interface."
+    },
+    "ENERGY_TRANSITION": "the FY2021 Form 10-K names climate change once, as a cause of bad weather for travel, and greenhouse gases once, in its own goals; it has no reserves or refining",
+    "EV": "the FY2021 Form 10-K does not name electric vehicles",
+    "CRYPTO": "the FY2021 Form 10-K names neither cryptocurrency nor blockchain"
+   },
+   "why": "DURABLE, the default for a company whose 10-K does not call its business cyclical (FY2021 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in two segments: Disney Media and Entertainment Distribution (DMED) and Disney Parks, Experiences and Products (DPEP)'. Its risk factors: 'A decline in economic activity, such as recession or economic downturn, in the U.S. and other regions of the world in which we do business can adversely affect demand for any of our businesses, thus reducing our revenue and earnings'; 'Changes in technology and in consumer consumption patterns may affect demand for our entertainment products, the revenue we can generate from these products or the cost of producing or distributing products'"
   }
  ],
  "prints": [
@@ -6267,6 +8149,918 @@
     ],
     "groups_basis": "FY17 revenue by segment, $M (DI78)"
    }
+  },
+  {
+   "quarter": "Q1 FY18",
+   "fy": 2018,
+   "q": 1,
+   "published": "2018-02-07",
+   "source": "DI80",
+   "release": "2018-02-07",
+   "release_time": "8-K accepted 2018-02-06 16:12 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 15351.0,
+    "rev_prior_m": 14784.0,
+    "media_m": 6243.0,
+    "media_prior_m": 6233.0,
+    "parks_m": 5154.0,
+    "parks_prior_m": 4555.0,
+    "seg_m": 3986.0,
+    "seg_prior_m": 3956.0,
+    "corp_m": 150.0,
+    "corp_prior_m": 132.0
+   },
+   "sales_b": 15.351,
+   "sales_pct": 3.8,
+   "media_pct": 0.2,
+   "parks_pct": 13.2,
+   "seg_margin": 25.97,
+   "seg_margin_bp": -79.3,
+   "op_margin": 24.99,
+   "op_margin_bp": -87.7,
+   "eps_q": 1.89,
+   "eps_q_prior": 1.55,
+   "eps_gaap": 2.91,
+   "eps_gaap_prior": 1.55,
+   "items_note": "EPS excludes, by the company's per-share lines (a charge positive, a gain negative), One-time net benefit from the Tax Act $(1.00), Gain from sale of property rights $(0.03), Restructuring and impairment charges $0.01",
+   "segments_note": "Media Networks revenue +0.2%, operating income $1,193M vs $1,362M; Parks and Resorts revenue +13.2%, operating income $1,347M vs $1,110M; Studio Entertainment revenue -0.6%, operating income $829M vs $842M; Consumer Products & Interactive Media revenue -1.8%, operating income $617M vs $642M",
+   "diluted_shares_m": 1521.0,
+   "net_debt_m": 21414.0,
+   "net_debt_date": "December 30, 2017",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$981M in the quarter against $1,040M a year earlier",
+   "outlook": "We’re excited about what lies ahead, with a robust film slate, the launch of our ESPN direct-to-consumer business, new investments in our theme parks, and our pending acquisition of Twenty-First Century Fox.",
+   "buyback_quote": "",
+   "next_print": "Q2 FY18 results (the next quarterly release)",
+   "buyback_note": "$1,313M of common stock repurchased in the quarter against $1,465M a year earlier",
+   "subscribers_quote": "Affiliate revenue growth was due to contractual rate increases, partially offset by a decline in subscribers."
+  },
+  {
+   "quarter": "Q2 FY18",
+   "fy": 2018,
+   "q": 2,
+   "published": "2018-05-09",
+   "source": "DI82",
+   "release": "2018-05-09",
+   "release_time": "8-K accepted 2018-05-08 16:12 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 14548.0,
+    "rev_prior_m": 13336.0,
+    "media_m": 6138.0,
+    "media_prior_m": 5946.0,
+    "parks_m": 4879.0,
+    "parks_prior_m": 4299.0,
+    "seg_m": 4237.0,
+    "seg_prior_m": 3996.0,
+    "corp_m": 194.0,
+    "corp_prior_m": 161.0
+   },
+   "sales_b": 14.548,
+   "sales_pct": 9.1,
+   "media_pct": 3.2,
+   "parks_pct": 13.5,
+   "seg_margin": 29.12,
+   "seg_margin_bp": -84.0,
+   "op_margin": 27.79,
+   "op_margin_bp": -96.6,
+   "eps_q": 1.84,
+   "eps_q_prior": 1.5,
+   "eps_gaap": 1.95,
+   "eps_gaap_prior": 1.5,
+   "items_note": "EPS excludes, by the company's per-share lines (a charge positive, a gain negative), Net benefit from the Tax Act $(0.09), Other income, net $(0.02), Restructuring and impairment charges $0.01",
+   "segments_note": "Media Networks revenue +3.2%, operating income $2,082M vs $2,223M; Parks and Resorts revenue +13.5%, operating income $954M vs $750M; Studio Entertainment revenue +20.6%, operating income $847M vs $656M; Consumer Products & Interactive Media revenue +1.9%, operating income $354M vs $367M",
+   "diluted_shares_m": 1510.0,
+   "net_debt_m": 20505.0,
+   "net_debt_date": "March 31, 2018",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$2,044M in the first six months against $1,923M a year earlier",
+   "outlook": "Our ability to create extraordinary content like Black Panther and Avengers: Infinity War and leverage it across all business units, the unique value proposition we’re creating for consumers with our DTC platforms, and our recent reorganization strengthen our confidence that we are very well positioned for future growth.",
+   "buyback_quote": "",
+   "next_print": "Q3 FY18 results (the next quarterly release)",
+   "buyback_note": "$2,608M of common stock repurchased in the first six months against $3,500M a year earlier",
+   "subscribers_quote": "Affiliate revenue growth reflected contractual rate increases, partially offset by a decline in subscribers."
+  },
+  {
+   "quarter": "Q3 FY18",
+   "fy": 2018,
+   "q": 3,
+   "published": "2018-08-08",
+   "source": "DI83",
+   "release": "2018-08-08",
+   "release_time": "8-K accepted 2018-08-07 16:09 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 15228.0,
+    "rev_prior_m": 14238.0,
+    "media_m": 6156.0,
+    "media_prior_m": 5866.0,
+    "parks_m": 5193.0,
+    "parks_prior_m": 4894.0,
+    "seg_m": 4193.0,
+    "seg_prior_m": 4011.0,
+    "corp_m": 196.0,
+    "corp_prior_m": 99.0
+   },
+   "sales_b": 15.228,
+   "sales_pct": 7.0,
+   "media_pct": 4.9,
+   "parks_pct": 6.1,
+   "seg_margin": 27.53,
+   "seg_margin_bp": -63.6,
+   "op_margin": 26.25,
+   "op_margin_bp": -122.8,
+   "eps_q": 1.87,
+   "eps_q_prior": 1.58,
+   "eps_gaap": 1.95,
+   "eps_gaap_prior": 1.51,
+   "items_note": "EPS excludes, by the company's per-share lines (a charge positive, a gain negative), Net benefit from the Tax Act $(0.07)",
+   "segments_note": "Media Networks revenue +4.9%, operating income $1,822M vs $1,842M; Parks and Resorts revenue +6.1%, operating income $1,339M vs $1,168M; Studio Entertainment revenue +20.3%, operating income $708M vs $639M; Consumer Products & Interactive Media revenue -7.7%, operating income $324M vs $362M",
+   "diluted_shares_m": 1498.0,
+   "net_debt_m": 19347.0,
+   "net_debt_date": "June 30, 2018",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$3,264M in the first nine months against $2,728M a year earlier",
+   "outlook": "Having earned the overwhelming support of shareholders, we are more enthusiastic about the 21st Century Fox acquisition than ever, and confident in our ability to fully leverage these assets along with our own incredible brands, franchises and businesses to drive significant value across the entire company.",
+   "buyback_quote": "",
+   "next_print": "Q4 FY18 results (the next quarterly release)",
+   "buyback_note": "$3,577M of common stock repurchased in the first nine months against $5,944M a year earlier",
+   "subscribers_quote": "Affiliate revenue growth reflected contractual rate increases, partially offset by a decline in subscribers."
+  },
+  {
+   "quarter": "Q4 FY18",
+   "fy": 2018,
+   "q": 4,
+   "published": "2018-11-09",
+   "source": "DI85",
+   "release": "2018-11-09",
+   "release_time": "8-K accepted 2018-11-08 16:09 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 14307.0,
+    "rev_prior_m": 12779.0,
+    "media_m": 5963.0,
+    "media_prior_m": 5465.0,
+    "parks_m": 5070.0,
+    "parks_prior_m": 4667.0,
+    "seg_m": 3290.0,
+    "seg_prior_m": 2812.0,
+    "corp_m": 221.0,
+    "corp_prior_m": 190.0
+   },
+   "sales_b": 14.307,
+   "sales_pct": 12.0,
+   "media_pct": 9.1,
+   "parks_pct": 8.6,
+   "seg_margin": 23.0,
+   "seg_margin_bp": 99.1,
+   "op_margin": 21.45,
+   "op_margin_bp": 93.3,
+   "eps_q": 1.48,
+   "eps_q_prior": 1.07,
+   "eps_gaap": 1.55,
+   "eps_gaap_prior": 1.13,
+   "items_note": "EPS excludes, by the company's per-share lines (a charge positive, a gain negative), Gain on sale of real estate $(0.25), Impairment of equity investments $0.11, Net impact of the Tax Act $0.06, Restructuring and impairment charges $0.00",
+   "segments_note": "Media Networks revenue +9.1%, operating income $1,528M vs $1,475M; Parks and Resorts revenue +8.6%, operating income $829M vs $746M; Studio Entertainment revenue +50.2%, operating income $596M vs $218M; Consumer Products & Interactive Media revenue -7.6%, operating income $337M vs $373M",
+   "diluted_shares_m": 1497.0,
+   "net_debt_m": 16724.0,
+   "net_debt_date": "September 29, 2018",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$4,465M in the year against $3,623M a year earlier",
+   "outlook": "We remain focused on the successful completion and integration of our 21st Century Fox acquisition and the further development of our direct-to-consumer business, including the highly anticipated launch of our Disney-branded streaming service late next year.",
+   "buyback_quote": "",
+   "next_print": "Q1 FY19 results (the next quarterly release)",
+   "buyback_note": "$3,577M of common stock repurchased in the year against $9,368M a year earlier",
+   "subscribers_quote": "Affiliate revenue growth was due to contractual rate increases, partially offset by a decline in subscribers.",
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_normalized": 7.08,
+    "eps_reported": 8.36,
+    "revenue_usd_b": 59.434,
+    "diluted_shares_m": 1507.0,
+    "sales_growth": 7.8,
+    "pretax_margin": 24.78,
+    "pretax_margin_note": "income before income taxes and noncontrolling interests, $14,729M on $59,434M of revenue, as reported",
+    "tax_rate": 0.1447,
+    "tax_note": "income taxes and noncontrolling interests, $2,131M on the same income",
+    "groups": [
+     [
+      "Media Networks",
+      24500.0,
+      4.2
+     ],
+     [
+      "Parks and Resorts",
+      20296.0,
+      10.2
+     ],
+     [
+      "Studio Entertainment",
+      9987.0,
+      19.2
+     ],
+     [
+      "Consumer Products & Interactive Media",
+      4651.0,
+      -3.8
+     ]
+    ],
+    "groups_basis": "FY18 revenue by segment, $M (DI85)"
+   }
+  },
+  {
+   "quarter": "Q1 FY19",
+   "fy": 2019,
+   "q": 1,
+   "published": "2019-02-06",
+   "source": "DI88",
+   "release": "2019-02-06",
+   "release_time": "8-K accepted 2019-02-05 16:11 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 15303.0,
+    "rev_prior_m": 15351.0,
+    "media_m": 5921.0,
+    "media_prior_m": 5555.0,
+    "parks_m": 6824.0,
+    "parks_prior_m": 6527.0,
+    "seg_m": 3655.0,
+    "seg_prior_m": 3986.0,
+    "corp_m": 161.0,
+    "corp_prior_m": 150.0
+   },
+   "sales_b": 15.303,
+   "sales_pct": -0.3,
+   "media_pct": 6.6,
+   "parks_pct": 4.6,
+   "seg_margin": 23.88,
+   "seg_margin_bp": -208.2,
+   "op_margin": 22.83,
+   "op_margin_bp": -215.6,
+   "eps_q": 1.84,
+   "eps_q_prior": 1.89,
+   "eps_gaap": 1.86,
+   "eps_gaap_prior": 2.91,
+   "items_note": "EPS excludes, by the company's per-share lines (a charge positive, a gain negative), One-time net benefit from the Tax Act $(0.02)",
+   "segments_note": "Media Networks revenue $5,921M vs $5,555M (+6.6%), operating income $1,330M vs $1,243M; Parks, Experiences & Consumer Products revenue $6,824M vs $6,527M (+4.6%), operating income $2,152M vs $1,954M; Studio Entertainment revenue $1,824M vs $2,509M (-27.3%), operating income $309M vs $825M; Direct-to-Consumer & International revenue $918M vs $931M (-1.4%), operating income $(136M) vs $(42M); Eliminations revenue $(184M) vs $(171M), operating income $0M vs $6M",
+   "diluted_shares_m": 1498.0,
+   "net_debt_m": 16210.0,
+   "net_debt_date": "December 29, 2018",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$1,195M in the quarter against $981M a year earlier",
+   "outlook": "Building a robust direct-to-consumer business is our top priority, and we continue to invest in exceptional content and innovative technology to drive our success in this space.",
+   "buyback_quote": "",
+   "next_print": "Q2 FY19 results (the next quarterly release)",
+   "buyback_note": "no common stock repurchased in the quarter against $1,313M a year earlier",
+   "subscribers_quote": "Affiliate revenue growth reflected contractual rate increases, partially offset by a decline in subscribers.",
+   "lines": {
+    "media": "Media Networks",
+    "parks": "Parks, Experiences & Consumer Products"
+   }
+  },
+  {
+   "quarter": "Q2 FY19",
+   "fy": 2019,
+   "q": 2,
+   "published": "2019-05-09",
+   "source": "DI90",
+   "release": "2019-05-09",
+   "release_time": "8-K accepted 2019-05-08 16:13 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 14922.0,
+    "rev_prior_m": 14548.0,
+    "media_m": 5525.0,
+    "media_prior_m": 5508.0,
+    "parks_m": 6169.0,
+    "parks_prior_m": 5903.0,
+    "seg_m": 3816.0,
+    "seg_prior_m": 4237.0,
+    "corp_m": 279.0,
+    "corp_prior_m": 194.0
+   },
+   "sales_b": 14.922,
+   "sales_pct": 2.6,
+   "media_pct": 0.3,
+   "parks_pct": 4.5,
+   "seg_margin": 25.57,
+   "seg_margin_bp": -355.1,
+   "op_margin": 23.7,
+   "op_margin_bp": -408.8,
+   "eps_q": 3.53,
+   "eps_q_prior": 1.95,
+   "eps_gaap": 3.53,
+   "eps_gaap_prior": 1.95,
+   "items_note": "EPS from continuing operations as reported; the company's $1.61 excludes, by its own per-share lines (a charge positive, a gain negative), Other income, net $(2.48), Restructuring and impairment charges $0.33, Vice Impairment $0.18, Amortization of 21CF and Hulu intangible assets and fair value step-up on film and television costs $0.05, and the amortization recurs",
+   "segments_note": "Media Networks revenue $5,525M vs $5,508M (+0.3%), operating income $2,185M vs $2,258M; Parks, Experiences and Products revenue $6,169M vs $5,903M (+4.5%), operating income $1,506M vs $1,309M; Studio Entertainment revenue $2,134M vs $2,499M (-14.6%), operating income $534M vs $874M; Direct-to-Consumer & International revenue $955M vs $831M (+14.9%), operating income $(393M) vs $(188M); 21CF revenue $373M vs $0M (none a year earlier), operating income $25M vs $0M; Eliminations revenue $(234M) vs $(193M), operating income $(41M) vs $(16M)",
+   "diluted_shares_m": 1537.0,
+   "net_debt_m": 46853.0,
+   "net_debt_date": "March 30, 2019",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$2,390M in the first six months against $2,044M a year earlier",
+   "outlook": "The positive response to our direct-to-consumer strategy has been gratifying, and the integration of the businesses we acquired from 21st Century Fox only increases our confidence in our ability to leverage decades of iconic storytelling and the powerful creative engines across the entire company to deliver an extraordinary value proposition to consumers.",
+   "buyback_quote": "",
+   "next_print": "Q3 FY19 results (the next quarterly release)",
+   "buyback_note": "no common stock repurchased in the first six months against $2,608M a year earlier",
+   "subscribers_quote": "Affiliate revenue growth reflected contractual rate increases, partially offset by a decline in subscribers.",
+   "lines": {
+    "media": "Media Networks",
+    "parks": "Parks, Experiences and Products"
+   }
+  },
+  {
+   "quarter": "Q3 FY19",
+   "fy": 2019,
+   "q": 3,
+   "published": "2019-08-07",
+   "source": "DI91",
+   "release": "2019-08-07",
+   "release_time": "8-K accepted 2019-08-06 16:08 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 20245.0,
+    "rev_prior_m": 15229.0,
+    "media_m": 6713.0,
+    "media_prior_m": 5534.0,
+    "parks_m": 6575.0,
+    "parks_prior_m": 6136.0,
+    "seg_m": 3961.0,
+    "seg_prior_m": 4189.0,
+    "corp_m": 238.0,
+    "corp_prior_m": 192.0
+   },
+   "sales_b": 20.245,
+   "sales_pct": 32.9,
+   "media_pct": 21.3,
+   "parks_pct": 7.2,
+   "seg_margin": 19.57,
+   "seg_margin_bp": -794.1,
+   "op_margin": 18.39,
+   "op_margin_bp": -785.6,
+   "eps_q": 0.79,
+   "eps_q_prior": 1.95,
+   "eps_gaap": 0.79,
+   "eps_gaap_prior": 1.95,
+   "items_note": "EPS from continuing operations as reported; the company's $1.35 excludes, by its own per-share lines (a charge positive, a gain negative), Amortization of 21CF and Hulu intangible assets and fair value step-up on film and television costs $0.34, Restructuring and impairment charges $0.09, Impairment of equity investments $0.08, Other income, net $0.05, and the amortization recurs",
+   "segments_note": "Media Networks revenue $6,713M vs $5,534M (+21.3%), operating income $2,136M vs $1,995M; Parks, Experiences and Products revenue $6,575M vs $6,136M (+7.2%), operating income $1,719M vs $1,655M; Studio Entertainment revenue $3,836M vs $2,880M (+33.2%), operating income $792M vs $701M; Direct-to-Consumer & International revenue $3,858M vs $827M (+366.5%), operating income $(553M) vs $(168M); Eliminations revenue $(737M) vs $(148M), operating income $(133M) vs $6M",
+   "diluted_shares_m": 1814.0,
+   "net_debt_m": 51506.0,
+   "net_debt_date": "June 29, 2019",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$3,567M in the first nine months against $3,264M a year earlier",
+   "outlook": "The incredible popularity of Disney’s brands and franchises positions us well as we launch Disney+, and the addition of original and library content from Fox will only further strengthen our direct-to-consumer offerings.",
+   "buyback_quote": "",
+   "next_print": "Q4 FY19 results (the next quarterly release)",
+   "buyback_note": "no common stock repurchased in the first nine months against $3,577M a year earlier",
+   "subscribers_quote": "Affiliate revenue growth was driven by contractual rate increases, partially offset by a decline in subscribers.",
+   "lines": {
+    "media": "Media Networks",
+    "parks": "Parks, Experiences and Products"
+   }
+  },
+  {
+   "quarter": "Q4 FY19",
+   "fy": 2019,
+   "q": 4,
+   "published": "2019-11-08",
+   "source": "DI93",
+   "release": "2019-11-08",
+   "release_time": "8-K accepted 2019-11-07 16:09 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 19100.0,
+    "rev_prior_m": 14306.0,
+    "media_m": 6510.0,
+    "media_prior_m": 5325.0,
+    "parks_m": 6655.0,
+    "parks_prior_m": 6135.0,
+    "seg_m": 3436.0,
+    "seg_prior_m": 3277.0,
+    "corp_m": 309.0,
+    "corp_prior_m": 208.0
+   },
+   "sales_b": 19.1,
+   "sales_pct": 33.5,
+   "media_pct": 22.3,
+   "parks_pct": 8.5,
+   "seg_margin": 17.99,
+   "seg_margin_bp": -491.7,
+   "op_margin": 16.37,
+   "op_margin_bp": -508.1,
+   "eps_q": 0.43,
+   "eps_q_prior": 1.55,
+   "eps_gaap": 0.43,
+   "eps_gaap_prior": 1.55,
+   "items_note": "EPS from continuing operations as reported; the company's $1.07 excludes, by its own per-share lines (a charge positive, a gain negative), Amortization of TFCF and Hulu intangible assets and fair value step-up on film and television costs $0.30, Other income, net $0.21, Restructuring and impairment charges $0.13, and the amortization recurs",
+   "segments_note": "Media Networks revenue $6,510M vs $5,325M (+22.3%), operating income $1,783M vs $1,842M; Parks, Experiences and Products revenue $6,655M vs $6,135M (+8.5%), operating income $1,381M vs $1,177M; Studio Entertainment revenue $3,310M vs $2,177M (+52.0%), operating income $1,079M vs $604M; Direct-to-Consumer & International revenue $3,428M vs $825M (+315.5%), operating income $(740M) vs $(340M); Eliminations revenue $(803M) vs $(156M), operating income $(67M) vs $(6M)",
+   "diluted_shares_m": 1816.0,
+   "net_debt_m": 41568.0,
+   "net_debt_date": "September 28, 2019",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$4,876M in the year against $4,465M a year earlier",
+   "outlook": "We’ve spent the last few years completely transforming The Walt Disney Company to focus the resources and immense creativity across the entire company on delivering an extraordinary direct-to-consumer experience, and we’re excited for the launch of Disney+ on November 12.",
+   "buyback_quote": "",
+   "next_print": "Q1 FY20 results (the next quarterly release)",
+   "buyback_note": "no common stock repurchased in the year against $3,577M a year earlier",
+   "subscribers_quote": "Affiliate revenue growth was due to an increase in contractual rates and the launch of the ACC Network, partially offset by a decrease in subscribers.",
+   "lines": {
+    "media": "Media Networks",
+    "parks": "Parks, Experiences and Products"
+   },
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_normalized": 6.27,
+    "eps_reported": 6.27,
+    "revenue_usd_b": 69.57,
+    "diluted_shares_m": 1666.0,
+    "sales_growth": 17.1,
+    "pretax_margin": 20.04,
+    "pretax_margin_note": "income from continuing operations before income taxes and noncontrolling interests, $13,944M on $69,570M of revenue, as reported",
+    "tax_rate": 0.2512,
+    "tax_note": "income taxes and noncontrolling interests, $3,503M on the same income",
+    "groups": [
+     [
+      "Media Networks",
+      24827.0,
+      13.3
+     ],
+     [
+      "Parks, Experiences and Products",
+      26225.0,
+      6.2
+     ],
+     [
+      "Studio Entertainment",
+      11127.0,
+      10.6
+     ],
+     [
+      "Direct-to-Consumer & International",
+      9349.0,
+      173.8
+     ]
+    ],
+    "groups_basis": "FY19 revenue by segment, before eliminations, $M (DI93)",
+    "basis_note": "the company's $5.77 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs"
+   }
+  },
+  {
+   "quarter": "Q1 FY20",
+   "fy": 2020,
+   "q": 1,
+   "published": "2020-02-05",
+   "source": "DI95",
+   "release": "2020-02-05",
+   "release_time": "8-K accepted 2020-02-04 16:08 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 20858.0,
+    "rev_prior_m": 15303.0,
+    "media_m": 7361.0,
+    "media_prior_m": 5921.0,
+    "parks_m": 7396.0,
+    "parks_prior_m": 6824.0,
+    "seg_m": 4002.0,
+    "seg_prior_m": 3655.0,
+    "corp_m": 237.0,
+    "corp_prior_m": 161.0
+   },
+   "sales_b": 20.858,
+   "sales_pct": 36.3,
+   "media_pct": 24.3,
+   "parks_pct": 8.4,
+   "seg_margin": 19.19,
+   "seg_margin_bp": -469.7,
+   "op_margin": 18.05,
+   "op_margin_bp": -478.1,
+   "eps_q": 1.17,
+   "eps_q_prior": 1.86,
+   "eps_gaap": 1.17,
+   "eps_gaap_prior": 1.86,
+   "items_note": "EPS from continuing operations as reported; the company's $1.53 excludes, by its own per-share lines (a charge positive, a gain negative), Amortization of TFCF and Hulu intangible assets and fair value step-up on film and television costs $0.30, Restructuring and impairment charges $0.06, and the amortization recurs",
+   "segments_note": "Media Networks revenue $7,361M vs $5,921M (+24.3%), operating income $1,630M vs $1,330M; Parks, Experiences and Products revenue $7,396M vs $6,824M (+8.4%), operating income $2,338M vs $2,152M; Studio Entertainment revenue $3,764M vs $1,824M (+106.4%), operating income $948M vs $309M; Direct-to-Consumer & International revenue $3,987M vs $918M (+334.3%), operating income $(693M) vs $(136M); Eliminations revenue $(1,650M) vs $(184M), operating income $(221M) vs $0M",
+   "diluted_shares_m": 1817.0,
+   "net_debt_m": 41242.0,
+   "net_debt_date": "December 28, 2019",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$1,338M in the quarter against $1,195M a year earlier",
+   "outlook": "Thanks to our incredible collection of brands, outstanding content from our creative engines and state-of-the-art technology, we believe our direct-to-consumer services, including Disney+, ESPN+ and Hulu, position us well for continued growth in today’s dynamic media environment.",
+   "buyback_quote": "",
+   "next_print": "Q2 FY20 results (the next quarterly release)",
+   "buyback_note": "the release's cash flow statement lists no repurchase of common stock",
+   "subscribers_quote": "Affiliate revenue growth was due to an increase in contractual rates, partially offset by a decrease in subscribers.",
+   "lines": {
+    "media": "Media Networks",
+    "parks": "Parks, Experiences and Products"
+   }
+  },
+  {
+   "quarter": "Q2 FY20",
+   "fy": 2020,
+   "q": 2,
+   "published": "2020-05-06",
+   "source": "DI97",
+   "release": "2020-05-06",
+   "release_time": "8-K accepted 2020-05-05 16:07 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 18009.0,
+    "rev_prior_m": 14922.0,
+    "media_m": 7257.0,
+    "media_prior_m": 5683.0,
+    "parks_m": 5543.0,
+    "parks_prior_m": 6171.0,
+    "seg_m": 2416.0,
+    "seg_prior_m": 3816.0,
+    "corp_m": 188.0,
+    "corp_prior_m": 279.0
+   },
+   "sales_b": 18.009,
+   "sales_pct": 20.7,
+   "media_pct": 27.7,
+   "parks_pct": -10.2,
+   "seg_margin": 13.42,
+   "seg_margin_bp": -1215.7,
+   "op_margin": 12.37,
+   "op_margin_bp": -1133.2,
+   "eps_q": 0.26,
+   "eps_q_prior": 3.53,
+   "eps_gaap": 0.26,
+   "eps_gaap_prior": 3.53,
+   "items_note": "EPS from continuing operations as reported; the company's $0.60 excludes, by its own per-share lines (a charge positive, a gain negative), Amortization of TFCF and Hulu intangible assets and fair value step-up on film and television costs $0.28, Restructuring and impairment charges $0.06, and the amortization recurs",
+   "segments_note": "Media Networks revenue $7,257M vs $5,683M (+27.7%), operating income $2,375M vs $2,230M; Parks, Experiences and Products revenue $5,543M vs $6,171M (-10.2%), operating income $639M vs $1,506M; Studio Entertainment revenue $2,539M vs $2,157M (+17.7%), operating income $466M vs $506M; Direct-to-Consumer & International revenue $4,123M vs $1,145M (+260.1%), operating income $(812M) vs $(385M); Eliminations revenue $(1,453M) vs $(234M), operating income $(252M) vs $(41M)",
+   "diluted_shares_m": 1816.0,
+   "net_debt_m": 41107.0,
+   "net_debt_date": "March 28, 2020",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$2,585M in the first six months against $2,390M a year earlier",
+   "outlook": "Disney has repeatedly shown that it is exceptionally resilient, bolstered by the quality of our storytelling and the strong affinity consumers have for our brands, which is evident in the extraordinary response to Disney+ since its launch last November.",
+   "buyback_quote": "",
+   "next_print": "Q3 FY20 results (the next quarterly release)",
+   "buyback_note": "the release's cash flow statement lists no repurchase of common stock",
+   "subscribers_quote": "Affiliate revenue growth was due to an increase in contractual rates, partially offset by a decrease in subscribers.",
+   "lines": {
+    "media": "Media Networks",
+    "parks": "Parks, Experiences and Products"
+   }
+  },
+  {
+   "quarter": "Q3 FY20",
+   "fy": 2020,
+   "q": 3,
+   "published": "2020-08-05",
+   "source": "DI99",
+   "release": "2020-08-05",
+   "release_time": "8-K accepted 2020-08-04 16:12 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 11779.0,
+    "rev_prior_m": 20262.0,
+    "media_m": 6562.0,
+    "media_prior_m": 6713.0,
+    "parks_m": 983.0,
+    "parks_prior_m": 6575.0,
+    "seg_m": 1099.0,
+    "seg_prior_m": 3952.0,
+    "corp_m": 179.0,
+    "corp_prior_m": 238.0
+   },
+   "sales_b": 11.779,
+   "sales_pct": -41.9,
+   "media_pct": -2.2,
+   "parks_pct": -85.0,
+   "seg_margin": 9.33,
+   "seg_margin_bp": -1017.4,
+   "op_margin": 7.81,
+   "op_margin_bp": -1051.9,
+   "eps_q": -2.61,
+   "eps_q_prior": 0.79,
+   "eps_gaap": -2.61,
+   "eps_gaap_prior": 0.79,
+   "items_note": "EPS from continuing operations as reported; the company's $0.08 excludes, by its own per-share lines (a charge positive, a gain negative), Other income $(0.16), Amortization of TFCF and Hulu intangible assets and fair value step-up on film and television costs $0.28, Restructuring and impairment charges $2.56, and the amortization recurs",
+   "segments_note": "Media Networks revenue $6,562M vs $6,713M (-2.2%), operating income $3,153M vs $2,136M; Parks, Experiences and Products revenue $983M vs $6,575M (-85.0%), operating income $(1,960M) vs $1,719M; Studio Entertainment revenue $1,738M vs $3,836M (-54.7%), operating income $668M vs $792M; Direct-to-Consumer & International revenue $3,969M vs $3,875M (+2.4%), operating income $(706M) vs $(562M); Eliminations revenue $(1,473M) vs $(737M), operating income $(56M) vs $(133M)",
+   "diluted_shares_m": 1809.0,
+   "net_debt_m": 41306.0,
+   "net_debt_date": "June 27, 2020",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$3,293M in the first nine months against $3,567M a year earlier",
+   "outlook": "The global reach of our full portfolio of direct-to-consumer services now exceeds an astounding 100 million paid subscriptions -- a significant milestone and a reaffirmation of our DTC strategy, which we view as key to the future growth of our company.",
+   "buyback_quote": "",
+   "next_print": "Q4 FY20 results (the next quarterly release)",
+   "buyback_note": "the release's cash flow statement lists no repurchase of common stock",
+   "subscribers_quote": "Affiliate revenue growth was due to an increase in contractual rates, partially offset by a decrease in subscribers.",
+   "lines": {
+    "media": "Media Networks",
+    "parks": "Parks, Experiences and Products"
+   }
+  },
+  {
+   "quarter": "Q4 FY20",
+   "fy": 2020,
+   "q": 4,
+   "published": "2020-11-13",
+   "source": "DI100",
+   "release": "2020-11-13",
+   "release_time": "8-K accepted 2020-11-12 16:06 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 14707.0,
+    "rev_prior_m": 19118.0,
+    "media_m": 7213.0,
+    "media_prior_m": 6510.0,
+    "parks_m": 2580.0,
+    "parks_prior_m": 6655.0,
+    "seg_m": 606.0,
+    "seg_prior_m": 3425.0,
+    "corp_m": 213.0,
+    "corp_prior_m": 309.0
+   },
+   "sales_b": 14.707,
+   "sales_pct": -23.1,
+   "media_pct": 10.8,
+   "parks_pct": -61.2,
+   "seg_margin": 4.12,
+   "seg_margin_bp": -1379.5,
+   "op_margin": 2.67,
+   "op_margin_bp": -1362.7,
+   "eps_q": -0.39,
+   "eps_q_prior": 0.43,
+   "eps_gaap": -0.39,
+   "eps_gaap_prior": 0.43,
+   "items_note": "EPS from continuing operations as reported; the company's $(0.20) excludes, by its own per-share lines (a charge positive, a gain negative), Amortization of TFCF and Hulu intangible assets and fair value step-up on film and television costs $0.30, Restructuring and impairment charges $0.17, Other income, net $(0.28), and the amortization recurs; the quarter has one week more than the year-ago one",
+   "segments_note": "Media Networks revenue $7,213M vs $6,510M (+10.8%), operating income $1,864M vs $1,783M; Parks, Experiences and Products revenue $2,580M vs $6,655M (-61.2%), operating income $(1,098M) vs $1,381M; Studio Entertainment revenue $1,595M vs $3,310M (-51.8%), operating income $419M vs $1,079M; Direct-to-Consumer & International revenue $4,853M vs $3,446M (+40.8%), operating income $(580M) vs $(751M); Eliminations revenue $(1,534M) vs $(803M), operating income $1M vs $(67M)",
+   "diluted_shares_m": 1809.0,
+   "net_debt_m": 40714.0,
+   "net_debt_date": "October 3, 2020",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$4,022M in the year against $4,876M a year earlier",
+   "outlook": "The real bright spot has been our direct-to-consumer business, which is key to the future of our company, and on this anniversary of the launch of Disney+ we’re pleased to report that, as of the end of the fourth quarter, the service had more than 73 million paid subscribers – far surpassing our expectations in just its first year.",
+   "buyback_quote": "",
+   "next_print": "Q1 FY21 results (the next quarterly release)",
+   "buyback_note": "the release's cash flow statement lists no repurchase of common stock",
+   "subscribers_quote": "These increases were partially offset by a decrease in subscribers, which was net of a benefit from a full quarter of the ACC Network, which launched in August 2019.",
+   "lines": {
+    "media": "Media Networks",
+    "parks": "Parks, Experiences and Products"
+   },
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_normalized": null,
+    "eps_reported": -1.57,
+    "revenue_usd_b": 65.388,
+    "diluted_shares_m": 1808.0,
+    "sales_growth": -6.1,
+    "pretax_margin": -2.67,
+    "pretax_margin_note": "income (loss) from continuing operations before income taxes and noncontrolling interests, $(1,743M) on $65,388M of revenue, as reported",
+    "tax_rate": -0.6248,
+    "tax_note": "income taxes and noncontrolling interests, $1,089M on the same loss, which they add to",
+    "groups": [
+     [
+      "Media Networks",
+      28393.0,
+      14.4
+     ],
+     [
+      "Parks, Experiences and Products",
+      16502.0,
+      -37.1
+     ],
+     [
+      "Studio Entertainment",
+      9636.0,
+      -13.4
+     ],
+     [
+      "Direct-to-Consumer & International",
+      16967.0,
+      80.8
+     ]
+    ],
+    "groups_basis": "FY20 revenue by segment, before eliminations, $M (DI100)",
+    "excluded_note": "a loss from continuing operations as reported, $(1.57) a share, and no figure excludes one-offs alone (the company's $2.02 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs)"
+   },
+   "restates": {
+    "2019": {
+     "eps_normalized": 6.26,
+     "revenue_usd_b": 69.607
+    }
+   },
+   "restates_note": "2019 as this release restates it: $6.26 on $69,607M of revenue ($6.27 on $69,570M in the release and 10-K of the year)"
+  },
+  {
+   "quarter": "Q1 FY21",
+   "fy": 2021,
+   "q": 1,
+   "published": "2021-02-12",
+   "source": "DI103",
+   "release": "2021-02-12",
+   "release_time": "8-K accepted 2021-02-11 16:08 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 16249.0,
+    "rev_prior_m": 20877.0,
+    "media_m": 7693.0,
+    "media_prior_m": 7536.0,
+    "parks_m": 3588.0,
+    "parks_prior_m": 7580.0,
+    "seg_m": 1332.0,
+    "seg_prior_m": 3996.0,
+    "corp_m": 232.0,
+    "corp_prior_m": 237.0
+   },
+   "sales_b": 16.249,
+   "sales_pct": -22.2,
+   "media_pct": 2.1,
+   "parks_pct": -52.7,
+   "seg_margin": 8.2,
+   "seg_margin_bp": -1094.3,
+   "op_margin": 6.77,
+   "op_margin_bp": -1123.6,
+   "eps_q": 0.02,
+   "eps_q_prior": 1.17,
+   "eps_gaap": 0.02,
+   "eps_gaap_prior": 1.17,
+   "items_note": "EPS from continuing operations as reported; the company's $0.32 excludes, by its own per-share lines (a charge positive, a gain negative), Amortization of TFCF and Hulu intangible assets and fair value step-up on film and television costs $0.25, Restructuring and impairment charges $0.05, and the amortization recurs",
+   "segments_note": "Disney Media and Entertainment Distribution revenue $12,661M vs $13,297M (-4.8%) (of which Linear Networks +2.1%, Direct-to-Consumer +73.0%, Content Sales/Licensing and Other -56.5%), operating income $1,451M vs $1,474M; Disney Parks, Experiences and Products revenue $3,588M vs $7,580M (-52.7%), operating income $(119M) vs $2,522M",
+   "diluted_shares_m": 1823.0,
+   "net_debt_m": 41207.0,
+   "net_debt_date": "January 2, 2021",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$760M in the quarter against $1,338M a year earlier",
+   "outlook": "We’re confident that, with our robust pipeline of exceptional, high-quality content and the upcoming launch of our new Star-branded international general entertainment offering, we are well-positioned to achieve even greater success going forward.",
+   "buyback_quote": "",
+   "next_print": "Q2 FY21 results (the next quarterly release)",
+   "buyback_note": "the release's cash flow statement lists no repurchase of common stock",
+   "subscribers_quote": "Affiliate revenue growth was due to an increase in contractual rates, partially offset by fewer subscribers.",
+   "lines": {
+    "media": "Linear Networks",
+    "parks": "Disney Parks, Experiences and Products"
+   }
+  },
+  {
+   "quarter": "Q2 FY21",
+   "fy": 2021,
+   "q": 2,
+   "published": "2021-05-14",
+   "source": "DI105",
+   "release": "2021-05-14",
+   "release_time": "8-K accepted 2021-05-13 16:08 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 15613.0,
+    "rev_prior_m": 18025.0,
+    "media_m": 6746.0,
+    "media_prior_m": 7025.0,
+    "parks_m": 3173.0,
+    "parks_prior_m": 5660.0,
+    "seg_m": 2465.0,
+    "seg_prior_m": 2407.0,
+    "corp_m": 201.0,
+    "corp_prior_m": 188.0
+   },
+   "sales_b": 15.613,
+   "sales_pct": -13.4,
+   "media_pct": -4.0,
+   "parks_pct": -43.9,
+   "seg_margin": 15.79,
+   "seg_margin_bp": 243.4,
+   "op_margin": 14.5,
+   "op_margin_bp": 219.0,
+   "eps_q": 0.5,
+   "eps_q_prior": 0.26,
+   "eps_gaap": 0.5,
+   "eps_gaap_prior": 0.26,
+   "items_note": "EPS from continuing operations as reported; the company's $0.79 excludes, by its own per-share lines (a charge positive, a gain negative), Other income $(0.13), Amortization of TFCF and Hulu intangible assets and fair value step-up on film and television costs $0.24, Restructuring and impairment charges $0.17, and the amortization recurs",
+   "segments_note": "Disney Media and Entertainment Distribution revenue $12,440M vs $12,365M (+0.6%) (of which Linear Networks -4.0%, Direct-to-Consumer +59.0%, Content Sales/Licensing and Other -36.4%), operating income $2,871M vs $1,651M; Disney Parks, Experiences and Products revenue $3,173M vs $5,660M (-43.9%), operating income $(406M) vs $756M",
+   "diluted_shares_m": 1829.0,
+   "net_debt_m": 40256.0,
+   "net_debt_date": "April 3, 2021",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$1,530M in the first six months against $2,585M a year earlier",
+   "outlook": "This is clearly reflected in the reopening of our theme parks and resorts, increased production at our studios, the continued success of our streaming services, and the expansion of our unrivaled portfolio of multiyear sports rights deals for ESPN and ESPN+.",
+   "buyback_quote": "",
+   "next_print": "Q3 FY21 results (the next quarterly release)",
+   "buyback_note": "the release's cash flow statement lists no repurchase of common stock",
+   "subscribers_quote": "Affiliate revenue growth was due to an increase in contractual rates, partially offset by fewer subscribers.",
+   "lines": {
+    "media": "Linear Networks",
+    "parks": "Disney Parks, Experiences and Products"
+   }
+  },
+  {
+   "quarter": "Q3 FY21",
+   "fy": 2021,
+   "q": 3,
+   "published": "2021-08-13",
+   "source": "DI106",
+   "release": "2021-08-13",
+   "release_time": "8-K accepted 2021-08-12 16:07 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 17022.0,
+    "rev_prior_m": 11779.0,
+    "media_m": 6956.0,
+    "media_prior_m": 6010.0,
+    "parks_m": 4341.0,
+    "parks_prior_m": 1065.0,
+    "seg_m": 2382.0,
+    "seg_prior_m": 1099.0,
+    "corp_m": 212.0,
+    "corp_prior_m": 179.0
+   },
+   "sales_b": 17.022,
+   "sales_pct": 44.5,
+   "media_pct": 15.7,
+   "parks_pct": 307.6,
+   "seg_margin": 13.99,
+   "seg_margin_bp": 466.3,
+   "op_margin": 12.75,
+   "op_margin_bp": 493.8,
+   "eps_q": 0.5,
+   "eps_q_prior": -2.61,
+   "eps_gaap": 0.5,
+   "eps_gaap_prior": -2.61,
+   "items_note": "EPS from continuing operations as reported; the company's $0.80 excludes, by its own per-share lines (a charge positive, a gain negative), Other (income) expense, net $0.04, Amortization of TFCF and Hulu intangible assets and fair value step-up on film and television costs $0.25, Restructuring and impairment charges $0.01, and the amortization recurs",
+   "segments_note": "Disney Media and Entertainment Distribution revenue $12,681M vs $10,714M (+18.4%) (of which Linear Networks +15.7%, Direct-to-Consumer +56.9%, Content Sales/Licensing and Other -23.0%), operating income $2,026M vs $2,977M; Disney Parks, Experiences and Products revenue $4,341M vs $1,065M (+307.6%), operating income $356M vs $(1,878M)",
+   "diluted_shares_m": 1830.0,
+   "net_debt_m": 39768.0,
+   "net_debt_date": "July 3, 2021",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$2,468M in the first nine months against $3,293M a year earlier",
+   "outlook": "We continue to introduce exciting new experiences at our parks and resorts worldwide, along with new guest-centric services, and our direct-to-consumer business is performing very well, with a total of nearly 174 million subscriptions across Disney+, ESPN+ and Hulu at the end of the quarter, and a host of new content coming to the platforms.",
+   "buyback_quote": "",
+   "next_print": "Q4 FY21 results (the next quarterly release)",
+   "buyback_note": "the release's cash flow statement lists no repurchase of common stock",
+   "subscribers_quote": "Affiliate revenue growth was due to an increase in contractual rates, partially offset by fewer subscribers.",
+   "lines": {
+    "media": "Linear Networks",
+    "parks": "Disney Parks, Experiences and Products"
+   }
+  },
+  {
+   "quarter": "Q4 FY21",
+   "fy": 2021,
+   "q": 4,
+   "published": "2021-11-11",
+   "source": "DI107",
+   "release": "2021-11-11",
+   "release_time": "8-K accepted 2021-11-10 16:08 ET, after the close: counted from the next trading day",
+   "raw": {
+    "rev_m": 18534.0,
+    "rev_prior_m": 14707.0,
+    "media_m": 6698.0,
+    "media_prior_m": 7012.0,
+    "parks_m": 5450.0,
+    "parks_prior_m": 2733.0,
+    "seg_m": 1587.0,
+    "seg_prior_m": 606.0,
+    "corp_m": 283.0,
+    "corp_prior_m": 213.0
+   },
+   "sales_b": 18.534,
+   "sales_pct": 26.0,
+   "media_pct": -4.5,
+   "parks_pct": 99.4,
+   "seg_margin": 8.56,
+   "seg_margin_bp": 444.2,
+   "op_margin": 7.04,
+   "op_margin_bp": 436.4,
+   "eps_q": 0.09,
+   "eps_q_prior": -0.39,
+   "eps_gaap": 0.09,
+   "eps_gaap_prior": -0.39,
+   "items_note": "EPS from continuing operations as reported; the company's $0.37 excludes, by its own per-share lines (a charge positive, a gain negative), Other (income) expense, net $0.01, Amortization of TFCF and Hulu intangible assets and fair value step-up on film and television costs $0.25, Restructuring and impairment charges $0.04, and the amortization recurs; the year-ago quarter had one week more",
+   "segments_note": "Disney Media and Entertainment Distribution revenue $13,084M vs $11,974M (+9.3%) (of which Linear Networks -4.5%, Direct-to-Consumer +38.2%, Content Sales/Licensing and Other +9.3%), operating income $947M vs $1,551M; Disney Parks, Experiences and Products revenue $5,450M vs $2,733M (+99.4%), operating income $640M vs $(945M)",
+   "diluted_shares_m": 1830.0,
+   "net_debt_m": 38447.0,
+   "net_debt_date": "October 2, 2021",
+   "net_debt_basis": "borrowings less cash and cash equivalents on the release's balance sheet",
+   "capex_note": "$3,578M in the year against $4,022M a year earlier",
+   "outlook": "We continue to manage our DTC business for the long-term, and are confident that our high-quality entertainment and expansion into additional markets worldwide will enable us to further grow our streaming platforms globally.",
+   "buyback_quote": "",
+   "next_print": "Q1 FY22 results (the next quarterly release)",
+   "buyback_note": "the release's cash flow statement lists no repurchase of common stock",
+   "subscribers_quote": "Lower affiliate revenue was due to the comparison to the additional week of operations in the prior-year quarter and fewer subscribers in the current quarter, partially offset by an increase in contractual rates.",
+   "lines": {
+    "media": "Linear Networks",
+    "parks": "Disney Parks, Experiences and Products"
+   },
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 1.11,
+    "eps_reported": 1.11,
+    "revenue_usd_b": 67.418,
+    "diluted_shares_m": 1828.0,
+    "sales_growth": 3.1,
+    "pretax_margin": 3.8,
+    "pretax_margin_note": "income from continuing operations before income taxes and noncontrolling interests, $2,561M on $67,418M of revenue, as reported",
+    "tax_rate": 0.2097,
+    "tax_note": "income taxes and noncontrolling interests, $537M on the same income",
+    "groups": [
+     [
+      "Disney Media and Entertainment Distribution",
+      50866.0,
+      5.2
+     ],
+     [
+      "Disney Parks, Experiences and Products",
+      16552.0,
+      -2.9
+     ]
+    ],
+    "groups_basis": "FY21 revenue by segment, $M (DI107)",
+    "basis_note": "the company's $2.29 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs"
+   }
   }
  ],
  "guides": [],
@@ -6368,6 +9162,62 @@
    "annual": 1.56,
    "quote": "$0.78 | $1.2 billion | Fourth Quarter of Fiscal 2017 | First Half 2017",
    "note": "$1.56 a year, twice the $0.78 for the first half of fiscal 2017"
+  },
+  {
+   "published": "2018-02-07",
+   "source": "DI81",
+   "annual": 1.68,
+   "quote": "$0.84 | $1.3 billion | Second Quarter of Fiscal 2018 | Second Half 2017",
+   "note": "$1.68 a year, twice the $0.84 for the second half of fiscal 2017"
+  },
+  {
+   "published": "2018-08-08",
+   "source": "DI84",
+   "annual": 1.68,
+   "quote": "$0.84 | $1.2 billion | Fourth Quarter of Fiscal 2018 | First Half of 2018",
+   "note": "$1.68 a year, twice the $0.84 for the first half of fiscal 2018"
+  },
+  {
+   "published": "2019-02-06",
+   "source": "DI89",
+   "annual": 1.76,
+   "quote": "$0.88 | $1.3 billion | Second quarter of Fiscal 2019 | Second Half of 2018",
+   "note": "$1.76 a year, twice the $0.88 for the second half of fiscal 2018"
+  },
+  {
+   "published": "2019-08-07",
+   "source": "DI92",
+   "annual": 1.76,
+   "quote": "$0.88 | $1.6 billion | Fourth quarter of Fiscal 2019 | First Half of 2019",
+   "note": "$1.76 a year, twice the $0.88 for the first half of fiscal 2019"
+  },
+  {
+   "published": "2020-02-05",
+   "source": "DI96",
+   "annual": 1.76,
+   "quote": "$0.88 | $1.6 billion | Second Quarter of Fiscal 2020 | Second Half 2019",
+   "note": "$1.76 a year, twice the $0.88 for the second half of fiscal 2019"
+  },
+  {
+   "published": "2020-05-06",
+   "source": "DI98",
+   "annual": 0.0,
+   "quote": "The Board of Directors elected not to declare a dividend payable in July 2020 with respect to the first half of fiscal year 2020.",
+   "note": "no dividend declared for the first half of fiscal 2020"
+  },
+  {
+   "published": "2020-11-27",
+   "source": "DI101",
+   "annual": 0.0,
+   "quote": "The Board of Directors did not declare a dividend with respect to fiscal year 2020 operations.",
+   "note": "no dividend declared for fiscal 2020"
+  },
+  {
+   "published": "2021-11-26",
+   "source": "DI108",
+   "annual": 0.0,
+   "quote": "The Company did not declare or pay a dividend in fiscal 2021.",
+   "note": "no dividend declared in fiscal 2021"
   }
  ],
  "events": [],

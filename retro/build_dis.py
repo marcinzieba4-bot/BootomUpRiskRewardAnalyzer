@@ -25,7 +25,13 @@ any DIS model was built; retro/README.md, "DIS"):
   - STREAMING (live from 2015-08-04) names this business, and the company's own filings say that its networks lose subscribers. It is on the watch
     list while the multiple does not discount it, and re-filed as DISRUPTION_EXPOSED by the ACN rule: a P/E at or below the 30th percentile of its
     own window, or Media Networks revenue growth under its signal's BASE mark. The factor pair nets to zero, so only text and labels move,
-  - the dividend is declared once a year to fiscal 2014 and for each half of the year after; the rate for a year is then twice the latest one.
+  - the dividend is declared once a year to fiscal 2014 and for each half of the year after; the rate for a year is then twice the latest one. It
+    is zero from the filing that says none is declared (2020-05-06),
+  - from the Q2 fiscal 2019 release the company's EPS also excludes the amortization of acquired assets, which recurs, so fiscal 2019 and 2021 are as
+    reported (the CMCSA rule); fiscal 2020, a loss as reported with no figure excluding one-offs alone, leaves the EPS history and its days the
+    P/E window (the XOM FY2020 and BMY 2020 encoding); its revenue and shares stay,
+  - the two segment signals follow the line that holds the original one ('lines' of a print): Media Networks to fiscal 2020 and Linear Networks after;
+    Parks and Resorts to fiscal 2018 and the parks, experiences and products segment after. Thresholds unchanged. EV and CRYPTO are out of scope.
 Any event, guide, change of name, split or later theme is refused until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a print in a print's week. Every
@@ -35,6 +41,7 @@ Usage
   python3 retro/build_dis.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_dis.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_dis.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
+  python3 retro/build_dis.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
   python3 retro/build_dis.py 2008-02-07
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DIS/20*/ --no-index
 """
@@ -65,10 +72,12 @@ RAW_KEYS = {k + s for k in ("rev", "media", "parks", "seg", "corp") for s in ("_
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "media_pct", "parks_pct",
               "seg_margin", "seg_margin_bp", "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_gaap", "eps_gaap_prior", "items_note",
               "segments_note", "diluted_shares_m", "net_debt_m", "net_debt_date", "net_debt_basis", "capex_note", "outlook", "buyback_quote", "buyback_note", "next_print",
-              "fy_actual", "restates", "restates_note", "subscribers_quote"}
-THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]      # in the order they go live
+              "fy_actual", "restates", "restates_note", "subscribers_quote", "lines"}
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]      # in the order they go live
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_reported", "revenue_usd_b", "diluted_shares_m", "sales_growth", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
+FYA_OPTIONAL = {"excluded_note", "basis_note"}      # why a year is out of the EPS history; why it is as reported
+LINES = {"media": "Media Networks", "parks": "Parks and Resorts"}      # the two signals' lines as the engine names them
 RESTATE_KEYS = ("eps_normalized", "revenue_usd_b", "diluted_shares_m")
 usd = lambda v: f"${v:.2f}" if v >= 0 else f"$({-v:.2f})"      # a loss per share as the filings print it
 pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
@@ -125,7 +134,10 @@ def check_print(p):
         assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     if "fy_actual" in p:
         a = p["fy_actual"]
-        assert p["q"] == 4 and set(a) == FYA_KEYS and a["fy"] == p["fy"] and a["eps_normalized"] > 0, (p["quarter"], "fy_actual")
+        assert p["q"] == 4 and set(a) - FYA_OPTIONAL == FYA_KEYS and a["fy"] == p["fy"], (p["quarter"], "fy_actual")
+        assert (a["eps_normalized"] is None) == ("excluded_note" in a) and (a["eps_normalized"] is None or a["eps_normalized"] > 0), (p["quarter"], "a loss is excluded, with its reason")
+        assert "basis_note" not in a or a["eps_normalized"] == a["eps_reported"], (p["quarter"], "a year as reported")
+    assert set(p.get("lines", LINES)) == set(LINES), (p["quarter"], "lines")
     assert ("restates" in p) == ("restates_note" in p) and all(x and set(x) <= set(RESTATE_KEYS) for x in p.get("restates", {}).values()), (p["quarter"], "restates")
 
 
@@ -155,7 +167,7 @@ def build(as_of, facts, raw, spx, engine, out):
         assert d["printed"] == h["eps_normalized"][y] and (d["basis"] == "GAAP") == (d["source"] == d["gaap_source"] and d["printed"] == d["gaap"]), (y, "EPS differs from its printed figure")
     for y, end in h["fiscal_year_ends"].items():   # the fiscal calendar the filings state must match the rule above
         assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
-    reported = lambda h: {int(k) for k in h["eps_normalized"]}
+    reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}       # an excluded year is still reported
     first_fy = max(reported(h)) + 1
     prints = [p for p in public if p["fy"] + (p["q"] == 4) >= first_fy]
     if not prints:
@@ -170,15 +182,19 @@ def build(as_of, facts, raw, spx, engine, out):
         if a and a["fy"] > max(reported(h)):       # never a year older than the vintage's ten
             y = str(a["fy"])
             for k in ("eps_normalized", "revenue_usd_b", "diluted_shares_m"):
-                d = {**h[k], y: a[k]}
+                d = {**h[k], **({y: a[k]} if a[k] is not None else {})}
                 h[k] = {yy: d[yy] for yy in sorted(d, key=int) if int(yy) > a["fy"] - 10}
-            company[y] = a["eps_reported"]
+            if a["eps_normalized"] is None:
+                h["eps_excluded"] = {**h.get("eps_excluded", {}), y: a["excluded_note"]}
+            elif "basis_note" not in a:
+                company[y] = a["eps_reported"]
             for yy in [n for n in h["eps_detail"] if n not in h["eps_normalized"]]:      # a year that leaves the ten leaves the comment too
                 h["normalization"] = re.sub(rf"\b{yy} \$[\d.]+ \(\$[\d.]+ reported\)(, |(?=;|$))", "", h["normalization"])
             h.update(fy_label=a["fy_label"], prev_fy_sales_growth=a["sales_growth"], prev_fy_pretax_margin=a["pretax_margin"],
                      prev_fy_pretax_margin_note=a["pretax_margin_note"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      groups=a["groups"], groups_basis=a["groups_basis"],
-                     normalization=f'{h["normalization"]}; {y} ${money(a["eps_normalized"])} excluding certain items ({usd(a["eps_reported"])} reported)',
+                     normalization=f'{h["normalization"]}; {y} ' + (f'is excluded: {a["excluded_note"]}' if a["eps_normalized"] is None else f'${money(a["eps_normalized"])} as reported: {a["basis_note"]}' if "basis_note" in a
+                                                                   else f'${money(a["eps_normalized"])} excluding certain items ({usd(a["eps_reported"])} reported)'),
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
         if "restates" in p and p["published"] > h["published"]:
             for yy, x in p["restates"].items():
@@ -189,10 +205,12 @@ def build(as_of, facts, raw, spx, engine, out):
     latest = prints[-1]
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
-    prev = (public[i - 1]["media_pct"], public[i - 1]["quarter"])
+    line, before = latest.get("lines", LINES), public[i - 1].get("lines", LINES)
+    prev = (public[i - 1]["media_pct"], public[i - 1]["quarter"] + (f", {before['media']}" if before["media"] != line["media"] else ""))
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
-    last_fy = max(eps_hist)                        # the last full year in the history
-    cur_fy = last_fy + 1
+    excluded = {int(k): v for k, v in h.get("eps_excluded", {}).items()}
+    last_fy = max(eps_hist)                        # the last full year in the history: cur_fy - 1 unless that year is excluded
+    cur_fy = max(reported(h)) + 1
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     next_q = f"Q{latest['q'] % 4 + 1} FY{(latest['fy'] + (latest['q'] == 4)) % 100:02d}"
 
@@ -200,7 +218,12 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     if str(last_fy) in company:
-        eps_label += f", excluding certain items ({usd(company[str(last_fy)])} reported); the check's margin is FY{last_fy % 100:02d}'s as reported, items included"
+        eps_label += f", excluding certain items ({usd(company[str(last_fy)])} reported)"
+    elif last_fy > 2018:
+        eps_label += ", from continuing operations as reported"
+    eps_label += "".join(f"; FY{y % 100:02d} is excluded: {excluded[y]}" for y in range(last_fy + 1, cur_fy))
+    if str(last_fy) in company or cur_fy > last_fy + 1:
+        eps_label += f"; the check's margin is FY{(cur_fy - 1) % 100:02d}'s as reported, items included"
     fwd = [latest["sales_pct"]] * 2
     fwd_label, fwd_short = f"no {next_q} revenue guide, {latest['quarter']} revenue as reported", f"{latest['quarter'][:2]} revenue"
     guide_text = (f"{fy_now}: no EPS, revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth); the {latest['quarter']} "
@@ -223,9 +246,12 @@ def build(as_of, facts, raw, spx, engine, out):
     eps = {**eps_hist, cur_fy: eps_now}
     fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last reported year keeps the current year's EPS
     window = [d for d in days if d > minus_years(as_of, 10)]
+    gone = sorted({fy(d) for d in window} & set(excluded))      # an excluded year's own days leave the window
+    window = [d for d in window if fy(d) not in excluded]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
     window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    window_label += "".join(f" ex-FY{y % 100:02d}" for y in gone)
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -257,33 +283,36 @@ def build(as_of, facts, raw, spx, engine, out):
         floor = ENGINE_THRESHOLDS["media_rev"][1]
         discounted, weak = pe_now_pctl <= 30, latest["media_pct"] < floor
         pe_txt = f"{close / eps_now:.1f}x {fy_e_s} ({pe_now_pctl}{'th' if 10 <= pe_now_pctl % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(pe_now_pctl % 10, 'th')} percentile of its {window_label} range)"
-        bits = [f"the stock trades at {pe_txt}"] * discounted + [f"Media Networks revenue growth is {latest['media_pct']:+.1f}% in {latest['quarter']}"] * weak
+        bits = [f"the stock trades at {pe_txt}"] * discounted + [f"{line['media']} revenue growth is {latest['media_pct']:+.1f}% in {latest['quarter']}"] * weak
         own = (f"The {ten_k} says '{rd['trend'].rstrip('.')}', and the {latest['quarter']} release says '{latest['subscribers_quote'].rstrip('.')}'. "
                f"The theme registry dates the market's pricing of streaming to {ev['date']} ({ev['event']}).")
         others = f"The other live themes are outside the business {scopes}"
         sig_name, sig_trigger = "Streaming: net effect on networks", "Pay-TV loses subscribers faster than rates rise"
         key_tail = "By the 10-K, new distribution\\n  channels and falling subscriber levels reach the networks first." if "subscriber levels" in rd["trend"] else \
                    "By the 10-K, new distribution\\n  channels for cable and broadcast programming reach the networks first."
+        subs = "a decline in subscribers" if "a decline in subscribers" in latest["subscribers_quote"] else (re.search(r"(?:a )?(?:decline|decrease) in subscribers|fewer subscribers", latest["subscribers_quote"]) or ["fewer subscribers"])[0]
         factors = [(f"Own streaming, by the {ten_k}: '{rd['own'].rstrip('.')}'", 0.2, 0.10),
-                   (f"Streaming against pay-TV: the {latest['quarter']} release names 'a decline in subscribers'", -0.2, 0.10)]
+                   (f"Streaming against pay-TV: the {latest['quarter']} release names '{subs}'", -0.2, 0.10)]
         if bits:
             stage, kind, risk, evidence = "streaming, re-filed", "DISRUPTION_EXPOSED", 3, [h["sources"][0], latest["source"]]
             theme_line = '    "theme": "STREAMING",\n'
             why = (f"{h['why']}. Re-filed under STREAMING (scoped to '{th['scope']}'): {' and '.join(bits)}. {own} Back to DURABLE when the multiple is above the "
-                   f"30th percentile and Media Networks revenue growth is {floor}% or more. {others}")
+                   f"30th percentile and {line['media']} revenue growth is {floor}% or more. {others}")
             theme_summary = f"streaming is a live disruption theme with a dated re-file: {' and '.join(bits)}"
         else:
             stage = "streaming, watch list"
             why = f"{h['why']}. STREAMING, scoped to '{th['scope']}', is live and names the television networks: it is on the watch list. {others}"
             watch = [{"theme": "STREAMING", "status": "live, company-acknowledged; not discounted",
                       "reason": (f"{own} The stock trades at {pe_txt}, not at a discount to its own history. Re-file under DISRUPTION_EXPOSED (STREAMING) when the multiple falls to "
-                                 f"the 30th percentile or lower, or Media Networks revenue growth falls below {floor}%.")}]
+                                 f"the 30th percentile or lower, or {line['media']} revenue growth falls below {floor}%.")}]
             theme_summary = f"streaming is live and company-acknowledged ({ten_k}), but the multiple does not discount it"
     r_ = latest["raw"]
     chg = "" if latest["eps_q"] == latest["eps_gaap"] else f"; EPS from continuing operations as reported {usd(latest['eps_gaap'])}"
     segments = (f"Segments: {latest['segments_note']}; corporate and unallocated shared expenses ${r_['corp_m']:,.0f}M vs ${r_['corp_prior_m']:,.0f}M; "
                 f"items: {latest['items_note']}{chg}")
     bought = f"'{latest['buyback_quote'].rstrip('.')}'" if latest["buyback_quote"] else latest["buyback_note"]
+
+    paid = f"dividend ${dividend:.2f} a year" if dividend else "no dividend"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
@@ -382,10 +411,10 @@ SHARES_DIL_B    = {num_lit(f"{latest['diluted_shares_m'] / 1000:.4f}", as_of)}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, " + ", ".join(f"{n} {g:+.1f}%" for n, _, g in h["groups"]) + f"; {latest['quarter'].split()[0]} segment operating margin {latest['seg_margin']:.2f}% ({latest['seg_margin_bp']:+.0f}bp)")}
-BALANCE_TEXT    = {R(f"Net debt ${latest['net_debt_m'] / 1000:.2f}B at {latest['net_debt_date']} ({latest.get('net_debt_basis', "the company's net borrowings")}), dividend ${dividend:.2f} a year")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, " + ", ".join(f"{n} {g:+.1f}%" if g is not None else f"{n} (no year-earlier figure on the new segments)" for n, _, g in h["groups"]) + f"; {latest['quarter'].split()[0]} segment operating margin {latest['seg_margin']:.2f}% ({latest['seg_margin_bp']:+.0f}bp)")}
+BALANCE_TEXT    = {R(f"Net debt ${latest['net_debt_m'] / 1000:.2f}B at {latest['net_debt_date']} ({latest.get('net_debt_basis', "the company's net borrowings")}), {paid}")}
 SEGMENT_TEXT    = {R(segments)}
-CAPITAL_RETURN  = {R(f"a dividend of ${dividend:.2f} a year; {bought}")}
+CAPITAL_RETURN  = {R(f"{f'a dividend of ${dividend:.2f} a year' if dividend else 'no dividend'}; {bought}")}
 THEME_FACTORS   = {R(factors)}
 THEME_SIGNAL_NAME    = "{sig_name}"
 THEME_SIGNAL_TRIGGER = "{sig_trigger}"
@@ -394,6 +423,14 @@ KEY_TRIGGER_TAIL     = "{key_tail}"
 CATALYST_3      = {R(f"(3) A {fy_now} guide — none in numbers; the {latest['quarter']} release: '{latest['outlook'].strip('“”').rstrip(',.')}'")}
 CATALYST_4      = {R(f"(4) Investments in parks, resorts and other property — {latest['capex_note']}")}
 '''
+    for k, name in LINES.items():                  # the engine's words for the two lines, where the company reports a successor
+        if line[k] != name:
+            assert engine.count(name) >= 4
+            engine = engine.replace(name, line[k])
+    if line["media"] != LINES["media"]:
+        old_ = "revenue of the two largest segments"
+        assert engine.count(old_) == 1
+        engine = engine.replace(old_, f"{line['media']} and {line['parks']} revenue")
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
