@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $27.36 | General Electric Company, Q3 2013 results | 2.30 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.3% | +2.7pp | -2.6% | ✗ |
 | 2013-12-27 | $27.83 | General Electric Company, Q3 2013 results | 2.30 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.3% | +1.0pp | -4.0% | ✗ |
 | 2013-12-31 | $28.03 | General Electric Company, Q3 2013 results | 2.30 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.2% | +1.4pp | -4.5% | ✗ |
+| 2014-01-10 | $26.96 | General Electric Company, Q3 2013 results | 2.30 | -1.34 | 524.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.2% | +3.6pp | -0.2% | ✗ |
+| 2014-01-17 | $26.58 | General Electric Company, Q4 and full-year 2013 results | 2.15 | -1.05 | 6.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.0% | +7.3pp | +1.6% | ✗ |
+| 2014-01-24 | $24.95 | General Electric Company, Q4 and full-year 2013 results | 2.15 | -0.83 | 3.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.4% | +9.4pp | +8.5% | ✗ |
+| 2014-01-31 | $25.13 | General Electric Company, Q4 and full-year 2013 results | 2.15 | -0.85 | 3.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.0% | +9.8pp | +8.1% | ✗ |
+| 2014-02-07 | $25.19 | General Electric Company, Q4 and full-year 2013 results | 2.15 | -0.87 | 3.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.5% | +11.4pp | +8.2% | ✗ |
+| 2014-02-14 | $25.74 | General Electric Company, Q4 and full-year 2013 results | 2.15 | -0.94 | 4.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.8% | +11.0pp | +6.1% | ✗ |
+| 2014-02-21 | $24.94 | General Electric Company, Q4 and full-year 2013 results | 2.15 | -0.83 | 3.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.7% | +14.0pp | +9.8% | ✗ |
+| 2014-02-28 | $25.47 | General Electric Company, Q4 and full-year 2013 results | 2.15 | -0.91 | 4.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.6% | +13.5pp | +7.8% | ✗ |
+| 2014-03-07 | $26.13 | General Electric Company, Q4 and full-year 2013 results | 2.15 | -1.00 | 5.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.9% | +12.1pp | +5.4% | ✗ |
+| 2014-03-14 | $25.11 | General Electric Company, Q4 and full-year 2013 results | 2.15 | -0.87 | 3.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.8% | +13.8pp | +10.1% | ✗ |
+| 2014-03-21 | $25.40 | General Electric Company, Q4 and full-year 2013 results | 2.15 | -0.90 | 4.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.6% | +15.2pp | +9.2% | ✗ |
+| 2014-03-28 | $25.88 | General Electric Company, Q4 and full-year 2013 results | 2.15 | -0.97 | 4.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.7% | +14.7pp | +7.6% | ✗ |
+| 2014-04-04 | $26.02 | General Electric Company, Q4 and full-year 2013 results | 2.15 | -0.99 | 5.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.0% | +11.9pp | +7.5% | ✗ |
+| 2014-04-11 | $25.43 | General Electric Company, Q4 and full-year 2013 results | 2.15 | -0.95 | 5.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | +11.0pp | +10.4% | ✗ |
+| 2014-04-17 | $26.56 | General Electric Company, Q1 2014 results | 2.00 | -1.42 | 46.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.7% | +7.8pp | +5.9% | ✗ |
+| 2014-04-25 | $26.60 | General Electric Company, Q1 2014 results | 2.00 | -1.43 | 51.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.2% | +5.8pp | +6.1% | ✗ |
+| 2014-05-02 | $26.68 | General Electric Company, Q1 2014 results | 2.00 | -1.43 | 64.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.6% | +7.6pp | +6.1% | ✗ |
+| 2014-05-09 | $26.42 | General Electric Company, Q1 2014 results | 2.00 | -1.40 | 35.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.9% | +6.0pp | +7.3% | ✗ |
+| 2014-05-16 | $26.67 | General Electric Company, Q1 2014 results | 2.00 | -1.43 | 62.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.2% | +4.8pp | +6.5% | ✗ |
+| 2014-05-23 | $26.51 | General Electric Company, Q1 2014 results | 2.00 | -1.42 | 41.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.1% | +6.0pp | +7.3% | ✗ |
+| 2014-05-30 | $26.79 | General Electric Company, Q1 2014 results | 2.00 | -1.44 | 99.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.2% | +5.8pp | +6.4% | ✗ |
+| 2014-06-06 | $27.18 | General Electric Company, Q1 2014 results | 2.00 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.5% | +5.1pp | +5.0% | ✗ |
+| 2014-06-13 | $27.04 | General Electric Company, Q1 2014 results | 2.00 | -1.48 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.0% | +5.4pp | +5.8% | ✗ |
+| 2014-06-20 | $26.97 | General Electric Company, Q1 2014 results | 2.00 | -1.47 | 699.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.1% | +10.7pp | +6.3% | ✗ |
+| 2014-06-27 | $26.43 | General Electric Company, Q1 2014 results | 2.00 | -1.40 | 35.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.9% | +11.6pp | +8.7% | ✗ |
+| 2014-07-03 | $26.86 | General Electric Company, Q1 2014 results | 2.00 | -1.46 | 149.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.1% | +13.9pp | +7.2% | ✗ |
+| 2014-07-11 | $26.55 | General Electric Company, Q1 2014 results | 2.00 | -1.42 | 45.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.2% | +15.4pp | +8.9% | ✗ |
+| 2014-07-18 | $26.46 | General Electric Company, Q2 2014 results | 2.00 | -1.23 | 8.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.3% | +17.6pp | +9.7% | ✗ |
+| 2014-07-25 | $25.79 | General Electric Company, Q2 2014 results | 2.00 | -1.14 | 6.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.8% | +16.0pp | +13.0% | ✗ |
+| 2014-08-01 | $25.35 | General Electric Company, Q2 2014 results | 2.00 | -1.08 | 5.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.1% | +13.0pp | +15.4% | ✗ |
+| 2014-08-08 | $25.66 | General Electric Company, Q2 2014 results | 2.00 | -1.12 | 5.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.0% | +11.8pp | +14.4% | ✗ |
+| 2014-08-15 | $25.64 | General Electric Company, Q2 2014 results | 2.00 | -1.16 | 5.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.0% | +12.7pp | +14.9% | ✗ |
+| 2014-08-22 | $26.15 | General Electric Company, Q2 2014 results | 2.00 | -1.23 | 7.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.8% | +12.8pp | +13.1% | ✗ |
+| 2014-08-29 | $25.98 | General Electric Company, Q2 2014 results | 2.00 | -1.20 | 6.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.8% | +14.8pp | +14.3% | ✗ |
+| 2014-09-05 | $26.10 | General Electric Company, Q2 2014 results | 2.00 | -1.23 | 6.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | +14.1pp | +14.3% | ✗ |
+| 2014-09-12 | $25.87 | General Electric Company, Q2 2014 results | 2.00 | -1.19 | 6.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.9% | +12.1pp | +15.7% | ✗ |
+| 2014-09-19 | $26.29 | General Electric Company, Q2 2014 results | 2.00 | -1.26 | 7.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.9% | +8.3pp | +14.2% | ✗ |
+| 2014-09-26 | $25.63 | General Electric Company, Q2 2014 results | 2.00 | -1.16 | 5.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.4% | +9.9pp | +17.5% | ✗ |
+| 2014-10-03 | $25.40 | General Electric Company, Q2 2014 results | 2.00 | -1.12 | 5.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.9% | +9.8pp | +18.9% | ✗ |
+| 2014-10-10 | $24.27 | General Electric Company, Q2 2014 results | 2.00 | -0.97 | 3.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.5% | +8.6pp | +24.6% | ✗ |
+| 2014-10-17 | $24.82 | General Electric Company, Q3 2014 results | 2.15 | -1.01 | 5.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.7% | +6.4pp | +21.9% | ✗ |
+| 2014-10-24 | $25.64 | General Electric Company, Q3 2014 results | 2.15 | -1.12 | 8.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.0% | +6.2pp | +18.0% | ✗ |
+| 2014-10-31 | $25.81 | General Electric Company, Q3 2014 results | 2.15 | -1.15 | 9.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.3% | +10.7pp | +17.2% | ✗ |
+| 2014-11-07 | $26.41 | General Electric Company, Q3 2014 results | 2.15 | -1.24 | 12.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.9% | +8.9pp | +14.5% | ✗ |
+| 2014-11-14 | $26.46 | General Electric Company, Q3 2014 results | 2.15 | -1.25 | 13.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.3% | +12.0pp | +14.2% | ✗ |
+| 2014-11-21 | $26.99 | General Electric Company, Q3 2014 results | 2.15 | -1.33 | 20.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.2% | +10.5pp | +12.0% | ✗ |
+| 2014-11-28 | $26.49 | General Electric Company, Q3 2014 results | 2.15 | -1.26 | 13.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.9% | +14.4pp | +14.2% | ✗ |
+| 2014-12-05 | $26.01 | General Electric Company, Q3 2014 results | 2.15 | -1.18 | 10.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.7% | +16.3pp | +16.4% | ✗ |
+| 2014-12-12 | $24.89 | General Electric Company, Q3 2014 results | 2.15 | -1.02 | 6.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.4% | +18.5pp | +21.7% | ✗ |
+| 2014-12-19 | $25.62 | General Electric Company, Q3 2014 results | 2.15 | -1.12 | 8.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.9% | +17.4pp | +18.3% | ✗ |
+| 2014-12-26 | $25.78 | General Electric Company, Q3 2014 results | 2.15 | -1.15 | 8.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.8% | +18.4pp | +17.7% | ✗ |
+| 2015-01-02 | $25.06 | General Electric Company, Q3 2014 results | 2.15 | -1.04 | 6.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.5% | +20.4pp | +21.1% | ✗ |
+| 2015-01-09 | $24.03 | General Electric Company, Q3 2014 results | 2.15 | -0.89 | 4.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.6% | +23.5pp | +26.4% | ✗ |
+| 2015-01-16 | $23.59 | General Electric Company, Q3 2014 results | 2.15 | -0.82 | 3.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.8% | +23.8pp | +29.0% | ✗ |
+| 2015-01-23 | $24.48 | General Electric Company, Q4 and full-year 2014 results | 2.30 | -0.64 | 3.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.1% | +14.5pp | +24.5% | ✗ |
+| 2015-01-30 | $23.89 | General Electric Company, Q4 and full-year 2014 results | 2.30 | -0.51 | 2.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.2% | +14.7pp | +27.7% | ✗ |
+| 2015-02-06 | $24.52 | General Electric Company, Q4 and full-year 2014 results | 2.30 | -0.64 | 3.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.5% | +12.9pp | +24.5% | ✗ |
+| 2015-02-13 | $25.15 | General Electric Company, Q4 and full-year 2014 results | 2.30 | -0.75 | 3.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.8% | +11.7pp | +21.5% | ✗ |
+| 2015-02-20 | $25.21 | General Electric Company, Q4 and full-year 2014 results | 2.30 | -0.76 | 4.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | +11.5pp | +21.3% | ✗ |
+| 2015-02-27 | $25.99 | General Electric Company, Q4 and full-year 2014 results | 2.30 | -0.94 | 4.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.4% | +5.6pp | +17.7% | ✗ |
+| 2015-03-06 | $25.42 | General Electric Company, Q4 and full-year 2014 results | 2.30 | -0.84 | 4.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.3% | +6.6pp | +20.4% | ✗ |
+| 2015-03-13 | $25.04 | General Electric Company, Q4 and full-year 2014 results | 2.30 | -0.78 | 3.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.7% | +6.9pp | +22.2% | ✗ |
+| 2015-03-20 | $25.40 | General Electric Company, Q4 and full-year 2014 results | 2.30 | -0.84 | 4.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.4% | +7.7pp | +20.4% | ✗ |
+| 2015-03-27 | $24.86 | General Electric Company, Q4 and full-year 2014 results | 2.30 | -0.73 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.9% | +8.1pp | +22.9% | ✗ |
+| 2015-04-02 | $24.94 | General Electric Company, Q4 and full-year 2014 results | 2.30 | -0.80 | 3.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | +8.5pp | +22.4% | ✗ |
+| 2015-04-10 | $28.51 | General Electric Company, Q4 and full-year 2014 results | 2.30 | -1.37 | 45.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.8% | -4.5pp | +7.0% | ✓ |
+| 2015-04-17 | $27.25 | General Electric Company, Q1 2015 results | 1.35 | -2.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.6% | -1.5pp | +11.8% | ✓ |
+| 2015-04-24 | $26.80 | General Electric Company, Q1 2015 results | 1.35 | -2.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.2% | +1.0pp | +13.6% | ✗ |
+| 2015-05-01 | $27.31 | General Electric Company, Q1 2015 results | 1.35 | -2.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.8% | -4.7pp | +11.4% | ✓ |
+| 2015-05-08 | $27.36 | General Electric Company, Q1 2015 results | 1.35 | -2.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.0% | -4.4pp | +11.1% | ✓ |
+| 2015-05-15 | $27.27 | General Electric Company, Q1 2015 results | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.2% | -7.1pp | +11.4% | ✓ |
+| 2015-05-22 | $27.68 | General Electric Company, Q1 2015 results | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.5% | -8.1pp | +9.6% | ✓ |
+| 2015-05-29 | $27.27 | General Electric Company, Q1 2015 results | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.5% | -11.2pp | +11.1% | ✓ |
+| 2015-06-05 | $27.29 | General Electric Company, Q1 2015 results | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.3% | -11.2pp | +10.8% | ✓ |
+| 2015-06-12 | $27.39 | General Electric Company, Q1 2015 results | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.4% | -7.6pp | +10.3% | ✓ |
+| 2015-06-19 | $27.24 | General Electric Company, Q1 2015 results | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.6% | -7.7pp | +10.8% | ✓ |
+| 2015-06-26 | $27.09 | General Electric Company, Q1 2015 results | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.8% | -11.4pp | +11.2% | ✓ |
+| 2015-07-02 | $26.78 | General Electric Company, Q1 2015 results | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.8% | -13.1pp | +12.2% | ✓ |
+| 2015-07-10 | $26.27 | General Electric Company, Q1 2015 results | 1.35 | -2.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.2% | -14.9pp | +14.1% | ✓ |
+| 2015-07-17 | $27.24 | General Electric Company, Q2 2015 results | 2.15 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.3% | -14.5pp | +9.6% | ✓ |
+| 2015-07-24 | $25.75 | General Electric Company, Q2 2015 results | 2.15 | -1.45 | 15.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.0% | -17.0pp | +15.4% | ✓ |
+| 2015-07-31 | $26.10 | General Electric Company, Q2 2015 results | 2.15 | -1.54 | 22.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.0% | -16.6pp | +13.5% | ✓ |
+| 2015-08-07 | $25.79 | General Electric Company, Q2 2015 results | 2.15 | -1.46 | 16.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.6% | -16.9pp | +14.4% | ✓ |
+| 2015-08-14 | $26.08 | General Electric Company, Q2 2015 results | 2.15 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.4% | -17.6pp | +12.7% | ✓ |
+| 2015-08-21 | $24.59 | General Electric Company, Q2 2015 results | 2.15 | -1.51 | 13.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.2% | -20.1pp | +19.0% | ✓ |
+| 2015-08-28 | $25.16 | General Electric Company, Q2 2015 results | 2.15 | -1.57 | 24.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.7% | -22.6pp | +15.7% | ✓ |
+| 2015-09-04 | $24.00 | General Electric Company, Q2 2015 results | 2.15 | -1.39 | 9.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.5% | -20.8pp | +20.9% | ✓ |
+| 2015-09-11 | $24.95 | General Electric Company, Q2 2015 results | 2.15 | -1.57 | 19.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.6% | -28.7pp | +15.8% | ✓ |
+| 2015-09-18 | $24.80 | General Electric Company, Q2 2015 results | 2.15 | -1.56 | 16.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.2% | -26.3pp | +16.0% | ✓ |
+| 2015-09-25 | $24.92 | General Electric Company, Q2 2015 results | 2.15 | -1.57 | 18.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.3% | -25.5pp | +15.0% | ✓ |
+| 2015-10-02 | $25.47 | General Electric Company, Q2 2015 results | 2.15 | -1.59 | 38.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.8% | -30.3pp | +12.1% | ✓ |
+| 2015-10-09 | $28.07 | General Electric Company, Q2 2015 results | 2.15 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.8% | -40.5pp | +1.4% | ✓ |
+| 2015-10-16 | $28.98 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.9% | -43.0pp | -2.2% | ✓ |
+| 2015-10-23 | $29.51 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.0% | -45.8pp | -4.3% | ✓ |
+| 2015-10-30 | $28.92 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.9% | -50.8pp | -2.9% | ✓ |
+| 2015-11-06 | $29.92 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -26.4% | -54.1pp | -6.7% | ✓ |
+| 2015-11-13 | $30.28 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -31.0% | -63.1pp | -8.5% | ✓ |
+| 2015-11-20 | $30.66 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -35.2% | -63.0pp | -10.4% | ✓ |
+| 2015-11-27 | $30.36 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -34.1% | -62.7pp | -10.2% | ✓ |
+| 2015-12-04 | $30.49 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -35.0% | -65.4pp | -11.4% | ✓ |
+| 2015-12-11 | $30.26 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -35.5% | -71.9pp | -11.7% | ✓ |
+| 2015-12-18 | $30.28 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -35.9% | -74.7pp | -12.6% | ✓ |
+| 2015-12-24 | $30.83 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -37.9% | -72.5pp | -15.0% | ✓ |
+| 2015-12-31 | $31.15 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -38.3% | -73.8pp | -16.6% | ✓ |
+| 2016-01-08 | $28.45 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -29.5% | -77.1pp | -9.6% | ✓ |
+| 2016-01-15 | $28.49 | General Electric Company, Q3 2015 results | 2.30 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.9% | -80.9pp | -10.5% | ✓ |
+| 2016-01-22 | $28.24 | General Electric Company, Q4 and full-year 2015 results | 1.70 | -2.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -36.5% | -89.8pp | -10.6% | ✓ |
+| 2016-01-29 | $29.10 | General Electric Company, Q4 and full-year 2015 results | 1.70 | -2.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -38.0% | -89.7pp | -14.2% | ✓ |
+| 2016-02-05 | $28.54 | General Electric Company, Q4 and full-year 2015 results | 1.70 | -2.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -41.6% | -87.0pp | -13.5% | ✓ |
+| 2016-02-12 | $28.26 | General Electric Company, Q4 and full-year 2015 results | 1.70 | -2.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -41.3% | -88.5pp | -13.6% | ✓ |
+| 2016-02-19 | $29.02 | General Electric Company, Q4 and full-year 2015 results | 1.70 | -2.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -42.0% | -89.1pp | -16.8% | ✓ |
+| 2016-02-26 | $29.40 | General Electric Company, Q4 and full-year 2015 results | 1.70 | -2.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -44.5% | -91.8pp | -18.9% | ✓ |
+| 2016-03-04 | $30.46 | General Electric Company, Q4 and full-year 2015 results | 1.70 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -48.2% | -87.1pp | -22.6% | ✓ |
+| 2016-03-11 | $30.34 | General Electric Company, Q4 and full-year 2015 results | 1.70 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -45.3% | -87.4pp | -23.3% | ✓ |
+| 2016-03-18 | $30.92 | General Electric Company, Q4 and full-year 2015 results | 1.70 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -48.4% | -87.1pp | -25.7% | ✓ |
+| 2016-03-24 | $31.11 | General Electric Company, Q4 and full-year 2015 results | 1.70 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.7% | -84.3pp | -27.2% | ✓ |
+| 2016-04-01 | $31.93 | General Electric Company, Q4 and full-year 2015 results | 1.70 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.6% | -84.3pp | -30.0% | ✓ |
+| 2016-04-08 | $30.79 | General Electric Company, Q4 and full-year 2015 results | 1.70 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.2% | -83.8pp | -28.5% | ✓ |
+| 2016-04-15 | $31.03 | General Electric Company, Q4 and full-year 2015 results | 1.70 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -51.2% | -83.3pp | -30.0% | ✓ |
+| 2016-04-22 | $30.76 | General Electric Company, Q1 2016 results | 2.15 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -47.3% | -79.4pp | -30.4% | ✓ |
+| 2016-04-29 | $30.75 | General Electric Company, Q1 2016 results | 2.15 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -47.8% | -81.6pp | -31.4% | ✓ |
+| 2016-05-06 | $30.12 | General Electric Company, Q1 2016 results | 2.15 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -47.7% | -81.6pp | -30.9% | ✓ |
+| 2016-05-13 | $29.64 | General Electric Company, Q1 2016 results | 2.15 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -45.1% | -83.0pp | -30.8% | ✓ |
+| 2016-05-20 | $29.56 | General Electric Company, Q1 2016 results | 2.15 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -43.7% | -80.4pp | -31.5% | ✓ |
+| 2016-05-27 | $30.12 | General Electric Company, Q1 2016 results | 2.15 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -45.9% | -79.8pp | -33.6% | ✓ |
+| 2016-06-03 | $29.94 | General Electric Company, Q1 2016 results | 2.15 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -47.4% | -81.9pp | -33.9% | ✓ |
+| 2016-06-10 | $30.04 | General Electric Company, Q1 2016 results | 2.15 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -48.1% | -85.0pp | -35.1% | ✓ |
+| 2016-06-17 | $30.60 | General Electric Company, Q1 2016 results | 2.15 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -51.5% | -90.3pp | -37.2% | ✓ |
+| 2016-06-24 | $29.82 | General Electric Company, Q1 2016 results | 2.15 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -51.0% | -90.9pp | -36.6% | ✓ |
+| 2016-07-01 | $31.49 | General Electric Company, Q1 2016 results | 2.15 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -51.9% | -85.6pp | -40.8% | ✓ |
+| 2016-07-08 | $32.20 | General Electric Company, Q1 2016 results | 2.15 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.2% | -86.2pp | -42.8% | ✓ |
+| 2016-07-15 | $32.88 | General Electric Company, Q1 2016 results | 2.15 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -53.0% | -87.0pp | -44.7% | ✓ |
+| 2016-07-22 | $32.06 | General Electric Company, Q2 2016 results | 2.30 | -1.63 | 14.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -54.2% | -87.4pp | -44.1% | ✓ |
+| 2016-07-29 | $31.14 | General Electric Company, Q2 2016 results | 2.30 | -1.63 | 9.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -53.1% | -87.1pp | -43.3% | ✓ |
+| 2016-08-05 | $31.28 | General Electric Company, Q2 2016 results | 2.30 | -1.63 | 10.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -53.0% | -87.4pp | -44.3% | ✓ |
+| 2016-08-12 | $31.24 | General Electric Company, Q2 2016 results | 2.30 | -1.63 | 9.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -54.2% | -88.2pp | -45.0% | ✓ |
+| 2016-08-19 | $31.25 | General Electric Company, Q2 2016 results | 2.30 | -1.63 | 9.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -55.7% | -90.5pp | -45.8% | ✓ |
+| 2016-08-26 | $31.23 | General Electric Company, Q2 2016 results | 2.30 | -1.63 | 9.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -55.0% | -91.7pp | -46.6% | ✓ |
+| 2016-09-02 | $31.29 | General Electric Company, Q2 2016 results | 2.30 | -1.63 | 10.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -53.7% | -91.0pp | -47.4% | ✓ |
+| 2016-09-09 | $30.11 | General Electric Company, Q2 2016 results | 2.30 | -1.63 | 6.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -53.7% | -93.0pp | -46.0% | ✓ |
+| 2016-09-16 | $29.68 | General Electric Company, Q2 2016 results | 2.30 | -1.63 | 5.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.4% | -92.7pp | -46.0% | ✓ |
+| 2016-09-23 | $29.89 | General Electric Company, Q2 2016 results | 2.30 | -1.63 | 6.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -54.5% | -94.2pp | -47.2% | ✓ |
+| 2016-09-30 | $29.62 | General Electric Company, Q2 2016 results | 2.30 | -1.63 | 5.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -57.0% | -96.0pp | -47.6% | ✓ |
+| 2016-10-07 | $29.08 | General Electric Company, Q2 2016 results | 2.30 | -1.63 | 5.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -49.7% | -88.1pp | -47.4% | ✓ |
+| 2016-10-14 | $28.89 | General Electric Company, Q2 2016 results | 2.30 | -1.44 | 4.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.4% | -86.4pp | -47.8% | ✓ |
+| 2016-10-21 | $28.98 | General Electric Company, Q3 2016 results | 2.00 | -1.82 | 1249.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -51.7% | -85.4pp | -48.7% | ✓ |
+| 2016-10-28 | $29.22 | General Electric Company, Q3 2016 results | 2.00 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.4% | -85.8pp | -49.7% | ✓ |
+| 2016-11-04 | $28.44 | General Electric Company, Q3 2016 results | 2.00 | -1.82 | 43.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -62.3% | -97.3pp | -49.1% | ✓ |
+| 2016-11-11 | $30.71 | General Electric Company, Q3 2016 results | 2.00 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -67.4% | -100.2pp | -53.6% | ✓ |
+| 2016-11-18 | $30.67 | General Electric Company, Q3 2016 results | 2.00 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -69.2% | -98.9pp | -54.2% | ✓ |
+| 2016-11-25 | $31.44 | General Electric Company, Q3 2016 results | 2.00 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -71.3% | -94.6pp | -55.8% | ✓ |
+| 2016-12-02 | $31.34 | General Electric Company, Q3 2016 results | 2.00 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -71.5% | -101.4pp | -56.3% | ✓ |
+| 2016-12-09 | $31.78 | General Electric Company, Q3 2016 results | 2.00 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -73.4% | -94.1pp | -57.5% | ✓ |
+| 2016-12-16 | $31.75 | General Electric Company, Q3 2016 results | 2.00 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -73.1% | -92.6pp | -58.2% | ✓ |
+| 2016-12-23 | $31.88 | General Electric Company, Q3 2016 results | 2.00 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -73.8% | -84.8pp | -59.0% | ✓ |
+| 2016-12-30 | $31.60 | General Electric Company, Q3 2016 results | 2.00 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -72.4% | -87.7pp | -59.1% | ✓ |
+| 2017-01-06 | $31.61 | General Electric Company, Q3 2016 results | 2.00 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -70.1% | -85.6pp | -59.6% | ✓ |
+| 2017-01-13 | $31.36 | General Electric Company, Q3 2016 results | 2.00 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -67.6% | -86.1pp | -60.0% | ✓ |
+| 2017-01-20 | $30.53 | General Electric Company, Q4 and full-year 2016 results | 2.60 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -66.4% | -88.2pp | -59.3% | ✓ |
+| 2017-01-27 | $30.01 | General Electric Company, Q4 and full-year 2016 results | 2.60 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -65.4% | -85.8pp | -59.1% | ✓ |
+| 2017-02-03 | $29.70 | General Electric Company, Q4 and full-year 2016 results | 2.60 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -61.6% | -83.7pp | -59.1% | ✓ |
+| 2017-02-10 | $29.72 | General Electric Company, Q4 and full-year 2016 results | 2.60 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -62.9% | -84.0pp | -59.5% | ✓ |
+| 2017-02-17 | $30.37 | General Electric Company, Q4 and full-year 2016 results | 2.60 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -62.8% | -85.0pp | -60.6% | ✓ |
+| 2017-02-24 | $30.19 | General Electric Company, Q4 and full-year 2016 results | 2.60 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -63.1% | -85.2pp | -60.6% | ✓ |
+| 2017-03-03 | $30.12 | General Electric Company, Q4 and full-year 2016 results | 2.60 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -61.3% | -83.1pp | -60.8% | ✓ |
+| 2017-03-10 | $30.28 | General Electric Company, Q4 and full-year 2016 results | 2.60 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -63.9% | -83.5pp | -61.3% | ✓ |
+| 2017-03-17 | $29.88 | General Electric Company, Q4 and full-year 2016 results | 2.60 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -62.1% | -85.0pp | -61.0% | ✓ |
+| 2017-03-24 | $29.72 | General Electric Company, Q4 and full-year 2016 results | 2.60 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -61.8% | -85.5pp | -61.0% | ✓ |
+| 2017-03-31 | $29.80 | General Electric Company, Q4 and full-year 2016 results | 2.60 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -61.8% | -86.0pp | -61.3% | ✓ |
+| 2017-04-07 | $29.99 | General Electric Company, Q4 and full-year 2016 results | 2.60 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -62.0% | -89.0pp | -61.7% | ✓ |
+| 2017-04-13 | $29.56 | General Electric Company, Q4 and full-year 2016 results | 2.60 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -65.0% | -94.2pp | -61.4% | ✓ |
+| 2017-04-21 | $29.55 | General Electric Company, Q1 2017 results | 2.60 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -63.8% | -91.7pp | -61.7% | ✓ |
+| 2017-04-28 | $28.99 | General Electric Company, Q1 2017 results | 2.60 | -1.31 | 2499.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -62.3% | -89.8pp | -61.3% | ✓ |
+| 2017-05-05 | $29.22 | General Electric Company, Q1 2017 results | 2.60 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -59.3% | -86.2pp | -61.8% | ✓ |
+| 2017-05-12 | $28.27 | General Electric Company, Q1 2017 results | 2.60 | -1.29 | 33.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -59.3% | -84.0pp | -60.8% | ✓ |
+| 2017-05-19 | $28.05 | General Electric Company, Q1 2017 results | 2.60 | -1.28 | 25.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -59.4% | -83.6pp | -60.8% | ✓ |
+| 2017-05-26 | $27.45 | General Electric Company, Q1 2017 results | 2.60 | -1.17 | 15.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -60.6% | -81.8pp | -60.3% | ✓ |
+| 2017-06-02 | $27.88 | General Electric Company, Q1 2017 results | 2.60 | -1.18 | 21.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -61.3% | -78.1pp | -61.1% | ✓ |
+| 2017-06-09 | $27.94 | General Electric Company, Q1 2017 results | 2.60 | -1.18 | 22.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -59.3% | -81.7pp | -61.5% | ✓ |
+| 2017-06-16 | $29.00 | General Electric Company, Q1 2017 results | 2.60 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -60.8% | -83.6pp | -63.1% | ✓ |
+| 2017-06-23 | $27.57 | General Electric Company, Q1 2017 results | 2.60 | -1.17 | 16.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -57.8% | -83.0pp | -61.3% | ✓ |
+| 2017-06-30 | $27.01 | General Electric Company, Q1 2017 results | 2.60 | -1.15 | 11.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.8% | -82.2pp | -60.8% | ✓ |
+| 2017-07-07 | $26.15 | General Electric Company, Q1 2017 results | 2.60 | -1.13 | 7.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -55.4% | -82.9pp | -59.6% | ✓ |
+| 2017-07-14 | $26.78 | General Electric Company, Q1 2017 results | 2.60 | -1.14 | 10.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.9% | -83.6pp | -60.8% | ✓ |
+| 2017-07-21 | $25.91 | General Electric Company, Q2 2017 results | 2.00 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.8% | -81.4pp | -59.7% | ✓ |
+| 2017-07-28 | $25.53 | General Electric Company, Q2 2017 results | 2.00 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -54.2% | -80.8pp | -59.3% | ✓ |
+| 2017-08-04 | $25.78 | General Electric Company, Q2 2017 results | 2.00 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.7% | -79.2pp | -59.9% | ✓ |
+| 2017-08-11 | $25.20 | General Electric Company, Q2 2017 results | 2.00 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -59.3% | -83.0pp | -59.2% | ✓ |
+| 2017-08-18 | $24.55 | General Electric Company, Q2 2017 results | 2.00 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -59.7% | -83.0pp | -58.4% | ✓ |
+| 2017-08-25 | $24.49 | General Electric Company, Q2 2017 results | 2.00 | -1.64 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -63.1% | -83.8pp | -58.6% | ✓ |
+| 2017-09-01 | $25.14 | General Electric Company, Q2 2017 results | 2.00 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -62.9% | -85.1pp | -60.0% | ✓ |
+| 2017-09-08 | $23.82 | General Electric Company, Q2 2017 results | 2.00 | -1.53 | 110.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -58.8% | -83.9pp | -58.1% | ✓ |
+| 2017-09-15 | $23.93 | General Electric Company, Q2 2017 results | 2.00 | -1.54 | 284.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -57.2% | -81.7pp | -58.5% | ✓ |
+| 2017-09-22 | $24.87 | General Electric Company, Q2 2017 results | 2.00 | -1.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -58.7% | -82.5pp | -60.3% | ✓ |
+| 2017-09-29 | $24.18 | General Electric Company, Q2 2017 results | 2.00 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -59.0% | -80.7pp | -59.3% | ✓ |
+| 2017-10-06 | $24.39 | General Electric Company, Q2 2017 results | 2.00 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -61.3% | -81.2pp | -60.0% | ✓ |
+| 2017-10-13 | $22.98 | General Electric Company, Q2 2017 results | 2.00 | -1.41 | 18.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -57.9% | -78.2pp | -57.9% | ✓ |
+| 2017-10-20 | $23.83 | General Electric Company, Q3 2017 results | 2.05 | +0.04 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -58.7% | -78.7pp | -59.6% | ✗ |
+| 2017-10-27 | $20.79 | General Electric Company, Q3 2017 results | 2.05 | +0.44 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -52.5% | -73.6pp | -54.0% | ✗ |
+| 2017-11-03 | $20.14 | General Electric Company, Q3 2017 results | 2.05 | +0.49 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -43.8% | -66.3pp | -52.5% | ✗ |
+| 2017-11-10 | $20.49 | General Electric Company, Q3 2017 results | 2.05 | +0.46 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -39.0% | -62.8pp | -53.1% | ✗ |
+| 2017-11-17 | $18.21 | General Electric Company, Q3 2017 results | 2.05 | +0.62 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -31.3% | -56.3pp | -46.8% | ✗ |
+| 2017-11-24 | $18.19 | General Electric Company, Q3 2017 results | 2.05 | +0.62 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -31.1% | -54.6pp | -46.3% | ✗ |
+| 2017-12-01 | $17.88 | General Electric Company, Q3 2017 results | 2.05 | +0.85 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -31.5% | -54.4pp | -45.0% | ✗ |
+| 2017-12-08 | $17.71 | General Electric Company, Q3 2017 results | 2.05 | +0.86 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -31.9% | -54.4pp | -44.1% | ✗ |
+| 2017-12-15 | $17.82 | General Electric Company, Q3 2017 results | 2.05 | +0.85 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -30.9% | -53.4pp | -43.9% | ✗ |
+| 2017-12-22 | $17.50 | General Electric Company, Q3 2017 results | 2.05 | +0.87 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -31.4% | -55.3pp | -42.4% | ✗ |
+| 2017-12-29 | $17.45 | General Electric Company, Q3 2017 results | 2.05 | +0.87 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -31.0% | -56.0pp | -41.8% | ✗ |

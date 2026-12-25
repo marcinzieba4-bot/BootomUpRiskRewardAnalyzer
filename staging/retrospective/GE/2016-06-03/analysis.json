@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GE",
+ "company": "General Electric Company",
+ "as_of": "2016-06-03",
+ "price_date": "2016-06-03",
+ "price": 29.94,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); industrial and financial services signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a global digital industrial company, transforming industry with software-defined machines and solutions that are connected, responsive and predictive.' 'They are also affected by local economic environments, including inflation, recession, currency volatility, currency controls and actual or anticipated default on sovereign debt.' (FY2015 10-K). The FY2015 10-K calls the airline industry, a customer, 'highly cyclical' but not the business itself, so DURABLE (the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for a diversified industrial and financial company on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2015 10-K uses the word cloud for GE's own offerings only; ECOMMERCE to physical retail, malls, grocery and distribution: the FY2015 10-K does not use the word e-commerce; STREAMING to linear television networks and pay-TV bundles: the FY2015 10-K does not use the word streaming, and GE sold its last interest in NBCUniversal in 2013; ENERGY_TRANSITION to oil, gas and coal reserves and refining: GE's oil and gas segment sells equipment and services to oil and gas producers, and the FY2015 10-K names 'emerging low carbon technologies' among GE's own offerings), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a global digital industrial company, transforming industry with software-defined machines and solutions that are connected, responsive and predictive.' 'They are also affected by local economic environments, including inflation, recession, currency volatility, currency controls and actual or anticipated default on sovereign debt.' (FY2015 10-K). The FY2015 10-K calls the airline industry, a customer, 'highly cyclical' but not the business itself, so DURABLE (the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for a diversified industrial and financial company on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2015 10-K uses the word cloud for GE's own offerings only; ECOMMERCE to physical retail, malls, grocery and distribution: the FY2015 10-K does not use the word e-commerce; STREAMING to linear television networks and pay-TV bundles: the FY2015 10-K does not use the word streaming, and GE sold its last interest in NBCUniversal in 2013; ENERGY_TRANSITION to oil, gas and coal reserves and refining: GE's oil and gas segment sells equipment and services to oil and gas producers, and the FY2015 10-K names 'emerging low carbon technologies' among GE's own offerings), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +77% to EPP floor; model-vs-market gap -1.65; conservative 2yr -25%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 16.92,
+  "epp_gap_pct": 77.0,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.15,
+  "sca": 0.1,
+  "adj_composite": 2.15,
+  "market_composite": 3.8,
+  "adj_gap": -1.65,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -25.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.31,
+    "pe": 13.2,
+    "price": 4,
+    "desc": "EPS -42.9%/yr (worst year FY06-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.07,
+    "pe": 20.1,
+    "price": 22,
+    "desc": "EPS +6.5%/yr (Q1 revenues YoY + margin + buyback); P/E at its 10-yr ex-FY15 median"
+   },
+   "BULL": {
+    "eps": 1.07,
+    "pe": 27.3,
+    "price": 29,
+    "desc": "EPS +6.5%/yr (FY06-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.08,
+    "pe": 31.5,
+    "price": 34,
+    "desc": "EPS +7.1%/yr (best 2-yr run FY06-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 77.0,
+   "adj_gap": -1.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 6.14,
+   "epp_gap_pct": 77.0,
+   "adj_gap": -1.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 77.0,
+   "adj_gap": -1.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 432.33,
+   "epp_gap_pct": 77.0,
+   "adj_gap": -1.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 77.0,
+   "adj_gap": -1.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 77.0,
+   "adj_gap": -1.35,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 51.7,
+   "adj_gap": -1.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 77.0,
+   "adj_gap": -1.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "GE (retrospective, 2016-06-03) ✕ AVOID — Ratio B infx (86.6% downside to Bear $4 / +-3.1% upside to Bull $29) | Adj composite 2.15 vs market 3.80: gap -1.65 [OVERVALUED] | +77% against the EPP floor $17 (18x FY16E $0.94) | Conservative 2-yr case: -25.1% total (-12.5%/yr) | At 31.9x FY16E the 15% hurdle price $40 sits above the BULL case; industrial sales +6.6% and GE Capital revenues +0.7% in Q1 2016, forward revenues +6.1% (Q1 2016 revenue growth (no FY16 guide)); no theme in the registry is live for a diversified industrial and financial company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "GE70",
+   "published": "2016-02-29",
+   "filed": "accepted 2016-02-26 16:06 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2015 Form 10-K (accession 0000040545-16-000145)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000145/ge10k2015.htm",
+   "supports": "the FY2015 history vintage: 2011-2015; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE65",
+   "published": "2015-08-10",
+   "filed": "accepted 2015-08-07 16:06 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2014 report with Real Estate and most of commercial lending as discontinued operations (8-K exhibit 99) (accession 0000040545-15-000094)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000094/ge8kaug2015.htm",
+   "supports": "the FY2014 history vintage as restated on August 7, 2015: 2010-2014"
+  },
+  {
+   "id": "GE55",
+   "published": "2014-02-28",
+   "filed": "accepted 2014-02-27 16:55 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2013 Form 10-K (accession 0000040554-14-000023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004055414000023/geform10k2013.htm",
+   "supports": "the FY2013 history vintage: 2009-2013; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE50",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-26 17:17 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2012 Form 10-K (accession 0000040545-13-000036)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054513000036/geform10k2012.htm",
+   "supports": "the FY2012 history vintage: 2008-2012; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE43",
+   "published": "2012-02-27",
+   "filed": "accepted 2012-02-24 16:29 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2011 Form 10-K (accession 0000040545-12-000016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054512000016/ge10k.htm",
+   "supports": "the FY2011 history vintage: 2007-2011; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE38",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-25 16:33 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2010 Form 10-K (accession 0001193125-11-047479)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000119312511047479/d10k.htm",
+   "supports": "the FY2010 history vintage: 2006-2010; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE30",
+   "published": "2010-02-22",
+   "filed": "accepted 2010-02-19 17:16 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2009 Form 10-K (accession 0000040545-10-000010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054510000010/frm10k.htm",
+   "supports": "the FY2009 history vintage: 2005-2009; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE23",
+   "published": "2009-02-18",
+   "filed": "accepted 2009-02-18 06:35 ET, before the open",
+   "title": "General Electric Company, FY2008 Form 10-K (accession 0000040545-09-000012)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054509000012/frm10k.htm",
+   "supports": "the FY2008 history vintage: 2004-2008; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE69",
+   "published": "2016-01-22",
+   "filed": "accepted 2016-01-22 08:09 ET, before the open",
+   "title": "General Electric Company, Q4 and full-year 2015 results (8-K exhibit 99) (accession 0000040545-16-000132)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000132/ge8k4q15.htm",
+   "supports": "the Q4 2015 print and the 2015 figures"
+  },
+  {
+   "id": "GE71",
+   "published": "2016-04-22",
+   "filed": "accepted 2016-04-22 07:49 ET, before the open",
+   "title": "General Electric Company, Q1 2016 results (8-K exhibit 99) (accession 0000040545-16-000147)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000147/ge8k1q2016.htm",
+   "supports": "the Q1 2016 print"
+  },
+  {
+   "id": "GE12",
+   "published": "2007-10-12",
+   "filed": "accepted 2007-10-12 07:48 ET, before the open",
+   "title": "General Electric Company, Q3 2007 results (8-K exhibit 99) (accession 0000040545-07-000048)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054507000048/frm8k_earn.htm",
+   "supports": "the Q3 2007 print, the 2007 EPS guide and the $.28 quarterly dividend; the NYSE symbol GE"
+  },
+  {
+   "id": "Y0",
+   "published": "2016-06-03",
+   "title": "Yahoo Finance daily prices, General Electric Company common stock (NYSE: GE) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com",
+   "supports": "close $29.94 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY15 P/E distribution from 2006-06-05, on the share basis after the 3-for-1 split of 2000"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

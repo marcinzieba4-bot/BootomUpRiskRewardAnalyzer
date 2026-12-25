@@ -3,11 +3,13 @@
 range, and require that no model dated before the fact's publication changes; report how many dates on or after it change ('inert': none).
 
     python3 retro/generators/ge/controls_ge.py --start 2010-01-04 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31     # the second range
+    python3 retro/generators/ge/controls_ge.py --start 2014-01-06 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31     # the third
     python3 retro/generators/ge/controls_ge.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-06-01] [--to 2009-12-31]
 
 A print's control raises its revenues by a tenth (the rates re-derived, as the builder checks them), and another replaces its sentence on
 orders; full-year actuals and each vintage's last year raise EPS $0.01; each guide's EPS moves $0.10 and each guide in words has its note replaced; the
-dividend becomes $0.99; from 2010 also each segment recast, the header after a sale, the margin words and each restated year. Four processes,
+dividend becomes $0.99; from 2010 also each segment recast, the header after a sale, the margin words and each restated year, and from 2014 each
+EPS range on its own basis, the theme words and the reason a year is excluded. Four processes,
 about two minutes for four years.
 """
 import argparse
@@ -63,7 +65,9 @@ cs = []
 for i, p in enumerate(facts0["prints"]):
     if inside(p):
         cs.append((f"{p['quarter']} print, revenues +10%", p["published"], lambda f, i=i: bump_print(f["prints"][i])))
-        if p.get("fy_actual"):
+        if p.get("fy_actual") and p["fy_actual"]["eps_normalized"] is None:
+            cs.append((f"{p['quarter']} print, the reason its year is excluded", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(excluded_note="CONTROL")))
+        elif p.get("fy_actual"):
             cs.append((f"{p['quarter']} print, full-year EPS +0.01", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(eps_normalized=f["prints"][i]["fy_actual"]["eps_normalized"] + 0.01)))
         cs.append((f"{p['quarter']} print, its sentence on orders", p["published"], lambda f, i=i: f["prints"][i].update(orders_note="CONTROL")))
@@ -94,6 +98,16 @@ for i, b in enumerate(facts0.get("business_lines", [])):
 for i, g in enumerate(facts0["guides"]):
     if inside(g) and g.get("margin_words"):
         cs.append((f"FY{g['fy']} margin words of {g['published']}, replaced", g["published"], lambda f, i=i: f["guides"][i].update(margin_words="CONTROL")))
+for i, g in enumerate(facts0["guides"]):
+    if inside(g) and g.get("eps_other"):
+        cs.append((f"FY{g['fy']} EPS range on its own basis of {g['published']}, replaced", g["published"], lambda f, i=i: f["guides"][i].update(eps_other="CONTROL")))
+for i, v in enumerate(facts0["history_vintages"]):
+    if inside(v) and v.get("theme_words"):
+        cs.append((f"theme words of {v['published']} ({v['doc']}), replaced", v["published"],
+                   lambda f, i=i: f["history_vintages"][i].update(theme_words={k: "CONTROL" for k in f["history_vintages"][i]["theme_words"]})))
+    if inside(v) and v["eps_excluded"]:
+        cs.append((f"excluded year of {v['published']} ({v['doc']}), its reason", v["published"],
+                   lambda f, i=i: f["history_vintages"][i].update(eps_excluded={k: "CONTROL" for k in f["history_vintages"][i]["eps_excluded"]}, normalization="CONTROL")))
 for i, p in enumerate(facts0["prints"]):
     if inside(p) and p.get("fy_actual", {}).get("restates"):
         y = max(p["fy_actual"]["restates"])
