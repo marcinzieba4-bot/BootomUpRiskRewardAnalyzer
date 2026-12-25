@@ -11,6 +11,14 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
+| MET | 2008-2009 | session_01XUZFMj2rXDAVMwSQ7FyQgj | 12-25 17:53 | running |
+| BNY | 2008-2009 | session_01XUZFMiaT2kY8Uk8hizJDHJ | 12-25 17:53 | running |
+| PNC | 2008-2009 | session_01XUZFMmugFf4zX9F2Y3t78Y | 12-25 17:53 | running |
+| EBAY | 2008-2009 | session_01XUZFMnBsbMdmabRPoStVcq | 12-25 17:53 | running |
+| BIIB | 2008-2009 | session_01XUZFMjNu2QhRnxUY2Mu6rr | 12-25 17:53 | running |
+| APA | 2008-2009 | session_01XUZFMkrU1Kovpoq6ggWhDS | 12-25 17:53 | running |
+| FDX | 2008-2009 | session_01XUZFMhdYYBvM14q6fXp2Vp | 12-25 17:53 | running |
+| TRV | 2008-2009 | session_01XUZFMmJ7cBxLVJjZFoPGW1 | 12-25 17:53 | running |
 
 ## Decisions given to sessions
 
