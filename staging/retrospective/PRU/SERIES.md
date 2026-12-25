@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $105.38 | Prudential Financial Q3 2021 results release | 1.90 | +0.41 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.9% | +3.0pp | -12.4% | ✓ |
 | 2021-12-23 | $108.25 | Prudential Financial Q3 2021 results release | 1.90 | +0.38 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +4.7% | +1.3pp | -14.7% | ✓ |
 | 2021-12-31 | $108.24 | Prudential Financial Q3 2021 results release | 1.90 | +0.38 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +4.9% | +2.1pp | -14.6% | ✓ |
+| 2022-01-07 | $114.79 | Prudential Financial Q3 2021 results release | 1.90 | +0.32 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -0.6% | -3.8pp | -19.4% | ✗ |
+| 2022-01-14 | $117.40 | Prudential Financial Q3 2021 results release | 1.90 | +0.29 | 0.77x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -3.7% | -9.1pp | -21.2% | ✓ |
+| 2022-01-21 | $110.01 | Prudential Financial Q3 2021 results release | 1.90 | +0.35 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +2.9% | -10.2pp | -15.8% | ✗ |
+| 2022-01-28 | $110.19 | Prudential Financial Q3 2021 results release | 1.90 | +0.34 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +5.3% | -7.9pp | -15.9% | ✗ |
+| 2022-02-04 | $118.34 | Prudential Financial Q4 2021 results release | 1.90 | +0.26 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -4.5% | -17.6pp | -21.7% | ✗ |
+| 2022-02-11 | $119.86 | Prudential Financial Q4 2021 results release | 1.90 | +0.25 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -3.7% | -20.5pp | -22.6% | ✗ |
+| 2022-02-18 | $114.07 | Prudential Financial Q4 2021 results release | 1.65 | +0.69 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.7% | -15.3pp | -18.6% | ✗ |
+| 2022-02-25 | $112.80 | Prudential Financial Q4 2021 results release | 1.65 | +0.70 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.6% | -14.4pp | -17.6% | ✗ |
+| 2022-03-04 | $106.43 | Prudential Financial Q4 2021 results release | 1.65 | +0.72 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.9% | -11.6pp | -12.4% | ✗ |
+| 2022-03-11 | $106.05 | Prudential Financial Q4 2021 results release | 1.65 | +0.72 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.5% | -10.3pp | -11.8% | ✗ |
+| 2022-03-18 | $115.23 | Prudential Financial Q4 2021 results release | 1.65 | +0.59 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.7% | -11.6pp | -18.3% | ✗ |
+| 2022-03-25 | $120.86 | Prudential Financial Q4 2021 results release | 1.65 | +0.34 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.9% | -13.9pp | -21.5% | ✗ |
+| 2022-04-01 | $118.40 | Prudential Financial Q4 2021 results release | 1.65 | +0.36 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.6% | -11.6pp | -19.3% | ✗ |
+| 2022-04-08 | $116.71 | Prudential Financial Q4 2021 results release | 1.65 | +0.58 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.4% | -11.4pp | -17.6% | ✗ |
+| 2022-04-14 | $117.24 | Prudential Financial Q4 2021 results release | 1.65 | +0.37 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.0% | -17.7pp | -17.6% | ✗ |
+| 2022-04-22 | $115.83 | Prudential Financial Q4 2021 results release | 1.65 | +0.58 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.8% | -15.6pp | -16.2% | ✗ |
+| 2022-04-29 | $108.51 | Prudential Financial Q4 2021 results release | 1.65 | +0.63 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.3% | -14.7pp | -10.0% | ✗ |
+| 2022-05-06 | $106.68 | Prudential Financial Q1 2022 results release | 1.50 | +0.26 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.3% | -11.5pp | -7.9% | ✗ |
+| 2022-05-13 | $101.19 | Prudential Financial Q1 2022 results release | 1.50 | +0.30 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.2% | -6.8pp | -2.2% | ✗ |
+| 2022-05-20 | $98.70 | Prudential Financial Q1 2022 results release | 1.50 | +0.32 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.6% | -8.8pp | +1.0% | ✗ |
+| 2022-05-27 | $106.27 | Prudential Financial Q1 2022 results release | 1.50 | +0.26 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.7% | -8.9pp | -5.5% | ✗ |
+| 2022-06-03 | $103.96 | Prudential Financial Q1 2022 results release | 1.50 | +0.27 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.7% | -7.1pp | -2.8% | ✗ |
+| 2022-06-10 | $98.39 | Prudential Financial Q1 2022 results release | 1.50 | +0.31 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.5% | -11.3pp | +3.4% | ✗ |
+| 2022-06-17 | $91.44 | Prudential Financial Q1 2022 results release | 1.50 | +0.37 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.2% | -16.5pp | +11.9% | ✓ |
+| 2022-06-24 | $97.41 | Prudential Financial Q1 2022 results release | 1.50 | +0.32 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.6% | -10.0pp | +5.6% | ✓ |
+| 2022-07-01 | $97.42 | Prudential Financial Q1 2022 results release | 1.50 | +0.31 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.9% | -15.6pp | +6.2% | ✗ |
+| 2022-07-08 | $96.31 | Prudential Financial Q1 2022 results release | 1.50 | +0.32 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.9% | -14.4pp | +7.9% | ✗ |
+| 2022-07-15 | $92.33 | Prudential Financial Q1 2022 results release | 1.50 | +0.35 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.8% | -2.5pp | +13.2% | ✓ |
+| 2022-07-22 | $95.51 | Prudential Financial Q1 2022 results release | 1.50 | +0.32 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.9% | -2.8pp | +10.1% | ✓ |
+| 2022-07-29 | $99.99 | Prudential Financial Q1 2022 results release | 1.50 | +0.29 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.4% | -1.1pp | +5.7% | ✓ |
+| 2022-08-05 | $96.51 | Prudential Financial Q2 2022 results release | 1.55 | +0.39 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.7% | -8.7pp | +10.0% | ✗ |
+| 2022-08-12 | $105.49 | Prudential Financial Q2 2022 results release | 1.55 | +0.31 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.2% | -15.7pp | +0.8% | ✗ |
+| 2022-08-19 | $103.40 | Prudential Financial Q2 2022 results release | 1.55 | +0.33 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.6% | -14.1pp | +3.2% | ✗ |
+| 2022-08-26 | $98.52 | Prudential Financial Q2 2022 results release | 1.55 | +0.36 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.0% | -11.6pp | +8.8% | ✗ |
+| 2022-09-02 | $94.89 | Prudential Financial Q2 2022 results release | 1.55 | +0.39 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.3% | -8.8pp | +13.5% | ✓ |
+| 2022-09-09 | $98.48 | Prudential Financial Q2 2022 results release | 1.55 | +0.35 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.0% | -10.7pp | +9.7% | ✗ |
+| 2022-09-16 | $91.92 | Prudential Financial Q2 2022 results release | 1.55 | +0.41 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.1% | -10.0pp | +18.0% | ✓ |
+| 2022-09-23 | $88.68 | Prudential Financial Q2 2022 results release | 1.55 | +0.43 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.6% | -10.9pp | +22.8% | ✓ |
+| 2022-09-30 | $85.78 | Prudential Financial Q2 2022 results release | 1.55 | +0.45 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.9% | -11.5pp | +27.5% | ✓ |
+| 2022-10-07 | $91.08 | Prudential Financial Q2 2022 results release | 1.55 | +0.40 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +43.3% | -16.9pp | +20.7% | ✓ |
+| 2022-10-14 | $94.67 | Prudential Financial Q2 2022 results release | 1.55 | +0.37 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.9% | -24.3pp | +16.7% | ✓ |
+| 2022-10-21 | $98.29 | Prudential Financial Q2 2022 results release | 1.55 | +0.34 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.0% | -21.5pp | +13.1% | ✓ |
+| 2022-10-28 | $105.27 | Prudential Financial Q2 2022 results release | 1.55 | +0.29 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.9% | -23.9pp | +6.3% | ✗ |
+| 2022-11-04 | $105.06 | Prudential Financial Q3 2022 results release | 2.35 | +1.16 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.5% | -30.5pp | +7.1% | ✗ |
+| 2022-11-11 | $110.21 | Prudential Financial Q3 2022 results release | 2.35 | +1.12 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.6% | -31.1pp | +2.7% | ✗ |
+| 2022-11-18 | $107.33 | Prudential Financial Q3 2022 results release | 2.35 | +1.14 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.8% | -23.1pp | +6.0% | ✗ |
+| 2022-11-25 | $107.77 | Prudential Financial Q3 2022 results release | 2.35 | +1.14 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.9% | -23.0pp | +6.1% | ✗ |
+| 2022-12-02 | $107.68 | Prudential Financial Q3 2022 results release | 2.35 | +1.14 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.7% | -22.9pp | +6.7% | ✗ |
+| 2022-12-09 | $101.37 | Prudential Financial Q3 2022 results release | 2.35 | +1.18 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.0% | -26.2pp | +13.9% | ✗ |
+| 2022-12-16 | $97.87 | Prudential Financial Q3 2022 results release | 2.35 | +1.21 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.7% | -27.7pp | +18.3% | ✓ |
+| 2022-12-23 | $99.56 | Prudential Financial Q3 2022 results release | 2.35 | +1.19 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.3% | -29.6pp | +16.6% | ✗ |
+| 2022-12-30 | $99.46 | Prudential Financial Q3 2022 results release | 2.35 | +1.19 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.0% | -28.3pp | +16.9% | ✗ |
+| 2023-01-06 | $101.01 | Prudential Financial Q3 2022 results release | 2.35 | +1.18 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.6% | -29.4pp | +15.4% | ✗ |
+| 2023-01-13 | $101.00 | Prudential Financial Q3 2022 results release | 2.35 | +1.18 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.2% | -24.1pp | +15.7% | ✗ |
+| 2023-01-20 | $98.63 | Prudential Financial Q3 2022 results release | 2.35 | +1.19 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.0% | -23.4pp | +18.7% | ✗ |
+| 2023-01-27 | $103.50 | Prudential Financial Q3 2022 results release | 2.35 | +1.16 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.3% | -24.8pp | +13.4% | ✗ |
+| 2023-02-03 | $101.86 | Prudential Financial Q3 2022 results release | 2.35 | +1.17 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.7% | -21.6pp | +15.5% | ✗ |
+| 2023-02-10 | $103.03 | Prudential Financial Q4 2022 results release | 2.35 | +1.16 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.7% | -32.9pp | +14.4% | ✗ |
+| 2023-02-17 | $101.53 | Prudential Financial Q4 2022 results release | 1.15 | -0.12 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.7% | -34.4pp | +16.2% | ✗ |
+| 2023-02-24 | $99.04 | Prudential Financial Q4 2022 results release | 1.15 | -0.10 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.0% | -32.1pp | +19.1% | ✗ |
+| 2023-03-03 | $99.08 | Prudential Financial Q4 2022 results release | 1.15 | -0.10 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.9% | -22.9pp | +19.2% | ✗ |
+| 2023-03-10 | $88.52 | Prudential Financial Q4 2022 results release | 1.15 | -0.01 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.8% | -17.0pp | +33.4% | ✗ |
+| 2023-03-17 | $78.02 | Prudential Financial Q4 2022 results release | 1.15 | +0.09 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.6% | +6.0pp | +51.2% | ✓ |
+| 2023-03-24 | $77.58 | Prudential Financial Q4 2022 results release | 1.15 | +0.09 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.2% | +10.7pp | +52.0% | ✓ |
+| 2023-03-31 | $82.74 | Prudential Financial Q4 2022 results release | 1.15 | +0.04 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.5% | +6.4pp | +42.4% | ✓ |
+| 2023-04-06 | $83.36 | Prudential Financial Q4 2022 results release | 1.15 | +0.04 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.2% | +1.3pp | +41.2% | ✓ |
+| 2023-04-14 | $85.58 | Prudential Financial Q4 2022 results release | 1.15 | +0.11 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.6% | -3.5pp | +37.1% | ✗ |
+| 2023-04-21 | $85.71 | Prudential Financial Q4 2022 results release | 1.15 | +0.10 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.0% | -3.0pp | +36.7% | ✗ |
+| 2023-04-28 | $87.00 | Prudential Financial Q4 2022 results release | 1.15 | +0.09 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.9% | -4.8pp | +34.5% | ✗ |
+| 2023-05-05 | $82.05 | Prudential Financial Q1 2023 results release | 3.00 | +2.55 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.7% | -2.2pp | +42.4% | ✓ |
+| 2023-05-12 | $78.94 | Prudential Financial Q1 2023 results release | 3.00 | +2.55 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.0% | +4.0pp | +47.7% | ✓ |
+| 2023-05-19 | $82.04 | Prudential Financial Q1 2023 results release | 3.00 | +2.55 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.2% | -1.2pp | +41.8% | ✓ |
+| 2023-05-26 | $80.14 | Prudential Financial Q1 2023 results release | 3.00 | +2.33 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.2% | -1.0pp | +44.8% | ✓ |
+| 2023-06-02 | $83.04 | Prudential Financial Q1 2023 results release | 3.00 | +2.33 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.3% | -4.5pp | +39.4% | ✓ |
+| 2023-06-09 | $84.55 | Prudential Financial Q1 2023 results release | 3.00 | +2.33 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.5% | -5.3pp | +36.6% | ✓ |
+| 2023-06-16 | $87.03 | Prudential Financial Q1 2023 results release | 3.00 | +2.33 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.5% | -7.4pp | +32.5% | ✓ |
+| 2023-06-23 | $83.89 | Prudential Financial Q1 2023 results release | 3.00 | +2.33 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.3% | -3.5pp | +37.2% | ✓ |
+| 2023-06-30 | $88.22 | Prudential Financial Q1 2023 results release | 3.00 | +2.33 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.6% | -9.0pp | +30.3% | ✓ |
+| 2023-07-07 | $89.85 | Prudential Financial Q1 2023 results release | 3.00 | +2.33 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.1% | -14.7pp | +27.7% | ✗ |
+| 2023-07-14 | $91.55 | Prudential Financial Q1 2023 results release | 3.00 | +2.33 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.6% | -15.6pp | +25.0% | ✗ |
+| 2023-07-21 | $94.77 | Prudential Financial Q1 2023 results release | 3.00 | +2.33 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.7% | -23.4pp | +20.3% | ✗ |
+| 2023-07-28 | $96.28 | Prudential Financial Q1 2023 results release | 3.00 | +2.33 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.6% | -23.9pp | +18.0% | ✗ |
+| 2023-08-04 | $96.51 | Prudential Financial Q2 2023 results release | 2.90 | +2.14 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.2% | -28.2pp | +17.3% | ✗ |
+| 2023-08-11 | $95.21 | Prudential Financial Q2 2023 results release | 2.90 | +2.14 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.4% | -26.5pp | +18.8% | ✗ |
+| 2023-08-18 | $92.80 | Prudential Financial Q2 2023 results release | 2.90 | +2.16 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.1% | -24.5pp | +21.8% | ✗ |
+| 2023-08-25 | $93.74 | Prudential Financial Q2 2023 results release | 2.90 | +2.15 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.6% | -21.6pp | +20.4% | ✗ |
+| 2023-09-01 | $96.09 | Prudential Financial Q2 2023 results release | 2.90 | +2.14 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.0% | -21.0pp | +17.3% | ✗ |
+| 2023-09-08 | $95.09 | Prudential Financial Q2 2023 results release | 2.90 | +2.14 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.3% | -26.4pp | +18.3% | ✗ |
+| 2023-09-15 | $98.69 | Prudential Financial Q2 2023 results release | 2.90 | +2.12 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.5% | -34.4pp | +13.8% | ✗ |
+| 2023-09-22 | $96.42 | Prudential Financial Q2 2023 results release | 2.90 | +2.13 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.6% | -40.7pp | +16.2% | ✗ |
+| 2023-09-29 | $94.89 | Prudential Financial Q2 2023 results release | 2.90 | +2.14 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.5% | -38.1pp | +17.7% | ✗ |
+| 2023-10-06 | $92.89 | Prudential Financial Q2 2023 results release | 2.90 | +2.15 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.4% | -37.3pp | +19.9% | ✗ |
+| 2023-10-13 | $93.87 | Prudential Financial Q2 2023 results release | 2.90 | +2.15 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.0% | -37.9pp | +18.2% | ✗ |
+| 2023-10-20 | $90.49 | Prudential Financial Q2 2023 results release | 2.90 | +2.16 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.8% | -39.0pp | +22.0% | ✗ |
+| 2023-10-27 | $88.61 | Prudential Financial Q2 2023 results release | 2.90 | +2.18 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.2% | -43.1pp | +24.1% | ✗ |
+| 2023-11-03 | $94.15 | Prudential Financial Q3 2023 results release | 1.80 | +0.44 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.3% | -38.2pp | +16.4% | ✗ |
+| 2023-11-10 | $92.03 | Prudential Financial Q3 2023 results release | 1.80 | +0.46 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.7% | -30.2pp | +18.7% | ✗ |
+| 2023-11-17 | $95.75 | Prudential Financial Q3 2023 results release | 1.80 | +0.42 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.1% | -31.8pp | +13.6% | ✗ |
+| 2023-11-24 | $95.74 | Prudential Financial Q3 2023 results release | 1.80 | +0.42 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.0% | -27.0pp | +13.2% | ✗ |
+| 2023-12-01 | $97.74 | Prudential Financial Q3 2023 results release | 1.80 | +0.40 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.6% | -29.7pp | +10.6% | ✗ |
+| 2023-12-08 | $100.87 | Prudential Financial Q3 2023 results release | 1.80 | +0.36 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.9% | -30.8pp | +6.8% | ✗ |
+| 2023-12-15 | $103.86 | Prudential Financial Q3 2023 results release | 1.80 | +0.32 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.4% | -24.2pp | +3.6% | ✗ |
+| 2023-12-22 | $103.54 | Prudential Financial Q3 2023 results release | 1.80 | +0.32 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.2% | -26.5pp | +3.9% | ✗ |
+| 2023-12-29 | $103.71 | Prudential Financial Q3 2023 results release | 1.80 | +0.32 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.5% | -28.2pp | +3.6% | ✗ |
+| 2024-01-05 | $104.31 | Prudential Financial Q3 2023 results release | 1.80 | +0.31 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.7% | -27.4pp | +3.0% | ✗ |
+| 2024-01-12 | $103.23 | Prudential Financial Q3 2023 results release | 1.80 | +0.32 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.3% | -24.5pp | +4.1% | ✗ |
+| 2024-01-19 | $103.44 | Prudential Financial Q3 2023 results release | 1.80 | +0.31 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.2% | -28.1pp | +3.8% | ✗ |
+| 2024-01-26 | $106.22 | Prudential Financial Q3 2023 results release | 1.80 | +0.26 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.6% | -32.5pp | +1.0% | ✗ |
+| 2024-02-02 | $103.21 | Prudential Financial Q3 2023 results release | 1.80 | +0.31 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.5% | -25.1pp | +3.7% | ✗ |
+| 2024-02-09 | $105.58 | Prudential Financial Q4 2023 results release | 1.80 | +0.26 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.8% | -34.5pp | +1.1% | ✗ |
+| 2024-02-16 | $107.28 | Prudential Financial Q4 2023 results release | 1.80 | +0.22 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.2% | -33.2pp | -0.6% | ✗ |
+| 2024-02-22 | $108.32 | Prudential Financial Q4 2023 results release | 2.90 | +0.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.4% | -33.3pp | -1.7% | ✓ |
+| 2024-03-01 | $108.01 | Prudential Financial Q4 2023 results release | 2.90 | +0.10 | 2471.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.0% | -35.6pp | -1.6% | ✓ |
+| 2024-03-08 | $111.10 | Prudential Financial Q4 2023 results release | 2.90 | +0.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -3.0% | -37.2pp | -4.6% | ✓ |
+| 2024-03-15 | $112.84 | Prudential Financial Q4 2023 results release | 2.90 | -0.16 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.0% | -41.4pp | -6.3% | ✓ |
+| 2024-03-22 | $114.60 | Prudential Financial Q4 2023 results release | 2.90 | -0.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.5% | -36.7pp | -8.0% | ✓ |
+| 2024-03-28 | $117.40 | Prudential Financial Q4 2023 results release | 2.90 | -0.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.4% | -35.4pp | -10.5% | ✓ |
+| 2024-04-05 | $115.71 | Prudential Financial Q4 2023 results release | 2.90 | -0.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.4% | -35.7pp | -9.4% | ✓ |
+| 2024-04-12 | $109.69 | Prudential Financial Q4 2023 results release | 2.90 | -0.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.9% | -37.8pp | -4.4% | ✓ |
+| 2024-04-19 | $110.61 | Prudential Financial Q4 2023 results release | 2.90 | -0.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.6% | -44.8pp | -5.2% | ✓ |
+| 2024-04-26 | $110.50 | Prudential Financial Q4 2023 results release | 2.90 | -0.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.1% | -48.4pp | -5.2% | ✓ |
+| 2024-05-03 | $112.26 | Prudential Financial Q1 2024 results release | 2.25 | -0.35 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -2.6% | -46.4pp | -6.8% | ✓ |
+| 2024-05-10 | $118.83 | Prudential Financial Q1 2024 results release | 2.25 | -0.46 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.2% | -50.6pp | -12.0% | ✓ |
+| 2024-05-17 | $121.31 | Prudential Financial Q1 2024 results release | 2.25 | -0.51 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.2% | -49.5pp | -13.9% | ✓ |
+| 2024-05-24 | $119.36 | Prudential Financial Q1 2024 results release | 2.25 | -0.47 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.9% | -48.5pp | -12.5% | ✓ |
+| 2024-05-31 | $120.35 | Prudential Financial Q1 2024 results release | 2.25 | -0.49 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.4% | -53.6pp | -13.3% | ✓ |
+| 2024-06-07 | $117.84 | Prudential Financial Q1 2024 results release | 2.25 | -0.44 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.1% | -42.9pp | -11.4% | ✓ |
+| 2024-06-14 | $113.11 | Prudential Financial Q1 2024 results release | 2.25 | -0.36 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.5% | -33.9pp | -7.7% | ✓ |
+| 2024-06-21 | $117.73 | Prudential Financial Q1 2024 results release | 2.25 | -0.44 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.3% | -40.2pp | -11.3% | ✓ |
+| 2024-06-28 | $117.19 | Prudential Financial Q1 2024 results release | 2.25 | -0.43 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.6% | -35.1pp | -10.9% | ✓ |
+| 2024-07-05 | $116.84 | Prudential Financial Q1 2024 results release | 2.25 | -0.43 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.9% | -31.0pp | -10.6% | ✓ |
+| 2024-07-12 | $123.27 | Prudential Financial Q1 2024 results release | 2.25 | -0.55 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.4% | -35.1pp | -15.1% | ✓ |
+| 2024-07-19 | $123.76 | Prudential Financial Q1 2024 results release | 2.25 | -0.56 | 3.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.9% | -33.1pp | -15.2% | ✓ |
+| 2024-07-26 | $124.14 | Prudential Financial Q1 2024 results release | 2.25 | -0.57 | 3.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.3% | -33.1pp | -15.3% | ✓ |
+| 2024-08-02 | $110.26 | Prudential Financial Q2 2024 results release | 2.25 | -0.31 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.5% | -22.4pp | -4.2% | ✓ |
+| 2024-08-06 | $107.05 | Prudential Financial Q2 2024 results release | 2.70 | -0.34 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.6% | -26.4pp | -1.1% | ✓ |
+| 2024-08-16 | $114.89 | Prudential Financial Q2 2024 results release | 2.70 | -0.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.3% | -24.4pp | -7.4% | ✓ |
+| 2024-08-23 | $117.41 | Prudential Financial Q2 2024 results release | 2.70 | -0.44 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.3% | -27.6pp | -9.2% | ✓ |
+| 2024-08-30 | $121.16 | Prudential Financial Q2 2024 results release | 2.70 | -0.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.9% | -31.2pp | -11.8% | ✓ |
+| 2024-09-06 | $113.25 | Prudential Financial Q2 2024 results release | 2.70 | -0.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.4% | -27.9pp | -5.4% | ✓ |
+| 2024-09-13 | $116.26 | Prudential Financial Q2 2024 results release | 2.70 | -0.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.9% | -26.7pp | -7.7% | ✓ |
+| 2024-09-20 | $121.36 | Prudential Financial Q2 2024 results release | 2.70 | -0.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.5% | -30.1pp | -11.3% | ✓ |
+| 2024-09-27 | $120.81 | Prudential Financial Q2 2024 results release | 2.70 | -0.46 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.9% | -29.7pp | -10.7% | ✓ |
+| 2024-10-04 | $122.99 | Prudential Financial Q2 2024 results release | 2.70 | -0.48 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.4% | -36.5pp | -12.1% | ✓ |
+| 2024-10-11 | $123.72 | Prudential Financial Q2 2024 results release | 2.70 | -0.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.2% | -36.7pp | -12.4% | ✓ |
+| 2024-10-18 | $127.40 | Prudential Financial Q2 2024 results release | 2.70 | -0.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.5% | -33.6pp | -14.7% | ✓ |
+| 2024-10-25 | $123.46 | Prudential Financial Q2 2024 results release | 2.70 | -0.48 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.0% | -31.8pp | -11.8% | ✓ |
+| 2024-11-01 | $121.28 | Prudential Financial Q3 2024 results release | 2.95 | +1.40 | 0.34x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +5.0% | -29.9pp | -10.0% | ✗ |
+| 2024-11-08 | $121.89 | Prudential Financial Q3 2024 results release | 2.95 | +1.40 | 0.34x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +6.8% | -18.6pp | -10.2% | ✗ |
+| 2024-11-15 | $127.41 | Prudential Financial Q3 2024 results release | 2.95 | +1.38 | 0.36x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +5.5% | -25.8pp | -13.8% | ✗ |
+| 2024-11-22 | $127.89 | Prudential Financial Q3 2024 results release | 2.95 | +1.37 | 0.36x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -0.4% | -18.8pp | -13.9% | ✗ |
+| 2024-11-29 | $129.41 | Prudential Financial Q3 2024 results release | 2.95 | +1.37 | 0.37x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +2.8% | -20.5pp | -14.8% | ✗ |
+| 2024-12-06 | $126.56 | Prudential Financial Q3 2024 results release | 2.95 | +1.38 | 0.36x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +2.9% | -19.3pp | -12.7% | ✗ |
+| 2024-12-13 | $120.48 | Prudential Financial Q3 2024 results release | 2.95 | +1.41 | 0.33x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -2.9% | -22.1pp | -8.3% | ✗ |
+| 2024-12-20 | $117.83 | Prudential Financial Q3 2024 results release | 2.95 | +1.42 | 0.32x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +0.7% | -24.9pp | -6.4% | ✗ |
+| 2024-12-27 | $119.06 | Prudential Financial Q3 2024 results release | 2.95 | +1.41 | 0.33x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -7.4% | - |
+| 2025-01-03 | $119.14 | Prudential Financial Q3 2024 results release | 2.95 | +1.41 | 0.33x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -7.5% | - |
+| 2025-01-10 | $114.53 | Prudential Financial Q3 2024 results release | 2.95 | +1.44 | 0.31x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -3.9% | - |
+| 2025-01-17 | $119.01 | Prudential Financial Q3 2024 results release | 2.95 | +1.42 | 0.32x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -7.7% | - |
+| 2025-01-24 | $117.31 | Prudential Financial Q3 2024 results release | 2.95 | +1.42 | 0.32x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -6.3% | - |
+| 2025-01-31 | $120.76 | Prudential Financial Q3 2024 results release | 2.95 | +1.41 | 0.33x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -9.0% | - |
+| 2025-02-07 | $112.82 | Prudential Financial Q4 2024 results release | 2.95 | +1.45 | 0.29x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -2.4% | - |
+| 2025-02-14 | $111.56 | Prudential Financial Q4 2024 results release | 1.45 | -2.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -1.2% | - |
+| 2025-02-21 | $109.50 | Prudential Financial Q4 2024 results release | 1.45 | -2.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +0.8% | - |
+| 2025-02-28 | $115.10 | Prudential Financial Q4 2024 results release | 1.45 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -3.9% | - |
+| 2025-03-07 | $111.24 | Prudential Financial Q4 2024 results release | 1.45 | -2.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -0.3% | - |
+| 2025-03-14 | $108.49 | Prudential Financial Q4 2024 results release | 1.45 | -2.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +2.6% | - |
+| 2025-03-21 | $110.27 | Prudential Financial Q4 2024 results release | 1.45 | -2.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.3% | - |
+| 2025-03-28 | $110.07 | Prudential Financial Q4 2024 results release | 1.45 | -2.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.9% | - |
+| 2025-04-04 | $96.53 | Prudential Financial Q4 2024 results release | 1.45 | -1.81 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +16.6% | - |
+| 2025-04-11 | $98.83 | Prudential Financial Q4 2024 results release | 1.45 | -1.83 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +14.3% | - |
+| 2025-04-17 | $99.47 | Prudential Financial Q4 2024 results release | 1.45 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +13.9% | - |
+| 2025-04-25 | $102.90 | Prudential Financial Q4 2024 results release | 1.45 | -1.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.6% | - |
+| 2025-05-02 | $103.62 | Prudential Financial Q1 2025 results release | 2.25 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.4% | - |
+| 2025-05-09 | $103.59 | Prudential Financial Q1 2025 results release | 2.25 | -1.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.8% | - |
+| 2025-05-16 | $107.33 | Prudential Financial Q1 2025 results release | 2.25 | -1.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +7.4% | - |
+| 2025-05-23 | $101.92 | Prudential Financial Q1 2025 results release | 2.25 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +13.4% | - |
+| 2025-05-30 | $103.89 | Prudential Financial Q1 2025 results release | 2.25 | -1.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +11.7% | - |
+| 2025-06-06 | $105.58 | Prudential Financial Q1 2025 results release | 2.25 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.3% | - |
+| 2025-06-13 | $102.97 | Prudential Financial Q1 2025 results release | 2.25 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +13.5% | - |
+| 2025-06-20 | $104.33 | Prudential Financial Q1 2025 results release | 2.25 | -1.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +12.3% | - |
+| 2025-06-27 | $107.13 | Prudential Financial Q1 2025 results release | 2.25 | -1.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.7% | - |
+| 2025-07-03 | $109.08 | Prudential Financial Q1 2025 results release | 2.25 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.0% | - |
+| 2025-07-11 | $105.94 | Prudential Financial Q1 2025 results release | 2.25 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +11.3% | - |
+| 2025-07-18 | $103.27 | Prudential Financial Q1 2025 results release | 2.25 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +14.3% | - |
+| 2025-07-25 | $105.21 | Prudential Financial Q1 2025 results release | 2.25 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +12.1% | - |
+| 2025-08-01 | $100.71 | Prudential Financial Q2 2025 results release | 2.10 | -1.16 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +16.9% | - |
+| 2025-08-08 | $103.30 | Prudential Financial Q2 2025 results release | 2.10 | -1.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +13.8% | - |
+| 2025-08-15 | $105.92 | Prudential Financial Q2 2025 results release | 2.10 | -1.34 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.7% | - |
+| 2025-08-22 | $109.89 | Prudential Financial Q2 2025 results release | 2.10 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +6.4% | - |
+| 2025-08-29 | $109.66 | Prudential Financial Q2 2025 results release | 2.10 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +6.4% | - |
+| 2025-09-05 | $105.71 | Prudential Financial Q2 2025 results release | 2.10 | -1.34 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.2% | - |
+| 2025-09-12 | $106.90 | Prudential Financial Q2 2025 results release | 2.10 | -1.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.8% | - |
+| 2025-09-19 | $103.59 | Prudential Financial Q2 2025 results release | 2.10 | -1.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +12.2% | - |
+| 2025-09-26 | $104.41 | Prudential Financial Q2 2025 results release | 2.10 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +11.1% | - |
+| 2025-10-03 | $104.02 | Prudential Financial Q2 2025 results release | 2.10 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +11.7% | - |
+| 2025-10-10 | $99.13 | Prudential Financial Q2 2025 results release | 2.10 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +17.5% | - |
+| 2025-10-17 | $100.67 | Prudential Financial Q2 2025 results release | 2.10 | -1.14 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +15.9% | - |
+| 2025-10-24 | $102.18 | Prudential Financial Q2 2025 results release | 2.10 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +14.3% | - |
+| 2025-10-31 | $104.00 | Prudential Financial Q3 2025 results release | 2.40 | -0.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +12.4% | - |
+| 2025-11-07 | $106.29 | Prudential Financial Q3 2025 results release | 2.40 | -1.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.4% | - |
+| 2025-11-14 | $107.16 | Prudential Financial Q3 2025 results release | 2.40 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +7.4% | - |
+| 2025-11-21 | $106.75 | Prudential Financial Q3 2025 results release | 2.40 | -1.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +6.6% | - |
+| 2025-11-28 | $108.25 | Prudential Financial Q3 2025 results release | 2.40 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +3.9% | - |
+| 2025-12-05 | $111.68 | Prudential Financial Q3 2025 results release | 2.40 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -1.8% | - |
+| 2025-12-12 | $116.96 | Prudential Financial Q3 2025 results release | 2.40 | -1.14 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -8.1% | - |
+| 2025-12-19 | $114.99 | Prudential Financial Q3 2025 results release | 2.40 | -1.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -4.4% | - |
+| 2025-12-26 | $113.97 | Prudential Financial Q3 2025 results release | 2.40 | -1.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $113.87 | Prudential Financial Q3 2025 results release | 2.40 | -1.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $118.08 | Prudential Financial Q3 2025 results release | 2.40 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $111.69 | Prudential Financial Q3 2025 results release | 2.40 | -0.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $107.69 | Prudential Financial Q3 2025 results release | 2.40 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $111.11 | Prudential Financial Q3 2025 results release | 2.40 | -0.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $102.80 | Prudential Financial Q4 2025 results release | 2.40 | -0.85 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $104.61 | Prudential Financial Q4 2025 results release | 3.00 | +1.32 | 0.98x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-02-20 | $103.44 | Prudential Financial Q4 2025 results release | 3.00 | +1.34 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-02-27 | $98.38 | Prudential Financial Q4 2025 results release | 3.00 | +1.44 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-06 | $97.12 | Prudential Financial Q4 2025 results release | 3.00 | +1.47 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-13 | $92.00 | Prudential Financial Q4 2025 results release | 3.00 | +1.54 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-20 | $93.03 | Prudential Financial Q4 2025 results release | 3.00 | +1.52 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-27 | $93.29 | Prudential Financial Q4 2025 results release | 3.00 | +1.52 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-02 | $97.58 | Prudential Financial Q4 2025 results release | 3.00 | +1.46 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-10 | $96.90 | Prudential Financial Q4 2025 results release | 3.00 | +1.47 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-17 | $101.65 | Prudential Financial Q4 2025 results release | 3.00 | +1.38 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-24 | $94.21 | Prudential Financial Q4 2025 results release | 3.00 | +1.51 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-01 | $98.62 | Prudential Financial Q4 2025 results release | 3.00 | +1.44 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-08 | $100.81 | Prudential Financial Q1 2026 results release | 2.70 | +0.85 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-05-15 | $101.93 | Prudential Financial Q1 2026 results release | 2.70 | +0.83 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-05-22 | $104.12 | Prudential Financial Q1 2026 results release | 2.70 | +0.74 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-05-29 | $100.64 | Prudential Financial Q1 2026 results release | 2.70 | +0.87 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-06-05 | $104.62 | Prudential Financial Q1 2026 results release | 2.70 | +0.73 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-06-12 | $108.50 | Prudential Financial Q1 2026 results release | 2.70 | +0.62 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-06-18 | $106.53 | Prudential Financial Q1 2026 results release | 2.70 | +0.67 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-06-26 | $108.25 | Prudential Financial Q1 2026 results release | 2.70 | +0.62 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-07-02 | $112.95 | Prudential Financial Q1 2026 results release | 2.70 | +0.41 | 1.80x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-07-10 | $115.37 | Prudential Financial Q1 2026 results release | 2.70 | +0.35 | 1.93x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-07-17 | $119.07 | Prudential Financial Q1 2026 results release | 2.70 | +0.27 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-07-24 | $119.96 | Prudential Financial Q1 2026 results release | 2.70 | +0.25 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-07-31 | $122.08 | Prudential Financial Q1 2026 results release | 2.70 | +0.22 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-07 | $121.28 | Prudential Financial Q2 2026 results release | 1.95 | -0.55 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-14 | $125.13 | Prudential Financial Q2 2026 results release | 1.95 | -0.64 | 2.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-21 | $121.15 | Prudential Financial Q2 2026 results release | 1.95 | -0.54 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-28 | $119.79 | Prudential Financial Q2 2026 results release | 1.95 | -0.51 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-04 | $122.02 | Prudential Financial Q2 2026 results release | 1.95 | -0.56 | 2.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-11 | $119.24 | Prudential Financial Q2 2026 results release | 1.95 | -0.50 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-18 | $118.40 | Prudential Financial Q2 2026 results release | 1.95 | -0.48 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-25 | $119.45 | Prudential Financial Q2 2026 results release | 1.95 | -0.50 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-02 | $112.60 | Prudential Financial Q2 2026 results release | 1.95 | -0.34 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-10-09 | $113.09 | Prudential Financial Q2 2026 results release | 1.95 | -0.35 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-10-16 | $115.91 | Prudential Financial Q2 2026 results release | 1.95 | -0.42 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-23 | $114.99 | Prudential Financial Q2 2026 results release | 1.95 | -0.40 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-30 | $116.45 | Prudential Financial Q2 2026 results release | 1.95 | -0.43 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-06 | $119.24 | Prudential Financial Q3 2026 results release | 2.00 | -1.05 | 31.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $123.55 | Prudential Financial Q3 2026 results release | 2.00 | -1.10 | 1571.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $117.73 | Prudential Financial Q3 2026 results release | 2.00 | -1.02 | 17.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $122.07 | Prudential Financial Q3 2026 results release | 2.00 | -1.07 | 69.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $119.21 | Prudential Financial Q3 2026 results release | 2.00 | -1.04 | 23.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $105.94 | Prudential Financial Q3 2026 results release | 2.00 | -0.81 | 5.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $107.65 | Prudential Financial Q3 2026 results release | 2.00 | -0.85 | 5.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
