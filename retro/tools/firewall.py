@@ -249,6 +249,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 APA          # the APA series (Apache Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 FDX          # the FDX series (FedEx Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 TRV          # the TRV series (The Travelers Companies, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2018-01-01 TRV          # TRV 2014-2017: also readings of the themes live from 2015
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
     python3 retro/tools/firewall.py 2026-12-19 KHC          # KHC 2022-2026: also a planted organic guide, repurchase program and move of the listing
