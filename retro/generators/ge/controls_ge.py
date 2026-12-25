@@ -4,12 +4,13 @@ range, and require that no model dated before the fact's publication changes; re
 
     python3 retro/generators/ge/controls_ge.py --start 2010-01-04 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31     # the second range
     python3 retro/generators/ge/controls_ge.py --start 2014-01-06 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31     # the third
+    python3 retro/generators/ge/controls_ge.py --start 2018-01-01 --end 2021-12-31 --from 2018-01-01 --to 2021-12-31     # the fourth
     python3 retro/generators/ge/controls_ge.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-06-01] [--to 2009-12-31]
 
 A print's control raises its revenues by a tenth (the rates re-derived, as the builder checks them), and another replaces its sentence on
 orders; full-year actuals and each vintage's last year raise EPS $0.01; each guide's EPS moves $0.10 and each guide in words has its note replaced; the
 dividend becomes $0.99; from 2010 also each segment recast, the header after a sale, the margin words and each restated year, and from 2014 each
-EPS range on its own basis, the theme words and the reason a year is excluded. Four processes,
+EPS range on its own basis, the theme words and the reason a year is excluded, from 2018 a withdrawal undone and an excluded year's revenues. Four processes,
 about two minutes for four years.
 """
 import argparse
@@ -111,8 +112,16 @@ for i, v in enumerate(facts0["history_vintages"]):
 for i, p in enumerate(facts0["prints"]):
     if inside(p) and p.get("fy_actual", {}).get("restates"):
         y = max(p["fy_actual"]["restates"])
+        if p["fy_actual"]["restates"][y]["eps_normalized"] is None:
+            cs.append((f"{p['quarter']} print, FY{y} (excluded) as it restates it, revenues +10", p["published"],
+                       lambda f, i=i, y=y: f["prints"][i]["fy_actual"]["restates"][y].update(revenue_usd_b=f["prints"][i]["fy_actual"]["restates"][y]["revenue_usd_b"] + 10)))
+            continue
         cs.append((f"{p['quarter']} print, FY{y} as it restates it, EPS 9.99", p["published"],
                    lambda f, i=i, y=y: f["prints"][i]["fy_actual"]["restates"][y].update(eps_normalized=9.99)))
+
+for i, g in enumerate(facts0["guides"]):
+    if inside(g) and g.get("withdrawn"):
+        cs.append((f"FY{g['fy']} withdrawal of {g['published']}, undone", g["published"], lambda f, i=i: f["guides"][i].pop("withdrawn")))
 
 
 def one(k):

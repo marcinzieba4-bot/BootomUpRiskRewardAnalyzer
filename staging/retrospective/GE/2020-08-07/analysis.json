@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GE",
+ "company": "General Electric Company",
+ "as_of": "2020-08-07",
+ "price_date": "2020-08-07",
+ "price": 6.4,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); industrial and financial services signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'high-tech industrial company that operates worldwide through its four industrial segments, Power, Renewable Energy, Aviation and Healthcare, and its financial services segment, Capital.' 'The business and operating results of our industrial businesses have been, and will continue to be, affected by worldwide economic conditions, including conditions in the air transportation, power generation, renewable energy, healthcare and other industries we serve.' (FY2019 10-K). The FY2019 10-K calls the airline industry, a customer, 'highly cyclical' and speaks of 'secular, cyclical and competitive pressures in our Power business', one segment, but not the business as a whole, so DURABLE (the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for a diversified industrial and financial company on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2019 10-K does not use the word cloud; ECOMMERCE to physical retail, malls, grocery and distribution: the FY2019 10-K does not use the word e-commerce; STREAMING to linear television networks and pay-TV bundles: the FY2019 10-K does not use the word streaming, and GE sold its last interest in NBCUniversal in 2013; ENERGY_TRANSITION to oil, gas and coal reserves and refining: GE sells gas, steam and wind turbines and owns no reserves or refinery; the FY2019 10-K says 'renewable energy is increasingly able to compete with fossil fuels' of a market GE sells to; EV to combustion powertrains, auto parts and fuel retail: the FY2019 10-K does not use the words electric vehicle), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'high-tech industrial company that operates worldwide through its four industrial segments, Power, Renewable Energy, Aviation and Healthcare, and its financial services segment, Capital.' 'The business and operating results of our industrial businesses have been, and will continue to be, affected by worldwide economic conditions, including conditions in the air transportation, power generation, renewable energy, healthcare and other industries we serve.' (FY2019 10-K). The FY2019 10-K calls the airline industry, a customer, 'highly cyclical' and speaks of 'secular, cyclical and competitive pressures in our Power business', one segment, but not the business as a whole, so DURABLE (the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for a diversified industrial and financial company on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2019 10-K does not use the word cloud; ECOMMERCE to physical retail, malls, grocery and distribution: the FY2019 10-K does not use the word e-commerce; STREAMING to linear television networks and pay-TV bundles: the FY2019 10-K does not use the word streaming, and GE sold its last interest in NBCUniversal in 2013; ENERGY_TRANSITION to oil, gas and coal reserves and refining: GE sells gas, steam and wind turbines and owns no reserves or refinery; the FY2019 10-K says 'renewable energy is increasingly able to compete with fossil fuels' of a market GE sells to; EV to combustion powertrains, auto parts and fuel retail: the FY2019 10-K does not use the words electric vehicle), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.18x; -61% to EPP floor; model-vs-market gap +0.06; conservative 2yr +214%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.18,
+  "ratio_b_fmt": "0.18x",
+  "epp": 16.28,
+  "epp_gap_pct": -60.7,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.15,
+  "sca": 0.15,
+  "adj_composite": 1.5,
+  "market_composite": 1.44,
+  "adj_gap": 0.06,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 213.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.3,
+    "pe": 13.6,
+    "price": 4,
+    "desc": "EPS -36.1%/yr (worst year FY10-FY16 ex-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.45,
+    "pe": 27.2,
+    "price": 12,
+    "desc": "EPS -21.9%/yr (Q2 revenues YoY + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY17 ex-FY18 ex-FY19 median"
+   },
+   "BULL": {
+    "eps": 0.63,
+    "pe": 31.9,
+    "price": 20,
+    "desc": "EPS -7.6%/yr (FY10-FY16 ex-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.84,
+    "pe": 40.6,
+    "price": 34,
+    "desc": "EPS +6.5%/yr (best 2-yr run FY10-FY16 ex-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -60.7,
+   "adj_gap": 0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 213.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -60.7,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 213.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.32,
+   "epp_gap_pct": -60.7,
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 213.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -60.7,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 213.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.19,
+   "epp_gap_pct": -60.7,
+   "adj_gap": 0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 213.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -60.7,
+   "adj_gap": 0.36,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 213.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -65.4,
+   "adj_gap": 0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 213.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -60.7,
+   "adj_gap": 0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 213.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "GE (retrospective, 2020-08-07) ◉ BUY — Ratio B 0.18x (37.5% downside to Bear $4 / +212.5% upside to Bull $20) | Adj composite 1.50 vs market 1.44: gap +0.06 [FAIRLY VALUED] | -61% against the EPP floor $16 (22x FY20E $0.74) | Conservative 2-yr case: +213.5% total (+106.7%/yr) | At 8.6x FY20E the 15% hurdle price $8 sits at or below the BASE case; industrial sales -25.0% and GE Capital revenues -20.5% in Q2 2020, forward revenues -24.2% (Q2 2020 revenue growth (no FY20 guide)); no theme in the registry is live for a diversified industrial and financial company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "GE101",
+   "published": "2020-02-25",
+   "filed": "accepted 2020-02-24 16:34 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2019 Form 10-K (accession 0000040545-20-000009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054520000009/ge10-k2019.htm",
+   "supports": "the FY2019 history vintage: 2015-2019; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE95",
+   "published": "2019-02-27",
+   "filed": "accepted 2019-02-26 16:36 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2018 Form 10-K (accession 0000040545-19-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054519000014/ge10-k2018.htm",
+   "supports": "the FY2018 history vintage: 2014-2018; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE85",
+   "published": "2018-02-26",
+   "filed": "accepted 2018-02-23 16:52 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2017 Form 10-K (accession 0000040545-18-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054518000014/ge10-k2017.htm",
+   "supports": "the FY2017 history vintage: 2013-2017; the 2018 target on its own basis; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE75",
+   "published": "2017-02-27",
+   "filed": "accepted 2017-02-24 17:21 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2016 Form 10-K (accession 0000040545-17-000010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+   "supports": "the FY2016 history vintage: 2012-2016; the 2017 target on its own basis; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE70",
+   "published": "2016-02-29",
+   "filed": "accepted 2016-02-26 16:06 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2015 Form 10-K (accession 0000040545-16-000145)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000145/ge10k2015.htm",
+   "supports": "the FY2015 history vintage: 2011-2015; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE65",
+   "published": "2015-08-10",
+   "filed": "accepted 2015-08-07 16:06 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2014 report with Real Estate and most of commercial lending as discontinued operations (8-K exhibit 99) (accession 0000040545-15-000094)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000094/ge8kaug2015.htm",
+   "supports": "the FY2014 history vintage as restated on August 7, 2015: 2010-2014"
+  },
+  {
+   "id": "GE55",
+   "published": "2014-02-28",
+   "filed": "accepted 2014-02-27 16:55 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2013 Form 10-K (accession 0000040554-14-000023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004055414000023/geform10k2013.htm",
+   "supports": "the FY2013 history vintage: 2009-2013; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE50",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-26 17:17 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2012 Form 10-K (accession 0000040545-13-000036)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054513000036/geform10k2012.htm",
+   "supports": "the FY2012 history vintage: 2008-2012; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE100",
+   "published": "2020-01-29",
+   "filed": "accepted 2020-01-29 06:48 ET, before the open",
+   "title": "General Electric Company, Q4 and full-year 2019 results (8-K exhibit 99) (accession 0000040545-20-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054520000002/ge4q20198-k.htm",
+   "supports": "the Q4 2019 print, the 2019 figures, 2018 without Baker Hughes and the 2020 range on its own basis"
+  },
+  {
+   "id": "GE103",
+   "published": "2020-04-29",
+   "filed": "accepted 2020-04-29 06:27 ET, before the open",
+   "title": "General Electric Company, Q1 2020 results (8-K exhibit 99) (accession 0000040545-20-000019)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054520000019/ge1q20208-k.htm",
+   "supports": "the Q1 2020 print"
+  },
+  {
+   "id": "GE104",
+   "published": "2020-07-29",
+   "filed": "accepted 2020-07-29 06:23 ET, before the open",
+   "title": "General Electric Company, Q2 2020 results (8-K exhibit 99) (accession 0000040545-20-000045)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054520000045/ge2q20208-k.htm",
+   "supports": "the Q2 2020 print"
+  },
+  {
+   "id": "GE102",
+   "published": "2020-04-09",
+   "filed": "accepted 2020-04-09 09:00 ET, before the open",
+   "title": "General Electric Company, update on guidance and the first quarter (8-K exhibit 99) (accession 0000040545-20-000016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054520000016/a49208-k.htm",
+   "supports": "the withdrawal of the 2020 guidance on April 9, 2020"
+  },
+  {
+   "id": "GE94",
+   "published": "2019-02-26",
+   "filed": "accepted 2019-02-25 17:14 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, completed spin-off and merger of GE Transportation with Wabtec (8-K exhibit 99.1) (accession 0001206774-19-000569)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000120677419000569/ge3551581-8k.htm",
+   "supports": "the distribution of 0.005371 of a Wabtec share for each GE share"
+  },
+  {
+   "id": "GE12",
+   "published": "2007-10-12",
+   "filed": "accepted 2007-10-12 07:48 ET, before the open",
+   "title": "General Electric Company, Q3 2007 results (8-K exhibit 99) (accession 0000040545-07-000048)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054507000048/frm8k_earn.htm",
+   "supports": "the Q3 2007 print, the 2007 EPS guide and the $.28 quarterly dividend; the NYSE symbol GE"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-08-07",
+   "title": "Yahoo Finance daily prices, General Electric Company common stock (NYSE: GE) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com",
+   "supports": "close $6.40 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY15 ex-FY17 ex-FY18 ex-FY19 P/E distribution from 2010-08-09, on the share basis after the 3-for-1 split of 2000; the days before the Wabtec distribution of 2019-02-26 are as traded"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
