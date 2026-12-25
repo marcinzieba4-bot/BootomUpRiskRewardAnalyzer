@@ -11107,9 +11107,9 @@ try:
         for eff in (later, "2012-01-03"):
             f.setdefault("distributions", []).append({"published": later, "source": last["source"], "effective": eff, "yahoo_factor": 10, "name": "PLANTED", "completed": later,
                                                       "business_line": "PLANTED", "business_source": last["source"], "stays": "PLANTED", "note": "PLANTED"})
-        # (BAX 2022-2026) later theme readings, the businesses a later vintage still holds, and later sales of them, one with an early effective day
+        # (BAX 2022-2026) later theme readings, the businesses its last usable year leaves out, and later sales of businesses, one with an early effective day
         v["theme_notes"].update(GENAI="PLANTED", GLP1="PLANTED")
-        v.update(glp1_note="PLANTED", glp1_acknowledged={"doc": "PLANTED", "quote": "PLANTED"}, holds=["PLANTED"])
+        v.update(glp1_note="PLANTED", glp1_acknowledged={"doc": "PLANTED", "quote": "PLANTED"}, anchor_without=["PLANTED"])
         for name_ in ("BioPharma Solutions", "Kidney Care", "PLANTED"):
             f.setdefault("sold", []).append({"published": later, "source": last["source"], "effective": "2012-01-03", "name": name_})
         v["theme_notes"].update(EV="PLANTED", CRYPTO="PLANTED")      # (BAX 2018-2021), and later company statements, a deal's among them; a later reason for no sales range

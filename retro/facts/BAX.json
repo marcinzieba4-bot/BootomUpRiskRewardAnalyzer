@@ -4012,10 +4012,7 @@
     "2016": "FY16 excluded as distorted: its $8.96 holds a gain of $4.4 billion on the retained Baxalta shares, more than all its other income, and no filing prints the year excluding only it (BX83)"
    },
    "without": "the biopharmaceuticals business",
-   "holds": [
-    "BioPharma Solutions",
-    "Kidney Care"
-   ],
+   "anchor_without": [],
    "glp1_note": "the FY2021 10-K names no such drug and no fall in demand from weight loss"
   },
   {
@@ -4200,10 +4197,7 @@
     "2022": "FY22 excluded as a loss with no usable figure: $(4.83) a share holds $2.8 billion of goodwill impairments, and the company's $3.50 without special items also leaves out the amortization of intangible assets (BX113)"
    },
    "without": "the biopharmaceuticals business",
-   "holds": [
-    "BioPharma Solutions",
-    "Kidney Care"
-   ],
+   "anchor_without": [],
    "glp1_note": "the FY2022 10-K names no such drug and no fall in demand from weight loss"
   },
   {
@@ -4378,8 +4372,8 @@
     "2023": "FY23 excluded as a loss with no usable figure: $(0.15) a share holds $407 million after tax of business optimization charges and $201 million of long-lived asset impairments, and the company's $2.60 without special items also leaves out the amortization of intangible assets (BX114)"
    },
    "without": "the biopharmaceuticals business",
-   "holds": [
-    "Kidney Care"
+   "anchor_without": [
+    "BioPharma Solutions"
    ],
    "glp1_acknowledged": {
     "doc": "FY2023 10-K",
@@ -4547,8 +4541,8 @@
     "2024": "FY24 excluded as a loss with no usable figure: $(0.64) a share holds a goodwill impairment of $425 million, and the company's $1.89 without special items also leaves out the amortization of intangible assets (BX115)"
    },
    "without": "the biopharmaceuticals business",
-   "holds": [
-    "Kidney Care"
+   "anchor_without": [
+    "BioPharma Solutions"
    ],
    "glp1_note": "the FY2024 10-K names no such drug, and the dialysis business is a discontinued operation in it"
   },
@@ -4711,8 +4705,8 @@
     "2025": "FY25 excluded as a loss with no usable figure: $(1.75) a share holds a goodwill impairment of $485 million and $513 million of tax items, and the company's $2.27 without special items also leaves out the amortization of intangible assets (BX116)"
    },
    "without": "the biopharmaceuticals business",
-   "holds": [
-    "Kidney Care"
+   "anchor_without": [
+    "BioPharma Solutions"
    ],
    "glp1_note": "the FY2025 10-K names no such drug, and the dialysis business is a discontinued operation in it"
   },
@@ -4866,8 +4860,8 @@
     "2025": "FY25 excluded as a loss with no usable figure: $(1.75) a share holds a goodwill impairment of $485 million and $513 million of tax items, and the company's $2.27 without special items also leaves out the amortization of intangible assets (BX116)"
    },
    "without": "the biopharmaceuticals business",
-   "holds": [
-    "Kidney Care"
+   "anchor_without": [
+    "BioPharma Solutions"
    ],
    "glp1_note": "the FY2025 10-K names no such drug, and the dialysis business is a discontinued operation in it"
   }

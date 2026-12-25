@@ -633,7 +633,7 @@ for fy in YEARS:
         "cash_return_text": BUY[fy][1], "groups": groups, "groups_basis": f"FY{fy} net sales by business" + (", Hillrom's three lines from 2021-12-13" if fy in (2021, 2022) else ""),
         "why": f"'{WHY[fy].rstrip('.')}' ({SID[fy]}); the risk factors name pricing: '{RISK[fy]}'; the word cyclical does not occur in the FY{fy} 10-K.",
         "pe_window_start": None, "theme_notes": THEMES(fy), "eps_excluded": {str(y): t for y, t in out.items()}, "without": GONE,
-        "holds": [BPS, KIDNEY] if fy < 2023 else [KIDNEY]}      # the businesses still in the last usable year's EPS (fiscal 2021)
+        "anchor_without": [] if fy < 2023 else [BPS]}      # businesses sold later that the EPS of the last usable year (fiscal 2021) already leaves out
     if fy == 2023:
         v["glp1_acknowledged"] = {"doc": "FY2023 10-K", "quote": quote(p, KIDNEYQ)}
     else:

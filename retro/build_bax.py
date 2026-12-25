@@ -51,7 +51,7 @@ Added for 2022-2026 (facts by retro/generators/bax/gen_bax_2022.py; no earlier m
     stands: the last full year in the history does (the LLY 2008 and CRM rule for a guided loss, the PFE 2016 rule for GAAP guidance that ends);
   - fiscal 2022 to 2025 are losses as reported and out of the history and the P/E window; fiscal 2023, restated to $0.36 a share without the kidney
     business, fails the one-off test and stays out;
-  - businesses sold for cash ('sold') are no distribution and no Yahoo factor; the EPS label says so while the year that stands still holds one ('holds');
+  - businesses sold for cash ('sold') are no distribution and no Yahoo factor; the EPS label says so while the year that stands still holds one (not in 'anchor_without');
   - from the Q1 FY25 release growth excluding currency is the company's operational, from fiscal 2026 its organic figure ('basis_note'), the only ones
     it prints; from the Q4 FY25 release no quarter is guided, so BASE takes the year's range (the r2 fallback);
   - GENAI (live 2022-11-30) is scoped to other industries; GLP1 (2023-08-08) is in scope and on the watch list only while the latest 10-K names drugs
@@ -300,7 +300,7 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         kept = f"FY{last_fy % 100:02d}'s ${money(eps_now)}"
         eps_label = f"{fy_e}: {kept} stands, because {unused} ({guides[-1]['doc']})"
-        for x in [x for x in facts.get("sold", []) if x["published"] <= as_of and x["name"] in h.get("holds", [])]:      # (BAX 2022-2026) sold for cash since that year
+        for x in [x for x in facts.get("sold", []) if x["published"] <= as_of and x["name"] not in h.get("anchor_without", [])]:      # (BAX 2022-2026) sold for cash since that year
             eps_label += f"; that EPS still holds {x['name']}, sold for cash on {x['effective']}"
     if held:
         when = f"distributed on {held['effective']}" if held["completed"] <= as_of else f"whose distribution was set for {held['effective']}"
@@ -429,16 +429,16 @@ def build(as_of, facts, raw, spx, engine, out):
     if dist:                                           # (BAX 2014-2017) the business that stayed
         key_tail = ("The bear needs its dialysis products and\n"
                     "  its hospital products (intravenous solutions, infusion pumps, nutrition, anesthetics) to slow at once.")
-        if "holds" in h and KIDNEY_LINE not in h["business_line"]:      # (BAX 2022-2026) the 10-K after the sale of the kidney business
+        if "anchor_without" in h and KIDNEY_LINE not in h["business_line"]:      # (BAX 2022-2026) the 10-K after the sale of the kidney business
             key_tail = ("The bear needs its hospital products (intravenous solutions,\n"
                         "  infusion pumps, nutrition, drugs) and its beds and monitors to slow at once.")
-        elif "holds" in h:
+        elif "anchor_without" in h:
             key_tail = ("The bear needs its dialysis products, its hospital products\n"
                         "  (intravenous solutions, infusion pumps, nutrition, drugs) and its beds and monitors to slow at once.")
         assert latest["bio_cc_pct"] is not None or h.get("without"), (as_of, "BioScience n/r before the history leaves the business out")
     for a, c, on in [(a, c, on) for rules, on in ((ENGINE_GAAP, "adj_eps" in latest["raw"]), (ENGINE_GAP, 0 < len(gone) < 3), (ENGINE_GAPS, len(gone) > 2), (ENGINE_AFTER, dist),
                                                   (ENGINE_NR, dist and latest["bio_cc_pct"] is None), (ENGINE_NOEPS, latest["eps_q"] is None),
-                                                  (ENGINE_SOLD, "holds" in h and KIDNEY_LINE not in h["business_line"])) for a, c in rules]:
+                                                  (ENGINE_SOLD, "anchor_without" in h and KIDNEY_LINE not in h["business_line"])) for a, c in rules]:
         if on:
             assert engine.count(a) == 1, (as_of, "an engine line to reword is gone", a)
             engine = engine.replace(a, c)
