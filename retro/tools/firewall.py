@@ -10190,9 +10190,16 @@ try:
                              "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED"}
         last.update(restates={y: {"eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0} for y in v0["eps_normalized"]}, restates_note="PLANTED")
         v.update(vt, company="PLANTED", exchange="PLANTED", symbol="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED", fy_label="FY99", tenk="PLANTED",
-                 theme_readings={"CLOUD": "PLANTED", "ECOMMERCE": "PLANTED", "STREAMING": {"trend": "PLANTED", "own": "PLANTED"}, "ENERGY_TRANSITION": "PLANTED"},
+                 theme_readings={"CLOUD": "PLANTED", "ECOMMERCE": "PLANTED", "STREAMING": {"trend": "PLANTED", "own": "PLANTED"}, "ENERGY_TRANSITION": "PLANTED", "EV": "PLANTED", "CRYPTO": "PLANTED"},
+                 eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"},
                  eps_detail={y: dict(d, basis="PLANTED") for y, d in v["eps_detail"].items()}, fiscal_year_ends={"2007": "2007-01-01"},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
+        # DIS 2018-2021: a later name of the two signals' lines, and a later Q4 print that takes its own year out of the EPS history
+        last["lines"] = {"media": "PLANTED", "parks": "PLANTED"}
+        out_ = copy.deepcopy(last)
+        out_.update(quarter=f"Q4 FY{(y0 + 1) % 100:02d}", fy=y0 + 1, q=4, published=later)
+        out_["fy_actual"].update(eps_normalized=None, excluded_note="PLANTED")
+        f["prints"].append(out_)
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "quote": "PLANTED", "note": "PLANTED"})
         f["guides"].append({"fy": y0 + 1, "published": later, "source": last["source"], "doc": "PLANTED", "display": "PLANTED"})
         for k in ("events", "splits", "distributions"):

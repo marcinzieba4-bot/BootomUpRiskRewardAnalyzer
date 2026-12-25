@@ -6248,6 +6248,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   numbers. From June 2015 a dividend for each half of the year: the rate is twice the latest. STREAMING (2015-08-04) is in scope by the releases' own "decline in subscribers": watch list from 2015-08-06, re-filed as DISRUPTION_EXPOSED
   by the ACN rule (P/E at the 30th percentile or lower, or Media Networks revenue below -3%) from 2017-11-10; labels only. Consumer Products and Interactive are one segment from Q1 FY16. BAMTech and the Fox agreement of 2017-12-14 add
   no input. Six later names join the anachronism list. RICH 204, FAIR 4: a five-year window moves 42 classes, the last four quarters' EPS 25, no DIS encoding more than 3. Outcomes, SERIES.md and FINDINGS.md are hindsight.
+  DIS 2018-2021 (2018-01-05 to 2021-12-31, 209 dates, none refused; `gen_dis_2018.py`, `sens_dis_2018.py`; CIK 1744489 from 2019-03-20): EPS 2018 $7.08 without items; from fiscal 2019 the company's figure also excludes recurring amortization,
+  so 2019 ($6.27, then $6.26) and 2021 ($1.11) are as reported and the loss year 2020 is excluded (the CMCSA and BMY rule; 26 classes at the company's figures). Segment 8-Ks are vintages (2019-01-18, 2021-02-02, 2021-04-05). The signals follow Linear Networks from Q1 FY21
+  and the parks, experiences and products segment from Q1 FY19 (`lines` on a print). Growth is as published, 21st Century Fox included (43 classes). Dividend zero from 2020-05-06. STREAMING on the watch list, re-filed on 31 dates; EV and CRYPTO out of scope. RICH 121, CHEAP 59,
+  FAIR 29; from 2021-11-12 the P/E on $1.11 is 132-144x, kept as the engine gives it. Build the range in one --weekly call. Outcomes, SERIES.md and FINDINGS.md are hindsight.
 <!-- DIS notes end -->
 <!-- AIG notes start -->
   AIG (American International Group, Inc., NYSE: AIG, CIK 5272), the hundred-and-eighty-second ticker, sits in `staging/retrospective/AIG`

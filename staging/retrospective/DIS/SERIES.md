@@ -526,3 +526,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $111.27 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.87 | 3.62x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +34.7% | +12.2pp | +16.1% | ✗ |
 | 2017-12-22 | $108.67 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.79 | 3.03x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +38.4% | +14.5pp | +19.6% | ✗ |
 | 2017-12-29 | $107.51 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.76 | 2.82x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +38.8% | +13.8pp | +21.5% | ✗ |
+| 2018-01-05 | $111.62 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.88 | 3.72x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +34.4% | +12.5pp | +17.5% | ✗ |
+| 2018-01-12 | $112.47 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -2.00 | 3.96x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +31.7% | +10.6pp | +17.2% | ✗ |
+| 2018-01-19 | $110.59 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.85 | 3.45x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +33.7% | +11.5pp | +19.8% | ✗ |
+| 2018-01-26 | $112.19 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -2.00 | 3.88x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +28.0% | +9.5pp | +18.6% | ✗ |
+| 2018-02-02 | $108.70 | The Walt Disney Company, Q4 and full-year fiscal 2017 results | 1.65 | -1.79 | 3.04x | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | +30.4% | +9.7pp | +22.8% | ✗ |
+| 2018-02-08 | $101.35 | The Walt Disney Company, Q1 fiscal 2018 results | 2.20 | -0.86 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.6% | +9.5pp | +32.3% | ✗ |
+| 2018-02-16 | $106.53 | The Walt Disney Company, Q1 fiscal 2018 results | 2.20 | -1.08 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.3% | +6.7pp | +26.5% | ✗ |
+| 2018-02-23 | $107.25 | The Walt Disney Company, Q1 fiscal 2018 results | 2.20 | -1.11 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.8% | +7.5pp | +26.0% | ✗ |
+| 2018-03-02 | $102.99 | The Walt Disney Company, Q1 fiscal 2018 results | 2.20 | -0.93 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.9% | +1.0pp | +31.4% | ✗ |
+| 2018-03-09 | $104.73 | The Walt Disney Company, Q1 fiscal 2018 results | 2.20 | -0.99 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.0% | +0.8pp | +29.2% | ✗ |
+| 2018-03-16 | $102.87 | The Walt Disney Company, Q1 fiscal 2018 results | 2.20 | -0.92 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.3% | +4.8pp | +31.3% | ✗ |
+| 2018-03-23 | $98.54 | The Walt Disney Company, Q1 fiscal 2018 results | 2.20 | -0.71 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -9.4% | -0.1pp | +36.6% | ✓ |
+| 2018-03-29 | $100.44 | The Walt Disney Company, Q1 fiscal 2018 results | 2.20 | -0.81 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.6% | -1.1pp | +34.0% | ✓ |
+| 2018-04-06 | $100.35 | The Walt Disney Company, Q1 fiscal 2018 results | 2.20 | -0.81 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.7% | -3.5pp | +33.6% | ✓ |
+| 2018-04-13 | $100.35 | The Walt Disney Company, Q1 fiscal 2018 results | 2.20 | -0.81 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.6% | -1.5pp | +33.4% | ✓ |
+| 2018-04-20 | $100.24 | The Walt Disney Company, Q1 fiscal 2018 results | 2.20 | -0.80 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.5% | -4.3pp | +33.0% | ✓ |
+| 2018-04-27 | $99.23 | The Walt Disney Company, Q1 fiscal 2018 results | 2.20 | -0.75 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.4% | -1.4pp | +33.7% | ✓ |
+| 2018-05-04 | $101.15 | The Walt Disney Company, Q1 fiscal 2018 results | 2.20 | -0.85 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.4% | -5.3pp | +30.6% | ✓ |
+| 2018-05-10 | $101.68 | The Walt Disney Company, Q2 fiscal 2018 results | 2.35 | -0.52 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +10.8% | -0.8pp | +29.4% | ✓ |
+| 2018-05-18 | $103.93 | The Walt Disney Company, Q2 fiscal 2018 results | 2.35 | -0.64 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.8% | +3.0pp | +26.1% | ✗ |
+| 2018-05-25 | $102.20 | The Walt Disney Company, Q2 fiscal 2018 results | 2.35 | -0.54 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +18.9% | +6.3pp | +27.9% | ✗ |
+| 2018-06-01 | $99.36 | The Walt Disney Company, Q2 fiscal 2018 results | 2.35 | -0.38 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +23.0% | +7.3pp | +31.3% | ✓ |
+| 2018-06-08 | $103.98 | The Walt Disney Company, Q2 fiscal 2018 results | 2.35 | -0.63 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.8% | +5.6pp | +25.3% | ✗ |
+| 2018-06-15 | $108.85 | The Walt Disney Company, Q2 fiscal 2018 results | 2.35 | -0.85 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.8% | -3.6pp | +19.3% | ✓ |
+| 2018-06-22 | $106.34 | The Walt Disney Company, Q2 fiscal 2018 results | 2.35 | -0.75 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.3% | -4.8pp | +21.7% | ✓ |
+| 2018-06-29 | $104.81 | The Walt Disney Company, Q2 fiscal 2018 results | 2.35 | -0.68 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.7% | -6.6pp | +22.9% | ✓ |
+| 2018-07-06 | $104.78 | The Walt Disney Company, Q2 fiscal 2018 results | 2.35 | -0.68 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.7% | -7.4pp | +22.5% | ✓ |
+| 2018-07-13 | $110.00 | The Walt Disney Company, Q2 fiscal 2018 results | 2.35 | -0.89 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.1% | -8.5pp | +16.2% | ✓ |
+| 2018-07-20 | $111.48 | The Walt Disney Company, Q2 fiscal 2018 results | 2.35 | -0.94 | 3.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.0% | -11.9pp | +14.3% | ✓ |
+| 2018-07-27 | $112.62 | The Walt Disney Company, Q2 fiscal 2018 results | 2.35 | -1.08 | 3.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.6% | -13.2pp | +12.7% | ✓ |
+| 2018-08-03 | $114.09 | The Walt Disney Company, Q2 fiscal 2018 results | 2.35 | -1.12 | 3.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.3% | -15.6pp | +10.7% | ✓ |
+| 2018-08-09 | $114.16 | The Walt Disney Company, Q3 fiscal 2018 results | 2.15 | -1.37 | 4.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.1% | -5.1pp | +10.5% | ✓ |
+| 2018-08-17 | $112.48 | The Walt Disney Company, Q3 fiscal 2018 results | 2.15 | -1.32 | 3.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.4% | -5.1pp | +12.0% | ✓ |
+| 2018-08-24 | $111.93 | The Walt Disney Company, Q3 fiscal 2018 results | 2.15 | -1.30 | 3.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.1% | -4.0pp | +12.5% | ✓ |
+| 2018-08-31 | $112.02 | The Walt Disney Company, Q3 fiscal 2018 results | 2.15 | -1.30 | 3.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.4% | -1.2pp | +12.3% | ✓ |
+| 2018-09-07 | $110.97 | The Walt Disney Company, Q3 fiscal 2018 results | 2.15 | -1.17 | 3.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.3% | -1.7pp | +13.3% | ✓ |
+| 2018-09-14 | $109.26 | The Walt Disney Company, Q3 fiscal 2018 results | 2.15 | -1.12 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.5% | +2.4pp | +15.0% | ✗ |
+| 2018-09-21 | $110.40 | The Walt Disney Company, Q3 fiscal 2018 results | 2.15 | -1.15 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.0% | +0.2pp | +13.7% | ✗ |
+| 2018-09-28 | $116.94 | The Walt Disney Company, Q3 fiscal 2018 results | 2.15 | -1.46 | 4.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.0% | -8.8pp | +7.3% | ✓ |
+| 2018-10-05 | $114.78 | The Walt Disney Company, Q3 fiscal 2018 results | 2.15 | -1.38 | 4.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.8% | -12.1pp | +9.2% | ✓ |
+| 2018-10-12 | $112.61 | The Walt Disney Company, Q3 fiscal 2018 results | 2.15 | -1.31 | 3.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.3% | -18.4pp | +11.2% | ✓ |
+| 2018-10-19 | $118.90 | The Walt Disney Company, Q3 fiscal 2018 results | 2.15 | -1.53 | 5.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.7% | -21.1pp | +5.2% | ✓ |
+| 2018-10-26 | $113.19 | The Walt Disney Company, Q3 fiscal 2018 results | 2.15 | -1.33 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.9% | -20.2pp | +10.4% | ✓ |
+| 2018-11-02 | $115.18 | The Walt Disney Company, Q3 fiscal 2018 results | 2.15 | -1.40 | 4.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.6% | -19.0pp | +8.4% | ✓ |
+| 2018-11-09 | $118.00 | The Walt Disney Company, Q4 and full-year fiscal 2018 results | 2.65 | +0.54 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +23.1% | -8.6pp | +5.7% | ✗ |
+| 2018-11-16 | $116.19 | The Walt Disney Company, Q4 and full-year fiscal 2018 results | 2.65 | +0.63 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.8% | -9.8pp | +7.3% | ✗ |
+| 2018-11-23 | $112.08 | The Walt Disney Company, Q4 and full-year fiscal 2018 results | 2.65 | +0.86 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.6% | -7.4pp | +11.2% | ✓ |
+| 2018-11-30 | $115.49 | The Walt Disney Company, Q4 and full-year fiscal 2018 results | 2.65 | +0.67 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.4% | -5.0pp | +7.9% | ✗ |
+| 2018-12-07 | $111.98 | The Walt Disney Company, Q4 and full-year fiscal 2018 results | 2.65 | +0.88 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.8% | -5.5pp | +11.3% | ✓ |
+| 2018-12-14 | $112.20 | The Walt Disney Company, Q4 and full-year fiscal 2018 results | 2.65 | +0.87 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.5% | +8.2pp | +11.4% | ✓ |
+| 2018-12-21 | $104.22 | The Walt Disney Company, Q4 and full-year fiscal 2018 results | 2.65 | +1.21 | 0.16x | BUY | STREAMING-FEAR BASKET (CHEAP) | 8/8 CHEAP | +65.5% | +7.9pp | +20.4% | ✓ |
+| 2018-12-28 | $107.30 | The Walt Disney Company, Q4 and full-year fiscal 2018 results | 2.65 | +1.09 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +68.3% | +13.5pp | +17.3% | ✓ |
+| 2019-01-04 | $109.61 | The Walt Disney Company, Q4 and full-year fiscal 2018 results | 2.65 | +1.01 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +63.7% | +13.1pp | +15.4% | ✓ |
+| 2019-01-11 | $112.65 | The Walt Disney Company, Q4 and full-year fiscal 2018 results | 2.65 | +0.84 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.5% | +10.0pp | +12.8% | ✓ |
+| 2019-01-18 | $111.04 | The Walt Disney Company, Q4 and full-year fiscal 2018 results | 2.65 | +0.94 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.0% | +10.7pp | +14.8% | ✓ |
+| 2019-01-25 | $111.09 | The Walt Disney Company, Q4 and full-year fiscal 2018 results | 2.65 | +0.94 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.3% | +7.4pp | +15.4% | ✓ |
+| 2019-02-01 | $111.30 | The Walt Disney Company, Q4 and full-year fiscal 2018 results | 2.65 | +0.93 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.2% | +11.7pp | +15.7% | ✓ |
+| 2019-02-07 | $110.95 | The Walt Disney Company, Q1 fiscal 2019 results | 2.00 | -0.30 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +64.9% | +17.2pp | +16.5% | ✓ |
+| 2019-02-15 | $112.59 | The Walt Disney Company, Q1 fiscal 2019 results | 2.00 | -0.36 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +68.2% | +22.6pp | +15.7% | ✓ |
+| 2019-02-22 | $115.25 | The Walt Disney Company, Q1 fiscal 2019 results | 2.00 | -0.45 | 0.32x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +67.9% | +25.2pp | +13.9% | ✗ |
+| 2019-03-01 | $114.01 | The Walt Disney Company, Q1 fiscal 2019 results | 2.00 | -0.41 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +72.6% | +29.6pp | +16.3% | ✓ |
+| 2019-03-08 | $113.81 | The Walt Disney Company, Q1 fiscal 2019 results | 2.00 | -0.40 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +79.0% | +35.8pp | +17.9% | ✓ |
+| 2019-03-15 | $114.96 | The Walt Disney Company, Q1 fiscal 2019 results | 2.00 | -0.44 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +72.7% | +28.2pp | +18.3% | ✓ |
+| 2019-03-22 | $108.23 | The Walt Disney Company, Q1 fiscal 2019 results | 2.00 | -0.20 | 0.17x | BUY | STREAMING-FEAR BASKET (CHEAP) | 7/8 CHEAP | +79.8% | +35.2pp | +27.5% | ✓ |
+| 2019-03-29 | $111.03 | The Walt Disney Company, Q1 fiscal 2019 results | 2.00 | -0.30 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +68.1% | +23.9pp | +25.9% | ✓ |
+| 2019-04-05 | $115.00 | The Walt Disney Company, Q1 fiscal 2019 results | 2.00 | -0.44 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +65.4% | +20.7pp | +22.9% | ✓ |
+| 2019-04-12 | $130.06 | The Walt Disney Company, Q1 fiscal 2019 results | 2.00 | -1.18 | 0.74x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.7% | -1.0pp | +9.9% | ✗ |
+| 2019-04-18 | $132.45 | The Walt Disney Company, Q1 fiscal 2019 results | 2.00 | -1.28 | 0.83x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.7% | -5.1pp | +9.0% | ✗ |
+| 2019-04-26 | $139.92 | The Walt Disney Company, Q1 fiscal 2019 results | 2.00 | -1.52 | 1.19x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.0% | -13.2pp | +4.5% | ✗ |
+| 2019-05-03 | $134.33 | The Walt Disney Company, Q1 fiscal 2019 results | 2.00 | -1.34 | 0.87x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.4% | -6.7pp | +10.0% | ✗ |
+| 2019-05-10 | $134.04 | The Walt Disney Company, Q2 fiscal 2019 results | 2.00 | -1.28 | 0.86x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.8% | -10.2pp | +11.4% | ✗ |
+| 2019-05-17 | $135.04 | The Walt Disney Company, Q2 fiscal 2019 results | 2.00 | -1.32 | 0.90x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.3% | -22.1pp | +11.6% | ✓ |
+| 2019-05-24 | $132.79 | The Walt Disney Company, Q2 fiscal 2019 results | 2.00 | -1.23 | 0.81x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.6% | -19.7pp | +14.3% | ✗ |
+| 2019-05-31 | $132.04 | The Walt Disney Company, Q2 fiscal 2019 results | 2.00 | -1.20 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.6% | -20.1pp | +15.6% | ✗ |
+| 2019-06-07 | $138.04 | The Walt Disney Company, Q2 fiscal 2019 results | 2.00 | -1.41 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.5% | -21.2pp | +11.4% | ✓ |
+| 2019-06-14 | $141.65 | The Walt Disney Company, Q2 fiscal 2019 results | 2.00 | -1.52 | 1.23x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.0% | -23.9pp | +9.4% | ✓ |
+| 2019-06-21 | $140.23 | The Walt Disney Company, Q2 fiscal 2019 results | 2.00 | -1.48 | 1.15x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.3% | -21.7pp | +11.3% | ✓ |
+| 2019-06-28 | $139.64 | The Walt Disney Company, Q2 fiscal 2019 results | 2.00 | -1.46 | 1.11x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.7% | -22.0pp | +12.6% | ✓ |
+| 2019-07-05 | $142.45 | The Walt Disney Company, Q2 fiscal 2019 results | 2.00 | -1.53 | 1.29x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.9% | -24.2pp | +11.1% | ✓ |
+| 2019-07-12 | $144.88 | The Walt Disney Company, Q2 fiscal 2019 results | 2.00 | -1.61 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | -21.3pp | +10.1% | ✓ |
+| 2019-07-19 | $139.85 | The Walt Disney Company, Q2 fiscal 2019 results | 2.00 | -1.45 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.3% | -22.5pp | +14.9% | ✓ |
+| 2019-07-26 | $144.65 | The Walt Disney Company, Q2 fiscal 2019 results | 2.00 | -1.60 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.2% | -25.6pp | +11.9% | ✓ |
+| 2019-08-02 | $141.71 | The Walt Disney Company, Q2 fiscal 2019 results | 2.00 | -1.50 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.5% | -28.9pp | +15.1% | ✓ |
+| 2019-08-08 | $137.89 | The Walt Disney Company, Q3 fiscal 2019 results | 2.20 | +0.44 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +29.1% | -25.5pp | +19.0% | ✗ |
+| 2019-08-16 | $135.20 | The Walt Disney Company, Q3 fiscal 2019 results | 2.20 | +0.48 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +33.1% | -25.5pp | +22.1% | ✓ |
+| 2019-08-23 | $131.67 | The Walt Disney Company, Q3 fiscal 2019 results | 2.20 | +0.54 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.6% | -25.4pp | +26.1% | ✓ |
+| 2019-08-30 | $137.26 | The Walt Disney Company, Q3 fiscal 2019 results | 2.20 | +0.45 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.8% | -26.7pp | +21.6% | ✗ |
+| 2019-09-06 | $139.55 | The Walt Disney Company, Q3 fiscal 2019 results | 2.20 | +0.42 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.3% | -25.5pp | +20.3% | ✗ |
+| 2019-09-13 | $138.02 | The Walt Disney Company, Q3 fiscal 2019 results | 2.20 | +0.44 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.7% | -17.4pp | +22.3% | ✓ |
+| 2019-09-20 | $132.27 | The Walt Disney Company, Q3 fiscal 2019 results | 2.20 | +0.54 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.7% | -13.6pp | +28.3% | ✓ |
+| 2019-09-27 | $129.96 | The Walt Disney Company, Q3 fiscal 2019 results | 2.20 | +0.59 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.8% | -15.8pp | +31.4% | ✓ |
+| 2019-10-04 | $130.27 | The Walt Disney Company, Q3 fiscal 2019 results | 2.20 | +0.59 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.8% | -15.6pp | +31.8% | ✓ |
+| 2019-10-11 | $130.02 | The Walt Disney Company, Q3 fiscal 2019 results | 2.20 | +0.59 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.1% | -16.4pp | +32.9% | ✓ |
+| 2019-10-18 | $130.89 | The Walt Disney Company, Q3 fiscal 2019 results | 2.20 | +0.57 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.4% | -22.5pp | +32.7% | ✗ |
+| 2019-10-25 | $130.90 | The Walt Disney Company, Q3 fiscal 2019 results | 2.20 | +0.57 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.1% | -22.7pp | +33.4% | ✗ |
+| 2019-11-01 | $132.75 | The Walt Disney Company, Q3 fiscal 2019 results | 2.20 | +0.55 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.9% | -25.1pp | +32.2% | ✗ |
+| 2019-11-08 | $137.96 | The Walt Disney Company, Q4 and full-year fiscal 2019 results | 2.20 | +0.07 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +28.8% | -26.6pp | +27.9% | ✗ |
+| 2019-11-15 | $144.67 | The Walt Disney Company, Q4 and full-year fiscal 2019 results | 2.20 | -0.14 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +10.1% | -43.4pp | +22.4% | ✗ |
+| 2019-11-22 | $148.29 | The Walt Disney Company, Q4 and full-year fiscal 2019 results | 2.20 | -0.25 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +4.6% | -49.5pp | +19.5% | ✗ |
+| 2019-11-29 | $151.58 | The Walt Disney Company, Q4 and full-year fiscal 2019 results | 2.20 | -0.35 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -1.9% | -53.3pp | +17.0% | ✗ |
+| 2019-12-06 | $147.66 | The Walt Disney Company, Q4 and full-year fiscal 2019 results | 2.20 | -0.22 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +2.4% | -46.9pp | +20.0% | ✗ |
+| 2019-12-13 | $146.38 | The Walt Disney Company, Q4 and full-year fiscal 2019 results | 2.20 | -0.17 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +2.8% | -47.8pp | +21.0% | ✗ |
+| 2019-12-20 | $146.88 | The Walt Disney Company, Q4 and full-year fiscal 2019 results | 2.20 | -0.19 | 1.08x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -0.3% | -45.7pp | +20.2% | ✗ |
+| 2019-12-27 | $145.75 | The Walt Disney Company, Q4 and full-year fiscal 2019 results | 2.20 | -0.15 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +4.8% | -46.5pp | +20.9% | ✗ |
+| 2020-01-03 | $146.50 | The Walt Disney Company, Q4 and full-year fiscal 2019 results | 2.20 | -0.18 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +7.0% | -44.7pp | +20.0% | ✗ |
+| 2020-01-10 | $144.62 | The Walt Disney Company, Q4 and full-year fiscal 2019 results | 2.20 | -0.12 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +8.3% | -38.1pp | +21.3% | ✗ |
+| 2020-01-17 | $144.33 | The Walt Disney Company, Q4 and full-year fiscal 2019 results | 2.20 | -0.11 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +5.3% | -38.2pp | +21.3% | ✗ |
+| 2020-01-24 | $140.08 | The Walt Disney Company, Q4 and full-year fiscal 2019 results | 2.20 | +0.03 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -1.9% | -39.1pp | +24.6% | ✗ |
+| 2020-01-31 | $138.31 | The Walt Disney Company, Q4 and full-year fiscal 2019 results | 2.20 | +0.09 | 0.85x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +0.2% | -40.7pp | +25.8% | ✗ |
+| 2020-02-06 | $142.70 | The Walt Disney Company, Q1 fiscal 2020 results | 2.70 | +0.66 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -0.5% | -38.2pp | +21.5% | ✗ |
+| 2020-02-14 | $139.54 | The Walt Disney Company, Q1 fiscal 2020 results | 2.70 | +0.74 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +8.1% | -25.3pp | +23.5% | ✗ |
+| 2020-02-21 | $138.97 | The Walt Disney Company, Q1 fiscal 2020 results | 2.70 | +0.75 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +8.9% | -24.7pp | +23.7% | ✗ |
+| 2020-02-28 | $117.65 | The Walt Disney Company, Q1 fiscal 2020 results | 2.70 | +1.18 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.2% | -25.0pp | +45.4% | ✗ |
+| 2020-03-06 | $115.27 | The Walt Disney Company, Q1 fiscal 2020 results | 2.70 | +1.23 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.1% | -27.0pp | +47.6% | ✗ |
+| 2020-03-13 | $102.52 | The Walt Disney Company, Q1 fiscal 2020 results | 2.70 | +1.49 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.5% | -31.7pp | +64.8% | ✗ |
+| 2020-03-20 | $85.98 | The Walt Disney Company, Q1 fiscal 2020 results | 2.70 | +1.76 | 0.11x | BUY | STREAMING-FEAR BASKET (CHEAP) | 8/8 CHEAP | +63.2% | -36.1pp | +95.1% | ✓ |
+| 2020-03-27 | $96.40 | The Walt Disney Company, Q1 fiscal 2020 results | 2.70 | +1.62 | 0.20x | BUY | STREAMING-FEAR BASKET (CHEAP) | 8/8 CHEAP | +44.3% | -38.8pp | +73.0% | ✓ |
+| 2020-04-03 | $93.88 | The Walt Disney Company, Q1 fiscal 2020 results | 2.70 | +1.66 | 0.18x | BUY | STREAMING-FEAR BASKET (CHEAP) | 8/8 CHEAP | +45.9% | -41.1pp | +76.8% | ✓ |
+| 2020-04-09 | $104.50 | The Walt Disney Company, Q1 fiscal 2020 results | 2.70 | +1.45 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.2% | -38.8pp | +57.8% | ✗ |
+| 2020-04-17 | $106.63 | The Walt Disney Company, Q1 fiscal 2020 results | 2.70 | +1.41 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.4% | -34.3pp | +53.7% | ✗ |
+| 2020-04-24 | $101.19 | The Walt Disney Company, Q1 fiscal 2020 results | 2.70 | +1.52 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.9% | -37.7pp | +60.8% | ✗ |
+| 2020-05-01 | $105.50 | The Walt Disney Company, Q1 fiscal 2020 results | 2.70 | +1.43 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.8% | -43.9pp | +53.0% | ✗ |
+| 2020-05-07 | $105.57 | The Walt Disney Company, Q2 fiscal 2020 results | 2.20 | +0.64 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.5% | -42.5pp | +51.5% | ✗ |
+| 2020-05-15 | $109.05 | The Walt Disney Company, Q2 fiscal 2020 results | 2.20 | +0.52 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.6% | -45.9pp | +45.4% | ✗ |
+| 2020-05-22 | $118.02 | The Walt Disney Company, Q2 fiscal 2020 results | 2.20 | +0.03 | 0.77x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -13.2% | -48.9pp | +33.2% | ✗ |
+| 2020-05-29 | $117.30 | The Walt Disney Company, Q2 fiscal 2020 results | 2.20 | +0.06 | 0.75x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -6.8% | -47.0pp | +32.8% | ✗ |
+| 2020-06-05 | $124.82 | The Walt Disney Company, Q2 fiscal 2020 results | 2.20 | -0.28 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -12.9% | -45.1pp | +24.0% | ✗ |
+| 2020-06-12 | $115.49 | The Walt Disney Company, Q2 fiscal 2020 results | 2.20 | +0.16 | 0.71x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -13.9% | -45.8pp | +32.7% | ✗ |
+| 2020-06-19 | $114.35 | The Walt Disney Company, Q2 fiscal 2020 results | 2.20 | +0.23 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -17.5% | -39.8pp | +32.7% | ✗ |
+| 2020-06-26 | $109.10 | The Walt Disney Company, Q2 fiscal 2020 results | 2.20 | +0.53 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -10.4% | -44.2pp | +37.8% | ✗ |
+| 2020-07-02 | $112.18 | The Walt Disney Company, Q2 fiscal 2020 results | 2.20 | +0.43 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -14.3% | -40.1pp | +32.6% | ✗ |
+| 2020-07-10 | $119.34 | The Walt Disney Company, Q2 fiscal 2020 results | 2.20 | -0.02 | 0.81x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -19.7% | -45.7pp | +23.6% | ✗ |
+| 2020-07-17 | $118.65 | The Walt Disney Company, Q2 fiscal 2020 results | 2.20 | +0.01 | 0.79x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -19.8% | -43.1pp | +22.8% | ✗ |
+| 2020-07-24 | $117.61 | The Walt Disney Company, Q2 fiscal 2020 results | 2.20 | +0.06 | 0.76x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -12.7% | -39.4pp | +22.6% | ✗ |
+| 2020-07-31 | $116.94 | The Walt Disney Company, Q2 fiscal 2020 results | 2.20 | +0.10 | 0.74x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -9.3% | -39.0pp | +22.1% | ✗ |
+| 2020-08-06 | $130.82 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.36 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.5% | -45.6pp | +8.1% | ✓ |
+| 2020-08-14 | $130.53 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.35 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.9% | -37.1pp | +7.3% | ✓ |
+| 2020-08-21 | $127.44 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.28 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.7% | -33.5pp | +9.1% | ✓ |
+| 2020-08-28 | $135.54 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.46 | 3.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.8% | -34.8pp | +1.7% | ✓ |
+| 2020-09-04 | $131.99 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.37 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.8% | -33.6pp | +3.4% | ✓ |
+| 2020-09-11 | $131.75 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.36 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.6% | -37.8pp | +2.7% | ✓ |
+| 2020-09-18 | $128.63 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.29 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.8% | -36.0pp | +4.0% | ✓ |
+| 2020-09-25 | $124.00 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.20 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.8% | -35.3pp | +6.8% | ✓ |
+| 2020-10-02 | $122.55 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.15 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.0% | -33.6pp | +6.8% | ✓ |
+| 2020-10-09 | $124.98 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.21 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.3% | -30.3pp | +3.5% | ✓ |
+| 2020-10-16 | $126.81 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.25 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.5% | -31.9pp | +0.8% | ✓ |
+| 2020-10-23 | $128.35 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.28 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.5% | -32.2pp | -1.5% | ✓ |
+| 2020-10-30 | $121.25 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.00 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.6% | -35.4pp | +3.1% | ✓ |
+| 2020-11-06 | $127.46 | The Walt Disney Company, Q3 fiscal 2020 results | 1.35 | -2.26 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.9% | -32.7pp | -3.0% | ✓ |
+| 2020-11-13 | $138.36 | The Walt Disney Company, Q4 and full-year fiscal 2020 results | 1.55 | -2.39 | 5.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -31.3% | -45.9pp | -11.7% | ✓ |
+| 2020-11-20 | $141.07 | The Walt Disney Company, Q4 and full-year fiscal 2020 results | 1.55 | -2.45 | 8.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -34.9% | -49.7pp | -14.3% | ✓ |
+| 2020-11-27 | $147.13 | The Walt Disney Company, Q4 and full-year fiscal 2020 results | 1.55 | -2.45 | 20.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.8% | -46.7pp | -18.4% | ✓ |
+| 2020-12-04 | $154.14 | The Walt Disney Company, Q4 and full-year fiscal 2020 results | 1.55 | -2.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -35.5% | -48.7pp | -22.7% | ✓ |
+| 2020-12-11 | $175.72 | The Walt Disney Company, Q4 and full-year fiscal 2020 results | 1.55 | -2.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -46.9% | -57.5pp | -32.9% | ✓ |
+| 2020-12-18 | $172.89 | The Walt Disney Company, Q4 and full-year fiscal 2020 results | 1.55 | -2.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -47.9% | -55.0pp | -32.4% | ✓ |
+| 2020-12-24 | $173.73 | The Walt Disney Company, Q4 and full-year fiscal 2020 results | 1.55 | -2.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -49.3% | -56.4pp | -33.4% | ✓ |
+| 2020-12-31 | $181.18 | The Walt Disney Company, Q4 and full-year fiscal 2020 results | 1.55 | -2.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.0% | -57.6pp | -36.8% | ✓ |
+| 2021-01-08 | $178.69 | The Walt Disney Company, Q4 and full-year fiscal 2020 results | 1.55 | -2.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -47.4% | -52.4pp | -36.6% | ✓ |
+| 2021-01-15 | $171.44 | The Walt Disney Company, Q4 and full-year fiscal 2020 results | 1.55 | -2.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -42.0% | -51.3pp | -34.6% | ✓ |
+| 2021-01-22 | $172.78 | The Walt Disney Company, Q4 and full-year fiscal 2020 results | 1.55 | -2.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -40.1% | -46.6pp | -35.6% | ✓ |
+| 2021-01-29 | $168.17 | The Walt Disney Company, Q4 and full-year fiscal 2020 results | 1.55 | -2.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -34.9% | -47.7pp | -34.2% | ✓ |
+| 2021-02-05 | $181.16 | The Walt Disney Company, Q4 and full-year fiscal 2020 results | 1.55 | -2.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -38.9% | -48.3pp | -39.2% | ✓ |
+| 2021-02-12 | $187.67 | The Walt Disney Company, Q1 fiscal 2021 results | 1.35 | -2.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -42.4% | -49.4pp | -41.7% | ✓ |
+| 2021-02-19 | $183.65 | The Walt Disney Company, Q1 fiscal 2021 results | 1.35 | -2.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -42.7% | -50.2pp | -41.0% | ✓ |
+| 2021-02-26 | $189.04 | The Walt Disney Company, Q1 fiscal 2021 results | 1.35 | -2.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -46.9% | -54.3pp | -43.0% | ✓ |
+| 2021-03-05 | $189.99 | The Walt Disney Company, Q1 fiscal 2021 results | 1.35 | -2.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -46.8% | -55.3pp | -43.8% | ✓ |
+| 2021-03-12 | $197.16 | The Walt Disney Company, Q1 fiscal 2021 results | 1.35 | -2.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.5% | -53.5pp | -46.2% | ✓ |
+| 2021-03-19 | $191.14 | The Walt Disney Company, Q1 fiscal 2021 results | 1.35 | -2.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -51.2% | -54.5pp | -45.0% | ✓ |
+| 2021-03-26 | $185.92 | The Walt Disney Company, Q1 fiscal 2021 results | 1.35 | -2.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -49.4% | -52.4pp | -43.9% | ✓ |
+| 2021-04-01 | $188.97 | The Walt Disney Company, Q1 fiscal 2021 results | 1.35 | -2.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -47.0% | -52.3pp | -45.2% | ✓ |
+| 2021-04-09 | $187.89 | The Walt Disney Company, Q1 fiscal 2021 results | 1.35 | -2.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -46.8% | -49.2pp | -45.3% | ✓ |
+| 2021-04-16 | $187.26 | The Walt Disney Company, Q1 fiscal 2021 results | 1.35 | -2.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -46.7% | -48.4pp | -45.4% | ✓ |
+| 2021-04-23 | $183.02 | The Walt Disney Company, Q1 fiscal 2021 results | 1.35 | -2.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -45.6% | -47.4pp | -44.4% | ✓ |
+| 2021-04-30 | $186.02 | The Walt Disney Company, Q1 fiscal 2021 results | 1.35 | -2.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -44.9% | -47.5pp | -45.5% | ✓ |
+| 2021-05-07 | $184.84 | The Walt Disney Company, Q1 fiscal 2021 results | 1.35 | -2.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -45.6% | -46.3pp | -45.2% | ✓ |
+| 2021-05-14 | $173.70 | The Walt Disney Company, Q2 fiscal 2021 results | 1.75 | -2.25 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -47.0% | -48.8pp | -41.8% | ✓ |
+| 2021-05-21 | $172.40 | The Walt Disney Company, Q2 fiscal 2021 results | 1.75 | -2.25 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -47.0% | -50.9pp | -41.5% | ✓ |
+| 2021-05-28 | $178.65 | The Walt Disney Company, Q2 fiscal 2021 results | 1.75 | -2.25 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -50.6% | -53.5pp | -43.8% | ✓ |
+| 2021-06-04 | $177.18 | The Walt Disney Company, Q2 fiscal 2021 results | 1.75 | -2.25 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -48.8% | -52.9pp | -43.5% | ✓ |
+| 2021-06-11 | $177.38 | The Walt Disney Company, Q2 fiscal 2021 results | 1.75 | -2.25 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -48.2% | -52.4pp | -43.7% | ✓ |
+| 2021-06-18 | $172.42 | The Walt Disney Company, Q2 fiscal 2021 results | 1.75 | -2.25 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -47.0% | -56.0pp | -42.1% | ✓ |
+| 2021-06-25 | $178.35 | The Walt Disney Company, Q2 fiscal 2021 results | 1.75 | -2.25 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -50.6% | -55.1pp | -44.1% | ✓ |
+| 2021-07-02 | $177.11 | The Walt Disney Company, Q2 fiscal 2021 results | 1.75 | -2.25 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -49.6% | -54.7pp | -43.8% | ✓ |
+| 2021-07-09 | $177.04 | The Walt Disney Company, Q2 fiscal 2021 results | 1.75 | -2.25 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -49.9% | -53.5pp | -43.8% | ✓ |
+| 2021-07-16 | $179.31 | The Walt Disney Company, Q2 fiscal 2021 results | 1.75 | -2.25 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -50.6% | -57.6pp | -44.6% | ✓ |
+| 2021-07-23 | $176.14 | The Walt Disney Company, Q2 fiscal 2021 results | 1.75 | -2.25 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -50.5% | -56.1pp | -43.7% | ✓ |
+| 2021-07-30 | $176.02 | The Walt Disney Company, Q2 fiscal 2021 results | 1.75 | -2.25 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -51.1% | -58.1pp | -43.9% | ✓ |
+| 2021-08-06 | $177.13 | The Walt Disney Company, Q2 fiscal 2021 results | 1.75 | -2.25 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -51.3% | -55.1pp | -44.5% | ✓ |
+| 2021-08-13 | $181.08 | The Walt Disney Company, Q3 fiscal 2021 results | 3.50 | +1.00 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -50.8% | -53.6pp | -45.9% | ✗ |
+| 2021-08-20 | $175.12 | The Walt Disney Company, Q3 fiscal 2021 results | 3.50 | +1.14 | 1.22x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -50.9% | -52.2pp | -44.5% | ✗ |
+| 2021-08-27 | $180.14 | The Walt Disney Company, Q3 fiscal 2021 results | 3.50 | +1.02 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -53.7% | -54.2pp | -46.4% | ✗ |
+| 2021-09-03 | $181.00 | The Walt Disney Company, Q3 fiscal 2021 results | 3.50 | +1.01 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -54.9% | -57.2pp | -47.0% | ✗ |
+| 2021-09-10 | $184.12 | The Walt Disney Company, Q3 fiscal 2021 results | 3.50 | +0.95 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -55.7% | -58.5pp | -48.2% | ✗ |
+| 2021-09-17 | $183.47 | The Walt Disney Company, Q3 fiscal 2021 results | 3.50 | +0.97 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -53.4% | -56.7pp | -48.3% | ✗ |
+| 2021-09-24 | $176.00 | The Walt Disney Company, Q3 fiscal 2021 results | 3.50 | +1.14 | 1.20x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -53.8% | -53.7pp | -46.3% | ✗ |
+| 2021-10-01 | $176.01 | The Walt Disney Company, Q3 fiscal 2021 results | 3.50 | +1.14 | 1.20x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -54.0% | -55.3pp | -46.5% | ✗ |
+| 2021-10-08 | $176.74 | The Walt Disney Company, Q3 fiscal 2021 results | 3.50 | +1.14 | 1.22x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -53.1% | -54.1pp | -47.0% | ✗ |
+| 2021-10-15 | $176.46 | The Walt Disney Company, Q3 fiscal 2021 results | 3.50 | +1.16 | 1.20x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -52.2% | -51.8pp | -47.0% | ✗ |
+| 2021-10-22 | $169.42 | The Walt Disney Company, Q3 fiscal 2021 results | 3.50 | +1.33 | 1.03x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -51.2% | -47.0pp | -45.0% | ✗ |
+| 2021-10-29 | $169.07 | The Walt Disney Company, Q3 fiscal 2021 results | 3.50 | +1.35 | 1.02x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -53.1% | -45.3pp | -45.1% | ✗ |
+| 2021-11-05 | $175.63 | The Walt Disney Company, Q3 fiscal 2021 results | 3.50 | +1.23 | 1.16x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -51.6% | -47.0pp | -47.4% | ✗ |
+| 2021-11-12 | $159.63 | The Walt Disney Company, Q4 and full-year fiscal 2021 results | 3.10 | -0.79 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -44.7% | -41.7pp | -42.2% | ✓ |
+| 2021-11-19 | $154.00 | The Walt Disney Company, Q4 and full-year fiscal 2021 results | 3.10 | -0.74 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -38.9% | -37.7pp | -40.1% | ✓ |
+| 2021-11-26 | $148.11 | The Walt Disney Company, Q4 and full-year fiscal 2021 results | 3.10 | -0.69 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -35.1% | -37.1pp | -37.8% | ✓ |
+| 2021-12-03 | $146.22 | The Walt Disney Company, Q4 and full-year fiscal 2021 results | 3.10 | -0.67 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -36.7% | -40.7pp | -37.0% | ✓ |
+| 2021-12-10 | $152.71 | The Walt Disney Company, Q4 and full-year fiscal 2021 results | 3.10 | -0.72 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -39.0% | -39.5pp | -39.7% | ✓ |
+| 2021-12-17 | $148.76 | The Walt Disney Company, Q4 and full-year fiscal 2021 results | 3.10 | -0.69 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -37.0% | -41.8pp | -38.1% | ✓ |
+| 2021-12-23 | $153.63 | The Walt Disney Company, Q4 and full-year fiscal 2021 results | 3.10 | -0.73 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -40.6% | -44.0pp | -40.0% | ✓ |
+| 2021-12-31 | $154.89 | The Walt Disney Company, Q4 and full-year fiscal 2021 results | 3.10 | -0.74 | infx | AVOID | STREAMING-EXPOSED, NOT CHEAP (RICH) | 8/8 RICH | -41.5% | -44.3pp | -40.5% | ✓ |

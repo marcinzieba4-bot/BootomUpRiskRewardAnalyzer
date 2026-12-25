@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  DIS  ·  The Walt Disney Company  ·  $191.14  ·  RETROSPECTIVE as of 2021-03-19
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.88  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2021-03-19; latest print Q1 FY21 (2021-02-12)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Disney Media and Enterta  $    37.6  $  37.6  $  41.8      +0.0      +4.2
+    new in FY20 (no prior year)
+  Disney Parks, Experience  $    13.3  $  13.3  $  14.7      +0.0      +1.4
+    new in FY20 (no prior year)
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    50.9  $  50.9  $  56.5      +0.0      +5.6
+  FY2021E = FY20 $65.39B × (1 − 22.2%: no Q2 FY21 revenue guide, Q1 FY21 revenue as reported, applied to the year); split pro rata to FY20 revenue by segment, $M (DI102)
+  Q1 FY21 (2021-02-12): total revenue $16.25B -22.2%; Linear Networks +2.1%, Disney Parks, Experiences and Products -52.7%;
+  segment operating margin 8.20% (-1094.3bp); after corporate costs 6.77% (-1123.6bp); EPS $0.02 vs $1.17, continuing operations
+  Segments: Disney Media and Entertainment Distribution revenue $12,661M vs $13,297M (-4.8%) (of which Linear Networks +2.1%, Direct-to-Consumer +73.0%, Content Sales/Licensing and Other -56.5%), operating income $1,451M vs $1,474M; Disney Parks, Experiences and Products revenue $3,588M vs $7,580M (-52.7%), operating income $(119M) vs $2,522M; corporate and unallocated shared expenses $232M vs $237M; items: EPS from continuing operations as reported; the company's $0.32 excludes, by its own per-share lines (a charge positive, a gain negative), Amortization of TFCF and Hulu intangible assets and fair value step-up on film and television costs $0.25, Restructuring and impairment charges $0.05, and the amortization recurs
+  FY21: no EPS, revenue or margin guide in numbers (BASE takes Q1 FY21 revenue growth); the Q1 FY21 release, in words, display only: 'We’re confident that, with our robust pipeline of exceptional, high-quality content and the upcoming launch of our new Star-branded international general entertainment offering, we are well-positioned to achieve even greater success going forward'
+
+  FY2021E EPS check:  $50.9B × -2.7% pre-tax × (1−-62.5%) ÷ 1.823B  =  $-1.21  (FY2021E: no EPS guide in numbers, FY19's $6.26 stands, from continuing operations as reported; FY20 is excluded: a loss from continuing operations as reported, $(1.57) a share, and no figure excludes one-offs alone (the company's $2.02 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs); the check's margin is FY20's as reported, items included)
+  FY2023E BEAR check: $50.9B × -2.7% ÷ 1.801B  =  $-1.23  (scenario $4.89)
+  FY2023E BULL check: $56.5B × -2.3% ÷ 1.801B  =  $-1.16  (scenario $7.84)
+  Every 1pp of pre-tax margin ≈ $0.45 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Linear Networks revenue            -14.0%   ≥-3.0%    ≥9.0%   ≥23.0%     +2.1%  ◦ BASE  ██░░
+  Disney Parks, Experiences and Products revenue   -26.0%   ≥-8.0%   ≥10.0%   ≥21.0%    -52.7%  ⚠ BEAR  █░░░
+  Revenue growth                      -6.0%   ≥-1.0%    ≥5.0%   ≥14.0%    -22.2%  ⚠ BEAR  █░░░
+  Segment margin change             -970.0bp  ≥-480.0bp  ≥20.0bp  ≥320.0bp  -1094.3bp  ⚠ BEAR  █░░░
+  Operating margin change           -970.0bp  ≥-480.0bp  ≥10.0bp  ≥330.0bp  -1123.6bp  ⚠ BEAR  █░░░
+  Streaming: net effect on networks   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.35 / 4.00
+  Market composite:   3.93 / 4.00  (back-solved from $191 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.05  →  Gap -2.88  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenue -6.1%, Disney Media and Entertainment Distribution (no year-earlier figure on the new segments), Disney Parks, Experiences and Products (no year-earlier figure on the new segments); Q1 segment operating margin 8.20% (-1094bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 30.5x FY21E vs a 17.5x 10-yr ex-FY20 median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no Q2 FY21 revenue guide, Q1 FY21 revenue as reported -22.2% vs a 6.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Net debt $41.21B at January 2, 2021 (borrowings less cash and cash equivalents on the release's balance sheet), no dividend  (+0.30 × 15%  =  +0.045)
+    +  Own streaming, by the FY2020 10-K: 'In November 2019, the Company launched Disney+, a subscription-based DTC video streaming service with Disney, Pixar, Marvel, Star Wars and National Geographic branded content in the U.S. and four other countries and has expanded to select Western European countries in the Spring of 2020'  (+0.20 × 10%  =  +0.020)
+    -  Streaming against pay-TV: the Q1 FY21 release names 'fewer subscribers'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Linear Networks revenue              +2.1%    -14.0%  -16.1%  Advertising falls and ratings slip
+  Disney Parks, Experiences and Products revenue    -52.7%    -26.0%  +26.7%  Fewer guests, and each spends less
+  Revenue growth                      -22.2%     -6.0%  +16.2%  Films and consumer products weaken too
+  Segment margin change             -1094.3bp  -970.0bp  +124.3bp  Programming and park costs are fixed
+  Operating margin change           -1123.6bp  -970.0bp  +153.6bp  Corporate costs weigh as well
+  Streaming: net effect on networks    +2.0/4    +1.0/4  -1.0/4  Pay-TV loses subscribers faster than …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$75  (model)  /  $69 (defined)
+  Bear probability (proxy model):  65.1%
+
+  KEY TRIGGER: Linear Networks revenue growth went from +10.8% (Q4 FY20, Media Networks) to +2.1% (Q1 FY21);
+  the bear case needs advertising and travel to fall far enough that Disney Parks, Experiences and Products revenue
+  (-52.7% now) and the operating margin (-1123.6bp now) give way. By the 10-K, new distribution
+  channels and falling subscriber levels reach the networks first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.26  (FY2021E: no EPS guide in numbers, FY19's $6.26 stands, from continuing operations as reported; FY20 is excluded: a loss from continuing operations as reported, $(1.57) a share, and no figure excludes one-offs alone (the company's $2.02 also excludes the amortization of assets acquired with 21CF and Hulu, which recurs); the check's margin is FY20's as reported, items included)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2011 9.4x, 2012 12.5x, 2013 14.7x, 2014 15.9x, 2015 17.7x, 2016 15.5x, 2017 13.7x, 2018 13.9x, 2019 17.0x, 2020 18.9x, 2021 26.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $94/share
+  Current $191 vs Updated EPP $94:  +104%  ⚠ far above floor — large drawdown room
+  Bear $69 vs Updated EPP $94:  -27%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Linear Networks revenue                     -3.0       -5.1   BASE floor (vs +2 now)
+  Disney Parks, Experiences and Products revenue            -8.0      +44.7   BASE floor (vs -53 now)
+  Revenue growth                              -1.0      +21.2   BASE floor (vs -22 now)
+  Segment margin change                     -480.0     +614.3   BASE floor (vs -1094 now)
+  Operating margin change                   -480.0     +643.6   BASE floor (vs -1124 now)
+  Streaming: net effect on networks             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.26 × (1+0.0%)² = $6.26
+  At 17x P/E (conservative):  $106/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $106  (▼85 from $191)
+  Conservative total return:  -44% over 2yr  = -22%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (30.5x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2023E EPS of $11.24,
+  i.e. 34.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $81.09  –  $203.02  (at 90th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   41% annualized
+  Beta vs broad market: 1.09
+  1-sigma range (1yr):  $112  –  $270  ($191 ± 41%)
+  2-sigma range (1yr):  $34  –  $349
+  ────────────────────────────────────────────────────────────
+  Bear $69 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  A media and parks company with a 1.1 beta: the stock is +123% off its March
+  low while Linear Networks revenue growth went from +10.8% (Q4 FY20, Media Networks) to +2.1% (Q1 FY21).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.89  14.1x  $     69    65.1%      1.2%   +63.9pp  EPS -11.6%/yr (worst year FY11-FY19, capped at 0%); P/E to its 10th pct
+  BASE        3.85  17.5x  $     67    26.0%      4.3%   +21.7pp  EPS -21.6%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr ex-FY20 median
+  BULL        7.84  19.4x  $    152     7.5%     15.0%    -7.6pp  EPS +11.9%/yr (FY11-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.51  21.4x  $    204     1.4%     79.5%   -78.1pp  EPS +23.3%/yr (best 2-yr run FY11-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $77  /  Market EV: $189  /  Current: $191
+  Conservative EV (2yr, ④): $106 + $0.00 divs = $106 total value
+  Downside (→ Bear $69): 63.9%   Upside (→ Bull $152): -20.5%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $191 the market needs $253 in two years —
+  above the BULL case. That is a market composite of 3.93 against a model
+  read of 1.05: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +104%    -2.88  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +104%    -2.51  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +104%    -2.72  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +104%    -2.72  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +104%    -2.70  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +104%    -2.58  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +70%    -2.78  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +104%    -2.88  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY21 results (the next quarterly release) — the next read on Linear Networks revenue (+2.1% now); no revenue or EPS guide to read it against
+  (2) Segment operating margin — -1094.3bp in Q1 FY21: advertising, affiliate fees and guest spending against costs
+  (3) A FY21 guide — none in numbers; the Q1 FY21 release: 'We’re confident that, with our robust pipeline of exceptional, high-quality content and the upcoming launch of our new Star-branded international general entertainment offering, we are well-positioned to achieve even greater success going forward'
+  (4) Investments in parks, resorts and other property — $760M in the quarter against $1,338M a year earlier
+  (5) Capital return at 31x — no dividend; the release's cash flow statement lists no repurchase of common stock: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $94  |  ADD below ~$57  |  TRIM above $152
+════════════════════════════════════════════════════════════════════════
+

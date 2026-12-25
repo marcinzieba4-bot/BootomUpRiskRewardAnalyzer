@@ -1,0 +1,332 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DIS",
+ "company": "The Walt Disney Company",
+ "as_of": "2018-01-05",
+ "price_date": "2018-01-05",
+ "price": 111.62,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); media and parks signals",
+ "pit_profile": {
+  "kind": "DISRUPTION_EXPOSED",
+  "theme": "STREAMING",
+  "risk": 3,
+  "why": "DURABLE, the default for a company whose 10-K does not call its business cyclical (FY2017 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in four business segments: Media Networks, Parks and Resorts, Studio Entertainment, and Consumer Products & Interactive Media'. Its risk factors: 'A decline in economic activity in the U.S. and other regions of the world in which we do business can adversely affect demand for any of our businesses, thus reducing our revenue and earnings'; 'Changes in technology and in consumer consumption patterns may affect demand for our entertainment products, the revenue we can generate from these products or the cost of producing or distributing products'. Re-filed under STREAMING (scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): Media Networks revenue growth is -3.4% in Q4 FY17. The FY2017 10-K says 'This trend has impacted the business model for certain traditional forms of distribution, as evidenced by the industry-wide decline in ratings for broadcast television, the reduction in demand for home entertainment sales of theatrical content, the development of alternative distribution channels for broadcast and cable programming and declines in subscriber levels across the industry, including for a number of our networks', and the Q4 FY17 release says 'Affiliate revenue growth resulted from contractual rate increases, partially offset by a decline in subscribers'. The theme registry dates the market's pricing of streaming to 2015-08-04 (Disney lowers cable-network outlook on ESPN subscriber losses; media stocks sell off). Back to DURABLE when the multiple is above the 30th percentile and Media Networks revenue growth is -3% or more. The other live themes are outside the business (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2017 Form 10-K does not use the word cloud; ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2017 Form 10-K does not use the word e-commerce; ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2017 Form 10-K names neither climate change nor carbon)",
+  "theme_watch": [],
+  "evidence": [
+   "DI79",
+   "DI78"
+  ]
+ },
+ "classification": {
+  "quality_class": "STREAMING-EXPOSED, NOT CHEAP",
+  "quality_label": "✕ STREAMING-EXPOSED, NOT CHEAP",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DISRUPTION_EXPOSED",
+  "obsolescence_risk": 3,
+  "price_state": "RICH",
+  "quality_note": "DURABLE, the default for a company whose 10-K does not call its business cyclical (FY2017 Form 10-K): The Walt Disney Company 'is a diversified worldwide entertainment company with operations in four business segments: Media Networks, Parks and Resorts, Studio Entertainment, and Consumer Products & Interactive Media'. Its risk factors: 'A decline in economic activity in the U.S. and other regions of the world in which we do business can adversely affect demand for any of our businesses, thus reducing our revenue and earnings'; 'Changes in technology and in consumer consumption patterns may affect demand for our entertainment products, the revenue we can generate from these products or the cost of producing or distributing products'. Re-filed under STREAMING (scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): Media Networks revenue growth is -3.4% in Q4 FY17. The FY2017 10-K says 'This trend has impacted the business model for certain traditional forms of distribution, as evidenced by the industry-wide decline in ratings for broadcast television, the reduction in demand for home entertainment sales of theatrical content, the development of alternative distribution channels for broadcast and cable programming and declines in subscriber levels across the industry, including for a number of our networks', and the Q4 FY17 release says 'Affiliate revenue growth resulted from contractual rate increases, partially offset by a decline in subscribers'. The theme registry dates the market's pricing of streaming to 2015-08-04 (Disney lowers cable-network outlook on ESPN subscriber losses; media stocks sell off). Back to DURABLE when the multiple is above the 30th percentile and Media Networks revenue growth is -3% or more. The other live themes are outside the business (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2017 Form 10-K does not use the word cloud; ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2017 Form 10-K does not use the word e-commerce; ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2017 Form 10-K names neither climate change nor carbon). STREAMING-exposed franchise (obsolescence risk 3/5); price rich; Ratio B 3.72x; +40% to EPP floor; model-vs-market gap -1.88; conservative 2yr -15%.",
+  "theme": "STREAMING"
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.72,
+  "ratio_b_fmt": "3.72x",
+  "epp": 79.8,
+  "epp_gap_pct": 39.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.65,
+  "sca": -0.1,
+  "adj_composite": 1.55,
+  "market_composite": 3.43,
+  "adj_gap": -1.88,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -15.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.63,
+    "pe": 12.9,
+    "price": 47,
+    "desc": "EPS -20.2%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.65,
+    "pe": 16.4,
+    "price": 93,
+    "desc": "EPS -0.4%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.99,
+    "pe": 18.4,
+    "price": 129,
+    "desc": "EPS +10.7%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.66,
+    "pe": 19.8,
+    "price": 171,
+    "desc": "EPS +23.3%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.72,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -1.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.26,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 20.6,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -2.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.98,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -1.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.98,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -1.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.72,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -1.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.72,
+   "epp_gap_pct": 15.2,
+   "adj_gap": -1.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.72,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -1.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "DIS (retrospective, 2018-01-05) ✕ AVOID — Ratio B 3.72x (57.9% downside to Bear $47 / +15.6% upside to Bull $129) | Adj composite 1.55 vs market 3.43: gap -1.88 [OVERVALUED] | +40% above the EPP floor $80 (14x FY18E $5.70) | Conservative 2-yr case: -15.4% total (-7.7%/yr) | At 19.6x FY18E the 15% hurdle price $148 sits above the BULL case; Media Networks revenue -3.4% and Parks and Resorts revenue +6.4% in Q4 FY17, forward revenues -2.8% (no Q1 FY18 revenue guide, Q4 FY17 revenue as reported); streaming is a live disruption theme with a dated re-file: Media Networks revenue growth is -3.4% in Q4 FY17.",
+ "sources": [
+  {
+   "id": "DI79",
+   "published": "2017-11-24",
+   "filed": "accepted 2017-11-22 17:01 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2017 Form 10-K (accession 0001001039-17-000198)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103917000198/fy2017_q4x10k.htm",
+   "supports": "the FY2017 history vintage: 2013-2017; the business sentences"
+  },
+  {
+   "id": "DI78",
+   "published": "2017-11-10",
+   "filed": "accepted 2017-11-09 16:11 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2017 results (8-K) (accession 0001001039-17-000192)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103917000192/fy2017_q4x8kxcover.htm",
+   "supports": "the Q4 fiscal 2017 print and the fiscal 2017 figures"
+  },
+  {
+   "id": "DI72",
+   "published": "2016-11-25",
+   "filed": "accepted 2016-11-23 16:48 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2016 Form 10-K (accession 0001001039-16-000516)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103916000516/fy2016_q4x10k.htm",
+   "supports": "the FY2016 history vintage: 2012-2016; the business sentences"
+  },
+  {
+   "id": "DI71",
+   "published": "2016-11-11",
+   "filed": "accepted 2016-11-10 16:19 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2016 results (8-K) (accession 0001001039-16-000495)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103916000495/fy2016_q4x8kxcover.htm",
+   "supports": "the Q4 fiscal 2016 print and the fiscal 2016 figures"
+  },
+  {
+   "id": "DI65",
+   "published": "2015-11-27",
+   "filed": "accepted 2015-11-25 17:20 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2015 Form 10-K (accession 0001001039-15-000255)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103915000255/fy2015_q4x10k.htm",
+   "supports": "the FY2015 history vintage: 2011-2015; the business sentences"
+  },
+  {
+   "id": "DI64",
+   "published": "2015-11-06",
+   "filed": "accepted 2015-11-05 16:21 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2015 results (8-K) (accession 0001001039-15-000245)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103915000245/fy2015_q4x8kxcover.htm",
+   "supports": "the Q4 fiscal 2015 print and the fiscal 2015 figures"
+  },
+  {
+   "id": "DI58",
+   "published": "2014-11-20",
+   "filed": "accepted 2014-11-19 16:44 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2014 Form 10-K (accession 0001001039-14-000228)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103914000228/fy2014_q4x10k.htm",
+   "supports": "the FY2014 history vintage: 2010-2014; the business sentences"
+  },
+  {
+   "id": "DI57",
+   "published": "2014-11-07",
+   "filed": "accepted 2014-11-06 16:18 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2014 results (8-K) (accession 0001001039-14-000221)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103914000221/fy2014_q4x8kxcover.htm",
+   "supports": "the Q4 fiscal 2014 print and the fiscal 2014 figures"
+  },
+  {
+   "id": "DI52",
+   "published": "2013-11-21",
+   "filed": "accepted 2013-11-20 17:13 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2013 Form 10-K (accession 0001001039-13-000164)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103913000164/fy2013_q4x10k.htm",
+   "supports": "the FY2013 history vintage: 2009-2013; the business sentences"
+  },
+  {
+   "id": "DI51",
+   "published": "2013-11-08",
+   "filed": "accepted 2013-11-07 16:17 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2013 results (8-K) (accession 0001001039-13-000154)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103913000154/fy2013_q4x8kxcover.htm",
+   "supports": "the Q4 fiscal 2013 print and the fiscal 2013 figures"
+  },
+  {
+   "id": "DI46",
+   "published": "2012-11-23",
+   "filed": "accepted 2012-11-21 17:19 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2012 Form 10-K (accession 0001193125-12-479027)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312512479027/d405160d10k.htm",
+   "supports": "the FY2012 history vintage: 2008-2012; the business sentences"
+  },
+  {
+   "id": "DI45",
+   "published": "2012-11-09",
+   "filed": "accepted 2012-11-08 16:19 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2012 results (8-K) (accession 0001193125-12-460480)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312512460480/d434658d8k.htm",
+   "supports": "the Q4 fiscal 2012 print and the fiscal 2012 figures"
+  },
+  {
+   "id": "DI40",
+   "published": "2011-11-25",
+   "filed": "accepted 2011-11-23 17:05 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2011 Form 10-K (accession 0001193125-11-321340)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312511321340/d232174d10k.htm",
+   "supports": "the FY2011 history vintage: 2007-2011; the business sentences"
+  },
+  {
+   "id": "DI39",
+   "published": "2011-11-11",
+   "filed": "accepted 2011-11-10 16:28 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2011 results (8-K) (accession 0001193125-11-307001)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312511307001/d253675d8k.htm",
+   "supports": "the Q4 fiscal 2011 print and the fiscal 2011 figures"
+  },
+  {
+   "id": "DI34",
+   "published": "2010-11-26",
+   "filed": "accepted 2010-11-24 17:14 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, FY2010 Form 10-K (accession 0001193125-10-268910)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312510268910/d10k.htm",
+   "supports": "the FY2010 history vintage: 2006-2010; the business sentences"
+  },
+  {
+   "id": "DI33",
+   "published": "2010-11-15",
+   "filed": "accepted 2010-11-12 16:44 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2010 results (8-K) (accession 0001193125-10-258967)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312510258967/d8k.htm",
+   "supports": "the Q4 fiscal 2010 print and the fiscal 2010 figures"
+  },
+  {
+   "id": "DI25",
+   "published": "2009-11-13",
+   "filed": "accepted 2009-11-12 16:14 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q4 and full-year fiscal 2009 results (8-K) (accession 0001193125-09-232806)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312509232806/d8k.htm",
+   "supports": "the Q4 fiscal 2009 print and the fiscal 2009 figures; 2008 EPS excluding certain items as restated"
+  },
+  {
+   "id": "DI76",
+   "published": "2017-08-09",
+   "filed": "accepted 2017-08-08 16:08 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q3 fiscal 2017 results (8-K) (accession 0001001039-17-000140)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103917000140/fy2017_q3x8kxcover.htm",
+   "supports": "the Q3 fiscal 2017 print"
+  },
+  {
+   "id": "DI77",
+   "published": "2017-08-09",
+   "filed": "accepted 2017-08-08 17:03 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, Q3 fiscal 2017 Form 10-Q (accession 0001001039-17-000141)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103917000141/fy2017_q3x10qxdoc.htm",
+   "supports": "the $0.78 dividend for the first half of fiscal 2017"
+  },
+  {
+   "id": "DI10",
+   "published": "2007-06-14",
+   "filed": "accepted 2007-06-13 16:01 ET, after the close: counted from the next trading day",
+   "title": "The Walt Disney Company, completion of the ABC Radio merger (8-K) (accession 0001001039-07-000155)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103907000155/form8kjune13.htm",
+   "supports": "the distribution of the ABC Radio business"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-01-05",
+   "title": "Yahoo Finance daily prices, The Walt Disney Company common stock (NYSE: DIS) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DIS/history",
+   "supports": "close $111.62 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2019 after 2018 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}
