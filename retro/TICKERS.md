@@ -6681,7 +6681,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   A three-year window moves 116 classes, a five-year one 60, reported EPS 11, last year's EPS 11.
 <!-- BAX notes end -->
 <!-- GLW notes start -->
-  GLW (Corning Incorporated, NYSE: GLW, CIK 24741, hundred-and-ninety-ninth ticker): 2008-2017, 522 weekly dates (2008-01-04 to 2017-12-29), none refused. `gen_glw.py`, `gen_glw_2010.py`, `gen_glw_2014.py`, `build_glw.py`, own rule-T thresholds.
+  GLW (Corning Incorporated, NYSE: GLW, CIK 24741, hundred-and-ninety-ninth ticker): 2008-2021, 731 weekly dates (2008-01-04 to 2021-12-31), none refused. `gen_glw.py`, `gen_glw_2010.py`, `gen_glw_2014.py`, `build_glw.py`, own rule-T thresholds.
   Closes as traded; the annual reports' 48 quarterly highs and lows of 2003-2008 equal Yahoo's to the cent. The split of 2000 precedes the P/E window (from 2006).
   EPS is GAAP diluted from continuing operations: the company's figure excluding special items also removes the asbestos settlement's quarterly change in value, which recurs (the PPG rule, same settlement).
   2005 ($0.38 against $0.86) is distorted and takes the losses of 2001-2004 with it; 2008 ($3.32 against $1.53, valuation allowances released) is distorted by benefits and out from 2009-01-28. History: $1.16 and $1.34.
@@ -6696,6 +6696,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 (208 dates): the Korean display venture is consolidated from Q1 2014 and its sales stay in growth (the AVGO rule): all 22 CHEAP dates rest on them. EPS stays GAAP: $1.34, $1.73, $1.00.
   2016 ($3.23 against a core $1.55, a $2,676M untaxed gain on the Dow Corning exchange) is out by the mirror test, so 2015's $1.00 is the anchor to the end of 2017. CHEAP 22, FAIR 53, RICH 133 (every date from 2016-01-27).
   No sales guide. Growth less currency is that of core net sales (yen and won); a fourth quarter, which has no 10-Q, takes its release's figure from the release's day (`stated_in`). Four themes read on every 10-K, all out of scope.
+  2018-2021 (209 dates, `gen_glw_2018.py`): 2017 ($(0.66), a loss on the Tax Act's $1,755M, core $1.72) and 2020 ($0.54 against a core $1.39) are out as distorted. GAAP $1.00 (2015) is the anchor to 2019-01-25, then $1.13, $1.07, and $1.07 again through 2021.
+  2018 has a full-year sales guide ($11 billion, then $11.3 billion) and 2021 next-quarter guides, all of core sales, each read against core sales a year before (guide field `basis`). 2019 and 2020 have none: the latest quarter's growth less currency.
+  RICH and AVOID on all 209, in all eight robustness variants. Bought sales, currency, the guides and the company's EPS move 0 to 2 classes; the last four quarters' core EPS moves 58, a five-year window 46, 2016 at $3.23 52.
+  Samsung Display's preferred shares convert in April 2021 (Q2 EPS $(0.42)): 2021's one-off test must weigh it. EV and CRYPTO read and out of scope. The update of 2019-09-16 was never filed.
 <!-- GLW notes end -->
 <!-- AMAT notes start -->
   AMAT (Applied Materials, Inc., Nasdaq, CIK 6951, two-hundredth ticker) **2008-2009** (105 dates from 2008-01-04, none refused; `gen_amat.py`, `build_amat.py`, own rule-T thresholds). The fiscal year ends on the last Sunday of October.
