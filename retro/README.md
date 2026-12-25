@@ -126009,7 +126009,8 @@ count from 2014-02-21, 2015-02-27, 2016-02-26 and 2017-02-24 (the second and the
 - **Kind DURABLE, risk 2:** "cyclical" is in none of the four 10-Ks. **Themes, all out of scope:** cloud computing is named from the FY2014 10-K, as a risk to Baxter's own data; electronic commerce and streaming are in none; climate change is named only
   for the emissions of its own plants. Asserted for each 10-K; the watch list stays empty.
 - **The Tax Act** (signed 2017-12-22) has no Baxter filing before the end of the range: it enters nothing here.
-- **Anachronisms:** Gambro (2012-12-04), BXLT (2015-06-09) and Claris Injectables (2017-02-01) join the list, each from its earliest hit under Baxter's CIK in EDGAR full-text search. (Search of the other tickers' models: pending.)
+- **Anachronisms:** Gambro (2012-12-04), BXLT (2015-06-09) and Claris Injectables (2017-02-01) join the list, each from its earliest hit under Baxter's CIK in EDGAR full-text search. Of the 177,855 distinct models of all
+  tickers on this branch (all fetched and searched with the validator's own pattern) only BAX's hold one, none before its date.
 
 **Results.** CHEAP 88, FAIR 18, RICH 102; BUY 86, ACCUMULATE 22, WATCHLIST 12, AVOID 88.
 
