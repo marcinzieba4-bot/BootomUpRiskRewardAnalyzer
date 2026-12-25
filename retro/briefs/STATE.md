@@ -39,3 +39,4 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 
 - 2026-12-25, FNMA (its own answer to the first question, accepted): usable years 1998-2006; FY2007 and FY2008 are losses, so FY2006's EPS of 3.64 anchors every date of 2008-2009; 105 dates, none refused. From September 2008 the P/E is about 0.2-0.5x a 2006 EPS: the classes say little there. Tell the owner.
 - 2026-12-25, AIG (its own answer to the first question, accepted): 105 dates, none refused; FY2008 out as a loss, FY2007 kept at GAAP 2.39 (47.80 after the 1:20 split) and anchors every date from the Q4 2007 print. Same limit as FNMA: a pre-collapse anchor. Tell the owner.
+- 2026-12-25, HPQ scoring note (open, for the owner): Yahoo books the November 2015 separation as a 2202:1000 factor, so outcome windows that cross it count the separated business as reinvested in HPQ (two-year windows of the last 9 dates of 2013, three-year windows from November 2012). No shared code changed.
