@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "FDX",
+ "as_of": "2012-06-29",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (FDX, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2012-12-28",
+   "price": 90.39,
+   "dividends": 0.28,
+   "total_return_pct": -1.0,
+   "benchmark_total_return_pct": 4.2,
+   "excess_pct": -5.2,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2013-06-28",
+   "price": 98.58,
+   "dividends": 0.57,
+   "total_return_pct": 8.2,
+   "benchmark_total_return_pct": 20.3,
+   "excess_pct": -12.1,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2014-06-27",
+   "price": 151.41,
+   "dividends": 1.22,
+   "total_return_pct": 66.6,
+   "benchmark_total_return_pct": 49.0,
+   "excess_pct": 17.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2015-06-29",
+   "price": 171.02,
+   "dividends": 2.07,
+   "total_return_pct": 88.9,
+   "benchmark_total_return_pct": 59.0,
+   "excess_pct": 30.0,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2014-06-26",
+   "price": 151.5
+  },
+  "low": {
+   "date": "2012-09-21",
+   "price": 84.39
+  },
+  "max_drawdown_pct": -15.8,
+  "return_to_avg_price_m12_m24_pct": 40.5
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}

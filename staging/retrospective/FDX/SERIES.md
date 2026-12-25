@@ -109,3 +109,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2009-12-18 | $84.95 | FedEx Q2 FY10 results | 1.55 | -2.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.1% | -13.6pp | +2.0% | ✓ |
 | 2009-12-24 | $82.57 | FedEx Q2 FY10 results | 1.55 | -2.10 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.0% | -12.6pp | +4.7% | ✓ |
 | 2009-12-31 | $83.45 | FedEx Q2 FY10 results | 1.55 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.2% | -15.7pp | +3.4% | ✓ |
+| 2010-01-08 | $84.99 | FedEx Q2 FY10 results | 1.55 | -2.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.7% | -14.0pp | +1.3% | ✓ |
+| 2010-01-15 | $85.11 | FedEx Q2 FY10 results | 1.55 | -2.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.3% | -10.3pp | +1.1% | ✓ |
+| 2010-01-22 | $80.29 | FedEx Q2 FY10 results | 1.55 | -2.04 | 80.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.3% | -10.0pp | +7.1% | ✓ |
+| 2010-01-29 | $78.35 | FedEx Q2 FY10 results | 1.55 | -1.98 | 15.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.9% | -7.4pp | +9.7% | ✓ |
+| 2010-02-05 | $76.69 | FedEx Q2 FY10 results | 1.55 | -1.93 | 10.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.6% | -6.1pp | +12.1% | ✓ |
+| 2010-02-12 | $78.55 | FedEx Q2 FY10 results | 1.55 | -1.98 | 16.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.5% | -6.3pp | +9.5% | ✓ |
+| 2010-02-19 | $81.76 | FedEx Q2 FY10 results | 1.55 | -2.06 | 244.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.9% | -12.2pp | +5.1% | ✓ |
+| 2010-02-26 | $84.76 | FedEx Q2 FY10 results | 1.55 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.6% | -20.4pp | +1.4% | ✓ |
+| 2010-03-05 | $86.95 | FedEx Q2 FY10 results | 1.55 | -2.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.1% | -18.8pp | -1.1% | ✓ |
+| 2010-03-12 | $86.18 | FedEx Q2 FY10 results | 1.55 | -2.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.1% | -16.2pp | -0.2% | ✓ |
+| 2010-03-19 | $91.05 | FedEx Q3 FY10 results | 2.55 | -1.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.3% | -20.4pp | -5.4% | ✓ |
+| 2010-03-26 | $91.35 | FedEx Q3 FY10 results | 2.55 | -1.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.6% | -23.1pp | -5.6% | ✓ |
+| 2010-04-01 | $92.17 | FedEx Q3 FY10 results | 2.55 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.9% | -22.9pp | -6.5% | ✓ |
+| 2010-04-09 | $91.26 | FedEx Q3 FY10 results | 2.55 | -1.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.0% | -21.7pp | -5.6% | ✓ |
+| 2010-04-16 | $93.87 | FedEx Q3 FY10 results | 2.55 | -1.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.0% | -24.0pp | -8.4% | ✓ |
+| 2010-04-23 | $92.81 | FedEx Q3 FY10 results | 2.55 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.0% | -20.4pp | -7.4% | ✓ |
+| 2010-04-30 | $90.01 | FedEx Q3 FY10 results | 2.55 | -1.09 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.9% | -22.8pp | -4.6% | ✓ |
+| 2010-05-07 | $83.14 | FedEx Q3 FY10 results | 2.55 | -0.91 | 21.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.7% | -19.0pp | +3.1% | ✓ |
+| 2010-05-14 | $85.91 | FedEx Q3 FY10 results | 2.55 | -0.98 | 699.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.3% | -18.8pp | -0.3% | ✓ |
+| 2010-05-21 | $83.06 | FedEx Q3 FY10 results | 2.55 | -0.91 | 20.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.6% | -19.9pp | +2.9% | ✓ |
+| 2010-05-28 | $83.49 | FedEx Q3 FY10 results | 2.55 | -0.91 | 24.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.1% | -17.2pp | +2.3% | ✓ |
+| 2010-06-04 | $79.37 | FedEx Q3 FY10 results | 2.55 | -0.80 | 8.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.6% | -16.0pp | +7.5% | ✓ |
+| 2010-06-11 | $80.63 | FedEx Q3 FY10 results | 2.55 | -0.83 | 10.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.2% | -16.1pp | +5.9% | ✓ |
+| 2010-06-17 | $78.11 | FedEx Q4 FY10 results | 3.30 | +1.79 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.5% | -11.2pp | +9.3% | ✗ |
+| 2010-06-25 | $75.96 | FedEx Q4 FY10 results | 3.30 | +1.85 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.3% | -8.2pp | +12.4% | ✗ |
+| 2010-07-02 | $71.41 | FedEx Q4 FY10 results | 3.30 | +1.92 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +29.6% | -9.0pp | +19.4% | ✗ |
+| 2010-07-09 | $74.22 | FedEx Q4 FY10 results | 3.30 | +1.87 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.2% | -5.9pp | +14.8% | ✗ |
+| 2010-07-16 | $74.61 | FedEx Q4 FY10 results | 3.30 | +1.86 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.6% | -7.2pp | +14.1% | ✗ |
+| 2010-07-23 | $78.96 | FedEx Q4 FY10 results | 3.30 | +1.74 | 0.86x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.3% | -12.7pp | +7.8% | ✗ |
+| 2010-07-30 | $82.55 | FedEx Q4 FY10 results | 3.30 | +1.61 | 0.98x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +11.5% | -19.0pp | +3.1% | ✗ |
+| 2010-08-06 | $85.32 | FedEx Q4 FY10 results | 3.30 | +1.48 | 1.09x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +6.8% | -22.0pp | -0.1% | ✗ |
+| 2010-08-13 | $80.80 | FedEx Q4 FY10 results | 3.30 | +1.68 | 0.92x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.9% | -24.8pp | +5.7% | ✗ |
+| 2010-08-20 | $81.23 | FedEx Q4 FY10 results | 3.30 | +1.66 | 0.94x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.0% | -25.0pp | +5.4% | ✗ |
+| 2010-08-27 | $80.46 | FedEx Q4 FY10 results | 3.30 | +1.68 | 0.91x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.6% | -26.6pp | +6.8% | ✗ |
+| 2010-09-03 | $82.75 | FedEx Q4 FY10 results | 3.30 | +1.61 | 0.99x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +7.1% | -24.8pp | +4.1% | ✗ |
+| 2010-09-10 | $84.16 | FedEx Q4 FY10 results | 3.30 | +1.55 | 1.04x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +5.8% | -27.6pp | +2.6% | ✗ |
+| 2010-09-17 | $82.28 | FedEx Q1 FY11 results | 3.20 | +1.65 | 0.86x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.8% | -24.7pp | +5.2% | ✗ |
+| 2010-09-24 | $84.23 | FedEx Q1 FY11 results | 3.20 | +1.58 | 0.92x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +2.3% | -29.1pp | +3.1% | ✗ |
+| 2010-10-01 | $85.64 | FedEx Q1 FY11 results | 3.20 | +1.52 | 0.97x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +0.5% | -30.1pp | +1.8% | ✗ |
+| 2010-10-08 | $88.69 | FedEx Q1 FY11 results | 3.20 | +1.37 | 1.08x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -1.4% | -31.0pp | -1.3% | ✗ |
+| 2010-10-15 | $89.62 | FedEx Q1 FY11 results | 3.20 | +1.32 | 1.12x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +2.3% | -24.6pp | -2.0% | ✗ |
+| 2010-10-22 | $88.86 | FedEx Q1 FY11 results | 3.20 | +1.35 | 1.09x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +4.1% | -21.5pp | -0.8% | ✗ |
+| 2010-10-29 | $87.72 | FedEx Q1 FY11 results | 3.20 | +1.42 | 1.06x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +4.6% | -19.2pp | +0.6% | ✗ |
+| 2010-11-05 | $90.00 | FedEx Q1 FY11 results | 3.20 | +1.29 | 1.16x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +4.3% | -15.6pp | -1.7% | ✗ |
+| 2010-11-12 | $87.32 | FedEx Q1 FY11 results | 3.20 | +1.44 | 1.05x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +4.4% | -15.1pp | +1.6% | ✗ |
+| 2010-11-19 | $86.79 | FedEx Q1 FY11 results | 3.20 | +1.48 | 1.03x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +1.5% | -18.6pp | +2.3% | ✗ |
+| 2010-11-26 | $87.50 | FedEx Q1 FY11 results | 3.20 | +1.43 | 1.06x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +2.3% | -20.9pp | +1.7% | ✗ |
+| 2010-12-03 | $95.00 | FedEx Q1 FY11 results | 3.20 | +1.04 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -6.1% | -25.5pp | -6.2% | ✗ |
+| 2010-12-10 | $93.98 | FedEx Q1 FY11 results | 3.20 | +1.08 | 1.37x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -2.5% | -21.3pp | -5.0% | ✗ |
+| 2010-12-17 | $93.07 | FedEx Q2 FY11 results | 2.55 | +0.23 | 1.65x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -1.1% | -20.5pp | -3.9% | ✗ |
+| 2010-12-23 | $93.01 | FedEx Q2 FY11 results | 2.55 | +0.23 | 1.65x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +0.8% | -17.4pp | -3.7% | ✗ |
+| 2010-12-31 | $93.01 | FedEx Q2 FY11 results | 2.55 | +0.23 | 1.65x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -1.7% | -17.5pp | -3.5% | ✗ |
+| 2011-01-07 | $93.15 | FedEx Q2 FY11 results | 2.55 | +0.22 | 1.66x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.8% | -16.5pp | -3.5% | ✗ |
+| 2011-01-14 | $95.83 | FedEx Q2 FY11 results | 2.55 | +0.09 | 1.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +3.8% | -14.2pp | -6.0% | ✓ |
+| 2011-01-21 | $93.34 | FedEx Q2 FY11 results | 2.55 | +0.21 | 1.67x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.1% | -11.9pp | -3.4% | ✓ |
+| 2011-01-28 | $90.48 | FedEx Q2 FY11 results | 2.55 | +0.34 | 1.52x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +15.0% | -6.9pp | -0.1% | ✓ |
+| 2011-02-04 | $91.74 | FedEx Q2 FY11 results | 2.55 | +0.28 | 1.60x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.9% | -4.5pp | -1.3% | ✓ |
+| 2011-02-11 | $95.42 | FedEx Q2 FY11 results | 2.55 | +0.09 | 1.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +12.2% | -6.1pp | -4.9% | ✓ |
+| 2011-02-18 | $98.32 | FedEx Q2 FY11 results | 2.55 | -0.08 | 2.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +9.3% | -8.0pp | -7.5% | ✓ |
+| 2011-02-25 | $89.88 | FedEx Q2 FY11 results | 2.55 | +0.36 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +15.9% | -1.0pp | +1.5% | ✓ |
+| 2011-03-04 | $88.69 | FedEx Q2 FY11 results | 2.55 | +0.42 | 1.41x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.5% | +0.8pp | +3.2% | ✓ |
+| 2011-03-11 | $90.71 | FedEx Q2 FY11 results | 2.55 | +0.30 | 1.53x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +19.7% | -3.9pp | +1.3% | ✓ |
+| 2011-03-18 | $89.28 | FedEx Q3 FY11 results | 2.50 | +0.04 | 1.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +21.4% | -4.5pp | +3.2% | ✓ |
+| 2011-03-25 | $90.28 | FedEx Q3 FY11 results | 2.50 | -0.02 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +8.7% | -13.8pp | +2.2% | ✓ |
+| 2011-04-01 | $95.00 | FedEx Q3 FY11 results | 2.50 | -0.29 | 2.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +4.1% | -17.5pp | -2.8% | ✓ |
+| 2011-04-08 | $91.16 | FedEx Q3 FY11 results | 2.50 | -0.07 | 2.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +5.7% | -16.3pp | +1.4% | ✓ |
+| 2011-04-15 | $92.58 | FedEx Q3 FY11 results | 2.50 | -0.17 | 2.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +3.5% | -18.4pp | +0.1% | ✓ |
+| 2011-04-21 | $93.94 | FedEx Q3 FY11 results | 2.50 | -0.24 | 2.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -0.5% | -21.1pp | -1.3% | ✓ |
+| 2011-04-29 | $95.67 | FedEx Q3 FY11 results | 2.50 | -0.33 | 2.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.9% | -21.9pp | -3.0% | ✓ |
+| 2011-05-06 | $95.65 | FedEx Q3 FY11 results | 2.50 | -0.33 | 2.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +1.7% | -23.2pp | -2.9% | ✓ |
+| 2011-05-13 | $93.58 | FedEx Q3 FY11 results | 2.50 | -0.22 | 2.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +6.7% | -19.6pp | -0.5% | ✓ |
+| 2011-05-20 | $93.82 | FedEx Q3 FY11 results | 2.50 | -0.24 | 2.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +9.0% | -20.3pp | -0.4% | ✓ |
+| 2011-05-27 | $91.90 | FedEx Q3 FY11 results | 2.50 | -0.12 | 2.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +7.6% | -20.6pp | +1.9% | ✓ |
+| 2011-06-03 | $90.15 | FedEx Q3 FY11 results | 2.50 | -0.01 | 1.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +9.6% | -20.9pp | +4.0% | ✓ |
+| 2011-06-10 | $85.38 | FedEx Q3 FY11 results | 2.50 | +0.25 | 1.57x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.8% | -16.9pp | +10.1% | ✗ |
+| 2011-06-17 | $86.99 | FedEx Q3 FY11 results | 2.50 | +0.17 | 1.70x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.4% | -19.1pp | +8.3% | ✗ |
+| 2011-06-23 | $92.96 | FedEx Q4 FY11 results | 2.60 | +1.11 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.9% | -23.7pp | +1.5% | ✗ |
+| 2011-07-01 | $96.52 | FedEx Q4 FY11 results | 2.60 | +1.05 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.6% | -21.4pp | -2.0% | ✗ |
+| 2011-07-08 | $97.56 | FedEx Q4 FY11 results | 2.60 | +1.03 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.4% | -24.0pp | -3.0% | ✗ |
+| 2011-07-15 | $92.20 | FedEx Q4 FY11 results | 2.60 | +1.32 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.7% | -18.6pp | +3.0% | ✗ |
+| 2011-07-22 | $92.79 | FedEx Q4 FY11 results | 2.60 | +1.11 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.3% | -13.1pp | +2.6% | ✗ |
+| 2011-07-29 | $86.88 | FedEx Q4 FY11 results | 2.60 | +1.40 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.3% | -14.8pp | +10.0% | ✗ |
+| 2011-08-05 | $82.36 | FedEx Q4 FY11 results | 2.60 | +1.46 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +34.2% | -13.0pp | +16.5% | ✓ |
+| 2011-08-12 | $80.48 | FedEx Q4 FY11 results | 2.60 | +1.49 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.9% | -11.4pp | +19.7% | ✓ |
+| 2011-08-19 | $73.16 | FedEx Q4 FY11 results | 2.60 | +1.59 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.0% | -1.6pp | +32.2% | ✓ |
+| 2011-08-26 | $75.72 | FedEx Q4 FY11 results | 2.60 | +1.56 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +49.4% | +3.6pp | +28.2% | ✓ |
+| 2011-09-02 | $74.90 | FedEx Q4 FY11 results | 2.60 | +1.57 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.8% | +0.8pp | +30.1% | ✓ |
+| 2011-09-09 | $73.40 | FedEx Q4 FY11 results | 2.60 | +1.59 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.2% | +0.4pp | +33.3% | ✓ |
+| 2011-09-16 | $76.40 | FedEx Q4 FY11 results | 2.60 | +1.55 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.9% | +0.3pp | +28.6% | ✓ |
+| 2011-09-23 | $67.30 | FedEx Q1 FY12 results | 2.40 | +1.43 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.4% | +17.2pp | +46.9% | ✓ |
+| 2011-09-30 | $67.68 | FedEx Q1 FY12 results | 2.40 | +1.42 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.3% | +16.3pp | +46.9% | ✓ |
+| 2011-10-07 | $71.06 | FedEx Q1 FY12 results | 2.40 | +1.37 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +61.6% | +11.5pp | +40.7% | ✓ |
+| 2011-10-14 | $75.74 | FedEx Q1 FY12 results | 2.40 | +1.31 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.8% | +9.2pp | +32.7% | ✓ |
+| 2011-10-21 | $79.34 | FedEx Q1 FY12 results | 2.40 | +1.26 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +62.0% | +16.3pp | +27.5% | ✓ |
+| 2011-10-28 | $84.25 | FedEx Q1 FY12 results | 2.40 | +1.19 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +58.6% | +16.7pp | +21.0% | ✓ |
+| 2011-11-04 | $82.01 | FedEx Q1 FY12 results | 2.40 | +1.22 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.1% | +20.2pp | +25.2% | ✓ |
+| 2011-11-11 | $82.23 | FedEx Q1 FY12 results | 2.40 | +1.22 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +62.5% | +17.6pp | +25.9% | ✓ |
+| 2011-11-18 | $81.22 | FedEx Q1 FY12 results | 2.40 | +1.23 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.2% | +18.0pp | +28.6% | ✓ |
+| 2011-11-25 | $76.08 | FedEx Q1 FY12 results | 2.40 | +1.30 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +81.8% | +21.2pp | +38.5% | ✓ |
+| 2011-12-02 | $82.14 | FedEx Q1 FY12 results | 2.40 | +1.21 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.1% | +22.5pp | +29.3% | ✓ |
+| 2011-12-09 | $83.24 | FedEx Q1 FY12 results | 2.40 | +1.19 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.1% | +20.3pp | +28.8% | ✓ |
+| 2011-12-16 | $84.89 | FedEx Q2 FY12 results | 2.20 | +0.92 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.1% | +14.2pp | +27.4% | ✓ |
+| 2011-12-23 | $84.92 | FedEx Q2 FY12 results | 2.20 | +0.92 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +68.8% | +19.3pp | +28.5% | ✓ |
+| 2011-12-30 | $83.51 | FedEx Q2 FY12 results | 2.20 | +0.94 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.7% | +21.0pp | +31.6% | ✓ |
+| 2012-01-06 | $85.49 | FedEx Q2 FY12 results | 2.20 | +0.91 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.6% | +15.8pp | +29.4% | ✓ |
+| 2012-01-13 | $90.37 | FedEx Q2 FY12 results | 2.20 | +0.82 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +56.7% | +10.7pp | +23.4% | ✓ |
+| 2012-01-20 | $91.57 | FedEx Q2 FY12 results | 2.20 | +0.60 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +54.7% | +10.6pp | +22.6% | ✓ |
+| 2012-01-27 | $92.95 | FedEx Q2 FY12 results | 2.20 | +0.57 | 0.90x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +43.2% | +3.2pp | +21.5% | ✓ |
+| 2012-02-03 | $94.54 | FedEx Q2 FY12 results | 2.20 | +0.53 | 0.95x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +38.1% | +3.9pp | +20.1% | ✓ |
+| 2012-02-10 | $95.27 | FedEx Q2 FY12 results | 2.20 | +0.52 | 0.98x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +37.5% | -1.3pp | +19.7% | ✓ |
+| 2012-02-17 | $92.99 | FedEx Q2 FY12 results | 2.20 | +0.56 | 0.90x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +45.2% | +5.6pp | +23.2% | ✓ |
+| 2012-02-24 | $90.24 | FedEx Q2 FY12 results | 2.20 | +0.81 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.7% | +11.0pp | +27.5% | ✓ |
+| 2012-03-02 | $90.78 | FedEx Q2 FY12 results | 2.20 | +0.80 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.1% | +7.8pp | +27.3% | ✓ |
+| 2012-03-09 | $91.79 | FedEx Q2 FY12 results | 2.20 | +0.58 | 0.88x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +51.0% | +9.4pp | +26.5% | ✓ |
+| 2012-03-16 | $94.34 | FedEx Q2 FY12 results | 2.20 | +0.52 | 0.96x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +46.2% | +10.4pp | +23.7% | ✓ |
+| 2012-03-23 | $92.38 | FedEx Q3 FY12 results | 2.75 | +1.07 | 0.93x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +49.3% | +11.2pp | +27.1% | ✓ |
+| 2012-03-30 | $91.96 | FedEx Q3 FY12 results | 2.75 | +1.07 | 0.91x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +44.8% | +8.3pp | +28.4% | ✓ |
+| 2012-04-05 | $90.39 | FedEx Q3 FY12 results | 2.75 | +1.30 | 0.88x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +49.9% | +11.8pp | +31.4% | ✓ |
+| 2012-04-13 | $88.03 | FedEx Q3 FY12 results | 2.75 | +1.35 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.4% | +13.2pp | +35.8% | ✓ |
+| 2012-04-20 | $89.67 | FedEx Q3 FY12 results | 2.75 | +1.32 | 0.86x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +52.5% | +12.5pp | +34.1% | ✓ |
+| 2012-04-27 | $88.24 | FedEx Q3 FY12 results | 2.75 | +1.34 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.4% | +16.0pp | +37.2% | ✓ |
+| 2012-05-04 | $89.30 | FedEx Q3 FY12 results | 2.75 | +1.32 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.7% | +12.5pp | +36.6% | ✓ |
+| 2012-05-11 | $87.80 | FedEx Q3 FY12 results | 2.75 | +1.35 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.9% | +14.4pp | +39.7% | ✓ |
+| 2012-05-18 | $85.07 | FedEx Q3 FY12 results | 2.75 | +1.39 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.9% | +13.8pp | +45.1% | ✓ |
+| 2012-05-25 | $89.28 | FedEx Q3 FY12 results | 2.75 | +1.31 | 0.88x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +59.8% | +10.6pp | +39.2% | ✓ |
+| 2012-06-01 | $85.25 | FedEx Q3 FY12 results | 2.75 | +1.39 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.5% | +14.9pp | +46.6% | ✓ |
+| 2012-06-08 | $87.57 | FedEx Q3 FY12 results | 2.75 | +1.34 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +64.3% | +12.5pp | +43.8% | ✓ |
+| 2012-06-15 | $87.63 | FedEx Q3 FY12 results | 2.75 | +1.34 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +61.2% | +12.1pp | +44.7% | ✓ |
+| 2012-06-20 | $91.34 | FedEx Q4 FY12 results | 1.75 | +0.26 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.5% | +13.8pp | +39.7% | ✓ |
+| 2012-06-29 | $91.61 | FedEx Q4 FY12 results | 1.75 | +0.25 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.6% | +17.6pp | +40.5% | ✓ |
+| 2012-07-06 | $91.28 | FedEx Q4 FY12 results | 1.75 | +0.25 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.6% | +18.2pp | +42.0% | ✓ |
+| 2012-07-13 | $92.35 | FedEx Q4 FY12 results | 1.75 | +0.23 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +64.4% | +14.5pp | +41.4% | ✓ |
+| 2012-07-20 | $90.08 | FedEx Q4 FY12 results | 1.75 | +0.27 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +71.1% | +21.1pp | +46.0% | ✓ |
+| 2012-07-27 | $90.89 | FedEx Q4 FY12 results | 1.75 | +0.26 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.3% | +19.8pp | +45.7% | ✓ |
+| 2012-08-03 | $89.82 | FedEx Q4 FY12 results | 1.75 | +0.28 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +64.7% | +21.6pp | +48.4% | ✓ |
+| 2012-08-10 | $87.80 | FedEx Q4 FY12 results | 1.75 | +0.31 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.8% | +27.7pp | +52.6% | ✓ |
+| 2012-08-17 | $90.00 | FedEx Q4 FY12 results | 1.75 | +0.28 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.6% | +24.1pp | +49.8% | ✓ |
+| 2012-08-24 | $89.07 | FedEx Q4 FY12 results | 1.75 | +0.29 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.2% | +23.5pp | +52.3% | ✓ |
+| 2012-08-31 | $87.63 | FedEx Q4 FY12 results | 1.75 | +0.32 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.1% | +23.1pp | +55.7% | ✓ |
+| 2012-09-07 | $87.38 | FedEx Q4 FY12 results | 1.75 | +0.32 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +76.7% | +32.5pp | +56.9% | ✓ |
+| 2012-09-14 | $90.15 | FedEx Q4 FY12 results | 1.75 | +0.27 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.0% | +32.1pp | +53.1% | ✓ |
+| 2012-09-19 | $86.90 | FedEx Q1 FY13 results | 1.80 | +0.10 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +83.7% | +41.5pp | +59.7% | ✓ |
+| 2012-09-28 | $84.62 | FedEx Q1 FY13 results | 1.80 | +0.17 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +90.3% | +48.0pp | +65.1% | ✓ |
+| 2012-10-05 | $86.47 | FedEx Q1 FY13 results | 1.80 | +0.11 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +89.7% | +50.4pp | +62.6% | ✓ |
+| 2012-10-12 | $90.40 | FedEx Q1 FY13 results | 1.80 | -0.21 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +72.6% | +34.3pp | +56.5% | ✗ |
+| 2012-10-19 | $92.11 | FedEx Q1 FY13 results | 1.80 | -0.25 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +70.9% | +34.5pp | +54.3% | ✗ |
+| 2012-10-26 | $90.69 | FedEx Q1 FY13 results | 1.80 | -0.21 | 0.89x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +82.1% | +38.1pp | +57.4% | ✗ |
+| 2012-11-02 | $92.64 | FedEx Q1 FY13 results | 1.80 | -0.27 | 0.97x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +82.1% | +34.6pp | +54.8% | ✗ |
+| 2012-11-09 | $89.73 | FedEx Q1 FY13 results | 1.80 | -0.19 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +92.2% | +39.9pp | +60.6% | ✗ |
+| 2012-11-16 | $86.13 | FedEx Q1 FY13 results | 1.80 | +0.12 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +100.7% | +45.7pp | +68.2% | ✓ |
+| 2012-11-23 | $87.73 | FedEx Q1 FY13 results | 1.80 | +0.07 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +100.2% | +48.9pp | +65.9% | ✓ |
+| 2012-11-30 | $89.53 | FedEx Q1 FY13 results | 1.80 | +0.01 | 0.87x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +100.3% | +49.6pp | +63.2% | ✓ |
+| 2012-12-07 | $89.36 | FedEx Q1 FY13 results | 1.80 | +0.02 | 0.87x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +105.0% | +54.0pp | +64.5% | ✓ |
+| 2012-12-14 | $90.09 | FedEx Q1 FY13 results | 1.80 | -0.21 | 0.89x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +96.6% | +50.3pp | +64.0% | ✗ |
+| 2012-12-20 | $93.27 | FedEx Q2 FY13 results | 1.85 | -0.19 | 0.99x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +88.2% | +40.3pp | +59.1% | ✗ |
+| 2012-12-28 | $90.39 | FedEx Q2 FY13 results | 1.85 | -0.09 | 0.90x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +96.1% | +42.1pp | +64.8% | ✗ |
+| 2013-01-04 | $94.91 | FedEx Q2 FY13 results | 1.85 | -0.24 | 1.05x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +83.1% | +37.9pp | +57.5% | ✗ |
+| 2013-01-11 | $97.40 | FedEx Q2 FY13 results | 1.85 | -0.33 | 1.17x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +78.6% | +34.9pp | +54.1% | ✗ |
+| 2013-01-18 | $99.82 | FedEx Q2 FY13 results | 1.85 | -0.40 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +78.4% | +37.6pp | +51.0% | ✗ |
+| 2013-01-25 | $102.57 | FedEx Q2 FY13 results | 1.85 | -0.49 | 1.40x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +72.9% | +31.7pp | +47.6% | ✗ |
+| 2013-02-01 | $102.76 | FedEx Q2 FY13 results | 1.85 | -0.49 | 1.41x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +65.9% | +29.2pp | +48.1% | ✗ |
+| 2013-02-08 | $106.41 | FedEx Q2 FY13 results | 1.85 | -0.62 | 1.62x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +64.1% | +23.9pp | +43.8% | ✗ |
+| 2013-02-15 | $106.42 | FedEx Q2 FY13 results | 1.85 | -0.62 | 1.62x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +67.1% | +24.4pp | +44.5% | ✗ |
+| 2013-02-22 | $105.82 | FedEx Q2 FY13 results | 1.85 | -0.60 | 1.58x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +69.9% | +26.1pp | +46.1% | ✗ |
+| 2013-03-01 | $105.38 | FedEx Q2 FY13 results | 1.85 | -0.58 | 1.55x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +69.2% | +26.0pp | +47.5% | ✗ |
+| 2013-03-08 | $107.80 | FedEx Q2 FY13 results | 1.85 | -0.69 | 1.70x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +61.8% | +23.7pp | +44.9% | ✗ |
+| 2013-03-15 | $109.07 | FedEx Q2 FY13 results | 1.85 | -0.72 | 1.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +60.2% | +23.9pp | +43.8% | ✗ |
+| 2013-03-21 | $96.50 | FedEx Q3 FY13 results | 1.90 | -0.43 | 1.32x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +79.7% | +38.6pp | +63.3% | ✗ |
+| 2013-03-28 | $98.20 | FedEx Q3 FY13 results | 1.90 | -0.49 | 1.41x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +69.0% | +33.0pp | +61.2% | ✗ |
+| 2013-04-05 | $95.50 | FedEx Q3 FY13 results | 1.90 | -0.40 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +75.5% | +37.7pp | +66.4% | ✗ |
+| 2013-04-12 | $96.33 | FedEx Q3 FY13 results | 1.90 | -0.42 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +82.5% | +45.5pp | +65.8% | ✗ |
+| 2013-04-19 | $92.39 | FedEx Q3 FY13 results | 1.90 | -0.30 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +83.4% | +44.8pp | +73.5% | ✗ |
+| 2013-04-26 | $94.18 | FedEx Q3 FY13 results | 1.90 | -0.38 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +81.9% | +43.5pp | +70.9% | ✗ |
+| 2013-05-03 | $94.52 | FedEx Q3 FY13 results | 1.90 | -0.39 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +83.2% | +48.0pp | +71.0% | ✗ |
+| 2013-05-10 | $100.12 | FedEx Q3 FY13 results | 1.90 | -0.58 | 1.55x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +74.5% | +40.5pp | +62.2% | ✗ |
+| 2013-05-17 | $100.05 | FedEx Q3 FY13 results | 1.90 | -0.57 | 1.55x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +76.5% | +44.7pp | +63.0% | ✗ |
+| 2013-05-24 | $97.82 | FedEx Q3 FY13 results | 1.90 | -0.49 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +80.5% | +47.2pp | +67.4% | ✗ |
+| 2013-05-31 | $96.34 | FedEx Q3 FY13 results | 1.90 | -0.45 | 1.34x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +81.3% | +47.5pp | +70.5% | ✗ |
+| 2013-06-07 | $99.78 | FedEx Q3 FY13 results | 1.90 | -0.58 | 1.53x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +84.0% | +52.3pp | +65.4% | ✗ |
+| 2013-06-14 | $99.12 | FedEx Q3 FY13 results | 1.90 | -0.55 | 1.50x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +86.5% | +53.3pp | +67.3% | ✗ |
+| 2013-06-20 | $95.71 | FedEx Q4 FY13 results | 2.20 | +0.35 | 1.06x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +85.4% | +47.8pp | +73.9% | ✓ |
+| 2013-06-28 | $98.58 | FedEx Q4 FY13 results | 2.20 | +0.07 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +77.7% | +42.1pp | +69.4% | ✗ |
+| 2013-07-05 | $98.96 | FedEx Q4 FY13 results | 2.20 | +0.06 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +74.4% | +42.6pp | +69.0% | ✗ |
+| 2013-07-12 | $102.29 | FedEx Q4 FY13 results | 2.20 | -0.06 | 1.35x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +66.2% | +37.7pp | +63.8% | ✗ |
+| 2013-07-19 | $108.03 | FedEx Q4 FY13 results | 2.20 | -0.25 | 1.68x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +59.0% | +28.9pp | +55.5% | ✗ |
+| 2013-07-26 | $104.58 | FedEx Q4 FY13 results | 2.20 | -0.13 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +58.4% | +30.9pp | +60.9% | ✗ |
+| 2013-08-02 | $109.15 | FedEx Q4 FY13 results | 2.20 | -0.29 | 1.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +58.4% | +30.8pp | +54.6% | ✗ |
+| 2013-08-09 | $108.22 | FedEx Q4 FY13 results | 2.20 | -0.25 | 1.70x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +55.7% | +28.4pp | +56.3% | ✗ |
+| 2013-08-16 | $108.68 | FedEx Q4 FY13 results | 2.20 | -0.28 | 1.73x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +53.0% | +22.1pp | +56.0% | ✗ |
+| 2013-08-23 | $110.69 | FedEx Q4 FY13 results | 2.20 | -0.35 | 1.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +42.3% | +19.0pp | +53.3% | ✗ |
+| 2013-08-30 | $107.36 | FedEx Q4 FY13 results | 2.20 | -0.24 | 1.64x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +43.4% | +17.0pp | +58.1% | ✗ |
+| 2013-09-06 | $108.16 | FedEx Q4 FY13 results | 2.20 | -0.27 | 1.69x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +38.6% | +18.1pp | +56.8% | ✗ |
+| 2013-09-13 | $107.24 | FedEx Q4 FY13 results | 2.20 | -0.23 | 1.63x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +42.4% | +21.7pp | +58.2% | ✗ |
+| 2013-09-19 | $116.83 | FedEx Q1 FY14 results | 2.20 | -0.62 | 2.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +25.7% | +7.6pp | +45.1% | ✗ |
+| 2013-09-27 | $113.77 | FedEx Q1 FY14 results | 2.20 | -0.51 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +28.4% | +9.6pp | +48.8% | ✗ |
+| 2013-10-04 | $114.73 | FedEx Q1 FY14 results | 2.20 | -0.55 | 2.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +28.2% | +8.1pp | +47.2% | ✗ |
+| 2013-10-11 | $115.87 | FedEx Q1 FY14 results | 2.20 | -0.59 | 2.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +35.4% | +12.6pp | +45.7% | ✗ |
+| 2013-10-18 | $126.44 | FedEx Q1 FY14 results | 2.20 | -0.89 | 3.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.9% | +0.8pp | +33.5% | ✗ |
+| 2013-10-25 | $132.06 | FedEx Q1 FY14 results | 2.20 | -1.02 | 5.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.0% | -0.4pp | +27.8% | ✓ |
+| 2013-11-01 | $134.65 | FedEx Q1 FY14 results | 2.20 | -1.17 | 6.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.1% | -5.4pp | +25.2% | ✓ |
+| 2013-11-08 | $132.57 | FedEx Q1 FY14 results | 2.20 | -1.03 | 5.70x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.7% | +0.8pp | +27.0% | ✗ |
+| 2013-11-15 | $138.65 | FedEx Q1 FY14 results | 2.20 | -1.23 | 9.63x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.2% | -1.6pp | +21.3% | ✓ |
+| 2013-11-22 | $137.07 | FedEx Q1 FY14 results | 2.20 | -1.21 | 8.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.9% | +0.8pp | +22.5% | ✗ |
+| 2013-11-29 | $138.70 | FedEx Q1 FY14 results | 2.20 | -1.23 | 9.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.5% | -0.6pp | +20.9% | ✓ |
+| 2013-12-06 | $139.39 | FedEx Q1 FY14 results | 2.20 | -1.24 | 10.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.7% | -7.5pp | +20.0% | ✓ |
+| 2013-12-13 | $137.90 | FedEx Q1 FY14 results | 2.20 | -1.22 | 8.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.8% | -11.9pp | +20.9% | ✓ |
+| 2013-12-19 | $139.69 | FedEx Q2 FY14 results | 2.35 | -1.08 | 9.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.6% | -8.6pp | +18.9% | ✓ |
+| 2013-12-27 | $143.43 | FedEx Q2 FY14 results | 2.35 | -1.14 | 15.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.5% | -10.7pp | +15.5% | ✓ |
+| 2013-12-31 | $143.77 | FedEx Q2 FY14 results | 2.35 | -1.14 | 16.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.9% | -10.9pp | +15.1% | ✓ |
