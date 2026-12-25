@@ -6722,6 +6722,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013: 209 dates (2010-01-08 to 2013-12-31, none refused; `gen_tjx_2010.py`, `sens_tjx_2010.py`). The year ends on the Saturday nearest to 31 January from fiscal 2010 (fiscal 2013: 2013-02-02, 53 weeks). Two-for-one
   split, first `splits` record: announced 2012-01-06, effective 2012-02-03. EPS and quarterly margins leave out the closing of A.J. Wright: 2011 $3.49 ($3.30), 2012 $1.99 ($1.93). The 53rd week stays in (2013 $2.55).
   Guides are EPS ranges without one-offs; Q4 FY13's +15.1% on 14 weeks stands as reported. BEAR is flat from 2011-02-24. CHEAP 133, FAIR 40, RICH 36: a five-year window moves 88 classes, the 53rd week 17.
+  2014-2017: 208 dates (2014-01-10 to 2017-12-29, none refused; `gen_tjx_2014.py`, `sens_tjx_2014.py`). EPS without one-offs: 2014 $2.83 ($2.94, a tax benefit), 2015 $3.16 ($3.15), 2017 $3.53 ($3.46, a debt charge and
+  a pension settlement); 2016 $3.33. The charges' own lines are added back to the operating margin (`one_offs_k`). The fiscal 2018 guide keeps its 53rd week ($0.11). ECOMMERCE is on the watch list from 2015-01-02 in each
+  10-K's words (the WMT and TGT encoding; text only). RICH 199, CHEAP 9 (2017-06-23 to 2017-08-11, 2017-11-15; not robust): a three-year P/E window moves 123 classes, a five-year one 65, the anchor 9, the 53rd week 4.
 <!-- TJX notes end -->
 <!-- ALL notes start -->
   ALL (The Allstate Corporation, NYSE: ALL, CIK 899051), the two-hundred-and-third ticker, sits in `staging/retrospective/ALL` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
