@@ -125401,7 +125401,10 @@ Judgement calls that could carry hindsight:
 `PRINTS`, `GUIDES`, `GROUPS_WORDS` and `DIV`; the builder stops at a new theme, an event, a split or a loss until its encoding is decided. From 2009 the releases say "revenues" for net sales. The hindsight results are in
 `staging/retrospective/GD/FINDINGS.md`: hypotheses, never inputs.
 
-**Firewall result:** pending; it is run after this section is committed.
+**Firewall result** (2026-12-25, after the models and this section were committed and pushed, before any outcome): 2008-01-04 has no model before it; at the other 18 cutoffs 0 files changed and 0 models hold
+planted text (3 to 105 dates). The plants: a print with absurd figures and notes, absurd full-year actuals, a later vintage whose every text and figure the models quote is planted, later EPS and revenue guides, later
+growth words by group, a later dividend, event, split and name, and prices from the cutoff multiplied by ten. Positive controls: a print and a vintage planted on 2008-06-03 reach 2008-06-06 and not
+2008-05-30, and a print whose source is dated after AS_OF is refused.
 
 <!-- end of GD -->
 
