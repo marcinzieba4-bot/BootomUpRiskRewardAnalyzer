@@ -26,6 +26,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | STT | 2010-2013 | session_01XUZFMiVGjScb5aifM2iL3B | 12-25 21:20 | running |
 | PRU | 2010-2013 | session_01XUZFMjYjsSgraUPNMBNWzi | 12-25 21:20 | running |
 | AMAT | 2010-2013 | session_01XUZFMkxnGSPuAjk535aBvA | 12-25 21:20 | running |
+| BAX | 2010-2013 | session_01XUZFMkPsqq8K37kmNaDZBD | 12-25 21:22 | running |
 
 ## Decisions given to sessions
 
