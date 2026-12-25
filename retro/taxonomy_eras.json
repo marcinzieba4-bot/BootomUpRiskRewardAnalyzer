@@ -9768,6 +9768,12 @@
     "note": "Travelers' Canadian acquisition (TRV); the earliest EDGAR full-text search hit under CIK 86312 is the 8-K of 2013-06-10"
    },
    {
+    "term": "J. Malucelli",
+    "first_seen": "2010-11-08",
+    "approx": true,
+    "note": "Travelers' Brazilian surety investment (TRV); first in Travelers' 8-K of 2010-11-08 (its release of 2010-11-04) among the filings downloaded for that batch, so approx"
+   },
+   {
     "term": "Simply Business",
     "first_seen": "2017-04-20",
     "approx": true,

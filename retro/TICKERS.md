@@ -6510,4 +6510,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   over $867M of income), so history and window start with FY2005, which is kept narrowly. EPS is GAAP from continuing operations; operating income per share and every guide on it are display only.
   A short history from a hurricane year makes BULL and XBULL extreme (+52.5% to +100% a year in 2008). DURABLE, no live theme. CHEAP 66, RICH 34, FAIR 5. FY2004 kept would move 36 classes, FY2005
   excluded 33, the operating basis 20. Next range: the FY2009 10-K may restate full-year EPS; CLOUD needs a `theme_reads` entry from 2012-10-30. Details: `retro/README.md`, "TRV".
+  **2010-2013** (209 dates, none refused, 314 in all): the FY2009 10-K restates 2005-2008 EPS by one or two cents. No earnings guide after 2010. FY2011's $3.36 is kept: its catastrophe losses exceed its net income
+  but recur. It anchors 2012 and its fall is BEAR in 2013. Repurchases and deals (J. Malucelli, The Dominion of Canada) are `capital` text. CYCLICAL on the FY2009 and FY2010 10-Ks only. CLOUD out of scope.
+  RICH 131, CHEAP 46, FAIR 32. FY2011 excluded would move 14 classes, FY2005 excluded 75, FY2004 kept 69. Next range: last print Q3 2013, FY2013 10-K unread; the Dominion closing is in no filing yet.
 <!-- TRV notes end -->

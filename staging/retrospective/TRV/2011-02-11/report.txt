@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  TRV  ·  The Travelers Companies, Inc.  ·  $58.99  ·  RETROSPECTIVE as of 2011-02-11
+  Signal: ◐ WATCHLIST   Ratio B: 1.38x   Adj gap: -0.64  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2011-02-11; latest print Q4 2010 (2011-01-25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E revenue, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2011E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Business Insurance            $ 12.62  $12.62  $12.77    +0.00    +0.15
+    -1.9% net premiums earned in FY09
+  Financial, Prof. & Intl       $  3.83  $ 3.83  $ 3.88    +0.00    +0.05
+    -2.8% net premiums earned in FY09
+  Personal Insurance            $  8.19  $ 8.19  $ 8.29    +0.00    +0.10
+    +2.1% net premiums earned in FY09
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 24.64  $24.64  $24.94    +0.00    +0.30
+  FY2011E = FY10 $25.112B × (1 − 1.9%: the Q4 2010 revenue growth (no Q1 2011 guide), YoY, applied to the year (no FY11 revenue guide)); split pro rata to FY09 net premiums earned by segment (FY09 growth)
+  Q4 2010 (2011-01-25): total revenues $6.332B -1.9% YoY (-2.3% QoQ); net premiums earned +1.8% (written +0.9%); net investment income -0.5%;
+  combined ratio 90.6% (+720.0bp); pre-tax margin 18.90% (-886.9bp); book value per share +11.3%; EPS $1.95 vs $2.36
+  Revenue: total revenues $6,332M vs $6,456M a year earlier (-1.9%), net realized investment gains (losses) of $44M vs $189M in; net premiums earned $5,440M (+1.8%), net written premiums $5,234M (+0.9%), net investment income $809M (-0.5%); GAAP combined ratio 90.6% vs 83.4%, of which catastrophes +1.5 vs +0.3 points ($86M vs $16M pre-tax) and prior year reserve development -6.4 vs -9.4 points; quarter EPS $1.95 vs $2.36 (diluted); operating income per diluted share $1.89 vs $2.12, without net realized investment gains and losses (display only); 454.7M average diluted shares in the quarter; 434.6M shares outstanding vs 520.3M a year earlier; book value per share $58.47 vs $52.54
+  Q1 2011: no revenue, EPS or margin guide in numbers in any filing for FY11; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2011E EPS check:  $24.640B × 17.1% pre-tax × (1−25.3%) ÷ 0.455B  =  $6.94  (FY2011E: no EPS guide in numbers, FY10's $6.62 stands)
+  FY2013E BEAR check: $24.640B × 17.1% ÷ 0.384B  =  $8.22  (scenario $3.26)
+  FY2013E BULL check: $24.940B × 17.5% ÷ 0.384B  =  $8.52  (scenario $9.17)
+  Every 1pp of pre-tax margin ≈ $0.405 EPS ≈ $3.20/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net premiums earned growth             -8.0%     ≥2.0%    ≥12.0%    ≥52.0%     +1.8%  ⚠ BEAR  █░░░
+  Combined ratio (GAAP)               +2200.0bp  ≤1140.0bp   ≤80.0bp  ≤-2030.0bp  +720.0bp  ◦ BASE  ██░░
+  Net investment income growth          -20.0%    ≥-8.0%     ≥5.0%    ≥42.0%     -0.5%  ◦ BASE  ██░░
+  Book value per share growth           -69.0%   ≥-27.0%    ≥15.0%    ≥18.0%    +11.3%  ◦ BASE  ██░░
+  Pre-tax margin change               -2700.0bp  ≥-1320.0bp   ≥60.0bp  ≥1650.0bp  -886.9bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   2.41 / 4.00  (back-solved from $58.99 + 15% hurdle)
+  SCA adjustment:    -0.03  ·  EPP-distance adj +0.00  →  Adj composite 1.77  →  Gap -0.64  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 total revenues +1.8%, net premiums earned +0.1%, combined ratio 93.2%; Q4 combined ratio 90.6% (+720bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 8.9x FY11E vs a 7.9x 6.1-yr median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
+    -  Growth vs own history: Q4 2010 revenue growth (no Q1 2011 guide) -1.9% vs a 1.8% 5-yr median  (-0.37 × 20%  =  -0.074)
+    +  Book value $58.47 a share (+11.3% YoY) at the end of Q4 2010 (FY10 $58.47), dividend $1.44 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net premiums earned growth             +1.8%     -8.0%   -9.8%  Premiums shrink as prices soften or e…
+  Combined ratio (GAAP)               +720.0bp  +2200.0bp  +1480.0bp  Losses and expenses take more of prem…
+  Net investment income growth           -0.5%    -20.0%  -19.5%  Yields and invested assets fall
+  Book value per share growth           +11.3%    -69.0%  -80.3%  Investment marks and losses erode cap…
+  Pre-tax margin change               -886.9bp  -2700.0bp  -1813.1bp  Realized losses and claims outrun rev…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$36.03  (model)  /  $22.82 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: revenue went from +2.4% (Q3 2010) to -1.9% YoY (Q4 2010), -2.3% on the quarter before;
+  the bear case needs the combined ratio (+720.0bp YoY now) rising further
+  and book value (+11.3% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment marks show up in book value before they reach earnings.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.62  (FY2011E: no EPS guide in numbers, FY10's $6.62 stands)
+  Min viable P/E at panic:          7x  [median of calendar-year P/E lows: 2005 11.5x, 2006 6.9x, 2007 7.1x, 2008 6.3x, 2009 5.3x, 2010 7.2x, 2011 8.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $46.34/share
+  Current $58.99 vs Updated EPP $46.34:  +27%  moderate distance to floor
+  Bear $22.82 vs Updated EPP $46.34:  -51%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net premiums earned growth                     2.0       +0.2   BASE floor (vs +2 now)
+  Combined ratio (GAAP)                       1140.0     +420.0   BASE floor (vs +720 now)
+  Net investment income growth                  -8.0       -7.5   BASE floor (vs -0 now)
+  Book value per share growth                  -27.0      -38.3   BASE floor (vs +11 now)
+  Pre-tax margin change                      -1320.0     -433.1   BASE floor (vs -887 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.62 × (1+4.2%)² = $7.19
+  At 7x P/E (conservative):  $50.33/share
+  + Cumul. dividends (2yr):  +$2.97/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $50.33  (▼8.66 from $58.99)
+  Conservative total return:  -10% over 2yr  = -5%/yr
+
+  4.2% EPS growth is what is left once the premium multiple (8.9x)
+  mean-reverts to 7x. Breakeven at 7x needs FY2013E EPS of $8.00,
+  i.e. 10.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $47.69  –  $59.12  (at 99th pct of range)
+  Annual dividend:      $1.44/share  (yield 2.4%)
+  Realized vol:         18% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.73
+  1-sigma range (1yr):  $48.49  –  $69.49  ($58.99 ± 18%)
+  2-sigma range (1yr):  $37.99  –  $79.99
+  ────────────────────────────────────────────────────────────
+  Bear $22.82 requires:  ~3.4σ price move  (unusual — requires fundamental break)
+  An insurer whose earnings follow the underwriting cycle, catastrophes and markets: the stock is +23% off its May
+  low (52 weeks) while revenue went from +2.4% (Q3 2010) to -1.9% YoY (Q4 2010), -2.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        3.26    7.0x  $  22.82    29.4%     10.9%   +18.5pp  EPS -29.8%/yr (worst year FY05-FY10, capped at 0%); P/E to its 10th pct
+  BASE        7.47    7.9x  $  59.01    52.7%     38.1%   +14.5pp  EPS +6.2%/yr (Q4 revenue YoY + margin + buyback); P/E at its 6.1-yr median
+  BULL        9.17    9.3x  $  85.28    15.1%     42.9%   -27.8pp  EPS +17.7%/yr (FY05-FY10 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      15.48   13.1x  $ 202.79     2.9%      8.1%    -5.2pp  EPS +52.9%/yr (best 2-yr run FY05-FY10, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $56.44  /  Market EV: $77.95  /  Current: $58.99
+  Conservative EV (2yr, ④): $50.33 + $2.97 divs = $53.30 total value
+  Downside (→ Bear $22.82): 61.3%   Upside (→ Bull $85.28): 44.6%   Ratio B 1.38x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $58.99 the market needs $78.01 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.41 against a model
+  read of 1.77: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.38x     +27%    -0.64  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.56x     +27%    -0.27  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.83x     +27%    -1.07  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.23x     +27%    -0.59  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.55x     +27%    -0.70  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.38x     +27%    -0.34  MODESTLY OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.38x     -11%    -0.44  MODESTLY OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.38x     +27%    -0.49  MODESTLY OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2011 earnings (late April) — revenue against the Q4 2010 revenue growth (no Q1 2011 guide): -1.9% YoY
+  (2) Underwriting — the combined ratio was 90.6% in Q4 2010 (+720.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY11 guide — none in any filing: Travelers gives no earnings outlook in numbers for the year
+  (4) Book value — $58.47 a share at the end of Q4 2010 (+11.3% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 9x — dividend $1.44 a year, $0.36 a quarter ('The Board of Directors declared a regular quarterly dividend of $0.36 per common share.'); book value $58.47 a share at the end of Q4 2010; repurchases (Q4 2010 release): 'the company repurchased 95.7 million common shares for $5.0 billion'; 'has authorized an additional $5.0 billion of common share repurchases. This amount is in addition to the $1.5 billion remaining under previous authorizations as of December 31, 2010.'; deal (8-K of 2010-11-08): 'Travelers has entered into a definitive agreement to acquire approximately 43 percent of the common stock of J. Malucelli Participações em Seguros e Resseguros S.A., the market leader in Brazilian surety.'
+  ◐ WATCHLIST  |  EPP floor $46.34  |  ADD below ~$50.16  |  TRIM above $85.28
+════════════════════════════════════════════════════════════════════════
+
