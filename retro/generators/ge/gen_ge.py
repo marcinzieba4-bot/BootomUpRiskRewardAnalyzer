@@ -509,7 +509,7 @@ def vintage(sid, y, doc, kid, kdoc, why, nm, dq, dq_note, own, extra=""):
         "shares_note": "average diluted shares, millions" + (", on the share basis after the 3-for-1 split of 2000" if "1997" in sh else ""), "normalization": NORM + extra,
         "pe_window_start": f"{y - 9}-01-01", "prev_fy_op_margin": mg(*own["sp"][:2]), "prev_fy_op_margin_note": f"{k} total segment profit ${own['sp'][0]:,.0f}M / revenues ${own['sp'][1]:,.0f}M ({own['sp'][2]})",
         "check_pretax_margin": mg(own["pti"], own["rev"]), "check_pretax_note": f"{k} earnings from continuing operations before income taxes ${own['pti']:,.0f}M / revenues ${own['rev']:,.0f}M ({doc})",
-        "tax_rate": r4(own["tax"] / own["pti"]), "tax_note": f"{k} income taxes ${own['tax']:,.0f}M / earnings before income taxes ${own['pti']:,.0f}M ({doc})", "prev_fy_sales_growth": pct(rev[str(y - 1)], rev[str(y)]),
+        "tax_rate": r4(own["tax"] / own["pti"]), "tax_note": f"{k} income taxes ${own['tax']:,.0f}M / earnings before income taxes ${own['pti']:,.0f}M ({doc}{own.get('tax_how', '')})", "prev_fy_sales_growth": pct(rev[str(y - 1)], rev[str(y)]),
         "dividend_annual": round(dq * 4, 4), "dividend_note": dq_note, "cash_label": k, "cash_flow_b": own["cfo"], "cash_note": own["cfo_note"], "cash_return_text": own["ret"], "groups": nm[0], "groups_basis": nm[1],
         "margin_signal_name": "Pre-tax margin change", "kind": "DURABLE", "kind_text": "A diversified industrial and financial company",
         "why": why + f" The {kdoc} " + ("calls only its Plastics business cyclical, and that business had been sold" if y == 2006 else "does not call the business cyclical") + ", so DURABLE (the kind changes the class label only)"}
@@ -529,14 +529,15 @@ tax = lambda sid: -find(sid, "Provision for income taxes(?: \\(note \\d+\\))?", 
 W06 = f"'{BIZ06}' '{need('GE9K', ECON)}' (FY2006 10-K)."
 W07 = f"'{need('GE15K', BIZ07)}' '{need('GE15K', ECON)}' (FY2007 10-K)."
 W08 = f"'{need('GE23', BIZ07)}' '{need('GE23', FIN08)}' (FY2008 10-K)."
+TAX_HOW = "; the taxes are the difference between its earnings before and after them"
 g06 = (groups("GE9", OLD), "FY06 segment revenues (FY2006 10-K)")
 s06 = (SG["GE9"][2006]["sp"], SG["GE9"][2006]["rev"], "FY2006 10-K")
 VINT = [
     vintage("GE11", 2006, "8-K of October 12, 2007", "GE9K", "FY2006 10-K", W06, g06, 0.28, DIV[0]["note"],
-            dict(sp=s06, pti=ADJ1[2006]["pti"], rev=ADJ1[2006]["rev"], tax=ADJ1[2006]["pti"] - ADJ1[2006]["inc"], sources=["GE9"], **cash("GE9", 2006)),
+            dict(sp=s06, pti=ADJ1[2006]["pti"], rev=ADJ1[2006]["rev"], tax=ADJ1[2006]["pti"] - ADJ1[2006]["inc"], tax_how=TAX_HOW, sources=["GE9"], **cash("GE9", 2006)),
             " (2003: that year's earnings over its diluted shares, because the 8-K prints $1.26 after the $0.06 cumulative effect of accounting changes)"),
     vintage("GE13", 2006, "8-K of January 18, 2008", "GE9K", "FY2006 10-K", W06, g06, 0.31, DIV[1]["note"],
-            dict(sp=s06, pti=ADJ2[2006]["pti"], rev=ADJ2[2006]["rev"], tax=ADJ2[2006]["pti"] - ADJ2[2006]["inc"], sources=["GE9"], **cash("GE9", 2006))),
+            dict(sp=s06, pti=ADJ2[2006]["pti"], rev=ADJ2[2006]["rev"], tax=ADJ2[2006]["pti"] - ADJ2[2006]["inc"], tax_how=TAX_HOW, sources=["GE9"], **cash("GE9", 2006))),
 ]
 for sid, y, doc, kid, kdoc, why, nm, dq in (("GE15", 2007, "FY2007 10-K", "GE15K", "FY2007 10-K", W07, OLD, 0.31), ("GE20", 2007, "8-K of October 8, 2008", "GE15K", "FY2007 10-K", W07, NEW, 0.31),
                                             ("GE23", 2008, "FY2008 10-K", "GE23", "FY2008 10-K", W08, NEW, 0.31)):
