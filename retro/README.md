@@ -127226,7 +127226,7 @@ dividends, buybacks and deals and add no fact: their outlooks repeat the release
 - **Themes.** **GENAI** (2022-11-30): the 10-Ks for 2021 and 2022 never name artificial intelligence. The one for 2023 names it once, among growth drivers; those for 2024 and 2025 say it "is driving strong demand for fiber and connectivity products inside and between data centers". The theme's scope is AI in place of the product,
   so it is out of scope: a source of demand. **GLP1** (2023-08-08): no 10-K names an obesity drug. EV and the older themes read as before; no 10-K names an electric or battery vehicle (the 10-Q for Q2 2024 mentions "BEV adoption", as no obstacle to its filters).
 - **Kind DURABLE.** The FY2024 10-K speaks once of "a convergence of cyclical and secular trends" that adds to demand. That does not call the business cyclical (the CHTR reading). Label only.
-- **Anachronisms:** ten terms (AutoGrade, ColdForm, Gorilla Armor in two spellings, LivingHinge, the Springboard plan in two, EXTREME ULE, Photonics Market-Access, Glass Innovations), each from its first filing under the CIK. ANACH-PENDING: the search of the other tickers' models is running.
+- **Anachronisms:** ten terms (AutoGrade, ColdForm, Gorilla Armor in two spellings, LivingHinge, the Springboard plan in two, EXTREME ULE, Photonics Market-Access, Glass Innovations), each from its first filing under the CIK. All 181,919 models of every ticker in the base checkout were searched: none holds a term before its date.
 
 **Results.**
 
