@@ -30,8 +30,17 @@ or scored):
 The kind is DURABLE. No disruption theme in taxonomy_eras.json is live for a custody bank before 2012-10-30: the builder refuses any live
 theme it has no reading for, and any event, listing, company name, split or distribution until its encoding is decided.
 
+2010-2013 (decided before any of those models was built; retro/README.md, "STT 2010-2013"):
+  - from the Q4 2009 release (2010-01-20) the company's operating basis also leaves out the discount accretion on the former conduits' securities,
+    a recurring item, so its figures and goals from FY2010 on are text; FY2009 keeps the $4.11 of its own release, FY2010-FY2012 are GAAP;
+  - no other goal is in numbers: the last full year's EPS stands for the current year (the rollover rule) and the latest quarter's revenue growth
+    stands in for the forward growth (the UNP rule), except from 2010-07-07 to that quarter's release, when the company's early figure for
+    Q2 2010 revenue is the next quarter's guide ('quarter' on the guide);
+  - CLOUD, live from 2012-10-30, is read on the 10-K in force ('cloud_note', the USB encoding).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings print, where it is the
-first trading day after it. Every release of this range came before the open of a Tuesday or a Wednesday. A 10-Q or 8-K accepted during a
+first trading day after it. Every release came before the open: of a Tuesday or a Wednesday, and
+of a Friday on 2013-01-18, 2013-04-19 and 2013-07-19, which meet their own day's close (the ACN Good Friday rule). A 10-Q or 8-K accepted during a
 session is public before that day's close (2009-11-06, a Friday).
 
 Output goes to staging/retrospective/STT until the series is added to the archive (--out overrides).
@@ -174,6 +183,7 @@ def build(as_of, facts, raw, spx, engine, out):
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
+                     eps_company={**h["eps_company"], **({y: a["normalization_note"]} if a["eps_normalized"] != a["eps_gaap"] else {})},
                      prev_fy_op_margin=a["op_margin"], prev_fy_op_margin_note=a["op_margin_note"],
                      prev_fy_pretax_margin=a["pretax_margin"], prev_fy_pretax_margin_note=a["pretax_margin_note"],
                      prev_fy_sales_growth=a["sales_growth"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]}{adj(p)})',
@@ -193,23 +203,50 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── the company's goals for the current year: the latest numeric range of each, and the latest words on them ──
     mine = [g for g in guides if g["fy"] == cur_fy]
-    eg, rg = [g for g in mine if "eps" in g][-1:], [g for g in mine if "rev_growth" in g][-1:]
-    assert eg and rg, (as_of, f"no numeric goal for FY{cur_fy} is public: decide the fallback first (the last full year's EPS, the latest quarter's growth)")
-    eg, rg, words = eg[0], rg[0], mine[-1]
-    eps_now = eg["eps_mid"]
-    eps_label = (f"{fy_e}: the midpoint of the company's operating EPS goal, ${eg['eps'][0]:.2f}-{eg['eps'][1]:.2f}" if eg["eps"][0] != eg["eps"][1] else
-                 f"{fy_e}: the company's operating EPS goal, ${eg['eps'][0]:.2f}") + (
-                 f" ({_rng(eg['eps_growth'])} on ${eg['eps_base']:.2f})" if "eps_growth" in eg else "") + f", {eg['published']}"
-    fwd = [float(x) for x in rg["rev_growth"]]
-    fwd_label, fwd_short, fwd_period = f"FY{cur_fy} operating revenue goal (no {next_q} guide)", f"FY{cur_fy} revenue goal", f"FY{cur_fy}"
-    guide_text = (f"{next_q}: no revenue, EPS or margin guide for the quarter in any filing; the company's goals for {cur_fy} stand in (method r2's full-year fallback), "
-                  f"on its operating basis: {words['text']}")
-    if rg is not words:                                # the numeric ranges the words speak of
-        guide_text += f". The ranges: revenue growth {_rng(rg['rev_growth'])} ({rg['published']}), operating EPS ${eg['eps'][0]:.2f}-{eg['eps'][1]:.2f} ({eg['published']})"
-        guide_text += "; words leave the last numeric range (the ACN rule)"
-    fwd_comment = f"the year's operating revenue growth goal of {rg['published']} (no filing guides a quarter; method r2's fallback)"
-    fy_label = f"the FY{cur_fy} operating revenue goal of {rg['published']}, applied to the last year's revenue"
-    cat3 = (f"(3) A change in the {cur_fy} goals — revenue {_rng(rg['rev_growth'])} and operating EPS ${eps_now:.2f} at the midpoint; the company guides no quarter")
+    # a revenue figure for one quarter (an early figure before its release) is that quarter's guide alone, until the quarter is reported
+    quarter_guide = [g for g in mine if g.get("quarter") == next_q and "rev_growth" in g][-1:]
+    eg, rg = [g for g in mine if "eps" in g][-1:], [g for g in mine if "rev_growth" in g and "quarter" not in g][-1:]
+    assert bool(eg) == bool(rg), (as_of, f"a numeric goal for FY{cur_fy} on one measure only: decide its fallback first")
+    no_goal = not eg                                   # from 2010: no goal in numbers on a basis that leaves out one-off items alone
+    if no_goal:
+        words = mine[-1] if mine else None
+        eg = rg = None
+    if no_goal:
+        # ── the fallbacks: the last full year's EPS stands (the rollover rule); the latest quarter's revenue growth stands in (the UNP rule) ──
+        eps_now = eps_hist[last_fy]
+        eps_label = f"{fy_e}: no usable EPS goal in numbers, so {h['fy_label']}'s ${eps_now:.2f} stands (the rollover rule)"
+        said = f"; in words: {words['text']}" if words else ""
+        if quarter_guide:
+            q_ = quarter_guide[0]
+            fwd = [float(x) for x in q_["rev_growth"]]
+            fwd_label, fwd_short, fwd_period = f"{next_q} revenue expected by the company", f"{next_q} revenue expected", next_q
+            guide_text = f"{next_q}: {q_['text']}; no usable goal for {cur_fy} in numbers, so {h['fy_label']}'s EPS stands (the rollover rule)"
+            fwd_comment = f"the company's early figure for {next_q}, {q_['published']} (method r2's next-quarter guide)"
+            fy_label = f"the revenue growth the company expects for {next_q}, applied to the last year's revenue"
+        else:
+            fwd = [float(latest["sales_pct"])] * 2
+            fwd_label, fwd_short, fwd_period = f"{latest['quarter']} revenue growth (no {next_q} guide)", f"{latest['quarter']} revenue growth", f"FY{cur_fy}"
+            guide_text = (f"{next_q}: no revenue, EPS or margin guide for the quarter and no usable goal for {cur_fy} in numbers in any filing; {h['fy_label']}'s EPS stands (the rollover rule) "
+                          f"and {latest['quarter']}'s revenue growth stands in (the UNP rule){said}")
+            fwd_comment = "no revenue goal in numbers in any filing: the latest quarter's revenue growth (the UNP rule)"
+            fy_label = f"{latest['quarter']}'s revenue growth, applied to the last year's revenue"
+        cat3 = f"(3) A {cur_fy} goal in numbers that keeps the discount accretion in: none is public; {h['fy_label']}'s EPS of ${eps_now:.2f} stands in"
+    else:
+        eg, rg, words = eg[0], rg[0], mine[-1]
+        eps_now = eg["eps_mid"]
+        eps_label = (f"{fy_e}: the midpoint of the company's operating EPS goal, ${eg['eps'][0]:.2f}-{eg['eps'][1]:.2f}" if eg["eps"][0] != eg["eps"][1] else
+                     f"{fy_e}: the company's operating EPS goal, ${eg['eps'][0]:.2f}") + (
+                     f" ({_rng(eg['eps_growth'])} on ${eg['eps_base']:.2f})" if "eps_growth" in eg else "") + f", {eg['published']}"
+        fwd = [float(x) for x in rg["rev_growth"]]
+        fwd_label, fwd_short, fwd_period = f"FY{cur_fy} operating revenue goal (no {next_q} guide)", f"FY{cur_fy} revenue goal", f"FY{cur_fy}"
+        guide_text = (f"{next_q}: no revenue, EPS or margin guide for the quarter in any filing; the company's goals for {cur_fy} stand in (method r2's full-year fallback), "
+                      f"on its operating basis: {words['text']}")
+        if rg is not words:                                # the numeric ranges the words speak of
+            guide_text += f". The ranges: revenue growth {_rng(rg['rev_growth'])} ({rg['published']}), operating EPS ${eg['eps'][0]:.2f}-{eg['eps'][1]:.2f} ({eg['published']})"
+            guide_text += "; words leave the last numeric range (the ACN rule)"
+        fwd_comment = f"the year's operating revenue growth goal of {rg['published']} (no filing guides a quarter; method r2's fallback)"
+        fy_label = f"the FY{cur_fy} operating revenue goal of {rg['published']}, applied to the last year's revenue"
+        cat3 = (f"(3) A change in the {cur_fy} goals — revenue {_rng(rg['rev_growth'])} and operating EPS ${eps_now:.2f} at the midpoint; the company guides no quarter")
     margin_guided = False                              # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -263,6 +300,12 @@ def build(as_of, facts, raw, spx, engine, out):
     themes = retro_tool.load_taxonomy()["themes"]
     readings = {"OFFSHORE"}                            # OFFSHORE is scoped to IT services
     why = h["why"]
+    if "CLOUD" in themes and themes["CLOUD"]["live_from"] <= as_of and h.get("cloud_note"):      # read on the 10-K in force (the USB encoding)
+        readings.add("CLOUD")
+        old_scope = "(OFFSHORE is scoped to IT services)"
+        assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
+        why = why.replace(old_scope, f"(OFFSHORE is scoped to IT services; CLOUD, live from {themes['CLOUD']['live_from']}, is scoped to '{themes['CLOUD']['scope']}', "
+                                     f"which names no bank, and {h['cloud_note']})")
     unread = [k for k, t in themes.items() if t["live_from"] <= as_of and k not in readings]
     if unread:
         sys.exit(f"{as_of}: the STT builder has no reading of the live theme(s) {unread} on the company's filings; decide one first")
@@ -281,7 +324,7 @@ def build(as_of, facts, raw, spx, engine, out):
     company, symbol = h["company"], h["symbol"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
            + [public[i - 1]["source"], dividend_src] + [c["source"] for c in cap] + [x["source"] for x in notices]
-           + [eg["source"], rg["source"], words["source"], t1["source"]])
+           + [x["source"] for x in ([eg, rg, words] if not no_goal else quarter_guide + ([words] if words else []))] + [t1["source"]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {symbol}) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/STT/history",
@@ -304,6 +347,9 @@ def build(as_of, facts, raw, spx, engine, out):
     swap = {}
     if excluded:
         swap["(no year is excluded), long enough"] = "(" + ", ".join(f"FY{y % 100:02d}" for y in sorted(excluded)) + " is excluded, a gap), long enough"
+    if no_goal and str(last_fy) not in h["eps_company"]:                           # the EPS in force is GAAP's
+        swap["The margin is GAAP's; the EPS\n# used is on the company's operating basis, so the two differ by the one-off items and the change of year"] = (
+            "The margin and\n# the EPS used are both GAAP's, so the two differ by the change of year")
     for a_, b_ in swap.items():
         assert engine.count(a_) == 1, a_
         engine = engine.replace(a_, b_)

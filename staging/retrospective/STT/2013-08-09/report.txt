@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  STT  ·  State Street Corporation  ·  $69.32  ·  RETROSPECTIVE as of 2013-08-09
+  Signal: ✕ AVOID   Ratio B: 3.37x   Adj gap: -0.65  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2013-08-09; latest print Q2 2013 (Jul 19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenue, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2013E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Servicing fees                $  4.67  $ 4.67  $ 5.47    +0.00    +0.80
+    +0.7% revenue in FY12
+  Net interest revenue          $  2.68  $ 2.68  $ 3.14    +0.00    +0.46
+    +8.8% revenue in FY12
+  Trading services              $  1.07  $ 1.07  $ 1.25    +0.00    +0.18
+    -17.2% revenue in FY12
+  Management fees               $  1.05  $ 1.05  $ 1.23    +0.00    +0.18
+    +8.3% revenue in FY12
+  Securities finance            $  0.43  $ 0.43  $ 0.50    +0.00    +0.07
+    +7.1% revenue in FY12
+  Processing fees, gains and o  $  0.31  $ 0.31  $ 0.36    +0.00    +0.05
+    -20.6% revenue in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 10.21  $10.21  $11.95    +0.00    +1.74
+  FY2013E = FY12 $9.649B × (1 + 5.7%: Q2 2013's revenue growth, applied to the last year's revenue); split pro rata to FY12 revenue by component (FY12 growth)
+  Q2 2013 (Jul 19): revenue $2.560B +5.7% YoY (+5.1% QoQ); assets under custody $18.9 trillion +15.2%; total expenses +1.5%;
+  servicing fees +10.6%; pre-tax margin 29.77% (+285.7bp); EPS $1.24 vs $0.98
+  Revenue: total revenue $2,560M vs $2,423M a year earlier, $2,435M the quarter before; assets under custody $18.88 trillion vs $16.39 trillion a year earlier; assets under management $2.15 trillion; servicing fees $1,201M vs $1,086M, management fees $277M vs $246M; diluted EPS from continuing operations $1.24 vs $0.98, GAAP; diluted shares 461M; total expenses $1,798M vs $1,772M; growth rates carry the acquisition of October 15, 2012, as published; 'The California Attorney General has asserted that the rates at which these plans executed indirect foreign exchange transactions were not consistent with the terms of the applicable custody contracts' (FY2012 10-K, risk factors and legal proceedings)
+  Q3 2013: no revenue, EPS or margin guide for the quarter and no usable goal for 2013 in numbers in any filing; FY12's EPS stands (the rollover rule) and Q2 2013's revenue growth stands in (the UNP rule); in words: 'Operating-basis net interest revenue to be constrained' and 'Achieve positive operating leverage on a full-year basis' in 2013: words (slides of 2013-01-18)
+
+  FY2013E EPS check:  $10.210B × 28.7% pre-tax × (1−25.5%) ÷ 0.461B  =  $4.73  (GAAP margin; FY2013E: no usable EPS goal in numbers, so FY12's $4.20 stands (the rollover rule))
+  FY2015E BEAR check: $10.210B × 28.7% ÷ 0.498B  =  $4.38  (scenario $2.25)
+  FY2015E BULL check: $11.950B × 29.1% ÷ 0.498B  =  $5.20  (scenario $4.79)
+  Every 1pp of pre-tax margin ≈ $0.165 EPS ≈ $2.36/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         -4.0%     ≥5.0%    ≥13.0%    ≥25.0%     +5.7%  ◦ BASE  ██░░
+  Assets under custody growth           -13.0%    ≥-1.0%    ≥12.0%    ≥52.0%    +15.2%  ▲ BULL  ███░
+  Expense growth less revenue          +40.0pp   ≤20.0pp   ≤-1.0pp  ≤-17.0pp    -4.2pp  ▲ BULL  ███░
+  Servicing fees growth                  -1.0%     ≥7.0%    ≥15.0%    ≥27.0%    +10.6%  ◦ BASE  ██░░
+  Pre-tax margin change               -2420.0bp  ≥-1190.0bp   ≥50.0bp  ≥1110.0bp  +285.7bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   3.07 / 4.00  (back-solved from $69.32 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj -0.10  →  Adj composite 2.42  →  Gap -0.65  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 revenue +0.6%; Q2 servicing fees +10.6%, assets under management $2.15T  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 16.5x FY13E vs a 14.3x 10-yr median (68th percentile of its own range)  (-0.30 × 25%  =  -0.075)
+    -  Growth vs own history: Q2 2013 revenue growth (no Q3 2013 guide) +5.7% vs a 7.2% 9-yr median  (-0.15 × 20%  =  -0.030)
+    +  Tier 1 capital ratio 16.6% at June 30, 2013, dividend $1.04 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +5.7%     -4.0%   -9.7%  Markets, spreads and fee revenue fall
+  Assets under custody growth           +15.2%    -13.0%  -28.2%  Client assets shrink with markets and…
+  Expense growth less revenue           -4.2pp   +40.0pp  +44.2pp  Expenses do not fall with revenue
+  Servicing fees growth                 +10.6%     -1.0%  -11.6%  Servicing fees fall with volumes and …
+  Pre-tax margin change               +285.7bp  -2420.0bp  -2705.7bp  Expenses and one-off charges outrun r…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$35.23  (model)  /  $22.05 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: revenue went from +0.6% (Q1 2013) to +5.7% YoY (Q2 2013), +5.1% on the quarter before;
+  the bear case needs assets under custody (+15.2% YoY now) shrinking further
+  and servicing fees (+10.6% YoY) falling with them. A market downturn shows up in client assets and asset-based fees first;
+  the bear needs it in net interest revenue and the securities book as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.20  (FY2013E: no usable EPS goal in numbers, so FY12's $4.20 stands (the rollover rule))
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2003 18.7x, 2004 16.6x, 2005 14.4x, 2006 15.7x, 2007 13.0x, 2008 5.1x, 2009 3.6x, 2010 10.6x, 2011 8.0x, 2012 9.2x, 2013 11.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $46.20/share
+  Current $69.32 vs Updated EPP $46.20:  +50%  ⚠ far above floor — large drawdown room
+  Bear $22.05 vs Updated EPP $46.20:  -52%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 5.0       -0.7   BASE floor (vs +6 now)
+  Assets under custody growth                   -1.0      -16.2   BASE floor (vs +15 now)
+  Expense growth less revenue                   20.0      +24.2   BASE floor (vs -4 now)
+  Servicing fees growth                          7.0       -3.6   BASE floor (vs +11 now)
+  Pre-tax margin change                      -1190.0    -1475.7   BASE floor (vs +286 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.20 × (1+0.0%)² = $4.20
+  At 14x P/E (conservative):  $58.80/share
+  + Cumul. dividends (2yr):  +$2.14/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $58.80  (▼10.52 from $69.32)
+  Conservative total return:  -12% over 2yr  = -6%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (16.5x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2015E EPS of $4.80,
+  i.e. 6.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $40.84  –  $71.27  (at 94th pct of range)
+  Annual dividend:      $1.04/share  (yield 1.5%)
+  Realized vol:         20% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.21
+  1-sigma range (1yr):  $55.53  –  $83.11  ($69.32 ± 20%)
+  2-sigma range (1yr):  $41.73  –  $96.91
+  ────────────────────────────────────────────────────────────
+  Bear $22.05 requires:  ~3.4σ price move  (unusual — requires fundamental break)
+  A custody bank whose earnings follow markets and client assets: the stock is +69% off its August
+  low (52 weeks) while revenue went from +0.6% (Q1 2013) to +5.7% YoY (Q2 2013), +5.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.25    9.8x  $  22.05     9.3%      4.3%    +5.0pp  EPS -26.7%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct
+  BASE        4.35   14.3x  $  62.20    32.4%     14.9%   +17.4pp  EPS +1.8%/yr (Q2 2013 revenue growth + margin + buyback); P/E at its 10-yr median
+  BULL        4.79   17.4x  $  83.35    49.1%     52.2%    -3.1pp  EPS +6.8%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.81   19.4x  $ 132.11     9.3%     28.6%   -19.4pp  EPS +27.3%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $75.34  /  Market EV: $91.52  /  Current: $69.32
+  Conservative EV (2yr, ④): $58.80 + $2.14 divs = $60.94 total value
+  Downside (→ Bear $22.05): 68.2%   Upside (→ Bull $83.35): 20.2%   Ratio B 3.37x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $69.32 the market needs $91.68 in two years —
+  above the BULL case. That is a market composite of 3.07 against a model
+  read of 2.42: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.37x     +50%    -0.65  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.86x     +50%    -0.24  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +50%    -0.96  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.82x     +50%    -0.58  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.15x     +50%    -0.72  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.37x     +50%    -0.35  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.37x     +18%    -0.55  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.37x     +50%    -0.41  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2013 print (the quarter ends in September) — revenue against the Q2 2013 revenue growth (no Q3 2013 guide): +5.7% YoY
+  (2) Client assets — $18.9 trillion under custody at the end of Q2 2013 (+15.2% YoY): asset-based fees follow them
+  (3) A 2013 goal in numbers that keeps the discount accretion in: none is public; FY12's EPS of $4.20 stands in
+  (4) Servicing fees — +10.6% in Q2 2013 against revenue +5.7%: lost clients or repricing would show here first
+  (5) Capital at 17x — dividend $0.26 a quarter (Q1 2013 release: cash dividends declared per share); tier 1 capital ratio 16.6% at June 30, 2013; 'the Board of Directors approved a new common stock purchase program authorizing the purchase of up to $2.1 billion of our common stock through March 31, 2014' (Q1 2013 release)
+  ✕ AVOID  |  EPP floor $46.20  |  ADD below ~$52.87  |  TRIM above $83.35
+════════════════════════════════════════════════════════════════════════
+

@@ -11183,6 +11183,9 @@ try:
             f["guides"].append({"published": later, "source": last["source"], "fy": y_, "rev_growth": [98.0, 99.0], "rev_mid": 98.5, "eps": [0.01, 0.02],
                                 "eps_mid": 0.015, "text": "PLANTED", "quotes": ["PLANTED"]})
             f["guides"].append({"published": later, "source": last["source"], "fy": y_, "text": "PLANTED", "quotes": ["PLANTED"]})
+            for q_ in range(1, 5):                            # one quarter's early revenue figure (STT 2010-2013)
+                f["guides"].append({"published": later, "source": last["source"], "fy": y_, "quarter": f"Q{q_} {y_}", "rev_growth": [97.0, 97.0], "rev_mid": 97.0,
+                                    "text": "PLANTED", "quotes": ["PLANTED"]})
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ != "published"})
         v.update(kind="CYCLICAL", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_sales_growth=-99.0, tax_rate=0.99,
                  groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", eps_excluded={"2098": "PLANTED"}, eps_company={"2098": "PLANTED"},

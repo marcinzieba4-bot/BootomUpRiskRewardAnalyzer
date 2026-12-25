@@ -6705,6 +6705,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   release). The $3.7B extraordinary loss of May 2009 is outside the EPS line. Dividend $0.22, $0.23, $0.24, then $0.01 (2009-02-05). DURABLE, no live theme. CHEAP and BUY on all 105 dates: the price is under
   the EPP floor on 92, and no reading tried moves a class. The next range starts on 2010-01-04: test FY2009 and what the operating basis does with the conduits' discount accretion, read CLOUD. Details:
   retro/README.md, "STT". SERIES.md and FINDINGS.md are hindsight only.
+  2010-2013 (209 dates, none refused; `gen_stt_2010.py`, `sens_stt_2010.py`): FY2009 is $4.11 on the operating basis of its own release. From FY2010 that basis also leaves out the conduits' discount accretion, a
+  recurring item, so EPS is GAAP ($3.09, $3.79, $4.20) and the company's figures and goals are text. No goal in numbers: the last full year's EPS and the latest quarter's revenue growth stand in, but for the early Q2 2010
+  revenue figure (two dates). Dividend $0.18, $0.24, $0.26. CLOUD read on the 10-Ks, no effect. CHEAP 121, FAIR 39, RICH 49. The step of 2011-01-20, CHEAP to RICH, is the EPS seam, not the price. The
+  company's basis would move 46 classes, a five-year window 97. The next range starts on 2014-01-06: test FY2013, look for goals in numbers, read ECOMMERCE, STREAMING and ENERGY_TRANSITION.
 <!-- STT notes end -->
 <!-- TJX notes start -->
   TJX (The TJX Companies, Inc., NYSE: TJX, CIK 109198), the two-hundred-and-second ticker, sits in `staging/retrospective/TJX` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on the HD

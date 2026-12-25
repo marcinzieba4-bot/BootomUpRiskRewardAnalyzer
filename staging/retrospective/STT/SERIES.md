@@ -109,3 +109,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2009-12-18 | $41.60 | State Street Corporation 8-K of 2009-02-05 | 1.45 | +0.45 | -0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -2.3% | -17.1pp | +0.6% | ✗ |
 | 2009-12-24 | $44.99 | State Street Corporation 8-K of 2009-02-05 | 1.45 | +0.20 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -6.7% | -23.4pp | -7.2% | ✗ |
 | 2009-12-31 | $43.54 | State Street Corporation 8-K of 2009-02-05 | 1.45 | +0.28 | -0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -5.7% | -22.6pp | -4.4% | ✗ |
+| 2010-01-08 | $45.51 | State Street Corporation 8-K of 2009-02-05 | 1.45 | +0.15 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -6.6% | -22.3pp | -8.8% | ✗ |
+| 2010-01-15 | $42.67 | State Street Corporation 8-K of 2009-02-05 | 1.45 | +0.33 | -0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.4% | -15.2pp | -2.9% | ✗ |
+| 2010-01-21 | $45.47 | State Street Corporation 8-K of 2009-02-05 | 2.45 | +0.78 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -7.1% | -29.5pp | -9.2% | ✗ |
+| 2010-01-29 | $42.88 | State Street Corporation 8-K of 2009-02-05 | 2.45 | +0.91 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -7.1% | -34.4pp | -4.0% | ✗ |
+| 2010-02-05 | $43.35 | State Street Corporation 8-K of 2009-02-05 | 2.45 | +0.87 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -0.0% | -30.7pp | -5.4% | ✗ |
+| 2010-02-12 | $44.62 | State Street Corporation 8-K of 2009-02-05 | 2.45 | +0.80 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -7.2% | -36.0pp | -8.3% | ✗ |
+| 2010-02-19 | $46.64 | State Street Corporation 8-K of 2009-02-05 | 2.45 | +0.74 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -12.1% | -39.2pp | -12.5% | ✗ |
+| 2010-02-26 | $44.91 | State Street Corporation 8-K of 2009-02-05 | 2.45 | +0.77 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.1% | -36.1pp | -9.3% | ✗ |
+| 2010-03-05 | $45.64 | State Street Corporation 8-K of 2009-02-05 | 2.45 | +0.75 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -6.8% | -30.8pp | -10.9% | ✗ |
+| 2010-03-12 | $44.65 | State Street Corporation 8-K of 2009-02-05 | 2.45 | +0.78 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.9% | -28.3pp | -9.0% | ✗ |
+| 2010-03-19 | $45.95 | State Street Corporation 8-K of 2009-02-05 | 2.45 | +0.74 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.7% | -24.1pp | -11.5% | ✗ |
+| 2010-03-26 | $46.16 | State Street Corporation 8-K of 2009-02-05 | 2.45 | +0.74 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.9% | -23.8pp | -11.8% | ✗ |
+| 2010-04-01 | $45.97 | State Street Corporation 8-K of 2009-02-05 | 2.45 | +0.74 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.1% | -22.6pp | -11.5% | ✗ |
+| 2010-04-09 | $46.96 | State Street Corporation 8-K of 2009-02-05 | 2.45 | +0.71 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.6% | -24.4pp | -13.4% | ✗ |
+| 2010-04-16 | $46.50 | State Street Corporation 8-K of 2009-02-05 | 2.45 | +0.72 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -3.9% | -22.9pp | -12.6% | ✗ |
+| 2010-04-21 | $43.67 | State Street Corporation 8-K of 2009-02-05 | 2.40 | +1.43 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.6% | -12.9pp | -7.0% | ✗ |
+| 2010-04-30 | $43.50 | State Street Corporation 8-K of 2009-02-05 | 2.40 | +1.43 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.5% | -13.4pp | -6.6% | ✗ |
+| 2010-05-07 | $41.34 | State Street Corporation 8-K of 2009-02-05 | 2.40 | +1.48 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.9% | -15.8pp | -1.7% | ✗ |
+| 2010-05-14 | $41.63 | State Street Corporation 8-K of 2009-02-05 | 2.40 | +1.47 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.3% | -17.8pp | -2.6% | ✗ |
+| 2010-05-21 | $39.65 | State Street Corporation 8-K of 2009-02-05 | 2.40 | +1.51 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.5% | -18.0pp | +2.1% | ✗ |
+| 2010-05-28 | $38.17 | State Street Corporation 8-K of 2009-02-05 | 2.40 | +1.55 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.1% | -13.3pp | +5.8% | ✗ |
+| 2010-06-04 | $36.48 | State Street Corporation 8-K of 2009-02-05 | 2.40 | +1.59 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.0% | -13.5pp | +10.6% | ✗ |
+| 2010-06-11 | $37.68 | State Street Corporation 8-K of 2009-02-05 | 2.40 | +1.55 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.2% | -8.2pp | +7.0% | ✗ |
+| 2010-06-18 | $37.20 | State Street Corporation 8-K of 2009-02-05 | 2.40 | +1.56 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.9% | -5.0pp | +8.4% | ✗ |
+| 2010-06-25 | $35.83 | State Street Corporation 8-K of 2009-02-05 | 2.40 | +1.59 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.4% | -5.1pp | +12.5% | ✗ |
+| 2010-07-02 | $32.81 | State Street Corporation 8-K of 2009-02-05 | 2.40 | +1.67 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.0% | +1.4pp | +22.8% | ✓ |
+| 2010-07-09 | $37.21 | State Street Corporation 8-K of 2010-07-07 | 2.40 | +1.38 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.6% | -9.5pp | +8.2% | ✗ |
+| 2010-07-16 | $36.91 | State Street Corporation 8-K of 2010-07-07 | 2.40 | +1.39 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.9% | -8.9pp | +9.0% | ✗ |
+| 2010-07-21 | $37.88 | State Street Corporation 8-K of 2010-07-07 | 2.05 | +1.01 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.0% | -23.2pp | +6.2% | ✗ |
+| 2010-07-30 | $38.92 | State Street Corporation 8-K of 2010-07-07 | 2.05 | +0.99 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.4% | -24.0pp | +3.2% | ✗ |
+| 2010-08-06 | $39.08 | State Street Corporation 8-K of 2010-07-07 | 2.05 | +0.98 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.7% | -22.1pp | +2.8% | ✗ |
+| 2010-08-13 | $37.28 | State Street Corporation 8-K of 2010-07-07 | 2.05 | +1.02 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.4% | -19.3pp | +8.1% | ✗ |
+| 2010-08-20 | $36.89 | State Street Corporation 8-K of 2010-07-07 | 2.05 | +1.03 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.9% | -20.1pp | +9.7% | ✗ |
+| 2010-08-27 | $35.85 | State Street Corporation 8-K of 2010-07-07 | 2.05 | +1.05 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.0% | -19.2pp | +13.3% | ✗ |
+| 2010-09-03 | $37.92 | State Street Corporation 8-K of 2010-07-07 | 2.05 | +1.00 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.9% | -19.0pp | +7.5% | ✗ |
+| 2010-09-10 | $37.93 | State Street Corporation 8-K of 2010-07-07 | 2.05 | +1.00 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.3% | -17.0pp | +7.8% | ✗ |
+| 2010-09-17 | $38.21 | State Street Corporation 8-K of 2010-07-07 | 2.05 | +0.99 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.1% | -16.4pp | +7.6% | ✗ |
+| 2010-09-24 | $38.32 | State Street Corporation 8-K of 2010-07-07 | 2.05 | +0.98 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.4% | -15.1pp | +7.9% | ✗ |
+| 2010-10-01 | $38.21 | State Street Corporation 8-K of 2010-07-07 | 2.05 | +0.98 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.9% | -16.7pp | +8.7% | ✗ |
+| 2010-10-08 | $38.99 | State Street Corporation 8-K of 2010-07-07 | 2.05 | +0.96 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.3% | -18.2pp | +7.0% | ✗ |
+| 2010-10-15 | $40.05 | State Street Corporation 8-K of 2010-07-07 | 2.05 | +0.93 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.4% | -19.5pp | +4.6% | ✗ |
+| 2010-10-20 | $40.53 | State Street Corporation 8-K of 2010-07-07 | 2.60 | +1.35 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.8% | -12.4pp | +3.7% | ✗ |
+| 2010-10-29 | $41.76 | State Street Corporation 8-K of 2010-07-07 | 2.60 | +1.31 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.7% | -14.0pp | +0.8% | ✗ |
+| 2010-11-05 | $45.47 | State Street Corporation 8-K of 2010-07-07 | 2.60 | +1.20 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.2% | -15.7pp | -7.2% | ✗ |
+| 2010-11-12 | $43.89 | State Street Corporation 8-K of 2010-07-07 | 2.60 | +1.25 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.4% | -15.0pp | -3.7% | ✗ |
+| 2010-11-19 | $43.44 | State Street Corporation 8-K of 2010-07-07 | 2.60 | +1.26 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.6% | -12.5pp | -2.4% | ✗ |
+| 2010-11-26 | $43.84 | State Street Corporation 8-K of 2010-07-07 | 2.60 | +1.25 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.7% | -17.5pp | -3.0% | ✗ |
+| 2010-12-03 | $45.71 | State Street Corporation 8-K of 2010-07-07 | 2.60 | +1.19 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.0% | -18.4pp | -6.7% | ✗ |
+| 2010-12-10 | $45.93 | State Street Corporation 8-K of 2010-07-07 | 2.60 | +1.18 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.0% | -17.7pp | -7.0% | ✗ |
+| 2010-12-17 | $45.47 | State Street Corporation 8-K of 2010-07-07 | 2.60 | +1.19 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.3% | -14.1pp | -5.8% | ✗ |
+| 2010-12-23 | $47.22 | State Street Corporation 8-K of 2010-07-07 | 2.60 | +1.14 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.4% | -16.9pp | -9.0% | ✗ |
+| 2010-12-31 | $46.34 | State Street Corporation 8-K of 2010-07-07 | 2.60 | +1.16 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.0% | -12.9pp | -7.1% | ✗ |
+| 2011-01-07 | $46.62 | State Street Corporation 8-K of 2010-07-07 | 2.60 | +1.15 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.7% | -9.6pp | -7.4% | ✗ |
+| 2011-01-14 | $49.99 | State Street Corporation 8-K of 2010-07-07 | 2.60 | +1.02 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.4% | -12.7pp | -13.4% | ✗ |
+| 2011-01-20 | $47.56 | State Street Corporation 8-K of 2010-07-07 | 1.85 | -0.74 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +15.7% | -4.5pp | -8.6% | ✓ |
+| 2011-01-28 | $46.41 | State Street Corporation 8-K of 2010-07-07 | 1.85 | -0.67 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +25.1% | +3.2pp | -5.7% | ✗ |
+| 2011-02-04 | $46.37 | State Street Corporation 8-K of 2010-07-07 | 1.85 | -0.67 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +24.3% | +5.9pp | -4.9% | ✗ |
+| 2011-02-11 | $46.98 | State Street Corporation 8-K of 2010-07-07 | 1.85 | -0.72 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.1% | +5.8pp | -5.5% | ✗ |
+| 2011-02-18 | $46.12 | State Street Corporation 8-K of 2010-07-07 | 1.85 | -0.67 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +27.8% | +10.5pp | -3.1% | ✗ |
+| 2011-02-25 | $44.80 | State Street Corporation 8-K of 2010-07-07 | 1.85 | -0.59 | 1.19x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +29.2% | +12.3pp | +0.4% | ✗ |
+| 2011-03-04 | $43.81 | State Street Corporation 8-K of 2009-02-05 | 1.85 | -0.55 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +34.2% | +14.4pp | +3.4% | ✗ |
+| 2011-03-11 | $43.34 | State Street Corporation 8-K of 2009-02-05 | 1.85 | -0.54 | 1.10x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +40.9% | +17.3pp | +5.3% | ✗ |
+| 2011-03-18 | $44.37 | State Street Corporation 8-K of 2009-02-05 | 1.85 | -0.59 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +37.5% | +11.6pp | +3.5% | ✗ |
+| 2011-03-25 | $44.04 | State Street Corporation 8-K of 2009-02-05 | 1.85 | -0.58 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +38.5% | +16.1pp | +5.0% | ✗ |
+| 2011-04-01 | $45.47 | State Street Corporation 8-K of 2009-02-05 | 1.85 | -0.66 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +31.9% | +10.4pp | +2.1% | ✗ |
+| 2011-04-08 | $46.06 | State Street Corporation 8-K of 2009-02-05 | 1.85 | -0.71 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +29.7% | +7.7pp | +1.4% | ✗ |
+| 2011-04-15 | $45.41 | State Street Corporation 8-K of 2009-02-05 | 1.85 | -0.67 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +30.9% | +9.0pp | +3.5% | ✗ |
+| 2011-04-20 | $46.02 | State Street Corporation 8-K of 2009-02-05 | 2.15 | -0.28 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.5% | +6.3pp | +2.6% | ✓ |
+| 2011-04-29 | $46.55 | State Street Corporation 8-K of 2009-02-05 | 2.15 | -0.33 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +28.7% | +7.7pp | +2.0% | ✓ |
+| 2011-05-06 | $46.55 | State Street Corporation 8-K of 2009-02-05 | 2.15 | -0.33 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.7% | +6.8pp | +2.6% | ✓ |
+| 2011-05-13 | $45.55 | State Street Corporation 8-K of 2009-02-05 | 2.15 | -0.26 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.3% | +12.9pp | +5.5% | ✓ |
+| 2011-05-20 | $46.84 | State Street Corporation 8-K of 2009-02-05 | 2.15 | -0.37 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +42.9% | +13.6pp | +3.6% | ✓ |
+| 2011-05-27 | $45.19 | State Street Corporation 8-K of 2009-02-05 | 2.15 | -0.25 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +46.6% | +18.4pp | +8.3% | ✗ |
+| 2011-06-03 | $43.50 | State Street Corporation 8-K of 2009-02-05 | 2.15 | -0.14 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +56.5% | +26.0pp | +13.6% | ✗ |
+| 2011-06-10 | $42.71 | State Street Corporation 8-K of 2009-02-05 | 2.15 | -0.09 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +61.8% | +28.1pp | +16.9% | ✗ |
+| 2011-06-17 | $43.41 | State Street Corporation 8-K of 2009-02-05 | 2.15 | -0.15 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +58.1% | +24.5pp | +16.0% | ✗ |
+| 2011-06-24 | $43.31 | State Street Corporation 8-K of 2009-02-05 | 2.15 | -0.14 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +52.0% | +23.4pp | +17.3% | ✗ |
+| 2011-07-01 | $45.95 | State Street Corporation 8-K of 2009-02-05 | 2.15 | -0.33 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +47.1% | +22.1pp | +11.5% | ✗ |
+| 2011-07-08 | $46.34 | State Street Corporation 8-K of 2009-02-05 | 2.15 | -0.36 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +50.3% | +23.8pp | +11.3% | ✗ |
+| 2011-07-15 | $43.83 | State Street Corporation 8-K of 2009-02-05 | 2.15 | -0.19 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +62.2% | +29.9pp | +18.9% | ✗ |
+| 2011-07-20 | $42.60 | State Street Corporation 8-K of 2009-02-05 | 2.80 | +0.69 | 1.12x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +66.9% | +34.9pp | +23.5% | ✓ |
+| 2011-07-29 | $41.47 | State Street Corporation 8-K of 2009-02-05 | 2.80 | +0.77 | 1.01x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +69.7% | +34.7pp | +28.4% | ✓ |
+| 2011-08-05 | $38.74 | State Street Corporation 8-K of 2009-02-05 | 2.80 | +1.19 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.3% | +39.2pp | +39.0% | ✓ |
+| 2011-08-12 | $34.68 | State Street Corporation 8-K of 2009-02-05 | 2.80 | +1.42 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +103.0% | +54.7pp | +56.9% | ✓ |
+| 2011-08-19 | $31.91 | State Street Corporation 8-K of 2009-02-05 | 2.80 | +1.54 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +117.0% | +65.4pp | +72.2% | ✓ |
+| 2011-08-26 | $34.04 | State Street Corporation 8-K of 2009-02-05 | 2.80 | +1.44 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +109.6% | +63.8pp | +63.0% | ✓ |
+| 2011-09-02 | $33.33 | State Street Corporation 8-K of 2009-02-05 | 2.80 | +1.47 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +105.7% | +61.7pp | +67.9% | ✓ |
+| 2011-09-09 | $32.05 | State Street Corporation 8-K of 2009-02-05 | 2.80 | +1.52 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +118.3% | +68.4pp | +76.1% | ✓ |
+| 2011-09-16 | $34.43 | State Street Corporation 8-K of 2009-02-05 | 2.80 | +1.42 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +105.3% | +60.7pp | +65.3% | ✓ |
+| 2011-09-23 | $30.94 | State Street Corporation 8-K of 2009-02-05 | 2.80 | +1.57 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +121.2% | +66.0pp | +85.6% | ✓ |
+| 2011-09-30 | $32.16 | State Street Corporation 8-K of 2009-02-05 | 2.80 | +1.51 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +110.4% | +56.4pp | +80.0% | ✓ |
+| 2011-10-07 | $31.59 | State Street Corporation 8-K of 2009-02-05 | 2.80 | +1.53 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +114.8% | +64.8pp | +84.8% | ✓ |
+| 2011-10-14 | $33.90 | State Street Corporation 8-K of 2009-02-05 | 2.80 | +1.43 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +104.1% | +59.5pp | +73.7% | ✓ |
+| 2011-10-19 | $36.91 | State Street Corporation 8-K of 2009-02-05 | 2.00 | +0.31 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +94.2% | +45.1pp | +60.7% | ✓ |
+| 2011-10-28 | $42.01 | State Street Corporation 8-K of 2009-02-05 | 2.00 | -0.25 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +67.8% | +25.9pp | +42.5% | ✗ |
+| 2011-11-04 | $39.99 | State Street Corporation 8-K of 2009-02-05 | 2.00 | +0.08 | 0.98x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +82.1% | +36.2pp | +50.6% | ✓ |
+| 2011-11-11 | $41.24 | State Street Corporation 8-K of 2009-02-05 | 2.00 | -0.21 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +78.8% | +33.9pp | +47.3% | ✗ |
+| 2011-11-18 | $38.50 | State Street Corporation 8-K of 2009-02-05 | 2.00 | +0.18 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +89.4% | +37.2pp | +59.2% | ✓ |
+| 2011-11-25 | $36.24 | State Street Corporation 8-K of 2009-02-05 | 2.00 | +0.35 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +104.3% | +43.6pp | +70.3% | ✓ |
+| 2011-12-02 | $39.98 | State Street Corporation 8-K of 2009-02-05 | 2.00 | +0.06 | 0.98x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +87.1% | +37.5pp | +55.7% | ✓ |
+| 2011-12-09 | $40.93 | State Street Corporation 8-K of 2009-02-05 | 2.00 | -0.21 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +80.2% | +31.3pp | +53.4% | ✗ |
+| 2011-12-16 | $40.04 | State Street Corporation 8-K of 2009-02-05 | 2.00 | +0.05 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +79.7% | +27.8pp | +58.0% | ✓ |
+| 2011-12-23 | $41.39 | State Street Corporation 8-K of 2009-02-05 | 2.00 | -0.25 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +79.1% | +29.6pp | +54.0% | ✗ |
+| 2011-12-30 | $40.31 | State Street Corporation 8-K of 2009-02-05 | 2.00 | -0.18 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +85.2% | +33.6pp | +59.2% | ✗ |
+| 2012-01-06 | $41.76 | State Street Corporation 8-K of 2009-02-05 | 2.00 | -0.28 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +83.6% | +35.8pp | +54.6% | ✗ |
+| 2012-01-13 | $42.94 | State Street Corporation 8-K of 2009-02-05 | 2.00 | -0.36 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +74.5% | +28.5pp | +51.5% | ✗ |
+| 2012-01-19 | $41.06 | State Street Corporation 8-K of 2009-02-05 | 2.35 | +1.19 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +83.9% | +39.3pp | +59.5% | ✓ |
+| 2012-01-27 | $39.06 | State Street Corporation 8-K of 2009-02-05 | 2.35 | +1.25 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.0% | +40.0pp | +68.4% | ✓ |
+| 2012-02-03 | $42.57 | State Street Corporation 8-K of 2009-02-05 | 2.35 | +1.14 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.4% | +22.2pp | +55.0% | ✓ |
+| 2012-02-10 | $40.66 | State Street Corporation 8-K of 2009-02-05 | 2.35 | +1.21 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +72.6% | +33.8pp | +62.8% | ✓ |
+| 2012-02-17 | $40.25 | State Street Corporation 8-K of 2009-02-05 | 2.35 | +1.21 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +75.9% | +36.3pp | +65.0% | ✓ |
+| 2012-02-24 | $40.53 | State Street Corporation 8-K of 2009-02-05 | 2.35 | +1.20 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +75.4% | +35.6pp | +64.4% | ✓ |
+| 2012-03-02 | $41.98 | State Street Corporation 8-K of 2009-02-05 | 2.35 | +1.17 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +61.2% | +20.8pp | +59.2% | ✓ |
+| 2012-03-09 | $42.10 | State Street Corporation 8-K of 2009-02-05 | 2.35 | +1.16 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +66.6% | +25.1pp | +59.1% | ✓ |
+| 2012-03-16 | $45.76 | State Street Corporation 8-K of 2009-02-05 | 2.35 | +1.02 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.8% | +10.0pp | +46.7% | ✓ |
+| 2012-03-23 | $45.63 | State Street Corporation 8-K of 2009-02-05 | 2.35 | +1.02 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.2% | +17.1pp | +47.4% | ✓ |
+| 2012-03-30 | $45.50 | State Street Corporation 8-K of 2009-02-05 | 2.35 | +1.02 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.1% | +19.6pp | +48.2% | ✓ |
+| 2012-04-05 | $44.56 | State Street Corporation 8-K of 2009-02-05 | 2.35 | +1.07 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.7% | +19.6pp | +51.8% | ✓ |
+| 2012-04-13 | $43.19 | State Street Corporation 8-K of 2009-02-05 | 2.35 | +1.12 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.3% | +15.1pp | +56.9% | ✓ |
+| 2012-04-18 | $44.94 | State Street Corporation 8-K of 2009-02-05 | 1.65 | -0.19 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +50.3% | +11.0pp | +51.1% | ✓ |
+| 2012-04-27 | $46.32 | State Street Corporation 8-K of 2009-02-05 | 1.65 | -0.28 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.1% | +4.6pp | +47.0% | ✓ |
+| 2012-05-04 | $45.19 | State Street Corporation 8-K of 2009-02-05 | 1.65 | -0.21 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +49.1% | +7.0pp | +50.9% | ✓ |
+| 2012-05-11 | $43.57 | State Street Corporation 8-K of 2009-02-05 | 1.65 | -0.12 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +53.5% | +10.0pp | +56.7% | ✓ |
+| 2012-05-18 | $41.10 | State Street Corporation 8-K of 2009-02-05 | 1.65 | +0.03 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.7% | +8.6pp | +66.2% | ✓ |
+| 2012-05-25 | $41.78 | State Street Corporation 8-K of 2009-02-05 | 1.65 | -0.01 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.2% | +10.1pp | +63.5% | ✓ |
+| 2012-06-01 | $39.88 | State Street Corporation 8-K of 2009-02-05 | 1.65 | +0.10 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +68.7% | +13.2pp | +71.2% | ✓ |
+| 2012-06-08 | $42.16 | State Street Corporation 8-K of 2009-02-05 | 1.65 | -0.05 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +63.7% | +11.9pp | +61.9% | ✓ |
+| 2012-06-15 | $43.85 | State Street Corporation 8-K of 2009-02-05 | 1.65 | -0.14 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +55.7% | +6.5pp | +55.7% | ✓ |
+| 2012-06-22 | $43.91 | State Street Corporation 8-K of 2009-02-05 | 1.65 | -0.15 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +59.0% | +7.0pp | +55.5% | ✓ |
+| 2012-06-29 | $44.64 | State Street Corporation 8-K of 2009-02-05 | 1.65 | -0.20 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +54.3% | +5.4pp | +53.1% | ✓ |
+| 2012-07-06 | $44.04 | State Street Corporation 8-K of 2009-02-05 | 1.65 | -0.17 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +61.0% | +9.6pp | +55.3% | ✓ |
+| 2012-07-13 | $44.11 | State Street Corporation 8-K of 2009-02-05 | 1.65 | -0.17 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +58.0% | +8.1pp | +55.0% | ✓ |
+| 2012-07-18 | $41.61 | State Street Corporation 8-K of 2009-02-05 | 1.45 | -0.35 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +73.0% | +24.0pp | +64.3% | ✓ |
+| 2012-07-27 | $40.37 | State Street Corporation 8-K of 2009-02-05 | 1.45 | -0.29 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +82.1% | +34.6pp | +69.4% | ✓ |
+| 2012-08-03 | $40.70 | State Street Corporation 8-K of 2009-02-05 | 1.45 | -0.32 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +77.0% | +33.9pp | +68.1% | ✓ |
+| 2012-08-10 | $41.85 | State Street Corporation 8-K of 2009-02-05 | 1.45 | -0.37 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +73.1% | +31.0pp | +63.5% | ✓ |
+| 2012-08-17 | $41.91 | State Street Corporation 8-K of 2009-02-05 | 1.45 | -0.38 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +71.1% | +28.6pp | +63.3% | ✓ |
+| 2012-08-24 | $41.44 | State Street Corporation 8-K of 2009-02-05 | 1.45 | -0.35 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +76.2% | +30.5pp | +65.2% | ✓ |
+| 2012-08-31 | $41.60 | State Street Corporation 8-K of 2009-02-05 | 1.45 | -0.36 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +78.1% | +31.1pp | +64.8% | ✓ |
+| 2012-09-07 | $43.00 | State Street Corporation 8-K of 2009-02-05 | 1.45 | -0.42 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +73.8% | +29.7pp | +59.6% | ✓ |
+| 2012-09-14 | $43.92 | State Street Corporation 8-K of 2009-02-05 | 1.45 | -0.47 | 0.73x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +73.4% | +33.5pp | +56.5% | ✗ |
+| 2012-09-21 | $43.71 | State Street Corporation 8-K of 2009-02-05 | 1.45 | -0.47 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +76.0% | +33.5pp | +57.5% | ✗ |
+| 2012-09-28 | $41.96 | State Street Corporation 8-K of 2009-02-05 | 1.45 | -0.38 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +81.5% | +39.1pp | +64.5% | ✓ |
+| 2012-10-05 | $41.99 | State Street Corporation 8-K of 2009-02-05 | 1.45 | -0.39 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +80.4% | +41.0pp | +64.7% | ✓ |
+| 2012-10-12 | $41.38 | State Street Corporation 8-K of 2009-02-05 | 1.45 | -0.36 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +69.6% | +31.3pp | +67.3% | ✓ |
+| 2012-10-17 | $44.69 | State Street Corporation 8-K of 2009-02-05 | 2.25 | +0.28 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.6% | +21.8pp | +54.9% | ✓ |
+| 2012-10-26 | $44.38 | State Street Corporation 8-K of 2009-02-05 | 2.25 | +0.29 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +66.8% | +22.8pp | +56.0% | ✓ |
+| 2012-11-02 | $44.72 | State Street Corporation 8-K of 2009-02-05 | 2.25 | +0.27 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.5% | +26.1pp | +55.0% | ✓ |
+| 2012-11-09 | $44.31 | State Street Corporation 8-K of 2009-02-05 | 2.25 | +0.29 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.4% | +28.1pp | +56.7% | ✓ |
+| 2012-11-16 | $44.21 | State Street Corporation 8-K of 2009-02-05 | 2.25 | +0.29 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +76.9% | +21.9pp | +57.3% | ✓ |
+| 2012-11-23 | $45.78 | State Street Corporation 8-K of 2009-02-05 | 2.25 | +0.21 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.9% | +20.7pp | +52.1% | ✓ |
+| 2012-11-30 | $44.44 | State Street Corporation 8-K of 2009-02-05 | 2.25 | +0.28 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +77.5% | +26.7pp | +56.9% | ✓ |
+| 2012-12-07 | $45.15 | State Street Corporation 8-K of 2009-02-05 | 2.25 | +0.24 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.3% | +29.3pp | +54.7% | ✓ |
+| 2012-12-14 | $45.45 | State Street Corporation 8-K of 2009-02-05 | 2.25 | +0.21 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +70.3% | +23.9pp | +54.0% | ✓ |
+| 2012-12-21 | $46.41 | State Street Corporation 8-K of 2009-02-05 | 2.25 | +0.16 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +76.4% | +26.7pp | +51.1% | ✓ |
+| 2012-12-28 | $46.05 | State Street Corporation 8-K of 2009-02-05 | 2.25 | +0.19 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +77.6% | +23.6pp | +52.5% | ✓ |
+| 2013-01-04 | $49.39 | State Street Corporation 8-K of 2009-02-05 | 2.25 | -0.20 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +63.1% | +17.8pp | +42.4% | ✗ |
+| 2013-01-11 | $50.58 | State Street Corporation 8-K of 2009-02-05 | 2.25 | -0.25 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +54.7% | +10.9pp | +39.1% | ✓ |
+| 2013-01-18 | $53.36 | State Street Corporation 8-K of 2009-02-05 | 2.50 | +0.32 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +42.2% | +1.4pp | +31.9% | ✓ |
+| 2013-01-25 | $56.45 | State Street Corporation 8-K of 2009-02-05 | 2.50 | +0.16 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +32.2% | -9.1pp | +24.7% | ✓ |
+| 2013-02-01 | $56.36 | State Street Corporation 8-K of 2009-02-05 | 2.50 | +0.16 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +30.8% | -5.8pp | +25.0% | ✓ |
+| 2013-02-08 | $56.55 | State Street Corporation 8-K of 2009-02-05 | 2.50 | +0.16 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +38.5% | -1.6pp | +24.9% | ✓ |
+| 2013-02-15 | $57.24 | State Street Corporation 8-K of 2009-02-05 | 2.50 | +0.13 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +38.2% | -4.4pp | +23.7% | ✓ |
+| 2013-02-22 | $57.19 | State Street Corporation 8-K of 2009-02-05 | 2.50 | +0.13 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.6% | -4.2pp | +24.0% | ✓ |
+| 2013-03-01 | $56.31 | State Street Corporation 8-K of 2009-02-05 | 2.50 | +0.17 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.1% | -7.1pp | +26.3% | ✓ |
+| 2013-03-08 | $59.20 | State Street Corporation 8-K of 2009-02-05 | 2.50 | +0.02 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +26.7% | -11.4pp | +20.4% | ✓ |
+| 2013-03-15 | $60.03 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.02 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +26.0% | -10.3pp | +19.0% | ✓ |
+| 2013-03-22 | $59.77 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.01 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.2% | -8.8pp | +19.8% | ✓ |
+| 2013-03-28 | $59.09 | State Street Corporation 8-K of 2009-02-05 | 2.50 | +0.03 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +27.6% | -8.4pp | +21.3% | ✓ |
+| 2013-04-05 | $57.57 | State Street Corporation 8-K of 2009-02-05 | 2.50 | +0.11 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.4% | -5.5pp | +24.6% | ✓ |
+| 2013-04-12 | $59.75 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.01 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.5% | -5.4pp | +20.4% | ✓ |
+| 2013-04-19 | $56.93 | State Street Corporation 8-K of 2009-02-05 | 2.10 | -0.40 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +36.9% | -1.7pp | +26.7% | ✓ |
+| 2013-04-26 | $57.86 | State Street Corporation 8-K of 2009-02-05 | 2.10 | -0.44 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +35.8% | -2.6pp | +25.1% | ✓ |
+| 2013-05-03 | $59.45 | State Street Corporation 8-K of 2009-02-05 | 2.10 | -0.52 | 1.53x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +34.4% | -0.8pp | +22.2% | ✗ |
+| 2013-05-10 | $60.33 | State Street Corporation 8-K of 2009-02-05 | 2.10 | -0.56 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +34.2% | +0.2pp | +20.9% | ✗ |
+| 2013-05-17 | $65.16 | State Street Corporation 8-K of 2009-02-05 | 2.10 | -0.96 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.9% | -8.8pp | +12.3% | ✓ |
+| 2013-05-24 | $64.49 | State Street Corporation 8-K of 2009-02-05 | 2.10 | -0.83 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.4% | -7.9pp | +14.0% | ✓ |
+| 2013-05-31 | $66.18 | State Street Corporation 8-K of 2009-02-05 | 2.10 | -1.01 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.1% | -12.6pp | +11.4% | ✓ |
+| 2013-06-07 | $67.44 | State Street Corporation 8-K of 2009-02-05 | 2.10 | -1.06 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.8% | -12.0pp | +9.6% | ✓ |
+| 2013-06-14 | $66.06 | State Street Corporation 8-K of 2009-02-05 | 2.10 | -1.00 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.5% | -7.8pp | +12.3% | ✓ |
+| 2013-06-21 | $64.95 | State Street Corporation 8-K of 2009-02-05 | 2.10 | -0.96 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.0% | -12.3pp | +14.6% | ✓ |
+| 2013-06-28 | $65.21 | State Street Corporation 8-K of 2009-02-05 | 2.10 | -0.98 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.2% | -11.4pp | +14.5% | ✓ |
+| 2013-07-05 | $67.76 | State Street Corporation 8-K of 2009-02-05 | 2.10 | -1.08 | 2.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.1% | -14.8pp | +10.4% | ✓ |
+| 2013-07-12 | $68.95 | State Street Corporation 8-K of 2009-02-05 | 2.10 | -1.12 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.5% | -14.9pp | +8.7% | ✓ |
+| 2013-07-19 | $69.28 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.65 | 3.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.9% | -12.2pp | +8.5% | ✓ |
+| 2013-07-26 | $68.95 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.64 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.7% | -14.8pp | +9.3% | ✓ |
+| 2013-08-02 | $70.57 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.71 | 3.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.8% | -15.8pp | +6.9% | ✓ |
+| 2013-08-09 | $69.32 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.65 | 3.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.6% | -10.7pp | +9.1% | ✓ |
+| 2013-08-16 | $67.85 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.59 | 2.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.1% | -11.8pp | +11.7% | ✓ |
+| 2013-08-23 | $69.67 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.67 | 3.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.4% | -13.9pp | +8.9% | ✓ |
+| 2013-08-30 | $66.72 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.55 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.1% | -13.4pp | +13.7% | ✓ |
+| 2013-09-06 | $67.63 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.59 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.0% | -13.6pp | +12.1% | ✓ |
+| 2013-09-13 | $68.05 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.61 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.5% | -12.2pp | +11.4% | ✓ |
+| 2013-09-20 | $67.64 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.60 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.4% | -13.6pp | +12.0% | ✓ |
+| 2013-09-27 | $66.21 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.53 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.9% | -11.9pp | +14.2% | ✓ |
+| 2013-10-04 | $66.42 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.55 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.7% | -15.4pp | +13.7% | ✓ |
+| 2013-10-11 | $67.22 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.60 | 2.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.9% | -17.0pp | +12.3% | ✓ |
+| 2013-10-18 | $69.77 | State Street Corporation 8-K of 2009-02-05 | 2.50 | -0.71 | 3.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.6% | -19.4pp | +8.2% | ✓ |
+| 2013-10-23 | $67.64 | State Street Corporation 8-K of 2009-02-05 | 1.80 | -1.40 | 3.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.8% | -20.5pp | +11.6% | ✓ |
+| 2013-11-01 | $70.35 | State Street Corporation 8-K of 2009-02-05 | 1.80 | -1.51 | 4.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.5% | -20.9pp | +7.1% | ✓ |
+| 2013-11-08 | $71.86 | State Street Corporation 8-K of 2009-02-05 | 1.80 | -1.58 | 4.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.8% | -17.1pp | +4.7% | ✓ |
+| 2013-11-15 | $70.64 | State Street Corporation 8-K of 2009-02-05 | 1.80 | -1.53 | 4.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.4% | -14.4pp | +6.4% | ✓ |
+| 2013-11-22 | $72.70 | State Street Corporation 8-K of 2009-02-05 | 1.80 | -1.62 | 5.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.4% | -16.7pp | +3.3% | ✓ |
+| 2013-11-29 | $72.61 | State Street Corporation 8-K of 2009-02-05 | 1.80 | -1.62 | 5.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.6% | -16.5pp | +3.3% | ✓ |
+| 2013-12-06 | $71.23 | State Street Corporation 8-K of 2009-02-05 | 1.80 | -1.57 | 4.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.8% | -13.3pp | +5.1% | ✓ |
+| 2013-12-13 | $69.73 | State Street Corporation 8-K of 2009-02-05 | 1.80 | -1.51 | 3.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.7% | -19.5pp | +7.2% | ✓ |
+| 2013-12-20 | $71.55 | State Street Corporation 8-K of 2009-02-05 | 1.80 | -1.59 | 4.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.2% | -20.8pp | +4.1% | ✓ |
+| 2013-12-27 | $72.96 | State Street Corporation 8-K of 2009-02-05 | 1.80 | -1.65 | 5.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.7% | -20.9pp | +1.8% | ✓ |
+| 2013-12-31 | $73.39 | State Street Corporation 8-K of 2009-02-05 | 1.80 | -1.67 | 6.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.9% | -21.8pp | +1.1% | ✓ |
