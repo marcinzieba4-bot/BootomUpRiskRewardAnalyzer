@@ -29,6 +29,8 @@ was built or scored):
     first quarter of 2015 every line is the whole company's, and no earlier EPS is recast ("PRU 2014-2017");
   - FY2017 stays at GAAP $17.86 (its tax benefit is less than the year's income without it); FY2020 (a loss) is out from its 10-K, so FY2019's EPS
     stands to the end of 2021 ("PRU 2018-2021");
+  - FY2022 (a loss) is out from its 10-K, so FY2021's EPS stands until the FY2023 10-K; the supplement of 2023-04-13 restates 2021 and 2022 for the
+    accounting for long-duration contracts and is a vintage of its own ("PRU 2022-2026");
   - no filing guides total revenues or a margin: the latest quarter's total revenue growth stands in for the forward rate (the UNP rule);
   - dividend: the latest declared annual amount, from 2013 four times the quarterly one, each from the first filing that states it;
   - repurchases, the notes, the 2009 offering and the joint venture sale are text ('capital', the latest public).
@@ -43,6 +45,7 @@ Usage
   python3 retro/build_pru.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_pru.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_pru.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_pru.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PRU/<AS_OF>
 """
 import argparse

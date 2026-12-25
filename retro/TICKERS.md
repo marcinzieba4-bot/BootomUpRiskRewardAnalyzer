@@ -6655,6 +6655,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   loss, so FY19's $10.11 stands to the end, 24 months old: kept at about $1.07 (without the loss on the Korean sale) it would turn 40 of the last 45 classes RICH. Adjusted operating income as the basis would move 136 classes. 33 of the 34 CHEAP
   dates of 2021 rest on BASE at +28% to +43% a year, from revenues against the quarters of the pandemic. The 2019 guide ($12.50-13.00) was read on the slide's image: its text holds only the range of an alternative scenario. No guide for 2020 or
   2021. No theme in scope. Next: test 2021 on its own 10-K, and FY2020 again if it is restated. Details: README, "PRU 2018-2021".
+  2022-2026: 259 dates to 2026-12-18, none refused; CHEAP 120, RICH 111, FAIR 28; RICH and AVOID on the last date. The class follows the anchor: FY21's $19.51, then $22.40 on the insurance accounting adopted on 2023-01-01 (the supplement of 2023-04-13 is a
+  vintage of its own), CHEAP on all 105 dates to 2024-02-16, because FY2022 is out as a loss; then FY23's $6.74 and FY24's $7.50 (RICH 88, FAIR 15) and FY25's $9.99. Adjusted operating income as the basis would move 120 classes. BASE is uncapped on one
+  quarter's revenues: at no growth 43 classes turn RICH, and 15 dates from November 2024 carry +136% a year. From 2023 the change in market risk benefits is counted with realized gains, and the change in estimates with policyholders' benefits. The suspension of sales
+  in Japan (2026) is text only. No theme in scope. Next: test 2026 on its own 10-K. Details: README, "PRU 2022-2026".
 <!-- PRU notes end -->
 <!-- GD notes start -->
   GD (General Dynamics Corporation, NYSE: GD, CIK 40533), the hundred-and-ninety-seventh ticker, sits in `staging/retrospective/GD` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on

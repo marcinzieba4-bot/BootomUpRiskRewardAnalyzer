@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  PRU  ·  Prudential Financial, Inc.  ·  $95.75  ·  RETROSPECTIVE as of 2023-11-17
+  Signal: ◉ BUY   Ratio B: 0.23x   Adj gap: +0.42  [MODESTLY UNDERVALUED]
+  Point-in-time: 19 sources, latest published 2023-11-17; latest print Q3 2023 (2023-11-03)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2023E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Premiums                      $ 15.06  $15.06  $16.16    +0.00    +1.10
+    +7.4% in FY22
+  Policy charges and fees       $  1.91  $ 1.91  $ 2.04    +0.00    +0.13
+    -15.1% in FY22
+  Net investment income         $  6.62  $ 6.62  $ 7.11    +0.00    +0.49
+    -12.3% in FY22
+  Asset mgmt fees and other     $  1.93  $ 1.93  $ 2.07    +0.00    +0.14
+    -40.6% in FY22
+  Realized gains, risk benefit  $ -2.03  $-2.03  $-2.18    +0.00    -0.15
+    negative in FY22 or the year before, no growth rate
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 23.49  $23.49  $25.20    +0.00    +1.71
+  FY2023E = FY22 $56.881B × (1 − 58.7%: the Q3 2023 revenue growth (no Q4 2023 guide), YoY, applied to the year (no FY23 revenue guide)); split pro rata to FY22 total revenues by line (FY22 growth)
+  Q3 2023 (2023-11-03): total revenues $8.352B -58.7% YoY (-38.1% QoQ); premiums and policy charges -68.9% (premiums alone -73.7%); investment income +25.9%;
+  benefits 96.8% of premiums and policy charges (+189.2bp); pre-tax margin -12.67% (-1204.4bp); book value per share -14.5%; EPS $(2.23) vs $(0.26)
+  Revenue: total revenues $8,352M vs $20,201M a year earlier (-58.7%; the whole company, the 10-Q's statement of operations), realized investment gains (losses) and the change in value of market risk benefits of $(2,653)M vs $(488)M in; premiums and policy charges $5,285M (-68.9%), premiums alone $4,173M (-73.7%); net investment income $4,571M (+25.9%); asset management fees and other income $1,149M vs $70M; policyholders' benefits with the change in estimates of the liability for future benefits $5,114M, 96.8% of premiums and policy charges; quarter net income (loss) per diluted share of Common Stock $(2.23) vs $(0.26), with no discontinued operations; on the company's adjusted operating basis $3.44 vs $2.37; pre-tax income (loss) from continuing operations $(1,058)M vs $(126)M; 363.8M average diluted shares in the quarter; equity per diluted share $70.82 vs $82.83 a year earlier ($92.30 vs $94.15 without accumulated other comprehensive income); premiums fell in the retirement business ('This decrease primarily reflected lower pension risk transfer premiums due to a significant sale in the prior period and the impact of the reinsurance of certain structured settlement annuity contracts, with corresponding offsets in policyholders’ benefits')
+  Q4 2023: no guide of total revenues or of a margin in any filing; the latest quarter's revenue growth stands in (the UNP rule). FY23: no FY23 outlook in numbers in any filing
+
+  FY2023E EPS check:  $23.490B × -3.3% pre-tax × (1−20.8%) ÷ 0.364B  =  $-1.70  (FY2023E: no net income or GAAP EPS guide in any filing, FY21's $22.40 stands, FY22 excluded)
+  FY2025E BEAR check: $23.490B × -3.3% ÷ 0.346B  =  $-1.79  (scenario $6.34)
+  FY2025E BULL check: $25.200B × -2.9% ÷ 0.346B  =  $-1.69  (scenario $39.06)
+  Every 1pp of pre-tax margin ≈ $0.511 EPS ≈ $3.73/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and policy charges           -10.0%    ≥-2.0%     ≥5.0%    ≥14.0%    -68.9%  ⚠ BEAR  █░░░
+  Benefits to premiums and charges    +620.0bp  ≤240.0bp  ≤-140.0bp  ≤-260.0bp  +189.2bp  ◦ BASE  ██░░
+  Net investment income growth          -13.0%    ≥-3.0%     ≥7.0%    ≥19.0%    +25.9%  ★ XBULL  ████
+  Book value per share growth            +1.0%     ≥4.0%     ≥6.0%     ≥9.0%    -14.5%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -350.0bp   ≥10.0bp  ≥360.0bp  ≥450.0bp  -1204.4bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   1.73 / 4.00  (back-solved from $95.75 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.15  →  Gap +0.42  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 total revenues -20.2%, premiums and policy charges +4.3%, benefits 100.9% of premiums and policy charges; Q3 96.8% (+189bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 4.3x FY23E vs a 7.3x 9.9-yr ex-FY13 ex-FY20 ex-FY22 median (11th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q3 2023 revenue growth (no Q4 2023 guide) -58.7% vs a 2.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Book value $70.82 a share (-14.5% YoY) at the end of Q3 2023 (FY22 $82.48), dividend $5.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and policy charges           -68.9%    -10.0%  +58.9%  Premiums and policy charges shrink
+  Benefits to premiums and charges    +189.2bp  +620.0bp  +430.8bp  Benefits take more of premiums
+  Net investment income growth          +25.9%    -13.0%  -38.9%  Yields and invested assets fall
+  Book value per share growth           -14.5%     +1.0%  +15.5%  Investment marks and losses erode cap…
+  Pre-tax margin change               -1204.4bp  -350.0bp  +854.4bp  Investment losses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$68.99  (model)  /  $26.63 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: revenue went from +18.5% (Q2 2023) to -58.7% YoY (Q3 2023), -38.1% on the quarter before;
+  the bear case needs benefits to take still more of premiums and charges (+189.2bp YoY now)
+  and book value (-14.5% YoY) shrinking under losses and marks. Investment marks show up in book value before they reach earnings;
+  falling markets show up in asset-based fees and in the marks first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $22.40  (FY2023E: no net income or GAAP EPS guide in any filing, FY21's $22.40 stands, FY22 excluded)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2014 24.3x, 2015 6.1x, 2016 6.0x, 2017 5.5x, 2018 8.1x, 2019 7.7x, 2021 3.4x, 2023 3.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $134.40/share
+  Current $95.75 vs Updated EPP $134.40:  -29%  ✓ BELOW panic floor — deep-value zone
+  Bear $26.63 vs Updated EPP $134.40:  -80%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and policy charges                   -2.0      +66.9   BASE floor (vs -69 now)
+  Benefits to premiums and charges             240.0      +50.8   BASE floor (vs +189 now)
+  Net investment income growth                  -3.0      -28.9   BASE floor (vs +26 now)
+  Book value per share growth                    4.0      +18.5   BASE floor (vs -14 now)
+  Pre-tax margin change                         10.0    +1214.4   BASE floor (vs -1204 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $22.40 × (1+0.0%)² = $22.40
+  At 7x P/E (conservative):  $156.80/share
+  + Cumul. dividends (2yr):  +$10.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $156.80  (▲61.05 from $95.75)
+  Conservative total return:  +75% over 2yr  = +37%/yr
+
+  At 4.3x the multiple is already near its 7x median, so the conservative
+  case is a growth question: breakeven at 7x needs FY2025E EPS of $12.21,
+  i.e. -26.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $75.37  –  $108.83  (at 61th pct of range)
+  Annual dividend:      $5.00/share  (yield 5.2%)
+  Realized vol:         25% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.10
+  1-sigma range (1yr):  $71.62  –  $119.88  ($95.75 ± 25%)
+  2-sigma range (1yr):  $47.49  –  $144.01
+  ────────────────────────────────────────────────────────────
+  Bear $26.63 requires:  ~2.9σ price move  (unusual — requires fundamental break)
+  A life insurer whose earnings follow underwriting, investment spreads, asset-based fees and markets: the stock is +24% off its March
+  low (52 weeks) while revenue went from +18.5% (Q2 2023) to -58.7% YoY (Q3 2023), -38.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        6.34    4.2x  $  26.63    29.4%     34.5%    -5.1pp  EPS -46.8%/yr (worst year FY14-FY21 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        4.29    7.3x  $  31.32    52.7%     48.9%    +3.8pp  EPS -56.2%/yr (Q3 revenue YoY + margin + buyback); P/E at its 9.9-yr ex-FY13 ex-FY20 ex-FY22 median
+  BULL       39.06   10.1x  $ 394.51    15.1%     14.0%    +1.1pp  EPS +32.0%/yr (FY14-FY21 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      67.97   26.1x  $1,774.02     2.9%      2.6%    +0.2pp  EPS +74.2%/yr (best 2-yr run FY14-FY21 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $134.42  /  Market EV: $126.69  /  Current: $95.75
+  Conservative EV (2yr, ④): $156.80 + $10.30 divs = $167.10 total value
+  Downside (→ Bear $26.63): 72.2%   Upside (→ Bull $394.51): 312.0%   Ratio B 0.23x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $95.75 the market needs $126.63 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.73 against a model
+  read of 2.15: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.23x     -29%    +0.42  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.06x     -29%    +0.86  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.37x     -29%    -0.01  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.22x     -29%    +0.45  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.24x     -29%    +0.39  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.23x     -29%    +0.72  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.23x     -53%    +0.42  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.23x     -29%    +0.51  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2023 earnings (early February) — revenue against the Q3 2023 revenue growth (no Q4 2023 guide): -58.7% YoY
+  (2) Underwriting — benefits were 96.8% of premiums and policy charges in Q3 2023 (+189.2bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY23 outlook — adjusted operating income only, where any is given: Prudential says it does not predict realized investment gains and losses, and they decide net income
+  (4) Book value — equity of $70.82 a share at the end of Q3 2023 (-14.5% YoY): investment marks reach capital here first
+  (5) Capital at 4x — dividend $5.00 a year, four times the quarterly $1.25 ('Today the Company announced the declaration of a quarterly dividend of $1.25 per share of Common Stock'); book value $70.82 a share at the end of Q3 2023; structured settlement annuities are to be reinsured with Prismic Life, in which the company 'has agreed to purchase a 20 percent interest as a limited partner': 'representing approximately $10 billion of statutory reserves as of June 30, 2023, subject to the receipt of regulatory approval' (PR207, 2023-09-08)
+  ◉ BUY  |  EPP floor $134.40  |  ADD below ~$26.62  |  TRIM above $394.51
+════════════════════════════════════════════════════════════════════════
+
