@@ -1,6 +1,6 @@
 # USB retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the 105 USB weekly dates from 2008-01-04 to 2009-12-31 (U.S. Bancorp, NYSE: USB); 2010-2013 follows below. They are **labels and
+Patterns seen in `outcome.json` for the 105 USB weekly dates from 2008-01-04 to 2009-12-31 (U.S. Bancorp, NYSE: USB); 2010-2013 and 2014-2017 follow below. They are **labels and
 hypotheses**: never feed them back into the method or the fact sheet, and never into another ticker's. The batch was scored only after its
 point-in-time build, validation outputs, README section and firewall result were committed and pushed (1e20c0e8c, a43817b4d, 979a80376), on
 2026-12-25. Every date has its 6-month, 1-, 2- and 3-year horizons, dividends included. The 15%/yr hurdle is +32.2% over two years. "Call held"
@@ -186,3 +186,102 @@ Deepest fall inside the two years: -13.6% to -11.1%.
 may say little for a bank that stayed profitable; the stock's P/E percentile inside its own year ranked returns better than the class did. These are
 observations on one surviving stock in one rising market, with overlapping windows (about two to four independent observations). They are not
 evidence for a rule.
+
+# 2014-2017 (208 dates, 2014-01-10 to 2017-12-29)
+
+Scored on 2026-12-25, only after the models (0f06802e72) and the README section with every check result (8423a05dac) were committed and pushed. Every
+date has its 6-month, 1-, 2- and 3-year horizons. The same warnings hold: labels and hypotheses, never inputs. Tables from
+`findings_tables.py 2014,2015,2016,2017`.
+
+### 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-12-26) | 51 | +5.8% | -6.7% to +22.2% | 0 | 7 | +0.1% | 43 |
+| FY13E $2.84 (2014-01-10 to 2014-01-17) | 2 | +1.6% | -1.0% to +1.6% | 0 | 0 | +5.6% | 2 |
+| FY14E $3 (2014-01-23 to 2014-12-26) | 49 | +6.5% | -6.7% to +22.2% | 0 | 7 | -0.1% | 41 |
+| latest print Q3 2013 (2014-01-10 to 2014-01-17) | 2 | +1.6% | -1.0% to +1.6% | 0 | 0 | +5.6% | 2 |
+| latest print Q4 2013 (2014-01-23 to 2014-04-11) | 12 | +1.5% | +0.3% to +5.8% | 0 | 0 | +4.5% | 12 |
+| latest print Q1 2014 (2014-04-17 to 2014-07-11) | 13 | +5.3% | -6.7% to +12.0% | 0 | 0 | -0.1% | 13 |
+| latest print Q2 2014 (2014-07-17 to 2014-10-17) | 14 | +8.4% | +2.9% to +14.4% | 0 | 0 | +0.1% | 14 |
+| latest print Q3 2014 (2014-10-23 to 2014-12-26) | 10 | +16.1% | +7.2% to +22.2% | 0 | 7 | -4.3% | 2 |
+
+3y (51 dates with one): 0 of 51 cleared, 26 beat SPY; range +25.0% to +44.8%
+
+1-year total returns: -4.1% to 13.4%. 2-year return less SPY: -14.8 to 6.1 points.
+Deepest fall inside the two years: -18.6% to -13.7%.
+
+### 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-31) | 53 | +25.5% | +18.2% to +38.4% | 9 | 33 | +9.5% | 14 |
+| FY14E $3 (2015-01-02 to 2015-01-16) | 3 | +23.7% | +19.2% to +29.5% | 0 | 3 | +0.4% | 0 |
+| FY15E $3.08 (2015-01-22 to 2015-12-31) | 50 | +25.6% | +18.2% to +38.4% | 9 | 30 | +9.6% | 14 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-16) | 3 | +23.7% | +19.2% to +29.5% | 0 | 3 | +0.4% | 0 |
+| latest print Q4 2014 (2015-01-22 to 2015-04-10) | 12 | +26.1% | +20.9% to +31.1% | 0 | 12 | +2.1% | 0 |
+| latest print Q1 2015 (2015-04-16 to 2015-07-10) | 13 | +22.9% | +18.8% to +25.6% | 0 | 12 | +8.9% | 1 |
+| latest print Q2 2015 (2015-07-16 to 2015-10-09) | 13 | +27.0% | +18.2% to +36.5% | 5 | 2 | +18.2% | 8 |
+| latest print Q3 2015 (2015-10-16 to 2015-12-31) | 12 | +30.8% | +22.8% to +38.4% | 4 | 4 | +23.3% | 5 |
+
+3y (53 dates with one): 0 of 53 cleared, 1 beat SPY; range +8.7% to +45.5%
+
+1-year total returns: -11.0% to 25.7%. 2-year return less SPY: -5.8 to 12.6 points.
+Deepest fall inside the two years: -18.6% to -12.2%.
+
+### 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 52 | +29.5% | -9.9% to +51.6% | 15 | 2 | +25.1% | 37 |
+| FY15E $3.08 (2016-01-08 to 2016-01-08) | 1 | +45.2% | +45.2% to +45.2% | 1 | 0 | +33.0% | 0 |
+| FY16E $3.16 (2016-01-15 to 2016-12-30) | 51 | +28.7% | -9.9% to +51.6% | 14 | 2 | +25.0% | 37 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-08) | 1 | +45.2% | +45.2% to +45.2% | 1 | 0 | +33.0% | 0 |
+| latest print Q4 2015 (2016-01-15 to 2016-04-15) | 14 | +42.1% | +26.2% to +51.6% | 11 | 2 | +32.6% | 3 |
+| latest print Q1 2016 (2016-04-21 to 2016-07-08) | 12 | +29.5% | +23.0% to +33.1% | 1 | 0 | +26.9% | 11 |
+| latest print Q2 2016 (2016-07-15 to 2016-10-14) | 14 | +28.7% | +24.2% to +33.8% | 2 | 0 | +23.6% | 12 |
+| latest print Q3 2016 (2016-10-20 to 2016-12-30) | 11 | +13.7% | -9.9% to +24.9% | 0 | 0 | +7.1% | 11 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range +21.7% to +44.3%
+
+1-year total returns: 6.5% to 43.0%. 2-year return less SPY: -22.4 to 1.9 points.
+Deepest fall inside the two years: -24.7% to -11.9%.
+
+### 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +6.5% | -3.8% to +21.3% | 0 | 0 | -0.9% | 52 |
+| FY16E $3.16 (2017-01-06 to 2017-01-13) | 2 | -3.4% | -3.8% to -3.4% | 0 | 0 | +2.0% | 2 |
+| FY17E $3.24 (2017-01-19 to 2017-12-29) | 50 | +6.6% | -3.4% to +21.3% | 0 | 0 | -1.5% | 50 |
+| latest print Q3 2016 (2017-01-06 to 2017-01-13) | 2 | -3.4% | -3.8% to -3.4% | 0 | 0 | +2.0% | 2 |
+| latest print Q4 2016 (2017-01-19 to 2017-04-13) | 13 | -1.0% | -3.4% to +5.7% | 0 | 0 | -3.5% | 13 |
+| latest print Q1 2017 (2017-04-20 to 2017-07-14) | 13 | +6.2% | +2.9% to +8.3% | 0 | 0 | -0.0% | 13 |
+| latest print Q2 2017 (2017-07-20 to 2017-10-13) | 13 | +8.3% | +3.0% to +14.2% | 0 | 0 | -1.5% | 13 |
+| latest print Q3 2017 (2017-10-19 to 2017-12-29) | 11 | +14.9% | +8.0% to +21.3% | 0 | 0 | -3.0% | 11 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -32.9% to +20.4%
+
+1-year total returns: -15.8% to 13.6%. 2-year return less SPY: -27.1 to -2.2 points.
+Deepest fall inside the two years: -24.7% to -24.7%.
+
+## What the labels of 2014-2017 suggest (hypotheses only)
+
+- **RICH held on 146 of 208 dates.** The median two-year return was +17% (range -10% to +52%), 7 points behind SPY; 24 dates cleared the hurdle and 42 beat
+  SPY. By year it held on 43 of 51, 14 of 53, 37 of 52 and 52 of 52. In 2010-2013 the same class held on 60 of 184.
+- **One class on every date carries no information inside the range.** An AVOID that never changes can only be right or wrong with the period. The
+  ranking inside it is what can be compared.
+- **The stock's own multiple ranked the returns.** The rank correlation of its P/E percentile with the two-year return is -0.70 (-0.48 against SPY). It
+  worked in 2015 (-0.75) and 2016 (-0.83), barely in 2017 (-0.32) and not in 2014 (-0.06). At the 75th percentile or above (90 dates) the median was +8%,
+  none cleared the hurdle and 16 beat SPY.
+- **Near the floor was better in return, not against the market.** Within 15% above it (24 dates, 2015-11-13 to 2016-10-14) the median was +33% and 14
+  cleared the hurdle, but only 2 beat SPY. At 30% or more above it (90 dates) the median was +8% and none cleared.
+- **The model-against-market gap worked here:** +0.65 over the range and positive in every year (+0.23 to +0.56). It was +0.29 in 2010-2013.
+- **Prices above the BULL scenario were a good warning.** On those 15 dates (2016-12-09 to 2017-03-24) the median was -2%, 22 points behind SPY, and none beat it.
+- **The credit signals said little:** the proxy composite's rank correlation is +0.12.
+- **BEAR was never near.** The two-year return landed nearest BULL on 156 dates and BASE on 52.
+
+**What could be used from this, once tested elsewhere:** for a steady bank, its own P/E percentile and a price above the BULL scenario may say more
+than the class, which the slump of 2008-2009 holds at RICH. The practical reading would be to avoid buying in the top quarter of the stock's own range, and not to
+expect a purchase near the floor to beat the market. These are observations on one surviving stock with overlapping windows (about two to four
+independent observations). They are not evidence for a rule.
