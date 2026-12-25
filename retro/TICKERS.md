@@ -6488,6 +6488,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013 (209 dates, none refused; `gen_apa_2010.py`, `sens_apa_2010.py`): FY2009 is a loss and excluded, so FY07 stands until the Q4 2010 print; FY2010 to
   FY2012 stay at GAAP. FY2012's $4.92 passes the one-off test at 52% (the line is half), and all 47 dates from 2013-02-15 rest on it: RICH, CHEAP without the
   year. Acquisitions, share issues and sales are `deals`, text only. CLOUD is out of scope; DURABLE stays. Q2 2010's release counts from 2010-07-21.
+  2014-2017 (208 dates, none refused; `gen_apa_2014.py`, `sens_apa_2014.py`): EPS from continuing operations (Argentina, Australia out); FY2014 to FY2016 are losses, FY2013 one
+  after the change to successful efforts. Two recast 8-Ks are vintages (2014-07-18, 2016-08-05). From 2016-08-05 FY2012's restated $1.00 is the anchor (74 dates, P/E 39-67x): it keeps
+  its own filings' one-off verdict (the ENI 2012 rule); left out, 45 classes go to CHEAP. RICH 184, FAIR 15, CHEAP 9. ENERGY_TRANSITION is on the watch list from 2015-12-18.
 <!-- APA notes end -->
 <!-- FDX notes start -->
   FDX (FedEx Corporation, NYSE: FDX, CIK 1048911), the hundred-and-ninety-fourth ticker, sits in `staging/retrospective/FDX` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on the UPS
