@@ -6267,6 +6267,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   +56-82%/yr to 2008-07-25, and 27 to 29 of those 30 CHEAP dates change class without it. Signals are the LOW layout: the drugstores' same-store sales, the rest for the
   whole company; the year-ago inventory comes from the release of a year earlier. The fiscal year ended on the Saturday nearest December 31 to 2007 and on December 31
   from 2008. The 1997 and 1998 year ends are exceptions the FY1999 10-K dates itself. Details, sensitivities and notes for 2010-2013: retro/README.md, "CVS".
+  2010-2013 (209 dates, none refused; `gen_cvs_2010.py` only appends, builder unchanged): GAAP ranges are filed for fiscal 2010 (from 2010-05-04) to 2014. July 2010 cuts only the adjusted
+  range, so the GAAP one stands. One-offs stay in GAAP (2009 +$0.12, 2010 +$0.03, 2012 -$0.17); the FY2011 10-K restates 2007-2010 for TheraCom. 190 CHEAP, 14 RICH, 5 FAIR; a five-year P/E
+  window moves 96, growth at same-store sales 70. January dates keep the old year's EPS until the Q4 release (five RICH dates in 2012). Next range: ECOMMERCE from 2015 needs a reading and an encoding.
+  SERIES.md and FINDINGS.md are hindsight only.
 <!-- CVS notes end -->
 <!-- USB notes start -->
   USB (U.S. Bancorp, NYSE: USB, CIK 36104), the hundred-and-eighty-sixth ticker, sits in `staging/retrospective/USB` (2008-01-04 to 2009-12-31,
