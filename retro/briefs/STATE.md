@@ -16,7 +16,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | PNC | 2008-2009 | session_01XUZFMmugFf4zX9F2Y3t78Y | 12-25 17:53 | running |
 | EBAY | 2008-2009 | session_01XUZFMnBsbMdmabRPoStVcq | 12-25 17:53 | running |
 | BIIB | 2008-2009 | session_01XUZFMjNu2QhRnxUY2Mu6rr | 12-25 17:53 | running |
-| APA | 2008-2009 | session_01XUZFMkrU1Kovpoq6ggWhDS | 12-25 17:53 | running |
+| APA | 2008-2009 | session_01XUZFMkrU1Kovpoq6ggWhDS | 12-25 17:53 | merged: 105 dates, RICH 50, CHEAP 37, FAIR 18 (FY2008 excluded as distorted by its write-down, FY07's $8.39 stands through 2009: 44 classes on the company's $11.22, 46 without the write-down; BASE on revenue growth, 54 on production growth; history from FY1999 13) |
 | FDX | 2008-2009 | session_01XUZFMhdYYBvM14q6fXp2Vp | 12-25 17:53 | running |
 | TRV | 2008-2009 | session_01XUZFMmJ7cBxLVJjZFoPGW1 | 12-25 17:53 | running |
 
