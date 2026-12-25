@@ -30,6 +30,9 @@ The method r2 inputs (decided before any GLW model was built; retro/README.md, "
   - with no next-quarter guide, a full-year guide of the company's sales in numbers is the forward growth (the frozen table's fallback): in 2018, on the
     core basis (constant exchange rates), against core sales of 2017 at the same rates. A next-quarter guide of core sales (2021) is read
     against core sales of the year-ago quarter ('basis').
+  - 2023 and 2024 (reported EPS under half of that without the listed items, currency among them) are out from their Q4 releases, so 2022's EPS is the
+    anchor until 2025's. From 2022 every release guides the next quarter's core sales; the update of July 2024 is a guide of its own. The 8-Ks of
+    April 2025 and April 2026 that recast the segments are vintages of their own days for the segment lines alone.
 The kind is DURABLE, the default: no 10-K in the sheet calls the business cyclical. OFFSHORE is scoped to IT services; a later theme needs its
 reading on the 10-K then current ('theme_reads'). Any event, change of name, or split inside the window is refused until its encoding is decided.
 The exchange is the vintage's, or that of a move of the listing in 'exchanges' from the day it takes effect.
@@ -42,6 +45,7 @@ Usage
   python3 retro/build_glw.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_glw.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_glw.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
+  python3 retro/build_glw.py --weekly 2022-01-03 2026-12-18      # 259 dates, 2022-01-07 .. 2026-12-18
   python3 retro/build_glw.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GLW/20*/ --no-index
 """

@@ -1,0 +1,302 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GLW",
+ "company": "Corning Incorporated",
+ "as_of": "2023-02-01",
+ "price_date": "2023-02-01",
+ "price": 35.28,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); technology-hardware signals with Corning's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Corning operates in five reportable segments: Display Technologies, Optical Communications, Specialty Materials, Environmental Technologies and Life Sciences, and manufactures products at 119 plants in 15 countries.' 'Corning is the largest worldwide producer of glass substrates for flat panel display glass.' 'Corning believes it maintains a leadership position in the segment’s principal product groups, which include carrier and enterprise networks.' 'A relatively small number of end customers accounted for a high percentage of our net sales.' 'The Company obtained a controlling interest in Hemlock Semiconductor Group (“HSG”) during the third quarter of 2020 and has consolidated results in “All Other” beginning on September 9, 2020.' (FY2021 10-K). The 10-K does not call its business cyclical, so the kind is the default (the MU, CAT and PPG rule). No disruption theme in the registry covers a maker of LCD glass, optical fiber and ceramic substrates on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', has no footing in the FY2021 10-K as a threat: it names the cloud as a source of demand for its fiber ('primarily driven by strong growth of 5G, broadband and cloud computing') and otherwise only in the company's own information systems, and names data centers as a use of the company's products ('including hyperscale data centers'); ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', has no footing in the FY2021 10-K, which never uses the word 'e-commerce': the company sells to panel makers, carriers, vehicle makers and laboratories and runs no stores; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', has no footing in the FY2021 10-K, which never uses the word: the company runs no network or channel, and calls video a source of demand for fiber ('As global demand driven by video usage grows exponentially, telecommunications networks continue to migrate from copper to optical-based systems'); ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', has no footing in the FY2021 10-K: the company owns no oil, gas or coal reserves and no refinery, and says of its own plants: 'Some of our manufacturing processes generate chemical waste, wastewater, other industrial waste or greenhouse gases'; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', has no footing in the FY2021 10-K, which names no electric or battery vehicle: the Environmental Technologies segment, 11% of segment sales, 'manufactures ceramic substrates and filter products for emissions control in mobile applications around the world', a product of engines that burn fuel, and the 10-K states no risk from their displacement; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', has no footing in the FY2021 10-K, which never uses the words 'crypto', 'bitcoin' or 'blockchain': the company runs no payments, bank or exchange; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', has no footing in the FY2021 10-K, which never uses the words 'artificial intelligence': the company sells glass, fiber and ceramics, no software, services or content that such models could write)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Corning operates in five reportable segments: Display Technologies, Optical Communications, Specialty Materials, Environmental Technologies and Life Sciences, and manufactures products at 119 plants in 15 countries.' 'Corning is the largest worldwide producer of glass substrates for flat panel display glass.' 'Corning believes it maintains a leadership position in the segment’s principal product groups, which include carrier and enterprise networks.' 'A relatively small number of end customers accounted for a high percentage of our net sales.' 'The Company obtained a controlling interest in Hemlock Semiconductor Group (“HSG”) during the third quarter of 2020 and has consolidated results in “All Other” beginning on September 9, 2020.' (FY2021 10-K). The 10-K does not call its business cyclical, so the kind is the default (the MU, CAT and PPG rule). No disruption theme in the registry covers a maker of LCD glass, optical fiber and ceramic substrates on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', has no footing in the FY2021 10-K as a threat: it names the cloud as a source of demand for its fiber ('primarily driven by strong growth of 5G, broadband and cloud computing') and otherwise only in the company's own information systems, and names data centers as a use of the company's products ('including hyperscale data centers'); ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', has no footing in the FY2021 10-K, which never uses the word 'e-commerce': the company sells to panel makers, carriers, vehicle makers and laboratories and runs no stores; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', has no footing in the FY2021 10-K, which never uses the word: the company runs no network or channel, and calls video a source of demand for fiber ('As global demand driven by video usage grows exponentially, telecommunications networks continue to migrate from copper to optical-based systems'); ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', has no footing in the FY2021 10-K: the company owns no oil, gas or coal reserves and no refinery, and says of its own plants: 'Some of our manufacturing processes generate chemical waste, wastewater, other industrial waste or greenhouse gases'; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', has no footing in the FY2021 10-K, which names no electric or battery vehicle: the Environmental Technologies segment, 11% of segment sales, 'manufactures ceramic substrates and filter products for emissions control in mobile applications around the world', a product of engines that burn fuel, and the 10-K states no risk from their displacement; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', has no footing in the FY2021 10-K, which never uses the words 'crypto', 'bitcoin' or 'blockchain': the company runs no payments, bank or exchange; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', has no footing in the FY2021 10-K, which never uses the words 'artificial intelligence': the company sells glass, fiber and ceramics, no software, services or content that such models could write). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.95x; +21% to EPP floor; model-vs-market gap -1.14; conservative 2yr +7%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.95,
+  "ratio_b_fmt": "2.95x",
+  "epp": 29.26,
+  "epp_gap_pct": 20.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.038,
+  "adj_composite": 2.038,
+  "market_composite": 3.18,
+  "adj_gap": -1.14,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 6.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.51,
+    "pe": 11.1,
+    "price": 5.66,
+    "desc": "EPS -42.2%/yr (worst year FY13-FY22 ex-FY16 ex-FY17 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.37,
+    "pe": 23.4,
+    "price": 32.06,
+    "desc": "EPS -5.7%/yr (Q1 FY23 guide YoY + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY17 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 1.59,
+    "pe": 28.5,
+    "price": 45.32,
+    "desc": "EPS +1.6%/yr (FY13-FY22 ex-FY16 ex-FY17 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.84,
+    "pe": 31.4,
+    "price": 57.78,
+    "desc": "EPS +9.4%/yr (best 2-yr run FY13-FY22 ex-FY16 ex-FY17 ex-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.95,
+   "epp_gap_pct": 20.6,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.97,
+   "epp_gap_pct": 20.6,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 15.48,
+   "epp_gap_pct": 20.6,
+   "adj_gap": -1.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.58,
+   "epp_gap_pct": 20.6,
+   "adj_gap": -1.04,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.43,
+   "epp_gap_pct": 20.6,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.95,
+   "epp_gap_pct": 20.6,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.95,
+   "epp_gap_pct": 4.1,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.95,
+   "epp_gap_pct": 20.6,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "GLW (retrospective, 2023-02-01) ✕ AVOID — Ratio B 2.95x (84.0% downside to Bear $5.66 / +28.5% upside to Bull $45.32) | Adj composite 2.04 vs market 3.18: gap -1.14 [OVERVALUED] | +21% above the EPP floor $29.26 (19x FY23E $1.54) | Conservative 2-yr case: +6.7% total (+3.4%/yr) | At 22.9x FY23E the 15% hurdle price $46.66 sits above the BULL case; revenue -7.3% YoY in Q4 FY22, forward revenues -14.5% to -9.2% (Q1 FY23 core sales guide (Q4 FY22 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "GL149",
+   "published": "2022-02-14",
+   "filed": "accepted 2022-02-14 15:33 ET, before the close",
+   "title": "Corning Incorporated, 2021 Form 10-K (accession 0001437749-22-003247)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000143774922003247/glw20211231_10k.htm",
+   "supports": "the 2021 history vintage"
+  },
+  {
+   "id": "GL106",
+   "published": "2017-02-07",
+   "filed": "accepted 2017-02-06 16:27 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2016 Form 10-K (accession 0000024741-17-000011)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474117000011/q4201610k.htm",
+   "supports": "the 2016 history vintage"
+  },
+  {
+   "id": "GL115",
+   "published": "2018-02-15",
+   "filed": "accepted 2018-02-15 07:34 ET, before the open",
+   "title": "Corning Incorporated, 2017 Form 10-K (accession 0000024741-18-000010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474118000010/glw-20171231x10k.htm",
+   "supports": "the 2017 history vintage; the sales guide for 2018"
+  },
+  {
+   "id": "GL123",
+   "published": "2019-02-12",
+   "filed": "accepted 2019-02-12 13:00 ET, before the close",
+   "title": "Corning Incorporated, 2018 Form 10-K (accession 0000024741-19-000016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474119000016/glw-20181231x10k.htm",
+   "supports": "the 2018 history vintage"
+  },
+  {
+   "id": "GL131",
+   "published": "2020-02-18",
+   "filed": "accepted 2020-02-14 17:54 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2019 Form 10-K (accession 0000024741-20-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474120000014/glw-20191231x10k.htm",
+   "supports": "the 2019 history vintage"
+  },
+  {
+   "id": "GL140",
+   "published": "2021-02-16",
+   "filed": "accepted 2021-02-12 17:24 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2020 Form 10-K (accession 0001562762-21-000023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000156276221000023/glw-20201231x10k.htm",
+   "supports": "the 2020 history vintage"
+  },
+  {
+   "id": "GL105",
+   "published": "2017-01-24",
+   "filed": "accepted 2017-01-24 07:12 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2016 results (8-K) (accession 0000024741-17-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474117000006/form8k.htm",
+   "supports": "the Q4 2016 print, the 2016 figures and their special items; Q4 2016 sales growth without currency"
+  },
+  {
+   "id": "GL113",
+   "published": "2018-01-30",
+   "filed": "accepted 2018-01-30 07:17 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2017 results (8-K) (accession 0000024741-18-000004)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474118000004/glw-20180130x8k.htm",
+   "supports": "the Q4 2017 print, the 2017 figures and their special items; the sales guide for 2018; Q4 2017 sales growth without currency"
+  },
+  {
+   "id": "GL139",
+   "published": "2021-01-27",
+   "filed": "accepted 2021-01-27 07:29 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2020 results (8-K) (accession 0000024741-21-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474121000007/glw-20210127x8k.htm",
+   "supports": "the Q4 2020 print, the 2020 figures and their special items; the Q1 2021 sales guide; Q4 2020 sales growth without currency"
+  },
+  {
+   "id": "GL148",
+   "published": "2022-01-26",
+   "filed": "accepted 2022-01-26 07:33 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2021 results (8-K) (accession 0001437749-22-001651)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000143774922001651/glw20210831_8k.htm",
+   "supports": "the Q4 2021 print, the 2021 figures and their special items; the Q1 2022 sales guide"
+  },
+  {
+   "id": "GL146",
+   "published": "2021-10-26",
+   "filed": "accepted 2021-10-26 07:17 ET, before the open",
+   "title": "Corning Incorporated, Q3 2021 results (8-K) (accession 0001437749-21-024260)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000143774921024260/glw20210728_8k.htm",
+   "supports": "the Q3 2021 print; the Q4 2021 sales guide"
+  },
+  {
+   "id": "GL150",
+   "published": "2022-04-26",
+   "filed": "accepted 2022-04-26 07:19 ET, before the open",
+   "title": "Corning Incorporated, Q1 2022 results (8-K) (accession 0001437749-22-009689)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000143774922009689/glw20220223_8k.htm",
+   "supports": "the Q1 2022 print; the Q2 2022 sales guide"
+  },
+  {
+   "id": "GL142",
+   "published": "2021-04-27",
+   "filed": "accepted 2021-04-27 07:24 ET, before the open",
+   "title": "Corning Incorporated, Q1 2021 results (8-K) (accession 0001437749-21-009849)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000143774921009849/glw20210325_8k.htm",
+   "supports": "the Q1 2021 print; the Q2 2021 sales guide"
+  },
+  {
+   "id": "GL151",
+   "published": "2022-07-26",
+   "filed": "accepted 2022-07-26 07:13 ET, before the open",
+   "title": "Corning Incorporated, Q2 2022 results (8-K) (accession 0001437749-22-017731)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000143774922017731/glw20220509_8k.htm",
+   "supports": "the Q2 2022 print; the Q3 2022 sales guide"
+  },
+  {
+   "id": "GL144",
+   "published": "2021-07-27",
+   "filed": "accepted 2021-07-27 07:34 ET, before the open",
+   "title": "Corning Incorporated, Q2 2021 results (8-K) (accession 0001437749-21-017620)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000143774921017620/glw20210503_8k.htm",
+   "supports": "the Q2 2021 print; the Q3 2021 sales guide"
+  },
+  {
+   "id": "GL152",
+   "published": "2022-10-25",
+   "filed": "accepted 2022-10-25 07:15 ET, before the open",
+   "title": "Corning Incorporated, Q3 2022 results (8-K) (accession 0001437749-22-024657)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000143774922024657/glw20220801_8k.htm",
+   "supports": "the Q3 2022 print; the Q4 2022 sales guide"
+  },
+  {
+   "id": "GL153",
+   "published": "2023-01-31",
+   "filed": "accepted 2023-01-31 07:13 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2022 results (8-K) (accession 0001437749-23-002082)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000143774923002082/glw20220926_8k.htm",
+   "supports": "the Q4 2022 print, the 2022 figures and their special items; the Q1 2023 sales guide"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-02-01",
+   "title": "Yahoo Finance daily prices, GLW and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/GLW/history",
+   "supports": "close $35.28 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 ex-FY17 ex-FY20 P/E distribution from 2013-02-04"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
