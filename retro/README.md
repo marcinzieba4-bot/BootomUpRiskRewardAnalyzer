@@ -120833,7 +120833,8 @@ Controls and checks (before any outcome):
   `selftext.py`: 7 misses in 439 tokens, none a leak: the sheet's own "The FY", a rounding of $2,881,995 thousand, and four sums of volume with and without vehicles.
 - **A leftover removed:** the first build quoted the rule names of other tickers in the note on FY2007 ("NKE FY2018"), a later year in 2008 models. The words are gone; no figure changed.
 - **Regression:** no shared code changed (the firewall's EBAY entries and the five names only).
-<!-- firewall line -->
+- **Firewall** (after the build, validation outputs and this section were committed, before any outcome): 0 files changed and no planted text at all 16 cutoffs above (1 to 105 dates each), on
+  the first run. Positive controls in memory: a print and guide planted at 2008-07-01 reach 2008-07-03 and leave 2008-06-27 byte-identical; the same print citing a later source stops the builder.
 
 Seen in the build (method behaviour, not tuned):
 
