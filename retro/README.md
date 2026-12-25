@@ -116496,9 +116496,113 @@ The hindsight results are in `staging/retrospective/MDT/FINDINGS.md`: hypotheses
 
 <!-- end of MDT -->
 
-## CVS (CVS Caremark Corporation, later CVS Health Corporation): the hundred-and-eighty-fifth ticker, in staging
+## CVS (CVS Caremark Corporation, later CVS Health Corporation): the hundred-and-eighty-fifth ticker, in staging, 2008-2009
 
-<!-- CVS section: in progress -->
+The CVS series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/CVS.json`), generator
+(`retro/generators/cvs/gen_cvs.py`), builder (`retro/build_cvs.py`, from TGT's) and engine (`retro/templates/cvs_engine.py.tmpl`, the LOW signal
+layout). The method is still r2. No fact, parameter, outcome or finding of another ticker enters a CVS model, and neither does any 2026 analysis in the
+repository. CVS was chosen from the SPDR S&P 500 ETF Trust's filed holdings lists; no weight or rank enters a model. Output: `staging/retrospective/CVS/`.
+
+```bash
+python3 -I retro/generators/cvs/gen_cvs.py --filings <dir> --check         # the docstring lists the downloads
+python3 retro/build_cvs.py --weekly 2008-01-01 2009-12-31                   # 105 dates, 2008-01-04 .. 2009-12-31, none refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CVS/20*/ --no-index
+python3 retro/generators/cvs/controls_cvs.py                                # one altered value per dated fact
+python3 retro/generators/cvs/sens_cvs.py <scratch>                          # how far each call moves the classes
+for c in 2008-01-31 2008-02-27 2008-05-01 2008-07-31 2008-10-30 2009-02-19 2009-03-02 2009-05-05 2009-08-04 2009-11-05 2010-01-01; do python3 retro/tools/firewall.py $c CVS; done
+```
+
+Read: the 10-Ks of FY1997 to FY2008 (the FY1998 10-K/A with restated statements in place of the original) and the earnings, sales, guidance, repurchase and merger 8-Ks of
+August 2006 to December 2009. The other 8-Ks were screened by item and exhibit; the 10-Qs were searched for guidance, repurchase and dividend words. `www.sec.gov` served
+every document to the generic client name. Figures come from labelled rows by script; 325 strings pass `verbatim.py`. Decided on 2026-12-25, before any CVS outcome was computed:
+
+- **Prices.** Yahoo's series is the priced share for the whole window: 86 of the 88 quarterly highs and lows the 10-Ks print for 1998-2008 match it to the cent. The tables
+  to FY2004 hold closing prices, the later ones the day's extremes. The two misses are Q1 1998's high ($18.72 against $19.19) and Q3 2000's low ($17.19 against $17.41).
+- **Splits.** The two-for-one of June 2005 is the only split record: figures for 1997-2001 come from 10-Ks printed before it and are halved. The 1998 split needs none, because every
+  per-share figure used was printed after it.
+- **Fiscal calendar.** 52 or 53 weeks to the Saturday nearest December 31, by the 10-Ks' own year ends. 1997 and 1998 ended on December 27 and 26, as the FY1999 10-K dates them.
+  On December 23, 2008 the board moved the year end to December 31, so FY2008 has 368 days and its fourth quarter 95. No model needs that date before the 8-K of
+  2008-12-30: until the Q4 release the days past a year end keep the old year's EPS (the ACN rollover rule).
+- **Name.** CVS Corporation, then "CVS/Caremark Corporation" (8-K, 2007-03-23) and CVS Caremark Corporation (8-K, 2007-05-10). Every model prints the last.
+- **EPS: the company's own comparable figures where it publishes them,** GAAP from continuing operations elsewhere. 1997 $1.05 (reported $0.19 after the Revco merger charges),
+  1998 $1.26 ($0.95, Arbor), 2000 $1.80 ($1.83, a litigation gain), 2001 $1.56 ($1.00, store closings), all before the 2005 split; 2004 $1.08 ($1.10), 2005 $1.39 ($1.45) and
+  2006 $1.56 ($1.60), without lease and SAB 108 adjustments and tax reserve reversals. 2007 is $1.92 as reported: the company puts merger costs at about $0.05 but publishes no EPS
+  without them alone. No year is excluded. BEAR is 2001's -13.3% on every date.
+- **'Adjusted EPS' is not used** (the AVGO, PFE, V, NFLX and MRNA rule). It adds back amortization: $2.07 for 2007 and $2.44 for 2008, against $1.92 and $2.27.
+- **Guides: far fewer in the filings than expected.** No analyst-day 8-K exists in the range, and only four filings give a figure for a year's EPS:
+  - Fiscal 2007: $1.86-1.91 (2007-10-01), then $1.91-1.92 in the December sales release (2008-01-03, 09:29 ET). It sets EPS to 2008-01-25.
+  - Fiscal 2008: none, so 2007's $1.92 stands for the year.
+  - Fiscal 2009: an 8-K of 2009-01-08 announces a call on 2009 guidance and gives no figure. The Q2 release (2009-08-04) gives GAAP $2.41-2.46, "up from our previous guidance
+    of $2.37 - $2.45". That earlier range is never back-filled. The Q3 release narrows only the adjusted range, so the GAAP range stands.
+  - No filing guides revenue or margins in numbers. BASE takes the latest quarter's net revenue growth, with no margin step.
+- **Caremark stays in growth, as published** (the PEP, XOM, AVGO, SPGI and CB rule). It joined on March 22, 2007, so reported growth is +82.8%, +81.8% and +61.7% in the Q3 FY07 to
+  Q1 FY08 prints. BASE follows it to +56-82%/yr and lifts BULL and XBULL to the same rate. **This is the call the series leans on most** (below). The releases give comparable
+  figures for the pharmacy services segment only, never for the company. The merger's shares enter the share count, which reads as dilution of 5.6 to 6.3 points a year from the Q4 FY07 print.
+  Longs Drug Stores (October 20, 2008) is in from the Q4 FY08 print the same way.
+- **53-week years.** Rule T takes the company's growth without the extra week for 1999 (+16.0%), 2000 (+13.4%) and 2003 (+7.8%). 2004 stays at +15.1%: no filing gives a rate.
+  Q4 FY08 (95 days against 91) stays as reported.
+- **Signals: the LOW layout.** The drugstores' total same-store sales; gross margin, net revenue growth, inventory growth less revenue growth and operating margin for the
+  whole company. A release's balance sheet compares with the year's start, so the year-ago inventory comes from the release of a year earlier. Pharmacy and front-store
+  sales, segment margins, claims and generic dispensing rates are not signals: segment figures start in 2005, too short for rule T, and the rest split what the signals hold.
+- **Monthly sales releases are not prints** (the WMT reading). CVS filed only the one that states EPS guidance.
+- **Dividends:** $0.06 a quarter (Q2 FY07 release), $0.069 (Q3 FY08 release), $0.07625 (FY2008 10-K, 2009-03-02; approved on January 12, 2009), each from the first filing read
+  that states it. This can only lag.
+- **Discontinued operations.** Lease guarantees for former subsidiaries (Linens 'n Things) cost $0.09 a share in 2008; EPS is from continuing operations.
+- **Thresholds by rule T** over fiscal 1997-2006, each change from the latest 10-K published by 2008-01-04 that reports both years; margins on the company's comparable basis:
+
+  | Signal | Fiscal 1997-2006 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | same-store sales | 9.7, 10.8, 12.5, 10.9, 8.6, 8.4, 5.8, 5.5, 6.5, 8.2 % | 3 / 6 / 9 / 13 % |
+  | gross margin change | -31.1, -48.8, -23.9, -16.9, -107.9, -51.6, 71.6, 43.8, 50.5, 49.4 bp | -200 / -110 / -20 / 70 bp |
+  | net revenue growth | 16.2, 11.1, 16.0, 13.4, 10.7, 8.7, 7.8, 15.1, 21.0, 18.4 % | 1 / 8 / 14 / 21 % |
+  | inventory less revenue | 0.0, -0.4, -8.0, -10.2, -0.6, -6.3, -7.7, 20.7, -16.1, 5.9 pp | 45 / 21 / -3 / -16 pp |
+  | operating margin change | 55.6, 49.1, 11.6, 21.5, -145.5, -4.6, 36.6, -38.4, 48.7, 2.4 bp | -310 / -150 / 20 / 60 bp |
+
+- **Durability: DURABLE, risk 2** (the LOW, WMT and TGT precedent), on the 10-Ks' own words. No theme in `taxonomy_eras.json` is live for a drugstore chain or a pharmacy benefit
+  manager before 2015, so the watch list is empty and the builder refuses events. The 10-Ks name Internet pharmacies among the competitors; no model draws on it.
+- **Adds nothing:** the debt offerings, the Longs merger agreement ("dilutive to earnings per share in the first year", no figure), auditor, bylaw, officer and director 8-Ks.
+- **Anachronism list:** six later CVS names, each dated by EDGAR full-text search under its CIK. This clone fetches old models one by one, which made a search of every model
+  impractical. The other tickers' fact sheets, builders and engines, where all model text comes from, were searched instead: none holds a term.
+
+**Checks.** `run` passes on 105 of 105 dates without a warning. `leak_scan --show 9999`: 0 hits. `forward_refs`: 0. `selftext`: 0 misses in 327 tokens (its first run caught the slash in the
+company's name of March 2007). Controls: 23 altered facts, none changes an earlier date, 21 change the first weekly date on or after publication. One is inert (the October 2007
+guide, replaced before 2008) and one acts later (the January 2009 words, once fiscal 2009 is the current year). Firewall: 0 files changed at all eleven cutoffs above.
+
+Seen in the build (method behaviour, not tuned):
+- **103 dates CHEAP and 2 FAIR; 101 BUY and 4 ACCUMULATE.** The FAIR dates are 2008-08-08 and 2008-08-15, after Caremark left the growth rate and before the stock fell.
+- **The two CHEAP stretches differ.** To 2008-07-25 the multiple is near its median (18.6-22.6x against 19.8-19.9x) and the class rests on merger growth in BASE. From October 2008 the
+  multiple itself is low: 10.8x on 2009-03-06, the 0th percentile. The EPP floor (15-16x) is above the price on 52 dates.
+- **BASE** is +81.7%, +76% and +56%/yr on the merger quarters, -3.6% and -3.9% after them, +4.2%, +3.7% and +3.4% in early 2009, then +11.3% and +11.8%.
+- **The thinnest calls** are the nine dates of August and September 2008: at least one robustness variant reads another class.
+
+How far each call moves the classes (105 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| the Caremark quarters' growth at 0% | 29 (all to RICH, to 2008-07-25) | 24 |
+| those quarters' growth at same-store sales | 29 (27 to RICH, 2 to FAIR) | 24 |
+| those quarters' growth on the segments' comparable basis | 27 (26 to RICH, 1 to FAIR) | 24 |
+| every data signal at its BEAR value | 21 (18 to RICH, 3 to FAIR) | 0 |
+| every year at reported EPS | 8 (to FAIR) | 34 |
+| a five-year P/E window | 8 (to RICH) | 8 |
+| 2006-2009 on adjusted EPS, amortization added back | 2 (to CHEAP) | 4 |
+| every data signal at its XBULL value | 2 (to CHEAP) | 0 |
+| the Longs quarters' growth at same-store sales | 0 | 0 |
+| no share-count term | 0 | 0 |
+| fiscal 2009 EPS at $2.37-2.45 from 2009-02-19 | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- Caremark's revenue in growth as published: all but one to three of the 30 CHEAP dates to 2008-07-25 rest on it;
+- the company's comparable EPS for 1997-2006 rather than GAAP (8 classes);
+- no EPS guide for 2008 and early 2009, because the conference calls that gave one are not filed;
+- the signal set, chosen by a builder who knows how the merger and the drugstores fared;
+- DURABLE rather than CYCLICAL (the class label only).
+
+**For the next range (2010-2013).** Start at the Q4 FY09 release and the FY2009 10-K (accepted 2010-02-26 after the close, so it counts from 2010-03-01). With it the ten years start at fiscal 2000; the first-year
+share count, 408.0M before the split, is in the FY2001 10-K. Append prints, guides, dividends and a vintage in a second generator that loads this sheet. FY2009 holds a $0.11 tax
+benefit that the company removes from its adjusted EPS only. The builder encodes fiscal-year EPS and revenue ranges, words and withdrawals, and has no encoding yet for
+next-quarter guides, margin guides or events.
 
 <!-- end of CVS -->
 
