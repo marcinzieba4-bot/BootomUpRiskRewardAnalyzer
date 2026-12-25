@@ -28,8 +28,10 @@ model was built or scored):
     2008 release);
   - dividend: the latest declared quarterly rate, each from the first filing that states it ('dividends').
 The kind is DURABLE: the 10-Ks tie results to the economy but do not call the business cyclical (the JPM, USB and SCHW reading). No
-disruption theme in taxonomy_eras.json is live for a bank holding company in 2008-2009, so the builder refuses events and any newly live
-theme until a reading is decided, and it refuses guides, listings, company names, splits and distributions until their encodings are.
+disruption theme in taxonomy_eras.json is live for a bank holding company in 2008-2013: from its live date (2012-10-30) CLOUD is read on
+the 10-K in force ('cloud_note', the C encoding). The builder refuses events and any newly live theme until a reading is decided, and it
+refuses guides, listings, company names, splits and distributions until their encodings are. Long-term growth expectations with no year
+attached ('outlook_words': the investor conference of 2010-09-15) are quoted from their date and set no input.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. U.S. Bancorp released before the open, so a print's date is its release day and the weekly date is
@@ -40,6 +42,7 @@ Output goes to staging/retrospective/USB until the series is added to the archiv
 Usage
   python3 retro/build_usb.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_usb.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_usb.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/USB/<AS_OF> [...]
 """
 import argparse
@@ -218,6 +221,11 @@ def build(as_of, facts, raw, spx, engine, out):
                   "(the UNP rule); the releases give credit outlooks in words, which method r2 has no input for")
     cat3 = (f"(3) A {next_q} revenue guide — none: U.S. Bancorp gives no company-wide revenue, EPS or margin outlook in any filing; "
             "net charge-offs and the provision against them are in each release")
+    # (USB 2010-2013) growth expectations without a year are an ambition, not a guide: quoted from their date, no input
+    words = [w for w in facts.get("outlook_words", []) if w["published"] <= as_of]
+    if words:
+        guide_text += "".join(f"; {w['text']}" for w in words)
+        cat3 = cat3.replace("in any filing;", "for a quarter or a year in any filing;")
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -266,10 +274,19 @@ def build(as_of, facts, raw, spx, engine, out):
     cat4 = (f"(4) Nonperforming assets — {latest['npa_pct']:+.1f}% against loans {latest['loans_pct']:+.1f}% in {latest['quarter']} "
             f"({latest['npa_gap_pp']:+.1f}pp): problem loans outgrowing the book would show here first")
     why = h["why"]
-    # every theme live on AS_OF is read against U.S. Bancorp's own filings: OFFSHORE (from 2004) is scoped to IT services. A theme without
-    # a reading here is refused
-    live = [k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of]
-    unread = [k for k in live if k not in ("OFFSHORE",)]
+    # every theme live on AS_OF is read against U.S. Bancorp's own filings: OFFSHORE (from 2004) is scoped to IT services; CLOUD (from
+    # 2012-10-30) names no bank and is read on the 10-K in force (the C 2010-2013 encoding). A theme without a reading here is refused
+    themes = retro_tool.load_taxonomy()["themes"]
+    live = [k for k, t in themes.items() if t["live_from"] <= as_of]
+    readings = {"OFFSHORE": "OFFSHORE is scoped to IT services"}
+    if "CLOUD" in live:
+        assert h.get("cloud_note"), (as_of, "CLOUD is live: the vintage needs its cloud reading")
+        readings["CLOUD"] = (f"CLOUD, live from {themes['CLOUD']['live_from']}, is scoped to '{themes['CLOUD']['scope']}', which names no "
+                             f"bank, and {h['cloud_note']}")
+        old_scope = "(OFFSHORE is scoped to IT services)"
+        assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
+        why = why.replace(old_scope, "(" + "; ".join(readings[k] for k in sorted(live, key=lambda k: themes[k]["live_from"]) if k in readings) + ")")
+    unread = [k for k in live if k not in readings]
     if unread:
         sys.exit(f"{as_of}: the USB builder has no reading of the live theme(s) {unread} on U.S. Bancorp's filings; decide one first")
 
@@ -284,7 +301,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []))
+           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + [w["source"] for w in words])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, USB and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/USB/history",

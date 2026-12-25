@@ -230,6 +230,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 MDT          # the MDT series (Medtronic, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 CVS          # the CVS series (CVS Caremark Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 USB          # the USB series (U.S. Bancorp) in staging/retrospective
+    python3 retro/tools/firewall.py 2014-01-01 USB          # its 2010-2013 dates (cutoffs at each kind of fact of the range and at CLOUD's live date)
     python3 retro/tools/firewall.py 2009-01-01 FNMA         # the FNMA series (Federal National Mortgage Association (Fannie Mae)) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
@@ -10330,6 +10331,10 @@ try:
                  eps_first_excluded={"1990": "PLANTED"})
         v["why"] = "PLANTED"
         f["splits"] = [{"effective": later, "published": later, "ratio": 2, "source": p0["source"], "note": "PLANTED"}]
+        # (USB 2010-2013) a later vintage's cloud reading and a later long-term expectation
+        v["cloud_note"] = "PLANTED"
+        f["outlook_words"] = list(f.get("outlook_words", [])) + [
+            {"published": later, "source": p0["source"], "quote": "PLANTED", "text": "PLANTED"}]
     # </USB firewall block>
     # <FNMA firewall block>
     if TICKER == "FNMA":   # (FNMA 2008-2009, the C block) absurd full-year actuals on the planted print for the year after the latest vintage

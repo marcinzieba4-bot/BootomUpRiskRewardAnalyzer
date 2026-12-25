@@ -6285,6 +6285,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Q3 2007 is restated by the 10-Q/A of 2007-11-21; the Q4 2008 release reclassifies FY2007 revenue. The dividend falls from $0.425 to $0.05 a
   quarter on 2009-03-04. Loans and nonperforming assets include covered assets from Q4 2008. Signals are the bank set; DURABLE, no live theme (the
   builder refuses a theme it has no reading for: CLOUD from 2012-10-30). Extend `retro/generators/usb/gen_usb.py`; details in the README's USB section.
+  2010-2013 (2010-01-08 to 2013-12-31, 209 dates, none refused; `gen_usb_1013.py`): GAAP every year; RICH on 184 dates, because BEAR repeats 2001 or 2009 and
+  FY2009's $0.97 anchors 2010. FY2008 and FY2009 excluded would move 82 classes. The 2010-09-15 conference's long-term expectations (revenue 7-8%, EPS
+  8-10%) name no year: quoted from that day, no input. Dividend $0.125 (2011-03-21), $0.195 (2012-03-14), $0.23 (2013-07-17, when declared; March 2013
+  only expects it). CLOUD read as out of scope from 2012-10-30; the builder refuses the 2015 themes until each is read. Details: "USB 2010-2013" in
+  the README. SERIES.md and FINDINGS.md are hindsight only.
 <!-- USB notes end -->
 <!-- FNMA notes start -->
   FNMA (Fannie Mae, Federal National Mortgage Association, NYSE: FNM on these dates, CIK 310522), the hundred-and-eighty-seventh ticker, sits in `staging/retrospective/FNMA` (2008-01-04 to 2009-12-31,
