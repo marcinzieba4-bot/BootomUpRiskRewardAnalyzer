@@ -116649,7 +116649,9 @@ No encoding choice made for DIS moves more than 3 classes. The ten-year window, 
 warnings are 6 dates from 2017-11-24 whose text quotes the 10-K's own plan for streaming services "in 2018" and "in late 2019". All 314 earlier models rebuild byte for byte. Controls: 61, none changes an earlier date, none inert.
 `leak_scan --show 9999`: 0 hits, its own positive control on. `forward_refs`: 2, the same quoted plan. `selftext`: 6 misses in 880 tokens, all the builder's own sums of income taxes and noncontrolling interests ($5,486M, $5,477M, $4,808M).
 
-**Firewall:** runs after this section is committed; its result follows here.
+**Firewall** (after the build and this section were committed, before any outcome; the committed files in four separate copies, one cutoff at a time in each). 25 cutoffs: 2014-01-10, every source date of the range, the live dates of ECOMMERCE (2015-01-01),
+STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12), and 2018-01-01. At each, 0 files changed and 0 models hold planted text (314 models before the first, 522 before the last). Positive controls: a print and a vintage planted on 2016-06-14 reach 2016-06-17 and not
+2016-06-10, and a print whose source is dated after AS_OF is refused.
 
 **Judgement calls that could carry hindsight.** The session knew that pay television kept losing subscribers, that Disney started its own streaming services and that the deal with Fox closed.
 - The re-file test for STREAMING, taken from ACN and set before the affected dates were built (labels only: 8 dates).
