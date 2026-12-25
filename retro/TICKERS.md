@@ -6509,6 +6509,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   are used as published ($0.065, about 800x, 38 RICH dates). Growth is the next quarter's dollar range; eBay's yearly 3-5% stands in from the distribution to October 2015. A quarter given again in a later 8-K is
   `print_recasts`; a guide that counts from a later day has `from`. ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope. RICH 96, CHEAP 95, FAIR 17: most classes from August 2015
   on follow the separation and the tax items, not the business. README, "EBAY 2014-2017".
+  2018-2021 (209 dates, none refused; `gen_ebay_2018.py`): FY2017 is out for the Tax Act charge; FY2018, FY2019 and FY2020 stay at GAAP (FY2018 a close call in the FY2020 10-K). Three 8-Ks give past quarters without StubHub
+  (2020-04-09), Classifieds (2020-10-02) and eBay Korea (2021-07-14): vintages whose years are the sums of their quarters. The 2021 releases guide one quarter alone, so FY2020's $3.54, then $3.46, stands. Dividend from 2019: four
+  times the declared quarter (`dividend_annual` on a print). The Adevinta stake is in the price and in no input. EV and CRYPTO out of scope. CHEAP 113, RICH 64, FAIR 32; the window's days with PayPal still set the level
+  (133 classes with the distribution read as a split). README, "EBAY 2018-2021".
 <!-- EBAY notes end -->
 <!-- BIIB notes start -->
   BIIB (Biogen Idec Inc., the former IDEC Pharmaceuticals; Nasdaq; CIK 875045; staging, 100 weekly dates 2008-02-07 to 2009-12-31, 2008-01-04 to 2008-02-01 refused).

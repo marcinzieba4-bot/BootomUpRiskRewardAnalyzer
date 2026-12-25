@@ -121908,7 +121908,7 @@ print adjusted quarters) and test it. The FY2021 10-K may have no five-year tabl
 
 <!-- end of PNC -->
 
-## EBAY (eBay Inc.): the hundred-and-ninety-first ticker, in staging, 2008-2017
+## EBAY (eBay Inc.): the hundred-and-ninety-first ticker, in staging, 2008-2021
 
 The EBAY series is built apart from every other ticker and shares only the machinery: its own fact sheet (`retro/facts/EBAY.json`, written by
 `retro/generators/ebay/gen_ebay.py` from the filings' converted rows), builder (`retro/build_ebay.py`, the INTU builder with a calendar year) and engine
@@ -122296,6 +122296,136 @@ Judgement calls that could carry hindsight. The session knew that PayPal later r
 For the next range (2018-2021): start with the Q4 FY17 release (8-K accepted 2018-01-31 17:21 ET) and the FY2017 10-K (2018-02-05 08:57 ET). Test FY2017 for its tax items. With FY2017 the ten years are 2008-2017, of which 2008-2010
 are still on the basis with PayPal and FY2011, FY2014 and FY2016 are out. The builder refuses, until an encoding is decided: a theme after ENERGY_TRANSITION, a dividend, a second distribution or Yahoo factor, events, a name change, and a year without an EPS range after an excluded one.
 Append with a fourth generator that checks this sheet's hash.
+
+The hindsight results are in `staging/retrospective/EBAY/FINDINGS.md`: hypotheses, never inputs.
+
+### EBAY 2018-2021: FY2017 out for the Tax Act, StubHub, Classifieds and eBay Korea leave one by one, a first dividend
+
+209 weekly dates, 2018-01-05 to 2021-12-31, none refused; 731 with the first three ranges. The method is still r2 and all 522 earlier models rebuild byte for byte.
+`retro/generators/ebay/gen_ebay_2018.py` takes the 2008-2017 sheet out of the committed one, checks its SHA-256, and appends `EB78`-`EB112`. No fact, outcome or finding of another ticker, PYPL's
+included, and no 2026 analysis was opened. Decided on 2026-12-25, before any 2018-2021 class was seen or any EBAY outcome read.
+
+```bash
+python3 retro/tools/edgar.py index 1065088 DIR
+python3 retro/tools/edgar.py fetch 1065088 DIR --from 2018-01-01 --to 2021-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/ebay/gen_ebay_2018.py DIR          # appends to the sheet, writes DIR/checklist_ebay_2018.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_ebay_2018.json   # 1138/1138
+python3 retro/generators/ebay/price_check_ebay.py
+python3 retro/build_ebay.py --weekly 2018-01-01 2021-12-31    # 209 dates
+python3 retro/generators/ebay/controls_ebay.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31 --part 1/4    # 106 controls
+python3 retro/generators/ebay/sens_ebay_2018.py SCRATCH --part 1/4
+for c in 2018-01-01 2018-02-01 2018-02-05 2018-04-26 2018-07-19 2018-10-31 2019-01-30 2019-01-31 2019-03-01 2019-04-24 2019-07-18 2019-10-24 2019-11-26 \
+         2020-01-01 2020-01-29 2020-02-03 2020-02-14 2020-04-09 2020-04-30 2020-06-04 2020-07-21 2020-07-29 2020-10-02 2020-10-21 2020-10-29 2021-02-04 \
+         2021-02-05 2021-04-29 2021-06-24 2021-06-25 2021-07-14 2021-08-12 2021-10-28 2021-11-15 2021-11-19 2021-12-16 2022-01-01; do python3 retro/tools/firewall.py $c EBAY; done
+```
+
+**Read:** the sixteen releases of Q4 FY17 to Q3 FY21 (statements, revenue and operating tables, outlook, reconciliations); the five-year, segment and cash-flow tables and the opening, competition, demand, dividend, buyback
+and cost-of-revenue passages of the FY2017-FY2020 10-Ks; the three 8-Ks that give past quarters again; the item text of the other 8-Ks with items 1.01, 2.01, 7.01 or 8.01, with the exhibits quoted.
+**Not read:** the 10-Qs (downloaded, unused), the 10-K/A of 2020-04-29 (its form's title only), the blog post of 2019-02-14, proxies, slide decks and calls. No filing accepted after 2021-12-31 was downloaded or opened.
+
+- **FY2017 is out from the Q4 FY17 release** ("ex-FY17"; the AAPL FY2002 test): GAAP $(0.95), a loss of $1,012M after $2,697M of listed charges less benefits, the Tax Act's $3,142M the largest. The income without them is $1,685M and the
+  company's non-GAAP EPS $2.00, so it is not a year of loss on the company's own figure; no filing gives an EPS without only these items.
+- **FY2018, FY2019 and FY2020 are kept at GAAP,** on every basis they are later given on:
+
+  | Year | Listed one-off items, net | As reported | Without StubHub | FY2020 10-K | Without eBay Korea |
+  |---|---|---|---|---|---|
+  | 2018 | $1,048M of benefits (tax reform, investments, a warrant) | $2.55 | $2.47 | $2.15 | not given |
+  | 2019 | $263M of charges | $2.10 | $2.02 | $1.77 | $1.67 |
+  | 2020 | $967M of benefits (a warrant $770M, investments) | $3.54 | - | $3.54 | $3.46 |
+
+  **FY2018 is a close call in the FY2020 10-K:** $1,048M of benefits against $1,080M of income without them. The items are those of the Q4 FY18 release; the investment gains and the warrant are the same $663M there. Out from that day: 12 classes.
+- **Usable years:** six of ten in every vintage of the range (FY2011, FY2014, FY2016 and FY2017 are out in all). Each rule can still be measured, so no date is refused. Years with PayPal in
+  their EPS leave one by one: FY2010 is the last, to 2021-01-29.
+- **Three 8-Ks give past quarters again without a business that leaves, each a vintage of its own day** (the MSFT recast rule): 2020-04-09 (2018 and 2019 without StubHub), 2020-10-02 (2019 without Classifieds too) and 2021-07-14 (2019
+  and 2020 without eBay Korea too). They print quarters only, so a year is the sum of its four, and its EPS that income over the year's printed diluted shares. The October sum equals the year the FY2020 10-K prints. A year they
+  do not give keeps its last basis, so seams remain: FY2015 and FY2018 stand beside restated neighbours. Without these 8-Ks: 7 classes. The same 8-Ks give the latest quarter again (`print_recasts`).
+- **The pro forma statements of 2020-02-13 are not used** (the CTVA, FANG and COP rule), though they would give 2017 to 2019 without StubHub two months sooner.
+- **Current-FY EPS: the GAAP range's midpoint.** 2018: $1.70 (twice), $1.96, $2.645. 2019: $1.88, $1.99, $2.02, $1.995. 2020: $2.23, $2.25 (from 2020-02-14: the update of 2020-02-13 without StubHub), $2.925, $3.03. The range of October 2018 holds a
+  $389M tax benefit and is used as published (0 classes with July's instead).
+- **2021 has no yearly range in any filing,** so FY2020's EPS stands (the rule of 2009): $3.54, then $3.46 from 2021-07-14. It holds about $1 billion of gains before tax. With four times the guided quarter instead, 19 classes move.
+- **Forward growth: the next quarter's dollar range against the year-ago quarter,** like with like. The first range of 2018 is on the new revenue standard, so it is read against that release's own exhibit A ($2,303M, not $2,217M: 3 classes). The range
+  of 2020-02-13 leaves out StubHub, so its year-ago quarter does too: two rows of the Q4 FY19 release ($2,413M, as the April 8-K later prints). The 8-K of 2020-06-04 raises one quarter only (7 classes).
+- **Ranges that outlive their basis:** the July 2020 ranges still hold Classifieds after 2020-10-02, and the April 2021 range eBay Korea after 2021-07-14. They stand until the next release, and the models say so.
+- **Revenue history:** the standard of 2018 from 2016 on, once the FY2018 10-K gives it; earlier years are never restated. The FY2020 10-K takes Classifieds and StubHub out from 2016 on, so 2016 falls 11.9% there by the change of basis alone.
+- **Dividend: four times the latest declared quarterly rate,** from the release that declares it: $0.56 (2019-01-30), $0.64 (2020-01-29), $0.72 (2021-02-04). Builder: `dividend_annual` on a print.
+- **Volume:** with StubHub to the Q4 FY19 release, without it after. The 8-K of 2021-12-15 redefines it and gives the third quarter again (-9.8% for -10.2%). The July 2021 8-K gives none without eBay Korea, and the model says so.
+- **Text only:** the strategic review (2019-03-01), the agreements and closings for StubHub ($4.05 billion), Classifieds ($2.5 billion and 540 million Adevinta shares), 80.01% of eBay Korea, and a part of the Adevinta shares. The gains are in discontinued
+  operations, outside the EPS used here. **The Adevinta stake ($10.4 billion, then $9.3 billion) is in the price but in no input:** its changes in value go through income ($422M and $1,075M of losses in Q2 and Q3 FY21).
+- **Themes, all out of scope:** CLOUD (an accounting note from the FY2018 10-K on), ECOMMERCE (eBay is an online marketplace), STREAMING, ENERGY_TRANSITION, EV (live 2020-01-01) and CRYPTO (2020-10-21): no 10-K has their words, and
+  what the 10-Ks say of managed payments is quoted. None says "cyclical" (asserted): DURABLE, risk 2, empty watch list.
+- **Signals and thresholds unchanged.** The gross margin signal's trigger names payment processing from the FY2020 10-K, which gives that reason for the higher cost of revenue.
+- **Release timing:** all sixteen after the close, so each counts from the next day. **Adds nothing:** note offerings, tenders, credit agreements, repurchase contracts, officers, by-laws, the agreements with Elliott and Starboard.
+- **Prices:** no factor and no split in the range. The FY2017 10-K's table, the last one printed, holds closing prices and matches (308 prices in twenty 10-Ks). **Anachronism list:** no term added.
+
+Checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** **Generator:** 1,138 of 1,138 strings. **Leak scan** (`--show 9999`): 0 hits in 125,958 pairs, positive control 209 of 209. `forward_refs.py`: 0. `selftext.py`: 48 misses in 1,239 tokens, all sums
+  of printed figures, or figures and names of the earlier downloads.
+- **Controls:** 106, none changes an earlier date; 104 change dates from publication on, 2 are inert (the full-year revenue of the Q4 FY18 and Q4 FY20 releases, replaced by the 10-K before the first weekly date).
+- **Found by eye and fixed before the first commit:** the change in value of the Adevinta stake missing from the notes on two quarters, the sheet's own words printed as quotations, and "-0.0%".
+- **Firewall** (after the build and this section were committed, before any outcome): 0 files changed and no planted text at all 37 cutoffs above (522 to 731 dates each), on the first run, one cutoff at a time in each of
+  four checkout copies. Its EBAY block now also plants later EV and CRYPTO readings, a later dividend, trigger and basis note. Positive controls in memory: a print and guide moved to 2020-06-10 reach 2020-06-12 and leave
+  2020-06-05 byte-identical; the same pair citing a later source stops the builder.
+
+| Dates | Latest print | EPS | Price | P/E (percentile) | Median | EPP floor | BASE a year | Classes |
+|---|---|---|---|---|---|---|---|---|
+| 2018-01-05 to 01-26 (4) | Q3 FY17 | $1.875 | $38-41 | 20.3-21.8x (54-60) | 20x | 15x | +10.6% | RICH 2, CHEAP 2 |
+| 2018-02-02 to 04-20 (12) | Q4 FY17 | $1.70 | $39-44 | 23.0-26.1x (55-63) | 21-22x | 15x | +14.8% | RICH 11, FAIR 1 |
+| 2018-04-27 to 07-13 (12) | Q1 FY18 | $1.70 | $36-40 | 21.3-23.7x (48-57) | 22x | 15x | +12.3% | FAIR 12 |
+| 2018-07-20 to 10-26 (15) | Q2 FY18 | $1.96 | $27-35 | 13.9-17.7x (20-37) | 20x | 15x | +9.1% | CHEAP 15 |
+| 2018-11-01 to 2019-01-25 (13) | Q3 FY18 | $2.645 | $27-34 | 10.0-12.7x (9-18) | 18x | 14x | +8.4% | CHEAP 13 |
+| 2019-01-31 to 04-18 (12) | Q4 FY18 | $1.88 | $34-38 | 17.9-20.1x (49-54) | 18-19x | 15x | +2.9% | RICH 12 |
+| 2019-04-25 to 07-12 (12) | Q1 FY19 | $1.99 | $36-40 | 18.1-20.1x (45-54) | 18-19x | 14x | +4.1% | RICH 12 |
+| 2019-07-19 to 10-18 (14) | Q2 FY19 | $2.02 | $38-41 | 19.0-20.4x (47-55) | 19-20x | 14x | +2.6% | RICH 9, CHEAP 5 |
+| 2019-10-25 to 2020-01-24 (14) | Q3 FY19 | $1.995 | $35-36 | 17.5-18.1x (30-40) | 20x | 14x | +0.3% | RICH 7, FAIR 7 |
+| 2020-01-30 to 02-07 (2) | Q4 FY19 | $2.23 | $35-36 | 15.7-16.2x (18-23) | 19x | 15x | +2.4% | CHEAP 2 |
+| 2020-02-14 to 04-24 (11) | Q4 FY19 | $2.25 | $28-39 | 12.3-17.5x (3-34) | 19x | 14x | +1.7% | CHEAP 11 |
+| 2020-05-01 to 07-24 (13) | Q1 FY20 | $2.25 | $39-59 | 17.4-26.3x (33-63) | 19-20x | 14x | +5.3, +19.5% | CHEAP 3, FAIR 8, RICH 2 |
+| 2020-07-30 to 10-23 (13) | Q2 FY20 | $2.925 | $49-58 | 16.6-19.9x (25-52) | 20-22x | 15x, 16x | +19.2% | CHEAP 13 |
+| 2020-10-30 to 2021-01-29 (14) | Q3 FY20 | $3.03 | $48-57 | 15.7-18.7x (19-41) | 21-22x | 16x | +24.6% | CHEAP 14 |
+| 2021-02-05 to 04-23 (12) | Q4 FY20 | $3.54 | $54-65 | 15.2-18.3x (18-40) | 21x | 15x | +46.2% | CHEAP 12 |
+| 2021-04-30 to 07-09 (11) | Q1 FY21 | $3.54 | $56-70 | 15.8-19.8x (21-46) | 20-21x | 15x | +19.6% | CHEAP 11 |
+| 2021-07-16 to 08-06 (4) | Q1 FY21 | $3.46 | $65-74 | 18.9-21.3x (42-50) | 21x | 15x | +19.6% | CHEAP 4 |
+| 2021-08-13 to 10-22 (11) | Q2 FY21 | $3.46 | $70-81 | 20.2-23.3x (46-60) | 21x | 15x | +15.2% | FAIR 4, RICH 5, CHEAP 2 |
+| 2021-10-29 to 12-31 (10) | Q3 FY21 | $3.46 | $64-77 | 18.5-22.2x (38-56) | 21x | 15x | +11.6% | RICH 4, CHEAP 6 |
+
+BASE is that of the first date of each row.
+
+- **CHEAP 113, RICH 64, FAIR 32; BUY 156, ACCUMULATE 49, WATCHLIST 4.** The class follows GAAP ranges that swing with tax and investment items ($1.70 to $2.645 within 2018, then $1.88).
+- **BASE of +15% to +46% a year in 2020-2021 is one quarter's range carried forward** against quarters before or early in the pandemic. The rule has no way to call that growth passing.
+- **The window's days with PayPal still set the level:** the 75th and 90th percentiles (33x and 35x) are days of 2012-2013 priced with PayPal over an EPS without it. This is the largest open question of the series, below.
+
+How far each call moves the classes (209 dates rebuilt with one encoding changed; no outcome consulted):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| **the distribution of PayPal read as a split** (Yahoo's factor kept) | 133 (CHEAP to RICH 73, FAIR to RICH 32, CHEAP to FAIR 28) | 197 |
+| **one footing:** window days of FY2011-FY2015 priced without PayPal | 121 (CHEAP to RICH 63, FAIR to RICH 32, CHEAP to FAIR 26) | 190 |
+| a three-year P/E window; a five-year one | 108; 99, both ways | 173; 152 |
+| **the P/E window from the distribution on** | 104 (CHEAP to RICH 48, FAIR to RICH 32, CHEAP to FAIR 24) | 175 |
+| every data signal at its XBULL value / at BEAR | 96 / 73 | 0 / 0 |
+| non-GAAP EPS from FY2008 with the non-GAAP ranges | 91, both ways | 145 |
+| history and window from FY2012 (no year with PayPal in its EPS) | 74 (RICH to CHEAP 53, FAIR to CHEAP 21) | 52 |
+| FY2018 out from its own release | 49 (RICH to CHEAP 19, FAIR to CHEAP 16, RICH to FAIR 14) | 5 |
+| FY2016 and FY2017 at derived figures ($1.13, $1.56); FY2017 alone | 48; 38 | 89; 10 |
+| BASE on the latest quarter's growth; no net buyback | 34; 24 | 26; 10 |
+| currency-neutral growth guides | 29, both ways | 11 |
+| 2021 on four times the guided quarter's EPS | 19 (CHEAP to FAIR 9, CHEAP to RICH 6, FAIR to RICH 4) | 20 |
+| FY2018 out from the FY2020 10-K; FY2020 out with its EPS still standing for 2021 | 12 each | 0 each |
+| the three recast 8-Ks unused; the update of June 2020 ignored | 7 each | 0; 7 |
+| the first quarter of 2018 against $2,217M | 3 | 5 |
+| the update of February 2020 ignored; the October 2018 range unused | 1; 0 | 0 each |
+
+Judgement calls that could carry hindsight. The session knew that eBay's shares doubled in 2020-2021 and fell back afterwards, that the pandemic's growth did not last, and what became of the businesses sold:
+- **the distribution of PayPal as a distribution** (133 classes), kept from the range before: it holds the multiples up and most dates CHEAP;
+- FY2018 kept (49 classes, 12 for the close call in the FY2020 10-K), and FY2017 left out rather than derived (38);
+- GAAP rather than non-GAAP figures (91), as since 2008, and the dollar range rather than currency-neutral growth (29);
+- FY2020's EPS, with its gains, standing through 2021 (19);
+- the recast 8-Ks as vintages whose years are sums (7), and the pro forma statements left out;
+- all themes read as out of scope (the label only).
+
+For the next range (2022-2026): start with the Q4 FY21 release and the FY2021 10-K. Test FY2021: the Adevinta stake, the warrant and the investments all run through continuing income. With FY2021 the ten years are 2012-2021 (the last year with PayPal in its EPS is
+already gone), and FY2014, FY2016 and FY2017 are out. If the 2022 releases give no yearly range and FY2021 is excluded, the builder refuses ("no EPS range and an excluded last year"): decide the encoding first. It also refuses a theme after CRYPTO (GENAI is live from
+2022-11-30, GLP1 from 2023-08-08), events, a name change, and a second distribution or Yahoo factor. A print's `dividend_annual` carries the declared rate. Append with a fifth generator that checks this sheet's hash.
 
 The hindsight results are in `staging/retrospective/EBAY/FINDINGS.md`: hypotheses, never inputs.
 

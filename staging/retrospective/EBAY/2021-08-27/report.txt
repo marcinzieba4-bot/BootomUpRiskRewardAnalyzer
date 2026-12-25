@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  EBAY  ·  eBay Inc.  ·  $76.41  ·  RETROSPECTIVE as of 2021-08-27
+  Signal: ◉ BUY   Ratio B: 0.64x   Adj gap: -0.58  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2021-08-27; latest print Q2 FY21 (EB108, released after the close of 2021-08-11)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Marketplace                   $  9.63  $ 9.63  $10.29    +0.00    +0.66
+    +19.7% revenue in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  9.63  $ 9.63  $10.29    +0.00    +0.66
+  FY2021E = FY20 $8.894B × (1 + 8.3%: the Q3 FY21 revenue guide (Q2 FY21 release, 2021-08-11), applied to the year (no FY21 revenue range in a filing)); split pro rata to FY20 net revenues without eBay Korea (EB106, the sum of the four quarters)
+  Q2 FY21 (EB108, released after the close of 2021-08-11): revenue $2.668B +14.2% YoY (+1.1% QoQ); GMV $22.107B -6.5%; S&M + product development + G&A +9.8%;
+  gross margin 74.81% (-734.4bp); operating margin 27.44% (-525.5bp); EPS $0.43 vs $0.97
+  Revenue: $2,668.0M against $2,337.0M; transaction revenues $2,496.0M (+14%), marketing services and other $172.0M (+13%); gross merchandise volume $22,107M against $23,653M (U.S. $9,964M, International $12,143M); active buyers 159M against 161M; GAAP diluted EPS from continuing operations $0.43 against $0.97; 685.0M diluted shares; Classifieds and eBay Korea are in discontinued operations in both years; net income holds $41.0M of gains on investments and the sale of a business and $108.0M of gains on a warrant and $422.0M of losses on the stake in Adevinta, before tax; operating income holds $2.0M of other significant charges; the stake in Adevinta, $10,354.0M, is not in the cash and investments figure
+  Q3 FY21 outlook: Q3 FY21 net revenues $2,420-2,470M ('Net Revenue | $2.42 - $2.47 | $2.42 - $2.47') against Q3 FY20's $2,258.0M: +7.2% to +9.4% YoY; quarter EPS $0.64-0.68 GAAP, $0.86-0.90 non-GAAP (display only); FY21: no range for the year's EPS, revenue or margin in a filing to date, so FY20's EPS stands; no guided margin step; eBay Korea is to be sold (press release of June 24, 2021: 80.01% of it, to E-mart Inc. of Korea); a part of the Adevinta shares is to be sold (agreement of July 14, 2021: 'Purchaser will acquire 124,944,185 Class A shares of Adevinta ASA (“Adevinta”) currently held by Seller for approximately €1.9 billion')
+
+  FY2021E EPS check:  $9.630B × 26.3% pre-tax × (1−36.7%) ÷ 0.685B  =  $2.34  (FY2021E: no FY21 EPS range in a filing to date, FY20's $3.46 stands)
+  FY2023E BEAR check: $9.630B × 26.3% ÷ 0.593B  =  $2.70  (scenario $2.09)
+  FY2023E BULL check: $10.290B × 26.7% ÷ 0.593B  =  $2.93  (scenario $4.59)
+  Every 1pp of pre-tax margin ≈ $0.089 EPS ≈ $1.89/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -10.0%    ≥29.0%    ≥68.0%   ≥161.0%    +14.2%  ⚠ BEAR  █░░░
+  Gross merchandise volume growth       -29.0%    ≥18.0%    ≥66.0%  ≥1257.0%     -6.5%  ⚠ BEAR  █░░░
+  Gross margin change                 -1450.0bp  ≥-690.0bp   ≥60.0bp  ≥410.0bp  -734.4bp  ⚠ BEAR  █░░░
+  Opex growth less revenue             +82.0pp   ≤37.0pp   ≤-7.0pp  ≤-27.0pp    -4.3pp  ◦ BASE  ██░░
+  Operating margin change             -3420.0bp  ≥-1630.0bp  ≥160.0bp  ≥1060.0bp  -525.5bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   2.07 / 4.00  (back-solved from $76.41 + 15% hurdle)
+  SCA adjustment:    +0.14  ·  EPP-distance adj -0.10  →  Adj composite 1.49  →  Gap -0.58  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 net revenues +19.7%, gross margin 79.8%; Q2 merchandise volume -6.5% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.1x FY21E vs a 21.2x 9.6-yr ex-FY11 ex-FY14 ex-FY16 ex-FY17 median (55th percentile of its own range)  (-0.08 × 25%  =  -0.020)
+    +  Growth vs own history: Q3 FY21 revenue guide (Q2 FY21 release, 2021-08-11) +7.2-9.4% vs a 6.5% 9-yr median  (+0.18 × 20%  =  +0.036)
+    +  Cash, cash equivalents and investments $8.189B (Q2 FY21), short-term debt $761.0M and long-term debt $8,331.0M, FY20 free cash flow $2.652B (cash from continuing operations $3,146.0M less purchases of property and equipment $494.0M, FY2020 10-K), a dividend of $0.72 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    +14.2%    -10.0%  -24.2%  Transaction fees and marketing servic…
+  Gross merchandise volume growth        -6.5%    -29.0%  -22.5%  Sellers and buyers trade elsewhere
+  Gross margin change                 -734.4bp  -1450.0bp  -715.6bp  Payment processing costs outgrow fees
+  Opex growth less revenue              -4.3pp   +82.0pp  +86.3pp  Marketing, R&D and G&A outgrow revenue
+  Operating margin change             -525.5bp  -3420.0bp  -2894.5bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$52.38  (model)  /  $29.26 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: revenue went from +44.9% (Q1 FY21) to +14.2% YoY (Q2 FY21), +1.1% on the quarter before;
+  the bear case needs merchandise volume (-6.5% YoY now) and the operating
+  margin (-525.5bp now) giving way. A slowdown shows up in the next quarter's revenue guide first, then in
+  merchandise volume and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.46  (FY2021E: no FY21 EPS range in a filing to date, FY20's $3.46 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2012 20.5x, 2013 31.1x, 2015 15.0x, 2018 12.2x, 2019 17.0x, 2020 7.6x, 2021 14.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $51.90/share
+  Current $76.41 vs Updated EPP $51.90:  +47%  ⚠ far above floor — large drawdown room
+  Bear $29.26 vs Updated EPP $51.90:  -44%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                            29.0      +14.8   BASE floor (vs +14 now)
+  Gross merchandise volume growth               18.0      +24.5   BASE floor (vs -6 now)
+  Gross margin change                         -690.0      +44.4   BASE floor (vs -734 now)
+  Opex growth less revenue                      37.0      +41.3   BASE floor (vs -4 now)
+  Operating margin change                    -1630.0    -1104.5   BASE floor (vs -526 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.46 × (1+13.2%)² = $4.44
+  At 21x P/E (conservative):  $93.17/share
+  + Cumul. dividends (2yr):  +$1.48/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $93.17  (▲16.76 from $76.41)
+  Conservative total return:  +24% over 2yr  = +12%/yr
+
+  At 22.1x the multiple is already near its 21x median, so the conservative
+  case is a growth question: breakeven at 21x needs FY2023E EPS of $3.57,
+  i.e. 1.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $45.36  –  $76.58  (at 99th pct of range)
+  Annual dividend:      $0.72/share  (yield 0.9%)
+  Realized vol:         36% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.89
+  1-sigma range (1yr):  $49.21  –  $103.61  ($76.41 ± 36%)
+  2-sigma range (1yr):  $22.01  –  $130.81
+  ────────────────────────────────────────────────────────────
+  Bear $29.26 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  An online marketplace, read year on year: the stock is +64% off its November
+  low (52 weeks) while revenue went from +44.9% (Q1 FY21) to +14.2% YoY (Q2 FY21), +1.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.09   14.0x  $  29.26    57.2%     16.7%   +40.5pp  EPS -22.3%/yr (worst year FY12-FY20 ex-FY14 ex-FY16 ex-FY17, capped at 0%); P/E to its 10th pct
+  BASE        4.59   21.2x  $  97.31    31.9%     58.3%   -26.3pp  EPS +15.2%/yr (Q3 FY21 guide YoY + margin + buyback); P/E at its 9.6-yr ex-FY11 ex-FY14 ex-FY16 ex-FY17 median
+  BULL        4.59   32.7x  $ 150.09     9.1%     21.1%   -11.9pp  EPS +15.2%/yr (FY12-FY20 ex-FY14 ex-FY16 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.57   35.2x  $ 196.06     1.7%      4.0%    -2.3pp  EPS +26.9%/yr (best 2-yr run FY12-FY20 ex-FY14 ex-FY16 ex-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $64.92  /  Market EV: $101.01  /  Current: $76.41
+  Conservative EV (2yr, ④): $93.17 + $1.48 divs = $94.65 total value
+  Downside (→ Bear $29.26): 61.7%   Upside (→ Bull $150.09): 96.4%   Ratio B 0.64x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $76.41 the market needs $101.05 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.07 against a model
+  read of 1.49: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.64x     +47%    -0.58  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.49x     +47%    -0.10  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.51x     +47%    -1.29  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.59x     +47%    -0.51  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.69x     +47%    -0.64  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.64x     +47%    -0.28  MODESTLY OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.64x     +23%    -0.48  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.64x     +47%    -0.39  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY21 release, for the quarter ending September 30, 2021 — revenue against the Q3 FY21 revenue guide (Q2 FY21 release, 2021-08-11): +7.2-9.4% YoY
+  (2) Gross merchandise volume — -6.5% YoY in Q2 FY21: what users trade on the marketplaces, the base of the fees
+  (3) A numeric FY21 EPS range — none in a filing to date
+  (4) Operating expenses — marketing, product development, G&A and transaction losses +9.8% against revenue +14.2% in Q2 FY21 (-4.3pp)
+  (5) Capital structure at 22x — FY20 stock repurchases $5,137.0M and dividends $447.0M; 'In February 2021, we declared a quarterly cash dividend of $0.18 per share of common stock to be paid on March 19, 2021 to stockholders of record as of March 1, 2021.' (FY2020 10-K); 'In February 2021, our Board authorized an additional $4.0 billion stock repurchase program, with no expiration from the date of authorization.'
+  ◉ BUY  |  EPP floor $51.90  |  ADD below ~$82.71  |  TRIM above $150.09
+════════════════════════════════════════════════════════════════════════
+
