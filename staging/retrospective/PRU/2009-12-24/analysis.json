@@ -1,0 +1,288 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PRU",
+ "company": "Prudential Financial, Inc.",
+ "as_of": "2009-12-24",
+ "price_date": "2009-12-24",
+ "price": 51.71,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premiums and policy charges, benefit ratio, investment income, book value and pre-tax margin signals with Prudential's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Prudential Financial, Inc., a financial services leader with approximately $558 billion of assets under management as of December 31, 2008, has operations in the United States, Asia, Europe and Latin America.' (FY2008 10-K); 'In each of our businesses we face intense competition' (Item 1); the filing calls neither the company nor its business cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance, retirement and asset management group on this date (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Prudential Financial, Inc., a financial services leader with approximately $558 billion of assets under management as of December 31, 2008, has operations in the United States, Asia, Europe and Latin America.' (FY2008 10-K); 'In each of our businesses we face intense competition' (Item 1); the filing calls neither the company nor its business cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance, retirement and asset management group on this date (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.03x; -38% to EPP floor; model-vs-market gap +2.53; conservative 2yr +231%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.03,
+  "ratio_b_fmt": "0.03x",
+  "epp": 83.38,
+  "epp_gap_pct": -38.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 3.2,
+  "sca": 0.35,
+  "adj_composite": 3.75,
+  "market_composite": 1.22,
+  "adj_gap": 2.53,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 230.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.3,
+    "pe": 6.3,
+    "price": 45.99,
+    "desc": "EPS -1.9%/yr (worst year FY02-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 14.57,
+    "pe": 12.4,
+    "price": 180.67,
+    "desc": "EPS +38.7%/yr (Q3 revenue YoY + margin + buyback); P/E at its 8.0-yr ex-FY08 median"
+   },
+   "BULL": {
+    "eps": 15.21,
+    "pe": 15.6,
+    "price": 237.28,
+    "desc": "EPS +41.6%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 23.96,
+    "pe": 22.8,
+    "price": 546.29,
+    "desc": "EPS +77.8%/yr (best 2-yr run FY02-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -38.0,
+   "adj_gap": 2.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 230.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.08,
+   "epp_gap_pct": -38.0,
+   "adj_gap": 2.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 230.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": -38.0,
+   "adj_gap": 2.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 230.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -38.0,
+   "adj_gap": 2.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 230.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -38.0,
+   "adj_gap": 2.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 230.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -38.0,
+   "adj_gap": 2.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 230.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -51.3,
+   "adj_gap": 2.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 230.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -38.0,
+   "adj_gap": 2.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 230.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "PRU (retrospective, 2009-12-24) ◉ BUY — Ratio B 0.03x (11.1% downside to Bear $45.99 / +358.9% upside to Bull $237.28) | Adj composite 3.75 vs market 1.22: gap +2.53 [UNDERVALUED] | -38% above the EPP floor $83.38 (11x FY09E $7.58) | Conservative 2-yr case: +230.9% total (+115.4%/yr) | At 6.8x FY09E the 15% hurdle price $68.39 sits at or below the BASE case; revenue +33.6% YoY in Q3 2009, forward revenues +33.6% (Q3 2009 revenue growth (no Q4 2009 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PR26",
+   "published": "2009-02-27",
+   "filed": "accepted 2009-02-26 18:19 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312509039316/0001193125-09-039316.txt",
+   "supports": "2004-2008 EPS, 2007-2008 revenue, the 2006-2008 diluted share counts, the business; the Q4 2008 print"
+  },
+  {
+   "id": "PR3",
+   "published": "2006-02-16",
+   "filed": "accepted 2006-02-15 17:27 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2004 10-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312506032776/0001193125-06-032776.txt",
+   "supports": "2003 revenue, the 2002 diluted share count; rule T: 2003-2004"
+  },
+  {
+   "id": "PR4",
+   "published": "2006-03-01",
+   "filed": "accepted 2006-02-28 16:46 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312506041378/0001193125-06-041378.txt",
+   "supports": "2004 revenue, the 2003 diluted share count; rule T: 2004-2005"
+  },
+  {
+   "id": "PR7",
+   "published": "2007-10-05",
+   "filed": "accepted 2007-10-04 16:16 ET, after the close: the next trading day",
+   "title": "Prudential Financial 8-K of 2007-10-04 (Item 8.01, exhibits 99.1, 99.2 and 99.4: the FY2006 10-K updated)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312507213375/0001193125-07-213375.txt",
+   "supports": "2002-2006 EPS, 2005-2006 revenue, the 2004-2006 diluted share counts, the business; rule T: 2005-2006"
+  },
+  {
+   "id": "PR14",
+   "published": "2008-02-28",
+   "filed": "accepted 2008-02-27 17:08 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312508040213/0001193125-08-040213.txt",
+   "supports": "2003-2007 EPS, 2006-2007 revenue, the 2005-2007 diluted share counts, the business; the Q4 2007 print"
+  },
+  {
+   "id": "PR37",
+   "published": "2009-12-10",
+   "filed": "accepted 2009-12-10 12:11 ET, during market hours: public before that day's close",
+   "title": "Prudential Financial 8-K of 2009-12-10 (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312509250500/0001193125-09-250500.txt",
+   "supports": "the 2009 and 2010 outlook (display only)"
+  },
+  {
+   "id": "PR25",
+   "published": "2009-02-05",
+   "filed": "accepted 2009-02-04 16:39 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q4 2008 results release (8-K, exhibit 99.0)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312509018858/0001193125-09-018858.txt",
+   "supports": "Q4 2008 earnings and book value per share of Common Stock; the 2009 outlook (display only)"
+  },
+  {
+   "id": "PR28",
+   "published": "2009-05-11",
+   "filed": "accepted 2009-05-08 16:14 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q1 2009 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312509105388/0001193125-09-105388.txt",
+   "supports": "the Q1 2009 print: the statement of the Financial Services Businesses"
+  },
+  {
+   "id": "PR27",
+   "published": "2009-05-07",
+   "filed": "accepted 2009-05-06 16:55 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q1 2009 results release (8-K, exhibit 99.0)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312509101655/0001193125-09-101655.txt",
+   "supports": "Q1 2009 earnings and book value per share of Common Stock; the 2009 outlook (display only)"
+  },
+  {
+   "id": "PR34",
+   "published": "2009-08-10",
+   "filed": "accepted 2009-08-07 16:10 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q2 2009 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312509169081/0001193125-09-169081.txt",
+   "supports": "the Q2 2009 print: the statement of the Financial Services Businesses"
+  },
+  {
+   "id": "PR33",
+   "published": "2009-08-06",
+   "filed": "accepted 2009-08-05 16:15 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q2 2009 results release (8-K, exhibit 99.0)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312509165414/0001193125-09-165414.txt",
+   "supports": "Q2 2009 earnings and book value per share of Common Stock; the 2009 outlook (display only)"
+  },
+  {
+   "id": "PR36",
+   "published": "2009-11-09",
+   "filed": "accepted 2009-11-06 16:18 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q3 2009 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312509227557/0001193125-09-227557.txt",
+   "supports": "the Q3 2009 print: the statement of the Financial Services Businesses"
+  },
+  {
+   "id": "PR35",
+   "published": "2009-11-05",
+   "filed": "accepted 2009-11-04 16:22 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q3 2009 results release (8-K, exhibit 99.0)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312509223795/0001193125-09-223795.txt",
+   "supports": "Q3 2009 earnings and book value per share of Common Stock; the 2009 outlook (display only)"
+  },
+  {
+   "id": "PR22",
+   "published": "2008-11-12",
+   "filed": "accepted 2008-11-12 06:36 ET, before the open",
+   "title": "Prudential Financial release of 2008-11-11 (8-K, exhibit 99.0)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312508232872/0001193125-08-232872.txt",
+   "supports": "the 2008 annual dividend"
+  },
+  {
+   "id": "PR38",
+   "published": "2009-12-16",
+   "filed": "accepted 2009-12-15 20:06 ET, after the close: the next trading day",
+   "title": "Prudential Financial 8-K of 2009-12-15 (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312509253433/0001193125-09-253433.txt",
+   "supports": "the price agreed for the brokerage joint venture interest"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-12-24",
+   "title": "Yahoo Finance daily prices, PRU and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PRU/history",
+   "supports": "close $51.71 as traded on AS_OF, 52-week range, realized vol, beta, the 8.0-yr ex-FY08 P/E distribution from 2002-01-02"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2010 after 2009 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}

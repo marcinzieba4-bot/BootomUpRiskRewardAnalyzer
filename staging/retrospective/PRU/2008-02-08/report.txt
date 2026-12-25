@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  PRU  ·  Prudential Financial, Inc.  ·  $71.87  ·  RETROSPECTIVE as of 2008-02-08
+  Signal: ◉ BUY   Ratio B: 0.06x   Adj gap: +1.17  [UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2008-02-08; latest print Q3 2007 (2007-11-02)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2007E revenue, USD bn  →  FY2009E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2007E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Premiums                      $ 10.36  $10.36  $11.70    +0.00    +1.34
+    +1.7% in FY06
+  Policy charges and fees       $  2.67  $ 2.67  $ 3.01    +0.00    +0.34
+    +5.3% in FY06
+  Net investment income         $  7.71  $ 7.71  $ 8.70    +0.00    +0.99
+    +11.6% in FY06
+  Asset mgmt fees and other     $  3.55  $ 3.55  $ 4.01    +0.00    +0.46
+    +15.8% in FY06
+  Realized investment gains     $  0.29  $ 0.29  $ 0.33    +0.00    +0.04
+    -60.5% in FY06
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 24.58  $24.58  $27.75    +0.00    +3.17
+  FY2007E = FY06 $24.456B × (1 + 0.5%: the Q3 2007 revenue growth (no Q4 2007 guide), YoY, applied to the year (no FY07 revenue guide)); split pro rata to FY06 total revenues by line (FY06 growth)
+  Q3 2007 (2007-11-02): total revenues $6.507B +0.5% YoY (-0.4% QoQ); premiums and policy charges +8.6% (premiums alone +4.9%); investment income +7.6%;
+  benefits 77.3% of premiums and policy charges (-634.0bp); pre-tax margin 17.09% (-452.7bp); book value per share +3.9%; EPS $1.89 vs $2.25
+  Revenue: total revenues of the Financial Services Businesses $6,507M vs $6,472M a year earlier (+0.5%; the 10-Q's combining statement), realized investment gains (losses) of $(197)M vs $239M in; premiums and policy charges $3,404M (+8.6%), premiums alone $2,675M (+4.9%); net investment income $2,116M (+7.6%); asset management fees and other income $1,184M vs $1,133M; policyholders' benefits $2,633M, 77.3% of premiums and policy charges; quarter income (loss) from continuing operations per diluted share of Common Stock $1.89 vs $2.25, net income (loss) $1.88 vs $2.38; on the company's adjusted operating basis $1.97 vs $1.72; pre-tax income (loss) from continuing operations $1,112M vs $1,399M; 464.9M average diluted shares in the quarter; attributed equity per diluted share $47.08 vs $45.31 a year earlier ($48.15 vs $43.74 without unrealized gains and losses)
+  Q4 2007: no guide of total revenues or of a margin in any filing; the latest quarter's revenue growth stands in (the UNP rule). FY07: the investor day release of 2007-12-04 guides adjusted operating income only ('Prudential Financial expects that it will achieve Common Stock earnings per share in the range of $7.45 to $7.60 for the year 2007, based on after-tax adjusted operating income of the Financial Services Businesses'), a figure without realized investment gains and losses: display only; the release of 2008-02-06 gives Q4 2007 at $1.73 a share from continuing operations and $7.58 for 2007; it prints revenues on the adjusted basis only, so the quarter and the year count from the 10-K
+
+  FY2007E EPS check:  $24.580B × 16.3% pre-tax × (1−28.2%) ÷ 0.465B  =  $6.19  (FY2007E: no net income or GAAP EPS guide in any filing, FY06's $6.36 stands until the 10-K)
+  FY2009E BEAR check: $24.580B × 16.3% ÷ 0.428B  =  $6.72  (scenario $6.13)
+  FY2009E BULL check: $27.750B × 16.7% ÷ 0.428B  =  $7.77  (scenario $13.91)
+  Every 1pp of pre-tax margin ≈ $0.380 EPS ≈ $5.24/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and policy charges           -10.0%    ≥-2.0%     ≥5.0%    ≥14.0%     +8.6%  ▲ BULL  ███░
+  Benefits to premiums and charges    +620.0bp  ≤240.0bp  ≤-140.0bp  ≤-260.0bp  -634.0bp  ★ XBULL  ████
+  Net investment income growth          -13.0%    ≥-3.0%     ≥7.0%    ≥19.0%     +7.6%  ▲ BULL  ███░
+  Book value per share growth            +1.0%     ≥4.0%     ≥6.0%     ≥9.0%     +3.9%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -350.0bp   ≥10.0bp  ≥360.0bp  ≥450.0bp  -452.7bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.45 / 4.00
+  Market composite:   1.45 / 4.00  (back-solved from $71.87 + 15% hurdle)
+  SCA adjustment:    +0.17  ·  EPP-distance adj +0.00  →  Adj composite 2.62  →  Gap +1.17  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY06 total revenues +4.9%, premiums and policy charges +2.4%, benefits 79.6% of premiums and policy charges; Q3 77.3% (-634bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 11.3x FY07E vs a 13.8x 6.1-yr median (14th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q3 2007 revenue growth (no Q4 2007 guide) +0.5% vs a 4.3% 4-yr median  (-0.38 × 20%  =  -0.076)
+    +  Book value $47.08 a share (+3.9% YoY) at the end of Q3 2007 (FY06 $46.04), dividend $1.15 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and policy charges            +8.6%    -10.0%  -18.6%  Premiums and policy charges shrink
+  Benefits to premiums and charges    -634.0bp  +620.0bp  +1254.0bp  Benefits take more of premiums
+  Net investment income growth           +7.6%    -13.0%  -20.6%  Yields and invested assets fall
+  Book value per share growth            +3.9%     +1.0%   -2.9%  Investment marks and losses erode cap…
+  Pre-tax margin change               -452.7bp  -350.0bp  +102.7bp  Investment losses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$83.37  (model)  /  $61.91 (defined)
+  Bear probability (proxy model):  10.2%
+
+  KEY TRIGGER: revenue went from +19.5% (Q2 2007) to +0.5% YoY (Q3 2007), -0.4% on the quarter before;
+  the bear case needs benefits to take still more of premiums and charges (-634.0bp YoY now)
+  and book value (+3.9% YoY) shrinking under losses and marks. Investment marks show up in book value before they reach earnings;
+  falling markets show up in asset-based fees and in the marks first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.36  (FY2007E: no net income or GAAP EPS guide in any filing, FY06's $6.36 stands until the 10-K)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2002 19.2x, 2003 13.4x, 2004 11.5x, 2005 8.1x, 2006 11.2x, 2007 13.3x, 2008 11.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $69.96/share
+  Current $71.87 vs Updated EPP $69.96:  +3%  moderate distance to floor
+  Bear $61.91 vs Updated EPP $69.96:  -12%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and policy charges                   -2.0      -10.6   BASE floor (vs +9 now)
+  Benefits to premiums and charges             240.0     +874.0   BASE floor (vs -634 now)
+  Net investment income growth                  -3.0      -10.6   BASE floor (vs +8 now)
+  Book value per share growth                    4.0       +0.1   BASE floor (vs +4 now)
+  Pre-tax margin change                         10.0     +462.7   BASE floor (vs -453 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.36 × (1+2.5%)² = $6.68
+  At 13x P/E (conservative):  $86.87/share
+  + Cumul. dividends (2yr):  +$2.37/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $86.87  (▲15.00 from $71.87)
+  Conservative total return:  +24% over 2yr  = +12%/yr
+
+  At 11.3x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2009E EPS of $5.35,
+  i.e. -8.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $69.05  –  $103.27  (at 8th pct of range)
+  Annual dividend:      $1.15/share  (yield 1.6%)
+  Realized vol:         28% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.20
+  1-sigma range (1yr):  $51.39  –  $92.35  ($71.87 ± 28%)
+  2-sigma range (1yr):  $30.90  –  $112.84
+  ────────────────────────────────────────────────────────────
+  Bear $61.91 requires:  ~0.5σ price move  (within normal vol range)
+  A life insurer whose earnings follow underwriting, investment spreads, asset-based fees and markets: the stock is +1% off its February
+  low (52 weeks) while revenue went from +19.5% (Q2 2007) to +0.5% YoY (Q3 2007), -0.4% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        6.13   10.1x  $  61.91    10.2%     57.2%   -47.0pp  EPS -1.9%/yr (worst year FY02-FY06, capped at 0%); P/E to its 10th pct
+  BASE        6.95   13.8x  $  95.91    35.5%     31.9%    +3.6pp  EPS +4.5%/yr (Q3 revenue YoY + margin + buyback); P/E at its 6.1-yr median
+  BULL       13.91   16.5x  $ 229.52    45.6%      9.1%   +36.5pp  EPS +47.9%/yr (FY02-FY06 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      20.10   23.0x  $ 462.30     8.6%      1.7%    +6.9pp  EPS +77.8%/yr (best 2-yr run FY02-FY06, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $185.02  /  Market EV: $95.01  /  Current: $71.87
+  Conservative EV (2yr, ④): $86.87 + $2.37 divs = $89.24 total value
+  Downside (→ Bear $61.91): 13.9%   Upside (→ Bull $229.52): 219.4%   Ratio B 0.06x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $71.87 the market needs $95.05 in two years —
+  at or below the BASE case. That is a market composite of 1.45 against a model
+  read of 2.62: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.06x      +3%    +1.17  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.01x      +3%    +1.62  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.14x      +3%    +0.90  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.05x      +3%    +1.21  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.08x      +3%    +1.12  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.06x      +3%    +1.47  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.06x     -19%    +1.37  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.06x      +3%    +1.30  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the 10-K for Q4 2007, whose results release is public — revenue against the Q3 2007 revenue growth (no Q4 2007 guide): +0.5% YoY
+  (2) Underwriting — benefits were 77.3% of premiums and policy charges in Q3 2007 (-634.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY07 outlook — adjusted operating income only, where any is given: Prudential says it does not predict realized investment gains and losses, and they decide net income
+  (4) Book value — attributed equity of $47.08 a share at the end of Q3 2007 (+3.9% YoY): investment marks reach capital here first
+  (5) Capital at 11x — dividend $1.15 a year, paid once a year ('its Board of Directors has declared an annual dividend for 2007 of $1.15 per share of Common Stock'); book value $47.08 a share at the end of Q3 2007; convertible notes sold in December 2007: '$3.0 billion aggregate principal amount of convertible senior notes due December 15, 2037' (PR12, 2007-12-13)
+  ◉ BUY  |  EPP floor $69.96  |  ADD below ~$81.52  |  TRIM above $229.52
+════════════════════════════════════════════════════════════════════════
+
