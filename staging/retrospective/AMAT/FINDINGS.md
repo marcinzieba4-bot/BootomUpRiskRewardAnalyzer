@@ -1,10 +1,11 @@
 # AMAT retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the 314 AMAT weekly dates from 2008-01-04 to 2013-12-31 (Applied Materials, Inc., Nasdaq: AMAT). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
+Patterns seen in `outcome.json` for the 522 AMAT weekly dates from 2008-01-04 to 2017-12-29 (Applied Materials, Inc., Nasdaq: AMAT). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
 The batch was scored only after its point-in-time build with controls and sensitivities (d65c33aab1) and its README section with the firewall result (6721b6174f) were committed and pushed; the outcomes were computed on 2026-12-25. The same holds for 2010-2013: build c3cefdddef, README section and
 sensitivities 9b0000b303, firewall result 660c161421, then the outcomes on 2026-12-25.
+2014-2017: build 7e9ca60243, README section and firewall result ea9c40ef58, then the outcomes on 2026-12-25.
 Every date has its 6-month, 1-, 2- and 3-year horizons. The 15%/yr hurdle is +32.2% over two years and +52.1% over three. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the benchmark (SPY). Medians of an even
-count take the upper middle value. The tables come from `python3 retro/generators/amat/findings_tables.py 2008,2009` (and `2010,2011,2012,2013`).
+count take the upper middle value. The tables come from `python3 retro/generators/amat/findings_tables.py 2008,2009` (and `2010,2011,2012,2013`, `2014,2015,2016,2017`).
 
 ## 2008 (52 dates)
 
@@ -119,6 +120,91 @@ count take the upper middle value. The tables come from `python3 retro/generator
 - Prices were higher on the way: the average of months 12-24 was 19.3% and 16.2% above the entry (medians) for the last two prints.
 - Entry price ranks the two-year return at -0.92, the EPP gap the same. Over three years 42 cleared the hurdle and 51 beat SPY.
 
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2014-01-10 to 2014-10-24) | 31 | +10.6% | -11.6% to +52.2% | 5 | 12 | -4.5% | 12 |
+| class CHEAP, legacy tier ACCUMULATE (2014-06-20 to 2014-11-07) | 13 | +33.5% | +7.4% to +38.7% | 8 | 11 | -10.5% | 11 |
+| class RICH, legacy tier AVOID (2014-11-14 to 2014-12-26) | 7 | +33.8% | +29.1% to +40.2% | 5 | 7 | -2.4% | 0 |
+| FY14E $1.45 (2014-01-10 to 2014-11-07) | 44 | +14.4% | -11.6% to +52.2% | 13 | 23 | -6.2% | 23 |
+| FY15E $0.9 (2014-11-14 to 2014-12-12) | 5 | +35.7% | +29.1% to +40.2% | 3 | 5 | +0.8% | 0 |
+| FY15E $0.87 (2014-12-19 to 2014-12-26) | 2 | +33.8% | +33.5% to +33.8% | 2 | 2 | -2.5% | 0 |
+| latest print Q4 FY13 (2014-01-10 to 2014-02-07) | 5 | +2.5% | -3.8% to +9.7% | 0 | 0 | +11.3% | 0 |
+| latest print Q1 FY14 (2014-02-14 to 2014-05-09) | 13 | +7.1% | -11.6% to +17.3% | 0 | 2 | -4.5% | 2 |
+| latest print Q2 FY14 (2014-05-16 to 2014-08-08) | 13 | +14.4% | +2.2% to +32.6% | 1 | 8 | -16.1% | 8 |
+| latest print Q3 FY14 (2014-08-15 to 2014-11-07) | 13 | +36.3% | +25.8% to +52.2% | 12 | 13 | -2.4% | 13 |
+| latest print Q4 FY14 (2014-11-14 to 2014-12-26) | 7 | +33.8% | +29.1% to +40.2% | 5 | 7 | -2.4% | 0 |
+
+- **CHEAP held on 23 of 44 dates, and the later ones did better.** 12 of the 13 after the Q3 FY14 results ($20-23) cleared the hurdle and all 13 beat SPY; none of the first five did. The reason lies two years on: the entries of early 2014 were measured at the prices of early 2016.
+- **The change to RICH on 2014-11-14 was wrong at once.** The seven dates to the year end returned +29.1% to +40.2% and all beat SPY. The class followed the EPS figure ($1.45 to $0.90); the price had not moved.
+- The signs of the year are reversed: a higher price and a larger EPP gap went with a better two-year return (Spearman +0.54 and +0.55), and with a worse average of months 12 to 24 (-0.46 and -0.44). Every entry sat through the fall of 43.9% from March to September 2015.
+- The model was least sure when it was right again: ACCUMULATE held on 11 of 13, BUY on 12 of 31. Over three years all 51 cleared the hurdle and beat SPY (+85.1% to +183.4%).
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-31) | 36 | +114.7% | +32.5% to +238.1% | 36 | 36 | +55.4% | 0 |
+| class FAIR, legacy tier WATCHLIST (2015-07-10 to 2015-11-13) | 17 | +198.2% | +139.8% to +253.9% | 17 | 17 | +137.5% | 0 |
+| FY15E $0.87 (2015-01-02 to 2015-11-06) | 45 | +125.6% | +32.5% to +253.9% | 45 | 45 | +61.9% | 0 |
+| FY16E $1.12 (2015-11-13 to 2015-12-31) | 8 | +199.4% | +165.7% to +235.4% | 8 | 8 | +137.1% | 0 |
+| latest print Q4 FY14 (2015-01-02 to 2015-02-06) | 6 | +47.4% | +32.5% to +53.9% | 6 | 6 | +7.8% | 0 |
+| latest print Q1 FY15 (2015-02-13 to 2015-05-08) | 13 | +73.7% | +45.1% to +115.0% | 13 | 13 | +25.8% | 0 |
+| latest print Q2 FY15 (2015-05-15 to 2015-08-07) | 13 | +130.1% | +114.7% to +173.9% | 13 | 13 | +71.2% | 0 |
+| latest print Q3 FY15 (2015-08-14 to 2015-11-06) | 13 | +222.8% | +167.9% to +253.9% | 13 | 13 | +141.9% | 0 |
+| latest print Q4 FY15 (2015-11-13 to 2015-12-31) | 8 | +199.4% | +165.7% to +235.4% | 8 | 8 | +137.1% | 0 |
+
+- **No call held, and it was the best year to buy.** All 53 dates cleared the hurdle and beat SPY, with +32.5% to +253.9% (median +135.8%), and the model said RICH on 36 and FAIR on 17.
+- **The best entries came with the weakest outlooks,** as in 2012: the 21 dates from 2015-08-14 (outlooks of flat to -7% and of -2% to -9% on the quarter before, BASE from +9.5% to -2.4%) returned +165.7% to +253.9%.
+- **FAIR did better than RICH** (median +198.2% against +114.7%), since it came with the lower prices: the entry price ranks the year at -0.92, the EPP gap at -0.93.
+- Every date landed above XBULL's price or nearest to it. No scenario of the model held earnings of $3.17 two years on from $0.87 or $1.12.
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2016-01-08 to 2016-10-07) | 12 | +50.7% | +28.5% to +241.7% | 10 | 8 | +75.4% | 6 |
+| class RICH, legacy tier AVOID (2016-01-29 to 2016-08-12) | 27 | +145.2% | +78.5% to +218.0% | 27 | 27 | +130.3% | 0 |
+| class CHEAP, legacy tier WATCHLIST (2016-09-09 to 2016-11-11) | 4 | +24.1% | +16.4% to +41.5% | 1 | 1 | +77.0% | 1 |
+| class CHEAP, legacy tier ACCUMULATE (2016-10-14 to 2016-11-04) | 2 | +28.5% | +23.6% to +28.5% | 0 | 0 | +80.7% | 0 |
+| class CHEAP, legacy tier BUY (2016-11-18 to 2016-12-30) | 7 | +7.4% | -4.5% to +22.1% | 0 | 0 | +46.9% | 0 |
+| FY16E $1.12 (2016-01-08 to 2016-11-11) | 45 | +114.3% | +16.4% to +241.7% | 38 | 36 | +116.1% | 7 |
+| FY17E $1.54 (2016-11-18 to 2016-12-30) | 7 | +7.4% | -4.5% to +22.1% | 0 | 0 | +46.9% | 0 |
+| latest print Q4 FY15 (2016-01-08 to 2016-02-12) | 6 | +237.4% | +192.1% to +241.7% | 6 | 6 | +176.3% | 0 |
+| latest print Q1 FY16 (2016-02-19 to 2016-05-13) | 13 | +178.8% | +145.2% to +213.7% | 13 | 13 | +143.3% | 0 |
+| latest print Q2 FY16 (2016-05-20 to 2016-08-12) | 13 | +97.1% | +78.5% to +122.0% | 13 | 13 | +109.2% | 0 |
+| latest print Q3 FY16 (2016-08-19 to 2016-11-11) | 13 | +31.5% | +16.4% to +50.7% | 6 | 4 | +73.9% | 7 |
+| latest print Q4 FY16 (2016-11-18 to 2016-12-30) | 7 | +7.4% | -4.5% to +22.1% | 0 | 0 | +46.9% | 0 |
+
+- **RICH failed on all 27 dates** (+78.5% to +218.0%); FAIR held on 6 of 12.
+- **CHEAP held on one of 13.** It came back in the autumn, when outlooks of about 40% and more against the year before lifted BASE to +42.2% and +47.7%: the seven BUY dates from 2016-11-18 ($31-33) returned -4.5% to +22.1%, and none beat SPY.
+- The order of the classes was the wrong way round: median +145.2% for RICH, +50.7% for FAIR, +18.4% for CHEAP. The proxy composite has the wrong sign (-0.77).
+- Over three years all 52 cleared the hurdle and beat SPY (+58.3% to +162.7%).
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2017-01-06 to 2017-12-29) | 10 | +13.0% | -0.8% to +22.7% | 0 | 0 | -12.4% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2017-01-27 to 2017-04-28) | 14 | +12.9% | +2.2% to +17.8% | 0 | 0 | +13.2% | 0 |
+| class CHEAP, legacy tier WATCHLIST (2017-05-05 to 2017-05-05) | 1 | +8.0% | +8.0% to +8.0% | 0 | 0 | -1.7% | 0 |
+| class FAIR, legacy tier WATCHLIST (2017-05-12 to 2017-06-30) | 2 | +11.9% | -3.3% to +11.9% | 0 | 0 | -4.0% | 1 |
+| class RICH, legacy tier AVOID (2017-05-19 to 2017-11-10) | 23 | +0.8% | -14.5% to +16.2% | 0 | 0 | -14.1% | 23 |
+| class FAIR, legacy tier AVOID (2017-08-04 to 2017-08-11) | 2 | +14.1% | +12.5% to +14.1% | 0 | 0 | -7.2% | 2 |
+| FY17E $1.54 (2017-01-06 to 2017-11-10) | 45 | +7.5% | -14.5% to +17.8% | 0 | 0 | -7.8% | 26 |
+| FY18E $3.17 (2017-11-17 to 2017-12-29) | 7 | +14.5% | -0.8% to +22.7% | 0 | 0 | -14.3% | 0 |
+| latest print Q4 FY16 (2017-01-06 to 2017-02-10) | 6 | +14.4% | +6.2% to +15.7% | 0 | 0 | +33.8% | 0 |
+| latest print Q1 FY17 (2017-02-17 to 2017-05-12) | 13 | +8.0% | -3.3% to +17.8% | 0 | 0 | +8.7% | 0 |
+| latest print Q2 FY17 (2017-05-19 to 2017-08-11) | 13 | +3.7% | -14.5% to +15.0% | 0 | 0 | -9.9% | 13 |
+| latest print Q3 FY17 (2017-08-18 to 2017-11-10) | 13 | +1.9% | -5.3% to +16.2% | 0 | 0 | -21.9% | 13 |
+| latest print Q4 FY17 (2017-11-17 to 2017-12-29) | 7 | +14.5% | -0.8% to +22.7% | 0 | 0 | -14.3% | 0 |
+
+- **The one year in which RICH was right: 23 of 23.** No date of the year cleared the hurdle or beat SPY over two years (-14.5% to +22.7%), so all 25 CHEAP dates failed.
+- **The $3.17 of FY2017 turned RICH to CHEAP on 2017-11-17 near the high** ($51-58): the seven dates returned -0.8% to +22.7%, and none beat SPY.
+- **The entry price ranks the average of months 12 to 24 at -0.98,** the two-year return hardly (-0.29): the stock fell by 52.9% to 2018-12-24 and recovered in 2019.
+- Over three years 19 cleared the hurdle and 36 beat SPY.
+
 ## Across 2008-2009
 
 - **One class for two years, and mostly wrong.** CHEAP and BUY on all 105 dates; the call held on 28, the hurdle was cleared on 26, SPY beaten on 7. Two-year returns ran from -39.3% to +98.3%, and the entry price alone ranks them at -0.95.
@@ -140,3 +226,15 @@ count take the upper middle value. The tables come from `python3 retro/generator
 - **The robustness flag:** of the 30 split dates of 2011, 11 held (37%); of the 179 on which all eight variants agreed, 93 (52%).
 - Hypotheses only, to test on other tickers and periods and never to fold into AMAT's method or fact sheet: (1) for a cyclical supplier the sign of the growth outlook works as a contrary signal; (2) a class anchored on a past peak year pays once the P/E on that peak is in single digits,
   and not at 15-20x; (3) a goodwill impairment quarter is nearer the low than the high.
+
+## Across 2008-2017
+
+- **The first range with three classes, and they ranked the dates the wrong way round.** Over 2014-2017 the median two-year return was +13.6% on the 82 CHEAP dates, +80.4% on the 93 RICH and +173.9% on the 33 FAIR; the calls held on 24, 23 and 9. Of all 522 dates 188 held (36%).
+- **The stale anchor did better than the fresh ones.** On $1.45, 26 to 36 months old, 23 of 44 CHEAP calls held. On each year's own EPS one of 38 did. At reported EPS the 44 would have been RICH, and 23 of them beat SPY. The rule that kept them CHEAP came from other tickers, and this must not be used to defend or change it.
+- **CHEAP needed a boom to appear.** After November 2014 it came only while outlooks stood about 40% and more above weak quarters of the year before (September 2016 to May 2017), or when a record year entered as the anchor (November 2017). 37 of those 38 dates failed.
+- **RICH punished a trough.** It rests on $0.87 and $1.12 before earnings more than doubled: 70 of its 93 dates beat SPY. It was right only on the 23 dates of 2017 with BASE falling from +46.6% to +33.0% and +21.8%.
+- **Growth had the wrong sign in every range so far.** The proxy composite ranks the two-year return at -0.77 in 2014-2017 (-0.73 in 2010-2013). From 2014-11-14 the entry price alone ranks it at -0.94, over a rise from $15 to $58.
+- **The robustness flag said little:** 29 of the 115 split dates held (25%), 27 of the 93 on which all variants agreed (29%).
+- **BULL was passed for the first time:** up to 2.47 times its price (2016-03-11). 90 dates landed nearest XBULL.
+- Hypotheses only, to test on other tickers and periods and never to fold into AMAT's method or fact sheet: (1) one quarter's outlook carried through two years makes a cyclical supplier CHEAP late in the upswing and RICH before it; (2) the change of an EPS anchor moves the class more than the price does,
+  and in the wrong direction at a trough and at a peak; (3) within one anchor the entry price says more than any score.

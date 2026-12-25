@@ -126500,7 +126500,7 @@ and investor days, of which no transcript was filed. No filing accepted after 20
 | 2017-11-17 to 12-29 (7) | Q4 FY17 | $3.17 | $51.12-57.91 | 16.1-18.3x (43-58) | 17x | +24% to +41% | +27.7% | CHEAP |
 
 - **The two sharpest changes of class come from the EPS figure, not from the price:** $1.45 to $0.90 turns CHEAP to RICH on 2014-11-14, and $1.54 to $3.17 turns RICH to CHEAP on 2017-11-17, each on the day of the results.
-- **The CHEAP calls of October 2016 to May 2017 rest on one quarter's outlook:** the rule carries growth of 40% and more, measured against weak quarters a year before, through two years. With BASE at most +20% they are FAIR or RICH, on a P/E at the 67th to 98th percentile.
+- **The CHEAP calls of September 2016 to May 2017 rest on one quarter's outlook:** the rule carries growth of about 40% and more, measured against weak quarters a year before, through two years. With BASE at most +20% they are FAIR or RICH, on a P/E at the 67th to 98th percentile.
 - **The stale anchor also works the other way:** from May to November 2017 the last four quarters earned $2.43 and $2.82 while the class rests on $1.54.
 - XBULL reaches +68.2% a year at the end (FY2015 to FY2017), a scenario price of $230.
 - **Robustness:** all eight variants agree on 93 dates; 115 are split, against 30 of 209 in 2010-2013: this range is the least certain of the three.
