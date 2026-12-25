@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MET",
+ "company": "MetLife, Inc.",
+ "as_of": "2010-11-05",
+ "price_date": "2010-11-05",
+ "price": 42.1,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premiums and fees, benefit ratio, investment income, book value and pre-tax margin signals with MetLife's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'MetLife is a leading provider of insurance, employee benefits and financial services with operations throughout the United States and the Latin America, Asia Pacific and Europe, Middle East and India (“EMEI”) regions.' (FY2009 10-K); 'The life insurance industry remains highly competitive.' (Item 7); the 10-K calls neither the company nor its business cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance and employee benefits group on this date (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'MetLife is a leading provider of insurance, employee benefits and financial services with operations throughout the United States and the Latin America, Asia Pacific and Europe, Middle East and India (“EMEI”) regions.' (FY2009 10-K); 'The life insurance industry remains highly competitive.' (Item 7); the 10-K calls neither the company nor its business cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance and employee benefits group on this date (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.21x; -7% to EPP floor; model-vs-market gap +1.86; conservative 2yr +83%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.21,
+  "ratio_b_fmt": "0.21x",
+  "epp": 45.4,
+  "epp_gap_pct": -7.3,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.75,
+  "sca": 0.35,
+  "adj_composite": 3.3,
+  "market_composite": 1.44,
+  "adj_gap": 1.86,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 83.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.46,
+    "pe": 9.0,
+    "price": 31.14,
+    "desc": "EPS -12.7%/yr (worst year FY02-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.52,
+    "pe": 12.6,
+    "price": 82.15,
+    "desc": "EPS +19.9%/yr (Q3 revenue YoY + margin + buyback); P/E at its 8.8-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 6.8,
+    "pe": 13.9,
+    "price": 94.52,
+    "desc": "EPS +22.4%/yr (FY02-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.9,
+    "pe": 18.9,
+    "price": 206.01,
+    "desc": "EPS +54.9%/yr (best 2-yr run FY02-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -7.3,
+   "adj_gap": 1.86,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 83.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -7.3,
+   "adj_gap": 2.3,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 83.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.32,
+   "epp_gap_pct": -7.3,
+   "adj_gap": 1.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 83.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -7.3,
+   "adj_gap": 1.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 83.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.24,
+   "epp_gap_pct": -7.3,
+   "adj_gap": 1.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 83.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -7.3,
+   "adj_gap": 2.16,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 83.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -28.7,
+   "adj_gap": 1.86,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 83.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -7.3,
+   "adj_gap": 1.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 83.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "MET (retrospective, 2010-11-05) ◉ BUY — Ratio B 0.21x (26.0% downside to Bear $31.14 / +124.5% upside to Bull $94.52) | Adj composite 3.30 vs market 1.44: gap +1.86 [UNDERVALUED] | -7% above the EPP floor $45.40 (10x FY10E $4.54) | Conservative 2-yr case: +83.4% total (+41.7%/yr) | At 9.3x FY10E the 15% hurdle price $55.68 sits at or below the BASE case; revenue +21.5% YoY in Q3 2010, forward revenues +21.5% (Q3 2010 revenue growth (no Q4 2010 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "ME33",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-02-26 17:02 ET, after the close: the next trading day",
+   "title": "MetLife FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012310018284/0000950123-10-018284.txt",
+   "supports": "2005-2009 EPS and revenue, the 2007-2009 diluted share counts, the business"
+  },
+  {
+   "id": "ME5",
+   "published": "2005-03-07",
+   "filed": "accepted 2005-03-07 08:34 ET, before the open",
+   "title": "MetLife FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012305002679/0000950123-05-002679.txt",
+   "supports": "the 2002 diluted share count; rule T: 2000-2001 and book value per share 2003-2004"
+  },
+  {
+   "id": "ME6",
+   "published": "2006-03-01",
+   "filed": "accepted 2006-02-28 17:16 ET, after the close: the next trading day",
+   "title": "MetLife FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012306002375/0000950123-06-002375.txt",
+   "supports": "the 2003 diluted share count; rule T: 2001-2002 and book value per share 2004-2005"
+  },
+  {
+   "id": "ME7",
+   "published": "2007-03-02",
+   "filed": "accepted 2007-03-01 16:58 ET, after the close: the next trading day",
+   "title": "MetLife FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012307003039/0000950123-07-003039.txt",
+   "supports": "2002-2006 EPS and revenue, the 2004-2006 diluted share counts, the business; rule T: 2002-2006"
+  },
+  {
+   "id": "ME14",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-28 17:01 ET, after the close: the next trading day",
+   "title": "MetLife FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012308002274/0000950123-08-002274.txt",
+   "supports": "2003-2007 EPS and revenue, the 2005-2007 diluted share counts, the business"
+  },
+  {
+   "id": "ME22",
+   "published": "2008-11-14",
+   "filed": "accepted 2008-11-13 17:43 ET, after the close: the next trading day",
+   "title": "MetLife 8-K of 2008-11-13 (Item 8.01, exhibit 99.1: selected financial data updated)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012308015263/0000950123-08-015263.txt",
+   "supports": "2003-2007 EPS and revenue without Reinsurance Group of America"
+  },
+  {
+   "id": "ME25",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-02-27 20:20 ET, after the close: the next trading day",
+   "title": "MetLife FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012309003725/0000950123-09-003725.txt",
+   "supports": "2004-2008 EPS and revenue, the 2006-2008 diluted share counts, the business"
+  },
+  {
+   "id": "ME31",
+   "published": "2009-12-07",
+   "filed": "accepted 2009-12-07 07:15 ET, before the open",
+   "title": "MetLife investor day release of 2009-12-07 (8-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012309068667/0000950123-09-068667.txt",
+   "supports": "the 2009 net loss range (no P/E) and the 2010 operating earnings outlook (display only)"
+  },
+  {
+   "id": "ME32",
+   "published": "2010-02-03",
+   "filed": "accepted 2010-02-02 17:02 ET, after the close: the next trading day",
+   "title": "MetLife Q4 2009 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012310007777/0000950123-10-007777.txt",
+   "supports": "the Q4 2009 print and the 2009 loss"
+  },
+  {
+   "id": "ME35",
+   "published": "2010-04-30",
+   "filed": "accepted 2010-04-29 16:34 ET, after the close: the next trading day",
+   "title": "MetLife Q1 2010 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012310040647/0000950123-10-040647.txt",
+   "supports": "the Q1 2010 print"
+  },
+  {
+   "id": "ME36",
+   "published": "2010-07-30",
+   "filed": "accepted 2010-07-29 16:21 ET, after the close: the next trading day",
+   "title": "MetLife Q2 2010 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012310069800/0000950123-10-069800.txt",
+   "supports": "the Q2 2010 print"
+  },
+  {
+   "id": "ME38",
+   "published": "2010-10-29",
+   "filed": "accepted 2010-10-28 17:29 ET, after the close: the next trading day",
+   "title": "MetLife Q3 2010 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012310097569/0000950123-10-097569.txt",
+   "supports": "the Q3 2010 print"
+  },
+  {
+   "id": "ME39",
+   "published": "2010-10-29",
+   "filed": "accepted 2010-10-28 17:29 ET, after the close: the next trading day",
+   "title": "MetLife release of 2010-10-26 (8-K, exhibit 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012310097569/0000950123-10-097569.txt",
+   "supports": "the 2010 annual dividend"
+  },
+  {
+   "id": "ME40",
+   "published": "2010-11-01",
+   "filed": "accepted 2010-11-01 06:01 ET, before the open",
+   "title": "MetLife release of 2010-11-01 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012310098393/0000950123-10-098393.txt",
+   "supports": "the acquisition completed"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-11-05",
+   "title": "Yahoo Finance daily prices, MET and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MET/history",
+   "supports": "close $42.10 as traded on AS_OF, 52-week range, realized vol, beta, the 8.8-yr ex-FY09 P/E distribution from 2002-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
