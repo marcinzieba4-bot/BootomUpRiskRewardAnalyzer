@@ -1794,6 +1794,11 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <PRU plant>
          # </PRU plant>
          # <GD plant>
+         "GD": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.001, sales_pct=-99.0, backlog_pct=-99.0, op_pct=-99.0,
+                    op_margin=1.0, op_margin_bp=-9999.0, eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, next_print="PLANTED",
+                    cash_return_text="PLANTED", note="PLANTED",
+                    raw=dict(rev_m=1, rev_prior_m=99, op_m=1, op_prior_m=99, backlog_m=1, backlog_prior_m=99, deliveries=1, deliveries_prior=99,
+                             aero_backlog_m=1, aero_backlog_prior_m=99, diluted_shares_m=1)),
          # </GD plant>
          # <BAX plant>
          # </BAX plant>
@@ -2315,6 +2320,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <PRU guide plant>
                # </PRU guide plant>
                # <GD guide plant>
+               "GD": dict(rev_guide_usd_b=[0.1, 0.2], eps_guide=[0.01, 0.02], eps_words="PLANTED", rev_words="PLANTED", note="PLANTED"),
                # </GD guide plant>
                # <BAX guide plant>
                # </BAX guide plant>
@@ -10971,6 +10977,24 @@ try:
     # <PRU firewall block>
     # </PRU firewall block>
     # <GD firewall block>
+    if TICKER == "GD":     # absurd full-year actuals on the planted print, a later vintage whose every text and figure the models quote is planted (a
+                           # window start too), later guides and growth words by group for every guided year, a later dividend, event and split
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        vt = dict(prev_fy_op_margin=-50.0, prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED", prev_fy_sales_growth=-60.0,
+                  prev_fy_backlog_pct=-60.0, prev_fy_op_growth=-60.0, tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED")
+        last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "eps_reported": -9.99, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                             "normalization_note": "PLANTED", "op_margin": -50.0, "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "sales_growth": -60.0,
+                             "backlog_pct": -60.0, "op_growth": -60.0, "tax_rate": 0.99, "tax_note": "PLANTED", "groups": [["PLANTED", 1, -99]],
+                             "groups_basis": "PLANTED"}
+        v.update(vt, company="PLANTED", exchange="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED", fy_label="FY99", litigation="PLANTED",
+                 pe_window_start="2099-01-01", prev_fy_op_margin_note="PLANTED", cash_b=99.0, cash_label="PLANTED", cash_words="PLANTED", ocf_b=99.0,
+                 cash_return_text="PLANTED", revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
+        for y in range(int(cutoff[:4]) - 1, int(cutoff[:4]) + 3):
+            f["group_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": {"Aerospace": "PLANTED"}, "quotes": {}})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
+        f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
+        f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"]})
     # </GD firewall block>
     # <BAX firewall block>
     # </BAX firewall block>

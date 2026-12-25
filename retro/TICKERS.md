@@ -6640,7 +6640,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   PRU (in progress)
 <!-- PRU notes end -->
 <!-- GD notes start -->
-  GD (in progress)
+  GD (General Dynamics Corporation, NYSE: GD, CIK 40533), the hundred-and-ninety-seventh ticker, sits in `staging/retrospective/GD` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on
+  the BA and LMT machinery (`build_gd.py`, `gd_engine.py.tmpl`, `retro/generators/gd/`). Calendar year. Prices as traded; per-share figures printed before the 2-for-1 split of 2006-03-27 are halved; 160
+  quarterly highs and lows of 1996-2008 match. EPS is diluted from continuing operations, each year from the latest 10-K; 1999-2001 stand at the company's figures before tax benefits ($1.77, $2.015, $2.255).
+  Current EPS is the midpoint of the latest filed range (2008: $5.55-5.65, then $6.00-6.05; 2009: $6.70-6.75, $6.00-6.10 from the production-cut 8-K of 2009-03-05, then $6.05-6.15 and $6.15-6.20). BASE takes
+  the latest quarter's sales growth, except on the three dates with a 2007 revenue level; growth guided by group is display only. Signals: total backlog (on the definition of the Q4 2006 release), net sales,
+  operating earnings, EPS, operating margin; rule T over 1997-2006. CYCLICAL on the 10-K's word for defense spending; no theme in scope; the A-12 litigation is text; nine later names join the anachronism list.
+  CHEAP on all 105 dates, BUY on 104: last year's EPS as the anchor moves 11 classes, every signal at BEAR 29, all before mid-September 2008. Outcomes, SERIES.md and FINDINGS.md are hindsight. Any GD profile
+  or report in the repository is a 2026 analysis, never an input (retro/README.md, "GD").
 <!-- GD notes end -->
 <!-- BAX notes start -->
   BAX (in progress)

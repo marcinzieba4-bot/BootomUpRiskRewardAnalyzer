@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GD",
+ "company": "General Dynamics Corporation",
+ "as_of": "2009-02-27",
+ "price_date": "2009-02-27",
+ "price": 43.82,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); defense and business-aviation signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'U.S. defense spending historically has been cyclical' (FY2008 10-K, Item 1A): the 10-K's own word for its main market, so CYCLICAL (the BA, CB, NEM and HON precedent); 'In each of the past three years, over two-thirds of our sales were to the U.S. government.' (Item 1A); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, not to defense systems, ships or business jets, so no disruption theme in scope is live",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'U.S. defense spending historically has been cyclical' (FY2008 10-K, Item 1A): the 10-K's own word for its main market, so CYCLICAL (the BA, CB, NEM and HON precedent); 'In each of the past three years, over two-thirds of our sales were to the U.S. government.' (Item 1A); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, not to defense systems, ships or business jets, so no disruption theme in scope is live. cyclical (obsolescence risk 2/5); price cheap; Ratio B -0.36x; -50% to EPP floor; model-vs-market gap +1.63; conservative 2yr +149%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.36,
+  "ratio_b_fmt": "-0.36x",
+  "epp": 87.42,
+  "epp_gap_pct": -49.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.5,
+  "sca": 0.15,
+  "adj_composite": 2.85,
+  "market_composite": 1.22,
+  "adj_gap": 1.63,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 149.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.35,
+    "pe": 13.1,
+    "price": 83,
+    "desc": "EPS -2.8%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.37,
+    "pe": 15.9,
+    "price": 117,
+    "desc": "EPS +4.7%/yr (Q4 net sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 8.89,
+    "pe": 17.3,
+    "price": 154,
+    "desc": "EPS +15.0%/yr (FY99-FY08 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.03,
+    "pe": 18.4,
+    "price": 185,
+    "desc": "EPS +22.1%/yr (best 2-yr run FY99-FY08); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.36,
+   "epp_gap_pct": -49.9,
+   "adj_gap": 1.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 149.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.41,
+   "epp_gap_pct": -49.9,
+   "adj_gap": 1.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 149.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": -0.26,
+   "epp_gap_pct": -49.9,
+   "adj_gap": 1.85,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 149.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.37,
+   "epp_gap_pct": -49.9,
+   "adj_gap": 1.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 149.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.35,
+   "epp_gap_pct": -49.9,
+   "adj_gap": 1.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 149.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.36,
+   "epp_gap_pct": -49.9,
+   "adj_gap": 1.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 149.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.36,
+   "epp_gap_pct": -59.3,
+   "adj_gap": 1.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 149.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.36,
+   "epp_gap_pct": -49.9,
+   "adj_gap": 1.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 149.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "GD (retrospective, 2009-02-27) ◉ BUY — Ratio B -0.36x (-89.4% downside to Bear $83 / +251.4% upside to Bull $154) | Adj composite 2.85 vs market 1.22: gap +1.63 [UNDERVALUED] | -50% above the EPP floor $87 (13x FY09E $6.72) | Conservative 2-yr case: +149.2% total (+74.6%/yr) | At 6.5x FY09E the 15% hurdle price $58 sits at or below the BASE case; backlog +58.3% in Q4 2008, forward revenues +4.5% (no FY09 revenue guide in numbers, Q4 2008 growth); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, not to defense systems, ships or business jets, so no theme in scope has dated evidence.",
+ "sources": [
+  {
+   "id": "GD28",
+   "published": "2009-02-20",
+   "filed": "accepted 2009-02-20 06:38 ET, before the open",
+   "title": "General Dynamics Corporation, FY2008 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312509033556/0001193125-09-033556.txt",
+   "supports": "the FY2008 history vintage: 2004-2008; sales growth by group expected for 2009 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD4",
+   "published": "2002-03-29",
+   "filed": "2002-03-29 (EDGAR gives the filing date only)",
+   "title": "General Dynamics Corporation, FY2001 Form 10-K405 (exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000095013302001284/0000950133-02-001284.txt",
+   "supports": "1997 revenue, diluted EPS and shares; 1999, 2000 and 2001 diluted EPS before favorable tax benefits; rule T's 1998 changes"
+  },
+  {
+   "id": "GD6",
+   "published": "2004-03-05",
+   "filed": "accepted 2004-03-05 09:40 ET, during the session",
+   "title": "General Dynamics Corporation, FY2003 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000095013304000738/0000950133-04-000738.txt",
+   "supports": "1999 revenue and shares, and diluted EPS as reported; rule T's 2000 changes"
+  },
+  {
+   "id": "GD7",
+   "published": "2005-03-04",
+   "filed": "accepted 2005-03-04 10:30 ET, during the session",
+   "title": "General Dynamics Corporation, FY2004 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312505042255/0001193125-05-042255.txt",
+   "supports": "2000 revenue and shares, and diluted EPS as reported; rule T's 2001 changes"
+  },
+  {
+   "id": "GD8",
+   "published": "2006-03-03",
+   "filed": "accepted 2006-03-03 09:46 ET, during the session",
+   "title": "General Dynamics Corporation, FY2005 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312506044567/0001193125-06-044567.txt",
+   "supports": "2001 revenue and shares, and diluted EPS as reported; rule T's 2002 changes"
+  },
+  {
+   "id": "GD13",
+   "published": "2007-02-23",
+   "filed": "accepted 2007-02-23 09:41 ET, during the session",
+   "title": "General Dynamics Corporation, FY2006 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312507037776/0001193125-07-037776.txt",
+   "supports": "the FY2006 history vintage: 2002-2006; rule T's 2003-2006 changes; the $0.23 quarterly dividend; the business and demand sentences"
+  },
+  {
+   "id": "GD20",
+   "published": "2008-02-22",
+   "filed": "accepted 2008-02-22 08:38 ET, before the open",
+   "title": "General Dynamics Corporation, FY2007 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312508035841/0001193125-08-035841.txt",
+   "supports": "the FY2007 history vintage: 2003-2007; sales growth by group expected for 2008 (display only); the business and demand sentences"
+  },
+  {
+   "id": "GD27",
+   "published": "2009-01-28",
+   "filed": "accepted 2009-01-28 10:12 ET, during the session",
+   "title": "General Dynamics Corporation, Q4 and full-year 2008 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312509012680/0001193125-09-012680.txt",
+   "supports": "the Q4 2008 print, the 2008 figures and the 2009 EPS guide"
+  },
+  {
+   "id": "GD22",
+   "published": "2008-05-07",
+   "filed": "accepted 2008-05-06 16:59 ET, after the close: dated the next trading day",
+   "title": "General Dynamics Corporation, Q1 2008 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312508104222/0001193125-08-104222.txt",
+   "supports": "the $0.35 quarterly dividend; sales growth by group (display only)"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-02-27",
+   "title": "Yahoo Finance daily prices, GD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/GD/history",
+   "supports": "close $43.82 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
