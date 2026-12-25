@@ -6306,6 +6306,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   which falls as debt losses and integration costs are booked. Omnicare (2015-08-18) and Target's pharmacies (2015-12-16) stay in growth: 34 of the 41 CHEAP dates rest on them. The builder puts ECOMMERCE on the watch list from
   2015-01-02 in the 10-Ks' own words (text only). 163 RICH, 41 CHEAP, 4 FAIR; all 52 dates of 2017 read BUY. From the FY2016 10-K the ten years start after the 2007 merger, so the share term turns to a buyback. The agreement to buy
   Aetna (2017-12-03) adds nothing. Next range: the 8-K of 2018-01-04, the Q4 FY17 release (2018-02-08) and the FY2017 10-K (after the close of 2018-02-14); test fiscal 2017 for a Tax Act benefit.
+  2018-2021 (209 dates from 2018-01-05, none refused; `gen_cvs_2018.py` only appends): fiscal 2018 is a loss ($0.57 a share after $6.1 billion of goodwill impairments) and leaves the EPS history; 2017 stays at $6.45 with its $1.5
+  billion tax benefit. GAAP ranges carry the impairments: the 28 dates on 2018's $1.40-1.50 are RICH (22 change without the impairment). Aetna (closed 2018-11-28) stays in growth and moves no class. From the Q4 FY18 release there are
+  total revenues and no gross profit: it is worked out as revenues less cost of products sold and benefit costs. First revenue guides: 2018 in percent, 2019 in dollars; "at least" for 2021 is words. The recast of 2019-08-08 moves display
+  lines only. 172 CHEAP, 37 RICH; a five-year window moves 57. Next range: Q4 FY21 release and FY2021 10-K (February 2022), test 2021's impairments; the 2022 ranges of 2021-12-09 are in the sheet.
   SERIES.md and FINDINGS.md are hindsight only.
 <!-- CVS notes end -->
 <!-- USB notes start -->
