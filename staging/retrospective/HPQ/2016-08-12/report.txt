@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  HPQ  ·  HP Inc.  ·  $14.28  ·  RETROSPECTIVE as of 2016-08-12
+  Signal: ◎ ACCUMULATE   Ratio B: 0.77x   Adj gap: +0.50  [UNDERVALUED]
+  Point-in-time: 17 sources, latest published 2016-08-12; latest print Q2 FY16 (May 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenue, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2016E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Personal Systems              $ 27.45  $27.45  $24.14    +0.00    -3.31
+    -8.3% revenue in FY15
+  Printing                      $ 18.49  $18.49  $16.26    +0.00    -2.23
+    -8.5% revenue in FY15
+  Corporate Investments         $  0.02  $ 0.02  $ 0.02    +0.00    +0.00
+    -93.2% revenue in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 45.96  $45.96  $40.42    +0.00    -5.54
+  FY2016E = FY15 $51.463B × (1 − 10.7%: Q2 FY16 revenue growth (no Q3 FY16 guide), applied to the year (no FY16 revenue guide)); split pro rata to FY15 net revenue by segment before inter-segment eliminations (8-K of 2016-04-27)
+  Q2 FY16 (May 25): revenue $11.588B -10.7% YoY (-5.4% QoQ); inventories n/r; R&D + SG&A -15.0%;
+  gross margin 19.42% (-32.6bp); operating margin 7.26% (-42.5bp); EPS $0.38 vs $0.40
+  Revenue: net revenue $11,588M vs $12,977M a year earlier, $12,246M the quarter before; 'announced second quarter net revenue of $11.6 billion, down 11% (down 5% in constant currency) from the prior-year period.'; inventory $3,547M (2016-04-30); no release prints the year-ago balance without the distributed enterprise businesses, so its growth is not reported (n/r) and the signal scores BASE; GAAP diluted EPS from continuing operations $0.38 vs $0.40; diluted shares 1,731M; since that release: 'Gains from sale of Marketing Optimization assets, announced on June 21th, of approximately $245 million in Q316 and $40 million in Q416, to be re-invested into the Printing business' (8-K accepted 2016-06-21)
+  Q3 FY16: no revenue guide in numbers, so the latest quarter's revenue growth stands in (the UNP rule); FY16 (8-K of 2016-06-21): 'For the full year fiscal 2016, HP reaffirms non-GAAP diluted net EPS from continuing operations to be in the range of $1.59 to $1.65 and GAAP diluted net EPS from continuing operations to be in the range of $1.52 to $1.58.'
+
+  FY2016E EPS check:  $45.960B × 6.9% pre-tax × (1−-5.3%) ÷ 1.731B  =  $1.92  (FY2016E: GAAP EPS guide $1.52-$1.58, the midpoint (8-K of 2016-06-21))
+  FY2018E BEAR check: $45.960B × 6.9% ÷ 1.562B  =  $2.13  (scenario $0.18)
+  FY2018E BULL check: $40.420B × 7.3% ÷ 1.562B  =  $1.98  (scenario $1.52)
+  Every 1pp of pre-tax margin ≈ $0.280 EPS ≈ $4.44/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-7.0%    ≥10.0%    ≥29.0%    -10.7%  ⚠ BEAR  █░░░
+  Gross margin change                 -450.0bp  ≥-230.0bp  ≥-20.0bp   ≥90.0bp   -32.6bp  ◦ BASE  ██░░
+  Opex growth less revenue             +20.0pp    ≤8.0pp   ≤-4.0pp  ≤-10.0pp    -4.3pp  ▲ BULL  ███░
+  Inventory growth less revenue        +22.0pp    ≤7.0pp   ≤-7.0pp  ≤-24.0pp       n/r  ◦ BASE  ██░░
+  Operating margin change             -320.0bp  ≥-130.0bp   ≥60.0bp  ≥580.0bp   -42.5bp  ◦ BASE  ██░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   1.80 / 4.00  (back-solved from $14.28 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.30  →  Gap +0.50  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 net revenue -9.2%, gross margin 19.3%; Q2 gross margin 19.42% (-33bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.2x FY16E vs a 15.9x 10-yr median (8th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q2 FY16 revenue growth (no Q3 FY16 guide) -10.7% vs a -3.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and cash equivalents $4.636B, debt $6.772B (Q2 FY16), FY15 free cash flow $2.887B (net cash provided by operating activities $6,490M less investment in property, plant and equipment $3,603M, the distributed businesses included), dividend $0.496 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        -10.7%    -25.0%  -14.3%  Businesses and consumers cut spending…
+  Gross margin change                  -32.6bp  -450.0bp  -417.4bp  Price cuts, product mix and lower sup…
+  Opex growth less revenue              -4.3pp   +20.0pp  +24.3pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue            n/r   +22.0pp     n/r  Inventory builds ahead of demand: wri…
+  Operating margin change              -42.5bp  -320.0bp  -277.5bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers perso…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$8.53  (model)  /  $1.87 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: revenue went from -11.6% (Q1 FY16) to -10.7% YoY (Q2 FY16), -5.4% on the quarter before;
+  the bear case needs a downturn in gross margin (-32.6bp now)
+  and inventories (growth n/r) giving way. Weaker PC and printing demand shows up in the next quarter's revenue and in
+  inventory first; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.55  (FY2016E: GAAP EPS guide $1.52-$1.58, the midpoint (8-K of 2016-06-21))
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2006 14.3x, 2007 14.4x, 2008 9.3x, 2009 8.1x, 2010 10.3x, 2011 17.9x, 2012 9.3x, 2013 11.9x, 2014 17.8x, 2015 7.4x, 2016 5.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $15.50/share
+  Current $14.28 vs Updated EPP $15.50:  -8%  ✓ BELOW panic floor — deep-value zone
+  Bear $1.87 vs Updated EPP $15.50:  -88%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -7.0       +3.7   BASE floor (vs -10.7% YoY now)
+  Gross margin change                         -230.0     -197.4   BASE floor (vs -32.6bp YoY now)
+  Opex growth less revenue                       8.0      +12.3   BASE floor (vs -4.3pp now)
+  Inventory growth less revenue                  7.0        n/r   BASE floor (vs n/r now)
+  Operating margin change                     -130.0      -87.5   BASE floor (vs -42.5bp YoY now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $1.55 × (1+0.0%)² = $1.55
+  At 15x P/E (conservative):  $23.25/share
+  + Cumul. dividends (2yr):  +$1.02/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $23.25  (▲8.97 from $14.28)
+  Conservative total return:  +70% over 2yr  = +35%/yr
+
+  At 9.2x the multiple is already near its 15x median, so the conservative
+  case is a growth question: breakeven at 15x needs FY2018E EPS of $0.88,
+  i.e. -24.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $8.91  –  $29.77  (at 26th pct of range)
+  Annual dividend:      $0.50/share  (yield 3.5%)
+  Realized vol:         76% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.01
+  1-sigma range (1yr):  $3.40  –  $25.16  ($14.28 ± 76%)
+  2-sigma range (1yr):  $-7.48  –  $36.04
+  ────────────────────────────────────────────────────────────
+  Bear $1.87 requires:  ~1.1σ price move  (within normal vol range)
+  A maker of computers and printers whose sales follow IT and consumer spending: the stock is +58% off its February
+  low (52 weeks) while revenue went from -11.6% (Q1 FY16) to -10.7% YoY (Q2 FY16), -5.4% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.18   10.4x  $   1.87    20.2%     29.4%    -9.2pp  EPS -66.4%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE        1.38   15.9x  $  21.94    59.6%     52.7%    +6.9pp  EPS -5.7%/yr (Q2 FY16 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        1.52   20.0x  $  30.40    17.1%     15.1%    +2.0pp  EPS -0.8%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.63   28.4x  $  74.69     3.2%      2.9%    +0.4pp  EPS +30.4%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $21.04  /  Market EV: $18.82  /  Current: $14.28
+  Conservative EV (2yr, ④): $23.25 + $1.02 divs = $24.27 total value
+  Downside (→ Bear $1.87): 86.9%   Upside (→ Bull $30.40): 112.9%   Ratio B 0.77x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $14.28 the market needs $18.89 in two years —
+  at or below the BASE case. That is a market composite of 1.80 against a model
+  read of 2.30: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.77x      -8%    +0.50  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.41x      -8%    +0.74  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.30x      -8%    +0.15  FAIRLY VALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.72x      -8%    +0.53  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.82x      -8%    +0.46  MODESTLY UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.77x      -8%    +0.80  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.77x     -29%    +0.50  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.77x      -8%    +0.59  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY16 print (August) — revenue against the Q2 FY16 revenue growth (no Q3 FY16 guide): -10.7% YoY
+  (2) Gross margin — -32.6bp in Q2 FY16: discounts, product mix and volume, what must hold if revenue does not
+  (3) Q3 FY16 revenue: no guide in numbers; FY2016E: GAAP EPS guide $1.52-$1.58, the midpoint (8-K of 2016-06-21)
+  (4) Inventory — $3.547B in Q2 FY16, its growth not reported on the same basis: price cuts and write-downs follow if orders slow
+  (5) Capital structure at 9x — dividend $0.124 a quarter (8-K of 2015-11-12); 'HP’s dividend payment of $0.124 per share in the second quarter resulted in cash usage of $0.2 billion. HP also utilized $0.3 billion of cash during the quarter to repurchase approximately 28.7 million shares of common stock in the open market.' (Q2 FY16 release)
+  ◎ ACCUMULATE  |  EPP floor $15.50  |  ADD below ~$18.65  |  TRIM above $30.40
+════════════════════════════════════════════════════════════════════════
+

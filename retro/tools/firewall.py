@@ -10268,6 +10268,14 @@ try:
         for k_ in ("events", "splits", "dividends", "listings"):
             f[k_].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "ratio": 7.0, "quarterly": 9.99,
                           "exchange": "PLANTED", "note": "PLANTED"})
+        # (HPQ 2014-2017) a later distribution, separation text and name, and a later print without a year-ago inventory
+        f["distributions"].append({"published": later, "effective": later, "source": last["source"], "yahoo_factor": [999.0, 100.0], "text": "PLANTED", "note": "PLANTED"})
+        f["separation_updates"].append({"published": later, "source": last["source"], "stage": "completed", "text": "PLANTED", "business_line": "PLANTED"})
+        f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED", "text": "PLANTED"})
+        nr_ = copy.deepcopy(last)
+        nr_.update(inventory_pct=None, inventory_gap_pp=None, prev_basis_note="PLANTED", basis="continuing operations")
+        nr_["raw"].update(inventory_prior_m=None)
+        f["prints"].append(nr_)
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "pe_window_start")})
         v.update(kind="CYCLICAL", offshore={"rivals": "PLANTED", "own": "PLANTED", "named": True},
                  cloud={"doc": "PLANTED", "risk": "PLANTED", "offering": "PLANTED"}, eps_excluded={"2096": "PLANTED"}, prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0,

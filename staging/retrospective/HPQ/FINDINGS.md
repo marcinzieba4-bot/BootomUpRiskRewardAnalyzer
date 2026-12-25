@@ -81,3 +81,52 @@ What the tables suggest (to test on other tickers and periods, never rules for t
 - **Landings are BEAR on 121 dates and BASE on 88,** never BULL or XBULL: the +80.8%/yr and +18.9-24.8%/yr rates measured from FY2003-FY2005 were never approached.
 
 The sample is one company over 48 months with overlapping windows: a decline and a recovery, so about two independent observations, not 209.
+
+## HPQ 2014-2017 (HINDSIGHT — hypotheses, never inputs)
+
+Computed on 2026-12-25 from `outcome.json`, after all 208 models were built, validated (point-in-time run, controls, leak, forward-reference and self-text scans) and firewalled at 44 cutoffs, and after the
+README part was committed. Every three-year window has closed. Tables: `python3 retro/generators/hpq/findings_tables_1417.py`. Excess is against SPY, in points. Yahoo books the separation of November 2015 as a
+factor, so a return that crosses it (every date of 2014 and 2015 up to it) reads as if the Hewlett Packard Enterprise shares had been turned into HPQ on the day. A `call_check` hit for RICH means the date missed
+the hurdle and lagged SPY.
+
+| dates | n | median 1y excess | median 2y excess | median 2y total return | 2y beat SPY | cleared 2y hurdle | median to avg price m12-m24 | median 3y total return | median 3y excess | call_check hit | landings |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| all | 208 | +8.6 | +3.2 | +23.9 | 107 | 90 | +17.0 | +38.4 | -0.6 | 92 | BEAR 32, BASE 119, BULL 57 |
+| CHEAP | 117 | +19.8 | +31.8 | +55.2 | 71 | 69 | +46.3 | +40.7 | -0.1 | 71 | BEAR 30, BASE 66, BULL 21 |
+| FAIR | 52 | +4.0 | -20.4 | -1.4 | 4 | 4 | -1.8 | +9.5 | -28.7 | 14 | BEAR 2, BASE 46, BULL 4 |
+| RICH | 39 | -13.5 | +11.9 | +29.4 | 32 | 17 | +1.7 | +66.5 | +29.2 | 7 | BASE 7, BULL 32 |
+| tier BUY | 77 | +21.1 | +36.5 | +60.4 | 51 | 51 | +53.7 | +57.8 | +9.7 | 51 | BEAR 21, BASE 35, BULL 21 |
+| tier ACCUMULATE | 64 | +13.3 | -6.7 | +17.6 | 22 | 20 | +24.2 | +16.1 | -20.5 | 31 | BEAR 9, BASE 53, BULL 2 |
+| tier WATCHLIST | 44 | -9.5 | -18.8 | -2.0 | 18 | 14 | -6.1 | +32.3 | -0.8 | 3 | BEAR 2, BASE 24, BULL 18 |
+| tier AVOID | 23 | -18.4 | +7.2 | +26.9 | 16 | 5 | -2.6 | +54.0 | +20.0 | 7 | BASE 7, BULL 16 |
+| 2014 | 51 | -17.0 | -23.2 | -10.5 | 0 | 0 | -20.4 | +27.7 | -5.5 | 10 | BEAR 26, BASE 25 |
+| 2015 | 53 | -7.3 | +15.9 | +35.4 | 45 | 30 | +14.7 | +75.0 | +37.1 | 9 | BEAR 6, BASE 5, BULL 42 |
+| 2016 | 52 | +25.2 | +45.8 | +80.2 | 52 | 52 | +59.4 | +64.7 | +19.9 | 52 | BASE 37, BULL 15 |
+| 2017 | 52 | +10.8 | -12.4 | +11.7 | 10 | 8 | +18.1 | +6.7 | -29.9 | 21 | BASE 52 |
+| before the separation, CHEAP | 32 | -11.3 | -26.2 | -12.7 | 0 | 0 | -13.9 | +27.7 | -6.0 | 0 | BEAR 30, BASE 2 |
+| before the separation, FAIR | 24 | -17.8 | -21.0 | -6.8 | 4 | 4 | -20.9 | +28.1 | -4.7 | 3 | BEAR 2, BASE 18, BULL 4 |
+| before the separation, RICH | 39 | -13.5 | +11.9 | +29.4 | 32 | 17 | +1.7 | +66.5 | +29.2 | 7 | BASE 7, BULL 32 |
+| after it, CHEAP (RICH if read as a split) | 85 | +22.9 | +39.5 | +74.4 | 71 | 69 | +53.8 | +51.2 | +6.0 | 71 | BASE 64, BULL 21 |
+| after it, FAIR (RICH if read as a split) | 28 | +8.2 | -18.7 | +5.5 | 0 | 0 | +13.9 | +1.6 | -37.4 | 11 | BASE 28 |
+| after it, to the recast (2015-11-06 to 2016-04-22) | 25 | +30.2 | +55.7 | +90.1 | 25 | 25 | +65.5 | +92.8 | +58.0 | 25 | BASE 4, BULL 21 |
+| after the recast | 88 | +17.8 | +9.9 | +33.1 | 46 | 44 | +32.6 | +25.2 | -13.7 | 57 | BASE 88 |
+| price under the floor | 53 | +24.0 | +49.0 | +82.3 | 53 | 53 | +58.8 | +74.0 | +29.3 | 53 | BASE 33, BULL 20 |
+| price above the floor | 155 | +3.3 | -13.9 | +5.0 | 54 | 37 | +0.7 | +29.6 | -5.5 | 39 | BEAR 32, BASE 86, BULL 37 |
+
+2y total return, lowest and highest: 2014-02-14 -26.2% 2016-01-29 +156.0%
+
+What the tables suggest (to test on other tickers and periods, never rules for this archive):
+
+- **The classes ranked the dates only after the separation.** Before it the order was upside down: the 32 CHEAP dates of 2014 and early 2015 all lagged SPY over two years (median -26pp), while 32 of the 39 RICH dates beat it
+  (median +12pp). After it, 71 of 85 CHEAP dates beat SPY (median +40pp) and none of the 28 FAIR ones did.
+- **The good result rests on the encoding that decides the class.** Each CHEAP date after November 2015 compares a price without the enterprise businesses with multiples that hold them. Read as a split, all 113 are RICH, and that
+  reading would have missed the best entries of the range. The encoding was right here for a reason it does not measure, so this is no evidence for it.
+- **The 25 dates between the separation and the recast were the best:** $9-14 a share, 6-8x the guide, a median +90% over two years, every one ahead of SPY and over the hurdle. All of them turn RICH under the split reading.
+- **A price under the panic floor marked the safest entries of the range:** all 53 such dates beat SPY and cleared the hurdle (median +82%); 54 of the 155 above it beat SPY. In 2010-2013 the same line failed in 2011.
+- **The RICH dates of 2015 were wrong for the holder of both companies.** The guide had fallen from $3.33 to $1.90 on separation and restructuring charges, which GAAP keeps, and on currency, and that made the multiple high.
+  On the company's non-GAAP figures 33 of the range's 39 RICH dates would have been CHEAP.
+- **The one-year view was the reverse for 2014 and 2015:** the median date lagged SPY by 17 and 7 points in the first year, before the recovery of 2016 and 2017.
+- **2017 faded.** Ten of 52 dates beat SPY over two years, the last on 2017-07-07, at 11-13x against a 15x median.
+- **Landings** are BASE on 119 dates, BULL on 57 and BEAR on 32, the first BULL landings of the series, at growth rates of 1-14%/yr instead of the 19-34%/yr of the earlier ranges.
+
+The sample is one company over 48 months with overlapping windows and one corporate split: about two or three independent observations, not 208.

@@ -9962,6 +9962,11 @@
     "note": "a Hewlett-Packard product; earliest EDGAR full-text hit under CIK 47217 (an 8-K, approximate); in no other ticker's fact sheet, builder or engine template (2026-12-25)"
    },
    {
+    "term": "HP Apollo",
+    "first_seen": "2014-12-18",
+    "note": "a Hewlett-Packard product; first in the FY2014 10-K among the filings read under CIK 47217 (accepted 2014-12-17 after the close); in no other ticker's fact sheet, builder or engine template (2026-12-25)"
+   },
+   {
     "term": "Wörwag",
     "first_seen": "2021-02-18",
     "note": "an acquired automotive and industrial coatings company; first in the PPG filings of 2018-2021 read in the FY2020 10-K 0000079879-21-000008, accepted 2021-02-18 13:00 ET (PPG 2018-2021); no model of any other ticker found with it"
