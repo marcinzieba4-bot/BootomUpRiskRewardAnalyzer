@@ -121746,7 +121746,9 @@ Controls and checks (before any outcome):
 - **Price series:** Yahoo's quarterly highs and lows match the 10-Ks' tables of 2013 and 2014, and its closes those of 2015 and 2016, which print closing prices (0.00% each).
 - **By eye:** models of each vintage were read for sentences about later filings; none was found.
 - **Shared files:** `firewall.py` gains APA's plants for the later themes' words.
-- **Firewall:** FIREWALL_RESULT
+- **Firewall** (run after the build and this section were committed and pushed, before any outcome): it passes at all 31 cutoffs (2014-01-06, the date of every source of the range, the live dates of
+  ECOMMERCE, STREAMING and ENERGY_TRANSITION and 2018-01-01: 314 to 522 dates each), 0 files changed and no planted text. One ran in the checkout, the other 30 one at a time in each of four copies of it.
+  The controls above are the positive side: 51 altered facts reach the first date on or after their release.
 
 Seen in the build (method behaviour, not tuned): **RICH on 184 dates, FAIR on 15, CHEAP on 9;** tiers AVOID 149, WATCHLIST 30, BUY 16, ACCUMULATE 13. By year, RICH/CHEAP/FAIR:
 51/0/0, 48/3/2, 46/6/0, 39/0/13. All eight robustness variants agree on 137 dates.
