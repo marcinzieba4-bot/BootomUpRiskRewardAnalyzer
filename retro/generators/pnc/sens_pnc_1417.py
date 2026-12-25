@@ -148,7 +148,7 @@ def y2013(f, since, value):
     f["history_vintages"].insert(i + 1, v)
 
 
-variants["2013 at $7.36 from the Q1 2014 release (whose five quarters add up to it) instead of the Q4 2014 release"] = (
+variants["2013 at $7.36 from the Q1 2014 release (whose four quarters of 2013 add up to it) instead of the Q4 2014 release"] = (
     vf(lambda f: y2013(f, "2014-04-16", 7.36)), engine0, True)
 variants["2013 kept at $7.39 to the end"] = (vf(lambda f: y2013(f, None, 7.39)), engine0, True)
 V0 = {"Q1 2014": (62, 0), "Q2 2014": (54, 83), "Q3 2014": (57, 85), "Q4 2014": (36, 0), "Q1 2015": (0, 62), "Q2 2015": (79, 54), "Q3 2015": (43, 57),

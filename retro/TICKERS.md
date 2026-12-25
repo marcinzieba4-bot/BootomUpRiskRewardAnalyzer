@@ -6466,6 +6466,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   income for 2008 ($3.66), 2009 ($3.45) and 2010 ($6.07), kept through that reclassification; 2011 ($5.64) and 2012 ($5.30) GAAP, because the releases stop printing one. The UNP
   trucking reading would move 67 classes. The 8-K of 2010-01-15 is a vintage; Q2 2010 and Q1 2012 are `restated` by their 10-Qs. Revenue guides in words only. Dividend $0.35, $0.40, $0.44. CLOUD:
   the word is in no 10-K. CHEAP 108, RICH 84, FAIR 17; the first 15 CHEAP dates rest on National City's growth.
+  **2014-2017** (208 dates, 2014-01-10 to 2017-12-29, `gen_pnc_1417.py`): 2013-2016 GAAP ($7.39, $7.30, $7.39, $7.30), no release prints an adjusted EPS; 2013 is $7.36 from the Q4 2014 release (tax
+  credit accounting). The company's 2006-2010 figures stay: the UNP trucking reading would move 63 classes (dearer), for 2006-2007 alone 79 (cheaper). Revenue guides in words only. Dividend $0.48, $0.51
+  (2015-04-02), $0.55, $0.75 (2017-07-13). ECOMMERCE, STREAMING and ENERGY_TRANSITION read on the 10-K in force, out of scope. Slides from July 2016 are pictures, read by eye. RICH 135, FAIR 73, CHEAP 0.
+  The next range starts on 2018-01-01: test FY2017 for the Tax Act benefit; read EV and CRYPTO.
 <!-- PNC notes end -->
 <!-- EBAY notes start -->
   EBAY (eBay Inc., Nasdaq: EBAY, CIK 1065088), the hundred-and-ninety-first ticker, sits in `staging/retrospective/EBAY` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
