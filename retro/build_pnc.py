@@ -32,7 +32,12 @@ without the named items, printed on that basis before and after Global Investmen
 supplement restates the print from its date ('restated'). In 2014-2017 every year is GAAP: no release prints an EPS without named items (the
 company's figures for 2006-2010 stay); the Q4 2014 release restates 2013 for the 2014 change in the accounting for low income housing tax credits
 ('restates'); ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on the 10-K in force ('theme_text'). The builder refuses any newly live theme,
-and any event, guide, listing, company name, split or distribution, until its reading or encoding is decided.
+and any event, listing, company name, split or distribution, until its reading or encoding is decided.
+In 2018-2021 the Q4 2017 release prints 2017 without tax legislation and significant items ($8.50; GAAP $10.36), so the company's figure stands (the
+same EPS rule); 2018-2020 are GAAP. The 8-K of 2020-08-04 that recasts the FY2019 10-K for the BlackRock stake (discontinued operations) is a vintage
+of its own: 2015-2019 on continuing operations, the years before and the company's figures as they were. Three decks guide the year's total revenue in
+numbers ('guides', 2020-04-15, 2020-07-15, 2021-07-14): with no next-quarter total, the full-year guide sets the forward growth (method r2's fallback)
+until the year is reported. EV and CRYPTO, live from 2020, are read on the 10-K in force ('theme_text').
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. PNC released before the open, so a print's date is its release day and the weekly date is the next
@@ -46,6 +51,7 @@ Usage
   python3 retro/build_pnc.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_pnc.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_pnc.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_pnc.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PNC/<AS_OF> [...]
 """
 import argparse
@@ -152,9 +158,11 @@ def build(as_of, facts, raw, spx, engine, out):
     chart = retro_tool.chart(SYMBOL)
     assert retro_tool.split_factor(chart, as_of) == 1.0, "a split after AS_OF needs an encoding ('splits')"
     px = raw
-    # no filing guides a year's EPS, revenue or margin in a form with a field, and none states a listing change, a change of company name or a
-    # distribution: the builder refuses any such fact, and any event, until its encoding is decided
-    for kind in ("guides", "listings", "company_names", "events", "distributions", "splits"):
+    # no filing guides a year's EPS or margin in a form with a field, and none states a listing change, a change of company name or a
+    # distribution: the builder refuses any such fact, and any event, until its encoding is decided; so for a guide of another kind than 'fy_revenue'
+    if [g for g in facts.get("guides", []) if g["published"] <= as_of and g["kind"] != "fy_revenue"]:
+        sys.exit(f"{as_of}: the PNC builder has an encoding for the year's total revenue guide only; decide one first")
+    for kind in ("listings", "company_names", "events", "distributions", "splits"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the PNC builder has no encoding for {kind}; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
@@ -223,14 +231,35 @@ def build(as_of, facts, raw, spx, engine, out):
     guide_text = (f"{next_q}: no guide of the quarter's revenue or margin, or of {fy_now} EPS, in numbers in any filing; the latest quarter's "
                   "revenue growth stands in (the UNP rule)")
     cat3 = (f"(3) A {next_q} revenue guide — none in numbers in any filing; net charge-offs and the provision against them are in each release")
+    # (PNC 2018-2021) the year's total revenue guided in numbers: no next-quarter total, so the full-year guide (method r2's fallback, the USB encoding)
+    # until that year is reported; after a guide has lapsed the texts say so instead of "in any filing"
+    guides = [g for g in facts.get("guides", []) if g["published"] <= as_of]
+    fgs = [g for g in guides if g["fy"] == cur_fy]
+    if fgs:
+        g = fgs[-1]
+        fwd = list(g["growth"])
+        fwd_label, fwd_short, fwd_period = f"{fy_now} revenue guide (no {next_q} total)", f"{fy_now} revenue guide", fy_now
+        guide_text = (f"{next_q}: no total revenue guide for the quarter; {g['note']} ('{g['quote']}', slides of {g['published']}); the full-year guide stands "
+                      f"in (method r2's fallback); no guide of {fy_now} EPS or of a pre-tax margin in numbers")
+        cat3 = (f"(3) {next_q} revenue against the {fwd_short} ({fwd[0]:+.0f}% to {fwd[1]:+.0f}% for the year); net charge-offs and the provision against them "
+                "are in each release")
+    elif guides:
+        guide_text = (f"{next_q}: no total revenue guide in numbers for the quarter or for {fy_now}, and none of its margin or of {fy_now} EPS; the latest "
+                      "quarter's revenue growth stands in (the UNP rule)")
+        cat3 = f"(3) A {next_q} total revenue guide — none in numbers; net charge-offs and the provision against them are in each release"
     # outlook words, one-sided bounds and a quarter's EPS guide: shown from their date until the period is reported, the latest statement on
     # a period replacing the one before; no input
     done = {p["quarter"] for p in public} | {f"FY {p['fy']}" for p in public if p["q"] == 4}
     words = [w for w in facts.get("outlook_words", []) if w["published"] <= as_of and w["period"] not in done]
     words = [w for w in words if w is [x for x in words if x["period"] == w["period"]][-1]]
+    words = [w for w in words if not (fgs and w["period"] == f"FY {cur_fy}" and w["published"] <= fgs[-1]["published"])]   # the guide replaces them
     guide_text += "".join(f"; {w['text']}" for w in words)
     fy_mid, fy_label = sum(fwd) / 2, f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide with a field)"
     fwd_comment = "no revenue guide with a field in any filing: the latest quarter's revenue growth (the UNP rule)"
+    if fgs:
+        fy_label, fwd_comment = f"the {fy_now} revenue guide of {fgs[-1]['published']}", "the full-year total revenue guide (no next-quarter total)"
+    elif guides:
+        fwd_comment = "no revenue guide with a field in force: the latest quarter's revenue growth (the UNP rule)"
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -296,6 +325,10 @@ def build(as_of, facts, raw, spx, engine, out):
         old_scope = "(OFFSHORE is scoped to IT services)"
         assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
         why = why.replace(old_scope, "(" + "; ".join(readings[k] for k in live if k in readings) + ")")
+    if "CRYPTO" in live and "CRYPTO" in readings:        # (PNC 2018-2021) the first live theme whose scope names banks (the BAC reading)
+        old_live = "no theme in taxonomy_eras.json is live for a bank holding company on these dates ("
+        assert why.count(old_live) == 1, as_of
+        why = why.replace(old_live, "of the themes live in taxonomy_eras.json only CRYPTO names banks, and the 10-K has no words on it (")
     unread = [k for k in live if k not in readings]
     if unread:
         sys.exit(f"{as_of}: the PNC builder has no reading of the live theme(s) {unread} on PNC's filings; decide one first")
@@ -311,7 +344,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + [w["source"] for w in words])
+           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + ([fgs[-1]["source"]] if fgs else [])
+           + [w["source"] for w in words])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, PNC and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/PNC/history",
