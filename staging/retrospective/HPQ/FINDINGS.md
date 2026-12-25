@@ -130,3 +130,51 @@ What the tables suggest (to test on other tickers and periods, never rules for t
 - **Landings** are BASE on 119 dates, BULL on 57 and BEAR on 32, the first BULL landings of the series, at growth rates of 1-14%/yr instead of the 19-34%/yr of the earlier ranges.
 
 The sample is one company over 48 months with overlapping windows and one corporate split: about two or three independent observations, not 208.
+
+## HPQ 2018-2021 (HINDSIGHT — hypotheses, never inputs)
+
+Computed on 2026-12-25 from `outcome.json`, after all 209 models were built, validated (point-in-time run, controls, leak, forward-reference and self-text scans) and firewalled at 36 cutoffs, and after the
+README part was committed. Every three-year window has closed. Tables: `python3 retro/generators/hpq/findings_tables_1821.py --split FILE`, where FILE is what `sens_hpq_2018.py SCRATCH 0` writes for the split
+reading. Excess is against SPY, in points. "Read as a split" re-classifies the same dates with the days before November 2015 priced without the enterprise businesses.
+
+| dates | n | median 1y excess | median 2y excess | median 2y total return | 2y beat SPY | cleared 2y hurdle | median to avg price m12-m24 | median 3y total return | median 3y excess | call_check hit | landings |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| all | 209 | +3.0 | +6.0 | +21.4 | 119 | 92 | +4.9 | +48.1 | +4.2 | 105 | BEAR 70, BASE 121, BULL 18 |
+| CHEAP | 181 | -2.6 | +0.6 | +17.1 | 91 | 76 | +0.9 | +47.4 | +3.5 | 95 | BEAR 70, BASE 96, BULL 15 |
+| FAIR | 28 | +27.4 | +29.4 | +39.3 | 28 | 16 | +69.3 | +49.2 | +16.8 | 10 | BASE 25, BULL 3 |
+| tier BUY | 147 | -9.5 | -3.2 | +8.1 | 66 | 48 | -3.3 | +44.6 | +0.2 | 67 | BEAR 70, BASE 73, BULL 4 |
+| tier ACCUMULATE | 59 | +19.5 | +32.7 | +53.1 | 50 | 44 | +45.2 | +49.9 | +19.6 | 35 | BASE 45, BULL 14 |
+| tier WATCHLIST | 3 | +25.2 | +10.6 | +18.1 | 3 | 0 | +17.5 | +16.2 | -16.7 | 3 | BASE 3 |
+| 2018 | 52 | -19.4 | -36.5 | -17.4 | 0 | 0 | -18.4 | +35.7 | -22.5 | 0 | BEAR 40, BASE 12 |
+| 2019 | 52 | -16.6 | +11.7 | +64.0 | 40 | 44 | +19.4 | +76.3 | +30.8 | 44 | BASE 52 |
+| 2020 | 53 | +29.7 | +45.3 | +81.9 | 53 | 48 | +81.2 | +66.5 | +27.0 | 35 | BASE 35, BULL 18 |
+| 2021 | 52 | +12.7 | +0.2 | +2.9 | 26 | 0 | -0.7 | +24.9 | -4.8 | 26 | BEAR 30, BASE 22 |
+| CHEAP before 2020-08-28 | 135 | -15.0 | +3.2 | +54.9 | 71 | 75 | +5.5 | +61.0 | +17.7 | 75 | BEAR 40, BASE 80, BULL 15 |
+| CHEAP from 2021-02-26 | 45 | +11.0 | -1.3 | +0.2 | 19 | 0 | -2.3 | +24.6 | -4.3 | 19 | BEAR 30, BASE 15 |
+| fiscal 2018's guide with its tax items (2018-02-23 to 11-23) | 40 | -19.6 | -37.8 | -18.4 | 0 | 0 | -20.1 | +35.5 | -27.1 | 0 | BEAR 40 |
+| the Xerox proposal in HP's filings (2019-12-13 to 2020-04-03) | 17 | +5.6 | +38.5 | +81.9 | 17 | 17 | +45.5 | +47.2 | +19.2 | 17 | BASE 13, BULL 4 |
+| no outlook for fiscal 2020 (2020-05-29 to 08-21) | 13 | +39.1 | +70.9 | +99.6 | 13 | 13 | +93.8 | +101.0 | +53.1 | 10 | BULL 13 |
+| read as a split: CHEAP | 22 | +23.3 | +4.8 | +8.3 | 18 | 1 | +2.2 | +34.7 | +2.4 | 18 | BEAR 21, BASE 1 |
+| read as a split: FAIR | 62 | -15.7 | -28.5 | -15.6 | 13 | 11 | -15.9 | +34.4 | -13.9 | 13 | BEAR 49, BASE 12, BULL 1 |
+| read as a split: RICH | 125 | +5.2 | +14.3 | +54.9 | 88 | 80 | +32.6 | +59.2 | +19.6 | 74 | BASE 108, BULL 17 |
+| price under the floor | 52 | -16.1 | -35.7 | -16.1 | 17 | 17 | -13.6 | +49.5 | -9.3 | 17 | BEAR 35, BASE 17 |
+| price above the floor | 157 | +9.7 | +11.2 | +28.3 | 102 | 75 | +9.6 | +47.4 | +7.0 | 88 | BEAR 35, BASE 104, BULL 18 |
+
+2y total return, lowest and highest: 2018-03-16 -33.1% 2020-03-20 +177.5%
+dates that beat SPY over two years: 2019-03-01 to 2021-10-15 119 | cleared the hurdle: 2019-03-01 2020-11-27 92
+
+What the tables suggest (to test on other tickers and periods, never rules for this archive):
+
+- **The class did not rank the dates.** 181 of 209 dates were CHEAP; half of them (91) beat SPY over two years, median +1 point. The 28 FAIR dates did better: all beat SPY (median +29 points). A label that is almost always
+  on says little, and here the separation keeps it on (README, "HPQ 2018-2021").
+- **The tax year is the clearest failure.** From February to November 2018 the guided GAAP EPS held one-off tax benefits, so the share looked like 8-9x earnings and stood at or near its floor. All 40 dates lagged SPY over two
+  years (median -38 points) and landed in BEAR. To test elsewhere: a guide lifted by one-off tax items marks a weaker CHEAP.
+- **The price under the panic floor failed for the same reason.** 17 of 52 such dates beat SPY; the 35 that did not all fall in 2018. In 2014-2017 the same line had marked the best entries.
+- **The weakest numbers came with the best entries.** The 13 dates after the fiscal 2020 outlook was withdrawn, at 7-9x a stale $2.07, returned a median +100% over two years, all ahead of SPY and all BULL. The 2020 dates as a
+  whole: 53 of 53 ahead, median +82%.
+- **The Xerox months were good entries too** (17 of 17 ahead over two years), but they include the March 2020 low, so the offer and the crash can't be told apart.
+- **2021 faded.** At 8-12x a guide lifted by pandemic demand, no date of 2021 cleared the hurdle, and the median CHEAP date from the end of February on returned about 0% over two years.
+- **The split reading would not have ranked them better.** Its 125 RICH dates beat SPY by a median 14 points and its 62 FAIR ones lagged by 29. Neither encoding is supported by these outcomes.
+- **Landings** are BASE on 121 dates, BEAR on 70 and BULL on 18.
+
+The sample is one company over 48 months with overlapping windows, one tax reform and one pandemic: about two or three independent observations, not 209.

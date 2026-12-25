@@ -166,5 +166,6 @@ V["a three-year P/E window"] = (facts0, engine0, variant((WIN, WIN.replace("10)"
 V = {k: x for i, (k, x) in enumerate(V.items()) if not only or str(i) in only}
 for name, (f, e, mod) in V.items():
     r = classify_all(f, e, "v" + "".join(only), mod)
+    json.dump(r, open(os.path.join(OUT, f"variant_{len(name)}_{name[:24].replace(' ', '_')}.json"), "w"), indent=0)      # for findings_tables_1821.py --split
     c, t, mv, span = diff(base, r)
     print(f"{name}: {c} classes, {t} tiers {mv} {span or ''}", flush=True)
