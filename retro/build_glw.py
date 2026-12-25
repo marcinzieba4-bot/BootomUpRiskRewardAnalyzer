@@ -19,7 +19,10 @@ The method r2 inputs (decided before any GLW model was built; retro/README.md, "
     update of November 2007 is a guide of its own. With none in scope, the latest quarter's growth (the UNP rule), less the currency effect its
     10-Q states from that filing's day (the NKE, PEP, SHW and PPG rule),
   - guided margin step: none; quarter margins and EPS are as reported,
-  - dividend: the latest quarterly rate a filing states as declared.
+  - dividend: the latest quarterly rate a filing states as declared,
+  - the 8-K of April 5, 2013, which restates 2010-2012 for a change in pension accounting, is a vintage of its own (the MSFT and DHR recast rule) that
+    keeps the notes since the 10-K; preliminary figures of a quarter and outlooks in words are notes, not prints or guides (the UNP and SHW rule),
+  - from 2013 the 10-Q's growth of 'core net sales', which leave out the yen's change alone, is that quarter's growth less currency.
 The kind is DURABLE, the default: no 10-K in the sheet calls the business cyclical. OFFSHORE is scoped to IT services; a later theme needs its
 reading on the 10-K then current ('theme_reads'). Any event, change of name, or split inside the window is refused until its encoding is decided.
 The exchange is the vintage's, or that of a move of the listing in 'exchanges' from the day it takes effect.
@@ -29,6 +32,7 @@ release of the sheet came before the open and is dated that day; the week's date
 
 Usage
   python3 retro/build_glw.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+  python3 retro/build_glw.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_glw.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GLW/20*/ --no-index
 """
@@ -248,7 +252,7 @@ def build(as_of, facts, raw, spx, engine, out):
         cash_text = f"a dividend of {d['note']}; on share repurchases: " + cash_text.split("; on share repurchases: ", 1)[1]
     notes = [n for n in facts["notes"] if (since < n["published"] or since == n["published"] and n.get("later_that_day")) and n["published"] <= as_of
              and not (n["topic"] == "dividend" and any(n["published"] < d["published"] <= as_of for d in facts["dividends"]))]      # a note stands until the next 10-K, a planned dividend until a filing states a rate
-    assert all(set(n) <= NOTE_KEYS and n["topic"] in ("history", "buyback", "dividend", "action") for n in notes), (as_of, "a note with no encoding yet")
+    assert all(set(n) <= NOTE_KEYS and n["topic"] in ("history", "buyback", "dividend", "action", "outlook") for n in notes), (as_of, "a note with no encoding yet")
     history_note = "; ".join(n["text"] for n in notes if n["topic"] == "history")
     history_note = f"On the history: {history_note}" if history_note else ""
     cash_return = (latest["cash_return_text"] or cash_text) + "".join(f"; {n['text']}" for n in notes if n["topic"] in ("buyback", "dividend"))
@@ -323,6 +327,7 @@ def build(as_of, facts, raw, spx, engine, out):
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h["eps_first_excluded"].items()) if int(y) + 1 == min(reported(h)))
     rev_text = "; ".join([f"Revenue: {latest['sales_note']}", latest["margin_note"], latest["inventory_note"], latest["eps_note"], latest["activity_note"]]
                          + [f"company action: {n['text']}" for n in notes if n["topic"] == "action"]
+                         + [f"outlook update: {n['text']}" for n in notes if n["topic"] == "outlook" and n["published"] > latest["published"]]      # words of the quarter under way, until its release
                          + [latest[k] if k == "note" else f"the release: '{latest[k]}'" for k in ("note", "outlook") if latest[k]])
     R = repr
     head = f'''#!/usr/bin/env python3

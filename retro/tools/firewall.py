@@ -11090,7 +11090,7 @@ try:
     if TICKER == "GLW":    # absurd full-year actuals on a later Q4 print for the year after the latest one public before CUTOFF and on one that excludes its own
                            # year; a later vintage whose every text and figure the models quote is planted, excluding a year; a later guide for every quarter
                            # guided and for the quarter after the latest print; a later note on each topic; a later event, name and dividend (the TXN block); a later
-                           # currency effect for every quarter whose print is public before CUTOFF (GLW 2008-2009)
+                           # currency effect for every quarter whose print is public before CUTOFF (GLW 2008-2009); a later outlook update in words (GLW 2010-2013)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max([int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff]) + 1
         fa = {"fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED",
@@ -11106,7 +11106,7 @@ try:
                                 "prior_sales_m": 1000, "prior_source": last["source"], "yoy_pct": [-99.0, -98.0], "quote": "PLANTED", "display": "PLANTED"})
         for q in [p["quarter"] for p in f["prints"] if p["published"] < cutoff]:
             f["fx_effects"].append({"published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "fx_m": 999, "sales_pct_ex_fx": -99.0, "quote": "PLANTED"})
-        for t_ in ("history", "buyback", "dividend", "action"):
+        for t_ in ("history", "buyback", "dividend", "action", "outlook"):
             f["notes"].append({"published": later, "source": last["source"], "topic": t_, "text": "PLANTED"})
         for k_ in ("events", "company_names", "dividends"):
             f[k_].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
