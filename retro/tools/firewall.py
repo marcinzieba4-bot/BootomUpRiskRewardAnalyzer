@@ -1703,6 +1703,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <EBAY plant>
          # </EBAY plant>
          # <BIIB plant>
+         "BIIB": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED before the open", period_end="PLANTED",
+                      sales_b=0.01, sales_pct=-60.0, lc_pct=-60.0, lc_stated=True, lc_note="PLANTED", product_pct=-60.0, jv_pct=-60.0,
+                      mix_note="PLANTED", gross_margin=1.0, gross_margin_bp=-999.0, pretax_margin=-50.0, pretax_margin_bp=-999.0,
+                      eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", note="PLANTED", diluted_shares_m=1.0, next_print="PLANTED",
+                      cash_return_text="PLANTED",
+                      raw=dict(rev_m=1.0, rev_prior_m=99.0, product_m=1.0, product_prior_m=99.0, cos_m=99.0, cos_prior_m=1.0, pretax_m=-99.0,
+                               pretax_prior_m=99.0, jv_m=1.0, jv_prior_m=99.0, fx_m=None, diluted_shares_m=1.0)),   # (BIIB 2008-2009)
          # </BIIB plant>
          # <APA plant>
          # </APA plant>
@@ -2185,6 +2192,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <EBAY guide plant>
                # </EBAY guide plant>
                # <BIIB guide plant>
+               "BIIB": dict(eps_quote="PLANTED", rev_quote="PLANTED", nongaap_quote="PLANTED", eps_bound=9.99, rev_growth_guide=[-50, -40]),   # (BIIB 2008-2009)
                # </BIIB guide plant>
                # <APA guide plant>
                # </APA guide plant>
@@ -10512,6 +10520,32 @@ try:
     # <EBAY firewall block>
     # </EBAY firewall block>
     # <BIIB firewall block>
+    if TICKER == "BIIB":   # absurd full-year actuals on a planted later Q4 print for the year after the latest vintage (or Q4 print) before CUTOFF,
+                           # a later vintage whose every text and figure the models quote is planted, a later split, and a later guide with
+                           # every field for each year around CUTOFF (the generic plant covers the years in the sheet) (BIIB 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        rep_y = {int(y) for k in ("eps_normalized", "eps_first_excluded") for y in v0[k]} | {
+            p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
+        y1 = max(rep_y) + 1
+        f["prints"].append({**copy.deepcopy(last), "quarter": f"Q4 {y1}", "fy": y1, "q": 4, "fy_actual": {
+            "fy": y1, "fy_label": "FY99", "eps_gaap": 0.01, "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+            "normalization_note": "PLANTED", "gross_margin": 1.0, "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "sales_growth": -60.0,
+            "product_pct": -60.0, "jv_pct": -60.0, "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED", "tax_rate": 0.99,
+            "tax_note": "PLANTED", "one_off_test": {"words": "PLANTED"}}})
+        v = copy.deepcopy(v0)
+        v.update(published=later, business_line="PLANTED", normalization="PLANTED", why="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED",
+                 dividend_annual=9.99, dividend_note="PLANTED", cash_return_text="PLANTED", fcf_b=999.0, fcf_note="PLANTED", cash_b=999.0,
+                 cash_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED",
+                 prev_fy_gross_margin=1.0, prev_fy_sales_growth=-60.0, prev_fy_product_pct=-60.0, prev_fy_jv_pct=-60.0, key_tail="PLANTED",
+                 pe_window_start="2098-01-01", eps_first_excluded={"2097": "PLANTED"}, eps_excluded={"2096": "PLANTED"},
+                 margin_signal_name="PLANTED", company="PLANTED", exchange="PLANTED",
+                 eps_normalized={y: 0.01 for y in [*v["eps_normalized"], "2099"]}, revenue_usd_b={y: 0.01 for y in [*v["revenue_usd_b"], "2099"]},
+                 diluted_shares_m={y: 1.0 for y in [*v["diluted_shares_m"], "2099"]},
+                 eps_published={y: later for y in [*v["eps_normalized"], "2099"]}, shares_published={y: later for y in [*v["diluted_shares_m"], "2099"]})
+        f["history_vintages"].append(v)
+        for y in (int(cutoff[:4]) - 1, int(cutoff[:4]), int(cutoff[:4]) + 1):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.1, 0.2], **GUIDE_PLANT})
+        f["splits"].append({"effective": later, "published": later, "ratio": 9.0, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
     # </BIIB firewall block>
     # <APA firewall block>
     # </APA firewall block>
