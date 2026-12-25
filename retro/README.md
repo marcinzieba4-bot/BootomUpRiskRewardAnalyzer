@@ -125928,7 +125928,7 @@ figure) and its financing, note sales, directors, officers, votes, bylaws and a 
 | the gap alone | 36 | 2020-12-31: $149, 12.4x (33rd percentile), Ratio B 0.56, gap -0.54, floor +4% |
 | the floor alone | 3 | 2018-11-30: $185, 18.6x, Ratio B 1.43, gap -0.40, floor +106% |
 
-- So the one-sided run of 2014-2017 (the price far above the median and the floor) goes on to October 2018 and returns in 2021. In 2020 the price is near the floor, and RICH rests on the gap alone, near its limit. On 22 of those 36 dates the tier says BUY.
+- So the one-sided run of 2014-2017 (the price far above the median and the floor) goes on to October 2018 and returns in 2021. In 2020 the price is near the floor, and RICH from May rests on the gap alone (between -0.5 and -0.9). On 22 of those 36 dates the tier says BUY.
 - The CHEAP run of 25 dates from 2019-01-31 to 07-19 is the purchase: BASE grows 26-28% a year for two years. When CSRA leaves the comparison (Q2 2019, +4.0%), the class goes from CHEAP to RICH within a week.
 - The floor multiple goes from 9x to 12x on 2019-01-04, when the P/E low of 2008 leaves the window, and the median rises from 12.3x to 15.2x as 2008-2012 leave it.
 
