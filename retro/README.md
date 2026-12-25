@@ -126077,7 +126077,9 @@ distribution's record, which models show from that day only. `selftext`: 13 miss
 **Prices.** The 10-Ks' 28 quarterly highs and lows as traded agree with Yahoo's closes within 0.5%, except three of the second half of 2015 (43.44, 33.25 and 38.79 against 42.13, 32.59 and 38.56), which the FY2016 10-K repeats. For the quarters before the separation
 the FY2015 10-K prints adjusted closing prices. Yahoo's 1.841 with the dividends to the end of 2015 gives all twelve to the cent, so the company uses the same factor (perhaps from the same source). No filing prints a when-issued close.
 
-**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time): pending.
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time): at all 33 cutoffs 0 files changed and 0 models hold planted text. The cutoffs are 2014-01-06, the 27 source dates of the range, the live dates of
+ECOMMERCE, STREAMING and ENERGY_TRANSITION, the distribution's day and 2018-01-01, with 314 to 522 models before them, run in three separate copies, each its own git repository. The plants now also carry a year left out, a restated year,
+theme readings, a reason for no EPS range, a later stage of the separation and later distributions. Positive controls (in memory): a print and guide moved to 2016-09-13 reach 2016-09-16 and not 2016-09-09; one whose source is dated after AS_OF is refused.
 
 **Regression.** Shared files gain only BAX's entries: planted fields in its firewall blocks and three names in the taxonomy. No shared code changes.
 
