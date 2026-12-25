@@ -6439,6 +6439,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   expense gap, servicing fees, margin). Releases count from their 8-K, one or two days after issue. Dividend $0.24, then $0.09 (2009-04-23). DURABLE, no live theme. CHEAP 55, RICH 49,
   FAIR 1. The next range starts on 2010-01-04: test FY2009 as a loss year, add the year-to-date growth rule for Q3 2010, read CLOUD. Details: retro/README.md, "BNY".
   SERIES.md and FINDINGS.md are hindsight only.
+  *2010-2013:* 209 dates (2010-01-08 to 2013-12-31), none refused; `gen_bny_2010.py`, `sens_bny_2010.py`. FY2009 (a loss of $(0.93), no company EPS without one-offs) is excluded, so FY08's $1.47
+  stands to 2011-01-14. 2003-2008 keep the figures without merger expense that later 10-Ks no longer print (38 classes at GAAP). Q3 2010 compares with negative revenue: nine-month growth of
+  +132.6% stands in (13 dates CHEAP for it alone). Q1 2010 is restated by its 10-Q (`restated`). Servicing fees are the sum of three lines from Q1 2011. Lawsuits, deals and the tax ruling are text
+  (`notices`). Dividend $0.13 (2011-03-23), $0.15 (2013-04-10). CLOUD read, watch list empty. CHEAP 158, RICH 34, FAIR 17. The next range starts on 2014-01-06: test FY2013's tax charge.
+  Details: retro/README.md, "BNY 2010-2013".
 <!-- BNY notes end -->
 <!-- PNC notes start -->
   PNC (in progress)
