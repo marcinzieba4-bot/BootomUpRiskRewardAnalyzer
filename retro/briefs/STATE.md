@@ -32,7 +32,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | FNMA | 2014-2017 | session_01XUZFMitG6jxHEXQrhKwrpa | 12-25 13:42 | merged: 208 dates, RICH 206, CHEAP 1, FAIR 1 (FY2012's 0.24 anchors to 2017-02-10, then FY2016's 0.01 at 226x-415x; FY2013-FY2015 are losses per share after Treasury's dividends; FY2012 out moves 141 classes, EPS before Treasury's dividends 116) |
 | CVS | 2014-2017 | session_01XUZFMjdUd7UfxzQfRmvQG1 | 12-25 13:46 | running |
 | GE | 2014-2017 | session_01XUZFMnLUkmS4UNjpJipi1p | 12-25 13:46 | running |
-| DIS | 2014-2017 | session_01XUZFMhtFL1ZkViDSC3HeVu | 12-25 13:48 | running |
+| DIS | 2014-2017 | session_01XUZFMhtFL1ZkViDSC3HeVu | 12-25 13:48 | merged: 208 dates, RICH 204, FAIR 4 (five-year window 42 classes, three-year 68, last four quarters 25); STREAMING in scope from the releases' own subscriber words, labels only |
 | HPQ | 2014-2017 | session_01XUZFMihLGy1ukE1VebMseC | 12-25 13:54 | running |
 | AIG | 2014-2017 | session_01XUZFMiD5enAksP8S4gRgYt | 12-25 13:57 | running |
 | USB | 2018-2021 | session_01XUZFMjxcp3pqnSMxmd4LyW | 12-25 14:05 | running |
