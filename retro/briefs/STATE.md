@@ -25,7 +25,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | HPQ | 2010-2013 | session_01XUZFMiL4MJ4Boz2AY8Eoat | 12-25 13:21 | running |
 | DIS | 2010-2013 | session_01XUZFMmDMMe8ZEFuh8o8ikq | 12-25 13:21 | running |
 | CVS | 2010-2013 | session_01XUZFMjB7s3FvMay9NnJUfy | 12-25 13:21 | merged: 209 dates, CHEAP 190, RICH 14, FAIR 5 (five-year window 96 classes, growth at same-store sales 70, reported EPS for 2001-2006 24, adjusted EPS 9) |
-| GE | 2010-2013 | session_01XUZFMhiddTLqgnifEnM8QC | 12-25 13:21 | running |
+| GE | 2010-2013 | session_01XUZFMhiddTLqgnifEnM8QC | 12-25 13:21 | merged: 209 dates, RICH 166, CHEAP 36, FAIR 7 (FY2009's 42% EPS fall as BEAR 56 classes, five/three-year window 42/43, BASE flat 28, last four quarters 24) |
 | AIG | 2010-2013 | session_01XUZFMj7ZnXmkQhjQ1uLXoP | 12-25 13:31 | running |
 | USB | 2014-2017 | session_01XUZFMi8YoGTcK7LCjNEzjx | 12-25 13:37 | running |
 | MDT | 2014-2017 | session_01XUZFMjg4AEwtYAusS148L5 | 12-25 13:41 | running |
